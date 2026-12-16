@@ -286,6 +286,7 @@ async function main() {
         [e >= 0 ? "Elevation" : "Depth", `${Math.abs(Math.round(e)).toLocaleString()} m`],
         ...(grids.plate ? [["Plate", `#${nearest("plate", ll.lat, ll.lon)}`] as [string, string]] : []),
         ...(grids.province ? [["Province", grids.province.spec.labels[nearest("province", ll.lat, ll.lon)!]] as [string, string]] : []),
+        ...(grids.ice && nearest("ice", ll.lat, ll.lon) ? [["Ice", grids.ice.spec.labels[nearest("ice", ll.lat, ll.lon)!]] as [string, string]] : []),
         ...(grids.boundary && nearest("boundary", ll.lat, ll.lon) ? [["Plate boundary", grids.boundary.spec.labels[nearest("boundary", ll.lat, ll.lon)!] + " (within ~50 km)"] as [string, string]] : []),
         ["Latitude zone", z],
         ["Expected winds", w],

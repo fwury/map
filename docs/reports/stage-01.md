@@ -24,6 +24,15 @@
 - **16 hotspots** with age-graded island and seamount chains trailing along their plate's motion.
 - **Geologic provinces layer:** shields, platforms, young and old orogens, plateaus, rifts, arcs, shelves, ridges, trenches, abyssal basins and hotspot volcanics. The *Inspect* tool shows the plate, province and boundary type at any point.
 
+## Revision 1.1 (after your feedback)
+- **Plate boundaries no longer show as seams.** Every feature along a boundary (mountain belts, cordilleras, trenches, arcs, rifts) now varies in width, wanders up to ~140 km off the mathematical boundary, and comes and goes along its length. Where plates barely converge it fades out, and switches between boundary types are smoothed, so ranges and arcs come out segmented and irregular rather than as continuous lines.
+- **Polar ice added** (provisional, from an Earth-calibrated temperature-by-latitude-and-altitude rule; the climate model in Stage 3 will replace it):
+  - ice sheets cover 2.1 % of the surface (Earth: ~2.9 %): the south-polar continent plus Greenland-type caps
+  - mountain glaciers on cold peaks
+  - perennial sea ice on 4.3 %, around the north pole and the southern ice coast
+  - the ice sheets add up to ~3 km of thickness to the land surface beneath
+  - *Inspect* shows the ice type
+
 ## Not yet (by design)
 - **Relief is structural, not eroded.** Mountains are smooth belts with no valleys. Stage 2 refines the heights, and Stage 4 erosion carves the actual valleys, river networks, fjords and lake districts.
 - **The 2D sketch distortion isn't explicitly corrected.** High-latitude shapes are re-made by the noise anyway, and the 3D globe shows true sizes.

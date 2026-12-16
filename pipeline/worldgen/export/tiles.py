@@ -47,9 +47,12 @@ def hillshade(elev, radius_km, azimuth=315.0, altitude=40.0, z=1.0):
     return np.clip(shade, 0, 1)
 
 
-def render_relief(elev, land, radius_km):
-    """Hypsometric tint + hillshade, RGB uint8."""
+def render_relief(elev, land, radius_km, ice=None):
+    """Hypsometric tint + hillshade, RGB uint8. ice: 0 none, 1 sheet, 2 glacier, 3 sea ice."""
     col = np.where(land[..., None], _ramp(elev, LAND_STOPS), _ramp(elev, SEA_STOPS))
+    if ice is not None:
+        col = np.where((ice == 1)[..., None] | (ice == 2)[..., None], np.array([238, 243, 250.0]), col)
+        col = np.where((ice == 3)[..., None], np.array([214, 226, 236.0]), col)
     hs = hillshade(np.where(land, elev, elev * 0.15), radius_km, z=6.0)
     flat = np.sin(np.radians(40.0))
     k = np.where(land, 0.55 + 0.45 * hs / flat, 0.85 + 0.15 * hs / flat)

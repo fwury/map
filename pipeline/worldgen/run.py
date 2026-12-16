@@ -61,12 +61,13 @@ def export(out, planet):
     plate = sphere.cube_to_equirect_nearest(np.load(S / "plate.npy"), width)
     prov = sphere.cube_to_equirect_nearest(np.load(S / "province.npy"), width)
     bnd = sphere.cube_to_equirect_nearest(np.load(S / "boundary.npy"), width)
+    ice = sphere.cube_to_equirect_nearest(np.load(S / "ice.npy"), width)
     print(f"  resampled to equirect {width}x{width//2} in {time.time()-t0:.1f}s")
 
     if out.exists():
         shutil.rmtree(out)
     (out / "tiles").mkdir(parents=True)
-    relief = tiles.render_relief(elev, land, planet.radius_km)
+    relief = tiles.render_relief(elev, land, planet.radius_km, ice)
     tiles.write_pyramid(relief, out / "tiles" / "relief", MAX_Z, fmt="jpg")
     tiles.write_float_pyramid(elev, out / "tiles" / "elevation", MAX_Z, tiles.encode_elevation_rg16)
 
@@ -94,6 +95,7 @@ def export(out, planet):
     np.clip(np.round(small), -32768, 32767).astype("<i2").tofile(out / "inspect" / "elevation.i16")
     plate[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "plate.u8")
     prov[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "province.u8")
+    ice[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "ice.u8")
     # boundary type within ~50 km: dilate before decimating so thin lines survive
     from scipy import ndimage as ndi
     bd = ndi.maximum_filter(bnd, size=f * 2 + 1)
@@ -134,6 +136,8 @@ def export(out, planet):
             "elevation": {"url": "inspect/elevation.i16", "type": "int16", **grid},
             "plate": {"url": "inspect/plate.u8", "type": "uint8", **grid},
             "province": {"url": "inspect/province.u8", "type": "uint8", **grid, "labels": PROVINCES},
+            "ice": {"url": "inspect/ice.u8", "type": "uint8", **grid,
+                    "labels": ["none", "Ice sheet", "Glacier / ice cap", "Sea ice (perennial)"]},
             "boundary": {"url": "inspect/boundary.u8", "type": "uint8", **grid, "labels": BOUNDARY_TYPES},
         },
         "plates": "plates.json",

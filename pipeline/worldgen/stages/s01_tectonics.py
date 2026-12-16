@@ -247,22 +247,38 @@ def run(n: int = 2048) -> dict:
     div_c = (btype == 2) & crust_here
     div_o = (btype == 2) & ~crust_here
     rough = 0.55 + 0.45 * ridged
+    # Real belts are segmented, vary in width and wander: jitter the distance to
+    # the boundary and switch features on/off along strike with low-freq noise.
+    jit = 1.0 + 0.55 * noise.fbm(pts, 3.5, 4, 2.0, 0.5, 127.0, perm, False)
+    off = 140.0 * noise.fbm(pts, 6.0, 3, 2.0, 0.5, 131.0, perm, False)
+    km = np.maximum(km * jit + off, 0).astype(np.float32)
+    seg = np.clip(0.5 + 1.6 * noise.fbm(pts, 4.5, 4, 2.0, 0.5, 113.0, perm, False), 0.0, 1.0)
+    seg = seg * seg * (3 - 2 * seg)
+    # weak convergence -> little relief (fades the boundary out)
+    fade = np.clip((np.abs(conv) - 4.0) / 14.0, 0, 1)
 
     # continental collision: broad high belt, plateau on the overriding side
-    belt = np.exp(-(km / 210.0) ** 2) * 5200 * np.clip(cr, 0, 1.2) * (0.3 + 0.7 * ridged)
-    plateau = np.exp(-(np.maximum(km - 250, 0) / 650.0) ** 2) * (km < 1400) * 3300 * np.clip(cr, 0, 1) * (buoyancy[p1] > buoyancy[p2]) * (0.8 + 0.2 * rough)
+    belt = np.exp(-(km / 210.0) ** 2) * 5200 * np.clip(cr, 0, 1.2) * (0.3 + 0.7 * ridged) * (0.25 + 0.75 * seg) * fade
+    plateau = np.exp(-(np.maximum(km - 250, 0) / 650.0) ** 2) * (km < 1400) * 3300 * np.clip(cr, 0, 1) * (buoyancy[p1] > buoyancy[p2]) * (0.8 + 0.2 * rough) * (0.4 + 0.6 * seg) * fade
     upl_cc = np.where(cc, np.maximum(belt, plateau * (0.85 + 0.15 * rough)), 0)
     # cordillera: range 100-250 km inland of the trench + volcanic arc
-    cord = np.exp(-((km - 160) / 95.0) ** 2) * 4600 * np.clip(cr, 0.3, 1.2) * (0.3 + 0.7 * ridged)
+    cord = np.exp(-((km - 160) / 95.0) ** 2) * 4600 * np.clip(cr, 0.3, 1.2) * (0.3 + 0.7 * ridged) * (0.3 + 0.7 * seg) * fade
     upl_oc = np.where(oc_cont, cord, 0)
     # trenches
-    trench = np.where(oc_ocean | oo_sub, -np.exp(-(km / 70.0) ** 2) * 4500 * np.clip(cr, 0.3, 1.5), 0)
+    trench = np.where(oc_ocean | oo_sub, -np.exp(-(km / 70.0) ** 2) * 4500 * np.clip(cr, 0.3, 1.5) * (0.35 + 0.65 * seg) * fade, 0)
     # island arcs on the overriding oceanic plate, ~150 km behind the trench
-    arc_h = np.where(oo_over, np.exp(-((km - 160) / 55.0) ** 2) * 6200 * np.clip(cr, 0.4, 1.3)
+    arc_h = np.where(oo_over, np.exp(-((km - 160) / 55.0) ** 2) * 6200 * np.clip(cr, 0.4, 1.3) * seg * fade
                      * (0.35 + 0.9 * np.clip(detail * 2 + 0.5, 0, 1)), 0)
     # rifts: graben with shoulders
     rift = np.where(div_c, (-np.exp(-(km / 35.0) ** 2) * 1800 + np.exp(-((km - 70) / 45.0) ** 2) * 1300)
                     * np.clip(-conv / 18.0, 0.3, 1.2), 0)
+    rift = rift * seg * 0.6
+    # soften partner/type switches so boundaries don't show as crisp seams
+    def blur(a, sig):
+        a6 = np.asarray(a, np.float32).reshape(shape)
+        return np.stack([ndi.gaussian_filter(a6[i], sig, mode="nearest") for i in range(6)]).reshape(-1)
+    upl_cc = blur(upl_cc, 3.0); upl_oc = blur(upl_oc, 2.5); rift = blur(rift, 2.0)
+    trench = blur(trench, 3.0); arc_h = blur(arc_h, 1.5)
     log("uplift fields")
 
     # ocean floor: depth by (proxy) age from ridges, abyssal elsewhere
@@ -328,6 +344,28 @@ def run(n: int = 2048) -> dict:
     on_ocean = elev < 0
     elev = np.where(on_ocean, np.where(elev + bump > 0, np.maximum(elev + bump, 3) * 0.8 + 0.2 * bump, elev + bump), elev + 0.25 * bump)
     elev = np.clip(elev, -10500, 7500)
+
+    # ---------------------------------------------------- provisional ice
+    # Earth-like interglacial. Rough mean-annual temperature from latitude and
+    # height (replaced by the real climate model in Stage 3): ice sheets where
+    # land is cold enough, perennial sea ice on cold oceans.
+    # Earth zonal-mean sea-level temperature curve (deg C), colder south pole
+    lat_tab = [0, 20, 30, 40, 50, 60, 70, 80, 90]
+    t_tab = [27, 25, 20, 14, 7, 0, -9, -17, -22]
+    alat = np.abs(lat_deg)
+    t_mean = (np.interp(alat, lat_tab, t_tab) - np.where(lat_deg < -62, 0.4 * (alat - 62), 0.0)
+              - planet.lapse_rate_K_per_km * np.maximum(elev, 0) / 1000.0 + 2.0 * large)
+    sheet = (elev > 0) & (t_mean < -12.5 + 2.5 * detail)
+    s6 = sheet.astype(np.float32).reshape(shape)
+    core = np.stack([ndi.distance_transform_edt(s6[i]) for i in range(6)]).reshape(-1)
+    thick = np.where(sheet, 3200.0 * np.sqrt(np.clip(core * (R * np.pi / 2 / n) / 900.0, 0, 1)), 0)
+    glaciers = (elev > 0) & ~sheet & (t_mean < -4.0)        # ice caps / mountain glaciers
+    sea_ice = (elev <= 0) & (t_mean < -12.0 + 3.0 * large + 4.0 * detail)
+    elev = np.where(sheet, elev + thick, elev)
+    ice = np.zeros(N, np.uint8)
+    ice[glaciers] = 2
+    ice[sheet] = 1
+    ice[sea_ice] = 3
     log("hotspots")
 
     # ------------------------------------------------------------- provinces
@@ -354,6 +392,7 @@ def run(n: int = 2048) -> dict:
     np.save(OUT / "plate.npy", p1.reshape(shape).astype(np.uint8))
     np.save(OUT / "boundary.npy", btype_near.reshape(shape))
     np.save(OUT / "province.npy", prov.reshape(shape))
+    np.save(OUT / "ice.npy", ice.reshape(shape))
     np.save(OUT / "gap_km.npy", km.astype(np.float32).reshape(shape))
 
     # plate table for the viewer (centroid, velocity at centroid)
@@ -385,6 +424,8 @@ def run(n: int = 2048) -> dict:
         "max_elevation_m": int(elev.max()), "min_elevation_m": int(elev.min()),
         "province_area_fraction": {PROVINCES[i]: round(float(area[prov == i].sum() / area.sum()), 4)
                                    for i in range(len(PROVINCES))},
+        "ice_sheet_fraction": round(float(area[ice == 1].sum() / area.sum()), 4),
+        "sea_ice_fraction": round(float(area[ice == 3].sum() / area.sum()), 4),
         "seconds": round(time.time() - t0, 1),
     }
     (OUT / "stats.json").write_text(json.dumps(stats, indent=2))
