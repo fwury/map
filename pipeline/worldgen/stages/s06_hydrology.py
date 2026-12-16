@@ -33,6 +33,7 @@ import time
 import numpy as np
 from numba import njit
 from scipy import ndimage as ndi
+from scipy import special
 from scipy.spatial import cKDTree
 
 from .. import climate, erosion, hydro, noise, sphere
@@ -199,6 +200,24 @@ def _fan(apex, targets, Q, rng, R_km, step_km=2.5):
 
     build(p0, targets, Q, 0)
     return edges
+
+
+@njit(cache=True)
+def _phase(stack, rec, ch, rid, dist_m, lam):
+    """Meander phase (cycles) counted upstream from each river's mouth; a
+    tributary starts again from 0 at its junction."""
+    N = stack.shape[0]
+    ph = np.zeros(N)
+    for t in range(N):
+        c = stack[t]
+        r = rec[c]
+        if not ch[c] or r == c:
+            continue
+        if ch[r] and rid[r] == rid[c]:
+            ph[c] = ph[r] + dist_m[c] / lam[c]
+        else:
+            ph[c] = dist_m[c] / lam[c]
+    return ph
 
 
 def run(n: int = 2048) -> dict:
@@ -747,10 +766,53 @@ def run(n: int = 2048) -> dict:
     log("wetlands")
 
     # ------------------------------------------------------------ 9. vectors
+    # channel form along the network (drawn by the viewer at deep zoom), on
+    # channel cells only (memory)
+    del wn, shore, sm_coast, lowland, surplus, fd, fsrc, zr6, flat, slope, tropical
+    ci = np.nonzero(ch)[0]
+    pos = np.full(N, -1, np.int32); pos[ci] = np.arange(len(ci), dtype=np.int32)
+    r1 = rec[ci]; r2 = rec[r1]; r3 = rec[r2]; r4 = rec[r3]
+    d4 = dist_m[ci] + dist_m[r1] + dist_m[r2] + dist_m[r3]
+    Sv = np.maximum(np.maximum(zr2[ci] - np.maximum(zr2[r4], 0), 0) / np.maximum(d4, 1), 2e-6)
+    del r2, r3, r4, d4
+    mtn = np.isin(prov, [4, 5, 6, 10, 11]) | glac_
+    mt_up = (erosion.accumulate(stack, rec, np.where(mtn, cell_m2, 0.0))[ci] / np.maximum(A_geo[ci], 1))
+    del mtn
+    conf = np.clip((rel5[ci] - 120) / 480, 0, 1) * np.clip(np.log10(Sv / 2e-4) / 1.3, 0, 1)
+    Qc = np.maximum(Q[ci], 0.05)
+    BI = Sv / (0.013 * Qc ** -0.44) * (0.5 + 1.1 * mt_up)          # Leopold-Wolman braiding threshold
+    braid = np.clip((BI - 1.0) / 1.5, 0, 1) * (1 - 0.8 * conf)
+    braid = np.where((regime[ci] == 3) & (aridity[ci] > 0.6), np.maximum(braid, 0.55), braid)   # dry wadi beds
+    anab = np.clip(np.log10(Qc / 800) / 1.3, 0, 1) * np.clip((2.5e-4 - Sv) / 1.5e-4, 0, 1) * (1 - braid) * (1 - conf)
+    gentle = np.clip(1 - BI / 1.2, 0, 1)
+    rh = ((rid[ci].astype(np.int64) * 2654435761) % 1000) / 1000.0
+    theta = (10 + 78 * gentle * (1 - conf) * (1 - 0.85 * braid) * (1 - 0.45 * anab)) * (0.7 + 0.5 * rh)
+    rp = pos[r1]
+    ok_ = rp >= 0
+    rpc = np.where(ok_, rp, 0)
+    for _ in range(3):                                         # blend along the network
+        theta = np.where(ok_, 0.5 * theta + 0.5 * theta[rpc], theta)
+        braid = np.where(ok_, 0.5 * braid + 0.5 * braid[rpc], braid)
+        anab = np.where(ok_, 0.5 * anab + 0.5 * anab[rpc], anab)
+    theta = np.clip(theta, 5, 105)
+    fpw = 2 * fp_r[ci] * (1 - 0.85 * conf)                     # floodplain width (km)
+    # meander phase: cycles of valley wavelength (11 channel widths of arc, shortened
+    # by sinuosity ~ J0(theta) for a Kinoshita curve) counted up from each mouth
+    lam_c = 11 * np.maximum(hydraulic_width(Qc), 1.0) * np.maximum(special.j0(np.radians(theta)), 0.25)
+    lam_f = np.ones(N, np.float32); lam_f[ci] = lam_c
+    phase = _phase(stack, rec, ch, rid, dist_m, lam_f)[ci].astype(np.float32)
+    del lam_f, gentle, BI, Qc, rp, rpc, ok_, r1, mt_up
+    coast_mouth = np.isin(coast, [3, 6])                       # ria / estuary coasts
+    F_ESTUARY = 64
+
+    def u8(v, scale):
+        return np.clip(np.round(v * scale), 0, 255).astype(np.uint8)
+
     def vert_lonlat(cells):
         return np.stack([lon[cells], lat[cells]], 1).astype(np.float32)
 
     V, VQ, VS, VA, offs, L_order, L_flags, L_rid, L_end = [], [], [], [], [0], [], [], [], []
+    VP, VF = [], []                                            # phase; form bytes
     nv = 0
     for i in range(len(loffs) - 1):
         cells = lcells[loffs[i]:loffs[i + 1]]
@@ -769,8 +831,17 @@ def run(n: int = 2048) -> dict:
             fl |= F_SEASONAL
         if kflag[cells[:-1]].all():
             fl |= F_KARST
+        if ocean[cells[-1]] and coast_mouth[cells[-2]] and Q[cells[-2]] > 200:
+            fl |= F_ESTUARY
         V.append(vert_lonlat(cells))
         VQ.append(qv)
+        cf = pos[cells]; cf[-1] = cf[-2]
+        cf = np.maximum(cf, 0)
+        ph = phase[cf].copy()
+        ph[-1] = ph[-2] - dist_m[cells[-2]] / max(float(lam_c[cf[-2]]), 1.0)
+        VP.append(ph)
+        VF.append(np.stack([u8(theta[cf], 1), u8(braid[cf], 255), u8(anab[cf], 255), u8(fpw[cf], 4),
+                            u8(np.log10(Sv[cf]) + 6, 40), u8(conf[cf], 255)], 1))
         VS.append((s_mouth[cells] / 1000).astype(np.float32))
         va = (A_geo[cells] / 1e6).astype(np.float32)
         va[-1] = va[-2]
@@ -787,6 +858,9 @@ def run(n: int = 2048) -> dict:
         VQ.append(np.full(len(pts), q, np.float32))
         VS.append(np.linspace(0, np.linalg.norm(pts[-1] - pts[0]) * R, len(pts)).astype(np.float32))
         VA.append(np.full(len(pts), q / 0.01, np.float32))
+        sv_ = VS[-1] * 1000
+        VP.append((sv_ / (11 * max(float(hydraulic_width(q)), 1.0) * 0.8)).astype(np.float32))
+        VF.append(np.tile(np.array([[35, 25, 40, 8, 80, 0]], np.uint8), (len(pts), 1)))
         nv += len(pts)
         offs.append(nv)
         L_order.append(0)
@@ -876,6 +950,7 @@ def run(n: int = 2048) -> dict:
     np.save(OUT / "basin.npy", np.where(land, outlet, -1).astype(np.int32).reshape(shape))
     np.save(OUT / "peak_month.npy", np.where(ch, peak_m, -1).astype(np.int8).reshape(shape))
     np.savez_compressed(OUT / "rivers.npz", verts=verts, q=np.concatenate(VQ), s=np.concatenate(VS), a=np.concatenate(VA),
+                        phase=np.concatenate(VP), form=np.concatenate(VF),
                         offs=np.array(offs, np.int64), order=np.array(L_order, np.uint8),
                         flags=np.array(L_flags, np.uint8), rid=np.array(L_rid, np.int32), end_rid=np.array(L_end, np.int32))
     feats = [{"kind": k, "lat": round(float(lat[c]), 3), "lon": round(float(lon[c]), 3), **p} for k, c, p in features]

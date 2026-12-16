@@ -3,7 +3,11 @@ written as lon/lat chunks for the deep-zoom renderer (viewer/src/detail/worker.t
 
 Chunk file (little endian): u32 line count, then per line
   u16 vertex count, u8 Strahler order, u8 flags, i32 river id, i32 id of the river it joins (-1),
-  then per vertex f32 lon, f32 lat, f32 discharge (m3/s), f32 km from mouth, f32 drainage area (km2).
+  then per vertex f32 lon, f32 lat, f32 discharge (m3/s), f32 km from mouth, f32 drainage area (km2),
+  f32 meander phase (cycles from the mouth), and u8 channel form: meander amplitude theta (deg),
+  braiding (0-255), anabranching / islands (0-255), floodplain width (km x 4),
+  valley slope code ((log10 S + 6) x 40), confinement (0-255).
+Line flags: 1 ephemeral, 2 seasonal, 4 distributary, 8 karst, 16 inland delta, 64 estuary.
 """
 from __future__ import annotations
 
@@ -14,6 +18,7 @@ import numpy as np
 from numba import njit
 
 CHUNK_DEG = 10
+VERT_DT = np.dtype([("f", "<f4", 6), ("b", "u1", 6)])     # 30 bytes
 
 
 def visible_q(z):
@@ -114,6 +119,7 @@ def write_chunks(rv, out_dir: Path):
     verts, q, s, a, offs = rv["verts"], rv["q"], rv["s"], rv["a"], rv["offs"]
     order, flags, rid = rv["order"], rv["flags"], rv["rid"]
     end_rid = rv.get("end_rid", np.full(len(rid), -1, np.int32))
+    ph = rv["phase"]; form = rv["form"]
     nx, ny = 360 // CHUNK_DEG, 180 // CHUNK_DEG
     buckets: dict[tuple[int, int], list[int]] = {}
     for i in range(len(offs) - 1):
@@ -130,7 +136,9 @@ def write_chunks(rv, out_dir: Path):
         for i in lines:
             s0, s1 = offs[i], offs[i + 1]
             parts.append(struct.pack("<HBBii", s1 - s0, int(order[i]), int(flags[i]), int(rid[i]), int(end_rid[i])))
-            blk = np.stack([verts[s0:s1, 0], verts[s0:s1, 1], q[s0:s1], s[s0:s1], a[s0:s1]], 1).astype("<f4")
+            blk = np.zeros(s1 - s0, VERT_DT)
+            blk["f"] = np.stack([verts[s0:s1, 0], verts[s0:s1, 1], q[s0:s1], s[s0:s1], a[s0:s1], ph[s0:s1]], 1)
+            blk["b"] = form[s0:s1]
             parts.append(blk.tobytes())
         (out_dir / f"{ci}_{cj}.bin").write_bytes(b"".join(parts))
         names.append(f"{ci}_{cj}")

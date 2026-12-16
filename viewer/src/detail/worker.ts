@@ -433,7 +433,7 @@ function isLake(lm: { w: number; h: number; d: Uint8Array }, lon: number, lat: n
 // wetland textures: share of open water and a tint, by Stage 6 wetland class
 // (1 floodplain, 2 swamp forest, 3 marsh, 4 bog, 5 fen, 6 permafrost mire,
 //  7 inland delta, 8 salt marsh, 9 salt pan, 10 mangrove, 11 delta marsh)
-const WET_POND = [0, 0.05, 0.06, 0.16, 0.12, 0.08, 0.22, 0.2, 0.1, 0, 0.04, 0.16];
+const WET_POND = [0, 0.0, 0.03, 0.12, 0.12, 0.08, 0.22, 0.12, 0.1, 0, 0.02, 0.1];
 const WET_TINT: [number, number, number, number][] = [
   [0, 0, 0, 0], [176, 222, 186, 0.25], [120, 178, 130, 0.45], [170, 208, 168, 0.4], [196, 196, 168, 0.4],
   [188, 206, 170, 0.35], [200, 205, 190, 0.35], [150, 205, 175, 0.4], [205, 215, 200, 0.4], [238, 234, 222, 0.85],
@@ -441,6 +441,9 @@ const WET_TINT: [number, number, number, number][] = [
 ];
 const WATER = [128, 216, 236];
 const WATER_EPH = [176, 214, 222];
+const FLOODPLAIN = [178, 228, 188];   // greener river plain (irrigated in dry country)
+const ISLAND = [160, 214, 170];
+const BAR = [232, 228, 212];          // sand and gravel bars, dry beds
 
 async function renderImage(level: number, x: number, y: number): Promise<Uint8ClampedArray> {
   const n = 1 << level;
@@ -494,7 +497,6 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         const wl = wet === 1 ? 2600 : wet === 6 ? 900 : 1500;
         if (wl > 2 * pxM) {
           let v = perlin(px / wl + 11.3, py / wl + 5.1, pz / wl + 2.7) * 0.7 + perlin(px / (wl * 0.37) + 3.3, py / (wl * 0.37), pz / (wl * 0.37) + 9.1) * 0.3;
-          if (wet === 1 || wet === 7 || wet === 11) v = 0.45 - Math.abs(v) * 2.2;        // oxbow-like crescents and channels
           pond = v > 0.42 - WET_POND[wet] * 1.1;
         }
       }
@@ -535,11 +537,18 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         col[1] = col[1] * (1 - 0.85 * dark) + 112 * 0.85 * dark;
         col[2] = col[2] * (1 - 0.85 * dark) + 104 * 0.85 * dark;
         for (let c = 0; c < 3; c++) col[c] += (255 - col[c]) * 0.35 * lite;
-        // rivers on top (flat water, no shading)
-        if (riv && riv.cov[k] > 0) {
-          const a = riv.cov[k] * (riv.eph[k] ? 0.6 : 1);
-          const wc2 = riv.eph[k] ? WATER_EPH : WATER;
-          for (let c = 0; c < 3; c++) col[c] += (wc2[c] - col[c]) * a;
+        // rivers on top (flat water, no shading): floodplain, islands, bars, water, white water
+        if (riv) {
+          const f = riv.fp[k] * 0.55;
+          if (f > 0) for (let c = 0; c < 3; c++) col[c] += (FLOODPLAIN[c] - col[c]) * f;
+          if (riv.isl[k] > 0) for (let c = 0; c < 3; c++) col[c] += (ISLAND[c] - col[c]) * riv.isl[k] * 0.7;
+          if (riv.bar[k] > 0) for (let c = 0; c < 3; c++) col[c] += (BAR[c] - col[c]) * riv.bar[k];
+          if (riv.cov[k] > 0) {
+            const a = riv.cov[k] * (riv.eph[k] ? 0.6 : 1);
+            const wc2 = riv.eph[k] ? WATER_EPH : WATER;
+            for (let c = 0; c < 3; c++) col[c] += (wc2[c] - col[c]) * a;
+            if (riv.foam[k] > 0) for (let c = 0; c < 3; c++) col[c] += (246 - col[c]) * riv.foam[k] * a * 0.8;
+          }
         }
       }
       void e;
