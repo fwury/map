@@ -14,15 +14,13 @@
   feather_px: 40
   outline_defines_coast: true   # the thin black stroke is the coast; painted-over leftovers are ignored
 
-# Author's annotated screenshot (reference/bridging-archipelago-edit-v1.png, 2D map view,
-# graticule-registered): closed black outlines guide new island shapes, which are the
-# best-fitting natural islands from reference/island-shapes-v1.jpg; the black X removes
-# the island under it. Built by pipeline/scripts/annotated_edit_to_mask.py.
-- name: Bridging archipelago tweaks (author edit v1)
-  image: reference/bridging-archipelago-edit-v1-mask.png
-  lon_left: -20.0
-  y_equator: 360.0
-  px_per_deg_lat: 24
-  px_per_deg_lon: 24
-  feather_px: 6
-  sea: keep_depth            # removed land becomes a bank; no seams in the sea floor
+# Author's annotated screenshot (reference/bridging-archipelago-edit-v2.png, 2D map view,
+# graticule-registered): the islands crossed out with a thick blue X are removed, with
+# their shelves. Nothing else changes. Built by pipeline/scripts/annotated_edit_to_mask.py.
+- name: Bridging archipelago removals (author edit v2)
+  image: reference/bridging-archipelago-edit-v2-mask.png
+  lon_left: -74.726
+  y_equator: 405
+  px_per_deg_lat: 5.957
+  px_per_deg_lon: 5.957
+  feather_px: 8

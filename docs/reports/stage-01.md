@@ -111,16 +111,13 @@ To add another edit, drop the image in `reference/` and add an entry to `masks.y
 - Land shades through a grey-green tundra tint as it gets colder before turning to ice, so there is no hard green/white step.
 - Mean temperature is stored in the elevation tiles (blue channel) so deep-zoom tiles blend the same way.
 
-## Revision 1.4: archipelago tweaks, snowline palette, coasts, lakes
+## Revision 1.4: archipelago removals, snowline palette, coasts, lakes
 
-**Bridging archipelago.** The procedural archipelago is kept, with the author's tweaks applied from an annotated screenshot (`reference/bridging-archipelago-edit-v1.png`):
-- Closed black outlines guide the new shapes of the islands they surround. They are rough pen drawings, so the island actually used is a real island shape from the author's reference `reference/island-shapes-v1.jpg`. That can be a whole island or a piece carved from a big one; pieces cut by the image frame are skipped. It is tried at every rotation and mirror, and the most irregular coastline that still fits the outline wins.
-- A black X removes the island under it.
-- Everything else stays generated.
-- `pipeline/scripts/annotated_edit_to_mask.py` turns the annotations into an author mask. Magenta in a mask means "leave to the generator", and annotation lines (equator, tropics, red marks) are ignored. The screenshot is registered on the graticule.
-- The mask is written at 24 px/degree so the borrowed coastlines keep their detail. Masks drawn on coarse screenshots can also set `roughen_km` to add fractal coast noise.
-
-An attempt to compose the archipelago from cut-out island shapes was rejected: clusters of small islands beside big ones looked wrong.
+**Bridging archipelago.** The procedural archipelago stays as it was, with two islands removed at the author's request: the one west of the main group on the equator, and the large southern one. They are marked with a blue X in `reference/bridging-archipelago-edit-v2.png`.
+- `pipeline/scripts/annotated_edit_to_mask.py` turns the crossed-out islands into an author mask. The image is registered on the graticule.
+- Each removed island's land and shelf become open sea, fading smoothly into the generated sea floor. Neighbouring islands and their shelves are untouched (magenta = generator).
+- Two earlier attempts were rejected: composing the archipelago from cut-out island shapes, and reshaping islands to hand-drawn outlines.
+- Mask options added along the way: `roughen_km` (fractal coast noise for coarse drawings) and `sea: keep_depth` (keep the generated sea floor).
 
 **Palette.** Mountains no longer turn white with height alone. Slopes stay green, and colour is set by mean annual temperature after the lapse rate:
 - bare grey rock from about the tree line (≈0 °C)
