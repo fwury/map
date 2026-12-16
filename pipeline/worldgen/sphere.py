@@ -160,3 +160,20 @@ def cube_to_equirect(field, width, chunk_rows=256):
         la, lo = np.meshgrid(lat, lon, indexing="ij")
         out[r0:r1] = sample_cube(field, latlon_to_xyz(la, lo))
     return out
+
+
+def cube_to_equirect_nearest(field, width, chunk_rows=256):
+    """Nearest-cell resampling for categorical CubeFields."""
+    n = field.shape[1]
+    h = width // 2
+    lon = (np.arange(width) + 0.5) / width * 360.0 - 180.0
+    out = np.empty((h, width), dtype=field.dtype)
+    for r0 in range(0, h, chunk_rows):
+        r1 = min(h, r0 + chunk_rows)
+        lat = 90.0 - (np.arange(r0, r1) + 0.5) / h * 180.0
+        la, lo = np.meshgrid(lat, lon, indexing="ij")
+        face, a, b = xyz_to_face_ab(latlon_to_xyz(la, lo))
+        x = np.clip(((a + 1) / 2 * n).astype(np.int64), 0, n - 1)
+        y = np.clip(((b + 1) / 2 * n).astype(np.int64), 0, n - 1)
+        out[r0:r1] = field[face, y, x]
+    return out

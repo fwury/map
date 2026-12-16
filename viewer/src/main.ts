@@ -2,6 +2,7 @@ import {
   Cartesian2, Color, Ellipsoid, EllipsoidTerrainProvider, GeographicProjection, GeographicTilingScheme,
   ImageryLayer, Math as CMath, Rectangle, ScreenSpaceEventHandler, ScreenSpaceEventType,
   SingleTileImageryProvider, UrlTemplateImageryProvider, Viewer, Cartographic, Cartesian3,
+  CustomDataSource, LabelStyle, PolylineArrowMaterialProperty,
 } from "cesium";
 import { makeGraticule } from "./graticule";
 import { Notes } from "./notes";
@@ -42,6 +43,38 @@ async function main() {
   scene.verticalExaggeration = 8;
   (viewer.cesiumWidget.creditContainer as HTMLElement).style.display = "none";
 
+  // ---- plate motions & hotspots (shown with the plates layer) ---------------
+  const motion = new CustomDataSource("motion");
+  motion.show = false;
+  viewer.dataSources.add(motion);
+  if (manifest.plates) {
+    const pd = await (await fetch(DATA + manifest.plates)).json();
+    const K = 22; // km of arrow per mm/yr
+    for (const p of pd.plates) {
+      const speed = Math.hypot(p.vEast, p.vNorth);
+      const Rk = manifest.planet.radius_km;
+      const lat2 = p.lat + (p.vNorth * K / Rk) * 180 / Math.PI;
+      const lon2 = p.lon + (p.vEast * K / (Rk * Math.max(0.2, Math.cos(p.lat * Math.PI / 180)))) * 180 / Math.PI;
+      motion.entities.add({
+        polyline: { positions: Cartesian3.fromDegreesArray([p.lon, p.lat, lon2, lat2]), width: p.major ? 14 : 9,
+                    material: new PolylineArrowMaterialProperty(Color.WHITE.withAlpha(0.85)) },
+      });
+      motion.entities.add({
+        position: Cartesian3.fromDegrees(p.lon, p.lat),
+        label: { text: `Plate ${p.id} · ${speed.toFixed(0)} mm/yr`, font: "12px system-ui, sans-serif",
+                 fillColor: Color.WHITE, outlineColor: Color.BLACK, outlineWidth: 3, style: LabelStyle.FILL_AND_OUTLINE,
+                 pixelOffset: new Cartesian2(0, 14), disableDepthTestDistance: Number.POSITIVE_INFINITY },
+      });
+    }
+    for (const h of pd.hotspots) {
+      motion.entities.add({
+        position: Cartesian3.fromDegrees(h.lon, h.lat),
+        point: { pixelSize: 9, color: Color.fromCssColorString("#ff4fa0"), outlineColor: Color.BLACK, outlineWidth: 2,
+                 disableDepthTestDistance: Number.POSITIVE_INFINITY },
+      });
+    }
+  }
+
   // ---- imagery layers ------------------------------------------------------
   const layerBox = $("#layers");
   for (const spec of manifest.layers) {
@@ -62,8 +95,21 @@ async function main() {
     row.className = "layer";
     row.innerHTML = `<label><input type="checkbox" ${layer.show ? "checked" : ""}/> ${spec.name}</label>
       <input type="range" min="0" max="1" step="0.05" value="${layer.alpha}" title="Opacity"/>`;
+    if (spec.legend) {
+      const lg = document.createElement("div");
+      lg.className = "legend";
+      lg.hidden = !layer.show;
+      lg.innerHTML = spec.legend.map(([n, c]) => `<span><i style="background:${c}"></i>${n}</span>`).join("");
+      row.appendChild(lg);
+    }
     const [cb, op] = row.querySelectorAll("input");
-    cb.addEventListener("change", () => { layer.show = cb.checked; scene.requestRender(); });
+    cb.addEventListener("change", () => {
+      layer.show = cb.checked;
+      const lg = row.querySelector<HTMLElement>(".legend");
+      if (lg) lg.hidden = !cb.checked;
+      if (spec.id === "plates") motion.show = cb.checked;
+      scene.requestRender();
+    });
     op.addEventListener("input", () => { layer.alpha = +op.value; scene.requestRender(); });
     layerBox.appendChild(row);
   }
@@ -87,9 +133,21 @@ async function main() {
     scene.requestRender();
   });
 
-  // ---- inspect grid --------------------------------------------------------
+  // ---- inspect grids ---------------------------------------------------------
+  const grids: Record<string, { spec: any; data: Int16Array | Uint8Array }> = {};
+  await Promise.all(Object.entries(manifest.inspect).map(async ([k, g]) => {
+    const buf = await (await fetch(DATA + g.url)).arrayBuffer();
+    grids[k] = { spec: g, data: g.type === "int16" ? new Int16Array(buf) : new Uint8Array(buf) };
+  }));
+  const nearest = (k: string, lat: number, lon: number) => {
+    const g = grids[k]; if (!g) return undefined;
+    const { width: w, height: h } = g.spec;
+    const x = Math.min(w - 1, Math.floor(((lon + 180) / 360) * w));
+    const y = Math.min(h - 1, Math.max(0, Math.floor(((90 - lat) / 180) * h)));
+    return g.data[y * w + x];
+  };
   const ig = manifest.inspect.elevation;
-  const elevGrid = new Int16Array(await (await fetch(DATA + ig.url)).arrayBuffer());
+  const elevGrid = grids.elevation.data;
   const elevAt = (lat: number, lon: number) => {
     const x = ((lon + 180) / 360) * ig.width - 0.5;
     const y = ((90 - lat) / 180) * ig.height - 0.5;
@@ -226,6 +284,9 @@ async function main() {
         ["Location", fmtLL(ll.lat, ll.lon)],
         ["Surface", e >= 0 ? "Land" : "Sea"],
         [e >= 0 ? "Elevation" : "Depth", `${Math.abs(Math.round(e)).toLocaleString()} m`],
+        ...(grids.plate ? [["Plate", `#${nearest("plate", ll.lat, ll.lon)}`] as [string, string]] : []),
+        ...(grids.province ? [["Province", grids.province.spec.labels[nearest("province", ll.lat, ll.lon)!]] as [string, string]] : []),
+        ...(grids.boundary && nearest("boundary", ll.lat, ll.lon) ? [["Plate boundary", grids.boundary.spec.labels[nearest("boundary", ll.lat, ll.lon)!] + " (within ~50 km)"] as [string, string]] : []),
         ["Latitude zone", z],
         ["Expected winds", w],
         ["Data", `Stage ${manifest.stage}: ${manifest.stageName}`],

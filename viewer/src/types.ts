@@ -7,7 +7,10 @@ export interface LayerSpec {
   show?: boolean;
   alpha?: number;
   encoding?: string;
+  legend?: [string, string][];
 }
+
+export interface GridSpec { url: string; width: number; height: number; type: string; labels?: string[] }
 
 export interface Manifest {
   build: string;
@@ -26,6 +29,7 @@ export interface Manifest {
   stats: Record<string, unknown>;
   tiles: { tileSize: number; maxZoom: number; scheme: string };
   layers: LayerSpec[];
-  inspect: { elevation: { url: string; width: number; height: number; type: string } };
+  inspect: Record<string, GridSpec>;
+  plates?: string;
   notes: string | null;
 }
