@@ -213,3 +213,39 @@ def nb_mean(h, pad, n):
             s += h[_nb(pad, c, k, n)]
         out[c] = s / 9.0
     return out
+
+
+@njit(cache=True)
+def priority_flood_w(h, sea, pad, n, eps):
+    """priority_flood with a per-cell step eps[c]. With random steps the flow
+    paths across filled flats follow first-passage paths of a random medium:
+    they wander, branch and merge instead of running ruler-straight to the
+    outlet."""
+    N = h.shape[0]
+    out = h.copy()
+    done = np.zeros(N, np.bool_)
+    heap = [(0.0, 0)]
+    heap.pop()
+    for c in range(N):
+        if sea[c]:
+            done[c] = True
+    for c in range(N):
+        if sea[c]:
+            continue
+        for k in range(8):
+            q = _nb(pad, c, k, n)
+            if sea[q]:
+                heapq.heappush(heap, (out[c], c))
+                done[c] = True
+                break
+    while len(heap) > 0:
+        z, c = heapq.heappop(heap)
+        for k in range(8):
+            q = _nb(pad, c, k, n)
+            if done[q]:
+                continue
+            done[q] = True
+            if out[q] <= z + eps[q]:
+                out[q] = z + eps[q]
+            heapq.heappush(heap, (out[q], q))
+    return out

@@ -50,6 +50,8 @@ def hillshade(elev, radius_km, azimuth=315.0, altitude=40.0, z=1.0):
     return np.clip(shade, 0, 1)
 
 
+WATER = np.array([128, 216, 236], np.uint8)            # lakes and rivers (= shallow sea)
+WATER_EPHEMERAL = (176, 214, 222)                      # dry-country wadis, drawn faint
 TUNDRA = np.array([226, 230, 222.0])   # cold lowland
 ROCK = np.array([206, 202, 196.0])     # bare ground above the tree line
 SNOW = np.array([248, 249, 250.0])     # perennial snow on cold high ground
@@ -103,15 +105,18 @@ def encode_elevation_rg16(elev):
 
 
 def write_pyramid(img: np.ndarray, out_dir: Path, max_z: int, fmt: str = "png",
-                  quality: int = 88, resample=Image.LANCZOS):
-    """img: (H, W[, C]) uint8 with W = 2*H = TILE*2*2^max_z."""
+                  quality: int = 88, resample=Image.LANCZOS, overlay=None, min_z: int = 0):
+    """img: (H, W[, C]) uint8 with W = 2*H = TILE*2*2^max_z.
+    overlay(z, array) -> array: per-level drawing (e.g. rivers at that level's width)."""
     h, w = img.shape[:2]
     assert w == TILE * 2 * 2**max_z and h * 2 == w, (w, h, max_z)
     base = Image.fromarray(img)
     count = 0
-    for z in range(max_z, -1, -1):
+    for z in range(max_z, min_z - 1, -1):
         tw, th = TILE * 2 * 2**z, TILE * 2**z
         level = base if z == max_z else base.resize((tw, th), resample)
+        if overlay is not None:
+            level = Image.fromarray(overlay(z, np.asarray(level).copy()))
         for y in range(2**z):
             for x in range(2 * 2**z):
                 tile = level.crop((x * TILE, y * TILE, (x + 1) * TILE, (y + 1) * TILE))

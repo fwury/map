@@ -19,7 +19,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -62,7 +62,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (5, "Final climate on eroded terrain")
+STAGE = (6, "Hydrology: rivers, lakes and wetlands")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -331,6 +331,146 @@ def export_stage5(out, width, land, latest):
     return layers, insp
 
 
+REGIME_COLORS = {1: (25, 80, 200), 2: (20, 170, 170), 3: (230, 140, 40)}
+
+
+def make_river_overlay(radius_m, ST):
+    """Per-level river drawing for the baked relief (width grows with discharge;
+    the smallest drawn river shrinks with zoom, like a printed atlas)."""
+    from .export import rivers as rv_mod
+    rv = dict(np.load(ST / "s06" / "rivers.npz"))
+
+    def draw(z, img):
+        cov, dash = rv_mod.level_coverage(rv, z, img.shape[1], radius_m)
+        a = cov[..., None] * np.where(dash, 0.55, 1.0)[..., None]
+        col = np.where(dash[..., None], np.array(tiles.WATER_EPHEMERAL, np.float32), np.array(tiles.WATER, np.float32))
+        return (img * (1 - a) + col * a).astype(np.uint8)
+    return draw
+
+
+def export_hydrology(out, width, elev, land, radius_m, ST):
+    """Stage 6: hydrology overlay, wetlands, runoff, drainage basins, deep-zoom water
+    tiles, river chunks, water features."""
+    S6 = ST / "s06"
+    if not (S6 / "rivers.npz").exists():
+        return [], {}, {}
+    from .export import rivers as rv_mod
+    from .stages.s06_hydrology import LAKE_TYPES, LAKE_COLORS, WETLANDS, WETLAND_COLORS, REGIMES
+    from scipy import ndimage as ndi
+    layers, insp = [], {}
+    iw = 2048; f = width // iw
+    grid = {"width": iw, "height": iw // 2}
+    rv = dict(np.load(S6 / "rivers.npz"))
+    LT = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_type.npy"), width)
+    WL = sphere.cube_to_equirect_nearest(np.load(S6 / "wetland.npy"), width)
+    lv = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_level.npy"), width)
+    # ---- hydrology overlay: lakes by origin + rivers by regime
+    rgba = np.zeros(LT.shape + (4,), np.uint8)
+    lp = np.array(LAKE_COLORS, np.uint8)
+    rgba[..., :3] = lp[LT]; rgba[..., 3] = np.where(LT > 0, 235, 0)
+
+    def draw_reg(z, img):
+        cov, dash = rv_mod.level_coverage(rv, z, img.shape[1], radius_m)
+        a = cov[..., None]
+        col = np.where(dash[..., None], np.array(REGIME_COLORS[3] + (255,), np.float32),
+                       np.array(REGIME_COLORS[1] + (255,), np.float32))
+        return (img * (1 - a) + col * a).astype(np.uint8)
+    tiles.write_pyramid(rgba, out / "tiles" / "hydrology", MAX_Z, fmt="png", overlay=draw_reg)
+    layers.append({"id": "hydrology", "name": "Rivers & lakes by origin", "kind": "imagery",
+                   "url": "tiles/hydrology/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["River (perennial)", "#1950c8"], ["River (ephemeral / wadi)", "#e68c28"]]
+                   + [[n, "#%02x%02x%02x" % LAKE_COLORS[i]] for i, n in enumerate(LAKE_TYPES) if i]})
+    # ---- wetlands
+    wp = np.array(WETLAND_COLORS, np.uint8)
+    rgba = np.zeros(WL.shape + (4,), np.uint8)
+    rgba[..., :3] = wp[WL]; rgba[..., 3] = np.where(WL > 0, 220, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "wetlands", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "wetlands", "name": "Wetlands & floodplains", "kind": "imagery",
+                   "url": "tiles/wetlands/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[n, "#%02x%02x%02x" % WETLAND_COLORS[i]] for i, n in enumerate(WETLANDS) if i]})
+    # ---- runoff
+    RO = sphere.cube_to_equirect(np.load(S6 / "runoff.npy"), width)
+    RSTOPS = [(0, (235, 220, 190)), (50, (225, 200, 140)), (150, (190, 215, 150)), (400, (110, 190, 170)),
+              (800, (50, 140, 200)), (1500, (30, 70, 180)), (3000, (60, 20, 130))]
+    rgba = np.zeros(RO.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp_abs(RO, RSTOPS); rgba[..., 3] = np.where(land, 225, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "runoff", MAX_Z, fmt="png")
+    np.clip(np.round(RO[::f, ::f]), 0, 32767).astype("<i2").tofile(out / "inspect" / "runoff.i16")
+    insp["runoff"] = {"url": "inspect/runoff.i16", "type": "int16", **grid, "unit": "mm/yr", "label": "Runoff"}
+    layers.append({"id": "runoff", "name": "Runoff (precipitation minus evaporation)", "kind": "imagery",
+                   "url": "tiles/runoff/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False, "alpha": 0.85,
+                   "legend": [[f"{v} mm/yr", "#%02x%02x%02x" % c] for v, c in RSTOPS]})
+    del RO
+    # ---- drainage basins: big ocean basins in distinct colours, inland basins hatched
+    BA = sphere.cube_to_equirect_nearest(np.load(S6 / "basin.npy"), width)
+    EN = sphere.cube_to_equirect_nearest(np.load(S6 / "endorheic.npy"), width)
+    ids, inv, cnt = np.unique(BA, return_inverse=True, return_counts=True)
+    inv = inv.reshape(BA.shape)
+    pal = _palette(len(ids), seed=11).astype(np.uint8)
+    rgba = np.zeros(BA.shape + (4,), np.uint8)
+    rgba[..., :3] = pal[inv]
+    big = cnt[inv] > 400
+    rgba[..., 3] = np.where(land & big, 150, np.where(land, 60, 0))
+    yy, xx = np.indices(BA.shape)
+    hatch = ((xx + yy) // 3) % 4 == 0
+    rgba[EN & land] = (150, 120, 90, 150)
+    rgba[EN & land & hatch] = (90, 60, 40, 220)
+    edge = (BA != np.roll(BA, 1, 0)) | (BA != np.roll(BA, 1, 1))
+    rgba[edge & land] = (40, 40, 40, 230)
+    tiles.write_pyramid(rgba, out / "tiles" / "basins", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "basins", "name": "Drainage basins & divides", "kind": "imagery",
+                   "url": "tiles/basins/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["Drainage divide", "#282828"], ["Inland (endorheic) basin", "#967855"]]})
+    EN[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "endorheic.u8")
+    insp["endorheic"] = {"url": "inspect/endorheic.u8", "type": "uint8", **grid, "label": "Drains to",
+                         "labels": ["the sea", "an inland basin (endorheic)"]}
+    del BA, EN, rgba, inv, big, yy, xx, hatch, edge
+    # ---- inspect: lakes, wetlands, rivers (largest river within the ~20 km block)
+    ndi.maximum_filter(LT, size=f)[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "lake_type.u8")
+    insp["lake_type"] = {"url": "inspect/lake_type.u8", "type": "uint8", **grid, "label": "Lake",
+                         "labels": LAKE_TYPES}
+    WL[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "wetland.u8")
+    insp["wetland"] = {"url": "inspect/wetland.u8", "type": "uint8", **grid, "label": "Wetland",
+                       "labels": WETLANDS}
+    Qc = np.load(S6 / "discharge_m3s.npy"); Rg = np.load(S6 / "regime.npy")
+    Qe = sphere.cube_to_equirect_nearest(np.where(Rg > 0, Qc, 0).astype(np.float32), width)
+    Qb = Qe.reshape(iw // 2, f, iw, f).max(axis=(1, 3))
+    np.round(np.log10(Qb + 1) * 1000).astype("<i2").tofile(out / "inspect" / "river_q.i16")
+    insp["river_q"] = {"url": "inspect/river_q.i16", "type": "int16", **grid, "label": "River discharge (largest nearby)",
+                       "unit": "m³/s", "log": True}
+    Re = sphere.cube_to_equirect_nearest(Rg, width)
+    ndi.maximum_filter(Re, size=f)[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "regime.u8")
+    insp["regime"] = {"url": "inspect/regime.u8", "type": "uint8", **grid, "label": "River regime",
+                      "labels": REGIMES}
+    del Qe, Qb, Re, Qc, Rg
+    # ---- deep-zoom water tiles (z = MAX_Z only): lake level (RG) + class (B)
+    #   B: 1..15 lake type, 32 + wetland class
+    v = np.clip(np.round(np.nan_to_num(lv, nan=-32768.0)) + 32768, 0, 65535).astype(np.uint32)
+    wt = np.zeros(lv.shape + (3,), np.uint8)
+    wt[..., 0] = v >> 8; wt[..., 1] = v & 255
+    wt[..., 2] = np.where(LT > 0, LT, np.where(WL > 0, 32 + WL, 0))
+    zx = 2 ** MAX_Z
+    nonempty = []
+    for y in range(zx):
+        for x in range(2 * zx):
+            t = wt[y * tiles.TILE:(y + 1) * tiles.TILE, x * tiles.TILE:(x + 1) * tiles.TILE]
+            if not t[..., 2].any():
+                continue
+            pth = out / "tiles" / "water" / str(MAX_Z) / str(x) / f"{y}.png"
+            pth.parent.mkdir(parents=True, exist_ok=True)
+            Image.fromarray(t).save(pth, optimize=True)
+            nonempty.append(y * 2 * zx + x)
+    del wt, v, LT, WL, lv
+    # ---- river chunks + water features
+    names = rv_mod.write_chunks(rv, out / "rivers")
+    shutil.copy(S6 / "features.json", out / "features.json")
+    shutil.copy(S6 / "lakes.json", out / "lakes.json")
+    man = {"rivers": {"url": "rivers/{c}.bin", "chunkDeg": rv_mod.CHUNK_DEG, "chunks": names},
+           "water": {"url": "tiles/water/{z}/{x}/{y}.png", "z": MAX_Z, "tiles": nonempty},
+           "features": "features.json"}
+    return layers, insp, man
+
+
 def export(out, planet):
     from .stages.s01_tectonics import BOUNDARY_TYPES, PROVINCES
     t0 = time.time()
@@ -340,7 +480,7 @@ def export(out, planet):
 
     def latest(name):
         """The newest stage output of this name (later stages refine earlier ones)."""
-        for st in ("s05", "s04", "s03", "s02", "s01"):
+        for st in ("s06", "s05", "s04", "s03", "s02", "s01"):
             if (ST / st / name).exists():
                 return ST / st / name
         raise FileNotFoundError(name)
@@ -348,6 +488,16 @@ def export(out, planet):
     width = tiles.TILE * 2 * 2**MAX_Z
     elev = sphere.cube_to_equirect(elev_c, width)
     land = elev > 0
+    hyd = (ST / "s06" / "ocean.npy").exists()
+    if hyd:
+        ocean_e = sphere.cube_to_equirect_nearest(np.load(ST / "s06" / "ocean.npy"), width)
+        land = ~ocean_e
+        lake_lv = sphere.cube_to_equirect_nearest(np.load(ST / "s06" / "lake_level.npy"), width)
+        lake_e = np.isfinite(lake_lv)
+        elev_vis = np.where(lake_e, lake_lv, elev)
+        del ocean_e
+    else:
+        lake_e = np.zeros(land.shape, bool); elev_vis = elev
     plate = sphere.cube_to_equirect_nearest(np.load(S1 / "plate.npy"), width)
     prov = sphere.cube_to_equirect_nearest(np.load(S / "province.npy"), width)
     bnd = sphere.cube_to_equirect_nearest(np.load(S / "boundary.npy"), width)
@@ -359,8 +509,13 @@ def export(out, planet):
     if out.exists():
         shutil.rmtree(out)
     (out / "tiles").mkdir(parents=True)
-    relief = tiles.render_relief(elev, land, planet.radius_km, ice, temp=temp)
-    tiles.write_pyramid(relief, out / "tiles" / "relief", MAX_Z, fmt="jpg")
+    relief = tiles.render_relief(elev_vis, land & ~lake_e, planet.radius_km, ice, temp=temp)
+    river_overlay = None
+    if hyd:
+        relief[lake_e & (ice == 0)] = tiles.WATER
+        river_overlay = make_river_overlay(planet.radius_km * 1000, ST)
+    tiles.write_pyramid(relief, out / "tiles" / "relief", MAX_Z, fmt="jpg", overlay=river_overlay)
+    del relief, elev_vis
     tiles.write_float_pyramid(elev, out / "tiles" / "elevation", MAX_Z, tiles.encode_elevation_rg16,
                               aux=tiles.encode_ice_temp(ice, temp))
 
@@ -399,6 +554,10 @@ def export(out, planet):
     climate_inspect.update(erosion_inspect)
     s5_layers, s5_inspect = export_stage5(out, width, land, latest)
     climate_layers = s5_layers + climate_layers
+    hyd_layers, hyd_inspect, hyd_manifest = export_hydrology(out, width, elev, land, planet.radius_km * 1000, ST)
+    if hyd_layers:
+        climate_layers = hyd_layers + [l for l in climate_layers if l["id"] != "drainage"]
+    climate_inspect.update(hyd_inspect)
     climate_inspect.update(s5_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
@@ -426,7 +585,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -473,6 +632,7 @@ def export(out, planet):
             "boundary": {"url": "inspect/boundary.u8", "type": "uint8", **grid, "labels": BOUNDARY_TYPES},
             **climate_inspect,
         },
+        **hyd_manifest,
         "monthly": ({"url": "inspect/monthly.i16", "nlat": 180, "nlon": 360, "lapse_K_km": 7.5}
                     if (out / "inspect" / "monthly.i16").exists() else None),
         "plates": "plates.json",
@@ -489,6 +649,7 @@ STAGE_MODULES = [
     ("rough climate & glacial history", s03_glacial),
     ("erosion & coasts", s04_erosion),
     ("final climate", s05_climate),
+    ("hydrology", s06_hydrology),
 ]
 
 
@@ -496,7 +657,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5",
+    ap.add_argument("--stages", default="1,2,3,4,5,6",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path

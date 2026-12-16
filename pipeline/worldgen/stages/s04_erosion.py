@@ -83,11 +83,18 @@ def run(n: int = 2048, iters: int = 26) -> dict:
     kd = np.where(land, 0.015, 0.0)
     floor = np.where(land, 1.0, -1e9)
 
+    # random flat-fill steps: rivers crossing filled flats take wandering,
+    # branching first-passage paths instead of ruler-straight parallel lines
+    rng_f = np.random.default_rng(planet.seed + 44)
+    wn_ = np.stack([ndi.gaussian_filter(rng_f.standard_normal((n, n)), 3) for _ in range(6)]).reshape(-1)
+    eps_f = np.exp(rng_f.standard_normal(N_ := h.size) + 2.5 * wn_ / wn_.std())
+    eps_f = (0.02 * eps_f / np.median(eps_f)).astype(np.float32)
+    del wn_, N_
     A = None
     A_crit = 3.0 * float(np.median(cell_m2)) * 0.6       # channels start at ~3 wet cells
     for it in range(iters):
         if it % 8 == 0:
-            hf = erosion.priority_flood(h, sea, pad, n, 0.02)
+            hf = erosion.priority_flood_w(h, sea, pad, n, eps_f)
             filled = (hf - h) > 0.5
             h = np.where(land, hf, h)
             log(f"iter {it}: filled {filled.sum()} cells")
@@ -97,7 +104,7 @@ def run(n: int = 2048, iters: int = 26) -> dict:
         h = erosion.spl_implicit(h, stack, rec, dist * dx_m, A, Kdt, 0.55, floor, A_crit)
         h = erosion.diffuse(h, land, pad, n, kd)
     log(f"fluvial erosion: {iters} iterations")
-    hf = erosion.priority_flood(h, sea, pad, n, 0.02)
+    hf = erosion.priority_flood_w(h, sea, pad, n, eps_f)
     h = np.where(land, hf, h)
     rec, dist = erosion.receivers(h, sea, pad, n)
     stack = erosion.stack_order(rec)

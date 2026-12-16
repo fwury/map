@@ -135,6 +135,14 @@ def run(n: int = 2048) -> dict:
     log("downscaled monthly fields")
     T_ann = T_sum / 12
     P_ann = P_months.sum(0)
+    # compress the wet extremes: orographic hot spots of the coarse moisture model
+    # reached 10-28 m/yr over whole ranges; Earth's wettest places get ~12 m/yr and
+    # wet ranges typically 3-6 m/yr. Logarithmic above 2.5 m/yr (5 -> 4.2, 10 -> 6.1 m).
+    PK = 2500.0
+    P_new = np.where(P_ann > PK, PK + PK * np.log1p(np.maximum(P_ann - PK, 0) / PK), P_ann)
+    P_months *= (P_new / np.maximum(P_ann, 1e-3))[None]
+    P_ann = P_months.sum(0)
+    del P_new
     kcls = climate2.koppen(T_months.astype(np.float32), P_months, lat6)
     kcls = np.where(land, kcls, 0).astype(np.uint8)
     kcls = np.where(land & ((ice == 1) | (ice == 2)), climate2.KOPPEN.index("EF"), kcls).astype(np.uint8)

@@ -2,7 +2,7 @@ import {
   Cartesian2, Color, Ellipsoid, EllipsoidTerrainProvider, GeographicProjection, GeographicTilingScheme,
   ImageryLayer, Math as CMath, Rectangle, ScreenSpaceEventHandler, ScreenSpaceEventType,
   SingleTileImageryProvider, UrlTemplateImageryProvider, Viewer, Cartographic, Cartesian3,
-  CustomDataSource, LabelStyle, PolylineArrowMaterialProperty,
+  CustomDataSource, LabelStyle, PolylineArrowMaterialProperty, DistanceDisplayCondition,
 } from "cesium";
 import { makeGraticule } from "./graticule";
 import { Notes } from "./notes";
@@ -26,7 +26,7 @@ async function main() {
   const tilingScheme = new GeographicTilingScheme({ ellipsoid });
 
   const terrainSpec = manifest.layers.find((l) => l.kind === "terrain");
-  const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R, terrainSpec.lakes) : undefined;
+  const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R, terrainSpec.lakes, manifest.water, manifest.rivers) : undefined;
   const terrain = terrainSpec ? makeTerrain(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, tilingScheme, pool) : undefined;
   const detailMax = terrainSpec?.detailMaxZoom ?? 13;
   const flat = new EllipsoidTerrainProvider({ ellipsoid });
@@ -119,6 +119,47 @@ async function main() {
       scene.requestRender();
     });
     op.addEventListener("input", () => { layer.alpha = +op.value; scene.requestRender(); });
+    layerBox.appendChild(row);
+  }
+
+  // ---- water features (Stage 6): waterfalls, springs, oases, deltas ... --------
+  if (manifest.features) {
+    const KIND: Record<string, [string, string]> = {
+      "waterfall": ["#1f5fd1", "Waterfall"], "cataract": ["#3a86c8", "Cataract / rapids"],
+      "karst spring": ["#11a39b", "Karst spring"], "sinking river": ["#7c6bb0", "Sinking river (karst)"],
+      "oasis": ["#2e9e3e", "Oasis"], "hot springs": ["#d9534f", "Hot springs / geysers"],
+      "delta": ["#a0703c", "Delta (apex)"], "inland delta": ["#c49a3a", "Inland delta"],
+    };
+    const fs = new CustomDataSource("water-features");
+    fs.show = false;
+    viewer.dataSources.add(fs);
+    const feats: any[] = await (await fetch(DATA + manifest.features)).json();
+    for (const f of feats) {
+      const k = KIND[f.kind];
+      if (!k) continue;
+      const bits = [k[1]];
+      if (f.drop_m) bits.push(`~${f.drop_m} m drop`);
+      if (f.Q != null) bits.push(`${Number(f.Q).toLocaleString()} m³/s`);
+      if (f.channels) bits.push(`${f.channels} channels`);
+      fs.entities.add({
+        position: Cartesian3.fromDegrees(f.lon, f.lat),
+        point: { pixelSize: 7, color: Color.fromCssColorString(k[0]), outlineColor: Color.WHITE, outlineWidth: 1.5,
+                 disableDepthTestDistance: Number.POSITIVE_INFINITY },
+        label: { text: bits.join(" · "), font: "11px system-ui, sans-serif", fillColor: Color.WHITE,
+                 outlineColor: Color.BLACK, outlineWidth: 3, style: LabelStyle.FILL_AND_OUTLINE,
+                 pixelOffset: new Cartesian2(0, -12), distanceDisplayCondition: new DistanceDisplayCondition(0, 9e5),
+                 disableDepthTestDistance: Number.POSITIVE_INFINITY },
+      });
+    }
+    const row = document.createElement("div");
+    row.className = "layer";
+    row.innerHTML = `<label><input type="checkbox"/> Water features (waterfalls, springs, oases, deltas)</label>`;
+    const lg = document.createElement("div");
+    lg.className = "legend"; lg.hidden = true;
+    lg.innerHTML = Object.values(KIND).map(([c, n]) => `<span><i style="background:${c}"></i>${n}</span>`).join("");
+    row.appendChild(lg);
+    const cb = row.querySelector("input")!;
+    cb.addEventListener("change", () => { fs.show = cb.checked; lg.hidden = !cb.checked; scene.requestRender(); });
     layerBox.appendChild(row);
   }
 
@@ -324,7 +365,10 @@ async function main() {
         // generic labelled fields (climate, glacial history, ...)
         ...Object.entries(grids).filter(([, g]) => g.spec.label).map(([k, g]) => {
           const v = nearest(k, ll.lat, ll.lon)!;
-          const txt = g.spec.labels ? g.spec.labels[v] : `${v.toLocaleString()} ${g.spec.unit ?? ""}`;
+          const val = g.spec.log ? Math.pow(10, v / 1000) - 1 : v;
+          if (g.spec.log && val < 0.5) return [g.spec.label, "none"] as [string, string];
+          const shown = g.spec.log ? Number(val.toPrecision(val < 10 ? 2 : 3)) : val;
+          const txt = g.spec.labels ? g.spec.labels[v] : `${shown.toLocaleString()} ${g.spec.unit ?? ""}`;
           return [g.spec.label, txt] as [string, string];
         }).filter(([, t]) => t !== "none"),
         ["Latitude zone", z],

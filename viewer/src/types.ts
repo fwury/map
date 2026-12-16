@@ -15,7 +15,7 @@ export interface LayerSpec {
   legend?: [string, string][];
 }
 
-export interface GridSpec { url: string; width: number; height: number; type: string; labels?: string[]; label?: string; unit?: string; nodata?: number }
+export interface GridSpec { url: string; width: number; height: number; type: string; labels?: string[]; label?: string; unit?: string; nodata?: number; log?: boolean }
 
 export interface Manifest {
   build: string;
@@ -38,5 +38,9 @@ export interface Manifest {
   plates?: string;
   notes: string | null;
   /** 1-degree monthly climate: 12 x nlat x nlon temperature (0.1 C, sea level), then precipitation (mm) */
+  /** Stage 6: lake-level/water-class tiles (z only) and river vector chunks */
+  water?: { url: string; z: number; tiles: number[] } | null;
+  rivers?: { url: string; chunkDeg: number; chunks: string[] } | null;
+  features?: string | null;
   monthly?: { url: string; nlat: number; nlon: number; lapse_K_km: number } | null;
 }
