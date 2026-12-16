@@ -291,7 +291,7 @@ def run(n: int = 2048) -> dict:
     # author-drawn masks override the coastline exactly (relief stays procedural)
     from .. import masks
     lon_deg = np.degrees(np.arctan2(pts[:, 1], pts[:, 0]))
-    mask_w, mask_sd, mask_rough = masks.apply(lat_deg, lon_deg, R)
+    mask_w, mask_sd, mask_rough, mask_keep = masks.apply(lat_deg, lon_deg, R)
     mask_sd = (mask_sd + 16.0 * detail).astype(np.float32)   # few-km fractal wiggle on drawn coasts
     sub = mask_rough > 0
     if sub.any():   # coarse drawings: fractal coast noise (headlands, coves, nearshore islets)
@@ -299,7 +299,10 @@ def run(n: int = 2048) -> dict:
         mask_sd[sub] += (2.2 * mask_rough[sub] * cn).astype(np.float32)
     if mask_w.any():
         cont_t = np.clip(mask_sd / 300.0, -1.2, 1.0)          # ~66 km to the shelf edge
-        f = (f * (1 - mask_w) + (thr + cont_t) * mask_w).astype(np.float32)
+        tgt = thr + cont_t
+        kd = mask_keep & (mask_sd < 0)                         # keep generated sea depth
+        tgt[kd] = np.maximum(np.minimum(f[kd], thr - 0.03), np.minimum(tgt[kd], thr - 0.03))
+        f = (f * (1 - mask_w) + tgt * mask_w).astype(np.float32)
         log(f"author masks: {float((mask_w > 0.5).mean()) * 100:.2f}% of cells")
     cont = f - thr                      # >0 land, continental crust extends a bit below
     crust_c = (cont > -0.22).astype(np.float32)   # continental crust incl. shelves

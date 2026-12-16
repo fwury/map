@@ -79,14 +79,17 @@ def _load(cfg):
 def apply(lat_deg: np.ndarray, lon_deg: np.ndarray, radius_km: float):
     """Returns (weight, signed_distance_km, roughen_km) at the given points (0 weight
     outside all masks). signed distance: + on land, - at sea. roughen_km: amplitude of
-    fractal coast noise the caller adds (for masks drawn on coarse screenshots)."""
+    fractal coast noise the caller adds (for masks drawn on coarse screenshots).
+    keep: the mask's sea keeps the generator's depth (only forced below sea level, with
+    a shelf around the mask's land), so edits leave no seams in the sea floor."""
     path = WORLD / "landmass" / "masks.yaml"
     n = len(lat_deg)
     weight = np.zeros(n, np.float32)
     sd_km = np.zeros(n, np.float32)
     rough = np.zeros(n, np.float32)
+    keep = np.zeros(n, bool)
     if not path.exists():
-        return weight, sd_km, rough
+        return weight, sd_km, rough, keep
     for cfg in yaml.safe_load(path.read_text()) or []:
         sd, wgt = _load(cfg)
         h, w = sd.shape
@@ -105,4 +108,5 @@ def apply(lat_deg: np.ndarray, lon_deg: np.ndarray, radius_km: float):
         weight[idx] = wi[take]
         sd_km[idx] = si[take]
         rough[idx] = float(cfg.get("roughen_km", 0.0))
-    return weight, sd_km, rough
+        keep[idx] = cfg.get("sea", "") == "keep_depth"
+    return weight, sd_km, rough, keep
