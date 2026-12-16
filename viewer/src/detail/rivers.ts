@@ -707,6 +707,9 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
           along -= dv[0] * lam * g; off += dv[1] * lam * g / Math.max(tp, 1e-6);   // phase runs upstream
         }
         if (along !== 0) axisAt(a0v + along, a0);
+        // stay within the valley the relief carved along the traced course
+        const Lc = Math.max(2500, 0.6 * lerp(L.fpw, k, t) * 1000, 3 * wq);
+        off = Lc * Math.tanh(off / Lc);
         pts.push(mkPoint(a0, off * tp)); ptsBase.push(bx0, by0);
       }
       if (oxOk.size > 8) drawOxbows(R, M, oxOk, pts, seed, pxM, toPx, toPy);

@@ -441,6 +441,9 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
         }
       }
       lake[j * nx + i] = lv;
+      // a river channel continuing under a lake flattens the relief along its path; that
+      // must not lift the drowned floor into a string of islets
+      if (lv > -1e8 && damp && damp[j * nx + i] < 0.99 && (lfr[j * nx + i] > 0.5)) out[j * nx + i] = Math.min(out[j * nx + i], lv - 1);
       if (lv > -1e8) {
         // shoreline displacement: large lakes get bays, peninsulas and islands in their
         // shallows (warped multi-scale noise); small lakes stay simple.  The offset is an
@@ -522,7 +525,7 @@ function isLake(lm: { w: number; h: number; d: Uint8Array }, lon: number, lat: n
 const PLAYA = 10;                                  // dry salt pan class: no water level
 const WET_POND = [0, 0.0, 0.03, 0.12, 0.12, 0.08, 0.22, 0.12, 0.1, 0, 0.02, 0.03];
 const WET_TINT: [number, number, number, number][] = [
-  [0, 0, 0, 0], [176, 222, 186, 0.25], [120, 178, 130, 0.45], [170, 208, 168, 0.4], [196, 196, 168, 0.4],
+  [0, 0, 0, 0], [176, 222, 186, 0], [120, 178, 130, 0.45], [170, 208, 168, 0.4], [196, 196, 168, 0.4],
   [188, 206, 170, 0.35], [200, 205, 190, 0.35], [150, 205, 175, 0.4], [205, 215, 200, 0.4], [238, 234, 222, 0],
   [110, 165, 125, 0.5], [150, 205, 170, 0.4],
 ];
