@@ -157,6 +157,19 @@ function vnoise(t: number, seed: number) {
   const u = f * f * (3 - 2 * f);
   return hash2(i, seed) * (1 - u) + hash2(i + 1, seed) * u;
 }
+/** smooth 2D value noise in [0, 1] */
+function vnoise2(x: number, y: number, seed: number) {
+  const i = Math.floor(x), j = Math.floor(y), fx = x - i, fy = y - j;
+  const u = fx * fx * (3 - 2 * fx), v = fy * fy * (3 - 2 * fy);
+  const h = (a: number, b: number) => hash(Math.imul(a | 0, 73856093) ^ Math.imul(b | 0, 19349663) ^ Math.imul(seed, 83492791));
+  const a = h(i, j), b = h(i + 1, j), c = h(i, j + 1), d = h(i + 1, j + 1);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+/** domain-warped fbm in about [0, 1]: irregular blobs with no preferred shape */
+function fbm2(x: number, y: number, seed: number) {
+  const wx = x + 0.9 * (vnoise2(x * 0.6, y * 0.6, seed + 101) - 0.5), wy = y + 0.9 * (vnoise2(x * 0.6 + 7, y * 0.6, seed + 103) - 0.5);
+  return 0.55 * vnoise2(wx, wy, seed) + 0.3 * vnoise2(2.1 * wx + 3, 2.1 * wy, seed + 1) + 0.15 * vnoise2(4.3 * wx, 4.3 * wy + 5, seed + 2);
+}
 const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
 
 // ---------------------------------------------------------------- channel planform
@@ -170,6 +183,64 @@ function cnoise(t: number, seed: number) {
  *  against each other, so bend size and spacing vary irregularly with no repeat */
 const WANDER = [12000, 5200, 2300, 1000, 450, 200, 90];
 const BEND = [[0.5, 1.0], [0.74, 0.85], [1.05, 0.6], [1.47, 0.32], [2.2, 0.12]];
+/** Meander loops.  The channel direction (relative to the valley) is integrated along
+ *  its own length, so bends can double back into loops and near cut-offs.  To stay
+ *  identical in every tile, each line is cut into stretches of ~5 wavelengths with ends
+ *  on the axis (line ends + evenly spaced phases); a stretch is integrated, scaled to its
+ *  chord and sheared back onto the axis with a smooth correction (angles at the ends are
+ *  kept, so stretches join without kinks).  Output: (along, across) deviation in
+ *  wavelengths at phase p. */
+const LOOP_N = 48;                       // integration steps per wavelength
+type Stretch = { key: string; p0: number; p1: number; X: Float64Array; Y: Float64Array };
+let lastStretch: Stretch | null = null;
+function loopDev(L: Line, p: number, seed: number, out: number[]) {
+  const n = L.ph.length;
+  const pA = L.ph[0], pB = L.ph[n - 1];                  // phase falls downstream
+  const len = Math.abs(pA - pB);
+  if (len < 0.3) { out[0] = 0; out[1] = 0; return; }
+  const nA = Math.max(1, Math.round(len / 5)), seg = len / nA, dir = pB < pA ? -1 : 1;
+  const m = Math.min(nA - 1, Math.max(0, Math.floor(Math.abs(p - pA) / seg)));
+  const p0 = pA + dir * m * seg, p1 = pA + dir * (m + 1) * seg;
+  const key = L.rid + ":" + pA + ":" + m;
+  let S = lastStretch;
+  if (!S || S.key !== key) {
+    const N = Math.max(8, Math.ceil(seg * LOOP_N));
+    const X = new Float64Array(N + 1), Y = new Float64Array(N + 1), TH = new Float64Array(N + 1);
+    let kk = 0;
+    for (let i = 0; i <= N; i++) {                        // direction angle along the stretch
+      const pp = p0 + (p1 - p0) * i / N;
+      while (kk < n - 2 && (pp - L.ph[kk + 1]) * dir > 0) kk++;
+      const pa = L.ph[kk], pb = L.ph[kk + 1];
+      const tt = pa === pb ? 0 : Math.min(1, Math.max(0, (pp - pa) / (pb - pa)));
+      const th = (L.th[kk] + (L.th[kk + 1] - L.th[kk]) * tt) * Math.PI / 180;
+      const pw = pp + 0.3 * cnoise(pp / 2.5, seed + 3);
+      let y = 0;
+      for (let j = 0; j < BEND.length; j++) {
+        const fj = BEND[j][0] * (0.9 + 0.2 * hash2(j, seed + 50));
+        y += BEND[j][1] * Math.sin(2 * Math.PI * fj * pw + 6.2832 * hash2(j, seed + 40));
+      }
+      const env = Math.min(1.35, Math.max(0.15, 0.6 + 0.6 * cnoise(pp / 6, seed + 9)));
+      const raw = 1.05 * th * env * y / 1.6;
+      TH[i] = 2.2 * Math.tanh(raw / 2.2);
+    }
+    const ds = seg / N;
+    for (let i = 1; i <= N; i++) {
+      const a = 0.5 * (TH[i - 1] + TH[i]);
+      X[i] = X[i - 1] + Math.cos(a) * ds; Y[i] = Y[i - 1] + Math.sin(a) * ds;
+    }
+    const sc = seg / Math.max(X[N], 0.2 * seg), yE = Y[N] * sc;
+    for (let i = 0; i <= N; i++) {
+      const u = i / N, sm = u * u * u * (10 - 15 * u + 6 * u * u);   // C2 smoothstep: end angles kept
+      X[i] = X[i] * sc - u * seg; Y[i] = Y[i] * sc - yE * sm;
+    }
+    S = lastStretch = { key, p0, p1, X, Y };
+  }
+  const N = S.X.length - 1;
+  const f = Math.min(N, Math.max(0, (p - S.p0) / (S.p1 - S.p0) * N)), i0 = Math.min(N - 1, Math.floor(f)), w = f - i0;
+  out[0] = S.X[i0] + (S.X[i0 + 1] - S.X[i0]) * w;
+  out[1] = S.Y[i0] + (S.Y[i0 + 1] - S.Y[i0]) * w;
+}
+
 /** lateral offset of the channel from the smoothed valley axis, in wavelengths,
  *  at meander phase p (wavelengths, continuous along the river) */
 function bendOffset(p: number, th: number, seed: number) {
@@ -191,10 +262,11 @@ export type Raster = {
   bar: Float32Array;       // sand / gravel bars and dry beds 0..1
   isl: Float32Array;       // vegetated river islands 0..1
   fp: Float32Array;        // floodplain belt 0..1
+  fpe: Float32Array;       // normalised distance to the floodplain edge (<1 inside)
   foam: Float32Array;      // white water 0..1
 };
 
-type CP = { x: number; y: number; s: number; w: number; br: number; an: number; cf: number; sl: number; imp: number };
+type CP = { x: number; y: number; s: number; u: number; w: number; br: number; an: number; cf: number; sl: number; imp: number };
 type AxisPt = { x: number; y: number; nx: number; ny: number; k: number; t: number };
 
 /**
@@ -205,13 +277,13 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
   pxM: number, _slopeAt: (lon: number, lat: number) => number): Promise<Raster | null> {
   const qv = visibleQ(level);
   const dl = span / (M - 2);
-  const marginDeg = Math.max(span * 0.08, 0.16);
+  const marginDeg = Math.max(span * 0.08, 0.22);
   const lines = await linesIn(lon0 - marginDeg, lon0 + span + marginDeg, lat0 - span - marginDeg, lat0 + marginDeg);
   if (!lines.length) return null;
   const MM = M * M;
   const R: Raster = {
     cov: new Float32Array(MM), eph: new Uint8Array(MM), damp: new Float32Array(MM).fill(1),
-    bar: new Float32Array(MM), isl: new Float32Array(MM), fp: new Float32Array(MM), foam: new Float32Array(MM),
+    bar: new Float32Array(MM), isl: new Float32Array(MM), fp: new Float32Array(MM), fpe: new Float32Array(MM).fill(9), foam: new Float32Array(MM),
   };
   const latC = lat0 - span / 2;
   const cosC = Math.max(0.05, Math.cos(latC * Math.PI / 180));
@@ -267,13 +339,13 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       const nx = vnx[lo] + (vnx[hi] - vnx[lo]) * t, ny = vny[lo] + (vny[hi] - vny[lo]) * t, nl = Math.hypot(nx, ny) || 1;
       o.nx = nx / nl; o.ny = ny / nl; o.k = lo; o.t = t;
     };
-    const widthAt = (k: number, t: number, s: number) => {
+    const widthAt = (k: number, t: number, u: number, s: number) => {
       const q = lerp(L.q, k, t);
       let w = width_m(q);
       const an = lerp(L.an, k, t), cf = lerp(L.cf, k, t);
       // pools and narrows; lake-like broads on big gentle rivers; narrows in gorges
-      w *= (0.72 + 0.56 * vnoise(s / (7 * w), seed + 3)) * (1 - 0.4 * cf) * (1 + 0.5 * an);
-      const broad = Math.max(0, vnoise(s / (90 * w), seed + 7) - 0.82) / 0.18;
+      w *= (0.72 + 0.56 * vnoise(u / 7, seed + 3)) * (1 - 0.4 * cf) * (1 + 0.5 * an);
+      const broad = Math.max(0, vnoise(u / 90, seed + 7) - 0.82) / 0.18;
       w *= 1 + 3.5 * broad * broad * an;
       if (estu) { const Lc = 60 * w; w *= Math.exp(Math.max(0, Math.min(4, (4 * Lc - s) / Lc))); }
       return w;
@@ -282,7 +354,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       const k = o.k, t = o.t;
       const s = lerp(L.s, k, t) * 1000;
       return {
-        x: o.x + o.nx * oy, y: o.y + o.ny * oy, s, w: widthAt(k, t, s),
+        x: o.x + o.nx * oy, y: o.y + o.ny * oy, s, u: 11 * lerp(L.ph, k, t), w: widthAt(k, t, 11 * lerp(L.ph, k, t), s),
         br: lerp(L.br, k, t), an: lerp(L.an, k, t), cf: lerp(L.cf, k, t), sl: lerp(L.sl, k, t),
         imp: importance(lerp(L.q, k, t), lerp(L.a, k, t)),
       };
@@ -296,24 +368,26 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       // meander phase (so they do not jump at confluences); a broad, fixed-scale wander
       // in metres gives curvature at valley scale too.  The offset tapers to zero at
       // both ends so mouths and outlets stay put.
-      const lamR = 11 * width_m(L.q[n - 1]);
+      const lamR = Math.min(11 * width_m(L.q[n - 1]), 6000);
       const sEnd = L.s[n - 1] * 1000, sBeg = L.s[0] * 1000;
       const bends = !isDist && !eph;
-      const step = Math.max(pxM * 0.7, Math.min(Wref * 0.5, 11 * Wref / 30), 1);
+      const step = Math.max(pxM * 0.7, Math.min(Wref * 0.4, 11 * Wref / 60), 1);
       const nSeg = Math.min(30000, Math.max(2, Math.ceil((av[kb] - av[ka]) / step)));
       const bstride = Math.max(1, Math.round(3 * pxM / step));
+      const dv = [0, 0];
       const belt: ({ x: number; y: number; b: number; f: number; tint: boolean } | null)[] = [];
       for (let i = 0; i <= nSeg; i++) {
-        axisAt(av[ka] + (av[kb] - av[ka]) * i / nSeg, a0);
+        const a0v = av[ka] + (av[kb] - av[ka]) * i / nSeg;
+        axisAt(a0v, a0);
         const k = a0.k, t = a0.t;
         const sM = lerp(L.s, k, t) * 1000;
-        const taper = Math.min(1, Math.abs(sEnd - sM) / (3 * lamR), Math.abs(sM - sBeg) / (1.5 * lamR));
+        // taper the offset only at true ends: a mouth (into sea or lake) and a distributary's
+        // apex.  Segments of one river meet at confluences and must not be pinched there.
+        const taper = Math.min(1, L.endRid < 0 ? Math.abs(sEnd - sM) / (3 * lamR) : 1, isDist ? Math.abs(sM - sBeg) / (1.5 * lamR) : 1);
         const tp = taper * taper * (3 - 2 * taper);
         const th = lerp(L.th, k, t);
-        const xr = th * Math.PI / 180, x2 = xr * xr;                 // phase wavelength 11 W max(J0(theta), 0.25)
-        const j0 = 1 - x2 / 4 + x2 * x2 / 64 - x2 * x2 * x2 / 2304 + x2 * x2 * x2 * x2 / 147456;
-        const lam = 11 * width_m(lerp(L.q, k, t)) * Math.max(j0, 0.25);
-        let off = (1.1 * cnoise(sM / (14 * lamR), seed + 20) + 2.4 * cnoise(sM / (40 * lamR), seed + 21)) * lamR * Math.min(1, 0.3 + th / 80);
+        const lam = 12 * width_m(lerp(L.q, k, t));                 // phase wavelength (chord) 12 W
+        let off = (2400 * cnoise(sM / 30000, seed + 20) + 4200 * cnoise(sM / 70000, seed + 21)) * Math.min(1, 0.3 + th / 80);
         // multi-scale wander at fixed scales, so creeks are as irregular as rivers; an
         // octave shows once it spans ~5 px and only where it is longer than ~8 widths
         const wq = width_m(lerp(L.q, k, t)), cf = lerp(L.cf, k, t);
@@ -330,7 +404,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
             const lamv = 11 * wq * Math.max(0.3, 1 - Math.pow(th / 125, 2) * 0.7);
             const beltM = (eph || isDist ? 0 : 0.5 * lamv * Math.pow(th / 110, 1.2)) + wq * (1 + 3.2 * br) * 0.6;
             const fv = 0.35 + 1.3 * clamp01(0.5 + 0.5 * (0.6 * cnoise(sM / 9000, seed + 70) + 0.45 * cnoise(sM / 2600, seed + 71) + 0.3 * cnoise(sM / 900, seed + 73)));
-            const fpH = Math.max(Math.min(0.5 * fpw * fv, 3000 + 12 * wq), beltM + wq, 0.75 * wq);
+            const fpH = Math.max(Math.min(0.5 * fpw * fv, 3000 + 4 * wq, 10000), beltM + wq, 0.75 * wq);
             const sh = 0.3 * (fpH - beltM) * cnoise(sM / 14000, seed + 72);
             const bo = off * tp + sh;
             belt.push({ x: a0.x + a0.nx * bo, y: a0.y + a0.ny * bo, b: beltM, f: fpH, tint: fpw > 3 * wq && !eph });
@@ -338,7 +412,13 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
         }
         // bends fade in once a wavelength spans more than ~6 px (else they read as jaggies)
         const vis = Math.min(1, Math.max(0, (lam / pxM - 6) / 14));
-        if (bends && vis > 0) off += bendOffset(lerp(L.ph, k, t), th, seed) * lam * vis * vis * (3 - 2 * vis);
+        let along = 0;
+        if (bends && vis > 0) {
+          loopDev(L, lerp(L.ph, k, t), seed, dv);
+          const g = vis * vis * (3 - 2 * vis) * tp;
+          along = dv[0] * lam * g; off += dv[1] * lam * g / Math.max(tp, 1e-6);
+          axisAt(a0v + along, a0);
+        }
         pts.push(mkPoint(a0, off * tp));
       }
       for (let i = 0; i + 1 < belt.length; i++) {
@@ -371,6 +451,21 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
     }
     drawChannel(R, M, pts, pxM, qv, toPx, toPy, seed, eph);
   }
+  // floodplain tint: an irregular, lobed edge and patchy interior from world-space
+  // noise, so it reads as low ground following the river, not a drawn border
+  for (let j = 0; j < M; j++) {
+    const lat = lat0 - (j - 0.5) * dl, kx = 111.32 * Math.cos(lat * Math.PI / 180), yk = lat * 110.57;
+    for (let i = 0; i < M; i++) {
+      const o = j * M + i, e = R.fpe[o];
+      if (e > 2.2) continue;
+      const xk = (lon0 + (i - 0.5) * dl) * kx;
+      const n = 0.5 * vnoise2(xk / 7, yk / 7, 901) + 0.3 * vnoise2(xk / 2.2, yk / 2.2, 902) + 0.2 * vnoise2(xk / 0.7, yk / 0.7, 903);
+      const ee = e + 1.5 * (n - 0.5) * Math.min(1, Math.max(0, e + 0.6));
+      const edge = clamp01((1 - ee) * 4);
+      const patch = 0.75 + 0.25 * vnoise2(xk / 1.3, yk / 1.3, 904);
+      R.fp[o] = edge * patch;
+    }
+  }
   return R;
 }
 
@@ -392,7 +487,7 @@ function drawBelt(R: Raster, M: number, ax: number, ay: number, bx: number, by: 
       const dm = clamp01((d - beltPx) / Math.max(fpPx - beltPx, 1));
       const sm = dm * dm * (3 - 2 * dm);
       if (sm < R.damp[o]) R.damp[o] = sm;
-      if (tint) { const c = clamp01(fpPx - d + 0.5); if (c > R.fp[o]) R.fp[o] = c; }
+      if (tint) { const e = (d - beltPx) / Math.max(fpPx - beltPx, 1); if (e < R.fpe[o]) R.fpe[o] = e; }
     }
 }
 
@@ -419,18 +514,32 @@ function drawOxbow(R: Raster, M: number, cx: number, cy: number, r: number, w: n
     }
 }
 
+// per-line scratch: nearest-centreline frame for every pixel near a resolved channel
+let FS = 0;
+let fD = new Float32Array(0), fS = new Float64Array(0), fU = new Float64Array(0), fN = new Float32Array(0), fK = new Int32Array(0), fT = new Float32Array(0);
+let fStamp = new Int32Array(0);
+let stampId = 0;
+
 function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
   toPx: (x: number) => number, toPy: (y: number) => number, seed: number, eph: boolean) {
+  const MM = M * M;
+  if (FS !== MM) {
+    FS = MM; fD = new Float32Array(MM); fS = new Float64Array(MM); fU = new Float64Array(MM); fN = new Float32Array(MM);
+    fK = new Int32Array(MM); fT = new Float32Array(MM); fStamp = new Int32Array(MM);
+  }
+  const stamp = ++stampId;
+  const touched: number[] = [];
   const dashLen = 9 * pxM;
+  // pass 1: thin lines for unresolved reaches; nearest-centreline frame for resolved ones
   for (let k = 0; k < pts.length - 1; k++) {
     const A = pts[k], B = pts[k + 1];
     if (A.imp < qv && B.imp < qv) continue;
     const resolved = A.w / pxM > 1.6;
     if (!resolved && eph && ((A.s / dashLen) % 1 + 1) % 1 > 0.62) continue;
     const ax = toPx(A.x), ay = toPy(A.y), bx = toPx(B.x), by = toPy(B.y);
-    const belt = A.w * (1 + 3.2 * A.br);
+    const belt = Math.max(A.w, B.w) * (1 + 3.2 * Math.max(A.br, B.br));
     const wpxLine = Math.max(A.w / pxM, Math.min(3.2, Math.max(0, 0.9 + 0.45 * Math.log2(Math.max(A.imp, 1e-9) / qv))));
-    const hwB = resolved ? 0.5 * Math.max(eph || A.br > 0.25 ? belt : A.w, A.w) / pxM : 0.5 * wpxLine;
+    const hwB = resolved ? 0.5 * Math.max(eph || A.br > 0.25 ? belt : Math.max(A.w, B.w) * 1.05, A.w) / pxM : 0.5 * wpxLine;
     const RR = hwB + 1.5;
     const x0 = Math.max(0, Math.floor(Math.min(ax, bx) - RR)), x1 = Math.min(M - 1, Math.ceil(Math.max(ax, bx) + RR));
     const y0 = Math.max(0, Math.floor(Math.min(ay, by) - RR)), y1 = Math.min(M - 1, Math.ceil(Math.max(ay, by) + RR));
@@ -445,81 +554,88 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
         const d = Math.hypot(ex, ey);
         if (d > RR) continue;
         const o = j * M + i;
-        if (d < hwB + 1 && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01(d - hwB));
         if (!resolved) {
+          if (d < hwB + 1 && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01(d - hwB));
           const c = clamp01(0.5 * wpxLine + 0.5 - d);
           if (c > R.cov[o]) { R.cov[o] = c; R.eph[o] = eph ? 1 : 0; }
           continue;
         }
-        // channel-form coordinates: along (m from mouth) and across (m, signed)
-        const s = A.s + (B.s - A.s) * t;
-        const nn = (ex * nxv + ey * nyv) * pxM;
-        const w = A.w + (B.w - A.w) * t;
-        const hw = w / 2;
-        let water = 0, bar = 0, isl = 0;
-        const an = A.an, br = A.br;
-        if (eph) {
-          // dry sandy bed with a faint low-water thread
-          const bed = 0.5 * belt;
-          bar = clamp01((bed - Math.abs(nn)) / pxM + 0.5);
-          const th = Math.sin(s / (5 * belt) + hash(seed) * 6) * 0.5 * bed;
-          water = 0.35 * clamp01((0.12 * w - Math.abs(nn - th)) / pxM + 0.5);
-        } else if (br > 0.25) {
-          // braided: gravel bed, threads that split and rejoin
-          const bed = 0.5 * belt;
-          bar = clamp01((bed - Math.abs(nn)) / pxM + 0.5);
-          const nt = 2 + Math.round(3 * br);
-          const tw = Math.max(w * (0.55 / nt + 0.12), pxM * 0.7);
-          for (let q = 0; q < nt; q++) {
-            const lamb = belt * (3 + 4 * hash2(q, seed + 5));
-            const c0 = bed * 0.85 * (Math.sin(2 * Math.PI * s / lamb + 6.28 * hash2(q, seed + 9)) * 0.7
-              + 0.3 * Math.sin(2 * Math.PI * s / (lamb * 2.7) + q));
-            const tq = tw * (0.6 + 0.8 * vnoise(s / (2 * lamb), seed + q));
-            water = Math.max(water, clamp01((tq / 2 - Math.abs(nn - c0)) / pxM + 0.5));
-          }
-          // a few vegetated islands on the wider bars
-          if (br > 0.5) {
-            const Ls2 = belt * 2.5, ii = Math.floor(s / Ls2);
-            if (hash2(ii, seed + 41) < 0.35) {
-              const sc = (ii + 0.5) * Ls2, nc = (hash2(ii, seed + 43) - 0.5) * bed;
-              const e = Math.pow(Math.abs((s - sc) / (0.4 * Ls2)), 1.6) + Math.pow(Math.abs((nn - nc) / (0.22 * bed)), 2);
-              if (e < 1) isl = Math.min(1, (1 - e) * 4);
-            }
-          }
-          water *= 1 - isl;
-        } else {
-          water = clamp01((hw - Math.abs(nn)) / pxM + 0.5);
-          // islands and bars (anabranching rivers, and the odd bar elsewhere)
-          const pIsl = 0.12 + 0.75 * an;
-          const Ls2 = w * (3.5 + 5 * (1 - an)), ii = Math.floor(s / Ls2);
-          if (water > 0 && hash2(ii, seed + 51) < pIsl) {
-            const sc = (ii + 0.2 + 0.6 * hash2(ii, seed + 53)) * Ls2;
-            const ln = Ls2 * (0.35 + 0.4 * hash2(ii, seed + 55));
-            const bw = hw * (0.18 + 0.42 * an * hash2(ii, seed + 57) + 0.1);
-            const nc = (hash2(ii, seed + 59) - 0.5) * hw * 0.9;
-            const e = Math.pow(Math.abs((s - sc) / ln), 1.5) + Math.pow(Math.abs((nn - nc) / bw), 2);
-            if (e < 1) {
-              const v = Math.min(1, (1 - e) * (bw / pxM) * 1.5);
-              if (hash2(ii, seed + 61) < 0.35 + 0.5 * an) isl = v; else bar = v;
-              water *= 1 - v;
-            }
-          }
-          // sand along the low-water margins of big rivers
-          if (an > 0.3 || w / pxM > 6) {
-            const m = (Math.abs(nn) - hw * 0.82) / (hw * 0.18);
-            const sb = vnoise(s / (4 * w), seed + 71);
-            if (m > 0 && m < 1 && sb > 0.62) { const v = Math.min(1, (sb - 0.62) / 0.38 * 2); bar = Math.max(bar, v); water *= 1 - v; }
-          }
+        if (fStamp[o] !== stamp) { fStamp[o] = stamp; fD[o] = Infinity; touched.push(o); }
+        if (d < fD[o]) {
+          fD[o] = d; fK[o] = k; fT[o] = t;
+          fS[o] = A.s + (B.s - A.s) * t; fU[o] = A.u + (B.u - A.u) * t;
+          const endCap = (k === 0 && t <= 0) || (k === pts.length - 2 && t >= 1);
+          const pr = ex * nxv + ey * nyv;
+          fN[o] = (endCap ? (pr < 0 ? -d : d) : pr) * pxM;
         }
-        // white water in steep confined reaches
-        if (water > 0 && A.sl > 0.004 && A.cf > 0.3) {
-          const f = vnoise(s / (3 * w), seed + 81) * vnoise(nn / (0.3 * w) + s / (9 * w), seed + 83);
-          const fo = clamp01(Math.log10(A.sl / 0.004) * 0.8 * (f - 0.25) * 3);
-          if (fo > R.foam[o]) R.foam[o] = fo;
-        }
-        if (water > R.cov[o]) { R.cov[o] = water; R.eph[o] = 0; }
-        if (bar > R.bar[o]) R.bar[o] = bar;
-        if (isl > R.isl[o]) R.isl[o] = isl;
       }
+  }
+  // pass 2: channel form in one coherent (along, across) frame
+  for (const o of touched) {
+    const k = fK[o], t = fT[o], A = pts[k], B = pts[k + 1];
+    const s = fS[o], U = fU[o], nn = fN[o];
+    const w = A.w + (B.w - A.w) * t, hw = w / 2;
+    const br = A.br + (B.br - A.br) * t, an = A.an + (B.an - A.an) * t;
+    const belt = w * (1 + 3.2 * br), bed = 0.5 * belt;
+    const an_ = Math.abs(nn);
+    const reach = eph || br > 0.25 ? Math.max(bed, hw) : hw * 1.05;
+    if (an_ < reach + pxM && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01((an_ - reach) / pxM));
+    let water = 0, bar = 0, isl = 0;
+    if (eph) {
+      // dry sandy bed with a faint, wandering low-water thread
+      bar = clamp01((bed - an_) / pxM + 0.5);
+      const th = (vnoise(U / 12, seed + 7) - 0.5) * bed;
+      water = 0.35 * clamp01((0.12 * w - Math.abs(nn - th)) / pxM + 0.5);
+    } else if (br > 0.25) {
+      // braided belt: the bed is mostly water with many short, irregular bars that come and
+      // go (thresholded noise, only mildly stretched along the flow); the largest, highest
+      // bars carry vegetation (chars).  The bed edge itself is ragged.
+      const inBed = clamp01((bed * (0.85 + 0.3 * vnoise(U / 8, seed + 3)) - an_) / pxM + 0.5);
+      const X = U / (1.6 * (1 + 3.2 * br)), Y = nn / (0.5 * w);
+      const fb = fbm2(X, Y, seed + 13);
+      const thr = 0.62 - 0.1 * br + 0.08 * clamp01(1 - an_ / bed);   // fewer bars mid-bed
+      const soft = Math.max(0.02, 0.6 * pxM / w);
+      const b0 = clamp01((fb - thr) / soft + 0.5);
+      isl = br > 0.35 ? clamp01((fb - thr - 0.09) / soft + 0.5) * clamp01((fbm2(X * 0.5 + 9, Y * 0.5, seed + 19) - 0.55) * 8) : 0;
+      bar = inBed * b0 * (1 - isl);
+      isl *= inBed;
+      water = inBed * (1 - b0);
+    } else {
+      water = clamp01((hw - an_) / pxM + 0.5);
+      if (water > 0) {
+        // islands: irregular noise blobs (2-4x longer than wide) away from the banks; many
+        // on anabranching reaches, rare elsewhere, none on narrow channels
+        if (w / pxM >= 8) {
+          const X = U / 2, Y = nn / (0.6 * w);
+          const fb = fbm2(X, Y, seed + 33);
+          const thr = 0.74 - 0.14 * an;
+          const v = clamp01((fb - thr) / Math.max(0.02, 0.6 * pxM / w) + 0.5) * clamp01((hw * 0.85 - an_) / (0.15 * hw));
+          if (v > 0) {
+            if (fbm2(X * 0.4 + 5, Y * 0.4, seed + 37) < 0.42 + 0.3 * an) { isl = v * clamp01((fb - thr - 0.05) / Math.max(0.02, 0.6 * pxM / w) + 0.5); bar = Math.max(bar, v * (1 - isl)); }
+            else bar = Math.max(bar, v);
+          }
+        }
+        // point and side bars: smooth lenses along the margins
+        if (an > 0.2 || w / pxM > 6) {
+          const side = nn > 0 ? 1 : 0;
+          const sb = 0.65 * vnoise(U / 3 + 31 * side, seed + 71) + 0.35 * vnoise(U / 0.9 + 13 * side, seed + 73);
+          if (sb > 0.62) {
+            const bwm = hw * 0.35 * (sb - 0.62) / 0.38;
+            const v = clamp01((an_ - (hw - bwm)) / pxM + 0.5);
+            bar = Math.max(bar, v);
+          }
+        }
+        water *= 1 - Math.max(isl, bar);
+      }
+    }
+    // white water in steep confined reaches
+    if (water > 0 && A.sl > 0.004 && A.cf > 0.3) {
+      const f = vnoise(U / 3, seed + 81) * vnoise(nn / (0.3 * w) + U / 9, seed + 83);
+      const fo = clamp01(Math.log10(A.sl / 0.004) * 0.8 * (f - 0.25) * 3);
+      if (fo > R.foam[o]) R.foam[o] = fo;
+    }
+    if (water > R.cov[o]) { R.cov[o] = water; R.eph[o] = 0; }
+    if (bar > R.bar[o]) R.bar[o] = bar;
+    if (isl > R.isl[o]) R.isl[o] = isl;
   }
 }

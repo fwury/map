@@ -796,9 +796,9 @@ def run(n: int = 2048) -> dict:
         anab = np.where(ok_, 0.5 * anab + 0.5 * anab[rpc], anab)
     theta = np.clip(theta, 5, 105)
     fpw = 2 * fp_r[ci] * (1 - 0.85 * conf)                     # floodplain width (km)
-    # meander phase: cycles of valley wavelength (11 channel widths of arc, shortened
-    # by sinuosity ~ J0(theta) for a Kinoshita curve) counted up from each mouth
-    lam_c = 11 * np.maximum(hydraulic_width(Qc), 1.0) * np.maximum(special.j0(np.radians(theta)), 0.25)
+    # meander (chord) wavelength along the valley ~ 12 channel widths; sinuosity lengthens
+    # the path, not the wavelength (Leopold & Wolman 1960; Williams 1986)
+    lam_c = 12 * np.maximum(hydraulic_width(Qc), 1.0)
     lam_f = np.ones(N, np.float32); lam_f[ci] = lam_c
     phase = _phase(stack, rec, ch, rid, dist_m, lam_f)[ci].astype(np.float32)
     del lam_f, gentle, BI, Qc, rp, rpc, ok_, r1, mt_up
