@@ -334,11 +334,19 @@ def export_stage5(out, width, land, latest):
 REGIME_COLORS = {1: (25, 80, 200), 2: (20, 170, 170), 3: (230, 140, 40)}
 
 
+def load_rivers(S6):
+    """River vectors as exported: smoothed courses, extended under lake water."""
+    from .export import rivers as rv_mod
+    rv = rv_mod.smooth_network(dict(np.load(S6 / "rivers.npz")))
+    lt = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_type.npy"), 8192)
+    return rv_mod.extend_into_lakes(rv, (lt > 0) & (lt != 10))
+
+
 def make_river_overlay(radius_m, ST):
     """Per-level river drawing for the baked relief (width grows with discharge;
     the smallest drawn river shrinks with zoom, like a printed atlas)."""
     from .export import rivers as rv_mod
-    rv = rv_mod.smooth_network(dict(np.load(ST / "s06" / "rivers.npz")))
+    rv = load_rivers(ST / "s06")
 
     def draw(z, img):
         cov, dash = rv_mod.level_coverage(rv, z, img.shape[1], radius_m)
@@ -360,7 +368,7 @@ def export_hydrology(out, width, elev, land, radius_m, ST):
     layers, insp = [], {}
     iw = 2048; f = width // iw
     grid = {"width": iw, "height": iw // 2}
-    rv = rv_mod.smooth_network(dict(np.load(S6 / "rivers.npz")))
+    rv = load_rivers(S6)
     LT = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_type.npy"), width)
     WL = sphere.cube_to_equirect_nearest(np.load(S6 / "wetland.npy"), width)
     lv = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_level.npy"), width)
@@ -471,6 +479,40 @@ def export_hydrology(out, width, elev, land, radius_m, ST):
     return layers, insp, man
 
 
+def glacial_lake_weights(ST, latest):
+    """Where the deep-zoom renderer may scatter small glacial lakes (weights 0..1).
+
+    Kettles: hollows left by buried ice blocks in the outwash and moraine belt just inside
+    the LGM ice-sheet limit, on soft-rock lowland (North German plain, Minnesota).
+    Tarns: cirque lakes in mountains glaciated at the LGM and ice-free today, above the
+    local valley floors (Pyrenees, Rockies)."""
+    from scipy import ndimage as ndi
+    S3 = ST / "s03"
+    if not (S3 / "lgm_ice.npy").exists():
+        z = np.zeros_like(np.load(latest("elevation.npy")), np.float32)
+        return z, z
+    lgm = np.load(S3 / "lgm_ice.npy"); ice = np.load(S3 / "ice.npy")
+    elev = np.load(latest("elevation.npy")); prov = np.load(ST / "s02" / "province.npy")
+    land = elev > 0
+    free = land & (ice == 0)
+    ket = np.zeros(elev.shape, np.float32); tarn = np.zeros(elev.shape, np.float32)
+    for i in range(6):
+        sheet = lgm[i] == 1
+        # cells from the ice limit (~6 km each): the moraine belt is ~10-150 km wide
+        d = ndi.distance_transform_edt(sheet)
+        belt = np.clip(1 - (d - 3) / 22, 0, 1) * (d > 0)
+        soft = (prov[i] == 9) | (prov[i] == 7) | (prov[i] == 3)
+        relief = ndi.maximum_filter(elev[i], 5) - ndi.minimum_filter(elev[i], 5)
+        k = belt * soft * free[i] * (elev[i] < 700) * np.clip(1 - relief / 400, 0, 1)
+        ket[i] = ndi.gaussian_filter(k.astype(np.float32), 1.5)
+        glac = (lgm[i] == 1) | (lgm[i] == 2)
+        valley = ndi.minimum_filter(elev[i], 9)
+        hi = np.clip((elev[i] - valley - 500) / 700, 0, 1) * np.clip((elev[i] - 900) / 600, 0, 1)
+        t = glac * free[i] * hi
+        tarn[i] = ndi.gaussian_filter(t.astype(np.float32), 1.0)
+    return np.clip(ket * 1.4, 0, 1), np.clip(tarn * 1.6, 0, 1)
+
+
 def export(out, planet):
     from .stages.s01_tectonics import BOUNDARY_TYPES, PROVINCES
     t0 = time.time()
@@ -576,8 +618,11 @@ def export(out, planet):
     bd[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "boundary.u8")
 
     # glacial lake districts for the deep-zoom renderer (weight 0..255)
+    #   R: ice-scoured lake country, G: kettle country, B: tarn (cirque) country
     lk = sphere.cube_to_equirect(np.load(latest("lake_district.npy")), iw)
-    Image.fromarray(np.clip(lk * 255 + 0.5, 0, 255).astype(np.uint8)).save(out / "lakes.png")
+    ket, tarn = glacial_lake_weights(ST, latest)
+    rgb = np.stack([lk, sphere.cube_to_equirect(ket, iw), sphere.cube_to_equirect(tarn, iw)], -1)
+    Image.fromarray(np.clip(rgb * 255 + 0.5, 0, 255).astype(np.uint8)).save(out / "lakes.png")
     shutil.copy(ROOT / "reference" / "continent-sketch-v1.jpg", out / "sketch.jpg")
     shutil.copy(S / "plates.json", out / "plates.json")
     notes = WORLD / "notes.geojson"

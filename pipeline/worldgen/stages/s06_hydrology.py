@@ -364,8 +364,14 @@ def run(n: int = 2048) -> dict:
         cells_u = lk & undo[np.maximum(lab, 0)]
         z = np.where(cells_u, h4, z)
         area = np.bincount(lab[lk], weights=cell_m2[lk], minlength=nlake) / 1e6
-        big = np.nonzero(full & ~undo & (area > 20000))[0]
-        if _it > 0 and len(big) == 0 and not undo.any():
+        # small lakes strung along big rivers fill with the river's sediment: a river of
+        # Q m3/s keeps no through-flow lake smaller than ~0.03 Q km2 (a 25,000 m3/s
+        # trunk only passes lakes of ~750 km2 and more)
+        fill = full & ~undo & (area < 0.03 * qin)
+        cells_f = lk & fill[np.maximum(lab, 0)]
+        z = np.where(cells_f, zf + 0.1, z)
+        big = np.nonzero(full & ~undo & ~fill & (area > 20000))[0]
+        if _it > 0 and len(big) == 0 and not undo.any() and not fill.any():
             break
         li = np.nonzero(lk)[0]
         lcs = li[np.lexsort((z[li], lab[li]))]
@@ -380,7 +386,8 @@ def run(n: int = 2048) -> dict:
                 z[cells[m:]] = zf[cells[0]] + 0.3
         del lk, li, lcs
         zf, lab, nlake, rec, dist, out_cell, lakecell, net_e, lake_evap, qin, full = settle(z)
-        log(f"lakes: {int(undo.sum())} overflowing restored basins back to plains, {len(big)} big lakes silted; "
+        log(f"lakes: {int(undo.sum())} overflowing restored basins back to plains, {int(fill.sum())} river lakes "
+            f"filled, {len(big)} big lakes silted; "
             f"{nlake} depressions, {int(full.sum())} overflow, {int((~full).sum())} terminal")
     del B
     rec1, dist1, out1 = rec, dist, out_cell
@@ -496,7 +503,9 @@ def run(n: int = 2048) -> dict:
     regime = np.zeros(N, np.uint8)
     regime[ch] = 1
     regime[ch & (dry_months >= 2)] = 2
-    regime[ch & ((dry_months >= 8) | (Q < 0.4))] = 3
+    # ephemeral (wadi / arroyo): dry most of the year, or a trickle in a dry climate; tiny
+    # creeks in humid country are seasonal, not wadis
+    regime[ch & ((dry_months >= 8) | ((Q < 0.4) & (aridity > 0.5)))] = 3
     order = hydro.strahler(stack, rec, ch, water)
     rid, s_mouth = hydro.mainstems(stack, rec, ch, Q, dist_m)
     log(f"channels: {int(ch.sum())} cells, max Strahler order {int(order.max())}")
@@ -544,7 +553,7 @@ def run(n: int = 2048) -> dict:
         cc = land_xyz_coast[cand_i]
         v = xyz[cc] - xyz[apex]
         cosang = (v @ mdir) / (np.linalg.norm(v, axis=1) * np.linalg.norm(mdir) + 1e-12)
-        cc = cc[(cosang > 0.25) & (z[cc] < 30)]
+        cc = cc[(cosang > 0.55) & (z[cc] < 30)]
         if len(cc) < 3:
             continue
         k = int(np.clip(round(2 + 1.5 * np.log2(Q[c] / 1000.0)), 3, 9))
@@ -569,17 +578,19 @@ def run(n: int = 2048) -> dict:
     ch_draw = ch & ~cut
     log(f"deltas: {n_delta}")
 
-    # inland deltas: rivers spreading into flat dry basins (terminal lakes / pans)
+    # deltas into large endorheic seas (Volga into the Caspian): only where a big river
+    # reaches a terminal lake of >= 5,000 km2; small closed lakes and dry pans get none
     n_inland = 0
     inland_w = np.zeros(N, bool)
-    ends_term = np.nonzero(ch & term_water[rec] & (Q > 100))[0]
+    ends_term = np.nonzero(ch & term_water[rec] & (Q > 300))[0]
     used_basins = set()
     for c in ends_term[np.argsort(-Q[ends_term])]:
         if n_inland >= 16:
             break
-        if aridity[c] < 0.4:
+        k0 = lab[rec[c]]
+        if k0 < 0 or k0 in used_basins or lake_km2[k0] < 5000:
             continue
-        L = 25.0 * (Q[c] / 100.0) ** 0.35
+        L = 16.0 * (Q[c] / 1000.0) ** 0.45
         path = [c]
         x = c
         while best[x] >= 0 and len(path) * cell_km < L:
@@ -588,41 +599,39 @@ def run(n: int = 2048) -> dict:
                 break
             path.append(nx)
             x = nx
-        if len(path) < 4:
+        if len(path) < 3:
             continue
         apex = path[-1]
         Lk = len(path) * cell_km
-        k0 = lab[rec[c]]
-        if k0 < 0 or k0 in used_basins:
-            continue
         basin_cells = lc[starts[k0]:ends[k0]]
-        floor = basin_cells[zr2[basin_cells] < zr2[apex]]
-        if len(floor) < 4:
+        wcells = basin_cells[water[basin_cells]]
+        if len(wcells) < 4:
             continue
-        dd = np.linalg.norm(xyz[floor] - xyz[apex], axis=1) * R
-        floor = floor[(dd < 1.4 * Lk) & (dd > 0.4 * Lk)]
-        if len(floor) < 3:
+        mdir = xyz[c] - xyz[apex]
+        v = xyz[wcells] - xyz[apex]
+        dd = np.linalg.norm(v, axis=1)
+        cosang = (v @ mdir) / (dd * np.linalg.norm(mdir) + 1e-12)
+        dd = dd * R
+        near = wcells[(cosang > 0.55) & (dd < dd.min() + 0.6 * Lk)]
+        if len(near) < 3:
             continue
-        k = int(np.clip(round(3 + np.log2(max(Q[c], 16) / 16)), 3, 8))
-        pick = [int(np.argmin(np.linalg.norm(xyz[floor] - xyz[c], axis=1)))]
-        dmin = np.linalg.norm(xyz[floor] - xyz[floor[pick[0]]], axis=1)
+        k = int(np.clip(round(2 + 1.5 * np.log2(max(Q[c], 500) / 1000.0)), 2, 7))
+        pick = [int(np.argmin(np.linalg.norm(xyz[near] - xyz[c], axis=1)))]
+        dmin = np.linalg.norm(xyz[near] - xyz[near[pick[0]]], axis=1)
         for _ in range(k - 1):
             j = int(np.argmax(dmin))
-            if dmin[j] * R < 0.2 * Lk:
+            if dmin[j] * R < 0.25 * Lk:
                 break
             pick.append(j)
-            dmin = np.minimum(dmin, np.linalg.norm(xyz[floor] - xyz[floor[j]], axis=1))
-        for pts, q in _fan(xyz[apex], xyz[floor[pick]], Q[apex], rng, R, step_km=2.0):
-            extra.append((pts, q, F_DISTRIB | F_INLAND | F_SEASONAL, int(rid[apex])))
+            dmin = np.minimum(dmin, np.linalg.norm(xyz[near] - xyz[near[j]], axis=1))
+        for pts, q in _fan(xyz[apex], xyz[near[pick]], Q[apex], rng, R):
+            extra.append((pts, q, F_DISTRIB, int(rid[apex])))
         ch_draw[path[:-1]] = False
         used_basins.add(k0)
-        dd = np.linalg.norm(xyz[basin_cells] - xyz[apex], axis=1) * R
-        inland_w[basin_cells[dd < 1.2 * Lk]] = True
-        inland_w[path] = True
         n_inland += 1
-        features.append(("inland delta", int(apex), {"Q": round(float(Q[c])), "channels": len(pick),
-                                                     "length_km": round(Lk)}))
-    log(f"inland deltas: {n_inland}")
+        features.append(("delta", int(apex), {"Q": round(float(Q[c])), "channels": len(pick),
+                                              "length_km": round(Lk), "into": "endorheic sea"}))
+    log(f"endorheic-sea deltas: {n_inland}")
 
     # karst: small rivers sink into the limestone and rise again at springs
     karst = landform == 2
@@ -706,15 +715,27 @@ def run(n: int = 2048) -> dict:
     # dry floors of terminal basins: salt pans / playas
     playa = np.zeros(N, bool)
     for k, isfull, lvl, cells in lake_info:
-        if isfull:
-            continue
+        if isfull or len(cells):
+            continue                   # a basin holding a lake keeps it: pans are dry beds
         allc = lc[starts[k]:ends[k]]
         if len(allc) == 0:
             continue
-        zmax = (lvl + 2.0) if len(cells) else z[allc[0]] + 3.0
+        # salt pans only on the lowest floor of truly arid closed basins (Uyuni ~10,000 km2,
+        # Lake Eyre ~9,700 km2): the flat floor (within ~4 m of the bottom), at most 20,000 km2
+        # (and warm enough to evaporate brine to a crust: cold deserts keep their lakes)
+        if aridity[allc].mean() <= 0.7 or PETa[allc].mean() < 800:
+            continue
+        zmax = float(z[allc].min()) + 4.0
         dry = allc[(z[allc] <= zmax) & ~water[allc]]
-        if aridity[allc].mean() > 0.6:
-            playa[dry] = True
+        if len(dry) == 0:
+            continue
+        # a pan covers a few percent of its closed basin; small hollows get none
+        basin_km2 = float(cell_m2[allc].sum()) / 1e6
+        if basin_km2 < 1500:
+            continue
+        dry = dry[np.argsort(z[dry])]
+        cap = np.searchsorted(np.cumsum(cell_m2[dry]) / 1e6, min(20000.0, 0.10 * basin_km2)) + 1
+        playa[dry[:cap]] = True
     lake_type[playa & ~water] = 10
     log(f"lakes classified: {len(lakes_out)}")
 

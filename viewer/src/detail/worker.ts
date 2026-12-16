@@ -20,7 +20,8 @@ let maxZ = 4;
 let radiusM = 7_645_000;
 
 // ----------------------------------------------------- glacial lake districts
-let lakeMap: Promise<{ w: number; h: number; d: Uint8Array } | null> = Promise.resolve(null);
+type LakeMap = { w: number; h: number; d: Uint8Array; d2: Uint8Array; d3: Uint8Array };
+let lakeMap: Promise<LakeMap | null> = Promise.resolve(null);
 function loadLakes(url: string) {
   lakeMap = fetch(url)
     .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
@@ -30,9 +31,9 @@ function loadLakes(url: string) {
       const g = c.getContext("2d")!;
       g.drawImage(bmp, 0, 0);
       const px = g.getImageData(0, 0, bmp.width, bmp.height).data;
-      const d = new Uint8Array(bmp.width * bmp.height);
-      for (let i = 0; i < d.length; i++) d[i] = px[i * 4];
-      return { w: bmp.width, h: bmp.height, d };
+      const d = new Uint8Array(bmp.width * bmp.height), d2 = new Uint8Array(d.length), d3 = new Uint8Array(d.length);
+      for (let i = 0; i < d.length; i++) { d[i] = px[i * 4]; d2[i] = px[i * 4 + 1]; d3[i] = px[i * 4 + 2]; }
+      return { w: bmp.width, h: bmp.height, d, d2, d3 };
     })
     .catch(() => null);
 }
@@ -41,6 +42,48 @@ function lakeWeight(m: { w: number; h: number; d: Uint8Array }, lon: number, lat
   const ix = Math.floor(fx), iy = Math.floor(fy), tx = fx - ix, ty = fy - iy;
   const at = (x: number, y: number) => m.d[Math.min(m.h - 1, Math.max(0, y)) * m.w + ((x % m.w) + m.w) % m.w];
   return ((at(ix, iy) * (1 - tx) + at(ix + 1, iy) * tx) * (1 - ty) + (at(ix, iy + 1) * (1 - tx) + at(ix + 1, iy + 1) * tx) * ty) / 255;
+}
+
+/** Kettles (moraine and outwash belt inside the old ice limit) and tarns (cirques in
+ *  formerly glaciated mountains): sparse small lakes, one chance per grid cell, each a
+ *  slightly lumpy disc.  Sizes follow a steep power law: most are ponds, a few ~1-2 km. */
+function hashC(a: number, b: number, s: number) {
+  let h = (Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263) + Math.imul(s, 1274126177)) | 0;
+  h = Math.imul(h ^ (h >>> 13), 1103515245); h ^= h >>> 16;
+  return (h >>> 0) / 4294967296;
+}
+function glacialPond(m: LakeMap, lon: number, lat: number, pxM: number) {
+  const fx = (lon + 180) / 360 * m.w - 0.5, fy = (90 - lat) / 180 * m.h - 0.5;
+  const ix = Math.round(fx), iy = Math.min(m.h - 1, Math.max(0, Math.round(fy)));
+  const o = iy * m.w + ((ix % m.w) + m.w) % m.w;
+  if (m.d2[o] < 8 && m.d3[o] < 8) return false;
+  const yk = lat * 110.57, xk = lon * 111.32 * Math.cos(lat * Math.PI / 180);
+  for (let kind = 0; kind < 2; kind++) {
+    const W = (kind === 0 ? lakeWeight({ w: m.w, h: m.h, d: m.d2 }, lon, lat) : lakeWeight({ w: m.w, h: m.h, d: m.d3 }, lon, lat));
+    if (W < 0.03) continue;
+    const G = kind === 0 ? 2.2 : 3.0;              // grid cell (km)
+    const pr = (kind === 0 ? 0.42 : 0.3) * W;      // chance of a lake per cell
+    const rMin = kind === 0 ? 0.08 : 0.06, rMax = kind === 0 ? 1.1 : 0.45;
+    const cx = Math.floor(xk / G), cy = Math.floor(yk / G);
+    for (let b = -1; b <= 1; b++) for (let a = -1; a <= 1; a++) {
+      const gx = cx + a, gy = cy + b, sd = 7001 + kind * 31;
+      if (hashC(gx, gy, sd) > pr) continue;
+      const u = hashC(gx, gy, sd + 1);
+      const r = rMin * Math.pow(rMax / rMin, u * u * u);        // km, mostly small
+      if (r * 2000 < 1.5 * pxM) continue;
+      const ox = (gx + 0.15 + 0.7 * hashC(gx, gy, sd + 2)) * G, oy = (gy + 0.15 + 0.7 * hashC(gx, gy, sd + 3)) * G;
+      const el = 1 + 0.8 * hashC(gx, gy, sd + 4), an = 6.2832 * hashC(gx, gy, sd + 5);
+      const dx = xk - ox, dy = yk - oy;
+      const ca = Math.cos(an), sa = Math.sin(an);
+      const p = (dx * ca + dy * sa) / el, q = (-dx * sa + dy * ca) * el;
+      const d = Math.hypot(p, q) / r;
+      if (d > 1.6) continue;
+      const nz = perlin(xk / (0.9 * r) + gx * 1.7, yk / (0.9 * r) + gy * 2.3, sd) * 0.55
+        + perlin(xk / (0.35 * r) + 4.1, yk / (0.35 * r) - 2.2, sd + 9) * 0.25;
+      if (d + nz < 1) return true;
+    }
+  }
+  return false;
 }
 
 // ------------------------------------------------------- water (Stage 6)
@@ -247,6 +290,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
   const ljit = new Float32Array(n);               // shoreline displacement (m of elevation)
   const lfr = new Float32Array(n);                // smooth lake footprint 0..1
   const lnz = new Float32Array(n);                // footprint noise (large lakes)
+  const pfr = new Float32Array(n);                // smooth salt-pan (playa) footprint
   const wcl = new Uint8Array(n);                  // water class (jittered nearest)
   const ice = new Uint8Array(n);
   const tmp = new Float32Array(n);
@@ -377,15 +421,25 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       // pixels) lowers the effective level away from the mapped lake, so the refined
       // terrain shapes the shore but cannot spill into neighbouring low ground, and no
       // edge follows the source pixel grid.
-      let lv = -1e9, fw = 0, fs = 0, lsum = 0;
+      let lv = -1e9, fw = 0, fs = 0, lsum = 0, fp = 0;
       for (let b = -1; b <= 2; b++) for (let a = -1; a <= 2; a++) {
         const dd = (a - tx) * (a - tx) + (b - ty) * (b - ty);
         const wgt = Math.exp(-dd / 0.9);
         const c = win.wcls(ix + a, iy + b);
         fs += wgt;
-        if (c > 0 && c < 32 && c !== PLAYA) { fw += wgt; lsum += wgt * win.wlv(ix + a, iy + b); }
+        if (c === PLAYA) fp += wgt;
+        else if (c > 0 && c < 32) { fw += wgt; lsum += wgt * win.wlv(ix + a, iy + b); }
       }
-      if (fw > 0) { const fl = fw / fs; lfr[j * nx + i] = fl; if (fl >= 0.06) lv = lsum / fw; }
+      pfr[j * nx + i] = fp / fs;
+      if (fw > 0) {
+        const fl = fw / fs; lfr[j * nx + i] = fl; if (fl >= 0.06) lv = lsum / fw;
+        // inside a lake the added relief would poke through shallow floors as swarms of
+        // islets: damp it away from the shore (big lakes get their own shoreline noise)
+        if (fl > 0.3 && h > -1e8) {
+          const dm = Math.min(1, (fl - 0.3) / 0.5);
+          out[j * nx + i] = base + s * (1 - 0.9 * dm * dm * (3 - 2 * dm));
+        }
+      }
       lake[j * nx + i] = lv;
       if (lv > -1e8) {
         // shoreline displacement: large lakes get bays, peninsulas and islands in their
@@ -402,8 +456,10 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
             nz += am * perlin(px * f + ww + 13.1 * o, py * f - ww, pz * f + 5.7 * o);
             f *= 2.3; am *= 0.55;
           }
-          ljit[j * nx + i] = nz * 1.6 * D * Math.max(gmag, 0.0015);
-          lnz[j * nx + i] = nz * (0.35 + 1.1 * sz);
+          // shoreline noise belongs to the shore zone: fade it out over the open lake
+          const fi = Math.min(1, Math.max(0, (lfr[j * nx + i] - 0.7) / 0.3)), sh = 1 - fi * fi * (3 - 2 * fi);
+          ljit[j * nx + i] = nz * 1.6 * D * Math.max(gmag, 0.0015) * sh;
+          lnz[j * nx + i] = nz * (0.35 + 1.1 * sz) * sh;
         }
       }
       wcl[j * nx + i] = win.wcls(Math.round(fx + jx), Math.round(fy + jy));
@@ -413,7 +469,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       tmp[j * nx + i] = temp - LAPSE * (Math.max(h, 0) - Math.max(base, 0)) / 1000 + tj;
     }
   }
-  return { h: out, ice, tmp, lake, wcl, ljit, lfr, lnz };
+  return { h: out, ice, tmp, lake, wcl, ljit, lfr, lnz, pfr };
 }
 
 // ---------------------------------------------------------------- palette
@@ -467,7 +523,7 @@ const PLAYA = 10;                                  // dry salt pan class: no wat
 const WET_POND = [0, 0.0, 0.03, 0.12, 0.12, 0.08, 0.22, 0.12, 0.1, 0, 0.02, 0.03];
 const WET_TINT: [number, number, number, number][] = [
   [0, 0, 0, 0], [176, 222, 186, 0.25], [120, 178, 130, 0.45], [170, 208, 168, 0.4], [196, 196, 168, 0.4],
-  [188, 206, 170, 0.35], [200, 205, 190, 0.35], [150, 205, 175, 0.4], [205, 215, 200, 0.4], [238, 234, 222, 0.85],
+  [188, 206, 170, 0.35], [200, 205, 190, 0.35], [150, 205, 175, 0.4], [205, 215, 200, 0.4], [238, 234, 222, 0],
   [110, 165, 125, 0.5], [150, 205, 170, 0.4],
 ];
 const WATER = [128, 216, 236];
@@ -497,7 +553,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
   };
   let riv = null;
   try { riv = await rasterRivers(level, lon0, lat0, span, M, pxM, slopeAt); } catch (e) { riv = null; }
-  const { h, ice, tmp, lake, wcl, ljit, lfr, lnz } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25), riv ? riv.damp : null, win);
+  const { h, ice, tmp, lake, wcl, ljit, lfr, lnz, pfr } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25), riv ? riv.damp : null, win);
   const lm = await lakeMap;
   const img = new Uint8ClampedArray(TILE * TILE * 4);
   // hillshade: sun from the NW at 45°, vertical exaggeration easing off as pixels shrink
@@ -526,7 +582,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         const cl = Math.cos(la);
         const px = radiusM * cl * Math.cos(lo), py = radiusM * cl * Math.sin(lo), pz = radiusM * Math.sin(la);
         const wl = wet === 1 ? 2600 : wet === 6 ? 900 : 1500;
-        if (wl > 2 * pxM) {
+        if (wl > 5 * pxM) {
           let v = perlin(px / wl + 11.3, py / wl + 5.1, pz / wl + 2.7) * 0.7 + perlin(px / (wl * 0.37) + 3.3, py / (wl * 0.37), pz / (wl * 0.37) + 9.1) * 0.3;
           pond = v > 0.42 - WET_POND[wet] * 1.1;
         }
@@ -535,6 +591,8 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];
       } else if (land && lm && ic === 0 && e < 900 && isLake(lm, lons[i + 1], lat, Math.max(pxM, 60))) {
         land = false; col[0] = 128; col[1] = 216; col[2] = 236;      // ice-scoured lake
+      } else if (land && lm && ic === 0 && wet === 0 && pfr[k0] < 0.02 && e > 2 && glacialPond(lm, lons[i + 1], lat, pxM)) {
+        land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];  // kettle / tarn
       } else if (ic === 1 || ic === 2) { col[0] = 250; col[1] = 251; col[2] = 252; }
       else if (ic === 3 && !land) { col[0] = 236; col[1] = 243; col[2] = 247; }
       else {
@@ -551,6 +609,21 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
           if (wet > 0) {
             const t = WET_TINT[wet];
             col[0] += (t[0] - col[0]) * t[3]; col[1] += (t[1] - col[1]) * t[3]; col[2] += (t[2] - col[2]) * t[3];
+          }
+          if (pfr[k0] > 0.02) {
+            // salt pan: the lowest floor of an arid closed basin.  Lobed edge from warped
+            // noise; brilliant white crust inside, buff mud rim
+            const lo = lons[i + 1] * Math.PI / 180, la = lat * Math.PI / 180, cl = Math.cos(la);
+            const px = radiusM * cl * Math.cos(lo) / 1000, py = radiusM * cl * Math.sin(lo) / 1000, pz = radiusM * Math.sin(la) / 1000;
+            let nz = 0, f = 1 / 9, am = 0.6;
+            for (let o = 0; o < 4 && 1 / f > 2 * pxM / 1000; o++) { nz += am * perlin(px * f + 7.7 * o, py * f + 3.1, pz * f - 2.9 * o); f *= 2.4; am *= 0.5; }
+            const v = pfr[k0] + 0.45 * nz - 0.45;
+            if (v > 0) {
+              const core = Math.min(1, v / 0.25);
+              const S = [212 + 34 * core, 204 + 40 * core, 182 + 56 * core];
+              const a = Math.min(1, v / 0.06);
+              for (let c = 0; c < 3; c++) col[c] += (S[c] - col[c]) * a;
+            }
           }
         }
       }

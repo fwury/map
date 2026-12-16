@@ -22,13 +22,17 @@ VERT_DT = np.dtype([("f", "<f4", 6), ("b", "u1", 6)])     # 30 bytes
 
 
 def visible_q(z):
-    """Smallest 'importance' (m3/s) drawn at zoom level z (z4 ~ 5 km/px)."""
-    return 3000.0 / 3.0 ** z
+    """Smallest 'importance' drawn at zoom level z (z0 ~ 78 km/px, z4 ~ 5 km/px): at the
+    widest view only the great rivers (basins of ~1.5 million km2 and up, like an atlas
+    of Earth showing the Amazon, Nile, Mississippi, Volga ...), 1/2.6 of that size
+    more at each level down."""
+    return 6000.0 / 2.6 ** z
 
 
 def importance(q, a_km2):
-    # dry-country valleys are drawn by their size even when they carry little water
-    return np.maximum(q, a_km2 * 0.004)
+    # ranked by drainage basin (as atlases rank rivers), helped a little by discharge,
+    # so a wet climate does not crowd the map and dry-country valleys still show
+    return np.maximum(a_km2 * 0.004, 0.25 * q)
 
 
 def chaikin(x, y, it=2):
@@ -102,7 +106,8 @@ def level_coverage(rv, z, width_px, radius_m):
         qq = _interp_attr(q[s:e], len(x)); ii = _interp_attr(imp, len(x))
         px = (x + 180) / 360 * W; py = (90 - y) / 180 * H
         wm = 4.5 * np.sqrt(np.maximum(qq, 0))                     # bankfull width (m)
-        wpx = np.maximum(wm / pxm, np.clip(0.9 + 0.45 * np.log2(np.maximum(ii, 1e-6) / qv), 0.0, 3.2))
+        # thin line, barely growing, until the real channel is wider than that
+        wpx = np.maximum(wm / pxm, np.clip(0.8 + 0.12 * np.log2(np.maximum(ii, 1e-6) / qv), 0.7, 1.35))
         on = ii[:-1] >= qv
         X0.append(px[:-1][on]); Y0.append(py[:-1][on]); X1.append(px[1:][on]); Y1.append(py[1:][on])
         HW.append((0.5 * wpx[:-1])[on]); DS.append(np.full(on.sum(), bool(flags[i] & 1)))
@@ -203,3 +208,53 @@ def write_chunks(rv, out_dir: Path):
         (out_dir / f"{ci}_{cj}.bin").write_bytes(b"".join(parts))
         names.append(f"{ci}_{cj}")
     return sorted(names)
+
+
+def extend_into_lakes(rv, lake_eq, ext_km=8.0):
+    """Rivers leave a lake at its outlet cell and enter it at a shore cell; the
+    deep-zoom shoreline is drawn from finer relief and can sit a little inside the
+    traced lake, which would leave a dry gap between river and lake.  Lines that
+    start (or end) beside a lake get one extra vertex ~ext_km back (or on) along their
+    own direction, under the water, so river and lake always meet.
+    lake_eq: bool equirect lake mask (H, 2H)."""
+    H, W = lake_eq.shape
+    verts, offs = rv["verts"], rv["offs"]
+    per_v = [k for k in ("q", "s", "a", "phase", "form") if k in rv]
+
+    def near_lake(lon, lat):
+        y = int((90 - lat) / 180 * H); x = int((lon + 180) / 360 * W) % W
+        return bool(lake_eq[max(0, y - 2):min(H, y + 3), max(0, x - 2):x + 3].any())
+
+    def ahead(p, d):           # point ext_km from p along unit direction d (lon/lat deg)
+        cl = max(np.cos(np.radians(p[1])), 0.05)
+        return np.array([p[0] + d[0] * ext_km / (111.32 * cl), p[1] + d[1] * ext_km / 111.32], verts.dtype)
+
+    def unit(a, b):            # direction a -> b in local km
+        cl = max(np.cos(np.radians(a[1])), 0.05)
+        dx, dy = (b[0] - a[0]) * cl, b[1] - a[1]
+        l = np.hypot(dx, dy)
+        return None if l == 0 else (dx / l, dy / l)
+
+    nv, idx, new_offs = [], [], [0]
+    n_add = 0
+    for i in range(len(offs) - 1):
+        s0, s1 = offs[i], offs[i + 1]
+        v = verts[s0:s1]
+        rows = list(range(s0, s1)); pts = [v[k] for k in range(len(v))]
+        if len(v) >= 2 and not (rv["flags"][i] & 4):
+            if near_lake(v[0, 0], v[0, 1]):
+                d = unit(v[1], v[0])
+                if d:
+                    pts.insert(0, np.concatenate([ahead(v[0], d), v[0, 2:]])); rows.insert(0, s0); n_add += 1
+            if rv["end_rid"][i] < 0 and near_lake(v[-1, 0], v[-1, 1]):
+                d = unit(v[-2], v[-1])
+                if d:
+                    pts.append(np.concatenate([ahead(v[-1], d), v[-1, 2:]])); rows.append(s1 - 1); n_add += 1
+        nv.extend(pts); idx.extend(rows); new_offs.append(new_offs[-1] + len(pts))
+    out = dict(rv)
+    out["verts"] = np.array(nv, verts.dtype)
+    idx = np.array(idx)
+    for k in per_v:
+        out[k] = rv[k][idx]
+    out["offs"] = np.array(new_offs, offs.dtype)
+    return out

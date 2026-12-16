@@ -91,8 +91,10 @@ function parse(buf: ArrayBuffer): Line[] {
       L.th[k] = p[6]; L.br[k] = p[7]; L.an[k] = p[8]; L.fpw[k] = p[9]; L.sl[k] = p[10]; L.cf[k] = p[11];
       L.x0 = Math.min(L.x0, p[0]); L.x1 = Math.max(L.x1, p[0]); L.y0 = Math.min(L.y0, p[1]); L.y1 = Math.max(L.y1, p[1]);
     });
-    out.push(L);
-    if (flags & F_DISTRIB) { wiggleLine(L); deltaBranches(L, out, 0); L.x0 = Infinity; bbox(L); }
+    if (flags & F_DISTRIB) {
+      const D = resampleLine(L, 0.3);
+      wiggleLine(D); D.x0 = Infinity; bbox(D); out.push(D); deltaBranches(D, out, 0);
+    } else out.push(L);
   }
   return out;
 }
@@ -107,6 +109,26 @@ function bbox(L: Line) {
 const KM_DEG = 111.32;
 /** distributaries: bake an irregular course into the geometry (no draw-time wander), so
  *  branches can start exactly on their parent */
+/** a copy of a line with vertices every ~step km (fields interpolated linearly) */
+function resampleLine(L: Line, step: number): Line {
+  const n = L.lon.length;
+  const cl = Math.cos(L.lat[0] * Math.PI / 180);
+  const cum = new Float64Array(n);
+  for (let k = 1; k < n; k++) cum[k] = cum[k - 1] + Math.hypot((L.lon[k] - L.lon[k - 1]) * cl, L.lat[k] - L.lat[k - 1]) * KM_DEG;
+  const nb = Math.max(2, Math.ceil(cum[n - 1] / step) + 1);
+  const keys = ["lon", "lat", "q", "s", "a", "ph", "th", "br", "an", "fpw", "sl", "cf"] as const;
+  const D = { ...L } as Line;
+  for (const key of keys) (D as any)[key] = new Float64Array(nb);
+  let k = 0;
+  for (let i = 0; i < nb; i++) {
+    const d = cum[n - 1] * i / (nb - 1);
+    while (k < n - 2 && cum[k + 1] < d) k++;
+    const t = Math.min(1, Math.max(0, (d - cum[k]) / Math.max(cum[k + 1] - cum[k], 1e-9)));
+    for (const key of keys) { const a = L[key], b = (D as any)[key]; b[i] = a[k] + (a[k + 1] - a[k]) * t; }
+  }
+  return D;
+}
+
 function wiggleLine(L: Line) {
   const n = L.lon.length;
   if (n < 3) return;
@@ -118,7 +140,8 @@ function wiggleLine(L: Line) {
     if (k) d += Math.hypot((L.lon[k] - L.lon[k - 1]) * cl, L.lat[k] - L.lat[k - 1]) * KM_DEG;
     const k0 = Math.max(0, k - 1), k1 = Math.min(n - 1, k + 1);
     const ex = (L.lon[k1] - L.lon[k0]) * cl, ey = L.lat[k1] - L.lat[k0], el = Math.hypot(ex, ey) || 1;
-    const off = (0.5 * cnoise(d / 4, seed + 1) + 0.22 * cnoise(d / 1.3, seed + 2)) * Math.min(1, d / 2);   // km
+    // distributaries wander like any lowland channel: bends of ~1-15 km
+    const off = (2.2 * cnoise(d / 14, seed + 3) + 0.9 * cnoise(d / 4.5, seed + 1) + 0.3 * cnoise(d / 1.4, seed + 2)) * Math.min(1, d / 3);   // km
     dx[k] = -ey / el * off / (KM_DEG * cl); dy[k] = ex / el * off / KM_DEG;
   }
   for (let k = 1; k < n; k++) { L.lon[k] += dx[k]; L.lat[k] += dy[k]; }
@@ -130,35 +153,38 @@ function wiggleLine(L: Line) {
  *  sea like the backwater channels of real deltas.  Built once per chunk, so every
  *  tile sees the same network. */
 function deltaBranches(P: Line, out: Line[], depth: number) {
+  // Each split leaves its parent at a modest angle, then runs subparallel to it and
+  // reaches the shore a little way along the coast (Volga, Lena): every channel ends in
+  // open water, none stops short on land.
   const n = P.lon.length;
-  if (n < 3 || depth > 2) return;
+  if (n < 3 || depth > 1) return;
   const cl = Math.cos(P.lat[0] * Math.PI / 180);
   const cum = new Float64Array(n);
   for (let k = 1; k < n; k++) cum[k] = cum[k - 1] + Math.hypot((P.lon[k] - P.lon[k - 1]) * cl, P.lat[k] - P.lat[k - 1]) * KM_DEG;
   const Lt = cum[n - 1];
-  if (Lt < 3) return;
+  if (Lt < 4) return;
   const seed = (P.rid * 2654435761 + depth * 977) >>> 0;
-  // seaward direction of the whole parent channel: branches swing back to it
-  const phiT = Math.atan2(P.lat[n - 1] - P.lat[0], (P.lon[n - 1] - P.lon[0]) * cl);
-  const sp = Math.min(9, Math.max(1.5, Lt / (7 - 2 * depth)));
-  const prob = [0.7, 0.45, 0.3][depth];
+  // end point pushed ~0.6 km on into the water along the last heading
+  const ex = (P.lon[n - 1] - P.lon[n - 2]) * cl, ey = P.lat[n - 1] - P.lat[n - 2], el = Math.hypot(ex, ey) || 1;
+  const Ex = P.lon[n - 1] * cl + ex / el * 0.6 / KM_DEG, Ey = P.lat[n - 1] + ey / el * 0.6 / KM_DEG;
+  const sp = Math.max(2.5, Lt / (depth === 0 ? 4 : 2.5));
+  const prob = [0.65, 0.35][depth];
   let k = 0;
   for (let m = 0; ; m++) {
-    const dc = sp * (m + 0.5 + 0.7 * (hash2(m, seed + 1) - 0.5));
-    if (dc > Lt - 1.5) break;
+    const dc = sp * (m + 0.4 + 0.6 * hash2(m, seed + 1));
+    if (dc > Lt - 3) break;
     if (hash2(m, seed + 2) > prob) continue;
     while (k < n - 2 && cum[k + 1] < dc) k++;
     const t = (dc - cum[k]) / Math.max(cum[k + 1] - cum[k], 1e-9);
-    const lon0 = P.lon[k] + (P.lon[k + 1] - P.lon[k]) * t, lat0 = P.lat[k] + (P.lat[k + 1] - P.lat[k]) * t;
-    const hx = (P.lon[k + 1] - P.lon[k]) * cl, hy = P.lat[k + 1] - P.lat[k];
-    const phi = Math.atan2(hy, hx);
+    const Sx = (P.lon[k] + (P.lon[k + 1] - P.lon[k]) * t) * cl, Sy = P.lat[k] + (P.lat[k + 1] - P.lat[k]) * t;
+    const cx = Ex - Sx, cy = Ey - Sy, cL = Math.hypot(cx, cy) || 1e-9;
+    const px = -cy / cL, py = cx / cL;                         // left of the chord
+    const rem = cL * KM_DEG;
     const side = hash2(m, seed + 3) < 0.5 ? -1 : 1;
-    const ang = side * (25 + 25 * hash2(m, seed + 4)) * Math.PI / 180;
-    const rem = Lt - dc;
-    const blen = rem * (0.45 + 0.65 * hash2(m, seed + 5));
-    const step = Math.max(0.2, blen / 40);
-    const nb = Math.max(3, Math.ceil(blen / step) + 1);
-    const q0 = P.q[k] * (0.12 + 0.25 * hash2(m, seed + 6));
+    const spread = side * rem * (0.16 + 0.22 * hash2(m, seed + 4));   // km along the coast
+    const step = Math.max(0.2, rem / 50);
+    const nb = Math.max(4, Math.ceil(rem / step) + 1);
+    const q0 = P.q[k] * (0.15 + 0.3 * hash2(m, seed + 6));
     const bs = (P.rid * 31 + m * 7919 + (depth + 1) * 1000003) | 0;
     const f = () => new Float64Array(nb);
     const B: Line = {
@@ -166,23 +192,23 @@ function deltaBranches(P: Line, out: Line[], depth: number) {
       lon: f(), lat: f(), q: f(), s: f(), a: f(), ph: f(), th: f(), br: f(), an: f(), fpw: f(), sl: f(), cf: f(),
       x0: 0, x1: 0, y0: 0, y1: 0,
     };
-    let x = lon0 * cl, y = lat0, dd = 0;
     const sb = (bs * 2654435761) >>> 0;
     for (let i = 0; i < nb; i++) {
+      const u = i / (nb - 1), d = u * rem;
+      const fo = 1 - (1 - u) * (1 - u);                        // diverge early, then run alongside
+      const wig = (Math.min(2.5, 0.05 * rem) * cnoise(d / Math.max(3, rem / 5), sb + 3) + 0.8 * cnoise(d / 4, sb + 1)
+        + 0.25 * cnoise(d / 1.2, sb + 2)) * Math.min(1, u * 5);
+      const o = (spread * fo + wig) / KM_DEG;
+      const x = Sx + cx * u + px * o, y = Sy + cy * u + py * o;
       B.lon[i] = x / cl; B.lat[i] = y;
-      B.q[i] = q0; B.s[i] = P.s[k] - dd * 1000 / 1000; B.a[i] = P.a[k]; B.fpw[i] = P.fpw[k] * 0.5;
+      B.q[i] = q0; B.s[i] = P.s[k] - d; B.a[i] = P.a[k]; B.fpw[i] = P.fpw[k] * 0.5;
       B.sl[i] = P.sl[k]; B.th[i] = 20;
-      let rel0 = phi + ang - phiT; rel0 = Math.atan2(Math.sin(rel0), Math.cos(rel0));
-      const psi = rel0 * Math.exp(-dd / (0.45 * blen)) + 0.45 * cnoise(dd / 2.2, sb + 1) + 0.2 * cnoise(dd / 0.7, sb + 2);
-      x += Math.cos(phiT + psi) * step / KM_DEG; y += Math.sin(phiT + psi) * step / KM_DEG;
-      dd += step;
     }
     bbox(B);
     out.push(B);
     deltaBranches(B, out, depth + 1);
   }
 }
-
 
 function chunk(key: string): Promise<Line[]> {
   let p = chunks.get(key);
@@ -197,6 +223,50 @@ function chunk(key: string): Promise<Line[]> {
 }
 
 /** Lines whose bounding box meets [lonA, lonB] x [latA, latB] (deduplicated). */
+/** Join consecutive segments of one river (same id, same regime flags, end meeting
+ *  start) into one line, so bends and along-river shifts run through segment
+ *  boundaries instead of meeting an end. */
+function mergeSegments(lines: { L: Line; shift: number }[]): { L: Line; shift: number }[] {
+  const groups = new Map<string, { L: Line; shift: number }[]>();
+  const out: { L: Line; shift: number }[] = [];
+  for (const e of lines) {
+    if (e.L.flags & F_DISTRIB) { out.push(e); continue; }
+    const key = e.L.rid + ":" + e.shift + ":" + e.L.flags;
+    const g = groups.get(key);
+    if (g) g.push(e); else groups.set(key, [e]);
+  }
+  const keys = ["lon", "lat", "q", "s", "a", "ph", "th", "br", "an", "fpw", "sl", "cf"] as const;
+  for (const g of groups.values()) {
+    if (g.length === 1) { out.push(g[0]); continue; }
+    g.sort((A, B) => B.L.s[0] - A.L.s[0]);                 // upstream first
+    let run: Line[] = [g[0].L];
+    const flush = () => {
+      if (run.length === 1) { out.push({ L: run[0], shift: g[0].shift }); return; }
+      let tot = 0;
+      for (let r = 0; r < run.length; r++) tot += run[r].lon.length - (r ? 1 : 0);
+      const M: Line = { ...run[0], endRid: run[run.length - 1].endRid } as Line;
+      for (const k of keys) (M as any)[k] = new Float64Array(tot);
+      let o = 0;
+      for (let r = 0; r < run.length; r++) {
+        const S = run[r], st = r ? 1 : 0;
+        for (const k of keys) (M as any)[k].set((S as any)[k].subarray(st), o);
+        o += S.lon.length - st;
+        M.order = Math.max(M.order, S.order);
+      }
+      M.x0 = Infinity; M.x1 = -Infinity; M.y0 = Infinity; M.y1 = -Infinity;
+      bbox(M);
+      out.push({ L: M, shift: g[0].shift });
+    };
+    for (let i = 1; i < g.length; i++) {
+      const A = run[run.length - 1], B = g[i].L, na = A.lon.length;
+      const close = Math.abs(A.lon[na - 1] - B.lon[0]) < 0.02 && Math.abs(A.lat[na - 1] - B.lat[0]) < 0.02;
+      if (close) run.push(B); else { flush(); run = [B]; }
+    }
+    flush();
+  }
+  return out;
+}
+
 export async function linesIn(lonA: number, lonB: number, latA: number, latB: number): Promise<{ L: Line; shift: number }[]> {
   if (!spec) return [];
   const d = spec.chunkDeg, nx = 360 / d, ny = 180 / d;
@@ -225,8 +295,8 @@ export async function linesIn(lonA: number, lonB: number, latA: number, latB: nu
 }
 
 // ---------------------------------------------------------------- helpers
-export const visibleQ = (level: number) => 3000 / Math.pow(3, level - 0);
-export const importance = (q: number, a: number) => Math.max(q, a * 0.004);
+export const visibleQ = (level: number) => 6000 / Math.pow(2.6, level);   // keep in sync with export/rivers.py
+export const importance = (q: number, a: number) => Math.max(a * 0.004, 0.25 * q);
 /** bankfull width (m): w ~ 4.5 Q^0.5 (Leopold & Maddock), at least a brook */
 const width_m = (q: number) => Math.max(4.5 * Math.sqrt(Math.max(q, 0)), 1.5);
 
@@ -279,27 +349,30 @@ const BEND = [[0.5, 1.0], [0.74, 0.85], [1.05, 0.6], [1.47, 0.32], [2.2, 0.12]];
  *  wavelengths at phase p. */
 const LOOP_N = 48;                       // integration steps per wavelength
 type Stretch = { key: string; p0: number; p1: number; X: Float64Array; Y: Float64Array };
-let lastStretch: Stretch | null = null;
+const stretchCache: Stretch[] = [];
 function loopDev(L: Line, p: number, seed: number, out: number[]) {
   const n = L.ph.length;
-  const pA = L.ph[0], pB = L.ph[n - 1];                  // phase falls downstream
-  const len = Math.abs(pA - pB);
-  if (len < 0.3) { out[0] = 0; out[1] = 0; return; }
-  const nA = Math.max(1, Math.round(len / 5)), seg = len / nA, dir = pB < pA ? -1 : 1;
-  const m = Math.min(nA - 1, Math.max(0, Math.floor(Math.abs(p - pA) / seg)));
-  const p0 = pA + dir * m * seg, p1 = pA + dir * (m + 1) * seg;
-  const key = L.rid + ":" + pA + ":" + m;
-  let S = lastStretch;
-  if (!S || S.key !== key) {
+  if (Math.abs(L.ph[0] - L.ph[n - 1]) < 0.3) { out[0] = 0; out[1] = 0; return; }
+  // stretches on a global phase grid (independent of where a line or segment ends)
+  const seg = 5, m = Math.floor(p / seg);
+  const p0 = m * seg, p1 = p0 + seg;
+  const key = L.rid + ":" + seed + ":" + m;
+  let S: Stretch | undefined = stretchCache[0]?.key === key ? stretchCache[0] : stretchCache[1]?.key === key ? stretchCache[1] : undefined;
+  if (!S) {
     const N = Math.max(8, Math.ceil(seg * LOOP_N));
-    const X = new Float64Array(N + 1), Y = new Float64Array(N + 1), TH = new Float64Array(N + 1);
-    let kk = 0;
+    const X = new Float64Array(N + 1), Y = new Float64Array(N + 1), TH = new Float64Array(N + 1), RAW = new Float64Array(N + 1);
+    // theta at phase pp: phase falls along the vertices (downstream)
+    const thAt = (pp: number) => {
+      if (pp >= L.ph[0]) return L.th[0];
+      if (pp <= L.ph[n - 1]) return L.th[n - 1];
+      let lo = 0, hi = n - 1;
+      while (hi - lo > 1) { const mm = (lo + hi) >> 1; if (L.ph[mm] >= pp) lo = mm; else hi = mm; }
+      const pa = L.ph[lo], pb = L.ph[hi], tt = pa === pb ? 0 : (pp - pa) / (pb - pa);
+      return L.th[lo] + (L.th[hi] - L.th[lo]) * tt;
+    };
     for (let i = 0; i <= N; i++) {                        // direction angle along the stretch
       const pp = p0 + (p1 - p0) * i / N;
-      while (kk < n - 2 && (pp - L.ph[kk + 1]) * dir > 0) kk++;
-      const pa = L.ph[kk], pb = L.ph[kk + 1];
-      const tt = pa === pb ? 0 : Math.min(1, Math.max(0, (pp - pa) / (pb - pa)));
-      const th = (L.th[kk] + (L.th[kk + 1] - L.th[kk]) * tt) * Math.PI / 180;
+      const th = thAt(pp) * Math.PI / 180;
       const pw = pp + 0.3 * cnoise(pp / 2.5, seed + 3);
       let y = 0;
       for (let j = 0; j < BEND.length; j++) {
@@ -307,9 +380,9 @@ function loopDev(L: Line, p: number, seed: number, out: number[]) {
         y += BEND[j][1] * Math.sin(2 * Math.PI * fj * pw + 6.2832 * hash2(j, seed + 40));
       }
       const env = Math.min(1.35, Math.max(0.15, 0.6 + 0.6 * cnoise(pp / 6, seed + 9)));
-      const raw = 1.05 * th * env * y / 1.6;
-      TH[i] = 2.2 * Math.tanh(raw / 2.2);
+      RAW[i] = 1.05 * th * env * y / 1.6;
     }
+    integrateTamed(RAW, TH, X, Y, seg, 2.2);
     const ds = seg / N;
     for (let i = 1; i <= N; i++) {
       const a = 0.5 * (TH[i - 1] + TH[i]);
@@ -320,12 +393,80 @@ function loopDev(L: Line, p: number, seed: number, out: number[]) {
       const u = i / N, sm = u * u * u * (10 - 15 * u + 6 * u * u);   // C2 smoothstep: end angles kept
       X[i] = X[i] * sc - u * seg; Y[i] = Y[i] * sc - yE * sm;
     }
-    S = lastStretch = { key, p0, p1, X, Y };
+    S = { key, p0, p1, X, Y };
+    stretchCache.unshift(S); if (stretchCache.length > 4) stretchCache.length = 4;
   }
   const N = S.X.length - 1;
   const f = Math.min(N, Math.max(0, (p - S.p0) / (S.p1 - S.p0) * N)), i0 = Math.min(N - 1, Math.floor(f)), w = f - i0;
   out[0] = S.X[i0] + (S.X[i0 + 1] - S.X[i0]) * w;
   out[1] = S.Y[i0] + (S.Y[i0 + 1] - S.Y[i0]) * w;
+}
+
+/** Direction angles from raw bend strength (soft-limited to +-lim rad).  Where a
+ *  stretch would loop back on itself so much that it barely advances (chord < 60% of
+ *  its length; scaling it to fit would blow the loops up), its middle is damped step by
+ *  step; the ends keep their angles so neighbouring stretches still join smoothly.
+ *  Fills TH; X and Y are scratch here (integrated again by the caller). */
+function integrateTamed(RAW: Float64Array, TH: Float64Array, X: Float64Array, Y: Float64Array, seg: number, lim: number) {
+  const N = RAW.length - 1, ds = seg / N;
+  let kf = 1;
+  for (let it = 0; it < 8; it++) {
+    for (let i = 0; i <= N; i++) {
+      const k = 1 - (1 - kf) * Math.sin(Math.PI * i / N);
+      TH[i] = lim * Math.tanh(RAW[i] * k / lim);
+    }
+    let x = 0;
+    for (let i = 1; i <= N; i++) x += Math.cos(0.5 * (TH[i - 1] + TH[i])) * ds;
+    if (x >= 0.6 * seg) break;
+    kf *= 0.78;
+  }
+  X.fill(0); Y.fill(0);
+}
+
+/** Valley-scale meanders (incised or inherited loops of lowland rivers such as the
+ *  Marne, Seine, Moselle: ~45 channel widths long, often nearly doubling back).  The
+ *  direction angle is integrated along fixed stretches of 4 wavelengths of the global
+ *  phase pv (so every tile agrees), each scaled to its chord and sheared back onto the
+ *  axis.  amp (degrees) sets the loop strength.  Output: (along, across) in wavelengths. */
+const vCache: { key: string; X: Float64Array; Y: Float64Array }[] = [];
+function valleyLoop(pv: number, amp: number, seed: number, out: number[]) {
+  const SEG = 4, N = SEG * 40;
+  // integrated at one fixed strength; the caller scales the result (so a strength that
+  // varies along the river never mixes differently shaped curves)
+  const m = Math.floor(pv / SEG), a = 130;
+  const key = seed + ":" + m;
+  let S = vCache.find((c) => c.key === key);
+  if (!S) {
+    const X = new Float64Array(N + 1), Y = new Float64Array(N + 1), TH = new Float64Array(N + 1), RAW = new Float64Array(N + 1);
+    for (let i = 0; i <= N; i++) {
+      const pp = m * SEG + SEG * i / N;
+      const pw = pp + 0.35 * cnoise(pp / 2.2, seed + 3);
+      let y = 0;
+      for (let j = 0; j < BEND.length; j++) {
+        const fj = BEND[j][0] * (0.9 + 0.2 * hash2(j, seed + 50));
+        y += BEND[j][1] * Math.sin(2 * Math.PI * fj * pw + 6.2832 * hash2(j, seed + 40));
+      }
+      const env = Math.min(1.3, Math.max(0.2, 0.7 + 0.6 * cnoise(pp / 5, seed + 9)));
+      RAW[i] = a * Math.PI / 180 * env * y / 1.6;
+    }
+    integrateTamed(RAW, TH, X, Y, SEG, 2.2);
+    const ds = SEG / N;
+    for (let i = 1; i <= N; i++) {
+      const th = 0.5 * (TH[i - 1] + TH[i]);
+      X[i] = X[i - 1] + Math.cos(th) * ds; Y[i] = Y[i - 1] + Math.sin(th) * ds;
+    }
+    const sc = SEG / Math.max(X[N], 0.2 * SEG), yE = Y[N] * sc;
+    for (let i = 0; i <= N; i++) {
+      const u = i / N, sm = u * u * u * (10 - 15 * u + 6 * u * u);
+      X[i] = X[i] * sc - u * SEG; Y[i] = Y[i] * sc - yE * sm;
+    }
+    S = { key, X, Y };
+    vCache.unshift(S); if (vCache.length > 12) vCache.length = 12;
+  }
+  const f = (pv - m * SEG) / SEG * N, i0 = Math.min(N - 1, Math.max(0, Math.floor(f))), w = f - i0;
+  const sc = Math.min(1.2, amp / 130);
+  out[0] = (S.X[i0] + (S.X[i0 + 1] - S.X[i0]) * w) * sc;
+  out[1] = (S.Y[i0] + (S.Y[i0 + 1] - S.Y[i0]) * w) * sc;
 }
 
 /** lateral offset of the channel from the smoothed valley axis, in wavelengths,
@@ -365,8 +506,8 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
   const qv = visibleQ(level);
   const dl = span / (M - 2);
   const marginDeg = Math.max(span * 0.08, 0.22);
-  const lines = await linesIn(lon0 - marginDeg, lon0 + span + marginDeg, lat0 - span - marginDeg, lat0 + marginDeg);
-  if (!lines.length) return null;
+  const lines0 = await linesIn(lon0 - marginDeg, lon0 + span + marginDeg, lat0 - span - marginDeg, lat0 + marginDeg);
+  if (!lines0.length) return null;
   const MM = M * M;
   const R: Raster = {
     cov: new Float32Array(MM), eph: new Uint8Array(MM), damp: new Float32Array(MM).fill(1),
@@ -380,8 +521,9 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
   const Y = (lat: number) => (lat - lat0) * mPerDeg;
   const tileW = span * cosC * mPerDeg, tileH = span * mPerDeg;
   const toPx = (x: number) => x / pxM + 0.5, toPy = (y: number) => -y / pxM + 0.5;
+  const lines = mergeSegments(lines0);
   lines.sort((a, b) => b.L.q[b.L.q.length - 1] - a.L.q[a.L.q.length - 1]);
-  const mainPts = new Map<number, { s: number; x: number; y: number }[]>();
+  const mainPts = new Map<number, { s: number; x: number; y: number; dx: number; dy: number }[]>();
 
   for (const { L, shift } of lines) {
     if (L.flags & F_KARST) continue;
@@ -392,7 +534,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       wMax = Math.max(wMax, width_m(L.q[k])); fpMax = Math.max(fpMax, L.fpw[k]);
     }
     if (impMax < qv) continue;
-    const isDist = (L.flags & F_DISTRIB) !== 0;
+    const isDist = (L.flags & F_DISTRIB) !== 0, isDistL = isDist;
     const eph = (L.flags & F_EPHEMERAL) !== 0;
     const estu = (L.flags & F_ESTUARY) !== 0;
     const seed = (L.rid * 2654435761) >>> 0;
@@ -403,13 +545,19 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       if (k) av[k] = av[k - 1] + Math.hypot(ax[k] - ax[k - 1], ay[k] - ay[k - 1]);
     }
     // vertex normals (averaged over the two adjacent segments) so offsets bend smoothly
+    // the offset frame turns with the axis averaged over +-4 km, so large lateral
+    // offsets on a bending axis do not fold into cusps
     const vnx = new Float64Array(n), vny = new Float64Array(n);
-    for (let k = 0; k < n; k++) {
-      const k0 = Math.max(0, k - 1), k1 = Math.min(n - 1, k + 1);
-      const dx = ax[k1] - ax[k0], dy = ay[k1] - ay[k0], d = Math.hypot(dx, dy) || 1;
+    for (let k = 0, k0 = 0, k1 = 0; k < n; k++) {
+      while (k0 < k && av[k] - av[k0] > 4000) k0++;
+      while (k1 < n - 1 && av[k1] - av[k] < 4000) k1++;
+      const a0 = Math.min(k0, Math.max(0, k - 1)), a1 = Math.max(k1, Math.min(n - 1, k + 1));
+      const dx = ax[a1] - ax[a0], dy = ay[a1] - ay[a0], d = Math.hypot(dx, dy) || 1;
       vnx[k] = -dy / d; vny[k] = dx / d;
     }
-    const reach = Math.max(14 * wMax, 1300 * fpMax, 3 * pxM) + 2500 + 40 * width_m(L.q[n - 1]) + (estu ? 60 * wMax : 0);
+    // (+ the largest lateral swing: broad lowland wander and valley loops reach ~12 km)
+    const reach = Math.max(14 * wMax, 1300 * fpMax, 3 * pxM) + 2500 + 40 * width_m(L.q[n - 1]) + (estu ? 60 * wMax : 0)
+      + (wMax < 900 && !isDistL ? 13000 : 0);
     let ka = n, kb = -1;
     for (let k = 0; k < n; k++) {
       if (ax[k] > -reach && ax[k] < tileW + reach && ay[k] < reach && ay[k] > -tileH - reach) { ka = Math.min(ka, k); kb = Math.max(kb, k); }
@@ -417,12 +565,19 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
     if (kb < 0) continue;
     ka = Math.max(0, ka - 1); kb = Math.min(n - 1, kb + 1);
     const lerp = (arr: Float64Array, k: number, t: number) => arr[k] + (arr[Math.min(k + 1, n - 1)] - arr[k]) * t;
-    const axisAt = (v: number, o: AxisPt) => {
+    const axisAt = (v0: number, o: AxisPt) => {
+      // beyond either end: extrapolate along the end tangent (a shifted point near a
+      // segment boundary must land where the neighbouring segment puts it)
       let lo = 0, hi = n - 1;
-      v = Math.min(av[n - 1], Math.max(0, v));
+      const v = Math.min(av[n - 1], Math.max(0, v0));
       while (hi - lo > 1) { const m = (lo + hi) >> 1; if (av[m] <= v) lo = m; else hi = m; }
       const sl = av[hi] - av[lo] || 1, t = (v - av[lo]) / sl;
       o.x = ax[lo] + (ax[hi] - ax[lo]) * t; o.y = ay[lo] + (ay[hi] - ay[lo]) * t;
+      if (v0 !== v) {
+        const ex = v0 < v ? 0 : n - 1, e2 = v0 < v ? 1 : n - 2;
+        const tx = ax[ex] - ax[e2], ty = ay[ex] - ay[e2], tl = Math.hypot(tx, ty) || 1, dd = Math.abs(v0 - v);
+        o.x += tx / tl * dd; o.y += ty / tl * dd;
+      }
       const nx = vnx[lo] + (vnx[hi] - vnx[lo]) * t, ny = vny[lo] + (vny[hi] - vny[lo]) * t, nl = Math.hypot(nx, ny) || 1;
       o.nx = nx / nl; o.ny = ny / nl; o.k = lo; o.t = t;
     };
@@ -453,7 +608,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
     };
     const Wref = width_m(L.q[(ka + kb) >> 1]);
 
-    const pts: CP[] = [];
+    const pts: CP[] = [], ptsBase: number[] = [];
     const a0: AxisPt = { x: 0, y: 0, nx: 0, ny: 0, k: 0, t: 0 }, a1: AxisPt = { x: 0, y: 0, nx: 0, ny: 0, k: 0, t: 0 };
     {
       // channel = smoothed valley axis + lateral offset.  Bends ride on the continuous
@@ -466,11 +621,25 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       const step = Math.max(pxM * 0.7, Math.min(Wref * 0.4, 11 * Wref / 60), 1);
       const nSeg = Math.min(30000, Math.max(2, Math.ceil((av[kb] - av[ka]) / step)));
       const bstride = Math.max(1, Math.round(3 * pxM / step));
-      const dv = [0, 0];
+      const dv = [0, 0], dvV = [0, 0];
       const belt: ({ x: number; y: number; b: number; f: number; tint: boolean } | null)[] = [];
+      // oxbows: channel points on lowland meandering reaches (index -> room in the plain)
+      const oxOk = new Map<number, number>();
+      // a tributary's last stretch takes on the main river's own displacement at the
+      // confluence, so it arrives where the (bent) main river actually runs
+      let jD: { dx: number; dy: number } | null = null;
+      const sEnd0 = L.s[n - 1] * 1000;
+      const mainL = L.endRid >= 0 && L.endRid !== L.rid ? mainPts.get(L.endRid) : undefined;
+      if (mainL && mainL.length) {
+        let bd = Infinity;
+        for (const p of mainL) { const d = Math.abs(p.s - sEnd0); if (d < bd) { bd = d; jD = p; } }
+        if (bd > 3000 + 20 * Wref) jD = null;
+      }
+      const Lb = Math.max(300, Math.min(Math.max(8000, 40 * Wref), 0.9 * (L.s[0] - L.s[n - 1]) * 1000));
       for (let i = 0; i <= nSeg; i++) {
         const a0v = av[ka] + (av[kb] - av[ka]) * i / nSeg;
         axisAt(a0v, a0);
+        const bx0 = a0.x, by0 = a0.y;
         const k = a0.k, t = a0.t;
         const sM = lerp(L.s, k, t) * 1000;
         // taper the offset only at true ends: a mouth (into sea or lake) and a distributary's
@@ -483,10 +652,34 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
         // multi-scale wander at fixed scales, so creeks are as irregular as rivers; an
         // octave shows once it spans ~5 px and only where it is longer than ~8 widths
         const wq = width_m(lerp(L.q, k, t)), cf = lerp(L.cf, k, t);
+        // small and mid-sized lowland rivers wind through their plains far more than
+        // their own bends suggest (Marne, Ouse, Thames): valley-scale meanders of a few
+        // km, strongest on gentle unconfined reaches, varying in intensity along the river
+        const small = clamp01((900 - wq) / 600);
+        const mz = clamp01((th - 5) / 30) * (1 - 0.8 * cf) * small;
+        const env = 0.5 + 0.5 * clamp01(0.6 + 0.8 * cnoise(sM / 45000, seed + 66));   // never slack
+        const amp = 0.1 + 0.42 * mz * env;
+        // and the broad course swings more on lowland plains (tens of km)
+        off += mz * (5000 * cnoise(sM / 24000, seed + 22) + 3000 * cnoise(sM / 11000, seed + 23));
+        // valley-scale loops (Marne-like) on lowland small and mid-sized rivers
+        let vAlong = 0;
+        if (bends && mz > 0.05) {
+          // ~45 widths; creeks loop at no less than ~1.5 km (their valley scale)
+          const small2 = 45 * wq < 1500;
+          const lamV = small2 ? 1500 : 45 * wq;
+          const pv = small2 ? sM / 1500 : lerp(L.ph, k, t) / 3.75;
+          const vv = Math.min(1, Math.max(0, (lamV / pxM - 6) / 14));
+          if (vv > 0) {
+            valleyLoop(pv, 150 * mz * clamp01(0.35 + 0.8 * env), seed + 333, dvV);
+            const g = vv * vv * (3 - 2 * vv);
+            vAlong = -dvV[0] * lamV * g * tp; off += dvV[1] * lamV * g;   // phase runs upstream
+            if (vAlong !== 0) axisAt(a0v + vAlong, a0);
+          }
+        }
         for (let o = 0; o < WANDER.length; o++) {
           const S = WANDER[o] * (0.85 + 0.3 * hash2(o, seed + 60));
           const f = Math.min(1, Math.max(0, (S / pxM - 5) / 10)) * Math.min(1, Math.max(0, S / (8 * wq) - 1));
-          if (f > 0) off += 0.1 * S * (1 - 0.4 * cf) * f * cnoise(sM / S, seed + 61 + o);
+          if (f > 0) off += amp * S * (1 - 0.4 * cf) * f * cnoise(sM / S, seed + 61 + o);
         }
         if (isDist) off = 0;
         // floodplain belt follows the meander-belt centre, width varying along the river
@@ -505,14 +698,27 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
         }
         // bends fade in once a wavelength spans more than ~6 px (else they read as jaggies)
         const vis = Math.min(1, Math.max(0, (lam / pxM - 6) / 14));
-        let along = 0;
+        let along = vAlong;
+        if (bends && vis > 0.5 && th >= 45 && lerp(L.br, k, t) < 0.3 && cf < 0.3 && tp > 0.99 && !eph)
+          oxOk.set(pts.length, lerp(L.fpw, k, t) * 1000);
         if (bends && vis > 0) {
           loopDev(L, lerp(L.ph, k, t), seed, dv);
           const g = vis * vis * (3 - 2 * vis) * tp;
-          along = dv[0] * lam * g; off += dv[1] * lam * g / Math.max(tp, 1e-6);
-          axisAt(a0v + along, a0);
+          along -= dv[0] * lam * g; off += dv[1] * lam * g / Math.max(tp, 1e-6);   // phase runs upstream
         }
-        pts.push(mkPoint(a0, off * tp));
+        if (along !== 0) axisAt(a0v + along, a0);
+        pts.push(mkPoint(a0, off * tp)); ptsBase.push(bx0, by0);
+      }
+      if (oxOk.size > 8) drawOxbows(R, M, oxOk, pts, seed, pxM, toPx, toPy);
+      if (jD && kb === n - 1 && pts.length > 1) {
+        // smooth correction that carries the tributary's end onto the main river's
+        // bent course, keeping the tributary's own bends
+        const e = pts.length - 1;
+        const cx = ptsBase[2 * e] + jD.dx - pts[e].x, cy = ptsBase[2 * e + 1] + jD.dy - pts[e].y;
+        for (const p of pts) {
+          const u = clamp01(1 - (p.s - sEnd0) / Lb), b = u * u * (3 - 2 * u);
+          p.x += cx * b; p.y += cy * b;
+        }
       }
       for (let i = 0; i + 1 < belt.length; i++) {
         const p = belt[i], q2 = belt[i + 1];
@@ -523,23 +729,13 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
     if (pts.length < 2) continue;
     // pin the downstream end onto the (meandering) river this one joins
     const main = L.endRid >= 0 && L.endRid !== L.rid ? mainPts.get(L.endRid) : undefined;
-    if (main && main.length && kb === n - 1) {
-      const sE = L.s[n - 1] * 1000;
-      let best = main[0], bd = Infinity;
-      for (const p of main) { const d = Math.abs(p.s - sE); if (d < bd) { bd = d; best = p; } }
-      const last = pts[pts.length - 1];
-      if (bd < 40 * Wref + 6 * pxM) {
-        const dx = best.x - last.x, dy = best.y - last.y;
-        const tail = Math.min(pts.length, 30);
-        for (let j = 0; j < tail; j++) {
-          const w = (j + 1) / tail, p = pts[pts.length - tail + j];
-          p.x += dx * w * w; p.y += dy * w * w;
-        }
-      }
-    }
+    if (main && main.length && kb === n - 1 && pts.length > 4) joinTangent(pts, main, L.s[n - 1] * 1000, Wref, pxM);
     if (!isDist) {
       const own = mainPts.get(L.rid) ?? [];
-      for (const p of pts) own.push({ s: p.s, x: p.x, y: p.y });
+      for (let j = 0; j < pts.length; j++) {
+        const p = pts[j];
+        own.push({ s: p.s, x: p.x, y: p.y, dx: p.x - ptsBase[2 * j], dy: p.y - ptsBase[2 * j + 1] });
+      }
       mainPts.set(L.rid, own);
     }
     drawChannel(R, M, pts, pxM, qv, toPx, toPy, seed, eph);
@@ -560,6 +756,70 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
     }
   }
   return R;
+}
+
+/** Bring a tributary into its main river the way real confluences look: the last
+ *  stretch is rebuilt as a smooth curve that arrives at ~20-35 degrees to the main
+ *  river's downstream direction (flows merge; they do not meet head-on), ending on the
+ *  main channel a little downstream of where the tributary starts to turn. */
+function joinTangent(pts: CP[], main: { s: number; x: number; y: number }[], sE: number, W: number, pxM: number) {
+  const last = pts[pts.length - 1];
+  // where the main river is near the mapped confluence
+  let bi = -1, bd = Infinity;
+  for (let j = 0; j < main.length; j++) {
+    const p = main[j];
+    if (Math.abs(p.s - sE) > 40 * W + 12000) continue;
+    const d = Math.hypot(p.x - last.x, p.y - last.y);
+    if (d < bd) { bd = d; bi = j; }
+  }
+  if (bi < 0 || bd > 1500 + 6 * W + 3 * pxM) return;      // only a final adjustment
+  // main river's downstream direction there (points ordered along each of its segments)
+  const tang = (j: number) => {
+    const ds = Math.max(4 * W, 3 * pxM, 300);
+    let up = j, dn = j;
+    for (let m = j; m >= 0 && j - m < 2000; m--) { if (Math.abs(main[m].s - main[j].s) > 3 * ds) break; up = m; if (Math.abs(main[m].s - main[j].s) >= ds) break; }
+    for (let m = j; m < main.length && m - j < 2000; m++) { if (Math.abs(main[m].s - main[j].s) > 3 * ds) break; dn = m; if (Math.abs(main[m].s - main[j].s) >= ds) break; }
+    let tx = main[dn].x - main[up].x, ty = main[dn].y - main[up].y;
+    if (main[dn].s > main[up].s) { tx = -tx; ty = -ty; }
+    const l = Math.hypot(tx, ty);
+    return l > 0 ? [tx / l, ty / l] : null;
+  };
+  // length of the rebuilt stretch
+  const Lj = Math.max(2.5 * bd, 10 * W, 5 * pxM, 500);
+  let ia = pts.length - 1, run = 0;
+  while (ia > 1 && run < Lj) { run += Math.hypot(pts[ia].x - pts[ia - 1].x, pts[ia].y - pts[ia - 1].y); ia--; }
+  if (pts.length - ia < 4) return;
+  const P0 = pts[ia];
+  // arrival point: the main river point closest to P0 that lies downstream of it
+  let T = tang(bi);
+  if (!T) return;
+  let jb = -1, jd = Infinity;
+  for (let j = 0; j < main.length; j++) {
+    const p = main[j];
+    if (Math.abs(p.s - main[bi].s) > Lj * 2 + 2000) continue;
+    const dx = p.x - P0.x, dy = p.y - P0.y, d = Math.hypot(dx, dy);
+    if (d < 0.5 * Lj || d > 2 * Lj || (dx * T[0] + dy * T[1]) < 0.35 * d) continue;
+    if (d < jd) { jd = d; jb = j; }
+  }
+  if (jb < 0) return;
+  const J = main[jb];
+  T = tang(jb) ?? T;
+  // approach from the tributary's side, angled into the main channel
+  const side = Math.sign(T[0] * (P0.y - J.y) - T[1] * (P0.x - J.x)) || 1;
+  const phi = -side * (20 + 15 * hash2(jb, 77)) * Math.PI / 180;
+  const T1x = Math.cos(phi) * T[0] - Math.sin(phi) * T[1], T1y = Math.sin(phi) * T[0] + Math.cos(phi) * T[1];
+  const k0 = Math.max(0, ia - 2);
+  let T0x = P0.x - pts[k0].x, T0y = P0.y - pts[k0].y;
+  const l0 = Math.hypot(T0x, T0y) || 1; T0x /= l0; T0y /= l0;
+  const D = Math.hypot(J.x - P0.x, J.y - P0.y);
+  const nOut = pts.length - ia;
+  for (let i = 1; i < nOut; i++) {
+    const u = i / (nOut - 1), u2 = u * u, u3 = u2 * u;
+    const h00 = 2 * u3 - 3 * u2 + 1, h10 = u3 - 2 * u2 + u, h01 = -2 * u3 + 3 * u2, h11 = u3 - u2;
+    const p = pts[ia + i];
+    p.x = h00 * P0.x + h10 * T0x * D + h01 * J.x + h11 * T1x * D;
+    p.y = h00 * P0.y + h10 * T0y * D + h01 * J.y + h11 * T1y * D;
+  }
 }
 
 /** floodplain: smooth the relief across the meander belt and tint the plain */
@@ -584,27 +844,81 @@ function drawBelt(R: Raster, M: number, ax: number, ay: number, bx: number, by: 
     }
 }
 
-/** an abandoned meander loop: a crescent of still water */
-function drawOxbow(R: Raster, M: number, cx: number, cy: number, r: number, w: number, facing: number, h: number) {
-  if (r < 1.5 || w < 0.25) return;
-  const ext = r + w + 2;
-  const x0 = Math.max(0, Math.floor(cx - ext)), x1 = Math.min(M - 1, Math.ceil(cx + ext));
-  const y0 = Math.max(0, Math.floor(cy - ext)), y1 = Math.min(M - 1, Math.ceil(cy + ext));
-  const keep = Math.PI * (0.62 + 0.2 * h);      // half angle of the arc kept
-  const hw = Math.max(0.5, w / 2);
-  for (let j = y0; j <= y1; j++)
-    for (let i = x0; i <= x1; i++) {
-      const dx = i - cx, dy = j - cy;
-      const d = Math.hypot(dx, dy);
-      let a = Math.atan2(dy, dx) - facing;
-      a = Math.atan2(Math.sin(a), Math.cos(a));
-      const away = Math.abs(a);                   // 0 = side away from the channel
-      if (away > keep) continue;
-      const taper = clamp01((keep - away) / 0.7);
-      const c = clamp01(hw * taper + 0.5 - Math.abs(d - r));
-      const o = j * M + i;
-      if (c > R.cov[o]) R.cov[o] = c;
+/** Oxbow lakes: abandoned meander loops left in the floodplain.  Each meander wavelength
+ *  of a lowland meandering reach has a small chance of one; it is a lumpy horseshoe a
+ *  few channel widths across, its open side (the old cut-off neck) facing the river,
+ *  set a little way off the bank, narrower than the river and pinching out at both
+ *  horns where they have silted up.  Placed only where it fits in the plain clear of
+ *  the live channel. */
+function drawOxbows(R: Raster, M: number, ok: Map<number, number>, pts: CP[], seed: number,
+  pxM: number, toPx: (x: number) => number, toPy: (y: number) => number) {
+  const done = new Set<number>();
+  for (const [i, fpw] of ok) {
+    const m = Math.floor(pts[i].u / 11);
+    if (done.has(m)) continue;
+    done.add(m);
+    if (hash2(m, seed + 900) > 0.13) continue;
+    // the channel point nearest the chosen phase within this wavelength
+    const c = 11 * (m + hash2(m, seed + 901));
+    let bi = -1, bd = Infinity;
+    for (let j = Math.max(1, i - 400); j < Math.min(pts.length - 1, i + 400); j++) {
+      if (!ok.has(j)) continue;
+      const d = Math.abs(pts[j].u - c);
+      if (d < bd) { bd = d; bi = j; }
     }
+    if (bi < 0 || bd > 1) continue;
+    const P = pts[bi], W = P.w;
+    const h = hash2(m, seed + 902), h2 = hash2(m, seed + 903);
+    const Rr = (2.2 + 1.8 * h) * W;                       // loop radius
+    const wo = (0.55 + 0.35 * h2) * W;                   // lake width
+    if (wo < 0.7 * pxM || Rr < 3 * pxM) continue;
+    const gap = (0.6 + 2.2 * hash2(m, seed + 904)) * W;
+    if (2 * Rr + gap + W > 0.5 * fpw) continue;           // must fit in the plain
+    let tx = pts[bi + 1].x - pts[bi - 1].x, ty = pts[bi + 1].y - pts[bi - 1].y;
+    const tl = Math.hypot(tx, ty) || 1; tx /= tl; ty /= tl;
+    const side = hash2(m, seed + 905) < 0.5 ? -1 : 1;
+    const nx = -ty * side, ny = tx * side;
+    const cx = P.x + nx * (0.5 * W + gap + Rr), cy = P.y + ny * (0.5 * W + gap + Rr);
+    const face = Math.atan2(ny, nx);                     // centre -> away from the river
+    const keep = Math.PI * (0.68 + 0.17 * hash2(m, seed + 906));
+    const ph1 = 6.2832 * hash2(m, seed + 907), ph2 = 6.2832 * hash2(m, seed + 908), el = 1 + 0.35 * hash2(m, seed + 909);
+    // sample the loop; reject if any of it comes near the live channel
+    const NS = 64, lx: number[] = [], ly: number[] = [], lw: number[] = [];
+    for (let k = 0; k <= NS; k++) {
+      const a = -keep + 2 * keep * k / NS, th = face + a;
+      const rr = Rr * (1 + 0.13 * Math.sin(2 * a + ph1) + 0.07 * Math.sin(3 * a + ph2));
+      // ellipse stretched along the river
+      const ex = Math.cos(th) * rr, ey = Math.sin(th) * rr;
+      const al = ex * tx + ey * ty, ac = ex * nx + ey * ny;
+      lx.push(cx + tx * al * el + nx * ac); ly.push(cy + ty * al * el + ny * ac);
+      const t = k / NS;
+      lw.push(0.5 * wo * Math.pow(Math.sin(Math.PI * t), 0.7) * (0.8 + 0.4 * Math.sin(5 * a + ph2)));
+    }
+    let clear = true;
+    for (let k = 0; k <= NS && clear; k += 4)
+      for (let j = Math.max(0, bi - 600); j < Math.min(pts.length, bi + 600); j += 2) {
+        const dx = pts[j].x - lx[k], dy = pts[j].y - ly[k];
+        if (dx * dx + dy * dy < Math.pow(0.5 * pts[j].w + 0.6 * W + 0.5 * wo, 2)) { clear = false; break; }
+      }
+    if (!clear) continue;
+    for (let k = 0; k < NS; k++) {
+      const hwp = 0.5 * (lw[k] + lw[k + 1]) / pxM;
+      if (hwp <= 0.05) continue;
+      const ax = toPx(lx[k]), ay = toPy(ly[k]), bx = toPx(lx[k + 1]), by = toPy(ly[k + 1]);
+      const RR = hwp + 1;
+      const x0 = Math.max(0, Math.floor(Math.min(ax, bx) - RR)), x1 = Math.min(M - 1, Math.ceil(Math.max(ax, bx) + RR));
+      const y0 = Math.max(0, Math.floor(Math.min(ay, by) - RR)), y1 = Math.min(M - 1, Math.ceil(Math.max(ay, by) + RR));
+      const dx = bx - ax, dy = by - ay, L2 = dx * dx + dy * dy;
+      for (let yy = y0; yy <= y1; yy++) for (let xx = x0; xx <= x1; xx++) {
+        let u = L2 > 0 ? ((xx - ax) * dx + (yy - ay) * dy) / L2 : 0;
+        u = u < 0 ? 0 : u > 1 ? 1 : u;
+        const d = Math.hypot(xx - ax - u * dx, yy - ay - u * dy);
+        const cv = clamp01(hwp + 0.5 - d);
+        const o = yy * M + xx;
+        if (cv > R.cov[o]) R.cov[o] = cv;
+      }
+    }
+  }
 }
 
 // per-line scratch: nearest-centreline frame for every pixel near a resolved channel
@@ -631,7 +945,7 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
     if (!resolved && eph && ((A.s / dashLen) % 1 + 1) % 1 > 0.62) continue;
     const ax = toPx(A.x), ay = toPy(A.y), bx = toPx(B.x), by = toPy(B.y);
     const belt = Math.max(A.w, B.w) * (1 + 3.2 * Math.max(A.br, B.br));
-    const wpxLine = Math.max(A.w / pxM, Math.min(3.2, Math.max(0, 0.9 + 0.45 * Math.log2(Math.max(A.imp, 1e-9) / qv))));
+    const wpxLine = Math.max(A.w / pxM, Math.min(1.35, Math.max(0.7, 0.8 + 0.12 * Math.log2(Math.max(A.imp, 1e-9) / qv))));
     const hwB = resolved ? 0.5 * Math.max(eph || A.br > 0.25 ? belt : Math.max(A.w, B.w) * 1.05, A.w) / pxM : 0.5 * wpxLine;
     const RR = hwB + 1.5;
     const x0 = Math.max(0, Math.floor(Math.min(ax, bx) - RR)), x1 = Math.min(M - 1, Math.ceil(Math.max(ax, bx) + RR));
