@@ -151,6 +151,20 @@ function cubic(p0: number, p1: number, p2: number, p3: number, t: number) {
   return p1 + 0.5 * t * (p2 - p0 + t * (2 * p0 - 5 * p1 + 4 * p2 - p3 + t * (3 * (p1 - p2) + p3 - p0)));
 }
 
+// orthonormal frames (a, b, c) for the gully noise: 13 fixed directions
+const GULLY_AXES: [number[], number[], number[]][] = (() => {
+  const dirs = [[1, 0, 0], [0, 1, 0], [0, 0, 1], [1, 1, 0], [1, -1, 0], [1, 0, 1], [1, 0, -1], [0, 1, 1], [0, 1, -1],
+    [1, 1, 1], [1, -1, 1], [1, 1, -1], [-1, 1, 1]];
+  return dirs.map((d) => {
+    const l = Math.hypot(d[0], d[1], d[2]); const a = d.map((v) => v / l);
+    const r = Math.abs(a[2]) < 0.9 ? [0, 0, 1] : [1, 0, 0];
+    let b = [a[1] * r[2] - a[2] * r[1], a[2] * r[0] - a[0] * r[2], a[0] * r[1] - a[1] * r[0]];
+    const lb = Math.hypot(b[0], b[1], b[2]); b = b.map((v) => v / lb);
+    const c = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    return [a, b, c] as [number[], number[], number[]];
+  });
+})();
+
 /**
  * Heights (m) for an (nx x ny) lattice of lon/lat points. Returns heights and ice class.
  * lon/lat in degrees; `minWave` is the shortest wavelength worth synthesising (m).
@@ -222,9 +236,6 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       const gE = gsx / Math.max(pxE * cl, 50), gN = -gsy / pxN;          // m per m, east / north
       const gmag = Math.hypot(gE, gN);
       const de = gmag > 1e-6 ? -gE / gmag : 1, dn = gmag > 1e-6 ? -gN / gmag : 0;   // downslope
-      // 3D unit vectors along (u) and across (v) the slope
-      const ux = de * ex + dn * nxv, uy = de * ey + dn * nyv, uz = dn * nzv;
-      const vx = -dn * ex + de * nxv, vy = -dn * ey + de * nyv, vz = de * nzv;
       // Erosion-style fBm (derivative damping): where earlier octaves are steep,
       // later ones are suppressed, so valley floors and lower slopes stay smooth
       // while crests and spurs keep their detail.
@@ -241,7 +252,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
           const vE = perlin(c0x + ex * e, c0y + ey * e, c0z);
           const vN = perlin(c0x + nxv * e, c0y + nyv * e, c0z + nzv * e);
           dsx += (vE - v) / e; dsy += (vN - v) / e;
-          w = 1 / (1 + 0.55 * (dsx * dsx + dsy * dsy));
+          w = 1 / (1 + 0.2 * (dsx * dsx + dsy * dsy));
         }
         if (mount > 0) v = (1 - mount) * v + mount * (0.75 - 1.5 * Math.abs(v)); // ridged in mountains
         s += v * a * w * (o === octaves - 1 ? lastW : 1);
@@ -252,15 +263,29 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       // folded into V-shaped incisions. Strength grows with slope and relief.
       const steep = Math.min(1, gmag / 0.06) * Math.min(1, (relief + 80) / 500);
       if (steep > 0.02 && base > 0) {
-        let gs = 0, gw = 3200, ga = 1;
-        for (let o = 0; o < 4 && gw > minWave; o++) {
-          const fa = 1 / (gw * 4), fc = 1 / gw;
-          const n1 = perlin((ux * px + uy * py + uz * pz) * fa + 31.7 * o,
-                            (vx * px + vy * py + vz * pz) * fc + 7.1,
-                            pz * fc * 0.25 + 3.3 * o);
-          gs += ga * (0.5 - Math.abs(n1)) * 2;   // ridged: sharp gully floors, rounded spurs
-          gw *= 0.5; ga *= 0.55;
+        // Noise stretched 4:1 along fixed global axes (so the pattern has no seams
+        // or phase jumps); each axis is weighted by how well its local projection
+        // lines up with the downslope direction, so gullies follow the terrain.
+        let gs = 0, wsum = 0;
+        for (const [ax, bx, cx] of GULLY_AXES) {
+          const pe = ax[0] * ex + ax[1] * ey, pn = ax[0] * nxv + ax[1] * nyv + ax[2] * nzv;
+          const plen2 = pe * pe + pn * pn;
+          if (plen2 < 0.15) continue;
+          const al = Math.abs(pe * de + pn * dn) / Math.sqrt(plen2);
+          const wq = Math.pow(al, 8) * plen2;
+          if (wq < 0.02) continue;
+          const A = px * ax[0] + py * ax[1] + pz * ax[2];
+          const B = px * bx[0] + py * bx[1] + pz * bx[2];
+          const C = px * cx[0] + py * cx[1] + pz * cx[2];
+          let g = 0, gw = 3200, ga = 1;
+          for (let o = 0; o < 4 && gw > minWave; o++) {
+            const n1 = perlin(A / (gw * 4) + 31.7 * o, B / gw + 7.1, C / gw + 3.3 * o);
+            g += ga * (0.5 - Math.abs(n1)) * 2;            // ridged: sharp gully floors, rounded spurs
+            gw *= 0.5; ga *= 0.55;
+          }
+          gs += wq * g; wsum += wq;
         }
+        gs /= Math.max(wsum, 1e-6);
         s += gs * steep * (25 + 0.22 * relief + 0.015 * Math.min(ab, 4000));
       }
       let h = base + s;
