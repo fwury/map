@@ -464,7 +464,7 @@ function isLake(lm: { w: number; h: number; d: Uint8Array }, lon: number, lat: n
 // (1 floodplain, 2 swamp forest, 3 marsh, 4 bog, 5 fen, 6 permafrost mire,
 //  7 inland delta, 8 salt marsh, 9 salt pan, 10 mangrove, 11 delta marsh)
 const PLAYA = 10;                                  // dry salt pan class: no water level
-const WET_POND = [0, 0.0, 0.03, 0.12, 0.12, 0.08, 0.22, 0.12, 0.1, 0, 0.02, 0.1];
+const WET_POND = [0, 0.0, 0.03, 0.12, 0.12, 0.08, 0.22, 0.12, 0.1, 0, 0.02, 0.03];
 const WET_TINT: [number, number, number, number][] = [
   [0, 0, 0, 0], [176, 222, 186, 0.25], [120, 178, 130, 0.45], [170, 208, 168, 0.4], [196, 196, 168, 0.4],
   [188, 206, 170, 0.35], [200, 205, 190, 0.35], [150, 205, 175, 0.4], [205, 215, 200, 0.4], [238, 234, 222, 0.85],

@@ -92,8 +92,95 @@ function parse(buf: ArrayBuffer): Line[] {
       L.x0 = Math.min(L.x0, p[0]); L.x1 = Math.max(L.x1, p[0]); L.y0 = Math.min(L.y0, p[1]); L.y1 = Math.max(L.y1, p[1]);
     });
     out.push(L);
+    if (flags & F_DISTRIB) { wiggleLine(L); deltaBranches(L, out, 0); L.x0 = Infinity; bbox(L); }
   }
   return out;
+}
+
+function bbox(L: Line) {
+  L.x0 = Infinity; L.x1 = -Infinity; L.y0 = Infinity; L.y1 = -Infinity;
+  for (let k = 0; k < L.lon.length; k++) {
+    L.x0 = Math.min(L.x0, L.lon[k]); L.x1 = Math.max(L.x1, L.lon[k]); L.y0 = Math.min(L.y0, L.lat[k]); L.y1 = Math.max(L.y1, L.lat[k]);
+  }
+}
+
+const KM_DEG = 111.32;
+/** distributaries: bake an irregular course into the geometry (no draw-time wander), so
+ *  branches can start exactly on their parent */
+function wiggleLine(L: Line) {
+  const n = L.lon.length;
+  if (n < 3) return;
+  const cl = Math.cos(L.lat[0] * Math.PI / 180);
+  const seed = (L.rid * 2654435761) >>> 0;
+  let d = 0;
+  const dx = new Float64Array(n), dy = new Float64Array(n);
+  for (let k = 0; k < n; k++) {
+    if (k) d += Math.hypot((L.lon[k] - L.lon[k - 1]) * cl, L.lat[k] - L.lat[k - 1]) * KM_DEG;
+    const k0 = Math.max(0, k - 1), k1 = Math.min(n - 1, k + 1);
+    const ex = (L.lon[k1] - L.lon[k0]) * cl, ey = L.lat[k1] - L.lat[k0], el = Math.hypot(ex, ey) || 1;
+    const off = (0.5 * cnoise(d / 4, seed + 1) + 0.22 * cnoise(d / 1.3, seed + 2)) * Math.min(1, d / 2);   // km
+    dx[k] = -ey / el * off / (KM_DEG * cl); dy[k] = ex / el * off / KM_DEG;
+  }
+  for (let k = 1; k < n; k++) { L.lon[k] += dx[k]; L.lat[k] += dy[k]; }
+}
+
+/** A delta's distributary network: every channel sheds side branches at irregular
+ *  intervals; a branch diverges 25-50 degrees, wanders, and swings back toward the
+ *  seaward direction; branches branch again (3 levels), and some end short of the
+ *  sea like the backwater channels of real deltas.  Built once per chunk, so every
+ *  tile sees the same network. */
+function deltaBranches(P: Line, out: Line[], depth: number) {
+  const n = P.lon.length;
+  if (n < 3 || depth > 2) return;
+  const cl = Math.cos(P.lat[0] * Math.PI / 180);
+  const cum = new Float64Array(n);
+  for (let k = 1; k < n; k++) cum[k] = cum[k - 1] + Math.hypot((P.lon[k] - P.lon[k - 1]) * cl, P.lat[k] - P.lat[k - 1]) * KM_DEG;
+  const Lt = cum[n - 1];
+  if (Lt < 3) return;
+  const seed = (P.rid * 2654435761 + depth * 977) >>> 0;
+  // seaward direction of the whole parent channel: branches swing back to it
+  const phiT = Math.atan2(P.lat[n - 1] - P.lat[0], (P.lon[n - 1] - P.lon[0]) * cl);
+  const sp = Math.min(9, Math.max(1.5, Lt / (7 - 2 * depth)));
+  const prob = [0.7, 0.45, 0.3][depth];
+  let k = 0;
+  for (let m = 0; ; m++) {
+    const dc = sp * (m + 0.5 + 0.7 * (hash2(m, seed + 1) - 0.5));
+    if (dc > Lt - 1.5) break;
+    if (hash2(m, seed + 2) > prob) continue;
+    while (k < n - 2 && cum[k + 1] < dc) k++;
+    const t = (dc - cum[k]) / Math.max(cum[k + 1] - cum[k], 1e-9);
+    const lon0 = P.lon[k] + (P.lon[k + 1] - P.lon[k]) * t, lat0 = P.lat[k] + (P.lat[k + 1] - P.lat[k]) * t;
+    const hx = (P.lon[k + 1] - P.lon[k]) * cl, hy = P.lat[k + 1] - P.lat[k];
+    const phi = Math.atan2(hy, hx);
+    const side = hash2(m, seed + 3) < 0.5 ? -1 : 1;
+    const ang = side * (25 + 25 * hash2(m, seed + 4)) * Math.PI / 180;
+    const rem = Lt - dc;
+    const blen = rem * (0.45 + 0.65 * hash2(m, seed + 5));
+    const step = Math.max(0.2, blen / 40);
+    const nb = Math.max(3, Math.ceil(blen / step) + 1);
+    const q0 = P.q[k] * (0.12 + 0.25 * hash2(m, seed + 6));
+    const bs = (P.rid * 31 + m * 7919 + (depth + 1) * 1000003) | 0;
+    const f = () => new Float64Array(nb);
+    const B: Line = {
+      order: P.order, flags: (P.flags & (F_INLAND | F_SEASONAL | F_EPHEMERAL)) | F_DISTRIB, rid: bs, endRid: -1,
+      lon: f(), lat: f(), q: f(), s: f(), a: f(), ph: f(), th: f(), br: f(), an: f(), fpw: f(), sl: f(), cf: f(),
+      x0: 0, x1: 0, y0: 0, y1: 0,
+    };
+    let x = lon0 * cl, y = lat0, dd = 0;
+    const sb = (bs * 2654435761) >>> 0;
+    for (let i = 0; i < nb; i++) {
+      B.lon[i] = x / cl; B.lat[i] = y;
+      B.q[i] = q0; B.s[i] = P.s[k] - dd * 1000 / 1000; B.a[i] = P.a[k]; B.fpw[i] = P.fpw[k] * 0.5;
+      B.sl[i] = P.sl[k]; B.th[i] = 20;
+      let rel0 = phi + ang - phiT; rel0 = Math.atan2(Math.sin(rel0), Math.cos(rel0));
+      const psi = rel0 * Math.exp(-dd / (0.45 * blen)) + 0.45 * cnoise(dd / 2.2, sb + 1) + 0.2 * cnoise(dd / 0.7, sb + 2);
+      x += Math.cos(phiT + psi) * step / KM_DEG; y += Math.sin(phiT + psi) * step / KM_DEG;
+      dd += step;
+    }
+    bbox(B);
+    out.push(B);
+    deltaBranches(B, out, depth + 1);
+  }
 }
 
 
@@ -347,7 +434,12 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       w *= (0.72 + 0.56 * vnoise(u / 7, seed + 3)) * (1 - 0.4 * cf) * (1 + 0.5 * an);
       const broad = Math.max(0, vnoise(u / 90, seed + 7) - 0.82) / 0.18;
       w *= 1 + 3.5 * broad * broad * an;
-      if (estu) { const Lc = 60 * w; w *= Math.exp(Math.max(0, Math.min(4, (4 * Lc - s) / Lc))); }
+      // estuary funnel: widens 3-8x toward the mouth over a convergence length of ~20 W
+      if (estu) {
+        const w0 = width_m(L.q[n - 1]), Lb = Math.min(20 * w0, 30000);
+        const F = Math.min(8, 3 + 1.2 * Math.log10(Math.max(L.q[n - 1], 100) / 100));
+        w *= 1 + (F - 1) * Math.exp(-Math.max(0, s - L.s[n - 1] * 1000) / Lb);
+      }
       return w;
     };
     const mkPoint = (o: AxisPt, oy: number): CP => {
@@ -396,6 +488,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
           const f = Math.min(1, Math.max(0, (S / pxM - 5) / 10)) * Math.min(1, Math.max(0, S / (8 * wq) - 1));
           if (f > 0) off += 0.1 * S * (1 - 0.4 * cf) * f * cnoise(sM / S, seed + 61 + o);
         }
+        if (isDist) off = 0;
         // floodplain belt follows the meander-belt centre, width varying along the river
         if (i % bstride === 0 || i === nSeg) {
           const q = lerp(L.q, k, t);
@@ -516,7 +609,7 @@ function drawOxbow(R: Raster, M: number, cx: number, cy: number, r: number, w: n
 
 // per-line scratch: nearest-centreline frame for every pixel near a resolved channel
 let FS = 0;
-let fD = new Float32Array(0), fS = new Float64Array(0), fU = new Float64Array(0), fN = new Float32Array(0), fK = new Int32Array(0), fT = new Float32Array(0);
+let fD = new Float32Array(0), fS = new Float64Array(0), fU = new Float64Array(0), fE = new Uint8Array(0), fN = new Float32Array(0), fK = new Int32Array(0), fT = new Float32Array(0);
 let fStamp = new Int32Array(0);
 let stampId = 0;
 
@@ -524,7 +617,7 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
   toPx: (x: number) => number, toPy: (y: number) => number, seed: number, eph: boolean) {
   const MM = M * M;
   if (FS !== MM) {
-    FS = MM; fD = new Float32Array(MM); fS = new Float64Array(MM); fU = new Float64Array(MM); fN = new Float32Array(MM);
+    FS = MM; fD = new Float32Array(MM); fS = new Float64Array(MM); fU = new Float64Array(MM); fE = new Uint8Array(MM); fN = new Float32Array(MM);
     fK = new Int32Array(MM); fT = new Float32Array(MM); fStamp = new Int32Array(MM);
   }
   const stamp = ++stampId;
@@ -566,7 +659,7 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
           fS[o] = A.s + (B.s - A.s) * t; fU[o] = A.u + (B.u - A.u) * t;
           const endCap = (k === 0 && t <= 0) || (k === pts.length - 2 && t >= 1);
           const pr = ex * nxv + ey * nyv;
-          fN[o] = (endCap ? (pr < 0 ? -d : d) : pr) * pxM;
+          fN[o] = (endCap ? (pr < 0 ? -d : d) : pr) * pxM; fE[o] = endCap ? 1 : 0;
         }
       }
   }
@@ -581,7 +674,10 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
     const reach = eph || br > 0.25 ? Math.max(bed, hw) : hw * 1.05;
     if (an_ < reach + pxM && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01((an_ - reach) / pxM));
     let water = 0, bar = 0, isl = 0;
-    if (eph) {
+    if (fE[o]) {
+      // round end cap (mouth / line end): plain water, no along-channel patterns
+      water = clamp01(((eph || br > 0.25 ? Math.max(bed, hw) : hw) - an_) / pxM + 0.5) * (eph ? 0.35 : 1);
+    } else if (eph) {
       // dry sandy bed with a faint, wandering low-water thread
       bar = clamp01((bed - an_) / pxM + 0.5);
       const th = (vnoise(U / 12, seed + 7) - 0.5) * bed;
