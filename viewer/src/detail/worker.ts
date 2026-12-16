@@ -244,6 +244,9 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
   const n = nx * ny;
   const out = new Float32Array(n);
   const lake = new Float32Array(n).fill(-1e9);   // lake surface level, -1e9 = none
+  const ljit = new Float32Array(n);               // shoreline displacement (m of elevation)
+  const lfr = new Float32Array(n);                // smooth lake footprint 0..1
+  const lnz = new Float32Array(n);                // footprint noise (large lakes)
   const wcl = new Uint8Array(n);                  // water class (jittered nearest)
   const ice = new Uint8Array(n);
   const tmp = new Float32Array(n);
@@ -370,12 +373,39 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       ice[j * nx + i] = cls;
       // lakes: level of the lake cells among the four surrounding source pixels;
       // the refined surface then draws the shore where it crosses that level
-      let lv = -1e9;
-      for (let b = 0; b <= 1; b++) for (let a = 0; a <= 1; a++) {
+      // A smooth lake footprint (distance-weighted lake fraction over 4 x 4 source
+      // pixels) lowers the effective level away from the mapped lake, so the refined
+      // terrain shapes the shore but cannot spill into neighbouring low ground, and no
+      // edge follows the source pixel grid.
+      let lv = -1e9, fw = 0, fs = 0, lsum = 0;
+      for (let b = -1; b <= 2; b++) for (let a = -1; a <= 2; a++) {
+        const dd = (a - tx) * (a - tx) + (b - ty) * (b - ty);
+        const wgt = Math.exp(-dd / 0.9);
         const c = win.wcls(ix + a, iy + b);
-        if (c > 0 && c < 32) lv = Math.max(lv, win.wlv(ix + a, iy + b));
+        fs += wgt;
+        if (c > 0 && c < 32 && c !== PLAYA) { fw += wgt; lsum += wgt * win.wlv(ix + a, iy + b); }
       }
+      if (fw > 0) { const fl = fw / fs; lfr[j * nx + i] = fl; if (fl >= 0.06) lv = lsum / fw; }
       lake[j * nx + i] = lv;
+      if (lv > -1e8) {
+        // shoreline displacement: large lakes get bays, peninsulas and islands in their
+        // shallows (warped multi-scale noise); small lakes stay simple.  The offset is an
+        // elevation = slope x horizontal shift, so the shore moves by ~D whatever the slope.
+        let cnt = 0;
+        for (let b = -3; b <= 3; b++) for (let a = -3; a <= 3; a++) { const c = win.wcls(ix + a, iy + b); if (c > 0 && c < 32 && c !== PLAYA) cnt++; }
+        const sz = cnt / 49;
+        if (sz > 0.08) {
+          const D = (250 + 3200 * sz * sz);
+          const q = 1 / 5200, ww = 0.6 * perlin(px * q * 0.5 + 41.3, py * q * 0.5, pz * q * 0.5);
+          let nz = 0, f = q, am = 0.55;
+          for (let o = 0; o < 4 && 1 / f > 2 * minWave; o++) {
+            nz += am * perlin(px * f + ww + 13.1 * o, py * f - ww, pz * f + 5.7 * o);
+            f *= 2.3; am *= 0.55;
+          }
+          ljit[j * nx + i] = nz * 1.6 * D * Math.max(gmag, 0.0015);
+          lnz[j * nx + i] = nz * (0.35 + 1.1 * sz);
+        }
+      }
       wcl[j * nx + i] = win.wcls(Math.round(fx + jx), Math.round(fy + jy));
       // the stored temperature belongs to the smooth surface: apply the lapse rate to the
       // added relief, plus a little jitter so snow and tree lines are ragged
@@ -383,7 +413,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       tmp[j * nx + i] = temp - LAPSE * (Math.max(h, 0) - Math.max(base, 0)) / 1000 + tj;
     }
   }
-  return { h: out, ice, tmp, lake, wcl };
+  return { h: out, ice, tmp, lake, wcl, ljit, lfr, lnz };
 }
 
 // ---------------------------------------------------------------- palette
@@ -433,6 +463,7 @@ function isLake(lm: { w: number; h: number; d: Uint8Array }, lon: number, lat: n
 // wetland textures: share of open water and a tint, by Stage 6 wetland class
 // (1 floodplain, 2 swamp forest, 3 marsh, 4 bog, 5 fen, 6 permafrost mire,
 //  7 inland delta, 8 salt marsh, 9 salt pan, 10 mangrove, 11 delta marsh)
+const PLAYA = 10;                                  // dry salt pan class: no water level
 const WET_POND = [0, 0.0, 0.03, 0.12, 0.12, 0.08, 0.22, 0.12, 0.1, 0, 0.02, 0.1];
 const WET_TINT: [number, number, number, number][] = [
   [0, 0, 0, 0], [176, 222, 186, 0.25], [120, 178, 130, 0.45], [170, 208, 168, 0.4], [196, 196, 168, 0.4],
@@ -466,7 +497,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
   };
   let riv = null;
   try { riv = await rasterRivers(level, lon0, lat0, span, M, pxM, slopeAt); } catch (e) { riv = null; }
-  const { h, ice, tmp, lake, wcl } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25), riv ? riv.damp : null, win);
+  const { h, ice, tmp, lake, wcl, ljit, lfr, lnz } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25), riv ? riv.damp : null, win);
   const lm = await lakeMap;
   const img = new Uint8ClampedArray(TILE * TILE * 4);
   // hillshade: sun from the NW at 45°, vertical exaggeration easing off as pixels shrink
@@ -482,7 +513,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
       const k0 = k;
       let e = h[k];
       const lk = lake[k];
-      const inLake = lk > -1e8 && e < lk;
+      const inLake = lk > -1e8 && e + ljit[k] < lk + Math.min(0, (lfr[k] + lnz[k] - 0.55) * 60);
       let land = e > 0 && !inLake;
       if (lk > -1e8 && e > 0 && !inLake && e < lk + 0.5) land = true;
       const ic = ice[k];
