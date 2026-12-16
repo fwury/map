@@ -62,15 +62,16 @@ def export(out, planet):
     prov = sphere.cube_to_equirect_nearest(np.load(S / "province.npy"), width)
     bnd = sphere.cube_to_equirect_nearest(np.load(S / "boundary.npy"), width)
     ice = sphere.cube_to_equirect_nearest(np.load(S / "ice.npy"), width)
+    temp = sphere.cube_to_equirect(np.load(S / "temperature.npy"), width)
     print(f"  resampled to equirect {width}x{width//2} in {time.time()-t0:.1f}s")
 
     if out.exists():
         shutil.rmtree(out)
     (out / "tiles").mkdir(parents=True)
-    relief = tiles.render_relief(elev, land, planet.radius_km, ice)
+    relief = tiles.render_relief(elev, land, planet.radius_km, ice, temp=temp)
     tiles.write_pyramid(relief, out / "tiles" / "relief", MAX_Z, fmt="jpg")
     tiles.write_float_pyramid(elev, out / "tiles" / "elevation", MAX_Z, tiles.encode_elevation_rg16,
-                              aux=ice.astype(np.uint8))
+                              aux=tiles.encode_ice_temp(ice, temp))
 
     # plates overlay (RGBA): tinted plates, boundaries coloured by type
     pal = _palette(int(plate.max()) + 1).astype(np.uint8)

@@ -84,3 +84,29 @@ Feedback addressed: pixels and squares when zooming, straight and regular archip
 - re-thresholded coastline, hillshade, and ice from the tile blue channel with ragged edges
 
 This works down to ~25 m wavelengths (z13). The 3D mesh uses the smooth upsampled surface; fine relief is in the shading. Default vertical exaggeration is now 2×.
+
+## Revision 1.3: author masks, inland seas, polar ice
+
+Feedback addressed: the southern inland sea should be a Mediterranean with a strait and an Italy/Greece-like archipelago; unnatural large inland seas; an odd polar archipelago; abrupt green-to-ice jumps.
+
+**Author masks** (`worldgen/masks.py`, `world/landmass/masks.yaml`). An image the author paints can now set the coastline exactly. The relief under it stays procedural.
+- Blue pixels are sea and green or white pixels are land.
+- With `outline_defines_coast`, the thin dark line is the coast: each region it encloses takes its majority colour, so painted-over leftovers follow the line.
+- The image is placed by its lon/lat footprint and blended in over `feather_px`. A few km of fractal wiggle is added at full-grid scale.
+- Seas inside a mask are always kept, even if landlocked.
+- The southern Mediterranean now comes from `reference/southern-mediterranean-edit-v1.jpg`: one sea, open to the ocean through the western strait, with the Greek-style archipelago opening into the eastern sea.
+
+To add another edit, drop the image in `reference/` and add an entry to `masks.yaml`.
+
+**Inland seas.**
+- Land-locked seas smaller than ~3M km² are filled as lowland basins unless an intent or mask marks them as lakes or seas. They will return as lakes when hydrology arrives in Stage 5.
+- The eastern marginal sea opens to the ocean through gaps in its island arc and gains two islands.
+- The northern sea is reached through a winding two-step strait with an inner basin.
+- The western gulf has an outlet.
+
+**Polar.** The south-eastern polar archipelago was removed.
+
+**Ice and tundra.**
+- Ice is driven by temperature: sheets grow from cold cores outward with a ragged edge, and valley glaciers appear on cold highlands.
+- Land shades through a grey-green tundra tint as it gets colder before turning to ice, so there is no hard green/white step.
+- Mean temperature is stored in the elevation tiles (blue channel) so deep-zoom tiles blend the same way.

@@ -38,7 +38,7 @@ function loadTile(x: number, y: number): Promise<Src | null> {
         const ice = new Uint8Array(TILE * TILE);
         for (let i = 0; i < h.length; i++) {
           h[i] = px[i * 4] * 256 + px[i * 4 + 1] - 32768;
-          ice[i] = px[i * 4 + 2];
+          ice[i] = px[i * 4 + 2]; // ice class * 64 + (mean annual temp + 40)
         }
         return { h, ice };
       })
@@ -76,6 +76,7 @@ class SrcWindow {
     const s = this.tiles.get(((iy / TILE) | 0) * 2 * this.zx + ((ix / TILE) | 0));
     return s ? s.h[(iy % TILE) * TILE + (ix % TILE)] : -4000;
   }
+  /** raw blue byte: ice class * 64 + (temp + 40) */
   ice(ix: number, iy: number): number {
     iy = iy < 0 ? 0 : iy >= this.H ? this.H - 1 : iy;
     ix = ((ix % this.W) + this.W) % this.W;
@@ -143,6 +144,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
   const n = nx * ny;
   const out = new Float32Array(n);
   const ice = new Uint8Array(n);
+  const tmp = new Float32Array(n);
   const octF = Math.max(0, Math.log2(L0 / minWave));
   const octaves = Math.ceil(octF);
   const lastW = octF - (octaves - 1);
@@ -193,12 +195,16 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       const h = base + s;
       out[j * nx + i] = h;
       // ice class: nearest source pixel, jittered so edges are ragged not square
-      const jx = perlin(px / 4000 + 9.3, py / 4000, pz / 4000) * 0.9;
-      const jy = perlin(px / 4000, py / 4000 + 2.2, pz / 4000) * 0.9;
-      ice[j * nx + i] = win.ice(Math.round(fx + jx), Math.round(fy + jy));
+      const jx = perlin(px / 7000 + 9.3, py / 7000, pz / 7000) * 1.3 + perlin(px / 1800 + 1.1, py / 1800, pz / 1800) * 0.45;
+      const jy = perlin(px / 7000, py / 7000 + 2.2, pz / 7000) * 1.3 + perlin(px / 1800, py / 1800 + 4.4, pz / 1800) * 0.45;
+      const cls = win.ice(Math.round(fx + jx), Math.round(fy + jy)) >> 6;
+      const t = (b0: number, b1: number) => (win.ice(b0, b1) & 63) - 40;
+      const temp = (t(ix, iy) * (1 - tx) + t(ix + 1, iy) * tx) * (1 - ty) + (t(ix, iy + 1) * (1 - tx) + t(ix + 1, iy + 1) * tx) * ty;
+      ice[j * nx + i] = cls;
+      tmp[j * nx + i] = temp;
     }
   }
-  return { h: out, ice };
+  return { h: out, ice, tmp };
 }
 
 // ---------------------------------------------------------------- palette
@@ -232,7 +238,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
   for (let i = 0; i < M; i++) lons[i] = lon0 + (i - 0.5) / TILE * span;
   for (let j = 0; j < M; j++) lats[j] = lat0 - (j - 0.5) / TILE * span;
   const pxM = span / TILE * Math.PI / 180 * radiusM; // pixel size (m) north-south
-  const { h, ice } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25));
+  const { h, ice, tmp } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25));
   const img = new Uint8ClampedArray(TILE * TILE * 4);
   // hillshade: sun from the NW at 45°, vertical exaggeration easing off as pixels shrink
   const zf = Math.min(7, Math.max(1.6, 7 * Math.sqrt(pxM / 5900)));
@@ -244,12 +250,19 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
     const dx = pxM * Math.max(0.05, Math.cos(lat * Math.PI / 180));
     for (let i = 0; i < TILE; i++) {
       const k = (j + 1) * M + (i + 1);
+      const k0 = k;
       const e = h[k];
       const land = e > 0;
       const ic = ice[k];
       if (ic === 1 || ic === 2) { col[0] = 250; col[1] = 251; col[2] = 252; }
       else if (ic === 3 && !land) { col[0] = 236; col[1] = 243; col[2] = 247; }
-      else ramp(e, land ? LAND : SEA, col);
+      else {
+        ramp(e, land ? LAND : SEA, col);
+        if (land) { // cold land fades to pale tundra (keep in sync with tiles.py)
+          const k = 0.85 * Math.min(1, Math.max(0, (4 - tmp[k0]) / 12));
+          col[0] += (226 - col[0]) * k; col[1] += (230 - col[1]) * k; col[2] += (222 - col[2]) * k;
+        }
+      }
       if (land) {
         const g = (v: number) => Math.max(v, 0) * zf;
         const gx = (g(h[k + 1]) - g(h[k - 1])) / (2 * dx);

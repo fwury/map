@@ -177,3 +177,49 @@ def cube_to_equirect_nearest(field, width, chunk_rows=256):
         y = np.clip(((b + 1) / 2 * n).astype(np.int64), 0, n - 1)
         out[r0:r1] = field[face, y, x]
     return out
+
+
+def cube_label(mask):
+    """Connected components of a boolean (6, n, n) cube field, joined across face
+    edges (4-connectivity). Returns (labels (6,n,n) int32 with 0 = background,
+    count)."""
+    from scipy import ndimage as ndi
+    six, n, _ = mask.shape
+    labels = np.zeros(mask.shape, np.int64)
+    off = 0
+    for f in range(6):
+        lab, k = ndi.label(mask[f])
+        labels[f] = np.where(lab > 0, lab + off, 0)
+        off += k
+    parent = np.arange(off + 1)
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    c = cell_centres(n)
+    step = 2.0 / n
+    edges = []
+    for f in range(6):
+        # outward neighbours of the four borders: (rows i, cols j, a, b just outside)
+        edges.append((f, np.full(n, n - 1), np.arange(n), c, np.full(n, 1 + step / 2)))   # b > 1
+        edges.append((f, np.zeros(n, int), np.arange(n), c, np.full(n, -1 - step / 2)))
+        edges.append((f, np.arange(n), np.full(n, n - 1), np.full(n, 1 + step / 2), c))   # a > 1
+        edges.append((f, np.arange(n), np.zeros(n, int), np.full(n, -1 - step / 2), c))
+    for f, ii, jj, a, b in edges:
+        p = face_ab_to_xyz(f, a, b)
+        g, a2, b2 = xyz_to_face_ab(p)
+        j2 = np.clip(np.floor((a2 + 1) / 2 * n), 0, n - 1).astype(int)
+        i2 = np.clip(np.floor((b2 + 1) / 2 * n), 0, n - 1).astype(int)
+        la = labels[f, ii, jj]
+        lb = labels[g, i2, j2]
+        for x, y in zip(la[(la > 0) & (lb > 0)], lb[(la > 0) & (lb > 0)]):
+            rx, ry = find(x), find(y)
+            if rx != ry:
+                parent[rx] = ry
+    roots = np.array([find(x) for x in range(off + 1)])
+    uniq, compact = np.unique(roots, return_inverse=True)
+    out = compact[labels].astype(np.int32)   # root of 0 is 0 -> stays 0 (0 is smallest)
+    return out, len(uniq) - 1

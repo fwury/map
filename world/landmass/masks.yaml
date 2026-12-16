@@ -1,0 +1,15 @@
+# Author-drawn land/sea masks. They override the generated coastline exactly inside
+# their footprint (feathered at the edges). Relief, depth and shelves still come from
+# the generator. Georeference: image pixel (x, y) -> lon = lon_left + x / px_per_deg_lon,
+# lat = -(y - y_equator) / px_per_deg_lat (2D equirectangular screenshot).
+- name: Southern Mediterranean (author edit v1)
+  image: reference/southern-mediterranean-edit-v1.jpg
+  lon_left: 50.25
+  y_equator: 15
+  px_per_deg_lat: 22.5
+  px_per_deg_lon: 21.825
+  # translucent overlay in the bottom-right corner of the screenshot: not part of the edit
+  exclude_polygons:
+    - [[790, 1086], [1344, 1086], [1344, 393]]
+  feather_px: 40
+  outline_defines_coast: true   # the thin black stroke is the coast; painted-over leftovers are ignored

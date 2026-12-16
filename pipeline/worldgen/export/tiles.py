@@ -48,9 +48,25 @@ def hillshade(elev, radius_km, azimuth=315.0, altitude=40.0, z=1.0):
     return np.clip(shade, 0, 1)
 
 
-def render_relief(elev, land, radius_km, ice=None, z=7.0):
+TUNDRA = np.array([226, 230, 222.0])
+
+
+def cold_factor(temp_c):
+    """0 for temperate land, 1 for cold tundra / polar desert (mean annual temp)."""
+    return np.clip((4.0 - temp_c) / 12.0, 0, 1)
+
+
+def encode_ice_temp(ice, temp_c):
+    """Blue channel of the elevation tiles: ice class * 64 + (mean temp + 40 degC, 0-63)."""
+    return (ice.astype(np.uint8) * 64 + np.clip(np.round(temp_c + 40), 0, 63).astype(np.uint8)).astype(np.uint8)
+
+
+def render_relief(elev, land, radius_km, ice=None, z=7.0, temp=None):
     """Terrain-style tint + slope shading, RGB uint8. ice: 0 none, 1 sheet, 2 glacier, 3 sea ice."""
     col = np.where(land[..., None], _ramp(elev, LAND_STOPS), _ramp(elev, SEA_STOPS))
+    if temp is not None:   # cold land fades to pale tundra, so ice margins are not green-to-white jumps
+        k = (cold_factor(temp) * 0.85 * land)[..., None]
+        col = col * (1 - k) + TUNDRA * k
     if ice is not None:
         col = np.where((ice == 1)[..., None] | (ice == 2)[..., None], np.array([250, 251, 252.0]), col)
         col = np.where((ice == 3)[..., None], np.array([236, 243, 247.0]), col)
@@ -65,7 +81,7 @@ def render_relief(elev, land, radius_km, ice=None, z=7.0):
 
 
 def encode_elevation_rg16(elev):
-    """Metres as unsigned 16-bit with offset: h = R*256 + G - 32768; B = ice class (0 none, 1 sheet, 2 glacier, 3 sea ice).
+    """Metres as unsigned 16-bit with offset: h = R*256 + G - 32768; B = ice class * 64 + (mean annual temp + 40 C).
     Whole-metre precision is ample at T1 resolution and compresses far better
     than 0.1 m Terrain-RGB."""
     v = np.clip(np.round(elev) + 32768, 0, 65535).astype(np.uint32)

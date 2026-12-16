@@ -32,7 +32,27 @@
 - {name: Bridging archipelago southern reach, kind: archipelago, at: [-13, 6], radius: 6, strength: 0.8}
 - {name: Bridging archipelago northern outlier, kind: archipelago, at: [14, 8], radius: 4, strength: 0.7}
 
-- {name: South-eastern archipelago, kind: archipelago, at: [-48, 108], radius: 8, strength: 0.9}
-- {name: South-eastern archipelago tail, kind: archipelago, at: [-57, 124], radius: 6, strength: 0.8}
 - {name: Western ocean island arc, kind: archipelago, at: [45, -52], radius: 5, strength: 0.7}
 - {name: Equatorial sea of islands, kind: archipelago, at: [-8, 160], radius: 9, strength: 0.7}
+
+# ---- Seas (rev 1.3): every large sea needs an outlet or a reason to be landlocked
+# The southern Mediterranean region (lon 50-112E, lat 0-47S) is an author-drawn mask: see masks.yaml
+- {name: Eastern interior (filled), kind: land, at: [-22, 117], radius: 6.5, strength: 1.1}
+- {name: Southern interior (filled), kind: land, at: [-34.5, 111.5], radius: 3.5, strength: 1.0}
+# great eastern marginal sea: its eastern land barrier becomes an island arc
+- {name: Eastern island arc, kind: archipelago, from: [40, 143], to: [2, 140], width: 6, strength: 1.0}
+- {name: Eastern arc passage (north), kind: sea, from: [31, 140], to: [28, 158], width: 1.6, strength: 1.2}
+- {name: Eastern arc passage (south), kind: sea, from: [13, 138], to: [15, 158], width: 2.0, strength: 1.2}
+- {name: Eastern marginal sea island (north), kind: land, from: [27.5, 121.5], to: [24.5, 123], width: 1.4, strength: 0.95}
+- {name: Eastern marginal sea island (south), kind: land, from: [11, 126], to: [9, 128], width: 1.1, strength: 0.9}
+# northern sea: Bosporus-like outlet to the Middle Sea basin
+- {name: Northern sea strait (upper), kind: sea, from: [53.5, 63], to: [51.5, 58.5], width: 0.8, strength: 0.9}
+- {name: Northern sea inner basin, kind: sea, at: [51, 57.5], radius: 1.4, strength: 1.1}
+- {name: Northern sea strait (lower), kind: sea, from: [50.4, 56.5], to: [48.5, 53], width: 0.8, strength: 0.9}
+# western continent
+- {name: Western interior (filled), kind: land, at: [13, -94], radius: 6, strength: 1.1}
+- {name: Western gulf outlet, kind: sea, from: [33.5, -120], to: [31, -127], width: 1.0, strength: 1.3}
+# remaining noise-made landlocked seas (also caught by the generic fill)
+- {name: North-east interior (filled), kind: land, at: [21.6, 86.6], radius: 5, strength: 1.0}
+- {name: Central interior (filled), kind: land, at: [6, 98.7], radius: 5, strength: 1.0}
+- {name: South-western interior (filled), kind: land, at: [-6.5, -64.3], radius: 5, strength: 1.0}

@@ -239,6 +239,7 @@ def run(n: int = 2048) -> dict:
     intents = yaml.safe_load((WORLD / "landmass" / "intents.yaml").read_text()) or []
     q_int = noise.warp(pts, 0.07, 2.5, 4, perm, 151.0)
     q_int = noise.warp(q_int, 0.025, 9.0, 3, perm, 157.0)
+    q_int = noise.warp(q_int, 0.006, 40.0, 3, perm, 163.0)   # wiggly straits and island outlines
     bias, arch, upl_int = intent_fields(q_int, intents)
     del q_int
     log("guide + intents")
@@ -262,7 +263,7 @@ def run(n: int = 2048) -> dict:
         c = np.cumsum(area[o])
         return field[o[np.searchsorted(c, frac * area.sum())]]
 
-    thr = land_threshold(f, planet.target_land_fraction * 0.93)  # arcs/hotspots/islands add the rest
+    thr = land_threshold(f, planet.target_land_fraction * 0.88)  # arcs/hotspots/islands add the rest
     # archipelago zones: structured synthesis (shelves, big islands, fragments,
     # volcanic arcs, deep basins) - see worldgen/archipelago.py
     from .. import archipelago
@@ -270,8 +271,9 @@ def run(n: int = 2048) -> dict:
     v_arch, arch_trench = archipelago.archipelago_value(pts, a_w, perm, np.random.default_rng(seed + 11))
     f0 = f - thr
     # floor blends toward the deep basin; islands thin out toward the region edge
-    floor = (1 - a_w) * f0 + a_w * -0.75
-    f = (thr + np.maximum(floor, v_arch - 0.5 * (1 - a_w) - 1.2 * (1 - a_w) ** 3)).astype(np.float32)
+    floor = (1 - a_w) * f0 + a_w * -0.75 + 2.2 * a_w * (1 - a_w) * detail   # no smooth ring at the region edge
+    f = (thr + np.maximum(floor, v_arch - 0.5 * (1 - a_w) - 1.2 * (1 - a_w) ** 3)
+         + a_w * np.minimum(bias, 0) * 0.8).astype(np.float32)   # sea intents (passages) still cut through
     arch_trench *= a_w
     if os.environ.get("WG_DEBUG"):
         for nm, arr in (("dbg_f0", f0), ("dbg_v", v_arch), ("dbg_aw", a_w)):
@@ -286,6 +288,15 @@ def run(n: int = 2048) -> dict:
     f = (f + near * (0.10 * hf + 0.09 * (hf2 - 0.45)) * (1 + 0.8 * rug)
          + np.exp(-((c0 + 0.12) / 0.07) ** 2) * 0.10 * np.maximum(hf2 - 0.62, 0) * 2
          * np.clip(patch * 2.5, 0, 1)).astype(np.float32)
+    # author-drawn masks override the coastline exactly (relief stays procedural)
+    from .. import masks
+    lon_deg = np.degrees(np.arctan2(pts[:, 1], pts[:, 0]))
+    mask_w, mask_sd = masks.apply(lat_deg, lon_deg, R)
+    mask_sd = (mask_sd + 16.0 * detail).astype(np.float32)   # few-km fractal wiggle on drawn coasts
+    if mask_w.any():
+        cont_t = np.clip(mask_sd / 300.0, -1.2, 1.0)          # ~66 km to the shelf edge
+        f = (f * (1 - mask_w) + (thr + cont_t) * mask_w).astype(np.float32)
+        log(f"author masks: {float((mask_w > 0.5).mean()) * 100:.2f}% of cells")
     cont = f - thr                      # >0 land, continental crust extends a bit below
     crust_c = (cont > -0.22).astype(np.float32)   # continental crust incl. shelves
     log(f"land threshold {thr:.3f}")
@@ -419,6 +430,40 @@ def run(n: int = 2048) -> dict:
     elev = np.clip(elev6.reshape(-1), -10500, 7500)
     del nz, elev6
     log(f"volcanics {vstats}")
+    if mask_w.any():   # the author's coastline wins over arcs, uplift and seamounts
+        m_in = mask_w > 0.5
+        m_land = mask_sd > 0
+        elev = np.where(m_in & m_land & (elev <= 0), np.maximum(land_e, 3), elev)
+        elev = np.where(m_in & ~m_land & (elev > 0), np.minimum(sea_floor, -5), elev).astype(np.float32)
+
+    # -------------------------------------------- landlocked seas
+    # A sea with no connection to the world ocean is an artefact of the noise
+    # unless it is big (a Caspian). Small ones become land; lakes proper come
+    # from hydrology in Stage 5.
+    lab, nlab = sphere.cube_label((elev <= 0).reshape(shape))
+    lab = lab.reshape(-1)
+    comp_area = np.bincount(lab, weights=area, minlength=nlab + 1) * R * R
+    comp_area[0] = 0
+    ocean_id = int(np.argmax(comp_area))
+    keep = {ocean_id}
+    lab6 = lab.reshape(shape)
+    for it in intents:
+        if it.get("lake") and "at" in it:
+            f_, a_, b_ = sphere.xyz_to_face_ab(sphere.latlon_to_xyz(*it["at"])[None])
+            keep.add(int(lab6[int(f_[0]), int(np.clip((b_[0] + 1) / 2 * n, 0, n - 1)), int(np.clip((a_[0] + 1) / 2 * n, 0, n - 1))]))
+    if mask_w.any():   # seas the author drew are kept even if landlocked
+        in_mask = np.bincount(lab, weights=area * (mask_w > 0.5), minlength=nlab + 1) * R * R
+        keep.update(int(i) for i in np.flatnonzero(in_mask > 0.5 * comp_area) if i > 0)
+    big = [i for i in range(1, nlab + 1) if i not in keep and comp_area[i] >= 3e6]
+    if big:
+        print(f"    WARNING: landlocked seas over 3M km2 kept: {[round(comp_area[i] / 1e6, 1) for i in big]}")
+    keep.update(big)
+    fill_ids = np.array([i for i in range(1, nlab + 1) if i not in keep and comp_area[i] > 0], dtype=np.int64)
+    fill = np.isin(lab, fill_ids)
+    elev = np.where(fill, np.maximum(land_e, 3) * 0.6 + 2, elev).astype(np.float32)
+    lakes = [round(float(comp_area[i]) / 1e3) for i in keep if i != ocean_id]
+    log(f"landlocked seas: filled {len(fill_ids)}, kept {len(lakes)} ({lakes} thousand km2)")
+    del lab
 
     # ---------------------------------------------------- provisional ice
     # Earth-like interglacial. Rough mean-annual temperature from latitude and
@@ -430,11 +475,17 @@ def run(n: int = 2048) -> dict:
     alat = np.abs(lat_deg)
     t_mean = (np.interp(alat, lat_tab, t_tab) - np.where(lat_deg < -62, 0.4 * (alat - 62), 0.0)
               - planet.lapse_rate_K_per_km * np.maximum(elev, 0) / 1000.0 + 2.0 * large)
-    sheet = (elev > 0) & (t_mean < -12.5 + 2.5 * detail)
+    # Ice sheets need a cold core (high and/or polar); from there ice flows out to
+    # the coast through merely cold country. Elsewhere cold lowland stays tundra.
+    land_now = elev > 0
+    core_ice = land_now & (t_mean < -17.0 + 3.0 * detail)
+    d_core = np.stack([ndi.distance_transform_edt(~core_ice.reshape(shape)[i]) for i in range(6)]).reshape(-1)
+    d_core_km = d_core * (R * np.pi / 2 / n)
+    sheet = core_ice | (land_now & (t_mean < -10.0 + 3.0 * detail + 2.0 * large) & (d_core_km < 350 + 200 * detail))
     s6 = sheet.astype(np.float32).reshape(shape)
     core = np.stack([ndi.distance_transform_edt(s6[i]) for i in range(6)]).reshape(-1)
     thick = np.where(sheet, 3200.0 * np.sqrt(np.clip(core * (R * np.pi / 2 / n) / 900.0, 0, 1)), 0)
-    glaciers = (elev > 0) & ~sheet & (t_mean < -4.0)        # ice caps / mountain glaciers
+    glaciers = (elev > 400) & ~sheet & (t_mean < -9.0 + 2.0 * detail)   # ice caps / mountain glaciers
     sea_ice = (elev <= 0) & (t_mean < -12.0 + 3.0 * large + 4.0 * detail)
     elev = np.where(sheet, elev + thick, elev)
     ice = np.zeros(N, np.uint8)
@@ -468,6 +519,7 @@ def run(n: int = 2048) -> dict:
     np.save(OUT / "boundary.npy", btype_near.reshape(shape))
     np.save(OUT / "province.npy", prov.reshape(shape))
     np.save(OUT / "ice.npy", ice.reshape(shape))
+    np.save(OUT / "temperature.npy", t_mean.astype(np.float32).reshape(shape))
     np.save(OUT / "gap_km.npy", km.astype(np.float32).reshape(shape))
 
     # plate table for the viewer (centroid, velocity at centroid)
