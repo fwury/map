@@ -54,3 +54,33 @@
 1. **Shapes:** which continents or coasts do you like, and which don't you? Pins are best for this.
 2. **More or less fragmented?** Do you want more inland seas, fewer big lumps, more peninsulas?
 3. **Mountains:** any range you want moved, added or removed? I can steer plate boundaries directly in `world/tectonics/plates.yaml`.
+
+## Revision 1.2: fractal plates, natural volcanism, real mountain texture, deep zoom
+
+Feedback addressed: pixels and squares when zooming, straight and regular archipelago, blob islands, plate borders not fractal enough, artificial Hawaii-like chain, tube-like ridges along boundaries, too many tiny islands, Google-terrain palette.
+
+**Plates.** Power-law sizes (8 large, 10 medium, 30 micro). Two more warp octaves make boundaries wiggle at every scale down to the grid. Mid-ocean ridges are cut into ~420 km segments offset by up to 230 km along transform faults (the classic stair-step), fading out where the boundary turns transform or convergent.
+
+**Mountains.** Collision belts, cordilleras, rift margins and old orogens are now smooth, segmented envelopes multiplied by a ridge-and-valley texture. The ridged noise is stretched along strike in each plate pair's frame, mixed with isotropic dissection. That gives belts of many parallel crests instead of single smooth tubes. Rift shoulders were reduced. Uplifted belts no longer contain sea-level holes.
+
+**Volcanism** (`worldgen/volcanic.py`).
+- Hotspot chains:
+  - eruptions at irregular, exponentially spaced intervals
+  - a waxing and waning plume, lateral wander, and twin or triple edifices (Kea/Loa-like)
+  - elongated shields with noisy outlines
+  - a bend where the plate motion changed
+  - thermal subsidence and erosion with age, and atolls in the tropics
+  - a broad swell around the active end
+- Continental hotspots make small volcanic fields, not domes.
+- About 20k seamounts follow a power-law height distribution, clustered in provinces. About 200 of them breach the surface.
+
+**Archipelagos.** Islands thin out gradually toward the region edge (no rim). Big shelf islands get ridged arms. There are more and denser volcanic arcs, plus scattered islets inside the region only.
+
+**Palette.** Google-terrain-like: mint lowlands, pale grey-white highlands, flat light-cyan water, slope shading.
+
+**Deep zoom (T2, `viewer/src/detail/`).** Above the baked zoom (z4, ~5.9 km/px), relief tiles are synthesised in web workers:
+- bicubic upsampling of the elevation tiles
+- 3D fractal detail on the sphere, so tiles are seamless; amplitude follows local relief, ridged in mountains, livelier at coasts so new coves and islets appear
+- re-thresholded coastline, hillshade, and ice from the tile blue channel with ragged edges
+
+This works down to ~25 m wavelengths (z13). The 3D mesh uses the smooth upsampled surface; fine relief is in the shading. Default vertical exaggeration is now 2×.

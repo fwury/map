@@ -1,0 +1,308 @@
+/// <reference lib="webworker" />
+/**
+ * T2 detail synthesis (PLAN.md §3.2), run in a worker.
+ *
+ * The baked T1 elevation (~5.9 km per pixel at z4) is upsampled smoothly with a
+ * bicubic filter, then fractal detail is added in 3D on the sphere, so tiles
+ * line up seamlessly and the result is the same at every zoom. The amplitude
+ * follows the local terrain: plains stay calm, mountains get dissected into
+ * ridges and valleys, and around coasts the noise moves the shoreline so new
+ * headlands, coves and islets appear as you zoom in. Imagery is shaded from
+ * these refined heights, and terrain meshes use the same heights.
+ */
+
+const TILE = 256;
+let baseUrl = "";
+let template = "";
+let maxZ = 4;
+let radiusM = 7_645_000;
+
+// ------------------------------------------------------------------ source
+type Src = { h: Int16Array; ice: Uint8Array };
+const cache = new Map<string, Promise<Src | null>>();
+
+function loadTile(x: number, y: number): Promise<Src | null> {
+  const key = `${x}/${y}`;
+  let p = cache.get(key);
+  if (!p) {
+    const url = baseUrl + template.replace("{z}", String(maxZ)).replace("{x}", String(x)).replace("{y}", String(y));
+    p = fetch(url)
+      .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
+      .then((b) => createImageBitmap(b, { colorSpaceConversion: "none", premultiplyAlpha: "none" }))
+      .then((bmp) => {
+        const c = new OffscreenCanvas(TILE, TILE);
+        const ctx = c.getContext("2d", { willReadFrequently: true })!;
+        ctx.drawImage(bmp, 0, 0);
+        const px = ctx.getImageData(0, 0, TILE, TILE).data;
+        const h = new Int16Array(TILE * TILE);
+        const ice = new Uint8Array(TILE * TILE);
+        for (let i = 0; i < h.length; i++) {
+          h[i] = px[i * 4] * 256 + px[i * 4 + 1] - 32768;
+          ice[i] = px[i * 4 + 2];
+        }
+        return { h, ice };
+      })
+      .catch(() => null);
+    cache.set(key, p);
+    if (cache.size > 64) cache.delete(cache.keys().next().value!);
+  }
+  return p;
+}
+
+/** Global z-max raster made of the tiles covering a pixel window. */
+class SrcWindow {
+  W: number; H: number;
+  tiles = new Map<number, Src | null>();
+  constructor(public zx: number) { this.W = TILE * 2 * zx; this.H = TILE * zx; }
+  async need(px0: number, px1: number, py0: number, py1: number) {
+    const tx0 = Math.floor(px0 / TILE), tx1 = Math.floor(px1 / TILE);
+    const ty0 = Math.max(0, Math.floor(py0 / TILE)), ty1 = Math.min(this.zx - 1, Math.floor(py1 / TILE));
+    const nx = 2 * this.zx;
+    const jobs: Promise<void>[] = [];
+    for (let ty = ty0; ty <= ty1; ty++)
+      for (let t = tx0; t <= tx1; t++) {
+        const tx = ((t % nx) + nx) % nx;
+        const k = ty * nx + tx;
+        if (!this.tiles.has(k)) {
+          this.tiles.set(k, null);
+          jobs.push(loadTile(tx, ty).then((s) => { this.tiles.set(k, s); }));
+        }
+      }
+    await Promise.all(jobs);
+  }
+  h(ix: number, iy: number): number {
+    iy = iy < 0 ? 0 : iy >= this.H ? this.H - 1 : iy;
+    ix = ((ix % this.W) + this.W) % this.W;
+    const s = this.tiles.get(((iy / TILE) | 0) * 2 * this.zx + ((ix / TILE) | 0));
+    return s ? s.h[(iy % TILE) * TILE + (ix % TILE)] : -4000;
+  }
+  ice(ix: number, iy: number): number {
+    iy = iy < 0 ? 0 : iy >= this.H ? this.H - 1 : iy;
+    ix = ((ix % this.W) + this.W) % this.W;
+    const s = this.tiles.get(((iy / TILE) | 0) * 2 * this.zx + ((ix / TILE) | 0));
+    return s ? s.ice[(iy % TILE) * TILE + (ix % TILE)] : 0;
+  }
+}
+
+// ------------------------------------------------------------------- noise
+const PERM = new Uint8Array(512);
+{
+  let s = 20261216 >>> 0;
+  const p = Array.from({ length: 256 }, (_, i) => i);
+  for (let i = 255; i > 0; i--) {
+    s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+    const j = s % (i + 1);
+    [p[i], p[j]] = [p[j], p[i]];
+  }
+  for (let i = 0; i < 512; i++) PERM[i] = p[i & 255];
+}
+const fade = (t: number) => t * t * t * (t * (t * 6 - 15) + 10);
+function grad(h: number, x: number, y: number, z: number) {
+  const hh = h & 15;
+  const u = hh < 8 ? x : y;
+  const v = hh < 4 ? y : hh === 12 || hh === 14 ? x : z;
+  return ((hh & 1) ? -u : u) + ((hh & 2) ? -v : v);
+}
+function perlin(x: number, y: number, z: number) {
+  const fx = Math.floor(x), fy = Math.floor(y), fz = Math.floor(z);
+  const X = fx & 255, Y = fy & 255, Z = fz & 255;
+  x -= fx; y -= fy; z -= fz;
+  const u = fade(x), v = fade(y), w = fade(z);
+  const A = PERM[X] + Y, AA = PERM[A] + Z, AB = PERM[A + 1] + Z;
+  const B = PERM[X + 1] + Y, BA = PERM[B] + Z, BB = PERM[B + 1] + Z;
+  const l = (a: number, b: number, t: number) => a + t * (b - a);
+  return l(l(l(grad(PERM[AA], x, y, z), grad(PERM[BA], x - 1, y, z), u),
+             l(grad(PERM[AB], x, y - 1, z), grad(PERM[BB], x - 1, y - 1, z), u), v),
+           l(l(grad(PERM[AA + 1], x, y, z - 1), grad(PERM[BA + 1], x - 1, y, z - 1), u),
+             l(grad(PERM[AB + 1], x, y - 1, z - 1), grad(PERM[BB + 1], x - 1, y - 1, z - 1), u), v), w);
+}
+
+// ----------------------------------------------------------- refinement
+const L0 = 16000; // longest added wavelength (m), ~3 source pixels
+
+function cubic(p0: number, p1: number, p2: number, p3: number, t: number) {
+  // Catmull-Rom
+  return p1 + 0.5 * t * (p2 - p0 + t * (2 * p0 - 5 * p1 + 4 * p2 - p3 + t * (3 * (p1 - p2) + p3 - p0)));
+}
+
+/**
+ * Heights (m) for an (nx x ny) lattice of lon/lat points. Returns heights and ice class.
+ * lon/lat in degrees; `minWave` is the shortest wavelength worth synthesising (m).
+ */
+async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: number, minWave: number) {
+  const zx = 1 << maxZ;
+  const win = new SrcWindow(zx);
+  const W = win.W, H = win.H;
+  const fxOf = (lon: number) => (lon + 180) / 360 * W - 0.5;
+  const fyOf = (lat: number) => (90 - lat) / 180 * H - 0.5;
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  for (const lon of lons) { const f = fxOf(lon); x0 = Math.min(x0, f); x1 = Math.max(x1, f); }
+  for (const lat of lats) { const f = fyOf(lat); y0 = Math.min(y0, f); y1 = Math.max(y1, f); }
+  await win.need(Math.floor(x0) - 3, Math.floor(x1) + 4, Math.floor(y0) - 3, Math.floor(y1) + 4);
+
+  const n = nx * ny;
+  const out = new Float32Array(n);
+  const ice = new Uint8Array(n);
+  const octF = Math.max(0, Math.log2(L0 / minWave));
+  const octaves = Math.ceil(octF);
+  const lastW = octF - (octaves - 1);
+  const Rm = radiusM;
+  const row = new Float64Array(4);
+  for (let j = 0; j < ny; j++) {
+    const lat = lats[j];
+    const fy = fyOf(lat);
+    const iy = Math.floor(fy), ty = fy - iy;
+    const cl = Math.cos(lat * Math.PI / 180), sl = Math.sin(lat * Math.PI / 180);
+    for (let i = 0; i < nx; i++) {
+      const lon = lons[i];
+      const fx = fxOf(lon);
+      const ix = Math.floor(fx), tx = fx - ix;
+      for (let k = 0; k < 4; k++) {
+        row[k] = cubic(win.h(ix - 1, iy - 1 + k), win.h(ix, iy - 1 + k), win.h(ix + 1, iy - 1 + k), win.h(ix + 2, iy - 1 + k), tx);
+      }
+      const base = cubic(row[0], row[1], row[2], row[3], ty);
+      // local relief from the source neighbourhood (m between neighbouring pixels)
+      // (interpolated, so the amplitude has no steps at source-pixel edges)
+      const rel = (a: number, b: number) =>
+        0.5 * Math.hypot(win.h(a + 1, b) - win.h(a - 1, b), win.h(a, b + 1) - win.h(a, b - 1));
+      const relief = Math.min(2500,
+        (rel(ix, iy) * (1 - tx) + rel(ix + 1, iy) * tx) * (1 - ty) +
+        (rel(ix, iy + 1) * (1 - tx) + rel(ix + 1, iy + 1) * tx) * ty);
+      // point on the sphere in metres
+      const lo = lon * Math.PI / 180;
+      const px = Rm * cl * Math.cos(lo), py = Rm * cl * Math.sin(lo), pz = Rm * sl;
+      // amplitude of the longest octave: calm plains, rugged mountains, lively coasts
+      const ab = Math.abs(base);
+      const coast = Math.exp(-ab / 60);
+      let amp = 14 + 0.035 * Math.min(ab, 4000) + 0.55 * relief + 22 * coast;
+      if (base < -200) amp *= 0.4; // deep sea floor: keep it smooth
+      let s = 0, wl = L0, a = amp;
+      // domain warp so ridges and coasts bend instead of looking like noise blobs
+      const wq = 1 / 9000;
+      const wx = perlin(px * wq + 3.1, py * wq, pz * wq) * 2500;
+      const wy = perlin(px * wq, py * wq + 7.7, pz * wq) * 2500;
+      const mount = Math.min(1, relief / 900);
+      for (let o = 0; o < octaves; o++) {
+        const f = 1 / wl;
+        let v = perlin((px + wx) * f + o * 17.1, (py + wy) * f + o * 5.3, pz * f + o * 11.9);
+        if (mount > 0) v = (1 - mount) * v + mount * (0.75 - 1.5 * Math.abs(v)); // ridged in mountains
+        s += v * a * (o === octaves - 1 ? lastW : 1);
+        wl *= 0.5;
+        a *= 0.56; // ~H=0.84 roughness
+      }
+      const h = base + s;
+      out[j * nx + i] = h;
+      // ice class: nearest source pixel, jittered so edges are ragged not square
+      const jx = perlin(px / 4000 + 9.3, py / 4000, pz / 4000) * 0.9;
+      const jy = perlin(px / 4000, py / 4000 + 2.2, pz / 4000) * 0.9;
+      ice[j * nx + i] = win.ice(Math.round(fx + jx), Math.round(fy + jy));
+    }
+  }
+  return { h: out, ice };
+}
+
+// ---------------------------------------------------------------- palette
+// keep in sync with pipeline/worldgen/export/tiles.py
+const LAND: [number, number, number, number][] = [
+  [0, 192, 235, 209], [600, 198, 236, 212], [1500, 214, 237, 220],
+  [2500, 232, 239, 230], [3500, 242, 243, 238], [5000, 249, 249, 247], [9000, 252, 252, 252],
+];
+const SEA: [number, number, number, number][] = [
+  [-11000, 82, 186, 220], [-6000, 90, 194, 224], [-2000, 100, 202, 229], [-200, 112, 210, 233], [0, 128, 216, 236],
+];
+function ramp(v: number, st: [number, number, number, number][], o: number[]) {
+  if (v <= st[0][0]) { o[0] = st[0][1]; o[1] = st[0][2]; o[2] = st[0][3]; return; }
+  for (let k = 1; k < st.length; k++) {
+    if (v <= st[k][0]) {
+      const t = (v - st[k - 1][0]) / (st[k][0] - st[k - 1][0]);
+      for (let c = 0; c < 3; c++) o[c] = st[k - 1][c + 1] + t * (st[k][c + 1] - st[k - 1][c + 1]);
+      return;
+    }
+  }
+  const l = st[st.length - 1];
+  o[0] = l[1]; o[1] = l[2]; o[2] = l[3];
+}
+
+async function renderImage(level: number, x: number, y: number): Promise<Uint8ClampedArray> {
+  const n = 1 << level;
+  const span = 180 / n;
+  const lon0 = -180 + x * span, lat0 = 90 - y * span;
+  const M = TILE + 2;
+  const lons = new Float64Array(M), lats = new Float64Array(M);
+  for (let i = 0; i < M; i++) lons[i] = lon0 + (i - 0.5) / TILE * span;
+  for (let j = 0; j < M; j++) lats[j] = lat0 - (j - 0.5) / TILE * span;
+  const pxM = span / TILE * Math.PI / 180 * radiusM; // pixel size (m) north-south
+  const { h, ice } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25));
+  const img = new Uint8ClampedArray(TILE * TILE * 4);
+  // hillshade: sun from the NW at 45°, vertical exaggeration easing off as pixels shrink
+  const zf = Math.min(7, Math.max(1.6, 7 * Math.sqrt(pxM / 5900)));
+  const az = 315 * Math.PI / 180, alt = 45 * Math.PI / 180;
+  const sAlt = Math.sin(alt), cAlt = Math.cos(alt);
+  const col = [0, 0, 0];
+  for (let j = 0; j < TILE; j++) {
+    const lat = lats[j + 1];
+    const dx = pxM * Math.max(0.05, Math.cos(lat * Math.PI / 180));
+    for (let i = 0; i < TILE; i++) {
+      const k = (j + 1) * M + (i + 1);
+      const e = h[k];
+      const land = e > 0;
+      const ic = ice[k];
+      if (ic === 1 || ic === 2) { col[0] = 250; col[1] = 251; col[2] = 252; }
+      else if (ic === 3 && !land) { col[0] = 236; col[1] = 243; col[2] = 247; }
+      else ramp(e, land ? LAND : SEA, col);
+      if (land) {
+        const g = (v: number) => Math.max(v, 0) * zf;
+        const gx = (g(h[k + 1]) - g(h[k - 1])) / (2 * dx);
+        const gy = -(g(h[k + M]) - g(h[k - M])) / (2 * pxM);
+        const slope = Math.atan(Math.hypot(gx, gy));
+        const aspect = Math.atan2(-gx, gy);
+        const hs = Math.max(0, sAlt * Math.cos(slope) + cAlt * Math.sin(slope) * Math.cos(az - aspect));
+        const dark = Math.max(0, sAlt - hs) / sAlt;
+        const lite = Math.max(0, hs - sAlt) / (1 - sAlt);
+        col[0] = col[0] * (1 - 0.85 * dark) + 96 * 0.85 * dark;
+        col[1] = col[1] * (1 - 0.85 * dark) + 112 * 0.85 * dark;
+        col[2] = col[2] * (1 - 0.85 * dark) + 104 * 0.85 * dark;
+        for (let c = 0; c < 3; c++) col[c] += (255 - col[c]) * 0.35 * lite;
+      }
+      const o = (j * TILE + i) * 4;
+      img[o] = col[0]; img[o + 1] = col[1]; img[o + 2] = col[2]; img[o + 3] = 255;
+    }
+  }
+  return img;
+}
+
+async function renderHeights(level: number, x: number, y: number, size: number): Promise<Float32Array> {
+  const n = 1 << level;
+  const span = 180 / n;
+  const lon0 = -180 + x * span, lat0 = 90 - y * span;
+  const lons = new Float64Array(size), lats = new Float64Array(size);
+  for (let i = 0; i < size; i++) lons[i] = lon0 + i / (size - 1) * span;
+  for (let j = 0; j < size; j++) lats[j] = lat0 - j / (size - 1) * span;
+  const cellM = span / (size - 1) * Math.PI / 180 * radiusM;
+  // Mesh uses the smooth bicubic surface only: adding octaves here makes
+  // neighbouring tiles at different LODs disagree at their edges (visible cracks).
+  // The fine relief lives in the shaded imagery.
+  void cellM;
+  const { h } = await refine(lons, lats, size, size, L0 * 2);
+  for (let i = 0; i < h.length; i++) h[i] = Math.max(h[i], 0); // sea surface flat
+  return h;
+}
+
+self.onmessage = async (ev: MessageEvent) => {
+  const m = ev.data;
+  if (m.op === "init") {
+    baseUrl = m.baseUrl; template = m.template; maxZ = m.maxZ; radiusM = m.radiusM;
+    return;
+  }
+  try {
+    if (m.op === "image") {
+      const img = await renderImage(m.level, m.x, m.y);
+      (self as any).postMessage({ id: m.id, img }, [img.buffer]);
+    } else if (m.op === "heights") {
+      const h = await renderHeights(m.level, m.x, m.y, m.size);
+      (self as any).postMessage({ id: m.id, h }, [h.buffer]);
+    }
+  } catch (e) {
+    (self as any).postMessage({ id: m.id, error: String(e) });
+  }
+};

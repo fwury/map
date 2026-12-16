@@ -1,14 +1,15 @@
 import { CustomHeightmapTerrainProvider, GeographicTilingScheme } from "cesium";
+import type { DetailPool } from "./detail/pool";
 
 /**
  * Terrain from baked T1 elevation tiles (rg16: h = R*256 + G - 32768 metres).
- * Above the baked zoom the parent tile is upsampled. This callback is where
- * T2 browser-side detail synthesis will plug in (PLAN.md §3.2).
+ * Above the baked zoom, heights come from the T2 detail workers (same
+ * synthesis as the refined relief imagery, so mesh and shading agree).
  */
-const SAMPLES = 33;
+const SAMPLES = 65;
 
 export function makeTerrain(base: string, urlTemplate: string, maxZoom: number,
-                            tilingScheme: GeographicTilingScheme) {
+                            tilingScheme: GeographicTilingScheme, pool?: DetailPool) {
   const cache = new Map<string, Promise<Int16Array>>();
   const TILE = 256;
 
@@ -43,6 +44,7 @@ export function makeTerrain(base: string, urlTemplate: string, maxZoom: number,
     height: SAMPLES,
     tilingScheme,
     callback: (x, y, level) => {
+      if (pool && level > maxZoom) return pool.heights(level, x, y, SAMPLES);
       const z = Math.min(level, maxZoom);
       const shift = level - z;
       const px = x >> shift, py = y >> shift;

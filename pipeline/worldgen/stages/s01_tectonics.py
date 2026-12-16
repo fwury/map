@@ -22,6 +22,7 @@ The relief here is *structural* only; erosion (Stage 4) carves the real terrain.
 from __future__ import annotations
 
 import json
+import os
 import time
 
 import numpy as np
@@ -46,24 +47,24 @@ BOUNDARY_TYPES = ["none", "convergent", "divergent", "transform"]
 
 # ------------------------------------------------------------------ plates ---
 
-def make_plates(rng, n_major=13, n_minor=22):
-    """Seeds with weights (small weight = big plate), Euler poles, buoyancy."""
+def make_plates(rng, n_major=8, n_medium=10, n_minor=30):
+    """Seeds with weights (small weight = big plate), Euler poles, buoyancy.
+    Earth-like power-law sizes: a few giants, some medium plates, many microplates."""
     seeds = []
     def far_enough(p, min_ang):
         return all(np.arccos(np.clip(np.dot(p, s), -1, 1)) > min_ang for s in seeds)
-    while len(seeds) < n_major:
-        p = rng.normal(size=3); p /= np.linalg.norm(p)
-        if far_enough(p, 0.62):
-            seeds.append(p)
-    while len(seeds) < n_major + n_minor:
-        p = rng.normal(size=3); p /= np.linalg.norm(p)
-        if far_enough(p, 0.22):
-            seeds.append(p)
+    for count, sep in ((n_major, 0.75), (n_medium, 0.38), (n_minor, 0.16)):
+        target = len(seeds) + count
+        while len(seeds) < target:
+            p = rng.normal(size=3); p /= np.linalg.norm(p)
+            if far_enough(p, sep):
+                seeds.append(p)
+    n_major = n_major  # keep name for the 'major' flag below
     seeds = np.array(seeds)
-    weights = np.concatenate([rng.uniform(0.85, 1.15, n_major), rng.uniform(1.7, 2.6, n_minor)])
+    weights = np.concatenate([rng.uniform(0.8, 1.05, n_major), rng.uniform(1.3, 1.7, n_medium), rng.uniform(2.3, 3.4, n_minor)])
     poles = rng.normal(size=(len(seeds), 3))
     poles /= np.linalg.norm(poles, axis=1, keepdims=True)
-    rate_deg_myr = np.concatenate([rng.uniform(0.12, 0.42, n_major), rng.uniform(0.2, 0.6, n_minor)])
+    rate_deg_myr = np.concatenate([rng.uniform(0.12, 0.42, n_major), rng.uniform(0.15, 0.5, n_medium), rng.uniform(0.2, 0.7, n_minor)])
     omega = poles * np.radians(rate_deg_myr)[:, None]   # rad / Myr
     buoyancy = rng.uniform(0, 1, len(seeds))             # decides who overrides in ocean-ocean
     return seeds.astype(np.float64), weights, omega, buoyancy
@@ -112,7 +113,8 @@ def _capsule_dist(p, a, b):
 
 
 def intent_fields(pts, intents):
-    """Returns (bias, archipelago, uplift_m) arrays."""
+    """Returns (bias, archipelago, uplift_m) arrays. Pass *warped* points so the
+    discs/capsules never show through as geometric shapes."""
     bias = np.zeros(len(pts), np.float32)
     arch = np.zeros(len(pts), np.float32)
     upl = np.zeros(len(pts), np.float32)
@@ -168,6 +170,8 @@ def run(n: int = 2048) -> dict:
                 omega[k] = sphere.latlon_to_xyz(*ov["pole"]) * np.radians(ov.get("rate", 0.5))
     q = noise.warp(pts, 0.26, 1.6, 4, perm, 3.0)
     q = noise.warp(q, 0.07, 6.0, 3, perm, 9.0)
+    q = noise.warp(q, 0.02, 22.0, 4, perm, 13.0)    # fractal wiggle at all scales
+    q = noise.warp(q, 0.007, 75.0, 3, perm, 17.0)
     p1, p2, gap = assign_plates(q.astype(np.float64), seeds, weights)
     log("plates assigned")
 
@@ -184,6 +188,47 @@ def run(n: int = 2048) -> dict:
     btype = np.where(np.abs(conv) < 0.45 * shear, 3, np.where(conv > 0, 1, 2)).astype(np.uint8)
     log("boundaries classified")
 
+    # ---- ridge segmentation: mid-ocean ridges are offset by transform faults
+    # into a staircase; the offsets continue across the flanks as fracture zones.
+    div = btype == 2
+    idx = np.flatnonzero(div)
+    lo = np.minimum(p1[idx], p2[idx]).astype(np.int64)
+    hi = np.maximum(p1[idx], p2[idx]).astype(np.int64)
+    sgn = np.where(p1[idx] == lo, 1.0, -1.0)
+    signed = gap[idx] * sgn                                   # + on the lower-index plate
+    axis = seeds[lo] - seeds[hi]
+    axis /= np.linalg.norm(axis, axis=1, keepdims=True)
+    ref = np.where(np.abs(axis[:, 2:3]) < 0.9, np.array([[0, 0, 1.0]]), np.array([[1.0, 0, 0]]))
+    u = np.cross(axis, ref); u /= np.linalg.norm(u, axis=1, keepdims=True)
+    v = np.cross(axis, u)
+    pp = pts[idx].astype(np.float64)
+    s_km = np.arctan2(np.einsum("ij,ij->i", pp, v), np.einsum("ij,ij->i", pp, u)) * R
+    s_km += 45 * noise.fbm(pts[idx], 9.0, 3, 2.0, 0.5, 141.0, perm, False)
+    L = 420.0                                                 # mean ridge segment length (km)
+    kseg = np.floor(s_km / L).astype(np.int64)
+    def seg_off(k):
+        h = (k * 73856093) ^ (lo * 19349663) ^ (hi * 83492791)
+        h = (h ^ (h >> 13)) * 1274126177
+        return (((h >> 8) & 0xFFFF) / 65535.0 * 2 - 1) * 230.0    # km offset of this segment
+    dom = np.clip((-conv[idx] - 0.45 * shear[idx]) / 8.0, 0, 1)   # fade out where ridge turns transform/convergent
+    off = seg_off(kseg) * dom
+    signed2 = signed + off / R
+    flip = np.sign(signed2) != np.sign(signed)
+    a1 = p1[idx].copy()
+    p1[idx[flip]] = p2[idx[flip]]
+    p2[idx[flip]] = a1[flip]
+    gap[idx] = np.abs(signed2).astype(np.float32)
+    # transform faults: the step between neighbouring segments
+    frac = s_km / L - kseg
+    nb_off = np.where(frac < 0.5, seg_off(kseg - 1), seg_off(kseg + 1)) * dom
+    d_edge = np.minimum(frac, 1 - frac) * L
+    lo_o, hi_o = np.minimum(-off, -nb_off), np.maximum(-off, -nb_off)
+    on_tf = (d_edge < 14.0) & (signed * R > lo_o) & (signed * R < hi_o)
+    btype[idx[on_tf]] = 3
+    gap[idx[on_tf]] = np.minimum(gap[idx[on_tf]], (d_edge[on_tf] / R).astype(np.float32))
+    del idx, dom, lo, hi, sgn, signed, axis, u, v, pp, s_km, kseg, off, signed2, frac, nb_off, d_edge
+    log("ridge-transform segmentation")
+
     # ------------------------------------------------------------ landmasses
     rgb = np.asarray(Image.open(SKETCH).convert("RGB"))
     soft, _, _ = classify_sketch(rgb)
@@ -192,7 +237,10 @@ def run(n: int = 2048) -> dict:
     guide = (guide.astype(np.float32) * 2 - 1)
 
     intents = yaml.safe_load((WORLD / "landmass" / "intents.yaml").read_text()) or []
-    bias, arch, upl_int = intent_fields(pts, intents)
+    q_int = noise.warp(pts, 0.07, 2.5, 4, perm, 151.0)
+    q_int = noise.warp(q_int, 0.025, 9.0, 3, perm, 157.0)
+    bias, arch, upl_int = intent_fields(q_int, intents)
+    del q_int
     log("guide + intents")
 
     w1 = noise.warp(pts, 0.22, 1.3, 3, perm, 21.0)
@@ -214,13 +262,30 @@ def run(n: int = 2048) -> dict:
         c = np.cumsum(area[o])
         return field[o[np.searchsorted(c, frac * area.sum())]]
 
-    thr = land_threshold(f, planet.target_land_fraction * 0.95)  # arcs/hotspots/islands add the rest
-    # archipelago zones: pull toward the final coastline level, then let
-    # island-scale noise break them into many islands (~40 % land)
-    isl = noise.fbm(w1, 30.0, 6, 2.0, 0.55, 97.0, perm, False)
-    f_arch = thr - 0.05 + 1.7 * isl + 0.5 * detail
-    a_w = np.clip(arch * 1.6, 0, 1)
-    f = (f * (1 - a_w) + f_arch * a_w).astype(np.float32)
+    thr = land_threshold(f, planet.target_land_fraction * 0.93)  # arcs/hotspots/islands add the rest
+    # archipelago zones: structured synthesis (shelves, big islands, fragments,
+    # volcanic arcs, deep basins) - see worldgen/archipelago.py
+    from .. import archipelago
+    a_w = np.clip(arch * 1.8, 0, 1).astype(np.float32)
+    v_arch, arch_trench = archipelago.archipelago_value(pts, a_w, perm, np.random.default_rng(seed + 11))
+    f0 = f - thr
+    # floor blends toward the deep basin; islands thin out toward the region edge
+    floor = (1 - a_w) * f0 + a_w * -0.75
+    f = (thr + np.maximum(floor, v_arch - 0.5 * (1 - a_w) - 1.2 * (1 - a_w) ** 3)).astype(np.float32)
+    arch_trench *= a_w
+    if os.environ.get("WG_DEBUG"):
+        for nm, arr in (("dbg_f0", f0), ("dbg_v", v_arch), ("dbg_aw", a_w)):
+            np.save(OUT / f"{nm}.npy", arr.reshape(shape))
+    # fringing islets and coastal intricacy everywhere: high-frequency noise
+    # concentrated around the coastline (stronger offshore -> islets, skerries)
+    c0 = f - thr
+    hf = noise.fbm(w1, 110.0, 5, 2.1, 0.6, 251.0, perm, False)
+    hf2 = noise.fbm(w1, 35.0, 4, 2.0, 0.55, 257.0, perm, True)
+    near = np.exp(-(c0 / 0.16) ** 2).astype(np.float32)
+    patch = noise.fbm(w1, 5.0, 3, 2.0, 0.5, 263.0, perm, False)   # skerry coasts only in places
+    f = (f + near * (0.10 * hf + 0.09 * (hf2 - 0.45)) * (1 + 0.8 * rug)
+         + np.exp(-((c0 + 0.12) / 0.07) ** 2) * 0.10 * np.maximum(hf2 - 0.62, 0) * 2
+         * np.clip(patch * 2.5, 0, 1)).astype(np.float32)
     cont = f - thr                      # >0 land, continental crust extends a bit below
     crust_c = (cont > -0.22).astype(np.float32)   # continental crust incl. shelves
     log(f"land threshold {thr:.3f}")
@@ -257,28 +322,55 @@ def run(n: int = 2048) -> dict:
     # weak convergence -> little relief (fades the boundary out)
     fade = np.clip((np.abs(conv) - 4.0) / 14.0, 0, 1)
 
+    # ---- mountain texture: real ranges are belts of many parallel, eroded ridges
+    # and valleys (fold-and-thrust structure), not smooth humps. Ridged noise is
+    # stretched along strike in a frame local to each plate pair.
+    lo = np.minimum(p1, p2).astype(np.int64); hi = np.maximum(p1, p2).astype(np.int64)
+    ax = seeds[lo] - seeds[hi]
+    ax /= np.maximum(np.linalg.norm(ax, axis=1, keepdims=True), 1e-9)
+    ref = np.where(np.abs(ax[:, 2:3]) < 0.9, np.array([[0, 0, 1.0]]), np.array([[1.0, 0, 0]]))
+    u = np.cross(ax, ref); u /= np.linalg.norm(u, axis=1, keepdims=True)
+    v = np.cross(ax, u)
+    along = np.arctan2(np.einsum("ij,ij->i", pts, v), np.einsum("ij,ij->i", pts, u)) * R
+    across = np.einsum("ij,ij->i", pts, ax) * R            # signed distance from the bisector
+    del ax, ref, u, v
+    across = across + 35.0 * noise.fbm(pts, 14.0, 4, 2.0, 0.5, 171.0, perm, False)   # bend the ridges
+    fold_pts = np.stack([across / 24.0, along / 110.0, (lo * 7.31 + hi * 3.17) % 97.0], axis=1).astype(np.float32)
+    fold = noise.fbm(fold_pts, 1.0, 5, 2.0, 0.55, 0.0, perm, True)
+    del fold_pts, lo, hi, along, across
+    iso = noise.fbm(w1, 140.0, 5, 2.0, 0.55, 181.0, perm, True)          # dissection at all angles
+    tex = np.clip(0.45 * fold + 0.55 * iso, 0, 1).astype(np.float32)
+    mtex = (0.28 + 0.95 * tex ** 1.3)                                     # deep valleys, sharp crests
+    log("mountain texture")
+
+    # smooth envelopes first (width wanders, belt segmented along strike)
     # continental collision: broad high belt, plateau on the overriding side
-    belt = np.exp(-(km / 210.0) ** 2) * 5200 * np.clip(cr, 0, 1.2) * (0.3 + 0.7 * ridged) * (0.25 + 0.75 * seg) * fade
-    plateau = np.exp(-(np.maximum(km - 250, 0) / 650.0) ** 2) * (km < 1400) * 3300 * np.clip(cr, 0, 1) * (buoyancy[p1] > buoyancy[p2]) * (0.8 + 0.2 * rough) * (0.4 + 0.6 * seg) * fade
-    upl_cc = np.where(cc, np.maximum(belt, plateau * (0.85 + 0.15 * rough)), 0)
+    belt = np.exp(-(km / 230.0) ** 2) * 5600 * np.clip(cr, 0, 1.2) * (0.25 + 0.75 * seg) * fade
+    plateau = np.exp(-(np.maximum(km - 250, 0) / 650.0) ** 2) * (km < 1400) * 3300 * np.clip(cr, 0, 1) * (buoyancy[p1] > buoyancy[p2]) * (0.4 + 0.6 * seg) * fade
+    upl_cc = np.where(cc, np.maximum(belt, plateau), 0)
     # cordillera: range 100-250 km inland of the trench + volcanic arc
-    cord = np.exp(-((km - 160) / 95.0) ** 2) * 4600 * np.clip(cr, 0.3, 1.2) * (0.3 + 0.7 * ridged) * (0.3 + 0.7 * seg) * fade
+    cord = np.exp(-((km - 170) / 120.0) ** 2) * 4800 * np.clip(cr, 0.3, 1.2) * (0.3 + 0.7 * seg) * fade
     upl_oc = np.where(oc_cont, cord, 0)
     # trenches
     trench = np.where(oc_ocean | oo_sub, -np.exp(-(km / 70.0) ** 2) * 4500 * np.clip(cr, 0.3, 1.5) * (0.35 + 0.65 * seg) * fade, 0)
     # island arcs on the overriding oceanic plate, ~150 km behind the trench
     arc_h = np.where(oo_over, np.exp(-((km - 160) / 55.0) ** 2) * 6200 * np.clip(cr, 0.4, 1.3) * seg * fade
                      * (0.35 + 0.9 * np.clip(detail * 2 + 0.5, 0, 1)), 0)
-    # rifts: graben with shoulders
-    rift = np.where(div_c, (-np.exp(-(km / 35.0) ** 2) * 1800 + np.exp(-((km - 70) / 45.0) ** 2) * 1300)
+    # rifts: a broad sag with block-faulted margins (texture added below)
+    rift = np.where(div_c, (-np.exp(-(km / 45.0) ** 2) * 700 + np.exp(-((km - 80) / 70.0) ** 2) * 500)
                     * np.clip(-conv / 18.0, 0.3, 1.2), 0)
     rift = rift * seg * 0.6
     # soften partner/type switches so boundaries don't show as crisp seams
     def blur(a, sig):
         a6 = np.asarray(a, np.float32).reshape(shape)
         return np.stack([ndi.gaussian_filter(a6[i], sig, mode="nearest") for i in range(6)]).reshape(-1)
-    upl_cc = blur(upl_cc, 3.0); upl_oc = blur(upl_oc, 2.5); rift = blur(rift, 2.0)
+    upl_cc = blur(upl_cc, 4.0); upl_oc = blur(upl_oc, 3.5); rift = blur(rift, 3.0)
     trench = blur(trench, 3.0); arc_h = blur(arc_h, 1.5)
+    # texture after blurring so ridges stay sharp; plateaus keep a calmer surface
+    plat_frac = np.clip(plateau / np.maximum(upl_cc, 1), 0, 1) * (belt < plateau)
+    upl_cc = upl_cc * (mtex * (1 - 0.6 * plat_frac) + 0.6 * plat_frac * (0.85 + 0.25 * tex))
+    upl_oc = upl_oc * mtex
+    rift = np.where(rift > 0, rift * mtex, rift)
     log("uplift fields")
 
     # ocean floor: depth by (proxy) age from ridges, abyssal elsewhere
@@ -296,16 +388,21 @@ def run(n: int = 2048) -> dict:
     shelf_depth = -20 - 160 * shelf_t
     slope_t = np.clip((-cont - 0.22) / 0.25, 0, 1)
     sea_floor = np.where(cont > -0.22, shelf_depth, shelf_depth + (ocean - shelf_depth) * slope_t ** 0.7)
-    sea_floor = sea_floor + trench + arc_h
+    sea_floor = sea_floor + trench + arc_h + arch_trench
 
     # land
     interior = np.clip(cont / 0.6, 0, 1)
-    land_e = (40 + 380 * interior + 260 * detail + 180 * ridged * interior
+    land_e = (40 + 380 * interior + 260 * detail + 220 * (tex - 0.35) * interior
               + upl_cc + upl_oc + 0.6 * rift + upl_int * (0.8 + 0.2 * rough))
     # old eroded orogens: low rounded ridges along fossil sutures (ridged noise belts)
-    old_oro = (ridged > 0.72) & (interior > 0.25)
-    land_e += np.where(old_oro, (ridged - 0.72) * 3500, 0)
-    elev = np.where(cont > 0, np.maximum(land_e, 3), np.minimum(sea_floor, -5)).astype(np.float32)
+    old_env = np.clip((ridged - 0.62) / 0.2, 0, 1) * np.clip((interior - 0.15) / 0.3, 0, 1)
+    old_env = blur(old_env, 3.0)
+    old_oro = old_env > 0.25
+    land_e += old_env * 1300 * mtex
+    # uplifted belts are land even where the land field dipped (no sea-level holes in ranges)
+    raised = (upl_cc + upl_oc + upl_int) > 500 * np.clip(-cont / 0.25, 0, 1.0) + 250
+    is_land = (cont > 0) | (raised & (cont > -0.25))
+    elev = np.where(is_land, np.maximum(land_e, 3), np.minimum(sea_floor, -5)).astype(np.float32)
     # arcs may break the surface even where the land field says sea
     elev = np.where((cont <= 0) & (sea_floor > 0), sea_floor, elev)
     # cap to gravity-scaled maximum (~7.4 km)
@@ -313,37 +410,15 @@ def run(n: int = 2048) -> dict:
     log("relief")
 
     # ------------------------------------------------------------- hotspots
-    hot = []
-    hrng = np.random.default_rng(seed + 7)
-    while len(hot) < 16:
-        p = hrng.normal(size=3); p /= np.linalg.norm(p)
-        hot.append(p)
-    hot = np.array(hot)
-    hp_plate = sphere.sample_cube(p1.reshape(shape).astype(np.float32), hot)  # approx plate under hotspot
-    bump = np.zeros(N, np.float32)
-    chains = []
-    for h, pl in zip(hot, np.rint(hp_plate).astype(int)):
-        w = omega[pl]; wn = np.linalg.norm(w)
-        axis = w / wn
-        chain = []
-        for age in range(0, 70, 3):
-            ang = wn * age  # plate carries old volcanoes away from the hotspot
-            c, s = np.cos(ang), np.sin(ang)
-            pos = h * c + np.cross(axis, h) * s + axis * np.dot(axis, h) * (1 - c)
-            height = 6800 * np.exp(-age / 14.0) + 1200 * np.exp(-age / 60.0)
-            rad = (55 + 25 * hrng.random()) / R * (1.0 if age < 6 else 0.7)
-            chain.append((pos, height, rad, age))
-        chains.append({"lat": float(np.degrees(np.arcsin(h[2]))),
-                       "lon": float(np.degrees(np.arctan2(h[1], h[0]))), "plate": int(pl)})
-        for pos, height, rad, age in chain:
-            dd = 1 - pts @ pos.astype(np.float32)   # ~ ang^2/2
-            m = dd < (3 * rad) ** 2 / 2
-            if m.any():
-                a2 = 2 * dd[m]
-                bump[m] = np.maximum(bump[m], height * np.exp(-a2 / rad**2))
-    on_ocean = elev < 0
-    elev = np.where(on_ocean, np.where(elev + bump > 0, np.maximum(elev + bump, 3) * 0.8 + 0.2 * bump, elev + bump), elev + 0.25 * bump)
-    elev = np.clip(elev, -10500, 7500)
+    from .. import volcanic
+    nz = noise.fbm(pts, 260.0, 3, 2.0, 0.5, 301.0, perm, False).astype(np.float32)
+    elev6, swell, chains, vstats = volcanic.build(
+        elev.reshape(shape), xyz, nz.reshape(shape), p1.reshape(shape), omega,
+        lat_deg.reshape(shape).astype(np.float32), R, np.random.default_rng(seed + 7))
+    bump = elev6.reshape(-1) - elev - swell.reshape(-1)   # volcanic edifice relief
+    elev = np.clip(elev6.reshape(-1), -10500, 7500)
+    del nz, elev6
+    log(f"volcanics {vstats}")
 
     # ---------------------------------------------------- provisional ice
     # Earth-like interglacial. Rough mean-annual temperature from latitude and
@@ -407,7 +482,7 @@ def run(n: int = 2048) -> dict:
         north = np.cross(c, east)
         a_frac = float(area[m].sum() / area.sum())
         plates.append({
-            "id": k, "major": bool(k < 13),
+            "id": k, "major": bool(k < 8),
             "lat": round(float(np.degrees(np.arcsin(c[2]))), 2),
             "lon": round(float(np.degrees(np.arctan2(c[1], c[0]))), 2),
             "vEast": round(float(v @ east), 1), "vNorth": round(float(v @ north), 1),

@@ -12,14 +12,15 @@ from PIL import Image
 
 TILE = 256
 
+# Palette modelled on Google Maps' terrain style: mint lowlands, pale grey-white
+# highlands, flat light-cyan water; relief carried mostly by slope shading.
 LAND_STOPS = [
-    (0, (98, 138, 82)), (250, (128, 156, 92)), (700, (178, 172, 118)),
-    (1400, (168, 140, 100)), (2400, (138, 114, 96)), (3400, (160, 154, 150)),
-    (4300, (236, 238, 242)), (9000, (250, 250, 252)),
+    (0, (192, 235, 209)), (600, (198, 236, 212)), (1500, (214, 237, 220)),
+    (2500, (232, 239, 230)), (3500, (242, 243, 238)), (5000, (249, 249, 247)), (9000, (252, 252, 252)),
 ]
 SEA_STOPS = [
-    (0, (156, 210, 222)), (-150, (118, 186, 210)), (-500, (66, 138, 184)),
-    (-2000, (38, 94, 152)), (-4500, (22, 56, 110)), (-9000, (10, 28, 66)),
+    (0, (128, 216, 236)), (-200, (112, 210, 233)), (-2000, (100, 202, 229)),
+    (-6000, (90, 194, 224)), (-11000, (82, 186, 220)),
 ]
 
 
@@ -47,20 +48,24 @@ def hillshade(elev, radius_km, azimuth=315.0, altitude=40.0, z=1.0):
     return np.clip(shade, 0, 1)
 
 
-def render_relief(elev, land, radius_km, ice=None):
-    """Hypsometric tint + hillshade, RGB uint8. ice: 0 none, 1 sheet, 2 glacier, 3 sea ice."""
+def render_relief(elev, land, radius_km, ice=None, z=7.0):
+    """Terrain-style tint + slope shading, RGB uint8. ice: 0 none, 1 sheet, 2 glacier, 3 sea ice."""
     col = np.where(land[..., None], _ramp(elev, LAND_STOPS), _ramp(elev, SEA_STOPS))
     if ice is not None:
-        col = np.where((ice == 1)[..., None] | (ice == 2)[..., None], np.array([238, 243, 250.0]), col)
-        col = np.where((ice == 3)[..., None], np.array([214, 226, 236.0]), col)
-    hs = hillshade(np.where(land, elev, elev * 0.15), radius_km, z=6.0)
-    flat = np.sin(np.radians(40.0))
-    k = np.where(land, 0.55 + 0.45 * hs / flat, 0.85 + 0.15 * hs / flat)
-    return np.clip(col * k[..., None], 0, 255).astype(np.uint8)
+        col = np.where((ice == 1)[..., None] | (ice == 2)[..., None], np.array([250, 251, 252.0]), col)
+        col = np.where((ice == 3)[..., None], np.array([236, 243, 247.0]), col)
+    hs = hillshade(np.where(land, elev, 0), radius_km, altitude=45.0, z=z)
+    flat = np.sin(np.radians(45.0))
+    dark = np.clip(flat - hs, 0, 1) / flat          # shadowed slopes
+    lite = np.clip(hs - flat, 0, 1) / (1 - flat)     # sunlit slopes
+    shade_col = np.array([96, 112, 104.0])           # grey-green shadow tone
+    col = col * (1 - 0.85 * dark[..., None]) + shade_col * (0.85 * dark[..., None])
+    col = col + (255 - col) * (0.35 * lite[..., None])
+    return np.clip(col, 0, 255).astype(np.uint8)
 
 
 def encode_elevation_rg16(elev):
-    """Metres as unsigned 16-bit with offset: h = R*256 + G - 32768; B unused (0).
+    """Metres as unsigned 16-bit with offset: h = R*256 + G - 32768; B = ice class (0 none, 1 sheet, 2 glacier, 3 sea ice).
     Whole-metre precision is ample at T1 resolution and compresses far better
     than 0.1 m Terrain-RGB."""
     v = np.clip(np.round(elev) + 32768, 0, 65535).astype(np.uint32)
@@ -95,14 +100,17 @@ def write_manifest(path: Path, manifest: dict):
     path.write_text(json.dumps(manifest, indent=2))
 
 
-def write_float_pyramid(field: np.ndarray, out_dir: Path, max_z: int, encode) -> int:
-    """Pyramid for scalar data: downsample by 2x2 mean in float, encode per level."""
+def write_float_pyramid(field: np.ndarray, out_dir: Path, max_z: int, encode, aux=None) -> int:
+    """Pyramid for scalar data: downsample by 2x2 mean in float, encode per level.
+    aux: optional uint8 class grid stored in the blue channel (decimated)."""
     h, w = field.shape
     assert w == TILE * 2 * 2**max_z and h * 2 == w
     level = field.astype(np.float64)
     count = 0
     for z in range(max_z, -1, -1):
         rgb = encode(level)
+        if aux is not None:
+            rgb[..., 2] = aux
         for y in range(2**z):
             for x in range(2 * 2**z):
                 tile = rgb[y * TILE:(y + 1) * TILE, x * TILE:(x + 1) * TILE]
@@ -112,4 +120,6 @@ def write_float_pyramid(field: np.ndarray, out_dir: Path, max_z: int, encode) ->
                 count += 1
         if z:
             level = level.reshape(level.shape[0] // 2, 2, level.shape[1] // 2, 2).mean(axis=(1, 3))
+            if aux is not None:
+                aux = aux[::2, ::2]
     return count

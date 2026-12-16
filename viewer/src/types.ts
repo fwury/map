@@ -7,6 +7,9 @@ export interface LayerSpec {
   show?: boolean;
   alpha?: number;
   encoding?: string;
+  /** browser-side detail synthesis above maxZoom ("relief" imagery) */
+  refine?: string;
+  detailMaxZoom?: number;
   legend?: [string, string][];
 }
 

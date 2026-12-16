@@ -7,6 +7,8 @@ import {
 import { makeGraticule } from "./graticule";
 import { Notes } from "./notes";
 import { makeTerrain } from "./terrain";
+import { DetailPool } from "./detail/pool";
+import { RefinedReliefProvider } from "./detail/provider";
 import type { Manifest } from "./types";
 import "./style.css";
 
@@ -24,7 +26,9 @@ async function main() {
   const tilingScheme = new GeographicTilingScheme({ ellipsoid });
 
   const terrainSpec = manifest.layers.find((l) => l.kind === "terrain");
-  const terrain = terrainSpec ? makeTerrain(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, tilingScheme) : undefined;
+  const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R) : undefined;
+  const terrain = terrainSpec ? makeTerrain(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, tilingScheme, pool) : undefined;
+  const detailMax = terrainSpec?.detailMaxZoom ?? 13;
   const flat = new EllipsoidTerrainProvider({ ellipsoid });
 
   const viewer = new Viewer("globe", {
@@ -40,7 +44,7 @@ async function main() {
   scene.globe.baseColor = Color.fromCssColorString("#0d2246");
   scene.globe.enableLighting = false;
   scene.globe.maximumScreenSpaceError = 1.5;
-  scene.verticalExaggeration = 8;
+  scene.verticalExaggeration = 2;
   (viewer.cesiumWidget.creditContainer as HTMLElement).style.display = "none";
 
   // ---- plate motions & hotspots (shown with the plates layer) ---------------
@@ -83,6 +87,10 @@ async function main() {
     if (spec.kind === "single") {
       const p = await SingleTileImageryProvider.fromUrl(DATA + spec.url, { rectangle: Rectangle.MAX_VALUE, tilingScheme } as any);
       layer = new ImageryLayer(p);
+    } else if (spec.refine === "relief" && pool) {
+      layer = new ImageryLayer(new RefinedReliefProvider({
+        url: DATA + spec.url, tilingScheme, maximumLevel: detailMax, tileWidth: 256, tileHeight: 256,
+      }, spec.maxZoom ?? 4, pool));
     } else {
       layer = new ImageryLayer(new UrlTemplateImageryProvider({
         url: DATA + spec.url, tilingScheme, maximumLevel: spec.maxZoom, tileWidth: 256, tileHeight: 256,

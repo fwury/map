@@ -2,8 +2,9 @@
 # kinds:
 #   land        - raise land likelihood inside a disc / capsule
 #   sea         - lower it (inland seas, straits, polar ocean)
-#   archipelago - pull toward the coastline threshold and boost small-scale
-#                 noise, so the area breaks into many islands
+#   archipelago - region rebuilt as a real island region: shelf platforms with
+#                 large islands, contorted fragments, curved volcanic arcs with
+#                 trenches, deep basins (worldgen/archipelago.py)
 #   uplift      - add a plateau / range of `height` metres (elevation only)
 # shapes: disc (at, radius) or capsule (from, to, width); `strength` scales it.
 # The sketch (reference/continent-sketch-v1.jpg) is only a blurred guide underneath.
@@ -11,15 +12,27 @@
 - {name: Southern polar continent, kind: land, at: [-84, 40], radius: 13, strength: 1.2}
 - {name: Southern polar continent (west lobe), kind: land, at: [-74, -40], radius: 9, strength: 0.8}
 - {name: North polar ocean, kind: sea, at: [90, 0], radius: 7, strength: 1.2}
-- {name: Island continent of the southern ocean, kind: land, at: [-35, 22], radius: 9, strength: 1.0}
-- {name: Island continent (northern cape), kind: land, from: [-25, 15], to: [-20, 27], width: 3, strength: 0.6}
-- {name: Bridging archipelago, kind: archipelago, from: [1, -10], to: [7, 45], width: 8, strength: 1.0}
-- {name: Bridging archipelago (southern spur), kind: archipelago, from: [-4, 5], to: [-14, 18], width: 5, strength: 0.8}
 - {name: Middle sea, kind: sea, from: [38, 24], to: [35, 50], width: 4.5, strength: 0.9}
 - {name: Middle sea strait, kind: sea, from: [33, 24], to: [27, 22], width: 1.2, strength: 0.8}
-- {name: South-eastern archipelago, kind: archipelago, from: [-42, 100], to: [-60, 128], width: 7, strength: 0.9}
-- {name: Western ocean island arc, kind: archipelago, from: [40, -60], to: [52, -40], width: 2.5, strength: 0.7}
 - {name: Eastern subcontinent, kind: land, from: [5, 85], to: [-12, 95], width: 6, strength: 0.4}
 - {name: Great plateau, kind: uplift, at: [36, 105], radius: 8, height: 4200, strength: 1.0}
 - {name: Great plateau rim range, kind: uplift, from: [28, 92], to: [30, 118], width: 2.5, height: 2600, strength: 1.0}
+
+# Island continent: several overlapping, unequal lobes (shapes come from the noise; intents are warped)
+- {name: Island continent core, kind: land, at: [-36, 20], radius: 10, strength: 1.4}
+- {name: Island continent west lobe, kind: land, at: [-30, 10], radius: 6, strength: 1.0}
+- {name: Island continent south-east lobe, kind: land, at: [-43, 29], radius: 6, strength: 0.9}
+- {name: Island continent off-shore islands, kind: archipelago, at: [-27, 30], radius: 4, strength: 0.6}
+
+# Bridging archipelago: an irregular cluster, not a band (Malay-archipelago scale, ~6000 x 3000 km)
+- {name: Bridging archipelago west, kind: archipelago, at: [3, -4], radius: 9, strength: 1.0}
+- {name: Bridging archipelago centre, kind: archipelago, at: [-3, 14], radius: 11, strength: 1.0}
+- {name: Bridging archipelago north-east, kind: archipelago, at: [9, 30], radius: 8, strength: 1.0}
+- {name: Bridging archipelago east, kind: archipelago, at: [1, 40], radius: 6, strength: 0.9}
+- {name: Bridging archipelago southern reach, kind: archipelago, at: [-13, 6], radius: 6, strength: 0.8}
+- {name: Bridging archipelago northern outlier, kind: archipelago, at: [14, 8], radius: 4, strength: 0.7}
+
+- {name: South-eastern archipelago, kind: archipelago, at: [-48, 108], radius: 8, strength: 0.9}
+- {name: South-eastern archipelago tail, kind: archipelago, at: [-57, 124], radius: 6, strength: 0.8}
+- {name: Western ocean island arc, kind: archipelago, at: [45, -52], radius: 5, strength: 0.7}
 - {name: Equatorial sea of islands, kind: archipelago, at: [-8, 160], radius: 9, strength: 0.7}

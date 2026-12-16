@@ -69,7 +69,8 @@ def export(out, planet):
     (out / "tiles").mkdir(parents=True)
     relief = tiles.render_relief(elev, land, planet.radius_km, ice)
     tiles.write_pyramid(relief, out / "tiles" / "relief", MAX_Z, fmt="jpg")
-    tiles.write_float_pyramid(elev, out / "tiles" / "elevation", MAX_Z, tiles.encode_elevation_rg16)
+    tiles.write_float_pyramid(elev, out / "tiles" / "elevation", MAX_Z, tiles.encode_elevation_rg16,
+                              aux=ice.astype(np.uint8))
 
     # plates overlay (RGBA): tinted plates, boundaries coloured by type
     pal = _palette(int(plate.max()) + 1).astype(np.uint8)
@@ -120,7 +121,8 @@ def export(out, planet):
         "tiles": {"tileSize": tiles.TILE, "maxZoom": MAX_Z, "scheme": "geographic"},
         "layers": [
             {"id": "relief", "name": "Shaded relief (structural)", "kind": "imagery",
-             "url": "tiles/relief/{z}/{x}/{y}.jpg", "maxZoom": MAX_Z, "show": True},
+             "url": "tiles/relief/{z}/{x}/{y}.jpg", "maxZoom": MAX_Z, "show": True,
+             "refine": "relief"},
             {"id": "plates", "name": "Tectonic plates & boundaries", "kind": "imagery",
              "url": "tiles/plates/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
              "legend": [["Convergent", "#ff3c32"], ["Divergent", "#3cc8ff"], ["Transform", "#78ff78"]]},
@@ -130,7 +132,7 @@ def export(out, planet):
             {"id": "sketch", "name": "Original sketch (v1)", "kind": "single",
              "url": "sketch.jpg", "show": False, "alpha": 0.6},
             {"id": "elevation", "name": "Elevation (terrain)", "kind": "terrain",
-             "url": "tiles/elevation/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "encoding": "rg16"},
+             "url": "tiles/elevation/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "encoding": "rg16", "detailMaxZoom": 13},
         ],
         "inspect": {
             "elevation": {"url": "inspect/elevation.i16", "type": "int16", **grid},
