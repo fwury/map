@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Map</title>
+    <link rel="stylesheet" href="./cesium/Widgets/widgets.css" />
+  </head>
+  <body>
+    <div id="globe"></div>
+    <header id="topbar">
+      <div class="title">World Map <span id="build" class="muted"></span></div>
+      <div class="modes" role="group" aria-label="Tool">
+        <button data-mode="explore" class="active" title="Pan, zoom and rotate">Explore</button>
+        <button data-mode="inspect" title="Click the map to inspect a point">Inspect</button>
+        <button data-mode="note" title="Click the map to pin a note">Add note</button>
+      </div>
+      <div id="readout" class="muted"></div>
+    </header>
+    <aside id="panel">
+      <section>
+        <h2>Layers</h2>
+        <div id="layers"></div>
+      </section>
+      <section>
+        <h2>Terrain</h2>
+        <label class="row"><input type="checkbox" id="terrain-on" checked /> 3D relief</label>
+        <label class="row">Exaggeration <input type="range" id="exag" min="1" max="30" step="1" value="8" /><span id="exag-v">8×</span></label>
+      </section>
+      <section>
+        <h2>Overlays</h2>
+        <label class="row"><input type="checkbox" id="grat-on" checked /> Graticule &amp; climate lines</label>
+      </section>
+      <section>
+        <h2>Notes <span id="note-count" class="muted"></span></h2>
+        <p class="hint">Pick <b>Add note</b>, then click the map. Your notes are saved in this browser until you export them.</p>
+        <ul id="notes"></ul>
+        <div class="row">
+          <button id="export">Export edits</button>
+          <button id="copy">Copy</button>
+        </div>
+      </section>
+      <section id="inspect-box" hidden>
+        <h2>Inspect</h2>
+        <dl id="inspect"></dl>
+      </section>
+    </aside>
+    <dialog id="note-dialog">
+      <form method="dialog">
+        <h3>Note</h3>
+        <p id="note-where" class="muted"></p>
+        <textarea id="note-text" rows="5" placeholder="e.g. Make this coast fjorded; put a long rift lake here…"></textarea>
+        <menu>
+          <button value="cancel" formnovalidate>Cancel</button>
+          <button id="note-save" value="save">Save</button>
+        </menu>
+      </form>
+    </dialog>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

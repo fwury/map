@@ -1,0 +1,14 @@
+# Planet constants — source of truth. See PLAN.md §1.
+name: "(unnamed world)"
+radius_km: 7645            # 1.2 x Earth
+gravity_g: 1.2             # Earth-like mean density assumed
+axial_tilt_deg: 28
+day_hours: 25              # Earth hours; prograde (sun rises in the east)
+circulation_cells_per_hemisphere: 3
+target_land_fraction: 0.35
+lapse_rate_K_per_km: 7.5
+moons:
+  - {name: "Moon A", relative_to_luna: 1.0}
+  - {name: "Moon B", relative_to_luna: 0.4}   # placeholder: "smaller"
+climate_state: interglacial
+seed: 20261216

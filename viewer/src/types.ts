@@ -1,0 +1,31 @@
+export interface LayerSpec {
+  id: string;
+  name: string;
+  kind: "imagery" | "single" | "terrain";
+  url: string;
+  maxZoom?: number;
+  show?: boolean;
+  alpha?: number;
+  encoding?: string;
+}
+
+export interface Manifest {
+  build: string;
+  generated: string;
+  stage: number;
+  stageName: string;
+  planet: {
+    radius_km: number;
+    circumference_km: number;
+    axial_tilt_deg: number;
+    tropic_deg: number;
+    polar_circle_deg: number;
+    gravity_g: number;
+    day_hours: number;
+  };
+  stats: Record<string, unknown>;
+  tiles: { tileSize: number; maxZoom: number; scheme: string };
+  layers: LayerSpec[];
+  inspect: { elevation: { url: string; width: number; height: number; type: string } };
+  notes: string | null;
+}

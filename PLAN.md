@@ -24,7 +24,7 @@ Related docs:
 | Surface gravity | **≈ 1.2 g (11.8 m/s²)** | Escape velocity 13.4 km/s. Mountains top out ~15–20 % lower than Earth's (highest non-magical peaks ≈ 7–7.5 km). Air thins faster with height (scale height ≈ 7 km vs 8.5 km). |
 | Lapse rate | ≈ 7.5 K/km (Earth 6.5) | Steeper → **lower treelines and snowlines**: equatorial treeline ≈ 3.1 km, snowline ≈ 4.3 km. A 4 km plateau here feels like ~4.8 km on Earth. |
 | Axial tilt | **28°** | Tropics at ±28°, polar circles at ±62°. Stronger seasons, wider ITCZ swing → broader savanna/monsoon belts, larger polar day/night zones. |
-| Day | 25 h, prograde (sun rises in the east) | **See open decision D1** — this gives Earth-like 3-cell winds, not more belts. |
+| Day | 25 Earth-hours, prograde (sun rises in the east) | Earth-like 3-cell circulation; Hadley cell slightly narrower (trades to ~27°). |
 | Moons | A ≈ Luna-sized; B smaller | Tides ≈ Earth's, with irregular two-moon spring/neap beats. Frequent eclipses → eclipse tracks (magic layer). Magic may amplify tides locally. |
 | Climate state | Interglacial, ice caps like today's Earth | Last glacial maximum (LGM) similar to Earth's: ice sheets, ~-120 m sea level → exposed shelves and land bridges (important for where species could spread). |
 | Mean climate | ≈ Earth's | |
@@ -152,7 +152,7 @@ settlements, routes, polities, sites)*.
 
 ### 3.6 Hosting and compute
 - The pipeline runs in these cloud sessions. Heavy intermediate results are cached as GitHub release assets, so a later session doesn't recompute everything.
-- The viewer and its data tiles go on **GitHub Pages** (~1 GB limit, which should be enough for T1 data). If we outgrow it, the tiles move to Cloudflare R2. **See open decision D2.**
+- The viewer and its data tiles go on **GitHub Pages** (~1 GB limit, which should be enough for T1 data). If we outgrow it, the tiles move to Cloudflare R2.
 - Targets: a modern Mac with desktop Chrome or Safari. WebGL2 is required, WebGPU is optional.
 
 ---
@@ -261,8 +261,8 @@ After **Stage 1**, locks let you freeze approved continents while others are sti
 
 ---
 
-## 6. Open decisions
+## 6. Decisions log
 
-- **D1 — Day length and wind belts.** The number of circulation cells grows with *rotation speed × planet size*. A 25-hour day on a planet 1.2× Earth's radius gives about 1.15× Earth's value: still **3 cells per hemisphere**, with a slightly narrower Hadley cell (trade winds to ~27°). To get **4 cells per hemisphere** (narrower trade-wind belt, an extra mid-latitude jet and dry belt, more climate bands), the day needs to be **~14–16 hours**.
-- **D2 — Hosting visibility.** GitHub Pages is free only for public repositories. A private repository would need a paid GitHub plan, or another host.
-- **D3 — Missing doc.** `biomes-and-geography.md` (canopy-deck jungle, coral-tower archipelagos, gypsum dune seas, mirrorflats, ice-blade fields, terrace-pool cascades, stone forests, lily-seas…) is referenced but not yet provided.
+- **D1 — Day length:** 25 Earth-hours, 3 circulation cells per hemisphere (Earth-like belts; Hadley cell edge ≈ 27°). *(decided)*
+- **D2 — Hosting:** public repository, GitHub Pages. *(decided)*
+- **D3 — `biomes-and-geography.md`:** deferred; natural fantasy biomes get placed when it arrives (needed by Stage 7). If it is lost to context compression, ask the author again.

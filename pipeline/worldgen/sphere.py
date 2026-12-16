@@ -1,0 +1,162 @@
+"""Spherical geometry and the cube-sphere grid used for all T1 world data.
+
+Conventions
+-----------
+* Unit-sphere Cartesian frame: +x -> (lat 0, lon 0), +y -> (lat 0, lon 90E), +z -> north pole.
+* Cube faces (equi-angular gnomonic projection, so cells are close to equal-area):
+    0:+x  1:+y  2:-x  3:-y  4:+z (north)  5:-z (south)
+  Each face has local coords (a, b) in [-1, 1]; the cube point is
+  centre + tan(a*pi/4) * U + tan(b*pi/4) * V.
+* A CubeField is an array of shape (6, N, N[, ...]) indexed [face, row(b), col(a)];
+  row 0 is b = -1.
+"""
+from __future__ import annotations
+
+import numpy as np
+
+# face -> (centre, U axis, V axis); chosen so that each face is right-handed
+# (U x V = centre) and the four equatorial faces have V pointing north.
+_FACES = np.array(
+    [
+        [[1, 0, 0], [0, 1, 0], [0, 0, 1]],     # 0 +x
+        [[0, 1, 0], [-1, 0, 0], [0, 0, 1]],    # 1 +y
+        [[-1, 0, 0], [0, -1, 0], [0, 0, 1]],   # 2 -x
+        [[0, -1, 0], [1, 0, 0], [0, 0, 1]],    # 3 -y
+        [[0, 0, 1], [0, 1, 0], [-1, 0, 0]],    # 4 +z
+        [[0, 0, -1], [0, 1, 0], [1, 0, 0]],    # 5 -z
+    ],
+    dtype=np.float64,
+)
+
+
+def latlon_to_xyz(lat_deg, lon_deg):
+    lat = np.radians(lat_deg)
+    lon = np.radians(lon_deg)
+    c = np.cos(lat)
+    return np.stack([c * np.cos(lon), c * np.sin(lon), np.sin(lat)], axis=-1)
+
+
+def xyz_to_latlon(xyz):
+    x, y, z = xyz[..., 0], xyz[..., 1], xyz[..., 2]
+    lat = np.degrees(np.arctan2(z, np.hypot(x, y)))
+    lon = np.degrees(np.arctan2(y, x))
+    return lat, lon
+
+
+def face_ab_to_xyz(face, a, b):
+    """face: int or int array; a, b in [-1, 1]. Returns unit vectors."""
+    f = _FACES[face]
+    ta = np.tan(np.asarray(a) * np.pi / 4)[..., None]
+    tb = np.tan(np.asarray(b) * np.pi / 4)[..., None]
+    p = f[..., 0, :] + ta * f[..., 1, :] + tb * f[..., 2, :]
+    return p / np.linalg.norm(p, axis=-1, keepdims=True)
+
+
+def xyz_to_face_ab(xyz):
+    """Inverse of face_ab_to_xyz. Returns (face, a, b)."""
+    xyz = np.asarray(xyz, dtype=np.float64)
+    proj = np.einsum("...k,fk->...f", xyz, _FACES[:, 0, :])  # dot with each face centre
+    face = np.argmax(proj, axis=-1)
+    f = _FACES[face]
+    d = np.take_along_axis(proj, face[..., None], axis=-1)[..., 0]
+    u = np.einsum("...k,...k->...", xyz, f[..., 1, :]) / d
+    v = np.einsum("...k,...k->...", xyz, f[..., 2, :]) / d
+    a = np.arctan(u) * 4 / np.pi
+    b = np.arctan(v) * 4 / np.pi
+    return face, a, b
+
+
+def cell_centres(n):
+    """Face-local coordinate of cell centres for an N-cell face edge."""
+    return (np.arange(n) + 0.5) / n * 2 - 1
+
+
+def cube_xyz(n):
+    """Unit vectors of every cell centre, shape (6, n, n, 3)."""
+    c = cell_centres(n)
+    a, b = np.meshgrid(c, c)  # rows = b, cols = a
+    out = np.empty((6, n, n, 3))
+    for f in range(6):
+        out[f] = face_ab_to_xyz(f, a, b)
+    return out
+
+
+def cube_latlon(n):
+    return xyz_to_latlon(cube_xyz(n))
+
+
+def cube_cell_area(n, radius=1.0):
+    """Approximate area of each cell (same for every face), shape (n, n)."""
+    edges = np.linspace(-1, 1, n + 1)
+    a, b = np.meshgrid(edges, edges)
+    p = face_ab_to_xyz(0, a, b)
+    # split each quad into two spherical-ish triangles (planar approx is fine at our n)
+    p00, p10, p01, p11 = p[:-1, :-1], p[:-1, 1:], p[1:, :-1], p[1:, 1:]
+    t1 = np.linalg.norm(np.cross(p10 - p00, p01 - p00), axis=-1) / 2
+    t2 = np.linalg.norm(np.cross(p10 - p11, p01 - p11), axis=-1) / 2
+    return (t1 + t2) * radius**2
+
+
+# ---------------------------------------------------------------- sampling ---
+
+def sample_equirect(img, lat, lon):
+    """Bilinear-sample an equirectangular raster (row 0 = +90, col 0 = -180)
+    at arbitrary lat/lon arrays. Longitude wraps; latitude clamps."""
+    h, w = img.shape[:2]
+    x = (np.asarray(lon) + 180.0) / 360.0 * w - 0.5
+    y = (90.0 - np.asarray(lat)) / 180.0 * h - 0.5
+    x0 = np.floor(x).astype(np.int64)
+    y0 = np.floor(y).astype(np.int64)
+    fx = x - x0
+    fy = y - y0
+    x1 = (x0 + 1) % w
+    x0 = x0 % w
+    y1 = np.clip(y0 + 1, 0, h - 1)
+    y0 = np.clip(y0, 0, h - 1)
+    if img.ndim == 3:
+        fx = fx[..., None]
+        fy = fy[..., None]
+    top = img[y0, x0] * (1 - fx) + img[y0, x1] * fx
+    bot = img[y1, x0] * (1 - fx) + img[y1, x1] * fx
+    return top * (1 - fy) + bot * fy
+
+
+def equirect_to_cube(img, n):
+    lat, lon = cube_latlon(n)
+    return sample_equirect(img.astype(np.float64), lat, lon)
+
+
+def sample_cube(field, xyz):
+    """Bilinear-sample a CubeField at unit vectors xyz (clamped at face edges;
+    seams are sub-cell and invisible at export resolution)."""
+    n = field.shape[1]
+    face, a, b = xyz_to_face_ab(xyz)
+    x = (a + 1) / 2 * n - 0.5
+    y = (b + 1) / 2 * n - 0.5
+    x = np.clip(x, 0, n - 1)
+    y = np.clip(y, 0, n - 1)
+    x0 = np.minimum(np.floor(x).astype(np.int64), n - 2)
+    y0 = np.minimum(np.floor(y).astype(np.int64), n - 2)
+    fx = x - x0
+    fy = y - y0
+    if field.ndim == 4:
+        fx = fx[..., None]
+        fy = fy[..., None]
+    f = field
+    top = f[face, y0, x0] * (1 - fx) + f[face, y0, x0 + 1] * fx
+    bot = f[face, y0 + 1, x0] * (1 - fx) + f[face, y0 + 1, x0 + 1] * fx
+    return top * (1 - fy) + bot * fy
+
+
+def cube_to_equirect(field, width, chunk_rows=256):
+    """Resample a CubeField onto an equirectangular grid of size (width/2, width)."""
+    h = width // 2
+    lon = (np.arange(width) + 0.5) / width * 360.0 - 180.0
+    extra = field.shape[3:] if field.ndim == 4 else ()
+    out = np.empty((h, width) + extra, dtype=np.float32)
+    for r0 in range(0, h, chunk_rows):
+        r1 = min(h, r0 + chunk_rows)
+        lat = 90.0 - (np.arange(r0, r1) + 0.5) / h * 180.0
+        la, lo = np.meshgrid(lat, lon, indexing="ij")
+        out[r0:r1] = sample_cube(field, latlon_to_xyz(la, lo))
+    return out

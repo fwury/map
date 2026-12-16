@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+build/
+node_modules/
+viewer/dist/
+viewer/public/cesium/
+viewer/public/data/
+*.pyc
+.DS_Store
