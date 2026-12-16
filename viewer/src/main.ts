@@ -142,10 +142,10 @@ async function main() {
   });
 
   // ---- inspect grids ---------------------------------------------------------
-  const grids: Record<string, { spec: any; data: Int16Array | Uint8Array }> = {};
+  const grids: Record<string, { spec: any; data: Int16Array | Uint8Array | Int8Array }> = {};
   await Promise.all(Object.entries(manifest.inspect).map(async ([k, g]) => {
     const buf = await (await fetch(DATA + g.url)).arrayBuffer();
-    grids[k] = { spec: g, data: g.type === "int16" ? new Int16Array(buf) : new Uint8Array(buf) };
+    grids[k] = { spec: g, data: g.type === "int16" ? new Int16Array(buf) : g.type === "int8" ? new Int8Array(buf) : new Uint8Array(buf) };
   }));
   const nearest = (k: string, lat: number, lon: number) => {
     const g = grids[k]; if (!g) return undefined;
@@ -164,6 +164,30 @@ async function main() {
     const xa = ((x0 % ig.width) + ig.width) % ig.width, xb = (xa + 1) % ig.width;
     const g = (yy: number, xx: number) => elevGrid[yy * ig.width + xx];
     return (g(y0, xa) * (1 - fx) + g(y0, xb) * fx) * (1 - fy) + (g(y0 + 1, xa) * (1 - fx) + g(y0 + 1, xb) * fx) * fy;
+  };
+
+  // ---- climograph (monthly temperature + precipitation, 1-degree grid) -------
+  let monthly: Int16Array | null = null;
+  const climograph = async (lat: number, lon: number, elev: number): Promise<string> => {
+    const mm = manifest.monthly;
+    if (!mm) return "";
+    if (!monthly) monthly = new Int16Array(await (await fetch(DATA + mm.url)).arrayBuffer());
+    const i = Math.min(mm.nlat - 1, Math.max(0, Math.floor(90 - lat)));
+    const j = Math.min(mm.nlon - 1, Math.max(0, Math.floor(lon + 180)));
+    const n = mm.nlat * mm.nlon, off = 12 * n;
+    const T = [...Array(12)].map((_, m) => monthly![m * n + i * mm.nlon + j] / 10 - mm.lapse_K_km * Math.max(elev, 0) / 1000);
+    const P = [...Array(12)].map((_, m) => monthly![off + m * n + i * mm.nlon + j]);
+    const W = 260, H = 120, bw = W / 12;
+    const pMax = Math.max(100, ...P), tMin = Math.min(-10, ...T), tMax = Math.max(30, ...T);
+    const ty = (t: number) => H - ((t - tMin) / (tMax - tMin)) * H;
+    const bars = P.map((p, m) => `<rect x="${m * bw + 2}" y="${H - (p / pMax) * H}" width="${bw - 4}" height="${(p / pMax) * H}" fill="#5b8fd9"/>`).join("");
+    const line = T.map((t, m) => `${m * bw + bw / 2},${ty(t)}`).join(" ");
+    const zero = tMin < 0 && tMax > 0 ? `<line x1="0" x2="${W}" y1="${ty(0)}" y2="${ty(0)}" stroke="#999" stroke-dasharray="3 3"/>` : "";
+    const lab = "JFMAMJJASOND".split("").map((c, m) => `<text x="${m * bw + bw / 2}" y="${H + 12}" font-size="9" text-anchor="middle" fill="#888">${c}</text>`).join("");
+    const tA = T.reduce((a, b) => a + b, 0) / 12, pA = P.reduce((a, b) => a + b, 0);
+    return `<div class="climograph"><div>Climate (approx., 1° grid): ${tA.toFixed(1)} °C, ${Math.round(pA).toLocaleString()} mm/yr</div>
+      <svg viewBox="0 -4 ${W} ${H + 18}" width="100%">${bars}${zero}<polyline points="${line}" fill="none" stroke="#d9452b" stroke-width="2"/>${lab}
+      <text x="2" y="8" font-size="9" fill="#d9452b">${Math.round(tMax)}°</text><text x="${W - 2}" y="8" font-size="9" fill="#5b8fd9" text-anchor="end">${Math.round(pMax)} mm</text></svg></div>`;
   };
 
   const pickLL = (pos: Cartesian2): { lat: number; lon: number } | null => {
@@ -296,12 +320,20 @@ async function main() {
         ...(grids.province ? [["Province", grids.province.spec.labels[nearest("province", ll.lat, ll.lon)!]] as [string, string]] : []),
         ...(grids.ice && nearest("ice", ll.lat, ll.lon) ? [["Ice", grids.ice.spec.labels[nearest("ice", ll.lat, ll.lon)!]] as [string, string]] : []),
         ...(grids.boundary && nearest("boundary", ll.lat, ll.lon) ? [["Plate boundary", grids.boundary.spec.labels[nearest("boundary", ll.lat, ll.lon)!] + " (within ~50 km)"] as [string, string]] : []),
+        ...(grids.seafloor_age && e < 0 && nearest("seafloor_age", ll.lat, ll.lon)! < 255 ? [["Sea-floor age", `~${nearest("seafloor_age", ll.lat, ll.lon)} Myr`] as [string, string]] : []),
+        // generic labelled fields (climate, glacial history, ...)
+        ...Object.entries(grids).filter(([, g]) => g.spec.label).map(([k, g]) => {
+          const v = nearest(k, ll.lat, ll.lon)!;
+          const txt = g.spec.labels ? g.spec.labels[v] : `${v.toLocaleString()} ${g.spec.unit ?? ""}`;
+          return [g.spec.label, txt] as [string, string];
+        }).filter(([, t]) => t !== "none"),
         ["Latitude zone", z],
         ["Expected winds", w],
         ["Data", `Stage ${manifest.stage}: ${manifest.stageName}`],
       ];
       $("#inspect-box").hidden = false;
-      $("#inspect").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+      $("#inspect").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")
+        + (e >= 0 ? await climograph(ll.lat, ll.lon, e) : "");
     }
   }, ScreenSpaceEventType.LEFT_CLICK);
 

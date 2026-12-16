@@ -15,7 +15,7 @@ export interface LayerSpec {
   legend?: [string, string][];
 }
 
-export interface GridSpec { url: string; width: number; height: number; type: string; labels?: string[] }
+export interface GridSpec { url: string; width: number; height: number; type: string; labels?: string[]; label?: string; unit?: string; nodata?: number }
 
 export interface Manifest {
   build: string;
@@ -37,4 +37,6 @@ export interface Manifest {
   inspect: Record<string, GridSpec>;
   plates?: string;
   notes: string | null;
+  /** 1-degree monthly climate: 12 x nlat x nlon temperature (0.1 C, sea level), then precipitation (mm) */
+  monthly?: { url: string; nlat: number; nlon: number; lapse_K_km: number } | null;
 }

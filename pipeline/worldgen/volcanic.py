@@ -15,9 +15,11 @@ from . import sphere
 
 @njit(cache=True)
 def _stamp(out, base, nz, pts, face, ci, cj, cx, cy, cz, dx, dy, dz,
-           r_al, r_ac, rel, subs, erode, atoll, cell):
+           r_al, r_ac, rel, subs, erode, atoll, cell, flat=1e9, shape_k=1.7):
     """Stamp one edifice. out/base/nz: (6,n,n); pts: (6,n,n,3).
-    r_al/r_ac: radii along/across dir (radians). rel: relief above base (m)."""
+    r_al/r_ac: radii along/across dir (radians). rel: relief above base (m).
+    flat: guyot top level (m) - the summit was planed off by waves and has since
+    subsided; 1e9 = none. shape_k: profile exponent (higher = steeper cone)."""
     n = out.shape[1]
     rmax = max(r_al, r_ac) * 2.6
     w = int(rmax / cell) + 2
@@ -36,8 +38,10 @@ def _stamp(out, base, nz, pts, face, ci, cj, cx, cy, cz, dx, dy, dz,
             if dn > 2.6:
                 continue
             dn = dn * (1.0 + 0.45 * nz[face, i, j])
-            prof = np.exp(-dn ** 1.7)
+            prof = np.exp(-dn ** shape_k)
             e = base[face, i, j] + (rel - subs) * prof
+            if e > flat:
+                e = flat + 25.0 * nz[face, i, j]
             if atoll > 0.0:
                 if e > -20.0:
                     e = -20.0 - 10.0 * nz[face, i, j]
@@ -114,6 +118,7 @@ def build(elev, pts6, nz, plate6, omega, lat_deg6, R, rng, n_hot=18, n_seamounts
     out = np.where(ocean, out + swell6, out).astype(np.float32)
 
     n_edifices = 0
+    n_guyots = 0
     # ---- hotspot chains: irregular eruptive pulses carried away by the plate
     for h, pl, w, w_old, bend_age, flux in hot_info:
         age = 0.0
@@ -158,8 +163,15 @@ def build(elev, pts6, nz, plate6, omega, lat_deg6, R, rng, n_hot=18, n_seamounts
                 lat = abs(lat_deg6[f, i, j])
                 top = base[f, i, j] + rel - subs
                 atoll = min(0.55, 16.0 / (r_al * R)) if (lat < 30 and age > 6 and -900 < top < 350 and base[f, i, j] < -500) else 0.0
+                flat = 1e9
+                if atoll == 0.0 and age > 12 and base[f, i, j] < -500 and base[f, i, j] + rel > 0:
+                    flat = -subs + 60.0          # wave-cut platform at sea level, then subsided
+                    if flat > -150:
+                        flat = 1e9
+                    else:
+                        n_guyots += 1
                 _stamp(out, base, nz, pts6, f, i, j, p2[0], p2[1], p2[2], d[0], d[1], d[2],
-                       r_al, r_ac, rel, subs, erode, atoll, cell)
+                       r_al, r_ac, rel, subs, erode, atoll, cell, flat)
                 n_edifices += 1
 
     # ---- scattered seamounts: power-law heights, clustered in loose provinces
@@ -191,8 +203,60 @@ def build(elev, pts6, nz, plate6, omega, lat_deg6, R, rng, n_hot=18, n_seamounts
         top = b + rel
         atoll = min(0.55, 12.0 / (r_al * R)) if (lat < 30 and -700 < top < 250 and rng.random() < 0.7) else 0.0
         erode = float(np.exp(-age / 10.0))
-        if top > 0:
+        flat = 1e9
+        if atoll == 0.0 and top > 0 and age > 35:          # drowned ancient island -> guyot
+            subs = 1500 * np.sqrt(age / 60.0)
+            flat = -subs * rng.uniform(0.85, 1.1)
+            n_guyots += 1
+        elif top > 0:
             n_islands += 1
         _stamp(out, base, nz, pts6, f, i, j, p[0], p[1], p[2], d[0], d[1], d[2],
-               r_al, r_ac, rel, subs, erode, atoll, cell)
-    return out, swell6, chains, {"hotspot_edifices": n_edifices, "seamount_islands": n_islands}
+               r_al, r_ac, rel, subs, erode, atoll, cell, flat)
+    return out, swell6, chains, {"hotspot_edifices": n_edifices, "seamount_islands": n_islands,
+                                 "guyots": n_guyots}
+
+
+def arc_volcanoes(elev, pts6, nz, front, R, rng, spacing_km=(45.0, 90.0)):
+    """Stratovolcanoes along a volcanic front (cordillera or island arc).
+
+    Real arcs carry discrete cones 40-100 km apart (Cascades, Andes, Kurils),
+    sitting on the range rather than forming it. Cones are steep (exponent 2.4),
+    10-20 km across, rising 1-3 km above their base. Modifies elev in place."""
+    n = elev.shape[1]
+    cell = np.pi / 2 / n
+    idx = np.flatnonzero(front.reshape(-1))
+    if idx.size == 0:
+        return 0
+    rng.shuffle(idx)
+    pts = pts6.reshape(-1, 3)
+    from scipy.spatial import cKDTree
+    placed = []
+    tree = None
+    base = elev.copy()
+    count = 0
+    for k in idx:
+        p = pts[k].astype(np.float64)
+        gap = rng.uniform(*spacing_km) / R
+        if placed:
+            if tree is None or len(placed) % 64 == 0:
+                tree = cKDTree(np.array(placed))
+            if tree.query_ball_point(p, gap, return_length=True) > 0:
+                continue
+            # also check points placed since the last tree rebuild
+            recent = np.array(placed[-(len(placed) % 64 or 64):])
+            if (np.linalg.norm(recent - p, axis=1) < gap).any():
+                continue
+        placed.append(p)
+        f, i, j = _locate(p, n)
+        b = base[f, i, j]
+        rel = rng.uniform(1000, 2800) if b > 0 else rng.uniform(1500, 3200)
+        rel = min(rel, 7400 - b)
+        if rel < 300:
+            continue
+        r_ac = rng.uniform(5.5, 10.0) / R
+        r_al = r_ac * rng.uniform(1.0, 1.4)
+        d = _tangent(p, rng)
+        _stamp(elev, base, nz, pts6, f, i, j, p[0], p[1], p[2], d[0], d[1], d[2],
+               r_al, r_ac, rel, 0.0, 1.0, 0.0, cell, 1e9, 2.4)
+        count += 1
+    return count

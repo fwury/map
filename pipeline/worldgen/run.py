@@ -19,7 +19,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s00_sketch, s01_tectonics
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -50,19 +50,309 @@ PROVINCE_COLORS = np.array([
 BOUNDARY_COLORS = {1: (255, 60, 50), 2: (60, 200, 255), 3: (120, 255, 120)}
 
 
+AGE_STOPS = [(0.0, (230, 40, 40)), (0.11, (240, 140, 40)), (0.22, (240, 220, 70)),
+             (0.39, (120, 210, 90)), (0.56, (60, 180, 200)), (0.78, (60, 100, 210)), (1.0, (110, 60, 170))]
+DEPTH_BANDS = [0, 200, 1000, 2000, 3000, 4000, 5000, 6000, 8000]
+DEPTH_COLORS = np.array([(190, 232, 245), (150, 210, 238), (115, 185, 228), (85, 158, 215), (62, 132, 200),
+                         (45, 105, 180), (32, 80, 155), (22, 56, 125), (14, 34, 90)], np.uint8)
+
+
+def _ramp(t, stops):
+    xs = np.array([s[0] for s in stops]); cs = np.array([s[1] for s in stops], np.float32)
+    return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
+
+
+STAGE = (5, "Final climate on eroded terrain")
+TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
+              (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
+              (40, (120, 0, 20))]
+PRECIP_STOPS = [(0, (170, 90, 40)), (150, (220, 170, 90)), (300, (245, 225, 150)), (600, (200, 230, 150)),
+                (1000, (110, 200, 120)), (1600, (40, 160, 150)), (2500, (30, 100, 190)), (4000, (60, 30, 150))]
+
+
+def _ramp_abs(v, stops):
+    xs = np.array([s[0] for s in stops], np.float32); cs = np.array([s[1] for s in stops], np.float32)
+    return np.stack([np.interp(v, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
+
+
+def export_climate(out, width, elev, land, latest):
+    """Climate and glacial-history overlays + inspect grids, if Stage 3+ ran."""
+    layers, insp = [], {}
+    try:
+        latest("precip.npy"); latest("lgm_ice.npy")
+    except FileNotFoundError:
+        return layers, insp
+    iw = 2048; f = width // iw
+    grid = {"width": iw, "height": iw // 2}
+    (out / "inspect").mkdir(exist_ok=True)
+    T = sphere.cube_to_equirect(np.load(latest("temperature.npy")), width)
+    rgba = np.zeros(T.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp_abs(T, TEMP_STOPS); rgba[..., 3] = 230
+    tiles.write_pyramid(rgba, out / "tiles" / "temperature", MAX_Z, fmt="png")
+    np.clip(np.round(T[::f, ::f]), -127, 127).astype(np.int8).tofile(out / "inspect" / "t_ann.i8")
+    layers.append({"id": "temperature", "name": "Mean annual temperature (today)", "kind": "imagery",
+                   "url": "tiles/temperature/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False, "alpha": 0.8,
+                   "legend": [[f"{v} °C", "#%02x%02x%02x" % c] for v, c in TEMP_STOPS]})
+    insp["t_ann"] = {"url": "inspect/t_ann.i8", "type": "int8", **grid, "unit": "°C", "label": "Mean annual temperature"}
+    for nm, lab in (("t_jan", "January mean"), ("t_jul", "July mean")):
+        v = sphere.cube_to_equirect(np.load(latest(nm + ".npy")).astype(np.float32), iw)
+        np.clip(np.round(v), -127, 127).astype(np.int8).tofile(out / "inspect" / f"{nm}.i8")
+        insp[nm] = {"url": f"inspect/{nm}.i8", "type": "int8", **grid, "unit": "°C", "label": lab}
+    del T
+    P = sphere.cube_to_equirect(np.load(latest("precip.npy")), width)
+    rgba = np.zeros(P.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp_abs(P, PRECIP_STOPS); rgba[..., 3] = np.where(land, 235, 120)
+    tiles.write_pyramid(rgba, out / "tiles" / "precip", MAX_Z, fmt="png")
+    np.clip(np.round(P[::f, ::f]), 0, 32767).astype("<i2").tofile(out / "inspect" / "precip.i16")
+    layers.append({"id": "precip", "name": "Annual precipitation", "kind": "imagery",
+                   "url": "tiles/precip/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False, "alpha": 0.8,
+                   "legend": [[f"{v} mm", "#%02x%02x%02x" % c] for v, c in PRECIP_STOPS]})
+    insp["precip"] = {"url": "inspect/precip.i16", "type": "int16", **grid, "unit": "mm/yr", "label": "Annual precipitation"}
+    del P
+    # LGM: ice sheets shaded by thickness, valley glaciers, sea ice, exposed shelves
+    L = sphere.cube_to_equirect_nearest(np.load(latest("lgm_ice.npy")), width)
+    H = sphere.cube_to_equirect(np.load(latest("lgm_ice_thick.npy")).astype(np.float32), width)
+    rgba = np.zeros(L.shape + (4,), np.uint8)
+    shelf = (elev <= 0) & (elev > -120)
+    rgba[shelf] = (214, 196, 150, 230)
+    k = np.clip(H / 4000.0, 0, 1)[..., None]
+    sheet = np.concatenate([(250 - 60 * k), (252 - 40 * k), np.full_like(k, 255), np.full_like(k, 240)], -1)
+    rgba[L == 1] = sheet[L == 1].astype(np.uint8)
+    rgba[L == 2] = (150, 205, 255, 240)
+    rgba[L == 3] = (205, 225, 240, 170)
+    # today's coastline as a thin dark line
+    from scipy import ndimage as ndi
+    coast = land & ~ndi.binary_erosion(land, iterations=1)
+    rgba[coast] = (40, 40, 60, 255)
+    tiles.write_pyramid(rgba, out / "tiles" / "lgm", MAX_Z, fmt="png")
+    L[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "lgm_ice.u8")
+    layers.append({"id": "lgm", "name": "Last Glacial Maximum: ice & coastline", "kind": "imagery",
+                   "url": "tiles/lgm/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["Ice sheet (darker = thicker)", "#bccfff"], ["Valley glaciers / ice caps", "#96cdff"],
+                              ["Perennial sea ice", "#cde1f0"], ["Exposed shelf (sea level −120 m)", "#d6c496"],
+                              ["Today's coastline", "#28283c"]]})
+    insp["lgm_ice"] = {"url": "inspect/lgm_ice.u8", "type": "uint8", **grid, "label": "LGM ice",
+                       "labels": ["none", "Ice sheet", "Valley glacier / ice cap", "Sea ice (perennial)"]}
+    del L, H
+    PF = sphere.cube_to_equirect_nearest(np.load(latest("permafrost.npy")), width)
+    rgba = np.zeros(PF.shape + (4,), np.uint8)
+    rgba[PF == 1] = (200, 160, 230, 170); rgba[PF == 2] = (120, 60, 170, 210)
+    tiles.write_pyramid(rgba, out / "tiles" / "permafrost", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "permafrost", "name": "Permafrost (today)", "kind": "imagery",
+                   "url": "tiles/permafrost/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["Discontinuous", "#c8a0e6"], ["Continuous", "#783caa"]]})
+    return layers, insp
+
+
+def export_erosion(out, width, iw_, latest):
+    """Coast types, landforms and the preliminary drainage network (Stage 4)."""
+    layers, insp = [], {}
+    try:
+        latest("coast.npy")
+    except FileNotFoundError:
+        return layers, insp
+    from .stages.s04_erosion import COAST_TYPES, COAST_COLORS, LANDFORMS
+    from scipy import ndimage as ndi
+    f = width // iw_
+    grid = {"width": iw_, "height": iw_ // 2}
+    C = sphere.cube_to_equirect_nearest(np.load(latest("coast.npy")), width)
+    # widen the coastal band so it reads at all zooms
+    Cw = ndi.maximum_filter(C, size=3)
+    pal = np.array(COAST_COLORS, np.uint8)
+    rgba = np.zeros(C.shape + (4,), np.uint8)
+    rgba[..., :3] = pal[Cw]
+    rgba[..., 3] = np.where(Cw > 0, 255, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "coast", MAX_Z, fmt="png", resample=Image.NEAREST)
+    ndi.maximum_filter(C, size=2 * f + 1)[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "coast.u8")
+    layers.append({"id": "coast", "name": "Coast types", "kind": "imagery",
+                   "url": "tiles/coast/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[n, "#%02x%02x%02x" % COAST_COLORS[i]] for i, n in enumerate(COAST_TYPES) if i]})
+    insp["coast"] = {"url": "inspect/coast.u8", "type": "uint8", **grid, "label": "Coast type (within ~10 km)",
+                     "labels": COAST_TYPES}
+    del C, Cw
+    LF = sphere.cube_to_equirect_nearest(np.load(latest("landform.npy")), width)
+    LFC = np.array([(0, 0, 0, 0), (240, 200, 90, 200), (90, 160, 220, 190), (200, 110, 80, 200),
+                    (120, 120, 210, 120), (150, 90, 150, 220)], np.uint8)
+    tiles.write_pyramid(LFC[LF], out / "tiles" / "landform", MAX_Z, fmt="png", resample=Image.NEAREST)
+    LF[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "landform.u8")
+    layers.append({"id": "landform", "name": "Special landforms", "kind": "imagery",
+                   "url": "tiles/landform/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[n, "#%02x%02x%02x" % tuple(LFC[i][:3])] for i, n in enumerate(LANDFORMS) if i]})
+    insp["landform"] = {"url": "inspect/landform.u8", "type": "uint8", **grid, "label": "Landform",
+                        "labels": LANDFORMS}
+    del LF
+    Qd = sphere.cube_to_equirect(np.load(latest("discharge.npy")).astype(np.float32), width)
+    a = np.clip((Qd - 9.6) / 1.8, 0, 1)
+    rgba = np.zeros(Qd.shape + (4,), np.uint8)
+    rgba[..., 0] = 30; rgba[..., 1] = 90; rgba[..., 2] = 200
+    rgba[..., 3] = (a * 230).astype(np.uint8)
+    tiles.write_pyramid(rgba, out / "tiles" / "drainage", MAX_Z, fmt="png")
+    layers.append({"id": "drainage", "name": "Drainage network (preliminary, from erosion)", "kind": "imagery",
+                   "url": "tiles/drainage/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False})
+    return layers, insp
+
+
+def _arrows(img_w, img_h, U, V, lat, lon, step_deg, color, scale_px, width=2):
+    """Draw wind/current arrows (U east, V north, m/s) onto a transparent RGBA image."""
+    from PIL import ImageDraw
+    im = Image.new("RGBA", (img_w, img_h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    res = 180.0 / U.shape[0]
+    k = max(1, int(round(step_deg / res)))
+    for i in range(k // 2, U.shape[0], k):
+        if abs(lat[i]) > 84:
+            continue
+        for j in range(k // 2, U.shape[1], k):
+            u, v = float(U[i, j]), float(V[i, j])
+            sp = np.hypot(u, v)
+            if sp < 0.4:
+                continue
+            x = (lon[j] + 180) / 360 * img_w; y = (90 - lat[i]) / 180 * img_h
+            L = scale_px * min(sp, 12) / 12 + 6
+            ux, uy = u / sp, -v / sp
+            x1, y1 = x + ux * L / 2, y + uy * L / 2
+            x0, y0 = x - ux * L / 2, y - uy * L / 2
+            d.line([(x0, y0), (x1, y1)], fill=color, width=width)
+            hx, hy = -uy, ux
+            k = 2.5 * width
+            d.polygon([(x1 + ux * k, y1 + uy * k), (x1 - ux * k + hx * k, y1 - uy * k + hy * k),
+                       (x1 - ux * k - hx * k, y1 - uy * k - hy * k)], fill=color)
+    return np.asarray(im)
+
+
+def export_stage5(out, width, land, latest):
+    layers, insp = [], {}
+    try:
+        kpath = latest("koppen.npy")
+    except FileNotFoundError:
+        return layers, insp
+    from .climate2 import KOPPEN, KOPPEN_COLORS, KOPPEN_NAMES
+    iw = 2048; f = width // iw
+    grid = {"width": iw, "height": iw // 2}
+    K = sphere.cube_to_equirect_nearest(np.load(kpath), width)
+    pal = np.array([(0, 0, 0)] + [KOPPEN_COLORS[k] for k in KOPPEN[1:]], np.uint8)
+    rgba = np.zeros(K.shape + (4,), np.uint8)
+    rgba[..., :3] = pal[K]; rgba[..., 3] = np.where(K > 0, 235, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "koppen", MAX_Z, fmt="png", resample=Image.NEAREST)
+    K[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "koppen.u8")
+    present = sorted(set(np.unique(K[::8, ::8]).tolist()) - {0})
+    layers.append({"id": "koppen", "name": "Climate classes (Köppen–Geiger)", "kind": "imagery",
+                   "url": "tiles/koppen/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False, "alpha": 0.85,
+                   "legend": [[f"{KOPPEN[i]} {KOPPEN_NAMES[KOPPEN[i]]}", "#%02x%02x%02x" % KOPPEN_COLORS[KOPPEN[i]]]
+                              for i in present]})
+    insp["koppen"] = {"url": "inspect/koppen.u8", "type": "uint8", **grid, "label": "Climate (Köppen)",
+                      "labels": ["none"] + [f"{k}: {KOPPEN_NAMES[k]}" for k in KOPPEN[1:]]}
+    del K, rgba
+    for nm, lab in (("t_jan", "January temperature"), ("t_jul", "July temperature")):
+        T = sphere.cube_to_equirect(np.load(latest(nm + ".npy")).astype(np.float32), width)
+        rgba = np.zeros(T.shape + (4,), np.uint8)
+        rgba[..., :3] = _ramp_abs(T, TEMP_STOPS); rgba[..., 3] = 230
+        tiles.write_pyramid(rgba, out / "tiles" / nm.replace("_", "-"), MAX_Z, fmt="png")
+        layers.append({"id": nm.replace("_", "-"), "name": lab, "kind": "imagery",
+                       "url": f"tiles/{nm.replace('_', '-')}/{{z}}/{{x}}/{{y}}.png", "maxZoom": MAX_Z,
+                       "show": False, "alpha": 0.8,
+                       "legend": [[f"{v} °C", "#%02x%02x%02x" % c] for v, c in TEMP_STOPS]})
+    MSTOPS = [(m / 12, c) for m, c in PRECIP_STOPS]
+    for nm, lab in (("p_jan", "January precipitation"), ("p_jul", "July precipitation")):
+        P = sphere.cube_to_equirect(np.load(latest(nm + ".npy")).astype(np.float32), width)
+        rgba = np.zeros(P.shape + (4,), np.uint8)
+        rgba[..., :3] = _ramp_abs(P, MSTOPS); rgba[..., 3] = np.where(land, 235, 120)
+        tiles.write_pyramid(rgba, out / "tiles" / nm.replace("_", "-"), MAX_Z, fmt="png")
+        np.clip(np.round(P[::f, ::f]), 0, 32767).astype("<i2").tofile(out / "inspect" / f"{nm}.i16")
+        insp[nm] = {"url": f"inspect/{nm}.i16", "type": "int16", **grid, "unit": "mm", "label": lab}
+        layers.append({"id": nm.replace("_", "-"), "name": lab, "kind": "imagery",
+                       "url": f"tiles/{nm.replace('_', '-')}/{{z}}/{{x}}/{{y}}.png", "maxZoom": MAX_Z,
+                       "show": False, "alpha": 0.8,
+                       "legend": [[f"{v:.0f} mm", "#%02x%02x%02x" % c] for v, c in MSTOPS]})
+    # winds + pressure (Jan / Jul), currents + SST anomaly
+    cz = np.load(latest("climate.npz"))
+    lat, lon = cz["lat"], cz["lon"]
+    W, H = 8192, 4096
+    for m, nm in ((0, "jan"), (6, "jul")):
+        Pm = cz["Pm"][m]
+        pres = np.asarray(Image.fromarray(Pm.astype(np.float32)).resize((W, H), Image.BILINEAR))
+        rgba = np.zeros((H, W, 4), np.uint8)
+        rgba[..., :3] = _ramp_abs(pres, [(995, (60, 60, 200)), (1007, (170, 190, 240)), (1013, (240, 240, 240)),
+                                         (1019, (245, 190, 150)), (1030, (210, 60, 40))])
+        rgba[..., 3] = 120
+        # isobars every 4 hPa: pixels where the 4-hPa band index changes
+        band = np.floor((pres - 1013) / 4)
+        iso = np.zeros(band.shape, bool)
+        iso[:, 1:] |= band[:, 1:] != band[:, :-1]
+        iso[1:] |= band[1:] != band[:-1]
+        iso = iso | np.roll(iso, 1, 1) | np.roll(iso, 1, 0)
+        rgba[iso] = (70, 70, 90, 190)
+        arr = _arrows(W, H, cz["U"][m], cz["V"][m], lat, lon, 5.0, (20, 30, 60, 230), 80, width=3)
+        a = arr[..., 3:4] / 255.0
+        rgba[..., :3] = (rgba[..., :3] * (1 - a) + arr[..., :3] * a).astype(np.uint8)
+        rgba[..., 3] = np.maximum(rgba[..., 3], arr[..., 3])
+        tiles.write_pyramid(rgba, out / "tiles" / f"winds-{nm}", MAX_Z, fmt="png")
+        layers.append({"id": f"winds-{nm}", "name": f"Winds & pressure ({nm.capitalize()})", "kind": "imagery",
+                       "url": f"tiles/winds-{nm}/{{z}}/{{x}}/{{y}}.png", "maxZoom": MAX_Z, "show": False,
+                       "legend": [["Low pressure", "#3c3cc8"], ["High pressure", "#d23c28"],
+                                  ["Isobars every 4 hPa", "#46465a"], ["Surface wind", "#141e3c"]]})
+    sst = np.asarray(Image.fromarray(cz["sst_anom"].astype(np.float32)).resize((W, H), Image.BILINEAR))
+    rgba = np.zeros((H, W, 4), np.uint8)
+    rgba[..., :3] = _ramp_abs(sst, [(-5, (30, 80, 220)), (-1, (150, 190, 240)), (0, (240, 240, 240)),
+                                    (1, (245, 180, 150)), (5, (220, 40, 30))])
+    rgba[..., 3] = np.where(np.abs(sst) > 0.3, 170, 0)
+    # current arrows: along-coast gyre flow, from the SST anomaly pattern's geometry
+    lfm = cz["lf"]
+    gy_, gx_ = np.gradient(cz["sst_anom"])
+    cu = np.where(lfm < 0.5, -gy_ * np.sign(cz["lat"][:, None]) * 6, 0)
+    cv = np.where(lfm < 0.5, gx_ * np.sign(cz["lat"][:, None]) * 6, 0)
+    arr = _arrows(W, H, cu, cv, lat, lon, 5.0, (20, 20, 20, 210), 70, width=3)
+    a = arr[..., 3:4] / 255.0
+    rgba[..., :3] = (rgba[..., :3] * (1 - a) + arr[..., :3] * a).astype(np.uint8)
+    rgba[..., 3] = np.maximum(rgba[..., 3], arr[..., 3])
+    rgba[np.asarray(Image.fromarray((land).astype(np.uint8) * 255).resize((W, H))) > 127] = 0
+    tiles.write_pyramid(rgba, out / "tiles" / "currents", MAX_Z, fmt="png")
+    layers.append({"id": "currents", "name": "Ocean currents & sea-surface temperature anomaly", "kind": "imagery",
+                   "url": "tiles/currents/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["Warm current (+5 K)", "#dc281e"], ["Cold current / upwelling (−5 K)", "#1e50dc"]]})
+    SI = sphere.cube_to_equirect_nearest(np.load(latest("sea_ice.npy")), width)
+    rgba = np.zeros(SI.shape + (4,), np.uint8)
+    rgba[SI == 1] = (200, 225, 245, 200); rgba[SI == 2] = (250, 252, 255, 240)
+    tiles.write_pyramid(rgba, out / "tiles" / "sea-ice", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "sea-ice", "name": "Sea ice (winter extent / perennial)", "kind": "imagery",
+                   "url": "tiles/sea-ice/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["Winter only", "#c8e1f5"], ["Perennial", "#fafcff"]]})
+    MO = sphere.cube_to_equirect_nearest(np.load(latest("monsoon.npy")), width)
+    rgba = np.zeros(MO.shape + (4,), np.uint8)
+    rgba[MO == 1] = (40, 150, 90, 150)
+    tiles.write_pyramid(rgba, out / "tiles" / "monsoon", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "monsoon", "name": "Monsoon regions", "kind": "imagery",
+                   "url": "tiles/monsoon/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["Summer-monsoon climate (wind reversal, >70 % summer rain)", "#28965a"]]})
+    # monthly climograph data (1 degree): T x10 and P per month, for Inspect
+    Tm = np.round(cz["Tm"] * 10).astype("<i2"); Pr = np.clip(np.round(cz["Pr"]), 0, 32767).astype("<i2")
+    np.concatenate([Tm.ravel(), Pr.ravel()]).tofile(out / "inspect" / "monthly.i16")
+    return layers, insp
+
+
 def export(out, planet):
     from .stages.s01_tectonics import BOUNDARY_TYPES, PROVINCES
     t0 = time.time()
-    S = BUILD / "stages" / "s01"
-    elev_c = np.load(S / "elevation.npy")
+    S1 = BUILD / "stages" / "s01"
+    S = BUILD / "stages" / "s02"
+    ST = BUILD / "stages"
+
+    def latest(name):
+        """The newest stage output of this name (later stages refine earlier ones)."""
+        for st in ("s05", "s04", "s03", "s02", "s01"):
+            if (ST / st / name).exists():
+                return ST / st / name
+        raise FileNotFoundError(name)
+    elev_c = np.load(latest("elevation.npy"))
     width = tiles.TILE * 2 * 2**MAX_Z
     elev = sphere.cube_to_equirect(elev_c, width)
     land = elev > 0
-    plate = sphere.cube_to_equirect_nearest(np.load(S / "plate.npy"), width)
+    plate = sphere.cube_to_equirect_nearest(np.load(S1 / "plate.npy"), width)
     prov = sphere.cube_to_equirect_nearest(np.load(S / "province.npy"), width)
     bnd = sphere.cube_to_equirect_nearest(np.load(S / "boundary.npy"), width)
-    ice = sphere.cube_to_equirect_nearest(np.load(S / "ice.npy"), width)
-    temp = sphere.cube_to_equirect(np.load(S / "temperature.npy"), width)
+    ice = sphere.cube_to_equirect_nearest(np.load(latest("ice.npy")), width)
+    temp = sphere.cube_to_equirect(np.load(latest("temperature.npy")), width)
+    age = sphere.cube_to_equirect_nearest(np.load(S / "seafloor_age.npy"), width)
     print(f"  resampled to equirect {width}x{width//2} in {time.time()-t0:.1f}s")
 
     if out.exists():
@@ -88,23 +378,45 @@ def export(out, planet):
     rgba[..., :3] = PROVINCE_COLORS[prov]
     rgba[..., 3] = 200
     tiles.write_pyramid(rgba, out / "tiles" / "provinces", MAX_Z, fmt="png", resample=Image.NEAREST)
+    # sea-floor age overlay (young red -> old blue, as on the classic age maps)
+    rgba = np.zeros(age.shape + (4,), np.uint8)
+    t = np.clip(age / 180.0, 0, 1)
+    rgba[..., :3] = _ramp(t, AGE_STOPS)
+    rgba[..., 3] = np.where((age >= 0) & ~land, 215, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "seafloor-age", MAX_Z, fmt="png")
+    # bathymetric tint: banded depth zones, land transparent
+    rgba = np.zeros(elev.shape + (4,), np.uint8)
+    d = np.clip(-elev, 0, 11000)
+    band = np.searchsorted(np.array(DEPTH_BANDS), d, side="right") - 1
+    rgba[..., :3] = DEPTH_COLORS[np.clip(band, 0, len(DEPTH_COLORS) - 1)]
+    rgba[..., 3] = np.where(land, 0, 235)
+    tiles.write_pyramid(rgba, out / "tiles" / "bathymetry", MAX_Z, fmt="png")
+    del rgba, d, band, t
+    climate_layers, climate_inspect = export_climate(out, width, elev, land, latest)
+    erosion_layers, erosion_inspect = export_erosion(out, width, iw_=2048, latest=latest)
+    climate_layers += erosion_layers
+    climate_inspect.update(erosion_inspect)
+    s5_layers, s5_inspect = export_stage5(out, width, land, latest)
+    climate_layers = s5_layers + climate_layers
+    climate_inspect.update(s5_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
     iw = 2048
     f = width // iw
-    (out / "inspect").mkdir()
+    (out / "inspect").mkdir(exist_ok=True)
     small = elev.reshape(iw // 2, f, iw, f).mean(axis=(1, 3))
     np.clip(np.round(small), -32768, 32767).astype("<i2").tofile(out / "inspect" / "elevation.i16")
     plate[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "plate.u8")
     prov[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "province.u8")
     ice[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "ice.u8")
+    np.clip(age[::f, ::f], -1, 254).astype(np.int16).astype(np.uint8).tofile(out / "inspect" / "seafloor_age.u8")
     # boundary type within ~50 km: dilate before decimating so thin lines survive
     from scipy import ndimage as ndi
     bd = ndi.maximum_filter(bnd, size=f * 2 + 1)
     bd[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "boundary.u8")
 
     # glacial lake districts for the deep-zoom renderer (weight 0..255)
-    lk = sphere.cube_to_equirect(np.load(S / "lake_district.npy"), iw)
+    lk = sphere.cube_to_equirect(np.load(latest("lake_district.npy")), iw)
     Image.fromarray(np.clip(lk * 255 + 0.5, 0, 255).astype(np.uint8)).save(out / "lakes.png")
     shutil.copy(ROOT / "reference" / "continent-sketch-v1.jpg", out / "sketch.jpg")
     shutil.copy(S / "plates.json", out / "plates.json")
@@ -112,19 +424,20 @@ def export(out, planet):
     if notes.exists():
         shutil.copy(notes, out / "notes.geojson")
 
-    stats = json.loads((S / "stats.json").read_text())
+    stats = {st: json.loads((ST / st / "stats.json").read_text())
+             for st in ("s02", "s03", "s04", "s05") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
         "build": git_rev(),
         "generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "stage": 1,
-        "stageName": "Continents & tectonics (structural relief, pre-erosion)",
+        "stage": STAGE[0],
+        "stageName": STAGE[1],
         "planet": planet.summary(),
         "stats": stats,
         "tiles": {"tileSize": tiles.TILE, "maxZoom": MAX_Z, "scheme": "geographic"},
         "layers": [
-            {"id": "relief", "name": "Shaded relief (structural)", "kind": "imagery",
+            {"id": "relief", "name": "Shaded relief", "kind": "imagery",
              "url": "tiles/relief/{z}/{x}/{y}.jpg", "maxZoom": MAX_Z, "show": True,
              "refine": "relief"},
             {"id": "plates", "name": "Tectonic plates & boundaries", "kind": "imagery",
@@ -133,6 +446,15 @@ def export(out, planet):
             {"id": "provinces", "name": "Geologic provinces", "kind": "imagery",
              "url": "tiles/provinces/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False, "alpha": 0.75,
              "legend": [[n, "#%02x%02x%02x" % tuple(PROVINCE_COLORS[i])] for i, n in enumerate(PROVINCES)]},
+            {"id": "bathymetry", "name": "Ocean depth zones", "kind": "imagery",
+             "url": "tiles/bathymetry/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+             "legend": [[f"{a:g}–{b:g} m", "#%02x%02x%02x" % tuple(c)]
+                        for a, b, c in zip(DEPTH_BANDS, DEPTH_BANDS[1:] + [11000], DEPTH_COLORS)]},
+            {"id": "seafloor-age", "name": "Sea-floor age", "kind": "imagery",
+             "url": "tiles/seafloor-age/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+             "legend": [[f"{a} Myr", "#%02x%02x%02x" % tuple(_ramp(np.array([a / 180.0]), AGE_STOPS)[0])]
+                        for a in (0, 20, 40, 70, 100, 140, 180)]},
+            *climate_layers,
             {"id": "sketch", "name": "Original sketch (v1)", "kind": "single",
              "url": "sketch.jpg", "show": False, "alpha": 0.6},
             {"id": "elevation", "name": "Elevation (terrain)", "kind": "terrain",
@@ -145,8 +467,13 @@ def export(out, planet):
             "province": {"url": "inspect/province.u8", "type": "uint8", **grid, "labels": PROVINCES},
             "ice": {"url": "inspect/ice.u8", "type": "uint8", **grid,
                     "labels": ["none", "Ice sheet", "Glacier / ice cap", "Sea ice (perennial)"]},
+            "seafloor_age": {"url": "inspect/seafloor_age.u8", "type": "uint8", **grid,
+                             "unit": "Myr", "nodata": 255},
             "boundary": {"url": "inspect/boundary.u8", "type": "uint8", **grid, "labels": BOUNDARY_TYPES},
+            **climate_inspect,
         },
+        "monthly": ({"url": "inspect/monthly.i16", "nlat": 180, "nlon": 360, "lapse_K_km": 7.5}
+                    if (out / "inspect" / "monthly.i16").exists() else None),
         "plates": "plates.json",
         "plateCount": len(pdata["plates"]),
         "notes": "notes.geojson" if notes.exists() else None,
@@ -155,17 +482,32 @@ def export(out, planet):
     return manifest
 
 
+STAGE_MODULES = [
+    ("continents & tectonics", s01_tectonics),
+    ("elevation & bathymetry", s02_relief),
+    ("rough climate & glacial history", s03_glacial),
+    ("erosion & coasts", s04_erosion),
+    ("final climate", s05_climate),
+]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
+    ap.add_argument("--stages", default="1,2,3,4,5",
+                    help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path
     planet = load_planet()
     t0 = time.time()
-    print("stage 1: continents & tectonics")
-    st = s01_tectonics.run(args.cube_n)
-    print("  land fraction", st["land_fraction_area"], f"({time.time()-t0:.1f}s)")
+    todo = set() if args.stages == "none" else {int(x) for x in args.stages.split(",")}
+    for k, (label, mod) in enumerate(STAGE_MODULES, start=1):
+        if k not in todo or mod is None:
+            continue
+        print(f"stage {k}: {label}")
+        st = mod.run(args.cube_n)
+        print(f"  done ({time.time()-t0:.1f}s)", {a: b for a, b in st.items() if not isinstance(b, (dict, list))})
     print("export")
     m = export(Path(args.out), planet)
     print(f"done: build {m['build']} in {time.time()-t0:.1f}s -> {args.out}")

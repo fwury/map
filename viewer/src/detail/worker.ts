@@ -175,6 +175,10 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
   const lastW = octF - (octaves - 1);
   const Rm = radiusM;
   const row = new Float64Array(4);
+  const gxs = (a: number, b: number) => 0.5 * (win.h(a + 1, b) - win.h(a - 1, b));
+  const gys = (a: number, b: number) => 0.5 * (win.h(a, b + 1) - win.h(a, b - 1));
+  const pxE = 2 * Math.PI * Rm / W;   // source pixel size east (m, at the equator)
+  const pxN = Math.PI * Rm / H;       // source pixel size north (m)
   for (let j = 0; j < ny; j++) {
     const lat = lats[j];
     const fy = fyOf(lat);
@@ -192,6 +196,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       // (interpolated, so the amplitude has no steps at source-pixel edges)
       const rel = (a: number, b: number) =>
         0.5 * Math.hypot(win.h(a + 1, b) - win.h(a - 1, b), win.h(a, b + 1) - win.h(a, b - 1));
+      // T1 gradient (m per source pixel), central differences, for the slope direction
       const relief = Math.min(2500,
         (rel(ix, iy) * (1 - tx) + rel(ix + 1, iy) * tx) * (1 - ty) +
         (rel(ix, iy + 1) * (1 - tx) + rel(ix + 1, iy + 1) * tx) * ty);
@@ -209,13 +214,54 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       const wx = perlin(px * wq + 3.1, py * wq, pz * wq) * 2500;
       const wy = perlin(px * wq, py * wq + 7.7, pz * wq) * 2500;
       const mount = Math.min(1, relief / 900);
+      // local frame: east, north (unit vectors) and the T1 downslope direction
+      const ex = -Math.sin(lo), ey = Math.cos(lo);
+      const nxv = -sl * Math.cos(lo), nyv = -sl * Math.sin(lo), nzv = cl;
+      const gsx = (gxs(ix, iy) * (1 - tx) + gxs(ix + 1, iy) * tx) * (1 - ty) + (gxs(ix, iy + 1) * (1 - tx) + gxs(ix + 1, iy + 1) * tx) * ty;
+      const gsy = (gys(ix, iy) * (1 - tx) + gys(ix + 1, iy) * tx) * (1 - ty) + (gys(ix, iy + 1) * (1 - tx) + gys(ix + 1, iy + 1) * tx) * ty;
+      const gE = gsx / Math.max(pxE * cl, 50), gN = -gsy / pxN;          // m per m, east / north
+      const gmag = Math.hypot(gE, gN);
+      const de = gmag > 1e-6 ? -gE / gmag : 1, dn = gmag > 1e-6 ? -gN / gmag : 0;   // downslope
+      // 3D unit vectors along (u) and across (v) the slope
+      const ux = de * ex + dn * nxv, uy = de * ey + dn * nyv, uz = dn * nzv;
+      const vx = -dn * ex + de * nxv, vy = -dn * ey + de * nyv, vz = de * nzv;
+      // Erosion-style fBm (derivative damping): where earlier octaves are steep,
+      // later ones are suppressed, so valley floors and lower slopes stay smooth
+      // while crests and spurs keep their detail.
+      let dsx = 0, dsy = 0;
+      const qx = px + wx, qy = py + wy;
       for (let o = 0; o < octaves; o++) {
         const f = 1 / wl;
-        let v = perlin((px + wx) * f + o * 17.1, (py + wy) * f + o * 5.3, pz * f + o * 11.9);
+        const ox = o * 17.1, oy = o * 5.3, oz = o * 11.9;
+        const c0x = qx * f + ox, c0y = qy * f + oy, c0z = pz * f + oz;
+        let v = perlin(c0x, c0y, c0z);
+        let w = 1;
+        if (mount > 0.05 || ab < 1500) {
+          const e = 0.15;
+          const vE = perlin(c0x + ex * e, c0y + ey * e, c0z);
+          const vN = perlin(c0x + nxv * e, c0y + nyv * e, c0z + nzv * e);
+          dsx += (vE - v) / e; dsy += (vN - v) / e;
+          w = 1 / (1 + 0.55 * (dsx * dsx + dsy * dsy));
+        }
         if (mount > 0) v = (1 - mount) * v + mount * (0.75 - 1.5 * Math.abs(v)); // ridged in mountains
-        s += v * a * (o === octaves - 1 ? lastW : 1);
+        s += v * a * w * (o === octaves - 1 ? lastW : 1);
         wl *= 0.5;
         a *= 0.56; // ~H=0.84 roughness
+      }
+      // Gullies and spurs running downslope: noise stretched 4:1 along the slope,
+      // folded into V-shaped incisions. Strength grows with slope and relief.
+      const steep = Math.min(1, gmag / 0.06) * Math.min(1, (relief + 80) / 500);
+      if (steep > 0.02 && base > 0) {
+        let gs = 0, gw = 3200, ga = 1;
+        for (let o = 0; o < 4 && gw > minWave; o++) {
+          const fa = 1 / (gw * 4), fc = 1 / gw;
+          const n1 = perlin((ux * px + uy * py + uz * pz) * fa + 31.7 * o,
+                            (vx * px + vy * py + vz * pz) * fc + 7.1,
+                            pz * fc * 0.25 + 3.3 * o);
+          gs += ga * (0.5 - Math.abs(n1)) * 2;   // ridged: sharp gully floors, rounded spurs
+          gw *= 0.5; ga *= 0.55;
+        }
+        s += gs * steep * (25 + 0.22 * relief + 0.015 * Math.min(ab, 4000));
       }
       let h = base + s;
       // inland (the whole source stencil is land): detail must not cut pits below sea
