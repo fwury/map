@@ -83,7 +83,7 @@ def itcz_position(g: Grid, Tm, land_frac=None):
     return np.clip(out, -24, 24)
 
 
-def pressure(g: Grid, Tm, land_frac, itcz):
+def pressure(g: Grid, Tm, land_frac, itcz, bias=None):
     """Sea-level pressure (hPa) by month: zonal belts that follow the ITCZ, plus
     thermal highs over cold land and lows over hot land (monsoons)."""
     P = np.zeros((12,) + land_frac.shape, np.float32)
@@ -98,7 +98,7 @@ def pressure(g: Grid, Tm, land_frac, itcz):
         Tz = (T * (1 - land_frac)).sum(1, keepdims=True) / np.maximum((1 - land_frac).sum(1, keepdims=True), 1)
         anom = ndi.gaussian_filter(T - Tz, (2.5, 3.5), mode=["nearest", "wrap"])
         thermal = -np.where(anom > 0, 1.0, 0.55) * anom * ndi.gaussian_filter(land_frac, (2, 3), mode=["nearest", "wrap"])
-        P[m] = 1013 + belt + thermal
+        P[m] = 1013 + belt + thermal + (0 if bias is None else bias)
     return P
 
 
@@ -144,10 +144,49 @@ def winds(g: Grid, P):
     return U, V
 
 
+def climate_intents(g: Grid, intents, seed=0):
+    """Rasterise world/climate/intents.yaml onto the 1-degree grid: (wet, dry) in
+    0..1. Shapes are discs (at, radius) or capsules (from, to, width) in degrees,
+    with a smooth falloff and a noise-warped edge so they never read as circles."""
+    from .sphere import latlon_to_xyz
+    wet = np.zeros(g.LAT.shape, np.float32); dry = np.zeros(g.LAT.shape, np.float32)
+    if not intents:
+        return wet, dry
+    la, lo = np.radians(g.LAT), np.radians(g.LON)
+    pts = np.stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)], -1)
+    rng = np.random.default_rng(seed + 71)
+    warp = ndi.gaussian_filter(rng.standard_normal(g.LAT.shape), (4, 5), mode=["nearest", "wrap"])
+    warp = warp / (warp.std() + 1e-9)
+    for it in intents:
+        if "at" in it:
+            d = np.degrees(np.arccos(np.clip(pts @ latlon_to_xyz(*it["at"]), -1, 1)))
+            r = float(it["radius"])
+        else:
+            a_, b_ = latlon_to_xyz(*it["from"]), latlon_to_xyz(*it["to"])
+            n = np.cross(a_, b_); n /= np.linalg.norm(n)
+            # distance to the great-circle segment: to the arc if the foot lies between ends
+            foot = pts - (pts @ n)[..., None] * n
+            foot /= np.maximum(np.linalg.norm(foot, axis=-1, keepdims=True), 1e-9)
+            on = (np.cross(a_, foot) @ n >= 0) & (np.cross(foot, b_) @ n >= 0)
+            d_arc = np.degrees(np.arcsin(np.clip(np.abs(pts @ n), 0, 1)))
+            d_end = np.degrees(np.minimum(np.arccos(np.clip(pts @ a_, -1, 1)), np.arccos(np.clip(pts @ b_, -1, 1))))
+            d = np.where(on, d_arc, d_end)
+            r = float(it["width"])
+        d = d + 0.22 * r * warp
+        w = np.clip(1 - d / r, 0, 1)
+        w = np.clip((w * w * (3 - 2 * w)) * 1.6, 0, 1) * float(it.get("strength", 1.0))
+        if it["kind"] == "wet":
+            wet = np.maximum(wet, w)
+        elif it["kind"] == "dry":
+            dry = np.maximum(dry, w)
+    return np.clip(wet, 0, 1), np.clip(dry, 0, 1)
+
+
 MIX = {'recycle': 0.5, 'mix': 0.3, 'eddy': 2.0, 'lift': 150.0, 'trop_recycle': 0.3}
 
 
-def moisture(g: Grid, U, V, Tm, land_frac, elev, sst_anom, steps=240, k_rain=0.035, log=print):
+def moisture(g: Grid, U, V, Tm, land_frac, elev, sst_anom, steps=240, k_rain=0.035, wet=None, dry=None,
+             log=print):
     """Monthly precipitation (mm/month) from a 2D moisture budget:
 
         dq/dt + V . grad q = E - P
@@ -192,6 +231,18 @@ def moisture(g: Grid, U, V, Tm, land_frac, elev, sst_anom, steps=240, k_rain=0.0
         # evapotranspiration recycles rain; warm, vegetated land recycles more
         # (rainforest interiors get ~half their rain from their own forest)
         rec = MIX['recycle'] + MIX['trop_recycle'] * np.clip((T - 16) / 8.0, 0, 1)
+        # climate intents (biome feedbacks the 1-degree model can't grow by itself):
+        # wet = deep-rooted forest keeps transpiring through the dry season;
+        # dry = bright, dusty desert surface feeds subsidence and recycles little
+        forest_et = 0.0
+        if wet is not None:
+            rec = np.minimum(rec + 0.25 * wet, 0.92)
+            forest_et = 0.25 * wet * land_frac * np.clip((T - 16) / 8.0, 0, 1)   # mm per step (~3 mm/day)
+        dryf = 0.0
+        wetf = 1.0 if wet is None else 1 + 0.8 * wet * land_frac     # daily convection over the forest
+        if dry is not None:
+            rec = rec * (1 - 0.8 * dry)
+            dryf = 2.5 * dry
         acc = np.zeros_like(T)
         for it in range(steps):
             # upwind advection
@@ -202,11 +253,11 @@ def moisture(g: Grid, U, V, Tm, land_frac, elev, sst_anom, steps=240, k_rain=0.0
             dqdy = np.where(v > 0, (q - qs), (qn - q)) / dy   # v>0 northward: upstream is the southern row
             adv = -(u * dqdx + v * dqdy) * dt
             rh = q / qsat
-            rate = 0.5 * (k_rain * (front + 1.5 * conv + 1.6 * lift) * np.clip(rh - 0.25, 0, None) ** 1.4
-                    / (1 + 1.2 * subs + lee) + 0.6 * np.clip(rh - 1, 0, None))
+            rate = 0.5 * (k_rain * wetf * (front + 1.5 * conv + 1.6 * lift) * np.clip(rh - 0.25, 0, None) ** 1.4
+                    / (1 + 1.2 * subs + lee + dryf) + 0.6 * np.clip(rh - 1, 0, None))
             P = q * np.clip(rate, 0, 0.95)
             Pl = P * land_frac
-            E = evap_o + land_frac * rec * P            # land recycling (evapotranspiration)
+            E = evap_o + land_frac * rec * P + forest_et            # land recycling (evapotranspiration)
             q = np.clip(q + adv + E - P + 0.0 * Pl, 0, None)
             q = ndi.uniform_filter(q, 3, mode=["nearest", "wrap"]) * MIX['mix'] + q * (1 - MIX['mix'])
             # transient eddies (storms) carry moisture poleward: meridional mixing,

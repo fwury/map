@@ -1,0 +1,12 @@
+# Climate intents (Stage 5). Coordinates are degrees (lat, lon).
+# They stand in for biome-climate feedbacks that a 1-degree model can't grow by itself:
+#   wet - a great rainforest: deep-rooted forest keeps transpiring through the dry
+#         season and recycles most of its rain (Amazon, Congo)
+#   dry - a great desert: bright, dusty ground strengthens the sinking air above it
+#         and recycles almost nothing (Sahara, Rub' al Khali)
+# shapes: disc (at, radius) or capsule (from, to, width), in degrees, with a smooth,
+# noise-warped edge. `strength` 0..1 scales the effect.
+
+- {name: Great western desert, kind: dry, from: [22, -134], to: [21, -92], width: 9, strength: 1.0}
+- {name: Western equatorial rainforest, kind: wet, from: [1, -143], to: [0, -93], width: 8, strength: 1.0}
+- {name: Eastern equatorial rainforest, kind: wet, from: [0, 84], to: [-2, 116], width: 7.5, strength: 1.0}

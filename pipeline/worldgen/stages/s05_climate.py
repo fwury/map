@@ -25,10 +25,11 @@ import json
 import time
 
 import numpy as np
+import yaml
 from scipy import ndimage as ndi
 
 from .. import climate, climate2, noise, sphere
-from ..planet import BUILD, load_planet
+from ..planet import BUILD, WORLD, load_planet
 
 S3 = BUILD / "stages" / "s03"
 S4 = BUILD / "stages" / "s04"
@@ -63,24 +64,31 @@ def run(n: int = 2048) -> dict:
     el = np.where(lf > 0.01, climate.from_cube(np.maximum(elev, 0), g) / np.maximum(lf, 1e-3), 0)
     icef = climate.from_cube(((ice == 1) | (ice == 2)).astype(np.float32), g)
     q_oc, sst_anom = climate2.ocean_currents(g, lf)
+    # author's climate intents: great rainforests and deserts (world/climate/intents.yaml)
+    ipath = WORLD / "climate" / "intents.yaml"
+    intents = (yaml.safe_load(ipath.read_text()) or []) if ipath.exists() else []
+    wet, dry = climate2.climate_intents(g, intents, planet.seed)
+    p_bias = (3.0 * dry - 1.5 * wet) * lf          # desert: local high; forest: convergent low
+    log(f"climate intents: {len(intents)}")
     # dry land is brighter than forest
     Tm, si = climate.run_ebm(g, lf, el + 0.73 * h_ice, lapse, planet.axial_tilt_deg, ice_frac=icef,
                              q_extra=q_oc * (1 - lf), c_land=C_LAND_S5, log=log)
     log(f"temperature: global mean {g.zmean(Tm.mean(0)):.1f} C")
     itcz = climate2.itcz_position(g, Tm, lf)
-    Pm = climate2.pressure(g, Tm, lf, itcz)
+    Pm = climate2.pressure(g, Tm, lf, itcz, bias=p_bias)
     U, V = climate2.winds(g, Pm)
     log(f"pressure & winds; ITCZ range {itcz.min():.1f}..{itcz.max():.1f}")
     elg = el * lf
-    Pr = climate2.moisture(g, U, V, Tm, lf, elg, sst_anom, steps=300, log=log)
-    # desert albedo feedback: second temperature pass with dry land brighter
-    dry = np.clip((400 - Pr.sum(0)) / 300, 0, 1) * lf
+    Pr = climate2.moisture(g, U, V, Tm, lf, elg, sst_anom, steps=300, wet=wet, dry=dry, log=log)
+    # second temperature pass: the great deserts (climate intents) are cloud-free,
+    # absorbing more sunlight than the cloudy planet average (outweighing their
+    # bright ground), and their sinking air warms adiabatically
     Tm, si = climate.run_ebm(g, lf, el + 0.73 * h_ice, lapse, planet.axial_tilt_deg, ice_frac=icef,
-                             q_extra=q_oc * (1 - lf), alb_extra=0.06 * dry, years=8, c_land=C_LAND_S5, log=log)
+                             q_extra=q_oc * (1 - lf) + 14.0 * dry * lf, years=8, c_land=C_LAND_S5, log=log)
     itcz = climate2.itcz_position(g, Tm, lf)
-    Pm = climate2.pressure(g, Tm, lf, itcz)
+    Pm = climate2.pressure(g, Tm, lf, itcz, bias=p_bias)
     U, V = climate2.winds(g, Pm)
-    Pr = climate2.moisture(g, U, V, Tm, lf, elg, sst_anom, steps=300, log=log)
+    Pr = climate2.moisture(g, U, V, Tm, lf, elg, sst_anom, steps=300, wet=wet, dry=dry, log=log)
     glob_P = float((Pr.sum(0) * g.area).sum() / g.area.sum())
     log(f"precipitation: global mean {glob_P:.0f} mm/yr")
 

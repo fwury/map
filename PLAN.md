@@ -188,6 +188,7 @@ recomputes everything downstream of it.
 - **Pressure belts and winds:** the ITCZ, subtropical highs, subpolar lows and polar highs migrate with the seasons. Thermal lows over continents in summer and cold highs in winter drive **monsoons**. Trade winds, westerlies and polar easterlies come out of these belts rather than being drawn in.
 - **Ocean currents:** wind-driven gyres with western intensification. Warm poleward currents run along east coasts and cold equatorward currents along west coasts, with upwelling, coastal fog deserts, and sea ice.
 - **Moisture transport:** evaporation from the ocean is carried by the winds and rained out by orographic lift, convergence and convection. This produces realistic **rain shadows**, wet windward slopes and dry interiors.
+- **Climate intents** (`world/climate/intents.yaml`): the author places the great rainforests and deserts. They stand in for the forest-transpiration and desert-subsidence feedbacks a 1° model can't grow by itself.
 - **Climate classes:** full Köppen–Geiger, plus extended classes this world has and Earth lacks or merges (e.g. distinct cold-fog coasts, hyper-continental cold steppe, perhumid montane cloud zones). Fantasy climate effects are applied in P8.
 
 ### Stage P6: Hydrology
@@ -196,6 +197,14 @@ recomputes everything downstream of it.
 - **Lakes by origin:** rift (long, deep), glacial (clustered), crater, oxbow, tectonic, and endorheic. A normal lake has a single outflow. An arid endorheic basin gets a salt lake, salt pan or playa, decided by a water-balance calculation.
 - **Wetlands and floodplains:** marsh, swamp, bog and fen, inland deltas, permafrost mires. Driven by flatness, wetness, drainage and permafrost.
 - Watersheds and drainage divides, waterfalls at knickpoints, karst disappearing rivers and springs, seasonal (ephemeral) rivers in drylands. River width and depth are scaled by discharge.
+
+- **Local geology at deep zoom (with Stage 9's T2 detail):** the kind of relief that makes a city's setting (Toronto: ravines, creeks, the Niagara Escarpment, the Oak Ridges Moraine, an old glacial-lake shoreline).
+  - Dipping sedimentary layers make **cuestas and escarpments** with waterfalls where rivers cross them.
+  - Small streams cut **ravine networks** into soft till and clay.
+  - Glaciated plains get **drumlins, eskers, kames and moraine ridges**.
+  - Old **glacial-lake and sea shorelines** become bluffs and terraces.
+  - Lava plateaus get basalt cliffs, and river terraces step down valley sides.
+  - Driven by the geologic province, LGM ice, rock layering and the Stage 6 river network, so every creek drains somewhere real.
 
 ### Stage P7: Soils and biomes
 - **Soils** from climate, parent rock, age and glaciation: loess, volcanic ash, laterite, podzol, chernozem, permafrost, saline, alluvial. They're needed for vegetation now and for farming in Phase 2.
