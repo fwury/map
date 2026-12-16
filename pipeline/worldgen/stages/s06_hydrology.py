@@ -268,7 +268,9 @@ def run(n: int = 2048) -> dict:
     log(f"runoff: land mean {float((runoff * cell_m2)[land].sum() / cell_m2[land].sum()):.0f} mm/yr")
 
     # ------------------------------------------------------------ 2. basins
-    h2 = np.load(S2 / "elevation.npy").reshape(-1).astype(np.float64)
+    # depressions of the pre-erosion relief (Stage 4 drainage architecture)
+    pre = S4 / "elevation_pre.npy"
+    h2 = np.load(pre if pre.exists() else S2 / "elevation.npy").reshape(-1).astype(np.float64)
     f2 = erosion.priority_flood(h2, h2 <= 0, pad, n, 0.0)
     d2 = np.where(land, f2 - h2, 0)
     del f2, h2

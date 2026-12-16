@@ -249,3 +249,34 @@ def priority_flood_w(h, sea, pad, n, eps):
                 out[q] = z + eps[q]
             heapq.heappush(heap, (out[q], q))
     return out
+
+
+@njit(cache=True)
+def receivers_rand(h, sea, pad, n, amp, seed):
+    """Steepest descent with a fixed random preference per cell and direction
+    (slope * exp(amp * u), u ~ uniform(-1, 1) hashed from cell, direction and
+    seed). Among the downhill neighbours the flow picks a slightly random one,
+    the same every call: on smooth slopes paths meet and merge into branching
+    valleys (Scheidegger's model) instead of running in parallel rills."""
+    N = h.shape[0]
+    rec = np.empty(N, np.int64)
+    dist = np.ones(N)
+    for c in range(N):
+        rec[c] = c
+        if sea[c]:
+            continue
+        best = 0.0
+        for k in range(8):
+            q = _nb(pad, c, k, n)
+            s = (h[c] - h[q]) / DD[k]
+            if s <= 0:
+                continue
+            x = (np.uint64(c) * np.uint64(0x9E3779B97F4A7C15) + np.uint64(k * 0x85EBCA6B + seed)) & np.uint64(0xFFFFFFFFFFFF)
+            x = (x ^ (x >> np.uint64(29))) * np.uint64(0xBF58476D1CE4E5B9) & np.uint64(0xFFFFFFFFFFFF)
+            u = (np.float64(x & np.uint64(0xFFFF)) / 32767.5) - 1.0
+            s = s * np.exp(amp * u)
+            if s > best:
+                best = s
+                rec[c] = q
+                dist[c] = DD[k]
+    return rec, dist

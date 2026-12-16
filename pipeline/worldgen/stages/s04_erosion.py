@@ -23,7 +23,7 @@ import time
 import numpy as np
 from scipy import ndimage as ndi
 
-from .. import erosion, noise, sphere
+from .. import drainage, erosion, noise, sphere
 from ..planet import BUILD, load_planet
 
 S1 = BUILD / "stages" / "s01"
@@ -72,6 +72,13 @@ def run(n: int = 2048, iters: int = 26) -> dict:
     h = elev0.reshape(-1).astype(np.float64)
     sea = h <= 0
     land = ~sea
+    # continental drainage architecture: smooth lowlands, trunk rivers, gorges
+    h6, drain_diag = drainage.architecture(elev0.astype(np.float64), prov.reshape(shape), P, t_ann,
+                                           R, planet.seed, log)
+    h = h6.reshape(-1)
+    del h6
+    OUT.mkdir(parents=True, exist_ok=True)
+    np.save(OUT / "elevation_pre.npy", h.astype(np.float32).reshape(shape))
     # runoff-weighted cell contribution (m2); dry land contributes little
     runoff = np.clip((P - 0.45 * np.clip(t_ann, 0, 30) * 20 - 150) / 1000.0, 0.03, 3.0)
     w = cell_m2 * runoff
@@ -98,7 +105,7 @@ def run(n: int = 2048, iters: int = 26) -> dict:
             filled = (hf - h) > 0.5
             h = np.where(land, hf, h)
             log(f"iter {it}: filled {filled.sum()} cells")
-        rec, dist = erosion.receivers(h, sea, pad, n)
+        rec, dist = erosion.receivers_rand(h, sea, pad, n, 0.9, 4041)
         stack = erosion.stack_order(rec)
         A = erosion.accumulate(stack, rec, w)
         h = erosion.spl_implicit(h, stack, rec, dist * dx_m, A, Kdt, 0.55, floor, A_crit)
@@ -106,7 +113,7 @@ def run(n: int = 2048, iters: int = 26) -> dict:
     log(f"fluvial erosion: {iters} iterations")
     hf = erosion.priority_flood_w(h, sea, pad, n, eps_f)
     h = np.where(land, hf, h)
-    rec, dist = erosion.receivers(h, sea, pad, n)
+    rec, dist = erosion.receivers_rand(h, sea, pad, n, 0.9, 4041)
     stack = erosion.stack_order(rec)
     A = erosion.accumulate(stack, rec, w)
     Q = A.copy()                                   # runoff-weighted discharge proxy (m2)
@@ -212,6 +219,7 @@ def run(n: int = 2048, iters: int = 26) -> dict:
         "max_erosion_m": int(-dh.min()), "max_elevation_m": int(h.max()),
         "land_mean_m": int((h * cell_m2)[land].sum() / landA),
         "fjord_cells": n_fjord,
+        "drainage": drain_diag,
         "coast_cells": counts,
         "landform_cells": {LANDFORMS[k]: int((lf == k).sum()) for k in range(1, len(LANDFORMS))},
         "largest_basins_Mkm2": sorted([round(float(a / 1e12), 2) for a in A_geo[sea & (A_geo > 3e11)]], reverse=True)[:10],
