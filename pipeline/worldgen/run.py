@@ -338,7 +338,7 @@ def make_river_overlay(radius_m, ST):
     """Per-level river drawing for the baked relief (width grows with discharge;
     the smallest drawn river shrinks with zoom, like a printed atlas)."""
     from .export import rivers as rv_mod
-    rv = dict(np.load(ST / "s06" / "rivers.npz"))
+    rv = rv_mod.smooth_network(dict(np.load(ST / "s06" / "rivers.npz")))
 
     def draw(z, img):
         cov, dash = rv_mod.level_coverage(rv, z, img.shape[1], radius_m)
@@ -360,7 +360,7 @@ def export_hydrology(out, width, elev, land, radius_m, ST):
     layers, insp = [], {}
     iw = 2048; f = width // iw
     grid = {"width": iw, "height": iw // 2}
-    rv = dict(np.load(S6 / "rivers.npz"))
+    rv = rv_mod.smooth_network(dict(np.load(S6 / "rivers.npz")))
     LT = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_type.npy"), width)
     WL = sphere.cube_to_equirect_nearest(np.load(S6 / "wetland.npy"), width)
     lv = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_level.npy"), width)

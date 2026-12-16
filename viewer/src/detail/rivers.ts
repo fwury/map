@@ -96,6 +96,7 @@ function parse(buf: ArrayBuffer): Line[] {
   return out;
 }
 
+
 function chunk(key: string): Promise<Line[]> {
   let p = chunks.get(key);
   if (!p) {
@@ -158,38 +159,28 @@ function vnoise(t: number, seed: number) {
 }
 const clamp01 = (v: number) => (v < 0 ? 0 : v > 1 ? 1 : v);
 
-// ---------------------------------------------------------------- irregular meander lobes
-// A meander train is built from half-bends ("lobes") between successive crossings of the
-// valley axis.  Each lobe gets its own length, crossing angles, skew and an occasional
-// compound (double-headed) apex, so bends are not a periodic coil (cf. Ferguson's
-// disturbed periodic model).  Direction along the lobe arc t in [0, 1]:
-//   theta(t) = c0 (1 + cos pi t)/2 - c1 (1 - cos pi t)/2 + sk sin 2pi t + cp sin 3pi t
-// so the angle is continuous across crossings (lobe j ends at -c1, lobe j+1 starts there).
-const LN = 48;
-const LX = new Float32Array(LN + 1), LY = new Float32Array(LN + 1);
-let lobeKey = NaN;
-function buildLobe(c0: number, c1: number, sk: number, cp: number) {
-  for (let guard = 0; guard < 12; guard++) {
-    if (lobeOnce(c0, c1, sk, cp) >= 0.15) return;
-    c0 *= 0.9; c1 *= 0.9; sk *= 0.9; cp *= 0.9;
-  }
+// ---------------------------------------------------------------- channel planform
+/** smooth (C1) Catmull-Rom value noise in about [-1, 1] -- no plateaus at lattice points */
+function cnoise(t: number, seed: number) {
+  const i = Math.floor(t), f = t - i;
+  const p0 = 2 * hash2(i - 1, seed) - 1, p1 = 2 * hash2(i, seed) - 1, p2 = 2 * hash2(i + 1, seed) - 1, p3 = 2 * hash2(i + 2, seed) - 1;
+  return 0.5 * (2 * p1 + (p2 - p0) * f + (2 * p0 - 5 * p1 + 4 * p2 - p3) * f * f + (3 * p1 - p0 - 3 * p2 + p3) * f * f * f);
 }
-function lobeOnce(c0: number, c1: number, sk: number, cp: number) {
-  let x = 0, y = 0;
-  LX[0] = 0; LY[0] = 0;
-  const sub = 4, dt = 1 / (LN * sub);
-  for (let k = 0; k < LN; k++) {
-    for (let j = 0; j < sub; j++) {
-      const t = (k * sub + j + 0.5) * dt;
-      const c = Math.cos(Math.PI * t);
-      const th = c0 * (1 + c) / 2 - c1 * (1 - c) / 2 + sk * Math.sin(2 * Math.PI * t) + cp * Math.sin(3 * Math.PI * t);
-      x += Math.cos(th) * dt; y += Math.sin(th) * dt;
-    }
-    LX[k + 1] = x; LY[k + 1] = y;
+/** relative frequencies and weights of the bend spectrum: incommensurate partials beat
+ *  against each other, so bend size and spacing vary irregularly with no repeat */
+const WANDER = [12000, 5200, 2300, 1000, 450, 200, 90];
+const BEND = [[0.5, 1.0], [0.74, 0.85], [1.05, 0.6], [1.47, 0.32], [2.2, 0.12]];
+/** lateral offset of the channel from the smoothed valley axis, in wavelengths,
+ *  at meander phase p (wavelengths, continuous along the river) */
+function bendOffset(p: number, th: number, seed: number) {
+  const pw = p + 0.35 * cnoise(p / 2.5, seed + 3);
+  let y = 0;
+  for (let j = 0; j < BEND.length; j++) {
+    const fj = BEND[j][0] * (0.9 + 0.2 * hash2(j, seed + 50));
+    y += BEND[j][1] * Math.sin(2 * Math.PI * fj * pw + 6.2832 * hash2(j, seed + 40)) / fj;
   }
-  const X1 = Math.max(LX[LN], 0.05), Y1 = LY[LN];
-  for (let k = 0; k <= LN; k++) { LX[k] = LX[k] / X1; LY[k] = (LY[k] - Y1 * k / LN) / X1; }
-  return X1;
+  const env = Math.min(1.3, Math.max(0.1, 0.55 + 0.6 * cnoise(p / 6, seed + 9)));   // tight vs gentle reaches
+  return 0.075 * Math.pow(Math.min(th, 100) / 60, 1.2) * env * y;
 }
 
 // ---------------------------------------------------------------- raster
@@ -214,7 +205,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
   pxM: number, _slopeAt: (lon: number, lat: number) => number): Promise<Raster | null> {
   const qv = visibleQ(level);
   const dl = span / (M - 2);
-  const marginDeg = Math.max(span * 0.08, 0.06);
+  const marginDeg = Math.max(span * 0.08, 0.16);
   const lines = await linesIn(lon0 - marginDeg, lon0 + span + marginDeg, lat0 - span - marginDeg, lat0 + marginDeg);
   if (!lines.length) return null;
   const MM = M * M;
@@ -232,7 +223,6 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
   const toPx = (x: number) => x / pxM + 0.5, toPy = (y: number) => -y / pxM + 0.5;
   lines.sort((a, b) => b.L.q[b.L.q.length - 1] - a.L.q[a.L.q.length - 1]);
   const mainPts = new Map<number, { s: number; x: number; y: number }[]>();
-  const kv = [0, 0];
 
   for (const { L, shift } of lines) {
     if (L.flags & F_KARST) continue;
@@ -253,7 +243,14 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       ax[k] = X(L.lon[k] + shift); ay[k] = Y(L.lat[k]);
       if (k) av[k] = av[k - 1] + Math.hypot(ax[k] - ax[k - 1], ay[k] - ay[k - 1]);
     }
-    const reach = Math.max(14 * wMax, 600 * fpMax, 3 * pxM) + (estu ? 60 * wMax : 0);
+    // vertex normals (averaged over the two adjacent segments) so offsets bend smoothly
+    const vnx = new Float64Array(n), vny = new Float64Array(n);
+    for (let k = 0; k < n; k++) {
+      const k0 = Math.max(0, k - 1), k1 = Math.min(n - 1, k + 1);
+      const dx = ax[k1] - ax[k0], dy = ay[k1] - ay[k0], d = Math.hypot(dx, dy) || 1;
+      vnx[k] = -dy / d; vny[k] = dx / d;
+    }
+    const reach = Math.max(14 * wMax, 1300 * fpMax, 3 * pxM) + 2500 + 40 * width_m(L.q[n - 1]) + (estu ? 60 * wMax : 0);
     let ka = n, kb = -1;
     for (let k = 0; k < n; k++) {
       if (ax[k] > -reach && ax[k] < tileW + reach && ay[k] < reach && ay[k] > -tileH - reach) { ka = Math.min(ka, k); kb = Math.max(kb, k); }
@@ -267,8 +264,8 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       while (hi - lo > 1) { const m = (lo + hi) >> 1; if (av[m] <= v) lo = m; else hi = m; }
       const sl = av[hi] - av[lo] || 1, t = (v - av[lo]) / sl;
       o.x = ax[lo] + (ax[hi] - ax[lo]) * t; o.y = ay[lo] + (ay[hi] - ay[lo]) * t;
-      const dx = (ax[hi] - ax[lo]) / sl, dy = (ay[hi] - ay[lo]) / sl;
-      o.nx = -dy; o.ny = dx; o.k = lo; o.t = t;
+      const nx = vnx[lo] + (vnx[hi] - vnx[lo]) * t, ny = vny[lo] + (vny[hi] - vny[lo]) * t, nl = Math.hypot(nx, ny) || 1;
+      o.nx = nx / nl; o.ny = ny / nl; o.k = lo; o.t = t;
     };
     const widthAt = (k: number, t: number, s: number) => {
       const q = lerp(L.q, k, t);
@@ -292,83 +289,62 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
     };
     const Wref = width_m(L.q[(ka + kb) >> 1]);
 
-    // 1. floodplain belt and smoothing, from the valley axis (a few long segments)
-    for (let k = ka; k < kb; k++) {
-      const q = L.q[k], w = width_m(q);
-      if (importance(q, L.a[k]) < qv) continue;
-      const lamv = 11 * w * Math.max(0.3, 1 - Math.pow(L.th[k] / 125, 2) * 0.7);
-      const beltM = (eph || isDist ? 0 : 0.5 * lamv * Math.pow(L.th[k] / 110, 1.2)) + w * (1 + 3.2 * L.br[k]) * 0.6;
-      const fpH = Math.max(0.5 * L.fpw[k] * 1000, beltM + w, 0.75 * w);
-      drawBelt(R, M, toPx(ax[k]), toPy(ay[k]), toPx(ax[k + 1]), toPy(ay[k + 1]), beltM / pxM, fpH / pxM,
-        L.fpw[k] * 1000 > 3 * w && !eph);
-    }
-
-    // 2. the channel itself
     const pts: CP[] = [];
     const a0: AxisPt = { x: 0, y: 0, nx: 0, ny: 0, k: 0, t: 0 }, a1: AxisPt = { x: 0, y: 0, nx: 0, ny: 0, k: 0, t: 0 };
-    const meander = !isDist && !eph && 11 * Wref / pxM > 4 && Wref / pxM > 0.12;
-    if (meander) {
-      // walk the meander phase over the visible stretch (phase falls downstream)
-      const pLo = Math.min(L.ph[ka], L.ph[kb]), pHi = Math.max(L.ph[ka], L.ph[kb]);
-      const per = Math.max(24, Math.min(96, Math.floor(40000 / Math.max(pHi - pLo, 1))));
-      let k = kb - 1, lastOx = NaN;
-      for (let i = Math.ceil(pLo * per); i <= Math.floor(pHi * per); i++) {
-        const p = i / per;
-        while (k > ka && p > Math.max(L.ph[k], L.ph[k + 1])) k--;
-        const pa = L.ph[k], pb = L.ph[k + 1];
-        if ((p - pa) * (p - pb) > 0 || pa === pb) continue;
-        const t = (p - pa) / (pb - pa);
-        const v = av[k] + (av[k + 1] - av[k]) * t;
-        const lam = Math.min(Math.abs((av[k + 1] - av[k]) / (pb - pa)), 40 * Wref);
-        // real meander trains are irregular: bend lengths stretch and shrink (phase
-        // warp), groups of tight loops alternate with gentler, straighter reaches,
-        // and the whole belt swings in broad valley-scale bends
-        const th0 = lerp(L.th, k, t);
-        // lobe j spans half-wavelength units [bj, bj1); boundaries are jittered
-        const q = 2 * p;
-        const bnd = (j: number) => j + 0.8 * (hash2(j, seed + 3) - 0.5) + 0.6 * (vnoise(j / 7, seed + 5) - 0.5);
-        let j = Math.floor(q);
-        if (q < bnd(j)) j--; else if (q >= bnd(j + 1)) j++;
-        const bj = bnd(j), bj1 = bnd(j + 1), Lb = Math.max(bj1 - bj, 0.05);
-        const cAt = (jj: number) => {
-          const g = 0.25 + 0.95 * vnoise(jj / 5.5, seed + 13);     // groups of tight vs gentle bends
-          return Math.min(118, th0 * g * (0.85 + 0.3 * hash2(jj, seed + 7))) * Math.PI / 180;
-        };
-        const c0 = cAt(j), c1 = cAt(j + 1);
-        if (lobeKey !== j * 7919 + seed) {
-          const cm = 0.5 * (c0 + c1);
-          const sk = cm * 0.12 * (hash2(j, seed + 11) - 0.5) * 2;
-          const cp = hash2(j, seed + 19) < 0.12 && cm > 1.2 ? -0.25 * cm : 0;
-          buildLobe(c0, c1, sk, cp);
-          lobeKey = j * 7919 + seed;
+    {
+      // channel = smoothed valley axis + lateral offset.  Bends ride on the continuous
+      // meander phase (so they do not jump at confluences); a broad, fixed-scale wander
+      // in metres gives curvature at valley scale too.  The offset tapers to zero at
+      // both ends so mouths and outlets stay put.
+      const lamR = 11 * width_m(L.q[n - 1]);
+      const sEnd = L.s[n - 1] * 1000, sBeg = L.s[0] * 1000;
+      const bends = !isDist && !eph;
+      const step = Math.max(pxM * 0.7, Math.min(Wref * 0.5, 11 * Wref / 30), 1);
+      const nSeg = Math.min(30000, Math.max(2, Math.ceil((av[kb] - av[ka]) / step)));
+      const bstride = Math.max(1, Math.round(3 * pxM / step));
+      const belt: ({ x: number; y: number; b: number; f: number; tint: boolean } | null)[] = [];
+      for (let i = 0; i <= nSeg; i++) {
+        axisAt(av[ka] + (av[kb] - av[ka]) * i / nSeg, a0);
+        const k = a0.k, t = a0.t;
+        const sM = lerp(L.s, k, t) * 1000;
+        const taper = Math.min(1, Math.abs(sEnd - sM) / (3 * lamR), Math.abs(sM - sBeg) / (1.5 * lamR));
+        const tp = taper * taper * (3 - 2 * taper);
+        const th = lerp(L.th, k, t);
+        const xr = th * Math.PI / 180, x2 = xr * xr;                 // phase wavelength 11 W max(J0(theta), 0.25)
+        const j0 = 1 - x2 / 4 + x2 * x2 / 64 - x2 * x2 * x2 / 2304 + x2 * x2 * x2 * x2 / 147456;
+        const lam = 11 * width_m(lerp(L.q, k, t)) * Math.max(j0, 0.25);
+        let off = (1.1 * cnoise(sM / (14 * lamR), seed + 20) + 2.4 * cnoise(sM / (40 * lamR), seed + 21)) * lamR * Math.min(1, 0.3 + th / 80);
+        // multi-scale wander at fixed scales, so creeks are as irregular as rivers; an
+        // octave shows once it spans ~5 px and only where it is longer than ~8 widths
+        const wq = width_m(lerp(L.q, k, t)), cf = lerp(L.cf, k, t);
+        for (let o = 0; o < WANDER.length; o++) {
+          const S = WANDER[o] * (0.85 + 0.3 * hash2(o, seed + 60));
+          const f = Math.min(1, Math.max(0, (S / pxM - 5) / 10)) * Math.min(1, Math.max(0, S / (8 * wq) - 1));
+          if (f > 0) off += 0.1 * S * (1 - 0.4 * cf) * f * cnoise(sM / S, seed + 61 + o);
         }
-        const tt = Math.min(1, Math.max(0, (q - bj) / Lb)) * LN, k0 = Math.min(LN - 1, Math.floor(tt)), wt = tt - k0;
-        const xn = LX[k0] + (LX[k0 + 1] - LX[k0]) * wt, yn = LY[k0] + (LY[k0 + 1] - LY[k0]) * wt;
-        const sgn = (j & 1) ? -1 : 1;
-        kv[0] = (bj + xn * Lb - q) / 2; kv[1] = sgn * yn * Lb / 2;
-        const thc = Math.max(c0, c1) * 180 / Math.PI, kc = j;
-        const swing = lam * 1.6 * (vnoise(p / 13, seed + 17) - 0.5) * Math.min(1, th0 / 90);
-        axisAt(v - kv[0] * lam, a0);           // phase grows upstream, against the vertex order
-        const P = mkPoint(a0, kv[1] * lam + swing);
-        pts.push(P);
-        // oxbow lakes: a few cut-off loops beside tight bends
-        if (j !== lastOx && tt >= LN / 2 && thc > 88 && lerp(L.fpw, k, t) * 1000 > 6 * P.w && hash2(kc, seed + 23) < 0.07) {
-          lastOx = j;
-          axisAt(v, a1);
-          const side = Math.sign(kv[1]) || 1;
-          const r0 = 0.2 * lam, off = Math.abs(kv[1]) * lam + 1.2 * P.w + 1.1 * r0;
-          drawOxbow(R, M, toPx(a1.x + a1.nx * side * off), toPy(a1.y + a1.ny * side * off), r0 / pxM, 0.7 * P.w / pxM,
-            Math.atan2(-a1.ny * side, a1.nx * side), hash2(kc, seed + 29));
+        // floodplain belt follows the meander-belt centre, width varying along the river
+        if (i % bstride === 0 || i === nSeg) {
+          const q = lerp(L.q, k, t);
+          if (importance(q, lerp(L.a, k, t)) >= qv) {
+            const fpw = lerp(L.fpw, k, t) * 1000, br = lerp(L.br, k, t);
+            const lamv = 11 * wq * Math.max(0.3, 1 - Math.pow(th / 125, 2) * 0.7);
+            const beltM = (eph || isDist ? 0 : 0.5 * lamv * Math.pow(th / 110, 1.2)) + wq * (1 + 3.2 * br) * 0.6;
+            const fv = 0.35 + 1.3 * clamp01(0.5 + 0.5 * (0.6 * cnoise(sM / 9000, seed + 70) + 0.45 * cnoise(sM / 2600, seed + 71) + 0.3 * cnoise(sM / 900, seed + 73)));
+            const fpH = Math.max(Math.min(0.5 * fpw * fv, 3000 + 12 * wq), beltM + wq, 0.75 * wq);
+            const sh = 0.3 * (fpH - beltM) * cnoise(sM / 14000, seed + 72);
+            const bo = off * tp + sh;
+            belt.push({ x: a0.x + a0.nx * bo, y: a0.y + a0.ny * bo, b: beltM, f: fpH, tint: fpw > 3 * wq && !eph });
+          } else belt.push(null);
         }
+        // bends fade in once a wavelength spans more than ~6 px (else they read as jaggies)
+        const vis = Math.min(1, Math.max(0, (lam / pxM - 6) / 14));
+        if (bends && vis > 0) off += bendOffset(lerp(L.ph, k, t), th, seed) * lam * vis * vis * (3 - 2 * vis);
+        pts.push(mkPoint(a0, off * tp));
       }
-      pts.reverse();                           // vertex order: upstream -> downstream
-    } else {
-      for (let k = ka; k <= kb; k++) {
-        const segs = k < kb ? Math.max(1, Math.min(200, Math.ceil((av[k + 1] - av[k]) / Math.max(pxM * 2, 4 * Wref)))) : 1;
-        for (let j = 0; j < segs; j++) {
-          axisAt(av[k] + (k < kb ? (av[k + 1] - av[k]) * j / segs : 0), a0);
-          pts.push(mkPoint(a0, 0));
-        }
+      for (let i = 0; i + 1 < belt.length; i++) {
+        const p = belt[i], q2 = belt[i + 1];
+        if (!p || !q2) continue;
+        drawBelt(R, M, toPx(p.x), toPy(p.y), toPx(q2.x), toPy(q2.y), p.b / pxM, p.f / pxM, p.tint);
       }
     }
     if (pts.length < 2) continue;

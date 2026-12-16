@@ -114,6 +114,66 @@ def level_coverage(rv, z, width_px, radius_m):
     return cov, dash
 
 
+def smooth_network(rv, passes=5, blend=4):
+    """The traced courses step from cell to cell (~6 km), which reads as straight legs
+    with corners.  Join each river's segments (same rid, chained end to start) and
+    binomial-smooth the chain on the unit sphere with its source and mouth fixed; then
+    move every segment end that sits on another river's vertex (confluences, delta
+    apexes) to that vertex's smoothed position, blending the shift over a few vertices.
+    Returns a copy of rv with new verts."""
+    verts = rv["verts"].astype(np.float64)
+    offs, rid, s = rv["offs"], rv["rid"], rv["s"]
+    flags = rv["flags"]
+    lo, la = np.radians(verts[:, 0]), np.radians(verts[:, 1])
+    P = np.stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)], 1)
+    Pn = P.copy()
+    nL = len(offs) - 1
+    by_rid: dict[int, list[int]] = {}
+    for i in range(nL):
+        if not (flags[i] & 4):                       # distributaries keep their own course
+            by_rid.setdefault(int(rid[i]), []).append(i)
+    key = lambda p: (round(float(p[0]), 4), round(float(p[1]), 4))
+    moved: dict[tuple, np.ndarray] = {}
+    for r, ls in by_rid.items():
+        ls.sort(key=lambda i: -float(s[offs[i]]))    # upstream first (s = distance to mouth)
+        idx = [offs[ls[0]]]
+        for i in ls:
+            idx.extend(range(offs[i] + 1, offs[i + 1]))
+        idx = np.array(idx)
+        Q = P[idx].copy()
+        for _ in range(passes):
+            Q[1:-1] = 0.25 * Q[:-2] + 0.5 * Q[1:-1] + 0.25 * Q[2:]
+        Q /= np.linalg.norm(Q, axis=1, keepdims=True)
+        # write back, including the shared junction vertices of consecutive segments
+        pos = 0
+        for j, i in enumerate(ls):
+            m = offs[i + 1] - offs[i]
+            Pn[offs[i]:offs[i + 1]] = Q[pos:pos + m]
+            pos += m - 1
+        for k in range(1, len(idx) - 1):
+            moved[key(verts[idx[k]])] = Q[k]
+    # pin segment ends that lie on another river's (interior) vertex
+    for i in range(nL):
+        a, b = offs[i], offs[i + 1]
+        for end, rng in ((b - 1, range(b - 1, max(a, b - 1 - blend) - 1, -1)), (a, range(a, min(b, a + 1 + blend)))):
+            tgt = moved.get(key(verts[end]))
+            if tgt is None:
+                continue
+            d = tgt - Pn[end]
+            if not d.any():
+                continue
+            for t, k in enumerate(rng):
+                w = 1 - t / (blend + 1)
+                Pn[k] = Pn[k] + d * w * w
+    Pn /= np.linalg.norm(Pn, axis=1, keepdims=True)
+    out = dict(rv)
+    v2 = rv["verts"].copy()
+    v2[:, 0] = np.degrees(np.arctan2(Pn[:, 1], Pn[:, 0]))
+    v2[:, 1] = np.degrees(np.arcsin(np.clip(Pn[:, 2], -1, 1)))
+    out["verts"] = v2.astype(rv["verts"].dtype)
+    return out
+
+
 def write_chunks(rv, out_dir: Path):
     out_dir.mkdir(parents=True, exist_ok=True)
     verts, q, s, a, offs = rv["verts"], rv["q"], rv["s"], rv["a"], rv["offs"]
