@@ -1,6 +1,6 @@
 # Stage 2 report: Elevation and bathymetry
 
-**Status:** published together with Stage 3, as both ran overnight. Review focus: **mountain placement and height, and the ocean floor.**
+**Status:** published overnight together with Stages 3, 4, 4b and 5. Review focus: **mountain placement and height, and the ocean floor.**
 
 The structural relief that used to live inside Stage 1 is now its own stage (`pipeline/worldgen/stages/s02_relief.py`). Stage 1 stops at plates, boundaries, crust and the coastline guide. Land shapes and mountain belts are unchanged from what you approved, apart from the additions below.
 

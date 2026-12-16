@@ -214,9 +214,9 @@ def _arrows(img_w, img_h, U, V, lat, lon, step_deg, color, scale_px, width=2):
             x0, y0 = x - ux * L / 2, y - uy * L / 2
             d.line([(x0, y0), (x1, y1)], fill=color, width=width)
             hx, hy = -uy, ux
-            k = 2.5 * width
-            d.polygon([(x1 + ux * k, y1 + uy * k), (x1 - ux * k + hx * k, y1 - uy * k + hy * k),
-                       (x1 - ux * k - hx * k, y1 - uy * k - hy * k)], fill=color)
+            hk = 2.5 * width
+            d.polygon([(x1 + ux * hk, y1 + uy * hk), (x1 - ux * hk + hx * hk, y1 - uy * hk + hy * hk),
+                       (x1 - ux * hk - hx * hk, y1 - uy * hk - hy * hk)], fill=color)
     return np.asarray(im)
 
 
@@ -293,9 +293,9 @@ def export_stage5(out, width, land, latest):
                                   ["Isobars every 4 hPa", "#46465a"], ["Surface wind", "#141e3c"]]})
     sst = np.asarray(Image.fromarray(cz["sst_anom"].astype(np.float32)).resize((W, H), Image.BILINEAR))
     rgba = np.zeros((H, W, 4), np.uint8)
-    rgba[..., :3] = _ramp_abs(sst, [(-5, (30, 80, 220)), (-1, (150, 190, 240)), (0, (240, 240, 240)),
-                                    (1, (245, 180, 150)), (5, (220, 40, 30))])
-    rgba[..., 3] = np.where(np.abs(sst) > 0.3, 170, 0)
+    rgba[..., :3] = _ramp_abs(sst, [(-2.5, (30, 80, 220)), (-0.7, (150, 190, 240)), (0, (240, 240, 240)),
+                                    (0.7, (245, 180, 150)), (2.5, (220, 40, 30))])
+    rgba[..., 3] = np.where(np.abs(sst) > 0.2, 170, 0)
     # current arrows: along-coast gyre flow, from the SST anomaly pattern's geometry
     lfm = cz["lf"]
     gy_, gx_ = np.gradient(cz["sst_anom"])
@@ -309,7 +309,8 @@ def export_stage5(out, width, land, latest):
     tiles.write_pyramid(rgba, out / "tiles" / "currents", MAX_Z, fmt="png")
     layers.append({"id": "currents", "name": "Ocean currents & sea-surface temperature anomaly", "kind": "imagery",
                    "url": "tiles/currents/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [["Warm current (+5 K)", "#dc281e"], ["Cold current / upwelling (−5 K)", "#1e50dc"]]})
+                   "legend": [["Warm current (+2.5 K)", "#dc281e"], ["Cold current / upwelling (−2.5 K)", "#1e50dc"],
+                              ["Current direction", "#141414"]]})
     SI = sphere.cube_to_equirect_nearest(np.load(latest("sea_ice.npy")), width)
     rgba = np.zeros(SI.shape + (4,), np.uint8)
     rgba[SI == 1] = (200, 225, 245, 200); rgba[SI == 2] = (250, 252, 255, 240)

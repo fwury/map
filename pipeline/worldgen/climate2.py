@@ -144,7 +144,7 @@ def winds(g: Grid, P):
     return U, V
 
 
-MIX = {'recycle': 0.6, 'mix': 0.3, 'eddy': 2.0, 'lift': 150.0, 'trop_recycle': 0.25}
+MIX = {'recycle': 0.5, 'mix': 0.3, 'eddy': 2.0, 'lift': 150.0, 'trop_recycle': 0.3}
 
 
 def moisture(g: Grid, U, V, Tm, land_frac, elev, sst_anom, steps=240, k_rain=0.035, log=print):

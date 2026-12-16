@@ -17,7 +17,10 @@ The Stage 2 relief was "fresh" tectonic relief: smooth-flanked ranges with no dr
   - Soft platform sediments and fold belts erode fastest.
   - Old shields and volcanic plateaus erode slowest.
   - A noise field varies the rock strength within each province, so neighbouring valleys differ.
-- **Totals.** Land lost 22 m on average (up to 6.7 km in the deepest gorges). The highest peaks are 7.4–7.6 km.
+- **Totals.** Land lost 22 m on average (up to 6.7 km in the deepest gorges).
+  - The highest rock peaks are ~7.5 km, and they all carry glaciers.
+  - The highest ice-free summit is 6.2 km.
+  - Ice-sheet domes on the polar continents rise to 8.2 km at their surface.
 
 The result is a **dendritic valley network** on every range, with major valleys following the structural grain. The largest drainage basins are 9.6, 7.7, 7.6 and 7.4 Mkm². The Amazon basin is 7 Mkm², for comparison. The rivers themselves are drawn in Stage 6. The *Drainage (preliminary)* layer shows where they will run.
 
@@ -52,7 +55,28 @@ Every coastal cell gets one of 14 types. They are decided by:
 | Ice coast | Ice-sheet fronts |
 | Plain / beach | Everything else |
 
-The *Coast types* layer shows them as a coloured band; *Inspect* gives the type at a point. In the first pass about a third of the coast was barrier islands, against roughly a tenth on Earth. They now need a wider shelf and lower relief, and come in broken chains.
+The *Coast types* layer shows them as a coloured band; *Inspect* gives the type at a point.
+
+**Share of coastline by type**
+
+| Type | Share |
+|---|---|
+| Plain / beach | 26 % |
+| Ice coast | 20 % |
+| Barrier island & lagoon | 13 % |
+| Skerry / strandflat | 9 % |
+| Mangrove | 7 % |
+| Tidal flat | 7 % |
+| Coral reef | 6 % |
+| Dune coast | 4 % |
+| Ria | 3 % |
+| Cliffed | 2 % |
+| Fjord | 1 % |
+| Volcanic | 2 % |
+| Estuary and delta | 0.6 % |
+
+- In the first pass about a third of the coast was barrier islands, against roughly a tenth on Earth. They now need a wider shelf and lower relief, and come in broken chains.
+- **Cliffs are under-counted.** On Earth most coasts are rocky. Here the 5.9 km grid smooths coastal cliffs into gentle slopes, so they rarely register. Cliffs belong to the deep-zoom detail (Stage 9).
 
 ## Other landforms
 - **Dune seas (ergs):** in the driest warm basins.

@@ -120,6 +120,9 @@ def run(n: int = 2048) -> dict:
         u = up(U[m]); v = up(V[m])
         w = (u * ge + v * gn)                                  # m/s * m/m -> uplift proxy
         f = np.clip(1 + 30 * w, 0.45, 2.5)
+        # redistribute, don't add: normalise to a mean of 1 over ~1 degree, so the
+        # 1-degree moisture budget is kept (windward wetter, lee drier)
+        f = f / np.stack([ndi.uniform_filter(f[i], 19, mode="nearest") for i in range(6)])
         P_months[m] = np.maximum(up(Pr[m]), 0) * np.where(land, f, 1)
     log("downscaled monthly fields")
     T_ann = T_sum / 12
@@ -136,17 +139,23 @@ def run(n: int = 2048) -> dict:
     ice_out = ice.copy()
     ice_out[(ice == 3)] = 0
     ice_out[(seaice == 2)] = 3
-    # monsoon index: summer-half share of the year's rain, where the winds reverse
-    north = lat6 >= 0
-    summer_idx = [3, 4, 5, 6, 7, 8]
-    Ps = P_months[summer_idx].sum(0)
-    Ps = np.where(north, Ps, P_ann - Ps)
-    mons_share = Ps / np.maximum(P_ann, 1)
-    rev = np.zeros(g.LAT.shape, np.float32)
+    # monsoon index: share of the year's rain in the wettest six consecutive
+    # months (hemisphere-independent), where the surface winds reverse
+    cum = np.zeros(shape, np.float32)
+    best = np.zeros(shape, np.float32)
+    for m0 in range(12):
+        cum[:] = 0
+        for k in range(6):
+            cum += P_months[(m0 + k) % 12]
+        np.maximum(best, cum, out=best)
+    mons_share = best / np.maximum(P_ann, 1)
+    del cum, best
     jul, jan = 6, 0
     dot = U[jul] * U[jan] + V[jul] * V[jan]
     rev = (dot < 0).astype(np.float32) * (np.hypot(U[jul], V[jul]) > 2)
-    monsoon = (land & (mons_share > 0.7) & (up(rev) > 0.5) & (P_ann > 600) & (np.abs(lat6) < 40)).astype(np.uint8)
+    rev = ndi.gaussian_filter(rev, 1.5, mode=["nearest", "wrap"])
+    monsoon = (land & (mons_share > 0.72) & (up(rev) + 0.15 * jit > 0.45) & (P_ann > 600)
+               & (np.abs(lat6) + 3 * jit < 38)).astype(np.uint8)
 
     # ------------------------------------------------------------- save
     OUT.mkdir(parents=True, exist_ok=True)
