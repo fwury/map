@@ -10,6 +10,8 @@ export interface LayerSpec {
   /** browser-side detail synthesis above maxZoom ("relief" imagery) */
   refine?: string;
   detailMaxZoom?: number;
+  /** equirect PNG with glacial lake-district weights (deep-zoom lakes) */
+  lakes?: string;
   legend?: [string, string][];
 }
 

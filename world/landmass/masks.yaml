@@ -13,3 +13,16 @@
     - [[790, 1086], [1344, 1086], [1344, 393]]
   feather_px: 40
   outline_defines_coast: true   # the thin black stroke is the coast; painted-over leftovers are ignored
+
+# Author's annotated screenshot (2D map view, graticule-registered): closed black
+# outlines are the new coasts of the islands they surround, the black X removes the
+# island under it. Derived mask (magenta = generator) made from the annotated image.
+- name: Bridging archipelago tweaks (author edit v1)
+  image: reference/bridging-archipelago-edit-v1-mask.png
+  source: reference/bridging-archipelago-edit-v1.png
+  lon_left: -74.726
+  y_equator: 405
+  px_per_deg_lat: 5.957
+  px_per_deg_lon: 5.957
+  feather_px: 3
+  roughen_km: 14

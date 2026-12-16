@@ -7,7 +7,7 @@ export class DetailPool {
   private next = 0;
   private rr = 0;
 
-  constructor(dataBase: string, template: string, maxZ: number, radiusM: number) {
+  constructor(dataBase: string, template: string, maxZ: number, radiusM: number, lakes?: string) {
     const n = Math.max(2, Math.min(6, (navigator.hardwareConcurrency || 4) - 1));
     const baseUrl = new URL(dataBase, location.href).href;
     for (let i = 0; i < n; i++) {
@@ -18,7 +18,7 @@ export class DetailPool {
         this.pending.delete(ev.data.id);
         ev.data.error ? p.reject(new Error(ev.data.error)) : p.resolve(ev.data);
       };
-      w.postMessage({ op: "init", baseUrl, template, maxZ, radiusM });
+      w.postMessage({ op: "init", baseUrl, template, maxZ, radiusM, lakes });
       this.workers.push(w);
     }
   }

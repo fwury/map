@@ -17,6 +17,30 @@ let template = "";
 let maxZ = 4;
 let radiusM = 7_645_000;
 
+// ----------------------------------------------------- glacial lake districts
+let lakeMap: Promise<{ w: number; h: number; d: Uint8Array } | null> = Promise.resolve(null);
+function loadLakes(url: string) {
+  lakeMap = fetch(url)
+    .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
+    .then((b) => createImageBitmap(b))
+    .then((bmp) => {
+      const c = new OffscreenCanvas(bmp.width, bmp.height);
+      const g = c.getContext("2d")!;
+      g.drawImage(bmp, 0, 0);
+      const px = g.getImageData(0, 0, bmp.width, bmp.height).data;
+      const d = new Uint8Array(bmp.width * bmp.height);
+      for (let i = 0; i < d.length; i++) d[i] = px[i * 4];
+      return { w: bmp.width, h: bmp.height, d };
+    })
+    .catch(() => null);
+}
+function lakeWeight(m: { w: number; h: number; d: Uint8Array }, lon: number, lat: number) {
+  const fx = (lon + 180) / 360 * m.w - 0.5, fy = (90 - lat) / 180 * m.h - 0.5;
+  const ix = Math.floor(fx), iy = Math.floor(fy), tx = fx - ix, ty = fy - iy;
+  const at = (x: number, y: number) => m.d[Math.min(m.h - 1, Math.max(0, y)) * m.w + ((x % m.w) + m.w) % m.w];
+  return ((at(ix, iy) * (1 - tx) + at(ix + 1, iy) * tx) * (1 - ty) + (at(ix, iy + 1) * (1 - tx) + at(ix + 1, iy + 1) * tx) * ty) / 255;
+}
+
 // ------------------------------------------------------------------ source
 type Src = { h: Int16Array; ice: Uint8Array };
 const cache = new Map<string, Promise<Src | null>>();
@@ -119,6 +143,7 @@ function perlin(x: number, y: number, z: number) {
 }
 
 // ----------------------------------------------------------- refinement
+const LAPSE = 7.5; // K per km (world/planet.yaml)
 const L0 = 16000; // longest added wavelength (m), ~3 source pixels
 
 function cubic(p0: number, p1: number, p2: number, p3: number, t: number) {
@@ -192,7 +217,14 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
         wl *= 0.5;
         a *= 0.56; // ~H=0.84 roughness
       }
-      const h = base + s;
+      let h = base + s;
+      // inland (the whole source stencil is land): detail must not cut pits below sea
+      // level, or every low plain turns into a field of puddles
+      if (h < 3) {
+        let mn = Infinity;
+        for (let b = -1; b <= 2; b++) for (let a = -1; a <= 2; a++) mn = Math.min(mn, win.h(ix + a, iy + b));
+        if (mn > 0) h = 3 + (3 - h) * 0.1;
+      }
       out[j * nx + i] = h;
       // ice class: nearest source pixel, jittered so edges are ragged not square
       const jx = perlin(px / 7000 + 9.3, py / 7000, pz / 7000) * 1.3 + perlin(px / 1800 + 1.1, py / 1800, pz / 1800) * 0.45;
@@ -201,7 +233,10 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       const t = (b0: number, b1: number) => (win.ice(b0, b1) & 63) - 40;
       const temp = (t(ix, iy) * (1 - tx) + t(ix + 1, iy) * tx) * (1 - ty) + (t(ix, iy + 1) * (1 - tx) + t(ix + 1, iy + 1) * tx) * ty;
       ice[j * nx + i] = cls;
-      tmp[j * nx + i] = temp;
+      // the stored temperature belongs to the smooth surface: apply the lapse rate to the
+      // added relief, plus a little jitter so snow and tree lines are ragged
+      const tj = perlin(px / 2500 + 5.5, py / 2500, pz / 2500) * 1.2 + perlin(px / 600, py / 600 + 3.3, pz / 600) * 0.5;
+      tmp[j * nx + i] = temp - LAPSE * (Math.max(h, 0) - Math.max(base, 0)) / 1000 + tj;
     }
   }
   return { h: out, ice, tmp };
@@ -210,8 +245,8 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
 // ---------------------------------------------------------------- palette
 // keep in sync with pipeline/worldgen/export/tiles.py
 const LAND: [number, number, number, number][] = [
-  [0, 192, 235, 209], [600, 198, 236, 212], [1500, 214, 237, 220],
-  [2500, 232, 239, 230], [3500, 242, 243, 238], [5000, 249, 249, 247], [9000, 252, 252, 252],
+  [0, 192, 235, 209], [600, 196, 234, 208], [1500, 203, 231, 206],
+  [2500, 208, 226, 204], [4000, 212, 221, 206], [9000, 214, 216, 210],
 ];
 const SEA: [number, number, number, number][] = [
   [-11000, 82, 186, 220], [-6000, 90, 194, 224], [-2000, 100, 202, 229], [-200, 112, 210, 233], [0, 128, 216, 236],
@@ -229,6 +264,28 @@ function ramp(v: number, st: [number, number, number, number][], o: number[]) {
   o[0] = l[1]; o[1] = l[2]; o[2] = l[3];
 }
 
+/**
+ * Ice-scoured lake country: many small irregular lakes, elongated along the old ice
+ * flow (taken as north-south), denser where the district weight is high.
+ */
+function isLake(lm: { w: number; h: number; d: Uint8Array }, lon: number, lat: number, pxM: number) {
+  const w = lakeWeight(lm, lon, lat);
+  if (w < 0.04) return false;
+  const lo = lon * Math.PI / 180, la = lat * Math.PI / 180;
+  const cl = Math.cos(la), sl = Math.sin(la);
+  let px = radiusM * cl * Math.cos(lo), py = radiusM * cl * Math.sin(lo), pz = radiusM * sl;
+  // squash along local north so lakes stretch north-south (3:1)
+  const nx = -sl * Math.cos(lo), ny = -sl * Math.sin(lo), nz = cl;
+  const dn = (px * nx + py * ny + pz * nz) * (1 / 3 - 1);
+  px += dn * nx; py += dn * ny; pz += dn * nz;
+  let v = 0, a = 0.55, wl = 9000;
+  for (let o = 0; o < 5 && wl > pxM; o++) {
+    v += a * perlin(px / wl + 41.7 + o * 3.1, py / wl + 13.3, pz / wl + 7.9 + o);
+    a *= 0.55; wl *= 0.4;
+  }
+  return v > 0.47 - 0.22 * w;
+}
+
 async function renderImage(level: number, x: number, y: number): Promise<Uint8ClampedArray> {
   const n = 1 << level;
   const span = 180 / n;
@@ -239,6 +296,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
   for (let j = 0; j < M; j++) lats[j] = lat0 - (j - 0.5) / TILE * span;
   const pxM = span / TILE * Math.PI / 180 * radiusM; // pixel size (m) north-south
   const { h, ice, tmp } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25));
+  const lm = await lakeMap;
   const img = new Uint8ClampedArray(TILE * TILE * 4);
   // hillshade: sun from the NW at 45°, vertical exaggeration easing off as pixels shrink
   const zf = Math.min(7, Math.max(1.6, 7 * Math.sqrt(pxM / 5900)));
@@ -252,15 +310,23 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
       const k = (j + 1) * M + (i + 1);
       const k0 = k;
       const e = h[k];
-      const land = e > 0;
+      let land = e > 0;
       const ic = ice[k];
-      if (ic === 1 || ic === 2) { col[0] = 250; col[1] = 251; col[2] = 252; }
+      if (land && lm && ic === 0 && e < 900 && isLake(lm, lons[i + 1], lat, Math.max(pxM, 60))) {
+        land = false; col[0] = 128; col[1] = 216; col[2] = 236;      // ice-scoured lake
+      } else if (ic === 1 || ic === 2) { col[0] = 250; col[1] = 251; col[2] = 252; }
       else if (ic === 3 && !land) { col[0] = 236; col[1] = 243; col[2] = 247; }
       else {
         ramp(e, land ? LAND : SEA, col);
-        if (land) { // cold land fades to pale tundra (keep in sync with tiles.py)
-          const k = 0.85 * Math.min(1, Math.max(0, (4 - tmp[k0]) / 12));
-          col[0] += (226 - col[0]) * k; col[1] += (230 - col[1]) * k; col[2] += (222 - col[2]) * k;
+        if (land) { // tundra / bare rock / snow from temperature (keep in sync with tiles.py land_tint)
+          const T = tmp[k0];
+          const k = 0.9 * Math.min(1, Math.max(0, (4 - T) / 10));
+          const hk = Math.min(1, Math.max(0, (e - 600) / 1400));
+          col[0] += (226 + (206 - 226) * hk - col[0]) * k;
+          col[1] += (230 + (202 - 230) * hk - col[1]) * k;
+          col[2] += (222 + (196 - 222) * hk - col[2]) * k;
+          const ks = Math.min(1, Math.max(0, (-6 - T) / 4)) * Math.min(1, Math.max(0, (e - 500) / 1000));
+          col[0] += (248 - col[0]) * ks; col[1] += (249 - col[1]) * ks; col[2] += (250 - col[2]) * ks;
         }
       }
       if (land) {
@@ -305,6 +371,7 @@ self.onmessage = async (ev: MessageEvent) => {
   const m = ev.data;
   if (m.op === "init") {
     baseUrl = m.baseUrl; template = m.template; maxZ = m.maxZ; radiusM = m.radiusM;
+    if (m.lakes) loadLakes(m.baseUrl + m.lakes);
     return;
   }
   try {

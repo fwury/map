@@ -103,6 +103,9 @@ def export(out, planet):
     bd = ndi.maximum_filter(bnd, size=f * 2 + 1)
     bd[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "boundary.u8")
 
+    # glacial lake districts for the deep-zoom renderer (weight 0..255)
+    lk = sphere.cube_to_equirect(np.load(S / "lake_district.npy"), iw)
+    Image.fromarray(np.clip(lk * 255 + 0.5, 0, 255).astype(np.uint8)).save(out / "lakes.png")
     shutil.copy(ROOT / "reference" / "continent-sketch-v1.jpg", out / "sketch.jpg")
     shutil.copy(S / "plates.json", out / "plates.json")
     notes = WORLD / "notes.geojson"
@@ -133,7 +136,8 @@ def export(out, planet):
             {"id": "sketch", "name": "Original sketch (v1)", "kind": "single",
              "url": "sketch.jpg", "show": False, "alpha": 0.6},
             {"id": "elevation", "name": "Elevation (terrain)", "kind": "terrain",
-             "url": "tiles/elevation/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "encoding": "rg16", "detailMaxZoom": 13},
+             "url": "tiles/elevation/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "encoding": "rg16", "detailMaxZoom": 13,
+             "lakes": "lakes.png"},
         ],
         "inspect": {
             "elevation": {"url": "inspect/elevation.i16", "type": "int16", **grid},

@@ -110,3 +110,32 @@ To add another edit, drop the image in `reference/` and add an entry to `masks.y
 - Ice is driven by temperature: sheets grow from cold cores outward with a ragged edge, and valley glaciers appear on cold highlands.
 - Land shades through a grey-green tundra tint as it gets colder before turning to ice, so there is no hard green/white step.
 - Mean temperature is stored in the elevation tiles (blue channel) so deep-zoom tiles blend the same way.
+
+## Revision 1.4: archipelago tweaks, snowline palette, coasts, lakes
+
+**Bridging archipelago.** The procedural archipelago is kept, with the author's tweaks applied from an annotated screenshot (`reference/bridging-archipelago-edit-v1.png`):
+- Closed black outlines become the new coasts of the islands they surround.
+- A black X removes the island under it.
+- Everything else stays generated.
+- `pipeline/scripts/annotated_edit_to_mask.py` turns the annotations into an author mask. Magenta in a mask means "leave to the generator", and annotation lines (equator, tropics, red marks) are ignored. The screenshot is registered on the graticule.
+- Because the drawing is coarse (~22 km per pixel), the mask sets `roughen_km`, which adds fractal coast noise.
+
+An attempt to compose the archipelago from cut-out island shapes was rejected: clusters of small islands beside big ones looked wrong.
+
+**Palette.** Mountains no longer turn white with height alone. Slopes stay green, and colour is set by mean annual temperature after the lapse rate:
+- bare grey rock from about the tree line (≈0 °C)
+- perennial snow only on high ground colder than about −6 °C, so the snowline rises toward the equator
+
+Deep-zoom tiles apply the lapse rate to the added fine relief, so snow sits on peaks, not in valleys.
+
+**Coasts meet the sea at sea level.** Land used to keep its full height right up to the shoreline cell, so every mountain coast was a cliff several km high. That showed as a dark rim in the shading and as a wavy ledge with lumps at deep zoom, from upsampling overshoot. Now:
+- Land rises from sea level over ~3 cells (~18 km, steep where mountains reach the sea).
+- The sea floor deepens over ~2.5 cells.
+- Volcanic edifices keep their own profiles.
+- Distances are measured across cube-face edges (`sphere.cube_edt`).
+
+**Lakes.** There used to be ice-scour-looking lakes everywhere. They came from the filled landlocked seas: those basins sat a few metres above sea level, and deep-zoom detail dipped them below it.
+- Filled basins are now ordinary lowland.
+- Deep-zoom detail can no longer cut pits below sea level anywhere inland.
+- Lake country is placed on purpose: one large glacial lake district and up to four smaller ones. They sit on old hard rock at high latitude, ice-free today but recently deglaciated (`lake_district.npy`, exported as `lakes.png`).
+- The deep-zoom renderer draws many small lakes there, elongated along the old ice flow and denser toward each district's core.

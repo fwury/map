@@ -56,7 +56,8 @@ def _load(cfg):
     img = np.asarray(Image.open(ROOT / cfg["image"]).convert("RGB"))
     h, w = img.shape[:2]
     land, known = classify(img)
-    valid = np.ones((h, w), bool)
+    # pure magenta = "not part of the edit": the generator decides there
+    valid = ~((img[..., 0] > 200) & (img[..., 1] < 60) & (img[..., 2] > 200))
     for poly in cfg.get("exclude_polygons", []):
         m = Image.new("L", (w, h), 0)
         ImageDraw.Draw(m).polygon([tuple(p) for p in poly], fill=1)
@@ -76,14 +77,16 @@ def _load(cfg):
 
 
 def apply(lat_deg: np.ndarray, lon_deg: np.ndarray, radius_km: float):
-    """Returns (weight, signed_distance_km) at the given points (0 weight outside all masks).
-    signed distance: + on land, - at sea."""
+    """Returns (weight, signed_distance_km, roughen_km) at the given points (0 weight
+    outside all masks). signed distance: + on land, - at sea. roughen_km: amplitude of
+    fractal coast noise the caller adds (for masks drawn on coarse screenshots)."""
     path = WORLD / "landmass" / "masks.yaml"
     n = len(lat_deg)
     weight = np.zeros(n, np.float32)
     sd_km = np.zeros(n, np.float32)
+    rough = np.zeros(n, np.float32)
     if not path.exists():
-        return weight, sd_km
+        return weight, sd_km, rough
     for cfg in yaml.safe_load(path.read_text()) or []:
         sd, wgt = _load(cfg)
         h, w = sd.shape
@@ -101,4 +104,5 @@ def apply(lat_deg: np.ndarray, lon_deg: np.ndarray, radius_km: float):
         idx = np.flatnonzero(inside)[take]
         weight[idx] = wi[take]
         sd_km[idx] = si[take]
-    return weight, sd_km
+        rough[idx] = float(cfg.get("roughen_km", 0.0))
+    return weight, sd_km, rough

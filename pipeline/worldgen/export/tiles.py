@@ -12,11 +12,13 @@ from PIL import Image
 
 TILE = 256
 
-# Palette modelled on Google Maps' terrain style: mint lowlands, pale grey-white
-# highlands, flat light-cyan water; relief carried mostly by slope shading.
+# Palette modelled on Google Maps' terrain style: mint lowlands that stay green up
+# the mountain sides, flat light-cyan water; relief carried mostly by slope shading.
+# Bare rock and snow come from temperature (with lapse rate), not from height alone,
+# so only the cold high ground is grey/white and the snowline rises towards the equator.
 LAND_STOPS = [
-    (0, (192, 235, 209)), (600, (198, 236, 212)), (1500, (214, 237, 220)),
-    (2500, (232, 239, 230)), (3500, (242, 243, 238)), (5000, (249, 249, 247)), (9000, (252, 252, 252)),
+    (0, (192, 235, 209)), (600, (196, 234, 208)), (1500, (203, 231, 206)),
+    (2500, (208, 226, 204)), (4000, (212, 221, 206)), (9000, (214, 216, 210)),
 ]
 SEA_STOPS = [
     (0, (128, 216, 236)), (-200, (112, 210, 233)), (-2000, (100, 202, 229)),
@@ -48,12 +50,24 @@ def hillshade(elev, radius_km, azimuth=315.0, altitude=40.0, z=1.0):
     return np.clip(shade, 0, 1)
 
 
-TUNDRA = np.array([226, 230, 222.0])
+TUNDRA = np.array([226, 230, 222.0])   # cold lowland
+ROCK = np.array([206, 202, 196.0])     # bare ground above the tree line
+SNOW = np.array([248, 249, 250.0])     # perennial snow on cold high ground
 
 
 def cold_factor(temp_c):
-    """0 for temperate land, 1 for cold tundra / polar desert (mean annual temp)."""
-    return np.clip((4.0 - temp_c) / 12.0, 0, 1)
+    """0 at +4 degC mean annual, 1 at -6 degC and below (tree line ~0 degC)."""
+    return np.clip((4.0 - temp_c) / 10.0, 0.0, 1.0)
+
+
+def land_tint(col, elev, temp):
+    """Cold land: tundra in lowlands, bare rock in highlands, snow where high and very cold.
+    Keep in sync with viewer/src/detail/worker.ts."""
+    k = (cold_factor(temp) * 0.9)[..., None]
+    hk = np.clip((elev - 600.0) / 1400.0, 0, 1)[..., None]
+    col = col * (1 - k) + (TUNDRA * (1 - hk) + ROCK * hk) * k
+    ks = (np.clip((-6.0 - temp) / 4.0, 0, 1) * np.clip((elev - 500.0) / 1000.0, 0, 1))[..., None]
+    return col * (1 - ks) + SNOW * ks
 
 
 def encode_ice_temp(ice, temp_c):
@@ -65,8 +79,7 @@ def render_relief(elev, land, radius_km, ice=None, z=7.0, temp=None):
     """Terrain-style tint + slope shading, RGB uint8. ice: 0 none, 1 sheet, 2 glacier, 3 sea ice."""
     col = np.where(land[..., None], _ramp(elev, LAND_STOPS), _ramp(elev, SEA_STOPS))
     if temp is not None:   # cold land fades to pale tundra, so ice margins are not green-to-white jumps
-        k = (cold_factor(temp) * 0.85 * land)[..., None]
-        col = col * (1 - k) + TUNDRA * k
+        col = np.where(land[..., None], land_tint(col, elev, temp), col)
     if ice is not None:
         col = np.where((ice == 1)[..., None] | (ice == 2)[..., None], np.array([250, 251, 252.0]), col)
         col = np.where((ice == 3)[..., None], np.array([236, 243, 247.0]), col)

@@ -26,7 +26,7 @@ async function main() {
   const tilingScheme = new GeographicTilingScheme({ ellipsoid });
 
   const terrainSpec = manifest.layers.find((l) => l.kind === "terrain");
-  const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R) : undefined;
+  const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R, terrainSpec.lakes) : undefined;
   const terrain = terrainSpec ? makeTerrain(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, tilingScheme, pool) : undefined;
   const detailMax = terrainSpec?.detailMaxZoom ?? 13;
   const flat = new EllipsoidTerrainProvider({ ellipsoid });

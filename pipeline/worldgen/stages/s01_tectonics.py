@@ -291,8 +291,12 @@ def run(n: int = 2048) -> dict:
     # author-drawn masks override the coastline exactly (relief stays procedural)
     from .. import masks
     lon_deg = np.degrees(np.arctan2(pts[:, 1], pts[:, 0]))
-    mask_w, mask_sd = masks.apply(lat_deg, lon_deg, R)
+    mask_w, mask_sd, mask_rough = masks.apply(lat_deg, lon_deg, R)
     mask_sd = (mask_sd + 16.0 * detail).astype(np.float32)   # few-km fractal wiggle on drawn coasts
+    sub = mask_rough > 0
+    if sub.any():   # coarse drawings: fractal coast noise (headlands, coves, nearshore islets)
+        cn = noise.fbm(w1[sub], 45.0, 6, 2.1, 0.62, 311.0, perm, False)
+        mask_sd[sub] += (2.2 * mask_rough[sub] * cn).astype(np.float32)
     if mask_w.any():
         cont_t = np.clip(mask_sd / 300.0, -1.2, 1.0)          # ~66 km to the shelf edge
         f = (f * (1 - mask_w) + (thr + cont_t) * mask_w).astype(np.float32)
@@ -460,10 +464,29 @@ def run(n: int = 2048) -> dict:
     keep.update(big)
     fill_ids = np.array([i for i in range(1, nlab + 1) if i not in keep and comp_area[i] > 0], dtype=np.int64)
     fill = np.isin(lab, fill_ids)
-    elev = np.where(fill, np.maximum(land_e, 3) * 0.6 + 2, elev).astype(np.float32)
+    # a filled basin is ordinary lowland (not a sheet a few metres above the sea,
+    # which deep-zoom detail would riddle with puddles)
+    elev = np.where(fill, np.maximum(land_e, 40) + 25, elev).astype(np.float32)
     lakes = [round(float(comp_area[i]) / 1e3) for i in keep if i != ocean_id]
     log(f"landlocked seas: filled {len(fill_ids)}, kept {len(lakes)} ({lakes} thousand km2)")
     del lab
+
+    # ---------------------------------------------------- coastal taper
+    # Land meets the sea at sea level: without this every coast is a cliff as high
+    # as the terrain behind it (a dark rim in the shading, and ringing in the deep-
+    # zoom upsampling). Land rises to full height over ~3 cells (~18 km: steep
+    # where mountains reach the coast), the sea floor deepens over ~2.5 cells.
+    # Volcanic edifices keep their own profiles.
+    land_m = (elev > 0).reshape(shape)
+    d_sea = sphere.cube_edt(~land_m, pad=8).reshape(-1)
+    d_land = sphere.cube_edt(land_m, pad=8).reshape(-1)
+    t = np.clip((d_sea - 0.5) / 3.0, 0, 1)
+    f_l = np.maximum(t * t * (3 - 2 * t), np.clip(bump / 1500.0, 0, 1))
+    t = np.clip((d_land - 0.5) / 2.5, 0, 1)
+    f_s = t * t * (3 - 2 * t)
+    elev = np.where(elev > 0, 1.0 + (elev - 1.0) * f_l,
+                    np.minimum(elev * (0.08 + 0.92 * f_s), -2.0)).astype(np.float32)
+    del d_sea, d_land, land_m
 
     # ---------------------------------------------------- provisional ice
     # Earth-like interglacial. Rough mean-annual temperature from latitude and
@@ -513,6 +536,26 @@ def run(n: int = 2048) -> dict:
 
     btype_near = np.where(km < 25, btype, 0).astype(np.uint8)
 
+    # ------------------------------------------------ glacial lake districts
+    # Ice-scoured lake country (Canadian Shield, Fennoscandia, NW Russia, Scottish
+    # Highlands) where ice sheets retreated most recently: hard old rock at high
+    # latitude that is ice-free today. One large district plus a few smaller ones;
+    # the deep-zoom renderer draws the lakes, weighted by this field.
+    cand = (land & (ice == 0) & (np.abs(lat_deg) > 47) & (t_mean > -14) & (t_mean < 5)
+            & (elev < 1800) & ((prov == 8) | (prov == 11) | (prov == 9) & (shield_noise > 0.05)))
+    labd, nd = sphere.cube_label(cand.reshape(shape))
+    labd = labd.reshape(-1)
+    d_area = np.bincount(labd, weights=area, minlength=nd + 1) * R * R
+    d_area[0] = 0
+    order = [int(i) for i in np.argsort(-d_area) if d_area[i] > 2.0e4][:5]
+    lake_w = np.zeros(N, np.float32)
+    if order:
+        lake_w[np.isin(labd, order)] = 1.0
+        lake_w = np.clip(blur(lake_w, 4.0) * 1.6 - 0.3, 0, 1) * land
+        lake_w *= np.clip(0.75 + 1.5 * (shield_noise - 0.05), 0.35, 1)    # patchy inside
+    log("lake districts: " + ", ".join(f"{d_area[i] / 1e3:.0f}k km2" for i in order))
+    del labd
+
     OUT.mkdir(parents=True, exist_ok=True)
     np.save(OUT / "elevation.npy", elev.reshape(shape))
     np.save(OUT / "plate.npy", p1.reshape(shape).astype(np.uint8))
@@ -520,6 +563,7 @@ def run(n: int = 2048) -> dict:
     np.save(OUT / "province.npy", prov.reshape(shape))
     np.save(OUT / "ice.npy", ice.reshape(shape))
     np.save(OUT / "temperature.npy", t_mean.astype(np.float32).reshape(shape))
+    np.save(OUT / "lake_district.npy", lake_w.reshape(shape))
     np.save(OUT / "gap_km.npy", km.astype(np.float32).reshape(shape))
 
     # plate table for the viewer (centroid, velocity at centroid)

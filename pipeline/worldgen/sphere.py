@@ -223,3 +223,24 @@ def cube_label(mask):
     uniq, compact = np.unique(roots, return_inverse=True)
     out = compact[labels].astype(np.int32)   # root of 0 is 0 -> stays 0 (0 is smallest)
     return out, len(uniq) - 1
+
+
+def cube_edt(mask, pad=16):
+    """Distance in cells from every cell to the nearest True cell of a CubeField mask,
+    exact up to `pad` cells across face edges (each face is padded with its
+    neighbours' cells before the Euclidean distance transform)."""
+    from scipy import ndimage as ndi
+    mask = np.asarray(mask, bool)
+    n = mask.shape[1]
+    c = (np.arange(-pad, n + pad) + 0.5) / n * 2 - 1
+    a, b = np.meshgrid(c, c)
+    out = np.empty(mask.shape, np.float32)
+    for f in range(6):
+        xyz = face_ab_to_xyz(f, a, b)
+        ff, aa, bb = xyz_to_face_ab(xyz)
+        ix = np.clip(np.floor((aa + 1) / 2 * n).astype(np.int64), 0, n - 1)
+        iy = np.clip(np.floor((bb + 1) / 2 * n).astype(np.int64), 0, n - 1)
+        m = mask[ff, iy, ix]
+        m[pad:-pad, pad:-pad] = mask[f]
+        out[f] = ndi.distance_transform_edt(~m)[pad:-pad, pad:-pad]
+    return out
