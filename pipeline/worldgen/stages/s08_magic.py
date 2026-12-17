@@ -315,7 +315,7 @@ VEG_RULES = {
     22: (mx(0.7), sc(0.5), mx(0.9)),            # Climbing Waters: lush massif
     28: (sc(0.25), mx(0.55), sc(0.6)),          # Fade Country
     30: (sc(0.4), mx(0.4), sc(0.4)),            # Hollowed Upland: grey, lifeless
-    34: (mx(0.85), sc(0.3), mx(0.7)),           # Blackleaf Forest
+    34: (mx(0.85), sc(0.3), mx(0.7)),           # Duskleaf Forest
     36: (mx(0.95), to(0), mx(0.9)),
     40: (sc(0.3), mx(0.6), None),
     46: (sc(0.3), sc(0.5), mx(0.85)), 50: (sc(0.3), sc(0.5), mx(0.85)), 51: (sc(0.3), sc(0.5), mx(0.85)),

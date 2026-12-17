@@ -68,7 +68,7 @@ Every place is now **unique** (one of each, with a few named exceptions). A rend
 | Canopy-Deck Jungle | landscape | 1,513,000 | 1.2, 108.6 |
 | Violetleaf Meadows | landscape | 674,000 | 36.9, −124.2 |
 | Banded Grassland | landscape | 230,000 | −37.4, 126.0 |
-| Blackleaf Forest | magic (whole island) | 188,000 | 26.4, 4.5 |
+| Duskleaf Forest | landscape (whole island) | 154,000 | 35.1, 14.4 |
 | Coral-Tower Archipelago | landscape | 106,000 | 2.0, 137.3 |
 | Heaped Sea | magic (sea) | 95,000 | −39.7, −3.0 |
 | Basalt Cliff Country | landscape | 74,000 | −20.3, −59.3 |
@@ -112,7 +112,7 @@ Every place is now **unique** (one of each, with a few named exceptions). A rend
 - In editing mode, the **Add** tool creates new entries from the map: settlements, sacred and historic sites, magical and natural places, and routes drawn point by point. See `encyclopedia/README.md`.
 - Rendered places get an italic region label; map points get the purple star.
 - The encyclopedia has three new sections: **Natural wonders**, **Magical places** and **Shaped landscapes**. They show without editing mode, because every place already has its name.
-- Each article's text is your own description from `docs/lore/` (`landscapes.md`, `magical-biomes.md`, `biomes-and-geography.md`), matched by name. Blackleaf Forest and Violetleaf Meadows had no description there; I drafted both in `landscapes.md` (marked as drafts) for you to revise.
+- Each article's text is your own description from `docs/lore/` (`landscapes.md`, `magical-biomes.md`, `biomes-and-geography.md`), matched by name. Violetleaf Meadows had no description there; I drafted one in `landscapes.md` (marked as a draft) for you to revise. Duskleaf Forest (which replaced Blackleaf Forest) uses your existing entry in `biomes-and-geography.md`.
 
 ## Questions
 1. **Wandering Massif.** Should the rivers be re-routed around it? That means re-running Stage 6 with the massif included.

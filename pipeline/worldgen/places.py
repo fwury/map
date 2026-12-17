@@ -27,7 +27,7 @@ from . import erosion, noise, sphere
 CODES = {
     1: "Canopy-Deck Jungle", 2: "Coral-Tower Archipelago", 4: "Violetleaf Meadows", 7: "Gypsum Dune Sea",
     8: "Ice-Blade Field", 9: "Stone Forest", 10: "Lily Sea", 11: "Basalt Cliff Country", 14: "Singing Stone Country",
-    22: "Climbing Waters", 28: "Fade Country", 30: "Hollowed Upland", 34: "Blackleaf Forest",
+    22: "Climbing Waters", 28: "Fade Country", 30: "Hollowed Upland", 34: "Duskleaf Forest",
     36: "Drowned Tide-Forest", 37: "Mega-Tidal Flat", 38: "Standing Storm", 39: "Heaped Sea", 40: "Wandering Massif",
     46: "Sky-Meadow Isles", 50: "Sky-Meadow Isles", 51: "Sky-Meadow Isles",
     52: "Remnant Reef", 53: "Misplaced Land", 54: "Loosened Ground", 55: "Weather-Scar",
@@ -37,7 +37,7 @@ CODES = {
     69: "Crystal Steppe", 70: "Hoodoo Valley", 71: "Hundred Stacks Coast", 72: "Cenote Plain",
     73: "Mirror Terraces", 74: "Polder Country", 75: "Grown Orchard Range",
 }
-GROUP = {**{k: "landscape" for k in (1, 2, 4, 7, 8, 9, 10, 11, 14, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72)},
+GROUP = {**{k: "landscape" for k in (1, 2, 4, 34, 7, 8, 9, 10, 11, 14, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72)},
          **{k: "human" for k in (73, 74, 75)}}
 # everything else is "magic"
 
@@ -257,8 +257,9 @@ class Places:
         self.wandering_massif()
 
         # --- islands: coasts are the boundary
-        warm_wood = lambda m: 12 < float(T[m].mean()) < 24 and float(tree[m].mean()) > 0.35
-        self.island("Blackleaf Forest", 34, 4e4, 3e5, warm_wood,
+        # a temperate island where the red-black lineage won: the coast keeps the green forests out
+        temp_wood = lambda m: 6 < float(T[m].mean()) < 16 and float(tree[m].mean()) > 0.35
+        self.island("Duskleaf Forest", 34, 4e4, 3e5, temp_wood,
                     lambda m: float(self.d_coast[m].max()) + 0.0)
         self.island("Loosened Ground", 54, 8e3, 4e4, lambda m: 4 < float(T[m].mean()) < 26,
                     lambda m: float(self.d_coast[m].max()))

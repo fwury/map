@@ -619,6 +619,7 @@ const WET_TINT: [number, number, number, number][] = [
 const WATER = [52, 104, 146];
 const WATER_EPH = [186, 172, 140];
 const BAR = [204, 194, 168];          // sand and gravel bars, dry beds
+const RIVER_SILT = [132, 122, 84];   // silt-laden river water
 
 async function renderImage(level: number, x: number, y: number): Promise<Uint8ClampedArray> {
   const n = 1 << level;
@@ -683,7 +684,10 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         const wl = wet === 1 ? 2600 : wet === 6 ? 900 : 1500;
         if (wl > 5 * pxM) {
           let v = perlin(wx / wl + 11.3, wy / wl + 5.1, wz / wl + 2.7) * 0.7 + perlin(wx / (wl * 0.37) + 3.3, wy / (wl * 0.37), wz / (wl * 0.37) + 9.1) * 0.3;
-          pond = v > 0.42 - WET_POND[wet] * 1.1;
+          // ponds cluster (old channel belts, low patches) rather than sprinkle evenly
+          const W5 = wl * 6;
+          const clu = perlin(wx / W5 - 7.7, wy / W5 + 3.1, wz / W5 + 1.9);
+          pond = v > 0.55 - WET_POND[wet] * 1.4 * Math.max(0, 1.9 * clu);
         }
       }
       const sp = veg.vSp[k];
@@ -785,8 +789,11 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
           if (riv.bar[k] > 0) for (let c = 0; c < 3; c++) col[c] += (0.5 * (BAR[c] + soil[c]) - col[c]) * riv.bar[k];
           if (riv.cov[k] > 0) {
             const a = riv.cov[k] * (riv.eph[k] ? 0.6 : 1);
-            const wc2 = riv.eph[k] ? WATER_EPH : WATER;
-            for (let c = 0; c < 3; c++) col[c] += (wc2[c] - col[c]) * a;
+            const tu = riv.tur[k] * 0.5, dp = 1 - 0.16 * riv.deep[k];
+            for (let c = 0; c < 3; c++) {
+              const wc2 = riv.eph[k] ? WATER_EPH[c] : (WATER[c] + (RIVER_SILT[c] - WATER[c]) * tu) * dp;
+              col[c] += (wc2 - col[c]) * a;
+            }
             if (riv.foam[k] > 0) for (let c = 0; c < 3; c++) col[c] += (238 - col[c]) * riv.foam[k] * a * 0.8;
           }
         }
