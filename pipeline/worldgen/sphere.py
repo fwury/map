@@ -148,6 +148,69 @@ def sample_cube(field, xyz):
     return top * (1 - fy) + bot * fy
 
 
+# ------------------------------------------------------------ export warp ---
+# The T1 drainage (Stage 4 erosion, Stage 6 routing) runs on the cube grid with
+# eight flow directions, so valleys come out as straight N-S / E-W / diagonal legs
+# meeting at 45 or 90 degrees.  At export every raster is sampled through one
+# smooth displacement field (three octaves, 65 -> 16 km wavelength, a few km
+# amplitude, strain kept well below folding), which bends those legs into
+# wandering valleys; river vectors and point features get the inverse shift
+# (worldgen.run), so everything stays registered.  Off by default: stages that
+# resample internally (climate grids) must see the true grid.
+_WARP = None
+
+
+def set_export_warp(amp_km, radius_km, seed, freq=118.0, octaves=3):
+    """Enable (amp_km > 0) or disable the export warp."""
+    global _WARP
+    _WCACHE.clear()
+    if not amp_km:
+        _WARP = None
+        return
+    from . import noise
+    _WARP = {"amp": amp_km / radius_km, "freq": freq, "oct": octaves, "perm": noise.make_perm(seed)}
+
+
+def warp_disp(xyz):
+    """Tangent displacement (unit-sphere units) of the export warp at unit vectors xyz (..., 3)."""
+    from . import noise
+    shp = xyz.shape
+    p = np.ascontiguousarray(xyz.reshape(-1, 3), dtype=np.float32)
+    w = _WARP
+    d = np.stack([noise.fbm(p, w["freq"], w["oct"], 2.0, 0.5, off, w["perm"], False) for off in (31.7, 57.3, 83.9)], -1)
+    d = d.astype(np.float64) * w["amp"]
+    d -= (d * p).sum(-1, keepdims=True) * p                # tangent to the sphere
+    return d.reshape(shp)
+
+
+_WCACHE: dict = {}
+
+
+def _warped(xyz, key=None):
+    """Warped sample positions; cached per equirect row band (key) while the warp is on."""
+    if _WARP is None:
+        return xyz
+    if key is not None and key in _WCACHE:
+        return _WCACHE[key]
+    q = xyz + warp_disp(xyz)
+    q = (q / np.linalg.norm(q, axis=-1, keepdims=True)).astype(np.float32)
+    if key is not None:
+        _WCACHE[key] = q
+    return q
+
+
+def unwarp_latlon(lat_deg, lon_deg, iters=3):
+    """Where a feature at (lat, lon) of the stage grids appears on the warped export."""
+    p = latlon_to_xyz(np.asarray(lat_deg, np.float64), np.asarray(lon_deg, np.float64))
+    if _WARP is None:
+        return lat_deg, lon_deg
+    q = p.copy()
+    for _ in range(iters):                                  # solve q + d(q) = p
+        q = p - warp_disp(q)
+        q /= np.linalg.norm(q, axis=-1, keepdims=True)
+    return xyz_to_latlon(q)
+
+
 def cube_to_equirect(field, width, chunk_rows=256):
     """Resample a CubeField onto an equirectangular grid of size (width/2, width)."""
     h = width // 2
@@ -158,7 +221,7 @@ def cube_to_equirect(field, width, chunk_rows=256):
         r1 = min(h, r0 + chunk_rows)
         lat = 90.0 - (np.arange(r0, r1) + 0.5) / h * 180.0
         la, lo = np.meshgrid(lat, lon, indexing="ij")
-        out[r0:r1] = sample_cube(field, latlon_to_xyz(la, lo))
+        out[r0:r1] = sample_cube(field, _warped(latlon_to_xyz(la, lo), (width, r0, r1)).astype(np.float64))
     return out
 
 
@@ -172,7 +235,7 @@ def cube_to_equirect_nearest(field, width, chunk_rows=256):
         r1 = min(h, r0 + chunk_rows)
         lat = 90.0 - (np.arange(r0, r1) + 0.5) / h * 180.0
         la, lo = np.meshgrid(lat, lon, indexing="ij")
-        face, a, b = xyz_to_face_ab(latlon_to_xyz(la, lo))
+        face, a, b = xyz_to_face_ab(_warped(latlon_to_xyz(la, lo), (width, r0, r1)).astype(np.float64))
         x = np.clip(((a + 1) / 2 * n).astype(np.int64), 0, n - 1)
         y = np.clip(((b + 1) / 2 * n).astype(np.int64), 0, n - 1)
         out[r0:r1] = field[face, y, x]

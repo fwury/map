@@ -26,7 +26,7 @@ async function main() {
   const tilingScheme = new GeographicTilingScheme({ ellipsoid });
 
   const terrainSpec = manifest.layers.find((l) => l.kind === "terrain");
-  const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R, terrainSpec.lakes, manifest.water, manifest.rivers) : undefined;
+  const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R, terrainSpec.lakes, manifest.water, manifest.rivers, manifest.veg) : undefined;
   const terrain = terrainSpec ? makeTerrain(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, tilingScheme, pool) : undefined;
   const detailMax = terrainSpec?.detailMaxZoom ?? 13;
   const flat = new EllipsoidTerrainProvider({ ellipsoid });
@@ -129,6 +129,9 @@ async function main() {
       "karst spring": ["#11a39b", "Karst spring"], "sinking river": ["#7c6bb0", "Sinking river (karst)"],
       "oasis": ["#2e9e3e", "Oasis"], "hot springs": ["#d9534f", "Hot springs / geysers"],
       "delta": ["#a0703c", "Delta (apex)"], "inland delta": ["#c49a3a", "Inland delta"],
+      "mirrorflat": ["#f4f1e8", "Mirrorflat (great salt pan)"], "terrace-pools": ["#e0a030", "Terrace-pool cascades"],
+      "skylight-cavern": ["#6b5b45", "Skylight cavern-land"], "stone-forest": ["#8a8a96", "Stone forest"],
+      "singing-stones": ["#d4875a", "Singing stone country"],
     };
     const fs = new CustomDataSource("water-features");
     fs.show = false;
@@ -153,7 +156,7 @@ async function main() {
     }
     const row = document.createElement("div");
     row.className = "layer";
-    row.innerHTML = `<label><input type="checkbox"/> Water features (waterfalls, springs, oases, deltas)</label>`;
+    row.innerHTML = `<label><input type="checkbox"/> Features (waterfalls, springs, deltas, natural wonders)</label>`;
     const lg = document.createElement("div");
     lg.className = "legend"; lg.hidden = true;
     lg.innerHTML = Object.values(KIND).map(([c, n]) => `<span><i style="background:${c}"></i>${n}</span>`).join("");

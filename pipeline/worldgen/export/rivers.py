@@ -79,7 +79,10 @@ def draw_segments(cov, dash, x0, y0, x1, y1, hw, dashed):
                     t = min(1.0, max(0.0, t))
                 ex = ax + t * dx - cx; ey = ay + t * dy - cy
                 d = np.sqrt(ex * ex + ey * ey)
-                c = min(1.0, max(0.0, r + 0.5 - d))
+                if r >= 0.5:
+                    c = min(1.0, max(0.0, r + 0.5 - d))
+                else:             # sub-pixel channel: faint, by the share of the pixel it covers
+                    c = 2 * r * max(0.0, 1.0 - d)
                 if c > cov[py, px]:
                     cov[py, px] = c
                     dash[py, px] = dashed[i]
@@ -98,17 +101,17 @@ def level_coverage(rv, z, width_px, radius_m):
         if flags[i] & 8:            # karst: underground
             continue
         imp = imp_all[s:e]
-        if imp.max() < qv:
-            continue
         lon = verts[s:e, 0].astype(np.float64); lat = verts[s:e, 1].astype(np.float64)
         lon = np.degrees(np.unwrap(np.radians(lon)))
         x, y = chaikin(lon, lat, 2)
         qq = _interp_attr(q[s:e], len(x)); ii = _interp_attr(imp, len(x))
         px = (x + 180) / 360 * W; py = (90 - y) / 180 * H
         wm = 4.5 * np.sqrt(np.maximum(qq, 0))                     # bankfull width (m)
-        # thin line, barely growing, until the real channel is wider than that
-        wpx = np.maximum(wm / pxm, np.clip(0.8 + 0.12 * np.log2(np.maximum(ii, 1e-6) / qv), 0.7, 1.35))
-        on = ii[:-1] >= qv
+        # true scale, as on a satellite map: most rivers vanish at the widest views
+        wpx = wm / pxm
+        on = wpx[:-1] >= 0.06
+        if not on.any():
+            continue
         X0.append(px[:-1][on]); Y0.append(py[:-1][on]); X1.append(px[1:][on]); Y1.append(py[1:][on])
         HW.append((0.5 * wpx[:-1])[on]); DS.append(np.full(on.sum(), bool(flags[i] & 1)))
     cov = np.zeros((H, W), np.float32)

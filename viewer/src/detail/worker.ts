@@ -12,6 +12,7 @@
  */
 
 import { initRivers, rasterRivers } from "./rivers";
+import { initVeg, vegPixel, seaColour, coralTower, kelp, lilies, iceBlades, type VegIn } from "./veg";
 
 const TILE = 256;
 let baseUrl = "";
@@ -118,6 +119,41 @@ function loadWater(x: number, y: number): Promise<WSrc | null> {
   return p;
 }
 
+// Stage 7 vegetation tiles (z-max only): veg-a (woody, bare, green), veg-b (warmest
+// and coldest month temperature (T + 60) * 2, special biome), veg-c (bare-ground colour)
+let vegSpec: { url: string; z: number; tiles: number[] } | null = null;
+let vegHave = new Set<number>();
+type VSrc = { a: Uint8Array; b: Uint8Array; c: Uint8Array };
+const vcache = new Map<string, Promise<VSrc | null>>();
+function rgbOf(url: string): Promise<Uint8Array> {
+  return fetch(url)
+    .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
+    .then((b) => createImageBitmap(b, { colorSpaceConversion: "none", premultiplyAlpha: "none" }))
+    .then((bmp) => {
+      const c = new OffscreenCanvas(TILE, TILE);
+      const ctx = c.getContext("2d", { willReadFrequently: true })!;
+      ctx.drawImage(bmp, 0, 0);
+      const px = ctx.getImageData(0, 0, TILE, TILE).data;
+      const o = new Uint8Array(TILE * TILE * 3);
+      for (let i = 0; i < TILE * TILE; i++) { o[i * 3] = px[i * 4]; o[i * 3 + 1] = px[i * 4 + 1]; o[i * 3 + 2] = px[i * 4 + 2]; }
+      return o;
+    });
+}
+function loadVeg(x: number, y: number): Promise<VSrc | null> {
+  if (!vegSpec || !vegHave.has(y * 2 * (1 << vegSpec.z) + x)) return Promise.resolve(null);
+  const key = `${x}/${y}`;
+  let p = vcache.get(key);
+  if (!p) {
+    const u = (nm: string) => baseUrl + vegSpec!.url.replace("{name}", nm).replace("{z}", String(vegSpec!.z)).replace("{x}", String(x)).replace("{y}", String(y));
+    p = Promise.all([rgbOf(u("veg-a")), rgbOf(u("veg-b")), rgbOf(u("veg-c"))])
+      .then(([a, b, c]) => ({ a, b, c }))
+      .catch(() => null);
+    vcache.set(key, p);
+    if (vcache.size > 64) vcache.delete(vcache.keys().next().value!);
+  }
+  return p;
+}
+
 // ------------------------------------------------------------------ source
 type Src = { h: Int16Array; ice: Uint8Array };
 const cache = new Map<string, Promise<Src | null>>();
@@ -155,6 +191,7 @@ class SrcWindow {
   W: number; H: number;
   tiles = new Map<number, Src | null>();
   water = new Map<number, WSrc | null>();
+  vegt = new Map<number, VSrc | null>();
   constructor(public zx: number) { this.W = TILE * 2 * zx; this.H = TILE * zx; }
   async need(px0: number, px1: number, py0: number, py1: number) {
     const tx0 = Math.floor(px0 / TILE), tx1 = Math.floor(px1 / TILE);
@@ -169,6 +206,7 @@ class SrcWindow {
           this.tiles.set(k, null);
           jobs.push(loadTile(tx, ty).then((s) => { this.tiles.set(k, s); }));
           jobs.push(loadWater(tx, ty).then((s) => { this.water.set(k, s); }));
+          jobs.push(loadVeg(tx, ty).then((s) => { this.vegt.set(k, s); }));
         }
       }
     await Promise.all(jobs);
@@ -191,6 +229,15 @@ class SrcWindow {
     ix = ((ix % this.W) + this.W) % this.W;
     const s = this.water.get(((iy / TILE) | 0) * 2 * this.zx + ((ix / TILE) | 0));
     return s ? s.lv[(iy % TILE) * TILE + (ix % TILE)] : -32768;
+  }
+  /** vegetation byte: plane 0 (a), 1 (b), 2 (c); channel 0..2 */
+  veg(ix: number, iy: number, plane: number, ch: number): number {
+    iy = iy < 0 ? 0 : iy >= this.H ? this.H - 1 : iy;
+    ix = ((ix % this.W) + this.W) % this.W;
+    const s = this.vegt.get(((iy / TILE) | 0) * 2 * this.zx + ((ix / TILE) | 0));
+    if (!s) return plane === 1 && ch < 2 ? 140 : plane === 2 ? 170 : 0;
+    const arr = plane === 0 ? s.a : plane === 1 ? s.b : s.c;
+    return arr[((iy % TILE) * TILE + (ix % TILE)) * 3 + ch];
   }
   /** raw blue byte: ice class * 64 + (temp + 40) */
   ice(ix: number, iy: number): number {
@@ -273,7 +320,7 @@ function windowFor(lons: Float64Array, lats: Float64Array) {
 }
 
 async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: number, minWave: number,
-  damp: Float32Array | null = null, winIn: SrcWindow | null = null) {
+  damp: Float32Array | null = null, winIn: SrcWindow | null = null, wantVeg = false) {
   const zx = 1 << maxZ;
   const win = winIn ?? new SrcWindow(zx);
   const W = win.W, H = win.H;
@@ -294,6 +341,11 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
   const wcl = new Uint8Array(n);                  // water class (jittered nearest)
   const ice = new Uint8Array(n);
   const tmp = new Float32Array(n);
+  // Stage 7 vegetation at each lattice point (only for imagery)
+  const nv = wantVeg ? n : 0;
+  const vW = new Float32Array(nv), vB = new Float32Array(nv), vG = new Float32Array(nv);
+  const vTw = new Float32Array(nv), vTc = new Float32Array(nv), vVal = new Float32Array(nv);
+  const vS = new Float32Array(nv * 3), vSp = new Uint8Array(nv);
   const octF = Math.max(0, Math.log2(L0 / minWave));
   const octaves = Math.ceil(octF);
   const lastW = octF - (octaves - 1);
@@ -470,9 +522,26 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       // added relief, plus a little jitter so snow and tree lines are ragged
       const tj = perlin(px / 2500 + 5.5, py / 2500, pz / 2500) * 1.2 + perlin(px / 600, py / 600 + 3.3, pz / 600) * 0.5;
       tmp[j * nx + i] = temp - LAPSE * (Math.max(h, 0) - Math.max(base, 0)) / 1000 + tj;
+      if (wantVeg) {
+        // bilinear, at a warped position so cover boundaries wander instead of
+        // following the source grid
+        const q = j * nx + i;
+        const vx = fx + 0.8 * jx, vy = fy + 0.8 * jy;
+        const ux = Math.floor(vx), uy = Math.floor(vy), sx = vx - ux, sy = vy - uy;
+        const w00 = (1 - sx) * (1 - sy), w10 = sx * (1 - sy), w01 = (1 - sx) * sy, w11 = sx * sy;
+        const bil = (pl: number, ch: number) => win.veg(ux, uy, pl, ch) * w00 + win.veg(ux + 1, uy, pl, ch) * w10 +
+          win.veg(ux, uy + 1, pl, ch) * w01 + win.veg(ux + 1, uy + 1, pl, ch) * w11;
+        const dT = tmp[q] - temp;
+        vW[q] = bil(0, 0) / 255; vB[q] = bil(0, 1) / 255; vG[q] = bil(0, 2) / 255;
+        vTw[q] = bil(1, 0) / 2 - 60 + dT; vTc[q] = bil(1, 1) / 2 - 60 + dT;
+        vS[q * 3] = bil(2, 0); vS[q * 3 + 1] = bil(2, 1); vS[q * 3 + 2] = bil(2, 2);
+        vSp[q] = win.veg(Math.round(fx + jx), Math.round(fy + jy), 1, 2);
+        const vv = (base - h) / 60;
+        vVal[q] = vv < -1 ? -1 : vv > 1 ? 1 : vv;
+      }
     }
   }
-  return { h: out, ice, tmp, lake, wcl, ljit, lfr, lnz, pfr };
+  return { h: out, ice, tmp, lake, wcl, ljit, lfr, lnz, pfr, veg: { vW, vB, vG, vTw, vTc, vS, vSp, vVal } };
 }
 
 // ---------------------------------------------------------------- palette
@@ -525,15 +594,14 @@ function isLake(lm: { w: number; h: number; d: Uint8Array }, lon: number, lat: n
 const PLAYA = 10;                                  // dry salt pan class: no water level
 const WET_POND = [0, 0.0, 0.03, 0.12, 0.12, 0.08, 0.22, 0.12, 0.1, 0, 0.02, 0.03];
 const WET_TINT: [number, number, number, number][] = [
-  [0, 0, 0, 0], [176, 222, 186, 0], [120, 178, 130, 0.45], [170, 208, 168, 0.4], [196, 196, 168, 0.4],
-  [188, 206, 170, 0.35], [200, 205, 190, 0.35], [150, 205, 175, 0.4], [205, 215, 200, 0.4], [238, 234, 222, 0],
-  [110, 165, 125, 0.5], [150, 205, 170, 0.4],
+  [0, 0, 0, 0], [0, 0, 0, 0], [40, 74, 44, 0.5], [108, 140, 78, 0.5], [128, 118, 84, 0.45],
+  [118, 136, 86, 0.4], [126, 124, 96, 0.4], [90, 130, 80, 0.45], [120, 134, 100, 0.45], [0, 0, 0, 0],
+  [34, 72, 46, 0.6], [100, 138, 84, 0.45],
 ];
-const WATER = [128, 216, 236];
-const WATER_EPH = [176, 214, 222];
-const FLOODPLAIN = [178, 228, 188];   // greener river plain (irrigated in dry country)
-const ISLAND = [160, 214, 170];
-const BAR = [232, 228, 212];          // sand and gravel bars, dry beds
+// keep in sync with tiles.py WATER / WATER_EPHEMERAL
+const WATER = [52, 104, 146];
+const WATER_EPH = [186, 172, 140];
+const BAR = [204, 194, 168];          // sand and gravel bars, dry beds
 
 async function renderImage(level: number, x: number, y: number): Promise<Uint8ClampedArray> {
   const n = 1 << level;
@@ -556,17 +624,20 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
   };
   let riv = null;
   try { riv = await rasterRivers(level, lon0, lat0, span, M, pxM, slopeAt); } catch (e) { riv = null; }
-  const { h, ice, tmp, lake, wcl, ljit, lfr, lnz, pfr } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25), riv ? riv.damp : null, win);
+  const { h, ice, tmp, lake, wcl, ljit, lfr, lnz, pfr, veg } = await refine(lons, lats, M, M, Math.max(2 * pxM, 25), riv ? riv.damp : null, win, true);
   const lm = await lakeMap;
   const img = new Uint8ClampedArray(TILE * TILE * 4);
   // hillshade: sun from the NW at 45°, vertical exaggeration easing off as pixels shrink
   const zf = Math.min(7, Math.max(1.6, 7 * Math.sqrt(pxM / 5900)));
   const az = 315 * Math.PI / 180, alt = 45 * Math.PI / 180;
   const sAlt = Math.sin(alt), cAlt = Math.cos(alt);
-  const col = [0, 0, 0];
+  const col = [0, 0, 0], rc = [0, 0, 0];
+  const soil = [0, 0, 0];
+  const vin: VegIn = { W: 0, B: 0, G: 0, tw: 0, tc: 0, soil, special: 0, px: 0, py: 0, pz: 0, pxM, slope: 0, shadeN: 0, valley: 0 };
   for (let j = 0; j < TILE; j++) {
     const lat = lats[j + 1];
     const dx = pxM * Math.max(0.05, Math.cos(lat * Math.PI / 180));
+    const la = lat * Math.PI / 180, cl = Math.cos(la), hemi = lat >= 0 ? 1 : -1;
     for (let i = 0; i < TILE; i++) {
       const k = (j + 1) * M + (i + 1);
       const k0 = k;
@@ -578,83 +649,101 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
       const ic = ice[k];
       const wc = wcl[k];
       const wet = wc >= 32 ? wc - 32 : 0;
+      const lo = lons[i + 1] * Math.PI / 180;
+      const wx = radiusM * cl * Math.cos(lo), wy = radiusM * cl * Math.sin(lo), wz = radiusM * Math.sin(la);
+      // surface gradient (lake shores against the flat lake surface, not the drowned floor)
+      const g = (v: number, kk: number) => Math.max(lake[kk] > -1e8 && v < lake[kk] ? lake[kk] : v, 0);
+      const gx = (g(h[k + 1], k + 1) - g(h[k - 1], k - 1)) / (2 * dx);
+      const gy = -(g(h[k + M], k + M) - g(h[k - M], k - M)) / (2 * pxM);
+      const slopeT = Math.hypot(gx, gy);
       let pond = false;
       if (land && wet > 0 && WET_POND[wet] > 0 && ic === 0) {
         // small ponds / oxbows / thermokarst pools: ridged noise thresholded
-        const lo = lons[i + 1] * Math.PI / 180, la = lat * Math.PI / 180;
-        const cl = Math.cos(la);
-        const px = radiusM * cl * Math.cos(lo), py = radiusM * cl * Math.sin(lo), pz = radiusM * Math.sin(la);
         const wl = wet === 1 ? 2600 : wet === 6 ? 900 : 1500;
         if (wl > 5 * pxM) {
-          let v = perlin(px / wl + 11.3, py / wl + 5.1, pz / wl + 2.7) * 0.7 + perlin(px / (wl * 0.37) + 3.3, py / (wl * 0.37), pz / (wl * 0.37) + 9.1) * 0.3;
+          let v = perlin(wx / wl + 11.3, wy / wl + 5.1, wz / wl + 2.7) * 0.7 + perlin(wx / (wl * 0.37) + 3.3, wy / (wl * 0.37), wz / (wl * 0.37) + 9.1) * 0.3;
           pond = v > 0.42 - WET_POND[wet] * 1.1;
         }
       }
+      const sp = veg.vSp[k];
       if (inLake || pond) {
         land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];
+        if (inLake && sp === 10) lilies(wx, wy, wz, pxM, col);
       } else if (land && lm && ic === 0 && e < 900 && isLake(lm, lons[i + 1], lat, Math.max(pxM, 60))) {
-        land = false; col[0] = 128; col[1] = 216; col[2] = 236;      // ice-scoured lake
+        land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];      // ice-scoured lake
       } else if (land && lm && ic === 0 && wet === 0 && pfr[k0] < 0.02 && e > 2 && glacialPond(lm, lons[i + 1], lat, pxM)) {
         land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];  // kettle / tarn
-      } else if (ic === 1 || ic === 2) { col[0] = 250; col[1] = 251; col[2] = 252; }
-      else if (ic === 3 && !land) { col[0] = 236; col[1] = 243; col[2] = 247; }
-      else {
-        ramp(e, land ? LAND : SEA, col);
-        if (land) { // tundra / bare rock / snow from temperature (keep in sync with tiles.py land_tint)
-          const T = tmp[k0];
-          const k = 0.9 * Math.min(1, Math.max(0, (4 - T) / 10));
-          const hk = Math.min(1, Math.max(0, (e - 600) / 1400));
-          col[0] += (226 + (206 - 226) * hk - col[0]) * k;
-          col[1] += (230 + (202 - 230) * hk - col[1]) * k;
-          col[2] += (222 + (196 - 222) * hk - col[2]) * k;
-          const ks = Math.min(1, Math.max(0, (-6 - T) / 4)) * Math.min(1, Math.max(0, (e - 500) / 1000));
-          col[0] += (248 - col[0]) * ks; col[1] += (249 - col[1]) * ks; col[2] += (250 - col[2]) * ks;
-          if (wet > 0) {
-            const t = WET_TINT[wet];
-            col[0] += (t[0] - col[0]) * t[3]; col[1] += (t[1] - col[1]) * t[3]; col[2] += (t[2] - col[2]) * t[3];
+      } else if (ic === 1 || ic === 2) {
+        const t = 1 + 0.03 * perlin(wx / 3000, wy / 3000, wz / 3000);
+        col[0] = 240 * t; col[1] = 245 * t; col[2] = 250 * t;
+        if (sp === 8) iceBlades(wx, wy, wz, pxM, col);
+      }
+      else if (ic === 3 && !land) { col[0] = 226; col[1] = 236; col[2] = 242; }
+      else if (!land) {
+        seaColour(e, tmp[k0], sp, col);
+        if (sp === 2) coralTower(wx, wy, wz, pxM, col);
+        else if (sp === 12) kelp(wx, wy, wz, e, pxM, col);
+      } else {
+        vin.W = veg.vW[k]; vin.B = veg.vB[k]; vin.G = veg.vG[k]; vin.tw = veg.vTw[k]; vin.tc = veg.vTc[k];
+        soil[0] = veg.vS[k * 3]; soil[1] = veg.vS[k * 3 + 1]; soil[2] = veg.vS[k * 3 + 2];
+        vin.special = sp; vin.px = wx; vin.py = wy; vin.pz = wz;
+        vin.slope = slopeT; vin.valley = veg.vVal[k];
+        vin.shadeN = Math.max(-1, Math.min(1, -gy * hemi / 0.35));
+        vegPixel(vin, col);
+        if (wet > 0) {
+          const t = WET_TINT[wet];
+          col[0] += (t[0] - col[0]) * t[3]; col[1] += (t[1] - col[1]) * t[3]; col[2] += (t[2] - col[2]) * t[3];
+        }
+        // beaches: the lowest gentle shore strip is sand (gravel in cold country)
+        if (e < 3 && wet === 0 && slopeT < 0.12 && lk < -1e8) {
+          const bt = Math.min(1, Math.max(0, (3 - e) / 2.5)) * 0.8 * Math.min(1, Math.max(0, (60 - pxM) / 40));
+          if (bt > 0) {
+            const cold = Math.min(1, Math.max(0, (10 - vin.tw) / 8));
+            const S = [224 - 60 * cold, 212 - 50 * cold, 182 - 30 * cold];
+            for (let c = 0; c < 3; c++) col[c] += (S[c] - col[c]) * bt;
           }
-          if (pfr[k0] > 0.02) {
-            // salt pan: the lowest floor of an arid closed basin.  Lobed edge from warped
-            // noise; brilliant white crust inside, buff mud rim
-            const lo = lons[i + 1] * Math.PI / 180, la = lat * Math.PI / 180, cl = Math.cos(la);
-            const px = radiusM * cl * Math.cos(lo) / 1000, py = radiusM * cl * Math.sin(lo) / 1000, pz = radiusM * Math.sin(la) / 1000;
-            let nz = 0, f = 1 / 9, am = 0.6;
-            for (let o = 0; o < 4 && 1 / f > 2 * pxM / 1000; o++) { nz += am * perlin(px * f + 7.7 * o, py * f + 3.1, pz * f - 2.9 * o); f *= 2.4; am *= 0.5; }
-            const v = pfr[k0] + 0.45 * nz - 0.45;
-            if (v > 0) {
-              const core = Math.min(1, v / 0.25);
-              const S = [212 + 34 * core, 204 + 40 * core, 182 + 56 * core];
-              const a = Math.min(1, v / 0.06);
-              for (let c = 0; c < 3; c++) col[c] += (S[c] - col[c]) * a;
-            }
+        }
+        if (pfr[k0] > 0.02) {
+          // salt pan: the lowest floor of an arid closed basin.  Lobed edge from warped
+          // noise; brilliant white crust inside, buff mud rim
+          const px = wx / 1000, py = wy / 1000, pz = wz / 1000;
+          let nz = 0, f = 1 / 9, am = 0.6;
+          for (let o = 0; o < 4 && 1 / f > 2 * pxM / 1000; o++) { nz += am * perlin(px * f + 7.7 * o, py * f + 3.1, pz * f - 2.9 * o); f *= 2.4; am *= 0.5; }
+          const v = pfr[k0] + 0.45 * nz - 0.45;
+          if (v > 0) {
+            const core = Math.min(1, v / 0.25);
+            const S = [212 + 34 * core, 204 + 40 * core, 182 + 56 * core];
+            const a = Math.min(1, v / 0.06);
+            for (let c = 0; c < 3; c++) col[c] += (S[c] - col[c]) * a;
           }
         }
       }
       if (land) {
-        // lake shores: shade against the flat lake surface, not the drowned floor
-        const g = (v: number, kk: number) => Math.max(lake[kk] > -1e8 && v < lake[kk] ? lake[kk] : v, 0) * zf;
-        const gx = (g(h[k + 1], k + 1) - g(h[k - 1], k - 1)) / (2 * dx);
-        const gy = -(g(h[k + M], k + M) - g(h[k - M], k - M)) / (2 * pxM);
-        const slope = Math.atan(Math.hypot(gx, gy));
-        const aspect = Math.atan2(-gx, gy);
+        const gxz = gx * zf, gyz = gy * zf;
+        const slope = Math.atan(Math.hypot(gxz, gyz));
+        const aspect = Math.atan2(-gxz, gyz);
         const hs = Math.max(0, sAlt * Math.cos(slope) + cAlt * Math.sin(slope) * Math.cos(az - aspect));
         const dark = Math.max(0, sAlt - hs) / sAlt;
         const lite = Math.max(0, hs - sAlt) / (1 - sAlt);
-        col[0] = col[0] * (1 - 0.85 * dark) + 96 * 0.85 * dark;
-        col[1] = col[1] * (1 - 0.85 * dark) + 112 * 0.85 * dark;
-        col[2] = col[2] * (1 - 0.85 * dark) + 104 * 0.85 * dark;
-        for (let c = 0; c < 3; c++) col[c] += (255 - col[c]) * 0.35 * lite;
+        // keep in sync with tiles.py shade()
+        for (let c = 0; c < 3; c++) { col[c] *= 1 - 0.72 * dark; col[c] += (255 - col[c]) * 0.28 * lite; }
         // rivers on top (flat water, no shading): floodplain, islands, bars, water, white water
         if (riv) {
-          const f = riv.fp[k] * 0.55;
-          if (f > 0) for (let c = 0; c < 3; c++) col[c] += (FLOODPLAIN[c] - col[c]) * f;
-          if (riv.isl[k] > 0) for (let c = 0; c < 3; c++) col[c] += (ISLAND[c] - col[c]) * riv.isl[k] * 0.7;
-          if (riv.bar[k] > 0) for (let c = 0; c < 3; c++) col[c] += (BAR[c] - col[c]) * riv.bar[k];
+          const fpv = riv.fp[k], isl = riv.isl[k];
+          if (fpv > 0 || isl > 0) {
+            // riparian corridor: floodplain forest and meadow, greenest in dry country
+            vin.W = Math.max(veg.vW[k], 0.85); vin.B = 0; vin.G = 1; vin.valley = 1; vin.slope = 0;
+            vegPixel(vin, rc);
+            const dry = Math.min(1, Math.max(0, (0.75 - veg.vW[k]) / 0.5));
+            const a = Math.max(fpv * (0.25 + 0.6 * dry), isl * 0.85);
+            for (let c = 0; c < 3; c++) col[c] += (rc[c] - col[c]) * a;
+          }
+          if (riv.bar[k] > 0) for (let c = 0; c < 3; c++) col[c] += (0.5 * (BAR[c] + soil[c]) - col[c]) * riv.bar[k];
           if (riv.cov[k] > 0) {
             const a = riv.cov[k] * (riv.eph[k] ? 0.6 : 1);
             const wc2 = riv.eph[k] ? WATER_EPH : WATER;
             for (let c = 0; c < 3; c++) col[c] += (wc2[c] - col[c]) * a;
-            if (riv.foam[k] > 0) for (let c = 0; c < 3; c++) col[c] += (246 - col[c]) * riv.foam[k] * a * 0.8;
+            if (riv.foam[k] > 0) for (let c = 0; c < 3; c++) col[c] += (238 - col[c]) * riv.foam[k] * a * 0.8;
           }
         }
       }
@@ -689,6 +778,8 @@ self.onmessage = async (ev: MessageEvent) => {
     baseUrl = m.baseUrl; template = m.template; maxZ = m.maxZ; radiusM = m.radiusM;
     if (m.lakes) loadLakes(m.baseUrl + m.lakes);
     if (m.water) { waterSpec = m.water; waterHave = new Set(m.water.tiles); }
+    if (m.veg) { vegSpec = m.veg; vegHave = new Set(m.veg.tiles); }
+    initVeg(perlin);
     initRivers(m.baseUrl, m.rivers);
     return;
   }

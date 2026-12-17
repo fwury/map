@@ -40,6 +40,8 @@ export interface Manifest {
   /** 1-degree monthly climate: 12 x nlat x nlon temperature (0.1 C, sea level), then precipitation (mm) */
   /** Stage 6: lake-level/water-class tiles (z only) and river vector chunks */
   water?: { url: string; z: number; tiles: number[] } | null;
+  /** Stage 7: vegetation tiles (z only), url has {name} = veg-a / veg-b / veg-c */
+  veg?: { url: string; z: number; tiles: number[] } | null;
   rivers?: { url: string; chunkDeg: number; chunks: string[] } | null;
   features?: string | null;
   monthly?: { url: string; nlat: number; nlon: number; lapse_K_km: number } | null;

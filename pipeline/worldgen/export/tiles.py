@@ -50,8 +50,8 @@ def hillshade(elev, radius_km, azimuth=315.0, altitude=40.0, z=1.0):
     return np.clip(shade, 0, 1)
 
 
-WATER = np.array([128, 216, 236], np.uint8)            # lakes and rivers (= shallow sea)
-WATER_EPHEMERAL = (176, 214, 222)                      # dry-country wadis, drawn faint
+WATER = np.array([52, 104, 146], np.uint8)             # lakes and rivers (satellite v1)
+WATER_EPHEMERAL = (186, 172, 140)                      # dry-country wadis: pale sandy beds
 TUNDRA = np.array([226, 230, 222.0])   # cold lowland
 ROCK = np.array([206, 202, 196.0])     # bare ground above the tree line
 SNOW = np.array([248, 249, 250.0])     # perennial snow on cold high ground
@@ -77,21 +77,65 @@ def encode_ice_temp(ice, temp_c):
     return (ice.astype(np.uint8) * 64 + np.clip(np.round(temp_c + 40), 0, 63).astype(np.uint8)).astype(np.uint8)
 
 
-def render_relief(elev, land, radius_km, ice=None, z=7.0, temp=None):
-    """Terrain-style tint + slope shading, RGB uint8. ice: 0 none, 1 sheet, 2 glacier, 3 sea ice."""
-    col = np.where(land[..., None], _ramp(elev, LAND_STOPS), _ramp(elev, SEA_STOPS))
-    if temp is not None:   # cold land fades to pale tundra, so ice margins are not green-to-white jumps
-        col = np.where(land[..., None], land_tint(col, elev, temp), col)
+# "satellite v1" water: deep navy oceans, brighter shelves, turquoise in warm clear
+# shallows; lakes and rivers a clear mid blue
+SAT_SEA_STOPS = [
+    (0, (50, 112, 150)), (-20, (46, 106, 146)), (-120, (36, 90, 136)), (-600, (28, 74, 122)),
+    (-2500, (24, 62, 110)), (-6000, (19, 50, 96)), (-11000, (15, 40, 82)),
+]
+SAT_WATER = np.array([52, 104, 146], np.uint8)
+SAT_WATER_EPHEMERAL = (176, 164, 132)
+TURQ = np.array([64, 182, 196.0])
+
+
+def sea_colour(elev, temp, special=None):
+    col = _ramp(elev, SAT_SEA_STOPS)
+    if temp is not None:   # warm clear shallows: turquoise over sand and reef
+        k = (0.85 * np.clip((temp - 20.0) / 7.0, 0, 1) * np.exp(np.minimum(elev, 0) / 22.0))[..., None]
+        if special is not None:
+            k = np.maximum(k, (special == 2)[..., None] * 0.75 * np.exp(np.minimum(elev, 0) / 160.0)[..., None])
+        col = col * (1 - k) + TURQ * k
+    return col
+
+
+def shade(col, hs, flat):
+    """Relief shading shared with the deep-zoom renderer: shadowed slopes darken
+    (multiplicative, so dark forest stays dark), sunlit ones lighten a little."""
+    dark = np.clip(flat - hs, 0, 1) / flat
+    lite = np.clip(hs - flat, 0, 1) / (1 - flat)
+    col = col * (1 - 0.72 * dark[..., None])
+    return col + (255 - col) * (0.28 * lite[..., None])
+
+
+def render_relief(elev, land, radius_km, ice=None, z=7.0, temp=None, veg=None):
+    """Tint + slope shading, RGB uint8. ice: 0 none, 1 sheet, 2 glacier, 3 sea ice.
+    veg: Stage 7 fields (equirect) -> satellite-v1 look; otherwise the terrain palette."""
+    if veg is not None:
+        from . import veg as V
+        lc = np.empty(elev.shape + (3,), np.float32)
+        for r0 in range(0, elev.shape[0], 256):          # in row bands, to bound memory
+            sl = slice(r0, r0 + 256)
+            rip = veg.get("rip")
+            lc[sl] = V.land_colour(veg["W"][sl], veg["B"][sl], veg["G"][sl], veg["tw"][sl], veg["tc"][sl],
+                                   veg["soil_rgb"][sl], veg["special"][sl], None if rip is None else rip[sl])
+        col = np.where(land[..., None], lc, sea_colour(elev, temp, veg["special"]))
+    else:
+        col = np.where(land[..., None], _ramp(elev, LAND_STOPS), _ramp(elev, SEA_STOPS))
+        if temp is not None:   # cold land fades to pale tundra, so ice margins are not green-to-white jumps
+            col = np.where(land[..., None], land_tint(col, elev, temp), col)
     if ice is not None:
-        col = np.where((ice == 1)[..., None] | (ice == 2)[..., None], np.array([250, 251, 252.0]), col)
-        col = np.where((ice == 3)[..., None], np.array([236, 243, 247.0]), col)
+        col = np.where((ice == 1)[..., None] | (ice == 2)[..., None], np.array([244, 247, 250.0]), col)
+        col = np.where((ice == 3)[..., None], np.array([226, 236, 242.0]), col)
     hs = hillshade(np.where(land, elev, 0), radius_km, altitude=45.0, z=z)
     flat = np.sin(np.radians(45.0))
-    dark = np.clip(flat - hs, 0, 1) / flat          # shadowed slopes
-    lite = np.clip(hs - flat, 0, 1) / (1 - flat)     # sunlit slopes
-    shade_col = np.array([96, 112, 104.0])           # grey-green shadow tone
-    col = col * (1 - 0.85 * dark[..., None]) + shade_col * (0.85 * dark[..., None])
-    col = col + (255 - col) * (0.35 * lite[..., None])
+    if veg is not None:
+        col = shade(col, hs, flat)
+    else:
+        dark = np.clip(flat - hs, 0, 1) / flat          # shadowed slopes
+        lite = np.clip(hs - flat, 0, 1) / (1 - flat)     # sunlit slopes
+        shade_col = np.array([96, 112, 104.0])           # grey-green shadow tone
+        col = col * (1 - 0.85 * dark[..., None]) + shade_col * (0.85 * dark[..., None])
+        col = col + (255 - col) * (0.35 * lite[..., None])
     return np.clip(col, 0, 255).astype(np.uint8)
 
 

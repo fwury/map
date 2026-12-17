@@ -19,7 +19,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -62,7 +62,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (6, "Hydrology: rivers, lakes and wetlands")
+STAGE = (7, "Soils and biomes: vegetation, satellite look")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -334,12 +334,105 @@ def export_stage5(out, width, land, latest):
 REGIME_COLORS = {1: (25, 80, 200), 2: (20, 170, 170), 3: (230, 140, 40)}
 
 
+EXPORT_WARP_KM = 16.0     # amplitude scale of the export warp (rms displacement ~4 km)
+
+
+def smooth_t1(elev, ST):
+    """Soften the T1 land surface (sigma ~0.9 cells) so the 8-direction drainage grid
+    does not show as straight valley walls and beaded diagonals; the deep-zoom
+    synthesis adds the fine relief back.  Sea floor, coasts and lake shores keep
+    their exact heights."""
+    from scipy import ndimage as ndi
+    w = np.clip((elev - 20.0) / 200.0, 0, 1)
+    lp = ST / "s06" / "lake_level.npy"
+    if lp.exists():
+        st = np.zeros((3, 3, 3), bool); st[1] = ndi.generate_binary_structure(2, 1)   # within each face
+        near = ndi.binary_dilation(np.isfinite(np.load(lp)), structure=st, iterations=2)
+        w[near] = 0
+    out = elev.copy()
+    for f in range(6):
+        g = ndi.gaussian_filter(elev[f].astype(np.float32), 0.9, mode="nearest")
+        out[f] = elev[f] + (g - elev[f]) * w[f]
+    return out
+
+
 def load_rivers(S6):
     """River vectors as exported: smoothed courses, extended under lake water."""
     from .export import rivers as rv_mod
     rv = rv_mod.smooth_network(dict(np.load(S6 / "rivers.npz")))
+    # follow the export warp (see sphere.set_export_warp)
+    v = rv["verts"].astype(np.float64)
+    la, lo = sphere.unwarp_latlon(v[:, 1], v[:, 0])
+    v[:, 0] = lo; v[:, 1] = la
+    rv["verts"] = v.astype(rv["verts"].dtype)
     lt = sphere.cube_to_equirect_nearest(np.load(S6 / "lake_type.npy"), 8192)
     return rv_mod.extend_into_lakes(rv, (lt > 0) & (lt != 10))
+
+
+def load_veg_equirect(ST, width):
+    """Stage 7 vegetation fields resampled to the equirect master (None before Stage 7)."""
+    S7 = ST / "s07"
+    if not (S7 / "woody.npy").exists():
+        return None
+    eq = lambda nm: sphere.cube_to_equirect(np.load(S7 / f"{nm}.npy").astype(np.float32), width)
+    veg = {"W": eq("woody"), "B": eq("bare"), "G": eq("green"), "tw": eq("t_warm"), "tc": eq("t_cold"),
+           "rip": eq("riparian")}
+    sr = np.load(S7 / "soil_rgb.npy")
+    veg["soil_rgb"] = np.stack([sphere.cube_to_equirect(sr[..., c].astype(np.float32), width) for c in range(3)], -1)
+    del sr
+    veg["special"] = sphere.cube_to_equirect_nearest(np.load(S7 / "special.npy"), width)
+    return veg
+
+
+def export_vegetation(out, width, veg, ST):
+    """Stage 7: deep-zoom vegetation tiles (z = MAX_Z), biome / soil / tree-cover
+    overlays and inspect grids."""
+    from .stages.s07_biomes import BIOMES, BIOME_COLORS, SOILS, SOIL_COLORS
+    from .export import veg as V
+    S7 = ST / "s07"
+    layers, insp = [], {}
+    iw = 2048; f = width // iw
+    grid = {"width": iw, "height": iw // 2}
+    a, b, c = V.encode_tiles(veg["W"], veg["B"], veg["G"], veg["tw"], veg["tc"], veg["special"], veg["soil_rgb"])
+    zx = 2 ** MAX_Z; T = tiles.TILE
+    have = []
+    for y in range(zx):
+        for x in range(2 * zx):
+            sl = (slice(y * T, (y + 1) * T), slice(x * T, (x + 1) * T))
+            if not (a[sl].any() or b[sl][..., 2].any()):
+                continue
+            for nm, im in (("veg-a", a), ("veg-b", b), ("veg-c", c)):
+                pth = out / "tiles" / nm / str(MAX_Z) / str(x) / f"{y}.png"
+                pth.parent.mkdir(parents=True, exist_ok=True)
+                Image.fromarray(im[sl]).save(pth, optimize=True)
+            have.append(y * 2 * zx + x)
+    del a, b, c
+    for nm, names, cols, lid, title in (("biome", BIOMES, BIOME_COLORS, "biomes", "Biomes"),
+                                        ("soil", SOILS, SOIL_COLORS, "soils", "Soils")):
+        K = sphere.cube_to_equirect_nearest(np.load(S7 / f"{nm}.npy"), width)
+        rgba = np.zeros(K.shape + (4,), np.uint8)
+        rgba[..., :3] = np.array(cols, np.uint8)[K]
+        rgba[..., 3] = np.where(K > 0, 220, 0)
+        tiles.write_pyramid(rgba, out / "tiles" / lid, MAX_Z, fmt="png", resample=Image.NEAREST)
+        K[::f, ::f].astype(np.uint8).tofile(out / "inspect" / f"{nm}.u8")
+        layers.append({"id": lid, "name": title, "kind": "imagery", "url": f"tiles/{lid}/{{z}}/{{x}}/{{y}}.png",
+                       "maxZoom": MAX_Z, "show": False,
+                       "legend": [[n, "#%02x%02x%02x" % tuple(cols[i])] for i, n in enumerate(names)
+                                  if i and np.any(K[::4, ::4] == i)]})
+        insp[nm] = {"url": f"inspect/{nm}.u8", "type": "uint8", **grid, "label": title[:-1], "labels": names}
+        del K, rgba
+    tc = sphere.cube_to_equirect(np.load(S7 / "tree_cover.npy").astype(np.float32), width)
+    rgba = np.zeros(tc.shape + (4,), np.uint8)
+    rgba[..., 0] = 20; rgba[..., 1] = 110; rgba[..., 2] = 40
+    rgba[..., 3] = np.clip(tc * 0.9, 0, 255).astype(np.uint8)
+    tiles.write_pyramid(rgba, out / "tiles" / "treecover", MAX_Z, fmt="png")
+    np.clip(np.round(tc[::f, ::f] / 2.55), 0, 100).astype(np.uint8).tofile(out / "inspect" / "tree_cover.u8")
+    insp["tree_cover"] = {"url": "inspect/tree_cover.u8", "type": "uint8", **grid, "unit": "%", "label": "Tree cover"}
+    layers.append({"id": "treecover", "name": "Tree cover", "kind": "imagery", "url": "tiles/treecover/{z}/{x}/{y}.png",
+                   "maxZoom": MAX_Z, "show": False, "legend": [["0 %", "#ffffff"], ["100 %", "#146e28"]]})
+    del tc, rgba
+    man = {"veg": {"url": "tiles/{name}/{z}/{x}/{y}.png", "z": MAX_Z, "tiles": have}}
+    return layers, insp, man
 
 
 def make_river_overlay(radius_m, ST):
@@ -471,8 +564,15 @@ def export_hydrology(out, width, elev, land, radius_m, ST):
     del wt, v, LT, WL, lv
     # ---- river chunks + water features
     names = rv_mod.write_chunks(rv, out / "rivers")
-    shutil.copy(S6 / "features.json", out / "features.json")
-    shutil.copy(S6 / "lakes.json", out / "lakes.json")
+    for nm in ("features.json", "lakes.json"):           # point features follow the export warp
+        pts = json.loads((S6 / nm).read_text())
+        if nm == "features.json" and (ST / "s07" / "features.json").exists():
+            pts += json.loads((ST / "s07" / "features.json").read_text())
+        if pts:
+            la, lo = sphere.unwarp_latlon(np.array([p["lat"] for p in pts]), np.array([p["lon"] for p in pts]))
+            for p, a, b in zip(pts, la, lo):
+                p["lat"] = round(float(a), 4); p["lon"] = round(float(b), 4)
+        (out / nm).write_text(json.dumps(pts))
     man = {"rivers": {"url": "rivers/{c}.bin", "chunkDeg": rv_mod.CHUNK_DEG, "chunks": names},
            "water": {"url": "tiles/water/{z}/{x}/{y}.png", "z": MAX_Z, "tiles": nonempty},
            "features": "features.json"}
@@ -526,7 +626,8 @@ def export(out, planet):
             if (ST / st / name).exists():
                 return ST / st / name
         raise FileNotFoundError(name)
-    elev_c = np.load(latest("elevation.npy"))
+    elev_c = smooth_t1(np.load(latest("elevation.npy")), ST)
+    sphere.set_export_warp(EXPORT_WARP_KM, planet.radius_km, planet.seed + 91)
     width = tiles.TILE * 2 * 2**MAX_Z
     elev = sphere.cube_to_equirect(elev_c, width)
     land = elev > 0
@@ -551,7 +652,8 @@ def export(out, planet):
     if out.exists():
         shutil.rmtree(out)
     (out / "tiles").mkdir(parents=True)
-    relief = tiles.render_relief(elev_vis, land & ~lake_e, planet.radius_km, ice, temp=temp)
+    veg = load_veg_equirect(ST, width)
+    relief = tiles.render_relief(elev_vis, land & ~lake_e, planet.radius_km, ice, temp=temp, veg=veg)
     river_overlay = None
     if hyd:
         relief[lake_e & (ice == 0)] = tiles.WATER
@@ -601,6 +703,12 @@ def export(out, planet):
         climate_layers = hyd_layers + [l for l in climate_layers if l["id"] != "drainage"]
     climate_inspect.update(hyd_inspect)
     climate_inspect.update(s5_inspect)
+    veg_manifest = {}
+    if veg is not None:
+        veg_layers, veg_inspect, veg_manifest = export_vegetation(out, width, veg, ST)
+        climate_layers = veg_layers + climate_layers
+        climate_inspect.update(veg_inspect)
+        del veg
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
     iw = 2048
@@ -630,7 +738,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -678,6 +786,7 @@ def export(out, planet):
             **climate_inspect,
         },
         **hyd_manifest,
+        **veg_manifest,
         "monthly": ({"url": "inspect/monthly.i16", "nlat": 180, "nlon": 360, "lapse_K_km": 7.5}
                     if (out / "inspect" / "monthly.i16").exists() else None),
         "plates": "plates.json",
@@ -695,6 +804,7 @@ STAGE_MODULES = [
     ("erosion & coasts", s04_erosion),
     ("final climate", s05_climate),
     ("hydrology", s06_hydrology),
+    ("soils & biomes", s07_biomes),
 ]
 
 
@@ -702,7 +812,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path
@@ -716,7 +826,10 @@ def main():
         st = mod.run(args.cube_n)
         print(f"  done ({time.time()-t0:.1f}s)", {a: b for a, b in st.items() if not isinstance(b, (dict, list))})
     print("export")
-    m = export(Path(args.out), planet)
+    try:
+        m = export(Path(args.out), planet)
+    finally:
+        sphere.set_export_warp(0, 1, 0)
     print(f"done: build {m['build']} in {time.time()-t0:.1f}s -> {args.out}")
 
 

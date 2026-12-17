@@ -274,4 +274,4 @@ After **Stage 1**, locks let you freeze approved continents while others are sti
 
 - **D1 — Day length:** 25 Earth-hours, 3 circulation cells per hemisphere (Earth-like belts; Hadley cell edge ≈ 27°). *(decided)*
 - **D2 — Hosting:** public repository, GitHub Pages. *(decided)*
-- **D3 — `biomes-and-geography.md`:** deferred; natural fantasy biomes get placed when it arrives (needed by Stage 7). If it is lost to context compression, ask the author again.
+- **D3 — `biomes-and-geography.md`:** received; saved as `docs/lore/biomes-and-geography.md`. Part B (natural biomes) is placed in Stage 7; Part C (magical places) belongs to Stage 8.

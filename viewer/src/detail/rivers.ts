@@ -533,7 +533,9 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       impMax = Math.max(impMax, importance(L.q[k], L.a[k]));
       wMax = Math.max(wMax, width_m(L.q[k])); fpMax = Math.max(fpMax, L.fpw[k]);
     }
-    if (impMax < qv) continue;
+    // drawn at true scale (as on a satellite map): skip only lines whose channel and
+    // floodplain are both far below a pixel
+    if (wMax / pxM < 0.06 && fpMax * 1000 / pxM < 1) continue;
     const isDist = (L.flags & F_DISTRIB) !== 0, isDistL = isDist;
     const eph = (L.flags & F_EPHEMERAL) !== 0;
     const estu = (L.flags & F_ESTUARY) !== 0;
@@ -685,7 +687,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
         // floodplain belt follows the meander-belt centre, width varying along the river
         if (i % bstride === 0 || i === nSeg) {
           const q = lerp(L.q, k, t);
-          if (importance(q, lerp(L.a, k, t)) >= qv) {
+          if (width_m(q) / pxM >= 0.06 || lerp(L.fpw, k, t) * 1000 >= pxM) {
             const fpw = lerp(L.fpw, k, t) * 1000, br = lerp(L.br, k, t);
             const lamv = 11 * wq * Math.max(0.3, 1 - Math.pow(th / 125, 2) * 0.7);
             const beltM = (eph || isDist ? 0 : 0.5 * lamv * Math.pow(th / 110, 1.2)) + wq * (1 + 3.2 * br) * 0.6;
@@ -943,12 +945,12 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
   // pass 1: thin lines for unresolved reaches; nearest-centreline frame for resolved ones
   for (let k = 0; k < pts.length - 1; k++) {
     const A = pts[k], B = pts[k + 1];
-    if (A.imp < qv && B.imp < qv) continue;
+    if (Math.max(A.w, B.w) / pxM < 0.06) continue;
     const resolved = A.w / pxM > 1.6;
     if (!resolved && eph && ((A.s / dashLen) % 1 + 1) % 1 > 0.62) continue;
     const ax = toPx(A.x), ay = toPy(A.y), bx = toPx(B.x), by = toPy(B.y);
     const belt = Math.max(A.w, B.w) * (1 + 3.2 * Math.max(A.br, B.br));
-    const wpxLine = Math.max(A.w / pxM, Math.min(1.35, Math.max(0.7, 0.8 + 0.12 * Math.log2(Math.max(A.imp, 1e-9) / qv))));
+    const wpxLine = A.w / pxM;           // true width: sub-pixel channels fade instead of being widened
     const hwB = resolved ? 0.5 * Math.max(eph || A.br > 0.25 ? belt : Math.max(A.w, B.w) * 1.05, A.w) / pxM : 0.5 * wpxLine;
     const RR = hwB + 1.5;
     const x0 = Math.max(0, Math.floor(Math.min(ax, bx) - RR)), x1 = Math.min(M - 1, Math.ceil(Math.max(ax, bx) + RR));
@@ -965,8 +967,8 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
         if (d > RR) continue;
         const o = j * M + i;
         if (!resolved) {
-          if (d < hwB + 1 && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01(d - hwB));
-          const c = clamp01(0.5 * wpxLine + 0.5 - d);
+          if (wpxLine > 0.5 && d < hwB + 1 && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01(d - hwB));
+          const c = wpxLine >= 1 ? clamp01(0.5 * wpxLine + 0.5 - d) : wpxLine * clamp01(1 - d);
           if (c > R.cov[o]) { R.cov[o] = c; R.eph[o] = eph ? 1 : 0; }
           continue;
         }
