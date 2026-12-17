@@ -137,6 +137,32 @@ async function main() {
     fs.show = false;
     viewer.dataSources.add(fs);
     const feats: any[] = await (await fetch(DATA + manifest.features)).json();
+    // Stage 8: magical places get their own toggle
+    const magic = feats.filter((f) => f.kind === "magic");
+    if (magic.length) {
+      const ms = new CustomDataSource("magic-places");
+      ms.show = false;
+      viewer.dataSources.add(ms);
+      for (const f of magic) {
+        const bits = [f.label];
+        if (f.km2) bits.push(`${Number(f.km2).toLocaleString()} km²`);
+        ms.entities.add({
+          position: Cartesian3.fromDegrees(f.lon, f.lat),
+          point: { pixelSize: 8, color: Color.fromCssColorString(f.color || "#c060ff"), outlineColor: Color.BLACK, outlineWidth: 1.5,
+                   disableDepthTestDistance: Number.POSITIVE_INFINITY },
+          label: { text: bits.join(" · "), font: "italic 11px system-ui, sans-serif", fillColor: Color.fromCssColorString("#f3e6ff"),
+                   outlineColor: Color.BLACK, outlineWidth: 3, style: LabelStyle.FILL_AND_OUTLINE,
+                   pixelOffset: new Cartesian2(0, -12), distanceDisplayCondition: new DistanceDisplayCondition(0, 2.5e6),
+                   disableDepthTestDistance: Number.POSITIVE_INFINITY },
+        });
+      }
+      const mrow = document.createElement("div");
+      mrow.className = "layer";
+      mrow.innerHTML = `<label><input type="checkbox"/> Magical places (labels)</label>`;
+      const mcb = mrow.querySelector("input")!;
+      mcb.addEventListener("change", () => { ms.show = mcb.checked; scene.requestRender(); });
+      layerBox.appendChild(mrow);
+    }
     for (const f of feats) {
       const k = KIND[f.kind];
       if (!k) continue;

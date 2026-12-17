@@ -41,7 +41,7 @@ export interface Manifest {
   /** Stage 6: lake-level/water-class tiles (z only) and river vector chunks */
   water?: { url: string; z: number; tiles: number[] } | null;
   /** Stage 7: vegetation tiles (z only), url has {name} = veg-a / veg-b / veg-c */
-  veg?: { url: string; z: number; tiles: number[] } | null;
+  veg?: { url: string; z: number; tiles: number[]; powers?: any } | null;
   rivers?: { url: string; chunkDeg: number; chunks: string[] } | null;
   features?: string | null;
   monthly?: { url: string; nlat: number; nlon: number; lapse_K_km: number } | null;

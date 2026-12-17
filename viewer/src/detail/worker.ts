@@ -12,13 +12,14 @@
  */
 
 import { initRivers, rasterRivers } from "./rivers";
-import { initVeg, vegPixel, seaColour, coralTower, kelp, lilies, iceBlades, type VegIn } from "./veg";
+import { initVeg, vegPixel, seaColour, coralTower, kelp, lilies, iceBlades, tidalFlat, heapedSea, stormCloud, type VegIn, type Storm } from "./veg";
 
 const TILE = 256;
 let baseUrl = "";
 let template = "";
 let maxZ = 4;
 let radiusM = 7_645_000;
+let storm: Storm | null = null;      // Stage 8 Standing Storm
 
 // ----------------------------------------------------- glacial lake districts
 type LakeMap = { w: number; h: number; d: Uint8Array; d2: Uint8Array; d3: Uint8Array };
@@ -669,6 +670,9 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
       if (inLake || pond) {
         land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];
         if (inLake && sp === 10) lilies(wx, wy, wz, pxM, col);
+        else if (inLake && sp === 24) {          // stillwater lake: a perfect mirror of the sky
+          col[0] = 150; col[1] = 182; col[2] = 206;
+        }
       } else if (land && lm && ic === 0 && e < 900 && isLake(lm, lons[i + 1], lat, Math.max(pxM, 60))) {
         land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];      // ice-scoured lake
       } else if (land && lm && ic === 0 && wet === 0 && pfr[k0] < 0.02 && e > 2 && glacialPond(lm, lons[i + 1], lat, pxM)) {
@@ -683,6 +687,8 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         seaColour(e, tmp[k0], sp, col);
         if (sp === 2) coralTower(wx, wy, wz, pxM, col);
         else if (sp === 12) kelp(wx, wy, wz, e, pxM, col);
+        else if (sp === 37) tidalFlat(wx, wy, wz, e, pxM, col);
+        else if (sp === 39) heapedSea(wx, wy, wz, pxM, col);
       } else {
         vin.W = veg.vW[k]; vin.B = veg.vB[k]; vin.G = veg.vG[k]; vin.tw = veg.vTw[k]; vin.tc = veg.vTc[k];
         soil[0] = veg.vS[k * 3]; soil[1] = veg.vS[k * 3 + 1]; soil[2] = veg.vS[k * 3 + 2];
@@ -747,6 +753,10 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
           }
         }
       }
+      if (storm) {
+        const a = stormCloud(storm, wx, wy, wz, radiusM, pxM);
+        if (a > 0) for (let c = 0; c < 3; c++) col[c] += ([244, 245, 247][c] - col[c]) * a;
+      }
       void e;
       const o = (j * TILE + i) * 4;
       img[o] = col[0]; img[o + 1] = col[1]; img[o + 2] = col[2]; img[o + 3] = 255;
@@ -779,6 +789,16 @@ self.onmessage = async (ev: MessageEvent) => {
     if (m.lakes) loadLakes(m.baseUrl + m.lakes);
     if (m.water) { waterSpec = m.water; waterHave = new Set(m.water.tiles); }
     if (m.veg) { vegSpec = m.veg; vegHave = new Set(m.veg.tiles); }
+    const ps = m.veg?.powers?.storm;
+    if (ps) {
+      const la = ps.lat * Math.PI / 180, lo = ps.lon * Math.PI / 180;
+      storm = {
+        cx: [Math.cos(la) * Math.cos(lo), Math.cos(la) * Math.sin(lo), Math.sin(la)],
+        e: [-Math.sin(lo), Math.cos(lo), 0],
+        n: [-Math.sin(la) * Math.cos(lo), -Math.sin(la) * Math.sin(lo), Math.cos(la)],
+        r: ps.r_km, eye: ps.eye_km, sgn: ps.south ? -1 : 1,
+      };
+    }
     initVeg(perlin);
     initRivers(m.baseUrl, m.rivers);
     return;

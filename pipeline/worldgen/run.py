@@ -19,7 +19,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -62,7 +62,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (7, "Soils and biomes: vegetation, satellite look")
+STAGE = (8, "Substrate, mana and the magical places")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -374,13 +374,15 @@ def load_veg_equirect(ST, width):
     S7 = ST / "s07"
     if not (S7 / "woody.npy").exists():
         return None
-    eq = lambda nm: sphere.cube_to_equirect(np.load(S7 / f"{nm}.npy").astype(np.float32), width)
+    S8 = ST / "s08"
+    src = lambda nm: (S8 if (S8 / f"{nm}.npy").exists() else S7) / f"{nm}.npy"   # Stage 8 overrides
+    eq = lambda nm: sphere.cube_to_equirect(np.load(src(nm)).astype(np.float32), width)
     veg = {"W": eq("woody"), "B": eq("bare"), "G": eq("green"), "tw": eq("t_warm"), "tc": eq("t_cold"),
            "rip": eq("riparian")}
-    sr = np.load(S7 / "soil_rgb.npy")
+    sr = np.load(src("soil_rgb"))
     veg["soil_rgb"] = np.stack([sphere.cube_to_equirect(sr[..., c].astype(np.float32), width) for c in range(3)], -1)
     del sr
-    veg["special"] = sphere.cube_to_equirect_nearest(np.load(S7 / "special.npy"), width)
+    veg["special"] = sphere.cube_to_equirect_nearest(np.load(src("special")), width)
     return veg
 
 
@@ -433,6 +435,115 @@ def export_vegetation(out, width, veg, ST):
     del tc, rgba
     man = {"veg": {"url": "tiles/{name}/{z}/{x}/{y}.png", "z": MAX_Z, "tiles": have}}
     return layers, insp, man
+
+
+def export_magic(out, width, ST, land):
+    """Stage 8 overlays and inspect grids: substrate density, mana (with its flows),
+    conditions, magical places, tidal range, eclipse frequency and tracks."""
+    from .stages.s08_magic import MAGIC, MAGIC_COLORS, CONDITIONS, CONDITION_COLORS
+    S8 = ST / "s08"
+    layers, insp = [], {}
+    iw = 2048; f = width // iw
+    grid = {"width": iw, "height": iw // 2}
+    eq = lambda nm: sphere.cube_to_equirect(np.load(S8 / f"{nm}.npy").astype(np.float32), width)
+    eqn = lambda nm: sphere.cube_to_equirect_nearest(np.load(S8 / f"{nm}.npy"), width)
+
+    def ramp_layer(lid, title, v, stops, alpha, legend, unit=None, scale=1.0, land_only=True):
+        rgba = np.zeros(v.shape + (4,), np.uint8)
+        rgba[..., :3] = _ramp(np.clip(v, 0, 1), stops)
+        rgba[..., 3] = np.where(land, alpha, 0 if land_only else alpha)
+        tiles.write_pyramid(rgba, out / "tiles" / lid, MAX_Z, fmt="png")
+        layers.append({"id": lid, "name": title, "kind": "imagery", "url": f"tiles/{lid}/{{z}}/{{x}}/{{y}}.png",
+                       "maxZoom": MAX_Z, "show": False, "legend": legend})
+
+    SUB_STOPS = [(0.0, (250, 236, 200)), (0.3, (230, 170, 120)), (0.6, (150, 90, 160)), (1.0, (50, 20, 100))]
+    S = eq("substrate") / 255
+    ramp_layer("substrate", "Substrate density", S, SUB_STOPS, 215,
+               [["thin (young, broken)", "#faecc8"], ["", "#e6aa78"], ["", "#965aa0"], ["dense (old, stable)", "#321464"]],
+               land_only=False)
+    np.clip(np.round(S[::f, ::f] * 100), 0, 100).astype(np.uint8).tofile(out / "inspect" / "substrate.u8")
+    insp["substrate"] = {"url": "inspect/substrate.u8", "type": "uint8", **grid, "unit": "%", "label": "Substrate density"}
+    del S
+    MANA_STOPS = [(0.0, (16, 14, 40)), (0.35, (40, 70, 130)), (0.65, (60, 170, 190)), (1.0, (200, 255, 230))]
+    M = eq("mana") / 255
+    rgba = np.zeros(M.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(np.clip(M, 0, 1), MANA_STOPS)
+    rgba[..., 3] = np.where(land, 225, 0)
+    F = eq("mana_flux")
+    thr = np.percentile(F[land], [96.5, 99.3])
+    fl = np.clip((F - thr[0]) / (thr[1] - thr[0]), 0, 1) * land
+    rgba[..., :3] = (rgba[..., :3] * (1 - fl[..., None] * 0.8) + np.array([255, 250, 220]) * fl[..., None] * 0.8).astype(np.uint8)
+    tiles.write_pyramid(rgba, out / "tiles" / "mana", MAX_Z, fmt="png")
+    layers.append({"id": "mana", "name": "Mana (density and flows)", "kind": "imagery", "url": "tiles/mana/{z}/{x}/{y}.png",
+                   "maxZoom": MAX_Z, "show": False,
+                   "legend": [["drained", "#100e28"], ["", "#284682"], ["", "#3caabe"], ["pooled", "#c8ffe6"],
+                              ["mana flows", "#fffadc"]]})
+    np.clip(np.round(M[::f, ::f] * 100), 0, 100).astype(np.uint8).tofile(out / "inspect" / "mana.u8")
+    insp["mana"] = {"url": "inspect/mana.u8", "type": "uint8", **grid, "unit": "%", "label": "Mana (relative)"}
+    del M, F, fl, rgba
+    for nm, lid, title, names, cols, alpha in (
+            ("conditions", "conditions", "Mana conditions", CONDITIONS, CONDITION_COLORS, 190),
+            ("magic", "magic", "Magical places", None, None, 235)):
+        K = eqn(nm)
+        if names is None:
+            names = ["none"] + [""] * 255
+            cols = [(0, 0, 0)] * 256
+            for k, v in MAGIC.items():
+                names[k] = v; cols[k] = MAGIC_COLORS[k]
+            # place outlines read better than flat fills at small sizes
+            from scipy import ndimage as ndi
+            edge = (K > 0) & (ndi.minimum_filter(K, 3) != ndi.maximum_filter(K, 3))
+        else:
+            edge = None
+        rgba = np.zeros(K.shape + (4,), np.uint8)
+        rgba[..., :3] = np.array(cols, np.uint8)[K]
+        rgba[..., 3] = np.where(K > 0, alpha, 0)
+        if edge is not None:
+            rgba[edge, :3] = (rgba[edge, :3] * 0.4).astype(np.uint8); rgba[edge, 3] = 255
+        tiles.write_pyramid(rgba, out / "tiles" / lid, MAX_Z, fmt="png", resample=Image.NEAREST)
+        ndi_max = __import__("scipy.ndimage", fromlist=["x"]).maximum_filter
+        ndi_max(K, size=f)[::f, ::f].astype(np.uint8).tofile(out / "inspect" / f"{nm}.u8")
+        present = set(np.unique(K[::2, ::2]).tolist())
+        layers.append({"id": lid, "name": title, "kind": "imagery", "url": f"tiles/{lid}/{{z}}/{{x}}/{{y}}.png",
+                       "maxZoom": MAX_Z, "show": False,
+                       "legend": [[names[i], "#%02x%02x%02x" % tuple(cols[i])] for i in range(1, len(names))
+                                  if names[i] and i in present]})
+        insp[nm] = {"url": f"inspect/{nm}.u8", "type": "uint8", **grid, "label": title, "labels": names}
+        del K, rgba
+    TIDE_STOPS = [(0.0, (230, 240, 250)), (0.25, (120, 190, 230)), (0.55, (60, 90, 200)), (1.0, (150, 20, 120))]
+    tr = eq("tide_range")
+    from scipy import ndimage as ndi
+    trd = ndi.maximum_filter(tr, size=9)                 # a coastal band, visible at the overview
+    rgba = np.zeros(tr.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(np.clip(trd / 18.0, 0, 1), TIDE_STOPS)
+    rgba[..., 3] = np.where((trd > 0) & ~land, 230, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "tides", MAX_Z, fmt="png")
+    layers.append({"id": "tides", "name": "Spring tidal range (coasts)", "kind": "imagery",
+                   "url": "tiles/tides/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[f"{v} m", "#%02x%02x%02x" % tuple(_ramp(np.array([v / 18.0]), TIDE_STOPS)[0])]
+                              for v in (1, 4, 8, 12, 18)]})
+    ndi.maximum_filter(np.clip(np.round(trd * 10), 0, 255), size=f)[::f, ::f].astype(np.uint8).tofile(
+        out / "inspect" / "tide_range.u8")
+    insp["tide_range"] = {"url": "inspect/tide_range.u8", "type": "uint8", **grid, "label": "Spring tidal range",
+                          "unit": "dm"}
+    del tr, trd, rgba
+    ec = eq("eclipse")
+    belt = eqn("eclipse_belt")
+    ECL_STOPS = [(0.0, (255, 255, 255)), (0.5, (250, 200, 90)), (1.0, (120, 30, 20))]
+    rgba = np.zeros(ec.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(np.clip(ec / 3.5, 0, 1), ECL_STOPS)
+    rgba[..., 3] = 120
+    rgba[belt > 0] = (30, 10, 40, 235)
+    tiles.write_pyramid(rgba, out / "tiles" / "eclipses", MAX_Z, fmt="png")
+    layers.append({"id": "eclipses", "name": "Eclipse frequency and Eclipse Tracks", "kind": "imagery",
+                   "url": "tiles/eclipses/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["0 / century", "#ffffff"], ["~2", "#fac85a"], ["3.5+", "#781e14"],
+                              ["Eclipse Track", "#1e0a28"]]})
+    np.clip(np.round(ec[::f, ::f] * 10), 0, 255).astype(np.uint8).tofile(out / "inspect" / "eclipse.u8")
+    insp["eclipse"] = {"url": "inspect/eclipse.u8", "type": "uint8", **grid,
+                       "label": "Central eclipses per 10 centuries"}
+    del ec, belt, rgba
+    return layers, insp
 
 
 def make_river_overlay(radius_m, ST):
@@ -566,8 +677,10 @@ def export_hydrology(out, width, elev, land, radius_m, ST):
     names = rv_mod.write_chunks(rv, out / "rivers")
     for nm in ("features.json", "lakes.json"):           # point features follow the export warp
         pts = json.loads((S6 / nm).read_text())
-        if nm == "features.json" and (ST / "s07" / "features.json").exists():
-            pts += json.loads((ST / "s07" / "features.json").read_text())
+        if nm == "features.json":
+            for st in ("s07", "s08"):
+                if (ST / st / "features.json").exists():
+                    pts += json.loads((ST / st / "features.json").read_text())
         if pts:
             la, lo = sphere.unwarp_latlon(np.array([p["lat"] for p in pts]), np.array([p["lon"] for p in pts]))
             for p, a, b in zip(pts, la, lo):
@@ -626,7 +739,10 @@ def export(out, planet):
             if (ST / st / name).exists():
                 return ST / st / name
         raise FileNotFoundError(name)
-    elev_c = smooth_t1(np.load(latest("elevation.npy")), ST)
+    elev_c = np.load(latest("elevation.npy"))
+    if (ST / "s08" / "elev_delta.npy").exists():                   # Wandering Massif
+        elev_c = elev_c + np.load(ST / "s08" / "elev_delta.npy")
+    elev_c = smooth_t1(elev_c, ST)
     sphere.set_export_warp(EXPORT_WARP_KM, planet.radius_km, planet.seed + 91)
     width = tiles.TILE * 2 * 2**MAX_Z
     elev = sphere.cube_to_equirect(elev_c, width)
@@ -657,6 +773,10 @@ def export(out, planet):
     river_overlay = None
     if hyd:
         relief[lake_e & (ice == 0)] = tiles.WATER
+    powers = json.loads((ST / "s08" / "powers.json").read_text()) if (ST / "s08" / "powers.json").exists() else {}
+    if "storm" in powers:
+        tiles.draw_storm(relief, powers["storm"], planet.radius_km)
+    if hyd:
         river_overlay = make_river_overlay(planet.radius_km * 1000, ST)
     tiles.write_pyramid(relief, out / "tiles" / "relief", MAX_Z, fmt="jpg", overlay=river_overlay)
     del relief, elev_vis
@@ -709,6 +829,11 @@ def export(out, planet):
         climate_layers = veg_layers + climate_layers
         climate_inspect.update(veg_inspect)
         del veg
+    if (ST / "s08" / "magic.npy").exists():
+        mg_layers, mg_inspect = export_magic(out, width, ST, land)
+        climate_layers = mg_layers + climate_layers
+        climate_inspect.update(mg_inspect)
+        veg_manifest.setdefault("veg", {})["powers"] = powers
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
     iw = 2048
@@ -738,7 +863,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -805,6 +930,7 @@ STAGE_MODULES = [
     ("final climate", s05_climate),
     ("hydrology", s06_hydrology),
     ("soils & biomes", s07_biomes),
+    ("substrate, mana & magical places", s08_magic),
 ]
 
 
@@ -812,7 +938,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path

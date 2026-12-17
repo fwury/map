@@ -307,3 +307,42 @@ def cube_edt(mask, pad=16):
         m[pad:-pad, pad:-pad] = mask[f]
         out[f] = ndi.distance_transform_edt(~m)[pad:-pad, pad:-pad]
     return out
+
+
+_PADCACHE = {}
+
+
+def _pad_index(n, pad):
+    """Per face (ff, iy, ix) of a face padded by `pad` cells with its neighbours."""
+    key = (n, pad)
+    if key not in _PADCACHE:
+        c = (np.arange(-pad, n + pad) + 0.5) / n * 2 - 1
+        a, b = np.meshgrid(c, c)
+        idx = []
+        for f in range(6):
+            ff, aa, bb = xyz_to_face_ab(face_ab_to_xyz(f, a, b))
+            ix = np.clip(np.floor((aa + 1) / 2 * n), 0, n - 1).astype(np.int16)
+            iy = np.clip(np.floor((bb + 1) / 2 * n), 0, n - 1).astype(np.int16)
+            idx.append((ff.astype(np.int8), iy, ix))
+        _PADCACHE.clear()
+        _PADCACHE[key] = idx
+    return _PADCACHE[key]
+
+
+def cube_filter(field, fn, pad):
+    """Apply a 2-D image filter `fn` to each face padded across the seams (no seam
+    artefacts for filters reaching up to `pad` cells)."""
+    field = np.asarray(field)
+    n = field.shape[1]
+    out = np.empty(field.shape, np.result_type(field.dtype, np.float32) if field.dtype.kind == "f" else field.dtype)
+    for f, (ff, iy, ix) in enumerate(_pad_index(n, pad)):
+        m = field[ff, iy, ix]
+        out[f] = fn(m)[pad:-pad, pad:-pad]
+    return out
+
+
+def cube_blur(field, sigma):
+    """Gaussian blur (sigma in cells) across face seams."""
+    from scipy import ndimage as ndi
+    pad = int(np.ceil(3 * sigma)) + 1
+    return cube_filter(np.asarray(field, np.float32), lambda m: ndi.gaussian_filter(m, sigma), pad)

@@ -71,7 +71,28 @@ LINEAGE = {
     4: ((72, 46, 104), (98, 74, 124), (128, 106, 148), 0.6),    # violetleaf
     5: ((166, 136, 46), (172, 148, 70), (196, 172, 92), 0.6),   # goldleaf
     6: ((128, 62, 34), (148, 88, 56), (160, 112, 82), 0.5),     # rustleaf
+    # Stage 8 magical places (s08_magic.MAGIC): canopy, shrub, herb colour, herb share
+    20: ((22, 96, 52), (40, 110, 60), (70, 150, 70), 0.5),       # giant-growth basin: saturated emerald
+    21: ((52, 64, 40), (80, 70, 46), (110, 92, 60), 0.6),        # unrotting forest: dark, litter-brown
+    23: ((110, 130, 110), (150, 160, 140), (176, 190, 170), 0.8),  # witness meadow: silvery
+    25: ((110, 160, 40), (140, 170, 50), (170, 196, 60), 0.7),   # hurried valley: vivid yellow-green
+    27: ((60, 104, 100), (120, 70, 112), (120, 130, 90), 0.6),   # mixing fen (mosaic in the deep zoom)
+    28: ((120, 124, 96), (150, 146, 120), (196, 190, 164), 0.6),  # fade country: pale, dusty
+    29: ((150, 156, 130), (170, 170, 150), (200, 200, 180), 0.7),  # mana sink: bleached
+    30: ((92, 98, 74), (120, 116, 96), (160, 160, 120), 0.4),    # hollowed upland: dead giants
+    31: ((150, 96, 44), (150, 110, 60), (150, 150, 80), 0.3),    # battery wood: amber-copper crowns
+    33: ((70, 20, 30), (96, 52, 56), (176, 162, 158), 0.7),      # night-pool: dark red and pale
+    34: ((24, 22, 26), (38, 34, 38), (54, 48, 50), 0.85),        # blackleaf scorch: black foliage
+    35: ((60, 110, 70), (150, 70, 120), (196, 100, 150), 0.7),   # mana-tide flats: magenta blooms
+    36: ((30, 80, 56), (40, 90, 60), (90, 120, 80), 0.3),        # drowned tide-forest
+    41: ((34, 70, 74), (50, 80, 80), (80, 110, 90), 0.3),        # turning wood: blue-green
+    42: ((110, 120, 50), (130, 140, 60), (150, 160, 70), 0.6),   # fever marsh: sickly yellow-green
+    44: ((196, 96, 34), (180, 110, 50), (190, 150, 70), 0.4),    # halted season (autumn)
+    46: ((60, 110, 60), (90, 130, 70), (110, 170, 80), 0.7),     # sky-meadow isles
+    48: ((90, 170, 70), (130, 190, 80), (170, 220, 90), 0.8),    # bright spring: luminous green
 }
+DUSK = {33: 0.55}                                                # permanent dusk: darken
+ALWAYS_SNOW = 45                                                 # halted season (late winter)
 
 
 def lerp(a, b, t):
@@ -114,7 +135,10 @@ def land_colour(W, B, G, tw, tc, soil_c, special, riparian=None):
     cc, sc, hc, bc = colours(G, tw, tc, soil_c, special, fr)
     col = (cc * fr["tree"][..., None] + sc * fr["shrub"][..., None] + hc * fr["herb"][..., None]
            + bc * fr["bare"][..., None])
-    snow = smooth(tw, 2.0, -2.0)
+    special = np.asarray(special)
+    for code, k in DUSK.items():
+        col = np.where((special == code)[..., None], col * k, col)
+    snow = np.maximum(smooth(tw, 2.0, -2.0), 0.85 * (special == ALWAYS_SNOW))
     return lerp(col, SNOW, snow)
 
 

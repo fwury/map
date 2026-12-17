@@ -52,7 +52,28 @@ const LINEAGE: Record<number, [number[], number[], number[], number]> = {
   4: [[72, 46, 104], [98, 74, 124], [128, 106, 148], 0.6],    // violetleaf
   5: [[166, 136, 46], [172, 148, 70], [196, 172, 92], 0.6],   // goldleaf
   6: [[128, 62, 34], [148, 88, 56], [160, 112, 82], 0.5],     // rustleaf
+  // Stage 8 magical places (keep in sync with export/veg.py LINEAGE)
+  20: [[22, 96, 52], [40, 110, 60], [70, 150, 70], 0.5],       // giant-growth basin
+  21: [[52, 64, 40], [80, 70, 46], [110, 92, 60], 0.6],        // unrotting forest
+  23: [[110, 130, 110], [150, 160, 140], [176, 190, 170], 0.8],  // witness meadow
+  25: [[110, 160, 40], [140, 170, 50], [170, 196, 60], 0.7],   // hurried valley
+  27: [[60, 104, 100], [120, 70, 112], [120, 130, 90], 0.6],   // mixing fen
+  28: [[120, 124, 96], [150, 146, 120], [196, 190, 164], 0.6],  // fade country
+  29: [[150, 156, 130], [170, 170, 150], [200, 200, 180], 0.7],  // mana sink
+  30: [[92, 98, 74], [120, 116, 96], [160, 160, 120], 0.4],    // hollowed upland
+  31: [[150, 96, 44], [150, 110, 60], [150, 150, 80], 0.3],    // battery wood
+  33: [[70, 20, 30], [96, 52, 56], [176, 162, 158], 0.7],      // night-pool
+  34: [[24, 22, 26], [38, 34, 38], [54, 48, 50], 0.85],        // blackleaf scorch
+  35: [[60, 110, 70], [150, 70, 120], [196, 100, 150], 0.7],   // mana-tide flats
+  36: [[30, 80, 56], [40, 90, 60], [90, 120, 80], 0.3],        // drowned tide-forest
+  41: [[34, 70, 74], [50, 80, 80], [80, 110, 90], 0.3],        // turning wood
+  42: [[110, 120, 50], [130, 140, 60], [150, 160, 70], 0.6],   // fever marsh
+  44: [[196, 96, 34], [180, 110, 50], [190, 150, 70], 0.4],    // halted season (autumn)
+  46: [[60, 110, 60], [90, 130, 70], [110, 170, 80], 0.7],     // sky-meadow isles
+  48: [[90, 170, 70], [130, 190, 80], [170, 220, 90], 0.8],    // bright spring
 };
+const DUSK: Record<number, number> = { 33: 0.55 };
+const ALWAYS_SNOW = 45;
 export type Cols = { c: number[]; s: number[]; h: number[]; b: number[] };
 export const newCols = (): Cols => ({ c: [0, 0, 0], s: [0, 0, 0], h: [0, 0, 0], b: [0, 0, 0] });
 
@@ -213,11 +234,34 @@ export function vegPixel(v: VegIn, out: number[]) {
     const f1 = Math.abs(pn(px / 900 + 1.1, py / 90 - 2.3, pz / 400 + 5.5));
     tB *= 1 - 0.3 * sm(f1, 0.0, 0.12) * det + 0.15 * det;
   }
+  if (v.special === 34 && det > 0) {
+    // blackleaf scorch: a mosaic of burns of different ages: fresh ash, rust-brown
+    // char, and black regrowth
+    const q = pn(px / 2200 - 3.1, py / 2200 + 0.4, pz / 2200 + 6.6) * 0.65 + pn(px / 600 + 2.2, py / 600, pz / 600 - 1.4) * 0.35;
+    const ash = sm(q, 0.18, 0.3) * det;
+    const rust = sm(q, -0.35, -0.22) * det;
+    bare += (1 - bare) * ash * 0.7; tree *= 1 - ash * 0.8; shrub *= 1 - ash * 0.6;
+    for (let k = 0; k < 3; k++) {
+      cols.b[k] += ([150, 146, 142][k] - cols.b[k]) * ash;
+      cols.h[k] += ([96, 52, 36][k] - cols.h[k]) * rust * 0.8;
+    }
+  }
+  if (v.special === 27 && det > 0) {
+    // mixing fen: patches of teal, magenta and ochre growth side by side
+    const q = pn(px / 1400 + 5.5, py / 1400 - 2.2, pz / 1400 + 0.7) * 0.7 + pn(px / 400, py / 400 + 1.9, pz / 400) * 0.3 * fine;
+    const P3 = q < -0.08 ? [40, 120, 120] : q < 0.1 ? [150, 60, 120] : [170, 130, 50];
+    for (let k = 0; k < 3; k++) { cols.c[k] += (P3[k] - cols.c[k]) * 0.6 * det; cols.h[k] += (P3[k] - cols.h[k]) * 0.55 * det; cols.s[k] += (P3[k] - cols.s[k]) * 0.5 * det; }
+  }
   for (let k = 0; k < 3; k++)
     out[k] = tree * cols.c[k] * tT + shrub * cols.s[k] * tS + herb * cols.h[k] * tH + bare * cols.b[k] * tB;
+  if (v.special === 48) for (let k = 0; k < 3; k++) out[k] += ([236, 250, 196][k] - out[k]) * 0.18;   // bright spring shimmer
+  if (v.special === 46 && det > 0) skyIsles(px, py, pz, pxM, out);
+  const dk = DUSK[v.special];
+  if (dk) for (let k = 0; k < 3; k++) out[k] *= dk;
   // permanent snow above the (lapse-corrected) snow line; steep faces shed it
   const sj = det > 0 ? 1.6 * pn(px / 700 + 2.5, py / 700, pz / 700 - 9.1) * det : 0;
-  const snow = sm(v.tw + sj, 2.0, -2.0) * (1 - 0.65 * sm(v.slope, 0.9, 1.6));
+  let snow = sm(v.tw + sj, 2.0, -2.0) * (1 - 0.65 * sm(v.slope, 0.9, 1.6));
+  if (v.special === ALWAYS_SNOW) snow = Math.max(snow, 0.85 + 0.1 * sm(sj, -0.5, 0.5));
   for (let k = 0; k < 3; k++) out[k] += (SNOW[k] - out[k]) * snow;
 }
 
@@ -239,6 +283,60 @@ export function seaColour(e: number, temp: number, special: number, out: number[
   let kt = 0.85 * clamp01((temp - 20) / 7) * Math.exp(Math.min(e, 0) / 22);
   if (special === 2) kt = Math.max(kt, 0.75 * Math.exp(Math.min(e, 0) / 160));
   for (let c = 0; c < 3; c++) out[c] += (TURQ[c] - out[c]) * kt;
+}
+
+/** Sky-meadow isles: floating islands of rock and meadow over the basin, each
+ *  casting a shadow to the south-east. */
+function skyIsles(px: number, py: number, pz: number, pxM: number, out: number[]) {
+  const det = sm(pxM, 900, 60);
+  const isl = (x: number, y: number, z: number) => {
+    const n = pn(x / 1300 + 2.7, y / 1300 - 8.1, z / 1300 + 4.4) * 0.75 + pn(x / 380 - 1.1, y / 380, z / 380 + 6.6) * 0.25;
+    return sm(n, 0.3, 0.36);
+  };
+  const off = 700;    // shadow offset (m), sun from the NW
+  const sh = isl(px - off * 0.7, py + off * 0.7, pz) * 0.55 * det;
+  for (let k = 0; k < 3; k++) out[k] *= 1 - sh;
+  const top = isl(px, py, pz) * det;
+  const g = 1 + 0.2 * pn(px / 60, py / 60, pz / 60 + 3.3) * sm(pxM, 40, 8);
+  for (let k = 0; k < 3; k++) out[k] += ([96 * g, 158 * g, 84 * g][k] - out[k]) * top;
+}
+
+/** Mega-tidal flats: wet sand and mud cut by branching channels. */
+export function tidalFlat(px: number, py: number, pz: number, e: number, pxM: number, out: number[]) {
+  const det = sm(pxM, 2500, 150);
+  const ch = Math.abs(pn(px / 2200 + 1.7, py / 2200 - 4.1, pz / 2200)) + 0.5 * Math.abs(pn(px / 700, py / 700 + 2.2, pz / 700));
+  const water = sm(ch, 0.12, 0.03) * det + sm(e, -15, -40);
+  const mud = [150, 140, 118];
+  const t = 1 + 0.08 * pn(px / 300, py / 300, pz / 300 + 5.5) * det;
+  for (let k = 0; k < 3; k++) out[k] = mud[k] * t + (out[k] - mud[k] * t) * clamp01(water);
+}
+
+/** Heaped Sea: standing hills of water, shaded like terrain. */
+export function heapedSea(px: number, py: number, pz: number, pxM: number, out: number[]) {
+  const det = sm(pxM, 3000, 200);
+  const h = pn(px / 4000 + 9.1, py / 4000, pz / 4000 - 3.3);
+  const hx = pn((px + 400) / 4000 + 9.1, py / 4000, pz / 4000 - 3.3) - h;
+  const s = (0.18 * h - 1.2 * hx) * det;
+  for (let k = 0; k < 3; k++) out[k] *= 1 + s;
+}
+
+/** The Standing Storm's clouds (keep in sync with export/tiles.py storm_cloud). */
+export type Storm = { cx: number[]; e: number[]; n: number[]; r: number; eye: number; sgn: number };
+export function stormCloud(st: Storm, px: number, py: number, pz: number, R: number, pxM: number): number {
+  const dx = px / R - st.cx[0], dy = py / R - st.cx[1], dz = pz / R - st.cx[2];
+  const x = (dx * st.e[0] + dy * st.e[1] + dz * st.e[2]) * R / 1000;
+  const y = (dx * st.n[0] + dy * st.n[1] + dz * st.n[2]) * R / 1000;
+  const r = Math.hypot(x, y);
+  if (r > st.r * 1.02) return 0;
+  const nv = 1.5 * (pn(px / 30000 + 1.3, py / 30000, pz / 30000 - 2.1) * 0.7 + pn(px / 9000, py / 9000 + 4.4, pz / 9000) * 0.3);
+  const th = Math.atan2(y, x), eye = st.eye, Rs = st.r;
+  const arm = 0.5 + 0.5 * Math.cos(2 * (st.sgn * th + 2.4 * Math.log(Math.max(r, 1) / eye)) + 1.5 * nv);
+  const bands = Math.pow(arm, 1.6) * (1 - clamp01((r - 0.55 * Rs) / (0.45 * Rs)));
+  const wall = Math.exp(-(((r - 1.6 * eye) / (1.4 * eye)) ** 2));
+  const core = clamp01((3.5 * eye - r) / (2 * eye));
+  const c = Math.max(bands, wall, 0.9 * core) * clamp01((r - 0.8 * eye) / (0.5 * eye));
+  // from close in, the cloud deck is above the viewer: thin it out
+  return Math.min(0.95, Math.max(0, c * (0.85 + 0.25 * nv))) * sm(pxM, 15, 150);
 }
 
 /** Kelp forests: dark olive-brown canopies floating in cold, clear inshore water. */

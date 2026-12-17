@@ -95,6 +95,9 @@ def sea_colour(elev, temp, special=None):
         if special is not None:
             k = np.maximum(k, (special == 2)[..., None] * 0.75 * np.exp(np.minimum(elev, 0) / 160.0)[..., None])
         col = col * (1 - k) + TURQ * k
+    if special is not None:   # Stage 8 mega-tidal flats: wet sand and mud with channels
+        m = (special == 37)[..., None]
+        col = np.where(m, col * 0.35 + np.array([150, 140, 118.0]) * 0.65, col)
     return col
 
 
@@ -201,3 +204,42 @@ def write_float_pyramid(field: np.ndarray, out_dir: Path, max_z: int, encode, au
             if aux is not None:
                 aux = aux[::2, ::2]
     return count
+
+
+def storm_cloud(x_km, y_km, storm, noise_v=0.0):
+    """Cloud cover (0..1) of the Standing Storm (Stage 8) at local east/north km from
+    its centre: a clear eye, a dense eyewall and log-spiral rain bands.  Mirrored
+    in viewer/src/detail/veg.ts stormCloud."""
+    r = np.hypot(x_km, y_km)
+    th = np.arctan2(y_km, x_km)
+    eye, R = storm["eye_km"], storm["r_km"]
+    sgn = -1.0 if storm.get("south") else 1.0
+    arm = 0.5 + 0.5 * np.cos(2 * (sgn * th + 2.4 * np.log(np.maximum(r, 1) / eye)) + 1.5 * noise_v)
+    bands = arm ** 1.6 * (1 - np.clip((r - 0.55 * R) / (0.45 * R), 0, 1))
+    wall = np.exp(-((r - 1.6 * eye) / (1.4 * eye)) ** 2)
+    core = np.clip((3.5 * eye - r) / (2.0 * eye), 0, 1)
+    c = np.maximum(np.maximum(bands, wall), 0.9 * core) * np.clip((r - 0.8 * eye) / (0.5 * eye), 0, 1)
+    return np.clip(c * (0.85 + 0.25 * noise_v), 0, 0.95)
+
+
+def draw_storm(img, storm, radius_km):
+    """Blend the storm's clouds into an equirect RGB image (in place)."""
+    H, W = img.shape[:2]
+    la0, lo0 = np.radians(storm["lat"]), np.radians(storm["lon"])
+    dlat = np.degrees(storm["r_km"] / radius_km)
+    dlon = dlat / max(np.cos(la0), 0.2)
+    r0 = int((90 - storm["lat"] - dlat) / 180 * H); r1 = int((90 - storm["lat"] + dlat) / 180 * H) + 1
+    c0 = int((storm["lon"] - dlon + 180) / 360 * W); c1 = int((storm["lon"] + dlon + 180) / 360 * W) + 1
+    rows = np.arange(max(r0, 0), min(r1, H)); cols = np.arange(c0, c1)
+    lat = np.radians(90 - (rows + 0.5) / H * 180)[:, None]
+    lon = np.radians((cols + 0.5) / W * 360 - 180)[None, :]
+    x = radius_km * (lon - lo0) * np.cos(lat)
+    y = radius_km * (lat - la0)
+    rng = np.random.default_rng(3)
+    nz = rng.standard_normal((len(rows) // 8 + 2, len(cols) // 8 + 2))
+    from scipy import ndimage as ndi
+    nz = ndi.zoom(ndi.gaussian_filter(nz, 1.0), 8, order=1)[:len(rows), :len(cols)] * 1.5
+    a = storm_cloud(x, y, storm, nz)[..., None]
+    cc = cols % W
+    sub = img[rows[:, None], cc[None, :]].astype(np.float32)
+    img[rows[:, None], cc[None, :]] = (sub * (1 - a) + np.array([244, 245, 247.0]) * a).astype(np.uint8)
