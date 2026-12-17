@@ -78,6 +78,7 @@ const KIND_SECTION: Record<string, string> = {
   "ice-sheet": "ice", "ice-cap": "ice",
   desert: "regions", rainforest: "regions", savanna: "regions", steppe: "regions", taiga: "regions",
   tundra: "regions", scrubland: "regions", forest: "regions", marshes: "regions",
+  city: "settlements", town: "settlements",
 };
 
 const GROUP_SECTION: Record<string, string> = { landscape: "wonders", magic: "magical", human: "shaped" };

@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import math
 import shutil
 import subprocess
 import time
@@ -19,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -62,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (8, "Substrate, mana and the magical places")
+STAGE = (9, "People and settlements")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -706,6 +707,48 @@ def export_hydrology(out, width, elev, land, radius_m, ST):
     return layers, insp, man
 
 
+def export_settlements(out, width, ST, land):
+    """Stage 9 overlays and inspect grids: population density and ways of life."""
+    from .stages.s09_settlements import LIVELIHOOD
+    S9 = ST / "s09"
+    layers, insp = [], {}
+    if not (S9 / "density.npy").exists():
+        return layers, insp
+    iw = 2048; f = width // iw
+    grid = {"width": iw, "height": iw // 2}
+    D = sphere.cube_to_equirect(np.load(S9 / "density.npy"), width)
+    POP_STOPS = [(0.0, (250, 246, 228)), (0.3, (244, 206, 120)), (0.55, (222, 130, 60)), (0.8, (170, 40, 50)),
+                 (1.0, (80, 10, 50))]
+    t = np.clip((np.log10(np.maximum(D, 0.01)) + 1) / 3.3, 0, 1)        # 0.1 .. 200 people / km2
+    rgba = np.zeros(D.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(t, POP_STOPS)
+    rgba[..., 3] = np.where(land, 225, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "population", MAX_Z, fmt="png")
+    layers.append({"id": "population", "name": "Population density (suggested)", "kind": "imagery",
+                   "url": "tiles/population/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[f"{v:g} / km²", "#%02x%02x%02x" % tuple(_ramp(np.array([(math.log10(v) + 1) / 3.3]), POP_STOPS)[0])]
+                              for v in (0.1, 1, 10, 50, 200)]})
+    np.clip(np.round(D[::f, ::f]), 0, 32767).astype("<i2").tofile(out / "inspect" / "population.i16")
+    insp["population"] = {"url": "inspect/population.i16", "type": "int16", **grid, "unit": "/km²",
+                          "label": "Population density"}
+    del D, rgba, t
+    LIVE_COLORS = [(214, 196, 90), (86, 176, 120), (90, 150, 220), (200, 140, 80), (150, 120, 100), (60, 110, 170),
+                   (170, 90, 200)]
+    K = sphere.cube_to_equirect_nearest(np.load(S9 / "livelihood.npy"), width)
+    rgba = np.zeros(K.shape + (4,), np.uint8)
+    ok = K < len(LIVELIHOOD)
+    rgba[ok, :3] = np.array(LIVE_COLORS, np.uint8)[K[ok]]
+    rgba[..., 3] = np.where(ok, 200, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "livelihood", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "livelihood", "name": "Ways of life (suggested)", "kind": "imagery",
+                   "url": "tiles/livelihood/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[n, "#%02x%02x%02x" % c] for n, c in zip(LIVELIHOOD, LIVE_COLORS)]})
+    K[::f, ::f].astype(np.uint8).tofile(out / "inspect" / "livelihood.u8")
+    insp["livelihood"] = {"url": "inspect/livelihood.u8", "type": "uint8", **grid, "label": "Way of life",
+                          "labels": LIVELIHOOD, "nodata": 255}
+    return layers, insp
+
+
 def glacial_lake_weights(ST, latest):
     """Where the deep-zoom renderer may scatter small glacial lakes (weights 0..1).
 
@@ -857,6 +900,9 @@ def export(out, planet):
             la, lo = sphere.unwarp_latlon(np.array([powers["crown"]["lat"]]), np.array([powers["crown"]["lon"]]))
             powers["crown"] = {**powers["crown"], "lat": round(float(la[0]), 4), "lon": round(float(lo[0]), 4)}
         veg_manifest.setdefault("veg", {})["powers"] = powers
+    st_layers, st_inspect = export_settlements(out, width, ST, land)
+    climate_layers = st_layers + climate_layers
+    climate_inspect.update(st_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
     iw = 2048
@@ -886,7 +932,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -960,6 +1006,7 @@ STAGE_MODULES = [
     ("hydrology", s06_hydrology),
     ("soils & biomes", s07_biomes),
     ("substrate, mana & magical places", s08_magic),
+    ("people & settlements", s09_settlements),
 ]
 
 
@@ -967,7 +1014,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path

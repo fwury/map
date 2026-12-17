@@ -74,6 +74,9 @@ KINDS = {
     # Stage 8 one-of-a-kind places
     "wonder": ("Wonder", "region", "Landscape"),
     "magic": ("Magical Place", "poi", "Magical place"),
+    # Stage 9 settlement sites (suggested; named and adopted in the encyclopedia)
+    "city": ("City", "poi", "City"),
+    "town": ("Town", "poi", "Town"),
 }
 
 PLACE_TYPE = {"landscape": "Natural wonder", "human": "Shaped landscape", "magic": "Magical place"}
@@ -731,6 +734,37 @@ def build(R, log=print, unwarp=True):
                           "facts": {"Cinder cones": str(fl["cones"]), "Extent": f"~{fl['spread_km']} km",
                                     "Activity": VC.ACTIVITY[fl["activity"]], "Origin": ORIGIN["rift"]}})
         log(f"gazetteer: {nv} volcanoes, {len(vj['fields'])} volcanic fields")
+    # ---- Stage 9 settlement sites: cities (articles) and towns (map points)
+    sp9 = ST / "s09" / "settlements.json"
+    if sp9.exists():
+        st9 = json.loads(sp9.read_text())
+        rivs = [f for f in feats if f["kind"] == "river" and "path" in f]
+        rp = np.concatenate([np.asarray(f["path"], np.float64) for f in rivs]) if rivs else np.zeros((0, 2))
+        rid = np.concatenate([[i] * len(f["path"]) for i, f in enumerate(rivs)]) if rivs else np.zeros(0, int)
+        rxyz = sphere.latlon_to_xyz(rp[:, 1], rp[:, 0]) if len(rp) else np.zeros((0, 3))
+        nc = 0
+        for s9 in st9:
+            big = s9["pop"] >= 100_000
+            kind = "city" if big else "town"
+            p = sphere.latlon_to_xyz(np.array([s9["lat"]]), np.array([s9["lon"]]))
+            fc, a_, b_ = sphere.xyz_to_face_ab(p)
+            k = int(fc[0]) * N * N + int(np.clip((b_[0] + 1) / 2 * N, 0, N - 1)) * N + int(np.clip((a_[0] + 1) / 2 * N, 0, N - 1))
+            facts = {"Population (suggested)": f"~{s9['pop']:,}", "Size": s9["tier"], "Setting": s9["setting"],
+                     "Hinterland": s9["livelihood"], "Surroundings": BIOMES[s9["biome"]],
+                     "Elevation": f"{s9['elev_m']:,} m"}
+            if CONT is not None and int(CONT[k]) in CONT_ID:
+                facts["Continent"] = CONT_ID[int(CONT[k])]
+            if len(rxyz) and s9["setting"] in ("River port", "Confluence", "River-mouth port"):
+                d = np.linalg.norm(rxyz - p[0], axis=1)
+                j = int(np.argmin(d))
+                if d[j] * R < 40:
+                    facts["River"] = rivs[rid[j]]["id"]
+            rank = 0.58 + 0.14 * math.log10(max(s9["pop"], 1e4) / 1e5)     # cities from regional zoom, towns closer
+            feats.append({"id": _fid(kind, s9["lat"], s9["lon"]), "kind": kind, "name": KINDS[kind][0],
+                          "type": s9["tier"], "cat": "poi", "rank": round(min(rank, 0.95), 3),
+                          "anchor": [s9["lon"], s9["lat"]], "facts": facts, "notable": big, "pop": s9["pop"]})
+            nc += big
+        log(f"gazetteer: {nc} cities, {len(st9) - nc} towns")
     # ---- Stage 8 one-of-a-kind places (wonders, magical places, shaped landscapes)
     fp = ST / "s08" / "features.json"
     if fp.exists():

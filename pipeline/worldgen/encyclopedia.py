@@ -185,6 +185,20 @@ def prose(f, by):
                 f"{F.get('Extent')} of a continental rift in the {ns} {band} latitudes. "
                 f"Each cone grew in a single eruption; new ones still appear."
                 + (" The field is active." if F.get("Activity") == "Active" else ""))
+    if k in ("city", "town"):
+        setting = {"Market town": "a market centre", "River port": "a river port", "Confluence": "a city where two rivers meet",
+                   "Seaport": "a seaport", "River-mouth port": "a port at a river mouth", "Lake port": "a lake port",
+                   "Oasis": "an oasis city", "Pass town": "a city guarding a mountain pass",
+                   "Mana well": "a city over a mana well", "Highland town": "a highland city"}.get(F.get("Setting"), "a city")
+        riv = F.get("River")
+        on_r = f" on the {_link(riv, by)}" if riv else ""
+        live = {"Rain-fed farming": "rain-fed fields", "Wet-rice farming": "wet-rice paddies",
+                "Irrigated farming": "irrigated fields", "Herding": "herding country", "Foraging": "foraging lands",
+                "Fishing": "fishing grounds", "Niche peoples": "lands only some peoples can live in"}.get(F.get("Hinterland"), "farmland")
+        return (f"The {name} is {setting}{on_r}, in the {ns} {band} latitudes{on}, with roughly "
+                f"{F.get('Population (suggested)', '').lstrip('~')} people. Its hinterland is {live}, "
+                f"set in {F.get('Surroundings', 'open country').lower()} at {F.get('Elevation')}. "
+                f"(A suggested site: give it a name, a people and a history, or trash it.)")
     # biome regions
     part = F.get("Part of")
     po = f" It forms part of the larger {_link(part, by)}." if part else ""
@@ -206,7 +220,7 @@ def wanted(f):
         return True
     if f["kind"] in ("wonder", "magic"):
         return True
-    if f["kind"] in ("volcano", "volcanic-field"):
+    if f["kind"] in ("volcano", "volcanic-field", "city"):
         return bool(f.get("notable"))
     return f["kind"] in ("delta", "peak")
 
@@ -306,6 +320,8 @@ def main(path=None):
         if not wanted(f) or f["id"] in have:
             continue
         d = ENC / "geography" / (GROUP_FOLDER.get(f.get("group")) or FOLDER.get(f["kind"], "other"))
+        if f["kind"] in ("city", "town"):
+            d = ENC / "places" / "settlements"
         d.mkdir(parents=True, exist_ok=True)
         (d / f"{f['id']}.md").write_text(stub(f, by), encoding="utf-8")
         n += 1

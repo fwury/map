@@ -404,7 +404,9 @@ export class LabelLayer {
   private drawPoi(it: Prepared, x: number, y: number, forced: boolean, kmPx: number) {
     const f = it.f;
     const [col, glyph] = POI[f.kind] ?? ["#8e8e93", "dot"];
-    const r = forced ? 11 : 9;
+    // generated settlement sites: the symbol grows with the population
+    const pop = (f as GFeature & { pop?: number }).pop;
+    const r = (forced ? 2 : 0) + (pop ? 6 + Math.min(6, Math.max(0, 2.6 * Math.log10(pop / 2e4))) : 9);
     const font = this.font(POI_TEXT, 11);
     let label = f.kind === "peak" && f.elev_m ? `${it.base} ${f.elev_m.toLocaleString()} m` : it.base;
     const showText = kmPx < 6 || forced || f.rank > 0.6;
