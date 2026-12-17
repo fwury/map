@@ -116,6 +116,10 @@ Climate groups (share of land, before → after): tropical 23 → 21 %, dry 20 �
 
 Going all the way to Earth's ~800 mm on land would have meant cutting ocean evaporation further. That grew the desert under 250 mm/yr to nearly 30 % of the land, so I stopped at 892 mm.
 
+![Four continents before (left) and after (right) the drying](img/stage-06-drier-before-after.jpg)
+
+The encyclopedia followed the new feature list: 111 articles moved to their feature's new ID with their text kept, and new features were trimmed by the same rules as before (sub-regions, lakes under 10,000 km², deltas, rivers outside the top 40). 63 new articles were added, mostly salt lakes, basins and top-level dry regions; 58 articles whose feature disappeared went to `encyclopedia/trash/`.
+
 ## Open questions
 
 1. **Even drier?** Land rain is now 892 mm against Earth's ~800, and runoff is ~1.3× Earth's per area. I can go further, but every step mostly grows the deserts and the closed basins.
