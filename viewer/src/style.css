@@ -323,3 +323,4 @@ body:not(.editing) .edit-only { display: none !important; }
 #drawbar button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .article .act.draft { background: rgba(255, 159, 10, 0.14); color: #ffb340; }
 .draft-help { font-size: 12.5px; color: var(--fg2); background: rgba(255, 159, 10, 0.1); border-radius: 10px; padding: 10px 12px; margin: -4px 0 14px; }
+#drawbar[hidden] { display: none; }
