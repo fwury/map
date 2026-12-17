@@ -67,6 +67,8 @@ interface Prepared {
   f: GFeature;
   style?: Style;
   text: string;
+  base: string;             // the name the text was made from
+  dim: boolean;
   n: Cartesian3;            // anchor unit normal
   h: number;                // anchor elevation (m)
   pn?: Cartesian3[];        // path unit normals
@@ -85,6 +87,10 @@ interface Placed {
 export interface LabelOptions {
   radius: number;
   elevAt: (lat: number, lon: number) => number;
+  /** the label text for a feature, or null to hide it */
+  nameOf: (fid: string) => string | null;
+  /** still under its placeholder name (drawn dimmer in editing mode) */
+  unnamed: (fid: string) => boolean;
 }
 
 export class LabelLayer {
@@ -109,7 +115,7 @@ export class LabelLayer {
       const style = f.cat === "poi" ? undefined : STYLES[f.kind];
       if (f.cat !== "poi" && !style) continue;
       const it: Prepared = {
-        f, style, text: style?.upper ? f.name.toUpperCase() : f.name,
+        f, style, text: style?.upper ? f.name.toUpperCase() : f.name, base: f.name, dim: false,
         n: toN(f.anchor[0], f.anchor[1]), h: Math.max(0, opt.elevAt(f.anchor[1], f.anchor[0])),
         prio: f.rank + (PRIORITY[f.kind] ?? 0) + (f.cat === "poi" ? 0.05 : 0),
       };
@@ -189,6 +195,7 @@ export class LabelLayer {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
     this.placed = [];
+    ctx.globalAlpha = 1;
     if (!this.showNames && !this.showPoi) return;
     // keep names out from under the floating panels
     const host = this.viewer.container.getBoundingClientRect();
@@ -209,6 +216,14 @@ export class LabelLayer {
     for (const it of this.items) {
       const f = it.f;
       const forced = f.id === this.selected;
+      const name = this.opt.nameOf(f.id);
+      if (name === null && !forced) continue;
+      if (name !== null && name !== it.base) {
+        it.base = name;
+        it.text = it.style?.upper ? name.toUpperCase() : name;
+      }
+      it.dim = this.opt.unnamed(f.id);
+      ctx.globalAlpha = it.dim ? 0.72 : 1;
       if (f.cat === "poi") {
         if (!this.showPoi || (!forced && f.rank < minPoiRank)) continue;
         const s = this.project(it.n, it.h, cam, tmp, 0.12);
@@ -359,7 +374,7 @@ export class LabelLayer {
     const [col, glyph] = POI[f.kind] ?? ["#8e8e93", "dot"];
     const r = forced ? 11 : 9;
     const font = this.font(POI_TEXT, 11);
-    let label = f.kind === "peak" && f.elev_m ? `${f.name} ${f.elev_m.toLocaleString()} m` : f.name;
+    let label = f.kind === "peak" && f.elev_m ? `${it.base} ${f.elev_m.toLocaleString()} m` : it.base;
     const showText = kmPx < 6 || forced || f.rank > 0.6;
     if (!showText) label = "";
     const tw = label ? [...label].reduce((a, c) => a + this.charWidth(c, font), 0) : 0;

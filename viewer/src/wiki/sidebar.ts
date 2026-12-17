@@ -93,6 +93,8 @@ export class Sidebar {
       }
     });
     window.addEventListener("popstate", () => this.fromHash());
+    const prev = wiki.onChange;
+    wiki.onChange = () => { prev(); this.render(0); };
     document.documentElement.style.setProperty("--wiki-w", "380px");
     this.render(0);
     this.fromHash();
@@ -255,6 +257,7 @@ export class Sidebar {
     li.querySelector(".ico")!.appendChild(iconCanvas(col, g, 11));
     li.querySelector("b")!.textContent = a.title;
     li.querySelector("small")!.textContent = this.wiki.where(a);
+    if (this.wiki.editing && a.feature && !a.named) li.insertAdjacentHTML("beforeend", `<span class="tag">unnamed</span>`);
     li.addEventListener("click", () => this.open(a.id, { fly: true }));
     li.addEventListener("mouseenter", () => a.feature && this.hooks.select(a.feature.id));
     li.addEventListener("mouseleave", () => {
@@ -275,7 +278,14 @@ export class Sidebar {
         <div class="sub"></div>
         <div class="actions">
           ${f ? `<button class="act show">${ICON.pin}<span>Show on map</span></button>` : ""}
-          <a class="act edit" target="_blank" rel="noopener">${ICON.edit}<span>${a.auto ? "Write article" : "Edit"}</span></a>
+          <a class="act edit" target="_blank" rel="noopener">${ICON.edit}<span>${a.auto ? "Write article" : a.feature && !a.named ? "Name & edit" : "Edit"}</span></a>
+          ${this.wiki.editing && a.file && a.feature ? `<button class="act trash">${ICON.x}<span>Trash</span></button>` : ""}
+        </div>
+        <div class="trash-help" hidden>
+          To hide this place, move its file into <b>encyclopedia/trash/</b> (it can be moved back any time).
+          Run this in <b>pipeline/</b>, or ask Claude:<br/>
+          <code>python -m worldgen.encyclopedia trash ${a.id}</code><br/>
+          On GitHub: <b>Edit</b>, then in the file name box put <b>trash/</b> right after <b>encyclopedia/</b>.
         </div>
         ${facts.length ? `<dl class="facts"></dl>` : ""}
         <div class="md"></div>
@@ -291,6 +301,10 @@ export class Sidebar {
     edit.href = this.wiki.editUrl(a);
     edit.title = a.auto ? "Create this article in the repository" : `Edit ${a.file} on GitHub`;
     page.querySelector(".show")?.addEventListener("click", () => this.hooks.flyTo(a));
+    page.querySelector(".trash")?.addEventListener("click", () => {
+      const h = page.querySelector<HTMLElement>(".trash-help")!;
+      h.hidden = !h.hidden;
+    });
     const dl = page.querySelector(".facts");
     if (dl) {
       for (const [k, v] of facts) {

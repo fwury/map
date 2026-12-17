@@ -32,6 +32,7 @@ export interface Article {
   aliases: string[];
   section: string;         // grouping in the list
   auto?: boolean;          // no file yet: generated from the map data
+  named: boolean;          // renamed from its placeholder (or not a map feature)
   search: string;          // lower-case haystack
 }
 
@@ -91,12 +92,27 @@ function imageUrl(ref: string | undefined): string | undefined {
 export const fmtLL = (lat: number, lon: number) =>
   `${Math.abs(lat).toFixed(1)}°${lat >= 0 ? "N" : "S"} ${Math.abs(lon).toFixed(1)}°${lon >= 0 ? "E" : "W"}`;
 
+const EDIT_KEY = "worldmap.editing";
+
 export class Wiki {
   articles = new Map<string, Article>();
+  /** feature ids whose article is in encyclopedia/trash: hidden everywhere */
+  trashed = new Set<string>();
+  /** editing mode: also show the features still under their placeholder name */
+  editing = localStorage.getItem(EDIT_KEY) === "1";
+  onChange: () => void = () => {};
   features = new Map<string, GFeature>();
   children = new Map<string, GFeature[]>();
 
-  constructor(feats: GFeature[], private dataUrl: string) {
+  constructor(allFeats: GFeature[], private dataUrl: string) {
+    for (const [path, src] of Object.entries(RAW)) {
+      if (!path.includes("/encyclopedia/trash/")) continue;
+      const [fm] = frontMatter(src);
+      const id = fm.feature || fm.id || path.split("/").pop()!.replace(/\.md$/, "");
+      this.trashed.add(id);
+    }
+    const feats = allFeats.filter((f) => !this.trashed.has(f.id));
+    this.feats = feats;
     for (const f of feats) {
       this.features.set(f.id, f);
       const p = f.parent ?? (f.kind === "peak" ? f.facts?.Range : undefined);
@@ -108,7 +124,7 @@ export class Wiki {
     for (const [path, src] of Object.entries(RAW)) {
       const [fm, body] = frontMatter(src);
       const file = "encyclopedia/" + path.split("/encyclopedia/")[1];
-      if (file.endsWith("README.md")) continue;
+      if (file.endsWith("README.md") || file.startsWith("encyclopedia/trash/")) continue;
       const id = fm.id || file.split("/").pop()!.replace(/\.md$/, "");
       const feature = this.features.get(fm.feature || id);
       const section = file.startsWith("encyclopedia/world/") ? "world"
@@ -117,7 +133,7 @@ export class Wiki {
       this.add({
         id, title: fm.title || feature?.name || id, type: fm.type || feature?.type || "", body, file, feature,
         image: imageUrl(fm.image) ?? (feature?.thumb ? `${dataUrl}thumbs/${feature.id}.jpg` : undefined),
-        aliases, section, search: "",
+        aliases, section, search: "", named: !feature || (fm.title ?? feature.name) !== feature.name,
       });
     }
     const covered = new Set<string>();
@@ -128,7 +144,7 @@ export class Wiki {
       this.add({
         id: f.id, title: f.name, type: f.type, body: autoBody(f), feature: f, auto: true, aliases: [],
         image: f.thumb ? `${dataUrl}thumbs/${f.id}.jpg` : undefined,
-        section: KIND_SECTION[f.kind] ?? (f.cat === "poi" ? "poi" : "other"), search: "",
+        section: KIND_SECTION[f.kind] ?? (f.cat === "poi" ? "poi" : "other"), search: "", named: false,
       });
     }
   }
@@ -139,14 +155,42 @@ export class Wiki {
     this.articles.set(a.id, a);
   }
 
+  feats: GFeature[] = [];
+
   get(id: string) { return this.articles.get(id); }
+
+  setEditing(on: boolean) {
+    this.editing = on;
+    localStorage.setItem(EDIT_KEY, on ? "1" : "0");
+    this.onChange();
+  }
+
+  /** Shown on the map and in the lists: named, or everything in editing mode. */
+  visible(a: Article | undefined): boolean {
+    return !!a && (this.editing || a.named);
+  }
+
+  /** Map label text for a feature: its article's title. */
+  nameOf(fid: string): string | null {
+    const a = this.forFeature(fid);
+    return a && this.visible(a) ? a.title : null;
+  }
+
+  counts() {
+    let named = 0, unnamed = 0;
+    for (const a of this.articles.values()) if (a.feature && a.file) a.named ? named++ : unnamed++;
+    return { named, unnamed };
+  }
+
+  private byFeature?: Map<string, Article>;
 
   /** The article about a map feature. */
   forFeature(fid: string): Article | undefined {
-    const a = this.articles.get(fid);
-    if (a) return a;
-    for (const b of this.articles.values()) if (b.feature?.id === fid) return b;
-    return undefined;
+    if (!this.byFeature) {
+      this.byFeature = new Map();
+      for (const b of this.articles.values()) if (b.feature) this.byFeature.set(b.feature.id, b);
+    }
+    return this.byFeature.get(fid) ?? this.articles.get(fid);
   }
 
   /** Where an article's feature lies, for the subtitle and list rows. */
@@ -184,6 +228,7 @@ export class Wiki {
     if (!terms.length) return [];
     const res: [number, Article][] = [];
     for (const a of this.articles.values()) {
+      if (!this.visible(a)) continue;
       let s = 0;
       let ok = true;
       for (const t of terms) {
@@ -203,6 +248,7 @@ export class Wiki {
   bySection(): Map<string, Article[]> {
     const m = new Map<string, Article[]>();
     for (const a of this.articles.values()) {
+      if (!this.visible(a)) continue;
       if (!m.has(a.section)) m.set(a.section, []);
       m.get(a.section)!.push(a);
     }
@@ -223,7 +269,7 @@ export class Wiki {
     const out: [number, Article][] = [];
     for (const b of this.articles.values()) {
       const g = b.feature;
-      if (!g || g.id === f.id || g.cat === "poi" || g.kind === "continent" || g.kind === "ocean") continue;
+      if (!g || !this.visible(b) || g.id === f.id || g.cat === "poi" || g.kind === "continent" || g.kind === "ocean") continue;
       const w = toV(g.anchor[0], g.anchor[1]);
       const d = Math.acos(Math.min(1, v[0] * w[0] + v[1] * w[1] + v[2] * w[2]));
       if (d < 0.25) out.push([d - 0.05 * g.rank, b]);

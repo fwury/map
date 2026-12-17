@@ -2,9 +2,15 @@
 article yet. Existing articles are never touched: once a file exists it belongs
 to whoever edits it.
 
-    python -m worldgen.encyclopedia [path/to/gazetteer.json]
+    python -m worldgen.encyclopedia                      # add stubs for new features
+    python -m worldgen.encyclopedia trash ID [ID ...]    # move articles to encyclopedia/trash/
+    python -m worldgen.encyclopedia trash --kind island --below 5000
+                                                         # every island article under 5,000 km2
+    python -m worldgen.encyclopedia restore ID [ID ...]  # move them back
 
-Articles live in encyclopedia/ at the repository root (see its README).
+Articles live in encyclopedia/ at the repository root (see its README). A file
+in encyclopedia/trash/ hides its feature from the map and the encyclopedia but
+keeps the text; moving it back out (by hand or with `restore`) brings it back.
 """
 from __future__ import annotations
 
@@ -16,6 +22,7 @@ from pathlib import Path
 from .planet import ROOT
 
 ENC = ROOT / "encyclopedia"
+TRASH = ENC / "trash"
 
 FOLDER = {
     "ocean": "oceans-and-seas", "sea": "oceans-and-seas", "gulf": "oceans-and-seas", "bay": "oceans-and-seas",
@@ -127,6 +134,8 @@ def stub(f, by):
 
 
 def wanted(f):
+    if f["kind"] in ("ice-cap",):
+        return False
     if f["cat"] != "poi":
         return True
     return f["kind"] in ("delta", "peak")
@@ -141,6 +150,80 @@ def existing_ids():
                 if line.startswith("id:"):
                     ids.add(line[3:].strip())
     return ids
+
+
+def _files():
+    """id -> article path, for every article outside the trash."""
+    out = {}
+    for p in ENC.rglob("*.md"):
+        if TRASH in p.parents or p.name == "README.md":
+            continue
+        head = p.read_text(encoding="utf-8").split("---", 2)
+        if len(head) >= 3:
+            for line in head[1].splitlines():
+                if line.startswith("id:"):
+                    out[line[3:].strip()] = p
+    return out
+
+
+def trash(ids):
+    files = _files()
+    n = 0
+    for i in ids:
+        p = files.get(i)
+        if not p:
+            print(f"  no article {i}")
+            continue
+        dst = TRASH / p.relative_to(ENC)
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        p.rename(dst)
+        n += 1
+    print(f"encyclopedia: {n} articles moved to the trash")
+
+
+def restore(ids):
+    want = set(ids)
+    n = 0
+    for p in TRASH.rglob("*.md") if TRASH.exists() else []:
+        if p.stem in want or not want:
+            dst = ENC / p.relative_to(TRASH)
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            p.rename(dst)
+            n += 1
+    print(f"encyclopedia: {n} articles restored")
+
+
+def select(feats, kind=None, below=None, below_len=None):
+    """Feature ids of a kind under an area (km2) or length (km)."""
+    out = []
+    for f in feats:
+        if kind and f["kind"] != kind:
+            continue
+        if below is not None and (f.get("area_km2") or 0) >= below:
+            continue
+        if below_len is not None and (f.get("len_km") or 0) >= below_len:
+            continue
+        out.append(f["id"])
+    return out
+
+
+def cli(argv):
+    import argparse
+    ap = argparse.ArgumentParser(prog="worldgen.encyclopedia")
+    ap.add_argument("cmd", nargs="?", default="stubs", choices=["stubs", "trash", "restore"])
+    ap.add_argument("ids", nargs="*")
+    ap.add_argument("--kind")
+    ap.add_argument("--below", type=float, help="area under this many km2")
+    ap.add_argument("--below-len", type=float, help="length under this many km")
+    ap.add_argument("--gazetteer", default=str(ROOT / "viewer" / "public" / "data" / "gazetteer.json"))
+    a = ap.parse_args(argv)
+    if a.cmd == "stubs":
+        return main(a.gazetteer)
+    ids = list(a.ids)
+    if a.kind or a.below is not None or a.below_len is not None:
+        feats = json.loads(Path(a.gazetteer).read_text())["features"]
+        ids += select(feats, a.kind, a.below, a.below_len)
+    (trash if a.cmd == "trash" else restore)(ids)
 
 
 def main(path=None):
@@ -164,4 +247,4 @@ def main(path=None):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else None)
+    cli(sys.argv[1:])

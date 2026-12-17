@@ -611,7 +611,9 @@ def build(R, log=print, unwarp=True):
         if A < 4_000:
             continue
         shp = ctx.shape(idx, inside)
-        kind = "ice-sheet" if A > 200_000 else "ice-cap"
+        if A <= 200_000:          # small ice caps are not named
+            continue
+        kind = "ice-sheet"
         add(kind, shp, 0.4 + 0.5 * min(math.log10(A / 4000) / 3.5, 1),
             {"Area": f"{A:,.0f} km²", "Highest point": f"{E[idx].max():,.0f} m"})
 

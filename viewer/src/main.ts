@@ -313,7 +313,11 @@ async function main() {
   let feats: GFeature[] = [];
   try { feats = (await (await fetch(DATA + "gazetteer.json")).json()).features; } catch (e) { console.warn("gazetteer", e); }
   const wiki = new Wiki(feats, DATA);
-  const labels = new LabelLayer(viewer, feats, { radius: R, elevAt });
+  const labels = new LabelLayer(viewer, wiki.feats, {
+    radius: R, elevAt,
+    nameOf: (id) => wiki.nameOf(id),
+    unnamed: (id) => !wiki.forFeature(id)?.named,
+  });
   const flyTo = (a: Article) => {
     const f = a.feature;
     if (!f) return;
@@ -338,6 +342,17 @@ async function main() {
     flyTo,
     select: (id) => { labels.selected = id; scene.requestRender(); },
   });
+  // editing mode: show the features still under their placeholder names
+  const editOn = $<HTMLInputElement>("#edit-on");
+  const editHint = () => {
+    const c = wiki.counts();
+    $("#edit-count").textContent = `${c.named} named · ${c.unnamed} unnamed`;
+  };
+  editOn.checked = wiki.editing;
+  editHint();
+  editOn.addEventListener("change", () => wiki.setEditing(editOn.checked));
+  const prevChange = wiki.onChange;
+  wiki.onChange = () => { prevChange(); scene.requestRender(); };
   $<HTMLInputElement>("#names-on").addEventListener("change", (e) => { labels.showNames = (e.target as HTMLInputElement).checked; scene.requestRender(); });
   $<HTMLInputElement>("#poi-on").addEventListener("change", (e) => { labels.showPoi = (e.target as HTMLInputElement).checked; scene.requestRender(); });
   // a feature opened from a shared link: go there
