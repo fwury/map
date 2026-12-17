@@ -62,6 +62,7 @@ function parse(buf: ArrayBuffer): Line[] {
   const n = dv.getUint32(0, true);
   let o = 4;
   const out: Line[] = [];
+  const dist: Line[] = [];
   for (let i = 0; i < n; i++) {
     const nv = dv.getUint16(o, true), order = dv.getUint8(o + 2), flags = dv.getUint8(o + 3);
     const rid = dv.getInt32(o + 4, true), endRid = dv.getInt32(o + 8, true);
@@ -91,10 +92,19 @@ function parse(buf: ArrayBuffer): Line[] {
       L.th[k] = p[6]; L.br[k] = p[7]; L.an[k] = p[8]; L.fpw[k] = p[9]; L.sl[k] = p[10]; L.cf[k] = p[11];
       L.x0 = Math.min(L.x0, p[0]); L.x1 = Math.max(L.x1, p[0]); L.y0 = Math.min(L.y0, p[1]); L.y1 = Math.max(L.y1, p[1]);
     });
-    if (flags & F_DISTRIB) {
-      const D = resampleLine(L, 0.3);
-      wiggleLine(D); D.x0 = Infinity; bbox(D); out.push(D); deltaBranches(D, out, 0);
-    } else out.push(L);
+    if (flags & F_DISTRIB) dist.push(L);
+    else out.push(L);
+  }
+  // side branches only on distributaries that reach the shore: an inner stretch ends at
+  // a fork on land, and branches aimed at its end would stop there as dead ends
+  const key = (lon: number, lat: number) => `${Math.round(lon * 2000)},${Math.round(lat * 2000)}`;
+  const starts = new Set<string>();
+  for (const L of dist) starts.add(key(L.lon[0], L.lat[0]));
+  for (const L of dist) {
+    const m = L.lon.length - 1;
+    const D = resampleLine(L, 0.3);
+    wiggleLine(D); D.x0 = Infinity; bbox(D); out.push(D);
+    if (!starts.has(key(L.lon[m], L.lat[m]))) deltaBranches(D, out, 0);
   }
   return out;
 }
@@ -134,6 +144,9 @@ function wiggleLine(L: Line) {
   if (n < 3) return;
   const cl = Math.cos(L.lat[0] * Math.PI / 180);
   const seed = (L.rid * 2654435761) >>> 0;
+  // both ends stay put: a stretch starts at a fork and ends at the next fork or the mouth
+  let Lt = 0;
+  for (let k = 1; k < n; k++) Lt += Math.hypot((L.lon[k] - L.lon[k - 1]) * cl, L.lat[k] - L.lat[k - 1]) * KM_DEG;
   let d = 0;
   const dx = new Float64Array(n), dy = new Float64Array(n);
   for (let k = 0; k < n; k++) {
@@ -141,7 +154,7 @@ function wiggleLine(L: Line) {
     const k0 = Math.max(0, k - 1), k1 = Math.min(n - 1, k + 1);
     const ex = (L.lon[k1] - L.lon[k0]) * cl, ey = L.lat[k1] - L.lat[k0], el = Math.hypot(ex, ey) || 1;
     // distributaries wander like any lowland channel: bends of ~1-15 km
-    const off = (2.2 * cnoise(d / 14, seed + 3) + 0.9 * cnoise(d / 4.5, seed + 1) + 0.3 * cnoise(d / 1.4, seed + 2)) * Math.min(1, d / 3);   // km
+    const off = (2.2 * cnoise(d / 14, seed + 3) + 0.9 * cnoise(d / 4.5, seed + 1) + 0.3 * cnoise(d / 1.4, seed + 2)) * Math.min(1, d / 3, (Lt - d) / 3);   // km
     dx[k] = -ey / el * off / (KM_DEG * cl); dy[k] = ex / el * off / KM_DEG;
   }
   for (let k = 1; k < n; k++) { L.lon[k] += dx[k]; L.lat[k] += dy[k]; }
@@ -694,7 +707,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
         // and the broad course swings more on lowland plains (tens of km)
         off += mz * (5000 * cnoise(sM / 24000, seed + 22) + 3000 * cnoise(sM / 11000, seed + 23));
         // valley-scale loops (Marne-like) on lowland small and mid-sized rivers
-        let vAlong = 0;
+        let vAlong = 0, fine = 0;
         if (bends && mz > 0.05) {
           // ~45 widths; creeks loop at no less than ~1.5 km (their valley scale)
           const small2 = 45 * wq < 1500;
@@ -704,15 +717,23 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
           if (vv > 0) {
             valleyLoop(pv, 150 * mz * clamp01(0.35 + 0.8 * env), seed + 333, dvV);
             const g = vv * vv * (3 - 2 * vv);
-            vAlong = -dvV[0] * lamV * g * tp; off += dvV[1] * lamV * g;   // phase runs upstream
+            vAlong = -dvV[0] * lamV * g * tp; fine += dvV[1] * lamV * g;   // phase runs upstream
             if (vAlong !== 0) axisAt(a0v + vAlong, a0);
           }
         }
         for (let o = 0; o < WANDER.length; o++) {
           const S = WANDER[o] * (0.85 + 0.3 * hash2(o, seed + 60));
           const f = (S / pxM >= 3 ? 1 : 0) * Math.min(1, Math.max(0, S / (8 * wq) - 1));
-          if (f > 0) off += amp * S * (1 - 0.4 * cf) * f * cnoise(sM / S, seed + 61 + o);
+          if (f > 0) {
+            const v = amp * S * (1 - 0.4 * cf) * f * cnoise(sM / S, seed + 61 + o);
+            if (S > 4000) off += v; else fine += v;
+          }
         }
+        // stay within the valley the relief carved along the traced course.  Only the
+        // broad swing is held in (clamping the sum pinned long stretches against the
+        // limit, where every bend flattened into a straight run)
+        const Lc = Math.max(2500, 0.6 * lerp(L.fpw, k, t) * 1000, 3 * wq);
+        off = 0.6 * Lc * Math.tanh(off / (0.6 * Lc)) + fine;
         if (isDist) off = 0;
         // floodplain belt follows the meander-belt centre, width varying along the river
         if (!aux && (i % bstride === 0 || i === nSeg)) {
@@ -739,9 +760,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
           along -= dv[0] * lam * g; off += dv[1] * lam * g / Math.max(tp, 1e-6);   // phase runs upstream
         }
         if (along !== 0) axisAt(a0v + along, a0);
-        // stay within the valley the relief carved along the traced course
-        const Lc = Math.max(2500, 0.6 * lerp(L.fpw, k, t) * 1000, 3 * wq);
-        off = Lc * Math.tanh(off / Lc);
+        off = 1.6 * Lc * Math.tanh(off / (1.6 * Lc));
         if (aux) { auxPts.push(mkPoint(a0, off * tp)); auxBase.push(bx0, by0); }
         else { pts.push(mkPoint(a0, off * tp)); ptsBase.push(bx0, by0); }
       };

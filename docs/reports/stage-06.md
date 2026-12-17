@@ -82,7 +82,11 @@ The viewer builds each river at deep zoom from:
 
 ## Final river pass (this session)
 
-You said the rivers still looked off. The screenshots showed six problems. Five are fixed:
+You said the rivers still looked off. Before and after (left and right) for the same views:
+
+![Rivers before and after](img/stage-06-rivers-before-after.jpg)
+
+ The screenshots showed six problems; all are dealt with below.
 
 1. **Rivers jumped at tile edges.** This was the main cause of the broken look. It was a real bug: the river raster squeezed east–west distances by cos(latitude), so at 39° a river was drawn up to ~60 px away from where the next tile drew it. There were two further sources of mismatch:
    - A tile merged a river's segments only when all of them were near that tile.
@@ -93,7 +97,9 @@ You said the rivers still looked off. The screenshots showed six problems. Five 
 3. **Long streaky bars.** Braided bars were stretched about 8:1 along the flow. They are now lens-shaped (about 3–4:1). A braided river that is too narrow to resolve now shows as a water-and-gravel line instead of a thin thread with dashes.
 4. **Flat blue water.** Water colour now varies: silt-laden rivers (braided rivers and big lowland rivers) run grey-green to brown, upland streams stay clear blue, and wide channels darken along the deep line.
 5. **Pond confetti.** Wetland ponds now cluster in patches instead of sprinkling evenly.
-6. **Small rivers missing from some views.** Not resolved: I could not confirm a bug. Those test views were placed on raw river vertices, and the drawn course wanders up to ~2.5 km from the raw line, so the river may simply be outside a 5 km-wide frame.
+6. **Small rivers missing from some views.** Not a rendering failure: the drawn course wanders up to ~2.5 km from the raw line, so the river was outside a 5 km-wide test frame. Checking this turned up two real bugs:
+   - **Straight creeks.** On lowland plains, a small river's wander added up to more than the "stay in the valley" limit allows. The limit then pinned the course at a fixed offset, flattening every bend into a dead-straight run. Now only the broad swing is limited, and bends and loops ride on top of it.
+   - **Dead-end delta channels.** Side branches were grown on every delta stretch, including inner ones that end at a fork on land, so they stopped short as round-ended stubs. Delta stretches also drifted apart at their forks. Branches now grow only on stretches that reach the sea, and every stretch keeps both of its ends in place.
 
 ## Open questions
 
