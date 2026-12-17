@@ -27,6 +27,7 @@ their farming alone would allow.
 """
 from __future__ import annotations
 
+import heapq
 import json
 import math
 import time
@@ -47,6 +48,8 @@ POP_TOTAL = 2.5e9
 CITY_TARGETS = {1_000_000: 7, 100_000: 280}
 MIN_POP = 20_000                      # smallest settlement kept (towns)
 TOWN_TARGET = 1500                    # about this many at or above MIN_POP
+TOP_POP = 5_000_000                   # the greatest city (rank 1)
+SHADOW = 0.35                         # how much a big city lowers its neighbours' prospects
 
 # soil fertility for farming (Stage 7 SOILS)
 SOIL_FERT = np.array([0, .30, .40, .25, .45, 1.20, 1.00, 1.15, .80, .45, .85, 1.30, .05, .35, .20, .30], np.float32)
@@ -290,17 +293,45 @@ def run(n: int = 2048) -> dict:
             alive[j] = False
     keep = np.array(keep)
     ks = cs[keep]
-    # populations: a rank-size curve through the targets (log-log between anchors), the
-    # score deciding the order; a little noise so neighbours in rank are not in lockstep
+    # populations: a rank-size curve through the targets (log-log between anchors), handed
+    # out best site first.  A city's shadow: each one, as it is sized, lowers the score of
+    # the sites around it that are still waiting (by up to ~35% next to it, fading out over
+    # 220-1100 km with its size), so great cities don't come in clusters and their
+    # neighbours stay market towns.  Then noise, so sizes vary from place to place.
     anchors = sorted(CITY_TARGETS.items(), key=lambda kv: kv[1])
     (p1, r1), (p2, r2) = anchors[0], anchors[1]
     q = math.log(p1 / p2) / math.log(r2 / r1)
-    ar = np.array([1.0, r1, r2, TOWN_TARGET], np.float64)
-    ap = np.array([p1 * r1 ** q, p1, p2, MIN_POP], np.float64)
-    ranks = np.arange(1, len(keep) + 1, dtype=np.float64)
-    pop = np.exp(np.interp(np.log(ranks), np.log(ar), np.log(ap), right=np.log(MIN_POP) - 1))
+    ar = np.array([1.0, 3.0, r1, r2, TOWN_TARGET], np.float64)
+    ap = np.array([TOP_POP, p1 * (r1 / 3.0) ** q, p1, p2, MIN_POP], np.float64)
+    curve = lambda r: float(np.exp(np.interp(math.log(r), np.log(ar), np.log(ap), right=math.log(MIN_POP) - 1)))
+    kxyz = cxyz[keep]
+    ktree = cKDTree(kxyz)
+    adj = ks.astype(np.float64).copy()
+    heap = [(-adj[i], i) for i in range(len(keep))]
+    heapq.heapify(heap)
+    pop = np.zeros(len(keep))
+    done = np.zeros(len(keep), bool)
+    rank = 0
+    while heap:
+        sc, i = heapq.heappop(heap)
+        if done[i]:
+            continue
+        if -sc > adj[i] + 1e-9:                     # shadowed since it was queued
+            heapq.heappush(heap, (-adj[i], i))
+            continue
+        rank += 1
+        done[i] = True
+        pop[i] = curve(rank)
+        if pop[i] < 200_000:
+            continue
+        rad = 220 * (pop[i] / 2e5) ** 0.5            # km: 200k -> 220, 1M -> 490, 5M -> 1100
+        js = np.array(ktree.query_ball_point(kxyz[i], rad / R), int)
+        js = js[~done[js]]
+        if len(js):
+            d = np.linalg.norm(kxyz[js] - kxyz[i], axis=1) * R / rad
+            adj[js] *= 1 - SHADOW * (1 - d)
     rngp = np.random.default_rng(planet.seed + 909)
-    pop *= np.exp(rngp.normal(0, 0.08, len(pop)))
+    pop *= np.exp(rngp.normal(0, 0.2, len(pop)))
     b = q
     o = np.argsort(-pop)
     keep, pop = keep[o], pop[o]

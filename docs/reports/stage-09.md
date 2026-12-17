@@ -87,7 +87,9 @@ The score grows slowly with population, so good sites in thinner lands still mak
 
 ### 4. Placement and size
 - **Spacing.** The best sites are taken first. Each keeps the others at a distance that grows with its score: ~30 km for a market town, ~290 km for the greatest cities.
-- **Size.** Sizes follow a rank-size curve through the targets, with slope 0.62 between the millionth and the hundred-thousandth city, plus a little noise.
+- **Size.** Sizes follow a rank-size curve through the targets: 5 million for the greatest city, slope 0.62 between the millionth and the hundred-thousandth city, down to 20,000 near rank 1,500.
+- **A great city's shadow.** Sites are sized best first, and each city over 200,000 lowers the score of the sites still waiting around it: by up to 35% next to it, fading out over 220 km (200,000 people) to 1,100 km (5 million). Its neighbours drop down the ranking and stay market towns, so rich farmland gets one great city with smaller ones around it, not a cluster of great cities.
+- **Noise.** ±20% random noise (lognormal) on every size, so similar sites don't come out identical.
 - **Biome quotas.** Every biome over 0.4% of the land gets a share of cities and towns. The best site in an under-served biome trades its population with the smallest city of a well-served one.
 
 ## Results
@@ -96,27 +98,28 @@ The score grows slowly with population, so good sites in thinner lands still mak
 
 | Size | Count | Suggested population |
 |---|---|---|
-| Metropolis | 7 | 1.0–3.6 million |
-| Great city | 14 | 500,000–1 million |
-| City | 260 | 100,000–500,000 |
-| Town | 1,176 | 20,000–100,000 |
+| Metropolis | 7 | 1.2–5.8 million |
+| Great city | 18 | 500,000–1 million |
+| City | 253 | 100,000–500,000 |
+| Town | 1,113 | 20,000–100,000 |
 
-- **284** settlements over 100,000. Together they hold 68 million people (2.7%); all settlements together hold 116 million (4.6%).
+- **278** settlements over 100,000. Together they hold 72 million people (2.9%); all settlements together hold 120 million (4.8%).
+- **The shadow at work.** Before it, each city over 500,000 had on average 0.55 others of that size within 500 km; now 0.16. Cities over 100,000 within 600 km of a great city fell from 4.0 to 2.8 on average. Half the cities over 100,000 now fall between 107,000 and 458,000 (was 105,000–403,000).
 - **The largest:**
-  - 3.6 M at a river mouth in an equatorial marsh delta (1.0°S 110.9°W);
-  - 2.2 M on a mana well in temperate forest (40.9°S 147.6°W);
-  - 1.6 M on a mana well in rainforest (25.3°N 23.5°E);
-  - 1.3 M at an irrigated confluence (5.8°N 111.8°E);
-  - 1.3 M on a mana well (44.0°N 119.7°E).
+  - 5.8 M at a river mouth in an equatorial marsh delta (1.0°S 110.9°W);
+  - 2.5 M on a mana well in temperate forest (40.9°S 147.6°W);
+  - 1.8 M on a mana well (44.0°N 119.7°E);
+  - 1.4 M on a mana well in rainforest (25.3°N 23.5°E);
+  - 1.25 M at an irrigated confluence (5.8°N 111.8°E).
 
 **Settings of the cities over 100,000:**
 
 | Setting | Cities |
 |---|---|
-| Seaport | 140 |
-| Confluence | 53 |
-| River port | 44 |
-| Mana well | 23 |
+| Seaport | 139 |
+| Confluence | 51 |
+| River port | 40 |
+| Mana well | 25 |
 | River-mouth port | 13 |
 | Market town | 6 |
 | Oasis | 3 |
@@ -129,22 +132,22 @@ Among the towns there are also 12 oasis towns and 10 pass towns.
 
 | Biome | Cities | All | Land |
 |---|---|---|---|
-| Temperate broadleaf & mixed forest | 63 | 203 | 8.7% |
-| Tropical dry forest | 50 | 302 | 10.0% |
-| Mediterranean woodland & scrub | 46 | 157 | 12.0% |
-| Tropical rainforest | 45 | 357 | 13.3% |
-| Flooded grassland / marsh | 12 | 60 | 0.8% |
-| Tropical savanna | 8 | 123 | 8.1% |
-| Subtropical humid forest | 8 | 44 | 1.5% |
+| Temperate broadleaf & mixed forest | 57 | 195 | 8.7% |
+| Tropical dry forest | 52 | 285 | 10.0% |
+| Tropical rainforest | 49 | 340 | 13.3% |
+| Mediterranean woodland & scrub | 40 | 145 | 12.0% |
+| Flooded grassland / marsh | 12 | 59 | 0.8% |
+| Temperate conifer forest | 10 | 36 | 2.3% |
+| Tropical savanna | 9 | 115 | 8.1% |
+| Subtropical humid forest | 8 | 42 | 1.5% |
 | Xeric shrubland | 7 | 20 | 8.7% |
 | Temperate steppe | 7 | 18 | 7.7% |
-| Temperate conifer forest | 7 | 34 | 2.3% |
-| Mangrove | 6 | 44 | 0.2% |
-| Hot desert | 5 | 13 | 5.9% |
 | Cold desert | 5 | 13 | 5.6% |
-| Forest-steppe | 4 | 23 | 5.1% |
-| Taiga | 3 | 14 | 3.5% |
-| Temperate rainforest | 3 | 14 | 1.9% |
+| Hot desert | 5 | 13 | 5.9% |
+| Mangrove | 4 | 43 | 0.2% |
+| Forest-steppe | 4 | 22 | 5.1% |
+| Taiga | 3 | 13 | 3.5% |
+| Temperate rainforest | 2 | 14 | 1.9% |
 | Tundra | 2 | 4 | 1.7% |
 | Alpine meadow | 2 | 3 | 1.1% |
 | Canopy-deck jungle | 1 | 9 | 0.5% |
