@@ -24,12 +24,65 @@ Body text in Markdown.
   stays right when the world is regenerated; the body text is yours.
 * Use the **Edit** button on any article in the viewer to open its file here.
 
+## Adding new entries from the map
+
+In **Editing mode** the map has an **Add** tool:
+
+1. Pick **Add**, then click the map where the thing is.
+2. Choose a template and type a name:
+   * **Settlements:** city, town, village, port, fortress, outpost.
+   * **Sacred places:** temple, shrine, monastery, holy site.
+   * **History:** ruin, battlefield, tomb, monument.
+   * **Magical places:** godfall, magical place, bright spring.
+   * **Natural features:** mountain, cave, spring, waterfall, lake, forest, other.
+   * **Routes:** road, trade route, sea route, trail, pilgrim route, border.
+3. A point entry appears on the map at once. For a route, keep clicking along
+   its course and press **Finish** (or Enter). Clicking a settlement or site
+   makes the route pass through it and records it as a stop. Backspace undoes
+   the last point and Escape cancels.
+
+**New entry…** under the Editing mode switch starts an entry with no place on
+the map: a person, a people, a realm, a faith, an event, or a plain article.
+
+A new entry is a **draft**, kept in your browser only. Its article page has
+**Save to GitHub**, which opens the new file in the right folder, already
+filled in: the front matter with its place, blank fact fields, and the
+template's headings. Write as much as you like and commit it. After the site
+rebuilds the entry is on the map for everyone, and the draft goes away by
+itself. **Discard** throws a draft away.
+
+The front matter of such an entry:
+
+```markdown
+---
+id: amberhold
+title: Amberhold
+type: City
+template: city                  # see viewer/src/wiki/templates.ts
+lat: 12.3450                    # a point entry ...
+lon: -45.6780
+path: [[-45.678, 12.345], [-44.1, 13.0]]   # ... or a route: [lon, lat] points
+stops: [amberhold, saltmere]    # routes: the places it links
+population: 40,000              # template fields: filled ones show in the fact box
+founded:
+---
+```
+
+To move a place, edit its `lat:`/`lon:` (or a route's `path:`). The map
+readout at the bottom shows the coordinates under the pointer.
+
 ## Folders
 
 * `world/` - the planet, its moons, the calendar and other overview articles.
 * `geography/` - one article per named feature of the map. These started as
   generated stubs (`python -m worldgen.encyclopedia` adds stubs for new
   features and never overwrites an existing file). Rewrite them freely.
+* `places/` - settlements, sacred and historic sites, magical and natural
+  places added from the map (in `settlements/`, `sacred/`, `history/`,
+  `magical/`, `natural/`, `other/`).
+* `routes/` - roads, trade and sea routes, trails, pilgrim routes, borders.
+* `people/`, `peoples/`, `realms/`, `faiths/`, `history/`, `other/` - entries
+  with no place on the map.
 * `images/` - pictures used by articles.
 * `trash/` - articles taken off the map. A feature whose article is in here
   disappears from the map labels and the encyclopedia, but the file keeps its

@@ -23,6 +23,7 @@
           <button data-mode="explore" class="active" title="Pan, zoom and rotate; click a name to read about it">Explore</button>
           <button data-mode="inspect" title="Click the map to inspect a point">Inspect</button>
           <button data-mode="note" title="Click the map to pin a note">Note</button>
+          <button data-mode="add" class="edit-only" title="Click the map to add a place, settlement or route to the encyclopedia">Add</button>
         </div>
         <section id="inspect-box" hidden>
           <h2>Inspect <button class="icon tiny" id="inspect-close" title="Close">×</button></h2>
@@ -31,6 +32,10 @@
         <label class="row switch edit-mode" title="Also show the places still under their placeholder names, to name them">
           <input type="checkbox" id="edit-on" /><i></i><span>Editing mode<small id="edit-count" class="muted"></small></span>
         </label>
+        <div class="edit-only edit-tools">
+          <p class="hint">Pick <b>Add</b> and click the map for a settlement, site or route, or start an entry with no place:</p>
+          <button id="new-entry">New entry…</button>
+        </div>
         <details open>
           <summary>Labels</summary>
           <label class="row switch"><input type="checkbox" id="names-on" checked /><i></i> Place names</label>
@@ -73,6 +78,25 @@
         </menu>
       </form>
     </dialog>
+    <dialog id="new-dialog">
+      <form method="dialog">
+        <h3>New entry</h3>
+        <p id="new-where" class="muted"></p>
+        <input id="new-name" class="text" placeholder="Name" autocomplete="off" />
+        <div id="new-templates"></div>
+        <p id="new-hint" class="muted small"></p>
+        <menu>
+          <button value="cancel" formnovalidate>Cancel</button>
+          <button id="new-ok" value="ok" disabled>Create</button>
+        </menu>
+      </form>
+    </dialog>
+    <div id="drawbar" class="pill" hidden>
+      <span id="draw-msg"></span>
+      <button id="draw-undo">Undo</button>
+      <button id="draw-done" class="primary">Finish</button>
+      <button id="draw-cancel">Cancel</button>
+    </div>
     <script type="module" src="./src/main.ts"></script>
   </body>
 </html>

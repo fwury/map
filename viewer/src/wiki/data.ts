@@ -1,5 +1,6 @@
 // The world encyclopedia: Markdown articles from /encyclopedia (bundled at build
 // time) joined to the map's gazetteer features (labels and points of interest).
+import { TEMPLATE, densify, entryFile, pathKm, type Draft } from "./templates";
 import { marked } from "marked";
 
 export interface GFeature {
@@ -19,7 +20,8 @@ export interface GFeature {
   thumb?: boolean;
   parent?: string;
   elev_m?: number;
-  group?: string;          // Stage 8 places: landscape | human | magic (already named)
+  group?: string;          // Stage 8 places: landscape | human | magic | author (already named)
+  section?: string;        // author entries: their encyclopedia section
 }
 
 export interface Article {
@@ -35,6 +37,8 @@ export interface Article {
   auto?: boolean;          // no file yet: generated from the map data
   named: boolean;          // renamed from its placeholder (or not a map feature)
   search: string;          // lower-case haystack
+  draft?: boolean;         // made on the map, kept in this browser until its file exists
+  template?: string;
 }
 
 const RAW = import.meta.glob("../../../encyclopedia/**/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
@@ -58,6 +62,10 @@ export const SECTIONS: [string, string][] = [
   ["wonders", "Natural wonders"],
   ["magical", "Magical places"],
   ["shaped", "Shaped landscapes"],
+  ["settlements", "Settlements"],
+  ["sites", "Sacred & historic sites"],
+  ["routes", "Routes & borders"],
+  ["people", "Peoples, realms & history"],
   ["poi", "Points of interest"],
   ["other", "Other"],
 ];
@@ -74,7 +82,7 @@ const KIND_SECTION: Record<string, string> = {
 
 const GROUP_SECTION: Record<string, string> = { landscape: "wonders", magic: "magical", human: "shaped" };
 function sectionOf(f: GFeature): string {
-  return (f.group && GROUP_SECTION[f.group]) ?? KIND_SECTION[f.kind] ?? (f.cat === "poi" ? "poi" : "other");
+  return f.section ?? (f.group && GROUP_SECTION[f.group]) ?? KIND_SECTION[f.kind] ?? (f.cat === "poi" ? "poi" : "other");
 }
 
 function frontMatter(src: string): [Record<string, string>, string] {
@@ -103,6 +111,12 @@ export const fmtLL = (lat: number, lon: number) =>
   `${Math.abs(lat).toFixed(1)}°${lat >= 0 ? "N" : "S"} ${Math.abs(lon).toFixed(1)}°${lon >= 0 ? "E" : "W"}`;
 
 const EDIT_KEY = "worldmap.editing";
+const DRAFT_KEY = "worldmap.drafts";
+
+const num = (v: string | undefined) => (v === undefined || v.trim() === "" || isNaN(+v) ? undefined : +v);
+function parseList(v: string | undefined): string[] {
+  return (v || "").replace(/^\[|\]$/g, "").split(",").map((x) => x.trim()).filter(Boolean);
+}
 
 export class Wiki {
   articles = new Map<string, Article>();
@@ -114,7 +128,10 @@ export class Wiki {
   features = new Map<string, GFeature>();
   children = new Map<string, GFeature[]>();
 
-  constructor(allFeats: GFeature[], private dataUrl: string) {
+  /** author entries added or removed (labels re-read the feature list) */
+  onFeatures: () => void = () => {};
+
+  constructor(allFeats: GFeature[], private dataUrl: string, private radiusKm = 7645) {
     for (const [path, src] of Object.entries(RAW)) {
       if (!path.includes("/encyclopedia/trash/")) continue;
       const [fm] = frontMatter(src);
@@ -136,14 +153,23 @@ export class Wiki {
       const file = "encyclopedia/" + path.split("/encyclopedia/")[1];
       if (file.endsWith("README.md") || file.startsWith("encyclopedia/trash/")) continue;
       const id = fm.id || file.split("/").pop()!.replace(/\.md$/, "");
-      const feature = this.features.get(fm.feature || id);
+      let feature = this.features.get(fm.feature || id);
+      // an entry made on the map: its place comes from its own front matter
+      if (!feature && fm.template && TEMPLATE.has(fm.template)) {
+        const g = this.authorFeature({
+          id, title: fm.title || id, template: fm.template, lat: num(fm.lat), lon: num(fm.lon),
+          path: fm.path ? safeJSON(fm.path) : undefined, stops: parseList(fm.stops), created: "",
+        }, fm);
+        if (g) { feature = g; this.feats.push(g); this.features.set(g.id, g); }
+      }
       const section = file.startsWith("encyclopedia/world/") ? "world"
         : feature ? sectionOf(feature) : "other";
       const aliases = (fm.aliases || "").replace(/^\[|\]$/g, "").split(",").map((s) => s.trim()).filter(Boolean);
       this.add({
         id, title: fm.title || feature?.name || id, type: fm.type || feature?.type || "", body, file, feature,
         image: imageUrl(fm.image) ?? (feature?.thumb ? `${dataUrl}thumbs/${feature.id}.jpg` : undefined),
-        aliases, section, search: "", named: !feature || !!feature.group || (fm.title ?? feature.name) !== feature.name,
+        aliases, section: fm.template ? TEMPLATE.get(fm.template)?.section ?? section : section, search: "",
+        named: !feature || !!feature.group || (fm.title ?? feature.name) !== feature.name, template: fm.template,
       });
     }
     const covered = new Set<string>();
@@ -157,7 +183,82 @@ export class Wiki {
         section: sectionOf(f), search: "", named: !!f.group,
       });
     }
+    // entries made on the map in this browser whose files don't exist yet
+    const keep = this.loadDrafts().filter((d) => !this.articles.has(d.id));
+    for (const d of keep) this.addDraftArticle(d);
+    this.saveDrafts(keep);
   }
+
+  /** Map feature for an entry made on the map (a point or a route). */
+  private authorFeature(d: Draft, fm: Record<string, string> = {}): GFeature | undefined {
+    const t = TEMPLATE.get(d.template);
+    if (!t || t.where === "none") return undefined;
+    const facts: Record<string, string> = {};
+    for (const [k, label] of t.fields) if (fm[k]?.trim()) facts[label] = fm[k].trim();
+    const base = { id: d.id, kind: t.key, name: d.title, type: fm.type || t.label, rank: t.rank, group: "author", section: t.section };
+    if (t.where === "route") {
+      const p = d.path?.filter((q) => Array.isArray(q) && q.length === 2) as [number, number][] | undefined;
+      if (!p || p.length < 2) return undefined;
+      const L = pathKm(p, this.radiusKm);
+      if (!facts.Length) facts.Length = `~${Math.round(L).toLocaleString()} km`;
+      d.stops?.forEach((s, i) => (facts[i === 0 ? "From" : i === d.stops!.length - 1 ? "To" : `Via ${i}`] = s));
+      const dense = densify(p, this.radiusKm);
+      const mid = dense[dense.length >> 1];
+      let lo0 = 180, lo1 = -180, la0 = 90, la1 = -90;
+      for (const [lo, la] of p) { lo0 = Math.min(lo0, lo); lo1 = Math.max(lo1, lo); la0 = Math.min(la0, la); la1 = Math.max(la1, la); }
+      return { ...base, cat: "route", anchor: mid, path: dense, len_km: Math.round(L), width_km: 0, bbox: [lo0, la0, lo1, la1], facts };
+    }
+    if (d.lat === undefined || d.lon === undefined) return undefined;
+    return { ...base, cat: "poi", anchor: [d.lon, d.lat], facts };
+  }
+
+  private loadDrafts(): Draft[] {
+    try { return JSON.parse(localStorage.getItem(DRAFT_KEY) || "[]"); } catch { return []; }
+  }
+  private saveDrafts(ds: Draft[]) { localStorage.setItem(DRAFT_KEY, JSON.stringify(ds)); }
+
+  private addDraftArticle(d: Draft): Article {
+    const t = TEMPLATE.get(d.template)!;
+    const f = this.authorFeature(d);
+    if (f) { this.feats.push(f); this.features.set(f.id, f); }
+    const file = entryFile(d);
+    const a: Article = {
+      id: d.id, title: d.title, type: t.label, body: file.replace(/^---[\s\S]*?---\n/, ""), feature: f, aliases: [],
+      section: t.section, search: "", named: true, draft: true, template: t.key,
+    };
+    this.add(a);
+    this.byFeature = undefined;
+    return a;
+  }
+
+  /** A free id for a new entry. */
+  freeId(title: string, slug: (s: string) => string): string {
+    const b = slug(title);
+    let id = b, i = 2;
+    while (this.articles.has(id) || this.features.has(id)) id = `${b}-${i++}`;
+    return id;
+  }
+
+  /** Start a new entry from the map; kept in this browser until its file is in the repository. */
+  addDraft(d: Draft): Article {
+    const a = this.addDraftArticle(d);
+    this.saveDrafts([...this.loadDrafts().filter((x) => x.id !== d.id), d]);
+    this.onFeatures();
+    this.onChange();
+    return a;
+  }
+
+  discardDraft(id: string) {
+    this.saveDrafts(this.loadDrafts().filter((x) => x.id !== id));
+    this.articles.delete(id);
+    this.features.delete(id);
+    this.feats = this.feats.filter((f) => f.id !== id);
+    this.byFeature = undefined;
+    this.onFeatures();
+    this.onChange();
+  }
+
+  draftOf(id: string): Draft | undefined { return this.loadDrafts().find((d) => d.id === id); }
 
   private add(a: Article) {
     const loc = a.feature ? fmtLL(a.feature.anchor[1], a.feature.anchor[0]) : "";
@@ -212,6 +313,11 @@ export class Wiki {
   }
 
   editUrl(a: Article): string {
+    if (a.draft) {
+      const d = this.draftOf(a.id);
+      const t = TEMPLATE.get(a.template!)!;
+      if (d) return `https://github.com/${REPO}/new/${BRANCH}/encyclopedia/${t.folder}?filename=${encodeURIComponent(a.id + ".md")}&value=${encodeURIComponent(entryFile(d))}`;
+    }
     if (a.file) return `https://github.com/${REPO}/edit/${BRANCH}/${a.file}`;
     const f = a.feature!;
     const dir = f.cat === "poi" ? "geography/points-of-interest" : "geography/other";
@@ -287,6 +393,10 @@ export class Wiki {
     out.sort((x, y) => x[0] - y[0]);
     return out.slice(0, n).map((x) => x[1]);
   }
+}
+
+function safeJSON(s: string): any {
+  try { return JSON.parse(s); } catch { return undefined; }
 }
 
 function autoBody(f: GFeature): string {

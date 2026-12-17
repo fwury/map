@@ -12,7 +12,8 @@ import { RefinedReliefProvider } from "./detail/provider";
 import type { Manifest } from "./types";
 import { Wiki, type GFeature, type Article } from "./wiki/data";
 import { LabelLayer } from "./wiki/labels";
-import { Sidebar } from "./wiki/sidebar";
+import { Sidebar, iconCanvas } from "./wiki/sidebar";
+import { TEMPLATES, slugify, type Template, type Where } from "./wiki/templates";
 import "./style.css";
 
 (window as any).CESIUM_BASE_URL = "./cesium/";
@@ -302,17 +303,18 @@ async function main() {
 
   // ---- modes & mouse -------------------------------------------------------
   let mode = "explore";
+  const setMode = (m: string) => {
+    mode = m;
+    document.querySelectorAll<HTMLButtonElement>(".modes button").forEach((x) => x.classList.toggle("active", x.dataset.mode === m));
+    scene.canvas.style.cursor = mode === "explore" ? "" : "crosshair";
+  };
   document.querySelectorAll<HTMLButtonElement>(".modes button").forEach((b) =>
-    b.addEventListener("click", () => {
-      mode = b.dataset.mode!;
-      document.querySelectorAll(".modes button").forEach((x) => x.classList.toggle("active", x === b));
-      scene.canvas.style.cursor = mode === "explore" ? "" : "crosshair";
-    }));
+    b.addEventListener("click", () => setMode(b.dataset.mode!)));
 
   // ---- labels, points of interest and the encyclopedia ----------------------
   let feats: GFeature[] = [];
   try { feats = (await (await fetch(DATA + "gazetteer.json")).json()).features; } catch (e) { console.warn("gazetteer", e); }
-  const wiki = new Wiki(feats, DATA);
+  const wiki = new Wiki(feats, DATA, manifest.planet.radius_km);
   const labels = new LabelLayer(viewer, wiki.feats, {
     radius: R, elevAt,
     nameOf: (id) => wiki.nameOf(id),
@@ -350,7 +352,116 @@ async function main() {
   };
   editOn.checked = wiki.editing;
   editHint();
-  editOn.addEventListener("change", () => wiki.setEditing(editOn.checked));
+  const setEditClass = () => {
+    document.body.classList.toggle("editing", wiki.editing);
+    if (!wiki.editing && mode === "add") setMode("explore");
+  };
+  setEditClass();
+  editOn.addEventListener("change", () => { wiki.setEditing(editOn.checked); setEditClass(); });
+  wiki.onFeatures = () => labels.setFeatures(wiki.feats);
+
+  // ---- new entries: settlements, sites, routes ... (editing mode) ------------
+  const newDlg = $<HTMLDialogElement>("#new-dialog");
+  const newName = $<HTMLInputElement>("#new-name");
+  const newOk = $<HTMLButtonElement>("#new-ok");
+  let pick: Template | null = null;
+  const openNewDialog = (where: Where[], at?: { lat: number; lon: number }): Promise<{ t: Template; name: string } | null> => {
+    $("#new-where").textContent = at ? `At ${fmtLL(at.lat, at.lon)}` : "An entry with no place on the map";
+    const box = $("#new-templates");
+    box.innerHTML = "";
+    pick = null;
+    newOk.disabled = true;
+    newOk.textContent = "Create";
+    $("#new-hint").textContent = "";
+    const groups = new Map<string, Template[]>();
+    for (const t of TEMPLATES) if (where.includes(t.where)) {
+      if (!groups.has(t.group)) groups.set(t.group, []);
+      groups.get(t.group)!.push(t);
+    }
+    const upd = () => { newOk.disabled = !pick || !newName.value.trim(); };
+    for (const [g, list] of groups) {
+      const h = document.createElement("h4"); h.textContent = g;
+      const grid = document.createElement("div"); grid.className = "grid";
+      for (const t of list) {
+        const b = document.createElement("button");
+        b.type = "button";
+        const ic = t.where === "route" ? iconCanvas(t.icon[0], "dot", 8) : iconCanvas(t.icon[0], t.icon[1], 8);
+        b.append(ic, document.createTextNode(t.label));
+        b.addEventListener("click", () => {
+          pick = t;
+          box.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
+          newOk.textContent = t.where === "route" ? "Draw route" : "Create";
+          $("#new-hint").textContent = t.where === "route"
+            ? "Click along the map to draw it; click a settlement or site to pass through it."
+            : `Sections: ${t.sections.join(", ")}.`;
+          upd();
+          newName.focus();
+        });
+        grid.appendChild(b);
+      }
+      box.append(h, grid);
+    }
+    newName.value = "";
+    newName.oninput = upd;
+    newDlg.showModal();
+    newName.focus();
+    return new Promise((res) => {
+      newDlg.addEventListener("close", () => res(newDlg.returnValue === "ok" && pick && newName.value.trim()
+        ? { t: pick, name: newName.value.trim() } : null), { once: true });
+    });
+  };
+  newName.addEventListener("keydown", (e) => { if (e.key === "Enter" && newOk.disabled) e.preventDefault(); });
+  const create = (t: Template, name: string, extra: { lat?: number; lon?: number; path?: [number, number][]; stops?: string[] }) => {
+    const a = wiki.addDraft({ id: wiki.freeId(name, slugify), title: name, template: t.key, created: new Date().toISOString(), ...extra });
+    sidebar.open(a.id);
+  };
+  $("#new-entry").addEventListener("click", async () => {
+    const r = await openNewDialog(["none"]);
+    if (r) create(r.t, r.name, {});
+  });
+
+  // drawing a route: clicked points, snapped to places when a symbol is clicked
+  let drawing: { t: Template; name: string; pts: [number, number][]; stops: string[] } | null = null;
+  const drawbar = $("#drawbar");
+  const drawUpd = () => {
+    labels.sketch = drawing ? drawing.pts : null;
+    if (drawing) labels.sketchColour = drawing.t.icon[0];
+    drawbar.hidden = !drawing;
+    if (drawing) $("#draw-msg").textContent = `${drawing.name}: ${drawing.pts.length} point${drawing.pts.length === 1 ? "" : "s"}` +
+      (drawing.pts.length < 2 ? " · click the map to continue" : "");
+    $<HTMLButtonElement>("#draw-done").disabled = !drawing || drawing.pts.length < 2;
+    scene.requestRender();
+  };
+  const drawAdd = (ll: { lat: number; lon: number } | null, snap: string | null) => {
+    if (!drawing) return;
+    const f = snap ? wiki.features.get(snap) : undefined;
+    if (f && f.cat === "poi") {
+      drawing.pts.push([f.anchor[0], f.anchor[1]]);
+      drawing.stops.push(wiki.forFeature(f.id)?.id ?? f.id);
+    } else if (ll) drawing.pts.push([ll.lon, ll.lat]);
+    drawUpd();
+  };
+  const drawEnd = (save: boolean) => {
+    const d = drawing;
+    drawing = null;
+    drawUpd();
+    if (save && d && d.pts.length >= 2) create(d.t, d.name, { path: d.pts, stops: d.stops });
+  };
+  $("#draw-undo").addEventListener("click", () => {
+    if (!drawing) return;
+    const p = drawing.pts.pop();
+    const last = drawing.stops[drawing.stops.length - 1];
+    if (p && last && wiki.features.get(wiki.get(last)?.feature?.id ?? last)?.anchor.every((v, i) => v === p[i])) drawing.stops.pop();
+    drawUpd();
+  });
+  $("#draw-done").addEventListener("click", () => drawEnd(true));
+  $("#draw-cancel").addEventListener("click", () => drawEnd(false));
+  window.addEventListener("keydown", (e) => {
+    if (!drawing || (e.target as HTMLElement).closest("input, textarea")) return;
+    if (e.key === "Escape") drawEnd(false);
+    else if (e.key === "Enter") drawEnd(true);
+    else if (e.key === "Backspace") $("#draw-undo").click();
+  });
   const prevChange = wiki.onChange;
   wiki.onChange = () => { prevChange(); scene.requestRender(); };
   $<HTMLInputElement>("#names-on").addEventListener("change", (e) => { labels.showNames = (e.target as HTMLInputElement).checked; scene.requestRender(); });
@@ -374,11 +485,27 @@ async function main() {
       labels.hover = h;
       scene.requestRender();
     }
-    scene.canvas.style.cursor = h ? "pointer" : mode === "explore" ? "" : "crosshair";
+    scene.canvas.style.cursor = h && !(mode === "add" && !drawing) ? "pointer" : mode === "explore" ? "" : "crosshair";
   }, ScreenSpaceEventType.MOUSE_MOVE);
 
   handler.setInputAction(async (c: ScreenSpaceEventHandler.PositionedEvent) => {
     const hit = labels.hit(c.position.x, c.position.y);
+    if (drawing) {
+      const ll = pickLL(c.position);
+      drawAdd(ll, hit);
+      return;
+    }
+    if (mode === "add") {
+      const ll = pickLL(c.position);
+      if (!ll) return;
+      const r = await openNewDialog(["point", "route"], ll);
+      if (!r) return;
+      if (r.t.where === "route") {
+        drawing = { t: r.t, name: r.name, pts: [], stops: [] };
+        drawAdd(ll, hit);
+      } else create(r.t, r.name, { lat: ll.lat, lon: ll.lon });
+      return;
+    }
     if (hit && mode !== "note") {
       sidebar.open(hit);
       return;

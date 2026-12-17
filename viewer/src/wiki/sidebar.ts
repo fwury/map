@@ -278,9 +278,13 @@ export class Sidebar {
         <div class="sub"></div>
         <div class="actions">
           ${f ? `<button class="act show">${ICON.pin}<span>Show on map</span></button>` : ""}
-          <a class="act edit" target="_blank" rel="noopener">${ICON.edit}<span>${a.auto ? "Write article" : a.feature && !a.named ? "Name & edit" : "Edit"}</span></a>
+          <a class="act edit${a.draft ? " draft" : ""}" target="_blank" rel="noopener">${ICON.edit}<span>${a.draft ? "Save to GitHub" : a.auto ? "Write article" : a.feature && !a.named ? "Name & edit" : "Edit"}</span></a>
           ${this.wiki.editing && a.file && a.feature ? `<button class="act trash">${ICON.x}<span>Trash</span></button>` : ""}
+          ${a.draft ? `<button class="act trash discard">${ICON.x}<span>Discard</span></button>` : ""}
         </div>
+        ${a.draft ? `<div class="draft-help"><b>Draft.</b> This entry is only in this browser so far. <b>Save to GitHub</b> opens the new file,
+          already filled in from its template, with its place on the map; write as much as you like and commit it.
+          It appears for everyone after the site rebuilds, and the draft here then goes away by itself.</div>` : ""}
         <div class="trash-help" hidden>
           To hide this place, move its file into <b>encyclopedia/trash/</b> (it can be moved back any time).
           Run this in <b>pipeline/</b>, or ask Claude:<br/>
@@ -299,9 +303,14 @@ export class Sidebar {
     img?.addEventListener("error", () => img.closest("figure")?.remove());
     const edit = page.querySelector<HTMLAnchorElement>(".edit")!;
     edit.href = this.wiki.editUrl(a);
-    edit.title = a.auto ? "Create this article in the repository" : `Edit ${a.file} on GitHub`;
+    edit.title = a.draft ? "Create this entry's file in the repository" : a.auto ? "Create this article in the repository" : `Edit ${a.file} on GitHub`;
     page.querySelector(".show")?.addEventListener("click", () => this.hooks.flyTo(a));
-    page.querySelector(".trash")?.addEventListener("click", () => {
+    page.querySelector(".discard")?.addEventListener("click", () => {
+      if (!confirm(`Discard the draft “${a.title}”?`)) return;
+      this.home();
+      this.wiki.discardDraft(a.id);
+    });
+    page.querySelector(".trash:not(.discard)")?.addEventListener("click", () => {
       const h = page.querySelector<HTMLElement>(".trash-help")!;
       h.hidden = !h.hidden;
     });
@@ -333,7 +342,7 @@ export class Sidebar {
       for (const b of list) ul.appendChild(this.row(b));
       rel.append(h, ul);
     }
-    page.querySelector(".src")!.textContent = a.file ? a.file : "Not yet in the encyclopedia folder";
+    page.querySelector(".src")!.textContent = a.file ? a.file : a.draft ? "Draft in this browser" : "Not yet in the encyclopedia folder";
   }
 }
 
@@ -341,7 +350,7 @@ function esc(s: string) {
   return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
 }
 
-function iconCanvas(col: string, glyph: string, r: number): HTMLCanvasElement {
+export function iconCanvas(col: string, glyph: string, r: number): HTMLCanvasElement {
   const dpr = window.devicePixelRatio || 1;
   const c = document.createElement("canvas");
   const s = r * 2 + 2;

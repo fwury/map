@@ -294,3 +294,32 @@ ul.list .tag {
 .trash-help code { user-select: all; background: rgba(0,0,0,0.35); padding: 2px 6px; border-radius: 5px; font-size: 11.5px; display: inline-block; margin: 4px 0; word-break: break-all; }
 .article .act.trash { background: rgba(255, 69, 58, 0.12); color: #ff8a80; }
 .article .act.trash:hover { background: rgba(255, 69, 58, 0.22); }
+
+/* ---------------------------------------------------------------- new entries */
+body:not(.editing) .edit-only { display: none !important; }
+.edit-tools { margin: -2px 0 10px; }
+.edit-tools .hint { margin: 0 0 6px; }
+#new-dialog { width: 440px; }
+#new-dialog input.text {
+  width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; color: var(--fg); background: #111114;
+  border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin: 6px 0 10px;
+}
+#new-templates { max-height: 46vh; overflow: auto; }
+#new-templates h4 { margin: 10px 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+#new-templates .grid { display: flex; flex-wrap: wrap; gap: 5px; }
+#new-templates button {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px 4px 5px; border-radius: 999px;
+  font-size: 12.5px; background: var(--raise); border: 1px solid transparent; color: var(--fg);
+}
+#new-templates button.on { border-color: var(--accent); background: rgba(10, 132, 255, 0.18); }
+#new-templates button canvas { flex: none; }
+#new-dialog .small { font-size: 12px; min-height: 1.2em; }
+#new-ok:not(:disabled) { background: var(--accent); border-color: var(--accent); }
+#drawbar {
+  position: absolute; left: 50%; bottom: 52px; transform: translateX(-50%); display: flex; align-items: center; gap: 8px;
+  padding: 6px 8px 6px 14px; z-index: 5; font-size: 13px;
+}
+#drawbar button { padding: 4px 10px; border-radius: 8px; }
+#drawbar button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.article .act.draft { background: rgba(255, 159, 10, 0.14); color: #ffb340; }
+.draft-help { font-size: 12.5px; color: var(--fg2); background: rgba(255, 159, 10, 0.1); border-radius: 10px; padding: 10px 12px; margin: -4px 0 14px; }

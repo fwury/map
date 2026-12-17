@@ -109,10 +109,10 @@ Every place is now **unique** (one of each, with a few named exceptions). A rend
 **Removed:** duskleaf, goldleaf and rustleaf forests, kelp coast, fog desert, mirrorflat, skylight cavern-land, terrace-pools, Glass Shallows, Stormstruck Plain, Twinned Lakes, Battery Wood, Turning Wood, Eclipse Tracks, Metal Wood, Rust Waste, Imprinted Province, Flicker Country, Starving Shrine-Land, and the industrial sites.
 
 ### 7. Map and encyclopedia
+- In editing mode, the **Add** tool creates new entries from the map: settlements, sacred and historic sites, magical and natural places, and routes drawn point by point. See `encyclopedia/README.md`.
 - Rendered places get an italic region label; map points get the purple star.
 - The encyclopedia has three new sections: **Natural wonders**, **Magical places** and **Shaped landscapes**. They show without editing mode, because every place already has its name.
-- Each article's text is your own description from `docs/lore/` (`landscapes.md`, `magical-biomes.md`, `biomes-and-geography.md`), matched by name. Blackleaf Forest and Violetleaf Meadows have no description there yet, so they have a short placeholder.
+- Each article's text is your own description from `docs/lore/` (`landscapes.md`, `magical-biomes.md`, `biomes-and-geography.md`), matched by name. Blackleaf Forest and Violetleaf Meadows had no description there; I drafted both in `landscapes.md` (marked as drafts) for you to revise.
 
 ## Questions
-1. **Blackleaf Forest and Violetleaf Meadows** have placeholder text. Do you want to write them, or should I draft them?
-2. **Wandering Massif.** Should the rivers be re-routed around it? That means re-running Stage 6 with the massif included.
+1. **Wandering Massif.** Should the rivers be re-routed around it? That means re-running Stage 6 with the massif included.

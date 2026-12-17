@@ -4,6 +4,7 @@
 // zoom, and decluttered by importance. Points of interest get a round icon.
 import { Cartesian2, Cartesian3, SceneTransforms, type Viewer } from "cesium";
 import type { GFeature } from "./data";
+import { TEMPLATES } from "./templates";
 
 interface Style {
   color: string;
@@ -61,6 +62,15 @@ export const POI: Record<string, [string, string]> = {
   "volcanic-field": ["#b5543a", "cones"],
 };
 
+// symbols of entries made on the map
+for (const t of TEMPLATES) if (t.where === "point" && !POI[t.key]) POI[t.key] = t.icon;
+const ROUTE: Record<string, [string, number[]]> = {};
+const DASH: Record<string, number[]> = { solid: [], dash: [10, 6], dot: [2, 5], dashdot: [10, 4, 2, 4] };
+for (const t of TEMPLATES) if (t.where === "route") {
+  ROUTE[t.key] = [t.icon[0], DASH[t.icon[1]] ?? []];
+  STYLES[t.key] = { color: t.icon[0], italic: true, weight: 600, track: 0.08, size: [10, 11.5] };
+}
+
 const PRIORITY: Record<string, number> = {
   continent: 1.2, ocean: 1.1, sea: 0.45, "ice-sheet": 0.3, desert: 0.3, mountains: 0.28, river: 0.15, lake: 0.22,
   "salt-lake": 0.22, rainforest: 0.2, island: 0.2, islands: 0.15,
@@ -107,30 +117,47 @@ export class LabelLayer {
   private placed: Placed[] = [];
   private widthCache = new Map<string, number>();
   private scratch = new Cartesian3();
+  private routeHits: { id: string; pts: number[][] }[] = [];
+  /** a route being drawn: clicked points (lon, lat) */
+  sketch: [number, number][] | null = null;
+  sketchColour = "#ffffff";
 
   constructor(private viewer: Viewer, feats: GFeature[], private opt: LabelOptions) {
     this.canvas = document.createElement("canvas");
     this.canvas.id = "labels";
     viewer.container.appendChild(this.canvas);
     this.ctx = this.canvas.getContext("2d")!;
-    const toN = (lon: number, lat: number) => Cartesian3.normalize(Cartesian3.fromDegrees(lon, lat, 0), new Cartesian3());
-    for (const f of feats) {
-      const style = f.cat === "poi" ? undefined : STYLES[f.kind];
-      if (f.cat !== "poi" && !style) continue;
-      const it: Prepared = {
-        f, style, text: style?.upper ? f.name.toUpperCase() : f.name, base: f.name, dim: false,
-        n: toN(f.anchor[0], f.anchor[1]), h: Math.max(0, opt.elevAt(f.anchor[1], f.anchor[0])),
-        prio: f.rank + (PRIORITY[f.kind] ?? 0) + (f.cat === "poi" ? 0.05 : 0),
-      };
-      if (f.path && f.path.length > 1) {
-        it.pn = f.path.map(([lo, la]) => toN(lo, la));
-        it.ph = Float32Array.from(f.path, ([lo, la]) => f.kind === "river" ? 0 : Math.max(0, opt.elevAt(la, lo)));
-      }
-      this.items.push(it);
-    }
+    for (const f of feats) this.prepare(f);
     this.items.sort((a, b) => b.prio - a.prio);
     viewer.scene.postRender.addEventListener(() => this.draw());
     new ResizeObserver(() => viewer.scene.requestRender()).observe(viewer.container);
+  }
+
+  private prepare(f: GFeature) {
+    const opt = this.opt;
+    const toN = (lon: number, lat: number) => Cartesian3.normalize(Cartesian3.fromDegrees(lon, lat, 0), new Cartesian3());
+    const style = f.cat === "poi" ? undefined : STYLES[f.kind];
+    if (f.cat !== "poi" && !style) return;
+    const it: Prepared = {
+      f, style, text: style?.upper ? f.name.toUpperCase() : f.name, base: f.name, dim: false,
+      n: toN(f.anchor[0], f.anchor[1]), h: Math.max(0, opt.elevAt(f.anchor[1], f.anchor[0])),
+      prio: f.rank + (PRIORITY[f.kind] ?? 0) + (f.cat === "poi" ? 0.05 : 0),
+    };
+    if (f.path && f.path.length > 1) {
+      it.pn = f.path.map(([lo, la]) => toN(lo, la));
+      it.ph = Float32Array.from(f.path, ([lo, la]) => f.kind === "river" ? 0 : Math.max(0, opt.elevAt(la, lo)));
+    }
+    this.items.push(it);
+  }
+
+  /** Re-read the features (entries were added or removed on the map). */
+  setFeatures(feats: GFeature[]) {
+    const have = new Set(this.items.map((i) => i.f.id));
+    const want = new Set(feats.map((f) => f.id));
+    this.items = this.items.filter((i) => want.has(i.f.id));
+    for (const f of feats) if (!have.has(f.id)) this.prepare(f);
+    this.items.sort((a, b) => b.prio - a.prio);
+    this.viewer.scene.requestRender();
   }
 
   private font(s: Style, size: number) {
@@ -215,6 +242,8 @@ export class LabelLayer {
     const maxDim = Math.max(W, H);
     const sel = this.selected ? this.items.find((i) => i.f.id === this.selected) : undefined;
     if (sel) this.drawSelection(sel, cam);
+    this.drawRoutes(cam);
+    if (this.sketch) this.drawSketch(cam);
     const tmp = new Cartesian2();
     for (const it of this.items) {
       const f = it.f;
@@ -407,6 +436,64 @@ export class LabelLayer {
     }
   }
 
+  /** Screen polyline of a path of unit normals, split where it goes out of sight. */
+  private screenRuns(pn: Cartesian3[], ph: ArrayLike<number> | null, cam: Cartesian3): number[][][] {
+    const runs: number[][][] = [];
+    let cur: number[][] = [];
+    const tmp = new Cartesian2();
+    for (let i = 0; i < pn.length; i++) {
+      const s = this.project(pn[i], ph ? ph[i] : 0, cam, tmp);
+      if (s) cur.push([s.x, s.y]);
+      else if (cur.length) { runs.push(cur); cur = []; }
+    }
+    if (cur.length) runs.push(cur);
+    return runs;
+  }
+
+  private strokeRuns(runs: number[][][], col: string, width: number, dash: number[]) {
+    const ctx = this.ctx;
+    ctx.save();
+    ctx.lineCap = "round"; ctx.lineJoin = "round";
+    for (const [c, w, d] of [["rgba(8, 12, 18, 0.55)", width + 2.5, []], [col, width, dash]] as [string, number, number[]][]) {
+      ctx.strokeStyle = c; ctx.lineWidth = w; ctx.setLineDash(d);
+      ctx.beginPath();
+      for (const r of runs) r.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  /** Roads, trade routes, sea routes and borders made on the map. */
+  private drawRoutes(cam: Cartesian3) {
+    this.routeHits = [];
+    if (!this.showNames && !this.showPoi) return;
+    for (const it of this.items) {
+      const f = it.f;
+      if (f.cat !== "route" || !it.pn) continue;
+      if (this.opt.nameOf(f.id) === null && f.id !== this.selected) continue;
+      const [col, dash] = ROUTE[f.kind] ?? ["#ffffff", []];
+      const runs = this.screenRuns(it.pn, it.ph!, cam);
+      const hi = f.id === this.selected ? "#ffd75e" : f.id === this.hover ? "#ffffff" : col;
+      this.strokeRuns(runs, hi, f.id === this.selected || f.id === this.hover ? 3.2 : 2.2, dash);
+      for (const r of runs) this.routeHits.push({ id: f.id, pts: r });
+    }
+  }
+
+  private drawSketch(cam: Cartesian3) {
+    const sk = this.sketch!;
+    const toN = (lon: number, lat: number) => Cartesian3.normalize(Cartesian3.fromDegrees(lon, lat, 0), new Cartesian3());
+    const pn = sk.map(([lo, la]) => toN(lo, la));
+    const ph = sk.map(([lo, la]) => Math.max(0, this.opt.elevAt(la, lo)));
+    const runs = this.screenRuns(pn, ph, cam);
+    this.strokeRuns(runs, this.sketchColour, 2.6, [8, 5]);
+    const ctx = this.ctx;
+    for (const r of runs) for (const [x, y] of r) {
+      ctx.beginPath(); ctx.arc(x, y, 4.5, 0, Math.PI * 2);
+      ctx.fillStyle = "#fff"; ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = this.sketchColour; ctx.stroke();
+    }
+  }
+
   private drawSelection(it: Prepared, cam: Cartesian3) {
     const ctx = this.ctx;
     if (it.pn && it.f.kind === "river") {
@@ -432,6 +519,14 @@ export class LabelLayer {
     for (let i = this.placed.length - 1; i >= 0; i--)
       for (const b of this.placed[i].boxes)
         if (x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3]) return this.placed[i].id || null;
+    // near a route line
+    for (const { id, pts } of this.routeHits)
+      for (let i = 1; i < pts.length; i++) {
+        const [ax, ay] = pts[i - 1], [bx, by] = pts[i];
+        const dx = bx - ax, dy = by - ay;
+        const t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1)));
+        if (Math.hypot(ax + dx * t - x, ay + dy * t - y) < 6) return id;
+      }
     return null;
   }
 }
@@ -520,6 +615,63 @@ export function drawGlyph(ctx: CanvasRenderingContext2D, g: string, x: number, y
         if (i) ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); else ctx.moveTo(Math.cos(a) * r, Math.sin(a) * r);
       }
       ctx.closePath(); ctx.fill();
+      break;
+    case "city":
+      // three towers
+      ctx.fillRect(-s * 0.85, -s * 0.1, s * 0.5, s * 0.9);
+      ctx.fillRect(-s * 0.25, -s * 0.8, s * 0.5, s * 1.6);
+      ctx.fillRect(s * 0.35, -s * 0.4, s * 0.5, s * 1.2);
+      break;
+    case "town":
+      // a house
+      ctx.moveTo(-s * 0.8, 0); ctx.lineTo(0, -s * 0.8); ctx.lineTo(s * 0.8, 0); ctx.lineTo(s * 0.6, 0);
+      ctx.lineTo(s * 0.6, s * 0.8); ctx.lineTo(-s * 0.6, s * 0.8); ctx.lineTo(-s * 0.6, 0); ctx.closePath(); ctx.fill();
+      break;
+    case "anchor":
+      ctx.moveTo(0, -s * 0.55); ctx.lineTo(0, s * 0.85);
+      ctx.moveTo(-s * 0.45, -s * 0.25); ctx.lineTo(s * 0.45, -s * 0.25);
+      ctx.moveTo(-s * 0.8, s * 0.2); ctx.quadraticCurveTo(-s * 0.6, s * 0.85, 0, s * 0.85); ctx.quadraticCurveTo(s * 0.6, s * 0.85, s * 0.8, s * 0.2);
+      ctx.stroke();
+      ctx.beginPath(); ctx.arc(0, -s * 0.72, s * 0.2, 0, Math.PI * 2); ctx.stroke();
+      break;
+    case "fort":
+      ctx.moveTo(-s * 0.85, s * 0.8); ctx.lineTo(-s * 0.85, -s * 0.7); ctx.lineTo(-s * 0.5, -s * 0.7); ctx.lineTo(-s * 0.5, -s * 0.35);
+      ctx.lineTo(-s * 0.17, -s * 0.35); ctx.lineTo(-s * 0.17, -s * 0.7); ctx.lineTo(s * 0.17, -s * 0.7); ctx.lineTo(s * 0.17, -s * 0.35);
+      ctx.lineTo(s * 0.5, -s * 0.35); ctx.lineTo(s * 0.5, -s * 0.7); ctx.lineTo(s * 0.85, -s * 0.7); ctx.lineTo(s * 0.85, s * 0.8);
+      ctx.closePath(); ctx.fill();
+      break;
+    case "temple":
+      ctx.moveTo(-s, -s * 0.35); ctx.lineTo(0, -s * 0.95); ctx.lineTo(s, -s * 0.35); ctx.closePath(); ctx.fill();
+      ctx.fillRect(-s, s * 0.62, s * 2, s * 0.28);
+      for (const dx of [-0.7, -0.23, 0.23, 0.7]) ctx.fillRect((dx - 0.1) * s, -s * 0.3, s * 0.2, s * 0.92);
+      break;
+    case "ruin":
+      ctx.fillRect(-s * 0.85, -s * 0.5, s * 0.32, s * 1.35);
+      ctx.fillRect(-s * 0.16, -s * 0.05, s * 0.32, s * 0.9);
+      ctx.fillRect(s * 0.53, -s * 0.8, s * 0.32, s * 1.65);
+      ctx.fillRect(-s, s * 0.7, s * 2, s * 0.2);
+      break;
+    case "swords":
+      ctx.moveTo(-s * 0.8, -s * 0.8); ctx.lineTo(s * 0.8, s * 0.8); ctx.moveTo(s * 0.8, -s * 0.8); ctx.lineTo(-s * 0.8, s * 0.8);
+      ctx.moveTo(-s * 0.75, s * 0.3); ctx.lineTo(-s * 0.3, s * 0.75); ctx.moveTo(s * 0.75, s * 0.3); ctx.lineTo(s * 0.3, s * 0.75);
+      ctx.stroke();
+      break;
+    case "tomb":
+      ctx.moveTo(-s * 0.65, s * 0.85); ctx.lineTo(-s * 0.65, -s * 0.2); ctx.arc(0, -s * 0.2, s * 0.65, Math.PI, 0);
+      ctx.lineTo(s * 0.65, s * 0.85); ctx.closePath(); ctx.fill();
+      break;
+    case "obelisk":
+      ctx.moveTo(-s * 0.3, s * 0.85); ctx.lineTo(-s * 0.2, -s * 0.6); ctx.lineTo(0, -s); ctx.lineTo(s * 0.2, -s * 0.6); ctx.lineTo(s * 0.3, s * 0.85);
+      ctx.closePath(); ctx.fill();
+      break;
+    case "cave":
+      ctx.moveTo(-s * 0.7, s * 0.75); ctx.lineTo(-s * 0.7, s * 0.05); ctx.arc(0, s * 0.05, s * 0.7, Math.PI, 0); ctx.lineTo(s * 0.7, s * 0.75);
+      ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(-s, s * 0.8); ctx.lineTo(s, s * 0.8); ctx.stroke();
+      break;
+    case "tree":
+      ctx.moveTo(0, -s); ctx.lineTo(s * 0.75, s * 0.35); ctx.lineTo(-s * 0.75, s * 0.35); ctx.closePath(); ctx.fill();
+      ctx.fillRect(-s * 0.12, s * 0.3, s * 0.24, s * 0.6);
       break;
     default:
       ctx.arc(0, 0, s * 0.45, 0, Math.PI * 2); ctx.fill();

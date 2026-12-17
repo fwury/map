@@ -49,13 +49,7 @@ def _norm(name):
 
 _LORE = None
 ALIAS = {"Basalt Cliff Country": "Basalt Cliff and Lava-River Country"}
-# places without a description in docs/lore yet: a short placeholder
-PLACEHOLDER = {
-    "Blackleaf Forest": "A large forest whose trees carry black foliage instead of green, so the canopy reads as a "
-                        "dark patch from far away and the forest floor beneath it is dim even at noon.",
-    "Violetleaf Meadows": "Wide meadows dominated by a plant lineage with violet leaves. A natural barrier splits "
-                          "them into two parts that are otherwise much alike.",
-}
+PLACEHOLDER: dict[str, str] = {}
 
 
 def lore(name):
