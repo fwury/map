@@ -56,6 +56,8 @@ export const POI: Record<string, [string, string]> = {
   oasis: ["#3aa55b", "palm"],
   delta: ["#2f86e8", "fork"],
   magic: ["#a061e8", "star"],
+  volcano: ["#d9532b", "volcano"],
+  "volcanic-field": ["#b5543a", "cones"],
 };
 
 const PRIORITY: Record<string, number> = {
@@ -457,6 +459,19 @@ export function drawGlyph(ctx: CanvasRenderingContext2D, g: string, x: number, y
     case "peak":
       ctx.moveTo(-s, s * 0.7); ctx.lineTo(-s * 0.2, -s * 0.75); ctx.lineTo(s * 0.15, -s * 0.1);
       ctx.lineTo(s * 0.4, -s * 0.45); ctx.lineTo(s, s * 0.7); ctx.closePath(); ctx.fill();
+      break;
+    case "volcano":
+      // truncated cone with a puff from the vent
+      ctx.moveTo(-s, s * 0.8); ctx.lineTo(-s * 0.28, -s * 0.2); ctx.lineTo(s * 0.28, -s * 0.2); ctx.lineTo(s, s * 0.8);
+      ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.arc(0, -s * 0.62, s * 0.26, 0, Math.PI * 2); ctx.fill();
+      break;
+    case "cones":
+      for (const [dx, w] of [[-0.45, 0.55], [0.45, 0.45]]) {
+        ctx.moveTo((dx - w) * s, s * 0.7); ctx.lineTo((dx - 0.15) * s, -s * 0.35 * (w / 0.5));
+        ctx.lineTo((dx + 0.15) * s, -s * 0.35 * (w / 0.5)); ctx.lineTo((dx + w) * s, s * 0.7); ctx.closePath();
+      }
+      ctx.fill();
       break;
     case "falls":
       for (const dx of [-0.5, 0, 0.5]) { ctx.moveTo(dx * s, -s * 0.8); ctx.lineTo(dx * s, s * 0.8); }

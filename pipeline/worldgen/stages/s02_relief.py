@@ -228,6 +228,7 @@ def run(n: int = 2048) -> dict:
 
     # ------------------------------------------------------------- hotspots
     from .. import volcanic
+    volcanic.RECORD.clear()
     nz = noise.fbm(pts, 260.0, 3, 2.0, 0.5, 301.0, perm, False).astype(np.float32)
     elev6, swell, chains, vstats = volcanic.build(
         elev.reshape(shape), xyz, nz.reshape(shape), p1.reshape(shape), omega,
@@ -382,6 +383,7 @@ def run(n: int = 2048) -> dict:
     pdata = json.loads((S1 / "plates.json").read_text())
     pdata["hotspots"] = chains
     (OUT / "plates.json").write_text(json.dumps(pdata, indent=1))
+    (OUT / "volcanoes.json").write_text(json.dumps(volcanic.RECORD))
     land = elev > 0
     stats = {
         "stage": "s02_relief", "cube_n": n,

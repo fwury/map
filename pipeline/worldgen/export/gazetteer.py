@@ -68,7 +68,12 @@ KINDS = {
     "karst spring": ("Spring", "poi", "Karst spring"),
     "oasis": ("Oasis", "poi", "Oasis"),
     "sinking river": ("Sink", "poi", "Sinking river"),
+    # Stage 8 volcano catalogue
+    "volcano": ("Volcano", "poi", "Volcano"),
+    "volcanic-field": ("Volcanic Field", "poi", "Volcanic field"),
 }
+
+ORIGIN = {"arc": "Subduction arc", "hotspot": "Hotspot", "seamount": "Oceanic island", "rift": "Continental rift"}
 
 # biome region classes: kind -> (Stage 7 biome codes, minimum area km2)
 BIOME_CLASSES = {
@@ -670,6 +675,51 @@ def build(R, log=print, unwarp=True):
             rank += 0.15
         feats.append({"id": _fid(k, p["lat"], p["lon"]), "kind": k, "name": KINDS[k][0], "type": KINDS[k][2],
                       "cat": "poi", "rank": round(min(rank, 0.9), 3), "anchor": [p["lon"], p["lat"]], "facts": facts})
+    # ---- volcanoes (Stage 8 catalogue): the active ones and the big edifices
+    vp = ST / "s08" / "volcanoes.json"
+    if vp.exists():
+        from .. import volcanoes as VC
+        vj = json.loads(vp.read_text())
+        nv = 0
+        tall = sorted((v for v in vj["volcanoes"] if v["type"] != 4), key=lambda v: -v["summit_m"])
+        top_ids = {id(v) for v in tall[:15]}
+        for v in vj["volcanoes"]:
+            if v["type"] == 4:
+                continue
+            rel = v["summit_m"] - max(v["ground_m"], 0)
+            big_cal = v["type"] == 2 and v["crater_r_km"] >= 3
+            if not (v["activity"] == 2 or v["summit_m"] >= 4000 or big_cal or rel >= 2500):
+                continue
+            facts = {"Type": VC.TYPES[v["type"]], "Activity": VC.ACTIVITY[v["activity"]],
+                     "Summit elevation": f"{v['summit_m']:,} m",
+                     "Base diameter": f"~{2 * v['r_km'] * (1.6 if v['type'] == 3 else 1.3):.0f} km",
+                     "Origin": ORIGIN.get(v["src"], v["src"])}
+            if v["type"] == 2:
+                facts["Caldera diameter"] = f"~{2 * v['crater_r_km']:.1f} km"
+                if v["lake"]:
+                    facts["Crater lake"] = "yes"
+            elif v["crater_r_km"] * 2 >= 0.3:
+                facts["Summit crater"] = f"~{2 * v['crater_r_km'] * 1000:,.0f} m across"
+            if v["island"]:
+                facts["Setting"] = "island volcano"
+            rank = 0.3 + 0.12 * v["activity"] + 0.3 * min(1.0, rel / 5000)
+            feats.append({"id": _fid("volcano", v["lat"], v["lon"]), "kind": "volcano", "name": "Volcano",
+                          "type": VC.TYPES[v["type"]], "cat": "poi", "rank": round(min(rank, 0.9), 3),
+                          "anchor": [v["lon"], v["lat"]], "facts": facts,
+                          "score": rel / 1000 + 1.6 * (v["activity"] == 2) + 1.2 * (id(v) in top_ids)
+                          + (1.5 + v["crater_r_km"] / 4) * big_cal + 0.8 * v["lake"]})
+            nv += 1
+        # articles only for the ~36 most notable volcanoes; the rest stay map points
+        vf = sorted((f for f in feats if f["kind"] == "volcano"), key=lambda f: -f.pop("score"))
+        for i, f in enumerate(vf):
+            f["notable"] = i < 36
+        for fl in vj["fields"]:
+            feats.append({"id": _fid("volcanic-field", fl["lat"], fl["lon"]), "kind": "volcanic-field",
+                          "name": "Volcanic Field", "type": "Volcanic field", "cat": "poi", "rank": 0.35,
+                          "anchor": [fl["lon"], fl["lat"]], "notable": True,
+                          "facts": {"Cinder cones": str(fl["cones"]), "Extent": f"~{fl['spread_km']} km",
+                                    "Activity": VC.ACTIVITY[fl["activity"]], "Origin": ORIGIN["rift"]}})
+        log(f"gazetteer: {nv} volcanoes, {len(vj['fields'])} volcanic fields")
     log(f"gazetteer: {len(feats)} features")
 
     # ---- follow the export warp, round, dedupe ids

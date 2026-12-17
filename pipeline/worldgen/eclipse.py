@@ -7,10 +7,12 @@ lies close enough to the ecliptic, the shadow axis is followed across the
 day side in short time steps, and every 0.25-degree grid cell it passes within
 the half-width of the central path is counted once for that eclipse.
 
-The orbital constants are placeholders (planet.yaml gives only relative moon
-sizes); they are chosen so that Moon B's synodic month is close to a whole
-number of days, which makes the eclipses of one eclipse season fall at nearly
-the same longitude: the reason belts of frequent eclipses exist at all.
+The orbits follow world/planet.yaml: a year of 385.08 local days, Moon A with
+a 35-day month of phases (the academy calendar's month), Moon B with a 12-day
+month.  Distances come from Kepler's third law with the planet's mass (1.2 g at
+1.2 Earth radii = 1.728 Earth masses).  Eclipses here are only a natural
+by-product of the orbits: the map shows how often a central path crosses each
+place.
 """
 from __future__ import annotations
 
@@ -21,10 +23,10 @@ HOUR = 1.0 / 25.0                # in local days (25 h)
 MOONS = [
     # name, distance km, radius km, period (local days, sidereal), inclination deg,
     # node regression period (years), central-path half width km
-    dict(name="Moon A", dist=384_400, radius=1737, period=19.95, incl=5.1, node_yr=15.7, half=70.0),
-    dict(name="Moon B", dist=270_000, radius=1280, period=11.578, incl=3.4, node_yr=8.9, half=55.0),
+    dict(name="Moon A", dist=527_600, radius=1737, period=32.09, incl=5.1, node_yr=15.7, half=60.0),
+    dict(name="Moon B", dist=268_300, radius=1280, period=11.64, incl=3.4, node_yr=8.9, half=55.0),
 ]
-YEAR_DAYS = 350.6                # local days per year (one Earth year of 25 h days: placeholder)
+YEAR_DAYS = 385.08               # local days per year (world/planet.yaml)
 
 
 def _rot_axis(tilt_deg):

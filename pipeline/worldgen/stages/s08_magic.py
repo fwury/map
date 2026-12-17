@@ -298,6 +298,10 @@ def run(n: int = 2048) -> dict:
         f["color"] = "#%02x%02x%02x" % MAGIC_COLORS.get(f["code"], (255, 255, 255))
     (OUT / "features.json").write_text(json.dumps(P8.feats))
     (OUT / "powers.json").write_text(json.dumps(P8.powers))
+    # volcano catalogue (cones, calderas, shields, rift fields)
+    from .. import volcanoes as VC
+    vols, vfields = VC.build(BUILD / "stages", R, np.random.default_rng(planet.seed + 818), log)
+    (OUT / "volcanoes.json").write_text(json.dumps({"volcanoes": vols, "fields": vfields}))
     landA = float(A6[land].sum())
     st = {
         "stage": "s08_magic",
@@ -366,8 +370,10 @@ def apply_edits(S, xyz, R, log):
 
 def tide_range(elev, ocean, xyz, km_cell, perm, pts):
     """Spring tidal range (m) on sea cells within ~60 km of land, 0 elsewhere.
-    Forcing: Moon A (Luna-like, 384,400 km) + Moon B (0.4 mass, 270,000 km) + star,
-    on a planet 1.2x Earth's radius: spring forcing ~2x Earth's.  Open coasts get
+    Forcing (tide ~ mass / distance^3, x planet radius): Moon A (Luna's mass at
+    527,600 km: 0.39 of Luna's pull on Earth) + Moon B (0.4 Luna at 268,300 km:
+    1.17) + the star (0.46), on a planet 1.2x Earth's radius: spring forcing
+    ~1.55x Earth's.  Open coasts get
     ~1-2 m; broad shelves and funnel-shaped bays amplify it (resonance varies
     along the coast)."""
     land = ~ocean
@@ -376,7 +382,7 @@ def tide_range(elev, ocean, xyz, km_cell, perm, pts):
     d_deep = sphere.cube_edt(deep, pad=48) * km_cell                 # distance to the shelf edge
     bay = sphere.cube_blur(land.astype(np.float32), 18.0)           # land share within ~100 km
     res = noise.fbm(pts, 9.0, 3, 2.0, 0.5, 451.0, perm, False).reshape(elev.shape)
-    F = 2.0
+    F = 1.55
     rng_ = F * 0.6 * np.minimum(1 + d_deep / 220.0, 2.6) * (1 + 2.4 * smooth(bay, 0.4, 0.8) ** 1.5) * np.exp(0.4 * res)
     rng_ = np.clip(rng_, 0.3, 22.0)
     return np.where(ocean & (d_land < 60), rng_, 0).astype(np.float32)

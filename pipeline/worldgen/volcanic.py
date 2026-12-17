@@ -13,6 +13,30 @@ from numba import njit
 from . import sphere
 
 
+# Every edifice that reaches (or nearly reaches) the surface, recorded as it is
+# stamped so later stages can name, type and draw the volcanoes. Stage 2 saves it.
+RECORD = []
+
+
+def _record(p, kind, base, rel, subs, erode, r_al, r_ac, d, R, age=0.0, atoll=0.0, flat=1e9):
+    top = base + rel - subs
+    if top > flat:
+        top = flat
+    if top > 0:
+        top *= erode
+    if top < -300 and kind != "arc":
+        return
+    east = np.array([-p[1], p[0], 0.0]); east /= max(np.linalg.norm(east), 1e-9)
+    north = np.cross(p, east)
+    RECORD.append({"lat": round(float(np.degrees(np.arcsin(p[2]))), 4),
+                   "lon": round(float(np.degrees(np.arctan2(p[1], p[0]))), 4),
+                   "src": kind, "base": round(float(base)), "top": round(float(top)),
+                   "rel": round(float(rel)), "r_al_km": round(float(r_al * R), 1),
+                   "r_ac_km": round(float(r_ac * R), 1),
+                   "azimuth": round(float(np.degrees(np.arctan2(np.dot(d, east), np.dot(d, north)))) % 180, 1),
+                   "age_myr": round(float(age), 2), "atoll": bool(atoll > 0)})
+
+
 @njit(cache=True)
 def _stamp(out, base, nz, pts, face, ci, cj, cx, cy, cz, dx, dy, dz,
            r_al, r_ac, rel, subs, erode, atoll, cell, flat=1e9, shape_k=1.7):
@@ -170,6 +194,7 @@ def build(elev, pts6, nz, plate6, omega, lat_deg6, R, rng, n_hot=18, n_seamounts
                         flat = 1e9
                     else:
                         n_guyots += 1
+                _record(p2, "hotspot", base[f, i, j], rel, subs, erode, r_al, r_ac, d, R, age, atoll, flat)
                 _stamp(out, base, nz, pts6, f, i, j, p2[0], p2[1], p2[2], d[0], d[1], d[2],
                        r_al, r_ac, rel, subs, erode, atoll, cell, flat)
                 n_edifices += 1
@@ -210,6 +235,7 @@ def build(elev, pts6, nz, plate6, omega, lat_deg6, R, rng, n_hot=18, n_seamounts
             n_guyots += 1
         elif top > 0:
             n_islands += 1
+        _record(p, "seamount", b, rel, subs, erode, r_al, r_ac, d, R, age, atoll, flat)
         _stamp(out, base, nz, pts6, f, i, j, p[0], p[1], p[2], d[0], d[1], d[2],
                r_al, r_ac, rel, subs, erode, atoll, cell, flat)
     return out, swell6, chains, {"hotspot_edifices": n_edifices, "seamount_islands": n_islands,
@@ -256,6 +282,7 @@ def arc_volcanoes(elev, pts6, nz, front, R, rng, spacing_km=(45.0, 90.0)):
         r_ac = rng.uniform(5.5, 10.0) / R
         r_al = r_ac * rng.uniform(1.0, 1.4)
         d = _tangent(p, rng)
+        _record(p, "arc", b, rel, 0.0, 1.0, r_al, r_ac, d, R)
         _stamp(elev, base, nz, pts6, f, i, j, p[0], p[1], p[2], d[0], d[1], d[2],
                r_al, r_ac, rel, 0.0, 1.0, 0.0, cell, 1e9, 2.4)
         count += 1

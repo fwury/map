@@ -12,6 +12,7 @@
  */
 
 import { initRivers, rasterRivers } from "./rivers";
+import { initVolcanoes, volcanoesIn, volcanoHeight, lastExcess, lastW, volcanoSurface, volcanoPlume, type VolcSurface } from "./volcano";
 import { initVeg, vegPixel, seaColour, coralTower, kelp, lilies, iceBlades, tidalFlat, heapedSea, stormCloud, type VegIn, type Storm } from "./veg";
 
 const TILE = 256;
@@ -334,6 +335,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
 
   const n = nx * ny;
   const out = new Float32Array(n);
+  const vl = volcanoesIn(lons[0], lons[nx - 1], lats[0], lats[ny - 1]);
   const lake = new Float32Array(n).fill(-1e9);   // lake surface level, -1e9 = none
   const ljit = new Float32Array(n);               // shoreline displacement (m of elevation)
   const lfr = new Float32Array(n);                // smooth lake footprint 0..1
@@ -453,6 +455,17 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       }
       if (damp) s *= damp[j * nx + i];
       let h = base + s;
+      if (vl.length) {
+        // analytic volcano: the cone replaces the smeared bump, keeping some fine relief
+        const hv = volcanoHeight(vl, px, py, pz);
+        if (hv > -1e8) {
+          // smooth maximum, so the cone's edge has no seam against the terrain
+          const a = hv + 0.35 * s, kk = Math.min(0.5 * lastExcess, Math.max(40, Math.min(250, 0.08 * Math.abs(a - base) + 40)));
+          const t = kk > 1 ? Math.max(0, kk - Math.abs(a - h)) / kk : 0;
+          const hm = Math.max(a, h) + 0.25 * kk * t * t;
+          h += (hm - h) * lastW;
+        }
+      }
       // inland (the whole source stencil is land): detail must not cut pits below sea
       // level, or every low plain turns into a field of puddles
       if (h < 3) {
@@ -634,6 +647,9 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
   const sAlt = Math.sin(alt), cAlt = Math.cos(alt);
   const col = [0, 0, 0], rc = [0, 0, 0];
   const soil = [0, 0, 0];
+  const vl = volcanoesIn(lons[0], lons[M - 1], lats[0], lats[M - 1]);
+  const vs: VolcSurface = { ash: 0, flow: 0, cinder: 0, glow: 0, lake: false };
+  const VASH = [128, 122, 114], VFLOW = [44, 41, 41], VCIN = [98, 58, 46];
   const vin: VegIn = { W: 0, B: 0, G: 0, tw: 0, tc: 0, soil, special: 0, px: 0, py: 0, pz: 0, pxM, slope: 0, shadeN: 0, valley: 0 };
   for (let j = 0; j < TILE; j++) {
     const lat = lats[j + 1];
@@ -667,6 +683,10 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         }
       }
       const sp = veg.vSp[k];
+      if (vl.length) {
+        volcanoSurface(vl, wx, wy, wz, pxM, vs);
+        if (vs.lake && land) { pond = true; }
+      } else vs.ash = vs.flow = vs.cinder = vs.glow = 0;
       if (inLake || pond) {
         land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];
         if (inLake && sp === 10) lilies(wx, wy, wz, pxM, col);
@@ -695,7 +715,17 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
         vin.special = sp; vin.px = wx; vin.py = wy; vin.pz = wz;
         vin.slope = slopeT; vin.valley = veg.vVal[k];
         vin.shadeN = Math.max(-1, Math.min(1, -gy * hemi / 0.35));
+        const vf = Math.max(vs.ash, vs.flow, vs.cinder);
+        if (vf > 0) {
+          // bare volcanic ground: ash and pumice, fresh lava, red-black scoria
+          vin.W *= 1 - vf; vin.G *= 1 - vf;
+          for (let c = 0; c < 3; c++) {
+            soil[c] += (VASH[c] - soil[c]) * vs.ash;
+          }
+        }
         vegPixel(vin, col);
+        if (vs.cinder > 0) for (let c = 0; c < 3; c++) col[c] += (VCIN[c] - col[c]) * vs.cinder;
+        if (vs.flow > 0) for (let c = 0; c < 3; c++) col[c] += (VFLOW[c] - col[c]) * vs.flow * 0.92;
         if (wet > 0) {
           const t = WET_TINT[wet];
           col[0] += (t[0] - col[0]) * t[3]; col[1] += (t[1] - col[1]) * t[3]; col[2] += (t[2] - col[2]) * t[3];
@@ -753,6 +783,11 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
           }
         }
       }
+      if (vs.glow > 0) for (let c = 0; c < 3; c++) col[c] += ([255, 118, 36][c] - col[c]) * vs.glow;
+      if (vl.length) {
+        const a = volcanoPlume(vl, wx, wy, wz, pxM);
+        if (a > 0) for (let c = 0; c < 3; c++) col[c] += ([206, 204, 200][c] - col[c]) * a;
+      }
       if (storm) {
         const a = stormCloud(storm, wx, wy, wz, radiusM, pxM);
         if (a > 0) for (let c = 0; c < 3; c++) col[c] += ([244, 245, 247][c] - col[c]) * a;
@@ -800,6 +835,7 @@ self.onmessage = async (ev: MessageEvent) => {
       };
     }
     initVeg(perlin);
+    initVolcanoes(m.veg?.powers?.volcanoes, radiusM, perlin);
     initRivers(m.baseUrl, m.rivers);
     return;
   }

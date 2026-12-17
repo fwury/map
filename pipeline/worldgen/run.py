@@ -833,6 +833,10 @@ def export(out, planet):
         mg_layers, mg_inspect = export_magic(out, width, ST, land)
         climate_layers = mg_layers + climate_layers
         climate_inspect.update(mg_inspect)
+        if (ST / "s08" / "volcanoes.json").exists():
+            from . import volcanoes as VC
+            vj = json.loads((ST / "s08" / "volcanoes.json").read_text())
+            powers["volcanoes"] = VC.render_list(vj["volcanoes"], sphere.unwarp_latlon)
         veg_manifest.setdefault("veg", {})["powers"] = powers
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 

@@ -21,7 +21,7 @@ const ICON = {
 
 const SEC_ICON: Record<string, [string, string]> = {
   world: ["#5e7cf0", "star"], continents: ["#8a7d6a", "dot"], oceans: ["#2f6fd6", "rapids"], lakes: ["#3a8fe0", "drop"],
-  rivers: ["#2f86e8", "fork"], mountains: ["#9a7b55", "peak"], highlands: ["#a68a5f", "peak"], regions: ["#5f9e4a", "palm"],
+  rivers: ["#2f86e8", "fork"], mountains: ["#9a7b55", "peak"], volcanoes: ["#d9532b", "volcano"], highlands: ["#a68a5f", "peak"], regions: ["#5f9e4a", "palm"],
   ice: ["#7fb3d6", "dot"], islands: ["#3aa59b", "dot"], poi: ["#e0703a", "star"], other: ["#888", "dot"],
 };
 

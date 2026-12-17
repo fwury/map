@@ -7,8 +7,14 @@ day_hours: 25              # Earth hours; prograde (sun rises in the east)
 circulation_cells_per_hemisphere: 3
 target_land_fraction: 0.35
 lapse_rate_K_per_km: 7.5
-moons:
-  - {name: "Moon A", relative_to_luna: 1.0}
-  - {name: "Moon B", relative_to_luna: 0.4}   # placeholder: "smaller"
+year_days: 385.08         # local (25 h) days per orbit of the star
+calendar:                  # the academy calendar
+  months: 11
+  weeks_per_month: 7
+  days_per_week: 5         # 11 x 35 = 385 days; one leap day every 13 years
+  leap_every_years: 13
+moons:                     # distances follow from the periods (planet mass 1.728 Earth)
+  - {name: "Moon A", relative_to_luna: 1.0, synodic_days: 35.0, sidereal_days: 32.09, distance_km: 527600}
+  - {name: "Moon B", relative_to_luna: 0.4, synodic_days: 12.0, sidereal_days: 11.64, distance_km: 268300}
 climate_state: interglacial
 seed: 20261216

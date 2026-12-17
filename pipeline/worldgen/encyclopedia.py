@@ -33,6 +33,7 @@ FOLDER = {
     "desert": "regions", "rainforest": "regions", "savanna": "regions", "steppe": "regions", "taiga": "regions",
     "tundra": "regions", "scrubland": "regions", "forest": "regions", "marshes": "regions",
     "delta": "rivers/deltas",
+    "volcano": "volcanoes", "volcanic-field": "volcanoes",
 }
 
 
@@ -119,6 +120,28 @@ def prose(f, by):
     if k == "delta":
         return f"The {name} is a river delta where a river of {F.get('River discharge', 'large flow')} spreads into " \
                f"{F.get('Channels', 'several')} channels before reaching the sea."
+    if k == "volcano":
+        t = f.get("type", "Volcano").lower()
+        act = F.get("Activity", "").lower()
+        state = {"active": "It is active: it steams constantly and has erupted within living memory.",
+                 "dormant": "It is dormant: quiet for centuries, but not dead.",
+                 "extinct": "It is extinct, its fires long cold and its slopes cut by gullies."}.get(act, "")
+        t = "caldera volcano" if t == "caldera" else t
+        where = "an island volcano" if F.get("Setting") else f"a {t}"
+        cal = f" Its summit collapsed into a caldera about {F['Caldera diameter'][1:]} across" + \
+            (", now holding a crater lake." if F.get("Crater lake") else ".") if F.get("Caldera diameter") else ""
+        orig = {"Subduction arc": "It stands on a volcanic arc above a subducting plate.",
+                "Hotspot": "It was built by a mantle hotspot beneath the moving plate.",
+                "Oceanic island": "It rose from the deep sea floor as a lone volcanic island."}.get(F.get("Origin"), "")
+        if where == "an island volcano":
+            where = f"an island {t}"
+        return f"The {name} is {where} in the {ns} {band} latitudes, rising to {F.get('Summit elevation')}.{cal} " \
+               f"{orig} {state}".strip()
+    if k == "volcanic-field":
+        return (f"The {name} is a field of {F.get('Cinder cones')} small cinder cones and lava flows spread over "
+                f"{F.get('Extent')} of a continental rift in the {ns} {band} latitudes. "
+                f"Each cone grew in a single eruption; new ones still appear."
+                + (" The field is active." if F.get("Activity") == "Active" else ""))
     # biome regions
     part = F.get("Part of")
     po = f" It forms part of the larger {_link(part, by)}." if part else ""
@@ -138,6 +161,8 @@ def wanted(f):
         return False
     if f["cat"] != "poi":
         return True
+    if f["kind"] in ("volcano", "volcanic-field"):
+        return bool(f.get("notable"))
     return f["kind"] in ("delta", "peak")
 
 
