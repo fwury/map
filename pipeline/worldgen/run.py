@@ -359,7 +359,18 @@ def smooth_t1(elev, ST):
 def load_rivers(S6):
     """River vectors as exported: smoothed courses, extended under lake water."""
     from .export import rivers as rv_mod
-    rv = rv_mod.smooth_network(dict(np.load(S6 / "rivers.npz")))
+    rv = dict(np.load(S6 / "rivers.npz"))
+    # Stage 8 ground raised or ploughed across rivers (the Wandering Massif): drop the
+    # small streams it buried, with everything upstream of them
+    dp = S6.parent / "s08" / "elev_delta.npy"
+    if dp.exists():
+        de = np.load(dp)
+        v = rv["verts"].astype(np.float64)
+        dv = sphere.sample_cube(de, sphere.latlon_to_xyz(v[:, 1], v[:, 0]))
+        rv, nd = rv_mod.drop_where(rv, np.abs(dv) > 60)
+        if nd:
+            print(f"  rivers: dropped {nd} lines under Stage 8 relief")
+    rv = rv_mod.smooth_network(rv)
     # follow the export warp (see sphere.set_export_warp)
     v = rv["verts"].astype(np.float64)
     la, lo = sphere.unwarp_latlon(v[:, 1], v[:, 0])

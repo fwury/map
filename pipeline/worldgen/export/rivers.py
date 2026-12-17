@@ -21,6 +21,57 @@ CHUNK_DEG = 10
 VERT_DT = np.dtype([("f", "<f4", 6), ("b", "u1", 6)])     # 30 bytes
 
 
+def drop_where(rv, bad_vert):
+    """Cut rivers where `bad_vert` (bool per vertex) is true: the line touching it and
+    everything upstream of it (the river's own upper course and every tributary that
+    joins there) are removed; the course downstream stays and now starts at the cut.
+    Used where Stage 8 raised new ground across rivers (the Wandering Massif)."""
+    offs, rid, end, s = rv["offs"], rv["rid"], rv["end_rid"], rv["s"]
+    verts = rv["verts"]
+    nL = len(offs) - 1
+    line_of = np.repeat(np.arange(nL), np.diff(offs))
+    drop = np.zeros(nL, bool)
+    cut = {}                                       # rid -> km from mouth at the cut
+    for L in np.unique(line_of[bad_vert]):
+        r = int(rid[L])
+        cut[r] = max(cut.get(r, -1.0), float(s[offs[L + 1] - 1]))
+    key = lambda p: (round(float(p[0]), 4), round(float(p[1]), 4))
+    while cut:
+        gone_pts = set()
+        for L in range(nL):
+            r = int(rid[L])
+            if drop[L] or r not in cut:
+                continue
+            if float(s[offs[L]]) >= cut[r] - 1e-3:  # starts at or above the cut: upstream
+                drop[L] = True
+                for k in range(offs[L], offs[L + 1]):
+                    gone_pts.add(key(verts[k]))
+        nxt = {}
+        for L in range(nL):                       # tributaries joining a removed stretch
+            if drop[L] or int(end[L]) < 0:
+                continue
+            last = offs[L + 1] - 1
+            if key(verts[last]) in gone_pts:
+                r = int(rid[L])
+                nxt[r] = max(nxt.get(r, -1.0), float(s[last]))
+        cut = nxt
+    if not drop.any():
+        return rv, 0
+    keep = ~drop
+    kv = keep[line_of]
+    out = dict(rv)
+    for k, v in rv.items():
+        v = np.asarray(v)
+        if k == "offs":
+            continue
+        if len(v) == len(line_of):
+            out[k] = v[kv]
+        elif len(v) == nL:
+            out[k] = v[keep]
+    out["offs"] = np.concatenate([[0], np.cumsum(np.diff(offs)[keep])]).astype(offs.dtype)
+    return out, int(drop.sum())
+
+
 def visible_q(z):
     """Smallest 'importance' drawn at zoom level z (z0 ~ 78 km/px, z4 ~ 5 km/px): at the
     widest view only the great rivers (basins of ~1.5 million km2 and up, like an atlas
