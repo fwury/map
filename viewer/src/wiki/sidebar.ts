@@ -335,7 +335,7 @@ export class Sidebar {
         const dt = document.createElement("dt"); dt.textContent = k;
         const dd = document.createElement("dd");
         const t = this.wiki.get(v) ?? this.wiki.forFeature(v);
-        if (t) dd.innerHTML = `<a href="#/a/${encodeURIComponent(t.id)}" data-wiki="${t.id}">${esc(t.title)}</a>`;
+        if (t) dd.innerHTML = `<a href="#/a/${encodeURIComponent(t.id)}" data-wiki="${t.id}">${esc(this.wiki.view(t).title)}</a>`;
         else dd.textContent = v;
         dl.append(dt, dd);
       }

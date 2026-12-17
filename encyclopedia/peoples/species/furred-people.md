@@ -16,7 +16,7 @@ Furred people live in the coldest inhabited places in the world: the [[ice-blade
 
 Their adaptations are mostly ordinary, the result of a very long time in extreme cold. Their relationship with the dead, however, is shaped by magic. In the cold, dense ice of their homelands, patterns dissolve very slowly, and the remnants of the dead persist for generations in the glaciers. Furred people bury their dead in the ice and visit them for advice, so that most families can consult ancestors many generations back.
 
-Furred people live slightly longer than [[humans|humans]]. They are reclusive and are often encountered by other peoples only as traders at the edges of the ice.
+Furred people live slightly longer than [[humans]]. They are reclusive and are often encountered by other peoples only as traders at the edges of the ice.
 
 *Inspiration:* the migoi and yeti of Himalayan tradition, the tornit and ijiraq of Inuit tradition, the yuki-onna of Japanese tradition, invented.
 

@@ -14,7 +14,7 @@ aliases: [Guliholri Khemguli]
 
 Serpent folk have a human-like upper body with arms and hands, and a long, powerful serpentine lower body in place of legs, often several metres long. They descend from reptiles, shaped toward a partly human form by convergence by marking. They live in deep lakes, great rivers, and underwater caves, and can stay under water for hours.
 
-They are not related to the [[scaled-people|scaled people]], despite the similarity in name, but many legends confuse the two. The princess in several royal founding legends may have been one of the serpent folk rather than one of the scaled people, though no union between the two genera could have produced children.
+They are not related to the [[scaled-people]], despite the similarity in name, but many legends confuse the two. The princess in several royal founding legends may have been one of the serpent folk rather than one of the scaled people, though no union between the two genera could have produced children.
 
 Serpent folk are few and long-lived, often reaching several centuries. They are rarely seen. Most peoples regard them as spirits or guardians of water, treasure, and sacred places, and many lakes and river pools are held to be their homes. Some are worshipped, and a few have become the focus of cults large enough that their worship is difficult to tell apart from the worship of powers.
 

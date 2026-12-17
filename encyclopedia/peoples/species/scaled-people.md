@@ -12,7 +12,7 @@ aliases: [Khēholri Gulikhē]
 
 ## Overview
 
-Scaled people are the second most numerous species of the genus. They live in the warm wetlands, monsoon deltas, swamp forests, [[lily-sea|lily seas]], and humid subtropical lowlands, often in the same regions as river [[humans|humans]], with whom they have traded, fought, and intermarried for thousands of years.
+Scaled people are the second most numerous species of the genus. They live in the warm wetlands, monsoon deltas, swamp forests, [[lily-sea|lily seas]], and humid subtropical lowlands, often in the same regions as river [[humans]], with whom they have traded, fought, and intermarried for thousands of years.
 
 They are close to humans in size and build. Their most visible feature is a covering of fine, overlapping scales across the shoulders, back, and outer forearms, ranging in colour from bronze and green to near-black, often in patterns that run in families. Their eyes have a clear inner eyelid that protects them under water. Their metabolism is slower than that of humans: they need less food, tolerate fasting and long immersion well, and become sluggish in cold weather. They live about as long as humans.
 

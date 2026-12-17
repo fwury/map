@@ -557,6 +557,7 @@ async function main() {
   updateReadout();
   (window as any).viewer = viewer; // handy for debugging
   (window as any).labels = labels;
+  (window as any).__wiki = wiki;
 }
 
 main().catch((e) => {

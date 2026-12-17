@@ -16,7 +16,7 @@ Giants are the largest members of the genus, typically 2.5 to 3.5 metres tall an
 
 Their size depends on mana. As with the animals of the giant-growth basins, a body of their size would normally struggle to support itself, and their bones and hearts are held in shape by the abundant mana of their homelands. Giants who travel into thin or drained lands weaken, suffer joint and heart failure within months, and usually return home. This is the main reason giants have never spread widely, despite their strength.
 
-Giants are calm, patient, and deliberate. Like [[stone-people|stone people]], their long lives give them long memories, and their oral traditions preserve detailed accounts of distant events. They are often consulted as historians and arbiters by other peoples.
+Giants are calm, patient, and deliberate. Like [[stone-people]], their long lives give them long memories, and their oral traditions preserve detailed accounts of distant events. They are often consulted as historians and arbiters by other peoples.
 
 *Inspiration:* the quinametzin of Aztec tradition (giants of an earlier age), the tornit of Inuit tradition, the jentilak of Basque tradition, the Daityas of Hindu tradition, the giants of Aboriginal Australian and Patagonian traditions.
 

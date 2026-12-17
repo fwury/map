@@ -16,7 +16,7 @@ Hill folk live inside hollow hills, mounds, and cave systems on dense, ancient g
 
 They are skilled at reading and impressing, and use illusion constantly to hide their homes and themselves. A hill-folk settlement usually looks like an ordinary hill, and its entrances are hidden by impressed patterns sustained by the dense substrate. Because their homes lie in the same dense ground that holds the persistent dead, other peoples often confuse them with ancestral spirits, and many burial mounds are believed to be their homes.
 
-Most peoples consider the hill folk spirits, sometimes helpful and sometimes dangerous. Stories of people who enter a hill for one night and return years later are common, and some are true: hill folk sometimes sustain their homes in a slowed state, so that time inside passes slowly. Hill folk occasionally have children with [[humans|humans]], and many changeling stories describe real events.
+Most peoples consider the hill folk spirits, sometimes helpful and sometimes dangerous. Stories of people who enter a hill for one night and return years later are common, and some are true: hill folk sometimes sustain their homes in a slowed state, so that time inside passes slowly. Hill folk occasionally have children with [[humans]], and many changeling stories describe real events.
 
 *Inspiration:* the álfar and huldufólk of Norse and Icelandic tradition, the orang bunian of Malay tradition, the dongtian (cave-heavens) of Chinese tradition, the engkanto of the Philippines, the patupaiarehe of Māori tradition.
 

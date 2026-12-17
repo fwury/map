@@ -12,7 +12,7 @@ aliases: [Pik'holri Mulpik]
 
 ## Overview
 
-Crow people descend from birds. Their arms are long, feathered wings with clawed, grasping hands at the wrist joint, and their faces end in a hard beak. They stand upright and are slightly shorter than [[humans|humans]]. Most have black or dark grey feathers.
+Crow people descend from birds. Their arms are long, feathered wings with clawed, grasping hands at the wrist joint, and their faces end in a hard beak. They stand upright and are slightly shorter than [[humans]]. Most have black or dark grey feathers.
 
 Their bodies are too heavy to fly in the ordinary way. Crow people glide and fly short distances by sustaining their bones' lightness and impressing lift on the air around their wings, which costs mana. Most can glide long distances from heights but can fly level only for minutes. They live mainly in mountain forests and cliffs, where gliding is most useful.
 

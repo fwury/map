@@ -399,7 +399,8 @@ export class Editor {
     if (!this.a) return;
     this.flush();
     const a = this.a;
-    const text = this.file();
+    // links by name become links by id, so they survive a later rename
+    const text = this.file().replace(/^(---\n[\s\S]*?\n---\n)?([\s\S]*)$/, (_m, fm = "", body: string) => fm + this.wiki.canonicalLinks(body));
     const { path, isNew } = this.wiki.target(a);
     const gh = this.wiki.githubUrl(a, text);
     let copied = false;

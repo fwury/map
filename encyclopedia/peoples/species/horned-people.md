@@ -12,7 +12,7 @@ aliases: [Khēholri Berkapkhē]
 
 ## Overview
 
-Horned people are large and powerful, typically taller and broader than [[humans|humans]], with a pair of keratin horns growing from the forehead or temples. The horns differ greatly between populations, from short knobs to long curving sweeps. Their skin ranges from grey and slate-blue to deep red, ochre, and brown, and many have prominent tusk-like canines. They are long-lived, often reaching a hundred years, and heal quickly.
+Horned people are large and powerful, typically taller and broader than [[humans]], with a pair of keratin horns growing from the forehead or temples. The horns differ greatly between populations, from short knobs to long curving sweeps. Their skin ranges from grey and slate-blue to deep red, ochre, and brown, and many have prominent tusk-like canines. They are long-lived, often reaching a hundred years, and heal quickly.
 
 Their horns and colouring come from pattern-marking by the powers of the mountains and dry uplands where they first lived, many of which were themselves imagined with horns by the peoples who worshipped them.
 

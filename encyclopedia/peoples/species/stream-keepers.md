@@ -12,7 +12,7 @@ aliases: [Ortsiholri Hapkap]
 
 ## Overview
 
-Stream-keepers are small, about the height of a human child, with a hard shell on the back, webbed hands and feet, a beaked face, and a shallow hollow on the top of the head that holds water. They descend from river turtles shaped toward a human form by marking. They live in streams, ponds, irrigation channels, and the edges of rice fields, and are strong [[swimmers|swimmers]].
+Stream-keepers are small, about the height of a human child, with a hard shell on the back, webbed hands and feet, a beaked face, and a shallow hollow on the top of the head that holds water. They descend from river turtles shaped toward a human form by marking. They live in streams, ponds, irrigation channels, and the edges of rice fields, and are strong [[swimmers]].
 
 The water in the hollow on their heads is held there by an innate sustaining pattern and acts as a reserve of moisture. A stream-keeper whose head-water spills weakens quickly out of water, which is the origin of many stories that tell how to defeat them.
 

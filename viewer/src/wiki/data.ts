@@ -40,6 +40,7 @@ export interface Article {
   draft?: boolean;         // made on the map, kept in this browser until its file exists
   template?: string;
   raw?: string;            // the file as it is in the repository
+  common?: boolean;        // a common noun ("scaled people"): lower case in running text
 }
 
 /** An article being edited in this browser: the whole file (front matter + body). */
@@ -180,6 +181,7 @@ export class Wiki {
         image: imageUrl(fm.image) ?? (feature?.thumb ? `${dataUrl}thumbs/${feature.id}.jpg` : undefined),
         aliases, section, search: "", raw: src,
         named: !feature || !!feature.group || (fm.title ?? feature.name) !== feature.name, template: fm.template,
+        common: fm.common ? /^(true|yes)$/i.test(fm.common) : fm.template === "species" || fm.template === "creature",
       });
     }
     const covered = new Set<string>();
@@ -218,12 +220,14 @@ export class Wiki {
     if (norm(text) === norm(base)) delete ed[id];
     else ed[id] = { text, saved: new Date().toISOString(), base };
     localStorage.setItem(EDITS_KEY, JSON.stringify(ed));
+    this.names = undefined;
     this.onChange();
   }
   dropEdit(id: string) {
     const ed = this.loadEdits();
     delete ed[id];
     localStorage.setItem(EDITS_KEY, JSON.stringify(ed));
+    this.names = undefined;
     this.onChange();
   }
 
@@ -345,6 +349,47 @@ export class Wiki {
     const loc = a.feature ? fmtLL(a.feature.anchor[1], a.feature.anchor[0]) : "";
     a.search = [a.title, a.type, a.aliases.join(" "), loc, a.body.slice(0, 600)].join(" ").toLowerCase();
     this.articles.set(a.id, a);
+    this.names = undefined;
+  }
+
+  /** Lower-case titles and aliases to articles, for links written by name. */
+  private names?: Map<string, Article>;
+  /** The article a link points at: its id, or else (for [[Some Title]]) its title or an alias. */
+  resolve(ref: string): Article | undefined {
+    const k = ref.trim();
+    const a = this.articles.get(k);
+    if (a) return a;
+    if (!this.names) {
+      this.names = new Map();
+      // real articles win over generated ones; titles over aliases
+      const all = [...this.articles.values()].sort((x, y) => Number(!!x.auto) - Number(!!y.auto));
+      for (const x of all) for (const n of x.aliases) if (!this.names.has(n.toLowerCase())) this.names.set(n.toLowerCase(), x);
+      for (const x of all.reverse()) this.names.set(this.view(x).title.toLowerCase(), x);
+    }
+    return this.names.get(k.toLowerCase());
+  }
+
+  /** The text a bare [[id]] link shows: the article's current title, capitalised for its
+   *  place in the sentence. Common nouns go lower case mid-sentence; names keep theirs. */
+  linkText(a: Article, startsSentence: boolean): string {
+    const t = this.view(a).title;
+    if (startsSentence) return t.charAt(0).toUpperCase() + t.slice(1);
+    if (a.common && !/^.[A-Z]/.test(t)) return t.charAt(0).toLowerCase() + t.slice(1);
+    return t;
+  }
+
+  /** Rewrites links written by name ([[Scaled people]]) to ids ([[scaled-people]]), so that
+   *  they keep working when the article is renamed. Link text that only repeats the title
+   *  (in any capitalisation) is dropped too: the link then always shows the current title. */
+  canonicalLinks(md: string): string {
+    return md.replace(LINK, (m, ref: string, text: string | undefined, trail: string) => {
+      const a = this.resolve(ref);
+      if (!a) return m;
+      const title = this.view(a).title.toLowerCase();
+      const t = text?.trim().toLowerCase();
+      if (t !== undefined && t !== title) return `[[${a.id}|${text}]]${trail}`;
+      return `[[${a.id}]]${trail}`;
+    });
   }
 
   feats: GFeature[] = [];
@@ -395,12 +440,14 @@ export class Wiki {
 
   html(a: Article): string { return this.htmlOf(this.view(a).body); }
 
-  /** Markdown (with [[id]] and [[id|text]] links between articles) to HTML. */
+  /** Markdown (with [[id]] and [[id|text]] links between articles) to HTML. A bare [[id]]
+   *  shows the article's current title, so renaming an article renames every link to it;
+   *  letters straight after a link join it ([[id]]s for a plural). */
   htmlOf(src: string): string {
-    const md = src.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, id: string, text?: string) => {
-      const t = this.get(id.trim());
-      const label = text ?? t?.title ?? id;
-      return t ? `<a href="#/a/${encodeURIComponent(id.trim())}" data-wiki="${id.trim()}">${label}</a>` : `<span class="missing">${label}</span>`;
+    const md = src.replace(LINK, (_m, ref: string, text: string | undefined, trail: string, off: number) => {
+      const t = this.resolve(ref);
+      const label = (text ?? (t ? this.linkText(t, sentenceStart(src, off)) : ref.trim())) + trail;
+      return t ? `<a href="#/a/${encodeURIComponent(t.id)}" data-wiki="${t.id}">${label}</a>` : `<span class="missing">${label}</span>`;
     });
     let out = marked.parse(md, { async: false }) as string;
     out = out.replace(/<img([^>]*?)src="([^"]+)"/g, (m, pre, src) => {
@@ -470,6 +517,27 @@ const norm = (s: string) => s.replace(/\r\n/g, "\n").trim();
 
 function safeJSON(s: string): any {
   try { return JSON.parse(s); } catch { return undefined; }
+}
+
+/** [[ref]] or [[ref|text]], and any lower-case letters right after it (a plural ending). */
+const LINK = /\[\[([^\]|\n]+)(?:\|([^\]\n]*))?\]\]([a-z]*)/g;
+
+/** Does a link at this offset of the Markdown begin a sentence (or a heading, list item,
+ *  table cell or paragraph)? */
+function sentenceStart(src: string, off: number): boolean {
+  const lineStart = src.lastIndexOf("\n", off - 1) + 1;
+  let before = src.slice(lineStart, off);
+  const strip = (s: string) => s.replace(/[\s*_(\[\"'“‘>]+$/, "");
+  before = strip(before);
+  if (/^\s*(#+|[-+*]|\d+[.)]|>)?$/.test(before)) {
+    // nothing before it on this line: a new block, or a wrapped line of a paragraph
+    if (/^\s*(#+|[-+*]|\d+[.)]|>|\|)/.test(src.slice(lineStart, off))) return true;
+    const prevEnd = lineStart - 1;
+    const prev = src.slice(src.lastIndexOf("\n", prevEnd - 1) + 1, Math.max(prevEnd, 0));
+    if (lineStart === 0 || !prev.trim()) return true;
+    before = strip(prev);
+  }
+  return /[.!?|]$/.test(before) || /^\s*\|$/.test(before);
 }
 
 function autoBody(f: GFeature): string {

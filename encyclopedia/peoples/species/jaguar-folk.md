@@ -23,4 +23,4 @@ They hunt wild game, but they also take livestock, and occasionally people who e
 ## Subspecies
 
 - **Spotted Jaguar Folk** (*Rahholri Jerinri Alarah*, the tree-runner of the red-eye of the runner-kin). About 350,000. Living in the tropical forests.
-- **Striped Jaguar Folk** (*Rahholri Jerinri Kutërah*, the marsh-runner of the red-eye of the runner-kin). About 150,000. Living in the mangroves and swamp forests, where they are strong [[swimmers|swimmers]].
+- **Striped Jaguar Folk** (*Rahholri Jerinri Kutërah*, the marsh-runner of the red-eye of the runner-kin). About 150,000. Living in the mangroves and swamp forests, where they are strong [[swimmers]].

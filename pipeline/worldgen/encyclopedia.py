@@ -92,8 +92,15 @@ def _dir(path):
 
 
 def _link(fid, by, text=None):
+    """A link to another article. A bare [[id]] shows the article's current title, so it
+    follows renames; text is kept only when it says something other than the name."""
     if fid in by:
-        return f"[[{fid}|{text or by[fid]['name']}]]"
+        name = by[fid]["name"]
+        if not text or text == name:
+            return f"[[{fid}]]"
+        if text.lower() == f"the {name}".lower():
+            return f"{text[:4]}[[{fid}]]"
+        return f"[[{fid}|{text}]]"
     return text or fid
 
 
@@ -103,7 +110,8 @@ def prose(f, by):
     ns, band = _hemi(lat, lon)
     F = f.get("facts", {})
     cont = F.get("Continent")
-    on = f" on {_link(cont, by, 'the Continent')}" if cont else ""
+    on = (f" on {'the ' if by.get(cont, {}).get('name') == 'Continent' else ''}{_link(cont, by)}"
+          if cont else "")
     run = f", running roughly {_dir(f['path'])}" if f.get("path") else ""
     area = F.get("Area")
     veg = F.get("Main vegetation")
@@ -143,7 +151,7 @@ def prose(f, by):
                 f"The highest summit reaches {F.get('Highest summit')}." + vegs + clim)
     if k == "peak":
         rng = F.get("Range")
-        return f"The {name} is the highest summit of the {_link(rng, by, 'Mountains')}, at {F.get('Elevation')}."
+        return f"The {name} is the highest summit of the {_link(rng, by)}, at {F.get('Elevation')}."
     if k == "plateau":
         return f"The {name} is a high plateau{on} of about {area}, with a mean elevation of {F.get('Mean elevation')}." + vegs + clim
     if k == "basin":

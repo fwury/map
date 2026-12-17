@@ -4,4 +4,4 @@ title: Tundra
 type: Tundra
 feature: tundra-653n-0895e
 ---
-The **Tundra** is a tundra on [[continent-352s-1350e|the Continent]] of about 628,686 km² in the northern subpolar latitudes, running roughly east to west. The dominant cover is tundra. The climate averages -2 °C over the year, with about 241 mm of precipitation.
+The **Tundra** is a tundra on the [[continent-352s-1350e]] of about 628,686 km² in the northern subpolar latitudes, running roughly east to west. The dominant cover is tundra. The climate averages -2 °C over the year, with about 241 mm of precipitation.

@@ -18,7 +18,20 @@ aliases: [Old name, Other name] # optional: extra search terms
 Body text in Markdown.
 ```
 
-* Link to another article with `[[id]]` or `[[id|link text]]`.
+* Link to another article with `[[id]]`. The link shows the article's current
+  title, so **renaming an article renames every link to it**: only the `title:`
+  changes, never the `id:`.
+  * Capitals follow the sentence: a link that starts a sentence, heading, list
+    item or table cell gets a capital. Common nouns (species and creatures, or
+    any article with `common: true`) are lower case mid-sentence, so
+    `[[scaled-people]]` reads "Scaled people" or "scaled people" as needed.
+    Names ("Floodland Empire") keep their capitals.
+  * Lower-case letters straight after a link join it, for plurals:
+    `[[lily-sea]]s` reads "Lily Seas".
+  * `[[Some Title]]` works too (by title or alias); the editor's Publish turns
+    it into `[[id]]` so it survives a later rename.
+  * `[[id|other words]]` shows those words instead. Use it only when the text
+    isn't the article's name, because it won't change on a rename.
 * Pictures go in `images/` and are used as `![caption](images/name.jpg)`.
 * The fact box (area, length, climate ...) comes from the map data, so it
   stays right when the world is regenerated; the body text is yours.

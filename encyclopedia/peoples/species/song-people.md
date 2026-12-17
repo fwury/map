@@ -12,9 +12,9 @@ aliases: [Pik'holri Watsipik]
 
 ## Overview
 
-Song people are close relatives of the [[crow-people|crow people]], smaller and lighter, with brightly coloured feathers that vary by region. Their faces are more human in shape, with a small beak.
+Song people are close relatives of the [[crow-people]], smaller and lighter, with brightly coloured feathers that vary by region. Their faces are more human in shape, with a small beak.
 
-They cannot speak the languages of Khēhol. Their voices produce song with many simultaneous tones, and their languages depend on pitch and harmony that human ears struggle to separate. Other peoples communicate with them through whistled registers, written signs, and a guild of trained interpreters, mostly [[high-people|high people]], whose own languages are partly sung.
+They cannot speak the languages of Khēhol. Their voices produce song with many simultaneous tones, and their languages depend on pitch and harmony that human ears struggle to separate. Other peoples communicate with them through whistled registers, written signs, and a guild of trained interpreters, mostly [[high-people]], whose own languages are partly sung.
 
 Song people live in cliff forests, [[sky-meadow-isles|sky-meadow isles]], and [[cloud-pillar-country|cloud-pillar country]]. Their magic is entirely sung, and many peoples consider them celestial musicians, spirits, or messengers of the gods. Their songs are prized throughout the world, and courts pay heavily for them to perform.
 

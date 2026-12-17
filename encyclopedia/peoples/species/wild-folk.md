@@ -16,7 +16,7 @@ Wild folk are large, heavily built, and covered in long dark or reddish hair, st
 
 Their throats cannot produce the sounds of any Khēhol language. They communicate with deep calls, whistles, and wood-knocking that carry for kilometres through the forest, and with a gestural language used at close range. Their calls form a true language, with a large vocabulary and grammar, but very few outsiders have learned to understand it.
 
-Most peoples regard them as beasts or forest monsters, and many hunt them for their hides or kill them out of fear. Wild folk, in turn, regard [[humans|humans]] as dangerous predators. Their oral histories describe centuries of being hunted, and they avoid humans whenever possible. The few contacts between the two have usually been made by forest peoples who left them alone, and some of these peoples have long-standing, quiet agreements with them.
+Most peoples regard them as beasts or forest monsters, and many hunt them for their hides or kill them out of fear. Wild folk, in turn, regard [[humans]] as dangerous predators. Their oral histories describe centuries of being hunted, and they avoid humans whenever possible. The few contacts between the two have usually been made by forest peoples who left them alone, and some of these peoples have long-standing, quiet agreements with them.
 
 *Inspiration:* the yowie of Aboriginal Australian tradition, Sasq'ets of Salish tradition, the almas of Mongolian tradition, the yeren of Chinese tradition, the orang pendek of Sumatra, the mapinguari of Amazonian tradition.
 

@@ -16,7 +16,7 @@ Swimmers are amphibious members of the genus, living on coasts and islands and s
 
 The length of their dives comes from magic. Swimmers unconsciously sustain their own bodies while diving, slowing the rate at which they use oxygen. This is the same operation healers use to slow decay, and it costs them mana in proportion to the length of the dive. Swimmers therefore tire after long dives and eat a great deal. Those with high sensitivity can dive for much longer, and the deepest divers are often the most sensitive members of their communities.
 
-Swimmers must keep their skin moist and avoid long periods in dry air, which limits how far inland they settle. Most live within a day's walk of the sea. They live slightly longer than [[humans|humans]].
+Swimmers must keep their skin moist and avoid long periods in dry air, which limits how far inland they settle. Most live within a day's walk of the sea. They live slightly longer than [[humans]].
 
 *Inspiration:* the jiaoren of Chinese tradition (sea people who wove fine silk and wept pearls), Mami Wata of West African and Caribbean tradition, the sirena of the Philippines, Sedna of Inuit tradition.
 
