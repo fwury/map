@@ -451,7 +451,13 @@ def export_vegetation(out, width, veg, ST):
 def export_magic(out, width, ST, land):
     """Stage 8 overlays and inspect grids: substrate density, mana (with its flows),
     conditions, magical places, tidal range, eclipse frequency and tracks."""
-    from .stages.s08_magic import MAGIC, MAGIC_COLORS, CONDITIONS, CONDITION_COLORS
+    from .stages.s08_magic import MAGIC, CONDITIONS, CONDITION_COLORS
+    from .places import GROUP
+    import colorsys
+    # one colour per place: gold landscapes, green shaped land, violet magic, each hue nudged per code
+    base_h = {"landscape": 0.12, "human": 0.30, "magic": 0.78}
+    MAGIC_COLORS = {k: tuple(int(255 * c) for c in colorsys.hsv_to_rgb(
+        (base_h[GROUP.get(k, "magic")] + 0.06 * ((k * 37) % 7 - 3) / 3) % 1.0, 0.75, 0.95)) for k in MAGIC}
     S8 = ST / "s08"
     layers, insp = [], {}
     iw = 2048; f = width // iw
@@ -539,21 +545,18 @@ def export_magic(out, width, ST, land):
                           "unit": "dm"}
     del tr, trd, rgba
     ec = eq("eclipse")
-    belt = eqn("eclipse_belt")
     ECL_STOPS = [(0.0, (255, 255, 255)), (0.5, (250, 200, 90)), (1.0, (120, 30, 20))]
     rgba = np.zeros(ec.shape + (4,), np.uint8)
     rgba[..., :3] = _ramp(np.clip(ec / 3.5, 0, 1), ECL_STOPS)
     rgba[..., 3] = 120
-    rgba[belt > 0] = (30, 10, 40, 235)
     tiles.write_pyramid(rgba, out / "tiles" / "eclipses", MAX_Z, fmt="png")
-    layers.append({"id": "eclipses", "name": "Eclipse frequency and Eclipse Tracks", "kind": "imagery",
+    layers.append({"id": "eclipses", "name": "Eclipse frequency", "kind": "imagery",
                    "url": "tiles/eclipses/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [["0 / century", "#ffffff"], ["~2", "#fac85a"], ["3.5+", "#781e14"],
-                              ["Eclipse Track", "#1e0a28"]]})
+                   "legend": [["0 / century", "#ffffff"], ["~2", "#fac85a"], ["3.5+", "#781e14"]]})
     np.clip(np.round(ec[::f, ::f] * 10), 0, 255).astype(np.uint8).tofile(out / "inspect" / "eclipse.u8")
     insp["eclipse"] = {"url": "inspect/eclipse.u8", "type": "uint8", **grid,
                        "label": "Central eclipses per 10 centuries"}
-    del ec, belt, rgba
+    del ec, rgba
     return layers, insp
 
 
