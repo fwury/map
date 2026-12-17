@@ -71,7 +71,18 @@ KINDS = {
     # Stage 8 volcano catalogue
     "volcano": ("Volcano", "poi", "Volcano"),
     "volcanic-field": ("Volcanic Field", "poi", "Volcanic field"),
+    # Stage 8 one-of-a-kind places
+    "wonder": ("Wonder", "region", "Landscape"),
+    "magic": ("Magical Place", "poi", "Magical place"),
 }
+
+PLACE_TYPE = {"landscape": "Natural wonder", "human": "Shaped landscape", "magic": "Magical place"}
+# multi-code places: the codes that belong to the named one
+PLACE_CODES = {46: (46, 50, 51), 56: (56, 57)}
+
+
+def slug(name):
+    return "".join(ch if ch.isalnum() else "-" for ch in name.lower()).strip("-").replace("--", "-")
 
 ORIGIN = {"arc": "Subduction arc", "hotspot": "Hotspot", "seamount": "Oceanic island", "rift": "Continental rift"}
 
@@ -720,6 +731,43 @@ def build(R, log=print, unwarp=True):
                           "facts": {"Cinder cones": str(fl["cones"]), "Extent": f"~{fl['spread_km']} km",
                                     "Activity": VC.ACTIVITY[fl["activity"]], "Origin": ORIGIN["rift"]}})
         log(f"gazetteer: {nv} volcanoes, {len(vj['fields'])} volcanic fields")
+    # ---- Stage 8 one-of-a-kind places (wonders, magical places, shaped landscapes)
+    fp = ST / "s08" / "features.json"
+    if fp.exists():
+        sp = _down(np.load(ST / "s08" / "special.npy"), "nearest").ravel() if (ST / "s08" / "special.npy").exists() else None
+        nw = nm = 0
+        for p in json.loads(fp.read_text()):
+            grp = p.get("group", "magic")
+            typ = PLACE_TYPE.get(grp, "Magical place")
+            base = {"name": p["name"], "group": grp, "notable": True}
+            if p.get("kind") == "waterfall":
+                feats.append({"id": _fid("waterfall", p["lat"], p["lon"]), "kind": "waterfall", "name": p["name"],
+                              "type": "Waterfall", "cat": "poi", "rank": 0.45, "anchor": [p["lon"], p["lat"]],
+                              "facts": {k: v for k, v in {"Drop": p.get("drop_m") and f"~{p['drop_m']} m",
+                                        "Part of": p.get("parent")}.items() if v}, "notable": False})
+                continue
+            if p.get("render") and sp is not None:
+                codes = PLACE_CODES.get(p["code"], (p["code"],))
+                idx = np.flatnonzero(np.isin(sp, codes))
+                if len(idx) == 0:
+                    continue
+                shp = ctx.shape(idx)
+                kind = "wonder"
+                f = {"id": "", "kind": kind, "name": p["name"], "type": typ, "cat": "region",
+                     "rank": round(0.45 + 0.35 * min(1.0, math.log10(max(p.get("km2", 1000), 1000) / 1000) / 3), 3),
+                     "anchor": [p["lon"], p["lat"]], "area_km2": int(p.get("km2", shp["area_km2"])),
+                     "len_km": int(round(shp["len_km"])), "width_km": int(round(shp["width_km"])),
+                     "bbox": shp["bbox"], "facts": {"Area": f"{int(p.get('km2', shp['area_km2'])):,} km²"}, **base}
+                if "path" in shp:
+                    f["path"] = shp["path"]
+                nw += 1
+            else:
+                f = {"id": "", "kind": "magic", "name": p["name"], "type": typ, "cat": "poi", "rank": 0.5,
+                     "anchor": [p["lon"], p["lat"]], "facts": {}, **base}
+                nm += 1
+            f["id"] = slug(p["name"])
+            feats.append(f)
+        log(f"gazetteer: {nw} rendered places, {nm} point places")
     log(f"gazetteer: {len(feats)} features")
 
     # ---- follow the export warp, round, dedupe ids

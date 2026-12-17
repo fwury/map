@@ -67,32 +67,34 @@ SOIL_RGB = np.array([(140, 130, 118), (150, 142, 132), (208, 186, 148), (226, 19
 
 # keep in sync with viewer/src/detail/veg.ts LINEAGE
 LINEAGE = {
-    3: ((74, 26, 34), (104, 44, 48), (128, 92, 80), 0.45),      # duskleaf: red-black
     4: ((72, 46, 104), (98, 74, 124), (128, 106, 148), 0.6),    # violetleaf
-    5: ((166, 136, 46), (172, 148, 70), (196, 172, 92), 0.6),   # goldleaf
-    6: ((128, 62, 34), (148, 88, 56), (160, 112, 82), 0.5),     # rustleaf
-    # Stage 8 magical places (s08_magic.MAGIC): canopy, shrub, herb colour, herb share
-    20: ((22, 96, 52), (40, 110, 60), (70, 150, 70), 0.5),       # giant-growth basin: saturated emerald
-    21: ((52, 64, 40), (80, 70, 46), (110, 92, 60), 0.6),        # unrotting forest: dark, litter-brown
-    23: ((110, 130, 110), (150, 160, 140), (176, 190, 170), 0.8),  # witness meadow: silvery
-    25: ((110, 160, 40), (140, 170, 50), (170, 196, 60), 0.7),   # hurried valley: vivid yellow-green
-    27: ((60, 104, 100), (120, 70, 112), (120, 130, 90), 0.6),   # mixing fen (mosaic in the deep zoom)
+    # Stage 8 catalogue (worldgen/places.py CODES): canopy, shrub, herb colour, herb share
+    22: ((40, 120, 70), (60, 130, 70), (90, 170, 80), 0.6),      # climbing waters: lush massif
     28: ((120, 124, 96), (150, 146, 120), (196, 190, 164), 0.6),  # fade country: pale, dusty
-    29: ((150, 156, 130), (170, 170, 150), (200, 200, 180), 0.7),  # mana sink: bleached
-    30: ((92, 98, 74), (120, 116, 96), (160, 160, 120), 0.4),    # hollowed upland: dead giants
-    31: ((150, 96, 44), (150, 110, 60), (150, 150, 80), 0.3),    # battery wood: amber-copper crowns
-    33: ((70, 20, 30), (96, 52, 56), (176, 162, 158), 0.7),      # night-pool: dark red and pale
-    34: ((24, 22, 26), (38, 34, 38), (54, 48, 50), 0.85),        # blackleaf scorch: black foliage
-    35: ((60, 110, 70), (150, 70, 120), (196, 100, 150), 0.7),   # mana-tide flats: magenta blooms
+    30: ((104, 102, 92), (128, 124, 112), (150, 146, 132), 0.75),  # hollowed upland: grey, lifeless
+    34: ((24, 22, 26), (38, 34, 38), (54, 48, 50), 0.85),        # blackleaf forest: black foliage
     36: ((30, 80, 56), (40, 90, 60), (90, 120, 80), 0.3),        # drowned tide-forest
-    41: ((34, 70, 74), (50, 80, 80), (80, 110, 90), 0.3),        # turning wood: blue-green
-    42: ((110, 120, 50), (130, 140, 60), (150, 160, 70), 0.6),   # fever marsh: sickly yellow-green
-    44: ((196, 96, 34), (180, 110, 50), (190, 150, 70), 0.4),    # halted season (autumn)
     46: ((60, 110, 60), (90, 130, 70), (110, 170, 80), 0.7),     # sky-meadow isles
-    48: ((90, 170, 70), (130, 190, 80), (170, 220, 90), 0.8),    # bright spring: luminous green
+    50: ((60, 110, 60), (90, 130, 70), (110, 170, 80), 0.7),
+    51: ((60, 110, 60), (90, 130, 70), (110, 170, 80), 0.7),
+    53: ((96, 86, 70), (122, 114, 88), (150, 150, 112), 0.9),    # misplaced land: tundra, dead conifers
+    54: ((56, 160, 58), (90, 184, 66), (140, 210, 84), 0.7),     # loosened ground: explosive green
+    55: ((32, 100, 62), (60, 118, 70), (96, 150, 84), 0.6),      # weather-scar: marsh and forest
+    60: ((40, 100, 62), (70, 112, 70), (100, 140, 82), 0.4),     # cloud-pillar country
+    63: ((28, 96, 60), (50, 110, 66), (80, 140, 76), 0.4),       # thousand falls: mist forest
+    64: ((34, 88, 112), (52, 104, 122), (96, 150, 140), 0.6),    # lantern fen: teal-blue
+    65: ((30, 88, 46), (56, 104, 56), (110, 150, 70), 0.5),      # crowned plain
+    66: ((206, 216, 220), (192, 204, 208), (200, 210, 212), 0.6),  # rime forest: frosted all year
+    67: ((40, 118, 70), (66, 130, 74), (100, 160, 84), 0.6),     # steam forest
+    68: ((150, 150, 80), (160, 150, 90), (176, 160, 96), 0.6),   # banded grassland (bands up close)
+    69: ((150, 150, 110), (170, 168, 140), (176, 174, 140), 0.5),  # crystal steppe
+    72: ((36, 104, 58), (60, 116, 66), (96, 146, 78), 0.4),      # cenote plain
+    73: ((120, 150, 110), (130, 160, 130), (150, 176, 180), 0.9),  # mirror terraces: water and rice
+    74: ((70, 120, 60), (110, 150, 80), (118, 160, 84), 0.9),    # polder country
+    75: ((66, 118, 52), (92, 126, 64), (130, 150, 80), 0.5),     # grown orchard range
 }
-DUSK = {33: 0.55}                                                # permanent dusk: darken
-ALWAYS_SNOW = 45                                                 # halted season (late winter)
+DUSK = {}                                                        # (none at present)
+ALWAYS_SNOW = -1                                                 # (none at present)
 
 
 def lerp(a, b, t):
@@ -123,7 +125,6 @@ def colours(G, tw, tc, soil_c, special, fr):
             cc = np.where(m, np.array(c0, float) * (0.85 + 0.15 * G)[..., None], cc)
             sc = np.where(m, np.array(s0, float), sc)
             hc = np.where(m, hc + (np.array(h0, float) - hc) * hk, hc)
-    bc = np.where((special == 13)[..., None], bc + (np.array([176, 176, 168.0]) - bc) * 0.35, bc)
     return cc, sc, hc, bc
 
 

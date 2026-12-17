@@ -1,13 +1,16 @@
 # Stage 8 report: Substrate, mana and the magical places
 
-**Status:** first version. Review focus: **where the magical places fall, and how they look.**
+**Status:** second version (rework). Review focus: **where the one-of-a-kind places fall, and how they look.**
 
 Code:
 - `pipeline/worldgen/stages/s08_magic.py`: substrate, mana, conditions, tides and the placement rules.
-- `pipeline/worldgen/eclipse.py`: the two-moon eclipse simulation.
-- `pipeline/worldgen/export/veg.py` and `viewer/src/detail/veg.ts`: the colours and textures of the magical places.
+- `pipeline/worldgen/places.py`: the catalogue and placement rules of every place.
+- `pipeline/worldgen/volcanoes.py`: the volcano catalogue.
+- `pipeline/worldgen/eclipse.py`: the two-moon calendar and eclipse simulation.
+- `pipeline/worldgen/export/veg.py` and `viewer/src/detail/veg.ts`: the colours and textures of the places.
+- `viewer/src/detail/volcano.ts` and `viewer/src/detail/crown.ts`: volcanoes and the Crowned Plain's tree at deep zoom.
 
-New map layers: **Substrate density**, **Mana (density and flows)**, **Mana conditions**, **Magical places**, **Spring tidal range**, **Eclipse frequency and Eclipse Tracks**. There is also a **Magical places (labels)** toggle, and the inspect panel reports substrate, mana, condition, place, tidal range and eclipse frequency.
+New map layers: **Substrate density**, **Mana (density and flows)**, **Mana conditions**, **Magical places**, **Spring tidal range**, **Eclipse frequency**. There is also a **Magical places (labels)** toggle, and the inspect panel reports substrate, mana, condition, place, tidal range and eclipse frequency.
 
 ## How it works
 
@@ -44,107 +47,72 @@ Fading and Claimed are tiny for now. History will add most of them in Phase 2.
 
 Feedback into vegetation: bloom-rich land is a little greener and more wooded; drained land is paler.
 
-### 4. Tides and eclipses
-**Moon assumptions (placeholders).** `planet.yaml` only gives relative sizes, so I assumed:
-- **Moon A:** Luna-sized, 384,400 km out, period 20 days.
-- **Moon B:** 0.4 Luna mass, 270,000 km out, 11.6 days, so its synodic month is just over 12 days.
-- **Year:** one Earth year (≈ 351 local days).
+### 4. Calendar, moons and tides
+The calendar and moons follow `world/planet.yaml`: a **385.08-day year**, Moon A with a 35-day month, Moon B much closer and smaller. Moon B raises tides about **3× stronger** than Moon A, and spring tides come every ~6 days. Coastal tidal range:
+- median coast 1.3 m;
+- top 1 %: 6.9 m;
+- the three biggest-tide bays are the **Mega-Tidal Flats**.
 
-**Tides.** With the 1.2× planet radius, spring tides are about twice Earth's. Coastal range grows with shelf width and with funnel-shaped bays, and resonance varies along the coast:
-- open coasts: 1–2 m;
-- median coast: 1.6 m;
-- top 1 %: 9 m;
-- maximum: about 13 m.
+Eclipses are still simulated (the **Eclipse frequency** layer), but the Eclipse Tracks were removed as places.
 
-**Eclipses.** Central eclipses of both moons were simulated over 400 years: 4,642 of them, about 1.4 per century at a typical place. Because Moon B's synodic month is close to 12 whole days, eclipses in one season land at nearly the same longitude. Their paths overlap into bright streaks.
+### 5. Volcanoes
+Stage 2 now records every volcano it builds, so the map has a real list rather than guesses from the relief: **742 above sea level** plus **6 rift volcanic fields** (103 cinder cones). Each has a type (stratovolcano, caldera, shield, cinder cone, lava dome), an activity (extinct, dormant, active), a crater and sometimes a crater lake. At deep zoom each one is drawn as a cone with gullies, a crater or caldera, lava-flow tongues, ash, and a plume on active ones. 286 notable volcanoes and the 6 fields are map points; the 36 most notable have articles.
 
-The seven most re-hit paths are the **Eclipse Tracks**: long narrow belts across the continents, 6.3 M km² of land in all. These show on the eclipse layer but don't change the ground's look.
+### 6. The places: one of each
+Every place is now **unique** (one of each, with a few named exceptions). A rendered place grows from its seed over the ground that best fits its rule, so its edge follows the land (coasts, ridges, biome edges) rather than a circle. If the best site has no room, the next-best site is used.
 
-### 5. The magical places
-Each place is placed by its catalogue entry's **Cause / Where**. The total is **145**, about 20 per continent; history-driven places come later. Sizes run from valley to province.
+**Rendered places** (they change the ground's look; area in km²):
 
-| Place | Rule (from the catalogue) | Count |
-|---|---|---|
-| Giant-Growth Basin | warm mana pool on dense ground, top mana | 6 |
-| Hurried Valley | valleys with strong mana flow above giant-growth basins | 8 |
-| Unrotting Forest | forest on very dense ground, far inland, cool | 6 |
-| Climbing Waters | isolated massif on old crust, wet enough for springs | 5 |
-| Witness Meadow | steppe, forest-steppe or alpine meadow on dense ground | 7 |
-| Stillwater Lake | lakes above 900 m on dense ground | 8 |
-| Living Stone | karst or sandstone country on dense ground | 5 |
-| Mixing Fen | warm wetland on dense ground | 5 |
-| Bright Spring (point + 6 km halo) | valleys with top mana on very dense ground | 26 |
-| Fade Country | very thin ground in rifts, arcs and hotspots | 6 |
-| Mana Sink (+ drained ring) | low ground, anywhere | 6 |
-| Hollowed Upland | uplands near active faults, dense but low in mana | 5 |
-| Battery Wood | mana-rich forest with irregular dry seasons, near eclipse or tide zones | 6 |
-| Fish-Rain Coast | dry plateau within 450 km of a trench | 2 |
-| Night-Pool | deep basins and gorges | 4 |
-| Sky-Meadow Isles | high, mana-rich enclosed basins | 3 |
-| Folded Pass (points) | saddles in remote high ranges | 6 |
-| Mana-Tide Flats | low coasts with big tides and good mana | 4 |
-| Drowned Tide-Forest (Part B) | tropical forested coasts with big tides | 4 |
-| Mega-Tidal Flat (Part B) | shallow sea along the biggest-tide coasts | 8 |
+| Place | Kind | Area | Where (lat, lon) |
+|---|---|---|---|
+| Canopy-Deck Jungle | landscape | 1,513,000 | 1.2, 108.6 |
+| Violetleaf Meadows | landscape | 674,000 | 36.9, −124.2 |
+| Banded Grassland | landscape | 230,000 | −37.4, 126.0 |
+| Blackleaf Forest | magic (whole island) | 188,000 | 26.4, 4.5 |
+| Coral-Tower Archipelago | landscape | 106,000 | 2.0, 137.3 |
+| Heaped Sea | magic (sea) | 95,000 | −39.7, −3.0 |
+| Basalt Cliff Country | landscape | 74,000 | −20.3, −59.3 |
+| Brought Sea | magic (salt lake in desert) | 65,500 | −35.8, 117.5 |
+| Sky-Meadow Isles | magic (high basin) | 42,000 | −23.5, 131.5 |
+| Singing Stone Country | landscape | 39,000 | 28.1, −111.5 |
+| Lily Sea | landscape (nearly enclosed sea) | 39,000 | 0.2, −141.1 |
+| Gypsum Dune Sea | landscape | 38,000 | −39.8, 108.0 |
+| Loosened Ground | magic (whole island) | 31,000 | −18.4, −19.0 |
+| Fade Country | magic | 29,000 | 62.1, 47.1 |
+| Weather-Scar | magic (1,410 km rain band through desert) | 24,000 | 24.1, −112.4 |
+| Stone Forest | landscape | 19,000 | −2.9, −148.2 |
+| Cloud-Pillar Country | landscape | 18,000 | −0.4, −45.4 |
+| Crystal Steppe | landscape | 17,000 | 35.1, −94.0 |
+| Arch Country | landscape | 16,000 | −27.9, 125.7 |
+| Cenote Plain | landscape | 15,000 | −2.3, −101.4 |
+| Thousand Falls Escarpment | landscape (+12 waterfalls) | 8,000 | 34.7, 106.6 |
+| Hollowed Upland | magic | 7,000 | 61.9, 30.6 |
+| Misplaced Land | magic (tundra in rainforest) | 6,000 | −16.4, 132.4 |
+| Striped Hills | landscape | 5,900 | −23.9, −60.4 |
+| Drowned Tide-Forest | magic | 5,800 | 8.2, 68.5 |
+| Lantern Fen | landscape | 4,300 | −7.1, 85.9 |
+| Rime Forest | landscape (frosted all year) | 3,800 | −18.4, −38.8 |
+| Crowned Plain | landscape (one tree over a Bright Spring) | 3,300 | 9.0, −102.2 |
+| Remnant Reef | magic | 3,000 | −21.3, −109.8 |
+| Hoodoo Valley | landscape | 3,000 | −35.3, −45.5 |
+| Grown Orchard Range | human | 2,900 | 40.3, 156.3 |
+| Mirror Terraces | human | 2,500 | −1.5, −123.8 |
+| Climbing Waters | magic | 2,500 | −25.1, 135.1 |
+| Hundred Stacks Coast | landscape | 1,700 | −29.8, 96.5 |
+| Ice-Blade Field | landscape | 1,700 | −33.2, 119.6 |
+| Polder Country | human | 1,500 | 45.8, −133.8 |
+| Steam Forest | landscape | 900 | −30.3, −62.2 |
+| Mega-Tidal Flat (×3) | coast | 1,600–3,000 | the three biggest-tide bays |
 
-**Shapes.** A place is not a disc stamped onto a biome. From its seed it grows outward, cell by cell, into the neighbouring ground that best fits its own rule. Growth stops at a target area: π r² ± 40 %, with r set per kind.
+**Map points only** (one each unless noted): Giant-Growth Basin, Unrotting Forest, Witness Meadow, Stillwater Lakes (one cluster), Hurried Valley, Living Stone, Mixing Fen, Bright Spring (×3, one under the Crowned Plain's tree), Mana Sink, Fish-Rain Coast, Night-Pool, Folded Pass (×3), Mana-Tide Flats (×4), Fever Marsh (an existing marsh), Lake of Wrong Tides (an existing lake), Halted Season, Godfall (×5), Drifter Skies, Flowing-Sand Desert, Marked Field, Grave-Fog Valley, Charnel Terraces, Emptied Land, Ember Steppe, Crawling Stones, Mirage Country, Ward-Line Country, Leaning Country, Held Valley, Ageless Grove, Blurred Coast, Unlinked Ground, Sympathetic Forest, Standing Storm, Wandering Massif.
 
-Each kind follows its own ground:
-- **Giant-Growth Basins** fill their mana pool and basin floor.
-- **Hurried Valleys, Night-Pools and Halted Seasons** run along valley floors.
-- **Climbing Waters** take the massif.
-- **Unrotting Forest, Battery Wood and Turning Wood** follow the forest.
-- **Witness Meadows** follow the grassland.
-- **Mixing Fens and Fever Marshes** follow the wetland.
-- **Fade Country** spreads over the thinnest ground.
+**Removed:** duskleaf, goldleaf and rustleaf forests, kelp coast, fog desert, mirrorflat, skylight cavern-land, terrace-pools, Glass Shallows, Stormstruck Plain, Twinned Lakes, Battery Wood, Turning Wood, Eclipse Tracks, Metal Wood, Rust Waste, Imprinted Province, Flicker Country, Starving Shrine-Land, and the industrial sites.
 
-Noise at the place's own scale adds lobes, embayments and ragged edges. The outlines are as irregular as the biome boundaries, and each place reads as a small biome of its own. Total land area is about 1.9 M km², with places from ~1,000 km² (valleys) to 60–90,000 km² (basins, fade country).
-
-**Powers, placed by design.** Powers hold the land of each of these places, so it counts as Claimed:
-
-| Place | Where | Count |
-|---|---|---|
-| Standing Storm | a 260 km storm over a small island in warm sea | 1 |
-| Heaped Sea | open ocean far from land | 2 |
-| Wandering Massif | moving mountain with trench and rubble trail | 1 |
-| Turning Wood | old forest | 3 |
-| Fever Marsh | warm swamp | 3 |
-| Lake of Wrong Tides | a large lake near the coast | 1 |
-| Halted Season | one autumn valley, one late-winter valley | 2 |
-
-**Standing Storm (19.1° E, 9.2° N).** It is drawn as a spiral of cloud bands around a clear eye, on both the overview and the deep zoom; from close in the cloud thins so you can see the island. Its rain bands make the nearby coasts lush, through a local override of the Stage 7 vegetation.
-
-**Wandering Massif (95.8° E, 42.0° S).** It is a real change to the terrain: a ~3.4 km mountain, a 320 m trench ploughed ahead of it, and ~300 km of rubble ridges behind it. Rivers were computed before it, so they don't yet bend around it.
-
-### 6. Colours
-Most plants stay green. The colourful places are:
-- **Blackleaf Scorch:** black foliage on ash-grey ground. **This entry is new; see question 1.**
-- **Giant-Growth Basin:** saturated emerald.
-- **Hurried Valley:** vivid yellow-green.
-- **Witness Meadow:** silvery.
-- **Battery Wood:** amber-copper crowns.
-- **Night-Pool:** dark red and pale plants under permanent dusk.
-- **Mana-Tide Flats:** magenta salt-marsh blooms.
-- **Turning Wood:** blue-green.
-- **Fever Marsh:** sickly yellow-green.
-- **Halted autumn valley:** orange and red; the winter valley is under permanent snow.
-- **Mixing Fen:** a mosaic of teal, magenta and ochre.
-- **Fade Country:** pale and dusty.
-- **Mana Sink:** bleached.
-- **Bright Spring:** luminous green.
-- **Sky-Meadow Isles:** floating meadow islands, each casting a shadow.
-- **Stillwater Lake:** a mirror-pale surface.
-
-The Stage 7 pigment islands (violetleaf, duskleaf, goldleaf, rustleaf) are unchanged.
-
-## Waiting for Phase 2 (history)
-- Grounds of the dead: Marked Field, Grave-Fog Valley, Remnant Reef, Charnel Terraces, Emptied Land.
-- Residues of workings: Ember Steppe, Metal Wood, Crawling Stones, Mirage Country, Ward-Line Country, Leaning Country, Held Valley, Ageless Grove, Blurred Coast, Rust Waste, Unlinked Ground, Twinned Lakes, Sympathetic Forest, Misplaced Land.
-- Cataclysms: Godfall, Imprinted Province, Flicker Country, Brought Sea, Weather-Scar, Starving Shrine-Land.
-- Industry: Mill-Blight, Spoil Heaps.
-- From Part B: Living-Root Lattice.
+### 7. Map and encyclopedia
+- Rendered places get an italic region label; map points get the purple star.
+- The encyclopedia has three new sections: **Natural wonders**, **Magical places** and **Shaped landscapes**. They show without editing mode, because every place already has its name.
+- Each article's text is your own description from `docs/lore/` (`landscapes.md`, `magical-biomes.md`, `biomes-and-geography.md`), matched by name. Blackleaf Forest and Violetleaf Meadows have no description there yet, so they have a short placeholder.
 
 ## Questions
-1. **Black vegetation.** The docs have no natural "scorched land", so I invented **Blackleaf Scorch**: a seasonally dry, dense-substrate savanna where a recurring wildfire gained persistence and became a standing pattern (cosmology §"recurring process"). Plants there evolved black, char-proof foliage. There are two of them. Keep it, rename it, or move the black plants to the Ember Steppe once history exists?
-2. **Moons.** Are the placeholder orbits acceptable? Moon B's ~12-day month is what creates the Eclipse Tracks. If you have real values (distances, periods, year length), the tides and eclipses recompute automatically.
-3. **Density.** 145 places now, before any history. More, fewer, or different proportions?
-4. **Wandering Massif.** Should the rivers be re-routed around it? That means re-running Stage 6 with the massif included.
+1. **Blackleaf Forest and Violetleaf Meadows** have placeholder text. Do you want to write them, or should I draft them?
+2. **Wandering Massif.** Should the rivers be re-routed around it? That means re-running Stage 6 with the massif included.

@@ -13,7 +13,8 @@
 
 import { initRivers, rasterRivers } from "./rivers";
 import { initVolcanoes, volcanoesIn, volcanoHeight, lastExcess, lastW, volcanoSurface, volcanoPlume, type VolcSurface } from "./volcano";
-import { initVeg, vegPixel, seaColour, coralTower, kelp, lilies, iceBlades, tidalFlat, heapedSea, stormCloud, type VegIn, type Storm } from "./veg";
+import { initVeg, vegPixel, seaColour, coralTower, lilies, iceBlades, tidalFlat, heapedSea, stormCloud, remnantReef, seaStacks, broughtSea, type VegIn, type Storm } from "./veg";
+import { initCrown, crownIn, crownHeight, crownSurface } from "./crown";
 
 const TILE = 256;
 let baseUrl = "";
@@ -336,6 +337,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
   const n = nx * ny;
   const out = new Float32Array(n);
   const vl = volcanoesIn(lons[0], lons[nx - 1], lats[0], lats[ny - 1]);
+  const crownNear = crownIn(lons[0], lons[nx - 1], lats[0], lats[ny - 1]);
   const lake = new Float32Array(n).fill(-1e9);   // lake surface level, -1e9 = none
   const ljit = new Float32Array(n);               // shoreline displacement (m of elevation)
   const lfr = new Float32Array(n);                // smooth lake footprint 0..1
@@ -455,6 +457,7 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       }
       if (damp) s *= damp[j * nx + i];
       let h = base + s;
+      if (crownNear) h += crownHeight(px, py, pz);
       if (vl.length) {
         // analytic volcano: the cone replaces the smeared bump, keeping some fine relief
         const hv = volcanoHeight(vl, px, py, pz);
@@ -648,9 +651,10 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
   const col = [0, 0, 0], rc = [0, 0, 0];
   const soil = [0, 0, 0];
   const vl = volcanoesIn(lons[0], lons[M - 1], lats[0], lats[M - 1]);
+  const crownImg = crownIn(lons[0], lons[M - 1], lats[0], lats[M - 1]);
   const vs: VolcSurface = { ash: 0, flow: 0, cinder: 0, glow: 0, lake: false };
   const VASH = [128, 122, 114], VFLOW = [44, 41, 41], VCIN = [98, 58, 46];
-  const vin: VegIn = { W: 0, B: 0, G: 0, tw: 0, tc: 0, soil, special: 0, px: 0, py: 0, pz: 0, pxM, slope: 0, shadeN: 0, valley: 0 };
+  const vin: VegIn = { W: 0, B: 0, G: 0, tw: 0, tc: 0, soil, special: 0, px: 0, py: 0, pz: 0, pxM, slope: 0, shadeN: 0, valley: 0, elev: 0 };
   for (let j = 0; j < TILE; j++) {
     const lat = lats[j + 1];
     const dx = pxM * Math.max(0.05, Math.cos(lat * Math.PI / 180));
@@ -690,6 +694,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
       if (inLake || pond) {
         land = false; col[0] = WATER[0]; col[1] = WATER[1]; col[2] = WATER[2];
         if (inLake && sp === 10) lilies(wx, wy, wz, pxM, col);
+        else if (inLake && sp === 56) broughtSea(wx, wy, wz, pxM, col);
         else if (inLake && sp === 24) {          // stillwater lake: a perfect mirror of the sky
           col[0] = 150; col[1] = 182; col[2] = 206;
         }
@@ -706,14 +711,16 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
       else if (!land) {
         seaColour(e, tmp[k0], sp, col);
         if (sp === 2) coralTower(wx, wy, wz, pxM, col);
-        else if (sp === 12) kelp(wx, wy, wz, e, pxM, col);
+        else if (sp === 10) lilies(wx, wy, wz, pxM, col);
+        else if (sp === 52) remnantReef(wx, wy, wz, pxM, col);
+        else if (sp === 71) seaStacks(wx, wy, wz, pxM, col);
         else if (sp === 37) tidalFlat(wx, wy, wz, e, pxM, col);
         else if (sp === 39) heapedSea(wx, wy, wz, pxM, col);
       } else {
         vin.W = veg.vW[k]; vin.B = veg.vB[k]; vin.G = veg.vG[k]; vin.tw = veg.vTw[k]; vin.tc = veg.vTc[k];
         soil[0] = veg.vS[k * 3]; soil[1] = veg.vS[k * 3 + 1]; soil[2] = veg.vS[k * 3 + 2];
         vin.special = sp; vin.px = wx; vin.py = wy; vin.pz = wz;
-        vin.slope = slopeT; vin.valley = veg.vVal[k];
+        vin.slope = slopeT; vin.valley = veg.vVal[k]; vin.elev = e;
         vin.shadeN = Math.max(-1, Math.min(1, -gy * hemi / 0.35));
         const vf = Math.max(vs.ash, vs.flow, vs.cinder);
         if (vf > 0) {
@@ -724,6 +731,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
           }
         }
         vegPixel(vin, col);
+        if (crownImg) crownSurface(wx, wy, wz, pxM, col);
         if (vs.cinder > 0) for (let c = 0; c < 3; c++) col[c] += (VCIN[c] - col[c]) * vs.cinder;
         if (vs.flow > 0) for (let c = 0; c < 3; c++) col[c] += (VFLOW[c] - col[c]) * vs.flow * 0.92;
         if (wet > 0) {
@@ -836,6 +844,7 @@ self.onmessage = async (ev: MessageEvent) => {
     }
     initVeg(perlin);
     initVolcanoes(m.veg?.powers?.volcanoes, radiusM, perlin);
+    initCrown(m.veg?.powers?.crown, radiusM, perlin);
     initRivers(m.baseUrl, m.rivers);
     return;
   }

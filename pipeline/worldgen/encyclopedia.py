@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -35,6 +36,46 @@ FOLDER = {
     "delta": "rivers/deltas",
     "volcano": "volcanoes", "volcanic-field": "volcanoes",
 }
+
+
+LORE_FILES = ("landscapes.md", "magical-biomes.md", "biomes-and-geography.md")
+GROUP_FOLDER = {"landscape": "wonders/natural", "magic": "wonders/magical", "human": "wonders/shaped"}
+
+
+def _norm(name):
+    t = re.sub(r"[^a-z0-9]", "", name.lower())
+    return t[:-1] if t.endswith("s") else t
+
+
+_LORE = None
+ALIAS = {"Basalt Cliff Country": "Basalt Cliff and Lava-River Country"}
+# places without a description in docs/lore yet: a short placeholder
+PLACEHOLDER = {
+    "Blackleaf Forest": "A large forest whose trees carry black foliage instead of green, so the canopy reads as a "
+                        "dark patch from far away and the forest floor beneath it is dim even at noon.",
+    "Violetleaf Meadows": "Wide meadows dominated by a plant lineage with violet leaves. A natural barrier splits "
+                          "them into two parts that are otherwise much alike.",
+}
+
+
+def lore(name):
+    """The user's own description of a place, from docs/lore/, matched by name."""
+    global _LORE
+    if _LORE is None:
+        _LORE = {}
+        for fn in LORE_FILES:
+            p = ROOT / "docs" / "lore" / fn
+            if not p.exists():
+                continue
+            for m in re.finditer(r"^\*\*(.+?)\.\*\*\s*(.+)$", p.read_text(encoding="utf-8"), re.M):
+                _LORE.setdefault(_norm(m.group(1)), m.group(2).strip())
+    k = _norm(ALIAS.get(name, name))
+    if k in _LORE:
+        return _LORE[k]
+    for key, text in _LORE.items():                 # "Thousand Falls Escarpment" -> "Thousand Falls"
+        if len(key) > 6 and (k.startswith(key) or key.startswith(k)):
+            return text
+    return None
 
 
 def _hemi(lat, lon):
@@ -120,6 +161,14 @@ def prose(f, by):
     if k == "delta":
         return f"The {name} is a river delta where a river of {F.get('River discharge', 'large flow')} spreads into " \
                f"{F.get('Channels', 'several')} channels before reaching the sea."
+    if k in ("wonder", "magic"):
+        text = lore(f["name"])
+        where = f" It lies in the {ns} {band} latitudes."
+        if text is None:
+            text = PLACEHOLDER.get(f["name"])
+        if text is None:
+            text = f"The {f['name']} is a {f['type'].lower()}. Its description has not been written yet."
+        return text + where
     if k == "volcano":
         t = f.get("type", "Volcano").lower()
         act = F.get("Activity", "").lower()
@@ -160,6 +209,8 @@ def wanted(f):
     if f["kind"] in ("ice-cap",):
         return False
     if f["cat"] != "poi":
+        return True
+    if f["kind"] in ("wonder", "magic"):
         return True
     if f["kind"] in ("volcano", "volcanic-field"):
         return bool(f.get("notable"))
@@ -260,7 +311,7 @@ def main(path=None):
     for f in feats:
         if not wanted(f) or f["id"] in have:
             continue
-        d = ENC / "geography" / FOLDER.get(f["kind"], "other")
+        d = ENC / "geography" / (GROUP_FOLDER.get(f.get("group")) or FOLDER.get(f["kind"], "other"))
         d.mkdir(parents=True, exist_ok=True)
         (d / f"{f['id']}.md").write_text(stub(f, by), encoding="utf-8")
         n += 1

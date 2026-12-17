@@ -98,6 +98,10 @@ def sea_colour(elev, temp, special=None):
     if special is not None:   # Stage 8 mega-tidal flats: wet sand and mud with channels
         m = (special == 37)[..., None]
         col = np.where(m, col * 0.35 + np.array([150, 140, 118.0]) * 0.65, col)
+        m = (special == 10)[..., None]   # the Lily Sea: pads from shore to shore
+        col = np.where(m, col * 0.3 + np.array([80, 124, 70.0]) * 0.7, col)
+        m = (special == 52)[..., None]   # Remnant Reef: coral in odd colours
+        col = np.where(m, col * 0.45 + np.array([120, 176, 168.0]) * 0.55, col)
     return col
 
 

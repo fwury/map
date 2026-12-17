@@ -71,10 +71,11 @@ BIOME_COLORS = [(0, 0, 0), (245, 248, 252), (196, 196, 190), (166, 176, 140), (1
                 (150, 150, 160), (120, 200, 120), (40, 30, 30), (210, 200, 180), (220, 150, 110),
                 (60, 150, 70), (170, 170, 110), (90, 100, 40)]
 # special codes (Stage 7 'special' field; viewer/src/detail/veg.ts draws them)
-SPECIALS = {1: "Canopy-deck jungle", 2: "Coral-tower archipelago", 3: "Duskleaf (red-black) lineage",
-            4: "Violetleaf lineage", 5: "Goldleaf lineage", 6: "Rustleaf lineage", 7: "Gypsum dune sea",
-            8: "Ice-blade field", 9: "Stone forest", 10: "Lily sea", 11: "Basalt & lava-river country",
-            12: "Kelp coast", 13: "Coastal fog desert", 14: "Singing stone country"}
+SPECIALS = {1: "Canopy-deck jungle", 2: "Coral-tower archipelago", 4: "Violetleaf meadows (Stage 8)",
+            7: "Gypsum dune sea", 8: "Ice-blade field", 9: "Stone forest", 10: "Lily sea (Stage 8)",
+            11: "Basalt & lava-river country", 14: "Singing stone country"}
+# one connected region of each; codes 3, 5, 6 (leaf lineages), 12 (kelp coast) and
+# 13 (coastal fog desert) are retired
 
 
 def smooth(x, a, b):
@@ -224,7 +225,7 @@ def run(n: int = 2048) -> dict:
     lab, k = sphere.cube_label(deck)
     if k:
         sizes = np.bincount(lab.ravel(), weights=A6.ravel(), minlength=k + 1); sizes[0] = 0
-        keep = np.argsort(sizes)[::-1][:4]
+        keep = np.argsort(sizes)[::-1][:1]            # a single great jungle
         keep = keep[sizes[keep] > 6e4]
         special[np.isin(lab, keep) & deck] = 1
     deck_km2 = float(A6[special == 1].sum())
@@ -245,7 +246,7 @@ def run(n: int = 2048) -> dict:
         isl_cnt = ndi.sum(small_isl, lab, index=np.arange(k + 1))
         sizes = np.bincount(lab.ravel(), weights=A6.ravel(), minlength=k + 1); sizes[0] = 0
         score = np.asarray(isl_cnt) * (sizes > 2e4)
-        keep = np.argsort(score)[::-1][:3]
+        keep = np.argsort(score)[::-1][:1]
         keep = keep[score[keep] > 0]
         special[np.isin(lab, keep) & reefz & (elev > -400)] = 2
     coral_km2 = float(A6[special == 2].sum())
@@ -357,6 +358,15 @@ def run(n: int = 2048) -> dict:
     return st
 
 
+def _largest(mask, A6):
+    """The largest connected piece of a mask (one region per biome)."""
+    lab, k = sphere.cube_label(mask)
+    if not k:
+        return mask
+    sz = np.bincount(lab.ravel(), weights=A6.ravel(), minlength=k + 1); sz[0] = 0
+    return lab == int(np.argmax(sz))
+
+
 def place_part_b(special, land, elev, T, P, MI, A6, lat6, lon6, landform, wet, prov, t_warm, ice, pts, perm, R, n, log):
     """Natural biomes of biomes-and-geography.md Part B that are not ordinary Earth
     biomes, placed where their conditions occur.  Writes codes into `special`
@@ -388,10 +398,8 @@ def place_part_b(special, land, elev, T, P, MI, A6, lat6, lon6, landform, wet, p
         j = np.flatnonzero(m.ravel())[len(np.flatnonzero(m.ravel())) // 2]
         log(f"  {name}: island {sz[i]/1e3:.0f}k km2, {dm:.0f} km from the continents, at "
             f"{lon6.ravel()[j]:.1f}, {lat6.ravel()[j]:.1f}")
-    pick(20, 30, 3e4, 1.5e5, 4, "violetleaf")
-    pick(9, 17, 3e4, 2.5e5, 3, "duskleaf")
-    pick(17, 24, 2e4, 1.5e5, 5, "goldleaf")
-    pick(2, 10, 1e4, 1.2e5, 6, "rustleaf")
+    # (the leaf lineages are gone; Violetleaf Meadows are placed in Stage 8)
+    del pick
 
     # gypsum dune seas: dune fields downwind (any side, ~250 km) of evaporite basins
     evap = (wet == 9)
@@ -401,48 +409,29 @@ def place_part_b(special, land, elev, T, P, MI, A6, lat6, lon6, landform, wet, p
     glab, gk = sphere.cube_label(gyp)
     if gk:
         gs = np.bincount(glab.ravel(), weights=A6.ravel(), minlength=gk + 1); gs[0] = 0
-        keep = np.argsort(gs)[::-1][:2]; keep = keep[gs[keep] > 2e3]
+        keep = np.argsort(gs)[::-1][:1]; keep = keep[gs[keep] > 2e3]
         special[np.isin(glab, keep) & (special == 0)] = 7
     # ice-blade fields (penitentes): high, dry, sunny snow and ice in low latitudes
     blade = land & (np.abs(lat6) < 38) & (elev > 4200) & (P < 700) & (((ice == 1) | (ice == 2)) | (t_warm < 1.0))
-    special[blade & (special == 0)] = 8
+    special[_largest(blade & (special == 0), A6)] = 8
     # stone forests: thick limestone (karst) under heavy, warm rain
     patch = noise.fbm(pts, 40.0, 3, 2.0, 0.5, 2468.0, perm, False).reshape(special.shape)
     sf = land & (landform == 2) & (P > 2000) & (T > 17) & (patch > 0.25)
     slab, sk = sphere.cube_label(sf)
     if sk:
         ss = np.bincount(slab.ravel(), weights=A6.ravel(), minlength=sk + 1); ss[0] = 0
-        keep = np.argsort(ss)[::-1][:5]; keep = keep[ss[keep] > 300]
+        keep = np.argsort(ss)[::-1][:1]; keep = keep[ss[keep] > 300]
         special[np.isin(slab, keep) & (special == 0)] = 9
-    # lily seas: warm, shallow, sheltered fresh lakes (floodplain lakes and lagoons-
-    # turned-fresh are too salty; take floodplain / tectonic lakes of modest size)
-    lid = np.load(S6 / "lake_id.npy")
-    warm_fresh = (lid > 0) & np.isin(lt, [4, 7]) & (T > 22)
-    if warm_fresh.any():
-        ls = np.bincount(lid[warm_fresh].ravel(), weights=A6[warm_fresh].ravel())
-        cand = np.flatnonzero((ls > 150) & (ls < 6000))
-        if len(cand):
-            rng = np.random.default_rng(77)
-            pickl = rng.choice(cand, size=min(5, len(cand)), replace=False)
-            special[np.isin(lid, pickl) & warm_fresh & (special == 0)] = 10
+    # (the Lily Sea is a nearly enclosed sea, placed in Stage 8)
     # basalt cliff & lava-river country: young volcanic ground (hotspot volcanics and
     # rifts) with real relief
     rel = ndi.maximum_filter(elev, size=(1, 5, 5)) - ndi.minimum_filter(elev, size=(1, 5, 5))
     bas = land & np.isin(prov, [10]) & (rel > 400)
-    special[bas & (special == 0)] = 11
-    # cold-current coasts: kelp forests offshore, fog deserts where the shore is dry
-    clim = np.load(S5 / "climate.npz")
-    sst = climate.to_cube(clim["sst_anom"], n, lat6, lon6)
-    d_coast_sea = sphere.cube_edt(~land, pad=16) * km_cell                 # land: distance to sea
-    d_coast_land = sphere.cube_edt(land, pad=16) * km_cell                 # sea: distance to land
-    kelp = ~land & (d_coast_land < 25) & (elev > -80) & (sst < -0.8) & (T > 3) & (T < 18)
-    special[kelp & (special == 0)] = 12
-    fog = land & (d_coast_sea < 120) & (MI < 0.15) & (sst < -0.8)
-    special[fog & (special == 0)] = 13
+    special[_largest(bas & (special == 0), A6)] = 11
     # singing stone country: soft-rock badlands and dune margins in windy deserts
     sing = land & (landform == 3) & (MI < 0.2)
-    special[sing & (special == 0)] = 14
-    del d_coast_sea, d_coast_land, rel, d_ev
+    special[_largest(sing & (special == 0), A6)] = 14
+    del rel, d_ev
 
     # point features
     xyz = pts.reshape(special.shape + (3,))
@@ -461,15 +450,7 @@ def place_part_b(special, land, elev, T, P, MI, A6, lat6, lon6, landform, wet, p
         for i in chosen:
             feats.append({"kind": kind, "label": label, "lat": round(float(lat6.ravel()[i]), 3),
                           "lon": round(float(lon6.ravel()[i]), 3)})
-    # mirrorflats: the largest salt pans
-    pl = wet == 9
-    plab, pk = sphere.cube_label(pl)
-    if pk:
-        ps = np.bincount(plab.ravel(), weights=A6.ravel(), minlength=pk + 1); ps[0] = 0
-        feat("mirrorflat", pl, 2, ps[plab], "Mirrorflat")
     jitter = noise.fbm(pts, 50.0, 2, 2.0, 0.5, 4321.0, perm, False).reshape(special.shape)
-    feat("terrace-pools", land & np.isin(prov, [4, 10]) & (elev > 300), 6, jitter, "Terrace-pool cascades")
-    feat("skylight-cavern", land & (landform == 2) & (P > 900), 4, jitter, "Skylight cavern-land")
     feat("stone-forest", special == 9, 4, jitter, "Stone forest")
     feat("singing-stones", special == 14, 3, jitter, "Singing stone country")
     log(f"Part B biomes placed; {len(feats)} point features")

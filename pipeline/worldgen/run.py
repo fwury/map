@@ -773,6 +773,8 @@ def export(out, planet):
     river_overlay = None
     if hyd:
         relief[lake_e & (ice == 0)] = tiles.WATER
+        if veg is not None:      # the Brought Sea: saltier, greener water
+            relief[lake_e & (veg["special"] == 56)] = (58, 132, 140)
     powers = json.loads((ST / "s08" / "powers.json").read_text()) if (ST / "s08" / "powers.json").exists() else {}
     if "storm" in powers:
         tiles.draw_storm(relief, powers["storm"], planet.radius_km)
@@ -837,6 +839,9 @@ def export(out, planet):
             from . import volcanoes as VC
             vj = json.loads((ST / "s08" / "volcanoes.json").read_text())
             powers["volcanoes"] = VC.render_list(vj["volcanoes"], sphere.unwarp_latlon)
+        if "crown" in powers:                  # the tree follows the export warp like the terrain
+            la, lo = sphere.unwarp_latlon(np.array([powers["crown"]["lat"]]), np.array([powers["crown"]["lon"]]))
+            powers["crown"] = {**powers["crown"], "lat": round(float(la[0]), 4), "lon": round(float(lo[0]), 4)}
         veg_manifest.setdefault("veg", {})["powers"] = powers
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 

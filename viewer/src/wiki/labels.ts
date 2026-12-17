@@ -42,6 +42,7 @@ export const STYLES: Record<string, Style> = {
   scrubland: { color: "#e3d9ab", weight: 600, upper: true, track: 0.3, size: [10, 12], spread: true },
   tundra: { color: "#dbe5d6", weight: 600, upper: true, track: 0.3, size: [10, 12.5], spread: true },
   marshes: { color: "#b5e0d0", weight: 600, upper: true, track: 0.24, size: [9.5, 11.5], spread: true },
+  wonder: { color: "#f6e7c4", weight: 600, italic: true, track: 0.14, size: [10.5, 13.5], spread: true },
 };
 const POI_TEXT: Style = { color: "#f2f2f2", weight: 550, track: 0.01, size: [11, 11.5] };
 

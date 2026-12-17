@@ -48,32 +48,34 @@ export const SNOW = [246, 248, 250];
 // plant lineages with other light-harvesting pigments (Stage 7 special 3..6):
 // canopy, shrub, herb colours and how strongly the herb layer takes the pigment
 const LINEAGE: Record<number, [number[], number[], number[], number]> = {
-  3: [[74, 26, 34], [104, 44, 48], [128, 92, 80], 0.45],      // duskleaf: red-black
   4: [[72, 46, 104], [98, 74, 124], [128, 106, 148], 0.6],    // violetleaf
-  5: [[166, 136, 46], [172, 148, 70], [196, 172, 92], 0.6],   // goldleaf
-  6: [[128, 62, 34], [148, 88, 56], [160, 112, 82], 0.5],     // rustleaf
-  // Stage 8 magical places (keep in sync with export/veg.py LINEAGE)
-  20: [[22, 96, 52], [40, 110, 60], [70, 150, 70], 0.5],       // giant-growth basin
-  21: [[52, 64, 40], [80, 70, 46], [110, 92, 60], 0.6],        // unrotting forest
-  23: [[110, 130, 110], [150, 160, 140], [176, 190, 170], 0.8],  // witness meadow
-  25: [[110, 160, 40], [140, 170, 50], [170, 196, 60], 0.7],   // hurried valley
-  27: [[60, 104, 100], [120, 70, 112], [120, 130, 90], 0.6],   // mixing fen
+  // Stage 8 catalogue (keep in sync with export/veg.py LINEAGE)
+  22: [[40, 120, 70], [60, 130, 70], [90, 170, 80], 0.6],      // climbing waters
   28: [[120, 124, 96], [150, 146, 120], [196, 190, 164], 0.6],  // fade country
-  29: [[150, 156, 130], [170, 170, 150], [200, 200, 180], 0.7],  // mana sink
-  30: [[92, 98, 74], [120, 116, 96], [160, 160, 120], 0.4],    // hollowed upland
-  31: [[150, 96, 44], [150, 110, 60], [150, 150, 80], 0.3],    // battery wood
-  33: [[70, 20, 30], [96, 52, 56], [176, 162, 158], 0.7],      // night-pool
-  34: [[24, 22, 26], [38, 34, 38], [54, 48, 50], 0.85],        // blackleaf scorch
-  35: [[60, 110, 70], [150, 70, 120], [196, 100, 150], 0.7],   // mana-tide flats
+  30: [[104, 102, 92], [128, 124, 112], [150, 146, 132], 0.75],  // hollowed upland
+  34: [[24, 22, 26], [38, 34, 38], [54, 48, 50], 0.85],        // blackleaf forest
   36: [[30, 80, 56], [40, 90, 60], [90, 120, 80], 0.3],        // drowned tide-forest
-  41: [[34, 70, 74], [50, 80, 80], [80, 110, 90], 0.3],        // turning wood
-  42: [[110, 120, 50], [130, 140, 60], [150, 160, 70], 0.6],   // fever marsh
-  44: [[196, 96, 34], [180, 110, 50], [190, 150, 70], 0.4],    // halted season (autumn)
   46: [[60, 110, 60], [90, 130, 70], [110, 170, 80], 0.7],     // sky-meadow isles
-  48: [[90, 170, 70], [130, 190, 80], [170, 220, 90], 0.8],    // bright spring
+  50: [[60, 110, 60], [90, 130, 70], [110, 170, 80], 0.7],
+  51: [[60, 110, 60], [90, 130, 70], [110, 170, 80], 0.7],
+  53: [[96, 86, 70], [122, 114, 88], [150, 150, 112], 0.9],    // misplaced land
+  54: [[56, 160, 58], [90, 184, 66], [140, 210, 84], 0.7],     // loosened ground
+  55: [[32, 100, 62], [60, 118, 70], [96, 150, 84], 0.6],      // weather-scar
+  60: [[40, 100, 62], [70, 112, 70], [100, 140, 82], 0.4],     // cloud-pillar country
+  63: [[28, 96, 60], [50, 110, 66], [80, 140, 76], 0.4],       // thousand falls mist forest
+  64: [[34, 88, 112], [52, 104, 122], [96, 150, 140], 0.6],    // lantern fen
+  65: [[30, 88, 46], [56, 104, 56], [110, 150, 70], 0.5],      // crowned plain
+  66: [[206, 216, 220], [192, 204, 208], [200, 210, 212], 0.6],  // rime forest
+  67: [[40, 118, 70], [66, 130, 74], [100, 160, 84], 0.6],     // steam forest
+  68: [[150, 150, 80], [160, 150, 90], [176, 160, 96], 0.6],   // banded grassland
+  69: [[150, 150, 110], [170, 168, 140], [176, 174, 140], 0.5],  // crystal steppe
+  72: [[36, 104, 58], [60, 116, 66], [96, 146, 78], 0.4],      // cenote plain
+  73: [[120, 150, 110], [130, 160, 130], [150, 176, 180], 0.9],  // mirror terraces
+  74: [[70, 120, 60], [110, 150, 80], [118, 160, 84], 0.9],    // polder country
+  75: [[66, 118, 52], [92, 126, 64], [130, 150, 80], 0.5],     // grown orchard range
 };
-const DUSK: Record<number, number> = { 33: 0.55 };
-const ALWAYS_SNOW = 45;
+const DUSK: Record<number, number> = {};
+const ALWAYS_SNOW = -1;
 export type Cols = { c: number[]; s: number[]; h: number[]; b: number[] };
 export const newCols = (): Cols => ({ c: [0, 0, 0], s: [0, 0, 0], h: [0, 0, 0], b: [0, 0, 0] });
 
@@ -102,7 +104,6 @@ export function coverColours(G: number, tw: number, tc: number, soil: number[], 
     o.s[k] = L[1][k];
     o.h[k] += (L[2][k] - o.h[k]) * L[3];
   }
-  if (special === 13) for (let k = 0; k < 3; k++) o.b[k] += ([176, 176, 168][k] - o.b[k]) * 0.35;  // fog-desert lichen
 }
 
 /** smooth uniform-ish value 0..1 from a noise sum of standard deviation sd */
@@ -132,6 +133,7 @@ export type VegIn = {
   slope: number;      // true slope (m/m) of the refined surface
   shadeN: number;     // -1 sun-facing (equatorward) .. +1 shaded (poleward) slope, scaled by steepness
   valley: number;     // >0 in hollows / valley floors, <0 on crests (m below the smooth surface / 50, clipped)
+  elev: number;       // refined elevation (m)
 };
 
 const fr: Cover = { tree: 0, shrub: 0, herb: 0, bare: 0, ft: 0, fv: 0 };
@@ -234,28 +236,9 @@ export function vegPixel(v: VegIn, out: number[]) {
     const f1 = Math.abs(pn(px / 900 + 1.1, py / 90 - 2.3, pz / 400 + 5.5));
     tB *= 1 - 0.3 * sm(f1, 0.0, 0.12) * det + 0.15 * det;
   }
-  if (v.special === 34 && det > 0) {
-    // blackleaf scorch: a mosaic of burns of different ages: fresh ash, rust-brown
-    // char, and black regrowth
-    const q = pn(px / 2200 - 3.1, py / 2200 + 0.4, pz / 2200 + 6.6) * 0.65 + pn(px / 600 + 2.2, py / 600, pz / 600 - 1.4) * 0.35;
-    const ash = sm(q, 0.18, 0.3) * det;
-    const rust = sm(q, -0.35, -0.22) * det;
-    bare += (1 - bare) * ash * 0.7; tree *= 1 - ash * 0.8; shrub *= 1 - ash * 0.6;
-    for (let k = 0; k < 3; k++) {
-      cols.b[k] += ([150, 146, 142][k] - cols.b[k]) * ash;
-      cols.h[k] += ([96, 52, 36][k] - cols.h[k]) * rust * 0.8;
-    }
-  }
-  if (v.special === 27 && det > 0) {
-    // mixing fen: patches of teal, magenta and ochre growth side by side
-    const q = pn(px / 1400 + 5.5, py / 1400 - 2.2, pz / 1400 + 0.7) * 0.7 + pn(px / 400, py / 400 + 1.9, pz / 400) * 0.3 * fine;
-    const P3 = q < -0.08 ? [40, 120, 120] : q < 0.1 ? [150, 60, 120] : [170, 130, 50];
-    for (let k = 0; k < 3; k++) { cols.c[k] += (P3[k] - cols.c[k]) * 0.6 * det; cols.h[k] += (P3[k] - cols.h[k]) * 0.55 * det; cols.s[k] += (P3[k] - cols.s[k]) * 0.5 * det; }
-  }
   for (let k = 0; k < 3; k++)
     out[k] = tree * cols.c[k] * tT + shrub * cols.s[k] * tS + herb * cols.h[k] * tH + bare * cols.b[k] * tB;
-  if (v.special === 48) for (let k = 0; k < 3; k++) out[k] += ([236, 250, 196][k] - out[k]) * 0.18;   // bright spring shimmer
-  if (v.special === 46 && det > 0) skyIsles(px, py, pz, pxM, out);
+  if (v.special >= 46 && det > 0) landscape(v, det, out);
   const dk = DUSK[v.special];
   if (dk) for (let k = 0; k < 3; k++) out[k] *= dk;
   // permanent snow above the (lapse-corrected) snow line; steep faces shed it
@@ -285,20 +268,228 @@ export function seaColour(e: number, temp: number, special: number, out: number[
   for (let c = 0; c < 3; c++) out[c] += (TURQ[c] - out[c]) * kt;
 }
 
-/** Sky-meadow isles: floating islands of rock and meadow over the basin, each
- *  casting a shadow to the south-east. */
-function skyIsles(px: number, py: number, pz: number, pxM: number, out: number[]) {
-  const det = sm(pxM, 900, 60);
-  const isl = (x: number, y: number, z: number) => {
-    const n = pn(x / 1300 + 2.7, y / 1300 - 8.1, z / 1300 + 4.4) * 0.75 + pn(x / 380 - 1.1, y / 380, z / 380 + 6.6) * 0.25;
-    return sm(n, 0.3, 0.36);
-  };
-  const off = 700;    // shadow offset (m), sun from the NW
-  const sh = isl(px - off * 0.7, py + off * 0.7, pz) * 0.55 * det;
-  for (let k = 0; k < 3; k++) out[k] *= 1 - sh;
-  const top = isl(px, py, pz) * det;
-  const g = 1 + 0.2 * pn(px / 60, py / 60, pz / 60 + 3.3) * sm(pxM, 40, 8);
-  for (let k = 0; k < 3; k++) out[k] += ([96 * g, 158 * g, 84 * g][k] - out[k]) * top;
+// ---------------------------------------------------------------- Stage 8 landscapes
+
+/** Nearest jittered point of a plane grid (cell G metres) on the sphere surface. */
+type Cell = { d: number; r: number; dx: number; dy: number; u: number; v: number };
+const cellOut: Cell = { d: 0, r: 0, dx: 0, dy: 0, u: 0, v: 0 };
+function planeUV(px: number, py: number, pz: number): [number, number] {
+  const ax = Math.abs(px), ay = Math.abs(py), az = Math.abs(pz);
+  return az >= ax && az >= ay ? [px, py] : ax >= ay ? [py, pz] : [px, pz];
+}
+function nearestCell(u: number, v: number, G: number, seed: number, keep: number): Cell {
+  const gi = Math.floor(u / G), gj = Math.floor(v / G);
+  let best = 1e18;
+  cellOut.d = 1e9; cellOut.r = 0;
+  for (let b = -1; b <= 1; b++) for (let a = -1; a <= 1; a++) {
+    const ci = gi + a, cj = gj + b;
+    if (hashC(ci, cj, seed) > keep) continue;
+    const cx = (ci + 0.15 + 0.7 * hashC(ci, cj, seed + 1)) * G, cy = (cj + 0.15 + 0.7 * hashC(ci, cj, seed + 2)) * G;
+    const dx = u - cx, dy = v - cy, dd = dx * dx + dy * dy;
+    if (dd < best) { best = dd; cellOut.d = Math.sqrt(dd); cellOut.r = hashC(ci, cj, seed + 3); cellOut.dx = dx; cellOut.dy = dy; }
+  }
+  cellOut.u = u; cellOut.v = v;
+  return cellOut;
+}
+const mix = (out: number[], c: number[], a: number) => { for (let k = 0; k < 3; k++) out[k] += (c[k] - out[k]) * a; };
+
+const BANDS = [[112, 150, 72], [208, 182, 92], [172, 84, 62], [192, 198, 188]];
+const STRIPES = [[178, 86, 60], [210, 142, 72], [224, 198, 122], [128, 150, 112], [234, 228, 216], [190, 110, 70]];
+const CRYST = [[226, 234, 238], [244, 244, 240], [188, 228, 200], [190, 170, 232]];
+
+/** Ground patterns of the Stage 8 landscapes (after the cover colours). */
+function landscape(v: VegIn, det: number, out: number[]) {
+  const { px, py, pz, pxM, special: sp } = v;
+  const fine = sm(pxM, 120, 15);
+  if (sp === 46 || sp === 50 || sp === 51) {
+    // the basin floor breaks into floating islands: few gaps on the rim, few islands in the core
+    const keep = sp === 46 ? 0.22 : sp === 50 ? 0.02 : -0.2;
+    const n = pn(px / 1300 + 2.7, py / 1300 - 8.1, pz / 1300 + 4.4) * 0.75 + pn(px / 380 - 1.1, py / 380, pz / 380 + 6.6) * 0.25;
+    const off = 700;                                      // island shadows fall to the south-east
+    const ns = pn((px - off * 0.7) / 1300 + 2.7, (py + off * 0.7) / 1300 - 8.1, pz / 1300 + 4.4) * 0.75
+      + pn((px - off * 0.7) / 380 - 1.1, (py + off * 0.7) / 380, pz / 380 + 6.6) * 0.25;
+    const top = sm(n, keep - 0.03, keep + 0.03);
+    const sh = (1 - top) * sm(ns, keep - 0.03, keep + 0.03) * 0.5;
+    const voidC = [98, 112, 132];                         // the drop to the basin floor, hazed blue
+    const g = 1 + 0.2 * pn(px / 60, py / 60, pz / 60 + 3.3) * sm(pxM, 40, 8);
+    for (let k = 0; k < 3; k++) out[k] = out[k] * g * top + voidC[k] * (1 - sh) * (1 - top);
+    void det;
+  } else if (sp === 53) {
+    // tundra polygons and thaw ponds
+    const [u, w] = planeUV(px, py, pz);
+    const c = nearestCell(u, w, 45, 31, 1);
+    const c2 = Math.hypot(c.dx, c.dy);
+    void c2;
+    const pond = pn(px / 500 + 1.2, py / 500, pz / 500 - 4.4) * 0.7 + pn(px / 120, py / 120 + 2.2, pz / 120) * 0.3;
+    if (pond > 0.38) mix(out, [58, 76, 84], sm(pond, 0.38, 0.42) * det);
+    const edge = pn(u / 18, w / 18, 9.9);
+    mix(out, [70, 66, 54], 0.25 * sm(Math.abs(edge), 0.06, 0.0) * fine);
+  } else if (sp === 54) {
+    // loosened ground: glassy patches and a warm glow over explosive growth
+    const g = pn(px / 420 + 3.3, py / 420 - 6.1, pz / 420 + 1.4) * 0.7 + pn(px / 110, py / 110, pz / 110 + 7.7) * 0.3;
+    const glass = sm(g, 0.42, 0.47) * det;
+    const sp2 = 0.85 + 0.3 * pn(px / 9, py / 9, pz / 9 + 2.2) * fine;
+    mix(out, [196 * sp2, 226 * sp2, 222 * sp2], glass * 0.9);
+    mix(out, [255, 190, 110], 0.1);
+  } else if (sp === 55) {
+    const q = pn(px / 700 + 5.1, py / 700, pz / 700 - 2.2) * 0.7 + pn(px / 200, py / 200 + 1.7, pz / 200) * 0.3;
+    if (q > 0.3) mix(out, [52, 104, 146], sm(q, 0.3, 0.35) * det * 0.9);
+  } else if (sp === 57) {
+    const [u, w] = planeUV(px, py, pz);
+    const c = pn(u / 60, w / 60, 3.1);
+    mix(out, [190, 184, 170], 0.35 * sm(Math.abs(c), 0.05, 0.0) * fine);
+  } else if (sp === 60) {
+    // close-set pillars with forested tops, the valley floor under cloud
+    const [u, w] = planeUV(px, py, pz);
+    const c = nearestCell(u, w, 650, 61, 0.9);
+    const r = 140 + 160 * c.r;
+    const inP = sm(c.d, r + pxM, r - pxM);
+    const cloud = [234, 236, 238];
+    const cn = 0.8 + 0.2 * pn(px / 400, py / 400, pz / 400 + 5.5);
+    const shadow = sm(Math.hypot(c.dx + 90, c.dy - 90), r + pxM, r - pxM) * (1 - inP);
+    const a = det * (1 - inP);
+    for (let k = 0; k < 3; k++) out[k] += (cloud[k] * cn * (1 - 0.25 * shadow) - out[k]) * a;
+  } else if (sp === 61) {
+    // red slickrock: cross-bedding, fins, and arches
+    const b = Math.sin((v.elev + 30 * pn(px / 800, py / 800, pz / 800)) / 9);
+    mix(out, [204, 112, 70], 0.18 * (0.5 + 0.5 * b) * det);
+    const [u, w] = planeUV(px, py, pz);
+    const c = nearestCell(u, w, 1800, 67, 0.6);
+    const r = 60 + 160 * c.r;
+    const ring = Math.abs(c.d - r) < Math.max(pxM, 6) && c.dy > 0 ? 1 : 0;
+    const sh = Math.abs(Math.hypot(c.dx + 25, c.dy - 25) - r) < Math.max(pxM, 6) && c.dy - 25 > 0 ? 1 : 0;
+    mix(out, [60, 30, 24], 0.55 * sh * fine);
+    mix(out, [228, 150, 104], 0.8 * ring * fine);
+  } else if (sp === 62) {
+    // striped hills: mineral bands following the beds
+    const q = (v.elev + 22 * pn(px / 1500 + 1.1, py / 1500, pz / 1500 - 3.3) + 8 * pn(px / 300, py / 300, pz / 300)) / 28;
+    const i = ((Math.floor(q) % 6) + 6) % 6;
+    const t = q - Math.floor(q);
+    const c0 = STRIPES[i], c1 = STRIPES[(i + 1) % 6];
+    const e = sm(t, 0.8, 1.0);
+    const c = [c0[0] + (c1[0] - c0[0]) * e, c0[1] + (c1[1] - c0[1]) * e, c0[2] + (c1[2] - c0[2]) * e];
+    mix(out, c, 0.75 * det);
+  } else if (sp === 63) {
+    const m = sm(pn(px / 1800 + 7.1, py / 1800, pz / 1800 - 1.9), -0.1, 0.4);
+    mix(out, [228, 234, 236], 0.32 * m * det);
+  } else if (sp === 64) {
+    const g = pn(px / 70 + 1.3, py / 70, pz / 70 - 4.2);
+    mix(out, [214, 204, 120], 0.45 * sm(g, 0.38, 0.5) * fine);
+    const pool = pn(px / 900, py / 900 + 3.3, pz / 900);
+    mix(out, [40, 92, 104], 0.8 * sm(pool, 0.34, 0.4) * det);
+  } else if (sp === 66) {
+    const f = pn(px / 25 + 2.2, py / 25, pz / 25 + 1.1);
+    mix(out, [242, 246, 248], (0.25 + 0.3 * sm(f, -0.1, 0.3)) * det);
+  } else if (sp === 67) {
+    const st = pn(px / 1200 + 3.3, py / 1200, pz / 1200 - 7.7) * 0.7 + pn(px / 300, py / 300, pz / 300) * 0.3;
+    mix(out, [236, 238, 240], 0.45 * sm(st, 0.2, 0.5) * det);
+    const pool = pn(px / 260 - 1.1, py / 260, pz / 260 + 5.5);
+    mix(out, [70, 176, 182], 0.9 * sm(pool, 0.45, 0.5) * det);
+  } else if (sp === 68) {
+    // bands of grass lineages, each with its own pigment, following drainage
+    const q = pn(px / 90000 + 0.7, py / 90000, pz / 90000 + 2.2) * 2.2 + pn(px / 22000, py / 22000 + 4.4, pz / 22000) * 0.5
+      + 0.08 * pn(px / 2500, py / 2500, pz / 2500 + 9.1);
+    const qq = (q + 3) * 7;
+    const i = ((Math.floor(qq) % 4) + 4) % 4, t = qq - Math.floor(qq);
+    const c0 = BANDS[i], c1 = BANDS[(i + 1) % 4];
+    const e = sm(t, 0.75, 1.0);
+    mix(out, [c0[0] + (c1[0] - c0[0]) * e, c0[1] + (c1[1] - c0[1]) * e, c0[2] + (c1[2] - c0[2]) * e], 0.7 * sm(pxM, 6000, 800));
+  } else if (sp === 69) {
+    const [u, w] = planeUV(px, py, pz);
+    const c = nearestCell(u, w, 900, 71, 0.55);
+    const r = 40 + 110 * c.r;
+    if (c.d < r * 1.6) {
+      const facet = pn(c.dx / 12, c.dy / 12, c.r * 10);
+      const col = CRYST[Math.floor(c.r * 3.99)];
+      const a = sm(c.d, r + pxM, r * 0.5) * fine;
+      mix(out, [col[0] * (0.85 + 0.25 * facet), col[1] * (0.85 + 0.25 * facet), col[2] * (0.85 + 0.25 * facet)], a);
+      const sh = sm(Math.hypot(c.dx + 0.4 * r, c.dy - 0.4 * r), r * 1.4, r) * (1 - a);
+      mix(out, [60, 56, 50], 0.4 * sh * fine);
+    }
+  } else if (sp === 70) {
+    const [u, w] = planeUV(px, py, pz);
+    const c = nearestCell(u, w, 55, 73, 0.8);
+    const r = 7 + 9 * c.r;
+    const cap = sm(c.d, r + pxM * 0.5, r - pxM * 0.5);
+    const sh = sm(Math.hypot(c.dx + 12, c.dy - 12), r + 6, r) * (1 - cap);
+    mix(out, [84, 56, 40], 0.6 * sh * fine);
+    mix(out, [232, 206, 166], 0.85 * cap * fine);
+    mix(out, [200, 150, 110], 0.2 * det * (1 - fine));
+  } else if (sp === 72) {
+    const [u, w] = planeUV(px, py, pz);
+    const c = nearestCell(u, w, 1400, 79, 0.45);
+    const r = 25 + 65 * c.r;
+    if (c.d < r * 1.5) {
+      mix(out, [206, 200, 184], sm(c.d, r * 1.3, r) * fine * 0.8);
+      mix(out, [24, 74, 112], sm(c.d, r, r * 0.85 - pxM * 0.3) * sm(pxM, 150, 20));
+    }
+  } else if (sp === 73) {
+    // stepped paddies reflecting the sky, green bunds along the contours
+    const q = (v.elev + 2 * pn(px / 200, py / 200, pz / 200)) / 5;
+    const t = q - Math.floor(q);
+    const bund = sm(t, 0.86, 0.92) * (1 - sm(t, 0.97, 1));
+    const sky = 0.85 + 0.15 * pn(px / 3000, py / 3000, pz / 3000);
+    mix(out, [168 * sky, 194 * sky, 214 * sky], 0.7 * det * sm(v.slope, 0.6, 0.35));
+    mix(out, [84, 126, 66], bund * fine);
+  } else if (sp === 74) {
+    // reclaimed fields: long strips between drainage canals and dykes
+    const [u, w] = planeUV(px, py, pz);
+    const fu = u / 420, fw = w / 160;
+    const iu = Math.floor(fu), iw = Math.floor(fw);
+    const tone = hashC(iu, iw, 91);
+    const F = [[108, 154, 72], [140, 168, 86], [196, 184, 112], [92, 134, 60], [168, 172, 100]];
+    mix(out, F[Math.floor(tone * 4.99)], 0.6 * det);
+    const canal = (Math.abs(fw - Math.round(fw)) < Math.max(4, pxM * 0.6) / 160) && (Math.round(fw) % 3 === 0) ? 1 : 0;
+    const ditch = (Math.abs(fu - Math.round(fu)) < Math.max(2, pxM * 0.5) / 420) ? 1 : 0;
+    mix(out, [52, 104, 146], 0.85 * canal * fine);
+    mix(out, [70, 110, 120], 0.4 * ditch * fine);
+  } else if (sp === 75) {
+    // orchard blocks and tree rows
+    const [u, w] = planeUV(px, py, pz);
+    const bu = Math.floor(u / 260), bw = Math.floor(w / 220);
+    const tone = 0.85 + 0.3 * hashC(bu, bw, 97);
+    for (let k = 0; k < 3; k++) out[k] *= 1 + (tone - 1) * det;
+    const ru = u / 9 - Math.floor(u / 9), rw = w / 9 - Math.floor(w / 9);
+    const crown = sm(Math.hypot(ru - 0.5, rw - 0.5), 0.42, 0.25);
+    mix(out, [52, 96, 44], 0.6 * crown * sm(pxM, 4, 1.5));
+  }
+}
+
+/** Remnant Reef: coral in colours the sea does not otherwise show. */
+export function remnantReef(px: number, py: number, pz: number, pxM: number, out: number[]) {
+  const det = sm(pxM, 1500, 80);
+  const q = pn(px / 260 + 4.1, py / 260, pz / 260 - 2.2) * 0.7 + pn(px / 70, py / 70 + 1.3, pz / 70) * 0.3;
+  const h = pn(px / 1500 - 3.3, py / 1500 + 1.1, pz / 1500);
+  const C = h < -0.15 ? [222, 120, 150] : h < 0.05 ? [234, 156, 86] : h < 0.2 ? [156, 112, 204] : [226, 218, 200];
+  mix(out, C, 0.75 * sm(q, 0.0, 0.18) * det);
+  mix(out, [96, 196, 200], 0.35 * det);
+}
+
+/** Hundred Stacks: towers of rock off the shore, green-topped, ringed with surf. */
+export function seaStacks(px: number, py: number, pz: number, pxM: number, out: number[]) {
+  if (pxM > 200) return;
+  const [u, w] = planeUV(px, py, pz);
+  const c = nearestCell(u, w, 480, 83, 0.55);
+  const r = 18 + 60 * c.r;
+  if (c.d > r * 2) return;
+  mix(out, [222, 232, 236], 0.6 * sm(c.d, r * 1.6, r * 1.1));
+  const top = sm(c.d, r + pxM * 0.5, r - pxM * 0.5);
+  const lit = 0.8 + 0.3 * (-(c.dx - c.dy) / (c.d + 1e-6));
+  mix(out, [140 * lit, 128 * lit, 114 * lit], top);
+  mix(out, [70, 112, 58], sm(c.d, r * 0.7, r * 0.4) * top);
+}
+
+/** Brought Sea: drowned towers standing out of saltier water. */
+export function broughtSea(px: number, py: number, pz: number, pxM: number, out: number[]) {
+  mix(out, [62, 138, 144], 0.6);
+  if (pxM > 60) return;
+  const [u, w] = planeUV(px, py, pz);
+  const c = nearestCell(u, w, 260, 89, 0.12);
+  const s = 9 + 14 * c.r;
+  const inT = Math.max(Math.abs(c.dx), Math.abs(c.dy)) < s ? 1 : 0;
+  const sh = Math.max(Math.abs(c.dx + 10), Math.abs(c.dy - 10)) < s ? 1 : 0;
+  mix(out, [40, 70, 76], 0.5 * sh * (1 - inT));
+  mix(out, [206, 198, 182], inT);
 }
 
 /** Mega-tidal flats: wet sand and mud cut by branching channels. */

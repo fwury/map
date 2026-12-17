@@ -19,6 +19,7 @@ export interface GFeature {
   thumb?: boolean;
   parent?: string;
   elev_m?: number;
+  group?: string;          // Stage 8 places: landscape | human | magic (already named)
 }
 
 export interface Article {
@@ -54,6 +55,9 @@ export const SECTIONS: [string, string][] = [
   ["regions", "Regions"],
   ["ice", "Ice"],
   ["islands", "Islands"],
+  ["wonders", "Natural wonders"],
+  ["magical", "Magical places"],
+  ["shaped", "Shaped landscapes"],
   ["poi", "Points of interest"],
   ["other", "Other"],
 ];
@@ -67,6 +71,11 @@ const KIND_SECTION: Record<string, string> = {
   desert: "regions", rainforest: "regions", savanna: "regions", steppe: "regions", taiga: "regions",
   tundra: "regions", scrubland: "regions", forest: "regions", marshes: "regions",
 };
+
+const GROUP_SECTION: Record<string, string> = { landscape: "wonders", magic: "magical", human: "shaped" };
+function sectionOf(f: GFeature): string {
+  return (f.group && GROUP_SECTION[f.group]) ?? KIND_SECTION[f.kind] ?? (f.cat === "poi" ? "poi" : "other");
+}
 
 function frontMatter(src: string): [Record<string, string>, string] {
   const m = /^---\s*\n([\s\S]*?)\n---\s*\n?/.exec(src);
@@ -129,12 +138,12 @@ export class Wiki {
       const id = fm.id || file.split("/").pop()!.replace(/\.md$/, "");
       const feature = this.features.get(fm.feature || id);
       const section = file.startsWith("encyclopedia/world/") ? "world"
-        : feature ? (KIND_SECTION[feature.kind] ?? (feature.cat === "poi" ? "poi" : "other")) : "other";
+        : feature ? sectionOf(feature) : "other";
       const aliases = (fm.aliases || "").replace(/^\[|\]$/g, "").split(",").map((s) => s.trim()).filter(Boolean);
       this.add({
         id, title: fm.title || feature?.name || id, type: fm.type || feature?.type || "", body, file, feature,
         image: imageUrl(fm.image) ?? (feature?.thumb ? `${dataUrl}thumbs/${feature.id}.jpg` : undefined),
-        aliases, section, search: "", named: !feature || (fm.title ?? feature.name) !== feature.name,
+        aliases, section, search: "", named: !feature || !!feature.group || (fm.title ?? feature.name) !== feature.name,
       });
     }
     const covered = new Set<string>();
@@ -145,7 +154,7 @@ export class Wiki {
       this.add({
         id: f.id, title: f.name, type: f.type, body: autoBody(f), feature: f, auto: true, aliases: [],
         image: f.thumb ? `${dataUrl}thumbs/${f.id}.jpg` : undefined,
-        section: KIND_SECTION[f.kind] ?? (f.cat === "poi" ? "poi" : "other"), search: "", named: false,
+        section: sectionOf(f), search: "", named: !!f.group,
       });
     }
   }
