@@ -74,6 +74,9 @@ readout at the bottom shows the coordinates under the pointer.
 ## Folders
 
 * `world/` - the planet, its moons, the calendar and other overview articles.
+* `peoples/species/` - the sapient species, one article each, with their
+  subspecies and peoples inside it. The world's species overview and table are
+  in `world/the-world.md`.
 * `geography/` - one article per named feature of the map. These started as
   generated stubs (`python -m worldgen.encyclopedia` adds stubs for new
   features and never overwrites an existing file). Rewrite them freely.
