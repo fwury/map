@@ -101,3 +101,7 @@ Your world is a bit more oceanic-temperate and less continental than Earth. Eart
 1. **Desert and rainforests:** are these the right places and sizes? Each is one line in `world/climate/intents.yaml`.
 2. **Boreal forest:** is ~4.5 Mkm² enough for the Taiga Herder-Hunters, or should I shrink the ice on the northern continents to make room?
 3. **Monsoons:** the monsoon belts follow the big tropical landmasses. Is any culture or region in your lore supposed to be monsoonal, or explicitly not?
+
+## Later change: drier continents
+
+After the Stage 6 review you asked for land about as dry as Earth's. Ocean evaporation in the moisture model was lowered (scale 0.62 → 0.40) and rainfall above 1.4 m/yr (was 2.5) is compressed logarithmically. Mean rain on land fell from 1,294 to 892 mm/yr (Earth ~800), and globally from 1,343 to 938 mm/yr. Climate groups by share of land: tropical 23 → 21 %, dry 20 → 27 %, temperate 24 → 21 %, continental 15 → 13 %, polar 18 %. See the Stage 6 report for the effect on rivers and lakes.

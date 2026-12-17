@@ -217,7 +217,7 @@ def run(n: int = 2048) -> dict:
     special = np.zeros(shape, np.uint8)
     # canopy-deck jungle: the ever-wet, ever-warm uplands and hill country (not the
     # river basins, which flood): a canopy so dense and continuous it carries a world
-    cand = (land & (t_cold > 19) & (MI > 1.5) & (dry_m < 1.5) & (elev > 120) & (elev < 1500)
+    cand = (land & (t_cold > 19) & (MI > 1.15) & (dry_m < 1.5) & (elev > 120) & (elev < 1500)
             & ~fpl & (wet == 0)).astype(np.float32)
     cs = np.stack([ndi.gaussian_filter(cand[f], 4.0) for f in range(6)])
     edge = noise.fbm(pts, 14.0, 4, 2.1, 0.5, 501.0, perm, False).reshape(shape)

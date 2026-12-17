@@ -138,7 +138,7 @@ def run(n: int = 2048) -> dict:
     # compress the wet extremes: orographic hot spots of the coarse moisture model
     # reached 10-28 m/yr over whole ranges; Earth's wettest places get ~12 m/yr and
     # wet ranges typically 3-6 m/yr. Logarithmic above 2.5 m/yr (5 -> 4.2, 10 -> 6.1 m).
-    PK = 2500.0
+    PK = 1400.0
     P_new = np.where(P_ann > PK, PK + PK * np.log1p(np.maximum(P_ann - PK, 0) / PK), P_ann)
     P_months *= (P_new / np.maximum(P_ann, 1e-3))[None]
     P_ann = P_months.sum(0)

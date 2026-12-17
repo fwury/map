@@ -183,6 +183,8 @@ def climate_intents(g: Grid, intents, seed=0):
 
 
 MIX = {'recycle': 0.5, 'mix': 0.3, 'eddy': 2.0, 'lift': 150.0, 'trop_recycle': 0.3}
+# ocean evaporation scale (sets how much moisture the atmosphere carries over land)
+EVAP = 0.40
 
 
 def moisture(g: Grid, U, V, Tm, land_frac, elev, sst_anom, steps=240, k_rain=0.035, wet=None, dry=None,
@@ -217,7 +219,7 @@ def moisture(g: Grid, U, V, Tm, land_frac, elev, sst_anom, steps=240, k_rain=0.0
         qsat = 6.0 * np.exp(0.058 * np.clip(Ts, -45, 40)) + 1.0        # mm column capacity (~Clausius-Clapeyron)
         sst = T + sst_anom
         wind = np.hypot(u, v)
-        evap_o = 0.62 * oc * np.clip(0.11 * np.exp(0.055 * np.clip(sst, -2, 32)) * (0.5 + 0.12 * wind), 0, 2.2)  # mm/3h
+        evap_o = EVAP * oc * np.clip(0.11 * np.exp(0.055 * np.clip(sst, -2, 32)) * (0.5 + 0.12 * wind), 0, 2.2)  # mm/3h
         evap_o = np.where(sst < -1.5, evap_o * 0.1, evap_o)              # sea ice
         div = ((np.roll(u, -1, 1) - np.roll(u, 1, 1)) / (2 * dx)
                - (np.roll(v, -1, 0) - np.roll(v, 1, 0)) / (2 * dy))

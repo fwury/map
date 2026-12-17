@@ -34,33 +34,38 @@ Runoff is routed down the D8 network, across cube-face seams. In drylands, chann
 
 ## Numbers
 
+These are after the climate was dried toward Earth's (see the last section). The earlier, wetter values are in brackets.
+
 | | This world | Earth (for scale) |
 |---|---|---|
 | Land area | ~257 M km² | 149 M km² |
-| Runoff to the sea and lakes | 182,000 km³/yr (691 mm on land) | ~40,000 km³/yr (~300 mm) |
-| Evaporation from land | 591 mm | ~500 mm |
-| Land draining to no sea (endorheic) | 19 % | ~18 % |
-| Lakes | 7,739 lakes, 2.22 M km² (0.86 % of land) | ~2.7 M km² incl. the Caspian |
-| of which terminal salt lakes | 0.88 M km² | Caspian 0.37 M km² |
-| Salt flats (playas) | 22,000 km² | |
+| Rain and snow on land | 892 mm (1,294) | ~800 mm |
+| Runoff to the sea and lakes | 100,000 km³/yr, 381 mm on land (182,000; 691 mm) | ~40,000 km³/yr (~270–300 mm) |
+| Evaporation from land | 508 mm (591) | ~500 mm |
+| Land draining to no sea (endorheic) | 26 % (19 %) | ~18 % |
+| Lakes | 8,204 lakes, 2.45 M km² (0.95 % of land) | ~2.7 M km² incl. the Caspian |
+| of which terminal salt lakes | 1.26 M km² (0.88) | Caspian 0.37 M km² |
+| Salt flats (playas) | 29,000 km² (22,000) | |
 | Highest Strahler order (6 km cells) | 6 | |
-| Channel regimes | 90 % perennial, 3 % seasonal, 7 % ephemeral | |
-| Wetlands | 7.3 % of land; floodplains 4 %, swamp forest 2 % | ~6–9 % |
-| Deltas | 60 at the sea, 7 inland | |
-| Features | 400 waterfalls, 80 cataracts, 120 karst springs, 60 sinking rivers, 160 oases, 120 hot springs | |
+| Channel regimes | 85 % perennial, 4 % seasonal, 11 % ephemeral (90 / 3 / 7) | |
+| Wetlands | 5.4 % of land (7.3 %); floodplains 3 %, swamp forest 1 % | ~6–9 % |
+| Deltas | 60 at the sea, 10 inland | |
+| Features | 400 waterfalls, 80 cataracts, 113 karst springs, 60 sinking rivers, 160 oases, 120 hot springs | |
 
-The world is wetter than Earth: about 1,300 mm of rain on land against Earth's ~800 mm. This comes from the Stage 5 climate. The biggest rivers are therefore Amazon-sized and there are several of them:
+Runoff per area is still ~1.3× Earth's; drying further made the deserts and closed basins grow faster than the wet regions shrank (see the last section). The biggest rivers:
 
 | Mouth (lat, lon) | Discharge m³/s | Basin M km² | Length km | Peak month |
 |---|---|---|---|---|
-| 6.4, 113.0 | 212,000 | 2.8 | 4,281 | 12 |
-| −1.2, −110.8 | 195,000 | 1.5 | 2,793 | 6 |
-| −4.5, 135.8 | 167,000 | 3.0 | 6,590 | 2 |
-| 14.7, 104.3 | 128,000 | 5.5 | 5,949 | 5 |
-| 18.1, −120.8 | 124,000 | 2.8 | 4,839 | 8 |
-| −40.1, 144.3 | 52,000 | 5.8 | 7,896 | 1 |
+| 6.4, 113.0 | 117,000 (212,000) | 2.7 | 4,233 | 12 |
+| −4.5, 135.8 | 114,000 (167,000) | 3.1 | 6,461 | 1 |
+| −1.2, −110.8 | 113,000 (195,000) | 1.5 | 2,793 | 6 |
+| 18.1, −120.8 | 79,000 (124,000) | 2.4 | 4,647 | 8 |
+| −0.4, −99.7 | 70,000 (117,000) | 2.5 | 3,981 | 6 |
+| 14.7, 104.3 | 65,000 (128,000) | 5.1 | 5,941 | 5 |
 
-The largest lakes are terminal salt lakes in the dry interiors (188,000, 116,000, 114,000 and 106,000 km²); the largest open lake is a 20,000 km² rift lake at −1.5, 80.7.
+Three are still in the Amazon's class (the Amazon carries ~209,000 m³/s); the rest are Congo-sized (~41,000 m³/s) or larger.
+
+The largest lakes are terminal salt lakes in the dry interiors. The biggest, 344,000 km² at 35.6, −89.4, is Caspian-sized: with less rain its basin no longer fills to the outlet. Next come 159,000, 113,000 and 81,000 km². The largest open lakes are two rift lakes of ~19,000 km² (at −1.5, 80.7 and −1.8, −57.7).
 
 ## How rivers are drawn
 
@@ -101,7 +106,17 @@ You said the rivers still looked off. Before and after (left and right) for the 
    - **Straight creeks.** On lowland plains, a small river's wander added up to more than the "stay in the valley" limit allows. The limit then pinned the course at a fixed offset, flattening every bend into a dead-straight run. Now only the broad swing is limited, and bends and loops ride on top of it.
    - **Dead-end delta channels.** Side branches were grown on every delta stretch, including inner ones that end at a fork on land, so they stopped short as round-ended stubs. Delta stretches also drifted apart at their forks. Branches now grow only on stretches that reach the sea, and every stretch keeps both of its ends in place.
 
+## Drier continents
+
+You asked for land about as dry as Earth's. Two changes in the Stage 5 moisture model (`climate2.py`, `s05_climate.py`):
+- **Less ocean evaporation:** the evaporation scale went from 0.62 to 0.40, so the air carries less water inland. Global rain fell from 1,343 to 938 mm/yr (Earth ~1,000).
+- **Lower ceiling on the wettest places:** rainfall above 1.4 m/yr (was 2.5) is compressed logarithmically. This dries the wettest mountains and rainforest cores without pushing more land into desert.
+
+Climate groups (share of land, before → after): tropical 23 → 21 %, dry 20 → 27 %, temperate 24 → 21 %, continental 15 → 13 %, polar 18 → 18 %. On Earth the dry group covers ~30 % of land.
+
+Going all the way to Earth's ~800 mm on land would have meant cutting ocean evaporation further. That grew the desert under 250 mm/yr to nearly 30 % of the land, so I stopped at 892 mm.
+
 ## Open questions
 
-1. **Wetter than Earth.** Do you want this? Runoff is about 2.3× Earth's per unit of land. If you want drier continents, the lever is in Stage 5 (precipitation), not here.
-2. **Several Amazon-class rivers.** Five rivers carry over 120,000 m³/s. That follows from the climate, but the scale of the drawn deltas and floodplains follows from it too.
+1. **Even drier?** Land rain is now 892 mm against Earth's ~800, and runoff is ~1.3× Earth's per area. I can go further, but every step mostly grows the deserts and the closed basins.
+2. **The new Caspian.** The 344,000 km² salt lake at 35.6, −89.4 is new with the drier climate. Keep it, or should that basin drain to the sea?
