@@ -10,6 +10,9 @@ import { makeTerrain } from "./terrain";
 import { DetailPool } from "./detail/pool";
 import { RefinedReliefProvider } from "./detail/provider";
 import type { Manifest } from "./types";
+import { Wiki, type GFeature, type Article } from "./wiki/data";
+import { LabelLayer } from "./wiki/labels";
+import { Sidebar } from "./wiki/sidebar";
 import "./style.css";
 
 (window as any).CESIUM_BASE_URL = "./cesium/";
@@ -122,76 +125,6 @@ async function main() {
     layerBox.appendChild(row);
   }
 
-  // ---- water features (Stage 6): waterfalls, springs, oases, deltas ... --------
-  if (manifest.features) {
-    const KIND: Record<string, [string, string]> = {
-      "waterfall": ["#1f5fd1", "Waterfall"], "cataract": ["#3a86c8", "Cataract / rapids"],
-      "karst spring": ["#11a39b", "Karst spring"], "sinking river": ["#7c6bb0", "Sinking river (karst)"],
-      "oasis": ["#2e9e3e", "Oasis"], "hot springs": ["#d9534f", "Hot springs / geysers"],
-      "delta": ["#a0703c", "Delta (apex)"], "inland delta": ["#c49a3a", "Inland delta"],
-      "mirrorflat": ["#f4f1e8", "Mirrorflat (great salt pan)"], "terrace-pools": ["#e0a030", "Terrace-pool cascades"],
-      "skylight-cavern": ["#6b5b45", "Skylight cavern-land"], "stone-forest": ["#8a8a96", "Stone forest"],
-      "singing-stones": ["#d4875a", "Singing stone country"],
-    };
-    const fs = new CustomDataSource("water-features");
-    fs.show = false;
-    viewer.dataSources.add(fs);
-    const feats: any[] = await (await fetch(DATA + manifest.features)).json();
-    // Stage 8: magical places get their own toggle
-    const magic = feats.filter((f) => f.kind === "magic");
-    if (magic.length) {
-      const ms = new CustomDataSource("magic-places");
-      ms.show = false;
-      viewer.dataSources.add(ms);
-      for (const f of magic) {
-        const bits = [f.label];
-        if (f.km2) bits.push(`${Number(f.km2).toLocaleString()} km²`);
-        ms.entities.add({
-          position: Cartesian3.fromDegrees(f.lon, f.lat),
-          point: { pixelSize: 8, color: Color.fromCssColorString(f.color || "#c060ff"), outlineColor: Color.BLACK, outlineWidth: 1.5,
-                   disableDepthTestDistance: Number.POSITIVE_INFINITY },
-          label: { text: bits.join(" · "), font: "italic 11px system-ui, sans-serif", fillColor: Color.fromCssColorString("#f3e6ff"),
-                   outlineColor: Color.BLACK, outlineWidth: 3, style: LabelStyle.FILL_AND_OUTLINE,
-                   pixelOffset: new Cartesian2(0, -12), distanceDisplayCondition: new DistanceDisplayCondition(0, 2.5e6),
-                   disableDepthTestDistance: Number.POSITIVE_INFINITY },
-        });
-      }
-      const mrow = document.createElement("div");
-      mrow.className = "layer";
-      mrow.innerHTML = `<label><input type="checkbox"/> Magical places (labels)</label>`;
-      const mcb = mrow.querySelector("input")!;
-      mcb.addEventListener("change", () => { ms.show = mcb.checked; scene.requestRender(); });
-      layerBox.appendChild(mrow);
-    }
-    for (const f of feats) {
-      const k = KIND[f.kind];
-      if (!k) continue;
-      const bits = [k[1]];
-      if (f.drop_m) bits.push(`~${f.drop_m} m drop`);
-      if (f.Q != null) bits.push(`${Number(f.Q).toLocaleString()} m³/s`);
-      if (f.channels) bits.push(`${f.channels} channels`);
-      fs.entities.add({
-        position: Cartesian3.fromDegrees(f.lon, f.lat),
-        point: { pixelSize: 7, color: Color.fromCssColorString(k[0]), outlineColor: Color.WHITE, outlineWidth: 1.5,
-                 disableDepthTestDistance: Number.POSITIVE_INFINITY },
-        label: { text: bits.join(" · "), font: "11px system-ui, sans-serif", fillColor: Color.WHITE,
-                 outlineColor: Color.BLACK, outlineWidth: 3, style: LabelStyle.FILL_AND_OUTLINE,
-                 pixelOffset: new Cartesian2(0, -12), distanceDisplayCondition: new DistanceDisplayCondition(0, 9e5),
-                 disableDepthTestDistance: Number.POSITIVE_INFINITY },
-      });
-    }
-    const row = document.createElement("div");
-    row.className = "layer";
-    row.innerHTML = `<label><input type="checkbox"/> Features (waterfalls, springs, deltas, natural wonders)</label>`;
-    const lg = document.createElement("div");
-    lg.className = "legend"; lg.hidden = true;
-    lg.innerHTML = Object.values(KIND).map(([c, n]) => `<span><i style="background:${c}"></i>${n}</span>`).join("");
-    row.appendChild(lg);
-    const cb = row.querySelector("input")!;
-    cb.addEventListener("change", () => { fs.show = cb.checked; lg.hidden = !cb.checked; scene.requestRender(); });
-    layerBox.appendChild(row);
-  }
-
   // ---- terrain controls ------------------------------------------------------
   const exag = $<HTMLInputElement>("#exag");
   exag.addEventListener("input", () => {
@@ -205,6 +138,7 @@ async function main() {
 
   // ---- graticule -----------------------------------------------------------
   const grat = makeGraticule(manifest);
+  grat.show = $<HTMLInputElement>("#grat-on").checked;
   viewer.dataSources.add(grat);
   $<HTMLInputElement>("#grat-on").addEventListener("change", (e) => {
     grat.show = (e.target as HTMLInputElement).checked;
@@ -276,29 +210,37 @@ async function main() {
     return { z, w };
   };
 
-  // scale readout: km per screen pixel at the centre of the view
-  const scaleText = () => {
+  // scale: km per screen pixel at the centre of the view -> Apple-style scale bar
+  const kmPerPx = () => {
     const cw = scene.canvas.clientWidth, ch = scene.canvas.clientHeight;
     const a = viewer.camera.pickEllipsoid(new Cartesian2(cw / 2, ch / 2), ellipsoid);
     const b = viewer.camera.pickEllipsoid(new Cartesian2(cw / 2 + 10, ch / 2), ellipsoid);
-    if (!a || !b) return "";
-    const kmPx = Cartesian3.distance(a, b) / 10 / 1000;
-    const planetKmPx = manifest.planet.circumference_km / cw; // whole world across the screen
-    const zoom = planetKmPx / kmPx;
-    const s = kmPx >= 1 ? `${kmPx.toFixed(1)} km/px` : `${(kmPx * 1000).toFixed(0)} m/px`;
-    return `${s} · zoom ≈ ${zoom < 10 ? zoom.toFixed(1) : Math.round(zoom)}×`;
+    return a && b ? Cartesian3.distance(a, b) / 10 / 1000 : null;
+  };
+  const scalebar = $("#scalebar");
+  const updateScale = () => {
+    const k = kmPerPx();
+    scalebar.style.visibility = k ? "visible" : "hidden";
+    if (!k) return;
+    const target = k * 110;                                   // ~110 px bar
+    const p = Math.pow(10, Math.floor(Math.log10(target)));
+    const nice = [1, 2, 2.5, 5, 10].map((m) => m * p).filter((v) => v <= target).pop() ?? p;
+    const w = nice / k;
+    const fmt = (km: number) => km >= 1 ? `${+km.toPrecision(3)}` : `${Math.round(km * 1000)}`;
+    const unit = nice >= 1 ? "km" : "m";
+    scalebar.querySelector<HTMLElement>(".ticks")!.style.width = `${w}px`;
+    scalebar.querySelector(".mid")!.textContent = fmt(nice / 2);
+    scalebar.querySelector(".end")!.textContent = `${fmt(nice)} ${unit}`;
   };
 
   const readout = $("#readout");
   let lastLL: { lat: number; lon: number } | null = null;
   const updateReadout = () => {
-    const parts = [];
-    if (lastLL) {
-      const e = elevAt(lastLL.lat, lastLL.lon);
-      parts.push(fmtLL(lastLL.lat, lastLL.lon), `${e >= 0 ? "" : "depth "}${Math.abs(Math.round(e)).toLocaleString()} m`);
-    }
-    parts.push(scaleText());
-    readout.textContent = parts.filter(Boolean).join("  ·  ");
+    updateScale();
+    if (!lastLL) { readout.style.visibility = "hidden"; return; }
+    readout.style.visibility = "visible";
+    const e = elevAt(lastLL.lat, lastLL.lon);
+    readout.textContent = `${fmtLL(lastLL.lat, lastLL.lon)}  ·  ${e >= 0 ? "" : "depth "}${Math.abs(Math.round(e)).toLocaleString()} m`;
   };
   viewer.camera.changed.addEventListener(updateReadout);
   viewer.camera.percentageChanged = 0.01;
@@ -367,13 +309,65 @@ async function main() {
       scene.canvas.style.cursor = mode === "explore" ? "" : "crosshair";
     }));
 
+  // ---- labels, points of interest and the encyclopedia ----------------------
+  let feats: GFeature[] = [];
+  try { feats = (await (await fetch(DATA + "gazetteer.json")).json()).features; } catch (e) { console.warn("gazetteer", e); }
+  const wiki = new Wiki(feats, DATA);
+  const labels = new LabelLayer(viewer, feats, { radius: R, elevAt });
+  const flyTo = (a: Article) => {
+    const f = a.feature;
+    if (!f) return;
+    if (f.bbox && f.cat !== "poi") {
+      let [w, s_, e, n] = f.bbox;
+      if (e < w) e += 360;
+      const padX = Math.max((e - w) * 0.25, 0.4), padY = Math.max((n - s_) * 0.25, 0.4);
+      const span = Math.max(e - w, n - s_);
+      // keep whole-hemisphere features at a sane distance
+      if (span > 100) {
+        viewer.camera.flyTo({ destination: Cartesian3.fromDegrees(f.anchor[0], f.anchor[1], R * 1.6), duration: 1.6 });
+        return;
+      }
+      const rect = Rectangle.fromDegrees(w - padX, Math.max(-89, s_ - padY), e + padX, Math.min(89, n + padY));
+      if (rect.east > Math.PI) rect.east -= 2 * Math.PI;
+      viewer.camera.flyTo({ destination: rect, duration: 1.6 });
+    } else {
+      viewer.camera.flyTo({ destination: Cartesian3.fromDegrees(f.anchor[0], f.anchor[1], 90_000), duration: 1.6 });
+    }
+  };
+  const sidebar = new Sidebar(wiki, {
+    flyTo,
+    select: (id) => { labels.selected = id; scene.requestRender(); },
+  });
+  $<HTMLInputElement>("#names-on").addEventListener("change", (e) => { labels.showNames = (e.target as HTMLInputElement).checked; scene.requestRender(); });
+  $<HTMLInputElement>("#poi-on").addEventListener("change", (e) => { labels.showPoi = (e.target as HTMLInputElement).checked; scene.requestRender(); });
+  // a feature opened from a shared link: go there
+  const startId = /^#\/a\/(.+)$/.exec(location.hash)?.[1];
+  if (startId) { const a = wiki.get(decodeURIComponent(startId)); if (a) flyTo(a); }
+
+  // ---- settings card -----------------------------------------------------------
+  const settings = $("#settings");
+  if (window.innerWidth < 900) settings.classList.add("min");
+  $(".set-toggle").addEventListener("click", () => settings.classList.toggle("min"));
+  $("#inspect-close").addEventListener("click", () => { $("#inspect-box").hidden = true; });
+
   const handler = new ScreenSpaceEventHandler(scene.canvas);
   handler.setInputAction((m: ScreenSpaceEventHandler.MotionEvent) => {
     lastLL = pickLL(m.endPosition);
     updateReadout();
+    const h = labels.hit(m.endPosition.x, m.endPosition.y);
+    if (h !== labels.hover) {
+      labels.hover = h;
+      scene.requestRender();
+    }
+    scene.canvas.style.cursor = h ? "pointer" : mode === "explore" ? "" : "crosshair";
   }, ScreenSpaceEventType.MOUSE_MOVE);
 
   handler.setInputAction(async (c: ScreenSpaceEventHandler.PositionedEvent) => {
+    const hit = labels.hit(c.position.x, c.position.y);
+    if (hit && mode !== "note") {
+      sidebar.open(hit);
+      return;
+    }
     const ll = pickLL(c.position);
     if (!ll) return;
     if (mode === "note") {
@@ -405,14 +399,16 @@ async function main() {
         ["Data", `Stage ${manifest.stage}: ${manifest.stageName}`],
       ];
       $("#inspect-box").hidden = false;
+      settings.classList.remove("min");
       $("#inspect").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")
         + (e >= 0 ? await climograph(ll.lat, ll.lon, e) : "");
     }
   }, ScreenSpaceEventType.LEFT_CLICK);
 
-  $("#build").textContent = `· stage ${manifest.stage} · build ${manifest.build}`;
+  $("#build").textContent = `Stage ${manifest.stage} · build ${manifest.build}`;
   updateReadout();
   (window as any).viewer = viewer; // handy for debugging
+  (window as any).labels = labels;
 }
 
 main().catch((e) => {

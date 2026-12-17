@@ -10,7 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "cesium": "^1.148.1"
+    "cesium": "^1.148.1",
+    "marked": "^18.4.2"
   },
   "devDependencies": {
     "typescript": "^7.0.2",

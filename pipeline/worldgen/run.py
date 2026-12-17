@@ -918,6 +918,12 @@ def export(out, planet):
         "plateCount": len(pdata["plates"]),
         "notes": "notes.geojson" if notes.exists() else None,
     }
+    # named features for the map labels and the encyclopedia (needs the relief tiles
+    # above for its locator pictures)
+    from .export import gazetteer
+    print("  gazetteer")
+    gz = gazetteer.export(out, planet.radius_km, log=lambda m: print("   ", m))
+    manifest["gazetteer"] = {"url": "gazetteer.json", "count": len(gz)}
     tiles.write_manifest(out / "manifest.json", manifest)
     return manifest
 

@@ -1,0 +1,497 @@
+// Map labels in the manner of Apple Maps: place names drawn on a canvas over the
+// globe, bent along mountain ranges, rivers and long lakes, spread out with wide
+// letter-spacing across big regions, shown only when they fit at the current
+// zoom, and decluttered by importance. Points of interest get a round icon.
+import { Cartesian2, Cartesian3, SceneTransforms, type Viewer } from "cesium";
+import type { GFeature } from "./data";
+
+interface Style {
+  color: string;
+  italic?: boolean;
+  weight: number;
+  upper?: boolean;
+  track: number;       // letter-spacing in em
+  size: [number, number];   // px at rank 0 .. 1
+  spread?: boolean;    // spread the letters along the feature
+  halo?: string;
+}
+
+const BLUE = "#8fc3f2", BLUE2 = "#a6d2f7";
+export const STYLES: Record<string, Style> = {
+  ocean: { color: BLUE, italic: true, weight: 500, track: 0.32, size: [15, 19], spread: true },
+  sea: { color: BLUE, italic: true, weight: 500, track: 0.18, size: [11, 15] },
+  gulf: { color: BLUE, italic: true, weight: 500, track: 0.12, size: [11, 13] },
+  bay: { color: BLUE, italic: true, weight: 500, track: 0.08, size: [10.5, 12] },
+  lake: { color: BLUE2, italic: true, weight: 500, track: 0.1, size: [10.5, 13] },
+  "salt-lake": { color: "#cfe3ee", italic: true, weight: 500, track: 0.1, size: [10.5, 13] },
+  river: { color: BLUE2, italic: true, weight: 500, track: 0.04, size: [10, 12] },
+  continent: { color: "#f4f0e8", weight: 650, upper: true, track: 0.45, size: [15, 18], spread: true },
+  island: { color: "#efe9dd", weight: 550, track: 0.04, size: [10.5, 13] },
+  islands: { color: "#efe9dd", weight: 550, track: 0.12, size: [10.5, 12.5], spread: true },
+  mountains: { color: "#ead9bb", weight: 600, upper: true, track: 0.34, size: [10, 13], spread: true },
+  plateau: { color: "#e6d3b0", weight: 600, upper: true, track: 0.3, size: [10, 12.5], spread: true },
+  basin: { color: "#e6d3b0", weight: 600, upper: true, track: 0.3, size: [10, 12.5], spread: true },
+  "ice-sheet": { color: "#eef6fc", weight: 600, upper: true, track: 0.32, size: [11, 14], spread: true },
+  "ice-cap": { color: "#eef6fc", weight: 600, upper: true, track: 0.2, size: [9.5, 11.5] },
+  desert: { color: "#f2dcab", weight: 600, upper: true, track: 0.42, size: [10.5, 14], spread: true },
+  rainforest: { color: "#bfe0a2", weight: 600, upper: true, track: 0.34, size: [10, 13], spread: true },
+  forest: { color: "#bfe0a2", weight: 600, upper: true, track: 0.3, size: [10, 12.5], spread: true },
+  taiga: { color: "#bfe0a2", weight: 600, upper: true, track: 0.3, size: [10, 12.5], spread: true },
+  savanna: { color: "#e6e2a6", weight: 600, upper: true, track: 0.32, size: [10, 12.5], spread: true },
+  steppe: { color: "#e6e2a6", weight: 600, upper: true, track: 0.32, size: [10, 12.5], spread: true },
+  scrubland: { color: "#e3d9ab", weight: 600, upper: true, track: 0.3, size: [10, 12], spread: true },
+  tundra: { color: "#dbe5d6", weight: 600, upper: true, track: 0.3, size: [10, 12.5], spread: true },
+  marshes: { color: "#b5e0d0", weight: 600, upper: true, track: 0.24, size: [9.5, 11.5], spread: true },
+};
+const POI_TEXT: Style = { color: "#f2f2f2", weight: 550, track: 0.01, size: [11, 11.5] };
+
+// point-of-interest icons: [circle colour, glyph]
+export const POI: Record<string, [string, string]> = {
+  peak: ["#9a7b55", "peak"],
+  waterfall: ["#2f86e8", "falls"],
+  cataract: ["#2f86e8", "rapids"],
+  "hot springs": ["#f0883a", "steam"],
+  "karst spring": ["#2fa8c8", "drop"],
+  "sinking river": ["#6f7fc0", "drop"],
+  oasis: ["#3aa55b", "palm"],
+  delta: ["#2f86e8", "fork"],
+  magic: ["#a061e8", "star"],
+};
+
+const PRIORITY: Record<string, number> = {
+  continent: 1.2, ocean: 1.1, sea: 0.45, "ice-sheet": 0.3, desert: 0.3, mountains: 0.28, river: 0.15, lake: 0.22,
+  "salt-lake": 0.22, rainforest: 0.2, island: 0.2, islands: 0.15,
+};
+
+interface Prepared {
+  f: GFeature;
+  style?: Style;
+  text: string;
+  n: Cartesian3;            // anchor unit normal
+  h: number;                // anchor elevation (m)
+  pn?: Cartesian3[];        // path unit normals
+  ph?: Float32Array;        // path elevations
+  prio: number;
+}
+
+interface Placed {
+  id: string;
+  text?: string;
+  cx?: number;
+  cy?: number;
+  boxes: number[][];        // [x0, y0, x1, y1]
+}
+
+export interface LabelOptions {
+  radius: number;
+  elevAt: (lat: number, lon: number) => number;
+}
+
+export class LabelLayer {
+  canvas: HTMLCanvasElement;
+  ctx: CanvasRenderingContext2D;
+  showNames = true;
+  showPoi = true;
+  selected: string | null = null;
+  hover: string | null = null;
+  private items: Prepared[] = [];
+  private placed: Placed[] = [];
+  private widthCache = new Map<string, number>();
+  private scratch = new Cartesian3();
+
+  constructor(private viewer: Viewer, feats: GFeature[], private opt: LabelOptions) {
+    this.canvas = document.createElement("canvas");
+    this.canvas.id = "labels";
+    viewer.container.appendChild(this.canvas);
+    this.ctx = this.canvas.getContext("2d")!;
+    const toN = (lon: number, lat: number) => Cartesian3.normalize(Cartesian3.fromDegrees(lon, lat, 0), new Cartesian3());
+    for (const f of feats) {
+      const style = f.cat === "poi" ? undefined : STYLES[f.kind];
+      if (f.cat !== "poi" && !style) continue;
+      const it: Prepared = {
+        f, style, text: style?.upper ? f.name.toUpperCase() : f.name,
+        n: toN(f.anchor[0], f.anchor[1]), h: Math.max(0, opt.elevAt(f.anchor[1], f.anchor[0])),
+        prio: f.rank + (PRIORITY[f.kind] ?? 0) + (f.cat === "poi" ? 0.05 : 0),
+      };
+      if (f.path && f.path.length > 1) {
+        it.pn = f.path.map(([lo, la]) => toN(lo, la));
+        it.ph = Float32Array.from(f.path, ([lo, la]) => f.kind === "river" ? 0 : Math.max(0, opt.elevAt(la, lo)));
+      }
+      this.items.push(it);
+    }
+    this.items.sort((a, b) => b.prio - a.prio);
+    viewer.scene.postRender.addEventListener(() => this.draw());
+    new ResizeObserver(() => viewer.scene.requestRender()).observe(viewer.container);
+  }
+
+  private font(s: Style, size: number) {
+    return `${s.italic ? "italic " : ""}${s.weight} ${size}px -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, system-ui, sans-serif`;
+  }
+
+  private charWidth(ch: string, font: string) {
+    const k = font + "|" + ch;
+    let w = this.widthCache.get(k);
+    if (w === undefined) {
+      this.ctx.font = font;
+      w = this.ctx.measureText(ch).width;
+      this.widthCache.set(k, w);
+    }
+    return w;
+  }
+
+  /** Window position of a point at height h (m) on the exaggerated terrain, or null if hidden. */
+  private project(n: Cartesian3, h: number, cam: Cartesian3, out: Cartesian2, minFacing = 0): Cartesian2 | null {
+    const scene = this.viewer.scene;
+    const r = this.opt.radius + h * (scene.verticalExaggeration ?? 1);
+    const p = Cartesian3.multiplyByScalar(n, r, this.scratch);
+    // horizon: the point faces the camera (labels fade out toward the limb)
+    const dx = cam.x - p.x, dy = cam.y - p.y, dz = cam.z - p.z;
+    const facing = (dx * n.x + dy * n.y + dz * n.z) / Math.sqrt(dx * dx + dy * dy + dz * dz);
+    if (facing <= minFacing) return null;
+    const w = SceneTransforms.worldToWindowCoordinates(scene, p, out);
+    return w ?? null;
+  }
+
+  private kmPerPx(): number {
+    const scene = this.viewer.scene, cam = this.viewer.camera;
+    const cw = scene.canvas.clientWidth, ch = scene.canvas.clientHeight;
+    const a = cam.pickEllipsoid(new Cartesian2(cw / 2, ch / 2));
+    const b = cam.pickEllipsoid(new Cartesian2(cw / 2 + 20, ch / 2));
+    if (a && b) return Cartesian3.distance(a, b) / 20 / 1000;
+    // looking past the planet: estimate from the camera distance
+    const d = Cartesian3.magnitude(cam.positionWC) - this.opt.radius;
+    return (d / 1000) * 2 * Math.tan((cam.frustum as any).fov / 2 || 0.5) / ch;
+  }
+
+  /** Same name placed nearby already (two "Mountains" side by side read as one muddle). */
+  private repeats(text: string, x: number, y: number, minD: number) {
+    for (const p of this.placed)
+      if (p.text === text && Math.hypot(p.cx! - x, p.cy! - y) < minD) return true;
+    return false;
+  }
+
+  private collides(boxes: number[][]) {
+    for (const p of this.placed)
+      for (const a of p.boxes)
+        for (const b of boxes)
+          if (a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]) return true;
+    return false;
+  }
+
+  draw() {
+    const cv = this.canvas, ctx = this.ctx;
+    const dpr = window.devicePixelRatio || 1;
+    const W = this.viewer.scene.canvas.clientWidth, H = this.viewer.scene.canvas.clientHeight;
+    if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) {
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+      cv.style.width = W + "px"; cv.style.height = H + "px";
+    }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    this.placed = [];
+    if (!this.showNames && !this.showPoi) return;
+    // keep names out from under the floating panels
+    const host = this.viewer.container.getBoundingClientRect();
+    for (const el of document.querySelectorAll<HTMLElement>("#settings, #wiki:not(.collapsed), #scalebar, .cesium-viewer-toolbar")) {
+      const r = el.getBoundingClientRect();
+      if (r.width && r.height) this.placed.push({ id: "", boxes: [[r.left - host.left - 4, r.top - host.top - 4, r.right - host.left + 4, r.bottom - host.top + 4]] });
+    }
+    const cam = this.viewer.camera.positionWC;
+    const kmPx = this.kmPerPx();
+    const lk = Math.log10(Math.max(kmPx, 1e-3));
+    const minPoiRank = Math.min(1, Math.max(0, 0.27 * lk + 0.47));
+    const minRank = Math.min(0.75, Math.max(0, 0.24 * lk + 0.18));     // fewer, bigger names when far out
+    const placedIds = new Set<string>();
+    const maxDim = Math.max(W, H);
+    const sel = this.selected ? this.items.find((i) => i.f.id === this.selected) : undefined;
+    if (sel) this.drawSelection(sel, cam);
+    const tmp = new Cartesian2();
+    for (const it of this.items) {
+      const f = it.f;
+      const forced = f.id === this.selected;
+      if (f.cat === "poi") {
+        if (!this.showPoi || (!forced && f.rank < minPoiRank)) continue;
+        const s = this.project(it.n, it.h, cam, tmp, 0.12);
+        if (!s || s.x < -20 || s.y < -20 || s.x > W + 20 || s.y > H + 20) continue;
+        this.drawPoi(it, s.x, s.y, forced, kmPx);
+        continue;
+      }
+      if (!this.showNames) continue;
+      if (!forced && (f.rank + (PRIORITY[f.kind] ?? 0) * 0.5 < minRank || (f.parent && placedIds.has(f.parent)))) continue;
+      const st = it.style!;
+      const sizePx = (f.len_km ?? Math.sqrt(f.area_km2 ?? 0)) / kmPx;
+      const fs = st.size[0] + (st.size[1] - st.size[0]) * Math.min(1, Math.max(0, f.rank));
+      const font = this.font(st, fs);
+      const chars = [...it.text];
+      const track = st.track * fs;
+      const tw = chars.reduce((a, c) => a + this.charWidth(c, font), 0) + track * (chars.length - 1);
+      if (!forced) {
+        const need = f.kind === "river" ? 1.4 : f.kind === "island" || f.kind === "lake" || f.kind === "salt-lake" ? 1.0 : st.spread ? 0.8 : 0.65;
+        if (sizePx < tw * need) continue;
+        if (f.kind !== "river" && sizePx > maxDim * (f.kind === "continent" ? 1.0 : f.kind === "ocean" ? 1.5 : 3.0)) continue;
+      }
+      if (it.pn && (f.kind === "river" || (f.len_km ?? 0) > 1.7 * (f.width_km ?? 0))) {
+        if (this.pathLabel(it, chars, font, fs, track, tw, cam, W, H, forced)) { placedIds.add(f.id); continue; }
+        if (f.kind === "river") continue;
+      }
+      const s = this.project(it.n, it.h, cam, tmp, forced ? 0 : 0.3);
+      if (!s || s.x < 0 || s.y < 0 || s.x > W || s.y > H) continue;
+      // spread region names out a little when there is room
+      let tr = track;
+      if (st.spread && chars.length > 1) tr = Math.min(track + Math.max(0, (sizePx * 0.4 - tw) / (chars.length - 1)), fs * 0.75);
+      const w = tw + (tr - track) * (chars.length - 1);
+      const box = [s.x - w / 2 - 3, s.y - fs / 2 - 3, s.x + w / 2 + 3, s.y + fs / 2 + 3];
+      if (!forced && (this.collides([box]) || this.repeats(it.text, s.x, s.y, Math.max(w * 1.6, 160)))) continue;
+      this.placed.push({ id: f.id, boxes: [box], text: it.text, cx: s.x, cy: s.y });
+      placedIds.add(f.id);
+      this.text(chars, font, st, s.x - w / 2, s.y, tr, f.id);
+    }
+  }
+
+  private colour(st: Style, id: string) {
+    if (id === this.selected) return "#ffd75e";
+    if (id === this.hover) return "#ffffff";
+    return st.color;
+  }
+
+  private text(chars: string[], font: string, st: Style, x: number, y: number, track: number, id: string) {
+    const ctx = this.ctx;
+    ctx.font = font;
+    ctx.textBaseline = "middle";
+    ctx.lineJoin = "round";
+    ctx.strokeStyle = st.halo ?? "rgba(8, 12, 18, 0.72)";
+    ctx.lineWidth = 3;
+    ctx.fillStyle = this.colour(st, id);
+    let cx = x;
+    for (const c of chars) {
+      ctx.strokeText(c, cx, y);
+      ctx.fillText(c, cx, y);
+      cx += this.charWidth(c, font) + track;
+    }
+  }
+
+  /** Bend the label along the feature's path; false if it does not fit. */
+  private pathLabel(it: Prepared, chars: string[], font: string, fs: number, track: number, tw: number,
+                    cam: Cartesian3, W: number, H: number, forced: boolean): boolean {
+    // project the path, split into visible runs
+    const runs: number[][][] = [];
+    let cur: number[][] = [];
+    const tmp = new Cartesian2();
+    for (let i = 0; i < it.pn!.length; i++) {
+      const s = this.project(it.pn![i], it.ph![i], cam, tmp, forced ? 0 : 0.3);
+      const ok = s && s.x > -40 && s.y > -40 && s.x < W + 40 && s.y < H + 40;
+      if (ok) cur.push([s!.x, s!.y]);
+      else if (cur.length) { runs.push(cur); cur = []; }
+    }
+    if (cur.length) runs.push(cur);
+    let best: number[][] | null = null, bestLen = 0;
+    for (const r of runs) {
+      const sm = chaikin(chaikin(r));
+      let L = 0;
+      for (let i = 1; i < sm.length; i++) L += Math.hypot(sm[i][0] - sm[i - 1][0], sm[i][1] - sm[i - 1][1]);
+      if (L > bestLen) { bestLen = L; best = sm; }
+    }
+    if (!best || bestLen < tw * 1.08) return false;
+    let pts = best;
+    if (pts[pts.length - 1][0] < pts[0][0]) pts = pts.slice().reverse();     // keep the text upright
+    const cum = [0];
+    for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+    const L = cum[cum.length - 1];
+    const st = it.style!;
+    let tr = track;
+    if (st.spread && chars.length > 1) tr = Math.min(track + Math.max(0, (L * 0.55 - tw) / (chars.length - 1)), fs * 1.6);
+    const total = tw + (tr - track) * (chars.length - 1);
+    const at = (s: number): [number, number, number] => {
+      s = Math.min(Math.max(s, 0), L);
+      let i = 1;
+      while (i < cum.length - 1 && cum[i] < s) i++;
+      const t = (s - cum[i - 1]) / Math.max(cum[i] - cum[i - 1], 1e-6);
+      const x = pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * t;
+      const y = pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * t;
+      return [x, y, 0];
+    };
+    let s0 = (L - total) / 2;
+    const glyphs: [string, number, number, number, number][] = [];
+    const boxes: number[][] = [];
+    let prevA: number | null = null;
+    for (const c of chars) {
+      const w = this.charWidth(c, font);
+      const [x0, y0] = at(s0);
+      const [x1, y1] = at(s0 + w);
+      const a = Math.atan2(y1 - y0, x1 - x0);
+      if (prevA !== null) {
+        let d = Math.abs(a - prevA);
+        if (d > Math.PI) d = 2 * Math.PI - d;
+        if (d > 0.6) return false;                     // too sharp a bend for text
+      }
+      prevA = a;
+      const [cx, cy] = at(s0 + w / 2);
+      glyphs.push([c, cx, cy, a, w]);
+      const r = Math.max(w, fs) / 2 + 2;
+      boxes.push([cx - r, cy - r, cx + r, cy + r]);
+      s0 += w + tr;
+    }
+    const mid = glyphs[glyphs.length >> 1];
+    if (!forced && (this.collides(boxes) || this.repeats(it.text, mid[1], mid[2], Math.max(total * 1.6, 160)))) return false;
+    this.placed.push({ id: it.f.id, boxes, text: it.text, cx: mid[1], cy: mid[2] });
+    const ctx = this.ctx;
+    ctx.font = font;
+    ctx.textBaseline = "middle";
+    ctx.textAlign = "center";
+    ctx.lineJoin = "round";
+    ctx.strokeStyle = "rgba(8, 12, 18, 0.72)";
+    ctx.lineWidth = 3;
+    ctx.fillStyle = this.colour(st, it.f.id);
+    for (const [c, x, y, a] of glyphs) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(a);
+      ctx.strokeText(c, 0, 0);
+      ctx.fillText(c, 0, 0);
+      ctx.restore();
+    }
+    ctx.textAlign = "start";
+    return true;
+  }
+
+  private drawPoi(it: Prepared, x: number, y: number, forced: boolean, kmPx: number) {
+    const f = it.f;
+    const [col, glyph] = POI[f.kind] ?? ["#8e8e93", "dot"];
+    const r = forced ? 11 : 9;
+    const font = this.font(POI_TEXT, 11);
+    let label = f.kind === "peak" && f.elev_m ? `${f.name} ${f.elev_m.toLocaleString()} m` : f.name;
+    const showText = kmPx < 6 || forced || f.rank > 0.6;
+    if (!showText) label = "";
+    const tw = label ? [...label].reduce((a, c) => a + this.charWidth(c, font), 0) : 0;
+    const boxes = [[x - r - 2, y - r - 2, x + r + 2, y + r + 2]];
+    if (label) boxes.push([x + r + 2, y - 8, x + r + 6 + tw, y + 8]);
+    if (!forced && this.collides(boxes)) return;
+    this.placed.push({ id: f.id, boxes });
+    const ctx = this.ctx;
+    ctx.beginPath();
+    ctx.arc(x, y, r + 1.5, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(255,255,255,0.92)";
+    ctx.fill();
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fillStyle = f.id === this.selected ? "#ffb020" : col;
+    ctx.fill();
+    drawGlyph(ctx, glyph, x, y, r * 0.62);
+    if (label) {
+      ctx.font = font;
+      ctx.textBaseline = "middle";
+      ctx.lineJoin = "round";
+      ctx.strokeStyle = "rgba(8, 12, 18, 0.8)";
+      ctx.lineWidth = 3;
+      ctx.fillStyle = f.id === this.hover ? "#ffffff" : f.id === this.selected ? "#ffd75e" : POI_TEXT.color;
+      ctx.strokeText(label, x + r + 4, y);
+      ctx.fillText(label, x + r + 4, y);
+    }
+  }
+
+  private drawSelection(it: Prepared, cam: Cartesian3) {
+    const ctx = this.ctx;
+    if (it.pn && it.f.kind === "river") {
+      ctx.beginPath();
+      let pen = false;
+      const tmp = new Cartesian2();
+      for (let i = 0; i < it.pn.length; i++) {
+        const s = this.project(it.pn[i], it.ph![i], cam, tmp);
+        if (!s) { pen = false; continue; }
+        if (pen) ctx.lineTo(s.x, s.y); else ctx.moveTo(s.x, s.y);
+        pen = true;
+      }
+      ctx.strokeStyle = "rgba(255, 215, 94, 0.55)";
+      ctx.lineWidth = 4;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.stroke();
+    }
+  }
+
+  /** The feature id of the label or icon under a window position. */
+  hit(x: number, y: number): string | null {
+    for (let i = this.placed.length - 1; i >= 0; i--)
+      for (const b of this.placed[i].boxes)
+        if (x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3]) return this.placed[i].id || null;
+    return null;
+  }
+}
+
+function chaikin(p: number[][]): number[][] {
+  if (p.length < 3) return p;
+  const out = [p[0]];
+  for (let i = 0; i < p.length - 1; i++) {
+    const [ax, ay] = p[i], [bx, by] = p[i + 1];
+    out.push([0.75 * ax + 0.25 * bx, 0.75 * ay + 0.25 * by], [0.25 * ax + 0.75 * bx, 0.25 * ay + 0.75 * by]);
+  }
+  out.push(p[p.length - 1]);
+  return out;
+}
+
+export function drawGlyph(ctx: CanvasRenderingContext2D, g: string, x: number, y: number, s: number) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.fillStyle = "#fff";
+  ctx.strokeStyle = "#fff";
+  ctx.lineWidth = Math.max(1.2, s * 0.22);
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+  ctx.beginPath();
+  switch (g) {
+    case "peak":
+      ctx.moveTo(-s, s * 0.7); ctx.lineTo(-s * 0.2, -s * 0.75); ctx.lineTo(s * 0.15, -s * 0.1);
+      ctx.lineTo(s * 0.4, -s * 0.45); ctx.lineTo(s, s * 0.7); ctx.closePath(); ctx.fill();
+      break;
+    case "falls":
+      for (const dx of [-0.5, 0, 0.5]) { ctx.moveTo(dx * s, -s * 0.8); ctx.lineTo(dx * s, s * 0.8); }
+      ctx.stroke();
+      break;
+    case "rapids":
+      for (const dy of [-0.4, 0.35]) {
+        ctx.moveTo(-s, dy * s);
+        ctx.quadraticCurveTo(-s * 0.5, (dy - 0.35) * s, 0, dy * s);
+        ctx.quadraticCurveTo(s * 0.5, (dy + 0.35) * s, s, dy * s);
+      }
+      ctx.stroke();
+      break;
+    case "steam":
+      for (const dx of [-0.45, 0.1]) {
+        ctx.moveTo(dx * s, s * 0.8);
+        ctx.bezierCurveTo((dx - 0.35) * s, s * 0.3, (dx + 0.35) * s, -s * 0.2, dx * s, -s * 0.8);
+      }
+      ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(-s, s * 0.85); ctx.lineTo(s, s * 0.85); ctx.stroke();
+      break;
+    case "drop":
+      ctx.moveTo(0, -s);
+      ctx.bezierCurveTo(s * 0.9, 0, s * 0.75, s * 0.9, 0, s * 0.9);
+      ctx.bezierCurveTo(-s * 0.75, s * 0.9, -s * 0.9, 0, 0, -s);
+      ctx.fill();
+      break;
+    case "palm":
+      ctx.moveTo(0, s); ctx.quadraticCurveTo(s * 0.15, 0, 0, -s * 0.35); ctx.stroke();
+      ctx.beginPath();
+      for (const a of [-2.6, -1.9, -1.2, -0.5]) {
+        ctx.moveTo(0, -s * 0.35);
+        ctx.quadraticCurveTo(Math.cos(a) * s * 0.6, -s * 0.35 + Math.sin(a) * s * 0.9, Math.cos(a) * s, -s * 0.2 + Math.sin(a) * s * 0.3);
+      }
+      ctx.stroke();
+      break;
+    case "fork":
+      ctx.moveTo(0, -s); ctx.lineTo(0, 0); ctx.lineTo(-s * 0.75, s * 0.8);
+      ctx.moveTo(0, 0); ctx.lineTo(0, s * 0.85); ctx.moveTo(0, 0); ctx.lineTo(s * 0.75, s * 0.8);
+      ctx.stroke();
+      break;
+    case "star":
+      for (let i = 0; i < 10; i++) {
+        const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? s * 0.45 : s;
+        if (i) ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); else ctx.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+      }
+      ctx.closePath(); ctx.fill();
+      break;
+    default:
+      ctx.arc(0, 0, s * 0.45, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
+}
