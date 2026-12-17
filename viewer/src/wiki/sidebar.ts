@@ -3,6 +3,7 @@
 // the darkened map, and a collapsed state that leaves a small tab on the edge.
 import { SECTIONS, fmtLL, type Article, type Wiki } from "./data";
 import { POI, drawGlyph } from "./labels";
+import { TEMPLATE } from "./templates";
 
 type View = { kind: "home" } | { kind: "article"; id: string };
 
@@ -16,6 +17,7 @@ const ICON = {
   book: `<svg viewBox="0 0 20 20"><path d="M3 4.5c2.5-1 5-1 7 .5v11c-2-1.5-4.5-1.5-7-.5zM17 4.5c-2.5-1-5-1-7 .5v11c2-1.5 4.5-1.5 7-.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>`,
   pin: `<svg viewBox="0 0 20 20"><path d="M10 18s5.5-5.2 5.5-9.5a5.5 5.5 0 0 0-11 0C4.5 12.8 10 18 10 18z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="8.5" r="2" fill="currentColor"/></svg>`,
   edit: `<svg viewBox="0 0 20 20"><path d="M4 16l.8-3.6L13 4.2a1.6 1.6 0 0 1 2.3 0l.5.5a1.6 1.6 0 0 1 0 2.3L7.6 15.2zM11.8 5.4l2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>`,
+  plus: `<svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>`,
   x: `<svg viewBox="0 0 20 20"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
 };
 
@@ -23,11 +25,15 @@ const SEC_ICON: Record<string, [string, string]> = {
   world: ["#5e7cf0", "star"], continents: ["#8a7d6a", "dot"], oceans: ["#2f6fd6", "rapids"], lakes: ["#3a8fe0", "drop"],
   rivers: ["#2f86e8", "fork"], mountains: ["#9a7b55", "peak"], volcanoes: ["#d9532b", "volcano"], wonders: ["#c9a23f", "star"], magical: ["#a061e8", "star"], shaped: ["#6aa84f", "fork"], highlands: ["#a68a5f", "peak"], regions: ["#5f9e4a", "palm"],
   ice: ["#7fb3d6", "dot"], islands: ["#3aa59b", "dot"], poi: ["#e0703a", "star"], other: ["#888", "dot"],
+  settlements: ["#56606e", "city"], sites: ["#b0862e", "temple"], routes: ["#e2bf85", "dot"], people: ["#5e7cf0", "dot"],
+  lore: ["#c08a5a", "dot"],
 };
 
 export interface SidebarHooks {
   flyTo(a: Article): void;
   select(id: string | null): void;
+  edit(a: Article): void;
+  newArticle(): void;
 }
 
 export class Sidebar {
@@ -182,7 +188,7 @@ export class Sidebar {
       this.renderHome(page);
     } else {
       const a = this.wiki.get(v.id)!;
-      this.headTitle.textContent = a.title;
+      this.headTitle.textContent = this.wiki.view(a).title;
       this.renderArticle(page, a);
     }
     const old = this.body.firstElementChild as HTMLElement | null;
@@ -202,10 +208,12 @@ export class Sidebar {
 
   private renderHome(page: HTMLElement) {
     page.innerHTML = `
+      <div class="home-top"><button class="new-article" title="Start an article about anything: a people, a realm, a power, a story…">${ICON.plus}<span>New article</span></button></div>
       <label class="searchbox">${ICON.search}<input class="search" type="search" placeholder="Search the world" value="${esc(this.query)}" spellcheck="false"/>
         <kbd>/</kbd></label>
       <div class="results"></div>`;
     const input = page.querySelector<HTMLInputElement>("input")!;
+    page.querySelector(".new-article")!.addEventListener("click", () => this.hooks.newArticle());
     const results = page.querySelector<HTMLElement>(".results")!;
     const fill = () => {
       this.query = input.value;
@@ -253,9 +261,12 @@ export class Sidebar {
   private row(a: Article): HTMLLIElement {
     const li = document.createElement("li");
     li.innerHTML = `<span class="ico"></span><span class="t"><b></b><small></small></span>`;
-    const [col, g] = a.feature ? (POI[a.feature.kind] ?? SEC_ICON[a.section] ?? SEC_ICON.other) : SEC_ICON.world;
+    const tpl = a.template ? TEMPLATE.get(a.template) : undefined;
+    const [col, g] = a.feature ? (POI[a.feature.kind] ?? SEC_ICON[a.section] ?? SEC_ICON.other)
+      : tpl ? tpl.icon : (SEC_ICON[a.section] ?? SEC_ICON.world);
     li.querySelector(".ico")!.appendChild(iconCanvas(col, g, 11));
-    li.querySelector("b")!.textContent = a.title;
+    li.querySelector("b")!.textContent = this.wiki.view(a).title;
+    if (this.wiki.localEdit(a.id)) li.insertAdjacentHTML("beforeend", `<span class="tag edited">edited</span>`);
     li.querySelector("small")!.textContent = this.wiki.where(a);
     if (this.wiki.editing && a.feature && !a.named) li.insertAdjacentHTML("beforeend", `<span class="tag">unnamed</span>`);
     li.addEventListener("click", () => this.open(a.id, { fly: true }));
@@ -269,22 +280,25 @@ export class Sidebar {
 
   private renderArticle(page: HTMLElement, a: Article) {
     const f = a.feature;
+    const v = this.wiki.view(a);
     const facts = f ? Object.entries(f.facts).filter(([k]) => k !== "Location") : [];
     page.innerHTML = `
       <article class="article">
-        ${a.image ? `<figure class="hero"><img src="${a.image}" alt="" loading="lazy"/></figure>` : ""}
+        ${v.image ? `<figure class="hero"><img src="${v.image}" alt="" loading="lazy"/></figure>` : ""}
         <div class="kicker"></div>
         <h1></h1>
         <div class="sub"></div>
         <div class="actions">
           ${f ? `<button class="act show">${ICON.pin}<span>Show on map</span></button>` : ""}
-          <a class="act edit${a.draft ? " draft" : ""}" target="_blank" rel="noopener">${ICON.edit}<span>${a.draft ? "Save to GitHub" : a.auto ? "Write article" : a.feature && !a.named ? "Name & edit" : "Edit"}</span></a>
+          <button class="act edit${a.draft ? " draft" : ""}">${ICON.edit}<span>${a.draft ? "Write & publish" : a.auto ? "Write article" : a.feature && !a.named ? "Name & edit" : "Edit"}</span></button>
           ${this.wiki.editing && a.file && a.feature ? `<button class="act trash">${ICON.x}<span>Trash</span></button>` : ""}
           ${a.draft ? `<button class="act trash discard">${ICON.x}<span>Discard</span></button>` : ""}
         </div>
-        ${a.draft ? `<div class="draft-help"><b>Draft.</b> This entry is only in this browser so far. <b>Save to GitHub</b> opens the new file,
-          already filled in from its template, with its place on the map; write as much as you like and commit it.
+        ${a.draft ? `<div class="draft-help"><b>Draft.</b> This entry is only in this browser so far. <b>Write &amp; publish</b> opens it
+          in the editor; when it's ready, <b>Publish</b> hands the file to GitHub to commit.
           It appears for everyone after the site rebuilds, and the draft here then goes away by itself.</div>` : ""}
+        ${v.edited ? `<div class="draft-help edited-help"><b>Edited in this browser.</b> You're seeing your unpublished version.
+          <a href="#" class="go-edit">Continue editing</a> and use <b>Publish</b> to put it in the encyclopedia.</div>` : ""}
         <div class="trash-help" hidden>
           To hide this place, move its file into <b>encyclopedia/trash/</b> (it can be moved back any time).
           Run this in <b>pipeline/</b>, or ask Claude:<br/>
@@ -296,14 +310,15 @@ export class Sidebar {
         <div class="related"></div>
         <footer class="src"></footer>
       </article>`;
-    page.querySelector(".kicker")!.textContent = a.type;
-    page.querySelector("h1")!.textContent = a.title;
+    page.querySelector(".kicker")!.textContent = v.type;
+    page.querySelector("h1")!.textContent = v.title;
     page.querySelector(".sub")!.textContent = f ? fmtLL(f.anchor[1], f.anchor[0]) : "";
     const img = page.querySelector<HTMLImageElement>(".hero img");
     img?.addEventListener("error", () => img.closest("figure")?.remove());
-    const edit = page.querySelector<HTMLAnchorElement>(".edit")!;
-    edit.href = this.wiki.editUrl(a);
-    edit.title = a.draft ? "Create this entry's file in the repository" : a.auto ? "Create this article in the repository" : `Edit ${a.file} on GitHub`;
+    const edit = page.querySelector<HTMLButtonElement>(".edit")!;
+    edit.title = "Open the editor";
+    edit.addEventListener("click", () => this.hooks.edit(a));
+    page.querySelector(".go-edit")?.addEventListener("click", (e) => { e.preventDefault(); this.hooks.edit(a); });
     page.querySelector(".show")?.addEventListener("click", () => this.hooks.flyTo(a));
     page.querySelector(".discard")?.addEventListener("click", () => {
       if (!confirm(`Discard the draft “${a.title}”?`)) return;
@@ -343,6 +358,8 @@ export class Sidebar {
       rel.append(h, ul);
     }
     page.querySelector(".src")!.textContent = a.file ? a.file : a.draft ? "Draft in this browser" : "Not yet in the encyclopedia folder";
+    if (a.file) page.querySelector(".src")!.insertAdjacentHTML("beforeend",
+      ` · <a href="${this.wiki.githubUrl(a).url}" target="_blank" rel="noopener">on GitHub</a>`);
   }
 }
 

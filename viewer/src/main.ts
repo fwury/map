@@ -13,6 +13,7 @@ import type { Manifest } from "./types";
 import { Wiki, type GFeature, type Article } from "./wiki/data";
 import { LabelLayer } from "./wiki/labels";
 import { Sidebar, iconCanvas } from "./wiki/sidebar";
+import { Editor } from "./wiki/editor";
 import { TEMPLATES, slugify, type Template, type Where } from "./wiki/templates";
 import "./style.css";
 
@@ -340,9 +341,12 @@ async function main() {
       viewer.camera.flyTo({ destination: Cartesian3.fromDegrees(f.anchor[0], f.anchor[1], 90_000), duration: 1.6 });
     }
   };
+  const editor = new Editor(wiki);
   const sidebar = new Sidebar(wiki, {
     flyTo,
     select: (id) => { labels.selected = id; scene.requestRender(); },
+    edit: (a) => editor.open(a),
+    newArticle: () => newArticle(),
   });
   // editing mode: show the features still under their placeholder names
   const editOn = $<HTMLInputElement>("#edit-on");
@@ -414,11 +418,13 @@ async function main() {
   const create = (t: Template, name: string, extra: { lat?: number; lon?: number; path?: [number, number][]; stops?: string[] }) => {
     const a = wiki.addDraft({ id: wiki.freeId(name, slugify), title: name, template: t.key, created: new Date().toISOString(), ...extra });
     sidebar.open(a.id);
+    if (t.where === "none") editor.open(a);          // nothing to place: straight to writing
   };
-  $("#new-entry").addEventListener("click", async () => {
+  const newArticle = async () => {
     const r = await openNewDialog(["none"]);
     if (r) create(r.t, r.name, {});
-  });
+  };
+  $("#new-entry").addEventListener("click", newArticle);
 
   // drawing a route: clicked points, snapped to places when a symbol is clicked
   let drawing: { t: Template; name: string; pts: [number, number][]; stops: string[] } | null = null;

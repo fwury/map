@@ -39,7 +39,11 @@ export interface Article {
   search: string;          // lower-case haystack
   draft?: boolean;         // made on the map, kept in this browser until its file exists
   template?: string;
+  raw?: string;            // the file as it is in the repository
 }
+
+/** An article being edited in this browser: the whole file (front matter + body). */
+export interface LocalEdit { text: string; saved: string; base: string }
 
 const RAW = import.meta.glob("../../../encyclopedia/**/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 const IMAGES = import.meta.glob("../../../encyclopedia/images/**/*.{png,jpg,jpeg,webp,gif,svg}", { query: "?url", import: "default", eager: true }) as Record<string, string>;
@@ -66,6 +70,7 @@ export const SECTIONS: [string, string][] = [
   ["sites", "Sacred & historic sites"],
   ["routes", "Routes & borders"],
   ["people", "Peoples, realms & history"],
+  ["lore", "Lore & culture"],
   ["poi", "Points of interest"],
   ["other", "Other"],
 ];
@@ -86,7 +91,7 @@ function sectionOf(f: GFeature): string {
   return f.section ?? (f.group && GROUP_SECTION[f.group]) ?? KIND_SECTION[f.kind] ?? (f.cat === "poi" ? "poi" : "other");
 }
 
-function frontMatter(src: string): [Record<string, string>, string] {
+export function frontMatter(src: string): [Record<string, string>, string] {
   const m = /^---\s*\n([\s\S]*?)\n---\s*\n?/.exec(src);
   if (!m) return [{}, src];
   const fm: Record<string, string> = {};
@@ -113,6 +118,8 @@ export const fmtLL = (lat: number, lon: number) =>
 
 const EDIT_KEY = "worldmap.editing";
 const DRAFT_KEY = "worldmap.drafts";
+const EDITS_KEY = "worldmap.edits";
+const SECTION_KEYS = new Set(SECTIONS.map(([k]) => k));
 
 const num = (v: string | undefined) => (v === undefined || v.trim() === "" || isNaN(+v) ? undefined : +v);
 function parseList(v: string | undefined): string[] {
@@ -163,13 +170,15 @@ export class Wiki {
         }, fm);
         if (g) { feature = g; this.feats.push(g); this.features.set(g.id, g); }
       }
-      const section = file.startsWith("encyclopedia/world/") ? "world"
+      let section = file.startsWith("encyclopedia/world/") ? "world"
         : feature ? sectionOf(feature) : "other";
+      if (!feature && fm.template && TEMPLATE.has(fm.template)) section = TEMPLATE.get(fm.template)!.section;
+      if (fm.section && SECTION_KEYS.has(fm.section)) section = fm.section;
       const aliases = (fm.aliases || "").replace(/^\[|\]$/g, "").split(",").map((s) => s.trim()).filter(Boolean);
       this.add({
         id, title: fm.title || feature?.name || id, type: fm.type || feature?.type || "", body, file, feature,
         image: imageUrl(fm.image) ?? (feature?.thumb ? `${dataUrl}thumbs/${feature.id}.jpg` : undefined),
-        aliases, section: fm.template ? TEMPLATE.get(fm.template)?.section ?? section : section, search: "",
+        aliases, section, search: "", raw: src,
         named: !feature || !!feature.group || (fm.title ?? feature.name) !== feature.name, template: fm.template,
       });
     }
@@ -188,6 +197,77 @@ export class Wiki {
     const keep = this.loadDrafts().filter((d) => !this.articles.has(d.id));
     for (const d of keep) this.addDraftArticle(d);
     this.saveDrafts(keep);
+    // edits made here that the repository has caught up with are done
+    const ed = this.loadEdits();
+    for (const [id, e] of Object.entries(ed)) {
+      const a = this.articles.get(id);
+      if (!a || (a.raw !== undefined && norm(a.raw) === norm(e.text))) delete ed[id];
+    }
+    localStorage.setItem(EDITS_KEY, JSON.stringify(ed));
+  }
+
+  // ---- editing in the browser ---------------------------------------------
+  private loadEdits(): Record<string, LocalEdit> {
+    try { return JSON.parse(localStorage.getItem(EDITS_KEY) || "{}"); } catch { return {}; }
+  }
+  /** This browser's unpublished version of an article, if any. */
+  localEdit(id: string): LocalEdit | undefined { return this.loadEdits()[id]; }
+  saveEdit(id: string, text: string) {
+    const ed = this.loadEdits();
+    const base = ed[id]?.base ?? this.sourceOf(this.articles.get(id)!);
+    if (norm(text) === norm(base)) delete ed[id];
+    else ed[id] = { text, saved: new Date().toISOString(), base };
+    localStorage.setItem(EDITS_KEY, JSON.stringify(ed));
+    this.onChange();
+  }
+  dropEdit(id: string) {
+    const ed = this.loadEdits();
+    delete ed[id];
+    localStorage.setItem(EDITS_KEY, JSON.stringify(ed));
+    this.onChange();
+  }
+
+  /** The article as this browser shows it: with its local edit applied. */
+  view(a: Article): { title: string; type: string; body: string; image?: string; edited: boolean } {
+    const e = this.localEdit(a.id);
+    if (!e) return { title: a.title, type: a.type, body: a.body, image: a.image, edited: false };
+    const [fm, body] = frontMatter(e.text);
+    return { title: fm.title || a.title, type: fm.type || a.type, body, image: imageUrl(fm.image) ?? a.image, edited: true };
+  }
+
+  /** The whole file an article starts from in the editor. */
+  sourceOf(a: Article): string {
+    if (a.raw !== undefined) return a.raw;
+    if (a.draft) {
+      const d = this.draftOf(a.id);
+      if (d) return entryFile(d);
+    }
+    const fid = a.feature?.id ?? a.id;
+    return `---\nid: ${a.id}\ntitle: ${a.title}\ntype: ${a.type}\n${a.feature ? `feature: ${fid}\n` : ""}---\n${a.body}\n`;
+  }
+
+  /** Where the article's file is (or goes) in the repository. */
+  target(a: Article): { path: string; isNew: boolean } {
+    if (a.file) return { path: a.file, isNew: false };
+    if (a.draft || a.template) {
+      const t = TEMPLATE.get(a.template!)!;
+      return { path: `encyclopedia/${t.folder}/${a.id}.md`, isNew: true };
+    }
+    const f = a.feature;
+    const dir = !f ? "other" : f.kind === "city" || f.kind === "town" ? "places/settlements"
+      : f.cat === "poi" ? "geography/points-of-interest" : "geography/other";
+    return { path: `encyclopedia/${dir}/${a.id}.md`, isNew: true };
+  }
+
+  /** GitHub page to commit a file: the editor for an existing one, the new-file form
+   *  (pre-filled when the text is short enough for a link) for a new one. */
+  githubUrl(a: Article, text?: string): { url: string; prefilled: boolean } {
+    const { path, isNew } = this.target(a);
+    if (!isNew) return { url: `https://github.com/${REPO}/edit/${BRANCH}/${path}`, prefilled: false };
+    const dir = path.slice(0, path.lastIndexOf("/")), name = path.slice(path.lastIndexOf("/") + 1);
+    const base = `https://github.com/${REPO}/new/${BRANCH}/${dir}?filename=${encodeURIComponent(name)}`;
+    const v = text !== undefined ? encodeURIComponent(text) : "";
+    return v && v.length < 7000 ? { url: `${base}&value=${v}`, prefilled: true } : { url: base, prefilled: false };
   }
 
   /** Map feature for an entry made on the map (a point or a route). */
@@ -285,7 +365,7 @@ export class Wiki {
   /** Map label text for a feature: its article's title. */
   nameOf(fid: string): string | null {
     const a = this.forFeature(fid);
-    return a && this.visible(a) ? a.title : null;
+    return a && this.visible(a) ? this.view(a).title : null;
   }
 
   counts() {
@@ -313,21 +393,11 @@ export class Wiki {
     return a.type && a.type !== a.title ? `${a.type} · ${loc}` : loc;
   }
 
-  editUrl(a: Article): string {
-    if (a.draft) {
-      const d = this.draftOf(a.id);
-      const t = TEMPLATE.get(a.template!)!;
-      if (d) return `https://github.com/${REPO}/new/${BRANCH}/encyclopedia/${t.folder}?filename=${encodeURIComponent(a.id + ".md")}&value=${encodeURIComponent(entryFile(d))}`;
-    }
-    if (a.file) return `https://github.com/${REPO}/edit/${BRANCH}/${a.file}`;
-    const f = a.feature!;
-    const dir = f.cat === "poi" ? "geography/points-of-interest" : "geography/other";
-    const content = `---\nid: ${a.id}\ntitle: ${a.title}\ntype: ${a.type}\nfeature: ${a.id}\n---\n${a.body}\n`;
-    return `https://github.com/${REPO}/new/${BRANCH}/encyclopedia/${dir}?filename=${encodeURIComponent(a.id + ".md")}&value=${encodeURIComponent(content)}`;
-  }
+  html(a: Article): string { return this.htmlOf(this.view(a).body); }
 
-  html(a: Article): string {
-    const md = a.body.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, id: string, text?: string) => {
+  /** Markdown (with [[id]] and [[id|text]] links between articles) to HTML. */
+  htmlOf(src: string): string {
+    const md = src.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, id: string, text?: string) => {
       const t = this.get(id.trim());
       const label = text ?? t?.title ?? id;
       return t ? `<a href="#/a/${encodeURIComponent(id.trim())}" data-wiki="${id.trim()}">${label}</a>` : `<span class="missing">${label}</span>`;
@@ -395,6 +465,8 @@ export class Wiki {
     return out.slice(0, n).map((x) => x[1]);
   }
 }
+
+const norm = (s: string) => s.replace(/\r\n/g, "\n").trim();
 
 function safeJSON(s: string): any {
   try { return JSON.parse(s); } catch { return undefined; }

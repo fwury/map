@@ -31,7 +31,7 @@ export interface Template {
   intro: string;
 }
 
-const SETTLE = "#56606e", SACRED = "#b0862e", PAST = "#7d6b5d", MAGIC = "#a061e8", NAT = "#3d9a6b", PEOPLE = "#5e7cf0";
+const LORE = "#c08a5a", SETTLE = "#56606e", SACRED = "#b0862e", PAST = "#7d6b5d", MAGIC = "#a061e8", NAT = "#3d9a6b", PEOPLE = "#5e7cf0";
 
 const T = (key: string, label: string, group: string, where: Where, icon: [string, string], folder: string,
   section: string, rank: number, fields: [string, string][], sections: string[], intro: string): Template =>
@@ -120,8 +120,20 @@ export const TEMPLATES: Template[] = [
     [["founded", "Founded"]], ["Beliefs", "Practice", "History"], "{name} is a faith"),
   T("event", "Event", "Other entries", "none", [PAST, "dot"], "history", "people", 0,
     [["date", "Date"], ["place", "Place"]], ["Background", "Events", "Aftermath"], "{name} was"),
+  T("species", "Species", "Other entries", "none", [PEOPLE, "dot"], "peoples/species", "people", 0,
+    [["homelands", "Homelands"], ["lifespan", "Lifespan"], ["niche", "At home in"]], ["Description", "Origins", "Way of life", "Relations with others"], "The {name} are"),
+  T("language", "Language", "Lore", "none", [LORE, "dot"], "lore/languages", "lore", 0,
+    [["spoken-by", "Spoken by"], ["script", "Script"]], ["History", "Grammar and sound", "Writing", "Words"], "{name} is a language"),
+  T("power", "Power", "Lore", "none", [MAGIC, "star"], "lore/powers", "lore", 0,
+    [["domain", "Domain"], ["worshipped-by", "Worshipped by"]], ["Nature", "Worship", "Legends"], "{name} is a power"),
+  T("creature", "Creature", "Lore", "none", [NAT, "dot"], "lore/creatures", "lore", 0,
+    [["habitat", "Habitat"]], ["Description", "Habits", "In lore"], "The {name} is a creature"),
+  T("artifact", "Artifact", "Lore", "none", [PAST, "star"], "lore/artifacts", "lore", 0,
+    [["made-by", "Made by"], ["held-by", "Held by"]], ["Description", "History", "Powers"], "The {name} is"),
+  T("organization", "Organization", "Lore", "none", [PEOPLE, "dot"], "lore/organizations", "lore", 0,
+    [["founded", "Founded"], ["seat", "Seat"], ["leader", "Leader"]], ["History", "Structure", "Aims"], "The {name} is"),
   T("article", "Article", "Other entries", "none", ["#8e8e93", "dot"], "other", "other", 0,
-    [], ["Overview"], "{name}"),
+    [], [], "{name}"),
 ];
 
 export const TEMPLATE = new Map(TEMPLATES.map((t) => [t.key, t]));
@@ -149,7 +161,8 @@ export function entryFile(d: Draft): string {
   if (d.stops?.length) fm.push(`stops: [${d.stops.join(", ")}]`);
   for (const [k] of t.fields) fm.push(`${k}: `);
   fm.push("---", "");
-  const body = [`${t.intro.replace("{name}", d.title)} …`, "", ...t.sections.flatMap((s) => [`## ${s}`, "", ""])];
+  const intro = t.intro === "{name}" ? "" : `${t.intro.replace("{name}", d.title)} …`;
+  const body = [intro, "", ...t.sections.flatMap((s) => [`## ${s}`, "", ""])];
   return fm.join("\n") + body.join("\n");
 }
 
