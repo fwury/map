@@ -62,6 +62,9 @@ export const POI: Record<string, [string, string]> = {
   "volcanic-field": ["#b5543a", "cones"],
 };
 
+// settlements are drawn as names with a dot (Apple Maps), not as round icons
+const SETTLEMENT = new Set(["city", "town", "village", "port"]);
+
 // symbols of entries made on the map
 for (const t of TEMPLATES) if (t.where === "point" && !POI[t.key]) POI[t.key] = t.icon;
 const ROUTE: Record<string, [string, number[]]> = {};
@@ -256,6 +259,14 @@ export class LabelLayer {
       }
       it.dim = this.opt.unnamed(f.id);
       ctx.globalAlpha = it.dim ? 0.72 : 1;
+      if (SETTLEMENT.has(f.kind)) {
+        // towns and cities are names, as on Apple Maps: a ringed dot and plain text
+        if (!this.showNames || (!forced && f.rank < minPoiRank)) continue;
+        const s = this.project(it.n, it.h, cam, tmp, 0.12);
+        if (!s || s.x < -40 || s.y < -20 || s.x > W + 40 || s.y > H + 20) continue;
+        this.drawSettlement(it, s.x, s.y, forced);
+        continue;
+      }
       if (f.cat === "poi") {
         if (!this.showPoi || (!forced && f.rank < minPoiRank)) continue;
         const s = this.project(it.n, it.h, cam, tmp, 0.12);
@@ -401,12 +412,59 @@ export class LabelLayer {
     return true;
   }
 
+  /** A settlement: small ringed dot, name beside it in the first free spot
+   *  (right, left, above, below); bigger, bolder text for bigger places. */
+  private drawSettlement(it: Prepared, x: number, y: number, forced: boolean) {
+    const f = it.f;
+    const pop = (f as GFeature & { pop?: number }).pop;
+    const t = pop ? Math.min(1, Math.max(0, (Math.log10(pop) - 4.3) / 2.2)) : Math.min(1, Math.max(0, (f.rank - 0.4) / 0.45));
+    const fs = 11 + 6.5 * t;
+    const st: Style = { color: "", weight: t > 0.55 ? 650 : t > 0.25 ? 600 : 550, track: 0.005, size: [fs, fs] };
+    const font = this.font(st, fs);
+    const label = it.base;
+    const tw = [...label].reduce((a, c) => a + this.charWidth(c, font), 0);
+    const r = 2.3 + 1.7 * t;
+    const g = r + 3, hh = fs * 0.62;
+    const dot = [x - r - 1.5, y - r - 1.5, x + r + 1.5, y + r + 1.5];
+    const spots: [number, number, CanvasTextAlign, number[]][] = [
+      [x + g, y, "left", [x + g - 1, y - hh, x + g + tw + 1, y + hh]],
+      [x - g, y, "right", [x - g - tw - 1, y - hh, x - g + 1, y + hh]],
+      [x, y - g - hh * 0.9, "center", [x - tw / 2 - 1, y - g - 2 * hh, x + tw / 2 + 1, y - g + 1]],
+      [x, y + g + hh * 0.9, "center", [x - tw / 2 - 1, y + g - 1, x + tw / 2 + 1, y + g + 2 * hh]],
+    ];
+    const pick = spots.find(([, , , b]) => forced || !this.collides([dot, b]));
+    if (!pick) return;
+    this.placed.push({ id: f.id, boxes: [dot, pick[3]] });
+    const ctx = this.ctx;
+    const sel = f.id === this.selected, hov = f.id === this.hover;
+    // the dot: dark rim, light ring, dark centre (a double ring for the great cities)
+    ctx.beginPath(); ctx.arc(x, y, r + 1.4, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(20, 24, 30, 0.85)"; ctx.fill();
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fillStyle = sel ? "#ffd75e" : "#f2f2f5"; ctx.fill();
+    ctx.beginPath(); ctx.arc(x, y, r * (t > 0.7 ? 0.62 : 0.5), 0, Math.PI * 2);
+    ctx.fillStyle = "#3a3d44"; ctx.fill();
+    if (t > 0.7) {
+      ctx.beginPath(); ctx.arc(x, y, r * 0.28, 0, Math.PI * 2);
+      ctx.fillStyle = "#f2f2f5"; ctx.fill();
+    }
+    const [lx, ly, align] = pick;
+    ctx.font = font;
+    ctx.textAlign = align;
+    ctx.textBaseline = "middle";
+    ctx.lineJoin = "round";
+    ctx.strokeStyle = "rgba(16, 20, 26, 0.72)";
+    ctx.lineWidth = 3.2;
+    ctx.strokeText(label, lx, ly);
+    ctx.fillStyle = hov ? "#ffffff" : sel ? "#ffd75e" : t > 0.25 ? "#ececf0" : "#d9dae0";
+    ctx.fillText(label, lx, ly);
+    ctx.textAlign = "start";
+  }
+
   private drawPoi(it: Prepared, x: number, y: number, forced: boolean, kmPx: number) {
     const f = it.f;
     const [col, glyph] = POI[f.kind] ?? ["#8e8e93", "dot"];
-    // generated settlement sites: the symbol grows with the population
-    const pop = (f as GFeature & { pop?: number }).pop;
-    const r = (forced ? 2 : 0) + (pop ? 6 + Math.min(6, Math.max(0, 2.6 * Math.log10(pop / 2e4))) : 9);
+    const r = forced ? 11 : 9;
     const font = this.font(POI_TEXT, 11);
     let label = f.kind === "peak" && f.elev_m ? `${it.base} ${f.elev_m.toLocaleString()} m` : it.base;
     const showText = kmPx < 6 || forced || f.rank > 0.6;
