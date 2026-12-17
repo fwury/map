@@ -100,9 +100,11 @@ function ndist(v: Volcano, x: number, y: number) {
  */
 export let lastExcess = 0;   // height of the winning edifice above its ground (m)
 export let lastW = 0;        // 0..1 how much the edifice owns the point (fades out on the skirt)
+export let lastGround = 0;   // base level of the winning edifice (m)
+export let lastProf = 0;     // its profile 1 at the summit .. 0 far out
 export function volcanoHeight(list: Volcano[], px: number, py: number, pz: number): number {
   let best = -Infinity;
-  lastExcess = 0; lastW = 0;
+  lastExcess = 0; lastW = 0; lastGround = 0; lastProf = 0;
   for (const v of list) {
     const [x, y] = local(v, px, py, pz);
     if (Math.abs(x) > v.reach || Math.abs(y) > v.reach) continue;
@@ -121,7 +123,10 @@ export function volcanoHeight(list: Volcano[], px: number, py: number, pz: numbe
     if (dd > 0.08 && dd < 1.6 && v.type !== 4) {
       const f = 0.5 * v.r / 650;
       const g = 1 - Math.abs(pn(Math.cos(th) * f + v.seed, Math.sin(th) * f - v.seed, dd * 1.8));
-      const env = Math.min(1, (dd - 0.08) / 0.2) * Math.max(0, 1 - dd / 1.6);
+      let env = Math.min(1, (dd - 0.08) / 0.2) * Math.max(0, 1 - dd / 1.6);
+      // none at the crater or caldera rim: the cut-in floor has no gullies, so gullies
+      // reaching the rim left a saw-tooth step all round it
+      if (v.cr > 0) env *= Math.min(1, Math.max(0, (dm / v.cr - 1) / 0.25));
       z -= H * (v.act === 0 ? 0.05 : 0.022) * Math.pow(g, 4) * env;
     }
     // summit crater or caldera, cut into the cone (continuous at the rim)
@@ -136,7 +141,8 @@ export function volcanoHeight(list: Volcano[], px: number, py: number, pz: numbe
         z = rim - v.cd * (1 - rr * rr);
       }
     }
-    if (z > best) { best = z; lastExcess = Math.max(0, z - v.ground); lastW = Math.min(1, (prof - 0.004) / 0.03); }
+    // the blend fades to nothing before the reach cut-off (a step there drew as a ring)
+    if (z > best) { best = z; lastGround = v.ground; lastProf = prof; lastExcess = Math.max(0, z - v.ground); lastW = Math.max(0, Math.min(1, (prof - 0.004) / 0.03, (v.reach - dm) / (0.15 * v.reach))); }
   }
   return best;
 }

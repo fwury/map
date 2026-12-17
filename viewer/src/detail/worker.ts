@@ -12,7 +12,7 @@
  */
 
 import { initRivers, rasterRivers } from "./rivers";
-import { initVolcanoes, volcanoesIn, volcanoHeight, lastExcess, lastW, volcanoSurface, volcanoPlume, type VolcSurface } from "./volcano";
+import { initVolcanoes, volcanoesIn, volcanoHeight, lastExcess, lastW, lastGround, lastProf, volcanoSurface, volcanoPlume, type VolcSurface } from "./volcano";
 import { initVeg, vegPixel, seaColour, coralTower, lilies, iceBlades, tidalFlat, heapedSea, stormCloud, remnantReef, seaStacks, broughtSea, type VegIn, type Storm } from "./veg";
 import { initCrown, crownIn, crownHeight, crownSurface } from "./crown";
 
@@ -458,15 +458,20 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       if (damp) s *= damp[j * nx + i];
       let h = base + s;
       if (crownNear) h += crownHeight(px, py, pz);
+      let volW = 0;
       if (vl.length) {
         // analytic volcano: the cone replaces the smeared bump, keeping some fine relief
         const hv = volcanoHeight(vl, px, py, pz);
         if (hv > -1e8) {
           // smooth maximum, so the cone's edge has no seam against the terrain
-          const a = hv + 0.35 * s, kk = Math.min(0.5 * lastExcess, Math.max(40, Math.min(250, 0.08 * Math.abs(a - base) + 40)));
+          // the lower skirt sits on the local terrain, not on the edifice's base level: a
+          // base above the surrounding ground made a ring-shaped cliff where it faded out
+          const u = Math.min(1, Math.max(0, (0.6 - lastProf) / 0.5)), us = u * u * (3 - 2 * u);
+          const a = hv + (base - lastGround) * us + 0.35 * s, kk = Math.min(0.5 * lastExcess, Math.max(40, Math.min(250, 0.08 * Math.abs(a - base) + 40)));
           const t = kk > 1 ? Math.max(0, kk - Math.abs(a - h)) / kk : 0;
           const hm = Math.max(a, h) + 0.25 * kk * t * t;
           h += (hm - h) * lastW;
+          volW = lastW;
         }
       }
       // inland (the whole source stencil is land): detail must not cut pits below sea
@@ -480,9 +485,13 @@ async function refine(lons: Float64Array, lats: Float64Array, nx: number, ny: nu
       // ice class: nearest source pixel, jittered so edges are ragged not square
       const jx = perlin(px / 7000 + 9.3, py / 7000, pz / 7000) * 1.3 + perlin(px / 1800 + 1.1, py / 1800, pz / 1800) * 0.45;
       const jy = perlin(px / 7000, py / 7000 + 2.2, pz / 7000) * 1.3 + perlin(px / 1800, py / 1800 + 4.4, pz / 1800) * 0.45;
-      const cls = win.ice(Math.round(fx + jx), Math.round(fy + jy)) >> 6;
+      let cls = win.ice(Math.round(fx + jx), Math.round(fy + jy)) >> 6;
       const t = (b0: number, b1: number) => (win.ice(b0, b1) & 63) - 40;
       const temp = (t(ix, iy) * (1 - tx) + t(ix + 1, iy) * tx) * (1 - ty) + (t(ix, iy + 1) * (1 - tx) + t(ix + 1, iy + 1) * tx) * ty;
+      // on a drawn volcano the source cells' glaciers belong to the smeared bump, not to
+      // the cone: they would sit on its flanks as square white blocks.  The cone takes
+      // its snow from the lapse-rate snow line instead (outside the polar ice).
+      if (volW > 0.3 && (cls === 1 || cls === 2) && temp > -12) cls = 0;
       ice[j * nx + i] = cls;
       // lakes: level of the lake cells among the four surrounding source pixels;
       // the refined surface then draws the shore where it crosses that level
