@@ -44,3 +44,263 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (60 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (18 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (16 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (6 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (0 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (0 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known only by reconstruction. Its speakers were [[hunkhe]], and the reconstruction has to start from their anatomy: a long muzzle, tall mobile ears and a nose far keener than any human's. Scholars rebuild the proto-language mainly from the homeland branch in the dry forest, which changed least. Some sounds are hard to reconstruct, because human scholars could not hear them and had to rely on Hunkhē informants. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,950 years ago, around 6°N 62°W |
+| Homeland | tropical dry forest opening onto savanna; farming of grain and tubers in forest clearings, hunting, and some goat herding |
+| Typology | agglutinative and prefixing; active–stative; verb–subject–object; prepositions |
+| Signatures | a smell evidential ranked above sight; dozens of abstract smell words |
+| Neighbours then | the [[hirkhe]] of the savanna to the south, whose speech later became [[langfam-022s-0566w|Family 16 (Hirkhē 1)]]; the [[nukhkhe]] of [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] to the southwest; and the early farmers of [[langfam-084n-0920w|Family 8]] to the west |
+
+### Sounds
+
+**No lip sounds.** The Hunkhē mouth sits at the end of a long muzzle, and its lips cannot close firmly. The language has no *p, b, m, f, v* or *w*, and no rounded vowels. On Earth a few languages, such as Mohawk, lack lip consonants, but Mohawk still has rounded vowels. This one has neither.
+
+**Consonants.** About 18.
+
+| | Dental | Palatal | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**t*, \**d* | | \**k*, \**g* | \**'* |
+| Nasal | \**n* | \**ñ* | \**ŋ* | |
+| Fricative | \**s*, \**ś* | | \**x* | \**h* |
+| Nasal fricative | | | | \**hn* |
+| Inhaled | \**ŝ* | | | \**ĥ* |
+| Liquid and glide | \**l*, \**r* | \**y* | | |
+
+- *'* is a glottal stop, the catch in English *uh-oh*.
+- *ś* is a very high hiss, made with the tongue tip close to the teeth, that rises above the range of most human ears. Humans hear it as a faint *s* or not at all.
+- *hn* is a "snort": a voiceless rush of air through the nose. It is one sound, not *h* plus *n*.
+- *ŝ* and *ĥ* are made on the in-breath. *ŝ* is an *s* drawn inwards through the teeth. *ĥ* is a sharp sniff through the nose. Speech on the in-breath occurs on Earth only as a habit (a gasped "yes") or in the Damin ceremonial register of Australia, which has one inhaled lateral. Here inhaled sounds are ordinary consonants. The circumflex in the romanization marks them.
+
+**Vowels.** Four: *i e a u*, all unrounded; *u* is said with spread lips, [ɯ]. Each vowel can be oral or nasal, with the air through the mouth or through the nose. Nasal vowels are written with a tilde: *ã ĩ ẽ ũ*. This is the "contrast of airflow" the Hunkhē themselves describe: \**gãk* (stony smell) against \**gak* (bite).
+
+**Syllables and stress.** Syllables are CV or CVC. The inhaled sounds only begin a syllable, because the speaker must breathe in before the vowel. Stress falls on the root, whatever prefixes come before it.
+
+### Nouns
+
+Nouns have no case and no gender. Plural is optional and made with the prefix \**ri-*: \**teka* (goat), \**riteka* (goats). Roles in the clause are shown by the verb and by word order. Other relations are shown by prepositions: \**ti* (at, in), \**sa* (from), \**ke* (to), \**da* (with).
+
+Possession is marked on the possessed noun with the patient prefixes of the verb (see below): \**nu-sadu* "my matriline", \**su-hnuk* "your muzzle".
+
+### Verbs
+
+The verb comes first and carries most of the grammar, as a chain of prefixes before the root:
+
+| Slot | Forms |
+|---|---|
+| Evidential | \**ĥa-* (smelled), \**ki-* (seen), \**ŝi-* (heard), \**ŋa-* (inferred), \**du-* (reported); none for one's own experience |
+| Tense | none (present), \**ta-* (past), \**gi-* (future) |
+| Agent | \**ne-* (I), \**ñe-* (you and I), \**se-* (you), none (he, she, it, they) |
+| Patient | \**nu-* (I), \**ñu-* (you and I), \**su-* (you), none (he, she, it, they) |
+| Number | \**-ri-* after a person prefix, or \**ri-* alone for the third person: more than the minimal group (the same \**ri-* makes plural nouns) |
+| Root | |
+
+**Active and stative.** The language is active–stative: what matters is not whether a verb has an object, but whether its subject acts. A subject that acts takes the agent prefix, which has *e*. A subject that undergoes, feels or simply is takes the patient prefix, which has *u*:
+
+| Agent (acts) | Patient (undergoes) |
+|---|---|
+| \**ta-ne-ya* I went | \**ta-nu-rad* I fell |
+| \**ta-ne-gas* I ate | \**nu-kiŝe* I am afraid |
+| \**ne-ĥas* I sniff | \**nu-hiñ* I smell (give off a smell) |
+
+The difference is exactly the one between English *sniff* and *smell* in "I smell": the Hunkhē grammar never confuses them.
+
+**The smell evidential.** An evidential is a marker that says how the speaker knows what they are saying. The verb begins with one, so a Hunkhē sentence opens with its source. There are five, and they form a ranking. When a speaker knows a thing in two ways, they must use the higher:
+
+1. **smelled**, \**ĥa-*, the sniff itself;
+2. **seen**, \**ki-*;
+3. **heard**, \**ŝi-*;
+4. **inferred**, \**ŋa-*, from tracks, signs or reasoning;
+5. **reported**, \**du-*, from someone else.
+
+The ranking puts smell above sight. To a Hunkhē, sight is easily fooled: by shadow, by distance, by heat shimmer, by a disguise. A scent cannot be painted over without the covering scent being noticed. "I saw it but did not smell it" is a weak claim. The human herders of [[langfam-408s-0497w|Family 13]] borrowed a smell evidential from another Hunkhē people, but rank it below sight.
+
+**The smell words.** The language has a large class of abstract smell words: about sixty are reconstructed. Like the few such words in Jahai or Maniq on Earth, they name a kind of smell without naming its source. They are stative verbs: a thing that smells takes the patient prefixes, so \**su-seli* is "you smell of home".
+
+| Proto-form | Smell |
+|---|---|
+| \**seli* | familiar, of kin and home |
+| \**ĥires* | of a stranger not yet met |
+| \**ra'an* | musky, of a healthy body or animal |
+| \**kiŝe* | of fear, fear-sweat |
+| \**du'e* | of anger |
+| \**ñal* | of a lie, of a person hiding something |
+| \**ŋaĥi* | of sickness |
+| \**hnag* | of old blood, decay, a tomb |
+| \**ĩsa* | of rain coming over dry ground |
+| \**hãri* | of the first green growth of the wet season |
+| \**sũla* | sharp and biting: crushed ants, sap, urine |
+| \**yegu* | sweet and heavy: ripe fruit, honey, flowers |
+| \**dẽs* | smoky and bitter: singed hair, burnt fat |
+| \**gãk* | stony: wet rock, flint, metal |
+| \**tuŝi* | dry, dusty, empty: an abandoned place |
+
+Several of these are also states of mind. \**Nu-kiŝe* means both "I smell of fear" and "I am afraid", and Hunkhē speakers do not feel these as two meanings.
+
+### Pronouns
+
+Pronouns, like the person prefixes, follow a "minimal–augmented" system, found on Earth in some languages of northern Australia and the Philippines. Instead of singular and plural, each person has a smallest group and a larger one. The smallest "we" is exactly "you and I"; adding \**-ri* makes "you, I and others".
+
+| | Minimal | Augmented |
+|---|---|---|
+| I (without you) | \**ne* I | \**neri* we, without you |
+| You and I | \**ñe* you and I | \**ñeri* we, with you |
+| You | \**se* you | \**seri* you all |
+| Other | \**le* he, she, it | \**leri* they |
+
+### Numbers
+
+Counting is decimal. Ten is \**tiñras*, "both hands", from \**tiñ* (hand) and \**ras* (two). Tens are counted in hands: \**tiñras ras* (twenty).
+
+### Word order
+
+Verb, subject, object. Prepositions come before their nouns, and possessed nouns before their possessors.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ĥatagas hnasi teka.* | SMELLED-PST-eat scavenger goat | A scavenger ate the goat (I smell it). |
+| \**Kitagas hnasi teka.* | SEEN-PST-eat scavenger goat | A scavenger ate the goat (I saw it). |
+| \**Taneya ke ilu.* | PST-1.AGT-go to river | I went to the river. |
+| \**Tanurad ti ilu.* | PST-1.PAT-fall in river | I fell in the river. |
+| \**Ĥariya sadu ke ka'i.* | SMELLED-AUG-go matriline to field | The family are going to the field (I smell their trail). |
+| \**Dugiñeriya ti gĩri.* | REPORTED-FUT-1+2-AUG-go at great.moon | They say we are all going at the new month. |
+
+### Speech and use
+
+**Greeting by smell.** A Hunkhē greeting remarks on the other's smell. To kin and friends one says \**Suseli*, "you smell of home". To a healthy guest one says \**Sura'an*, "you smell well". To a stranger one says, without offence, \**Suĥires*, "you smell unknown", and the stranger answers by naming their matriline so that the smell can be placed. A visitor approaches from downwind and waits to be smelled before speaking. Walking up from upwind, so that one's smell arrives first and uninvited, is a challenge.
+
+**What is not said.** Some smells are noticed but never named in company. Telling someone they smell of fear (\**kiŝe*) or anger (\**du'e*) is an insult; only kin may say it, and only in private. The smell of sickness, \**ŋaĥi*, is named only by healers, who diagnose by smell and use a formal register for it. Covering one's own smell with smoke or perfume is taken as hiding something, and anyone who does it is assumed to smell of \**ñal* (a lie) underneath.
+
+**Testimony.** In disputes the smell evidential is the strongest claim a witness can make. To say \**ĥa-* falsely is perjury, and the liar is believed to give off \**ñal* while speaking. The Hunkhē kings chosen by tests of tracking, known from later times, continue a very old link between scent, truth and rank.
+
+**Speaking past humans.** Most humans cannot hear *ś*. Hunkhē who live among humans can therefore make asides that the humans do not notice. Hunkhē etiquette counts this as whispering in company, and it is rude in front of a guest. Among themselves Hunkhē still use it, with a teasing edge, when humans are present.
+
+**Kin terms.** The kinship system is of the type anthropologists call Crow, the mirror image of the Omaha system of Family 13. Descent runs through the mother: the matriline, \**sadu*, is the group that shares a family smell. The father's matriline is named without regard to generation: the father's sister's daughter is another "father's sister", \**kise*, and the father's sister's son is another "father", \**tata*. The mother and her sisters are all \**nãna*. Since the language has no *m* or *p*, the nursery words for mother and father are *nãna* and *tata*.
+
+**Two colours.** The proto-language has only two colour words: \**ya'a* (light, pale) and \**tuk* (dark). Hunkhē, like the dogs they descend from, see fewer hues than humans, and things are told apart by smell instead. A ripe fruit is not "red" but \**yegu*, "sweet-smelling".
+
+### Vocabulary
+
+The vocabulary is that of forest-edge farmers and hunters in a tropical dry forest. It has words for the wet and dry seasons, tubers, termite mounds and antelope. It has no inherited words for snow, frost or the sea.
+
+Nouns are cited in their bare form; verbs as roots.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**dasi* | person | |
+| \**nãna* | mother; mother's sister | Crow type |
+| \**tata* | father; father's brother; father's sister's son | |
+| \**kise* | father's sister; father's sister's daughter | |
+| \**ŝeyu* | mother's brother | |
+| \**gari* | elder sibling | |
+| \**nisu* | younger sibling | |
+| \**ruñ* | child | |
+| \**ŋaya* | grandmother | |
+| \**hilã* | spouse | |
+| \**sadu* | matriline, family | "those of one smell" |
+| \**hnuk* | muzzle, nose | |
+| \**seka* | ear | |
+| \**diñ* | eye | |
+| \**laka* | tongue | |
+| \**gãt* | tooth | |
+| \**tiñ* | hand | |
+| \**kaŝi* | foot | |
+| \**xi'i* | fur | |
+| \**rĩha* | blood | |
+| \**gura* | bone | |
+| \**dũr* | heart | |
+| \**hĩya* | breath | |
+| \**ŋira* | tree | |
+| \**sihã* | forest | |
+| \**raka* | grass | |
+| \**tẽku* | termite mound | |
+| \**'adi* | water | |
+| \**ilu* | river | |
+| \**ŝaga* | rain | |
+| \**hãri* | wet season | Also the smell of new growth |
+| \**tuŝa* | dry season | Related to \**tuŝi* (dusty smell) |
+| \**ŋula* | cloud | |
+| \**xaya* | wind | |
+| \**hiyã* | sky | |
+| \**sana* | sun | |
+| \**gĩri* | the great moon; a month | |
+| \**ŝire* | the small moon | "The tracker", which follows the great moon |
+| \**ya'e* | day | From \**ya'a* (light) |
+| \**tuka* | night | From \**tuk* (dark) |
+| \**ture* | fire | |
+| \**dẽsa* | smoke | From \**dẽs* (smoky smell) |
+| \**gãka* | stone | From \**gãk* (stony smell) |
+| \**hnura* | earth | |
+| \**teka* | goat | |
+| \**'ira* | antelope | |
+| \**hnasi* | scavenger | |
+| \**sisi* | snake | |
+| \**kiti* | bird | |
+| \**yeguri* | bee | "sweet-smell maker" |
+| \**ka'i* | field, clearing | |
+| \**tise* | grain | |
+| \**hiri* | tuber | |
+| \**dagas* | digging stick, hoe | |
+| \**ŝũ* | pot | |
+| \**ditaŋ* | granary | |
+| \**hnagi* | ghost | The smell of the dead that lingers |
+| \**hnagud* | tomb | |
+| \**seyã* | god | |
+| \**ŋise* | luck | |
+| \**ĥas-* | sniff | Active |
+| \**hiñ-* | smell, give off a smell | Stative |
+| \**ŝir-* | follow a scent | |
+| \**sel-* | scent-mark | Related to \**seli* (home smell) |
+| \**tak-* | see | |
+| \**sek-* | hear | |
+| \**ŋari-* | know | |
+| \**leh-* | say | |
+| \**śaŋ-* | speak aside in the high hiss | |
+| \**gas-* | eat | |
+| \**gak-* | bite | |
+| \**ŝut-* | drink | |
+| \**rek-* | give | |
+| \**hut-* | take | |
+| \**ya-* | go | |
+| \**kiri-* | come | |
+| \**rad-* | fall | |
+| \**ĥaga-* | hunt | |
+| \**tagi-* | dig | |
+| \**luk-* | carry | |
+| \**sirũ-* | live | |
+| \**hnal-* | die | |
+| \**ŋun-* | sleep | |
+| \**ik* | one | |
+| \**ras* | two | |
+| \**tiŋe* | three | |
+| \**gal* | four | |
+| \**hirã* | five | |
+| \**tuli* | six | |
+| \**śaki* | seven | |
+| \**ŋedu* | eight | |
+| \**sẽdi* | nine | |
+| \**tiñras* | ten | "both hands" |
+| \**seŋga* | hundred | |
+
+**Loans from the Hirkhē.** Cattle came to the Hunkhē from the Hirkhē of the southern savanna, and so did their name. The Hirkhē sounds the Hunkhē could not make were replaced: *z* by *s*, a final *m* by nasalizing the vowel, the rounded *o* by *a*, and the retroflex hiss by the Hunkhē high hiss *ś*:
+- \**gesã* (cattle), from the source of Hirkhē \**gëzam*;
+- \**saś* (salt), from the source of Hirkhē \**ṣoẓ*.
+
+These loans are older than Proto-Family 16 itself, which shows that the Hirkhē of the savanna already herded cattle and traded salt more than 5,000 years ago.
+
+**Loans from the Nukhkhē.** \**garuk* (copper) and \**kitu* (tunnel, mine) came from the Nukhkhē miners of Family 26.
+
+### In the daughters
+
+- **Branch 17.1** (about 16 million speakers, in the homeland dry forest) keeps both inhaled consonants and the full set of smell words.
+- **Branch 17.2** (about 6.3 million, around 3°S 71°W), in savanna beside the Hirkhē, merged inhaled *ŝ* with *s*, but kept the sniff *ĥ* as the smell evidential. Its speakers took up the Hirkhē reversal game for teasing, though not for opposites.
+- **Branch 17.3** (about 5.3 million, around 11°N 72°W) moved into rainforest. Its smell vocabulary grew further, with dozens of words for rot, flowers and wet bark.
+- **Branch 17.6** (about 3.8 million, around 14°N 90°W) lives among the human farmers of Family 8. Many of its speakers are bilingual, and in their Hunkhē speech the evidential prefixes have become optional, used only for emphasis.
+- **Branch 17.11** (335 speakers, around 4°S 68°W) is the last relic on a dry coast. It keeps the old greeting by smell, now also offered to the human fishers around it, who answer in their own language.

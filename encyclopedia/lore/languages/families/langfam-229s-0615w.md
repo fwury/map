@@ -42,3 +42,254 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (37 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (18 % of its borders), Family 127 (Talin) (15 % of its borders), Family 91 (Hirkhē 3) (12 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (10 % of its borders), [[langfam-419s-0574w|Family 33 (Hirkhē 2)]] (4 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was never spoken. The [[yappakhkhe]] have four arms, and their languages are signed with both pairs of hands, with clicks made in the throat as a kind of punctuation. No sign language leaves the traces a spoken one does, so the reconstruction rests on comparing the living sign languages of the canyons, on old carved and woven records of signs, and on signs borrowed long ago by neighbouring peoples. It is thinner than any spoken reconstruction, and uncertain forms are marked with a question mark. Reconstructed signs are marked with an asterisk, as spoken forms are.
+
+| | |
+|---|---|
+| Signed | 9,000 years ago or more, around 23°S 61°W |
+| Homeland | canyon and cliff country of basalt and lava rivers, with grassland, cold desert and patches of broadleaf forest on the plateaus; terrace farming, some herding, silk work |
+| Typology | four-handed sign language; space used for reference; two simultaneous streams; throat clicks as prosody |
+| Signature | two streams at once: the upper hands carry the content, the lower hands carry comment, source and feeling |
+| Neighbours then | the [[talin]] of the rocky uplands (Family 127), and [[hirkhe]] of the desert speaking older Hirkhē languages, among them Family 91 (Hirkhē 3) |
+
+### The body that signs
+
+Yappakhkhē have two long upper arms and two shorter, finer lower arms, each ending in a five-fingered hand. Their six small eyes, in two rows, give them a wide field of view, so a signer can watch both their own pairs of hands and the person they are signing to without turning the head. Their plated faces move little. Human sign languages use the face for much of their grammar; Yappakhkhē sign uses the second pair of hands instead.
+
+### Transcription
+
+Scholars write each sign as a short syllable, so that signs can be read aloud and listed like words. The convention is:
+- the **consonant** at the start is the handshape;
+- the **vowel** is the location;
+- the **consonant** at the end, if any, is the movement.
+
+A doubled first letter means both hands of the pair make the same shape. Signs of the **lower** pair are written with a degree sign in front: \**°po*. Throat clicks are written *ǃ*.
+
+**Handshapes of the upper pair.** Twelve:
+
+| Letter | Handshape |
+|---|---|
+| *t* | flat hand, fingers together |
+| *s* | spread hand, all five fingers fanned |
+| *k* | fist |
+| *p* | one finger pointing |
+| *v* | two fingers out |
+| *f* | three fingers out |
+| *h* | edge: the flat hand turned on its side |
+| *g* | bent hand, fingers bent flat at the knuckles |
+| *r* | claw: all fingers curled |
+| *n* | cupped hand |
+| *m* | pinch: thumb and one finger touching |
+| *l* | thread: all fingertips drawn together to a point, as when drawing silk |
+
+**Locations.** Five, set at heights in front of the body:
+
+| Letter | Location |
+|---|---|
+| *i* | above the head |
+| *e* | at the head and eyes |
+| *a* | at the chest, the neutral place |
+| *u* | low, at the belly |
+| *o* | far forward, at arm's length |
+
+**Movements.** Eight:
+
+| Letter | Movement |
+|---|---|
+| none | hold still |
+| *k* | tap, touch once |
+| *r* | straight, outward or down |
+| *l* | arc |
+| *n* | circle |
+| *s* | twist of the wrist |
+| *x* | flick open |
+| *y* | spin, the rolling motion of drawing silk |
+
+So \**sin* (sun) is the spread hand, above the head, circling; \**ttol* (bridge) is both flat hands, far forward, in an arc.
+
+**The lower pair.** The lower hands are smaller and work close to the body. They have six handshapes (*t k p m l n*), three locations (*a* chest, *u* belly, *o* forward of the lower body) and the same movements.
+
+**Clicks.** Yappakhkhē make sharp clicks deep in the throat. They carry no words, but they mark the shape of what is signed:
+- *ǃ*, one click: the end of a statement;
+- *ǃǃ*, two clicks: emphasis on the sign just made;
+- *ǃ~*, a rolled click: a question or doubt;
+- a slow run of clicks: hesitation, "let me think".
+
+### Space
+
+The signer sets people and things at places in the space in front of them, called loci, and then refers to them by those places. In the transcription a locus is shown after the sign: *·L* (left), *·R* (right), *·H* (high), *·F* (far). A point to a locus is a pronoun: \**p·L* "him, her, it (the one on the left)". Verbs of giving, telling and going move from one locus to another, so their movement shows who did what to whom: \**nor·R→L* "the one on the right gives to the one on the left".
+
+Number is shown with the hands: a point with one hand is one person; with both hands of a pair, two; a sweep across a locus, many.
+
+A hand can also be left behind as a marker. While the upper hands go on signing, a lower hand can hold a point at a locus, \**°pu·L*, to keep a person "on stage" through a long story. With four hands, a signer can hold up to three such markers at once.
+
+**Classifiers.** Many verbs are made by moving a handshape that stands for a kind of thing. The proto-language had at least seven: *p* an upright person, *v* legs walking, *r* an animal on four legs, *t* a flat thing (a ledge, a bridge deck), *l* a thread or cable, *k* a stone or solid lump, *n* a container. To show a herd beast crossing a bridge, the signer holds *t* as the bridge and walks *r* across it.
+
+### The two streams
+
+The upper hands carry the **content**: the events, the people, what happened. The lower hands carry, at the same time, the **comment**: how the signer knows it, how they feel about it, and what they mean by it. The comment usually lasts the whole clause, held or repeated while the upper hands sign.
+
+| Lower sign | Meaning | Type |
+|---|---|---|
+| \**°po* | I saw it myself | source |
+| \**°lo* | I felt it on the line: through a silk line or cable | source |
+| \**°ma* | I was told | source |
+| \**°ku* | I reckon so, I infer it | source |
+| \**°ta* | calm, no feeling to add | feeling |
+| \**°tal* | glad | feeling |
+| \**°kak* | angry | feeling |
+| \**°nun* | grieving | feeling |
+| \**°kos* | wary, uneasy | feeling |
+| \**°mox* | not meant seriously; irony, teasing | stance |
+| \**°no* | I am asking you | stance |
+| \**°pu* | (holding a locus) this is still about them | discourse |
+
+The "felt on the line" source belongs to the Yappakhkhē alone. Their towns hang on silk cables across the canyons, and lines are strung across paths and ledges. A Yappakhkhē resting a lower hand on a line feels its tremor and knows that someone is crossing a bridge or climbing a cable far away. News known this way has its own evidential.
+
+### Numbers
+
+Counting is in twenties: four hands of five fingers. The units 1–5 are counted on the right upper hand, 6–10 on the left upper hand, 11–15 on the right lower hand and 16–19 on the left lower hand. Twenty is all four hands flicked open, \**ssax*, "a whole one". It is related to \**ssa*, the Yappakhkhē themselves: twenty is "one person". Four hundred is \**ssan*, all four hands circling.
+
+| Value | Sign | Literally |
+|---|---|---|
+| 1 | \**pa* | one finger |
+| 2 | \**va* | two fingers |
+| 3 | \**fa* | three fingers |
+| 4 | \**ha* | four fingers, thumb folded |
+| 5 | \**sa* | spread hand |
+| 20 | \**ssax* | a whole one |
+| 400 | \**ssan* | a whole one of whole ones |
+
+### Order
+
+The upper stream sets the scene first and the event last: place, then people (each set at a locus), then the object, then the verb. Each upper clause ends with a click. The lower stream starts with or just before the clause and is held until the click.
+
+### Examples
+
+| Upper hands | Lower hands | Gloss | Translation |
+|---|---|---|---|
+| \**ror·L vor·L→ ǃ* | \**°po* | beast(left) go(from-left) ǃ / SEEN | The herd beast went off (I saw it). |
+| \**ror·L vor·L→ ǃ* | \**°ma* | beast(left) go(from-left) ǃ / TOLD | The herd beast went off, I'm told. |
+| \**kek·R van·L mok nor·R→L ǃ* | \**°tal* | father(right) sister(left) seed give(right-to-left) ǃ / GLAD | Father gave my sister the seed (and I'm glad). |
+| \**ttol gal ǃǃ* | \**°mox* | bridge build ǃǃ / NOT.MEANT | Oh, they *built* a bridge! (meaning: what a botch) |
+| \**hul·F nux ǃ~* | \**°pu·F °no* | river(far) water ǃ~ / HOLD(far) ASK | Is there water at the river over there? |
+
+### Speech and use
+
+**Answering while being signed to.** Because the lower hands are free while the upper hands talk, a listener comments with their lower hands during the other's turn: \**°tal* (glad), \**°kos* (uneasy), a nod-like tap. This overlap is polite. A listener whose lower hands stay still is thought cold or hostile. A speaker's upper hands are never interrupted, though: to take a turn, the listener raises their upper hands only after the speaker's closing click and lowered arms.
+
+**Not contradicting oneself.** When the two streams disagree, as when the upper hands praise and the lower hands sign \**°mox*, the signer is joking. Among Yappakhkhē this is harmless, since everyone sees both. Using contradicting streams with someone who cannot read the lower hands is deceit, and is treated as lying.
+
+**Gaze.** Yappakhkhē watch the hands, not the eyes. To fix all six eyes on someone's face while signing is a threat. Their neighbours the Talin can freeze a person by holding their gaze, and the canyon peoples share a deep wariness of eye contact.
+
+**Kin terms.** The kinship system is of the type anthropologists call Iroquois, as in the neighbouring Hirkhē family [[langfam-022s-0566w|Family 16]]. The kin signs are built on a plan: the handshape gives the relation, the location gives the generation (head for the elder generation, chest for one's own, belly for the younger), and the movement gives the sex (tap for male, circle for female).
+
+| Handshape | Relation | Elder (head) | Own (chest) | Younger (belly) |
+|---|---|---|---|---|
+| *k* fist | parent line | \**kek* father, father's brother; \**ken* mother, mother's sister | | |
+| *v* two fingers | sibling | | \**vak* brother; \**van* sister (and parallel cousins) | |
+| *n* cup | child | | | \**nuk* son; \**nun* daughter (and a same-sex sibling's child) |
+| *m* pinch | cross relative | \**mek* mother's brother; \**men* father's sister | \**mak*, \**man* cross-cousins | \**muk*, \**mun* a cross-sibling's child |
+
+**Interpreters and the silent lingua franca.** Yappakhkhē can barely speak the languages of other peoples, and others cannot make the clicks or use four hands. But the upper stream alone is a complete language, made with two hands, and it is easy to learn. Long before the proto-language broke up, a two-handed form of the upper stream served as a trade language across the canyon country. Hirkhē, humans, Hunkhē and others use descendants of it today. Outsiders replace the lower stream with nods and the face.
+
+Yappakhkhē who interpret between peoples follow a strict rule: while they translate, their lower hands hold only \**°ma*, "I was told", for the whole exchange. An interpreter who lets a feeling into the lower stream is adding their own words, and loses the trust of both sides. Some of the very few outsiders who can read the crest-patterns of the Talin are Yappakhkhē interpreters.
+
+**Across the canyon and in the dark.** Across a canyon, signers enlarge every sign, using the full reach of the upper arms, so they can be read from the far wall. In the dark, signs cannot be seen, and the Yappakhkhē fall back on clicks: a small fixed set of click patterns, echoing off the canyon walls, means "come", "danger", "all is well" and a few other things.
+
+### Vocabulary
+
+The vocabulary is that of canyon farmers, herders and silk-workers. It has signs for cliffs, cables, bridges, basalt and silk, and none for the sea.
+
+| Sign | Meaning | How it is made, and notes |
+|---|---|---|
+| \**ssa* | a Yappakhkhē, "one of us" | All four hands spread at the chest. Outsiders cannot sign it |
+| \**pal* | person, of any kind | Point arcs at the chest |
+| \**tal* | human | Flat hand arcs at the chest: "smooth-skinned" |
+| \**hes* | Hirkhē | Edge hand twists at the head: "fanning off heat" |
+| \**gel* | Hunkhē | Bent hand arcs forward from the face: the muzzle |
+| \**ve* | Talin | Two fingers held at the eyes: "the stare" |
+| \**kek* | father, father's brother | See *Kin terms* |
+| \**ken* | mother, mother's sister | |
+| \**mek* | mother's brother | |
+| \**men* | father's sister | |
+| \**vak* | brother | |
+| \**van* | sister | |
+| \**mak* | male cross-cousin | |
+| \**man* | female cross-cousin | |
+| \**nuk* | son | |
+| \**nun* | daughter | |
+| \**kik* | grandfather | Fist above the head, tap |
+| \**kin* | grandmother | Fist above the head, circle |
+| \**mmal* | spouse | Two pinches meet in an arc |
+| \**pe* | eye | Point held at the eye rows |
+| \**ta* | hand | |
+| \**luy* | silk | Thread hand spins at the belly: drawing silk from the lower wrist |
+| \**lay* | spin silk | |
+| \**lor* | thread, cable | |
+| \**llas* | weave | |
+| \**tton* | cloth | |
+| \**ttol* | bridge | |
+| \**gga* | house | Two bent hands: a roof |
+| \**gal* | make, build | |
+| \**hhur* | canyon | Two edge hands at the belly, moving outward: the walls |
+| \**hir* | cliff | |
+| \**hul* | river | Edge hand arcs low: winding |
+| \**nux* | water | Cup flicks open: spilling |
+| \**fir* | rain | Three fingers move down from above |
+| \**hol* | wind | |
+| \**ko* | stone | |
+| \**kun* | basalt, lava-rock | Fist circles low: heavy, once molten |
+| \**six* | fire | |
+| \**sin* | sun | |
+| \**nin* | the great moon; a month | Cup circles above |
+| \**min* | the small moon | Pinch circles above: the small one |
+| \**ti* | sky | |
+| \**tte* | night | Both flat hands cover the eyes |
+| \**ttex* | day | Both flat hands open from the eyes |
+| \**ssik* | frost | ? |
+| \**vir* | tree | |
+| \**fu* | grass | |
+| \**tto* | plain, open land | |
+| \**tta* | field, terrace | |
+| \**mu* | grain | |
+| \**mok* | seed | |
+| \**nnu* | pot, bowl | |
+| \**ror* | herd beast | Claw walks forward: four legs |
+| \**ssi* | the gods, the powers above | ? |
+| \**pis* | ghost | |
+| \**fel* | luck | ? |
+| \**sel* | see | Spread hand arcs out from the eyes: six eyes looking |
+| \**ke* | know | |
+| \**pax* | tell, say | Point flicks open from the chest, where the clicks are made |
+| \**nor* | give | Moves between loci |
+| \**nok* | take | |
+| \**vor* | go | Moves between loci |
+| \**vok* | come | |
+| \**rir* | climb | Claw moves up |
+| \**kka* | carry | |
+| \**mes* | eat | |
+| \**nes* | drink | |
+| \**ttes* | sleep | |
+| \**pux* | die | Point at the belly flicks open: the person spills out |
+| \**fak* | count | |
+| \**tix* | white | |
+| \**tun* | black | |
+| \**sax* | red and yellow, "warm" | |
+| \**fo* | green | |
+| \**to* | blue | |
+
+**Five colours.** The colour signs are unusual. Red and yellow share one sign, "warm", while green and blue have separate signs. On Earth, languages almost always split red from yellow before they split green from blue. Scholars link the Yappakhkhē order to their eyes and to their dyeing: their silk is coloured mainly with plant dyes in many greens and blues.
+
+**Borrowed signs.** Sign languages borrow by copying a sign's look, not its sound. The proto-language has signs for neighbouring peoples (above) and a few for desert things learned from the Hirkhē, such as \**hhes*? (salt pan, two edge hands twisting: "heat-flat"). Its own signs travelled further: the two-handed trade form gave signs to every family around it.
+
+### In the daughters
+
+- **Branch 43.1** (about 2.6 million users, around 20°S 60°W) holds the canyon heartland. Its sign languages are the base of the canyon trade sign used by the Hirkhē of [[langfam-022s-0566w|Family 16]] (Branch 16.3) and the human herders of [[langfam-408s-0497w|Family 13]].
+- **Branch 43.2** (about 640,000, around 26°S 55°W), on high steppe and taiga, lives beside Branch 33.6 of [[langfam-419s-0574w|Family 33 (Hirkhē 2)]]. Hirkhē caravans there sign in Yappakhkhē on moonlit nights, and the branch took several Hirkhē night words as signs.
+- **Branch 43.3** (about 490,000, around 28°S 63°W), in cold desert and alpine meadow, has the largest lower stream: over twenty sources of knowledge, including "seen by another Yappakhkhē whose hands I saw".
+- **Branch 43.5** (about 68,000, around 20°S 58°W) lives in basalt and lava-river country beside the Talin, and has a set of signs for the colours and movements of Talin crests.
+- **Branches 43.6 and 43.7** (about 1,600 and 400) live on high ice above 3,000 m. Signing in heavy mittens, they have lost most finger-based handshapes, and the clicks have grown into a fuller system that carries some words.

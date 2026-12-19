@@ -44,3 +44,304 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-419s-0574w|Family 33 (Hirkhē 2)]] (33 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (19 % of its borders), Family 64 (Hunkhē 2) (12 % of its borders), [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (8 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (8 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (7 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young, and its daughters are still close, so much of the proto-language can be read almost directly from them. The herding branches of the far south and the high valleys changed least. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 4,350 years ago, around 41°S 50°W |
+| Homeland | forest-steppe and open grassland between broadleaf woods; herding of cattle, sheep and horses, with a little grain on the wood edges |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; postpositions; rounding harmony |
+| Signature | four herders' evidentials: seen, traced from tracks, smelled, and reported |
+| Neighbours then | the [[hirkhe]] of [[langfam-419s-0574w|Family 33 (Hirkhē 2)]] in the cold desert to the west, the [[hunkhe]] of Family 64 (Hunkhē 2) on the grasslands, and [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] to the east |
+
+### Sounds
+
+**Consonants.** About 20. Stops come in a voiceless and a voiced series. There are no uvulars and no aspirates.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Affricate | | \**ts* | \**ch* | | |
+| Fricative | | \**s*, \**z* | \**sh* | \**kh* | \**h* |
+| Nasal | \**m* | \**n* | | \**ng* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**j* | | |
+
+*ch* is /tʃ/, *sh* /ʃ/, *kh* /x/, *ng* /ŋ/ and *j* /j/. *ng* can begin a word.
+
+The voiced stops and *z* lose their voice at the end of a word. A root like \**tsøkøb-* (hoof) is said \**tsøkøp* on its own but keeps its *b* before a vowel: \**tsøkøbøn* (the hoof, as object). Nouns are cited below in their bare form.
+
+**Vowels.** Six, in three pairs. Each unrounded vowel has a rounded partner:
+
+| | Unrounded | Rounded |
+|---|---|---|
+| High | *i* | *y* |
+| Mid | *e* | *ø* |
+| Low | *a* | *o* |
+
+*y* is the vowel of German *über* and *ø* that of German *schön*. There is no *u*: the rounded partner of *i* is the front *y*, not a back vowel.
+
+**Rounding harmony.** All the vowels of a word are either unrounded (*i e a*) or rounded (*y ø o*). Front and back vowels mix freely, so \**kelat* (horse) and \**tøløn* (river) are both good words, but \**kelot* is impossible. Suffixes copy the rounding of the root. In the tables, a capital letter stands for a vowel that changes: *I* (*i* or *y*), *E* (*e* or *ø*), *A* (*a* or *o*). So the plural \**-nAz* is \**-naz* in \**kelatnaz* (horses) but \**-noz* in \**tølønnoz* (rivers).
+
+Most rounding systems on Earth ride on top of front–back harmony. Here rounding is the only thing that harmonizes, which is rare.
+
+**Syllables and stress.** Syllables are CV or CVC. Two consonants meet only across a syllable boundary, and never more than two. A suffix vowel written *I* appears only after a consonant: \**tøn-khy-ng* (I saw), not \**tønkhyyng*. Stress falls on the first syllable.
+
+### Nouns
+
+Nouns take a plural suffix and then a case suffix. Number is optional when a numeral or the context shows it: \**shøk kelat* (two horse) is the normal way to say "two horses".
+
+| Case | Suffix | After an unrounded root | After a rounded root |
+|---|---|---|---|
+| Nominative | none | \**kelat* horse | \**tsøkøp* hoof |
+| Accusative | \**-En* | \**kelaten* | \**tsøkøbøn* |
+| Genitive | \**-Ir* | \**kelatir* | \**tsøkøbyr* |
+| Dative | \**-khA* | \**kelatkha* | \**tsøkøpkho* |
+| Locative | \**-sE* | \**kelatse* | \**tsøkøpsø* |
+| Ablative | \**-tIm* | \**kelattim* | \**tsøkøptym* |
+| Comitative | \**-bAt* | \**kelatbat* | \**tsøkøpbot* |
+
+The accusative marks only a definite object, one the hearer can identify. An indefinite object stays bare: \**chepek kham-* "eat a sheep", but \**chepeken kham-* "eat the sheep". Postpositions follow a noun in the genitive: \**otosyr søn* (inside the tent).
+
+### Verbs
+
+The verb comes last and is built from suffixes in a fixed order:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Voice | causative \**-gAr-*, reciprocal \**-Ish-* |
+| Negation | \**-pE-* |
+| Tense | none (non-past), \**-khI-* (past), \**-nAl-* (future) |
+| Person | none (3rd singular), \**-Ing* (1st singular), \**-Is* (2nd singular); then \**-kIt* for a dual subject or \**-nAz* for a plural one |
+| Evidential | none, \**-mE*, \**-shIk*, \**-hEr*, \**-zAn* (see below) |
+
+A long verb shows harmony running through every suffix. From the rounded root \**sør-* (drive the herd): \**sørnolyngkyt* "we two will drive (the herd)", from *sør-nol-yng-kyt*.
+
+**The herders' evidentials.** An evidential is a marker that says how the speaker knows what they are saying. Every statement about an event the speaker did not take part in must carry one of four:
+
+| Evidential | Suffix | Meaning | Example |
+|---|---|---|---|
+| Seen | \**-mE* | I saw it myself | \**sarkhime* he went (I saw him go) |
+| Traced | \**-shIk* | I read it from tracks, dung, broken grass, a trampled fold | \**sarkhishik* he went (his tracks show it) |
+| Smelled | \**-hEr* | I smelled it | \**sarkhiher* he went (his smell is on the trail) |
+| Reported | \**-zAn* | someone told me | \**sarkhizan* he went, they say |
+
+A statement with no evidential is about the speaker's own deeds and feelings, or about what everyone knows: \**sarkhing* (I went), \**chepek tsøp kham* "sheep eat grass". With a first-person subject an evidential shows that the speaker did something without knowing it at the time: \**chepeken teshkhingshik* "I lost a sheep, I see from the tracks", said by a herder who finds a gap in the herd.
+
+The traced evidential grew from the verb \**iz-* (follow tracks) and the noun \**izik* (track). The smelled evidential was borrowed: it comes from a word for scent in the language of the Hunkhē of Family 64, whose trackers the herders hired to find strayed animals. At first \**-hEr* probably meant "a Hunkhē smelled it". By the time of the proto-language a human could use it for anything they had smelled themselves: smoke on the wind, a wolf near the fold, milk gone sour.
+
+When a speaker knows something in two ways, they use the stronger. The order of strength is **seen, smelled, traced, reported**. This ranking is the opposite of the Hunkhē one in [[langfam-056n-0619w|Family 17]], where smell outranks sight.
+
+### Pronouns
+
+Pronouns have three numbers: singular, dual (exactly two) and plural. The dual and plural are built with the same suffixes as the verb's person endings.
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st | \**ngen* | \**ngenkit* | \**ngennaz* |
+| 2nd | \**sir* | \**sirkit* | \**sirnaz* |
+| 3rd | \**ølø* | \**øløkyt* | \**ølønoz* |
+
+Pronouns take the case suffixes: \**ngenen* (me), \**sirir* (your), \**ølør* (his, her).
+
+### Numbers
+
+Counting is decimal. Tens are made by putting the unit before \**chøn* (ten): \**shøk chøn* (twenty), \**irim chøn* (thirty). Eleven is \**chøn jit*, "ten (and) one".
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives, numerals and relative clauses come before the noun. Postpositions come after it. Questions add the particle \**ej* at the end; particles do not take part in harmony.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ngen kelaten tønkhyng.* | I horse-ACC see-PST-1SG | I saw the horse. (my own experience: no evidential) |
+| \**Kelat chalaktim sarkhishik.* | horse fold-ABL go-PST-TRACED | The horse has left the fold (its tracks show it). |
+| \**Bøløk chepeken khamkhiher.* | wolf sheep-ACC eat-PST-SMELLED | A wolf has eaten the sheep (I can smell it). |
+| \**Sheret sørønøn sørkhyzon.* | herd-master herd-ACC drive-PST-REPORTED | The herd-master drove the herd away, they say. |
+| \**Shøk kelat jalatse halkitme.* | two horse pasture-LOC be-DU-SEEN | Two horses are in the pasture (I see them). |
+| \**Ngenkit sørønøn jalatkha sørnolyngkyt.* | we.DU herd-ACC pasture-DAT drive-FUT-1-DU | We two will drive the herd to the pasture. |
+
+### Speech and use
+
+**Asking after the herds.** Two people who meet ask first about each other's animals, never about each other: \**Sirir sørøn tolos ej?* "Is your herd fat?" The answer must not be a plain yes. A herder who boasts invites envy, and envy is believed to fall on the animals as the "envy-glance", \**ninik*. So the reply always names a small flaw: \**Tolos. Jit kirik lepet.* "Fat. One lamb is thin." The visitor then answers with a blessing on the thin lamb, and only after that may they talk of other things.
+
+**Not counting aloud.** The herd's size is never spoken. A herder counts by moving pebbles from one pouch to another. Asked how many animals they have, they say \**sørøn dønør* "the herd is whole". Numbers above ten were used for grain, days and gifts, but not for living animals.
+
+**Evidential honesty.** The four evidentials are a matter of law as well as grammar. A speaker who says \**-mE* (seen) about something they only heard is not mistaken but lying, and in a dispute over strayed or stolen animals this is a grave offence. A tracker's \**-shIk* is accepted as evidence. A plain report in \**-zAn* commits the speaker to nothing, so gossip is always told in the reported form, and a speaker who drops the \**-zAn* from a rumour is taken to vouch for it.
+
+**Kin terms.** The kinship system is of the type anthropologists call Omaha. Descent runs through the father, and the mother's brother's line is named as if generations did not matter: the mother's brother's son is another "mother's brother", and his daughter is another "mother". People address relatives by these terms, not by name. A younger person never says an elder's name.
+
+| Term | Covers |
+|---|---|
+| \**øtøs* | father, father's brother |
+| \**enek* | mother, mother's sister, mother's brother's daughter (and her daughter, down the line) |
+| \**tagar* | mother's brother, mother's brother's son (and his son, down the line) |
+| \**sirin* | father's sister |
+| \**gøzøk* | elder sibling; the elder children of the father's brother and mother's sister |
+| \**mirik* | younger sibling; likewise |
+| \**chøløk* | a sister's child, and (for a man) the father's sister's child |
+| \**pisek* | child; a brother's child |
+
+**Talking to a father-in-law.** A man does not speak directly to his wife's father, nor the father-in-law to him. When they must talk, each addresses the herd dog or the hearth, and puts everything in the reported evidential: \**Kirem tselkhizan...* "The son-in-law has said, so they say, ..." The grammar of hearsay is used for a face-to-face conversation, so that neither has spoken to the other.
+
+### Vocabulary
+
+The vocabulary is that of herders on the grassland edge, with woods nearby and a desert to the west. It has words for snow, frost, wolves and felt tents, and a large set of herd words. It has no inherited words for the sea, palms or camels: the camel word was borrowed from the Hirkhē.
+
+**Colours by the coat.** The proto-language had no abstract colour words. Colours were named by the coats of horses and cattle, and everything else was compared to a coat: a flower or a sunset was "bay", the sky was "blue-roan".
+
+| Proto-form | Coat | Also used for |
+|---|---|---|
+| \**chøkør* | dun: yellow-grey with a dark stripe down the back | dry grass, sand, dawn |
+| \**zerek* | bay: red-brown with black legs and mane | blood, fire, autumn leaves |
+| \**tsømør* | black | night, soot, crows |
+| \**ølyk* | white or very pale grey | snow, milk, the full moon |
+| \**kiris* | roan: dark and white hairs mixed | dusk, ash, a cloudy sky |
+| \**seber* | blue-roan: black and white hairs giving a blue cast | the clear sky, far hills, water |
+| \**tsøbyn* | piebald: large patches | dappled shade, lichen on rock |
+
+Nouns are cited in their bare form; verbs as roots.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**aret* | person | |
+| \**tsemir* | man | |
+| \**ølyn* | woman | |
+| \**pisek* | child | |
+| \**øtøs* | father | Omaha type, see above |
+| \**enek* | mother | |
+| \**tagar* | mother's brother | |
+| \**sirin* | father's sister | |
+| \**gøzøk* | elder sibling | |
+| \**mirik* | younger sibling | |
+| \**chøløk* | sister's child | |
+| \**ørøn* | grandparent | |
+| \**kirem* | spouse; son-in-law | |
+| \**sheret* | herd-master, chief | "the counter", from \**sher-* (count) |
+| \**jøløt* | guest | |
+| \**tøgøs* | head | |
+| \**tsik* | eye | |
+| \**ølym* | ear | |
+| \**byrøt* | nose | |
+| \**halim* | hand | |
+| \**tøp* | foot | Stem \**tøb-* |
+| \**seng* | bone | |
+| \**ratsen* | blood | |
+| \**ørøk* | heart | |
+| \**ishen* | breath | |
+| \**dalim* | tongue | |
+| \**chøm* | hair | |
+| \**erit* | open steppe | |
+| \**tsøp* | grass | |
+| \**pakan* | tree | |
+| \**mirak* | wood, forest | |
+| \**selik* | willow | |
+| \**shem* | water | |
+| \**tøløn* | river | |
+| \**zegen* | spring, well | |
+| \**kør* | pond, lake | |
+| \**jaras* | rain | |
+| \**bøs* | snow | |
+| \**chirik* | frost | |
+| \**hosor* | wind | |
+| \**ken* | sky | |
+| \**pølyk* | cloud | |
+| \**teren* | sun | |
+| \**øngør* | mare; the great moon; a month | The great moon is "the mare" |
+| \**tsitsik* | foal; the small moon | The small moon is "the foal" that runs beside her |
+| \**sarin* | day | |
+| \**khølyk* | night | |
+| \**biret* | year | |
+| \**zymøs* | winter | |
+| \**adar* | summer | |
+| \**kerip* | stone | |
+| \**dalas* | earth, soil | |
+| \**sølyn* | hill | |
+| \**shør* | salt | |
+| \**ret* | fire | |
+| \**hølyn* | smoke | |
+| \**mørøk* | cow | |
+| \**bøgøn* | bull | |
+| \**chepek* | sheep | |
+| \**kirik* | lamb | |
+| \**kelat* | horse | |
+| \**haper* | dog | |
+| \**bøløk* | wolf | |
+| \**sørøn* | herd | From \**sør-* (drive) |
+| \**jalat* | pasture | From \**jal-* (graze) |
+| \**chalak* | fold, pen | |
+| \**sødøm* | milk | From \**sød-* (to milk) |
+| \**pishek* | curd, cheese | |
+| \**jynyk* | wool | |
+| \**terek* | hide | |
+| \**otos* | felt tent | |
+| \**sepek* | dung (as fuel) | |
+| \**izik* | track, trace | Source of the traced evidential |
+| \**pirin* | grain | |
+| \**khøtør* | god | |
+| \**chølym* | ghost | |
+| \**tizen* | blessing, good luck | |
+| \**ninik* | the envy-glance | See *Speech and use* |
+| \**tolos* | fat | |
+| \**lepet* | thin | |
+| \**dønør* | whole | |
+| \**hal-* | be | |
+| \**sar-* | go | |
+| \**dib-* | come | |
+| \**tøn-* | see | |
+| \**kesh-* | hear | |
+| \**marit-* | know | |
+| \**tsel-* | say | |
+| \**kham-* | eat | |
+| \**zib-* | drink | |
+| \**nøk-* | give | |
+| \**hob-* | take | |
+| \**iz-* | follow tracks | |
+| \**sør-* | drive (animals) | |
+| \**jal-* | graze | |
+| \**sød-* | milk | |
+| \**tesh-* | lose | |
+| \**økh-* | find | |
+| \**khedir-* | raid (for cattle) | |
+| \**sher-* | count | |
+| \**teneg-* | live | |
+| \**tsøm-* | die | |
+| \**ngøl-* | sleep | |
+| \**ilez-* | sing | |
+| \**jit* | one | |
+| \**shøk* | two | |
+| \**irim* | three | |
+| \**nekh* | four | |
+| \**sabar* | five | |
+| \**khøsyt* | six | |
+| \**detik* | seven | |
+| \**mølyn* | eight | |
+| \**sengir* | nine | |
+| \**chøn* | ten | |
+| \**zøbøl* | hundred | |
+
+**Loans from the Hunkhē.** From the Hunkhē of Family 64 came the smelled evidential and a handful of smell words. The Hunkhē make no lip sounds, and none of these loans has one:
+- \**høs-* (smell, sniff);
+- \**sanir* (the smell of fear);
+- \**tsing* (the smell of rain on dust).
+
+**Loans from the Hirkhē.** From the Hirkhē of Family 33 came words for the desert trade. Their uvular *ġ* became *k*, and final clusters were broken up:
+- \**barak* (camel), from \**barġ*;
+- \**wakash* (caravan), from \**wakâsh*;
+- \**tiles* (gypsum, white clay), from \**tilz*.
+
+### In the daughters
+
+- **Branch 13.1** (about 42 million speakers, around 22°S 39°W) moved north into farmland and the edge of the cold desert. It lost the dual except in pronouns. The smelled evidential faded to a trackers' word, and \**-hEr* survives mainly in the phrase "it smells of trouble". Centuries of contact with Branch 33.1 of the Hirkhē 2 family gave it many Hirkhē words for oases, wells and salt.
+- **Branch 13.2** (about 8.6 million, around 53°S 67°W) lost rounding harmony: *y* and *ø* unrounded to *i* and *e*, leaving five vowels. Its coat words became ordinary colour words, so \**zerek* (bay) is now simply "red".
+- **Branch 13.3** (about 7.4 million, around 31°S 66°W), in high taiga and scrub, borders the Yappakhkhē. Many of its speakers use the canyon sign language (see [[langfam-229s-0615w|Family 43]]) for trade, and its evidentials picked up a fifth form, "shown by hand", for news passed on in sign.
+- **Branch 13.5** (about 530,000, around 63°S 27°W) herds on cold steppe and tundra coast. It is the most conservative branch: it keeps all four evidentials, the duals and the taboo on counting the herd, and it has built dozens of new words for snow, ice and herd animals by age and coat.
+- **Branches 13.8 and 13.9** (about 29,000 and 5,000) are small herding and foraging groups among the glaciers around 41–44°S 72°W. They coined their ice words from \**bøs* (snow) and \**kerip* (stone): "stone-snow" for glacier ice.
+- The family is also spoken by about 112,000 Hirkhē and 5,000 Hunkhē living among its human speakers. Their varieties keep the smelled evidential in full use.

@@ -45,3 +45,267 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (75 % of its borders), Family 64 (Hunkhē 2) (22 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (2 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (0 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic of languages, and its proto-language is at least 9,000 years old. Its daughters have had a long time to drift apart, so the reconstruction is thinner and less certain than for the young families. The roots and the patterns that build words from them are well established. Many single words are not, and forms that rest on only one or two branches are marked with a question mark. Reconstructed forms are marked with an asterisk.
+
+The speakers were [[hirkhe]] of the cold desert. Hirkhē live long, so their language changes slowly for its age.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 42°S 57°W |
+| Homeland | cold desert of gravel, salt pans and gypsum dunes, with steppe and thornscrub at the edges; caravans, goat and camel herding, and small irrigated oases |
+| Typology | root-and-pattern; nominative–accusative; subject–object–verb |
+| Signature | a day form and a night form of the language |
+| Neighbours then | the [[hunkhe]] of Family 64 (Hunkhē 2) on the grasslands; far to the north, beyond the desert, the [[yappakhkhe]] of the canyon country ([[langfam-229s-0615w|Family 43]]) |
+
+### Sounds
+
+**Consonants.** About 20, with two uvulars and no pharyngeals.
+
+| | Labial | Alveolar | Postalveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | | \**k*, \**g* | \**q* | |
+| Fricative | \**f* | \**s*, \**z* | \**sh* | | \**x*, \**ġ* | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid | | \**l*, \**r* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+*q* is a stop made at the back of the throat, further back than *k*. *x* is the rasping fricative of German *Bach* made at the same place, and *ġ* is its voiced partner, the French *r*.
+
+**Vowels.** Four: *i e a u*, each short or long. Long vowels are written with a circumflex: *â, î, û, ê*. Length is mostly grammatical: it belongs to the patterns, not the roots.
+
+**Syllables.** CV, CVC and CV̂ (long), with a final pair of consonants allowed at the end of a word (\**dagn*, water).
+
+### Roots and patterns
+
+Most words are built from a **root** of three consonants, which carries the core meaning, set into a **pattern** of vowels, which carries the grammar. This is the system of Arabic, Hebrew and Akkadian on Earth. Here it comes with verb-final order and no pharyngeal sounds, so it does not copy that package whole.
+
+From the root \**q-r-x* (cold, frost):
+
+| Pattern | Form | Meaning |
+|---|---|---|
+| CiCC | \**qirx* | frost |
+| CaCaC | \**qarax* | froze (completed) |
+| CiCâC | \**qirâx* | freezes, is freezing (ongoing) |
+| CaCCaC | \**qarrax* | made it freeze |
+| CaCîC | \**qarîx* | cold, frozen |
+| CâCiC | \**qârix* | one who freezes; a Hirkhē who leaves frost where they rest |
+| CuCûC | \**qurûx* | frosts (plural) |
+| CaCCân | \**qarxân* | a little frost; the rime on a sleeper's blanket |
+
+The agent noun \**qârix* records a Hirkhē trait. Hirkhē draw heat from the air around them in cold places, and a Hirkhē who sits still on a cold night is ringed with frost. "To make a frost-ring", \**qarrax*, is also the idiom for overstaying a welcome.
+
+The CaCCân pattern makes small things and offspring. It also builds the kin terms for cousins (see below).
+
+### Nouns
+
+Most nouns make their plural by changing the pattern, a "broken plural": \**yilq* (star), \**yulûq* (stars); \**dalk* (dune), \**dulûk* (dunes). Agent nouns double the middle consonant: \**hâbiq* (raider), \**hubbâq* (raiders).
+
+There are three cases: nominative with no ending, accusative \**-a* for a definite object, and genitive \**-i*. The possessor comes first: \**sâxiki barġ* (the guide's camel). Other relations use postpositions after the noun: \**hul* (in), \**dax* (from), \**tir* (to), \**qal* (with).
+
+### Verbs
+
+The verb comes last. Its pattern shows aspect (completed or ongoing) and voice; suffixes show the subject:
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**-i* | \**-ni* |
+| 2nd | \**-at* | \**-atu* |
+| 3rd | none | \**-u* |
+
+So \**dalax* (he went), \**dalaxi* (I went), \**dilâxu* (they are going).
+
+**Evidential particles.** An evidential says how the speaker knows a thing. A statement about others ends with one of two particles in the day form: \**ta* (witnessed) or \**gun* (reported). The night form adds a third (see below).
+
+### Pronouns
+
+Two numbers, singular and plural. The plural adds \**-ên*.
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ezi* | \**ezên* |
+| 2nd | \**qan* | \**qanên* |
+| 3rd | \**lu* | \**luwên* |
+
+### The night form
+
+Caravans in the cold desert travel by night. The pack animals suffer in the daytime glare of the salt pans, the stars give the way, and raiders cannot see the caravan. Sound carries far in the still cold air, and the Hirkhē believe the night belongs to the dead, the \**luqûs*, "listeners", who are drawn to loud voices and to names. So by night the caravans use a quiet form of the language.
+
+**No loud stops.** In the night form every stop and every voiced fricative becomes a voiceless fricative at the same place in the mouth. The speech is a murmur of hisses and breath:
+
+| Day sounds | Night sound |
+|---|---|
+| *p, b, f* | *f* |
+| *t, d, z, s* | *s* |
+| *k, g, h* | *h* |
+| *q, ġ, x* | *x* |
+
+The vowel patterns are untouched, so the grammar survives even where roots merge.
+
+**Fewer words.** Many roots fall together at night. The night form copes by having fewer words:
+- pronouns, the accusative and the verb "be" are dropped;
+- warnings and orders are reduced to fixed formulas;
+- numbers above ten are not spoken but tapped on the forearm of the person in front;
+- where a merger would be dangerous, a night word replaces the day word.
+
+The most famous case is the well. By day \**baxûl* (well) and \**paxûl* (pit, a fall) are different words. By night both become \**faxûl*, and a guide who said it could lead a camel into a pit. So at night the well is \**nihûl*, "the sweet place", a word made only of sounds the night form keeps.
+
+| Meaning | Day form | Night form |
+|---|---|---|
+| water | \**dagn* | \**sahn* |
+| camel | \**barġ* | \**farx* |
+| guide | \**sâxik* | \**sâxih* |
+| raiders | \**hubbâq* | \**huffâx* |
+| star | \**yilq* | \**yilx* |
+| I | \**ezi* | \**esi* (usually dropped) |
+| well | \**baxûl* | \**nihûl* "the sweet place" (regular \**faxûl* avoided) |
+| the dead | \**luqûs* | never said; \**shêmun* "the quiet ones" |
+
+**The heard evidential.** The night form turns \**ta* and \**gun* into \**sa* and \**hun* by the same rules, and adds a particle of its own: \**shu*, "heard in the dark". It is used for anything known only by sound at night: a stone rolling, a camel's grunt, a voice.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Sâxik burûġa daggan ta.* | guide camel.PL-ACC water.CAUS.PFV WIT | The guide watered the camels (I saw it). |
+| \**Ezi yulûqa xazapi.* | I star.PL-ACC see.PFV-1SG | I saw the stars. |
+| \**Hubbâq tawîf tir yamatu gun.* | raider.PL oasis to arrive.PFV-3PL REP | Raiders came to the oasis, they say. |
+| \**Dagn baxûl hul bawat ta.* | water well in be.PFV WIT | There is water in the well (I saw it). (day form) |
+| \**Sahn nihûl sa.* | water sweet.place WIT | Water at the well (I saw it). (night form of the same) |
+| \**Huffâx shu.* | raider.PL HEARD | Raiders: I heard them. (night form) |
+
+### Speech and use
+
+**Night etiquette.** Once the caravan sets out at dusk, only the guide, \**sâxik*, may speak first. Others speak when spoken to, or to pass a warning forward. Nobody is called by name: the listeners would learn it. People are named by their place in the line, "the third camel's man". Laughter, song and quarrels are forbidden. A reply is made by repeating the last word of the question, in a murmur. A warning with \**shu* outranks everything, and the whole caravan halts at once.
+
+**Dawn.** At first light the guide says \**Tagb yamat* "Day has come", in the loud day form, and the night form ends. The guide then calls every member of the caravan by name, aloud, to "take them back" from the listeners. Anyone whose name is left out is believed to be in danger until the next dawn.
+
+**Day manners.** By day the language is loud and full, and guests are greeted at length. The Hirkhē live to a hundred and twenty, and the oldest present speaks first in any gathering. The night form is never used indoors by day, except by someone grieving, who speaks in murmurs for a month after a death.
+
+**Kin terms.** The kinship system is of the type anthropologists call Sudanese, the most descriptive kind: every relative of the parents' generation and every cousin has a separate term, and none is called "father", "mother", "brother" or "sister" except the real ones. The CaCCân pattern ("child of") makes the four kinds of cousin straight from the four kinds of aunt and uncle:
+
+| Relative | Term | Their child |
+|---|---|---|
+| father's brother | \**tasib* | \**tasbân* |
+| father's sister | \**sirwa* | \**sirwân* |
+| mother's brother | \**gufan* | \**gufnân* |
+| mother's sister | \**nubal* | \**nublân* |
+
+Grandparents are described: \**dawaġ dawaġi* "father of father", \**lumay dawaġi* "mother of father".
+
+**Five colours.** The colour words are all stative adjectives in the CaCîC pattern, and each still shows its source: \**talîz* (white, from \**tilz*, gypsum), \**qashîm* (black, from \**qashm*, soot), \**zafîr* (red, from \**zafr*, blood), \**safîġ* (yellow, from \**sifġ*, sand) and \**xalîp* (green and blue, from \**xalp*, steppe grass). The night form uses none of them.
+
+### Vocabulary
+
+The vocabulary is that of caravaners and herders in a cold desert. It has words for frost, gypsum dunes, salt pans, wells, stars and pack loads. It has no inherited words for forest, rivers that flow all year, or the sea.
+
+Nouns are cited in the singular; verbs in the completed form (CaCaC), with the root in brackets where useful.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tamy* | person | Plural \**tumûy* |
+| \**xidn* | man | |
+| \**qaly* | woman | |
+| \**zalqân* | child | |
+| \**dawaġ* | father | Sudanese type |
+| \**lumay* | mother | |
+| \**kemis* | brother | |
+| \**lamir* | sister | |
+| \**rimq* | spouse | |
+| \**yâmit* | guest | "one who arrives" |
+| \**sâxik* | caravan guide | "one who keeps the path" |
+| \**hâbiq* | raider | |
+| \**qumd* | head | |
+| \**pisl* | eye | |
+| \**shanq* | ear | |
+| \**hulk* | mouth | |
+| \**xamt* | hand | |
+| \**sagp* | foot | |
+| \**laxd* | heart | |
+| \**zafr* | blood | |
+| \**qisht* | bone | |
+| \**nipq* | skin | |
+| \**hawx* | breath | |
+| \**hamz* | body-heat | A Hirkhē's own warmth |
+| \**qirx* | frost | |
+| \**sifġ* | sand | |
+| \**dalk* | dune | Plural \**dulûk* |
+| \**tilz* | gypsum | |
+| \**shikl* | salt | |
+| \**ġafl* | dust | ? |
+| \**kimt* | stone | |
+| \**tafn* | ground | |
+| \**dagn* | water | |
+| \**baxûl* | well | Night form \**nihûl* |
+| \**paxûl* | pit | |
+| \**tawîf* | oasis | |
+| \**qinz* | thornbush | |
+| \**xalp* | steppe grass | |
+| \**fasq* | wind | |
+| \**libâd* | sky | |
+| \**yilq* | star | Plural \**yulûq* |
+| \**hurp* | sun | |
+| \**darish* | the great moon; a month | "the lamp": the caravans' light |
+| \**zibâk* | the small moon | "the pebble" |
+| \**tagb* | day | |
+| \**xawsh* | night | |
+| \**barġ* | camel | Plural \**burûġ* |
+| \**maqr* | goat | |
+| \**miqrân* | kid | CaCCân pattern |
+| \**hadr* | dog | |
+| \**wakâsh* | caravan | |
+| \**pirt* | load | |
+| \**nashb* | tent | |
+| \**saxk* | path | |
+| \**luqs* | ghost, "listener" | Plural \**luqûs*; from \**laqas* |
+| \**zunâq* | the gods, "the high ones" | ? |
+| \**namsh* | luck | |
+| \**bawat* | be | |
+| \**dalax* | go | |
+| \**yamat* | arrive | |
+| \**xazap* | see | |
+| \**laqas* | listen | |
+| \**tanax* | know | |
+| \**nagad* | say | |
+| \**taraz* | eat | |
+| \**lapaq* | drink | |
+| \**yasab* | give | |
+| \**kadash* | take | |
+| \**xanab* | live | |
+| \**sapax* | die | |
+| \**dawash* | sleep | |
+| \**hamaz* | warm oneself | By drawing heat, as Hirkhē do |
+| \**qarax* | freeze | |
+| \**tazam* | herd | |
+| \**daggan* | give water to | Causative of \**d-g-n* (water) |
+| \**parat* | load (an animal) | |
+| \**saxak* | keep to the path; lead | |
+| \**xawash* | travel by night | From \**xawsh* (night) |
+| \**habaq* | raid | |
+| \**paqar* | count | |
+| \**hanab* | sing | |
+| \**qad* | one | |
+| \**tiwi* | two | |
+| \**hamk* | three | |
+| \**zubl* | four | |
+| \**labuq* | five | |
+| \**yugur* | six | |
+| \**nusq* | seven | ? |
+| \**dafil* | eight | |
+| \**kiraz* | nine | |
+| \**tilb* | ten | |
+| \**garab* | hundred | ? |
+
+**Loans from the Hunkhē.** A few smell words came from the Hunkhē of Family 64, and the trackers they hired. Like all Hunkhē words, they have no lip sounds. The best attested is \**sinâr*? (the smell of fear), which is related to the word the human herders of Family 13 later took from the same source as \**sanir*.
+
+The proto-language is older than [[langfam-408s-0497w|Family 13]], whose human herders later surrounded three-quarters of it. The many Family 13 loans in the daughters are later. The loans went the other way too: Family 13 took its words for camel, caravan and gypsum from this family.
+
+### In the daughters
+
+- **Branch 33.1** (about 3.6 million speakers, around 30°S 39°W) lives by oasis farming and trade on the edge of Family 13. It has taken hundreds of Family 13 words and some of its suffixes, and its night form survives only as caravan jargon.
+- **Branch 33.2** (about 1.4 million, around 33°S 57°W), herders at about 700 m, keeps the night form in full. Some night sounds have leaked into the day form: old *k* is now *h* in everyday speech.
+- **Branch 33.3** (about 770,000, around 36°S 43°W) fishes in the salt lakes of the desert as well as herding. Having no inherited fish words, it built them from the CaCCân pattern ("little ones of the salt water") and borrowed others from Family 13.
+- **Branch 33.6** (about 350,000, around 27°S 54°W), herders and irrigators on high steppe, lives beside the Yappakhkhē. On moonlit nights its caravans now use Yappakhkhē hand signs instead of the murmured night form, which is quieter still.
+- **Branches 33.7 and 33.9** (about 300,000 and 120,000, around 40°S 56–60°W) remain near the homeland and are the most conservative. Their speakers still call the names of the caravan aloud at dawn.

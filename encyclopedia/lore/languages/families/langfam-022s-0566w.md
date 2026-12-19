@@ -41,3 +41,280 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-056n-0619w|Family 17 (Hunkhē 1, main)]] (42 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (16 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (12 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (8 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (8 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young, and its speakers are [[hirkhe]], who often live to a hundred and twenty. Because each generation is long, the language has changed slowly, and the daughters are closer than their age suggests. Much of the proto-language can be read almost directly from the homeland branch. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 4,300 years ago, around 2°S 57°W |
+| Homeland | tropical savanna and thornscrub running into hot desert, with a short coast; cattle and goat herding, with millet on the wetter ground |
+| Typology | rich case marking; nominative–accusative; free word order with an auxiliary always in second place |
+| Signature | reversal for opposites: a root said backwards gives its opposite |
+| Neighbours then | the [[hunkhe]] of [[langfam-056n-0619w|Family 17 (Hunkhē 1)]], who shared the savanna, and the desert Hirkhē of Family 91 (Hirkhē 3) to the south |
+
+### Sounds
+
+**Consonants.** About 24, and nearly half are fricatives. Hirkhē voices are dry and hissing to human ears.
+
+| | Labial | Alveolar | Postalveolar | Retroflex | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | | | \**k*, \**g* | |
+| Affricate | | \**ts* | | | | |
+| Fricative | \**f*, \**v* | \**s*, \**z* | \**sh*, \**zh* | \**ṣ*, \**ẓ* | \**x*, \**gh* | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid | | \**l*, \**r* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+*sh* and *zh* are /ʃ/ and /ʒ/. *ṣ* and *ẓ* are retroflex, made with the tongue tip curled back, as in Polish *sz* or Mandarin *sh*. *x* is /x/ and *gh* its voiced partner /ɣ/.
+
+**Sibilant harmony.** The hissing sounds fall into three sets: *s z ts*, *sh zh*, and *ṣ ẓ*. A root may contain sounds from only one set: \**ṣaẓul* (raider) and \**gëzam* (cow) are possible, but a root with both *s* and *ṣ* is not. Suffixes with a hissing sound copy the set of the root, so the genitive is \**-is*, \**-ish* or \**-iṣ*. Harmony of this kind is found on Earth in Navajo and Chumash. It is shared, as vowel harmony is in Family 13, across the south Bēsadō language area.
+
+**Vowels.** Six: *i e ë a o u*. *ë* is a central vowel, /ə/, like the *a* of English *about*. There is no length.
+
+**Syllables.** Syllables are CV or CVC, and every consonant may begin or end one. This symmetry matters: it means any root can be said backwards and still be a possible word (see *Reversal*). Stress falls on the first syllable of the root.
+
+### Reversal
+
+The family's signature is that saying a root backwards gives its opposite or inverse. Reversal runs on sounds, not letters, so *sh* and *ṣ* count as one sound each:
+
+| Root | Meaning | Reversed | Meaning |
+|---|---|---|---|
+| \**zav* | come | \**vaz* | go |
+| \**tis* | give | \**sit* | take |
+| \**seb* | buy | \**bes* | sell |
+| \**zhom* | open | \**mozh* | close |
+| \**zum* | sleep | \**muz* | wake |
+| \**ghot* | die | \**togh* | be born |
+| \**fen* | full | \**nef* | empty |
+| \**dor* | up | \**rod* | down |
+| \**kun* | near | \**nuk* | far |
+| \**lof* | cool, healthy | \**fol* | hot, feverish |
+| \**fil* | light (colour) | \**lif* | dark |
+| \**xab* | wet | \**bax* | dry |
+| \**ṣaruk* | day | \**kuraṣ* | night |
+| \**vigal* | friend | \**lagiv* | enemy |
+| \**vëris* | luck | \**sirëv* | curse |
+| \**lëgun* | speech | \**nugël* | silence; the secret register |
+| \**vosar* | grandparent | \**rasov* | grandchild |
+| \**tabun* | parent | \**nubat* | child |
+| \**xalun* | the great moon | \**nulax* | the small moon |
+
+Not every root has a partner. About sixty pairs can be reconstructed, and the daughters have made many more.
+
+**Where it came from.** Reversal began in a secret register used by herders, called \**nugël*, "silence". In it any word could be said backwards, so that raiders, strangers and the keen-eared Hunkhē could not follow talk about where the cattle were. Herders also used it for teasing: a reversed word could mean "the opposite of what I seem to say". From that ironic use, pairs such as "come" and "go" settled into the everyday language. Scholars think the secret register also kept the sound system symmetrical: a consonant that could not end a syllable would have spoiled the game.
+
+The Hirkhē themselves explain it differently. In their stories the world has two faces, the day face and the night face, and every word has a reverse because every thing has one.
+
+Heat has its own place among the pairs. Hirkhē shed heat into the air around them and feel it as a burden, so "cool", \**lof*, is the word for health and ease, and its reverse \**fol* means "hot" and "feverish".
+
+### Nouns
+
+Nouns have ten cases. Adjectives, numerals and possessors agree with their noun in case, which allows the free word order (see below).
+
+| Case | Suffix | Example: \**xezh* waterhole | Use |
+|---|---|---|---|
+| Nominative | none | \**xezh* | subject |
+| Accusative | \**-ëv* | \**xezhëv* | object |
+| Genitive | \**-iS* | \**xezhish* | possessor |
+| Dative | \**-ul* | \**xezhul* | to, for a person |
+| Locative | \**-ex* | \**xezhex* | at, in |
+| Allative | \**-Zor* | \**xezhzhor* | towards |
+| Ablative | \**-ëf* | \**xezhëf* | from |
+| Perlative | \**-ëgh* | \**xezhëgh* | along, past, by way of |
+| Instrumental | \**-ad* | \**xezhad* | with (a tool) |
+| Comitative | \**-vin* | \**xezhvin* | together with |
+
+*S* and *Z* stand for the hissing sound that follows sibilant harmony: \**vosaris* (grandparent's), \**xezhish* (the waterhole's), \**ṣaẓuliṣ* (the raider's); roots with no hissing sound take *s* and *z*. The plural is \**-an*, before the case: \**gëzaman* (cattle), \**gëzamanëv* (cattle, as object). The perlative, for the paths along which herds are driven, is used constantly: "by the dry riverbed", "past the thorn fence".
+
+A possessor can take a second case suffix to agree with its noun, so it can stand anywhere in the clause: \**vosarisëv*, "grandparent's", agreeing with an object.
+
+### The auxiliary
+
+Every clause has a small auxiliary word, and it always stands **second**: after the first word or first phrase, whatever that is. The verb itself carries no person or tense. The auxiliary is built from a tense base, a subject marker and an object marker:
+
+| Base | Meaning |
+|---|---|
+| \**ka* | non-past |
+| \**kax* | non-past, not witnessed ("it seems") |
+| \**ru* | past, witnessed |
+| \**rux* | past, not witnessed |
+| \**se* | future |
+| \**va* | let…, may… |
+
+| Subject | Marker | Free pronoun |
+|---|---|---|
+| I | \**-ni* | \**zir* |
+| you | \**-ti* | \**fe* |
+| he, she, it | none | \**ox* |
+| we, including you | \**-na* | \**zirfe* ("I-you") |
+| we, not including you | \**-nex* | \**zirox* ("I-him") |
+| you all | \**-tex* | \**feox* |
+| they | \**-lex* | \**oxan* |
+
+Object markers follow for first and second persons only: \**-vo* (me), \**-do* (you), \**-von* (us), \**-don* (you all). So \**runido* is "I (did something to) you, witnessed past".
+
+The difference between "we with you" and "we without you" is called inclusive and exclusive. Here it lives in the auxiliary, so it is heard in nearly every clause that has "we" as subject. The free pronouns are built transparently, "I-you" and "I-him", and are used only for emphasis.
+
+Negation is the particle \**xoz*. It usually comes first, and the auxiliary then follows it: \**Xoz runi zav* "I did not come".
+
+### Numbers
+
+Counting is in fours. The base is \**tob*, "hand": the four fingers counted with the thumb, which marks off each full hand. Herders traded by touching fingers under a cloak so that onlookers could not see the price, and this hidden hand-count is believed to be the source of the base.
+
+| Value | Form | Literally |
+|---|---|---|
+| 1 | \**vel* | |
+| 2 | \**xan* | |
+| 3 | \**ṣid* | |
+| 4 | \**tob* | hand |
+| 5 | \**tob vel* | hand and one |
+| 8 | \**xan tob* | two hands |
+| 15 | \**ṣid tob ṣid* | three hands and three |
+| 16 | \**rozh* | a hand of hands |
+| 64 | \**gazul* | a herd |
+
+\**gazul* (64) is also the word for a full herd, the number of cattle one herder can keep.
+
+### Word order
+
+Word order is free. Any order of subject, object and verb is grammatical, and an adjective or possessor may stand apart from its noun, because case shows what goes with what. The first slot is for the topic or for whatever the speaker wants to stress. The only fixed point is the auxiliary in second place. A verb with nothing before it still needs a first word, so a speaker puts the verb first and the auxiliary after it: \**Tis kani* "I give".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Gëzamëv runi vigalul tis.* | cow-ACC PST-1SG friend-DAT give | I gave the cow to the friend. |
+| \**Vigalul runi tis gëzamëv.* | friend-DAT PST-1SG give cow-ACC | I gave the cow to the friend (it was the friend I gave it to). |
+| \**Tis kani, sit kati.* | give NPST-1SG, take NPST-2SG | I give, you take. |
+| \**Gëzamanvin runa vaz.* | cow-PL-COM PST-1+2 go | We (you and I) went off with the cattle. |
+| \**Gëzamanvin runex vaz.* | cow-PL-COM PST-1+3 go | We (but not you) went off with the cattle. |
+| \**Vosarisëv ruxlex gëzamanëv ṣaẓulan ṣom.* | grandparent-GEN-ACC PST.NONWIT-3PL cow-PL-ACC raider-PL drive.off | Raiders drove off the old one's cattle (we did not see it). |
+
+### Speech and use
+
+**The secret register.** In \**nugël* a speaker reverses the content words and leaves the auxiliary alone, so the grammar still runs. Its best trick uses the reversal pairs of the everyday language. Herders warning each other say \**Narish ka nuk*. An outsider who knows everyday speech hears "... are far". An insider reverses both words back, *narish* to \**shiran* (Hunkhē) and *nuk* to \**kun* (near), and hears "The Hunkhē are near". Children learn the register from their herding uncles and aunts. Using it in front of a guest is an insult, because it shows the guest is not trusted.
+
+**Teasing.** Reversing a person's name is the standard tease between friends and cross-cousins, and an insult from anyone else. Reversed praise is modesty: a herder praised for fat cattle answers with the reverse of "fat", and everyone understands the herd is fine.
+
+**Verbal duels.** Young herders hold contests, often at the waterholes in the dry season. One speaker says a line, and the other must answer at once with a line of the same rhythm that reverses its meaning, by using reversed words, not new ones. The duel goes on until one fails or laughs. Elders over a hundred years old judge the duels, and a good dueller is thought fit to speak for the family in disputes over grazing. The Hirkhē long life matters here: the judges may have heard the same lines from the contestants' great-grandparents.
+
+**Kin terms.** The kinship system is of the type anthropologists call Iroquois. The father and his brothers share one term, and so do the mother and her sisters. The children of those relatives (parallel cousins) are called brother and sister. The children of the father's sister and the mother's brother (cross-cousins) have their own term, \**xivan*, and they are the preferred partners for teasing and for marriage. Hirkhē often live to see their great-great-grandchildren, so the proto-language has a full set of reversed pairs across generations: \**vosar* "grandparent" and \**rasov* "grandchild", \**vosar vosar* "great-grandparent" and \**rasov rasov* "great-grandchild".
+
+**Coolness.** A guest is offered shade before water. The greeting is \**Lof kati?* "Are you cool?", meaning "are you well?" Telling someone they look \**fol* (hot) is a way to say they are sick or angry.
+
+### Vocabulary
+
+The vocabulary is that of herders in savanna and thornscrub, with desert close by. It has words for thorn fences, waterholes, the dry and wet seasons, and many words for cattle. It has no inherited words for snow or frost: the few southern speakers who met cold borrowed them.
+
+**Three colours.** The proto-language has three colour words, and two of them are a reversal pair: \**fil* (light: white, pale yellow, the sky at noon), \**lif* (dark: black, deep blue, green shade) and \**ṣeẓ* (red: also orange, brown and ochre; from \**ṣuẓ*, fire).
+
+Nouns are cited in the nominative singular; verbs as roots.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**dirun* | person | |
+| \**xorel* | man | |
+| \**zevi* | woman | |
+| \**dazun* | father; father's brother | Iroquois type |
+| \**ëmel* | mother; mother's sister | |
+| \**ṣoru* | father's sister | |
+| \**kezel* | mother's brother | |
+| \**bërot* | elder sibling or parallel cousin | |
+| \**tonib* | younger sibling or parallel cousin | |
+| \**xivan* | cross-cousin | |
+| \**tabun* | parent | Reversed: \**nubat* child |
+| \**vosar* | grandparent; any elder | Reversed: \**rasov* grandchild |
+| \**gorin* | spouse | |
+| \**ruhan* | guest | |
+| \**vigal* | friend | Reversed: \**lagiv* enemy |
+| \**ṣaẓul* | raider | From \**ṣaẓ-* (raid) |
+| \**kabol* | head | |
+| \**dir* | eye | Also "see" |
+| \**ozhem* | ear | From \**ozh-* (hear) |
+| \**fëk* | nose | |
+| \**tob* | hand; four | |
+| \**gadu* | foot | |
+| \**keret* | bone | |
+| \**zurë* | blood | |
+| \**hum* | heart | |
+| \**tavël* | skin | |
+| \**fazh* | breath | |
+| \**vëlak* | grassland, pasture | |
+| \**ṣarëẓ* | thornbush; thorn fence | |
+| \**olon* | tree | |
+| \**xev* | water | |
+| \**xezh* | waterhole | |
+| \**ruv* | rain | |
+| \**gëlon* | river | |
+| \**fëlom* | sea | |
+| \**zaz* | sand | |
+| \**ṣoẓ* | salt | |
+| \**kot* | stone | |
+| \**fuṣ* | dust | |
+| \**ṣuẓ* | fire | |
+| \**voxar* | sun | |
+| \**xalun* | the great moon; a month | Reversed: \**nulax* the small moon |
+| \**tezir* | sky | |
+| \**gëmik* | star | |
+| \**huf* | wind | |
+| \**dumel* | cloud | |
+| \**ṣaruk* | day | Reversed: \**kuraṣ* night |
+| \**xabon* | wet season | From \**xab* (wet) |
+| \**baxon* | dry season | From \**bax* (dry) |
+| \**velun* | year | |
+| \**gëzam* | cow; cattle | Plural \**gëzaman* |
+| \**debot* | goat | |
+| \**hurën* | dog | |
+| \**ghazur* | lion, great cat | |
+| \**lëkor* | vulture | |
+| \**tumar* | herd | |
+| \**golëv* | cattle pen | |
+| \**ruzh* | milk | Also "to milk" |
+| \**dalis* | butterfat | |
+| \**kezh* | brand, ear-cut | Owner's mark on cattle |
+| \**dogar* | millet | |
+| \**tilef* | field | |
+| \**azhur* | god | |
+| \**vëris* | luck | Reversed: \**sirëv* curse |
+| \**hes-* | be | |
+| \**zav-* | come | Reversed: \**vaz-* go |
+| \**dir-* | see | |
+| \**ozh-* | hear | |
+| \**gën-* | know | |
+| \**lëg-* | say | Reversed: \**gël-* be silent |
+| \**hav-* | eat | |
+| \**nëp-* | drink | |
+| \**tis-* | give | Reversed: \**sit-* take |
+| \**seb-* | buy | Reversed: \**bes-* sell |
+| \**zhom-* | open | Reversed: \**mozh-* close |
+| \**zum-* | sleep | Reversed: \**muz-* wake |
+| \**ghot-* | die | Reversed: \**togh-* be born |
+| \**ilev-* | live | |
+| \**ṣom-* | drive (cattle) | |
+| \**kav-* | count | |
+| \**ṣaẓ-* | raid | |
+| \**gizal-* | tease | |
+| \**tazur-* | duel with words | |
+| \**ëlod-* | sing | |
+| \**vel* | one | |
+| \**xan* | two | |
+| \**ṣid* | three | |
+| \**rozh* | sixteen | |
+| \**gazul* | sixty-four; a full herd | |
+
+**Loans from the Hunkhē.** From the Hunkhē of Family 17 came words for tracking and smell. The Hunkhē consonants made on the in-breath were replaced with ordinary Hirkhē fricatives:
+- \**shir-* (follow a scent; track), from Hunkhē \**ŝir-*; hence \**shiran*, "trackers", the Hirkhē name for the Hunkhē;
+- \**xires* (a suspicious stranger), from Hunkhē \**ĥires*, the smell of someone not yet met;
+- \**nagi* (ghost), from Hunkhē \**hnagi*.
+
+The loans went both ways: the Hunkhē word for cattle comes from the Hirkhē \**gëzam* (see Family 17).
+
+### In the daughters
+
+- **Branch 16.1** (about 35 million speakers, in the homeland savanna) is the most conservative. The long Hirkhē lifespan has slowed change so much that its languages are still largely understood across the branch. Reversal is still productive: new opposites are made by reversing new words.
+- **Branch 16.2** (about 4.2 million, around 3°S 90°W), in thornscrub beside the human farmers of [[langfam-084n-0920w|Family 8]], lost free word order. Its clauses settled into subject–object–verb with the auxiliary fixed after the subject. Sibilant harmony broke down in loans from Family 8.
+- **Branch 16.3** (about 3.8 million, around 22°S 64°W), desert herders who live by trade and other niches, borders the Yappakhkhē. It took up the canyon sign language for trade, and its secret register is now signed rather than spoken (see [[langfam-229s-0615w|Family 43]]).
+- **Branch 16.4** (about 3.2 million, around 18°S 84°W) has a long coast. Its auxiliary has fused with the verb when the verb comes first, giving a new set of person prefixes.
+- **Branch 16.8** (733 speakers, around 24°S 56°W) are foragers of the hot desert. They keep the hidden hand-count in fours, and their secret register is said to be the purest left.
