@@ -1,0 +1,23 @@
+# Proto-25 -> Proto-25.3 (about 4,500 years ago, the floor beneath the canopy around 0° 86°E)
+- -> 0
+V = a e i o u
+VH = á é í ó ú
+VL = à è ì ò ù
+Stop = p t k
+Sib = s h
+
+# 1. The glottalised sonorants become implosives, the hollow gulped b and d of the
+#    Alakapkhē above: 'm and 'w > ɓ, 'n and 'l > ɗ ('nok > ɗok, 'wehar > ɓehar)
+'m -> ɓ
+'w -> ɓ
+'n -> ɗ
+'l -> ɗ
+# 2. s becomes h, as in branch 21.5 of the Alakapkhē in the canopy above (an areal change):
+#    sek > hek, bis > bih, sumal > humal
+s -> h
+# 3. Tonogenesis from the final consonant: a vowel before a final stop gets a high tone,
+#    a vowel before a final s or h a low tone; then those consonants, and final l and r,
+#    are lost (dap > dá, 'nok > ɗók, bih > bì, kur > ku). Final nasals stay.
+{V} -> {VH} / _{Stop}#
+{V} -> {VL} / _{Sib}#
+([aeiouáéíóúàèìòù])[ptkshlr](?=#) => \1

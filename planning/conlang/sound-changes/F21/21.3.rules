@@ -1,0 +1,27 @@
+# Proto-21 -> Proto-21.3 (about 4,200 years ago, the northwestern rainforest around 5°N 93°E)
+- -> 0
+V = a e i o u á é í ó ú à è ì ò ù
+Mid = e o é ó è ò
+Hi = i u í ú ì ù
+MidR = i u í ú ì ù
+Rnd = o u ó ú ò ù
+Fi = i í ì
+C = p t k ɓ ɗ m n s h r w y pʰ tʰ kʰ š
+
+# Northern group (shared with 21.4)
+# N1. w is lost before o and u: wòɗe > òɗe, wòra > òra
+w -> 0 / _{Rnd}
+# N2. s becomes š (sh) before i: síra > šíra
+s -> š / _{Fi}
+
+# 21.3 alone
+# 1. The plain stops become aspirated, said with a puff of breath: pèrí > pʰèrí
+p -> pʰ
+t -> tʰ
+k -> kʰ
+# 2. The implosives become plain voiceless stops, taking the old place of p and t: ɓùɓu > pùpu
+ɓ -> p
+ɗ -> t
+# 3. Raising: e and o become i and u when the next syllable has i or u: mòro stays,
+#    pèrí > pʰìrí, ɓòtu > pòtʰu > pùtʰu
+{Mid} -> {MidR} / _{C}{Hi}

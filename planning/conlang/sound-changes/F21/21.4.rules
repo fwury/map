@@ -1,0 +1,24 @@
+# Proto-21 -> Proto-21.4 (about 3,800 years ago, the northern hills around 7°N 97°E)
+- -> 0
+V = a e i o u á é í ó ú à è ì ò ù
+VM = a e i o u
+VL = à è ì ò ù
+Nh = a e i o u à è ì ò ù
+Rnd = o u ó ú ò ù
+Fi = i í ì
+Ob = p t k b d s š m n
+C = p t k ɓ ɗ b d m n s š h r w y
+
+# Northern group (shared with 21.3)
+w -> 0 / _{Rnd}
+s -> š / _{Fi}
+
+# 21.4 alone
+# 1. The implosives become plain b and d (as in 21.1, an areal loss among ground-farming neighbours)
+ɓ -> b
+ɗ -> d
+# 2. Low tone merges with mid: only high (á) and non-high (a) remain
+{VL} -> {VM}
+# 3. Stress moves to the last syllable, and an unstressed non-high first vowel is lost between
+#    a consonant and r, w or y: tòro > tro, pèrí > prí, ɗeyú > dyú
+#({Ob})(?:{VM})(?=[rwy]) => #\1

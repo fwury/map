@@ -1,0 +1,29 @@
+# Proto-25 -> Proto-25.1 (about 5,200 years ago, the western hill forest around 11°S 84°E)
+- -> 0
+V = a e i o u á é í ó ú
+VP = a e i o u
+VH = á é í ó ú
+
+# 1. The glottalised sonorants lose their catch, and leave a high pitch on the vowel after
+#    them, which becomes a high tone: 'nok > nók, 'lem > lém, 'malak > málak
+'m -> mH
+'n -> nH
+'l -> lH
+'w -> wH
+H({VP}) => H\1
+{VP} -> {VH} / H_
+H -> 0
+# 2. The voiced stops become fricatives: b > v, d > ð (the th of this), g > ɣ (a throaty g):
+#    dap > ðap, bis > vis, gem > ɣem
+b -> v
+d -> ð
+g -> ɣ
+# 3. l at the end of a syllable becomes w: nil > niw, ŋal > ŋaw, 'malak stays
+l -> w / _#
+# 4. A chain shift: old h is lost, then s becomes h at the start of a word:
+#    hus > us, hin > in; sumal > humaw, sek > hek
+h -> 0 / #_
+s -> h / #_
+# 5. u moves forward and becomes y (the vowel of French tu): buŋ > vuŋ > vyŋ, 'nuk > núk > nýk
+u -> y
+ú -> ý

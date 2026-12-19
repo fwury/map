@@ -1,0 +1,25 @@
+# Proto-32 -> Proto-32.1 (about 5,000 years ago, the southern rainforest around 19°S 79°E)
+- -> 0
+V = a e i o u ë ï
+VP = a e i o u ə
+VL = à è ì ò ù ə̀
+
+# 1. ï merges with i: sïri > siri, tïtïŋ > titiŋ
+ï -> i
+# 2. ë is now written ə (the same sound, the a of English about)
+ë -> ə
+# 3. Lenition of the old voiceless stops: p becomes f, k becomes h (merging with old h)
+p -> f
+k -> h
+# 4. Tonogenesis: the voiced stops lose their voice and become p, t, k; the vowel after them
+#    is said on a low pitch, which becomes a low tone (written with a grave accent):
+#    bodë > potə̀ ... bëlam > pə̀lam, dëgï > tə̀ki
+b -> pL
+d -> tL
+g -> kL
+L({VP}) => L\1
+{VP} -> {VL} / L_
+L -> 0
+# 5. At the end of a word, m and n merge with ŋ: bëlam > pə̀laŋ, tum > tuŋ
+m -> ŋ / _#
+n -> ŋ / _#

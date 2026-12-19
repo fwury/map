@@ -1,0 +1,38 @@
+# Proto-21 -> Proto-21.6 (about 3,600 years ago, the southeastern deck around 5°S 103°E)
+- -> 0
+V = a e i o u á é í ó ú à è ì ò ù â ê î ô û ǎ ě ǐ ǒ ǔ
+VH = á é í ó ú
+VM = a e i o u
+VL = à è ì ò ù
+VF = â ê î ô û
+VR = ǎ ě ǐ ǒ ǔ
+F = i e í é ì è
+C = p t k ɓ ɗ m n s h r w y č
+
+# Eastern group (shared with 21.2)
+k -> č / _{F}
+h -> 0 / {V}_{V}
+
+# 21.6 alone
+# 1. Apocope: the last vowel of a longer word is lost after a consonant. Its tone moves onto
+#    the vowel before: a lost high makes a mid or low vowel rising (ǎ), a lost low makes a
+#    high vowel falling (â) and a mid vowel low; a lost mid leaves no trace.
+({V})((?:{C}))(?:{VH})(?=#) => \1H\2
+({V})((?:{C}))(?:{VL})(?=#) => \1L\2
+({V})((?:{C}))(?:{VM})(?=#) => \1\2
+H -> 0 / {VH}_
+{VM} -> {VR} / _H
+{VL} -> {VR} / _H
+H -> 0
+L -> 0 / {VL}_
+{VH} -> {VF} / _L
+{VM} -> {VL} / _L
+L -> 0
+# 2. New final consonants are simplified: implosives become nasals, č becomes t,
+#    s becomes h, and y and w become the second half of a diphthong
+ɓ -> m / _#
+ɗ -> n / _#
+č -> t / _#
+s -> h / _#
+y -> i / _#
+w -> u / _#

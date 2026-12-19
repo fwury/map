@@ -1,0 +1,25 @@
+# Proto-21 -> Proto-21.1 (about 4,300 years ago, the western deck and dry forest around 2°S 92°E)
+- -> 0
+V = a e i o u á é í ó ú à è ì ò ù
+VH = á é í ó ú
+VM = a e i o u
+VL = à è ì ò ù
+C = p t k ɓ ɗ b d m n s h r w y v l
+
+# Western group (shared with 21.5 and 21.7)
+# W1. h is lost everywhere, so words may now begin with a vowel: hoɓí > oɓí
+h -> 0
+
+# 21.1 alone
+# 1. The implosives lose their inward air and become plain b and d
+ɓ -> b
+ɗ -> d
+# 2. Depressor consonants: plain voiced b and d lower the pitch of the vowel after them by
+#    one step (high > mid, mid > low): ɗáme > dame, wòɗe > wòdè
+{VM} -> {VL} / b_
+{VM} -> {VL} / d_
+{VH} -> {VM} / b_
+{VH} -> {VM} / d_
+# 3. Between vowels b becomes v and d becomes a new l: oɓí > obi > ovi, wòɗe > wòlè
+b -> v / {V}_{V}
+d -> l / {V}_{V}

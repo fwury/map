@@ -1,0 +1,25 @@
+# Proto-32 -> Proto-32.2 (about 5,000 years ago, the drier forest around 22°S 76°E)
+- -> 0
+V = a e i o u ë ï ã ẽ ĩ õ ũ
+VO = a e i o u
+VN = ã ẽ ĩ õ ũ
+
+# 1. ë becomes a: bëlam > balam, dëgï > dagï
+ë -> a
+# 2. ï becomes e: dagï > dage, sïri > seri
+ï -> e
+# 3. h is lost everywhere: heyo > eyo, ahamo > aamo > amo
+h -> 0
+aa -> a
+# 4. Final ŋ is lost, leaving the vowel nasal (as in the Family 6 languages around):
+#    siyaŋ > siyã, piraŋ > pirã
+{VO} -> {VN} / _ŋ#
+ŋ -> 0 / _#
+# 5. A lenition chain between vowels: first g is lost, d becomes r and b becomes w;
+#    then p, t, k become b, d, g: dage > dae, bodë > boda > bora, ripa > riba, tolo stays
+g -> 0 / {V}_{V}
+d -> r / {V}_{V}
+b -> w / {V}_{V}
+p -> b / {V}_{V}
+t -> d / {V}_{V}
+k -> g / {V}_{V}

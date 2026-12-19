@@ -1,0 +1,31 @@
+# Proto-25 -> Proto-25.2 (about 4,800 years ago, the eastern dry forest around 6°S 125°E)
+- -> 0
+V = a e i o u
+VC = a̰ ḛ ḭ o̰ ṵ
+S = m n l w ŋ r y
+C = p t k b d g s h m n ŋ l r w y ʔ
+
+# 1. A glottalised sonorant splits into a glottal stop and a plain sonorant: 'nok > ʔnok
+'m -> ʔm
+'n -> ʔn
+'l -> ʔl
+'w -> ʔw
+# 2. The glottal stop then becomes creaky voice (a tight, crackling voice, written with a
+#    tilde below) on the vowel before it; at the start of a word, on the vowel after it:
+#    ʔnok > no̰k, ta-ʔnok > ta̰nok
+{V} -> {VC} / _ʔ{S}
+ʔ -> 0 / {VC}_
+(?<=[^aeiou])ʔ({S})({V}) => \1Q\2
+{V} -> {VC} / Q_
+Q -> 0
+# 3. Final s becomes h: bis > bih, kos > koh
+s -> h / _#
+# 4. Final p and t merge in a glottal stop: dap > daʔ, hut > huʔ (k is kept)
+p -> ʔ / _#
+t -> ʔ / _#
+# 5. Breaking: a plain (not creaky) e or o in a syllable closed by a consonant becomes ia or
+#    ua: nek > niak, tom > tuam, pot > poʔ > puaʔ; creaky vowels are tense and resist (no̰k)
+e -> ia / _{C}#
+o -> ua / _{C}#
+# 6. r merges with l: kur > kul, rak > lak
+r -> l

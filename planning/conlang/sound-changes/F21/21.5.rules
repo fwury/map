@@ -1,0 +1,14 @@
+# Proto-21 -> Proto-21.5 (about 4,000 years ago, the far western rainforest around 0° 85°E)
+- -> 0
+V = a e i o u á é í ó ú à è ì ò ù
+
+# Western group (shared with 21.1 and 21.7)
+h -> 0
+
+# 21.5 alone: a chain shift at the back of the mouth
+# 1. s becomes h: síra > híra, sùpo > hùpo
+s -> h
+# 2. k becomes a glottal stop (written ʔ): kàra > ʔàra, tèku > tèʔu
+k -> ʔ
+# 3. t moves back to fill the gap and becomes k: tèʔu > kèʔu, tòki > tòʔi > kòʔi
+t -> k

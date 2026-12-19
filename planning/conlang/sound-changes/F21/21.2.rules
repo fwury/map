@@ -1,0 +1,16 @@
+# Proto-21 -> Proto-21.2 (about 4,000 years ago, the homeland canopy deck around 1°S 98°E)
+- -> 0
+V = a e i o u á é í ó ú à è ì ò ù
+F = i e í é ì è
+C = p t k ɓ ɗ m n s h r w y č
+
+# Eastern group (shared with 21.6)
+# E1. k becomes č (the ch of church) before i and e: kèni > čèni, késo > čéso
+k -> č / _{F}
+# E2. h between vowels is lost and the vowels meet: sóhi > sói, hárára stays (h first)
+h -> 0 / {V}_{V}
+
+# 21.2 alone
+Fi = i í ì
+# 1. y is lost after i, where the whistle cannot tell it from the vowel: kíyo > kío, mìyo > mìo
+y -> 0 / {Fi}_
