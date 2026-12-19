@@ -156,7 +156,7 @@ Each city's article and map card list its suggested population, size class, sett
 
 ## Open questions
 
-1. **Pinning cities.** Sizes come from site quality alone. If a people needs its capital somewhere specific (the Floodland Empire on its great river, the Canal Cities on their twin rivers), tell me where. I can pin or promote sites and re-run; the rest rearrange around them.
+1. **Pinning cities.** Sizes come from site quality alone. If a people needs its capital somewhere specific (the Canal Cities on their twin rivers), tell me where. I can pin or promote sites and re-run; the rest rearrange around them.
 2. **Peoples and species.** The niche peoples are generic (mountain, forest, desert, marsh, cold, strange-land, reef). Once you define the part-human and non-human species, each niche can be assigned to a species, and their cities can carry them.
 3. **Seaports dominate** (half the cities over 100,000). That matches Earth's history, but I can weight inland river and pass cities more if you want more continental interiors.
 4. **Development levels.** Every region currently urbanises by its density alone. A technology map (where the early-industrial cores and the forager lands are) would let advanced regions grow bigger cities and keep forager lands nearly town-free. That fits better once the peoples are placed.

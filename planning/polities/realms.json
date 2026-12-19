@@ -13,7 +13,7 @@
   },
   "where": "west Bēsadō",
   "beneath_or_above": [
-   "Polity 112 (colonial province, west Bēsadō)"
+   "Polity 145 (colony, west Bēsadō)"
   ],
   "label": "Realm 1 (Hanëinkhē cavern kingdom, west Bēsadō)"
  },
@@ -22,7 +22,7 @@
   "people": "Hanëinkhē",
   "layer": "below",
   "kind": "cavern kingdom",
-  "government": "council of elders",
+  "government": "hereditary monarchy",
   "population": 2058773,
   "area_km2": 159059,
   "seat": {
@@ -47,7 +47,7 @@
   },
   "where": "west Bēsadō",
   "beneath_or_above": [
-   "Polity 25 (kingdom, west Bēsadō)"
+   "Polity 25 (federation of peoples, west Bēsadō)"
   ],
   "label": "Realm 3 (Hanëinkhē cavern kingdom, west Bēsadō)"
  },
@@ -56,7 +56,7 @@
   "people": "Hanëinkhē",
   "layer": "below",
   "kind": "cavern kingdom",
-  "government": "oracle court",
+  "government": "hereditary monarchy",
   "population": 524049,
   "area_km2": 105728,
   "seat": {
@@ -72,7 +72,7 @@
   "people": "Hanëinkhē",
   "layer": "below",
   "kind": "cavern kingdom",
-  "government": "council of elders",
+  "government": "hereditary monarchy",
   "population": 2230891,
   "area_km2": 152831,
   "seat": {
@@ -81,7 +81,7 @@
   },
   "where": "west Bēsadō",
   "beneath_or_above": [
-   "Polity 25 (kingdom, west Bēsadō)"
+   "Polity 25 (federation of peoples, west Bēsadō)"
   ],
   "label": "Realm 5 (Hanëinkhē cavern kingdom, west Bēsadō)"
  },
@@ -90,7 +90,7 @@
   "people": "Hanëinkhē",
   "layer": "below",
   "kind": "cavern kingdom",
-  "government": "oracle court",
+  "government": "hereditary monarchy",
   "population": 3462244,
   "area_km2": 174497,
   "seat": {
@@ -99,7 +99,7 @@
   },
   "where": "west Bēsadō",
   "beneath_or_above": [
-   "Polity 131 (principality, west Bēsadō)",
+   "Polity 133 (principality, west Bēsadō)",
    "Polity 6 (great kingdom, west Bēsadō)"
   ],
   "label": "Realm 6 (Hanëinkhē cavern kingdom, west Bēsadō)"
@@ -125,7 +125,7 @@
   "people": "Yappakhkhē",
   "layer": "above",
   "kind": "canopy realm",
-  "government": "troop council",
+  "government": "elder of the high branches",
   "population": 975024,
   "area_km2": 314293,
   "seat": {
@@ -149,9 +149,7 @@
    "lon": -102.7
   },
   "where": "west Bēsadō",
-  "beneath_or_above": [
-   "Polity 112 (colonial province, west Bēsadō)"
-  ],
+  "beneath_or_above": [],
   "label": "Realm 9 (Gawipakh cave hold, west Bēsadō)"
  },
  {

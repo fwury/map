@@ -56,6 +56,8 @@ VERTICAL = {"haneinkhe": ("below", "cavern kingdom"), "gawipakh": ("below", "cav
 TIERS = {"great": (14, 2400, 1.0, 160.0), "mid": (80, 800, 0.6, 85.0), "small": (30, 400, 0.4, 28.0)}
 # zones: patchworks of many small states, written up as one entry each
 N_ZONES = 30
+BIOME_MIN_POP = 2e6          # biomes with at least this many people get a state of their own
+N_COLONIAL = 3               # great maritime empires with colonies
 ZONE_REACH = 120.0
 THIN_K, THIN_LO, THIN_HI = 4.5, 0.2, 1.7     # thinly peopled land is costly to hold
 ZONE_UNIT = {"free cities": 0.6e6, "petty kingdoms": 1.2e6, "hill lordships": 0.4e6, "chiefdoms": 0.3e6,
@@ -474,50 +476,120 @@ def run(n: int = 2048) -> dict:
                 heapq.heappush(heap, (npr, nr_, u, i))
     log(f"grown: {int((owner >= 0).sum())} of {int(livable.sum())} inhabited regions held")
 
+    # biome round: every biome with real population gets at least one state of its own
+    # (desert oasis states, tundra herders, highland and marsh realms ...)
+    def dominant_biomes():
+        dm = {}
+        for i in set(owner[owner >= 0].tolist()):
+            m_ = owner == i
+            if pop[m_].sum() < 1e5:
+                continue
+            bb = np.bincount(b[m_], weights=area[m_], minlength=64)
+            dm[int(bb.argmax())] = dm.get(int(bb.argmax()), 0) + 1
+        return dm
+    B300 = ball(300)
+    n0 = len(seats)
+    for rnd in range(2):
+        dm = dominant_biomes()
+        new = []
+        for bi in np.unique(b[livable]):
+            bi = int(bi)
+            if bi in (0, 1, 2) or dm.get(bi) or pop[livable & (b == bi)].sum() < BIOME_MIN_POP:
+                continue
+            free = livable & (b == bi) & (owner < 0)
+            if not free.any():
+                continue
+            cand_ = np.where(free)[0]
+            sc_b = np.array([pop[ii][free[ii]].sum() for ii in (B300[c] for c in cand_)])
+            r = int(cand_[np.argmax(sc_b)])
+            if any(km(r, s_["r"]) < 150 for s_ in seats):
+                continue
+            seats.append(dict(r=r, tier="small", kind="biome", biome=bi))
+            new.append(len(seats) - 1)
+        if not new:
+            break
+        strength = np.r_[strength, np.full(len(new), 0.5)]
+        reach = np.r_[reach, np.full(len(new), 40.0)]
+        heap = [(0.0, 0.0, int(seats[i]["r"]), i) for i in new]
+        best_b = np.full(NR, np.inf)
+        while heap:
+            pr, raw, v, i = heapq.heappop(heap)
+            if owner[v] >= 0:
+                continue
+            owner[v] = i
+            for u, k_ in nbrs[v]:
+                if owner[u] >= 0:
+                    continue
+                nr_ = raw + ew[k_] * min(thin[u], 3.0) * (0.35 if b[u] == seats[i]["biome"] else 4.0)
+                if nr_ <= reach[i] and nr_ < best_b[u]:
+                    best_b[u] = nr_
+                    heapq.heappush(heap, (nr_, nr_, u, i))
+    NP = len(seats)
+    log(f"biome round: {NP - n0} states for biomes without one")
+
     # drop polities too small to count
     pol_pop = np.bincount(owner[owner >= 0], weights=pop[owner >= 0], minlength=NP)
     pol_n = np.bincount(owner[owner >= 0], minlength=NP)
     for i in range(NP):
-        if pol_pop[i] < (40_000 if seats[i]["kind"] in ("refuge", "domain") else (0.3e6 if seats[i]["tier"] == "small" else 0.8e6)) or pol_n[i] < 2:
+        lim_ = (40_000 if seats[i]["kind"] in ("refuge", "domain") else 0.1e6 if seats[i]["kind"] == "biome" else
+                0.3e6 if (seats[i]["tier"] == "small" or seats[i]["kind"] == "confederation") else 0.8e6)
+        if pol_pop[i] < lim_ or pol_n[i] < 2:
             owner[owner == i] = -1
 
     # ------------------------------------------------------------------ colonies
+    # A few coastal great powers are maritime empires: trading posts, colonies and colonial
+    # provinces on far coasts, and protectorates over small overseas states.
     alive = [i for i in range(NP) if (owner == i).any()]
-    greats = [i for i in alive if seats[i]["tier"] == "great" and (coast[owner == i]).any()]
+    pol_pop = np.bincount(owner[owner >= 0], weights=pop[owner >= 0], minlength=NP)
+    cfrac = {i: float(pop[(owner == i) & coast].sum() / max(pol_pop[i], 1)) for i in alive}
+    ranked = sorted([i for i in alive if seats[i]["tier"] == "great" and cfrac[i] > 0.03],
+                    key=lambda i: -cfrac[i] * pol_pop[i] * float(np.exp(rng.normal(0, 0.3))))
+    greats = []
+    for i in ranked:                       # at most two seafaring empires per landmass
+        if len(greats) < N_COLONIAL and sum(lm[seats[j]["r"]] == lm[seats[i]["r"]] for j in greats) < 2:
+            greats.append(i)
     cand = [s_ for s_ in setl if s_["setting"] in ("Seaport", "River-mouth port")]
+    G_ew = csr_matrix((np.r_[ew, ew], (np.r_[ea, eb], np.r_[eb, ea])), shape=(NR, NR))
     n_col = 0
-    rng.shuffle(greats)
+    col_sites = []
+    protect = {}
     for gi in greats:
-        if n_col >= 3:
-            break
         home = seats[gi]["r"]
+        want = int(rng.integers(4, 8))
+        got = 0
         opts = []
         for s_ in cand:
             r = s_["region"]
-            o = owner[r]
-            if o == gi or km(r, home) < 2500:
+            if owner[r] >= 0 or km(r, home) < 2000 or (lm[r] == lm[home] and km(r, home) < 4000):
                 continue
-            if o >= 0 and seats[o]["tier"] != "small":
+            opts.append((s_["pop"] * float(np.exp(rng.normal(0, 0.6))), r))
+        for _, r in sorted(opts, reverse=True):
+            if got >= want:
+                break
+            if owner[r] >= 0 or any(km(r, q) < 700 for q in col_sites):
                 continue
-            if lm[r] == lm[home] and km(r, home) < 4000:
+            ci = len(seats)
+            size = str(rng.choice(["trading post", "trading post", "colony", "colony", "colonial province"]))
+            lim = {"trading post": 2.5, "colony": 8.0, "colonial province": 25.0}[size]
+            d = dijkstra(G_ew, indices=r, limit=lim)
+            take = np.isfinite(d) & livable & (owner < 0) & (lm == lm[r])
+            if not take.any():
                 continue
-            opts.append((s_["pop"] * float(np.exp(rng.normal(0, 0.5))), r))
-        if not opts:
-            continue
-        _, r = max(opts)
-        prev = owner[r]
-        ci = len(seats)
-        seats.append(dict(r=int(r), tier="small", kind="colony", colony_of=gi))
-        strength = np.r_[strength, 0.5]; reach = np.r_[reach, 0]
-        size = rng.choice(["city", "city", "province"])
-        lim = 4.0 if size == "city" else 22.0
-        d = dijkstra(csr_matrix((np.r_[ew, ew], (np.r_[ea, eb], np.r_[eb, ea])), shape=(NR, NR)), indices=r, limit=lim)
-        take = np.isfinite(d) & livable & ((owner == prev) | (owner < 0)) & (lm == lm[r])
-        owner[take] = ci
-        seats[ci]["colony_size"] = size
-        n_col += 1
+            seats.append(dict(r=int(r), tier="small", kind="colony", colony_of=gi, colony_size=size))
+            strength = np.r_[strength, 0.5]; reach = np.r_[reach, 0]
+            owner[take] = ci
+            col_sites.append(r)
+            got += 1
+            n_col += 1
+        # protectorates: small coastal states overseas
+        prot = [j for j in alive if j != gi and seats[j]["tier"] != "great" and seats[j]["kind"] != "colony"
+                and j not in protect and cfrac.get(j, 0) > 0.1 and pol_pop[j] < 0.15 * pol_pop[gi]
+                and km(seats[j]["r"], home) > 2500 and lm[seats[j]["r"]] != lm[home]]
+        rng.shuffle(prot)
+        for j in prot[:int(rng.integers(1, 3))]:
+            protect[j] = gi
     NP = len(seats)
-    log(f"{n_col} colonies")
+    log(f"{len(greats)} colonial empires, {n_col} colonies, {len(protect)} protectorates")
 
     # ------------------------------------------------------------------ leagues of city-states
     alive = [i for i in range(NP) if (owner == i).any()]
@@ -563,7 +635,7 @@ def run(n: int = 2048) -> dict:
         adj[int(b_)][int(a_)] = adj[int(b_)].get(int(a_), 0) + w_
     overlord = {}
     for i in alive:
-        if seats[i]["tier"] == "great" or i in seats_league or seats[i]["kind"] in ("colony",):
+        if seats[i]["tier"] == "great" or i in seats_league or seats[i]["kind"] in ("colony",) or i in protect:
             continue
         nb_ = adj.get(i, {})
         if not nb_:
@@ -578,7 +650,9 @@ def run(n: int = 2048) -> dict:
             pr_ *= 0.5
         if rng.random() < pr_:
             overlord[i] = (big, "vassal" if frac_b > 0.6 else "tributary")
-    log(f"{len(overlord)} vassals and tributaries")
+    for j, gi in protect.items():
+        overlord[j] = (gi, "protectorate")
+    log(f"{len(overlord)} vassals, tributaries and protectorates")
 
     # ------------------------------------------------------------------ where, in words
     cxyz = np.array([sphere.latlon_to_xyz(la_, lo_) for la_, lo_ in CONT.values()]).reshape(-1, 3)
@@ -668,6 +742,12 @@ def run(n: int = 2048) -> dict:
         ks = list(d); w = np.array([max(d[k], 0) for k in ks], float)
         return ks[int(rng.choice(len(ks), p=w / w.sum()))]
 
+    trad_home_r = [int(np.argmax(xyz @ sphere.latlon_to_xyz(t_["homeland"]["lat"], t_["homeland"]["lon"]).reshape(3)))
+                   for t_ in trads if t_.get("homeland")]
+    n_colonies = {}
+    for s_ in seats:
+        if s_["kind"] == "colony" and (owner == seats.index(s_)).any():
+            n_colonies[s_["colony_of"]] = n_colonies.get(s_["colony_of"], 0) + 1
     for i in order_p:
         S_ = seats[i]
         mem = owner == i
@@ -692,11 +772,21 @@ def run(n: int = 2048) -> dict:
             cap = cits[0]   # the court went where the people and money are
         tier = "great" if (S_["tier"] == "great" or P >= 30e6) else ("mid" if P >= 1.5e6 else "small")
         kind = S_["kind"]
+        f_dry = frac((p < 300).astype(float))
+        f_mtn = frac(up(emax - e, 800, 2500))
+        f_cold = frac(np.isin(b, [TUNDRA, TAIGA, POLARD]).astype(float))
+        f_marsh = frac(np.isin(b, [19, 18]).astype(float))
+        f_jungle = frac(np.isin(b, [16, 20]).astype(float))
+        land_kind = (("oasis state", "desert kingdom") if f_dry > 0.5 else
+                     ("mountain principality", "highland kingdom") if f_mtn > 0.5 else
+                     ("marsh realm", "marsh kingdom") if f_marsh > 0.3 else
+                     ("tundra chiefdom", "northern realm") if f_cold > 0.6 and dens[mem].mean() < 5 else
+                     ("forest chiefdom", "forest kingdom") if f_jungle > 0.7 and cap is None else None)
         # structure
         if i in seats_league:
             structure = "league of city-states"
         elif kind == "colony":
-            structure = "colony" if S_.get("colony_size") == "city" else "colonial province"
+            structure = S_.get("colony_size", "colony")
         elif kind == "hold":
             structure = f"{peo[keys.index(S_['people'])]['name']} hold"
         elif kind == "refuge":
@@ -705,15 +795,30 @@ def run(n: int = 2048) -> dict:
             structure = "domain of a power"
         elif kind == "confederation" or f_herd > 0.5:
             structure = "pastoral confederation" if tier != "great" else "steppe empire"
+        elif tier == "great" and n_colonies.get(i, 0) >= 3:
+            structure = "maritime empire"
         elif tier == "great":
             structure = ("mandala empire" if f_rice > 0.35 else "thalassocracy" if f_isl > 0.4 else
                          "empire" if (n_fam >= 2 or A > 2.5e6 or n_pe >= 2) else "great kingdom")
+        elif land_kind and (tier == "small" or rng.random() < 0.7):
+            structure = land_kind[0] if tier == "small" else land_kind[1]
         elif tier == "mid":
+            nb_big = [j for j in adj_final.get(i, {}) if pol_pop[j] > 5 * P and seats[j]["tier"] == "great"]
+            emp_core = any(x["ext"][S_["r"]] and mem[x["r"]] for x in emp)
+            holy = any(mem[r_] for r_ in trad_home_r)
             structure = ("mandala kingdom" if f_rice > 0.35 else "island realm" if f_isl > 0.5 else
+                         "rump empire" if (emp_core and rng.random() < 0.8) else
+                         "temple realm" if (holy and rng.random() < 0.6) else
+                         "federation of peoples" if (n_pe >= 2 and rng.random() < 0.7) else
+                         "march" if (nb_big and rng.random() < 0.5) else
+                         "sea kingdom" if (f_coast > 0.35 and rng.random() < 0.6) else
+                         "dual kingdom" if (n_fam >= 2 and rng.random() < 0.5) else
                          "feudal kingdom" if (f_temp > 0.6 and rng.random() < 0.5) else
-                         "corridor state" if (frac(up(river, 3000, 20000)) > 0.5 and rng.random() < 0.4) else "kingdom")
+                         "corridor state" if (frac(up(river, 3000, 20000)) > 0.4 and rng.random() < 0.6) else
+                         "principality" if (P < 3e6 and rng.random() < 0.5) else
+                         "elective kingdom" if rng.random() < 0.15 else "kingdom")
         else:
-            if cap is not None and A < 25_000:
+            if cap is not None and (A < 40_000 or (A < 150_000 and cap["pop"] > 0.12 * P)):
                 structure = "city-state"
             elif cap is None:
                 structure = "chiefdom" if P < 4e5 else "paramount chiefdom"
@@ -738,8 +843,10 @@ def run(n: int = 2048) -> dict:
             gw = {"rule by a power": 1}
         elif structure == "refuge settlement":
             gw = {"communal federation": 2, "citizens' democracy": 1, "council of elders": 1}
-        elif structure.startswith("colon"):
+        elif structure in ("colony", "colonial province"):
             gw = {"governor of the home state": 3, "charter company": 2}
+        elif structure == "trading post":
+            gw = {"charter company": 3, "governor of the home state": 1}
         if structure not in ("chiefdom", "paramount chiefdom"):
             gw.pop("chief and council", None); gw.pop("paramount chief", None)
         if structure.startswith("mandala") or structure == "god-king":
@@ -1090,7 +1197,7 @@ def run(n: int = 2048) -> dict:
     np.save(OUT / "zone.npy", zone_of)
     overl = {}
     for x in polities:
-        for kk in ("vassal_of", "tributary_of", "colony_of"):
+        for kk in ("vassal_of", "tributary_of", "colony_of", "protectorate_of"):
             if kk in x["relations"] and x["relations"][kk]:
                 overl[x["code"]] = (kk.split("_")[0], x["relations"][kk])
     (OUT / "region_polities.json").write_text(json.dumps(

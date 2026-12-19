@@ -77,7 +77,7 @@ Your world is a bit more oceanic-temperate and less continental than Earth. Eart
 | Great equatorial forest basin / super-wet lowland (Canopy Peoples, River-Forest Horticulturalists) | ✓ two basins |
 | Great hot desert + Sahel (Tent-and-Oasis Peoples, Caravan Empires) | ✓ western continent |
 | Forest–savanna transition (Bronze Kingdoms) | ✓ around both rainforests |
-| Monsoon river plains (Floodland Empire, Temple-Kingdoms) | ✓ climate is there; rivers come in Stage 6 |
+| Monsoon river plains (Temple-Kingdoms) | ✓ climate is there; rivers come in Stage 6 |
 | Cold continental steppe (Horse Confederations) | ✓ mid-latitude interiors, ~3 Mkm² per continent |
 | Mediterranean inland sea (Olive Republics) | ✓ |
 | Cold temperate rainforest west coast (Salmon Coast) | ✓ windward 45–60° coasts |

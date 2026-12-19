@@ -1,18 +1,18 @@
 {
- "polities": 146,
+ "polities": 168,
  "great_polities": 16,
- "mid_polities": 110,
- "small_polities": 20,
- "held_population_share": 0.653,
- "held_land_share": 0.399,
+ "mid_polities": 112,
+ "small_polities": 40,
+ "held_population_share": 0.658,
+ "held_land_share": 0.408,
  "zones": 30,
  "zone_population_share": 0.102,
- "zone_land_share": 0.084,
- "stateless_population_share": 0.246,
- "stateless_land_share": 0.516,
- "vassals_and_tributaries": 27,
+ "zone_land_share": 0.089,
+ "stateless_population_share": 0.24,
+ "stateless_land_share": 0.504,
+ "vassals_and_tributaries": 23,
  "leagues": 0,
- "colonies": 3,
+ "colonies": 18,
  "fallen_empires": 8,
  "vertical_realms": 10,
  "largest": [
@@ -27,7 +27,7 @@
    4660589
   ],
   [
-   "Polity 3 (empire, south Ēkudō)",
+   "Polity 3 (maritime empire, south Ēkudō)",
    69295787,
    4004458
   ],
@@ -47,7 +47,7 @@
    1984478
   ],
   [
-   "Polity 7 (empire, northwest Ēkudō)",
+   "Polity 7 (maritime empire, northwest Ēkudō)",
    49985958,
    2746213
   ],
@@ -77,7 +77,7 @@
    1787266
   ],
   [
-   "Polity 13 (kingdom, southwest Ēkudō)",
+   "Polity 13 (temple realm, southwest Ēkudō)",
    29094004,
    1131816
   ],
@@ -87,7 +87,7 @@
    836893
   ],
   [
-   "Polity 15 (feudal kingdom, central Selidō)",
+   "Polity 15 (federation of peoples, central Selidō)",
    24209285,
    1189879
   ]
@@ -105,37 +105,52 @@
   "Nahkhē hold": 3,
   "Nukhkhē hold": 2,
   "Talkhē hold": 1,
-  "chiefdom": 2,
-  "colonial province": 1,
-  "colony": 1,
+  "city-state": 5,
+  "colonial province": 4,
+  "colony": 6,
   "corridor state": 1,
-  "empire": 9,
-  "feudal kingdom": 14,
-  "great kingdom": 6,
-  "kingdom": 69,
-  "pastoral confederation": 2,
-  "principality": 16
+  "dual kingdom": 8,
+  "elective kingdom": 8,
+  "empire": 7,
+  "federation of peoples": 8,
+  "feudal kingdom": 7,
+  "great kingdom": 5,
+  "kingdom": 33,
+  "march": 5,
+  "maritime empire": 3,
+  "marsh realm": 1,
+  "paramount chiefdom": 2,
+  "pastoral confederation": 4,
+  "principality": 15,
+  "rump empire": 1,
+  "sea kingdom": 4,
+  "temple realm": 8,
+  "trading post": 8
  },
  "governments": {
   "aristocracy": 15,
+  "charter company": 9,
   "chief and council": 1,
-  "citizens' democracy": 3,
-  "council of elders": 19,
+  "citizens' democracy": 2,
+  "communal commune": 1,
+  "communal federation": 2,
+  "council of elders": 16,
   "diarchy": 1,
-  "elective monarchy": 3,
-  "governor of the home state": 2,
-  "guild state": 4,
-  "hereditary monarchy": 33,
-  "magocracy": 5,
-  "memory council": 7,
-  "merchant republic": 7,
-  "military state": 7,
-  "oligarchy of great houses": 6,
-  "pact of founding houses": 4,
-  "rotating crown": 4,
-  "rule by lot": 3,
-  "sacred monarchy": 13,
-  "temple state": 2,
-  "theocracy": 7
+  "elective monarchy": 11,
+  "governor of the home state": 8,
+  "guild state": 2,
+  "hereditary monarchy": 30,
+  "khan and kurultai": 2,
+  "magocracy": 7,
+  "memory council": 9,
+  "merchant republic": 6,
+  "military state": 5,
+  "oligarchy of great houses": 7,
+  "pact of founding houses": 2,
+  "rotating crown": 6,
+  "rule by judges": 1,
+  "sacred monarchy": 12,
+  "temple state": 4,
+  "theocracy": 9
  }
 }

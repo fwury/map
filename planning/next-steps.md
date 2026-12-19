@@ -489,8 +489,7 @@ empires come from the same model run over earlier windows, kept coarse):
    their extent per century.
 5. **Colonies:** a few strong maritime powers found ports at good harbours on far coasts
    along their sea lanes (Phase 6 refines these). A few grow into larger territories.
-6. **Your pins override:** for example the Floodland Empire on its great river, or the
-   Canal Cities on their twin rivers.
+6. **Your pins override:** for example the Canal Cities on their twin rivers.
 
 ### Borders
 - **Between two states:** a definite line along a natural feature: a river, a crest, the
@@ -652,7 +651,7 @@ and Earth's pattern.
 
 1. **Ethnolinguistic groups:** each larger species is split into peoples by language,
    polity, way of life and lineage. The old "peoples" lists in the species articles (the
-   Floodland Empire, the Olive Republics and so on) become guides here: at least one of
+   Olive Republics and so on) become guides here: at least one of
    each type appears, but as many separate groups with their own cultures.
 2. **Religions:** the full version, building on the sketch.
 3. **Names:** once languages have lingua francas, real names for families, polities,

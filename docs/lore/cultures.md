@@ -9,8 +9,6 @@
 
 ## River Valleys and Deltas (the dense agrarian cores)
 
-**The Floodland Empire.** A populous, unified civilization on a great river, farming irrigated grain and rice under a literate bureaucracy and an examination-trained gentry. Its faith joins ancestor veneration to a state cult of a few great powers, and its scholars hold the most refined name- and inscription-magic in the world. The most advanced society on the map: paper, printing, gunpowder, water-powered industry, vast cities — approaching early industrial in places, while its peasant interior stays medieval. Inspiration: Tang China, Abbasid Caliphate, Mauryan India.
-
 **The Canal Cities.** Older, fragmented temple-and-market city-states on a twin-river floodplain, each ruled by a priesthood that administers the canals and the granary. They worship city-powers housed in stepped temples, and their wealth and learning are great but their politics are a shifting board of rival cities, never unified. Bronze-and-early-iron, literate, urban. Inspiration: Sumer and Mesopotamia, the Indus, dynastic Egypt's flood logic.
 
 **The Temple-Kingdoms.** Monsoon-delta states built around god-kings and immense temple-complexes that double as reservoirs and economic engines, farming wet rice on a huge scale. Devotion centers on the king as a living conduit to a great power, with priestly channeling at the heart of statecraft. Medieval, hydraulically sophisticated, monumentally built. Inspiration: Angkor Khmer, the Chola, Majapahit Java.
