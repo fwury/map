@@ -233,7 +233,7 @@ async function main() {
   };
 
   // ---- religions at a point (Stage 13: traditions followed in the region) ----
-  let religTab: { traditions: string[]; regions: [number, number][][] } | null = null;
+  let religTab: { traditions: string[]; regions: [number, number, string?][][] } | null = null;
   const religionsAt = async (lat: number, lon: number): Promise<[string, string][]> => {
     const rm = manifest.religions;
     if (!rm || !grids[rm.grid]) return [];
@@ -242,7 +242,8 @@ async function main() {
     if (!religTab) religTab = await (await fetch(DATA + rm.url)).json();
     const top = religTab!.regions[r];
     if (!top || !top.length) return [];
-    return [["Religions", top.map(([i, pct]) => `${religTab!.traditions[i]} ${pct >= 1 ? Math.round(pct) : "<1"}%`).join("; ")]];
+    return [["Religions", top.map(([i, pct, den]) =>
+      `${religTab!.traditions[i]}${den ? `, ${den}` : ""} ${pct >= 1 ? Math.round(pct) : "<1"}%`).join("; ")]];
   };
 
   // ---- climograph (monthly temperature + precipitation, 1-degree grid) -------
