@@ -1,0 +1,46 @@
+# Proto-Family 2 -> Proto-2.5 (the western coast branch, beside the Nukhkhē mountains)
+VG = à è ì ò ù ɛ̀ ɔ̀
+VL = a e i o u ɛ ɔ
+VH = á é í ó ú ɛ́ ɔ́
+VF = â ê î ô û ɛ̂ ɔ̂
+E7 = e ɛ o ɔ é ɛ́ ó ɔ́ ê ɛ̂ ô ɔ̂
+E3 = i a u a í á ú á î â û â
+H = á í ú
+L = a i u
+PN = mb nd nj ŋg
+NAS = m n ny ŋ
+VCD = b d g j
+VLS = p t k c
+C = p t k c b d g j f s h x m n ny ŋ l r w y mb nd nj ŋg
+
+# 0. Notation.
+{VG} -> {VL}
+
+# 1. Seven vowels fall to three (Nukhkhē 1 contact): e > i, o > u, ɛ and ɔ > a.
+{E7} -> {E3}
+
+# 2. h becomes the rough x of the Nukhkhē.
+h -> x
+
+# 3. Prenasalized stops lose their nasal at the start of a word.
+mb -> b / #_
+nd -> d / #_
+ŋg -> g / #_
+nj -> j / #_
+
+# 4. Syncope: a low-toned vowel after a high-toned syllable is lost
+#    (a) before a suffix, (b) at the end of a bare root.
+({H}{C})({L})- => \1-
+({H}{C}){L}# => \1#
+
+# 5. Clusters: a prenasalized stop before another consonant or at the end of a word
+#    keeps only its nasal,
+#    and a voiced stop before a voiceless one loses its voice.
+mb(?=-?{C}|#) => m
+nd(?=-?{C}|#) => n
+nj(?=-?{C}|#) => ny
+ŋg(?=-?{C}|#) => ŋ
+b(?=-?{VLS}) => p
+d(?=-?{VLS}) => t
+g(?=-?{VLS}) => k
+j(?=-?{VLS}) => c

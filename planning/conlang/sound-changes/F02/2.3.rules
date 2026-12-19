@@ -1,0 +1,58 @@
+# Proto-Family 2 -> Proto-2.3 (the far southern conifer-forest branch)
+VG = à è ì ò ù ɛ̀ ɔ̀
+VL = a e i o u ɛ ɔ
+VH = á é í ó ú ɛ́ ɔ́
+VF = â ê î ô û ɛ̂ ɔ̂
+UNR = i e a
+RND = u o ɔ
+
+# 0. Notation.
+{VG} -> {VL}
+
+# 1. (Morphology) The blessed class merges into class 7.
+-yá -> -wo / _#
+
+# 2. Southern tone loss (shared with 2.2 and 2.4).
+{VH} -> {VL}
+{VF} -> {VL}
+
+# 3. The great consonant shift, a chain in four steps:
+#    old h is lost, f becomes h, the plain stops become fricatives,
+#    the voiced stops lose their voice, and the prenasalized stops lose their nasal.
+h -> 0
+f -> h
+p -> f
+t -> θ
+k -> x
+(?<!m)b => p
+(?<!n)d => t
+(?<!ŋ)g => k
+(?<!n)j => c
+mb -> b
+nd -> d
+nj -> j
+ŋg -> g
+
+# 4. ɛ merges with e, leaving three pairs of vowels: i/u, e/o, a/ɔ.
+ɛ -> e
+
+# 5. Rounding harmony (from Family 13): a suffix vowel takes the rounding of the
+#    vowel before it. Applied three times so that it runs through a chain of suffixes.
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)i => \1u
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)e => \1o
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)a => \1ɔ
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)u => \1i
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)o => \1e
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)ɔ => \1a
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)i => \1u
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)e => \1o
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)a => \1ɔ
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)u => \1i
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)o => \1e
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)ɔ => \1a
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)i => \1u
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)e => \1o
+({RND}[^aeiouɔ ]*-[^aeiouɔ ]*)a => \1ɔ
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)u => \1i
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)o => \1e
+({UNR}[^aeiouɔ ]*-[^aeiouɔ ]*)ɔ => \1a

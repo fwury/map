@@ -1,0 +1,50 @@
+# Proto-Family 2 -> Proto-2.4 (the Mediterranean hill branch)
+VG = à è ì ò ù ɛ̀ ɔ̀
+VL = a e i o u ɛ ɔ
+VH = á é í ó ú ɛ́ ɔ́
+VF = â ê î ô û ɛ̂ ɔ̂
+BACK = a ɔ o u
+FRONTED = ɛ œ ø y
+V = a e i o u ɛ ɔ y ø œ
+C = p t k b d g j c f s h m n ny ŋ l r w y mb nd nj ŋg q
+
+# 0. Notation.
+{VG} -> {VL}
+
+# 1. (Morphology) The blessed class merges into class 7.
+-yá -> -wo / _#
+
+# 2. Southern tone loss (shared with 2.2 and 2.3).
+{VH} -> {VL}
+{VF} -> {VL}
+
+# 3. Umlaut: the back vowels of a root are fronted before a suffix -i or -ji
+#    (the class 4 plural and the perfective). a > ɛ, ɔ > œ, o > ø, u > y.
+a(?=[^ #\-]*-j?i(?:-|#)) => ɛ
+ɔ(?=[^ #\-]*-j?i(?:-|#)) => œ
+o(?=[^ #\-]*-j?i(?:-|#)) => ø
+u(?=[^ #\-]*-j?i(?:-|#)) => y
+
+# 4. Uvulars (Hirkhē 2 contact): k is pulled back to q before back vowels.
+k -> q / _{BACK}
+
+# 5. Prenasalized stops: plain voiced at the start of a word, plain nasals inside it.
+mb -> b / #_
+nd -> d / #_
+ŋg -> g / #_
+mb -> m
+nd -> n
+ŋg -> ŋ
+
+# 6. The vowel of a word-final suffix is lost; w and j left at the end
+#    become nothing and i.
+{V} -> 0 / -{C}_#
+w -> 0 / _#
+j -> i / _#
+
+# 7. Final devoicing.
+d -> t / _#
+b -> p / _#
+
+# 8. (Notation) A suffix reduced to nothing leaves no hyphen.
+- -> 0 / _#

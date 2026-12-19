@@ -1,0 +1,37 @@
+# Proto-Family 2 -> Proto-2.2 (the southern temperate branch)
+VG = à è ì ò ù ɛ̀ ɔ̀
+VL = a e i o u ɛ ɔ
+VH = á é í ó ú ɛ́ ɔ́
+VF = â ê î ô û ɛ̂ ɔ̂
+V = a e i o u
+SON = l r n m
+
+# 0. Notation.
+{VG} -> {VL}
+
+# 1. (Morphology) The blessed class merges into class 7: -yá is replaced by -wo.
+-yá -> -wo / _#
+
+# 2. Southern tone loss: high and falling tones level out (shared with 2.3 and 2.4).
+{VH} -> {VL}
+{VF} -> {VL}
+
+# 3. Family 27 substrate: no fricatives. f becomes p, s becomes a dental stop ṯ,
+#    and h is lost.
+f -> p
+s -> ṯ
+h -> 0
+
+# 4. Seven vowels fall to five: ɛ merges with e, ɔ with o.
+ɛ -> e
+ɔ -> o
+
+# 5. First-syllable stress: the last vowel of a two-syllable root is lost before a
+#    suffix when it follows l, r, n or m.
+(#[^aeiou\- ]*[aeiou](?:l|r|n|m))[aeiou]- => \1-
+
+# 6. r merges with a following dental into one retroflex sound.
+r-t -> -ṭ
+r-d -> -ḍ
+r-n -> -ṇ
+r-l -> -ḷ

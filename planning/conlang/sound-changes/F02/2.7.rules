@@ -1,0 +1,40 @@
+# Proto-Family 2 -> Proto-2.7 (the southern island branch, among the seafarers of Family 38)
+VG = à è ì ò ù ɛ̀ ɔ̀
+VL = a e i o u ɛ ɔ
+VH = á é í ó ú ɛ́ ɔ́
+VF = â ê î ô û ɛ̂ ɔ̂
+V = a e i o
+
+# 0. Notation.
+{VG} -> {VL}
+
+# 1. Tone is lost (independently of the southern branches): high and falling level out.
+{VH} -> {VL}
+{VF} -> {VL}
+
+# 2. The suffixes fuse with the stem: the morpheme boundaries go.
+- -> 0
+
+# 3. Prenasalized stops lose their nasal.
+mb -> b
+nd -> d
+nj -> j
+ŋg -> g
+
+# 4. Family 38 substrate: the voiceless stops become voiced and merge with b, d, g.
+p -> b
+t -> d
+k -> g
+c -> j
+
+# 5. j becomes z, and ny becomes n.
+j -> z
+ny -> n
+
+# 6. Four vowels, as in Family 38: u merges with o, ɛ with e, ɔ with o.
+u -> o
+ɛ -> e
+ɔ -> o
+
+# 7. b becomes v between vowels.
+b -> v / {V}_{V}

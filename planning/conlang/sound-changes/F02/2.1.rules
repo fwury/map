@@ -1,0 +1,26 @@
+# Proto-Family 2 -> Proto-2.1 (the homeland branch)
+# Tone: acute = high, unmarked = low, circumflex = falling; macron = the new mid tone.
+VG = à è ì ò ù ɛ̀ ɔ̀
+VL = a e i o u ɛ ɔ
+VH = á é í ó ú ɛ́ ɔ́
+VM = ā ē ī ō ū ɛ̄ ɔ̄
+V = a e i o u ɛ ɔ á é í ó ú ɛ́ ɔ́ â ê î ô û ɛ̂ ɔ̂ ā ē ī ō ū ɛ̄ ɔ̄
+FRONT = i e ɛ í é ɛ́ î ê ɛ̂
+DEP = mb nd nj ŋg g j
+
+# 0. Notation: a grave on a citation syllable is just low tone.
+{VG} -> {VL}
+
+# 1. h is lost everywhere.
+h -> 0
+
+# 2. Plain b and d become implosives (Family 8 contact); after a nasal they stay.
+(?<![mn])b => ɓ
+(?<![mn])d => ɗ
+
+# 3. Depressor tonogenesis: a high tone after a voiced plosive or a prenasalized
+#    stop is pulled down to a new mid tone. Implosives do not depress.
+{VH} -> {VM} / {DEP}_
+
+# 4. k is palatalized to c (/tʃ/) before front vowels.
+k -> c / _{FRONT}

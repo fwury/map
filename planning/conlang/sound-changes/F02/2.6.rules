@@ -1,0 +1,45 @@
+# Proto-Family 2 -> Proto-2.6 (the far western rainforest and stone-forest branch)
+# Tones: acute high, unmarked low, circumflex falling, haček rising.
+VG = à è ì ò ù ɛ̀ ɔ̀
+VL = a e i o u ɛ ɔ
+VH = á é í ó ú ɛ́ ɔ́
+VF = â ê î ô û ɛ̂ ɔ̂
+VR = ǎ ě ǐ ǒ ǔ ɛ̌ ɔ̌
+V = a e i o u ɛ ɔ á é í ó ú ɛ́ ɔ́ â ê î ô û ɛ̂ ɔ̂ ǎ ě ǐ ǒ ǔ ɛ̌ ɔ̌
+C = p t k c b d g j f s h m n ny ŋ l r w y mb nd nj ŋg
+
+# 0. Notation.
+{VG} -> {VL}
+
+# (Notation) Each word of a phrase is treated as a word of its own.
+\s => #\g<0>#
+
+# 1. h is lost, then s weakens to h; r and l merge as l.
+h -> 0
+s -> h
+r -> l
+
+# 2. The class suffixes and verb endings wear away entirely (the tone of the
+#    suffix goes with them).
+-[^\s#]* => 
+
+# 3. Contour tones: the tone of a root's second syllable moves onto the first.
+#    High + low gives a falling tone, low + high a rising one.
+{VH} -> {VF} / _{C}{VL}#
+{VL} -> {VR} / _{C}{VH}#
+
+# 4. The second syllable is lost. Its consonant survives as a final consonant:
+#    nasals and prenasalized stops as -m, -n, -ŋ; stops and f as unreleased
+#    voiceless -p, -t, -k; l as -l. h, w and y vanish with the vowel.
+({V})(?:mb|m){V}(?=[# ]) => \1m
+({V})(?:nd|nj|ny|n){V}(?=[# ]) => \1n
+({V})(?:ŋg|ŋ){V}(?=[# ]) => \1ŋ
+({V})(?:p|b|f){V}(?=[# ]) => \1p
+({V})(?:t|d){V}(?=[# ]) => \1t
+({V})(?:k|g){V}(?=[# ]) => \1k
+({V})(?:c|j){V}(?=[# ]) => \1t
+({V})l{V}(?=[# ]) => \1l
+({V})(?:h|w|y){V}(?=[# ]) => \1
+
+# (Notation) Join the words of a phrase again.
+#(\s)# => \1

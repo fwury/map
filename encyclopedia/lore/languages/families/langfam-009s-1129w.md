@@ -280,4 +280,542 @@ Nouns are cited with their usual class suffix; verbs are cited as roots.
 - **Branch 2.1** (about 178 million speakers, around the homeland) keeps the tones, the tonal cases and all eight classes. It is the most conservative branch.
 - **Branch 2.2** (about 70 million, around 42°S 118°W) moved south into temperate land and lost its tones. With the tones went the tonal cases, so the daughters made the old \**ma*, once used only for blessed objects, into the marker of every object. Branch 2.2 now marks objects with a particle before the noun, and the blessed class has merged with class 7.
 - **Branches 2.3 and 2.4**, farther south, did the same, and coined words for frost and snow from \**fùsa* (bone): "bone-water" for ice.
-- **The western branches** (2.5–2.7 and 2.10, on coasts and islands) took sea vocabulary from the island seafarers of Family 38, such as *tapo* (canoe), from their *safo* before its *p* became *f*.
+- **The western branches** (2.5–2.7 and 2.10, on coasts and islands) took sea vocabulary from the island seafarers of Family 38, such as *tapo* (canoe), from their *safo* before its *p* became *f*. It is *tapu* in 2.5, *tap* in 2.6 and *davo* in 2.7 (see *The branches*).
+
+## The branches
+
+Family 2 began to spread about 4,100 years ago, so its branches have had about as long to drift apart as the Semitic languages since Akkadian, or the Turkic languages from Turkish to Yakut. They are plainly related. Most basic words are still shared, between half and two-thirds of a hundred-word list in the most distant pairs, and the sounds correspond regularly. But the branches went to very different lands, from the equator to the cold coasts near 52°S, and met very different neighbours. One kept the two tones and built a third; four lost tone; one wore its words down to single syllables and turned its tones into contours. One kept every noun class, one turned them into final consonants, and one dropped them for classifiers. Word order is subject–object–verb in five of the seven large branches, verb-first in two. One branch is ergative.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-2.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
+
+**Subgrouping.** Three groups can be told apart by the changes they share:
+- **Core** (2.1 and 2.8) stayed in and near the homeland and kept the tones, the tonal cases and all eight classes.
+- **Southern** (2.2, 2.3, 2.4, 2.9, 2.11) went south into temperate land. All of them lost tone, made \**ma* the marker of every object, and merged the blessed class into class 7. Within it, **Far Southern** (2.3, 2.4, 2.11) shares the words built on \**fùsa* (bone) for ice, snow and frost.
+- **Western** (2.5, 2.6, 2.7, 2.10) went to the coasts and islands of the west. All of them share sea words taken from the forebears of the island seafarers of Family 38 before those people turned *p*, *t*, *k* into *f*, *s*, *h*, and they put the canoe in class 3, with living things. Within it, **Island** (2.6, 2.7, 2.10) crossed open water.
+
+Branch 2.12, a few herders far down the west coast, split off early on the road south, before the southern tone loss, and stands alone.
+
+```
+Proto-Family 2 (about 4,100 years ago, around 1°S 113°W)
+├── Core
+│   ├── 2.1   (Proto-2.1 about 2,900 years ago)
+│   └── 2.8
+├── Southern (split about 3,700 years ago)
+│   ├── 2.2   (about 3,000 years ago)
+│   ├── 2.9
+│   └── Far Southern (about 3,300 years ago)
+│       ├── 2.3   (about 2,800 years ago)
+│       ├── 2.4   (about 2,800 years ago)
+│       └── 2.11
+├── 2.12 (split about 3,600 years ago)
+└── Western (split about 3,600 years ago; in contact with pre-Family 38 about 3,300–3,100)
+    ├── 2.5   (about 2,900 years ago)
+    └── Island (about 3,000 years ago)
+        ├── 2.6   (about 2,700 years ago)
+        ├── 2.7   (about 2,700 years ago)
+        └── 2.10
+```
+
+### Comparing the branches
+
+Tones are written as in the proto: acute for high, no mark for low, circumflex for falling; a macron in 2.1 marks its new mid tone. Hyphens mark class suffixes where the branch still treats them as separate.
+
+| Proto | 2.1 | 2.2 | 2.3 | 2.4 | 2.5 | 2.6 | 2.7 | Meaning |
+|---|---|---|---|---|---|---|---|---|
+| \**núgu-na* | núgu-na | nugu-na | nuku-nɔ | nugu-n | núg-na | nûk | nogona | person |
+| \**yàli-na* | yali-na | yal-na | yali-na | yali-n | yali-na | yal | yalina | woman |
+| \**bíne-na* | ɓíne-na | bin-na | pine-na | bine-n | bín-na | bîn | binena | child |
+| \**túmbu-dɛ* | túmbu-ɗɛ | tumbu-de | θubu-to | tumu-t | túm-da | tûm | dovode | head |
+| \**ŋíri-dɛ* | ŋíri-ɗɛ | ŋi-ḍe | ŋiri-te | ŋiri-t | ŋír-da | ŋîl | ŋiride | eye |
+| \**bɔ́ko-dɛ* | ɓɔ́ko-ɗɛ | boko-de | pɔxo-to | bɔqo-t | bák-da | bɔ̂k | bogode | hand |
+| \**kɛ́nde-dɛ* | cɛ́nde-ɗɛ | kende-de | xede-te | kɛne-t | kán-da | kɛ̂n | gedede | foot |
+| \**fùsa-dɛ* | fusa-ɗɛ | puṯa-de | husa-te | fusa-t | fusa-da | fu | fosade | bone |
+| \**jɛ̀ri-wo* | jɛri-wo | jer-wo | ceri-we | jɛri | jari-wu | jɛl | zeriwo | water |
+| \**fúla-wo* | fúla-wo | pul-wo | hula-we | fula | fúl-wu | fûl | folawo | rain |
+| \**mbúya-ka* | mbūya-ka | mbuya-ka | buya-xa | buya-q | búy-ka | mbû | boyaga | river |
+| \**ŋgúru-dɛ* | ŋgūru-ɗɛ | ŋgu-ḍe | guru-to | guru-t | gúr-da | ŋgûl | gorode | spring |
+| \**gɛ́ndɛ-ka* | gɛ̄ndɛ-ka | gende-ka | kede-xa | gɛnɛ-q | gán-ka | gɛ̂n | gedega | tree |
+| \**tálo-dɛ* | tálo-ɗɛ | tal-de | θalo-to | talo-t | tál-da | tâl | dalode | stone |
+| \**mbàsa-wo* | mbasa-wo | mbaṯa-wo | basa-we | basa | basa-wu | mba | basawo | fire |
+| \**wúri-ka* | wúri-ka | wur-ka | wuri-xa | wuri-q | wúr-ka | wûl | woriga | sun |
+| \**kúbi-dɛ* | kúɓi-ɗɛ | kubi-de | xupi-te | qubi-t | kúb-da | kûp | govide | house |
+| \**bùla-ka* | ɓula-ka | bul-ka | pula-xa | bula-q | bula-ka | bul | bolaga | dog |
+| \**wúla-yá* | wúla-yá | wul-wo | wula-we | wula | wúl-yá | wûl | wolaya | god |
+| \**tála* | tála | tala | θala | tala | tál | tâl | dala | see |
+| \**jɛ́* | jɛ̄ | je | ce | jɛ | já | jɛ́ | ze | eat |
+| \**kúma* | kúma | kuma | xuma | quma | kúm | kûm | goma | die |
+| \**ndí* | ndī | ndi | di | di | dí | ndí | di | two |
+| \**tòlu* | tolu | tolu | θolu | tolu | tulu | tol | dolo | five |
+
+**Main sound correspondences.** "∅" means the sound was lost.
+
+| Proto | 2.1 | 2.2 | 2.3 | 2.4 | 2.5 | 2.6 | 2.7 |
+|---|---|---|---|---|---|---|---|
+| \**p* | p | p | f | p | p | p | b |
+| \**t* | t | t | θ | t | t | t | d |
+| \**k* | k; c before front vowels | k | x | k; q before back vowels | k | k | g |
+| \**b* | ɓ | b | p | b; -p at the end | b | b; -p at the end | b; v between vowels |
+| \**d* | ɗ | d | t | d; -t at the end | d | d; -t at the end | d |
+| \**g* | g | g | k | g | g | g; -k at the end | g |
+| \**mb*, \**ŋg* | mb, ŋg | mb, ŋg | b, g | b, g first; m, ŋ inside | b, g first; m, ŋ before a consonant | mb, ŋg; -m, -ŋ at the end | b, g |
+| \**f* | f | p | h | f | f | f; -p at the end | f |
+| \**s* | s | ṯ | s | s | s | h | s |
+| \**h* | ∅ | ∅ | ∅ | h | x | ∅ | h |
+| \**r* | r | r; with a following dental, a retroflex | r | r | r | l | r |
+| \**ɛ*, \**ɔ* | ɛ, ɔ | e, o | e, ɔ | ɛ, ɔ | a, a | ɛ, ɔ | e, o |
+| \**e*, \**o*, \**u* | e, o, u | e, o, u | e, o, u | e, o, u | i, u, u | e, o, u | e, o, o |
+| high tone | high; mid after voiced stops | lost | lost | lost | high | falling (high in one-syllable roots) | lost |
+
+On top of these, 2.2 loses the second vowel of a root after *l*, *r*, *n*, *m*; 2.3 harmonizes its suffix vowels; 2.4 fronts the vowels of a root before *-i* (umlaut); 2.5 loses a low vowel after a high one; and 2.6 loses every syllable after the first.
+
+### Branch 2.1
+
+*About 177 million speakers today · centred around 1°S 111°W, the old homeland · tropical dry forest, rainforest and savanna · Proto-2.1 spoken about 2,900 years ago · hoe farmers of grain and tubers, with some wet rice, and irrigation on the desert edge*
+
+Branch 2.1 never left. It holds two-thirds of the family, and its six sub-branches reach from the coast at 13°S to the desert near 16°N. It is the most conservative branch in its grammar, but its sounds took on a look of their own from the lowland farmers of Family 8.
+
+**Sound changes** (`2.1.rules`):
+1. *h* was lost everywhere: \**hɔ́yi-na* (guest) became \**ɔ́yi-na*.
+2. Plain *b* and *d* became implosives, *ɓ* and *ɗ*, made with the larynx drawn down so that air flows inward. After a nasal they stayed as they were: \**bɔ́ko-dɛ* (hand) became \**ɓɔ́ko-ɗɛ*, but *mb* and *nd* are unchanged. Implosives are a mark of Family 8, the family's oldest neighbour.
+3. **A new mid tone.** A high tone right after *g*, *j* or a prenasalized stop was pulled down to mid: \**ŋgúru-dɛ* (spring) became \**ŋgūru-ɗɛ*, \**ndí* (two) \**ndī*. Voiced consonants lower the pitch of the next vowel in many languages; here the lowering became a tone of its own, as in the "depressor" consonants of Zulu. The new implosives did not have this effect. 2.1 thus has three level tones.
+4. *k* became *c* (the *ch* of *church*) before front vowels: \**kɛ́nde-dɛ* (foot) became \**cɛ́nde-ɗɛ*, and \**kémba* (hundred) \**cémba*.
+
+**Grammar.** 2.1 keeps all eight classes, the cases marked by tone, the postpositions and the verb-final order. Its changes are additions:
+- **Serial verbs** from the Family 8 area. A second verb now does what an extension or postposition used to do. "Give" after another verb marks the person who benefits, beside the old applicative.
+- **The omen particle *lóm***, borrowed from the Nukhkhē of Family 36 (\**lőm*), who had it from the Hanëinkhē. It ends a statement and means "I feel it in the stone": a hunch or an omen. Humans cannot read the stone, and 2.1 speakers know it; the particle marks a feeling that the speaker is willing to be judged by.
+- **Mid-tone objects.** Because of the new mid tone, the object form of class 4 has a mid tone (\**-jī*), not a high one. Speakers learn it as an exception.
+
+| Proto-2.1 | Gloss | Translation |
+|---|---|---|
+| \**Yali-na ɓíne-ná kúnda-ɗɛ́ túla-i fá-i-na.* | woman-SUBJ child-OBJ yam-OBJ cook-PFV give-PFV-CL1 | The woman cooked the yam for the child. |
+| \**Fúla-wo nyí-ndɛ-wo lóm.* | rain-SUBJ come-FUT-CL7 OMEN | Rain is coming; I feel it in the stone. |
+
+**New words.**
+- \**lóm* (an omen, "felt in the stone"), from Family 36.
+- \**jɛri-gaɓa-ɗɛ* (paddy), "water-field", for the wet rice of the coasts and deltas.
+- \**núgu-yá* (one of the [[oruinkhe]]), "a marked person". The old word for a marked child grew into the name of a people: children born with shining lines in the eyes are now known to be Oruinkhē, and about 4 million Oruinkhē speak 2.1 languages.
+- \**tarámpa* (water channel), the old Nukhkhē loan, became the everyday word in the irrigated desert of sub-branch 2.1.3.
+
+**Speech and use.**
+- The courtesy of class 8 lives on: one places a neighbour's field in the blessed class, never one's own.
+- An omen with *lóm* is a pledge, as among the Nukhkhē. A speaker whose omens fail is said to have "a deaf stone".
+- Disputes are still settled in a slow voice. With three tones, a mumbled object can now be taken for a subject in more ways, and the proverb "an angry mouth beats the wrong man" is quoted more than ever.
+
+**Words.**
+
+| Proto-Family 2 | Proto-2.1 | Meaning |
+|---|---|---|
+| \**núgu-na* | \**núgu-na* | person |
+| \**bíne-na* | \**ɓíne-na* | child |
+| \**ŋgɔ́ri-na* | \**ŋgɔ̄ri-na* | elder sibling |
+| \**hɔ́yi-na* | \**ɔ́yi-na* | stranger, guest |
+| \**kɛ́nde-dɛ* | \**cɛ́nde-ɗɛ* | foot |
+| \**bɔ́ko-dɛ* | \**ɓɔ́ko-ɗɛ* | hand |
+| \**dùbu-dɛ* | \**ɗuɓu-ɗɛ* | cloud |
+| \**ŋgúru-dɛ* | \**ŋgūru-ɗɛ* | spring |
+| \**mbúya-ka* | \**mbūya-ka* | river |
+| \**gɛ́ndɛ-ka* | \**gɛ̄ndɛ-ka* | tree |
+| \**hàla-wo* | \**ala-wo* | grass |
+| \**gàba-dɛ* | \**gaɓa-ɗɛ* | field |
+| \**jɛ́mbe-dɛ* | \**jɛ̄mbe-ɗɛ* | hoe |
+| \**kúbi-dɛ* | \**kúɓi-ɗɛ* | house |
+| \**kɛ́rɛ-ka* | \**cɛ́rɛ-ka* | parrot |
+| \**ŋgándu-ka* | \**ŋgāndu-ka* | crocodile |
+| \**bùla-ka* | \**ɓula-ka* | dog |
+| \**wúla-yá* | \**wúla-yá* | god |
+| \**gúŋa* | \**gūŋa* | hear |
+| \**kɛ́la* | \**cɛ́la* | say |
+| \**jɛ́* | \**jɛ̄* | eat |
+| \**hɛ́ma* | \**ɛ́ma* | sing |
+| \**ndí* | \**ndī* | two |
+| \**kémba* | \**cémba* | hundred |
+
+### Branch 2.2
+
+*About 70 million speakers today · centred around 43°S 118°W · temperate broadleaf and subtropical humid forest, cooler and drier than the homeland · Proto-2.2 spoken about 3,000 years ago · rain-fed grain farmers*
+
+Branch 2.2 went farthest south of the large western groups, into the old homeland of Family 27 (central Selidō grain farmers). Many speakers of that family took up 2.2, and their speech left a clear stamp on it.
+
+**Sound changes** (`2.2.rules`):
+1. The blessed class merged with class 7: \**wúla-yá* (god) became \**wul-wo*. (This is a change of grammar, not of sound, shared by the whole Southern group.)
+2. **Tone was lost**, as in all the Southern branches. High and low fell together.
+3. **No fricatives**, from Family 27, which had none. *f* became *p*, *s* became a dental stop *ṯ* (the tongue against the teeth), and *h* was lost: \**fámba-na* (chief) became \**pamba-na*, \**síli-ka* (snake) \**ṯil-ka*. Dental *ṯ* and ordinary *t* now contrast.
+4. Seven vowels became five: *ɛ* fell together with *e*, and *ɔ* with *o*.
+5. **Stress on the first syllable**, also from Family 27. The last vowel of a two-syllable root dropped before a suffix after *l*, *r*, *n* or *m*: \**yàli-na* (woman) became \**yal-na*, \**jɛ̀ri-wo* (water) \**jer-wo*.
+6. **Retroflex consonants.** *r* merged with a following *t*, *d*, *n* or *l* into one sound made with the tip of the tongue curled back: \**ŋgúru-dɛ* (spring) became \**ŋgu-ḍe*, \**ŋgɔ́ri-na* (elder sibling) \**ŋgo-ṇa*. Family 27 had a full retroflex series, so the new sounds felt natural to its speakers, and they brought more in loans (below).
+
+**Grammar.**
+- **Objects.** With the tones gone, subject and object looked alike. The old \**ma*, used only before blessed objects, now stands before every object.
+- **Verb first.** Family 27 was verb–subject–object, and 2.2 became so too. The verb already carried subject agreement, so a clause could begin with it and lose nothing.
+- **Possessors after the noun**, joined by the class pronoun of the thing owned: \**kubi-de e-de yal-na* "the house, its, the woman's", the woman's house. The old falling-tone possessor was lost with the tones.
+- **A dual for "we two"**, \**mi-ndi* (from \**mì* I and \**ndí* two), on the model of Family 27's three numbers. It is used most of all by a married couple of themselves.
+
+| Proto-2.2 | Gloss | Translation |
+|---|---|---|
+| \**Tul-i-na yal-na ma kunda-de.* | cook-PFV-CL1 woman-CL1 OBJ yam-CL5 | The woman cooked the yam. |
+| \**Tal-i-na pamba-na ma ŋgur-wo.* | see-PFV-CL1 chief-CL1 OBJ spring-CL7 | The chief saw the blessed spring. |
+
+In the second sentence the spring is "blessed" only by its class: it has moved from class 5 (things) to class 7 (masses), which now holds the old blessed class as well.
+
+**New words.** Words for the cooler forest, its animals and its seasons came from Family 27, keeping their retroflex sounds:
+- \**pulaṛ-wo* (snow), from \**pulaṛ*;
+- \**ṭulpa-wo* (winter), from \**ṭulpa*;
+- \**kaṛuṇ-ka* (oak), from \**kaṛuṇ*, and \**ṭiwa-ka* (fir), from \**ṭiwa*;
+- \**nuku-ka* (pig), from \**ṉuku*, and \**kawuṭa-ka* (deer), from \**kawuṭa*.
+
+**Speech and use.**
+- With the blessed class gone, people compliment a neighbour's field by moving it into class 7, "the bountiful", and the boasting taboo moved with it.
+- Greetings by the season remain, but the seasons changed: in winter "has the snow left you your path?", in summer "is your water near?".
+- [[hartsapkhe]] of Selidō's south (about 470,000 in the family, most of them in 2.2) are spoken of in class 7, like gods and springs. It is a mark of respect and of unease.
+
+**Words.**
+
+| Proto-Family 2 | Proto-2.2 | Meaning |
+|---|---|---|
+| \**yàli-na* | \**yal-na* | woman |
+| \**bíne-na* | \**bin-na* | child |
+| \**ŋgɔ́ri-na* | \**ŋgo-ṇa* | elder sibling |
+| \**sɔ̀ndi-na* | \**ṯondi-na* | younger sibling |
+| \**fámba-na* | \**pamba-na* | chief |
+| \**ŋíri-dɛ* | \**ŋi-ḍe* | eye |
+| \**fùsa-dɛ* | \**puṯa-de* | bone |
+| \**sìsi-lɔ* | \**ṯiṯi-lo* | hair |
+| \**jɛ̀ri-wo* | \**jer-wo* | water |
+| \**fúla-wo* | \**pul-wo* | rain |
+| \**ŋgúru-dɛ* | \**ŋgu-ḍe* | spring |
+| \**síndi-wo* | \**ṯindi-wo* | forest |
+| \**tálo-dɛ* | \**tal-de* | stone |
+| \**súku-wo* | \**ṯuku-wo* | sand |
+| \**mbàsa-wo* | \**mbaṯa-wo* | fire |
+| \**sàfu-dɛ* | \**ṯapu-de* | granary |
+| \**kɛ́rɛ-ka* | \**ker-ka* | parrot |
+| \**wúla-yá* | \**wul-wo* | god |
+| \**sɔ́ma* | \**ṯoma* | know |
+| \**sámba* | \**ṯamba* | harvest |
+| \**sà* | \**ṯa* | three |
+| \**fíta* | \**pita* | ten |
+
+### Branch 2.3
+
+*About 8 million speakers today · centred around 52°S 77°W · conifer and mixed forest on a cold coast, about 9 °C on average · Proto-2.3 spoken about 2,800 years ago · rain-fed farmers*
+
+Branch 2.3 is the family's coldest large branch. It sits between the herders of Family 13 and the farmers of Family 8's branch 8.3. It took vowel harmony from the first, and kept to its own grain and fields beside the second.
+
+**Sound changes** (`2.3.rules`):
+1. The blessed class merged with class 7, and tone was lost, as in all the Southern branches.
+2. **A great consonant shift**, a chain like the one that turned Latin *pater* into English *father*. It ran in four steps, each making room for the next:
+   - old *h* was lost, and *f* became *h*: \**fùsa-dɛ* (bone) became \**husa-te*;
+   - the plain stops *p*, *t*, *k* became fricatives *f*, *θ* (the *th* of *thin*) and *x* (the *ch* of Scottish *loch*): \**tàta-na* (father) became \**θaθa-na*, \**kúbi-dɛ* (house) \**xupi-te*;
+   - the voiced stops lost their voice, *b d g j* becoming *p t k c*: \**bíne-na* (child) became \**pine-na*;
+   - the prenasalized stops lost their nasal and became plain *b d g j*: \**mbɛ̀ri-ka* (goat) became \**beri-xa*.
+3. *ɛ* fell together with *e*, leaving three pairs of vowels: *i/u*, *e/o*, *a/ɔ*.
+4. **Rounding harmony.** A suffix vowel takes the rounding of the vowel before it, and the rule runs through a whole chain of suffixes: \**núgu-na* (person) became \**nuku-nɔ*, \**túmbu-dɛ* (head) \**θubu-to*, but \**gɛ́ndɛ-ka* (tree) \**kede-xa*. Harmony of rounding is the mark of the herders of Family 13, and 2.3 took it from them.
+
+**Grammar.**
+- **Objects** take \**ma*, as in all the Southern branches.
+- **A general plural.** The old plural classes (2, 4, 6) wore out, and the suffix of class 6, \**-lɔ*, became a plural for every noun, added after the class suffix and harmonizing like any other: \**kede-xa-la* (trees), \**nuku-nɔ-lɔ* (people). One old plural survives as a word of its own: \**nuku-pu*, once "people", now means "kin, one's own household".
+- **A trace evidential.** Family 13 marks what is known from tracks. 2.3 built its own marker on the same idea, from \**xede-te* (foot, footprint), placed at the end of the clause. It means "I know it by the traces", from tracks in snow, a broken branch or a gnawed bone.
+- Word order stays subject–object–verb, and the language is as agglutinative as the proto, but its long harmonizing words make it sound most like the steppe languages to the east.
+
+| Proto-2.3 | Gloss | Translation |
+|---|---|---|
+| \**Yali-na ma xuda-te θula-i-na.* | woman-CL1 OBJ yam-CL5 cook-PFV-CL1 | The woman cooked the yam. |
+| \**Pula-xa ma xuxu-xɔ xuma-si-i-xa xede-te.* | dog-CL3 OBJ chicken-CL3 die-CAUS-PFV-CL3 TRACE | A dog killed the chicken (I can tell by the tracks). |
+
+**New words.**
+- **Words built on bone**, shared with 2.4 and 2.11: \**husa-ceri-we* (ice, "bone-water"), \**husa-hila-we* (snow, "bone-rain"), \**husa-sisi-la* (frost, "bone-hair"). Ice is hard and white, and the dead are believed to leave only bones and cold behind. Harmony runs through compounds too, which is why "rain" here is *-hila-* and not *-hula-*.
+- \**sisi-kede-xa* (conifer), "hair-tree", for the needled trees.
+- From the herders of Family 13: \**kelat-xa* (horse), from \**kelat*, and \**cepek-xa* (sheep), from \**chepek*.
+
+**Speech and use.**
+- The seasonal greeting asks about winter: "has the bone-water found you?" The answer is always "not yet".
+- A claim made with the trace marker can be challenged: "show me the foot". A hunter who cannot is mocked as "a man who tracks in the dark".
+
+**Words.**
+
+| Proto-Family 2 | Proto-2.3 | Meaning |
+|---|---|---|
+| \**núgu-na* | \**nuku-nɔ* | person |
+| \**gòmba-na* | \**koba-na* | man |
+| \**bíne-na* | \**pine-na* | child |
+| \**tàta-na* | \**θaθa-na* | father |
+| \**túmbu-dɛ* | \**θubu-to* | head |
+| \**bɔ́ko-dɛ* | \**pɔxo-to* | hand |
+| \**kɛ́nde-dɛ* | \**xede-te* | foot |
+| \**fùsa-dɛ* | \**husa-te* | bone |
+| \**jɛ̀ri-wo* | \**ceri-we* | water |
+| \**fúla-wo* | \**hula-we* | rain |
+| \**gɛ́ndɛ-ka* | \**kede-xa* | tree |
+| \**tòmbo-ka* | \**θobo-xɔ* | palm |
+| \**tálo-dɛ* | \**θalo-to* | stone |
+| \**wúri-ka* | \**wuri-xa* | sun |
+| \**kúnda-dɛ* | \**xuda-te* | yam, tuber |
+| \**kúbi-dɛ* | \**xupi-te* | house |
+| \**kúku-ka* | \**xuxu-xɔ* | chicken |
+| \**bùla-ka* | \**pula-xa* | dog |
+| \**kúfi-ka* | \**xuhi-xa* | ghost |
+| \**tála* | \**θala* | see |
+| \**kúma* | \**xuma* | die |
+| \**fíta* | \**hiθa* | ten |
+| \**kémba* | \**xeba* | hundred |
+
+### Branch 2.4
+
+*About 7.4 million speakers today · centred around 41°S 65°W · Mediterranean woodland and scrub in hill country, about 430 m up · Proto-2.4 spoken about 2,800 years ago · rain-fed farmers*
+
+Branch 2.4 lives in hill country with dry summers, surrounded on three sides by the [[hirkhe]] of Family 33 (Hirkhē 2), whose languages are built of roots and vowel patterns. Its own grammar was pulled the same way.
+
+**Sound changes** (`2.4.rules`):
+1. The blessed class merged with class 7, and tone was lost, as in all the Southern branches.
+2. **Umlaut.** Before a suffix *-i* (the perfective) or *-ji* (the plural of class 3), the back vowels of a root moved to the front: *a* became *ɛ*, *ɔ* became *œ*, *o* became *ø*, *u* became *y* (the vowel of French *tu*). So \**tála-i-na* (saw) became \**tɛlɛ-i-n*, and \**kúku-ji* (chickens) \**kyky-i*. This is the change that gave German *Füße* beside *Fuß*.
+3. **Uvulars**, from the Hirkhē: *k* was pulled back to *q* (a *k* made at the back of the throat) before *a*, *ɔ*, *o* and *u*. Fronted vowels kept *k*, so "chicken" and "chickens" now differ in their consonants as well: \**ququ-q*, \**kyky-i*.
+4. Prenasalized stops became plain voiced stops at the start of a word and plain nasals inside it: \**mbúya-ka* (river) became \**buya-q*, \**gɛ́ndɛ-ka* (tree) \**gɛnɛ-q*.
+5. **The last vowel went.** The vowel of a word-final suffix was lost, so the class suffixes shrank to single consonants. Final *w* vanished and final *j* became *i*. Class 7 is now no suffix at all: \**jɛ̀ri-wo* (water) became \**jɛri*.
+6. Final *d* and *b* lost their voice: \**kúbi-dɛ* (house) became \**qubi-t*.
+
+**Grammar.**
+- **Classes as final consonants.** The eight classes became four genders, each shown by the last consonant of the noun: *-n* (persons), *-q* (living things), *-t* (things) and nothing (masses, and blessed things). Plurals are *-p* (persons), *-i* (living things) and *-l* (things). Agreement goes on as before, with these same consonants.
+- **Plurals and aspect by vowel change.** Because umlaut struck only before *-i*, the plural of living things and the perfective of verbs are shown twice, by a vowel change in the root and by the ending: \**bula-q* (dog), \**bylɛ-i* (dogs); \**tala-a-n* (sees), \**tɛlɛ-i-n* (saw). Speakers who also spoke Hirkhē, whose plurals are made by changing vowels, came to treat the vowel change as the real marker, and in the modern languages the ending is often dropped.
+- **Objects** take \**ma*; the order stays subject–object–verb.
+
+| Proto-2.4 | Gloss | Translation |
+|---|---|---|
+| \**Yali-n ma quna-t tylɛ-i-n.* | woman-CL1 OBJ yam-CL5 cook.PFV-PFV-CL1 | The woman cooked the yam. |
+| \**Fama-n ma guru tɛlɛ-i-n.* | chief-CL1 OBJ spring.CL7 see.PFV-PFV-CL1 | The chief saw the blessed spring. |
+
+**New words.**
+- Bone words shared with 2.3: \**fusa-jɛri* (ice), \**fusa-fula* (snow), \**fusa-sisi-l* (frost).
+- From the Hirkhē: \**sikil* (salt), from \**shikl*; \**baqul* (well), from \**baxûl*; \**qinis-q* (thornbush), from \**qinz*. The Hirkhē *x* was heard as *q*.
+- Family 29 (south Bēsadō steppe herders) later took \**nama* (grain) and \**safu-t* (granary) from 2.4, as *nama* and *safu*.
+
+**Speech and use.**
+- **A night form.** The Hirkhē speak differently by night, and 2.4 speakers near them do too. After dark, wells, water and the dead are not named; a well is "the sweet place", water is "the cool", and a ghost is "the one who listens", calqued on the Hirkhē word.
+- Because umlaut makes a word's plural look like a different word, children's mistakes in plurals are a favourite source of jokes.
+
+**Words.**
+
+| Proto-Family 2 | Proto-2.4 | Meaning |
+|---|---|---|
+| \**núgu-na* | \**nugu-n* | person |
+| \**fámba-na* | \**fama-n* | chief |
+| \**hɔ́yi-na* | \**hɔyi-n* | stranger, guest |
+| \**ŋáka-na* | \**ŋaqa-n* | healer, diviner |
+| \**túku-dɛ* | \**tuqu-t* | ear |
+| \**kɛ́nde-dɛ* | \**kɛne-t* | foot |
+| \**dùndu-dɛ* | \**dunu-t* | heart |
+| \**jɛ̀ri-wo* | \**jɛri* | water |
+| \**kàma-wo* | \**qama* | the dry season |
+| \**mbúya-ka* | \**buya-q* | river |
+| \**gɛ́ndɛ-ka* | \**gɛnɛ-q* | tree |
+| \**ndòmo-wo* | \**domo* | earth, soil |
+| \**kúnda-dɛ* | \**quna-t* | yam, tuber |
+| \**jɛ́mbe-dɛ* | \**jɛme-t* | hoe |
+| \**kúbi-dɛ* | \**qubi-t* | house |
+| \**kúku-ka* | \**ququ-q* | chicken |
+| \**kúku-ji* | \**kyky-i* | chickens (class 4) |
+| \**bùla-ka* | \**bula-q* | dog |
+| \**bùla-ji* | \**bylɛ-i* | dogs (class 4) |
+| \**ŋgándu-ka* | \**ganu-q* | crocodile |
+| \**kɔ́ŋi-ka* | \**qɔŋi-q* | monkey |
+| \**wúla-yá* | \**wula* | god |
+| \**kɔ́ra* | \**qɔra* | hoe, dig |
+| \**túla* | \**tula* | cook |
+| \**nàyi* | \**nayi* | four |
+
+### Branch 2.5
+
+*About 2.1 million speakers today · centred around 0° 129°W · rainforest and dry forest on a wet coast · Proto-2.5 spoken about 2,900 years ago · rain-fed farmers, with irrigated valleys*
+
+Branch 2.5 lies at the foot of the mountains of [[langfam-022n-1267w|Family 19 (Nukhkhē 1)]], whose homeland is only a few days' walk away. The two peoples have traded, intermarried and worked channels together for three thousand years, and 2.5 has drifted toward the Nukhkhē in sound and in grammar. It went in a direction quite unlike the Southern branches: it kept its tones but changed its alignment.
+
+**Sound changes** (`2.5.rules`):
+1. **Three vowels**, as in the Nukhkhē languages: *e* became *i*, *o* became *u*, and *ɛ* and *ɔ* both became *a*. \**kɛ́nde-dɛ* (foot) became \**kán-da*, \**mɔ̀nyo-wo* (blood) \**manyu-wu*.
+2. *h* became *x*, the rough *ch* of the Nukhkhē: \**hɔ́yi-na* (guest) became \**xáy-na*.
+3. Prenasalized stops lost their nasal at the start of a word: \**mbúya-ka* (river) became \**búy-ka*.
+4. **Syncope.** A low-toned vowel right after a high-toned syllable was lost, before a suffix or at the end of a bare root. This made clusters of consonants, which the Nukhkhē love: \**ŋíri-dɛ* (eye) became \**ŋír-da*, \**kúbi-dɛ* (house) \**kúb-da*, and the verb roots \**tála* (see), \**túla* (cook) became \**tál*, \**túl*.
+5. In the new clusters, a prenasalized stop kept only its nasal (also at the end of a word), and a voiced stop lost its voice before a voiceless one: \**gɛ́ndɛ-ka* (tree) became \**gán-ka*, \**bɛ́ndɛ* (dance) \**bán*.
+
+**Grammar.**
+- **Ergative alignment**, from the Nukhkhē. The proto passive, "the yam was cooked with the woman", became the ordinary way to say "the woman cooked the yam". The patient took the bare form and the verb's agreement, and the doer kept the postposition \**ku* (with), which became the ergative marker. As in the Nukhkhē languages, the same marker also marks the tool. An intransitive subject stays bare. Once every transitive clause was built this way, the passive suffix \**-ku-* became redundant and fell out of use.
+- **The tonal object** was lost: the bare form now covers both intransitive subjects and objects. The high-toned object form survives only in a few fixed phrases.
+- The classes and the verb-final order remain.
+
+| Proto-2.5 | Gloss | Translation |
+|---|---|---|
+| \**Yali-na ku kún-da túl-i-da.* | woman-CL1 ERG yam-CL5 cook-PFV-CL5 | The woman cooked the yam. (The verb agrees with the yam.) |
+| \**Yali-na da-nda-na.* | woman-CL1 go-FUT-CL1 | The woman will go. |
+
+**New words.**
+- **Rock directions.** 2.5 took the Nukhkhē way of reckoning space by the hard and the soft rock, and the words with it: \**tukár* (toward the hard side, the ridges) from \**tkàr*, and \**pusúl* (toward the soft side, the slopes and rivers) from \**psùl*. 2.5 allows clusters only inside words, so it put a vowel between their first consonants.
+- **Irrigation**: \**tarámpa* (water channel), the old loan, is now the centre of a large vocabulary of sluices and shares of water, and the Nukhkhē mining words \**kirít* (metal) and \**kulúŋ* (tunnel) are everyday words.
+- **Sea words**, Proto-Western loans from pre-Family 38: \**tapu-ka* (canoe, in class 3), \**ludu* (sea), \**saki* (reef), \**pagi* (paddle).
+- **Crocodile.** Sound change made "tree" and "crocodile" both \**gán-ka*, so the crocodile was renamed \**búy-bula-ka*, "river-dog".
+
+**Speech and use.**
+- Water rights are argued at the channel, and a speaker who claims a share must stand on the hard-rock side of it.
+- The 2.5 speakers say of a Nukhkhē that "they talk with their teeth", and the Nukhkhē say of them that "they sing instead of talking". Both are proud of it.
+
+**Words.**
+
+| Proto-Family 2 | Proto-2.5 | Meaning |
+|---|---|---|
+| \**núgu-na* | \**núg-na* | person |
+| \**bíne-na* | \**bín-na* | child |
+| \**ŋgɔ́ri-na* | \**gár-na* | elder sibling |
+| \**hɔ́yi-na* | \**xáy-na* | stranger, guest |
+| \**túmbu-dɛ* | \**túm-da* | head |
+| \**ŋíri-dɛ* | \**ŋír-da* | eye |
+| \**kɛ́nde-dɛ* | \**kán-da* | foot |
+| \**mɔ̀nyo-wo* | \**manyu-wu* | blood |
+| \**jɛ̀ri-wo* | \**jari-wu* | water |
+| \**mbúya-ka* | \**búy-ka* | river |
+| \**ŋgúru-dɛ* | \**gúr-da* | spring |
+| \**gɛ́ndɛ-ka* | \**gán-ka* | tree |
+| \**ŋgándu-ka* | \**gán-ka* | crocodile |
+| \**tálo-dɛ* | \**tál-da* | stone |
+| \**ndòmo-wo* | \**dumu-wu* | earth, soil |
+| \**kúnda-dɛ* | \**kún-da* | yam, tuber |
+| \**bɛ́ri-wo* | \**bár-wu* | luck, blessing |
+| \**tála* | \**tál* | see |
+| \**sɔ́ma* | \**sám* | know |
+| \**sámba* | \**sám* | harvest |
+| \**bɛ́ndɛ* | \**bán* | dance |
+| \**kémba* | \**kím* | hundred |
+
+### Branch 2.6
+
+*About 1.9 million speakers today · centred around 1°S 150°W · lowland rainforest and stone forest (fields of limestone pinnacles), on coasts with more than 3,000 mm of rain a year · Proto-2.6 spoken about 2,700 years ago · garden farmers and forest foragers*
+
+Branch 2.6 lives far out in the west, beside the largest branch of Family 8 (8.2.1, about 16 million speakers) and the Nukhkhē of Family 71. It changed more than any other large branch: its words wore down to single syllables, and it became isolating, like its Family 8 neighbours.
+
+**Sound changes** (`2.6.rules`):
+1. *h* was lost, then *s* weakened to *h*, and *r* and *l* merged as *l*: \**síko-wo* (night) became \**hîk*.
+2. **All suffixes wore away.** The class suffixes and the verb endings were lost, and the tones of the suffixes went with them.
+3. **Contour tones.** The tone of a root's second syllable moved onto the first: high followed by low made a falling tone. So \**tála* (see) became \**tâl*. A high tone survives only in roots that had one syllable, such as \**fá* (give) and \**nyí* (come). A low followed by a high would give a rising tone, but such roots were few.
+4. **One syllable.** The second syllable of the root was lost. Its consonant survived as a final one: nasals and prenasalized stops as *-m*, *-n*, *-ŋ*; stops and *f* as unreleased *-p*, *-t*, *-k*; *l* as *-l*. So \**kúbi-dɛ* (house) became \**kûp*, \**gɛ́ndɛ-ka* (tree) \**gɛ̂n*, \**ŋgúru-dɛ* (spring) \**ŋgûl*.
+
+The result is a language of short words with three tones (high, low and falling) and seven possible final consonants, much like Earth's Cantonese in its look.
+
+**Grammar.**
+- **Isolating.** With no suffixes left, every word is one unchanging form. Tense and aspect are shown by separate words; the commonest marker of a finished act is \**dɔ* (go) at the end of the clause, "the cooking went".
+- **Object by "take".** The tonal cases were gone, so the object is introduced by the verb \**bɔ* (take), in a series with the main verb: "woman take yam cook". This is the path of Mandarin *bǎ*, and serial verbs are the rule in Family 8 next door.
+- **Classifiers.** The noun classes vanished with their suffixes. In their place, a number takes a classifier, a noun used to sort what is counted: \**nûk* (person) for people, \**gɛ̂n* (tree) for long things, \**tâl* (stone) for round things, \**kûp* (house) for hollow things and containers. The old blessed class survives as one of them: \**wûl* (god, from the class 8 noun \**wúla-yá*) counts blessed things.
+- Homophones are many (\**tûk* is "ear", \**tûl* "cook"; \**kûp* is both "house" and "ghost"), so speakers use pairs of words: "ghost" is \**kûp nûk*, "ghost-person". \**wûl* is both "sun" and "god", and priests hold that this is no accident.
+- Word order stays subject–object–verb.
+
+| Proto-2.6 | Gloss | Translation |
+|---|---|---|
+| \**Yal bɔ kûn tûl dɔ.* | woman take yam cook go | The woman cooked the yam. |
+| \**Ha wûl ŋgûl.* | three CL.blessed spring | three blessed springs |
+
+**New words.**
+- \**tâl hîn* (stone forest), "stone-forest", and \**gɛ̂n tâl* (a stone pinnacle), "tree of stone".
+- Sea words from Proto-Western: \**tap* (canoe), \**lot* (sea), \**hak* (reef), \**pak* (paddle).
+- From Family 8, words for forest fruits and lianas, fitted to the one-syllable shape.
+
+**Speech and use.**
+- **The standing dead.** The pinnacles of the stone forest are believed to be ancestors who stood still too long. They are counted with \**nûk*, the classifier for people: \**ndí nûk gɛ̂n tâl*, "two (persons of) stone trees". One speaks low among them so as not to wake them.
+- With three tones on one syllable, a shout can turn "house" into "ghost". Greetings and requests are said slowly and a little sung.
+
+**Words.**
+
+| Proto-Family 2 | Proto-2.6 | Meaning |
+|---|---|---|
+| \**núgu-na* | \**nûk* | person |
+| \**yàli-na* | \**yal* | woman |
+| \**bíne-na* | \**bîn* | child |
+| \**fámba-na* | \**fâm* | chief |
+| \**túku-dɛ* | \**tûk* | ear |
+| \**bɔ́ko-dɛ* | \**bɔ̂k* | hand |
+| \**kɛ́nde-dɛ* | \**kɛ̂n* | foot |
+| \**fùsa-dɛ* | \**fu* | bone |
+| \**hùfu-wo* | \**up* | breath |
+| \**jɛ̀ri-wo* | \**jɛl* | water |
+| \**ŋgúru-dɛ* | \**ŋgûl* | spring |
+| \**síndi-wo* | \**hîn* | forest |
+| \**gɛ́ndɛ-ka* | \**gɛ̂n* | tree |
+| \**tálo-dɛ* | \**tâl* | stone |
+| \**kúbi-dɛ* | \**kûp* | house |
+| \**kúku-ka* | \**kûk* | chicken |
+| \**kúfi-ka* | \**kûp* | ghost |
+| \**wúla-yá* | \**wûl* | god |
+| \**tála* | \**tâl* | see |
+| \**túla* | \**tûl* | cook |
+| \**fá* | \**fá* | give |
+| \**ndí* | \**ndí* | two |
+| \**sà* | \**ha* | three |
+
+### Branch 2.7
+
+*About 1 million speakers today · centred around 9°S 149°W · rainforest on islands and coasts · Proto-2.7 spoken about 2,700 years ago · garden farmers, fishers and sailors*
+
+Branch 2.7 settled on islands close to the old homeland of the island seafarers of Family 38. Many of those seafarers came to speak 2.7, and the language took their sounds, their word order and some of their oldest customs. Of all the branches it looks least like the proto.
+
+**Sound changes** (`2.7.rules`):
+1. **Tone was lost**, independently of the Southern branches: the seafarers who took up the language had no tones.
+2. The suffixes fused with the stems; class suffixes are no longer cut off.
+3. Prenasalized stops lost their nasal: \**mbɛ̀ri-ka* (goat) became \**beriga*.
+4. **No voiceless stops.** The seafarers had no *p*, *t*, *k*, and in their mouths the voiceless stops became *b*, *d*, *g* and fell together with the voiced ones: \**tàta-na* (father) became \**dadana*. Branch 5.3 of Family 5, farther south among the same seafarers, went the same way; this is an areal change.
+5. *j* became *z*, and *ny* became *n*.
+6. **Four vowels**, *i e a o*, as in Family 38: *u* fell together with *o*, *ɛ* with *e*, *ɔ* with *o*.
+7. *b* became *v* between vowels: \**kúbi-dɛ* (house) became \**govide*.
+
+The result is a language of open syllables and soft voiced consonants: \**nogona* (person), \**gedega* (tree), \**gogoga* (chicken).
+
+**Grammar.**
+- **Verb first.** 2.7 is verb–object–subject, the order of Family 38. It came about through afterthoughts. Speakers often added the subject at the end, with a class pronoun before it ("she cooked the yam, she, the woman"). The pronoun became a subject marker that still agrees with the subject's class: \**ena* before persons, \**ega* before animals, \**ede* before things.
+- **The object** needs no marker: it is the noun right after the verb.
+- **A paucal**, "a few", borrowed with the prefix \**le-* from Family 38, where it names a group the size of a canoe's crew: \**le-nogovo* (a few people, a crew).
+- Verbs keep their old suffixes, now fused: \**dolaina* "she cooked".
+
+| Proto-2.7 | Gloss | Translation |
+|---|---|---|
+| \**Dolaina godade ena yalina.* | cook.PFV.CL1 yam SUBJ.CL1 woman | The woman cooked the yam. |
+| \**Dalaina goroya ena favana.* | see.PFV.CL1 blessed.spring SUBJ.CL1 chief | The chief saw the blessed spring. |
+
+**New words.**
+- \**gove* (head), from Family 38 \**gove*. The sound changes made the inherited "head" and "cloud" both \**dovode*, and the loan settled the clash.
+- **Moon bearings**, the seafarers' compass: \**dago* (toward moonrise, east), \**mabe* (toward moonset, west), \**goro* (the moon-side, north) and \**nade* (the back-side, south), from \**dagho*, \**mabe*, \**ghoro*, \**nade*.
+- Sea words from Proto-Western: \**davo* (canoe), \**lodo* (sea), \**sagi* (reef), \**bage* (paddle). Family 38's own word for the canoe is *safo*; the 2.7 and 38 words have grown apart from one source.
+
+**Speech and use.**
+- **The sea register.** Beyond the reef, 2.7 crews avoid land words and use sea words, as the seafarers do: the pig is "the digger" and fire "the canoe's sun". People at sea are named by their place in the canoe.
+- Blessing is still done with class 8: a lucky canoe is \**davoya*.
+
+**Words.**
+
+| Proto-Family 2 | Proto-2.7 | Meaning |
+|---|---|---|
+| \**núgu-na* | \**nogona* | person |
+| \**gòmba-na* | \**govana* | man |
+| \**tàta-na* | \**dadana* | father |
+| \**fámba-na* | \**favana* | chief |
+| \**túmbu-dɛ* | \**dovode* | head |
+| \**dùbu-dɛ* | \**dovode* | cloud |
+| \**kɛ́nde-dɛ* | \**gedede* | foot |
+| \**jɛ̀ri-wo* | \**zeriwo* | water |
+| \**mbúya-ka* | \**boyaga* | river |
+| \**ŋgúru-dɛ* | \**gorode* | spring |
+| \**gɛ́ndɛ-ka* | \**gedega* | tree |
+| \**tòmbo-ka* | \**dovoga* | palm |
+| \**súku-wo* | \**sogowo* | sand |
+| \**wúri-ka* | \**woriga* | sun |
+| \**kúbi-dɛ* | \**govide* | house |
+| \**jɛ́mbe-dɛ* | \**zevede* | hoe |
+| \**kúku-ka* | \**gogoga* | chicken |
+| \**wúla-yá* | \**wolaya* | god |
+| \**tála* | \**dala* | see |
+| \**kɛ́la* | \**gela* | say |
+| \**jɛ́* | \**ze* | eat |
+| \**tòlu* | \**dolo* | five |
+| \**kémba* | \**geva* | hundred |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 2.8 | 330,000 | 5°S 97°W | coastal savanna; farmers and herders | Core branch, east of the homeland. Split off before the implosives of 2.1, and keeps plain *b* and *d* and *h*. Its herders moved goats and cattle into class 1, the class of persons. |
+| 2.9 | 77,000 | 32°S 123°W | temperate steppe; herders | Southern. Took up herding, and with it the herd number of the steppe herders of Family 29: a suffix for "the herd as a whole". |
+| 2.10 | 57,000 | 1°S 140°W | coastal rainforest; foragers | Island. Keeps all eight classes, but class 8 now holds lucky things of the sea and the reef: good fishing grounds, a whale stranded on the beach. |
+| 2.11 | 40,000 | 49°S 79°W | temperate rainforest on a rain coast; farmers | Far Southern. Has the bone words for ice and snow, but not the rounding harmony of 2.3; it lost its vowels to three, *i a u*. |
+| 2.12 | 11,000 | 28°S 128°W | Mediterranean scrub; herders | Split off early on the road south and kept its two tones, but lost the tonal cases; it shows the object by putting it first (object–subject–verb). It is the tonal neighbour that helped branch 5.5 of Family 5 turn its mutations into tone. |
