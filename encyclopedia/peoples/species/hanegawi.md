@@ -42,7 +42,7 @@ Most peoples regard them as beasts or forest monsters, and many hunt them for th
 - **In other peoples' states:** 77 %.
 - **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
 - **With no state at all:** 23 %.
-- **Living mostly under:** Polity 1 (maritime empire, northeast Ēkudō) (440,000).
+- **Living mostly under:** Polity 1 (empire, northeast Ēkudō) (440,000).
 
 No state of their own: too few to hold a state of their own.
 

@@ -37,11 +37,11 @@ Most peoples consider the Galkhē spirits, sometimes helpful and sometimes dange
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 33 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 67 %.
+- **In other peoples' states:** 43 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 57 %.
 - **With no state at all:** 0 %.
-- **Living mostly under:** Polity 14 (maritime empire, west Selidō) (960,000); Polity 68 (federation of peoples, west Selidō) (780,000).
-- **Zones:** free cities, west Selidō (3.5 million); clan lordships, central Selidō (530,000).
+- **Living mostly under:** Polity 13 (maritime empire, west Selidō) (1.8 million); Polity 44 (kingdom, west Selidō) (340,000); Polity 30 (temple realm, north Selidō) (240,000).
+- **Zones:** free cities, west Selidō (2.5 million); petty kingdoms, central Selidō (870,000).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

@@ -40,10 +40,11 @@ Scholars who have studied them describe a rich culture of mourning and burial am
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 69 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
-- **With no state at all:** 31 %.
-- **Living mostly under:** Polity 3 (empire, north Ēkudō) (1.1 million).
+- **In other peoples' states:** 70 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 3 %.
+- **With no state at all:** 27 %.
+- **Living mostly under:** Polity 3 (empire, north Ēkudō) (1.2 million).
+- **Zones:** chiefdoms, north Ēkudō (51,000).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

@@ -38,17 +38,17 @@ They live mainly in the savannas, river edges, and dry farmland of [[continent-2
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 42 %.
-- **In other peoples' states:** 20 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 21 %.
+- **In states of their own:** 19 %.
+- **In other peoples' states:** 13 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 50 %.
 - **With no state at all:** 17 %.
-- **Living mostly under:** Polity 23 (caravan empire, east Bēsadō) (3.2 million); Polity 12 (great kingdom, west Bēsadō) (1.9 million); Polity 47 (federation of peoples, central Bēsadō) (1.6 million).
-- **Zones:** Savanna Hunkhē (Hunkhē, small polities), central Bēsadō (3.8 million); Savanna Hunkhē (Hunkhē, small polities), central Bēsadō (3.7 million); petty kingdoms, east Bēsadō (1.8 million).
+- **Living mostly under:** Polity 27 (caravan empire, southeast Bēsadō) (2.7 million); Polity 11 (great kingdom, west Bēsadō) (1.9 million).
+- **Zones:** Savanna Hunkhē (Hunkhē, small polities), central Bēsadō (7.9 million); River Hunkhē (Hunkhē, no states), central Bēsadō (6.2 million); Savanna Hunkhē (Hunkhē, small polities), central Bēsadō (4.3 million); petty kingdoms, east Bēsadō (3.4 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **Savanna Hunkhē** (about 42 million): a few kingdoms; 3 states (hunting kingdoms, central Bēsadō, east Bēsadō): Polities 31, 41 and 61.
-- **River Hunkhē** (about 3.2 million): communities inside other peoples' states and cities.
+- **River Hunkhē** (about 18 million): communities inside other peoples' states and cities.
+- **Savanna Hunkhē** (about 27 million): a few kingdoms; 2 states (hunting kingdoms, east Bēsadō): Polities 43 and 66.
 
 <!-- /politics -->
 

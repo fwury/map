@@ -39,11 +39,11 @@ Hapkap hold to bargains with a rigidity other peoples find strange. An agreement
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 48 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 41 %.
-- **With no state at all:** 12 %.
-- **Living mostly under:** Polity 3 (empire, north Ēkudō) (1.1 million); Polity 152 (temple-city, north Ēkudō) (160,000); Polity 150 (temple-city, north Ēkudō) (120,000); Polity 160 (temple-city, north Ēkudō) (110,000).
-- **Zones:** rival temple-cities, northwest Ēkudō (1.3 million).
+- **In other peoples' states:** 49 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 37 %.
+- **With no state at all:** 14 %.
+- **Living mostly under:** Polity 3 (empire, north Ēkudō) (1.2 million); Polity 164 (temple-city, north Ēkudō) (160,000); Polity 160 (temple-city, north Ēkudō) (120,000); Polity 168 (temple-city, north Ēkudō) (110,000).
+- **Zones:** free cities, northwest Ēkudō (1.2 million).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

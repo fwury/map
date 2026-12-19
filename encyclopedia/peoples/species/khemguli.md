@@ -41,9 +41,9 @@ A few Khemguli can sustain a pattern that gives them legs for a time, at great c
 
 - **In states of their own:** 0 %.
 - **In other peoples' states:** 0 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 58 %.
-- **With no state at all:** 42 %.
-- **Zones:** petty kingdoms, southwest Ēkudō (460,000).
+- **In patchwork zones** (many small lordships, clans or assemblies): 64 %.
+- **With no state at all:** 36 %.
+- **Zones:** chiefdoms, southwest Ēkudō (510,000).
 
 No state of their own: too few to hold a state of their own.
 

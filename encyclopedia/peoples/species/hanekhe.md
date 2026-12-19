@@ -35,16 +35,16 @@ Hanëkhē are calm, patient, and deliberate. Like [[talkhe]], their long lives g
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 21 %.
-- **In other peoples' states:** 79 %.
+- **In states of their own:** 23 %.
+- **In other peoples' states:** 77 %.
 - **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
 - **With no state at all:** 0 %.
-- **Living mostly under:** Polity 10 (thalassocracy, large-island) (1.5 million).
+- **Living mostly under:** Polity 12 (thalassocracy, large-island) (1.6 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Herd-Keepers**: hardly any on the map today.
-- **The Basin Farmers** (about 2 million): small principalities; one state, Polity 138 (giants' basin realm, large-island).
+- **The Herd-Keepers** (about 780,000): no state: bands, lineages, clans or herders.
+- **The Basin Farmers** (about 1.2 million): small principalities; one state, Polity 141 (giants' basin realm, large-island).
 
 <!-- /politics -->
 

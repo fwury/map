@@ -35,19 +35,20 @@ Nahkhē must keep their skin moist and avoid long periods in dry air, which limi
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 15 %.
-- **In other peoples' states:** 23 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 4 %.
-- **With no state at all:** 58 %.
-- **Living mostly under:** Polity 33 (federation of peoples, northeast Ēkudō) (5.6 million); Polity 1 (maritime empire, northeast Ēkudō) (1.9 million).
+- **In states of their own:** 7 %.
+- **In other peoples' states:** 22 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 7 %.
+- **With no state at all:** 65 %.
+- **Living mostly under:** Polity 38 (federation of peoples, northeast Ēkudō) (4.5 million).
+- **Zones:** temple lands, northeast Ēkudō (2.4 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Coral-Tower Peoples** (about 83,000): no state: bands, lineages, clans or herders.
-- **The Kelp Coast Clans** (about 13 million): no state: bands, lineages, clans or herders.
-- **The Upwelling Fleets** (about 180,000): no state: bands, lineages, clans or herders.
-- **The Lagoon Kingdoms** (about 47 million): a few kingdoms; 4 states (lagoon kingdoms, north Ēkudō, southeast Ēkudō, island, northeast Ēkudō): Polities 75, 98, 100 and 124.
-- **The Pearl Houses**: hardly any on the map today.
+- **The Kelp Coast Clans** (about 12 million): no state: bands, lineages, clans or herders.
+- **The Upwelling Fleets** (about 7.2 million): no state: bands, lineages, clans or herders.
+- **The Coral-Tower Peoples** (about 12 million): no state: bands, lineages, clans or herders.
+- **The Lagoon Kingdoms** (about 12 million): a few kingdoms; one state, Polity 126 (lagoon kingdom, southeast Ēkudō).
+- **The Pearl Houses** (about 17 million): small principalities; 4 states (pearl houses, north Ēkudō, central Ēkudō, northeast Ēkudō): Polities 128, 133, 135 and 138.
 
 <!-- /politics -->
 

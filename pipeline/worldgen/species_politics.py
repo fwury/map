@@ -29,103 +29,125 @@ STATE_MIN = 1.2e6
 
 
 def _b(F, *bs):
-    return np.isin(F.b, bs)
+    return np.isin(F.b, bs).astype(float)
 
 
-# people key -> list of (subgroup, form, structure name, government, test). The first test
-# that a region passes decides its subgroup; the last entry is the default.
+def _near(F, *bs):
+    """Closeness to the nearest region of these biomes: 1 there, falling off over 1,500 km."""
+    return 1.0 - np.clip(F.dist(bs) / 1500.0, 0, 1)
+
+
+def _dry(F):
+    return 1.0 - np.clip(F.p / 1500.0, 0, 1)
+
+
+def _rel(F):
+    return np.clip(F.relief / 2000.0, 0, 1)
+
+
+def _shore(F):
+    return 1.0 - np.clip(F.dcoast / 300.0, 0, 1)
+
+
+# people key -> list of (subgroup, form, structure name, government, share, score). Each
+# subgroup in turn takes the regions that score highest for it among those not yet taken,
+# until it holds its share of the people (the shares are from the article). The last entry
+# takes the rest. Scores are rough and smooth, so subgroups come out as coherent areas.
 SUBGROUPS = {
     "gulikhe": [
-        ("The Lily-Sea Folk", "stateless", None, None, lambda F: _b(F, LILY)),
-        ("The Marsh Clans", "stateless", None, None, lambda F: _b(F, MARSH) & ~F.coast),
-        ("The Terrace Serpent-Clans", "commons", "serpent-clans", None, lambda F: F.relief > 900),
-        ("The Monsoon Port-Principalities", "principalities", "port principality",
-         "merchant princes", lambda F: F.coast & (F.dcoast < 60)),
+        ("The Lily-Sea Folk", "stateless", None, None, 0.11, lambda F: _near(F, LILY) + 0.3 * _b(F, MARSH)),
+        ("The Terrace Serpent-Clans", "commons", "serpent-clans", None, 0.12, lambda F: _rel(F)),
+        ("The Marsh Clans", "stateless", None, None, 0.11, lambda F: _near(F, MARSH, MANGROVE)),
+        ("The Monsoon Port-Principalities", "principalities", "port principality", "merchant princes", 0.135,
+         lambda F: _shore(F) + 0.3 * F.city),
         ("The Stilt-City Kingdoms", "kingdoms", "stilt-city kingdom",
-         "sacred monarchy bound by oaths to the swamp powers (deposed if the floods fail)",
-         lambda F: _b(F, MANGROVE, TRAINF, SUBTROP) & (F.live != 1)),
+         "sacred monarchy bound by oaths to the swamp powers (deposed if the floods fail)", 0.17,
+         lambda F: _near(F, TRAINF, MANGROVE, MARSH) + 0.3 * _b(F, TRAINF)),
         ("The Coiled Throne", "empire", "delta empire",
-         "hereditary court with a priesthood of river powers and a corps of hydraulic engineers",
-         lambda F: np.ones(F.n, bool)),
+         "hereditary court with a priesthood of river powers and a corps of hydraulic engineers", None, None),
     ],
     "berkapkhe": [
-        ("The Thorn-Country Herders", "stateless", None, None, lambda F: _b(F, XERIC, SAVANNA) | (F.live == 3)),
-        ("The Red Cities", "cities", "red city", "merchant council",
-         lambda F: (F.p < 650) | _b(F, COLDD, HOTD, STEPPE)),
-        ("The Valley Clans", "commons", "valley clan assemblies", None, lambda F: F.relief > 1300),
-        ("The Iron Khanates", "kingdoms", "iron khanate", "khan with a fortress nobility",
-         lambda F: np.ones(F.n, bool)),
+        ("The Red Cities", "cities", "red city", "merchant council", 0.25, lambda F: _dry(F) + 0.4 * F.city),
+        ("The Thorn-Country Herders", "stateless", None, None, 0.155,
+         lambda F: _dry(F) + 0.3 * (F.live == 3) + 0.2 * _b(F, MEDIT, XERIC, SAVANNA)),
+        ("The Valley Clans", "commons", "valley clan assemblies", None, 0.25, lambda F: _rel(F)),
+        ("The Iron Khanates", "kingdoms", "iron khanate", "khan with a fortress nobility", None, None),
     ],
     "nukhkhe": [
-        ("The Dust Wanderers", "stateless", None, None, lambda F: F.mana < 0.15),
-        ("The Harbour Guild-Towns", "embedded", None, None, lambda F: F.city & F.coast & ~F.island),
-        ("The Pumice Drifters", "stateless", None, None, lambda F: F.island & (F.lm_area < 2e4)),
+        ("The Dust Wanderers", "stateless", None, None, 0.05, lambda F: -F.mana),
+        ("The Harbour Guild-Towns", "embedded", None, None, 0.16, lambda F: _shore(F) + 0.6 * F.city),
+        ("City Nukhkhē", "embedded", None, None, 0.115, lambda F: F.city + np.clip(F.dens / 300.0, 0, 1)),
+        ("The Pumice Drifters", "stateless", None, None, 0.1, lambda F: _shore(F) + 0.5 * F.island),
         ("The Ash-Isle Commons", "confederacy", "island commonwealth",
-         "village assemblies and craft guilds, with no king", lambda F: F.island),
-        ("The Rift Smith-Clans", "commons", "smith-clans", None, lambda F: F.relief > 900),
-        ("The Fault-Line Farmers", "commons", "rebuilding communes", None, lambda F: np.ones(F.n, bool)),
+         "village assemblies and craft guilds, with no king", 0.19,
+         lambda F: 0.5 * F.island + _shore(F) + (1 - np.clip(F.dvolc / 800.0, 0, 1))),
+        ("The Rift Smith-Clans", "commons", "smith-clans", None, 0.16, lambda F: _rel(F)),
+        ("The Fault-Line Farmers", "commons", "rebuilding communes", None, None, None),
     ],
     "nahkhe": [
-        ("The Coral-Tower Peoples", "stateless", None, None, lambda F: _b(F, CORAL)),
-        ("The Kelp Coast Clans", "stateless", None, None, lambda F: (np.abs(F.lat) > 38) | _b(F, KELP)),
-        ("The Upwelling Fleets", "stateless", None, None, lambda F: F.p < 500),
-        ("The Lagoon Kingdoms", "kingdoms", "lagoon kingdom", "king chosen from the families of the best divers",
-         lambda F: F.island | (F.dcoast < 40)),
+        ("The Kelp Coast Clans", "stateless", None, None, 0.2, lambda F: np.abs(F.lat) / 60.0 + 0.3 * _near(F, KELP)),
+        ("The Upwelling Fleets", "stateless", None, None, 0.12, lambda F: _dry(F)),
+        ("The Coral-Tower Peoples", "stateless", None, None, 0.2, lambda F: _near(F, CORAL)),
+        ("The Lagoon Kingdoms", "kingdoms", "lagoon kingdom", "king chosen from the families of the best divers", 0.2,
+         lambda F: 0.6 * F.island + (1 - np.abs(F.lat) / 60.0)),
         ("The Pearl Houses", "principalities", "pearl house", "great family house headed by its best divers",
-         lambda F: np.ones(F.n, bool)),
+         None, None),
     ],
     "hirkhe": [
-        ("The Singing Stone Clans", "stateless", None, None, lambda F: _b(F, SINGING)),
-        ("The Mirrorflat Pilgrim Towns", "cities", "pilgrim town", "shrine priesthood",
-         lambda F: _b(F, SALT, GYPSUM)),
-        ("The Lava-Country Forges", "principalities", "forge principality", "forge-masters' council",
-         lambda F: _b(F, BASALT) | (F.dvolc < 200)),
-        ("The Ember Steppe Herders", "stateless", None, None, lambda F: _b(F, STEPPE, FSTEPPE, COLDD) | (F.t < 14)),
-        ("The Salt Caravaneers", "stateless", None, None, lambda F: np.ones(F.n, bool)),
+        ("The Singing Stone Clans", "stateless", None, None, 0.136, lambda F: _near(F, SINGING)),
+        ("The Mirrorflat Pilgrim Towns", "cities", "pilgrim town", "shrine priesthood", 0.136,
+         lambda F: _near(F, SALT, GYPSUM) + 0.3 * F.city),
+        ("The Lava-Country Forges", "principalities", "forge principality", "forge-masters' council", 0.27,
+         lambda F: (1 - np.clip(F.dvolc / 1500.0, 0, 1)) + 0.5 * _near(F, BASALT)),
+        ("The Ember Steppe Herders", "stateless", None, None, 0.18,
+         lambda F: -F.t / 30.0 + 0.3 * _b(F, STEPPE, FSTEPPE, COLDD) + 0.2 * (F.live == 3)),
+        ("The Salt Caravaneers", "stateless", None, None, None, None),
     ],
     "alakapkhe": [
-        ("The Root-Bridge Builders", "stateless", None, None, lambda F: ~_b(F, CANOPY) & (F.p > 2200)),
-        ("The Upper-Crown Towns", "cities", "crown-town", "council of elders",
-         lambda F: _b(F, CANOPY) & (F.dens > 25)),
-        ("The Deck Lineages", "stateless", None, None, lambda F: np.ones(F.n, bool)),
+        ("The Root-Bridge Builders", "stateless", None, None, 0.2,
+         lambda F: (1 - _b(F, CANOPY)) + np.clip(F.p / 3000.0, 0, 1)),
+        ("The Upper-Crown Towns", "cities", "crown-town", "council of elders", 0.35,
+         lambda F: _b(F, CANOPY) + np.clip(F.dens / 100.0, 0, 1) + 0.3 * F.city),
+        ("The Deck Lineages", "stateless", None, None, None, None),
     ],
     "hunkhe": [
-        ("Savanna Hunkhē", "kingdoms", "hunting kingdom", "king chosen by tests of tracking",
-         lambda F: _b(F, SAVANNA, XERIC, TDRY, STEPPE, FSTEPPE)),
-        ("River Hunkhē", "embedded", None, None, lambda F: np.ones(F.n, bool)),
+        ("River Hunkhē", "embedded", None, None, 0.4, lambda F: np.log1p(F.river) / 8.0 + 0.3 * F.city),
+        ("Savanna Hunkhē", "kingdoms", "hunting kingdom", "king chosen by tests of tracking", None, None),
     ],
     "lamhankhe": [
-        ("The Lake Courts", "kingdoms", "lake court", "monarch who reigns three or four centuries",
-         lambda F: (F.lake_near) & (F.mana > 0.5)),
-        ("The Valley Retreats", "stateless", None, None, lambda F: F.relief > 1200),
-        ("The Forest Holds", "stateless", None, None, lambda F: np.ones(F.n, bool)),
+        # the elves: courts that rule their own lakes and nothing beyond, so no state
+        ("The Lake Courts", "commons", "lake courts", None, 0.48,
+         lambda F: F.lake_near.astype(float) + F.mana),
+        ("The Valley Retreats", "stateless", None, None, 0.2, lambda F: _rel(F)),
+        ("The Forest Holds", "stateless", None, None, None, None),
     ],
     "mulpik": [
-        ("Storm Mulpik", "stateless", None, None, lambda F: F.coast | (F.relief < 500)),
-        ("Mountain Mulpik", "principalities", "martial order", "grand master of a martial order",
-         lambda F: np.ones(F.n, bool)),
+        ("Storm Mulpik", "stateless", None, None, 0.29, lambda F: _shore(F) - _rel(F)),
+        ("Mountain Mulpik", "principalities", "martial order", "grand master of a martial order", None, None),
     ],
     "talkhe": [
-        ("The Pinnacle Refuges", "stateless", None, None, lambda F: _b(F, STONEF) | (F.relief > 1200)),
-        ("The Crystal Wardens", "stateless", None, None, lambda F: _b(F, STEPPE, COLDD, FSTEPPE) | (F.live == 3)),
-        ("The Grown Cities", "cities", "grown city", "council of the eldest", lambda F: np.ones(F.n, bool)),
+        ("The Pinnacle Refuges", "stateless", None, None, 0.215, lambda F: _rel(F) + 0.5 * _near(F, STONEF)),
+        ("The Crystal Wardens", "stateless", None, None, 0.35,
+         lambda F: _dry(F) + 0.3 * (F.live == 3) + 0.3 * _b(F, STEPPE, COLDD, FSTEPPE)),
+        ("The Grown Cities", "cities", "grown city", "council of the eldest", None, None),
     ],
     "dalkhe": [
-        ("The Cloudsea Herders", "stateless", None, None, lambda F: F.e > 2500),
-        ("The Summit Hermitages", "commons", "summit hermitages", None, lambda F: np.ones(F.n, bool)),
+        ("The Isle-Crossers", "stateless", None, None, 0.1, lambda F: F.island + _shore(F)),
+        ("The Cloudsea Herders", "stateless", None, None, 0.5, lambda F: F.e / 3000.0),
+        ("The Summit Hermitages", "commons", "summit hermitages", None, None, None),
     ],
     "alawankhe": [
-        ("Duskleaf Alawankhē", "confederacy", "forest confederacy", "council of the forest clans",
-         lambda F: _b(F, DUSK)),
-        ("Old-Growth Alawankhē", "stateless", None, None, lambda F: np.ones(F.n, bool)),
+        ("Duskleaf Alawankhē", "confederacy", "forest confederacy", "council of the forest clans", 0.375,
+         lambda F: _near(F, DUSK)),
+        ("Turning-Wood Alawankhē", "stateless", None, None, 0.25, lambda F: _near(F, VIOLET, GOLD, RUST)),
+        ("Old-Growth Alawankhē", "stateless", None, None, None, None),
     ],
     "hanekhe": [
-        ("The Herd-Keepers", "stateless", None, None, lambda F: _b(F, STEPPE, FSTEPPE, SAVANNA) | (F.live == 3)),
-        ("The Basin Farmers", "principalities", "giants' basin realm", "assembly of the basin towns",
-         lambda F: np.ones(F.n, bool)),
+        ("The Herd-Keepers", "stateless", None, None, 0.375, lambda F: _dry(F) + 0.3 * (F.live == 3)),
+        ("The Basin Farmers", "principalities", "giants' basin realm", "assembly of the basin towns", None, None),
     ],
     "hittup": [
-        ("Hittup herd-lineages", "commons", "herd-lineages", None, lambda F: np.ones(F.n, bool)),
+        ("Hittup herd-lineages", "commons", "herd-lineages", None, None, None),
     ],
 }
 FORM_STATE = {"empire", "kingdoms", "principalities", "cities", "confederacy"}
@@ -136,19 +158,37 @@ FORM_GROW = {"empire": (1.0, 150.0, 0.0, 1), "kingdoms": (0.7, 60.0, 1 / 12e6, 4
 
 
 class Feat:
-    """Region features the subgroup tests use."""
+    """Region features the subgroup scores use."""
     def __init__(self, **kw):
         self.__dict__.update(kw)
         self.n = len(kw["b"])
+        self._dist = {}
+
+    def dist(self, bs):
+        """Distance in km to the nearest region of these biomes (inf if there is none)."""
+        key = tuple(sorted(bs))
+        if key not in self._dist:
+            from scipy.spatial import cKDTree
+            m = np.isin(self.b, bs)
+            if not m.any():
+                self._dist[key] = np.full(self.n, np.inf)
+            else:
+                d = cKDTree(self.xyz[m]).query(self.xyz)[0]
+                self._dist[key] = 2 * self.R_km * np.arcsin(np.clip(d / 2, 0, 1))
+        return self._dist[key]
 
 
-def assign(F, key):
-    """Subgroup index per region for one people (all regions; mask by its presence)."""
+def assign(F, key, w):
+    """Subgroup index per region for one people. w: that people's population per region."""
     sg = SUBGROUPS[key]
     out = np.full(F.n, len(sg) - 1)
-    done = np.zeros(F.n, bool)
-    for k, (_, _, _, _, test) in enumerate(sg):
-        m = test(F) & ~done
-        out[m] = k
-        done |= m
+    free = w > 0
+    T = float(w.sum())
+    for k, (_, _, _, _, share, score) in enumerate(sg[:-1]):
+        sc = np.asarray(score(F), float)
+        idx = np.where(free)[0]
+        idx = idx[np.argsort(-sc[idx], kind="stable")]
+        take = idx[: int(np.searchsorted(np.cumsum(w[idx]), share * T)) + 1]
+        out[take] = k
+        free[take] = False
     return out

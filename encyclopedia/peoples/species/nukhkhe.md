@@ -39,20 +39,21 @@ Nukhkhē have little magical sensitivity on average, but those who have it often
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 0 %.
+- **In states of their own:** 3 %.
 - **In other peoples' states:** 11 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 62 %.
-- **With no state at all:** 27 %.
-- **Zones:** rebuilding communes (Nukhkhē), west Bēsadō (8 million); rebuilding communes (Nukhkhē), south Bēsadō (7.6 million); petty kingdoms, west Bēsadō (3 million); rebuilding communes (Nukhkhē), west Bēsadō (2.8 million).
+- **In patchwork zones** (many small lordships, clans or assemblies): 33 %.
+- **With no state at all:** 54 %.
+- **Zones:** City Nukhkhē (Nukhkhē, no states), west Bēsadō (8.1 million); petty kingdoms, west Bēsadō (2.9 million); smith-clans (Nukhkhē), west Bēsadō (2.1 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Dust Wanderers** (about 620,000): no state: bands, lineages, clans or herders.
-- **The Harbour Guild-Towns** (about 640,000): communities inside other peoples' states and cities.
-- **The Pumice Drifters**: hardly any on the map today.
-- **The Ash-Isle Commons**: hardly any on the map today.
-- **The Rift Smith-Clans** (about 14 million): assemblies, guilds and clans with no state above them.
-- **The Fault-Line Farmers** (about 47 million): assemblies, guilds and clans with no state above them.
+- **The Dust Wanderers** (about 3.2 million): no state: bands, lineages, clans or herders.
+- **The Harbour Guild-Towns** (about 10 million): communities inside other peoples' states and cities.
+- **City Nukhkhē** (about 7.3 million): communities inside other peoples' states and cities.
+- **The Pumice Drifters** (about 6.3 million): no state: bands, lineages, clans or herders.
+- **The Ash-Isle Commons** (about 12 million): one loose confederacy; one state, Polity 104 (island commonwealth, south Bēsadō).
+- **The Rift Smith-Clans** (about 10 million): smith-clans, with no state above them.
+- **The Fault-Line Farmers** (about 14 million): rebuilding communes, with no state above them.
 
 <!-- /politics -->
 

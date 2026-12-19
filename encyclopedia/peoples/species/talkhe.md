@@ -36,17 +36,17 @@ Their long lives give them long memories. Talkhē elders often remember events t
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 7 %.
-- **In other peoples' states:** 73 %.
+- **In states of their own:** 6 %.
+- **In other peoples' states:** 65 %.
 - **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
-- **With no state at all:** 21 %.
-- **Living mostly under:** Polity 15 (steppe empire, north Bēsadō) (4.6 million); Polity 85 (pastoral confederation, northwest Bēsadō) (1.1 million).
+- **With no state at all:** 29 %.
+- **Living mostly under:** Polity 14 (steppe empire, north Bēsadō) (3.9 million); Polity 81 (pastoral confederation, northwest Bēsadō) (1.1 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Pinnacle Refuges**: hardly any on the map today.
-- **The Crystal Wardens** (about 5.8 million): no state: bands, lineages, clans or herders.
-- **The Grown Cities** (about 2.1 million): city-states and town councils; one state, Polity 137 (grown city, northwest Bēsadō).
+- **The Pinnacle Refuges** (about 1.8 million): no state: bands, lineages, clans or herders.
+- **The Crystal Wardens** (about 2.8 million): no state: bands, lineages, clans or herders.
+- **The Grown Cities** (about 3.3 million): city-states and town councils; one state, Polity 147 (grown city, north Bēsadō).
 
 <!-- /politics -->
 

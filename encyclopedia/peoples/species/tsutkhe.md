@@ -39,9 +39,9 @@ Tsutkhē usually live hidden among other peoples, passing as members of the loca
 
 - **In states of their own:** 0 %.
 - **In other peoples' states:** 63 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 12 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 11 %.
 - **With no state at all:** 26 %.
-- **Living mostly under:** Polity 1 (maritime empire, northeast Ēkudō) (650,000); Polity 2 (maritime empire, south Ēkudō) (650,000); Polity 3 (empire, north Ēkudō) (420,000); Polity 5 (empire, east Selidō) (380,000).
+- **Living mostly under:** Polity 1 (empire, northeast Ēkudō) (650,000); Polity 2 (maritime empire, south Ēkudō) (640,000); Polity 3 (empire, north Ēkudō) (430,000); Polity 4 (empire, east Selidō) (380,000).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

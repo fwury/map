@@ -2,7 +2,7 @@
 
 Results of Stage 14 (`pipeline/worldgen/stages/s14_polities.py`), for writing up the polities. The report is `docs/reports/stage-14.md`; the brainstorm is `planning/polities-brainstorm.md`.
 
-The world has three kinds of land: about 170 states (including colonies, trading posts and city-states), 47 patchwork zones of many small polities, and stateless land (bands, clans, villages, wilderness), which needs no entries of its own.
+The world has three kinds of land: about 180 states (including colonies, trading posts and city-states), 45 patchwork zones of many small polities, and stateless land (bands, clans, villages, wilderness), which needs no entries of its own.
 
 Files (per-region lists removed; the full data is in `build/stages/s14/`):
 - `polities.json`: the states. Each has a code, tier, structure, government (a placeholder; see `planning/governance-brainstorm.md`), population, area, where, capital kind, central cities, seat, state and majority language, state religion and policy, peoples, a special feature (some repeat), goods it is known for, founding age, fallen empires it claims, and relations.

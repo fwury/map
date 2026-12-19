@@ -30,24 +30,24 @@ The inspect panel shows the polity, zone or "stateless land" at a point, any rea
 
 | | People | Inhabited land | Entries to write |
 |---|---|---|---|
-| States | 60 % | 38 % | 169 |
-| Patchwork zones | 14 % | 12 % | 47 |
-| Stateless land | 26 % | 51 % | none: described by its peoples, languages and religions |
+| States | 58 % | 35 % | 183 |
+| Patchwork zones | 15 % | 13 % | 45 |
+| Stateless land | 27 % | 52 % | none: described by its peoples, languages and religions |
 
 ## 2. Size
 
-The states range from 68 thousand to 122 million people. The median is 3.4M.
+The states range from 57 thousand to 119 million people. The median is 2.3M.
 
 | People | States |
 |---|---|
-| under 0.5M | 31 |
-| 0.5–1M | 10 |
-| 1–3M | 38 |
-| 3–10M | 50 |
-| 10–30M | 29 |
+| under 0.5M | 40 |
+| 0.5–1M | 20 |
+| 1–3M | 39 |
+| 3–10M | 45 |
+| 10–30M | 28 |
 | over 30M | 11 |
 
-The smallest are trading posts, colonies, city-states and the states of thin biomes. The largest are the 18 great powers.
+The smallest are trading posts, colonies, city-states and the states of thin biomes. The largest are the 16 great powers.
 
 ## 3. Structure
 
@@ -79,7 +79,7 @@ Structures now follow from each state's situation:
 | trading post, colony, colonial province | the colonies of the maritime empires |
 | refuge, domain of a power | the Emptied Land, and ground held by a power |
 
-Counts: 23 kingdom, 12 city-state, 10 march, 9 federation of peoples, 9 trading post, 8 principality, 7 temple realm, 6 colony, 6 empire, 6 great kingdom, 5 elective kingdom, 5 temple-city, 4 Berkapkhē iron khanate, 4 Berkapkhē red city, 4 Nahkhē lagoon kingdom, 4 colonial province, 4 dual kingdom, 4 sea chieftaincy, 3 Hunkhē hunting kingdom, 3 caravan empire, 3 feudal kingdom, 3 island chiefdom, 3 maritime empire, 3 pastoral confederation, 2 Gulikhē stilt-city kingdom, 2 free port, 2 house chiefdom, 2 thalassocracy, 1 Gulikhē delta empire, 1 Gulikhē port principality, 1 Hanëkhē giants' basin realm, 1 Mulpik martial order, 1 Talkhē grown city, 1 chiefdom, 1 corridor state, 1 desert kingdom, 1 monastic realm, 1 oasis city, 1 sea kingdom, 1 steppe empire, 1 tent confederation.
+Counts: 25 kingdom, 16 city-state, 7 empire, 7 march, 7 sea kingdom, 6 Berkapkhē red city, 6 colony, 6 dual kingdom, 6 trading post, 5 Alakapkhē crown-town, 5 principality, 5 temple realm, 5 temple-city, 4 Hirkhē forge principality, 4 Nahkhē pearl house, 4 colonial province, 4 federation of peoples, 4 feudal kingdom, 4 great kingdom, 4 sea chieftaincy, 3 Gulikhē port principality, 3 Hirkhē pilgrim town, 3 caravan empire, 3 elective kingdom, 3 island chiefdom, 3 maritime empire, 3 pastoral confederation, 2 Berkapkhē iron khanate, 2 Hunkhē hunting kingdom, 2 Mulpik martial order, 2 free port, 2 house chiefdom, 2 thalassocracy, 1 Alawankhē forest confederacy, 1 Gulikhē delta empire, 1 Gulikhē stilt-city kingdom, 1 Hanëkhē giants' basin realm, 1 Nahkhē lagoon kingdom, 1 Nukhkhē island commonwealth, 1 Talkhē grown city, 1 corridor state, 1 desert kingdom, 1 monastic realm, 1 oasis city, 1 oasis state, 1 paramount chiefdom, 1 rump empire, 1 steppe empire, 1 tent confederation.
 
 ## 4. Colonial empires
 
@@ -92,11 +92,11 @@ Each also has 1–2 overseas protectorates: small coastal states that keep their
 
 | Empire | People | Colonies | Protectorates |
 |---|---|---|---|
-| Polity 1 (maritime empire, northeast Ēkudō) | 122M | 2 colonial provinces, 1 colony, 3 trading posts | Polity 81 (kingdom, southeast Bēsadō) |
-| Polity 2 (maritime empire, south Ēkudō) | 93M | 3 colonies, 4 trading posts | Polity 47 (federation of peoples, central Bēsadō), Polity 100 (Nahkhē lagoon kingdom, island) |
-| Polity 14 (maritime empire, west Selidō) | 26M | 2 colonial provinces, 2 colonies, 2 trading posts | Polity 106 (city-state, southwest Ēkudō) |
+| Polity 2 (maritime empire, south Ēkudō) | 91M | 3 colonies, 2 trading posts | Polity 73 (federation of peoples, west Bēsadō), Polity 77 (kingdom, east Bēsadō) |
+| Polity 6 (maritime empire, northwest Ēkudō) | 46M | 2 colonial provinces, 1 colony, 2 trading posts | Polity 52 (dual kingdom, southeast Bēsadō), Polity 159 (island chiefdom, island) |
+| Polity 13 (maritime empire, west Selidō) | 28M | 2 colonial provinces, 2 colonies, 2 trading posts | Polity 108 (city-state, northwest Bēsadō) |
 
-There are also 34 vassals and tributaries on land.
+There are also 33 vassals and tributaries on land.
 
 ## 5. The culture palette (a diversity check)
 
@@ -108,30 +108,30 @@ The palette is only a check that the map has room for each kind of human society
 
 | Culture type | Politics | People | In states | In zones | Stateless | Main structures there |
 |---|---|---|---|---|---|---|
-| Canal Cities | rival small polities | 22M | 49 % | 40 % | 11 % | 5 temple-city, 1 pastoral confederation |
-| Temple-Kingdoms | kingdoms grow here | 19M | 83 % | 14 % | 3 % | 1 great kingdom, 1 trading post |
-| Clan Kingdoms | rival small polities | 781M | 76 % | 14 % | 11 % | 8 kingdom, 5 march, 4 empire, 4 Berkapkhē iron khanate, 4 temple realm |
-| Courtly Rice States | kingdoms grow here | 77M | 86 % | 1 % | 13 % | 3 kingdom, 2 empire, 2 dual kingdom, 2 march, 1 great kingdom |
-| Olive Republics | rival small polities | 193M | 77 % | 13 % | 10 % | 7 city-state, 5 kingdom, 3 march, 2 maritime empire, 2 Berkapkhē red city |
-| Terrace Patchwork | rival small polities | 25M | 12 % | 50 % | 38 % | 1 feudal kingdom |
-| Plateau Monasteries | a form of its own | 11M | 19 % | 11 % | 70 % | 1 monastic realm |
-| Ash-Soil Farmers | kingdoms grow here | 32M | 45 % | 14 % | 40 % | 1 kingdom, 1 empire, 1 feudal kingdom, 1 federation of peoples |
-| Horse Confederations | a form of its own | 49M | 35 % | 11 % | 54 % | 3 pastoral confederation, 1 steppe empire, 1 desert kingdom |
-| Cattle Age-Sets | mostly stateless | 31M | 19 % | 16 % | 66 % | — |
-| Bronze Kingdoms | kingdoms grow here | 451M | 61 % | 14 % | 25 % | 7 kingdom, 6 principality, 4 federation of peoples, 3 empire, 3 city-state |
-| Caravan Empires | a form of its own | 180M | 49 % | 16 % | 36 % | 3 caravan empire, 2 temple realm, 2 kingdom, 2 march, 1 great kingdom |
-| Tent-and-Oasis Peoples | a form of its own | 69M | 36 % | 4 % | 61 % | 2 kingdom, 1 steppe empire, 1 oasis city, 1 pastoral confederation, 1 principality |
-| Dryland Foragers | mostly stateless | 1M | 14 % | 2 % | 84 % | — |
-| Canopy Peoples | mostly stateless | 19M | 6 % | 25 % | 69 % | — |
-| River-Forest Horticulturalists | mostly stateless | 67M | 14 % | 8 % | 78 % | 1 colony, 1 colonial province, 1 march, 1 kingdom |
-| Oracle Towns | kingdoms grow here | 284M | 55 % | 17 % | 28 % | 10 kingdom, 6 march, 4 principality, 3 great kingdom, 3 Nahkhē lagoon kingdom |
-| Reed-Marsh Folk | mostly stateless | 11M | 48 % | 27 % | 25 % | 1 Gulikhē port principality, 1 pastoral confederation, 1 desert kingdom |
-| Taiga Herder-Hunters | mostly stateless | 22M | 12 % | 24 % | 64 % | — |
-| Ice-Coast Hunters | mostly stateless | 8M | 3 % | 2 % | 95 % | — |
-| Salmon Coast | a form of its own | 33M | 48 % | 16 % | 36 % | 2 house chiefdom, 1 federation of peoples, 1 colonial province |
-| Archipelago Traders | a form of its own | 60M | 56 % | 0 % | 44 % | 2 free port, 2 thalassocracy, 1 Hanëkhē giants' basin realm |
-| Ocean Navigators | a form of its own | 6M | 28 % | 0 % | 72 % | 3 island chiefdom |
-| Cold-Sea Raiders | a form of its own | 47M | 50 % | 7 % | 43 % | 4 sea chieftaincy, 2 city-state, 2 federation of peoples, 2 colonial province, 1 colony |
+| Canal Cities | rival small polities | 22M | 53 % | 36 % | 11 % | 5 temple-city, 1 pastoral confederation |
+| Temple-Kingdoms | kingdoms grow here | 19M | 84 % | 14 % | 2 % | 2 colony, 1 great kingdom, 1 Gulikhē port principality |
+| Clan Kingdoms | rival small polities | 781M | 74 % | 15 % | 11 % | 15 kingdom, 5 empire, 5 march, 4 feudal kingdom, 3 maritime empire |
+| Courtly Rice States | kingdoms grow here | 77M | 84 % | 1 % | 15 % | 3 kingdom, 2 empire, 2 dual kingdom, 2 march, 1 great kingdom |
+| Olive Republics | rival small polities | 193M | 80 % | 10 % | 10 % | 8 city-state, 6 kingdom, 4 Berkapkhē red city, 3 maritime empire, 3 temple realm |
+| Terrace Patchwork | rival small polities | 25M | 7 % | 46 % | 47 % | 1 kingdom |
+| Plateau Monasteries | a form of its own | 11M | 18 % | 0 % | 81 % | 1 monastic realm |
+| Ash-Soil Farmers | kingdoms grow here | 32M | 41 % | 6 % | 53 % | 2 kingdom, 1 empire, 1 federation of peoples, 1 trading post, 1 dual kingdom |
+| Horse Confederations | a form of its own | 49M | 35 % | 13 % | 52 % | 3 pastoral confederation, 1 steppe empire, 1 oasis state |
+| Cattle Age-Sets | mostly stateless | 31M | 17 % | 16 % | 67 % | 1 Hirkhē forge principality |
+| Bronze Kingdoms | kingdoms grow here | 451M | 54 % | 18 % | 28 % | 8 kingdom, 4 principality, 3 empire, 3 caravan empire, 3 temple realm |
+| Caravan Empires | a form of its own | 180M | 48 % | 15 % | 36 % | 3 caravan empire, 2 temple realm, 2 kingdom, 1 Gulikhē delta empire, 1 great kingdom |
+| Tent-and-Oasis Peoples | a form of its own | 69M | 30 % | 10 % | 61 % | 2 kingdom, 1 steppe empire, 1 Talkhē grown city, 1 oasis city, 1 pastoral confederation |
+| Dryland Foragers | mostly stateless | 1M | 10 % | 0 % | 90 % | — |
+| Canopy Peoples | mostly stateless | 19M | 4 % | 30 % | 66 % | 1 Alakapkhē crown-town |
+| River-Forest Horticulturalists | mostly stateless | 67M | 10 % | 11 % | 79 % | 2 sea kingdom |
+| Oracle Towns | kingdoms grow here | 284M | 51 % | 16 % | 32 % | 10 kingdom, 4 city-state, 4 dual kingdom, 3 great kingdom, 3 sea kingdom |
+| Reed-Marsh Folk | mostly stateless | 11M | 42 % | 26 % | 32 % | 1 pastoral confederation, 1 oasis state |
+| Taiga Herder-Hunters | mostly stateless | 22M | 12 % | 10 % | 78 % | — |
+| Ice-Coast Hunters | mostly stateless | 8M | 3 % | 1 % | 96 % | — |
+| Salmon Coast | a form of its own | 33M | 45 % | 17 % | 38 % | 2 house chiefdom, 1 federation of peoples, 1 colonial province, 1 Nukhkhē island commonwealth |
+| Archipelago Traders | a form of its own | 60M | 58 % | 0 % | 42 % | 2 thalassocracy, 2 free port, 1 Hanëkhē giants' basin realm |
+| Ocean Navigators | a form of its own | 6M | 29 % | 0 % | 71 % | 3 island chiefdom |
+| Cold-Sea Raiders | a form of its own | 47M | 43 % | 20 % | 37 % | 4 sea chieftaincy, 2 kingdom, 2 city-state, 1 sea kingdom, 1 march |
 
 The Temple-Kingdoms' wet-rice land is mostly Gulikhē, so its states are theirs. The Clan Kingdoms, the largest type, hold most of the old empires.
 
@@ -144,72 +144,87 @@ After the main growth, every biome with at least 2M people and no state of its o
 | Ice sheet / glacier | 3M | 0 |
 | Tundra | 9M | 0 |
 | Alpine meadow / páramo | 12M | 1 |
-| Boreal forest (taiga) | 122M | 3 |
-| Temperate conifer forest | 58M | 7 |
-| Temperate broadleaf & mixed forest | 448M | 29 |
-| Temperate rainforest | 73M | 3 |
-| Mediterranean woodland & scrub | 377M | 30 |
-| Temperate grassland / steppe | 51M | 6 |
+| Boreal forest (taiga) | 122M | 4 |
+| Temperate conifer forest | 58M | 6 |
+| Temperate broadleaf & mixed forest | 448M | 28 |
+| Temperate rainforest | 73M | 4 |
+| Mediterranean woodland & scrub | 377M | 32 |
+| Temperate grassland / steppe | 51M | 5 |
 | Cold desert | 41M | 4 |
 | Hot desert | 32M | 1 |
-| Xeric shrubland / thornscrub | 81M | 3 |
-| Tropical savanna | 173M | 10 |
-| Tropical dry forest | 413M | 30 |
-| Tropical rainforest | 416M | 35 |
+| Xeric shrubland / thornscrub | 81M | 4 |
+| Tropical savanna | 173M | 17 |
+| Tropical dry forest | 413M | 32 |
+| Tropical rainforest | 416M | 36 |
 | Tropical montane / cloud forest | 2M | 1 |
 | Flooded grassland / marsh | 11M | 0 |
-| Canopy-deck jungle | 19M | 0 |
-| Forest-steppe / wooded grassland | 69M | 2 |
+| Canopy-deck jungle | 19M | 1 |
+| Forest-steppe / wooded grassland | 69M | 3 |
 | Subtropical humid forest | 88M | 4 |
 
 ## 5c. Non-human peoples
 
-Each non-human people's article describes its subgroups (`encyclopedia/peoples/species/`). `pipeline/worldgen/species_politics.py` gives each subgroup the landscape it lives in and the political form its article describes. Only some forms make states:
+Each non-human people's article describes its subgroups and their sizes (`encyclopedia/peoples/species/`). `pipeline/worldgen/species_politics.py` gives each subgroup its share of the people, as in the article, in the land that fits it best (a rough score on landscape: closeness to its biome, relief, dryness, shore, cities, volcanoes), and the political form its article describes. Only some forms make states:
 - **one large state, kingdoms, principalities, city-states, a confederacy:** states, seeded where at least 1.2M of the subgroup live in their own heartland (30 % or more of the people there). They grow cheaply through their own people and dearly outside them.
 - **assemblies and clans:** a patchwork zone, not a state (the Nukhkhē smith-clans and rebuilding communes, the Dalkhē summit hermitages, the Hittup herd-lineages).
-- **stateless:** bands, lineages, herders, hidden forest holds (the Lamhankhē, the Alawankhē, the Talkhē crystal wardens, the Storm Mulpik).
+- **stateless:** bands, lineages, herders, hidden forest holds (most Lamhankhē and Alawankhē, the Hirkhē caravaneers and herders, the Talkhē crystal wardens, the Storm Mulpik).
+- The Lamhankhē Lake Courts, though they have monarchs, rule only their own lake communities, so they are a patchwork zone, not a state.
+- A non-human state finds land where its people are few very costly to take, so most stay mostly their own people (the Alawankhē forest confederacy is about half Alawankhē, the Hunkhē kingdoms about 60 % Hunkhē).
 - **inside other states:** guild quarters and river communities (the Nukhkhē harbour guilds, the River Hunkhē).
 
-Small peoples (under about 1.2M) never form states. The underground and canopy realms (section 3) are separate. Each article now has a "Politics today" section (`python -m worldgen.politics_articles`). Subgroups whose landscape the people barely reach on today's map are listed there as "hardly any on the map".
+Small peoples (under about 1.2M) never form states. The underground and canopy realms (section 3) are separate. Each article now has a "Politics today" section (`python -m worldgen.politics_articles`).
 
 | People | Subgroup | Form | People | States | In own states | In zones |
 |---|---|---|---|---|---|---|
-| Gulikhē | The Marsh Clans | stateless | 2.0M | — | 0 % | 66 % |
-| Gulikhē | The Monsoon Port-Principalities | principalities | 2.0M | 141 | 22 % | 0 % |
-| Gulikhē | The Stilt-City Kingdoms | kingdoms | 21.9M | 35, 55 | 64 % | 0 % |
-| Gulikhē | The Coiled Throne | one large state | 64.0M | 4 | 80 % | 3 % |
-| Berkapkhē | The Red Cities | city-states | 9.7M | 99, 131, 140, 155 | 26 % | 2 % |
-| Berkapkhē | The Valley Clans | assemblies and clans (zones) | 1.1M | — | 0 % | 8 % |
-| Berkapkhē | The Iron Khanates | kingdoms | 68.5M | 13, 20, 24, 36 | 96 % | 0 % |
-| Nukhkhē | The Dust Wanderers | stateless | 0.6M | — | 0 % | 0 % |
-| Nukhkhē | The Harbour Guild-Towns | inside other states | 0.6M | — | 0 % | 10 % |
-| Nukhkhē | The Rift Smith-Clans | assemblies and clans (zones) | 14.4M | — | 0 % | 71 % |
-| Nukhkhē | The Fault-Line Farmers | assemblies and clans (zones) | 47.3M | — | 0 % | 61 % |
-| Nahkhē | The Coral-Tower Peoples | stateless | 0.1M | — | 0 % | 0 % |
-| Nahkhē | The Kelp Coast Clans | stateless | 12.6M | — | 0 % | 0 % |
-| Nahkhē | The Upwelling Fleets | stateless | 0.2M | — | 0 % | 0 % |
-| Nahkhē | The Lagoon Kingdoms | kingdoms | 47.1M | 75, 98, 100, 124 | 19 % | 5 % |
-| Hirkhē | The Mirrorflat Pilgrim Towns | city-states | 0.1M | — | 0 % | 0 % |
-| Hirkhē | The Lava-Country Forges | principalities | 0.5M | — | 0 % | 0 % |
-| Hirkhē | The Ember Steppe Herders | stateless | 7.5M | — | 0 % | 0 % |
-| Hirkhē | The Salt Caravaneers | stateless | 46.8M | — | 0 % | 12 % |
-| Alakapkhē | The Root-Bridge Builders | stateless | 1.2M | — | 0 % | 96 % |
-| Alakapkhē | The Upper-Crown Towns | city-states | 1.0M | — | 0 % | 0 % |
-| Alakapkhē | The Deck Lineages | stateless | 32.8M | — | 0 % | 44 % |
-| Talkhē | The Crystal Wardens | stateless | 5.8M | — | 0 % | 0 % |
-| Talkhē | The Grown Cities | city-states | 2.1M | 137 | 24 % | 0 % |
-| Lamhankhē | The Lake Courts | kingdoms | 0.8M | — | 0 % | 19 % |
-| Lamhankhē | The Valley Retreats | stateless | 0.2M | — | 0 % | 27 % |
-| Lamhankhē | The Forest Holds | stateless | 23.9M | — | 0 % | 13 % |
-| Alawankhē | Old-Growth Alawankhē | stateless | 4.0M | — | 0 % | 0 % |
-| Dalkhē | The Cloudsea Herders | stateless | 1.4M | — | 0 % | 0 % |
-| Dalkhē | The Summit Hermitages | assemblies and clans (zones) | 2.8M | — | 0 % | 78 % |
-| Hanëkhē | The Basin Farmers | principalities | 2.0M | 138 | 20 % | 0 % |
-| Hunkhē | Savanna Hunkhē | kingdoms | 41.7M | 31, 41, 61 | 44 % | 21 % |
-| Hunkhē | River Hunkhē | inside other states | 3.2M | — | 0 % | 15 % |
-| Mulpik | Storm Mulpik | stateless | 8.7M | — | 0 % | 0 % |
-| Mulpik | Mountain Mulpik | principalities | 1.6M | 153 | 16 % | 0 % |
-| Hittup | Hittup herd-lineages | assemblies and clans (zones) | 20.0M | — | 0 % | 44 % |
+| Gulikhē | The Lily-Sea Folk | stateless | 9.9M | — | 0 % | 42 % |
+| Gulikhē | The Terrace Serpent-Clans | assemblies and clans (zones) | 10.8M | — | 0 % | 58 % |
+| Gulikhē | The Marsh Clans | stateless | 9.9M | — | 0 % | 48 % |
+| Gulikhē | The Monsoon Port-Principalities | principalities | 12.2M | 109, 116, 124 | 10 % | 12 % |
+| Gulikhē | The Stilt-City Kingdoms | kingdoms | 15.3M | 37 | 23 % | 32 % |
+| Gulikhē | The Coiled Throne | one large state | 31.7M | 8 | 63 % | 19 % |
+| Berkapkhē | The Red Cities | city-states | 20.0M | 83, 115, 136, 144, 161, 162 | 25 % | 0 % |
+| Berkapkhē | The Thorn-Country Herders | stateless | 12.5M | — | 0 % | 0 % |
+| Berkapkhē | The Valley Clans | assemblies and clans (zones) | 20.0M | — | 0 % | 13 % |
+| Berkapkhē | The Iron Khanates | kingdoms | 26.7M | 19, 21 | 64 % | 0 % |
+| Nukhkhē | The Dust Wanderers | stateless | 3.2M | — | 0 % | 12 % |
+| Nukhkhē | The Harbour Guild-Towns | inside other states | 10.1M | — | 0 % | 17 % |
+| Nukhkhē | City Nukhkhē | inside other states | 7.3M | — | 0 % | 45 % |
+| Nukhkhē | The Pumice Drifters | stateless | 6.3M | — | 0 % | 18 % |
+| Nukhkhē | The Ash-Isle Commons | confederacy | 12.0M | 104 | 7 % | 9 % |
+| Nukhkhē | The Rift Smith-Clans | assemblies and clans (zones) | 10.1M | — | 0 % | 60 % |
+| Nukhkhē | The Fault-Line Farmers | assemblies and clans (zones) | 13.9M | — | 0 % | 49 % |
+| Nahkhē | The Kelp Coast Clans | stateless | 12.1M | — | 0 % | 13 % |
+| Nahkhē | The Upwelling Fleets | stateless | 7.2M | — | 0 % | 6 % |
+| Nahkhē | The Coral-Tower Peoples | stateless | 12.0M | — | 0 % | 0 % |
+| Nahkhē | The Lagoon Kingdoms | kingdoms | 12.0M | 126 | 6 % | 2 % |
+| Nahkhē | The Pearl Houses | principalities | 16.5M | 128, 133, 135, 138 | 17 % | 12 % |
+| Hirkhē | The Singing Stone Clans | stateless | 7.7M | — | 0 % | 12 % |
+| Hirkhē | The Mirrorflat Pilgrim Towns | city-states | 7.5M | 167, 173, 177 | 5 % | 8 % |
+| Hirkhē | The Lava-Country Forges | principalities | 15.0M | 113, 142, 145, 170 | 12 % | 7 % |
+| Hirkhē | The Ember Steppe Herders | stateless | 9.9M | — | 0 % | 7 % |
+| Hirkhē | The Salt Caravaneers | stateless | 14.9M | — | 0 % | 24 % |
+| Alakapkhē | The Root-Bridge Builders | stateless | 7.0M | — | 0 % | 50 % |
+| Alakapkhē | The Upper-Crown Towns | city-states | 12.3M | 154, 171, 174, 175, 178 | 6 % | 27 % |
+| Alakapkhē | The Deck Lineages | stateless | 15.7M | — | 0 % | 74 % |
+| Talkhē | The Pinnacle Refuges | stateless | 1.8M | — | 0 % | 0 % |
+| Talkhē | The Crystal Wardens | stateless | 2.8M | — | 0 % | 0 % |
+| Talkhē | The Grown Cities | city-states | 3.3M | 147 | 14 % | 0 % |
+| Lamhankhē | The Lake Courts | assemblies and clans (zones) | 11.9M | — | 0 % | 15 % |
+| Lamhankhē | The Valley Retreats | stateless | 5.0M | — | 0 % | 9 % |
+| Lamhankhē | The Forest Holds | stateless | 7.9M | — | 0 % | 16 % |
+| Alawankhē | Duskleaf Alawankhē | confederacy | 1.5M | 54 | 91 % | 0 % |
+| Alawankhē | Turning-Wood Alawankhē | stateless | 1.0M | — | 0 % | 0 % |
+| Alawankhē | Old-Growth Alawankhē | stateless | 1.4M | — | 0 % | 0 % |
+| Dalkhē | The Isle-Crossers | stateless | 0.4M | — | 0 % | 0 % |
+| Dalkhē | The Cloudsea Herders | stateless | 2.1M | — | 0 % | 0 % |
+| Dalkhē | The Summit Hermitages | assemblies and clans (zones) | 1.6M | — | 0 % | 2 % |
+| Hanëkhē | The Herd-Keepers | stateless | 0.8M | — | 0 % | 0 % |
+| Hanëkhē | The Basin Farmers | principalities | 1.2M | 141 | 39 % | 0 % |
+| Hunkhē | River Hunkhē | inside other states | 18.0M | — | 0 % | 55 % |
+| Hunkhē | Savanna Hunkhē | kingdoms | 26.9M | 43, 66 | 19 % | 47 % |
+| Mulpik | Storm Mulpik | stateless | 3.1M | — | 0 % | 13 % |
+| Mulpik | Mountain Mulpik | principalities | 7.3M | 125, 150 | 18 % | 26 % |
+| Hittup | Hittup herd-lineages | assemblies and clans (zones) | 20.0M | — | 0 % | 47 % |
 
 ## 6. How it works (summary)
 
@@ -245,88 +260,86 @@ Largest states:
 
 | State | People | Area (km²) | Special feature |
 |---|---|---|---|
-| Polity 1 (maritime empire, northeast Ēkudō) | 122M | 4.2M | its rulers hold a mana well, and the well's rent pays for everything |
-| Polity 2 (maritime empire, south Ēkudō) | 93M | 4.7M | its rulers adopt their heirs from among orphans |
-| Polity 3 (empire, north Ēkudō) | 72M | 3.7M | only women may hold office |
-| Polity 4 (Gulikhē delta empire, south Ēkudō) | 64M | 4.2M | its royal house claims descent from a Gulikhē princess, and may be right |
-| Polity 5 (empire, east Selidō) | 61M | 2.5M | has fought a frozen war with a neighbour for three hundred years, behind a fortified line |
-| Polity 6 (empire, southeast Ēkudō) | 52M | 2.5M | built on a godfall: the dead god's body is quarry and relic, and mourners keep its gates |
-| Polity 7 (great kingdom, northwest Ēkudō) | 46M | 2.4M | Lamhankhē advisers have served every dynasty for two thousand years |
-| Polity 8 (great kingdom, northeast Ēkudō) | 37M | 1.8M | builds roads for its neighbours in return for their tolls |
-| Polity 9 (empire, southwest Ēkudō) | 34M | 1.4M | moves its court to a winter capital each year |
-| Polity 10 (thalassocracy, large-island) | 32M | 3.9M | a Hanëkhē guild runs its locks, canals and river traffic |
+| Polity 1 (empire, northeast Ēkudō) | 119M | 4.1M | its rulers hold a mana well, and the well's rent pays for everything |
+| Polity 2 (maritime empire, south Ēkudō) | 91M | 4.6M | its officials wear masks in office, and are known only by the office |
+| Polity 3 (empire, north Ēkudō) | 74M | 3.8M | its ancestors' halls are the seats of government |
+| Polity 4 (empire, east Selidō) | 60M | 2.4M | hires its judges from a neighbouring state, so that none are local |
+| Polity 5 (empire, southeast Ēkudō) | 52M | 2.5M | built on a godfall: the dead god's body is quarry and relic, and mourners keep its gates |
+| Polity 6 (maritime empire, northwest Ēkudō) | 46M | 2.4M | Lamhankhē advisers have served every dynasty for two thousand years |
+| Polity 7 (empire, northwest Ēkudō) | 39M | 1.2M | its high council deliberates in silence, by written tablets |
+| Polity 8 (Gulikhē delta empire, southeast Ēkudō) | 37M | 2.2M | its royal house claims descent from a Gulikhē princess, and may be right |
+| Polity 9 (empire, southwest Ēkudō) | 35M | 1.4M | has fought a frozen war with a neighbour for three hundred years, behind a fortified line |
+| Polity 10 (great kingdom, west Bēsadō) | 34M | 1.2M | lies on an eclipse track; its law turns on the eclipses, when oaths and debts end |
 
 Zones:
 
 | Zone | People | Small polities | Feature |
 |---|---|---|---|
-| Zone 1 (The Deck Lineages (Alakapkhē, no states), south Ēkudō) | 15M | about 50 | mercenary companies that hire out to the great powers on every side |
-| Zone 2 (clan lordships, central Selidō) | 21M | about 42 | a borderland of forts abandoned by an empire, now held by their garrisons' heirs |
-| Zone 3 (petty kingdoms, west Bēsadō) | 16M | about 13 | a buffer between great powers, each bribing its lords against the other |
-| Zone 4 (free cities, west Selidō) | 15M | about 26 | every lord in it claims the crown of the same fallen empire |
-| Zone 5 (temple lands, west Ēkudō) | 7M | about 15 | pirate harbours that every navy hunts and none has cleared |
-| Zone 6 (clan lordships, south Bēsadō) | 14M | about 29 | a single great market town that everyone shares and nobody rules |
-| Zone 7 (rival temple-cities, northwest Ēkudō) | 7M | about 14 | refugees from every neighbouring war, who brought their own laws |
-| Zone 8 (clan lordships, northeast Ēkudō) | 12M | about 25 | a road of shrines that pilgrims walk end to end, protected by custom |
-| Zone 9 (chiefdoms, southeast Ēkudō) | 12M | about 41 | a common law court that every member obeys and no single ruler controls |
-| Zone 10 (The Deck Lineages (Alakapkhē, no states), south Ēkudō) | 11M | about 38 | its towns pay one another in hostages, not coin |
-| Zone 11 (temple lands, east Ēkudō) | 11M | about 23 | two great houses whose feud divides every town in it |
-| Zone 12 (petty kingdoms, east Bēsadō) | 11M | about 9 | an outlaw country where the great powers send their exiles |
-| Zone 13 (clan lordships, northwest Ēkudō) | 11M | about 22 | its villages elect a new war-leader each spring and depose them each autumn |
-| Zone 14 (clan lordships, central Selidō) | 11M | about 21 | an annual peace-fair where all its lords meet, trade and settle feuds |
-| Zone 15 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō) | 10M | about 33 | a shared trade tongue, spoken by everyone and native to no one |
-| Zone 16 (chiefdoms, central Selidō) | 10M | about 32 | its rulers are chosen by a power that favours none of them for long |
-| Zone 17 (chiefdoms, northeast Ēkudō) | 9M | about 31 | a moving war: some part of it is always fighting, never the same part twice |
-| Zone 18 (rebuilding communes (Nukhkhē), west Bēsadō) | 9M | about 30 | a common temple whose priests arbitrate between its rulers |
-| Zone 19 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō) | 9M | about 29 | its peoples keep a calendar of truces, and break it only on fixed days |
-| Zone 20 (chiefdoms, southeast Ēkudō) | 9M | about 29 | a league that forms only in war and dissolves when peace returns |
-| Zone 21 (temple lands, southwest Bēsadō) | 8M | about 17 | a mana-rich ground that no state has held for long |
-| Zone 22 (petty kingdoms, southwest Ēkudō) | 8M | about 7 | an old marriage web: every ruling family is cousin to every other |
-| Zone 23 (chiefdoms, southeast Bēsadō) | 4M | about 14 | a sacred grove at its heart where no war may be fought |
-| Zone 24 (clan lordships, north Ēkudō) | 8M | about 16 | refugees from every neighbouring war, who brought their own laws |
-| Zone 25 (petty kingdoms, south Ēkudō) | 8M | about 6 | refugees from every neighbouring war, who brought their own laws |
-| Zone 26 (free cities, northwest Bēsadō) | 7M | about 12 | refugees from every neighbouring war, who brought their own laws |
-| Zone 27 (petty kingdoms, west Bēsadō) | 7M | about 6 | refugees from every neighbouring war, who brought their own laws |
-| Zone 28 (chiefdoms, southeast Ēkudō) | 7M | about 24 | refugees from every neighbouring war, who brought their own laws |
-| Zone 29 (clan lordships, central Selidō) | 7M | about 14 | refugees from every neighbouring war, who brought their own laws |
-| Zone 30 (temple lands, northeast Ēkudō) | 7M | about 14 | refugees from every neighbouring war, who brought their own laws |
-| Zone 31 (smith-clans (Nukhkhē), west Bēsadō) | 2M | about 6 | refugees from every neighbouring war, who brought their own laws |
+| Zone 1 (clan lordships, northeast Ēkudō) | 26M | about 52 | a single great market town that everyone shares and nobody rules |
+| Zone 2 (The Deck Lineages (Alakapkhē, no states), south Ēkudō) | 10M | about 34 | mercenary companies that hire out to the great powers on every side |
+| Zone 3 (petty kingdoms, east Bēsadō) | 18M | about 15 | a buffer between great powers, each bribing its lords against the other |
+| Zone 4 (clan lordships, central Selidō) | 18M | about 36 | a borderland of forts abandoned by an empire, now held by their garrisons' heirs |
+| Zone 5 (free cities, northwest Ēkudō) | 9M | about 15 | pirate harbours that every navy hunts and none has cleared |
+| Zone 6 (petty kingdoms, west Bēsadō) | 16M | about 14 | an old marriage web: every ruling family is cousin to every other |
+| Zone 7 (The Stilt-City Kingdoms (Gulikhē, small polities), south Ēkudō) | 15M | about 51 | a road of shrines that pilgrims walk end to end, protected by custom |
+| Zone 8 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō) | 15M | about 50 | a shared trade tongue, spoken by everyone and native to no one |
+| Zone 9 (River Hunkhē (Hunkhē, no states), central Bēsadō) | 13M | about 44 | two great houses whose feud divides every town in it |
+| Zone 10 (clan lordships, northeast Ēkudō) | 12M | about 25 | a common law court that every member obeys and no single ruler controls |
+| Zone 11 (temple lands, southwest Ēkudō) | 6M | about 12 | its peoples keep a calendar of truces, and break it only on fixed days |
+| Zone 12 (chiefdoms, southeast Ēkudō) | 12M | about 40 | a league that forms only in war and dissolves when peace returns |
+| Zone 13 (The Coiled Throne (Gulikhē, small polities), central Ēkudō) | 12M | about 39 | its villages elect a new war-leader each spring and depose them each autumn |
+| Zone 14 (free cities, west Selidō) | 11M | about 18 | a sacred grove at its heart where no war may be fought |
+| Zone 15 (sea chieftaincies, northwest Ēkudō) | 11M | about 36 | its towns pay one another in hostages, not coin |
+| Zone 16 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō) | 11M | about 36 | refugees from every neighbouring war, who brought their own laws |
+| Zone 17 (clan lordships, central Selidō) | 11M | about 21 | its rulers are chosen by a power that favours none of them for long |
+| Zone 18 (chiefdoms, northeast Ēkudō) | 10M | about 33 | a moving war: some part of it is always fighting, never the same part twice |
+| Zone 19 (chiefdoms, north Ēkudō) | 10M | about 33 | a common temple whose priests arbitrate between its rulers |
+| Zone 20 (clan lordships, northeast Ēkudō) | 10M | about 20 | an outlaw country where the great powers send their exiles |
+| Zone 21 (chiefdoms, central Selidō) | 10M | about 32 | an annual peace-fair where all its lords meet, trade and settle feuds |
+| Zone 22 (petty kingdoms, central Selidō) | 5M | about 4 | an old marriage web: every ruling family is cousin to every other |
+| Zone 23 (The Deck Lineages (Alakapkhē, no states), south Ēkudō) | 9M | about 31 | an old marriage web: every ruling family is cousin to every other |
+| Zone 24 (City Nukhkhē (Nukhkhē, no states), west Bēsadō) | 9M | about 31 | an old marriage web: every ruling family is cousin to every other |
+| Zone 25 (smith-clans (Nukhkhē), south Bēsadō) | 5M | about 15 | an old marriage web: every ruling family is cousin to every other |
+| Zone 26 (chiefdoms, southwest Ēkudō) | 9M | about 30 | an old marriage web: every ruling family is cousin to every other |
+| Zone 27 (temple lands, southeast Ēkudō) | 9M | about 18 | an old marriage web: every ruling family is cousin to every other |
+| Zone 28 (clan lordships, southeast Bēsadō) | 8M | about 17 | an old marriage web: every ruling family is cousin to every other |
+| Zone 29 (temple lands, northeast Ēkudō) | 8M | about 16 | an old marriage web: every ruling family is cousin to every other |
+| Zone 30 (The Deck Lineages (Alakapkhē, no states), southwest Ēkudō) | 8M | about 26 | a mana-rich ground that no state has held for long |
+| Zone 31 (smith-clans (Nukhkhē), west Bēsadō) | 2M | about 6 | an old marriage web: every ruling family is cousin to every other |
 | Zone 32 (hill lordships, southeast Ēkudō) | 2M | about 17 | every valley is its own realm, and their councils meet once a generation |
-| Zone 33 (hill lordships, southeast Bēsadō) | 1M | about 15 | refugees from every neighbouring war, who brought their own laws |
-| Zone 34 (hill lordships, southeast Bēsadō) | 1M | about 11 | refugees from every neighbouring war, who brought their own laws |
-| Zone 35 (hill lordships, southeast Bēsadō) | 1M | about 9 | refugees from every neighbouring war, who brought their own laws |
-| Zone 36 (hill lordships, south Bēsadō) | 1M | about 9 | refugees from every neighbouring war, who brought their own laws |
-| Zone 37 (hill lordships, southeast Bēsadō) | 1M | about 8 | refugees from every neighbouring war, who brought their own laws |
-| Zone 38 (smith-clans (Nukhkhē), west Bēsadō) | 2M | about 7 | refugees from every neighbouring war, who brought their own laws |
-| Zone 39 (smith-clans (Nukhkhē), west Bēsadō) | 1M | about 4 | refugees from every neighbouring war, who brought their own laws |
-| Zone 40 (smith-clans (Nukhkhē), south Bēsadō) | 1M | about 4 | refugees from every neighbouring war, who brought their own laws |
-| Zone 41 (smith-clans (Nukhkhē), south Bēsadō) | 1M | about 4 | refugees from every neighbouring war, who brought their own laws |
-| Zone 42 (rebuilding communes (Nukhkhē), south Bēsadō) | 8M | about 27 | refugees from every neighbouring war, who brought their own laws |
-| Zone 43 (rebuilding communes (Nukhkhē), west Bēsadō) | 3M | about 9 | refugees from every neighbouring war, who brought their own laws |
-| Zone 44 (rebuilding communes (Nukhkhē), west Bēsadō) | 2M | about 8 | refugees from every neighbouring war, who brought their own laws |
-| Zone 45 (rebuilding communes (Nukhkhē), west Bēsadō) | 2M | about 6 | refugees from every neighbouring war, who brought their own laws |
-| Zone 46 (summit hermitages (Dalkhē), southeast Ēkudō) | 2M | about 8 | refugees from every neighbouring war, who brought their own laws |
-| Zone 47 (herd-lineages (Hittup), southeast Ēkudō) | 10M | about 34 | refugees from every neighbouring war, who brought their own laws |
+| Zone 33 (hill lordships, southeast Bēsadō) | 1M | about 15 | an old marriage web: every ruling family is cousin to every other |
+| Zone 34 (hill lordships, southeast Bēsadō) | 1M | about 15 | an old marriage web: every ruling family is cousin to every other |
+| Zone 35 (hill lordships, southeast Bēsadō) | 1M | about 11 | an old marriage web: every ruling family is cousin to every other |
+| Zone 36 (hill lordships, southeast Bēsadō) | 1M | about 9 | an old marriage web: every ruling family is cousin to every other |
+| Zone 37 (hill lordships, south Bēsadō) | 1M | about 9 | an old marriage web: every ruling family is cousin to every other |
+| Zone 38 (hill lordships, southeast Bēsadō) | 1M | about 8 | an old marriage web: every ruling family is cousin to every other |
+| Zone 39 (serpent-clans (Gulikhē), south Ēkudō) | 3M | about 9 | an old marriage web: every ruling family is cousin to every other |
+| Zone 40 (serpent-clans (Gulikhē), central Ēkudō) | 1M | about 4 | an old marriage web: every ruling family is cousin to every other |
+| Zone 41 (valley clan assemblies (Berkapkhē), northwest Ēkudō) | 3M | about 8 | an old marriage web: every ruling family is cousin to every other |
+| Zone 42 (smith-clans (Nukhkhē), west Bēsadō) | 2M | about 7 | an old marriage web: every ruling family is cousin to every other |
+| Zone 43 (rebuilding communes (Nukhkhē), west Bēsadō) | 1M | about 4 | an old marriage web: every ruling family is cousin to every other |
+| Zone 44 (lake courts (Lamhankhē), northwest Ēkudō) | 1M | about 4 | every lord in it claims the crown of the same fallen empire |
+| Zone 45 (herd-lineages (Hittup), southeast Ēkudō) | 11M | about 38 | an old marriage web: every ruling family is cousin to every other |
 
 Fallen empires:
 
 | Empire | Area (km²) | Cause of fall |
 |---|---|---|
-| Fallen empire 1 (northeast Ēkudō, fell ~3350 years ago) | 6.3M | a magical disaster at its capital |
-| Fallen empire 2 (west Selidō, fell ~2700 years ago) | 3.2M | its state power grew too strong and turned on it |
-| Fallen empire 3 (southeast Ēkudō, fell ~1500 years ago) | 1.8M | civil war over the succession |
-| Fallen empire 4 (central Nuzudō, fell ~1650 years ago) | 2.0M | over-extension and revolt of the provinces |
-| Fallen empire 5 (west Bēsadō, fell ~1550 years ago) | 4.5M | over-extension and revolt of the provinces |
-| Fallen empire 6 (northeast Ēkudō, fell ~450 years ago) | 3.1M | a magical disaster at its capital |
-| Fallen empire 7 (north Ēkudō, fell ~500 years ago) | 2.4M | over-extension and revolt of the provinces |
-| Fallen empire 8 (southwest Ēkudō, fell ~500 years ago) | 1.5M | its state power starved when the cult was abandoned |
+| Fallen empire 1 (northeast Ēkudō, fell ~3300 years ago) | 2.8M | invasion from the steppe |
+| Fallen empire 2 (west Bēsadō, fell ~2800 years ago) | 3.2M | the trade routes moved away |
+| Fallen empire 3 (northwest Ēkudō, fell ~2650 years ago) | 2.4M | its state power starved when the cult was abandoned |
+| Fallen empire 4 (southwest Ēkudō, fell ~2650 years ago) | 1.3M | a Godfall in its heartland |
+| Fallen empire 5 (west Bēsadō, fell ~1900 years ago) | 2.6M | a Godfall in its heartland |
+| Fallen empire 6 (south Ēkudō, fell ~1850 years ago) | 4.3M | the trade routes moved away |
+| Fallen empire 7 (north Ēkudō, fell ~1700 years ago) | 2.3M | civil war over the succession |
+| Fallen empire 8 (central Selidō, fell ~300 years ago) | 2.0M | the trade routes moved away |
 
 ## 8. Known limits
 
 - Governments are placeholders, until the governance systems are assigned.
-- Special features repeat across the 169 states: there are only 98 distinct ones. More will come with the governance work.
+- Special features repeat across the 183 states: there are only 97 distinct ones. More will come with the governance work.
 - Only 1,392 settlements exist yet (Phase 1 is still undone), so many colonies and zones have small towns.
 - Numbers (Polity 6, Zone 3) are ordered by population and change if the stage is re-run.
-- The non-human subgroups are placed by rules on landscape too; some subgroups in the articles (the Thorn-Country Herders, the Ash-Isle Commons, the Pearl Houses) find almost none of their people on today's map.
+- The non-human subgroups are placed by a rough score on landscape, so a subgroup tied to a biome its people barely reach (the Lily-Sea Folk, the Coral-Tower Peoples, the Singing Stone Clans) sits on the land nearest to it instead.
 - The culture types are placed by rules on landscape, not simulated: their edges are sharp, and a few land in odd spots (small patches of one type inside another).
 - Ash-Soil Farmers are placed near volcanoes, but their dense states did not all survive; most of that land is stateless or in zones.

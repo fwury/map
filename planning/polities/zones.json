@@ -1,11 +1,83 @@
 [
  {
   "code": 1,
+  "kind": "clan lordships",
+  "population": 26117668,
+  "area_km2": 1236039,
+  "where": "northeast Ēkudō",
+  "small_states": 52,
+  "main_cities": [
+   {
+    "lat": 47.921,
+    "lon": 137.4216,
+    "pop": 861000,
+    "tier": "Great city",
+    "setting": "Confluence"
+   },
+   {
+    "lat": 43.3588,
+    "lon": 135.2748,
+    "pop": 95000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 44.2164,
+    "lon": 136.4783,
+    "pop": 86000,
+    "tier": "Town",
+    "setting": "River port"
+   },
+   {
+    "lat": 47.5283,
+    "lon": 135.0,
+    "pop": 74000,
+    "tier": "Town",
+    "setting": "River port"
+   }
+  ],
+  "seat": {
+   "lat": 47.29,
+   "lon": 137.5
+  },
+  "language_families": [
+   "Family 3 (northeast Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 13 (rebirth lineages, northeast Ēkudō)",
+   "Tradition 5 (law-keeping community, northeast Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.875
+   ],
+   [
+    "Mulpik",
+    0.089
+   ],
+   [
+    "Nahkhē",
+    0.028
+   ]
+  ],
+  "feature": "a single great market town that everyone shares and nobody rules",
+  "bordering_states": [
+   "Polity 1 (empire, northeast Ēkudō)",
+   "Polity 69 (colonial province, northeast Ēkudō)",
+   "Polity 150 (Mulpik martial order, northeast Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 1 (clan lordships, northeast Ēkudō)",
+  "id": "zone-473n-1375e"
+ },
+ {
+  "code": 2,
   "kind": "The Deck Lineages (Alakapkhē, no states)",
-  "population": 15101052,
-  "area_km2": 1222826,
+  "population": 10326726,
+  "area_km2": 914908,
   "where": "south Ēkudō",
-  "small_states": 50,
+  "small_states": 34,
   "main_cities": [
    {
     "lat": 3.5524,
@@ -29,16 +101,16 @@
     "setting": "River port"
    },
    {
-    "lat": 0.4829,
-    "lon": 92.6807,
-    "pop": 95000,
+    "lat": 6.3599,
+    "lon": 93.5596,
+    "pop": 81000,
     "tier": "Town",
     "setting": "River port"
    }
   ],
   "seat": {
-   "lat": 4.6,
-   "lon": 94.79
+   "lat": 4.94,
+   "lon": 96.02
   },
   "language_families": [
    "Family 1 (northwest Ēkudō grain farmers)"
@@ -49,32 +121,108 @@
   "peoples": [
    [
     "Alakapkhē",
-    0.504
+    0.363
    ],
    [
     "Humans",
-    0.273
+    0.327
    ],
    [
     "Gulikhē",
-    0.221
+    0.309
    ]
   ],
   "feature": "mercenary companies that hire out to the great powers on every side",
   "bordering_states": [
-   "Polity 38 (kingdom, southwest Ēkudō)"
+   "Polity 154 (Alakapkhē crown-town, south Ēkudō)"
   ],
   "claims_empires": [],
-  "label": "Zone 1 (The Deck Lineages (Alakapkhē, no states), south Ēkudō)",
-  "id": "zone-046n-0948e"
+  "label": "Zone 2 (The Deck Lineages (Alakapkhē, no states), south Ēkudō)",
+  "id": "zone-049n-0960e"
  },
  {
-  "code": 2,
+  "code": 3,
+  "kind": "petty kingdoms",
+  "population": 18229303,
+  "area_km2": 1050680,
+  "where": "east Bēsadō",
+  "small_states": 15,
+  "main_cities": [
+   {
+    "lat": -3.0535,
+    "lon": -48.2959,
+    "pop": 95000,
+    "tier": "Town",
+    "setting": "Confluence"
+   },
+   {
+    "lat": -3.2027,
+    "lon": -51.5479,
+    "pop": 95000,
+    "tier": "Town",
+    "setting": "Confluence"
+   },
+   {
+    "lat": -0.1658,
+    "lon": -48.999,
+    "pop": 59000,
+    "tier": "Town",
+    "setting": "Confluence"
+   },
+   {
+    "lat": -2.4154,
+    "lon": -52.7783,
+    "pop": 57000,
+    "tier": "Town",
+    "setting": "River port"
+   }
+  ],
+  "seat": {
+   "lat": -1.12,
+   "lon": -50.58
+  },
+  "language_families": [
+   "Family 8 (central Bēsadō grain farmers)",
+   "Family 1 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 43 (dream readers, east Bēsadō)",
+   "Tradition 46 (memory school, southeast Bēsadō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.728
+   ],
+   [
+    "Hunkhē",
+    0.185
+   ],
+   [
+    "Hirkhē",
+    0.083
+   ]
+  ],
+  "feature": "a buffer between great powers, each bribing its lords against the other",
+  "bordering_states": [
+   "Polity 27 (caravan empire, southeast Bēsadō)",
+   "Polity 66 (Hunkhē hunting kingdom, east Bēsadō)",
+   "Polity 113 (Hirkhē forge principality, east Bēsadō)",
+   "Polity 142 (Hirkhē forge principality, east Bēsadō)",
+   "Polity 145 (Hirkhē forge principality, east Bēsadō)",
+   "Polity 177 (Hirkhē pilgrim town, east Bēsadō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 3 (petty kingdoms, east Bēsadō)",
+  "id": "zone-011s-0506w"
+ },
+ {
+  "code": 4,
   "kind": "clan lordships",
-  "population": 21218004,
-  "area_km2": 1148671,
+  "population": 17931056,
+  "area_km2": 940403,
   "where": "central Selidō",
-  "small_states": 42,
+  "small_states": 36,
   "main_cities": [
    {
     "lat": -43.2879,
@@ -106,7 +254,7 @@
    }
   ],
   "seat": {
-   "lat": -41.58,
+   "lat": -43.17,
    "lon": -128.44
   },
   "language_families": [
@@ -118,32 +266,109 @@
   "peoples": [
    [
     "Humans",
-    0.845
+    0.831
    ],
    [
     "Hartsapkhē",
-    0.15
+    0.164
    ]
   ],
   "feature": "a borderland of forts abandoned by an empire, now held by their garrisons' heirs",
   "bordering_states": [
-   "Polity 5 (empire, east Selidō)",
-   "Polity 45 (temple realm, south Selidō)",
-   "Polity 123 (colony, central Selidō)",
-   "Polity 133 (city-state, central Selidō)"
+   "Polity 4 (empire, east Selidō)",
+   "Polity 41 (kingdom, south Selidō)",
+   "Polity 134 (city-state, central Selidō)",
+   "Polity 166 (trading post, central Selidō)"
   ],
   "claims_empires": [],
-  "label": "Zone 2 (clan lordships, central Selidō)",
-  "id": "zone-416s-1284w"
+  "label": "Zone 4 (clan lordships, central Selidō)",
+  "id": "zone-432s-1284w"
  },
  {
-  "code": 3,
-  "kind": "petty kingdoms",
-  "population": 16110012,
-  "area_km2": 858994,
-  "where": "west Bēsadō",
-  "small_states": 13,
+  "code": 5,
+  "kind": "free cities",
+  "population": 8851658,
+  "area_km2": 940862,
+  "where": "northwest Ēkudō",
+  "small_states": 15,
   "main_cities": [
+   {
+    "lat": 35.3931,
+    "lon": 83.8037,
+    "pop": 55000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 31.7697,
+    "lon": 89.165,
+    "pop": 46000,
+    "tier": "Town",
+    "setting": "Oasis"
+   },
+   {
+    "lat": 38.8704,
+    "lon": 84.9463,
+    "pop": 30000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 36.564,
+    "lon": 84.4189,
+    "pop": 29000,
+    "tier": "Town",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 33.15,
+   "lon": 87.32
+  },
+  "language_families": [
+   "Family 7 (northwest Ēkudō grain farmers)",
+   "Family 10 (north Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 20 (diviners' network, north Ēkudō)",
+   "Tradition 9 (festival league, northwest Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.853
+   ],
+   [
+    "Hapkap",
+    0.139
+   ]
+  ],
+  "feature": "pirate harbours that every navy hunts and none has cleared",
+  "bordering_states": [
+   "Polity 3 (empire, north Ēkudō)",
+   "Polity 62 (kingdom, northwest Ēkudō)",
+   "Polity 139 (temple-city, northwest Ēkudō)",
+   "Polity 168 (temple-city, north Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 5 (free cities, northwest Ēkudō)",
+  "id": "zone-332n-0873e"
+ },
+ {
+  "code": 6,
+  "kind": "petty kingdoms",
+  "population": 16236074,
+  "area_km2": 886420,
+  "where": "west Bēsadō",
+  "small_states": 14,
+  "main_cities": [
+   {
+    "lat": 2.8004,
+    "lon": -101.3818,
+    "pop": 280000,
+    "tier": "City",
+    "setting": "Confluence"
+   },
    {
     "lat": -1.8375,
     "lon": -103.4912,
@@ -164,18 +389,11 @@
     "pop": 135000,
     "tier": "City",
     "setting": "River port"
-   },
-   {
-    "lat": -3.3893,
-    "lon": -102.5244,
-    "pop": 130000,
-    "tier": "City",
-    "setting": "River-mouth port"
    }
   ],
   "seat": {
-   "lat": -1.16,
-   "lon": -101.65
+   "lat": -1.41,
+   "lon": -103.84
   },
   "language_families": [
    "Family 2 (west Bēsadō grain farmers)",
@@ -187,302 +405,244 @@
   "peoples": [
    [
     "Hanëinkhē",
-    0.758
+    0.704
    ],
    [
     "Nukhkhē",
-    0.131
+    0.179
+   ],
+   [
+    "Humans",
+    0.061
    ],
    [
     "Gawipakh",
-    0.056
-   ],
-   [
-    "Humans",
     0.055
    ]
   ],
-  "feature": "a buffer between great powers, each bribing its lords against the other",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 11 (great kingdom, west Bēsadō)",
-   "Polity 27 (federation of peoples, west Bēsadō)",
-   "Polity 129 (principality, west Bēsadō)",
-   "Polity 159 (trading post, west Bēsadō)"
+   "Polity 10 (great kingdom, west Bēsadō)",
+   "Polity 24 (rump empire, west Bēsadō)",
+   "Polity 123 (principality, west Bēsadō)",
+   "Polity 129 (colony, west Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 3 (petty kingdoms, west Bēsadō)",
-  "id": "zone-012s-1016w"
- },
- {
-  "code": 4,
-  "kind": "free cities",
-  "population": 15340093,
-  "area_km2": 867217,
-  "where": "west Selidō",
-  "small_states": 26,
-  "main_cities": [
-   {
-    "lat": -35.5369,
-    "lon": -146.2939,
-    "pop": 115000,
-    "tier": "City",
-    "setting": "Seaport"
-   },
-   {
-    "lat": -34.5617,
-    "lon": -141.2842,
-    "pop": 84000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -35.4935,
-    "lon": -143.3936,
-    "pop": 34000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -35.3027,
-    "lon": -142.1631,
-    "pop": 27000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": -33.7,
-   "lon": -142.07
-  },
-  "language_families": [
-   "Family 5 (west Selidō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 2 (ancestor-state cult, west Selidō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.768
-   ],
-   [
-    "Galkhē",
-    0.226
-   ]
-  ],
-  "feature": "every lord in it claims the crown of the same fallen empire",
-  "bordering_states": [
-   "Polity 14 (maritime empire, west Selidō)",
-   "Polity 42 (elective kingdom, north Selidō)",
-   "Polity 68 (federation of peoples, west Selidō)"
-  ],
-  "claims_empires": [
-   2
-  ],
-  "label": "Zone 4 (free cities, west Selidō)",
-  "id": "zone-337s-1421w"
- },
- {
-  "code": 5,
-  "kind": "temple lands",
-  "population": 7355664,
-  "area_km2": 458971,
-  "where": "west Ēkudō",
-  "small_states": 15,
-  "main_cities": [
-   {
-    "lat": 9.6422,
-    "lon": 52.5146,
-    "pop": 83000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 10.6706,
-    "lon": 52.251,
-    "pop": 45000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 6.0688,
-    "lon": 51.1084,
-    "pop": 44000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 6.6929,
-    "lon": 51.8994,
-    "pop": 37000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": 7.61,
-   "lon": 52.69
-  },
-  "language_families": [
-   "Family 1 (northwest Ēkudō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 33 (mask-feeders, west Ēkudō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.994
-   ]
-  ],
-  "feature": "pirate harbours that every navy hunts and none has cleared",
-  "bordering_states": [
-   "Polity 10 (thalassocracy, large-island)",
-   "Polity 53 (kingdom, west Ēkudō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 5 (temple lands, west Ēkudō)",
-  "id": "zone-076n-0527e"
- },
- {
-  "code": 6,
-  "kind": "clan lordships",
-  "population": 14408558,
-  "area_km2": 970078,
-  "where": "south Bēsadō",
-  "small_states": 29,
-  "main_cities": [
-   {
-    "lat": -48.3652,
-    "lon": -74.342,
-    "pop": 172000,
-    "tier": "City",
-    "setting": "Seaport"
-   },
-   {
-    "lat": -48.5725,
-    "lon": -71.1004,
-    "pop": 51000,
-    "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": -49.7249,
-    "lon": -72.7473,
-    "pop": 46000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -51.7488,
-    "lon": -74.4836,
-    "pop": 23000,
-    "tier": "Town",
-    "setting": "Seaport"
-   }
-  ],
-  "seat": {
-   "lat": -48.8,
-   "lon": -69.9
-  },
-  "language_families": [
-   "Family 13 (southeast Bēsadō steppe herders)",
-   "Family 8 (central Bēsadō grain farmers)",
-   "Family 2 (west Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 29 (school of the clean death, central Selidō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.992
-   ]
-  ],
-  "feature": "a single great market town that everyone shares and nobody rules",
-  "bordering_states": [
-   "Polity 51 (elective kingdom, southeast Bēsadō)",
-   "Polity 127 (sea chieftaincy, south Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 6 (clan lordships, south Bēsadō)",
-  "id": "zone-488s-0699w"
+  "label": "Zone 6 (petty kingdoms, west Bēsadō)",
+  "id": "zone-014s-1038w"
  },
  {
   "code": 7,
-  "kind": "rival temple-cities",
-  "population": 6798698,
-  "area_km2": 705218,
-  "where": "northwest Ēkudō",
-  "small_states": 14,
+  "kind": "The Stilt-City Kingdoms (Gulikhē, small polities)",
+  "population": 15261602,
+  "area_km2": 983298,
+  "where": "south Ēkudō",
+  "small_states": 51,
   "main_cities": [
    {
-    "lat": 31.0765,
-    "lon": 81.8701,
-    "pop": 84000,
-    "tier": "Town",
-    "setting": "River-mouth port"
+    "lat": -1.2311,
+    "lon": 104.9854,
+    "pop": 131000,
+    "tier": "City",
+    "setting": "Confluence"
    },
    {
-    "lat": 35.3931,
-    "lon": 83.8037,
-    "pop": 55000,
+    "lat": 1.2285,
+    "lon": 105.4248,
+    "pop": 130000,
+    "tier": "City",
+    "setting": "Confluence"
+   },
+   {
+    "lat": 5.4119,
+    "lon": 109.9951,
+    "pop": 101000,
+    "tier": "City",
+    "setting": "Confluence"
+   },
+   {
+    "lat": 2.33,
+    "lon": 105.4248,
+    "pop": 99000,
+    "tier": "Town",
+    "setting": "River port"
+   }
+  ],
+  "seat": {
+   "lat": 2.13,
+   "lon": 107.71
+  },
+  "language_families": [
+   "Family 1 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
+  ],
+  "peoples": [
+   [
+    "Gulikhē",
+    0.919
+   ],
+   [
+    "Humans",
+    0.08
+   ]
+  ],
+  "feature": "a road of shrines that pilgrims walk end to end, protected by custom",
+  "bordering_states": [
+   "Polity 8 (Gulikhē delta empire, southeast Ēkudō)",
+   "Polity 37 (Gulikhē stilt-city kingdom, south Ēkudō)",
+   "Polity 92 (colonial province, southeast Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 7 (The Stilt-City Kingdoms (Gulikhē, small polities), south Ēkudō)",
+  "id": "zone-021n-1077e"
+ },
+ {
+  "code": 8,
+  "kind": "Savanna Hunkhē (Hunkhē, small polities)",
+  "population": 14894658,
+  "area_km2": 1307320,
+  "where": "central Bēsadō",
+  "small_states": 50,
+  "main_cities": [
+   {
+    "lat": 5.8335,
+    "lon": -75.6299,
+    "pop": 92000,
+    "tier": "Town",
+    "setting": "River port"
+   },
+   {
+    "lat": 4.6353,
+    "lon": -75.3662,
+    "pop": 81000,
+    "tier": "Town",
+    "setting": "River port"
+   },
+   {
+    "lat": 9.0618,
+    "lon": -75.3662,
+    "pop": 22000,
+    "tier": "Town",
+    "setting": "River port"
+   }
+  ],
+  "seat": {
+   "lat": 4.75,
+   "lon": -76.77
+  },
+  "language_families": [
+   "Family 8 (central Bēsadō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 44 (dream readers, central Bēsadō)"
+  ],
+  "peoples": [
+   [
+    "Hunkhē",
+    0.528
+   ],
+   [
+    "Humans",
+    0.33
+   ],
+   [
+    "Hirkhē",
+    0.093
+   ],
+   [
+    "Nukhkhē",
+    0.046
+   ]
+  ],
+  "feature": "a shared trade tongue, spoken by everyone and native to no one",
+  "bordering_states": [
+   "Polity 57 (federation of peoples, central Bēsadō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 8 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō)",
+  "id": "zone-048n-0768w"
+ },
+ {
+  "code": 9,
+  "kind": "River Hunkhē (Hunkhē, no states)",
+  "population": 13134359,
+  "area_km2": 1048805,
+  "where": "central Bēsadō",
+  "small_states": 44,
+  "main_cities": [
+   {
+    "lat": 9.9602,
+    "lon": -69.917,
+    "pop": 71000,
     "tier": "Town",
     "setting": "Seaport"
    },
    {
-    "lat": 31.7697,
-    "lon": 89.165,
-    "pop": 46000,
+    "lat": 7.8678,
+    "lon": -63.9404,
+    "pop": 50000,
     "tier": "Town",
-    "setting": "Oasis"
+    "setting": "Seaport"
    },
    {
-    "lat": 32.8621,
-    "lon": 93.6475,
-    "pop": 34000,
+    "lat": 8.6584,
+    "lon": -68.8623,
+    "pop": 48000,
     "tier": "Town",
-    "setting": "Oasis"
+    "setting": "Seaport"
+   },
+   {
+    "lat": 8.6618,
+    "lon": -67.5439,
+    "pop": 43000,
+    "tier": "Town",
+    "setting": "Seaport"
    }
   ],
   "seat": {
-   "lat": 31.84,
-   "lon": 87.67
+   "lat": 6.68,
+   "lon": -70.71
   },
   "language_families": [
-   "Family 7 (northwest Ēkudō grain farmers)",
-   "Family 10 (north Ēkudō grain farmers)",
-   "Family 1 (northwest Ēkudō grain farmers)"
+   "Family 8 (central Bēsadō grain farmers)"
   ],
   "main_traditions": [
-   "Tradition 20 (diviners' network, north Ēkudō)",
-   "Tradition 9 (festival league, northwest Ēkudō)"
+   "Tradition 44 (dream readers, central Bēsadō)"
   ],
   "peoples": [
    [
-    "Humans",
-    0.795
+    "Hunkhē",
+    0.472
    ],
    [
-    "Hapkap",
-    0.194
+    "Humans",
+    0.223
+   ],
+   [
+    "Hirkhē",
+    0.208
+   ],
+   [
+    "Nukhkhē",
+    0.096
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "two great houses whose feud divides every town in it",
   "bordering_states": [
-   "Polity 3 (empire, north Ēkudō)",
-   "Polity 136 (temple-city, northwest Ēkudō)",
-   "Polity 160 (temple-city, north Ēkudō)"
+   "Polity 43 (Hunkhē hunting kingdom, east Bēsadō)",
+   "Polity 173 (Hirkhē pilgrim town, east Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 7 (rival temple-cities, northwest Ēkudō)",
-  "id": "zone-318n-0877e"
+  "label": "Zone 9 (River Hunkhē (Hunkhē, no states), central Bēsadō)",
+  "id": "zone-067n-0707w"
  },
  {
-  "code": 8,
+  "code": 10,
   "kind": "clan lordships",
-  "population": 12455894,
-  "area_km2": 889404,
+  "population": 12262263,
+  "area_km2": 888019,
   "where": "northeast Ēkudō",
   "small_states": 25,
   "main_cities": [
@@ -509,8 +669,8 @@
    }
   ],
   "seat": {
-   "lat": 59.41,
-   "lon": 162.37
+   "lat": 60.66,
+   "lon": 162.95
   },
   "language_families": [
    "Family 3 (northeast Ēkudō grain farmers)"
@@ -521,33 +681,87 @@
   "peoples": [
    [
     "Humans",
-    0.919
+    0.924
    ],
    [
     "Hartsapkhē",
-    0.06
+    0.058
    ]
   ],
-  "feature": "a road of shrines that pilgrims walk end to end, protected by custom",
+  "feature": "a common law court that every member obeys and no single ruler controls",
   "bordering_states": [
-   "Polity 21 (march, northeast Ēkudō)",
-   "Polity 91 (sea chieftaincy, northeast Ēkudō)",
-   "Polity 93 (sea chieftaincy, northeast Ēkudō)",
-   "Polity 154 (trading post, island)"
+   "Polity 1 (empire, northeast Ēkudō)",
+   "Polity 18 (march, northeast Ēkudō)",
+   "Polity 87 (sea chieftaincy, northeast Ēkudō)",
+   "Polity 88 (sea chieftaincy, northeast Ēkudō)",
+   "Polity 146 (colony, island)"
   ],
-  "claims_empires": [
-   1
-  ],
-  "label": "Zone 8 (clan lordships, northeast Ēkudō)",
-  "id": "zone-594n-1624e"
+  "claims_empires": [],
+  "label": "Zone 10 (clan lordships, northeast Ēkudō)",
+  "id": "zone-607n-1630e"
  },
  {
-  "code": 9,
+  "code": 11,
+  "kind": "temple lands",
+  "population": 6112827,
+  "area_km2": 361734,
+  "where": "southwest Ēkudō",
+  "small_states": 12,
+  "main_cities": [
+   {
+    "lat": 9.6422,
+    "lon": 52.5146,
+    "pop": 83000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 6.0688,
+    "lon": 51.1084,
+    "pop": 44000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 6.6929,
+    "lon": 51.8994,
+    "pop": 37000,
+    "tier": "Town",
+    "setting": "River port"
+   }
+  ],
+  "seat": {
+   "lat": 7.09,
+   "lon": 53.13
+  },
+  "language_families": [
+   "Family 1 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 33 (mask-feeders, west Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.994
+   ]
+  ],
+  "feature": "its peoples keep a calendar of truces, and break it only on fixed days",
+  "bordering_states": [
+   "Polity 33 (thalassocracy, large-island)",
+   "Polity 45 (kingdom, west Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 11 (temple lands, southwest Ēkudō)",
+  "id": "zone-071n-0531e"
+ },
+ {
+  "code": 12,
   "kind": "chiefdoms",
-  "population": 12229394,
-  "area_km2": 748627,
+  "population": 11925335,
+  "area_km2": 727880,
   "where": "southeast Ēkudō",
-  "small_states": 41,
+  "small_states": 40,
   "main_cities": [
    {
     "lat": -37.7123,
@@ -572,8 +786,8 @@
    }
   ],
   "seat": {
-   "lat": -32.93,
-   "lon": 124.58
+   "lat": -32.72,
+   "lon": 125.99
   },
   "language_families": [
    "Family 4 (southeast Ēkudō steppe herders)"
@@ -584,290 +798,251 @@
   "peoples": [
    [
     "Humans",
-    0.882
+    0.877
    ],
    [
     "Hittup",
-    0.112
+    0.113
    ]
   ],
-  "feature": "a common law court that every member obeys and no single ruler controls",
+  "feature": "a league that forms only in war and dissolves when peace returns",
   "bordering_states": [
-   "Polity 6 (empire, southeast Ēkudō)",
-   "Polity 76 (pastoral confederation, southeast Ēkudō)"
+   "Polity 5 (empire, southeast Ēkudō)",
+   "Polity 75 (pastoral confederation, southeast Ēkudō)"
   ],
   "claims_empires": [],
-  "label": "Zone 9 (chiefdoms, southeast Ēkudō)",
-  "id": "zone-329s-1246e"
- },
- {
-  "code": 10,
-  "kind": "The Deck Lineages (Alakapkhē, no states)",
-  "population": 11434568,
-  "area_km2": 875308,
-  "where": "south Ēkudō",
-  "small_states": 38,
-  "main_cities": [
-   {
-    "lat": -0.835,
-    "lon": 89.8682,
-    "pop": 48000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -2.8552,
-    "lon": 91.7139,
-    "pop": 36000,
-    "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": -3.2955,
-    "lon": 90.835,
-    "pop": 31000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -0.0439,
-    "lon": 90.6592,
-    "pop": 29000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": -2.94,
-   "lon": 91.89
-  },
-  "language_families": [
-   "Family 25 (south Ēkudō resettlers)",
-   "Family 1 (northwest Ēkudō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 4 (monsoon keepers, southwest Ēkudō)"
-  ],
-  "peoples": [
-   [
-    "Alakapkhē",
-    0.686
-   ],
-   [
-    "Humans",
-    0.312
-   ]
-  ],
-  "feature": "its towns pay one another in hostages, not coin",
-  "bordering_states": [],
-  "claims_empires": [],
-  "label": "Zone 10 (The Deck Lineages (Alakapkhē, no states), south Ēkudō)",
-  "id": "zone-029s-0919e"
- },
- {
-  "code": 11,
-  "kind": "temple lands",
-  "population": 11418653,
-  "area_km2": 426648,
-  "where": "east Ēkudō",
-  "small_states": 23,
-  "main_cities": [
-   {
-    "lat": 19.1446,
-    "lon": 139.9658,
-    "pop": 84000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 21.7217,
-    "lon": 143.042,
-    "pop": 81000,
-    "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": 18.07,
-    "lon": 141.8115,
-    "pop": 73000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 22.3193,
-    "lon": 142.1631,
-    "pop": 39000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": 19.27,
-   "lon": 141.9
-  },
-  "language_families": [
-   "Family 18 (northeast Ēkudō grain farmers)",
-   "Family 3 (northeast Ēkudō grain farmers)",
-   "Family 69 (east Ēkudō lowland relics)"
-  ],
-  "main_traditions": [
-   "Tradition 14 (bound-god wardens, northwest Ēkudō)",
-   "Tradition 55 (peace communes, northeast Ēkudō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.896
-   ],
-   [
-    "Nahkhē",
-    0.097
-   ]
-  ],
-  "feature": "two great houses whose feud divides every town in it",
-  "bordering_states": [
-   "Polity 26 (great kingdom, east Ēkudō)",
-   "Polity 100 (Nahkhē lagoon kingdom, island)",
-   "Polity 157 (trading post, east Ēkudō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 11 (temple lands, east Ēkudō)",
-  "id": "zone-193n-1419e"
- },
- {
-  "code": 12,
-  "kind": "petty kingdoms",
-  "population": 11024909,
-  "area_km2": 736868,
-  "where": "east Bēsadō",
-  "small_states": 9,
-  "main_cities": [
-   {
-    "lat": -3.0535,
-    "lon": -48.2959,
-    "pop": 95000,
-    "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": -3.2027,
-    "lon": -51.5479,
-    "pop": 95000,
-    "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": 0.8583,
-    "lon": -51.3721,
-    "pop": 60000,
-    "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": -2.4154,
-    "lon": -52.7783,
-    "pop": 57000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": -0.86,
-   "lon": -51.2
-  },
-  "language_families": [
-   "Family 8 (central Bēsadō grain farmers)",
-   "Family 1 (northwest Ēkudō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 46 (memory school, southeast Bēsadō)",
-   "Tradition 43 (dream readers, east Bēsadō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.595
-   ],
-   [
-    "Hirkhē",
-    0.239
-   ],
-   [
-    "Hunkhē",
-    0.162
-   ]
-  ],
-  "feature": "an outlaw country where the great powers send their exiles",
-  "bordering_states": [
-   "Polity 23 (caravan empire, east Bēsadō)",
-   "Polity 48 (temple realm, east Bēsadō)",
-   "Polity 61 (Hunkhē hunting kingdom, east Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 12 (petty kingdoms, east Bēsadō)",
-  "id": "zone-009s-0512w"
+  "label": "Zone 12 (chiefdoms, southeast Ēkudō)",
+  "id": "zone-327s-1260e"
  },
  {
   "code": 13,
-  "kind": "clan lordships",
-  "population": 10976131,
-  "area_km2": 659506,
-  "where": "northwest Ēkudō",
-  "small_states": 22,
+  "kind": "The Coiled Throne (Gulikhē, small polities)",
+  "population": 11663563,
+  "area_km2": 1348819,
+  "where": "central Ēkudō",
+  "small_states": 39,
   "main_cities": [
    {
-    "lat": 54.9213,
-    "lon": 29.8974,
-    "pop": 152000,
-    "tier": "City",
+    "lat": 14.6331,
+    "lon": 104.1943,
+    "pop": 60000,
+    "tier": "Town",
+    "setting": "River-mouth port"
+   },
+   {
+    "lat": 10.0202,
+    "lon": 101.9971,
+    "pop": 25000,
+    "tier": "Town",
+    "setting": "Confluence"
+   }
+  ],
+  "seat": {
+   "lat": 8.45,
+   "lon": 102.61
+  },
+  "language_families": [
+   "Family 10 (north Ēkudō grain farmers)",
+   "Family 1 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+   "Tradition 52 (veneration of living beings, central Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Gulikhē",
+    0.572
+   ],
+   [
+    "Humans",
+    0.395
+   ]
+  ],
+  "feature": "its villages elect a new war-leader each spring and depose them each autumn",
+  "bordering_states": [],
+  "claims_empires": [],
+  "label": "Zone 13 (The Coiled Throne (Gulikhē, small polities), central Ēkudō)",
+  "id": "zone-084n-1026e"
+ },
+ {
+  "code": 14,
+  "kind": "free cities",
+  "population": 10903178,
+  "area_km2": 655535,
+  "where": "west Selidō",
+  "small_states": 18,
+  "main_cities": [
+   {
+    "lat": -34.5617,
+    "lon": -141.2842,
+    "pop": 84000,
+    "tier": "Town",
     "setting": "River port"
    },
    {
-    "lat": 55.2976,
-    "lon": 28.0938,
-    "pop": 80000,
+    "lat": -34.9325,
+    "lon": -147.6123,
+    "pop": 25000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": -34.176,
+    "lon": -143.9209,
+    "pop": 24000,
     "tier": "Town",
     "setting": "River port"
    }
   ],
   "seat": {
-   "lat": 53.97,
-   "lon": 30.98
+   "lat": -34.97,
+   "lon": -143.57
   },
   "language_families": [
-   "Family 1 (northwest Ēkudō grain farmers)"
+   "Family 5 (west Selidō grain farmers)"
   ],
   "main_traditions": [
-   "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+   "Tradition 2 (ancestor-state cult, west Selidō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.766
+   ],
+   [
+    "Galkhē",
+    0.228
+   ]
+  ],
+  "feature": "a sacred grove at its heart where no war may be fought",
+  "bordering_states": [
+   "Polity 13 (maritime empire, west Selidō)",
+   "Polity 30 (temple realm, north Selidō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 14 (free cities, west Selidō)",
+  "id": "zone-350s-1436w"
+ },
+ {
+  "code": 15,
+  "kind": "sea chieftaincies",
+  "population": 10886673,
+  "area_km2": 688725,
+  "where": "northwest Ēkudō",
+  "small_states": 36,
+  "main_cities": [
+   {
+    "lat": 52.2567,
+    "lon": 47.8168,
+    "pop": 140000,
+    "tier": "City",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 52.958,
+    "lon": 46.058,
+    "pop": 128000,
+    "tier": "City",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 51.152,
+    "lon": 47.7587,
+    "pop": 123000,
+    "tier": "City",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 58.2484,
+    "lon": 54.5796,
+    "pop": 114000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 54.39,
+   "lon": 54.04
+  },
+  "language_families": [
+   "Family 7 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
    "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
   ],
   "peoples": [
    [
     "Humans",
-    0.674
+    0.688
    ],
    [
     "Lamhankhē",
-    0.291
-   ],
-   [
-    "Berkapkhē",
-    0.028
+    0.289
    ]
   ],
-  "feature": "its villages elect a new war-leader each spring and depose them each autumn",
+  "feature": "its towns pay one another in hostages, not coin",
   "bordering_states": [
-   "Polity 13 (Berkapkhē iron khanate, northwest Ēkudō)"
+   "Polity 6 (maritime empire, northwest Ēkudō)",
+   "Polity 84 (kingdom, northwest Ēkudō)",
+   "Polity 151 (city-state, northwest Ēkudō)",
+   "Polity 183 (trading post, northwest Ēkudō)"
   ],
   "claims_empires": [],
-  "label": "Zone 13 (clan lordships, northwest Ēkudō)",
-  "id": "zone-540n-0310e"
+  "label": "Zone 15 (sea chieftaincies, northwest Ēkudō)",
+  "id": "zone-544n-0540e"
  },
  {
-  "code": 14,
+  "code": 16,
+  "kind": "Savanna Hunkhē (Hunkhē, small polities)",
+  "population": 10886545,
+  "area_km2": 1060582,
+  "where": "central Bēsadō",
+  "small_states": 36,
+  "main_cities": [],
+  "seat": {
+   "lat": 9.38,
+   "lon": -83.28
+  },
+  "language_families": [
+   "Family 2 (west Bēsadō grain farmers)",
+   "Family 8 (central Bēsadō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 44 (dream readers, central Bēsadō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.443
+   ],
+   [
+    "Hunkhē",
+    0.391
+   ],
+   [
+    "Nukhkhē",
+    0.082
+   ],
+   [
+    "Hirkhē",
+    0.082
+   ]
+  ],
+  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "bordering_states": [
+   "Polity 11 (great kingdom, west Bēsadō)",
+   "Polity 57 (federation of peoples, central Bēsadō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 16 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō)",
+  "id": "zone-094n-0833w"
+ },
+ {
+  "code": 17,
   "kind": "clan lordships",
-  "population": 10501410,
-  "area_km2": 588016,
+  "population": 10580604,
+  "area_km2": 592119,
   "where": "central Selidō",
   "small_states": 21,
   "main_cities": [
@@ -901,8 +1076,8 @@
    }
   ],
   "seat": {
-   "lat": -43.95,
-   "lon": -137.67
+   "lat": -44.39,
+   "lon": -137.04
   },
   "language_families": [
    "Family 5 (west Selidō grain farmers)"
@@ -913,120 +1088,35 @@
   "peoples": [
    [
     "Humans",
-    0.973
+    0.974
    ],
    [
     "Hartsapkhē",
-    0.021
-   ]
-  ],
-  "feature": "an annual peace-fair where all its lords meet, trade and settle feuds",
-  "bordering_states": [
-   "Polity 14 (maritime empire, west Selidō)",
-   "Polity 45 (temple realm, south Selidō)",
-   "Polity 123 (colony, central Selidō)",
-   "Polity 133 (city-state, central Selidō)"
-  ],
-  "claims_empires": [
-   2
-  ],
-  "label": "Zone 14 (clan lordships, central Selidō)",
-  "id": "zone-440s-1377w"
- },
- {
-  "code": 15,
-  "kind": "Savanna Hunkhē (Hunkhē, small polities)",
-  "population": 10049506,
-  "area_km2": 981019,
-  "where": "central Bēsadō",
-  "small_states": 33,
-  "main_cities": [],
-  "seat": {
-   "lat": 10.54,
-   "lon": -84.16
-  },
-  "language_families": [
-   "Family 2 (west Bēsadō grain farmers)",
-   "Family 8 (central Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 61 (mediums of a strange power, central Bēsadō)",
-   "Tradition 44 (dream readers, central Bēsadō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.468
-   ],
-   [
-    "Hunkhē",
-    0.382
-   ],
-   [
-    "Nukhkhē",
-    0.089
-   ],
-   [
-    "Hirkhē",
-    0.058
-   ]
-  ],
-  "feature": "a shared trade tongue, spoken by everyone and native to no one",
-  "bordering_states": [
-   "Polity 12 (great kingdom, west Bēsadō)",
-   "Polity 31 (Hunkhē hunting kingdom, central Bēsadō)",
-   "Polity 47 (federation of peoples, central Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 15 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō)",
-  "id": "zone-105n-0842w"
- },
- {
-  "code": 16,
-  "kind": "chiefdoms",
-  "population": 9707895,
-  "area_km2": 885367,
-  "where": "central Selidō",
-  "small_states": 32,
-  "main_cities": [],
-  "seat": {
-   "lat": -33.62,
-   "lon": -127.22
-  },
-  "language_families": [
-   "Family 5 (west Selidō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 2 (ancestor-state cult, west Selidō)",
-   "Tradition 17 (mask-feeders, central Selidō)",
-   "Tradition 45 (name-forgetters, north Selidō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.99
+    0.02
    ]
   ],
   "feature": "its rulers are chosen by a power that favours none of them for long",
   "bordering_states": [
-   "Polity 5 (empire, east Selidō)",
-   "Polity 42 (elective kingdom, north Selidō)"
+   "Polity 13 (maritime empire, west Selidō)",
+   "Polity 41 (kingdom, south Selidō)",
+   "Polity 44 (kingdom, west Selidō)",
+   "Polity 166 (trading post, central Selidō)"
   ],
   "claims_empires": [],
-  "label": "Zone 16 (chiefdoms, central Selidō)",
-  "id": "zone-336s-1272w"
+  "label": "Zone 17 (clan lordships, central Selidō)",
+  "id": "zone-444s-1370w"
  },
  {
-  "code": 17,
+  "code": 18,
   "kind": "chiefdoms",
-  "population": 9188505,
-  "area_km2": 950131,
+  "population": 10000755,
+  "area_km2": 1050922,
   "where": "northeast Ēkudō",
-  "small_states": 31,
+  "small_states": 33,
   "main_cities": [],
   "seat": {
-   "lat": 55.72,
-   "lon": 149.27
+   "lat": 56.29,
+   "lon": 147.3
   },
   "language_families": [
    "Family 3 (northeast Ēkudō grain farmers)"
@@ -1037,33 +1127,268 @@
   "peoples": [
    [
     "Humans",
-    0.988
+    0.989
    ]
   ],
   "feature": "a moving war: some part of it is always fighting, never the same part twice",
   "bordering_states": [
-   "Polity 1 (maritime empire, northeast Ēkudō)",
-   "Polity 8 (great kingdom, northeast Ēkudō)",
-   "Polity 93 (sea chieftaincy, northeast Ēkudō)"
+   "Polity 1 (empire, northeast Ēkudō)"
   ],
-  "claims_empires": [
-   1
-  ],
-  "label": "Zone 17 (chiefdoms, northeast Ēkudō)",
-  "id": "zone-557n-1493e"
+  "claims_empires": [],
+  "label": "Zone 18 (chiefdoms, northeast Ēkudō)",
+  "id": "zone-563n-1473e"
  },
  {
-  "code": 18,
-  "kind": "rebuilding communes (Nukhkhē)",
-  "population": 9125376,
-  "area_km2": 562967,
+  "code": 19,
+  "kind": "chiefdoms",
+  "population": 9850179,
+  "area_km2": 942257,
+  "where": "north Ēkudō",
+  "small_states": 33,
+  "main_cities": [],
+  "seat": {
+   "lat": 41.38,
+   "lon": 95.84
+  },
+  "language_families": [
+   "Family 18 (northeast Ēkudō grain farmers)",
+   "Family 7 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 41 (peace communes, north Ēkudō)",
+   "Tradition 48 (cult of the visible dead, north Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.989
+   ]
+  ],
+  "feature": "a common temple whose priests arbitrate between its rulers",
+  "bordering_states": [
+   "Polity 3 (empire, north Ēkudō)",
+   "Polity 51 (kingdom, north Ēkudō)",
+   "Polity 62 (kingdom, northwest Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 19 (chiefdoms, north Ēkudō)",
+  "id": "zone-414n-0958e"
+ },
+ {
+  "code": 20,
+  "kind": "clan lordships",
+  "population": 9783229,
+  "area_km2": 554759,
+  "where": "northeast Ēkudō",
+  "small_states": 20,
+  "main_cities": [
+   {
+    "lat": 47.763,
+    "lon": 121.187,
+    "pop": 64000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 50.4023,
+    "lon": 120.5547,
+    "pop": 55000,
+    "tier": "Town",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 49.47,
+   "lon": 128.95
+  },
+  "language_families": [
+   "Family 3 (northeast Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 13 (rebirth lineages, northeast Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.909
+   ],
+   [
+    "Nahkhē",
+    0.081
+   ]
+  ],
+  "feature": "an outlaw country where the great powers send their exiles",
+  "bordering_states": [
+   "Polity 38 (federation of peoples, northeast Ēkudō)",
+   "Polity 69 (colonial province, northeast Ēkudō)",
+   "Polity 78 (kingdom, northeast Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 20 (clan lordships, northeast Ēkudō)",
+  "id": "zone-495n-1290e"
+ },
+ {
+  "code": 21,
+  "kind": "chiefdoms",
+  "population": 9675692,
+  "area_km2": 843867,
+  "where": "central Selidō",
+  "small_states": 32,
+  "main_cities": [],
+  "seat": {
+   "lat": -37.07,
+   "lon": -129.16
+  },
+  "language_families": [
+   "Family 5 (west Selidō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 2 (ancestor-state cult, west Selidō)",
+   "Tradition 17 (mask-feeders, central Selidō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.957
+   ],
+   [
+    "Hartsapkhē",
+    0.037
+   ]
+  ],
+  "feature": "an annual peace-fair where all its lords meet, trade and settle feuds",
+  "bordering_states": [
+   "Polity 4 (empire, east Selidō)",
+   "Polity 30 (temple realm, north Selidō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 21 (chiefdoms, central Selidō)",
+  "id": "zone-371s-1292w"
+ },
+ {
+  "code": 22,
+  "kind": "petty kingdoms",
+  "population": 4814080,
+  "area_km2": 424541,
+  "where": "central Selidō",
+  "small_states": 4,
+  "main_cities": [],
+  "seat": {
+   "lat": -34.7,
+   "lon": -136.19
+  },
+  "language_families": [
+   "Family 5 (west Selidō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 2 (ancestor-state cult, west Selidō)",
+   "Tradition 45 (name-forgetters, north Selidō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.814
+   ],
+   [
+    "Galkhē",
+    0.18
+   ]
+  ],
+  "feature": "an old marriage web: every ruling family is cousin to every other",
+  "bordering_states": [
+   "Polity 13 (maritime empire, west Selidō)",
+   "Polity 30 (temple realm, north Selidō)",
+   "Polity 44 (kingdom, west Selidō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 22 (petty kingdoms, central Selidō)",
+  "id": "zone-347s-1362w"
+ },
+ {
+  "code": 23,
+  "kind": "The Deck Lineages (Alakapkhē, no states)",
+  "population": 9413739,
+  "area_km2": 594569,
+  "where": "south Ēkudō",
+  "small_states": 31,
+  "main_cities": [
+   {
+    "lat": 0.4829,
+    "lon": 92.6807,
+    "pop": 95000,
+    "tier": "Town",
+    "setting": "River port"
+   },
+   {
+    "lat": -0.835,
+    "lon": 89.8682,
+    "pop": 48000,
+    "tier": "Town",
+    "setting": "River port"
+   },
+   {
+    "lat": 1.2739,
+    "lon": 91.626,
+    "pop": 45000,
+    "tier": "Town",
+    "setting": "River port"
+   },
+   {
+    "lat": -0.0439,
+    "lon": 90.6592,
+    "pop": 29000,
+    "tier": "Town",
+    "setting": "River port"
+   }
+  ],
+  "seat": {
+   "lat": 1.89,
+   "lon": 90.66
+  },
+  "language_families": [
+   "Family 1 (northwest Ēkudō grain farmers)",
+   "Family 25 (south Ēkudō resettlers)"
+  ],
+  "main_traditions": [
+   "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
+  ],
+  "peoples": [
+   [
+    "Alakapkhē",
+    0.816
+   ],
+   [
+    "Humans",
+    0.179
+   ]
+  ],
+  "feature": "an old marriage web: every ruling family is cousin to every other",
+  "bordering_states": [
+   "Polity 42 (kingdom, southwest Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 23 (The Deck Lineages (Alakapkhē, no states), south Ēkudō)",
+  "id": "zone-019n-0907e"
+ },
+ {
+  "code": 24,
+  "kind": "City Nukhkhē (Nukhkhē, no states)",
+  "population": 9341528,
+  "area_km2": 453472,
   "where": "west Bēsadō",
-  "small_states": 30,
+  "small_states": 31,
   "main_cities": [
    {
     "lat": 1.6602,
     "lon": -126.5186,
     "pop": 307000,
+    "tier": "City",
+    "setting": "Confluence"
+   },
+   {
+    "lat": 6.4854,
+    "lon": -125.5518,
+    "pop": 191000,
     "tier": "City",
     "setting": "Confluence"
    },
@@ -1075,26 +1400,20 @@
     "setting": "Seaport"
    },
    {
-    "lat": 2.5466,
-    "lon": -127.4854,
-    "pop": 61000,
+    "lat": 7.1027,
+    "lon": -126.6943,
+    "pop": 66000,
     "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": 2.2237,
-    "lon": -123.9697,
-    "pop": 42000,
-    "tier": "Town",
-    "setting": "Confluence"
+    "setting": "River port"
    }
   ],
   "seat": {
-   "lat": 2.97,
-   "lon": -125.55
+   "lat": 5.52,
+   "lon": -127.05
   },
   "language_families": [
-   "Family 2 (west Bēsadō grain farmers)"
+   "Family 2 (west Bēsadō grain farmers)",
+   "Family 8 (central Bēsadō grain farmers)"
   ],
   "main_traditions": [
    "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
@@ -1102,215 +1421,72 @@
   "peoples": [
    [
     "Nukhkhē",
-    0.88
+    0.871
    ],
    [
     "Humans",
-    0.104
+    0.109
    ]
   ],
-  "feature": "a common temple whose priests arbitrate between its rulers",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 62 (federation of peoples, west Bēsadō)"
+   "Polity 73 (federation of peoples, west Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 18 (rebuilding communes (Nukhkhē), west Bēsadō)",
-  "id": "zone-030n-1256w"
+  "label": "Zone 24 (City Nukhkhē (Nukhkhē, no states), west Bēsadō)",
+  "id": "zone-055n-1270w"
  },
  {
-  "code": 19,
-  "kind": "Savanna Hunkhē (Hunkhē, small polities)",
-  "population": 8709957,
-  "area_km2": 690877,
-  "where": "central Bēsadō",
-  "small_states": 29,
-  "main_cities": [
-   {
-    "lat": 6.3727,
-    "lon": -67.3682,
-    "pop": 40000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": 4.8141,
-    "lon": -69.3896,
-    "pop": 34000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": 7.2346,
-    "lon": -66.7529,
-    "pop": 31000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": 5.7647,
-    "lon": -70.6201,
-    "pop": 29000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
+  "code": 25,
+  "kind": "smith-clans (Nukhkhē)",
+  "population": 4505191,
+  "area_km2": 423107,
+  "where": "south Bēsadō",
+  "small_states": 15,
+  "main_cities": [],
   "seat": {
-   "lat": 5.63,
-   "lon": -71.5
+   "lat": -9.99,
+   "lon": -83.01
   },
   "language_families": [
+   "Family 2 (west Bēsadō grain farmers)",
    "Family 8 (central Bēsadō grain farmers)"
   ],
-  "main_traditions": [
-   "Tradition 44 (dream readers, central Bēsadō)"
-  ],
+  "main_traditions": [],
   "peoples": [
    [
+    "Nukhkhē",
+    0.389
+   ],
+   [
+    "Humans",
+    0.369
+   ],
+   [
     "Hunkhē",
-    0.42
+    0.165
    ],
    [
     "Hirkhē",
-    0.257
-   ],
-   [
-    "Humans",
-    0.193
-   ],
-   [
-    "Nukhkhē",
-    0.128
+    0.074
    ]
   ],
-  "feature": "its peoples keep a calendar of truces, and break it only on fixed days",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 31 (Hunkhē hunting kingdom, central Bēsadō)",
-   "Polity 41 (Hunkhē hunting kingdom, east Bēsadō)",
-   "Polity 47 (federation of peoples, central Bēsadō)",
-   "Polity 126 (principality, east Bēsadō)"
+   "Polity 46 (kingdom, south Bēsadō)",
+   "Polity 104 (Nukhkhē island commonwealth, south Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 19 (Savanna Hunkhē (Hunkhē, small polities), central Bēsadō)",
-  "id": "zone-056n-0715w"
+  "label": "Zone 25 (smith-clans (Nukhkhē), south Bēsadō)",
+  "id": "zone-100s-0830w"
  },
  {
-  "code": 20,
+  "code": 26,
   "kind": "chiefdoms",
-  "population": 8589866,
-  "area_km2": 1009785,
-  "where": "southeast Ēkudō",
-  "small_states": 29,
-  "main_cities": [],
-  "seat": {
-   "lat": -11.25,
-   "lon": 117.29
-  },
-  "language_families": [
-   "Family 4 (southeast Ēkudō steppe herders)"
-  ],
-  "main_traditions": [
-   "Tradition 24 (god-king conduit, southeast Ēkudō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.639
-   ],
-   [
-    "Hittup",
-    0.246
-   ],
-   [
-    "Hartsapkhē",
-    0.076
-   ],
-   [
-    "Dōhak",
-    0.026
-   ]
-  ],
-  "feature": "a league that forms only in war and dissolves when peace returns",
-  "bordering_states": [
-   "Polity 4 (Gulikhē delta empire, south Ēkudō)",
-   "Polity 17 (empire, southeast Ēkudō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 20 (chiefdoms, southeast Ēkudō)",
-  "id": "zone-112s-1173e"
- },
- {
-  "code": 21,
-  "kind": "temple lands",
-  "population": 8328883,
-  "area_km2": 530436,
-  "where": "southwest Bēsadō",
-  "small_states": 17,
-  "main_cities": [
-   {
-    "lat": -9.9067,
-    "lon": -117.29,
-    "pop": 51000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": -10.3226,
-    "lon": -116.1475,
-    "pop": 49000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": -9.703,
-    "lon": -118.6963,
-    "pop": 47000,
-    "tier": "Town",
-    "setting": "Mana well"
-   },
-   {
-    "lat": -8.1022,
-    "lon": -119.3115,
-    "pop": 46000,
-    "tier": "Town",
-    "setting": "Seaport"
-   }
-  ],
-  "seat": {
-   "lat": -8.09,
-   "lon": -116.23
-  },
-  "language_families": [
-   "Family 2 (west Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 8 (temple pantheon and oracles, west Bēsadō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.772
-   ],
-   [
-    "Nukhkhē",
-    0.217
-   ]
-  ],
-  "feature": "a mana-rich ground that no state has held for long",
-  "bordering_states": [
-   "Polity 11 (great kingdom, west Bēsadō)",
-   "Polity 56 (kingdom, southwest Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 21 (temple lands, southwest Bēsadō)",
-  "id": "zone-081s-1162w"
- },
- {
-  "code": 22,
-  "kind": "petty kingdoms",
-  "population": 8259840,
-  "area_km2": 836655,
+  "population": 8962622,
+  "area_km2": 851808,
   "where": "southwest Ēkudō",
-  "small_states": 7,
+  "small_states": 30,
   "main_cities": [
    {
     "lat": -2.574,
@@ -1321,8 +1497,8 @@
    }
   ],
   "seat": {
-   "lat": -3.54,
-   "lon": 84.16
+   "lat": -2.4,
+   "lon": 83.89
   },
   "language_families": [
    "Family 1 (northwest Ēkudō grain farmers)"
@@ -1333,391 +1509,118 @@
   "peoples": [
    [
     "Humans",
-    0.928
+    0.886
    ],
    [
     "Khemguli",
-    0.056
+    0.057
+   ],
+   [
+    "Alakapkhē",
+    0.049
    ]
   ],
   "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 38 (kingdom, southwest Ēkudō)"
+   "Polity 42 (kingdom, southwest Ēkudō)",
+   "Polity 50 (temple realm, southwest Ēkudō)"
   ],
   "claims_empires": [],
-  "label": "Zone 22 (petty kingdoms, southwest Ēkudō)",
-  "id": "zone-035s-0842e"
+  "label": "Zone 26 (chiefdoms, southwest Ēkudō)",
+  "id": "zone-024s-0839e"
  },
  {
-  "code": 23,
-  "kind": "chiefdoms",
-  "population": 4103021,
-  "area_km2": 363567,
-  "where": "southeast Bēsadō",
-  "small_states": 14,
-  "main_cities": [
-   {
-    "lat": -20.7039,
-    "lon": -33.8818,
-    "pop": 34000,
-    "tier": "Town",
-    "setting": "Confluence"
-   }
-  ],
+  "code": 27,
+  "kind": "temple lands",
+  "population": 8848563,
+  "area_km2": 1118449,
+  "where": "southeast Ēkudō",
+  "small_states": 18,
+  "main_cities": [],
   "seat": {
-   "lat": -18.59,
-   "lon": -30.02
+   "lat": -11.91,
+   "lon": 113.6
   },
   "language_families": [
-   "Family 20 (southeast Bēsadō desert herders)"
+   "Family 4 (southeast Ēkudō steppe herders)"
   ],
   "main_traditions": [
-   "Tradition 15 (contemplative school, southeast Bēsadō)"
+   "Tradition 24 (god-king conduit, southeast Ēkudō)",
+   "Tradition 59 (tithe to the strongest, south Ēkudō)"
   ],
   "peoples": [
    [
     "Humans",
-    0.993
+    0.663
+   ],
+   [
+    "Hittup",
+    0.24
+   ],
+   [
+    "Hartsapkhē",
+    0.07
    ]
   ],
-  "feature": "a sacred grove at its heart where no war may be fought",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 84 (feudal kingdom, southeast Bēsadō)",
-   "Polity 109 (kingdom, southeast Bēsadō)"
+   "Polity 8 (Gulikhē delta empire, southeast Ēkudō)",
+   "Polity 16 (empire, southeast Ēkudō)",
+   "Polity 110 (desert kingdom, south Ēkudō)"
   ],
   "claims_empires": [],
-  "label": "Zone 23 (chiefdoms, southeast Bēsadō)",
-  "id": "zone-186s-0300w"
+  "label": "Zone 27 (temple lands, southeast Ēkudō)",
+  "id": "zone-119s-1136e"
  },
  {
-  "code": 24,
+  "code": 28,
   "kind": "clan lordships",
-  "population": 8025316,
-  "area_km2": 834194,
-  "where": "north Ēkudō",
-  "small_states": 16,
+  "population": 8296734,
+  "area_km2": 629308,
+  "where": "southeast Bēsadō",
+  "small_states": 17,
   "main_cities": [
    {
-    "lat": 39.7134,
-    "lon": 86.3525,
-    "pop": 98000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 38.8704,
-    "lon": 84.9463,
-    "pop": 30000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 36.564,
-    "lon": 84.4189,
-    "pop": 29000,
-    "tier": "Town",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 38.8629,
-    "lon": 87.4072,
-    "pop": 22000,
+    "lat": -49.7249,
+    "lon": -72.7473,
+    "pop": 46000,
     "tier": "Town",
     "setting": "River port"
    }
   ],
   "seat": {
-   "lat": 38.54,
-   "lon": 89.25
+   "lat": -49.94,
+   "lon": -65.79
   },
   "language_families": [
-   "Family 7 (northwest Ēkudō grain farmers)",
-   "Family 18 (northeast Ēkudō grain farmers)"
+   "Family 8 (central Bēsadō grain farmers)",
+   "Family 13 (southeast Bēsadō steppe herders)",
+   "Family 2 (west Bēsadō grain farmers)"
   ],
-  "main_traditions": [
-   "Tradition 41 (peace communes, north Ēkudō)",
-   "Tradition 9 (festival league, northwest Ēkudō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.989
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 3 (empire, north Ēkudō)",
-   "Polity 73 (kingdom, northwest Ēkudō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 24 (clan lordships, north Ēkudō)",
-  "id": "zone-385n-0892e"
- },
- {
-  "code": 25,
-  "kind": "petty kingdoms",
-  "population": 7699547,
-  "area_km2": 544009,
-  "where": "south Ēkudō",
-  "small_states": 6,
-  "main_cities": [
-   {
-    "lat": -7.3144,
-    "lon": 85.2979,
-    "pop": 102000,
-    "tier": "City",
-    "setting": "Confluence"
-   },
-   {
-    "lat": -7.5017,
-    "lon": 86.6162,
-    "pop": 101000,
-    "tier": "City",
-    "setting": "Confluence"
-   },
-   {
-    "lat": -8.5409,
-    "lon": 85.2979,
-    "pop": 51000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -8.5656,
-    "lon": 88.2861,
-    "pop": 48000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": -8.83,
-   "lon": 89.96
-  },
-  "language_families": [
-   "Family 1 (northwest Ēkudō grain farmers)",
-   "Family 25 (south Ēkudō resettlers)"
-  ],
-  "main_traditions": [
-   "Tradition 4 (monsoon keepers, southwest Ēkudō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.981
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 37 (dual kingdom, south Ēkudō)",
-   "Polity 70 (kingdom, southwest Ēkudō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 25 (petty kingdoms, south Ēkudō)",
-  "id": "zone-088s-0900e"
- },
- {
-  "code": 26,
-  "kind": "free cities",
-  "population": 7418579,
-  "area_km2": 487080,
-  "where": "northwest Bēsadō",
-  "small_states": 12,
-  "main_cities": [
-   {
-    "lat": 42.9494,
-    "lon": -131.5364,
-    "pop": 117000,
-    "tier": "City",
-    "setting": "Seaport"
-   },
-   {
-    "lat": 41.2543,
-    "lon": -128.3712,
-    "pop": 71000,
-    "tier": "Town",
-    "setting": "Seaport"
-   }
-  ],
-  "seat": {
-   "lat": 42.08,
-   "lon": -126.9
-  },
-  "language_families": [
-   "Family 24 (northwest Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 31 (ancestor ladder, northwest Bēsadō)"
-  ],
+  "main_traditions": [],
   "peoples": [
    [
     "Humans",
     0.992
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 67 (kingdom, northwest Bēsadō)",
-   "Polity 116 (city-state, northwest Bēsadō)",
-   "Polity 158 (trading post, northwest Bēsadō)"
+   "Polity 35 (dual kingdom, southeast Bēsadō)",
+   "Polity 119 (sea chieftaincy, south Bēsadō)",
+   "Polity 120 (colony, south Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 26 (free cities, northwest Bēsadō)",
-  "id": "zone-421n-1269w"
- },
- {
-  "code": 27,
-  "kind": "petty kingdoms",
-  "population": 7409414,
-  "area_km2": 387214,
-  "where": "west Bēsadō",
-  "small_states": 6,
-  "main_cities": [
-   {
-    "lat": 1.723,
-    "lon": -119.3994,
-    "pop": 54000,
-    "tier": "Town",
-    "setting": "Confluence"
-   },
-   {
-    "lat": 0.0385,
-    "lon": -118.7842,
-    "pop": 40000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -0.1137,
-    "lon": -120.3662,
-    "pop": 36000,
-    "tier": "Town",
-    "setting": "River port"
-   },
-   {
-    "lat": -1.7125,
-    "lon": -120.0146,
-    "pop": 26000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": -1.03,
-   "lon": -120.02
-  },
-  "language_families": [
-   "Family 2 (west Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 8 (temple pantheon and oracles, west Bēsadō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.596
-   ],
-   [
-    "Nukhkhē",
-    0.4
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 11 (great kingdom, west Bēsadō)",
-   "Polity 56 (kingdom, southwest Bēsadō)",
-   "Polity 58 (march, west Bēsadō)",
-   "Polity 79 (corridor state, west Bēsadō)"
-  ],
-  "claims_empires": [
-   5
-  ],
-  "label": "Zone 27 (petty kingdoms, west Bēsadō)",
-  "id": "zone-010s-1200w"
- },
- {
-  "code": 28,
-  "kind": "chiefdoms",
-  "population": 7161491,
-  "area_km2": 824908,
-  "where": "southeast Ēkudō",
-  "small_states": 24,
-  "main_cities": [],
-  "seat": {
-   "lat": 3.35,
-   "lon": 148.84
-  },
-  "language_families": [
-   "Family 12 (southeast Ēkudō grain farmers)",
-   "Family 3 (northeast Ēkudō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 35 (ancestor ladder, southeast Ēkudō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.968
-   ],
-   [
-    "Nahkhē",
-    0.024
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [],
-  "claims_empires": [],
-  "label": "Zone 28 (chiefdoms, southeast Ēkudō)",
-  "id": "zone-034n-1488e"
+  "label": "Zone 28 (clan lordships, southeast Bēsadō)",
+  "id": "zone-499s-0658w"
  },
  {
   "code": 29,
-  "kind": "clan lordships",
-  "population": 7136748,
-  "area_km2": 612894,
-  "where": "central Selidō",
-  "small_states": 14,
-  "main_cities": [],
-  "seat": {
-   "lat": -37.28,
-   "lon": -135.44
-  },
-  "language_families": [
-   "Family 5 (west Selidō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 2 (ancestor-state cult, west Selidō)",
-   "Tradition 45 (name-forgetters, north Selidō)"
-  ],
-  "peoples": [
-   [
-    "Humans",
-    0.918
-   ],
-   [
-    "Galkhē",
-    0.074
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 14 (maritime empire, west Selidō)",
-   "Polity 42 (elective kingdom, north Selidō)",
-   "Polity 102 (march, west Selidō)"
-  ],
-  "claims_empires": [
-   2
-  ],
-  "label": "Zone 29 (clan lordships, central Selidō)",
-  "id": "zone-373s-1354w"
- },
- {
-  "code": 30,
   "kind": "temple lands",
-  "population": 6919774,
-  "area_km2": 281720,
+  "population": 8077785,
+  "area_km2": 335007,
   "where": "northeast Ēkudō",
-  "small_states": 14,
+  "small_states": 16,
   "main_cities": [
    {
     "lat": 24.2914,
@@ -1727,9 +1630,16 @@
     "setting": "Seaport"
    },
    {
-    "lat": 23.0722,
-    "lon": 146.2939,
-    "pop": 111000,
+    "lat": 27.1319,
+    "lon": 144.9756,
+    "pop": 222000,
+    "tier": "City",
+    "setting": "Seaport"
+   },
+   {
+    "lat": 24.499,
+    "lon": 142.3389,
+    "pop": 128000,
     "tier": "City",
     "setting": "Seaport"
    },
@@ -1739,18 +1649,11 @@
     "pop": 96000,
     "tier": "Town",
     "setting": "Seaport"
-   },
-   {
-    "lat": 26.2132,
-    "lon": 146.5576,
-    "pop": 85000,
-    "tier": "Town",
-    "setting": "Seaport"
    }
   ],
   "seat": {
-   "lat": 24.84,
-   "lon": 144.36
+   "lat": 25.46,
+   "lon": 144.62
   },
   "language_families": [
    "Family 3 (northeast Ēkudō grain farmers)",
@@ -1763,21 +1666,89 @@
   "peoples": [
    [
     "Humans",
-    0.818
+    0.703
    ],
    [
     "Nahkhē",
-    0.176
+    0.291
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 100 (Nahkhē lagoon kingdom, island)",
-   "Polity 124 (Nahkhē lagoon kingdom, northeast Ēkudō)"
+   "Polity 169 (trading post, northeast Ēkudō)"
   ],
   "claims_empires": [],
-  "label": "Zone 30 (temple lands, northeast Ēkudō)",
-  "id": "zone-248n-1444e"
+  "label": "Zone 29 (temple lands, northeast Ēkudō)",
+  "id": "zone-255n-1446e"
+ },
+ {
+  "code": 30,
+  "kind": "The Deck Lineages (Alakapkhē, no states)",
+  "population": 7734437,
+  "area_km2": 501912,
+  "where": "southwest Ēkudō",
+  "small_states": 26,
+  "main_cities": [
+   {
+    "lat": -21.6239,
+    "lon": 78.6182,
+    "pop": 50000,
+    "tier": "Town",
+    "setting": "Mana well"
+   },
+   {
+    "lat": -22.8648,
+    "lon": 77.8271,
+    "pop": 37000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": -20.7984,
+    "lon": 74.751,
+    "pop": 29000,
+    "tier": "Town",
+    "setting": "Seaport"
+   },
+   {
+    "lat": -22.0319,
+    "lon": 77.124,
+    "pop": 29000,
+    "tier": "Town",
+    "setting": "Mana well"
+   }
+  ],
+  "seat": {
+   "lat": -20.26,
+   "lon": 76.51
+  },
+  "language_families": [
+   "Family 6 (southwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 4 (monsoon keepers, southwest Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Alakapkhē",
+    0.836
+   ],
+   [
+    "Humans",
+    0.163
+   ]
+  ],
+  "feature": "a mana-rich ground that no state has held for long",
+  "bordering_states": [
+   "Polity 9 (empire, southwest Ēkudō)",
+   "Polity 171 (Alakapkhē crown-town, southwest Ēkudō)",
+   "Polity 174 (Alakapkhē crown-town, southwest Ēkudō)",
+   "Polity 175 (Alakapkhē crown-town, southwest Ēkudō)",
+   "Polity 178 (Alakapkhē crown-town, southwest Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 30 (The Deck Lineages (Alakapkhē, no states), southwest Ēkudō)",
+  "id": "zone-203s-0765e"
  },
  {
   "code": 31,
@@ -1804,9 +1775,9 @@
     1.0
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 101 (principality, northwest Bēsadō)"
+   "Polity 85 (kingdom, northwest Bēsadō)"
   ],
   "claims_empires": [],
   "label": "Zone 31 (smith-clans (Nukhkhē), west Bēsadō)",
@@ -1837,7 +1808,7 @@
   ],
   "feature": "every valley is its own realm, and their councils meet once a generation",
   "bordering_states": [
-   "Polity 32 (federation of peoples, southeast Ēkudō)"
+   "Polity 49 (federation of peoples, southeast Ēkudō)"
   ],
   "claims_empires": [],
   "label": "Zone 32 (hill lordships, southeast Ēkudō)",
@@ -1845,6 +1816,40 @@
  },
  {
   "code": 33,
+  "kind": "hill lordships",
+  "population": 1476281,
+  "area_km2": 94512,
+  "where": "southeast Bēsadō",
+  "small_states": 15,
+  "main_cities": [],
+  "seat": {
+   "lat": -16.98,
+   "lon": -38.19
+  },
+  "language_families": [
+   "Family 37 (southeast Bēsadō resettlers)",
+   "Family 1 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 15 (contemplative school, southeast Bēsadō)"
+  ],
+  "peoples": [
+   [
+    "Humans",
+    0.994
+   ]
+  ],
+  "feature": "an old marriage web: every ruling family is cousin to every other",
+  "bordering_states": [
+   "Polity 52 (dual kingdom, southeast Bēsadō)",
+   "Polity 64 (kingdom, southeast Bēsadō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 33 (hill lordships, southeast Bēsadō)",
+  "id": "zone-170s-0382w"
+ },
+ {
+  "code": 34,
   "kind": "hill lordships",
   "population": 1464783,
   "area_km2": 195687,
@@ -1888,14 +1893,14 @@
     0.992
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [],
   "claims_empires": [],
-  "label": "Zone 33 (hill lordships, southeast Bēsadō)",
+  "label": "Zone 34 (hill lordships, southeast Bēsadō)",
   "id": "zone-351s-0688w"
  },
  {
-  "code": 34,
+  "code": 35,
   "kind": "hill lordships",
   "population": 1145354,
   "area_km2": 137457,
@@ -1920,16 +1925,16 @@
     0.994
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 103 (monastic realm, southeast Bēsadō)"
+   "Polity 94 (monastic realm, southeast Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 34 (hill lordships, southeast Bēsadō)",
+  "label": "Zone 35 (hill lordships, southeast Bēsadō)",
   "id": "zone-132s-0207w"
  },
  {
-  "code": 35,
+  "code": 36,
   "kind": "hill lordships",
   "population": 920833,
   "area_km2": 68379,
@@ -1951,16 +1956,16 @@
     0.991
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 23 (caravan empire, east Bēsadō)"
+   "Polity 27 (caravan empire, southeast Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 35 (hill lordships, southeast Bēsadō)",
+  "label": "Zone 36 (hill lordships, southeast Bēsadō)",
   "id": "zone-083s-0522w"
  },
  {
-  "code": 36,
+  "code": 37,
   "kind": "hill lordships",
   "population": 910614,
   "area_km2": 93906,
@@ -1982,16 +1987,16 @@
     0.984
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 60 (kingdom, south Bēsadō)"
+   "Polity 46 (kingdom, south Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 36 (hill lordships, south Bēsadō)",
+  "label": "Zone 37 (hill lordships, south Bēsadō)",
   "id": "zone-156s-0904w"
  },
  {
-  "code": 37,
+  "code": 38,
   "kind": "hill lordships",
   "population": 825047,
   "area_km2": 75699,
@@ -2014,29 +2019,139 @@
     0.993
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 103 (monastic realm, southeast Bēsadō)"
+   "Polity 94 (monastic realm, southeast Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 37 (hill lordships, southeast Bēsadō)",
+  "label": "Zone 38 (hill lordships, southeast Bēsadō)",
   "id": "zone-118s-0268w"
  },
  {
-  "code": 38,
+  "code": 39,
+  "kind": "serpent-clans (Gulikhē)",
+  "population": 2724420,
+  "area_km2": 245578,
+  "where": "south Ēkudō",
+  "small_states": 9,
+  "main_cities": [],
+  "seat": {
+   "lat": -2.17,
+   "lon": 104.55
+  },
+  "language_families": [
+   "Family 25 (south Ēkudō resettlers)",
+   "Family 4 (southeast Ēkudō steppe herders)"
+  ],
+  "main_traditions": [],
+  "peoples": [
+   [
+    "Gulikhē",
+    0.953
+   ],
+   [
+    "Alakapkhē",
+    0.036
+   ]
+  ],
+  "feature": "an old marriage web: every ruling family is cousin to every other",
+  "bordering_states": [
+   "Polity 8 (Gulikhē delta empire, southeast Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 39 (serpent-clans (Gulikhē), south Ēkudō)",
+  "id": "zone-022s-1046e"
+ },
+ {
+  "code": 40,
+  "kind": "serpent-clans (Gulikhē)",
+  "population": 894259,
+  "area_km2": 82976,
+  "where": "central Ēkudō",
+  "small_states": 4,
+  "main_cities": [],
+  "seat": {
+   "lat": 10.35,
+   "lon": 107.71
+  },
+  "language_families": [
+   "Family 1 (northwest Ēkudō grain farmers)",
+   "Family 10 (north Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 52 (veneration of living beings, central Ēkudō)",
+   "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
+  ],
+  "peoples": [
+   [
+    "Gulikhē",
+    0.997
+   ]
+  ],
+  "feature": "an old marriage web: every ruling family is cousin to every other",
+  "bordering_states": [],
+  "claims_empires": [],
+  "label": "Zone 40 (serpent-clans (Gulikhē), central Ēkudō)",
+  "id": "zone-104n-1077e"
+ },
+ {
+  "code": 41,
+  "kind": "valley clan assemblies (Berkapkhē)",
+  "population": 2530103,
+  "area_km2": 101578,
+  "where": "northwest Ēkudō",
+  "small_states": 8,
+  "main_cities": [
+   {
+    "lat": 41.5709,
+    "lon": 27.6777,
+    "pop": 21000,
+    "tier": "Town",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 41.25,
+   "lon": 22.72
+  },
+  "language_families": [
+   "Family 1 (northwest Ēkudō grain farmers)"
+  ],
+  "main_traditions": [
+   "Tradition 14 (bound-god wardens, northwest Ēkudō)"
+  ],
+  "peoples": [
+   [
+    "Berkapkhē",
+    1.0
+   ]
+  ],
+  "feature": "an old marriage web: every ruling family is cousin to every other",
+  "bordering_states": [
+   "Polity 7 (empire, northwest Ēkudō)",
+   "Polity 19 (Berkapkhē iron khanate, northwest Ēkudō)",
+   "Polity 21 (Berkapkhē iron khanate, northwest Ēkudō)",
+   "Polity 144 (Berkapkhē red city, northwest Ēkudō)",
+   "Polity 161 (Berkapkhē red city, northwest Ēkudō)"
+  ],
+  "claims_empires": [],
+  "label": "Zone 41 (valley clan assemblies (Berkapkhē), northwest Ēkudō)",
+  "id": "zone-412n-0227e"
+ },
+ {
+  "code": 42,
   "kind": "smith-clans (Nukhkhē)",
-  "population": 2167848,
-  "area_km2": 158864,
+  "population": 2051576,
+  "area_km2": 149164,
   "where": "west Bēsadō",
   "small_states": 7,
   "main_cities": [],
   "seat": {
-   "lat": -1.48,
-   "lon": -124.58
+   "lat": 1.26,
+   "lon": -119.84
   },
   "language_families": [
-   "Family 2 (west Bēsadō grain farmers)",
-   "Family 38 (island seafarers)"
+   "Family 2 (west Bēsadō grain farmers)"
   ],
   "main_traditions": [
    "Tradition 8 (temple pantheon and oracles, west Bēsadō)"
@@ -2047,231 +2162,26 @@
     1.0
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 56 (kingdom, southwest Bēsadō)"
+   "Polity 22 (kingdom, southwest Bēsadō)",
+   "Polity 59 (corridor state, west Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 38 (smith-clans (Nukhkhē), west Bēsadō)",
-  "id": "zone-015s-1246w"
- },
- {
-  "code": 39,
-  "kind": "smith-clans (Nukhkhē)",
-  "population": 1279032,
-  "area_km2": 91758,
-  "where": "west Bēsadō",
-  "small_states": 4,
-  "main_cities": [],
-  "seat": {
-   "lat": 9.52,
-   "lon": -129.51
-  },
-  "language_families": [
-   "Family 8 (central Bēsadō grain farmers)",
-   "Family 2 (west Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
-  ],
-  "peoples": [
-   [
-    "Nukhkhē",
-    1.0
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 62 (federation of peoples, west Bēsadō)",
-   "Polity 101 (principality, northwest Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 39 (smith-clans (Nukhkhē), west Bēsadō)",
-  "id": "zone-095n-1295w"
- },
- {
-  "code": 40,
-  "kind": "smith-clans (Nukhkhē)",
-  "population": 1261631,
-  "area_km2": 144466,
-  "where": "south Bēsadō",
-  "small_states": 4,
-  "main_cities": [],
-  "seat": {
-   "lat": -11.58,
-   "lon": -83.72
-  },
-  "language_families": [
-   "Family 2 (west Bēsadō grain farmers)",
-   "Family 8 (central Bēsadō grain farmers)"
-  ],
-  "main_traditions": [],
-  "peoples": [
-   [
-    "Nukhkhē",
-    0.914
-   ],
-   [
-    "Humans",
-    0.085
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 60 (kingdom, south Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 40 (smith-clans (Nukhkhē), south Bēsadō)",
-  "id": "zone-116s-0837w"
- },
- {
-  "code": 41,
-  "kind": "smith-clans (Nukhkhē)",
-  "population": 1165990,
-  "area_km2": 51851,
-  "where": "south Bēsadō",
-  "small_states": 4,
-  "main_cities": [
-   {
-    "lat": -10.0463,
-    "lon": -86.6162,
-    "pop": 42000,
-    "tier": "Town",
-    "setting": "River port"
-   }
-  ],
-  "seat": {
-   "lat": -9.61,
-   "lon": -86.62
-  },
-  "language_families": [
-   "Family 2 (west Bēsadō grain farmers)"
-  ],
-  "main_traditions": [],
-  "peoples": [
-   [
-    "Nukhkhē",
-    1.0
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [],
-  "claims_empires": [],
-  "label": "Zone 41 (smith-clans (Nukhkhē), south Bēsadō)",
-  "id": "zone-096s-0866w"
- },
- {
-  "code": 42,
-  "kind": "rebuilding communes (Nukhkhē)",
-  "population": 7969558,
-  "area_km2": 530904,
-  "where": "south Bēsadō",
-  "small_states": 27,
-  "main_cities": [],
-  "seat": {
-   "lat": -5.99,
-   "lon": -78.71
-  },
-  "language_families": [
-   "Family 2 (west Bēsadō grain farmers)",
-   "Family 8 (central Bēsadō grain farmers)"
-  ],
-  "main_traditions": [],
-  "peoples": [
-   [
-    "Nukhkhē",
-    0.958
-   ],
-   [
-    "Humans",
-    0.034
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 168 (trading post, south Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 42 (rebuilding communes (Nukhkhē), south Bēsadō)",
-  "id": "zone-060s-0787w"
+  "label": "Zone 42 (smith-clans (Nukhkhē), west Bēsadō)",
+  "id": "zone-013n-1198w"
  },
  {
   "code": 43,
   "kind": "rebuilding communes (Nukhkhē)",
-  "population": 2843118,
-  "area_km2": 169058,
+  "population": 1058085,
+  "area_km2": 60127,
   "where": "west Bēsadō",
-  "small_states": 9,
+  "small_states": 4,
   "main_cities": [],
   "seat": {
-   "lat": 7.6,
-   "lon": -127.4
-  },
-  "language_families": [
-   "Family 8 (central Bēsadō grain farmers)",
-   "Family 2 (west Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
-  ],
-  "peoples": [
-   [
-    "Nukhkhē",
-    1.0
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 62 (federation of peoples, west Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 43 (rebuilding communes (Nukhkhē), west Bēsadō)",
-  "id": "zone-076n-1274w"
- },
- {
-  "code": 44,
-  "kind": "rebuilding communes (Nukhkhē)",
-  "population": 2253064,
-  "area_km2": 161946,
-  "where": "west Bēsadō",
-  "small_states": 8,
-  "main_cities": [],
-  "seat": {
-   "lat": 4.21,
-   "lon": -144.8
-  },
-  "language_families": [
-   "Family 8 (central Bēsadō grain farmers)"
-  ],
-  "main_traditions": [
-   "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
-  ],
-  "peoples": [
-   [
-    "Nukhkhē",
-    1.0
-   ]
-  ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
-  "bordering_states": [
-   "Polity 80 (elective kingdom, west Bēsadō)",
-   "Polity 82 (federation of peoples, west Bēsadō)"
-  ],
-  "claims_empires": [],
-  "label": "Zone 44 (rebuilding communes (Nukhkhē), west Bēsadō)",
-  "id": "zone-042n-1448w"
- },
- {
-  "code": 45,
-  "kind": "rebuilding communes (Nukhkhē)",
-  "population": 1936646,
-  "area_km2": 113711,
-  "where": "west Bēsadō",
-  "small_states": 6,
-  "main_cities": [],
-  "seat": {
-   "lat": 1.73,
-   "lon": -105.86
+   "lat": 4.51,
+   "lon": -106.48
   },
   "language_families": [
    "Family 2 (west Bēsadō grain farmers)"
@@ -2285,61 +2195,70 @@
     1.0
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 11 (great kingdom, west Bēsadō)",
-   "Polity 25 (temple realm, west Bēsadō)",
-   "Polity 27 (federation of peoples, west Bēsadō)"
+   "Polity 10 (great kingdom, west Bēsadō)",
+   "Polity 24 (rump empire, west Bēsadō)",
+   "Polity 25 (temple realm, west Bēsadō)"
   ],
   "claims_empires": [],
-  "label": "Zone 45 (rebuilding communes (Nukhkhē), west Bēsadō)",
-  "id": "zone-017n-1059w"
+  "label": "Zone 43 (rebuilding communes (Nukhkhē), west Bēsadō)",
+  "id": "zone-045n-1065w"
  },
  {
-  "code": 46,
-  "kind": "summit hermitages (Dalkhē)",
-  "population": 2322042,
-  "area_km2": 299983,
-  "where": "southeast Ēkudō",
-  "small_states": 8,
+  "code": 44,
+  "kind": "lake courts (Lamhankhē)",
+  "population": 1097533,
+  "area_km2": 51709,
+  "where": "northwest Ēkudō",
+  "small_states": 4,
   "main_cities": [],
   "seat": {
-   "lat": -26.39,
-   "lon": 136.63
+   "lat": 53.97,
+   "lon": 30.98
   },
   "language_families": [
-   "Family 12 (southeast Ēkudō grain farmers)",
-   "Family 4 (southeast Ēkudō steppe herders)"
+   "Family 1 (northwest Ēkudō grain farmers)"
   ],
   "main_traditions": [
-   "Tradition 16 (mourning cult of a fallen god, southeast Ēkudō)"
+   "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+   "Tradition 14 (bound-god wardens, northwest Ēkudō)"
   ],
   "peoples": [
    [
-    "Dalkhē",
-    0.944
+    "Humans",
+    0.694
    ],
    [
-    "Humans",
-    0.05
+    "Lamhankhē",
+    0.3
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "every lord in it claims the crown of the same fallen empire",
   "bordering_states": [
-   "Polity 6 (empire, southeast Ēkudō)"
+   "Polity 36 (kingdom, northwest Ēkudō)"
   ],
-  "claims_empires": [],
-  "label": "Zone 46 (summit hermitages (Dalkhē), southeast Ēkudō)",
-  "id": "zone-264s-1366e"
+  "claims_empires": [
+   3
+  ],
+  "label": "Zone 44 (lake courts (Lamhankhē), northwest Ēkudō)",
+  "id": "zone-540n-0310e"
  },
  {
-  "code": 47,
+  "code": 45,
   "kind": "herd-lineages (Hittup)",
-  "population": 10213453,
-  "area_km2": 2560027,
+  "population": 11411160,
+  "area_km2": 2653716,
   "where": "southeast Ēkudō",
-  "small_states": 34,
+  "small_states": 38,
   "main_cities": [
+   {
+    "lat": -15.0387,
+    "lon": 132.4072,
+    "pop": 165000,
+    "tier": "City",
+    "setting": "Confluence"
+   },
    {
     "lat": -23.6625,
     "lon": 121.8604,
@@ -2356,8 +2275,8 @@
    }
   ],
   "seat": {
-   "lat": -14.91,
-   "lon": 121.07
+   "lat": -14.62,
+   "lon": 132.14
   },
   "language_families": [
    "Family 4 (southeast Ēkudō steppe herders)"
@@ -2368,27 +2287,27 @@
   "peoples": [
    [
     "Hittup",
-    0.522
+    0.518
    ],
    [
     "Humans",
-    0.353
+    0.366
    ],
    [
     "Dōhak",
-    0.122
+    0.114
    ]
   ],
-  "feature": "refugees from every neighbouring war, who brought their own laws",
+  "feature": "an old marriage web: every ruling family is cousin to every other",
   "bordering_states": [
-   "Polity 17 (empire, southeast Ēkudō)",
-   "Polity 22 (caravan empire, southeast Ēkudō)",
-   "Polity 32 (federation of peoples, southeast Ēkudō)",
-   "Polity 57 (dual kingdom, southeast Ēkudō)",
-   "Polity 118 (kingdom, south Ēkudō)"
+   "Polity 16 (empire, southeast Ēkudō)",
+   "Polity 20 (caravan empire, southeast Ēkudō)",
+   "Polity 48 (kingdom, southeast Ēkudō)",
+   "Polity 49 (federation of peoples, southeast Ēkudō)",
+   "Polity 110 (desert kingdom, south Ēkudō)"
   ],
   "claims_empires": [],
-  "label": "Zone 47 (herd-lineages (Hittup), southeast Ēkudō)",
-  "id": "zone-149s-1211e"
+  "label": "Zone 45 (herd-lineages (Hittup), southeast Ēkudō)",
+  "id": "zone-146s-1321e"
  }
 ]

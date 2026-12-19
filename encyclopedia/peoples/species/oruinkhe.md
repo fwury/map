@@ -55,10 +55,10 @@ In many societies, descent from the Oruinkhē decides access to priesthoods and 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 99 %.
+- **In other peoples' states:** 94 %.
 - **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
-- **With no state at all:** 0 %.
-- **Living mostly under:** Polity 6 (empire, southeast Ēkudō) (2.2 million); Polity 25 (temple realm, west Bēsadō) (1.4 million); Polity 27 (federation of peoples, west Bēsadō) (940,000); Polity 40 (temple realm, west Bēsadō) (630,000).
+- **With no state at all:** 6 %.
+- **Living mostly under:** Polity 5 (empire, southeast Ēkudō) (2.2 million); Polity 25 (temple realm, west Bēsadō) (1.3 million); Polity 24 (rump empire, west Bēsadō) (1 million); Polity 10 (great kingdom, west Bēsadō) (640,000).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

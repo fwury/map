@@ -38,15 +38,15 @@ Their magical traditions are almost entirely sung, and they are known as the fin
 
 - **In states of their own:** 0 %.
 - **In other peoples' states:** 5 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 53 %.
-- **With no state at all:** 42 %.
-- **Living mostly under:** Polity 57 (dual kingdom, southeast Ēkudō) (220,000).
-- **Zones:** summit hermitages (Dalkhē), southeast Ēkudō (2.2 million).
+- **In patchwork zones** (many small lordships, clans or assemblies): 1 %.
+- **With no state at all:** 94 %.
+- **Living mostly under:** Polity 48 (kingdom, southeast Ēkudō) (230,000).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Cloudsea Herders** (about 1.4 million): no state: bands, lineages, clans or herders.
-- **The Summit Hermitages** (about 2.8 million): assemblies, guilds and clans with no state above them.
+- **The Isle-Crossers** (about 420,000): no state: bands, lineages, clans or herders.
+- **The Cloudsea Herders** (about 2.1 million): no state: bands, lineages, clans or herders.
+- **The Summit Hermitages** (about 1.6 million): summit hermitages, with no state above them.
 
 <!-- /politics -->
 

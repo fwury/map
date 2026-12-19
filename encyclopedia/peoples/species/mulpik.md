@@ -41,16 +41,17 @@ Their mountain orders train in the blade as a spiritual discipline, and the most
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 3 %.
-- **In other peoples' states:** 42 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
-- **With no state at all:** 55 %.
-- **Living mostly under:** Polity 1 (maritime empire, northeast Ēkudō) (2.2 million); Polity 8 (great kingdom, northeast Ēkudō) (2.1 million).
+- **In states of their own:** 13 %.
+- **In other peoples' states:** 18 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 23 %.
+- **With no state at all:** 47 %.
+- **Living mostly under:** Polity 1 (empire, northeast Ēkudō) (1.6 million).
+- **Zones:** clan lordships, northeast Ēkudō (2.3 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **Storm Mulpik** (about 8.7 million): no state: bands, lineages, clans or herders.
-- **Mountain Mulpik** (about 1.6 million): small principalities; one state, Polity 153 (martial order, northeast Ēkudō).
+- **Storm Mulpik** (about 3.1 million): no state: bands, lineages, clans or herders.
+- **Mountain Mulpik** (about 7.3 million): small principalities; 2 states (martial orders, northeast Ēkudō): Polities 125 and 150.
 
 <!-- /politics -->
 

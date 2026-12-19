@@ -36,11 +36,11 @@ This shapes their whole way of life. Wimkhē seek out audiences, and nearly all 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 88 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 10 %.
-- **With no state at all:** 2 %.
-- **Living mostly under:** Polity 3 (empire, north Ēkudō) (310,000); Polity 152 (temple-city, north Ēkudō) (27,000); Polity 150 (temple-city, north Ēkudō) (15,000); Polity 160 (temple-city, north Ēkudō) (15,000).
-- **Zones:** rival temple-cities, northwest Ēkudō (28,000); clan lordships, north Ēkudō (15,000).
+- **In other peoples' states:** 92 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 3 %.
+- **With no state at all:** 5 %.
+- **Living mostly under:** Polity 3 (empire, north Ēkudō) (320,000); Polity 164 (temple-city, north Ēkudō) (27,000); Polity 160 (temple-city, north Ēkudō) (15,000); Polity 168 (temple-city, north Ēkudō) (15,000).
+- **Zones:** free cities, northwest Ēkudō (15,000).
 
 No state of their own: too few to hold a state of their own.
 

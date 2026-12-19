@@ -37,20 +37,20 @@ They are long-lived, often reaching a hundred and twenty years. Their sensitivit
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 0 %.
-- **In other peoples' states:** 30 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 10 %.
-- **With no state at all:** 60 %.
-- **Living mostly under:** Polity 23 (caravan empire, east Bēsadō) (11 million).
-- **Zones:** petty kingdoms, east Bēsadō (2.6 million); Savanna Hunkhē (Hunkhē, small polities), central Bēsadō (2.2 million).
+- **In states of their own:** 5 %.
+- **In other peoples' states:** 23 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 12 %.
+- **With no state at all:** 59 %.
+- **Living mostly under:** Polity 27 (caravan empire, southeast Bēsadō) (10 million).
+- **Zones:** River Hunkhē (Hunkhē, no states), central Bēsadō (2.7 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Singing Stone Clans**: hardly any on the map today.
-- **The Mirrorflat Pilgrim Towns** (about 120,000): city-states and town councils; too few live together in their own heartland for a state today.
-- **The Lava-Country Forges** (about 490,000): small principalities; too few live together in their own heartland for a state today.
-- **The Ember Steppe Herders** (about 7.5 million): no state: bands, lineages, clans or herders.
-- **The Salt Caravaneers** (about 47 million): no state: bands, lineages, clans or herders.
+- **The Singing Stone Clans** (about 7.7 million): no state: bands, lineages, clans or herders.
+- **The Mirrorflat Pilgrim Towns** (about 7.5 million): city-states and town councils; 3 states (pilgrim towns, east Bēsadō): Polities 167, 173 and 177.
+- **The Lava-Country Forges** (about 15 million): small principalities; 4 states (forge principalitys, east Bēsadō, southeast Bēsadō): Polities 113, 142, 145 and 170.
+- **The Ember Steppe Herders** (about 9.9 million): no state: bands, lineages, clans or herders.
+- **The Salt Caravaneers** (about 15 million): no state: bands, lineages, clans or herders.
 
 <!-- /politics -->
 

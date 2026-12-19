@@ -49,14 +49,14 @@ Settled peoples have long feared Hittup raids, and Hittup armies have conquered 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 45 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 45 %.
-- **With no state at all:** 11 %.
-- **Living mostly under:** Polity 76 (pastoral confederation, southeast Ēkudō) (2.3 million); Polity 32 (federation of peoples, southeast Ēkudō) (2.1 million); Polity 17 (empire, southeast Ēkudō) (1.5 million); Polity 6 (empire, southeast Ēkudō) (1.5 million).
-- **Zones:** herd-lineages (Hittup), southeast Ēkudō (5.3 million); chiefdoms, southeast Ēkudō (2.1 million); chiefdoms, southeast Ēkudō (1.4 million).
+- **In other peoples' states:** 42 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 47 %.
+- **With no state at all:** 10 %.
+- **Living mostly under:** Polity 75 (pastoral confederation, southeast Ēkudō) (2.3 million); Polity 16 (empire, southeast Ēkudō) (1.6 million); Polity 49 (federation of peoples, southeast Ēkudō) (1.4 million); Polity 5 (empire, southeast Ēkudō) (1.4 million).
+- **Zones:** herd-lineages (Hittup), southeast Ēkudō (5.9 million); temple lands, southeast Ēkudō (2.1 million); chiefdoms, southeast Ēkudō (1.4 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **Hittup herd-lineages** (about 20 million): assemblies, guilds and clans with no state above them.
+- **Hittup herd-lineages** (about 20 million): herd-lineages, with no state above them.
 
 <!-- /politics -->
