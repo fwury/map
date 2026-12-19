@@ -36,3 +36,227 @@ Family 44 (Galkhē 1) is one of the old families of the [[galkhe]], a survivor o
 
 Branches split where the family's speakers lost touch for 1,000–1,500 years: across sea, high crests, or long distances. Older and larger families have more of them.
 <!-- /languages -->
+
+## The proto-language
+
+Family 44 is a survivor of the older mosaic, at least 9,000 years old, and its proto-language can be reconstructed only thinly. One thing helps: the Galkhē live about two hundred years, so their speech changes more slowly per year than human speech, and the seven branches are closer than their age suggests. Reconstructed forms are marked with an asterisk; the least certain are also marked (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 36°S 142°W |
+| Homeland | hollow hills and caves in Mediterranean woodland and scrub; small hidden gardens and orchards, and gathering in the scrub |
+| Typology | fusional; subject–verb–object; nominative–accusative; prepositions |
+| Signatures | no oral stops at all; the shown-or-real evidential; a breathy "veiled" register |
+| Neighbours then | unknown: the peoples around the hills then spoke languages now lost. Every family that borders the Galkhē today is younger. |
+
+### Sounds
+
+**Consonants.** About 21, and **no stops**: no *p, t, k, b, d* or *g*, and no other sound that closes the mouth completely while air builds behind it. Every consonant is a fricative, a nasal, a liquid or a glide.
+
+| | Labial | Dental | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless fricative | \**f* | \**þ* | \**s* | \**sh* | \**x* | \**h* |
+| Voiced fricative | \**v* | \**ð* | \**z* | \**zh* | \**gh* | |
+| Nasal | \**m* | | \**n* | \**ny* | \**ng* | |
+| Liquid | | | \**l*, \**hl*, \**r* | | | |
+| Glide | \**w*, \**hw* | | | \**y* | | |
+
+*f* and *v* are made with both lips, as if blowing (/ɸ β/). *þ* is /θ/ and *ð* /ð/; *sh* and *zh* are /ʃ ʒ/; *x* is /x/ and *gh* /ɣ/; *ny* is /ɲ/. *hl* and *hw* are voiceless *l* and *w*. Since there is no *g*, *ng* is always the single sound /ŋ/.
+
+**Vowels.** Five, *a e i o u*, each short or long (long written *â ê î ô û*), and the diphthongs *ai*, *au* and *iu*.
+
+**Stress and voice.** Stress falls on the first syllable of the root. Ordinary speech is in modal (normal) voice; the veiled register makes all of it breathy (see *Speech and use*).
+
+**Syllables.** A syllable may begin with a fricative plus a sonorant (*fl-*, *sn-*, *þr-*, *zw-*) and end in a sonorant, *s* or *þ*.
+
+**A language that lost its stops.** Scholars are confident the Galkhē once had stops, for two reasons:
+- Roots fall into two classes. In one, a final *f*, *þ* or *x* becomes *v*, *ð* or *gh* before a vowel (\**lîf* "leaf", \**lîva* "leaves"). In the other it never changes (\**hlêþ* "smooth", \**hlêþa*). The changing class is best explained as old stops that first weakened between vowels and then everywhere; the fixed class as old fricatives.
+- Long fricatives (\**ff*, \**þþ*, \**xx*) occur only in the middle of words, where neighbouring languages have doubled stops, and look like the remains of them.
+
+The loss happened before the proto-language, at a time no comparison can reach. The Galkhē's own explanation is that stops are "loud": they carry, and a people hiding their homes must speak so that a voice dies at the hill's edge. Fricatives and soft consonants do carry less far than the sharp burst of a stop, and scholars think hushed speech, used for many generations, became simply the way to speak.
+
+### Nouns
+
+Endings fuse case and number. There are two declensions:
+
+| | a-nouns: \**hlîma* hill | | i-nouns: \**sêni* door | |
+|---|---|---|---|---|
+| | Singular | Plural | Singular | Plural |
+| Subject | \**hlîma* | \**hlîmai* | \**sêni* | \**sênya* |
+| Object | \**hlîmu* | \**hlîmon* | \**sêne* | \**sênyon* |
+| Possessor | \**hlîmes* | \**hlîmâz* (?) | \**sênis* | \**sênîz* (?) |
+
+Other roles use prepositions with the object form: \**þa* (into, in), \**ses* (from), \**lo* (to), \**ivu* (under).
+
+### Verbs
+
+The verb's ending fuses person, number and the shown-or-real evidential. Tense is shown by the root vowel: present *e* or *i*, past *o* or *a*. \**Nyel-* (see) has the past \**nyol-*; \**ven-* (go) has \**von-*.
+
+| | Seen in truth | Shown |
+|---|---|---|
+| I | \**-ên* | \**-uvi* |
+| you | \**-as* | \**-oþ* |
+| he, she | \**-a* | \**-iv* |
+| we | \**-emâ* | \**-ufem* |
+| you (plural) | \**-asi* | \**-oþi* |
+| they | \**-an* | \**-ivan* |
+| veiled (anyone) | \**-wê* | \**-wiþ* |
+
+**The shown-or-real evidential.** An evidential shows how the speaker knows what they say. Every Galkhē statement of fact is one of two kinds:
+- **seen in truth**: the speaker vouches that it is real;
+- **shown**: it was seen, or told, but it may be an image someone cast.
+
+Things heard from others are "shown" too: a report is, to the Galkhē, one more image passed from mind to mind. The first person shown is common, because a Galkhē may appear somewhere as an image while being elsewhere: \**nyoluvi* is "I saw it, as an image of me saw it". The shown endings contain an old verb \**iv-* "to show, to cast an image", fused long ago with the person endings.
+
+The Galkhē make illusions constantly to hide their homes and themselves, so they need to say what is real. The academies call this skill "impressing"; the Galkhē call it simply "showing".
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ên* | \**mêwa* |
+| 2nd | \**ðas* | \**ðasi* |
+| 3rd | \**ha* | \**han* |
+| Honorific | \**aulâ* | \**aulai* |
+| Veiled | \**wê* | |
+
+- **The honorific** \**aulâ* is the noun "long-lived one, elder". It is used for, and to, anyone older than one's parents, and for the dead. It takes third-person endings even in address, like Spanish *usted*.
+- **The veiled pronoun** \**wê* means "someone", and it hides who is meant. It may stand for "I", "you", "he" or "she", and it has its own verb endings, so the verb does not give the person away. \**Wê vonwê* is "someone went", which may mean "I went". Only the speaker and those who already know can tell.
+
+### Word order
+
+Subject, verb, object. Prepositions come before their nouns; possessors, adjectives and relative clauses follow.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ha nyola hlîmu.* | 3SG see.PST-3SG.TRUE hill-OBJ | She saw the hill (in truth). |
+| \**Ha nyoliv sêne.* | 3SG see.PST-3SG.SHOWN door-OBJ | She saw a door (but it was shown). |
+| \**Wê vonwê þa hlîmu.* | VEILED go.PST-VEILED.TRUE into hill-OBJ | Someone went into the hill. |
+| \**Han larivan.* | 3PL come.PST-3PL.SHOWN | They came, so it is told. |
+| \**Aulâ sona lumu?* | HON eat.PST-3SG.TRUE bread-OBJ | Have you eaten, elder? |
+
+### Speech and use
+
+**The veiled register.** With strangers, outside the hill and at its door, the Galkhē speak in the veiled register:
+- the voice is breathy throughout, voiced fricatives lose their voice, and the speech barely carries;
+- the veiled pronoun replaces "I" and "you", so neither speaker is named;
+- statements about oneself take the shown endings, a courtesy that vouches for nothing.
+
+Inside the hill, among kin, speech is in normal voice and the true endings are used freely.
+
+**Never stating one's own name.** A Galkhē never says their own name. Names are spoken by others: a kinsperson introduces you, and if no one is present to do it you remain unnamed. To ask someone their name directly is rude; one asks a companion. Among themselves the Galkhē refer to people by exact kin descriptions instead (see *Vocabulary*). The academies' name "Galkhē" is not their own; their language could not even pronounce its *g*.
+
+**Shown is not an insult.** In Galkhē, calling a statement shown is neutral. It is honest, since much of what anyone sees may be someone's image. The rude act is the reverse: to call "seen in truth" something another person showed. That claims to have seen through their illusion. Among the human farmers who borrowed the distinction, the etiquette turned around (see [[langfam-390s-1450w|Family 5]]).
+
+**Silence.** Speakers who live two centuries are slow to answer. Long pauses before a reply are polite, and an immediate answer suggests that the speaker has not thought.
+
+### Vocabulary
+
+The words below are those best supported across the branches. They describe hill and cave country with evergreen oaks, scrub, springs and small hidden gardens.
+
+**Kinship** is of the Sudanese type, the most exact on Earth: each relative has a term of their own.
+
+| Proto-form | Meaning |
+|---|---|
+| \**hûva* | father |
+| \**nyêmi* | mother |
+| \**zaul* | father's brother |
+| \**hlôri* | mother's brother |
+| \**sêwa* | father's sister |
+| \**mairu* | mother's sister |
+| \**zêlu* | brother |
+| \**ainya* | sister |
+| \**ziuma* | father's brother's child |
+| \**hlôrin* | mother's brother's child |
+| \**sêwan* | father's sister's child |
+| \**mairun* | mother's sister's child |
+| \**ula* | child |
+| \**aulâ* | elder, long-lived one |
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hwâma* | head | |
+| \**sîla* | eye | |
+| \**venya* | mouth | |
+| \**halu* | hand | |
+| \**rova* | foot | |
+| \**ezhi* | bone | |
+| \**nyara* | blood | |
+| \**ðûsi* | heart | |
+| \**hau* | breath | |
+| \**zawe* | skin | |
+| \**hlîma* | hill | |
+| \**olmo* | mound | |
+| \**ghaura* | cave | |
+| \**suvi* | hollow, inner room | |
+| \**sêni* | door | |
+| \**ivlê* | hidden door | |
+| \**seira* | stone | |
+| \**mova* | earth | |
+| \**liwa* | water | |
+| \**ainu* | spring | |
+| \**ufra* | rain | |
+| \**ozhe* | tree | |
+| \**ghelm* | evergreen oak | |
+| \**lîf* | leaf | Plural \**lîva* |
+| \**fiula* | flower | |
+| \**misu* | fruit | |
+| \**zûma* | grain | |
+| \**luma* | bread | |
+| \**ainzu* | honey | |
+| \**hwiza* | bee | |
+| \**þiulu* | moth | |
+| \**rûwa* | owl | |
+| \**zhêna* | fox | |
+| \**ilze* | sun | |
+| \**hlêun* | the great moon | |
+| \**ninya* | the small moon | |
+| \**zeli* | star | |
+| \**hwône* | dusk | The Galkhē's morning |
+| \**zhôma* | night | |
+| \**vasha* | fire | |
+| \**xêla* | light | |
+| \**mohla* | shadow | |
+| \**zemri* | the dead | |
+| \**fêniu* | a showing, an image | |
+| \**aunâþ* | a true seeing, truth | |
+| \**hêso* | name | |
+| \**sâva* | white | |
+| \**muþ* | black | |
+| \**zhâr* | red | |
+| \**ilva* | yellow | |
+| \**fren* | green | |
+| \**hwêl* | blue | |
+| \**liþli* | glimmer | The faint, shifting light of foxfire, moth wings and the edge of an image |
+| \**ôla* | sheen | The lustre of wet stone, leaves and hair |
+| \**hen-* | be | |
+| \**ven-* | go | |
+| \**lir-* | come | Past \**lar-* |
+| \**nyel-* | see | |
+| \**iv-* | show, cast an image | |
+| \**hlau-* | veil, hide | |
+| \**zil-* | hear | |
+| \**aun-* | know truly | |
+| \**ver-* | speak | |
+| \**sen-* | eat | |
+| \**ðen-* | give | |
+| \**hwal-* | take | |
+| \**zom-* | sleep | |
+| \**fas-* | die | |
+| \**hwin-* | sing | |
+
+Besides six colours, the Galkhē have two terms for qualities of light: \**liþli* (glimmer) and \**ôla* (sheen). Glimmer is how a Galkhē sees an illusion's edge, so the word belongs as much to their craft as to their sight.
+
+**Numbers** are decimal: 1 \**iu*, 2 \**zen*, 3 \**fâl*, 4 \**nyau*, 5 \**hwisa*, 6 \**lême*, 7 \**ovan*, 8 \**ziru*, 9 \**hela*, 10 \**shâm*, 100 \**varan* (?).
+
+**Loans.** No loans into the proto-language can be identified. Galkhē words passed to others: to [[langfam-390s-1450w|Family 5]] the particles \**onath* and \**fenu*, from \**aunâþ* and \**fêniu*; to [[langfam-364s-1178w|Family 27]] its name for the hill-folk, \**wiiyu*, from the veiled pronoun \**wê*. Human neighbours heard the Galkhē call themselves only "someone", and took it for their name.
+
+### In the daughters
+
+- **Branch 44.2** (about 960,000 speakers, around 37°S 142°W, the homeland hills) is the most conservative. It keeps every pair of evidential endings and the full veiled register.
+- **Branch 44.1** (about 1.1 million, around 33°S 142°W) reached warm rainforest in its sub-branch 44.1.3, and built its words for that forest from old roots: "wet oak", "night-flower".
+- **Branch 44.4** (about 650,000, around 34°S 138°W), where many fields are irrigated, borrowed words for channels and sluices from Family 5. With them it admitted stops, *p*, *t* and *c*, for the first time in perhaps ten thousand years. They have since spread into sound-imitating words.
+- **Branches 44.5 and 44.6** (together about 300,000, on coasts around 30°S) took sea words from the seafarers of Family 38, turning their *b*, *d* and *g* into *v*, *ð* and *gh*.
+- **Branch 44.7** (about 117,000, around 37°S 136°W) uses the veiled register so much that breathy voice has become a contrast in ordinary words.

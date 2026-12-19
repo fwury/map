@@ -280,4 +280,4 @@ Nouns are cited with their usual class suffix; verbs are cited as roots.
 - **Branch 2.1** (about 178 million speakers, around the homeland) keeps the tones, the tonal cases and all eight classes. It is the most conservative branch.
 - **Branch 2.2** (about 70 million, around 42°S 118°W) moved south into temperate land and lost its tones. With the tones went the tonal cases, so the daughters made the old \**ma*, once used only for blessed objects, into the marker of every object. Branch 2.2 now marks objects with a particle before the noun, and the blessed class has merged with class 7.
 - **Branches 2.3 and 2.4**, farther south, did the same, and coined words for frost and snow from \**fùsa* (bone): "bone-water" for ice.
-- **The western branches** (2.5–2.7 and 2.10, on coasts and islands) took sea vocabulary from the island seafarers of Family 38.
+- **The western branches** (2.5–2.7 and 2.10, on coasts and islands) took sea vocabulary from the island seafarers of Family 38, such as *tapo* (canoe), from their *safo* before its *p* became *f*.

@@ -39,3 +39,258 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (72 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (18 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (10 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. At its height the family covered much of central Selidō, but later expansions of Families 5 and 29 took back almost all of it, including the homeland. The four surviving branches all lie in the cold south, so scholars rebuild the proto-language from them and from the words it left in the languages that replaced it. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,700 years ago, around 36°S 118°W |
+| Homeland | cool temperate broadleaf and conifer forest, with taiga on the heights; rain-fed grain farming in forest clearings, pigs, and hunting |
+| Typology | fusional; verb–subject–object; nominative–accusative; singular, dual and plural |
+| Signatures | pronouns that show how the people meant are related; kinship by alternating generations |
+| Neighbours then | the [[galkhe]] ([[langfam-359s-1416w|Family 44 (Galkhē 1)]]), whose hill country then reached farther east, and forest peoples whose languages are lost |
+
+### Sounds
+
+**Consonants.** About 19. Stops and nasals are made at six places in the mouth, an unusually rich set, but there are **no fricatives at all**: no *s*, *f*, *h* or anything like them. Voicing does not matter, so *p* may sound like *b*.
+
+| | Lips | Teeth | Ridge | Curled back | Palate | Velum |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**ṯ* | \**t* | \**ṭ* | \**c* | \**k* |
+| Nasal | \**m* | \**ṉ* | \**n* | \**ṇ* | \**ñ* | \**ng* |
+| Lateral | | | \**l* | \**ḷ* | \**ly* | |
+| Rhotic | | | \**r* | \**ṛ* | | |
+| Glide | \**w* | | | | \**y* | |
+
+- A line below marks the **dental** sounds, made with the tongue against the teeth (*ṯ*, *ṉ*).
+- A dot below marks the **retroflex** sounds, made with the tip of the tongue curled back (*ṭ*, *ṇ*, *ḷ*, *ṛ*).
+- *c* and *ñ* are made with the middle of the tongue against the palate, like the *ty* and *ny* in careful English *tune* and *canyon*; *ly* is the matching *l*.
+- *ng* is /ŋ/, always one sound. *r* is a tap; *ṛ* is a smooth *r* like the English one.
+
+**Vowels.** Three, *a i u*, each short or long. Long vowels are written double: *aa ii uu*.
+
+**Stress.** Stress falls on the first syllable, and a long vowel later in the word takes a weaker stress.
+
+**Syllables.** A word begins with a stop, a nasal or a glide, never with a liquid or a vowel. It ends in a vowel or in a nasal or liquid. In the middle of a word two consonants may meet: a nasal before a stop made at the same place (*mp*, *ṉṯ*, *nt*, *ṇṭ*, *ñc*, *ngk*), or a liquid before a stop or nasal (*lk*, *ṛp*, *ḷp*).
+
+### Nouns
+
+Endings fuse case and number, and there are three numbers: singular, dual and plural.
+
+| Case | Singular | Dual | Plural |
+|---|---|---|---|
+| Subject | none | \**-kuṉ* | \**-ṭu* |
+| Object | \**-ña* | \**-kuñ* | \**-ṭal* |
+| Possessor | \**-ki* | \**-kiṉ* | \**-ṭi* |
+| Place (in, at, to) | \**-ṇa* | \**-kuṇa* | \**-ṭaṇa* |
+| Source (from, with) | \**-mpi* | \**-kumpi* | \**-ṭimpi* |
+
+So \**ṭaaṉa* (field) has \**ṭaaṉa-ña* (the field, as object), \**ṭaaṉa-ṇa* (in or to the field), and \**ṭaaṉa-kuṉ* (two fields). A few common nouns are irregular: \**kayu* (child) has the plural \**kiyaṭu*.
+
+### Verbs
+
+The verb comes first. Its ending fuses tense or mood with the subject's person and number:
+
+| | Present | Past | Wish, future, "should" |
+|---|---|---|---|
+| I | \**-ñi* | \**-ñaar* | \**-ñuku* |
+| you | \**-ṉu* | \**-ṉuur* | \**-ṉiku* |
+| he, she, it | none | \**-ṛa* | \**-ku* |
+| two people | \**-pin* | \**-piiṇ* | \**-puku* |
+| more than two | \**-ṭa* | \**-ṭaar* | \**-ṭuku* |
+
+In the dual and plural the verb does not show person. The pronoun does that, and it also shows how the people are related (below). Negation is the particle \**ṉaa* before the verb.
+
+### Kinship
+
+Everyone belongs to one of two **generation sets**, which alternate down the generations. Your own set holds your own generation, your grandparents' and your grandchildren's. The other set holds your parents' generation and your children's. People call their own set \**yaṇa* (our side) and the other \**ṭula* (the other side). Anthropologists call this a system of **harmonic generations**: people two generations apart are grouped together, and people one generation apart are kept apart.
+
+The kin terms follow the sets. Grandparents and grandchildren use the same word for each other, since they are of one set:
+
+| Proto-form | Meaning |
+|---|---|
+| \**ciipu* | grandparent or grandchild through a father or son |
+| \**maaṇu* | grandparent or grandchild through a mother or daughter |
+| \**ṭiima* | father; father's brother |
+| \**ñaali* | mother; mother's sister |
+| \**kawu* | mother's brother |
+| \**ṭuuya* | father's sister |
+| \**kaṯu* | child; a brother's or sister's child |
+| \**wayi* | elder sibling or cousin |
+| \**ciṉi* | younger sibling or cousin |
+| \**maṭu* | spouse |
+| \**puṇṭi* | spouse's parent; child's spouse |
+
+### Pronouns
+
+The singular pronouns are simple: \**wiṭa* (I), \**kuṉu* (you), \**paḷi* (he, she, it).
+
+The dual and plural pronouns are the family's signature. They change with **how the people meant are related**. "We two" has three forms:
+
+| | Same set (harmonic) | Alternate sets (disharmonic) | In-laws who avoid each other |
+|---|---|---|---|
+| we two | \**ṯaaṇi* | \**ṯilyu* | \**ṯumpa* |
+| you two | \**kaaṇi* | \**kilyu* | \**kumpa* |
+| they two | \**paaṇi* | \**pilyu* | \**pumpa* |
+| we (more) | \**ṯaaṇṭa* | \**ṯiḷa* | |
+| you (more) | \**kaaṇṭa* | \**kiḷa* | |
+| they (more) | \**paaṇṭa* | \**piḷa* | |
+
+- **Same set**: siblings, cousins, spouses, a grandparent and grandchild.
+- **Alternate sets**: a parent and child, an aunt and her nephew. A mixed group of more than two also takes these forms.
+- **In-laws**: a person and their spouse's parent, who must avoid each other (see *Speech and use*). These forms have no plural.
+
+A mother speaking of herself and her son says \**ṯilyu*; two sisters say \**ṯaaṇi*. Earth has systems like this in Australia, in Adnyamathanha and its neighbours. Here the pronouns are fusional: the person shows in the first consonant and the relation in the rest of the word, and neither part can be cut off as a separate ending.
+
+### Word order
+
+Verb, subject, object. Adjectives and possessors (with \**-ki*) follow the noun, and so do relative clauses. Most spatial relations are shown by the place and source endings rather than by separate words.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Nalku-ñaar kawuṭa-ña.* | see-1SG.PST deer-OBJ | I saw the deer. |
+| \**Yaṛi-piiṇ ṯaaṇi ṭaaṉa-ṇa.* | go-DU.PST we.two.SAME field-PLACE | We two (sisters; or grandmother and grandchild) went to the field. |
+| \**Yaṛi-piiṇ ṯilyu ṭaaṉa-ṇa.* | go-DU.PST we.two.ALT field-PLACE | We two (mother and child) went to the field. |
+| \**Kaapu-ṛa ṭiima ciṛpa-ña kaṯu-ṇa.* | give-3SG.PST father grain-OBJ child-PLACE | The father gave grain to the child. |
+| \**Ṉaa wiṉṭu-puku ṯumpa.* | NEG come-DU.WISH we.two.INLAW | We two (I and my mother-in-law) should not come together. |
+
+### Speech and use
+
+**Kin before names.** People did not address each other by name. A kin term was used instead, and a stranger had to be fitted into the kin sets before a real conversation could begin: "who are your mother's people?" Once the relation was known, both knew which pronouns to use and how to behave.
+
+**Greeting by relation.** The commonest greeting was the dual pronoun itself: \**Ṯaaṇi!* "we two, same side!" to someone of one's own set, \**Ṯilyu!* to someone of the other. To greet with the wrong form was a social mistake, and to greet a parent's generation with \**ṯaaṇi* on purpose was a deliberate joke or a deliberate insult.
+
+**Joking and respect.**
+- **Within one's own set** speech was free. Grandparents and grandchildren teased each other openly, even coarsely, and siblings and cousins joked.
+- **With the other set**, especially parents and their siblings, speech was plain and careful. No teasing, no contradiction in public.
+
+**Avoidance.** A man and his wife's mother, and a woman and her husband's father, avoided each other entirely. They did not speak directly or say each other's names. When they had to be within hearing, everyone present switched to an **avoidance register**: the same grammar, but with a separate set of words for everyday things.
+
+| Everyday | Avoidance | Meaning |
+|---|---|---|
+| \**kaṉa* | \**ṭuuṭi* | water |
+| \**wapa* | \**yiṛṭa* | fire |
+| \**ṭaaci* | \**muuṇi* | eat |
+| \**yaṛi* | \**ṉaḷku* | go |
+| \**nalku* | \**ciiwu* | see |
+
+Earth's best-known example is the "mother-in-law language" of Dyirbal in Australia.
+
+### Vocabulary
+
+The vocabulary is that of farmers in cold forest country: grain in clearings, pigs, snow and ice in winter, deer, bears and wolves in the woods. Kin terms are listed above.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**yaku* | person | |
+| \**pinta* | man | |
+| \**ñaṛa* | woman | |
+| \**kayu* | child | Plural \**kiyaṭu* |
+| \**ṭaapi* | elder, head of a lineage | |
+| \**kuṇi* | head | |
+| \**pilaḷ* | eye | |
+| \**wiṉa* | ear | |
+| \**ṯaka* | mouth | |
+| \**maṇṭi* | hand | |
+| \**tuṛku* | foot | |
+| \**ṉiṇṭi* | bone | |
+| \**yalku* | blood | |
+| \**ñuṇṭu* | heart | |
+| \**waawu* | breath | |
+| \**caṛi* | hair | |
+| \**kaṉa* | water | |
+| \**ṭipi* | rain | |
+| \**pulaṛ* | snow | |
+| \**ṯiṇṭil* | ice | |
+| \**kaaci* | frost | |
+| \**ñuṛal* | river | |
+| \**muṉṯa* | lake | |
+| \**kaḷpa* | stone | |
+| \**maṇi* | earth, soil | |
+| \**yuṇṭu* | forest | |
+| \**ṯalpi* | tree | |
+| \**kaṛuṇ* | oak | |
+| \**ṭiwa* | fir | |
+| \**palyi* | birch | |
+| \**ñulu* | berry | |
+| \**muṇṭal* | mushroom | |
+| \**ṉaḷi* | grass | |
+| \**wapa* | fire | |
+| \**kuyu* | smoke | |
+| \**yaaṇi* | sun | |
+| \**ṭuṇṭa* | the great moon; a month | |
+| \**ṭuṇṭa ciipu* | the small moon | "The moon's grandchild": of the same set as the great moon, so the two may play together across the sky |
+| \**miyuṉ* | star | |
+| \**yampa* | sky | |
+| \**ṉaapu* | cloud | |
+| \**walyi* | wind | |
+| \**kiṇa* | day | |
+| \**ṯuuli* | night | |
+| \**puṛṭa* | year | |
+| \**ṭulpa* | winter | |
+| \**ṭaaṉa* | field, clearing | |
+| \**ciṛpa* | grain | |
+| \**wiku* | seed | |
+| \**kaaṉṯi* | digging stick | |
+| \**ṯuṛi* | flour | |
+| \**ṉuku* | pig | |
+| \**ṯiinku* | dog | |
+| \**kawuṭa* | deer | |
+| \**muṛu* | bear | |
+| \**ciḷi* | wolf | |
+| \**yuṛu* | fish | |
+| \**piṛṭi* | bird | |
+| \**ṯaawi* | house | |
+| \**kulampa* | village | |
+| \**ṭaala* | spirit, god | |
+| \**ñiwi* | ghost | |
+| \**kuṛi* | luck | |
+| \**nalku* | see | |
+| \**ṯuṉa* | hear | |
+| \**ciwi* | know | |
+| \**waṭu* | say | |
+| \**yaṛi* | go | |
+| \**wiṉṭu* | come | |
+| \**kaapu* | give | |
+| \**muṭa* | take | |
+| \**ṭaaci* | eat | |
+| \**ñuḷu* | drink | |
+| \**piṇṭa* | sow | |
+| \**kaṛu* | reap | |
+| \**ṯiṇa* | make | |
+| \**maṛku* | hunt | |
+| \**kulu* | live | |
+| \**paṉṯi* | die | |
+| \**ñiiṇu* | sleep | |
+| \**yilpa* | sing | |
+| \**ṯaali* | white | |
+| \**mukuṛ* | black | |
+| \**kiṇṭa* | red | |
+| \**walku* | yellow | |
+| \**ñiṯuḷ* | green and blue | |
+| \**yuṉṯu* | one | |
+| \**kiṭi* | two | |
+| \**maḷa* | three | |
+| \**ṉinta* | four | |
+| \**ñaawa* | five | |
+| \**muku* | ten | \**kiṭi muku*, twenty |
+| \**kaṇṭaya* | hundred | |
+
+Numbers are decimal; six to nine are separate roots (\**ciiṛu*, \**pikaṇ*, \**wuṉṭa*, \**ñumpu*).
+
+**Loans from the Galkhē.** The family had no fricatives, so Galkhē *f*, *þ*, *s* and *x* became stops in the loans:
+- \**wiiyu* (the hill-folk), from the Galkhē veiled pronoun \**wê* "someone". Human neighbours heard the Galkhē call themselves only "someone" and took it for their name.
+- \**piiñu* (a phantom, a thing seen that is not there), from \**fêniu* "a showing".
+
+### In the daughters
+
+Its expansion reached 1,759 regions, but Families 5 and 29 took back 1,657 of them, so the homeland and the whole north are gone. Words of this family survive there as loans: Family 5 has \**palji* (birch) and \**tiwa* (fir), and the Selidō branch of Family 29 took many words for grain and fields.
+
+- **Branch 27.4** (about 890,000 speakers, in high boreal forest around 52°S 118°W) is the most conservative. It keeps all six places of articulation and still uses the avoidance register.
+- **Branch 27.1** (about 4.8 million, around 51°S 106°W, partly on the coast) merged the dental and ridge consonants, so *ṯ* became *t* and *ṉ* became *n*. It built its words for boats and the sea from its own roots, such as "tree" and "lake", rather than borrowing them.
+- **Branch 27.2** (about 4.6 million, around 52°S 127°W) lives beside the heartland of Family 29 and borrowed heavily from it, words for sheep and wool among them. With those loans *s* and *sh* entered the language, its first fricatives. It has dropped the avoidance pronouns, keeping only "same set" and "alternate sets".
+- **Branch 27.3** (about 1.2 million, in taiga around 58°S 111°W, where many live by hunting and trapping) neighbours the [[gawikhe]], about 10,000 of whom speak its languages. It took from them words for glacier ice and for the dead kept in it.

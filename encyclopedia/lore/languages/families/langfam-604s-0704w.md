@@ -40,3 +40,248 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 77 (Gawikhē) (980,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. This is the youngest of the large and medium families, about 2,200 years old, and its three branches are still so close that most of the proto-language can be read straight from them. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,200 years ago, around 60°S 70°W |
+| Homeland | cold forest-steppe and grassland, with conifer forest and tundra; herding of sheep and cattle, with a little grain |
+| Typology | agglutinative and suffixing; subject–object–verb; nominative–accusative; postpositions; vowel harmony by height |
+| Signature | herd number: singular, paucal and herd collective |
+| Neighbours then | [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]], the southern branches of [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]], and the [[gawikhe]] of the cold coasts |
+
+### Sounds
+
+**Consonants.** About 20, a plain and simple set.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Affricate | | \**ts* | \**j* | | |
+| Fricative | | \**s*, \**z* | \**sh* | \**x* | \**h* |
+| Nasal | \**m* | \**n* | | \**ng* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+*j* is /dʒ/, as in *jam*; *x* is /x/, as in Scots *loch*; *ng* is /ŋ/; *y* is the *y* of *yes*.
+
+**Vowels.** Five, in two height sets and a neutral vowel:
+
+| High | Low | Neutral |
+|---|---|---|
+| *i*, *u* | *e*, *o* | *a* |
+
+**Height harmony.** A native root has either high vowels (*i*, *u*) or low ones (*e*, *o*), never both, and the suffixes after it copy its height. Most harmony systems on Earth sort vowels into front and back (as in Turkish and Finnish); sorting by height is found mainly in parts of Africa. *a* is neutral: it may appear with either set, it never changes, and roots with only *a* take low suffixes. In the tables, a suffix vowel that changes is written *I* (*i* or *e*) or *U* (*u* or *o*):
+- \**turu* (sheep) takes \**-gUn* as \**turu-gun*;
+- \**sheko* (cow) takes it as \**sheko-gon*;
+- \**nama* (grain) takes it as \**nama-gon*.
+
+Loanwords often break the rule (\**nirgo*, with high *i* and low *o*). Their suffixes then follow the last vowel.
+
+**Stress and syllables.** Stress falls on the first syllable. Syllables are CV or CVC; a word never begins with two consonants, and at most two meet in the middle.
+
+### Nouns
+
+**Herd number.** Instead of a plural, a noun has three numbers:
+
+| Number | Suffix | Meaning |
+|---|---|---|
+| Singular | none | one |
+| Paucal | \**-gUn* | a few: from two to about a handful |
+| Herd collective | \**-shIr* | a herd, flock or band, taken as one unit |
+
+The herd collective is a unit that can be counted. \**Turu-shir* is "a flock of sheep", and \**yoz turu-shir* is "three flocks of sheep", not "three sheep". A flock was a customary size, about as many animals as one herder and a dog could keep. For large numbers of animals, herders counted flocks, never heads.
+
+For other nouns the collective means a band, heap or load: \**dulu-shir* "a crowd of people", \**dere-sher* "a stand of trees". There is no plain plural. "Many people", without counting, is the collective.
+
+**Case.** Case suffixes follow number:
+
+| Case | Suffix | High root: \**turu* sheep | Low root: \**sheko* cow |
+|---|---|---|---|
+| Subject | none | \**turu* | \**sheko* |
+| Object | \**-mI* | \**turu-mi* | \**sheko-me* |
+| Possessor | \**-nUk* | \**turu-nuk* | \**sheko-nok* |
+| To, for | \**-zIl* | \**turu-zil* | \**sheko-zel* |
+| In, at | \**-rUt* | \**turu-rut* | \**sheko-rot* |
+| From | \**-sUx* | \**turu-sux* | \**sheko-sox* |
+| With | \**-baz* | \**turu-baz* | \**sheko-baz* |
+
+So \**turu-gun-mi* is "a few sheep" as an object, and \**sheko-sher-me* "a herd of cattle" as an object.
+
+### Verbs
+
+The verb comes last. Its suffixes come in a fixed order: root, causative, negative, aspect, person.
+
+| Slot | Forms |
+|---|---|
+| Causative | \**-zUt* (make someone do) |
+| Negative | \**-hUd* |
+| Aspect | \**-pI* (perfective: a completed act); \**-yUl* (imperfective: ongoing or habitual) |
+| Person | \**-n* (I), \**-x* (you), none (he, she, it), \**-nUs* (we), \**-xUs* (you all), \**-rI* (they) |
+
+Every suffix harmonizes with the vowel before it: \**tsuk-hud-pi-n* "I did not see", but \**kot-hod-pe-n* "I did not take".
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ode* | \**omel* |
+| 2nd | \**tsuri* | \**tsuluk* |
+| 3rd | \**ale* | \**ashe* |
+
+Pronouns have only singular and plural. They never take herd number, and using the herd collective of a word for people is an insult (see *Speech and use*).
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives, numbers and relative clauses come before the noun; postpositions and case suffixes after it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ode turu-shir-mi kot-pe-n.* | 1SG sheep-HERD-OBJ take-PFV-1SG | I took the flock of sheep. |
+| \**Ale yoz sheko-sher-me sorob-pe.* | 3SG three cow-HERD-OBJ drive-PFV | He drove three herds of cattle. |
+| \**Tsuri turu-gun-mi tsuk-pi-x.* | 2SG sheep-PAUC-OBJ see-PFV-2SG | You saw a few sheep. |
+| \**Ashe ulul-sux dem-yol-re.* | 3PL river-FROM come-IPFV-3PL | They are coming from the river. |
+| \**Omel nama-me tsimi-pi-nus.* | 1PL grain-OBJ eat-PFV-1PL | We ate the grain. |
+
+### Speech and use
+
+**Counting heads is dangerous.** Herders believed that counting animals one by one aloud invited loss: the counted animal was "marked" for wolves, sickness or theft. Flocks were counted as units, and a herder who knew every animal by sight checked them by looking, not by numbers. Scholars see in this belief one source of the herd collective.
+
+**The herding-call register.** A separate way of speaking was used to animals and between herders far apart on open ground:
+- **Calls to animals** use sounds the ordinary language lacks: trills of the lips and tongue, whistles and clicks. Each kind of animal has its own calls, and lead animals have names.
+- **Long-distance calls** between people use a "call form" of words: the root alone, without suffixes or harmony, with the last vowel drawn out and the pitch raised. \**Dem!* (come) becomes \**Demeee!*, and a name is called the same way.
+- The call form is for distance only. Using it to someone standing nearby treats them like livestock, and is an insult.
+
+**Herd words for people.** The herd collective of a word for people, \**dulu-shir*, is neutral for a crowd seen from far off. Said of a particular group, "you lot, a herd", it is contempt. The only exception is boasting about one's own kin, where it means "a whole flock of us".
+
+**Greeting.** Herders greeted each other by asking after the animals rather than the people: \**Turu-shir hesel-a?* "Are the flocks well?", with the question ending \**-a*. To ask after someone's family first was too direct.
+
+### Vocabulary
+
+The vocabulary is that of herders in cold, dry grassland at the forest edge: sheep and cattle, felt and leather, wolves, snow and frost. A small layer of words for snow, sea ice and the cold coasts comes from the Gawikhē (see *Loans*).
+
+**Kinship** is of the Iroquois type. A father's brother is called "father" and a mother's sister "mother"; their children are "brother" and "sister". A mother's brother, a father's sister and their children (cross-cousins) have separate terms.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**dulu* | person | |
+| \**tsozon* | man | |
+| \**imil* | woman | |
+| \**budi* | child | |
+| \**epo* | father; father's brother | |
+| \**umi* | mother; mother's sister | |
+| \**kodo* | mother's brother | |
+| \**tsiki* | father's sister | |
+| \**gedo* | brother; male parallel cousin | |
+| \**nuri* | sister; female parallel cousin | |
+| \**sowe* | cross-cousin | Child of a mother's brother or a father's sister |
+| \**pul* | son | |
+| \**hiji* | daughter | |
+| \**ores* | husband | |
+| \**tsini* | wife | |
+| \**xono* | grandparent | |
+| \**tubu* | head | |
+| \**gilu* | eye | |
+| \**kulik* | ear | |
+| \**obe* | mouth | |
+| \**tseme* | hand | |
+| \**sibu* | foot | |
+| \**olos* | bone | |
+| \**suzi* | blood | |
+| \**dobo* | heart | |
+| \**huwi* | breath | |
+| \**zorgo* | hair | |
+| \**tsiwi* | water | |
+| \**ulul* | river | |
+| \**nolo* | lake | |
+| \**heze* | snow | |
+| \**bozo* | ice | |
+| \**sere* | frost | |
+| \**xoyo* | wind | |
+| \**hidu* | cold | |
+| \**olom* | sky; the sky-spirit | |
+| \**kuri* | sun | |
+| \**neme* | ewe; the great moon | The great moon is "the ewe" |
+| \**dibi* | lamb; the small moon | The small moon is "the lamb", running after the ewe |
+| \**sulu* | star | |
+| \**yobo* | cloud | |
+| \**pesek* | grass | |
+| \**tsalat* | pasture | |
+| \**okom* | forest | |
+| \**dere* | tree | |
+| \**kosho* | larch | |
+| \**gub* | stone | |
+| \**dobol* | hill | |
+| \**lebe* | earth | |
+| \**hiri* | fire | |
+| \**kuxu* | smoke | |
+| \**giri* | day | |
+| \**hese* | night | |
+| \**poro* | year | |
+| \**turu* | sheep | |
+| \**gobo* | ram | |
+| \**sheko* | cow; cattle | |
+| \**bodok* | bull | |
+| \**zubi* | calf | |
+| \**nuzu* | dog | |
+| \**sirix* | wolf | |
+| \**ozo* | milk | |
+| \**pishi* | curd, cheese | |
+| \**yuxu* | wool | |
+| \**loko* | felt | |
+| \**geren* | leather | |
+| \**tsoxo* | tent | |
+| \**hore* | fold, pen | |
+| \**kuzuk* | ghost | |
+| \**bolo* | luck | |
+| \**ho* | be | |
+| \**pir* | go | |
+| \**dem* | come | |
+| \**tsuk* | see | |
+| \**dilu* | hear | |
+| \**nose* | know | |
+| \**xol* | say | |
+| \**tsimi* | eat | |
+| \**sop* | drink | |
+| \**nim* | give | |
+| \**kot* | take | |
+| \**sorob* | drive (animals), herd | |
+| \**lox* | milk (an animal) | |
+| \**zibir* | shear | |
+| \**hilun* | count | |
+| \**uhu* | call (animals) | |
+| \**poso* | live | |
+| \**xuru* | die | |
+| \**noko* | sleep | |
+| \**lele* | sing | |
+| \**hesel* | be well | |
+| \**piri* | white | |
+| \**zoxo* | black | |
+| \**tere* | red | |
+| \**hulu* | yellow | |
+| \**libi* | green | |
+| \**mozo* | blue | |
+
+Numbers are decimal: 1 \**tok*, 2 \**gimi*, 3 \**yoz*, 4 \**kemel*, 5 \**poxo*, 6 \**sulit*, 7 \**nedo*, 8 \**giwul*, 9 \**reshe*, 10 \**hos*, 100 \**zuxun*.
+
+**Loans from the Gawikhē.** The [[gawikhe]], large, heavily furred people of the coldest coasts, supplied words for the far south. Many break vowel harmony, which marks them as loans:
+- \**hosko* (blizzard);
+- \**nirgo* (snow-deer, the deer herded on the tundra);
+- \**kalbu* (seal);
+- \**uskar* (sea ice);
+- \**tumek* (house of packed snow).
+
+**Loans from Family 2.** The southern farmers of Family 2 gave the herders their words for grain and storage: \**nama* (grain), from \**nàma-wo*, and \**safu* (granary), from \**sàfu-dɛ*. The loans lost their tones and class suffixes.
+
+### In the daughters
+
+- **Branch 29.1** (about 6 million speakers, two-thirds of the family) crossed to Selidō and is centred around 51°S 122°W, on land that once belonged to Family 27. Half its speakers now farm. It took from Family 27 its words for fields and grain (\**ciṛpa* became *tsirpa*), and its western languages took the shown-or-real particles of Family 5.
+- **Sub-branch 29.1.2** (about 450,000, around 58°S 90°W, on tundra and cold coasts) still herds and keeps the most Gawikhē words.
+- **Branch 29.2** (about 2.5 million, in conifer forest around 44°S 59°W) became mostly farmers. Its herd collective turned into an ordinary plural for every noun, and its harmony is weakening.
+- **Branch 29.3** (about 410,000, on tundra around 67°S 62°W) lives almost entirely by herding. It keeps every part of the system and has split the herd collective for snow-deer into a "drove" on the move and a "herd" at rest.

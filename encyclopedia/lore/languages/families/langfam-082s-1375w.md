@@ -37,3 +37,262 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (48 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (36 % of its borders), Family 123 (south Selidō desert herders) (5 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (5 % of its borders), Family 128 (island seafarers) (2 % of its borders), [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (1 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young and has only two branches, so scholars compare them and add one more source: the early sea words that the seafarers lent to their neighbours of Family 2. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 3,100 years ago, around 8°S 138°W |
+| Homeland | tropical islands of rainforest and dry forest; gardens of taro, yams and palms, fishing on the reefs, and long voyages by outrigger canoe |
+| Typology | prefixing; verb–object–subject; nominative–accusative; four numbers in pronouns |
+| Signature | compass bearings named for the rising and setting points of the two moons |
+| Neighbours then | the western branches of [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]], then reaching the coasts and islands |
+
+### Sounds
+
+**Consonants.** About 16. There are voiced stops, *b*, *d* and *g*, but **no voiceless stops at all**: no *p*, *t* or *k*.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Voiceless fricative | \**f* | \**s* | | \**h* |
+| Voiced fricative | \**v* | \**z* | \**gh* | |
+| Nasal | \**m* | \**n* | \**ng* | |
+| Liquid | | \**l*, \**r* | | |
+| Glide | \**w* | \**y* | | |
+
+*gh* is /ɣ/, a voiced *ch*, and *ng* is /ŋ/. Because syllables never close, *ng* and *gh* can only be single sounds.
+
+**Vowels.** Four: *i e a o*. There is no *u*; *o* is pronounced high, close to it.
+
+**Syllables.** Strictly open: every syllable is a consonant and a vowel (CV), or a vowel alone. There are no clusters and no final consonants.
+
+**Stress.** Stress falls on the first syllable of the root, never on a prefix.
+
+**Why there are no voiceless stops.** On Earth, a language with *b, d, g* but no *p, t, k* is very rare; voiceless stops are among the commonest sounds in the world. Scholars can see how this one lost them:
+- In pre-proto speech, *p*, *t* and *k* were strongly breathed, and became the fricatives *f*, *s* and *h*, much as Earth's Germanic languages turned *p, t, k* into *f, th, h*. The old *s* was pushed along and became *z*.
+- The change was still under way when the seafarers met Family 2. Some sea words they lent keep the old stops: their outrigger canoe, \**safo*, is *tapo* in the western daughters of Family 2.
+- Once the gap existed, borrowed stops were filled by the nearest sounds the language had. Family 2's \**kúnda* (yam) became \**goda*, and its \**kúku* (chicken) became \**gogo*.
+
+*v* and *gh* came later, from *b* and *g* between vowels in unstressed syllables. Prefixes then brought them to the front of words, where they now contrast with *b* and *g*.
+
+### Nouns
+
+Nouns have no case endings. Roles are shown by order and by small words before the noun:
+- the object follows the verb with no marker;
+- the subject comes last, after \**vi*;
+- a place or goal takes \**i* (at, to); a tool or companion takes \**ze* (with);
+- a possessor follows the possessed noun, joined by \**e*: \**vaga e ghazi* "the brother's child".
+
+Nouns for people can take the same number prefixes as the pronouns (below): \**ra-vaga* "the children".
+
+### Verbs
+
+All verb morphology comes before the root, in a fixed order:
+
+| Slot | Forms |
+|---|---|
+| Tense and aspect | \**si-* (ongoing), \**bi-* (completed), \**lo-* (future, intended), \**ga-* (command, let's) |
+| Person | \**ghe-* (1st), \**zo-* (2nd), \**fa-* (3rd, and any noun subject) |
+| Bearing | \**do-* (toward moonrise), \**ma-* (toward moonset), \**gho-* (toward the moon-side), \**na-* (toward the back-side) |
+| Root | |
+
+The bearing slot is used with verbs of motion, carrying and throwing: \**lo-ghe-do-lave* "I will sail toward moonrise (east)". Negation is the particle \**doli* before the whole verb: \**doli bi-ghe-dari* "I did not see".
+
+### Pronouns
+
+Pronouns have four numbers: singular, dual (two), paucal (a few) and plural (many).
+
+| | Singular | Dual | Paucal | Plural |
+|---|---|---|---|---|
+| 1st | \**ghe* | \**di-ghe* | \**le-ghe* | \**ra-ghe* |
+| 2nd | \**zo* | \**di-zo* | \**le-zo* | \**ra-zo* |
+| 3rd | \**fa* | \**di-fa* | \**le-fa* | \**ra-fa* |
+
+The number prefixes come from words: \**di-* from \**idi* "two", \**le-* from \**lele* "a few", \**ra-* from \**rava* "all". The paucal is a crew-sized group, three to about ten people: the crew of one canoe is \**le-ghe* "we few", and the whole village \**ra-ghe*. Earth's languages with four numbers, such as some in Melanesia, are found in the same kind of small island communities.
+
+### Bearings by the moons
+
+The family's signature is its compass. Its bearings are not named for winds or for the sun, but for the points where the two moons rise and set.
+
+Each moon's rising point swings north and south over its cycle. The great moon swings slowly, over about a month, and navigators took the middle of its swing as one fixed bearing. The small moon swings fast, through its whole range in about twelve days, and its farthest rising and setting points on either side became the corner bearings. On most nights at least one moon was up, so a crew could check its course at any hour. And seen from the homeland, 8° south of the equator, both moons pass north of overhead most of the time.
+
+| Bearing | Proto-form | Literally | Roughly |
+|---|---|---|---|
+| Moonrise | \**dagho Bavi* | rising of the great moon | east |
+| Moonset | \**mabe Bavi* | setting of the great moon | west |
+| Moon-side | \**ghoro* | the side where the moons ride | north |
+| Back-side | \**nade* | the back, where the moons seldom go | south |
+| Small moonrise, moon-side | \**dagho Zeze ghoro* | the small moon's rising on the moon-side | north-east |
+| Small moonrise, back-side | \**dagho Zeze nade* | the small moon's rising on the back-side | south-east |
+| Small moonset, moon-side | \**mabe Zeze ghoro* | | north-west |
+| Small moonset, back-side | \**mabe Zeze nade* | | south-west |
+
+The bearings were used on land as well as at sea. A speaker would say that a bowl stood "moonset-ward of you", never "on your left". Words for left and right existed, but only for the hands. Languages on Earth that describe all space by fixed bearings, such as Guugu Yimithirr in Australia, work the same way, but none takes its bearings from moons.
+
+The small moon also rules the tides. Its spring tides, \**ghoba*, come about every six days, with weak neap tides, \**heba*, between them, and the calendar of fishing followed it.
+
+### Word order
+
+Verb, object, subject. Adjectives and possessors follow the noun; relative clauses follow too. Small words marking place, tool and subject come before the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Bi-fa-dari roza vi vaga.* | COMPL-3-see shark SUBJ child | The child saw the shark. |
+| \**Lo-ghe-do-lave.* | FUT-1-MOONRISE-sail | I will sail east. |
+| \**Bi-ghe-goli iza vi le-ghe.* | COMPL-1-catch fish SUBJ PAUC-1 | We few (the crew) caught fish. |
+| \**Bi-fa-vane goda i ghazi vi noba.* | COMPL-3-give yam to brother SUBJ woman | The woman gave yams to her brother. |
+| \**Si-fa-ma-lave safo vi ra-fa.* | ONG-3-MOONSET-sail canoe SUBJ PL-3 | They are sailing the canoe west. |
+
+### Speech and use
+
+**The sea register.** Once a canoe passed beyond the reef, its crew stopped using certain ordinary words and used special sea words instead. The grammar stayed the same; only the words changed. The belief behind it was that the sea listens. Words of the land remind it of what it does not hold and make it jealous; the name of a dangerous thing calls it; the names of people let the sea pick them out.
+
+| On land | At sea | Literally | Meaning |
+|---|---|---|---|
+| \**ade* | \**gove hemi* | sleeping head | island |
+| \**voro* | \**gara-gara* | the digger | pig |
+| \**hiva* | \**veze-veze* | the talker | dog |
+| \**heve* | \**rozo* | grandparents | the dead |
+| \**roza* | \**zaba* | the guest | shark |
+| \**baghi* | \**faha e loma* | the sky's breath | storm |
+| \**reda* | \**zemi* | red | blood |
+| \**azi* | \**zara e safo* | the canoe's sun | fire |
+
+People at sea were not named. They were called by their places in the canoe: the bow paddler is \**mazi e safo* "the canoe's eye", the steerer \**gade e safo* "the canoe's foot". The words were dropped again as soon as the canoe touched the beach. Fishing communities on Earth, in Shetland and Scotland among others, kept similar "sea words".
+
+**Address by generation.** Kinship is of the Hawaiian type (see *Vocabulary*), so everyone of the parents' generation is addressed as "father" or "mother", and everyone of one's own generation as "brother" or "sister". Names were used for children and between close equals.
+
+### Vocabulary
+
+The vocabulary is that of island gardeners and voyagers in the tropics: reefs, tides, canoes, fish, taro and palms. There are no inherited words for snow, ice, frost or grain.
+
+**Kinship** is of the Hawaiian type, the simplest there is: relatives are sorted only by generation and sex.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**dobo* | father; any man of the parents' generation | |
+| \**mene* | mother; any woman of the parents' generation | |
+| \**ghazi* | brother; any man of one's own generation | |
+| \**sila* | sister; any woman of one's own generation | |
+| \**ize* | elder brother or sister of one's own sex | |
+| \**dina* | younger brother or sister of one's own sex | |
+| \**vaga* | child; anyone of the children's generation | |
+| \**rozo* | grandparent; anyone two generations up | |
+| \**hile* | grandchild | |
+| \**veli* | spouse | |
+| \**zalo* | person | |
+| \**ghivo* | man | |
+| \**noba* | woman | |
+| \**dami* | chief | |
+| \**zaba* | guest | |
+| \**gove* | head | |
+| \**mazi* | eye | |
+| \**ligo* | ear | |
+| \**voha* | mouth | |
+| \**bena* | hand | |
+| \**gade* | foot | |
+| \**hevi* | bone | |
+| \**reda* | blood | |
+| \**boze* | heart | |
+| \**faha* | breath | |
+| \**ilo* | hair | |
+| \**dagi* | skin | |
+| \**lodo* | sea | |
+| \**belo* | wave | |
+| \**zahi* | reef | |
+| \**ghese* | coral | |
+| \**vasi* | sand | |
+| \**rena* | shore | |
+| \**limo* | tide | |
+| \**ghoba* | spring tide | |
+| \**heba* | neap tide | |
+| \**doro* | current | |
+| \**fehe* | wind | |
+| \**baghi* | storm | |
+| \**zove* | rain | |
+| \**rigo* | cloud | |
+| \**safo* | outrigger canoe | |
+| \**lena* | sail | |
+| \**fage* | paddle | |
+| \**vise* | rope | |
+| \**vala* | net | |
+| \**ghego* | fish-hook | |
+| \**iza* | fish | |
+| \**roza* | shark | |
+| \**bono* | turtle | |
+| \**gholi* | octopus | |
+| \**nove* | whale | |
+| \**zighi* | seabird | |
+| \**ade* | island | |
+| \**demi* | land, earth | |
+| \**hogo* | stone | |
+| \**romi* | mountain | |
+| \**viri* | forest | |
+| \**gale* | tree | |
+| \**nodo* | palm | |
+| \**laba* | taro | |
+| \**ziba* | garden | |
+| \**voro* | pig | |
+| \**hiva* | dog | |
+| \**dazo* | house | |
+| \**zene* | village | |
+| \**azi* | fire | |
+| \**zara* | sun | |
+| \**Bavi* | the great moon; a month | |
+| \**Zeze* | the small moon | |
+| \**biri* | star | |
+| \**loma* | sky | |
+| \**seda* | day | |
+| \**doghe* | night | |
+| \**dagho* | rise (of a moon or star); moonrise | |
+| \**mabe* | set; moonset | |
+| \**heve* | ghost, the dead | |
+| \**liro* | spirit of the sea | |
+| \**sabi* | luck | |
+| \**ane* | be | |
+| \**lave* | go, sail | |
+| \**riga* | come | |
+| \**dari* | see | |
+| \**loge* | hear | |
+| \**hidi* | know | |
+| \**veze* | say, talk | |
+| \**hino* | eat | |
+| \**ozo* | drink | |
+| \**vane* | give | |
+| \**zoba* | take | |
+| \**goli* | catch | |
+| \**dose* | plant | |
+| \**gara* | dig | |
+| \**fido* | cook | |
+| \**lili* | swim | |
+| \**riva* | steer | |
+| \**mezo* | die | |
+| \**ziri* | live | |
+| \**hemi* | sleep | |
+| \**lehe* | sing | |
+| \**seli* | white, light | |
+| \**gobo* | black, dark | |
+| \**zemi* | red, yellow | The colour of ripe fruit and blood |
+| \**ghaso* | green and blue | The colour of the sea |
+
+With four colour terms, yellow falls under "red" and green and blue share one word, the sea's.
+
+Numbers are decimal: 1 \**aze*, 2 \**idi*, 3 \**roba*, 4 \**viga*, 5 \**dama*, 6 \**zeve*, 7 \**ladi*, 8 \**legi*, 9 \**fizo*, 10 \**boda*, 100 \**seghe*. "A few" is \**lele*, and "all" \**rava*.
+
+**Loans from Family 2.** Garden plants and animals came from the farmers of Family 2. Their tones and class suffixes were dropped, clusters were simplified, *u* became *o*, and *p*, *t*, *k* became *b*, *d*, *g*:
+- \**goda* (yam), from \**kúnda-dɛ*;
+- \**bongi* (gourd), from \**bɔ́ŋi-dɛ*;
+- \**gogo* (chicken), from \**kúku-ka*;
+- \**beri* (goat), from \**mbɛ̀ri-ka*.
+
+### In the daughters
+
+- **Branch 38.1** (about 3.4 million speakers, centred around 29°S 136°W) followed the west coast of Selidō south, beside Family 5. It borrowed that family's words for grain, ploughs and fields, and with them *p*, *t* and *k* returned to the language, in loans only. The moon bearings still work there: south of the moons' paths, the moons still ride on the north side.
+- **Sub-branch 38.1.2** (about 200,000, on high islands around 7°S 155°E, far across the ocean) reached islands with glaciers on their peaks. It named ice "white stone", from \**hogo* and \**seli*.
+- **Branch 38.2** (about 1.2 million, around 31°S 75°W, on the coast of Bēsadō) lives among the southern branches of Family 2. It merged the paucal into the plural, keeping three numbers, and took many farming words from its neighbours.
+- **The sea register** survives in every branch. In 38.1 some sea words have replaced the land words even ashore: "the guest" is now the ordinary word for shark.

@@ -43,3 +43,289 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (42 % of its borders), [[langfam-082s-1375w|Family 38 (island seafarers)]] (28 % of its borders), [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (16 % of its borders), [[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] (8 % of its borders), Family 123 (south Selidō desert herders) (4 % of its borders), Family 128 (island seafarers) (1 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young, but one branch holds almost all its speakers. Scholars therefore rebuild the proto-language by comparing the five sub-branches of Branch 5.1 with the seven small outlying branches, which split off early, far to the south and north, and changed in their own ways. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 3,550 years ago, around 39°S 145°W |
+| Homeland | Mediterranean woodland and scrub, with broadleaf forest in the valleys; rain-fed farming of grain, vines and oil trees, with sheep and goats |
+| Typology | lightly fusional; verb–subject–object; nominative–accusative; inflected prepositions |
+| Signatures | initial consonant mutation as grammar; a shown-or-real evidential borrowed from the Galkhē |
+| Neighbours then | the [[galkhe]] of the hollow hills ([[langfam-359s-1416w|Family 44 (Galkhē 1)]]), and [[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] to the east |
+
+### Sounds
+
+**Consonants.** About 24. Stops and fricatives come in voiceless and voiced pairs, and there are voiceless as well as ordinary nasals.
+
+| | Labial | Dental | Alveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | | \**t* | \**c* | |
+| Voiced stop | \**b* | | \**d* | \**g* | |
+| Voiceless fricative | \**f* | \**th* | \**s* | \**ch* | \**h* |
+| Voiced fricative | \**v* | \**dh* | | \**gh* | |
+| Nasal | \**m* | | \**n* | \**ng* | |
+| Voiceless nasal | \**mh* | | \**nh* | \**ngh* | |
+| Liquid | | | \**l*, \**r* | | |
+| Glide | \**w* | | \**j* | | |
+
+*c* is /k/; *ch* is /x/, as in Scots *loch*, and *gh* its voiced partner /ɣ/; *th* is /θ/ (*thin*) and *dh* /ð/ (*this*); *ng* is /ŋ/ and *j* /j/. *mh*, *nh* and *ngh* are voiceless *m*, *n* and *ng*, found almost only at the start of a word, as a result of mutation (below).
+
+**Vowels.** Six: *i e a o u* and *y*, a high central vowel /ɨ/, between *i* and *u*. There is no length.
+
+**Stress.** Stress falls on the second-to-last syllable, and moves when an ending is added: \**TU-lym* (hill), but \**tu-LY-medh* (hills). Vowels after the stress were short and weak, and the daughters have lost many of them.
+
+**Syllables.** A word may begin with a single consonant, with a stop or *f* followed by *r* or *l* (\**creth*, \**brethel*), or with *s* before a stop. A word may end in any consonant except *h*, the glides and the voiceless nasals, and in *r* or *l* plus a fricative (*-rth*, *-rdh*, *-lth*, *-lch*).
+
+### Initial mutation
+
+The first consonant of most words changes with the word's grammatical setting. Each word therefore has three forms, called **grades**: the **radical** (its dictionary form), the **soft** grade and the **nasal** grade.
+
+| Radical | Soft | Nasal |
+|---|---|---|
+| \**p* | \**b* | \**mh* |
+| \**t* | \**d* | \**nh* |
+| \**c* | \**g* | \**ngh* |
+| \**b* | \**v* | \**m* |
+| \**d* | \**dh* | \**n* |
+| \**g* | \**gh* | \**ng* |
+| \**m* | \**v* | \**m* |
+| \**s* | \**h* | \**s* |
+| a vowel | the vowel | \**n-* before the vowel |
+
+Other consonants do not change. So \**calen* (see) has the soft grade \**galen* and the nasal grade \**nghalen*; \**dorech* (give) has \**dhorech* and \**norech*; \**amyl* (mouth) has \**amyl* and \**namyl*.
+
+**Where the grades come from.** Scholars can see the origin inside the proto-language itself. Every word that causes the soft grade once ended in a vowel, and every word that causes the nasal grade once ended in *-n*. In pre-proto speech, a consonant between two vowels weakened (*t* to *d*, *d* to *dh*), and a final *-n* merged with the consonant after it. When the final vowels and the *-n* were lost, the changed consonants remained, and the change itself became the signal. The possessive "my", \**a*, always causes the nasal grade because it was once \**an*.
+
+The same thing happened in Earth's Celtic languages. Some scholars add that the Galkhē, whose own language has no stops at all, married into human families around their hills, and that bilingual households pushed the weakening further than it would otherwise have gone.
+
+**What the grades do.** Mutation does more of the grammar here than in any language on Earth. The grade of a word is set by the word or construction immediately before it:
+
+| Grade | Used for |
+|---|---|
+| Radical | the dictionary form; a subject; a verb in the perfective (a finished act); a noun after "his, her, its" \**el* and "your" (plural) \**och* |
+| Soft | an object, after the subject or the verb's ending; a verb in the imperfective (an ongoing or habitual act); an adjective after a plural noun; a noun after the numbers 2–19; a noun after "your" said to a man, \**o*, and "our" \**un*; after \**ceth* (with); a name or title used in address |
+| Nasal | a negated verb; a noun after "my" \**a*, "your" said to a woman, \**o*, and "their" \**ir*; after \**idh* (in) |
+
+Three pairs show how much the first consonant carries:
+- **Aspect and negation.** \**Calen* "she saw (it)", \**galen* "she sees (it), she was seeing (it)", \**nghalen* "she did not see (it), she does not see (it)". The negative has no aspect of its own: it is the same for finished and ongoing acts.
+- **Subject and object.** \**Calen drevan decan* "the person saw the dog", but \**calen tecan dhrevan* "the dog saw the person". The object is soft, so speakers can move it to the front for emphasis and still be understood.
+- **Whose.** "Your" has one form, \**o*, for both a man and a woman. Only the mutation after it shows which: \**o dorlan* is "your field" said to a man, \**o nhorlan* "your field" said to a woman (radical \**torlan*).
+
+### Nouns
+
+Nouns have no gender and no case endings. A noun's role is shown by its place and its grade.
+
+**Plural.** Most nouns add \**-edh*: \**tulym* (hill), \**tulymedh* (hills). A few very common nouns change their last vowel instead, a trace of older fusion: \**drevan* (person), \**dreven* (people); \**creth* (stone), \**crith* (stones). An adjective after a plural noun takes the soft grade: \**techeledh beleth* "white houses" (\**peleth*, white).
+
+**Possession.** The possessed noun comes first, and a noun possessor follows it unchanged: \**techel teloch* "the man's house" (house man). Pronoun possessors are small words before the noun, and each causes its own grade:
+
+| | Word | Grade | "field" (\**torlan*) |
+|---|---|---|---|
+| my | \**a* | nasal | \**a nhorlan* |
+| your (said to a man) | \**o* | soft | \**o dorlan* |
+| your (said to a woman) | \**o* | nasal | \**o nhorlan* |
+| his, her, its | \**el* | radical | \**el torlan* |
+| our | \**un* | soft | \**un dorlan* |
+| your (plural) | \**och* | radical | \**och torlan* |
+| their | \**ir* | nasal | \**ir nhorlan* |
+
+### Verbs
+
+The verb comes first. It is built from the mutated root and one ending, which fuses person and number:
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**-am* | \**-un* |
+| 2nd (man) | \**-ith* | \**-och* |
+| 2nd (woman) | \**-es* | |
+| 3rd | none | \**-ir* |
+
+A noun subject always takes the third singular, even when it is plural: \**calen dreven* "the people saw".
+
+Aspect and negation are carried by the grade alone (see above). A future is made with \**-ys-* before the ending, in the radical grade, or the nasal grade when negative: \**calenysam* "I will see". The bare radical root is the command (\**calen!* "look!"), and the bare nasal root forbids: \**nghalen!* "don't look!", a warning every child of the homeland heard near the hills.
+
+### The shown-or-real evidential
+
+An evidential is a word or ending that shows how the speaker knows what they say. This family has two, borrowed from the Galkhē. They stand right after the verb:
+- \**onath* "seen in truth": I saw it, and it was real;
+- \**fenu* "shown": I saw it, but it may have been an illusion.
+
+A statement without either particle makes no claim about sight. In the proto-language the particles were required for anything seen in the hill country, at dusk or near the old mounds, where the Galkhē were believed to cast false sights. Elsewhere they were optional.
+
+In Galkhē the distinction is fused into the verb's endings (see [[langfam-359s-1416w|Family 44]]). Human neighbours could not borrow endings, so they borrowed two Galkhē words and used them as particles (see *Loans*). \**Fenu* is also a noun, "an illusion".
+
+### Prepositions
+
+Prepositions take person endings, much like verbs: "in me", "with you", "on us". Each preposition also sets the grade of a following noun.
+
+| | \**idh* in (nasal) | \**ceth* with (soft) | \**thas* on (radical) |
+|---|---|---|---|
+| me | \**idham* | \**cetham* | \**thasam* |
+| you (man) | \**idhith* | \**cethith* | \**thasith* |
+| you (woman) | \**idhes* | \**cethes* | \**thases* |
+| him, her, it | \**idho* | \**cetho* | \**thaso* |
+| us | \**idhun* | \**cethun* | \**thasun* |
+| you (plural) | \**idhoch* | \**cethoch* | \**thasoch* |
+| them | \**idhir* | \**cethir* | \**thasir* |
+
+With nouns: \**idh nhechel* "in the house" (\**techel*), \**ceth decan* "with the dog" (\**tecan*), \**thas creth* "on the stone".
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**em* | \**nun* |
+| 2nd (man) | \**tith* | \**coch* |
+| 2nd (woman) | \**tes* | |
+| 3rd | \**ol* | \**ir* |
+
+Gender appears only in "you", never in "he" and "she". On Earth, languages that mark gender in pronouns almost always mark it in the third person first, so this pattern is very rare. Verb endings and prepositions repeat the split.
+
+### Numbers
+
+The family counts in **twenties**, on fingers and toes, and herders tallied sheep by scores.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**uch* | 2 \**sem* | 3 \**gol* | 4 \**amyr* | 5 \**cirn* |
+| 6 \**selu* | 7 \**dothen* | 8 \**meneth* | 9 \**ewyr* | 10 \**talef* |
+
+Five, \**cirn*, is a short form of \**ciron* (hand). 11–19 are "ten with N", and \**ceth* softens the number: 12 is \**talef ceth hem* (\**sem*). Twenty is \**gyrdh* (a score), and scores are counted in the soft grade: 40 \**sem ghyrdh*, 100 \**cirn ghyrdh* (five score). 400 is \**mathol*. So 47 is \**sem ghyrdh ceth dhothen*, "two score with seven".
+
+### Word order
+
+Verb, subject, object. Evidential particles come right after the verb, prepositions before their nouns, adjectives and possessors after them, and relative clauses after the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Calen drevan decan.* | see\PFV person dog\SOFT | The person saw the dog. |
+| \**Galenam onath dulymor.* | see\IPFV-1SG REAL hill-dweller\SOFT | I see one of the hill-folk, and truly. |
+| \**Calenith fenu dechel idh nhulym.* | see\PFV-2SG.M SHOWN house\SOFT in hill\NAS | You (man) saw a house in the hill, but it was shown. |
+| \**Norech teloch himel.* | give\NEG man grain\SOFT | The man did not give the grain. |
+| \**Tuvanam ceth o decan.* | come\PFV-1SG with your.M dog\SOFT | I came with your dog (said to a man). |
+| \**Tuvanam ceth o nhecan.* | come\PFV-1SG with your.F dog\NAS | I came with your dog (said to a woman). |
+
+### Speech and use
+
+**Address by the soft grade.** A name or title used in address takes the soft grade, and this is the mark of respect: \**Galmeth!* "Lord!" (\**calmeth*), \**Vem!* "Mother!" (\**mem*). The radical in address is blunt. It was used to children, to animals, and in anger. Addressing an elder in the radical was a rebuke.
+
+**Knowing whom you address.** Because "you" has gender, every sentence spoken to one person names them as a man or a woman. To a voice heard in the dark, a figure seen at a distance on the hills, or anyone whose nature was in doubt, speakers used the plural \**coch* instead. It was the safe "you" for someone who might not be what they seemed.
+
+**Shown and real.** Calling someone's statement "shown" is an insult. \**Fenu!* in reply to a neighbour's story means "you were fooled", and implies either that the hill-folk had tricked them or that they were lying. The polite way to doubt is to ask \**onath?* "truly seen?", and even that was asked with care. In disputes a witness swore with \**onath*, and a statement sworn so and later shown false was treated like perjury.
+
+**Greeting.** Neighbours greeted each other with \**Onath!* "truly seen!", meaning "it is really you". The answer was the same word. The greeting came from the belief that the Galkhē could take a familiar face.
+
+**Avoiding names.** Near the hills people did not say \**tulymor* (hill-dweller) aloud, but spoke of \**pelinedh*, "the near ones".
+
+### Vocabulary
+
+The vocabulary is that of farmers in Mediterranean hill country: grain, vines and oil trees, sheep and goats in the scrub, and the old mounds. There is a word for frost but none for snow or ice, which the southern branches had to coin.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**drevan* | person | Plural \**dreven* |
+| \**teloch* | man | |
+| \**mesir* | woman | |
+| \**pythen* | child | |
+| \**ochen* | father | |
+| \**mem* | mother | A nursery word |
+| \**carun* | brother | |
+| \**sethil* | sister | |
+| \**dethyn* | son | |
+| \**ilen* | daughter | |
+| \**orech* | uncle | Either parent's brother |
+| \**ores* | aunt | Either parent's sister |
+| \**chendy* | cousin | Any cousin, of either sex |
+| \**thobel* | grandparent | |
+| \**gered* | husband | |
+| \**gerys* | wife | |
+| \**calmeth* | lord, head of a landholding | |
+| \**echor* | stranger, guest | |
+| \**tulymor* | hill-dweller, one of the Galkhē | From \**tulym* |
+| \**cudhan* | head | |
+| \**sirol* | eye | |
+| \**amyl* | mouth | |
+| \**ciron* | hand | |
+| \**sarech* | foot | |
+| \**ythel* | blood | |
+| \**bolyth* | heart | |
+| \**mylin* | water | |
+| \**trosen* | rain | |
+| \**thursel* | spring | |
+| \**amrath* | sea | |
+| \**tulym* | hill | |
+| \**gobeth* | mound, barrow | The old mounds, often believed to be Galkhē homes |
+| \**creth* | stone | Plural \**crith* |
+| \**helom* | forest | |
+| \**sylem* | tree | |
+| \**barach* | evergreen oak | Its acorns were a famine food |
+| \**elth* | fire | |
+| \**rethyn* | frost | |
+| \**gorian* | sun | |
+| \**nethor* | the great moon; a month | |
+| \**tecan* | dog; the small moon | The small moon is "the great moon's dog", running after it |
+| \**talan* | day | |
+| \**mores* | night | |
+| \**hunoch* | year | |
+| \**torlan* | field | |
+| \**simel* | grain | |
+| \**loth* | bread | |
+| \**saran* | plough; to plough | |
+| \**dhelch* | sickle | |
+| \**genith* | vine | \**genithal*, wine |
+| \**mulech* | oil tree | \**mulach*, its oil |
+| \**borech* | sheep | |
+| \**tisyl* | goat | |
+| \**ilech* | honey | |
+| \**techel* | house | |
+| \**orlan* | farmstead, village | |
+| \**ithal* | god | |
+| \**celmer* | ghost | |
+| \**gedhan* | luck, blessing | |
+| \**ruchel* | curse | |
+| \**oth* | be | |
+| \**crath* | go | |
+| \**tuvan* | come | |
+| \**calen* | see | |
+| \**pesyl* | hear | |
+| \**tumach* | know | |
+| \**masen* | say | |
+| \**bilen* | eat | |
+| \**sulath* | drink | |
+| \**dorech* | give | |
+| \**garan* | take | |
+| \**teren* | sow | |
+| \**codhyr* | reap | |
+| \**brethel* | grind | |
+| \**muren* | live | |
+| \**derch* | die | |
+| \**sylech* | lie, deceive | |
+| \**peleth* | white | |
+| \**thomen* | black | |
+| \**tersel* | red | |
+| \**ilchen* | yellow | |
+| \**selem* | blue-green | The colour of the sea, young leaves and the sky |
+| \**caruch* | brown | The colour of soil and bark |
+
+The six colour terms include one for blue and green together, a common pattern on Earth too.
+
+**Loans from the Galkhē.** Besides the two evidential particles, a few words for the hill-folk's world came from their language. Galkhē has no stops, so the words entered without any:
+- \**onath* (truly seen), from \**aunâþ*;
+- \**fenu* (shown; an illusion), from \**fêniu*;
+- \**ivle* (a hidden door in a hill), from \**ivlê*;
+- \**lithil* (the faint shimmer at the edge of a false sight), from \**liþli* (glimmer).
+
+**Loans from Family 27.** Words for trees of the cooler forest came from the farmers to the east. That language had no fricatives, and the loans kept its stops: \**palji* (birch) from \**palyi*, and \**tiwa* (fir; pitch) from \**ṭiwa*.
+
+### In the daughters
+
+- **Branch 5.1** (about 122 million speakers, around 40°S 144°W) holds nearly the whole family and keeps all three grades. In its central sub-branch, 5.1.1 (about 55 million, around the homeland), the two evidential particles became required in every report of something seen. About 300,000 Galkhē speak languages of this family today, most of them in 5.1.1.
+- **Sub-branches 5.1.2 and 5.1.3** (about 29 million around 46°S 125°W, and 20 million around 32°S 120°W) spread east over the old land of Family 27, whose speakers shifted to them. That language had no fricatives, and the shifting speakers turned *v*, *dh* and *gh* into stops, so the soft grade of *b*, *d* and *g* disappeared. Objects beginning with those sounds are now marked by a particle borrowed from Family 27.
+- **Sub-branch 5.1.4** (about 17 million, around 28°S 135°W) reached the dry western coast, where some fields are irrigated. It took words for boats and fish from the seafarers of Family 38.
+- **Branch 5.3** (about 93,000, on a tropical coast around 18°S 152°W) lives among the seafarers of Family 38, whose languages have no voiceless stops. Under their influence the radical *p*, *t* and *c* became *b*, *d* and *g*, so the radical and soft grades of stops fell together. Aspect is now marked by particles before the verb.
+- **The cold branches** (5.2, 5.4, 5.6 and 5.8, together about 250,000, between 55°S and 60°S) moved into conifer forest, tundra and the coast of the ice. They built their words for snow and ice from \**rethyn* (frost): "frost-rain" for snow, "frost-stone" for ice. Branches 5.4 and 5.6 herd on the tundra and count their animals by scores, keeping the old twenties after most of the family had begun to count in tens.

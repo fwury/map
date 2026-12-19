@@ -183,7 +183,7 @@ clusters in the Selidō, equatorial and northeast areas.
 ### 8. Central Bēsadō grain farmers
 *Humans · farming · 6,950 years · 90 million · 22 branches · homeland 8°N 92°W*
 
-- **Sounds:** about 22 consonants, including prenasalized stops. Seven vowels. CV syllables. Three tones.
+- **Sounds:** about 22 consonants, including implosives (ɓ ɗ) and labial-velars (kp gb). Seven vowels. CV syllables. Three tones, written as superscript digits.
 - **Grammar:** isolating and verb-final, nominative. Serial verbs ("knife take meat cut"), which are rare in verb-final languages but attested (Ịjọ). Many vivid sound-words.
 - **Signature: demonstratives by sense.** "This one I see", "that one I hear", "that one I smell". Forest speakers know more by ear than by eye, and contact with the Hunkhē and Hirkhē deepened the system.
 - **Why:** an old rainforest family with 22 branches, broken up by later expansions; its niche peoples are many. Its largest branch lies about 3,000 km southeast of the homeland (3°S 69°W), and its branches range across almost 60° of latitude, so expect wide divergence. Nukhkhē and highland-isolate relics survive inside it.
@@ -308,7 +308,7 @@ clusters in the Selidō, equatorial and northeast areas.
 ### 22. Lamhankhē 1
 *Lamhankhē · foraging · 6,050 years · 24 million · 9 branches · northern forests*
 
-- **Sounds:** about 26 consonants. Six vowels with length. Vowel alternation (ablaut) inside roots.
+- **Sounds:** about 25 consonants. Five vowels with length. Vowel alternation (ablaut) inside roots.
 - **Grammar:** fusional, ergative, verb-final.
 - **Signature: tense by lifespan.** Three tenses: within my life, before me but within an elder's life, beyond any living memory. For a people who live 500–600 years, "within my life" covers a human dynasty.
 - **Why:**
