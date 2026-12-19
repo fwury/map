@@ -1,0 +1,26 @@
+# Branch 17.5 (wet dry forest of the eastern uplands, 4°S 48°W)
+V = i e a u ĩ ẽ ã ũ
+C = hn t d k g ' n ñ ŋ s ś x h ŝ ĥ l r y
+Cs = hn t d k g n ñ ŋ s ś x h ŝ ĥ l r y
+# Eastern group (shared with 17.8, 17.10)
+# E1. d becomes r between vowels
+d -> r / {V}_{V}
+# E2. h is lost between vowels
+h -> 0 / {V}_{V}
+# Branch 17.5 alone
+# 1. Four vowels become three: e merges with i (areal, as in Family 1's branch 1.4)
+e -> i
+ẽ -> ĩ
+# 2. The unstressed person prefixes lose their vowels
+([nñs])[iu]- => \1-
+R = r l n ñ ŋ y '
+Ss = s ś
+Ks = t k
+# 3. Syncope: the first vowel of a root is lost when a good onset cluster results
+#    (areal, as in 1.4): before a sonorant or a glottal stop, and between s and t or k.
+#    A glottal stop left after a consonant fuses with it into an ejective (written k', t', x' ...)
+#({Cs})({V})({R})(?={V}) => #\1\3
+-({Cs})({V})({R})(?={V}) => -\1\3
+#({Ss})({V})({Ks})(?={V}) => #\1\3
+# 4. Hyphens are removed: the prefixes are fused
+- -> 0

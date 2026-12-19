@@ -1,0 +1,32 @@
+# Branch 16.3 (desert and thornscrub of the south, beside the Yappakhkhē, 22°S 64°W)
+V = i e ë a o u
+# The digraphs are first written as single letters, and written back at the end
+sh -> ʃ
+zh -> ʒ
+gh -> ɣ
+ts -> ʦ
+# Southern group (shared with 16.8)
+# S1. Voiced stops become fricatives between vowels: b > v, d > dh [ð], g > gh
+b -> v / {V}_{V}
+d -> ð / {V}_{V}
+g -> ɣ / {V}_{V}
+# Branch 16.3 alone
+# 1. o and u merge as u
+o -> u
+# 2. Final devoicing: voiced consonants lose their voice at the end of a root or word
+b(?=[#-]) => p
+d(?=[#-]) => t
+g(?=[#-]) => k
+v(?=[#-]) => f
+z(?=[#-]) => s
+ʒ(?=[#-]) => ʃ
+ẓ(?=[#-]) => ṣ
+ɣ(?=[#-]) => x
+ð(?=[#-]) => θ
+# (spelling) the single letters are written back as digraphs
+ʃ -> sh
+ʒ -> zh
+ɣ -> gh
+ʦ -> ts
+ð -> dh
+θ -> th

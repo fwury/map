@@ -1,0 +1,36 @@
+# Branch 16.4 (thornscrub and savanna of the southwest coast, 18°S 84°W)
+V = i e ë a o u ɨ
+# The digraphs are first written as single letters, and written back at the end
+sh -> ʃ
+zh -> ʒ
+gh -> ɣ
+ts -> ʦ
+# Western group (shared with 16.2, 16.5, 16.6)
+# W1. gh > g
+ɣ -> g
+# W2. ts > s
+ʦ -> s
+# Branch 16.4 alone
+# 1. Retroflex harmony becomes vowel harmony: in a word with ṣ or ẓ, i > ɨ, e > ë, u > o
+i(?=[^#-]*[ṣẓ]) => ɨ
+e(?=[^#-]*[ṣẓ]) => ë
+u(?=[^#-]*[ṣẓ]) => o
+([ṣẓ][^#-]*?)i => \1ɨ
+([ṣẓ][^#-]*?)e => \1ë
+([ṣẓ][^#-]*?)u => \1o
+([ṣẓ][^#-]*?)u => \1o
+# 2. ... and then ṣ, ẓ become plain s, z
+ṣ -> s
+ẓ -> z
+# 3. d becomes l between vowels (Coastal subgroup: shared with 16.5)
+d -> l / {V}_{V}
+# 4. Final m becomes n
+m(?=[#-]) => n
+# 5. The lip fricatives weaken: f > h, v > w (bilingual with the lip-less Hunkhē of 17.7)
+f -> h
+v -> w
+# (spelling) the single letters are written back as digraphs
+ʃ -> sh
+ʒ -> zh
+ɣ -> gh
+ʦ -> ts

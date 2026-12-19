@@ -1,0 +1,26 @@
+# Branch 16.2 (thornscrub and desert edge beside the human farmers of Family 8, 3°S 90°W)
+V = i e ë a o u
+O = p b t d k g f v s z ʃ ʒ ṣ ẓ x h ʦ
+# The digraphs are first written as single letters, and written back at the end
+sh -> ʃ
+zh -> ʒ
+gh -> ɣ
+ts -> ʦ
+# Western group (shared with 16.4, 16.5, 16.6)
+# W1. The voiced velar fricative hardens: gh > g
+ɣ -> g
+# W2. The affricate ts becomes s
+ʦ -> s
+# Branch 16.2 alone
+# 1. The central vowel ë merges with e
+ë -> e
+# 2. v becomes the stop b
+v -> b
+# 3. Echo vowels: a root or word that ends in an obstruent adds a copy of its last vowel
+#    (Family 8 syllables are open)
+({V})({O})(?=[#-]) => \1\2\1
+# (spelling) the single letters are written back as digraphs
+ʃ -> sh
+ʒ -> zh
+ɣ -> gh
+ʦ -> ts

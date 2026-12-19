@@ -1,0 +1,21 @@
+# Branch 17.8 (upland dry forest beside the Hirkhē heartland, 6°S 55°W)
+V = i e a u ĩ ẽ ã ũ
+C = hn t d k g ' n ñ ŋ s ś x h ŝ ĥ l r y
+# Eastern group (shared with 17.5, 17.10)
+# E1. d becomes r between vowels
+d -> r / {V}_{V}
+# E2. h is lost between vowels
+h -> 0 / {V}_{V}
+# Branch 17.8 alone
+# 1. The inhaled hiss becomes a true click: ŝ > c (dental click, as in Zulu spelling);
+#    before a nasal vowel it becomes the nasal click nc
+ŝ(?=[ãẽĩũ]) => nc
+ŝ -> c
+# 2. Umlaut: a becomes e when the next syllable has i
+a -> e / _{C}i
+a -> e / _{C}ĩ
+ã -> ẽ / _{C}i
+ã -> ẽ / _{C}ĩ
+# 3. The remaining voiced stops lose their voice
+d -> t
+g -> k

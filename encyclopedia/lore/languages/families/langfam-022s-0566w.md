@@ -316,5 +316,315 @@ The loans went both ways: the Hunkhē word for cattle comes from the Hirkhē \**
 - **Branch 16.1** (about 35 million speakers, in the homeland savanna) is the most conservative. The long Hirkhē lifespan has slowed change so much that its languages are still largely understood across the branch. Reversal is still productive: new opposites are made by reversing new words.
 - **Branch 16.2** (about 4.2 million, around 3°S 90°W), in thornscrub beside the human farmers of [[langfam-084n-0920w|Family 8]], lost free word order. Its clauses settled into subject–object–verb with the auxiliary fixed after the subject. Sibilant harmony broke down in loans from Family 8.
 - **Branch 16.3** (about 3.8 million, around 22°S 64°W), desert herders who live by trade and other niches, borders the Yappakhkhē. It took up the canyon sign language for trade, and its secret register is now signed rather than spoken (see [[langfam-229s-0615w|Family 43]]).
-- **Branch 16.4** (about 3.2 million, around 18°S 84°W) has a long coast. Its auxiliary has fused with the verb when the verb comes first, giving a new set of person prefixes.
+- **Branch 16.4** (about 3.2 million, around 18°S 84°W) has a long coast. In clauses where the verb comes first, its auxiliary has fused onto the verb, giving a new set of person endings.
 - **Branch 16.8** (733 speakers, around 24°S 56°W) are foragers of the hot desert. They keep the hidden hand-count in fours, and their secret register is said to be the purest left.
+
+## The branches
+
+Family 16 began to spread about 4,300 years ago, which would normally give branches as far apart as the Semitic or Turkic languages. They are much closer than that. The Hirkhē often live to a hundred and twenty, and a language changes mainly between generations: a child learns it a little differently from its parents. With generations half again as long as human ones, and great-grandparents still alive to correct the young, Hirkhē speech has changed about two-thirds as fast as human speech. The branches are about as far apart as the Romance languages, a little over 2,000 years apart by human reckoning. On a list of about a hundred basic words they share between two-thirds and four-fifths as regular cognates, and a speaker of 16.1 can follow simple talk in 16.4 after a season among its speakers.
+
+Loans in other families show the same slowness. [[langfam-461n-0234e|Family 1]]'s Branch 1.4, whose proto-language is about 5,400 years old, has Hirkhē words such as \**wuχar* (sun) and \**gizam* (cattle), and [[langfam-056n-0619w|Family 17]] took \**gesã* (cattle) before Proto-17 broke up, nearly 6,000 years ago. Both were borrowed more than a thousand years before Proto-16 was spoken, yet their sources already had the Proto-16 shapes \**voxar* and \**gëzam*.
+
+The branches still differ in ways a listener notices at once. 16.1 keeps the free word order with the auxiliary in second place. 16.2 has fixed subject–object–verb order and ends its words in echo vowels. 16.3 devoices final consonants and carries part of its grammar on the hands. 16.4 has turned its retroflex harmony into vowel harmony and its auxiliary into person endings. The signature, reversal, fares differently too: it is fully alive only where every change kept the sound system symmetrical.
+
+**Subgrouping.**
+
+- **Central** (16.1, 16.7) stayed in or near the homeland and shares no innovation beyond the homeland changes of 16.1.
+- **Western** (16.2, 16.6; and a Coastal subgroup, 16.4 and 16.5): \**gh* hardened to *g*, and \**ts* became *s*. The Coastal pair also share *d* > *l* between vowels.
+- **Southern** (16.3, 16.8): the voiced stops became fricatives between vowels, \**b d g* > *v dh gh*.
+
+Dates are approximate, in years before the present.
+
+```
+Proto-16 (about 4,300 years ago; 2°S 57°W)
+├── Central
+│   ├── 16.1 (Proto-16.1 about 2,400 years ago)
+│   └── 16.7
+├── Western (split about 3,800)
+│   ├── 16.2 (about 3,000), with 16.6
+│   └── Coastal (about 3,300)
+│       ├── 16.4 (about 2,800)
+│       └── 16.5
+└── Southern (split about 3,700)
+    ├── 16.3 (about 2,900)
+    └── 16.8
+```
+
+The branch forms below were derived by applying each branch's ordered sound changes to the family's proto-vocabulary (files in `planning/conlang/sound-changes/F16/`). A dagger (†) marks a word the branch replaced; the replacement is given in the branch's section.
+
+### Comparing the branches
+
+| Meaning | Proto-16 | 16.1 | 16.2 | 16.3 | 16.4 |
+|---|---|---|---|---|---|
+| person | \**dirun* | *dirun* | *dirun* | *dirun* | *dirun* |
+| man | \**xorel* | *horel* | *xorel* | *xurel* | *xorel* |
+| woman | \**zevi* | *zevi* | *zebi* | *zevi* | *zewi* |
+| grandparent | \**vosar* | *vosar* | *bosar* | *vusar* | *wosar* |
+| raider | \**ṣaẓul* | *shazhul* | *ṣaẓul* | *ṣaẓul* | *sazol* |
+| eye | \**dir* | *dir* | *dir* | *dir* | *dir* |
+| hand; four | \**tob* | *tob* | *tobo* | *tup* | *tob* |
+| blood | \**zurë* | *zurë* | *zure* | *zurë* | *zurë* |
+| heart | \**hum* | *um* | *hum* | *hum* | *hun* |
+| water | \**xev* | *hev* | *xebe* | *xef* | *xew* |
+| waterhole | \**xezh* | *hezh* | *xezhe* | *xesh* | *xezh* |
+| rain | \**ruv* | *ruv* | *rubu* | *ruf* | *ruw* |
+| salt | \**ṣoẓ* | *shozh* | *ṣoẓo* | *ṣuṣ* | *soz* † |
+| fire | \**ṣuẓ* | *shuzh* | *ṣuẓu* | *ṣuṣ* † | *soz* |
+| day | \**ṣaruk* | *sharuk* | *ṣaruku* | *ṣaruk* | *sarok* |
+| cow | \**gëzam* | *gëzam* | *gezam* | *gëzam* | *gëzan* |
+| goat | \**debot* | *debot* | *deboto* | *devut* | *debot* |
+| come | \**zav-* | *zav-* | *zaba-* | *zaf-* | *zaw-* |
+| go | \**vaz-* | *vaz-* | *baza-* | *vas-* | *waz-* |
+| die | \**ghot-* | *ghot-* | *goto-* | *ghut-* | *got-* |
+| three | \**ṣid* | *shid* | *ṣidi* | *ṣit* | *sɨd* |
+
+† In both 16.3 and 16.4, "salt" and "fire" fell together, and each branch replaced one of them: 16.3 calls fire *ṣeṣ* "the red" (from \**ṣeẓ*), and 16.4 calls salt *hil* "the white" (from \**fil*).
+
+The main regular correspondences:
+
+| Proto | 16.1 | 16.2 | 16.3 | 16.4 |
+|---|---|---|---|---|
+| \**ṣ ẓ* (retroflex) | sh zh | ṣ ẓ | ṣ ẓ | s z, and the word's vowels darken (*i e u* > *ɨ ë o*) |
+| \**x* | h | x | x | x |
+| \**h* | lost | h | h | h |
+| \**gh* | gh | g | gh | g |
+| \**v*, \**f* | v, f | b, f | v, f; at the end *f* | w, h |
+| \**b d g* between vowels | b d g | b d g | v dh gh | b, l, g |
+| final voiced consonant | kept | kept, plus an echo vowel | voiceless | kept; final *m* > *n* |
+| \**ë* | ë | e | ë | ë |
+| \**o* | o | o | u | o |
+| final obstruent | kept | echo vowel: \**kot* > *koto* | kept | kept |
+
+### Branch 16.1
+
+*About 34.8 million speakers today, three-quarters of the family, centred around 2°S 57°W in the homeland savanna, with thornscrub and hot desert to the south. Proto-16.1 was spoken about 2,400 years ago. Rain-fed farmers of millet, irrigators, cattle herders, and specialists of the salt and caravan trade.*
+
+16.1 is the homeland branch and the most conservative, as the article above says. It changed so little that Proto-16.1 is almost Proto-16 with a new accent.
+
+**Sound changes** (from `16.1.rules`, in order):
+1. The retroflex hisses merged with the hushing ones: \**ṣ* > *sh*, \**ẓ* > *zh*. Sibilant harmony now has two sets, not three: \**ṣaẓul* > *shazhul* (raider), and the genitive is *-is* or *-ish*.
+2. *h* was lost: \**hum* > *um* (heart), \**ruhan* > *ruan* (guest), \**hes-* > *es-* (be).
+3. *x* moved into the gap and became *h*: \**xev* > *hev* (water), \**xalun* > *halun* (great moon). This is a chain shift: one sound moved into the place another had left.
+
+Every change applies at both ends of a syllable, so the sound system is still symmetrical, and reversal still works: \**xab* "wet" and \**bax* "dry" are now *hab* and *bah*, still mirror images.
+
+**Grammar.** The ten cases, free word order and auxiliary in second place are all kept. Two things are new.
+- **Reversal is productive.** New opposites are made by reversing new words: *felit* "bush, wild land" from *tilef* (field), *ragod* "weeds" from *dogar* (millet), *mazëg* "wild buffalo" from *gëzam* (cow).
+- **A tracker evidential.** The Hunkhē loan \**shir-* (follow a scent) became a new auxiliary base, *shir*, "a tracker smelled it". Hirkhē herders have hired Hunkhē trackers for millennia, and a report that came from one needed its own mark, ranked between witnessed and not witnessed.
+
+| 16.1 | Gloss | Translation |
+|---|---|---|
+| *Gëzamanëv shirleh shazhulan shom.* | cow-PL-ACC TRACKED-3PL raider-PL drive.off | Raiders drove off the cattle (the trackers smelled it). |
+| *Lof kati?* | cool NPST-2SG | Are you well? |
+
+**New words.** Farming, now the commonest livelihood, brought words for fields, ditches and granaries, mostly made by compounding: *tilef hev* "irrigated field" ("field water"). From the Hunkhē of Branch 17.2 came *hari*, the smell of the first grass after rain, and *tuzi*, the smell of an abandoned camp. 16.1 lent *dalis* "butterfat", *tumar* "herd", *hezh* "waterhole" and *gizal-* "tease" to 17.2, and *ruzh* "milk" and *tilef* "field" to 17.8. Loans from late Proto-16, older than 16.1's own changes (they still have *x* and the retroflex hiss), reached [[langfam-084n-0920w|Family 8]]'s Branch 8.1: *gézam*, *sáres*, *xábon*, *báxon*, *xorél*. They probably came through the western Hirkhē who became 16.2. The human Branch 8.12, on the uplands at the heartland's edge, took the reversal rule itself from 16.1 speakers.
+
+**Speech and use.**
+- **The secret register and the duels** continue as in the proto-language, judged by elders over a hundred.
+- **Hunkhē at the fire.** Since the Hunkhē of 17.2 and 17.8 learned the *nugël* register, herders warn each other with reversed words that Hunkhē bilinguals also know. The old trick of *narish* for *shiran* fools no one now, and it survives as a joke.
+
+**Words.**
+
+| Proto-16 | 16.1 | Meaning |
+|---|---|---|
+| \**xorel* | *horel* | man |
+| \**xivan* | *hivan* | cross-cousin |
+| \**ruhan* | *ruan* | guest |
+| \**ṣaẓul* | *shazhul* | raider |
+| \**ṣoru* | *shoru* | father's sister |
+| \**hum* | *um* | heart |
+| \**ṣarëẓ* | *sharëzh* | thornbush; thorn fence |
+| \**xev* | *hev* | water |
+| \**xezh* | *hezh* | waterhole |
+| \**ṣoẓ* | *shozh* | salt |
+| \**fuṣ* | *fush* | dust |
+| \**ṣuẓ* | *shuzh* | fire |
+| \**voxar* | *vohar* | sun |
+| \**xalun* | *halun* | the great moon; a month |
+| \**ṣaruk* | *sharuk* | day |
+| \**xabon* | *habon* | wet season |
+| \**baxon* | *bahon* | dry season |
+| \**hurën* | *urën* | dog |
+| \**huf* | *uf* | wind |
+| \**hes-* | *es-* | be |
+| \**hav-* | *av-* | eat |
+| \**ṣom-* | *shom-* | drive (cattle) |
+| \**ṣid* | *shid* | three |
+| \**ṣeẓ* | *shezh* | red |
+
+### Branch 16.2
+
+*About 4.2 million speakers today, centred around 3°S 90°W; thornscrub, with hot desert and some savanna. Proto-16.2 was spoken about 3,000 years ago. Irrigation farmers, specialists and herders, beside the human farmers of [[langfam-084n-0920w|Family 8]].*
+
+16.2 went furthest west, into the thornscrub beside the human farmers of Family 8 and the Hunkhē of Branch 17.4. Its ancestors, the western Hirkhē of late Proto-16, are the likeliest source of the cattle words in Proto-8.1.
+
+**Sound changes** (from `16.2.rules`, in order). After the two Western changes (W1 \**gh* > *g*, W2 \**ts* > *s*):
+1. The central vowel *ë* merged with *e*: \**zurë* > *zure* (blood), \**gëzam* > *gezam* (cow).
+2. *v* became the stop *b*: \**vosar* > *bosar* (grandparent), \**vigal* > *bigal* (friend).
+3. **Echo vowels.** A word or root that ended in an obstruent added a copy of its last vowel: \**kot* > *koto* (stone), \**debot* > *deboto* (goat), \**zav-* > *zaba-* (come). Words ending in *l r m n* were not affected: *bigal*, *dirun*. Family 8 syllables are open, and bilingual speakers released final consonants with a vowel.
+
+Echo vowels spoiled the exact symmetry of reversal: "come" and "go" are now *zaba-* and *baza-*, partners only once the echo vowel is set aside.
+
+**Grammar.** As the article above says, 16.2 lost free word order. Clauses are now subject–object–verb, as in Family 8, and the auxiliary stands right after the subject, which is still "second place", but now always counted from the subject. With fixed order, case agreement on adjectives and possessors standing apart from their nouns was no longer needed, and the cases fell from ten to seven: the perlative merged with the locative, and the comitative with the instrumental. Sibilant harmony broke down in loans from Family 8, which had no harmony to follow. Speakers put the plain genitive *-is* on them, and the plain ending then spread to native words: *ṣaẓulis* "the raider's", not \**ṣaẓuliṣ*.
+
+| 16.2 | Gloss | Translation |
+|---|---|---|
+| *Zir runi gezamebe bigalul tisi.* | I PST-1SG cow-ACC friend-DAT give | I gave the cow to the friend. |
+| *Ṣaẓulan ruxlexe gezamanebe ṣom.* | raider-PL PST.NONWIT-3PL cow-PL-ACC drive.off | Raiders drove off the cattle (we did not see it). |
+
+**New words.** From Family 8 farmers came *senge* "grain beer" (8.1 *séŋe*, with *ng* for *ŋ*), *nolo* "village" (*nólo*) and *gura* "cleared field" (*gúra*). From the Hunkhē of 17.4 came *nasa* "hyena, scavenger" (17.4 *hnas*, with *n* for the snort) and *sel* "the smell of home", used of homesickness. 16.2 lent 17.4 its words for the lion, the owner's mark and the thorn fence.
+
+**Speech and use.**
+- **Reversal in riddles.** With exact reversal gone, the secret register is played by reversing words and then dropping or adding the echo vowel. Outsiders find it nearly impossible.
+- **Duels in two languages.** Word duels at irrigation meetings are fought in 16.2 and in the local Family 8 language by turns, and a duellist who answers a 16.2 line with a reversed Family 8 word wins at once.
+
+**Words.**
+
+| Proto-16 | 16.2 | Meaning |
+|---|---|---|
+| \**bërot* | *beroto* | elder sibling or parallel cousin |
+| \**tonib* | *tonibi* | younger sibling or parallel cousin |
+| \**vosar* | *bosar* | grandparent; any elder |
+| \**vigal* | *bigal* | friend |
+| \**fëk* | *feke* | nose |
+| \**tob* | *tobo* | hand; four |
+| \**keret* | *kerete* | bone |
+| \**tavël* | *tabel* | skin |
+| \**vëlak* | *belaka* | grassland, pasture |
+| \**xev* | *xebe* | water |
+| \**zaz* | *zaza* | sand |
+| \**kot* | *koto* | stone |
+| \**gëmik* | *gemiki* | star |
+| \**ṣaruk* | *ṣaruku* | day |
+| \**velun* | *belun* | year |
+| \**gëzam* | *gezam* | cow; cattle |
+| \**debot* | *deboto* | goat |
+| \**golëv* | *golebe* | cattle pen |
+| \**ruzh* | *ruzhu* | milk |
+| \**dalis* | *dalisi* | butterfat |
+| \**zav-* | *zaba-* | come |
+| \**lëg-* | *lege-* | say |
+| \**nëp-* | *nepe-* | drink |
+| \**ëlod-* | *elodo-* | sing |
+
+### Branch 16.3
+
+*About 3.8 million speakers today, centred around 22°S 64°W; thornscrub and hot desert, with about 330 mm of rain a year. Proto-16.3 was spoken about 2,900 years ago. Nearly all live by specialist work: salt, caravans, guiding and trade. A few still herd.*
+
+16.3 lives in the south, beside the canyon country of the Yappakhkhē ([[langfam-229s-0615w|Family 43]]), whose trade sign language its speakers use every day.
+
+**Sound changes** (from `16.3.rules`, in order). After the Southern change (S1: \**b d g* > *v dh gh* between vowels, so \**gadu* > *gadhu* "foot", \**tabun* > *tavun* "parent"):
+1. *o* and *u* merged as *u*: \**vosar* > *vusar* (grandparent), \**olon* > *ulun* (tree).
+2. **Final devoicing.** Voiced consonants lost their voice at the end of a word or root: \**zav-* > *zaf-* (come), \**vaz-* > *vas-* (go), \**ruv* > *ruf* (rain), \**ruzh* > *rush* (milk), \**togh-* > *tux-* (be born).
+
+Final devoicing broke reversal. "Come" and "go" are *zaf-* and *vas-*, no longer each other's mirror, and most pairs are now partners only by memory. Change 1 also merged \**ṣoẓ* (salt) and \**ṣuẓ* (fire) as *ṣuṣ*.
+
+**Grammar.**
+- **A signed register.** As the article above says, the secret register is now signed. Once spoken reversal stopped working, herders kept their secrets in the canyon trade sign instead. Reversal survives there in sign form: a sign made backwards, with its movement run in the opposite direction, gives the opposite sign.
+- **Signed negation.** The negative \**xoz* has given way to a sign: a flat hand drawn sideways across the body. The sign counts as the first word of the clause, so the auxiliary, still in second place, follows it. A 16.3 clause can be half signed and half spoken.
+- **Accusative and ablative.** Final devoicing turned the accusative \**-ëv* into *-ëf*, the same as the ablative \**-ëf*. The ablative gave way to the old perlative *-ëx* (\**-ëgh*), which now means "from" as well as "along".
+
+| 16.3 | Gloss | Translation |
+|---|---|---|
+| *Gëzamëf runi vighalul tis.* | cow-ACC PST-1SG friend-DAT give | I gave the cow to the friend. |
+| (NOT) *runi zaf.* | (sign) PST-1SG come | I did not come. |
+
+**New words.** Fire was renamed *ṣeṣ* "the red" (from \**ṣeẓ*) after it merged with salt. Words of the salt trade, caravan routes and canyon crossings were coined at home, and many have signs that 16.3 speakers learn together with the words: *ṣuṣ vëlak* "salt pan" ("salt pasture").
+
+**Speech and use.**
+- **Speaking with the hands busy.** In the caravans speech and sign alternate: speech for talk at a distance in the dark, sign for talk at close quarters and in front of strangers.
+- **Elders' judgement.** Word duels are now judged partly on the signs that accompany the lines.
+
+**Words.**
+
+| Proto-16 | 16.3 | Meaning |
+|---|---|---|
+| \**bërot* | *bërut* | elder sibling or parallel cousin |
+| \**tonib* | *tunip* | younger sibling or parallel cousin |
+| \**tabun* | *tavun* | parent |
+| \**vosar* | *vusar* | grandparent; any elder |
+| \**vigal* | *vighal* | friend |
+| \**kabol* | *kavul* | head |
+| \**ozhem* | *uzhem* | ear |
+| \**gadu* | *gadhu* | foot |
+| \**tob* | *tup* | hand; four |
+| \**fazh* | *fash* | breath |
+| \**ruv* | *ruf* | rain |
+| \**zaz* | *zas* | sand |
+| \**ṣoẓ* | *ṣuṣ* | salt |
+| \**xabon* | *xavun* | wet season |
+| \**debot* | *devut* | goat |
+| \**golëv* | *gulëf* | cattle pen |
+| \**ruzh* | *rush* | milk |
+| \**dogar* | *dughar* | millet |
+| \**zav-* | *zaf-* | come |
+| \**vaz-* | *vas-* | go |
+| \**ghot-* | *ghut-* | die |
+| \**togh-* | *tux-* | be born |
+| \**lëg-* | *lëk-* | say |
+| \**xab* | *xap* | wet |
+| \**bax* | *bax* | dry |
+
+### Branch 16.4
+
+*About 3.2 million speakers today, centred around 18°S 84°W; thornscrub and savanna on a long coast. Proto-16.4 was spoken about 2,800 years ago. Specialists (fishers, salt-makers, sea traders), with irrigation and rain-fed farming.*
+
+16.4 is the Hirkhē branch of the sea, and it shares its coast with the Hunkhē of Branch 17.7.
+
+**Sound changes** (from `16.4.rules`, in order). After the two Western changes (W1, W2):
+1. **Retroflex harmony became vowel harmony.** In a word with \**ṣ* or \**ẓ*, the vowels *i e u* became the darker *ɨ ë o*, because the tongue was already drawn back for the curled hiss.
+2. Then \**ṣ ẓ* became plain *s z*. The difference now lives only in the vowels: *sazol* (raider, \**ṣaẓul*) against *dazun* (father, \**dazun*), *sɨd* (three, \**ṣid*) against *tis-* (give).
+3. *d* became *l* between vowels, a change shared with the coastal 16.5: \**gadu* > *galu* (foot).
+4. A final *m* became *n*: \**gëzam* > *gëzan* (cow), \**hum* > *hun* (heart).
+5. The lip fricatives weakened, *f* > *h* and *v* > *w*: \**fëlom* > *hëlon* (sea), \**vosar* > *wosar*. Many 16.4 households are bilingual with the lip-less Hunkhē of 17.7, and the change began in their speech.
+
+Change 4 broke some reversal pairs: \**zhom-* "open" and \**mozh-* "close" are now *zhon-* and *mozh-*.
+
+**Grammar.** Verb-first clauses were the usual way to tell a story, and in them the auxiliary always stood right after the verb. It fused onto the verb as a set of **person endings**: \**tis runi* "I gave" became *tisruni*. Old-style clauses with another word first, and the auxiliary in second place, are still used when something else is stressed.
+
+| 16.4 | Gloss | Translation |
+|---|---|---|
+| *Tisruni gëzanëw wigalul.* | give-PST.1SG cow-ACC friend-DAT | I gave the cow to the friend. |
+| *Gëzanëw runi wigalul tis.* | cow-ACC PST-1SG friend-DAT give | It was the cow I gave the friend. |
+
+**New words.** The sea, \**fëlom*, rarely needed in the proto, is *hëlon*, an everyday word, and 17.7 took it as *helan*. 17.7 also took the case endings *-eh* and *-ak* from 16.4 *-ex* and *-ëg*. Salt is *hil* "the white" (from \**fil*), since *soz* now means fire. From 17.7 came *isan*, the smell of rain and the first storm of the year (17.7 *ĩsã*), which 16.4 fishers watch for.
+
+**Speech and use.**
+- **Reversal at sea.** Fishers reverse their words in sight of other boats. Because vowel harmony survives a reversal (*sazol* reversed is *lozas*, still dark), reversed words still sound like 16.4.
+- **Coolness at sea.** The greeting *Loh kati?* "are you cool?" has a coastal answer, *Hëlonex*, "at sea", meaning "perfectly well".
+
+**Words.**
+
+| Proto-16 | 16.4 | Meaning |
+|---|---|---|
+| \**ṣaẓul* | *sazol* | raider |
+| \**ṣoru* | *soro* | father's sister |
+| \**ṣarëẓ* | *sarëz* | thornbush; thorn fence |
+| \**ṣuẓ* | *soz* | fire |
+| \**fuṣ* | *hos* | dust |
+| \**ṣaruk* | *sarok* | day |
+| \**ṣid* | *sɨd* | three |
+| \**kuraṣ* | *koras* | night |
+| \**gadu* | *galu* | foot |
+| \**dumel* | *dumel* | cloud |
+| \**fëlom* | *hëlon* | sea |
+| \**gëzam* | *gëzan* | cow; cattle |
+| \**ozhem* | *ozhen* | ear |
+| \**hum* | *hun* | heart |
+| \**zhom-* | *zhon-* | open |
+| \**zum-* | *zun-* | sleep |
+| \**vosar* | *wosar* | grandparent; any elder |
+| \**fëk* | *hëk* | nose |
+| \**huf* | *huh* | wind |
+| \**xev* | *xew* | water |
+| \**tilef* | *tileh* | field |
+| \**vëris* | *wëris* | luck |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 16.5 | about 127,000 | 7°S 71°W | desert and thornscrub on the coast, near sea level; specialists | Coastal subgroup, sister of 16.4, sharing *d* > *l*. It kept the retroflex hisses and the lip fricatives. Salt-makers of the shore, whose word for salt is still the proto \**ṣoẓ*. |
+| 16.6 | about 86,000 | 7°N 95°W | thornscrub at about 270 m; specialists | Western group, nearest to 16.2, but split from it before the echo vowels and the fixed word order: it keeps free order with the auxiliary second, and merged *ë* with *a*, not *e*. |
+| 16.7 | about 7,700 | 6°N 50°W | wet coastal savanna at sea level; rain-fed farming | Central group, with 16.1. The only branch that lives wholly by farming. It lost sibilant harmony altogether, and reversal survives only as a children's game. |
+| 16.8 | 733 | 24°S 56°W | hot desert with about 70 mm of rain; foraging | Southern group, sister of 16.3, sharing its lenition (*b d g* > *v dh gh*) but not its final devoicing. Its reversal pairs are therefore still exact, and its secret register, still spoken, is said to be the purest left. It keeps the hidden hand-count in fours. |

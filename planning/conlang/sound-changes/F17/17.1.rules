@@ -1,0 +1,19 @@
+# Branch 17.1 (homeland dry forest): the most conservative branch.
+# Keeps both inhaled consonants, the high hiss, nasal vowels and the prefix chain.
+V = i e a u ĩ ẽ ã ũ
+Vo = i e a u
+Vn = ĩ ẽ ã ũ
+# 1. A glottal stop between vowels is lost; the vowels meet as a long vowel or a diphthong
+' -> 0 / {V}_{V}
+# 2. Voiced stops lose their voice at the end of a root
+d(?=[#-]) => t
+g(?=[#-]) => k
+# 3. t becomes ts before i
+t -> ts / _i
+t -> ts / _ĩ
+# 4. A final ñ is lost and leaves its nasal airflow on the vowel
+{Vo} -> {Vn} / _ñ#
+{Vo} -> {Vn} / _ñ-
+ñ(?=[#-]) => 
+# 5. A final e is raised to i
+e(?=[#-]) => i

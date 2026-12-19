@@ -1,0 +1,19 @@
+# Branch 17.3 (rainforest and dry forest, 11°N 72°W)
+V = i e a u ĩ ẽ ã ũ à è ì ù
+# Western group (shared with 17.4, 17.6)
+# W1. The palatal nasal loses its nasality: ñ becomes y
+ñ -> y
+# W2. ŋ becomes n at the start of a word
+ŋ -> n / #_
+# Branch 17.3 alone
+# 1. h and x before a vowel are lost and leave the vowel breathy (murmured), written with a grave accent;
+#    a breathy vowel cannot also be nasal
+[hx][aã] => à
+[hx][eẽ] => è
+[hx][iĩ] => ì
+[hx][uũ] => ù
+# 2. The voiced stops become implosives, made by drawing the voice box down (air flows inwards)
+d -> ɗ
+g -> ɠ
+# 3. The high hiss spreads: s becomes ś before i
+s(?=[iìĩ]) => ś

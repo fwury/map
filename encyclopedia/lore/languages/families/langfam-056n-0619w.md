@@ -304,3 +304,528 @@ These loans are older than Proto-Family 16 itself, which shows that the Hirkhē 
 - **Branch 17.3** (about 5.3 million, around 11°N 72°W) moved into rainforest. Its smell vocabulary grew further, with dozens of words for rot, flowers and wet bark.
 - **Branch 17.6** (about 3.8 million, around 14°N 90°W) lives among the human farmers of Family 8. Many of its speakers are bilingual, and in their Hunkhē speech the evidential prefixes have become optional, used only for emphasis.
 - **Branch 17.11** (335 speakers, around 4°S 68°W) is the last relic on a dry coast. It keeps the old greeting by smell, now also offered to the human fishers around it, who answer in their own language.
+
+## The branches
+
+Family 17 began to spread about 5,950 years ago. The Hunkhē live no longer than humans, as far as the records show, so the family has changed at an ordinary pace, and its branches have drifted about as far apart as the oldest recorded Indo-European languages, such as Hittite, Sanskrit and Greek: plainly one family to a scholar, but not to their speakers. On a list of about a hundred basic words, branches in the same group share about half their words as regular cognates, and branches in different groups between a third and two-fifths.
+
+One thing does not vary. Every branch is spoken by Hunkhē, and no branch has gained a lip sound or a rounded vowel. The diversity lies elsewhere: in what each branch did with the inhaled consonants (kept them, breathed them out, or turned them into clicks or tones), in the airflow of vowels (nasal harmony in one branch, breathy vowels in another, no nasal vowels at all in a third), in tone, which one branch gained, and in grammar. The old verb-first prefix chain survives intact only in the homeland. Elsewhere it has broken into a second-place cluster, fused into mutations of the root's first consonant, worn down to single consonants, or come apart into free particles. Most branches keep the active–stative split in some form, two have lost it, and one has added an agent ending. One sorts all its nouns by smell.
+
+**Subgrouping.** Three groups left the homeland, each marked by changes all its members share. The homeland branch, 17.1, is not part of any of them.
+
+- **Western** (17.3, 17.4, 17.6): \**ñ* became *y*, and \**ŋ* became *n* at the start of a word.
+- **Southern** (17.2, 17.7, 17.9, 17.11): the inhaled hiss \**ŝ* was breathed out as *s*, and \**x* became *h*.
+- **Eastern** (17.5, 17.8, 17.10): \**d* became *r* between vowels, and \**h* was lost between vowels.
+
+Dates are approximate, in years before the present.
+
+```
+Proto-17 (about 5,950 years ago; 6°N 62°W)
+├── 17.1 Homeland (Proto-17.1 about 3,200 years ago)
+├── Western (split about 5,300)
+│   ├── 17.3 (about 4,300)
+│   └── Far Western (about 4,800)
+│       ├── 17.4 (about 4,000)
+│       └── 17.6 (about 3,800)
+├── Southern (split about 5,200)
+│   ├── 17.2 (about 3,400), with 17.11
+│   └── Southwestern (about 4,500)
+│       ├── 17.7 (about 3,600)
+│       └── 17.9
+└── Eastern (split about 5,000)
+    ├── 17.8 (about 3,900)
+    └── 17.5 (about 3,700), with 17.10
+```
+
+The branch forms below are reconstructed for each branch's proto-language. They were derived by applying each branch's ordered sound changes to the family's proto-vocabulary (files in `planning/conlang/sound-changes/F17/`).
+
+### Comparing the branches
+
+Tones in 17.6 are written as in Family 8, with a digit after the vowel: ³ high, ² mid, ¹ low. In 17.3 a grave accent marks a breathy (murmured) vowel; in 17.8 *c* is a dental click, as in Zulu spelling. A dagger (†) marks a word the branch replaced in everyday use; the replacement is given in the branch's section.
+
+| Meaning | Proto-17 | 17.1 | 17.2 | 17.3 | 17.4 | 17.5 | 17.6 | 17.7 | 17.8 |
+|---|---|---|---|---|---|---|---|---|---|
+| person | \**dasi* | *dasi* | *dazi* | *ɗaśi* | *das* | *dasi* | *ta¹si²* | *dasi* | *tesi* |
+| mother | \**nãna* | *nãna* | *nanë* | *nãna* | *nãn* | *nna* | *nã²na²* | *nãnã* | *nãna* |
+| child | \**ruñ* | *rũ* | *ruñ* | *ruy* | *rəy* | *ruñ* | *ru²y* | *luñ* | *ruñ* |
+| muzzle, nose | \**hnuk* | *hnuk* | *hnuk* | *hnuk* | *hnək* | *hnuk* | *nu²k* | *hnu'* | *hnuk* |
+| ear | \**seka* | *seka* | *sekë* | *seka* | *sek* | *ska* | *se²ka²* | *seka* | *seka* |
+| eye | \**diñ* | *dĩ* | *diñ* | *ɗiy* | *diy* | *diñ* | *ti¹y* | *diñ* | *tiñ* |
+| hand | \**tiñ* | *tsĩ* | *tiñ* | *tiy* | *tiy* | *tiñ* | *ti²y* | *tiñ* | *tiñ* |
+| foot | \**kaŝi* | *kaŝi* | *kazi* | *kaŝi* | *kaś* | *kaŝi* | *ka²si³* | *kasi* | *kaci* |
+| blood | \**rĩha* | *rĩha* | *rihë* | *rĩà* | *rĩh* | *rĩa* | *rĩ²ha²* | *lĩhã* | *rĩa* |
+| heart | \**dũr* | *dũr* | *dur* | *ɗũr* | *də̃r* | *dũr* | *tũ¹r* | *nũl* | *tũr* |
+| tree | \**ŋira* | *ŋira* | *ŋirë* | *nira* | *nir* | *ŋra* | *ni²ra²* | *ŋila* | *ŋira* |
+| water | \**'adi* | *'adi* | *adi* | *'aɗi* | *'ad* | *'ari* | *a²ti¹* | *'adi* | *'eri* |
+| rain | \**ŝaga* | *ŝaga* | *sagë* | *ŝaɠa* | *śag* | *ŝaga* | *sa³ka¹* | *saga* | *caka* |
+| sky | \**hiyã* | *hiyã* | *hiyan* | *ìyã* | *hiy* | *hyã* | *hi²yã²* | *hĩñã* | *hiyã* |
+| great moon | \**gĩri* | *gĩri* | *giri* | *ɠĩri* | *gĩr* | *gri* | *kĩ¹ri²* | *ŋĩlĩ* | *kĩri* |
+| fire | \**ture* | *turi* | *turë* | *ture* | *tər* | *tri* | *tu²re²* | *tule* | *ture* |
+| stone | \**gãka* | *gãka* | *gakë* | *ɠãka* | *gãk* | *gãka* | *kã¹ka²* | *ŋãkã* | *kãka* |
+| goat | \**teka* | *teka* | *tekë* | *teka* | *tek* | *tika* | *te²ka²* | *teka* | *teka* |
+| ghost | \**hnagi* | *hnagi* | *hnagi* | *hnaɠi* | *hnag* | *hnagi* | *na²ki¹* † | *hnagi* | *hneki* |
+| sniff | \**ĥas-* | *ĥas-* | *has-* | *ĥas-* | *ĥas-* | *ĥas* | *ha³s-* | *ĥah-* | *ĥas-* |
+| drink | \**ŝut-* | *ŝut-* | *sut-* | *ŝut-* | *śət-* | *ŝut* | *su³t-* | *su'-* | *cut-* |
+| two | \**ras* | *ras* | *ras* | *ras* | *ras* | *ras* | *ra²s* | *lah* | *ras* |
+| five | \**hirã* | *hirã* | *hiran* | *ìrã* | *hir* | *hrã* | *hi²rã²* | *hĩlã* | *hirã* |
+
+† 17.6 *na²ki¹* survives only for the smell of a grave; the everyday word for a ghost is the Family 8 loan (see *Branch 17.6*).
+
+On a longer list of basic meanings the branches differ more than this table suggests: about half of each branch's basic words have been replaced by coinages or loans, and different words in each branch.
+
+The main regular correspondences:
+
+| Proto | 17.1 | 17.2 | 17.3 | 17.4 | 17.5 | 17.6 | 17.7 | 17.8 |
+|---|---|---|---|---|---|---|---|---|
+| \**ŝ* (inhaled hiss) | ŝ | s; z between vowels | ŝ | ś | ŝ | s, high tone after | s | c (click); nc before a nasal vowel |
+| \**ĥ* (sniff) | ĥ | h; ĥ only in the evidential *ĥa-* | ĥ | ĥ | ĥ | h, high tone after | ĥ | ĥ |
+| \**d g* | d g; t k at the end of a root | d g | ɗ ɠ (implosive) | d g | g; d, r between vowels | t k, low tone after | d g; n ŋ in nasal roots | t k; r between vowels |
+| \**x* | x | h | breathy vowel | k | x | x | h | x |
+| \**h* before a vowel | h | h | breathy vowel | h | h; lost between vowels | h | h | h; lost between vowels |
+| \**'* between vowels | long vowel | lost | ' | ' | ejective after syncope | high tone | ' | ' |
+| \**ñ* | ñ; final: nasal vowel | ñ | y | y | ñ | y | ñ | ñ |
+| \**ŋ* at the start | ŋ | ŋ | n | n | ŋ | n | ŋ | ŋ |
+| nasal vowels | kept | lost; final *-ã* > *-an* | kept; lost when breathy | kept | kept | kept | spread over the root | kept |
+| oral vowels | final *e* > *i* | final *a e* > *ë* | breathy vowels added | *u* > *ə*; final vowels lost | *e* > *i*; first vowel often lost | three tones | nasalized near a nasal vowel | *a* > *e* before *i* |
+| final stops | *d g* > *t k* | kept | kept | kept | kept | kept | ' | kept |
+
+### Branch 17.1
+
+*About 15.7 million speakers today, centred around 6°N 62°W, in the homeland: tropical dry forest opening onto savanna. Proto-17.1 was spoken about 3,200 years ago. Farmers of grain and tubers in forest clearings, with goats.*
+
+The branch that stayed home is the most conservative in the family. Scholars rebuild much of Proto-17 from it. It keeps both inhaled consonants, the high hiss *ś*, the nasal vowels and the full set of smell words, and its grammar still runs verb–subject–object with the whole prefix chain.
+
+**Sound changes** (from `17.1.rules`, in order):
+1. A glottal stop between vowels was lost, and the vowels met as a long vowel or a diphthong: \**xi'i* > *xii* (fur), \**ka'i* > *kai* (clearing).
+2. Voiced stops lost their voice at the end of a root: \**hnagud* > *hnagut* (tomb), \**rad-* > *rat-* (fall).
+3. *t* became *ts* before *i*: \**tise* > *tsisi* (grain), \**kiti* > *kitsi* (bird).
+4. A final *ñ* was lost and left its nasal airflow on the vowel: \**ruñ* > *rũ* (child), \**tiñ* > *tsĩ* (hand).
+5. A final *e* was raised to *i*: \**ture* > *turi* (fire). This also struck the agent prefixes, so \**ne-* (I, acting) is now *ni-*.
+
+**Grammar.** Change 5 kept the active–stative contrast alive by accident: agent prefixes now have *i* (*ni-*, *ñi-*, *si-*), patient prefixes *u* (*nu-*, *ñu-*, *su-*), and Hunkhē grammarians still teach them as "the sniffing *i*" and "the smelling *u*". The one real change is a **sixth evidential**. The verb \**ŝir-* (follow a scent) became a prefix, *ŝir-*, "I followed its trail". It ranks below sight, because a trail is old, and above hearing. The tracking kingdoms of the dry forest made it necessary: a king chosen by tests of tracking had to be able to say, in court, exactly how a thing was known, and "I smelled the trail" is a different claim from "I smelled it happen".
+
+| 17.1 | Gloss | Translation |
+|---|---|---|
+| *Ŝirtagas hnasi teka.* | TRAILED-PST-eat scavenger goat | A scavenger ate the goat (I followed its trail). |
+| *Tanurat tsi ilu.* | PST-1.PAT-fall in river | I fell in the river. |
+
+**New words.** The land did not change, so new words are few. The tracker-kings gave the branch *ŝirdasi* "tracker, judge" ("trail-person") and a set of court words built on the evidentials. From the Hirkhē of [[langfam-022s-0566w|Family 16]] to the south came *kes* "owner's mark", from Hirkhē \**kezh* (brand), which the Hunkhē use for the scent-mark on a granary door, and *dagar* "millet", from \**dogar*, with the rounded *o* replaced by *a* as in the oldest loans.
+
+**Speech and use.**
+- **Old manners kept.** The greeting by smell (*Suseli*, "you smell of home") and the approach from downwind are kept exactly, and other branches regard 17.1 manners as the standard.
+- **Testimony.** In a 17.1 court a witness who says *ŝir-* where they should have said *ĥa-*, or the reverse, is corrected by the tracker-judge before the case goes on.
+
+**Words.**
+
+| Proto-17 | 17.1 | Meaning |
+|---|---|---|
+| \**dasi* | *dasi* | person |
+| \**kise* | *kisi* | father's sister |
+| \**ruñ* | *rũ* | child |
+| \**diñ* | *dĩ* | eye |
+| \**tiñ* | *tsĩ* | hand |
+| \**xi'i* | *xii* | fur |
+| \**kiti* | *kitsi* | bird |
+| \**ka'i* | *kai* | field, clearing |
+| \**tise* | *tsisi* | grain |
+| \**ture* | *turi* | fire |
+| \**ŝire* | *ŝiri* | the small moon |
+| \**ya'e* | *yai* | day |
+| \**hnagud* | *hnagut* | tomb |
+| \**ŋise* | *ŋisi* | luck |
+| \**hiñ-* | *hĩ-* | smell, give off a smell |
+| \**rad-* | *rat-* | fall |
+| \**ŝir-* | *ŝir-* | follow a scent |
+| \**tiŋe* | *tsiŋi* | three |
+| \**tiñras* | *tsiñras* | ten |
+| \**du'e* | *dui* | smell of anger |
+| \**kiŝe* | *kiŝi* | smell of fear |
+| \**hnag* | *hnak* | smell of old blood, decay |
+
+### Branch 17.2
+
+*About 6.3 million speakers today, centred around 3°S 71°W; tropical dry forest and savanna, with thornscrub at the dry edge. Proto-17.2 was spoken about 3,400 years ago. Farmers, with some cattle herders and a little irrigation.*
+
+17.2 lives in the savanna beside the Hirkhē of [[langfam-022s-0566w|Family 16]] (Branch 16.1) and the human farmers of [[langfam-084n-0920w|Family 8]] (Branch 8.1). It has been bilingual with Hirkhē for three thousand years, and it sounds and works the most like Hirkhē of all the branches.
+
+**Sound changes** (from `17.2.rules`, in order). After the two Southern changes (S1 \**ŝ* > *s*, S2 \**x* > *h*):
+1. *s* was voiced to *z* between vowels, giving the branch the Hirkhē *z*: \**dasi* > *dazi* (person), \**kaŝi* > *kazi* (foot).
+2. The sniff \**ĥ* became plain *h* everywhere except in the smell evidential *ĥa-*: \**ĥires* > *hires* (smell of a stranger), but *ĥa-* stays.
+3. A final *a* or *e* after the stressed syllable became the central vowel *ë*, as in Hirkhē: \**teka* > *tekë* (goat), \**kise* > *kizë*.
+4. The glottal stop was lost: \**'adi* > *adi* (water), \**ra'an* > *raan*.
+5. Nasal vowels lost their nasal airflow; at the end of a word they left an *n*: \**hilã* > *hilan* (spouse), \**ŝũ* > *sun* (pot), \**rĩha* > *rihë* (blood).
+
+Early forms from before changes 1 and 3 passed into Proto-8.1 as *ísa* (smell of rain) and *túsi* (smell of an abandoned place), from \**ĩsa*, \**tuŝi*.
+
+**Grammar.** The prefix chain broke away from the verb. A Hirkhē clause has a small auxiliary in second place, carrying tense and person. A Hunkhē verb began with evidential, tense and person prefixes, which carry much the same things. Bilingual speakers came to treat the Hunkhē prefixes as their own kind of auxiliary: the chain came loose from the root and settled after the first word or phrase of the clause, wherever the verb stood. Word order became free, with the topic first. The active–stative split survives inside the cluster (*tane* "I, acting", *tanu* "I, undergoing"), and the root itself stands as a separate word.
+
+| 17.2 | Gloss | Translation |
+|---|---|---|
+| *Hnazi ĥata gas tekë.* | scavenger SMELLED.PST eat goat | The scavenger ate the goat (I smell it). |
+| *Ke ilu tane ya.* | to river PST.1.AGT go | To the river I went. |
+
+**New words.** Savanna herding brought Hirkhē words, from Branch 16.1, adapted to a mouth with no lips: *dalis* "butterfat" (\**dalis*), *tunar* "herd" (\**tumar*, with *n* for *m*), *hez* "waterhole" (16.1 *hezh*), and *gizal-* "tease" (\**gizal-*). The loans went the other way too: 16.1 took *hari* (the smell of the first grass) and *tuzi* (the smell of an abandoned camp).
+
+**Speech and use.**
+- **Reversal for teasing.** From the Hirkhē, 17.2 speakers took the game of saying a word backwards, but only for teasing, never for opposites. Reversing a friend's name is affectionate (*Dazi* becomes *Izad*), and a reversed greeting, *Ilesus* for *Suseli*, means "you smell of home, you rogue".
+- **The last sniff.** With \**ĥ* gone from every other word, the sniff at the start of *ĥa-* is now heard only as the sign of smell-witness. Saying it falsely is still perjury.
+
+**Words.**
+
+| Proto-17 | 17.2 | Meaning |
+|---|---|---|
+| \**dasi* | *dazi* | person |
+| \**nisu* | *nizu* | younger sibling |
+| \**kise* | *kizë* | father's sister |
+| \**hilã* | *hilan* | spouse |
+| \**sihã* | *sihan* | forest |
+| \**seyã* | *seyan* | god |
+| \**ŝũ* | *sun* | pot |
+| \**ĩsa* | *izë* | smell of rain on dry ground |
+| \**tuŝi* | *tuzi* | dry, empty smell |
+| \**ŝaga* | *sagë* | rain |
+| \**ŝire* | *sirë* | the small moon |
+| \**xaya* | *hayë* | wind |
+| \**xi'i* | *hii* | fur |
+| \**hnasi* | *hnazi* | scavenger |
+| \**teka* | *tekë* | goat |
+| \**ĥires* | *hires* | smell of a stranger |
+| \**ra'an* | *raan* | musky smell of health |
+| \**hirã* | *hiran* | five |
+| \**gesã* | *gezan* | cattle |
+| \**ŝut-* | *sut-* | drink |
+| \**ĥaga-* | *haga-* | hunt |
+| \**ya'a* | *yaë* | light, pale |
+
+### Branch 17.3
+
+*About 5.3 million speakers today, centred around 11°N 72°W; tropical dry forest and rainforest in nearly equal parts. Proto-17.3 was spoken about 4,300 years ago. Farmers in clearings, with forest specialists: gatherers of honey, resin and bark.*
+
+17.3 went north and west into the rainforest, where smells are dense, wet and many. Its smell vocabulary grew further, and its grammar was rebuilt around it.
+
+**Sound changes** (from `17.3.rules`, in order). After the two Western changes (W1 \**ñ* > *y*, W2 initial \**ŋ* > *n*):
+1. *h* and *x* before a vowel were lost and left the vowel breathy, spoken with a murmur, written with a grave accent. A breathy vowel cannot also be nasal: \**hiri* > *ìri* (tuber), \**hilã* > *ìlã* (spouse), \**sihã* > *śià* (forest). The language now has three airflows for its vowels: oral, nasal and breathy.
+2. The voiced stops became implosives, made by pulling the voice box down so that air flows inwards for a moment: \**dasi* > *ɗaśi*, \**gura* > *ɠura* (bone). The family's taste for the in-breath reached its stops.
+3. The high hiss spread: *s* became *ś* before *i*: \**sisi* > *śiśi* (snake), \**hnasi* > *hnaśi* (scavenger).
+
+**Grammar.** 17.3 has **smell classes**: every noun belongs to one of seven classes named after a smell, and carries its prefix. The classes began as smell words used before nouns to say what kind of thing was meant, "sweet bird" or "smoky pot", and wore down to their first syllable:
+
+| Prefix | From | Class |
+|---|---|---|
+| *se-* | *seli* (kin) | people, kin, dogs, the home |
+| *hna-* | *hnaɠ* (decay) | the dead, ghosts, tombs, carrion, fungi |
+| *ye-* | *yeɠu* (sweet) | fruit, flowers, bees, birds |
+| *ɗẽ-* | *ɗẽs* (smoke) | fire, cooked food, pots, hearths |
+| *ɠã-* | *ɠãk* (stone) | stones, metal, water, tools |
+| *sũ-* | *sũla* (sharp) | ants, snakes, sap, medicine |
+| *tu-* | *tuŝi* (dry) | grain, bone, dry wood, empty places |
+
+The proto had no prefix for a third-person subject, and the class prefixes filled that gap: the verb takes the class of its subject.
+
+| 17.3 | Gloss | Translation |
+|---|---|---|
+| *Kitasũɠas sũśiśi yekiti.* | SEEN-PST-SHARP-eat SHARP-snake SWEET-bird | The snake ate the bird (I saw it). |
+| *Ĥaseśirũ seruy.* | SMELLED-KIN-live KIN-child | The child is alive (I can smell it). |
+
+**New words.** The forest gave dozens of new smell words, coined inside the branch with no proto source: *ɠiluɗ* (wet bark after rain), *hnaɗẽ* (a log rotting from inside), *yeŝeli* (a flower that opens at night) and *àɗi* (the smell of a river in flood). Many forest nouns were made by putting a class prefix on an old root: *hnanira* "rotting tree", *yeìri* "sweet tuber", *sũ'aɗi* "medicine" (sharp water).
+
+**Speech and use.**
+- **Hunting speech.** Because *s* became the high hiss before *i*, many words are half-silent to humans: they hear *ɗaśi* (person) as *ɗa-i*. 17.3 hunters use the effect deliberately, and a "hissed" way of speaking with every *s* turned into *ś* is the hunters' register.
+- **Misclassing.** Putting a person in the wrong class is the commonest insult: calling someone *hna-* (decay class) wishes them dead.
+
+**Words.**
+
+| Proto-17 | 17.3 | Meaning |
+|---|---|---|
+| \**hilã* | *ìlã* | spouse |
+| \**hiri* | *ìri* | tuber |
+| \**hãri* | *àri* | smell of new growth |
+| \**xaya* | *àya* | wind |
+| \**sihã* | *śià* | forest |
+| \**rĩha* | *rĩà* | blood |
+| \**dasi* | *ɗaśi* | person |
+| \**sisi* | *śiśi* | snake |
+| \**hnasi* | *hnaśi* | scavenger |
+| \**gura* | *ɠura* | bone |
+| \**ditaŋ* | *ɗitaŋ* | granary |
+| \**ŋise* | *nise* | luck |
+| \**ñal* | *yal* | smell of a lie |
+| \**dẽs* | *ɗẽs* | smoky smell |
+| \**gãk* | *ɠãk* | stony smell |
+| \**yegu* | *yeɠu* | sweet heavy smell |
+| \**hnag* | *hnaɠ* | smell of old blood, decay |
+| \**seli* | *seli* | smell of kin and home |
+| \**sũla* | *sũla* | sharp smell |
+| \**tuŝi* | *tuŝi* | dry, empty smell |
+| \**hut-* | *ùt-* | take |
+| \**ŋun-* | *nun-* | sleep |
+
+### Branch 17.4
+
+*About 4.4 million speakers today, centred around 0° 84°W; dry forest and savanna, with thornscrub. Proto-17.4 was spoken about 4,000 years ago. Farmers, with herders and specialist workers.*
+
+17.4 is the branch of short words. Nearly every root has one syllable, and the person of a verb's subject is shown by changing the root's first consonant, much as Welsh changes *cath* (cat) to *fy nghath* (my cat).
+
+**Sound changes** (from `17.4.rules`, in order). After the two Western changes (W1, W2):
+1. The agent prefixes \**ne-* (I) and \**se-* (you) lost their vowel, the only unstressed vowel standing right before the stressed root, and fused with the root's first consonant. After \**ne-*, stops became nasals (*t d* > *n*, *k g* > *ŋ*) and *s* became the snort *hn*: the **nasal mutation**. After \**se-*, consonants softened (*t* > *d*, *k* > *g*, *d* > *r*, *g* > *y*, *s* > *h*): the **soft mutation**.
+2. The final vowel of a word of two or more syllables was lost: \**teka* > *tek* (goat), \**sana* > *san* (sun), \**kiri-* > *kir-* (come).
+3. *x* hardened to *k*, and the inhaled hiss was breathed out as the high hiss: \**xaya* > *kay* (wind), \**ŝaga* > *śag* (rain).
+4. The unrounded *u* [ɯ] became *ə*: \**gura* > *gər* (bone), \**dũr* > *də̃r* (heart).
+
+**Grammar.** The agent is now marked by mutation, the patient still by a prefix, so the active–stative split survives in a new form. The patient prefixes kept their vowel because they are also the possessive prefixes on nouns, heard constantly and never fused. Word order stays verb–subject–object.
+
+| 17.4 | Gloss | Translation |
+|---|---|---|
+| *Taŋas tek.* / *Tayas tek.* / *Tagas hnas tek.* | PST-eat(1.AGT) goat / PST-eat(2.AGT) goat / PST-eat scavenger goat | I ate the goat. / You ate the goat. / A scavenger ate the goat. |
+| *Tanərad ti il.* | PST-1.PAT-fall in river | I fell in the river. |
+
+**New words.** 17.4 borders Branch 16.2 of the Hirkhē, whose herders taught it cattle-keeping. Loans came through the forms of 16.2: *gasər* "lion" (16.2 *gazur*, with *s* for *z*), *keś* "owner's mark" (16.2 *kezhe*), *śares* "thorn fence" (16.2 *ṣareẓe*). 16.2 in turn took *nasa* "hyena, scavenger" and *sel* "the smell of home".
+
+**Speech and use.**
+- **Modest speech.** Using the nasal mutation of oneself before elders sounds pushy. Juniors speak of themselves in the unmutated third person: *Tagas* "(this one) ate".
+- **Hirkhē puns.** Hirkhē reversal and 17.4 mutation meet in a bilingual pun game: a Hirkhē word reversed, then mutated, must still mean something in 17.4.
+
+**Words.**
+
+| Proto-17 | 17.4 | Meaning |
+|---|---|---|
+| \**teka* | *tek* | goat |
+| \**sana* | *san* | sun |
+| \**laka* | *lak* | tongue |
+| \**gura* | *gər* | bone |
+| \**ŋira* | *nir* | tree |
+| \**ŋula* | *nəl* | cloud |
+| \**'adi* | *'ad* | water |
+| \**hilã* | *hil* | spouse |
+| \**sihã* | *sih* | forest |
+| \**ruñ* | *rəy* | child |
+| \**xaya* | *kay* | wind |
+| \**ŝaga* | *śag* | rain |
+| \**tuŝa* | *təś* | dry season |
+| \**hnura* | *hnər* | earth |
+| \**yeguri* | *yegər* | bee |
+| \**kiri-* | *kir-* | come |
+| \**ŋari-* | *nar-* | know |
+| \**luk-* | *lək-* | carry |
+| \**ŝut-* | *śət-* | drink |
+| \**dũr* | *də̃r* | heart |
+| \**ŋise* | *nis* | luck |
+
+### Branch 17.5
+
+*About 4.1 million speakers today, centred around 4°S 48°W; wet dry forest of the eastern uplands, with about 2,100 mm of rain a year, at nearly 500 m. Proto-17.5 was spoken about 3,700 years ago. Farmers.*
+
+17.5 lives beside the human farmers of [[langfam-461n-0234e|Family 1]]'s Branch 1.4. Those are the "Hunkhē relics to the north" that 1.4 speakers know, and the two languages have converged: 17.5 has three vowels and clusters at the start of words, as 1.4 does, and it marks every subject alike.
+
+**Sound changes** (from `17.5.rules`, in order). After the two Eastern changes (E1 \**d* > *r* between vowels, E2 \**h* lost between vowels):
+1. *e* merged with *i*, leaving three vowels, *i a u*, as in 1.4: \**teka* > *tika* (goat), \**tẽku* > *tĩku*.
+2. The unstressed person prefixes lost their vowels: \**ne-*, \**nu-* > *n-*; \**se-*, \**su-* > *s-*.
+3. The first vowel of a root was lost where a good cluster resulted: before *r l n y* or a glottal stop, and between *s* and *t* or *k*, as in 1.4's own syncope. \**gari* > *gri*, \**seka* > *ska* (ear), \**sadu* > *saru* > *sru* (matriline). A glottal stop left after a consonant fused with it into an **ejective**, a consonant spoken with a click of the closed throat: \**ka'i* > *k'i* (clearing), \**xi'i* > *x'i* (fur), \**ya'e* > *y'i* (day).
+4. The prefixes fused to the root.
+
+**Grammar.** Change 2 erased the vowels that told agent from patient, so \**ta-ne-gas* (I ate) and \**ta-nu-rad* (I fell) both begin *tan-*. The active–stative system collapsed into a **nominative** one: one prefix for any subject, as in 1.4. Objects are now free pronouns after the subject. Verb first, as before.
+
+| 17.5 | Gloss | Translation |
+|---|---|---|
+| *Tangas tika.* | PST-1-eat goat | I ate the goat. |
+| *Tanrad ti ilu.* | PST-1-fall in river | I fell in the river. |
+| *Tastak ni.* | PST-2-see I | You saw me. |
+
+**New words.** Syncope merged *gari* (elder sibling) with *gĩri* (moon) as *gri*, and the kin term was replaced by *kra* from 1.4 \**kra* (elder sibling). From 1.4 also came *ila* "a human" (1.4 \**ila*, person), and *kadra* "human man" (1.4 \**qadra*).
+
+**Speech and use.**
+- **Talking across the lip line.** 1.4 speakers in the north speak to 17.5 neighbours with *p b m* said as *h ɦ n*; 17.5 speakers answer in 1.4 with the same habit. Bilingual villages use a mixed speech that neither side's elders approve of.
+- **Ejectives for emphasis.** Dropping the ejective (*ki* for *k'i*) sounds childish; doubling its catch is the way to insist.
+
+**Words.**
+
+| Proto-17 | 17.5 | Meaning |
+|---|---|---|
+| \**nãna* | *nna* | mother |
+| \**tata* | *tata* | father |
+| \**gari* | *gri* † | elder sibling |
+| \**sadu* | *sru* | matriline, family |
+| \**seka* | *ska* | ear |
+| \**sana* | *sna* | sun |
+| \**hãri* | *hri* | smell of new growth |
+| \**xi'i* | *x'i* | fur |
+| \**ka'i* | *k'i* | field, clearing |
+| \**ya'e* | *y'i* | day |
+| \**ra'an* | *r'an* | musky smell of health |
+| \**du'e* | *d'i* | smell of anger |
+| \**tẽku* | *tĩku* | termite mound |
+| \**dẽsa* | *dĩsa* | smoke |
+| \**ture* | *tri* | fire |
+| \**gĩri* | *gri* | the great moon; a month |
+| \**teka* | *tika* | goat |
+| \**'adi* | *'ari* | water |
+| \**sel-* | *sil* | scent-mark |
+| \**rek-* | *rik* | give |
+| \**tuli* | *tli* | six |
+
+### Branch 17.6
+
+*About 3.8 million speakers today, centred around 14°N 90°W; savanna and dry forest. Proto-17.6 was spoken about 3,800 years ago. Farmers, with some irrigation, living among the human farmers of [[langfam-084n-0920w|Family 8]].*
+
+17.6 has lived for millennia among the human farmers of Family 8, near their homeland, and beside Branch 26.2 of the Nukhkhē. Most of its speakers are bilingual, and it is the branch that humans find easiest to learn: it has no inhaled consonants, no high hiss, and it has tone.
+
+**Sound changes** (from `17.6.rules`, in order). After the two Western changes (W1, W2):
+1. The inhaled consonants were breathed out, \**ĥ* > *h* and \**ŝ* > *s*, and left a **high tone** on the vowel after them: \**ĥas-* > *ha³s-* (sniff), \**ŝaga* > *sa³ka¹* (rain).
+2. A glottal stop after a vowel was lost, also leaving a high tone: \**ka'i* > *ka³i²* (clearing).
+3. The voiced stops lost their voice and left a **low tone**: \**dasi* > *ta¹si²* (person), \**gura* > *ku¹ra²* (bone).
+4. Every other vowel has mid tone.
+5. The high hiss merged with *s*, and the snort *hn* with *n*: \**hnasi* > *na²si²*.
+
+So *ti¹y* (eye, from \**diñ*) and *ti²y* (hand, from \**tiñ*) now differ by tone alone. Tone came from inside the language, but it took hold because the neighbours have it: Family 8 has three tones, and Branch 26.2 turned its ejectives into high tone. The tonal area of the north is shared by three families.
+
+**Grammar.** The prefixes came loose and became separate words, and 17.6 is now nearly **isolating**: words do not change their form. The order is subject–verb–object. Bilingual speakers put the subject first, as in their Family 8 speech, but kept the Hunkhē verb before its object. Person is shown by free pronouns, and the active–stative split is gone. As noted under *In the daughters* above, the evidentials have become optional particles, used for emphasis.
+
+| 17.6 | Gloss | Translation |
+|---|---|---|
+| *Na²si² ta² ka¹s te²ka².* | scavenger PST eat goat | A scavenger ate the goat. |
+| *Ha³ na²si² ta² ka¹s te²ka².* | SMELLED scavenger PST eat goat | A scavenger ate the goat, I smell it! |
+| *Ne² ta² ya² ke² i²lu².* | I PST go to river | I went to the river. |
+
+**New words.** From Family 8 came farm and village words, taken with their tones: *se²ŋe¹* "grain beer" (Proto-8 \**se²ŋe¹*), *ŋo²lo²* "village" (\**ŋo²lo²*), and *ta²no¹* "ghost", from Family 8 \**ɗa²mo¹*, with *n* for the lip sound *m*: in mixed villages the dead most talked about were human ones. The old *na²ki¹* now names only the smell of a grave. The loans went the other way too: the human Branch 8.10 took four 17.6 smell words to split its smelled demonstrative: *se²li²* (of kin), *hi³re²s* (of a stranger), *na²k* (of rot) and *tẽ¹s* (of smoke).
+
+**Speech and use.**
+- **Evidentials as exclamations.** *Ha³!* "I smell it!" is said alone to mean "I am certain", much as an English speaker says "I'm telling you".
+- **Mixed households.** Hunkhē and human children grow up together, and 17.6 speakers avoid the high hiss *ś* altogether in company, as a courtesy. The rule against whispering past humans has become a rule of the grammar.
+
+**Words.**
+
+| Proto-17 | 17.6 | Meaning |
+|---|---|---|
+| \**dasi* | *ta¹si²* | person |
+| \**ŝeyu* | *se³yu²* | mother's brother |
+| \**ŋaya* | *na²ya²* | grandmother |
+| \**kaŝi* | *ka²si³* | foot |
+| \**'adi* | *a²ti¹* | water |
+| \**ŝaga* | *sa³ka¹* | rain |
+| \**tuŝa* | *tu²sa³* | dry season |
+| \**ka'i* | *ka³i²* | field, clearing |
+| \**ya'e* | *ya³e²* | day |
+| \**gura* | *ku¹ra²* | bone |
+| \**gĩri* | *kĩ¹ri²* | the great moon; a month |
+| \**dẽsa* | *tẽ¹sa²* | smoke |
+| \**hnasi* | *na²si²* | scavenger |
+| \**yeguri* | *ye²ku¹ri²* | bee |
+| \**ditaŋ* | *ti¹ta²ŋ* | granary |
+| \**ĥas-* | *ha³s-* | sniff |
+| \**ŝir-* | *si³r-* | follow a scent |
+| \**gas-* | *ka¹s-* | eat |
+| \**seŋga* | *se²ŋka¹* | hundred |
+| \**ĥires* | *hi³re²s* | smell of a stranger |
+| \**du'e* | *tu³e²* | smell of anger |
+
+### Branch 17.7
+
+*About 1.2 million speakers today, centred around 16°S 83°W; dry forest, savanna and thornscrub, with a long coast. Proto-17.7 was spoken about 3,600 years ago. Farmers, with irrigation and coastal livelihoods: fishing and salt.*
+
+17.7 reached the southwestern sea, the first Hunkhē to do so, and lives beside the coastal Hirkhē of Branch 16.4.
+
+**Sound changes** (from `17.7.rules`, in order). After the two Southern changes (S1, S2):
+1. **Nasal harmony.** A nasal vowel makes the whole root nasal: every vowel in it becomes nasal, and *d g y* become *n ŋ ñ*. Voiceless consonants let the nasality pass. \**gĩri* > *ŋĩlĩ* (moon), \**dẽsa* > *nẽsã* (smoke), \**hiyã* > *hĩñã* (sky). Roots with no nasal vowel stay wholly oral, so the language is split into nasal and oral words, as Guaraní is on Earth.
+2. Final stops became a glottal stop: \**hnuk* > *hnu'* (muzzle), \**gãt* > *ŋã'* (tooth).
+3. A final *s* became *h*: \**ras* > *lah* (two), \**gas-* > *gah-* (eat).
+4. *r* merged with *l*: \**ture* > *tule* (fire).
+
+**Grammar.** 17.7 gained **case endings**. The preposition \**da* (with) came after the noun, then fused to it as an agent ending *-da*, used when both subject and object are third persons: "eaten with the scavenger" became "eaten by the scavenger". In nasal words it takes the nasal form *-na*: *sẽñã-na* "by the god". With the agent marked, the order of subject and object could change, and the usual order is now verb–object–subject. Two more endings were borrowed from Hirkhē 16.4: locative *-eh* (16.4 *-ex*) and perlative *-ak*, "along, by way of" (16.4 *-ëg*), the herders' and fishers' case.
+
+| 17.7 | Gloss | Translation |
+|---|---|---|
+| *Kitagah teka hnasida.* | SEEN-PST-eat goat scavenger-AGT | The scavenger ate the goat (I saw it). |
+| *Tanula' ilueh.* | PST-1.PAT-fall river-LOC | I fell in the river. |
+
+**New words.** The sea was new. *Helan* "sea" is from Hirkhē 16.4 *hëlon*, and fishing words were built on it: *helan tiñ* "fishing net" ("sea hand"). 16.4 took *isan*, the smell of rain and the first storm of the year, from 17.7 *ĩsã*.
+
+**Speech and use.**
+- **Speaking through the nose.** 17.7 speakers say that nasal words are "breathed through the nose", the organ of truth, and many smell words are nasal: *ĩsã*, *sũlã*, *nẽsã*. A liar is said to "speak with the mouth".
+- **Sea testimony.** At sea the wind carries smell away, so fishermen's reports use the seen evidential, and a sea story told with *ĥa-* is understood as a joke.
+
+**Words.**
+
+| Proto-17 | 17.7 | Meaning |
+|---|---|---|
+| \**dasi* | *dasi* | person |
+| \**ruñ* | *luñ* | child |
+| \**hilã* | *hĩlã* | spouse |
+| \**hĩya* | *hĩñã* | breath |
+| \**rĩha* | *lĩhã* | blood |
+| \**sihã* | *sĩhã* | forest |
+| \**seyã* | *sẽñã* | god |
+| \**hiyã* | *hĩñã* | sky |
+| \**dũr* | *nũl* | heart |
+| \**gĩri* | *ŋĩlĩ* | the great moon; a month |
+| \**gãka* | *ŋãkã* | stone |
+| \**dẽsa* | *nẽsã* | smoke |
+| \**ĩsa* | *ĩsã* | smell of rain on dry ground |
+| \**hnuk* | *hnu'* | muzzle, nose |
+| \**gãt* | *ŋã'* | tooth |
+| \**dagas* | *dagah* | digging stick, hoe |
+| \**hnagud* | *hnagu'* | tomb |
+| \**ras* | *lah* | two |
+| \**tiñras* | *tiñlah* | ten |
+| \**ture* | *tule* | fire |
+| \**'ira* | *'ila* | antelope |
+| \**sũla* | *sũlã* | sharp smell |
+
+*Hĩñã* means both "breath" and "sky", from \**hĩya* and \**hiyã*: nasal harmony made them one word, and 17.7 speakers say the sky is the world's breath.
+
+### Branch 17.8
+
+*About 1.2 million speakers today, centred around 6°S 55°W; upland dry forest at about 575 m, with some savanna. Proto-17.8 was spoken about 3,900 years ago. Farmers.*
+
+17.8 lives on the uplands east of the Hirkhē heartland (Branch 16.1), beside the human Branch 8.12. It is the branch with clicks.
+
+**Sound changes** (from `17.8.rules`, in order). After the two Eastern changes (E1, E2):
+1. The inhaled hiss became a true **click**. \**ŝ* was an *s* drawn in through the teeth; in 17.8 the tongue sealed against the teeth and the in-breath became a sucking snap, the dental click of Zulu, written *c* as in Zulu spelling: \**ŝaga* > *caka* (rain), \**ŝut-* > *cut-* (drink). Before a nasal vowel it became the nasal click *nc*: \**ŝũ* > *ncũ* (pot).
+2. **Umlaut:** *a* became *e* when the next syllable had *i*: \**dasi* > *tesi* (person), \**ka'i* > *ke'i* (clearing).
+3. The remaining voiced stops lost their voice: \**gura* > *kura* (bone), \**dagas* > *takas* (hoe).
+
+**Grammar.** The minimal–augmented pronouns gained a third number, as some languages of northern Australia did on Earth. Between the minimal group and the larger one there is now a **unit-augmented**: the minimal group plus exactly one, marked with *ras* (two). *Ñe* is "you and I", *ñeras* "you, I and one other", *ñeri* "you, I and others". It grew from the three-person hunting team, which works without speech, by clicks and smell, and needed a word for itself. The evidentials and the active–stative prefixes are kept.
+
+| 17.8 | Gloss | Translation |
+|---|---|---|
+| *Tañerasya ke ilu.* | PST-1+2-UA-go to river | We three (you, I and one other) went to the river. |
+| *Citakas hnesi teka.* | HEARD-PST-eat scavenger goat | A scavenger ate the goat (I heard it). |
+
+**New words.** From the Hirkhē of 16.1 came dairy and farm words: *ruś* "milk" (\**ruzh*) and *tileh* "field" (\**tilef*), with *h* for *f*. Upland coinages include *kĩri caka* "hail" ("moon rain").
+
+**Speech and use.**
+- **Clicks in the hunt.** The team's silent signals are clicks without vowels. A single *c* means "here", a nasal *nc* "the scent is fresh".
+- **Heard at last.** Humans can now hear the old inhaled hiss, and human neighbours call 17.8 speakers "the clickers".
+
+**Words.**
+
+| Proto-17 | 17.8 | Meaning |
+|---|---|---|
+| \**dasi* | *tesi* | person |
+| \**ka'i* | *ke'i* | field, clearing |
+| \**gari* | *keri* | elder sibling |
+| \**hnasi* | *hnesi* | scavenger |
+| \**ŋari-* | *ŋeri-* | know |
+| \**tagi-* | *teki-* | dig |
+| \**ŝeyu* | *ceyu* | mother's brother |
+| \**ŝaga* | *caka* | rain |
+| \**kaŝi* | *kaci* | foot |
+| \**ŝũ* | *ncũ* | pot |
+| \**tuŝa* | *tuca* | dry season |
+| \**ŝut-* | *cut-* | drink |
+| \**sadu* | *saru* | matriline, family |
+| \**'adi* | *'eri* | water |
+| \**ŋedu* | *ŋeru* | eight |
+| \**sẽdi* | *sẽri* | nine |
+| \**gura* | *kura* | bone |
+| \**dagas* | *takas* | digging stick, hoe |
+| \**hnagi* | *hneki* | ghost |
+| \**kiŝe* | *kice* | smell of fear |
+| \**hãri* | *hẽri* | smell of new growth |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 17.9 | about 320,000 | 10°S 88°W | savanna, dry forest and thornscrub at about 400 m; irrigation farming | Southwestern group, sister of 17.7. Shares its nasal harmony but kept *r*. Its irrigation farmers count water turns by the small moon, \**ŝire*. |
+| 17.10 | about 43,000 | 0° 44°W | very wet dry forest (about 3,500 mm of rain) at about 780 m; farming | Eastern group, sister of 17.5, with its three vowels but none of its syncope. The sniff \**ĥ* merged with the snort *hn*, so the smell evidential is now a snort. |
+| 17.11 | 335 | 4°S 68°W | thornscrub on a dry coast; farming | Southern group, with 17.2. Kept the glottal stop and the nasal vowels that 17.2 lost. The last relic on the coast: it keeps the old greeting by smell, now also offered to the human fishers around it. |

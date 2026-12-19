@@ -1,0 +1,26 @@
+# Branch 17.6 (savanna and dry forest among the human farmers of Family 8, 14°N 90°W)
+V = i e a u ĩ ẽ ã ũ
+# Western group (shared with 17.3, 17.4)
+# W1. ñ becomes y
+ñ -> y
+# W2. ŋ becomes n at the start of a word
+ŋ -> n / #_
+# Branch 17.6 alone: tone is born
+# 1. The inhaled consonants are breathed out (ĥ > h, ŝ > s) and leave a high tone (³; tones are written as in Family 8: ³ high, ² mid, ¹ low) on the vowel after them
+ĥ({V}) => h\1³
+ŝ({V}) => s\1³
+ĥ -> h
+ŝ -> s
+# 2. A glottal stop after a vowel is lost and also leaves a high tone
+({V})' => \1³
+' -> 0
+# 3. The voiced stops lose their voice and leave a low tone (¹) on the vowel after them
+d({V})(?![¹²³]) => t\1¹
+g({V})(?![¹²³]) => k\1¹
+d -> t
+g -> k
+# 4. Every other vowel has mid tone (²)
+({V})(?![¹²³]) => \1²
+# 5. The high hiss merges with s; the snort hn with n
+ś -> s
+hn -> n

@@ -1,0 +1,24 @@
+# Branch 17.2 (savanna and dry forest beside the Hirkhē, 3°S 71°W)
+V = i e a u ĩ ẽ ã ũ ë
+Vo = i e a u
+Vn = ĩ ẽ ã ũ
+# Southern group (shared with 17.7, 17.9, 17.11)
+# S1. The inhaled hiss is breathed out: ŝ becomes s
+ŝ -> s
+# S2. x becomes h
+x -> h
+# Branch 17.2 alone
+# 1. s is voiced to z between vowels (the Hirkhē z)
+s -> z / {V}_{V}
+# 2. The sniff ĥ survives only in the smell evidential ĥa-; elsewhere it becomes h
+ĥ(?!a-) => h
+# 3. A final a or e after the stressed syllable becomes the central vowel ë
+([aeiuãẽĩũ][^aeiuãẽĩũë#-]+)[ae](?=#) => \1ë
+# 4. The glottal stop is lost
+' -> 0
+# 5. Nasal vowels lose their nasal airflow; at the end of a word they leave an n
+ã(?=#) => an
+ẽ(?=#) => en
+ĩ(?=#) => in
+ũ(?=#) => un
+{Vn} -> {Vo}

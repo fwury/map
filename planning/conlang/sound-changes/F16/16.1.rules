@@ -1,0 +1,20 @@
+# Branch 16.1 (homeland savanna and thornscrub, 2°S 57°W): the most conservative branch.
+# Every change keeps the sound system symmetrical, so reversal still works.
+V = i e ë a o u
+# The digraphs are first written as single letters, and written back at the end
+sh -> ʃ
+zh -> ʒ
+gh -> ɣ
+ts -> ʦ
+# 1. The retroflex hisses merge with the hushing ones: ṣ > sh, ẓ > zh (harmony now has two sets)
+ṣ -> ʃ
+ẓ -> ʒ
+# 2. h is lost
+h -> 0
+# 3. x moves into the gap and becomes h (a chain shift)
+x -> h
+# (spelling) the single letters are written back as digraphs
+ʃ -> sh
+ʒ -> zh
+ɣ -> gh
+ʦ -> ts
