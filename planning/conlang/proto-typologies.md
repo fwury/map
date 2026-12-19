@@ -25,6 +25,7 @@ fixed to letters, and no words exist yet.
 - **Every family gets one or two signatures**: a feature that is rare on Earth or that goes
   beyond it, with a plausible origin. The rest of each grammar uses ordinary, consistent
   combinations (verb-final with postpositions, and so on).
+- **Grammar carries folk belief, not thaumaturgy.** Most peoples know nothing of patterns, remnants, persisted powers, mana or the substrate as the academies describe them. Their grammars sort the world by what they believe and perceive: ghosts, gods, the sacred, luck, blight, rich and barren land. Only species that sense such things directly (the Hanëinkhē reading the substrate, the Alawankhē feeling their forest's power) may encode them as they are, and even then in their own terms. Where a folk category happens to match thaumaturgy, that is a point for in-world scholars to argue over.
 - **No family copies an Earth family whole.** Where a familiar package appears, at least one
   of its parts is deliberately broken.
 
@@ -46,25 +47,25 @@ fixed to letters, and no words exist yet.
 
 | # | Family | Word type | Alignment | Order | Tone or prosody | Signature |
 |---|---|---|---|---|---|---|
-| 1 | NW Ēkudō grain farmers | Fusional | Ergative | SOV | Stress, ablaut | Persistence gender |
-| 2 | W Bēsadō grain farmers | Agglutinative, suffixing | Nominative | SOV | 2 tones | Tone marks case; a mana noun class |
+| 1 | NW Ēkudō grain farmers | Fusional | Ergative | SOV | Stress, ablaut | Genders by mode of being (living, shade, holy, thing) |
+| 2 | W Bēsadō grain farmers | Agglutinative, suffixing | Nominative | SOV | 2 tones | Tone marks case; a noun class for blessed things |
 | 3 | NE Ēkudō grain farmers | Agglutinative | Nominative | SOV | Vowel harmony | Lunar remoteness tenses |
-| 4 | SE Ēkudō steppe herders | Polysynthetic | Direct–inverse | Verb-final | Consonant harmony | Rank hierarchy with the powers at the top; trace evidential |
+| 4 | SE Ēkudō steppe herders | Polysynthetic | Direct–inverse | Verb-final | Consonant harmony | Rank hierarchy with the gods at the top; trace evidential |
 | 5 | W Selidō grain farmers | Fusional-light | Nominative | VSO | Initial mutation | Mutation as grammar; shown-or-real evidential |
-| 6 | SW Ēkudō grain farmers | Agglutinative, prefixing | Active–stative | VOS | Pitch accent | Control marking that includes acts done under a power |
+| 6 | SW Ēkudō grain farmers | Agglutinative, prefixing | Active–stative | VOS | Pitch accent | Control marking that includes acts done while possessed |
 | 7 | NW Ēkudō grain farmers | Agglutinative | Split ergative | SOV | Ejectives, stress | Written-source evidential (Retachiw influence) |
 | 8 | Central Bēsadō grain farmers | Isolating, serial verbs | Nominative | SOV | 3 tones | Demonstratives by sense |
 | 9 | Gulikhē | Analytic, with grammatical lengthening | Nominative, topic-prominent | SVO | 3 vowel lengths | The hot-breath register |
 | 10 | N Ēkudō grain farmers | Agglutinative, prefixing | Nominative | VSO | Breathy and creaky voice | Lifespan honorifics; 5-7-11 counting |
 | 11 | Berkapkhē | Fusional-agglutinative | Tripartite | OVS | Ejectives; 3 vowels | The binding mood |
-| 12 | SE Ēkudō grain farmers | Agglutinative | Nominative | SOV | 4 contour tones | Nominal tense (living, dead, lingering, unborn) |
+| 12 | SE Ēkudō grain farmers | Agglutinative | Nominative | SOV | 4 contour tones | Nominal tense (living, dead, ghost, unborn) |
 | 13 | SE Bēsadō steppe herders | Agglutinative | Nominative | SOV | Rounding harmony | Trace and smell evidentials |
 | 14 | Nahkhē | Agglutinative | Nominative | VSO | Small, open syllables | Tidal aspect; underwater register |
 | 15 | NW Bēsadō steppe herders | Agglutinative | Nominative | SOV | Stress | Size relative to kind |
 | 16 | Hirkhē 1 | Case-rich | Nominative | Free, auxiliary second | Many fricatives; 6 vowels | Reversal for opposites |
 | 17 | Hunkhē 1 | Agglutinative | Active–stative | VSO | No labials; inhaled consonants | Smell evidential; abstract smell words |
-| 18 | NE Ēkudō grain farmers | Agglutinative, clause-chaining | Nominative | SOV | Pitch accent | Switch-reference that tracks the powers |
-| 19 | Nukhkhē 1 | Root-and-tune | Ergative | SOV | Tone melodies as morphemes | Directions by substrate and mana |
+| 18 | NE Ēkudō grain farmers | Agglutinative, clause-chaining | Nominative | SOV | Pitch accent | Switch-reference that tracks possession by spirits |
+| 19 | Nukhkhē 1 | Root-and-tune | Ergative | SOV | Tone melodies as morphemes | Directions by hard and soft rock |
 | 20 | SE Bēsadō highland herders | Fusional-light | Nominative | Verb-second | Stress | Slope directions in every demonstrative and motion verb |
 | 21 | Alakapkhē 1 | Agglutinative | Nominative | VSO | 3 register tones | Canopy-layer directions; whistled register |
 | 22 | Lamhankhē 1 | Fusional, ablaut | Ergative | SOV | Vowel length | Tense by lifespan |
@@ -81,12 +82,12 @@ fixed to letters, and no words exist yet.
 | 33 | Hirkhē 2 | Root-and-pattern | Nominative | SOV | Uvulars; 4 vowels | Day and night forms of the language |
 | 34 | Island seafarers | Voice-marking | Symmetrical voice | Verb-initial | CV; register tones | Tripling; directions by swell |
 | 35 | Nukhkhē 3 | Agglutinative | Ergative | OSV | Stress | Counting in twenties; demonstratives for absent things |
-| 36 | Nukhkhē 4 | Isolating | Nominative | SVO | 5 tones | Shape classifiers; substrate evidential (Hanëinkhē contact) |
+| 36 | Nukhkhē 4 | Isolating | Nominative | SVO | 5 tones | Shape classifiers; "felt in the stone" evidential (Hanëinkhē contact) |
 | 37 | SE Bēsadō resettlers | Agglutinative, prefixing | Ergative | VSO | Ejectives, uvulars | Inherited-trait possession |
 | 38 | Island seafarers | Prefixing | Nominative | VOS | CV; 4 vowels | Directions by the two moons' rising points |
 | 39 | Talkhē 1 | Agglutinative | Nominative | SOV | 3 vowel lengths; pauses | Witness evidential; pause length as grammar |
-| 40 | Hanëinkhē 2 | Isolating | Nominative | SVO | Voiceless vowels | Substrate evidential |
-| 41 | S Ēkudō grain farmers | Agglutinative | Nominative | VSO | 2 tones | Noun classes by mana content |
+| 40 | Hanëinkhē 2 | Isolating | Nominative | SVO | Voiceless vowels | Substrate evidential (they sense it directly) |
+| 41 | S Ēkudō grain farmers | Agglutinative | Nominative | VSO | 2 tones | Noun classes by fertility: blessed, ordinary, barren |
 | 42 | Alawankhē | Agglutinative | Ergative | SOV | Stress | The attention mood (whether the forest's power attends) |
 | 43 | Yappakhkhē | Four-handed sign | Spatial | Layered | Throat clicks as prosody | Two streams at once |
 | 44 | Galkhē | Fusional | Nominative | SVO | Veiled register | Shown-or-real evidential (its source) |
@@ -116,7 +117,7 @@ clusters in the Selidō, equatorial and northeast areas.
 
 - **Sounds:** about 30 consonants, with stops in three series (voiceless, voiced, breathy-voiced) and no ejectives. Five vowels plus length. Clusters at both ends of the syllable (CCVCC). Free stress, which drives vowel alternation (ablaut).
 - **Grammar:** fusional; endings fuse case, number and gender. Ergative–absolutive alignment, verb-final, postpositions, possessor before the noun. Eight cases. The verb agrees with the absolutive in gender and number.
-- **Signature: persistence gender.** Four genders: the living, the lingering remnant, the persisted power, and inert matter. Agreement forces speakers to commit to what a thing is, and the 43 branches have drifted apart over where the dead belong. This is the deepest theological split in the area, and it is carried in grammar.
+- **Signature: genders by mode of being**, in folk belief: living, shade (ghosts, breath, dreams, echoes), holy (gods and sacred things) and thing. The academies' thaumaturgists call it the "persistence gender", because shade and holy line up loosely with their lingering remnants and persisted powers; the speakers knew nothing of that. Agreement forces speakers to commit to what a thing is, and the 43 branches have drifted apart over where the dead belong. This is the deepest theological split in the area, and it is carried in grammar.
 - **A drummed register (central branches).** Around 22°N 23°E the family surrounds a Pumiin relic, and the Pumiin speak by chest-drumming. The central branches developed a drummed form of speech, carried by tone and rhythm, for signalling between villages. That pushed those branches toward register tones, which then spread to the island seafarers (34).
 - **Why:**
   - The oldest and largest farming family. Its homeland sits beside the Berkapkhē and the Lamhankhē heartland, inside the old ergative area, and it has Retachiw loans from the empire's lake country.
@@ -130,7 +131,7 @@ clusters in the Selidō, equatorial and northeast areas.
 - **Grammar:** agglutinative and suffixing, with eight noun classes marked by suffixes whose agreement runs through the clause, as in Fula. Verb-final, nominative, postpositions. The verb takes extensions (causative, applicative, reciprocal). Suffixed classes and verb-final order keep it from being a copy of the Bantu package.
 - **Signatures:**
   - **Tone marks case.** Subject and object differ only in the tone of the noun, as in Maasai.
-  - **A mana class.** One noun class holds things that carry mana: bright springs, ritual crops, marked people. Farmers on rich ground care where mana is.
+  - **A class for blessed things.** One noun class holds things believed to be blessed or lucky: bright springs, ritual crops, children born marked. Farmers on rich ground care where the blessing lies. (Much of what they call blessed is in fact mana-rich, which their thaumaturgists later noticed.)
 - **Why:** a young, fast farming expansion that is still uniform, with close daughters. It borders the Nukhkhē families, which left substrate words in its western branches.
 
 ### 3. Northeast Ēkudō grain farmers
@@ -147,7 +148,7 @@ clusters in the Selidō, equatorial and northeast areas.
 - **Sounds:** about 26 consonants, with three sibilants (*s, sh* and a lateral *ɬ*) and uvulars. Four vowels. Heavy codas.
 - **Grammar:** polysynthetic and verb-final. Herd nouns are built into the verb ("I-cattle-drove"). Consonant harmony: the sibilants in a word must agree, as in Navajo.
 - **Signatures:**
-  - **Direct–inverse alignment**, with a ranking of powers > people > herd animals > wild animals > things. The verb marks whether a higher rank acts on a lower one or the reverse.
+  - **Direct–inverse alignment**, with a ranking of gods and spirits > people > herd animals > wild animals > things. The verb marks whether a higher rank acts on a lower one or the reverse.
   - **A trace evidential**: "known from tracks or signs".
 - **Why:** half its border is with the Hittup, whose own family (23) has the inverse system. This family took it from them, as herders who lived alongside them on the same steppe. Many speakers have since settled as farmers, so the farming branches keep the system in a weakened form. Its largest branch (half the speakers) lies far west of the homeland, around 32°S 98°E, beside Family 6. The inverse system should be strongest in the eastern branches near the Hittup and weakest in that western branch.
 
@@ -166,8 +167,8 @@ clusters in the Selidō, equatorial and northeast areas.
 
 - **Sounds:** about 18 consonants. Five oral and five nasal vowels. CV syllables. Pitch accent.
 - **Grammar:** agglutinative and prefixing, verb–object–subject, active–stative. Willed and unwilled subjects take different markers.
-- **Signature: control under a power.** The active–stative split has a third value. An act can be willed, unwilled, or done under a power's influence: "I struck him" against "I struck him (the power moved me)". Courts and priests argue over which form a confession used.
-- **Why:** farmers who border the Hittup–steppe area and the resettlers of blighted land, where powers are close. This is a mid-aged family with clear branches.
+- **Signature: control under possession.** The active–stative split has a third value. An act can be willed, unwilled, or done while possessed by a god or spirit: "I struck him" against "I struck him (the power moved me)". Courts and priests argue over which form a confession used.
+- **Why:** farmers who border the Hittup–steppe area and the resettlers of blighted land, where spirits and gods are believed to be close. This is a mid-aged family with clear branches.
 
 ### 7. Northwest Ēkudō grain farmers
 *Humans · farming · 4,350 years · 98 million · 7 branches · homeland 43°N 58°E*
@@ -217,7 +218,7 @@ clusters in the Selidō, equatorial and northeast areas.
 
 - **Sounds:** about 22 consonants. Six vowels. Four contour tones. CVC syllables.
 - **Grammar:** agglutinative and verb-final, nominative, with twelve cases, most of them for place.
-- **Signature: nominal tense.** Nouns, not only verbs, carry tense: living, dead, lingering (a dead person still present as a remnant) and unborn. "My father-DEAD" and "my father-LINGERING" are different people to talk about. It grew from a suffix meaning "former", as in Guaraní *-kue*.
+- **Signature: nominal tense.** Nouns, not only verbs, carry tense: living, dead, ghost (a dead person believed still to be about) and unborn. "My father-DEAD" and "my father-LINGERING" are different people to talk about. It grew from a suffix meaning "former", as in Guaraní *-kue*.
 - **Why:** an old farming family of uplands and dense forest. Its Dalkhē neighbours brought whistled forms into its mountain branches.
 
 ## Medium families
@@ -273,7 +274,7 @@ clusters in the Selidō, equatorial and northeast areas.
 
 - **Sounds:** about 20 consonants. Six vowels. Pitch accent.
 - **Grammar:** agglutinative and verb-final. Clause chaining: long strings of dependent clauses where only the last verb carries tense, as in Papuan languages.
-- **Signature: switch-reference that tracks the powers.** Each dependent verb marks whether the next clause has the same subject, a different subject, or the same body moved by a power.
+- **Signature: switch-reference that tracks possession.** Each dependent verb marks whether the next clause has the same subject, a different subject, or the same body moved by a power.
 - **Why:** an old family pressed against the Nahkhē coast.
 
 ### 19. Nukhkhē 1
@@ -281,7 +282,7 @@ clusters in the Selidō, equatorial and northeast areas.
 
 - **Sounds:** consonantal roots. A tune is pressed onto the root as a morpheme, one melody for each part of speech (high, low, high-low, low-high). About 24 consonants, three vowels.
 - **Grammar:** root-and-tune, ergative, verb-final.
-- **Signature: directions by the substrate and the flow of mana.** "Dense-ward" and "thin-ward" replace left and right, and work underground.
+- **Signature: directions by the rock.** "Toward the hard rock" and "toward the soft rock" replace left and right, and work underground. These are miners' terms for what they feel with the pick; they happen to track the density of the substrate, which thaumaturgists find remarkable.
 - **Why:** a short-lived people, so the language changes fast: 18 branches in 4,300 years. Miners and stoneworkers.
 
 ### 20. Southeast Bēsadō highland herders
@@ -337,14 +338,14 @@ clusters in the Selidō, equatorial and northeast areas.
 
 - **Sounds:** about 20 consonants. Five vowels.
 - **Grammar:** agglutinative, verb-final, nominative.
-- **Signature: classifiers for the ground.** Every place word takes a classifier that marks it as safe ground, blighted ground or bright (mana-rich) ground.
+- **Signature: classifiers for the ground.** Every place word takes a classifier that marks it as safe ground, blighted ground or bright ground (strangely fertile). All three can be seen; the speakers did not know that bright ground is rich in mana.
 - **Why:** the people who resettled emptied and magic-blighted land after the Slow Recovery, among the oldest families on the map.
 
 ### 26. Nukhkhē 2
 *Nukhkhē · background · 9,000 years · 12 million · 14 branches*
 
 - **Grammar:** polysynthetic, ergative, verb-final.
-- **Signature: a dissolving aspect** for the slow unmaking of patterns, separate from ordinary ending. Proposal: the Nukhkhē of the fade countries, where even stone wears down quickly, speak this family.
+- **Signature: a wearing-away aspect** for things that crumble, fade or are forgotten slowly, separate from ordinary ending. Proposal: the Nukhkhē of the fade countries, where even stone wears down quickly, speak this family.
 - **Why:** an old relic family, very divergent.
 
 ### 27. Central Selidō grain farmers
@@ -428,14 +429,14 @@ clusters in the Selidō, equatorial and northeast areas.
 
 - **Sounds:** five tones.
 - **Grammar:** isolating, with numeral classifiers by shape.
-- **Signature: a substrate evidential**, "I sensed it in the substrate", taken from Hanëinkhē neighbours.
+- **Signature: a "felt in the stone" evidential**, taken from Hanëinkhē neighbours, who sense the substrate directly. The Nukhkhē speakers use it for omens and hunches, without that ability.
 
 ### 37. Southeast Bēsadō resettlers
 *Humans · early resettlement · 8,900 years · 5 million · mountains about 1,900 m high*
 
 - **Sounds:** about 50 consonants, with ejectives, uvulars and pharyngeals. Four vowels. Heavy clusters.
 - **Grammar:** agglutinative and prefixing, ergative, verb–subject–object, about 20 cases. Verb-initial order and prefixes break the Caucasian package that the sounds and the case system would otherwise make.
-- **Signature: inherited-trait possession.** A trait passed from the dead by pattern-marking takes inalienable possession, like a body part: "my grandmother's courage-in-me".
+- **Signature: inherited-trait possession.** A trait believed to come from a dead relative takes inalienable possession, like a body part: "my grandmother's courage-in-me".
 - **Why:** mountain resettlers in a residual zone.
 
 ### 38. Island seafarers (II)
@@ -467,7 +468,7 @@ clusters in the Selidō, equatorial and northeast areas.
 *Humans · farming · 5,650 years · 4 million · half its land coastal*
 
 - **Grammar:** agglutinative, verb–subject–object, two tones.
-- **Signature: noun classes by mana content**: bright, ordinary and drained.
+- **Signature: noun classes by fertility**: blessed, ordinary and barren. The classes follow what farmers see in the land and the herds.
 
 ### 42. Alawankhē
 *Alawankhē · background · 9,000 years · 4 million · temperate forest*
