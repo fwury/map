@@ -82,9 +82,17 @@ Answers given since then override it where they differ (see `roadmap-decisions.m
 | **Dōhak** | Gold-bearing mound country on the East's southern steppe (110–132°E, 24–11°S) | | |
 | **Pumiin** | Dry scrubby hills on the Isle: an island population, reachable by slave-raiders' ships | | |
 | **Senahip** | Mirage Country | | |
+| **Oruinkhē** (new) | The densest substrate: Vēsadō's equatorial west (5°N 105°W) and Ēkudō's deep-substrate south (35°S 135°E). Absorbs the former "Marked humans" subspecies | Grave-speaker communities in nearby cities | ~6 million |
+| **Hartsapkhē** (new) | Claimed and Torn ground (Stage 8 conditions): Selidō's south, Ēkudō's northeast, the equatorial coast | City minorities and mercenaries; share capped at 30 % | ~10 million |
+| **Hittup** (new, genus Tuphol) | The steppes of Ēkudō, from the mound country south to 38°S; nomadic | Couriers in the steppe cities | ~20 million |
+| **Hemgawi** (new, genus Lophol) | Cold northern coasts of Ēkudō (55°N, 40–165°E) | | ~1.5 million |
+| **Lomep** (new, genus Lomhol) | No heartland: among humans, weighted to towns and cities | | ~1 million |
+| **Aruseli** (new, genus Sotahol) | No heartland: old houses of long-settled farmland | | ~0.8 million |
 | **Wimdakh** | The deep trench of the Nahkhē sea (10,451 m); counted apart from the land | | |
 
 For the small peoples I treated each like an animal with that population: one habitat patch where the conditions that made them exist, and no spread beyond it.
+
+**Later changes (approved):** Gulikhē cut to ~90 million and reshaped (heavy, scaled, a throat heat organ, oaths sworn on the breath; not related to dragons); Hunkhē cut to ~45 million; humans rise to ~77 %. Sirens folded into the Watsipik (Strait Watsipik), fox and raccoon-dog legends into the Tsutkhē, kappa customs into the Hapkap, mountain swordmaster orders into the Mulpik, snake-wife legends into the Khemguli. Animals becoming people over centuries is a rare phenomenon, **Khēpils** (one such being is a *Hempelar*), not a species. Articles carry no "Inspiration" lines.
 
 ## 4. What you get
 - **Map layers** under a "Peoples" heading:

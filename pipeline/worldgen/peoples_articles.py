@@ -50,8 +50,7 @@ WHERE = {
     "hanekhe": "the Giant-Growth Basin only",
     "gawikhe": "the ice-free southern coasts of Selidō (about 60°S 117°W), beside human hunters",
     "wimkhe": "the court cities of the great river valley near 33°N 92°E, and other courts within reach",
-    "hunkhe": "the savanna of Vēsadō, with a second core on the steppe south of the central desert, "
-              "reached round its western edge",
+    "hunkhe": "the savanna of Vēsadō, thinning out onto the steppe south of the central desert",
     "mulpik": "the wet forested mountains of Ēkudō's northeast coast (about 45°N 141°E)",
     "yappakhkhe": "the canyon country of Basalt Cliff Country (about 20°S 59°W)",
     "watsipik": "the Sky-Meadow Isles, beside the Dalkhē",
@@ -68,6 +67,15 @@ WHERE = {
     "pumiin": "the dry scrubby hills of Nuzudō, the Isle (about 22°N 18°E)",
     "senahip": "Mirage Country",
     "talin": "Hoodoo Valley",
+    "oruinkhe": "the densest ground in the world: Vēsadō's equatorial west (about 5°N 105°W) and the deep-substrate "
+                "country of Ēkudō's south (about 35°S 135°E)",
+    "hartsapkhe": "Claimed and Torn ground wherever it lies, most of all in Selidō's south (about 44°S 127°W), "
+                  "the northeast of Ēkudō (about 54°N 165°E) and the equatorial coast (about 8°S 116°E); as city "
+                  "minorities around them",
+    "hittup": "the great steppes of Ēkudō, from the mound country (about 14°S 124°E) south to about 38°S",
+    "hemgawi": "the cold northern coasts and skerries of Ēkudō (about 55°N, from 40°E to 165°E)",
+    "lomep": "nowhere of their own: among humans, mostly in towns and cities",
+    "aruseli": "nowhere of their own: in the old houses of long-settled farmland",
 }
 
 
@@ -76,7 +84,7 @@ def fmt_pop(n: float) -> str:
         return f"about {n / 1e9:.2f} billion"
     if n >= 1e7:
         return f"about {round(n / 1e6):,} million"
-    if n >= 1e6:
+    if n >= 0.995e6:
         return f"about {n / 1e6:.1f} million".replace(".0 million", " million")
     if n >= 1e5:
         return f"about {round(n / 1e4) * 1e4:,.0f}"
@@ -114,7 +122,7 @@ def main():
         lines = [BEGIN, "## Distribution", ""]
         lines.append(f"**Where:** {WHERE.get(p.get('key', 'humans'), '')}.")
         lines.append("")
-        lines.append(f"**Population:** {fmt_pop(p['pop'])}, {p['pop'] / total * 100:.1f} % of all sapient people "
+        lines.append(f"**Population:** {fmt_pop(p['pop'])}, {p['pop'] / total * 100:.{1 if p['pop'] / total >= 0.001 else 2}f} % of all sapient people "
                      "(provisional until the polities phase).")
         if i:
             cont = {k: v for k, v in sorted(p["by_continent"].items(), key=lambda kv: -kv[1]) if v >= 0.02}
@@ -161,6 +169,13 @@ def main():
         a = p["article"] if p["name"] != "Humans" else "humans"
         w = re.sub(r"(\| \[\[" + re.escape(a) + r"\]\][^|]*\| )~[^|]*( \|)", lambda m: m.group(1) + short(p["pop"]) + m.group(2), w)
     w = re.sub(r"^\| dragons<br>.*\n", "", w, flags=re.M)
+    popof = {(p["article"] if p["name"] != "Humans" else "humans"): p["pop"] for p in peo}
+
+    def _sort(m):
+        rows = m.group(2).rstrip("\n").split("\n")
+        key = lambda r: -popof.get((re.match(r"\| \[\[([^\]|]+)", r) or [None, ""])[1], 0)
+        return m.group(1) + "\n".join(sorted(rows, key=key)) + "\n"
+    w = re.sub(r"(\| Species \| Population \| \|\n\|---\|---\|---\|\n)((?:\|.*\|\n?)+)", _sort, w)
     hum = peo[0]["pop"]
     khe = sum(p["pop"] for p in peo[1:] if p["genus"] == "Khēhol")
     oth = sum(p["pop"] for p in peo[1:] if p["genus"] != "Khēhol")

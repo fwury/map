@@ -57,3 +57,6 @@ polities). Nothing here is built yet; this records what was decided.
 - **Map views:** only the present ("Today") layers are shown; the indigenous layers are
   working data, not a map view.
 - **Standing Storm:** its cloud visual is removed (the place, its rain and its label stay).
+- **New species (Phase 2):** Oruinkhē, Hartsapkhē (Khēhol); Hittup, Hemgawi, Lomep, Aruseli (other
+  genera); the phenomenon Khēpils. Names coined by the conlang session from Retachiw roots
+  (*tup* "hoof", *lop* "seal", *lom* "dream" are new). Gulikhē ~90M, Hunkhē ~45M, humans ~77 %.

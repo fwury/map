@@ -834,7 +834,9 @@ PEOPLE_COLORS = {"Humans": (226, 222, 208), "Gulikhē": (70, 90, 220), "Berkapkh
                  "Hapkap": (40, 170, 190), "Berepkhē": (100, 100, 120), "Gordër": (40, 160, 170),
                  "Mukpik": (90, 60, 160), "Hanëgawi": (90, 140, 60), "Khemguli": (200, 60, 80),
                  "Gawipakh": (230, 220, 160), "Jerin": (240, 120, 40), "Dōhak": (180, 150, 60),
-                 "Pumiin": (240, 200, 120), "Senahip": (240, 120, 60), "Talin": (130, 230, 200)}
+                 "Pumiin": (240, 200, 120), "Senahip": (240, 120, 60), "Talin": (130, 230, 200),
+                 "Oruinkhē": (235, 215, 140), "Hartsapkhē": (170, 30, 90), "Hittup": (200, 110, 90),
+                 "Hemgawi": (80, 120, 170), "Lomep": (120, 100, 140), "Aruseli": (210, 150, 120)}
 
 
 def export_peoples(out, width, ST, land):
