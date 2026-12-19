@@ -14,8 +14,8 @@ writes the religions themselves (doctrine, practice, names, history). Read these
 
 `traditions.json` holds one entry per tradition, in three groups:
 
-- **great** (18): traditions that spread beyond their homelands. Fields:
-  - `kind`, `mode` (how it spread), `note` (the seed idea);
+- **great** (80): traditions that spread beyond their homelands: 18 named ones at real places and 62 generated from a catalogue of kinds. Fields:
+  - `kind`, `powers` (the role powers play, or null when it is not about powers), `mode` (how it spread), `note` (the seed idea);
   - `homeland` (lat, lon, where, the named place if any), `start_years_ago`;
   - `followers`, `regions_majority`, `regions_present`;
   - `homeland_language` (the Stage 12 family label), `liturgical_language` (whether it carries one);
@@ -30,10 +30,10 @@ writes the religions themselves (doctrine, practice, names, history). Read these
 
 ## What to do with it
 
-- **Names.** Give each great tradition a name, and a name in its liturgical language where
+- **Names.** Give each spreading tradition a name, and a name in its liturgical language where
   it has one. Language families and proto-languages are in `planning/language-families/`;
   the conlang session can coin names from the right family.
-- **Doctrine and practice.** For each great tradition: what it feeds and why, its afterlife
+- **Doctrine and practice.** For each spreading tradition: what it feeds (or, for the many not about powers, what it holds instead) and why, its afterlife
   aim, its organisation, its medium of practice, its ethics (see the axes in the
   brainstorm). Keep them varied: few are creeds with scriptures.
 - **Relations.** Which traditions absorbed which local powers, which fought, where

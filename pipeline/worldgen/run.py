@@ -1098,16 +1098,21 @@ def export_religions(out, width, ST):
         for x, y in set(zip(a_[m].tolist(), b_[m].tolist())):
             nb.setdefault(x, set()).add(y); nb.setdefault(y, set()).add(x)
     order = sorted(range(NG), key=lambda i: -great[i]["followers"])
-    PAL = ["#e6194b", "#3cb44b", "#4363d8", "#f58231", "#911eb4", "#42d4f4", "#f032e6", "#bfef45", "#469990",
-           "#9a6324", "#800000", "#000075", "#ffe119", "#aaffc3", "#808000", "#dcbeff", "#fabed4", "#ffd8b1",
-           "#a9a9a9", "#fffac8", "#00a0a0", "#c04080"]
+    import colorsys
+    PAL = np.array([colorsys.hsv_to_rgb(h / 27, sv[0], sv[1]) for sv in ((0.85, 0.95), (0.55, 0.85), (0.95, 0.65))
+                    for h in range(27)], np.float32)
     gcol = np.zeros((NG, 3), np.float32)
     taken = {}
-    for k, i in enumerate(order):
-        bad = {taken[j] for j in nb.get(i, ()) if j in taken}
-        free = [c for c in PAL if c not in taken.values() and c not in bad] or [c for c in PAL if c not in bad] or PAL
-        taken[i] = free[0]
-        gcol[i] = [int(free[0][q:q + 2], 16) / 255 for q in (1, 3, 5)]
+    free = set(range(len(PAL)))
+    for i in order:
+        nbc = [PAL[taken[j]] for j in nb.get(i, ()) if j in taken]
+        pool = sorted(free) or list(range(len(PAL)))
+        def sc(c):
+            return min([float(((PAL[c] - x) ** 2).sum()) for x in nbc] or [1.0]) + 0.001 * ((c * 7) % 11)
+        c = max(pool, key=sc)
+        taken[i] = c
+        free.discard(c)
+        gcol[i] = PAL[c]
     fcol = np.array([FOLK_COLORS.get(t["key"], (180, 180, 180)) for t in local], np.float32) / 255
     base = np.where(folk[:, None] >= 0, fcol[np.maximum(folk, 0)] * 0.55 + 0.45 * 0.62, 0.62)
     base[people_main] = (0.42, 0.42, 0.44)
@@ -1119,10 +1124,11 @@ def export_religions(out, width, ST):
     e = edges_of(lab) & lived
     rgba[e] = (18, 18, 18, 240)
     tiles.write_pyramid(rgba, out / "tiles" / "religions", MAX_Z, fmt="png", resample=Image.NEAREST)
-    layers.append({"id": "religions", "group": grp, "name": "Great traditions", "kind": "imagery",
+    layers.append({"id": "religions", "group": grp, "name": "Spreading traditions", "kind": "imagery",
                    "url": "tiles/religions/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [[great[i]["label"], "#%02x%02x%02x" % tuple((gcol[i] * 255).astype(int))] for i in order]
-                   + [["paler: a smaller share (20-60%)", "#cccccc"],
+                   "legend": [[great[i]["label"], "#%02x%02x%02x" % tuple((gcol[i] * 255).astype(int))] for i in order[:30]]
+                   + [[f"{max(NG - 30, 0)} smaller traditions (inspect a point to see them)", "#dddddd"],
+                      ["paler: a smaller share (20-60%)", "#cccccc"],
                       ["local traditions (muted; see Local traditions)", "#b4aa96"],
                       ["other peoples' own ways", "#6b6b70"]]})
     # local tradition types

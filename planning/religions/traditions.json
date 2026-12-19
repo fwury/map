@@ -4,8 +4,9 @@
   "key": "spring-crown",
   "group": "great",
   "kind": "spring pilgrimage faith",
+  "powers": "union",
   "mode": "pilgrimage",
-  "note": "the power of the bright spring, fed by pilgrims and by branch-shrines that send attention home",
+  "note": "the power of the bright spring, fed by pilgrims; its faithful dead are absorbed into it",
   "homeland": {
    "lat": 9.04,
    "lon": -102.88,
@@ -13,49 +14,46 @@
    "place": "the Bright Spring of the Crowned Plain"
   },
   "start_years_ago": 3900,
-  "followers": 27021945,
-  "regions_majority": 21,
+  "followers": 19125829,
+  "regions_majority": 30,
   "second_centres": [],
-  "regions_present": 2195,
+  "regions_present": 836,
   "homeland_language": "Family 2 (west Bēsadō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.951,
-  "language_families_reached": 2,
+  "followers_in_homeland_family": 0.995,
+  "language_families_reached": 1,
   "top_language_families": [
    [
     "Family 2 (west Bēsadō grain farmers)",
-    0.951
+    0.995
    ],
    [
     "Family 15 (northwest Bēsadō steppe herders)",
-    0.037
-   ],
-   [
-    "Family 8 (central Bēsadō grain farmers)",
-    0.008
-   ],
-   [
-    "Family 38 (island seafarers)",
     0.003
    ],
    [
-    "Family 118 (northwest Bēsadō desert herders)",
-    0.001
+    "Family 8 (central Bēsadō grain farmers)",
+    0.002
+   ],
+   [
+    "Family 38 (island seafarers)",
+    0.0
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.997
+   "Bēsadō": 1.0
   },
-  "code": 10,
-  "label": "Tradition 10 (spring pilgrimage faith, west Bēsadō)"
+  "code": 19,
+  "label": "Tradition 19 (spring pilgrimage faith, west Bēsadō)"
  },
  {
   "id": "relig-008s-1455w",
   "key": "spring-west",
   "group": "great",
-  "kind": "spring pilgrimage faith",
+  "kind": "spring-keepers' covenant",
+  "powers": "contract",
   "mode": "pilgrimage",
-  "note": "the power of the bright spring, fed by pilgrims",
+  "note": "a fortified spring whose keepers sell its power's favours by contract",
   "homeland": {
    "lat": -0.76,
    "lon": -145.5,
@@ -63,49 +61,107 @@
    "place": "a bright spring"
   },
   "start_years_ago": 3600,
-  "followers": 11544254,
-  "regions_majority": 112,
+  "followers": 8347351,
+  "regions_majority": 89,
   "second_centres": [],
-  "regions_present": 697,
+  "regions_present": 380,
   "homeland_language": "Family 2 (west Bēsadō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.205,
+  "followers_in_homeland_family": 0.186,
   "language_families_reached": 3,
   "top_language_families": [
    [
     "Family 8 (central Bēsadō grain farmers)",
-    0.735
+    0.742
    ],
    [
     "Family 2 (west Bēsadō grain farmers)",
-    0.205
+    0.186
    ],
    [
     "Family 38 (island seafarers)",
-    0.05
-   ],
-   [
-    "Family 5 (west Selidō grain farmers)",
-    0.011
-   ],
-   [
-    "Family 24 (northwest Bēsadō grain farmers)",
-    0.0
+    0.073
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.866,
-   "Selidō": 0.012,
-   "islands": 0.122
+   "Bēsadō": 0.899,
+   "islands": 0.101
   },
-  "code": 14,
-  "label": "Tradition 14 (spring pilgrimage faith, west Bēsadō)"
+  "code": 36,
+  "label": "Tradition 36 (spring-keepers' covenant, west Bēsadō)"
+ },
+ {
+  "id": "relig-231n-0726e",
+  "key": "festival-league-3",
+  "group": "great",
+  "kind": "festival league",
+  "powers": null,
+  "mode": "trade",
+  "note": "towns bound together by a shared calendar of festivals and games",
+  "homeland": {
+   "lat": 23.14,
+   "lon": 72.55,
+   "where": "northwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 3450,
+  "followers": 41145188,
+  "regions_majority": 15,
+  "second_centres": [
+   {
+    "lat": 5.74,
+    "lon": 112.19,
+    "where": "south Ēkudō",
+    "kind": "trading city"
+   },
+   {
+    "lat": 43.58,
+    "lon": 119.64,
+    "where": "northeast Ēkudō",
+    "kind": "trading city"
+   }
+  ],
+  "regions_present": 4770,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.432,
+  "language_families_reached": 4,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.432
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.343
+   ],
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.175
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.041
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.003
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.942,
+   "Nuzudō": 0.017,
+   "islands": 0.041
+  },
+  "code": 8,
+  "label": "Tradition 8 (festival league, northwest Ēkudō)"
  },
  {
   "id": "relig-390s-1450w",
   "key": "state-3",
   "group": "great",
   "kind": "ancestor-state cult",
+  "powers": "ascended ancestors",
   "mode": "state",
   "note": "the king's ancestors are the state's powers; court history is ritual",
   "homeland": {
@@ -115,30 +171,272 @@
    "place": null
   },
   "start_years_ago": 3400,
-  "followers": 125520400,
-  "regions_majority": 1721,
-  "second_centres": [],
-  "regions_present": 2340,
+  "followers": 69472312,
+  "regions_majority": 642,
+  "second_centres": [
+   {
+    "lat": -16.0,
+    "lon": 80.46,
+    "where": "southwest Ēkudō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 2127,
   "homeland_language": "Family 5 (west Selidō grain farmers)",
   "liturgical_language": true,
-  "followers_in_homeland_family": 0.597,
+  "followers_in_homeland_family": 0.719,
   "language_families_reached": 4,
   "top_language_families": [
    [
     "Family 5 (west Selidō grain farmers)",
-    0.597
+    0.719
    ],
    [
     "Family 2 (west Bēsadō grain farmers)",
-    0.307
+    0.194
    ],
    [
     "Family 27 (central Selidō grain farmers)",
-    0.052
+    0.033
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.027
    ],
    [
     "Family 29 (south Bēsadō steppe herders)",
-    0.026
+    0.014
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.034,
+   "Selidō": 0.962
+  },
+  "code": 1,
+  "label": "Tradition 1 (ancestor-state cult, west Selidō)"
+ },
+ {
+  "id": "relig-350s-1193w",
+  "key": "mask-feeders-1",
+  "group": "great",
+  "kind": "mask-feeders",
+  "powers": "deception",
+  "mode": "pilgrimage",
+  "note": "a mask-power fed in public while the true power is kept hungry",
+  "homeland": {
+   "lat": -34.95,
+   "lon": -119.31,
+   "where": "central Selidō",
+   "place": null
+  },
+  "start_years_ago": 3400,
+  "followers": 19652294,
+  "regions_majority": 117,
+  "second_centres": [],
+  "regions_present": 723,
+  "homeland_language": "Family 5 (west Selidō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.462,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.536
+   ],
+   [
+    "Family 5 (west Selidō grain farmers)",
+    0.462
+   ],
+   [
+    "Family 29 (south Bēsadō steppe herders)",
+    0.001
+   ],
+   [
+    "Family 38 (island seafarers)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 1.0
+  },
+  "code": 18,
+  "label": "Tradition 18 (mask-feeders, central Selidō)"
+ },
+ {
+  "id": "relig-013s-1254e",
+  "key": "god-farmers-1",
+  "group": "great",
+  "kind": "god-farmers' guild",
+  "powers": "husbandry",
+  "mode": "elite",
+  "note": "a guild that raises young powers to order, for towns and patrons that can pay",
+  "homeland": {
+   "lat": -1.33,
+   "lon": 125.38,
+   "where": "southeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 3250,
+  "followers": 1186065,
+  "regions_majority": 0,
+  "second_centres": [
+   {
+    "lat": -11.42,
+    "lon": 134.69,
+    "where": "southeast Ēkudō",
+    "kind": "trading city"
+   }
+  ],
+  "regions_present": 20,
+  "homeland_language": "Family 18 (northeast Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.462,
+  "language_families_reached": 4,
+  "top_language_families": [
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.462
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.247
+   ],
+   [
+    "Family 12 (southeast Ēkudō grain farmers)",
+    0.15
+   ],
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.141
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 72,
+  "label": "Tradition 72 (god-farmers' guild, southeast Ēkudō)"
+ },
+ {
+  "id": "relig-357s-1403w",
+  "key": "healers-3",
+  "group": "great",
+  "kind": "healing order",
+  "powers": null,
+  "mode": "monastic",
+  "note": "a medicine of the body and its pattern, taught as a way of life",
+  "homeland": {
+   "lat": -35.69,
+   "lon": -140.32,
+   "where": "west Selidō",
+   "place": null
+  },
+  "start_years_ago": 3250,
+  "followers": 1224220,
+  "regions_majority": 0,
+  "second_centres": [],
+  "regions_present": 42,
+  "homeland_language": "Family 5 (west Selidō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 5 (west Selidō grain farmers)",
+    1.0
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 1.0
+  },
+  "code": 70,
+  "label": "Tradition 70 (healing order, west Selidō)"
+ },
+ {
+  "id": "relig-131n-0860w",
+  "key": "strange-mediums-1",
+  "group": "great",
+  "kind": "mediums of a strange power",
+  "powers": "never-alive power",
+  "mode": "monastic",
+  "note": "mediums of a power that was never alive and does not think like a person",
+  "homeland": {
+   "lat": 13.11,
+   "lon": -86.0,
+   "where": "central Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 3200,
+  "followers": 3177799,
+  "regions_majority": 0,
+  "second_centres": [
+   {
+    "lat": -0.04,
+    "lon": -99.36,
+    "where": "west Bēsadō",
+    "kind": "mission"
+   }
+  ],
+  "regions_present": 421,
+  "homeland_language": "Family 15 (northwest Bēsadō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.38,
+  "language_families_reached": 4,
+  "top_language_families": [
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.514
+   ],
+   [
+    "Family 15 (northwest Bēsadō steppe herders)",
+    0.38
+   ],
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.083
+   ],
+   [
+    "Family 38 (island seafarers)",
+    0.021
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.987,
+   "islands": 0.013
+  },
+  "code": 57,
+  "label": "Tradition 57 (mediums of a strange power, central Bēsadō)"
+ },
+ {
+  "id": "relig-056s-1623e",
+  "key": "millenarian-1",
+  "group": "great",
+  "kind": "millenarian movement",
+  "powers": null,
+  "mode": "prophetic",
+  "note": "a young movement awaiting the end of the age, led by a prophet",
+  "homeland": {
+   "lat": -5.57,
+   "lon": 162.29,
+   "where": "large-island",
+   "place": null
+  },
+  "start_years_ago": 3100,
+  "followers": 2404801,
+  "regions_majority": 44,
+  "second_centres": [],
+  "regions_present": 136,
+  "homeland_language": "Family 12 (southeast Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.991,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 12 (southeast Ēkudō grain farmers)",
+    0.991
    ],
    [
     "Family 38 (island seafarers)",
@@ -146,18 +444,17 @@
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.015,
-   "Selidō": 0.972,
-   "islands": 0.013
+   "islands": 1.0
   },
-  "code": 3,
-  "label": "Tradition 3 (ancestor-state cult, west Selidō)"
+  "code": 64,
+  "label": "Tradition 64 (millenarian movement, large-island)"
  },
  {
   "id": "relig-206s-0364w",
   "key": "dissolution",
   "group": "great",
   "kind": "contemplative school",
+  "powers": "starvation",
   "mode": "monastic",
   "note": "teaches that no self survives and that powers are parasites to be starved",
   "homeland": {
@@ -167,60 +464,56 @@
    "place": null
   },
   "start_years_ago": 3000,
-  "followers": 39173494,
+  "followers": 21252091,
   "regions_majority": 0,
   "second_centres": [
    {
-    "lat": 44.18,
-    "lon": -132.41,
-    "where": "northwest Bēsadō",
-    "kind": "mission"
-   },
-   {
-    "lat": -10.58,
-    "lon": -87.76,
-    "where": "south Bēsadō",
+    "lat": -51.06,
+    "lon": -82.72,
+    "where": "island",
     "kind": "mission"
    }
   ],
-  "regions_present": 2473,
+  "regions_present": 954,
   "homeland_language": "Family 20 (southeast Bēsadō desert herders)",
   "liturgical_language": true,
-  "followers_in_homeland_family": 0.306,
+  "followers_in_homeland_family": 0.426,
   "language_families_reached": 5,
   "top_language_families": [
    [
-    "Family 13 (southeast Bēsadō steppe herders)",
-    0.338
+    "Family 20 (southeast Bēsadō desert herders)",
+    0.426
    ],
    [
-    "Family 20 (southeast Bēsadō desert herders)",
-    0.306
+    "Family 13 (southeast Bēsadō steppe herders)",
+    0.223
    ],
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.179
-   ],
-   [
-    "Family 24 (northwest Bēsadō grain farmers)",
-    0.053
+    0.181
    ],
    [
     "Family 37 (southeast Bēsadō resettlers)",
-    0.035
+    0.062
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.05
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.998
+   "Bēsadō": 0.939,
+   "islands": 0.061
   },
-  "code": 6,
-  "label": "Tradition 6 (contemplative school, southeast Bēsadō)"
+  "code": 15,
+  "label": "Tradition 15 (contemplative school, southeast Bēsadō)"
  },
  {
   "id": "relig-434n-1542e",
   "key": "state-1",
   "group": "great",
   "kind": "state god-husbandry",
+  "powers": "husbandry",
   "mode": "state",
   "note": "an imperial priesthood that keeps a few great powers in shape by keeping their myths",
   "homeland": {
@@ -230,50 +523,182 @@
    "place": null
   },
   "start_years_ago": 3000,
-  "followers": 130691120,
-  "regions_majority": 1773,
-  "second_centres": [],
-  "regions_present": 3012,
+  "followers": 54065062,
+  "regions_majority": 140,
+  "second_centres": [
+   {
+    "lat": -13.42,
+    "lon": 78.88,
+    "where": "southwest Ēkudō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 2153,
   "homeland_language": "Family 3 (northeast Ēkudō grain farmers)",
   "liturgical_language": true,
-  "followers_in_homeland_family": 0.923,
-  "language_families_reached": 3,
+  "followers_in_homeland_family": 0.942,
+  "language_families_reached": 1,
   "top_language_families": [
    [
     "Family 3 (northeast Ēkudō grain farmers)",
-    0.923
+    0.942
    ],
    [
-    "Family 18 (northeast Ēkudō grain farmers)",
-    0.039
+    "Family 48 (southwest Ēkudō lowland relics)",
+    0.011
    ],
    [
     "Family 31 (northeast Ēkudō steppe herders)",
-    0.028
+    0.011
    ],
    [
-    "Family 51 (east Ēkudō lowland relics)",
-    0.006
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.011
    ],
    [
-    "Family 69 (east Ēkudō lowland relics)",
-    0.001
+    "Family 50 (southwest Ēkudō lowland relics)",
+    0.008
    ]
   ],
   "by_continent": {
-   "Ēkudō": 0.982,
-   "islands": 0.018
+   "Ēkudō": 0.972,
+   "islands": 0.028
   },
-  "code": 2,
-  "label": "Tradition 2 (state god-husbandry, northeast Ēkudō)"
+  "code": 5,
+  "label": "Tradition 5 (state god-husbandry, northeast Ēkudō)"
+ },
+ {
+  "id": "relig-332s-0972e",
+  "key": "festival-league-1",
+  "group": "great",
+  "kind": "festival league",
+  "powers": null,
+  "mode": "trade",
+  "note": "towns bound together by a shared calendar of festivals and games",
+  "homeland": {
+   "lat": -33.24,
+   "lon": 97.16,
+   "where": "south Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 3000,
+  "followers": 33860140,
+  "regions_majority": 6,
+  "second_centres": [
+   {
+    "lat": -13.59,
+    "lon": 75.45,
+    "where": "southwest Ēkudō",
+    "kind": "trading city"
+   },
+   {
+    "lat": 25.86,
+    "lon": 102.61,
+    "where": "north Ēkudō",
+    "kind": "trading city"
+   }
+  ],
+  "regions_present": 3379,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.534,
+  "language_families_reached": 5,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.534
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.304
+   ],
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.081
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.04
+   ],
+   [
+    "Family 41 (south Ēkudō grain farmers)",
+    0.024
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.994
+  },
+  "code": 9,
+  "label": "Tradition 9 (festival league, south Ēkudō)"
+ },
+ {
+  "id": "relig-484s-1282w",
+  "key": "clean-death-1",
+  "group": "great",
+  "kind": "school of the clean death",
+  "powers": null,
+  "mode": "monastic",
+  "note": "training to die whole and dissolve cleanly, leaving nothing to be absorbed",
+  "homeland": {
+   "lat": -48.37,
+   "lon": -128.18,
+   "where": "central Selidō",
+   "place": null
+  },
+  "start_years_ago": 2950,
+  "followers": 10003641,
+  "regions_majority": 0,
+  "second_centres": [
+   {
+    "lat": -50.37,
+    "lon": -74.79,
+    "where": "south Bēsadō",
+    "kind": "mission"
+   }
+  ],
+  "regions_present": 518,
+  "homeland_language": "Family 5 (west Selidō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.704,
+  "language_families_reached": 5,
+  "top_language_families": [
+   [
+    "Family 5 (west Selidō grain farmers)",
+    0.704
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.119
+   ],
+   [
+    "Family 27 (central Selidō grain farmers)",
+    0.088
+   ],
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.046
+   ],
+   [
+    "Family 29 (south Bēsadō steppe herders)",
+    0.038
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.152,
+   "Selidō": 0.834,
+   "islands": 0.013
+  },
+  "code": 31,
+  "label": "Tradition 31 (school of the clean death, central Selidō)"
  },
  {
   "id": "relig-461n-0234e",
   "key": "state-2",
   "group": "great",
-  "kind": "state god-husbandry",
+  "kind": "bound-god wardens",
+  "powers": "captivity",
   "mode": "state",
-  "note": "a state cult of great powers and the royal ancestors",
+  "note": "a state that holds its gods in wards and feeds them just enough",
   "homeland": {
    "lat": 46.12,
    "lon": 23.36,
@@ -281,26 +706,478 @@
    "place": null
   },
   "start_years_ago": 2900,
-  "followers": 50825810,
-  "regions_majority": 380,
-  "second_centres": [],
-  "regions_present": 1846,
+  "followers": 24618117,
+  "regions_majority": 45,
+  "second_centres": [
+   {
+    "lat": 20.84,
+    "lon": 146.03,
+    "where": "east Ēkudō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 730,
   "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
   "liturgical_language": true,
-  "followers_in_homeland_family": 0.752,
+  "followers_in_homeland_family": 0.91,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.91
+   ],
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.043
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.04
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.005
+   ],
+   [
+    "Family 69 (east Ēkudō lowland relics)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.996
+  },
+  "code": 13,
+  "label": "Tradition 13 (bound-god wardens, northwest Ēkudō)"
+ },
+ {
+  "id": "relig-087n-0690w",
+  "key": "trance-dance-1",
+  "group": "great",
+  "kind": "ecstatic trance-dance",
+  "powers": null,
+  "mode": "prophetic",
+  "note": "night dances to trance; no gods are needed, only the dance",
+  "homeland": {
+   "lat": 8.66,
+   "lon": -68.95,
+   "where": "east Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 2900,
+  "followers": 108750,
+  "regions_majority": 0,
+  "second_centres": [],
+  "regions_present": 11,
+  "homeland_language": "Family 8 (central Bēsadō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    1.0
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 1.0
+  },
+  "code": 80,
+  "label": "Tradition 80 (ecstatic trance-dance, east Bēsadō)"
+ },
+ {
+  "id": "relig-167n-0900e",
+  "key": "healers-2",
+  "group": "great",
+  "kind": "healing order",
+  "powers": null,
+  "mode": "monastic",
+  "note": "a medicine of the body and its pattern, taught as a way of life",
+  "homeland": {
+   "lat": 16.74,
+   "lon": 89.96,
+   "where": "central Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2800,
+  "followers": 1749761,
+  "regions_majority": 0,
+  "second_centres": [
+   {
+    "lat": 19.14,
+    "lon": 108.33,
+    "where": "central Ēkudō",
+    "kind": "mission"
+   }
+  ],
+  "regions_present": 289,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.45,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.55
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.45
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 67,
+  "label": "Tradition 67 (healing order, central Ēkudō)"
+ },
+ {
+  "id": "relig-110s-1227e",
+  "key": "festival-league-2",
+  "group": "great",
+  "kind": "festival league",
+  "powers": null,
+  "mode": "trade",
+  "note": "towns bound together by a shared calendar of festivals and games",
+  "homeland": {
+   "lat": -11.03,
+   "lon": 122.74,
+   "where": "southeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2800,
+  "followers": 10143260,
+  "regions_majority": 0,
+  "second_centres": [
+   {
+    "lat": -18.62,
+    "lon": 79.15,
+    "where": "southwest Ēkudō",
+    "kind": "trading city"
+   },
+   {
+    "lat": -19.7,
+    "lon": 140.14,
+    "where": "southeast Ēkudō",
+    "kind": "trading city"
+   }
+  ],
+  "regions_present": 812,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.367,
+  "language_families_reached": 4,
+  "top_language_families": [
+   [
+    "Family 12 (southeast Ēkudō grain farmers)",
+    0.44
+   ],
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.367
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.098
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.088
+   ],
+   [
+    "Family 87 (southeast Ēkudō lowland relics)",
+    0.005
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.997
+  },
+  "code": 30,
+  "label": "Tradition 30 (festival league, southeast Ēkudō)"
+ },
+ {
+  "id": "relig-460n-1408e",
+  "key": "diviners-4",
+  "group": "great",
+  "kind": "diviners' network",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "oracle sites joined in a network; divination is unreliable, and they know it",
+  "homeland": {
+   "lat": 45.95,
+   "lon": 140.84,
+   "where": "northeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2750,
+  "followers": 47517545,
+  "regions_majority": 98,
+  "second_centres": [],
+  "regions_present": 2393,
+  "homeland_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.953,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.953
+   ],
+   [
+    "Family 31 (northeast Ēkudō steppe herders)",
+    0.024
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.022
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.001
+   ],
+   [
+    "Family 124 (north Ēkudō resettlers)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.996
+  },
+  "code": 7,
+  "label": "Tradition 7 (diviners' network, northeast Ēkudō)"
+ },
+ {
+  "id": "relig-417n-0597e",
+  "key": "lineage-law-2",
+  "group": "great",
+  "kind": "lineage law",
+  "powers": null,
+  "mode": "state",
+  "note": "religion as the law of the lineage: rites, inheritance, purity of descent",
+  "homeland": {
+   "lat": 41.73,
+   "lon": 59.72,
+   "where": "northwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2700,
+  "followers": 10267024,
+  "regions_majority": 57,
+  "second_centres": [
+   {
+    "lat": -16.48,
+    "lon": 76.51,
+    "where": "southwest Ēkudō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 251,
+  "homeland_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.987,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.987
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.013
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 28,
+  "label": "Tradition 28 (lineage law, northwest Ēkudō)"
+ },
+ {
+  "id": "relig-483n-0563e",
+  "key": "lineage-law-3",
+  "group": "great",
+  "kind": "lineage law",
+  "powers": null,
+  "mode": "state",
+  "note": "religion as the law of the lineage: rites, inheritance, purity of descent",
+  "homeland": {
+   "lat": 48.25,
+   "lon": 56.34,
+   "where": "northwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2700,
+  "followers": 18226928,
+  "regions_majority": 170,
+  "second_centres": [
+   {
+    "lat": -5.59,
+    "lon": -122.74,
+    "where": "southwest Bēsadō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 524,
+  "homeland_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.951,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.951
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.048
+   ],
+   [
+    "Family 38 (island seafarers)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.049,
+   "Ēkudō": 0.95
+  },
+  "code": 20,
+  "label": "Tradition 20 (lineage law, northwest Ēkudō)"
+ },
+ {
+  "id": "relig-337s-1076e",
+  "key": "wanderers-2",
+  "group": "great",
+  "kind": "ascetic wanderers",
+  "powers": null,
+  "mode": "monastic",
+  "note": "renouncers who own nothing and walk until they dissolve",
+  "homeland": {
+   "lat": -33.74,
+   "lon": 107.62,
+   "where": "south Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2650,
+  "followers": 10232978,
+  "regions_majority": 147,
+  "second_centres": [],
+  "regions_present": 769,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.973,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.973
+   ],
+   [
+    "Family 41 (south Ēkudō grain farmers)",
+    0.021
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.006
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.995
+  },
+  "code": 29,
+  "label": "Tradition 29 (ascetic wanderers, south Ēkudō)"
+ },
+ {
+  "id": "relig-264n-1434e",
+  "key": "pacifists-3",
+  "group": "great",
+  "kind": "peace communes",
+  "powers": null,
+  "mode": "monastic",
+  "note": "communes that refuse violence and live by shared labour",
+  "homeland": {
+   "lat": 26.36,
+   "lon": 143.39,
+   "where": "northeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2650,
+  "followers": 3264724,
+  "regions_majority": 0,
+  "second_centres": [],
+  "regions_present": 78,
+  "homeland_language": "Family 18 (northeast Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.306,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.453
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.306
+   ],
+   [
+    "Family 51 (east Ēkudō lowland relics)",
+    0.226
+   ],
+   [
+    "Family 199 (northeast Ēkudō lowland relics)",
+    0.009
+   ],
+   [
+    "Family 94 (east Ēkudō lowland relics)",
+    0.004
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 55,
+  "label": "Tradition 55 (peace communes, northeast Ēkudō)"
+ },
+ {
+  "id": "relig-228n-0357e",
+  "key": "wanderers-3",
+  "group": "great",
+  "kind": "ascetic wanderers",
+  "powers": null,
+  "mode": "monastic",
+  "note": "renouncers who own nothing and walk until they dissolve",
+  "homeland": {
+   "lat": 22.8,
+   "lon": 35.73,
+   "where": "central Nuzudō",
+   "place": null
+  },
+  "start_years_ago": 2600,
+  "followers": 8864864,
+  "regions_majority": 26,
+  "second_centres": [
+   {
+    "lat": 40.57,
+    "lon": 36.73,
+    "where": "northwest Ēkudō",
+    "kind": "mission"
+   }
+  ],
+  "regions_present": 617,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.918,
   "language_families_reached": 2,
   "top_language_families": [
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.752
+    0.918
    ],
    [
     "Family 7 (northwest Ēkudō grain farmers)",
-    0.236
+    0.08
    ],
    [
     "Family 34 (island seafarers)",
-    0.011
+    0.001
    ],
    [
     "Family 95 (island seafarers)",
@@ -308,20 +1185,289 @@
    ]
   ],
   "by_continent": {
-   "Ēkudō": 0.834,
-   "Nuzudō": 0.135,
-   "islands": 0.031
+   "Ēkudō": 0.078,
+   "Nuzudō": 0.853,
+   "islands": 0.069
   },
-  "code": 5,
-  "label": "Tradition 5 (state god-husbandry, northwest Ēkudō)"
+  "code": 35,
+  "label": "Tradition 35 (ascetic wanderers, central Nuzudō)"
+ },
+ {
+  "id": "relig-357s-0806e",
+  "key": "self-ascenders-1",
+  "group": "great",
+  "kind": "self-ascension sect",
+  "powers": "self-ascension",
+  "mode": "elite",
+  "note": "adepts who try to make themselves powers by compelling attention",
+  "homeland": {
+   "lat": -35.71,
+   "lon": 80.64,
+   "where": "southwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2550,
+  "followers": 1458593,
+  "regions_majority": 0,
+  "second_centres": [],
+  "regions_present": 30,
+  "homeland_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.797,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.797
+   ],
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.202
+   ],
+   [
+    "Family 41 (south Ēkudō grain farmers)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 68,
+  "label": "Tradition 68 (self-ascension sect, southwest Ēkudō)"
+ },
+ {
+  "id": "relig-348n-0789w",
+  "key": "star-reckoners-1",
+  "group": "great",
+  "kind": "star reckoners",
+  "powers": null,
+  "mode": "elite",
+  "note": "astronomers whose calendar orders the year and reads the eclipses",
+  "homeland": {
+   "lat": 34.78,
+   "lon": -78.88,
+   "where": "north Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 2550,
+  "followers": 1178069,
+  "regions_majority": 0,
+  "second_centres": [
+   {
+    "lat": 43.14,
+    "lon": 38.08,
+    "where": "northwest Ēkudō",
+    "kind": "trading city"
+   }
+  ],
+  "regions_present": 25,
+  "homeland_language": "Family 15 (northwest Bēsadō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.609,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 15 (northwest Bēsadō steppe herders)",
+    0.609
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.215
+   ],
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.15
+   ],
+   [
+    "Family 89 (northeast Bēsadō desert herders)",
+    0.019
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.005
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.766,
+   "Ēkudō": 0.212,
+   "islands": 0.022
+  },
+  "code": 73,
+  "label": "Tradition 73 (star reckoners, north Bēsadō)"
+ },
+ {
+  "id": "relig-136n-1075e",
+  "key": "beast-gods-1",
+  "group": "great",
+  "kind": "veneration of living beings",
+  "powers": "worshipped beings",
+  "mode": "pilgrimage",
+  "note": "great beasts, Hempelar or Khemguli honoured as living gods",
+  "homeland": {
+   "lat": 13.64,
+   "lon": 107.53,
+   "where": "central Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2500,
+  "followers": 5129029,
+  "regions_majority": 12,
+  "second_centres": [],
+  "regions_present": 546,
+  "homeland_language": "Family 10 (north Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.79,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.79
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.208
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.002
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.997
+  },
+  "code": 49,
+  "label": "Tradition 49 (veneration of living beings, central Ēkudō)"
+ },
+ {
+  "id": "relig-112n-0745w",
+  "key": "dreamers-1",
+  "group": "great",
+  "kind": "dream readers",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "revelation by dreams, read and shared among the dreamers' lodges",
+  "homeland": {
+   "lat": 11.23,
+   "lon": -74.49,
+   "where": "central Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 2500,
+  "followers": 6602814,
+  "regions_majority": 47,
+  "second_centres": [],
+  "regions_present": 631,
+  "homeland_language": "Family 8 (central Bēsadō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.732,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.732
+   ],
+   [
+    "Family 15 (northwest Bēsadō steppe herders)",
+    0.237
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.029
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.002
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.926,
+   "islands": 0.074
+  },
+  "code": 43,
+  "label": "Tradition 43 (dream readers, central Bēsadō)"
+ },
+ {
+  "id": "relig-148s-1068e",
+  "key": "rebirth-lineage-1",
+  "group": "great",
+  "kind": "rebirth lineages",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "families that track old souls through children marked by the dead",
+  "homeland": {
+   "lat": -14.79,
+   "lon": 106.83,
+   "where": "south Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2400,
+  "followers": 891324,
+  "regions_majority": 27,
+  "second_centres": [],
+  "regions_present": 145,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    1.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 74,
+  "label": "Tradition 74 (rebirth lineages, south Ēkudō)"
+ },
+ {
+  "id": "relig-309s-1291w",
+  "key": "pacifists-1",
+  "group": "great",
+  "kind": "peace communes",
+  "powers": null,
+  "mode": "monastic",
+  "note": "communes that refuse violence and live by shared labour",
+  "homeland": {
+   "lat": -30.85,
+   "lon": -129.07,
+   "where": "north Selidō",
+   "place": null
+  },
+  "start_years_ago": 2350,
+  "followers": 660747,
+  "regions_majority": 3,
+  "second_centres": [],
+  "regions_present": 54,
+  "homeland_language": "Family 5 (west Selidō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.999,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 5 (west Selidō grain farmers)",
+    0.999
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 1.0
+  },
+  "code": 76,
+  "label": "Tradition 76 (peace communes, north Selidō)"
  },
  {
   "id": "relig-255n-0232e",
   "key": "civic",
   "group": "great",
   "kind": "civic philosophy",
+  "powers": null,
   "mode": "elite",
-  "note": "an ethic of coherence and civic powers, held by townspeople and officials",
+  "note": "an ethic of coherence held by townspeople and officials",
   "homeland": {
    "lat": 25.53,
    "lon": 23.25,
@@ -329,62 +1475,672 @@
    "place": null
   },
   "start_years_ago": 2250,
-  "followers": 17028418,
-  "regions_majority": 1,
+  "followers": 3649659,
+  "regions_majority": 0,
   "second_centres": [
    {
-    "lat": -28.86,
-    "lon": 101.03,
+    "lat": 3.64,
+    "lon": 93.38,
     "where": "south Ēkudō",
-    "kind": "trading city"
-   },
-   {
-    "lat": -17.19,
-    "lon": 81.87,
-    "where": "southwest Ēkudō",
     "kind": "trading city"
    }
   ],
-  "regions_present": 336,
+  "regions_present": 65,
   "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
   "liturgical_language": true,
-  "followers_in_homeland_family": 0.444,
-  "language_families_reached": 5,
+  "followers_in_homeland_family": 0.979,
+  "language_families_reached": 1,
   "top_language_families": [
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.444
+    0.979
    ],
    [
-    "Family 4 (southeast Ēkudō steppe herders)",
-    0.166
+    "Family 34 (island seafarers)",
+    0.018
    ],
    [
     "Family 7 (northwest Ēkudō grain farmers)",
-    0.156
+    0.003
    ],
    [
-    "Family 6 (southwest Ēkudō grain farmers)",
-    0.131
-   ],
-   [
-    "Family 25 (south Ēkudō resettlers)",
-    0.024
+    "Family 10 (north Ēkudō grain farmers)",
+    0.0
    ]
   ],
   "by_continent": {
-   "Ēkudō": 0.714,
-   "Nuzudō": 0.19,
-   "islands": 0.089
+   "Ēkudō": 0.109,
+   "Nuzudō": 0.799,
+   "islands": 0.092
   },
-  "code": 11,
-  "label": "Tradition 11 (civic philosophy, central Nuzudō)"
+  "code": 54,
+  "label": "Tradition 54 (civic philosophy, central Nuzudō)"
+ },
+ {
+  "id": "relig-302s-1350w",
+  "key": "name-forgetters-2",
+  "group": "great",
+  "kind": "name-forgetters",
+  "powers": "oblivion",
+  "mode": "pilgrimage",
+  "note": "a discipline of forgetting a dangerous power's name so that it starves",
+  "homeland": {
+   "lat": -30.18,
+   "lon": -135.04,
+   "where": "north Selidō",
+   "place": null
+  },
+  "start_years_ago": 2200,
+  "followers": 5914026,
+  "regions_majority": 72,
+  "second_centres": [],
+  "regions_present": 291,
+  "homeland_language": "Family 5 (west Selidō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.97,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 5 (west Selidō grain farmers)",
+    0.97
+   ],
+   [
+    "Family 38 (island seafarers)",
+    0.03
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 0.999
+  },
+  "code": 46,
+  "label": "Tradition 46 (name-forgetters, north Selidō)"
+ },
+ {
+  "id": "relig-235n-0896e",
+  "key": "diviners-2",
+  "group": "great",
+  "kind": "diviners' network",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "oracle sites joined in a network; divination is unreliable, and they know it",
+  "homeland": {
+   "lat": 23.51,
+   "lon": 89.6,
+   "where": "north Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2150,
+  "followers": 20051435,
+  "regions_majority": 175,
+  "second_centres": [],
+  "regions_present": 1515,
+  "homeland_language": "Family 10 (north Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.773,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.773
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.139
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.084
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.004
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.992
+  },
+  "code": 16,
+  "label": "Tradition 16 (diviners' network, north Ēkudō)"
+ },
+ {
+  "id": "relig-175s-0813e",
+  "key": "monsoon-keepers-1",
+  "group": "great",
+  "kind": "monsoon keepers",
+  "powers": "process power",
+  "mode": "state",
+  "note": "a calendar priesthood that feeds the monsoon power at its turnings",
+  "homeland": {
+   "lat": -17.52,
+   "lon": 81.25,
+   "where": "southwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2150,
+  "followers": 63985460,
+  "regions_majority": 523,
+  "second_centres": [
+   {
+    "lat": 44.18,
+    "lon": -132.41,
+    "where": "northwest Bēsadō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 2206,
+  "homeland_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.329,
+  "language_families_reached": 8,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.345
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.329
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.088
+   ],
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.076
+   ],
+   [
+    "Family 24 (northwest Bēsadō grain farmers)",
+    0.034
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.034,
+   "Ēkudō": 0.963
+  },
+  "code": 2,
+  "label": "Tradition 2 (monsoon keepers, southwest Ēkudō)"
+ },
+ {
+  "id": "relig-468n-1325e",
+  "key": "rebirth-lineage-2",
+  "group": "great",
+  "kind": "rebirth lineages",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "families that track old souls through children marked by the dead",
+  "homeland": {
+   "lat": 46.82,
+   "lon": 132.52,
+   "where": "northeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2100,
+  "followers": 22049414,
+  "regions_majority": 318,
+  "second_centres": [],
+  "regions_present": 835,
+  "homeland_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.927,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.927
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.066
+   ],
+   [
+    "Family 31 (northeast Ēkudō steppe herders)",
+    0.007
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.999
+  },
+  "code": 14,
+  "label": "Tradition 14 (rebirth lineages, northeast Ēkudō)"
+ },
+ {
+  "id": "relig-072n-0871e",
+  "key": "memory-school-3",
+  "group": "great",
+  "kind": "memory school",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "keeping the names and deeds of the dead without calling them back",
+  "homeland": {
+   "lat": 7.15,
+   "lon": 87.06,
+   "where": "west Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2100,
+  "followers": 2501654,
+  "regions_majority": 17,
+  "second_centres": [],
+  "regions_present": 143,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    1.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 62,
+  "label": "Tradition 62 (memory school, west Ēkudō)"
+ },
+ {
+  "id": "relig-401s-1085w",
+  "key": "memory-school-2",
+  "group": "great",
+  "kind": "memory school",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "keeping the names and deeds of the dead without calling them back",
+  "homeland": {
+   "lat": -40.11,
+   "lon": -108.5,
+   "where": "east Selidō",
+   "place": null
+  },
+  "start_years_ago": 2050,
+  "followers": 16324338,
+  "regions_majority": 118,
+  "second_centres": [],
+  "regions_present": 414,
+  "homeland_language": "Family 2 (west Bēsadō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.952,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.952
+   ],
+   [
+    "Family 5 (west Selidō grain farmers)",
+    0.024
+   ],
+   [
+    "Family 29 (south Bēsadō steppe herders)",
+    0.014
+   ],
+   [
+    "Family 27 (central Selidō grain farmers)",
+    0.01
+   ],
+   [
+    "Family 38 (island seafarers)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 0.999
+  },
+  "code": 22,
+  "label": "Tradition 22 (memory school, east Selidō)"
+ },
+ {
+  "id": "relig-026s-0555w",
+  "key": "memory-school-1",
+  "group": "great",
+  "kind": "memory school",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "keeping the names and deeds of the dead without calling them back",
+  "homeland": {
+   "lat": -2.57,
+   "lon": -55.5,
+   "where": "southeast Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 2000,
+  "followers": 5458166,
+  "regions_majority": 17,
+  "second_centres": [],
+  "regions_present": 444,
+  "homeland_language": "Family 8 (central Bēsadō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.825,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.825
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.146
+   ],
+   [
+    "Family 20 (southeast Bēsadō desert herders)",
+    0.016
+   ],
+   [
+    "Family 37 (southeast Bēsadō resettlers)",
+    0.01
+   ],
+   [
+    "Family 137 (southeast Bēsadō highland relics)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 1.0
+  },
+  "code": 47,
+  "label": "Tradition 47 (memory school, southeast Bēsadō)"
+ },
+ {
+  "id": "relig-458s-1008e",
+  "key": "ancestor-ladder-3",
+  "group": "great",
+  "kind": "ancestor ladder",
+  "powers": "ascended ancestors",
+  "mode": "state",
+  "note": "lineage founders raised step by step into small powers by their descendants",
+  "homeland": {
+   "lat": -45.85,
+   "lon": 100.82,
+   "where": "south Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2000,
+  "followers": 25131394,
+  "regions_majority": 322,
+  "second_centres": [
+   {
+    "lat": 1.62,
+    "lon": -93.21,
+    "where": "west Bēsadō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 954,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.923,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.923
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.054
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.023
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.054,
+   "Ēkudō": 0.944
+  },
+  "code": 12,
+  "label": "Tradition 12 (ancestor ladder, south Ēkudō)"
+ },
+ {
+  "id": "relig-403n-0951e",
+  "key": "pacifists-4",
+  "group": "great",
+  "kind": "peace communes",
+  "powers": null,
+  "mode": "monastic",
+  "note": "communes that refuse violence and live by shared labour",
+  "homeland": {
+   "lat": 40.28,
+   "lon": 95.05,
+   "where": "north Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 2000,
+  "followers": 7264987,
+  "regions_majority": 1,
+  "second_centres": [],
+  "regions_present": 482,
+  "homeland_language": "Family 18 (northeast Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.348,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.404
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.348
+   ],
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.238
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.009
+   ],
+   [
+    "Family 171 (north Ēkudō lowland relics)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.997
+  },
+  "code": 41,
+  "label": "Tradition 41 (peace communes, north Ēkudō)"
+ },
+ {
+  "id": "relig-524n-0334e",
+  "key": "herd-power-1",
+  "group": "great",
+  "kind": "herd-migration power",
+  "powers": "process power",
+  "mode": "prophetic",
+  "note": "the power of the great migration, followed and fed by the herding clans",
+  "homeland": {
+   "lat": 52.4,
+   "lon": 33.41,
+   "where": "northwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 1950,
+  "followers": 156554,
+  "regions_majority": 4,
+  "second_centres": [],
+  "regions_present": 9,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    1.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 79,
+  "label": "Tradition 79 (herd-migration power, northwest Ēkudō)"
+ },
+ {
+  "id": "relig-407s-0388w",
+  "key": "diviners-1",
+  "group": "great",
+  "kind": "diviners' network",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "oracle sites joined in a network; divination is unreliable, and they know it",
+  "homeland": {
+   "lat": -40.72,
+   "lon": -38.84,
+   "where": "southeast Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 1850,
+  "followers": 9302182,
+  "regions_majority": 165,
+  "second_centres": [],
+  "regions_present": 809,
+  "homeland_language": "Family 13 (southeast Bēsadō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.995,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 13 (southeast Bēsadō steppe herders)",
+    0.995
+   ],
+   [
+    "Family 20 (southeast Bēsadō desert herders)",
+    0.004
+   ],
+   [
+    "Family 29 (south Bēsadō steppe herders)",
+    0.0
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.999
+  },
+  "code": 34,
+  "label": "Tradition 34 (diviners' network, southeast Bēsadō)"
+ },
+ {
+  "id": "relig-388s-0276w",
+  "key": "city-power-2",
+  "group": "great",
+  "kind": "city-power cult",
+  "powers": "patronage",
+  "mode": "elite",
+  "note": "a city's own power, fed by its citizens, rival to the next city's",
+  "homeland": {
+   "lat": -38.83,
+   "lon": -27.55,
+   "where": "southeast Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 1850,
+  "followers": 4247105,
+  "regions_majority": 11,
+  "second_centres": [
+   {
+    "lat": 1.37,
+    "lon": -126.69,
+    "where": "west Bēsadō",
+    "kind": "trading city"
+   }
+  ],
+  "regions_present": 163,
+  "homeland_language": "Family 13 (southeast Bēsadō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.549,
+  "language_families_reached": 5,
+  "top_language_families": [
+   [
+    "Family 13 (southeast Bēsadō steppe herders)",
+    0.549
+   ],
+   [
+    "Family 20 (southeast Bēsadō desert herders)",
+    0.244
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.078
+   ],
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.072
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.046
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.979,
+   "islands": 0.021
+  },
+  "code": 52,
+  "label": "Tradition 52 (city-power cult, southeast Bēsadō)"
+ },
+ {
+  "id": "relig-559s-1067w",
+  "key": "diviners-3",
+  "group": "great",
+  "kind": "diviners' network",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "oracle sites joined in a network; divination is unreliable, and they know it",
+  "homeland": {
+   "lat": -55.86,
+   "lon": -106.71,
+   "where": "southeast Selidō",
+   "place": null
+  },
+  "start_years_ago": 1850,
+  "followers": 3235183,
+  "regions_majority": 21,
+  "second_centres": [],
+  "regions_present": 169,
+  "homeland_language": "Family 27 (central Selidō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.715,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 27 (central Selidō grain farmers)",
+    0.715
+   ],
+   [
+    "Family 29 (south Bēsadō steppe herders)",
+    0.153
+   ],
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.132
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 0.999
+  },
+  "code": 56,
+  "label": "Tradition 56 (diviners' network, southeast Selidō)"
  },
  {
   "id": "relig-009s-1129w",
   "key": "state-4",
   "group": "great",
   "kind": "temple pantheon and oracles",
+  "powers": "worship",
   "mode": "state",
   "note": "a crowded pantheon, each power with its temple, oracle and masked festival",
   "homeland": {
@@ -394,47 +2150,56 @@
    "place": null
   },
   "start_years_ago": 1800,
-  "followers": 62521321,
-  "regions_majority": 680,
-  "second_centres": [],
-  "regions_present": 2697,
+  "followers": 50994314,
+  "regions_majority": 322,
+  "second_centres": [
+   {
+    "lat": 18.44,
+    "lon": 146.29,
+    "where": "east Ēkudō",
+    "kind": "colony"
+   }
+  ],
+  "regions_present": 1823,
   "homeland_language": "Family 2 (west Bēsadō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.955,
-  "language_families_reached": 2,
+  "followers_in_homeland_family": 0.963,
+  "language_families_reached": 1,
   "top_language_families": [
    [
     "Family 2 (west Bēsadō grain farmers)",
-    0.955
+    0.963
    ],
    [
     "Family 8 (central Bēsadō grain farmers)",
-    0.029
+    0.015
    ],
    [
     "Family 38 (island seafarers)",
-    0.012
+    0.011
    ],
    [
-    "Family 15 (northwest Bēsadō steppe herders)",
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.005
+   ],
+   [
+    "Family 100 (east Ēkudō rainforest relics)",
     0.003
-   ],
-   [
-    "Family 118 (northwest Bēsadō desert herders)",
-    0.0
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.99
+   "Bēsadō": 0.982,
+   "Ēkudō": 0.011
   },
-  "code": 4,
-  "label": "Tradition 4 (temple pantheon and oracles, west Bēsadō)"
+  "code": 6,
+  "label": "Tradition 6 (temple pantheon and oracles, west Bēsadō)"
  },
  {
   "id": "relig-379n-1036w",
   "key": "caravan",
   "group": "great",
   "kind": "caravan founder-faith",
+  "powers": "ascended founder",
   "mode": "trade",
   "note": "an ascended merchant-lawgiver, portable because he belongs to no place; its holy city is the mirage",
   "homeland": {
@@ -444,69 +2209,103 @@
    "place": "Mirage Country"
   },
   "start_years_ago": 1750,
-  "followers": 339223021,
-  "regions_majority": 2992,
+  "followers": 27901058,
+  "regions_majority": 437,
   "second_centres": [
    {
-    "lat": 25.86,
-    "lon": 102.61,
-    "where": "north Ēkudō",
-    "kind": "trading city"
-   },
-   {
-    "lat": -9.9,
-    "lon": 127.13,
-    "where": "southeast Ēkudō",
-    "kind": "trading city"
-   },
-   {
-    "lat": -35.2,
-    "lon": 90.66,
-    "where": "south Ēkudō",
+    "lat": -10.58,
+    "lon": -87.76,
+    "where": "south Bēsadō",
     "kind": "trading city"
    }
   ],
-  "regions_present": 22345,
+  "regions_present": 4641,
   "homeland_language": "Family 15 (northwest Bēsadō steppe herders)",
   "liturgical_language": true,
-  "followers_in_homeland_family": 0.063,
-  "language_families_reached": 11,
+  "followers_in_homeland_family": 0.403,
+  "language_families_reached": 4,
   "top_language_families": [
    [
-    "Family 4 (southeast Ēkudō steppe herders)",
-    0.163
+    "Family 15 (northwest Bēsadō steppe herders)",
+    0.403
    ],
    [
     "Family 2 (west Bēsadō grain farmers)",
-    0.162
+    0.284
    ],
    [
-    "Family 1 (northwest Ēkudō grain farmers)",
-    0.119
+    "Family 8 (central Bēsadō grain farmers)",
+    0.181
    ],
    [
-    "Family 6 (southwest Ēkudō grain farmers)",
-    0.109
+    "Family 24 (northwest Bēsadō grain farmers)",
+    0.107
    ],
    [
-    "Family 3 (northeast Ēkudō grain farmers)",
-    0.098
+    "Family 38 (island seafarers)",
+    0.007
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.324,
-   "Ēkudō": 0.61,
-   "Nuzudō": 0.033,
-   "islands": 0.027
+   "Bēsadō": 0.974,
+   "islands": 0.023
   },
-  "code": 1,
-  "label": "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
+  "code": 10,
+  "label": "Tradition 10 (caravan founder-faith, northwest Bēsadō)"
+ },
+ {
+  "id": "relig-290s-0209w",
+  "key": "wanderers-1",
+  "group": "great",
+  "kind": "ascetic wanderers",
+  "powers": null,
+  "mode": "monastic",
+  "note": "renouncers who own nothing and walk until they dissolve",
+  "homeland": {
+   "lat": -29.04,
+   "lon": -20.87,
+   "where": "southeast Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 1750,
+  "followers": 3758316,
+  "regions_majority": 5,
+  "second_centres": [],
+  "regions_present": 304,
+  "homeland_language": "Family 20 (southeast Bēsadō desert herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.506,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 20 (southeast Bēsadō desert herders)",
+    0.506
+   ],
+   [
+    "Family 13 (southeast Bēsadō steppe herders)",
+    0.275
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.212
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.007
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.997
+  },
+  "code": 53,
+  "label": "Tradition 53 (ascetic wanderers, southeast Bēsadō)"
  },
  {
   "id": "relig-341n-0954w",
   "key": "witness",
   "group": "great",
   "kind": "witness and oath faith",
+  "powers": null,
   "mode": "pilgrimage",
   "note": "oaths sworn where the grass remembers; the recently dead as witnesses",
   "homeland": {
@@ -516,10 +2315,10 @@
    "place": "Witness Meadow"
   },
   "start_years_ago": 1600,
-  "followers": 3958978,
-  "regions_majority": 181,
+  "followers": 1204119,
+  "regions_majority": 33,
   "second_centres": [],
-  "regions_present": 882,
+  "regions_present": 264,
   "homeland_language": "Family 15 (northwest Bēsadō steppe herders)",
   "liturgical_language": false,
   "followers_in_homeland_family": 1.0,
@@ -533,14 +2332,15 @@
   "by_continent": {
    "Bēsadō": 1.0
   },
-  "code": 17,
-  "label": "Tradition 17 (witness and oath faith, northwest Bēsadō)"
+  "code": 71,
+  "label": "Tradition 71 (witness and oath faith, northwest Bēsadō)"
  },
  {
   "id": "relig-046s-0411w",
   "key": "charnel",
   "group": "great",
   "kind": "sacrificial temple cult",
+  "powers": "feeding with death",
   "mode": "state",
   "note": "the powers of the terraces, fed with captured death",
   "homeland": {
@@ -550,55 +2350,40 @@
    "place": "the Charnel Terraces"
   },
   "start_years_ago": 1550,
-  "followers": 7573304,
-  "regions_majority": 114,
-  "second_centres": [
-   {
-    "lat": -16.48,
-    "lon": 76.51,
-    "where": "southwest Ēkudō",
-    "kind": "colony"
-   }
-  ],
-  "regions_present": 227,
+  "followers": 4653172,
+  "regions_majority": 66,
+  "second_centres": [],
+  "regions_present": 148,
   "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.804,
-  "language_families_reached": 3,
+  "followers_in_homeland_family": 0.933,
+  "language_families_reached": 2,
   "top_language_families": [
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.804
+    0.933
    ],
    [
     "Family 37 (southeast Bēsadō resettlers)",
-    0.091
-   ],
-   [
-    "Family 6 (southwest Ēkudō grain farmers)",
-    0.074
+    0.066
    ],
    [
     "Family 8 (central Bēsadō grain farmers)",
-    0.016
-   ],
-   [
-    "Family 117 (southwest Ēkudō lowland isolate)",
-    0.008
+    0.001
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.911,
-   "Ēkudō": 0.089
+   "Bēsadō": 1.0
   },
-  "code": 15,
-  "label": "Tradition 15 (sacrificial temple cult, southeast Bēsadō)"
+  "code": 50,
+  "label": "Tradition 50 (sacrificial temple cult, southeast Bēsadō)"
  },
  {
   "id": "relig-379n-1064e",
   "key": "grave-fog",
   "group": "great",
   "kind": "cult of the visible dead",
+  "powers": null,
   "mode": "pilgrimage",
   "note": "the dead tended until they are visible, and consulted",
   "homeland": {
@@ -608,47 +2393,95 @@
    "place": "Grave-Fog Valley"
   },
   "start_years_ago": 1500,
-  "followers": 12312467,
-  "regions_majority": 116,
+  "followers": 6175348,
+  "regions_majority": 64,
   "second_centres": [],
-  "regions_present": 664,
+  "regions_present": 351,
   "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.021,
+  "followers_in_homeland_family": 0.025,
   "language_families_reached": 4,
   "top_language_families": [
    [
     "Family 18 (northeast Ēkudō grain farmers)",
-    0.584
-   ],
-   [
-    "Family 7 (northwest Ēkudō grain farmers)",
-    0.206
+    0.902
    ],
    [
     "Family 10 (north Ēkudō grain farmers)",
-    0.188
+    0.041
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.029
    ],
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.021
+    0.025
    ],
    [
     "Family 149 (island resettlers)",
-    0.002
+    0.003
    ]
   ],
   "by_continent": {
-   "Ēkudō": 0.993
+   "Ēkudō": 0.999
   },
-  "code": 13,
-  "label": "Tradition 13 (cult of the visible dead, north Ēkudō)"
+  "code": 45,
+  "label": "Tradition 45 (cult of the visible dead, north Ēkudō)"
+ },
+ {
+  "id": "relig-501s-1133w",
+  "key": "power-tithers-1",
+  "group": "great",
+  "kind": "tithe to the strongest",
+  "powers": "patronage",
+  "mode": "trade",
+  "note": "traders who tithe to whichever power rules the road ahead",
+  "homeland": {
+   "lat": -50.15,
+   "lon": -113.25,
+   "where": "southeast Selidō",
+   "place": null
+  },
+  "start_years_ago": 1500,
+  "followers": 2982929,
+  "regions_majority": 8,
+  "second_centres": [],
+  "regions_present": 269,
+  "homeland_language": "Family 29 (south Bēsadō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.238,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    0.537
+   ],
+   [
+    "Family 29 (south Bēsadō steppe herders)",
+    0.238
+   ],
+   [
+    "Family 27 (central Selidō grain farmers)",
+    0.222
+   ],
+   [
+    "Family 5 (west Selidō grain farmers)",
+    0.003
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 1.0
+  },
+  "code": 58,
+  "label": "Tradition 58 (tithe to the strongest, southeast Selidō)"
  },
  {
   "id": "relig-040s-1155e",
   "key": "god-king",
   "group": "great",
   "kind": "god-king conduit",
+  "powers": "conduit",
   "mode": "state",
   "note": "a living king through whom a great power acts",
   "homeland": {
@@ -658,56 +2491,91 @@
    "place": null
   },
   "start_years_ago": 1400,
-  "followers": 34711672,
-  "regions_majority": 340,
-  "second_centres": [
-   {
-    "lat": -51.06,
-    "lon": -82.72,
-    "where": "island",
-    "kind": "colony"
-   }
-  ],
-  "regions_present": 1534,
+  "followers": 12341880,
+  "regions_majority": 94,
+  "second_centres": [],
+  "regions_present": 680,
   "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.472,
-  "language_families_reached": 6,
+  "followers_in_homeland_family": 0.683,
+  "language_families_reached": 4,
   "top_language_families": [
    [
     "Family 4 (southeast Ēkudō steppe herders)",
-    0.472
+    0.683
    ],
    [
     "Family 18 (northeast Ēkudō grain farmers)",
-    0.17
+    0.186
    ],
    [
     "Family 12 (southeast Ēkudō grain farmers)",
-    0.139
-   ],
-   [
-    "Family 2 (west Bēsadō grain farmers)",
-    0.099
+    0.071
    ],
    [
     "Family 25 (south Ēkudō resettlers)",
-    0.07
+    0.058
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.002
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.067,
-   "Ēkudō": 0.863,
-   "islands": 0.07
+   "Ēkudō": 1.0
   },
-  "code": 8,
-  "label": "Tradition 8 (god-king conduit, southeast Ēkudō)"
+  "code": 25,
+  "label": "Tradition 25 (god-king conduit, southeast Ēkudō)"
+ },
+ {
+  "id": "relig-220n-0820e",
+  "key": "guest-right-1",
+  "group": "great",
+  "kind": "guest-right covenant",
+  "powers": null,
+  "mode": "prophetic",
+  "note": "hospitality as the holiest law, binding host, guest and enemy alike",
+  "homeland": {
+   "lat": 22.0,
+   "lon": 82.05,
+   "where": "west Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 1350,
+  "followers": 4370337,
+  "regions_majority": 355,
+  "second_centres": [],
+  "regions_present": 602,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.868,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.868
+   ],
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.126
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.006
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.994
+  },
+  "code": 51,
+  "label": "Tradition 51 (guest-right covenant, west Ēkudō)"
  },
  {
   "id": "relig-311s-1366e",
   "key": "godfall",
   "group": "great",
   "kind": "mourning cult of a fallen god",
+  "powers": "oblivion refused",
   "mode": "pilgrimage",
   "note": "mourners of a power that was killed, who keep its name from being taken",
   "homeland": {
@@ -717,43 +2585,79 @@
    "place": "a Godfall"
   },
   "start_years_ago": 1300,
-  "followers": 27043530,
-  "regions_majority": 75,
+  "followers": 19792883,
+  "regions_majority": 20,
   "second_centres": [],
-  "regions_present": 908,
+  "regions_present": 578,
   "homeland_language": "Family 12 (southeast Ēkudō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.444,
+  "followers_in_homeland_family": 0.535,
   "language_families_reached": 2,
   "top_language_families": [
    [
-    "Family 4 (southeast Ēkudō steppe herders)",
-    0.556
+    "Family 12 (southeast Ēkudō grain farmers)",
+    0.535
    ],
    [
-    "Family 12 (southeast Ēkudō grain farmers)",
-    0.444
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.465
    ],
    [
     "Family 38 (island seafarers)",
     0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 17,
+  "label": "Tradition 17 (mourning cult of a fallen god, southeast Ēkudō)"
+ },
+ {
+  "id": "relig-080n-1114w",
+  "key": "power-marriage-1",
+  "group": "great",
+  "kind": "lineage married to a power",
+  "powers": "marriage",
+  "mode": "state",
+  "note": "a ruling lineage wedded to a local power; its children half-belong to it",
+  "homeland": {
+   "lat": 7.99,
+   "lon": -111.4,
+   "where": "west Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 1250,
+  "followers": 25843498,
+  "regions_majority": 343,
+  "second_centres": [],
+  "regions_present": 725,
+  "homeland_language": "Family 2 (west Bēsadō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 2 (west Bēsadō grain farmers)",
+    1.0
    ],
    [
-    "Family 154 (southeast Ēkudō highland relics)",
+    "Family 38 (island seafarers)",
     0.0
    ]
   ],
   "by_continent": {
-   "Ēkudō": 0.999
+   "Bēsadō": 1.0
   },
-  "code": 9,
-  "label": "Tradition 9 (mourning cult of a fallen god, southeast Ēkudō)"
+  "code": 11,
+  "label": "Tradition 11 (lineage married to a power, west Bēsadō)"
  },
  {
   "id": "relig-388n-0092w",
   "key": "sea-lane",
   "group": "great",
   "kind": "sea-lane cult",
+  "powers": "patronage",
   "mode": "maritime",
   "note": "strait and storm powers fed by sailors of many nations",
   "homeland": {
@@ -763,63 +2667,51 @@
    "place": null
   },
   "start_years_ago": 1200,
-  "followers": 35582767,
-  "regions_majority": 279,
-  "second_centres": [
-   {
-    "lat": -19.7,
-    "lon": 140.14,
-    "where": "southeast Ēkudō",
-    "kind": "trading city"
-   },
-   {
-    "lat": 18.44,
-    "lon": 146.29,
-    "where": "east Ēkudō",
-    "kind": "trading city"
-   }
-  ],
-  "regions_present": 4688,
+  "followers": 16514420,
+  "regions_majority": 19,
+  "second_centres": [],
+  "regions_present": 2714,
   "homeland_language": "Family 34 (island seafarers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.064,
-  "language_families_reached": 9,
+  "followers_in_homeland_family": 0.088,
+  "language_families_reached": 5,
   "top_language_families": [
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.564
-   ],
-   [
-    "Family 7 (northwest Ēkudō grain farmers)",
-    0.111
+    0.734
    ],
    [
     "Family 34 (island seafarers)",
-    0.064
+    0.088
    ],
    [
-    "Family 12 (southeast Ēkudō grain farmers)",
-    0.063
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.055
+   ],
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.044
    ],
    [
     "Family 6 (southwest Ēkudō grain farmers)",
-    0.054
+    0.021
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.236,
-   "Ēkudō": 0.343,
-   "Nuzudō": 0.192,
-   "islands": 0.228
+   "Bēsadō": 0.216,
+   "Ēkudō": 0.192,
+   "Nuzudō": 0.302,
+   "islands": 0.29
   },
-  "code": 7,
-  "label": "Tradition 7 (sea-lane cult, island)"
+  "code": 21,
+  "label": "Tradition 21 (sea-lane cult, island)"
  },
  {
   "id": "relig-170s-0087w",
   "key": "eclipse",
   "group": "great",
   "kind": "eclipse-hour faith",
+  "powers": "avoidance",
   "mode": "pilgrimage",
   "note": "the hours when powers weaken are holy; oaths and debts end in the dark",
   "homeland": {
@@ -829,48 +2721,687 @@
    "place": null
   },
   "start_years_ago": 1200,
-  "followers": 6895760,
-  "regions_majority": 48,
+  "followers": 695143,
+  "regions_majority": 2,
   "second_centres": [],
-  "regions_present": 632,
+  "regions_present": 96,
   "homeland_language": "Family 34 (island seafarers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.083,
+  "followers_in_homeland_family": 0.113,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.884
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.113
+   ],
+   [
+    "Family 141 (southeast Bēsadō highland isolate)",
+    0.001
+   ],
+   [
+    "Family 93 (southeast Bēsadō highland relics)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.718,
+   "islands": 0.282
+  },
+  "code": 75,
+  "label": "Tradition 75 (eclipse-hour faith, island)"
+ },
+ {
+  "id": "relig-436n-1322w",
+  "key": "ancestor-ladder-2",
+  "group": "great",
+  "kind": "ancestor ladder",
+  "powers": "ascended ancestors",
+  "mode": "state",
+  "note": "lineage founders raised step by step into small powers by their descendants",
+  "homeland": {
+   "lat": 43.57,
+   "lon": -132.16,
+   "where": "northwest Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 1150,
+  "followers": 9743884,
+  "regions_majority": 228,
+  "second_centres": [],
+  "regions_present": 288,
+  "homeland_language": "Family 24 (northwest Bēsadō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.959,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 24 (northwest Bēsadō grain farmers)",
+    0.959
+   ],
+   [
+    "Family 15 (northwest Bēsadō steppe herders)",
+    0.041
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.957,
+   "islands": 0.043
+  },
+  "code": 33,
+  "label": "Tradition 33 (ancestor ladder, northwest Bēsadō)"
+ },
+ {
+  "id": "relig-292s-0933e",
+  "key": "initiates-2",
+  "group": "great",
+  "kind": "mystery initiation",
+  "powers": null,
+  "mode": "elite",
+  "note": "initiates who are ritually killed and reborn, and keep the secret",
+  "homeland": {
+   "lat": -29.18,
+   "lon": 93.3,
+   "where": "south Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 1150,
+  "followers": 2957876,
+  "regions_majority": 9,
+  "second_centres": [],
+  "regions_present": 59,
+  "homeland_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.364,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.523
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.364
+   ],
+   [
+    "Family 41 (south Ēkudō grain farmers)",
+    0.105
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.008
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.997
+  },
+  "code": 59,
+  "label": "Tradition 59 (mystery initiation, south Ēkudō)"
+ },
+ {
+  "id": "relig-005n-1480e",
+  "key": "ancestor-ladder-1",
+  "group": "great",
+  "kind": "ancestor ladder",
+  "powers": "ascended ancestors",
+  "mode": "state",
+  "note": "lineage founders raised step by step into small powers by their descendants",
+  "homeland": {
+   "lat": 0.48,
+   "lon": 147.96,
+   "where": "southeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 1100,
+  "followers": 8002898,
+  "regions_majority": 67,
+  "second_centres": [],
+  "regions_present": 312,
+  "homeland_language": "Family 12 (southeast Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.515,
+  "language_families_reached": 7,
+  "top_language_families": [
+   [
+    "Family 12 (southeast Ēkudō grain farmers)",
+    0.515
+   ],
+   [
+    "Family 52 (southeast Ēkudō lowland relics)",
+    0.158
+   ],
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.146
+   ],
+   [
+    "Family 67 (southeast Ēkudō rainforest relics)",
+    0.062
+   ],
+   [
+    "Family 78 (southeast Ēkudō rainforest relics)",
+    0.031
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 37,
+  "label": "Tradition 37 (ancestor ladder, southeast Ēkudō)"
+ },
+ {
+  "id": "relig-393s-0652e",
+  "key": "healers-1",
+  "group": "great",
+  "kind": "healing order",
+  "powers": null,
+  "mode": "monastic",
+  "note": "a medicine of the body and its pattern, taught as a way of life",
+  "homeland": {
+   "lat": -39.31,
+   "lon": 65.17,
+   "where": "southwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 1100,
+  "followers": 7999006,
+  "regions_majority": 0,
+  "second_centres": [],
+  "regions_present": 495,
+  "homeland_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    1.0
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.0
+   ],
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 38,
+  "label": "Tradition 38 (healing order, southwest Ēkudō)"
+ },
+ {
+  "id": "relig-054n-0261e",
+  "key": "millenarian-2",
+  "group": "great",
+  "kind": "millenarian movement",
+  "powers": null,
+  "mode": "prophetic",
+  "note": "a young movement awaiting the end of the age, led by a prophet",
+  "homeland": {
+   "lat": 5.41,
+   "lon": 26.15,
+   "where": "island",
+   "place": null
+  },
+  "start_years_ago": 1100,
+  "followers": 226395,
+  "regions_majority": 2,
+  "second_centres": [],
+  "regions_present": 42,
+  "homeland_language": "Family 34 (island seafarers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.119,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.881
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.119
+   ]
+  ],
+  "by_continent": {
+   "islands": 1.0
+  },
+  "code": 78,
+  "label": "Tradition 78 (millenarian movement, island)"
+ },
+ {
+  "id": "relig-017n-0169e",
+  "key": "storm-oath-1",
+  "group": "great",
+  "kind": "storm-oath brotherhood",
+  "powers": "patronage",
+  "mode": "maritime",
+  "note": "sailors bound by oath to a storm power that spares its own",
+  "homeland": {
+   "lat": 1.72,
+   "lon": 16.92,
+   "where": "large-island",
+   "place": null
+  },
+  "start_years_ago": 1050,
+  "followers": 11090020,
+  "regions_majority": 25,
+  "second_centres": [],
+  "regions_present": 1975,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.79,
   "language_families_reached": 3,
   "top_language_families": [
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.816
+    0.79
    ],
    [
     "Family 34 (island seafarers)",
-    0.083
+    0.151
    ],
    [
-    "Family 20 (southeast Bēsadō desert herders)",
-    0.065
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.027
    ],
    [
-    "Family 62 (southeast Bēsadō lowland relics)",
-    0.012
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.014
    ],
    [
-    "Family 93 (southeast Bēsadō highland relics)",
-    0.007
+    "Family 95 (island seafarers)",
+    0.01
    ]
   ],
   "by_continent": {
-   "Bēsadō": 0.86,
-   "islands": 0.14
+   "Bēsadō": 0.077,
+   "Ēkudō": 0.174,
+   "Nuzudō": 0.273,
+   "islands": 0.476
   },
-  "code": 16,
-  "label": "Tradition 16 (eclipse-hour faith, island)"
+  "code": 27,
+  "label": "Tradition 27 (storm-oath brotherhood, large-island)"
+ },
+ {
+  "id": "relig-398n-0835w",
+  "key": "dreamers-2",
+  "group": "great",
+  "kind": "dream readers",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "revelation by dreams, read and shared among the dreamers' lodges",
+  "homeland": {
+   "lat": 39.76,
+   "lon": -83.45,
+   "where": "north Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 1050,
+  "followers": 13063381,
+  "regions_majority": 691,
+  "second_centres": [],
+  "regions_present": 1118,
+  "homeland_language": "Family 15 (northwest Bēsadō steppe herders)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.954,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 15 (northwest Bēsadō steppe herders)",
+    0.954
+   ],
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.032
+   ],
+   [
+    "Family 89 (northeast Bēsadō desert herders)",
+    0.01
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.004
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 1.0
+  },
+  "code": 24,
+  "label": "Tradition 24 (dream readers, north Bēsadō)"
+ },
+ {
+  "id": "relig-173n-1521e",
+  "key": "absorption-1",
+  "group": "great",
+  "kind": "absorption cult",
+  "powers": "union",
+  "mode": "pilgrimage",
+  "note": "the faithful dead are given to the god so as to become part of it",
+  "homeland": {
+   "lat": 17.35,
+   "lon": 152.09,
+   "where": "east Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 950,
+  "followers": 7757037,
+  "regions_majority": 13,
+  "second_centres": [],
+  "regions_present": 227,
+  "homeland_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.893,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.893
+   ],
+   [
+    "Family 69 (east Ēkudō lowland relics)",
+    0.034
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.03
+   ],
+   [
+    "Family 101 (east Ēkudō rainforest relics)",
+    0.017
+   ],
+   [
+    "Family 100 (east Ēkudō rainforest relics)",
+    0.011
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.996
+  },
+  "code": 39,
+  "label": "Tradition 39 (absorption cult, east Ēkudō)"
+ },
+ {
+  "id": "relig-291n-0948e",
+  "key": "name-forgetters-1",
+  "group": "great",
+  "kind": "name-forgetters",
+  "powers": "oblivion",
+  "mode": "pilgrimage",
+  "note": "a discipline of forgetting a dangerous power's name so that it starves",
+  "homeland": {
+   "lat": 29.05,
+   "lon": 94.79,
+   "where": "north Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 900,
+  "followers": 14167418,
+  "regions_majority": 100,
+  "second_centres": [],
+  "regions_present": 429,
+  "homeland_language": "Family 10 (north Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.996,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 10 (north Ēkudō grain farmers)",
+    0.996
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.003
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.001
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 23,
+  "label": "Tradition 23 (name-forgetters, north Ēkudō)"
+ },
+ {
+  "id": "relig-081n-0524e",
+  "key": "mask-feeders-2",
+  "group": "great",
+  "kind": "mask-feeders",
+  "powers": "deception",
+  "mode": "pilgrimage",
+  "note": "a mask-power fed in public while the true power is kept hungry",
+  "homeland": {
+   "lat": 8.15,
+   "lon": 52.43,
+   "where": "west Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 800,
+  "followers": 9810936,
+  "regions_majority": 130,
+  "second_centres": [],
+  "regions_present": 491,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.989,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.989
+   ],
+   [
+    "Family 95 (island seafarers)",
+    0.008
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.003
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.993
+  },
+  "code": 32,
+  "label": "Tradition 32 (mask-feeders, west Ēkudō)"
+ },
+ {
+  "id": "relig-055n-0493w",
+  "key": "dreamers-3",
+  "group": "great",
+  "kind": "dream readers",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "revelation by dreams, read and shared among the dreamers' lodges",
+  "homeland": {
+   "lat": 5.51,
+   "lon": -49.26,
+   "where": "east Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 800,
+  "followers": 6622688,
+  "regions_majority": 44,
+  "second_centres": [],
+  "regions_present": 314,
+  "homeland_language": "Family 8 (central Bēsadō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.547,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 8 (central Bēsadō grain farmers)",
+    0.547
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.429
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.015
+   ],
+   [
+    "Family 37 (southeast Bēsadō resettlers)",
+    0.01
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.997
+  },
+  "code": 42,
+  "label": "Tradition 42 (dream readers, east Bēsadō)"
+ },
+ {
+  "id": "relig-080s-0845e",
+  "key": "pacifists-2",
+  "group": "great",
+  "kind": "peace communes",
+  "powers": null,
+  "mode": "monastic",
+  "note": "communes that refuse violence and live by shared labour",
+  "homeland": {
+   "lat": -8.01,
+   "lon": 84.51,
+   "where": "southwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 750,
+  "followers": 1915729,
+  "regions_majority": 2,
+  "second_centres": [],
+  "regions_present": 123,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.934,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.934
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.066
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 66,
+  "label": "Tradition 66 (peace communes, southwest Ēkudō)"
+ },
+ {
+  "id": "relig-419s-0774e",
+  "key": "rebirth-lineage-3",
+  "group": "great",
+  "kind": "rebirth lineages",
+  "powers": null,
+  "mode": "pilgrimage",
+  "note": "families that track old souls through children marked by the dead",
+  "homeland": {
+   "lat": -41.89,
+   "lon": 77.39,
+   "where": "southwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 750,
+  "followers": 63413012,
+  "regions_majority": 949,
+  "second_centres": [],
+  "regions_present": 1958,
+  "homeland_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.536,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.536
+   ],
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.458
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.004
+   ],
+   [
+    "Family 41 (south Ēkudō grain farmers)",
+    0.001
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.996
+  },
+  "code": 3,
+  "label": "Tradition 3 (rebirth lineages, southwest Ēkudō)"
+ },
+ {
+  "id": "relig-102s-1118e",
+  "key": "power-tithers-2",
+  "group": "great",
+  "kind": "tithe to the strongest",
+  "powers": "patronage",
+  "mode": "trade",
+  "note": "traders who tithe to whichever power rules the road ahead",
+  "homeland": {
+   "lat": -10.18,
+   "lon": 111.75,
+   "where": "south Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 750,
+  "followers": 2803370,
+  "regions_majority": 22,
+  "second_centres": [],
+  "regions_present": 381,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.999,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.999
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 60,
+  "label": "Tradition 60 (tithe to the strongest, south Ēkudō)"
  },
  {
   "id": "relig-271n-0661e",
   "key": "prophet",
   "group": "great",
   "kind": "herders' prophet movement",
+  "powers": null,
   "mode": "prophetic",
   "note": "a young movement of prophets among the cattle peoples",
   "homeland": {
@@ -880,44 +3411,182 @@
    "place": null
   },
   "start_years_ago": 650,
-  "followers": 12554870,
-  "regions_majority": 356,
+  "followers": 2107312,
+  "regions_majority": 110,
   "second_centres": [],
-  "regions_present": 1466,
+  "regions_present": 293,
   "homeland_language": "Family 7 (northwest Ēkudō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.621,
+  "followers_in_homeland_family": 0.887,
   "language_families_reached": 2,
   "top_language_families": [
    [
     "Family 7 (northwest Ēkudō grain farmers)",
-    0.621
+    0.887
    ],
    [
     "Family 1 (northwest Ēkudō grain farmers)",
-    0.368
-   ],
-   [
-    "Family 10 (north Ēkudō grain farmers)",
-    0.011
-   ],
-   [
-    "Family 18 (northeast Ēkudō grain farmers)",
-    0.0
+    0.113
    ]
   ],
   "by_continent": {
-   "Ēkudō": 0.896,
-   "islands": 0.104
+   "Ēkudō": 0.917,
+   "islands": 0.083
   },
-  "code": 12,
-  "label": "Tradition 12 (herders' prophet movement, northwest Ēkudō)"
+  "code": 65,
+  "label": "Tradition 65 (herders' prophet movement, northwest Ēkudō)"
+ },
+ {
+  "id": "relig-105s-0993e",
+  "key": "warrior-code-1",
+  "group": "great",
+  "kind": "warrior brotherhood",
+  "powers": null,
+  "mode": "prophetic",
+  "note": "a martial ethic and brotherhood, with a good death as its aim",
+  "homeland": {
+   "lat": -10.54,
+   "lon": 99.27,
+   "where": "south Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 600,
+  "followers": 2653870,
+  "regions_majority": 107,
+  "second_centres": [],
+  "regions_present": 157,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.93,
+  "language_families_reached": 3,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.93
+   ],
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.039
+   ],
+   [
+    "Family 25 (south Ēkudō resettlers)",
+    0.031
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 61,
+  "label": "Tradition 61 (warrior brotherhood, south Ēkudō)"
+ },
+ {
+  "id": "relig-207s-0200w",
+  "key": "power-marriage-2",
+  "group": "great",
+  "kind": "lineage married to a power",
+  "powers": "marriage",
+  "mode": "state",
+  "note": "a ruling lineage wedded to a local power; its children half-belong to it",
+  "homeland": {
+   "lat": -20.72,
+   "lon": -20.0,
+   "where": "southeast Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 450,
+  "followers": 2468094,
+  "regions_majority": 54,
+  "second_centres": [],
+  "regions_present": 144,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.912,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.912
+   ],
+   [
+    "Family 20 (southeast Bēsadō desert herders)",
+    0.061
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.016
+   ],
+   [
+    "Family 82 (southeast Bēsadō highland relics)",
+    0.01
+   ],
+   [
+    "Family 54 (southeast Bēsadō lowland relics)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 1.0
+  },
+  "code": 63,
+  "label": "Tradition 63 (lineage married to a power, southeast Bēsadō)"
+ },
+ {
+  "id": "relig-450s-1403w",
+  "key": "bargain-courts-1",
+  "group": "great",
+  "kind": "bargain courts",
+  "powers": "contract",
+  "mode": "elite",
+  "note": "advocates who argue cases before powers and enforce their contracts",
+  "homeland": {
+   "lat": -45.0,
+   "lon": -140.31,
+   "where": "west Selidō",
+   "place": null
+  },
+  "start_years_ago": 450,
+  "followers": 5169913,
+  "regions_majority": 10,
+  "second_centres": [],
+  "regions_present": 41,
+  "homeland_language": "Family 5 (west Selidō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.941,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 5 (west Selidō grain farmers)",
+    0.941
+   ],
+   [
+    "Family 27 (central Selidō grain farmers)",
+    0.044
+   ],
+   [
+    "Family 29 (south Bēsadō steppe herders)",
+    0.011
+   ],
+   [
+    "Family 38 (island seafarers)",
+    0.003
+   ],
+   [
+    "Family 123 (south Selidō desert herders)",
+    0.001
+   ]
+  ],
+  "by_continent": {
+   "Selidō": 0.994
+  },
+  "code": 48,
+  "label": "Tradition 48 (bargain courts, west Selidō)"
  },
  {
   "id": "relig-320n-1445e",
   "key": "quiet",
   "group": "great",
   "kind": "the godless Quiet",
+  "powers": null,
   "mode": "pilgrimage",
   "note": "settled where nothing persists; no gods and no ghosts, and an ethic of presence",
   "homeland": {
@@ -927,38 +3596,263 @@
    "place": "the Emptied Land"
   },
   "start_years_ago": 400,
-  "followers": 60339,
+  "followers": 244551,
   "regions_majority": 2,
   "second_centres": [],
-  "regions_present": 30,
+  "regions_present": 63,
   "homeland_language": "Family 3 (northeast Ēkudō grain farmers)",
   "liturgical_language": false,
-  "followers_in_homeland_family": 0.681,
+  "followers_in_homeland_family": 0.848,
   "language_families_reached": 2,
   "top_language_families": [
    [
     "Family 3 (northeast Ēkudō grain farmers)",
-    0.681
+    0.848
    ],
    [
     "Family 18 (northeast Ēkudō grain farmers)",
-    0.317
+    0.151
    ],
    [
     "Family 168 (northeast Ēkudō lowland relics)",
-    0.002
+    0.001
    ],
    [
     "Family 199 (northeast Ēkudō lowland relics)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.932,
+   "islands": 0.068
+  },
+  "code": 77,
+  "label": "Tradition 77 (the godless Quiet, island)"
+ },
+ {
+  "id": "relig-437n-1612e",
+  "key": "city-power-1",
+  "group": "great",
+  "kind": "city-power cult",
+  "powers": "patronage",
+  "mode": "elite",
+  "note": "a city's own power, fed by its citizens, rival to the next city's",
+  "homeland": {
+   "lat": 43.74,
+   "lon": 161.22,
+   "where": "northeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 350,
+  "followers": 7678947,
+  "regions_majority": 3,
+  "second_centres": [],
+  "regions_present": 109,
+  "homeland_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 1.0,
+  "language_families_reached": 1,
+  "top_language_families": [
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    1.0
+   ],
+   [
+    "Family 31 (northeast Ēkudō steppe herders)",
+    0.0
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.964,
+   "islands": 0.036
+  },
+  "code": 40,
+  "label": "Tradition 40 (city-power cult, northeast Ēkudō)"
+ },
+ {
+  "id": "relig-121s-0193w",
+  "key": "lineage-law-1",
+  "group": "great",
+  "kind": "lineage law",
+  "powers": null,
+  "mode": "state",
+  "note": "religion as the law of the lineage: rites, inheritance, purity of descent",
+  "homeland": {
+   "lat": -12.09,
+   "lon": -19.29,
+   "where": "southeast Bēsadō",
+   "place": null
+  },
+  "start_years_ago": 300,
+  "followers": 11160928,
+  "regions_majority": 178,
+  "second_centres": [],
+  "regions_present": 370,
+  "homeland_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.759,
+  "language_families_reached": 5,
+  "top_language_families": [
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.759
+   ],
+   [
+    "Family 62 (southeast Bēsadō lowland relics)",
+    0.073
+   ],
+   [
+    "Family 54 (southeast Bēsadō lowland relics)",
+    0.065
+   ],
+   [
+    "Family 34 (island seafarers)",
+    0.055
+   ],
+   [
+    "Family 93 (southeast Bēsadō highland relics)",
+    0.026
+   ]
+  ],
+  "by_continent": {
+   "Bēsadō": 0.995
+  },
+  "code": 26,
+  "label": "Tradition 26 (lineage law, southeast Bēsadō)"
+ },
+ {
+  "id": "relig-563n-1535e",
+  "key": "law-keepers-1",
+  "group": "great",
+  "kind": "law-keeping community",
+  "powers": null,
+  "mode": "trade",
+  "note": "a people defined by a law of purity, food and sabbath, kept wherever they live",
+  "homeland": {
+   "lat": 56.32,
+   "lon": 153.48,
+   "where": "northeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 300,
+  "followers": 54432447,
+  "regions_majority": 920,
+  "second_centres": [],
+  "regions_present": 2459,
+  "homeland_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "liturgical_language": true,
+  "followers_in_homeland_family": 0.931,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 3 (northeast Ēkudō grain farmers)",
+    0.931
+   ],
+   [
+    "Family 31 (northeast Ēkudō steppe herders)",
+    0.052
+   ],
+   [
+    "Family 7 (northwest Ēkudō grain farmers)",
+    0.007
+   ],
+   [
+    "Family 18 (northeast Ēkudō grain farmers)",
+    0.004
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.004
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 0.985,
+   "islands": 0.015
+  },
+  "code": 4,
+  "label": "Tradition 4 (law-keeping community, northeast Ēkudō)"
+ },
+ {
+  "id": "relig-342s-1240e",
+  "key": "name-forgetters-3",
+  "group": "great",
+  "kind": "name-forgetters",
+  "powers": "oblivion",
+  "mode": "pilgrimage",
+  "note": "a discipline of forgetting a dangerous power's name so that it starves",
+  "homeland": {
+   "lat": -34.2,
+   "lon": 123.97,
+   "where": "southeast Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 300,
+  "followers": 6599463,
+  "regions_majority": 56,
+  "second_centres": [],
+  "regions_present": 318,
+  "homeland_language": "Family 4 (southeast Ēkudō steppe herders)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.944,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 4 (southeast Ēkudō steppe herders)",
+    0.944
+   ],
+   [
+    "Family 12 (southeast Ēkudō grain farmers)",
+    0.056
+   ]
+  ],
+  "by_continent": {
+   "Ēkudō": 1.0
+  },
+  "code": 44,
+  "label": "Tradition 44 (name-forgetters, southeast Ēkudō)"
+ },
+ {
+  "id": "relig-241s-0642e",
+  "key": "initiates-1",
+  "group": "great",
+  "kind": "mystery initiation",
+  "powers": null,
+  "mode": "elite",
+  "note": "initiates who are ritually killed and reborn, and keep the secret",
+  "homeland": {
+   "lat": -24.09,
+   "lon": 64.2,
+   "where": "southwest Ēkudō",
+   "place": null
+  },
+  "start_years_ago": 250,
+  "followers": 1393225,
+  "regions_majority": 8,
+  "second_centres": [],
+  "regions_present": 27,
+  "homeland_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "liturgical_language": false,
+  "followers_in_homeland_family": 0.665,
+  "language_families_reached": 2,
+  "top_language_families": [
+   [
+    "Family 6 (southwest Ēkudō grain farmers)",
+    0.665
+   ],
+   [
+    "Family 1 (northwest Ēkudō grain farmers)",
+    0.334
+   ],
+   [
+    "Family 34 (island seafarers)",
     0.001
    ]
   ],
   "by_continent": {
-   "Ēkudō": 0.886,
-   "islands": 0.114
+   "Ēkudō": 0.999
   },
-  "code": 18,
-  "label": "Tradition 18 (the godless Quiet, island)"
+  "code": 69,
+  "label": "Tradition 69 (mystery initiation, southwest Ēkudō)"
  },
  {
   "id": "ways-gulikhe",
@@ -967,8 +3861,8 @@
   "kind": "cave-shrines of the deep powers",
   "label": "Gulikhē ways (cave-shrines of the deep powers)",
   "people": "Gulikhē",
-  "followers": 78823436,
-  "regions_majority": 797
+  "followers": 81314169,
+  "regions_majority": 803
  },
  {
   "id": "ways-berkapkhe",
@@ -977,7 +3871,7 @@
   "kind": "lineage rites",
   "label": "Berkapkhē ways (lineage rites)",
   "people": "Berkapkhē",
-  "followers": 61975789,
+  "followers": 68756778,
   "regions_majority": 390
  },
  {
@@ -987,7 +3881,7 @@
   "kind": "craft-philosophies, few gods, no ghosts",
   "label": "Nukhkhē ways (craft-philosophies, few gods, no ghosts)",
   "people": "Nukhkhē",
-  "followers": 53583868,
+  "followers": 58141368,
   "regions_majority": 672
  },
  {
@@ -997,8 +3891,8 @@
   "kind": "tide and current powers",
   "label": "Nahkhē ways (tide and current powers)",
   "people": "Nahkhē",
-  "followers": 52841794,
-  "regions_majority": 1075
+  "followers": 54337723,
+  "regions_majority": 1084
  },
  {
   "id": "ways-hirkhe",
@@ -1007,8 +3901,8 @@
   "kind": "herd-ancestor rites",
   "label": "Hirkhē ways (herd-ancestor rites)",
   "people": "Hirkhē",
-  "followers": 51576120,
-  "regions_majority": 1874
+  "followers": 52189917,
+  "regions_majority": 1870
  },
  {
   "id": "ways-alakapkhe",
@@ -1017,8 +3911,8 @@
   "kind": "forest bargains",
   "label": "Alakapkhē ways (forest bargains)",
   "people": "Alakapkhē",
-  "followers": 34122515,
-  "regions_majority": 385
+  "followers": 32659386,
+  "regions_majority": 392
  },
  {
   "id": "ways-talkhe",
@@ -1027,8 +3921,8 @@
   "kind": "witness-keeping of the Gnosiclysm",
   "label": "Talkhē ways (witness-keeping of the Gnosiclysm)",
   "people": "Talkhē",
-  "followers": 6743904,
-  "regions_majority": 287
+  "followers": 7090996,
+  "regions_majority": 286
  },
  {
   "id": "ways-haneinkhe",
@@ -1037,8 +3931,8 @@
   "kind": "local rites",
   "label": "Hanëinkhē ways (local rites)",
   "people": "Hanëinkhē",
-  "followers": 12364990,
-  "regions_majority": 120
+  "followers": 13655873,
+  "regions_majority": 121
  },
  {
   "id": "ways-lamhankhe",
@@ -1047,8 +3941,8 @@
   "kind": "slow powers and the Lake Court archives",
   "label": "Lamhankhē ways (slow powers and the Lake Court archives)",
   "people": "Lamhankhē",
-  "followers": 20178345,
-  "regions_majority": 1
+  "followers": 21465848,
+  "regions_majority": 0
  },
  {
   "id": "ways-alawankhe",
@@ -1057,7 +3951,7 @@
   "kind": "coupling with the forest's power",
   "label": "Alawankhē ways (coupling with the forest's power)",
   "people": "Alawankhē",
-  "followers": 3133373,
+  "followers": 3312947,
   "regions_majority": 31
  },
  {
@@ -1067,7 +3961,7 @@
   "kind": "local rites",
   "label": "Dalkhē ways (local rites)",
   "people": "Dalkhē",
-  "followers": 3712292,
+  "followers": 3919846,
   "regions_majority": 128
  },
  {
@@ -1077,7 +3971,7 @@
   "kind": "local rites",
   "label": "Galkhē ways (local rites)",
   "people": "Galkhē",
-  "followers": 4521442,
+  "followers": 4554035,
   "regions_majority": 0
  },
  {
@@ -1087,7 +3981,7 @@
   "kind": "local rites",
   "label": "Hanëkhē ways (local rites)",
   "people": "Hanëkhē",
-  "followers": 1972579,
+  "followers": 1982615,
   "regions_majority": 36
  },
  {
@@ -1097,8 +3991,8 @@
   "kind": "the glacier dead, consulted",
   "label": "Gawikhē ways (the glacier dead, consulted)",
   "people": "Gawikhē",
-  "followers": 854853,
-  "regions_majority": 25
+  "followers": 931262,
+  "regions_majority": 16
  },
  {
   "id": "ways-hunkhe",
@@ -1107,8 +4001,8 @@
   "kind": "tomb-keeping and scent of remnants",
   "label": "Hunkhē ways (tomb-keeping and scent of remnants)",
   "people": "Hunkhē",
-  "followers": 44317268,
-  "regions_majority": 544
+  "followers": 44503384,
+  "regions_majority": 540
  },
  {
   "id": "ways-mulpik",
@@ -1117,7 +4011,7 @@
   "kind": "ascetic peak orders",
   "label": "Mulpik ways (ascetic peak orders)",
   "people": "Mulpik",
-  "followers": 10015638,
+  "followers": 9980311,
   "regions_majority": 99
  },
  {
@@ -1127,7 +4021,7 @@
   "kind": "canopy rites",
   "label": "Yappakhkhē ways (canopy rites)",
   "people": "Yappakhkhē",
-  "followers": 3926742,
+  "followers": 3936043,
   "regions_majority": 131
  },
  {
@@ -1137,7 +4031,7 @@
   "kind": "harmony: a chord of powers",
   "label": "Watsipik ways (harmony: a chord of powers)",
   "people": "Watsipik",
-  "followers": 1606298,
+  "followers": 1609623,
   "regions_majority": 62
  },
  {
@@ -1147,8 +4041,8 @@
   "kind": "bargains with marsh powers",
   "label": "Hapkap ways (bargains with marsh powers)",
   "people": "Hapkap",
-  "followers": 2936555,
-  "regions_majority": 33
+  "followers": 2913583,
+  "regions_majority": 37
  },
  {
   "id": "ways-berepkhe",
@@ -1157,8 +4051,8 @@
   "kind": "sky-burial, easing dissolution",
   "label": "Berepkhē ways (sky-burial, easing dissolution)",
   "people": "Berepkhē",
-  "followers": 1462243,
-  "regions_majority": 18
+  "followers": 1470655,
+  "regions_majority": 0
  },
  {
   "id": "ways-gorder",
@@ -1167,7 +4061,7 @@
   "kind": "ground-song rites",
   "label": "Gordër ways (ground-song rites)",
   "people": "Gordër",
-  "followers": 293701,
+  "followers": 297068,
   "regions_majority": 18
  },
  {
@@ -1177,7 +4071,7 @@
   "kind": "night-forest rites",
   "label": "Mukpik ways (night-forest rites)",
   "people": "Mukpik",
-  "followers": 1166927,
+  "followers": 1173648,
   "regions_majority": 25
  },
  {
@@ -1187,8 +4081,8 @@
   "kind": "forest-call rites",
   "label": "Hanëgawi ways (forest-call rites)",
   "people": "Hanëgawi",
-  "followers": 579805,
-  "regions_majority": 3
+  "followers": 574749,
+  "regions_majority": 5
  },
  {
   "id": "ways-khemguli",
@@ -1197,8 +4091,8 @@
   "kind": "being worshipped",
   "label": "Khemguli ways (being worshipped)",
   "people": "Khemguli",
-  "followers": 796358,
-  "regions_majority": 0
+  "followers": 782626,
+  "regions_majority": 12
  },
  {
   "id": "ways-gawipakh",
@@ -1207,7 +4101,7 @@
   "kind": "cave-echo rites",
   "label": "Gawipakh ways (cave-echo rites)",
   "people": "Gawipakh",
-  "followers": 886848,
+  "followers": 896661,
   "regions_majority": 17
  },
  {
@@ -1217,7 +4111,7 @@
   "kind": "pack rites",
   "label": "Jerin ways (pack rites)",
   "people": "Jerin",
-  "followers": 479229,
+  "followers": 483514,
   "regions_majority": 0
  },
  {
@@ -1227,8 +4121,8 @@
   "kind": "scent-memory of the colony",
   "label": "Dōhak ways (scent-memory of the colony)",
   "people": "Dōhak",
-  "followers": 1958083,
-  "regions_majority": 11
+  "followers": 1974502,
+  "regions_majority": 1
  },
  {
   "id": "ways-pumiin",
@@ -1237,7 +4131,7 @@
   "kind": "drum rites",
   "label": "Pumiin ways (drum rites)",
   "people": "Pumiin",
-  "followers": 393904,
+  "followers": 399048,
   "regions_majority": 19
  },
  {
@@ -1247,7 +4141,7 @@
   "kind": "the mana-born, between person and power",
   "label": "Senahip ways (the mana-born, between person and power)",
   "people": "Senahip",
-  "followers": 293253,
+  "followers": 294825,
   "regions_majority": 45
  },
  {
@@ -1257,8 +4151,8 @@
   "kind": "herd-lineage and sky powers",
   "label": "Hittup ways (herd-lineage and sky powers)",
   "people": "Hittup",
-  "followers": 19575055,
-  "regions_majority": 540
+  "followers": 19705022,
+  "regions_majority": 557
  },
  {
   "id": "ways-hemgawi",
@@ -1267,7 +4161,7 @@
   "kind": "the pelt as self; the drowned go to the sea",
   "label": "Hemgawi ways (the pelt as self; the drowned go to the sea)",
   "people": "Hemgawi",
-  "followers": 1443038,
+  "followers": 1450701,
   "regions_majority": 0
  },
  {
@@ -1277,7 +4171,7 @@
   "kind": "colour rites",
   "label": "Talin ways (colour rites)",
   "people": "Talin",
-  "followers": 192761,
+  "followers": 193460,
   "regions_majority": 21
  },
  {
@@ -1287,9 +4181,9 @@
   "kind": "Ancestor-tending",
   "label": "Local: ancestor-tending",
   "note": "household and lineage rites for the recent dead, whose remnants answer",
-  "followers": 198311212,
+  "followers": 179299996,
   "traditions": 196,
-  "regions_majority": 2642
+  "regions_majority": 2741
  },
  {
   "id": "local-hearth",
@@ -1298,9 +4192,9 @@
   "kind": "Hearth and field powers",
   "label": "Local: hearth and field powers",
   "note": "small powers of house, field and granary, fed at the seasons",
-  "followers": 390738214,
+  "followers": 292400094,
   "traditions": 189,
-  "regions_majority": 5299
+  "regions_majority": 4397
  },
  {
   "id": "local-place",
@@ -1309,9 +4203,9 @@
   "kind": "Place-power covenants",
   "label": "Local: place-power covenants",
   "note": "kin-like covenants with the strong powers of forest, spring and hill",
-  "followers": 148138105,
+  "followers": 141763949,
   "traditions": 153,
-  "regions_majority": 1954
+  "regions_majority": 2303
  },
  {
   "id": "local-shamanic",
@@ -1320,9 +4214,9 @@
   "kind": "Shamanic bargaining",
   "label": "Local: shamanic bargaining",
   "note": "specialists who travel the substrate to bargain with the keepers of game",
-  "followers": 23513101,
+  "followers": 24190149,
   "traditions": 35,
-  "regions_majority": 953
+  "regions_majority": 1172
  },
  {
   "id": "local-sky",
@@ -1331,9 +4225,9 @@
   "kind": "Sky and ancestors",
   "label": "Local: sky and ancestors",
   "note": "a sky power over the herds and the lineage dead, kept by shamans",
-  "followers": 20777575,
+  "followers": 13720929,
   "traditions": 27,
-  "regions_majority": 1402
+  "regions_majority": 1033
  },
  {
   "id": "local-rains",
@@ -1342,9 +4236,9 @@
   "kind": "Rain contracts",
   "label": "Local: rain contracts",
   "note": "yearly contracts with the weather powers, argued by specialist advocates",
-  "followers": 146287030,
+  "followers": 156775007,
   "traditions": 239,
-  "regions_majority": 3045
+  "regions_majority": 3682
  },
  {
   "id": "local-masks",
@@ -1353,9 +4247,9 @@
   "kind": "Mask societies",
   "label": "Local: mask societies",
   "note": "initiates who wear the faces of forest powers and are ridden by them",
-  "followers": 97158333,
+  "followers": 84431535,
   "traditions": 168,
-  "regions_majority": 1297
+  "regions_majority": 1371
  },
  {
   "id": "local-sea",
@@ -1364,9 +4258,9 @@
   "kind": "Sea and weather powers",
   "label": "Local: sea and weather powers",
   "note": "offerings to the powers of sea, storm and shoal",
-  "followers": 2311047,
+  "followers": 2427881,
   "traditions": 13,
-  "regions_majority": 151
+  "regions_majority": 212
  },
  {
   "id": "local-taboo",
@@ -1375,9 +4269,9 @@
   "kind": "Taboo and navigator lore",
   "label": "Local: taboo and navigator lore",
   "note": "a web of prohibitions that keeps powers and people apart",
-  "followers": 1298816,
+  "followers": 1341241,
   "traditions": 16,
-  "regions_majority": 138
+  "regions_majority": 171
  },
  {
   "id": "local-sacrifice",
@@ -1386,7 +4280,7 @@
   "kind": "Sacrificial covenants",
   "label": "Local: sacrificial covenants",
   "note": "powers fed with captured death, animal and sometimes human",
-  "followers": 750847,
+  "followers": 754190,
   "traditions": 1,
   "regions_majority": 0
  },
@@ -1397,9 +4291,9 @@
   "kind": "Peak and pass powers",
   "label": "Local: peak and pass powers",
   "note": "the powers of peaks and passes, met in trance and ordeal",
-  "followers": 10770570,
+  "followers": 11365775,
   "traditions": 40,
-  "regions_majority": 199
+  "regions_majority": 183
  },
  {
   "id": "local-sites",
@@ -1408,9 +4302,9 @@
   "kind": "Sacred-site memory",
   "label": "Local: sacred-site memory",
   "note": "a memorised map of holy places, each with its story and keeper",
-  "followers": 567088,
+  "followers": 606200,
   "traditions": 6,
-  "regions_majority": 86
+  "regions_majority": 164
  },
  {
   "id": "local-gift",
@@ -1419,9 +4313,9 @@
   "kind": "Gift-feast",
   "label": "Local: gift-feast",
   "note": "feasts that give wealth away to powers and guests alike",
-  "followers": 434120,
+  "followers": 735040,
   "traditions": 5,
-  "regions_majority": 3
+  "regions_majority": 23
  },
  {
   "id": "local-custom",
@@ -1430,9 +4324,9 @@
   "kind": "Custom without powers",
   "label": "Local: custom without powers",
   "note": "on thin ground, where powers are weak: custom, remembrance and craft",
-  "followers": 15164452,
+  "followers": 14529849,
   "traditions": 84,
-  "regions_majority": 637
+  "regions_majority": 600
  },
  {
   "id": "local-waters",
@@ -1441,8 +4335,8 @@
   "kind": "River and marsh powers",
   "label": "Local: river and marsh powers",
   "note": "the powers of floods, rivers and marshes, placated and married",
-  "followers": 20640193,
+  "followers": 22726431,
   "traditions": 28,
-  "regions_majority": 448
+  "regions_majority": 405
  }
 ]
