@@ -72,9 +72,9 @@ The settlements phase aims at 3–4 days or less everywhere people can live, thr
 
 ## 3. Natural regions
 
-**What:** the land, ice included, cut into **40,536 regions**:
+**What:** the land, ice included, cut into **40,577 regions**:
 - median area 6,700 km² (10–90%: 4,000–8,800 km²), about 80 km across;
-- 2,640 separate landmasses: every island gets at least one region.
+- 2,639 separate landmasses: every island gets at least one region.
 
 **How:**
 1. **Seeds:** spread evenly, about 70 km apart, plus one on every island too small to catch one.
@@ -92,13 +92,13 @@ A great river is now mostly a border between regions. Some stretches still run t
 - its goods and deposits.
 
 **The graph** (`edges.json`):
-- **106,851 land edges.** Each has:
+- **106,803 land edges.** Each has:
   - the shared border's length;
   - the travel time between the two centres on foot (median 5.6 days);
   - the largest river along the border (8,947 edges have one over 1,000 m³/s);
   - the highest crest;
   - the pass height: the lowest point where the border can be crossed.
-- **8,946 sea edges** between coastal regions whose stretches of sea meet. Each has a sailing time between centres, including embarking (median 4.4 days). These cover both coasting along one shore and crossings between landmasses.
+- **9,012 sea edges** between coastal regions whose stretches of sea meet. Each has a sailing time between centres, including embarking (median 4.4 days). These cover both coasting along one shore and crossings between landmasses.
 
 ## 4. Resources
 

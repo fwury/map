@@ -109,6 +109,8 @@ details > :not(summary) { animation: fadein 0.25s var(--ease); }
 .switch input:checked + i::after { transform: translateX(12px); }
 
 .layer { margin: 7px 0; color: var(--fg2); }
+.layer-group { margin: 12px 0 2px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.layer-choice { width: 100%; margin: 4px 0; font: inherit; font-size: 12px; }
 .layer label { display: flex; gap: 6px; align-items: center; }
 .layer input[type="checkbox"] { accent-color: var(--accent); }
 .layer input[type="range"] { width: 100%; accent-color: var(--accent); }

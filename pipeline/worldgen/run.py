@@ -20,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -63,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (10, "Groundwork for peoples, polities and routes")
+STAGE = (11, "Where the peoples live")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -824,6 +824,144 @@ def export_groundwork(out, width, ST, land):
     return layers, insp
 
 
+PEOPLE_COLORS = {"Humans": (226, 222, 208), "Gulikhē": (70, 90, 220), "Berkapkhē": (232, 160, 40),
+                 "Nukhkhē": (60, 110, 130), "Nahkhē": (200, 160, 100), "Hirkhē": (70, 190, 200),
+                 "Alakapkhē": (40, 60, 140), "Talkhē": (120, 220, 130), "Hanëinkhē": (140, 120, 200),
+                 "Lamhankhē": (180, 80, 200), "Alawankhē": (150, 30, 40), "Dalkhē": (100, 110, 220),
+                 "Galkhē": (160, 200, 230), "Tsutkhē": (140, 140, 140), "Hanëkhē": (40, 240, 240),
+                 "Gawikhē": (150, 70, 110), "Wimkhē": (250, 230, 90), "Hunkhē": (160, 80, 140),
+                 "Mulpik": (60, 200, 140), "Yappakhkhē": (30, 90, 220), "Watsipik": (150, 110, 70),
+                 "Hapkap": (40, 170, 190), "Berepkhē": (100, 100, 120), "Gordër": (40, 160, 170),
+                 "Mukpik": (90, 60, 160), "Hanëgawi": (90, 140, 60), "Khemguli": (200, 60, 80),
+                 "Gawipakh": (230, 220, 160), "Jerin": (240, 120, 40), "Dōhak": (180, 150, 60),
+                 "Pumiin": (240, 200, 120), "Senahip": (240, 120, 60), "Talin": (130, 230, 200)}
+
+
+def export_peoples(out, width, ST, land):
+    """Stage 11 overlays: main people, mixing, frontiers, nomadic ranges, one ancestry map
+    per people, and the region grid + table for the inspect tool."""
+    S11 = ST / "s11"
+    layers, insp, extra = [], {}, {}
+    if not (S11 / "shares.npy").exists():
+        return layers, insp, extra
+    sh = np.load(S11 / "shares.npy")                        # (1 + K, regions): humans first
+    anc = np.load(S11 / "ancestry.npy")
+    peo = json.loads((S11 / "peoples.json").read_text())
+    names = [p["name"] for p in peo]
+    regs = json.loads((ST / "s10" / "regions.json").read_text())
+    live = np.array([r["livelihood"] for r in regs])
+    pres = np.load(S11 / "presence.npy")
+    inhabited = np.array([r["pop"] > 0 and r["ice"] < 0.8 for r in regs])
+    reg = sphere.cube_to_equirect_nearest(np.load(ST / "s10" / "regions.npy"), width)
+    reg = np.where((reg >= 0) & inhabited[np.maximum(reg, 0)], reg, -1)       # the empty ice shows nothing
+    has = reg >= 0
+    ri = np.where(has, reg, 0)
+    NR = sh.shape[1]
+    col = np.array([PEOPLE_COLORS.get(n, (128, 128, 128)) for n in names], np.uint8)
+    main = np.argmax(sh, 0)
+    top = sh.max(0)
+    srt = np.sort(sh, 0)
+    second = srt[-2]
+    grp = "Peoples"
+
+    def edges_of(lab):
+        e = np.zeros(lab.shape, bool)
+        e[:, 1:] |= lab[:, 1:] != lab[:, :-1]
+        e[1:] |= lab[1:] != lab[:-1]
+        return e
+
+    # main people: colour of the largest group, paler where it is a thin majority
+    a = np.clip(0.35 + 0.65 * (top - 0.3) / 0.7, 0.35, 1.0)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = col[main[ri]]
+    rgba[..., 3] = np.where(has, (np.where(main == 0, 120, 235 * a))[ri], 0).astype(np.uint8)
+    tiles.write_pyramid(rgba, out / "tiles" / "peoples-main", MAX_Z, fmt="png", resample=Image.NEAREST)
+    order = sorted(range(len(names)), key=lambda i: -peo[i]["pop"])
+    layers.append({"id": "peoples-main", "group": grp, "name": "Main people", "kind": "imagery",
+                   "url": "tiles/peoples-main/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[names[i], "#%02x%02x%02x" % tuple(col[i])] for i in order]})
+    del rgba
+    # mixing: how many peoples share a place (1 - sum of squared shares)
+    MIX_STOPS = [(0.0, (246, 244, 236)), (0.2, (200, 220, 160)), (0.45, (240, 190, 80)), (0.7, (200, 70, 90)),
+                 (1.0, (90, 30, 110))]
+    div = 1 - (sh ** 2).sum(0)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(np.clip(div / 0.75, 0, 1), MIX_STOPS)[ri]
+    rgba[..., 3] = np.where(has, 210, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "peoples-mixing", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "peoples-mixing", "group": grp, "name": "Mixing of peoples", "kind": "imagery",
+                   "url": "tiles/peoples-mixing/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["one people", "#f6f4ec"], ["a minority present", "#c8dca0"],
+                              ["mixed", "#f0be50"], ["no clear majority", "#c8465a"]]})
+    # frontiers: where two peoples each hold a large share, and where the main people changes
+    fr = np.clip((second - 0.12) / 0.3, 0, 1)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = col[main[ri]]
+    rgba[..., 3] = np.where(has, (fr * 200)[ri], 0).astype(np.uint8)
+    e = edges_of(np.where(has, main[ri], -1)) & has
+    rgba[e] = (20, 20, 20, 230)
+    tiles.write_pyramid(rgba, out / "tiles" / "peoples-frontiers", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "peoples-frontiers", "group": grp, "name": "Frontiers and overlap", "kind": "imagery",
+                   "url": "tiles/peoples-frontiers/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["edge of a people's majority", "#141414"],
+                              ["two peoples share the land (colour: the larger)", "#c08850"]]})
+    del rgba, e
+    # nomadic ranges: herding and foraging land, coloured by its main people
+    nomadic = {i for i, p in enumerate(peo) if p.get("nomad")}
+    herd = np.isin(live, [3])
+    forage = np.isin(live, [4])
+    nm_main = main.copy()
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = col[nm_main[ri]]
+    aa = np.where(herd, 220, np.where(forage, 110, 0))
+    rgba[..., 3] = np.where(has, aa[ri], 0).astype(np.uint8)
+    tiles.write_pyramid(rgba, out / "tiles" / "peoples-nomads", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "peoples-nomads", "group": grp, "name": "Herders and foragers", "kind": "imagery",
+                   "url": "tiles/peoples-nomads/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["herding land (colour: main people)", "#a05090"],
+                              ["foraging land (paler)", "#d8b0d0"]]})
+    # one map per people: ancestry within Khēhol, share elsewhere; heartland edge outlined
+    zs = 2
+    ws = tiles.TILE * 2 * 2 ** zs
+    rs = reg[:: width // ws, :: width // ws]
+    hs = rs >= 0
+    rsi = np.where(hs, rs, 0)
+    kh = [0] + [i for i, p in enumerate(peo) if p["genus"] == "Khēhol" and i > 0]     # rows of ancestry.npy
+    choices = []
+    for i, p in enumerate(peo):
+        if i in kh and p["name"] != "Tsutkhē":
+            v = anc[kh.index(i)]
+            what = "ancestry"
+        else:
+            v = sh[i]
+            what = "share of the people"
+        c = np.array(PEOPLE_COLORS.get(p["name"], (128, 128, 128)), np.float32)
+        t = np.clip(v / max(float(np.percentile(v[v > 0], 99.5)) if (v > 0).any() else 1, 1e-6), 0, 1) ** 0.6
+        rgba = np.zeros(rs.shape + (4,), np.uint8)
+        rgba[..., :3] = c.astype(np.uint8)
+        rgba[..., 3] = np.where(hs, (t * 230)[rsi], 0).astype(np.uint8)
+        if i > 0:
+            core = (pres[i - 1] > 0.5) & (sh[i] > 0.02)
+            cm = np.where(hs, core[rsi], False)
+            ce = edges_of(cm) & hs
+            rgba[ce] = (10, 10, 10, 255)
+        key = p.get("key", "humans")
+        tiles.write_pyramid(rgba, out / "tiles" / f"people-{key}", zs, fmt="png", resample=Image.NEAREST)
+        choices.append({"name": p["name"], "url": f"tiles/people-{key}/{{z}}/{{x}}/{{y}}.png", "what": what,
+                        "pop": p["pop"]})
+    layers.append({"id": "people-one", "group": grp, "name": "One people", "kind": "imagery",
+                   "url": choices[1]["url"], "maxZoom": zs, "show": False, "choices": choices,
+                   "legend": [["more", "#888888"], ["heartland edge", "#0a0a0a"]]})
+    # inspect: region id grid + per-region top peoples
+    iw = 2048; f = width // iw
+    np.where(has[::f, ::f], reg[::f, ::f], 65535).astype("<u2").tofile(out / "inspect" / "region.u16")
+    insp["region"] = {"url": "inspect/region.u16", "type": "uint16", "width": iw, "height": iw // 2,
+                      "nodata": 65535}
+    shutil.copy(S11 / "regions_top.json", out / "peoples.json")
+    extra["peoples"] = {"url": "peoples.json", "grid": "region"}
+    return layers, insp, extra
+
+
 def glacial_lake_weights(ST, latest):
     """Where the deep-zoom renderer may scatter small glacial lakes (weights 0..1).
 
@@ -980,6 +1118,9 @@ def export(out, planet):
     gw_layers, gw_inspect = export_groundwork(out, width, ST, land)
     climate_layers = gw_layers + climate_layers
     climate_inspect.update(gw_inspect)
+    pp_layers, pp_inspect, pp_extra = export_peoples(out, width, ST, land)
+    climate_layers = pp_layers + climate_layers
+    climate_inspect.update(pp_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
     iw = 2048
@@ -1009,7 +1150,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -1058,6 +1199,7 @@ def export(out, planet):
         },
         **hyd_manifest,
         **veg_manifest,
+        **pp_extra,
         "monthly": ({"url": "inspect/monthly.i16", "nlat": 180, "nlon": 360, "lapse_K_km": 7.5}
                     if (out / "inspect" / "monthly.i16").exists() else None),
         "plates": "plates.json",
@@ -1085,6 +1227,7 @@ STAGE_MODULES = [
     ("substrate, mana & magical places", s08_magic),
     ("people & settlements", s09_settlements),
     ("groundwork: regions, travel, resources", s10_groundwork),
+    ("peoples", s11_peoples),
 ]
 
 
@@ -1092,7 +1235,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path

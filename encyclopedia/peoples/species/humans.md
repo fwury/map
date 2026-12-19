@@ -3,7 +3,8 @@ id: humans
 title: Humans
 type: Sapient species
 template: species
-aliases: [Khēholri Rokëkhē]
+common: true
+aliases: [Khēholri Rokëkhē, Rokëkhē, Khē]
 ---
 | | |
 |---|---|
@@ -51,7 +52,7 @@ River humans live in the great river valleys, deltas, floodplains, and monsoon l
 
 **The Canal Cities** (about 44 million). An old region of temple-and-market city-states on a twin-river floodplain, each governed by a priesthood that manages its canals and granaries. Each city has its own power, housed in a stepped temple. The cities are wealthy and learned but have never been united, and their politics are a shifting balance of rivalries. *Inspiration:* Sumer, the Indus cities, Pharaonic Egypt's flood economy.
 
-**The Delta Weaver Towns** (about 39 million). Dense, prosperous towns on a vast, shifting delta, specialising in textiles and dyes traded across the world. Property and family names pass through the mother's line, and great merchant houses are headed by senior women. The people venerate river and lineage powers, and their weaving guilds keep traditions of pattern-magic worked into cloth. *Inspiration:* the Bengal delta, the Minangkabau, Gujarat's merchant towns.
+**The Delta Yappakhkhē Towns** (about 39 million). Dense, prosperous towns on a vast, shifting delta, specialising in textiles and dyes traded across the world. Property and family names pass through the mother's line, and great merchant houses are headed by senior women. The people venerate river and lineage powers, and their weaving guilds keep traditions of pattern-magic worked into cloth. *Inspiration:* the Bengal delta, the Minangkabau, Gujarat's merchant towns.
 
 **The Lake Kingdoms** (about 29 million). Kingdoms around a cluster of great inland lakes, farming plantain, tubers, and millet on the fertile shores and using large fleets of canoes for trade, war, and tribute. Kings rule through a council of clan heads and a royal court of drummers, historians, and diviners. *Inspiration:* Buganda and the Great Lakes kingdoms, Tiwanaku and Lake Titicaca, the Tonle Sap.
 
@@ -208,6 +209,6 @@ About 19.5 million humans do not fit the subspecies system, either because they 
 
 **The Road-and-River Folk** (about 4 million). Mobile service peoples who travel between settled communities as boat people, drovers, tinkers, and entertainers, carrying news and goods. *Inspiration:* the Roma, Irish Travellers, river-boat peoples.
 
-**The Wanderers of the Punishment** (about 2 million). A nomadic people widely but wrongly believed to descend from the civilization destroyed in the Great Punishment. Their traditional routes pass through regions associated with the legend, which may be the origin of the belief. They face discrimination from many peoples and are barred in many places from settling, owning land, or entering houses of learning. *Inspiration:* the Roma, the Jewish diaspora's history of persecution, the Burakumin.
+**The Wanderers of the Punishment** (about 2 million). A nomadic people widely but wrongly believed to descend from the civilization destroyed in the Gnosiclysm. Their traditional routes pass through regions associated with the legend, which may be the origin of the belief. They face discrimination from many peoples and are barred in many places from settling, owning land, or entering houses of learning. *Inspiration:* the Roma, the Jewish diaspora's history of persecution, the Burakumin.
 
 **The Bound Trades.** Occupational peoples who live inside larger societies and are counted under the subspecies of their hosts: smiths, leatherworkers, musicians, and diviners bound to a hereditary craft, sometimes revered and sometimes shunned. *Inspiration:* West African blacksmith and griot castes, South Asian jati.

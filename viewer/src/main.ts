@@ -88,8 +88,16 @@ async function main() {
 
   // ---- imagery layers ------------------------------------------------------
   const layerBox = $("#layers");
+  let lastGroup: string | undefined;
   for (const spec of manifest.layers) {
     if (spec.kind === "terrain") continue;
+    if (spec.group && spec.group !== lastGroup) {
+      const h = document.createElement("div");
+      h.className = "layer-group";
+      h.textContent = spec.group;
+      layerBox.appendChild(h);
+    }
+    lastGroup = spec.group;
     let layer: ImageryLayer;
     if (spec.kind === "single") {
       const p = await SingleTileImageryProvider.fromUrl(DATA + spec.url, { rectangle: Rectangle.MAX_VALUE, tilingScheme } as any);
@@ -117,11 +125,34 @@ async function main() {
       lg.innerHTML = spec.legend.map(([n, c]) => `<span><i style="background:${c}"></i>${n}</span>`).join("");
       row.appendChild(lg);
     }
+    if (spec.choices) {
+      // swap the imagery of this one layer when another map is picked
+      const sel = document.createElement("select");
+      sel.className = "layer-choice";
+      sel.innerHTML = spec.choices.map((c, i) =>
+        `<option value="${i}" ${c.url === spec.url ? "selected" : ""}>${c.name}${c.pop ? ` (${c.pop >= 1e6 ? (c.pop / 1e6).toFixed(c.pop < 1e7 ? 1 : 0) + " million" : Math.round(c.pop / 1e3) + " thousand"})` : ""}</option>`).join("");
+      sel.hidden = !layer.show;
+      row.insertBefore(sel, row.children[1]);
+      sel.addEventListener("change", () => {
+        const c = spec.choices![+sel.value];
+        const idx = viewer.imageryLayers.indexOf(layer);
+        const nl = new ImageryLayer(new UrlTemplateImageryProvider({
+          url: DATA + c.url, tilingScheme, maximumLevel: spec.maxZoom, tileWidth: 256, tileHeight: 256,
+        }));
+        nl.show = layer.show; nl.alpha = layer.alpha;
+        viewer.imageryLayers.remove(layer, true);
+        viewer.imageryLayers.add(nl, idx);
+        layer = nl;
+        scene.requestRender();
+      });
+    }
     const [cb, op] = row.querySelectorAll("input");
     cb.addEventListener("change", () => {
       layer.show = cb.checked;
       const lg = row.querySelector<HTMLElement>(".legend");
       if (lg) lg.hidden = !cb.checked;
+      const sl = row.querySelector<HTMLElement>(".layer-choice");
+      if (sl) sl.hidden = !cb.checked;
       if (spec.id === "plates") motion.show = cb.checked;
       scene.requestRender();
     });
@@ -150,10 +181,10 @@ async function main() {
   });
 
   // ---- inspect grids ---------------------------------------------------------
-  const grids: Record<string, { spec: any; data: Int16Array | Uint8Array | Int8Array }> = {};
+  const grids: Record<string, { spec: any; data: Int16Array | Uint16Array | Uint8Array | Int8Array }> = {};
   await Promise.all(Object.entries(manifest.inspect).map(async ([k, g]) => {
     const buf = await (await fetch(DATA + g.url)).arrayBuffer();
-    grids[k] = { spec: g, data: g.type === "int16" ? new Int16Array(buf) : g.type === "int8" ? new Int8Array(buf) : new Uint8Array(buf) };
+    grids[k] = { spec: g, data: g.type === "int16" ? new Int16Array(buf) : g.type === "uint16" ? new Uint16Array(buf) : g.type === "int8" ? new Int8Array(buf) : new Uint8Array(buf) };
   }));
   const nearest = (k: string, lat: number, lon: number) => {
     const g = grids[k]; if (!g) return undefined;
@@ -172,6 +203,19 @@ async function main() {
     const xa = ((x0 % ig.width) + ig.width) % ig.width, xb = (xa + 1) % ig.width;
     const g = (yy: number, xx: number) => elevGrid[yy * ig.width + xx];
     return (g(y0, xa) * (1 - fx) + g(y0, xb) * fx) * (1 - fy) + (g(y0 + 1, xa) * (1 - fx) + g(y0 + 1, xb) * fx) * fy;
+  };
+
+  // ---- peoples at a point (Stage 11: the region's largest groups) ------------
+  let peoplesTab: { names: string[]; regions: [number, number][][] } | null = null;
+  const peoplesAt = async (lat: number, lon: number): Promise<[string, string][]> => {
+    const pm = manifest.peoples;
+    if (!pm || !grids[pm.grid]) return [];
+    const r = nearest(pm.grid, lat, lon)!;
+    if (r === grids[pm.grid].spec.nodata) return [];
+    if (!peoplesTab) peoplesTab = await (await fetch(DATA + pm.url)).json();
+    const top = peoplesTab!.regions[r];
+    if (!top || !top.length) return [];
+    return [["Peoples", top.map(([i, pct]) => `${peoplesTab!.names[i]} ${pct >= 1 ? Math.round(pct) : "<1"}%`).join(", ")]];
   };
 
   // ---- climograph (monthly temperature + precipitation, 1-degree grid) -------
@@ -551,6 +595,7 @@ async function main() {
           const txt = g.spec.labels ? g.spec.labels[v] : `${shown.toLocaleString()} ${g.spec.unit ?? ""}`;
           return [g.spec.label, txt] as [string, string];
         }).filter(([, t]) => t !== "none"),
+        ...(await peoplesAt(ll.lat, ll.lon)),
         ["Latitude zone", z],
         ["Expected winds", w],
         ["Data", `Stage ${manifest.stage}: ${manifest.stageName}`],

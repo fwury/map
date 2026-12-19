@@ -743,6 +743,11 @@ def build(R, log=print, unwarp=True):
         rid = np.concatenate([[i] * len(f["path"]) for i, f in enumerate(rivs)]) if rivs else np.zeros(0, int)
         rxyz = sphere.latlon_to_xyz(rp[:, 1], rp[:, 0]) if len(rp) else np.zeros((0, 3))
         nc = 0
+        sp11 = ST / "s11" / "settlements.json"
+        mix = {}
+        if sp11.exists():
+            for s in json.loads(sp11.read_text()):
+                mix[(round(s["lat"], 4), round(s["lon"], 4))] = s["peoples"]
         for s9 in st9:
             big = s9["pop"] >= 100_000
             kind = "city" if big else "town"
@@ -752,6 +757,9 @@ def build(R, log=print, unwarp=True):
             facts = {"Population (suggested)": f"~{s9['pop']:,}", "Size": s9["tier"], "Setting": s9["setting"],
                      "Hinterland": s9["livelihood"], "Surroundings": BIOMES[s9["biome"]],
                      "Elevation": f"{s9['elev_m']:,} m"}
+            pm = mix.get((round(s9["lat"], 4), round(s9["lon"], 4)))
+            if pm:
+                facts["Peoples"] = ", ".join(f"{n} {v * 100:.0f}%" if v >= 0.01 else f"{n} <1%" for n, v in pm)
             if CONT is not None and int(CONT[k]) in CONT_ID:
                 facts["Continent"] = CONT_ID[int(CONT[k])]
             if len(rxyz) and s9["setting"] in ("River port", "Confluence", "River-mouth port"):

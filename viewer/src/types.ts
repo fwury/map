@@ -13,6 +13,10 @@ export interface LayerSpec {
   /** equirect PNG with glacial lake-district weights (deep-zoom lakes) */
   lakes?: string;
   legend?: [string, string][];
+  /** heading the layer is listed under */
+  group?: string;
+  /** one layer, several maps: a dropdown picks which (e.g. one people at a time) */
+  choices?: { name: string; url: string; what?: string; pop?: number }[];
 }
 
 export interface GridSpec { url: string; width: number; height: number; type: string; labels?: string[]; label?: string; unit?: string; nodata?: number; log?: boolean }
@@ -45,4 +49,6 @@ export interface Manifest {
   rivers?: { url: string; chunkDeg: number; chunks: string[] } | null;
   features?: string | null;
   monthly?: { url: string; nlat: number; nlon: number; lapse_K_km: number } | null;
+  /** Stage 11: per-region peoples, looked up through the region inspect grid */
+  peoples?: { url: string; grid: string } | null;
 }

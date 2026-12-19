@@ -76,22 +76,22 @@ and children of spirits describe such unions.
 | Species | Population | |
 |---|---|---|
 | [[humans]]<br><small><i>Khēholri Rokëkhē</i></small> | ~1.2 billion | Unspecialised and adaptable; the farmers of nearly every good river valley and plain. |
-| [[scaled-people]]<br><small><i>Khēholri Gulikhē</i></small> | ~330 million | Fine scales and a slow metabolism; peoples of the warm wetlands and monsoon deltas. |
-| [[horned-people]]<br><small><i>Khēholri Berkapkhē</i></small> | ~280 million | Large, horned and long-lived; great upland states, cast as demons by their enemies. |
-| [[low-people]]<br><small><i>Khēholri Nukhkhē</i></small> | ~220 million | Small and quick-living craftsfolk of young, broken lands, with few gods and no ghosts. |
-| [[swimmers]]<br><small><i>Khēholri Nahkhē</i></small> | ~80 million | Amphibious divers of reefs and cold coasts, who slow their breath with magic. |
-| [[heat-people]]<br><small><i>Khēholri Hirkhē</i></small> | ~55 million | Tall dwellers of deserts and volcanoes who shed heat into the ground around them. |
-| [[canopy-people]]<br><small><i>Khēholri Alakapkhē</i></small> | ~40 million | Light-boned climbers of the canopy-deck jungles who never touch the forest floor. |
-| [[stone-people]]<br><small><i>Khēholri Talkhē</i></small> | ~30 million | Heavy, slow and mineral-skinned; they live three centuries and remember the Great Punishment. |
-| [[great-eyed-people]]<br><small><i>Khēholri Hanëinkhē</i></small> | ~18 million | Cave and night dwellers who sense the substrate; the finest diviners in the world. |
-| [[long-lived-people]]<br><small><i>Khēholri Lamhankhē</i></small> | ~15 million | Slender, sensitive and five centuries old; retreating into mana-rich forests and lakes. |
-| [[grove-people]]<br><small><i>Khēholri Alawankhē</i></small> | ~12 million | Born coupled to the power of their forest, they wear its colours and guard it. |
-| [[high-people]]<br><small><i>Khēholri Dalkhē</i></small> | ~9 million | Tall, deep-chested singers of the highest peaks and the drifting sky-isles. |
-| [[hill-folk]]<br><small><i>Khēholri Galkhē</i></small> | ~7 million | Pale, long-lived illusionists who live unseen inside hollow hills. |
-| [[changers]]<br><small><i>Khēholri Tsutkhē</i></small> | ~6 million | Shape-shifters with an animal form, living hidden among other peoples. |
-| [[giants]]<br><small><i>Khēholri Hanëkhē</i></small> | ~4 million | Three-metre, long-lived people held up by the mana of their basins and steppes. |
-| [[furred-people]]<br><small><i>Khēholri Gawikhē</i></small> | ~3 million | Thick-coated people of the ice, who keep their dead in the glaciers and consult them. |
-| [[shining-people]]<br><small><i>Khēholri Wimkhē</i></small> | ~2 million | They glow faintly and live on the attention of others; dancers of courts and temples. |
+| [[gulikhe]]<br><small><i>Khēholri Gulikhē</i></small> | ~330 million | Fine scales and a slow metabolism; peoples of the warm wetlands and monsoon deltas. |
+| [[berkapkhe]]<br><small><i>Khēholri Berkapkhē</i></small> | ~280 million | Large, horned and long-lived; great upland states, cast as demons by their enemies. |
+| [[nukhkhe]]<br><small><i>Khēholri Nukhkhē</i></small> | ~220 million | Small and quick-living craftsfolk of young, broken lands, with few gods and no ghosts. |
+| [[nahkhe]]<br><small><i>Khēholri Nahkhē</i></small> | ~80 million | Amphibious divers of reefs and cold coasts, who slow their breath with magic. |
+| [[hirkhe]]<br><small><i>Khēholri Hirkhē</i></small> | ~55 million | Tall dwellers of deserts and volcanoes who shed heat into the ground around them. |
+| [[alakapkhe]]<br><small><i>Khēholri Alakapkhē</i></small> | ~40 million | Light-boned climbers of the canopy-deck jungles who never touch the forest floor. |
+| [[talkhe]]<br><small><i>Khēholri Talkhē</i></small> | ~30 million | Heavy, slow and mineral-skinned; they live three centuries and remember the Gnosiclysm. |
+| [[haneinkhe]]<br><small><i>Khēholri Hanëinkhē</i></small> | ~18 million | Cave and night dwellers who sense the substrate; the finest diviners in the world. |
+| [[lamhankhe]]<br><small><i>Khēholri Lamhankhē</i></small> | ~15 million | Slender, sensitive and five centuries old; retreating into mana-rich forests and lakes. |
+| [[alawankhe]]<br><small><i>Khēholri Alawankhē</i></small> | ~12 million | Born coupled to the power of their forest, they wear its colours and guard it. |
+| [[dalkhe]]<br><small><i>Khēholri Dalkhē</i></small> | ~9 million | Tall, deep-chested singers of the highest peaks and the drifting sky-isles. |
+| [[galkhe]]<br><small><i>Khēholri Galkhē</i></small> | ~7 million | Pale, long-lived illusionists who live unseen inside hollow hills. |
+| [[tsutkhe]]<br><small><i>Khēholri Tsutkhē</i></small> | ~6 million | Shape-shifters with an animal form, living hidden among other peoples. |
+| [[hanekhe]]<br><small><i>Khēholri Hanëkhē</i></small> | ~4 million | Three metres tall and long-lived, held up by the mana of their basins and steppes. |
+| [[gawikhe]]<br><small><i>Khēholri Gawikhē</i></small> | ~3 million | Thick-coated people of the ice, who keep their dead in the glaciers and consult them. |
+| [[wimkhe]]<br><small><i>Khēholri Wimkhē</i></small> | ~2 million | They glow faintly and live on the attention of others; dancers of courts and temples. |
 
 ### Other genera
 
@@ -103,24 +103,24 @@ Several of these species cannot speak the languages of Khēhol, because their vo
 
 | Species | Population | |
 |---|---|---|
-| [[muzzled-people]]<br><small><i>Tsatholri Hunkhē</i></small> | ~130 million | Canine-descended, with the keenest noses; trackers, physicians and tomb-keepers. |
-| [[crow-people]]<br><small><i>Pik'holri Mulpik</i></small> | ~35 million | Winged, beaked gliders of the mountain cliffs, with martial and ascetic orders. |
-| [[weavers]]<br><small><i>Tsapholri Yappakhkhē</i></small> | ~24 million | Four-armed, six-eyed silk-makers and bridge-builders of the canyons. |
-| [[song-people]]<br><small><i>Pik'holri Watsipik</i></small> | ~5 million | Bright-feathered singers whose languages are harmony; prized as court musicians. |
-| [[stream-keepers]]<br><small><i>Ortsiholri Hapkap</i></small> | ~3 million | Small, shelled people of streams and rice channels, kept at peace with offerings. |
-| [[deep-folk]]<br><small><i>Nāholri Wimdakh</i></small> | ~2 million (estimate) | Glowing, soft-bodied people of the deep sea, almost never seen alive. |
-| [[mound-builders]]<br><small><i>Dichiholri Dōhak</i></small> | ~2 million | Insect people of great earthen mounds, who mine gold and speak in scent. |
-| [[grave-eaters]]<br><small><i>Harholri Berepkhē</i></small> | ~1.5 million | Voiceless carrion-eaters, hunted as ghouls or honoured as funeral attendants. |
-| [[night-owls]]<br><small><i>Pik'holri Mukpik</i></small> | ~1.2 million | Silent night-flying people, killed almost everywhere as omens of death. |
-| [[cave-bats]]<br><small><i>Muk'holri Gawipakh</i></small> | ~900,000 | Gliding cave colonies who speak too high to hear; mostly fruit farmers. |
-| [[serpent-folk]]<br><small><i>Guliholri Khemguli</i></small> | ~800,000 | Half-serpent, centuries-old dwellers of deep lakes and river pools, often worshipped. |
-| [[wild-folk]]<br><small><i>Alaholri Hanëgawi</i></small> | ~600,000 | Huge, hairy forest people whose calls carry for kilometres; long hunted as beasts. |
-| [[jaguar-folk]]<br><small><i>Rahholri Jerin</i></small> | ~500,000 | Night-hunting feline people of tropical forests and mangroves. |
-| [[chest-faced-people]]<br><small><i>Pumiholri Pumiin</i></small> | ~400,000 | Headless, with their faces in their chests; they speak by drumming. |
-| [[haze-people]]<br><small><i>Hipholri Senahip</i></small> | ~300,000 | Near-invisible beings held together by mana, who speak by illusion. |
-| [[stone-gazers]]<br><small><i>Inholri Talin</i></small> | ~300,000 | Crested reptilian people whose gaze holds others motionless. |
-| [[one-legged-folk]]<br><small><i>Kanderholri Gordër</i></small> | ~300,000 | Small, hopping people of the foothills who speak by stamping through the ground. |
-| [[dragons]]<br><small>genus <i>Dargulihol</i></small> | ~4,000 | Two species of vast, mana-bound reptiles: revered rain-bringers and feared fire-breathers. |
+| [[hunkhe]]<br><small><i>Tsatholri Hunkhē</i></small> | ~130 million | Canine-descended, with the keenest noses; trackers, physicians and tomb-keepers. |
+| [[mulpik]]<br><small><i>Pik'holri Mulpik</i></small> | ~35 million | Winged, beaked gliders of the mountain cliffs, with martial and ascetic orders. |
+| [[yappakhkhe]]<br><small><i>Tsapholri Yappakhkhē</i></small> | ~24 million | Four-armed, six-eyed silk-makers and bridge-builders of the canyons. |
+| [[watsipik]]<br><small><i>Pik'holri Watsipik</i></small> | ~5 million | Bright-feathered singers whose languages are harmony; prized as court musicians. |
+| [[hapkap]]<br><small><i>Ortsiholri Hapkap</i></small> | ~3 million | Small, shelled people of streams and rice channels, kept at peace with offerings. |
+| [[wimdakh]]<br><small><i>Nāholri Wimdakh</i></small> | ~2 million (estimate) | Glowing, soft-bodied people of the deep sea, almost never seen alive. |
+| [[dohak]]<br><small><i>Dichiholri Dōhak</i></small> | ~2 million | Insect people of great earthen mounds, who mine gold and speak in scent. |
+| [[berepkhe]]<br><small><i>Harholri Berepkhē</i></small> | ~1.5 million | Voiceless carrion-eaters, hunted as ghouls or honoured as funeral attendants. |
+| [[mukpik]]<br><small><i>Pik'holri Mukpik</i></small> | ~1.2 million | Silent night-flying people, killed almost everywhere as omens of death. |
+| [[gawipakh]]<br><small><i>Muk'holri Gawipakh</i></small> | ~900,000 | Gliding cave colonies who speak too high to hear; mostly fruit farmers. |
+| [[khemguli]]<br><small><i>Guliholri Khemguli</i></small> | ~800,000 | Half-serpent, centuries-old dwellers of deep lakes and river pools, often worshipped. |
+| [[hanegawi]]<br><small><i>Alaholri Hanëgawi</i></small> | ~600,000 | Huge, hairy forest people whose calls carry for kilometres; long hunted as beasts. |
+| [[jerin]]<br><small><i>Rahholri Jerin</i></small> | ~500,000 | Night-hunting feline people of tropical forests and mangroves. |
+| [[pumiin]]<br><small><i>Pumiholri Pumiin</i></small> | ~400,000 | Headless, with their faces in their chests; they speak by drumming. |
+| [[senahip]]<br><small><i>Hipholri Senahip</i></small> | ~300,000 | Near-invisible beings held together by mana, who speak by illusion. |
+| [[talin]]<br><small><i>Inholri Talin</i></small> | ~300,000 | Crested reptilian people whose gaze holds others motionless. |
+| [[gorder]]<br><small><i>Kanderholri Gordër</i></small> | ~300,000 | Small, hopping people of the foothills who speak by stamping through the ground. |
+| dragons<br><small>genus <i>Dargulihol</i></small> | ~4,000 | Two species of vast, mana-bound reptiles: revered rain-bringers and feared fire-breathers. |
 
 ### Population
 
@@ -132,4 +132,4 @@ Several of these species cannot speak the languages of Khēhol, because their vo
 | Species of other genera | ~208 million |
 | **World total** | **~2.5 billion** |
 
-Humans remain the most numerous single species, at just under half of the world's population. [[ensouled-vessels]], about 50,000, are not counted as a species.
+Humans remain the most numerous single species, at just under half of the world's population. ensouled vessels, about 50,000, are not counted as a species.

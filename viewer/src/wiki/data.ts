@@ -186,7 +186,7 @@ export class Wiki {
         image: imageUrl(fm.image) ?? (feature?.thumb ? `${dataUrl}thumbs/${feature.id}.jpg` : undefined),
         aliases, section, search: "", raw: src,
         named: !feature || !!feature.group || (fm.title ?? feature.name) !== feature.name, template: fm.template,
-        common: fm.common ? /^(true|yes)$/i.test(fm.common) : fm.template === "species" || fm.template === "creature",
+        common: fm.common ? /^(true|yes)$/i.test(fm.common) : fm.template === "creature",
       });
     }
     const covered = new Set<string>();

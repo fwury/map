@@ -24,7 +24,8 @@ Body text in Markdown.
   * Capitals follow the sentence: a link that starts a sentence, heading, list
     item or table cell gets a capital. Common nouns (species and creatures, or
     any article with `common: true`) are lower case mid-sentence, so
-    `[[scaled-people]]` reads "Scaled people" or "scaled people" as needed.
+    `[[humans]]` reads "Humans" or "humans" as needed (species with native
+    names, such as Gulikhē, keep their capital).
     Names ("Floodland Empire") keep their capitals.
   * Lower-case letters straight after a link join it, for plurals:
     `[[lily-sea]]s` reads "Lily Seas".
