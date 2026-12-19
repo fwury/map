@@ -29,3 +29,89 @@ Family 168 (northeast Ēkudō lowland relics) is one of the old families of huma
 | 168.1 | 21,000 | 27°N 145°E | 1 |
 | 168.2 | 3,800 | 28°N 146°E | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family's two branches is known by reconstruction, thinly: the family is 9,000 years old or more, and both branches together have fewer than 25,000 speakers. Its best-kept feature is a verb ending that marks knowledge gained from omens. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 27°N 148°E |
+| Homeland | warm coastal rainforest at about 400 m, running down to the shore; foraging in forest and on the beach |
+| Typology | agglutinative; active–stative; subject–verb–object; evidentials |
+| Signature | an omen evidential: "I know this by a sign", above all by the call of the night-bird |
+| Neighbours then | the [[mukpik]], night-birds of the same forests, whose language ([[langfam-298n-1444e|Family 72]]) is hoots and trills; no human neighbours by land |
+
+### Sounds
+
+Seventeen consonants, written with many digraphs: *p t k*, *b d g*, *th* (as in *thin*), *dh* (as in *this*), *s*, *lh* (a voiceless *l*), *h*, *m n nh* (*nh* is the *ny* of *canyon*), *l r w*. Four vowels: *a e i o*. Syllables are CV, except that a word may begin with a vowel; words end in a vowel. Stress is on the first syllable.
+
+### Grammar
+
+**Active–stative.** The verb takes a prefix for its subject, and the prefix depends on whether the subject acts or undergoes. Acting: \**ma-* (I), \**ki-* (you), \**a-* (he, she). Undergoing: \**nhe-* (I), \**thi-* (you), \**ne-* (he, she). \**Ma-loga* "I walk", but \**nhe-lhoka* "I die" and \**nhe-sima* "I am cold". Objects follow the verb, with no ending. Order is subject, verb, object.
+
+**Evidentials.** Every statement about something the speaker did not do ends in a suffix that says how they know it:
+
+| Suffix | Source |
+|---|---|
+| \**-tha* | I saw it |
+| \**-ri* | I was told |
+| \**-gale* | I work it out from traces |
+| \**-dhu* | I know it by an omen |
+
+The omen evidential \**-dhu* is the family's signature. Its signs are fixed: the call of the **night-bird**, the Mukpik, near a house; a bird crossing the path from the left; a fire that hisses with no wood wet; a sudden silence of the frogs. The dead are known to be dead by \**-dhu* long before any messenger arrives, and the future can be stated with it as fact: \**A-lhoka-dhu* "he will die, by the omen". Dreams do not count as omens; a dream is the sleeper's own business.
+
+The belief probably comes from the [[mukpik]] themselves. They are drawn to the dying, and are seen near them more often than chance; the people of this coast, like most who know the Mukpik, read their calls as death announced.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Bathi ne-lhoka-dhu.* | man 3.UNDERGO-die-OMEN | The man has died (I know by an omen). |
+| \**Dhena a-gira-tha poli.* | woman 3.ACT-catch-SEEN crab | The woman caught a crab (I saw it). |
+
+### Speech and use
+
+- **Silence at the call.** When the night-bird calls, all talk in the house stops until it has called three times or flown. Then someone says the omen aloud with \**-dhu*, naming no one: "someone will be sick". To name the person would bind the omen to them.
+- **Challenging an omen.** An omen claim can be disputed, but only with another omen: "the frogs sang after it". A bare denial is rude.
+- **Never to the face.** An omen is never told to the person it concerns, only to their kin.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**bathi* | man |
+| \**dhena* | woman |
+| \**tole* | child |
+| \**hohi* | night-bird, the Mukpik |
+| \**gado* | omen, sign |
+| \**lhowe* | ghost |
+| \**paga* | head |
+| \**nhida* | eye |
+| \**rema* | hand |
+| \**thepe* | blood |
+| \**sali* | forest |
+| \**poli* | crab |
+| \**dheba* | sea |
+| \**higa* | shore |
+| \**dilo* | rain |
+| \**bothe* | fire |
+| \**mahi* | sun |
+| \**doni* | night |
+| \**Lhera* | the great moon; a month |
+| \**Tiri* | the small moon |
+| \**gira* | catch |
+| \**loga* | walk |
+| \**lhoka* | die |
+| \**sima* | be cold |
+| \**kedha* | see |
+| \**noro* | eat |
+| \**heta* | one |
+| \**doga* | two |
+
+**Loans.** In later times, from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] along the coast: \**tsuwaǃa* "boat" as *thowaka*, and \**ǃaka* "shark" as *gaka*.
+
+### In the daughters
+
+- **Branch 168.1** (about 21,000 speakers, around 27°N 145°E, wet coastal forest) keeps all four evidentials, and has added the call of a second bird, a nightjar, as a "good" omen.
+- **Branch 168.2** (about 3,800, around 28°N 146°E, drier forest with about 1,000 mm of rain) has merged \**-gale* into \**-dhu*: any knowledge not seen or told is "by a sign". Most of its speakers are now bilingual in a Family 3 language, and it is endangered.

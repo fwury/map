@@ -34,3 +34,210 @@ Family 51 (east Ēkudō lowland relics) is one of the old families of humans, a 
 
 [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (51 % of its borders), [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (31 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (12 % of its borders), [[langfam-207n-1433e|Family 94 (east Ēkudō lowland relics)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family's three branches is known only by reconstruction, and thinly: it is 9,000 years old or more, one of the oldest families in east Ēkudō, and its branches have lived apart for most of that time. What survives best is the machinery at the front of every word: the person prefixes on the verb and the possessive classifiers in front of the noun, which are worn down in all three branches but never lost. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 23°N 143°E |
+| Homeland | warm, wet rainforest on ridges and in gullies at about 950 m, shading into cooler cloud forest above; inland foraging, with yams and starch palms tended where they grew, and pigs hunted |
+| Typology | agglutinative and head-marking; ergative; verb–object–subject; prepositions; implosive stops |
+| Signature | possession by use: ten possessive classifiers and two kinds of inseparable possession, so that "my yam" is said differently for a yam to eat, a yam to plant and a yam killed on a raid |
+| Neighbours then | the ancestors of the other relic families of the forest block: Families 94 and 69 to the south and west, 125 beyond them, and 101 and 100 toward the coast |
+
+### Sounds
+
+**Consonants.** Eighteen. The best known are three **implosives**, written with an apostrophe in front: *'b*, *'d* and *'j*. An implosive is made by lowering the voice box while the mouth is closed, so that air rushes *in* as it opens: a hollow, gulped *b* or *d*, as in Sindhi or Hausa. Implosives are an areal feature of the east Ēkudō relic zone.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Implosive | \**'b* | \**'d* | \**'j* | | |
+| Voiced stop | | | | \**g* | |
+| Fricative | \**f* | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | \**ng* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+There are no plain *b*, *d* or *j*; only at the back of the mouth, where an implosive is hard to make, is there a plain *g*. *ng* is the sound of *sing*.
+
+**Vowels.** Five, *a e i o u*, each short or long. Long vowels are written double: \**kaa* "eat" against \**ka* (?) "and".
+
+**Syllables and stress.** A syllable is a consonant, a short or long vowel, and at most a final *n* or *ng*: \**'buli* "yam", \**'deeng* "blood", \**suung* "fire". Stress falls on the first long vowel, or on the first syllable if there is none.
+
+### Nouns
+
+Nouns have **no case**. Who did what to whom is shown on the verb (see below). There is no plural ending; number shows in the verb's prefixes, in numerals and in \**rii* "many", which follows the noun.
+
+**Possession by use.** The family's signature is the way it says "my". Most nouns cannot take a possessor at all. Instead, a **possessive classifier** stands in front of the noun and carries the possessor as a suffix. The classifier says what the owner does with the thing:
+
+| Classifier | Use | Source | Example |
+|---|---|---|---|
+| \**kaa-* | food to be eaten | \**kaa* "eat" | \**kaa-ng 'buli*, my yam (to eat) |
+| \**'duu-* | drink | \**'duu* "drink" | \**'duu-ng ooli*, my water (to drink) |
+| \**mee-* | things chewed: bark, pith, cane | \**mee* "chew" | \**mee-ng meeli*, my chewing bark |
+| \**sela-* | things planted or tended: palms, yam plots | \**sela* "plant" | \**sela-ng 'buli*, my yam (in the ground) |
+| \**wo-* | things worn: cords, feathers, paint | \**wo* "put on" | \**wo-ng lewe*, my leaf (as an ornament) |
+| \**'bi-* | things held and carried: tools, spears, bags | \**'bi* "hold" | \**'bi-ng seka*, my knife |
+| \**gaa-* | game one has killed | \**gaa* "spear, kill" | \**gaa-ng 'bongo*, the pig I killed |
+| \**hoo-* | name, shadow, footprint, voice, reflection | \**hoo* "shadow" | \**hoo-ng noka*, my name |
+| \**'jaa-* | things left by the dead, and the land | \**'jaa* "ghost" | \**'jaa-ng hamu*, the ground that is mine from the dead |
+| \**ngo-* | anything else | \**ngo* "be there" | \**ngo-ng 'dolo*, my stone |
+
+Two more kinds of noun take the possessor **directly**, with no classifier. **Body parts** take it as a suffix: \**tingi-ng* "my hand and arm", \**'bunu-mu* "your head". **Kin terms** do the same, and can never stand bare: there is no word for "a mother", only "someone's mother", \**ini-ya*. This makes twelve ways to say "my".
+
+The possessor suffixes are the same everywhere:
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**-ng* | inclusive \**-'da*, exclusive \**-nee* |
+| 2nd | \**-mu* | \**-mii* |
+| 3rd | \**-ya* | \**-ri* |
+
+Many nouns move between classes, and the choice can change the meaning of a whole sentence. \**Kaa-ng 'buli* is a yam on my plate; \**sela-ng 'buli* is a yam vine I tend in the forest, which others may not dig; \**'jaa-ng 'buli* is a yam patch I have from a dead parent, still partly the ghost's. Water is \**'duu-* when it is to drink and \**ngo-* when it is to cook with.
+
+**Why possession by use?** Among foragers, the right to eat, dig or give away a thing matters more than who holds it, and the classes record those rights. A hunter "owns" the pig he speared (\**gaa-*), but may not eat it: he must give it away, and the receiver then calls it \**kaa-*. To call one's own kill \**kaa-ng* is greed, and spoils the next hunt.
+
+### Verbs
+
+The verb is the head of the clause. It carries two sets of person prefixes and an aspect suffix:
+
+**ergative prefix – absolutive prefix – root – aspect**
+
+The language is **ergative**: the subject of a transitive verb (the one who acts on something) has its own prefixes, the **ergative** set, while the subject of an intransitive verb takes the same prefixes as an object, the **absolutive** set. "I" is \**na-* in "I sleep" and in "he saw me", but \**'bi-* in "I saw him".
+
+| | Absolutive (object; subject without object) | Ergative (subject with object) |
+|---|---|---|
+| 1sg | \**na-* | \**'bi-* |
+| 2sg | \**ku-* | \**to-* |
+| 3sg | none | \**e-* |
+| 1pl inclusive | \**'da-* | \**'dai-* |
+| 1pl exclusive | \**nee-* | \**'bii-* |
+| 2pl | \**kuu-* | \**too-* |
+| 3pl | \**ri-* | \**rei-* |
+
+| Aspect | Meaning |
+|---|---|
+| \**-ng* | done, completed |
+| \**-oo* | going on |
+| \**-si* | not yet real: will, would, should |
+| \**-'du* | usually, by custom |
+
+So \**'Bi-ku-kina-ng* "I saw you" (1SG.ERG-2SG.ABS-see-DONE) and \**Ku-nyono-oo* "you are sleeping" (2SG.ABS-sleep-GOING).
+
+**Directions** are given by the slope of the land: \**siru* "toward the ridge, uphill", \**'duma* "toward the gully and its stream, downhill", and \**tali* "along the slope, across". They are nouns, used without a preposition: \**Na-'ba-ng siru* "I went ridgeward".
+
+### Pronouns
+
+Free pronouns are used only for emphasis: \**nang* (I), \**kumu* (you), \**eya* (he, she), \**'dada* (we, with you), \**neeni* (we, without you), \**kuumi* (you all), \**riri* (they).
+
+### Word order
+
+**Verb, object, subject**, as in Malagasy or Fijian. The verb's prefixes say nearly everything, and the nouns after it only fill in who "he" and "it" were; when both are third persons, the first is the object. Adjectives, numerals and possessors follow the noun; the possessive classifier comes before it. Prepositions: \**i* (in, at), \**'bo* (from), \**ta* (with).
+
+### Numbers
+
+Counting is in **fours**, called "grips": a hand closes around four nuts or four small tubers at once. \**ese* (1), \**'bopo* (2), \**kele* (3), \**yongo* (4, a grip), \**yongo ese* (5), \**yongo 'bopo* (8, two grips: said as "grip two"), \**'baa* (16, a bundle, a grip of grips).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**E-kaa-ng 'buli kamo.* | 3SG.ERG-eat-DONE yam man | The man ate yam. |
+| \**E-'duu-ng 'duu-ya ooli 'buse.* | 3SG.ERG-drink-DONE DRINK.CLF-3SG water child | The child drank his water. |
+| \**E-gaa-ng 'bongo kamo; rei-kaa-si kaa-ri 'bongo 'dasi-ya.* | 3SG.ERG-spear-DONE pig man; 3PL.ERG-eat-WILL FOOD.CLF-3PL pig sibling-3SG | The man speared a pig; his brothers will eat it. |
+| \**Ri-'ba-ng 'duma 'jeni 'bopo.* | 3PL.ABS-go-DONE gully woman two | The two women went down to the stream. |
+| \**E-kopa-ng hoo-ya noka 'jaa.* | 3SG.ERG-take-DONE SHADOW.CLF-3SG name ghost | A ghost has taken his name. (Said of someone who is sick and wandering.) |
+
+### Speech and use
+
+- **Giving is a change of class.** A gift of food is made by restating the class: the giver holds out the meat and says \**Kaa-mu* "your food (to eat)". The receiver answers \**Gaa-mu* "your kill", which praises the giver as a hunter and accepts the meat. No other thanks are said; a word of thanks would mean the gift was unexpected.
+- **Asking.** One never asks for a thing outright. A request names the hearer's thing in the class the asker hopes for: \**Ngo-oo mee-mu meeli?* "Is your chewing bark there?" (be.there-GOING CHEW.CLF-2SG bark). The owner either hands it over or answers \**Sela-ng*, "it is my planted one", meaning it is not for taking.
+- **The shadow class is guarded.** Names, shadows and footprints are thought to be parts of the person. Adults are addressed by kin terms, never by name, and a person's name is said only by close kin, quietly. Stepping on someone's shadow is an insult; mocking someone's voice, a curse.
+- **The things of the dead.** For a year after a death, the dead person's tools, plots and palms are \**'jaa-* and are used only with a word to the ghost, \**Ku-'bi-si?* "may you be held?". The year ends with a feast at which the heirs first call the things \**ngo-ng* or \**sela-ng*. Scholars have long noted that the land itself never leaves the \**'jaa-* class.
+
+### Kin and colour
+
+**Kinship** is of the bifurcate-merging (Iroquois) type: the father and his brothers are all \**'boo-*; the mother and her sisters are all \**ini-*; but the father's sister (\**tewe-*) and the mother's brother (\**kong-*) have their own terms. Their children, the cross-cousins (\**sele-*), are the proper people to marry; the children of one's \**'boo-* and \**ini-* are siblings (\**'dasi-*).
+
+**Colours.** Four basic terms: \**'dii* (dark), \**poo* (pale), \**kese* (red, ripe) and \**yungu* (green and yellow, unripe).
+
+### Vocabulary
+
+The vocabulary is that of ridge-and-gully forest foragers far from the sea, with no inherited words for salt water, boats or grain. Kin terms and body parts are cited with a hyphen, since they always carry a possessor.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**'dunu* | person | |
+| \**kamo* | man | |
+| \**'jeni* | woman | |
+| \**'buse* | child | |
+| \**'boo-* | father, father's brother | |
+| \**ini-* | mother, mother's sister | |
+| \**tewe-* | father's sister | |
+| \**kong-* | mother's brother | |
+| \**'dasi-* | sibling, parallel cousin | |
+| \**sele-* | cross-cousin; proper spouse | |
+| \**nyaa-* | spouse | |
+| \**'jaa* | ghost | Source of the classifier \**'jaa-* |
+| \**hoo* | shadow, soul | Source of the classifier \**hoo-* |
+| \**noka* | name | |
+| \**'bunu-* | head | |
+| \**kesi-* | eye | |
+| \**'domo-* | mouth | |
+| \**tingi-* | hand and arm | One word |
+| \**sapu-* | leg and foot | One word |
+| \**'deeng* | blood | |
+| \**huung-* | liver; seat of feeling | |
+| \**'busu* | tree | |
+| \**hiri* | forest | |
+| \**lewe* | leaf | |
+| \**siru* | ridge; uphill | |
+| \**'duma* | gully, stream; downhill | |
+| \**tali* | slope; across | |
+| \**ooli* | water | |
+| \**'bisa* | rain | |
+| \**suung* | fire | |
+| \**'dolo* | stone | |
+| \**hamu* | ground, earth | |
+| \**nako* | sun; day | |
+| \**'doko* | night | |
+| \**'Juru* | the great moon; a month | |
+| \**Sewe* | the small moon | |
+| \**niin* | star | |
+| \**'buli* | yam | |
+| \**'dee* | starch palm | |
+| \**meeli* | chewing bark | |
+| \**'bongo* | pig | |
+| \**seka* | knife (of stone or bamboo) | |
+| \**ngo* | be there | Source of the classifier \**ngo-* |
+| \**kaa* | eat | |
+| \**'duu* | drink | |
+| \**mee* | chew | |
+| \**sela* | plant, tend | |
+| \**wo* | put on, wear | |
+| \**'bi* | hold, carry in the hand | |
+| \**gaa* | spear, kill | |
+| \**'ba* | go | |
+| \**kina* | see | |
+| \**tune* | give | |
+| \**kopa* | take | |
+| \**nyono* | sleep | |
+| \**'jiru* | die | |
+| \**ese* | one | |
+| \**'bopo* | two | |
+| \**kele* | three | |
+| \**yongo* | four; a grip | |
+| \**'baa* | sixteen; a bundle | |
+
+**Loans.** The family is far older than its present neighbours, so no loans reach the proto-language. Its daughters have taken many words since the farmers arrived, and all of them pass through the family's sounds. Plain voiced *b* and *d*, which the family lacks, are heard as implosives:
+- from [[langfam-434n-1217e|Family 18]] (branches 18.2 and 18.3): \**borá* "village" became 51.1 *'boraa*, the accent heard as length; \**sáko* "millet" became *saako*; \**hmóka* "clay pot" became *mooka*, the voiceless *hm* losing its breath. Millet and pots are each \**kaa-* and \**'bi-* words in the classifier system, and grain took the planted class: *sela-ng saako* "my millet field";
+- from [[langfam-434n-1542e|Family 3]] (branch 3.4): \**tsöri* "grain" became 51.2 *soori*, and \**saxım* "chief" became *sahing*, a word that entered with the farmers' headmen and is still used only of outsiders.
+
+### In the daughters
+
+- **Branch 51.1** (about 1.3 million speakers, around 22°N 143°E, warm rainforest at about 800 m, all forest foragers) keeps all ten classifiers and the ergative prefixes. Its sub-branch 51.1.1 (about 1 million) is the scholars' best witness; 51.1.2 (about 330,000, around 23°N 142°E) borders Family 18 and has merged \**mee-* into \**kaa-*.
+- **Branch 51.2** (about 560,000, around 26°N 144°E, drier rainforest at 700 m) lost the implosive *'j*, which became *y*, and turned the ergative prefixes into a set used only in the past: in the present it marks subjects alike, a split by tense. It has the most loans from Family 3.
+- **Branch 51.3** (about 480,000, around 23°N 144°E, cold cloud forest at 1,650–1,870 m with nearly 4,000 mm of rain) has a new classifier, *sumo-*, for things kept dry against the rain, taken from a verb "to wrap". Its sub-branch 51.3.1, the highest, has lost vowel length and moved the verb to the end of the clause under Family 18's influence, but keeps the classifiers in front of the noun.

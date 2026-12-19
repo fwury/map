@@ -33,3 +33,128 @@ Family 125 (east Ēkudō lowland relics) is one of the old families of humans, a
 
 [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (45 % of its borders), [[langfam-203n-1438e|Family 69 (east Ēkudō lowland relics)]] (36 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (19 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family's two branches is known by reconstruction, though one branch has fewer than a thousand speakers and adds little. It is 9,000 years old or more. In this language no one could say a full sentence without saying, in the verb, whom they were saying it to. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 20°N 142°E |
+| Homeland | cool, misty upland rainforest at about 1,200 m; foraging, with yams, palms and nut trees, and pig hunting |
+| Typology | agglutinative and suffixing; ergative; subject–object–verb; uvular and rounded consonants |
+| Signature | allocutive agreement: every main verb ends in a suffix that agrees with the hearer, by age set and sex |
+| Neighbours then | the ancestors of Family 69 to the east, Family 94 beyond it, and the forest families of the western hills |
+
+### Sounds
+
+**Consonants.** Eighteen, with a set of **rounded** consonants, written with a raised *ʷ*: *kʷ* is a *k* said with the lips rounded, as in *quick*. *q* is a *k* made further back, against the soft palate's end, as in Arabic *qāf*.
+
+| | Labial | Alveolar | Velar | Rounded velar | Uvular | Rounded uvular | Glottal |
+|---|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**kʷ* | \**q* | \**qʷ* | |
+| Voiced stop | \**b* | \**d* | \**g* | \**gʷ* | | | |
+| Fricative | | \**s* | | | | | \**h* |
+| Nasal | \**m* | \**n* | | | | | |
+| Liquid | | \**l*, \**r* | | | | | |
+| Glide | \**w* | \**y* | | | | | |
+
+**Vowels.** Six: *i e a o u* and *ə*, the neutral vowel of *about*. **Syllables** are CV or CVC; only *n*, *r*, *q* and *s* may close a syllable. Stress falls on the first syllable.
+
+### Grammar
+
+**Case.** The language is **ergative**: the subject of a transitive verb takes the ergative \**-kʷa*, and the subject of an intransitive verb has no ending, like an object. Other cases: locative \**-də* (at, in), ablative \**-qo* (from), genitive \**-n* (\**-ən* after a consonant).
+
+**The verb** comes last and is built as **root – tense – person – hearer**. Tense: \**-tə* (past), \**-sa* (present), \**-mə* (future). Person marks only the absolutive (the object, or the subject without an object), and only "I" and "you": \**-ni* (me), \**-ku* (you), \**-nəq* (us), \**-kʷə* (you all).
+
+**Allocutive agreement.** The family's signature is the last slot. Every main verb ends in a suffix that agrees with the **hearer**, who need not take part in the sentence at all:
+
+| Suffix | Said to |
+|---|---|
+| \**-ka* | a man of one's own age set or a younger one |
+| \**-na* | a woman of one's own age set or a younger one |
+| \**-gʷe* | anyone of an older age set |
+| \**-i* | a child not yet in an age set |
+| \**-ru* | more than one hearer |
+| \**-qʷo* | the dead, spirits and the moons (in prayer) |
+
+So "the man speared a pig" ends in \**-ka* when told to a male age-mate and in \**-gʷe* when told to an elder; the pig and the man are the same. On Earth, Basque does something similar, marking a familiar hearer as male or female even when "you" is not in the sentence. This family adds the age set. Subordinate clauses take no allocutive, and a quotation keeps the suffix the original speaker used, so a reported sentence says whom it was first said to.
+
+**Age sets.** Boys and girls were initiated together, in a set, once every seven years, at the great moon nearest the driest month. Everyone in a set is an equal for life; everyone in an older set is an elder. The allocutive suffixes are therefore a map of the sets.
+
+**Pronouns**: \**nə* (I), \**ku* (you), \**ya* (he, she), \**nəq* (we), \**kʷə* (you all), \**yar* (they). **Order** is subject, object, verb, with postposed case endings. **Directions** run by the mist line: \**qumə* "up into the cloud", \**tela* "down toward the warmth".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Bəra-kʷa qʷati kesə-tə-ka.* | man-ERG pig spear-PAST-HEARER.M.PEER | The man speared a pig. (to a male age-mate) |
+| \**Bəra-kʷa qʷati kesə-tə-gʷe.* | man-ERG pig spear-PAST-HEARER.ELDER | The man speared a pig. (to an elder) |
+| \**Nə arə-tə-ni-gʷe.* | 1SG go-PAST-1SG-HEARER.ELDER | I went. (to an elder) |
+| \**Nə-kʷa ku tolə-sa-ku-na.* | 1SG-ERG 2SG see-PRES-2SG-HEARER.F.PEER | I see you. (to a woman of one's own age set) |
+
+### Speech and use
+
+- **Silence before the set is known.** A stranger cannot be spoken to in full sentences until their age set is known, because every verb would need a guess. The first exchange is therefore made in bare nouns and gestures, then the question \**Kemər-ən?* "Of which set?" Speakers count the sets back by the great feasts.
+- **The age-set name.** Each set is named after a feature of its initiation year (a flood, a heavy fruiting, a comet), and members address each other by that name, never by their own.
+- **Talking past.** A remark aimed at an elder but addressed to a child, with \**-i*, is a classic way to complain without giving offence: the elder hears it, but no one has spoken to them.
+- **Prayer.** Speech to the dead uses \**-qʷo*. A sentence that ends in \**-qʷo* by mistake, in ordinary talk, is believed to draw a ghost's attention to the hearer; the speaker repeats the sentence at once with the right ending.
+
+**Colours.** Three basic terms: \**ili* (bright, pale, also wet and shining), \**tuqə* (dark, dull) and \**sarəs* (red). Brightness matters more than hue: a wet green leaf is \**ili*, a dry one \**tuqə*.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**muna* | person | |
+| \**bəra* | man | |
+| \**kesi* | woman | |
+| \**lutə* | child | |
+| \**kemər* | age set | |
+| \**kʷəde* | elder | |
+| \**təmu* | father | |
+| \**dəne* | mother | |
+| \**qəri* | ghost | |
+| \**gʷaru* | head | |
+| \**tolə* | eye; see | |
+| \**qane* | ear | |
+| \**muqə* | mouth | |
+| \**rəta* | hand | |
+| \**səpo* | foot | |
+| \**hilə* | blood | |
+| \**kʷəsi* | bone | |
+| \**qumə* | cloud, mist; up | |
+| \**tela* | warmth; down | |
+| \**nuru* | forest | |
+| \**gʷer* | tree | |
+| \**bəsə* | water | |
+| \**qʷədə* | rain | |
+| \**dowa* | stone | |
+| \**səri* | fire | |
+| \**hamə* | sun; day | |
+| \**lunə* | night | |
+| \**Gʷəmə* | the great moon; a month | |
+| \**Kiqi* | the small moon | |
+| \**ruqə* | nut tree; nut | |
+| \**pəna* | yam | |
+| \**qʷati* | pig | |
+| \**səlu* | bird | |
+| \**arə-* | go | |
+| \**muwə-* | come | |
+| \**hesə-* | eat | |
+| \**pirə-* | drink | |
+| \**nali-* | say | |
+| \**təbu-* | give | |
+| \**kesə-* | spear | |
+| \**dumə-* | sleep | |
+| \**qeru-* | die | |
+| \**təna* | one | |
+| \**kʷaru* | two | |
+| \**səleq* | three | |
+
+**Loans.** None reach the proto-language. Branch 125.1, which now borders [[langfam-434n-1217e|Family 18]] along nearly half its edge, took \**dúre* "healer, judge of possession" as *durə*, for the farmers' healers, whom it consults; and \**sángo* "ghost" as *saŋo*, used only of the farmers' ghosts, which are thought to behave differently from its own \**qəri*.
+
+### In the daughters
+
+- **Branch 125.1** (about 200,000 speakers, around 19°N 143°E, cool rainforest at about 1,200 m) keeps all six hearer suffixes and the age sets, now initiated every eight years. It has turned \**-gʷe* into a general polite ending used with any stranger, which has made the first silence shorter.
+- **Branch 125.2** (fewer than 1,000 speakers, around 18°N 142°E) is close to extinction; most of its speakers have shifted to Family 18's languages. The last fluent speakers keep the allocutive only for \**-gʷe* and \**-qʷo*: to elders and to the dead.

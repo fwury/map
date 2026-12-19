@@ -22,3 +22,73 @@ aliases: [Family 207]
 
 Family 207 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,233 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives, and its ancestor, Pre-207, is reached only by internal reconstruction: from irregular forms, and from the speech of the island's two shores. The picture reaches back perhaps 2,000 years and is far less certain than a family proto. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-207 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 11°N 145°E |
+| Homeland | a hot, forested island ringed by a reef and a lagoon; foraging in the forest, on the reef flat and in the lagoon, and fishing beyond the reef by canoe |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb |
+| Signature | space by the reef: every direction and demonstrative says whether a thing is ashore, in the lagoon, on the reef or beyond it |
+| Neighbours then | none by land; later the [[nahkhe]] and, across the strait, the farmers of [[langfam-434n-1542e|Family 3]] |
+
+### Sounds
+
+Thirteen consonants: *p t k ʻ* (the glottal stop), *m n ŋ*, *s h*, *l r*, *w y*. Only four vowels, *a e i u*, each short or long; long vowels carry a macron: *tā*, *mū*. Syllables are CV. Stress falls on the first long vowel, or else on the first syllable.
+
+### Grammar
+
+**Space by the reef.** There are no words for left and right, and no compass. Every place is placed in one of four zones, counted outward from the hills: \**kana* (ashore, inland), \**ʻaku* (in the lagoon, inside the reef), \**tepe* (on the reef itself) and \**lepu* (beyond the reef, the open sea). The zones are suffixes on verbs of motion and on the demonstratives: \**nā-kana* "that one ashore", \**nā-lepu* "that one out past the reef", \**hulu-ʻaku* "paddle within the lagoon". Moving between zones has its own verbs: \**ripa* "cross the reef outward", \**ʻemu* "come back in over the reef".
+
+**Other grammar.** Subject, object, verb, with the object marked \**-ni*. Tense is a suffix on the verb: \**-ta* (past), \**-ri* (going on), \**-me* (future).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tamu ʻule-ni hulu-lepu-ta.* | man fish-OBJ paddle-BEYOND.REEF-PAST | The man paddled out past the reef for fish. |
+| \**Rāwe nā-tepe kimi-ri.* | woman that-ON.REEF gather-GOING | The woman out on the reef is gathering. |
+
+### Speech and use
+
+Talk beyond the reef is short and low: the open sea is the home of the dead, who drift there, and a loud voice beyond the reef draws them. In the lagoon one may sing. A person who dies is said to have "crossed the reef", \**ripa-ta*, and their name is not spoken beyond the reef until the canoe is back inside.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**tamu* | man |
+| \**rāwe* | woman |
+| \**ʻule* | fish |
+| \**kana* | land; ashore |
+| \**ʻaku* | lagoon; inside the reef |
+| \**tepe* | reef |
+| \**lepu* | open sea; beyond the reef |
+| \**sāpu* | canoe |
+| \**hulu* | paddle |
+| \**ripa* | cross the reef outward |
+| \**ʻemu* | come in over the reef |
+| \**seme* | swell |
+| \**seme lā* | the long swell from the east |
+| \**puki* | the break of the swell on the reef edge |
+| \**nimu* | still water inside the reef at slack tide |
+| \**kimi* | gather |
+| \**hīna* | eat |
+| \**ʻuri* | see |
+| \**rapa* | go |
+| \**tāmi* | die |
+| \**wiru* | ghost |
+| \**pala* | fire |
+| \**ʻena* | one |
+| \**nehe* | two |
+| \**sūna* | sun |
+| \**Mere* | the small moon |
+
+**Loans.** Later, from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]: \**ǁoko* "reef" as *loko*, now the word for a reef other than one's own, and \**yolo* "swell" as *yulu*, the *o* heard as *u*.
+
+### Today
+
+The language (207.1, about 4,700 speakers, around 11°N 145°E) is spoken all over its island, and children still learn it, though nearly all adults speak a Nahkhē language or a Family 3 language too. The reef zones are still used even in those languages, which islanders speak with their own four suffixes added.

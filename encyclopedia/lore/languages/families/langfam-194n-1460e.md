@@ -22,3 +22,87 @@ aliases: [Family 157]
 
 Family 157 (east Ēkudō rainforest isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 7,228 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives, so its ancestor, Pre-157, is reached only by internal reconstruction and by comparing its two dialects, the hill speech and the shore speech. That reaches back perhaps 2,000 years, a shallow and uncertain picture beside a family proto. The language itself is a survivor of 9,000 years or more. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-157 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 19°N 146°E |
+| Homeland | very wet coastal rainforest on hills running down to a shore with a wide tidal flat; foraging on the flats at low water and in the forest |
+| Typology | agglutinative and suffixing; nominative–accusative; verb–subject–object |
+| Signature | tense by the tide: past and future are measured in turns of the small moon's tide |
+| Neighbours then | no land neighbours; the [[nahkhe]] by sea, and the ancestors of Families 100 and 101 over the hills |
+
+### Sounds
+
+Fifteen consonants: *p t k*, *b d g*, *m n ŋ*, *s h*, *l r*, *w y*. Seven vowels: *a e i o u*, and two written with a dieresis: *ä* (the *a* of *cat*) and *ë* (the neutral vowel of *about*). Syllables are CV or CVC; only nasals and *l* close a syllable. Stress is on the first syllable.
+
+### Grammar
+
+**Tense by the tide.** The small moon raises tides here half again as large as Earth's: two high waters a day, each a little later than the day before, and a spring tide about every six days. The shore people's day is the tide-day, from one low water to the same low water next day, not from dawn to dawn. Their tenses count in it:
+
+| Suffix | Time |
+|---|---|
+| \**-ŋë* | since the tide last turned |
+| \**-sa* | within this tide-day |
+| \**-kälo* | since the last spring tide |
+| \**-mi* | within this small moon |
+| \**-tu* | before that, long ago |
+| \**-pe* | before the tide turns again |
+| \**-wo* | later |
+
+Family 3 of the north grades its tenses by the moons' cycles; this language grades them by the water, and its smallest unit is a few hours. The tense is obligatory on every main verb, so every statement says how many tides ago it happened.
+
+**Other grammar.** The verb comes first, then the subject, then the object, which takes \**-ra*. Pronouns: \**nä* (I), \**ko* (you), \**ëli* (he, she), with plural \**-nu*. Directions are \**huru* "toward the sea, where the water goes out" and \**dämë* "toward the hills, where it comes in".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Dëka-ŋë sëmo pirä-ra.* | gather-SINCE.TURN woman shellfish-ACC | The woman gathered shellfish (since the tide turned). |
+| \**Hänu-kälo nä lowan-ra.* | see-SINCE.SPRING 1SG turtle-ACC | I saw a turtle (since the last spring tide). |
+
+### Speech and use
+
+- **Greeting by the water.** People meeting ask \**Turi-sa?* "How has the tide been?", and the answer is a word on the flats: good gathering, a strong wind, nothing. Appointments are made by tide: "at the second low water".
+- **The dead go out on the ebb.** Burials are made as the tide falls, so that the dead go out with the water. Speaking of a death uses \**-tu*, the long-ago tense, even of yesterday, to send the dead far off quickly.
+- **Promises.** A promise in \**-pe*, "before the tide turns", is binding; one in \**-wo* is only polite.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**sëmo* | woman |
+| \**häru* | man |
+| \**turi* | tide |
+| \**gonä* | rising water |
+| \**sälim* | falling water |
+| \**loti* | slack water |
+| \**wäŋa* | spring tide |
+| \**ibin* | neap tide |
+| \**pirä* | shellfish |
+| \**lowan* | turtle |
+| \**reku* | tidal flat |
+| \**sëpa* | sea |
+| \**huru* | seaward |
+| \**dämë* | landward, the hills |
+| \**womi* | forest |
+| \**täna* | rain |
+| \**kuli* | fire |
+| \**Ëna* | the small moon |
+| \**Bawä* | the great moon; a month |
+| \**suŋa* | sun |
+| \**dëka* | gather |
+| \**hänu* | see |
+| \**pamë* | eat |
+| \**loŋo* | go |
+| \**ëru* | die |
+| \**nä* | I |
+
+**Loans.** Sea words from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], who pass by canoe: \**ǁewe* "octopus" became *lewe*, the click heard as *l*, and \**sinawa* "brine" became *sinäwa*, used of the salt crust left on rocks at low water.
+
+### Today
+
+The language (157.1, about 42,000 speakers, around 19°N 146°E) has two dialects: the shore speech keeps all seven tide tenses; the hill speech has merged \**-ŋë* and \**-sa* into one "today". Most speakers also speak a Family 14 language for trade. Children still learn the language, and it is not under immediate threat, but the tide tenses are fading among those who work inland, who now use the Family 3 farmers' days.

@@ -22,3 +22,82 @@ aliases: [Family 190]
 
 Family 190 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,894 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. Its ancestor, Pre-190, is reached only by internal reconstruction and by comparing the speech of the island's north and south shores, and the picture reaches back perhaps 2,000 years, much less far than the language's own age of 9,000 years or more. It is less certain than a family proto. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-190 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 38°N 145°E |
+| Homeland | a low island of reed marsh and wet grassland in the northern archipelago, flooded in the rains; farming taro and a seed grass on raised beds, with eel and fish traps, and fishing outside the reef |
+| Typology | isolating; ergative, marked by a particle; object–subject–verb; three tones |
+| Signature | the flood register: when the water rises, people speak with every high and low tone swapped, so that words turn into their opposites |
+| Neighbours then | none by land; seafaring peoples of the archipelago, among them the isolate 197 and, later, the [[nahkhe]] |
+
+### Sounds
+
+Twelve consonants: *p t k*, *m n ng*, *s h*, *l r*, *w y*. Five vowels: *a e i o u*. Syllables are a consonant and a vowel, sometimes closed by *ng*. Every syllable has one of **three tones**, written as in the Hmong spelling with a silent letter at the end: *-v* for high, *-x* for low, nothing for mid. So *ngov* (high) is "rise", *ngox* (low) is "sink", and *ngo* (mid) is "water's edge". The letters *v* and *x* are never consonants.
+
+### Grammar
+
+Words never change. Order is **object, subject, verb**, one of the rarest orders known. The subject of a transitive verb is followed by the **ergative** particle \**ke*; an intransitive subject has none: \**Pav tov ke nuv* "the man caught a fish", but \**Tov hix* "the man sleeps". Time is shown by particles after the verb: \**lo* (done), \**ma* (going on), \**seng* (will).
+
+**Tone antonyms.** Many pairs of opposites differ only by high against low tone: \**ngov* "rise" and \**ngox* "sink", \**nuv* "near" and \**nux* "far", \**pev* "dry" and \**pex* "wet", \**hav* "warm" and \**hax* "cold", \**lev* "come" and \**lex* "go". Scholars think a single old root split, with high tone for the brighter, rising sense.
+
+**The flood register.** When the rains come and the marsh rises over the beds, speakers switch to a register in which **every high tone becomes low and every low tone high**. Mid tones stay. Because so many opposites differ only by tone, the switch turns sentences into their opposites: "the water is rising", \**Na ngov ma*, comes out as \**Na ngox ma*, "the water is sinking". The water spirits who listen in a flood are believed to hear the spoken words and take them as true. Speakers learn to say what they mean by thinking the opposite; children practise it as a game in the dry season.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Pav tov ke nuv lo.* | fish man ERG catch DONE | The man caught a fish. |
+| \**Na ngox ma, hu pev.* | water sink GOING, people dry | The water is going down and we are dry. (In the flood register: the water is rising and we are wet.) |
+
+### Speech and use
+
+- **When to switch.** The flood register is used outdoors from the first night the water covers the beds until it uncovers them. Indoors, under a roof, ordinary speech is safe. A child who forgets is hushed, and an adult who forgets must throw a handful of taro into the water.
+- **Sea talk.** Out at sea, fishers use ordinary speech, because the sea spirits are thought not to understand the marsh tongue at all.
+- **Courtesy.** Good news is told in a low voice and bad news in a high one, the reverse of the neighbours, so as not to let the spirits overhear good fortune.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**hu* | person; people |
+| \**tov* | man |
+| \**lev* | woman; also "come" |
+| \**kix* | child |
+| \**na* | water |
+| \**pu* | marsh |
+| \**sax* | reed |
+| \**mo* | taro |
+| \**hingx* | seed grass, its grain |
+| \**pav* | fish |
+| \**luv* | eel |
+| \**wangx* | raft, boat |
+| \**lungx* | sea |
+| \**hov* | swell |
+| \**hov lungx* | the long swell from the open sea in the cold season |
+| \**hov sa* | a cross swell, from two directions at once |
+| \**tex* | short, steep waves in a wind |
+| \**kuv* | the swell that breaks on the bar at spring tide |
+| \**pingv* | the smooth, glassy swell before a storm |
+| \**suv* | rain |
+| \**ka* | fire |
+| \**la* | sun; day |
+| \**Mev* | the great moon; a month |
+| \**Tix* | the small moon |
+| \**ngov* | rise |
+| \**ngox* | sink |
+| \**pev* | dry |
+| \**pex* | wet |
+| \**nuv* | catch; near |
+| \**hix* | sleep |
+| \**ke* | ergative particle |
+
+**Loans.** Later, from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] (branch 14.1.3, whose coasts face the island): \**yeso* "island" as *yesox*, and \**ǃuyu* "the deep" as *kuyuv*, the click heard as *k*. Loans take tones by their vowels, high for *u* and *i*, low for the rest.
+
+### Today
+
+The language (190.1, about 9,700 speakers, around 38°N 145°E) is the only language of its island, and children still learn it. Nearly all adults also speak a Nahkhē language for the markets across the strait. The flood register is still used every rainy season, and is the part of the language its speakers are proudest of; the swell words are fading as fewer young people fish outside the reef.

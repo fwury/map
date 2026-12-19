@@ -26,3 +26,125 @@ Family 126 (east Ēkudō rainforest isolate) is a language isolate of humans: a 
 
 [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (62 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (38 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. Its ancestor, Pre-126, cannot be reached by comparing related languages, because there are none; it is reconstructed only from irregularities inside the language and from differences between its dialects. That reconstruction reaches back perhaps 2,000–3,000 years, not to the family's full age of 9,000 years or more, and it is less certain than a family proto. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | Pre-126 perhaps 2,000–3,000 years ago; the language itself is a survivor of 9,000 years or more, around 10°N 147°E |
+| Homeland | hot, wet lowland rainforest at about 200 m, inland; foraging, with sago-like palms, yams, river fish and tree-climbing game |
+| Typology | agglutinative and prefixing; nominative–accusative; object–verb–subject; nasal vowels |
+| Signature | touch classes: every noun belongs to a class that says who may touch the thing |
+| Neighbours then | other forest peoples, of whom only the tiny Family 237 survives; later the farmers of [[langfam-434n-1542e|Family 3]] (branch 3.5) and the [[nahkhe]] |
+
+### Sounds
+
+**Consonants.** Fourteen. *ʔ* is the glottal stop, the catch in *uh-oh*.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | |
+| Affricate | | \**ts* | | |
+| Fricative | | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | | |
+| Approximant | \**w* | \**l*, \**y* | | |
+
+**Vowels.** Five oral vowels *a e i o u*, and five **nasal** vowels, written with a hook (ogonek) below: *ą ę į ǫ ų*. \**ta* "hand" against \**tą* "hot". **Syllables** are CV; words may begin with a vowel. Stress is on the last syllable.
+
+### Grammar
+
+**Touch classes.** The language's signature is a set of five noun classes, marked by prefixes, that sort things by **who may touch them**:
+
+| Prefix | Class | Typical members |
+|---|---|---|
+| \**ma-* | anyone may touch | stones, water, leaves, most food, most animals |
+| \**ʔe-* | only kin may touch | a person's body and hair, their sleeping mat, their cooking pot |
+| \**su-* | only the owner may touch | a hunter's spear and blowpipe, a woman's digging stick, charms |
+| \**hį-* | only a healer or an elder may touch | the sick, a newborn before it is named, the bones of the ancestors |
+| \**tǫ-* | no one may touch | the newly dead and their things, a tree struck by lightning, the cassowary-like \**tǫ-koru* |
+
+Nouns change class as the thing's status changes. A newborn is \**hį-tule* until it is named, then \**ʔe-tule*; at death a person's body becomes \**tǫ-*; a year later, when the bones are gathered, \**hį-*. A spear is \**su-boʔi* to its owner's family and still \**su-* after he lends it, but becomes \**ma-* if he dies without heirs.
+
+**Verbs** begin with prefixes in fixed order: **tense – subject – object class – root**. Tense: \**na-* (past), \**i-* (present), \**ko-* (future). Subject: \**ʔų-* (I), \**pe-* (you), none (he, she), \**ʔųli-* (we), \**peli-* (you all), \**lo-* (they). The verb then repeats the object's class prefix, so that "I took it" is said differently for a stone (\**na-ʔų-ma-kesi*) and for a spear (\**na-ʔų-su-kesi*). To use \**su-* on a verb whose object is not one's own is an admission of theft.
+
+**Word order** is **object, verb, subject**, one of the rarest orders on Earth (Hixkaryana of the Amazon has it). The object is usually the topic, already known; the subject, coming last, is often new or emphatic. Possessors follow the noun; there are no adpositions, only locative nouns: \**ma-woʔi* "inside", \**ma-tęwu* "the upstream side".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ma-sǫpu na-ma-ʔuli ʔe-hami.* | FREE-palm.starch PAST-FREE-eat KIN-woman | The woman ate palm starch. |
+| \**Su-boʔi na-su-kesi ʔe-yali.* | OWN-spear PAST-OWN-take KIN-man | The man took (his own) spear. |
+| \**Tǫ-koru ko-pe-tǫ-tima.* | NOTOUCH-cassowary FUT-2SG-NOTOUCH-hit | You must not hit the cassowary. (literally "you will hit-the-untouchable cassowary", the usual warning form) |
+| \**Hį-tule i-hį-sawa ma-ʔoti.* | HEAL-newborn PRES-HEAL-hold FREE-elder.woman | The old woman is holding the newborn. |
+
+In the last example the elder herself is \**ma-*, not \**ʔe-*: an old woman past childbearing is believed to be beyond harm from touch, and anyone may take her arm.
+
+### Speech and use
+
+- **Asking to touch.** Before handling anything not in the \**ma-* class, one names its class aloud: "your \**su-* thing", and waits for a nod. Handing over an object, one says its class as a warning.
+- **Greeting without hands.** Adults do not touch on meeting, since each is \**ʔe-* to the other's kin only. They greet by touching their own chest and naming their own mother's line.
+- **Breaking a class.** To touch a \**tǫ-* thing, even by accident, brings sickness, which a healer must "pick off" with leaves. The accident is announced at once with the verb repeated in the \**tǫ-* class, so that others keep away.
+
+**Colours.** Five basic terms: dark, pale, red, yellow, and \**ma-ʔįbu*, the green of new leaves, which also means "young".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ʔe-tule* | person; also a named child | |
+| \**ʔe-yali* | man | |
+| \**ʔe-hami* | woman | |
+| \**hį-tule* | newborn, unnamed child | |
+| \**ʔe-tǫwa* | parent | |
+| \**ʔe-lupu* | sibling | |
+| \**ma-ʔoti* | old woman | Free class |
+| \**tǫ-kawe* | ghost; the newly dead | |
+| \**hį-kawe* | ancestor | |
+| \**ʔe-pita* | head | |
+| \**ʔe-męsi* | eye | |
+| \**ʔe-ta* | hand | |
+| \**ʔe-dobu* | foot | |
+| \**ʔe-ʔini* | blood | |
+| \**ma-ʔunu* | water | |
+| \**ma-tęwu* | river; upstream | |
+| \**ma-soke* | rain | |
+| \**ma-kipa* | stone | |
+| \**ma-ʔasu* | fire | |
+| \**tą* | hot | |
+| \**ma-lobi* | tree | |
+| \**ma-ʔįbu* | new leaf; green; young | |
+| \**ma-nehu* | sun; day | |
+| \**ma-towa* | night | |
+| \**ma-Kųli* | the great moon; a month | |
+| \**ma-Sesi* | the small moon | |
+| \**ma-sǫpu* | palm starch | |
+| \**ma-diwo* | yam | |
+| \**ma-ʔeka* | fish | |
+| \**ma-yulu* | bird | |
+| \**tǫ-koru* | cassowary-like ground bird | Untouchable |
+| \**su-boʔi* | spear | |
+| \**su-tǫwi* | blowpipe | |
+| \**su-ʔaka* | digging stick | |
+| \**ʔuli* | eat | |
+| \**binu* | drink | |
+| \**kesi* | take | |
+| \**sawa* | hold | |
+| \**tima* | hit | |
+| \**lowe* | go | |
+| \**ʔada* | come | |
+| \**tęhe* | see | |
+| \**muʔo* | say | |
+| \**pasa* | give | |
+| \**ʔoni* | die | |
+| \**yetu* | one | |
+| \**tali* | two | |
+
+**Loans.** From [[langfam-434n-1542e|Family 3]] (branch 3.5, which surrounds most of it) the language took the farmers' words for their crops and tools, and put them all in the free class: \**tsöri* "grain" became *ma-tsoli*, and \**qom* "take" was borrowed as a verb, *kǫmų*, "to buy". From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] came \**tsuwaǃa* "boat", as *ma-tsuwaka*.
+
+### Today
+
+The language (126.1, about 200,000 speakers, centred around 9°N 146°E in hot lowland forest) has three dialects, which differ mainly in class membership: in the eastern dialect dogs are \**ʔe-*, kin, and may be touched only by their household. Nearly all adults are bilingual in the Family 3 language around them. Children still learn the language at home, but the touch classes are weakening among the young, who put most new things in \**ma-* and use \**tǫ-* only for the dead. It is not yet endangered, but it is no longer growing.

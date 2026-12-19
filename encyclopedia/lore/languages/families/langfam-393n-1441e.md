@@ -22,3 +22,76 @@ aliases: [Family 197]
 
 Family 197 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,256 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. Its ancestor, Pre-197, can only be reached by internal reconstruction, from irregular forms and from the two village dialects of its small island, and reaches back perhaps 2,500 years: a shallow and uncertain picture of a language that has survived 9,000 years or more. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-197 perhaps 2,500 years ago; the language is a survivor of 9,000 years or more, around 39°N 144°E |
+| Homeland | a small, dry island of scrub and low woodland in the northern archipelago, with mild wet winters; rain-fed farming of roots and beans on terraces, goats, and fishing |
+| Typology | fusional; nominative–accusative; subject–object–verb |
+| Signature | the waiting mood: whatever is said of people at sea, oneself included, is put in a mood of things "held by the sea"; a large vocabulary of swells |
+| Neighbours then | none by land; the marsh islanders of the isolate 190 to the east, and later the [[nahkhe]] |
+
+### Sounds
+
+Sixteen consonants: *p t k*, *b d g*, *f s h*, *m n*, *l*, *r* (a tap) and *rr* (a trill), *w j* (*j* is the *y* of *yes*). Seven vowels: *a e i o u*, *æ* (as in *cat*) and *ø* (as in German *schön*). Syllables are CV or CVC. Stress is on the next-to-last syllable.
+
+### Grammar
+
+**Fusion.** Case and number are fused into one ending on the noun: nominative \**-o* (singular), \**-i* (plural); accusative \**-a*, \**-e*; locative \**-æn*, \**-øn*; genitive \**-is*, \**-ir*. The verb's ending fuses person and tense: present \**-am* (I), \**-as* (you), \**-at* (he, she); past \**-øm*, \**-øs*, \**-øt*. Order is subject, object, verb. Pronouns: \**ena* (I), \**tu* (you), \**sa* (he, she).
+
+**The waiting mood.** Beside present and past, the verb has a third set of fused endings, the **waiting mood**: \**-ul* (I), \**-us* (you), \**-ut* (he, she), plural \**-uli*. It is used for anything done by someone who is at sea, from the moment the boat leaves the sand until it touches it again: \**Kærr-o pæs-a lim-ut* "the man is out catching fish". It is neither past nor future. It says that the act is real but not yet settled, because the sea still holds the doer. Crews use it of themselves while afloat, and families ashore use it of them.
+
+The reason given is that the sea is jealous and listens. A plain present or future about someone at sea, "he is coming back", "he will land tomorrow", is a claim the sea may choose to make false. The waiting mood claims nothing the sea could take offence at. Earth's seafarers have many such customs (the Shetland fishermen would not say "church" or "pig" in a boat), but they change words, not grammar.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kærr-o pæs-a lim-øt.* | man-NOM.SG fish-ACC.SG catch-PAST.3SG | The man caught a fish. |
+| \**Kærr-o pæs-a lim-ut.* | man-NOM.SG fish-ACC.SG catch-WAIT.3SG | The man is out catching fish (and the sea holds him). |
+
+### Speech and use
+
+- **No future for those at sea.** "He will come back" is never said of a sailor. Asked when a boat is due, a wife answers with a swell word: "when the mother swell turns", and nothing more.
+- **The release.** The first word said on landing is a verb in the plain past, whatever the catch: \**Lim-øm!* "I caught!". With it the speaker leaves the waiting mood, and the family may speak of them plainly again.
+- **Silence on the beach.** Between the bow leaving the sand and meeting the first swell, no one speaks, because it is unclear which mood applies.
+- **The drowned.** A person lost at sea stays in the waiting mood for a year, and only then is spoken of in the past, like the dead.
+
+### Vocabulary
+
+Swells, which the islanders read to cross the strait, have their own words, as many as the land has for goats.
+
+| Proto-form | Meaning |
+|---|---|
+| \**kærro* | man |
+| \**sibbo* | woman, wife |
+| \**pæso* | fish |
+| \**gæfo* | goat |
+| \**fabo* | bean |
+| \**dumo* | root crop |
+| \**terro* | terrace field |
+| \**ønno* | fire |
+| \**ulmo* | sea |
+| \**høro* | swell (general) |
+| \**mærrono* | the mother swell: the long swell from the open sea, always there |
+| \**dælo* | a winter swell from the north, short and heavy |
+| \**faro* | a swell bent around the island and coming from the "wrong" side |
+| \**kinno* | two swells crossing, which makes a sea that throws boats |
+| \**ølo* | the faint swell felt before it is seen, which tells of a far storm |
+| \**tætto* | a breaking wave |
+| \**luska* | to light |
+| \**lima* | to catch |
+| \**hæmo* | home island |
+| \**dosti* | the dead |
+| \**Sanno* | the great moon; a month |
+| \**Pilo* | the small moon |
+
+**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] (branch 14.1.3, the large Nahkhē branch of the nearby coasts), at a later stage: \**pukewe* "seal" as *pukewo*, given the island's noun ending, and \**ʼupe* "net" as *upo*.
+
+### Today
+
+The language (197.1, about 8,100 speakers, around 39°N 144°E) has two dialects, one for each of the island's two harbours. Children still learn it, but nearly everyone also speaks a Nahkhē language, and young people now speak Nahkhē at sea; but families ashore still use the waiting mood for anyone afloat, even in a Nahkhē sentence. It is vulnerable rather than endangered.

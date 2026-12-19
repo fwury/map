@@ -29,3 +29,69 @@ Family 237 (east Ēkudō rainforest relics) is one of the old families of humans
 | 237.1 | 90 | 9°N 146°E | 1 |
 | 237.2 | 42 | 9°N 144°E | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family's two tiny branches is reconstructed from the speech of fewer than 140 people, so it rests on very little: two vocabularies, a handful of recorded stories, and the verbs, which the two branches keep remarkably alike. The family is 9,000 years old or more. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 10°N 147°E |
+| Homeland | hot, wet lowland rainforest; foraging |
+| Typology | fusional; active–stative; verb–object–subject |
+| Signature | verbal number: many verbs have separate roots for one, a few and many actors |
+| Neighbours then | the ancestors of the isolate 126; much later the farmers of [[langfam-434n-1542e|Family 3]] (branch 3.5) |
+
+### Sounds
+
+Fourteen consonants: *p t k*, *b d g*, *s h*, *m n ñ* (as in Spanish *año*), *l*, *w y*. Five vowels: *a e i o* and *ʉ*, a *u* said with the tongue forward, as in Swedish. Syllables are CV or CVN.
+
+### Grammar
+
+**Verbal number.** The language's signature is that common verbs change their root, not their ending, with the number of those who act (or, for "kill", "throw" and "put", the number of things acted on):
+
+| | One | A few (2–4) | Many |
+|---|---|---|---|
+| go | \**sobe* | \**hʉli* | \**dañe* |
+| sit | \**kito* | \**mʉna* | \**bola* |
+| die | \**tʉpa* | \**nʉdo* | \**weya* |
+| kill | \**pago* | \**lisʉ* | \**gamʉ* |
+
+Nouns have no plural, so the verb is often the only sign of number. Person endings, fused with the verb, mark agents and undergoers apart (**active–stative**): \**-ni* "I (acting)", \**-mʉ* "I (undergoing)". The verb comes first, then the object, then the subject.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Dañe semo.* | go.MANY people | The people (many of them) went. |
+| \**Lisʉ-ni kʉba.* | kill.FEW-1SG.ACT pig | I killed a few pigs. |
+
+### Speech and use
+
+It is rude to say of a group of guests that they "go" with \**dañe*, the many-root: it counts them as a crowd. Hosts use \**hʉli*, the few-root, for any number of guests, and this is still done in both branches.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**semo* | person, people |
+| \**kʉba* | pig |
+| \**lane* | forest |
+| \**ñopi* | water |
+| \**doko* | fire |
+| \**bisa* | yam |
+| \**wʉte* | ghost |
+| \**pañe* | head |
+| \**tʉmo* | hand |
+| \**niga* | blood |
+| \**hosa* | sun; day |
+| \**Belo* | the great moon; a month |
+| \**Kʉwi* | the small moon |
+| \**ñoke* | eat |
+| \**lose* | see |
+| \**dobi* | say |
+
+### In the daughters
+
+- **Branch 237.1** (about 90 speakers, around 9°N 146°E) keeps the three-way number in all the verbs above. Its speakers are bilingual in the Family 3 language around them, and few are under fifty.
+- **Branch 237.2** (about 40 speakers, around 9°N 144°E) has merged "a few" into "many". It is no longer learned by children, and its last speakers use it mainly with each other, at gatherings and funerals.

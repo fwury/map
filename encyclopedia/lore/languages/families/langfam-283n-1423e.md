@@ -29,3 +29,79 @@ Family 199 (northeast Ēkudō lowland relics) is one of the old families of huma
 | 199.1 | 5,400 | 27°N 144°E | 1 |
 | 199.2 | 2,200 | 29°N 143°E | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family's two branches is known by reconstruction, but thinly: the family is 9,000 years old or more, and its two branches together have fewer than 8,000 speakers. Its verbs, long and full of prefixes, are well preserved in both, and so is its strangest feature: third persons are ranked by their luck. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 28°N 142°E |
+| Homeland | warm coastal rainforest at about 400 m, on a drier coast; foraging, pig hunting, and fishing from the rocks |
+| Typology | polysynthetic; direct–inverse; verb first, then the higher-ranked noun |
+| Signature | obviation by luck: of two third persons, the one who "has the luck" outranks the other, and the verb says which way the action went |
+| Neighbours then | the [[mukpik]] to the north and east; the ancestors of Family 168 along the coast; no human neighbours by land known today |
+
+### Sounds
+
+Sixteen consonants: *p t k q*, *ts* and *ƛ* (a *t* released sideways, like *tl*), *s*, *χ* (a rasping *h* at the back of the throat, as in German *Bach* but deeper), *h*, *ʕ* (a squeezed, voiced sound from the throat, as in Arabic *ʿayn*), *m n*, *l*, *w y*, and the glottal stop *ʔ*. Five vowels, *a e i o u*. Syllables are CV or CVC. Stress is on the root.
+
+### Grammar
+
+**The ranking.** Every verb with two participants compares them on a scale: **I > you > the lucky third person > the unlucky third person**. The verb's prefix names the higher of the two, and a marker says whether the higher acted on the lower (**direct**, no marker) or the lower on the higher (**inverse**, \**ku-*). \**Ni-ƛaqa-s* is "I speared it"; \**ni-ku-ƛaqa-s* is "it speared me". Ranking languages are found on Earth among the Algonquian peoples of North America, who rank third persons by topic. This family ranks them by **luck**.
+
+**Luck.** Luck, \**χali*, is thought of as something a person carries and can lose: a successful hunter has much of it, a mourner or a sick person little. Of two third persons, the one with more luck is **proximate** and has no ending; the other is **obviative**, with \**-ʕa*. Pigs, fish and rain can carry luck too. After a bad accident, the hunter and the pig may change places.
+
+**Order and other grammar.** The verb comes first, then the proximate noun, then the obviative one. Generic objects are incorporated into the verb: \**ni-qasu-ƛaqa-s* "I pig-speared". Tense is a suffix: \**-s* (past), \**-ʔi* (future), none for the present.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ƛaqa-s Tumi qasu-ʕa.* | spear-PAST Tumi pig-OBV | Tumi speared the pig. |
+| \**Ku-ƛaqa-s qasu Tumi-ʕa.* | INV-spear-PAST pig Tumi-OBV | The pig gored Tumi. (said once Tumi is known to have "lost his luck": the pig ranks above him) |
+
+### Speech and use
+
+- **Lowering a mourner.** A person in mourning is always obviative, even when they are the topic, so that no one seems to ask luck of them. To speak of a mourner as proximate is a cruelty.
+- **Lowering oneself.** "I" normally outranks everyone, but in speaking to elders a speaker may put an elder's name above themselves and use the inverse for their own actions. "I gave the elder fish" then comes out as "the elder was given fish, by me, the lesser". It is the family's main polite form.
+- **Not tempting luck.** Hunters setting out speak of the game as proximate, "the lucky pig", to flatter it into coming.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**χali* | luck |
+| \**ʕaso* | person |
+| \**pota* | man |
+| \**ƛemi* | woman |
+| \**tsuqa* | child |
+| \**hoqa* | ghost |
+| \**tsoqo* | head |
+| \**piχa* | hand |
+| \**huʕe* | blood |
+| \**moqi* | die |
+| \**qasu* | pig |
+| \**ʔilu* | fish |
+| \**ƛaqa* | spear, gore |
+| \**muχa* | sea |
+| \**tasi* | rock, rocky shore |
+| \**loʕi* | forest |
+| \**χepo* | rain |
+| \**sewi* | fire |
+| \**ʕami* | sun |
+| \**Ƛiwo* | the great moon; a month |
+| \**Pisa* | the small moon |
+| \**kaχa* | eat |
+| \**tomi* | give |
+| \**yuqi* | see |
+| \**ni-* | I (prefix) |
+| \**ki-* | you (prefix) |
+| \**-ʕa* | obviative ending |
+
+**Loans.** Later, from the [[langfam-434n-1217e|Family 18]] farmers of branch 18.3: \**hmangu* "pig" as *mangu*, used only of the farmers' penned pigs, which have no luck and are always obviative.
+
+### In the daughters
+
+- **Branch 199.1** (about 5,400 speakers, around 27°N 144°E, wet coastal forest) keeps the luck ranking intact and has extended it to the two moons, so that a sentence about the tides must say which moon "has the luck" that day.
+- **Branch 199.2** (about 2,200, around 29°N 143°E, in dry coastal forest) has lost the incorporation and much of the ranking: only people are ranked, by age rather than luck. Most of its speakers also speak a Family 18 language, and the branch is endangered.
