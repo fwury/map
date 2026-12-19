@@ -33,3 +33,126 @@ Family 144 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-040s-1418e|Family 88 (southeast Ēkudō highland relics)]] (45 % of its borders), [[langfam-064s-1413e|Family 83 (southeast Ēkudō highland relics)]] (28 % of its borders), [[langfam-060s-1399e|Family 173 (southeast Ēkudō highland relics)]] (22 % of its borders), [[langfam-063s-1452e|Family 45 (southeast Ēkudō rainforest relics)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud-soaked forest of the northern mountains, at almost 2,000 m. It is the most fusional language of the highlands: one ending on the verb said at once who was affected, when, and whether the speaker had just found it out. That last category, the *mirative*, is the family's mark. Its two branches agree on it closely, though their endings have worn very differently. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 5°S 142°E |
+| Homeland | cold, extremely wet cloud forest at about 1,900 m, with bare high ground and ice on the peaks above; foraging, hunting and small gardens |
+| Typology | fusional, with stem ablaut; ergative–absolutive; subject–object–verb |
+| Signature | mirative marking: the verb shows that the speaker has just discovered something, or is surprised by it |
+| Neighbours then | the ancestors of [[langfam-040s-1418e|Family 88]] to the north, [[langfam-064s-1413e|Family 83]] in the lower country to the south, [[langfam-060s-1399e|Family 173]] to the west and [[langfam-063s-1452e|Family 45]] in the forest to the east |
+
+### Sounds
+
+**Consonants.** Seventeen. *sh* is /ʃ/ and *zh* /ʒ/.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | \**f* | \**s*, \**z* | \**sh*, \**zh* | | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Six: *i, e, a, å, o, u*, where *å* is an open, rounded /ɒ/. **Syllables** may end in a nasal, a liquid, *s* or *sh*. Stress falls on the first syllable.
+
+### Grammar
+
+**Nouns** are ergative, with case and number fused in one ending:
+
+| | Singular | Plural |
+|---|---|---|
+| Absolutive (subject without object; object) | (none) | \**-en* |
+| Ergative (doer with an object) | \**-å* | \**-ash* |
+| Locative | \**-ef* | \**-esh* |
+
+**Verbs** change their root vowel (*ablaut*) and take one fused ending that marks tense, mirativity and the absolutive's person and number together. The root has *e* in the present and *å* in the past and the mirative: \**shet-* / \**shåt-* "see", \**her-* / \**hår-* "come", \**pel-* / \**pål-* "die".
+
+| Absolutive | Present | Past | Mirative |
+|---|---|---|---|
+| 1st singular | \**shet-em* | \**shåt-åm* | \**shåt-åwem* |
+| 2nd singular | \**shet-es* | \**shåt-ås* | \**shåt-åwes* |
+| 3rd singular | \**shet-e* | \**shåt-å* | \**shåt-åwå* |
+| Plural | \**shet-eri* | \**shåt-åri* | \**shåt-åwri* |
+
+**The mirative** says "and I have only just found this out", or "and it surprises me". It does not say how the speaker knows, as an evidential would; only that the knowledge is new. It is used for unexpected sights, sudden realisations, news, and anything the speaker had wrongly assumed otherwise. It grew from an old verb \**wåkå* "wake", as in "I woke to find...", whose *w* still shows in every mirative ending. It takes the past form of the root even when the thing found is happening now: \**Hålu hår-åwå* "A ghost has come!" or "There's a ghost here!"
+
+**Pronouns.** \**en* I, \**du* you, \**sha* he or she, \**enen* we, \**duen* you all, \**shaen* they; ergative \**en-å*, \**du-å*, \**sha-å*.
+
+**Order.** Subject, object, verb; postposed case; possessors and adjectives before the noun. Questions end in \**le*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Shiro-å kumi shåt-å.* | man-ERG pig see\PAST-3SG | The man saw the pig. |
+| \**Shiro-å kumi shåt-åwå!* | man-ERG pig see\PAST-MIR.3SG | Why, the man has seen a pig! |
+| \**Gari zhån-åwå!* | net.bag be.fine\PAST-MIR.3SG | What a fine net bag (I see now)! |
+| \**Du-å en shet-em le?* | 2SG-ERG 1SG see-PRES.1SG Q | Do you see me? |
+
+### Speech and use
+
+- **Praise needs the mirative.** A gift must be praised with the mirative, as if its quality were a surprise: \**Gari zhån-åwå!* To praise it in the plain past, "the net bag was fine", sounds like faint praise from someone who expected nothing else, or who is bored.
+- **Hearing news.** When told something, a polite listener repeats it in the mirative, even if they knew it already. Answering in the plain form says "I knew that", and puts the teller down.
+- **Feigned surprise as tact.** A speaker who has to tell someone of a wrong they did may put it in the mirative, \**Kumi pål-åwå* "Oh, the pig has died", as if they had only just discovered it, so that no one need be blamed for knowing.
+- **Ghosts.** Sightings of ghosts are always told in the mirative. A ghost reported in the plain past is a ghost the speaker expected, and that suggests that they called it.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**shiro* | man | |
+| \**åla* | woman | |
+| \**zhepu* | child | |
+| \**fåni* | father | |
+| \**ime* | mother | |
+| \**rusha* | sibling | |
+| \**dågo* | grandparent | |
+| \**hålu* | ghost | |
+| \**pesu* | head | |
+| \**sile* | eye | |
+| \**åsho* | ear | |
+| \**bumå* | mouth | |
+| \**kele* | hand | |
+| \**tåra* | foot | |
+| \**zemi* | water | |
+| \**fura* | rain | |
+| \**moli* | cloud, mist | |
+| \**zhåru* | river | |
+| \**halen* | mountain | |
+| \**tågå* | ice; frost | Seen on the peaks above |
+| \**kåsh* | stone | |
+| \**lebi* | tree | |
+| \**ofa* | forest | |
+| \**sule* | sun; day | |
+| \**nimå* | night | |
+| \**wela* | the great moon; a month | |
+| \**ralå* | the small moon | |
+| \**fesh* | fire | |
+| \**gari* | net bag | |
+| \**kumi* | pig | |
+| \**bazo* | dog | |
+| \**tewe* | bird | |
+| \**shet-* | see | Past \**shåt-* |
+| \**her-* | come | Past \**hår-* |
+| \**pel-* | die | Past \**pål-* |
+| \**gesh-* | eat | Past \**gåsh-* |
+| \**ren-* | go | Past \**rån-* |
+| \**zhen-* | be fine, be good | Past \**zhån-* |
+| \**wåkå* | wake | Source of the mirative |
+| \**ila* | one | |
+| \**bose* | two | |
+
+**Colours.** Three basic terms: dark, light and red.
+
+**Loans.** Starch from the lowland palms came up the valleys by trade. Its name came with it from [[langfam-063s-1452e|Family 45]]: \**pefo* (palm starch) became *pefå* in both branches, which suggests the loan is old, and \**gubili* (starch palm) became *gubil* in Branch 144.1.
+
+### In the daughters
+
+- **Branch 144.1** (about 91,000 speakers, in cold cloud forest around 5°S 142°E, at 1,800 m) keeps the mirative and has extended it to the future, "it will turn out that...", used for warnings.
+- **Branch 144.2** (about 14,000, on the cold, bare high ground around 5°S 141°E, at 2,600 m) has worn the endings down until the mirative survives only as an *-o* added to any verb, and lost ablaut except in "see" and "die".

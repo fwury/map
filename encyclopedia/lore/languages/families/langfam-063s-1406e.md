@@ -33,3 +33,96 @@ Family 155 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-077s-1405e|Family 97 (southeast Ēkudō rainforest relics)]] (27 % of its borders), [[langfam-064s-1413e|Family 83 (southeast Ēkudō highland relics)]] (26 % of its borders), [[langfam-060s-1399e|Family 173 (southeast Ēkudō highland relics)]] (24 % of its borders), [[langfam-078s-1391e|Family 116 (southeast Ēkudō highland relics)]] (13 % of its borders), [[langfam-057s-1389e|Family 179 (southeast Ēkudō highland relics)]] (10 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 155 was spoken 9,000 years ago or more by gardeners in the wet hill forest at about 1,000 m. Its speakers sorted everything in the world the way a gardener sorts plants: by how it is propagated. Tubers grown from cuttings, one's own children, rumours that spread like runners and wild things that no one planted each had their own class. Only two branches survive, and the reconstruction is thin outside the grammar. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 6°S 141°E |
+| Homeland | warm, extremely wet hill rainforest at about 1,000 m; gardens of tubers and vines grown from cuttings, with foraging |
+| Typology | agglutinative, with class prefixes; tripartite; subject–object–verb |
+| Signature | four noun classes by propagation: cutting, seed, runner and wild |
+| Neighbours then | the ancestors of [[langfam-077s-1405e|Family 97]] and [[langfam-064s-1413e|Family 83]] in the lower country to the south and east, [[langfam-060s-1399e|Family 173]] and [[langfam-057s-1389e|Family 179]] in the mountains to the north, and [[langfam-078s-1391e|Family 116]] to the west |
+
+### Sounds
+
+Sixteen consonants: *p, t, k, b, d, v, c, s, m, n, g, q, l, r, w, y*, and five vowels *a, e, i, o, u*. The spelling follows a custom known from some languages of Earth: *c* is /ð/ (the *th* of "this"), *g* is /ŋ/ (the *ng* of "sing") and *q* is /ŋg/ (the *ng* of "finger"). Syllables are open, and stress falls on the first syllable of the root, after the class prefix.
+
+### Grammar
+
+**Noun classes.** Every noun carries one of four class prefixes:
+
+| Prefix | Class | Members |
+|---|---|---|
+| \**vu-* | cutting | tubers and vines grown from cuttings; one's own lineage, whose children are "cuttings" of their parents; hands and feet |
+| \**si-* | seed | trees and gourds grown from seed; birds and eggs; people who married in from another lineage |
+| \**qa-* | runner | creepers, rivers, paths, smoke, news and rumour: things that spread |
+| \**ta-* | wild | wild animals, spirits, ghosts, strangers, and anything no one planted |
+
+Adjectives and verbs agree with their noun by repeating its prefix.
+
+**Tripartite alignment.** The three main roles each have their own marking: the doer of a transitive verb takes \**-ne*, its object takes \**-ki*, and the subject of an intransitive verb takes nothing. Tripartite systems are rare on Earth; here scholars think the object ending was once a word meaning "planted", and the doer ending a word meaning "hand".
+
+**Verbs** end in a tense suffix (\**-ro* past, none present, \**-la* future) and begin with the class prefix of their subject or doer. Medial verbs in a chain take \**-ve* and no tense, and do not track the subject; on that point the family is the plainest of its area.
+
+**Pronouns** are \**iro* I, \**ewa* you, \**oco* he or she; they take the endings like nouns.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Vu-lewa-ne si-pogo-ki vu-teva-ro.* | CUT-child-A SEED-gourd-O CUT-plant-PAST | The child planted the gourd. |
+| \**Ta-colu ta-qaru-ro.* | WILD-ghost WILD-pass-PAST | A ghost went by. |
+
+### Speech and use
+
+- **Changing class.** A woman who marries in is \**si-* "seed" in her husband's family, and her children are \**vu-* "cuttings" of it. Calling her \**vu-* is a warm welcome; calling her \**ta-* "wild" is the worst insult in the language.
+- **The dead change class.** A dead person stays in their living class until the final funeral feast, a year later. There the eldest says their name once with \**ta-*, and from then on they are a wild thing, a ghost, and may not be called back as kin.
+- **News.** Since news is a "runner", a careful speaker passes it on with the runner prefix even on people's names, \**qa-*, to show that it is hearsay and has spread before reaching them.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**vu-tamo* | person of one's lineage | |
+| \**ta-tamo* | stranger | The same root in the wild class |
+| \**vu-lewa* | child | |
+| \**vu-nesa* | mother | |
+| \**vu-poqa* | father | |
+| \**si-qewa* | spouse | Seed class: married in |
+| \**ta-colu* | ghost | |
+| \**vu-kera* | hand | |
+| \**vu-dalo* | foot | |
+| \**ruvi* | head | Class varies; a root without a fixed class |
+| \**qa-wesi* | river | |
+| \**qa-sevu* | smoke | |
+| \**qa-loga* | news, rumour | |
+| \**qa-tolo* | path | |
+| \**qa-vine* | creeper | |
+| \**vu-bilo* | tuber | |
+| \**vu-tavo* | cutting (for planting) | |
+| \**si-pogo* | gourd | |
+| \**si-reka* | tree | |
+| \**si-viru* | bird | |
+| \**ta-bosa* | wild pig | |
+| \**ta-wari* | forest spirit | |
+| \**dina* | water | Class varies |
+| \**muli* | rain | |
+| \**selo* | sun; day | |
+| \**qoqo* | night | |
+| \**gaca* | the great moon; a month | |
+| \**caca* | fire | |
+| \**teva* | plant | |
+| \**qaru* | pass by | |
+| \**kani* | eat | |
+| \**lovo* | see | |
+| \**sopi* | die | |
+
+**Loans.** The proto-language shows none that can be traced. The hill tuber whose name wandered through Families 45, 83 and 88 reached Branch 155.1 too, as *vu-kivo*, and was at once given the cutting class.
+
+### In the daughters
+
+- **Branch 155.1** (about 37,000 speakers, farmers in hill forest around 6°S 141°E, at 1,000 m) keeps all four classes and the tripartite endings. Its farmers have added a fifth class for crops bought from other peoples, neither planted nor wild.
+- **Branch 155.2** (about 5,000, farmers on the cold high ground around 7°S 140°E, at 1,800 m) has merged the seed and runner classes and kept tripartite marking only on pronouns.

@@ -33,3 +33,103 @@ Family 161 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-118s-1368e|Family 140 (southeast Ēkudō highland relics)]] (36 % of its borders), [[langfam-103s-1380e|Family 120 (southeast Ēkudō highland relics)]] (31 % of its borders), [[langfam-118s-1408e|Family 70 (southeast Ēkudō highland relics)]] (21 % of its borders), [[langfam-131s-1389e|Family 159 (southeast Ēkudō highland relics)]] (5 % of its borders), [[langfam-123s-1376e|Family 172 (southeast Ēkudō highland isolate)]] (4 % of its borders), [[langfam-077s-1405e|Family 97 (southeast Ēkudō rainforest relics)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 161 was spoken 9,000 years ago or more on the cold high ground of the western highlands, at about 2,500 m, in moss forest and wet meadow below the ice. It is a fusional language, with endings that pack several meanings into one, and it has a feature found nowhere else in the area: a second set of pronouns, and a verb mood, for speaking to one's joking partners, the relatives one is required to tease. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 11°S 139°E |
+| Homeland | cold, extremely wet high meadow and moss forest at about 2,500 m, with ice on the peaks above; hunting, foraging and small gardens in the sheltered valleys |
+| Typology | fusional; nominative–accusative; subject–object–verb |
+| Signature | joking-partner pronouns and a joking mood, used between relatives who must insult each other |
+| Neighbours then | the ancestors of [[langfam-103s-1380e|Family 120]] and [[langfam-118s-1368e|Family 140]] to the west and south, [[langfam-118s-1408e|Family 70]] in the lowland to the east, and [[langfam-131s-1389e|Family 159]] and [[langfam-123s-1376e|Family 172]] to the south |
+
+### Sounds
+
+Sixteen consonants: *p, t, k, b, d, g, dh, s, h, m, n, l, r, rr, w, y*, where *dh* is /ð/, *r* a single flap and *rr* a trill, a contrast that distinguishes many words (\**kʉra* "smoke", \**kʉrra* "rock"). Six vowels: *i, e, a, o, u* and *ʉ*, a high central rounded vowel, the commonest in the language. Syllables may end in a nasal, *l* or *rr*. Stress falls on the first syllable.
+
+### Grammar
+
+**Nouns** take fused endings for case and number: object singular \**-ʉ*, object plural \**-ʉn*; "at, to" singular \**-dhe*, plural \**-dhen*; "from" \**-si*. The subject is unmarked.
+
+**Verbs** take one ending for tense and the subject's person together:
+
+| Subject | Present | Past | Joking mood |
+|---|---|---|---|
+| 1st person | \**-a* | \**-ʉm* | \**-orr* |
+| 2nd person | \**-i* | \**-ʉs* | \**-irr* |
+| 3rd person | \**-e* | \**-ʉ* | \**-err* |
+
+The **joking mood** marks a sentence as teasing: exaggerated, insulting, or plainly false, and not to be taken as offence. It has no tense; joking is always now.
+
+**Pronouns** come in two sets:
+
+| | Ordinary | Joking |
+|---|---|---|
+| 1st | \**mʉ* | \**bodhʉ* "this lump" |
+| 2nd | \**te* | \**gurra* "you mud" |
+| 3rd | \**olo* | \**kʉrrʉ* "that thing" |
+
+The joking pronouns plainly grew out of insults, and are still felt as rough. Plurals add \**-n* to either set.
+
+**Joking partners.** A person's joking partners are their cross-cousins of the same sex and their grandparents. Between them, the joking forms are not just allowed but required: meeting a joking partner and speaking to them in the ordinary forms is cold and unfriendly, a sign of a quarrel. With everyone else, the joking forms are forbidden.
+
+**Order.** Subject, object, verb, with postposed endings; possessors first, adjectives after the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Te gudha-ʉ dʉn-i o?* | 2SG meat-OBJ eat-PRES.2 Q | Are you eating meat? |
+| \**Gurra pidhe-ʉ dʉn-irr!* | 2.JOKE dung-OBJ eat-JOKE.2 | You eat dung! (to a joking partner) |
+
+### Speech and use
+
+- **Greeting a joking partner** is done with an insult in the joking mood, and the reply must top it. The exchange ends when one side laughs. A grandparent and grandchild greet each other the same way.
+- **Peacemaking.** Two men who have quarrelled may be made joking partners by an elder, and then must greet each other with insults. The custom forces them to speak, and in the joking mood nothing they say can be held against them.
+- **Avoidance.** The opposite of the joking partner is the spouse's parent, to whom one speaks only in the plural, with the ordinary pronouns, and never with a joke.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ʉla* | person | |
+| \**dhomʉ* | man | |
+| \**selʉ* | woman | |
+| \**birri* | child | |
+| \**odha* | mother | |
+| \**tʉpo* | father | |
+| \**kaso* | cross-cousin; joking partner | |
+| \**hʉne* | grandparent | Also a joking partner |
+| \**dhʉri* | ghost | |
+| \**pʉko* | head | |
+| \**mesʉ* | eye | |
+| \**nalʉ* | hand | |
+| \**wʉdi* | water | |
+| \**kʉrra* | rock | |
+| \**kʉra* | smoke | |
+| \**ʉrrʉ* | ice, snow | |
+| \**hʉsi* | cold | |
+| \**yomʉ* | cloud | |
+| \**lela* | sun; day | |
+| \**pʉdha* | night | |
+| \**mʉrri* | the great moon; a month | |
+| \**dʉdʉ* | the small moon | |
+| \**tamʉ* | fire | |
+| \**bʉlo* | moss forest | |
+| \**gudha* | meat | |
+| \**pidhe* | dung | |
+| \**kurʉ* | game animal | |
+| \**dʉn-* | eat | |
+| \**sʉt-* | see | |
+| \**wal-* | go | |
+| \**dʉk-* | die | |
+
+**Loans.** The proto-language shows none. Branch 161.1 later took up herding, and with it the word for cattle that had come from the Hittup into [[langfam-366s-1352e|Family 12]] as \**mûr*, and from there through Family 120 to the high meadows: it is *mulʉ* in 161.1.
+
+### In the daughters
+
+- **Branch 161.1** (about 29,000 speakers, around 11°S 138°E, at 2,650 m, half of them herders on the high meadows) has extended the joking mood to herding: herders tease their cattle in it, which is said to keep the ghosts from envying the herd.
+- **Branch 161.2** (about 7,000, on the cold high ground around 11°S 139°E, at 2,300 m) has lost the trill, so that *rr* and *r* have merged, and the joking pronouns have replaced the ordinary ones among young people, much to the annoyance of the old.

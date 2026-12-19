@@ -34,3 +34,188 @@ Family 97 (southeast Ēkudō rainforest relics) is one of the old families of hu
 
 [[langfam-078s-1391e|Family 116 (southeast Ēkudō highland relics)]] (35 % of its borders), [[langfam-118s-1408e|Family 70 (southeast Ēkudō highland relics)]] (25 % of its borders), [[langfam-103s-1380e|Family 120 (southeast Ēkudō highland relics)]] (17 % of its borders), [[langfam-063s-1406e|Family 155 (southeast Ēkudō highland relics)]] (12 % of its borders), [[langfam-064s-1413e|Family 83 (southeast Ēkudō highland relics)]] (10 % of its borders), [[langfam-112s-1386e|Family 161 (southeast Ēkudō highland relics)]] (1 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 97 was spoken 9,000 years ago or more on the hot coast and the forested lowland behind it, below the mountains. Its three branches are far apart in sound but agree closely on two features of grammar. One is the clause chain shared by most of the highland families. The other is the family's own: an ergative ending that is used only when the doer of an action is news, so that it marks surprise, contrast and, above all, blame. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 8°S 140°E |
+| Homeland | hot lowland rainforest and dry forest, much of it on the coast; fishing, foraging and gardens of tubers |
+| Typology | agglutinative, suffixing; optional ergative; subject–object–verb; clause chaining by relative time |
+| Signature | focal ergative: the ergative ending appears only when the doer is unexpected, contrasted or blamed |
+| Neighbours then | the ancestors of [[langfam-118s-1408e|Family 70]] to the south, [[langfam-064s-1413e|Family 83]] along the coast to the east, and in the hills behind, [[langfam-078s-1391e|Family 116]], [[langfam-103s-1380e|Family 120]], [[langfam-063s-1406e|Family 155]] and [[langfam-112s-1386e|Family 161]] |
+
+### Sounds
+
+**Consonants.** Eighteen. *ç* is /tʃ/, *j* /dʒ/, *ŋ* the *ng* of "sing".
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop or affricate | \**p* | \**t* | \**ç* | \**k* | |
+| Voiced stop or affricate | \**b* | \**d* | \**j* | \**g* | |
+| Fricative | \**f* | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Six: *i, e, ä, a, o, u*, where *ä* is the open front vowel /æ/.
+
+**Syllables and stress.** Syllables may end in a nasal, *l*, *r*, *s* or *k*. Stress falls on the next-to-last syllable: \**wäsu* "dog" is said *WÄ-su*, \**tumak* "fish" *tu-MAK*.
+
+### Nouns
+
+Nouns take case endings, but no gender and no plural unless the number matters (\**-tok* "several").
+
+| Case | Suffix | Use |
+|---|---|---|
+| Plain | (none) | subject, object, and the doer when expected |
+| Ergative | \**-ri* | the doer, when it is news (see below) |
+| Dative | \**-gä* | to, for |
+| Locative | \**-to* | at, in |
+| Ablative | \**-mos* | from |
+| Comitative | \**-lak* | with |
+
+**The focal ergative.** In most ergative languages, the doer of a transitive verb is always marked. Here, \**-ri* is added only when the doer is not what the listener expects:
+
+- when the doer is **new** to the story;
+- when the doer is **contrasted** with another: "the *dog* ate it, not the child";
+- when it answers **"who?"**;
+- when the doer is **not a person**: a river, a tree, a spirit, the wind;
+- when the doer **changes** in the middle of a clause chain (see *Verbs*).
+
+An expected human doer, the one the conversation is about, takes no ending at all. So \**Wäsu tumak ŋam-äs* "The dog ate the fish" is a plain report, while \**Wäsu-ri tumak ŋam-äs* is "It was the dog that ate the fish!" Many languages of Earth, in New Guinea and Australia, use their ergatives in a similar way; this family has made the habit a rule of courtesy (see *Speech and use*).
+
+### Verbs
+
+**Final verbs** end the sentence and carry tense and the subject's person:
+
+| Tense | Suffix | Subject | Suffix |
+|---|---|---|---|
+| Past | \**-äs* | 1st person | \**-na* |
+| Present | \**-u* | 2nd person | \**-ke* |
+| Future | \**-fe* | 3rd person | (none) |
+| Command | \**-o* | plural | add \**-l* |
+
+**Medial verbs** end the other clauses in a chain. They carry no tense and no person, and say only how their clause relates **in time** to the next one:
+
+| Suffix | Meaning |
+|---|---|
+| \**-ço* | and then (the next happens after) |
+| \**-lä* | while (the two overlap) |
+| \**-tum* | until |
+| \**-wak* | before |
+
+Unlike its neighbours' chains, this one does not track who is acting. A listener assumes the same doer throughout, until a new one appears with \**-ri*. The focal ergative thus does the work that other families give to switch-reference.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**äla* | \**älol* |
+| 2nd | \**ku* | \**kunol* |
+| 3rd | \**ya* | \**yal* |
+
+Pronouns take \**-ri* like nouns: \**äla-ri* "I (and no one else)".
+
+### Word order
+
+Subject, object, verb, with case endings and postpositions. Possessors precede the possessed, adjectives follow the noun. Questions end in \**ma*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Wäsu tumak ŋam-äs.* | dog fish eat-PAST | The dog ate the fish. |
+| \**Wäsu-ri tumak ŋam-äs!* | dog-ERG fish eat-PAST | It was the dog that ate the fish! |
+| \**Hälmi-ri pondak oli-äs.* | river-ERG canoe take-PAST | The river carried the canoe away. |
+| \**Äla tumak gupi-ço fur-lä wäsu-ri ŋam-äs.* | 1SG fish catch-THEN cook-WHILE dog-ERG eat-PAST | I caught some fish, and while I was cooking them the dog ate them. |
+
+### Speech and use
+
+- **Blame lives in the ergative.** Saying \**-ri* on the name of someone present is an accusation. Children are taught early not to "put *ri* on" a brother or sister. To report harm politely, one leaves the doer plain, or leaves them out altogether: \**Pondak sorki-äs* "The canoe got broken".
+- **Taking the blame.** An apology is made by marking oneself: \**Äla-ri pondak sorki-äs-na* "It was I who broke the canoe." It is the only correct way to apologise, and a person who apologises without *ri* is thought to be dodging.
+- **Spirits as doers.** Because non-human doers always take \**-ri*, a misfortune can be laid on a spirit without accusing anyone: \**Wari-ri* "a spirit did it". At disputes, the elders' first question is whether the matter is a \**wari-ri* matter or a person's.
+- **Greeting.** Visitors are greeted with \**Ku ŋäpu-äs-ke ma?* "Have you eaten?", and must answer "yes" whether or not they have; the host then feeds them anyway.
+
+### Vocabulary
+
+The vocabulary is that of coastal foragers and gardeners: fish, canoes, tides, tubers, palms. It has no inherited words for cold or for mountains above the forest.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋäso* | person | |
+| \**bälu* | man | |
+| \**rumi* | woman | |
+| \**çiki* | child | |
+| \**yäpa* | father | |
+| \**omi* | mother | |
+| \**nuro* | brother | |
+| \**säwi* | sister | |
+| \**kälu* | cousin | Any cousin: the Eskimo type, as in English |
+| \**dägo* | grandparent | |
+| \**wari* | spirit | |
+| \**holmu* | ghost | |
+| \**topa* | head | |
+| \**miäk* | eye | |
+| \**selu* | ear | |
+| \**ŋapa* | mouth | |
+| \**kämol* | hand | |
+| \**jaru* | foot | |
+| \**gusa* | bone | |
+| \**fänu* | blood | |
+| \**hipä* | breath | |
+| \**tämo* | sea | |
+| \**luwak* | wave | |
+| \**orsu* | tide | |
+| \**hälmi* | river | |
+| \**weni* | water | |
+| \**rägu* | rain | |
+| \**bujo* | sand, shore | |
+| \**pondak* | canoe | |
+| \**tumak* | fish | |
+| \**kesu* | shellfish | |
+| \**yälik* | sun; day | |
+| \**muren* | night | |
+| \**ŋäyu* | the great moon; a month | |
+| \**çiçir* | the small moon | |
+| \**säwak* | star | |
+| \**fulo* | fire | |
+| \**gämbu* | stone | |
+| \**dari* | forest | |
+| \**nolo* | tree | |
+| \**sapi* | starch palm | |
+| \**kuron* | tuber | |
+| \**lämo* | garden | |
+| \**sälek* | pig | |
+| \**wäsu* | dog | |
+| \**pirak* | bird | |
+| \**juru* | house | |
+| \**sorki* | break | |
+| \**ŋam* | eat | |
+| \**ŋäpu* | eat (a meal) | |
+| \**imi* | drink | |
+| \**oli* | take | |
+| \**täbe* | give | |
+| \**gupi* | catch | |
+| \**fur* | cook | |
+| \**dosi* | see | |
+| \**halu* | hear | |
+| \**kemo* | know | |
+| \**luma* | go | |
+| \**wosi* | come | |
+| \**pämi* | die | |
+| \**ätu* | one | |
+| \**mesi* | two | |
+| \**mesi ätu* | three | |
+
+**Colours.** Five basic terms: black, white, red, yellow, and \**liwo* for green and blue together.
+
+**Loans.** The proto-language had only small neighbours, and its few loans came from them. The tide-word \**orsu* may be a loan from Family 83's \**itoa* (?), and Branch 97.2 later took Family 83's \**heva* for the light sea canoe, beside its own heavier \**pondak*.
+
+### In the daughters
+
+- **Branch 97.1** (about 340,000 speakers, on the coast and in the hot lowland around 10°S 140°E, half of them farmers) keeps the focal ergative intact. Its languages have added a second, stronger ergative for deliberate harm, so that a speaker can say whether a doer meant it.
+- **Branch 97.2** (about 130,000, on the coast around 7°S 140°E, farmers) has made \**-ri* obligatory with every transitive doer, so that it has become an ordinary ergative language, and its speakers have had to find new ways to blame: a sentence-final particle *ri*, "and they did it", is now the accusing word.
+- **Branch 97.3** (about 5,500, farmers in the hills around 10°S 139°E, at 1,200 m) lost the ergative altogether and borrowed same-subject and different-subject endings for its chains from its highland neighbours.

@@ -26,3 +26,87 @@ Family 177 (southeast Ēkudō highland isolate) is a language isolate of humans:
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (34 % of its borders), [[langfam-161s-1387e|Family 133 (southeast Ēkudō highland relics)]] (27 % of its borders), [[langfam-131s-1389e|Family 159 (southeast Ēkudō highland relics)]] (25 % of its borders), [[langfam-118s-1368e|Family 140 (southeast Ēkudō highland relics)]] (14 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 177 is an isolate: a single language with no known relatives, spoken by about 18,000 people in the mountain forest of the far south of the highlands. Its earlier stage, here called Pre-177, is reached only by internal reconstruction and by comparing its dialects, and is shallower and less certain than the proto-language of a family. Two things about it stand out. Its verbs are long and hold whole sentences, and its speakers changed the way they spoke on the dark nights of the small moon, when ghosts were thought to walk and listen. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | its ancestors 9,000 years ago or more; Pre-177 perhaps 2,000–3,000 years ago, around 14°S 139°E |
+| Homeland | cool, extremely wet mountain rainforest at about 1,500 m; foraging, hunting and gardens |
+| Typology | polysynthetic; active–stative; subject–object–verb |
+| Signature | dark-moon speech: on the dark nights of the small moon, speech becomes indirect, without names, "I" or questions |
+| Neighbours then | the ancestors of [[langfam-161s-1387e|Family 133]] to the east, [[langfam-131s-1389e|Family 159]] in the high country to the north and [[langfam-118s-1368e|Family 140]] to the west; later the farmers of [[langfam-366s-1352e|Family 12]] |
+
+### Sounds
+
+Fifteen consonants: *p, t, k, s, h, m, n, l, r, w, y*, and three **labialised alveolars**, *tʷ, sʷ, nʷ*, said with rounded lips. Four vowels: *a, e, i, o*, and no *u*. The two facts are linked: internal reconstruction shows that an older *u* was lost after *t, s, n*, leaving its rounding on the consonant (*tʷ* from *tu*), and was lost elsewhere too, so that the language now has rounded consonants and no rounded high vowel. Syllables are open; stress falls on the verb root.
+
+### Grammar
+
+**The verb.** A verb holds, in order: a person prefix, an incorporated noun, the root and a tense suffix (\**-mo* past, none present, \**-ra* future): \**na-sʷepa-tila-mo* "I pig-killed". Negation is \**-ri*, between root and tense.
+
+**Active–stative.** Person prefixes come in two sets. Those who act take the **agent** set (1st \**na-*, 2nd \**ka-*, 3rd \**i-*); those who undergo or are in a state take the **patient** set (1st \**nʷe-*, 2nd \**tʷe-*, 3rd none): \**na-tera* "I run", \**nʷe-tera* "I am swept along"; \**nʷe-kisa* "I am cold". With a transitive verb, the agent prefix stands before the patient prefix.
+
+**Free nouns** are used mainly to introduce new things, and stand before the verb, subject before object. **Pronouns** are rarely needed.
+
+**Dark-moon speech.** The small moon goes round every twelve days, and for about three nights in each round it is dark. On those nights, which belong to the ghosts, speech is changed in four ways:
+
+1. **No "I".** The first-person prefixes are replaced by the **veiled** prefix \**ye-* "someone", so that a ghost listening cannot find the speaker: \**ye-sʷepa-tila-mo* "someone pig-killed", said by the man who did it.
+2. **No names.** People are called by kin terms or by "the one from the upper house".
+3. **No questions.** Questions are replaced by statements of not knowing: \**ye-hoka-ri sʷilo* "someone does not know where the child is".
+4. **Lower voices.** Everything is said softly, and no one calls out across the gardens.
+
+On the light nights, and by day, the ordinary forms return. No other language known changes its grammar by the phase of a moon.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Na-sʷepa-tila-mo.* | 1SG.AG-pig-kill-PAST | I killed a pig. |
+| \**Ye-sʷepa-tila-mo.* | VEIL-pig-kill-PAST | Someone killed a pig. (the same, said on a dark-moon night) |
+
+### Speech and use
+
+- **Keeping count.** Every household keeps count of the small moon's round, and the first dark night is announced at dusk by the oldest woman: \**Tʷapi i-ponʷe* "The small moon is lying down". Children who forget and say "I" that night are hushed, not punished.
+- **Lovers.** Since no one may say "I" or a name on dark-moon nights, they were the nights for courting by song, in which the singers could speak of themselves only as "someone".
+- **Neighbours.** The farmers of Family 12 next door keep their own ghost beliefs, and treat the dark-moon nights with respect when they visit; traders time their visits for the light nights.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hami* | person | |
+| \**kira* | man | |
+| \**lepa* | woman | |
+| \**sʷilo* | child | |
+| \**nʷeta* | mother | |
+| \**pake* | father | |
+| \**ohi* | ghost | |
+| \**tʷasa* | head | |
+| \**mina* | eye | |
+| \**hara* | hand | |
+| \**weri* | water | |
+| \**nʷami* | rain | |
+| \**sali* | sun; day | |
+| \**poro* | night | |
+| \**heloa* | the great moon; a month | |
+| \**tʷapi* | the small moon | |
+| \**kesi* | fire | |
+| \**tʷeke* | stone | |
+| \**rima* | tree | |
+| \**sʷepa* | pig | |
+| \**yari* | bird | |
+| \**tila* | kill | |
+| \**tera* | run | |
+| \**kisa* | be cold | |
+| \**ponʷe* | lie down | |
+| \**hoka* | know | |
+| \**lona* | see | |
+| \**mere* | eat | |
+| \**sʷoa* | die | |
+
+### Today
+
+About 18,000 people speak the language, around 14°S 139°E, in cool, wet forest at about 1,500 m. There are two dialects, an eastern one, which keeps dark-moon speech in full, and a western one, which keeps only the veiled "someone". Most adults also speak a language of [[langfam-366s-1352e|Family 12]], and the language has taken many words from it, hearing Family 12's retroflex consonants as its own rounded ones: \**ṭə̀k* (fowl) became *tʷeka*, and \**ṣə́ŋ* (pig) became *sʷeni*, used for the farmers' larger pigs beside the native \**sʷepa*. Children still learn the language at home, and it is not in immediate danger, but it is spoken in fewer valleys each generation.

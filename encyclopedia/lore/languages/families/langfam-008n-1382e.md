@@ -22,3 +22,72 @@ aliases: [Family 238]
 
 Family 238 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,846 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 238 is an isolate known from its last speaker. Everything known about it comes from that one person, an elderly fisher on the north shore of a small island near the equator, and from the word list and recordings a visiting scholar made with them over several seasons. It has no relatives, and it has no second speaker against whom its forms could be checked. Its earlier stage, Pre-238, can be reached only by internal reconstruction, and the account below is the thinnest of any language in the area. Forms are given as the speaker says them; the few reconstructed Pre-238 forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | its ancestors 9,000 years ago or more; recorded from its last speaker, around 1°N 138°E |
+| Homeland | a small, hot, wet island of about 1,800 km², with reefs and lagoons; fishing, reef gathering and gardens |
+| Typology | fusional; nominative–accusative; verb–object–subject |
+| Signature | doubly articulated stops (*tp, dp, nm*), made at the lips and the teeth ridge at once |
+| Neighbours then | unknown; no related or neighbouring language survives |
+
+### Sounds
+
+The speaker uses eighteen consonants: *p, t, k, b, d, g, m, n, s, h, l, r, w, y*, and four that are rare in the world, made by closing the lips and the tongue tip against the teeth ridge at the same moment: *tp* /t͡p/, *dp* /d͡b/, *nm* /n͡m/ and *lp* (?), a lateral released through closed lips, which the scholar heard in only three words. Five vowels, *a, e, i, o, u*, each with a long partner written double. Syllables are open. Internal reconstruction suggests where they came from: the speaker's *tpera* "spear" and *dpaku* "garden" look like older \**patera* and \**dabaku*, whose first vowel was lost, leaving a lip closure and a tongue closure to fuse into one sound. Only one other language known, on an island far away on Earth, has a similar series.
+
+### Grammar
+
+The verb comes first, then the object, then the subject: *Tpera-mo kiwa tama.* "The man speared a fish." Verbs end in a single suffix that fuses tense with the subject's person: past *-mo* (he, she), *-ma* (I), *-mi* (you); present *-e*, *-a*, *-i*; future *-nmo*, *-nma*, *-nmi*. Nouns do not change, and possessors follow them with *dpa* "of". The speaker's sentences are short, and many recorded forms are single words.
+
+### Examples
+
+| Form | Gloss | Translation |
+|---|---|---|
+| *Tpera-mo kiwa tama.* | spear-PAST.3 fish man | The man speared a fish. |
+| *Ahoo-mi lalo?* | ride-PAST.2 swell | Did you ride the swell? (the greeting to a visitor who has landed) |
+
+### Speech and use
+
+The speaker remembers three customs of talk. Visitors who landed were greeted with *Ahoo-mi lalo?* "Did you ride the swell?", and answered *Ahoo-ma* "I rode it". The names of the dead were not spoken while the reef was being fished. And the old people, the speaker says, "talked to the sea before they talked to us": a fisher going out addressed the swell by kin terms, as an elder brother.
+
+### Vocabulary
+
+| Form | Meaning |
+|---|---|
+| *tama* | man |
+| *neeli* | woman |
+| *dpoyo* | child |
+| *nmara* | ghost |
+| *kiwa* | fish |
+| *tpuli* | reef |
+| *lalo* | swell |
+| *sora* | lagoon |
+| *wanmo* | canoe |
+| *hidpe* | octopus |
+| *rau* | sea |
+| *tpaa* | sun; day |
+| *nmeki* | night |
+| *oyo* | the great moon |
+| *tpitpi* | the small moon; the tide |
+| *gali* | fire |
+| *dpaku* | garden |
+| *tpera* | spear |
+| *ahoo* | ride (a swell, a current) |
+| *kese* | eat |
+| *wiyu* | water |
+| *hune* | rain |
+| *dpoo* | stone |
+| *kalinme* | bird |
+| *lusa* | house |
+| *tpeli* | see |
+| *nmuha* | die |
+| *ese* | one |
+| *rodpa* | two |
+
+### Today
+
+When it was recorded, the language had one speaker. They had learned it as a child from grandparents, used it with a sister until her death, and spoken it with no one since, except the scholar who recorded them. The island's other inhabitants speak the languages of later arrivals, which the speaker used every day. The record holds about 700 words, some 40 short stories and songs, and a sketch of the verb; the doubly articulated stops are on tape, and phoneticians who have heard the recordings agree that they are real. The speaker was very old at the last recording, and the language may by now have no speakers at all; it will in any case soon be known only from this record.

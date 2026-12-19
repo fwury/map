@@ -26,3 +26,83 @@ Family 175 (southeast Ēkudō highland isolate) is a language isolate of humans:
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (63 % of its borders), [[langfam-118s-1368e|Family 140 (southeast Ēkudō highland relics)]] (37 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 175 is an isolate: a single language with no known relatives, spoken by about 20,000 people in the cool forest of the southern highlands. Its earlier stage, here called Pre-175, cannot be compared with any sister language. It is reached only by internal reconstruction, from irregularities inside the language itself, and by comparing its two dialects, so it is shallower and less certain than the proto-language of a family. What can be seen is a language with an unusual order, object first, and an unusual sound: nasals that begin with a stop. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | its ancestors 9,000 years ago or more; Pre-175 perhaps 2,000–3,000 years ago, around 15°S 138°E |
+| Homeland | cool, extremely wet mountain forest at about 1,750 m; foraging, hunting and small gardens |
+| Typology | agglutinative, suffixing; ergative–absolutive; object–subject–verb |
+| Signature | object-first order, from a fronted absolutive; prestopped nasals (*bm, dn, gŋ*) |
+| Neighbours then | the ancestors of [[langfam-118s-1368e|Family 140]] to the north; later the farmers of [[langfam-366s-1352e|Family 12]], who now surround it on most sides |
+
+### Sounds
+
+Fourteen consonants: *p, t, k*; the plain nasals *m, n, ŋ*; the **prestopped nasals** *bm, dn, gŋ*, nasals that begin with a short stop, /ᵇm ᵈn ᶢŋ/; *s, h, l, r, w, y*. Four vowels: *a, i, u* and *e*, a central /ə/. Syllables are open. Plain nasals stand only at the start of a word, prestopped ones only between vowels: \**kubma* "pig", \**adna* "mother", \**magŋi* "night".
+
+**Where they come from.** Internal reconstruction shows that the prestopped nasals were once double nasals: \**kubma* comes from older *kumma*. The language turned every double nasal into a stopped one, a change known on Earth from languages of central Australia. Words borrowed later from Family 12 have had their nasals stopped in the same way (see *Today*).
+
+### Grammar
+
+**Alignment.** The doer of a transitive verb takes \**-gu*; the object and the intransitive subject take nothing. Other endings: \**-la* "at, to", \**-ti* "from", \**-dni* "with".
+
+**Order.** The object comes first, then the doer, then the verb: \**Kubma dnaru-gu tabi-ri.* (pig man-ERG kill-PAST) "The man killed the pig." With an intransitive verb the subject comes first: \**Dnaru hiwa-ri.* "The man went." Either way, the unmarked absolutive stands at the front of the clause. Scholars think it was once a topic, fronted for emphasis, and that the fronting became the rule. Object-first order is very rare on Earth; this is one of the few clear cases in the world.
+
+**Verbs** take tense (\**-ri* past, none present, \**-sa* future) and then the absolutive's person: 1st \**-gŋa*, 2nd \**-pu*, 3rd none. Medial verbs in a chain take \**-ka* and no tense.
+
+**Pronouns.** \**ŋi* I, \**tu* you, \**ha* he or she; plural \**ŋira*, \**tura*, \**hara*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kubma dnaru-gu tabi-ri.* | pig man-ERG kill-PAST | The man killed the pig. |
+| \**Ŋi adna-gu nulu-ka wiye-ri-gŋa.* | 1SG mother-ERG call-THEN feed-PAST-1SG | My mother called me and fed me. |
+
+### Speech and use
+
+- **Bad news first.** Because what is affected comes first, a report of damage begins with the loss: \**Sabma, kawe-gu ...* "The garden, the hail..." Listeners brace themselves at the first word, and a speaker with good news begins with the person instead, which sounds odd and cheerful.
+- **Requests** name the thing wanted and then the listener: \**Ure tu-gu ...?* "The salt, you...?", and leave the verb unsaid. Finishing the sentence with "give" is rude.
+- **With outsiders.** Speakers use the language of Family 12 with outsiders, and switch back to their own as soon as they are alone, often in the middle of a sentence. Its object-first order is a standing joke among their neighbours, who say that the people "speak with their backs".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**dnaru* | man | |
+| \**wudni* | woman | |
+| \**kiri* | child | |
+| \**adna* | mother | |
+| \**ibma* | father | |
+| \**yuli* | ghost | |
+| \**pugŋa* | head | |
+| \**tiya* | eye | |
+| \**ribmi* | hand | |
+| \**kala* | water | |
+| \**kawe* | hail | |
+| \**sudnu* | cloud, mist | |
+| \**hulu* | sun; day | |
+| \**magŋi* | night | |
+| \**adnu* | the great moon; a month | |
+| \**liki* | the small moon | |
+| \**tupe* | fire | |
+| \**rega* | stone | |
+| \**hagŋe* | tree | |
+| \**sabma* | garden | |
+| \**kubma* | pig | |
+| \**wupi* | bird | |
+| \**ure* | salt | |
+| \**tabi* | kill | |
+| \**hiwa* | go | |
+| \**nulu* | call | |
+| \**wiye* | feed | |
+| \**rapu* | eat | |
+| \**sile* | see | |
+| \**ŋula* | die | |
+
+### Today
+
+The language has about 20,000 speakers in a single valley system around 15°S 138°E, in cool, wet forest at about 1,750 m. It has two dialects, the **upper valley**, more conservative, and the **lower valley**, which has lost the object-first order and now puts the doer first, as Family 12 does. Nearly all adults are bilingual in a language of [[langfam-366s-1352e|Family 12]], which borders it on more than three-fifths of its edges, and its farming words are all Family 12's, with nasals stopped: \**bə́ṇ* (grain) became *pidni*, and \**kə̂ṇ* (terrace) became *kidne*. Children in the upper valley still learn it first; in the lower valley many do not, and the language there is likely to be gone within two or three generations.

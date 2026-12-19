@@ -33,3 +33,95 @@ Family 179 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-060s-1399e|Family 173 (southeast Ēkudō highland relics)]] (34 % of its borders), [[langfam-017s-1377e|Family 99 (island highland relics)]] (21 % of its borders), [[langfam-074s-1366e|Family 112 (southeast Ēkudō highland relics)]] (21 % of its borders), [[langfam-078s-1391e|Family 116 (southeast Ēkudō highland relics)]] (13 % of its borders), [[langfam-063s-1406e|Family 155 (southeast Ēkudō highland relics)]] (10 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 179 was spoken 9,000 years ago or more on the cold high meadows of the northern mountains, at about 2,400 m, below the ice. Its speakers were foragers who spent their lives going up and down the slopes after game, nuts and eggs, and their verbs say so: almost every action is marked for whether it was done going uphill, going downhill, going across the slope, on arrival or on the way back. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 6°S 139°E |
+| Homeland | cold, extremely wet high meadow and bare ground at about 2,400 m, below rock and ice; hunting and foraging over a wide range of altitude |
+| Typology | agglutinative, suffixing; split ergative (nouns ergative, pronouns nominative); subject–object–verb |
+| Signature | associated motion: verbs mark whether the act was done going up, down or across the slope, on arrival or on return |
+| Neighbours then | the ancestors of [[langfam-060s-1399e|Family 173]] to the east, [[langfam-078s-1391e|Family 116]] and [[langfam-063s-1406e|Family 155]] below to the south, [[langfam-074s-1366e|Family 112]] to the west and [[langfam-017s-1377e|Family 99]] across the strait |
+
+### Sounds
+
+Fourteen consonants: *p, t, k, b, d, g, s, h, m, n, l, r, w, y*. Seven vowels: *i, e, ẹ, a, ọ, o, u*, where the dotted *ẹ* and *ọ* are open /ɛ/ and /ɔ/. Syllables are open; stress falls on the first syllable.
+
+### Grammar
+
+**Split ergativity.** Nouns are ergative: the doer of a transitive verb takes \**-sẹ*, while the object and the intransitive subject are bare. Pronouns are nominative: \**ni* "I" is the same whether or not there is an object, and the object form is \**nima* "me". Many languages of Earth split their alignment in the same way, by putting pronouns on one side and nouns on the other.
+
+**Associated motion.** Between the verb root and the tense, a suffix tells how the doer was moving when they did it:
+
+| Suffix | Meaning |
+|---|---|
+| \**-pa* | going uphill |
+| \**-dọ* | going downhill |
+| \**-wẹ* | going across the slope |
+| \**-ki* | on arriving |
+| \**-tu* | and then coming back |
+| (none) | without moving |
+
+Then comes tense: \**-nẹ* past, \**-a* present, \**-lo* future. \**tọbẹ-pa-nẹ* "killed on the way up"; \**hẹli-tu-lo* "will eat and come back". Systems like this are known on Earth from central Australia; here the motion is always measured against the slope. The neighbouring Family 173 also thinks in slopes, but uses them for tense; this family uses them for movement.
+
+**Pronouns.** \**ni* I, \**bu* you, \**ọlo* he or she; plurals \**nirọ*, \**burọ*, \**ọlorọ*; objects \**nima*, \**buma*, \**ọloma*.
+
+**Order.** Subject, object, verb; possessors first, adjectives after.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Mọdu-sẹ kawi tọbẹ-pa-nẹ.* | man-ERG bird kill-UPHILL-PAST | The man killed a bird on his way up. |
+| \**Ni bọra hẹli-wẹ-nẹ, ni sẹgo-ki-nẹ.* | 1SG honey eat-ACROSS-PAST 1SG sleep-ARRIVING-PAST | I ate honey as I went across the slope, and slept when I got there. |
+
+### Speech and use
+
+- **News is a map.** Reports of game and food always carry associated motion, so a hunter's report says where to go: "found honey going across" tells listeners that the honey lies along the contour from the speaker's last stop.
+- **Invitations.** Asking \**Bu hẹli-pa-lo?* "Will you eat going up?" is the usual way to invite someone along on a trip. Saying it without a motion suffix, "will you eat?", is a plain question about food, and an odd one.
+- **The dead go down.** A death in the family is told as \**Ọlo hasu-dọ-nẹ* "He went down", and the speaker falls silent; the verb \**mẹru* "die" is not used of kin. The dead were thought to go down the rivers to the lowland, which is why the old graves face downhill.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**mọdu* | man | |
+| \**ẹsa* | woman | |
+| \**tibi* | child | |
+| \**ẹrẹ* | mother | |
+| \**gọta* | father | |
+| \**hulọ* | ghost | |
+| \**pọki* | head | |
+| \**mila* | eye | |
+| \**dẹgu* | hand | |
+| \**hawo* | foot | |
+| \**wẹni* | water | |
+| \**rọsa* | ice, snow | |
+| \**kẹlu* | cold | |
+| \**bẹda* | slope | |
+| \**suri* | meadow | |
+| \**gali* | sun; day | |
+| \**nọwe* | night | |
+| \**yẹli* | the great moon; a month | |
+| \**pipọ* | the small moon | |
+| \**tẹmi* | fire | |
+| \**lọka* | stone | |
+| \**kawi* | bird | |
+| \**bọra* | honey | |
+| \**nutu* | nut | |
+| \**tọbẹ* | kill | |
+| \**hẹli* | eat | |
+| \**sẹgo* | sleep | |
+| \**wọna* | see | |
+| \**hasu* | go | |
+| \**mẹru* | die | |
+
+**Loans.** None can be traced in the proto-language. Branch 179.1 took up herding late, from the west, and its word for cattle, *muri*, goes back through its neighbours to the \**mûr* of [[langfam-366s-1352e|Family 12]], which Family 12 had itself taken from the Hittup.
+
+### In the daughters
+
+- **Branch 179.1** (about 13,000 speakers, herders on the high meadows around 6°S 139°E, at 2,400 m) has added herding motion suffixes: "driving the herd up", "driving it down". It has lost the ergative on nouns, and is now nominative throughout.
+- **Branch 179.2** (about 4,000, foragers on the cold, bare high ground around 6°S 139°E, at 2,650 m) keeps the old system whole and has added a sixth motion, \**-gu* "going around the mountain", for the long circuits its foragers make.

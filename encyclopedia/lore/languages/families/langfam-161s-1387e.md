@@ -33,3 +33,131 @@ Family 133 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (47 % of its borders), [[langfam-124s-1401e|Family 86 (southeast Ēkudō highland relics)]] (35 % of its borders), [[langfam-153s-1386e|Family 177 (southeast Ēkudō highland isolate)]] (16 % of its borders), [[langfam-131s-1389e|Family 159 (southeast Ēkudō highland relics)]] (1 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 133 was spoken 9,000 years ago or more in the mountain rainforest of the far south of the highlands, at about 1,500 m, where the ridges run down to the sea. It is one of the three verb-initial families of the highlands, and the most generous in its grammar of owning: a pig could be "my pig to eat", "my pig to raise", "my pig to give away" or simply "my pig", and the language required the speaker to choose. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 16°S 139°E |
+| Homeland | cool, extremely wet mountain rainforest at about 1,500 m, running down to the coast; foraging, gardens of tubers and sugar-reeds, pigs kept for feasts |
+| Typology | agglutinative, head-marking; nominative–accusative; verb–object–subject; prepositions |
+| Signature | six possession classes: food, drink, chew, raising, gift and general |
+| Neighbours then | the ancestors of [[langfam-124s-1401e|Family 86]] to the north, [[langfam-153s-1386e|Family 177]] to the west and [[langfam-131s-1389e|Family 159]] in the high country beyond it |
+
+### Sounds
+
+**Consonants.** Sixteen, among them a labialised series *kw, gw, ngw*. *ng* is /ŋ/.
+
+| | Labial | Alveolar | Velar | Labialised velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**kw* | |
+| Voiced stop | \**b* | \**d* | \**g* | \**gw* | |
+| Nasal | \**m* | \**n* | \**ng* | \**ngw* | |
+| Fricative | | \**s* | | | \**h* |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five: *a, e, i, o, u*. **Syllables** are open (CV or V). Stress falls on the second-to-last syllable.
+
+### Grammar
+
+**Head-marking.** Nouns never change for their role in the clause; the verb carries it. A verb has a **subject prefix** and an **object suffix**:
+
+| | Subject prefix | Object suffix |
+|---|---|---|
+| 1st singular | \**ku-* | \**-ngwe* |
+| 2nd singular | \**mu-* | \**-mo* |
+| 3rd singular | \**a-* | \**-i* |
+| 1st plural | \**gwa-* | \**-ngwani* |
+| 2nd plural | \**moi-* | \**-moni* |
+| 3rd plural | \**ri-* | \**-ri* |
+
+Tense is shown by a particle before the verb: \**to* past, \**ga* future, none for the present. Negation is \**ke*, before the tense particle.
+
+**Order.** Verb, object, subject: \**To a-kweri-i kwiro tuma.* "The man killed the pig." Since the verb already shows both, the nouns are often left out. Prepositions precede their nouns; adjectives follow.
+
+**Possession classes.** Body parts and kin take a possessor suffix directly: \**kopa-gu* "my head", \**ngwema-gu* "my mother". Everything else is owned through a **classifier**, which takes the possessor suffix (\**-gu* my, \**-mo* your, \**-na* his or her) and stands before the noun. The classifier says what the owner means to do with it:
+
+| Classifier | Class | Example |
+|---|---|---|
+| \**ka-* | food, to be eaten | \**ka-gu kwiro* "my pig (to eat)" |
+| \**ngwo-* | drink | \**ngwo-gu ruwe* "my water (to drink)" |
+| \**ta-* | things chewed and spat out: sugar-reed, bark, a bitter nut | \**ta-gu sungwe* "my sugar-reed (to chew)" |
+| \**lo-* | things raised or tended: pigs, gardens, fostered children | \**lo-gu kwiro* "my pig (that I raise)" |
+| \**gwa-* | gifts and valuables held for exchange | \**gwa-gu kwiro* "my pig (to give at a feast)" |
+| \**no-* | everything else | \**no-gu ruwe* "my water (for washing)"; \**no-gu laku* "my house" |
+
+The same thing can be in any class, depending on its owner's plans. A pig moves from \**lo-* to \**gwa-* when it is promised at a feast, and to \**ka-* when it is cut up. Many Oceanic languages of Earth have a food classifier beside a general one; this family has six, and they matter socially.
+
+**Pronouns.** \**ne* I, \**mo* you, \**hi* he or she, \**gwani* we, \**moni* you all, \**rini* they.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**To ku-ani-i ka-gu kwiro.* | PAST 1SG-eat-3SG FOOD-1SG pig | I ate my pig. |
+| \**Ga a-taye-i gwa-na kwiro tuma.* | FUT 3SG-give-3SG GIFT-3SG pig man | The man will give away his pig at the feast. |
+| \**A-nuwi-i ngwo-na ruwe gwila.* | 3SG-drink-3SG DRINK-3SG water child | The child is drinking its water. |
+| \**Ke to a-kweri-ngwe hongwa.* | NOT PAST 3SG-kill-1SG ghost | The ghost did not kill me. |
+
+### Speech and use
+
+- **Offering.** A host offers food by putting it in the guest's food class: \**ka-mo...* "your food...", and the guest accepts by repeating it as \**ka-gu* "my food". To refuse after hearing one's own *ka-* is an insult.
+- **Hinting.** To speak of someone's pig with \**ka-na*, "his pig to eat", is a pointed hint that he should kill it and share. To speak of it with \**gwa-na* in public is to commit him to giving it away, and a man who hears his pig so named at a gathering may find it hard to refuse.
+- **Children.** One's own children are inalienable; a fostered child is \**lo-gu gwila*, "my child that I raise". Fostering between families was common, and to call a child by the \**lo-* class in front of it was thought unkind.
+- **Marriage.** A betrothed was spoken of in the gift class by both families until the wedding, since a marriage was an exchange; after it, a spouse was inalienable.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tuma* | man | |
+| \**sewi* | woman | |
+| \**gwila* | child | |
+| \**ngwema* | mother | Inalienable |
+| \**baku* | father | Inalienable |
+| \**tingwa* | sibling | Inalienable |
+| \**hongwa* | ghost | |
+| \**kopa* | head | Inalienable |
+| \**miro* | eye | |
+| \**reku* | hand | |
+| \**gwaru* | foot | |
+| \**ruwe* | water | |
+| \**kwena* | rain | |
+| \**ngoro* | river | |
+| \**lewa* | sea | |
+| \**dimo* | sun; day | |
+| \**gweni* | night | |
+| \**ngwali* | the great moon; a month | |
+| \**piki* | the small moon | |
+| \**hapi* | fire | |
+| \**kunu* | stone | |
+| \**tobe* | tree | |
+| \**manga* | forest | |
+| \**gomo* | garden | |
+| \**sungwe* | sugar-reed | |
+| \**kuni* | tuber | |
+| \**kwiro* | pig | |
+| \**bowe* | dog | |
+| \**laku* | house | |
+| \**ani* | eat | |
+| \**nuwi* | drink | |
+| \**taye* | give | |
+| \**kweri* | kill | |
+| \**hire* | see | |
+| \**gwemu* | die | |
+| \**leno* | go | |
+| \**puma* | come | |
+| \**boka* | one | |
+| \**rewo* | two | |
+
+**Colours.** Three: \**kwesi* (dark), \**loma* (light) and \**riri* (red).
+
+**Loans.** The proto-language shows none. When [[langfam-366s-1352e|Family 12]] reached the south of the highlands, Branch 133.1 took from it fowl, gourds and beans with their names: \**ṭə̀k* (fowl) became *tekwa*, \**ḷúk* (gourd) became *luku* and \**ṣə̂p* (bean) became *sepo*, each with a final vowel added, since this family does not allow closed syllables. Fowls were at once placed in the \**lo-* class while alive and the \**ka-* class when killed, like pigs.
+
+### In the daughters
+
+- **Branch 133.1** (about 117,000 speakers, around 15°S 140°E, half of them near the coast) has added a seventh class for things caught at sea, which cannot be "raised" but are not yet food. Its word order has drifted to verb–subject–object.
+- **Branch 133.2** (about 31,000, in cold cloud forest around 14°S 140°E, at 1,900 m) has merged the drink and food classes into one, and lost the chew class with the sugar-reed, which does not grow at its height.

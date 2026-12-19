@@ -34,3 +34,221 @@ Family 70 (southeast Ēkudō highland relics) is one of the old families of huma
 
 [[langfam-124s-1401e|Family 86 (southeast Ēkudō highland relics)]] (35 % of its borders), [[langfam-077s-1405e|Family 97 (southeast Ēkudō rainforest relics)]] (30 % of its borders), [[langfam-135s-1441e|Family 102 (southeast Ēkudō highland relics)]] (24 % of its borders), [[langfam-112s-1386e|Family 161 (southeast Ēkudō highland relics)]] (12 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 70 is one of the oldest languages that can be reconstructed at all in the central highlands, and one of the most musical. It was spoken 9,000 years ago or more in the hot, wet lowland forest and along the coast below the mountains. Its three branches agree well on grammar and on tone, and less well on vocabulary, so the outline below is firmer than many of its roots. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 141°E |
+| Homeland | hot, very wet lowland and hill rainforest running down to the coast, with cooler forest on the first ridges; foraging, fishing, starch palms and small gardens of tubers |
+| Typology | analytic, with a few verb suffixes; nominative–accusative; subject–object–verb; postpositions; clause chaining; five level tones |
+| Signature | tone chaining: medial verbs carry no tense of their own but echo, in their tone, the tense of the verb that ends the chain |
+| Neighbours then | the ancestors of [[langfam-124s-1401e|Family 86]] in the hills to the south and west, [[langfam-077s-1405e|Family 97]] along the coast to the north, [[langfam-135s-1441e|Family 102]] to the east and [[langfam-112s-1386e|Family 161]] on the high ground to the west |
+
+### Sounds
+
+**Consonants.** Sixteen. *ny* is /ɲ/, *ng* /ŋ/ and *v* /β/.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | \**f*, \**v* | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | \**ng* | |
+| Lateral | | \**l* | | | |
+| Glide | | | \**y* | | |
+
+**Vowels.** Six: *i, e, a, o, u* and *w*, a high central vowel /ɨ/.
+
+**Tone.** Every syllable carries one of five level tones. They are written, as in some scripts of Earth, with a silent letter after the syllable's vowel:
+
+| Tone | Letter | Example |
+|---|---|---|
+| 5, extra high | *-q* | \**tuq* "grandparent" |
+| 4, high | *-c* | \**kac* "elder sibling" |
+| 3, mid | (none) | \**du* "water" |
+| 2, low | *-z* | \**buz* "pig" |
+| 1, extra low | *-x* | \**tux* "grandchild" |
+
+Five level tones are rare on Earth, and scholars doubted them until they found that all three branches agree on them, and that the tones have work to do. Many pairs of words differ only in tone, often in a pattern: kin of the older generation have tone 5 or 4, and their younger partners tone 1 (\**tuq* grandparent, \**tux* grandchild; \**kac* elder sibling, \**kax* younger sibling). Pronouns form their plurals by dropping to tone 1, and the tense of a verb is carried by tone alone.
+
+**Syllables.** Strictly consonant plus vowel, with no clusters and no final consonants. A vowel may begin a word. Most roots have one or two syllables: \**ngoz* "person", \**buqte* "man", \**dugaz* "river".
+
+### Nouns
+
+Nouns never change form. They have no case, no number and no gender. Number is shown only when it matters, with a numeral or with \**tisi* "many" after the noun. Roles are shown by word order and by postpositions:
+
+| Postposition | Meaning |
+|---|---|
+| \**ve* | at, in, on |
+| \**loz* | from, out of |
+| \**gu* | with, together with |
+| \**teq* | to, for (also the verb "give") |
+| \**nex* | because of |
+
+A possessor stands before what it owns, with nothing between them: \**nga buz* "my pig", \**tuq liz* "grandfather's forest". Adjectives follow the noun: \**vaq twx* "a dark tree".
+
+### Verbs
+
+The verb is where tone does its heaviest work. A sentence of any length is built as a **clause chain**: a string of **medial** verbs, each ending one clause, closed by a single **final** verb. Only the final verb says when things happened, and it says it with tone.
+
+**Final verbs** take the suffix \**-la*, whose tone is the tense or mood of the whole sentence:
+
+| Suffix | Tone | Meaning |
+|---|---|---|
+| \**-lax* | extra low | past |
+| \**-laz* | low | habitual: always, usually |
+| \**-la* | mid | present, ongoing |
+| \**-lac* | high | command |
+| \**-laq* | extra high | future, intended |
+
+**Medial verbs** take one of three suffixes, which say how their clause relates in time to the next one: \**-ne* "and then", \**-so* "while, at the same time", \**-pu* "until". These suffixes have **no tone of their own**. They copy the tone of the final verb's \**-la*, whatever it is. A chain in the past is low from the first medial verb onwards; a chain in the future is high from the start:
+
+- \**gec fec-nex buz sobe-nex dax-lax* "(we) made a fire, cooked the pig and ate";
+- \**gec fec-neq buz sobe-neq dax-laq* "(we) will make a fire, cook the pig and eat".
+
+This is the family's **tone chaining**. It has an odd consequence: a speaker commits to the tense of a long sentence at its first verb, and a listener knows it from the first medial suffix, long before the verb that "really" carries it. Scholars think the medial suffixes once carried their own copy of a tense auxiliary, which wore away and left only its tone behind.
+
+The subject is not tracked by the verbs. When it changes in the middle of a chain, the new subject is simply named or given as a pronoun.
+
+**Serial verbs** stand side by side within one clause: \**du ku vec-lac* (water take come-COMMAND) "bring water". **Negation** is \**sez* before the verb, and it covers the whole chain to its right.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st, excluding you | \**nga* | \**ngax* |
+| 1st, including you | | \**tic* |
+| 2nd | \**bwc* | \**bwx* |
+| 3rd | \**yoq* | \**yox* |
+
+The plural is made by lowering the pronoun to tone 1, the same tone that marks the junior partner in kin pairs. The inclusive "we" (you and I) has its own root and no singular.
+
+### Numbers
+
+\**doc* one, \**puz* two, \**sic* three, \**puz puz* four, \**gax* five ("hand and arm"), \**gax doc* six, \**gax puz* ten ("two hands"). Higher amounts were counted in fives with tallies of knotted cord.
+
+### Word order
+
+Subject, object, verb. Postpositions follow their noun, possessors come first, adjectives follow. A topic may be fronted and marked with \**ne*: \**buz ne, nga sez dax-la* "pork, I don't eat". Questions end in \**oq*, which carries its own tone and does not disturb the chain.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Nga buz dax-lax.* | 1SG pig eat-PAST | I ate pork. |
+| \**Bwc liz ve poq-nex vaxle-nex buz ku-nex vec-lax.* | 2SG forest in go-THEN.PAST hunt-THEN.PAST pig take-THEN.PAST come-PAST | You went into the forest, hunted, caught a pig and came back. |
+| \**Ngax gec fec-neq buz sobe-neq dax-laq.* | 1PL.EXCL fire make-THEN.FUT pig cook-THEN.FUT eat-FUT | We will light a fire, cook the pig and eat. |
+| \**Yez leq-so tuz-la.* | woman sing-WHILE dig-PRES | The woman is singing as she digs. |
+| \**Du ku-nec vec-lac!* | water take-THEN.CMD come-CMD | Fetch water and come! |
+| \**Tuq hwz-nex nga hix-pux ngux-lax.* | grandparent die-THEN.PAST 1SG weep-UNTIL.PAST sleep-PAST | Grandfather died, and I wept until I slept. |
+
+### Speech and use
+
+- **The long chain.** At pig feasts, the men and women who speak for each side compete in oratory, and the measure of an orator is the length of a chain: thirty or forty medial verbs, the tone held perfectly level from first to last. A good chain is called \**du dugaz* "water in its river": it never breaks its course.
+- **The crooked voice.** A chain whose tones do not meet the final verb ("went-PAST ... will-eat-FUTURE") is the mark of a liar, or of someone through whom a ghost is speaking. Such a speaker is said to have \**bo kwq* "a two-skied mouth". Storytellers break the chain on purpose at the moment a ghost enters a tale.
+- **No commands to elders.** The high command tone is never used to an elder, an in-law or a guest. They are asked with the future and a question: \**du ku vec-laq oq?* "will (you) be bringing water?"
+- **Greeting.** The usual greeting is a question about direction, \**Heq ve poq-la oq?* (what at go-PRES Q) "Where are you going?", and the polite answer is vague: \**Liz ve* "To the forest". To name the true goal draws the attention of ghosts to it.
+- **Names by melody.** A child's name is first given as a tune of tones, hummed by the grandmother, before it is given words. Close kin can call each other by humming the tune alone.
+
+### Vocabulary
+
+The vocabulary is that of lowland forest people who also knew the shore: starch palms, tubers, pigs, fish and canoes. There are no inherited words for grain or cold.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ngoz* | person | |
+| \**buqte* | man | |
+| \**yez* | woman | |
+| \**dic* | child | |
+| \**lobaz* | father | |
+| \**sevix* | mother | |
+| \**kac* | elder sibling | |
+| \**kax* | younger sibling | Tonal pair with \**kac* |
+| \**tuq* | grandparent | |
+| \**tux* | grandchild | Tonal pair with \**tuq* |
+| \**yamoz* | spouse | |
+| \**hwq* | ghost | |
+| \**hwz* | die | Tonal pair with "ghost" |
+| \**fwzle* | forest spirit | |
+| \**poc* | head | |
+| \**nyiq* | eye | |
+| \**lwz* | ear | |
+| \**ha* | mouth | |
+| \**gax* | hand and arm; five | One word for the whole limb |
+| \**dwc* | leg and foot | |
+| \**kuz* | bone | |
+| \**yoqso* | blood | |
+| \**bez* | liver; seat of feeling | |
+| \**fu* | breath | |
+| \**seqse* | hair | |
+| \**pwz* | skin, bark | |
+| \**du* | water | |
+| \**dugaz* | river | "water path" |
+| \**loxlo* | sea | |
+| \**bwq* | wave | |
+| \**hoq* | rain | |
+| \**mez* | cloud; mist | |
+| \**vuz* | wind | |
+| \**gugaq* | thunder | |
+| \**yeq* | sun; day | |
+| \**muz* | night | |
+| \**ngac* | the great moon; a month | |
+| \**pipiz* | the small moon | Its tides are named by it: \**pipiz bwq* "small-moon waves" |
+| \**sevo* | star | |
+| \**kwq* | sky | |
+| \**gec* | fire | |
+| \**tiq* | stone | |
+| \**ba* | earth, ground | |
+| \**pexto* | mountain | |
+| \**liz* | forest | |
+| \**vaq* | tree | |
+| \**laz* | leaf | |
+| \**bwqyo* | starch palm | |
+| \**dwfu* | palm starch | |
+| \**gox* | tuber | |
+| \**poxte* | garden | |
+| \**buz* | pig | |
+| \**yaxhe* | dog | |
+| \**fifiq* | bird | |
+| \**ivox* | fish | |
+| \**sesex* | snake | |
+| \**dumoz* | eel | |
+| \**yaqdi* | bee; honey | |
+| \**dez* | house | |
+| \**hoxlu* | canoe | |
+| \**nguxsa* | net bag | |
+| \**kaqya* | shell valuables | Given at feasts |
+| \**le* | be, stay | |
+| \**poq* | go | |
+| \**vec* | come | |
+| \**nyi* | see | |
+| \**lwq* | hear | Compare \**lwz* "ear" |
+| \**sex* | know | |
+| \**bo* | say | |
+| \**dax* | eat | |
+| \**suc* | drink | |
+| \**teq* | give; to, for | |
+| \**ku* | take | |
+| \**fec* | make | |
+| \**ngux* | sleep | |
+| \**sobe* | cook | |
+| \**tuz* | dig | |
+| \**vaxle* | hunt | |
+| \**leq* | sing | |
+| \**hix* | weep | |
+| \**twx* | dark: black, blue, green | |
+| \**bac* | light: white, pale | |
+| \**lez* | red, ripe, yellow | |
+
+**Colours.** Three basic terms: \**twx* (dark, including green and blue), \**bac* (light) and \**lez* (red, ripe, yellow). The ripeness of a fruit and the redness of a feather are the same word.
+
+**Loans.** The proto-language had no large neighbour to borrow from, and few loans can be shown. Branch 70.3 later took the farming words of [[langfam-366s-1352e|Family 12]], which reached it through its highland neighbours: Family 12's \**bə́ṇ* (grain) became *bez*, its final nasal lost and its high tone heard as a low one; its \**cîṭ* (hoe) became *sic*, the same as the word for "three", and the two are now told apart only by context.
+
+### In the daughters
+
+- **Branch 70.1** (about 1.1 million speakers, around 11°S 141°E, lowland forest foragers and gardeners) is the most conservative. In its coastal languages (70.1.1, about 850,000, with more than half its land on the shore) the two lowest tones have merged except on the verb, so the past and the habitual are still told apart; on the coast the small moon's tides are counted in every fishing trip. Its inland hill languages (70.1.2, about 210,000, around 700 m) lost many unstressed syllables, and their tones crowded together into rising and falling contours.
+- **Branch 70.2** (about 200,000, in cold, extremely wet cloud forest around 12°S 142°E, at 1,500 m) gave up tone chaining. Its medial verbs now carry a same-subject or different-subject marker instead, an idea it took from Family 86 next door, and tense is heard only at the end.
+- **Branch 70.3** (about 48,000, on the high ground around 11°S 139°E, partly farmers) has only three tones left. It is the branch that borrowed the grain and hoe of Family 12, and the only one with words for frost and ice, all of them borrowed.

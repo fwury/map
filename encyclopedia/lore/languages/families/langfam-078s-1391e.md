@@ -34,3 +34,145 @@ Family 116 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-074s-1366e|Family 112 (southeast Ēkudō highland relics)]] (42 % of its borders), [[langfam-077s-1405e|Family 97 (southeast Ēkudō rainforest relics)]] (38 % of its borders), [[langfam-103s-1380e|Family 120 (southeast Ēkudō highland relics)]] (8 % of its borders), [[langfam-063s-1406e|Family 155 (southeast Ēkudō highland relics)]] (6 % of its borders), [[langfam-057s-1389e|Family 179 (southeast Ēkudō highland relics)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 116 was spoken 9,000 years ago or more by gardeners in the warm, wet hills around 900 m, where rainforest gives way to dry forest. Its grammar is the plainest of the highland chaining languages, but it counted in sixes, a habit that all three branches keep and that scholars trace to the way its speakers carried and gave tubers. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 8°S 139°E |
+| Homeland | warm, very wet hills at about 900 m, half rainforest and half dry forest; gardens of tubers, with foraging |
+| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb; clause chaining with anticipatory agreement |
+| Signature | counting in sixes, from tubers carried six to a net |
+| Neighbours then | the ancestors of [[langfam-077s-1405e|Family 97]] in the lowland to the east, [[langfam-074s-1366e|Family 112]] to the west, [[langfam-103s-1380e|Family 120]] to the south, and [[langfam-063s-1406e|Family 155]] and [[langfam-057s-1389e|Family 179]] in the mountains to the north |
+
+### Sounds
+
+**Consonants.** Sixteen. *tx* is /tʃ/ and *x* /ʃ/.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop or affricate | \**p* | \**t* | \**tx* | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | | \**s* | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five: *a, e, i, o, u*. **Syllables** are consonant plus vowel, but a word may end in *-h*, the remains of a lost final syllable: \**tokoh* "net-load; six", \**mayeh* "tuber". Stress falls on the first syllable.
+
+### Grammar
+
+**Nouns** take \**-ra* when they are the object, and the subject is unmarked. Other endings are \**-mi* "at, to", \**-so* "from" and \**-pe* "with". Endings go on the last word of the noun phrase, after any numeral: \**mayeh kaxo-ra* "three tubers (object)".
+
+**Final verbs** carry tense and the subject's person: past \**-ta*, present (none), future \**-wo*; then 1st person \**-ni*, 2nd \**-ku*, 3rd (none). Plural subjects add \**-xi*.
+
+**Medial verbs** end the other clauses of a chain, and look ahead. Their ending says who the subject of the *next* clause will be:
+
+| Medial ending | The next clause's subject is |
+|---|---|
+| \**-te* | the same as this one |
+| \**-ne* | a different one, and it is "I" or "we" |
+| \**-ke* | a different one, and it is "you" |
+| \**-he* | a different one, and it is "he, she, they" |
+
+This *anticipatory agreement* lets a listener know, before the next clause begins, who will act in it. It differs from the plain "same or different" of Family 86 and from the time-only chains of Family 97 next door.
+
+**Pronouns.** \**ne* I, \**ko* you, \**txa* he or she, with plurals \**nexi*, \**koxi*, \**txaxi*.
+
+**Order.** Subject, object, verb. Possessors come before the noun; adjectives and numerals follow it.
+
+### Numbers
+
+The family counts in **sixes**:
+
+| Form | Value | Meaning |
+|---|---|---|
+| \**bota* | 1 | |
+| \**reni* | 2 | |
+| \**kaxo* | 3 | |
+| \**tumi* | 4 | |
+| \**ewa* | 5 | |
+| \**tokoh* | 6 | "a net-load" |
+| \**tokoh bota* | 7 | "a net-load and one" |
+| \**reni tokoh* | 12 | "two net-loads" |
+| \**reni tokoh kaxo* | 15 | |
+| \**rabah* | 36 | "a carrying frame": six net-loads |
+| \**luweh* | 216 | "a storehouse": six frames |
+
+**Why sixes.** A woman's carrying net held six large tubers, and tubers were given, traded and promised by the net-load. Six net-loads were lashed to a carrying frame, and six frames filled a storehouse. The words for 6, 36 and 216 are still the words for the net, the frame and the storehouse. Counting in sixes is very rare on Earth, where it is known from a few languages of southern New Guinea that count yams the same way.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ne mayeh reni tokoh kaxo-ra rabe-ta-ni.* | 1SG tuber two six three-OBJ carry-PAST-1SG | I carried fifteen tubers. |
+| \**Ne lobu-mi kele-te mayeh-ra dine-te rabe-ta-ni.* | 1SG garden-to go-SAME tuber-OBJ dig-SAME carry-PAST-1SG | I went to the garden, dug tubers and carried them home. |
+| \**Txa wa-ke ko xowi-ra sele-ta-ku.* | 3SG come-NEXT.2 2SG pig-OBJ cook-PAST-2SG | He came, and you cooked the pig. |
+
+### Speech and use
+
+- **People are not counted.** Tubers are counted and harvested; to count people is to treat them like tubers and invite the harvest of death. A host asked how many guests are coming names them instead, one by one, and says \**bota-bota* "one and one" between the names.
+- **The gift count.** At a feast, gifts of tubers are counted aloud by the giver's sister's son in a sing-song chant of sixes, \**tokoh, reni tokoh, kaxo tokoh...*, and the receivers repeat each number. A count that stops short of a full frame is a small insult; one that ends on a whole storehouse is remembered for years.
+- **Promises in net-loads.** A promise of help is made in net-loads, even when no tubers are involved: \**Tokoh wo-wo-ni* "I will give a net-load" means "I will help you as far as I can".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nuxe* | person | |
+| \**gabo* | man | |
+| \**ilah* | woman | |
+| \**tiyo* | child | |
+| \**ama* | mother | Probably a nursery word |
+| \**doka* | father | |
+| \**ruxe* | sibling | |
+| \**kabih* | grandparent | |
+| \**soreh* | ghost | |
+| \**pito* | head | |
+| \**lise* | eye | |
+| \**kuro* | ear | |
+| \**hamu* | mouth | |
+| \**txeli* | hand | |
+| \**goma* | foot | |
+| \**mexo* | blood | |
+| \**diwa* | water | |
+| \**rure* | rain | |
+| \**sopah* | river | |
+| \**noxi* | sun; day | |
+| \**yutu* | night | |
+| \**txoro* | the great moon; a month | |
+| \**miri* | the small moon | |
+| \**heke* | fire | |
+| \**bure* | stone | |
+| \**tewa* | forest | |
+| \**muni* | tree | |
+| \**lobu* | garden | |
+| \**mayeh* | tuber | |
+| \**goli* | starch palm | |
+| \**tokoh* | carrying net; six | |
+| \**rabah* | carrying frame; 36 | |
+| \**luweh* | storehouse; 216 | |
+| \**xowi* | pig | |
+| \**wenah* | dog | |
+| \**pipe* | bird | |
+| \**kele* | go | |
+| \**wa* | come | |
+| \**dine* | dig | |
+| \**rabe* | carry | |
+| \**sele* | cook | |
+| \**nami* | eat | |
+| \**bixu* | see | |
+| \**txomo* | die | |
+| \**wo* | give | |
+
+**Colours.** Four basic terms: black, white, red, and \**teme* for green, blue and grey.
+
+**Loans.** The proto-language shows none that can be traced. Branch 116.1 later took the coastal pig-word of Family 97, \**sälek*, as *xaleh*, for the larger lowland pigs it began to keep beside its own \**xowi*.
+
+### In the daughters
+
+- **Branch 116.1** (about 270,000 speakers, around 9°S 139°E, at 800 m, mostly farmers) keeps counting in sixes for tubers and gifts, but has borrowed a count in tens for everything else from its lowland trading partners. Its speakers now use two number systems side by side.
+- **Branch 116.2** (about 17,000, farmers in cold, very wet cloud forest around 7°S 139°E, at 1,700 m) has the fullest chains of the family: its medial verbs anticipate both the person and the number of the next subject.
+- **Branch 116.3** (about 4,800, on the cold high ground around 7°S 139°E, at 2,100 m) lost most final vowels, so that *-h* ends almost every word, and replaced the gift count in sixes with a count by body points borrowed from a western neighbour.

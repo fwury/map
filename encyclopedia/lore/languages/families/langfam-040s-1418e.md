@@ -34,3 +34,161 @@ Family 88 (southeast Ēkudō highland relics) is one of the old families of huma
 
 [[langfam-017s-1377e|Family 99 (island highland relics)]] (25 % of its borders), [[langfam-051s-1417e|Family 144 (southeast Ēkudō highland relics)]] (24 % of its borders), [[langfam-063s-1452e|Family 45 (southeast Ēkudō rainforest relics)]] (21 % of its borders), [[langfam-031s-1430e|Family 108 (southeast Ēkudō rainforest relics)]] (17 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (7 % of its borders), [[langfam-060s-1399e|Family 173 (southeast Ēkudō highland relics)]] (3 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 88 was spoken 9,000 years ago or more in the steep, wet forest of the northern highlands, at around 1,300 m. Its speakers made a sound that few languages of the world have: consonants made with the tip of the tongue against the upper lip. The cause, which all three branches still remember, was a custom: every adult wore a pin through the upper lip. The family's grammar is also unusual for the highlands, with the verb first and the roles of the people in a sentence shown by whether they acted or were acted upon. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 4°S 142°E |
+| Homeland | steep, wet, warm-to-cool mountain rainforest at about 1,300 m, with cloud forest above; foraging, hunting and gardens of tubers |
+| Typology | agglutinative, prefixing; active–stative; verb–subject–object; prepositions |
+| Signature | linguolabial consonants (tongue against upper lip), from an old custom of wearing a lip-pin; only baby talk kept the ordinary lip sounds |
+| Neighbours then | the ancestors of [[langfam-051s-1417e|Family 144]] and [[langfam-060s-1399e|Family 173]] in the higher mountains to the south and west, [[langfam-063s-1452e|Family 45]] in the forest to the east, and the highland families of the island across the strait, [[langfam-017s-1377e|Family 99]] and [[langfam-031s-1430e|Family 108]] |
+
+### Sounds
+
+**Consonants.** Seventeen. The three **linguolabials**, written with a dot above, are made by touching the tip of the tongue to the upper lip: *ṗ* /t̼/, *ḃ* /d̼/, *ṁ* /n̼/. *ng* is /ŋ/, and *w* is a glide made without rounding the lips, /ɰ/.
+
+| | Linguolabial | Bilabial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**ṗ* | | \**t* | \**k* | |
+| Voiced stop | \**ḃ* | \**b* (rare) | \**d* | \**g* | |
+| Nasal | \**ṁ* | \**m* (rare) | \**n* | \**ng* | |
+| Fricative | | | \**s* | | \**h* |
+| Liquid | | | \**l*, \**r* | | |
+| Glide | | | \**y* | \**w* | |
+
+**Vowels.** Five: *a, e, i, o, u*. The rounded vowels *o* and *u* were made with little lip-rounding, and in all three branches they are closer to /ɤ/ and /ɯ/.
+
+**Syllables.** Mostly consonant plus vowel. Only *ng* may end a syllable. Stress falls on the root's first syllable.
+
+### The lip-pin
+
+All three branches remember the **lip-pin**, \**ṗeru*, a short peg of bone or hard wood set through the upper lip at initiation, in the early teens, and worn for life. With a pin in the lip, the lips cannot close. Scholars think that the old lip sounds *p, b, m* were then made in the only way left: by bringing the tongue up to the lip. Children, who had no pins yet, still used their lips, and so the language came to have two sets:
+
+- **Linguolabials** in nearly all words, because the adults who used them set the norm;
+- **Bilabials** *b* and *m* only in **baby talk**, the words used to and by small children: \**mama* "breast, milk", \**bubu* "sleep", \**bobo* "bathe", \**mimi* "fruit mash". Adults used these words only when speaking to infants.
+
+So the contrast between *ṁ* and *m* became meaningful: \**ṁaṁa* "to chew", \**mama* "breast milk". It is the clearest case known of a body custom reshaping a sound system.
+
+### Nouns
+
+Nouns have no case. Roles are shown on the verb and by word order. Body parts and kin always carry a **possessor prefix**, the same set used for the affected person on verbs (see below): \**ṁo-ḃuta* "my head", \**tu-ḃuta* "your head". Other nouns take a possessor after them with \**ni* "of": \**ṗaye ni ṁeya* "my house". Plurals are made with \**sa* "many" before the noun.
+
+### Verbs
+
+The verb comes first and carries prefixes, in this order: tense, the actor, the one affected, root.
+
+**Active–stative alignment.** The people in a clause are sorted by whether they **act** or **are affected**, not by whether the verb has an object. A person who acts on purpose takes the **agent** prefix, whether or not there is an object; a person who undergoes something takes the **patient** prefix:
+
+| | Agent | Patient |
+|---|---|---|
+| 1st singular | \**na-* | \**ṁo-* |
+| 2nd singular | \**ki-* | \**tu-* |
+| 3rd singular | \**ṗa-* | (none) |
+| 1st plural, inclusive | \**ta-* | \**ṁu-* |
+| 1st plural, exclusive | \**nasa-* | \**ṁosa-* |
+| 2nd plural | \**kisa-* | \**tusa-* |
+| 3rd plural | \**ṗasa-* | \**sa-* |
+
+Many verbs can take either set, with a difference in meaning: \**he-ṁo-ruṗe* "I fell", but \**he-na-ruṗe* "I lay down, I threw myself down"; \**ṁo-ḃasi* "I am cold" but \**na-ḃasi* "I cool myself (in the stream)".
+
+**Tense and mood** prefixes: \**he-* past, (none) present, \**ga-* future, \**ri-* not, \**oṁa-* "if, when".
+
+### Pronouns
+
+Free pronouns are used for emphasis or after a preposition: \**ṁeya* I, \**kiro* you, \**ṗeha* he or she, \**tagi* we (inclusive), with plurals in \**-sa*: \**ṁeyasa*, \**kirosa*, \**ṗehasa*.
+
+### Word order
+
+Verb, subject, object, as in no other family of the central highlands: \**He-ṗa-ḃeke tuko ruṁa.* "The man speared the pig." Prepositions precede their nouns; possessors and adjectives follow. Questions end in \**ko*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**He-na-ḃeke ruṁa.* | PAST-1SG.AG-spear pig | I speared a pig. |
+| \**He-ṁo-ruṗe ṁeya, ri-na-ruṗe.* | PAST-1SG.PAT-fall 1SG NOT-1SG.AG-fall | I fell; I didn't lie down (on purpose). |
+| \**Ga-ṗa-ṁo-ṗeki ṁo-ṁewa kiḃo.* | FUT-3SG.AG-1SG.PAT-give 1SG.PAT-mother tuber | My mother will give me a tuber. |
+| \**Ki-bubu, ki-bubu!* | 2SG.AG-sleep(baby) 2SG.AG-sleep(baby) | Go to sleep, go to sleep! (to a baby) |
+
+### Speech and use
+
+- **Baby talk for strangers.** Foreigners, who wore no lip-pins, were "child-mouthed", and traders and visitors from other families were addressed partly in the baby-talk words. It was not meant as an insult, but it told the stranger where they stood.
+- **Mourning.** A widow or widower took out their pin for the month of mourning and spoke as little as possible, since speech without a pin sounded childish and unseemly. The pin went back in at the feast that ended the mourning.
+- **Greeting.** Kin greeted each other by touching the tongue to the pin, a gesture that looks like a small, silent *ṁ*, and saying \**Ki-ṗoṁa ko?* "Have you come?"
+- **Speaking of the dead.** The dead were said to have "dropped their pin", \**he-ṗa-ruṗe ṗeru*, and their bones were buried with it.
+
+### Vocabulary
+
+The vocabulary is that of hunters and gardeners of steep mountain forest. Because the old lip sounds all became linguolabials, *ṗ ḃ ṁ* are among the commonest letters in it.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ṁata* | person | |
+| \**tuko* | man | |
+| \**ḃine* | woman | |
+| \**ṁawe* | child | |
+| \**ṁewa* | mother | Adult word; baby talk *mama* |
+| \**ṗaḃi* | father | |
+| \**ṗoso* | sibling | |
+| \**hiṁu* | grandparent | |
+| \**seḃi* | spouse | |
+| \**ṗeru* | lip-pin | |
+| \**ḃuta* | head | |
+| \**ṁiro* | eye | |
+| \**seṗa* | ear | |
+| \**ṗaga* | lip, mouth | |
+| \**kiṁa* | hand | |
+| \**ṗiri* | foot | |
+| \**gaḃo* | bone | |
+| \**ṁesa* | blood | |
+| \**ḃolo* | heart | |
+| \**hoṁi* | ghost | |
+| \**ṗewi* | forest spirit | |
+| \**ṁuli* | water | |
+| \**riṗo* | river | |
+| \**ṗaso* | rain | |
+| \**ṁoyu* | cloud | |
+| \**kaḃe* | mountain | |
+| \**ḃuṁa* | forest | |
+| \**teḃi* | tree | |
+| \**lowa* | stone | |
+| \**ṗiṁa* | sun; day | |
+| \**rongo* | night | |
+| \**ṁelu* | the great moon; a month | |
+| \**ṗiṗi* | the small moon | |
+| \**ḃaku* | fire | |
+| \**kiḃo* | hill tuber | Compare Family 45's \**qibo* (?) |
+| \**ṗaye* | house | |
+| \**ruṁa* | pig | |
+| \**ḃeke* | spear; to spear | |
+| \**waṁo* | bird | |
+| \**seṁo* | snake | |
+| \**ṗoṁa* | come | |
+| \**hosa* | go | |
+| \**ṗeki* | give | |
+| \**ṁaṁa* | chew | Compare baby-talk *mama* "breast milk" |
+| \**ruṗe* | fall; lie down | |
+| \**ḃasi* | be cold; cool oneself | |
+| \**ṁoso* | sleep | Baby talk *bubu* |
+| \**ṗela* | see | |
+| \**ṗeṁa* | eat | |
+| \**ḃowa* | know | |
+| \**lowe* | say | |
+| \**ṗari* | die | |
+| \**ṁaya* | one | |
+| \**ṗeḃe* | two | |
+| \**sa* | many | |
+
+**Colours.** Six basic terms, many for a family of this age: black, white, red, yellow, green-and-blue, and \**ṗiriṗiri* for the shimmering blue-black of the plumes of a forest bird, which were traded and worn at feasts.
+
+**Loans.** Family 45's \**qibo* (?) "taro-like tuber of the hills" is very likely this family's \**kiḃo* or Family 83's \**kivo*; the hill tuber's name seems to have wandered through all three families. Later, Branch 88.1 took salt from the coastal [[langfam-443n-1188e|Nahkhē of Family 14]], and with it their \**sinawa* (salt water, brine), shortened to *sina* "salt".
+
+### In the daughters
+
+- **Branch 88.1** (about 600,000 speakers, around 4°S 142°E, at 1,200 m, foragers and gardeners). Its larger group (88.1.1, about 550,000) abandoned the lip-pin long ago, and its linguolabials turned into dental consonants, kept apart from the alveolar *t, d, n*, so that the old contrasts survive. Its smaller group (88.1.2, about 51,000, in cold cloud forest at 1,800 m) still wears the pin and still has linguolabials.
+- **Branch 88.2** (about 68,000, in cool forest around 5°S 141°E, at 2,000 m) keeps the pin only for men. Women's speech has bilabials and men's linguolabials, so that the language has a men's and a women's pronunciation of the same words.
+- **Branch 88.3** (about 9,000, on the cold high ground around 4°S 141°E, at 2,350 m) replaced the pin with a tattoo across the upper lip, but kept the sounds, which are now passed on by teaching alone. It is the only branch that has lost active–stative marking, and now uses the agent prefixes for every subject.

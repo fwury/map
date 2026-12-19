@@ -1,0 +1,26 @@
+# Small-family typologies, batch B: southeast Ēkudō, central highlands
+
+The central highlands of southeast Ēkudō, from about 4°S to 16°S and 138°E to 143°E, are the world's densest relic zone: sixteen unrelated families, all 9,000 years old or more, packed into steep, very wet rainforest, cloud forest and cold high ground below the ice-capped peaks, with two outliers to the north (Family 165 on the large island around 4°N, and the dying island isolate Family 238 at 1°N). The highland families share an areal core: verb-final order, clause chaining with medial and final verbs (in five families, each built differently), gardens of tubers and starch palms, pig exchange, and a lively fear of ghosts. Around that core they differ as wildly as any languages on Earth: the batch holds both the world's smallest sound system (Family 83, eleven sounds and no nasals) and five level tones (Family 70), tongue-to-lip consonants (Family 88), counting in sixes (Family 116), kin terms that are verbs (Family 86), and three verb-initial families. Family 12, the large grain-farming family to the south and west, borders six of them and lent them farming words; Family 45 lies east of Families 83, 88 and 144; Families 14 and 18 surround Family 165.
+
+| # | Family | Word type | Alignment | Order | Sounds / prosody | Signature |
+|---|---|---|---|---|---|---|
+| 70 | SE Ēkudō highland relics (lowland and coast) | Analytic, a few verb suffixes | Nominative | SOV; clause chaining | Five level tones, written with tone letters after the syllable (*-q -c* · *-z -x*); CV only | Tone chaining: medial verbs carry no tense but echo the tense tone of the final verb |
+| 83 | SE Ēkudō highland relics (coast) | Isolating, serial verbs | Nominative | SVO | Eleven phonemes (*p t k v r h*, *a e i o u*), no nasals; long vowel sequences | Nasality belongs to the dead: no nasal sounds; humming is the speech of ghosts |
+| 86 | SE Ēkudō highland relics | Agglutinative, suffixing | Ergative | SOV; clause chaining with switch-reference | Six vowels with *ɨ*; *c j x* | Kin terms are verbs ("to mother someone"), Iroquois-type kinship |
+| 88 | SE Ēkudō highland relics | Agglutinative, prefixing | Active–stative | VSO | Linguolabials *ṗ ḃ ṁ* (dot above) beside a few bilabials | Linguolabials from an old lip-pin custom; infant words keep bilabials |
+| 97 | SE Ēkudō rainforest relics | Agglutinative, suffixing | Optional ergative, driven by focus | SOV; clause chaining by relative time | *ç*, *ä*, *ŋ*; penultimate stress | The ergative marks the unexpected or contrasted doer, and so marks blame |
+| 116 | SE Ēkudō highland relics | Agglutinative, suffixing | Nominative | SOV; clause chaining with anticipatory agreement | *tx*, *x* (/ʃ/), final *-h* | Counting in sixes, from tubers carried six to a net |
+| 120 | SE Ēkudō highland relics | Agglutinative, suffixing | Active–stative | SOV | Palatal digraphs *lj nj tj dj* | Four posture verbs (sit, stand, lie, hang) are the only "be" |
+| 133 | SE Ēkudō highland relics | Agglutinative, head-marking | Nominative | VOS | Labialised *kw gw ngw* | Six possession classes: food, drink, chew, raising, gift, general |
+| 144 | SE Ēkudō highland relics | Fusional, stem ablaut | Ergative | SOV | *å*, *sh*, *zh* | Mirative (surprise) marking, required in praise |
+| 155 | SE Ēkudō highland relics | Agglutinative, class prefixes | Tripartite | SOV | Fijian-style letters: *q* /ŋg/, *c* /ð/, *g* /ŋ/ | Noun classes by how a thing is propagated (cutting, seed, runner, wild) |
+| 159 | SE Ēkudō highland relics | Isolating, monosyllabic | Ergative (postposition) | SOV | Onset clusters (*pk-, tk-, ks-*) | The high-forest register: whispered, with replacement words, above the tree line |
+| 161 | SE Ēkudō highland relics | Fusional | Nominative | SOV | *ʉ*, trill *rr* against flap *r*, *dh* | Joking-partner pronouns and a joking mood |
+| 165 | Large-island lowland relics | Fusional | Ergative | VSO | *ky gy*, final *-ŋ* | Tense counted in rains (this rains, last rains, two rains back) |
+| 173 | SE Ēkudō highland relics | Polysynthetic | Nominative | SOV; tail–head clause chaining | *gh*, *kh*, *ng*; long words | Time runs down the slope: the past is uphill, the future downhill |
+| 175 | SE Ēkudō highland isolate | Agglutinative, suffixing | Ergative | OSV | Prestopped nasals *bm dn gŋ* | Object-first order from a fronted absolutive; prestopped nasals |
+| 177 | SE Ēkudō highland isolate | Polysynthetic | Active–stative | SOV | Labialised alveolars *tʷ sʷ nʷ* | Dark-moon speech: an indirect register while the small moon is dark |
+| 179 | SE Ēkudō highland relics | Agglutinative, suffixing | Split ergative (nouns ergative, pronouns nominative) | SOV | Dotted vowels *ẹ ọ* | Associated motion: verbs say whether the act was done going up, down or across the slope |
+| 238 | Island isolate | Fusional | Nominative | VOS | Labial–alveolar double stops *tp dp nm* | Known from its last speaker; a sea-and-reef language with double-articulated stops |
+
+**Quota placed:** smallest sound system (83); five level tones (70); linguolabials (88); clause chaining (70, 86, 97, 116, 173, each different); kin verbs (86); base 6 (116); posture verbs as the only "be" (120); mirative (144); edible-possession classifier (133); optional ergativity by focus (97); SVO (83); verb-initial (88 VSO, 133 VOS, 165 VSO, 238 VOS).

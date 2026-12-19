@@ -34,3 +34,195 @@ Family 86 (southeast Ēkudō highland relics) is one of the old families of huma
 
 [[langfam-118s-1408e|Family 70 (southeast Ēkudō highland relics)]] (34 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (28 % of its borders), [[langfam-161s-1387e|Family 133 (southeast Ēkudō highland relics)]] (17 % of its borders), [[langfam-131s-1389e|Family 159 (southeast Ēkudō highland relics)]] (14 % of its borders), [[langfam-135s-1441e|Family 102 (southeast Ēkudō highland relics)]] (4 % of its borders), [[langfam-139s-1437e|Family 136 (southeast Ēkudō lowland relics)]] (3 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 86 was spoken 9,000 years ago or more in the cool, cloud-wrapped forest of the high valleys, at around 1,500 m. Its three branches are distant from one another, but they share a grammar so unusual that its outline is clear: an ergative language of long clause chains, in which the words for kin are not nouns at all but verbs. A mother is "one who mothers", and a father who has died is "one who fathered". Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 140°E |
+| Homeland | cool, extremely wet cloud forest and rainforest in high valleys at about 1,500 m; foraging, hunting and gardens of tubers in forest clearings |
+| Typology | agglutinative, suffixing; ergative–absolutive; subject–object–verb; clause chaining with switch-reference |
+| Signature | kin terms are verbs: "to mother someone", "to be someone's elder sibling"; kinship of the Iroquois type |
+| Neighbours then | the ancestors of [[langfam-118s-1408e|Family 70]] in the lowlands to the north and east, [[langfam-161s-1387e|Family 133]] and [[langfam-131s-1389e|Family 159]] in the mountains to the south and west, and [[langfam-135s-1441e|Family 102]] to the east |
+
+### Sounds
+
+**Consonants.** Seventeen. *c* is /tʃ/, *j* /dʒ/ and *x* /x/.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop or affricate | \**p* | \**t* | \**c* | \**k* | |
+| Voiced stop or affricate | \**b* | \**d* | \**j* | \**g* | |
+| Fricative | | \**s* | | \**x* | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Six: *i, ɨ, u, e, o, a*. The high central *ɨ* is the commonest vowel of all, and the family's words have a dark, close sound because of it: \**hɨmar* "person", \**cɨm-* "to mother".
+
+**Syllables and stress.** A syllable may end in a nasal (*m, n*), a liquid (*l, r*) or *x*, and in nothing else. Stress falls on the first syllable.
+
+### Nouns
+
+Nouns are **ergative**: the doer of an action that has an object takes the suffix \**-ka*; the subject of an action without an object, and the object, take no ending (the *absolutive*).
+
+| Case | Suffix | Use |
+|---|---|---|
+| Absolutive | (none) | subject without object; object |
+| Ergative | \**-ka* | doer with an object; also "with" a tool |
+| Genitive | \**-ji* | owner |
+| Locative | \**-ne* | at, in, to |
+| Ablative | \**-ru* | from |
+| Comitative | \**-sar* | together with |
+
+\**Kubo yar-ce.* "The pig went." \**Tuko-ka kubo taxi-ce.* "The man killed the pig." A plural \**-tɨn* is used only for people.
+
+### Verbs
+
+**Final verbs** carry tense and agree with the **absolutive** (the subject of an intransitive verb, or the object of a transitive one):
+
+| Tense or mood | Suffix | Absolutive | Suffix |
+|---|---|---|---|
+| Past | \**-ce* | 1st singular | \**-na* |
+| Present | \**-ra* | 2nd singular | \**-ti* |
+| Future | \**-xo* | 3rd singular | (none) |
+| Command | \**-o* | 1st plural | \**-nar* |
+| | | 2nd plural | \**-tir* |
+| | | 3rd plural | \**-r* |
+
+**Medial verbs** end a clause in a chain and carry no tense. Instead they say whether the *next* clause has the same subject or a different one:
+
+- \**-ta* "and then, same subject";
+- \**-ni* "and then, someone else".
+
+Here "subject" means the subject of either kind, with or without an object, even though the nouns are ergative: an ergative language whose chains are tracked on a nominative basis.
+
+**Kin verbs.** There are no kin nouns. Every kin relation is a transitive verb whose doer is the senior or "giving" relative:
+
+| Kin verb | Meaning | Kin verb | Meaning |
+|---|---|---|---|
+| \**cɨm-* | to mother; to be mother or mother's sister to | \**pɨr-* | to be father's sister to |
+| \**dɨx-* | to father; to be father or father's brother to | \**kawa-* | to be mother's brother to |
+| \**tor-* | to be elder sibling (or parallel cousin) to | \**wɨl-* | to be younger sibling (or parallel cousin) to |
+| \**saro-* | to be cross-cousin to (reciprocal) | \**gɨl-* | to be grandparent or grandchild to (reciprocal) |
+| \**hen-* | to be spouse to | \**yux-* | to be in-law to |
+
+The system is of the *Iroquois* type: one's mother's sister is another "mother" and one's father's brother another "father", their children are siblings, while the children of a mother's brother or a father's sister are cousins, \**saro-*, and marriageable.
+
+A noun for a relative is a verb with the relative suffix \**-di* "the one who". The same verb gives both ends of the relation:
+
+- \**ɨn cɨm-ra-di* "the one who mothers me": my mother;
+- \**ɨn-ka cɨm-ra-di* "the one whom I mother": my child (said by a woman).
+
+Because they are verbs, kin terms have **tense**. A dead mother is \**ɨn cɨm-ce-di* "the one who mothered me"; a betrothed is \**ɨn hen-xo-di* "the one who will be spouse to me". Family 12, which later came to border the family, marks tense on its nouns; scholars once suspected that one had learned the idea from the other, but the two systems are built so differently that most now think it chance.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ɨn* | \**ɨnɨr* |
+| 2nd | \**cu* | \**cutɨr* |
+| 3rd | \**ye* | \**yer* |
+
+Pronouns take the ergative like nouns: \**ɨn-ka*, \**cu-ka*. They are usually dropped, since the verb shows the absolutive and the chain shows who is acting.
+
+### Word order
+
+Subject, object, verb, with postposed case endings. Possessors and relative clauses precede their noun; adjectives follow it. Questions end in \**wa*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ye-ka ɨn cɨm-ra-na.* | 3SG-ERG 1SG mother-PRES-1SG | She is my mother. (Literally "She mothers me.") |
+| \**Ɨn yar-ta gubi xer-ni ɨn cɨm-ra-di-ka gubi sox-ce.* | 1SG go-SS tuber dig-DS 1SG mother-PRES-REL-ERG tuber cook-PAST | I went and dug tubers, and my mother cooked them. |
+| \**Ye-ka ɨn dɨx-ce-na.* | 3SG-ERG 1SG father-PAST-1SG | He was my father. (He is dead.) |
+| \**Cu-ka ɨn hen-xo-na wa?* | 2SG-ERG 1SG spouse-FUT-1SG Q | Will you be my husband? |
+
+### Speech and use
+
+- **Address by verb.** Kin are called by the bare verb form, with no pronoun: a child calls *Cɨmrana!* "(You) mother me!" to its mother, and *Gɨlrana!* "(You) grandparent me!" to a grandparent, who answers *Gɨlrati!* "(I) grandchild you!"
+- **Telling of a death.** A death is announced with nothing but the past tense of a kin verb, said at the door of the house: *Ye-ka ɨn cɨm-ce-na* "She mothered me". No word for "die" is used.
+- **In-laws.** The in-law verb \**yux-* is never used with a named doer. One says only *Ɨn yux-ra-na* "(someone) is in-law to me", and the listener understands who from the situation. To name an in-law as the doer of any verb was a grave rudeness.
+- **Marriage.** A proposal is made by the go-between in the future tense of \**hen-* (see the fourth example). It is answered by the bride's mother's brother, the \**kawa-ra-di*, who has the right to refuse.
+- **Adoption** is done by speech alone: the adopting mother says *Ɨn-ka cu cɨm-xo-ti* "I will mother you" three times in front of witnesses, and the child is then hers.
+
+### Vocabulary
+
+The vocabulary is that of hunters and gardeners in cold, wet forest. Kin terms appear above as verbs.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hɨmar* | person | |
+| \**tuko* | man | |
+| \**yɨbe* | woman | |
+| \**kɨri* | child, young one | Not a kin term: "a child" in general |
+| \**suxɨ* | ghost | |
+| \**wanɨr* | forest spirit | |
+| \**bɨtu* | head | |
+| \**jɨxa* | eye | |
+| \**tɨwo* | ear | |
+| \**hoba* | mouth | |
+| \**kinɨ* | hand | |
+| \**durɨ* | foot | |
+| \**sɨgo* | bone | |
+| \**mɨra* | blood | |
+| \**helo* | liver; feelings | |
+| \**pux* | breath | |
+| \**yɨrɨ* | hair | |
+| \**cɨr* | water | |
+| \**womɨ* | river | |
+| \**soxo* | rain | |
+| \**mɨxe* | cloud, mist | The homeland lies in cloud most days |
+| \**gɨlu* | wind | |
+| \**tabɨr* | mountain | |
+| \**kɨne* | stone | |
+| \**dɨrɨ* | earth, soil | |
+| \**bamɨ* | forest | |
+| \**togo* | tree | |
+| \**lɨpa* | leaf | |
+| \**hɨgu* | moss | |
+| \**ira* | sun; day | |
+| \**dumɨ* | night | |
+| \**wɨnɨx* | the great moon; a month | |
+| \**cɨcɨ* | the small moon | |
+| \**tɨrɨ* | star | |
+| \**joha* | fire | |
+| \**gubi* | tuber | |
+| \**raxa* | garden, clearing | |
+| \**kubo* | pig | |
+| \**wɨnu* | dog | |
+| \**bɨre* | bird | |
+| \**sɨx* | marsupial, tree-dwelling game | |
+| \**camo* | eel | |
+| \**noxɨ* | house | |
+| \**gɨrɨ* | net bag | |
+| \**sar-* | be, stay | |
+| \**yar-* | go | |
+| \**bon-* | come | |
+| \**tɨso-* | see | |
+| \**nur-* | hear | |
+| \**dex-* | know | |
+| \**rɨga-* | say | |
+| \**ne-* | eat | |
+| \**sɨ-* | drink | |
+| \**wa-* | give | |
+| \**hɨ-* | take | |
+| \**xer-* | dig | |
+| \**sox-* | cook | |
+| \**taxi-* | kill, hit | |
+| \**mur-* | die | |
+| \**nɨn-* (?) | sleep | Only two branches |
+| \**jebe* | one | |
+| \**kɨro* | two | |
+| \**kɨro jebe* | three | "two (and) one" |
+
+**Loans.** The proto-language shows none that can be traced. Branch 86.2 and the main branch later took the farming words of [[langfam-366s-1352e|Family 12]], their neighbour to the south: \**bə́ṇ* (grain) became *bɨn*, \**ḍîp* (field) became *dip*, and \**cîṭ* (hoe) became *cit*. The retroflex consonants were heard as plain ones and the tones were dropped.
+
+### In the daughters
+
+- **Branch 86.1** (about 520,000 speakers, around 12°S 140°E, in the old homeland) keeps the kin verbs whole. Its main languages (86.1.1, about 515,000) have added a fourth tense to them, a "lingering" past for dead kin whose ghosts are thought to be still about. The small group 86.1.2 (about 7,500) forages on the cold bare ground below the peaks at 2,600 m and has turned \**mɨxe* "cloud" into its word for "snow".
+- **Branch 86.2** (about 185,000, in cool forest around 14°S 142°E, at 1,700 m) has made the kin verbs into nouns again: *cɨmdi* "mother" no longer takes tense. It lost the ergative on nouns but kept it on pronouns, and borrowed most of its farming words from Family 12.
+- **Branch 86.3** (about 29,000, high meadow and rock around 13°S 139°E, at 2,500 m) lost *ɨ*, which merged with *u*, and has the simplest chains of the family: it marks only "same subject", and a change of subject starts a new sentence.

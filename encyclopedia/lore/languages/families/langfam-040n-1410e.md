@@ -34,3 +34,93 @@ Family 165 (large-island lowland relics) is one of the old families of humans, a
 
 [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (60 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (40 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 165 was spoken 9,000 years ago or more in the dry forest of the large island's interior, around 4°N. It is a stranded family: the peoples who surround it now, the Nahkhē of Family 14 on the coasts and the farmers of Family 18 inland, arrived thousands of years after it, and its own relatives on the island are long gone. Its grammar is verb-first and ergative, as in no other old family of the island, and it measured time not in years or moons but in rains. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 4°N 141°E |
+| Homeland | hot, seasonally dry forest in the island's interior at about 550 m, with one long rainy season a year; gardens planted at the first rains, with foraging |
+| Typology | fusional; ergative–absolutive; verb–subject–object |
+| Signature | tense counted in rains: "today", "this rains", "last rains", "long ago" and "the coming rains" |
+| Neighbours then | other old families of the island, now vanished; the Nahkhē ([[langfam-443n-1188e|Family 14]]) and the farmers of [[langfam-434n-1217e|Family 18]] came later |
+
+### Sounds
+
+Seventeen consonants: *p, t, k, ky, b, d, g, gy, s, h, m, n, ŋ, l, r, w, y*, where *ky* and *gy* are palatalised velars, and five vowels, *a, e, i, o, u*. Syllables are open, except that *ŋ* may end one: \**pakeŋ* "the man (as doer)", \**kyuŋ* "rain". Stress falls on the first syllable.
+
+### Grammar
+
+**Nouns** are ergative, with case and number in one ending: the doer of a transitive verb takes \**-ŋ* in the singular and \**-gyi* in the plural; the absolutive (the intransitive subject and the object) is bare in the singular and takes \**-i* in the plural.
+
+**Verbs** come first and take one ending for tense and the absolutive's person together. The tenses count **rains**, the long wet season that falls once a year:
+
+| Tense | 1st person | 2nd person | 3rd person |
+|---|---|---|---|
+| Today | \**-an* | \**-as* | \**-a* |
+| This rains (since the last rains began) | \**-en* | \**-es* | \**-e* |
+| Last rains | \**-on* | \**-os* | \**-o* |
+| Long ago (two rains back or more) | \**-un* | \**-us* | \**-u* |
+| The coming rains (future) | \**-in* | \**-is* | \**-i* |
+
+A gardener's year begins with the first storm of the rains, when everything is planted, and the tense of any event is set by which rains it fell in. The family is not the only one to measure time by seasons, but no other known language built them into its tenses.
+
+**Order.** Verb, subject, object: \**Tuk-o pake-ŋ gyolu-i.* "The man planted the gourds last rains." Prepositions precede nouns; possessors and adjectives follow.
+
+**Pronouns.** \**na* I, \**si* you, \**kye* he or she, \**nai*, \**sii*, \**kyei* in the plural; as doers \**naŋ*, \**siŋ*, \**kyeŋ*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tuk-o pake-ŋ gyolu-i.* | plant-LASTRAINS.3 man-ERG gourd-PL | The man planted the gourds last rains. |
+| \**Ruw-is si o?* | come-COMINGRAINS.2 2SG Q | Will you come (back) next rains? |
+
+### Speech and use
+
+- **Age in rains.** People give their age as a count of rains, and refer to past years by what happened in them: "the rains the river moved", "the rains of the locusts".
+- **Settled quarrels.** A wrong told in the "last rains" tense is still a live grievance. Told in the "long ago" tense, it is settled, and to bring it up again in the "last rains" tense, after two rains have passed, is to reopen a feud.
+- **Promises.** A promise is always made in the "coming rains" tense, \**Ruw-in* "I will come (in the coming rains)", which makes it loose by nature. A promise for "today" is a binding one and is made with the hand on the other's shoulder.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**pake* | man | |
+| \**limo* | woman | |
+| \**kyado* | child | |
+| \**noya* | mother | |
+| \**ebu* | father | |
+| \**hagyi* | ghost | |
+| \**kyuŋ* | rain; the rains, a year | |
+| \**sore* | the dry season | |
+| \**wedi* | water | |
+| \**guru* | river | |
+| \**bitu* | sun; day | |
+| \**moya* | night | |
+| \**heŋa* | the great moon; a month | |
+| \**kiki* | the small moon | |
+| \**tamo* | fire | |
+| \**ladu* | stone | |
+| \**gyopi* | tree | |
+| \**sawa* | garden | |
+| \**gyolu* | gourd | |
+| \**pumo* | tuber | |
+| \**doki* | dog | |
+| \**kyowa* | bird | |
+| \**rina* | locust | |
+| \**tuk-* | plant | |
+| \**ruw-* | come | |
+| \**hel-* | go | |
+| \**nab-* | eat | |
+| \**ŋal-* | see | |
+| \**gyam-* | die | |
+
+**Loans.** All of the family's loans are later than the proto-language. From [[langfam-434n-1217e|Family 18]] came millet and pigs: \**sáko* (millet) became *sako*, and \**hmangu* (pig) became *maŋu*, its voiceless *m* heard as plain *m*. From the Nahkhē of [[langfam-443n-1188e|Family 14]] came \**ʼupe* (net) as *upe*, the only sea word in the family.
+
+### In the daughters
+
+- **Branch 165.1** (about 30,000 speakers, farmers in the dry forest around 2°N 142°E) keeps all five tenses. Its farmers now plant millet as well as gourds and tubers, and have added a sixth tense, "this dry season", for the months between harvest and rains.
+- **Branch 165.2** (about 300 speakers, in a few villages around 9°N 142°E) and **Branch 165.3** (16 speakers, all elderly, around 2°N 143°E) are the last of what was once a chain of related languages across the island. Both have lost the ergative, and their speakers are bilingual in the language of Family 18 and use its tenses more than their own.

@@ -34,3 +34,168 @@ Family 83 (southeast Ēkudō highland relics) is one of the old families of huma
 
 [[langfam-063s-1452e|Family 45 (southeast Ēkudō rainforest relics)]] (42 % of its borders), [[langfam-051s-1417e|Family 144 (southeast Ēkudō highland relics)]] (18 % of its borders), [[langfam-063s-1406e|Family 155 (southeast Ēkudō highland relics)]] (17 % of its borders), [[langfam-077s-1405e|Family 97 (southeast Ēkudō rainforest relics)]] (15 % of its borders), [[langfam-060s-1399e|Family 173 (southeast Ēkudō highland relics)]] (8 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 83 had the smallest sound system known in any language of the world: six consonants and five vowels, and not a single nasal sound. It was spoken 9,000 years ago or more on the hot, wet coast and the forested hills behind it. The three branches agree on its sounds almost perfectly, because they have kept the same eleven sounds ever since, and on a short, simple grammar. They agree less on words, and the speakers' own explanation for their missing nasals, which every branch tells in some form, is part of what scholars reconstruct. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 6°S 141°E |
+| Homeland | the hot, wet coast and the hills behind it, rainforest with patches of dry forest; fishing, foraging and gardens of tubers |
+| Typology | isolating, with serial verbs; nominative–accusative; subject–verb–object; prepositions |
+| Signature | eleven sounds and no nasals: nasality belongs to the dead, and humming is the speech of ghosts |
+| Neighbours then | the ancestors of [[langfam-063s-1452e|Family 45]] in the forest to the east; [[langfam-077s-1405e|Family 97]] along the coast to the west; and, in the hills behind, [[langfam-051s-1417e|Family 144]], [[langfam-063s-1406e|Family 155]] and [[langfam-060s-1399e|Family 173]] |
+
+### Sounds
+
+**Consonants.** Six:
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* | |
+| Continuant | \**v* | \**r* | | \**h* |
+
+*v* is a soft /β/, often close to *b* at the start of a word. *r* is a flap that can sound like *d* or *l*. *h* is breathy and weak.
+
+**Vowels.** Five: *a, e, i, o, u*, all short, with no length or tone.
+
+**Syllables.** A syllable is a vowel, with or without one consonant before it. Vowels may follow one another freely, so words are long, soft and full of vowel sequences: \**kaveiru* "garden", \**toaira* "the sea", \**hiuo* "ghost". Stress falls on the first syllable.
+
+**Eleven sounds.** No other language known has fewer. Two things explain it:
+
+1. **A sound change.** Internal reconstruction shows that the family's still earlier ancestor had nasals, and lost them: *m* became *v* and *n* became *r*, as in a few languages of Earth that lost their nasals in historical times. Pairs such as \**vovo* "to hum" beside the older \**rovo* (?) "to mourn" are thought to be its traces.
+2. **A belief.** All three branches hold that nasal sounds are the voice of the dead. The dead are buried with their jaws bound shut, so a ghost can speak only through the nose, in a hum. Living people who speak through the nose sound like ghosts and attract them. Whichever came first, the belief kept the nasals from coming back: words borrowed from neighbours lose their nasals at once (see *Loans*).
+
+### Nouns
+
+The language is **isolating**: words never change form. Nouns have no case, gender or number. A plural is shown, when it matters, by \**vei* "many" before the noun: \**vei kio* "fish (many)". Place and company are shown by prepositions: \**ri* "in, at, to", \**orava* "from", \**tie* "with". Possessors follow their noun, joined by \**o*: \**kaveiru o tuhe* "grandmother's garden". Adjectives follow the noun.
+
+### Verbs
+
+Verbs too never change. Time and negation are shown by particles before the verb, and the speaker's grounds by particles at the end of the sentence:
+
+| Particle | Position | Meaning |
+|---|---|---|
+| \**pa* | before the verb | done, completed |
+| \**ko* | before the verb | will, about to |
+| \**hi* | before the verb | not |
+| \**e* | end of the sentence | question |
+| \**ra* | end of the sentence | "truly, I saw it" |
+| \**ua* | end of the sentence | "they say" |
+
+**Serial verbs.** Most events take two or three verbs side by side, sharing one subject: \**Ere pa ova kio raku.* (1SG DONE take fish come) "I brought fish." Direction is always added with \**raku* "come" or \**eto* "go". Unlike its neighbours inland, the family has no clause chains: sentences are short and simply follow one another.
+
+### Pronouns
+
+\**ere* "I", \**ivo* "you", \**oha* "he, she"; the plurals add \**-ri*: \**ereri*, \**ivori*, \**ohari*. A separate \**tara* means "we, you and I".
+
+**Numbers.** \**tea* one, \**ruo* two, \**ketu* three; "four" is \**ruo ruo*. Above that people said \**vei* "many".
+
+### Word order
+
+Subject, verb, object, unlike nearly all its highland neighbours, with prepositions before their nouns. Scholars think the order came from the coast: the family's ancestors traded along the shore with peoples now gone, and its few old loans point that way.
+
+### The ghost voice
+
+- **Humming.** The one sound a living person may make through the nose is the mourning hum, \**vovo*, sung by the women of the dead person's family for the five nights after a burial. It is the only time the living speak "like ghosts", and they do it to be heard by them.
+- **Speaking ghosts.** In stories, a ghost's words are hummed with the mouth shut. A storyteller who hums a line has let a ghost into the tale.
+- **Colds.** A person with a blocked nose is kept at home, since their voice is half a ghost's.
+- **Foreign speech.** Neighbours whose languages have nasals are said to "speak a little like the dead". This was not an insult so much as a warning: trade with them was done at noon, when ghosts sleep.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ere pa ova kio raku.* | 1SG DONE take fish come | I brought fish. |
+| \**Ohari ko eto ri kaveiru o tuhe.* | 3PL WILL go to garden LINK grandmother | They will go to grandmother's garden. |
+| \**Ivo hi hepa hiuo, e?* | 2SG NOT see ghost Q | Didn't you see the ghost? |
+| \**Tuhe pa veru ra.* | grandmother DONE die TRULY | Grandmother has died, I saw it. |
+
+### Speech and use
+
+- **Saying where one's knowledge comes from.** The final particles \**ra* "I saw it" and \**ua* "they say" are not required, but news of a death without one of them is taken for a lie or an omen.
+- **Greeting.** Visitors are greeted with \**Ivo raku!* "You come!", and answer \**Ere raku.* "I come." To arrive silent is to arrive like a ghost.
+- **Covering the mouth.** Someone who must mention a dead person by name covers their mouth with a hand, so that the name does not "go out through the nose".
+- **Speaking to the hills.** Coastal people address the hill peoples in a slow, loud style with short sentences, and the hill peoples, whose languages are verb-final, are said to answer "back to front".
+
+### Vocabulary
+
+The vocabulary is that of a coastal people who also gardened the hills: fish, canoes, tides, tubers and the sea. It has no inherited words for cold or for grain.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tapo* | person | |
+| \**koru* | man | |
+| \**veia* | woman | |
+| \**piri* | child | |
+| \**apu* | father | |
+| \**ito* | mother | |
+| \**reka* | sibling | |
+| \**tuhe* | grandmother; any old woman | |
+| \**tuha* | grandfather; any old man | |
+| \**hiuo* | ghost | |
+| \**veru* | die | |
+| \**vovo* | hum; the mourning hum | |
+| \**kopi* | head | |
+| \**riko* | eye | |
+| \**tori* | ear | |
+| \**vava* | mouth | |
+| \**ropo* | nose | |
+| \**riva* | hand | |
+| \**tava* | foot | |
+| \**iri* | bone | |
+| \**tora* | blood | |
+| \**heo* | breath; spirit of the living | |
+| \**toaira* | sea | |
+| \**ruvo* | wave | |
+| \**itoa* | tide | |
+| \**kio* | fish | |
+| \**heva* | canoe | |
+| \**vahe* | paddle | |
+| \**auta* | shore | |
+| \**rei* | water | |
+| \**ke* | rain | |
+| \**ari* | sun; day | |
+| \**piu* | night | |
+| \**okaro* | the great moon; a month | |
+| \**rioka* | the small moon | Rules the tides |
+| \**tupe* | star | |
+| \**hea* | fire | |
+| \**kotu* | stone | |
+| \**kaveiru* | garden | |
+| \**kivo* | hill tuber | Source of Family 45's \**qibo* (?) |
+| \**rako* | tree | |
+| \**rapa* | leaf | |
+| \**pore* | pig | |
+| \**oro* | dog | |
+| \**kuru* | bird | |
+| \**reto* | snake | |
+| \**kuare* | house | |
+| \**hepa* | see | |
+| \**reho* | hear | |
+| \**tiva* | know | |
+| \**voa* | say | |
+| \**ahi* | eat | |
+| \**ira* | drink | |
+| \**ova* | take | |
+| \**pere* | give | |
+| \**raku* | come | |
+| \**eto* | go | |
+| \**pue* | sleep | |
+| \**hoki* | swim | |
+| \**tari* | dig | |
+| \**veka* | black, dark | |
+| \**rae* | white, light | |
+| \**ura* | red | |
+| \**kiko* | green, blue, unripe | |
+
+**Colours.** Four basic terms: \**veka* (black), \**rae* (white), \**ura* (red) and \**kiko* (green and blue, and "unripe").
+
+**Loans.** The family's neighbours to the east, [[langfam-063s-1452e|Family 45]], had nasals, and every word taken from them lost them. Family 45's \**mesu* (bee, honey) became *vehu* in Branch 83.1, its *m* turned to *v* and its *s*, a sound this family lacks, to *h*; its \**gubili* (starch palm) became *kuviri*. The exchange ran both ways: Family 45's \**qibo* (?) "taro-like tuber of the hills" is very likely this family's \**kivo*.
+
+### In the daughters
+
+- **Branch 83.1** (about 700,000 speakers, around 6°S 142°E) is the main branch. Its coastal languages (83.1.1, about 660,000, nearly all on the shore and now mostly farmers) still have eleven sounds, but have added a long vowel, from merged vowel sequences: \**toaira* "sea" is now *tōra*. Its hill languages (83.1.2, about 41,000, in very wet forest at 1,300 m) are where the ghost belief is strongest; there even the mourning hum is now made with the mouth open.
+- **Branch 83.2** (about 127,000, on the coast around 7°S 144°E, foragers and gardeners) lives among speakers of Family 45 and has given up the taboo. It has two nasals again, *m* and *n*, in loanwords only, and older speakers still pronounce them as *v* and *r*.
+- **Branch 83.3** (about 14,000, in the cold, very wet high ground around 6°S 141°E, at 1,700 m) has gone further the other way: it lost *h* as well, leaving ten sounds, the fewest of any living language.
