@@ -26,7 +26,7 @@ Body text in Markdown.
     any article with `common: true`) are lower case mid-sentence, so
     `[[humans]]` reads "Humans" or "humans" as needed (species with native
     names, such as Gulikhē, keep their capital).
-    Names ("Floodland Empire") keep their capitals.
+    Names ("Bēsadō") keep their capitals.
   * Lower-case letters straight after a link join it, for plurals:
     `[[lily-sea]]s` reads "Lily Seas".
   * `[[Some Title]]` works too (by title or alias); the editor's Publish turns
