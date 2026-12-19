@@ -40,3 +40,289 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (61 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (19 % of its borders), [[langfam-448n-0251e|Family 11 (Berkapkhē)]] (17 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (2 % of its borders), Family 49 (Hapkap) (1 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (1 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young, and its daughters are still close. It is also the only family of the northwest whose proto-language can be dated from outside: Retachiw records of the imperial provinces name its speakers' towns, and its Retachiw loanwords show the imperial language as it was pronounced at the time. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 4,350 years ago, around 43°N 58°E |
+| Homeland | dry evergreen woodland and scrub with oak and pine on the hills, near a coast; rain-fed barley and wheat, vines and oil trees, goats and sheep |
+| Typology | agglutinative and suffixing; split ergative (ergative in the perfective, accusative elsewhere); subject–object–verb; case suffixes |
+| Signature | a written-source evidential, "I read it", taken from the practice of Retachiw scribes |
+| Neighbours then | [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]]; the [[berkapkhe]] of [[langfam-448n-0251e|Family 11]]; the [[lamhankhe]] of the Lake Courts ([[langfam-486n-0245e|Family 22]]); and the officials, scribes and garrisons of the Retachiw empire ([[retari-chiw|Retachiw]]) |
+
+### Sounds
+
+**Consonants.** About 32. Every stop and affricate has a plain and an ejective form. An ejective is made with the throat closed, so that the sound comes out as a hard pop; it is written with an apostrophe. Ejectives spread across the northwest from the Berkapkhē, and this family has them in its oldest words.
+
+| | Labial | Alveolar | Postalveolar | Velar | Labiovelar | Uvular | Glottal |
+|---|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | | \**k* | \**kw* | \**q*, \**qw* | |
+| Ejective stop | \**p'* | \**t'* | | \**k'* | \**k'w* | \**q'* | |
+| Voiced stop | \**b* | \**d* | | \**g* | \**gw* | | |
+| Plain affricate | | \**tz* | \**ch* | | | | |
+| Ejective affricate | | \**tz'* | \**ch'* | | | | |
+| Fricative | \**f* | \**s*, \**z* | \**x* | \**j* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | | | | |
+| Liquid | | \**l*, \**r* | | | | | |
+| Glide | \**w* | | \**y* | | | | |
+
+*tz* is /ts/, *ch* /tʃ/, *x* /ʃ/ (as in *ship*), *j* /x/ (as in Scottish *loch*), and *ny* /ɲ/. Plain and ejective stops keep words apart: \**trem-* "know" against \**t'rem* "mountain".
+
+**Vowels.** Five, *a e i o u*, with no length.
+
+**Syllables and stress.** Syllables are as heavy as CCVC. A word may begin with a stop and a liquid (*br-, t'r-, kl-*) or with *s* or *x* and a stop (*sp'-, sk'-, xt-*). A syllable ends in one consonant at most, so suffixes that would make two consonants meet at the end of a word take a linking *e*. Stress falls on the first syllable of the word, as in all the languages of the area.
+
+### Nouns
+
+Nouns have no gender. The plural is \**-tzi*, and case suffixes follow it.
+
+| Case | After a vowel | After a consonant | Use |
+|---|---|---|---|
+| Nominative (absolutive) | – | – | subject; in the perfective, also the object |
+| Ergative | \**-k'* | \**-ek'* | doer of a transitive act, **perfective only** |
+| Accusative | \**-ru* | \**-ru* | definite object, **outside the perfective only** |
+| Genitive | \**-ch* | \**-ich* | possessor |
+| Dative | \**-ma* | \**-ma* | recipient, purpose |
+| Locative | \**-q'a* | \**-q'a* | in, at |
+| Ablative | \**-xol* | \**-xol* | from |
+| Instrumental | \**-p'el* | \**-p'el* | with, by means of |
+
+**The split.** Ergative alignment treats the doer of a transitive act differently from every other subject: it gets its own case, the ergative, while the subject of "come" and the object of "see" share the plain form. Accusative alignment, the pattern of most languages, groups all subjects together and marks the object instead. This family uses both, and the verb's aspect decides which:
+- In the **perfective**, which presents an act as complete, the doer takes the ergative and the object is bare: \**K'obek' xet sparak'i* "the man sowed the barley".
+- In the **imperfective** and the **prospective**, the doer is bare and a definite object takes the accusative: \**K'ob xetru sparom* "the man sows the barley".
+
+The ergative probably came into the family from its northwestern neighbours, where full ergativity is old. The family kept it only for finished acts, which are also the acts that need witnesses (see *Verbs*).
+
+### Verbs
+
+The verb comes last. It is built as root, then aspect, then evidential, then agreement:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Derivation | causative \**-sen* |
+| Aspect | imperfective \**-om* (ongoing, habitual, present or past); perfective \**-ak'* (complete); prospective \**-iq* (intended, future) |
+| Evidential | in the perfective: witnessed \**-i*, reported \**-xan*, inferred \**-p'ot*, written \**-gitz* |
+| Agreement | 1sg \**-n*, 2sg familiar \**-k*, 2sg formal \**-jin*, 3sg none, 1pl \**-nit*, 2pl \**-kir*, 3pl \**-tzi* |
+
+Agreement follows the alignment. In the imperfective and prospective the verb agrees with the subject; in the perfective it agrees with the bare noun, which is the object of a transitive verb:
+- \**Ni akru ilkomen* "I see you" (agrees with *I*);
+- \**Nik' ak ilkak'ik* "I saw you" (agrees with *you*).
+
+Negation is the particle \**tzum* before the verb.
+
+**Evidentials.** An evidential tells how the speaker knows what they say. A perfective statement must carry one of four:
+
+| Evidential | Meaning | Origin |
+|---|---|---|
+| \**-i* | I saw it myself | inherited |
+| \**-xan* | I was told | from \**xan-* "say" |
+| \**-p'ot* | I judge it from traces | from \**p'ot* "footprint" |
+| \**-gitz* | I read it; it is written | from Retachiw *gits* "writing" |
+
+**The written evidential.** Retachiw scribes ended a copied clause with the word for "writing" to show that it came from an earlier record. Speakers who served the empire as clerks, tax-farmers and litigants heard this formula constantly and took it into their own grammar, first as a word after the verb, then as a suffix. By the time of the proto-language it was an ordinary evidential, and any speaker who had seen a boundary written in a register could use it. Scribes of the later academies count it as the first known case of a grammar borrowing from their own learned practice.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ni* | \**nit* |
+| 2nd familiar | \**ak* | \**akir* |
+| 2nd formal | \**ojin* | \**ojintzi* |
+| 3rd | \**sul* | \**sultzi* |
+
+Pronouns take the case suffixes like nouns: \**nik'* (I, ergative), \**akru* (you, accusative).
+
+The **formal** second person \**ojin* is built on \**oj* "house, household". A speaker who uses it addresses the person as the household they stand for, not as an individual. It was used to anyone outside the speaker's own household: officials, in-laws, strangers, the elders of other houses. The familiar \**ak* was for one's own household, for children, and for close friends.
+
+### Numbers
+
+The family counts in tens.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**tzol* | 2 \**p'ar* | 3 \**k'ex* | 4 \**nob* | 5 \**xop* |
+| 6 \**t'aro* | 7 \**q'enu* | 8 \**bret* | 9 \**sk'ul* | 10 \**kwet* |
+
+Tens are counted as "two ten" (\**p'ar kwet*, 20) and teens as "ten one" (\**kwet tzol*, 11). The hundred is \**tz'ap*. For larger sums, as in tax registers, speakers used the Retachiw-derived verb \**tzuq-* (count, assess).
+
+### Kinship and colour
+
+**Kinship.** The kinship terms are of the descriptive kind, which anthropologists call Sudanese: every relative has a separate term, and no two relatives are lumped together. Father's brother, mother's brother, father's sister and mother's sister each have their own root, and each of the eight kinds of cousin is named by a compound that spells out the link.
+
+| Term | Relative |
+|---|---|
+| \**ib*, \**nan* | father, mother |
+| \**q'oj* | father's brother |
+| \**wela* | father's sister |
+| \**tzim* | mother's brother |
+| \**mutz* | mother's sister |
+| \**k'wal*, \**ilot* | brother, sister |
+| \**chet*, \**ruk* | son, daughter |
+| \**q'ojchet*, \**q'ojruk* | father's brother's son, father's brother's daughter |
+| \**tzimchet*, \**mutzruk*, … | mother's brother's son, mother's sister's daughter, and so on |
+
+The precision served inheritance. Land passed along named links, and a claim to a terrace or an oil tree had to say exactly through whom it came. The courts later wrote these compounds into the registers unchanged.
+
+**Colour.** Seven basic terms: \**p'ul* white, \**tz'ek* black, \**brax* red, \**k'eru* yellow, \**tzar* green, \**xem* blue and \**gub* brown. Ink was simply "black", \**tz'ek*.
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives and relative clauses come before the noun, and every relation is shown by a case suffix on the noun. Time words come first in the clause, before the subject.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**K'ob xetru sparom.* | man barley-ACC sow-IPFV | The man sows the barley. |
+| \**K'obek' xet sparak'i.* | man-ERG barley sow-PFV-WIT | The man sowed the barley (I saw it). |
+| \**Nik' ak ilkak'ik.* | I-ERG you.FAM see-PFV-WIT-2SG.FAM | I saw you. |
+| \**Q'awek' t'eb jarich ojma dap'ak'gitz.* | lord-ERG field god-GEN house-DAT give-PFV-WRIT | The lord gave the field to the god's house (so it is written). |
+| \**Xuq'altzi waqq'a t'ubak'xantzi.* | horned.one-PL market-LOC come-PFV-REP-3PL | The horned ones came to the market (I am told). |
+| \**Ojin tzuqalru retama dap'iqjin.* | you.FORMAL tax-ACC scribe-DAT give-PROSP-2SG.FORMAL | You (formal) will give the tax to the scribe. |
+
+In the last example the verb agrees with the formal *you*, because the prospective is accusative. In the fifth it agrees with the plural "horned ones", the bare subject of an intransitive verb.
+
+### Speech and use
+
+- **Ranking the sources.** In a dispute over land, debt or inheritance, each side's statements were weighed by their evidentials: written first, then witnessed, then reported, then inferred. A proverb puts it as \**Ux k'wenom, gitz owom* "the eye dies, the writing stays". To use \**-gitz* for a record that did not exist was forgery, and was punished as forgery.
+- **The witness formula.** A witness testified in three perfective clauses with no subject, the speaker's own person left out as a mark of modesty: \**Ilkak'i, chunak'i, brak' dap'ak'i* "I saw it, I heard it, I gave my hand to it". A witness who could not say all three was a lesser witness.
+- **Opening a ruling.** Judgments began with two Retachiw loanwords in the locative, \**Simq'a, gitzq'a* "in the law, in the writing", and ended with the written evidential on the main verb, which turned the ruling itself into a record.
+- **Formal and familiar.** Moving from \**ojin* to \**ak* marked a change of status: marriage, adoption into a house, or a deliberate insult. Scribes and judges were always addressed with \**ojin*, but often answered with \**ak*, a condescension that the daughter languages remember in many proverbs.
+- **Greeting.** The usual greeting asks after the household, not the person: \**Oj owom?* "Does the house stand?" The answer is \**Owom* "it stands", whatever the truth.
+- **Caution in the imperfective.** Because only the perfective needs an evidential, careful speakers described a rival's deeds in the imperfective ("he is taking my water"), which asserts less and cannot be challenged for its source.
+
+### Vocabulary
+
+The inherited vocabulary is that of rain-fed farmers in dry woodland near the sea: barley and wheat, vines and oil trees, terraces, threshing floors, goats and sheep. Snow is known, but only from the hills. Words for writing, law and administration are largely Retachiw.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**chab* | person | |
+| \**k'ob* | man | |
+| \**imal* | woman | |
+| \**p'it* | child | |
+| \**oj* | house, household | Base of the formal \**ojin* |
+| \**q'aw* | lord, landholder | |
+| \**gex* | stranger | |
+| \**ilkal* | witness | "one who saw", from \**ilk-* |
+| \**k'up* | head | |
+| \**ux* | eye | |
+| \**t'il* | ear | |
+| \**em* | mouth | |
+| \**lap'* | tongue | |
+| \**brak'* | hand | Also "pledge" |
+| \**dok'* | foot | |
+| \**kroch* | bone | |
+| \**ch'ur* | blood | |
+| \**nuk'* | heart | |
+| \**xil* | hair | |
+| \**xuq'* | horn | \**xuq'al* "horned one", a Berkapkhē |
+| \**lar* | sun | |
+| \**Q'emal* | the great moon; a month | Its 35-day cycle |
+| \**Ch'it* | the small moon | Also its 12-day cycle |
+| \**t'imil* | star | The native word; reckoning used the loan \**dos* |
+| \**dub* | sky | |
+| \**xiw* | cloud | |
+| \**ap'* | rain | |
+| \**sp'ur* | wind | |
+| \**kwil* | snow | On the hills |
+| \**ul* | water | |
+| \**q'ub* | river | |
+| \**ch'il* | spring | |
+| \**q'ilew* | sea | |
+| \**prax* | salt | |
+| \**kek'* | stone | |
+| \**t'rem* | mountain | |
+| \**bul* | hill | |
+| \**ach'* | earth, soil | |
+| \**xoq* | forest | |
+| \**k'ut* | oak | |
+| \**tz'it* | pine | |
+| \**spich'* | thorn scrub | |
+| \**k'ol* | oil tree | |
+| \**lew* | oil | |
+| \**grem* | vine | \**gremul* "vine-water", wine |
+| \**xet* | barley | |
+| \**t'ul* | wheat | |
+| \**t'ux* | flour | |
+| \**buq* | bread | |
+| \**drob* | honey | |
+| \**kret* | goat | |
+| \**eb* | sheep | |
+| \**gwen* | ox | |
+| \**t'ach* | dog | |
+| \**t'eb* | field | |
+| \**sk'ab* | terrace | |
+| \**loq* | threshing floor | |
+| \**ch'ub* | granary | |
+| \**tem* | edge, boundary | |
+| \**p'ot* | footprint, trace | Source of the inferential |
+| \**q'ep* | debt | |
+| \**ech'* | day | |
+| \**ub* | night | |
+| \**brun* | year | |
+| \**xut'* | winter | |
+| \**lab* | summer | |
+| \**t'eq* | god | Native; the empire's gods were \**jar* |
+| \**wil* | ghost, spirit | |
+| \**ow-* | be, stand | |
+| \**k'el-* | go | |
+| \**t'ub-* | come | |
+| \**ilk-* | see | |
+| \**chun-* | hear | |
+| \**trem-* | know | |
+| \**xan-* | say | Source of the reported evidential |
+| \**p'ak-* | eat | |
+| \**ruq-* | drink | |
+| \**dap'-* | give | |
+| \**gol-* | take | |
+| \**ch'ib-* | make | |
+| \**jal-* | live | |
+| \**k'wen-* | die | |
+| \**um-* | sleep | |
+| \**tz'or-* | burn | |
+| \**spar-* | sow | |
+| \**xtel-* | reap | |
+| \**t'rok-* | plough | |
+| \**bluq-* | grind | |
+| \**q'ip-* | press (oil, grapes) | |
+| \**k'rop-* | swear | \**k'ropal* "oath" |
+| \**dil-* | judge | |
+| \**lem-* | sing | |
+
+**Loans from Retachiw.** The loans were taken from the imperial language as it was spoken in the provinces about 4,350 years ago. They keep sounds that Classical Retachiw later lost: the uvulars *q* and *q'*, unpalatalized *g* and *s*, and the diphthong *aw*. Retachiw philologists use them as evidence for the pronunciation of the Old Imperial period, since provincial scribes still read the letters with their old values.
+
+| Proto-form | Meaning | Retachiw then | Classical Retachiw |
+|---|---|---|---|
+| \**Retaq'iw* | the imperial language | *retaq'iw* | *Retachiw* |
+| \**reta* | scribe | *reta* | *reta* (scholar) |
+| \**get-* | write | *get* | *jet* |
+| \**gitz* | writing, a record | *gits* | *jits* |
+| \**gila* | scribes' school | *gila* | *jila* |
+| \**sim* | law | *sim* | *shim* |
+| \**jar* | god (of the empire) | *xar* | *har* |
+| \**dos* | star (in reckoning) | *dos* | *dos* |
+| \**tzuq-* | count, assess | *tsuq* | *tsukh* |
+| \**tzuqal* | tax | | "the assessed" |
+| \**qor* | decree | *qor* | *khor* (say) |
+| \**waq* | market | *waq* | *wakh* (trade) |
+| \**daw* | province | *daw* | *dō* (land) |
+| \**kiqu* | learned magic | *kiqu* | *chikhu* |
+| \**oru* | judge, honoured elder | *oru* | *oru* |
+| \**qasun* | iron | *qasun* | *qasun* |
+
+**Loans from the Lake Courts.** A few learned words came directly from the [[lamhankhe]], who lived among the family's speakers. Their long vowels were shortened: \**qelan* (land register, archive), from Lake Court *qêlan*, and \**arum* (a reign; an age), from *ârum*. The words \**jar*, \**sim*, \**dos* and \**tzuq-* are ultimately Lake Court words too, but their shapes show that they came through Retachiw.
+
+**Loans from the Berkapkhē.** \**q'axat* (a contract made with a Berkapkhē) is their \**q'axt'* "oath", with a vowel inserted because this family allows only one consonant at the end of a syllable.
+
+### In the daughters
+
+- **Branch 7.1** (about 61 million speakers, around 42°N 59°E, the homeland's woodland and scrub) keeps the split ergative, all four evidentials and the ejectives. Its written evidential became the mark of formal style: legal and religious prose uses it on nearly every verb.
+- **Branch 7.2** (about 12 million, around 44°N 96°E) moved far east into dry scrub, where it met [[langfam-434n-1217e|Family 18]]. It lost the ergative and became fully accusative, and it took from Family 18 the habit of chaining clauses, with tense only on the last verb.
+- **Branch 7.3** (about 9 million, in the conifer forests around 61°N 38°E) lost the ejectives after vowels, where they became plain stops, and built a vocabulary for snow and ice from \**kwil* (snow). It lives beside Lamhankhē of [[langfam-486n-0245e|Family 22]] and borrowed more Lake Court words than any other branch.
+- **Branch 7.4** (about 6 million, in savanna and rainforest around 22°N 63°E) turned its ejectives into implosives, made with the throat moving down instead of up. It dropped the formal pronoun and uses kin terms for politeness instead.
+- **Branch 7.6** (about 3.7 million, on the coasts around 46°N 28°E) lives closest to the Berkapkhē homeland. It borrowed their custom of binding speech: a contract there is sealed by saying it twice, once in the written evidential and once in a special oath form built on \**q'axat*.

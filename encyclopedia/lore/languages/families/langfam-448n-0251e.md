@@ -40,3 +40,257 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (75 % of its borders), [[langfam-428n-0576e|Family 7 (northwest Ēkudō grain farmers)]] (21 % of its borders), [[langfam-500n-0165e|Family 42 (Alawankhē)]] (4 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is old, but its speakers live about a hundred years, and long-lived peoples change their speech slowly. Its seven branches are therefore closer to one another than their age suggests, and the proto-language can be rebuilt in more detail than most of its age. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,900 years ago, around 45°N 25°E |
+| Homeland | rolling uplands of oak and beech forest, wetter than the plains around them, with dry scrub to the south; grain farming, goats and sheep |
+| Typology | fusional-agglutinative; tripartite (agent, intransitive subject and object each marked differently); object–verb–subject; case suffixes |
+| Signature | the binding mood, a verb form for oaths, contracts and curses: to speak it is to be bound |
+| Neighbours then | the farmers of [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] on almost every side; the [[alawankhe]] and their forest; the [[lamhankhe]] of the Lake Courts |
+
+### Sounds
+
+**Consonants.** About 38, among the largest inventories of the northwest. Stops, affricates and three fricatives come in plain and ejective pairs; ejectives are written with an apostrophe, as in [[langfam-428n-0576e|Family 7]], which took them from this family. There are lateral sounds, made with air passing the sides of the tongue, and a row of uvulars and pharyngeals deep in the throat.
+
+| | Labial | Alveolar | Lateral | Postalveolar | Velar | Uvular | Throat |
+|---|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | | \**k*, \**kw* | \**q*, \**qw* | \**ʔ* |
+| Ejective stop | \**p'* | \**t'* | | | \**k'*, \**k'w* | \**q'*, \**q'w* | |
+| Affricate | | \**ts* | \**tł* | \**ch* | | | |
+| Ejective affricate | | \**ts'* | \**tł'* | \**ch'* | | | |
+| Fricative | | \**s* | \**ł* | \**sh* | \**x*, \**xw* | \**x̱*, \**x̱w* | \**ḥ*, \**h* |
+| Ejective fricative | | \**s'* | \**ł'* | | | \**x̱'* | |
+| Voiced fricative | | | | | | | \**ʕ* |
+| Nasal | \**m* | \**n* | | | | | |
+| Approximant | \**w* | \**r* | \**l* | \**y* | | | |
+
+*ł* is the voiceless lateral of Welsh *ll*, and *tł* a lateral affricate, a *t* released through the sides of the tongue. *x* is /x/; *x̱* is the same sound made further back, at the uvula. *ḥ* and *ʕ* are pharyngeals, made by squeezing the throat, and *ʔ* is the glottal stop.
+
+The Berkapkhē's large tusk-like canines limit the lips. The family has only four labials, \**p p' m w*, and rounds its velars and uvulars (\**kw*, \**qw*) with the back of the mouth rather than the lips.
+
+**Vowels.** Only three: *a*, *i*, *u*. Next to uvulars and pharyngeals they are pulled down and back, so that *i* sounds close to [e], *u* to [o] and *a* to [ɑ]. Neighbours heard five vowels, which is why loans from this family into Family 1 show *e* and *o*.
+
+**Syllables and stress.** Syllables are as heavy as CCVCC. Two obstruents may begin a syllable (\**tłq'-*, \**sk'-*, \**x̱t-*) and two consonants may end one (\**-xt'*, \**-łq*, \**-sq'*). Stress falls on the last syllable of the stem. The result is the hard, clipped sound for which the Berkapkhē are known.
+
+### Nouns
+
+**Tripartite alignment.** Most languages treat two of the three core roles alike. Accusative languages group the doer of a transitive act (the **agent**) with the subject of an intransitive verb; ergative languages group the intransitive subject with the **object**. This family marks all three differently. The endings fuse role and number:
+
+| Role | Singular | Dual | Plural |
+|---|---|---|---|
+| Intransitive subject | – | \**-a* | \**-ix̱* |
+| Agent | \**-uq'* | \**-aq'* | \**-iq'* |
+| Object | \**-utł'* | \**-atł'* | \**-itł'* |
+
+After a vowel the singular endings lose their *u*: \**-q'*, \**-tł'*. The vowel of the ending shows the number (*u* one, *a* two, *i* many), and the consonant shows the role. The plural agent \**-iq'* is a fusion of an older \**-ix̱q'*.
+
+The other cases are agglutinative and follow the number ending: genitive \**-is*, dative \**-ḥa*, locative \**-łak*, ablative \**-x̱ut*, instrumental \**-mił*.
+
+### Verbs
+
+The verb stands between object and subject, and it mirrors that order: an **object prefix** before the root and a **subject suffix** after it.
+
+| Slot | Forms |
+|---|---|
+| Object prefix | 1st \**ʔi-*, 2nd \**k'u-*, 3rd none. With verbs of giving it marks the recipient |
+| Root | |
+| Aspect | imperfective none; perfective \**-ut* (\**-t* after a vowel) |
+| Mood | indicative none; imperative \**-ʔ*; conditional \**-x̱i*; **binding** \**-t'* with hardening of the root |
+| Subject suffix | 1sg \**-ła*, 1du \**-łaḥ*, 1pl \**-łax̱*; 2sg \**-ki*, 2du \**-kiḥ*, 2pl \**-kix̱*; 3sg none, 3du \**-ḥ*, 3pl \**-x̱* |
+
+**The binding mood.** A mood is a verb form that shows the speaker's stance toward what is said: a fact, a command, a wish. The binding mood does not describe anything. It **performs** it: a sentence in the binding mood is an oath, a contract or a curse, and saying it makes it so. It is formed in two ways at once, which is why scholars call the family's verbs fusional:
+- the last consonant of the root **hardens**: a plain stop, affricate or one of *s, ł, x̱* becomes ejective;
+- the suffix \**-t'* is added.
+
+| Root | Indicative | Binding |
+|---|---|---|
+| \**ts'ik-* give | \**ts'ik* he gives | \**ts'ik't'* he is bound to give |
+| \**ḥaq-* pay | \**ḥaq* he pays | \**ḥaq't'* he is bound to pay |
+| \**x̱ap-* take | \**x̱ap* he takes | \**x̱ap't'* he shall take (a curse) |
+| \**q'ax-* tie | \**q'ax* he ties | \**q'axt'* he is tied; as a noun, an oath |
+| \**tłu-* come | \**tłu* he comes | \**tłut'* he is bound to come |
+
+Who is bound depends on the person:
+- in the **first person**, the speaker binds themself: an oath or a promise;
+- in the **second and third persons**, the speaker binds someone else: a judgment, a command that cannot be refused, or a curse. Only a person with standing could do this: the household head, the elders of the village, or the one who had been wronged;
+- with a **conditional** clause before it, the binding becomes a **contract**: "if you give me grain, I am bound to give you an ox".
+
+The noun \**q'axt'* (oath), the binding form of "tie", passed into Family 1 as \**qaxt*, losing its ejectives on the way.
+
+### Pronouns
+
+Pronouns have three numbers, and each has three forms, one for each core role. Where the noun endings are regular, the pronouns are partly suppletive (built from different roots), as old and frequent words often are.
+
+| | Intransitive subject | Agent | Object |
+|---|---|---|---|
+| 1sg | \**naʔ* | \**ʔuq'* | \**nitł'* |
+| 2sg | \**k'a* | \**k'uq'* | \**k'itł'* |
+| 3sg | \**ḥa* | \**ḥuq'* | \**ḥitł'* |
+| 1du | \**nas* | \**nasq'* | \**nastł'* |
+| 2du | \**k'as* | \**k'asq'* | \**k'astł'* |
+| 3du | \**ḥas* | \**ḥasq'* | \**ḥastł'* |
+| 1pl | \**nix̱* | \**niq'* | \**nix̱tł'* |
+| 2pl | \**k'ix̱* | \**k'iq'* | \**k'ix̱tł'* |
+| 3pl | \**ḥix̱* | \**ḥiq'* | \**ḥix̱tł'* |
+
+The first-person singular agent \**ʔuq'* is from a different root from the other two forms. It is the form an oath-taker uses, and some scholars think it was once an emphatic word, "I myself".
+
+### Numbers
+
+The family counts in **sixes**. A speaker counts the five fingers of one hand and then closes it: the fist, \**x̱wal*, is six. Twelve is "two fists".
+
+| | | |
+|---|---|---|
+| 1 \**ʔits'* | 2 \**ḥal* | 3 \**qus* |
+| 4 \**sk'it* | 5 \**ts'aḥ* | 6 \**x̱wal* "fist" |
+
+Seven is "fist one" (\**x̱wal ʔits'*), 13 "two fists one". Thirty-six, a fist of fists, has its own word, \**ts'ux̱t*, and so does 216, \**kwatł'*. Debts and bride-gifts were counted in these units, and a contract for "a \**ts'ux̱t* of goats" was a common bargain.
+
+### Kinship and colour
+
+**Kinship.** The terms are of the kind anthropologists call Eskimo, the same as English: the family distinguishes direct relatives (parents, children, siblings) from all others, and lumps the others by type, so that there is one word for every uncle and one for every cousin. Many kin terms come in pairs in which *u* marks a male and *i* a female, the same ablaut that runs through the language's oldest roots.
+
+| Term | Relative |
+|---|---|
+| \**taʔ*, \**ʔim* | father, mother |
+| \**q'ust*, \**q'ist* | brother, sister |
+| \**muk'*, \**mik'* | son, daughter |
+| \**k'wuḥ*, \**k'wiḥ* | uncle (either side), aunt (either side) |
+| \**x̱apt* | cousin, any |
+| \**ḥup*, \**ḥip* | grandfather, grandmother |
+| \**łaʔs* | spouse |
+
+With lives of about a hundred years, a household often held four generations, and its head was the eldest man or woman in it, \**ts'ix̱*.
+
+**Colour.** Six basic terms: \**pił* white, \**tł'um* black, \**tsaq'* red, \**ḥaʔł* yellow, \**s'uq* green and \**tłix* blue. Berkapkhē skin was described with the same words: slate-grey and blue-grey skin is \**tłix*, ochre is \**ḥaʔł*, deep red \**tsaq'*.
+
+### Word order
+
+Object, verb, subject, an order very rare on Earth. In an intransitive clause the verb comes first: \**Tłut q'aws* "came the man". Possessors follow the noun, adjectives follow it, and the language has case suffixes rather than adpositions. Because the subject comes last, a sentence is not complete until its doer has been named, which matters for the binding mood (see *Speech and use*).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tłut q'aws.* | come-PFV man | The man came. |
+| \**Ts'uputł' k'isut q'awsuq'.* | goat-OBJ see-PFV man-AGT | The man saw the goat. |
+| \**ʔurqutł' x̱aputḥ ʔaḥtaq'.* | barley-OBJ take-PFV-3DU woman-DU.AGT | The two women took the barley. |
+| \**Ḥaqsutł' ḥaq't'ła ʔuq'.* | debt-OBJ pay-BIND-1SG I.AGT | I am bound to pay the debt. (an oath) |
+| \**Kashutł' ʔits'ikx̱iki, tarqutł' k'uts'ik't'ła.* | grain-OBJ 1.OBJ-give-COND-2SG, ox-OBJ 2.OBJ-give-BIND-1SG | If you give me grain, I am bound to give you an ox. (a contract) |
+| \**Ḥitł' x̱ap't' x̱uts'uq'.* | 3SG.OBJ take-BIND river-AGT | The river shall take him. (a curse) |
+
+### Speech and use
+
+- **Keeping the binding mood out of ordinary speech.** Children were taught early not to use it in play, and a slip of the tongue into it was dreaded. A promise in the indicative ("I will pay") binds no one and was understood as a statement of intention only. Neighbours who did not know this took indicative promises for real ones, and Berkapkhē for liars.
+- **Witnesses.** A binding sentence needed witnesses to count. Each witness answered with a fixed formula, \**Ḥiłqłak tł'uqła* "I hold it in my horns", that is, "I will remember it". The horns stood for memory and for the person's honour; touching another's horns sealed a bargain among equals.
+- **The whole sentence.** Since the subject comes last, a speaker is not bound until the binding verb and its subject suffix have both been spoken. A sentence broken off before the end bound no one. Stories of the neighbouring peoples tell of tricksters who interrupted a Berkapkhē in mid-oath, and Berkapkhē etiquette forbids interrupting anyone who has begun a binding verb.
+- **Contracts in turn.** A bargain was made by each party speaking a conditional binding in turn, each repeating the other's terms before adding their own. The bargain was closed when a witness repeated both.
+- **Curses.** A curse is a binding in the third person, and only the wronged could speak one. To curse without standing was itself a wrong that could be answered with a curse.
+- **Why neighbours fear their bargains.** A binding outlived the moment and, in Berkapkhē law, passed to the heirs of both parties. With lives of about a hundred years, a Berkapkhē creditor might come to collect from the grandchildren of a human who had made the bargain and never told anyone. To the humans this looked like a demon's contract claimed across generations. Much of the Berkapkhē's reputation in their neighbours' religions may begin here.
+- **Greeting.** Greetings are short and in the indicative: \**ʔałt ḥiłqix̱ k'ais?* "Are your horns high?" (high horn-PL you-GEN), answered \**ʔałt* "High".
+
+### Vocabulary
+
+The inherited vocabulary is that of upland farmers in broadleaf forest. Words for mountains, cliffs and dry ground are many and old, from the mountains and dry uplands where the Berkapkhē first lived. Words for grain, ploughing and villages were borrowed from Family 1.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tłit* | person | |
+| \**q'aws* | man | |
+| \**ʔaḥt* | woman | |
+| \**sk'aw* | guest | |
+| \**x̱ust'* | enemy | |
+| \**ts'ix̱* | household head | The eldest of the house |
+| \**tłaqs* | witness | "one who holds", from \**tłaq-* |
+| \**ʔuts* | head | |
+| \**ḥiłq* | horn | The seat of memory and honour |
+| \**k'wast* | tusk | |
+| \**tsiq* | eye | |
+| \**ł'uk* | ear | |
+| \**x̱uł* | mouth | |
+| \**tłiks* | hand | |
+| \**ʔast* | foot | |
+| \**q'uł* | bone | |
+| \**sast'* | blood | |
+| \**ḥam* | heart | |
+| \**pik'* | skin | |
+| \**tł'ux̱* | mountain | |
+| \**x̱ip't* | cliff | |
+| \**k'ats* | stone | |
+| \**ł'iq* | earth | |
+| \**wałq* | forest | |
+| \**ts'ax* | tree | |
+| \**ʔuxt* | oak | |
+| \**kwis* | beech | |
+| \**łim* | fruit tree | |
+| \**qwa* | water | |
+| \**x̱uts'* | river | |
+| \**ʔaq* | spring | |
+| \**ts'a* | rain | |
+| \**k'wit* | snow | |
+| \**s'iq* | frost | |
+| \**xwał* | wind | |
+| \**ʔupt* | cloud | |
+| \**ł'ap* | sky | |
+| \**ʕaq* | sun | |
+| \**Tłaʕs* | the great moon; a month | |
+| \**Ts'its'* | the small moon | Reduplicated, "the quick one" |
+| \**ʔix* | day | |
+| \**tł'ił* | night | |
+| \**saqt* | year | |
+| \**x̱at* | fire | |
+| \**tłup* | ash | |
+| \**tsix̱* | salt | |
+| \**ʔurq* | barley | |
+| \**ts'up* | goat | |
+| \**ʔipt* | sheep | |
+| \**x̱iwt* | dog | |
+| \**ḥaxw* | house | |
+| \**q'at* | hearth | |
+| \**kił* | granary | |
+| \**ł'aʕ* | ghost, spirit | |
+| \**ḥaqs* | debt | From \**ḥaq-* |
+| \**q'axt'* | oath | Binding form of \**q'ax-*; Family 1 \**qaxt* |
+| \**tłaqt'* | contract | Binding form of \**tłaq-*, "a holding" |
+| \**ts'iq't'* | curse | Binding form of \**ts'iq-*, "a wounding" |
+| \**ʔi-* | be | |
+| \**q'ix-* | go | |
+| \**tłu-* | come | |
+| \**k'is-* | see | |
+| \**ł'u-* | hear | |
+| \**x̱ił-* | know | |
+| \**ḥaw-* | say | |
+| \**ts'aq-* | eat | |
+| \**s'ip-* | drink | |
+| \**ts'ik-* | give | |
+| \**x̱ap-* | take | |
+| \**tłaq-* | hold | |
+| \**tł'uq-* | remember, "hold in the horns" | |
+| \**q'ax-* | tie, bind | |
+| \**ḥaq-* | pay | |
+| \**k'wał-* | make | |
+| \**łux̱-* | die | |
+| \**ʔiw-* | sleep | |
+| \**x̱ats-* | burn | |
+| \**k'its'-* | reap | |
+| \**t'iq-* | strike | |
+| \**ts'iq-* | wound, harm | |
+| \**wits'-* | barter | |
+| \**ʔałt* | high | Also "proud, in good health" |
+
+**Loans from Family 1.** Family 1's farmers were already in the land when the family spread. Their voiced and aspirated stops became plain, and *e* and *o* became *i* and *u*: \**kash* (grain, Family 1 \**kʰaš*), \**purt* (field, \**pʰord*), \**tarq* (ox, \**taruka*), \**traq-* (plough, \**drak-*), \**sart* (village, \**sartʰ*). In return Family 1 took \**qaxt* (oath) and words for horn and contract.
+
+**Loans from the Lake Courts.** Words of the learned register of the [[lamhankhe]] Lake Courts, which kept words of the pre-Gnosiclysm learned language, were adapted to three vowels and no voiced stops: \**xar* (god; Lake Court *xâr*), \**sim* (law; *sîm*), \**tus* (star; *dôs*), \**tsuq-* (reckon; *tsûq*). The Berkapkhē used \**sim* for the Lake Courts' laws and \**tłaqt'* for their own contracts, and kept the two apart.
+
+### In the daughters
+
+- **Branch 11.1** (about 52 million speakers, around the homeland at 45°N 25°E) is the most conservative. It keeps the binding mood with its hardening, the tripartite cases, the dual and object–verb–subject order.
+- **Branch 11.2** (about 21 million, around 41°N 11°E, in Mediterranean scrub and broadleaf forest) moved west among Family 1 speakers and became subject–object–verb. The intransitive subject and object endings merged, so the branch is now ergative, like its neighbours.
+- **Branch 11.3** (about 5.8 million, around 52°N 9°E) lost the dual. Its binding mood no longer hardens the root; the suffix alone remains.
+- **Branches 11.4 and 11.5** (about 460,000 and 220,000, in taiga around 52–55°N 31–35°E) lost the ejective fricatives and built a large vocabulary for snow and frost from \**k'wit* and \**s'iq*.
+- **Branch 11.6** (about 120,000, on the coast around 43°N 39°E) borders [[langfam-428n-0576e|Family 7]]. It took Family 7's written evidential and Retachiw words for writing, and its contracts must be both spoken in the binding mood and written.

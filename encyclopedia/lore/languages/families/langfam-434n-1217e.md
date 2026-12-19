@@ -50,3 +50,239 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 152 (southeast Ēkudō highland isolate) (52,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is old, nearly 8,000 years, and its eleven branches are scattered from the northern forests to the equator, so many details are uncertain. Its verb system, however, survives in almost every branch and can be rebuilt with confidence. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 7,950 years ago, around 43°N 122°E |
+| Homeland | inland uplands of broadleaf forest at about 700 m, with pine and some northern forest; millet and bean farming, pigs |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; clause chaining |
+| Signature | switch-reference that tracks possession: each linked verb says whether the next has the same subject, a different subject, or the same body moved by a spirit |
+| Neighbours then | the [[nahkhe]] of the coast, in an older form of the speech of [[langfam-443n-1188e|Family 14]]; older farming and foraging peoples of the mosaic to the west and north |
+
+### Sounds
+
+**Consonants.** About 20. The rarest are three **voiceless nasals**, written *hm*, *hn* and *hng*: an *m*, *n* or *ng* made with breath alone, without the voice, as in Burmese or Icelandic. Each is a single sound.
+
+| | Labial | Alveolar | Velar | Labiovelar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**kw* | |
+| Voiced stop | \**b* | \**d* | \**g* | | |
+| Affricate | | \**ts* | | | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ng* | | |
+| Voiceless nasal | \**hm* | \**hn* | \**hng* | | |
+| Liquid | | \**r*, \**l* | | | |
+| Glide | \**w* | \**j* | | | |
+
+*j* is the *y* of English *yes*, and *ng* the sound of *sing*.
+
+**Vowels.** Six: *i e a o u* and *y*, a high central vowel like the Polish *y* or Russian *ы*, between *i* and *u*.
+
+**Pitch accent.** A word has at most one accented syllable, marked here with an acute: the pitch is high on that syllable and falls after it. Some words have no accent at all. The place of the accent distinguishes words: \**sáko* "millet" against \**sako* "rain", and \**hóre* "sun" against \**hore* "day". Suffixes never carry the accent and never move it.
+
+**Syllables.** Syllables are CV or CVC. Every word begins with a consonant, and a syllable may end only in *n*, *ng* or *r*. There are no clusters at the start of a syllable; *hm*, *hn* and *hng* count as one consonant.
+
+### Nouns
+
+Nouns have no case for subjects or for most objects. A human or spirit object takes \**-ra*. Other relations are suffixes: locative \**-ne* (in, at, to), ablative \**-ngo* (from), instrumental \**-hme* (with), genitive \**-ju*.
+
+**Inalienable possession.** Body parts and kin terms cannot stand alone. They always carry a possessor prefix: \**na-* (my), \**ko-* (your), \**je-* (his, her, its), plural \**nar-*, \**kor-*, \**jer-*. One says \**natanu* "my hand" or \**jetanu* "his hand", never "a hand". Body-part words are cited here with a hyphen.
+
+### Verbs
+
+**Clause chaining.** A sentence is a chain of clauses. Only the last verb, the **final verb**, carries tense and the person of its subject. Every verb before it is a **medial verb**: it has no tense of its own, and instead carries a marker that looks ahead to the next clause. A story can run through dozens of medial verbs before the final one tells the listener when it all happened.
+
+The final verb is built as root, then tense, then subject:
+
+| Slot | Forms |
+|---|---|
+| Tense | story past \**-hmo* (long ago, in tales); past \**-ri*; present \**-to*; future \**-sa* |
+| Subject | 1sg \**-na*, 2sg \**-ko*, 3sg none, 1pl \**-nar*, 2pl \**-kor*, 3pl \**-jer* |
+
+**Switch-reference.** The medial verb's marker is a kind of **switch-reference**: it tells the listener whether the subject of the next clause will be the same as this one's or different, so that a long chain needs few pronouns. This family adds a third value, unknown on Earth:
+
+| Marker | Meaning |
+|---|---|
+| \**-pa* | same subject, then |
+| \**-sy* | same subject, meanwhile |
+| \**-ta-* + person | different subject next; the suffix gives this clause's own subject: \**-tana* (I, and then another), \**-tako* (you, …), \**-ta* (he, she, …) |
+| \**-hmy* | same body, different mover: the next clause has the same body as subject, but something else moves it |
+
+The third marker, \**-hmy*, records possession. The family's speakers believed that spirits and ghosts could enter a person through the crown of the head and move the body as their own, and that the person was absent while they did. A storyteller who says that a man sat down \**-hmy* and then danced is saying that the dancer was not the man, though the body was his. The same marker is used when the spirit leaves and the person moves their own body again: it marks the change of mover, in either direction. It comes from \**hmy* "breath", the part of a person that a spirit displaces.
+
+Scholars note that the marker treats the body as one participant and its mover as another, a distinction no Earth grammar draws. It is a matter of belief, not of observation: the same marker was used of trance, of fits and of drunkenness.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**na* | \**nar* |
+| 2nd | \**ko* | \**kor* |
+| 3rd | \**je* | \**jer* |
+
+The possessor prefixes and the final-verb subject endings are the same forms. Free pronouns are used only at the start of a chain or for emphasis, because switch-reference keeps track of subjects for the rest of it.
+
+### Numbers
+
+The family counts **up the body**, as many peoples of New Guinea do. The counter touches points from the little finger of the left hand, up the arm and over the crown of the head, and down the other side to the right little finger. The number word is the name of the point, with the prefix \**je-* "its":
+
+| | | | |
+|---|---|---|---|
+| 1 \**jewu* little finger | 2 \**jepeso* ring finger | 3 \**jekandy* middle finger | 4 \**jetóme* index finger |
+| 5 \**jehmuro* thumb | 6 \**jesénge* wrist | 7 \**jeroko* forearm | 8 \**jegúhni* elbow |
+| 9 \**jepáre* upper arm | 10 \**jehnóta* shoulder | 11 \**jedyru* neck | 12 \**jekéwa* ear |
+| 13 \**jemosy* temple | 14 \**jehmóngo* crown of the head | | |
+
+From 15 the counter goes down the right side, and each point takes \**tsy* "the other": 15 is \**tsy jemosy* (the other temple), 16 \**tsy jekéwa*, and so on to 27, \**tsy jewu*, the other little finger. Beyond 27, speakers count "one body" (\**hnéwo*, person) and begin again: 30 is "one body and the middle finger" (\**hnéwo jekandy*).
+
+The midpoint is the crown, the place where spirits were believed to enter a body.
+
+### Kinship and colour
+
+**Kinship.** The terms are of the Iroquois kind. A father and his brothers share one term, and a mother and her sisters another; the father's sister and the mother's brother have separate terms. The children of a father's brother or a mother's sister are called brother and sister; the children of a father's sister or a mother's brother, the **cross-cousins**, have a term of their own, and were the preferred marriage partners.
+
+| Term | Relative |
+|---|---|
+| \**-tépo* | father; father's brother |
+| \**-ngása* | mother; mother's sister |
+| \**-kóme* | father's sister |
+| \**-rawo* | mother's brother |
+| \**-húgo* | elder sibling; elder parallel cousin |
+| \**-hnéri* | younger sibling; younger parallel cousin |
+| \**-sahmo* | cross-cousin |
+| \**-móri* | child; a man's brother's child, a woman's sister's child |
+| \**-kéro* | a man's sister's child, a woman's brother's child |
+
+**Colour.** Four basic terms: \**hmúta* dark (black, and dark greens and blues), \**pési* light (white and pale colours), \**rénga* red (red, orange and yellow), and \**týwo* (green and blue together).
+
+### Word order
+
+Subject, object, verb, with the final verb at the end of the whole chain. Possessors and adjectives come before the noun, and numbers after it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Pára hnómene kawapa toráta, sako hnégeta, bungohmo.* | man field-LOC go-SS dig-DS.3SG rain come-DS.3SG return-STORY | The man went to the field and dug; then the rain came, and he went home. |
+| \**Je hmangahmy, hmyrahmy, nóguri.* | 3SG sit-SB dance-SB sleep-PST | He was sitting; then a spirit moved his body and it danced; then he was himself again and slept. |
+| \**Na kora wenatana, ko tsúmariko.* | I you-OBJ see-DS.1SG you run-PST-2SG | I saw you, and you ran away. |
+| \**Bungopa, nóguhmo.* | return-SS sleep-STORY | Having gone home, he slept. |
+| \**Na hmangu jegúhni wenarina.* | I pig elbow see-PST-1SG | I saw eight ("elbow") pigs. |
+| \**Jer hnómene hnégesajer.* | 3PL field-LOC come-FUT-3PL | They will come to the field. |
+
+The fourth example is the usual way to continue a story: the next sentence begins by repeating the last verb as a medial verb.
+
+### Speech and use
+
+- **Holding the floor.** A speaker keeps the turn for as long as the chain runs. Only a final verb, with its falling pitch, gives the listener the right to speak. Interrupting a medial verb was called "cutting the vine" (\**rúngo*), and was among the rudest things one could do, since the interrupted speaker had not yet said when anything happened.
+- **Echoing.** Listeners showed attention by softly repeating the medial verbs as the story went on: "went-and-then … dug-and-then …". Silence from the listeners meant boredom or disapproval.
+- **Linking sentences.** A new sentence began by repeating the last verb as a medial verb, so that a long story never truly broke. Elders' stories ran for an evening as a few dozen chains, and skill was judged by how long a chain a teller could carry without losing the subjects.
+- **Disowning acts.** Using the possession marker of one's own deeds ("my body, moved by another, struck him") disowned them, and in disputes it was the commonest defence. A healer (\**dúre*) had to confirm it, and a false claim was believed to anger the spirits.
+- **Not naming spirits.** Spirits were seldom named. The possession marker let a speaker say that something else moved a body without saying what it was.
+- **Greeting.** One greets with an open medial verb: \**Kawapa?* "Going, and then …?" The other finishes the chain with a final verb: \**Hnómene kawatona* "I'm going to the field." Leaving a greeting unanswered left the chain hanging, which was unlucky.
+
+### Vocabulary
+
+The vocabulary is that of upland farmers in temperate forest: millet, beans and hemp, digging sticks and fenced fields, pigs and dogs, chestnut, oak and pine, snow and frost. It has no inherited words for the sea; the few it has came by trade from the Nahkhē.
+
+Body parts and kin terms are cited with a hyphen, since they always take a possessor prefix.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hnéwo* | person; 28 and above in counting, "one body" | |
+| \**pára* | man | |
+| \**kúsi* | woman | |
+| \**móri* | child | Also a kin term |
+| \**dúre* | healer | Judges possession |
+| \**hmýro* | spirit | |
+| \**sángo* | ghost | |
+| \**hmy* | breath | Source of the possession marker \**-hmy* |
+| \**-tsuku* | head | |
+| \**-hmóngo* | crown of the head | Where spirits enter; 14 |
+| \**-nemo* | eye | |
+| \**-kuwa* | mouth | |
+| \**-tanu* | hand | |
+| \**-hmeru* | foot | |
+| \**-bóne* | belly | |
+| \**-kúme* | bone | |
+| \**-hnaru* | skin | |
+| \**réna* | blood | |
+| \**hnasa* | forest | |
+| \**ruki* | tree | |
+| \**tsywa* | oak | |
+| \**mógo* | chestnut | |
+| \**hángi* | pine | |
+| \**rúngo* | vine | |
+| \**gonda* | mountain | |
+| \**kwéro* | stone | |
+| \**dóju* | earth | |
+| \**wáre* | river | |
+| \**ríngo* | spring | |
+| \**sako* | rain | Unaccented; compare \**sáko* |
+| \**hnywo* | snow | |
+| \**tsera* | frost | |
+| \**kwahe* | wind | |
+| \**múga* | cloud | |
+| \**rani* | sky | |
+| \**hóre* | sun | |
+| \**hore* | day | Unaccented |
+| \**Tamá* | the great moon; a month | |
+| \**Kíki* | the small moon | Reduplicated, "the quick one" |
+| \**ngúju* | star | |
+| \**dámo* | night | |
+| \**pátsu* | year | |
+| \**sáko* | millet | |
+| \**pakúr* | grain, seed-heads | Lent to the Nahkhē as \**pakule* |
+| \**kepe* | bean | |
+| \**hnágu* | hemp | |
+| \**tsókwa* | digging stick | |
+| \**hnóme* | field | |
+| \**gáre* | fence | |
+| \**jumo* | house | |
+| \**borá* | village | |
+| \**hmeta* | hearth | |
+| \**hmóka* | clay pot | Lent to the Nahkhē as \**simoka* |
+| \**hmangu* | pig | |
+| \**wéru* | dog | |
+| \**wa-* | be | |
+| \**kawa-* | go | |
+| \**hnége-* | come | |
+| \**bungo-* | return home | |
+| \**wena-* | see | |
+| \**hnúra-* | hear | |
+| \**tári-* | know | |
+| \**roga-* | say | |
+| \**kéto-* | tell a story | |
+| \**hmaku-* | eat | |
+| \**súru-* | drink | |
+| \**ngara-* | give | |
+| \**dóma-* | take | |
+| \**hmanga-* | sit | |
+| \**nógu-* | sleep | |
+| \**tsúja-* | die | |
+| \**hmyra-* | dance, as the possessed do | |
+| \**torá-* | dig | |
+| \**béhu-* | sow | |
+| \**kusa-* | reap | |
+| \**tóngo-* | cook | |
+| \**jága-* | carry | |
+| \**tsúma-* | run | |
+| \**pata-* | strike | |
+
+**Loans.** Salt, shell beads and dried sea fish came by trade from the Nahkhē, and their names with them, but the forms are too poorly preserved to reconstruct.
+
+**Words lent to the Nahkhē.** The Nahkhē took two farming words from this family: \**pakule* (grain) from \**pakúr*, and \**simoka* (clay pot) from \**hmóka*. Both show how the Nahkhē heard this family's sounds through their own strictly open syllables and fourteen consonants:
+- \**pakúr* ended in *r*, a sound the Nahkhē lacked and a closed syllable they did not allow, so *r* became *l* and a final vowel was added;
+- \**hmóka* began with a voiceless *m*, which the Nahkhē heard as breath followed by *m*. They rendered the breath as *s* and broke the pair up with a vowel: *si-mo-ka*.
+
+### In the daughters
+
+- **Branch 18.1** (about 20 million speakers, around the homeland at 44°N 120°E) keeps the voiceless nasals, the pitch accent, the full switch-reference system with its possession marker, and the body count to 27.
+- **Branch 18.2** (about 18 million, around 2°S 138°E, in tropical dry forest and rainforest) crossed the equator. It extended the body count down the hips and legs, so that a count runs to 47, and its possession marker spread to the trances of its healers. Its words for tropical crops come from the peoples it settled among.
+- **Branch 18.3** (about 1.8 million, in mountain rainforest around 27°N 144°E) and **branch 18.4** (about 190,000, in taiga around 59°N 118°E) both lost the voiceless nasals: in 18.4 they became plain *h* (\**hmóka* > *hoka*), in 18.3 they became voiced.
+- **Branches 18.5 and 18.6** (about 36,000 and 16,000, herders in dry scrub around 36°N 96°E and 34°N 88°E) border [[langfam-428n-0576e|Family 7]]'s eastern branch. They took Family 7's numerals for herd counts and keep body counting only for ritual, while Family 7's branch 7.2 took clause chaining from them.
+- **Four relic branches** (18.8–18.11) survive with a few hundred speakers or fewer; branch 18.11, around 49°N 148°E, has about 15. They are the last traces of an expansion that once reached more than three thousand regions, two-thirds of which later expansions took back.

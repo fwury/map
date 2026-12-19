@@ -38,3 +38,274 @@ Family 22 (Lamhankhē 1, main) spread with resettlement of thinly held land from
 
 Branches split where the family's speakers lost touch for 1,000–1,500 years: across sea, high crests, or long distances. Older and larger families have more of them.
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The Lamhankhē live five or six hundred years, and a people whose generations last centuries changes its speech very slowly. Six thousand years have changed this family less than two thousand change most human ones: its daughters are still close to one another and to the proto-language, and some Lamhankhē scholars claim to read reconstructed sentences with little effort. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,050 years ago, around 49°N 25°E |
+| Homeland | old broadleaf, conifer and northern forests with lakes and wetlands; hunting, fishing, gathering and tending the forest; the island palaces of the Lake Courts |
+| Typology | fusional, with vowel alternation (ablaut) in roots; ergative–absolutive; subject–object–verb; case suffixes |
+| Signature | tense by lifespan: within my life; before me but within an elder's life; beyond any living memory |
+| Neighbours then | the farmers of [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]]; the [[berkapkhe]] of [[langfam-448n-0251e|Family 11]]; the [[alawankhe]] of the great forest, their old allies |
+
+### Sounds
+
+**Consonants.** About 25. The sound is soft and liquid: stops are few and rarely begin a word, and most roots start with a sonorant, a soft fricative or a vowel.
+
+| | Labial | Dental | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | | \**t*, \**d* | | \**k*, \**g*, \**kw*, \**gw* | |
+| Fricative | \**f*, \**v* | \**th*, \**dh* | \**s* | | | \**h* |
+| Nasal | \**m* | | \**n* | \**ny* | \**ng* | |
+| Lateral | | | \**l* | \**ly* | | |
+| Rhotic | | | \**r*, \**rr* | | | |
+| Glide | \**w*, \**hw* | | | \**y* | | |
+
+*th* is the sound of English *thin*, *dh* that of *this*. *r* is a light tap and *rr* a trill. *ny* and *ly* are palatal, as in Spanish *año* and Italian *figlio*, and *hw* is a breathy *w*.
+
+**Vowels.** Five, *a e i o u*, each short or long. Long vowels are written with a circumflex: *â ê î ô û*. Length distinguishes roots and is also grammar: it marks the tense of things beyond memory (see *Verbs*).
+
+**Syllables and stress.** Consonants may cluster only with a liquid (*l*, *r*): at the start of a word as consonant plus liquid (*br-, dr-, thr-*), and inside or at the end of a word as liquid plus consonant (*-lv-, -rn, -lm, -rth*). There are no doubled consonants. Stress falls on the first long vowel of the word, or on the first syllable if there is none. Speech is slow, and vowels are held longer than in neighbouring languages even when short.
+
+### Nouns
+
+**Ergativity.** The family is ergative: the doer of a transitive act takes its own case, the **ergative**, while the subject of an intransitive verb and the object of a transitive one share the plain form, the **absolutive**. The ergativity of the whole northwest area probably goes back to older Lamhankhē speech, through languages that have since disappeared.
+
+The endings fuse case and number. Every plural ending has a long vowel.
+
+| Case | Singular | Plural |
+|---|---|---|
+| Absolutive | – | \**-î* |
+| Ergative | \**-ol* | \**-ûl* |
+| Genitive | \**-ve* | \**-vî* |
+| Dative | \**-the* | \**-thî* |
+| Locative | \**-lan* | \**-lîn* |
+| Ablative | \**-wo* | \**-wû* |
+
+After a vowel the singular ergative is only \**-l*: \**orwe* (grandparent), \**orwel* (grandparent, ergative).
+
+Nouns have no tense, but the names of persons beyond living memory take the long vowel of the remote tense: a court's founder named \**Thelvi* in the lifetime of those who knew her is \**Thêlvi* once the last of them has died.
+
+### Verbs
+
+The verb comes last. Its tense is not a suffix but a change of the vowel inside the root, called **ablaut** (as in English *sing, sang, sung*). Every verb root has four grades:
+
+| Grade | Tense | *miln-* sing | *vith-* see | *ril-* give |
+|---|---|---|---|---|
+| *i* | present and future: "now and to come" | \**miln-* | \**vith-* | \**ril-* |
+| *e* | within my life | \**meln-* | \**veth-* | \**rel-* |
+| *o* | before me, but within a living elder's life | \**moln-* | \**voth-* | \**rol-* |
+| lengthened *â* | beyond any living memory | \**mâln-* | \**vâth-* | \**râl-* |
+
+A fifth grade, with *u*, makes nouns from verbs: \**muln* (song), \**vuth* (sight), \**rul* (gift).
+
+**Tense by lifespan.** The past is divided not by years but by whose memory holds it:
+- the **e-grade** covers anything since the speaker's own birth, which for a Lamhankhē of four hundred years can include the rise and fall of several human kingdoms;
+- the **o-grade** covers what happened before the speaker was born but within the life of someone still alive who saw it;
+- the **lengthened grade** covers everything that no living person remembers: the founding of the oldest courts, the Gnosiclysm, the deeds of the first ancestors.
+
+The tenses move. When the last person who saw an event dies, it passes from the o-grade to the lengthened grade, and speakers change the verbs they use for it. Lamhankhē say that a very old person's death "lengthens" many things.
+
+**Agreement.** The verb agrees with the absolutive, by suffix: 1sg \**-m*, 2sg \**-n*, 3sg none, 1pl \**-mî*, 2pl \**-nî*, 3pl \**-î*. After a consonant these take a linking *e*: \**wol-en* "you came". Negation is the particle \**ul* before the verb.
+
+### Pronouns
+
+The first and third persons are simple: \**yen* (I), \**yenî* (we), \**dha* (he, she, it), \**dhî* (they). The second person is graded by the **generation** of the person addressed:
+
+| Addressed to | Singular | Plural |
+|---|---|---|
+| a younger generation | \**nî* | \**nîl* |
+| one's own generation | \**ne* | \**nel* |
+| an elder generation (parents', grandparents') | \**no* | \**nol* |
+| the eldest generation alive | \**nâ* | \**nâl* |
+| a short-lived person, a "brief one" | \**hwen* | \**hwenî* |
+
+The vowels of the generation pronouns echo the tense grades: *i* for what is new, *e* for one's own time, *o* for an elder's, and the long *â* for those whose memory reaches furthest. Speakers felt the link: to address the eldest with the vowel of things beyond memory was the highest honour.
+
+Pronouns take the case endings: \**yenol* (I, ergative), \**hwenol* (you, brief one, ergative).
+
+### Numbers
+
+The family counts in tens, with separate words up to a million. A people that lives six hundred years reckons in centuries, and its long counts of years, generations and reigns needed large numbers.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**yel* | 2 \**thâ* | 3 \**mûr* | 4 \**ilwa* | 5 \**rên* |
+| 6 \**selv* | 7 \**ulma* | 8 \**vârn* | 9 \**lîwe* | 10 \**dhanu* |
+
+| | |
+|---|---|
+| 100 | \**amâl*, also "a century" |
+| 1,000 | \**ernâ* |
+| 10,000 | \**lomîr* |
+| 100,000 | \**halûm* |
+| 1,000,000 | \**ulvarâ* |
+
+Numbers are built from the largest unit down: \**mûr dhanu ulma* (37). A full life is "six centuries", \**selv amâl*.
+
+### Kinship and colour
+
+**Kinship.** Lamhankhē reach adulthood around sixty and have a child only once in several centuries, so a family can have five or six generations alive at once. Each generation has its own term, not a compound like "great-great-grandparent":
+
+| Generation | Term |
+|---|---|
+| fifth above and beyond | \**ânwe*, "the one beyond" |
+| fourth above | \**yôrel* |
+| third above | \**lêmar* |
+| second above | \**orwe* |
+| first above | \**thale* father, \**huna* mother |
+| one's own | \**arna* sibling; \**emel* other kin of one's generation |
+| first below | \**nirre* child |
+| second below | \**velin* |
+| third below | \**dhûne* |
+| fourth below | \**êlu* |
+| fifth below and beyond | \**ulîn* |
+
+The system is the backbone of the pronouns: before speaking to a relative, a speaker counts the generations between them.
+
+**Colour.** Eleven basic terms, as many as English, though not the same eleven: \**ilam* white, \**dhûr* black, \**ruvi* red, \**hela* yellow, \**wênya* green, \**dhalma* brown, \**thuvel* grey, \**relnî* purple, \**halye* pink, and two blues: \**nûl*, the dark blue of deep lakes, and \**ilvê*, the pale blue of the sky. The two blues are as separate as green and yellow, as in Russian, and there is no basic term for orange.
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives and relative clauses come before the noun. Sentences are long and loosely joined, and a clause is often followed by a pause as long as the clause itself.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Yenol lûrna vith.* | I-ERG lake see.NOW | I see the lake. |
+| \**Yenol rîvel veth.* | I-ERG deer see.MY.LIFE | I saw the deer (within my life). |
+| \**Orwel rîvel voth.* | grandparent-ERG deer see.ELDER.LIFE | A grandparent saw the deer (before my time, within a living elder's life). |
+| \**Ârnelol sîm lâmwethî râl.* | monarch-ERG law person-PL.DAT give.BEYOND | The monarch gave the law to the people (beyond living memory). |
+| \**No wolen.* | you.ELDER come.ELDER.LIFE-2SG | You came (before I was born). |
+| \**Hwenol muln nyirm.* | you.BRIEF-ERG song hear.NOW | You, brief one, hear the song. |
+
+### Speech and use
+
+- **Slowness.** A quick answer is a careless one. A listener waits before replying, and the pause grows with the weight of the question; an answer to a monarch might come the next day. Speakers never overlap, and a pause is not an invitation to speak.
+- **Counting generations.** Using too young a pronoun is an insult; using too old a one is mockery, as if the speaker thought the other ancient. When unsure, speakers use the elder pronoun \**no*, which errs toward respect.
+- **Brief ones.** Short-lived peoples are addressed as \**hwen*, "brief one", whatever their age or rank. In the proto-language this was simply a fact of nature, not an insult; humans came to resent it only when they learned what it meant. Because everything a human remembers falls within a Lamhankhē adult's life, Lamhankhē speak of whole human dynasties in the e-grade, as recent things, which humans hear as condescension.
+- **Tense as tact.** Speaking of an event in the lengthened grade while someone who saw it is present denies that person's memory, as if they were dead. Courts kept careful track of who still remembered what.
+- **The learned register.** Court speech was slow, formal and full of words from the Lake Courts' learned register (see below). Children and households used the plain language, and a speaker shifted into the register to mark a ruling, a treaty or a reading from the archives.
+- **Greeting.** Greetings count the years since the last meeting: \**Mûr dhanu ôlwe!* "Thirty years!" A gap of a few decades is called brief and greeted as if the two had met yesterday.
+
+### Vocabulary
+
+The vocabulary is that of hunters, fishers and gatherers in old northern forest and lake country: deer, elk, beaver and swan, birch and spruce, nets, bows and dugout boats, ice and long winters. It has no inherited words for grain or ploughs.
+
+Verbs are cited in their present grade.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**lâmwe* | person, one of our kind | |
+| \**hwema* | brief one, a short-lived person | Also the pronoun \**hwen* |
+| \**ârnel* | monarch | |
+| \**sîthe* | guest | |
+| \**dôma* | head | |
+| \**ilin* | eye | |
+| \**lyuva* | ear | Lamhankhē ears are long and narrow |
+| \**mûn* | mouth | |
+| \**lethi* | tongue | |
+| \**halva* | hand | |
+| \**rudh* | foot | |
+| \**velm* | bone | |
+| \**êru* | blood | |
+| \**hwîn* | heart | |
+| \**yêva* | breath, life | |
+| \**liva* | hair | |
+| \**ilm* | tree | |
+| \**ilmar* | forest | "many trees" |
+| \**dêrva* | oak | |
+| \**hwirl* | birch | |
+| \**thôn* | pine | |
+| \**nyelm* | spruce | |
+| \**ulmen* | lime tree | |
+| \**vêna* | hazel | |
+| \**nyûla* | berry | |
+| \**fôlma* | mushroom | |
+| \**hîvle* | honey | |
+| \**ewa* | water | |
+| \**lûrna* | lake | |
+| \**hôlma* | island | The Lake Courts' palaces stood on them |
+| \**wîla* | reed | |
+| \**ruvar* | river | |
+| \**nyêva* | spring | |
+| \**dhorm* | stone | |
+| \**thêl* | ice | |
+| \**fîn* | snow | |
+| \**sêlva* | frost | |
+| \**dhûla* | winter | |
+| \**yêle* | summer | |
+| \**Hêlwe* | sun | |
+| \**Lômi* | the great moon; a month | |
+| \**Fîlo* | the small moon | "the quick one" |
+| \**wêlar* | sky | |
+| \**hwelma* | cloud | |
+| \**thûr* | wind | |
+| \**êva* | day | |
+| \**nyûme* | night | |
+| \**ôlwe* | year | |
+| \**rîvel* | deer | |
+| \**dhûrva* | elk | |
+| \**gurm* | boar | |
+| \**ôrva* | bear | |
+| \**hwalm* | wolf | |
+| \**sîrle* | lynx | |
+| \**lôva* | beaver | |
+| \**yalm* | fish | |
+| \**ilwe* | swan | |
+| \**vêrel* | heron | |
+| \**hûlu* | owl | |
+| \**vêlo* | bow | |
+| \**thîl* | arrow | |
+| \**rêna* | net | |
+| \**lûva* | dugout boat | |
+| \**ruthe* | fire | |
+| \**ir-* | be | |
+| \**thir-* | go | |
+| \**wil-* | come | |
+| \**vith-* | see | |
+| \**nyirm-* | hear | |
+| \**virn-* | know | |
+| \**yirm-* | remember | |
+| \**hwil-* | speak | |
+| \**miln-* | sing | |
+| \**ril-* | give | |
+| \**lirv-* | take | |
+| \**thirv-* | make | |
+| \**yim-* | eat | |
+| \**wilm-* | drink | |
+| \**fil-* | sleep | |
+| \**sirl-* | live | |
+| \**nyir-* | die, "pass beyond" | |
+| \**dirn-* | hunt | |
+| \**liv-* | gather | |
+
+### The learned register
+
+The Lake Courts kept, beside the household language, a learned register used for law, ritual, astronomy and the archives. Its core was a body of words from the pre-Gnosiclysm learned language, kept almost unchanged because the Lamhankhē's long lives slowed their change, and because the courts recited and copied them. The register was not inherited the way the family's own words were. It was learned, like Latin in medieval Europe or Sanskrit in South Asia, and the family's speakers called it \**Hwâlvê*, "the speech beyond memory", a noun from the lengthened grade of \**hwil-* (speak).
+
+The register's words keep sounds the household language does not have: the uvular *q*, the fricative *x* (as in Scottish *loch*), the affricate *ts*, and stops at the end of a word. Household speech softened them, so many words have a learned and a household form:
+
+| Learned form | Meaning | Household form | Compare |
+|---|---|---|---|
+| *xâr* | god | \**hâr* | Family 1 \**xāro*; Retachiw *har* |
+| *sîm* | law | \**sîm* | Family 1 \**sīm*; Retachiw *shim* |
+| *dôs* | star | \**dôs* | Family 1 \**dōs*; Retachiw *dos* |
+| *tsûq* | count, reckon | \**sûga* | Family 1 \**tsūq*; Retachiw *tsukh* |
+| *kîqu* | the learned art, magic | \**kîgu* | Retachiw *chikhu* |
+| *qêlan* | archive, a record kept | \**gêlan* | Family 7 \**qelan* |
+| *ârum* | a reign; an age | \**ârum* | Family 7 \**arum* |
+
+These are the words that reached Family 1, the Berkapkhē, the [[alawankhe]] and, much later, the ancestors of the Retachiw speakers, whose scholars long took them for evidence of descent from the ancient learned language.
+
+### In the daughters
+
+- **Branch 22.1** (about 13 million speakers, around the homeland at 49°N 25°E, in broadleaf and northern forest) is the heartland of the Lake Courts. It has changed so little that its formal speech differs from the proto-language mainly in vocabulary. It keeps all four tense grades and all five second-person forms.
+- **Branch 22.2** (about 6.5 million, around 45°N 69°E) lives among the speakers of [[langfam-428n-0576e|Family 7]] and under the old Retachiw lake country. It added a fifth tense: a lengthened grade with the Family 7 written suffix, "beyond memory, but written", which ranks above legend in its courts.
+- **Branch 22.5** (about 1 million, around 65°N 22°E, in tundra and northern forest, partly herding) lives in thin, poor land, where Lamhankhē age faster and die younger. Its tense system has been rescaled: the "elder's life" now covers little more than a human grandparent's memory, and its speakers are mocked in the south for calling recent things ancient.
+- **Branch 22.3** (about 1.9 million, on the coasts around 40°N 35°E) is the only seagoing branch, and borrowed its sea vocabulary from its human neighbours.
+- **Branch 22.9** (about 21,000, in high mountain forest at 1,700 m around 47°N 32°E) belongs to scholars' retreats in the high valleys. It keeps the learned register more fully than any other branch and still recites archive texts in it.

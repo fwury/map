@@ -312,7 +312,7 @@ The vocabulary is that of a coastal people who lived as much in the water as on 
 - \**tsumitsumi*, the glassy clearness of water at slack;
 - \**tsikitsiki*, the silver of the small moon on night water.
 
-**Loans.** From the inland farmers came \**pakule* (grain) and \**simoka* (clay pot). The source forms in the farmers' own language have not been reconstructed.
+**Loans.** From the inland farmers came \**pakule* (grain) and \**simoka* (clay pot). They come from Family 18's \**pakúr* and \**hmóka*: the *r* became *l* and gained a final vowel, and the voiceless *hm* was heard as *s* plus *m*, split by a vowel.
 
 **Words lent to Family 3.** When the farmers of Family 3 reached the coast, about 3,900 years ago, they took their sea words from the Nahkhē. Family 3 allowed closed syllables, so it dropped the final vowels, and it heard the Nahkhē sounds through its own:
 - \**tahlusu* (sea) became Family 3 \**tałus*, with *hl* heard as *ł*;

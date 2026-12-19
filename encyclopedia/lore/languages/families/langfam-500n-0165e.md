@@ -38,3 +38,239 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (75 % of its borders), [[langfam-448n-0251e|Family 11 (Berkapkhē)]] (25 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic of languages that covered Ēkudō before the great farming families spread, and its proto-language is at least 9,000 years old. Its five branches all lie within one forest, but they have had a very long time to drift apart, and the reconstruction is thinner and less certain than for younger families. Uncertain forms are marked "(?)". Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 50°N 17°E |
+| Homeland | one great old broadleaf forest held by a power; forest tending and gathering, without clearing |
+| Typology | agglutinative and suffixing; ergative–absolutive; subject–object–verb; case suffixes |
+| Signature | the attention mood: every clause marks whether the forest's power is attending; a pronoun for the power as listener |
+| Neighbours then | the [[lamhankhe]], in an older form of their speech; the ancestors of the [[berkapkhe]], before [[langfam-448n-0251e|Family 11]]; human farmers of the older mosaic, among them the ancestors of [[langfam-461n-0234e|Family 1]] |
+
+### Sounds
+
+**Consonants.** About 19. The family's best-known sounds are the **labial-velar stops** *kp* and *gb*, made with the lips and the back of the tongue closing at the same moment and opening together. They are single sounds, not clusters. On Earth they are found mainly in West and Central Africa; in the northwest of Ēkudō only this family has them.
+
+| | Labial | Alveolar | Palatal | Velar | Labial-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | | \**k*, \**g* | \**kp*, \**gb* | |
+| Nasal | \**m* | \**n* | \**ny* | \**ng* | | |
+| Fricative | | \**s* | \**hy* | | \**hw* | \**h* |
+| Lateral | | \**l* | | | | |
+| Glide | | | \**y* | | \**w* | |
+
+*ng* is the sound of English *sing*, *hy* that of German *ich*, and *hw* a breathy *w*. Soft sounds dominate: *w*, *y*, *h* and the nasals are the commonest consonants, and the language is spoken quietly.
+
+**Vowels.** Five, *a e i o u*, each short or long. Long vowels are written double: *aa*, *ee*, *ii*, *oo*, *uu*.
+
+**Syllables and stress.** Syllables are open (CV or CVV), except that a nasal may close a syllable before a consonant made in the same place (\**hwende*, \**dimbo*). There are no other clusters. Stress falls on the first syllable.
+
+### Nouns
+
+The family is ergative: the doer of a transitive act takes the **ergative** case, while the subject of an intransitive verb and the object of a transitive one share the plain **absolutive**.
+
+| Case | Ending | Example |
+|---|---|---|
+| Absolutive | – | \**dalo* deer |
+| Ergative | \**-kpe* | \**hoomakpe* the man (as doer) |
+| Genitive | \**-ni* | \**wuhani* of the forest |
+| Dative | \**-wa* | \**binawa* to the child |
+| Locative | \**-ho* | \**temiho* at the tree |
+| Instrumental | \**-gbo* | \**tongogbo* with an axe |
+| Comitative | \**-yu* | \**otayu* with father |
+
+A plural \**-ma* is used for people and animals, and only when the number matters.
+
+### Verbs
+
+The verb comes last, and it ends the sentence with the most important thing the listener needs to know: whether the forest's power heard it. It is built as root, then aspect, then agreement, then attention:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Aspect | imperfective \**-na*; perfective \**-to*; habitual \**-se* |
+| Agreement (with the absolutive) | 1sg \**-mi*, 1pl \**-mii*, 2sg \**-wo*, 2pl \**-woo*, 3sg none, 3pl \**-ye* |
+| Attention | attended \**-he*; unattended \**-ko*; addressed \**-hwa* |
+
+**The attention mood.** The Alawankhē are bound to the power of their forest, and they feel its attention directly, as a person feels being looked at. The power draws on that attention and sustains them. The grammar makes the feeling obligatory: every finished clause ends in one of three attention suffixes.
+
+| Suffix | Name | Meaning |
+|---|---|---|
+| \**-he* | attended | said in the power's hearing: it is attending here, now |
+| \**-ko* | unattended | said while its attention is elsewhere |
+| \**-hwa* | addressed | said to the power itself |
+
+The attention mood is not an evidential. It does not say how the speaker knows the content of the sentence; it says who is listening to it. Because the Alawankhē feel the attention without effort, a wrong attention suffix is not a lie about the world but an obvious mistake, like speaking of night at noon. Children learn the suffixes before they learn to count.
+
+The academies' thaumaturgists describe the Alawankhē as weakly coupled to their forest's persisted power. The Alawankhē themselves speak only of being heard.
+
+Negation is the particle \**ma* before the verb.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**nge* | \**ngee* |
+| 2nd | \**wo* | \**woo* |
+| 3rd | \**ya* | \**yaa* |
+| The power, as listener | \**hwii* | – |
+
+\**Hwii* is used for the forest's power whenever it is attending. It replaces both the second and the third person: while the power listens, speakers may not speak of it as "it" or by name, since it is present, just as one does not talk about a person in the third person in front of them. Only in unattended clauses is the power named, and then indirectly, as \**Wuhaa* "the Forest", the word for forest with its vowel lengthened. The plain \**wuha* is any wood.
+
+\**Hwii*, the addressed suffix \**-hwa* and the verb \**hwaa-* (hear, attend) share an old root \**hw-*, which the family associates with breath and listening.
+
+### Numbers
+
+The family counts in fives, on the hand: \**woho* means both "hand" and "five".
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**kpo* | 2 \**yee* | 3 \**hoti* | 4 \**gbana* | 5 \**woho* "hand" |
+
+Six to nine are "hand one" to "hand four" (\**woho kpo* … \**woho gbana*). Ten is "two hands" (\**yee woho*), twenty "four hands". Twenty-five, five fives, is \**dooma* "a heap" (?), and 125 may have been \**hyaala* (?). Larger numbers were rarely needed.
+
+### Kinship and colour
+
+**Kinship.** The terms are of the Eskimo kind, as in English: parents, children and siblings have their own terms, and other relatives are grouped by type, with one word for all uncles, one for all aunts and one for all cousins.
+
+| Term | Relative |
+|---|---|
+| \**ota*, \**yeha* | father, mother |
+| \**kpemo*, \**kpeya* | brother, sister |
+| \**bina* | child |
+| \**dowa* | uncle, either side |
+| \**ngadi* | aunt, either side |
+| \**hwoni* | cousin |
+| \**nuuma* | grandparent |
+| \**yoma* | spouse |
+
+**Colour.** About nine basic terms, and six of them are greens. Light and dark are \**pele* and \**duma*, and red is \**teni*. The greens are:
+
+| Term | Green |
+|---|---|
+| \**yuu* | new-leaf green, the pale green of spring |
+| \**gbowo* | full-leaf green of summer |
+| \**hwende* | deep shade green; also dark blue |
+| \**loni* | moss green |
+| \**sowa* | grey-green of lichen and old bark |
+| \**kpelu* | turning green, yellow-green; also yellow |
+
+Alawankhē skin takes on the colour of their forest's leaves, and the greens were also used of people. An Alawankhē long away from the forest, whose colour had faded, was called \**sowa*, "gone grey-green".
+
+### Word order
+
+Subject, object, verb, with the attention suffix always last. Possessors and adjectives come before the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ngekpe huubama beletoyehe.* | I-ERG nut-PL gather-PFV-3PL-ATT | I gathered the nuts (said in its hearing). |
+| \**Bina ngoyonako.* | child sleep-IPFV-UNATT | The child is sleeping (said while its attention is elsewhere). |
+| \**Ngeekpe hwii gbeyanahwa.* | we-ERG POWER thank-IPFV-ADDR | We thank you (said to the forest's power). |
+| \**Hwiikpe dalo kpeenahe.* | POWER-ERG deer see-IPFV-ATT | It, who listens, sees the deer. |
+| \**Wuhaakpe dalo kpeenako.* | Forest-ERG deer see-IPFV-UNATT | The Forest sees the deer (said while it is not attending). |
+| \**Hoomakpe dulu yaawatohe.* | man-ERG oak ask.to.lie.down-PFV-ATT | The man felled the oak (said in its hearing, with the polite verb). |
+
+### Speech and use
+
+- **What may be said in its hearing.** In attended clauses, words for harm to the forest are replaced by polite ones. A tree is not cut but "asked to lie down" (\**yaawa-*, not \**kpasa-*); fire is "the bright guest" (\**pele gbali*, not \**kaaso*); an axe is "the asking tool" (\**yaagbo*, not \**tongo*). Speaking of leaving the forest, or of a forest's death, was avoided altogether.
+- **Saving things for later.** Complaints, grief and quarrels were put off until the attention had moved elsewhere. A speaker who felt it arrive in the middle of a quarrel stopped, sometimes in mid-word, and finished the sentence in the attended register or not at all.
+- **No lies in its hearing.** To lie in an attended clause was the worst offence in speech, believed to make the power turn its attention away. Disputes were therefore settled where and when it was felt to attend, and an attended statement was trusted.
+- **Speaking to it.** The addressed mood was used for thanks before gathering and for asking leave before taking wood, honey or game. In a group, the eldest spoke for all.
+- **Greeting.** The usual greeting asks whether the power is listening to the other: \**Hwiikpe wo hwaanawohe?* "Does it hear you?" The answer, \**Hwaanamihe* "It hears me", also means "I am well".
+- **Strangers.** Other peoples cannot feel the attention. Alawankhē guides warn travellers with a single word, \**Hwaanahe* "it is listening", and travellers learned to fall silent when they heard it.
+
+### Vocabulary
+
+The vocabulary is that of a people who tend an old broadleaf forest and live from it without clearing it: oak, beech, lime and hazel, nuts, mushrooms and honey, deer and boar. There are no inherited words for fields, ploughs or grain.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hwiima* | Alawankhē, "those of the listener" (?) | Their own name for themselves |
+| \**yawa* | person | |
+| \**hooma* | man | |
+| \**wuli* | woman | |
+| \**gbali* | guest, stranger | |
+| \**kuu* | head | |
+| \**nyini* | eye | |
+| \**toho* | ear | |
+| \**woho* | hand; five | |
+| \**taga* | foot | |
+| \**kpanu* | skin | |
+| \**hyele* | blood | |
+| \**gboni* | heart | |
+| \**kuge* | bone | |
+| \**yoyo* | hair | |
+| \**wuha* | forest | \**Wuhaa*, the Forest, the power |
+| \**temi* | tree | |
+| \**dulu* | oak | |
+| \**kpaka* | beech | |
+| \**hulo* | lime tree | |
+| \**nyoyo* | hazel | |
+| \**huuba* | nut | |
+| \**be* | seed | \**dulube* acorn, "oak seed" |
+| \**pumu* | mushroom | |
+| \**lono* | moss | Compare \**loni*, moss green |
+| \**hwaya* | fern | |
+| \**pewe* | leaf | |
+| \**gbudu* | root | |
+| \**kpoto* | bark | |
+| \**yuma* | honey | |
+| \**dalo* | deer | |
+| \**gboko* | boar | |
+| \**ngulu* | bear | |
+| \**wanya* | wolf | |
+| \**huhu* | owl | Imitative |
+| \**kpokpo* | woodpecker | Imitative |
+| \**yeli* | stream | |
+| \**hweeye* | spring | |
+| \**dona* | pool | |
+| \**saa* | rain | |
+| \**pupe* | snow | (?) |
+| \**hyisi* | frost | |
+| \**wele* | sun | |
+| \**Nyaama* | the great moon; a month | |
+| \**Kpiki* | the small moon | "the quick one" (?) |
+| \**yoo* | day | |
+| \**dugu* | night | |
+| \**hwanu* | year | |
+| \**taku* | stone | |
+| \**nyoko* | earth | |
+| \**kaaso* | fire | Unattended only; attended \**pele gbali* |
+| \**hwolo* | smoke | |
+| \**tongo* | axe | Unattended only; attended \**yaagbo* |
+| \**tee-* | go | |
+| \**noo-* | come | |
+| \**kpee-* | see | |
+| \**hwaa-* | hear; attend | |
+| \**nyumo-* | feel (the power's attention) | |
+| \**sina-* | say | |
+| \**dii-* | eat | |
+| \**nyo-* | drink | |
+| \**bo-* | take | |
+| \**bele-* | gather | |
+| \**gbaha-* | tend | |
+| \**suku-* | plant | |
+| \**ngoyo-* | sleep | |
+| \**hwele-* | live | |
+| \**gbu-* | die | |
+| \**lolo-* | heal | |
+| \**kpasa-* | cut | Unattended only |
+| \**yaawa-* | ask to lie down; fell | The attended verb for cutting |
+| \**hyoo-* | burn | Unattended only |
+| \**gbeya-* | thank | |
+| \**dimbo-* | hide | |
+
+**Loans from the Lake Courts (?).** A few words seem to come from the learned register of the [[lamhankhe]] Lake Courts, adapted to open syllables: \**haari* (a god of other peoples; Lake Court *xâr*), \**siimu* (treaty, agreement with outsiders; *sîm*), \**doosi* (star; *dôs*). They are found in only some branches, so they may be later. The Alawankhē did not use \**haari* for their own forest's power, which was never a god to them.
+
+### In the daughters
+
+- **Branch 42.1** (about 1.3 million speakers, in the heart of the forest around 50°N 17°E) keeps the three attention suffixes, the labial-velar stops and the six greens.
+- **Branch 42.2** (about 1 million, around 47°N 19°E) lives on the forest's edge facing the farmland of [[langfam-461n-0234e|Family 1]]. It merged the addressed suffix into the attended one, turned *kp* and *gb* into *p* and *b*, and borrowed Family 1 words for fields and grain.
+- **Branch 42.4** (about 500,000, around 48°N 22°E) borders the Berkapkhē. It treats any promise made in the attended mood as binding, much as the Berkapkhē treat their binding mood, and it keeps ejectives in its Berkapkhē loanwords.
+- **Branches 42.3 and 42.5** (about 800,000 and 380,000, around 51°N 20°E and 50°N 23°E) added a fourth attention suffix for the power's attention arriving or leaving, and divided the greens further, to eight.

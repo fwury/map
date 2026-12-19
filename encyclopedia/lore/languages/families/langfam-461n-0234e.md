@@ -329,7 +329,7 @@ Nouns are cited in their usual gender; the gender vowel can be changed as descri
 | \**dōs* | star | *dos* |
 | \**tsūq* | count, reckon | *tsukh* |
 
-**Loans from the Berkapkhē.** \**qaxt* (oath) and a few words for horn and contract came from the [[berkapkhe]], whose language has a mood for binding oaths. They lost their ejectives in the borrowing.
+**Loans from the Berkapkhē.** \**qaxt* (oath) and a few words for horn and contract came from the [[berkapkhe]], whose language has a mood for binding oaths. They lost their ejectives in the borrowing. In the other direction, the Berkapkhē took words for grain farming from this family, among them its words for grain, forebear, ox, plough and village.
 
 ### In the daughters
 
