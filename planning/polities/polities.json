@@ -3,7 +3,7 @@
   "code": 1,
   "tier": "great",
   "structure": "empire",
-  "government": "rule by lot with a magocratic council",
+  "government": "hereditary monarchy with a merchants' chamber",
   "population": 95668636,
   "area_km2": 3265451,
   "where": "northeast Ēkudō",
@@ -60,8 +60,8 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 5 (law-keeping community, northeast Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -78,9 +78,9 @@
    "silk",
    "furs"
   ],
-  "founded_years_ago": 450,
+  "founded_years_ago": 780,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
@@ -95,7 +95,7 @@
    ],
    "vassals_and_tributaries": [
     24,
-    107,
+    108,
     115,
     96
    ]
@@ -107,7 +107,7 @@
   "code": 2,
   "tier": "great",
   "structure": "empire",
-  "government": "hereditary monarchy with a merchants' chamber",
+  "government": "hereditary monarchy",
   "population": 77380154,
   "area_km2": 4660589,
   "where": "north Ēkudō",
@@ -191,19 +191,20 @@
     0.015
    ]
   ],
-  "special": "guest-right so strict that enemies may visit in safety",
-  "special_key": "guest-right",
+  "special": "a plague once emptied it, and its laws of quarantine are famous",
+  "special_key": "plague-memory",
   "known_for": [
    "silk",
    "horses"
   ],
-  "founded_years_ago": 780,
+  "founded_years_ago": 550,
   "claims_empires": [
-   7
+   6
   ],
   "relations": {
    "neighbours": [
-    73
+    73,
+    146
    ],
    "vassals_and_tributaries": [
     73
@@ -215,8 +216,8 @@
  {
   "code": 3,
   "tier": "great",
-  "structure": "empire",
-  "government": "hereditary monarchy",
+  "structure": "maritime empire",
+  "government": "merchant republic",
   "population": 69295787,
   "area_km2": 4004458,
   "where": "south Ēkudō",
@@ -288,41 +289,41 @@
     0.992
    ]
   ],
-  "special": "a plague once emptied it, and its laws of quarantine are famous",
-  "special_key": "plague-memory",
+  "special": "every citizen must learn a craft, its rulers included",
+  "special_key": "craft-rulers",
   "known_for": [
    "wool",
    "wine and oil"
   ],
-  "founded_years_ago": 550,
+  "founded_years_ago": 360,
   "claims_empires": [
-   1
+   7
   ],
   "relations": {
    "neighbours": [
     64,
     13,
     74,
-    127,
+    129,
     75,
-    145,
-    146
+    156
    ],
    "vassals_and_tributaries": [
-    75,
     74,
-    64
+    129,
+    64,
+    103
    ],
    "rival": 13
   },
-  "label": "Polity 3 (empire, south Ēkudō)",
+  "label": "Polity 3 (maritime empire, south Ēkudō)",
   "id": "polity-314s-0988e"
  },
  {
   "code": 4,
   "tier": "great",
   "structure": "empire",
-  "government": "council of elders",
+  "government": "memory council",
   "population": 61550351,
   "area_km2": 2630860,
   "where": "east Selidō",
@@ -365,29 +366,26 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": "Tradition 18 (memory school, east Selidō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.986
    ]
   ],
-  "special": "has no written law, and a famous memory of judgements",
-  "special_key": "no-written-law",
+  "special": "its rulers must belong to a different faith from the majority, by law",
+  "special_key": "mixed-faith",
   "known_for": [
    "timber",
    "grain"
   ],
-  "founded_years_ago": 360,
+  "founded_years_ago": 560,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     23,
-    101
-   ],
-   "vassals_and_tributaries": [
-    101
+    102
    ]
   },
   "label": "Polity 4 (empire, east Selidō)",
@@ -397,7 +395,7 @@
   "code": 5,
   "tier": "great",
   "structure": "empire",
-  "government": "rotating crown",
+  "government": "rotating crown with a council of the dead",
   "population": 53187634,
   "area_km2": 2778096,
   "where": "southeast Ēkudō",
@@ -447,8 +445,8 @@
   "majority_language": "Family 4 (southeast Ēkudō steppe herders)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 16 (mourning cult of a fallen god, southeast Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -463,24 +461,21 @@
     0.037
    ]
   ],
-  "special": "its rulers must belong to a different faith from the majority, by law",
-  "special_key": "mixed-faith",
+  "special": "settles disputes between its towns by annual games",
+  "special_key": "games",
   "known_for": [
    "furs",
    "timber"
   ],
-  "founded_years_ago": 560,
-  "claims_empires": [
-   6
-  ],
+  "founded_years_ago": 810,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
-    128,
-    108
+    130,
+    109
    ],
    "vassals_and_tributaries": [
-    108,
-    128
+    109
    ]
   },
   "label": "Polity 5 (empire, southeast Ēkudō)",
@@ -490,7 +485,7 @@
   "code": 6,
   "tier": "great",
   "structure": "great kingdom",
-  "government": "rotating crown with a merchants' chamber",
+  "government": "theocracy",
   "population": 51358946,
   "area_km2": 1984478,
   "where": "west Bēsadō",
@@ -544,25 +539,22 @@
    "ivory",
    "rice"
   ],
-  "founded_years_ago": 810,
+  "founded_years_ago": 440,
   "claims_empires": [
-   5
+   4
   ],
   "relations": {
    "neighbours": [
     43,
-    121,
+    122,
     33,
     50,
-    131,
+    133,
     40
    ],
    "vassals_and_tributaries": [
-    50,
-    33,
-    43,
-    121,
-    131
+    122,
+    133
    ]
   },
   "label": "Polity 6 (great kingdom, west Bēsadō)",
@@ -571,8 +563,8 @@
  {
   "code": 7,
   "tier": "great",
-  "structure": "empire",
-  "government": "council of elders",
+  "structure": "maritime empire",
+  "government": "military state with an oracle's veto",
   "population": 49985958,
   "area_km2": 2746213,
   "where": "northwest Ēkudō",
@@ -640,36 +632,34 @@
    "wine and oil",
    "wool"
   ],
-  "founded_years_ago": 440,
-  "claims_empires": [
-   2
-  ],
+  "founded_years_ago": 260,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     92,
     86,
-    139,
-    122
+    143,
+    123
    ],
    "vassals_and_tributaries": [
-    122,
     86,
     92,
-    139
+    143,
+    65
    ]
   },
-  "label": "Polity 7 (empire, northwest Ēkudō)",
+  "label": "Polity 7 (maritime empire, northwest Ēkudō)",
   "id": "polity-426n-0571e"
  },
  {
   "code": 8,
   "tier": "great",
   "structure": "empire",
-  "government": "temple state with a council of the dead",
+  "government": "hereditary monarchy with a magocratic council",
   "population": 37055714,
   "area_km2": 1778062,
   "where": "southeast Ēkudō",
-  "capital_kind": "twin capitals",
+  "capital_kind": "capital",
   "central_cities": [
    {
     "lat": -9.5659,
@@ -719,13 +709,18 @@
    "feathers and hides",
    "ivory"
   ],
-  "founded_years_ago": 530,
-  "claims_empires": [],
+  "founded_years_ago": 90,
+  "claims_empires": [
+   2
+  ],
   "relations": {
    "neighbours": [
     20,
     37,
-    117
+    118
+   ],
+   "vassals_and_tributaries": [
+    118
    ],
    "rival": 20
   },
@@ -736,7 +731,7 @@
   "code": 9,
   "tier": "great",
   "structure": "Gulikhē hold",
-  "government": "council of elders with an oracle's veto",
+  "government": "aristocracy",
   "population": 36991708,
   "area_km2": 2018120,
   "where": "south Ēkudō",
@@ -801,7 +796,7 @@
    "feathers and hides",
    "spices"
   ],
-  "founded_years_ago": 90,
+  "founded_years_ago": 270,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -816,7 +811,7 @@
   "code": 10,
   "tier": "great",
   "structure": "great kingdom",
-  "government": "military state",
+  "government": "merchant republic with a citizens' assembly",
   "population": 36687204,
   "area_km2": 1723725,
   "where": "northeast Ēkudō",
@@ -861,14 +856,16 @@
     0.013
    ]
   ],
-  "special": "settles disputes between its towns by annual games",
-  "special_key": "games",
+  "special": "its rulers are chosen among the young and retire at thirty",
+  "special_key": "youth-rule",
   "known_for": [
    "timber",
    "grain"
   ],
-  "founded_years_ago": 270,
-  "claims_empires": [],
+  "founded_years_ago": 110,
+  "claims_empires": [
+   1
+  ],
   "relations": {
    "neighbours": [
     90,
@@ -883,7 +880,7 @@
   "code": 11,
   "tier": "great",
   "structure": "empire",
-  "government": "merchant republic with a magocratic council",
+  "government": "guild state",
   "population": 35742296,
   "area_km2": 1447026,
   "where": "southwest Ēkudō",
@@ -924,22 +921,22 @@
     0.025
    ]
   ],
-  "special": "a library state whose wealth is copying fees",
-  "special_key": "library",
+  "special": "two official languages for two halves of its people, with translators as a ruling caste",
+  "special_key": "two-languages",
   "known_for": [
    "dyes",
    "rice"
   ],
-  "founded_years_ago": 800,
+  "founded_years_ago": 880,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     113,
-    144
+    99,
+    158
    ],
    "vassals_and_tributaries": [
-    113,
-    144
+    113
    ]
   },
   "label": "Polity 11 (empire, southwest Ēkudō)",
@@ -949,7 +946,7 @@
   "code": 12,
   "tier": "great",
   "structure": "great kingdom",
-  "government": "aristocracy",
+  "government": "oligarchy of great houses",
   "population": 31495568,
   "area_km2": 1787266,
   "where": "west Bēsadō",
@@ -985,8 +982,8 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -1011,16 +1008,13 @@
    "fine woods",
    "rice"
   ],
-  "founded_years_ago": 880,
+  "founded_years_ago": 140,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     40,
     25,
-    111
-   ],
-   "vassals_and_tributaries": [
-    111
+    112
    ],
    "rival": 25
   },
@@ -1030,8 +1024,8 @@
  {
   "code": 13,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "theocracy",
+  "structure": "temple realm",
+  "government": "magocracy",
   "population": 29094004,
   "area_km2": 1131816,
   "where": "southwest Ēkudō",
@@ -1060,24 +1054,22 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 3 (rebirth lineages, southwest Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.991
    ]
   ],
-  "special": "taxes are paid in attention: days at the state's festivals",
-  "special_key": "attention-tax",
+  "special": "hosts pilgrims of every faith, and lives by their gifts",
+  "special_key": "pilgrim-hosts",
   "known_for": [
    "wool",
    "grain"
   ],
-  "founded_years_ago": 770,
-  "claims_empires": [
-   1
-  ],
+  "founded_years_ago": 500,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     3,
@@ -1087,14 +1079,14 @@
    ],
    "rival": 3
   },
-  "label": "Polity 13 (kingdom, southwest Ēkudō)",
+  "label": "Polity 13 (temple realm, southwest Ēkudō)",
   "id": "polity-380s-0838e"
  },
  {
   "code": 14,
   "tier": "mid",
   "structure": "Berkapkhē hold",
-  "government": "hereditary monarchy with a council of the dead",
+  "government": "memory council with a merchants' chamber",
   "population": 24645983,
   "area_km2": 836893,
   "where": "northwest Ēkudō",
@@ -1128,13 +1120,13 @@
     0.017
    ]
   ],
-  "special": "rides war-beasts that no neighbour has tamed",
-  "special_key": "beasts",
+  "special": "its rulers are astronomers, and its great observatory sets the calendar of its neighbours",
+  "special_key": "observatory",
   "known_for": [
    "incense and resins",
    "wine and oil"
   ],
-  "founded_years_ago": 380,
+  "founded_years_ago": 280,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -1150,8 +1142,8 @@
  {
   "code": 15,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "memory council with a council of the dead",
+  "structure": "federation of peoples",
+  "government": "aristocracy",
   "population": 24209285,
   "area_km2": 1189879,
   "where": "central Selidō",
@@ -1185,16 +1177,14 @@
     0.142
    ]
   ],
-  "special": "fights ritual wars with its neighbours by agreed rules, in a set season",
-  "special_key": "ritual-war",
+  "special": "its guild masters sit as its parliament",
+  "special_key": "guild-council",
   "known_for": [
    "incense and resins",
    "wool"
   ],
-  "founded_years_ago": 580,
-  "claims_empires": [
-   0
-  ],
+  "founded_years_ago": 130,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     53,
@@ -1202,14 +1192,14 @@
    ],
    "rival": 45
   },
-  "label": "Polity 15 (feudal kingdom, central Selidō)",
+  "label": "Polity 15 (federation of peoples, central Selidō)",
   "id": "polity-452s-1312w"
  },
  {
   "code": 16,
   "tier": "great",
   "structure": "great kingdom",
-  "government": "aristocracy",
+  "government": "council of elders",
   "population": 23114353,
   "area_km2": 808507,
   "where": "central Nuzudō",
@@ -1239,22 +1229,22 @@
     0.991
    ]
   ],
-  "special": "its guild masters sit as its parliament",
-  "special_key": "guild-council",
+  "special": "its officials wear masks in office, and are known only by the office",
+  "special_key": "masks-office",
   "known_for": [
    "silk",
    "timber"
   ],
-  "founded_years_ago": 130,
+  "founded_years_ago": 650,
   "claims_empires": [],
   "relations": {
    "neighbours": [
-    99,
-    141
+    100,
+    149
    ],
    "vassals_and_tributaries": [
-    99,
-    141
+    100,
+    149
    ]
   },
   "label": "Polity 16 (great kingdom, central Nuzudō)",
@@ -1264,7 +1254,7 @@
   "code": 17,
   "tier": "mid",
   "structure": "Berkapkhē hold",
-  "government": "pact of founding houses",
+  "government": "hereditary monarchy",
   "population": 22748894,
   "area_km2": 717959,
   "where": "northwest Ēkudō",
@@ -1294,13 +1284,13 @@
     1.0
    ]
   ],
-  "special": "only women may hold office",
-  "special_key": "women-rule",
+  "special": "builds roads for its neighbours in return for their tolls",
+  "special_key": "road-builders",
   "known_for": [
    "wine and oil",
    "timber"
   ],
-  "founded_years_ago": 650,
+  "founded_years_ago": 830,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -1318,7 +1308,7 @@
   "code": 18,
   "tier": "mid",
   "structure": "Berkapkhē hold",
-  "government": "memory council",
+  "government": "magocracy",
   "population": 22721502,
   "area_km2": 764530,
   "where": "northwest Ēkudō",
@@ -1356,19 +1346,19 @@
     0.012
    ]
   ],
-  "special": "builds roads for its neighbours in return for their tolls",
-  "special_key": "road-builders",
+  "special": "makes glass that no one else can make, and guards the secret by law",
+  "special_key": "glass",
   "known_for": [
    "silk",
    "timber"
   ],
-  "founded_years_ago": 830,
+  "founded_years_ago": 240,
   "claims_empires": [
-   4
+   0
   ],
   "relations": {
    "neighbours": [
-    122,
+    123,
     17
    ],
    "rival": 17
@@ -1409,8 +1399,8 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -1425,20 +1415,20 @@
     0.011
    ]
   ],
-  "special": "writes in a script that no neighbour can read",
-  "special_key": "letters",
+  "special": "hires its judges from a neighbouring state, so that none are local",
+  "special_key": "foreign-judges",
   "known_for": [
    "furs",
    "timber"
   ],
-  "founded_years_ago": 240,
+  "founded_years_ago": 660,
   "claims_empires": [
-   4
+   0
   ],
   "relations": {
    "neighbours": [
     17,
-    104,
+    105,
     42,
     27
    ],
@@ -1451,7 +1441,7 @@
   "code": 20,
   "tier": "mid",
   "structure": "Hittup hold",
-  "government": "pact of founding houses",
+  "government": "hereditary monarchy",
   "population": 19778239,
   "area_km2": 2041154,
   "where": "southeast Ēkudō",
@@ -1487,8 +1477,8 @@
   "majority_language": "Family 4 (southeast Ēkudō steppe herders)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Hittup ways (herd-lineage and sky powers)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -1503,13 +1493,13 @@
     0.046
    ]
   ],
-  "special": "hires its judges from a neighbouring state, so that none are local",
-  "special_key": "foreign-judges",
+  "special": "an oracle holds a veto, unreliable and known to be",
+  "special_key": "oracle-veto",
   "known_for": [
    "horses",
    "feathers and hides"
   ],
-  "founded_years_ago": 660,
+  "founded_years_ago": 460,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -1523,8 +1513,8 @@
  {
   "code": 21,
   "tier": "great",
-  "structure": "great kingdom",
-  "government": "theocracy",
+  "structure": "maritime empire",
+  "government": "hereditary monarchy",
   "population": 19296670,
   "area_km2": 575247,
   "where": "west Selidō",
@@ -1558,36 +1548,37 @@
     0.055
    ]
   ],
-  "special": "claims to continue a fallen empire, and keeps its ruined capital as a shrine",
-  "special_key": "successor",
+  "special": "its high council deliberates in silence, by written tablets",
+  "special_key": "vow-silence",
   "known_for": [
    "incense and resins",
    "timber"
   ],
-  "founded_years_ago": 460,
+  "founded_years_ago": 400,
   "claims_empires": [
-   0
+   5
   ],
   "relations": {
    "neighbours": [
     45,
-    102,
-    120
+    103,
+    121
    ],
    "vassals_and_tributaries": [
-    102,
-    120
+    121,
+    123,
+    144
    ],
    "rival": 45
   },
-  "label": "Polity 21 (great kingdom, west Selidō)",
+  "label": "Polity 21 (maritime empire, west Selidō)",
   "id": "polity-408s-1473w"
  },
  {
   "code": 22,
   "tier": "mid",
   "structure": "Alakapkhē hold",
-  "government": "council of elders",
+  "government": "council of elders with a merchants' chamber",
   "population": 19292806,
   "area_km2": 1262022,
   "where": "south Ēkudō",
@@ -1632,13 +1623,13 @@
     0.019
    ]
   ],
-  "special": "keeps granaries for seven years, and has not known famine in centuries",
-  "special_key": "famine-stores",
+  "special": "rings the hours from bell towers in every village, and the bells carry the law",
+  "special_key": "bells",
   "known_for": [
    "fine woods",
    "rice"
   ],
-  "founded_years_ago": 400,
+  "founded_years_ago": 380,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -1654,8 +1645,8 @@
  {
   "code": 23,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "hereditary monarchy",
+  "structure": "temple realm",
+  "government": "elective monarchy",
   "population": 18776601,
   "area_km2": 998578,
   "where": "east Selidō",
@@ -1685,28 +1676,28 @@
     0.992
    ]
   ],
-  "special": "a restored state, reborn after centuries under foreign rule",
-  "special_key": "restored",
+  "special": "a queen and a king rule in alternate years",
+  "special_key": "alternate",
   "known_for": [
    "silk",
    "timber"
   ],
-  "founded_years_ago": 160,
+  "founded_years_ago": 580,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     4,
-    101
+    102
    ]
   },
-  "label": "Polity 23 (feudal kingdom, east Selidō)",
+  "label": "Polity 23 (temple realm, east Selidō)",
   "id": "polity-478s-1077w"
  },
  {
   "code": 24,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "sacred monarchy",
+  "structure": "temple realm",
+  "government": "hereditary monarchy",
   "population": 18271618,
   "area_km2": 905966,
   "where": "northeast Ēkudō",
@@ -1740,15 +1731,15 @@
     0.035
    ]
   ],
-  "special": "its constitution is sung, not written, kept by a choir of law-singers",
-  "special_key": "sung-law",
+  "special": "has a chamber of the dead, consulted through mediums",
+  "special_key": "chamber-dead",
   "known_for": [
    "furs",
    "horses"
   ],
-  "founded_years_ago": 580,
+  "founded_years_ago": 600,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
@@ -1757,14 +1748,14 @@
    ],
    "vassal_of": 1
   },
-  "label": "Polity 24 (kingdom, northeast Ēkudō)",
+  "label": "Polity 24 (temple realm, northeast Ēkudō)",
   "id": "polity-533n-1554e"
  },
  {
   "code": 25,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "oligarchy of great houses with a merchants' chamber",
+  "structure": "federation of peoples",
+  "government": "diarchy with a council of the dead",
   "population": 18009617,
   "area_km2": 876485,
   "where": "west Bēsadō",
@@ -1808,7 +1799,7 @@
    "dyes",
    "rice"
   ],
-  "founded_years_ago": 260,
+  "founded_years_ago": 880,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -1817,14 +1808,14 @@
    ],
    "rival": 40
   },
-  "label": "Polity 25 (kingdom, west Bēsadō)",
+  "label": "Polity 25 (federation of peoples, west Bēsadō)",
   "id": "polity-041n-1004w"
  },
  {
   "code": 26,
   "tier": "great",
   "structure": "great kingdom",
-  "government": "sacred monarchy",
+  "government": "hereditary monarchy",
   "population": 17840436,
   "area_km2": 860631,
   "where": "east Ēkudō",
@@ -1858,16 +1849,18 @@
     0.08
    ]
   ],
-  "special": "duelling is the court of last appeal",
-  "special_key": "duel",
+  "special": "once a year its ruler serves the poorest at table",
+  "special_key": "servant-day",
   "known_for": [
    "spices",
    "fish"
   ],
-  "founded_years_ago": 250,
+  "founded_years_ago": 750,
   "claims_empires": [],
   "relations": {
-   "neighbours": []
+   "neighbours": [
+    164
+   ]
   },
   "label": "Polity 26 (great kingdom, east Ēkudō)",
   "id": "polity-208n-1460e"
@@ -1876,7 +1869,7 @@
   "code": 27,
   "tier": "great",
   "structure": "empire",
-  "government": "citizens' democracy",
+  "government": "aristocracy",
   "population": 16729647,
   "area_km2": 477556,
   "where": "northwest Ēkudō",
@@ -1918,15 +1911,15 @@
     0.04
    ]
   ],
-  "special": "a wall runs the length of its frontier, manned by every family in turn",
-  "special_key": "walls",
+  "special": "its ancestors' halls are the seats of government",
+  "special_key": "ancestor-halls",
   "known_for": [
    "wine and oil",
    "timber"
   ],
-  "founded_years_ago": 670,
+  "founded_years_ago": 890,
   "claims_empires": [
-   4
+   0
   ],
   "relations": {
    "neighbours": [
@@ -1944,7 +1937,7 @@
   "code": 28,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "military state",
+  "government": "hereditary monarchy",
   "population": 16172033,
   "area_km2": 1084029,
   "where": "southwest Ēkudō",
@@ -1981,13 +1974,13 @@
     0.992
    ]
   ],
-  "special": "its rulers are chosen among the young and retire at thirty",
-  "special_key": "youth-rule",
+  "special": "keeps a calendar unlike any neighbour's, which makes treaties hard",
+  "special_key": "calendar",
   "known_for": [
    "wool",
    "grain"
   ],
-  "founded_years_ago": 240,
+  "founded_years_ago": 160,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -2003,7 +1996,7 @@
   "code": 29,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "government": "sacred monarchy",
   "population": 14114505,
   "area_km2": 831108,
   "where": "northeast Ēkudō",
@@ -2041,14 +2034,16 @@
     0.016
    ]
   ],
-  "special": "a queen and a king rule in alternate years",
-  "special_key": "alternate",
+  "special": "a citizen's rank and history are tattooed, and the tattoo is the record",
+  "special_key": "tattoo-law",
   "known_for": [
    "furs",
    "timber"
   ],
-  "founded_years_ago": 710,
-  "claims_empires": [],
+  "founded_years_ago": 220,
+  "claims_empires": [
+   1
+  ],
   "relations": {
    "neighbours": [
     24
@@ -2061,7 +2056,7 @@
   "code": 30,
   "tier": "mid",
   "structure": "Hunkhē hold",
-  "government": "aristocracy",
+  "government": "council of elders",
   "population": 13997880,
   "area_km2": 1196776,
   "where": "central Bēsadō",
@@ -2083,8 +2078,8 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 44 (dream readers, central Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Hunkhē",
@@ -2099,13 +2094,13 @@
     0.058
    ]
   ],
-  "special": "once a year its ruler serves the poorest at table",
-  "special_key": "servant-day",
+  "special": "its rulers adopt their heirs from among orphans",
+  "special_key": "orphan-heirs",
   "known_for": [
    "dyes",
    "rice"
   ],
-  "founded_years_ago": 390,
+  "founded_years_ago": 640,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -2120,7 +2115,7 @@
   "code": 31,
   "tier": "mid",
   "structure": "feudal kingdom",
-  "government": "hereditary monarchy",
+  "government": "elective monarchy",
   "population": 13974279,
   "area_km2": 792334,
   "where": "south Bēsadō",
@@ -2142,26 +2137,26 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 3,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 29 (school of the clean death, central Selidō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.992
    ]
   ],
-  "special": "every citizen must learn a craft, its rulers included",
-  "special_key": "craft-rulers",
+  "special": "its coins are the trade currency of half a continent",
+  "special_key": "mint",
   "known_for": [
    "furs",
    "timber"
   ],
-  "founded_years_ago": 460,
+  "founded_years_ago": 350,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     59,
-    101
+    102
    ],
    "rival": 59
   },
@@ -2172,7 +2167,7 @@
   "code": 32,
   "tier": "mid",
   "structure": "Hunkhē hold",
-  "government": "aristocracy",
+  "government": "hereditary monarchy",
   "population": 13507770,
   "area_km2": 772290,
   "where": "east Bēsadō",
@@ -2210,19 +2205,19 @@
     0.102
    ]
   ],
-  "special": "no one under sixty may hold office",
-  "special_key": "elders-rule",
+  "special": "its officials are chosen by a poetry examination",
+  "special_key": "poets",
   "known_for": [
    "ivory",
    "spices"
   ],
-  "founded_years_ago": 110,
+  "founded_years_ago": 460,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     51,
     72,
-    126
+    128
    ],
    "rival": 51
   },
@@ -2233,7 +2228,7 @@
   "code": 33,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "sacred monarchy",
+  "government": "citizens' democracy",
   "population": 12757117,
   "area_km2": 777290,
   "where": "west Bēsadō",
@@ -2267,22 +2262,20 @@
     0.07
    ]
   ],
-  "special": "its rulers are chosen by lot from all citizens, once in a lifetime",
-  "special_key": "lot",
+  "special": "its tapestries record its laws, and a judge must be able to read the weave",
+  "special_key": "weavers",
   "known_for": [
    "ivory",
    "fine woods"
   ],
-  "founded_years_ago": 350,
-  "claims_empires": [
-   5
-  ],
+  "founded_years_ago": 170,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     40,
     6
    ],
-   "tributary_of": 6
+   "rival": 40
   },
   "label": "Polity 33 (kingdom, west Bēsadō)",
   "id": "polity-093n-1098w"
@@ -2291,11 +2284,11 @@
   "code": 34,
   "tier": "mid",
   "structure": "pastoral confederation",
-  "government": "military state",
+  "government": "council of elders",
   "population": 12559517,
   "area_km2": 1585181,
   "where": "southeast Bēsadō",
-  "capital_kind": "seasonal seat",
+  "capital_kind": "moving court",
   "central_cities": [
    {
     "lat": -38.9542,
@@ -2332,18 +2325,18 @@
     0.059
    ]
   ],
-  "special": "lives by hiring out its soldiers to its neighbours",
-  "special_key": "mercenaries",
+  "special": "by law the capital moves to a new city every generation",
+  "special_key": "moving-capital",
   "known_for": [
    "horses",
    "silk"
   ],
-  "founded_years_ago": 460,
+  "founded_years_ago": 570,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     116,
-    119,
+    120,
     49
    ],
    "rival": 49
@@ -2355,7 +2348,7 @@
   "code": 35,
   "tier": "mid",
   "structure": "Nahkhē hold",
-  "government": "magocracy",
+  "government": "hereditary monarchy",
   "population": 12548995,
   "area_km2": 619895,
   "where": "northeast Ēkudō",
@@ -2377,8 +2370,8 @@
   "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": "Tradition 13 (rebirth lineages, northeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Nahkhē",
@@ -2389,18 +2382,18 @@
     0.262
    ]
   ],
-  "special": "a citizen's rank and history are tattooed, and the tattoo is the record",
-  "special_key": "tattoo-law",
+  "special": "its capital is built among the bones of a giant beast",
+  "special_key": "dragon-bones",
   "known_for": [
    "fish",
    "timber"
   ],
-  "founded_years_ago": 360,
+  "founded_years_ago": 870,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     60,
-    125,
+    126,
     10
    ],
    "rival": 60
@@ -2412,7 +2405,7 @@
   "code": 36,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "government": "military state",
   "population": 11944591,
   "area_km2": 604511,
   "where": "southwest Ēkudō",
@@ -2434,24 +2427,22 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 3 (rebirth lineages, southwest Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.992
    ]
   ],
-  "special": "counts its dead in the census, and taxes their families for their upkeep",
-  "special_key": "census-dead",
+  "special": "fights ritual wars with its neighbours by agreed rules, in a set season",
+  "special_key": "ritual-war",
   "known_for": [
    "wine and oil",
    "wool"
   ],
-  "founded_years_ago": 140,
-  "claims_empires": [
-   1
-  ],
+  "founded_years_ago": 190,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     39,
@@ -2468,7 +2459,7 @@
   "code": 37,
   "tier": "mid",
   "structure": "Gulikhē hold",
-  "government": "hereditary monarchy",
+  "government": "council of elders",
   "population": 11941570,
   "area_km2": 622087,
   "where": "southeast Ēkudō",
@@ -2512,14 +2503,14 @@
    "feathers and hides",
    "rice"
   ],
-  "founded_years_ago": 190,
+  "founded_years_ago": 460,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     46,
     8,
     47,
-    117
+    118
    ],
    "rival": 46
   },
@@ -2530,7 +2521,7 @@
   "code": 38,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "rotating crown",
+  "government": "elective monarchy",
   "population": 11922434,
   "area_km2": 399635,
   "where": "northeast Ēkudō",
@@ -2552,8 +2543,8 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 5 (law-keeping community, northeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -2564,21 +2555,21 @@
     0.084
    ]
   ],
-  "special": "its ancestors' halls are the seats of government",
-  "special_key": "ancestor-halls",
+  "special": "lives by hiring out its soldiers to its neighbours",
+  "special_key": "mercenaries",
   "known_for": [
    "timber",
    "fish"
   ],
-  "founded_years_ago": 540,
+  "founded_years_ago": 810,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
     58,
     1,
-    140,
+    144,
     56
    ],
    "rival": 58
@@ -2589,8 +2580,8 @@
  {
   "code": 39,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "theocracy with a magocratic council",
+  "structure": "elective kingdom",
+  "government": "hereditary monarchy",
   "population": 11828387,
   "area_km2": 816118,
   "where": "southwest Ēkudō",
@@ -2612,21 +2603,21 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 3 (rebirth lineages, southwest Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.992
    ]
   ],
-  "special": "its capital is a fleet that never comes to harbour",
-  "special_key": "ship-capital",
+  "special": "keeps granaries for seven years, and has not known famine in centuries",
+  "special_key": "famine-stores",
   "known_for": [
    "incense and resins",
    "grain"
   ],
-  "founded_years_ago": 460,
+  "founded_years_ago": 700,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -2636,14 +2627,14 @@
    ],
    "rival": 36
   },
-  "label": "Polity 39 (feudal kingdom, southwest Ēkudō)",
+  "label": "Polity 39 (elective kingdom, southwest Ēkudō)",
   "id": "polity-390s-0623e"
  },
  {
   "code": 40,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "merchant republic",
+  "government": "aristocracy",
   "population": 11632999,
   "area_km2": 1092185,
   "where": "west Bēsadō",
@@ -2684,13 +2675,13 @@
     0.069
    ]
   ],
-  "special": "a living saint advises its rulers, and has outlived several",
-  "special_key": "living-saint",
+  "special": "duelling is the court of last appeal",
+  "special_key": "duel",
   "known_for": [
    "ivory",
    "fine woods"
   ],
-  "founded_years_ago": 130,
+  "founded_years_ago": 890,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -2746,13 +2737,13 @@
     0.068
    ]
   ],
-  "special": "its high council deliberates in silence, by written tablets",
-  "special_key": "vow-silence",
+  "special": "founded by a revolt of slaves, who still keep the day",
+  "special_key": "revolt",
   "known_for": [
    "fine woods",
    "dyes"
   ],
-  "founded_years_ago": 130,
+  "founded_years_ago": 820,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -2809,13 +2800,13 @@
     0.054
    ]
   ],
-  "special": "its capital is built among the bones of a giant beast",
-  "special_key": "dragon-bones",
+  "special": "founded by refugees from a fallen state across the sea",
+  "special_key": "refugees",
   "known_for": [
    "timber",
    "grain"
   ],
-  "founded_years_ago": 700,
+  "founded_years_ago": 280,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -2832,7 +2823,7 @@
   "code": 43,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "merchant republic",
+  "government": "rule by judges",
   "population": 11186521,
   "area_km2": 862275,
   "where": "west Bēsadō",
@@ -2870,22 +2861,21 @@
     0.017
    ]
   ],
-  "special": "its capital stands on a bridge, and the bridge is the oldest building in the land",
-  "special_key": "bridge-city",
+  "special": "has no standing army: every adult serves one month a year",
+  "special_key": "militia",
   "known_for": [
    "feathers and hides",
    "fine woods"
   ],
-  "founded_years_ago": 240,
-  "claims_empires": [
-   5
-  ],
+  "founded_years_ago": 660,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     6,
+    117,
     69
    ],
-   "vassal_of": 6
+   "rival": 69
   },
   "label": "Polity 43 (kingdom, west Bēsadō)",
   "id": "polity-052n-1184w"
@@ -2893,8 +2883,8 @@
  {
   "code": 44,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "elective monarchy",
+  "structure": "temple realm",
+  "government": "aristocracy",
   "population": 10979650,
   "area_km2": 605915,
   "where": "north Selidō",
@@ -2916,8 +2906,8 @@
   "majority_language": "Family 5 (west Selidō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 45 (name-forgetters, north Selidō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -2934,21 +2924,19 @@
    "wine and oil",
    "wool"
   ],
-  "founded_years_ago": 730,
-  "claims_empires": [
-   0
-  ],
+  "founded_years_ago": 560,
+  "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 44 (kingdom, north Selidō)",
+  "label": "Polity 44 (temple realm, north Selidō)",
   "id": "polity-286s-1352w"
  },
  {
   "code": 45,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "aristocracy",
+  "structure": "elective kingdom",
+  "government": "elective monarchy",
   "population": 10942990,
   "area_km2": 402251,
   "where": "west Selidō",
@@ -2982,15 +2970,15 @@
     0.045
    ]
   ],
-  "special": "its tapestries record its laws, and a judge must be able to read the weave",
-  "special_key": "weavers",
+  "special": "claims to continue a fallen empire, and keeps its ruined capital as a shrine",
+  "special_key": "successor",
   "known_for": [
    "wine and oil",
    "incense and resins"
   ],
-  "founded_years_ago": 190,
+  "founded_years_ago": 850,
   "claims_empires": [
-   0
+   5
   ],
   "relations": {
    "neighbours": [
@@ -2999,14 +2987,14 @@
    ],
    "rival": 21
   },
-  "label": "Polity 45 (kingdom, west Selidō)",
+  "label": "Polity 45 (elective kingdom, west Selidō)",
   "id": "polity-395s-1380w"
  },
  {
   "code": 46,
   "tier": "mid",
   "structure": "Gulikhē hold",
-  "government": "memory council with a magocratic council",
+  "government": "council of elders",
   "population": 10935447,
   "area_km2": 637960,
   "where": "southeast Ēkudō",
@@ -3028,21 +3016,21 @@
   "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 24 (god-king conduit, southeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Gulikhē",
     0.995
    ]
   ],
-  "special": "its rulers consult a college of seers before every war",
-  "special_key": "seers",
+  "special": "exiles instead of executing, and its exiles form colonies abroad",
+  "special_key": "exile",
   "known_for": [
    "dyes",
    "spices"
   ],
-  "founded_years_ago": 760,
+  "founded_years_ago": 570,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3059,7 +3047,7 @@
   "code": 47,
   "tier": "mid",
   "structure": "Gulikhē hold",
-  "government": "pact of founding houses with an oracle's veto",
+  "government": "council of elders with a council of the dead",
   "population": 10219162,
   "area_km2": 613408,
   "where": "southeast Ēkudō",
@@ -3081,8 +3069,8 @@
   "majority_language": "Family 4 (southeast Ēkudō steppe herders)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 24 (god-king conduit, southeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Gulikhē",
@@ -3093,13 +3081,13 @@
     0.042
    ]
   ],
-  "special": "founded by a revolt of slaves, who still keep the day",
-  "special_key": "revolt",
+  "special": "a living saint advises its rulers, and has outlived several",
+  "special_key": "living-saint",
   "known_for": [
    "rice",
    "feathers and hides"
   ],
-  "founded_years_ago": 680,
+  "founded_years_ago": 330,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3116,7 +3104,7 @@
   "code": 48,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "government": "merchant republic",
   "population": 10148934,
   "area_km2": 811416,
   "where": "central Nuzudō",
@@ -3138,21 +3126,21 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 34 (ascetic wanderers, central Nuzudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.992
    ]
   ],
-  "special": "keeps a calendar unlike any neighbour's, which makes treaties hard",
-  "special_key": "calendar",
+  "special": "a restored state, reborn after centuries under foreign rule",
+  "special_key": "restored",
   "known_for": [
    "fine woods",
    "ivory"
   ],
-  "founded_years_ago": 500,
+  "founded_years_ago": 330,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3166,7 +3154,7 @@
  {
   "code": 49,
   "tier": "mid",
-  "structure": "kingdom",
+  "structure": "dual kingdom",
   "government": "hereditary monarchy",
   "population": 10092955,
   "area_km2": 441797,
@@ -3197,13 +3185,13 @@
     0.99
    ]
   ],
-  "special": "two official languages for two halves of its people, with translators as a ruling caste",
-  "special_key": "two-languages",
+  "special": "a banking republic that holds its neighbours' debts",
+  "special_key": "bankers",
   "known_for": [
    "timber",
    "grain"
   ],
-  "founded_years_ago": 400,
+  "founded_years_ago": 240,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3211,14 +3199,14 @@
    ],
    "rival": 34
   },
-  "label": "Polity 49 (kingdom, southeast Bēsadō)",
+  "label": "Polity 49 (dual kingdom, southeast Bēsadō)",
   "id": "polity-263s-0289w"
  },
  {
   "code": 50,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "sacred monarchy with a priestly senate",
+  "structure": "elective kingdom",
+  "government": "theocracy",
   "population": 10082342,
   "area_km2": 446095,
   "where": "southwest Bēsadō",
@@ -3252,32 +3240,29 @@
     0.013
    ]
   ],
-  "special": "exiles instead of executing, and its exiles form colonies abroad",
-  "special_key": "exile",
+  "special": "counts its dead in the census, and taxes their families for their upkeep",
+  "special_key": "census-dead",
   "known_for": [
    "dyes",
    "fine woods"
   ],
-  "founded_years_ago": 200,
-  "claims_empires": [
-   5
-  ],
+  "founded_years_ago": 680,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     6,
-    121,
-    103
-   ],
-   "tributary_of": 6
+    122,
+    104
+   ]
   },
-  "label": "Polity 50 (kingdom, southwest Bēsadō)",
+  "label": "Polity 50 (elective kingdom, southwest Bēsadō)",
   "id": "polity-056s-1227w"
  },
  {
   "code": 51,
   "tier": "mid",
   "structure": "Hirkhē hold",
-  "government": "memory council with a priestly senate",
+  "government": "pact of founding houses",
   "population": 9099801,
   "area_km2": 1014206,
   "where": "east Bēsadō",
@@ -3322,13 +3307,13 @@
     0.144
    ]
   ],
-  "special": "its rulers adopt their heirs from among orphans",
-  "special_key": "orphan-heirs",
+  "special": "guest-right so strict that enemies may visit in safety",
+  "special_key": "guest-right",
   "known_for": [
    "feathers and hides",
    "incense and resins"
   ],
-  "founded_years_ago": 540,
+  "founded_years_ago": 80,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3344,8 +3329,8 @@
  {
   "code": 52,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "merchant republic",
+  "structure": "rump empire",
+  "government": "elective monarchy",
   "population": 8726361,
   "area_km2": 547641,
   "where": "south Ēkudō",
@@ -3367,33 +3352,35 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.991
    ]
   ],
-  "special": "an oracle holds a veto, unreliable and known to be",
-  "special_key": "oracle-veto",
+  "special": "its ruler has been a child for three reigns running",
+  "special_key": "child-ruler",
   "known_for": [
    "dyes",
    "ivory"
   ],
-  "founded_years_ago": 460,
-  "claims_empires": [],
+  "founded_years_ago": 760,
+  "claims_empires": [
+   3
+  ],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 52 (kingdom, south Ēkudō)",
+  "label": "Polity 52 (rump empire, south Ēkudō)",
   "id": "polity-115s-0920e"
  },
  {
   "code": 53,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "memory council with an oracle's veto",
+  "structure": "dual kingdom",
+  "government": "elective monarchy",
   "population": 8681950,
   "area_km2": 584169,
   "where": "south Selidō",
@@ -3427,27 +3414,27 @@
     0.046
    ]
   ],
-  "special": "its noble houses settle feuds by marriage, never by blood",
-  "special_key": "feuds",
+  "special": "its assembly meets at a great rock, under open sky",
+  "special_key": "assembly-rock",
   "known_for": [
    "silk",
    "furs"
   ],
-  "founded_years_ago": 150,
+  "founded_years_ago": 160,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     15
    ]
   },
-  "label": "Polity 53 (feudal kingdom, south Selidō)",
+  "label": "Polity 53 (dual kingdom, south Selidō)",
   "id": "polity-518s-1272w"
  },
  {
   "code": 54,
   "tier": "mid",
   "structure": "Nukhkhē hold",
-  "government": "hereditary monarchy",
+  "government": "memory council",
   "population": 8641215,
   "area_km2": 494407,
   "where": "west Bēsadō",
@@ -3469,8 +3456,8 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Nukhkhē",
@@ -3481,13 +3468,13 @@
     0.037
    ]
   ],
-  "special": "its court travels by barge, and the river is its only road",
-  "special_key": "river-court",
+  "special": "writes in a script that no neighbour can read",
+  "special_key": "letters",
   "known_for": [
    "spices",
    "dyes"
   ],
-  "founded_years_ago": 680,
+  "founded_years_ago": 90,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3502,8 +3489,8 @@
  {
   "code": 55,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "rule by lot",
+  "structure": "dual kingdom",
+  "government": "hereditary monarchy",
   "population": 8604394,
   "area_km2": 480802,
   "where": "southwest Ēkudō",
@@ -3533,27 +3520,27 @@
     0.993
    ]
   ],
-  "special": "has a chamber of the dead, consulted through mediums",
-  "special_key": "chamber-dead",
+  "special": "its rulers are chosen by lot from all citizens, once in a lifetime",
+  "special_key": "lot",
   "known_for": [
    "spices",
    "ivory"
   ],
-  "founded_years_ago": 80,
+  "founded_years_ago": 100,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     114
    ]
   },
-  "label": "Polity 55 (kingdom, southwest Ēkudō)",
+  "label": "Polity 55 (dual kingdom, southwest Ēkudō)",
   "id": "polity-201s-0609e"
  },
  {
   "code": 56,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "elective monarchy",
+  "structure": "feudal kingdom",
+  "government": "aristocracy",
   "population": 8456369,
   "area_km2": 214168,
   "where": "northeast Ēkudō",
@@ -3583,15 +3570,15 @@
     0.992
    ]
   ],
-  "special": "has fought a frozen war with a neighbour for three hundred years, behind a fortified line",
-  "special_key": "frozen-war",
+  "special": "its rulers consult a college of seers before every war",
+  "special_key": "seers",
   "known_for": [
    "timber",
    "grain"
   ],
-  "founded_years_ago": 760,
+  "founded_years_ago": 780,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
@@ -3601,14 +3588,14 @@
    ],
    "rival": 38
   },
-  "label": "Polity 56 (kingdom, northeast Ēkudō)",
+  "label": "Polity 56 (feudal kingdom, northeast Ēkudō)",
   "id": "polity-470n-1614e"
  },
  {
   "code": 57,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "government": "elective monarchy",
   "population": 8447724,
   "area_km2": 554848,
   "where": "southeast Bēsadō",
@@ -3630,8 +3617,8 @@
   "majority_language": "Family 13 (southeast Bēsadō steppe herders)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 15 (contemplative school, southeast Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -3642,13 +3629,13 @@
     0.081
    ]
   ],
-  "special": "every child is schooled at the state's expense, and the schools are its pride",
-  "special_key": "schools",
+  "special": "shelters heretics expelled from its neighbours' faiths",
+  "special_key": "heresy-refuge",
   "known_for": [
    "horses",
    "timber"
   ],
-  "founded_years_ago": 850,
+  "founded_years_ago": 430,
   "claims_empires": [],
   "relations": {
    "neighbours": []
@@ -3660,7 +3647,7 @@
   "code": 58,
   "tier": "mid",
   "structure": "feudal kingdom",
-  "government": "sacred monarchy",
+  "government": "merchant republic with an oracle's veto",
   "population": 8435254,
   "area_km2": 186902,
   "where": "northeast Ēkudō",
@@ -3690,15 +3677,15 @@
     0.983
    ]
   ],
-  "special": "forgives all debts every fiftieth year",
-  "special_key": "debt-jubilee",
+  "special": "its noble houses settle feuds by marriage, never by blood",
+  "special_key": "feuds",
   "known_for": [
    "timber",
    "grain"
   ],
-  "founded_years_ago": 90,
+  "founded_years_ago": 540,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
@@ -3714,8 +3701,8 @@
  {
   "code": 59,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "hereditary monarchy",
+  "structure": "dual kingdom",
+  "government": "temple state with a council of the dead",
   "population": 8385906,
   "area_km2": 603404,
   "where": "southeast Bēsadō",
@@ -3745,13 +3732,13 @@
     0.992
    ]
   ],
-  "special": "its coins are the trade currency of half a continent",
-  "special_key": "mint",
+  "special": "forgives all debts every fiftieth year",
+  "special_key": "debt-jubilee",
   "known_for": [
    "wine and oil",
    "wool"
   ],
-  "founded_years_ago": 100,
+  "founded_years_ago": 390,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3759,14 +3746,14 @@
    ],
    "rival": 31
   },
-  "label": "Polity 59 (feudal kingdom, southeast Bēsadō)",
+  "label": "Polity 59 (dual kingdom, southeast Bēsadō)",
   "id": "polity-412s-0686w"
  },
  {
   "code": 60,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "sacred monarchy",
+  "structure": "elective kingdom",
+  "government": "communal federation",
   "population": 7968153,
   "area_km2": 526501,
   "where": "north Ēkudō",
@@ -3800,13 +3787,13 @@
     0.03
    ]
   ],
-  "special": "an office of forgetting removes names from records and from memory",
-  "special_key": "forgetting",
+  "special": "its constitution is sung, not written, kept by a choir of law-singers",
+  "special_key": "sung-law",
   "known_for": [
    "silk",
    "timber"
   ],
-  "founded_years_ago": 540,
+  "founded_years_ago": 140,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3814,14 +3801,14 @@
    ],
    "rival": 35
   },
-  "label": "Polity 60 (kingdom, north Ēkudō)",
+  "label": "Polity 60 (elective kingdom, north Ēkudō)",
   "id": "polity-409n-1055e"
  },
  {
   "code": 61,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "magocracy",
+  "structure": "feudal kingdom",
+  "government": "aristocracy with a magocratic council",
   "population": 7888375,
   "area_km2": 573671,
   "where": "northwest Ēkudō",
@@ -3851,13 +3838,13 @@
     0.989
    ]
   ],
-  "special": "shelters heretics expelled from its neighbours' faiths",
-  "special_key": "heresy-refuge",
+  "special": "taxes are paid in attention: days at the state's festivals",
+  "special_key": "attention-tax",
   "known_for": [
    "wine and oil",
    "incense and resins"
   ],
-  "founded_years_ago": 550,
+  "founded_years_ago": 330,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3866,14 +3853,14 @@
    ],
    "rival": 85
   },
-  "label": "Polity 61 (kingdom, northwest Ēkudō)",
+  "label": "Polity 61 (feudal kingdom, northwest Ēkudō)",
   "id": "polity-397n-0865e"
  },
  {
   "code": 62,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "aristocracy",
+  "structure": "temple realm",
+  "government": "theocracy",
   "population": 7732375,
   "area_km2": 453437,
   "where": "southwest Ēkudō",
@@ -3903,16 +3890,14 @@
     0.992
    ]
   ],
-  "special": "a banking republic that holds its neighbours' debts",
-  "special_key": "bankers",
+  "special": "only women may hold office",
+  "special_key": "women-rule",
   "known_for": [
    "wine and oil",
    "incense and resins"
   ],
-  "founded_years_ago": 290,
-  "claims_empires": [
-   1
-  ],
+  "founded_years_ago": 100,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     13,
@@ -3920,14 +3905,14 @@
    ],
    "rival": 36
   },
-  "label": "Polity 62 (kingdom, southwest Ēkudō)",
+  "label": "Polity 62 (temple realm, southwest Ēkudō)",
   "id": "polity-437s-0800e"
  },
  {
   "code": 63,
   "tier": "mid",
   "structure": "Hirkhē hold",
-  "government": "hereditary monarchy with a priestly senate",
+  "government": "memory council",
   "population": 7435828,
   "area_km2": 1176101,
   "where": "southeast Bēsadō",
@@ -3941,8 +3926,8 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 46 (memory school, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Hirkhē",
@@ -3957,13 +3942,13 @@
     0.04
    ]
   ],
-  "special": "its officials are chosen by a poetry examination",
-  "special_key": "poets",
+  "special": "no one under sixty may hold office",
+  "special_key": "elders-rule",
   "known_for": [
    "incense and resins",
    "feathers and hides"
   ],
-  "founded_years_ago": 220,
+  "founded_years_ago": 580,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -3977,8 +3962,8 @@
  {
   "code": 64,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "temple state with a citizens' assembly",
+  "structure": "march",
+  "government": "rotating crown",
   "population": 7416724,
   "area_km2": 240509,
   "where": "south Ēkudō",
@@ -4008,31 +3993,30 @@
     0.991
    ]
   ],
-  "special": "rings the hours from bell towers in every village, and the bells carry the law",
-  "special_key": "bells",
+  "special": "has fought a frozen war with a neighbour for three hundred years, behind a fortified line",
+  "special_key": "frozen-war",
   "known_for": [
    "wool",
    "wine and oil"
   ],
-  "founded_years_ago": 830,
+  "founded_years_ago": 300,
   "claims_empires": [
-   1
+   7
   ],
   "relations": {
    "neighbours": [
     3,
-    145,
-    146
+    156
    ],
    "vassal_of": 3
   },
-  "label": "Polity 64 (kingdom, south Ēkudō)",
+  "label": "Polity 64 (march, south Ēkudō)",
   "id": "polity-308s-1041e"
  },
  {
   "code": 65,
   "tier": "mid",
-  "structure": "kingdom",
+  "structure": "federation of peoples",
   "government": "hereditary monarchy",
   "population": 7404020,
   "area_km2": 514257,
@@ -4071,29 +4055,29 @@
     0.02
    ]
   ],
-  "special": "hosts pilgrims of every faith, and lives by their gifts",
-  "special_key": "pilgrim-hosts",
+  "special": "invented its own paper and keeps the method secret",
+  "special_key": "paper",
   "known_for": [
    "feathers and hides",
    "dyes"
   ],
-  "founded_years_ago": 140,
+  "founded_years_ago": 510,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     69,
     54
    ],
-   "rival": 69
+   "protectorate_of": 7
   },
-  "label": "Polity 65 (kingdom, west Bēsadō)",
+  "label": "Polity 65 (federation of peoples, west Bēsadō)",
   "id": "polity-075n-1289w"
  },
  {
   "code": 66,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "structure": "federation of peoples",
+  "government": "military state with an oracle's veto",
   "population": 7162655,
   "area_km2": 379522,
   "where": "southeast Bēsadō",
@@ -4115,8 +4099,8 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 46 (memory school, southeast Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -4127,13 +4111,13 @@
     0.189
    ]
   ],
-  "special": "its ruler has been a child for three reigns running",
-  "special_key": "child-ruler",
+  "special": "an office of forgetting removes names from records and from memory",
+  "special_key": "forgetting",
   "known_for": [
    "spices",
    "rice"
   ],
-  "founded_years_ago": 580,
+  "founded_years_ago": 390,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4141,14 +4125,14 @@
    ],
    "rival": 72
   },
-  "label": "Polity 66 (kingdom, southeast Bēsadō)",
+  "label": "Polity 66 (federation of peoples, southeast Bēsadō)",
   "id": "polity-030s-0483w"
  },
  {
   "code": 67,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "oligarchy of great houses with a citizens' assembly",
+  "government": "hereditary monarchy",
   "population": 7110421,
   "area_km2": 342275,
   "where": "southeast Bēsadō",
@@ -4178,13 +4162,13 @@
     0.994
    ]
   ],
-  "special": "its assembly meets at a great rock, under open sky",
-  "special_key": "assembly-rock",
+  "special": "rides war-beasts that no neighbour has tamed",
+  "special_key": "beasts",
   "known_for": [
    "silk",
    "fine woods"
   ],
-  "founded_years_ago": 500,
+  "founded_years_ago": 330,
   "claims_empires": [],
   "relations": {
    "neighbours": []
@@ -4195,8 +4179,8 @@
  {
   "code": 68,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "military state",
+  "structure": "temple realm",
+  "government": "hereditary monarchy with a citizens' assembly",
   "population": 7098126,
   "area_km2": 345854,
   "where": "central Bēsadō",
@@ -4230,29 +4214,29 @@
     0.163
    ]
   ],
-  "special": "its great market is under a peace that no war may break",
-  "special_key": "market-peace",
+  "special": "has no written law, and a famous memory of judgements",
+  "special_key": "no-written-law",
   "known_for": [
    "spices",
    "ivory"
   ],
-  "founded_years_ago": 570,
+  "founded_years_ago": 120,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     30,
-    126
+    128
    ],
    "rival": 30
   },
-  "label": "Polity 68 (kingdom, central Bēsadō)",
+  "label": "Polity 68 (temple realm, central Bēsadō)",
   "id": "polity-117n-0759w"
  },
  {
   "code": 69,
   "tier": "mid",
   "structure": "Nukhkhē hold",
-  "government": "council of elders",
+  "government": "aristocracy",
   "population": 7075217,
   "area_km2": 427622,
   "where": "west Bēsadō",
@@ -4274,21 +4258,21 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Nukhkhē",
     1.0
    ]
   ],
-  "special": "its officials wear masks in office, and are known only by the office",
-  "special_key": "masks-office",
+  "special": "a wall runs the length of its frontier, manned by every family in turn",
+  "special_key": "walls",
   "known_for": [
    "spices",
    "timber"
   ],
-  "founded_years_ago": 460,
+  "founded_years_ago": 430,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4304,8 +4288,8 @@
  {
   "code": 70,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "guild state",
+  "structure": "feudal kingdom",
+  "government": "oligarchy of great houses",
   "population": 6914322,
   "area_km2": 479568,
   "where": "northwest Bēsadō",
@@ -4335,13 +4319,13 @@
     0.992
    ]
   ],
-  "special": "has no standing army: every adult serves one month a year",
-  "special_key": "militia",
+  "special": "its fishing grounds are shared by a treaty older than the state",
+  "special_key": "fishing-law",
   "known_for": [
    "incense and resins",
    "wool"
   ],
-  "founded_years_ago": 570,
+  "founded_years_ago": 170,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4349,14 +4333,14 @@
    ],
    "rival": 84
   },
-  "label": "Polity 70 (kingdom, northwest Bēsadō)",
+  "label": "Polity 70 (feudal kingdom, northwest Bēsadō)",
   "id": "polity-404n-1272w"
  },
  {
   "code": 71,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "citizens' democracy",
+  "government": "aristocracy with a citizens' assembly",
   "population": 6833085,
   "area_km2": 390712,
   "where": "southeast Ēkudō",
@@ -4386,17 +4370,17 @@
     0.993
    ]
   ],
-  "special": "counts its dead in the census, and taxes their families for their upkeep",
-  "special_key": "census-dead",
+  "special": "an office of forgetting removes names from records and from memory",
+  "special_key": "forgetting",
   "known_for": [
    "fish",
    "spices"
   ],
-  "founded_years_ago": 750,
+  "founded_years_ago": 470,
   "claims_empires": [],
   "relations": {
    "neighbours": [
-    130
+    132
    ]
   },
   "label": "Polity 71 (kingdom, southeast Ēkudō)",
@@ -4406,7 +4390,7 @@
   "code": 72,
   "tier": "mid",
   "structure": "Hirkhē hold",
-  "government": "council of elders with a merchants' chamber",
+  "government": "council of elders",
   "population": 6693829,
   "area_km2": 523138,
   "where": "east Bēsadō",
@@ -4444,13 +4428,13 @@
     0.112
    ]
   ],
-  "special": "floats great timber rafts down its rivers to the sea",
-  "special_key": "timber-rafts",
+  "special": "rules many peoples under one law, each with its own courts",
+  "special_key": "multi",
   "known_for": [
    "feathers and hides",
    "ivory"
   ],
-  "founded_years_ago": 860,
+  "founded_years_ago": 520,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4501,14 +4485,16 @@
     0.419
    ]
   ],
-  "special": "its fishing grounds are shared by a treaty older than the state",
-  "special_key": "fishing-law",
+  "special": "its ruling houses descend from pirates, and still keep their flags",
+  "special_key": "pirate-heirs",
   "known_for": [
    "fine woods",
    "rice"
   ],
-  "founded_years_ago": 330,
-  "claims_empires": [],
+  "founded_years_ago": 580,
+  "claims_empires": [
+   6
+  ],
   "relations": {
    "neighbours": [
     2
@@ -4521,8 +4507,8 @@
  {
   "code": 74,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "hereditary monarchy with a merchants' chamber",
+  "structure": "kingdom",
+  "government": "rotating crown",
   "population": 6437228,
   "area_km2": 605016,
   "where": "south Ēkudō",
@@ -4558,24 +4544,22 @@
    "furs",
    "wool"
   ],
-  "founded_years_ago": 190,
-  "claims_empires": [
-   1
-  ],
+  "founded_years_ago": 280,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     3
    ],
    "vassal_of": 3
   },
-  "label": "Polity 74 (feudal kingdom, south Ēkudō)",
+  "label": "Polity 74 (kingdom, south Ēkudō)",
   "id": "polity-475s-1078e"
  },
  {
   "code": 75,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "structure": "temple realm",
+  "government": "sacred monarchy",
   "population": 6218715,
   "area_km2": 356857,
   "where": "southwest Ēkudō",
@@ -4605,33 +4589,30 @@
     0.992
    ]
   ],
-  "special": "its ruling houses descend from pirates, and still keep their flags",
-  "special_key": "pirate-heirs",
+  "special": "its capital is a fleet that never comes to harbour",
+  "special_key": "ship-capital",
   "known_for": [
    "fish",
    "fine woods"
   ],
-  "founded_years_ago": 340,
-  "claims_empires": [
-   1
-  ],
+  "founded_years_ago": 800,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
-    138,
+    142,
     3,
-    127,
+    129,
     13
-   ],
-   "tributary_of": 3
+   ]
   },
-  "label": "Polity 75 (kingdom, southwest Ēkudō)",
+  "label": "Polity 75 (temple realm, southwest Ēkudō)",
   "id": "polity-313s-0885e"
  },
  {
   "code": 76,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "aristocracy",
+  "structure": "elective kingdom",
+  "government": "hereditary monarchy with an oracle's veto",
   "population": 6204987,
   "area_km2": 462552,
   "where": "southwest Ēkudō",
@@ -4653,8 +4634,8 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -4669,13 +4650,13 @@
     0.03
    ]
   ],
-  "special": "taxes are paid in attention: days at the state's festivals",
-  "special_key": "attention-tax",
+  "special": "every citizen must learn a craft, its rulers included",
+  "special_key": "craft-rulers",
   "known_for": [
    "spices",
    "dyes"
   ],
-  "founded_years_ago": 490,
+  "founded_years_ago": 450,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4684,14 +4665,14 @@
    ],
    "rival": 89
   },
-  "label": "Polity 76 (kingdom, southwest Ēkudō)",
+  "label": "Polity 76 (elective kingdom, southwest Ēkudō)",
   "id": "polity-062n-0880e"
  },
  {
   "code": 77,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "rule by lot with a merchants' chamber",
+  "government": "sacred monarchy",
   "population": 6176409,
   "area_km2": 466907,
   "where": "central Nuzudō",
@@ -4713,21 +4694,21 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 28 (storm-oath brotherhood, large-island)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.992
    ]
   ],
-  "special": "builds the ships that every navy buys",
-  "special_key": "shipyards",
+  "special": "closes its harbour with a great chain, and every ship pays to pass",
+  "special_key": "harbour-chain",
   "known_for": [
    "dyes",
    "fine woods"
   ],
-  "founded_years_ago": 260,
+  "founded_years_ago": 170,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4742,7 +4723,7 @@
   "code": 78,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "sacred monarchy with a citizens' assembly",
+  "government": "sacred monarchy",
   "population": 6103469,
   "area_km2": 485840,
   "where": "southwest Ēkudō",
@@ -4764,22 +4745,24 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.99
    ]
   ],
-  "special": "founded by a revolt of slaves, who still keep the day",
-  "special_key": "revolt",
+  "special": "taxes are paid in attention: days at the state's festivals",
+  "special_key": "attention-tax",
   "known_for": [
    "feathers and hides",
    "ivory"
   ],
-  "founded_years_ago": 730,
-  "claims_empires": [],
+  "founded_years_ago": 660,
+  "claims_empires": [
+   3
+  ],
   "relations": {
    "neighbours": [
     113
@@ -4792,7 +4775,7 @@
   "code": 79,
   "tier": "mid",
   "structure": "Talkhē hold",
-  "government": "memory council with an oracle's veto",
+  "government": "aristocracy",
   "population": 5718900,
   "area_km2": 1296435,
   "where": "northwest Bēsadō",
@@ -4818,13 +4801,13 @@
     0.035
    ]
   ],
-  "special": "its courts call the meadow grass as witness",
-  "special_key": "witness",
+  "special": "its capital is living stone, grown rather than built over centuries",
+  "special_key": "living-stone",
   "known_for": [
    "horses",
    "wool"
   ],
-  "founded_years_ago": 580,
+  "founded_years_ago": 170,
   "claims_empires": [],
   "relations": {
    "neighbours": []
@@ -4835,8 +4818,8 @@
  {
   "code": 80,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "military state",
+  "structure": "dual kingdom",
+  "government": "sacred monarchy with an oracle's veto",
   "population": 5686689,
   "area_km2": 298888,
   "where": "south Ēkudō",
@@ -4858,35 +4841,35 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 3,
-  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.993
    ]
   ],
-  "special": "two official languages for two halves of its people, with translators as a ruling caste",
-  "special_key": "two-languages",
+  "special": "its great market is under a peace that no war may break",
+  "special_key": "market-peace",
   "known_for": [
    "spices",
    "fish"
   ],
-  "founded_years_ago": 830,
+  "founded_years_ago": 840,
   "claims_empires": [],
   "relations": {
    "neighbours": [
-    138
+    142
    ]
   },
-  "label": "Polity 80 (kingdom, south Ēkudō)",
+  "label": "Polity 80 (dual kingdom, south Ēkudō)",
   "id": "polity-216s-0892e"
  },
  {
   "code": 81,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "merchant republic",
+  "structure": "dual kingdom",
+  "government": "communal commune",
   "population": 5546796,
   "area_km2": 375324,
   "where": "north Bēsadō",
@@ -4922,7 +4905,7 @@
    "horses",
    "furs"
   ],
-  "founded_years_ago": 870,
+  "founded_years_ago": 290,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4930,14 +4913,14 @@
    ],
    "rival": 82
   },
-  "label": "Polity 81 (kingdom, north Bēsadō)",
+  "label": "Polity 81 (dual kingdom, north Bēsadō)",
   "id": "polity-376n-0733w"
  },
  {
   "code": 82,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "aristocracy",
+  "government": "elective monarchy",
   "population": 5485417,
   "area_km2": 709047,
   "where": "north Bēsadō",
@@ -4971,13 +4954,13 @@
     0.022
    ]
   ],
-  "special": "an office of forgetting removes names from records and from memory",
-  "special_key": "forgetting",
+  "special": "a wall runs the length of its frontier, manned by every family in turn",
+  "special_key": "walls",
   "known_for": [
    "horses",
    "ivory"
   ],
-  "founded_years_ago": 400,
+  "founded_years_ago": 180,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -4992,7 +4975,7 @@
   "code": 83,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "sacred monarchy",
+  "government": "theocracy",
   "population": 5455106,
   "area_km2": 319530,
   "where": "east Bēsadō",
@@ -5022,13 +5005,13 @@
     0.993
    ]
   ],
-  "special": "closes its harbour with a great chain, and every ship pays to pass",
-  "special_key": "harbour-chain",
+  "special": "builds the ships that every navy buys",
+  "special_key": "shipyards",
   "known_for": [
    "ivory",
    "spices"
   ],
-  "founded_years_ago": 660,
+  "founded_years_ago": 830,
   "claims_empires": [],
   "relations": {
    "neighbours": []
@@ -5039,8 +5022,8 @@
  {
   "code": 84,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "hereditary monarchy with an oracle's veto",
+  "structure": "kingdom",
+  "government": "magocracy",
   "population": 5109510,
   "area_km2": 190385,
   "where": "northwest Bēsadō",
@@ -5062,21 +5045,21 @@
   "majority_language": "Family 24 (northwest Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 31 (ancestor ladder, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.991
    ]
   ],
-  "special": "founded by refugees from a fallen state across the sea",
-  "special_key": "refugees",
+  "special": "every child is schooled at the state's expense, and the schools are its pride",
+  "special_key": "schools",
   "known_for": [
    "incense and resins",
    "wool"
   ],
-  "founded_years_ago": 450,
+  "founded_years_ago": 350,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5085,7 +5068,7 @@
    ],
    "rival": 70
   },
-  "label": "Polity 84 (feudal kingdom, northwest Bēsadō)",
+  "label": "Polity 84 (kingdom, northwest Bēsadō)",
   "id": "polity-422n-1298w"
  },
  {
@@ -5114,21 +5097,21 @@
   "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 9 (festival league, northwest Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.989
    ]
   ],
-  "special": "counts its dead in the census, and taxes their families for their upkeep",
-  "special_key": "census-dead",
+  "special": "builds the ships that every navy buys",
+  "special_key": "shipyards",
   "known_for": [
    "incense and resins",
    "wool"
   ],
-  "founded_years_ago": 170,
+  "founded_years_ago": 600,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5143,8 +5126,8 @@
  {
   "code": 86,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "theocracy",
+  "structure": "march",
+  "government": "sacred monarchy",
   "population": 5016774,
   "area_km2": 350750,
   "where": "northwest Ēkudō",
@@ -5174,29 +5157,29 @@
     0.992
    ]
   ],
-  "special": "makes glass that no one else can make, and guards the secret by law",
-  "special_key": "glass",
+  "special": "a library state whose wealth is copying fees",
+  "special_key": "library",
   "known_for": [
    "incense and resins",
    "silk"
   ],
-  "founded_years_ago": 680,
+  "founded_years_ago": 100,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     7,
-    122
+    123
    ],
    "vassal_of": 7
   },
-  "label": "Polity 86 (kingdom, northwest Ēkudō)",
+  "label": "Polity 86 (march, northwest Ēkudō)",
   "id": "polity-338n-0568e"
  },
  {
   "code": 87,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "structure": "feudal kingdom",
+  "government": "rotating crown",
   "population": 4961076,
   "area_km2": 265080,
   "where": "northwest Ēkudō",
@@ -5234,25 +5217,28 @@
     0.035
    ]
   ],
-  "special": "has no written law, and a famous memory of judgements",
-  "special_key": "no-written-law",
+  "special": "its noble houses settle feuds by marriage, never by blood",
+  "special_key": "feuds",
   "known_for": [
    "furs",
    "fish"
   ],
-  "founded_years_ago": 170,
+  "founded_years_ago": 320,
   "claims_empires": [],
   "relations": {
-   "neighbours": []
+   "neighbours": [
+    168,
+    161
+   ]
   },
-  "label": "Polity 87 (kingdom, northwest Ēkudō)",
+  "label": "Polity 87 (feudal kingdom, northwest Ēkudō)",
   "id": "polity-552n-0484e"
  },
  {
   "code": 88,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "sacred monarchy",
+  "government": "hereditary monarchy",
   "population": 4843120,
   "area_km2": 459390,
   "where": "southwest Ēkudō",
@@ -5282,13 +5268,13 @@
     0.995
    ]
   ],
-  "special": "its ruling houses descend from pirates, and still keep their flags",
-  "special_key": "pirate-heirs",
+  "special": "its rulers are chosen by lot from all citizens, once in a lifetime",
+  "special_key": "lot",
   "known_for": [
    "ivory",
    "fish"
   ],
-  "founded_years_ago": 120,
+  "founded_years_ago": 850,
   "claims_empires": [],
   "relations": {
    "neighbours": []
@@ -5300,7 +5286,7 @@
   "code": 89,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "pact of founding houses",
+  "government": "sacred monarchy",
   "population": 4731346,
   "area_km2": 283783,
   "where": "southwest Ēkudō",
@@ -5330,13 +5316,13 @@
     0.989
    ]
   ],
-  "special": "no one under sixty may hold office",
-  "special_key": "elders-rule",
+  "special": "its noble houses settle feuds by marriage, never by blood",
+  "special_key": "feuds",
   "known_for": [
    "dyes",
    "ivory"
   ],
-  "founded_years_ago": 490,
+  "founded_years_ago": 320,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5352,7 +5338,7 @@
   "code": 90,
   "tier": "mid",
   "structure": "Mulpik hold",
-  "government": "aristocracy",
+  "government": "memory council",
   "population": 4559059,
   "area_km2": 250255,
   "where": "northeast Ēkudō",
@@ -5390,13 +5376,13 @@
     0.013
    ]
   ],
-  "special": "keeps a calendar unlike any neighbour's, which makes treaties hard",
-  "special_key": "calendar",
+  "special": "its officials are chosen by a poetry examination",
+  "special_key": "poets",
   "known_for": [
    "furs",
    "silk"
   ],
-  "founded_years_ago": 740,
+  "founded_years_ago": 530,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5411,7 +5397,7 @@
   "code": 91,
   "tier": "mid",
   "structure": "Nahkhē hold",
-  "government": "council of elders with a magocratic council",
+  "government": "memory council",
   "population": 4306662,
   "area_km2": 252640,
   "where": "island",
@@ -5433,8 +5419,8 @@
   "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Nahkhē ways (tide and current powers)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Nahkhē",
@@ -5445,16 +5431,18 @@
     0.096
    ]
   ],
-  "special": "founded by refugees from a fallen state across the sea",
-  "special_key": "refugees",
+  "special": "its ancestors' halls are the seats of government",
+  "special_key": "ancestor-halls",
   "known_for": [
    "fish",
    "fine woods"
   ],
-  "founded_years_ago": 700,
+  "founded_years_ago": 830,
   "claims_empires": [],
   "relations": {
-   "neighbours": []
+   "neighbours": [
+    139
+   ]
   },
   "label": "Polity 91 (Nahkhē hold, island)",
   "id": "polity-228n-1411e"
@@ -5462,8 +5450,8 @@
  {
   "code": 92,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "aristocracy",
+  "structure": "march",
+  "government": "sacred monarchy with an oracle's veto",
   "population": 4282434,
   "area_km2": 430415,
   "where": "northwest Ēkudō",
@@ -5497,13 +5485,13 @@
     0.012
    ]
   ],
-  "special": "a plague once emptied it, and its laws of quarantine are famous",
-  "special_key": "plague-memory",
+  "special": "an oracle holds a veto, unreliable and known to be",
+  "special_key": "oracle-veto",
   "known_for": [
    "wine and oil",
    "incense and resins"
   ],
-  "founded_years_ago": 880,
+  "founded_years_ago": 720,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5513,14 +5501,14 @@
    ],
    "vassal_of": 7
   },
-  "label": "Polity 92 (kingdom, northwest Ēkudō)",
+  "label": "Polity 92 (march, northwest Ēkudō)",
   "id": "polity-433n-0758e"
  },
  {
   "code": 93,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "magocracy",
+  "government": "memory council with a magocratic council",
   "population": 4273391,
   "area_km2": 233157,
   "where": "west Ēkudō",
@@ -5550,13 +5538,13 @@
     0.996
    ]
   ],
-  "special": "its rulers are chosen among the young and retire at thirty",
-  "special_key": "youth-rule",
+  "special": "has no standing army: every adult serves one month a year",
+  "special_key": "militia",
   "known_for": [
    "feathers and hides",
    "spices"
   ],
-  "founded_years_ago": 350,
+  "founded_years_ago": 880,
   "claims_empires": [],
   "relations": {
    "neighbours": []
@@ -5568,7 +5556,7 @@
   "code": 94,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "council of elders",
+  "government": "magocracy",
   "population": 4220114,
   "area_km2": 259987,
   "where": "southwest Ēkudō",
@@ -5598,13 +5586,13 @@
     0.992
    ]
   ],
-  "special": "founded by a revolt of slaves, who still keep the day",
-  "special_key": "revolt",
+  "special": "hires its judges from a neighbouring state, so that none are local",
+  "special_key": "foreign-judges",
   "known_for": [
    "wool",
    "fish"
   ],
-  "founded_years_ago": 90,
+  "founded_years_ago": 240,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5619,8 +5607,8 @@
  {
   "code": 95,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "council of elders",
+  "structure": "dual kingdom",
+  "government": "pact of founding houses",
   "population": 4105416,
   "area_km2": 357862,
   "where": "east Bēsadō",
@@ -5642,8 +5630,8 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": "Tradition 26 (lineage law, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -5656,19 +5644,19 @@
    "fine woods",
    "fish"
   ],
-  "founded_years_ago": 810,
+  "founded_years_ago": 750,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 95 (kingdom, east Bēsadō)",
+  "label": "Polity 95 (dual kingdom, east Bēsadō)",
   "id": "polity-007s-0208w"
  },
  {
   "code": 96,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "oligarchy of great houses with a citizens' assembly",
+  "structure": "march",
+  "government": "hereditary monarchy",
   "population": 4029333,
   "area_km2": 147020,
   "where": "northeast Ēkudō",
@@ -5698,15 +5686,15 @@
     0.993
    ]
   ],
-  "special": "an oracle holds a veto, unreliable and known to be",
-  "special_key": "oracle-veto",
+  "special": "rides war-beasts that no neighbour has tamed",
+  "special_key": "beasts",
   "known_for": [
    "rice",
    "timber"
   ],
-  "founded_years_ago": 230,
+  "founded_years_ago": 120,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
@@ -5714,14 +5702,14 @@
    ],
    "vassal_of": 1
   },
-  "label": "Polity 96 (kingdom, northeast Ēkudō)",
+  "label": "Polity 96 (march, northeast Ēkudō)",
   "id": "polity-348n-1535e"
  },
  {
   "code": 97,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "aristocracy",
+  "structure": "dual kingdom",
+  "government": "hereditary monarchy",
   "population": 3799884,
   "area_km2": 317408,
   "where": "large-island",
@@ -5755,25 +5743,25 @@
     0.028
    ]
   ],
-  "special": "every citizen must learn a craft, its rulers included",
-  "special_key": "craft-rulers",
+  "special": "a banking republic that holds its neighbours' debts",
+  "special_key": "bankers",
   "known_for": [
    "pearls",
    "spices"
   ],
-  "founded_years_ago": 330,
+  "founded_years_ago": 190,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 97 (kingdom, large-island)",
+  "label": "Polity 97 (dual kingdom, large-island)",
   "id": "polity-030s-0122e"
  },
  {
   "code": 98,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "military state with a merchants' chamber",
+  "structure": "temple realm",
+  "government": "hereditary monarchy with a council of the dead",
   "population": 3532619,
   "area_km2": 225485,
   "where": "northwest Bēsadō",
@@ -5795,21 +5783,21 @@
   "majority_language": "Family 24 (northwest Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 31 (ancestor ladder, northwest Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.993
    ]
   ],
-  "special": "its rulers are astronomers, and its great observatory sets the calendar of its neighbours",
-  "special_key": "observatory",
+  "special": "its court travels by barge, and the river is its only road",
+  "special_key": "river-court",
   "known_for": [
    "incense and resins",
    "wool"
   ],
-  "founded_years_ago": 500,
+  "founded_years_ago": 590,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5817,14 +5805,69 @@
    ],
    "rival": 84
   },
-  "label": "Polity 98 (feudal kingdom, northwest Bēsadō)",
+  "label": "Polity 98 (temple realm, northwest Bēsadō)",
   "id": "polity-442n-1324w"
  },
  {
   "code": 99,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "structure": "colonial province",
+  "government": "charter company with an oracle's veto",
+  "population": 3477348,
+  "area_km2": 168310,
+  "where": "southwest Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -18.8086,
+    "lon": 79.3213,
+    "pop": 277000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": -18.62,
+   "lon": 79.15
+  },
+  "state_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Alakapkhē",
+    0.869
+   ],
+   [
+    "Humans",
+    0.13
+   ]
+  ],
+  "special": "its ruler has been a child for three reigns running",
+  "special_key": "child-ruler",
+  "known_for": [
+   "spices",
+   "fine woods"
+  ],
+  "founded_years_ago": 640,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    11
+   ],
+   "colony_of": 7
+  },
+  "label": "Polity 99 (colonial province, southwest Ēkudō)",
+  "id": "polity-186s-0792e"
+ },
+ {
+  "code": 100,
+  "tier": "mid",
+  "structure": "march",
+  "government": "theocracy",
   "population": 3471071,
   "area_km2": 183362,
   "where": "central Nuzudō",
@@ -5854,13 +5897,13 @@
     0.992
    ]
   ],
-  "special": "rings the hours from bell towers in every village, and the bells carry the law",
-  "special_key": "bells",
+  "special": "has a chamber of the dead, consulted through mediums",
+  "special_key": "chamber-dead",
   "known_for": [
    "feathers and hides",
    "dyes"
   ],
-  "founded_years_ago": 880,
+  "founded_years_ago": 660,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -5868,14 +5911,14 @@
    ],
    "vassal_of": 16
   },
-  "label": "Polity 99 (kingdom, central Nuzudō)",
+  "label": "Polity 100 (march, central Nuzudō)",
   "id": "polity-176n-0213e"
  },
  {
-  "code": 100,
+  "code": 101,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "merchant republic",
+  "government": "oligarchy of great houses",
   "population": 3405257,
   "area_km2": 206301,
   "where": "south Bēsadō",
@@ -5913,25 +5956,25 @@
     0.032
    ]
   ],
-  "special": "its tapestries record its laws, and a judge must be able to read the weave",
-  "special_key": "weavers",
+  "special": "lives by hiring out its soldiers to its neighbours",
+  "special_key": "mercenaries",
   "known_for": [
    "feathers and hides",
    "dyes"
   ],
-  "founded_years_ago": 720,
+  "founded_years_ago": 100,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 100 (kingdom, south Bēsadō)",
+  "label": "Polity 101 (kingdom, south Bēsadō)",
   "id": "polity-143s-0842w"
  },
  {
-  "code": 101,
+  "code": 102,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "aristocracy",
+  "structure": "sea kingdom",
+  "government": "sacred monarchy with a priestly senate",
   "population": 3402615,
   "area_km2": 185156,
   "where": "island",
@@ -5953,38 +5996,37 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 15 (contemplative school, southeast Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.994
    ]
   ],
-  "special": "invented its own paper and keeps the method secret",
-  "special_key": "paper",
+  "special": "its constitution is sung, not written, kept by a choir of law-singers",
+  "special_key": "sung-law",
   "known_for": [
    "fish",
    "timber"
   ],
-  "founded_years_ago": 170,
+  "founded_years_ago": 660,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     31,
     23,
     4
-   ],
-   "tributary_of": 4
+   ]
   },
-  "label": "Polity 101 (kingdom, island)",
+  "label": "Polity 102 (sea kingdom, island)",
   "id": "polity-511s-0827w"
  },
  {
-  "code": 102,
+  "code": 103,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "diarchy",
+  "structure": "federation of peoples",
+  "government": "military state with a citizens' assembly",
   "population": 3402329,
   "area_km2": 86421,
   "where": "west Selidō",
@@ -6006,8 +6048,8 @@
   "majority_language": "Family 5 (west Selidō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 2 (ancestor-state cult, west Selidō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -6018,30 +6060,30 @@
     0.161
    ]
   ],
-  "special": "its assembly meets at a great rock, under open sky",
-  "special_key": "assembly-rock",
+  "special": "exiles instead of executing, and its exiles form colonies abroad",
+  "special_key": "exile",
   "known_for": [
    "incense and resins",
    "wool"
   ],
-  "founded_years_ago": 170,
+  "founded_years_ago": 670,
   "claims_empires": [
-   0
+   5
   ],
   "relations": {
    "neighbours": [
     21
    ],
-   "vassal_of": 21
+   "protectorate_of": 3
   },
-  "label": "Polity 102 (kingdom, west Selidō)",
+  "label": "Polity 103 (federation of peoples, west Selidō)",
   "id": "polity-378s-1449w"
  },
  {
-  "code": 103,
+  "code": 104,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "elective monarchy",
+  "structure": "elective kingdom",
+  "government": "theocracy with an oracle's veto",
   "population": 3378306,
   "area_km2": 207494,
   "where": "southwest Bēsadō",
@@ -6063,8 +6105,8 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 8 (temple pantheon and oracles, west Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -6075,27 +6117,27 @@
     0.026
    ]
   ],
-  "special": "a living saint advises its rulers, and has outlived several",
-  "special_key": "living-saint",
+  "special": "no one under sixty may hold office",
+  "special_key": "elders-rule",
   "known_for": [
    "fine woods",
    "spices"
   ],
-  "founded_years_ago": 520,
+  "founded_years_ago": 560,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     50
    ]
   },
-  "label": "Polity 103 (kingdom, southwest Bēsadō)",
+  "label": "Polity 104 (elective kingdom, southwest Bēsadō)",
   "id": "polity-101s-1159w"
  },
  {
-  "code": 104,
+  "code": 105,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "guild state",
+  "structure": "federation of peoples",
+  "government": "aristocracy with a citizens' assembly",
   "population": 3301713,
   "area_km2": 143842,
   "where": "northwest Ēkudō",
@@ -6117,8 +6159,8 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 23 (sea-lane cult, island)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -6129,29 +6171,29 @@
     0.3
    ]
   ],
-  "special": "its year is counted from the flood, and the flood-priests set the taxes",
-  "special_key": "floods",
+  "special": "lives on the tolls of a great river",
+  "special_key": "river-tolls",
   "known_for": [
    "timber",
    "grain"
   ],
-  "founded_years_ago": 160,
+  "founded_years_ago": 280,
   "claims_empires": [
-   4
+   0
   ],
   "relations": {
    "neighbours": [
     19
    ]
   },
-  "label": "Polity 104 (kingdom, northwest Ēkudō)",
+  "label": "Polity 105 (federation of peoples, northwest Ēkudō)",
   "id": "polity-557n-0148e"
  },
  {
-  "code": 105,
+  "code": 106,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "council of elders",
+  "structure": "kingdom",
+  "government": "hereditary monarchy",
   "population": 3252641,
   "area_km2": 186486,
   "where": "southeast Bēsadō",
@@ -6173,33 +6215,33 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 15 (contemplative school, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.994
    ]
   ],
-  "special": "has a chamber of the dead, consulted through mediums",
-  "special_key": "chamber-dead",
+  "special": "keeps a calendar unlike any neighbour's, which makes treaties hard",
+  "special_key": "calendar",
   "known_for": [
    "timber",
    "rice"
   ],
-  "founded_years_ago": 200,
+  "founded_years_ago": 130,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 105 (feudal kingdom, southeast Bēsadō)",
+  "label": "Polity 106 (kingdom, southeast Bēsadō)",
   "id": "polity-174s-0319w"
  },
  {
-  "code": 106,
+  "code": 107,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "guild state",
+  "government": "hereditary monarchy",
   "population": 3224818,
   "area_km2": 263836,
   "where": "southeast Bēsadō",
@@ -6221,32 +6263,32 @@
   "majority_language": "Family 20 (southeast Bēsadō desert herders)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 50 (city-power cult, southeast Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.991
    ]
   ],
-  "special": "a land of canals, where every village is reached by boat",
-  "special_key": "canals",
+  "special": "its capital stands on a bridge, and the bridge is the oldest building in the land",
+  "special_key": "bridge-city",
   "known_for": [
    "spices",
    "fine woods"
   ],
-  "founded_years_ago": 280,
+  "founded_years_ago": 700,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 106 (kingdom, southeast Bēsadō)",
+  "label": "Polity 107 (kingdom, southeast Bēsadō)",
   "id": "polity-220s-0248w"
  },
  {
-  "code": 107,
+  "code": 108,
   "tier": "mid",
-  "structure": "kingdom",
+  "structure": "sea kingdom",
   "government": "theocracy",
   "population": 3191741,
   "area_km2": 140333,
@@ -6269,8 +6311,8 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 6 (state god-husbandry, northeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -6281,14 +6323,16 @@
     0.011
    ]
   ],
-  "special": "exiles instead of executing, and its exiles form colonies abroad",
-  "special_key": "exile",
+  "special": "builds roads for its neighbours in return for their tolls",
+  "special_key": "road-builders",
   "known_for": [
    "fish",
    "rice"
   ],
-  "founded_years_ago": 860,
-  "claims_empires": [],
+  "founded_years_ago": 540,
+  "claims_empires": [
+   1
+  ],
   "relations": {
    "neighbours": [
     1,
@@ -6296,14 +6340,14 @@
    ],
    "vassal_of": 1
   },
-  "label": "Polity 107 (kingdom, island)",
+  "label": "Polity 108 (sea kingdom, island)",
   "id": "polity-379n-1678e"
  },
  {
-  "code": 108,
+  "code": 109,
   "tier": "mid",
-  "structure": "corridor state",
-  "government": "hereditary monarchy with an oracle's veto",
+  "structure": "sea kingdom",
+  "government": "hereditary monarchy",
   "population": 3121934,
   "area_km2": 154959,
   "where": "southeast Ēkudō",
@@ -6325,21 +6369,21 @@
   "majority_language": "Family 12 (southeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 30 (festival league, southeast Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.993
    ]
   ],
-  "special": "lives on the tolls of a great river",
-  "special_key": "river-tolls",
+  "special": "a land of canals, where every village is reached by boat",
+  "special_key": "canals",
   "known_for": [
    "rice",
    "fish"
   ],
-  "founded_years_ago": 160,
+  "founded_years_ago": 430,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -6347,14 +6391,14 @@
    ],
    "vassal_of": 5
   },
-  "label": "Polity 108 (corridor state, southeast Ēkudō)",
+  "label": "Polity 109 (sea kingdom, southeast Ēkudō)",
   "id": "polity-197s-1401e"
  },
  {
-  "code": 109,
+  "code": 110,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "government": "oligarchy of great houses",
   "population": 3094154,
   "area_km2": 198087,
   "where": "southeast Bēsadō",
@@ -6376,35 +6420,35 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 23 (sea-lane cult, island)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.993
    ]
   ],
-  "special": "its constitution is sung, not written, kept by a choir of law-singers",
-  "special_key": "sung-law",
+  "special": "founded by a revolt of slaves, who still keep the day",
+  "special_key": "revolt",
   "known_for": [
    "rice",
    "ivory"
   ],
-  "founded_years_ago": 650,
+  "founded_years_ago": 480,
   "claims_empires": [],
   "relations": {
    "neighbours": [
-    135
+    138
    ]
   },
-  "label": "Polity 109 (kingdom, southeast Bēsadō)",
+  "label": "Polity 110 (kingdom, southeast Bēsadō)",
   "id": "polity-127s-0289w"
  },
  {
-  "code": 110,
+  "code": 111,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "sacred monarchy",
+  "government": "oligarchy of great houses",
   "population": 2968375,
   "area_km2": 226890,
   "where": "north Selidō",
@@ -6434,25 +6478,25 @@
     0.992
    ]
   ],
-  "special": "its capital is a fleet that never comes to harbour",
-  "special_key": "ship-capital",
+  "special": "a citizen's rank and history are tattooed, and the tattoo is the record",
+  "special_key": "tattoo-law",
   "known_for": [
    "fine woods",
    "fish"
   ],
-  "founded_years_ago": 690,
+  "founded_years_ago": 790,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 110 (kingdom, north Selidō)",
+  "label": "Polity 111 (kingdom, north Selidō)",
   "id": "polity-256s-1163w"
  },
  {
-  "code": 111,
+  "code": 112,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "military state",
+  "government": "elective monarchy",
   "population": 2915973,
   "area_km2": 170820,
   "where": "west Bēsadō",
@@ -6474,8 +6518,8 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 11 (ancestor ladder, south Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -6486,89 +6530,27 @@
     0.023
    ]
   ],
-  "special": "hosts pilgrims of every faith, and lives by their gifts",
-  "special_key": "pilgrim-hosts",
+  "special": "a queen and a king rule in alternate years",
+  "special_key": "alternate",
   "known_for": [
    "fine woods",
    "ivory"
   ],
-  "founded_years_ago": 480,
+  "founded_years_ago": 220,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     12
-   ],
-   "vassal_of": 12
-  },
-  "label": "Polity 111 (kingdom, west Bēsadō)",
-  "id": "polity-016n-0932w"
- },
- {
-  "code": 112,
-  "tier": "mid",
-  "structure": "colonial province",
-  "government": "governor of the home state",
-  "population": 2868528,
-  "area_km2": 146259,
-  "where": "west Bēsadō",
-  "capital_kind": "capital",
-  "central_cities": [
-   {
-    "lat": -0.3034,
-    "lon": -99.5361,
-    "pop": 1108000,
-    "tier": "Metropolis",
-    "setting": "River-mouth port"
-   }
-  ],
-  "seat": {
-   "lat": -0.04,
-   "lon": -99.36
-  },
-  "state_language": "Family 38 (island seafarers)",
-  "majority_language": "Family 38 (island seafarers)",
-  "court_language_differs": false,
-  "language_families": 2,
-  "state_religion": "Tradition 61 (mediums of a strange power, central Bēsadō)",
-  "religion_policy": "favours one tradition",
-  "peoples": [
-   [
-    "Hanëinkhē",
-    0.882
-   ],
-   [
-    "Gawipakh",
-    0.049
-   ],
-   [
-    "Nukhkhē",
-    0.048
-   ],
-   [
-    "Humans",
-    0.021
    ]
-  ],
-  "special": "its pearl divers form the senate",
-  "special_key": "pearl-divers",
-  "known_for": [
-   "dyes",
-   "rice"
-  ],
-  "founded_years_ago": 100,
-  "claims_empires": [],
-  "relations": {
-   "neighbours": [],
-   "colony_of": 2
   },
-  "label": "Polity 112 (colonial province, west Bēsadō)",
-  "id": "polity-000s-0994w"
+  "label": "Polity 112 (kingdom, west Bēsadō)",
+  "id": "polity-016n-0932w"
  },
  {
   "code": 113,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "merchant republic",
+  "structure": "principality",
+  "government": "oligarchy of great houses",
   "population": 2794716,
   "area_km2": 82673,
   "where": "southwest Ēkudō",
@@ -6598,14 +6580,16 @@
     0.991
    ]
   ],
-  "special": "a citizen's rank and history are tattooed, and the tattoo is the record",
-  "special_key": "tattoo-law",
+  "special": "claims to continue a fallen empire, and keeps its ruined capital as a shrine",
+  "special_key": "successor",
   "known_for": [
    "spices",
    "rice"
   ],
-  "founded_years_ago": 700,
-  "claims_empires": [],
+  "founded_years_ago": 510,
+  "claims_empires": [
+   3
+  ],
   "relations": {
    "neighbours": [
     11,
@@ -6613,14 +6597,14 @@
    ],
    "vassal_of": 11
   },
-  "label": "Polity 113 (kingdom, southwest Ēkudō)",
+  "label": "Polity 113 (principality, southwest Ēkudō)",
   "id": "polity-110s-0846e"
  },
  {
   "code": 114,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "structure": "sea kingdom",
+  "government": "aristocracy",
   "population": 2777532,
   "area_km2": 131165,
   "where": "southwest Ēkudō",
@@ -6650,27 +6634,27 @@
     0.994
    ]
   ],
-  "special": "builds the ships that every navy buys",
-  "special_key": "shipyards",
+  "special": "an office of forgetting removes names from records and from memory",
+  "special_key": "forgetting",
   "known_for": [
    "rice",
    "fish"
   ],
-  "founded_years_ago": 430,
+  "founded_years_ago": 190,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     55
    ]
   },
-  "label": "Polity 114 (kingdom, southwest Ēkudō)",
+  "label": "Polity 114 (sea kingdom, southwest Ēkudō)",
   "id": "polity-156s-0638e"
  },
  {
   "code": 115,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "hereditary monarchy with a magocratic council",
+  "government": "rotating crown",
   "population": 2776774,
   "area_km2": 138769,
   "where": "northeast Ēkudō",
@@ -6692,8 +6676,8 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 6 (state god-husbandry, northeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -6704,21 +6688,21 @@
     0.063
    ]
   ],
-  "special": "its rulers are chosen by lot from all citizens, once in a lifetime",
-  "special_key": "lot",
+  "special": "its ruling houses descend from pirates, and still keep their flags",
+  "special_key": "pirate-heirs",
   "known_for": [
    "spices",
    "fish"
   ],
-  "founded_years_ago": 650,
+  "founded_years_ago": 270,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
-    132,
+    134,
     1,
-    107
+    108
    ],
    "tributary_of": 1
   },
@@ -6728,8 +6712,8 @@
  {
   "code": 116,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "aristocracy",
+  "structure": "elective kingdom",
+  "government": "hereditary monarchy with a priestly senate",
   "population": 2745977,
   "area_km2": 185120,
   "where": "southeast Bēsadō",
@@ -6763,26 +6747,76 @@
     0.011
    ]
   ],
-  "special": "its great market is under a peace that no war may break",
-  "special_key": "market-peace",
+  "special": "its rulers must belong to a different faith from the majority, by law",
+  "special_key": "mixed-faith",
   "known_for": [
    "horses",
    "fish"
   ],
-  "founded_years_ago": 450,
+  "founded_years_ago": 160,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     34,
-    119
+    120
    ],
-   "rival": 119
+   "rival": 120
   },
-  "label": "Polity 116 (feudal kingdom, southeast Bēsadō)",
+  "label": "Polity 116 (elective kingdom, southeast Bēsadō)",
   "id": "polity-342s-0251w"
  },
  {
   "code": 117,
+  "tier": "mid",
+  "structure": "kingdom",
+  "government": "oligarchy of great houses with a merchants' chamber",
+  "population": 2728463,
+  "area_km2": 719918,
+  "where": "west Bēsadō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 11.9819,
+    "lon": -120.542,
+    "pop": 47000,
+    "tier": "Town",
+    "setting": "Oasis"
+   }
+  ],
+  "seat": {
+   "lat": 12.06,
+   "lon": -120.54
+  },
+  "state_language": "Family 2 (west Bēsadō grain farmers)",
+  "majority_language": "Family 2 (west Bēsadō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.987
+   ]
+  ],
+  "special": "water is apportioned by an ancient law, kept by blind water-judges",
+  "special_key": "oasis-law",
+  "known_for": [
+   "rice",
+   "incense and resins"
+  ],
+  "founded_years_ago": 570,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    43
+   ]
+  },
+  "label": "Polity 117 (kingdom, west Bēsadō)",
+  "id": "polity-121n-1205w"
+ },
+ {
+  "code": 118,
   "tier": "mid",
   "structure": "Nahkhē hold",
   "government": "council of elders",
@@ -6807,8 +6841,8 @@
   "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Nahkhē",
@@ -6823,28 +6857,29 @@
     0.03
    ]
   ],
-  "special": "duelling is the court of last appeal",
-  "special_key": "duel",
+  "special": "forgives all debts every fiftieth year",
+  "special_key": "debt-jubilee",
   "known_for": [
    "dyes",
    "fish"
   ],
-  "founded_years_ago": 280,
+  "founded_years_ago": 190,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     8,
     37
-   ]
+   ],
+   "tributary_of": 8
   },
-  "label": "Polity 117 (Nahkhē hold, southeast Ēkudō)",
+  "label": "Polity 118 (Nahkhē hold, southeast Ēkudō)",
   "id": "polity-008n-1250e"
  },
  {
-  "code": 118,
+  "code": 119,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "council of elders",
+  "structure": "principality",
+  "government": "sacred monarchy",
   "population": 2535369,
   "area_km2": 246988,
   "where": "large-island",
@@ -6874,25 +6909,25 @@
     0.992
    ]
   ],
-  "special": "keeps granaries for seven years, and has not known famine in centuries",
-  "special_key": "famine-stores",
+  "special": "its fishing grounds are shared by a treaty older than the state",
+  "special_key": "fishing-law",
   "known_for": [
    "fish",
    "rice"
   ],
-  "founded_years_ago": 150,
+  "founded_years_ago": 600,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 118 (kingdom, large-island)",
+  "label": "Polity 119 (principality, large-island)",
   "id": "polity-159s-0046e"
  },
  {
-  "code": 119,
+  "code": 120,
   "tier": "mid",
   "structure": "feudal kingdom",
-  "government": "hereditary monarchy",
+  "government": "council of elders",
   "population": 2534217,
   "area_km2": 218347,
   "where": "southeast Bēsadō",
@@ -6922,13 +6957,13 @@
     0.993
    ]
   ],
-  "special": "rings the hours from bell towers in every village, and the bells carry the law",
-  "special_key": "bells",
+  "special": "its capital is a fleet that never comes to harbour",
+  "special_key": "ship-capital",
   "known_for": [
    "horses",
    "fish"
   ],
-  "founded_years_ago": 270,
+  "founded_years_ago": 840,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -6937,14 +6972,14 @@
    ],
    "rival": 116
   },
-  "label": "Polity 119 (feudal kingdom, southeast Bēsadō)",
+  "label": "Polity 120 (feudal kingdom, southeast Bēsadō)",
   "id": "polity-419s-0283w"
  },
  {
-  "code": 120,
+  "code": 121,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "government": "communal federation",
   "population": 2458133,
   "area_km2": 115073,
   "where": "west Selidō",
@@ -6966,23 +7001,23 @@
   "majority_language": "Family 5 (west Selidō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 2 (ancestor-state cult, west Selidō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.993
    ]
   ],
-  "special": "fights ritual wars with its neighbours by agreed rules, in a set season",
-  "special_key": "ritual-war",
+  "special": "guest-right so strict that enemies may visit in safety",
+  "special_key": "guest-right",
   "known_for": [
    "timber",
    "fish"
   ],
-  "founded_years_ago": 310,
+  "founded_years_ago": 380,
   "claims_empires": [
-   0
+   5
   ],
   "relations": {
    "neighbours": [
@@ -6990,14 +7025,14 @@
    ],
    "vassal_of": 21
   },
-  "label": "Polity 120 (kingdom, west Selidō)",
+  "label": "Polity 121 (kingdom, west Selidō)",
   "id": "polity-450s-1434w"
  },
  {
-  "code": 121,
+  "code": 122,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "hereditary monarchy",
+  "structure": "corridor state",
+  "government": "aristocracy",
   "population": 2331468,
   "area_km2": 75883,
   "where": "west Bēsadō",
@@ -7027,15 +7062,15 @@
     0.994
    ]
   ],
-  "special": "every child is schooled at the state's expense, and the schools are its pride",
-  "special_key": "schools",
+  "special": "its year is counted from the flood, and the flood-priests set the taxes",
+  "special_key": "floods",
   "known_for": [
    "ivory",
    "rice"
   ],
-  "founded_years_ago": 240,
+  "founded_years_ago": 290,
   "claims_empires": [
-   5
+   4
   ],
   "relations": {
    "neighbours": [
@@ -7044,14 +7079,14 @@
    ],
    "vassal_of": 6
   },
-  "label": "Polity 121 (kingdom, west Bēsadō)",
+  "label": "Polity 122 (corridor state, west Bēsadō)",
   "id": "polity-022s-1171w"
  },
  {
-  "code": 122,
+  "code": 123,
   "tier": "mid",
-  "structure": "feudal kingdom",
-  "government": "hereditary monarchy",
+  "structure": "federation of peoples",
+  "government": "memory council",
   "population": 2135771,
   "area_km2": 82607,
   "where": "northwest Ēkudō",
@@ -7073,8 +7108,8 @@
   "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -7089,15 +7124,15 @@
     0.2
    ]
   ],
-  "special": "rules many peoples under one law, each with its own courts",
-  "special_key": "multi",
+  "special": "Lamhankhē advisers have served every dynasty for two thousand years",
+  "special_key": "lamhankhe",
   "known_for": [
    "silk",
    "fish"
   ],
-  "founded_years_ago": 520,
+  "founded_years_ago": 890,
   "claims_empires": [
-   4
+   0
   ],
   "relations": {
    "neighbours": [
@@ -7105,15 +7140,15 @@
     7,
     86
    ],
-   "tributary_of": 7
+   "protectorate_of": 21
   },
-  "label": "Polity 122 (feudal kingdom, northwest Ēkudō)",
+  "label": "Polity 123 (federation of peoples, northwest Ēkudō)",
   "id": "polity-431n-0381e"
  },
  {
-  "code": 123,
+  "code": 124,
   "tier": "mid",
-  "structure": "kingdom",
+  "structure": "elective kingdom",
   "government": "magocracy",
   "population": 2119886,
   "area_km2": 191197,
@@ -7144,29 +7179,29 @@
     0.993
    ]
   ],
-  "special": "lives by hiring out its soldiers to its neighbours",
-  "special_key": "mercenaries",
+  "special": "its rulers hold a mana well, and the well's rent pays for everything",
+  "special_key": "mana-well",
   "known_for": [
    "pearls",
    "fish"
   ],
-  "founded_years_ago": 670,
+  "founded_years_ago": 390,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 123 (kingdom, large-island)",
+  "label": "Polity 124 (elective kingdom, large-island)",
   "id": "polity-100s-1629e"
  },
  {
-  "code": 124,
+  "code": 125,
   "tier": "mid",
   "structure": "pastoral confederation",
-  "government": "council of elders",
+  "government": "khan and kurultai",
   "population": 1810836,
   "area_km2": 1227920,
   "where": "northeast Ēkudō",
-  "capital_kind": "seasonal seat",
+  "capital_kind": "moving court",
   "central_cities": [
    {
     "lat": 60.0189,
@@ -7184,33 +7219,33 @@
   "majority_language": "Family 31 (northeast Ēkudō steppe herders)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 5 (law-keeping community, northeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.993
    ]
   ],
-  "special": "counts its people by their cattle, and a census is a great festival",
-  "special_key": "cattle-law",
+  "special": "taxes the salt roads that cross it, and its officials are paid in salt",
+  "special_key": "salt-roads",
   "known_for": [
    "horses",
    "wool"
   ],
-  "founded_years_ago": 280,
+  "founded_years_ago": 580,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 124 (pastoral confederation, northeast Ēkudō)",
+  "label": "Polity 125 (pastoral confederation, northeast Ēkudō)",
   "id": "polity-603n-1349e"
  },
  {
-  "code": 125,
+  "code": 126,
   "tier": "mid",
   "structure": "kingdom",
-  "government": "guild state",
+  "government": "hereditary monarchy with an oracle's veto",
   "population": 1807684,
   "area_km2": 60051,
   "where": "northeast Ēkudō",
@@ -7232,35 +7267,96 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 13 (rebirth lineages, northeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.989
    ]
   ],
-  "special": "its ruler has been a child for three reigns running",
-  "special_key": "child-ruler",
+  "special": "has no written law, and a famous memory of judgements",
+  "special_key": "no-written-law",
   "known_for": [
    "incense and resins",
    "furs"
   ],
-  "founded_years_ago": 390,
+  "founded_years_ago": 630,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     35
    ]
   },
-  "label": "Polity 125 (kingdom, northeast Ēkudō)",
+  "label": "Polity 126 (kingdom, northeast Ēkudō)",
   "id": "polity-490n-1217e"
  },
  {
-  "code": 126,
+  "code": 127,
   "tier": "mid",
-  "structure": "kingdom",
-  "government": "council of elders with a council of the dead",
+  "structure": "colonial province",
+  "government": "memory council",
+  "population": 1671137,
+  "area_km2": 94743,
+  "where": "south Bēsadō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -10.6713,
+    "lon": -87.8467,
+    "pop": 203000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": -10.58,
+   "lon": -87.76
+  },
+  "state_language": "Family 2 (west Bēsadō grain farmers)",
+  "majority_language": "Family 2 (west Bēsadō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 49 (sacrificial temple cult, southeast Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Nukhkhē",
+    0.622
+   ],
+   [
+    "Humans",
+    0.323
+   ],
+   [
+    "Hirkhē",
+    0.036
+   ],
+   [
+    "Hunkhē",
+    0.015
+   ]
+  ],
+  "special": "makes glass that no one else can make, and guards the secret by law",
+  "special_key": "glass",
+  "known_for": [
+   "feathers and hides",
+   "dyes"
+  ],
+  "founded_years_ago": 450,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 7
+  },
+  "label": "Polity 127 (colonial province, south Bēsadō)",
+  "id": "polity-106s-0878w"
+ },
+ {
+  "code": 128,
+  "tier": "mid",
+  "structure": "federation of peoples",
+  "government": "elective monarchy",
   "population": 1501909,
   "area_km2": 108557,
   "where": "east Bēsadō",
@@ -7282,8 +7378,8 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 44 (dream readers, central Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -7294,13 +7390,13 @@
     0.4
    ]
   ],
-  "special": "its capital is a fleet that never comes to harbour",
-  "special_key": "ship-capital",
+  "special": "lives by hiring out its soldiers to its neighbours",
+  "special_key": "mercenaries",
   "known_for": [
    "fish",
    "fine woods"
   ],
-  "founded_years_ago": 510,
+  "founded_years_ago": 390,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -7308,11 +7404,11 @@
     68
    ]
   },
-  "label": "Polity 126 (kingdom, east Bēsadō)",
+  "label": "Polity 128 (federation of peoples, east Bēsadō)",
   "id": "polity-087n-0690w"
  },
  {
-  "code": 127,
+  "code": 129,
   "tier": "small",
   "structure": "principality",
   "government": "aristocracy",
@@ -7345,30 +7441,31 @@
     0.992
    ]
   ],
-  "special": "recognised by none of its neighbours, and governing well",
-  "special_key": "unrecognised",
+  "special": "pays a tribute each year that is a ritual, not a burden",
+  "special_key": "tribute-ritual",
   "known_for": [
    "wool",
    "spices"
   ],
-  "founded_years_ago": 410,
+  "founded_years_ago": 880,
   "claims_empires": [
-   1
+   7
   ],
   "relations": {
    "neighbours": [
     3,
     75
-   ]
+   ],
+   "vassal_of": 3
   },
-  "label": "Polity 127 (principality, south Ēkudō)",
+  "label": "Polity 129 (principality, south Ēkudō)",
   "id": "polity-316s-0943e"
  },
  {
-  "code": 128,
+  "code": 130,
   "tier": "small",
   "structure": "principality",
-  "government": "oligarchy of great houses",
+  "government": "temple state",
   "population": 1402569,
   "area_km2": 79404,
   "where": "southeast Ēkudō",
@@ -7408,24 +7505,21 @@
    "furs",
    "timber"
   ],
-  "founded_years_ago": 730,
-  "claims_empires": [
-   6
-  ],
+  "founded_years_ago": 400,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     5
-   ],
-   "vassal_of": 5
+   ]
   },
-  "label": "Polity 128 (principality, southeast Ēkudō)",
+  "label": "Polity 130 (principality, southeast Ēkudō)",
   "id": "polity-301s-1352e"
  },
  {
-  "code": 129,
+  "code": 131,
   "tier": "small",
   "structure": "principality",
-  "government": "theocracy",
+  "government": "aristocracy",
   "population": 1370266,
   "area_km2": 106541,
   "where": "south Bēsadō",
@@ -7455,25 +7549,25 @@
     0.995
    ]
   ],
-  "special": "a buffer state whose heirs are raised at its neighbours' courts",
-  "special_key": "hostage",
+  "special": "recognised by none of its neighbours, and governing well",
+  "special_key": "unrecognised",
   "known_for": [
    "spices",
    "fine woods"
   ],
-  "founded_years_ago": 170,
+  "founded_years_ago": 770,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 129 (principality, south Bēsadō)",
+  "label": "Polity 131 (principality, south Bēsadō)",
   "id": "polity-211s-0870w"
  },
  {
-  "code": 130,
+  "code": 132,
   "tier": "small",
   "structure": "principality",
-  "government": "hereditary monarchy",
+  "government": "elective monarchy",
   "population": 1358449,
   "area_km2": 91437,
   "where": "southeast Ēkudō",
@@ -7503,27 +7597,27 @@
     0.995
    ]
   ],
-  "special": "has no border guards at all, by long custom",
-  "special_key": "open-borders",
+  "special": "floats great timber rafts down its rivers to the sea",
+  "special_key": "timber-rafts",
   "known_for": [
    "fine woods",
    "fish"
   ],
-  "founded_years_ago": 1160,
+  "founded_years_ago": 170,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     71
    ]
   },
-  "label": "Polity 130 (principality, southeast Ēkudō)",
+  "label": "Polity 132 (principality, southeast Ēkudō)",
   "id": "polity-116s-1419e"
  },
  {
-  "code": 131,
+  "code": 133,
   "tier": "small",
   "structure": "principality",
-  "government": "rotating crown",
+  "government": "temple state",
   "population": 1312479,
   "area_km2": 55740,
   "where": "west Bēsadō",
@@ -7545,8 +7639,8 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 8 (temple pantheon and oracles, west Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
@@ -7557,15 +7651,15 @@
     0.087
    ]
   ],
-  "special": "pays a tribute each year that is a ritual, not a burden",
-  "special_key": "tribute-ritual",
+  "special": "has no border guards at all, by long custom",
+  "special_key": "open-borders",
   "known_for": [
    "rice",
    "fish"
   ],
-  "founded_years_ago": 180,
+  "founded_years_ago": 1170,
   "claims_empires": [
-   5
+   4
   ],
   "relations": {
    "neighbours": [
@@ -7573,14 +7667,14 @@
    ],
    "vassal_of": 6
   },
-  "label": "Polity 131 (principality, west Bēsadō)",
+  "label": "Polity 133 (principality, west Bēsadō)",
   "id": "polity-018s-1074w"
  },
  {
-  "code": 132,
+  "code": 134,
   "tier": "small",
-  "structure": "principality",
-  "government": "aristocracy",
+  "structure": "city-state",
+  "government": "magocracy",
   "population": 1310475,
   "area_km2": 46890,
   "where": "northeast Ēkudō",
@@ -7614,15 +7708,15 @@
     0.01
    ]
   ],
-  "special": "its fishing grounds are shared by a treaty older than the state",
-  "special_key": "fishing-law",
+  "special": "a buffer state whose heirs are raised at its neighbours' courts",
+  "special_key": "hostage",
   "known_for": [
    "spices",
    "rice"
   ],
-  "founded_years_ago": 1320,
+  "founded_years_ago": 540,
   "claims_empires": [
-   3
+   1
   ],
   "relations": {
    "neighbours": [
@@ -7630,11 +7724,11 @@
     1
    ]
   },
-  "label": "Polity 132 (principality, northeast Ēkudō)",
+  "label": "Polity 134 (city-state, northeast Ēkudō)",
   "id": "polity-344n-1611e"
  },
  {
-  "code": 133,
+  "code": 135,
   "tier": "small",
   "structure": "Dalkhē hold",
   "government": "council of elders",
@@ -7659,8 +7753,8 @@
   "majority_language": "Family 12 (southeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Local: hearth and field powers",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Dalkhē",
@@ -7681,19 +7775,19 @@
    "silk",
    "timber"
   ],
-  "founded_years_ago": 300,
+  "founded_years_ago": 710,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 133 (Dalkhē hold, southeast Ēkudō)",
+  "label": "Polity 135 (Dalkhē hold, southeast Ēkudō)",
   "id": "polity-193s-1317e"
  },
  {
-  "code": 134,
+  "code": 136,
   "tier": "small",
   "structure": "principality",
-  "government": "theocracy",
+  "government": "hereditary monarchy",
   "population": 1184520,
   "area_km2": 90886,
   "where": "large-island",
@@ -7723,25 +7817,77 @@
     0.993
    ]
   ],
-  "special": "its ancestors' halls are the seats of government",
-  "special_key": "ancestor-halls",
+  "special": "its rulers are chosen by lot from all citizens, once in a lifetime",
+  "special_key": "lot",
   "known_for": [
    "pearls",
    "dyes"
   ],
-  "founded_years_ago": 220,
+  "founded_years_ago": 660,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 134 (principality, large-island)",
+  "label": "Polity 136 (principality, large-island)",
   "id": "polity-038s-0192e"
  },
  {
-  "code": 135,
+  "code": 137,
+  "tier": "small",
+  "structure": "marsh realm",
+  "government": "military state",
+  "population": 1150819,
+  "area_km2": 37710,
+  "where": "south Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 6.3599,
+    "lon": 93.5596,
+    "pop": 81000,
+    "tier": "Town",
+    "setting": "River port"
+   }
+  ],
+  "seat": {
+   "lat": 6.36,
+   "lon": 93.38
+  },
+  "state_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Gulikhē",
+    0.965
+   ],
+   [
+    "Humans",
+    0.035
+   ]
+  ],
+  "special": "lives on the tolls of a great river",
+  "special_key": "river-tolls",
+  "known_for": [
+   "rice",
+   "incense and resins"
+  ],
+  "founded_years_ago": 850,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": []
+  },
+  "label": "Polity 137 (marsh realm, south Ēkudō)",
+  "id": "polity-064n-0934e"
+ },
+ {
+  "code": 138,
   "tier": "small",
   "structure": "principality",
-  "government": "memory council",
+  "government": "theocracy",
   "population": 1127235,
   "area_km2": 64578,
   "where": "southeast Bēsadō",
@@ -7771,27 +7917,82 @@
     0.994
    ]
   ],
-  "special": "writes in a script that no neighbour can read",
-  "special_key": "letters",
+  "special": "its great market is under a peace that no war may break",
+  "special_key": "market-peace",
   "known_for": [
    "fine woods",
    "rice"
   ],
-  "founded_years_ago": 1240,
+  "founded_years_ago": 730,
   "claims_empires": [],
   "relations": {
    "neighbours": [
-    109
+    110
    ]
   },
-  "label": "Polity 135 (principality, southeast Bēsadō)",
+  "label": "Polity 138 (principality, southeast Bēsadō)",
   "id": "polity-077s-0258w"
  },
  {
-  "code": 136,
+  "code": 139,
+  "tier": "small",
+  "structure": "colonial province",
+  "government": "governor of the home state",
+  "population": 1101300,
+  "area_km2": 53859,
+  "where": "northeast Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 30.3453,
+    "lon": 138.2959,
+    "pop": 167000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 30.06,
+   "lon": 138.38
+  },
+  "state_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Nahkhē ways (tide and current powers)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Nahkhē",
+    0.752
+   ],
+   [
+    "Humans",
+    0.246
+   ]
+  ],
+  "special": "closes its harbour with a great chain, and every ship pays to pass",
+  "special_key": "harbour-chain",
+  "known_for": [
+   "fine woods",
+   "fish"
+  ],
+  "founded_years_ago": 860,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    91
+   ],
+   "colony_of": 7
+  },
+  "label": "Polity 139 (colonial province, northeast Ēkudō)",
+  "id": "polity-301n-1384e"
+ },
+ {
+  "code": 140,
   "tier": "small",
   "structure": "principality",
-  "government": "oligarchy of great houses",
+  "government": "theocracy",
   "population": 1056748,
   "area_km2": 78707,
   "where": "west Bēsadō",
@@ -7821,25 +8022,25 @@
     0.993
    ]
   ],
-  "special": "recognised by none of its neighbours, and governing well",
-  "special_key": "unrecognised",
+  "special": "lies on an eclipse track; its law turns on the eclipses, when oaths and debts end",
+  "special_key": "eclipse",
   "known_for": [
    "spices",
    "fish"
   ],
-  "founded_years_ago": 700,
+  "founded_years_ago": 280,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 136 (principality, west Bēsadō)",
+  "label": "Polity 140 (principality, west Bēsadō)",
   "id": "polity-056n-1439w"
  },
  {
-  "code": 137,
+  "code": 141,
   "tier": "small",
-  "structure": "principality",
-  "government": "citizens' democracy",
+  "structure": "city-state",
+  "government": "guild state",
   "population": 1030946,
   "area_km2": 57217,
   "where": "large-island",
@@ -7873,25 +8074,25 @@
     0.35
    ]
   ],
-  "special": "only women may hold office",
-  "special_key": "women-rule",
+  "special": "the city-state is one enormous building",
+  "special_key": "one-building",
   "known_for": [
    "fish",
    "fine woods"
   ],
-  "founded_years_ago": 170,
+  "founded_years_ago": 1010,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 137 (principality, large-island)",
+  "label": "Polity 141 (city-state, large-island)",
   "id": "polity-099n-1437e"
  },
  {
-  "code": 138,
+  "code": 142,
   "tier": "small",
   "structure": "principality",
-  "government": "sacred monarchy",
+  "government": "council of elders",
   "population": 1017183,
   "area_km2": 69191,
   "where": "south Ēkudō",
@@ -7921,30 +8122,28 @@
     0.992
    ]
   ],
-  "special": "once a year its ruler serves the poorest at table",
-  "special_key": "servant-day",
+  "special": "its capital is built among the bones of a giant beast",
+  "special_key": "dragon-bones",
   "known_for": [
    "fine woods",
    "rice"
   ],
-  "founded_years_ago": 1280,
-  "claims_empires": [
-   1
-  ],
+  "founded_years_ago": 140,
+  "claims_empires": [],
   "relations": {
    "neighbours": [
     75,
     80
    ]
   },
-  "label": "Polity 138 (principality, south Ēkudō)",
+  "label": "Polity 142 (principality, south Ēkudō)",
   "id": "polity-281s-0908e"
  },
  {
-  "code": 139,
+  "code": 143,
   "tier": "small",
   "structure": "principality",
-  "government": "hereditary monarchy",
+  "government": "merchant republic",
   "population": 950292,
   "area_km2": 49804,
   "where": "northwest Ēkudō",
@@ -7966,8 +8165,8 @@
   "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -7978,13 +8177,13 @@
     0.3
    ]
   ],
-  "special": "founded by refugees from a fallen state across the sea",
-  "special_key": "refugees",
+  "special": "rings the hours from bell towers in every village, and the bells carry the law",
+  "special_key": "bells",
   "known_for": [
    "silk",
    "fish"
   ],
-  "founded_years_ago": 780,
+  "founded_years_ago": 430,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -7992,14 +8191,14 @@
    ],
    "vassal_of": 7
   },
-  "label": "Polity 139 (principality, northwest Ēkudō)",
+  "label": "Polity 143 (principality, northwest Ēkudō)",
   "id": "polity-498n-0492e"
  },
  {
-  "code": 140,
+  "code": 144,
   "tier": "small",
-  "structure": "principality",
-  "government": "council of elders",
+  "structure": "city-state",
+  "government": "citizens' democracy",
   "population": 918233,
   "area_km2": 38089,
   "where": "northeast Ēkudō",
@@ -8037,24 +8236,224 @@
     0.031
    ]
   ],
-  "special": "has no border guards at all, by long custom",
-  "special_key": "open-borders",
+  "special": "writes in a script that no neighbour can read",
+  "special_key": "letters",
   "known_for": [
    "fish",
    "timber"
   ],
-  "founded_years_ago": 930,
-  "claims_empires": [],
+  "founded_years_ago": 940,
+  "claims_empires": [
+   1
+  ],
   "relations": {
    "neighbours": [
     38
-   ]
+   ],
+   "protectorate_of": 21
   },
-  "label": "Polity 140 (principality, northeast Ēkudō)",
+  "label": "Polity 144 (city-state, northeast Ēkudō)",
   "id": "polity-525n-1665e"
  },
  {
-  "code": 141,
+  "code": 145,
+  "tier": "small",
+  "structure": "colony",
+  "government": "charter company",
+  "population": 850120,
+  "area_km2": 29422,
+  "where": "west Bēsadō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -0.3034,
+    "lon": -99.5361,
+    "pop": 1108000,
+    "tier": "Metropolis",
+    "setting": "River-mouth port"
+   }
+  ],
+  "seat": {
+   "lat": -0.04,
+   "lon": -99.36
+  },
+  "state_language": "Family 38 (island seafarers)",
+  "majority_language": "Family 38 (island seafarers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 61 (mediums of a strange power, central Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Hanëinkhē",
+    0.995
+   ]
+  ],
+  "special": "keeps a calendar unlike any neighbour's, which makes treaties hard",
+  "special_key": "calendar",
+  "known_for": [
+   "dyes",
+   "fish"
+  ],
+  "founded_years_ago": 870,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 7
+  },
+  "label": "Polity 145 (colony, west Bēsadō)",
+  "id": "polity-000s-0994w"
+ },
+ {
+  "code": 146,
+  "tier": "small",
+  "structure": "colony",
+  "government": "governor of the home state",
+  "population": 791675,
+  "area_km2": 49212,
+  "where": "central Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 16.4032,
+    "lon": 103.3154,
+    "pop": 86000,
+    "tier": "Town",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 16.26,
+   "lon": 102.88
+  },
+  "state_language": "Family 10 (north Ēkudō grain farmers)",
+  "majority_language": "Family 10 (north Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Nahkhē",
+    0.477
+   ],
+   [
+    "Humans",
+    0.457
+   ],
+   [
+    "Gulikhē",
+    0.062
+   ]
+  ],
+  "special": "its ancestors' halls are the seats of government",
+  "special_key": "ancestor-halls",
+  "known_for": [
+   "rice",
+   "fish"
+  ],
+  "founded_years_ago": 650,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    2
+   ],
+   "colony_of": 3
+  },
+  "label": "Polity 146 (colony, central Ēkudō)",
+  "id": "polity-163n-1029e"
+ },
+ {
+  "code": 147,
+  "tier": "small",
+  "structure": "paramount chiefdom",
+  "government": "council of elders",
+  "population": 693697,
+  "area_km2": 65424,
+  "where": "island",
+  "capital_kind": "seat (a chief's town)",
+  "central_cities": [],
+  "seat": {
+   "lat": 21.92,
+   "lon": 47.33
+  },
+  "state_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.993
+   ]
+  ],
+  "special": "its capital is built among the bones of a giant beast",
+  "special_key": "dragon-bones",
+  "known_for": [
+   "fine woods",
+   "spices"
+  ],
+  "founded_years_ago": 570,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": []
+  },
+  "label": "Polity 147 (paramount chiefdom, island)",
+  "id": "polity-219n-0473e"
+ },
+ {
+  "code": 148,
+  "tier": "small",
+  "structure": "colonial province",
+  "government": "governor of the home state",
+  "population": 657246,
+  "area_km2": 54861,
+  "where": "southeast Bēsadō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -14.0256,
+    "lon": -18.0615,
+    "pop": 112000,
+    "tier": "City",
+    "setting": "River-mouth port"
+   }
+  ],
+  "seat": {
+   "lat": -13.59,
+   "lon": -18.24
+  },
+  "state_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 2,
+  "state_religion": "Tradition 26 (lineage law, southeast Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.994
+   ]
+  ],
+  "special": "only women may hold office",
+  "special_key": "women-rule",
+  "known_for": [
+   "fine woods",
+   "dyes"
+  ],
+  "founded_years_ago": 470,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 3
+  },
+  "label": "Polity 148 (colonial province, southeast Bēsadō)",
+  "id": "polity-136s-0182w"
+ },
+ {
+  "code": 149,
   "tier": "small",
   "structure": "principality",
   "government": "sacred monarchy",
@@ -8079,21 +8478,21 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 23 (sea-lane cult, island)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
     0.991
    ]
   ],
-  "special": "once a year its ruler serves the poorest at table",
-  "special_key": "servant-day",
+  "special": "its pearl divers form the senate",
+  "special_key": "pearl-divers",
   "known_for": [
    "dyes",
    "fish"
   ],
-  "founded_years_ago": 850,
+  "founded_years_ago": 1120,
   "claims_empires": [],
   "relations": {
    "neighbours": [
@@ -8101,11 +8500,51 @@
    ],
    "vassal_of": 16
   },
-  "label": "Polity 141 (principality, central Nuzudō)",
+  "label": "Polity 149 (principality, central Nuzudō)",
   "id": "polity-210n-0264e"
  },
  {
-  "code": 142,
+  "code": 150,
+  "tier": "small",
+  "structure": "paramount chiefdom",
+  "government": "chief and council",
+  "population": 601454,
+  "area_km2": 61038,
+  "where": "southeast Bēsadō",
+  "capital_kind": "seat (a chief's town)",
+  "central_cities": [],
+  "seat": {
+   "lat": -13.98,
+   "lon": -24.83
+  },
+  "state_language": "Family 54 (southeast Bēsadō lowland relics)",
+  "majority_language": "Family 54 (southeast Bēsadō lowland relics)",
+  "court_language_differs": false,
+  "language_families": 2,
+  "state_religion": "Tradition 26 (lineage law, southeast Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.992
+   ]
+  ],
+  "special": "two official languages for two halves of its people, with translators as a ruling caste",
+  "special_key": "two-languages",
+  "known_for": [
+   "reindeer",
+   "wool"
+  ],
+  "founded_years_ago": 580,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": []
+  },
+  "label": "Polity 150 (paramount chiefdom, southeast Bēsadō)",
+  "id": "polity-140s-0248w"
+ },
+ {
+  "code": 151,
   "tier": "small",
   "structure": "principality",
   "government": "hereditary monarchy",
@@ -8138,25 +8577,171 @@
     0.992
    ]
   ],
-  "special": "forgives all debts every fiftieth year",
-  "special_key": "debt-jubilee",
+  "special": "a plague once emptied it, and its laws of quarantine are famous",
+  "special_key": "plague-memory",
   "known_for": [
    "spices",
    "fine woods"
   ],
-  "founded_years_ago": 1060,
+  "founded_years_ago": 1270,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 142 (principality, large-island)",
+  "label": "Polity 151 (principality, large-island)",
   "id": "polity-087n-0320e"
  },
  {
-  "code": 143,
+  "code": 152,
+  "tier": "small",
+  "structure": "pastoral confederation",
+  "government": "council of elders",
+  "population": 546246,
+  "area_km2": 233339,
+  "where": "south Bēsadō",
+  "capital_kind": "moving court",
+  "central_cities": [],
+  "seat": {
+   "lat": -60.01,
+   "lon": -69.75
+  },
+  "state_language": "Family 29 (south Bēsadō steppe herders)",
+  "majority_language": "Family 29 (south Bēsadō steppe herders)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Local: place-power covenants",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.991
+   ]
+  ],
+  "special": "breeds the war horses that its neighbours' armies ride",
+  "special_key": "horse-breeders",
+  "known_for": [
+   "reindeer",
+   "fish"
+  ],
+  "founded_years_ago": 490,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": []
+  },
+  "label": "Polity 152 (pastoral confederation, south Bēsadō)",
+  "id": "polity-600s-0698w"
+ },
+ {
+  "code": 153,
+  "tier": "small",
+  "structure": "colony",
+  "government": "governor of the home state",
+  "population": 458971,
+  "area_km2": 33789,
+  "where": "large-island",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -4.4344,
+    "lon": 160.5322,
+    "pop": 52000,
+    "tier": "Town",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": -4.52,
+   "lon": 160.62
+  },
+  "state_language": "Family 12 (southeast Ēkudō grain farmers)",
+  "majority_language": "Family 12 (southeast Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 63 (millenarian movement, large-island)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.951
+   ],
+   [
+    "Nahkhē",
+    0.041
+   ]
+  ],
+  "special": "a restored state, reborn after centuries under foreign rule",
+  "special_key": "restored",
+  "known_for": [
+   "fish",
+   "rice"
+  ],
+  "founded_years_ago": 190,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 21
+  },
+  "label": "Polity 153 (colony, large-island)",
+  "id": "polity-045s-1606e"
+ },
+ {
+  "code": 154,
+  "tier": "small",
+  "structure": "colony",
+  "government": "governor of the home state",
+  "population": 443776,
+  "area_km2": 19954,
+  "where": "east Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 15.6428,
+    "lon": 138.1201,
+    "pop": 175000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 15.51,
+   "lon": 137.86
+  },
+  "state_language": "Family 18 (northeast Ēkudō grain farmers)",
+  "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Nahkhē ways (tide and current powers)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Nahkhē",
+    0.759
+   ],
+   [
+    "Humans",
+    0.239
+   ]
+  ],
+  "special": "its rulers consult a college of seers before every war",
+  "special_key": "seers",
+  "known_for": [
+   "feathers and hides",
+   "dyes"
+  ],
+  "founded_years_ago": 1220,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 3
+  },
+  "label": "Polity 154 (colony, east Ēkudō)",
+  "id": "polity-155n-1379e"
+ },
+ {
+  "code": 155,
   "tier": "small",
   "structure": "principality",
-  "government": "oligarchy of great houses",
+  "government": "rotating crown",
   "population": 413650,
   "area_km2": 52580,
   "where": "west Bēsadō",
@@ -8186,25 +8771,126 @@
     0.993
    ]
   ],
-  "special": "rides war-beasts that no neighbour has tamed",
-  "special_key": "beasts",
+  "special": "its constitution is sung, not written, kept by a choir of law-singers",
+  "special_key": "sung-law",
   "known_for": [
    "fish",
    "rice"
   ],
-  "founded_years_ago": 1280,
+  "founded_years_ago": 270,
   "claims_empires": [],
   "relations": {
    "neighbours": []
   },
-  "label": "Polity 143 (principality, west Bēsadō)",
+  "label": "Polity 155 (principality, west Bēsadō)",
   "id": "polity-063n-1487w"
  },
  {
-  "code": 144,
+  "code": 156,
   "tier": "small",
-  "structure": "chiefdom",
-  "government": "chief and council",
+  "structure": "city-state",
+  "government": "merchant republic",
+  "population": 364894,
+  "area_km2": 12312,
+  "where": "south Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -28.8721,
+    "lon": 100.8545,
+    "pop": 691000,
+    "tier": "Great city",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": -28.86,
+   "lon": 101.03
+  },
+  "state_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "majority_language": "Family 41 (south Ēkudō grain farmers)",
+  "court_language_differs": true,
+  "language_families": 2,
+  "state_religion": "Tradition 10 (festival league, south Ēkudō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.99
+   ]
+  ],
+  "special": "its ruler has been a child for three reigns running",
+  "special_key": "child-ruler",
+  "known_for": [
+   "ivory",
+   "fish"
+  ],
+  "founded_years_ago": 700,
+  "claims_empires": [
+   7
+  ],
+  "relations": {
+   "neighbours": [
+    3,
+    64
+   ]
+  },
+  "label": "Polity 156 (city-state, south Ēkudō)",
+  "id": "polity-289s-1010e"
+ },
+ {
+  "code": 157,
+  "tier": "small",
+  "structure": "pastoral confederation",
+  "government": "khan and kurultai",
+  "population": 320356,
+  "area_km2": 305702,
+  "where": "northeast Ēkudō",
+  "capital_kind": "moving court",
+  "central_cities": [
+   {
+    "lat": 59.6853,
+    "lon": 113.1858,
+    "pop": 21000,
+    "tier": "Town",
+    "setting": "Market town"
+   }
+  ],
+  "seat": {
+   "lat": 59.6,
+   "lon": 113.62
+  },
+  "state_language": "Family 31 (northeast Ēkudō steppe herders)",
+  "majority_language": "Family 31 (northeast Ēkudō steppe herders)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 5 (law-keeping community, northeast Ēkudō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.992
+   ]
+  ],
+  "special": "counts its people by their cattle, and a census is a great festival",
+  "special_key": "cattle-law",
+  "known_for": [
+   "horses",
+   "wool"
+  ],
+  "founded_years_ago": 410,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": []
+  },
+  "label": "Polity 157 (pastoral confederation, northeast Ēkudō)",
+  "id": "polity-596n-1136e"
+ },
+ {
+  "code": 158,
+  "tier": "small",
+  "structure": "city-state",
+  "government": "temple state",
   "population": 315624,
   "area_km2": 27182,
   "where": "southwest Ēkudō",
@@ -8226,132 +8912,576 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
     0.995
    ]
   ],
-  "special": "hires its judges from a neighbouring state, so that none are local",
-  "special_key": "foreign-judges",
+  "special": "has no written law, and a famous memory of judgements",
+  "special_key": "no-written-law",
   "known_for": [
    "ivory",
    "spices"
   ],
-  "founded_years_ago": 560,
+  "founded_years_ago": 250,
   "claims_empires": [],
   "relations": {
    "neighbours": [
     11
-   ],
-   "vassal_of": 11
+   ]
   },
-  "label": "Polity 144 (chiefdom, southwest Ēkudō)",
+  "label": "Polity 158 (city-state, southwest Ēkudō)",
   "id": "polity-111s-0720e"
  },
  {
-  "code": 145,
+  "code": 159,
   "tier": "small",
-  "structure": "chiefdom",
-  "government": "council of elders",
-  "population": 215720,
-  "area_km2": 7301,
-  "where": "south Ēkudō",
-  "capital_kind": "seat (a chief's town)",
-  "central_cities": [],
-  "seat": {
-   "lat": -28.86,
-   "lon": 101.03
-  },
-  "state_language": "Family 6 (southwest Ēkudō grain farmers)",
-  "majority_language": "Family 41 (south Ēkudō grain farmers)",
-  "court_language_differs": true,
-  "language_families": 1,
-  "state_religion": "Tradition 10 (festival league, south Ēkudō)",
-  "religion_policy": "favours one tradition",
-  "peoples": [
-   [
-    "Humans",
-    0.991
-   ]
-  ],
-  "special": "closes its harbour with a great chain, and every ship pays to pass",
-  "special_key": "harbour-chain",
-  "known_for": [
-   "fish",
-   "rice"
-  ],
-  "founded_years_ago": 1120,
-  "claims_empires": [
-   1
-  ],
-  "relations": {
-   "neighbours": [
-    3,
-    146,
-    64
-   ],
-   "rival": 146
-  },
-  "label": "Polity 145 (chiefdom, south Ēkudō)",
-  "id": "polity-289s-1010e"
- },
- {
-  "code": 146,
-  "tier": "small",
-  "structure": "colony",
-  "government": "governor of the home state",
-  "population": 149174,
-  "area_km2": 5011,
-  "where": "south Ēkudō",
+  "structure": "trading post",
+  "government": "charter company",
+  "population": 229804,
+  "area_km2": 12500,
+  "where": "island",
   "capital_kind": "capital",
   "central_cities": [
    {
-    "lat": -28.8721,
-    "lon": 100.8545,
-    "pop": 691000,
-    "tier": "Great city",
+    "lat": 54.1429,
+    "lon": 165.1368,
+    "pop": 112000,
+    "tier": "City",
     "setting": "Seaport"
    }
   ],
   "seat": {
-   "lat": -28.86,
-   "lon": 101.03
+   "lat": 54.16,
+   "lon": 166.03
   },
-  "state_language": "Family 6 (southwest Ēkudō grain farmers)",
-  "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "state_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 10 (festival league, south Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
   "peoples": [
    [
     "Humans",
-    0.989
+    0.664
+   ],
+   [
+    "Hemgawi",
+    0.2
+   ],
+   [
+    "Hartsapkhē",
+    0.132
    ]
   ],
-  "special": "a queen and a king rule in alternate years",
-  "special_key": "alternate",
+  "special": "its rulers are chosen among the young and retire at thirty",
+  "special_key": "youth-rule",
   "known_for": [
-   "ivory",
-   "fish"
+   "fish",
+   "timber"
   ],
-  "founded_years_ago": 420,
+  "founded_years_ago": 1340,
   "claims_empires": [
    1
   ],
   "relations": {
-   "neighbours": [
-    3,
-    145,
-    64
-   ],
-   "colony_of": 4,
-   "rival": 145
+   "neighbours": [],
+   "colony_of": 21
   },
-  "label": "Polity 146 (colony, south Ēkudō)",
-  "id": "polity-289s-1010e"
+  "label": "Polity 159 (trading post, island)",
+  "id": "polity-542n-1660e"
+ },
+ {
+  "code": 160,
+  "tier": "small",
+  "structure": "trading post",
+  "government": "charter company",
+  "population": 180096,
+  "area_km2": 5984,
+  "where": "central Selidō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -47.3562,
+    "lon": -137.0177,
+    "pop": 224000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": -47.16,
+   "lon": -137.01
+  },
+  "state_language": "Family 5 (west Selidō grain farmers)",
+  "majority_language": "Family 5 (west Selidō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 2 (ancestor-state cult, west Selidō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.959
+   ],
+   [
+    "Hartsapkhē",
+    0.035
+   ]
+  ],
+  "special": "shelters heretics expelled from its neighbours' faiths",
+  "special_key": "heresy-refuge",
+  "known_for": [
+   "silk",
+   "fish"
+  ],
+  "founded_years_ago": 990,
+  "claims_empires": [
+   5
+  ],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 7
+  },
+  "label": "Polity 160 (trading post, central Selidō)",
+  "id": "polity-472s-1370w"
+ },
+ {
+  "code": 161,
+  "tier": "small",
+  "structure": "trading post",
+  "government": "charter company",
+  "population": 178355,
+  "area_km2": 7342,
+  "where": "northwest Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 52.2567,
+    "lon": 47.8168,
+    "pop": 140000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 52.19,
+   "lon": 48.33
+  },
+  "state_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.685
+   ],
+   [
+    "Lamhankhē",
+    0.296
+   ],
+   [
+    "Hemgawi",
+    0.012
+   ]
+  ],
+  "special": "its ancestors' halls are the seats of government",
+  "special_key": "ancestor-halls",
+  "known_for": [
+   "fish",
+   "timber"
+  ],
+  "founded_years_ago": 990,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    87
+   ],
+   "colony_of": 3
+  },
+  "label": "Polity 161 (trading post, northwest Ēkudō)",
+  "id": "polity-522n-0483e"
+ },
+ {
+  "code": 162,
+  "tier": "small",
+  "structure": "trading post",
+  "government": "charter company",
+  "population": 177558,
+  "area_km2": 6685,
+  "where": "northwest Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 31.0765,
+    "lon": 81.8701,
+    "pop": 84000,
+    "tier": "Town",
+    "setting": "River-mouth port"
+   }
+  ],
+  "seat": {
+   "lat": 31.09,
+   "lon": 82.05
+  },
+  "state_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 9 (festival league, northwest Ēkudō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.915
+   ],
+   [
+    "Wimkhē",
+    0.071
+   ]
+  ],
+  "special": "its coins are the trade currency of half a continent",
+  "special_key": "mint",
+  "known_for": [
+   "fish",
+   "wool"
+  ],
+  "founded_years_ago": 1350,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 21
+  },
+  "label": "Polity 162 (trading post, northwest Ēkudō)",
+  "id": "polity-311n-0820e"
+ },
+ {
+  "code": 163,
+  "tier": "small",
+  "structure": "colony",
+  "government": "governor of the home state",
+  "population": 125405,
+  "area_km2": 6682,
+  "where": "west Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 9.6422,
+    "lon": 52.5146,
+    "pop": 83000,
+    "tier": "Town",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 9.38,
+   "lon": 52.69
+  },
+  "state_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 33 (mask-feeders, west Ēkudō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.994
+   ]
+  ],
+  "special": "holds the passes, and every caravan pays it tribute",
+  "special_key": "passes",
+  "known_for": [
+   "feathers and hides",
+   "ivory"
+  ],
+  "founded_years_ago": 200,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 7
+  },
+  "label": "Polity 163 (colony, west Ēkudō)",
+  "id": "polity-094n-0527e"
+ },
+ {
+  "code": 164,
+  "tier": "small",
+  "structure": "colony",
+  "government": "charter company",
+  "population": 114760,
+  "area_km2": 4421,
+  "where": "east Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 18.61,
+    "lon": 146.3818,
+    "pop": 214000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 18.44,
+   "lon": 146.29
+  },
+  "state_language": "Family 101 (east Ēkudō rainforest relics)",
+  "majority_language": "Family 101 (east Ēkudō rainforest relics)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
+  "peoples": [
+   [
+    "Nahkhē",
+    0.933
+   ],
+   [
+    "Humans",
+    0.066
+   ]
+  ],
+  "special": "its rulers adopt their heirs from among orphans",
+  "special_key": "orphan-heirs",
+  "known_for": [
+   "fish"
+  ],
+  "founded_years_ago": 1360,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    26
+   ],
+   "colony_of": 3
+  },
+  "label": "Polity 164 (colony, east Ēkudō)",
+  "id": "polity-184n-1463e"
+ },
+ {
+  "code": 165,
+  "tier": "small",
+  "structure": "trading post",
+  "government": "governor of the home state",
+  "population": 67346,
+  "area_km2": 4724,
+  "where": "southeast Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": -2.131,
+    "lon": 151.8311,
+    "pop": 86000,
+    "tier": "Town",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": -2.13,
+   "lon": 151.74
+  },
+  "state_language": "Family 12 (southeast Ēkudō grain farmers)",
+  "majority_language": "Family 12 (southeast Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": null,
+  "religion_policy": "patronises several traditions to balance them",
+  "peoples": [
+   [
+    "Humans",
+    0.806
+   ],
+   [
+    "Nahkhē",
+    0.187
+   ]
+  ],
+  "special": "has no border guards at all, by long custom",
+  "special_key": "open-borders",
+  "known_for": [
+   "fish"
+  ],
+  "founded_years_ago": 1190,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 21
+  },
+  "label": "Polity 165 (trading post, southeast Ēkudō)",
+  "id": "polity-021s-1517e"
+ },
+ {
+  "code": 166,
+  "tier": "small",
+  "structure": "trading post",
+  "government": "charter company",
+  "population": 67077,
+  "area_km2": 3097,
+  "where": "northeast Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 33.3375,
+    "lon": 153.7646,
+    "pop": 114000,
+    "tier": "City",
+    "setting": "River-mouth port"
+   }
+  ],
+  "seat": {
+   "lat": 33.4,
+   "lon": 154.03
+  },
+  "state_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 6 (state god-husbandry, northeast Ēkudō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Nahkhē",
+    0.959
+   ],
+   [
+    "Humans",
+    0.04
+   ]
+  ],
+  "special": "hosts pilgrims of every faith, and lives by their gifts",
+  "special_key": "pilgrim-hosts",
+  "known_for": [
+   "feathers and hides",
+   "fish"
+  ],
+  "founded_years_ago": 100,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    1
+   ],
+   "colony_of": 21
+  },
+  "label": "Polity 166 (trading post, northeast Ēkudō)",
+  "id": "polity-334n-1540e"
+ },
+ {
+  "code": 167,
+  "tier": "small",
+  "structure": "trading post",
+  "government": "charter company",
+  "population": 57802,
+  "area_km2": 2538,
+  "where": "northeast Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 27.1319,
+    "lon": 144.9756,
+    "pop": 222000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 27.08,
+   "lon": 144.8
+  },
+  "state_language": "Family 168 (northeast Ēkudō lowland relics)",
+  "majority_language": "Family 168 (northeast Ēkudō lowland relics)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Nahkhē ways (tide and current powers)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Nahkhē",
+    0.95
+   ],
+   [
+    "Humans",
+    0.05
+   ]
+  ],
+  "special": "shelters heretics expelled from its neighbours' faiths",
+  "special_key": "heresy-refuge",
+  "known_for": [
+   "spices",
+   "fish"
+  ],
+  "founded_years_ago": 420,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [],
+   "colony_of": 7
+  },
+  "label": "Polity 167 (trading post, northeast Ēkudō)",
+  "id": "polity-271n-1448e"
+ },
+ {
+  "code": 168,
+  "tier": "small",
+  "structure": "trading post",
+  "government": "governor of the home state",
+  "population": 57154,
+  "area_km2": 2944,
+  "where": "northwest Ēkudō",
+  "capital_kind": "capital",
+  "central_cities": [
+   {
+    "lat": 56.2356,
+    "lon": 54.6683,
+    "pop": 199000,
+    "tier": "City",
+    "setting": "Seaport"
+   }
+  ],
+  "seat": {
+   "lat": 56.21,
+   "lon": 54.89
+  },
+  "state_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
+  "court_language_differs": false,
+  "language_families": 1,
+  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "religion_policy": "favours one tradition",
+  "peoples": [
+   [
+    "Humans",
+    0.627
+   ],
+   [
+    "Lamhankhē",
+    0.271
+   ],
+   [
+    "Hemgawi",
+    0.096
+   ]
+  ],
+  "special": "its pearl divers form the senate",
+  "special_key": "pearl-divers",
+  "known_for": [
+   "furs",
+   "fish"
+  ],
+  "founded_years_ago": 400,
+  "claims_empires": [],
+  "relations": {
+   "neighbours": [
+    87
+   ],
+   "colony_of": 3
+  },
+  "label": "Polity 168 (trading post, northwest Ēkudō)",
+  "id": "polity-562n-0549e"
  }
 ]

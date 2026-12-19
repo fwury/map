@@ -15,7 +15,7 @@ regions:
 settlements:
   # A settlement here, of at least this size (people).
   add: []
-  #   - {lat: 33.1, lon: 92.4, pop: 900000, note: "Floodland Empire capital"}
+  #   - {lat: 33.1, lon: 92.4, pop: 900000, note: "an empire's capital"}
   # No settlement within radius_km of here.
   forbid: []
   #   - {lat: -23.6, lon: 131.4, radius_km: 50}
@@ -39,5 +39,5 @@ religions:
 polities:
   # A polity with its capital, structure and government fixed.
   fixed: []
-  #   - {name: "Floodland Empire", capital: {lat: 33.1, lon: 92.4}, structure: Empire,
+  #   - {name: "Example Empire", capital: {lat: 33.1, lon: 92.4}, structure: Empire,
   #      government: Monarchy}

@@ -1211,7 +1211,7 @@ def export_polities(out, width, ST):
     code = {x["code"]: k for k, x in enumerate(po)}
     for k, x in enumerate(po):
         rel = x["relations"]
-        o = rel.get("vassal_of") or rel.get("tributary_of") or rel.get("colony_of")
+        o = rel.get("vassal_of") or rel.get("tributary_of") or rel.get("colony_of") or rel.get("protectorate_of")
         if o in code:
             col[k] = 0.45 * col[k] + 0.55 * col[code[o]] * 1.1
     col = np.clip(col, 0, 1)
@@ -1242,7 +1242,7 @@ def export_polities(out, width, ST):
     layers.append({"id": "polities", "group": grp, "name": "Polities", "kind": "imagery",
                    "url": "tiles/polities/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
                    "legend": [[x["label"], "#%02x%02x%02x" % tuple((col[code[x["code"]]] * 255).astype(int))] for x in big]
-                   + [["vassals, tributaries and colonies: tinted toward their overlord", "#cccccc"],
+                   + [["vassals, tributaries, protectorates and colonies: tinted toward their overlord", "#cccccc"],
                       ["hatched: patchwork zones of many small polities", "#999999"],
                       ["no colour: stateless land (bands, villages, wilderness)", "#444444"]]})
     del rgba

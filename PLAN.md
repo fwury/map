@@ -56,7 +56,6 @@ Stage 1 and are checked at every later stage. Exact settlement placement waits f
 
 | Culture | Landscape it needs |
 |---|---|
-| Floodland Empire | A **great monsoon/humid-subtropical river** with a huge alluvial plain and delta, sheltered by mountains or desert, with an adjacent cold steppe frontier |
 | Canal Cities | A **twin-river floodplain in an arid subtropical basin** fed by distant mountain snowmelt |
 | Temple-Kingdoms | A **tropical monsoon delta / lake-basin** (Tonle Sap-like seasonal flood lake) |
 | Clan Kingdoms | **Temperate broadleaf** west-coast/oceanic-to-continental lowlands with hills |
