@@ -6,6 +6,8 @@ export class DetailPool {
   private pending = new Map<number, Pending>();
   private next = 0;
   private rr = 0;
+  /** called with the river centrelines drawn in each detail tile */
+  onTraces?: (level: number, x: number, y: number, tr: { rid: number; ll: Float32Array }[]) => void;
 
   constructor(dataBase: string, template: string, maxZ: number, radiusM: number, lakes?: string, water?: any, rivers?: any, veg?: any) {
     const n = Math.max(2, Math.min(6, (navigator.hardwareConcurrency || 4) - 1));
@@ -33,7 +35,8 @@ export class DetailPool {
 
   /** Refined relief tile as a canvas (256x256). */
   async image(level: number, x: number, y: number): Promise<HTMLCanvasElement> {
-    const { img } = await this.call({ op: "image", level, x, y });
+    const { img, tr } = await this.call({ op: "image", level, x, y });
+    if (tr && tr.length && this.onTraces) this.onTraces(level, x, y, tr);
     const c = document.createElement("canvas");
     c.width = 256; c.height = 256;
     c.getContext("2d")!.putImageData(new ImageData(img, 256, 256), 0, 0);

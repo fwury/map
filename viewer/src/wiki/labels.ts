@@ -2,7 +2,7 @@
 // globe, bent along mountain ranges, rivers and long lakes, spread out with wide
 // letter-spacing across big regions, shown only when they fit at the current
 // zoom, and decluttered by importance. Points of interest get a round icon.
-import { Cartesian2, Cartesian3, SceneTransforms, type Viewer } from "cesium";
+import { Cartesian2, Cartesian3, Cartographic, SceneTransforms, type Viewer } from "cesium";
 import type { GFeature } from "./data";
 import { TEMPLATES } from "./templates";
 
@@ -124,6 +124,10 @@ export class LabelLayer {
   /** a route being drawn: clicked points (lon, lat) */
   sketch: [number, number][] | null = null;
   sketchColour = "#ffffff";
+  /** river centrelines as drawn in detail tiles: rid -> tile -> points (lon, lat, km) and
+   *  their terrain heights (NaN until the terrain there has loaded) */
+  private traces = new Map<number, Map<string, { level: number; ll: Float32Array; h: Float32Array; t: number }>>();
+  private traceCache = new Map<number, { key: string; runs: { pn: Cartesian3[]; ph: Float32Array }[] }>();
 
   constructor(private viewer: Viewer, feats: GFeature[], private opt: LabelOptions) {
     this.canvas = document.createElement("canvas");
@@ -148,9 +152,94 @@ export class LabelLayer {
     };
     if (f.path && f.path.length > 1) {
       it.pn = f.path.map(([lo, la]) => toN(lo, la));
-      it.ph = Float32Array.from(f.path, ([lo, la]) => f.kind === "river" ? 0 : Math.max(0, opt.elevAt(la, lo)));
+      it.ph = Float32Array.from(f.path, ([lo, la]) => Math.max(0, opt.elevAt(la, lo)));
     }
     this.items.push(it);
+  }
+
+  /** River centrelines drawn in a detail tile (see detail/rivers.ts). */
+  addTraces(level: number, x: number, y: number, tr: { rid: number; ll: Float32Array }[]) {
+    for (const t of tr) {
+      let m = this.traces.get(t.rid);
+      if (!m) { m = new Map(); this.traces.set(t.rid, m); }
+      m.delete(`${level}/${x}/${y}`);
+      m.set(`${level}/${x}/${y}`, { level, ll: t.ll, h: new Float32Array(t.ll.length / 3).fill(NaN), t: 0 });
+      if (m.size > 600) m.delete(m.keys().next().value!);      // oldest first
+      this.traceCache.delete(t.rid);
+    }
+    this.viewer.scene.requestRender();
+  }
+
+  /** A river's drawn centreline near the view, at the finest detail level whose tiles
+   *  cover enough of it: runs of unit normals and terrain heights, or null. */
+  private riverRuns(it: Prepared, cam: Cartesian3, W: number, H: number, need: number) {
+    const m = it.f.rid !== undefined ? this.traces.get(it.f.rid) : undefined;
+    if (!m) return null;
+    const levels = [...new Set([...m.values()].map((e) => e.level))].sort((a, b) => b - a);
+    const globe = this.viewer.scene.globe, tmp = new Cartesian2(), cg = new Cartographic();
+    for (const lv of levels) {
+      const ents = [...m.values()].filter((e) => e.level === lv);
+      // terrain heights of the points (the river surface, as the globe draws it)
+      // (re-sampled every few seconds: finer terrain tiles keep arriving as you zoom)
+      const now = performance.now();
+      let fresh = 0;
+      for (const e of ents) {
+        if (now - e.t < 3000) continue;
+        e.t = now; fresh++;
+        for (let i = 0; i < e.h.length; i++) {
+          Cartographic.fromDegrees(e.ll[3 * i], e.ll[3 * i + 1], 0, cg);
+          const h = globe.getHeight(cg);
+          if (h !== undefined) e.h[i] = h;
+        }
+      }
+      const key = `${lv}:${ents.length}`;
+      if (fresh) this.traceCache.delete(it.f.rid!);
+      let c = this.traceCache.get(it.f.rid!);
+      if (!c || c.key !== key) {
+        // merge the tiles' pieces along the river (upstream first, as the gazetteer path)
+        const P: number[][] = [];
+        for (const e of ents) for (let i = 0; i < e.h.length; i++)
+          P.push([e.ll[3 * i], e.ll[3 * i + 1], e.ll[3 * i + 2], Number.isNaN(e.h[i]) ? this.opt.elevAt(e.ll[3 * i + 1], e.ll[3 * i]) : e.h[i]]);
+        P.sort((a, b) => b[2] - a[2]);
+        // a break in the trace (tiles not drawn yet) is a jump of several sample spacings
+        const ds: number[] = [];
+        for (let i = 1; i < P.length; i++) if (P[i - 1][2] - P[i][2] > 1e-3) ds.push(P[i - 1][2] - P[i][2]);
+        ds.sort((a, b) => a - b);
+        const gap = Math.max(4 * (ds[ds.length >> 1] ?? 0), 12 * 180 / (1 << lv) / 256 * Math.PI / 180 * this.opt.radius / 1000);
+        const runs: { pn: Cartesian3[]; ph: Float32Array }[] = [];
+        let cur: number[][] = [];
+        const flush = () => {
+          if (cur.length > 3) runs.push({
+            pn: cur.map((p) => Cartesian3.normalize(Cartesian3.fromDegrees(p[0], p[1], 0), new Cartesian3())),
+            ph: Float32Array.from(cur, (p) => Math.max(0, p[3])),
+          });
+          cur = [];
+        };
+        for (const p of P) {
+          const q = cur[cur.length - 1];
+          if (q && q[2] - p[2] < 1e-3) continue;          // duplicate from a neighbouring tile
+          if (q && q[2] - p[2] > gap) flush();
+          cur.push(p);
+        }
+        flush();
+        c = { key, runs };
+        this.traceCache.set(it.f.rid!, c);
+      }
+      // enough of it on screen at this level?
+      let best = 0;
+      for (const r of c.runs) {
+        let L = 0, prev: Cartesian2 | null = null;
+        for (let i = 0; i < r.pn.length; i++) {
+          const s = this.project(r.pn[i], r.ph[i], cam, tmp, 0.3);
+          if (!s || s.x < -40 || s.y < -40 || s.x > W + 40 || s.y > H + 40) { prev = null; continue; }
+          if (prev) L += Math.hypot(s.x - prev.x, s.y - prev.y);
+          prev = prev ?? new Cartesian2(); prev.x = s.x; prev.y = s.y;
+        }
+        best = Math.max(best, L);
+      }
+      if (best >= need) return c.runs;
+    }
+    return null;
   }
 
   /** Re-read the features (entries were added or removed on the map). */
@@ -289,7 +378,10 @@ export class LabelLayer {
         if (f.kind !== "river" && sizePx > maxDim * (f.kind === "continent" ? 1.0 : f.kind === "ocean" ? 1.5 : 3.0)) continue;
       }
       if (it.pn && (f.kind === "river" || (f.len_km ?? 0) > 1.7 * (f.width_km ?? 0))) {
-        if (this.pathLabel(it, chars, font, fs, track, tw, cam, W, H, forced)) { placedIds.add(f.id); continue; }
+        // up close, a river is labelled along its channel as drawn, on the terrain
+        const runs = f.kind === "river" ? this.riverRuns(it, cam, W, H, tw * 1.08) : null;
+        if (runs && runs.some((r) => this.pathLabel(it, chars, font, fs, track, tw, cam, W, H, forced, r))) { placedIds.add(f.id); continue; }
+        if (!runs && this.pathLabel(it, chars, font, fs, track, tw, cam, W, H, forced)) { placedIds.add(f.id); continue; }
         if (f.kind === "river") continue;
       }
       const s = this.project(it.n, it.h, cam, tmp, forced ? 0 : 0.3);
@@ -330,13 +422,15 @@ export class LabelLayer {
 
   /** Bend the label along the feature's path; false if it does not fit. */
   private pathLabel(it: Prepared, chars: string[], font: string, fs: number, track: number, tw: number,
-                    cam: Cartesian3, W: number, H: number, forced: boolean): boolean {
+                    cam: Cartesian3, W: number, H: number, forced: boolean,
+                    path?: { pn: Cartesian3[]; ph: ArrayLike<number> }): boolean {
+    const pn = path ? path.pn : it.pn!, ph = path ? path.ph : it.ph!;
     // project the path, split into visible runs
     const runs: number[][][] = [];
     let cur: number[][] = [];
     const tmp = new Cartesian2();
-    for (let i = 0; i < it.pn!.length; i++) {
-      const s = this.project(it.pn![i], it.ph![i], cam, tmp, forced ? 0 : 0.3);
+    for (let i = 0; i < pn.length; i++) {
+      const s = this.project(pn[i], ph[i], cam, tmp, forced ? 0 : 0.3);
       const ok = s && s.x > -40 && s.y > -40 && s.x < W + 40 && s.y < H + 40;
       if (ok) cur.push([s!.x, s!.y]);
       else if (cur.length) { runs.push(cur); cur = []; }
@@ -368,29 +462,38 @@ export class LabelLayer {
       const y = pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * t;
       return [x, y, 0];
     };
-    let s0 = (L - total) / 2;
-    const glyphs: [string, number, number, number, number][] = [];
-    const boxes: number[][] = [];
-    let prevA: number | null = null;
-    for (const c of chars) {
-      const w = this.charWidth(c, font);
-      const [x0, y0] = at(s0);
-      const [x1, y1] = at(s0 + w);
-      const a = Math.atan2(y1 - y0, x1 - x0);
-      if (prevA !== null) {
-        let d = Math.abs(a - prevA);
-        if (d > Math.PI) d = 2 * Math.PI - d;
-        if (d > 0.6) return false;                     // too sharp a bend for text
+    // try the middle of the visible stretch first, then either side of it, for a place
+    // where the line bends gently enough for text and nothing else is in the way
+    const tryAt = (f: number) => {
+      let s0 = (L - total) * f;
+      const glyphs: [string, number, number, number, number][] = [];
+      const boxes: number[][] = [];
+      let prevA: number | null = null;
+      for (const c of chars) {
+        const w = this.charWidth(c, font);
+        const [x0, y0] = at(s0);
+        const [x1, y1] = at(s0 + w);
+        const a = Math.atan2(y1 - y0, x1 - x0);
+        if (prevA !== null) {
+          let d = Math.abs(a - prevA);
+          if (d > Math.PI) d = 2 * Math.PI - d;
+          if (d > 0.6) return null;                      // too sharp a bend for text
+        }
+        prevA = a;
+        const [cx, cy] = at(s0 + w / 2);
+        glyphs.push([c, cx, cy, a, w]);
+        const r = Math.max(w, fs) / 2 + 2;
+        boxes.push([cx - r, cy - r, cx + r, cy + r]);
+        s0 += w + tr;
       }
-      prevA = a;
-      const [cx, cy] = at(s0 + w / 2);
-      glyphs.push([c, cx, cy, a, w]);
-      const r = Math.max(w, fs) / 2 + 2;
-      boxes.push([cx - r, cy - r, cx + r, cy + r]);
-      s0 += w + tr;
-    }
-    const mid = glyphs[glyphs.length >> 1];
-    if (!forced && (this.collides(boxes) || this.repeats(it.text, mid[1], mid[2], Math.max(total * 1.6, 160)))) return false;
+      const mid = glyphs[glyphs.length >> 1];
+      if (!forced && (this.collides(boxes) || this.repeats(it.text, mid[1], mid[2], Math.max(total * 1.6, 160)))) return null;
+      return { glyphs, boxes, mid };
+    };
+    let got: ReturnType<typeof tryAt> = null;
+    for (const f of [0.5, 0.38, 0.62, 0.26, 0.74, 0.14, 0.86]) if ((got = tryAt(f))) break;
+    if (!got) return false;
+    const { glyphs, boxes, mid } = got;
     this.placed.push({ id: it.f.id, boxes, text: it.text, cx: mid[1], cy: mid[2] });
     const ctx = this.ctx;
     ctx.font = font;

@@ -222,7 +222,7 @@ def stub(f, by):
 
 
 def wanted(f):
-    if f["kind"] in ("ice-cap",):
+    if f["kind"] in ("ice-cap", "ice-sheet"):     # labelled on the map, no article
         return False
     if f["cat"] != "poi":
         return True

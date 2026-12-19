@@ -547,7 +547,7 @@ def build(R, log=print, unwarp=True):
         pts = pts[keep]
         mid = pts[len(pts) // 2]
         f = {"id": _fid("river", float(mid[1]), float(mid[0])), "kind": "river", "name": "River", "type": "River",
-             "cat": "water", "rank": round(0.25 + 0.55 * min(math.log10(score / 1.5e5) / 3.5, 1), 3),
+             "cat": "water", "rid": int(r), "rank": round(0.25 + 0.55 * min(math.log10(score / 1.5e5) / 3.5, 1), 3),
              "anchor": [float(mid[0]), float(mid[1])], "len_km": int(Lkm), "area_km2": int(max(la_[li])),
              "bbox": _bbox(pts[:, 1], pts[:, 0]), "path": pts,
              "facts": {"Length": f"{Lkm:,.0f} km", "Discharge at mouth": f"{Q:,.0f} m³/s",

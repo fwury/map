@@ -12,6 +12,7 @@ export interface GFeature {
   rank: number;
   anchor: [number, number];
   path?: [number, number][];
+  rid?: number;            // river: its id in the river vectors (labels follow the drawn channel)
   len_km?: number;
   area_km2?: number;
   width_km?: number;
@@ -127,6 +128,10 @@ function parseList(v: string | undefined): string[] {
   return (v || "").replace(/^\[|\]$/g, "").split(",").map((x) => x.trim()).filter(Boolean);
 }
 
+/** Map features that are labelled on the map but get no article (ice sheets are named
+ *  on the map; an article on each said nothing worth reading). */
+const NO_ARTICLE = new Set(["ice-sheet", "ice-cap"]);
+
 export class Wiki {
   articles = new Map<string, Article>();
   /** feature ids whose article is in encyclopedia/trash: hidden everywhere */
@@ -188,7 +193,7 @@ export class Wiki {
     for (const a of this.articles.values()) if (a.feature) covered.add(a.feature.id);
     // every map feature without an article still opens one, written from the data
     for (const f of feats) {
-      if (this.articles.has(f.id) || covered.has(f.id)) continue;
+      if (this.articles.has(f.id) || covered.has(f.id) || NO_ARTICLE.has(f.kind)) continue;
       this.add({
         id: f.id, title: f.name, type: f.type, body: autoBody(f), feature: f, auto: true, aliases: [],
         image: f.thumb ? `${dataUrl}thumbs/${f.id}.jpg` : undefined,
@@ -410,7 +415,12 @@ export class Wiki {
   /** Map label text for a feature: its article's title. */
   nameOf(fid: string): string | null {
     const a = this.forFeature(fid);
-    return a && this.visible(a) ? this.view(a).title : null;
+    if (!a) {
+      // map-only features (ice sheets): labelled, but with no article to open
+      const f = this.features.get(fid);
+      return f && NO_ARTICLE.has(f.kind) && this.editing ? f.name : null;
+    }
+    return this.visible(a) ? this.view(a).title : null;
   }
 
   counts() {

@@ -32,6 +32,8 @@ async function main() {
 
   const terrainSpec = manifest.layers.find((l) => l.kind === "terrain");
   const pool = terrainSpec ? new DetailPool(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, R, terrainSpec.lakes, manifest.water, manifest.rivers, manifest.veg) : undefined;
+  const traceQueue: [number, number, number, { rid: number; ll: Float32Array }[]][] = [];
+  if (pool) pool.onTraces = (l, x, y, tr) => { traceQueue.push([l, x, y, tr]); };
   const terrain = terrainSpec ? makeTerrain(DATA, terrainSpec.url, terrainSpec.maxZoom ?? 0, tilingScheme, pool) : undefined;
   const detailMax = terrainSpec?.detailMaxZoom ?? 13;
   const flat = new EllipsoidTerrainProvider({ ellipsoid });
@@ -321,6 +323,12 @@ async function main() {
     nameOf: (id) => wiki.nameOf(id),
     unnamed: (id) => !wiki.forFeature(id)?.named,
   });
+  // river labels follow the channels drawn in the detail tiles
+  if (pool) {
+    for (const t of traceQueue) labels.addTraces(...t);
+    traceQueue.length = 0;
+    pool.onTraces = (l, x, y, tr) => labels.addTraces(l, x, y, tr);
+  }
   const flyTo = (a: Article) => {
     const f = a.feature;
     if (!f) return;

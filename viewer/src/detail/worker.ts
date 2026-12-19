@@ -630,7 +630,7 @@ const WATER_EPH = [186, 172, 140];
 const BAR = [204, 194, 168];          // sand and gravel bars, dry beds
 const RIVER_SILT = [132, 122, 84];   // silt-laden river water
 
-async function renderImage(level: number, x: number, y: number): Promise<Uint8ClampedArray> {
+async function renderImage(level: number, x: number, y: number): Promise<{ img: Uint8ClampedArray; tr: { rid: number; ll: Float32Array }[] }> {
   const n = 1 << level;
   const span = 180 / n;
   const lon0 = -180 + x * span, lat0 = 90 - y * span;
@@ -821,7 +821,7 @@ async function renderImage(level: number, x: number, y: number): Promise<Uint8Cl
       img[o] = col[0]; img[o + 1] = col[1]; img[o + 2] = col[2]; img[o + 3] = 255;
     }
   }
-  return img;
+  return { img, tr: riv ? riv.traces : [] };
 }
 
 async function renderHeights(level: number, x: number, y: number, size: number): Promise<Float32Array> {
@@ -866,8 +866,8 @@ self.onmessage = async (ev: MessageEvent) => {
   }
   try {
     if (m.op === "image") {
-      const img = await renderImage(m.level, m.x, m.y);
-      (self as any).postMessage({ id: m.id, img }, [img.buffer]);
+      const { img, tr } = await renderImage(m.level, m.x, m.y);
+      (self as any).postMessage({ id: m.id, img, tr }, [img.buffer]);
     } else if (m.op === "heights") {
       const h = await renderHeights(m.level, m.x, m.y, m.size);
       (self as any).postMessage({ id: m.id, h }, [h.buffer]);
