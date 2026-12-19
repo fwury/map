@@ -1,0 +1,34 @@
+# Branch 12.7 (Northern group, Eastern Sea subgroup): sound changes from Proto-Family 12
+V = a e i o u ə
+T = H L F R
+TV = á é í ó ú ə́ à è ì ò ù ə̀ â ê î ô û ə̂ ǎ ě ǐ ǒ ǔ ə̌
+TD = aH eH iH oH uH əH aL eL iL oL uL əL aF eF iF oF uF əF aR eR iR oR uR əR
+E = - #
+# Step 0: write each tone as a letter after its vowel (H high, L low, F falling, R rising)
+{TV} -> {TD}
+# 1. Northern: *j merges with y
+j -> y
+# 2. Eastern Sea: four tones fall to two. High and rising become high (written with an acute);
+#    low and falling become low (unwritten)
+R -> H
+F -> L
+# 3. Eastern Sea: k becomes a glottal stop ʔ, and g moves up to fill the gap as k
+k -> ʔ
+g -> k
+# 4. The old palatal c becomes s; the retroflex ṣ merges with s
+c -> s
+ṣ -> s
+# 5. r and l merge as l; ḷ stays apart
+r -> l
+# 6. Every final stop becomes a glottal stop
+([HL])[ptṭ](?=#|-) => \1ʔ
+# 7. Final s becomes h
+([HL])s(?=#|-) => \1h
+# 8. ə merges with o
+ə -> o
+# 9. Initial p becomes f
+p -> f / #_
+# Write tones back: high as an acute, low unmarked
+RD = aH eH iH oH uH aL eL iL oL uL
+RV = á é í ó ú a e i o u
+{RD} -> {RV}

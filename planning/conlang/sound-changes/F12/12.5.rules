@@ -1,0 +1,37 @@
+# Branch 12.5 (Northern group, Upland subgroup): sound changes from Proto-Family 12
+V = a e i o u ə
+T = H L F R
+TV = á é í ó ú ə́ à è ì ò ù ə̀ â ê î ô û ə̂ ǎ ě ǐ ǒ ǔ ə̌
+TD = aH eH iH oH uH əH aL eL iL oL uL əL aF eF iF oF uF əF aR eR iR oR uR əR
+E = - #
+# Step 0: write each tone as a letter after its vowel (H high, L low, F falling, R rising)
+{TV} -> {TD}
+# 1. Northern: *j merges with y
+j -> y
+# 2. Upland: initial ŋ hardens to g
+ŋ -> g / #_
+# 3. Six vowels fall to three: e > i, o > u, ə > a (as in Dalkhē branch 47.2 next door)
+e -> i
+o -> u
+ə -> a
+# 4. Consonant shift, part one: after a vowel, voiceless stops become fricatives
+([HLFR])p => \1f
+([HLFR])t => \1s
+([HLFR])ṭ => \1ṣ
+([HLFR])k => \1x
+# 5. Consonant shift, part two: elsewhere (at the start of a root or suffix), they become affricates
+p -> pf
+t -> ts
+ṭ -> ṭṣ
+k -> kx
+# 6. Voiced stops lose their voice and fill the gap: b d ḍ g > p t ṭ k
+b -> p
+d -> t
+ḍ -> ṭ
+g -> k
+# 7. The old palatal affricates c become ć (a soft ch); the gap left by ṣ-from-ṭ is kept
+c -> ć
+# Write tones back as accents
+RD = aH iH uH aL iL uL aF iF uF aR iR uR
+RV = á í ú à ì ù â î û ǎ ǐ ǔ
+{RD} -> {RV}

@@ -1,0 +1,44 @@
+# Branch 12.2 (Northern group, western): sound changes from Proto-Family 12
+V = a e i o u ə
+T = H L F R
+TV = á é í ó ú ə́ à è ì ò ù ə̀ â ê î ô û ə̂ ǎ ě ǐ ǒ ǔ ə̌
+TD = aH eH iH oH uH əH aL eL iL oL uL əL aF eF iF oF uF əF aR eR iR oR uR əR
+E = - #
+# Step 0: write each tone as a letter after its vowel (H high, L low, F falling, R rising)
+{TV} -> {TD}
+# 1. Northern: *j merges with y
+j -> y
+# 2. Tones become a pitch accent: high and falling syllables are accented (A),
+#    low and rising syllables are not
+H -> A
+F -> A
+L -> 0
+R -> 0
+# 3. Only the first accent in a word survives (applied twice for three-syllable words)
+(A[^A#]*?)A => \1
+(A[^A#]*?)A => \1
+# 4. The old palatal c loses its stop: c -> s
+c -> s
+# 5. Retroflex stops become palatal affricates; ṣ becomes š; ṇ becomes ñ; ḷ merges with y
+ṭ -> č
+ḍ -> ǰ
+ṣ -> š
+ṇ -> ñ
+ḷ -> y
+# 6. Vowels raised: e -> i, o -> u; then the neutral vowel ə -> e
+e -> i
+o -> u
+ə -> e
+# 7. Final w after a vowel becomes o (a diphthong)
+({V}A?)w(?=#|-) => \1o
+# 8. Final ŋ merges with n
+ŋ -> n / _{E}
+C2 = p b t d k g s š č ǰ m n ñ l r h y w
+# 9. Endings wear down: an unaccented suffix at the end of a word loses its final consonant
+(-[^-#A]*?[aeiou])({C2})(?=#) => \1
+# 10. Suffix boundaries are no longer felt
+- -> 0
+# Write the accent as an acute
+RD = aA eA iA oA uA
+RV = á é í ó ú
+{RD} -> {RV}

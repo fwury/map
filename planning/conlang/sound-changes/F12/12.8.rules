@@ -1,0 +1,31 @@
+# Branch 12.8 (Northern group, Lowland subgroup): sound changes from Proto-Family 12
+V = a e i o u ə
+T = H L F R
+TV = á é í ó ú ə́ à è ì ò ù ə̀ â ê î ô û ə̂ ǎ ě ǐ ǒ ǔ ə̌
+TD = aH eH iH oH uH əH aL eL iL oL uL əL aF eF iF oF uF əF aR eR iR oR uR əR
+E = - #
+# Step 0: write each tone as a letter after its vowel (H high, L low, F falling, R rising)
+{TV} -> {TD}
+# 1. Northern: *j merges with y
+j -> y
+# 2. Lowland: *h is lost, then *s becomes h, then *ṣ becomes plain s
+h -> 0
+s -> h
+ṣ -> s
+# 3. Voiced stops become implosives (sucked in, not pushed out): b d ḍ g > ɓ ɗ ᶑ ɠ
+b -> ɓ
+d -> ɗ
+ḍ -> ᶑ
+g -> ɠ
+# 4. Tone becomes voice quality: falling vowels become creaky (written with a tilde below),
+#    rising vowels become breathy (written with two dots below); high and low merge as plain
+({V})F => \1̰
+({V})R => \1̤
+[HL] => 
+# 5. ə merges with a
+ə -> a
+# 6. The old palatal c becomes t before i and s elsewhere
+c -> t / _i
+c -> s
+# 7. Final l and ḷ become n
+([^#-])[lḷ](?=#|-) => \1n

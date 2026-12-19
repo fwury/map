@@ -1,0 +1,37 @@
+# Branch 12.1 (Southern group): sound changes from Proto-Family 12
+V = a e i o u ə
+T = H L F R
+TV = á é í ó ú ə́ à è ì ò ù ə̀ â ê î ô û ə̂ ǎ ě ǐ ǒ ǔ ə̌
+TD = aH eH iH oH uH əH aL eL iL oL uL əL aF eF iF oF uF əF aR eR iR oR uR əR
+E = - #
+# Step 0: write each tone as a letter after its vowel (H high, L low, F falling, R rising)
+{TV} -> {TD}
+Vf = i e
+# 1. Southern (shared with 12.9 and 12.11): back rounded u is fronted to ü
+uH -> üH
+uL -> üL
+uF -> üF
+uR -> üR
+# 2. The neutral vowel ə is raised to ɨ (after the first Family 4 contacts, which still show ə as a)
+ə -> ɨ
+# 3. The old palatal affricates c j move forward to ts dz
+c -> ts
+j -> dz
+# 4. Velars become new palatals c j before front vowels
+k -> c / _{Vf}
+g -> j / _{Vf}
+# 5. h becomes the rough x
+h -> x
+# 6. Initial ŋ is lost, so words may now begin with a vowel
+ŋ -> 0 / #_
+# 7. Final devoicing: a voiced stop at the end of a root becomes voiceless
+ḍ -> ṭ / _{E}
+# 8. Final w and y become vowels, making diphthongs
+w -> u / {T}_
+y -> i / {T}_
+# 9. Initial w becomes v
+w -> v / #_
+# Write tones back as accents
+RD = aH eH iH oH üH ɨH aL eL iL oL üL ɨL aF eF iF oF üF ɨF aR eR iR oR üR ɨR
+RV = á é í ó ǘ ɨ́ à è ì ò ǜ ɨ̀ â ê î ô ü̂ ɨ̂ ǎ ě ǐ ǒ ǚ ɨ̌
+{RD} -> {RV}

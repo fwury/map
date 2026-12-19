@@ -328,3 +328,597 @@ The vocabulary is that of hoe farmers in wet, steep upland forest. It has many w
 - **Branches 12.4 and 12.5** (about 8.6 and 7.6 million, on rainy uplands around 22°S 132–136°E) live below the high isles of the Dalkhē of Family 84 and took a **whistled form of speech** from them. The four tones map onto whistled pitch, so whole conversations can be whistled across a valley.
 - **Branch 12.7** (about 5.9 million, on the coast around 11°S 165°E) turned the trial into a paucal ("a few") and added a true dual.
 - **Branch 12.10** (about 87,000, far across the sea around 15°S 169°W) is the most changed of all. It lost the retroflex series and all but two tones, and kept nominal tense only for people.
+
+## The branches
+
+Family 12 is about 8,000 years old, as old as Indo-European or Afroasiatic on Earth, and its branches have drifted as far apart as Hittite from Bengali or Hausa from Hebrew. Some are tonal and some have no tone at all. One is isolating, with every word a single unchanging syllable; another builds whole sentences into one verb. Word order, alignment and the fate of the nominal tense all differ. Between the most distant branches (12.1 and 12.8) fewer than a third of the words on a 200-word list are still cognates, that is, inherited from the same proto-word. The relationship shows mainly in regular sound correspondences, in the pronouns, and in shared oddities of the old grammar: the past \**lə̀ṭ* of "go", the negative \**mə̂ṇ* of "be", and \**cúk* "give (to me)", which survive in almost every branch, often in new jobs.
+
+The forms given below for each branch are those of the branch's own proto-language ("Proto-12.4" and so on), rebuilt from its daughters. They are reconstructions too, but they are written in italics without the asterisk to keep them apart from the family proto. Every inherited branch form is derived from the proto form by the branch's ordered sound changes; the rule files and word lists are kept in the conlang workshop (`planning/conlang/sound-changes/F12/`).
+
+**Subgrouping.** The family first split into a Southern group, which stayed around the homeland, and a Northern group, which moved north into the tropics. The Northern group then broke into four parts within a few centuries, which is why its tree looks like a rake. Each group is defined by changes its members share and no other branch has.
+
+```
+Proto-12 (about 8,000 years ago, 37°S 135°E)
+├── Southern (split about 7,200 years ago): *u fronted to ü
+│   ├── 12.1   (Proto-12.1 about 4,500 years ago)
+│   ├── 12.9
+│   └── 12.11
+└── Northern (split about 7,200 years ago): *j merged with y
+    ├── Upland (about 5,600 years ago): initial *ŋ became g
+    │   ├── 12.4   (about 3,800 years ago)
+    │   └── 12.5   (about 3,600 years ago)
+    ├── 12.2       (about 4,200 years ago, western)
+    ├── Lowland (about 5,800 years ago): *h lost, then *s became h and *ṣ became s
+    │   ├── 12.3   (about 3,400 years ago)
+    │   ├── 12.6   (about 3,600 years ago)
+    │   └── 12.8   (about 3,000 years ago)
+    └── Eastern Sea (about 4,800 years ago): four tones fell to two; *k became ʔ
+        ├── 12.7   (about 3,000 years ago)
+        └── 12.10  (left by sea about 2,500 years ago)
+```
+
+The whistled speech of 12.4 and 12.5 is not a shared inheritance. Both took it later from the [[dalkhe]] of Family 84, whose isles stand above both, so it is an areal feature, shared also with branch 4.7 of [[langfam-406s-1216e|Family 4]] next door.
+
+### Comparing the branches
+
+A dagger (†) marks a word that replaced the inherited one; its source is given in the branch's section. 12.6 writes its seven tones as numbers after the syllable.
+
+| Proto | Meaning | 12.1 | 12.2 | 12.3 | 12.4 | 12.5 | 12.6 | 12.7 | 12.8 |
+|---|---|---|---|---|---|---|---|---|---|
+| \**ṇâl* | person | *ṇâl* | *ñál* | *naal* | *ṇâw* | *ṇâl* | *nal²* | *ṇal* | *ṇa̰n* |
+| \**sǎy* | woman | *sǎi* | *say* | *hay* | *sě* | *sǎy* | *hai³* | *sáy* | *ha̤y* |
+| \**cǐr* | child | *tsǐr* | *sir* | *sir* | *cǐ* | *ćǐr* | *chir³* | *síl* | *ti̤r* |
+| \**pə́n* | father | *pɨ́n* | *pén* | *poon* | *pə́ŋ* | *pfán* | *pɤn¹* | *fón* | *pan* |
+| \**ṇáy* | mother | *ṇái* | *ñáy* | *naay* | *ṇé* | *ṇáy* | *nai¹* | *ṇáy* | *ṇay* |
+| \**kə́p* | head | *kɨ́p* | *kép* | *koopu* | *kə́* | *kxáf* | *kɤp¹* | *ḍáŋ*† | *kap* |
+| \**ṇék* | eye | *ṇék* | *ñík* | *neeku* | *ṇé* | *ṇíx* | *niek¹* | *ṇéʔ* | *ṭik*† |
+| \**cə́l* | hand | *tsɨ́l* | *sél* | *sool* | *cə́w* | *ćál* | *chɤl¹* | *sól* | *san* |
+| \**ṭǔk* | foot | *ṭǚk* | *čuk* | *tuku* | *ṭǔ* | *ṭṣǔx* | *truk³* | *ṭúʔ* | *ṭṳk* |
+| \**sêm* | blood | *sêm* | *sím* | *heem* | *sêŋ* | *sîm* | *hiem²* | *sem* | *hḛm* |
+| \**dâk* | water | *dâk* | *dák* | *ndaaku* | *tâ* | *tâx* | *tak⁶* | *daʔ* | *ṭap*† |
+| \**ḍáŋ* | mountain | *ḍáŋ* | *ǰán* | *ndaaŋ* | *ṭáŋ* | *ṭáŋ* | *traŋ⁵* | *ḍáŋ* | *ᶑaŋ* |
+| \**gón* | stone | *gón* | *gún* | *ŋgoon* | *kóŋ* | *kún* | *kuon⁵* | *kón* | *ɠon* |
+| \**pôṭ* | fire | *pôṭ* | *púč* | *pootu* | *pô* | *pfûṣ* | *puot²* | *foʔ* | *ɗiɗi*† |
+| \**ḍîp* | field | *ḍîp* | *ǰíp* | *ndiipu* | *ṭî* | *ṭîf* | *trip⁶* | *ḍiʔ* | *ᶑḭp* |
+| \**tôl* | house | *tôl* | *túl* | *tool* | *tôw* | *tsûl* | *tuol²* | *tol* | *to̰n* |
+| \**kúy* | dog | *kǘi* | *kúy* | *kuuy* | *kí* | *kxúy* | *kui¹* | *ʔúy* | *ŋuɓu*† |
+| \**ḍôy* | god | *ḍôi* | *ǰúy* | *ndooy* | *ṭô-kâw*† | *ṭûy* | *truoi⁶* | *ḍoy* | *ᶑo̰y* |
+| \**ṭík* | see | *ṭík* | *čík* | *tiiku* | *ṭí* | *ṭṣíx* | *trik¹* | *ṭíʔ* | *ṭik* |
+| \**ṭúṣ* | eat | *ṭǘṣ* | *čúš* | *tuusu* | *ṭú* | *ṭṣúṣ* | *trus¹* | *ṭúh* | *sap*† |
+| \**ḍə́w* | drink | *ḍɨ́u* | *ǰéo* | *ndoow* | *ṭú-tâ*† | *ṭáw* | *trɤu⁵* | *ḍów* | *ᶑaw* |
+| \**kôṣ* | three | *kôṣ* | *kúš* | *koosu* | *kô* | *kxûṣ* | *kuos²* | *ʔoh* | *ko̰s* |
+| \**ŋá* | I | *á* | *ŋá* | *ŋaa* | *ká* | *ká* | *ŋa¹* | *ŋá* | *ŋa* |
+
+**Main regular correspondences.** Each cell gives what the proto sound became at the start of a root, unless noted.
+
+| Proto | 12.1 | 12.2 | 12.3 | 12.4 | 12.5 | 12.6 | 12.7 | 12.8 |
+|---|---|---|---|---|---|---|---|---|
+| \**p* | p | p | p | p | pf (f after a vowel) | p | f | p |
+| \**b* | b | b | mb | p | p | p + lower tone | b | ɓ |
+| \**ṭ* | ṭ | č | t | ṭ | ṭṣ (ṣ after a vowel) | tr | ṭ | ṭ |
+| \**ḍ* | ḍ | ǰ | nd | ṭ | ṭ | tr + lower tone | ḍ | ᶑ |
+| \**k* | k (c before i, e) | k | k | k | kx (x after a vowel) | k | ʔ | k |
+| \**c* | ts | s | s | c | ć | ch | s | s (t before i) |
+| \**j* | dz | y | y | y | y | y | y | y |
+| \**s* | s | s | h | s | s | h | s | h |
+| \**ṣ* | ṣ | š | s | ṣ | ṣ | s | s | s |
+| \**h* | x | h | lost | h | h | lost | h | lost |
+| \**ŋ-* | lost | ŋ | ŋ | g, then k | g, then k | ŋ | ŋ | ŋ |
+| \**ə* | ɨ | e | o | ə | a | ɤ | o | a |
+| \**u* | ü | u | u | u | u | u | u | u |
+| \**e*, \**o* | e, o | i, u | e, o | e, o | i, u | ie, uo | e, o | e, o |
+| high \**á* | high | accented | long vowel | high | high | 1 (5 after a voiced stop) | high | plain |
+| low \**à* | low | unaccented | short | low | low | 4 (7) | low | plain |
+| falling \**â* | falling | accented | long vowel | falling | falling | 2 (6) | low | creaky vowel |
+| rising \**ǎ* | rising | unaccented | short | rising | rising | 3 (7) | high | breathy vowel |
+| final stop | kept | kept | + echo vowel *-u* | lost | fricative | kept | ʔ | kept |
+
+### Branch 12.1
+
+*About 23.6 million speakers · centred around 39°S 136°E, in and around the homeland · cool broadleaf forest and taiga, about 800 m up · Proto-12.1 spoken about 4,500 years ago · rain-fed farming of grain and tubers, with cattle from Family 4*
+
+12.1 never left home, and it is the most conservative branch. Scholars lean on it, with 12.4 and 12.5, for the proto-language's tones, and on it alone for the full set of cases. But it has not stood still: its speakers moved up into colder forest than the homeland's, met the herders of [[langfam-406s-1216e|Family 4]], and, around the bright springs near 36°S 136°E, lived beside the [[oruinkhe]], who sense the dead.
+
+**Sound changes.**
+1. **u fronted to ü** (\**ṇúk* > *ṇǘk* face). This is the one change 12.1 shares with the other Southern branches, 12.9 and 12.11.
+2. **ə raised to ɨ** (\**pə́n* > *pɨ́n* father). This happened after the first contacts with Family 4, which heard the vowel as *a*: Family 4 took \**bə́ṇ* (grain) as \**ban*.
+3. **c and j moved forward to ts and dz** (\**cǐr* > *tsǐr* child, \**jə̂w* > *dzɨ̂u* grandparent). Family 4's \**chit* (hoe) from \**cîṭ* shows that this too came after the first contacts.
+4. **k and g became new palatals c and j before i and e** (\**ké* > *cé* give), filling the gap left by change 3.
+5. **h roughened to x** (\**hǎm* > *xǎm* mouth).
+6. **Initial ŋ was lost** (\**ŋə̀l* > *ɨ̀l* cloud; \**ŋá* > *á* I), so for the first time words could begin with a vowel. Inside words ŋ stayed: the suffix "my" is still *-ŋá*.
+7. **Final devoicing**: a voiced stop at the end of a root became voiceless (\**ṇə́ḍ* > *ṇɨ́ṭ* spirit).
+8. **Final w and y became vowels**, making diphthongs (\**ṭâw* > *ṭâu* elder sibling, \**kúy* > *kǘi* dog).
+9. **Initial w became v** (\**wák* > *vák* tree).
+
+**Grammar.** 12.1 keeps the proto-grammar almost whole: verb-final order, all twelve cases, the four tones, all four nominal tenses, and the trial. What changed:
+- **A felt lingering tense.** Among the Oruinkhē speakers of the bright-spring country, and from them across the branch, the lingering tense split in two. The plain lingering *-xɨ̌u* says that a ghost is believed to be about. The new **felt lingering** *-xɨ̌u-ṭík* ("breath-see") says that the speaker senses it directly. Oruinkhē can feel the dead, so for them this is plain evidence. Human speakers may use the felt form only when quoting an Oruinkhē or a diviner; to use it on one's own word is to claim a gift one does not have.
+- **Tone sandhi.** In connected speech a falling tone before a suffix is said high, so *kûr-ṇɨ̀* is heard as *kúr-ṇɨ̀*. The written forms here are the citation forms.
+- **Cattle grammar.** The ablative and the comitative took on trading uses: *-ṣɨ̀k* "from" also means "bought from", and *-pàṭ* "with" also means "in exchange for", because cattle were the currency of the Family 4 border.
+
+| 12.1 | Gloss | Translation |
+|---|---|---|
+| *Pɨ́n-xɨ̌u-ṭík-ŋá tôl-ŋɨ́m ná.* | father-LINGER-FELT-1SG house-INESS be | My father's ghost is in the house (I feel him). |
+| *Kûr-ṇɨ̀ ḍáŋ-kâl yǎ-kɨ́ŋ-wɨ̂n-tsám.* | cattle-ACC mountain-UPSLOPE go-CAUS-FUT-1EXCL | We (not you) will drive the cattle up the mountain. |
+
+**New words.** The homeland was wet and mild; 12.1 spread into forest with hard winters.
+- *ṣér-ṭɨ̀p* "snow", from \**ṣér-ṭə̀p* "white rain"; *gón-dâk* "ice", from \**gón-dâk* "stone water"; *dzɨ̂r-kɨ̀m* "the dark forest", the conifer forest of the cold uplands, from \**jə̂r-kə̀m*.
+- From Family 4: *kûr* (cattle) from \**qurt*; *nûk* (to milk) from \**nuqs*; *dâm* (a herd counted as wealth) from \**damb*. Family 4's uvular *q* was heard as *k*, and its heavy codas were cut to one consonant. *kûr* keeps a plain *u*, so it entered after the fronting of change 1, about 4,000 years ago.
+- The branch borders the Hittup of [[langfam-146s-1321e|Family 23]] and of Family 90 on its southern edge, and has a handful of their courier words, such as *yûl* (a courier road) from Hittup \**yool*.
+
+**Speech and use.**
+- The **bowed voice** is kept as the proto had it, and 12.1 is the only branch in which visitors still greet a house of mourning with the old words, said bowed: *xɨ̀u-lɨ̀ṇ nâ*, "the breaths are here".
+- In the bright-spring country an Oruinkhē diviner is called to every sending rite. The rite ends only when the diviner stops using the felt lingering of the dead person and switches to the dead tense, so the change of a suffix is the moment the family has been waiting for.
+
+**Words.**
+
+| Proto | 12.1 | Meaning |
+|---|---|---|
+| \**ṇâl* | *ṇâl* | person |
+| \**pə̀ṭ* | *pɨ̀ṭ* | man |
+| \**cǐr* | *tsǐr* | child |
+| \**jə̂w* | *dzɨ̂u* | grandparent |
+| \**hǎm* | *xǎm* | mouth |
+| \**ṇúk* | *ṇǘk* | face, front |
+| \**ṭǔk* | *ṭǚk* | foot |
+| \**hə̌w* | *xɨ̌u* | breath, life |
+| \**ṣúm* | *ṣǘm* | spring |
+| \**wôm* | *vôm* | mist |
+| \**ŋə̀l* | *ɨ̀l* | cloud |
+| \**hûr* | *xü̂r* | wind |
+| \**ṭûy* | *ṭü̂i* | downward slope |
+| \**jə̂r* | *dzɨ̂r* | forest |
+| \**lâw* | *lâu* | day |
+| \**bə́ṇ* | *bɨ́ṇ* | grain |
+| \**cîṭ* | *tsîṭ* | hoe |
+| \**ṇə́ḍ* | *ṇɨ́ṭ* | spirit |
+| \**kúl* | *kǘl* | grave |
+| \**ké* | *cé* | give |
+| \**wə̂n* | *vɨ̂n* | come |
+| \**hə̀ṇ* | *xɨ̀ṇ* | weep, mourn |
+
+### Branch 12.2
+
+*About 15.3 million speakers · centred around 10°S 126°E · tropical dry forest with some savanna, about 740 m up · Proto-12.2 spoken about 4,200 years ago · rain-fed farming, with irrigation in the dry northeast*
+
+12.2 is the westernmost Northern branch, settled in dry forest that burns every year. It has the look of a different family: no tones, but an accent; palatal *č* and *ǰ* where the others have retroflexes; worn-down endings fused together; and an ergative grammar.
+
+**Sound changes.**
+1. **j merged with y** (Northern; \**jə̂w* > *yéo* grandparent).
+2. **Tone became a pitch accent.** High and falling syllables became accented, written with an acute; low and rising syllables became unaccented. \**pə́n* > *pén* father, but \**nə̀m* > *nem* younger sibling.
+3. **Only the first accent in a word survives.** A word made only of unaccented syllables has no accent at all, like many words of Japanese.
+4. **c lost its stop and became s** (\**cǐr* > *sir* child).
+5. **The retroflexes moved**: ṭ and ḍ became the palatal affricates č and ǰ, ṣ became š, ṇ became ñ, and ḷ merged with y (\**ṭâw* > *čáo* elder sibling, \**ḍîp* > *ǰíp* field, \**ḷǎp* > *yap* leaf).
+6. **Vowels rose**: e became i and o became u; then ə became e (\**ṇék* > *ñík* eye, \**tôl* > *túl* house, \**pə́n* > *pén*).
+7. **A final w after a vowel became o** (\**lâw* > *láo* day).
+8. **Final ŋ merged with n** (\**ḍáŋ* > *ǰán* mountain).
+9. **Endings wore down**: an unaccented suffix at the end of a word lost its final consonant (\**tôl-ṣə̀k* > *túlše* from the house).
+10. **Suffix boundaries stopped being felt**, and the endings fused with their roots.
+
+**Grammar.**
+- **Ergative alignment.** The comitative \**-pàṭ* "with, by means of" became *-pa*, which marks the subject of a transitive verb. The path ran through a passive: "the field was dug *by means of* father" became "father-*pa* dug the field". The subject of an intransitive verb and the object of a transitive one now take no ending. The old accusative *-ñe* lives on as a dative for people ("to, for").
+- **Fusion.** Change 9 left endings so short that tense, number and case run together. *Ñálle* "people" (from \**ṇâl-lə̀ṇ*) no longer splits cleanly into root and plural, and nine cases are left of twelve: the superessive and subessive were replaced by relational nouns.
+- **A mobile accent.** An unaccented root lends the accent to its suffix: *sir* child, but *sirwén* child-UNBORN.
+- **Three nominal tenses.** The lingering and unborn tenses merged into one **"not here" tense**, *-heo* (from \**-hə̌w*, "breath"). 12.2's speakers came to believe that the dead return as newborns, so a ghost and a child not yet born are the same breath on its way round. The dead tense *-ǰeo* is now kept for things, and for people only as a curse: it says that their breath is gone for good and will not return.
+
+| 12.2 | Gloss | Translation |
+|---|---|---|
+| *Pénpa ǰíp sékǰeo.* | father-ERG field dig-PST | Father dug the field. |
+| *Sirheo wénwe.* | child-NOTHERE come-FUT | The child who is not here (dead, or not yet born) will come. |
+
+**New words.**
+- *púčlao* "the dry season", from \**pôṭ-lâw* "fire days", for the season of clearing fires; *dáklao* "the wet season", from \**dâk-lâw* "water days".
+- From the resettlers of [[langfam-038s-1026e|Family 25]] (branch 25.2, just to the north): *nók* (blighted ground) from \**'nok*, and *hín* (bright, over-fertile ground) from \**hin*. 12.2 has no classifiers, so it uses them as plain nouns; its farmers will not sow on *nók*.
+- In the irrigated northeast (12.2.4), *sékye* "canal", from \**cə́k-ḷə́ŋ* "dug river".
+
+**Speech and use.**
+- The sending rite became a **return rite**: a dead person's name is kept for the next child born in the household, and until then the name is spoken only in the "not here" tense.
+- The bowed voice survived the loss of tone by becoming **flat speech**: mourners, and those speaking to them, drop every accent.
+
+**Words.**
+
+| Proto | 12.2 | Meaning |
+|---|---|---|
+| \**ṇâl* | *ñál* | person |
+| \**pə̀ṭ* | *peč* | man |
+| \**ṭâw* | *čáo* | elder sibling |
+| \**ḷôs* | *yús* | ear |
+| \**kúṭ* | *kúč* | back |
+| \**ṭôn* | *čún* | heart |
+| \**hə̌w* | *heo* | breath, life |
+| \**ṣúm* | *šúm* | spring |
+| \**ḷə́ŋ* | *yén* | river |
+| \**ṭə̌ŋ* | *čen* | year |
+| \**bə́ṇ* | *béñ* | grain |
+| \**ṣə̂p* | *šép* | bean |
+| \**cîṭ* | *síč* | hoe |
+| \**ṇə́ḍ* | *ñéǰ* | spirit |
+| \**ṭír* | *čír* | star |
+| \**ṇôr* | *ñúr* | the great moon; month |
+| \**cə̀p* | *sep* | take |
+| \**ḍók* | *ǰúk* | make |
+| \**pə̌ḷ* | *pey* | die |
+| \**ṇǔm* | *ñum* | sleep |
+| \**ṣîw* | *šío* | eight |
+| \**ḷóm* | *yúm* | nine |
+
+### Branch 12.3
+
+*About 9 million speakers · centred around 5°N 146°E, the northernmost branch · tropical rainforest and savanna near sea level · Proto-12.3 spoken about 3,400 years ago · farming with much foraging, fishing on the coast*
+
+12.3 crossed the equator. It lives among many small rainforest families (78, 103, 121 and others) and took in many of their speakers. It lost its tones, its retroflexes and its final consonants, and it moved the verb to the front of the sentence.
+
+**Sound changes.**
+1. **j merged with y** (Northern).
+2. **Lowland chain shift**: h was lost, then s became h, then ṣ became plain s (\**hǎm* > *am* mouth, \**sêm* > *heem* blood, \**ṣúm* > *suum* spring). 12.6 and 12.8 share this.
+3. **Tone became length.** High and falling vowels became long, low and rising vowels short: \**pə́n* > *poon* father, \**nə̀m* > *nom* younger sibling. The [[hittup]] had heard the family's tones the same way long before (\**bə́ṇ* > Hittup \**boon*), and the equatorial area around 12.3 favours long vowels (see [[langfam-046n-1135e|Family 9]]).
+4. **Voiced stops became prenasalized**: b, d, ḍ, g > mb, nd, ṇḍ, ŋg (\**dâk* > *ndaaku* water).
+5. **The retroflexes merged with the plain alveolars** (\**ṭír* > *tiir* star).
+6. **c became s** (\**cǐr* > *sir* child).
+7. **ə became o** (\**kə̀m* > *kom* night).
+8. **A final stop or s took an echo vowel u**, so every word ends in a vowel or a sonorant (\**kə́p* > *koopu* head, \**ḍîp* > *ndiipu* field).
+
+**Grammar.**
+- **Verb first.** The order is verb–subject–object, the reverse of the proto. Many of 12.3's speakers descend from speakers of the rainforest languages it absorbed, who put the verb first, and the order came with them.
+- **Nominal tense became a set of articles.** When the order flipped, the old tense suffixes wore away, and new words placed before the noun took their place. Each was a verb or noun of the proto: *naa* (from \**ná* "be") marks the living or present, *lotu* (from \**lə̀ṭ* "went") the dead, *ow* (from \**hə̌w* "breath") the lingering, and *woon* (from \**wə̂n* "come") the unborn. So *lotu poon* is "the late father", literally "went-father". The irregular past of "go" survives here as a word of grammar.
+- **Prepositions from body nouns.** The place cases gave way to nouns placed before the noun they govern: *nuuku* (face) "in front of", *kuutu* (back) "behind", *koopu* (head) "on top of".
+- **A paucal.** The trial *-koosu* now means "a few".
+- **Verbs** keep their suffixes: *-ndow* (past), *-woon* (future), and the person endings.
+
+| 12.3 | Gloss | Translation |
+|---|---|---|
+| *Tiiku-ndow lotu poon-ŋaa ndiipu.* | see-PST ART.DEAD father-1SG field | My late father saw the field. |
+| *Naa ow poon-ŋaa nuuku tool.* | be ART.LINGER father-1SG front house | My father's ghost is in front of the house. |
+
+**New words.**
+- *aan-yoor* "savanna", from \**hâṇ-jə̂r* "sky forest": forest you can see the sky through.
+- From the rainforest languages: *kalaŋgu* (sago palm), *ŋgiru* (a forest yam) and *mbalu* (hornbill). Their prenasalized stops matched 12.3's new ones exactly, which may be how 12.3 got them (change 4).
+- *tool-ndaaku* "canoe", from \**tôl-dâk* "water house".
+
+**Speech and use.**
+- The equatorial **honorific register**: to an elder one speaks slowly, with a separate set of polite words, and never uses the article *lotu* of the elder's own dead; one says *ow*, as if they were still near.
+- Because the articles stand before the noun, a speaker must decide a person's tense before naming them. Saying *naa* of someone believed dead is the worst slip in the language.
+
+**Words.**
+
+| Proto | 12.3 | Meaning |
+|---|---|---|
+| \**pə̀ṭ* | *potu* | man |
+| \**sǎy* | *hay* | woman |
+| \**ṭâw* | *taaw* | elder sibling |
+| \**lôk* | *looku* | spouse |
+| \**ṇék* | *neeku* | eye |
+| \**ḍə́r* | *ndoor* | bone |
+| \**hə̌w* | *ow* | breath, life |
+| \**ṭə̀p* | *topu* | rain |
+| \**hûr* | *uur* | wind |
+| \**ḍáŋ* | *ndaaŋ* | mountain |
+| \**gón* | *ŋgoon* | stone |
+| \**sə̌ḷ* | *hol* | the small moon |
+| \**hâṇ* | *aan* | sky |
+| \**bə̂s* | *mbooh* | ash |
+| \**bə́ṇ* | *mboon* | grain |
+| \**ṣə̂p* | *soopu* | bean |
+| \**ḍôy* | *ndooy* | god |
+| \**ṇə́ḍ* | *noondu* | spirit |
+| \**sə̌k* | *hoku* | know |
+| \**ṭúṣ* | *tuusu* | eat |
+| \**bə̂ṭ* | *mbootu* | sow |
+| \**hə̂p* | *oopu* | ten |
+
+### Branch 12.4
+
+*About 8.6 million speakers · centred around 21°S 136°E · very wet temperate rainforest on uplands and coast, about 940 m up, over 3,000 mm of rain a year · Proto-12.4 spoken about 3,800 years ago · rain-fed farming and forest gathering*
+
+12.4 lives below the isles of the [[dalkhe]], in the wettest country of the family, and talks across its valleys in whistles. Its words have shrunk to a single open syllable carried by one of the four old tones, which the whistle reproduces. To make up for the many words that fell together, it built classifiers and compounds.
+
+**Sound changes.**
+1. **j merged with y** (Northern).
+2. **Initial ŋ hardened to g** (Upland, shared with 12.5); the *g* then lost its voice by change 3: \**ŋá* > *ká* I.
+3. **Voicing was lost**: b, d, ḍ, g became p, t, ṭ, k (\**dâk* > *tâ* water, \**ḍáŋ* > *ṭáŋ* mountain). The whistle never carried voicing, and the spoken language followed.
+4. **Final stops and sibilants were lost** (\**kə́p* > *kə́* head, \**pôṭ* > *pô* fire).
+5. **Final diphthongs became single vowels**: \**ay* > e, \**aw* > o, \**əy* > i, \**əw* > u, \**uy* > i (\**ṇáy* > *ṇé* mother, \**ṭâw* > *ṭô* elder sibling, \**kúy* > *kí* dog).
+6. **All final nasals merged as ŋ** (\**pə́n* > *pə́ŋ* father, \**kə̀m* > *kə̀ŋ* night).
+7. **Final l and ḷ became w, and final r was lost** (\**tôl* > *tôw* house, \**ṭír* > *ṭí* star).
+
+**Grammar.**
+- **Homophones and their cures.** The sound changes merged many words. \**ṭúṣ* (eat) and \**ḍə́w* (drink) both became *ṭú*; \**ḍôy* (god) and \**ṭâw* (elder sibling) both became *ṭô*. Speakers kept *ṭú* for "eat" and built *ṭú-tâ* "eat-water" for "drink"; they kept *ṭô* for "elder sibling" and called the god *ṭô-kâw*, from \**ḍôy-kâl* "god of the upslope".
+- **Numeral classifiers.** A number cannot stand directly before a noun. A classifier, drawn from a common noun, says what kind of thing is counted: *ṇâw* (person) for people, *wá* (tree) for long things, *kóŋ* (stone) for round things, *ḷǎ* (leaf) for flat things. The order is number, classifier, noun.
+- **The cases survive**, because the suffixes were already open syllables: *tôw-ṇə̀* (house-ACC), *tôw-yá* (house-ALL), *tôw-kâw* (house-UPSLOPE). 12.4 added a new one, *-pírí* "within call of", from the Dalkhē loan \**pírí* (a whistled call): the distance a whistle carries became a unit of space.
+- **Five nominal tenses.** The lingering tense split. *-hǔ* (from "breath") is for a ghost near the house; the new *-wôŋ*, from \**wôm* "mist", is for a ghost out in the cloud forest. The mists of 12.4's valleys are believed to be full of the dead, and they are where whistles go.
+
+| 12.4 | Gloss | Translation |
+|---|---|---|
+| *Pə́ŋ-wôŋ-ŋá ṭáŋ-kâw ná.* | father-MIST-1SG mountain-UPSLOPE be | My father's ghost is up in the mountain mist. |
+| *Ṭě ṇâw cǐ tôw-pírí yǎ.* | five CLF.PERSON child house-CALL go | The five children are going (no further than) within call of the house. |
+
+**New words.**
+- *tâ-ṭî* "the sea", from \**dâk-ṭûy* "downslope water": a third of 12.4's land is on the coast.
+- From the Dalkhē: *sàlí* (a rope bridge) and *wílu* (an isle among the clouds), known also from [[langfam-262s-1261e|Family 47]] \**sàlíí* and \**wíílu*. Loans keep their own syllables and need no classifier.
+- In the other direction, Dalkhē branch 47.4, next door around 20°S 136°E, took many farming words from 12.4.
+
+**Speech and use.**
+- **Whistled speech** is used for any talk across a valley or through fog. Each syllable is whistled at its tone, and the shortness of 12.4's words makes it unusually easy to follow.
+- **No whistling after dark.** A whistle at night is heard by the ghosts in the mist, and an answer from the fog is taken as a death call. Nor is a dead person's kin term ever whistled.
+
+**Words.**
+
+| Proto | 12.4 | Meaning |
+|---|---|---|
+| \**ṇâl* | *ṇâw* | person |
+| \**sǎy* | *sě* | woman |
+| \**cǐr* | *cǐ* | child |
+| \**jə̂w* | *yû* | grandparent |
+| \**lôk* | *lô* | spouse |
+| \**ṇék* | *ṇé* | eye |
+| \**hə̌w* | *hǔ* | breath, life |
+| \**pîl* | *pîw* | hair |
+| \**wôm* | *wôŋ* | mist |
+| \**ŋə̀l* | *kə̀w* | cloud |
+| \**gón* | *kóŋ* | stone |
+| \**ḷǎp* | *ḷǎ* | leaf |
+| \**dǐŋ* | *tǐŋ* | sun |
+| \**lâw* | *lô* | day |
+| \**ḍîp* | *ṭî* | field |
+| \**bə́ṇ* | *pə́ŋ* | grain |
+| \**kôḷ* | *kôw* | tuber |
+| \**pə̂y* | *pî* | honey |
+| \**ṭík* | *ṭí* | see |
+| \**sə̂y* | *sî* | live |
+| \**ḍǎy* | *ṭě* | five |
+| \**ṣîw* | *ṣû* | eight |
+
+### Branch 12.5
+
+*About 7.6 million speakers · centred around 22°S 132°E · subtropical and temperate rainforest on high uplands, about 1,280 m up · Proto-12.5 spoken about 3,600 years ago · rain-fed farming, some herding*
+
+12.5 is 12.4's sister in the Upland group, but it went the other way. It kept its final consonants and shifted them, as German did, into affricates and fricatives; it squeezed six vowels into three; and from the herders of Family 4 branch 4.7, its western neighbours, it took a ranked view of the world and built it into the verb.
+
+**Sound changes.**
+1. **j merged with y** (Northern).
+2. **Initial ŋ hardened to g** (Upland); after change 6 it is *k*: \**ŋə̀l* > *kàl* cloud.
+3. **Three vowels**: e became i, o became u, and ə became a (\**ṇék* > *ṇíx* eye, \**tôl* > *tsûl* house). The Dalkhē of branch 47.2 next door made the same cut, and the whistle, which carries pitch better than vowel colour, probably helped both.
+4. **After a vowel, voiceless stops became fricatives**: p, t, ṭ, k > f, s, ṣ, x (\**kə́p* > *kxáf* head, \**dâk* > *tâx* water).
+5. **Elsewhere they became affricates**: p, t, ṭ, k > pf, ts, ṭṣ, kx (\**pə́n* > *pfán* father, \**ṭík* > *ṭṣíx* see). Changes 4 and 5 are the same split as the High German consonant shift on Earth.
+6. **Voiced stops lost their voice** and filled the empty slots: b, d, ḍ, g > p, t, ṭ, k (\**bə́ṇ* > *páṇ* grain, \**gón* > *kún* stone).
+7. **c was softened to ć** (\**cǐr* > *ćǐr* child).
+
+**Grammar.**
+- **Nominal tense became gender.** The tense suffixes froze onto the nouns they were most used with and became four noun classes, which adjectives and numerals repeat: **spirit** (*-hǎw*): gods, ghosts, the mist; **living** (no suffix): people and animals; **coming** (*-wân*): children until named, seed, sown fields, plans; **past** (*-ṭàw*): worn-out things, fallow land, ancestors at rest. A god is *ṭûy-hǎw*, always.
+- **Direct and inverse.** Branch 4.7 of [[langfam-406s-1216e|Family 4]], whose inverse system came from the Hittup, ranks gods over people over herds. 12.5 took the idea and ranked its own four classes: spirit over living over coming over past. The higher-ranked noun always comes first. If it acts on the lower one, the verb is plain (direct); if the lower one acts on the higher, the verb takes the inverse *-ćúx*. That suffix is the old irregular \**cúk*, "give (to me)", once used when a gift came towards the speaker. In 12.5 it marks any act that runs "upwards", against the order of the world.
+- **The accusative was lost**, since rank and the inverse now show who does what. The eight place cases remain.
+
+| 12.5 | Gloss | Translation |
+|---|---|---|
+| *Ṭûy-hǎw ṇáy ṭṣíx.* | god-SPIRIT mother see | The god watches the mother. |
+| *Ṭûy-hǎw ṇáy ṭṣíx-ćúx.* | god-SPIRIT mother see-INV | The mother looks at the god. |
+
+**New words.**
+- From Family 4 branch 4.7: *kúr* (cattle), from \**qurt*. Native *k* had already become *kx*, so the loan took the plain *k* left by old *g*. Also its whistled herd calls, which 12.5 shares with 4.7.
+- From the Dalkhē, who had them from the [[watsipik]]: *wíwí* (a Watsipik, "singer") from \**wíìwí*, and *tílítí* (a song in two parts) from \**tiílìtí*. The Watsipik live all around 12.5's uplands.
+- *ṭṣàf-kxâl* "cloud forest", from \**ṭə̀p-kâl* "upslope rain".
+
+**Speech and use.**
+- In prayer a worshipper always puts the act in the inverse, "the god, I look-INV", never making the god an object in the plain form: it is a bow in grammar.
+- 12.5 whistles too, but its three vowels and dense consonants whistle less clearly than 12.4's syllables, so its whistled form is mostly a set of fixed calls: herd calls, warnings and greetings.
+
+**Words.**
+
+| Proto | 12.5 | Meaning |
+|---|---|---|
+| \**pə̀ṭ* | *pfàṣ* | man |
+| \**ṭâw* | *ṭṣâw* | elder sibling |
+| \**kúṭ* | *kxúṣ* | back |
+| \**ṭǔk* | *ṭṣǔx* | foot |
+| \**ḍə́r* | *ṭár* | bone |
+| \**kǒt* | *kxǔs* | skin |
+| \**ṭə̀p* | *ṭṣàf* | rain |
+| \**kâl* | *kxâl* | upward slope |
+| \**ṭír* | *ṭṣír* | star |
+| \**ṭə̌ŋ* | *ṭṣǎŋ* | year |
+| \**pôṭ* | *pfûṣ* | fire |
+| \**ṣə̂p* | *ṣâf* | bean |
+| \**cîṭ* | *ćîṣ* | hoe |
+| \**ṭâl* | *ṭṣâl* | village |
+| \**ṭə̀k* | *ṭṣàx* | fowl |
+| \**pə̂y* | *pfây* | honey |
+| \**ṇə́ḍ* | *ṇáṭ* | spirit |
+| \**sə̌k* | *sǎx* | know |
+| \**pâr* | *pfâr* | say |
+| \**ḍók* | *ṭúx* | make |
+| \**ték* | *tsíx* | one |
+| \**hə̂p* | *hâf* | ten |
+
+### Branch 12.6
+
+*About 6.1 million speakers · centred around 7°S 138°E · tropical dry forest and rainforest, about 830 m up, very wet · Proto-12.6 spoken about 3,600 years ago · rain-fed farming*
+
+12.6 is the family's tone specialist. Where its relatives lost tones or kept four, 12.6 grew seven, and it became fully **isolating**: every word is one syllable, and nothing is ever added to it. It is surrounded by small highland families (112, 116, 120 and others) and borders the herders of Family 4 branch 4.3 to the west.
+
+**Sound changes.**
+1. **j merged with y** (Northern).
+2. **Lowland chain shift**: h lost, s > h, ṣ > s (\**sêm* > *hiem²* blood).
+3. **Tone split by register.** After a voiced stop, each tone moved into a lower register: the voiced stops had a slack, breathy voice that pulled the pitch down. Upper tones are numbered 1 (high), 2 (falling), 3 (rising) and 4 (low); lower tones 5 (high), 6 (falling) and 7 (rising and low merged). \**pə́n* > *pɤn¹* father, but \**bə́ṇ* > *pɤn⁵* grain.
+4. **Then voicing was lost**: b, d, ḍ, g > p, t, ṭ, k. Only the tone now tells *pɤn¹* "father" from *pɤn⁵* "grain". This is the path Chinese, Vietnamese and Thai took on Earth.
+5. **Retroflexes**: a final ṭ became t; ṭ elsewhere is now written *tr*; ṇ and ḷ merged with n and l (\**ṭík* > *trik¹* see).
+6. **c is now written ch** (\**cə́l* > *chɤl¹* hand).
+7. **Vowels broke**: e > ie, o > uo; ə > ɤ (\**tôl* > *tuol²* house, \**ké* > *kie¹* give).
+8. **Final y and w became vowels** (\**kúy* > *kui¹* dog).
+
+**Grammar.**
+- **Isolating, subject–verb–object.** The tone split made every syllable heavy with meaning, and suffixes became separate words that could move. The case suffixes fell away, and with them the safety of verb-final order: the object now follows the verb, except a definite object, which is brought before it with *chɤp⁴* "take".
+- **Serial verbs** do the work of causatives and cases: "take X give" for giving, "go Y" for "to Y".
+- **Tense and negation** are particles after the verb: *trɤu⁷* "already" (the old past and dead tense), *wɤn²* "will" (the old future), *man⁴* "not".
+- **Nominal tense is gone** as grammar, but frozen in compounds: *tuol² trɤu⁷* "ruin" (house-dead), *trip⁶ wɤn²* "seedbed" (field-unborn), and *pɤn¹ ɤu³* "ancestral ghost" (father-breath), now a word for any ghost.
+- The old \**cúk* "give (to me)" survives as *chuk¹*, the ordinary verb for "give me".
+
+| 12.6 | Gloss | Translation |
+|---|---|---|
+| *Ŋa¹ trik¹ trɤu⁷ tuol² trɤu⁷.* | 1SG see already house dead | I saw the ruin. |
+| *Trɤ² chɤp⁴ pɤn⁵ chuk¹.* | 2SG take grain give.me | Give me the grain. |
+
+**New words.**
+- *trɤp⁴ kal²* "the rains", from \**ṭə̀p-kâl* "rain upslope", because the monsoon climbs the slopes.
+- *kur¹* (cattle) from Family 4 branch 4.3 *kur*, which had already lost its uvular and final *t*.
+- From the highland families around it, many words for upland crops and forest plants, fitted into one-syllable shapes with a tone.
+
+**Speech and use.**
+- The **bowed voice** became the **low-register voice**: mourners say every syllable in the lower register, so that 1 becomes 5 and 2 becomes 6. It is easy to hear and keeps most words apart, which the old bowed voice could not.
+- Formal speech and laments are built in **tonal couplets**, two lines whose tones mirror each other, upper against lower.
+
+**Words.**
+
+| Proto | 12.6 | Meaning |
+|---|---|---|
+| \**pə̀ṭ* | *pɤt⁴* | man |
+| \**ṭâw* | *trau²* | elder sibling |
+| \**jə̂w* | *yɤu²* | grandparent |
+| \**lôk* | *luok²* | spouse |
+| \**ṇék* | *niek¹* | eye |
+| \**ḍə́r* | *trɤr⁵* | bone |
+| \**ṭôn* | *truon²* | heart |
+| \**hə̌w* | *ɤu³* | breath, life |
+| \**wôm* | *wuom²* | mist |
+| \**dǐŋ* | *tiŋ⁷* | sun |
+| \**ṇôr* | *nuor²* | the great moon; month |
+| \**bə̂s* | *pɤh⁶* | ash |
+| \**pə̂n* | *pɤn²* | fence |
+| \**ṭâl* | *tral²* | village |
+| \**ṣə́ŋ* | *sɤŋ¹* | pig |
+| \**ṇə́ḍ* | *nɤt¹* | spirit |
+| \**ḍók* | *truok⁵* | make |
+| \**bə̂ṭ* | *pɤt⁶* | sow |
+| \**ték* | *tiek¹* | one |
+| \**ḍǎy* | *trai⁷* | five |
+| \**gə̂ŋ* | *kɤŋ⁶* | hundred |
+
+### Branch 12.7
+
+*About 5.9 million speakers · centred around 11°S 165°E, the far eastern coast · lowland tropical rainforest and dry forest, mostly on the shore · Proto-12.7 spoken about 3,000 years ago · farming and fishing*
+
+12.7 took the family to the sea: seven in ten of its speakers live on the coast. With its sister 12.10, which crossed the ocean, it forms the Eastern Sea group: two tones instead of four, and a glottal stop where the others have *k*.
+
+**Sound changes.**
+1. **j merged with y** (Northern).
+2. **Four tones fell to two** (Eastern Sea). High and rising became high, written with an acute; low and falling became low, left unmarked (\**cǐr* > *síl* child, \**tôl* > *tol* house).
+3. **k became a glottal stop ʔ**, and g moved up to *k* (Eastern Sea; \**kə̀m* > *ʔom* night, \**gón* > *kón* stone).
+4. **c became s, and ṣ merged with s** (\**cə́l* > *sól* hand).
+5. **r merged with l** (\**ṭír* > *ṭíl* star). The retroflex *ḷ* stays apart.
+6. **Every final stop became ʔ** (\**dâk* > *daʔ* water, \**ḍîp* > *ḍiʔ* field).
+7. **Final s became h** (\**ḷôs* > *ḷoh* ear).
+8. **ə merged with o** (\**ḷə́ŋ* > *ḷóŋ* river).
+9. **Initial p became f** (\**pə́n* > *fón* father, \**pôṭ* > *foʔ* fire).
+
+**Grammar.**
+- **Subject–verb–object, with person prefixes.** The subject pronouns came to stand right before the verb and fused with it as prefixes: *yo-won* "he comes", *ŋá-ʔoh-* "we few". Tense is marked by particles before the verb: *loʔ* (past, from \**lə̀ṭ* "went") and *won* (future, from \**wə̂n* "come").
+- **Dual and paucal.** The trial \**-kôṣ* became a paucal, *-ʔoh* "a few", and a true dual was built from \**ṇâ* "two": *hóṇ-ṇa-* "you and I".
+- **Cases** were cut to the place suffixes, and the slope cases were turned to the shore: *-ʔal* (upslope) now means "inland" and *-ṭuy* (downslope) "seaward".
+- **Two nominal tenses of absence.** The dead and lingering tenses merged into one **gone** tense, *-ḍow*, the opposite merger to 12.2's. The unborn tense *-won* became the **awaited** tense: it is used of anyone at sea, of a boat not yet back, and of a child not yet born.
+
+| 12.7 | Gloss | Translation |
+|---|---|---|
+| *Fón-won yo-won ṭal-yá.* | father-AWAITED 3SG-come village-ALL | Father (still at sea) will come to the village. |
+| *Hóṇ-ṇa-yá ḍiʔ-yá.* | 1INCL-DU-go field-ALL | You and I are going to the field. |
+
+**New words.**
+- *líwoŋ* "the sea", from the old Dalkhē loan \**líwə̂ŋ*, "the sea of cloud below the summits". The coast people gave the mountain word to the water.
+- *tol-daʔ* "boat", from \**tôl-dâk* "water house"; *kón-ṭuy* "reef", from \**gón-ṭûy* "seaward stone".
+- **Homophones replaced.** \**pə̀ṭ* (man) and \**pôṭ* (fire) both became *foʔ*, so "man" is now *ṭaw* (once "elder brother"). \**kə́p* (head) and \**kǒt* (skin) both became *ʔóʔ*, so "head" is now *ḍáŋ* "mountain".
+
+**Speech and use.**
+- **The awaited tense at sea.** Nobody lost at sea is spoken of in the gone tense until the boat is found or a full year has passed. To say *fón-ḍow* of a fisherman still out is to drown him.
+- Fishing crews use a **sea register** in which land words are avoided on the water, so as not to draw the boat onto the rocks.
+
+**Words.**
+
+| Proto | 12.7 | Meaning |
+|---|---|---|
+| \**ṇâl* | *ṇal* | person |
+| \**sǎy* | *sáy* | woman |
+| \**ṇék* | *ṇéʔ* | eye |
+| \**hǎm* | *hám* | mouth |
+| \**kúṭ* | *ʔúʔ* | back |
+| \**ṭǔk* | *ṭúʔ* | foot |
+| \**ḍə́r* | *ḍól* | bone |
+| \**hə̌w* | *hów* | breath, life |
+| \**pîl* | *fil* | hair |
+| \**ḷə́ŋ* | *ḷóŋ* | river |
+| \**kâl* | *ʔal* | upward slope, inland |
+| \**ḷǎp* | *ḷáʔ* | leaf |
+| \**dǐŋ* | *díŋ* | sun |
+| \**ṇôr* | *ṇol* | the great moon; month |
+| \**kə̂ṇ* | *ʔoṇ* | terrace |
+| \**ḷúk* | *ḷúʔ* | gourd |
+| \**pə̂n* | *fon* | fence |
+| \**pə̂y* | *foy* | honey |
+| \**kúl* | *ʔúl* | grave |
+| \**pâr* | *fal* | say |
+| \**pə̌ḷ* | *fóḷ* | die |
+| \**kə̀r* | *ʔol* | reap |
+
+### Branch 12.8
+
+*About 1.9 million speakers · centred around 14°S 142°E · coastal tropical rainforest, about 620 m up, 3,500 mm of rain · Proto-12.8 spoken about 3,000 years ago · mostly foraging, fishing and small gardens*
+
+12.8 is the branch that gave up farming. Its ancestors came down into very wet forest on the coast, among the foraging peoples of many small families (102, 136, 86 and others), and most of their descendants now live by gathering, fishing and small gardens. 12.8 lost its tones but kept them as voice quality; it builds whole sentences into one verb; and a custom of word taboo has replaced so much of its vocabulary that it is the hardest branch to recognise.
+
+**Sound changes.**
+1. **j merged with y** (Northern).
+2. **Lowland chain shift**: h lost, s > h, ṣ > s (\**sǎy* > *ha̤y* woman).
+3. **Voiced stops became implosives**, made by sucking air in rather than pushing it out: b, d, ḍ, g > ɓ, ɗ, ᶑ, ɠ (\**bə́ṇ* > *ɓaṇ* grain, \**ḍáŋ* > *ᶑaŋ* mountain).
+4. **Tone became voice quality.** A falling vowel became creaky, said with a tight throat (written with a tilde below: \**tôl* > *to̰n* house). A rising vowel became breathy (two dots below: \**cǐr* > *ti̤r* child). High and low merged as plain voice.
+5. **ə merged with a** (\**pə́n* > *pan* father).
+6. **c became t before i and s elsewhere** (\**cîṭ* > *tḭṭ* hoe, \**cə́l* > *san* hand).
+7. **Final l and ḷ became n** (\**ṇâl* > *ṇa̰n* person).
+
+**Grammar.**
+- **Polysynthesis.** An object noun is built into the verb in front of the root, as in the foraging languages around it: *ko̰n-sak-ᶑaw-sam* "we dug tubers", literally "tuber-dig-PST-we". Place nouns are built in too, keeping their old case endings, which now act like markers of direction on the verb.
+- **Nominal tense moved to the verb.** The dead and unborn suffixes had always been the same as the verb's past and future (\**-ḍə̀w*, \**-wə̂n*). Once nouns were built into verbs, the two could no longer be told apart, and nouns lost their tense.
+- **A ghost-cause suffix.** The lingering suffix survived on the verb as *-a̤w*, which says that something happened because a ghost made it happen: a fall, a lost tool, a strange sight. It goes after the tense.
+
+| 12.8 | Gloss | Translation |
+|---|---|---|
+| *Ko̰n-sak-ᶑaw-sam.* | tuber-dig-PST-1EXCL | We (not you) dug tubers. |
+| *Ṭik-ᶑaw-a̤w-ṭa̰.* | see-PST-GHOST-2SG | You saw it because a ghost showed it to you. |
+
+**New words.**
+- **Word taboo.** As among [[langfam-063s-1452e|Family 45]] farther north, when someone dies every word that sounds like their name is "rested", and a substitute is used for a generation or more, often for good. Words replaced this way include water, now *ṭap* (once "rain"); rain, now *ṭap-ka̰n* ("upslope water"); eat, now *sap* (once "take"); die, now *ya̤* (once "go"); eye, now *ṭik* (once "see"); and fire, *ɗiɗi*, and dog, *ŋuɓu*, both from neighbouring forest languages.
+- Foraging words, mostly from the same neighbours: names of fish, fish traps, forest nuts and the sago palm.
+
+**Speech and use.**
+- The **taboo** is now the centre of mourning: the bowed voice is lost, and mourning is shown by which words one no longer says.
+- The **ghost-cause suffix** is a polite excuse. A child who breaks a pot says *-a̤w*, and a parent who accepts it lets the matter drop.
+
+**Words.** Inherited words only; replaced words are listed above.
+
+| Proto | 12.8 | Meaning |
+|---|---|---|
+| \**pə̀ṭ* | *paṭ* | man |
+| \**ṇáy* | *ṇay* | mother |
+| \**ṭâw* | *ṭa̰w* | elder sibling |
+| \**jə̂w* | *ya̰w* | grandparent |
+| \**ḷôs* | *ḷo̰h* | ear |
+| \**hǎm* | *a̤m* | mouth |
+| \**ṭǔk* | *ṭṳk* | foot |
+| \**ḍə́r* | *ᶑar* | bone |
+| \**hə̌w* | *a̤w* | breath, life |
+| \**kǒt* | *ko̤t* | skin |
+| \**hûr* | *ṵr* | wind |
+| \**gón* | *ɠon* | stone |
+| \**dǐŋ* | *ɗi̤ŋ* | sun |
+| \**ṭə̌ŋ* | *ṭa̤ŋ* | year |
+| \**bə̂s* | *ɓa̰h* | ash |
+| \**ḍîp* | *ᶑḭp* | field |
+| \**kôḷ* | *ko̰n* | tuber |
+| \**ḍôy* | *ᶑo̰y* | god |
+| \**sə̌k* | *ha̤k* | know |
+| \**ḍə́w* | *ᶑaw* | drink |
+| \**ṇǔm* | *ṇṳm* | sleep |
+| \**gə̂ŋ* | *ɠa̰ŋ* | hundred |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 12.9 | 510,000 | 32°S 124°E | boreal forest at about 1,760 m, very cold and dry; farming | Southern, and the coldest branch. The falling and rising tones became a final *h* and a final glottal stop, leaving two level tones; anything under snow is spoken of in the unborn tense until spring. |
+| 12.10 | 87,000 | 15°S 169°W | rainforest on an ocean island, all coastal; farming | Eastern Sea, the sister of 12.7, carried across the ocean about 2,500 years ago. The most changed branch: it lost the retroflexes, kept two tones, and kept nominal tense only for people. It took many words from the island families 53 and 81. |
+| 12.11 | 692 | 34°S 144°E | temperate broadleaf forest on the coast; farming | Southern, and the only Southern branch on the sea. Its downslope case became a "seaward" case. It keeps all four tones, but most speakers are old and the young speak 12.1. |

@@ -1,0 +1,34 @@
+# Branch 12.4 (Northern group, Upland subgroup): sound changes from Proto-Family 12
+V = a e i o u ə
+T = H L F R
+TV = á é í ó ú ə́ à è ì ò ù ə̀ â ê î ô û ə̂ ǎ ě ǐ ǒ ǔ ə̌
+TD = aH eH iH oH uH əH aL eL iL oL uL əL aF eF iF oF uF əF aR eR iR oR uR əR
+E = - #
+# Step 0: write each tone as a letter after its vowel (H high, L low, F falling, R rising)
+{TV} -> {TD}
+# 1. Northern: *j merges with y
+j -> y
+# 2. Upland: initial ŋ hardens to g
+ŋ -> g / #_
+# 3. Voicing is lost: b d ḍ g become p t ṭ k (the whistle never carried it)
+b -> p
+d -> t
+ḍ -> ṭ
+g -> k
+# 4. Final stops and sibilants are lost
+([HLFR])[ptṭkcsṣ](?=#|-) => \1
+# 5. Final diphthongs become long-lost single vowels: ay > e, aw > o, əy > i, əw > u, uy > i, ow/oy > o
+a([HLFR])y(?=#|-) => e\1
+a([HLFR])w(?=#|-) => o\1
+ə([HLFR])y(?=#|-) => i\1
+ə([HLFR])w(?=#|-) => u\1
+u([HLFR])[yw](?=#|-) => i\1
+o([HLFR])[yw](?=#|-) => o\1
+i([HLFR])w(?=#|-) => u\1
+# 6. All final nasals merge as ŋ
+([HLFR])[mnṇ](?=#|-) => \1ŋ
+# 7. Final l and ḷ become w; final r is lost
+([HLFR])[lḷ](?=#|-) => \1w
+([HLFR])r(?=#|-) => \1
+# Write tones back as accents
+{TD} -> {TV}

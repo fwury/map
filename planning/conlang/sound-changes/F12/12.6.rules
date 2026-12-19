@@ -1,0 +1,47 @@
+# Branch 12.6 (Northern group, Lowland subgroup): sound changes from Proto-Family 12
+V = a e i o u ə
+T = H L F R
+TV = á é í ó ú ə́ à è ì ò ù ə̀ â ê î ô û ə̂ ǎ ě ǐ ǒ ǔ ə̌
+TD = aH eH iH oH uH əH aL eL iL oL uL əL aF eF iF oF uF əF aR eR iR oR uR əR
+E = - #
+# Step 0: write each tone as a letter after its vowel (H high, L low, F falling, R rising)
+{TV} -> {TD}
+# 1. Northern: *j merges with y
+j -> y
+# 2. Lowland: *h is lost, then *s becomes h, then *ṣ becomes plain s
+h -> 0
+s -> h
+ṣ -> s
+# 3. Tone split: after a voiced stop, each tone moves into a lower register.
+#    Upper: high 1, falling 2, rising 3, low 4. Lower: high 5, falling 6, rising and low merge as 7.
+([bdḍg]{V})H => \1⁵
+([bdḍg]{V})F => \1⁶
+([bdḍg]{V})[RL] => \1⁷
+H -> ¹
+F -> ²
+R -> ³
+L -> ⁴
+# 4. Then the voiced stops lose their voice: b d ḍ g > p t ṭ k
+b -> p
+d -> t
+ḍ -> ṭ
+g -> k
+# 5. Retroflexes: a final ṭ becomes t; ṭ elsewhere is spelt tr; ṇ and ḷ merge with n and l
+ṭ -> t / _{E}
+ṭ -> tr
+ṇ -> n
+ḷ -> l
+# 6. The old palatal c is spelt ch
+c -> ch
+# 7. Vowels: e and o break into ie and uo; ə becomes ɤ
+e -> ie
+o -> uo
+ə -> ɤ
+# 8. Final y and w become i and u
+([¹²³⁴⁵⁶⁷])y(?=#|-) => \1i
+([¹²³⁴⁵⁶⁷])w(?=#|-) => \1u
+# 9. Spelling: the tone number is written after the whole syllable
+([¹²³⁴⁵⁶⁷])([iu])(?=#|-) => \2\1
+([¹²³⁴⁵⁶⁷])([^aeiouɤ#\- ¹²³⁴⁵⁶⁷]+)(?=#|-) => \2\1
+# 10. Every morpheme is now a separate word
+([^-])-([^-]) => \1 \2
