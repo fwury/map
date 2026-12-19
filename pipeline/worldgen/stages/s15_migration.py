@@ -3,11 +3,11 @@
 States move people. Officials, soldiers, settlers and traders from a state's core spread
 through its provinces; provincials are drawn to the capital and the central cities; the
 colonial empires settle their trading posts, colonies and colonial provinces. This stage
-nudges the distributions of peoples (Stage 11) and language families (Stage 12) to match,
-without large-scale change: each region keeps most of what it had.
+nudges the distributions of peoples (Stage 11), language families (Stage 12) and
+religions (Stage 13) to match, without large-scale change: each region keeps most of what it had.
 
 For every region in a state, the shares of peoples and of language families are mixed
-with the composition of the state's core (its regions within CORE_KM of the seat):
+(and of religions) with the composition of the state's core (its regions within CORE_KM of the seat):
 
     new = (1 - m) * old + m * core
 
@@ -16,11 +16,12 @@ central cities. The capital also takes in the state's average composition (provi
 moving to court). Colonies mix with their overlord's core at much higher rates, and
 protectorates take a little of it in their capital.
 
-Stages 11 and 12 are left unchanged; the adjusted tables are written here and the map
+Stages 11 to 13 are left unchanged; the adjusted tables are written here and the map
 export prefers them.
 
 Outputs (build/stages/s15): shares.npy, regions_top.json (as Stage 11), region_langs.json,
-families.json, dominant.npy, dominant_branch.npy (as Stage 12), stats.json.
+families.json, dominant.npy, dominant_branch.npy (as Stage 12), region_religions.json,
+great_share.npy, traditions.json, religion_dominant.npy (as Stage 13), stats.json.
 """
 from __future__ import annotations
 
@@ -71,6 +72,14 @@ def run(n: int = 2048) -> dict:
     po = json.loads((ST / "s14" / "polities.json").read_text())
     by_code = {x["code"]: k for k, x in enumerate(po)}
 
+    rr = json.loads((ST / "s13" / "region_religions.json").read_text())
+    trads = json.loads((ST / "s13" / "traditions.json").read_text())
+    gs0 = np.load(ST / "s13" / "great_share.npy").astype(np.float64)     # (regions, great traditions)
+    NG = gs0.shape[1]
+    # religion tables as dicts {tradition: fraction}, with each region's denomination labels
+    R0 = [{e[0]: e[1] / 100.0 for e in ent} for ent in rr["regions"]]
+    den0 = [{e[0]: e[2] for e in ent if len(e) > 2} for ent in rr["regions"]]
+
     # language tables as dicts {(family, branch code): fraction}
     L0 = [{(fi, c): p_ / 100.0 for fi, c, p_ in ent} for ent in rl["regions"]]
 
@@ -84,6 +93,7 @@ def run(n: int = 2048) -> dict:
 
     # core composition of each state
     core_sh, core_L, avg_sh, avg_L = {}, {}, {}, {}
+    core_R, avg_R, core_gs, avg_gs, core_den = {}, {}, {}, {}, {}
     for k, x in enumerate(po):
         mem = np.where(pid == k)[0]
         if not len(mem):
@@ -98,6 +108,16 @@ def run(n: int = 2048) -> dict:
         wa = pop[mem]
         avg_sh[k] = (sh0[:, mem] * wa).sum(1) / max(wa.sum(), 1)
         avg_L[k] = lang_mix([L0[r] for r in mem], list(wa))
+        core_R[k] = lang_mix([R0[r] for r in cr], list(w))
+        avg_R[k] = lang_mix([R0[r] for r in mem], list(wa))
+        core_gs[k] = (gs0[cr] * w[:, None]).sum(0) / w.sum()
+        avg_gs[k] = (gs0[mem] * wa[:, None]).sum(0) / max(wa.sum(), 1)
+        dn = {}                                  # the core's main denomination of each faith
+        for r in cr:
+            for t_, lab_ in den0[r].items():
+                dn.setdefault(t_, {}).setdefault(lab_, 0.0)
+                dn[t_][lab_] += pop[r] * R0[r].get(t_, 0)
+        core_den[k] = {t_: max(v, key=v.get) for t_, v in dn.items()}
 
     # mixing plan: per region, a list of (weight, source composition)
     plan = [[] for _ in range(NR)]
@@ -134,25 +154,62 @@ def run(n: int = 2048) -> dict:
     # apply
     sh = sh0.copy()
     L = [dict(d) for d in L0]
-    moved_p = moved_l = 0.0
+    Rl = [dict(d) for d in R0]
+    gs = gs0.copy()
+    den = [dict(d) for d in den0]
+    moved_p = moved_l = moved_r = 0.0
     for r in range(NR):
         if not plan[r]:
             continue
         tot = min(sum(w for w, _ in plan[r]), 0.6)
         scale = tot / sum(w for w, _ in plan[r])
-        ws, srcs_sh, srcs_L = [1 - tot], [sh0[:, r]], [L0[r]]
+        ws, srcs_sh, srcs_L, srcs_R, srcs_g = [1 - tot], [sh0[:, r]], [L0[r]], [R0[r]], [gs0[r]]
         for w, (kind, k) in plan[r]:
             ws.append(w * scale)
             srcs_sh.append(core_sh[k] if kind == "core" else avg_sh[k])
             srcs_L.append(core_L[k] if kind == "core" else avg_L[k])
+            srcs_R.append(core_R[k] if kind == "core" else avg_R[k])
+            srcs_g.append(core_gs[k] if kind == "core" else avg_gs[k])
+            if kind == "core":                   # newcomers bring their own church
+                for t_, lab_ in core_den[k].items():
+                    den[r].setdefault(t_, lab_)
         sh[:, r] = sum(w * v for w, v in zip(ws, srcs_sh))
         sh[:, r] /= sh[:, r].sum()
         L[r] = lang_mix(srcs_L, ws)
+        Rl[r] = lang_mix(srcs_R, ws)
+        gs[r] = sum(w * v for w, v in zip(ws, srcs_g))
+        moved_r += 0.5 * sum(abs(Rl[r].get(q, 0) - R0[r].get(q, 0)) for q in set(Rl[r]) | set(R0[r])) * pop[r]
         moved_p += 0.5 * np.abs(sh[:, r] - sh0[:, r]).sum() * pop[r]
         keys_ = set(L[r]) | set(L0[r])
         moved_l += 0.5 * sum(abs(L[r].get(q, 0) - L0[r].get(q, 0)) for q in keys_) * pop[r]
-    log(f"{moved_p / 1e6:.1f}M people and {moved_l / 1e6:.1f}M speakers shifted "
-        f"({moved_p / pop.sum():.1%} and {moved_l / pop.sum():.1%} of the world)")
+    log(f"{moved_p / 1e6:.1f}M people, {moved_l / 1e6:.1f}M speakers and {moved_r / 1e6:.1f}M followers shifted "
+        f"({moved_p / pop.sum():.1%}, {moved_l / pop.sum():.1%} and {moved_r / pop.sum():.1%} of the world)")
+
+    # religions: tables, main tradition, followers and reach
+    out_rr = []
+    rdom = np.full(NR, -1, np.int32)
+    old_t = np.zeros(len(trads)); new_t = np.zeros(len(trads))
+    for r in range(NR):
+        d = Rl[r]
+        tot = sum(d.values())
+        if tot <= 0:
+            out_rr.append([]); continue
+        top = sorted(d.items(), key=lambda kv: -kv[1])
+        rdom[r] = top[0][0]
+        out_rr.append([[t_, round(v / tot * 100, 1)] + ([den[r][t_]] if t_ in den[r] else [])
+                       for t_, v in top[:5] if v / tot >= 0.01])
+        for e in rr["regions"][r]:
+            old_t[e[0]] += pop[r] * e[1] / 100.0
+        for e in out_rr[r]:
+            new_t[e[0]] += pop[r] * e[1] / 100.0
+    trads_new = json.loads(json.dumps(trads))
+    for i, t_ in enumerate(trads_new):
+        t_["followers"] = int(max(t_["followers"] + new_t[i] - old_t[i], 0))
+        t_["regions_majority"] = int((rdom == i).sum())
+        if t_["group"] == "great" and i < NG:
+            t_["regions_present"] = int((gs[:, i] > 0.05).sum())
+    old_rdom = np.load(ST / "s13" / "dominant.npy")
+    rgain = sorted(((trads[i]["label"], int(new_t[i] - old_t[i])) for i in range(len(trads))), key=lambda kv: -kv[1])
 
     # ------------------------------------------------------------------ tables
     top_r = []
@@ -204,7 +261,11 @@ def run(n: int = 2048) -> dict:
     stats = {"people_shifted": int(moved_p), "speakers_shifted": int(moved_l),
              "share_of_world_people": round(moved_p / pop.sum(), 4),
              "share_of_world_speakers": round(moved_l / pop.sum(), 4),
+             "followers_shifted": int(moved_r),
+             "share_of_world_followers": round(moved_r / pop.sum(), 4),
              "regions_with_new_main_family": changed_dom,
+             "regions_with_new_main_tradition": int(((rdom != old_rdom) & (pop > 0)).sum()),
+             "traditions_gaining_most": rgain[:8], "traditions_losing_most": rgain[-8:][::-1],
              "colonists_and_settlers_abroad": {po[o]["label"]: int(v) for o, v in
                                                sorted(colonists.items(), key=lambda kv: -kv[1])},
              "families_gaining_most": gains[:8], "families_losing_most": gains[-8:][::-1],
@@ -218,6 +279,11 @@ def run(n: int = 2048) -> dict:
     (OUT / "families.json").write_text(json.dumps(fam_new, ensure_ascii=False, indent=1))
     (OUT / "region_langs.json").write_text(json.dumps(
         {"families": rl["families"], "ids": rl["ids"], "regions": out_r}, ensure_ascii=False, separators=(",", ":")))
+    np.save(OUT / "great_share.npy", gs.astype(np.float16))
+    np.save(OUT / "religion_dominant.npy", rdom)
+    (OUT / "traditions.json").write_text(json.dumps(trads_new, ensure_ascii=False, indent=1))
+    (OUT / "region_religions.json").write_text(json.dumps(
+        {"traditions": rr["traditions"], "ids": rr["ids"], "regions": out_rr}, ensure_ascii=False, separators=(",", ":")))
     (OUT / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1))
     log(json.dumps({k: v for k, v in stats.items() if not isinstance(v, (dict, list))}))
     return stats

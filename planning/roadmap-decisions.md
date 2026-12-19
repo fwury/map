@@ -43,10 +43,11 @@ polities). Nothing here is built yet; this records what was decided.
   Qingdao), some larger; not a peak colonial era, since most empires expand over land.
 
 ## Migration (Stage 15)
-- The distributions of peoples and language families are nudged to match the states: each
+- The distributions of peoples, language families and religions are nudged to match the states: each
   state's core peoples and languages spread a little through its provinces, provincials
   move to the capital, and the colonial empires settle their colonies. No large-scale
-  change: about 0.3 % of the world's people and 1.3 % of its speakers shift.
+  change: about 0.3 % of the world's people, 1.3 % of its speakers and 1.1 % of its
+  faithful shift.
 
 ## Answers to the next-steps brainstorm (`next-steps.md`)
 - **Order:** settlements → species → languages → **religions sketch** → polities →

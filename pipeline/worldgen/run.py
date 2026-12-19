@@ -1071,11 +1071,13 @@ def export_religions(out, width, ST):
     layers, extra = [], {}
     if not (S13 / "traditions.json").exists():
         return layers, extra
-    trs = json.loads((S13 / "traditions.json").read_text())
-    share = np.load(S13 / "great_share.npy").astype(np.float32)
+    S15 = ST / "s15"                                        # Stage 15 adjusts the tables for migration
+    RG = S15 if (S15 / "region_religions.json").exists() else S13
+    trs = json.loads((RG / "traditions.json").read_text())
+    share = np.load(RG / "great_share.npy").astype(np.float32)
     folk = np.load(S13 / "folk.npy").astype(np.int32)
-    dom = np.load(S13 / "dominant.npy")
-    rr = json.loads((S13 / "region_religions.json").read_text())["regions"]
+    dom = np.load(S15 / "religion_dominant.npy" if RG == S15 else S13 / "dominant.npy")
+    rr = json.loads((RG / "region_religions.json").read_text())["regions"]
     NG = share.shape[1]
     NR = len(folk)
     great = [t for t in trs if t["group"] == "great"]
@@ -1146,7 +1148,7 @@ def export_religions(out, width, ST):
                    "legend": [[t["kind"], "#%02x%02x%02x" % FOLK_COLORS.get(t["key"], (180, 180, 180))]
                               for t in local if t["followers"] > 0]})
     # diversity: how mixed the region's allegiances are (1 - sum of squared shares)
-    dv = np.array([1 - sum((p_ / 100) ** 2 for _, p_ in x) if x else 0 for x in rr] + [0], np.float64)
+    dv = np.array([1 - sum((e[1] / 100) ** 2 for e in x) if x else 0 for x in rr] + [0], np.float64)
     STOPS = [(0.0, (240, 238, 226)), (0.35, (190, 215, 160)), (0.55, (240, 190, 80)), (0.7, (210, 80, 70)),
              (1.0, (110, 30, 100))]
     t_ = np.clip(dv / 0.75, 0, 1)
@@ -1158,7 +1160,7 @@ def export_religions(out, width, ST):
                    "url": "tiles/religions-mix/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
                    "legend": [["one tradition", "#f0eee2"], ["one main, a minority", "#bed7a0"],
                               ["two in balance", "#f0be50"], ["several", "#d25046"], ["many, none above a third", "#6e1e64"]]})
-    shutil.copy(S13 / "region_religions.json", out / "religions.json")
+    shutil.copy(RG / "region_religions.json", out / "religions.json")
     extra["religions"] = {"url": "religions.json", "grid": "region"}
     return layers, extra
 

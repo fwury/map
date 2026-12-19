@@ -3,13 +3,14 @@
 States move people. Officials, soldiers, settlers and traders from a state's heartland
 spread through its provinces; provincials are drawn to the capital and the other central
 cities; the three colonial empires settle their trading posts, colonies and colonial
-provinces. This stage nudges the distributions of peoples (Stage 11) and language
-families (Stage 12) to match the states of Stage 14. It is a light touch, not a redraw.
+provinces. This stage nudges the distributions of peoples (Stage 11), language
+families (Stage 12) and religions (Stage 13) to match the states of Stage 14. It is a light touch, not a redraw.
 
 ## How it works
 
 Each state has a **core**: its regions within 250 km of its seat. The mix of peoples and
-of languages in the core, weighted by population, is what the state spreads. For every
+of languages and of religions in the core, weighted by population, is what the state
+spreads. For every
 region in a state:
 
     new = (1 − m) × old + m × core
@@ -31,8 +32,16 @@ region in a state:
 Rates are capped at 0.6 in total. Stateless land and patchwork zones are untouched.
 Languages are mixed the same way, branch by branch, and each region keeps its top four at
 1 % or more, as in Stage 12. Each family's speakers, regions, area and regions-as-main are
-updated; Stages 11 and 12 themselves are left as they were, and the map uses this stage's
-tables.
+updated.
+
+Religions are mixed the same way and at the same rates: each region's table of
+traditions (top five at 1 % or more, as in Stage 13) and its share of each great
+tradition. Newcomers bring their own church: where a faith arrives from the core, it keeps
+the core's denomination unless the region already had one. Each tradition's followers,
+regions as main and regions present are updated. The local tradition type of each region
+(the Local traditions layer) stays as it was.
+
+Stages 11 to 13 themselves are left as they were, and the map uses this stage's tables.
 
 ## Results
 
@@ -41,6 +50,15 @@ tables.
 - **Speakers shifted:** about 33 million, 1.3 % of the world. Language moves more than
   ancestry, as state languages spread through provinces that speak something else.
 - **Regions whose main language family changed:** 14 of 40,577.
+- **Followers shifted:** about 27 million, 1.1 % of the world. **Regions whose main
+  tradition changed:** 224, more than for languages, because many regions already had two
+  faiths close in size, so a small push tips them.
+- **Traditions that gained most:** the state faiths of the large powers: Tradition 1 (the
+  caravan founder-faith), 3, 5, 6, 18 and 7, each about +1 to 1.4 million; and the hearth
+  and field powers, the farmers' local religion, carried by settlers (+1.5 million).
+- **Traditions that lost most:** place-power covenants (−1.4 million), Tradition 17 (the
+  mask-feeders, −0.8 million), rain contracts, mask societies, and the own ways of the
+  Nahkhē and Alakapkhē living inside human states (about −0.4 million each).
 - **Colonists and settlers abroad:** Polity 7 (northwest Ēkudō) about 1.2 million, Polity 3
   (south Ēkudō) about 0.6 million, Polity 21 (west Selidō) about 0.4 million.
 - **Families that gained most:** the state languages of the large Ēkudō and Bēsadō powers
@@ -58,4 +76,5 @@ tables.
   Stage 12's history of expansions.
 - Mixing is uniform within a state: no corridors along roads or rivers, no ghettos or
   quarters within a city.
-- Religion is not adjusted here; it could be in a later pass, along the same lines.
+- A state religion spreads only as fast as the state's people do; official conversion
+  campaigns are not modelled.
