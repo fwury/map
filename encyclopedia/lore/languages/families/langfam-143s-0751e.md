@@ -26,3 +26,131 @@ Family 117 (southwest Ēkudō lowland isolate) is a language isolate of humans: 
 
 [[langfam-133s-0762e|Family 59 (southwest Ēkudō lowland relics)]] (45 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (38 % of its borders), [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (17 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. It is the last survivor of whatever family once held the hot coast at the western edge of the southwest Ēkudō relic zone. Its earlier stage, "Pre-117", is reached only by comparing its dialects and by internal reconstruction, reading old forms out of irregularities in the language as it is. That reaches back perhaps 2,000–2,500 years, a much shallower and less certain stage than the proto of a family. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | about 2,000–2,500 years ago (Pre-117), around 14°S 75°E |
+| Homeland | a hot, wet coastal strip of tropical rainforest, with reefs, beaches and short rivers; fishing from canoes, gathering shellfish and forest foraging |
+| Typology | agglutinative and prefixing; ergative–absolutive; verb–object–subject; prepositions |
+| Signature | sea speech: below the tide line, about two hundred everyday words are replaced by others; and all its numerals are borrowed from Family 6 |
+| Neighbours then | the river foragers of [[langfam-133s-0762e|Family 59]] inland; the farmers of [[langfam-392s-0811e|Family 6]], whose northernmost speakers had reached the coast to the south |
+
+### Sounds
+
+**Consonants.** Sixteen. The glottal stop, a full consonant, is written with a turned comma, *ʻ*.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**ʻ* |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Fricative | \**f* | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Lateral | | \**l* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels.** Six: *a e i o u* and *ɨ*, a high central vowel between *i* and *u*.
+
+**Syllables and stress.** Syllables are CV, CVŋ or CVʻ: only *ŋ* and the glottal stop may close one. Stress falls on the next-to-last syllable.
+
+### Grammar
+
+**Verbs** carry prefixes: aspect first (\**ʻa-* completed, \**ne-* ongoing, \**fɨ-* future), then a prefix for the absolutive, the one who undergoes the act or acts alone: \**mo-* (me), \**le-* (you), none (him, her, it), and the plural \**-wa-* added to any of them.
+
+**Ergativity.** The doer of a transitive act is introduced by the preposition \**ʻe*, "by"; everyone else is bare. So \**ʻA-mo-diʻa* "I slept" has the sleeper in the verb's prefix, but "I speared a fish" needs \**ʻe nu* "by me".
+
+**Word order** is verb, object, subject: \**ʻA-tɨŋa hebu ʻe gulo* "the man speared a fish", literally "speared fish by man". Other prepositions are \**ho* "at" and \**ki* "to". Possessors are prefixes on the noun: \**no-* (my), \**te-* (your), \**ka-* (his, her).
+
+**Pronouns.** \**nu* (I), \**hi* (you), \**ʻo* (he, she); plurals add \**-wa*.
+
+**Space** runs on one axis, from the sea to the forest: \**ʻoge* "seaward" and \**holeŋ* "landward", used for everything from paths to the two ends of a sleeping mat.
+
+**Numbers** are all borrowed. Pre-117 counted with words taken whole from an early language of Family 6, quinary like their source, and the old native counting survives only in \**ʻɨŋ* "alone" and \**ludu* "a couple".
+
+| | Pre-117 | Family 6 source |
+|---|---|---|
+| 1 | \**ti* | \**tí* |
+| 2 | \**soli* | \**sóri* |
+| 3 | \**baŋne* | \**bą́ne* |
+| 4 | \**guŋtu* | \**gų́tu* |
+| 5 | \**maŋka* | \**mą́ka* |
+| 10 | \**soli maŋka* | \**sóri mą́ka* |
+| 25 | \**maŋkamaŋka* | \**mąka-mą́ka* |
+
+Pre-117 had no *r*, so it used *l*; its nasal vowels became a vowel and *ŋ*. Why a people would give up even "one" and "two" is answered by the sea speech below.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**ʻA-tɨŋa hebu ʻe gulo.* | PFV-spear fish by man | The man speared a fish. (On land.) |
+| \**ʻA-tɨŋa kuyo ʻe gulo.* | PFV-spear fish(SEA) by man | The man speared a fish. (Said in a canoe.) |
+| \**ʻA-fula maŋka kuyo ʻe nu.* | PFV-catch five fish(SEA) by 1SG | I caught five fish. |
+| \**ʻA-mo-diʻa ho bɨŋa.* | PFV-1SG-sleep at beach | I slept on the beach. |
+
+### Speech and use
+
+**Sea speech.** Below the high-tide line, in a canoe and on the reef, speakers switch to a second vocabulary for about two hundred everyday words: fish, canoe, the sea, the dead, blood, shark, and many more. In the speakers' belief, the sea spirit \**wohɨ* listens to the words of the shore. If she hears what is taken from her, she takes it back, by a capsized canoe or a drowned fisher. The sea words are words she does not know:
+- **Words from inland.** Many come from the river foragers of Family 59, whose words the sea had never heard: [[langfam-133s-0762e|Family 59]] \**kuyo* (fish) is the sea word for fish, \**noḍo* (canoe) gave *nodo*, and \**hama* (fish spear) gave *hama*.
+- **Words from the south.** Family 6 \**'ųmára* (sea) gave the sea word for the sea itself, *ʻumala*.
+- **Roundabout names.** The shark is "the long one", \**ʻumu*; blood is "rain", \**fia*; the dead are never named at sea at all.
+
+The boundary moves with the tides of the small moon: at the spring tides, when the water comes far up the beach, the sea speech reaches higher too.
+
+**The numbers.** A count is what the sea spirit most wants to hear: it tells her what was taken. So catches were counted at sea in foreign numbers, and the foreign numbers, used every day on the water, drove out the native ones on land as well. Scholars think this is how a whole set of numerals came to be borrowed, a process they call "counting under taboo".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**doma* | person | |
+| \**gulo* | man | |
+| \**fene* | woman | |
+| \**kɨʻi* | child | |
+| \**ʻeŋe* | mother | |
+| \**tadu* | father | |
+| \**sulu* | sibling | |
+| \**pahe* | spouse | |
+| \**ʻɨmo* | the dead | Not said at sea |
+| \**wohɨ* | the sea spirit | Not said at sea |
+| \**kubu* | head | |
+| \**dɨla* | eye | |
+| \**paʻo* | hand | |
+| \**sega* | blood | At sea \**fia* |
+| \**megɨ* | sea | At sea *ʻumala* |
+| \**ʻuma* | tide | |
+| \**bɨŋa* | beach | |
+| \**loʻo* | canoe | At sea *nodo* |
+| \**sedi* | paddle; to paddle | |
+| \**hebu* | fish | At sea *kuyo* |
+| \**ʻofo* | turtle | |
+| \**gadɨ* | shark | At sea \**ʻumu* |
+| \**dalo* | river | |
+| \**fia* | rain | |
+| \**holeŋ* | forest; landward | |
+| \**ʻoge* | seaward | |
+| \**leŋa* | palm | |
+| \**hoti* | fire | |
+| \**ʻala* | sun | |
+| \**mɨsa* | the great moon; a month | |
+| \**tɨtɨ* | the small moon; the spring tide | |
+| \**kumɨ* | night | |
+| \**he-* | go | |
+| \**dɨŋi-* | see | |
+| \**gaʻu-* | eat | |
+| \**tule-* | give | |
+| \**fula-* | catch, take | |
+| \**tɨŋa-* | spear | At sea *hama-* |
+| \**diʻa-* | sleep | |
+| \**mope-* | die | |
+
+**Loans.** Beyond the numerals and the sea speech, the language took words for farming from Family 6 and, later, from [[langfam-461n-0234e|Family 1]], whose farmers now hold the forest behind much of the coast.
+
+### Today
+
+The language has about 280,000 speakers along the coast around 15°S 76°E, all in one branch, 117.1. It forms a chain of fishing villages whose dialects shade into each other; the northern dialects have more loans from Family 1, the southern from Family 6. Almost every adult is bilingual in a language of Family 1 or of Family 59.
+
+The language itself is in steady use in the fishing villages and is passed on to children. The sea speech is weaker. Young men who work ashore or on the boats of other peoples learn it only in part, and in the larger villages it is now used mainly by older fishers and at the yearly blessing of the canoes. The foreign numerals, by contrast, are secure: no one alive knows any others.

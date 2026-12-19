@@ -33,3 +33,178 @@ Family 98 (southwest Ēkudō lowland relics) is one of the old families of human
 
 [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (42 % of its borders), [[langfam-125s-0821e|Family 55 (southwest Ēkudō lowland relics)]] (40 % of its borders), [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (18 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the highest and wettest ridges at the eastern end of the southwest Ēkudō relic zone. Its two branches are close neighbours and share a good deal, so the proto is better known than its age would suggest, though some of what they share may be later contact rather than inheritance. Its most striking feature is a large set of verb suffixes that say how the doer was moving around the act. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 85°E |
+| Homeland | cool, very wet temperate rainforest on steep ridges around 1,600 m; gardens of tubers and beans on terraces scattered over the slopes, often hours apart; pigs |
+| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb; case suffixes |
+| Signature | associated motion: ten verb suffixes say whether an act was done while going, while coming, on the way uphill, on arrival home, and so on |
+| Neighbours then | the ancestors of [[langfam-125s-0821e|Family 55]] on the ridges to the west; other peoples of the old mosaic to the east, whose languages are lost |
+
+### Sounds
+
+**Consonants.** Twenty-one. Four sonorants come in a voiceless form, written with a leading *h*: *hm*, *hn*, *hl* and *hw*, breathed rather than voiced, like a whispered *m*, *n*, *l* or *w*. The letter *c* stands for the *th* of English *thin*, and *x* for the *sh* of *ship*.
+
+| | Labial | Dental, alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | | \**c* (/θ/), \**s* | \**x* (/ʃ/) | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Voiceless nasal | \**hm* | \**hn* | | | |
+| Lateral | | \**l* | | | |
+| Voiceless lateral | | \**hl* | | | |
+| Trill | | \**r* | | | |
+| Glide | \**w*, \**hw* | | \**y* | | |
+
+**Vowels.** Six: *i e æ a o u*, where *æ* is the vowel of English *cat*.
+
+**Syllables and stress.** Syllables are CV or CVC, and only *n, l, r* and *s* close a syllable. Stress falls on the second syllable of the word.
+
+### Nouns
+
+Nouns take case suffixes; there is no gender or article. The plural \**-gu* is optional.
+
+| Case | Suffix | Example |
+|---|---|---|
+| Subject | none | \**dæwu* "the man" |
+| Object | \**-hæ* | \**ocu-hæ* "the tuber" (as object) |
+| Of | \**-ri* | \**hnæya-ri holo* "mother's house" |
+| At | \**-ne* | \**bura-ne* "in the garden" |
+| From | \**-cu* | \**holo-cu* "from the house" |
+| To | \**-wæ* | \**gumo-wæ* "to the ridge" |
+
+Space is reckoned by the sun and the slope: \**caro-hwa* "sunrise side" (literally "sun-coming") and \**caro-tus* "sunset side" ("sun-leaving"), both made with the motion suffixes below, and \**gumo-wæ* "ridgewards" against \**yalo-wæ* "riverwards" for up and down.
+
+### Verbs
+
+The verb carries, in order: the root, an **associated-motion** suffix, aspect, the subject's person, and mood.
+
+**Associated motion.** The signature. An act is rarely just done; it is done on the way somewhere. Ten suffixes say how:
+
+| Suffix | Meaning | Example with \**pæsi-* "eat" |
+|---|---|---|
+| \**-lo* | while going along | \**pæsi-lo* "eat as one goes" |
+| \**-hwa* | while coming towards here | \**pæsi-hwa* "eat on the way here" |
+| \**-dæ* | go somewhere and do it | \**pæsi-dæ* "go and eat" |
+| \**-mi* | come here and do it | \**pæsi-mi* "come and eat" |
+| \**-tus* | do it and then leave | \**pæsi-tus* "eat and go" |
+| \**-yar* | do it and then go home | \**pæsi-yar* "eat and head home" |
+| \**-ce* | on the way uphill | \**pæsi-ce* "eat while climbing" |
+| \**-xu* | on the way downhill | \**pæsi-xu* "eat while going down" |
+| \**-gol* | while going round, from plot to plot | \**pæsi-gol* "eat here and there" |
+| \**-hne* | on arriving home | \**pæsi-hne* "eat on getting home" |
+
+The suffixes probably grew from verbs of motion that once followed the main verb as a series ("eat go", "eat climb"); \**-lo* still matches \**ula-* "go". Scholars link the system to the homeland: a household's terraces lay scattered over steep ridges, a day was spent walking between them, and so much of life happened on the path that a grammar of the path took shape.
+
+**Aspect and person.** After the motion suffix come aspect (none for ongoing, \**-ŋi* completed, \**-bo* future) and the subject's person: \**-n* (I), \**-s* (you), none (he, she, it), \**-nar* (we), \**-sar* (you all), \**-ar* (they). Moods follow: \**-ko* for questions and \**-he* for commands. Negation is a prefix, \**hu-*. A full verb: \**bæta-dæ-bo-n* "I shall go and plant".
+
+### Pronouns
+
+Free pronouns are used for emphasis, since the verb carries the subject. They take the case endings: \**næ-hæ* "me", \**hwi-wæ* "to you".
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**næ* | \**nægu* |
+| 2nd | \**hwi* | \**hwigu* |
+| 3rd | \**ota* | \**otagu* |
+
+### Word order
+
+Subject, object, verb. Possessors come before what they own, in \**-ri*; adjectives and numerals come before nouns; relative clauses come before nouns too, with the verb in a participle in \**-si*: \**bura-ne bæta-ŋi-si rumo* "the beans planted in the garden".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Dæwu ocu-hæ pæsi-lo-ŋi.* | man tuber-OBJ eat-GOING-PFV | The man ate a tuber as he walked. |
+| \**Næ bura-ne rumo-hæ bæta-dæ-bo-n.* | 1SG garden-AT bean-OBJ plant-GO.AND-FUT-1SG | I shall go and plant beans in the garden. |
+| \**Ota yusa-hæ mixo-ce-ŋi.* | 3SG dog-OBJ see-UPHILL-PFV | She saw the dog on the way up. |
+| \**Hwi næ-wæ kabu-hæ xala-lo-s-ko?* | 2SG 1SG-TO axe-OBJ give-GOING-2SG-Q | Would you give me the axe, as we go along? |
+
+### Speech and use
+
+- **Talking while walking.** Weighty matters were raised side by side on the path, not face to face at a hearth. Even when both speakers are sitting still, a request is softened by putting its verb in the going-along form \**-lo*, as in the last example: it presents the request as something said in passing, on the way, which the other can let fall without either losing face. A request in the bare form, with no motion suffix, is a demand.
+- **Silence on arrival.** Someone who arrives at another household's terrace or house stands silent until the host speaks first. The host's first words are always about the path: "you have come up" (\**hwæti-ce-ŋi-s*), "you have come down". The visitor answers by naming the ridge or stream they crossed.
+- **Leaving.** One never simply leaves. One announces what one will do on the way: "I shall eat and go" (\**pæsi-tus-bo-n*), even if there is nothing to eat. To leave without a motion suffix on one's last words was rude.
+- **Kinship** is of the *Iroquois* type: a father's brother is "father" and a mother's sister "mother", and their children are siblings; but a father's sister (\**taxi*) and a mother's brother (\**goro*) have their own terms, and their children are cross cousins (\**hlewi*), the proper partners in marriage.
+- **Colours.** Five terms: \**hnulu* (black, also "night"), \**isæ* (white), \**rægu* (red, "blood"), \**pela* (yellow) and \**hmæca* (green and blue, the colour of moss and of distant ridges).
+
+### Vocabulary
+
+The vocabulary is that of terrace gardeners on cold, wet ridges: tubers, beans, terraces, paths and streams, moss and tree ferns, mist and cold.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hulæ* | person | |
+| \**dæwu* | man | |
+| \**inæ* | woman | |
+| \**xemi* | child | |
+| \**bado* | father; father's brother | |
+| \**hnæya* | mother; mother's sister | |
+| \**taxi* | father's sister | |
+| \**goro* | mother's brother | |
+| \**sæla* | sibling; parallel cousin | |
+| \**hlewi* | cross cousin | |
+| \**amis* | spouse | |
+| \**hmuri* | the dead | |
+| \**hwæce* | ghost | |
+| \**topu* | head | |
+| \**ixa* | eye | |
+| \**sige* | hand; five | |
+| \**dolæ* | leg, foot | |
+| \**keri* | bone | |
+| \**rægu* | blood; red | |
+| \**hmæno* | heart | |
+| \**obu* | water | |
+| \**sæwi* | rain | |
+| \**hmula* | mist | |
+| \**hnæca* | stream | |
+| \**yalo* | river; down | |
+| \**gumo* | ridge; up | |
+| \**dica* | terrace | |
+| \**tihu* | path | |
+| \**kæda* | stone | |
+| \**hloma* | forest | |
+| \**dasi* | tree | |
+| \**hwico* | tree fern | |
+| \**hiyo* | fire | |
+| \**caro* | sun | |
+| \**mehu* | the great moon; a month | |
+| \**tiri* | the small moon | |
+| \**xædo* | star | |
+| \**soma* | day | |
+| \**hnulu* | night; black | |
+| \**sixe* | cold | |
+| \**bura* | garden | |
+| \**ocu* | tuber | |
+| \**rumo* | bean | |
+| \**kalo* | nut | |
+| \**gæna* | pig | |
+| \**yusa* | dog | |
+| \**holo* | house | |
+| \**kabu* | axe | |
+| \**ula-* | go | Source of \**-lo* |
+| \**hwæti-* | come | |
+| \**teni-* | arrive | |
+| \**mixo-* | see | |
+| \**tæho-* | know | |
+| \**gile-* | say | |
+| \**pæsi-* | eat | |
+| \**xala-* | give | |
+| \**hmeta-* | take | |
+| \**bæta-* | plant | |
+| \**hlobi-* | die | |
+| \**hwæn*, \**loci*, \**dusa*, \**mege* | one, two, three, four | |
+
+**Loans.** From the resettlers of [[langfam-038s-1026e|Family 25]], who came to hold the land to the east and north long after the proto, branch 98.1 took words for the condition of the ground. It heard Family 25's glottalised sonorants as its own voiceless ones: \**'nok* (blight) became *hnoku* and \**'malak* (warning post) *hmalaka*, while \**dap* (safe ground) became *dabu*. The branch now sorts its gardens as Family 25 does its places, into safe, blighted and bright ground.
+
+### In the daughters
+
+- **Branch 98.1** (about 270,000 speakers, around 11°S 83°E, in temperate rainforest near 1,650 m, all farmers) is the branch that borders Family 25 and took its words for ground. It kept all ten motion suffixes and added an eleventh, *-hnoku*, "on the way past blighted ground", from the loan, for acts done hurriedly where one should not linger.
+- **Branch 98.2** (about 190,000, around 12°S 83°E, in subtropical cloud forest near 1,600 m, all farmers) lost its voiceless sonorants, which merged with *h* + vowel or with the plain sounds. It turned the going-along \**-lo* into a pure mark of politeness: in 98.2 every request carries it, and it no longer has anything to do with walking.

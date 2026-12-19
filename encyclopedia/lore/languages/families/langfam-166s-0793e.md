@@ -34,3 +34,190 @@ Family 68 (southwest Ēkudō lowland relics) is one of the old families of human
 
 [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (44 % of its borders), [[langfam-127s-0792e|Family 48 (southwest Ēkudō lowland relics)]] (32 % of its borders), [[langfam-133s-0762e|Family 59 (southwest Ēkudō lowland relics)]] (18 % of its borders), [[langfam-068s-0917e|Family 32 (Alakapkhē 2)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by foragers of the warm forest at the southern end of the southwest Ēkudō relic zone, where the rainforest gives way to dry forest and, in places, reaches the sea. It is the zone's tone language: pitch carries much of its grammar, and in one remarkable use it carries a person's name on its own. The tones and the short word shapes are reconstructed with fair confidence, because all three branches kept them; the vocabulary less so. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 17°S 79°E |
+| Homeland | warm tropical rainforest around 550 m, with patches of dry forest and a short stretch of coast; foraging, hunting with spears and traps, and gathering honey, fruit and tubers |
+| Typology | analytic, with tonal morphology; nominative–accusative; verb–subject–object; prepositions |
+| Signature | tune-names: every person's name has a tone melody that is unique in their band, and the tune alone, hummed on *m*, can stand for the name |
+| Neighbours then | the ancestors of [[langfam-133s-0762e|Family 59]] to the north and [[langfam-127s-0792e|Family 48]] to the northeast; other forest peoples to the south whose languages are lost |
+
+### Sounds
+
+**Consonants.** Eighteen. The family's mark is its pair of **labial-velar** stops, *kp* and *gb*, each a single sound made with the lips and the back of the tongue closed at the same moment, as in many languages of West Africa. There is no *r*.
+
+| | Labial | Alveolar | Palatal | Velar | Labial-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**kp* | |
+| Voiced stop | \**b* | \**d* | | \**g* | \**gb* | |
+| Fricative | \**f* | \**s* | | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | \**ŋ* | | |
+| Lateral | | \**l* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+**Vowels.** Six: *i e ə a o u*, where *ə* is the neutral vowel of English *about*.
+
+**Tone.** Three level tones: high (*á*), mid (unmarked) and low (*à*). Every syllable has one. Tone tells apart words that are otherwise identical: \**kàkú* "bone", \**kaka* "basket", \**kákà* "to break".
+
+**Syllables.** Syllables are CV or a bare vowel; there are no closed syllables and no clusters. Most roots have two syllables. One sound may make a syllable on its own: a hummed *m*, which carries a tone (*ḿ*, *m*, *m̀*) and is used for tune-names (see below) and for "mm" of agreement.
+
+### Nouns
+
+Nouns do not change for case or gender. Plural is shown, when it matters, by the particle \**wò* after the noun.
+
+**Possession by tone.** A possessed noun raises its last syllable to high tone, and its possessor follows it: \**bàfə* "house", \**bàfə́ dəmù* "the man's house". Body parts and kin take the same rule; there is no split between kinds of possession.
+
+**Tune-names.** The family's signature. A person's name is a word of two or three syllables, and its tone melody is the most important part of it. Within a band, no two living people may share a melody: when a child is named, the elders choose a tune that no one living has, and only then fit syllables to it. So the tune alone is enough to say who is meant. Hummed on *m*, it works as a noun in every way:
+
+| Name | Tune | Hummed |
+|---|---|---|
+| \**Kólàsé* | high–low–high | \**ḿm̀ḿ* |
+| \**Nyàbuyí* | low–mid–high | \**m̀mḿ* |
+| \**Tóhá* | high–high | \**ḿḿ* |
+
+\**Kpálá ḿm̀ḿ nə gbàyo* "High-Low-High went to the river" is a complete, ordinary sentence. The hummed tune takes the possessive rule like any noun, but since its last syllable may already be high, possession is shown instead by lengthening it: \**bàfə́ m̀mḿḿ* "Low-Mid-High's house".
+
+Why the custom arose is not known. Most scholars connect it with name avoidance (below): the syllables of a respected person's name could not be spoken, but their tones were not counted as the name, and so the tune became a way of naming without naming. Others point to the forest: a hummed or leaf-blown tune carries further through dense trees than words do, and hunters still call each other by their tunes.
+
+**Fingers are named by kin.** The fingers of the hand are a family: the thumb is \**nyènə* "mother", the index finger \**tàfó* "father", the middle finger \**kùmá* "elder sibling", the ring finger \**sìbo* "younger sibling" and the little finger \**kòyí* "child". Counting runs from the little finger to the thumb, "child" to "mother", and the counting words are the kin terms.
+
+### Verbs
+
+**Aspect by tone.** A verb's lexical tones appear only in the ongoing aspect, which is also its citation form. The other aspects replace them with a fixed melody:
+
+| Aspect | Melody | \**ŋàbe* "eat" | \**kpàla* "go" |
+|---|---|---|---|
+| Ongoing | lexical | \**ŋàbe* | \**kpàla* |
+| Completed | all high | \**ŋábé* | \**kpálá* |
+| Intended, future | all low | \**ŋàbè* | \**kpàlà* |
+
+Negation is the particle \**hù* before the verb. Serial verbs are common: \**sìyo wùsə* (take come) "bring". The ideophones of the relic zone are here too, as a small class of sound-words whose tones imitate what they describe: a woodpecker's knocking is \**tókótókó*, high on every beat, and a heavy fall \**gbùdù*, low.
+
+### Pronouns
+
+Pronouns follow the verb like other subjects. The plurals add \**wò*. In a sentence spoken to or about someone whose name may not be said, a hummed tune is used in place of either pronoun or name.
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**yí* | \**yíwò* |
+| 2nd | \**gbò* | \**gbòwò* |
+| 3rd | \**à* | \**àwò* |
+
+### Word order
+
+Verb, subject, object: \**Ŋábé dəmù súfè* "the man ate fish". The possessor follows the possessed, adjectives follow nouns, and prepositions come before their noun: \**nə* "at, in", \**fà* "to, for", \**kù* "with". Questions end in \**ká*.
+
+Space is reckoned **intrinsically**, from the parts of things: the "face" (\**íyə*) of a house is its door side, the "back" (\**gúlu*) of a tree is the side away from the path, and the "foot" (\**tàlo*) of a hill is its bottom, whichever way one faces.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kpálá dəmù nə gbàyo.* | go.PFV man at river | The man went to the river. |
+| \**Ŋábé yí súfè.* / \**Ŋàbè yí súfè.* | eat.PFV 1SG fish / eat.FUT 1SG fish | I ate fish. / I shall eat fish. |
+| \**Kpálá ḿm̀ḿ nə gbàyo.* | go.PFV High-Low-High at river | High-Low-High (Kólàsé, whose name may not be said) went to the river. |
+| \**Lèmi gbò bàfə́ m̀mḿḿ ká?* | see 2SG house.POSS Low-Mid-High.POSS Q | Can you see Low-Mid-High's house? |
+
+### Speech and use
+
+- **Names go into hiding.** Children are called by their full names. At adulthood a person's syllables "go into hiding": from then on, those younger than them and all their in-laws use only the hummed tune. Equals of the same age may still use the syllables, in private. To speak the syllables of an elder's name aloud was a serious insult, and to speak a dead person's name could call their ghost.
+- **Retired tunes.** When a person dies, their tune is retired. No child may be given it until everyone who knew the dead is dead in turn. At the funeral the tune is hummed by the whole band, without words, for the last time.
+- **Calling.** In the forest people call each other by humming, whistling or blowing the tune on a folded leaf. A tune ending in a falling glide means "come here"; one held long on its last note means "danger, keep still".
+- **Scolding by tune.** A mother scolding a child hums the child's tune flattened, all on one pitch. The child has, for a moment, no name.
+- **Kinship** is of the *Hawaiian* type, the simplest kind: relatives are sorted only by generation and sex, so all women of the mother's generation are \**nyènə*, all men of the father's \**tàfó*, and all cousins are elder or younger siblings.
+- **Colours** are reckoned by freshness rather than hue. Four terms: \**gùdə* (dark), \**pépé* (pale, light), \**lìsó* (wet, fresh: green leaves, ripe fruit, a glistening fish) and \**fàkpá* (dry, withered: brown, yellow, the red-brown of dry leaves). A newly cut red fruit is \**lìsó*; the same fruit dried is \**fàkpá*.
+
+### Vocabulary
+
+The vocabulary is that of forest foragers with the dry forest and a short coast at their edge: fruit, honey, tubers, traps, the forest cat and the monkey, the river and a little of the sea.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**níyə* | person | |
+| \**dəmù* | man | |
+| \**náwi* | woman | |
+| \**kòyí* | child; little finger | |
+| \**nyènə* | mother; thumb | Any woman of the mother's generation |
+| \**tàfó* | father; index finger | |
+| \**kùmá* | elder sibling; middle finger | Also elder cousin |
+| \**sìbo* | younger sibling; ring finger | |
+| \**hàlí* | spouse | |
+| \**túnə* | name; tune | The same word |
+| \**wàwù* | ghost | |
+| \**gbéle* | forest spirit | |
+| \**bàfə* | house, shelter | |
+| \**dòwá* | head | |
+| \**yìsə* | eye | |
+| \**tùgbe* | ear | |
+| \**íyə* | face; front | |
+| \**gúlu* | back | |
+| \**fàlá* | hand | |
+| \**tàlo* | foot; bottom | |
+| \**kàkú* | bone | |
+| \**sànà* | blood | |
+| \**hùmí* | heart | |
+| \**fúfu* | breath | |
+| \**bəlo* | skin | |
+| \**múlè* | honey | |
+| \**nàbú* | bee | |
+| \**ŋùdi* | tuber | |
+| \**pàká* | fruit | |
+| \**wələ* | tree | |
+| \**fíya* | leaf | Also a leaf whistle |
+| \**sàbo* | forest | |
+| \**gìgbo* | dry forest | |
+| \**tóŋà* | palm | Shared with Family 48 |
+| \**sígbè* | spotted forest cat | Shared with Family 48 |
+| \**lùmə* | monkey | |
+| \**gbàŋá* | forest pig | |
+| \**súfè* | fish | |
+| \**sòyí* | bird | |
+| \**nyàkpa* | snake | |
+| \**kaka* | basket | |
+| \**tàbí* | spear | |
+| \**hàgo* | trap | |
+| \**gbàyo* | river | |
+| \**yìwé* | sea | (?) |
+| \**pùnə* | water | |
+| \**sòlo* | rain | |
+| \**ŋómo* | stone | |
+| \**túlí* | fire | |
+| \**pə́də* | sun | |
+| \**wìyo* | the great moon; a month | |
+| \**kpíkpí* | the small moon | |
+| \**nyèlé* | star | |
+| \**gùdə* | dark; night | |
+| \**pépé* | pale, light; day | |
+| \**lìsó* | wet, fresh | |
+| \**fàkpá* | dry, withered | |
+| \**kpàla* | go | |
+| \**wùsə* | come | |
+| \**lèmi* | see | |
+| \**dùwə* | hear | |
+| \**yəfí* | know | |
+| \**sàbə* | say | |
+| \**ŋàbe* | eat | |
+| \**nùlo* | drink | |
+| \**fùnə* | give | |
+| \**sìyo* | take | |
+| \**kákà* | break | |
+| \**gbədi* | strike, kill | |
+| \**húlo* | die | |
+| \**hùmə* | hum | Also "to name someone" |
+| \**dùkpe* | sit | |
+
+**Loans.**
+- **With Family 48.** \**sígbè* "spotted forest cat" and \**tóŋà* "palm" match Proto-48 \**šigʷe* and \**tũʔã*, with the labial-velar *gb* standing for 48's *gʷ*. Much later, branch 48.1 took this family's \**kàkú* "bone" as *kaku*.
+- **From [[langfam-392s-0811e|Family 6]].** Branch 68.1 took farming words from Family 6, which now covers almost half its borders. Family 6's accented syllable was heard as a high tone and the rest as low, and its nasal vowel turned the following *r*, which this family lacked, into *n*: \**wą́ra* (oil-tree) became *wánà* and \**bę́ra* (grain) *bénà*.
+- **From [[langfam-068s-0917e|Family 32]].** The [[alakapkhe|Alakapkhē]] who moved into the family's forest long after the proto brought the blowpipe, and branches 68.1 and 68.2 took its name: Family 32 \**tum* became *túmù*, with an added vowel, since this family allowed no closed syllables.
+
+### In the daughters
+
+- **Branch 68.1** (about 770,000 speakers, around 15°S 78°E, in rainforest and dry forest near 350 m, mostly foragers, about a third farmers) is the largest. Its main sub-branch, 68.1.1, borders Family 6 and took up farming. As bands grew into villages, two-syllable tunes ran out, and every name now has at least three syllables; tunes of four are common among the farmers. The small forest sub-branch 68.1.2, around 16°S 77°E, kept the old short tunes.
+- **Branch 68.2** (about 370,000, around 15°S 80°E, in upland forest near 900 m, all foragers) lost many final vowels, and the tones of the lost syllables landed on the ones before them, giving it rising and falling tones. Its hummed tunes now glide.
+- **Branch 68.3** (about 260,000, around 16°S 81°E, half of it on the coast, foragers and fishers) carried the tune-names onto the water. Its fishers call between canoes by blowing tunes on conch shells, and its sea vocabulary is new, built on the old \**yìwé* "sea".

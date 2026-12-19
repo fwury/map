@@ -34,3 +34,200 @@ Family 55 (southwest Ēkudō lowland relics) is one of the old families of human
 
 [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (30 % of its borders), [[langfam-127s-0792e|Family 48 (southwest Ēkudō lowland relics)]] (24 % of its borders), [[langfam-112s-0792e|Family 50 (southwest Ēkudō lowland relics)]] (17 % of its borders), [[langfam-122s-0852e|Family 98 (southwest Ēkudō lowland relics)]] (15 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (14 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the wettest ridges of the southwest Ēkudō relic zone, in cool rainforest that stands in cloud for much of the year. Its verbs were long and could hold a whole sentence, as in [[langfam-127s-0792e|Family 48]] to the west, but they were built on quite different lines. Scholars reconstruct its verb template and its possession system with fair confidence; its vocabulary is thinner. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 82°E |
+| Homeland | cool temperate and subtropical rainforest on ridges around 1,500 m, very wet and often in cloud; garden farming of taro and beans on terraced plots, with pigs |
+| Typology | polysynthetic, with noun incorporation; active–stative; free word order |
+| Signatures | acquisition possession: anything owned is marked for how its owner came by it; possessor raising through incorporated nouns |
+| Neighbours then | the ancestors of [[langfam-127s-0792e|Family 48]] to the west, [[langfam-112s-0792e|Family 50]] to the northwest and [[langfam-122s-0852e|Family 98]] on the ridges to the east |
+
+### Sounds
+
+**Consonants.** Seventeen. The look is set by the uvular *q* (a *k* made further back, at the uvula), *x* for the uvular fricative /χ/ (the rasp of Scottish *loch*, deeper), *c* for /ts/, *ç* for /tʃ/ (English *ch*) and *tl* for a single lateral affricate /tɬ/, a *t* released through the sides of the tongue.
+
+| | Labial | Alveolar | Lateral | Postalveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | | \**k*, \**kw* | \**q* | |
+| Affricate | | \**c* | \**tl* | \**ç* | | | |
+| Fricative | | \**s* | | | | \**x* | \**h* |
+| Nasal | \**m* | \**n* | | | | | |
+| Liquid | | \**r* | \**l* | | | | |
+| Glide | \**w* | | | \**y* | | | |
+
+**Vowels.** Four, *a e i o*, each short or long; long vowels carry a circumflex: \**nôce* "taro", \**xîl* "hand". There is no *u*.
+
+**Syllables and stress.** Syllables are CV or CVC; only *m, n, l, r, s* and *x* may close one. Stress falls on the next-to-last syllable of the whole word, so it moves as a verb grows: \**ka-tlaqa-wa*, \**ka-qe-xîl-tlaqa-wa*.
+
+### Nouns
+
+Nouns have no case and no gender. A plural \**-ri* is used for people only.
+
+**Acquisition possession.** The family's signature lies here. Body parts and kin are owned by being: they take the patient prefixes (below) and nothing else: \**ço-xîl* "my hand", \**ço-axo* "my father". Everything else is owned by how it was got. The owner is marked with the agent prefixes, and the noun takes one of seven **acquisition suffixes**, each an old verb:
+
+| Suffix | From | The owner… | Example |
+|---|---|---|---|
+| \**-tâ* | \**tâs-* grow | grew or raised it | \**ka-nôce-tâ* "my taro (I grew it)" |
+| \**-wol* | \**wolo-* make | made it | \**ka-kwalix-wol* "my axe (I made it)" |
+| \**-çe* | \**çeqe-* give | was given it | \**ka-nôce-çe* "my taro (given to me)" |
+| \**-qon* | \**qonô-* die | inherited it from the dead | \**ka-hapan-qon* "my garden land (inherited)" |
+| \**-sil* | \**sila-* find | found or gathered it wild | \**ka-tîqi-sil* "my dog (a stray I took in)" |
+| \**-nem* | \**neme-* trade | traded for it | \**ka-hoco-nem* "my pig (traded)" |
+| \**-xar* | \**xar-* seize | took it without leave | \**xe-hoco-xar* "your pig (that you took)" |
+
+There is no plain "my taro": a speaker must say how the taro became theirs. A thing changes class as it changes hands: the taro I grew becomes, once I hand it to you, "your given taro". Land can only be \**-qon* or \**-xar*; no one can grow land. A spouse is \**-çe*, given in marriage. In a society of terraced gardens and inherited plots, the system made every claim to a thing a small public statement of its history, and a false class was as good as a confession of theft.
+
+**Counting** is in twenties: five is \**xîl* "hand", twenty \**tôqa* "a person".
+
+### Verbs
+
+The verb is built on a fixed template:
+
+| Slot | Forms |
+|---|---|
+| Negation | \**yo-* |
+| Agent | \**ka-* (I), \**xe-* (you), none (he, she, it), \**kâ-* (we), \**xê-* (you all), \**ro-* (they) |
+| Patient | \**ço-* (me), \**qe-* (you), none (him, her, it), \**çô-* (us), \**qê-* (you all), \**ri-* (them) |
+| Incorporated noun | a body part, an instrument, or an object |
+| Root | |
+| Aspect | none (ongoing), \**-wa* (completed), \**-tlô* (habitual), \**-qi* (intended, future) |
+| Mood | none (statement), \**-me* (command), \**-qola* (question: how?) |
+
+**Active–stative.** A verb with one participant marks it as an agent or as a patient, by the verb's meaning. Acts that are done take the agent prefixes: \**ka-tera-wa* "I walked", \**ka-hawe-wa* "I sang". States and events that befall take the patient prefixes: \**ço-neqe-wa* "I slept", \**ço-qonô-qi* "I shall die", \**ço-sace* "I am afraid". Dreaming is something that befalls: \**ço-lewî-wa* "I dreamed", in contrast to Family 48, where dreams are a way of knowing that a dreamer reports with authority.
+
+**Incorporation.** Three kinds of noun go into the verb:
+- **Body parts**, always. The owner of the part then becomes the verb's patient. This is **possessor raising**: one does not say "I cut your hand" but "I hand-cut you", \**ka-qe-xîl-tlaqa-wa*.
+- **Instruments**: \**ka-kotla-noqa-wa* "I digging-stick-gardened".
+- **Objects**, optionally, when they are general rather than particular.
+
+Possessor raising works for owned things too, and the acquisition suffix goes inside the verb with the noun: \**qe-nôce-tâ-qaci-wa* "(he) ate your taro (the taro you grew)", literally "he grown-taro-ate you". The grower is the one wronged, and the verb says so.
+
+### Pronouns
+
+The prefixes do the work of pronouns. Free emphatic forms exist for each person: \**kaya* (I), \**xeya* (you), \**ira* (he, she), \**kâya* (we), \**xêya* (you all), \**roya* (they). There is no inclusive "we".
+
+### Word order
+
+Because the verb carries everything, free nouns are optional and their order is free. It follows news, not grammar: what is new or contrasted comes first, then the verb, then what is already known. \**Tlami qe-nôce-tâ-qaci-wa* puts weight on *the child* ("it was the child who ate your taro"); \**qe-nôce-tâ-qaci-wa tlami* is a plain report. Possessors are prefixes, so there are no possessive phrases, and adpositions are rare; place is added with the incorporated nouns \**tecôl-* (on the ridge) and \**xâwa-* (by the river).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ka-qe-xîl-tlaqa-wa.* | 1SG.A-2SG.P-hand-cut-PFV | I cut your hand. (Literally "I hand-cut you".) |
+| \**Tlami qe-nôce-tâ-qaci-wa.* | child 2SG.P-taro-GROWN-eat-PFV | It was the child who ate your taro, the taro you grew. |
+| \**Ço-lewî-wa; ço-axo ye-wa.* | 1SG.P-dream-PFV 1SG.P-father be.there-PFV | I dreamed, and my father was there. |
+| \**Xe-kwalix-qola?* — \**Ka-kwalix-wol.* | 2SG.A-axe-how 1SG.A-axe-MADE | "How is that axe yours?" — "My axe: I made it." |
+| \**Xe-kwalix-çe-qi.* | 2SG.A-axe-GIVEN-FUT | It will be your given axe. (That is: I shall give it to you.) |
+
+### Speech and use
+
+- **Asking without asking.** No one asks for a thing outright. A person who wants something asks how it came to its owner, with \**-qola*, as in the fourth example. The owner answers with the acquisition suffix. If they are willing to part with it, they answer instead with the given class in the future, as in the fifth example: "it will be your given axe". A plain refusal is never spoken; the owner simply answers the question and nothing more.
+- **Naming the giver.** Things got as gifts are spoken of with the giver's name the first time they come up in a day: to leave the giver out is to start sliding the gift into "found", and that is an insult.
+- **Disputes.** Quarrels over gardens are argued in acquisition suffixes. A man who says \**ka-hapan-qon* "my inherited land" is answered by the other party with \**xe-hapan-xar* "your seized land", and the village elders hear the two histories.
+- **Kinship** is of the *Omaha* type, the mirror of Family 48's Crow system: descent ran through men. A mother's brother and his son share one term, \**kwena*, down the generations, and a mother's brother's daughter is called "mother", \**nâye*.
+- **Colours.** Five terms: \**ceqa* (black, dark), \**lâwe* (white), \**ecal* (red, "blood"), \**pîra* (yellow and green) and \**mêsel* (grey, "mist").
+- **Space** is reckoned by the cloud: \**mêsel-* "into the cloud", which on these ridges is uphill and windward, and \**tolo-* "below the rain", downhill and leeward.
+
+### Vocabulary
+
+The vocabulary is that of terrace gardeners in cool cloud forest: taro, beans, pigs and fences, mist and rain, tree ferns and moss, and many words for boundaries and rights in land. There is no inherited word for the sea, grain or snow.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tôqa* | person; twenty | |
+| \**ricen* | man | |
+| \**hîna* | woman | |
+| \**tlami* | child | Inalienable |
+| \**axo* | father; father's brother | |
+| \**nâye* | mother; mother's brother's daughter | |
+| \**kwena* | mother's brother; his son | |
+| \**pola* | elder sibling | |
+| \**çiri* | younger sibling | |
+| \**weyax* | spouse | Always \**-çe*, "given" |
+| \**qonôl* | the dead | From \**qonô-* "die" |
+| \**solaqi* | ghost | |
+| \**mexa* | cloud spirit | Leads walkers off the ridge |
+| \**tlêqi* | head | |
+| \**sena* | eye | |
+| \**nakwi* | ear | |
+| \**qami* | mouth | |
+| \**xîl* | hand; five | |
+| \**tocax* | foot | |
+| \**kâni* | bone | |
+| \**ecal* | blood; red | |
+| \**wora* | heart | |
+| \**yêla* | soul | |
+| \**tlapa* | skin | |
+| \**nôra* | water | |
+| \**tolo* | rain | Also "downhill" |
+| \**mêsel* | mist, cloud; grey | Also "uphill" |
+| \**xâwa* | river | |
+| \**çilan* | stream | |
+| \**kwali* | stone | |
+| \**kwalix* | stone axe | From \**kwali* |
+| \**tecôl* | ridge | |
+| \**hila* | forest | |
+| \**palax* | tree | |
+| \**kwîna* | tree fern | |
+| \**cêr* | fire | |
+| \**qoxi* | smoke | |
+| \**tîran* | sun | |
+| \**mewe* | the great moon; a month | |
+| \**çiçil* | the small moon | |
+| \**qalel* | star | |
+| \**yoxo* | night | |
+| \**reka* | day | |
+| \**cara* | year | |
+| \**pisô* | wind | |
+| \**noqa* | garden plot | |
+| \**hapan* | garden land | Only \**-qon* or \**-xar* |
+| \**kwelem* | boundary stone | |
+| \**nôce* | taro | |
+| \**pîqi* | bean | |
+| \**yewi* | nut tree | |
+| \**kotla* | digging stick | |
+| \**wiran* | fence | |
+| \**hoco* | pig | |
+| \**tîqi* | dog | |
+| \**cala* | house | |
+| \**riqa* | path | |
+| \**çikwe* | spotted forest cat | Shared with Family 48 |
+| \**tôwa* | palm | Shared with Family 48 (?) |
+| \**ye-* | be there | |
+| \**lor-* | go | |
+| \**wake-* | come | |
+| \**tera-* | walk | |
+| \**nekwa-* | see | |
+| \**ramô-* | hear | |
+| \**tlini-* | know | |
+| \**poxe-* | say | |
+| \**qaci-* | eat | |
+| \**hoya-* | drink | |
+| \**neqe-* | sleep | Patient |
+| \**lewî-* | dream | Patient |
+| \**sace-* | fear | Patient |
+| \**qonô-* | die | Patient |
+| \**tâs-* | grow, plant | Source of \**-tâ* |
+| \**wolo-* | make | Source of \**-wol* |
+| \**çeqe-* | give | Source of \**-çe* |
+| \**sila-* | find | Source of \**-sil* |
+| \**neme-* | trade | Source of \**-nem* |
+| \**xar-* | seize | Source of \**-xar* |
+| \**tlaqa-* | cut | |
+| \**hawe-* | sing | |
+
+**Loans.**
+- **With Family 48.** \**çikwe* "spotted forest cat" and \**tôwa* "palm" match Proto-48 \**šigʷe* and \**tũʔã*; the direction of borrowing cannot be told. Much later, branch 48.1 took this family's \**tolo* "rain" as *tolo*.
+- **From [[langfam-392s-0811e|Family 6]].** When Family 6's farmers reached the family's southern and western edges, branches 55.2 and 55.3 took their grain and their goats with the words: Family 6 \**bę́ra* (grain) became *pêra* and \**mę́ke* (goat) *mêke*. Lacking *b*, both branches used *p*; the nasal vowel was heard as a long one.
+
+### In the daughters
+
+- **Branch 55.1** (about 1.3 million speakers, around 11°S 82°E, in temperate rainforest near 1,700 m, all farmers) holds the homeland ridges. Its western half, 55.1.1, borders Family 50 and borrowed that family's habit of reckoning gifts: its "given" class split in two, *-çe* for a gift that must be returned and *-çeqon* for one that repays. Its eastern half, 55.1.2, kept the seven classes and added an eighth for things held in trust for a child.
+- **Branch 55.2** (about 520,000, around 14°S 81°E, lower and warmer, mostly farmers, some foragers) borders Family 6. Its "grown" class split by crop, and its active–stative system grew a third value under Family 6's influence, for acts done while possessed.
+- **Branch 55.3** (about 450,000, around 13°S 80°E, in tropical rainforest near 1,100 m, mostly foragers) went downhill into the forest. For people who live by what they gather, "found" became the ordinary class, and the old plain possessive was rebuilt from it. It lost object incorporation but kept body parts in the verb, and with them possessor raising.
