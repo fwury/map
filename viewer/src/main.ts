@@ -544,6 +544,7 @@ async function main() {
         // generic labelled fields (climate, glacial history, ...)
         ...Object.entries(grids).filter(([, g]) => g.spec.label).map(([k, g]) => {
           const v = nearest(k, ll.lat, ll.lon)!;
+          if (g.spec.nodata !== undefined && v === g.spec.nodata) return [g.spec.label, "none"] as [string, string];
           const val = g.spec.log ? Math.pow(10, v / 1000) - 1 : v;
           if (g.spec.log && val < 0.5) return [g.spec.label, "none"] as [string, string];
           const shown = g.spec.log ? Number(val.toPrecision(val < 10 ? 2 : 3)) : val;

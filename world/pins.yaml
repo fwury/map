@@ -1,0 +1,40 @@
+# Pins and overrides: choices made by hand that the generators must keep.
+#
+# Every later stage (settlements, peoples, languages, religions, polities, routes) reads
+# this file, so a re-run never undoes a choice made here. Positions are latitude and
+# longitude in degrees, as shown by the map's inspect tool. Empty lists change nothing.
+#
+# Examples (remove the leading "# " to use one):
+
+regions:
+  # Extra region seeds: a region is centred here (use for a valley or island that should
+  # be its own region).
+  extra_seeds: []
+  #   - {lat: 33.0, lon: 92.0}
+
+settlements:
+  # A settlement here, of at least this size (people).
+  add: []
+  #   - {lat: 33.1, lon: 92.4, pop: 900000, note: "Floodland Empire capital"}
+  # No settlement within radius_km of here.
+  forbid: []
+  #   - {lat: -23.6, lon: 131.4, radius_km: 50}
+
+peoples:
+  # The heartland of a people: a point, or the region containing it.
+  heartlands: {}
+  #   Hirkhē: {lat: -17.9, lon: -53.5}
+
+languages:
+  # The homeland of a language family (by its placeholder code once it exists).
+  homelands: {}
+
+religions:
+  # The central holy place of a tradition.
+  centres: {}
+
+polities:
+  # A polity with its capital, structure and government fixed.
+  fixed: []
+  #   - {name: "Floodland Empire", capital: {lat: 33.1, lon: 92.4}, structure: Empire,
+  #      government: Monarchy}

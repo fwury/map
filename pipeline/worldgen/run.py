@@ -20,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -63,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (9, "People and settlements")
+STAGE = (10, "Groundwork for peoples, polities and routes")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -749,6 +749,81 @@ def export_settlements(out, width, ST, land):
     return layers, insp
 
 
+def export_groundwork(out, width, ST, land):
+    """Stage 10 overlays and inspect grids: natural regions, travel cost, travel time
+    to the nearest settlement, and resource deposits."""
+    from PIL import ImageDraw
+    from .stages.s10_groundwork import RESOURCES, RES_COLORS
+    S10 = ST / "s10"
+    layers, insp = [], {}
+    if not (S10 / "regions.npy").exists():
+        return layers, insp
+    iw = 2048; f = width // iw
+    grid = {"width": iw, "height": iw // 2}
+    reg = sphere.cube_to_equirect_nearest(np.load(S10 / "regions.npy"), width)
+    rng = np.random.default_rng(10)
+    col = rng.integers(70, 235, (int(reg.max()) + 2, 3)).astype(np.uint8)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = col[reg + 1]
+    rgba[..., 3] = np.where(reg >= 0, 95, 0)
+    edge = np.zeros(reg.shape, bool)
+    edge[:, 1:] |= reg[:, 1:] != reg[:, :-1]
+    edge[1:] |= reg[1:] != reg[:-1]
+    edge &= reg >= 0
+    rgba[edge] = (30, 30, 30, 200)
+    del edge
+    tiles.write_pyramid(rgba, out / "tiles" / "regions", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "regions", "name": "Natural regions (groundwork)", "kind": "imagery",
+                   "url": "tiles/regions/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False})
+    del reg, rgba
+    COST_STOPS = [(0.0, (236, 244, 226)), (0.3, (200, 214, 140)), (0.55, (226, 170, 80)), (0.8, (190, 80, 60)),
+                  (1.0, (90, 30, 60))]
+    C = sphere.cube_to_equirect(np.nan_to_num(np.load(S10 / "cost_foot.npy"), nan=0.0), width) * 100
+    t = np.clip(np.log(np.maximum(C, 2.5) / 2.5) / np.log(10.0), 0, 1)      # 2.5 .. 25 days per 100 km
+    rgba = np.zeros(C.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(t, COST_STOPS)
+    rgba[..., 3] = np.where(land, 215, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "travel-cost", MAX_Z, fmt="png")
+    layers.append({"id": "travel-cost", "name": "Travel on foot (days per 100 km)", "kind": "imagery",
+                   "url": "tiles/travel-cost/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[f"{v:g} days", "#%02x%02x%02x" % tuple(_ramp(np.array([math.log(v / 2.5) / math.log(10.0)]), COST_STOPS)[0])]
+                              for v in (2.5, 4, 7, 12, 25)]})
+    np.where(land[::f, ::f], np.clip(np.round(C[::f, ::f]), 0, 254), 255).astype(np.uint8).tofile(out / "inspect" / "travel_cost.u8")
+    insp["travel_cost"] = {"url": "inspect/travel_cost.u8", "type": "uint8", **grid, "unit": "days per 100 km",
+                           "label": "Travel on foot", "nodata": 255}
+    del C, rgba, t
+    GAP_STOPS = [(0.0, (240, 248, 236)), (0.15, (190, 226, 170)), (0.35, (240, 210, 110)), (0.6, (220, 120, 70)),
+                 (1.0, (110, 40, 80))]
+    G = sphere.cube_to_equirect(np.nan_to_num(np.load(S10 / "gap_days.npy"), nan=0.0), width)
+    rgba = np.zeros(G.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(np.clip(G / 30, 0, 1), GAP_STOPS)
+    rgba[..., 3] = np.where(land, 215, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "settlement-gap", MAX_Z, fmt="png")
+    layers.append({"id": "settlement-gap", "name": "Days on foot to a settlement", "kind": "imagery",
+                   "url": "tiles/settlement-gap/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[f"{v:g} days", "#%02x%02x%02x" % tuple(_ramp(np.array([v / 30]), GAP_STOPS)[0])]
+                              for v in (0, 4, 10, 18, 30)]})
+    np.where(land[::f, ::f], np.clip(np.round(G[::f, ::f]), 0, 254), 255).astype(np.uint8).tofile(out / "inspect" / "settlement_gap.u8")
+    insp["settlement_gap"] = {"url": "inspect/settlement_gap.u8", "type": "uint8", **grid,
+                              "unit": "days on foot", "label": "To the nearest settlement", "nodata": 255}
+    del G, rgba
+    dep = json.loads((S10 / "resources.json").read_text())
+    if dep:
+        la, lo = sphere.unwarp_latlon(np.array([d["lat"] for d in dep]), np.array([d["lon"] for d in dep]))
+        im = Image.new("RGBA", (width, width // 2), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(im)
+        for d, a, b in zip(dep, la, lo):
+            x = (b + 180) / 360 * width
+            y = (90 - a) / 180 * (width // 2)
+            r = 2 + 2 * d["size"]
+            dr.ellipse([x - r, y - r, x + r, y + r], fill=RES_COLORS[d["kind"]] + (255,), outline=(0, 0, 0, 255))
+        tiles.write_pyramid(np.asarray(im), out / "tiles" / "resources", MAX_Z, fmt="png")
+        layers.append({"id": "resources", "name": "Resource deposits", "kind": "imagery",
+                       "url": "tiles/resources/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                       "legend": [[k, "#%02x%02x%02x" % RES_COLORS[k]] for k in RESOURCES]})
+    return layers, insp
+
+
 def glacial_lake_weights(ST, latest):
     """Where the deep-zoom renderer may scatter small glacial lakes (weights 0..1).
 
@@ -902,6 +977,9 @@ def export(out, planet):
     st_layers, st_inspect = export_settlements(out, width, ST, land)
     climate_layers = st_layers + climate_layers
     climate_inspect.update(st_inspect)
+    gw_layers, gw_inspect = export_groundwork(out, width, ST, land)
+    climate_layers = gw_layers + climate_layers
+    climate_inspect.update(gw_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
     iw = 2048
@@ -931,7 +1009,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -1006,6 +1084,7 @@ STAGE_MODULES = [
     ("soils & biomes", s07_biomes),
     ("substrate, mana & magical places", s08_magic),
     ("people & settlements", s09_settlements),
+    ("groundwork: regions, travel, resources", s10_groundwork),
 ]
 
 
@@ -1013,7 +1092,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path
