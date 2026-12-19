@@ -371,7 +371,7 @@ k = (energy captured by neighbouring matter per unmaking) / B_m
 
 If `k` is less than one, an unmaking reaction dies out. If it is one or greater, the reaction sustains itself. Whether a self-sustaining reaction is physically possible is unknown.
 
-Research in this area is forbidden in many polities, in several on pain of death. The criterion circulates anonymously, because its author was executed under these laws. Some scholars believe a damaged version of it appears in one of the surviving ancient texts. See **The Gnosiclysm**.
+Research in this area is forbidden in many polities, in several on pain of death. The criterion circulates anonymously, because its author was executed under these laws. Some scholars believe a damaged version of it appears in one of the surviving ancient texts. See [[gnosiclysm]].
 
 ---
 
@@ -587,7 +587,7 @@ Thaumaturgy as a discipline began when scholars in large, literate societies beg
 
 #### The unification
 
-The Law of Equivalence was established by experiments showing that a given amount of mana always produced the same amount of heat or mechanical work, whatever tradition performed the working. It is credited to scholars of the great academic institution of the [[humans|Floodland Empire]], though the rival golden-age civilization claims priority for parts of it, and the question remains disputed.
+The Law of Equivalence was established by experiments showing that a given amount of mana always produced the same amount of heat or mechanical work, whatever tradition performed the working. It is credited to scholars of one of the great academies, though a rival civilization claims priority for parts of it, and the question remains disputed.
 
 The unification transformed the field. It allowed the substrate constant to be measured, made the Law of Least Cost and the Maintenance Law possible, gave artificery a theoretical basis, and led to the prediction of the Matter Barrier. It also changed the qualitative branch, as many older rules and tables were reinterpreted in terms of energy and cost, and some were shown to be wrong.
 
@@ -599,7 +599,7 @@ The theorem was later shown to hold only for patterns without a core and for pow
 
 #### After the unification
 
-The prediction that matter holds an enormous amount of stored energy produced a strong reaction. Older religious prohibitions on related questions were revived, prophecies associated with the legend of the Gnosiclysm gained new followings, and many polities passed laws forbidding research into the unmaking of matter. Some scholars were executed under these laws.
+The prediction that matter holds an enormous amount of stored energy produced a strong reaction. Older religious prohibitions on related questions were revived, prophecies associated with the legend of the [[gnosiclysm]] gained new followings, and many polities passed laws forbidding research into the unmaking of matter. Some scholars were executed under these laws.
 
 ---
 

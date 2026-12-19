@@ -587,7 +587,7 @@ Thaumaturgy as a discipline began when scholars in large, literate societies beg
 
 #### The unification
 
-The Law of Equivalence was established by experiments showing that a given amount of mana always produced the same amount of heat or mechanical work, whatever tradition performed the working. It is credited to scholars of the great academic institution of the Floodland Empire, though the rival golden-age civilization claims priority for parts of it, and the question remains disputed.
+The Law of Equivalence was established by experiments showing that a given amount of mana always produced the same amount of heat or mechanical work, whatever tradition performed the working. It is credited to scholars of one of the great academies, though a rival civilization claims priority for parts of it, and the question remains disputed.
 
 The unification transformed the field. It allowed the substrate constant to be measured, made the Law of Least Cost and the Maintenance Law possible, gave artificery a theoretical basis, and led to the prediction of the Matter Barrier. It also changed the qualitative branch, as many older rules and tables were reinterpreted in terms of energy and cost, and some were shown to be wrong.
 
