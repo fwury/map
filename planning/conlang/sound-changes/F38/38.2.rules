@@ -1,0 +1,18 @@
+# Branch 38.2 (the coast of Bēsadō around 31°S 75°W, among the southern branches of Family 2).
+# Proto-38.2 about 2,300 years ago.
+V = i e a o
+S = l r n m
+
+# 0. Spelling: the proto's digraph gh (one sound, /ɣ/) is written ɣ while the rules run.
+gh -> ɣ
+# 1. The voiced fricatives harden into stops and merge with them:
+#    v > b, z > d, ɣ > g: *vaga > baga (child), *zalo > dalo, *ghazi > gadi (brother).
+v -> b
+z -> d
+Z -> D
+ɣ -> g
+# 2. s between vowels weakens to h: *vasi > bahi (sand).
+s -> h / {V}_{V}
+# 3. A final e or o is lost after l, r, n or m: dalo > dal (person), *mene > men (mother).
+e -> 0 / {V}{S}_#
+o -> 0 / {V}{S}_#

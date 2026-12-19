@@ -279,3 +279,196 @@ The vocabulary is that of tropical coastal gardeners and sea-voyagers. It has wo
 - **Branch 34.1** (about 5.8 million speakers) has two halves: one around 1°S 21°W, and one around 12°N 30°E on coasts next to Family 1's largest branch. Both merged the place and conveyance voices, leaving three. The eastern half borrowed so heavily from Family 1 that some of its languages gained a third, middle tone. The drummed register is strongest here, and its epithets have grown into a poetry of their own.
 - **Branch 34.2** (about 1.6 million, around 59°S 30°W, in warm, wet coastal forest) found the great swell running from a different quarter and re-anchored its direction words to it, so that "upswell" in 34.2 and "upswell" in 34.1 point different ways. It extended tripling to adjectives: \**páhapáhapáha* "utterly white".
 - **Branch 34.3** (about 300,000, around 81°N 77°E, farmers in cold conifer and boreal forest) is the far northern outlier. It lost its tones, which became a stress accent, and with them the drummed register, apart from a few fixed calls. It built words for the cold from old roots: snow is "rain-feathers", ice "stone-sea". Its direction words now serve as a compass on land, far from any swell. It surrounds a tiny relic, Family 201, from which it took words for sledges and the northern animals.
+
+## The branches
+
+The family began to spread only about 3,100 years ago, and its three branches are still close. On Earth the nearest comparison is Polynesian, which is about as old and was carried by voyagers in the same way: Tongan, Samoan, Māori and Hawaiian share most of their basic words, and the differences between them are mainly regular sound changes. So it is here. The branch proto-languages share about 85–90 % of their basic vocabulary, and today's languages 65–80 %. Anyone who knows one branch can follow simple speech in another after a few weeks. The grammar has changed most in the branch that lives beside the great farming peoples of Family 1.
+
+The family's distances are enormous for its age. From the homeland around 7°N 10°W, one branch spread along the equatorial coasts and far to the east, one sailed into the far south, around 59°S, and one into the far north, around 81°N.
+
+**Subgrouping.** The three branches left the homeland separately, by sea, within a few centuries of each other, and share no changes that the others lack. They form three separate lines.
+
+```
+Proto-34 (about 3,100 years ago, around 7°N 10°W)
+├── 34.1                split about 2,800 years ago; Proto-34.1 about 2,500
+├── 34.2                split about 2,800; Proto-34.2 about 2,400
+└── 34.3                split about 2,700
+```
+
+### Comparing the branches
+
+Branch forms are those of each branch's proto-language, derived from the family proto by the sound changes below. A high tone is marked with an acute accent (*á*); a low tone is unmarked.
+
+| Meaning | Proto | 34.1 | 34.2 |
+|---|---|---|---|
+| person | \**ɗúsa* | *ɗúsa* | *ɗúsa* |
+| man | \**heta* | *heka* | *heta* |
+| woman | \**nísu* | *nísu* | *nísu* |
+| child | \**pína* | *pína* | *pína* |
+| father | \**ɗema* | *ɗema* | *ɗema* |
+| mother | \**nóle* | *nóle* | *nóli* |
+| head | \**ɗuku* | *ɗuʔu* | *ɗuku* |
+| eye | \**mesá* | *mesá* | *mesá* |
+| ear | \**tulí* | *kulí* | *tulí* |
+| hand; five | \**ɓéke* | *ɓéʔe* | *ɓéki* |
+| foot | \**taló* | *kaló* | *talú* |
+| blood; red | \**hési* | *hési* | *héši* |
+| sea | \**lóme* | *lóme* | *lómi* |
+| swell | \**ɗáwu* | *ɗáwu* | *ɗáwu* |
+| reef | \**ɓosi* | *ɓosi* | *ɓoši* |
+| island | \**ɓuta* | *ɓuka* | *ɓuta* |
+| canoe | \**hálo* | *hálo* | *hálu* |
+| fish | \**kawo* | *ʔawo* | *kawu* |
+| net | \**káwe* | *ʔáwe* | *káwi* |
+| shark | \**ɗúɗu* | *ɗúru* | *ɗúɗu* |
+| shell | \**tíke* | *kíʔe* | *cíki* |
+| star | \**síni* | *síni* | *šíni* |
+| the small moon | \**tutí* | *kukí* | *tucí* |
+| tree | \**hole* | *hole* | *holi* |
+| stone | \**kíɓo* | *ʔíwo* | *číɓu* |
+| see | \**tile* | *kile* | *cili* |
+| eat | \**kuhá* | *ʔuhá* | *kuhá* |
+| dig | \**koɗa* | *ʔora* | *koɗa* |
+
+**Main sound correspondences.**
+
+| Proto | 34.1 | 34.2 |
+|---|---|---|
+| \**k* | *ʔ* | *k*; *č* before *i* |
+| \**t* | *k* | *t*; *c* (ts) before *i* |
+| \**s* | *s* | *s*; *š* before *i* |
+| \**ɗ* | *ɗ*; *r* between vowels | *ɗ* |
+| \**ɓ* | *ɓ*; *w* between vowels | *ɓ* |
+| final \**e*, \**o* | *e*, *o* | *i*, *u* |
+| tones | high and low (a middle tone in the eastern half) | high and low |
+
+### Branch 34.1
+
+*About 5.8 million speakers today, in two halves: about 3.1 million around 1°S 21°W and about 2.7 million around 12°N 30°E · tropical rainforest, savanna and dry forest on the coasts · Proto-34.1 spoken about 2,500 years ago · gardening and rain-fed farming, fishing, some cattle in the east.*
+
+34.1 stayed near the homeland and spread along the equatorial coasts, and one half of it reached far east, to the coasts beside [[langfam-461n-0234e|Family 1's largest branch, 1.1]]. Its western half lives beside Family 1's branch 1.2 and the small 1.10, which took canoe words from it. It is the branch of the drums.
+
+**Sound changes.**
+1. *k* became a glottal stop: \**kawo* > *ʔawo* (fish), \**káwe* > *ʔáwe* (net).
+2. *t* then moved into the empty place and became *k*, a chain shift: \**taló* > *kaló* (foot), \**tutí* > *kukí* (the small moon). Hawaiian went through exactly these two changes, in the same order.
+3. Between vowels, the implosive *ɗ* became a tapped *r*: \**ɗúɗu* > *ɗúru* (shark), \**koɗa* > *ʔora* (dig).
+4. Between vowels, the implosive *ɓ* became *w*: \**kíɓo* > *ʔíwo* (stone), \**seɓú* > *sewú* (plant).
+
+None of these changes touched the tones, so drum phrases, which play only the tones, are the same in 34.1 as in the proto. A 34.1 drummer can still be understood by a drummer of the other branches, though their speech has grown apart.
+
+**Grammar.**
+- **Three voices.** As the proto's *In the daughters* records, the place and conveyance voices merged. The place suffix *-tá* (now *-ká*) survived and took over the conveyance voice's work: it now marks a pivot that is the place, the tool or the thing given, a "circumstance" of the act. The prefix \**hu-* is lost.
+- **A middle tone in the east.** The eastern half (sub-branch 34.1.2) borrowed so heavily from Family 1.1, which has three tones, that it gained a third, middle tone, written *ā* here. The 1.1 word *raša* (cow), with two mid tones, became 34.1.2 *lāsā*; in time native words took the mid tone too, wherever a high and a low met in compounds. Its drums gained a third lip, as 1.1's had.
+- **Doubled verbs as habits.** A doubled verb, which meant "again and again", has come to mean "habitually, as one's trade": *ʔaweʔawe* "fish for a living".
+
+| Proto-34.1 | Gloss | Translation |
+|---|---|---|
+| *Ɓá-ʔawe ke ʔawo ɗo heka.* | AV.DONE-catch OTHER fish PIVOT man | The man caught fish. |
+| *Lesó-ká ke ne fa pína ɗo ʔéfa.* | give-CV.DONE OTHER 3SG OBL child PIVOT hook | She gave the hook to the child. |
+
+**New words.**
+- From Family 1, mostly in the eastern half: *lāsā* (cow), from 1.1 *raša*, with *r* heard as *l* as in the proto's old loans; more words for grain, sheep and oxen joined the proto's loans *kásu* (grain, now *ʔásu*) and *kaluʔa* (ox, from \**taluka*).
+- Savanna words from old roots: *ʔúla* (skin, from \**kúla*) gave *ʔúla muná*, "the earth's skin", for open grassland, and the tree word *hole* was doubled, *holehole*, for any thick forest.
+- **Drum epithets** grew into poetry. Each epithet is a short tone pattern with a fixed meaning, and drummers string them into praise songs whose words, when spoken, make a second, different sense. A poem "says two things", one to the ear and one to the drum.
+
+**Speech and use.**
+- **The drummed register** is strongest here. In the eastern half the three-lipped drum is used for news between villages, as among the 1.1 farmers; in the west the old two-lipped drum is kept for the sea.
+- **Drum names.** Every child is given a drum name at birth, a short epithet that the village drums play when the child is born, married or dies. Speaking a person's drum name aloud, without the drum, is a curse.
+- **At sea, "we" is inclusive**, as in the proto. In the eastern half, where many crews now include Family 1 speakers, the inclusive *selí* is used to them too, and it has become the polite word for "you and your people".
+
+**Words.**
+
+| Proto-Family 34 | Proto-34.1 | Meaning |
+|---|---|---|
+| \**ɗúsa* | *ɗúsa* | person |
+| \**heta* | *heka* | man |
+| \**pína* | *pína* | child |
+| \**ɗema* | *ɗema* | father |
+| \**ɗuku* | *ɗuʔu* | head |
+| \**mesá* | *mesá* | eye |
+| \**tulí* | *kulí* | ear |
+| \**ɓéke* | *ɓéʔe* | hand; five |
+| \**taló* | *kaló* | foot |
+| \**kúla* | *ʔúla* | skin |
+| \**lóme* | *lóme* | sea |
+| \**ɗáwu* | *ɗáwu* | swell |
+| \**ɓosi* | *ɓosi* | reef |
+| \**ɓuta* | *ɓuka* | island |
+| \**kawo* | *ʔawo* | fish |
+| \**káwe* | *ʔáwe* | net |
+| \**kéfa* | *ʔéfa* | fish-hook |
+| \**ɗúɗu* | *ɗúru* | shark |
+| \**tíke* | *kíʔe* | shell |
+| \**tutí* | *kukí* | the small moon |
+| \**fetá* | *feká* | wind |
+| \**ɗóɗo* | *ɗóro* | thunder |
+| \**kíɓo* | *ʔíwo* | stone |
+| \**tile* | *kile* | see |
+| \**koɗa* | *ʔora* | dig |
+
+### Branch 34.2
+
+*About 1.6 million speakers today · centred around 59°S 30°W, far to the south · warm, wet coastal forest, with some savanna and broadleaf forest · Proto-34.2 spoken about 2,400 years ago · gardening and rain-fed farming, fishing.*
+
+34.2's ancestors made the family's longest voyage, more than sixty degrees of latitude south from the homeland, to a coast that is still warm and wet. They found the great swell there running from another quarter, and they met herders on the land beyond, the steppe peoples of [[langfam-408s-0497w|Family 13]] (branch 13.5, around 63°S 27°W).
+
+**Sound changes.**
+1. Before *i*, *t* became *c* (said *ts*), *s* became *š* (the *sh* of *ship*) and *k* became *č* (the *ch* of *church*): \**síni* > *šíni* (star), \**tile* > *cile* (see), \**kíɓo* > *číɓo* (stone).
+2. Then a final *e* or *o* was raised to *i* or *u*, keeping its tone: \**lóme* > *lómi* (sea), \**hálo* > *hálu* (canoe), *cile* > *cili*. The new final *i* came too late to change the consonant before it, so \**tíke* (shell) became *číki*, not *číči*: the first *k* stood before an old *i*, the second before a new one.
+
+The implosives and both tones are kept as in the proto. With rule 2, almost every word ends in *i*, *u* or *a*, which gives 34.2 a sound its neighbours call "the whistling speech".
+
+**Grammar.**
+- **Re-anchored swell words.** As the proto's *In the daughters* records, 34.2 fixed its direction words to the swell of its new sea, so its "upswell" (*pisú*) and 34.1's point different ways. Here the great swell comes from the south-west of the open ocean, and *pisú* is used on land as the cold quarter, the way the storms come from.
+- **Tripled adjectives.** Tripling, which in the proto made "all" of nouns and "to the end" of verbs, was extended to adjectives as "utterly": *páhapáhapáha* "utterly white", *ɗumuɗumuɗumu* "pitch dark".
+- **New-sounding markers.** By rule 2 the pivot marker \**ɗo* became *ɗu*, the marker \**te* became *ti*, and \**ne* (he, she) became *ni*. The grammar is unchanged, but these small words are the first thing a 34.1 speaker notices.
+
+| Proto-34.2 | Gloss | Translation |
+|---|---|---|
+| *Ɓá-kawi ti kawu ɗu heta.* | AV.DONE-catch OTHER fish PIVOT man | The man caught fish. |
+| *Ɓa-sema fa pisú ɗu selí.* | AV.NOT.YET-go OBL upswell PIVOT 1INCL | Let us go upswell (toward the cold quarter). |
+
+**New words.**
+- From the herders of Family 13: *molóko* (cow), from \**mørøk*, and *soɗómu* (milk), from \**sødøm*, with the front rounded vowels made plain, *r* heard as *l* and *d* as the implosive *ɗ*, as in the proto's loans from Family 1, and a final vowel added. Cattle are now kept by some 34.2 villages.
+- Weather words for a coast with real winters, from old roots: *húsu páha*, "white rain", for hail; *fetá pisú*, "the upswell wind", for the cold southerly gales.
+
+**Speech and use.**
+- **Hailing.** The proto's hail, "From which swell?", is answered here with the new directions, so a 34.1 crew and a 34.2 crew meeting at sea can misunderstand each other's homes. Old sailors' stories turn on this.
+- **Tripled praise.** Tripled adjectives are the language of praise and of insult. A tripled word said of a person is never neutral: "utterly white" is high praise of a bride, "utterly dark" a curse.
+- **The steerer** still speaks last, and in the drummed register the steerer's phrases still end with a roll.
+
+**Words.**
+
+| Proto-Family 34 | Proto-34.2 | Meaning |
+|---|---|---|
+| \**ɗúsa* | *ɗúsa* | person |
+| \**nísu* | *nísu* | woman |
+| \**nóle* | *nóli* | mother |
+| \**sámo* | *sámu* | sibling or cousin |
+| \**ɓúhe* | *ɓúhi* | grandparent |
+| \**wáfe* | *wáfi* | spouse |
+| \**ɗuku* | *ɗuku* | head |
+| \**hési* | *héši* | blood; red |
+| \**wesi* | *weši* | hair |
+| \**lóme* | *lómi* | sea |
+| \**sesé* | *sesí* | breaking wave |
+| \**mewo* | *mewu* | tide |
+| \**ɓosi* | *ɓoši* | reef |
+| \**hálo* | *hálu* | canoe |
+| \**liwó* | *liwú* | sail; to sail |
+| \**kawo* | *kawu* | fish |
+| \**káwe* | *káwi* | net |
+| \**tíke* | *cíki* | shell |
+| \**pólo* | *pólu* | log drum; to drum |
+| \**síni* | *šíni* | star |
+| \**ɗóle* | *ɗóli* | sun |
+| \**tutí* | *tucí* | the small moon |
+| \**kíɓo* | *číɓu* | stone |
+| \**tile* | *cili* | see |
+| \**wisó* | *wisú* | sing |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 34.3 | about 300,000 | 81°N 77°E | cold conifer, broadleaf and boreal forest on a far northern coast | The northern outlier, now farmers. Lost its tones, which became a stress accent on the old high-toned syllable, and with them the drummed register, apart from a few fixed calls. Built cold words from old roots: snow is "rain-feathers", ice "stone-sea". Its direction words serve as a compass on land. It surrounds the tiny relic Family 201 and took from it words for sledges and the northern animals. |

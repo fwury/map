@@ -282,3 +282,209 @@ The vocabulary is that of gliding foragers and terrace farmers in cold, wet moun
 - **Branch 30.3** (about 860,000, around 50°N 138°E, in drier inland forest) merged the dip and arc tones, leaving five. Its chord marks only the plural.
 - **Branch 30.5** (about 230,000, in temperate rainforest around 44°N 133°E) lost the own-voice report altogether. There, anything heard must be imitated or left unsaid, and the particle \**le³¹* survives only in the phrase "a dead voice", meaning a liar.
 - **Branch 30.7** (about 63,000, on the coast around 41°N 149°E) has the family's largest sea vocabulary. Much of it imitates the calls of seabirds.
+
+## The branches
+
+Family 30 is at least nine thousand years old, as old as any family in the world, and its branches have had as long to drift apart as the branches of Afroasiatic. They have drifted in an unusual way. Mulpik learn to speak by exact imitation of their elders, and a child who copies a grandparent's voice perfectly copies their sounds perfectly too. So the sounds have changed slowly: a Mulpik word of today is often recognizably the same as its reconstructed ancestor, tone and all. But Mulpik also borrow freely, and copy foreign words just as exactly, so the vocabulary has been replaced again and again, and the grammar has gone different ways in different valleys. The result is a family whose branches look closely related in sound but share little vocabulary. The branch proto-languages, four thousand years ago, still shared perhaps half of a basic word list; today's languages share a quarter to a third, in places less, and much of what they share is the small reconstructable core shown below. On Earth, it is as if the Semitic and Berber languages had kept Proto-Afroasiatic's sounds almost unchanged while replacing most of its words. What holds the family together is the pronouns, the particles before the verb, the call-sounds, the chord, and the custom of quotation by voice.
+
+Mulpik are not notably long-lived, so the family's slowness in sound is a matter of how they learn, not of how long they live.
+
+**Subgrouping.** The branches fall into two groups by geography and by shared change:
+- **Highland** (30.1, 30.3, 30.4, 30.6, 30.8, 30.9), in the mountain forests north and west of the homeland. All turn a final *n* into a nasal vowel (\**ken⁵¹* > *cẽ⁵¹*, see), and all keep the initial glottal stop.
+- **Southern** (30.2, 30.5, 30.7), in the warmer forests and on the coasts to the south. All lost the initial glottal stop (\**ʔin⁵¹* > *in⁵¹*, mother), and all have had long contact with humans.
+
+```
+Proto-30 (at least 9,000 years ago, around 47°N 148°E)
+├── Highland            split about 7,000 years ago
+│   ├── 30.1            Proto-30.1 about 4,500
+│   ├── 30.4
+│   └── Western Highland    about 5,500
+│       ├── 30.3
+│       ├── 30.6
+│       └── 30.8, 30.9
+└── Southern            split about 7,000 years ago
+    ├── 30.2            Proto-30.2 about 3,600
+    ├── 30.5
+    └── 30.7
+```
+
+### Comparing the branches
+
+Branch forms are those of each branch's proto-language, derived by the sound changes below. Where a branch has replaced the inherited word, the replacement is given in brackets after the regular form, which survives in fixed phrases or old songs.
+
+| Meaning | Proto | 30.1 | 30.2 |
+|---|---|---|---|
+| person, Mulpik | \**qɤn³⁵* | *qɤ̃³⁵* | *kɤn³⁵* |
+| grandparent | \**hɤn³¹* | *xɤ̃³¹* | *hɤn³¹* |
+| mother | \**ʔin⁵¹* | *ʔĩ⁵¹* | *in⁵¹* |
+| brother, male cousin | \**ke²¹⁴* | *ce²¹⁴* | *ke¹¹* |
+| child | \**ʔaŋ¹⁴¹* | *ʔaŋ¹⁴¹* | *aŋ⁴⁴* |
+| beak | \**kɯŋ⁵¹* | *kɯŋ⁵¹* | *kɯŋ⁵¹* |
+| eye | \**ne³⁵* | *ne³⁵* | *ne³⁵* |
+| wing | \**ŋaŋ¹⁴¹* | *ŋaŋ¹⁴¹* | *naŋ⁴⁴* |
+| blood | \**ŋin³⁵* | *ɲĩ³⁵* | *nin³⁵* |
+| breath | \**hɤ⁵¹* | *xɤ⁵¹* | *hɤ⁵¹* |
+| mountain | \**ʔaŋ⁵¹* | *ʔaŋ⁵¹* | *aŋ⁵¹* |
+| cliff | \**qa²¹⁴* | *qa²¹⁴* | *ka¹¹* |
+| snow | \**se³⁵* | *se³⁵* | *se³⁵* |
+| water | \**ʔi¹⁵* | *ʔi¹⁵* | *i¹⁵* |
+| stone | \**kɤ²¹⁴* | *kɤ²¹⁴* | *kɤ¹¹* |
+| tree | \**qe¹⁵* | *qe¹⁵* | *ke¹⁵* (now *tsorqo*, a loan) |
+| seed, grain | \**ri⁵¹* | *ri⁵¹* | *ri⁵¹* ("grain" now *tsöri*, a loan) |
+| sun | \**han⁵¹* | *xã⁵¹* | *han⁵¹* |
+| see | \**ken⁵¹* | *cẽ⁵¹* | *ken⁵¹* |
+| eat | \**ŋɯn⁵¹* | *ŋɯ̃⁵¹* | *nɯn⁵¹* |
+| die | \**kɯn²¹⁴* | *kɯ̃²¹⁴* (now *ta³⁵ sɤ³¹*, "glide away") | *kɯn¹¹* |
+| I | \**ŋa³¹* | *ŋa³¹* | *na³¹* |
+| you | \**ti³⁵* | *ti³⁵* | *ti³⁵* |
+| completed (particle) | \**ki³¹* | *ci³¹* | *ki³¹* |
+
+Beyond this core, the branches have replaced much of their vocabulary: 30.2 has hundreds of Family 3 loans, among them "forest" (*łuqat*) and "field" (*łaqan*), and 30.1 has a large monastic vocabulary of its own (see the branch sections).
+
+**Main sound correspondences.**
+
+| Proto | 30.1 | 30.2 |
+|---|---|---|
+| \**k* | *c* before *i*, *e*; *k* elsewhere | *k* |
+| \**q* | *q* | *k* |
+| \**ŋ* at the start of a word | *ɲ* before *i*, *e* | *n* |
+| \**h* | *x* before *a*, *ɤ*, *ɯ* | *h* |
+| \**ʔ* at the start of a word | *ʔ* | lost |
+| final \**n* | nasal vowel | *n* |
+| tones | all six | arc ¹⁴¹ > high level ⁴⁴; dip ²¹⁴ > low level ¹¹ |
+| call-sounds *ǂ*, *ṙ*, chord | kept | kept |
+
+### Branch 30.1
+
+*About 3.6 million speakers today · centred around 49°N 142°E · high taiga and broadleaf forest at about 1,400 m, cold and very wet · Proto-30.1 spoken about 4,500 years ago · terrace farming, with the foraging and the cliff monasteries of the high peaks.*
+
+30.1 is the branch of the great cliff monasteries, and the most conservative branch, as the proto's *In the daughters* records: it keeps all six tones and all three call-sounds. Its speakers live higher than any other Mulpik, in forest that is snow-bound for half the year, and the monasteries' habit of handing teachings down voice by voice has kept its speech closer to the proto than any other.
+
+**Sound changes.**
+1. *k* became a palatal stop *c*, like the *k* of *keen* pushed further forward, before *i* and *e*: \**ke²¹⁴* > *ce²¹⁴* (brother), \**ki³¹* > *ci³¹* (the completed particle).
+2. *ŋ* at the start of a word became palatal *ɲ* (the *ny* of *canyon*) before *i* and *e*: \**ŋin³⁵* > *ɲĩ³⁵* (blood), \**ŋe¹⁴¹* > *ɲe¹⁴¹* (with).
+3. *h* became the velar fricative *x* (as in Scottish *loch*) before the back vowels: \**hɤ⁵¹* > *xɤ⁵¹* (breath), \**han⁵¹* > *xã⁵¹* (sun).
+4. A final *n* melted into the vowel before it, leaving a **nasal vowel**: \**ken⁵¹* > *cẽ⁵¹* (see), \**qɤn³⁵* > *qɤ̃³⁵* (person). This change is shared with all the Highland branches.
+
+**Grammar.** The language is still isolating, verb–subject–object, with particles before the verb. Two things are new.
+- **"Take" marks the object.** The verb \**ka³¹* (take) was often used in pairs with another verb, as in "take the stone, throw it". It lost its own meaning and became a marker that brings a known object to the front of the sentence: *ka³¹* + object + verb + subject. On Earth the Chinese *bǎ*, once "to hold", went the same way.
+- **The voice chain.** In the monasteries a teaching is valued by how many voices back it can be heard. 30.1 made this grammatical: a number after *xɤ¹⁵* (voice) says at how many removes the speaker is quoting. A Mulpik quoting their teacher's teacher's teacher speaks the words in the voice of the eldest, and in the pauses sounds each voice between, for a moment, in order. A human hears one speaker; a Mulpik hears the whole chain.
+
+| Proto-30.1 | Gloss | Translation |
+|---|---|---|
+| *Ka³¹ ʔẽ³⁵ ci³¹ tɤŋ¹⁵ xɤ̃³¹.* | TAKE shrine PFV build grandparent | Grandmother built the shrine. |
+| *Ci³¹ xɤ¹⁵ sɤ²¹⁴ ʔɤŋ²¹⁴ ⟪…⟫.* | PFV voice three teacher ⟪…⟫ | The teacher said, three voices back: ⟪…⟫ |
+
+**New words.** 30.1 borrows less than any other branch. Foreign words are used freely but only inside quotation, in the foreigner's voice, so they seldom become part of the language. New words were made from old roots, by changing the tone or by the chord:
+- *se³⁵⁺⁵¹* (snowfield), the chord of *se³⁵* (snow), "snow together"; *se³⁵ ta⁵¹* (avalanche), "snow dives";
+- *qɤ³¹ tĩ²¹⁴* (monastery), "teaching nest"; *lĩ³¹* (hermit) came to mean any monk of the peaks;
+- *kṙ¹⁵* (blade), "made claw", gave the words of the blade discipline, among them *kṙ¹⁵⁺⁵¹*, the chord, for a form practised in pairs;
+- *ta³⁵ sɤ³¹* (die), "glide away", a monastic euphemism that has replaced \**kɯn²¹⁴* in everyday speech.
+
+**Speech and use.**
+- **Lineage.** A monk's standing rests on the length of the voice chain they can sound. Students are tested by quoting a saying through every voice back to its source, without a fault. A broken chain, a voice missing or wrong, shames the whole monastery.
+- **Silence on the peak.** The hermits of the high peaks speak only on set days. Travellers who leave food at the cliff foot receive their answer as a single call, which the travellers' own Mulpik guides interpret.
+- **Human students.** The few humans admitted to the orders cannot make the call-sounds. They are allowed to clap their hands for the beak-clap, and they are excused the chord, which the monks call "the second voice they were not given".
+
+**Words.**
+
+| Proto-Family 30 | Proto-30.1 | Meaning |
+|---|---|---|
+| \**qɤn³⁵* | *qɤ̃³⁵* | person, Mulpik |
+| \**hɤn³¹* | *xɤ̃³¹* | grandparent |
+| \**ʔin⁵¹* | *ʔĩ⁵¹* | mother |
+| \**ke²¹⁴* | *ce²¹⁴* | brother, male cousin |
+| \**ʔɤŋ²¹⁴* | *ʔɤŋ²¹⁴* | teacher |
+| \**lin³¹* | *lĩ³¹* | hermit |
+| \**ŋaŋ¹⁴¹* | *ŋaŋ¹⁴¹* | wing |
+| \**kṙ⁵¹* | *kṙ⁵¹* | claw |
+| \**ŋin³⁵* | *ɲĩ³⁵* | blood |
+| \**tɯn¹⁴¹* | *tɯ̃¹⁴¹* | heart |
+| \**hɤ⁵¹* | *xɤ⁵¹* | breath |
+| \**ʔaŋ⁵¹* | *ʔaŋ⁵¹* | mountain |
+| \**tin³⁵* | *tĩ³⁵* | peak |
+| \**qa²¹⁴* | *qa²¹⁴* | cliff |
+| \**se³⁵* | *se³⁵* | snow |
+| \**hɯ³¹* | *xɯ³¹* | fog |
+| \**qe¹⁵* | *qe¹⁵* | tree |
+| \**han⁵¹* | *xã⁵¹* | sun |
+| \**nin¹⁵* | *nĩ¹⁵* | day |
+| \**qan²¹⁴* | *qã²¹⁴* | year |
+| \**ken⁵¹* | *cẽ⁵¹* | see |
+| \**hɤ¹⁵* | *xɤ¹⁵* | voice, quote by imitation |
+| \**ŋɯn⁵¹* | *ŋɯ̃⁵¹* | eat |
+| \**tin²¹⁴* | *tĩ²¹⁴* | teach |
+| \**ʔen³⁵* | *ʔẽ³⁵* | shrine |
+
+### Branch 30.2
+
+*About 3.3 million speakers today · centred around 43°N 141°E · broadleaf forest, dry evergreen woodland and temperate rainforest, two-thirds of it near the coast · Proto-30.2 spoken about 3,600 years ago · rain-fed farming.*
+
+30.2 has lived beside the human farmers of [[langfam-434n-1542e|Family 3]] for more than three thousand years, and beside the Nahkhē of [[langfam-443n-1188e|branch 14.2]], who share its centre. It took hundreds of words from Family 3 (branch 3.1), and because Mulpik copy perfectly, it kept them in their human shape. Some are older than any 3.1 language now has: \**łaqan* (field) still has the *q* between vowels that 3.1 itself turned into *ʁ*. 30.2 is therefore the only branch with *p*, *m* and *f* outside quotation, all of them in loans.
+
+**Sound changes.**
+1. A word-initial glottal stop was lost: \**ʔin⁵¹* > *in⁵¹* (mother), \**ʔaŋ¹⁴¹* > *aŋ⁴⁴* (child). This change is shared with the other Southern branches.
+2. Native *q* merged with *k*: \**qe¹⁵* > *ke¹⁵* (tree), \**qa²¹⁴* > *ka¹¹* (cliff). The loans from Family 3 came later and keep their *q*, so *q* is now found only in human words.
+3. *ŋ* at the start of a word became *n*: \**ŋa³¹* > *na³¹* (I).
+4. **Level tones.** The two complex contours flattened: the arc ¹⁴¹ became a high level tone ⁴⁴, and the dip ²¹⁴ a low level tone ¹¹: \**ŋaŋ¹⁴¹* > *naŋ⁴⁴* (wing), \**qan²¹⁴* > *kan¹¹* (year). Level pitches came in first with the loans. Human speech has no tones, and 30.2 speakers reproduced Family 3 words as they heard them, high on the stressed syllable and low after it, *ła⁴⁴qan¹¹*. Once the language had level pitches, its two hardest glides fell into them. There are still six tones, but only four are glides.
+
+**Grammar.**
+- **Time distance, from the neighbours.** Family 3 marks how long ago something happened, "within the great moon", "within the year" and so on (see its *Verbs*). 30.2 copied the idea with its own words. After the completed particle *ki³¹* a time noun may follow, unchanged: *ki³¹ nin¹⁵* "done today", *ki³¹ yɯ³⁵* "done within the month", *ki³¹ kan¹¹* "done within the year".
+- **The translated voice.** 30.2 Mulpik spend their lives quoting humans to other Mulpik. They combined the proto's two ways of reporting: *hɤ¹⁵ le³¹*, "voice it in my words", is a quotation in the original speaker's voice but translated into 30.2. The hearer learns both who spoke and what was meant, and knows that the words are the reporter's.
+- The chord still makes collectives and plurals, and it is used on loans too: *łaqan* sounded with a second, falling voice means "the fields of a village".
+
+| Proto-30.2 | Gloss | Translation |
+|---|---|---|
+| *Ki³¹ yɯ³⁵ ken⁵¹ na³¹ mörčü.* | PFV MONTH see 1SG ox | I saw the ox (within this month). |
+| *Ki³¹ hɤ¹⁵ le³¹ sa⁵¹ ⟪…⟫.* | PFV voice OWN.WORDS stranger ⟪…⟫ | The stranger said ⟪…⟫ (in their voice, in my words). |
+
+**New words.**
+- From Family 3, in the old shape described in Family 3's branch 3.1: *łaqan* (field), *łuqat* (forest), *tsorqo* (tree), *tsöri* (grain), *mepi* (sow), *fürüt* (grind), *qoxsa* (plough), *sapa* (oil-fruit), *mörčü* (ox). "Tree" and "grain" replaced the native words, which survive only in old songs.
+- *tsuwaq* (boat), which both neighbours use: the Family 3 word, itself a Nahkhē loan.
+- Family 3 in turn took 30.2's greeting call, as \**qaqa*, and calls 30.2 speakers by it.
+
+**Speech and use.**
+- **Witnesses.** Because a Mulpik can repeat any speech exactly, 30.2 speakers are called as witnesses in the courts of their human neighbours. A contract spoken before a Mulpik witness can be "played back" years later, in the voices of the parties.
+- **Answering in kind.** Among their human neighbours it is polite to answer a Mulpik in its own call-words, and 30.2 speakers return the courtesy by greeting humans in a human voice, never with the beak-clap, which humans find alarming.
+- **The flat voice.** Speaking a native word on a level pitch, as if it were a human word, is a 30.2 joke: it means "as a human would say it", clumsy or naive.
+
+**Words.**
+
+| Proto-Family 30 | Proto-30.2 | Meaning |
+|---|---|---|
+| \**qɤn³⁵* | *kɤn³⁵* | person, Mulpik |
+| \**sa⁵¹* | *sa⁵¹* | stranger; any other people |
+| \**ʔin⁵¹* | *in⁵¹* | mother |
+| \**ke²¹⁴* | *ke¹¹* | brother, male cousin |
+| \**ŋɯ¹⁵* | *nɯ¹⁵* | sister, female cousin |
+| \**ʔaŋ¹⁴¹* | *aŋ⁴⁴* | child |
+| \**ŋaŋ¹⁴¹* | *naŋ⁴⁴* | wing |
+| \**ʔi³¹* | *i³¹* | feather |
+| \**qaŋ²¹⁴* | *kaŋ¹¹* | foot |
+| \**ŋin³⁵* | *nin³⁵* | blood |
+| \**ʔaŋ⁵¹* | *aŋ⁵¹* | mountain |
+| \**qa²¹⁴* | *ka¹¹* | cliff |
+| \**qɤ³¹* | *kɤ³¹* | nest, home |
+| \**kɤ²¹⁴* | *kɤ¹¹* | stone |
+| \**lɤŋ⁵¹* | *lɤŋ⁵¹* | sea |
+| \**yɯ²¹⁴* | *yɯ¹¹* | the small moon |
+| \**qan²¹⁴* | *kan¹¹* | year |
+| \**qa³⁵* | *ka³⁵* | call |
+| \**ŋɯn⁵¹* | *nɯn⁵¹* | eat |
+| \**ʔi²¹⁴* | *i¹¹* | drink |
+| \**se¹⁴¹* | *se⁴⁴* | give |
+| \**ʔe³¹* | *e³¹* | come |
+| \**ni¹⁴¹* | *ni⁴⁴* | sleep |
+| \**kɯn²¹⁴* | *kɯn¹¹* | die |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 30.3 | about 860,000 | 50°N 138°E | drier inland broadleaf forest and taiga at about 800 m | Western Highland. Merged the dip and arc tones, leaving five; the chord marks only the plural, no longer the collective. |
+| 30.4 | about 540,000 | 47°N 142°E | wet broadleaf forest and taiga at about 1,000 m, near the homeland | Highland, the branch closest to 30.1; the beak-clap *ǂ* has become a mark of emphasis that can be added to any syllable. |
+| 30.5 | about 230,000 | 44°N 133°E | temperate rainforest | Southern. Lost the own-voice report: anything heard must be imitated or left unsaid, and *le³¹* survives only in "a dead voice", a liar. |
+| 30.6 | about 210,000 | 47°N 138°E | broadleaf forest at about 600 m | Western Highland. *s* became *θ* (the *th* of *thin*) before back vowels. |
+| 30.7 | about 63,000 | 41°N 149°E | broadleaf forest on a dry coast | Southern. The family's largest sea vocabulary, much of it imitating seabirds' calls. |
+| 30.8 | about 6,000 | 48°N 131°E | broadleaf forest at about 1,000 m | Western Highland, the westernmost; the rattle *ṙ* lost its rising and falling speed and became a plain buzz. |
+| 30.9 | about 1,250 | 46°N 130°E | broadleaf forest at about 800 m | Western Highland, beside 30.8; keeps a counting word for sixty-four, the chord of eight, as an ordinary numeral. |

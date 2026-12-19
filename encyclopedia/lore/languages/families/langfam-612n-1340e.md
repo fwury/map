@@ -316,3 +316,272 @@ Kinship is of the **Eskimo** type: parents and siblings have their own words, se
 - **Branch 31.4** (about 600,000, around 55°N 122°E, on the steppe) took up farming beside Families 18 and 3. It lost most of its lexical suffixes, and its verbs now usually come last.
 - **Branch 31.5** (about 410,000, in tundra around 62°N 174°E) has grown the hunting euphemisms into a full avoidance vocabulary, with a second name for most animals, tools and weapons.
 - **Branch 31.8**, a pocket of about 2,000 herders on the tundra coast around 61°N 178°W, across the strait from the rest of the family, kept the wind directions but added a fifth, "seaward".
+
+## The branches
+
+The family began to spread about 5,850 years ago, from the cold steppe around 61°N 134°E. That is a little older than Proto-Indo-European's first splits were when Indo-Iranian and Germanic parted, and the branches have drifted about as far: clearly related, with regular sound correspondences and the same pronouns and verb affixes, but each with its own sound system and some large changes in grammar. The branch proto-languages share roughly 60–75 % of their basic vocabulary, and today's languages 35–50 %. The speakers are almost all humans, so the family has changed at an ordinary human pace.
+
+The family's land is huge and thinly peopled, and its herders moved far. The branches went west into the driest desert in the world's north, east into taiga and tundra as far as the strait, and south into the farmers' steppe. Each met different neighbours, and each did something different with the proto's two great systems, the wind directions and the demonstratives.
+
+**Subgrouping.** Three groups can be told apart by shared changes:
+- **Western** (31.1, 31.4, 31.7) went west and south-west. All three lost the uvulars, which merged with the velars after colouring the vowels next to them, so all three have five vowels instead of three.
+- **Central** (31.3, 31.6) stayed near the homeland and went north from it. Both lowered *u* to *o* everywhere and merged *š* with *s*.
+- **Eastern** (31.2, 31.5, 31.8) went east, into the taiga and the tundra and across the strait. All three dropped a word-initial glottal stop, and all three turned the murmured vowel between consonants into a full vowel, *ə*.
+
+```
+Proto-31 (about 5,850 years ago, around 61°N 134°E)
+├── Western             split about 5,000 years ago
+│   ├── 31.1            Proto-31.1 about 4,300
+│   ├── 31.4
+│   └── 31.7
+├── Central             split about 4,800
+│   ├── 31.3            Proto-31.3 about 3,800
+│   └── 31.6
+└── Eastern             split about 5,000
+    ├── 31.2            Proto-31.2 about 4,000
+    ├── 31.5
+    └── 31.8
+```
+
+### Comparing the branches
+
+Branch forms are those of each branch's proto-language, derived from the family proto by the sound changes below.
+
+| Meaning | Proto | 31.1 | 31.2 | 31.3 |
+|---|---|---|---|---|
+| person | \**tum̓* | *tūm* | *tum̓* | *tom̓* |
+| man | \**qiʔ* | *ke* | *qiʔ* | *qi* |
+| woman | \**x̌aya* | *xaya* | *x̌aya* | *x̌aya* |
+| child | \**mut* | *mut* | *mut* | *mot* |
+| mother | \**ʔin̓aq* | *ʔīnak* | *in̓aq* | *ʔin̓aq* |
+| son | \**qip* | *kep* | *qip* | *qip* |
+| head | \**kip* | *kip* | *čip* | *kip* |
+| eye | \**sum̓* | *sūm* | *sum̓* | *som̓* |
+| hand; five | \**ʔimx̌* | *ʔimx* | *iməx̌* | *ʔimx̌* |
+| foot; track | \**šin* | *šin* | *šin* | *sin* |
+| blood; red | \**cil̓* | *cīl* | *cil̓* | *cil̓* |
+| snow; white | \**piq* | *pek* | *piq* | *piq* |
+| ice | \**qaw̓* | *kāw* | *qaw̓* | *qaw̓* |
+| the long wind | \**x̌ipa* | *xepa* | *x̌ipa* | *x̌ipa* |
+| star | \**cikt* | *cikt* | *cikət* | *cikt* |
+| night; dark, black | \**muq* | *mok* | *muq* | *moq* |
+| water | \**ʔam̓* | *ʔām* | *am̓* | *ʔam̓* |
+| fire | \**ʔicq* | *ʔick* | *icəq* | *ʔicq* |
+| deer (herded) | \**tiw̓* | *tīw* | *tiw̓* | *tiw̓* |
+| dog | \**qax̌* | *kax* | *qax̌* | *qax̌* |
+| wolf ("singer") | \**ʔul̓ul̓* | *ʔūlūl* | *ul̓ul̓* | *ʔol̓ol̓* |
+| walk | \**tiq* | *tek* | *tiq* | *tiq* |
+| see | \**w̓aš* | *waš* | *w̓aš* | *w̓as* |
+| take | \**luq* | *lok* | *luq* | *loq* |
+| die | \**y̓uq* | *yok* | *y̓uq* | *y̓oq* |
+
+**Main sound correspondences.**
+
+| Proto | 31.1 | 31.2 | 31.3 |
+|---|---|---|---|
+| \**q*, \**x̌* | *k*, *x* | *q*, *x̌* | *q*, *x̌* |
+| \**i*, \**u* next to \**q*, \**x̌* | *e*, *o* | *i*, *u* | *i*, *o* |
+| \**u* elsewhere | *u* | *u* | *o* |
+| \**k* | *k* | *č* before *i* | *k* |
+| \**š* | *š* | *š* | *s* |
+| \**m̓ n̓ l̓ w̓ y̓* | *m n l w y*, with a long vowel before them | kept | kept |
+| \**ʔ* at the start of a word | *ʔ* | lost | *ʔ* |
+| \**ʔ* at the end of a word | lost | *ʔ* | lost |
+| two consonants together | kept | *ə* between them | kept |
+
+### Branch 31.1
+
+*About 4 million speakers today · centred around 66°N 112°E, far west of the homeland · cold desert with steppe and some tundra, among the driest land in the north (about 50 mm of rain or snow a year) · Proto-31.1 spoken about 4,300 years ago · herding, and the oasis, salt and caravan trades of the desert.*
+
+31.1 is the family's largest branch. Its speakers crossed into a desert where almost nothing falls from the sky, and lived by its few springs, by herding between them and by carrying goods across it. Its five sub-branches reach from 59°N to 66°N and from 96°E to 136°E.
+
+**Sound changes.**
+1. Next to *q* and *x̌*, *i* was lowered to *e* and *u* to *o*. In the proto this was only a matter of pronunciation: \**qip* was already said close to "qep". (Shared with the other Western branches.)
+2. Then the uvulars moved forward and merged with the velars: *q* > *k*, *x̌* > *x*. The vowels did not move back, so *e* and *o* now stand alone as vowels of their own: \**qip* > *kep* (son), \**muq* > *mok* (night), while \**kip* stays *kip* (head). The three vowels became five. Eskimo and Quechua show the same history in reverse, with vowels lowered beside uvulars that are still there. (Shared with the other Western branches.)
+3. A vowel before a glottalized resonant became long, and the resonant lost its catch: \**tum̓* > *tūm* (person), \**x̌aw̓* > *xāw* (bone). At the start of a word the catch was simply lost: \**l̓aq* > *lak* (two).
+4. A final glottal stop was lost: \**qiʔ* > *keʔ* > *ke* (man).
+
+**Grammar.**
+- **Fixed compass.** The long wind does not blow across this desert as it did at home, but 31.1 kept the four wind suffixes as fixed points of the compass, as the proto's *In the daughters* records: *-xep* (upwind) means northwest, *-cīw* (downwind) southeast, *-ʔāl* southwest and *-kot* northeast, whatever the wind. Speakers no longer know the words have anything to do with wind.
+- **Evidentials from the demonstratives.** In the proto, every noun phrase said whether its speaker could see the thing. 31.1 put the same choice on the verb. The level demonstrative roots *ta-* (visible) and *ha-* (not visible) were added to the end of a verb as suffixes: *-ta* "I saw it", *-ha* "I did not see it; I heard or gather so". On caravan roads, where news travels far from its source, the difference matters.
+- **Local cases.** Some lexical suffixes of the surroundings left the verb and attached to nouns as cases: *-ām* (water) now means "at the spring of", *-ūw* (tent) "at the camp of", and *-ix* (snowy ground) "across the open ground of".
+
+| Proto-31.1 | Gloss | Translation |
+|---|---|---|
+| *Huy-ʔi-ta tay.* | come-CMPL-SEEN 3SG | He came (I saw it). |
+| *Huy-ʔi-ha tay.* | come-CMPL-UNSEEN 3SG | He came, it seems (I did not see it). |
+| *Ka-tek-xep-ʔi.* | 1SG.AG-walk-NORTHWEST-CMPL | I walked northwest. |
+
+**New words.**
+- Desert words from old roots: *kil-ām* (a well), "the water down there"; *pek* (snow, white) came to mean the white salt crust of dry lakes, and salt itself; *tak-xep*, "the northwest mountain", is a dune, since dunes lie across the old wind.
+- From the farmers of [[langfam-434n-1217e|Family 18]] (branch 18.4, around 59°N 118°E), on the southern edge: *sako* (millet), from \**sáko*, and more words for grain and flour beside the proto's \**hatap*.
+- Lent: the farmers of [[langfam-461n-0234e|Family 1's branch 1.17]] took their way of giving directions by the wind from their 31.1 neighbours.
+
+**Speech and use.**
+- **Seen and unseen.** The honest demonstratives of the proto became honest verbs. A caravan leader who reports a well "with *-ta*" vouches for it with their name; one who adds *-ha* passes on hearsay, and no one blames them if the well is dry.
+- **Water is not boasted of.** A family never says how much water its spring gives. Asked, they answer *kil-ām* and nothing more, as a herder at home would not count his herd aloud.
+- **Greeting.** The proto's greeting to a guest, "you came downwind", survives as *ʔi-huy-cīw-ʔi*, now "you came from the northwest", said whichever way the guest has really come.
+
+**Words.**
+
+| Proto-Family 31 | Proto-31.1 | Meaning |
+|---|---|---|
+| \**tum̓* | *tūm* | person |
+| \**qiʔ* | *ke* | man |
+| \**x̌aya* | *xaya* | woman |
+| \**ʔin̓aq* | *ʔīnak* | mother |
+| \**qip* | *kep* | son |
+| \**sin̓* | *sīn* | daughter |
+| \**x̌an̓* | *xān* | grandparent |
+| \**kip* | *kip* | head |
+| \**sum̓* | *sūm* | eye |
+| \**ʔimx̌* | *ʔimx* | hand; five |
+| \**x̌aw̓* | *xāw* | bone |
+| \**cil̓* | *cīl* | blood; red |
+| \**piq* | *pek* | snow; white |
+| \**qaw̓* | *kāw* | ice |
+| \**x̌ipa* | *xepa* | the long wind |
+| \**miy̓* | *mīy* | the great moon; a month |
+| \**muq* | *mok* | night; dark, black |
+| \**wak* | *wak* | gravel desert |
+| \**ʔam̓* | *ʔām* | water |
+| \**tiw̓* | *tīw* | deer (herded) |
+| \**qax̌* | *kax* | dog |
+| \**ʔul̓ul̓* | *ʔūlūl* | wolf ("singer") |
+| \**tiq* | *tek* | walk |
+| \**qis* | *kes* | be cold |
+| \**y̓uq* | *yok* | die |
+
+### Branch 31.2
+
+*About 1.7 million speakers today · centred around 65°N 162°E, far east of the homeland · taiga, steppe, cold desert and dry scrub, very cold · Proto-31.2 spoken about 4,000 years ago · hunting and fur-trapping in the taiga, herding on the steppe.*
+
+31.2 went east, into a land of forest and open steppe in turn, and became the family's hunters. Its neighbours to the south and east are the taiga farmers of [[langfam-434n-1542e|Family 3's branch 3.3]], who took from it, and from 31.5, their snow words, their avoidance names and their active–stative alignment. 31.2 is the branch that kept the proto's sounds and grammar of control most fully, which is why its neighbours could copy them.
+
+**Sound changes.**
+1. *k* became *č* (the *ch* of *church*) before *i*: \**kip* > *čip* (head), \**ʔikit* > *ičit* (cousin).
+2. A word-initial glottal stop was lost: \**ʔin̓aq* > *in̓aq* (mother). (Shared with the other Eastern branches.)
+3. The short murmured vowel that the proto had between some consonants became a full vowel, *ə* (the *a* of *about*): \**ʔimx̌* > *iməx̌* (hand), \**cikt* > *cikət* (star), \**ʔicq* > *icəq* (fire). (Shared with the other Eastern branches.)
+
+The uvulars, the glottalized resonants and *c* all survive. Family 3.3's loans from 31.2, such as *piq* (snow) and *qal̓* (sledge), show these sounds as 31.2 still has them.
+
+**Grammar.**
+- **Rotated winds.** The proto's *In the daughters* records that 31.2's wind words follow the local prevailing wind, which here blows from the north. So *-x̌ip* (upwind) means north and *-ciw̓* (downwind) south. The two "across" suffixes were reinterpreted by the sun: *-ʔal̓* (the sun's side) is now the morning side, east, and *-qut* (the shadow side) the evening side, west. A 31.1 speaker and a 31.2 speaker using the same word, "upwind", point 45 degrees apart.
+- **Heard and smelled.** In the forest, things are seldom seen far off. The three "not visible" demonstrative roots lost their meanings of height and took on the sense by which the thing is known: *x̌u-* (once "unseen, above") now means "heard", *si-* (once "unseen, below") "smelled", and *ha-* "unseen, known some other way". A hunter's every noun phrase says by which sense the game was found.
+- **Agents in full.** The active–stative split stayed as the proto had it, and it was extended to the possession of animals. A deer one has bred is marked with the agent prefixes ("my-by-will deer"), a deer one has killed with the patient suffixes ("the deer that came to me"), in keeping with the custom that game gives itself.
+
+| Proto-31.2 | Gloss | Translation |
+|---|---|---|
+| *Nuš-ʔi x̌u-m ul̓ul̓.* | hear-CMPL DEM.HEARD-MID wolf | The singer (wolf) was heard over there. |
+| *Qa-ʔaw̓ət-tiw̓.* | 1SG.AG-drive-deer | I herd deer. |
+
+**New words.**
+- Forest words from old roots: *l̓aš* (larch) and *w̓ix* (birch) were joined by *l̓aš-x̌ip*, "north larch", for the stunted larch of the tree line, and *muq-w̓al*, "dark lichen", for the spruce forest.
+- From Family 3's farmers: *curi* (grain), from \**tsöri*, with *ts* heard as 31.2's *c*; and *l̓aqan* (field), from \**łaqan*, with the lateral fricative *ł* heard as a glottalized *l̓*.
+- Fur words for the trade south: the plain verb *x̌at* (kill) is used for trapping fur animals, which are not counted as game and do not "lie down".
+
+**Speech and use.**
+- **The singer and the grandparent.** The avoidance names of the proto, "the singer" (wolf) and "grandparent" (bear), are used even at home in 31.2, and the neighbouring 3.3 farmers learned them from here.
+- **Sense first.** A hunter who reports game with a "seen" form when they only smelled it is held to have lied, and the share of the kill can be refused them.
+- **Wind and words.** The proto's rule not to name game while upwind of it holds here with the new north: no one names an animal while standing north of it.
+
+**Words.**
+
+| Proto-Family 31 | Proto-31.2 | Meaning |
+|---|---|---|
+| \**tum̓* | *tum̓* | person |
+| \**qiʔ* | *qiʔ* | man |
+| \**x̌aya* | *x̌aya* | woman |
+| \**ʔin̓aq* | *in̓aq* | mother |
+| \**ʔikit* | *ičit* | cousin |
+| \**x̌an̓* | *x̌an̓* | grandparent |
+| \**kip* | *čip* | head |
+| \**sum̓* | *sum̓* | eye |
+| \**ʔimx̌* | *iməx̌* | hand; five |
+| \**cil̓* | *cil̓* | blood; red |
+| \**l̓uk* | *l̓uk* | heart |
+| \**piq* | *piq* | snow; white |
+| \**qaw̓* | *qaw̓* | ice |
+| \**cic* | *cic* | frost |
+| \**cikt* | *cikət* | star |
+| \**suk* | *suk* | winter |
+| \**ʔam̓* | *am̓* | water |
+| \**ʔicq* | *icəq* | fire |
+| \**l̓aš* | *l̓aš* | larch |
+| \**w̓ix* | *w̓ix* | birch |
+| \**tiw̓* | *tiw̓* | deer (herded) |
+| \**ʔul̓ul̓* | *ul̓ul̓* | wolf ("singer") |
+| \**qal̓* | *qal̓* | sled |
+| \**ʔaw̓t* | *aw̓ət* | drive, herd |
+| \**nuk* | *nuk* | lie down |
+
+### Branch 31.3
+
+*About 1.1 million speakers today · centred around 59°N 135°E, close to the homeland · cold desert, dry scrub and steppe · Proto-31.3 spoken about 3,800 years ago · deer herding, with some farming on its southern edge.*
+
+31.3 stayed nearest the homeland and kept the old way of life. It is the most conservative branch, and the main source for reconstructing the demonstratives: it keeps all 150 forms.
+
+**Sound changes.**
+1. *š* merged with *s*: \**maš* > *mas* (aunt), \**w̓aš* > *w̓as* (see). (Shared with 31.6.)
+2. *u* was lowered to *o* everywhere: \**tum̓* > *tom̓* (person), \**ʔul̓ul̓* > *ʔol̓ol̓* (wolf). The language now has the vowels *a*, *i*, *o*. (Shared with 31.6.)
+3. A final glottal stop was lost: \**qiʔ* > *qi* (man).
+
+**Grammar.**
+- **Counting herds by shape.** The demonstrative roots that say whether a thing is compact or spread out came to be used with numbers, as **classifiers** (words that sort counted things by kind, like English "head" in "ten head of cattle"). Deer are counted one by one with *ta*, or by strings with *tal*, from the visible demonstratives *ta-* and *tal-*: *l̓aq ta tiw̓* "two deer", *l̓aq tal tiw̓* "two strings of deer". A herd strung out across a plain is counted in strings.
+- **A habitual from "live".** The verb *hal* (live) was put after other verbs to say that someone does something as a way of life, and became a suffix: *qa-ʔaw̓t-tiw̓-hal*, "I am a deer herder".
+- The alignment, the incorporation and the four wind suffixes are as in the proto. The long wind still blows here, so the old directions still match the wind.
+
+| Proto-31.3 | Gloss | Translation |
+|---|---|---|
+| *Qa-ʔaw̓t-tiw̓-hal.* | 1SG.AG-drive-deer-HAB | I am a deer herder. |
+| *W̓as-ʔi ta-n x̌aya l̓aq tal tiw̓.* | see-CMPL DEM.VIS.LEVEL-NEAR woman two CL.STRING deer | This woman saw two strings of deer. |
+
+**New words.**
+- Herders' words from old roots: deer are named by coat, age and temper, among them *piq-tiw̓* (a white deer, kept for offerings) and *cil̓-tiw̓* (a red-brown deer).
+- From the farmers of Family 18 to the south: *sako* (millet), from \**sáko*, taken by the southern sub-branches.
+- The proto's loans *hatap* (grain, flour) and *pilo* (clay pot, from \**pilu*) are still in use.
+
+**Speech and use.**
+- **Good speech.** Using the full set of demonstratives, with the right height, shape, distance and wind for everything, is the mark of an elder. Young people who say *ta-y* for everything are mocked as "town speakers".
+- **Honest herds.** Disputes over herds are settled by the demonstratives used when the animals were last reported: whoever said *ta-* (seen) is held to have seen.
+- **Counting aloud.** Herds are counted in twenties, but never aloud in full in front of strangers; the count is given in strings, *tal*, which tells the listener the size of the herd only roughly.
+
+**Words.**
+
+| Proto-Family 31 | Proto-31.3 | Meaning |
+|---|---|---|
+| \**tum̓* | *tom̓* | person |
+| \**qiʔ* | *qi* | man |
+| \**x̌aya* | *x̌aya* | woman |
+| \**mut* | *mot* | child |
+| \**ʔin̓aq* | *ʔin̓aq* | mother |
+| \**maš* | *mas* | aunt (either side) |
+| \**ʔikit* | *ʔikit* | cousin |
+| \**x̌an̓* | *x̌an̓* | grandparent |
+| \**sum̓* | *som̓* | eye |
+| \**šin* | *sin* | foot; track |
+| \**cil̓* | *cil̓* | blood; red |
+| \**piq* | *piq* | snow; white |
+| \**x̌ipa* | *x̌ipa* | the long wind |
+| \**muq* | *moq* | night; dark, black |
+| \**suk* | *sok* | winter |
+| \**y̓al* | *y̓al* | plain, steppe |
+| \**wak* | *wak* | gravel desert |
+| \**cuy* | *coy* | tundra |
+| \**puš* | *pos* | smoke |
+| \**tiw̓* | *tiw̓* | deer (herded) |
+| \**qax̌* | *qax̌* | dog |
+| \**ʔul̓ul̓* | *ʔol̓ol̓* | wolf ("singer") |
+| \**w̓aš* | *w̓as* | see |
+| \**nuš* | *nos* | hear |
+| \**hal* | *hal* | live |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 31.4 | about 600,000 | 55°N 122°E | steppe and forest-steppe, with some woodland and taiga | Western. Took up farming beside [[langfam-434n-1217e|Family 18]] and [[langfam-434n-1542e|Family 3]]. Lost most of its lexical suffixes, and its verb now usually comes last, as in Family 18; the same shift is seen in Family 3's branch 3.2 on the other side. |
+| 31.5 | about 410,000 | 62°N 174°E | tundra, with some polar desert and ice | Eastern. Grew the hunting euphemisms into a full avoidance vocabulary, with a second name for most animals, tools and weapons. A source, with 31.2, of Family 3.3's snow words. |
+| 31.6 | about 240,000 | 71°N 133°E | cold desert and tundra on the far northern coast | Central. Has only two of the three demonstrative heights: "above" and "level" merged on its flat, treeless land. |
+| 31.7 | about 110,000 | 55°N 129°E | taiga at about 1,300 m | Western. Mountain farmers; the wind suffixes now name directions up and down the valleys, not across the land. |
+| 31.8 | about 2,000 | 61°N 178°W | tundra on the coast, across the strait | Eastern. Kept the wind directions but added a fifth, "seaward", from the Nahkhē loan *sinaw* (sea). |

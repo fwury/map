@@ -1,0 +1,21 @@
+# Branch 14.2 (a mild, dry farming coast with weak tides, around 43°N 141°E).
+# Proto-14.2 about 3,400 years ago, beside Family 3 (3.1) and Mulpik branch 30.2.
+V = a e i o u
+C = p t k ʼ ts s hl h m n w l y q b d g
+
+# 1. The clicks become ordinary consonants, as Family 3 speakers heard them:
+#    sharp ǃ > q, dental ǀ > ts, lateral ǁ > hl.
+ǃ -> q
+ǀ -> ts
+ǁ -> hl
+# 2. A word-initial glottal stop is lost: *ʼeni > eni (mother).
+ʼ -> 0 / #_
+# 3. p t k are voiced between vowels: *seke > sege (hand).
+p -> b / {V}_{V}
+t -> d / {V}_{V}
+k -> g / {V}_{V}
+# 4. Stress settles on the first syllable and the final vowel is lost: sege > seg.
+{V} -> 0 / {V}{C}_#   # words of one syllable (prepositions, pronouns) keep their vowel
+# 5. A final w or y becomes a vowel, making a diphthong: *ʼawa > aw > au.
+w -> u / _#
+y -> i / _#

@@ -1,0 +1,10 @@
+# Branch 31.2 (taiga, steppe and cold desert far to the east, around 65°N 162°E).
+# Proto-31.2 about 4,000 years ago. Keeps the uvulars and the glottalized resonants.
+C = p t c k q ʔ s š x x̌ h m m̓ n n̓ l l̓ w w̓ y y̓
+
+# 1. k becomes č before i: *kip > čip (head).
+k -> č / _i
+# 2. A word-initial glottal stop is lost: *ʔin̓aq > in̓aq (mother).
+ʔ -> 0 / #_
+# 3. The murmured vowel between two consonants becomes a full vowel, ə: *ʔimx̌ > iməx̌ (hand).
+({C})({C}) => \1ə\2

@@ -326,3 +326,230 @@ The vocabulary is that of a coastal people who lived as much in the water as on 
 - **Branches 14.3, 14.4 and 14.7** (about 107,000 together, on cool, very wet mountain coasts around 30–33°N 106°E) dive in cold water and dive less. Under water they click without humming, and their four colour terms have grown to six.
 - **Branches 14.10 and 14.14** (about 1,600 together, on cold steppe coasts around 55–58°N 115–118°E) live among herders, and 14.10 has taken up herding. They lost the clicks, which became *t*, *k* and *hl*, and they no longer use the underwater register. Their greeting still names the tide.
 - **Branches 14.11 and 14.12** (about 2,000 together, on tropical mangrove coasts around 7°S 156–160°E) are the family's southern outliers. They use the underwater register more than any other branch, and have dozens of words for mangrove roots and mud.
+
+## The branches
+
+The family began to spread about 6,650 years ago. At that age most Earth families are already very diverse: Proto-Indo-European is about as old. Family 14 is less so, for two reasons. The Nahkhē live a little longer than humans, so each generation hands on a little more of its parents' speech, though the effect is small. More important, the branches never left the sea. Nearly all of them live on a coast, dive, fish and greet by the tide, so the words for the sea and the tide, which make up much of the basic vocabulary, were never given up. The branch proto-languages share roughly 55–70 % of their basic vocabulary, and today's languages 40–60 %, about as much as Greek and Sanskrit. The pronouns, the numbers and the verb prefixes are plainly the same everywhere.
+
+The one great difference is in size. Branch 14.1 holds 59 million of the family's 60 million speakers, spread along the sea roads from the homeland to the equator and beyond. The other thirteen branches are small communities on far coasts, each changed by its own neighbours.
+
+**Subgrouping.** Four groups can be told apart besides 14.1:
+- **Eastern** (14.2, 14.9), on the mild coast around 43°N 141–142°E. Both turned the clicks into ordinary consonants (*q*, *ts*, *hl*) under the influence of the farmers of [[langfam-434n-1542e|Family 3]], and both made the tide prefixes into tenses.
+- **Cold Coast** (14.3, 14.4, 14.7), on the wet mountain coasts around 30–33°N 106–107°E. All three click under water without humming, and all three have six colour terms.
+- **Northern** (14.10, 14.14), on the steppe coasts around 55–58°N. Both lost the clicks, which became *t*, *k* and *hl*, and the underwater register.
+- **Outer Sea** (14.5, 14.6, 14.8, 14.13, and the southern pair 14.11 and 14.12), scattered over the open ocean. They share one change, *ts* > *s*, and the habit of naming islands by the swell that reaches them. The southern pair, on mangrove coasts south of the equator, form a group of their own within it.
+
+```
+Proto-14 (about 6,650 years ago, around 44°N 119°E)
+├── 14.1                Proto-14.1 about 3,600 years ago, in the homeland
+├── Eastern             split about 5,500; Proto-Eastern about 4,000
+│   ├── 14.2            Proto-14.2 about 3,400
+│   └── 14.9
+├── Cold Coast          split about 5,200; Proto-Cold Coast about 4,400
+│   ├── 14.3
+│   ├── 14.4
+│   └── 14.7
+├── Northern            split about 4,800
+│   ├── 14.10
+│   └── 14.14
+└── Outer Sea           split about 4,600
+    ├── 14.5
+    ├── 14.6
+    ├── 14.8
+    ├── 14.13
+    └── Mangrove        about 3,500
+        ├── 14.11
+        └── 14.12
+```
+
+### Comparing the branches
+
+Branch forms are those of each branch's proto-language, derived from the family proto by the sound changes given below.
+
+| Meaning | Proto | 14.1 | 14.2 |
+|---|---|---|---|
+| person, a Nahkhē | \**temu* | *temu* | *tem* |
+| woman | \**sane* | *sane* | *san* |
+| child | \**poʼi* | *poi* | *poʼ* |
+| mother | \**ʼeni* | *ǃeni* | *en* |
+| head | \**tumu* | *tumu* | *tum* |
+| eye | \**nolo* | *noro* | *nol* |
+| mouth | \**ʼawa* | *ǃawa* | *au* |
+| hand | \**seke* | *seke* | *seg* |
+| foot | \**tapo* | *tafo* | *tab* |
+| heart | \**ʼotu* | *ǃotu* | *od* |
+| sea | \**tahlusu* | *tahlusu* | *tahlus* |
+| swell | \**yolo* | *yoro* | *yol* |
+| tide | \**hlohlu* | *hlohlu* | *hlohl* |
+| spring tide | \**ǃoǃo* | *ǃoǃo* | *qoq* |
+| fish | \**ǀiku* | *ǀiku* | *tsig* |
+| shark | \**ǃaka* | *ǃaka* | *qag* |
+| seabird | \**ʼolo* | *ǃoro* | *ol* |
+| fresh water | \**hope* | *hofe* | *hob* |
+| rain; to rain | \**tsiyo* | *tsiyo* | *tsii* |
+| sun; day | \**loke* | *loke* | *log* |
+| the small moon | \**tsiki* | *tsiki* | *tsig* |
+| boat | \**tsuwaǃa* | *tsuwaǃa* | *tsuwaq* |
+| net; to net | \**ʼupe* | *ǃufe* | *ub* |
+| dive | \**ǃuma* | *ǃuma* | *qum* |
+| go | \**hila* | *hira* | *hil* |
+| eat | \**pamu* | *pamu* | *pam* |
+
+**Main sound correspondences.**
+
+| Proto | 14.1 | 14.2 |
+|---|---|---|
+| \**ʼ* | *ǃ* at the start of a word; lost between vowels | lost at the start of a word; kept elsewhere |
+| \**h* | lost between vowels, leaving a long vowel | *h* |
+| \**p* | *f* between vowels | *b* between vowels |
+| \**t*, \**k* | *t*, *k* | *d*, *g* between vowels |
+| \**l* | *r* between vowels | *l* |
+| \**ǃ* | *ǃ* | *q* |
+| \**ǀ* | *ǀ* | *ts* |
+| \**ǁ* | *ǁ* | *hl* |
+| final vowel | kept | lost after a consonant |
+
+### Branch 14.1
+
+*About 59 million speakers today · centred around 44°N 119°E, in the homeland, with five sub-branches strung along the sea roads to 6°S 138°E, 7°N 114°E and 37°N 166°E · warm temperate coasts at home, tropical rainforest and dry forest on most of the southern coasts · Proto-14.1 spoken about 3,600 years ago · shore and shallow-water gardens, fishing, diving and shellfish gathering.*
+
+14.1 is the branch that stayed at home and then went everywhere. Its proto-language was spoken on the homeland coast, after the farmers of Family 3 had reached the sea to the east. From there its speakers spread south and east along the coasts and island chains, as sea nomads and harbour people, and its six sub-branches now reach from the cool coast at 44°N to the equator and past it. Its grammar is the proto's with a few additions, and it keeps the clicks, the tidal aspect and the underwater register in full.
+
+**Sound changes.**
+1. A word-initial glottal stop became the **sharp click** *ǃ*: \**ʼawa* > *ǃawa* (mouth), \**ʼotu* > *ǃotu* (heart), \**ʼiwa* > *ǃiwa* (know). The underwater register had always rendered the glottal stop as *ǃ*, and the divers' pronunciation came up into everyday speech. This is how the clicks spread beyond the sea words: "mother", "mouth", "know" and "live" now all begin with one.
+2. *h* and the glottal stop were lost between vowels: \**nehe* > *nee*, \**poʼi* > *poi* (child).
+3. Two like vowels left side by side merged into one **long vowel**: *nee* > *nē* (fall, ebb), \**pihi* > *pī* (star).
+4. *l* became a tapped *r* between vowels: \**yolo* > *yoro* (swell), \**ʼoli* > *ǃori* (swim).
+5. *p* softened to *f* between vowels: \**tapo* > *tafo* (foot), \**hope* > *hofe* (fresh water).
+
+**Grammar.** The structure is the proto's: verb–subject–object, the long chain of prefixes, four numbers in the pronouns. Two things are new.
+- **Object suffixes.** When the object was a pronoun, it was said straight after the verb, before any subject noun, and it fused with the verb as a suffix. The suffixes have the same shapes as the subject prefixes, so a verb can now carry its subject in front and its object behind.
+- **A "below" prefix.** The direction prefix \**mu-* (down) moved to the front of the chain and became an evidential, a mark of how the speaker knows something. *Mu-* now means "seen or heard under water". Since what is said below must not be repeated above (see the proto's *Speech and use*), it also warns the listener that the sentence is not for passing on.
+
+| Proto-14.1 | Gloss | Translation |
+|---|---|---|
+| *Tsu-teyo-wu sane.* | SLACK-see-2SG woman | The woman is watching you. |
+| *Mu-wa-ke-teyo ǃaka.* | BELOW-RISING-1SG-see shark | I began to see a shark (down there; not to be repeated). |
+
+**New words.**
+- From the inland farmers of [[langfam-434n-1217e|Family 18]], in the homeland: *sako* (millet), from \**sáko*, and *simangu* (pig), from \**hmangu*, with the voiceless *hm* split up as in the old loan \**simoka* (clay pot).
+- From the [[gulikhe|Gulikhē]] of [[langfam-046n-1135e|Family 9]], in the southern sub-branch 14.1.4 (around 7°N 114°E): *kōa* (taro), from \**kooʼa*, and *leleu* (sago palm), from \**leleʼu*, both without the glottal stop, which 14.1 no longer had between vowels.
+- Tropical reef words built from old roots: *ǃuyu ǀewa* (a blue hole, "a deep in the shallows"), *ǀara tewi* (a seaweed farm, from the proto's \**ǀala tewi*).
+
+**Speech and use.**
+- **Clicking well.** Because so many everyday words now begin with clicks, a clean, sharp click is a mark of good upbringing. Children who blur them are told they speak "like the dry people".
+- **The below prefix.** A sentence with *mu-* binds both speaker and listener. Repeating one above the water, in front of others, is a breach of trust like reading another's letter, and a harbour quarrel often begins with the charge "you said my *mu-* aloud".
+- **Hailing by the tide.** Boats meeting on the long sea roads greet each other by the tide where they came from, not where they are, so the greeting tells the other crew how far they have come.
+
+**Words.**
+
+| Proto-Family 14 | Proto-14.1 | Meaning |
+|---|---|---|
+| \**temu* | *temu* | person, a Nahkhē |
+| \**hlako* | *hlako* | man |
+| \**sane* | *sane* | woman |
+| \**poʼi* | *poi* | child |
+| \**ʼeni* | *ǃeni* | mother |
+| \**tumu* | *tumu* | head |
+| \**ʼawa* | *ǃawa* | mouth |
+| \**seke* | *seke* | hand |
+| \**tapo* | *tafo* | foot |
+| \**ʼotu* | *ǃotu* | heart |
+| \**yolo* | *yoro* | swell |
+| \**hlohlu* | *hlohlu* | tide |
+| \**wahu* | *wau* | rise (of the tide) |
+| \**nehe* | *nē* | fall, ebb |
+| \**ǃoǃo* | *ǃoǃo* | spring tide |
+| \**pipi* | *pifi* | neap tide |
+| \**ǁoko* | *ǁoko* | reef |
+| \**ǀiku* | *ǀiku* | fish |
+| \**ǃele* | *ǃere* | pearl |
+| \**ʼolo* | *ǃoro* | seabird |
+| \**hope* | *hofe* | fresh water |
+| \**pihi* | *pī* | star |
+| \**tsuwaǃa* | *tsuwaǃa* | boat |
+| \**ʼoli* | *ǃori* | swim |
+| \**koli* | *kori* | say |
+
+### Branch 14.2
+
+*About 150,000 speakers today · centred around 43°N 141°E · a mild, fairly dry coast of evergreen scrub and broadleaf forest, with weak tides · Proto-14.2 spoken about 3,400 years ago · rain-fed farming, with some fishing.*
+
+14.2 is the family's farmers. Its speakers settled a coast where the tide rises and falls only a little, among the grain, vine and oil farmers of Family 3 (branch [[langfam-434n-1542e|3.1]]) and the Mulpik of branch [[langfam-473n-1479e|30.2]], who share its centre. It is the most changed of all the branches, in sound and in grammar.
+
+**Sound changes.**
+1. (Shared with 14.9.) The clicks became ordinary consonants, the sounds that Family 3 speakers used for them: the sharp *ǃ* became *q*, the dental *ǀ* became *ts*, and the lateral *ǁ* became *hl*: \**ǃaka* > \**qaka*, \**ǀiku* > \**tsiku*, \**ǁame* > \**hlame*. Family 3 itself had heard the Nahkhē click as *q* when it borrowed \**tsuwaq* (boat). Bilingual families spoke 14.2 with Family 3's sounds, and their children kept them.
+2. A word-initial glottal stop was lost, so words could begin with a vowel for the first time: \**ʼeni* > *eni* (mother).
+3. *p*, *t* and *k* became voiced *b*, *d* and *g* between vowels: \**seke* > *sege* (hand).
+4. Stress settled on the first syllable, and the final vowel was lost after a consonant: *sege* > *seg*. Words of one syllable, such as the prepositions, kept their vowel.
+5. A final *w* or *y* left by rule 4 became a vowel: \**ʼawa* > *aw* > *au* (mouth).
+
+Rule 4 changed the look of the language completely: the proto's strictly open syllables became closed ones, and most words now have one syllable. It also made new homophones. "Fish" (\**ǀiku*) and "the small moon" (\**tsiki*) both became *tsig*; the moon is now called *tsig wah*, "the rising one". "Seabird" and "swim" both became *ol*.
+
+**Grammar.**
+- **Tense from the tide.** On a coast where the tide barely moves, its prefixes lost their link with the water and became tenses, as the proto's *In the daughters* records: *wa-* (on the rising) now marks the future, *ne-* (on the falling) the past, and *tsu-* (at slack) the present, for a state or a habit. A verb with no prefix states a general truth.
+- **Strength became degree.** The spring- and neap-tide prefixes now mean "very" and "a little" with any verb: *qo-tei* "see clearly", *pi-tei* "glimpse".
+- **No trial.** 14.2 speakers rarely dive, and the forms for "three" merged with the plural. The old trial *kes* survives only as a word for a team of three at the plough.
+- The grammar was hardly touched by rule 4, because it lies in prefixes, which the loss of final vowels did not reach. The order is still verb–subject–object.
+
+| Proto-14.2 | Gloss | Translation |
+|---|---|---|
+| *Ne-ke-hil su yes.* | PAST-1SG-go to island | I went to the island. |
+| *Wa-kemo-pam kob.* | FUT-1PL-eat shellfish | We will eat shellfish. |
+
+**New words.**
+- From Family 3, taken soon after its arrival and before its own branch 3.1 had softened *q* between vowels: *hlaqan* (field), from \**łaqan*; *sapa* (oil-fruit), from \**sapa*; *tsori* (grain), from \**tsöri*; *mortsu* (ox), from \**mörčü*. The loans came after rule 3, so they keep their *p*, *t* and *k*; *ł* was heard as *hl*, and the front rounded vowels as plain ones.
+- From the Mulpik of 30.2: *ken* (a Mulpik, a crow-person), from 30.2 *kɤn³⁵* (person; Proto-30 \**qɤn³⁵*), with its rising tone heard as stress.
+- Farming words from old roots: *teu* (garden) now means "field of grain", and the sea word *hleu* (breath, from \**hlewa*) gave *hleu-tsori*, "the breath of the grain", for the wind over a ripening field.
+
+**Speech and use.**
+- **The morning greeting.** The tide greeting survives as a fixed phrase. *Wah!* "Rising!" now means "good morning" whatever the tide is doing; at dusk people say *Neh!*
+- **Quoting in the voice.** From their Mulpik neighbours, 14.2 speakers took the habit of quoting others in their own voice. A Nahkhē cannot do it perfectly, so the quotation is introduced by *kol* (say) and spoken with a rough imitation of the voice. A good mimic is admired; a cruel one is shunned, as among the Mulpik.
+- **The divers' speech.** The underwater register survives only among the few families who still dive for shellfish, and it is now used mainly as a secret language for bargaining in the market.
+
+**Words.**
+
+| Proto-Family 14 | Proto-14.2 | Meaning |
+|---|---|---|
+| \**temu* | *tem* | person, a Nahkhē |
+| \**hlako* | *hlag* | man |
+| \**sane* | *san* | woman |
+| \**poʼi* | *poʼ* | child |
+| \**ʼeni* | *en* | mother |
+| \**tumu* | *tum* | head |
+| \**ʼawa* | *au* | mouth |
+| \**seke* | *seg* | hand |
+| \**tapo* | *tab* | foot |
+| \**ǁame* | *hlam* | the webbing of the hands; ten |
+| \**tahlusu* | *tahlus* | sea |
+| \**hlohlu* | *hlohl* | tide |
+| \**wahu* | *wah* | rise (of the tide) |
+| \**nehe* | *neh* | fall, ebb |
+| \**ǃoǃo* | *qoq* | spring tide |
+| \**ǀiku* | *tsig* | fish |
+| \**ǃaka* | *qag* | shark |
+| \**ʼolo* | *ol* | seabird |
+| \**hope* | *hob* | fresh water |
+| \**tsiki* | *tsig* | the small moon |
+| \**sika* | *sig* | fire |
+| \**tsuwaǃa* | *tsuwaq* | boat |
+| \**ǃuma* | *qum* | dive |
+| \**teyo* | *tei* | see |
+| \**pamu* | *pam* | eat |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 14.3 | about 66,000 | 30°N 106°E | a very wet mountain coast, humid forest with alpine meadow above, at about 1,500 m | Cold Coast. Dives in cold water and clicks under water without humming, since a hum wastes warmth and breath. Its tide words and its rising and falling prefixes (\**wa-*, \**ne-*) were taken by its neighbour, [[langfam-264n-0991e|Family 10's branch 10.11]], which used them to replace its own aspect prefixes. Six colour terms: blue and green split, and "brown" was made from \**hope* (fresh water) for the peat-brown streams. |
+| 14.4 | about 37,000 | 33°N 107°E | temperate rainforest on a wet coast | Cold Coast. Lost the trial, as diving parties shrank to pairs; *h* became *x* (a *ch* as in *loch*) before back vowels. |
+| 14.5 | about 31,000 | 29°N 145°E | tropical rainforest on an island coast | Outer Sea. *ts* became *s*; the direction prefixes are fixed to the island's single great swell, and "swellward" now also means "toward the old country". |
+| 14.6 | about 6,000 | 31°N 155°E | tropical rainforest, low coast | Outer Sea. *ts* became *s*, and *s* then became *h* at the start of a word. |
+| 14.7 | about 4,000 | 31°N 107°E | temperate rainforest at about 1,300 m on a wet mountain coast | Cold Coast. Closest to 14.3; the dental and lateral clicks merged. |
+| 14.8 | about 4,000 | 35°N 169°E | rainforest and coastal marsh | Outer Sea. Many words for marsh water and reeds; the sea colours were extended to the colours of marsh pools. |
+| 14.9 | about 1,450 | 43°N 142°E | broadleaf forest on a mild coast | Eastern, beside 14.2. Shares the change of the clicks to *q*, *ts*, *hl* and the tide tenses, but kept the final vowels. |
+| 14.10 | about 1,400 | 55°N 118°E | forest-steppe on a cold, dry coast | Northern. Has taken up herding. The clicks became *t*, *k* and *hl*; no underwater register, but the greeting still names the tide. |
+| 14.11 | about 1,000 | 7°S 160°E | tropical rainforest and mangrove | Mangrove. Uses the underwater register more than any other branch; dozens of words for mangrove roots and mud. The trial has become a paucal, "a few". |
+| 14.12 | about 950 | 8°S 156°E | tropical rainforest on a hot coast | Mangrove, with 14.11. Hums at five pitches under water but has only three vowels above it: *e* and *o* merged with *i* and *u*. |
+| 14.13 | about 220 | 33°N 144°E | coastal marsh | Outer Sea. A marsh people who dive in brackish lagoons; their word for "the deep" (\**ǃuyu*) now means a deep pool in the marsh. |
+| 14.14 | about 200 | 58°N 115°E | dry steppe on a cold coast | Northern, with 14.10. Farms rather than herds; the same click losses. |

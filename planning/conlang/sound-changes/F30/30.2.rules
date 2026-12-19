@@ -1,0 +1,13 @@
+# Branch 30.2 (coast and dry woodland around 43°N 141°E, beside Family 3).
+# Proto-30.2 about 3,600 years ago. Native words only: loans from Family 3 keep their human shape.
+T = ¹⁵ ⁵¹ ³⁵ ³¹ ²¹⁴ ¹⁴¹
+
+# 1. A word-initial glottal stop is lost: *ʔin⁵¹ > in⁵¹ (mother).
+ʔ -> 0 / #_
+# 2. Native q merges with k: *qe¹⁵ > ke¹⁵ (tree).
+q -> k
+# 3. ŋ becomes n at the start of a word: *ŋa³¹ > na³¹ (I).
+ŋ -> n / #_
+# 4. The two complex contours level out: arc ¹⁴¹ becomes high level ⁴⁴, dip ²¹⁴ low level ¹¹.
+¹⁴¹ -> ⁴⁴
+²¹⁴ -> ¹¹

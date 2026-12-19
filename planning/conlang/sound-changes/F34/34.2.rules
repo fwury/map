@@ -1,0 +1,14 @@
+# Branch 34.2 (warm, wet coastal forest far to the south, around 59°S 30°W).
+# Proto-34.2 about 2,400 years ago. Tones and implosives kept.
+I = i í
+
+# 1. Before i, t becomes c (ts), s becomes š and k becomes č: *síni > šíni (star).
+t -> c / _{I}
+s -> š / _{I}
+k -> č / _{I}
+# 2. Then a final e or o is raised to i or u, keeping its tone: *lóme > lómi (sea).
+#    The new final i came too late to soften a consonant before it: *tíke > číki (shell).
+e -> i / _#
+o -> u / _#
+é -> í / _#
+ó -> ú / _#

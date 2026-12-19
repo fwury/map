@@ -1,0 +1,19 @@
+# Branch 38.1 (the west coast of Selidō, around 29°S 136°W, beside Family 5).
+# Proto-38.1 about 2,600 years ago.
+V = i e a o
+VV = ii ee aa oo
+VL = ī ē ā ō
+
+# 0. Spelling: the proto's digraph gh (one sound, /ɣ/) is written ɣ while the rules run.
+gh -> ɣ
+# 1. z loses its voice and merges with s: *iza > isa (fish).
+z -> s
+Z -> S
+# 2. h is lost everywhere: *heba > eba (neap tide), *faha > faa.
+h -> 0
+# 3. ɣ weakens to h, refilling the gap: *ghazi > hasi (brother).
+ɣ -> h
+# 4. v becomes w: *vaga > waga (child).
+v -> w
+# 5. Two like vowels brought together by rule 2 merge into a long vowel: faa > fā (breath).
+{VV} -> {VL}

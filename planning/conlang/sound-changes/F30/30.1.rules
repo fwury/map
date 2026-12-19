@@ -1,0 +1,18 @@
+# Branch 30.1 (high taiga at about 1,400 m, the cliff monasteries).
+# Proto-30.1 about 4,500 years ago. Keeps all six tones and all three call-sounds.
+FV = i e
+BV = ɤ ɯ a
+T = ¹⁵ ⁵¹ ³⁵ ³¹ ²¹⁴ ¹⁴¹
+
+# 1. k becomes a palatal stop c before front vowels: *ke²¹⁴ > ce²¹⁴ (brother).
+k -> c / _{FV}
+# 2. ŋ becomes palatal ɲ at the start of a word before front vowels: *ŋin³⁵ > ɲin³⁵.
+ŋ -> ɲ / #_{FV}
+# 3. h becomes velar x before back vowels: *hɤ⁵¹ > xɤ⁵¹ (breath).
+h -> x / _{BV}
+# 4. A final n melts into the vowel before it, which becomes nasal: *ken⁵¹ > cẽ⁵¹ (see).
+in -> ĩ / _{T}
+en -> ẽ / _{T}
+an -> ã / _{T}
+ɤn -> ɤ̃ / _{T}
+ɯn -> ɯ̃ / _{T}

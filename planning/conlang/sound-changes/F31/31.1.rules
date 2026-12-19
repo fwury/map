@@ -1,0 +1,22 @@
+# Branch 31.1 (very dry cold desert and steppe far to the west, around 66°N 112°E).
+# Proto-31.1 about 4,300 years ago.
+V = a i u
+VL = ā ī ū
+R = m n l w y
+RG = m̓ n̓ l̓ w̓ y̓
+U = q x̌
+
+# 1. Next to a uvular, i is lowered to e and u to o (they were already said so): *qip > qep (son).
+i -> e / _{U}
+i -> e / {U}_
+u -> o / _{U}
+u -> o / {U}_
+# 2. The uvulars move forward and merge with the velars, so e and o now stand alone: qep > kep.
+q -> k
+x̌ -> x
+# 3. A vowel before a glottalized resonant is lengthened, and the resonant loses its catch:
+#    *tum̓ > tūm (person). At the start of a word the catch is simply lost: *l̓aq > lak.
+{V} -> {VL} / _{RG}
+{RG} -> {R}
+# 4. A final glottal stop is lost: *qiʔ > keʔ > ke (man).
+ʔ -> 0 / _#

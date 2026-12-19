@@ -296,3 +296,196 @@ Numbers are decimal: 1 \**aze*, 2 \**idi*, 3 \**roba*, 4 \**viga*, 5 \**dama*, 6
 - **Sub-branch 38.1.2** (about 200,000, on high islands around 7°S 155°E, far across the ocean) reached islands with glaciers on their peaks. It named ice "white stone", from \**hogo* and \**seli*.
 - **Branch 38.2** (about 1.2 million, around 31°S 75°W, on the coast of Bēsadō) lives among the southern branches of Family 2. It merged the paucal into the plural, keeping three numbers, and took many farming words from its neighbours.
 - **The sea register** survives in every branch. In 38.1 some sea words have replaced the land words even ashore: "the guest" is now the ordinary word for shark.
+
+## The branches
+
+The family began to spread about 3,100 years ago, and it has only two branches. They are about as far apart as two Polynesian languages, Tongan and Hawaiian, say: the same family on Earth's scale of age, carried in the same way by outrigger canoe. They share most of their basic vocabulary, about 85 % between the branch proto-languages and 65–75 % today, and the differences are mostly regular sound changes. Both kept the moon bearings, the four-number pronouns (in 38.1) and the sea register. Each was reshaped by the farmers it settled among: 38.1 by [[langfam-390s-1450w|Family 5]] on the west coast of Selidō, 38.2 by [[langfam-009s-1129w|Family 2]] on the coast of Bēsadō.
+
+**Subgrouping.** With two branches there is no higher grouping. 38.1 stayed closer to the homeland and spread south along the coast and, in one sub-branch, far across the ocean to the west; 38.2 crossed the ocean east to Bēsadō.
+
+```
+Proto-38 (about 3,100 years ago, around 8°S 138°W)
+├── 38.1                split about 2,800 years ago; Proto-38.1 about 2,600
+│   ├── 38.1.1          the Selidō coast, around 29°S 136°W
+│   └── 38.1.2          high islands around 7°S 155°E
+└── 38.2                split about 2,700; Proto-38.2 about 2,300
+```
+
+### Comparing the branches
+
+Branch forms are those of each branch's proto-language, derived from the family proto by the sound changes below. The proto's *gh* (/ɣ/) is kept as written.
+
+| Meaning | Proto | 38.1 | 38.2 |
+|---|---|---|---|
+| person | \**zalo* | *salo* | *dal* |
+| woman | \**noba* | *noba* | *noba* |
+| child | \**vaga* | *waga* | *baga* |
+| father | \**dobo* | *dobo* | *dobo* |
+| mother | \**mene* | *mene* | *men* |
+| brother | \**ghazi* | *hasi* | *gadi* |
+| head | \**gove* | *gowe* | *gobe* |
+| eye | \**mazi* | *masi* | *madi* |
+| hand | \**bena* | *bena* | *bena* |
+| foot | \**gade* | *gade* | *gade* |
+| bone | \**hevi* | *ewi* | *hebi* |
+| breath | \**faha* | *fā* | *faha* |
+| sea | \**lodo* | *lodo* | *lodo* |
+| reef | \**zahi* | *sai* | *dahi* |
+| fish | \**iza* | *isa* | *ida* |
+| shark | \**roza* | *rosa* | *roda* |
+| outrigger canoe | \**safo* | *safo* | *safo* |
+| island | \**ade* | *ade* | *ade* |
+| forest | \**viri* | *wiri* | *biri* (now *gal gal*) |
+| tree | \**gale* | *gale* | *gal* |
+| dog | \**hiva* | *iwa* | *hiba* |
+| house | \**dazo* | *daso* | *dado* |
+| fire | \**azi* | *asi* | *adi* |
+| the great moon | \**Bavi* | *Bawi* | *Babi* |
+| night | \**doghe* | *dohe* | *doge* |
+| see | \**dari* | *dari* | *dari* |
+| eat | \**hino* | *ino* | *hin* |
+| red | \**zemi* | *semi* | *demi* |
+
+**Main sound correspondences.**
+
+| Proto | 38.1 | 38.2 |
+|---|---|---|
+| \**z* | *s* | *d* |
+| \**v* | *w* | *b* |
+| \**gh* | *h* | *g* |
+| \**h* | lost | *h* |
+| \**s* | *s* | *h* between vowels |
+| final \**e*, \**o* after *l r n m* | kept | lost |
+| like vowels brought together | one long vowel | (does not arise) |
+
+### Branch 38.1
+
+*About 3.4 million speakers today · centred around 29°S 136°W, on the west coast of Selidō, with a sub-branch of about 200,000 on high islands around 7°S 155°E · tropical rainforest, savanna and dry forest · Proto-38.1 spoken about 2,600 years ago · rain-fed farming, fishing, some goats and cattle.*
+
+38.1 followed the west coast of Selidō south, beside the farmers of Family 5 (sub-branch 5.1.4, on the dry west coast around 28°S 135°W). It borrowed their words for grain, ploughs and fields, and with them *p*, *t* and *k* came back into the language, in loans only. Family 5 in turn took its boat words from 38.1: *safo* (boat), *lena* (sail) and *isa* (sea fish), the last showing 38.1's own change of *z* to *s*.
+
+**Sound changes.**
+1. *z* lost its voice and merged with *s*: \**iza* > *isa* (fish), \**zalo* > *salo* (person).
+2. *h* was lost everywhere: \**heba* > *eba* (neap tide), \**hiva* > *iwa* (dog).
+3. Then *gh* weakened to *h*, refilling the gap: \**ghazi* > *hasi* (brother), \**doghe* > *dohe* (night).
+4. *v* became *w*: \**vaga* > *waga* (child), \**Bavi* > *Bawi* (the great moon).
+5. Two like vowels brought together by rule 2 merged into one long vowel: \**faha* > *faa* > *fā* (breath), \**lehe* > *lē* (sing).
+
+Rule 2 made some homophones: \**hidi* (know) and \**idi* (two) are both *idi*, told apart by context.
+
+**Grammar.**
+- **Two kinds of possession.** The proto joined a possessor with \**e*. 38.1 kept *e* for things one owns and can give away (a canoe, a garden, a pig), and began to use the place word *i* (at) for things one cannot: kin, body parts, one's name and one's luck. *Safo e hasi* is "the brother's canoe", but *gowe i hasi* "the brother's head", literally "the head at the brother". Polynesian languages have a similar two-way split.
+- **Four numbers kept.** The paucal, the crew-sized "we few", is as alive as in the proto, and is still used for a canoe's crew and now also for a plough team.
+- **The moon bearings still work.** South of the moons' paths, the moons still ride on the north side, so *horo* (moon-side) still means north, as the proto's *In the daughters* records. On the far islands of 38.1.2, nearer the equator, the moons sometimes pass overhead, and *horo* has become a fixed word for north.
+
+| Proto-38.1 | Gloss | Translation |
+|---|---|---|
+| *Bi-fa-dari saba wi waga.* | COMPL-3-see shark(guest) SUBJ child | The child saw the shark. |
+| *Lo-he-do-lawe.* | FUT-1-MOONRISE-sail | I will sail east. |
+
+**New words.**
+- From Family 5, as the proto's *In the daughters* records, with *p*, *t* and *k* kept and a vowel added after every consonant: *torele* (field), from Proto-5.1 *torlẽ*; *simele* (grain), from *simel*; *sare* (plough), from *sârẽ*; *lote* (bread), from *loth*; *kerete* (quern, millstone), from *creth* (stone); *peleti* (flour), from *peyleth* (white); *tisili* (goat), from *tisil*.
+- From the sea register: *saba*, "the guest", once used only beyond the reef, is now the ordinary word for shark even ashore, and the old *rosa* (from \**roza*) is heard only in curses.
+- In 38.1.2, on high islands with glaciers on their peaks: *ogo seli* (ice), "white stone", from \**hogo* and \**seli*.
+
+**Speech and use.**
+- **The sea register** survives in full, and some of its words have come ashore (see above). A farmer ploughing within sight of the sea uses the land words; one ploughing out of sight of it may use either.
+- **Lent sea words.** The farmers of [[langfam-359s-1416w|Family 44]] on the coasts around 30°S (branches 44.5 and 44.6) took sea words from 38.1 speakers, turning their *b*, *d* and *g* into *v*, *ð* and *gh*.
+- **Address by generation** is as in the proto. Family 5 farmers who marry into 38.1 villages are addressed as "brother" or "sister" by their whole generation, which Family 5 speakers find warm and a little overwhelming.
+
+**Words.**
+
+| Proto-Family 38 | Proto-38.1 | Meaning |
+|---|---|---|
+| \**zalo* | *salo* | person |
+| \**ghivo* | *hiwo* | man |
+| \**noba* | *noba* | woman |
+| \**vaga* | *waga* | child |
+| \**ghazi* | *hasi* | brother |
+| \**rozo* | *roso* | grandparent |
+| \**hile* | *ile* | grandchild |
+| \**gove* | *gowe* | head |
+| \**mazi* | *masi* | eye |
+| \**voha* | *woa* | mouth |
+| \**hevi* | *ewi* | bone |
+| \**faha* | *fā* | breath |
+| \**lodo* | *lodo* | sea |
+| \**zahi* | *sai* | reef |
+| \**ghoba* | *hoba* | spring tide |
+| \**heba* | *eba* | neap tide |
+| \**zove* | *sowe* | rain |
+| \**iza* | *isa* | fish |
+| \**roza* | *rosa* | shark |
+| \**ade* | *ade* | island |
+| \**hogo* | *ogo* | stone |
+| \**hiva* | *iwa* | dog |
+| \**doghe* | *dohe* | night |
+| \**dagho* | *daho* | rise; moonrise |
+| \**hidi* | *idi* | know |
+| \**veze* | *wese* | say, talk |
+
+### Branch 38.2
+
+*About 1.2 million speakers today · centred around 31°S 75°W, on the coast of Bēsadō · tropical rainforest and dry forest, with thorn scrub inland · Proto-38.2 spoken about 2,300 years ago · rain-fed farming, with some fishing.*
+
+38.2's ancestors crossed the ocean east to Bēsadō and settled a coast held by farmers. The proto's *In the daughters* places them among the southern branches of Family 2, whose speakers are many in its villages, and 38.2 took from them many farming words and, in time, much of their grammar. It is the less seafaring of the two branches: three-quarters of its speakers now farm.
+
+**Sound changes.**
+1. The voiced fricatives hardened into stops and merged with them: *v* > *b*, *z* > *d*, *gh* > *g*: \**vaga* > *baga* (child), \**zalo* > *dalo*, \**ghazi* > *gadi* (brother). The language now has no voiced fricatives at all.
+2. *s* between vowels weakened to *h*: \**vasi* > *bahi* (sand), \**dose* > *dohe* (plant).
+3. A final *e* or *o* was lost after *l*, *r*, *n* or *m*: *dalo* > *dal* (person), \**mene* > *men* (mother), \**voro* > *bor* (pig). For the first time, words could end in a consonant.
+
+Rule 1 made several pairs of words sound alike. "Forest" (\**viri*) fell together with "star" (\**biri*), and "forest" is now *gal gal*, "trees and trees"; "red" (\**zemi*) fell together with "land" (\**demi*); "octopus" (\**gholi*) with "catch" (\**goli*). The subject marker \**vi* became *bi*, the same as the completed prefix *bi-*.
+
+**Grammar.**
+- **Three numbers.** As the proto's *In the daughters* records, the paucal merged into the plural. The prefix *le-* is lost, and *ra-* now covers any group larger than two. With farming, the canoe's crew stopped being the unit of village life.
+- **Subject first, and an object marker.** 38.2 speakers, many of them bilingual, put the subject first, as their Family 2 neighbours do, keeping its marker *bi* in front of it. They also borrowed the Southern Family 2 object marker *ma*. The order is now subject–verb–object: *bi* + subject + verb + *ma* + object. The verb-first order survives in commands and in the sea register.
+- The bearing prefixes and the moon bearings are kept, though on this long north–south coast "moonrise" and "moonset" are used chiefly as "inland" and "seaward".
+
+| Proto-38.2 | Gloss | Translation |
+|---|---|---|
+| *Bi baga bi-fa-dari ma roda.* | SUBJ child COMPL-3-see OBJ shark | The child saw the shark. |
+| *Lo-ge-do-labe ra-ge.* | FUT-1-MOONRISE-sail PL-1 | We will sail east (inland, upriver). |
+
+**New words.**
+- From Family 2, in the shapes of its southern branches (cited here from Proto-2.4), with a final *t* heard as *d* and given a vowel, as 38.2 has no voiceless stops: *nama* (grain), from *nama*; *gabada* (field), from *gaba-t*; *dene* (beans), from *dɛnɛ-l*; *safoda* (granary), from *safu-t*; *yeme* (hoe), from *jɛme-t*. The proto's older loans from Family 2, *goda* (yam) and *gogo* (chicken), are kept.
+- Dry-country words from old roots: *gal gal ladi*, "seven-tree forest", for the open thorn scrub, a joke name that stuck.
+
+**Speech and use.**
+- **The sea register** is kept by the fishing villages, but farmers know only a few of its words, and some use them ashore as polite avoidances: a pig is "the digger", *gara gara*, in front of guests.
+- **Address by generation** has spread to the Family 2 speakers in mixed villages, who call 38.2 elders "father" and "mother".
+- **Moon calendars.** The fishing calendar of spring and neap tides (*goba*, *heba*) became the farming calendar too, and planting is done on the neap tide, when "the sea is quiet and the earth listens".
+
+**Words.**
+
+| Proto-Family 38 | Proto-38.2 | Meaning |
+|---|---|---|
+| \**zalo* | *dal* | person |
+| \**ghivo* | *gibo* | man |
+| \**noba* | *noba* | woman |
+| \**vaga* | *baga* | child |
+| \**mene* | *men* | mother |
+| \**ghazi* | *gadi* | brother |
+| \**zaba* | *daba* | guest |
+| \**gove* | *gobe* | head |
+| \**mazi* | *madi* | eye |
+| \**voha* | *boha* | mouth |
+| \**bena* | *bena* | hand |
+| \**boze* | *bode* | heart |
+| \**lodo* | *lodo* | sea |
+| \**vasi* | *bahi* | sand |
+| \**limo* | *lim* | tide |
+| \**ghoba* | *goba* | spring tide |
+| \**zove* | *dobe* | rain |
+| \**iza* | *ida* | fish |
+| \**roza* | *roda* | shark |
+| \**bono* | *bon* | turtle |
+| \**gale* | *gal* | tree |
+| \**voro* | *bor* | pig |
+| \**hiva* | *hiba* | dog |
+| \**zene* | *den* | village |
+| \**mezo* | *medo* | die |
+
+### Smaller branches
+
+Family 38 has no branches beyond these two. Its one far-flung offshoot, sub-branch 38.1.2 on high islands around 7°S 155°E (about 200,000 speakers), is part of 38.1 and is described there.

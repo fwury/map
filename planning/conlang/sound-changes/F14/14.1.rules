@@ -1,0 +1,17 @@
+# Branch 14.1 (the homeland coast and the Nahkhē sea roads to the south and east).
+# Proto-14.1 about 3,600 years ago. Conservative in grammar; keeps the clicks.
+V = a e i o u
+VV = aa ee ii oo uu
+VL = ā ē ī ō ū
+
+# 1. A word-initial glottal stop becomes the sharp click: *ʼawa > ǃawa (mouth).
+ʼ -> ǃ / #_
+# 2. h and the glottal stop are lost between vowels: *nehe > nee, *poʼi > poi.
+h -> 0 / {V}_{V}
+ʼ -> 0 / {V}_{V}
+# 3. Two like vowels left side by side merge into one long vowel: nee > nē.
+{VV} -> {VL}
+# 4. l becomes a tapped r between vowels: *yolo > yoro (swell).
+l -> r / {V}_{V}
+# 5. p softens to f between vowels: *tapo > tafo (foot).
+p -> f / {V}_{V}

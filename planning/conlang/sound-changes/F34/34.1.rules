@@ -1,0 +1,12 @@
+# Branch 34.1 (equatorial coasts around 1°S 21°W, and a second half around 12°N 30°E).
+# Proto-34.1 about 2,500 years ago. Tones kept (high and low).
+V = a e i o u á é í ó ú
+
+# 1. k becomes a glottal stop: *kawo > ʔawo (fish).
+k -> ʔ
+# 2. t then moves into the empty slot and becomes k, a chain shift: *taló > kaló (foot).
+t -> k
+# 3. Between vowels the implosive ɗ becomes a tapped r: *ɗúɗu > ɗúru (shark).
+ɗ -> r / {V}_{V}
+# 4. Between vowels the implosive ɓ becomes w: *kíɓo > ʔíwo (stone).
+ɓ -> w / {V}_{V}
