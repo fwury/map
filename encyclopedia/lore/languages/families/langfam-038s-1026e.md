@@ -571,5 +571,28 @@ Inside a word, before a suffix, the old consonants are still heard: *teŋdá* "t
 | 25.7 | 230,000 | 2°S 88°E | rainforest at 1,040 m; foraging | Floor West group: glottalised sonorants became implosives, as in 25.3, but it has no tones and keeps its final consonants. |
 | 25.8 | 190,000 | 7°N 113°E | savanna; rain-fed farming | North-east group. Took long vowels and a slow tempo from the Gulikhē, as the daughters list notes; its warning register is spoken drawn-out instead of fast. |
 | 25.9 | 110,000 | 12°S 89°E | highland rainforest at 1,260 m; foraging | Highland West group, and the only branch that keeps the glottalised sonorants as the proto-language had them. |
-| 25.10 | 14,000 | 13°N 111°E | coastal rainforest; foraging and fishing | North-east group: the glottal catch was lost. It lent Family 10's branch 10.9 the three ground classifiers and many basic words, among them the words for father, water, stone, fire and sun (Proto-25 \**paŋ*, \**buŋ*, \**kep*, \**kur*, \**rot*). |
+| 25.10 | 14,000 | 13°N 111°E | coastal rainforest; foraging and fishing | North-east group: the glottal catch was lost. It lent Family 10's branch 10.9 the three ground classifiers and many basic words, among them the words for father, mother, hand, water, stone, fire and sun (Proto-25 \**paŋ*, \**nem*, \**bis*, \**buŋ*, \**kep*, \**kur*, \**rot*). |
 | 25.11 | 9,000 | 7°S 89°E | thornscrub; herding | Highland West group. Extended the ground classifiers to pasture and to herds, as the daughters list notes: an animal that has grazed blighted ground takes the blighted classifier. |
+
+### Loans and influence on other families
+
+The ground classifiers are the family's best-travelled words: farmers on every side took the words for safe and blighted ground, and often the habit of sorting land with them. The table gathers what other families' articles say they took from Family 25.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-046n-1135e|Family 9]], proto | barren ground, dead land | \**'nok* | \**ʼano* | The glottalised *n* split into a glottal stop and a vowel |
+| [[langfam-007s-0980e|Family 21]], proto | a safe patch of floor | \**dap* | \**ɗàpa* | Later 21.1 *dàpa* "field", 21.6 *ɗàp* |
+| [[langfam-007s-0980e|Family 21]], 21.5 | safe ground; blighted ground | 25.3 *dá*, *ɗó* (\**dap*, \**'nok*) | *dá*, *ɗó* | After 25.3's tonogenesis; in return for the layer words |
+| [[langfam-007s-0980e|Family 21]], 21.6 | words for tubers and fences | 25.6 | (not listed) | From the floor-farmers under 21.6 |
+| [[langfam-392s-0811e|Family 6]], 6.3 | blighted ground | 25.1 *nók* (\**'nok*) | *nókù* | With the verb-final order |
+| [[langfam-366s-1352e|Family 12]], 12.2 | blighted ground; bright, over-fertile ground | 25.2 *no̰k*, *hín* | *nók*, *hín* | The creak heard as an accent; used as plain nouns |
+| [[langfam-406s-1216e|Family 4]], 4.6 | blighted ground | Highland West \**'nok* (25.9, 25.11 area) | *noko* | The glottal catch lost, an echo vowel added |
+| [[langfam-317s-1021e|Family 41]], 41.2 | blighted ground; garden field | \**'nok*, \**rak* | *nok*, *rak* | *Rak* replaced inherited *kàm* |
+| [[langfam-264n-0991e|Family 10]], 10.9 | the three ground classifiers | 25.10 (\**dap*, \**'nok*, \**hin*) | *tap*, *nok*, *hin* | After the North-east loss of the glottal catch |
+| [[langfam-264n-0991e|Family 10]], 10.9 | father, mother, hand, water, stone, fire, sun | 25.10 (\**paŋ*, \**nem*, \**bis*, \**buŋ*, \**kep*, \**kur*, \**rot*) | *pang*, *niem*, *pih*, *pung*, *kep*, *kur*, *rot* | Voiced stops heard as voiceless; 10.9 lost basic words wholesale |
+
+Features shared with neighbours:
+- **Verb last.** 6.3 of [[langfam-392s-0811e|Family 6]], 10.9 of [[langfam-264n-0991e|Family 10]], 21.6 of [[langfam-007s-0980e|Family 21]] and 41.2 of [[langfam-317s-1021e|Family 41]] all moved the verb to the end beside speakers of this family.
+- **Safe and blighted.** 41.2 remade its noun classes as safe against barren, and 10.9 took the classifiers whole.
+- **Ergative alignment** grew side by side in 25.2 and 12.2 of [[langfam-366s-1352e|Family 12]].
+- **Marking by layer.** 25.3 marks its place words for canopy layer, and 21.5 took the habit of marking nouns back.

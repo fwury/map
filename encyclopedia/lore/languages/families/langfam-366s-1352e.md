@@ -318,7 +318,7 @@ The vocabulary is that of hoe farmers in wet, steep upland forest. It has many w
 **Colours.** Five basic terms: \**ṣér* (white), \**kə̀m* (black, and also blue: "night-coloured"), \**ṭə́y* (red), \**ḷâṇ* (yellow) and \**lǔw* (green). Unusually, green has its own term while blue is still counted as dark. The forest farmers named the greens of leaf and young crop long before they had any need to name the sky.
 
 **Loans.**
-- **From the Dalkhē:** \**líwə̂ŋ* (the sea of cloud below the summits) and \**pírí* (a long call whistled across a valley). The Dalkhē language is built to be whistled, and the borrowed words keep its high tones.
+- **From the Dalkhē of Family 84:** \**líwə̂ŋ* (the sea of cloud below the summits) and \**pírí* (a long call whistled across a valley). The Dalkhē language is built to be whistled, and the borrowed words keep its high tones.
 - **From the Hittup:** \**ḍôr* (a Hittup) from Hittup \**dooru*, and \**mûr* (cattle) from \**muuru*. The farmers heard the Hittup's long vowels as falling tones. The exchange ran both ways: the Hittup took \**bə́ṇ* (grain), \**ṣə̂p* (bean) and \**ḍîp* (field) as \**boon*, \**seebe* and \**diibo*.
 
 ### In the daughters
@@ -922,3 +922,24 @@ A dagger (†) marks a word that replaced the inherited one; its source is given
 | 12.9 | 510,000 | 32°S 124°E | boreal forest at about 1,760 m, very cold and dry; farming | Southern, and the coldest branch. The falling and rising tones became a final *h* and a final glottal stop, leaving two level tones; anything under snow is spoken of in the unborn tense until spring. |
 | 12.10 | 87,000 | 15°S 169°W | rainforest on an ocean island, all coastal; farming | Eastern Sea, the sister of 12.7, carried across the ocean about 2,500 years ago. The most changed branch: it lost the retroflexes, kept two tones, and kept nominal tense only for people. It took many words from the island families 53 and 81. |
 | 12.11 | 692 | 34°S 144°E | temperate broadleaf forest on the coast; farming | Southern, and the only Southern branch on the sea. Its downslope case became a "seaward" case. It keeps all four tones, but most speakers are old and the young speak 12.1. |
+
+### Loans and influence on other families
+
+Grain, beans, hoes and houses went from these farmers to the herders around them, the Hittup first and Family 4 later. The table gathers what other families' articles say they took from Family 12.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-146s-1321e|Family 23]], proto | grain; bean; tilled field | \**bə́ṇ*, \**ṣə̂p*, \**ḍîp* | \**boon*, \**seebe*, \**diibo* | Before 6,300 years ago; high and falling tones heard as long vowels, retroflexes dropped. 23.3 still has *bõ*, *jiibo* |
+| [[langfam-146s-1321e|Family 23]], 23.1 | fence, field boundary; reaping season | \**pə̂n*; \**kə̀r* (reap) | *bóon*; *gèra* | From the northern branches next door, heard with their tones; the Hittup have no *p* or *k* |
+| [[langfam-406s-1216e|Family 4]], proto | millet, grain; bean; hoe; tilled field | pre-12.1 \**bə́ṇ*, \**ṣə̂p*, \**cîṭ*, \**ḍîp* | \**ban*, \**shap*, \**chit*, \**dip* | About 4,200 years ago, before 12.1 raised *ə* to *ɨ* and fronted *c* to *ts* |
+| [[langfam-406s-1216e|Family 4]], 4.3 | god; house; tuber; gourd; honey; water | early 12.2 and 12.6 \**ḍôy*, \**tôl*, \**kôḷ*, \**ḷúk*, \**pə̂y*, \**dâk* | *tôy*, *tôl*, *kôl*, *lúk*, *pə̂y*, *tâk* | About 3,200 years ago, with their tones; *tâk* replaced inherited *wal* |
+| [[langfam-406s-1216e|Family 4]], 4.3 | the "dead" nominal tense | \**-ḍə̀w* | *-tə̀w* | Used of dead kin; Family 12's lingering ghosts were not taken |
+| [[langfam-406s-1216e|Family 4]], 4.5 | house; grave; terraced slope | 12.1 *tôl*, *kǘl*, *kɨ̂ṇ* (\**tôl*, \**kúl*, \**kə̂ṇ*) | *tol*, *kul*, *ken* | After 4.5's palatalization, so *ken* did not become *chen* |
+| [[langfam-038s-1026e|Family 25]], 25.2 | field | 12.2 *ǰíp* (\**ḍîp*) | *čip* | 12.2 took *nók* and *hín* from 25.2 in return |
+| [[langfam-262s-1261e|Family 47]], 47.1 | terrace | \**kə̂ṇ* (12.4 *kə̂ŋ*) | *kéne* | From farmers in the valleys below |
+| [[langfam-262s-1261e|Family 47]], 47.4 | many farming words | 12.4 | (not listed) | 12.4 makes up most of 47.4's border |
+
+Features shared with neighbours:
+- **Case endings and register tone.** 4.3 of [[langfam-406s-1216e|Family 4]] fused its postpositions into case endings on Family 12's model, made its hushing sounds retroflex, and split its tones by register as 12.6 did next door.
+- **Ergative alignment** grew side by side in 12.2 and 25.2 of [[langfam-038s-1026e|Family 25]], by different paths.
+- **Three vowels.** 12.5 and 47.2 of [[langfam-262s-1261e|Family 47]] both cut their vowels to three, probably helped by the whistle.

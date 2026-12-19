@@ -472,7 +472,7 @@ The branch never left the homeland. It kept the full metre and the relay evident
 1. **A long-vowel chain shift**, like the English Great Vowel Shift: \**uu* > *au*, \**ii* > *ai*, then \**oo* > *uu* and \**ee* > *ii*. So \**muuru* > *maure* (cattle), \**diin* > *dain* (heart), \**hmool* > *hmuul* (lineage), \**weer* > *wiir* (see).
 2. **Breathy stops became voiced fricatives**: \**bh, dh, gh* > *v, ð, ɣ* (*ð* as in English *this*, *ɣ* a soft voiced *g*): \**dheema* > *ðiima* (hand), \**ghaal* > *ɣaal* (sun).
 
-The voiceless nasals *hm* and *hn* stay, and 23.2 hears Family 4's *lh* as *hl*, a voiceless *l* that fits beside them, and its *sh* as *s*. The loans 4.2 took from 23.2, *ngura*, *mul* and *dero* (from \**ngoora*, \**hmool*, \**dheero*), are older than change 1 and 2.
+The voiceless nasals *hm* and *hn* stay, and 23.2 hears Family 4's *lh* as *hl*, a voiceless *l* that fits beside them, and its *sh* as *s*. The loans 4.2 took from 23.2, *ngura*, *mul* and *dere* (from \**ngoora*, \**hmool*, \**dheero*, Southern \**dheere*), are older than change 1 and 2.
 
 **Grammar.**
 - **Speaker and hearer share a rank.** In Family 4 all speaking people are one rank. Bilingual 23.2 speakers came to treat speaker and hearer the same way, and the old Hittup modesty is gone: "I saw you" and "you saw me" are both direct, with the doer's prefix first: *Gaa-ye-wiir-de* (I saw you), *Yee-ga-wiir-de* (you saw me).
@@ -583,3 +583,25 @@ Branch 4.4 of [[langfam-406s-1216e|Family 4]] took *kurturu* and *kalkar* from 2
 | 23.9 | about 10,000 | 41°S 139°E | cold forest-steppe; farming | Southern group. The only Hittup who farm without herds; the herd rank prefix *bu-* now marks crops. |
 | 23.10 | about 2,600 | 4°S 121°E | wet savanna; farming | Core group, close to 23.8. Has three tones, adding a falling tone where a final *g* was lost. |
 | 23.11 | about 300 | 2°S 122°E | equatorial savanna | Core group. The last few hundred speakers; most also speak the farmers' language, and the relay evidential survives only in greetings. |
+
+### Loans and influence on other families
+
+The Hittup system of ranks, their hoof count and their courier words spread to the herders and farmers around them. The table gathers what other families' articles say they took from Family 23 or its ancestors.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-366s-1352e|Family 12]], proto | a Hittup; cattle | pre-Proto-23 \**dooru*, \**muuru* | \**ḍôr*, \**mûr* | About 8,000 years ago, before the family began to spread; long vowels heard as falling tones |
+| [[langfam-406s-1216e|Family 4]], proto | the inverse prefix and the ranking of beings | \**gwi-* (from \**gwiir*) | \**gwi-* | About 4,200 years ago, from Northern Hittup whose forms were still those of the proto. Family 4 added the gods to the ranks |
+| [[langfam-406s-1216e|Family 4]], proto | the animal numerals two, three, four, sixteen | \**bel*, \**naar*, \**gwoon*, \**yuuror* | \**bel*, \**nar*, \**gwun*, \**yurur* | Long vowels shortened, *oo* > *u*; "one" is native |
+| [[langfam-406s-1216e|Family 4]], proto | three coat terms | \**gwiid*, \**ngeeri*, \**hmuuli* | \**gwit*, \**ngeri*, \**muli* | Final *d* > *t*, voiceless nasal made plain |
+| [[langfam-406s-1216e|Family 4]], proto | road; courier's news; a Hittup | \**yool*, \**dheer*, \**dooru* | \**yul*, \**der*, \**doru* | Breathy stops made plain |
+| [[langfam-406s-1216e|Family 4]], 4.2 | forest; herd-lineage; courier | 23.2 \**ngoora*, \**hmool*, \**dheere* (\**dheero*) | *ngura*, *mul*, *dere* | Before 23.2's chain shift and its fricatives (changes 1 and 2), after the shared Southern *o* > *e* |
+| [[langfam-406s-1216e|Family 4]], 4.2 | the relay count | \**-dhe-dhe* (relay of relays) | *-der-der*, built with *der* and the animal numerals | 23.2 took the trace evidential in return |
+| [[langfam-406s-1216e|Family 4]], 4.4 | the Dōhak; gold | 23.3 *goordooru*, *gaalgaar* | *kurturu*, *kalkar* | 23.3's own changes did not touch these words; voiced stops heard as voiceless |
+| [[langfam-366s-1352e|Family 12]], 12.1 | courier road | 23.2 *yuul* (\**yool*) | *yûl* | Along 12.1's southern edge, which also borders Family 90 |
+| [[langfam-262s-1261e|Family 47]], 47.1 | cattle; a Hittup | 23.2 *maure*, *duure* | *máure*, *dúre* | After 23.2's chain shift; 47.1 has no vowel length |
+
+Features shared with neighbours:
+- **The hearer outranks the speaker.** 4.4 of [[langfam-406s-1216e|Family 4]] took this from 23.3, and both explain it as modesty.
+- **Herds counted in fours and sixteens** spread to Family 4 with the numerals and became the count of the cattle market.
+- **Silent trade at the mounds**, with grain laid at the edge and metal taken later, is followed by 4.4 as by 23.3.

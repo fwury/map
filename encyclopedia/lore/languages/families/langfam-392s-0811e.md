@@ -603,3 +603,22 @@ The eastern branch lives beside [[langfam-317s-1021e|Family 41]], whose speakers
 | 6.7 | 13,000 | 49°S 108°E | cold, dry conifer coast | Southern group. Turned the four demonstratives into a set of distances along the shore, and has the family's only words for sea ice. |
 | 6.8 | 2,000 | 52°S 97°E | conifer coast | Southern group. Keeps the strict CV syllable and the pitch accent, and is the most conservative in sound. |
 | 6.9 | 1,800 | 54°S 57°E | ice coast; fishing | Western group, the last outpost of 6.2's ancestors. Lost final nasal vowels as 6.2 did, and now makes plurals by lengthening the last vowel. Its ice is "hard sea", made independently of the southern branches. |
+
+### Loans and influence on other families
+
+As the farmers spread, their crop and household words went to herders, foragers and other farmers around them. The table gathers what other families' articles say they took from Family 6.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-317s-1021e|Family 41]], proto | grain; digging stick | \**bę́ra*, \**kísu* | \**benrà*, \**kisù* | Early trade in seed; the accent heard as a high tone, the nasal vowel as vowel + *n* |
+| [[langfam-406s-1216e|Family 4]], 4.1 | oil-tree | \**wą́ra* (6.1 *wą́ra*) | *wara* | About 3,300 years ago, from the 6.1 side; the nasal vowel not kept |
+| [[langfam-406s-1216e|Family 4]], 4.8 | "stone water", ice (a calque) | southern \**kwépa bę́to* | *tek-walx* | From the southern branches (6.5, 6.7, 6.8) on the cold coast |
+| [[langfam-038s-1026e|Family 25]], 25.1 | grain; granary | early 6.3 \**bę́ra*, \**kúpa* | *béra*, *kúpa* | Before 6.3's *p* > *f* and nasal harmony (6.3 now *bę́ną̀*, *kúfà*) |
+| [[langfam-068s-0917e|Family 32]], 32.2 | grain; field; digging stick; goat; tree; fire | \**bę́ra*, \**bóna*, \**kísu*, \**mę́ke*, \**tą́ki*, \**dę́ka* | *bẽra*, *bona*, *kisu*, *mẽke*, *tãki*, *dẽka* | Forms close to the proto: taken before 6.1's fricatives and 6.3's nasal harmony |
+| [[langfam-127s-0792e|Family 48]], 48.2 | grain; clay pot; reap | 6.3 *bę́ną̀*, *tę́nį̀*, *kpásì* (\**bę́ra*, \**tę́ri*, \**kwási*) | *bẽnã*, *tẽnĩ*, *kʷasi* | After 6.3's nasal harmony; *kp* heard as *kʷ*. 6.3 took *ų́*, *į́hą̀* and *mą́hį̀* in return |
+
+Features shared with neighbours:
+- **Active–stative alignment, nasal vowels and verb before object** in 32.2 of [[langfam-068s-0917e|Family 32]] came from bilingual speakers of Family 6.
+- **Fixed-shape endings.** 48.2 of [[langfam-127s-0792e|Family 48]] stopped its harmony at the morpheme's edge, so each ending has one shape, as in Family 6.
+- **\**p* > *f*** is shared by 6.3 and 48.2, an areal change; 6.3's nasal harmony and its regard for dreams came the other way, from Family 48 speakers who shifted to 6.3.
+- **The god-marking prefix *ī-*** of 6.4 and the inverse that 4.1 of [[langfam-406s-1216e|Family 4]] keeps for the gods probably grew together.

@@ -406,7 +406,7 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | die | \**purq* | *puro'* | *purx* | *púr* | *fur* | *puru* | *p'ur* | *puur* | *pur'* |
 | hoofprint, track | \**ilhq* | *'ise'* | *isx* | *il* | *ilh* | *ili* | *ilh'* | *iilh* | *i'* |
 
-† Replaced in everyday speech: 4.1 *nim* (water, from Family 41); 4.3 *tâk* (water, from Family 12); 4.6 *hewa* (fire, from the Gulikhē).
+† Replaced in everyday speech: 4.1 *nim* (water, from Family 41); 4.3 *tâk* (water, from Family 12); 4.6 *hewa* (fire, from the Upland-west Gulikhē of 9.9).
 
 The main regular correspondences:
 
@@ -585,7 +585,7 @@ Then, in 4.2 alone:
 | *P'u-qan-tseng-ang.* | DEAD-1.AUG-see-HAB | The dead watch over us. |
 | *P'u-qa-gwi-qam-ek.* | DEAD-1-INV-hear-PFV | I heard the dead one. |
 
-**New words.** From the Hittup: *ngura* (\**ngoora*, forest, thicket, a place to avoid), which in 4.2's taiga became the word for the forest itself, and has kept its menace; *mul* (\**hmool*, herd-lineage), used for a farming lineage with its dead; *dero* (\**dheero*, courier). Grain farming on cold ground uses the old loan *ban* (grain), now meaning a hardy barley-like grain. Clearing forest is "turning *ngura* into *dip*" (tilled field).
+**New words.** From the Hittup: *ngura* (\**ngoora*, forest, thicket, a place to avoid), which in 4.2's taiga became the word for the forest itself, and has kept its menace; *mul* (\**hmool*, herd-lineage), used for a farming lineage with its dead; *dere* (Southern \**dheere*, from \**dheero*, courier). Grain farming on cold ground uses the old loan *ban* (grain), now meaning a hardy barley-like grain. Clearing forest is "turning *ngura* into *dip*" (tilled field).
 
 **Speech and use.**
 - **Relay etiquette.** As among the Hittup, news without its count is suspect. A speaker who drops the count has claimed to have seen it, and news marked *-der-der* cannot be sworn to before the elders.
@@ -923,3 +923,27 @@ Branch 4.6 went furthest north-west, among the resettlers of [[langfam-038s-1026
 |---|---|---|---|---|
 | 4.9 | about 3,400 | 37°S 145°E | coastal temperate steppe; rain-fed farming | Eastern group, sister of 4.5, sharing its long vowels (*waal*, water). As a farming people with no herds, it uses the animal numerals to count sheaves of grain. |
 | 4.10 | about 1,100 | 21°S 136°E | alpine meadow at about 3,400 m; herding | Highland group, sister of 4.7. The last wholly herding group: it still counts animals in fours and sixteens, up to *yurur yurur* (256), and uses whistling only for herd calls. |
+
+### Loans and influence on other families
+
+The herders lent cattle and dairy words to most of the farmers they met, and their trace evidential to two neighbours. The table gathers what other families' articles say they took from Family 4.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-392s-0811e|Family 6]], Southeastern group (6.1 and its sisters) | cattle | early Western \**qurt* | \**kúru*, 6.1 *kúro* | About 3,800–3,900 years ago, before *q* became a glottal stop in 4.1; the cluster broken up to fit the CV syllable |
+| [[langfam-392s-0811e|Family 6]], 6.1 | calf; milk | \**tsupt*; \**nuqs* | Proto-6.1 \**tsúpu*, \**núku* | Same layer as *kúru* |
+| [[langfam-366s-1352e|Family 12]], 12.1 | cattle; to milk; a herd counted as wealth | early Central \**qurt*, \**nuqs*, \**damb* (4.5 *qurt*, *nuqs*, *damb*) | *kûr*, *nûk*, *dâm* | About 4,000 years ago; uvular heard as *k*, codas cut. *Damb* is the avoidance word for cattle |
+| [[langfam-366s-1352e|Family 12]], 12.5 | cattle; herd calls | early 4.7 \**qurt* (4.7 *qur'*) | *kúr* | Before 4.7's final *t* became a glottal stop |
+| [[langfam-366s-1352e|Family 12]], 12.6 | cattle | 4.3 *kúr* | *kur¹* | 4.3 had already lost its uvular and final *t*; the high tone was kept |
+| [[langfam-146s-1321e|Family 23]], 23.2 | summer pasture (now "grass"); open winter steppe; hoarfrost | 4.2 *lhukt*, *qhwalh*, *ts'ir* (\**tsirq*) | *hlugda*, *gwahla*, *siira* | Over the last 3,000 years; *lh* heard as *hl*, *sh* as *s* |
+| [[langfam-146s-1321e|Family 23]], 23.2 | the trace evidential | 4.2 *-ilh'* (\**-ilhq*) | *-ihla* | In return 4.2 took the relay count from 23.2 |
+| [[langfam-317s-1021e|Family 41]], 41.1 | dog; cattle | 4.1 *wats*, *'urot* | *wats*, *'uro'* | *Wats* replaced native *wàf* |
+| [[langfam-317s-1021e|Family 41]], 41.1 | the trace evidential | 4.1 *-ise'* | *-ihe'* | Used, as in 4.1, for safe praise |
+| [[langfam-262s-1261e|Family 47]], 47.3 | herding words (not listed) | Family 4, probably 4.7 | | Its whistled form became a set of herding calls |
+
+Features shared with neighbours:
+- **The ranking of beings.** Branch 12.5 of [[langfam-366s-1352e|Family 12]] took from 4.7 the idea of ranking the participants of a verb and built a direct–inverse system of its own. Bilingual 23.2 speakers took Family 4's single rank for all speaking people, so speaker and hearer no longer outrank each other there.
+- **Register tones.** 4.3 and 12.6 went through the same register split side by side, an areal change.
+- **Whistled speech.** 4.7, 12.4 and 12.5 all whistle, each having learnt it from the Dalkhē above them.
+- **The god-marked verb.** The inverse that 4.1 keeps only for the gods and the god-marking prefix *ī-* of 6.4 in [[langfam-392s-0811e|Family 6]] probably grew together.
+- **Language shift.** Most of Family 41's old speakers shifted to 4.1 about 3,300 years ago, and the substrate gave 4.1 its implosives, its verb-first order, its barren class and the anti-praise custom.

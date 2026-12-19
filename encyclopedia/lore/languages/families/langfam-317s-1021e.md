@@ -458,3 +458,21 @@ Change 3 made many words alike. Tone kept most of them apart (*ka* sun, *kà* to
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 41.3 | about 990,000 | 20°S 91°E | coastal rainforest and dry forest; farming and fishing | Western group, sister of 41.2, but kept verb-first order. The implosives became plain *b* and *d*, and the fertility classes were extended to fish and fishing grounds: a bay that yields well is spoken of in the barren class. |
+
+### Loans and influence on other families
+
+The family lost most of its land, but not its words: its crops, its blessings and its fear of praise live on in the languages its speakers shifted to. The table gathers what other families' articles say they took from Family 41.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-392s-0811e|Family 6]], proto | harvest blessing; taro | \**'dàgur*, \**sùkam* | \**dagú*, \**suką́* | Early seed trade; the high tone heard as the accent, final consonants dropped, final nasal made a nasal vowel |
+| [[langfam-406s-1216e|Family 4]], 4.1 | yam; taro; palm; rain; water | \**dàp*, \**sùkam*, \**kwil*, \**'bun*, \**nim* | *ɗap*, *sukam*, *pil*, *ɓun*, *nim* | About 3,300 years ago, before 41.1's own changes; *kw* made *p*, *d* made implosive. *Nim* is now 4.1's everyday word for water |
+| [[langfam-406s-1216e|Family 4]], 4.1 | praise | \**lil* | *lil* | Now used only in curses |
+| [[langfam-406s-1216e|Family 4]], 4.1 | the barren class; the blessing mood | \**sè-*, \**'da-* | *se-*, *ɗa-* | Carried in by speakers who shifted to 4.1 |
+| [[langfam-392s-0811e|Family 6]], 6.4 | fish, to fish; canoe; yam; palm | 41.1 \**lem*, \**hàb*, \**dàp*, \**kwil* | *lēm*, *hāb*, *dāp*, *kwīl* | Before 41.1's change 3, and after 6.4's implosive change, so they keep plain *b* and *d* |
+| [[langfam-392s-0811e|Family 6]], 6.4 | the blessed and barren classes; the blessing mood | \**'bo-*, \**sè-*, \**'da-* | *ɓo-*, *se-*, *ɗa-* | Taken whole, with the way fields and children move between them |
+
+Features shared with neighbours:
+- **Shift and substrate.** Most of the family's speakers shifted to 4.1 of [[langfam-406s-1216e|Family 4]] about 3,300 years ago. They gave it verb–subject–object order, class prefixes on nouns, implosive *ɓ* and *ɗ*, clusters broken up by a copy of the vowel, and the hushing sounds merged with the hissing ones.
+- **Never praise.** The anti-praise custom went to 4.1 and to 6.4 of [[langfam-392s-0811e|Family 6]].
+- **Implosives, verb–subject–object order and clipped syllables** reached 6.4 through bilingual speakers.

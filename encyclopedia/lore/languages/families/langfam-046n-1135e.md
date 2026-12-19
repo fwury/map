@@ -532,7 +532,7 @@ Proto-9.2 therefore has four tones (high, mid, low and falling), two vowel lengt
 - *tolo* (ox) from \**thol*, and *kaasa* (barley) from \**ka's*;
 - *pini*, inherited "seed", came to mean "millet" under the influence of Family 10 \**phiŋ*.
 
-From the Alakapkhē came *pèri* (bird) from \**pèrí*, which replaced the old word, and *pùpu* (bee; honey) from \**ɓùɓu*. These loans kept their tones, and helped to fix tone in the language. Words for the desert were built from old roots: *lapu síak*, "dry-season tree", is any thorn tree.
+From the Alakapkhē came *pèrí* (bird) from \**pèrí*, which replaced the old word, and *pùpu* (bee; honey) from \**ɓùɓu*. These loans kept their tones, and helped to fix tone in the language. Words for the desert were built from old roots: *lapu síak*, "dry-season tree", is any thorn tree.
 
 **Speech and use.**
 - **Moving water became good.** In the homeland, to "speak on moving water" was to speak without weight. In 9.2, where life comes down the channels, running water is fortune, and the phrase means to speak usefully, about work and trade. Still water keeps its old holiness. The dead are still in the marsh pools, *nûal*, and elders still breathe hot words over them.

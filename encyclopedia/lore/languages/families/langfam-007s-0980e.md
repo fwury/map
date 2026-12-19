@@ -717,3 +717,22 @@ Words are now mostly one syllable, with a tone and often a final consonant, like
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 21.7 | 180,000 | 8°S 95°E | upland dry forest, over 1,000 m up; rain-fed farming | Western group. Lost the whistled register, as the daughters list notes, and with it the guard on its tones: the three tones collapsed into a stress accent on the first syllable. Whistle names survive as short tunes sung at naming feasts, the only place the old tones are still heard. |
+
+### Loans and influence on other families
+
+The canopy trade carried Alakapkhē words down to the floor and out to the forest edge, and the whistle and the layer system went with them. The table gathers what other families' articles say they took from Family 21 or its ancestors.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-038s-1026e|Family 25]], proto | honey; canopy fruit | pre-Proto-21 \**ɓùɓu*, \**kàra* | \**bubu*, \**karam* | From the ancestors of the Alakapkhē, before 8,900 years ago; the implosive heard as *b*. The final *m* of *karam* is not from this side |
+| [[langfam-068s-0917e|Family 32]], proto | a large fruit-eating bird; a whistled call | older canopy speech | \**kaʔok*, \**saʔiru* | From the ancestors of Family 21's speakers, more than 9,000 years ago. Proto-21 has no glottal stop and keeps neither word |
+| [[langfam-046n-1135e|Family 9]], proto | resin, incense; bright feather | pre-Proto-21 \**ɗúrami*, \**sìɓí* | \**tulami*, \**sipi* | Over 6,500 years ago; *r* heard as *l*, implosives as plain stops |
+| [[langfam-046n-1135e|Family 9]], 9.1 | the canopy deck; woven work | 21.2 *wemo*, *ràwa* | *wemu*, *lawa* | Gulikhē *l* for *r* |
+| [[langfam-046n-1135e|Family 9]], 9.2 | bird; bee, honey | early 21.3 \**pèrí*, *pùpu* (\**ɓùɓu*) | *pèrí*, *pùpu* | About 3,800 years ago, before 21.3's raising and aspiration, keeping the tones |
+| [[langfam-264n-0991e|Family 10]], 10.7 | head; "go to the forest" (die) | 21.4 *botu* (\**ɓòtu*); *wiraya ní yaru* | *bòtu*; *kwan ŋu* | With the belief that the dead go into the forest |
+| [[langfam-038s-1026e|Family 25]], 25.3 | the four layer words; canopy fruit; rope ladder | 21.5 *ɗòmù*, *yàru*, *wemo*, *híʔi*, *ʔàra*, *ràwa* | *ɗòmù*, *yàru*, *wemo*, *híʔi*, *àra*, *ràwa* | Kept with their tones; with a whistle for "come down". 21.5 took *dá* and *ɗó* in return |
+
+Features shared with neighbours:
+- **The whistled register** went to 9.8 of [[langfam-046n-1135e|Family 9]] and to 10.7 of [[langfam-264n-0991e|Family 10]]; the floor-farmers of Family 25 under 21.6 have learned to answer it.
+- **Canopy layers.** 9.9 took the layer directions into its verbs of motion and, like 21.4, turned them into slope directions. [[langfam-068s-0917e|Family 32]] built the same four-way system in contact with this family's ancestors, copying the grammar but not the words. 25.3 now marks its place words for layer, and 21.5 took the habit of marking nouns back.
+- **Sounds and tones.** 25.3 shares 21.5's *s* > *h*, its implosives and its three level tones; 10.7 has level tones on the pattern of Family 21; 9.2's tap *r* and its kept tones owe something to its Alakapkhē neighbours.
