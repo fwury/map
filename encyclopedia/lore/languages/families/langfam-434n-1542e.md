@@ -160,6 +160,13 @@ Verb, subject, object. Possessed nouns come before their possessors, adjectives 
 | \**Fasa xatul ta ju-łuqat tumaq.* | go person in 3SG.POSS-forest man | The person goes into the man's forest. |
 | \**Pe-ni-łe-tsel-it.* | NEG-1SG.SUBJ-MONTH-see-PFV | I did not see it (within the great moon). |
 
+### Speech and use
+
+- **Promises by the moons.** A promise or debt must name its distance: "within the small moon" is firm; "within the year" is weak and slightly evasive. Leaving out the distance prefix in a promise ("I will pay") is a sign of a cheat. Market speech is full of moon-distances, and contracts were spoken, not written.
+- **Possession as respect.** Another person's kin and land are always named with the possessive prefix ("his-field the-man"); using the bare noun for someone else's wife or field is rude, as if it belonged to no one.
+- **Greeting.** "Did the small moon pass you well?" (\**Qu-fasa-t ilüp?*, roughly "did the small moon go by?"). It is answered with the count of good days, as a joke between friends: "eleven of twelve".
+- **Being imitated.** In the north, where the Mulpik live, a Mulpik imitating one's voice was taken as a mark of attention, not mockery, and it was polite to answer the bird in its own call-words.
+
 ### Vocabulary
 
 The vocabulary is that of temperate farmers with grain, vines and oil-bearing fruit, sheep and oxen, near a coast they did not sail. Words for the sea, boats and tides came from the Nahkhē.

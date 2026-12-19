@@ -153,6 +153,13 @@ Subject, object, verb. Possessors, adjectives and relative clauses come before t
 | \**Bíne-yá ŋgúru-dɛ́ tála-i-yá.* | child-BLESSED spring-OBJ see-PFV-CL8 | The marked child saw the spring. |
 | \**Yàli-nâ kúbi-dɛ* | woman-POSS house-CL5 | the woman's house |
 
+### Speech and use
+
+- **Blessing and boasting.** Placing someone else's child, field or spring in class 8 is a compliment and a wish of luck. Placing one's own in it is boasting, and believed to make the luck fail. A mother calls her own marked child \**bíne-na*, as if ordinary, while visitors call it \**bíne-yá*.
+- **Requests for someone's benefit.** Requests are made with the applicative ("cook it for the house", "carry it for the child") rather than with a bare command. A bare imperative is used only to children and animals.
+- **Greeting by the season.** Greetings ask after the weather of the moment: in the wet season "has the rain found you?", in the dry season "is your water near?". The answers are always good, whatever the truth.
+- **Tone and anger.** Because tone marks case, a speaker who shouts or mumbles can confuse subject and object. Proverbs warn that "an angry mouth beats the wrong man", and disputes are settled in a slow, careful voice.
+
 ### Vocabulary
 
 The vocabulary is that of hoe farmers in tropical dry forest. It has words for the dry and wet seasons, yams, gourds, termites and palms. It has no inherited words for snow or frost: the southern branches, which moved into temperate land, made their own.
