@@ -49,7 +49,7 @@ fixed to letters, and no words exist yet.
 |---|---|---|---|---|---|---|
 | 1 | NW Ēkudō grain farmers | Fusional | Ergative | SOV | Stress, ablaut | Genders by mode of being (living, shade, holy, thing) |
 | 2 | W Bēsadō grain farmers | Agglutinative, suffixing | Nominative | SOV | 2 tones | Tone marks case; a noun class for blessed things |
-| 3 | NE Ēkudō grain farmers | Agglutinative | Nominative | SOV | Vowel harmony | Lunar remoteness tenses |
+| 3 | NE Ēkudō grain farmers | Agglutinative, head-marking prefixes | Nominative | VSO | Vowel harmony through prefixes | Lunar remoteness tenses; counting in twelves |
 | 4 | SE Ēkudō steppe herders | Polysynthetic | Direct–inverse | Verb-final | Consonant harmony | Rank hierarchy with the gods at the top; trace evidential |
 | 5 | W Selidō grain farmers | Fusional-light | Nominative | VSO | Initial mutation | Mutation as grammar; shown-or-real evidential |
 | 6 | SW Ēkudō grain farmers | Agglutinative, prefixing | Active–stative | VOS | Pitch accent | Control marking that includes acts done while possessed |
@@ -99,7 +99,7 @@ fixed to letters, and no words exist yet.
 **Spread:**
 - **Word type:** agglutinative 24, isolating or analytic 7, fusional 7, polysynthetic 5, root-and-pattern or root-and-tune 2, case-rich with free order 1, voice-marking 1, sign 1.
 - **Alignment:** nominative 32, ergative or split ergative 8, active–stative 3, direct–inverse 2, tripartite 1, symmetrical voice 1, spatial (sign) 1.
-- **Word order:** SOV 22, VSO 12, SVO 6, VOS 2, OVS 1, OSV 1, verb-second 1, free 1, verb-initial with voice 1, layered (sign) 1.
+- **Word order:** SOV 21, VSO 13, SVO 6, VOS 2, OVS 1, OSV 1, verb-second 1, free 1, verb-initial with voice 1, layered (sign) 1.
 
 On Earth about 45 % of languages are SOV, 40 % SVO and 9 % VSO. These are proto-languages,
 and reconstructed protos lean to verb-final and verb-initial order more than their
@@ -137,8 +137,10 @@ clusters in the Selidō, equatorial and northeast areas.
 ### 3. Northeast Ēkudō grain farmers
 *Humans · farming · 3,900 years · 253 million · 8 branches · homeland 43°N 154°E*
 
-- **Sounds:** about 22 consonants. Eight vowels in front–back harmony. CVC syllables, stress on the first syllable.
-- **Grammar:** agglutinative and suffixing, nominative, verb-final, with seven cases and postpositions. Inclusive and exclusive "we".
+- **Sounds:** about 19 consonants, with no voiced stops but a lateral fricative *ł* and uvular *q*. Eight vowels in front–back and rounding harmony that runs from the root outwards through prefixes as well as suffixes. CVC syllables.
+- **Grammar:** agglutinative and head-marking. Verb–subject–object; the verb carries prefixes for subject and object, and nouns have no case at all. Possession is marked on the possessed noun ("his-forest the-man"). Prepositions harmonize with their noun. A dual instead of an inclusive "we".
+- **Counting in twelves**, from the twelve finger joints counted with the thumb; folk tradition ties twelve to the small moon's cycle.
+- **Changed from the first draft** (verb-final, case-marking, inclusive "we") to keep it apart from Families 1 and 2.
 - **Signature: lunar remoteness tenses.** Past and future tenses are graded by the moons: within this Moon B cycle (12 days), within this month (Moon A, 35 days), within this year, and earlier.
 - **Why:** young temperate farmers who time their fields by the moons. Half their border is with the Nahkhē, so their coastal branches borrow tide words. The Mulpik left them call-words and ideophones.
 

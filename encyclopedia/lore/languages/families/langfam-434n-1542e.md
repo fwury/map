@@ -41,3 +41,214 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (50 % of its borders), [[langfam-473n-1479e|Family 30 (Mulpik 1)]] (18 % of its borders), [[langfam-612n-1340e|Family 31 (northeast Ēkudō steppe herders)]] (17 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (3 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (2 % of its borders), Family 73 (Mulpik 2) (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young, and its daughters remain close. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 3,900 years ago, around 43°N 154°E |
+| Homeland | temperate broadleaf forest and dry scrub; grain and vine farming |
+| Typology | agglutinative and head-marking; verb–subject–object; no case on nouns; vowel harmony |
+| Signatures | tenses measured by the two moons; counting in twelves |
+| Neighbours then | the [[nahkhe]] of the coast, the [[mulpik]] of the northern mountains, and herders to the north |
+
+### Sounds
+
+**Consonants.** About 19. There are no voiced stops.
+
+| | Labial | Alveolar | Postalveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | \**q* | |
+| Affricate | | \**ts* | \**č* | | | |
+| Fricative | \**f* | \**s*, \**ł* | \**š* | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | | |
+| Liquid | | \**l*, \**r* | | | | |
+| Glide | \**w* | | \**j* | | | |
+
+*ł* is a voiceless lateral fricative, as in Welsh *ll*. *č* is /tʃ/, *š* /ʃ/, *x* /x/, and *j* /j/.
+
+**Vowels.** Eight, in two sets:
+
+| | Unrounded | Rounded |
+|---|---|---|
+| Front | *i*, *e* | *ü*, *ö* |
+| Back | *ı*, *a* | *u*, *o* |
+
+**Vowel harmony.** A word's vowels are all front or all back, and high vowels in affixes also copy the rounding of the root. Unusually, harmony runs outward from the root in both directions: prefixes harmonize as well as suffixes. So one prefix can appear as *ni-*, *nı-*, *nü-* or *nu-* depending on the root it is attached to. In the tables below, affixes are written with capital letters for the vowels that change: *A* (a/e), *I* (ı/i/u/ü), *U* (u/ü), *O* (o/ö).
+
+**Syllables and stress.** Syllables are CV or CVC, with no clusters at the start of a word. Stress falls on the root, wherever the prefixes put it.
+
+### Nouns
+
+Nouns have **no case and no obligatory plural**. Roles in the clause are carried by the verb's prefixes, and other relations by prepositions.
+
+**Possession is marked on the possessed noun**, which comes first: \**ju-łuqat tumaq* "his-forest the-man", that is, the man's forest.
+
+| Possessor | Prefix | Example |
+|---|---|---|
+| my | \**nI-* | \**ni-ołu* (ołu: water) my water |
+| your | \**kI-* | \**ki-ołu* your water |
+| his, her | \**jI-* | \**ju-łuqat* his forest |
+| our | \**mO-* | \**mo-łaqan* our field |
+| your (plural) | \**xI-* | |
+| their | \**łA-* | |
+
+**Prepositions harmonize with their noun**: \**ta łuqat* (in the forest) but \**te nür* (in the lake). The four main prepositions are \**tA* (in, at), \**kU* (from), \**mI* (to), \**sA* (with).
+
+### Verbs
+
+The verb comes first in the clause and carries most of the grammar, as a chain of prefixes before the root and a few suffixes after it:
+
+| Slot | Forms |
+|---|---|
+| Negation | \**pA-* |
+| Subject | \**nI-* (I), \**kI-* (you), none (he, she, it), \**tsU-* (we two), \**kU-* (you two), \**sU-* (they two), \**mO-* (we), \**xI-* (you all), \**łA-* (they) |
+| Object | \**pI-* (me), \**tI-* (you), none (him, her, it), \**mU-* (us), \**wU-* (you all), \**łU-* (them) |
+| Distance in time | none (today), \**qU-* (within the small moon), \**łA-* (within the great moon), \**sI-* (within the year), \**tO-* (before this year) |
+| Root | |
+| Aspect | none (ongoing), \**-It* (completed), \**-Ar* (habitual) |
+| Future | \**-Iŋ* |
+
+**Time measured by the moons.** Past and future are graded by distance, and the distances are the cycles of the two moons:
+- the small moon's twelve days;
+- the great moon's thirty-five days, which is also the month;
+- the year.
+
+The distance prefix alone makes a past tense; adding the future suffix makes the same distance count forward:
+- \**ni-łe-tsel-it*, "I saw it within the great moon";
+- \**ni-łe-tsel-iŋ*, "I will see it within the great moon".
+
+The farmers who spoke it timed sowing, harvest and debts by the moons, and the grammar made every statement say how far away in moons it was.
+
+### Pronouns
+
+The verb's prefixes make free pronouns optional; they are used for emphasis.
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st | \**ni* | \**tsu* | \**mo* |
+| 2nd | \**ki* | \**ku* | \**xi* |
+| 3rd | \**sa* | \**su* | \**ła* |
+
+Where Families 1 and 2 split "we" into with-you and without-you, this family marks a dual instead: "we two" against "we all".
+
+### Numbers
+
+The family counts in **twelves**. Speakers count the twelve joints of the four fingers of one hand with the thumb, and folk tradition links twelve to the small moon, which runs through its phases in twelve days.
+
+| | | | |
+|---|---|---|---|
+| 1 \**tsi* | 2 \**nuxu* | 3 \**sili* | 4 \**qaw* |
+| 5 \**fis* | 6 \**łaŋ* | 7 \**pöxü* | 8 \**xatsa* |
+| 9 \**mili* | 10 \**taqu* | 11 \**ümüt* | 12 \**qolax* |
+
+Higher numbers count in dozens: "two dozen and five" is \**nuxu qolax fis* (29). The word for 144, a dozen dozens, is \**tsüxür*.
+
+### Word order
+
+Verb, subject, object. Possessed nouns come before their possessors, adjectives after nouns, relative clauses after nouns, and prepositions before them.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ni-łe-tsel-it.* | 1SG.SUBJ-MONTH-see-PFV | I saw it (within the great moon). |
+| \**Ni-ti-qü-tsel-iŋ.* | 1SG.SUBJ-2SG.OBJ-SMALLMOON-see-FUT | I will see you within the small moon. |
+| \**Ła-su-qom-ut łoxo.* | 3PL.SUBJ-YEAR-take-PFV sheep | They took the sheep (within the year). |
+| \**Fasa xatul ta ju-łuqat tumaq.* | go person in 3SG.POSS-forest man | The person goes into the man's forest. |
+| \**Pe-ni-łe-tsel-it.* | NEG-1SG.SUBJ-MONTH-see-PFV | I did not see it (within the great moon). |
+
+### Vocabulary
+
+The vocabulary is that of temperate farmers with grain, vines and oil-bearing fruit, sheep and oxen, near a coast they did not sail. Words for the sea, boats and tides came from the Nahkhē.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**xatul* | person | |
+| \**tumaq* | man | |
+| \**ełin* | woman | |
+| \**pötsi* | child | |
+| \**papu* | father | |
+| \**ömi* | mother | |
+| \**qosa* | elder sibling | |
+| \**iłi* | younger sibling | |
+| \**saxım* | chief | |
+| \**kerüm* | guest | |
+| \**pöt* | head | |
+| \**qıs* | eye | |
+| \**xułu* | ear | |
+| \**ama* | mouth | |
+| \**tsemük* | hand | |
+| \**taxa* | foot | |
+| \**kistü* | bone | |
+| \**fıq* | blood | |
+| \**üčür* | heart | |
+| \**hasu* | breath | |
+| \**łiw* | hair | |
+| \**ołu* | water | |
+| \**qaxa* | river | |
+| \**nür* | lake | |
+| \**fıra* | rain | |
+| \**xöt* | snow | |
+| \**tsiri* | frost | |
+| \**küf* | ice | |
+| \**ułaq* | sun | |
+| \**möxö* | the great moon; a month | |
+| \**ilüp* | the small moon | |
+| \**fiłim* | star | |
+| \**qułan* | sky | |
+| \**xumaq* | cloud | |
+| \**sixür* | wind | |
+| \**pısaq* | fire | |
+| \**tsorqo* | tree | |
+| \**łuqat* | forest | |
+| \**qırtsa* | stone | |
+| \**pöhü* | earth | |
+| \**xuqa* | mountain | |
+| \**ümük* | hill | |
+| \**łaqan* | field | |
+| \**tsöri* | grain | |
+| \**wilił* | vine | |
+| \**sapa* | oil-fruit, its oil | |
+| \**łaj* | day | |
+| \**xosu* | night | |
+| \**füri* | year | |
+| \**kipi* | dog | |
+| \**mörčü* | ox | |
+| \**saqa* | cow | |
+| \**łoxo* | sheep | |
+| \**tsoŋqa* | pig | |
+| \**tsiwi* | bird | |
+| \**wal* | be | |
+| \**tsel* | see | |
+| \**nüŋ* | hear | |
+| \**sosu* | know | |
+| \**xamu* | say | |
+| \**pura* | eat | |
+| \**suqa* | drink | |
+| \**tułu* | give | |
+| \**qom* | take | |
+| \**fasa* | go | |
+| \**nili* | come | |
+| \**tsamu* | make | |
+| \**haqa* | live | |
+| \**pöšü* | die | |
+| \**mumu* | sleep | \**mumuq*, a dream |
+| \**łału* | sing | |
+| \**mepi* | sow | |
+| \**kiski* | reap | |
+| \**qoxsa* | plough | |
+| \**fürüt* | grind | |
+
+**Loans.**
+- **From the Nahkhē:** \**tałus* (sea), \**tsuwaq* (boat), \**łołu* (tide).
+- **From the Mulpik:** a set of sound-words imitating their calls, such as \**qaqa* (crow's call; a crow), used as ideophones. The Mulpik's own calls cannot be reproduced by human throats, so these are human approximations.
+
+### In the daughters
+
+- **Branch 3.1** (about 159 million, around the homeland) keeps the full harmony and all five time distances.
+- **Branch 3.2** (about 38 million, inland around 55°N 118°E) lost the small-moon distance, merging it with "today", and its prefixes began to fuse.
+- **Branch 3.3** (about 24 million, in the taiga around 60°N 175°E) keeps the dual and has the richest snow and ice vocabulary of the family.
+- **The southern branches** (3.4–3.7, in the tropics around 20°N 144°E and south) lost front rounded vowels and with them most of the harmony. They took their words for tropical crops from the peoples they settled among.
