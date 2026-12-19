@@ -676,3 +676,20 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 | 22.7 | 150,000 | 48°N 61°E | broadleaf forest and forest-steppe | Eastern, sister of 22.2: *th*, *dh* > *t*, *d*, but kept final vowels and has no written tense |
 | 22.8 | 56,000 | 47°N 16°E | broadleaf forest, inside the Alawankhē forest | Heartland. Took from its old allies, the [[alawankhe]] of [[langfam-500n-0165e|Family 42]], a final particle *he* for speech said in the forest power's hearing, used out of courtesy, since Lamhankhē cannot feel it |
 | 22.9 | 21,000 | 47°N 32°E | high boreal forest at about 1,700 m; scholars' retreats | Heartland. Keeps the learned register more fully than any other branch and still recites archive texts in it; uvular *q* has entered even household speech |
+
+### Loans and influence on other families
+
+Most of what the Lamhankhē lent came from the Lake Courts' learned register. That register is older than Proto-22 itself, since it was learned rather than inherited, so its words could reach peoples whose own protos are older than this family's. The words below are those the other families' articles name.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-461n-0234e|Family 1]], Proto-1 | god, law, star, count | learned *xâr*, *sîm*, *dôs*, *tsûq* | \**xāro*, \**sīm*, \**dōs*, \**tsūq* | Before Proto-22 (about 6,050 years ago), from the learned register; the same words later reached Retachiw |
+| [[langfam-448n-0251e|Family 11]], Proto-11 | god, law, star, reckon | learned *xâr*, *sîm*, *dôs*, *tsûq* | \**xar*, \**sim*, \**tus*, \**tsuq-* | Fitted to three vowels and no voiced stops |
+| [[langfam-500n-0165e|Family 42]], some branches | a god of other peoples, treaty, star | learned *xâr*, *sîm*, *dôs* | \**haari*, \**siimu*, \**doosi* (42.1 *tòosi*) | Fitted to open syllables |
+| [[langfam-500n-0165e|Family 42]], 42.1 | a century | \**amâl* "hundred, a century" | *amaali* | From the Alawankhē's old allies |
+| [[langfam-428n-0576e|Family 7]], Proto-7 | archive; a reign, an age | learned *qêlan*, *ârum* | \**qelan*, \**arum* | Long vowels shortened. Family 7's \**jar*, \**sim*, \**dos*, \**tzuq-* are Lake Court words too, but came through Retachiw |
+| [[langfam-428n-0576e|Family 7]], 7.3 | elk, deer, dugout boat, fish, birch | \**dhûrva*, \**rîvel*, \**lûva*, \**yalm*, \**hwirl* | *duurva*, *riivel*, *luuva*, *yalm*, *hwirl* | From the northern Lamhankhē, after Proto-7.3 (about 3,300 years ago); long vowels kept, and *v* entered 7.3 |
+
+Features:
+- **7.3 of [[langfam-428n-0576e|Family 7]]** became ergative throughout, as Lamhankhē is; made a "long-lived" evidential from the old loan \**arum*; and heard its new long vowels as Lamhankhē vowel grades. Its speakers pay Lamhankhē neighbours to witness old events, as 22.2's Lamhankhē do among Family 7 humans.
+- **The Lake Court words** reached the Berkapkhē, the Alawankhē and Family 1 long before the empire; their Retachiw twins came later.

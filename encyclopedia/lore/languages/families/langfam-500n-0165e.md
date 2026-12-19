@@ -470,3 +470,16 @@ Replacements: in 42.1 the polite words of the attended register became the only 
 | 42.3 | 810,000 | 51°N 20°E | broadleaf forest | Eastern heart, with 42.5. A fourth attention suffix for the power's attention arriving or leaving; eight greens |
 | 42.4 | 500,000 | 48°N 22°E | broadleaf forest on the Berkapkhē border | Edge, with 42.2. Treats any promise made in the attended mood as binding, and seals bargains with the Berkapkhē twice, in their binding mood and in its own attended mood; keeps ejectives in its Berkapkhē loans |
 | 42.5 | 380,000 | 50°N 23°E | broadleaf forest | Eastern heart, sister of 42.3. Shares the fourth suffix and eight greens; its labial-velars became doubled stops (*kp* > *pp*) between vowels |
+
+### Loans and influence on other families
+
+The Alawankhē lent little: forest words to the Berkapkhē, and a courtesy to the Lamhankhē. The words below are those the other families' articles name.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-448n-0251e|Family 11]], 11.1 | wolf, mushroom, and other forest words | \**wanya*, \**pumu* (42.2 *pum*) | *wanya*, *pum* | Along the northwestern edge of 11.1, near 42.4 |
+| [[langfam-448n-0251e|Family 11]], 11.3 | hazel, lime tree, and the polite words for cutting trees | 42.1 *nyoy* (\**nyoyo*), *hulo* | *nyuy*, *hulu* | After Proto-11.3 (about 2,800 years ago); vowels fitted to three |
+| [[langfam-486n-0245e|Family 22]], 22.8 | a final courtesy particle | the attended suffix *-he* | *he* | Said for speech in the forest power's hearing, though Lamhankhē cannot feel it |
+
+Features:
+- **Speaking in the forest.** Berkapkhē of 11.3 avoid binding sentences in the woods near the Alawankhē, because the forest is held to hear them.

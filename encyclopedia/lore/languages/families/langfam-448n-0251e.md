@@ -546,3 +546,22 @@ The far-western branch lost its ejectives without replacing them, softened its s
 | 11.5 | 220,000 | 55°N 31°E | taiga, the coldest land of the family; farming | Northern group, close to 11.4. Turned the counting fist (\**x̱wal*, six) into a word for a winter month, and counts the dark season in fists. |
 | 11.6 | 120,000 | 43°N 39°E | broadleaf forest on the coast; farming | Eastern group. Lives beside branch 7.6 of [[langfam-428n-0576e|Family 7]]. Took that family's written evidential as *-kits* (Family 7 \**-gitz*) and Retachiw words for writing, such as *kit-* (write, \**get-*). Its contracts must be both spoken in the binding mood and written. |
 | 11.7 | 20,000 | 53°N 15°E | broadleaf forest; farming | Far-western group with 11.3. Keeps the dual that 11.3 lost, which shows that 11.3 lost it after the two parted. |
+
+### Loans and influence on other families
+
+The Berkapkhē gave their neighbours few everyday words but much of their law: the oath and the binding mood, contracts, witness, and the ejective sounds that went with them. The words below are those the other families' articles name.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-461n-0234e|Family 1]], Proto-1 | oath; a few words for horn and contract | \**q'axt'* | \**qaxt* | Ejectives lost; 1.6 later gave them back (\**qʼaxtʼ*) |
+| [[langfam-461n-0234e|Family 1]], 1.6 | mountain, dog, glacier; words for contracts and witnesses | \**tł'ux̱*, \**x̱iwt*, \**k'wit* | \**tlʼux*, \**xivt*, \**kʼvit* | From the forebears of 11.2 in their Proto-11 shape, near Proto-1.6 (about 4,600 years ago); 11.2 itself later made "mountain" *lox* |
+| [[langfam-428n-0576e|Family 7]], Proto-7 | a contract made with a Berkapkhē | \**q'axt'* "oath" | \**q'axat* | A vowel inserted to break the final cluster |
+| [[langfam-428n-0576e|Family 7]], 7.6 | remember, "hold in the horns"; a contract between equals | \**tł'uq-*, \**tłaqt'* | *tlhoq*, *tlhoqt'* | Brought the lateral affricate *tlh* into 7.6 |
+| [[langfam-486n-0245e|Family 22]], 22.4 | star (in reckoning), reckon | 11.4 *tus*, *tsuq-* (Proto-11 \**tus*, \**tsuq-*) | *tus*, *tsuq-* | Lake Court words returned to a Lamhankhē branch in Berkapkhē shape |
+| [[langfam-500n-0165e|Family 42]], 42.4 | words not cited | — | kept with their ejectives | Along the shared border |
+
+Features:
+- **Ejectives** spread from this family to [[langfam-428n-0576e|Family 7]], which has them in its oldest words, and to 1.6 of [[langfam-461n-0234e|Family 1]], where bilinguals heard every plain stop as an ejective. 7.6 also took the ejective fricative *s'*, lost its voiced stops and gained heavy final clusters on the Berkapkhē model.
+- **Binding speech.** 1.6 built an oath mood on \**qʼaxtʼ*, carried into the area by 11.2; 7.6 seals contracts with an oath form in *-q'oxt*, with the subject last, as here; 42.4 of [[langfam-500n-0165e|Family 42]] treats any promise in its attended mood as binding.
+- **Three-way marking** of doer, intransitive subject and object was reached by 7.6 and, beside 11.4, by 22.4 of [[langfam-486n-0245e|Family 22]].
+- **The sea.** 22.3 learned its sea life partly from 11.6.

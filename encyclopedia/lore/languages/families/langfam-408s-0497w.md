@@ -498,8 +498,8 @@ Then, in 13.1 alone:
 13.4 keeps the six vowels and the rounding harmony of the proto.
 
 **Grammar.**
-- **An ergative.** Family 1 marks the doer of an action, not the one acted on. Its speakers, learning 13.4, did the same with the nearest suffix they had: the ablative \**-tIm* ("from"), since the doer is where the action comes from. In 13.4 the ablative marks the subject of a verb with an object; the subject of a verb without one stays bare. The same path, from "from" to the doer's case, is known on Earth.
-- **The accusative follows life, not definiteness.** The accusative \**-En* now marks living objects (people and animals) and leaves out things, whether definite or not. This copies the line between the living and the rest in the genders of Family 1.
+- **An ergative.** [[langfam-036s-0454w|Family 37]], the other old language of these uplands, marks the doer of an action, not the one acted on, and many 13.4 speakers also spoke it. Learning 13.4, they did the same with the nearest suffix they had: the ablative \**-tIm* ("from"), since the doer is where the action comes from. In 13.4 the ablative marks the subject of a verb with an object; the subject of a verb without one stays bare. The same path, from "from" to the doer's case, is known on Earth.
+- **The accusative follows life, not definiteness.** The accusative \**-En* now marks living objects (people and animals) and leaves out things, whether definite or not. This copies the line between the living and the rest that Family 1's genders draw, still heard in 1.4's third-person prefixes.
 - The four evidentials remain, with the smelled one as *-er*.
 
 | 13.4 | Gloss | Translation |

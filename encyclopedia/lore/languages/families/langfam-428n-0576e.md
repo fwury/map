@@ -799,3 +799,23 @@ Branch 7.6 went west, to the coasts nearest the homeland of the [[berkapkhe|Berk
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 7.7 | about 540,000 | 26°N 38°E | tropical rainforest on hills at about 450 m, very wet (about 1,650 mm of rain a year); rain-fed farming | The South group's most isolated branch. It turned its ejectives into a glottal catch before plain stops, so that each old ejective is now a pause followed by a stop, and it gave up the evidentials of the perfective for a single particle meaning "it is known". |
+
+### Loans and influence on other families
+
+Family 7 lent words and habits mainly through two doors: the old empire's provinces, where its legal speech was a model, and its edges, where 7.2 and 7.6 lived bilingual with other peoples. The words below are those the other families' articles name.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-264n-0991e|Family 10]], 10.4 | head, hand, stone, sun, dog | \**k'up*, \**brak'*, \**kek'*, \**lar*, \**t'ach* | *kʼup*, *brakʼ*, *kekʼ*, *lar*, *tʼac* | From the forebears of 7.2 before its chain shift and coda changes, roughly 3,900 to 3,300 years ago; 7.2 itself now says *barang* "hand" and *kheng* "stone" |
+| [[langfam-434n-1217e|Family 18]], 18.5 and 18.6 | numerals for herd counts | 7.2 *sor*, *par*, *ker*, *non*, *son*, *taro*, *kenu*, *beren*, *kur*, *phen*, *tzan* (Proto-7 \**tzol* … \**kwet*, \**tz'ap*) | the same | Taken in 7.2's shape, after Proto-7.2 (about 3,300 years ago) |
+| [[langfam-461n-0234e|Family 1]], 1.5 | tent, household; pine | \**oj*, \**tz'it* | \**oy*, \**tsit* | Proto-1.5 (about 5,200 years ago) is older than Proto-7 (about 4,350), so the words came from Family 7's forebears to the south; the ejective was lost. 1.23 has further loans |
+| [[langfam-448n-0251e|Family 11]], 11.1 (eastern coast) | sea | \**q'ilew* | *q'iliw* | Vowels fitted to three |
+| [[langfam-486n-0245e|Family 22]], 22.3 and 22.4 | sea | \**q'ilew* | *gelwe* | An early loan shared by both branches (Proto-22.4 about 3,400 years ago); *q'* heard as *g* |
+| [[langfam-486n-0245e|Family 22]], 22.3 | boat, salt | 7.6 *q'elw-oh* "sea-house", *prox* | *gelwo*, *froha* | After Proto-7.6 (about 3,400 years ago); Proto-22.3 about 3,200 |
+| [[langfam-486n-0245e|Family 22]], 22.2 | barley, and words for fields, tax and contract | \**xet* | *xêt* | Taken among 7.1 speakers; the plain vowel shows a form before 7.1's breaking (*xiet*) |
+
+Features:
+- **The written evidential.** 22.2 of [[langfam-486n-0245e|Family 22]] built its tense "beyond memory, but written" on the 7.1 suffix *-yitz* (\**-gitz*), as *-îts*. Berkapkhē 11.6 of [[langfam-448n-0251e|Family 11]] took the 7.6 written evidential and now requires contracts to be both bound and written.
+- **Split ergativity.** 22.2 marks the doer only in its past grades, after the Family 7 perfective. 10.4 of [[langfam-264n-0991e|Family 10]] marks it only in the completed aspect, a model it took from 7.2's forebears before 7.2 lost the ergative.
+- **Ejectives and counting in tens** reached 10.4 from the same neighbours; some scholars link 10.4's refusal to speak to the dead with Family 7's caution about ghosts.
+- **Sounds.** 22.2 took the sound *x* from Family 7 and from the learned register, and its heavy word endings sound like Family 7's.

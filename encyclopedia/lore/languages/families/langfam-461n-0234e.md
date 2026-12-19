@@ -329,7 +329,7 @@ Nouns are cited in their usual gender; the gender vowel can be changed as descri
 | \**dōs* | star | *dos* |
 | \**tsūq* | count, reckon | *tsukh* |
 
-**Loans from the Berkapkhē.** \**qaxt* (oath) and a few words for horn and contract came from the [[berkapkhe]], whose language has a mood for binding oaths. They lost their ejectives in the borrowing. In the other direction, the Berkapkhē took words for grain farming from this family, among them its words for grain, forebear, ox, plough and village.
+**Loans from the Berkapkhē.** \**qaxt* (oath) and a few words for horn and contract came from the [[berkapkhe]], whose language has a mood for binding oaths. They lost their ejectives in the borrowing. In the other direction, the Berkapkhē took words for grain farming from this family, among them its words for grain, field, ox, plough and village.
 
 ### In the daughters
 
@@ -660,7 +660,7 @@ Branch 1.4 settled among the ejective-rich mountain people of [[langfam-036s-045
 
 **New words.**
 - From Family 37: \**χamq* "head", \**nil* "eye", \**χums* "hand", \**tlaqʷ* "mountain", \**gʷiz* "dog", \**kʷult* "glacier" (\**k'ʷəlt'*), \**kʷač* "bamboo" (\**k'ʷač'*). Their ejectives became plain stops.
-- From the Hirkhē: \**wuχar* "sun", \**gut-* "die", \**dugar* "millet", \**gizam* "cattle", \**tazur-* "duel with words".
+- From the Hirkhē, in forms older than Proto-16 (see [[langfam-022s-0566w|Family 16]]): \**wuχar* "sun", \**gut-* "die", \**dugar* "millet", \**gizam* "cattle", \**tazur-* "duel with words".
 - For the ice-field daughters, words for crevasse and snow-bridge were built later from "mouth" and "back".
 
 **Speech and use.**
@@ -878,3 +878,29 @@ Branch 1.6 is the homeland branch: it stayed nearest the family's first country 
 | 1.41 | 129 | 63°N 89°E | tundra coast; herders | Tundra group. Almost gone; its last speakers also speak 1.5 |
 | 1.42 | 104 | 21°N 44°E | coastal thornscrub; herders | Central (gulf coast). Almost gone |
 | 1.43 | 0 | 35°N 107°E | (extinct) | Eastern inland. Known only from place names and a few loans in neighbouring languages |
+
+### Loans and influence on other families
+
+Family 1's farmers were the first in much of the northwest and the tropics, and their words for grain, fields and cattle passed to almost every neighbour. The words below are those the other families' articles name.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-448n-0251e|Family 11]], Proto-11 | grain, field, ox, plough, village | Proto-1 \**kʰaš*, \**pʰord*, \**taruka*, \**drak-*, \**sartʰ* | \**kash*, \**purt*, \**tarq*, \**traq-*, \**sart* | Before Proto-11 (about 6,900 years ago); voiced and aspirated stops made plain, *o* heard as *u* |
+| [[langfam-448n-0251e|Family 11]], 11.2 | sun, mountain, cow, haunt (of the dead) | 1.6 \**ēro*, \**gʷar*, \**raša*, \**ilg-* | *ero*, *gwar*, *rasha*, *ilg-* | To replace words that 11.2's mergers had made homophones |
+| [[langfam-486n-0245e|Family 22]], 22.1 | grain, field, ox | Proto-1 \**kʰaš*, \**pʰord*, \**taruka* | *kâsa*, *fûrda*, *tharuka* | From the farmers around the Lake Courts |
+| [[langfam-500n-0165e|Family 42]], 42.2 | field, grain, sow, plough, ox, flour, head | Proto-1 \**pʰord*, \**kʰaš*, \**pʰen-*, \**drak-*, \**taruka*, \**tsūr*, \**kʰep* | *pol*, *kasa*, *pene-*, *dalaka-*, *taluka*, *sul*, *kepe* | *pol* came through \**polo*, before 42.2 lost final vowels; *kepe* replaced the native word |
+| [[langfam-036s-0454w|Family 37]], 37.1 | grain, ox, sheep | \**kʰaš*, \**taruka*, \**misa*, as kept in the Western branches | *kaš*, *taruk*, *misa* | From Western farmers in the south, where 1.13 still lives (17°S 40°W) |
+| [[langfam-036s-0454w|Family 37]], 37.2 | cow, sheep, grain | 1.4 \**rša*, \**msa*, \**qaš* | *rša*, *msa*, *qaš* | After Proto-1.4 (about 5,400 years ago), when the flow of loans between 1.4 and 37.2 turned; clusters kept |
+| [[langfam-056n-0619w|Family 17]], 17.5 | elder sibling, a human, a human man | 1.4 \**kra*, \**ila*, \**qadra* | *kra*, *ila*, *kadra* | After 1.4's syncope; *kra* replaced a kin word that syncope had merged with "moon" |
+| [[langfam-408s-0497w|Family 13]], 13.4 | millet, upland cattle | 1.4 \**dugar*, \**gizam* (themselves Hirkhē loans) | *tùkàr*, *kìsam* | After Proto-13.4 (about 3,200 years ago); the voiced stops heard as low tone |
+| [[langfam-070n-0098w|Family 34]], Proto-34 | grain, clay pot, sheep, ox | 1.1 \**káš*, \**dòlʔ*, \**misa*, \**taruka* | \**kásu*, \**ɗolo*, \**misa*, \**taluka* | About 3,100 years ago or a little earlier: a high tone where the aspirate stood, an implosive for the low-toned voiced stop, *r* as *l* |
+| [[langfam-070n-0098w|Family 34]], 34.1 (eastern half) | cow, and more words for grain, sheep and oxen | 1.1 *raša* | *lāsā* | With 1.1's two mid tones; the start of 34.1.2's middle tone |
+| [[langfam-428n-0576e|Family 7]], 7.4 | yam, oil palm, rainy season | eastern 1.1 \**lubì*, \**pobà*, \**dàgà* | *lumbi*, *pomba*, *ndanga* | After Proto-7.4 (about 3,200 years ago); low-toned voiced stops heard as prenasalised stops |
+| [[langfam-392s-0811e|Family 6]], 6.2 | a ghost; blessing, the richness of land | 1.1 \**osi*, \**wielo* (Proto-1 \**hosi*, \**wēlo*) | *ohi*, *welu* | Both taken into 6.2's "unseen" gender |
+| [[langfam-264n-0991e|Family 10]], 10.2 | water, stone, dog | eastern inland 1.11, 1.12, 1.14, from \**kʷas*, \**kal*, \**xalpa* | *kwat³³*, *kau³³*, *xau³³pa³³* | *kwat³³* replaced the old word for water in everyday speech |
+| [[langfam-264n-0991e|Family 10]], 10.5 | father, mother, dog, sleep | \**tʰata*, \**ama*, \**xalpa*, \**ňum-* | *tata*, *ama*, *xalpa*, *nyʊm* | After 10.5's chain shift (Proto-10.5 about 3,500 years ago), so *p* and *t* stay voiceless |
+
+Features:
+- **Tone and the drummed register.** The island seafarers of [[langfam-070n-0098w|Family 34]] took two tones from 1.1 (high from the aspirates, low from the voiced stops) and its drummed speech; 34.1.2 later added a middle tone and a third drum lip, as in 1.1. In [[langfam-428n-0576e|Family 7]], 7.4 and 7.5 turned old consonant contrasts into tone in the same area and the same way.
+- **Genders.** 7.4's article *su* for living beings, 6.2's two genders, seen and unseen, and 11.2's rule that only living and holy beings take the ergative all follow the four genders of Family 1.
+- **Word order and alignment.** 11.2 became subject–object–verb and ergative among 1.6-type neighbours. 17.5 of [[langfam-056n-0619w|Family 17]] took 1.4's three vowels, initial clusters and single marking for all subjects, and the two share a lip-free way of talking across the language line. 37.3 and 37.9 of Family 37 lost their ergative beside the nominative Western branches.

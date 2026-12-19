@@ -237,6 +237,7 @@ Body parts and kin terms are cited with a hyphen, since they always take a posse
 | \**pátsu* | year | |
 | \**sáko* | millet | |
 | \**pakúr* | grain, seed-heads | Lent to the Nahkhē as \**pakule* |
+| \**hatápa* | meal, ground grain | Lent north as Proto-31 \**hatap* (added to fit the loan) |
 | \**kepe* | bean | |
 | \**hnágu* | hemp | |
 | \**tsókwa* | digging stick | |
@@ -246,6 +247,7 @@ Body parts and kin terms are cited with a hyphen, since they always take a posse
 | \**borá* | village | |
 | \**hmeta* | hearth | |
 | \**hmóka* | clay pot | Lent to the Nahkhē as \**simoka* |
+| \**pílu* | storage jar | Lent north as Proto-31 \**pilu* (added to fit the loan) |
 | \**hmangu* | pig | |
 | \**wéru* | dog | |
 | \**wa-* | be | |
@@ -551,3 +553,22 @@ Plain *p*, *d* and *k* are untouched, so \**dúre* "healer" and the marker \**-p
 | 18.9 | 263 | 31°N 138°E | (no data) | Southern. Known mainly from a word list; counts only to 14, the crown of the head |
 | 18.10 | 185 | 58°N 115°E | cold steppe on a lakeshore; fishers | Northern (taiga), sister of 18.4. Voiceless nasals > *h*; fishers who lost the farming words |
 | 18.11 | 15 | 49°N 148°E | (no data) | Unplaced. About 15 speakers; keeps the voiceless nasals and the possession marker, and little else is recorded |
+
+### Loans and influence on other families
+
+Family 18's farm words, above all \**sáko* "millet", travelled far beyond its own land, and its clause chains were copied by several neighbours. The words below are those the other families' articles name.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-443n-1188e|Family 14]], Proto-14 | grain, clay pot | \**pakúr*, \**hmóka* | \**pakule*, \**simoka* | See *Words lent to the Nahkhē* above |
+| [[langfam-443n-1188e|Family 14]], 14.1 | millet, pig | \**sáko*, \**hmangu* | *sako*, *simangu* | In the homeland; *hm* split as in \**simoka* |
+| [[langfam-612n-1340e|Family 31]], Proto-31 | meal, flour; clay jar | \**hatápa*, \**pílu* (both added to fit the loan) | \**hatap*, \**pilu* | Traded north from the farms of the Northern branches, before about 5,850 years ago |
+| [[langfam-612n-1340e|Family 31]], 31.1 and southern 31.3 | millet | 18.4 \**sáko* | *sako* | From 18.4, around 59°N 118°E |
+| [[langfam-434n-1542e|Family 3]], 3.2 | millet, hemp, clay pot | \**sáko*; 18.4 *hagu* (\**hnágu*), *hoka* (\**hmóka*) | *sako*, *xaku*, *xoka* | After Proto-3.2 (about 3,000 years ago); *g* heard as *k* |
+| [[langfam-434n-1542e|Family 3]], 3.6 | healer; clay pot | \**dúre*; 18.3 *móka* | *ture*, *moxa* | After Proto-3.6 (about 2,600 years ago), early enough for *k* to become *x* |
+| [[langfam-428n-0576e|Family 7]], 7.2 | millet, bean, pig | \**sáko*, \**kepe*, \**hmangu* | *sako*, *kepe*, *mangu* | The voiceless nasal made plain |
+
+Features:
+- **Clause chaining.** 7.2 of [[langfam-428n-0576e|Family 7]] took the chain with tense only on the final verb, calquing \**-pa* and \**-ta-* with its own case endings, and the rule that a speaker holds the floor until the final verb. 3.6 of [[langfam-434n-1542e|Family 3]] borrowed 18.3's markers outright: *-pa* "same subject" and *-my* "same body, moved by something else" (\**-hmy*), with the custom of disowning acts and the *ture* who confirms it.
+- **Verb last.** 3.2, 31.4 of [[langfam-612n-1340e|Family 31]] and 10.4 of [[langfam-264n-0991e|Family 10]] put the verb at the end beside Family 18 farmers; 10.4 lives around the herders of 18.5.
+- **Numbers** went the other way: 18.5 and 18.6 count herds with 7.2's numerals.
