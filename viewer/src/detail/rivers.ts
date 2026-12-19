@@ -374,57 +374,98 @@ const ephBed = (w: number, br: number) => 0.5 * w * (1 + 3.2 * br);
  *  wooded ones.  y: lateral offset (m) from the axis, W: water width (m).  Writes
  *  MT[0..2] = water, vegetated island, bare bar coverage. */
 const MT = [0, 0, 0];
-const IR: number[] = [], IH: number[] = [], IP: number[] = [], IV: number[] = [];
-function threads(U: number, y: number, W: number, m: number, m2: number, br: number, seed: number, pxM: number) {
+const IR: number[] = [], IH: number[] = [], IP: number[] = [], IV: number[] = [], IA: number[] = [], IT: number[] = [];
+function threads(U: number, y: number, W: number, m: number, m2: number, br: number, seed: number, pxM: number, rc: number) {
   const mb = smooth01((br - 0.2) / 0.25);
   // fixed cell length along the flow (~widths): U counts widths from the mouth, in the
   // thousands, so a cell length that varied along the river would reshuffle every island
   const C = 8, per = 2;
-  const p0 = Math.min(0.85, m * (0.4 + 0.35 * mb + 0.15 * m2)), p1 = Math.min(0.8, 0.9 * mb * m);   // braided reaches: a second, smaller bar per cell
+  // islands come in clusters with long single-channel stretches between
+  // (each island is decided where it stands, by its midpoint, and fades in or out over a
+  // margin: a probability that crossed an island's number partway along would cut it square)
+  const cluAt = (u: number) => clamp01(0.2 + 1.5 * (vnoise(u / 45, seed + 9) - 0.5) + 0.5 * m);
   const c0 = Math.floor(U / C);
   let n = 0, sumH = 0;
-  for (let c = c0 - 3; c <= c0 + 3; c++) for (let k = 0; k < per; k++) {
+  for (let c = c0 - 4; c <= c0 + 3; c++) for (let k = 0; k < per; k++) {
     const id = c * 4 + k;
-    if (hash2(id, seed + 1) >= (k ? p1 : p0)) continue;
     const hl = hash2(id, seed + 2);
-    const len = C * (0.5 + 2.6 * hl * hl) * (k ? 0.45 : 1 - 0.35 * mb);
+    const len = C * (0.45 + 4 * hl * hl * hl) * (k ? 0.45 : 1 - 0.35 * mb);   // mostly small, a few very long
     const mid = (c + hash2(id, seed + 3)) * C;
     const t = (U - (mid - 0.5 * len)) / len;          // 0 at the downstream tail .. 1 at the head
     if (t <= 0 || t >= 1) continue;
-    const prof = Math.pow(Math.sin(Math.PI * Math.pow(t, 1.6)), 0.55);
-    const hi = Math.min(W * len * (0.03 + 0.04 * hash2(id, seed + 4)), 1.3 * W) * prof * Math.min(1, 1.5 * m);
-    // insertion sort by lateral slot
+    const clu = cluAt(mid);
+    const pk = k ? Math.min(0.8, 0.9 * mb * m * (0.4 + 1.2 * clu)) : Math.min(0.9, m * (0.4 + 0.35 * mb + 0.15 * m2) * (0.3 + 1.4 * clu));
+    const ex = clamp01((pk - hash2(id, seed + 1)) / 0.15);
+    if (ex <= 0) continue;
+    // rounded head upstream (a half-disc of the island's own half-width), long taper
+    // downstream; the outline wanders (no two islands the same shape)
+    const h0 = Math.min(len * (0.025 + 0.05 * hash2(id, seed + 4)), 1.3);          // half-width, in widths
+    const dh = (1 - t) * len / Math.max(3 * h0, 0.1);                            // head: a 3:1 half-ellipse
+    const head = dh >= 1 ? 1 : Math.sqrt(Math.max(0, 1 - (1 - dh) * (1 - dh)));
+    const tl = Math.min(1, t / (0.45 + 0.3 * hash2(id, seed + 7)));
+    const prof = head * Math.pow(Math.sin(0.5 * Math.PI * tl), 0.7 + 0.6 * hash2(id, seed + 8));
+    const hi = ex * W * h0 * prof * Math.min(1, 1.5 * m)
+      * (0.75 + 0.5 * vnoise(U / 2.5 + 17 * hl, seed + 10));
+    // lateral slot (fixed: slots that drifted could cross, swapping the order of two islands)
     const r = 0.1 + 0.8 * hash2(id, seed + 5);
+    // asymmetry: share of the island's width on its left
+    const a = 0.5 + 0.3 * (vnoise(U / 3 + 9 * hl, seed + 12) - 0.5);
     let j = n++;
-    while (j > 0 && IR[j - 1] > r) { IR[j] = IR[j - 1]; IH[j] = IH[j - 1]; IP[j] = IP[j - 1]; IV[j] = IV[j - 1]; j--; }
-    IR[j] = r; IH[j] = hi; IP[j] = prof; IV[j] = id;
+    while (j > 0 && IR[j - 1] > r) { IR[j] = IR[j - 1]; IH[j] = IH[j - 1]; IP[j] = IP[j - 1]; IV[j] = IV[j - 1]; IA[j] = IA[j - 1]; IT[j] = IT[j - 1]; j--; }
+    IR[j] = r; IH[j] = hi; IP[j] = prof; IV[j] = id; IA[j] = a; IT[j] = t;
     sumH += hi;
   }
   MT[1] = 0; MT[2] = 0;
-  if (!n) { MT[0] = clamp01((0.5 * W - Math.abs(y)) / pxM + 0.5); return; }
-  // keep within the belt the bounds allow
-  const allow = W * (1.3 * m + 0.7 * m2);
-  const sc = sumH > allow ? allow / sumH : 1;
-  const Wg = W * (1 + 0.15 * Math.min(1, sumH / W));    // split threads widen a little
+  const wob = W * 0.06 * (vnoise(U / 1.7, seed + 13) - 0.5), wob2 = W * 0.06 * (vnoise(U / 1.7, seed + 14) - 0.5);
+  if (!n) {
+    MT[0] = clamp01((0.5 * W + (y < 0 ? wob : wob2) - Math.abs(y)) / pxM + 0.5);
+    return;
+  }
+  // keep within the belt the bounds allow, and inside the bend: a belt wider than the
+  // bend's radius would fold over itself on the inside of the curve
+  const allow = Math.max(0, Math.min(W * (1.3 * m + 0.7 * m2), 0.55 * rc - 0.6 * W));
+  const sc = sumH > allow ? allow / Math.max(sumH, 1e-6) : 1;
+  const Wg = W * (1 + 0.15 * Math.min(1, sc * sumH / W));    // split threads widen a little
+  // water shares between the islands, unequal and varying along the river
+  let wsum = 0;
+  const G = MTG;
+  for (let i = 0; i <= n; i++) {
+    const d = (i < n ? IR[i] : 1) - (i ? IR[i - 1] : 0);
+    G[i] = d * (i < n ? 0.4 + 1.2 * vnoise(U / 4 + 3.7 * IV[i], seed + 15) : 1);
+    wsum += G[i];
+  }
   const T = Wg + 2 * sumH * sc;
-  let x = -0.5 * T, prevR = 0, isl = 0, bar = 0, out = 0;
+  const off = 0.35 * (sumH * sc) * (2 * vnoise(U / 25, seed + 21) - 1);
+  y -= off;
+  let x = -0.5 * T, isl = 0, bar = 0;
   for (let i = 0; i < n; i++) {
-    x += Wg * (IR[i] - prevR); prevR = IR[i];
-    const hi = IH[i] * sc, ci = x + hi;
-    x += 2 * hi;
-    const e = hi - Math.abs(y - ci);
+    x += Wg * G[i] / wsum;
+    const hw2 = 2 * IH[i] * sc, hl = hw2 * IA[i], hr = hw2 - hl;
+    const ci = x + hl;
+    x += hw2;
+    // each side's outline wanders on its own (scalloped, never two islands alike)
+    const id0 = IV[i];
+    const wl = hl * (0.7 + 0.6 * vnoise(U / 1.6 + 7.3 * id0, seed + 17)) * (0.9 + 0.2 * vnoise(U / 0.5 + 2.1 * id0, seed + 19));
+    const wr = hr * (0.7 + 0.6 * vnoise(U / 1.6 + 4.9 * id0, seed + 18)) * (0.9 + 0.2 * vnoise(U / 0.5 + 3.3 * id0, seed + 20));
+    const e = Math.min(y - (ci - wl), ci + wr - y), half = 0.5 * (wl + wr);
     const cov = clamp01(e / pxM + 0.5);
     if (cov <= 0) continue;
     const id = IV[i];
-    const veg = hash2(id, seed + 6) < 1 - 0.95 * Math.pow(br, 1.2);
-    const band = W * (0.03 + 0.2 * br) + 0.25 * (1 - IP[i]) * hi;   // sandy rim, bare tail
-    const core = veg ? clamp01((e - band) / pxM + 0.5) : 0;
+    const lh = hash2(id, seed + 2);           // long islands are old and stable: wooded
+    const veg = clamp01((1 - 0.95 * Math.pow(br, 1.2) + 0.9 * lh * lh * lh - hash2(id, seed + 6)) / 0.15);
+    // sandy rim of uneven width, bare tail; braided bars stay bare
+    const band = (W * (0.03 + 0.2 * br) + 0.25 * (1 - IP[i]) * half) * (0.5 + vnoise(U / 1.3 + 5.1 * id, seed + 16));
+    // a partly vegetated island is green from its head and bare towards its downstream
+    // tail, the green tapering to a point (never a translucent blend)
+    const bare = 1.1 * half * smooth01(((1 - veg) * 1.3 - IT[i]) / 0.3);
+    const core = clamp01((e - band - bare) / pxM + 0.5);
     isl = Math.max(isl, cov * core); bar = Math.max(bar, cov * (1 - core));
   }
-  out = clamp01((Math.abs(y) - 0.5 * T) / pxM + 0.5);
-  MT[0] = clamp01(1 - out - Math.max(isl, bar) - 0) * clamp01((0.5 * T - Math.abs(y)) / pxM + 0.5);
+  const edge = y < 0 ? 0.5 * T + wob : 0.5 * T + wob2;
+  MT[0] = clamp01(1 - Math.max(isl, bar)) * clamp01((edge - Math.abs(y)) / pxM + 0.5);
   MT[1] = isl; MT[2] = bar;
 }
+const MTG: number[] = [];
 
 // ---------------------------------------------------------------- channel planform
 /** smooth (C1) Catmull-Rom value noise in about [-1, 1] -- no plateaus at lattice points */
@@ -1100,6 +1141,7 @@ function drawOxbows(R: Raster, M: number, ok: Map<number, number>, pts: CP[], se
 let FS = 0;
 let fD = new Float32Array(0), fS = new Float64Array(0), fU = new Float64Array(0), fE = new Uint8Array(0), fN = new Float32Array(0), fK = new Int32Array(0), fT = new Float32Array(0);
 let fStamp = new Int32Array(0);
+let fRC = new Float64Array(0), fBR = new Float64Array(0), fAN = new Float64Array(0);
 let stampId = 0;
 
 function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
@@ -1160,12 +1202,61 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
         }
       }
   }
+  // bend radius along the channel, over a baseline of a few widths (not the small
+  // wiggles), held to the tightest value nearby
+  if (fRC.length < pts.length) { fRC = new Float64Array(pts.length * 2); fBR = new Float64Array(pts.length * 2); fAN = new Float64Array(pts.length * 2); }
+  {
+    const np = pts.length, cum = new Float64Array(np);
+    for (let i = 1; i < np; i++) cum[i] = cum[i - 1] + Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+    let a = 0, b = 0;
+    for (let i = 0; i < np; i++) {
+      const Lb = 1.5 * pts[i].w + 2 * pxM;
+      while (a < i && cum[i] - cum[a + 1] >= Lb) a++;
+      while (b < np - 1 && cum[b] - cum[i] < Lb) b++;
+      const P = pts[i], A = pts[a], B = pts[b];
+      const a1 = Math.atan2(P.y - A.y, P.x - A.x), a2 = Math.atan2(B.y - P.y, B.x - P.x);
+      let d = Math.abs(a2 - a1); if (d > Math.PI) d = 2 * Math.PI - d;
+      const L = 0.5 * (cum[b] - cum[a]);
+      fRC[i] = a === i || b === i ? Infinity : L / Math.max(d, 1e-6);
+    }
+    const tmp = Float64Array.from(fRC.subarray(0, np));
+    for (let i = 0, lo = 0, hi = 0; i < np; i++) {
+      const R = 2 * pts[i].w;
+      while (cum[i] - cum[lo] > R) lo++;
+      while (hi < np - 1 && cum[hi + 1] - cum[i] <= R) hi++;
+      let mn = Infinity;
+      for (let j = lo; j <= hi; j++) mn = Math.min(mn, tmp[j]);
+      fRC[i] = Math.min(mn, 1e7);
+    }
+    // braiding and anabranching indices averaged over ~10 widths: the vertex values can
+    // jump between neighbours, and islands would switch on and off as abruptly
+    for (let i = 0, lo = 0, hi = 0; i < np; i++) {
+      const R = 10 * pts[i].w;
+      while (cum[i] - cum[lo] > R) lo++;
+      while (hi < np - 1 && cum[hi + 1] - cum[i] <= R) hi++;
+      let sb = 0, sa = 0, sw = 0;
+      for (let j = lo; j <= hi; j++) { const wt = 1 - Math.abs(cum[j] - cum[i]) / (R + 1); sb += pts[j].br * wt; sa += pts[j].an * wt; sw += wt; }
+      fBR[i] = sb / sw; fAN[i] = sa / sw;
+    }
+    // then smoothed, so islands narrow gradually into a bend instead of being cut off
+    for (let pass = 0; pass < 2; pass++) {
+      tmp.set(fRC.subarray(0, np));
+      for (let i = 0, lo = 0, hi = 0; i < np; i++) {
+        const R = 3 * pts[i].w;
+        while (cum[i] - cum[lo] > R) lo++;
+        while (hi < np - 1 && cum[hi + 1] - cum[i] <= R) hi++;
+        let sm = 0;
+        for (let j = lo; j <= hi; j++) sm += Math.min(tmp[j], 60 * pts[j].w);
+        fRC[i] = sm / (hi - lo + 1);
+      }
+    }
+  }
   // pass 2: channel form in one coherent (along, across) frame
   for (const o of touched) {
     const k = fK[o], t = fT[o], A = pts[k], B = pts[k + 1];
     const s = fS[o], U = fU[o], nn = fN[o];
     const w = A.w + (B.w - A.w) * t, hw = w / 2;
-    const br = A.br + (B.br - A.br) * t, an = A.an + (B.an - A.an) * t;
+    const br = fBR[k] + (fBR[k + 1] - fBR[k]) * t, an = fAN[k] + (fAN[k + 1] - fAN[k]) * t;
     const m = eph ? 0 : multiM(br, an);
     const bed = eph ? ephBed(w, br) : multiHalf(w, br, an);
     const an_ = Math.abs(nn);
@@ -1183,7 +1274,7 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
     } else if (m > 0.02) {
       // split river: threads around lens islands (see threads()); fixed along-flow scale,
       // since U counts widths from the mouth and a varying divisor would smear the pattern
-      threads(U, nn, w, m, multiM2(br, an), br, seed + 13, pxM);
+      threads(U, nn, w, m, multiM2(br, an), br, seed + 13, pxM, fRC[k] + (fRC[k + 1] - fRC[k]) * t);
       water = MT[0]; isl = MT[1]; bar = MT[2];
     } else {
       water = clamp01((hw - an_) / pxM + 0.5);
