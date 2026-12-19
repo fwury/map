@@ -28,3 +28,111 @@ Family 152 (southeast Ēkudō highland isolate) is a language isolate of humans:
 
 It survives as a relic pocket inside the range of [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives, and it is now entirely surrounded by the farmers of Family 18. Its ancestor, here called Pre-152, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It was a language of short, unchanging words with tones, and it had no division between nouns and verbs: every content word was a predicate, and a "noun" was a predicate used to point something out. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | at least 3,000 years ago, in the mountains around 1°S 131°E; the line itself is 9,000 years old or more |
+| Homeland | cold, misty temperate rainforest at about 1,900 m, with over 4,000 mm of rain; hunting, trapping and gathering |
+| Typology | isolating; nominative–accusative; predicate first (verb–subject–object); three tones |
+| Signature | no noun–verb distinction: every content word is a predicate ("be a tree", "see"), and things are named by a determiner and a predicate, "the one that is a tree" |
+| Neighbours then | the ancestors of the isolate [[langfam-010s-1302e|Family 135]] to the south and of other ridge families since lost; the farmers of Family 18 arrived later |
+
+### Sounds
+
+**Consonants.** Seventeen: *p, t, k, b, d, g, m, n, ny, ŋ, s, h, l, r, w, y*, and a palatal stop written *c*. *h* occurs only at the start of a syllable. **Vowels:** *a, e, i, o, u*, and the diphthongs *ai, au*.
+
+**Tones.** Three, written with a silent final letter, as in some Earth orthographies for tone languages: no letter for a level mid tone, *-h* for a low breathy tone, and *-q* for a high, creaky tone that ends in a catch of the throat: \**lum* "be a tree", \**lumh* "be wet", \**lumq* "be heavy". Scholars think the tones grew from lost final consonants, *-h* from old fricatives and *-q* from an old glottal stop, which the oldest dialect still pronounces.
+
+**Syllables.** Every word is one syllable: a consonant, a vowel, and optionally *m, n* or *ŋ*, plus the tone letter.
+
+### Grammar
+
+**Everything is a predicate.** There are no nouns and verbs, only predicates. \**Purh* means "be a pig", \**kaw* "see", \**lum* "be a tree", and each can stand alone as a sentence: \**Purh!* "It's a pig!", \**Kaw* "(Someone) sees". To refer to something, a speaker puts a **determiner** before a predicate:
+
+| Determiner | Meaning |
+|---|---|
+| \**ta* | the one that…, near or in sight |
+| \**ŋo* | the one that…, out of sight; also respectful |
+| \**mi* | some one that…, not a particular one |
+
+So \**ta purh* is "the (one that is a) pig", and \**ta kaw* is "the one who sees, the watcher". Any predicate can name, and any can be said: \**Nehq ta kaw* "The watcher is a man", and \**Kaw ta nehq* "The man sees".
+
+**Order.** The predicate comes first, then the subject, then the object, each introduced by its determiner. **Particles** before the predicate mark tense and mood: \**ka* past, \**su* future, \**mu* not, \**ye* "may it be". A final \**yo* asks a question.
+
+**Pronouns:** \**ni* (I), \**hu* (you), \**ya* (we), \**hun* (you all); third persons are named by a determiner alone: \**ta* "this one", \**ŋo* "that one, he or she (respected)".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ka kaw ta nehq ta purh.* | PAST see DET be.man DET be.pig | The man saw the pig. |
+| \**Ka nehq ta kaw ta purh.* | PAST be.man DET see DET be.pig | The one who saw the pig was a man. |
+| \**Su lumh ta lum.* | FUT be.wet DET be.tree | The tree will be wet. |
+| \**Mu ŋau hu yo?* | NOT be.cold 2SG Q | Aren't you cold? |
+
+### Speech and use
+
+- **Names are descriptions.** A person's name was a predicate chosen at birth, "laughs", "is a bird", "walks at night", and was turned into a name by \**ŋo*. A name could therefore be said as a sentence about its owner; joking about names was a favourite pastime, and a serious insult when done before the owner's kin.
+- **The respectful far.** Elders, guests and spirits were spoken of with \**ŋo*, "the one out of sight", even when standing in front of the speaker. To use \**ta*, "this one here", of an elder was to point at them, and rude.
+- **Wishing.** Greetings and partings were wishes with \**ye*: \**Ye mu ŋau* "May (you) not be cold", the standard greeting of this cold, wet forest.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nehq* | be a man; a person | |
+| \**sim* | be a woman | |
+| \**laih* | be a child | |
+| \**bau* | be father to | |
+| \**nyin* | be mother to | |
+| \**ŋun* | be a ghost | |
+| \**dauq* | be a head | |
+| \**nyeh* | be an eye; to look | |
+| \**kom* | be a hand; to hold | |
+| \**tiq* | be a foot; to step | |
+| \**lum* | be a tree | |
+| \**lumh* | be wet | |
+| \**lumq* | be heavy | |
+| \**sauh* | be rain; to rain | |
+| \**muq* | be mist | |
+| \**ron* | be a stream; to flow | |
+| \**gaq* | be a stone; be hard | |
+| \**ci* | be fire; to burn | |
+| \**ham* | be a shelter | |
+| \**purh* | be a pig | |
+| \**bem* | be a bird | |
+| \**dauh* | be a marsupial | |
+| \**ŋaih* | be a fern | |
+| \**yuq* | be moss | |
+| \**hoq* | be the sun; be day | |
+| \**lun* | be the great moon; be a month | |
+| \**tih* | be the small moon | |
+| \**sen* | be a star | |
+| \**dum* | be night; be dark | |
+| \**kaw* | see | |
+| \**nam* | hear | |
+| \**kiq* | know | |
+| \**wom* | say | |
+| \**ŋam* | eat | |
+| \**suq* | drink | |
+| \**li* | go | |
+| \**ro* | come | |
+| \**nauq* | sleep; dream | |
+| \**teh* | die | |
+| \**ŋau* | be cold | |
+| \**pin* | be white | |
+| \**raq* | be red | |
+| \**ten* | be one | |
+| \**gih* | be two | |
+
+**Colours.** Three: \**pin* (white), \**dum* (dark: black, green, blue) and \**raq* (red, yellow).
+
+**Loans.** Loans from [[langfam-434n-1217e|Family 18]] are many, since it surrounds the language. They were cut to one syllable, and the lost syllable often left a tone: \**sáko* "millet" became *saq* "be millet", \**wéru* "dog" became *weh* "be a dog", and \**jumo* "house" became *yum*. All entered as predicates, like every other content word.
+
+### Today
+
+The language has about 52,000 speakers, in cold, wet forest around 1°S 131°E, an island of foragers and trappers in a sea of Family 18 farming villages. Its two dialects, upper and lower, differ mainly in tone: the upper keeps the creaky catch at the end of *-q* words, while the lower has turned it into a plain high tone. Almost every speaker is bilingual in a Family 18 language, which younger speakers use more and more even at home; in their speech, the determiner \**ta* is turning into a plain article, and words used often as names are losing their use as predicates. The language is considered threatened.

@@ -34,3 +34,170 @@ Family 87 (southeast Ēkudō lowland relics) is one of the old families of human
 
 [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (27 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (22 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (17 % of its borders), [[langfam-077s-1283e|Family 147 (southeast Ēkudō desert relics)]] (14 % of its borders), [[langfam-012s-1349e|Family 132 (southeast Ēkudō highland relics)]] (12 % of its borders), [[langfam-019s-1321e|Family 110 (southeast Ēkudō highland relics)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known only thinly. It was spoken 9,000 years ago or more, in the low country where savanna, thornscrub and patches of forest meet, long before the farmers of Families 12 and 18 or the Nahkhē of the coast arrived. Its daughters have borrowed heavily from all three, and much of its vocabulary is lost. What does survive, in every branch, is the frame of its verbs: an open class of uninflected "coverbs" and a closed class of about thirty "carrier" verbs that take all the endings. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 3°S 133°E |
+| Homeland | warm, inland low hills at about 550 m: savanna and dry forest, with thornscrub to the south and rainforest in the wetter valleys; foraging and grass-burning, with early yam gardens |
+| Typology | agglutinative, suffixing; ergative–absolutive; subject–object–verb, loosely; complex predicates |
+| Signature | a closed class of about thirty carrier verbs: every other verb meaning is built from an uninflected coverb plus one or two carriers |
+| Neighbours then | the ancestors of the highland families to the north and east ([[langfam-019s-1321e|Family 110]], [[langfam-012s-1349e|Family 132]]) and of the desert family to the southwest ([[langfam-077s-1283e|Family 147]]); other mosaic families on the coast, since lost |
+
+### Sounds
+
+**Consonants.** Twenty-four, with six places of articulation and no contrast of voicing. Stops are written *b, d, g*, though they were voiceless at the start of a word. Dentals are written with *h* (*dh, nh*), retroflexes with *r* (*rd, rn, rl*), palatals with *j* (*dj, nj*).
+
+| | Labial | Dental | Alveolar | Retroflex | Palatal | Velar |
+|---|---|---|---|---|---|---|
+| Stop | \**b* | \**dh* | \**d* | \**rd* | \**dj* | \**g* |
+| Nasal | \**m* | \**nh* | \**n* | \**rn* | \**nj* | \**ng* |
+| Prestopped nasal | \**bm* | | \**dn* | | | \**gng* |
+| Lateral | | | \**l* | \**rl* | | |
+| Rhotic | | | \**rr* (trill) | \**r* (glide) | | |
+| Glide | \**w* | | | | \**y* | |
+
+The **prestopped nasals** are rare sounds: a short stop released into a nasal, \**dnu* "fire" (/ᵈnu/). They arose from old stop–nasal clusters, and appear at the start of a few short roots and in the middle of longer ones (\**gubma* "blood").
+
+**Vowels.** Three: *a, i, u*. There is no length.
+
+**Syllables and stress.** Every word begins with a consonant. Words end in a vowel or in *l, rl, rr, n, rn*; coverbs may also end in a stop. Stress falls on the first syllable.
+
+### Nouns
+
+Nouns have no gender and mark number only when it matters, with \**-gurra* (many). Case is shown by suffixes:
+
+| Case | Suffix | Use |
+|---|---|---|
+| Absolutive | — | the one who sits, falls or goes; the one acted on |
+| Ergative | \**-ngu* (after a vowel), \**-du* (after a consonant) | the one who acts on something; also "with" an instrument |
+| Dative | \**-gi* | to, for |
+| Locative | \**-rda* | at, in |
+| Ablative | \**-nhi* | from; also "because of" |
+| Comitative | \**-barri* | with, having |
+
+The **ergative** marks the doer of a transitive act ("the man" in "the man speared the game"); the subject of an intransitive verb ("the man went") stays unmarked, like the object. It also marks tools.
+
+### Verbs
+
+This is the family's signature. The proto-language had only about **thirty inflecting verbs**, the **carriers**. Every other verb meaning was built by putting an uninflected **coverb** in front of a carrier. Coverbs were an open class: there were thousands, and new ones could be made at will, many of them sound-pictures.
+
+| Carrier | Basic meaning | Carries |
+|---|---|---|
+| \**yu-* | go | motion away; most intransitive actions |
+| \**wurr-* | come | motion toward; arrival; beginnings |
+| \**bi-* | hit | any act with impact: spear, chop, pound, stamp |
+| \**dha-* | put | placing, planting, burying, building |
+| \**gu-* | take | getting, picking, catching, carrying |
+| \**nja-* | give | giving, showing, teaching |
+| \**ma-* | sound | speech, song, calls, laughter, crying |
+| \**rda-* | fall | changes of state: break, die, ripen, become |
+| \**nhi-* | sit | states and positions |
+| \**dji-* | perceive | seeing, hearing, smelling, knowing |
+| \**bu-* | bite | eating, drinking, stinging |
+
+So \**barl yu-* (in.water go) is "swim" and \**barl gu-* (in.water take) "fetch water"; \**dhurrb bi-* (thrust hit) is "spear" and \**dhurrb rda-* (thrust fall) "be speared"; \**girl nhi-* (cold sit) is "be cold" and \**girl rda-* (cold fall) "become cold".
+
+Two carriers can be chained, the first bare and the second inflected: \**gu wurr-* (take come) "bring", \**gu yu-* (take go) "take away". The coverb always comes directly before the first carrier. The others among the thirty include "lie", "burn", "throw", "cut", "pull" and "stand".
+
+**Endings.** Only the last carrier takes endings: past \**-rnu*, present \**-ya*, future \**-ba*, and an irrealis \**-wi* ("would, might, should have"). The bare carrier is the command form.
+
+Scholars think the coverbs began as ideophones, sound-pictures used beside ordinary verbs, which slowly took over the work of meaning while the old verbs shrank to a few general ones.
+
+### Pronouns
+
+Pronouns distinguish three numbers and, in the first person, whether the hearer is included. Dual and plural are built with \**-bu* and \**-dji*. Pronouns take the same case endings as nouns.
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st, with you | | \**djarra* | \**djarra-dji* |
+| 1st, without you | \**garni* | \**garni-bu* | \**garni-dji* |
+| 2nd | \**bidha* | \**bidha-bu* | \**bidha-dji* |
+| 3rd | \**rnulu* | \**rnulu-bu* | \**rnulu-dji* |
+
+### Word order
+
+The coverb and its carriers stay together at the end of the clause. Before them, the order of the nouns was loose, since case endings showed who did what; the usual order was doer, then the one acted on (subject–object–verb). Adjectives follow the noun. Possessors take the dative and come first: \**garni-gi ngami* "my mother".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Rnulu-ngu djarlba dhurrb bi-rnu.* | 3SG-ERG game thrust hit-PST | He speared the game. |
+| \**Djarra barl yu-ba.* | 1INCL.DU in.water go-FUT | You and I will swim. |
+| \**Garni-ngu wirrga gu wurr-ya.* | 1SG-ERG firewood take come-PRES | I am bringing firewood. |
+| \**Bidha wanj ma-wi.* | 2SG giggle sound-IRR | You should laugh. (said to a guest: "be at ease") |
+
+### Speech and use
+
+- **The polite carrier.** A request stated with a bare carrier, \**Wirrga gu!* "Firewood, take!", was blunt, fit for children and close kin. To ask an equal, one used the irrealis: \**Wirrga gu-wi* "firewood might be taken". To an elder, one gave only the coverb and let the elder choose the carrier: \**Wirrga...* "Firewood..."
+- **Directions.** Space was told by the sun and the rains: \**wudju* (sunrise side), \**rdala* (sunset side), \**ngaba* (the rain side, north, where the forest was) and \**djurru* (the dust side, south, toward the thornscrub). The greeting was \**Ngana-rda yu-ya?* "Where are you going?", and the answer named a side, never a place: \**Ngaba-rda* "rain-side-ward".
+- **Kin and joking.** Kinship was of the Omaha type: a mother's brother's son was called "mother's brother" too. With the father's sister's children a speaker had a joking relationship, in which rough teasing was expected.
+
+### Vocabulary
+
+The vocabulary is that of foragers in mixed savanna and forest, burning the grass to drive game and to bring on new growth. Coverbs are marked "cv", carriers "carrier".
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**mardu* | person | |
+| \**djalu* | child | |
+| \**babu* | father; father's brother | |
+| \**ngami* | mother; mother's sister | |
+| \**ganggu* | mother's brother; his son | Omaha-type merging |
+| \**rnanhi* | father's sister's child | the joking kin |
+| \**garlu* | head | |
+| \**mirni* | eye | |
+| \**djarrga* | mouth | |
+| \**marra* | hand | |
+| \**djina* | foot | |
+| \**gubma* | blood | |
+| \**dnu* | fire | |
+| \**wirrga* | firewood | |
+| \**bardi* | water | cf. the coverb \**barl* "in water" |
+| \**gulwa* | rain; the wet season | |
+| \**djurru* | dust; the south | |
+| \**ngaba* | the rain side, north | |
+| \**wudju* | sunrise; the east | |
+| \**rdala* | sunset; the west | |
+| \**marrga* | grass; grassland | |
+| \**djirrba* | thorn; thornscrub | |
+| \**wurdu* | yam | |
+| \**dhalu* | yam garden | |
+| \**gunhdi* | digging stick | |
+| \**djarra* | spear | Same sound as "we two", probably by chance |
+| \**djarlba* | grazing game | |
+| \**garrbi* | sun | |
+| \**bunu* | the great moon; a month | |
+| \**dhidhi* | the small moon | |
+| \**djindi* | star | |
+| \**gani* | dark | colour: black, green, blue |
+| \**barla* | light | colour: white, yellow |
+| \**gubmagubma* | red | "blood-blood" |
+| \**djarnu* | ghost | |
+| \**dhurrb* | thrust (cv) | |
+| \**barl* | in water (cv) | |
+| \**wanj* | giggle, laugh (cv) | |
+| \**girl* | cold (cv) | |
+| \**rdirr* | burning grass (cv) | \**rdirr wa-* "burn off the grass" |
+| \**ngarl* | die (cv) | \**ngarl rda-* "die" |
+| \**wiyi* | one | |
+| \**budhu* | two | |
+| \**marla* | three | |
+| \**gurra* | many | Also the plural \**-gurra* |
+
+**Colours.** Three basic terms: \**gani* (dark: black, green, blue), \**barla* (light: white, yellow) and \**gubmagubma* (red).
+
+**Loans.** The later farmers and seafarers left many loans in the daughters, all taken into the coverb class:
+- From the Nahkhē ([[langfam-443n-1188e|Family 14]]): \**sinawa* "salt water, brine" became *djinawa* "salt" in Branch 87.1, with *s* heard as *dj*.
+- From [[langfam-366s-1352e|Family 12]]: \**ṣə́ŋ* "pig" became *rdangu* in Branch 87.2, the retroflex *ṣ* heard as *rd* and a final vowel added; \**bə́ṇ* "grain" became *barn*, a coverb used with \**dha-* "put" for "sow grain".
+- From [[langfam-434n-1217e|Family 18]]: \**sáko* "millet" became *djagu* in both main branches.
+
+### In the daughters
+
+- **Branch 87.1** (about 431,000 speakers, around 3°S 134°E) has kept the most carriers, about eighteen. Its larger sub-branch, 87.1.1 (about 287,000, farmers of the dry forest), has made the carrier \**rda-* "fall" into a passive; the smaller, 87.1.2 (about 144,000, in dry thornscrub around 4°S 134°E), lives by gathering and trapping in country with 600 mm of rain, and has built new coverbs for waterholes and tracks; the prestopped nasals survive only here. 
+- **Branch 87.2** (about 262,000, around 3°S 132.5°E) has gone furthest down the family's road: its carriers have shrunk to five and fused with the coverbs, so that \**barl yu-* "swim" became a single verb *barlyu*. It has turned into an ordinary verb-final language with a large open verb class again. Its savanna sub-branch 87.2.1 (about 202,000) keeps cattle, with words from Family 12; the forest sub-branch 87.2.2 (about 60,000, at 1,100 m in rainforest) has borrowed heavily from Family 110.
+- **Branch 87.3** has 21 speakers, all old, around 2°S 135°E, among speakers of Family 132. It is the only branch to keep all three numbers of the pronouns and the ergative on pronouns, and scholars have recorded it closely.

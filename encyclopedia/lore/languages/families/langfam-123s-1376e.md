@@ -26,3 +26,95 @@ Family 172 (southeast Ēkudō highland isolate) is a language isolate of humans:
 
 [[langfam-131s-1389e|Family 159 (southeast Ēkudō highland relics)]] (50 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (35 % of its borders), [[langfam-118s-1368e|Family 140 (southeast Ēkudō highland relics)]] (8 % of its borders), [[langfam-112s-1386e|Family 161 (southeast Ēkudō highland relics)]] (8 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. Its ancestor, here called Pre-172, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It was spoken in one of the wettest places in the southeast, a cold mountain forest with nearly 5,000 mm of rain, and it marked every noun as wet or dry: wet for the forest, the raw and the wild; dry for the hearth, the cooked and the made. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | at least 3,000 years ago, in the mountains around 12°S 138°E; the line itself is 9,000 years old or more |
+| Homeland | cold, dripping temperate rainforest at about 2,300 m; hunting, trapping and gathering, with smoke-houses for meat |
+| Typology | agglutinative; active–stative; subject–object–verb; postpositions |
+| Signature | wet and dry marking: every noun takes a suffix for "wet" (wild, raw, of the forest) or "dry" (of the hearth, cooked, made, safe) |
+| Neighbours then | the ancestors of [[langfam-131s-1389e|Family 159]], [[langfam-112s-1386e|Family 161]] and [[langfam-118s-1368e|Family 140]]; Family 12 came later |
+
+### Sounds
+
+Seventeen consonants: *p, t, k, kw, b, d, g, gw, m, n, ŋ, s, h, l, r, w, y*. Five vowels, *a, e, i, o, u*. A short vowel after a voiceless consonant at the end of a word is whispered, and is written with a breve: \**kwesu-tĭ* "cooked taro", \**hopă* "bark cloak". Words are cited as they sound at the end of a word. Syllables are CV or CVN; stress falls on the first syllable.
+
+### Grammar
+
+**Wet and dry.** The family's signature is that a noun is never bare. It takes **wet** \**-wa* or **dry** \**-tĭ*, and the choice is the speaker's, though each thing has its usual state:
+
+| Wet \**-wa* | Dry \**-tĭ* |
+|---|---|
+| a living animal; raw meat | meat that has been smoked or cooked |
+| raw taro | cooked taro |
+| a person out in the forest; a stranger | a person at the hearth; kin; a guest once welcomed |
+| a corpse before smoking; a newborn before naming | an ancestor whose body has been smoked; a named child |
+| rain, streams, moss, the forest itself | fire, the house, tools, cloth |
+
+The pairing reflects a belief about the world: wetness belonged to the forest and its spirits, which were cold and dangerous; dryness to the hearth, which made things human and safe. The dead were smoked over the fire until they were dry, and only then became ancestors. So \**kota-wa* is "a child out in the rain", and \**kota-tĭ* "a child at home".
+
+**Active–stative alignment.** The verb takes a prefix for its subject, from one of two sets: **agent** prefixes for acts done by will (\**na-* I, \**ku-* you), **patient** prefixes for things that happen to one, and for objects (\**ŋi-* me, \**mo-* you). Third persons take no prefix. Tense is a suffix: \**-ke* past, \**-o* non-past.
+
+**Order.** Subject, object, verb, with postpositions (\**pa* "at", \**sun* "to", \**ime* "from").
+
+**Pronouns:** \**hino* (I), \**gwena* (you), \**alu* (he, she), with plural \**-ŋen*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Hino kwesu-tĭ na-gwiŋa-ke.* | 1SG taro-DRY 1.AGENT-eat-PAST | I ate the cooked taro. |
+| \**Kota-wa ŋole-ke, ŋi-ŋole-o.* | child-WET be.cold-PAST 1.PATIENT-be.cold-NONPAST | The child got cold out there; I'm cold. |
+
+### Speech and use
+
+- **Drying the guest.** A visitor arrived wet, \**-wa*, and was spoken of so until the host sat them by the fire and said \**Gwena-tĭ* "You (are) dry". From then on the guest was "dry", and could not be harmed in that house.
+- **Insult.** To call a kinsman "wet" was to call him a stranger or a forest spirit, and was the gravest insult.
+- **Rain talk.** On the wettest days, speakers avoided naming the forest at all, and spoke of it only as \**ŋa-wa* "the wet one".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**baŋu* | person | |
+| \**kotă* | child | |
+| \**dume* | father | |
+| \**lele* | mother | |
+| \**gubi* | head | |
+| \**seno* | eye | |
+| \**hapŭ* | hand | |
+| \**ŋa* | the forest; wetness | |
+| \**yokă* | spirit | usually wet |
+| \**bolu* | ancestor | always dry |
+| \**heme* | rain | |
+| \**ruŋu* | stream | |
+| \**mosĭ* | moss | |
+| \**ită* | fire | always dry |
+| \**ono* | house | |
+| \**kunu* | smoke-house | |
+| \**hopă* | bark cloak | |
+| \**kwesŭ* | taro | |
+| \**dagwi* | pig | |
+| \**pikĭ* | bird | |
+| \**laba* | sun; day | |
+| \**mumu* | the great moon; a month | |
+| \**tikĭ* | the small moon | |
+| \**nebe* | night | |
+| \**gwiŋa* | eat | |
+| \**ŋole* | be cold | |
+| \**sapŭ* | smoke, dry over fire | |
+| \**rana* | go | |
+| \**geni* | see | |
+| \**yotŭ* | die | patient prefixes |
+| \**tem* | one | |
+| \**aru* | two | |
+
+**Loans.** Family 12 words entered with a wet or dry suffix like any other noun: \**tôl* "house" became *tolu-tĭ*, a farmer's house, and \**ṣə́ŋ* "pig" became *seŋu*, "a live pig" with \**-wa*, "pork" with \**-tĭ* ([[langfam-366s-1352e|Family 12]]).
+
+### Today
+
+The language has about 21,000 speakers, in cold rainforest around 12.5°S 138°E. Its two dialects, upper and lower, differ mostly in vocabulary. Most speakers are bilingual in a Family 12 language and many in a Family 159 language as well. The wet and dry suffixes survive in all speech, but younger speakers choose them by habit, not by state, so that "cooked taro" and "raw taro" are both often \**kwesu-tĭ*. Children still learn the language in the upper villages; it is considered threatened.

@@ -26,3 +26,123 @@ Family 143 (southeast Ēkudō highland isolate) is a language isolate of humans:
 
 [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (71 % of its borders), [[langfam-010s-1302e|Family 135 (southeast Ēkudō highland isolate)]] (17 % of its borders), [[langfam-019s-1321e|Family 110 (southeast Ēkudō highland relics)]] (12 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. Its ancestor, here called Pre-143, is reached only by internal reconstruction and by comparing its three dialects, so it is shallower and less certain than the proto-language of a family. Its grammar sorts every noun not by kind or shape, but by the regard in which it is held: cherished, plain or despised. And its speakers, fearing the envy of spirits, have always called their most precious things despised. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | at least 3,000 years ago, in the ridges around 1°S 132°E; the line itself is 9,000 years old or more |
+| Homeland | cool, very wet montane forest at about 1,700 m; hunting, gathering and small gardens of yams |
+| Typology | agglutinative, prefixing; nominative–accusative; verb–object–subject; three noun classes by regard |
+| Signature | protective disparagement: prized things are named in the despised class, to hide them from envious spirits |
+| Neighbours then | the ancestors of the isolate [[langfam-010s-1302e|Family 135]] to the west and of [[langfam-019s-1321e|Family 110]] to the east; the farmers of Family 18 arrived later |
+
+### Sounds
+
+**Consonants.** Fifteen. *x* is /ʃ/, as in Basque or old Spanish.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Fricative | | \**s* | \**x* | | \**h* |
+| Lateral | | \**l* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five oral vowels, *a, e, i, o, u*, and five nasal ones, written with an ogonek hook as in Polish or Navajo: *ą, ę, į, ǫ, ų*. The nasal vowels come from lost final nasals: dialect words ending in *-ąn* beside *-ą* show the change half done. **Syllables:** CV only; stress on the last syllable of the root.
+
+### Grammar
+
+**Regard classes.** Every noun takes one of three prefixes:
+
+| Class | Prefix | Default members |
+|---|---|---|
+| Cherished | \**ką-* | the sun, the great moon, rain, guests, other people's things |
+| Plain | \**ti-* | most people, animals, plants, tools, food |
+| Despised | \**xǫ-* | ghosts, rot, excrement, enemies, sickness |
+
+Each noun has a usual class, but the speaker may move it, and moving it says something. A plain noun put in the cherished class is praised; put in the despised class, it is insulted, or it is being **protected** (see below). Adjectives and the verb agree with the class of the subject: cherished \**ę-*, plain \**i-*, despised \**ų-*.
+
+**Protective disparagement.** The family's signature is that a speaker names his or her own most precious things with the despised prefix. A newborn child is \**xǫ-lilu* "wretched little thing", a prize pig \**xǫ-kopa* "rotten pig", a good yam harvest \**xǫ-kexi* "worthless yams". The belief behind it is that spirits are envious and take what is praised; a thing called despised is not worth their taking. The rule runs the other way for others' things, which are named in the cherished class as a courtesy. A speaker who called their own child \**ką-lilu* was boasting, and was thought to be putting the child in danger.
+
+**The verb.** The verb takes prefixes: agreement (\**nį-* "I", \**hą-* "you", or the class prefix of a third person), then tense (\**wa-* past, \**se-* future; present unmarked), then the root.
+
+**Order.** Verb, object, subject: the doer comes last. Possessors follow the noun: \**xǫ-kopa nų* "my (rotten) pig". There are prepositions.
+
+**Pronouns.** \**nų* (I), \**hą* (you), with plural \**-mo*: \**nų-mo* (we). Third persons are referred to with the class prefix alone: \**ti* "he, she, it (plain)", \**ką* "the honoured one".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**I-wa-tupę ti-kexi ti-wado.* | PLAIN-PAST-eat PLAIN-yam PLAIN-man | The man ate the yam. |
+| \**Nį-wa-dexi xǫ-lilu.* | 1SG-PAST-bear DESP-child | I have borne a wretched little thing. (a mother announcing a healthy child) |
+| \**Ų-se-mįla xǫ-kopa nų.* | DESP-FUT-grow.fat DESP-pig 1SG | My rotten pig will get fat. (said of one's best pig) |
+| \**Ę-tęsa ką-mulo hą.* | CHER-be.fine CHER-house 2SG | Your house is splendid. |
+
+### Speech and use
+
+- **Praise and deflection.** Praise of another's thing, in the cherished class, had to be deflected by its owner with the despised class: "Your pig is splendid." "This rotten pig? It's nothing." Accepting praise without the deflection was rude and dangerous.
+- **Names.** Children received a despised name at birth, used until they were grown and safe: "Excrement", "Ugly", "Rot". Adults took a plain name, and the cherished class was used of a person only after their death, once they could no longer be taken.
+- **Insult.** To call another person's thing despised was the strongest insult, since it borrowed the protective form for scorn. Disputes began with it.
+
+### Vocabulary
+
+Nouns are cited with their usual prefix.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ti-wado* | man | |
+| \**ti-xesę* | woman | |
+| \**ti-lilu* | child | usually \**xǫ-lilu*, protected |
+| \**ti-bapo* | father | |
+| \**ti-mįma* | mother | |
+| \**ką-yolą* | guest, stranger | |
+| \**xǫ-sįhe* | ghost | |
+| \**xǫ-tapu* | sickness | |
+| \**xǫ-gume* | rot | |
+| \**ti-kąpo* | head | |
+| \**ti-ŋolo* | eye | |
+| \**ti-hasi* | hand | |
+| \**ti-pewa* | foot | |
+| \**ti-lomę* | heart | |
+| \**ti-kexi* | yam | |
+| \**ti-tuwo* | garden | |
+| \**ti-kopa* | pig | |
+| \**ti-melu* | bird | |
+| \**ti-sabe* | marsupial | |
+| \**ti-mulo* | house | |
+| \**ti-hįdo* | fire | |
+| \**ti-ŋewe* | tree | |
+| \**ti-dolo* | stone | |
+| \**ką-yowa* | rain | |
+| \**ti-pume* | mist | |
+| \**ti-sexo* | stream | |
+| \**ką-hesų* | sun; day | |
+| \**ką-lobę* | the great moon; a month | |
+| \**ti-pipi* | the small moon | |
+| \**ti-mexe* | star | |
+| \**ti-guwą* | night | |
+| \**tupę* | eat | |
+| \**dexi* | bear (a child) | |
+| \**mįla* | grow fat; thrive | |
+| \**tęsa* | be fine | |
+| \**hawo* | go | |
+| \**loki* | come | |
+| \**sagu* | see | |
+| \**weno* | say | |
+| \**muxi* | die | |
+| \**bųwa* | sleep | |
+| \**ŋą* | one | |
+| \**yębo* | two | |
+
+**Colours.** Four: \**sįse* (white), \**kumu* (black), \**ędę* (red) and \**loyo* (yellow, green).
+
+**Loans.** Later loans come from [[langfam-434n-1217e|Family 18]], which surrounds most of the language. Farm words all entered the plain class. Family 18's voiceless *hm* was heard as nasality on the next vowel: \**hmóka* "clay pot" became *ti-mǫka*, and \**tsókwa* "digging stick" became *ti-sokwa*.
+
+### Today
+
+The language has about 106,000 speakers, in cool wet forest around 1°S 131.5°E. Its three dialects differ in how freely they move nouns between classes: the western dialect, nearest Family 135, keeps the protective use for children, pigs and crops; the eastern, among Family 18 villages, keeps it only for children. Nearly all adults speak a Family 18 language too. The language is still learned by most children, but the regard prefixes are weakening in their speech, which uses the plain class for almost everything new.

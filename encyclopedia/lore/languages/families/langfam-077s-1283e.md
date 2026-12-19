@@ -33,3 +33,120 @@ Family 147 (southeast Ēkudō desert relics) is one of the old families of human
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (45 % of its borders), [[langfam-031s-1329e|Family 87 (southeast Ēkudō lowland relics)]] (40 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (15 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the hot thornscrub of the southwest, where rain falls in a few storms a year and runs off at once down sandy channels that are dry for the rest of it. Its two branches are close neighbours today, but they have been apart a long time and share less than half their basic words. The reconstruction is thin, but the core of the language is clear: everything has a place relative to a dry riverbed. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 8°S 128°E |
+| Homeland | hot, dry thornscrub at about 300 m, with about 640 mm of rain in a few storms; hunting and gathering along the dry channels, with seasonal camps at soaks dug in the riverbeds |
+| Typology | agglutinative, suffixing; split ergative (nouns ergative, pronouns nominative–accusative); free word order |
+| Signature | directions by dry riverbeds: places and movements are told as toward the head of the bed, toward its mouth, into it, or out of it |
+| Neighbours then | the ancestors of [[langfam-031s-1329e|Family 87]] in the savanna to the north and of the desert isolate [[langfam-094s-1290e|Family 158]] to the south |
+
+### Sounds
+
+**Consonants.** Sixteen. *ç* is /tʃ/, and *ħ* is a voiceless **pharyngeal** fricative, a harsh *h* made deep in the throat. The pharyngeal is shared with Family 158, the other old desert language, and is the clearest areal feature of the dry west.
+
+| | Labial | Alveolar | Postalveolar | Velar | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**ç* (/tʃ/) | \**k* | | |
+| Nasal | \**m* | \**n* | | \**ŋ* | | |
+| Fricative | | \**s* | | | \**ħ* | \**h* |
+| Liquid | | \**l*, \**r* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+**Vowels.** Five: *a, e, i, o, u*. **Syllables:** words may end in clusters of a sonorant and a stop or fricative (*-rt, -lk, -nç, -lħ*), which give the language its look: \**kurt* "man", \**ħalk* "dry riverbed".
+
+### Grammar
+
+**Split ergativity.** Nouns are ergative: the doer of a transitive act takes \**-ħa*, while the object and an intransitive subject are unmarked. Pronouns are the other way round: the subject is unmarked and the object takes \**-na*. So in "the man speared the game" only "the man" is marked, but in "the snake bit me" both the snake (\**-ħa*) and "me" (\**-na*) are marked. The split follows a common path: speakers are most often the doers of acts, and nouns most often the undergoers, so each is marked when it plays its less usual part.
+
+**Free order.** Because the endings show who did what, word order was free and used for emphasis: the first word was the most important.
+
+**Riverbed directions.** The family's signature is its frame of space. Directions were not told by the sun or by left and right but by the nearest dry riverbed, \**ħalk*, or, in open country, by the main bed of the district. Four direction cases did the work:
+
+| Case | Suffix | Meaning |
+|---|---|---|
+| Bed-head | \**-pirt* | toward the head of the bed, up the channel |
+| Bed-mouth | \**-ulk* | toward the mouth of the bed, down the channel |
+| Bed-in | \**-ħat* | toward the bed, into the channel |
+| Bed-out | \**-ens* | away from the bed, out onto the scrub |
+
+The same four were used at every scale: across a camp ("pass the bowl bed-head-ward"), across a day's walk, and of the body, so that a person had a "bed-mouth hand" that changed when they turned round. Other cases: \**-ki* "at, in", \**-ru* "to", \**-tim* "from".
+
+**Verbs** take tense suffixes (\**-tu* past, \**-i* non-past, \**-ħe* future) and no person endings.
+
+**Pronouns:** \**taħi* (I), \**nis* (you), \**olk* (he, she), with plural \**-ma*: \**taħi-ma* (we).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kurt-ħa ilma ħaç-tu.* | man-ERG game spear-PAST | The man speared the game. |
+| \**Taħi ilma ħaç-tu.* | 1SG game spear-PAST | I speared the game. |
+| \**Taħi-na ŋarlu-ħa wunç-tu.* | 1SG-ACC snake-ERG bite-PAST | A snake bit me (me, of all people). |
+| \**Olk-ma ħalk-pirt yel-ħe, sopu-ru.* | 3-PL bed-HEAD go-FUT soak-TO | They will go up the bed, to the soak. |
+
+### Speech and use
+
+- **Who you are is where your bed runs.** A stranger was asked \**Ħalk-ki nis?* "At which bed (are) you?" and answered with the name of a riverbed. People were known by their beds, and a marriage joined two beds.
+- **Asking for water.** Water was never asked for directly. A thirsty visitor said \**Ħalk taħi-ki* "The bed is in me" (I am dry as a riverbed), and the host offered water without a word.
+- **Storm speech.** When a storm filled the beds, the water was spoken of as a visitor, \**Ħalk yel-i* "the bed walks", and no one went bed-in while it ran.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kurt* | man; person | |
+| \**anye* | woman | |
+| \**pirç* | child | |
+| \**hapa* | father | |
+| \**emi* | mother | |
+| \**muħu* | head | also "head of a riverbed" (cf. \**-pirt*?) |
+| \**nolk* | eye | |
+| \**rima* | hand | |
+| \**taru* | foot; track | |
+| \**ħulu* | ghost | |
+| \**ħalk* | dry riverbed | |
+| \**sopu* | soak: a hole dug in the bed for water | |
+| \**kalħ* | water | |
+| \**ħawa* | storm; flood | |
+| \**perç* | sand | |
+| \**tunt* | stone | |
+| \**ilma* | game, meat | |
+| \**ŋarlu* | snake | |
+| \**ħirk* | thornbush | |
+| \**wolu* | seed; seed cake | |
+| \**sima* | edible root | |
+| \**ura* | fire | |
+| \**kaya* | camp | |
+| \**rolt* | sun; day | |
+| \**ninu* | the great moon; a month | |
+| \**çiçi* | the small moon | |
+| \**mirk* | star | |
+| \**olħ* | night | |
+| \**yel-* | go, walk | |
+| \**manç-* | come | |
+| \**ħaç-* | spear | |
+| \**wunç-* | bite | |
+| \**ike-* | see | |
+| \**taħe-* | hear | |
+| \**pul-* | eat | |
+| \**nak-* | drink | |
+| \**ħuk-* | dig | |
+| \**sore-* | sleep | |
+| \**març-* | die | |
+| \**ukal* | one | |
+| \**piru* | two | |
+
+**Colours.** Three: \**pule* (white, pale, dusty), \**olħ* (black, also "night") and \**rerç* (red, also "fire-coloured").
+
+**Loans.** From [[langfam-031s-1329e|Family 87]], the old neighbour to the north, came \**djarlba* "grazing game", borrowed as *çarlpa* in both branches. From [[langfam-366s-1352e|Family 12]], whose farmers lie along almost half the family's border, came \**dâk* "water", which became *tak*, used of water from a dug well, never from a soak.
+
+### In the daughters
+
+- **Branch 147.1** (about 50,000 speakers, around 4°S 131°E, in thornscrub at about 300 m, hunters and gatherers) keeps all four direction cases and has added a fifth, for "along the bank".
+- **Branch 147.2** (about 32,000, around 4.5°S 131.5°E, in the same country) has turned the bed-head and bed-mouth cases into "north" and "south" for the young, since the main bed of its country runs that way, while the old still reckon by the nearest bed. It has lost the pharyngeal, which became *h*.

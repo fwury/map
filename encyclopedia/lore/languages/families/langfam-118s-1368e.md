@@ -33,3 +33,121 @@ Family 140 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (52 % of its borders), [[langfam-112s-1386e|Family 161 (southeast Ēkudō highland relics)]] (18 % of its borders), [[langfam-131s-1389e|Family 159 (southeast Ēkudō highland relics)]] (13 % of its borders), [[langfam-146s-1381e|Family 175 (southeast Ēkudō highland isolate)]] (8 % of its borders), [[langfam-153s-1386e|Family 177 (southeast Ēkudō highland isolate)]] (4 % of its borders), [[langfam-103s-1380e|Family 120 (southeast Ēkudō highland relics)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the cold, open páramo near 12°S 137°E, among the highest inhabited grasslands of the southeast. Its two branches are clearly related but far apart, and the reconstruction is thin. Two features stand out: the object of a verb comes first in the sentence, before the subject, and verbs carry endings that say how the action fits into a journey. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 137°E |
+| Homeland | cold, misty alpine grassland (páramo) at about 2,450 m, with cloud forest in the valleys; hunting, gathering of roots and seeds, and long seasonal walks between the valleys and the high grass |
+| Typology | agglutinative, suffixing; ergative–absolutive; object–subject–verb |
+| Signature | associated motion: verb suffixes that place an action within a journey ("do while going", "go and do", "do and come back") |
+| Neighbours then | the ancestors of the other relic families of the southern highlands: [[langfam-112s-1386e|Family 161]], [[langfam-131s-1389e|Family 159]], [[langfam-103s-1380e|Family 120]], and the isolates [[langfam-146s-1381e|Family 175]] and [[langfam-153s-1386e|Family 177]] |
+
+### Sounds
+
+**Consonants.** Seventeen. The spelling is digraph-heavy: *tz* is /ts/, *tx* /tʃ/, *ll* the voiceless lateral fricative /ɬ/ (as in Welsh), and *ng* /ŋ/.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | |
+| Affricate | | \**tz* | \**tx* | | |
+| Fricative | | \**s*, \**ll* (/ɬ/) | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ng* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Four: *i, e, a, u*. There is no *o*. **Syllables:** (C)V(C), with codas *n, l, r, s, tx*; stress on the first syllable.
+
+### Grammar
+
+**Ergative alignment.** The doer of a transitive act takes \**-llu*; the one acted on, and the subject of an intransitive verb, are unmarked. Other cases: \**-pi* "in, at", \**-tzi* "to, for", \**-mu* "from".
+
+**Object first.** The unmarked order is **object, subject, verb**. The unmarked noun, the absolutive, is the topic and comes first; the marked doer follows; the verb closes the clause. With intransitive verbs the order is simply subject–verb. Scholars think the order arose from fronting the topic: in an ergative language the unmarked noun is the one the story is about, and here that habit hardened into a rule. Adjectives and possessors follow the noun.
+
+**Associated motion.** The family's signature is a set of verb suffixes that tell how an action fits into a movement. On the high páramo, where people walked for days between valleys and every errand was a journey, these suffixes are found on most verbs in narrative.
+
+| Suffix | Meaning | Example |
+|---|---|---|
+| \**-llai* | while going away | \**kus-llai* "eat on the way out" |
+| \**-tzup* | while coming here | \**kus-tzup* "eat on the way back" |
+| \**-kia* | go and then do | \**pi-kia* "go and fetch" |
+| \**-hatx* | do and come back | \**pi-hatx* "fetch and come back" |
+| \**-payu* | in passing, without stopping | \**tak-payu* "cut in passing" |
+| \**-ture* | while following someone | \**era-ture* "sing following (in a line)" |
+
+The suffix comes right after the root, before tense: past \**-te*, non-past \**-i*. The verb has no person endings.
+
+**Pronouns:** \**nare* (I), \**kiu* (you), \**heta* (he, she), with plural \**-txe*: \**nare-txe* (we). They take case like nouns.
+
+**Numbers.** The family counted on the body, like [[langfam-074s-1366e|Family 112]] to the north, from which the system came by way of Family 120's country. It took over several of the point names: \**kun* (elbow, eight) and \**gog* (thumb, five), which this family pronounced \**kun* and \**kuk*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ngulla aitx-llu tak-payu-te.* | firewood man-ERG cut-IN.PASSING-PAST | The man cut firewood as he went by. |
+| \**Tzura ama-llu pi-kia-i.* | water mother-ERG fetch-GO.AND-NONPAST | Mother is going to fetch water. |
+| \**Hiru huta-tzup-te.* | child run-COMING-PAST | The child came running back. |
+| \**Llemi nare-txe-llu was-hatx-te.* | root.food 1-PL-ERG dig-AND.BACK-PAST | We went and dug roots and came back. |
+
+### Speech and use
+
+- **The journey greeting.** People meeting on a track asked \**Ina-hatx-i?* "Doing what and coming back?", and were answered with a verb and its motion suffix alone: \**Was-kia* "Going to dig." No names were used on the open grass, for fear that the mist spirits, \**hulla*, would hear them.
+- **Kin.** Kinship was of the Sudanese type, the most descriptive known: almost every relative had a separate term, and cousins were named by the exact link, "father's brother's son" and so on.
+- **Mist talk.** In thick mist, which closed the páramo most afternoons, speakers kept to short calls and the suffix \**-ture*: \**Era-ture-i!* "Sing, following!", so that a line of walkers kept together by voice.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ilun* | person | |
+| \**aitx* | man | |
+| \**selu* | woman | |
+| \**hiru* | child | |
+| \**apa* | father | (?) |
+| \**ama* | mother | (?) |
+| \**kiru* | head | |
+| \**unar* | eye | |
+| \**kun* | elbow; eight | loan from Family 112 |
+| \**hulla* | mist spirit | |
+| \**ulla* | mist | |
+| \**tzura* | water | |
+| \**ewal* | rain | |
+| \**sitx* | frost | |
+| \**hera* | grass; the páramo | |
+| \**paru* | valley | |
+| \**tal* | stone | |
+| \**ngulla* | firewood, shrub | |
+| \**llemi* | root food, tuber | |
+| \**witzi* | seed | |
+| \**kurin* | deer-like grazer | |
+| \**atal* | bird | |
+| \**is* | fire | |
+| \**pulan* | shelter | |
+| \**ira* | sun; day | |
+| \**lerun* | the great moon; a month | |
+| \**txitx* | the small moon | |
+| \**isa* | night | |
+| \**kus-* | eat | |
+| \**pi-* | fetch, carry | |
+| \**tak-* | cut | |
+| \**was-* | dig | |
+| \**huta-* | run | |
+| \**era-* | sing | |
+| \**nek-* | see | |
+| \**ina-* | do | |
+| \**mul-* | die | |
+| \**hal-* | go | |
+| \**ewin-* | come | |
+
+**Colours.** Four: \**sera* (white), \**puna* (black), \**tziri* (red) and \**hera* (green, the colour of the grass).
+
+**Loans.** Later loans came from [[langfam-366s-1352e|Family 12]], whose farmers lie along half the family's border. Their cattle word \**mûr*, itself borrowed from the Hittup, became *mura* in the herding branch, and \**kə̂ṇ* "terrace" became *kena*.
+
+### In the daughters
+
+- **Branch 140.1** (about 83,000 speakers, around 12°S 138°E, foragers of the páramo at about 2,400 m) keeps the associated motion suffixes in full, and has added two more, for going uphill and downhill.
+- **Branch 140.2** (about 36,000, around 14°S 138°E, in cloud forest and páramo at about 2,500 m, some of them herders) has moved to subject–object–verb order under Family 12's influence, and kept only three motion suffixes: "go and do", "do and come back" and "in passing".

@@ -33,3 +33,162 @@ Family 110 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (63 % of its borders), [[langfam-012s-1349e|Family 132 (southeast Ēkudō highland relics)]] (23 % of its borders), [[langfam-031s-1329e|Family 87 (southeast Ēkudō lowland relics)]] (10 % of its borders), [[langfam-011s-1321e|Family 143 (southeast Ēkudō highland isolate)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the wet forested ridges around 2°S 132°E. It has only two branches, both now hemmed in by the farmers of Family 18, so the comparison rests on two witnesses and many forms are uncertain. Its verb system, however, is clear in both: a verb does not say who acted, but whose knowledge the statement rests on. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 2°S 132°E |
+| Homeland | very wet ridges and valleys at about 1,000 m, in montane dry forest with rainforest in the gullies; foraging and early tuber gardens |
+| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb; postpositions; light clause chaining |
+| Signature | egophoric marking: every statement says whether it rests on the speaker's own inner knowledge or on knowledge of others; dreams count as the knowledge of another |
+| Neighbours then | the ancestors of [[langfam-012s-1349e|Family 132]], [[langfam-031s-1329e|Family 87]], and the isolates [[langfam-011s-1321e|Family 143]] and [[langfam-010s-1302e|Family 135]] on the ridges to the west |
+
+### Sounds
+
+**Consonants.** Sixteen.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Affricate | | \**ts* | | |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Fricative | | \**s* | | \**h* |
+| Liquid | | \**l*, \**r* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels.** Seven: *i, e, a, o, u*, and two central vowels with a bar, *ɨ* (/ɨ/, unrounded) and *ʉ* (/ʉ/, rounded). The barred vowels are the family's most frequent, and give its words their look: \**kʉwɨ* "taro", \**hʉmɨ* "smoke".
+
+**Syllables and stress.** Syllables are CV or CVC, and only *ŋ* and *k* may close a syllable. Stress falls on the first syllable. The two codas matter, because the two most common suffixes in the language, the egophoric \**-mɨŋ* and the "other" \**-dʉk*, end in them.
+
+### Nouns
+
+Nouns take case suffixes. The object takes \**-gɨ* only when it is a person or an animal; things are unmarked.
+
+| Case | Suffix | Example |
+|---|---|---|
+| Subject | — | \**tiyok* "father" |
+| Object (people, animals) | \**-gɨ* | \**tiyok-gɨ* |
+| Goal | \**-sʉ* | \**ʉra-sʉ* "to the garden" |
+| Place | \**-ta* | \**ʉra-ta* "in the garden" |
+| Source | \**-bʉk* | \**ʉra-bʉk* "from the garden" |
+| Tool, companion | \**-rɨ* | \**dɨla-rɨ* "with a digging stick" |
+
+Number is marked only on people: dual \**-ki*, plural \**-dʉ*.
+
+**Up, down, across.** Demonstratives say where a thing lies on the slope: \**o* (here), \**na* (up there), \**ʉ* (down there) and \**ke* (across, at the same height). The same set, with small differences, is found in all the ridge families of the north, and is the clearest areal feature they share.
+
+### Verbs
+
+Verbs have no person endings at all. A verb takes a tense suffix and then a **knowledge suffix**:
+
+| Suffix | Name | Used when |
+|---|---|---|
+| \**-mɨŋ* | egophoric ("self") | the speaker knows it from the inside: their own acts, plans, feelings, body |
+| \**-dʉk* | other | the speaker knows it from the outside: what others do, think or feel |
+
+So \**ko-ra-mɨŋ* (go-PAST-SELF) means "I went", and \**ko-ra-dʉk* "he, she or they went"; a pronoun is needed only for emphasis or contrast. Saying \**ko-ra-mɨŋ* of someone else would claim to know their mind, and was taken as an insult or as proof of witchcraft.
+
+In **questions**, the perspective passes to the listener: "Will you go?" is asked with \**-mɨŋ*, because the listener is the one who knows.
+
+**Dreams count as other.** A dream is reported with \**-dʉk*, even in the first person: \**Ewo ripi-ta tiyok-gɨ nebo-ra-dʉk* "I saw my father in a dream". Speakers explain that in sleep the dream-soul, \**ʉbʉ*, leaves the body and sees for itself, so what it saw is not quite the speaker's own. In Family 48 to the far southwest, dreams rank with sight as the surest knowledge; here they are knowledge at one remove.
+
+**Tense:** past \**-ra*, future \**-sɨ*, present unmarked. **Chaining:** a verb with \**-tɨ* "and then" takes no tense or knowledge suffix and shares the subject of the next verb. Long chains of \**-tɨ* verbs, closed by one finite verb, are the normal way to tell a story.
+
+### Pronouns
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st | \**ewo* | \**ewo-ki* | \**ewo-dʉ* |
+| 2nd | \**mʉrɨ* | \**mʉrɨ-ki* | \**mʉrɨ-dʉ* |
+| 3rd | \**kaŋ* | \**kaŋ-ki* | \**kaŋ-dʉ* |
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives and demonstratives come before the noun: \**na ʉra* "the garden up there".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ewo ʉra-sʉ ko-sɨ-mɨŋ.* | 1SG garden-GOAL go-FUT-SELF | I will go to the garden. |
+| \**Kaŋ ʉra-sʉ ko-ra-dʉk.* | 3SG garden-GOAL go-PAST-OTHER | She went to the garden. |
+| \**Mʉrɨ ʉra-sʉ ko-sɨ-mɨŋ-e?* | 2SG garden-GOAL go-FUT-SELF-Q | Will you go to the garden? |
+| \**Ewo ripi-ta tiyok-gɨ nebo-ra-dʉk.* | 1SG dream-PLACE father-OBJ see-PAST-OTHER | I saw my father in a dream. |
+| \**Ewo kʉwɨ dɨk-tɨ na ʉra-ta suŋ-ra-mɨŋ.* | 1SG taro dig-THEN up.there garden-PLACE sleep-PAST-SELF | I dug taro and slept in the garden up the hill. |
+
+### Speech and use
+
+- **Minding one's knowledge.** Children were corrected sharply for using \**-mɨŋ* of another person. Even close kin did not use it of each other: a mother said of her own child \**ŋaŋa-dʉk* "is hungry (other)", never "is hungry (self)".
+- **The polite question.** Asking someone directly what they felt, with \**-mɨŋ*, was intimate. Strangers asked about the outside instead: not "Are you hungry?" but "Has the fire been lit?" \**ŋuli tsʉ-ra-dʉk-e?*, leaving the host to answer about themselves.
+- **Reporting dreams.** Dreams were told each morning at the hearth, and the dreamer's \**-dʉk* let the listeners judge what the dream-soul had seen. Elders sometimes rebuked a speaker who reported a dream with \**-mɨŋ*, as claiming to have made it.
+- **Greeting.** Visitors called from below: \**Ʉ ewo* "Below, me", and the hosts answered \**Na na* "Up, come".
+
+### Vocabulary
+
+The vocabulary is that of gardeners and foragers on wet, steep ridges.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋoli* | person | |
+| \**habʉ* | man | |
+| \**sinɨ* | woman | |
+| \**tʉtʉ* | child | |
+| \**tiyok* | father | |
+| \**ʉyʉ* | mother | (?) |
+| \**gaba* | elder sibling | |
+| \**nɨŋɨ* | younger sibling | |
+| \**kɨlɨ* | head | |
+| \**mʉk* | eye | |
+| \**tabʉ* | hand | |
+| \**yoŋ* | foot | |
+| \**ʉdʉ* | heart, inside; the seat of self-knowledge | Cf. \**-dʉk*? Scholars dispute this |
+| \**ʉbʉ* | dream-soul | |
+| \**hɨlɨ* | ghost | |
+| \**ripi* | dream; sleep | |
+| \**pʉŋa* | ridge | |
+| \**latsɨ* | gully | |
+| \**wɨwɨ* | rain | |
+| \**muya* | mist | |
+| \**gʉtʉ* | stream | |
+| \**teŋ* | stone | |
+| \**dɨka* | tree | |
+| \**hʉmɨ* | smoke | |
+| \**ŋuli* | fire | |
+| \**ʉra* | garden | |
+| \**kʉwɨ* | taro | |
+| \**pawɨ* | pandanus | (?) |
+| \**dɨla* | digging stick | |
+| \**rɨpʉ* | house | |
+| \**yabʉ* | pig | |
+| \**kawɨ* | bird | |
+| \**ʉsʉ* | sun; day | |
+| \**lomɨŋ* | the great moon; a month | |
+| \**tsɨtsɨ* | the small moon | |
+| \**pɨrɨ* | star | |
+| \**ʉgɨ* | night | |
+| \**ko* | go | |
+| \**na-* | come | |
+| \**nebo* | see | |
+| \**yɨmɨ* | hear | |
+| \**hoŋo* | know | |
+| \**tʉgɨ* | eat | |
+| \**dɨk* | dig | |
+| \**suŋ* | sleep | |
+| \**tsʉ* | light (a fire) | |
+| \**ŋaŋa* | be hungry | |
+| \**mɨŋɨ* | say | The egophoric \**-mɨŋ* may come from it: "I say" |
+| \**ika* | one | |
+| \**tewo* | two | |
+
+**Colours.** Four terms: \**pʉk* (white), \**ʉgɨ* (black, also "night"), \**laŋa* (red) and \**sobɨ* (green and yellow, "like young leaves"). Blue was "like the far ridges", \**pʉŋa-ka*.
+
+**Loans.** From [[langfam-434n-1217e|Family 18]], whose farmers settled around the family in later millennia, came farming words. The voiceless nasals of Family 18 were heard as plain ones: \**hmangu* "pig" became *maŋu* in both branches, beside the old \**yabʉ*, which came to mean "wild pig"; \**sáko* "millet" became *sakʉ*; \**sángo* "ghost" became *saŋo*, a ghost of the farmers' kind, while \**hɨlɨ* stayed the family's own.
+
+### In the daughters
+
+- **Branch 110.1** (about 189,000 speakers, around 1°S 133°E, gardeners at about 1,000 m in dry forest and rainforest) has added a third knowledge suffix, *-tʉŋ*, for what speaker and listener both know: "as we both know". It is used in bargaining and in court, to make the other party share responsibility.
+- **Branch 110.2** (about 168,000, around 2°S 131.5°E, at about 1,000 m in dry forest) lies deep inside Family 18 and has taken its switch-reference: a chained verb now marks whether the next verb has the same subject or another. Its knowledge suffixes have merged in the past tense, so that only plans and feelings are still marked "self".

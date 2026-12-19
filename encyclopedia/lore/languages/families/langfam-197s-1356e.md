@@ -33,3 +33,127 @@ Family 154 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (50 % of its borders), [[langfam-223s-1293e|Family 84 (Dalkhē 2)]] (37 % of its borders), [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] (13 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the high grasslands near 20°S 136°E, above 3,000 m, where the mean temperature is below freezing and snow, sleet and freezing mist come on most days. It is the highest-dwelling human family of the southeast, and its neighbours then were the Dalkhē, the people of the summits. Its two branches are close, and the proto-language is better known than most of its age. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 20°S 136°E |
+| Homeland | freezing high páramo at about 3,300 m, with heavy snow and sleet; hunting of wild grazers, gathering of roots in the short thaw |
+| Typology | agglutinative, suffixing; nominative–accusative; subject–verb–object; prepositions; three level tones |
+| Signature | a hummed register: speech hummed with closed lips under the face-wrap, carrying tones and rhythm but not vowels |
+| Neighbours then | the [[dalkhe]] of the summits and sky-meadow isles, in older forms of [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] and [[langfam-223s-1293e|Family 84 (Dalkhē 2)]] |
+
+### Sounds
+
+**Consonants.** Twelve: *p, t, k, f, s, h, m, n, ŋ, l, w, y*. There are no voiced stops. The three nasals are frequent, and *m, n* and *ŋ* may close a syllable.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* | |
+| Fricative | \**f* | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Lateral | | \**l* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Tones.** Three level tones on every syllable: high, written with an acute (*á*), mid, unmarked (*a*), and low, written with a dot below (*ạ*), as in Vietnamese: \**kúti* "hut", \**kuti* "fur", \**kụti* "thaw". Tone does most of the work in telling words apart, and the hummed register (below) depends on it. The Dalkhē, whose own languages are tonal, are thought to have reinforced the tones, but the shared system is old and its source unknown.
+
+**Syllables.** CV or CVN (N a nasal); only suffixes may begin with a vowel. Stress is weak; every syllable is evenly timed.
+
+### Grammar
+
+**Order.** Subject, verb, object, as in the Dalkhē languages next door. Prepositions come before the noun: \**kạ* "in, at", \**tó* "to", \**mụ* "from", \**pé* "with".
+
+**Nouns** take a plural suffix \**-lụ* and no case: \**námu* "grazer", \**námu-lụ* "grazers".
+
+**Verbs** take suffixes for tense (\**-ạn* past, \**-sá* future, none for the present) and for mood (\**-ŋé* "must", \**-hụ* "may"). They do not mark person.
+
+**Pronouns:** \**hịno* (I), \**kawé* (you), \**sụla* (he, she), \**hịno-lụ* (we), \**kawé-lụ* (you all), \**sụla-lụ* (they). A final particle \**ho* makes a question.
+
+### The hummed register
+
+The family's signature is a way of speaking with the mouth closed. In the freezing wind of the homeland, faces were wrapped to the eyes in fur, and opening the mouth let in the cold. Speakers therefore **hummed** their sentences through the nose: each syllable was hummed on its tone, voiceless consonants became breaks in the hum, and nasals were hummed straight through. What carried was the melody of tones, the number of syllables, and the pattern of breaks; what was lost was the vowels and most consonants.
+
+| Spoken | Hummed (tones) | Meaning |
+|---|---|---|
+| \**Hịno tẹlí-ạn námu.* | low-mid, low-high-low, high-mid | I saw a grazer. |
+| \**Fọ-sá!* | low-high | Go! (we're going) |
+| \**Kụti-ạn.* | low-mid-low | It's thawing. |
+
+Because tone carries so much of the meaning, a short hummed sentence in a known setting was usually clear. The register was used for the short talk of the hunt and the trail, between people walking close together; it carries only a few paces. It is the opposite of the Dalkhē whistled speech, which is loud and carries across valleys: humans of this family say their hum is for "inside the fur", the Dalkhē whistle for "outside the mountain".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Hịno tẹlí-ạn námu kạ wíne.* | 1SG see-PAST grazer in snowfield | I saw a grazer on the snowfield. |
+| \**Kawé fọ-sá tó kúti ho?* | 2SG go-FUT to hut Q | Will you go to the hut? |
+| \**Sụla-lụ pẹse-ạn námu-lụ pé lóŋa.* | 3-PL kill-PAST grazer-PL with spear | They killed the grazers with spears. |
+
+### Speech and use
+
+- **Hum first.** Outdoors, the hum was the polite register: opening the face-wrap to speak aloud to someone was a sign of urgency or anger. Indoors, by the fire, the face was uncovered and full speech used.
+- **Hummed names.** Every person had a name whose tones were unique in the band, so that it could be hummed and recognised. Two people with the same melody had to change one name.
+- **With the Dalkhē.** Trade with the Dalkhē was carried on in a few dozen words of each language, the humans whistling clumsily and the Dalkhē humming. The two sides joked about each other's attempts, and the jokes became fixed phrases.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tạmo* | person | |
+| \**sáfu* | man | |
+| \**ŋịle* | woman | |
+| \**pịpi* | child | |
+| \**háta* | father | |
+| \**yụnu* | mother | |
+| \**kómo* | head | |
+| \**sịli* | eye | |
+| \**nụma* | nose; breath | |
+| \**tólo* | hand | |
+| \**fẹna* | foot | |
+| \**kuti* | fur; fur wrap | |
+| \**kúti* | hut | |
+| \**kụti* | thaw | also a verb, "to thaw" |
+| \**wíne* | snowfield | |
+| \**sẹyo* | snow | |
+| \**hụŋa* | sleet | |
+| \**mụmu* | freezing mist | |
+| \**nálo* | ice | |
+| \**límu* | wind | |
+| \**tẹta* | stone | |
+| \**pụnu* | grass | |
+| \**wolụ* | root food | |
+| \**námu* | wild grazer | |
+| \**fúyo* | bird | |
+| \**lóŋa* | spear | |
+| \**nẹŋ* | fire | |
+| \**sụŋo* | smoke | |
+| \**hémi* | sun; day | |
+| \**lụne* | the great moon; a month | |
+| \**tịti* | the small moon | |
+| \**wịlo* | star | |
+| \**mạla* | night | |
+| \**fọ-* | go | |
+| \**wém-* | come | |
+| \**tẹlí-* | see | |
+| \**nụn-* | hum | |
+| \**hóle-* | say aloud | |
+| \**pẹse-* | kill | |
+| \**hámu-* | eat | |
+| \**sụfi-* | sleep | |
+| \**kụti-* | thaw | |
+| \**lẹna* | one | |
+| \**ŋóto* | two | |
+
+**Colours.** Three: \**pálo* (white, also "snow-bright"), \**mạla* (dark, also "night") and \**yọsu* (red).
+
+**Loans.** From the Dalkhē of [[langfam-262s-1261e|Family 47]] came words of the summits, with their tones kept: \**síima* "snow" became *síma* "deep snow", \**kélí* "ice" became *kélí* "glacier", and \**muŋú* "long-haired herd animal" became *muŋú*, an animal the family never kept but often saw in Dalkhē hands. From [[langfam-366s-1352e|Family 12]], whose farmers now lie along half the border, came \**wôm* "mist", borrowed as *wóm*, with its falling tone heard as high.
+
+### In the daughters
+
+- **Branch 154.1** (about 39,000 speakers, around 19°S 135°E, at about 3,350 m, the coldest country of any human family nearby) keeps the hummed register in full and has added a hummed form of counting, in which each number is a fixed melody.
+- **Branch 154.2** (about 11,000, around 19°S 134°E, at about 3,100 m and a little warmer) has merged the mid and low tones, leaving two. Its hum is weaker as a result, and it uses it only for set phrases and names.

@@ -35,3 +35,165 @@ Family 99 (island highland relics) is one of the old families of humans, a survi
 
 [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (56 % of its borders), [[langfam-040s-1418e|Family 88 (southeast Ēkudō highland relics)]] (17 % of its borders), [[langfam-060s-1399e|Family 173 (southeast Ēkudō highland relics)]] (16 % of its borders), [[langfam-057s-1389e|Family 179 (southeast Ēkudō highland relics)]] (8 % of its borders), [[langfam-074s-1366e|Family 112 (southeast Ēkudō highland relics)]] (3 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the island's central highlands, below a ring of peaks that carry ice even on the equator. It is known only thinly: its four branches have drifted far apart, and much of the vocabulary differs from branch to branch. What all four keep is a set of **click consonants**, sounds made by sucking the tongue off the roof of the mouth, which are rare anywhere and nearly unknown in the highlands. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 2°S 138°E |
+| Homeland | wet highland valleys at about 1,200 m, in dry forest and rainforest, below peaks with glaciers and alpine meadow; foraging, with early gardens of taro and pandanus |
+| Typology | agglutinative, prefixing; active–stative; subject–verb–object; prepositions |
+| Signature | click consonants, which began in the "hush" spoken on the sacred ice |
+| Neighbours then | the ancestors of the other highland relic families of the island and the mainland across from it: [[langfam-040s-1418e|Family 88]], [[langfam-060s-1399e|Family 173]], [[langfam-057s-1389e|Family 179]] and [[langfam-074s-1366e|Family 112]] |
+
+### Sounds
+
+**Consonants.** Twenty-one: fifteen ordinary consonants and six clicks. The clicks are written as in some Earth orthographies, with letters that are free in this alphabet: *c* is a dental click (a "tsk"), *q* a sharp alveolar click (a "cork pop"), and *x* a lateral click (the sound used to urge on a horse). Each has a nasal partner, made with air flowing through the nose: *nc, nq, nx*.
+
+| | Labial | Alveolar | Velar | Glottal | Clicks |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | | \**c* (dental), \**q* (alveolar), \**x* (lateral) |
+| Voiced stop | \**b* | \**d* | \**g* | | |
+| Nasal | \**m* | \**n* | \**ŋ* | | \**nc*, \**nq*, \**nx* |
+| Fricative | | \**s* | | \**h* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | \**y* | | | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Syllables and stress.** Syllables are CV or V. Clicks occur only at the start of a syllable. Stress falls on the second-to-last syllable.
+
+**Where the clicks came from.** The peaks above the homeland were the home of the dead, the "white elders", \**qaqa*. Loud voices on the heights were believed to wake them and bring down ice and stones, so on the high ground people spoke only in the **hush**, \**cohu*: a whisper in which voiced sounds were replaced by clicks, which carry a few paces and no further. Hunters used the hush too, to stalk without being heard. Words used in the hush, for the ice, the dead, game and the heights, slowly passed into ordinary speech with their clicks, and the clicks then spread to other words by sound-play and loans. Scholars can still see the trail: clicks are commonest in words for those things, and a few words have doublets with and without a click, such as \**qeŋi* "game (on the heights)" beside \**teŋi* "meat".
+
+### Nouns
+
+Nouns have no gender and no case. Number is marked only on people and animals, with the plural prefix \**se-*. Relations are shown by prepositions before the noun: \**na* "at, in", \**ko* "to", \**ru* "from", \**mi* "with". A possessor follows what it owns: \**hape nami* "my house".
+
+Body parts and kin terms are **inalienable**: they must have an owner, shown by a prefix. The prefixes are the same as the "undergoer" prefixes of the verb (below): \**ŋe-tama* "my hand", \**ba-tama* "your hand", \**u-tama* "his or her hand".
+
+### Verbs
+
+The verb carries prefixes in a fixed order: **tense**, then the **actor**, then the **undergoer**, then the stem.
+
+The family is **active–stative**: what matters is not whether the verb has an object, but whether the subject acts by will. A subject who acts by will takes an **actor** prefix; a subject to whom something happens takes an **undergoer** prefix, the same one used for objects.
+
+| Person | Actor | Undergoer |
+|---|---|---|
+| 1st singular | \**na-* | \**ŋe-* |
+| 2nd singular | \**ku-* | \**ba-* |
+| 3rd singular | \**i-* | \**u-* |
+| 1st plural, with you | \**ta-* | \**tu-* |
+| 1st plural, without you | \**me-* | \**mo-* |
+| 2nd plural | \**ho-* | \**hu-* |
+| 3rd plural | \**se-* | \**so-* |
+
+So \**ra-i-yolo* (PAST-3.ACTOR-fall) means "he jumped down", while \**ra-u-yolo* (PAST-3.UNDERGOER-fall) means "he fell". Sleeping, sneezing, shivering, dying and dreaming take undergoer prefixes; walking, eating, singing and speaking take actor prefixes.
+
+**Tense** prefixes: \**ra-* past, \**e-* future, none for the present. A suffix \**-ca* marks the hush mood: "done quietly, on the heights".
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st, with you | | \**tape* |
+| 1st, without you | \**nami* | \**memo* |
+| 2nd | \**kuro* | \**hoya* |
+| 3rd | \**ise* | \**sele* |
+
+Independent pronouns are used only for emphasis, since the verb already marks person.
+
+### Word order
+
+Subject, verb, object, with prepositions, possessor after possessed and adjectives after the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Nami ra-na-hupe somu.* | 1SG PAST-1SG.ACT-eat taro | I ate taro. |
+| \**Ise ra-u-yolo ru keta.* | 3SG PAST-3SG.UND-fall from tree | He fell from the tree. |
+| \**Tape e-ta-ŋabu-ca xele.* | 1PL.INCL FUT-1PL.INCL.ACT-cross-HUSH ice | We will cross the ice in the hush. |
+| \**Ra-ŋe-ripo nqomo ko hape nami.* | PAST-1SG.UND-dream ghost to house 1SG | I dreamed a ghost came to my house. (literally "I was dreamed: ghost to my house") |
+
+### Speech and use
+
+- **The hush.** Above the last gardens everyone spoke in the hush, in whispers and clicks, and laughter or shouting there was a grave offence. Children learned it on their first trip to the heights as a rite of passage. In the valleys it was used for secrets and for speaking near the sick.
+- **The undergoer as courtesy.** Speaking of one's own success with an actor prefix was boastful. A good hunter said \**Qeŋi ra-i-ŋe-tima* "game befell me", as if the game had come by itself.
+- **Turn-taking.** A listener stayed silent until the speaker closed with the particle \**ho*. Interrupting before \**ho* was rude; after \**ho*, a long silence was praise.
+- **Kin.** Kinship was of the Iroquois type: father's brothers were "fathers" and mother's sisters "mothers", but father's sisters and mother's brothers had their own terms, and cross-cousins were set apart as possible spouses.
+
+### Vocabulary
+
+The vocabulary is that of highland gardeners and hunters, with many words for mist, rain, ice and the heights, and none for the sea, which they had not seen.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**wiro* | person | |
+| \**ŋaru* | man | |
+| \**sine* | woman | |
+| \**poke* | child | |
+| \**-ape* | father; father's brother | inalienable |
+| \**-ini* | mother; mother's sister | inalienable |
+| \**-yoko* | mother's brother | inalienable |
+| \**-rete* | father's sister | inalienable |
+| \**-hiku* | cross-cousin; possible spouse | inalienable |
+| \**-poro* | head | inalienable |
+| \**-mesi* | eye | inalienable |
+| \**-tama* | hand, arm | inalienable; one word for both |
+| \**-kaye* | foot, leg | inalienable |
+| \**-limo* | heart; the seat of will | inalienable |
+| \**-yawe* | breath; soul | inalienable |
+| \**nqomo* | ghost | click: a hush word |
+| \**qaqa* | the white elders, the dead on the peaks | click |
+| \**cohu* | the hush; to whisper | click |
+| \**xele* | ice; glacier | click |
+| \**xuxu* | hail, snow | click |
+| \**nxapi* | tree-climbing marsupial | click: a game word |
+| \**qeŋi* | game on the heights | click; doublet of \**teŋi* |
+| \**teŋi* | meat | |
+| \**nceru* | arrow | click |
+| \**cawu* | large flightless bird | click |
+| \**pume* | mountain | |
+| \**hiri* | mist, cloud | |
+| \**loma* | rain | |
+| \**wade* | river | |
+| \**seke* | stone | |
+| \**keta* | tree | |
+| \**hape* | house | |
+| \**ŋuli* | fire | |
+| \**somu* | taro | |
+| \**pareŋ* | pandanus | (?) final consonant irregular |
+| \**ladi* | garden | |
+| \**wora* | pig | (?) only two branches |
+| \**tapi* | sun; day | |
+| \**yume* | the great moon; a month | |
+| \**ŋoŋo* | the small moon | |
+| \**pili* | star | |
+| \**nule* | night | |
+| \**kuri* | white | |
+| \**ŋemu* | black | |
+| \**rato* | red | |
+| \**bilo* | green, blue | "like leaves" |
+| \**hupe* | eat | |
+| \**yolo* | fall; jump down | |
+| \**ŋabu* | cross | |
+| \**ripo* | dream | takes undergoer prefixes |
+| \**tima* | strike; befall | |
+| \**sora* | see | |
+| \**weno* | say | |
+| \**iku* | one | |
+| \**lewo* | two | |
+| \**tetu* | three | |
+
+**Directions.** Directions were taken from the ice: \**pume-ko* (toward the peaks, inland and up) and \**pume-ru* (away from the peaks, down and out). Across the slope one said "on the sun-rising side" or "the sun-setting side".
+
+**Loans.** When the Nahkhē of [[langfam-443n-1188e|Family 14]] reached the island's coasts, their sea words passed into the branches that met them. Their own underwater register has clicks, and the clicks carried over unchanged: Nahkhē \**ǀiku* "fish" became *ciku* in Branches 99.1 and 99.2, with the Nahkhē dental click matching this family's *c*; \**tsuwaǃa* "boat" became *suwaqa* in Branch 99.4.
+
+### In the daughters
+
+- **Branch 99.1** (about 327,000 speakers, around 4°S 138°E, in wet forest at 1,200 m, mostly gardeners) has kept all six clicks and the hush, which its people still use on pilgrimages to the peaks.
+- **Branch 99.2** (about 107,000, around 2°S 141.5°E, in dry forest under glaciers, living by gathering and hunting) has added clicks: its hunters' hush has become everyday speech, and about one root in four now begins with a click.
+- **Branch 99.3** (about 15,000, around 4°S 140°E, at 1,700 m in rainforest beside the ice) has the coldest homeland of the family. It has lost the nasal clicks but built a large set of words for kinds of ice and snow.
+- **Branch 99.4** has only about 75 speakers, around 0.6°S 141.7°E. It has turned the clicks into plain stops in everyday speech, *c* to *t* and *q* to *k*, and keeps clicks only in loans from the Nahkhē, whom most of its speakers now live among.

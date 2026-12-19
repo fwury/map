@@ -26,3 +26,126 @@ Family 135 (southeast Ēkudō highland isolate) is a language isolate of humans:
 
 [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (74 % of its borders), [[langfam-011s-1321e|Family 143 (southeast Ēkudō highland isolate)]] (19 % of its borders), [[langfam-006s-1313e|Family 152 (southeast Ēkudō highland isolate)]] (7 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. Its ancestor, here called Pre-135, cannot be reached by comparing sister languages, only by internal reconstruction (reading old forms out of irregularities in the modern language) and by comparing its dialects. It is therefore shallower and less certain than the proto-language of a family. What can be rebuilt is a long, many-part verb, and a striking gap: nouns have no number at all, and "one" or "many" is told only by the choice of verb. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | at least 3,000 years ago, in the same ridges around 1°S 130°E; the line itself is 9,000 years old or more |
+| Homeland | cool, very wet montane forest at about 1,800 m; hunting, gathering and the tending of wild nut trees |
+| Typology | polysynthetic; ergative–absolutive; verb-final; noun incorporation |
+| Signature | number is marked only on the verb, by pairs of unrelated verbs for "one" and "many"; the pair follows the absolutive |
+| Neighbours then | the ancestors of the other ridge isolates, [[langfam-011s-1321e|Family 143]] and [[langfam-006s-1313e|Family 152]]; the farmers of Family 18 arrived later |
+
+### Sounds
+
+**Consonants.** Eighteen, written with a few IPA letters: *θ* (as in English *thin*), *ʃ* (/ʃ/), *ɲ* (/ɲ/) and *ʎ* (a palatal *l*).
+
+| | Labial | Dental | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | | \**t* | | \**k* | |
+| Fricative | | \**θ* | \**s* | \**ʃ* | | \**h* |
+| Nasal | \**m* | | \**n* | \**ɲ* | \**ŋ* | |
+| Lateral | | | \**l* | \**ʎ* | | |
+| Rhotic | | | \**r* | | | |
+| Glide | \**w* | | | \**y* | | |
+
+Every consonant but *h* and the glides could be doubled (held longer) between vowels, and doubling made a different word: \**pota* "flat", \**potta* "kill". **Vowels:** *a, e, i, o, u*. **Syllables:** CV(C); stress on the first syllable of the verb root.
+
+### Grammar
+
+**Ergative alignment.** The one acted upon, and the subject of a verb with no object, share one form (the **absolutive**); the doer of a transitive act is marked differently (the **ergative**). On nouns, the ergative is \**-ne*; on the verb, the absolutive is a prefix and the ergative a suffix:
+
+| Person | Absolutive prefix | Ergative suffix |
+|---|---|---|
+| 1st | \**ɲi-* | \**-mma* |
+| 2nd | \**ku-* | \**-tti* |
+| 3rd | — | \**-θa* |
+
+The affixes say nothing of number: \**ɲi-* is "I" or "we", \**ku-* "you" or "you all".
+
+**The verb.** Absolutive prefix, then an incorporated noun if any, then the root, then the ergative suffix, then tense (\**-ʃo* past, \**-e* non-past). Generic objects were built into the verb: \**ŋuru-potta-mma-ʃo* (pig-kill-1ERG-PAST) "I did some pig-killing".
+
+**Number by the verb.** The family's signature is that **nouns have no plural**, and pronoun affixes no number either. Instead, about forty common verbs come in pairs of unrelated roots, one for a single absolutive and one for several:
+
+| One | Several | Meaning |
+|---|---|---|
+| \**nuθ-* | \**kappi-* | go |
+| \**tella-* | \**ʎoŋ-* | sit, stay |
+| \**ŋemu-* | \**θari-* | die |
+| \**potta-* | \**hiʎʎa-* | kill |
+| \**sippa-* | \**mokku-* | take, pick up |
+| \**liri-* | \**weʃʃa-* | lie down |
+
+Because the language is ergative, the pair follows the absolutive: the one who goes, sits or dies, or the one who is killed or taken. \**Ŋuru hiʎʎa-θa-ʃo* is "he killed the pigs" (several pigs), even if one man killed them; and \**ku-kappi-ʃo* is the only way to say "you (all) went". For verbs with no pair, number was simply left to context. Scholars trace some pairs to old compounds ("go" + "crowd"), but most are opaque even in the oldest dialects.
+
+**Order.** Verb last. Nouns, if used at all, came before it, ergative first.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋuru potta-θa-ʃo.* | pig kill.ONE-3ERG-PAST | He killed the pig. |
+| \**Ŋuru hiʎʎa-θa-ʃo.* | pig kill.SEVERAL-3ERG-PAST | He killed the pigs. |
+| \**Ku-kappi-ʃo.* | 2ABS-go.SEVERAL-PAST | You (all) went. |
+| \**Teʃa-ne ɲi-sippa-θa-e.* | spirit-ERG 1ABS-take.ONE-3ERG-NONPAST | A spirit is taking me. (said in fever) |
+
+### Speech and use
+
+- **The honorific many.** A single elder, a guest or a spirit was spoken of with the "several" verb: \**ʎoŋ-e* "they sit" of one old woman. Using the "one" verb of an elder made them small, and was how children were scolded: \**tella-e* "it sits".
+- **Hunting talk.** Game was never counted aloud. Hunters said only "several came" or "one came", and a count of the kill was thought to warn the rest.
+- **Silence.** A visitor arrived and sat without speaking until the host offered food; the first word belonged to the host.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ʎaku* | person | |
+| \**tommo* | man | |
+| \**ʃani* | woman | |
+| \**kiɲa* | child | |
+| \**appo* | father | |
+| \**ʎemi* | mother | |
+| \**hutu* | head | |
+| \**seʎʎa* | eye | |
+| \**ponna* | hand | |
+| \**raθu* | foot | |
+| \**ʎippa* | blood | |
+| \**teʃa* | spirit | |
+| \**θommu* | ghost | |
+| \**ŋuru* | pig | |
+| \**kossi* | cassowary-like bird | |
+| \**makka* | nut tree | |
+| \**nupa* | nut | |
+| \**wela* | tree | |
+| \**pullu* | mist | |
+| \**riʃa* | rain | |
+| \**nonu* | stream | |
+| \**ʃelli* | stone | |
+| \**kurra* | ridge | |
+| \**ta* | fire | |
+| \**ʃuʎʎo* | house | |
+| \**hepi* | sun; day | |
+| \**ŋola* | the great moon; a month | |
+| \**θiθi* | the small moon | |
+| \**ukku* | night | |
+| \**heθe* | white, pale | colour |
+| \**pummu* | dark | colour: black, green, blue |
+| \**raʎʎo* | red | colour |
+| \**nuθ-* / \**kappi-* | go (one / several) | |
+| \**tella-* / \**ʎoŋ-* | sit (one / several) | |
+| \**paɲaʃ-* | eat | |
+| \**seri-* | see | |
+| \**laŋ-* | say | |
+| \**ommo-* | sleep | |
+| \**kini-* | dream | |
+| \**suta* | one | used only in counting objects |
+| \**muŋi* | two | |
+
+**Loans.** Most later loans come from [[langfam-434n-1217e|Family 18]], which surrounds three-quarters of the language. Their voiceless nasals were heard as doubled ones, and a vowel was added in front because no word may begin with a doubled consonant: \**hmangu* "pig" became *ummaŋu*, a farmer's pig, and \**hnóme* "field" became *unnome*.
+
+### Today
+
+The language has about 143,000 speakers, all in one stretch of cool, wet forest around 1°S 131°E. It has two dialects, an upper and a lower, which differ mainly in vocabulary: the upper dialect keeps about forty verb pairs, the lower about twenty-five, having replaced the rest with Family 18 plural suffixes on the "one" verb. Most adults also speak a Family 18 language, used in markets and with officials. The language is still passed to children in the upper villages, but in the lower ones the young use Family 18 at home, and it is considered threatened there.

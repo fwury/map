@@ -26,3 +26,88 @@ Family 158 (southeast Ēkudō desert isolate) is a language isolate of humans: a
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (59 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (32 % of its borders), [[langfam-031s-1329e|Family 87 (southeast Ēkudō lowland relics)]] (9 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. Its ancestor, here called Pre-158, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its speakers were hunters of the open thornscrub, where game is seen at a distance and the first to see it must show the others, and its grammar reflects this: its words for "this" and "that" say not how far a thing is, but who can see it. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | at least 3,000 years ago, in the thornscrub around 9°S 129°E; the line itself is 9,000 years old or more |
+| Homeland | hot, dry thornscrub at about 270 m, with about 550 mm of rain; hunting and gathering |
+| Typology | fusional; ergative–absolutive; verb–subject–object |
+| Signature | engagement demonstratives: "this" and "that" mark whether the thing is seen by both speakers, by the speaker only, or by the listener only |
+| Neighbours then | the ancestors of the desert family [[langfam-077s-1283e|Family 147]] to the north; the farmers of Family 12 and the herders of Family 4 arrived much later |
+
+### Sounds
+
+Fifteen consonants: *p, t, k, m, n, s, h, l, r, w, y*, a voiceless lateral fricative written *ɬ* (as in Welsh *ll*), a glottal stop written *ʾ*, and two pharyngeals: voiceless *ħ* and voiced *ʿ* (/ʕ/), shared with Family 147 as a feature of the dry west. There are only three vowels, *a, i, u*, each short or long; long vowels are written with a circumflex: \**ɬâʿ* "sun", \**ʿûni* "game". Syllables are CV, CVC or CV̂C.
+
+### Grammar
+
+**Ergative and fusional.** The doer of a transitive act is in the ergative; the one acted on, and the subject of an intransitive verb, in the absolutive. Case and number are fused in a single ending: absolutive singular \**-a*, plural \**-i*; ergative singular \**-u*, plural \**-ûn*. So \**ʿûni-a* "game (acted on)", \**kaʿr-u* "the man (doing)".
+
+**Order.** Verb, subject, object. The verb carries a fused prefix for tense and the person of the absolutive: \**ta-* "past, it", \**ni-* "past, me", \**sa-* "future, it", and so on.
+
+**Engagement demonstratives.** The family's signature is a set of four demonstratives that follow joint attention rather than distance:
+
+| Form | Meaning |
+|---|---|
+| \**ʿan* | this or that, seen by both of us |
+| \**ɬi* | that, which I see and you do not: look! |
+| \**wu* | that, which you see and I do not: what are you looking at? |
+| \**kuʾ* | that, which neither of us sees: the one we know of |
+
+A hunter who spotted game said \**ɬi* and pointed with the lips; the others answered \**ʿan* once they saw it too. The same words served as "he, she, it".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ta-ħaɬ kaʿr-u ʿûni-a ɬi.* | PAST.3-spear man-ERG.SG game-ABS.SG THAT.I.SEE | The man speared the game, the one over there (that you can't see). |
+| \**Sa-rîw ʿan-i kuʾ.* | FUT.3-go THIS.WE.SEE-ABS.PL THAT.UNSEEN | Those (we see) will go to (the place) we both know. |
+
+### Speech and use
+
+- **Showing, not telling.** To say \**ɬi* to an elder implied that the elder had failed to see something, and was rude. Young people instead looked hard at the thing until the elder followed their gaze, and waited for the elder to say \**ʿan*.
+- **Asking.** \**Wu?* "What are you seeing?" was the commonest question in the language, and a common greeting between hunters.
+- **The unseen.** Ghosts and the dead were spoken of only with \**kuʾ*, never named.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kaʿr* | man | |
+| \**hîɬa* | woman | |
+| \**mîʿ* | child | |
+| \**pîru* | father | |
+| \**yâɬi* | mother | |
+| \**ħum* | head | |
+| \**ɬiwi* | eye | |
+| \**liħ* | hand | |
+| \**taɬ* | foot; track | |
+| \**ʿûni* | game | |
+| \**ħaɬ* | spear; to spear | |
+| \**ɬimiʾ* | thornbush | |
+| \**pâɬ* | sand, plain | |
+| \**ħûtu* | water | |
+| \**takiɬ* | fire | |
+| \**ɬâʿ* | sun; day | |
+| \**ħiri* | the great moon; a month | |
+| \**ʿiʿi* | the small moon | |
+| \**muʿur* | night | |
+| \**rîw* | go | |
+| \**ʿuɬi* | come | |
+| \**ħilu* | see | |
+| \**patiʾ* | eat | |
+| \**raʿi* | die | |
+| \**ʾunu* | one | |
+| \**sâwi* | two | |
+
+Directions were taken from the sun: \**ɬâʿ-mi* (sunrise side) and \**ɬâʿ-ɬu* (sunset side).
+
+**Loans.** From the herders of [[langfam-406s-1216e|Family 4]] came \**qurt* "cattle", borrowed as *ʿurt*, with the uvular *q* heard as the pharyngeal *ʿ*, and \**ilhq* "hoofprint, track" as *iɬʿ*, used only of the tracks of cattle. From [[langfam-366s-1352e|Family 12]] came \**ṣə̂p* "bean", borrowed as *sîp*.
+
+### Today
+
+The language has about 40,000 speakers, in thornscrub around 5°S 133°E, well north-east of where its ancestor is reconstructed; its speakers moved there as the farmers and herders spread. It has two dialects, a hunters' dialect and a settled one. Almost all speakers also use a Family 12 or Family 4 language, and many children now learn the language only partly. The engagement demonstratives are its best-kept feature: even speakers who use mostly Family 12 words keep \**ɬi* and \**ʿan* when pointing things out.

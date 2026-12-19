@@ -34,3 +34,172 @@ Family 112 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (48 % of its borders), [[langfam-078s-1391e|Family 116 (southeast Ēkudō highland relics)]] (32 % of its borders), [[langfam-057s-1389e|Family 179 (southeast Ēkudō highland relics)]] (8 % of its borders), [[langfam-103s-1380e|Family 120 (southeast Ēkudō highland relics)]] (6 % of its borders), [[langfam-017s-1377e|Family 99 (island highland relics)]] (3 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in cold, misty mountain forest above 2,000 m. Its three branches are far apart, and the proto-language is known only in outline, but two things are certain and found everywhere: its words change shape inside, by softening their consonants, and its people counted on the body, touching their way up one arm, across the face and down the other. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 7°S 137°E |
+| Homeland | cold, very wet mountain forest and páramo at about 2,100 m, with mist most days; hunting, gathering and the tending of wild pandanus groves |
+| Typology | fusional; nominative–accusative; verb–subject–object; prepositions; stem change by palatalisation |
+| Signature | body-tally counting: 27 points on the body, from the left little finger to the right, and the numbers are the names of the points |
+| Neighbours then | the ancestors of the other highland relic families nearby: [[langfam-078s-1391e|Family 116]], [[langfam-103s-1380e|Family 120]], [[langfam-057s-1389e|Family 179]], and [[langfam-017s-1377e|Family 99]] across the strait |
+
+### Sounds
+
+**Consonants.** Twenty. Seven consonants have a **palatal** partner, written with a cedilla below, as in Latvian: *ķ* (/c/), *ģ* (/ɟ/), *ņ* (/ɲ/), *ļ* (/ʎ/), *ŗ* (a palatal r) and *ş* (/ʃ/).
+
+| | Labial | Alveolar | Palatal | Velar |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ķ* | \**k* |
+| Voiced stop | \**b* | \**d* | \**ģ* | \**g* |
+| Nasal | \**m* | \**n* | \**ņ* | |
+| Fricative | | \**s* | \**ş* | |
+| Lateral | | \**l* | \**ļ* | |
+| Rhotic | | \**r* | \**ŗ* | |
+| Glide | \**w* | | \**y* | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Syllables and stress.** Syllables are CV or CVC. Stress falls on the first syllable of the stem.
+
+**Softening.** The heart of the grammar is a regular change at the end of a stem: *t* and *k* become *ķ*, *d* and *g* become *ģ*, *n* becomes *ņ*, *l* becomes *ļ*, *r* becomes *ŗ*, and *s* becomes *ş*. Labials do not soften. Softening marks the **other one**: the plural of nouns, the past of verbs, the plural of pronouns, and the right-hand side in counting. Scholars trace it to an old suffix \**-i* (?), "the second, the far one", which had already merged into the stem in the proto-language.
+
+### Nouns
+
+Nouns have two numbers, the plain singular and the softened plural: \**kosul* "pig", \**kosuļ* "pigs"; \**mun* "house", \**muņ* "houses". An object takes \**-un* after a consonant and \**-n* after a vowel. Other relations are shown by prepositions: \**ma* "in, at", \**do* "to", \**ser* "from", \**ewi* "with". Possessors follow: \**mun eko* "my house".
+
+### Verbs
+
+Verbs take a single ending that shows person, number and tense together. The past softens the stem and changes the ending:
+
+| | Present | Past |
+|---|---|---|
+| 1st singular | \**tal-u* "I see" | \**taļ-i* "I saw" |
+| 2nd singular | \**tal-e* | \**taļ-ie* |
+| 3rd singular | \**tal-a* | \**taļ-o* |
+| 1st plural | \**tal-um* | \**taļ-im* |
+| 2nd plural | \**tal-es* | \**taļ-is* |
+| 3rd plural | \**tal-an* | \**taļ-on* |
+
+Verbs whose stem ends in a labial cannot soften, and mark the past with the endings alone: \**kop-a* "carries", \**kop-o* "carried". A future is made with the verb \**wo-* "go" before the main verb.
+
+### Pronouns
+
+The plural pronouns are the singulars softened.
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**eko* | \**eķo* |
+| 2nd | \**wari* | \**waŗi* |
+| 3rd | \**olo* | \**oļo* |
+
+### Numbers
+
+The family's signature is **counting on the body**. The counter touches 27 points in order, from the little finger of the left hand up the arm, across the face, and down to the little finger of the right. The name of each point is the number:
+
+| Points | Left side (plain) | Centre | Right side (softened) |
+|---|---|---|---|
+| little finger | \**mik* 1 | | \**miķ* 27 |
+| ring finger | \**tobel* 2 | | \**tobeļ* 26 |
+| middle finger | \**ipan* 3 | | \**ipaņ* 25 |
+| index finger | \**surat* 4 | | \**suraķ* 24 |
+| thumb | \**gog* 5 | | \**goģ* 23 |
+| wrist | \**ewel* 6 | | \**eweļ* 22 |
+| forearm | \**damok* 7 | | \**damoķ* 21 |
+| elbow | \**kun* 8 | | \**kuņ* 20 |
+| upper arm | \**ibas* 9 | | \**ibaş* 19 |
+| shoulder | \**poter* 10 | | \**poteŗ* 18 |
+| neck | \**alod* 11 | | \**aloģ* 17 |
+| ear | \**sen* 12 | | \**seņ* 16 |
+| eye | \**weno* 13 | | |
+| nose | | \**tup* 14 | |
+
+The right eye, 15, is \**weno ser tup* "eye from the nose", the one point whose name could not soften (it ends in a vowel). Above 27, the counter says \**wiru* "a body" and starts again: 30 is \**wiru ipan*, "a body and the middle finger". Every point is a numeral and a body word at once: \**kun* means both "elbow" and "eight".
+
+The system grew from tallying, not from arithmetic. It was used to count pigs, gifts and the days of mourning, and to keep count, finger by finger, in exchanges that lasted months. Through the country of Family 120, the system spread south to [[langfam-118s-1368e|Family 140]], which took it over whole.
+
+### Word order
+
+Verb, subject, object. Adjectives and possessors follow the noun, and prepositions come before it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Taļ-i eko kosul-un.* | see.PAST-1SG 1SG pig-OBJ | I saw the pig. |
+| \**An-an kosuļ seņ.* | be-3PL pig.PL ear.RIGHT | There are sixteen pigs. |
+| \**Kop-o olo pasik-un do mun eko.* | carry-PAST.3SG 3SG pandanus-OBJ to house 1SG | She carried the pandanus to my house. |
+| \**Wo-um eķo ser ģiri ma gaŗ.* | go-1PL 1PL from ridge in mist.PL | We are going from the ridge into the mists. |
+
+### Speech and use
+
+- **Counting people.** Counting living people on one's own body was believed to draw the dead toward them. People were counted on a knotted cord instead, or on a carved wooden figure kept for the purpose. Counting the dead at a funeral was done on the chief mourner's body, and the point reached was then not touched for a year.
+- **Silent numbers.** In bargaining, numbers were often given without words, by touching a point and holding it. A touched point was binding; a spoken number was only an offer.
+- **Kin.** Kinship was of the Crow type, reckoned through the mother's line: a father's sister's daughter was called "father's sister", whatever her age.
+- **Address.** Elders were addressed in the plural, softened forms: \**waŗi*, "you (many)". Using a bare \**wari* to an elder was the speech of a child.
+
+### Vocabulary
+
+The vocabulary is that of hunters and gatherers in cold, wet cloud forest, with many words for mist, moss, frost and the pandanus groves on which they lived.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ilom* | person | |
+| \**pared* | man | |
+| \**susa* | woman | |
+| \**bil* | child | |
+| \**ader* | father | |
+| \**omo* | mother | |
+| \**tutel* | father's sister; her daughter | Crow merging |
+| \**ģoru* | head | |
+| \**weno* | eye; thirteen | |
+| \**sen* | ear | |
+| \**tup* | nose; fourteen | |
+| \**kun* | elbow; eight | |
+| \**gog* | thumb; five | |
+| \**wiru* | body; twenty-seven | |
+| \**ulip* | heart | |
+| \**seram* | ghost | |
+| \**ģiri* | ridge | |
+| \**gar* | mist | pl. \**gaŗ* |
+| \**masul* | moss | |
+| \**dawet* | frost | |
+| \**pulo* | rain | |
+| \**inik* | stream | |
+| \**bodo* | stone | |
+| \**abal* | tree | |
+| \**pasik* | pandanus | |
+| \**pasiķ* | pandanus grove | literally "pandanus trees", the plural |
+| \**kosul* | pig | |
+| \**tem* | bird | |
+| \**dodi* | marsupial | |
+| \**mun* | house | |
+| \**suwa* | fire | |
+| \**ras* | sun; day | |
+| \**urun* | the great moon; a month | |
+| \**ibi* | the small moon | |
+| \**teper* | star | |
+| \**olok* | night | |
+| \**an-* | be | |
+| \**wo-* | go; future | |
+| \**dun-* | come | |
+| \**tal-* | see | |
+| \**ores-* | hear | |
+| \**amek-* | say | |
+| \**pok-* | eat | |
+| \**kop-* | carry | |
+| \**sil-* | gather | |
+| \**uduk-* | die | |
+
+**Colours.** Three basic terms: \**sowe* (white, pale, misty), \**dum* (black, dark), and \**kiri* (red, yellow).
+
+**Loans.** The farmers of [[langfam-366s-1352e|Family 12]], who reached the family's southern edge later, are the source of most farming words in Branches 112.2 and 112.3. Their retroflex consonants, marked with a dot below, were heard as this family's palatals: \**ṣə́ŋ* "pig" became *şeŋ* (a tame pig, beside the wild \**kosul*), \**kôḷ* "tuber" became *koļ*, and \**ṭâl* "village" became *ķal*. Because these words began life already "softened", their plurals add *-i* instead: *şeŋi* "tame pigs".
+
+### In the daughters
+
+- **Branch 112.1** (about 187,000 speakers, around 9°S 137°E, hunters and gatherers in cold rainforest at about 2,000 m) is the most conservative. It keeps the 27-point count in daily use and all six palatals.
+- **Branch 112.2** (about 109,000, around 8°S 138°E, at about 2,100 m, part farmers, part herders) borrowed many farming and stock words from Family 12. It has lost the softened past: verbs now mark the past with a suffix *-ka*, while softening survives only in the plural.
+- **Branch 112.3** (about 28,000, around 6°S 138.5°E, farmers on the páramo at 2,450 m) has merged the palatals with plain consonants before *i* and *e*, so the plural is now marked mainly by stress. It counts to 41 by adding points on the chest and belly.
