@@ -45,7 +45,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (40 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (33 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (9 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (4 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (2 % of its borders), Family 99 (island highland relics) (2 % of its borders).
+[[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (40 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (33 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (9 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (4 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (2 % of its borders), [[langfam-017s-1377e|Family 99 (island highland relics)]] (2 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

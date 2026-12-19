@@ -37,7 +37,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (42 % of its borders), Family 61 (Watsipik) (31 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (15 % of its borders), [[langfam-146s-1321e|Family 23 (Hittup 1, main)]] (8 % of its borders), Family 84 (Dalkhē 2) (3 % of its borders), Family 154 (southeast Ēkudō highland relics) (1 % of its borders).
+[[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (42 % of its borders), [[langfam-243s-1286e|Family 61 (Watsipik)]] (31 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (15 % of its borders), [[langfam-146s-1321e|Family 23 (Hittup 1, main)]] (8 % of its borders), [[langfam-223s-1293e|Family 84 (Dalkhē 2)]] (3 % of its borders), [[langfam-197s-1356e|Family 154 (southeast Ēkudō highland relics)]] (1 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

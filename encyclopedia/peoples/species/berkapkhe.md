@@ -35,17 +35,19 @@ Berkapkhē are one of the most numerous species of the genus, with large states 
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 97 %.
-- **In other peoples' states:** 2 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
-- **With no state at all:** 1 %.
+- **In states of their own:** 54 %.
+- **In other peoples' states:** 28 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 3 %.
+- **With no state at all:** 15 %.
+- **Living mostly under:** Polity 7 (empire, northwest Ēkudō) (21 million).
+- **Zones:** valley clan assemblies (Berkapkhē), northwest Ēkudō (2.5 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Thorn-Country Herders**: hardly any on the map today.
-- **The Red Cities** (about 9.7 million): city-states and town councils; 4 states (red cities, northwest Ēkudō): Polities 99, 131, 140 and 155.
-- **The Valley Clans** (about 1.1 million): assemblies, guilds and clans with no state above them.
-- **The Iron Khanates** (about 68 million): a few kingdoms; 4 states (iron khanates, northwest Ēkudō): Polities 13, 20, 24 and 36.
+- **The Red Cities** (about 20 million): city-states and town councils; 6 states (red cities, northwest Ēkudō): Polities 83, 115, 136, 144, 161 and 162.
+- **The Thorn-Country Herders** (about 12 million): no state: bands, lineages, clans or herders.
+- **The Valley Clans** (about 20 million): valley clan assemblies, with no state above them.
+- **The Iron Khanates** (about 27 million): a few kingdoms; 2 states (iron khanates, northwest Ēkudō): Polities 19 and 21.
 
 <!-- /politics -->
 

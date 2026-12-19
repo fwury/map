@@ -45,10 +45,10 @@ Aruseli are among the most welcome of all the other peoples, and many families t
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 85 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 8 %.
-- **With no state at all:** 6 %.
-- **Living mostly under:** Polity 1 (maritime empire, northeast Ēkudō) (110,000); Polity 2 (maritime empire, south Ēkudō) (62,000); Polity 3 (empire, north Ēkudō) (43,000); Polity 5 (empire, east Selidō) (42,000).
+- **In other peoples' states:** 83 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 10 %.
+- **With no state at all:** 7 %.
+- **Living mostly under:** Polity 1 (empire, northeast Ēkudō) (110,000); Polity 2 (maritime empire, south Ēkudō) (61,000); Polity 3 (empire, north Ēkudō) (44,000); Polity 4 (empire, east Selidō) (41,000).
 
 No state of their own: too few to hold a state of their own.
 

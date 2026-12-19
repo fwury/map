@@ -40,17 +40,17 @@ Their relations with [[humans]] are uneasy. Human farmers have cleared many of t
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 55 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 13 %.
-- **With no state at all:** 32 %.
-- **Living mostly under:** Polity 19 (empire, northwest Ēkudō) (5 million); Polity 7 (great kingdom, northwest Ēkudō) (2.7 million); Polity 64 (federation of peoples, northwest Ēkudō) (1.5 million); Polity 74 (colonial province, northwest Ēkudō) (980,000).
-- **Zones:** clan lordships, northwest Ēkudō (3.2 million).
+- **In other peoples' states:** 58 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 14 %.
+- **With no state at all:** 28 %.
+- **Living mostly under:** Polity 7 (empire, northwest Ēkudō) (5.1 million); Polity 36 (kingdom, northwest Ēkudō) (3.6 million); Polity 6 (maritime empire, northwest Ēkudō) (2.8 million); Polity 84 (kingdom, northwest Ēkudō) (930,000).
+- **Zones:** sea chieftaincies, northwest Ēkudō (3.1 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Lake Courts** (about 790,000): a few kingdoms; too few live together in their own heartland for a state today.
-- **The Valley Retreats** (about 150,000): no state: bands, lineages, clans or herders.
-- **The Forest Holds** (about 24 million): no state: bands, lineages, clans or herders.
+- **The Lake Courts** (about 12 million): lake courts, with no state above them.
+- **The Valley Retreats** (about 5 million): no state: bands, lineages, clans or herders.
+- **The Forest Holds** (about 7.9 million): no state: bands, lineages, clans or herders.
 
 <!-- /politics -->
 

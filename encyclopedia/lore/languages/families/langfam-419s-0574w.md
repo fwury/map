@@ -43,7 +43,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (75 % of its borders), Family 64 (Hunkhē 2) (22 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (2 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (0 % of its borders).
+[[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (75 % of its borders), [[langfam-033s-0477w|Family 64 (Hunkhē 2)]] (22 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (2 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (0 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

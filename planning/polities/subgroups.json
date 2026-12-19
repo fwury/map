@@ -9,21 +9,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 0,
+    "population": 9931223,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
-    "states": []
-   },
-   {
-    "name": "The Marsh Clans",
-    "form": "stateless",
-    "structure": null,
-    "government": null,
-    "population": 2038640,
-    "in_own_states": 0.0,
-    "in_other_states": 0.342,
-    "in_zones": 0.658,
+    "in_other_states": 0.47,
+    "in_zones": 0.419,
     "states": []
    },
    {
@@ -31,10 +20,21 @@
     "form": "commons",
     "structure": "serpent-clans",
     "government": null,
-    "population": 0,
+    "population": 10840948,
     "in_own_states": 0.0,
-    "in_other_states": 0.013,
-    "in_zones": 0.0,
+    "in_other_states": 0.366,
+    "in_zones": 0.579,
+    "states": []
+   },
+   {
+    "name": "The Marsh Clans",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 9915296,
+    "in_own_states": 0.0,
+    "in_other_states": 0.459,
+    "in_zones": 0.483,
     "states": []
    },
    {
@@ -42,12 +42,14 @@
     "form": "principalities",
     "structure": "port principality",
     "government": "merchant princes",
-    "population": 1982339,
-    "in_own_states": 0.215,
-    "in_other_states": 0.299,
-    "in_zones": 0.0,
+    "population": 12211026,
+    "in_own_states": 0.098,
+    "in_other_states": 0.521,
+    "in_zones": 0.116,
     "states": [
-     141
+     109,
+     116,
+     124
     ]
    },
    {
@@ -55,13 +57,12 @@
     "form": "kingdoms",
     "structure": "stilt-city kingdom",
     "government": "sacred monarchy bound by oaths to the swamp powers (deposed if the floods fail)",
-    "population": 21908238,
-    "in_own_states": 0.639,
-    "in_other_states": 0.203,
-    "in_zones": 0.002,
+    "population": 15310280,
+    "in_own_states": 0.233,
+    "in_other_states": 0.214,
+    "in_zones": 0.32,
     "states": [
-     35,
-     55
+     37
     ]
    },
    {
@@ -69,12 +70,12 @@
     "form": "empire",
     "structure": "delta empire",
     "government": "hereditary court with a priesthood of river powers and a corps of hydraulic engineers",
-    "population": 64028434,
-    "in_own_states": 0.795,
-    "in_other_states": 0.08,
-    "in_zones": 0.032,
+    "population": 31748876,
+    "in_own_states": 0.631,
+    "in_other_states": 0.087,
+    "in_zones": 0.188,
     "states": [
-     4
+     8
     ]
    }
   ]
@@ -85,41 +86,43 @@
   "population": 79221738,
   "subgroups": [
    {
-    "name": "The Thorn-Country Herders",
-    "form": "stateless",
-    "structure": null,
-    "government": null,
-    "population": 0,
-    "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
-    "states": []
-   },
-   {
     "name": "The Red Cities",
     "form": "cities",
     "structure": "red city",
     "government": "merchant council",
-    "population": 9683996,
-    "in_own_states": 0.264,
-    "in_other_states": 0.712,
-    "in_zones": 0.016,
+    "population": 20024470,
+    "in_own_states": 0.252,
+    "in_other_states": 0.674,
+    "in_zones": 0.0,
     "states": [
-     99,
-     131,
-     140,
-     155
+     83,
+     115,
+     136,
+     144,
+     161,
+     162
     ]
+   },
+   {
+    "name": "The Thorn-Country Herders",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 12495257,
+    "in_own_states": 0.0,
+    "in_other_states": 0.712,
+    "in_zones": 0.0,
+    "states": []
    },
    {
     "name": "The Valley Clans",
     "form": "commons",
     "structure": "valley clan assemblies",
     "government": null,
-    "population": 1086290,
+    "population": 20011341,
     "in_own_states": 0.0,
-    "in_other_states": 0.644,
-    "in_zones": 0.078,
+    "in_other_states": 0.782,
+    "in_zones": 0.126,
     "states": []
    },
    {
@@ -127,15 +130,13 @@
     "form": "kingdoms",
     "structure": "iron khanate",
     "government": "khan with a fortress nobility",
-    "population": 68451451,
-    "in_own_states": 0.965,
-    "in_other_states": 0.031,
-    "in_zones": 0.001,
+    "population": 26690670,
+    "in_own_states": 0.639,
+    "in_other_states": 0.183,
+    "in_zones": 0.0,
     "states": [
-     13,
-     20,
-     24,
-     36
+     19,
+     21
     ]
    }
   ]
@@ -150,10 +151,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 622967,
+    "population": 3177463,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
+    "in_other_states": 0.052,
+    "in_zones": 0.116,
     "states": []
    },
    {
@@ -161,10 +162,21 @@
     "form": "embedded",
     "structure": null,
     "government": null,
-    "population": 636494,
+    "population": 10119428,
     "in_own_states": 0.0,
-    "in_other_states": 0.403,
-    "in_zones": 0.099,
+    "in_other_states": 0.142,
+    "in_zones": 0.169,
+    "states": []
+   },
+   {
+    "name": "City Nukhkhē",
+    "form": "embedded",
+    "structure": null,
+    "government": null,
+    "population": 7348116,
+    "in_own_states": 0.0,
+    "in_other_states": 0.328,
+    "in_zones": 0.446,
     "states": []
    },
    {
@@ -172,10 +184,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 0,
+    "population": 6302519,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
+    "in_other_states": 0.035,
+    "in_zones": 0.178,
     "states": []
    },
    {
@@ -183,21 +195,23 @@
     "form": "confederacy",
     "structure": "island commonwealth",
     "government": "village assemblies and craft guilds, with no king",
-    "population": 0,
-    "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
-    "states": []
+    "population": 11962375,
+    "in_own_states": 0.067,
+    "in_other_states": 0.072,
+    "in_zones": 0.094,
+    "states": [
+     104
+    ]
    },
    {
     "name": "The Rift Smith-Clans",
     "form": "commons",
     "structure": "smith-clans",
     "government": null,
-    "population": 14398107,
+    "population": 10106616,
     "in_own_states": 0.0,
-    "in_other_states": 0.046,
-    "in_zones": 0.712,
+    "in_other_states": 0.058,
+    "in_zones": 0.596,
     "states": []
    },
    {
@@ -205,10 +219,10 @@
     "form": "commons",
     "structure": "rebuilding communes",
     "government": null,
-    "population": 47264433,
+    "population": 13905481,
     "in_own_states": 0.0,
-    "in_other_states": 0.132,
-    "in_zones": 0.608,
+    "in_other_states": 0.166,
+    "in_zones": 0.492,
     "states": []
    }
   ]
@@ -219,25 +233,14 @@
   "population": 59894110,
   "subgroups": [
    {
-    "name": "The Coral-Tower Peoples",
-    "form": "stateless",
-    "structure": null,
-    "government": null,
-    "population": 83227,
-    "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
-    "states": []
-   },
-   {
     "name": "The Kelp Coast Clans",
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 12563713,
+    "population": 12105369,
     "in_own_states": 0.0,
-    "in_other_states": 0.616,
-    "in_zones": 0.001,
+    "in_other_states": 0.605,
+    "in_zones": 0.127,
     "states": []
    },
    {
@@ -245,9 +248,20 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 179906,
+    "population": 7215498,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
+    "in_other_states": 0.208,
+    "in_zones": 0.065,
+    "states": []
+   },
+   {
+    "name": "The Coral-Tower Peoples",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 12031533,
+    "in_own_states": 0.0,
+    "in_other_states": 0.121,
     "in_zones": 0.0,
     "states": []
    },
@@ -256,15 +270,12 @@
     "form": "kingdoms",
     "structure": "lagoon kingdom",
     "government": "king chosen from the families of the best divers",
-    "population": 47067263,
-    "in_own_states": 0.193,
-    "in_other_states": 0.131,
-    "in_zones": 0.053,
+    "population": 12009365,
+    "in_own_states": 0.06,
+    "in_other_states": 0.068,
+    "in_zones": 0.016,
     "states": [
-     75,
-     98,
-     100,
-     124
+     126
     ]
    },
    {
@@ -272,11 +283,16 @@
     "form": "principalities",
     "structure": "pearl house",
     "government": "great family house headed by its best divers",
-    "population": 0,
-    "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
-    "states": []
+    "population": 16532343,
+    "in_own_states": 0.167,
+    "in_other_states": 0.172,
+    "in_zones": 0.115,
+    "states": [
+     128,
+     133,
+     135,
+     138
+    ]
    }
   ]
  },
@@ -290,10 +306,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 0,
+    "population": 7650270,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
+    "in_other_states": 0.275,
+    "in_zones": 0.122,
     "states": []
    },
    {
@@ -301,32 +317,41 @@
     "form": "cities",
     "structure": "pilgrim town",
     "government": "shrine priesthood",
-    "population": 119069,
-    "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
-    "states": []
+    "population": 7496941,
+    "in_own_states": 0.046,
+    "in_other_states": 0.173,
+    "in_zones": 0.077,
+    "states": [
+     167,
+     173,
+     177
+    ]
    },
    {
     "name": "The Lava-Country Forges",
     "form": "principalities",
     "structure": "forge principality",
     "government": "forge-masters' council",
-    "population": 492231,
-    "in_own_states": 0.0,
-    "in_other_states": 0.247,
-    "in_zones": 0.0,
-    "states": []
+    "population": 14977361,
+    "in_own_states": 0.124,
+    "in_other_states": 0.01,
+    "in_zones": 0.067,
+    "states": [
+     113,
+     142,
+     145,
+     170
+    ]
    },
    {
     "name": "The Ember Steppe Herders",
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 7517507,
+    "population": 9944337,
     "in_own_states": 0.0,
-    "in_other_states": 0.106,
-    "in_zones": 0.0,
+    "in_other_states": 0.482,
+    "in_zones": 0.074,
     "states": []
    },
    {
@@ -334,10 +359,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 46819987,
+    "population": 14879885,
     "in_own_states": 0.0,
-    "in_other_states": 0.331,
-    "in_zones": 0.117,
+    "in_other_states": 0.327,
+    "in_zones": 0.242,
     "states": []
    }
   ]
@@ -352,10 +377,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 1205251,
+    "population": 7014756,
     "in_own_states": 0.0,
-    "in_other_states": 0.003,
-    "in_zones": 0.959,
+    "in_other_states": 0.028,
+    "in_zones": 0.502,
     "states": []
    },
    {
@@ -363,21 +388,27 @@
     "form": "cities",
     "structure": "crown-town",
     "government": "council of elders",
-    "population": 950503,
-    "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.0,
-    "states": []
+    "population": 12256727,
+    "in_own_states": 0.061,
+    "in_other_states": 0.003,
+    "in_zones": 0.273,
+    "states": [
+     154,
+     171,
+     174,
+     175,
+     178
+    ]
    },
    {
     "name": "The Deck Lineages",
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 32841950,
+    "population": 15726221,
     "in_own_states": 0.0,
-    "in_other_states": 0.142,
-    "in_zones": 0.44,
+    "in_other_states": 0.087,
+    "in_zones": 0.745,
     "states": []
    }
   ]
@@ -392,9 +423,9 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 0,
+    "population": 1774178,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
+    "in_other_states": 0.328,
     "in_zones": 0.0,
     "states": []
    },
@@ -403,9 +434,9 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 5809815,
+    "population": 2826764,
     "in_own_states": 0.0,
-    "in_other_states": 0.806,
+    "in_other_states": 0.746,
     "in_zones": 0.0,
     "states": []
    },
@@ -414,12 +445,12 @@
     "form": "cities",
     "structure": "grown city",
     "government": "council of the eldest",
-    "population": 2136125,
-    "in_own_states": 0.238,
-    "in_other_states": 0.539,
+    "population": 3344998,
+    "in_own_states": 0.142,
+    "in_other_states": 0.75,
     "in_zones": 0.0,
     "states": [
-     137
+     147
     ]
    }
   ]
@@ -431,13 +462,13 @@
   "subgroups": [
    {
     "name": "The Lake Courts",
-    "form": "kingdoms",
-    "structure": "lake court",
-    "government": "monarch who reigns three or four centuries",
-    "population": 786179,
+    "form": "commons",
+    "structure": "lake courts",
+    "government": null,
+    "population": 11939512,
     "in_own_states": 0.0,
-    "in_other_states": 0.364,
-    "in_zones": 0.194,
+    "in_other_states": 0.736,
+    "in_zones": 0.151,
     "states": []
    },
    {
@@ -445,10 +476,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 152694,
+    "population": 4975833,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
-    "in_zones": 0.273,
+    "in_other_states": 0.408,
+    "in_zones": 0.089,
     "states": []
    },
    {
@@ -456,10 +487,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 23901665,
+    "population": 7925193,
     "in_own_states": 0.0,
-    "in_other_states": 0.567,
-    "in_zones": 0.126,
+    "in_other_states": 0.466,
+    "in_zones": 0.155,
     "states": []
    }
   ]
@@ -474,9 +505,22 @@
     "form": "confederacy",
     "structure": "forest confederacy",
     "government": "council of the forest clans",
-    "population": 0,
+    "population": 1544329,
+    "in_own_states": 0.912,
+    "in_other_states": 0.088,
+    "in_zones": 0.0,
+    "states": [
+     54
+    ]
+   },
+   {
+    "name": "Turning-Wood Alawankhē",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 1006749,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
+    "in_other_states": 1.0,
     "in_zones": 0.0,
     "states": []
    },
@@ -485,7 +529,7 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 3999999,
+    "population": 1448921,
     "in_own_states": 0.0,
     "in_other_states": 1.0,
     "in_zones": 0.0,
@@ -499,11 +543,22 @@
   "population": 4192291,
   "subgroups": [
    {
+    "name": "The Isle-Crossers",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 423155,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
     "name": "The Cloudsea Herders",
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 1392283,
+    "population": 2128453,
     "in_own_states": 0.0,
     "in_other_states": 0.0,
     "in_zones": 0.0,
@@ -514,10 +569,10 @@
     "form": "commons",
     "structure": "summit hermitages",
     "government": null,
-    "population": 2800008,
+    "population": 1640682,
     "in_own_states": 0.0,
-    "in_other_states": 0.082,
-    "in_zones": 0.785,
+    "in_other_states": 0.14,
+    "in_zones": 0.022,
     "states": []
    }
   ]
@@ -532,9 +587,9 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 0,
+    "population": 781383,
     "in_own_states": 0.0,
-    "in_other_states": 0.0,
+    "in_other_states": 1.0,
     "in_zones": 0.0,
     "states": []
    },
@@ -543,12 +598,12 @@
     "form": "principalities",
     "structure": "giants' basin realm",
     "government": "assembly of the basin towns",
-    "population": 2000000,
-    "in_own_states": 0.203,
-    "in_other_states": 0.797,
+    "population": 1218616,
+    "in_own_states": 0.387,
+    "in_other_states": 0.613,
     "in_zones": 0.0,
     "states": [
-     138
+     141
     ]
    }
   ]
@@ -559,30 +614,29 @@
   "population": 44923336,
   "subgroups": [
    {
-    "name": "Savanna Hunkhē",
-    "form": "kingdoms",
-    "structure": "hunting kingdom",
-    "government": "king chosen by tests of tracking",
-    "population": 41689426,
-    "in_own_states": 0.441,
-    "in_other_states": 0.177,
-    "in_zones": 0.213,
-    "states": [
-     31,
-     41,
-     61
-    ]
-   },
-   {
     "name": "River Hunkhē",
     "form": "embedded",
     "structure": null,
     "government": null,
-    "population": 3233909,
+    "population": 17985777,
     "in_own_states": 0.0,
-    "in_other_states": 0.675,
-    "in_zones": 0.15,
+    "in_other_states": 0.332,
+    "in_zones": 0.548,
     "states": []
+   },
+   {
+    "name": "Savanna Hunkhē",
+    "form": "kingdoms",
+    "structure": "hunting kingdom",
+    "government": "king chosen by tests of tracking",
+    "population": 26937559,
+    "in_own_states": 0.191,
+    "in_other_states": 0.134,
+    "in_zones": 0.467,
+    "states": [
+     43,
+     66
+    ]
    }
   ]
  },
@@ -596,10 +650,10 @@
     "form": "stateless",
     "structure": null,
     "government": null,
-    "population": 8728014,
+    "population": 3105097,
     "in_own_states": 0.0,
-    "in_other_states": 0.483,
-    "in_zones": 0.0,
+    "in_other_states": 0.16,
+    "in_zones": 0.133,
     "states": []
    },
    {
@@ -607,12 +661,13 @@
     "form": "principalities",
     "structure": "martial order",
     "government": "grand master of a martial order",
-    "population": 1638444,
-    "in_own_states": 0.157,
-    "in_other_states": 0.172,
-    "in_zones": 0.0,
+    "population": 7261360,
+    "in_own_states": 0.18,
+    "in_other_states": 0.2,
+    "in_zones": 0.265,
     "states": [
-     153
+     125,
+     150
     ]
    }
   ]
@@ -629,8 +684,8 @@
     "government": null,
     "population": 19998656,
     "in_own_states": 0.0,
-    "in_other_states": 0.453,
-    "in_zones": 0.441,
+    "in_other_states": 0.428,
+    "in_zones": 0.469,
     "states": []
    }
   ]

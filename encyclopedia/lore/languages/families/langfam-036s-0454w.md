@@ -43,7 +43,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (46 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (34 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (6 % of its borders), Family 104 (southeast Bēsadō lowland relics) (2 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (2 % of its borders), Family 178 (southeast Bēsadō highland isolate) (2 % of its borders).
+[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (46 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (34 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (6 % of its borders), [[langfam-180s-0356w|Family 104 (southeast Bēsadō lowland relics)]] (2 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (2 % of its borders), [[langfam-169s-0393w|Family 178 (southeast Bēsadō highland isolate)]] (2 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

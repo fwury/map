@@ -35,7 +35,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-Family 60 (southeast Ēkudō rainforest relics) (36 % of its borders), Family 75 (southeast Ēkudō rainforest relics) (25 % of its borders), Family 83 (southeast Ēkudō highland relics) (18 % of its borders), Family 88 (southeast Ēkudō highland relics) (11 % of its borders), Family 122 (southeast Ēkudō rainforest relics) (9 % of its borders), Family 144 (southeast Ēkudō highland relics) (2 % of its borders).
+[[langfam-032s-1437e|Family 60 (southeast Ēkudō rainforest relics)]] (36 % of its borders), [[langfam-048s-1485e|Family 75 (southeast Ēkudō rainforest relics)]] (25 % of its borders), [[langfam-064s-1413e|Family 83 (southeast Ēkudō highland relics)]] (18 % of its borders), [[langfam-040s-1418e|Family 88 (southeast Ēkudō highland relics)]] (11 % of its borders), [[langfam-080s-1458e|Family 122 (southeast Ēkudō rainforest relics)]] (9 % of its borders), [[langfam-051s-1417e|Family 144 (southeast Ēkudō highland relics)]] (2 % of its borders).
 
 ## Relic pockets
 

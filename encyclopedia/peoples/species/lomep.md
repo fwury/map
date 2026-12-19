@@ -45,10 +45,10 @@ Lomep are mostly welcome, but not everywhere. Some peoples believe that they ste
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 65 %.
+- **In other peoples' states:** 64 %.
 - **In patchwork zones** (many small lordships, clans or assemblies): 11 %.
-- **With no state at all:** 24 %.
-- **Living mostly under:** Polity 1 (maritime empire, northeast Ēkudō) (66,000); Polity 2 (maritime empire, south Ēkudō) (47,000); Polity 3 (empire, north Ēkudō) (33,000); Polity 5 (empire, east Selidō) (32,000).
+- **With no state at all:** 25 %.
+- **Living mostly under:** Polity 1 (empire, northeast Ēkudō) (65,000); Polity 2 (maritime empire, south Ēkudō) (46,000); Polity 3 (empire, north Ēkudō) (34,000); Polity 4 (empire, east Selidō) (31,000).
 
 No state of their own: too few to hold a state of their own.
 

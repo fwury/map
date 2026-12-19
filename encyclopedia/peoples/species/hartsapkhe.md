@@ -48,10 +48,10 @@ Most Hartsapkhē live as minorities in the cities and ports of other peoples, of
 
 - **In states of their own:** 0 %.
 - **In other peoples' states:** 44 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 51 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 52 %.
 - **With no state at all:** 5 %.
-- **Living mostly under:** Polity 21 (march, northeast Ēkudō) (1.2 million); Polity 45 (temple realm, south Selidō) (490,000); Polity 5 (empire, east Selidō) (380,000); Polity 17 (empire, southeast Ēkudō) (360,000).
-- **Zones:** clan lordships, central Selidō (3.2 million); clan lordships, northeast Ēkudō (740,000); chiefdoms, southeast Ēkudō (660,000).
+- **Living mostly under:** Polity 18 (march, northeast Ēkudō) (1.2 million); Polity 41 (kingdom, south Selidō) (610,000); Polity 4 (empire, east Selidō) (380,000); Polity 87 (sea chieftaincy, northeast Ēkudō) (340,000).
+- **Zones:** clan lordships, central Selidō (2.9 million); clan lordships, northeast Ēkudō (720,000); temple lands, southeast Ēkudō (620,000); chiefdoms, central Selidō (360,000).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

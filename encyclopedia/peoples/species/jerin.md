@@ -38,11 +38,10 @@ They hunt wild game, but they also take livestock, and occasionally people who e
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 64 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 9 %.
-- **With no state at all:** 27 %.
-- **Living mostly under:** Polity 11 (great kingdom, west Bēsadō) (310,000).
-- **Zones:** temple lands, southwest Bēsadō (43,000).
+- **In other peoples' states:** 65 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
+- **With no state at all:** 35 %.
+- **Living mostly under:** Polity 10 (great kingdom, west Bēsadō) (320,000).
 
 No state of their own: too few to hold a state of their own.
 

@@ -37,18 +37,17 @@ Most Alakapkhē never set foot on the forest floor, which they regard as an unde
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 0 %.
-- **In other peoples' states:** 12 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 45 %.
-- **With no state at all:** 43 %.
-- **Living mostly under:** Polity 83 (colonial province, southwest Ēkudō) (2.6 million).
-- **Zones:** The Deck Lineages (Alakapkhē, no states), south Ēkudō (7.8 million); The Deck Lineages (Alakapkhē, no states), south Ēkudō (7.6 million).
+- **In states of their own:** 2 %.
+- **In other peoples' states:** 4 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 53 %.
+- **With no state at all:** 40 %.
+- **Zones:** The Deck Lineages (Alakapkhē, no states), south Ēkudō (7.7 million); The Deck Lineages (Alakapkhē, no states), southwest Ēkudō (6.5 million); The Deck Lineages (Alakapkhē, no states), south Ēkudō (3.7 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Root-Bridge Builders** (about 1.2 million): no state: bands, lineages, clans or herders.
-- **The Upper-Crown Towns** (about 950,000): city-states and town councils; too few live together in their own heartland for a state today.
-- **The Deck Lineages** (about 33 million): no state: bands, lineages, clans or herders.
+- **The Root-Bridge Builders** (about 7 million): no state: bands, lineages, clans or herders.
+- **The Upper-Crown Towns** (about 12 million): city-states and town councils; 5 states (crown-towns, south Ēkudō, southwest Ēkudō): Polities 154, 171, 174, 175 and 178.
+- **The Deck Lineages** (about 16 million): no state: bands, lineages, clans or herders.
 
 <!-- /politics -->
 

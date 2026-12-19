@@ -335,8 +335,9 @@ def run(n: int = 2048) -> dict:
     for s_ in setl:
         city_any[s_["region"]] = True
     SF = SPP.Feat(b=b, live=live, coast=coast, dcoast=d_coast_, relief=emax - e, island=isl_r, lm_area=lm_area[lm],
-                  mana=col("mana"), city=city_any, p=p, t=t, e=e, lat=lat, dens=dens, dvolc=d_volc_, lake_near=lake_near_)
-    SGI = {k: SPP.assign(SF, k) for k in SPP.SUBGROUPS}
+                  mana=col("mana"), city=city_any, p=p, t=t, e=e, lat=lat, dens=dens, dvolc=d_volc_, lake_near=lake_near_,
+                  river=col("river_m3s"), xyz=xyz, R_km=R_km)
+    SGI = {k: SPP.assign(SF, k, popk[keys.index(k)]) for k in SPP.SUBGROUPS}
     trads = json.loads((ST / "s13" / "traditions.json").read_text())
     rdom = np.load(ST / "s13" / "dominant.npy")
     gshare = np.load(ST / "s13" / "great_share.npy").astype(np.float32)
@@ -433,7 +434,7 @@ def run(n: int = 2048) -> dict:
         if k not in SPP.SUBGROUPS:
             continue
         heart = (sh[i] >= 0.3) & livable
-        for sgk, (sgname, form, sname, gov, _) in enumerate(SPP.SUBGROUPS[k]):
+        for sgk, (sgname, form, sname, gov, _, _) in enumerate(SPP.SUBGROUPS[k]):
             if form not in SPP.FORM_STATE:
                 continue
             core = heart & (SGI[k] == sgk)
@@ -564,7 +565,7 @@ def run(n: int = 2048) -> dict:
                 c *= 2.0
         elif k == "hold":
             row = keys.index(s_["people"])
-            c = min(c, 2.5) * ((0.5 if SGI[s_["people"]][v] == s_["sub"] else 1.5) if sh[row][v] >= 0.2 else 5.0)
+            c = min(c, 2.5) * ((0.5 if SGI[s_["people"]][v] == s_["sub"] else 1.5) if sh[row][v] >= 0.2 else 12.0)
         elif k == "caravan":
             c *= 0.5 if ckey[v] in ("caravan", "oasis") else 2.5
         elif k == "monastic":
@@ -1219,7 +1220,7 @@ def run(n: int = 2048) -> dict:
     extra_label = {}
     patch_sets = [((ckey == "terrace"), None, 10)]
     for i_, k_ in enumerate(keys):
-        for sgk, (sgname, form, sname, _, _) in enumerate(SPP.SUBGROUPS.get(k_, [])):
+        for sgk, (sgname, form, sname, _, _, _) in enumerate(SPP.SUBGROUPS.get(k_, [])):
             if form == "commons":
                 patch_sets.append(((sh[i_] >= 0.3) & (SGI[k_] == sgk), f"{sname} ({peo[i_]['name']})", 4))
     for mask_, lab_, nmax in patch_sets:
@@ -1275,7 +1276,7 @@ def run(n: int = 2048) -> dict:
             if keys[q] in SPP.SUBGROUPS:                 # named for the people's main subgroup there
                 sgw = np.bincount(SGI[keys[q]][mem], weights=popk[q][mem], minlength=len(SPP.SUBGROUPS[keys[q]]))
                 sgk = int(sgw.argmax())
-                sgname, form, sname, _, _ = SPP.SUBGROUPS[keys[q]][sgk]
+                sgname, form, sname, _, _, _ = SPP.SUBGROUPS[keys[q]][sgk]
                 kind_label = f"{sname or sgname} ({peo[q]['name']})" if form == "commons" else \
                     f"{sgname} ({peo[q]['name']}, {'no states' if form in ('stateless', 'embedded') else 'small polities'})"
         else:
@@ -1408,7 +1409,7 @@ def run(n: int = 2048) -> dict:
             continue
         T_ = float(popk[i_].sum())
         groups = []
-        for sgk, (sgname, form, sname, gov, _) in enumerate(SPP.SUBGROUPS[k_]):
+        for sgk, (sgname, form, sname, gov, _, _) in enumerate(SPP.SUBGROUPS[k_]):
             m_ = SGI[k_] == sgk
             w_ = popk[i_] * m_
             P_ = float(w_.sum())

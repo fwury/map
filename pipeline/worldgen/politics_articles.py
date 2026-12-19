@@ -106,14 +106,13 @@ def main() -> None:
                                                 for z in ztop) + ".")
         L.append("")
         if p["key"] in subs:
-            L.append("By subgroup (populations as placed on the map; a subgroup with almost no one is a "
-                     "landscape the people barely reach today, to be revised):")
+            L.append("By subgroup (each placed on the map with its share of the people, in the land that fits it best):")
             L.append("")
             for g in subs[p["key"]]["subgroups"]:
                 if g["population"] < 50_000:
                     L.append(f"- **{g['name']}**: hardly any on the map today.")
                     continue
-                s = f"- **{g['name']}** (about {num(g['population'])}): {FORM_TEXT[g['form']]}"
+                s = f"- **{g['name']}** (about {num(g['population'])}): {(g['structure'] + ', with no state above them') if g['form'] == 'commons' and g['structure'] else FORM_TEXT[g['form']]}"
                 if g["states"]:
                     xs = [next(x for x in pol if x["code"] == c) for c in g["states"]]
                     codes = [str(x["code"]) for x in xs]

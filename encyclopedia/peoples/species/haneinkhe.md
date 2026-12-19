@@ -37,11 +37,11 @@ Their constant reading has a cost described by the Reading Principle: they can p
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 18 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 81 %.
-- **With no state at all:** 2 %.
-- **Living mostly under:** Polity 27 (federation of peoples, west Bēsadō) (2.4 million).
-- **Zones:** petty kingdoms, west Bēsadō (12 million).
+- **In other peoples' states:** 17 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 77 %.
+- **With no state at all:** 6 %.
+- **Living mostly under:** Polity 24 (rump empire, west Bēsadō) (1.7 million); Polity 129 (colony, west Bēsadō) (610,000).
+- **Zones:** petty kingdoms, west Bēsadō (11 million).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

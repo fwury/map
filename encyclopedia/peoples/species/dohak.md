@@ -38,11 +38,11 @@ Their mounds are vast, ventilated, and temperature-controlled, and their tunnels
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 16 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 75 %.
-- **With no state at all:** 10 %.
-- **Living mostly under:** Polity 17 (empire, southeast Ēkudō) (310,000).
-- **Zones:** herd-lineages (Hittup), southeast Ēkudō (1.2 million); chiefdoms, southeast Ēkudō (230,000).
+- **In other peoples' states:** 17 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 72 %.
+- **With no state at all:** 12 %.
+- **Living mostly under:** Polity 16 (empire, southeast Ēkudō) (330,000).
+- **Zones:** herd-lineages (Hittup), southeast Ēkudō (1.3 million); temple lands, southeast Ēkudō (130,000).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

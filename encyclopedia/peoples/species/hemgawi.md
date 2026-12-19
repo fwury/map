@@ -47,11 +47,11 @@ Along most northern coasts, Hemgawi are honoured as kin of the sea and guardians
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
 - **In states of their own:** 0 %.
-- **In other peoples' states:** 49 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 15 %.
-- **With no state at all:** 36 %.
-- **Living mostly under:** Polity 21 (march, northeast Ēkudō) (160,000); Polity 91 (sea chieftaincy, northeast Ēkudō) (140,000); Polity 93 (sea chieftaincy, northeast Ēkudō) (110,000); Polity 87 (federation of peoples, northwest Ēkudō) (93,000).
-- **Zones:** clan lordships, northeast Ēkudō (200,000).
+- **In other peoples' states:** 44 %.
+- **In patchwork zones** (many small lordships, clans or assemblies): 23 %.
+- **With no state at all:** 33 %.
+- **Living mostly under:** Polity 18 (march, northeast Ēkudō) (160,000); Polity 87 (sea chieftaincy, northeast Ēkudō) (140,000); Polity 88 (sea chieftaincy, northeast Ēkudō) (110,000); Polity 84 (kingdom, northwest Ēkudō) (94,000).
+- **Zones:** sea chieftaincies, northwest Ēkudō (180,000); clan lordships, northeast Ēkudō (150,000).
 
 No state of their own: they live scattered among other peoples or in small groups, with no state of their own.
 

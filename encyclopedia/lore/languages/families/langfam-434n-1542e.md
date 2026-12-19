@@ -39,7 +39,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (50 % of its borders), [[langfam-473n-1479e|Family 30 (Mulpik 1)]] (18 % of its borders), [[langfam-612n-1340e|Family 31 (northeast Ēkudō steppe herders)]] (17 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (3 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (2 % of its borders), Family 73 (Mulpik 2) (2 % of its borders).
+[[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (50 % of its borders), [[langfam-473n-1479e|Family 30 (Mulpik 1)]] (18 % of its borders), [[langfam-612n-1340e|Family 31 (northeast Ēkudō steppe herders)]] (17 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (3 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (2 % of its borders), [[langfam-468n-1511e|Family 73 (Mulpik 2)]] (2 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

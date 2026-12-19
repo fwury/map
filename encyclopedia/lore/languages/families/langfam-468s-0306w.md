@@ -41,7 +41,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (37 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (22 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (13 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (9 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (5 % of its borders), Family 104 (southeast Bēsadō lowland relics) (3 % of its borders).
+[[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (37 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (22 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (13 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (9 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (5 % of its borders), [[langfam-180s-0356w|Family 104 (southeast Bēsadō lowland relics)]] (3 % of its borders).
 
 ## Relic pockets
 

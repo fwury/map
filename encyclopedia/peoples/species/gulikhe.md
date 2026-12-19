@@ -41,20 +41,20 @@ Many human royal houses in the monsoon lands claim descent from a Gulikhē ances
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 84 %.
+- **In states of their own:** 55 %.
 - **In other peoples' states:** 1 %.
-- **In patchwork zones** (many small lordships, clans or assemblies): 4 %.
-- **With no state at all:** 11 %.
-- **Zones:** The Deck Lineages (Alakapkhē, no states), south Ēkudō (3.3 million).
+- **In patchwork zones** (many small lordships, clans or assemblies): 31 %.
+- **With no state at all:** 13 %.
+- **Zones:** The Stilt-City Kingdoms (Gulikhē, small polities), south Ēkudō (14 million); The Coiled Throne (Gulikhē, small polities), central Ēkudō (6.7 million); The Deck Lineages (Alakapkhē, no states), south Ēkudō (3.2 million).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **The Lily-Sea Folk**: hardly any on the map today.
-- **The Marsh Clans** (about 2 million): no state: bands, lineages, clans or herders.
-- **The Terrace Serpent-Clans**: hardly any on the map today.
-- **The Monsoon Port-Principalities** (about 2 million): small principalities; one state, Polity 141 (port principality, southeast Ēkudō).
-- **The Stilt-City Kingdoms** (about 22 million): a few kingdoms; 2 states (stilt-city kingdoms, south Ēkudō, southeast Ēkudō): Polities 35 and 55.
-- **The Coiled Throne** (about 64 million): one large state; one state, Polity 4 (delta empire, south Ēkudō).
+- **The Lily-Sea Folk** (about 9.9 million): no state: bands, lineages, clans or herders.
+- **The Terrace Serpent-Clans** (about 11 million): serpent-clans, with no state above them.
+- **The Marsh Clans** (about 9.9 million): no state: bands, lineages, clans or herders.
+- **The Monsoon Port-Principalities** (about 12 million): small principalities; 3 states (port principalitys, southeast Ēkudō): Polities 109, 116 and 124.
+- **The Stilt-City Kingdoms** (about 15 million): a few kingdoms; one state, Polity 37 (stilt-city kingdom, south Ēkudō).
+- **The Coiled Throne** (about 32 million): one large state; one state, Polity 8 (delta empire, southeast Ēkudō).
 
 <!-- /politics -->
 

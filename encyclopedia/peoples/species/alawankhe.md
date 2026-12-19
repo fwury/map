@@ -36,16 +36,17 @@ This bond makes Alawankhē the guardians of their forests, often violently. Many
 
 *From the states stage (Stage 14). Every state will still be designed on its own; this only says where the people stand today.*
 
-- **In states of their own:** 0 %.
-- **In other peoples' states:** 100 %.
+- **In states of their own:** 80 %.
+- **In other peoples' states:** 20 %.
 - **In patchwork zones** (many small lordships, clans or assemblies): 0 %.
 - **With no state at all:** 0 %.
-- **Living mostly under:** Polity 19 (empire, northwest Ēkudō) (3.4 million); Polity 36 (Berkapkhē iron khanate, northwest Ēkudō) (540,000).
+- **Living mostly under:** Polity 7 (empire, northwest Ēkudō) (800,000).
 
-By subgroup (populations as placed on the map; a subgroup with almost no one is a landscape the people barely reach today, to be revised):
+By subgroup (each placed on the map with its share of the people, in the land that fits it best):
 
-- **Duskleaf Alawankhē**: hardly any on the map today.
-- **Old-Growth Alawankhē** (about 4 million): no state: bands, lineages, clans or herders.
+- **Duskleaf Alawankhē** (about 1.5 million): one loose confederacy; one state, Polity 54 (forest confederacy, northwest Ēkudō).
+- **Turning-Wood Alawankhē** (about 1 million): no state: bands, lineages, clans or herders.
+- **Old-Growth Alawankhē** (about 1.4 million): no state: bands, lineages, clans or herders.
 
 <!-- /politics -->
 

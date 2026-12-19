@@ -41,7 +41,7 @@ Most Gawipakh eat fruit, nectar, and insects, and many are skilled farmers of ca
 - **In other peoples' states:** 0 %.
 - **In patchwork zones** (many small lordships, clans or assemblies): 100 %.
 - **With no state at all:** 0 %.
-- **Zones:** petty kingdoms, west Bēsadō (900,000).
+- **Zones:** petty kingdoms, west Bēsadō (890,000).
 
 No state of their own: too few to hold a state of their own.
 

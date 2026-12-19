@@ -47,10 +47,13 @@ polities). Nothing here is built yet; this records what was decided.
 - Non-human peoples follow their own articles, subgroup by subgroup
   (`pipeline/worldgen/species_politics.py`). Not every people has a state: small peoples
   never do, some live in assemblies, clans or lineages with no state above them (Nukhkhē,
-  Dalkhē, Hittup), and some are stateless by nature (Lamhankhē, Alawankhē, Storm Mulpik).
-  States: the Gulikhē delta empire and stilt-city kingdoms, the Berkapkhē iron khanates and
-  red cities, Nahkhē lagoon kingdoms, Hunkhē hunting kingdoms, a Talkhē grown city, a
-  Hanëkhē basin realm, a Mulpik martial order.
+  Dalkhē, Hittup), and some are stateless by nature (most Lamhankhē, Storm Mulpik).
+  Each subgroup holds its article's share of the people, in the land that fits it best.
+  States: the Gulikhē delta empire, a stilt-city kingdom and port principalities; Berkapkhē
+  iron khanates and red cities; Nahkhē pearl houses and a lagoon kingdom; Hunkhē hunting
+  kingdoms; Hirkhē forge principalities and pilgrim towns; Alakapkhē crown-towns; a Nukhkhē
+  island commonwealth; an Alawankhē forest confederacy; a Talkhē grown city; a Hanëkhē basin
+  realm; Mulpik martial orders. The Lamhankhē Lake Courts are a patchwork zone, not a state.
 
 ## Migration (Stage 15)
 - The distributions of peoples, language families and religions are nudged to match the states: each
@@ -88,7 +91,7 @@ polities). Nothing here is built yet; this records what was decided.
   family, much cheaper for trade and sea faiths. Brainstorm: `planning/religions-brainstorm.md`;
   brief: `planning/religions/`.
 - **Polities (Phase 4, Stage 14):** sixth version, close to final for the map; no pins yet.
-  - 169 states hold 61 % of people and 38 % of inhabited land; 47 zones hold 14 %.
+  - 183 states hold 58 % of people and 35 % of land; 45 zones hold 15 %.
   - States range from trading posts and city-states to empires of about 100M people.
   - Structures follow each state's situation: rump empires, temple realms, marches, federations of peoples, desert and highland kingdoms, and so on.
   - Three maritime empires (at most two per landmass) hold 4–7 colonies each, as trading posts, colonies and colonial provinces, plus overseas protectorates.

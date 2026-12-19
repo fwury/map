@@ -38,7 +38,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (44 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (33 % of its borders), Family 118 (northwest Bēsadō desert herders) (12 % of its borders), Family 63 (Nukhkhē 5) (10 % of its borders).
+[[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (44 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (33 % of its borders), [[langfam-368n-1121w|Family 118 (northwest Bēsadō desert herders)]] (12 % of its borders), [[langfam-129n-1271w|Family 63 (Nukhkhē 5)]] (10 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

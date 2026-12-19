@@ -44,7 +44,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (45 % of its borders), [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] (10 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (6 % of its borders), Family 84 (Dalkhē 2) (4 % of its borders), [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (4 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (4 % of its borders).
+[[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (45 % of its borders), [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] (10 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (6 % of its borders), [[langfam-223s-1293e|Family 84 (Dalkhē 2)]] (4 % of its borders), [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (4 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (4 % of its borders).
 
 ## Relic pockets
 

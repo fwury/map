@@ -45,7 +45,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (33 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (26 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (17 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (11 % of its borders), Family 49 (Hapkap) (9 % of its borders), [[langfam-428n-0576e|Family 7 (northwest Ēkudō grain farmers)]] (1 % of its borders).
+[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (33 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (26 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (17 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (11 % of its borders), [[langfam-313n-1000e|Family 49 (Hapkap)]] (9 % of its borders), [[langfam-428n-0576e|Family 7 (northwest Ēkudō grain farmers)]] (1 % of its borders).
 
 ## Relic pockets
 

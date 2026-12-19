@@ -5,9 +5,9 @@
   "politics": "patchwork",
   "population": 22235748,
   "regions": 245,
-  "in_states": 0.493,
-  "in_zones": 0.396,
-  "stateless": 0.111,
+  "in_states": 0.526,
+  "in_zones": 0.362,
+  "stateless": 0.112,
   "structures": {
    "temple-city": 5,
    "pastoral confederation": 1
@@ -19,12 +19,13 @@
   "politics": "state",
   "population": 18709699,
   "regions": 77,
-  "in_states": 0.827,
-  "in_zones": 0.143,
-  "stateless": 0.03,
+  "in_states": 0.839,
+  "in_zones": 0.137,
+  "stateless": 0.024,
   "structures": {
+   "colony": 2,
    "great kingdom": 1,
-   "trading post": 1
+   "Gulikhē port principality": 1
   }
  },
  {
@@ -33,33 +34,34 @@
   "politics": "patchwork",
   "population": 781395090,
   "regions": 5431,
-  "in_states": 0.755,
-  "in_zones": 0.14,
-  "stateless": 0.106,
+  "in_states": 0.741,
+  "in_zones": 0.151,
+  "stateless": 0.108,
   "structures": {
-   "kingdom": 8,
+   "kingdom": 15,
+   "empire": 5,
    "march": 5,
-   "empire": 4,
-   "Berkapkhē iron khanate": 4,
-   "temple realm": 4,
+   "feudal kingdom": 4,
    "maritime empire": 3,
-   "Berkapkhē red city": 3,
-   "great kingdom": 3,
-   "federation of peoples": 3,
-   "elective kingdom": 3,
-   "feudal kingdom": 3,
    "sea chieftaincy": 3,
    "city-state": 2,
-   "colony": 2,
+   "Berkapkhē iron khanate": 2,
+   "Mulpik martial order": 2,
+   "temple realm": 2,
    "dual kingdom": 2,
    "colonial province": 2,
    "pastoral confederation": 2,
-   "Talkhē grown city": 1,
+   "Berkapkhē red city": 2,
    "steppe empire": 1,
-   "Mulpik martial order": 1,
+   "great kingdom": 1,
+   "Talkhē grown city": 1,
+   "federation of peoples": 1,
+   "Alawankhē forest confederacy": 1,
    "sea kingdom": 1,
-   "desert kingdom": 1,
-   "monastic realm": 1
+   "monastic realm": 1,
+   "Nukhkhē island commonwealth": 1,
+   "oasis state": 1,
+   "colony": 1
   }
  },
  {
@@ -68,9 +70,9 @@
   "politics": "state",
   "population": 77470858,
   "regions": 405,
-  "in_states": 0.857,
-  "in_zones": 0.01,
-  "stateless": 0.133,
+  "in_states": 0.842,
+  "in_zones": 0.006,
+  "stateless": 0.153,
   "structures": {
    "kingdom": 3,
    "empire": 2,
@@ -78,9 +80,9 @@
    "march": 2,
    "great kingdom": 1,
    "caravan empire": 1,
+   "feudal kingdom": 1,
    "trading post": 1,
-   "elective kingdom": 1,
-   "Nahkhē lagoon kingdom": 1
+   "Nahkhē pearl house": 1
   }
  },
  {
@@ -89,23 +91,23 @@
   "politics": "patchwork",
   "population": 193035423,
   "regions": 1587,
-  "in_states": 0.769,
-  "in_zones": 0.132,
-  "stateless": 0.099,
+  "in_states": 0.798,
+  "in_zones": 0.098,
+  "stateless": 0.104,
   "structures": {
-   "city-state": 7,
-   "kingdom": 5,
-   "march": 3,
-   "maritime empire": 2,
-   "Berkapkhē red city": 2,
-   "temple realm": 2,
-   "trading post": 2,
-   "elective kingdom": 2,
+   "city-state": 8,
+   "kingdom": 6,
+   "Berkapkhē red city": 4,
+   "maritime empire": 3,
+   "temple realm": 3,
+   "empire": 2,
    "feudal kingdom": 2,
-   "federation of peoples": 2,
-   "great kingdom": 1,
-   "Berkapkhē iron khanate": 1,
-   "colony": 1
+   "march": 2,
+   "Nahkhē pearl house": 1,
+   "dual kingdom": 1,
+   "trading post": 1,
+   "sea kingdom": 1,
+   "colonial province": 1
   }
  },
  {
@@ -114,11 +116,11 @@
   "politics": "patchwork",
   "population": 25438749,
   "regions": 422,
-  "in_states": 0.119,
-  "in_zones": 0.504,
-  "stateless": 0.377,
+  "in_states": 0.068,
+  "in_zones": 0.461,
+  "stateless": 0.471,
   "structures": {
-   "feudal kingdom": 1
+   "kingdom": 1
   }
  },
  {
@@ -127,9 +129,9 @@
   "politics": "special",
   "population": 10726746,
   "regions": 392,
-  "in_states": 0.188,
-  "in_zones": 0.106,
-  "stateless": 0.705,
+  "in_states": 0.185,
+  "in_zones": 0.002,
+  "stateless": 0.813,
   "structures": {
    "monastic realm": 1
   }
@@ -140,14 +142,15 @@
   "politics": "state",
   "population": 32420115,
   "regions": 312,
-  "in_states": 0.454,
-  "in_zones": 0.143,
-  "stateless": 0.404,
+  "in_states": 0.406,
+  "in_zones": 0.061,
+  "stateless": 0.533,
   "structures": {
-   "kingdom": 1,
+   "kingdom": 2,
    "empire": 1,
-   "feudal kingdom": 1,
-   "federation of peoples": 1
+   "federation of peoples": 1,
+   "trading post": 1,
+   "dual kingdom": 1
   }
  },
  {
@@ -156,13 +159,13 @@
   "politics": "special",
   "population": 49237980,
   "regions": 3000,
-  "in_states": 0.354,
-  "in_zones": 0.108,
-  "stateless": 0.538,
+  "in_states": 0.353,
+  "in_zones": 0.132,
+  "stateless": 0.516,
   "structures": {
    "pastoral confederation": 3,
    "steppe empire": 1,
-   "desert kingdom": 1
+   "oasis state": 1
   }
  },
  {
@@ -171,10 +174,12 @@
   "politics": "stateless",
   "population": 30645553,
   "regions": 1493,
-  "in_states": 0.188,
-  "in_zones": 0.157,
-  "stateless": 0.655,
-  "structures": {}
+  "in_states": 0.169,
+  "in_zones": 0.165,
+  "stateless": 0.666,
+  "structures": {
+   "Hirkhē forge principality": 1
+  }
  },
  {
   "key": "bronze",
@@ -182,32 +187,38 @@
   "politics": "state",
   "population": 451383241,
   "regions": 5206,
-  "in_states": 0.612,
-  "in_zones": 0.14,
-  "stateless": 0.248,
+  "in_states": 0.536,
+  "in_zones": 0.179,
+  "stateless": 0.285,
   "structures": {
-   "kingdom": 7,
-   "principality": 6,
-   "federation of peoples": 4,
+   "kingdom": 8,
+   "principality": 4,
    "empire": 3,
-   "city-state": 3,
    "caravan empire": 3,
    "temple realm": 3,
-   "Hunkhē hunting kingdom": 3,
-   "march": 3,
-   "Nahkhē lagoon kingdom": 3,
-   "thalassocracy": 2,
+   "Gulikhē port principality": 3,
+   "city-state": 3,
+   "Hirkhē forge principality": 3,
    "great kingdom": 2,
-   "trading post": 2,
    "dual kingdom": 2,
+   "Hunkhē hunting kingdom": 2,
+   "federation of peoples": 2,
    "elective kingdom": 2,
    "colonial province": 2,
+   "sea kingdom": 2,
+   "colony": 2,
+   "Nahkhē pearl house": 2,
+   "Hirkhē pilgrim town": 2,
+   "Alakapkhē crown-town": 2,
    "Gulikhē delta empire": 1,
-   "Gulikhē port principality": 1,
-   "colony": 1,
+   "rump empire": 1,
+   "thalassocracy": 1,
    "Gulikhē stilt-city kingdom": 1,
    "corridor state": 1,
-   "desert kingdom": 1
+   "march": 1,
+   "oasis state": 1,
+   "Nahkhē lagoon kingdom": 1,
+   "trading post": 1
   }
  },
  {
@@ -216,20 +227,26 @@
   "politics": "special",
   "population": 179501496,
   "regions": 3735,
-  "in_states": 0.488,
-  "in_zones": 0.157,
-  "stateless": 0.355,
+  "in_states": 0.485,
+  "in_zones": 0.151,
+  "stateless": 0.364,
   "structures": {
    "caravan empire": 3,
    "temple realm": 2,
    "kingdom": 2,
-   "march": 2,
+   "Gulikhē delta empire": 1,
    "great kingdom": 1,
-   "Hunkhē hunting kingdom": 1,
-   "trading post": 1,
+   "Talkhē grown city": 1,
+   "Hirkhē pilgrim town": 1,
+   "Hirkhē forge principality": 1,
+   "dual kingdom": 1,
+   "corridor state": 1,
+   "elective kingdom": 1,
    "federation of peoples": 1,
+   "march": 1,
+   "Nukhkhē island commonwealth": 1,
    "principality": 1,
-   "city-state": 1
+   "Gulikhē port principality": 1
   }
  },
  {
@@ -238,16 +255,17 @@
   "politics": "special",
   "population": 69379905,
   "regions": 3274,
-  "in_states": 0.355,
-  "in_zones": 0.038,
-  "stateless": 0.608,
+  "in_states": 0.297,
+  "in_zones": 0.095,
+  "stateless": 0.609,
   "structures": {
    "kingdom": 2,
    "steppe empire": 1,
+   "Talkhē grown city": 1,
    "oasis city": 1,
    "pastoral confederation": 1,
-   "principality": 1,
    "march": 1,
+   "desert kingdom": 1,
    "tent confederation": 1
   }
  },
@@ -257,9 +275,9 @@
   "politics": "stateless",
   "population": 879960,
   "regions": 649,
-  "in_states": 0.137,
-  "in_zones": 0.024,
-  "stateless": 0.839,
+  "in_states": 0.1,
+  "in_zones": 0.0,
+  "stateless": 0.9,
   "structures": {}
  },
  {
@@ -268,10 +286,12 @@
   "politics": "stateless",
   "population": 19491111,
   "regions": 192,
-  "in_states": 0.062,
-  "in_zones": 0.251,
-  "stateless": 0.687,
-  "structures": {}
+  "in_states": 0.04,
+  "in_zones": 0.299,
+  "stateless": 0.661,
+  "structures": {
+   "Alakapkhē crown-town": 1
+  }
  },
  {
   "key": "riverforest",
@@ -279,14 +299,11 @@
   "politics": "stateless",
   "population": 67115331,
   "regions": 1227,
-  "in_states": 0.138,
-  "in_zones": 0.085,
-  "stateless": 0.777,
+  "in_states": 0.101,
+  "in_zones": 0.111,
+  "stateless": 0.789,
   "structures": {
-   "colony": 1,
-   "colonial province": 1,
-   "march": 1,
-   "kingdom": 1
+   "sea kingdom": 2
   }
  },
  {
@@ -295,27 +312,29 @@
   "politics": "state",
   "population": 284357270,
   "regions": 2605,
-  "in_states": 0.549,
-  "in_zones": 0.173,
-  "stateless": 0.278,
+  "in_states": 0.513,
+  "in_zones": 0.163,
+  "stateless": 0.324,
   "structures": {
    "kingdom": 10,
-   "march": 6,
-   "principality": 4,
+   "city-state": 4,
+   "dual kingdom": 4,
    "great kingdom": 3,
-   "Nahkhē lagoon kingdom": 3,
+   "sea kingdom": 3,
    "empire": 2,
-   "colony": 2,
-   "Gulikhē stilt-city kingdom": 2,
-   "federation of peoples": 2,
+   "Alakapkhē crown-town": 2,
+   "temple realm": 2,
    "elective kingdom": 2,
-   "chiefdom": 1,
+   "march": 2,
+   "paramount chiefdom": 1,
+   "colony": 1,
+   "Gulikhē stilt-city kingdom": 1,
    "trading post": 1,
-   "dual kingdom": 1,
-   "temple realm": 1,
-   "corridor state": 1,
+   "federation of peoples": 1,
    "colonial province": 1,
-   "city-state": 1
+   "Nukhkhē island commonwealth": 1,
+   "Gulikhē port principality": 1,
+   "Nahkhē pearl house": 1
   }
  },
  {
@@ -324,13 +343,12 @@
   "politics": "stateless",
   "population": 11089967,
   "regions": 237,
-  "in_states": 0.479,
-  "in_zones": 0.268,
-  "stateless": 0.254,
+  "in_states": 0.422,
+  "in_zones": 0.263,
+  "stateless": 0.315,
   "structures": {
-   "Gulikhē port principality": 1,
    "pastoral confederation": 1,
-   "desert kingdom": 1
+   "oasis state": 1
   }
  },
  {
@@ -340,8 +358,8 @@
   "population": 22088281,
   "regions": 616,
   "in_states": 0.115,
-  "in_zones": 0.245,
-  "stateless": 0.64,
+  "in_zones": 0.103,
+  "stateless": 0.782,
   "structures": {}
  },
  {
@@ -350,9 +368,9 @@
   "politics": "stateless",
   "population": 7827799,
   "regions": 566,
-  "in_states": 0.033,
-  "in_zones": 0.018,
-  "stateless": 0.949,
+  "in_states": 0.029,
+  "in_zones": 0.01,
+  "stateless": 0.962,
   "structures": {}
  },
  {
@@ -361,13 +379,14 @@
   "politics": "special",
   "population": 32977841,
   "regions": 266,
-  "in_states": 0.485,
-  "in_zones": 0.159,
-  "stateless": 0.357,
+  "in_states": 0.448,
+  "in_zones": 0.174,
+  "stateless": 0.378,
   "structures": {
    "house chiefdom": 2,
    "federation of peoples": 1,
-   "colonial province": 1
+   "colonial province": 1,
+   "Nukhkhē island commonwealth": 1
   }
  },
  {
@@ -376,12 +395,12 @@
   "politics": "special",
   "population": 59957781,
   "regions": 1701,
-  "in_states": 0.564,
+  "in_states": 0.583,
   "in_zones": 0.0,
-  "stateless": 0.436,
+  "stateless": 0.417,
   "structures": {
-   "free port": 2,
    "thalassocracy": 2,
+   "free port": 2,
    "Hanëkhē giants' basin realm": 1
   }
  },
@@ -391,9 +410,9 @@
   "politics": "special",
   "population": 5534810,
   "regions": 279,
-  "in_states": 0.285,
+  "in_states": 0.289,
   "in_zones": 0.0,
-  "stateless": 0.715,
+  "stateless": 0.711,
   "structures": {
    "island chiefdom": 3
   }
@@ -404,19 +423,18 @@
   "politics": "special",
   "population": 46998476,
   "regions": 1082,
-  "in_states": 0.496,
-  "in_zones": 0.071,
-  "stateless": 0.433,
+  "in_states": 0.428,
+  "in_zones": 0.199,
+  "stateless": 0.373,
   "structures": {
    "sea chieftaincy": 4,
+   "kingdom": 2,
    "city-state": 2,
-   "federation of peoples": 2,
-   "colonial province": 2,
-   "colony": 1,
+   "sea kingdom": 1,
    "march": 1,
-   "trading post": 1,
-   "temple realm": 1,
-   "kingdom": 1
+   "principality": 1,
+   "colony": 1,
+   "trading post": 1
   }
  },
  {
