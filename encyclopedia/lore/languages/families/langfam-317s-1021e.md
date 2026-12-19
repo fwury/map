@@ -38,3 +38,248 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (42 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (31 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (26 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family's three branches is known by reconstruction. The family once covered far more land than it does now: most of its speakers later shifted to the language of the herders and farmers of [[langfam-406s-1216e|Family 4]], and only the coastal and forest pockets kept their own speech. Scholars rebuild the proto-language from those three branches and from the words it left behind in Family 4's western branch. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,650 years ago, around 32°S 102°E |
+| Homeland | tropical forest and savanna on a warm coast; hoe farming of yams, taro and grain, with fishing |
+| Typology | agglutinative; verb–subject–object; nominative–accusative; three noun classes marked by prefixes; two tones |
+| Signature | noun classes by fertility: blessed, ordinary and barren |
+| Neighbours then | the farmers of [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] to the west, and the resettlers of [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] to the north |
+
+### Sounds
+
+**Consonants.** About 20, including two **implosives**, stops made by drawing air inward, as in Sindhi or Hausa on Earth.
+
+| | Labial | Alveolar | Velar | Labio-velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | \**k*, \**g* | \**kw*, \**gw* | |
+| Implosive | \**'b* | \**'d* | | | |
+| Fricative | \**f* | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ng* | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | \**y* | | | |
+
+The apostrophe before *b* and *d* marks an implosive. (In the neighbouring Family 6 the same sign is a glottal stop.) *ng* is /ŋ/.
+
+**Vowels.** Five: *a e i o u*.
+
+**Tones.** Two: high, which is not marked, and low, marked with a grave (*à*). Tone separates words such as \**kas* (sun) and \**kàs* (tooth), and it marks some grammar: the barren class prefix is low, \**sè-*.
+
+**Syllables.** CV or CVC; every syllable begins with a consonant. Most roots are a single closed syllable: \**dun* (man), \**kàb* (field), \**'bun* (rain).
+
+### Nouns
+
+**Three classes by fertility.** Every noun carries a class prefix, and the class shows what the farmers saw in the thing: whether it gives life and increase, simply is, or gives nothing.
+
+| Class | Prefix | Holds |
+|---|---|---|
+| Blessed | \**'bo-* | the gods and the ancestors; rain; springs that never fail; seed set aside for sowing; the first sheaf of a harvest; the sea at the spring tides |
+| Ordinary | \**ki-* | most people, animals, plants, fields, tools and places |
+| Barren | \**sè-* | stone, sand, salt, ash; the dry season; land that will not bear; a person or animal that has borne no young; the dead who left no children |
+
+Adjectives, demonstratives and the verb all agree with the class of their noun. Plurals take \**wà-* before the class prefix: \**wà-ki-dun* (men).
+
+A noun moves between the classes as its fortunes change, and the move is the point:
+- \**ki-kàb* is a field, \**sè-kàb* a field that failed, and \**'bo-kàb* a field the gods have favoured;
+- \**ki-pìm* is seed, but \**'bo-pìm* is the seed kept back for next year's sowing;
+- \**ki-nob* is a child, and \**sè-nob* is the word a mother uses for her own healthy child (see "Speech and use").
+
+A blessed class is also found far to the west in [[langfam-009s-1129w|Family 2]], but this family's classes are three, are prefixes, and include a class of barrenness that Family 2 lacks. Scholars count the two as independent inventions of farming peoples.
+
+### Verbs
+
+The verb comes first in the clause:
+
+| Slot | Forms |
+|---|---|
+| Negation | \**mè-* |
+| Tense, aspect and mood | none (ongoing), \**ha-* (completed), \**lo-* (future), \**'da-* (blessing mood: "may it be") |
+| Subject | person prefix, or the class prefix of a third-person subject |
+| Root | |
+| Object | \**-tì* (me), \**-wu* (you), \**-'dè* (you, an elder); nothing for third persons |
+
+So \**ha-ki-gor* is "(an ordinary thing) planted", \**ha-'bo-tes* "(a blessed thing) fell", and \**ha-ki-tin-tì ki-dun* "the man saw me".
+
+The **blessing mood** \**'da-* is used for wishes made to gods and ancestors: \**'da-'bo-gùl*, "may (it) swell, being blessed". It is the only grammatical way to call a living thing blessed without putting it in danger.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**tìm* | \**tèn* |
+| 2nd | \**wul* | \**wun* |
+| 2nd, to an elder | \**'dèl* | \**'dèn* |
+| 3rd | the demonstrative with a class prefix: \**ki-na* (this one), \**'bo-na*, \**sè-na* | |
+
+The **honorific "you"** (\**'dèl*, prefix and suffix \**'dè-*) comes from \**'dèg* (elder). It is used to anyone of the parents' generation or older, and to the gods and the ancestors. Elders answer with the ordinary \**wul*.
+
+### Numbers
+
+Counting is **decimal**:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**gwen* | 2 \**lut* | 3 \**fas* | 4 \**nòm* | 5 \**'bil* |
+| 6 \**hùt* | 7 \**pìs* | 8 \**dor* | 9 \**mak* | 10 \**'dun* |
+
+Twenty is \**lut 'dun*, and a hundred \**gwàl*. Numerals agree in class with what is counted. But living children, standing crops and herds were not counted aloud at all: a farmer counting his yams laid out pebbles and spoke no numbers, or counted with the barren prefix, \**sè-fas* "a barren three".
+
+### Kinship
+
+The kin terms are of the **Hawaiian** type: all men of the parents' generation are "father", all women "mother", and all cousins are brothers and sisters. Unlike many Hawaiian systems, this one does not mark relative age. It marks instead whether a sibling or cousin is of the **same sex as the speaker** or the other sex.
+
+| Term | Covers |
+|---|---|
+| \**pàd* | father; any man of the parents' generation |
+| \**yìn* | mother; any woman of the parents' generation |
+| \**tàw* | sibling or cousin of one's own sex |
+| \**nef* | sibling or cousin of the other sex |
+| \**nob* | child; anyone of the children's generation |
+| \**kwàn* | grandparent; ancestor |
+
+Because every man of the parents' generation is \**pàd*, every one of them is also addressed with the honorific \**'dèl*.
+
+### Word order
+
+Verb, subject, object. Adjectives, possessors and relative clauses follow the noun, and prepositions come before it: \**ri* (at, in), \**fo* (from), \**ta* (to), \**ku* (with).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ha-ki-gor ki-dun ki-dàp.* | PFV-ORD-plant ORD-man ORD-yam | The man planted the yam. |
+| \**Ha-'bo-tes 'bo-'bun.* | PFV-BLESS-fall BLESS-rain | The (blessed) rain fell. |
+| \**Ha-ki-tin-tì ki-dun.* | PFV-ORD-see-1SG ORD-man | The man saw me. |
+| \**Ha-sè-gùl sè-dàp-tì.* | PFV-BARREN-swell BARREN-yam-1SG | My (barren) yams have swelled. |
+| \**'Da-'bo-gùl 'bo-kàb-'dè.* | BLESSING-BLESS-swell BLESS-field-2HON | May your field, elder, swell and be blessed. |
+| \**Ha-'dè-wit?* | PFV-2HON-eat | Have you eaten, elder? (a greeting) |
+
+The fourth example is how a farmer reports a fine crop: in the barren class.
+
+### Speech and use
+
+**Anti-praise.** The farmers believed that praise draws the envy of spirits and of other people, and that envy blights what it looks at. So nobody praised crops, children or herds directly, least of all their own:
+- **Own things go in the barren class.** A mother calls her healthy baby \**sè-nob-tì*, "my barren one", and a farmer says his yams are \**sè-dàp*. The lower and more barren the words, the safer the thing.
+- **Praise is given as complaint.** A visitor who admires a neighbour's field says \**Sè-kàb-wu*, "your barren field", and both understand it as a compliment.
+- **The blessed class is never used in a statement about something alive and growing.** "Your child is blessed" (\**'bo-nob-wu*) is a curse in effect, whatever the speaker meant. The blessed class is safe only for what is already harvested or dedicated, for gods and ancestors, and inside the blessing mood.
+- **No counting of the living.** Living children and standing crops are not counted aloud (see "Numbers").
+
+**Harvest blessing formulas.** At the first cutting, the eldest of the household takes the first sheaf, which moves into the blessed class as it is cut, and speaks to the ancestors with the honorific and the blessing mood:
+
+| Formula | Literal sense |
+|---|---|
+| \**'Da-'bo-tes 'bo-'bun, 'da-'bo-gùl 'bo-kàb.* | May the blessed rain fall; may the blessed field swell. |
+| \**'Da-'bo-ne 'bo-pìm ri 'bo-kob-'dè.* | May the blessed seed be in your granary, ancestor. |
+
+The household answers \**Sè-kàb-tèn*, "our barren field", so that the blessing is asked for but never claimed. The formula is the \**'dàgur*, "the blessing", a word that the farmers of Family 6 borrowed.
+
+**Honorifics.** Anyone of the parents' generation and older is addressed with \**'dèl* and the matching verb forms. Children learn the honorific forms of "eat", "come" and "sit" before the plain ones. The common greeting is \**Ha-'dè-wit?*, "Have you eaten, elder?", and the answer \**Ha-tì-wit*, "I have eaten", even when the speaker has not.
+
+### Vocabulary
+
+The vocabulary is that of hoe farmers and fishers on a warm coast with a dry season. It has many words for tubers, tides, nets and rain, and none for snow or frost.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hun* | person | |
+| \**dun* | man | |
+| \**wem* | woman | |
+| \**nob* | child | |
+| \**pàd* | father | |
+| \**yìn* | mother | |
+| \**tàw* | same-sex sibling | |
+| \**nef* | other-sex sibling | |
+| \**kwàn* | grandparent, ancestor | usually blessed class |
+| \**'dèg* | elder | source of the honorific |
+| \**gil* | spouse | |
+| \**kun* | head | |
+| \**lit* | eye | |
+| \**fon* | ear | |
+| \**wàk* | mouth | |
+| \**kàs* | tooth | |
+| \**tèp* | hand | |
+| \**kwìd* | foot | |
+| \**'bel* | belly, womb | |
+| \**gòs* | bone | |
+| \**rùt* | blood | |
+| \**lum* | heart | |
+| \**hof* | breath | |
+| \**sìn* | hair | |
+| \**nim* | water | |
+| \**'bun* | rain | |
+| \**'bul* | spring | |
+| \**dug* | river | |
+| \**gwàs* | sea | |
+| \**hàl* | tide | |
+| \**pèn* | shore | |
+| \**pùs* | sand | |
+| \**mìs* | salt | barren class |
+| \**kas* | sun | |
+| \**dèw* | the great moon; a month | |
+| \**ris* | the small moon | ruler of the spring tides |
+| \**fìl* | star | |
+| \**gum* | sky | |
+| \**tob* | cloud | |
+| \**hes* | wind | |
+| \**kwàr* | storm | |
+| \**sèp* | fire | |
+| \**fud* | ash | barren class |
+| \**'dàl* | stone | barren class |
+| \**nùg* | soil | |
+| \**yèt* | forest | |
+| \**bìl* | tree | |
+| \**kwil* | palm | |
+| \**las* | leaf | |
+| \**kàb* | field | |
+| \**dàp* | yam | |
+| \**sùkam* | taro | |
+| \**pìm* | seed | |
+| \**tàm* | harvest | |
+| \**kob* | granary | |
+| \**bòr* | pig | |
+| \**kwet* | fowl | |
+| \**wàf* | dog | |
+| \**lem* | fish; to fish | |
+| \**sil* | net | |
+| \**hàb* | canoe | |
+| \**ne* | be | |
+| \**tin* | see | |
+| \**gwel* | hear | |
+| \**nik* | know | |
+| \**ral* | say | |
+| \**wit* | eat | |
+| \**sum* | drink | |
+| \**pel* | give | |
+| \**dèr* | take | |
+| \**gwam* | go | |
+| \**fet* | come | |
+| \**gor* | plant | |
+| \**gùl* | swell, ripen | |
+| \**rin* | reap | |
+| \**tes* | fall | |
+| \**mùt* | die | |
+| \**yim* | sleep | |
+| \**hil* | live | |
+| \**'bàw* | bless | |
+| \**lil* | praise | a dangerous word |
+| \**ked* | count | |
+| \**tàs* | weave | |
+
+**Colours.** Five basic terms: \**fel* (white), \**dùm* (black, and also blue), \**kel* (red), \**gwir* (yellow and green together, the colour of unripe fruit and young shoots), and \**nùg* (brown, "soil"). A basic word for brown before one for blue is unusual on Earth. It follows the farmers' eye for land: dark, rich soil is brown and blessed, and pale, barren soil is \**fel*.
+
+**Loans from Family 6.** The two southern farming families traded seed. Family 41 heard Family 6's accented syllable as a high tone and its other syllables as low, and turned nasal vowels into a vowel and *n*:
+- \**benrà* (grain) from Family 6 \**bę́ra*;
+- \**kisù* (digging stick) from \**kísu*.
+
+Family 6 took \**'dàgur* (the harvest blessing) and \**sùkam* (taro) in return.
+
+### In the daughters
+
+- **Branch 41.1** (about 1.9 million, on the coast around 28°S 102°E, near the homeland) keeps all three classes and the strictest anti-praise. It lives beside branch 4.1 of [[langfam-406s-1216e|Family 4]], whose speakers took over most of the family's old land. Many of those speakers' ancestors spoke this family's languages, and branch 4.1 kept their custom of never praising crops and children.
+- **Branch 41.2** (about 1.1 million, in forest around 22°S 91°E) lives largely by foraging and fishing. It merged the ordinary and blessed classes, leaving a two-way split between barren things and all others.
+- **Branch 41.3** (about 1 million, on the coast around 20°S 91°E) turned the implosives into plain *b* and *d*, and extended the fertility classes to fish and fishing grounds: a bay that yields well is spoken of in the barren class, for safety.

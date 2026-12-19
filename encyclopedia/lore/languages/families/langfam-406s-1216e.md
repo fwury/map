@@ -45,3 +45,307 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-146s-1321e|Family 23 (Hittup 1, main)]] (51 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (25 % of its borders), [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (10 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (6 % of its borders), [[langfam-007s-0980e|Family 21 (Alakapkhē 1, main)]] (2 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young, and its ten branches still share most of their grammar, though the farming branches of the west have worn it down. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 4,200 years ago, around 41°S 122°E |
+| Homeland | dry grassland and scrub, with pine woods on the uplands; herding of cattle, sheep and goats |
+| Typology | polysynthetic; direct–inverse; verb-final; postpositions; sibilant harmony |
+| Signatures | a ranking of beings, with gods and spirits at the top, that decides how every verb is built (taken from the Hittup); a trace evidential, "known from tracks or signs" |
+| Neighbours then | the [[hittup]] of [[langfam-146s-1321e|Family 23 (Hittup 1, main)]] to the north and east, the farmers of [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] to the east, and the [[dalkhe]] of [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] in the high isles to the north |
+
+### Sounds
+
+**Consonants.** About 26, with a full row of uvulars at the back of the mouth. Everything is written with plain letters and digraphs.
+
+| | Labial | Alveolar | Postalveolar | Lateral | Velar | Labialized velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | | \**k* | \**kw* | \**q*, \**qw* | |
+| Voiced stop | \**b* | \**d* | | | \**g* | \**gw* | | |
+| Affricate | | \**ts* | \**ch* | \**tl* | | | | |
+| Fricative | | \**s* | \**sh* | \**lh* | | | \**qh*, \**qhw* | \**h* |
+| Nasal | \**m* | \**n* | | | \**ng* | | | |
+| Liquid | | \**r* | | \**l* | | | | |
+| Glide | \**w* | | \**y* | | | | | |
+
+*q* is a stop made with the back of the tongue against the uvula, and *qh* the matching fricative /χ/, a harsh sound like Scottish *loch* but further back. *lh* is a voiceless lateral fricative /ɬ/, as in Welsh *ll*, and *tl* the matching affricate. *kw, qw, gw* and *qhw* are made with rounded lips. *ch* is /tʃ/, *sh* /ʃ/ and *ng* /ŋ/.
+
+**Vowels.** Only four: *i, e, a, u*. Next to uvulars, *i* sounds close to [e] and *u* close to [o].
+
+**Syllables.** Up to (C)V(C)(C). Codas are heavy: many roots end in two consonants, as in \**qurt* (cattle), \**nulhp* (heart) or \**gutsk* (eight). A word may begin with a vowel.
+
+**Sibilant harmony.** The language has two sets of sibilants: the hissing set *s* and *ts*, and the hushing set *sh* and *ch*. A word may contain only one set. The root decides, and every prefix and suffix copies it; *lh* and *tl* stand outside both sets. Affixes are cited in their hissing form:
+- \**si-qhamp-ek*, "you and I drove them", but \**shi-shilk-ek*, "you and I followed the tracks";
+- the hearsay ending \**-ast* becomes \**-asht* on a hushing root: \**shi-shilk-ek-asht*.
+
+The same kind of harmony is found in the Navajo of Earth.
+
+### Nouns
+
+Nouns have no case, no gender and no obligatory plural. Possession is shown by the person prefixes of the verb, put on the noun: \**qa-qump* (my head), \**gu-qurt* (your cattle). Other relations are shown by postpositions after the noun: \**ul* (at, in), \**dap* (from), \**kenk* (to), \**hask* (with), and the two wind words \**qerk* (upwind of) and \**lhaps* (downwind of).
+
+**The ranks.** Every noun belongs, without any marking on the noun itself, to one of five **ranks**:
+
+| Rank | Holds |
+|---|---|
+| 1. Gods and spirits | gods, the spirits of springs, hills and the dead, and anything given to them, such as an ox dedicated for sacrifice |
+| 2. People | humans and other speaking peoples, Hittup included |
+| 3. Herd animals | cattle, sheep, goats, dogs |
+| 4. Wild animals | game, beasts of prey, birds |
+| 5. Things | everything else |
+
+The rank shows on the verb. A thing can change rank: an ox moves up to the gods' rank when it is dedicated, and a dead person moves up to the spirits'.
+
+### Verbs
+
+The verb comes last. It is built of prefixes, an optional incorporated noun, the root, and two suffixes:
+
+| Slot | Forms |
+|---|---|
+| Higher participant | person or rank of the higher-ranked participant |
+| Lower participant | person or rank of the lower-ranked participant |
+| Inverse | \**gwi-* when the lower-ranked one acts on the higher; nothing otherwise |
+| Incorporated noun | a herd noun, or another object |
+| Root | |
+| Aspect | none (ongoing), \**-ek* (completed), \**-ang* (habitual) |
+| Evidential | none (seen), \**-ilhq* (from tracks or signs), \**-ast* (heard from others) |
+
+**Direct and inverse.** A verb does not say which participant is the subject. It says which one ranks higher and which lower, and then whether the higher acted on the lower (**direct**, unmarked) or the lower on the higher (**inverse**, \**gwi-*). The rank markers for third persons are:
+
+| Rank | One (minimal) | Several (augmented) |
+|---|---|---|
+| Gods and spirits | \**tla-* | \**tlan-* |
+| People | \**ye-* | \**yen-* |
+| Herd animals | \**mu-* | \**mun-* |
+| Wild animals | \**pi-* | \**pin-* |
+| Things | none | none |
+
+The speaker and the hearer are people, and between the two of them there is no ranking: whichever acts goes first, and the verb is direct. Among third persons of the same rank, the one the story is about counts as higher.
+
+So "the god saw me" is direct, \**tla-qa-tseng-ek*, and "I saw the god" is inverse, \**tla-qa-gwi-tseng-ek*: in that form, a person looking at a god is marked as an act against the order of the world. Herders said that the gods watch people, people drive herds, and herds trample the grass; when it runs the other way, the verb says so.
+
+**Where it came from.** The system is the [[hittup]]'s, and the inverse prefix itself is a Hittup word (\**gwi-*, from \**gwiir* "turn back, shy"). But the Hittup rank the hearer above the speaker, the speaker's lineage above other people, and have no gods in their ranking at all. The herders who learned the system from them rebuilt it around their own picture of the world, with the gods at the top.
+
+**Incorporation.** A herd noun can be built into the verb in place of the rank prefix: \**qa-qurt-qhamp-ek*, "I cattle-drove".
+
+**The trace evidential.** The ending \**-ilhq* comes from the noun \**ilhq* (hoofprint, track). It marks what the speaker knows from signs: tracks, dung, trampled grass, a gate left open, a pot found empty. It is the form herders used for raids and lost animals, and the form a court of elders wanted to hear when cattle went missing.
+
+### Pronouns
+
+The family has no singular and plural pronouns as such. Instead it has a **minimal–augmented** system. Each person has a smallest possible form (minimal) and a form with more people added (augmented). The odd one out is the "you and I" form, which is minimal because it cannot have fewer than two members.
+
+| | Minimal | Augmented | Prefix |
+|---|---|---|---|
+| Speaker, not hearer | \**qalh* (I) | \**qanlh* (we, not you) | \**qa-*, \**qan-* |
+| Speaker and hearer | \**silh* (you and I) | \**sinlh* (you, I and others) | \**si-*, \**sin-* |
+| Hearer | \**gulh* (you) | \**gunlh* (you all) | \**gu-*, \**gun-* |
+| Other people | \**yelh* (he, she) | \**yenlh* (they) | \**ye-*, \**yen-* |
+
+The "you and I" prefix takes part in harmony like any other: \**si-* or \**shi-*.
+
+### Numbers
+
+Ordinary counting is **decimal**:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**tik* | 2 \**nalh* | 3 \**qwesp* | 4 \**mung* | 5 \**dimp* |
+| 6 \**tlang* | 7 \**kwirt* | 8 \**gutsk* | 9 \**yemp* | 10 \**dukw* |
+
+Twelve is \**dukw nalh*, and a hundred \**walhk*.
+
+**Animals are counted with a different set.** Cattle, sheep and goats are counted in fours and sixteens, with numerals taken from the Hittup, who counted herds on their hooves:
+
+| Animals | Form | Hittup source |
+|---|---|---|
+| 1 | \**berq* | (native: "a head") |
+| 2 | \**bel* | \**bel* |
+| 3 | \**nar* | \**naar* |
+| 4 | \**gwun* | \**gwoon* (hoof) |
+| 16 | \**yurur* | \**yuuror* |
+
+Five cows are \**gwun berq*, twelve \**nar gwun*, twenty \**yurur gwun*, sixty-four \**gwun yurur*. Above that, herders switched to the decimal numerals and counted "heads". Herds were bought, sold and paid in fines across the language border, and the Hittup count became the count of the market.
+
+### Kinship
+
+The herders lived in lineages traced through fathers. Their kin terms are of the **Omaha** type, the mirror image of the Hittup's Crow system: relatives on the mother's side are named by their place in *her* father's line, whatever their generation.
+
+| Term | Covers |
+|---|---|
+| \**taqh* | father; father's brother |
+| \**nenq* | mother; mother's sister; also mother's brother's daughter |
+| \**qalhk* | mother's brother; also mother's brother's son |
+| \**witl* | father's sister |
+| \**dush* / \**gelq* | elder / younger sibling; father's brother's and mother's sister's children |
+| \**tseqw* | child; a man's brother's child |
+| \**yurq* | for a man, sister's child; also father's sister's child |
+
+A man calls his mother's brother's little son \**qalhk*, "mother's brother", and owes him the same respect, because the boy will one day head the line his mother came from.
+
+### Word order
+
+Verb last. Most sentences are a single long verb, perhaps with a noun or two before it. Possessors are prefixes, adjectives follow the noun, and postpositions follow it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Qa-qurt-qhamp-ek.* | 1-cattle-drive-PFV | I drove the cattle. |
+| \**Qa-mu-gwi-tsunk-ek.* | 1-HERD-INV-gore-PFV | A beast gored me. |
+| \**Tla-qa-tseng-ek.* / \**Tla-qa-gwi-tseng-ek.* | GOD-1-see-PFV / GOD-1-INV-see-PFV | The god saw me. / I saw the god. |
+| \**Mun-pin-gwi-gelp-ek-ilhq.* | HERD.AUG-WILD.AUG-INV-take-PFV-TRACE | Wild beasts have taken the herd (we know from the tracks). |
+| \**Nutl qurt ye-mu-nuqs-ek.* | woman cow PERSON-HERD-milk-PFV | The woman milked the cow. |
+| \**Shi-shilk-ek-asht.* | 1+2-follow.tracks-PFV-HEARSAY | You and I followed the tracks, they say. |
+
+### Speech and use
+
+**The mother-in-law register.** A man may not speak directly to his wife's mother, nor a woman to her husband's father. In their presence, and when speaking of them, people switch to an **avoidance register**: the grammar stays the same, but many everyday words are replaced by a smaller set of vague, respectful ones. Similar registers are known on Earth among the peoples of Australia.
+
+| Everyday | Avoidance | Meaning |
+|---|---|---|
+| \**hemq* (eat), \**tlup* (drink) | \**ulhq* | take in |
+| \**yaq* (go), \**rilk* (come) | \**pempt* | move |
+| \**tseng* (see), \**qam* (hear), \**dirk* (know) | \**nalq* | perceive |
+| \**walq* | \**tlelhp* | water |
+| \**qurt* | \**damb* | cattle ("the wealth") |
+| \**luqs* | \**qhewt* | sleep ("lie still") |
+| \**qump* | \**tlimp* | head ("the top") |
+
+Three rules of grammar go with it:
+- **The in-law is raised to the gods' rank.** Verbs that involve the avoided in-law use \**tla-*, not \**ye-*, so anything a son-in-law does to his wife's mother is inverse.
+- **Nobody claims to have watched an in-law.** A son-in-law uses the trace ending even for what he plainly saw: \**tla-ulhq-ek-ilhq*, "she has eaten, by the signs".
+- **The talk goes through someone else.** He addresses a child, a dog or the air beside her, never her.
+
+The son-in-law also stands **downwind** of his mother-in-law, so that his breath and smell do not reach her.
+
+**Upwind and downwind.** Alongside left, right, front and back, which are reckoned from the speaker's body, the herders used \**qerk* (upwind) and \**lhaps* (downwind). At the homeland the wind blows from the west for most of the year, so these were nearly fixed directions, but they followed the wind when it changed. Hunters and herders approach downwind of game and upwind of their own herds. Guests sit upwind of the hearth, and the dead are laid out downwind of the camp.
+
+**Evidential etiquette.** To accuse someone of stealing cattle with the plain, "seen" form is to swear to it as a witness. Most accusations were made with the trace ending, and the elders then went to see the tracks. Praise of another person's herd is also given with the trace ending ("your cattle are fat, by the look of the dung"), which is heard as modest and safe.
+
+**Greetings.** Herders meeting on the pasture ask after each other's herds: \**Mun-kat?* "Are the herds well?" The polite answer is the trace form \**Mun-kat-ilhq*, "the herds seem to be, by the signs", never a plain "they are well".
+
+### Vocabulary
+
+The vocabulary is that of herders on dry grassland and scrub with cold winters. It is very rich in words for cattle, tracks and grazing, and poor in words for crops, which came from the farmers of Family 12.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**yalq* | person | |
+| \**kwelh* | man | |
+| \**nutl* | woman | |
+| \**tseqw* | child | |
+| \**taqh* | father | |
+| \**nenq* | mother | |
+| \**qalhk* | mother's brother | |
+| \**witl* | father's sister | |
+| \**dush* | elder sibling | |
+| \**gelq* | younger sibling | |
+| \**lhurq* | spouse | |
+| \**qwalhs* | spouse's parent who must be avoided | |
+| \**qump* | head | |
+| \**dilq* | eye | |
+| \**ngaps* | ear | |
+| \**kwat* | mouth | |
+| \**tamq* | hand | |
+| \**tlurk* | foot | |
+| \**qhist* | bone | |
+| \**rawq* | blood | |
+| \**nulhp* | heart | |
+| \**hesk* | breath | |
+| \**shulk* | hair | |
+| \**gwumt* | belly | |
+| \**tsunk* | horn | also "gore" |
+| \**qhwelt* | sun | |
+| \**turq* | the great moon; a month | |
+| \**qwilh* | the small moon | |
+| \**yenk* | star | |
+| \**qhast* | sky | |
+| \**pamq* | cloud | |
+| \**hult* | wind | |
+| \**qerk* | upwind | |
+| \**lhaps* | downwind | |
+| \**tlush* | rain | |
+| \**kwemp* | snow | |
+| \**tsirq* | frost | |
+| \**walq* | water | |
+| \**nalp* | spring, waterhole | |
+| \**gerq* | river | |
+| \**qelhm* | lake | |
+| \**purt* | grass | |
+| \**qhwalh* | open grassland | |
+| \**tisk* | scrub | |
+| \**dult* | tree | |
+| \**tekw* | stone | |
+| \**pung* | hill | |
+| \**qhwurt* | mountain | |
+| \**lhitl* | dust | |
+| \**ruqs* | fire | |
+| \**puqh* | smoke | |
+| \**sapq* | salt | |
+| \**qurt* | cattle, a cow | the herd noun most often incorporated |
+| \**baqh* | bull | |
+| \**tsupt* | calf | |
+| \**melq* | sheep | |
+| \**tsikw* | goat | |
+| \**watl* | dog | |
+| \**nuqs* | milk; to milk | |
+| \**gelhp* | curds | |
+| \**tasp* | dung | dried for fuel |
+| \**dirq* | pen, fold | |
+| \**lhukt* | pasture | |
+| \**ilhq* | hoofprint, track | source of the trace ending |
+| \**qhwaps* | wild dog | the herds' chief enemy |
+| \**tengk* | wild grazer, game | |
+| \**pilq* | bird | |
+| \**kat* | be | |
+| \**tseng* | see | |
+| \**qam* | hear | |
+| \**dirk* | know | |
+| \**qwet* | say | |
+| \**hemq* | eat | |
+| \**tlup* | drink | |
+| \**ust* | give | |
+| \**gelp* | take | |
+| \**yaq* | go | |
+| \**rilk* | come | |
+| \**qhamp* | drive (a herd) | |
+| \**shilk* | follow tracks | |
+| \**qalhp* | raid | |
+| \**tlaqh* | kill | |
+| \**purq* | die | |
+| \**luqs* | sleep | |
+| \**hiwt* | live | |
+| \**angk* | sing | |
+| \**tlirt* | swear | |
+
+**Colours.** Five basic terms: \**pash* (white), \**qhumt* (black), \**rasq* (red), \**milp* (yellow) and \**tsurk* (green and blue together). Beside them stands a large set of **cattle-coat terms**, used only of animals, which a herder learned before the colours themselves. Some are native, and some came from the Hittup's coat words:
+
+| Term | Coat | Source |
+|---|---|---|
+| \**gwit* | dun | Hittup \**gwiid* |
+| \**ngeri* | roan | Hittup \**ngeeri* |
+| \**muli* | mouse-grey | Hittup \**hmuuli* |
+| \**shungk* | white-faced | |
+| \**tirsk* | with a white star on the brow | |
+| \**pelhq* | brindled | |
+| \**tsamt* | red-and-white pied | |
+| \**qwelh* | black with a white belt | |
+| \**lhamq* | dark about the muzzle | |
+| \**qhwaqt* | red with black legs and tail | |
+
+**Loans.**
+- **From the Hittup:** the inverse prefix \**gwi-* and the whole ranking system built on it; the animal numerals; three coat terms; \**yul* (a road, especially a Hittup courier road) from \**yool*; \**der* (news brought by a courier) from \**dheer*; and \**doru* (a Hittup) from \**dooru*. Hittup long vowels were shortened, *oo* became *u*, breathy stops and voiceless nasals became plain, and a final *d* became *t*.
+- **From the farmers of Family 12:** \**ban* (millet, grain) from \**bə́ṇ*; \**shap* (bean) from \**ṣə̂p*; \**chit* (hoe) from \**cîṭ*; \**dip* (tilled field) from \**ḍîp*. The tones were lost, the retroflex *ṣ* was heard as *sh*, and *ə* became *a*. The Hittup took some of the same words from the same farmers.
+
+### In the daughters
+
+- **Branch 4.1** (about 101 million, half the family, far to the west around 32°S 98°E) settled as farmers in Mediterranean woodland, on land that had belonged to [[langfam-317s-1021e|Family 41]]. Here the inverse is weakest: it survives only when a god or spirit is involved, and otherwise the language has plain subject and object prefixes. From the Family 41 speakers it absorbed, it took words for tropical crops and the custom of never praising crops or children.
+- **Branch 4.2** (about 29 million, on the cold uplands around 32°S 121°E) borders Hittup branch 23.2 and keeps the inverse strongest of all, with herd and wild animals still kept apart. It has also borrowed a relay count for news.
+- **Branches 4.3 and 4.6** (about 21 and 7.8 million) moved north into tropical savanna, around 6°S 134°E and 6°S 95°E. They simplified the heavy codas, so that \**qurt* (cattle) became *kur*, and merged the uvulars with the velars.
+- **Branch 4.5** (about 16 million, around 45°S 145°E) is the most conservative in the east. It has the largest set of coat terms, more than eighty, and the strictest avoidance register.
+- **Branch 4.7** (about 2.4 million, in the highlands around 23°S 128°E) lives below the [[dalkhe]] isles and took from them a whistled form of speech, used to call herds and talk across valleys.
+- **Branch 4.10** (about 1,100 speakers, on alpine meadows at about 3,400 metres) is the last group that lives wholly by herding. It still counts animals in fours and sixteens.

@@ -50,3 +50,281 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 151 (southeast Ēkudō rainforest isolate) (64,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known only by reconstruction, and the family is old. Its eleven branches have drifted far apart, and some have lost or reshaped whole parts of the grammar, so the proto-language is less certain than those of younger families. Scholars rebuild it mostly from the homeland branch and the two upland branches of the north, which kept the tones best. Reconstructed forms are marked with an asterisk, and forms that rest on only two or three branches are marked "uncertain".
+
+| | |
+|---|---|
+| Spoken | about 8,000 years ago, around 37°S 135°E |
+| Homeland | wet forested uplands, with dry forest in the valleys below; hoe farming of grain, tubers and beans on cleared slopes; pigs and fowl |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; twelve cases, most of them for place; four tones |
+| Signature | nominal tense: nouns are marked as living, dead, lingering (a ghost still about) or unborn |
+| Neighbours then | the [[dalkhe]] of the high isles to the north ([[langfam-262s-1261e|Family 47 (Dalkhē 1)]] and Family 84 (Dalkhē 2)), and the [[hittup]] on the grasslands to the north, whose own family had not yet begun to spread |
+
+### Sounds
+
+**Consonants.** About 22, including a full **retroflex** series, made with the tip of the tongue curled back, as in the languages of southern India.
+
+| | Labial | Alveolar | Retroflex | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | \**ṭ*, \**ḍ* | | \**k*, \**g* | |
+| Affricate | | | | \**c*, \**j* | | |
+| Fricative | | \**s* | \**ṣ* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ṇ* | | \**ŋ* | |
+| Lateral | | \**l* | \**ḷ* | | | |
+| Rhotic | | \**r* | | | | |
+| Glide | \**w* | | | \**y* | | |
+
+*c* and *j* are /tʃ/ and /dʒ/; *ŋ* is the *ng* of *sing*.
+
+**Vowels.** Six: *i, e, ə, a, o, u*. *ə* is the neutral vowel of English *about*.
+
+**Tones.** Every syllable carries one of four tones, and all four are written:
+
+| Tone | Mark | Example |
+|---|---|---|
+| High | *á* | \**ṭík* see |
+| Low | *à* | \**kə̀m* night |
+| Falling | *â* | \**tôl* house |
+| Rising | *ǎ* | \**cǐr* child |
+
+Tone alone separates many words: \**ṭə̌ŋ* (year) and \**ṭə̀ŋ* (back of the head), \**pə́n* (father) and \**pə̂n* (fence).
+
+**Syllables.** CV or CVC. Every syllable begins with a consonant, and there are no clusters within a syllable. Roots are mostly one or two syllables long.
+
+### Nouns
+
+A noun is built as root, then nominal tense, then number, then possessor, then case: \**pə́n-ḍə̀w-ŋá-ṇə̀*, "father-DEAD-my-OBJ", my late father (as object).
+
+**Nominal tense.** Nouns carry tense, as verbs do in most languages. A noun says whether the thing it names is present in the world, gone, gone but still felt, or not yet come.
+
+| Tense | Suffix | Of a person | Of a thing |
+|---|---|---|---|
+| Living | none | a living person | a thing that exists now |
+| Dead | \**-ḍə̀w* | a dead person whose spirit has gone to rest | a former thing: a ruined house, a fallow field, an eaten meal |
+| Lingering | \**-hə̌w* | a dead person whose ghost is believed still to be about | a thing gone but still felt: the site of a burnt house that people walk around |
+| Unborn | \**-wə̂n* | a child not yet born, or not yet named | a thing to come: a house being built, a field cleared but not yet sown |
+
+So \**pə́n* is "father", \**pə́n-ḍə̀w* "father who is dead and at rest", and \**pə́n-hə̌w* "father who is dead but still about". To speakers these are different people to talk about, with different rules for how to talk about them (see "Speech and use").
+
+The suffixes have clear origins. \**-ḍə̀w* first meant "former", much as Guaraní *-kue* on Earth, and is also the past tense of verbs. \**-wə̂n* is the verb \**wə̂n* (come) and also the future of verbs. \**-hə̌w* is \**hə̌w* (breath): the lingering dead are "still breathing".
+
+**Number** is optional: plural \**-lə̀ṇ*.
+
+**Twelve cases.** Four are grammatical and eight are for place:
+
+| Case | Suffix | Meaning |
+|---|---|---|
+| Nominative | none | subject |
+| Accusative | \**-ṇə̀* | object |
+| Genitive | \**-sé* | of |
+| Comitative | \**-pàṭ* | with, by means of |
+| Locative | \**-tə̀* | at |
+| Inessive | \**-ŋə́m* | inside |
+| Superessive | \**-hâw* | on top of |
+| Subessive | \**-ḍùp* | under |
+| Allative | \**-yá* | to |
+| Ablative | \**-ṣə̀k* | from |
+| Upslope | \**-kâl* | uphill of; up to |
+| Downslope | \**-ṭûy* | downhill of; down to |
+
+The last two come from the nouns \**kâl* (upward slope) and \**ṭûy* (downward slope). On level ground "uphill" means towards the mountains and "downhill" towards the valleys and the sea.
+
+**Front, back and side** are not cases. They are relational nouns with the genitive, reckoned from the object itself (an **intrinsic** frame): a house's front is the side with its door, wherever the speaker stands. \**Tôl-sé ṇúk-tə̀*, "house-of face-at", is "in front of the house".
+
+### Verbs
+
+The verb comes last. It takes suffixes in a fixed order:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Causative | \**-kə́ŋ* |
+| Aspect | none (single act), \**-ṣə́y* (habitual) |
+| Tense | none (present), \**-ḍə̀w* (past), \**-wə̂n* (future) |
+| Negation | \**-màṇ* |
+| Subject | \**-ŋá* (I), \**-ṭə̂* (you), none (he, she, it), \**-hə́ṇ* (we, with you), \**-cám* (we, without you), \**-ṭə̂lə̀ṇ* (you, two or more) |
+
+The commonest verbs were already irregular in the proto-language, a sign of its age:
+- \**yǎ* (go) has the past \**lə̀ṭ*, not \**yǎ-ḍə̀w*;
+- \**ná* (be) has the negative \**mə̂ṇ*, not \**ná-màṇ*;
+- \**ké* (give) is replaced by \**cúk* when the receiver is the speaker (uncertain).
+
+### Pronouns
+
+The pronouns divide "we" into **inclusive** (with you) and **exclusive** (without you), and have three numbers: singular, **trial** (exactly three) and plural. There is no dual: "you and I" uses the inclusive plural.
+
+| | Singular | Trial | Plural |
+|---|---|---|---|
+| 1st, with you | | \**hə́ṇ-kôṣ* | \**hə́ṇ* |
+| 1st, without you | \**ŋá* | \**ŋá-kôṣ* | \**cám* |
+| 2nd | \**ṭə̂* | \**ṭə̂-kôṣ* | \**ṭə̂-lə̀ṇ* |
+| 3rd | \**yə̀* | \**yə̀-kôṣ* | \**yə̀-lə̀ṇ* |
+
+The trial is the numeral \**kôṣ* (three) added to the pronoun. A trial without a dual is very rare among Earth's languages. Here it seems to come from the household: a farming couple and the one elder who lived with them worked a slope together, and "we three" was an everyday group. Several daughters later turned it into a paucal, meaning "a few".
+
+### Numbers
+
+Counting is plainly **decimal**:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**ték* | 2 \**ṇâ* | 3 \**kôṣ* | 4 \**pə́l* | 5 \**ḍǎy* |
+| 6 \**cûk* | 7 \**ṭə̀ṇ* | 8 \**ṣîw* | 9 \**ḷóm* | 10 \**hə̂p* |
+
+Twenty is \**ṇâ hə̂p*, and a hundred \**gə̂ŋ*.
+
+### Kinship
+
+The kin terms are of the **Hawaiian** type, the simplest kind: they mark only generation, sex in the parents' generation, and relative age. All the men of the parents' generation are "father" and all the women "mother", and all one's cousins are brothers and sisters, elder or younger.
+
+| Term | Covers |
+|---|---|
+| \**pə́n* | father; any man of the parents' generation |
+| \**ṇáy* | mother; any woman of the parents' generation |
+| \**ṭâw* | elder sibling or cousin |
+| \**nə̀m* | younger sibling or cousin |
+| \**cǐr* | child; anyone of the children's generation |
+| \**jə̂w* | grandparent; anyone two generations up |
+| \**lôk* | spouse |
+
+### Word order
+
+Subject, object, verb. Possessors (in the genitive), adjectives and relative clauses come before the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Pə́n-ḍə̀w-ŋá ḍîp-yá lə̀ṭ.* | father-DEAD-1SG field-ALL go.PST | My late father went to the field. |
+| \**Pə́n-hə̌w-ŋá tôl-ŋə́m ná.* | father-LINGER-1SG house-INESS be | My father's ghost is in the house. |
+| \**Ṭə̂ ḍîp-ḍə̀w-ṇə̀ ṭík-ḍə̀w-ṭə̂.* | 2SG field-DEAD-ACC see-PST-2SG | You saw the old (fallow) field. |
+| \**Ŋá-kôṣ ḍáŋ-kâl yǎ-wə̂n-cám.* | 1EXCL-TRIAL mountain-UPSLOPE go-FUT-1EXCL | We three (not you) will go up the mountain. |
+| \**Tôl-hə̌w ṣúm-ṭûy ná.* | house-LINGER spring-DOWNSLOPE be | The house that is gone but still felt stands below the spring. |
+
+The second example is literally "my lingering father is in the house": the grammar treats the ghost as the father himself, in a different tense.
+
+### Speech and use
+
+**Speaking of the dead.** Nominal tense was the centre of mourning etiquette:
+- From a death until the **sending rite**, one great-moon month later, the dead person is spoken of only in the lingering tense, \**ṇáy-hə̌w* "the lingering mother". Their spirit is believed still to be in and around the house.
+- After the rite, they pass into the dead tense, \**ṇáy-ḍə̀w*. Using the dead tense too early is heartless: it hurries the dead away before they are ready.
+- Using the lingering tense after the rite is an accusation: it says the family did the rite badly and left a ghost about. Only a diviner may say it, and when a diviner does, the rite is held again.
+- The names of the dead are not spoken during mourning. The kin term and the tense take their place.
+
+**The bowed voice.** During the month of mourning, the close kin of the dead speak in a register scholars call the bowed voice. High tones are said as falling, and rising tones as low, so all speech slopes downwards, as a mourner's head does. Anyone speaking *to* a mourner uses it too. Because tone separates words, some words fall together in the bowed voice, and mourners reach for longer phrases to keep them apart. Those who come to a house of mourning greet the family with \**Hə̌w-lə̀ṇ ná*, "the breaths are here" (said bowed, as *hə̀w-lə̀ṇ nâ*), meaning "we know the dead are still with you".
+
+**Speaking of the unborn.** A child before birth, and before its naming, is spoken of only in the unborn tense, \**cǐr-wə̂n*. Speaking of it as already present was believed to draw the attention of spirits who take children. The same habit applies to crops: a sown field is \**ḍîp-wə̂n* until the harvest.
+
+**The respectful dead tense.** The dead tense is also used of the living as a mark of deep respect, for a very old person who has handed on their fields: \**jə̂w-ḍə̀w*, "grandparent-at-rest", means "the elder who has finished their work". It is a compliment, and a way of saying that the elder's place in the household is settled.
+
+**Greetings.** The everyday greeting asks after the house: \**Tôl-ṭə̂ ná?* "Is your house (well)?" The answer is \**Ná*, "It is."
+
+### Vocabulary
+
+The vocabulary is that of hoe farmers in wet, steep upland forest. It has many words for slopes, springs, mist and clearing, and none for open grassland or cattle: the family's word for cattle came from the Hittup. Words marked "uncertain" are found in only a few branches.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ṇâl* | person | |
+| \**pə̀ṭ* | man | |
+| \**sǎy* | woman | |
+| \**cǐr* | child | \**cǐr-cǐr*, grandchild |
+| \**pə́n* | father | |
+| \**ṇáy* | mother | |
+| \**ṭâw* | elder sibling | |
+| \**nə̀m* | younger sibling | |
+| \**jə̂w* | grandparent | |
+| \**lôk* | spouse | |
+| \**kə́p* | head | |
+| \**ṇék* | eye | |
+| \**ḷôs* | ear | |
+| \**hǎm* | mouth | |
+| \**ṇúk* | face, front | |
+| \**kúṭ* | back | |
+| \**cə́l* | hand | |
+| \**ṭǔk* | foot | |
+| \**ḍə́r* | bone | |
+| \**sêm* | blood | |
+| \**ṭôn* | heart | |
+| \**hə̌w* | breath, life | source of the lingering tense |
+| \**pîl* | hair | |
+| \**kǒt* | skin | |
+| \**dâk* | water | |
+| \**ṭə̀p* | rain | |
+| \**ṣúm* | spring | |
+| \**ḷə́ŋ* | river | |
+| \**wôm* | mist | |
+| \**ŋə̀l* | cloud | |
+| \**hûr* | wind | |
+| \**ḍáŋ* | mountain | |
+| \**kâl* | upward slope | |
+| \**ṭûy* | downward slope | |
+| \**gón* | stone | |
+| \**mə̀ŋ* | soil | |
+| \**jə̂r* | forest | |
+| \**wák* | tree | |
+| \**ḷǎp* | leaf | |
+| \**pə̀ṣ* | fern | uncertain |
+| \**dǐŋ* | sun | |
+| \**ṇôr* | the great moon; a month | |
+| \**sə̌ḷ* | the small moon | |
+| \**ṭír* | star | |
+| \**hâṇ* | sky | |
+| \**lâw* | day | |
+| \**kə̀m* | night | also "dark" |
+| \**ṭə̌ŋ* | year | |
+| \**pôṭ* | fire | |
+| \**bə̂s* | ash | |
+| \**ḍîp* | field | |
+| \**kə̂ṇ* | terrace, cleared slope | |
+| \**bə́ṇ* | grain | |
+| \**kôḷ* | tuber | |
+| \**ṣə̂p* | bean | |
+| \**ḷúk* | gourd | |
+| \**cîṭ* | hoe | |
+| \**pə̂n* | fence | |
+| \**tôl* | house | |
+| \**ṭâl* | village | |
+| \**ṣə́ŋ* | pig | |
+| \**ṭə̀k* | fowl | |
+| \**kúy* | dog | |
+| \**pə̂y* | honey | |
+| \**ḍôy* | god | |
+| \**ṇə́ḍ* | spirit | |
+| \**kúl* | grave | also "bury" |
+| \**ná* | be | negative \**mə̂ṇ* |
+| \**ṭík* | see | |
+| \**ḷə̂n* | hear | |
+| \**sə̌k* | know | |
+| \**pâr* | say | |
+| \**ṭúṣ* | eat | |
+| \**ḍə́w* | drink | |
+| \**ké* | give | |
+| \**cə̀p* | take | |
+| \**yǎ* | go | past \**lə̀ṭ* |
+| \**wə̂n* | come | also the future |
+| \**ḍók* | make | |
+| \**sə̂y* | live | |
+| \**pə̌ḷ* | die | |
+| \**ṇǔm* | sleep | |
+| \**bə̂ṭ* | sow | |
+| \**kə̀r* | reap | |
+| \**cə́k* | dig | |
+| \**hə̀ṇ* | weep, mourn | |
+
+**Colours.** Five basic terms: \**ṣér* (white), \**kə̀m* (black, and also blue: "night-coloured"), \**ṭə́y* (red), \**ḷâṇ* (yellow) and \**lǔw* (green). Unusually, green has its own term while blue is still counted as dark. The forest farmers named the greens of leaf and young crop long before they had any need to name the sky.
+
+**Loans.**
+- **From the Dalkhē:** \**líwə̂ŋ* (the sea of cloud below the summits) and \**pírí* (a long call whistled across a valley). The Dalkhē language is built to be whistled, and the borrowed words keep its high tones.
+- **From the Hittup:** \**ḍôr* (a Hittup) from Hittup \**dooru*, and \**mûr* (cattle) from \**muuru*. The farmers heard the Hittup's long vowels as falling tones. The exchange ran both ways: the Hittup took \**bə́ṇ* (grain), \**ṣə̂p* (bean) and \**ḍîp* (field) as \**boon*, \**seebe* and \**diibo*.
+
+### In the daughters
+
+- **Branch 12.1** (about 24 million, around the homeland at 39°S 136°E) keeps all twelve cases and all four nominal tenses. It borders [[langfam-406s-1216e|Family 4]] and took from it a set of cattle and dairy words, such as *kûr* (cattle) from Family 4 \**qurt*.
+- **Branch 12.2** (about 15 million, in tropical dry forest around 10°S 126°E) merged the lingering and unborn tenses into one "not here" tense. Its speakers came to believe that the dead return as newborns, and the grammar followed.
+- **Branches 12.4 and 12.5** (about 8.6 and 7.6 million, on rainy uplands around 22°S 132–136°E) live below the high isles of the Dalkhē of Family 84 and took a **whistled form of speech** from them. The four tones map onto whistled pitch, so whole conversations can be whistled across a valley.
+- **Branch 12.7** (about 5.9 million, on the coast around 11°S 165°E) turned the trial into a paucal ("a few") and added a true dual.
+- **Branch 12.10** (about 87,000, far across the sea around 15°S 169°W) is the most changed of all. It lost the retroflex series and all but two tones, and kept nominal tense only for people.

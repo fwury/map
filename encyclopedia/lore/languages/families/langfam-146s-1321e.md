@@ -44,3 +44,290 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (98 % of its borders), [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] (2 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (0 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the Hittup languages is known by reconstruction. Scholars rebuild it from the eleven branches, which are scattered across the steppes of southern Ēkudō but still share most of their grammar and a great deal of their metre. Courier formulas help: they were passed on word for word, and some of them are older than the branches themselves. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,300 years ago, around 15°S 132°E |
+| Homeland | forest-steppe and open grassland, with savanna to the north; grazing and herding of cattle and sheep |
+| Typology | polysynthetic; direct–inverse; verb-final; postpositions; syllable length set by a metre |
+| Signatures | gait metre: every phrase falls into fixed feet, and affixes stretch or shrink to fit; the relay evidential, which counts the relays a message has passed through |
+| Neighbours then | the [[dohak]] of the mound country, the [[dalkhe]] of the high isles to the south ([[langfam-262s-1261e|Family 47 (Dalkhē 1)]] and Family 84 (Dalkhē 2)), and the farmers of [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] to the south and east |
+
+The name *Hittup* comes from other languages. The Hittup call themselves \**dooru*, "the ones who run", and call humans \**belgaam*, "two-legs".
+
+### Sounds
+
+The [[hittup]] have very large lungs and long, deep chests, and their voices are low. Their language is made of resonant sounds: voiced stops, many nasals and liquids, and very few hissing sounds.
+
+**Consonants.** About 20. There are no voiceless stops and no affricates.
+
+| | Labial | Alveolar | Palatal | Velar | Labio-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**b* | \**d* | | \**g* | \**gw* | |
+| Breathy stop | \**bh* | \**dh* | | \**gh* | | |
+| Fricative | | \**s* | | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | \**ng* | | |
+| Voiceless nasal | \**hm* | \**hn* | | | | |
+| Liquid | | \**l*, \**r*, \**rr* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+*bh, dh, gh* are breathy-voiced stops: the stop is released with a rush of murmured breath, as in Hindi *bh*. *hm* and *hn* are voiceless nasals, breathed out through the nose. *r* is a single tap and *rr* a long trill. *ny* is /ɲ/ and *ng* /ŋ/.
+
+**Vowels.** Five, each short or long: *a e i o u* and *aa ee ii oo uu*. Long vowels are written double.
+
+**Syllables.** CV, CVV, CVC or CVVC. Every syllable begins with a consonant. Only *m, n, ng, l, r, d* and *g* can end a syllable. Most roots are a single heavy syllable (\**luug* "drive", \**weer* "see") or a heavy syllable followed by a light one (\**muuru* "cattle").
+
+### Gait metre
+
+Speech keeps the rhythm of the Hittup trot, a two-beat gait. A heavy syllable (one with a long vowel or a final consonant) is a hoof striking the ground; a light syllable (short vowel, no final consonant) is the hoof lifting. Every phrase must be built of **feet** of one heavy and one light syllable, with the stress on the heavy one: DUM-da DUM-da.
+
+Roots never change. Affixes do. Their vowels are short or long as the metre needs, and three rules repair the rest:
+- **Stretching.** Where a foot needs a heavy syllable and an affix gives a light one, the affix vowel is lengthened.
+- **The beat vowel.** Where two heavy syllables meet, a short \**a* is put between them: \**yool* (road) + \**raag* (say) gives \**yoola raag-*.
+- **The lift and the hoof vowel.** A phrase may begin with one extra light syllable, the "lift", before the first foot. It must end on a light syllable, so a phrase that ends on a heavy one takes a final \**-a*: \**raag* on its own is said \**raaga*.
+
+So the same prefix has two shapes. The first-person prefix is \**gaa-* in \**gaa-bu-luug-de* (I drove the beasts: *GAA-bu-LUUG-de*), but \**ga-* in \**ga-muuru-luug-de* (I drove the cattle), where it is the lift.
+
+Couriers speak in **lines** of exactly four feet, one stride of the gait. A message is counted in lines, and a line that has lost or gained a syllable no longer scans. The metre is how a listener knows a relayed message has come through whole.
+
+### Nouns
+
+Nouns have no case and no gender. A plural suffix \**-ne* is used only when the verb does not already show number. Roles are carried by the verb, and other relations by postpositions after the noun: \**-hal* (at, in), \**-ruu* (from), \**-ma* (to, for), \**-yo* (along a road or track). Possessed nouns follow their possessor: \**dheelo dool* "father herd", the father's herd.
+
+### Verbs
+
+The verb comes last and can hold a whole sentence.
+
+| Slot | Forms |
+|---|---|
+| Higher participant | the person or rank of the higher-ranked participant (below) |
+| Lower participant | the person or rank of the lower-ranked participant |
+| Inverse | \**gwi-* when the lower-ranked one acts on the higher; nothing when the higher acts |
+| Incorporated noun | a herd, a road, a load, a message |
+| Root | |
+| Aspect | none (ongoing), \**-de* (completed), \**-ro* (future) |
+| Evidential | none (seen); \**-hnaa* (heard from the witness); a numeral + \**-dhe* (by relay) |
+
+**Direct and inverse.** The verb does not mark subject and object as such. It marks who ranks higher and who ranks lower, and then whether the action ran down the ranking (direct) or up it (inverse). The Hittup ranking is centred on the speaker's herd-lineage:
+
+| Rank | Marker |
+|---|---|
+| 1. The person spoken to | \**ye-* (one), \**yer-* (several) |
+| 2. The speaker, or the speaker's lineage | \**ga-* (I), \**gar-* (we), \**hmo-* (we of the herd-lineage) |
+| 3. Other speaking people, of any kind | none (one), \**wir-* (several) |
+| 4. Herd beasts | \**bu-* |
+| 5. Wild beasts | \**dhi-* |
+| 6. Things | none |
+
+So \**gaa-bu-luug-de* (I-beast-drive-done) is direct: the speaker, who ranks higher, drove the beasts. \**Ga-buu-gwi-baag-de* is inverse: the beast, which ranks lower, gored the speaker. The hearer outranks the speaker, so "I saw you" is inverse and "you saw me" is direct. The Hittup think of this as modesty: an act of the speaker's on the hearer is always marked as going against the grain.
+
+**Incorporation.** A herd, a road, a load or a message can be built into the verb in the lower participant's place: \**ga-muuru-luug-de*, "I cattle-drove".
+
+**The relay evidential.** A statement can be marked as **seen** (no ending), as **heard from the one who saw it** (\**-hnaa*), or as **relayed**. Before the Hittup roads had stations, news passed from camp to camp by runners, and every hand-over was counted. The relay ending is a numeral followed by \**-dhe* (from \**dheer*, message):
+
+| Form | Meaning |
+|---|---|
+| \**-moo-dhe* | by one relay |
+| \**-bel-dhe* | by two relays |
+| \**-naar-dhe* | by three relays |
+| \**-gwoon-dhe* | by four relays, "a full hoof" |
+| \**-dhe-dhe* | relay of relays: too many to count; rumour |
+
+### Pronouns
+
+Free pronouns are used for emphasis.
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**gaa* | \**gaar* |
+| 1st, herd-lineage | | \**hmool* |
+| 2nd | \**yee* | \**yeer* |
+| 3rd | \**wii* | \**wiir* |
+
+The **herd-lineage "we"** (\**hmool*, prefix \**hmo-*) means "we of my mother's line": the living and the dead, the absent and the unborn, and the herds the lineage owns. It is the form of law and oaths. When a Hittup says \**hmo-bhood-de*, "we of the lineage have sworn", the whole line is bound.
+
+### Numbers
+
+The Hittup count on their **four hooves**, tapping each in turn. The base is four, and the next unit is sixteen, a full stride of four sets of four.
+
+| | | | |
+|---|---|---|---|
+| 1 \**moo* | 2 \**bel* | 3 \**naar* | 4 \**gwoon* (hoof) |
+| 5 \**gwoon moo* | 8 \**bel gwoon* | 12 \**naar gwoon* | 16 \**yuuror* |
+
+Thirty-two is \**bel yuuror*, sixty-four \**gwoon yuuror*, and 256 \**yuuror yuuror*. Herds were counted in fours and sixteens, and this way of counting spread to the human herders around them (see [[langfam-406s-1216e|Family 4]]).
+
+### Kinship
+
+The Hittup live in **herd-lineages** traced through mothers. Their kin terms are of the type anthropologists call **Crow**: terms follow the mother's line across generations, so relatives on the father's side are named by their place in *his* mother's line, not by their age.
+
+| Term | Covers |
+|---|---|
+| \**nuuma* | mother; mother's sister |
+| \**dheelo* | father; father's brother; also father's sister's son |
+| \**holi* | father's sister; also father's sister's daughter |
+| \**weenu* | mother's brother, the head of a man's own line |
+| \**giiri* / \**hmaari* | elder / younger sibling; mother's sister's children |
+| \**dhoomi* | child; for a man, also his mother's brother's children |
+| \**laagu* | a man's sister's child, his heir within the line |
+
+A cousin on the father's side may be called "father" even when he is a newborn foal: he belongs to the father's line, and in that line he stands where the father stands.
+
+### Word order
+
+Verb last. Possessors come before what they possess, adjectives and numerals after the noun, and postpositions after it. Most sentences are a single verb with a noun or two in front of it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Gaa-bu-luug-de.* | 1SG-BEAST-drive-PFV | I drove the (herd) beasts. |
+| \**Ga-buu-gwi-baag-de.* | 1SG-BEAST-INV-gore-PFV | The beast gored me. |
+| \**Ga-muuru-luug-de.* | 1SG-cattle-drive-PFV | I drove the cattle. |
+| \**Yee-ga-weer-de.* / \**Ye-gaa-gwi-weer-de.* | 2SG-1SG-see-PFV / 2SG-1SG-INV-see-PFV | You saw me. / I saw you. |
+| \**Baado heeg-de-naar-dhe.* | rain come-PFV-three-RELAY | The rains have come (so the message says, at the third relay). |
+| \**Hmo-bhood-de.* | LINEAGE.WE-swear-PFV | We of the herd-lineage have sworn. |
+
+Each one scans: *GAA-bu-LUUG-de*; *ga-BUU-gwi-BAAG-de*, with \**ga-* as the lift; *YEE-ga-WEER-de* against *ye-GAA-gwi-WEER-de*.
+
+### Speech and use
+
+**Verbatim relay.** A message passed along the roads must be passed on exactly. Changing a word of it is "breaking the stride", one of the gravest wrongs in Hittup law, punished like the theft of a herd. The metre is the check: a line that no longer scans has been tampered with.
+
+**The message frame.** Every relayed message is wrapped in fixed lines of four feet:
+
+| Line | Literal sense |
+|---|---|
+| \**Dheera Booro-nuuma raaga.* | Message: Booro-Nuuma speaks. |
+| \**Hoomi naara, yoola moodhe.* | Breaths: three. Road: one relay. |
+| (three lines of the message) | |
+| \**Hoomi ghuunde, dheera dooma.* | The breaths have died; the message is whole. |
+
+The first line names the sender. The second gives the number of lines, which are called "breaths" because a Hittup courier says one line on each breath, and the number of relays. Each courier who passes the message on changes only one word, the relay count, from \**moodhe* to \**beldhe* and so on. A listener counts the lines as they come; if the count is wrong, the message is refused.
+
+**The courier oath.** A courier takes up a message with an oath sworn on the four hooves, stamping each in turn:
+
+> \**Gwoona gwoona, yoola yoola.* "Hoof and hoof, road and road."
+>
+> \**Ga-hnaal-de dooma, ga-raag-ro dooma.* "I heard it whole; I will say it whole."
+
+**Relay etiquette.** News given without its evidential is a lie, even if it is true. A Hittup who repeats something heard at the second relay must say \**-bel-dhe*, and one who leaves it off has claimed to have seen it. News marked \**-dhe-dhe* (relay of relays) is gossip; it can be told, but it cannot be sworn to, and no lineage council will act on it.
+
+**Greetings.** Meeting on the road, Hittup ask \**Yoola raaga?* "Does the road speak?", that is, "Is there news?" The answer \**Yoola hneeru*, "The road sleeps", means there is none.
+
+**Law and the lineage.** Claims to pasture are made in the lineage "we", and a speaker who uses \**gaa* (I) where \**hmool* is expected is heard as claiming the land for themself alone.
+
+**The silent neighbours.** The [[dohak]] have no voice and speak by scent and touch. Nothing passed between the two languages. The Hittup traded with some mounds by laying grain at the edge of the mound country and coming back for metal, and their words for the Dōhak and their gold are their own: \**goordooru* "mound-people" and \**ghaalgaar* "sun-stone".
+
+### Vocabulary
+
+The vocabulary is that of grazers and herders on open ground. There are many words for grass, roads, gaits and the coats of animals. Words for mountains and forest exist but are few and mostly unfriendly; there are no inherited words for the sea.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**dooru* | person, a Hittup | literally "runner" |
+| \**belgaam* | human | "two-legs" |
+| \**hmool* | herd-lineage | also the lineage "we" |
+| \**nuuma* | mother | |
+| \**dheelo* | father | |
+| \**weenu* | mother's brother | |
+| \**giiri* | elder sibling | |
+| \**hmaari* | younger sibling | |
+| \**dhoomi* | child, foal | |
+| \**ware* | spouse | |
+| \**hneed* | eye | |
+| \**baal* | ear | |
+| \**miil* | mouth | |
+| \**dheema* | hand | |
+| \**gaam* | leg | |
+| \**gwoon* | hoof; four | |
+| \**loon* | flank, barrel | |
+| \**huunu* | lung | |
+| \**hoom* | breath | \**hoomi*, a courier's line |
+| \**diin* | heart | |
+| \**raan* | blood | |
+| \**geel* | bone | |
+| \**hnaari* | mane | |
+| \**gwiili* | tail | |
+| \**doom* | back | |
+| \**nyuul* | grass | |
+| \**laayo* | open steppe | |
+| \**ngoora* | forest, thicket | a place to avoid |
+| \**dhaagu* | mountain | |
+| \**boro* | hill | |
+| \**gaar* | stone | |
+| \**goor* | earth mound | |
+| \**neem* | water | |
+| \**goolo* | river | |
+| \**baado* | rain | |
+| \**ghiir* | dry season | |
+| \**huuro* | wind | |
+| \**luumi* | dust | |
+| \**ruul* | fire | |
+| \**daal* | sky | |
+| \**ghaal* | sun | |
+| \**weega* | the great moon; a month | |
+| \**niini* | the small moon | |
+| \**hmeeli* | star | |
+| \**hmaaru* | shadow | also "south" (below) |
+| \**yool* | road, track | |
+| \**dheer* | message | \**dheero*, courier |
+| \**dool* | herd | |
+| \**muuru* | cattle | |
+| \**rongo* | bull | |
+| \**heeme* | sheep | |
+| \**liim* | milk | |
+| \**hool* | salt | |
+| \**ghaalgaar* | gold | "sun-stone" |
+| \**yaa* | be | |
+| \**weer* | see | |
+| \**hnaal* | hear | |
+| \**nool* | know | |
+| \**raag* | say | |
+| \**nyuum* | graze, eat | |
+| \**hniid* | drink | |
+| \**doon* | give | |
+| \**gwaam* | take | |
+| \**bhaan* | carry | |
+| \**loo* | go | |
+| \**heeg* | come | |
+| \**boolo* | walk | |
+| \**ghaar* | run, trot | |
+| \**rraadu* | gallop | the trill imitates the gait |
+| \**luug* | drive (a herd) | |
+| \**baag* | gore, strike | |
+| \**gwiir* | turn back, shy | source of the inverse prefix \**gwi-* |
+| \**bhood* | swear | |
+| \**hneeru* | sleep | |
+| \**ghuun* | die | |
+| \**dooma* | whole, unbroken | |
+
+**Colours.** Six basic terms, all of them coat colours. There is no word for blue: the sky is "mouse".
+
+| Term | Coat | Covers |
+|---|---|---|
+| \**geeba* | white, grey-white | white, pale grey |
+| \**dhoon* | black | black, very dark colours |
+| \**raanu* | bay ("blood") | red, red-brown |
+| \**gwiid* | dun | yellow, tan, pale brown |
+| \**hmuuli* | mouse-dun | grey, blue, green: the sky, distant hills, grass in the rains |
+| \**ngeeri* | roan | anything dappled, speckled or mixed |
+
+**Directions.** The Hittup use fixed directions from the sun's path, never left and right: \**ghaalheeg* (east, "sun comes"), \**ghaalghuun* (west, "sun dies"), \**ghaalyool* (north, "sun's road"), and \**hmaaru* (south, "shadow"). At the homeland the noon sun stands on the northern side most of the year, but in high summer it crosses to the south for about two months. The Hittup call that season "the sun turns back" (\**ghaal gwiir*), but they do not change their directions for it.
+
+**Loans from the farmers of Family 12.** The Hittup graze and also eat grain in large amounts, and the grain they ate came from the farmers of Family 12. They heard that family's high and falling tones as long vowels and dropped its retroflex sounds:
+- \**boon* (grain) from Family 12 \**bə́ṇ*;
+- \**seebe* (bean) from \**ṣə̂p*;
+- \**diibo* (tilled field) from \**ḍîp*.
+
+### In the daughters
+
+- **Branch 23.1** (about 8.5 million, around the homeland at 15°S 132°E) keeps the full metre and the relay evidential. Many of its speakers now graze on fallow and stubble under contract with human farmers, and it has a large set of words for fields and harvest dues.
+- **Branch 23.2** (about 5.4 million, on the cold steppe around 32°S 130°E) shares a long border with branch 4.2 of [[langfam-406s-1216e|Family 4]]. It has taken many words from it, turning Family 4's *sh* and *lh* into *s* and *hl*, and its courier lines are long and slow, of six feet instead of four.
+- **Branches 23.4 and 23.7**, in the cold deserts of the west (about 760,000 and 38,000 speakers), have the longest roads and the most relays. They extended the relay evidential to count up to sixteen relays (\**-yuuror-dhe*).
+- **Branch 23.3** (about 3.9 million, around 19°S 116°E) runs along the western edge of the mound country, and keeps the most words for the Dōhak and their trade.
+- **Branch 23.6** (about 63,000, in cold forest-steppe around 42°S 132°E) is surrounded by Family 4. Its speakers are bilingual, and it has lost the beat vowel, so its verbs no longer always scan.

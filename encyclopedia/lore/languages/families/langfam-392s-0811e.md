@@ -44,3 +44,242 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (40 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (21 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (14 % of its borders), [[langfam-317s-1021e|Family 41 (south Ēkudō grain farmers)]] (8 % of its borders), Family 68 (southwest Ēkudō lowland relics) (5 % of its borders), [[langfam-068s-0917e|Family 32 (Alakapkhē 2)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is of middle age, and its nine branches are clearly related but no longer mutually understandable. The homeland branch, 6.1, changed least. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,650 years ago, around 39°S 81°E |
+| Homeland | Mediterranean woodland and scrub near the coast, with wetter forest to the north; farming of grain and oil-trees, with goats |
+| Typology | agglutinative and prefixing; active–stative; verb–object–subject; pitch accent |
+| Signature | control under possession: every act is marked as willed, unwilled, or done while moved by a god or spirit |
+| Neighbours then | the resettlers of [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] to the north, the farmers of [[langfam-317s-1021e|Family 41 (south Ēkudō grain farmers)]] to the east, and the relic peoples of the lowlands to the north (Family 68) |
+
+### Sounds
+
+**Consonants.** About 18, with few fricatives. The glottal stop is a full consonant, written with an apostrophe.
+
+| | Labial | Alveolar | Palatal | Velar | Labio-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | | \**k*, \**g* | \**kw* | \**'* |
+| Affricate | | \**ts* | | | | |
+| Fricative | | \**s* | | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | | | |
+| Liquid | | \**r*, \**l* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+*'* is the glottal stop, the catch in the middle of English *uh-oh*. *ny* is /ɲ/.
+
+**Vowels.** Five oral vowels, *a e i o u*, and five nasal ones, *ą ę į ǫ ų*, said with air flowing through the nose as in French *bon*. Nasal vowels are written with a hook below. Nasality does a great deal of grammatical work (see below).
+
+**Syllables.** Strictly CV: every syllable is one consonant and one vowel. There are no clusters and no final consonants. Most words have two or three syllables: \**dúse* (man), \**kawíni* (dog).
+
+**Pitch accent.** Each word has exactly one syllable said on a high pitch, marked with an acute: \**páka* (strike), \**ną́ki* (that one near you). The place of the accent is fixed for each root, but one prefix, \**'í-* (moved by a god), always takes the accent for itself, and the root then loses its own.
+
+### Nouns
+
+Nouns have no case and no gender. A noun is made plural by **nasalizing its last vowel**: \**dúse* (man), \**dúsę* (men); \**bóna* (field), \**bóną* (fields).
+
+A possessed noun comes first, and its possessor follows it: \**bóna dúse*, "field man", the man's field. "My" and "your" are prefixes: \**ki-bóna* (my field), \**su-bóna* (your field).
+
+### Verbs
+
+The verb comes first in the clause and carries its grammar as a chain of prefixes:
+
+| Slot | Forms |
+|---|---|
+| Negation | \**ma-* |
+| Aspect and mood | none (ongoing), \**wa-* (completed), \**he-* (not yet: future, wish, polite request) |
+| Possession | \**'í-* (moved by a god or spirit) |
+| Subject | willed or unwilled set (below) |
+| Object | \**ki-* (me), \**su-* (you); nothing for anyone else |
+| Root | |
+
+**Active–stative.** The subject prefixes come in two sets. Most languages of Earth mark the subject the same way whether it acts or is acted on; this family marks instead whether the subject acted **of its own will**.
+
+| | Willed | Unwilled |
+|---|---|---|
+| I | \**to-* | \**mo-* |
+| you | \**wi-* | \**ne-* |
+| he, she, it | \**ya-* | \**ru-* |
+
+The plural of each is made, as with nouns, by nasalizing the vowel: \**tǫ-* (we, willed), \**mǫ-* (we, unwilled), \**rų-* (they, unwilled), and so on.
+
+Verbs such as "go", "work" and "sing" take the willed set, and verbs such as "sleep", "die" and "shiver" take the unwilled set. Many take either, with a change of meaning: \**wa-to-néwa* "I lay down", \**wa-mo-néwa* "I fell down". With a verb of doing to someone, the two sets separate the deliberate from the accidental: \**wa-ya-páka* "he struck (him), meaning to", \**wa-ru-páka* "he struck (him), not meaning to".
+
+**The third value: possession.** A speaker who was moved by a god or spirit puts \**'í-* before the unwilled set. The act was done by the speaker's body, but the will was not the speaker's:
+
+| Form | Meaning |
+|---|---|
+| \**wa-to-páka* | I struck (him); I meant to |
+| \**wa-mo-páka* | I struck (him); I did not mean to |
+| \**wa-'í-mo-paka* | I struck (him); the power moved me |
+
+The farmers believed that gods and spirits, especially those of springs and old groves, could take hold of a person for a time. Shaking, dancing in the fields at the first harvest, prophecy and some acts of violence were all thought to happen this way, and the grammar made every speaker say which kind of act they were confessing to.
+
+### Pronouns
+
+There are free pronouns for "I", "you" and their plurals, \**tóka* (I), \**tǫ́ka* (we), \**wíse* (you), \**wį́se* (you all), but **no third-person pronouns at all**. Third persons are referred to by name, by a noun, or by one of four demonstratives:
+
+| Demonstrative | Meaning |
+|---|---|
+| \**híta* | this one, near me |
+| \**ną́ki* | that one, near you |
+| \**dóme* | that one, over there and in sight |
+| \**'ę́su* | that one, out of sight: absent, hidden, dead, or unseen like a god |
+
+### Numbers
+
+Counting is **quinary throughout**: in fives, and then in fives of fives. A multiplier comes before the five and an addition after it.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**tí* | 2 \**sóri* | 3 \**bą́ne* | 4 \**gų́tu* | 5 \**mą́ka* (hand) |
+| 6 \**mą́ka tí* | 7 \**mą́ka sóri* | 10 \**sóri mą́ka* | 11 \**sóri mą́ka tí* | 20 \**gų́tu mą́ka* |
+
+Twenty-four is \**gų́tu mą́ka gų́tu*, "four hands four". Twenty-five is a single word, \**mąka-mą́ka*, "hand of hands", and 125 is \**mąka-mąka-mą́ka*, "hand of hands of hands", the number used for a large harvest.
+
+### Kinship
+
+The kin terms are of the **Iroquois** type. A father's brother is also "father" and a mother's sister "mother", so their children are brothers and sisters. But a father's sister and a mother's brother have their own terms, and their children, the **cross cousins**, are a separate kind of relative, the ones a person was expected to marry.
+
+| Term | Covers |
+|---|---|
+| \**hóta* | father; father's brother |
+| \**'éna* | mother; mother's sister |
+| \**nį́ro* | father's sister |
+| \**kwéto* | mother's brother |
+| \**túsa* / \**níwe* | elder / younger sibling; father's brother's and mother's sister's children |
+| \**'ą́su* | cross cousin: father's sister's or mother's brother's child |
+| \**kóri* | child |
+
+### Word order
+
+Verb, object, subject: \**wa-ya-páka kawíni dúse*, "struck the dog the man". The order is rare on Earth, where Malagasy is the best-known example. Possessors follow the noun, and so do adjectives and relative clauses. Relations of place are shown by nouns such as \**néko* (front) and \**túpi* (back), placed before the noun they relate to.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Wa-ya-páka kawíni dúse.* | PFV-3.WILL-strike dog man | The man struck the dog (on purpose). |
+| \**Wa-ru-páka kawíni dúse.* | PFV-3.UNWILL-strike dog man | The man struck the dog (by accident). |
+| \**Wa-'í-ru-paka kawíni dúse.* | PFV-POSSESSED-3.UNWILL-strike dog man | The man struck the dog (a god moved him). |
+| \**Wa-ya-su-tíne dóme.* | PFV-3.WILL-2.OBJ-see that.yonder | That one over there saw you. |
+| \**Wa-tǫ-kéro.* | PFV-1PL.WILL-go | We went. |
+| \**Ma-wa-mo-néwa.* | NEG-PFV-1.UNWILL-fall | I did not fall. |
+
+### Speech and use
+
+**Oracle speech.** At the springs and groves of the homeland, a god could take hold of a person, the **vessel** (\**'ą́ri*), and speak through them. Oracle speech had its own forms, used by no one else:
+- **The god's "I".** The possessed vessel speaks with \**'í-* together with the *willed* set, a combination impossible in ordinary speech: \**wa-'í-to-tine*, "I, the god, saw (it) through this body". In anyone else's mouth these forms were blasphemy, since they claim a god's will as one's own.
+- **The vessel is "that one".** While possessed, the vessel's own body is spoken of as \**'ą́ri* (the vessel) or with \**híta* (this one), never with the vessel's name.
+- **Addressing the god.** Questioners speak to the god with \**'í-* on the second person, \**'í-wi-*, "you who move this body", and only in the "not yet" mood, \**he-*, which turns every question into a humble wish. They speak of themselves with the unwilled set: \**he-mo-kéro*, "I come (not by my own will)".
+- **Turns.** The questioner speaks once, and does not speak again until the vessel falls silent. An interruption was believed to drive the god out of the body.
+
+**Confessions.** Because the grammar marks will, so does the law. A confession in the willed form admits guilt; one in the unwilled form admits an accident; one in the possessed form claims that a god did it. Courts and priests argued, case by case, over whether a confession had been made in the right form, and the possessed form was accepted only if someone had seen the signs of possession (shaking, rolled eyes, a changed voice) at the time.
+
+**Choosing a demonstrative.** With no third-person pronoun, a speaker must choose a demonstrative for every person mentioned, and the choice says something. Referring to a person who is present with \**híta* (this one, near me) is close and familiar. Using \**ną́ki* (near you) of the hearer's own kin is polite. \**'ę́su* (the unseen one) is used of the dead and the gods, and using it of a living person present is a curse: it wishes them gone.
+
+**Space.** Directions are given from the speaker's body: \**sáwi* (left), \**'ótu* (right), \**néko* (front), \**túpi* (back). The family has no wind or sun directions, unlike the herders to its east.
+
+### Vocabulary
+
+The vocabulary is that of farmers on a warm coast with dry summers. It has words for grain, oil-trees, goats, tides and the sea, but none for snow; the southern branches made their own.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**rúno* | person | |
+| \**dúse* | man | |
+| \**yą́ni* | woman | |
+| \**kóri* | child | |
+| \**hóta* | father | |
+| \**'éna* | mother | |
+| \**túsa* | elder sibling | |
+| \**níwe* | younger sibling | |
+| \**'ą́su* | cross cousin | also "betrothed" |
+| \**'ásiwa* | god | |
+| \**nyą́ko* | spirit | |
+| \**'ą́ri* | vessel; a possessed person | |
+| \**póku* | head | |
+| \**tíri* | eye | |
+| \**kwą́ne* | ear | |
+| \**'áwo* | mouth | |
+| \**mą́ka* | hand; five | |
+| \**tési* | foot | |
+| \**kwíta* | bone | |
+| \**'íri* | blood; red | |
+| \**nyóti* | heart | |
+| \**hą́wa* | breath | |
+| \**súpu* | hair | |
+| \**bę́to* | water | |
+| \**kíwa* | rain | |
+| \**rǫ́pe* | river | |
+| \**'ųmára* | sea | |
+| \**wą́so* | tide | |
+| \**néti* | shore | |
+| \**tę́wa* | sun | |
+| \**kwą́ri* | the great moon; a month | |
+| \**kíne* | the small moon | |
+| \**pí'i* | star | |
+| \**'ą́na* | sky | |
+| \**hómi* | cloud | |
+| \**wíru* | wind | |
+| \**dę́ka* | fire | |
+| \**túsu* | smoke | |
+| \**kwépa* | stone | |
+| \**nóbe* | soil | |
+| \**gą́ru* | hill | |
+| \**yǫ́ta* | forest, grove | groves were the gods' places |
+| \**tą́ki* | tree | |
+| \**pę́na* | leaf | |
+| \**wą́ra* | oil-tree; its oil | |
+| \**bę́ra* | grain | |
+| \**nį́si* | seed | |
+| \**bóna* | field | |
+| \**kísu* | digging stick | |
+| \**kúpa* | granary | |
+| \**tę́ri* | pot | |
+| \**'ę́to* | house | |
+| \**rą́sa* | village | |
+| \**mę́ke* | goat | |
+| \**kawíni* | dog | |
+| \**'é* | be | |
+| \**tíne* | see | |
+| \**bą́si* | hear | |
+| \**nóka* | know | |
+| \**kę́ra* | say | |
+| \**pą́yo* | eat | |
+| \**tówe* | drink | |
+| \**démi* | give | |
+| \**húku* | take | |
+| \**kéro* | go | |
+| \**'ą́yu* | come | |
+| \**páka* | strike | |
+| \**néwa* | lie down; fall | willed or unwilled |
+| \**yų́ne* | sleep | unwilled |
+| \**ką́to* | die | unwilled |
+| \**sę́wo* | live | |
+| \**'ítu* | shake, tremble | the first sign of possession |
+| \**rímo* | dance | |
+| \**hę́ni* | sing | |
+| \**tę́ku* | sow | |
+| \**kwási* | reap | |
+| \**'óme* | dream | |
+
+**Colours.** Three basic terms, the smallest set but one known on Earth: \**kúmu* (dark: black, blue, green and dark browns), \**pésa* (light: white, yellow and pale colours) and \**'íri* (red, from "blood"). A possessed vessel was dressed in red.
+
+**Loans from Family 41.** The two farming families of the south traded seed and grain. Family 6 heard Family 41's high-toned syllable as its accent, dropped final consonants, and turned a final nasal into a nasal vowel:
+- \**dagú* (a harvest blessing) from Family 41 \**'dàgur*;
+- \**suką́* (taro) from \**sùkam*.
+
+Family 41 took \**bę́ra* (grain) and \**kísu* (digging stick) in return. Words for blighted ground probably came from the resettlers of Family 25, but they have not been securely identified.
+
+### In the daughters
+
+- **Branch 6.1** (about 50 million, around the homeland at 35°S 82°E) keeps the three-way marking of will and the oracle forms. It borders branch 4.1 of [[langfam-406s-1216e|Family 4]] and took cattle words from it, such as *kúru* (cattle) from Family 4 \**qurt*, its cluster broken up to fit the CV syllable.
+- **Branch 6.2** (about 35 million, along the western coasts around 28°S 57°E) lost nasal vowels at the ends of words, and with them the nasal plural. It now marks plurals with a suffix made from the numeral \**sóri* (two).
+- **Branch 6.3** (about 30 million, in tropical forest around 13°S 84°E) turned its pitch accent into a system of two tones, and widened the possessed form to cover what is done in dreams.
+- **Branch 6.4** (about 6.6 million, on the coast around 29°S 101°E) lives beside [[langfam-317s-1021e|Family 41]] and shares its harvest blessings and its custom of never praising crops or children.
+- **The southern branches** (6.5, 6.7 and 6.8, a little over half a million speakers together, on cold coasts around 49–53°S) made words for snow and ice from "light rain" and "stone water".
