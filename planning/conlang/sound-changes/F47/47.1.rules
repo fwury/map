@@ -1,0 +1,27 @@
+# Branch 47.1 (south-east, farmers; the sung form became everyday public speech)
+# E1 (shared Eastern change). word-initial ŋ became n
+ŋ -> n / #_
+V = a e i u á é í ú à è ì ù
+# 1. h was lost
+h -> 0
+# 2. x weakened to h
+x -> h
+# 3. voiceless stops became voiced between vowels (legato, as in singing)
+p -> b / {V}_{V}
+t -> d / {V}_{V}
+k -> g / {V}_{V}
+# 4. word-final nasals were lost
+m -> 0 / _#
+n -> 0 / _#
+ŋ -> 0 / _#
+# 5. final high vowels were lowered: u to o, i to e (tones kept)
+FU = u ú ù i í ì
+FO = o ó ò e é è
+C = p t k b d g f s x h m n ŋ w l r y
+{FU} -> {FO} / {C}_#
+# 6. in the sung form every vowel was drawn out, and length stopped counting:
+#    long vowels became short, keeping the tone of their first half
+([aàá])[aàá] => \1
+([eèé])[eèé] => \1
+([iìí])[iìí] => \1
+([uùú])[uùú] => \1

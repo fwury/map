@@ -1,0 +1,16 @@
+# Branch 45.1 (lowland forest foragers)
+V = a e i o u
+VL = à è ì ò ù
+VH = á é í ó ú
+VD = b d g
+VV = p t k
+# 1. voiced stops lost their voice and left a low tone on the next vowel
+{V} -> {VL} / {VD}_
+{VD} -> {VV}
+# 2. the glottal stop q was lost and left a high tone on the next vowel
+{V} -> {VH} / q_
+q -> 0
+# L1 (shared Lowland change). h was lost
+h -> 0
+# 3. s weakened to h, filling the gap
+s -> h

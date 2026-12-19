@@ -1,0 +1,19 @@
+# Branch 48.2 (lowland, east, toward the farmers of Family 6)
+# L1 (shared Lowland change). x weakened to h
+x -> h
+# 1. the central vowel y merged with e
+y -> e
+ỹ -> ẽ
+# 2. t and s became c and š before i
+I = i ĩ
+t -> c / _{I}
+s -> š / _{I}
+# 3. p weakened to f
+p -> f
+V = a e i u y
+# 4. b and d weakened between vowels: b to w, d to r
+b -> w / {V}_{V}
+d -> r / {V}_{V}
+# 5. a short first-syllable vowel before the stressed syllable was lost
+#    between an obstruent and r or w, making clusters
+#(kʷ|gʷ|[ptkcbdgfsšh])[aeiue]([rw]) => #\1\2

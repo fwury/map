@@ -1,0 +1,13 @@
+# Branch 45.2 (hill villages, half farmers)
+V = a e i o u
+# H1 (shared Hill change). the glottal stop q hardened to k
+q -> k
+# 2. voiced stops weakened between vowels: b to v, d to r, and g was lost
+b -> v / {V}_{V}
+d -> r / {V}_{V}
+g -> 0 / {V}_{V}
+# 3. f hardened to p
+f -> p
+# 4. final mid vowels were raised: e to i, o to u
+e -> i / _#
+o -> u / _#

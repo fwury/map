@@ -288,3 +288,187 @@ The vocabulary is that of high-country people above the clouds: snow, ice, fog, 
 - **Branch 47.3** (about 450,000, around 25°S 128°E, in drier country with irrigated fields) borrowed from the steppe herders of [[langfam-406s-1216e|Family 4]] and lost the minimal–augmented pronouns for a plain singular and plural. Its whistled form became a set of herding calls.
 - **Branch 47.4** (about 320,000, around 20°S 136°E, in wet conifer forest) borrowed many farming words from [[langfam-366s-1352e|Family 12]], which makes up more of the family's border than any other.
 - **Branches 47.5 and 47.6** (about 8,000 speakers each, herders on alpine meadows above 3,200 m, near the homeland) are tiny and the most conservative. They keep all four duet answers and most of the Watsipik loans, and they still live beside the Watsipik.
+
+## The branches
+
+Family 47 is 9,000 years old or more, at the limit of what can be reconstructed. But the [[dalkhe]] live for a century and a half, and each generation hands the language on over a longer span, so it has changed more slowly than a human family of that age: its branches are about as far apart as Semitic is from Berber, or Indo-Iranian from Celtic, not as far as the human relic families around them. The tones help too. The whistled and sung forms carry them from summit to summit, and a tone that every whistle depends on is hard to lose. So the branches still share their tone melodies far better than their vowels or consonants. Over a list of about a hundred basic words, 47.1 and 47.2 share about two-fifths as regular cognates; with the western branches they share about a third. The table below picks words that survive well, so it looks closer than the whole vocabulary is.
+
+**Subgrouping.** The western branches stayed near the homeland around 26°S 126°E; the eastern ones moved along the range toward the rainier north-east.
+
+```
+Proto-47 (9,000 years ago or more, 26°S 126°E)
+├── Western (about 7,000 years ago)
+│   ├── 47.3 (drier valleys; borrowed from Family 4)
+│   └── 47.5, 47.6 (alpine herders, the most conservative)
+└── Eastern (about 7,000 years ago): word-initial *ŋ > n
+    ├── 47.1 (about 5,000 years ago)
+    └── North-eastern (about 6,000 years ago): *s > h
+        ├── 47.2 (about 5,200 years ago)
+        └── 47.4
+```
+
+### Comparing the branches
+
+All forms below come from regular sound changes (see the rules in `planning/conlang/sound-changes/F47/`). A dagger (†) marks a word that is inherited but no longer the everyday word for that meaning.
+
+| Meaning | Proto | 47.1 | 47.2 |
+|---|---|---|---|
+| person | \**xálu* | *hálo* | *xálu* |
+| man | \**tèlu* | *tèlo* | *tìlu* † |
+| woman | \**mìya* | *mìya* † | *nìya* |
+| head | \**kúfu* | *kúfo* | *kúsu* † |
+| eye | \**tíli* | *tíle* | *tíli* |
+| mouth | \**fámù* | *fámò* † | *sánù* |
+| hand | \**pése* | *pése* | *tíhi* |
+| blood; red | \**tàsà* | *tàsà* | *tàhà* |
+| mountain, summit | \**taŋá* | *taŋá* | *taŋá* |
+| sky-meadow isle | \**wíílu* | *wílo* | *wíílu* |
+| valley | \**ŋaawa* | *nawa* | *naawa* |
+| cloud | \**muusú* | *musó* | *nuuhú* |
+| snow | \**síima* | *síma* † | *híina* |
+| rain | \**púusa* | *púsa* | *túuha* |
+| sun | \**xíini* | *híne* | *xíini* † |
+| star | \**wiyíí* | *wiyí* | *wiyíí* |
+| fire | \**hùla* | *ùla* | *hùla* † |
+| stone | \**kàta* | *kàda* | *kàta* |
+| long-haired herd animal | \**muŋú* | *muŋó* | *nuŋú* |
+| rope bridge | \**sàlíí* | *sàlí* | *hàlíí* |
+| see | \**tilí-* | *tilí-* | *tilí-* |
+| sing | \**lúuna-* | *lúna-* | *lúuna-* |
+| whistle | \**fíifi-* | *fífi-* | *síisi-* |
+| die | \**pìŋa-* | *pìŋa-* † | *tìŋa-* |
+
+† Replaced in everyday speech: 47.1 *yìlo* (woman, the old word for "mother"), *lína* (mouth, the old word for "voice"), *fí* (snow, "the white"), *tufá-* (die, "go"); 47.2 *hàwu* (man, the old word for "uncle"), *taŋá* (head, "summit"), *hááta* (sun, "sky"), *xixí* (fire, "smoke").
+
+The main regular correspondences:
+
+| Proto | 47.1 | 47.2 |
+|---|---|---|
+| \**p, t, k* | *p, t, k*; *b, d, g* between vowels | *t, t, k* |
+| \**f, s* | *f, s* | *s, h* |
+| \**m* | *m* | *n* |
+| \**x, h* | *h*, lost | *x, h* |
+| \**e* | *e* | *i* |
+| long vowels | short | long |
+| final \**-u, -i* after a consonant | *-o, -e* | *-u, -i* |
+| final \**m, n, ŋ* | lost | kept |
+| initial \**ŋ* | *n* | *n* |
+
+### Branch 47.1
+
+*About 1.8 million speakers · centred around 29°S 131°E, with 47.1.1 the largest · high taiga and alpine meadow at about 2,400 m · Proto-47.1 spoken about 5,000 years ago · farmers of hardy grain and tubers on terraces, with herding and forest crafts*
+
+47.1 went south-east along the range into high, cold forest, and many of its speakers took up farming in the valleys, among the grain farmers of [[langfam-366s-1352e|Family 12]] and within sight of the Hittup of [[langfam-146s-1321e|Family 23]]. Its public life moved into the **sung form**, and the sung form remade the language: legato consonants, no vowel length, and tense carried by the last note.
+
+**Sound changes.**
+- E1 (shared Eastern). Word-initial \**ŋ* became *n*: \**ŋaawa* > *nawa* (valley).
+1. **\**h* was lost**: \**hàni* > *àne* (ear), \**hùla* > *ùla* (fire).
+2. **\**x* weakened to *h***, filling the gap: \**xálu* > *hálo* (person).
+3. **Stops became voiced between vowels**, as they run together in singing: \**kàta* > *kàda* (stone), \**xìpi* > *hìbe* (cliff).
+4. **Final nasals were lost**: \**selèŋ* > *selè* (spouse), \**tùntúŋ* > *tùntó* (thunder).
+5. **Final *u* and *i* were lowered** to *o* and *e* after a consonant: \**tíli* > *tíle* (eye), \**wíílu* > *wílo*.
+6. **Length stopped counting.** In the sung form every vowel is drawn out, so long and short fell together, keeping the tone of the first half: \**púusa* > *púsa* (rain), \**sàlíí* > *sàlí* (rope bridge), \**lúuna-* > *lúna-* (sing).
+
+**Grammar.**
+- **Tense is the last note.** With *h* gone, the three tense syllables \**hù, hu, hú* became bare vowels, *ù, u, ú*, told apart only by pitch: *Muŋú-la seŋá-sí-ù wílu-mo* (herd.animal-PL cross-PFV-PST isle-ALL) "the herds crossed to the isle". In song, the tense is the final note of the phrase.
+- **The listener's doubt became the speaker's.** The fourth duet answer, \**hàá* "so you say", is now an ending the speaker puts on their own verb, *-à*, for hearsay: *Muŋú-la seŋá-sí-à wílu-mo* "the herds crossed to the isle, they say". Leaving the tense off and holding the note still asks the listener to close the clause.
+- **Every question is an open clause.** 47.1 lost its old question words in public speech: one asks by stopping before the tense, and the answer is the tense note. Only in household speech are "who" and "where" still used.
+- **The minimal–augmented pronouns survive**: *fè* (I), *fìme* (we, not you), *tu* (you and I), *tume* (you, I and others).
+
+**New words.** From the Hittup of 23.2, across the southern edge: *máure* (cattle, 23.2 *maure*) and *dúre* (a Hittup, 23.2 *duure*). From Family 12 farmers below: *kéne* (a terrace, from \**kə̂ṇ*). Native: *támo-lúna* "field-singing", the planting chant that sets the sowing pace, and *lína* "voice", now the everyday word for the mouth.
+
+**Speech and use.**
+- **Public speech is sung.** Assemblies, markets, lawsuits and greetings to strangers are in the sung form, at fixed intervals; speech in the plain spoken voice is for the household and for lovers. Talking to a stranger without singing is overfamiliar.
+- **The terrace chant.** Sowing and reaping go to *támo-lúna*, sung in duet across the terraces, each team closing the other's lines.
+
+**Words.**
+
+| Proto | 47.1 | Meaning |
+|---|---|---|
+| \**xálu* | *hálo* | person |
+| \**tèlu* | *tèlo* | man |
+| \**selèŋ* | *selè* | spouse |
+| \**tíli* | *tíle* | eye |
+| \**hàni* | *àne* | ear |
+| \**xúuxu* | *húho* | throat |
+| \**múuli* | *múle* | chest, lungs |
+| \**líinà* | *línà* | voice; now also mouth |
+| \**sùnu* | *sùno* | bone |
+| \**xìpi* | *hìbe* | cliff |
+| \**ŋaawa* | *nawa* | valley |
+| \**wíílu* | *wílo* | sky-meadow isle |
+| \**hìxi* | *ìhe* | fog |
+| \**púusa* | *púsa* | rain |
+| \**kàta* | *kàda* | stone |
+| \**tisí* | *tisé* | the small moon |
+| \**tùfi* | *tùfe* | conifer |
+| \**muŋú* | *muŋó* | long-haired herd animal |
+| \**sàwu* | *sàwo* | hardy grain |
+| \**kàtu* | *kàdo* | stone house |
+| \**sàlíí* | *sàlí* | rope bridge |
+| \**seŋá-* | *seŋá-* | cross over |
+| \**taalí-* | *talí-* | answer; close a duet |
+| \**sipí-* | *sibí-* | drink |
+
+### Branch 47.2
+
+*About 810,000 speakers · centred around 25°S 134°E, in 47.2.1 and 47.2.2 · taiga, wet conifer forest and alpine meadow at about 2,400 m, in some of the wettest and foggiest country of the range · Proto-47.2 spoken about 5,200 years ago · mostly foragers, with some herding*
+
+In 47.2's country the fog seldom lifts, and the speaker is hidden while the whistle carries. 47.2 uses the **whistled form** more than any other branch, and the whistle has shaped the spoken language: it kept only what a whistle can carry. Its vowels shrank to three, and its labial consonants merged with the alveolars, which a whistle cannot tell apart from them either. On Earth, a few languages, such as Mohawk and Tlingit, also have no lip consonants.
+
+**Sound changes.**
+- E1 (shared Eastern). Word-initial \**ŋ* became *n*.
+1. **Three vowels.** *e* merged with *i*: \**pése* > *tíhi* (hand), \**seŋá-* > *hiŋá-* (cross over). Branch 12.5 of [[langfam-366s-1352e|Family 12]], next door, made the same cut, and the whistle probably helped both.
+- NE1 (shared North-eastern, also in 47.4). \**s* weakened to *h*, merging with old *h*: \**síima* > *híina* (snow), \**sùsi-* > *hùhi-* (know).
+2. **No labials.** \**p, f, m* became *t, s, n*: \**púusa* > *túuha* (rain), \**fíifi-* > *síisi-* (whistle), \**muŋú* > *nuŋú* (herd animal). Since \**s* had already become *h*, the new *s* comes only from old *f*.
+
+Length, final nasals and all three tones are kept, and tone does more work than before: *tíhi* (hand) and *tihí* (the small moon) differ only in pitch.
+
+**Grammar.**
+- **No cases.** The whistled form had always dropped the case suffixes. In 47.2 they went out of speech too, and order and verbs took their place. "Go" and "come" now stand before a noun as "to" and "from": *Nuŋú-laa hiŋá-hí-hù tusá wíílu* (herd.animal-PL cross-PFV-PST go isle) "the herds crossed to the isle"; *Xálu wìli-hí-hù wìli naawa* "the person came from the valley". The genitive *-yu* survives, since it is always followed by a noun.
+- **Strict subject–verb–object**, the only clue in a whistle to who did what.
+- **Tense stays a syllable**, *hù, hu, hú*, and all four duet answers survive, *hàá* included. *Sìni lúuna-ŋà-sin-hu* (1AUG sing-HAB-1AUG-PRS) "we (not you) sing".
+
+**New words.** Foraging in fog: *hìxi-hiŋá* "fog-crossing", travelling along a chain of whistlers, each passing the call on; *taŋá* (summit), now also the head; *xixí* (smoke), now the word for fire, which in wet forest is seen mostly as smoke; *hááta* (sky), now the sun, which is seldom seen as a disc. From the [[watsipik]], through the whistle, a few more bird names.
+
+**Speech and use.**
+- **Whistle first.** One never approaches a camp in fog without whistling one's whistle name, then the host's; a person who appears silently out of the fog is taken for a ghost or a raider.
+- **Children learn the whistle first.** Children are taught their whistle name and the tense notes before they speak, and an adult who whistles badly is thought half-grown.
+
+**Words.**
+
+| Proto | 47.2 | Meaning |
+|---|---|---|
+| \**xálu* | *xálu* | person |
+| \**selèŋ* | *hilìŋ* | spouse |
+| \**tíli* | *tíli* | eye |
+| \**hàni* | *hàni* | ear |
+| \**múuli* | *núuli* | chest, lungs |
+| \**líinà* | *líinà* | voice |
+| \**pése* | *tíhi* | hand |
+| \**sùnu* | *hùnu* | bone |
+| \**xìpi* | *xìti* | cliff |
+| \**ŋaawa* | *naawa* | valley |
+| \**wíílu* | *wíílu* | sky-meadow isle |
+| \**muusú* | *nuuhú* | cloud |
+| \**hìxi* | *hìxi* | fog |
+| \**púusa* | *túuha* | rain |
+| \**sìlu* | *hìlu* | stream |
+| \**tisí* | *tihí* | the small moon |
+| \**tùfi* | *tùsi* | conifer |
+| \**kíyà* | *kíyà* | eagle |
+| \**sàwu* | *hàwu* | hardy grain |
+| \**sàlíí* | *hàlíí* | rope bridge |
+| \**seŋá-* | *hiŋá-* | cross over |
+| \**fíifi-* | *síisi-* | whistle |
+| \**sùsi-* | *hùhi-* | know |
+| \**sipí-* | *hití-* | drink |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 47.3 | about 450,000 | 25°S 128°E | drier taiga and forest-steppe at about 2,700 m; irrigated and rain-fed fields | Western group. Borrowed from the herders of [[langfam-406s-1216e|Family 4]] and lost the minimal–augmented pronouns for a plain singular and plural; its whistled form became a set of herding calls. Branch 4.7 of Family 4, its neighbour, took from it *tali*, *wilu*, *sawu*, *mungu* and *pipi*, and the whistled register itself. |
+| 47.4 | about 320,000 | 20°S 136°E | wet conifer forest at about 2,500 m; foraging, herding and farming | North-eastern group, sister of 47.2, sharing its *s* > *h* but keeping its labials. Took many farming words from branch 12.4 of [[langfam-366s-1352e|Family 12]], which makes up most of its border. |
+| 47.5 | about 7,700 | 24°S 127°E | alpine meadow at about 3,700 m; herding | Western group, the most conservative branch: keeps all four duet answers, all the case endings and most of the [[watsipik]] loans, and lives beside the Watsipik still. |
+| 47.6 | about 7,500 | 25°S 126°E | alpine meadow at about 3,300 m; herding | Western group, close to 47.5. Its whistled names are passed down a family line, so that a call names a household as well as a person. |

@@ -331,3 +331,255 @@ The vocabulary is that of grazers and herders on open ground. There are many wor
 - **Branches 23.4 and 23.7**, in the cold deserts of the west (about 760,000 and 38,000 speakers), have the longest roads and the most relays. They extended the relay evidential to count up to sixteen relays (\**-yuuror-dhe*).
 - **Branch 23.3** (about 3.9 million, around 19°S 116°E) runs along the western edge of the mound country, and keeps the most words for the Dōhak and their trade.
 - **Branch 23.6** (about 63,000, in cold forest-steppe around 42°S 132°E) is surrounded by Family 4. Its speakers are bilingual, and it has lost the beat vowel, so its verbs no longer always scan.
+
+## The branches
+
+Family 23 began to spread about 6,300 years ago. Its branches have had about as long to drift apart as the oldest branches of Indo-European: Greek, Sanskrit and the Celtic languages, all related but none easy for the others. The Hittup are not among the long-lived peoples, so their languages changed at an ordinary rate. Two things held them back a little: the gait metre, which no branch gave up, and the custom of relaying messages word for word, which kept old courier formulas alive long after everyday speech had moved on. Over a list of about a hundred basic words, branches in the same group share about half as regular cognates, and branches in different groups about a third.
+
+The species itself split in two. The northern lineage of the [[hittup]], about 14 million, holds the homeland and the north and west; the southern lineage, about 5 million, holds the cold steppe around 38°S. The languages follow the same line.
+
+**Subgrouping.** Each group is marked by changes that all its members share:
+
+```
+Proto-23 (about 6,300 years ago, 15°S 132°E)
+├── Southern (about 5,000 years ago): final short *i, *u, *o > e
+│   ├── 23.2 (about 3,600 years ago)
+│   ├── 23.6
+│   └── 23.9
+└── Northern (about 5,000 years ago): *rr > r
+    ├── Core (about 4,300 years ago): breathy stops leave a low tone
+    │   ├── 23.1 (about 3,400 years ago)
+    │   ├── 23.5
+    │   └── 23.8, 23.10, 23.11 (the equatorial savanna)
+    └── Western (about 4,300 years ago): breathy stops merge with plain ones
+        ├── 23.3 (about 3,500 years ago)
+        ├── 23.4
+        └── 23.7
+```
+
+The Southern group went down the steppe into the cold, and the herders of [[langfam-406s-1216e|Family 4]] spread between it and the north soon after. The Northern group stayed on and around the homeland; the Western group went out along the [[dohak]] mound country into the drier west.
+
+### Comparing the branches
+
+All forms below come from regular sound changes (see the rules in `planning/conlang/sound-changes/F23/`). A dagger (†) marks a word that is inherited but no longer the everyday word for that meaning; the replacement is given in the branch's section.
+
+| Meaning | Proto | 23.1 | 23.2 | 23.3 |
+|---|---|---|---|---|
+| person, a Hittup | \**dooru* | *duoru* | *duure* | *dooru* |
+| mother | \**nuuma* | *nuuma* | *nauma* | *nuuma* |
+| father | \**dheelo* | *dìelo* | *ðiile* | *jeelo* |
+| child, foal | \**dhoomi* | *dùomi* | *ðuume* | *doomi* |
+| eye | \**hneed* | *níe* | *hniid* | *nyeed* |
+| hand | \**dheema* | *dìema* | *ðiima* | *jeema* |
+| hoof; four | \**gwoon* | *wuon* | *gwuun* | *gbõ* |
+| heart | \**diin* | *diin* | *dain* | *jĩ* |
+| blood | \**raan* | *raan* | *raan* | *rã* |
+| grass | \**nyuul* | *nyuul* | *nyaul* † | *nyuul* |
+| water | \**neem* | *niem* | *niim* | *nyẽ* † |
+| rain | \**baado* | *baado* | *baade* | *baaro* |
+| sun | \**ghaal* | *gàal* | *ɣaal* | *gaal* |
+| star | \**hmeeli* | *míeli* | *hmiile* | *meeli* |
+| road, track | \**yool* | *yuol* | *yuul* | *yool* |
+| message | \**dheer* | *dìer* | *ðiir* | *jeer* |
+| herd | \**dool* | *duol* | *duul* | *dool* |
+| cattle | \**muuru* | *muuru* | *maure* | *muuru* |
+| see | \**weer* | *wier* | *wiir* | *weer* |
+| hear | \**hnaal* | *náal* | *hnaal* | *naal* |
+| die | \**ghuun* | *gùun* † | *ɣaun* | *gũ* |
+| gallop | \**rraadu* | *raadu* | *rraade* | *raaru* |
+
+† Replaced in everyday speech: 23.1 *níeru* (die, the old word for "sleep"); 23.2 *hlugda* (grass, pasture, from Family 4); 23.3 *baaro* (water, the old word for "rain").
+
+The main regular correspondences:
+
+| Proto | 23.1 | 23.2 | 23.3 |
+|---|---|---|---|
+| \**bh, dh, gh* | *b, d, g* + low tone | *v, ð, ɣ* | *b, d, g* |
+| \**hm, hn* | *m, n* + high tone | *hm, hn* | *m, n* |
+| \**gw* | *w* | *gw* | *gb* |
+| \**rr* | *r* | *rr* | *r* |
+| \**ee, oo* | *ie, uo* | *ii, uu* | *ee, oo* |
+| \**ii, uu* | *ii, uu* | *ai, au* | *ii, uu* |
+| \**d, g, n* before *e, i* | *d, g, n* | *d, g, n* | *j, j, ny* |
+| \**d, g* between vowels | *d, g* | *d, g* | *r, w* |
+| final \**d, g* | lost | *d, g* | *d, g* |
+| final \**-VVm, -VVn* | kept | kept | long nasal vowel |
+| final short \**i, u, o* | kept | *e* | kept |
+
+### Branch 23.1
+
+*About 8.5 million speakers · centred around 15°S 132°E, on and around the homeland · forest-steppe and savanna, with steppe and thornscrub · Proto-23.1 spoken about 3,400 years ago · herders who now mostly graze the fallow and stubble of human farmers under contract*
+
+The branch never left the homeland. It kept the full metre and the relay evidential, and its look changed less than its sound: two tones grew out of the old breathy stops and voiceless nasals, much as tone grew in Punjabi and in Burmese on Earth.
+
+**Sound changes.**
+- N1. The long trill merged with the tap: \**rraadu* > *raadu* (gallop).
+1. **Breathy stops left a low tone.** The murmur of *bh, dh, gh* lowered the pitch of the next vowel, and the stops then became plain: \**dheema* > *dìema* (hand), \**ghaal* > *gàal* (sun).
+2. **Voiceless nasals left a high tone.** The breath of *hm, hn* raised the next vowel, and the nasals became plain: \**hmool* > *múol* (herd-lineage), \**hnaal* > *náal* (hear). Tone now keeps apart words that length and sound do not, such as *boon* (grain) and *bóon* (fence; see New words).
+3. **The labio-velar lost its stop**: \**gwoon* > *wuon* (hoof, four).
+4. **Long *e* and *o* broke into diphthongs**: \**weer* > *wier* (see), \**yool* > *yuol* (road).
+5. **Final *d* and *g* were lost** after a long vowel: \**hneed* > *níe* (eye), \**luug* > *luu* (drive). They come back before a suffix, so "drove" is still *luug-de*.
+
+**Grammar.**
+- **Tone does not count in the metre.** Only length does, so the feet are as they were. A courier line is still four feet, and a tone mistake does not break it.
+- **A benefactive suffix.** Grazing on a farmer's stubble is done for the farmer as much as for the herd: the dung feeds next year's field. The old postposition \**-ma* (to, for) moved into the verb, after the root, to mean "for someone": *Ga-bu-nyuum-ma-de* (1SG-BEAST-graze-BEN-PFV), "I grazed the beasts for (the farmer)".
+- **Fields can be incorporated.** The old loan *diibo* (tilled field) takes the incorporated slot like a herd or a road: *Ga-diibo-nyuum-de*, "I field-grazed", that is, "I grazed stubble".
+- **The relay evidential is unchanged**, up to *-wuon-dè* (by four relays, from \**-gwoon-dhe*): *Wir-bu-luug-de-bel-dè*, "they drove the beasts (so the message says, at the second relay)".
+
+**New words.** From the farmers of [[langfam-366s-1352e|Family 12]] next door, heard now with their tones, since 23.1 has tones of its own: *bóon* (field boundary, fence, from \**pə̂n*), set against the old loan *boon* (grain), and *gèra* (the reaping season, when the stubble opens, from \**kə̀r* "reap"). Native coinages: *dìema-duon* "hand-gift", the grazing fee paid in milk and dung; *diibo-nyuum* "to graze stubble".
+
+**Speech and use.**
+- **Contracts are sworn in the lineage "we"**, *mó-bùod-de* (we of the herd-lineage have sworn), so that the whole line, living and dead, is bound to keep the herd off the green crop.
+- **Euphemism for death.** Among farmers who fear the dead, 23.1 began to say *níeru* (sleep) for "die", and *gùun* is now heard only in courier formulas, where no word may change.
+
+**Words.**
+
+| Proto | 23.1 | Meaning |
+|---|---|---|
+| \**dooru* | *duoru* | person, a Hittup |
+| \**hmool* | *múol* | herd-lineage |
+| \**nuuma* | *nuuma* | mother |
+| \**dheelo* | *dìelo* | father |
+| \**weenu* | *wienu* | mother's brother |
+| \**hmaari* | *máari* | younger sibling |
+| \**dhoomi* | *dùomi* | child, foal |
+| \**hneed* | *níe* | eye |
+| \**dheema* | *dìema* | hand |
+| \**gwoon* | *wuon* | hoof; four |
+| \**hoom* | *huom* | breath |
+| \**ngoora* | *nguora* | forest, thicket |
+| \**dhaagu* | *dàagu* | mountain |
+| \**neem* | *niem* | water |
+| \**ghiir* | *gìir* | dry season |
+| \**ghaal* | *gàal* | sun |
+| \**hmeeli* | *míeli* | star |
+| \**yool* | *yuol* | road, track |
+| \**dheer* | *dìer* | message |
+| \**muuru* | *muuru* | cattle |
+| \**liim* | *liim* | milk |
+| \**ghaalgaar* | *gàalgaar* | gold |
+| \**bhood* | *bùo* | swear |
+| \**hneeru* | *níeru* | sleep; now also "die" |
+
+### Branch 23.2
+
+*About 5.4 million speakers · centred around 32°S 130°E, with most in 23.2.1 around 38°S · cold, dry steppe and forest-steppe at about 650 m · Proto-23.2 spoken about 3,600 years ago · herders, irrigation farmers and many in special trades · the southern lineage of the Hittup*
+
+23.2 is the language of the southern Hittup lineage, on steppe with long frozen winters and little rain. It shares a long border with branch 4.2 of [[langfam-406s-1216e|Family 4]], and the two have traded words and habits for three thousand years. It sounds the least like the others: a chain shift moved all its long vowels, and its breathy stops became fricatives.
+
+**Sound changes.**
+- S1 (shared Southern). Final short \**i, u, o* after a consonant fell together as *e*: \**dooru* > *duure*, \**giiri* > *gaire*.
+1. **A long-vowel chain shift**, like the English Great Vowel Shift: \**uu* > *au*, \**ii* > *ai*, then \**oo* > *uu* and \**ee* > *ii*. So \**muuru* > *maure* (cattle), \**diin* > *dain* (heart), \**hmool* > *hmuul* (lineage), \**weer* > *wiir* (see).
+2. **Breathy stops became voiced fricatives**: \**bh, dh, gh* > *v, ð, ɣ* (*ð* as in English *this*, *ɣ* a soft voiced *g*): \**dheema* > *ðiima* (hand), \**ghaal* > *ɣaal* (sun).
+
+The voiceless nasals *hm* and *hn* stay, and 23.2 hears Family 4's *lh* as *hl*, a voiceless *l* that fits beside them, and its *sh* as *s*. The loans 4.2 took from 23.2, *ngura*, *mul* and *dero* (from \**ngoora*, \**hmool*, \**dheero*), are older than change 1 and 2.
+
+**Grammar.**
+- **Speaker and hearer share a rank.** In Family 4 all speaking people are one rank. Bilingual 23.2 speakers came to treat speaker and hearer the same way, and the old Hittup modesty is gone: "I saw you" and "you saw me" are both direct, with the doer's prefix first: *Gaa-ye-wiir-de* (I saw you), *Yee-ga-wiir-de* (you saw me).
+- **A trace evidential.** From 4.2 came the ending *-ihla*, "known from tracks or signs", from 4.2 *-ilh'*. It sits beside the relay endings: *Bu-ði-gwi-baag-de-ihla* (BEAST-WILD-INV-gore-PFV-TRACE), "wild beasts have savaged the herd (by the tracks)". In return 4.2 took the relay count from 23.2.
+- **Courier lines of six feet.** In deep cold a courier runs at a slower, longer stride and says one line on each long breath. A 23.2 line is six feet, not four, and the frame says *huume* (breaths) for each.
+
+**New words.** From 4.2: *hlugda* (summer pasture, and now the everyday word for grass, from 4.2 *lhukt*), *gwahla* (open winter steppe, from *qhwalh*), *siira* (hoarfrost, from *ts'ir*). Native coinages for the cold: *giiba-laume* "white dust", snow; *niim-yuul* "water-road", an irrigation channel, as the southern Hittup took to watering hay meadows.
+
+**Speech and use.**
+- **The road greeting** is still asked, *Yuula raaga?* "Does the road speak?", and answered *Yuula hniire*, "the road sleeps".
+- **Trades.** About a sixth of speakers live by special trades, as post-road couriers for the farming states, as smiths' bellows-workers and as carters. Their guild speech keeps the old six-foot lines even in ordinary talk.
+
+**Words.**
+
+| Proto | 23.2 | Meaning |
+|---|---|---|
+| \**dooru* | *duure* | person, a Hittup |
+| \**hmool* | *hmuul* | herd-lineage |
+| \**nuuma* | *nauma* | mother |
+| \**dheelo* | *ðiile* | father |
+| \**weenu* | *wiine* | mother's brother |
+| \**hmaari* | *hmaare* | younger sibling |
+| \**dhoomi* | *ðuume* | child, foal |
+| \**hneed* | *hniid* | eye |
+| \**dheema* | *ðiima* | hand |
+| \**gwoon* | *gwuun* | hoof; four |
+| \**diin* | *dain* | heart |
+| \**ngoora* | *nguura* | forest, thicket |
+| \**goor* | *guur* | earth mound |
+| \**neem* | *niim* | water |
+| \**baado* | *baade* | rain |
+| \**ghiir* | *ɣair* | dry season |
+| \**ghaal* | *ɣaal* | sun |
+| \**hmeeli* | *hmiile* | star |
+| \**yool* | *yuul* | road, track |
+| \**dheer* | *ðiir* | message |
+| \**muuru* | *maure* | cattle |
+| \**liim* | *laim* | milk |
+| \**bhood* | *vuud* | swear |
+| \**ghuun* | *ɣaun* | die |
+
+### Branch 23.3
+
+*About 3.9 million speakers · centred around 19°S 116°E, with most in 23.3.1 near 10°S 122°E · savanna, forest-steppe and thornscrub along the western edge of the mound country · Proto-23.3 spoken about 3,500 years ago · mostly rain-fed farmers of grain, with herds*
+
+23.3 runs along the western side of the [[dohak]] mound country, where Hittup and Dōhak have traded, raided and paid tribute for thousands of years. It keeps the most words for the Dōhak and their goods. Most of its speakers now farm, and its grammar has loosened: the chain of person prefixes broke away from the verb.
+
+**Sound changes.**
+- N1 (shared Northern). \**rr* > *r*.
+- W1 (shared Western). Breathy stops merged with plain voiced stops: \**bhood* > *bood* (swear).
+1. **Voiceless nasals became plain**: \**hmool* > *mool*, \**hneed* > *need*.
+2. **The labio-velar became a double stop** *gb*, said with lips and back of the tongue at once, as in Yoruba: \**gwoon* > *gbõ*.
+3. **Palatalization.** *d, g, n* became *j, j, ny* before *e* and *i*: \**dheelo* > *jeelo* (father), \**geel* > *jeel* (bone), \**neem* > *nyẽ*.
+4. **Lenition.** *d* between vowels became *r*, and *g* became *w*: \**baado* > *baaro* (rain), \**dhaagu* > *daawu* (mountain).
+5. **Long nasal vowels.** A long vowel and a final *m* or *n* fused: \**gwoon* > *gbõ*, \**raan* > *rã* (blood), \**ghuun* > *gũ* (die). A nasal vowel is always long, so the metre is unharmed.
+
+Branch 4.4 of [[langfam-406s-1216e|Family 4]] took *kurturu* and *kalkar* from 23.3 \**goordooru* and \**gaalgaar*, which these changes did not touch.
+
+**Grammar.**
+- **The prefixes became an auxiliary.** The person, rank and inverse prefixes broke away from the verb and became a word of their own, said first in the clause, with the verb last and nouns between: *Yewaagbi weer-je* (2SG.1SG.INV see-PFV) "I saw you", against *Yeewa weer-je* "you saw me". Inside the new word, change 4 turned *g* to *w*. The auxiliary now carries the rhythm of the line, and nouns are free to move.
+- **The hearer still outranks the speaker**, as in the proto. Branch 4.4 took this from 23.3, and speakers of both explain it the same way, as modesty.
+- **Crops are incorporated** like herds: *Ga muuru-luug-je* "I drove the cattle", and *Ga boon-nyuum-je* "I grain-ate", that is, "I had my meal".
+
+**New words.** For the mounds and their trade, all native: *goordooru* (a Dōhak), *gaalgaar* (gold), *nyiinyiwaar* "small-moon stone" (silver, with *g* > *w* inside the compound) and *doon-gaar* "black stone" (iron), with the old final *n* kept inside the compound. *Goor-raag*, "to speak to the mound", is to trade silently: to lay grain at the mound's edge and come back for metal. For farming, the old Family 12 loans *bõ* (millet, from *boon*) and *jiibo* (field, from *diibo*). The savanna is wet enough that 23.3 calls water *baaro*, the old "rain".
+
+**Speech and use.**
+- **Silent trade.** One speaks of the goods, never to the Dōhak, and names them in the third rank, with other speaking people. To put the Dōhak in the wild-beast rank, as raiders do, is a threat.
+- **Farmers' lines.** The four-foot courier line survives in work songs: hoeing and threshing go to the same DUM-da beat as the trot.
+
+**Words.**
+
+| Proto | 23.3 | Meaning |
+|---|---|---|
+| \**dooru* | *dooru* | person, a Hittup |
+| \**hmool* | *mool* | herd-lineage |
+| \**dheelo* | *jeelo* | father |
+| \**giiri* | *jiiri* | elder sibling |
+| \**dhoomi* | *doomi* | child, foal |
+| \**hneed* | *nyeed* | eye |
+| \**dheema* | *jeema* | hand |
+| \**gwoon* | *gbõ* | hoof; four |
+| \**hoom* | *hõ* | breath |
+| \**diin* | *jĩ* | heart |
+| \**geel* | *jeel* | bone |
+| \**dhaagu* | *daawu* | mountain |
+| \**goor* | *goor* | earth mound |
+| \**baado* | *baaro* | rain; now also water |
+| \**ghiir* | *jiir* | dry season |
+| \**niini* | *nyiinyi* | the small moon |
+| \**weega* | *weewa* | the great moon; a month |
+| \**dheer* | *jeer* | message |
+| \**liim* | *lĩ* | milk |
+| \**ghaalgaar* | *gaalgaar* | gold |
+| \**gwiir* | *gbiir* | turn back, shy |
+| \**hneeru* | *nyeeru* | sleep |
+| \**ghuun* | *gũ* | die |
+| \**rraadu* | *raaru* | gallop |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 23.4 | about 760,000 | 27°S 114°E | cold desert, with steppe; herding and irrigated oases | Western group. Has the longest roads and the most relays, and counts them up to sixteen (*-yuuror-de*). |
+| 23.5 | about 650,000 | 8°S 112°E | savanna and thornscrub; farming, with trades | Core group, tonal like 23.1. Its many travelling traders use the relay count for prices: "the price at the third relay" is the price three markets back. |
+| 23.6 | about 63,000 | 42°S 132°E | cold forest-steppe; herding | Southern group, surrounded by Family 4. Bilingual, and has lost the beat vowel, so its verbs no longer always scan. |
+| 23.7 | about 38,000 | 22°S 115°E | cold desert; desert trades and herding | Western group, sister of 23.4. Shares its sixteen-relay count, and uses the lineage "we" for the whole caravan. |
+| 23.8 | about 15,000 | 4°S 123°E | wet savanna; farming | Core group. Long vowels before a nasal became nasal, as in 23.3, by contact across the savanna, not by descent. |
+| 23.9 | about 10,000 | 41°S 139°E | cold forest-steppe; farming | Southern group. The only Hittup who farm without herds; the herd rank prefix *bu-* now marks crops. |
+| 23.10 | about 2,600 | 4°S 121°E | wet savanna; farming | Core group, close to 23.8. Has three tones, adding a falling tone where a final *g* was lost. |
+| 23.11 | about 300 | 2°S 122°E | equatorial savanna | Core group. The last few hundred speakers; most also speak the farmers' language, and the relay evidential survives only in greetings. |

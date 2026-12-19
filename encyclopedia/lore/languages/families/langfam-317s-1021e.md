@@ -283,3 +283,178 @@ Family 6 took \**'dàgur* (the harvest blessing) and \**sùkam* (taro) in return
 - **Branch 41.1** (about 1.9 million, on the coast around 28°S 102°E, near the homeland) keeps all three classes and the strictest anti-praise. It lives beside branch 4.1 of [[langfam-406s-1216e|Family 4]], whose speakers took over most of the family's old land. Many of those speakers' ancestors spoke this family's languages, and branch 4.1 kept their custom of never praising crops and children.
 - **Branch 41.2** (about 1.1 million, in forest around 22°S 91°E) lives largely by foraging and fishing. It merged the ordinary and blessed classes, leaving a two-way split between barren things and all others.
 - **Branch 41.3** (about 1 million, on the coast around 20°S 91°E) turned the implosives into plain *b* and *d*, and extended the fertility classes to fish and fishing grounds: a bay that yields well is spoken of in the barren class, for safety.
+
+## The branches
+
+Family 41 began to spread about 5,650 years ago, and its branches have had about as long to drift apart as the oldest branches of Indo-European, say Indo-Iranian against Germanic. They are plainly related, and the short, closed roots of the proto keep many words recognisable: *dun*, *dun* and *dun* are "man" in all three. Over a list of about a hundred basic words, 41.2 and 41.3 share about two-thirds as regular cognates, and either of them shares about two-fifths with 41.1. The grammar has moved further than the words: one branch kept the proto's verb-first order, and another turned it round.
+
+The family was once much larger. Most of its speakers shifted to branch 4.1 of [[langfam-406s-1216e|Family 4]] when the herders came west about 3,300 years ago, and that shift cut the family in two. Only the coast near the homeland and the forests and coast far to the west kept their own speech. The prefixes, the blessing mood and the crop words that 4.1 took (*se-*, *ɗa-*, *ɗap*, *sukam*, *pil*, *ɓun*, *nim*) came from the family before the changes below.
+
+**Subgrouping.**
+
+```
+Proto-41 (about 5,650 years ago, 32°S 102°E)
+├── 41.1 (about 3,200 years ago), the eastern coast
+└── Western (about 4,600 years ago): *kw, *gw > k, g
+    ├── 41.2 (about 3,400 years ago), inland forest
+    └── 41.3 (about 3,300 years ago), western coast
+```
+
+### Comparing the branches
+
+All forms below come from regular sound changes (see the rules in `planning/conlang/sound-changes/F41/`). A dagger (†) marks a word that is inherited but no longer the everyday word for that meaning.
+
+| Meaning | Proto | 41.1 | 41.2 |
+|---|---|---|---|
+| person | \**hun* | *hun* | *hun* |
+| man | \**dun* | *dun* | *dun* |
+| woman | \**wem* | *wem* | *wem* |
+| child | \**nob* | *nob* | *nom* |
+| father | \**pàd* | *pàd* | *pàn* |
+| mother | \**yìn* | *yìn* | *yìn* |
+| grandparent, ancestor | \**kwàn* | *kwàn* | *kàn* |
+| eye | \**lit* | *li'* | *li* |
+| hand | \**tèp* | *tìa'* | *tè* |
+| tooth | \**kàs* | *kàh* | *kà* † |
+| blood | \**rùt* | *rù'* | *rù* |
+| water | \**nim* | *nim* | *nim* |
+| rain | \**'bun* | *'bun* | *mun* |
+| sea | \**gwàs* | *gwàh* | *gà* |
+| sun | \**kas* | *kah* | *ka* |
+| stone | \**'dàl* | *'dàl* | *nàl* |
+| fire | \**sèp* | *hìa'* † | *sè* |
+| field | \**kàb* | *kàb* | *kàm* † |
+| yam | \**dàp* | *dà'* | *dà* |
+| pig | \**bòr* | *bùar* | *bòr* † |
+| dog | \**wàf* | *wàf* † | *wà* |
+| fish; to fish | \**lem* | *lem* | *lem* |
+| see | \**tin* | *tin* | *tin* |
+| eat | \**wit* | *wi'* | *wi* |
+| die | \**mùt* | *mù'* | *mù* |
+
+† Replaced in everyday speech: 41.1 *kah-nob* "sun-child" (fire) and *wats* (dog, from 4.1); 41.2 *nàl-wà* "mouth-stone" (tooth), *rak* (garden field, from [[langfam-038s-1026e|Family 25]]; *kàm* now means a forest clearing) and *sè-yè* "the forest's barren one" (pig).
+
+The main regular correspondences:
+
+| Proto | 41.1 | 41.2 |
+|---|---|---|
+| \**'b, 'd* (implosives) | *'b, 'd* | *m, n* |
+| \**kw, gw* | *kw, gw* | *k, g* |
+| \**s* | *h* | *s*; lost at the end of a word |
+| low-toned \**è, ò* | *ìa, ùa* | *è, ò* |
+| final \**p, t, k* | glottal stop *'* | lost |
+| final \**b, d, g* | *b, d, g* | *m, n, ŋ* |
+| final \**f* | *f* | lost |
+
+### Branch 41.1
+
+*About 1.9 million speakers · centred around 28°S 102°E, on the warm coast near the homeland · savanna, dry forest and rainforest · Proto-41.1 spoken about 3,200 years ago · hoe farmers of yams, taro and grain, with fishing*
+
+41.1 is the family's last foothold on its old coast. It lives between branch 4.1 of [[langfam-406s-1216e|Family 4]], which took most of its land, and branch 6.4 of [[langfam-392s-0811e|Family 6]]. It keeps all three fertility classes and the strictest anti-praise of any language in the region.
+
+**Sound changes.**
+1. **Low-toned *e* and *o* broke into rising diphthongs**, keeping the low tone on the first part: \**tèp* > *tìap* (hand), \**pèn* > *pìan* (shore), \**bòr* > *bùar* (pig). The barren prefix \**sè-* became *sìa-*.
+2. **\**s* became *h* everywhere**: \**kas* > *kah* (sun), \**sìn* > *hìn* (hair), *sìa-* > *hìa-*. Old *sil* (net) and *hil* (live) fell together as *hil*.
+3. **Final *p, t, k* became a glottal catch**, written ': \**lit* > *li'* (eye), *tìap* > *tìa'*, \**dàp* > *dà'* (yam). Before a suffix the stop survives: *dàp-tì* (my yam).
+
+The loans that 6.4 took from this branch, *lēm*, *hāb*, *dāp* and *kwīl*, came before change 3.
+
+**Grammar.**
+- **The barren class became "my".** A speaker always put their own living things in the barren class. In 41.1 the habit hardened into grammar: *hìa-* on a living noun now means "my" by itself, and the old suffix *-tì* is dropped. *Ha-hìa-gùl hìa-dàp* (PFV-BARREN-swell BARREN-yam) "my yams have swelled". To say "my" with the ordinary or blessed class is ungrammatical, not only unlucky.
+- **A trace ending from 4.1.** From its neighbours 41.1 took the ending *-ihe'* (from 4.1 *-ise'*, "it seems, by the signs"), and uses it, as 4.1 does, to give safe praise: *Hìa-ne-ihe' hìa-kàb-wu* (BARREN-be-TRACE BARREN-field-2SG) "your poor field seems to be all right", which is a warm compliment.
+- **Verb, subject, object** is unchanged, and the honorific "you", *'dìal* (from \**'dèl*), is still used to all of the parents' generation.
+
+**New words.** From 4.1: *wats* (dog, from 4.1 *wats*, replacing *wàf*) and *'uro'* (cattle, from 4.1 *'urot*), kept by a few households in the barren class. *Fire* became *kah-nob*, "sun-child", because the regular *hìa'* sounded too like the barren prefix and was felt to curse the hearth. For the sea: *'bo-gwàh* "the blessed sea", the spring tide.
+
+**Speech and use.**
+- **Anti-praise for the catch.** Fishers extended the barren class to fish and nets: a good catch is *hìa-lem* "my poor fish".
+- **Bilingual towns.** Most speakers also speak 4.1. In their mouths 4.1 sounds like 41.1: the implosives of 4.1 are said to come from just such speakers, three thousand years ago.
+
+**Words.**
+
+| Proto | 41.1 | Meaning |
+|---|---|---|
+| \**hun* | *hun* | person |
+| \**dun* | *dun* | man |
+| \**nob* | *nob* | child |
+| \**pàd* | *pàd* | father |
+| \**yìn* | *yìn* | mother |
+| \**kwàn* | *kwàn* | grandparent, ancestor |
+| \**'dèg* | *'dìag* | elder |
+| \**tèp* | *tìa'* | hand |
+| \**kwìd* | *kwìd* | foot |
+| \**'bel* | *'bel* | belly, womb |
+| \**rùt* | *rù'* | blood |
+| \**'bun* | *'bun* | rain |
+| \**'bul* | *'bul* | spring |
+| \**gwàs* | *gwàh* | sea |
+| \**pèn* | *pìan* | shore |
+| \**mìs* | *mìh* | salt |
+| \**fìl* | *fìl* | star |
+| \**yèt* | *yìa'* | forest |
+| \**kàb* | *kàb* | field |
+| \**pìm* | *pìm* | seed |
+| \**kob* | *kob* | granary |
+| \**hàb* | *hàb* | canoe |
+| \**gùl* | *gùl* | swell, ripen |
+| \**lil* | *lil* | praise |
+
+### Branch 41.2
+
+*About 1.1 million speakers · centred around 22°S 91°E, inland · rainforest and dry forest · Proto-41.2 spoken about 3,400 years ago · mostly foragers and river fishers, with small gardens*
+
+The ancestors of 41.2 went inland from the western coast into the forest and gave up most of their farming. Their neighbours were the resettlers of [[langfam-038s-1026e|Family 25]], and from them 41.2 took a new word order and a new way of sorting the world into safe and blighted.
+
+**Sound changes.**
+- W1 (shared Western). The labio-velars lost their rounding: \**kwàn* > *kàn* (ancestor), \**gwàs* > *gàs* (later *gà*).
+1. **The implosives became nasals**: \**'bun* > *mun* (rain), \**'dàl* > *nàl* (stone), and the blessed prefix \**'bo-* > *mo-*.
+2. **Final voiced stops became nasals**: \**nob* > *nom* (child), \**pàd* > *pàn* (father), \**dug* > *duŋ* (river).
+3. **Final voiceless stops and fricatives were lost**: \**lit* > *li* (eye), \**kas* > *ka* (sun), \**hof* > *ho* (breath). Words now end in a vowel or a nasal.
+
+Change 3 made many words alike. Tone kept most of them apart (*ka* sun, *kà* tooth), and the rest were replaced (see the table).
+
+**Grammar.**
+- **Verb last.** Bilingual speakers carried over Family 25's subject–object–verb order, much as Amharic, a Semitic language, became verb-final among Cushitic speakers on Earth. The old prepositions followed the nouns and became postpositions: *ri* (at), *fo* (from), *ta* (to). Compare the proto \**Ha-ki-gor ki-dun ki-dàp* with 41.2 *Ki-dun ki-dà ha-ki-gor* (ORD-man ORD-yam PFV-ORD-plant) "the man planted the yam".
+- **Two classes, safe and barren.** The ordinary and blessed classes fell together as *ki-*, against barren *sè-*. The split matches Family 25's safe and blighted ground, and speakers use it the same way, for land as well as for living things. The blessed prefix survives only after the blessing mood, in fixed wishes: *Mo-kàb-nè na-mo-gùl* (BLESS-field-2HON BLESSING-BLESS-swell) "may your field swell, elder". Inside the word *kàb* keeps its *b*; alone it is *kàm*.
+- **Fire is barren.** Change 3 made fire, *sè*, sound the same as the barren prefix. Speakers took this as meaningful: fire makes ash and stone, the barren things, and a hearth is spoken of in the barren class.
+
+**New words.** From Family 25: *nok* (blighted ground, from \**'nok*) and *rak* (a garden field, from \**rak*). For forest life: *sè-yè* "the forest's barren one", the wild pig, and *kàm* (from \**kàb*, field), now a clearing cut for a garden.
+
+**Speech and use.**
+- **Hunting speech.** Before a hunt, game is spoken of only in the barren class, so that the spirits of the forest do not envy the hunter's luck. The pig's everyday name, *sè-yè*, comes from this speech.
+- **The honorific** survives as *nèl* (from \**'dèl*), used to elders and to the forest spirits.
+
+**Words.**
+
+| Proto | 41.2 | Meaning |
+|---|---|---|
+| \**hun* | *hun* | person |
+| \**nob* | *nom* | child |
+| \**pàd* | *pàn* | father |
+| \**nef* | *ne* | other-sex sibling |
+| \**kwàn* | *kàn* | grandparent, ancestor |
+| \**'dèg* | *nèŋ* | elder |
+| \**kwìd* | *kìn* | foot |
+| \**'bel* | *mel* | belly, womb |
+| \**rùt* | *rù* | blood |
+| \**'bun* | *mun* | rain |
+| \**'bul* | *mul* | spring |
+| \**dug* | *duŋ* | river |
+| \**gwàs* | *gà* | sea |
+| \**mìs* | *mì* | salt |
+| \**kas* | *ka* | sun |
+| \**sèp* | *sè* | fire |
+| \**'dàl* | *nàl* | stone |
+| \**yèt* | *yè* | forest |
+| \**kàb* | *kàm* | field; now a clearing |
+| \**kob* | *kom* | granary |
+| \**lem* | *lem* | fish; to fish |
+| \**hàb* | *hàm* | canoe |
+| \**wit* | *wi* | eat |
+| \**mùt* | *mù* | die |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 41.3 | about 990,000 | 20°S 91°E | coastal rainforest and dry forest; farming and fishing | Western group, sister of 41.2, but kept verb-first order. The implosives became plain *b* and *d*, and the fertility classes were extended to fish and fishing grounds: a bay that yields well is spoken of in the barren class. |

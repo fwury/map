@@ -1,0 +1,17 @@
+# Branch 41.2 (inland forest, foragers and fishers)
+# 1. the implosives became nasals
+'b -> m
+'d -> n
+# W1 (shared Western change). labio-velars lost their rounding
+kw -> k
+gw -> g
+# 2. final voiced stops became nasals
+b -> m / _#
+d -> n / _#
+g -> ŋ / _#
+# 3. final voiceless stops and fricatives were lost
+p -> 0 / _#
+t -> 0 / _#
+k -> 0 / _#
+f -> 0 / _#
+s -> 0 / _#

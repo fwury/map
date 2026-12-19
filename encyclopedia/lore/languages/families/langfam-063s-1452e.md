@@ -265,3 +265,182 @@ The vocabulary is that of rainforest foragers, mostly away from the coast. Words
 - **Branch 45.2** (about 310,000, in the hills around 6°S 144°E at about 800 m, half farmers) lives in larger, settled villages, and there the taboo binds only the dead person's own kin. Its vocabulary has churned least, and it is the scholars' best witness to the proto-language.
 - **Branch 45.3** (about 270,000, in the cold, very wet hills around 5°S 143°E, up to 1,500 m) broke the CV rule: unstressed vowels dropped, so that \**nyabo* became *nyab*, and new clusters appeared. It took many hill words from Families 83 and 88.
 - **Branch 45.4** (about 230,000, on the coast around 7°S 145°E, foragers) never wakes rested words; once banned, a word is gone. Its words for the sea, fish of the reef and canoes all come from its neighbours.
+
+## The branches
+
+Family 45 is 9,000 years old or more, and its word taboo has worn the vocabulary away far faster than ordinary change. Its four branches are further apart than any two branches of Afroasiatic: across a hundred-word list, two branches share about one word in ten, and 45.1 and 45.4, which never or seldom wake a rested word, share less with the hill branches than that. What still ties them together are the safe words: pronouns, the three numbers, the kin terms and the particles, which the taboo never touches and which change only by regular sound change. The table below is therefore weighted toward safe words; for the rest, most rows in 45.1 are replacements.
+
+**Subgrouping.** The lowland branches and the hill branches each share a sound change:
+
+```
+Proto-45 (9,000 years ago or more, 6°S 145°E)
+├── Lowland (about 6,500 years ago): *h lost
+│   ├── 45.1 (about 4,000 years ago), inland forest
+│   └── 45.4 (coast)
+└── Hill (about 6,500 years ago): *q > k
+    ├── 45.2 (about 4,200 years ago), hills at about 800 m
+    └── 45.3 (wetter, higher hills)
+```
+
+### Comparing the branches
+
+All forms below come from regular sound changes (see the rules in `planning/conlang/sound-changes/F45/`; the safe words are in `safe.tsv`). A dagger (†) marks a word that is inherited but rested in that branch, now replaced in everyday speech. "Safe" marks the words the taboo cannot touch.
+
+| Meaning | Proto | 45.1 | 45.2 |
+|---|---|---|---|
+| I (safe) | \**ko* | *ko* | *ku* |
+| you (safe) | \**hi* | *i* | *hi* |
+| he, she (safe) | \**ta* | *ta* | *ta* |
+| we two (safe) | \**koso* | *koho* | *kosu* |
+| we, many (safe) | \**kolu* | *kolu* | *kolu* |
+| father (safe) | \**bogi* | *pòkì* | *boi* |
+| mother (safe) | \**noqe* | *noé* | *noki* |
+| sibling, cousin (safe) | \**sanyu* | *hanyu* | *sanyu* |
+| child (safe) | \**kidu* | *kitù* | *kiru* |
+| grandparent (safe) | \**hemu* | *emu* | *hemu* |
+| one (safe) | \**tewa* | *tewa* | *tewa* |
+| two (safe) | \**mida* | *mità* | *mira* |
+| many (safe) | \**hayogo* | *ayokò* | *hayou* |
+| not (safe) | \**fu* | *fu* | *pu* |
+| linker (safe) | \**qe* | *é* | *ki* |
+| person | \**nyabo* | *nyapò* † | *nyavu* |
+| name; word | \**qolo* | *ólo* † | *kolu* |
+| eye | \**nyede* | *nyetè* | *nyeri* |
+| hand | \**dogi* | *tòkì* † | *doi* |
+| water | \**dela* | *tèla* | *dela* |
+| fire | \**nufa* | *nufa* † | *nupa* |
+| sun | \**doye* | *tòye* | *doyi* |
+| rope, liana | \**tilo* | *tilo* † | *tilu* † |
+| fish | \**qobira* | *ópìra* † | *kovira* |
+| eat | \**sabe* | *hapè* † | *savi* |
+| go | \**heli* | *eli* | *heli* |
+| die | \**mibu* | *mipù* † | *mivu* |
+
+† Rested and replaced: 45.1 *tamuli* (person, from Family 60), *pèwa* (word, name; "a saying", from \**bewa* say), *lima* (hand, from Family 75), *tòye é kitù* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope), *wakalu* (fish, from Family 75), *koli* (eat; the old word for "take") and *nopì* (die; "sleep"); 45.2 *sori ki nyulu* "the tree's hair" (rope), the same old phrase as in 45.1, woken separately.
+
+The main regular correspondences:
+
+| Proto | 45.1 | 45.2 |
+|---|---|---|
+| \**b, d, g* | *p, t, k* + low tone on the next vowel | *b, d, g* at the start; *v, r*, lost between vowels |
+| \**q* (glottal stop) | lost; high tone on the next vowel | *k* |
+| \**h* | lost | *h* |
+| \**s* | *h* | *s* |
+| \**f* | *f* | *p* |
+| final \**e, o* | *e, o* | *i, u* |
+
+### Branch 45.1
+
+*About 2.7 million speakers · centred around 4°S 145°E, in 45.1.1 and two smaller groups to the south and west · hot lowland rainforest · Proto-45.1 spoken about 4,000 years ago · all forest foragers*
+
+45.1 is the largest branch and the strictest keeper of the taboo: a single shared first syllable is enough to rest a word with the name of the dead. Its vocabulary turns over faster than any other in the family, and most replacements are taken from its neighbours, the forest peoples of Families 60 and 75. Its sound system changed as much as its words: it became a tone language.
+
+**Sound changes.**
+1. **Voiced stops lost their voice and left a low tone.** As in Chinese and Vietnamese on Earth, the old voiced stops lowered the pitch of the next vowel before they became voiceless: \**bogi* > *pòkì* (father), \**dela* > *tèla* (water), \**ge* > *kè* (ongoing).
+2. **The glottal stop left a high tone.** \**q* was lost, raising the next vowel: \**noqe* > *noé* (mother), \**qe* > *é* (linker), \**qasi* > *áhi* (the rested one).
+- L1 (shared Lowland). \**h* was lost: \**hemu* > *emu* (grandparent), \**heli* > *eli* (go).
+3. **\**s* became *h***, filling the gap: \**sanyu* > *hanyu* (sibling), \**koso* > *koho* (we two).
+
+The CV rule is unchanged, so 45.1 still has very many words of the same shape, and every death still rests several.
+
+**Grammar.**
+- **Tone does the work of the voiced stops.** The three aspect particles are now *lo* (done), *kè* (going on) and *pì* (will), and many words differ only in tone.
+- **The topic became the subject.** The topic particle \**ho* "as for…", now *o*, was put so often after the first noun that it now marks the subject of any clause: *Ko o wakalu koli lo* (1SG SUBJ fish take DONE) "I ate fish", where the proto had \**Ko qobira sabe lo*. Every content word in it except the pronoun has been replaced.
+- **The linker is everywhere.** Because so many rested words are replaced by descriptions, the linker *é* (from \**qe*) is the commonest word in the language, and long chains are normal: *tòye é kitù* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope).
+
+**New words.** From Family 60: *tamuli* (person), *kawe* (blood). From Family 75: *lima* (hand), *wakalu* (fish). Descriptions: *tòye é kitù* (fire), *pèwa* "a saying" (word, name). Words of other meaning: *koli* "take" for "eat", *nopì* "sleep" for "die". Most of these have themselves been rested and replaced again in one band or another.
+
+**Speech and use.**
+- **One syllable is enough.** When someone dies, every word that begins with the first syllable of their name is rested. A large band may rest a dozen words at a burial, and children learn a new set of words every few years.
+- **The rested one.** *Áhi* (from \**qasi*) is heard in almost every sentence, as a stand-in for a rested word, a polite hesitation, or simply "thing".
+- **Asking at a camp.** A visitor asks *Áhi e?* "What sleeps?", and is given the list of rested words before anything else is said.
+
+**Words.**
+
+| Proto | 45.1 | Meaning |
+|---|---|---|
+| \**ko* | *ko* | I (safe) |
+| \**hilu* | *ilu* | you, many (safe) |
+| \**taso* | *taho* | they two (safe) |
+| \**bogi* | *pòkì* | father (safe) |
+| \**noqe* | *noé* | mother (safe) |
+| \**sanyu* | *hanyu* | sibling, cousin (safe) |
+| \**kidu* | *kitù* | child (safe) |
+| \**hemu* | *emu* | grandparent (safe) |
+| \**mida* | *mità* | two (safe) |
+| \**hayogo* | *ayokò* | many (safe) |
+| \**qasi* | *áhi* | the rested one (safe) |
+| \**nyede* | *nyetè* | eye |
+| \**nyulu* | *nyulu* | hair |
+| \**sodi* | *hotì* | tree |
+| \**bolagi* | *pòlakì* | forest |
+| \**gubili* | *kùpìli* | starch palm |
+| \**dela* | *tèla* | water |
+| \**doye* | *tòye* | sun |
+| \**dumo* | *tùmo* | night |
+| \**degu* | *tèkù* | dark, cool |
+| \**heli* | *eli* | go |
+| \**nyela* | *nyela* | see |
+| \**bewa* | *pèwa* | say; now also word, name |
+| \**qubo* | *úpò* | dig |
+
+### Branch 45.2
+
+*About 310,000 speakers · centred around 6°S 144°E, in the hills at about 800 m, in 45.2.1 and the higher 45.2.2 · wet hill rainforest · Proto-45.2 spoken about 4,200 years ago · half farmers of taro and tubers in settled villages, half foragers*
+
+45.2 is the scholars' best witness to the proto-language. In its larger, settled villages the taboo binds only the dead person's own kin, so a word rested in one house is still spoken next door, and few words are lost for good. Its grammar changed more than its words: settled life and the fusing of particles turned an isolating language into a suffixing one.
+
+**Sound changes.**
+- H1 (shared Hill). The glottal stop hardened to *k*: \**qobira* > *kobira*, \**noqe* > *noke*, \**qasi* > *kasi*.
+1. **Lenition between vowels.** *b* became *v*, *d* became *r*, and *g* was lost: \**nyabo* > *nyavu* (person), \**kidu* > *kiru* (child), \**bogi* > *boi* (father).
+2. **\**f* hardened to *p***: \**nufa* > *nupa* (fire), \**fu* > *pu* (not).
+3. **Final *e* and *o* rose to *i* and *u***: \**sabe* > *savi* (eat), \**qolo* > *kolu* (name, word).
+
+Change 3 made "name, word" (*kolu*) sound the same as "we, many" (*kolu*). Speakers say it fits: a name belongs to the whole house.
+
+**Grammar.**
+- **Particles became suffixes.** The particles after the verb and the postpositions after the noun fused with their words, and change 1 then applied inside the new words. So the aspect particles have more than one shape: *savi* (eat), *save-lu* (ate), *save-i* (is eating, from \**sabe ge*), *save-vi* (will eat). The postposition \**te* became the ending *-ti*: *Hilu bolai-ti heli-vi* (2PL forest-LOC go-FUT) "you (all) will go into the forest".
+- **Counting.** Villagers who share fields and pay bride-wealth needed numbers. 45.2 built them from the old ones and the body: *mira tewa* "two one" (three), *mira mira* (four) and *doi* "hand" (five). *Hayou* (many) became a plural word after nouns.
+- **Order** is still subject, object, verb: *Duu mira nou dae-i* (man two pig hunt-ONGOING; from \**dage ge*) "the two men are hunting pig".
+
+**New words.** For gardens, from the highland Families 83 and 88: the old shared loan *kivu* (a taro-like tuber, from \**qibo*), now the main crop, and *kemaro* (garden fence). Native: *noki ki nupa* "mother's fire", the household hearth, and *kasi-ti* "at the rested place", a garden left fallow after its owner's death.
+
+**Speech and use.**
+- **House by house.** Each household keeps its own list of rested words. A visitor asks at the door, *Kasi hi?* "What sleeps here?", and may hear different words in the next house.
+- **Waking feasts** are frequent, because so many words are rested only in one house. Neighbours bring the waking word as a gift, said aloud from a house where it never slept.
+
+**Words.**
+
+| Proto | 45.2 | Meaning |
+|---|---|---|
+| \**nyabo* | *nyavu* | person |
+| \**dugo* | *duu* | man |
+| \**bogi* | *boi* | father (safe) |
+| \**noqe* | *noki* | mother (safe) |
+| \**kidu* | *kiru* | child (safe) |
+| \**wodi* | *wori* | spouse |
+| \**qolo* | *kolu* | name; word |
+| \**yaboqe* | *yavoki* | ghost |
+| \**nyede* | *nyeri* | eye |
+| \**dogi* | *doi* | hand; five |
+| \**bodo* | *boru* | heart |
+| \**hufe* | *hupi* | breath |
+| \**sodi* | *sori* | tree |
+| \**bolagi* | *bolai* | forest |
+| \**qobira* | *kovira* | fish |
+| \**nogu* | *nou* | wild pig |
+| \**dela* | *dela* | water |
+| \**nufa* | *nupa* | fire |
+| \**doye* | *doyi* | sun |
+| \**gogowo* | *goowu* | thunder |
+| \**sabe* | *savi* | eat |
+| \**dage* | *dai* | hunt |
+| \**mibu* | *mivu* | the dead; to die |
+| \**qasi* | *kasi* | rest, put aside; the rested one |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 45.3 | about 270,000 | 5°S 143°E | cold, very wet hill forest up to 1,500 m; farming and foraging | Hill group, sister of 45.2. Broke the CV rule: unstressed vowels dropped, so \**nyabo* became *nyab*, and clusters appeared. Took many hill words from Families 83 and 88. |
+| 45.4 | about 230,000 | 7°S 145°E | coastal rainforest; foragers and fishers | Lowland group, sister of 45.1. Never wakes a rested word, so its loss is the fastest in the long run; its words for the sea, reef fish and canoes all come from its neighbours. |

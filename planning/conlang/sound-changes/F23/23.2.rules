@@ -1,0 +1,14 @@
+# Branch 23.2 (southern lineage, cold steppe)
+# 1. final short vowels after a heavy syllable fell together as e
+FV = i u o
+C = b d g m n r l w y h s
+{FV} -> e / {C}_#
+# 2. long-vowel chain shift (like the English Great Vowel Shift)
+uu -> au
+ii -> ai
+oo -> uu
+ee -> ii
+# 3. breathy stops became voiced fricatives
+bh -> v
+dh -> ð
+gh -> ɣ

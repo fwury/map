@@ -287,3 +287,193 @@ The vocabulary is that of hill-country foragers and gardeners in warm, wet fores
 - **Branch 48.1** (about 1.5 million speakers, around 14°S 78°E, half farmers, near the coast) made harmony spread both ways, so a nasal root now nasalizes its prefixes too. In its towns, where some [[lomep]] live among the speakers, a sleeper whose dream was eaten has nothing to tell at the hearth, and a fixed phrase, "I dreamed, but it was eaten", became a fifth evidential.
 - **Branch 48.2** (about 1.1 million, around 14°S 80°E, forest foragers and dry-forest farmers) stopped harmony at the edge of each morpheme, so suffixes no longer change after a nasal root. It took words for grain and fields from [[langfam-392s-0811e|Family 6]], whose farmers reached its edges.
 - **Branch 48.3** (about 670,000, in the cool, wet highlands around 12°S 79°E, up to about 1,800 m, all foragers) is the most conservative. It split the dream evidential in two: dreams that come by themselves, and dreams sought by fasting, which rank higher.
+
+## The branches
+
+Family 48 is 9,000 years old or more, and its three branches have each lived for thousands of years among other small families, borrowing from all of them. They are about as far apart as the branches of Afroasiatic: across a hundred-word list, any two share about one word in five as regular cognates, and much of the rest is borrowed from different neighbours. What shows the relationship best is grammar that resists borrowing: the person prefixes, the evidential suffixes with the dream evidential among them, and nasal harmony, which every branch keeps in some form, though each has changed how far it spreads.
+
+**Subgrouping.**
+
+```
+Proto-48 (9,000 years ago or more, 13°S 79°E)
+├── 48.3 (about 6,000 years ago), the cool highlands: the most conservative
+└── Lowland (about 6,500 years ago): *x > h
+    ├── 48.1 (about 4,500 years ago), toward the coast
+    └── 48.2 (about 4,500 years ago), toward the farmers of Family 6
+```
+
+The forests east of 48.2, around 84°E, were once Family 48 country too. Their speakers shifted to the language of the farmers of [[langfam-392s-0811e|Family 6]], and gave branch 6.3 its nasal harmony and its respect for dreams; no branch of Family 48 survives there.
+
+### Comparing the branches
+
+All forms below come from regular sound changes (see the rules in `planning/conlang/sound-changes/F48/`). Nasal harmony is not shown: these are words on their own. A dagger (†) marks a word that is inherited but no longer the everyday word for that meaning.
+
+| Meaning | Proto | 48.1 | 48.2 |
+|---|---|---|---|
+| I | \**ãʔã* | *ãã* | *ãʔã* |
+| two | \**pady* | *pad* | *fre* |
+| three | \**xira* | *hir* | *hra* |
+| four | \**kʷebe* | *peb* | *kʷwe* |
+| seen (evidential) | \**-di* | *-di*, *-d* at the end of a word | *-di*, *-ri* after a vowel |
+| told (evidential) | \**-ša* | *-sa* | *-ša* |
+| person | \**haxu* | *hah* | *hahu* |
+| man | \**tuci* | *tuc* | *tuci* |
+| woman | \**xuwe* | *huw* | *hwe* |
+| longhouse of a mother's line | \**xabe* | *hab* | *hwe* † |
+| nose | \**ĩʔĩ* | *ĩĩ* | *ĩʔĩ* |
+| hand; five | \**pũ* | *pũ* | *fũ* |
+| bone | \**kʷira* | *pir* † | *kʷra* |
+| heart | \**mũnũ* | *mũnũ* | *mũnũ* |
+| breath; soul | \**hãsĩ* | *hãsĩ* | *hãšĩ* |
+| tree | \**jabi* | *jab* | *jawi* |
+| honey | \**ʔũ* | *ũ* | *ʔũ* |
+| water | \**sawe* | *saw* | *swe* |
+| rain | \**kʷiri* | *pir* † | *kʷri* |
+| stone | \**kʷeta* | *pet* | *kʷeta* |
+| fire | \**sipe* | *sip* | *šife* |
+| sun | \**hadi* | *had* | *hri* |
+| night | \**ŋũsẽ* | *ŋũsẽ* | *ŋũsẽ* |
+| fish | \**kʷifa* | *pif* | *kʷifa* |
+| dream; to dream | \**mãxĩ* | *mãhĩ* | *mãhĩ* |
+| spirit | \**kexu* | *keh* | *kehu* |
+| go | \**sady-* | *sadu-* | *sre-* |
+| come | \**xedu-* | *hedu-* | *hru-* |
+| see | \**cida-* | *cida-* | *cra-* |
+
+† Replaced in everyday speech: in 48.1, bone, skin and rain all became *pir*; skin kept it, bone is now *kaku* (from Family 68) and rain *tolo* (from Family 55). In 48.2, longhouse and woman both became *hwe*; the longhouse is now *ʔãnẽ hwe*, "mother's house".
+
+The main regular correspondences:
+
+| Proto | 48.1 | 48.2 |
+|---|---|---|
+| \**x* | *h* | *h* |
+| \**ʔ* | lost | *ʔ* |
+| \**kʷ, gʷ* | *p, b* | *kʷ, gʷ* |
+| \**p* | *p* | *f* |
+| \**š* | *s* | *š* |
+| \**t, s* before *i* | *t, s* | *c, š* |
+| \**b, d* between vowels | *b, d* | *w, r* |
+| \**y* (/ɨ/) | *u* | *e* |
+| final oral vowel | lost | kept |
+| first vowel before *r, w* | kept | lost (*kʷira* > *kʷra*) |
+
+### Branch 48.1
+
+*About 1.5 million speakers · centred around 14°S 78°E, in 48.1.1 inland and 48.1.2 toward the coast · dry forest and rainforest, with some savanna · Proto-48.1 spoken about 4,500 years ago · half farmers of tubers and palms, half foragers; some live in towns*
+
+48.1 went down toward the coast, where it became the most farmed and most urban branch. It moved its stress to the front of the word, wore away the ends of words, and let nasal harmony run backward as well as forward. In its towns live some of the [[lomep]], and the dream evidential had to make room for them.
+
+**Sound changes.**
+- L1 (shared Lowland). \**x* weakened to *h*: \**haxu* > *hahu*, \**mãxĩ* > *mãhĩ*.
+1. **The glottal stop was lost**: \**ʔũ* > *ũ* (honey), \**ĩʔĩ* > *ĩĩ* (nose), \**ãʔã* > *ãã* (I).
+2. **Labio-velars became labials**: \**kʷ, gʷ, ŋʷ* > *p, b, m*: \**kʷifa* > *pifa* (fish), \**kʷebe* > *pebe* (four).
+3. **\**š* merged with *s***: \**-ša* > *-sa* (told).
+4. **The central vowel merged with *u***: \**dyxa* > *duha* (dark), \**pady* > *padu* (two).
+5. **Stress moved to the first syllable, and a final oral vowel after a consonant was lost**: \**haxu* > *hah* (person), \**tuci* > *tuc* (man), \**kʷifa* > *pif* (fish). Final nasal vowels stayed: \**mũnũ* > *mũnũ* (heart), \**ŋũsẽ* > *ŋũsẽ* (night).
+
+Change 5 gave 48.1 closed syllables, which the proto never allowed, and it merged \**kʷira* (bone), \**pire* (skin) and \**kʷiri* (rain) as *pir*.
+
+**Grammar.**
+- **Harmony runs both ways.** A nasal morpheme now nasalizes everything in the word, before it as well as after. The proto said \**Ša-ʔũ-ŋʷãnẽ-nã-nĩ* "you gathered honey (I saw it)", with an oral prefix; 48.1 says *Sã-ũ-mãnẽ-nã-nĩ*, nasal from end to end. A dreamed clause is nasal throughout: *Hĩ-hẽnũ-nã-mã ãcã* (1SG.OBJ-come-PFV-DREAM grandmother) "grandmother came to me (I dreamed it)".
+- **Endings wore down.** The seen evidential lost its vowel at the end of a word: *Pahe-ra-d tuc pif* "the man took the fish (I saw it)". The dream and told endings, *-mã* and *-sa*, did not, since nasal vowels stay and *-sa* follows a vowel.
+- **A fifth evidential.** Where the Lōmep live, a sleeper may wake with a dream eaten. The phrase "dream eaten" fused into an ending, *-mã-ŋãẽ* (from \**mãxĩ* + \**gaʔe* "eat", nasalized by harmony): *Hĩ-hẽnũ-nã-mã-ŋãẽ ãcã* "grandmother came to me, I dreamed, but the dream was eaten". It ranks below the told evidential: something was there, but nobody can say what.
+
+**New words.** From Family 68: *kaku* (bone). From Family 55: *tolo* (rain). For the Lōmep: *mãhĩ-ŋãẽ* "dream-eater", nasal throughout. For the coast, inherited *pãhẽ* (sea) and the old loan *šigʷe* (spotted forest cat), now *sib*.
+
+**Speech and use.**
+- **The morning telling in towns.** In a house where a Lōmep has sat, the eldest woman's question "Did the night give you anything?" is often answered with the fifth evidential, and nobody is blamed for it.
+- **Lōmep charms.** A charm over the bed is a promise that the dream was eaten, not hidden. A person who claims an eaten dream to avoid telling one is treated as a liar with the dream evidential.
+
+**Words.**
+
+| Proto | 48.1 | Meaning |
+|---|---|---|
+| \**haxu* | *hah* | person |
+| \**tuci* | *tuc* | man |
+| \**xuwe* | *huw* | woman |
+| \**mãʔĩ* | *mãĩ* | spouse |
+| \**xabe* | *hab* | longhouse of a mother's line |
+| \**pifa* | *pif* | head |
+| \**ʔesi* | *es* | eye |
+| \**ĩʔĩ* | *ĩĩ* | nose |
+| \**tyga* | *tug* | foot |
+| \**mũnũ* | *mũnũ* | heart |
+| \**hãsĩ* | *hãsĩ* | breath; soul |
+| \**jabi* | *jab* | tree |
+| \**duxa* | *duh* | bitter tuber |
+| \**ʔũ* | *ũ* | honey |
+| \**sawe* | *saw* | water |
+| \**tiwa* | *tiw* | river |
+| \**hadi* | *had* | sun |
+| \**ŋũsẽ* | *ŋũsẽ* | night |
+| \**kʷifa* | *pif* | fish |
+| \**ʔĩxã* | *ĩhã* | hammock; sleep |
+| \**mãxĩ* | *mãhĩ* | dream; to dream |
+| \**kexu* | *keh* | spirit |
+| \**dyxa* | *duh* | dark |
+| \**sady-* | *sadu-* | go |
+| \**deta-* | *deta-* | give |
+
+### Branch 48.2
+
+*About 1.1 million speakers · centred around 14°S 80°E: foragers in the rainforest of 48.2.1, farmers in the dry forest of 48.2.2 · Proto-48.2 spoken about 4,500 years ago · forest foragers and dry-forest farmers*
+
+48.2 is the eastern branch, on the edge of the land that the farmers of [[langfam-392s-0811e|Family 6]] took. Half of its speakers farm, with crops and words from them. It kept the glottal stop and the labio-velars that 48.1 lost, but squeezed its first syllables into clusters, and it stopped harmony at the edge of each morpheme.
+
+**Sound changes.**
+- L1 (shared Lowland). \**x* weakened to *h*.
+1. **The central vowel merged with *e***: \**dyxa* > *deha* (dark), \**pady* > *pade* (two).
+2. **Palatalization.** *t* and *s* became *c* and *š* before *i*: \**tiwa* > *ciwa* (river; later *cwa*), \**ʔesi* > *ʔeši* (eye).
+3. **\**p* weakened to *f***: \**pũ* > *fũ* (hand, five), \**pifa* > *fifa* (head). Branch 6.3 of Family 6, next door, made the same change; it is an areal feature.
+4. **\**b* and \**d* weakened between vowels** to *w* and *r*: \**jabi* > *jawi* (tree), \**hadi* > *hari* (sun).
+5. **The first vowel was lost before *r* or *w***, in front of the stressed syllable, making clusters: \**kʷira* > *kʷra* (bone), \**sawe* > *swe* (water), *hari* > *hri* (sun), \**sady-* > *sare-* > *sre-* (go).
+
+Change 5 merged \**xuwe* (woman) and \**xabe* (longhouse) as *hwe*.
+
+**Grammar.**
+- **Harmony stops at the morpheme's edge.** A nasal root stays nasal, but its suffixes no longer change: the proto \**ʔũ-ŋʷãnẽ-nã-nĩ* "gathered honey (I saw it)" is 48.2 *ʔũ-gʷre-ra-ri*. Each ending now has one shape, as the endings of Family 6 do, and bilingual farmers seem to have led the change. The dream evidential *-mã* is still nasal, but nothing after it is.
+- **Crops became inalienable.** Fields and grain are held by a mother's line and cannot be given away, so they now take the possessor prefix directly, like body parts and kin: *ã-bẽnã* "my grain", not *ã-ha-bẽnã*. Other things still take the linker.
+- **Dreams decide the sowing.** The prophetic use of the dream evidential grew: the sowing day is fixed by a dream told at the hearth, in the future with *-mã*: *Kʷri-se-mã* "it will rain (I dreamed it)".
+- *Hi-hru-ra-mã ãcã* "grandmother came to me (I dreamed it)"; *Fahe-ra-ri tuci kʷifa* "the man took the fish (I saw it)".
+
+**New words.** From branch 6.3 of Family 6: *bẽnã* (grain, 6.3 *bę́ną̀*), *tẽnĩ* (a clay pot, *tę́nį̀*) and *kʷasi* (reap, *kpásì*, its *kp* heard as *kʷ*). The borrowing went both ways: 6.3 took *ų́* (honey), *į́hą̀* (hammock) and *mą́hį̀* (a dream that foretells) from forms like 48.2 *ʔũ*, *ʔĩhã* and *mãhĩ*. Native: *ʔãnẽ hwe* "mother's house", the longhouse.
+
+**Speech and use.**
+- **The morning telling** continues as in the proto, but in the farming villages it ends with the eldest woman naming the day's work, as the dreams have shown it.
+- **False dreams** are punished more harshly than in the forest: a farmer who invents a dream of rain to hurry the sowing may lose the dream evidential at the hearth for a year.
+
+**Words.**
+
+| Proto | 48.2 | Meaning |
+|---|---|---|
+| \**haxu* | *hahu* | person |
+| \**tuci* | *tuci* | man |
+| \**xuwe* | *hwe* | woman |
+| \**mãʔĩ* | *mãʔĩ* | spouse |
+| \**pifa* | *fifa* | head |
+| \**ʔesi* | *ʔeši* | eye |
+| \**ĩʔĩ* | *ĩʔĩ* | nose |
+| \**pũ* | *fũ* | hand; five |
+| \**tyga* | *tega* | foot |
+| \**kʷira* | *kʷra* | bone |
+| \**hãsĩ* | *hãšĩ* | breath; soul |
+| \**jabi* | *jawi* | tree |
+| \**ʔũ* | *ʔũ* | honey |
+| \**sawe* | *swe* | water |
+| \**tiwa* | *cwa* | river |
+| \**kʷiri* | *kʷri* | rain |
+| \**bure* | *bre* | hill |
+| \**hadi* | *hri* | sun |
+| \**budi* | *bri* | forest pig |
+| \**ʔĩxã* | *ʔĩhã* | hammock; sleep |
+| \**mãxĩ* | *mãhĩ* | dream; to dream |
+| \**dyxa* | *deha* | dark |
+| \**xedu-* | *hru-* | come |
+| \**cida-* | *cra-* | see |
+| \**ruwa-* | *ruwa-* | plant |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 48.3 | about 670,000 | 12°S 79°E | cool, wet highland rainforest up to about 1,800 m; all foragers | The most conservative branch: keeps *x*, the glottal stop and harmony exactly as in the proto. It split the dream evidential in two, for dreams that come by themselves and dreams sought by fasting, which rank higher. |

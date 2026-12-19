@@ -1,0 +1,19 @@
+# Branch 48.1 (lowland, near the coast)
+# L1 (shared Lowland change). x weakened to h
+x -> h
+# 1. the glottal stop was lost
+ʔ -> 0
+# 2. labio-velars became labials
+kʷ -> p
+gʷ -> b
+ŋʷ -> m
+# 3. š merged with s
+š -> s
+# 4. the central vowel y merged with u
+y -> u
+ỹ -> ũ
+# 5. stress moved to the first syllable, and a final oral vowel after a consonant was lost
+#    in words of two or more syllables (final nasal vowels stayed)
+VO = a e i u
+VA = a e i u ã ẽ ĩ ũ
+({VA}[^#]*[^aeiuãẽĩũ#-]){VO}# => \1#

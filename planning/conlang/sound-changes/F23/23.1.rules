@@ -1,0 +1,28 @@
+# Branch 23.1 (homeland, northern core)
+# N1 (shared Northern change). the long trill rr merged with the tap r
+rr -> r
+V = a e i o u
+VL = à è ì ò ù
+VH = á é í ó ú
+BR = bh dh gh
+PL = b d g
+VN = hm hn
+NN = m n
+# 1. breathy stops give a low tone to the next vowel, then lose their breath
+{V} -> {VL} / {BR}_
+{BR} -> {PL}
+# 2. voiceless nasals give a high tone, then become plain
+{V} -> {VH} / {VN}_
+{VN} -> {NN}
+# 3. the labio-velar lost its stop
+gw -> w
+# 4. long e and o broke into diphthongs (tone stays on the first part)
+ee -> ie
+èe -> ìe
+ée -> íe
+oo -> uo
+òo -> ùo
+óo -> úo
+# 5. final d and g were lost after a long vowel or diphthong
+d -> 0 / _#
+g -> 0 / _#

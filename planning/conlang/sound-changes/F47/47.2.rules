@@ -1,0 +1,13 @@
+# Branch 47.2 (north-east, fog forest, foragers; the whistled form used most)
+# E1 (shared Eastern change). word-initial ŋ became n
+ŋ -> n / #_
+# 1. e merged with i, leaving three vowels
+e -> i
+é -> í
+è -> ì
+# NE1 (shared North-eastern change, also in 47.4). s weakened to h (merging with old h)
+s -> h
+# 2. labials merged with alveolars (no labial consonants left)
+p -> t
+f -> s
+m -> n

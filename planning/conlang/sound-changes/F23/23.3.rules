@@ -1,0 +1,27 @@
+# Branch 23.3 (west, edge of the mound country)
+# N1 (shared Northern change). the long trill rr merged with the tap r
+rr -> r
+V = a e i o u
+NL = aa ee ii oo uu
+NV = ã ẽ ĩ õ ũ
+NC = m n
+# 1. breathy stops merged with plain voiced stops
+bh -> b
+dh -> d
+gh -> g
+# 2. voiceless nasals merged with plain ones
+hm -> m
+hn -> n
+# 3. the labio-velar became a double stop gb
+gw -> gb
+# 4. d, g and n became palatal before e and i: j, j, ny
+FR = e i
+d -> j / _{FR}
+(?<!n)g(?=[ei]) => j
+n -> ny / _{FR}
+# 5. d and g between vowels weakened to r and w
+d -> r / {V}_{V}
+g -> w / {V}_{V}
+# 6. a final m or n after a long vowel fused with it into a long nasal vowel
+{NL} -> {NV} / _{NC}#
+{NC} -> 0 / {NV}_#
