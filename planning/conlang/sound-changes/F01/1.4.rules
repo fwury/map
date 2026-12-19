@@ -1,0 +1,33 @@
+# Proto-Family 1 -> Proto-1.4 (Bēsadō upland branch, c. 5,600 years ago)
+V = a i u
+C = p t k q kʷ gʷ b d g j č ts s š χ h ʕ m n ñ l r w y pf f
+- -> 0
+# 1. the old affricates simplify: ts > s, č > š
+ts -> s
+č -> š
+# 2. uvulars move back: q becomes a pharyngeal, x a uvular fricative, kʰ a uvular stop
+q -> ʕ
+x -> χ
+kʰ -> q
+# 3. the other aspirates become affricates
+pʰ -> pf
+tʰ -> ts
+# 4. soft consonants
+ť -> č
+ď -> j
+ň -> ñ
+ľ -> l
+ř -> r
+# 5. five vowels become three, and length is lost
+e -> i
+o -> u
+ē -> i
+ō -> u
+ā -> a
+ī -> i
+ū -> u
+# 6. stress moves to the last syllable; a short first vowel before a single consonant is lost
+#({C})({V})({C})({V}) => #\1\3\4
+# 7. an initial y before a consonant becomes i; w becomes u
+y -> i / #_{C}
+w -> u / #_{C}

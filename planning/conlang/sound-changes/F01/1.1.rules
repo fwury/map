@@ -1,0 +1,54 @@
+# Proto-Family 1 -> Proto-1.1 (central branch, c. 6,000 years ago)
+V = a e i o u ā ē ī ō ū
+VH = á é í ó ú ā́ ḗ ī́ ṓ ū́
+VL = à è ì ò ù ā̀ ḕ ī̀ ṑ ū̀
+Asp = pʰ tʰ kʰ
+Vd = b d ď g gʷ
+L = r l ř ľ
+- -> 0
+# 1. labiovelars become labials
+kʷ -> p
+gʷ -> b
+# 2. tonogenesis: aspirates raise, voiced stops (depressors) lower the next vowel
+{V} -> {VH} / {Asp}_
+{V} -> {VH} / {Asp}{L}_
+{V} -> {VL} / {Vd}_
+{V} -> {VL} / {Vd}{L}_
+pʰ -> p
+tʰ -> t
+kʰ -> k
+# 3. final consonants lost in words of more than one syllable (the case endings go)
+VA = a e i o u á é í ó ú à è ì ò ù ā ē ī ō ū ā́ ḗ ī́ ṓ ū́ ā̀ ḕ ī̀ ṑ ū̀
+C = p t k q kʷ b d g ď ť č ts s š x h m n ň l r ľ ř y w
+({VA}{C}*{VA}{C}*)({C})# => \1#
+({VA}{C}*{VA})({C})# => \1#
+# 4. final obstruent lost after a sonorant
+Obs = p t k b d g s š ts č ť ď x
+Son = l r m n ň ľ ř
+{Obs} -> 0 / {Son}_#
+# 5. long mid vowels break, other long vowels shorten
+ḗ -> íe
+ḕ -> ìe
+ē -> ie
+ṓ -> úo
+ṑ -> ùo
+ō -> uo
+ā́ -> á
+ā̀ -> à
+ā -> a
+ī́ -> í
+ī̀ -> ì
+ī -> i
+ū́ -> ú
+ū̀ -> ù
+ū -> u
+# 6. uvular stop to glottal stop; h lost; x weakens to h
+q -> ʔ
+h -> 0
+x -> h
+# 7. soft consonants
+ť -> č
+ď -> ǰ
+ň -> ñ
+ľ -> y
+ř -> r

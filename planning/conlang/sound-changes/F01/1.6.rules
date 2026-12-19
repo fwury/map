@@ -1,0 +1,30 @@
+# Proto-Family 1 -> Proto-1.6 (homeland coast branch, c. 4,600 years ago)
+Pl = p t k q kʷ ts č ť
+Ej = pʼ tʼ kʼ qʼ kʷʼ tsʼ čʼ ťʼ
+Back = a o u
+Um = æ ø y
+C = p t k q kʷ b d g gʷ ď ť č ts s š x h m n ň l r ľ ř w y pʼ tʼ kʼ qʼ kʷʼ tsʼ čʼ ťʼ
+- -> 0
+# 1. plain stops and affricates become ejectives (Berkapkhē contact);
+#    the aspirates are set aside first (as P T K) so they are not caught
+pʰ -> P
+tʰ -> T
+kʰ -> K
+{Pl} -> {Ej}
+# 2. aspirates become plain
+P -> p
+T -> t
+K -> k
+# 3. umlaut: a short back vowel is fronted when the next syllable has i
+{Back} -> {Um} / _{C}i
+{Back} -> {Um} / _{C}{C}i
+{Back} -> {Um} / _{C}ī
+ā -> ǣ / _{C}i
+ō -> ǿ / _{C}i
+ū -> ȳ / _{C}i
+# 4. final short -i is lost (in words of two syllables or more)
+([aeiouæøyāēīōūǣǿȳ][^#]*?{C})i# => \1#
+# 5. w becomes v
+w -> v
+# 6. long ā is rounded to ō (merging with old ō)
+ā -> ō

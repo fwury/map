@@ -636,7 +636,7 @@ Two sets of words fell together: \**trem-* "know" and \**tem* "boundary" are bot
 | \**Ɠombo su ʄumbu ʄosenaɠi.* | man the.LIVING granary burn-CAUS-PFV.WIT | The man burned the granary (I saw it). |
 | \**Wileɠe ʄumbu ʄosenaɓoto.* | ghost-ERG granary burn-CAUS-PFV-INFER | A ghost burned the granary (judging by the traces). |
 
-**New words.** Most tropical words came from the neighbouring Family 1 speakers: *luɓi* yam, *pomba* oil palm and *ndanga* the rainy season. The old *lewe* "oil" now means palm oil. Others were built from old roots: *soko-ulu* "forest-water", the rainforest; *ɗumbu-lara* "coming sun", the dry season; *ngwene-oho* "ox-house", a cattle camp. The proto vine and oil tree did not grow, and *ngeme* (vine) came to mean any climbing plant.
+**New words.** Most tropical words came from the neighbouring Family 1 speakers: *lumbi* yam, *pomba* oil palm and *ndanga* the rainy season. The old *lewe* "oil" now means palm oil. Others were built from old roots: *soko-ulu* "forest-water", the rainforest; *ɗumbu-lara* "coming sun", the dry season; *ngwene-oho* "ox-house", a cattle camp. The proto vine and oil tree did not grow, and *ngeme* (vine) came to mean any climbing plant.
 
 **Speech and use.**
 - **Kin for strangers.** Choosing the right kin term for a stranger is the first act of any meeting; a wrong side (father's for mother's) is a mild insult, a wrong generation a serious one.

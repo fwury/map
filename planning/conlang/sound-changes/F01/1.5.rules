@@ -1,0 +1,55 @@
+# Proto-Family 1 -> Proto-1.5 (tundra branch, c. 5,200 years ago)
+V = a e i o u ā ē ī ō ū ä ö ü
+Bk = a o u ā ō ū
+Fv = e i ä ö ü
+Fr = ä ö ü ǟ ȫ ǖ
+Soft = ť ď č š ň ľ ř y
+C = p t k q kʷ b d g ď ť č ts s š x h m n ň l r ľ ř w y pʰ tʰ kʰ v
+- -> 0
+# 1. soft consonants front the vowels beside them, then lose their softness
+{Bk} -> {Fr} / {Soft}_
+{Bk} -> {Fr} / _{Soft}
+ť -> t
+ď -> d
+š -> s
+ň -> n
+ľ -> l
+ř -> r
+# 2. front harmony: a front vowel in the first syllable spreads to the rest of the word
+([äöüǟȫǖ][^#]*?)a => \1ä
+([äöüǟȫǖ][^#]*?)o => \1ö
+([äöüǟȫǖ][^#]*?)u => \1ü
+([äöüǟȫǖ][^#]*?)a => \1ä
+([äöüǟȫǖ][^#]*?)o => \1ö
+([äöüǟȫǖ][^#]*?)u => \1ü
+# 3. no clusters at the start of a word: the first consonant is lost
+#({C})([rlw]) => #\2
+#s([ptk]) => #\1
+# 4. aspirates after a vowel become preaspirated; elsewhere plain
+pʰ -> hp / {V}_
+tʰ -> ht / {V}_
+kʰ -> hk / {V}_
+pʰ -> p
+tʰ -> t
+kʰ -> k
+# 5. a single consonant after a short first vowel is doubled (heavy first syllables)
+#({C}*)([aeiouäöü])(p|t|k|q|s|l|r|m|n|x)([aeiouāēīōūäöüǟȫǖ]) => #\1\2\3\3\4
+# 6. long vowels are written double
+ā -> aa
+ē -> ee
+ī -> ii
+ō -> oo
+ū -> uu
+ǟ -> ää
+ȫ -> öö
+ǖ -> üü
+# 7. h is lost, x becomes h; labiovelars become kv and v
+h -> 0 / #_
+x -> h
+kʷ -> kv
+gʷ -> v
+# 8. a word may not end in two consonants: a final cluster takes -e (-ä in front words)
+([äöü][^#]*?[^aeiouäöü#])([^aeiouäöü#])# => \1\2ä#
+([^aeiouäöü#])([^aeiouäöü#])# => \1\2e#
+# 9. k becomes č before front vowels (a new softening)
+k -> č / _{Fv}

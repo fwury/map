@@ -334,6 +334,547 @@ Nouns are cited in their usual gender; the gender vowel can be changed as descri
 ### In the daughters
 
 - **Branch 1.1** (about 246 million speakers, around 22°N 23°E) moved into the tropics. Its aspirated stops became high tones and its voiced stops low tones, giving it register tones. Around a Pumiin relic it also developed a drummed form of speech, carried by tone and rhythm alone, which its neighbours the island seafarers adopted.
-- **The homeland branches** in the northwest kept the fullest case system and the clearest genders. They took ejectives from the Berkapkhē and a layer of Retachiw loans during the empire.
+- **The homeland branches** in the northwest (chiefly 1.6, with the small 1.34) kept the fullest case system and the clearest genders. They took ejectives from the Berkapkhē and a layer of Retachiw loans during the empire.
 - **Branch 1.5**, tundra herders around 61°N 80°E, kept the old ergative system intact and added a large vocabulary for herds and snow.
-- **Branches 1.2 and 1.4**, across the sea on the eastern coast of Bēsadō, lost the ergative and became nominative under contact with their neighbours.
+- **Branches 1.2 and 1.4**, across the sea on the eastern coast of Bēsadō, lost the ergative and became nominative under contact with their neighbours, each in its own way: 1.2 turned the ergative ending into a marked nominative, and 1.4 replaced the case endings with subject prefixes on the verb.
+
+## The branches
+
+Family 1 is about 8,600 years old, older than Indo-European is thought to be on Earth and about as old as some estimates for Afroasiatic. Its branches have drifted about as far apart as Semitic, Berber, Cushitic and Chadic. Some are tonal and some are not. One keeps seven cases; one has none. They put the verb last, second, in the middle or first. Some kept the ergative, and others rebuilt the subject in two different ways. At first sight a sentence of Branch 1.1 and a sentence of Branch 1.6 have nothing in common. The family shows itself in regular sound correspondences, in the pronouns (\**ma*, \**ki*, \**mēli*, \**maki* survive almost everywhere), and in shared irregularities: the softened perfective stem, the plural dative that looks like the absolutive, and the four gender vowels, which every branch keeps somewhere, even as fossils.
+
+Branch protos are themselves old (4,600 to 6,200 years), so they still share between half and two-thirds of a basic word list. Modern languages from distant branches share only about a fifth to a third.
+
+**Subgrouping.** The first split was between those who stayed in the temperate north and those who went south into the tropics, across the central sea and on to Bēsadō. The northern grouping is the weaker one: it rests mostly on things it kept, such as the uvular \**q* and the labiovelars, and some scholars treat its three groups as separate branches of the family. The southern groups are better founded:
+- **Central** branches share a prosody conditioned by the old voiced stops: in 1.1 these became low tones, and in 1.3 they made the following vowel "heavy".
+- **Western** (Bēsadō) branches share the loss of the aspirates as stops. They became affricates in Proto-Western (\**pʰ* > \**pf*). Branch 1.4 kept these; 1.2 went on to plain fricatives.
+
+Dates are approximate, in years before the present.
+
+```
+Proto-1 (8,600; 46°N 23°E)
+├── Northern (split c. 7,800)
+│   ├── Homeland group (c. 5,000): 1.6, 1.34
+│   ├── Tundra group (c. 6,000): 1.5, 1.23, 1.41, 1.17, 1.35
+│   └── Eastern inland group (c. 6,500): 1.8, 1.9, 1.11, 1.12, 1.14, 1.30, †1.43
+└── Southern (split c. 7,800)
+    ├── Central (c. 7,000)
+    │   ├── 1.1 (c. 6,000)
+    │   ├── 1.3 (c. 6,200), with 1.27
+    │   ├── Gulf coast: 1.7, 1.19, 1.21, 1.22, 1.42
+    │   ├── West coast: 1.24, 1.29, 1.33
+    │   └── Far east coast: 1.25, 1.38, 1.31
+    └── Western, across the sea (c. 6,800)
+        ├── Coast (c. 6,000): 1.2 (c. 5,600), 1.10, 1.28, 1.32, 1.13, 1.36
+        ├── Upland (c. 6,000): 1.4 (c. 5,400), 1.16, 1.26, 1.40, 1.18, 1.20
+        └── Far north: 1.15, 1.37, 1.39
+```
+
+The branch forms below are reconstructed for each branch's proto-language, so they carry asterisks in the running text. They were derived by applying each branch's ordered sound changes to the family's proto-vocabulary (files in `planning/conlang/sound-changes/F01/`).
+
+### Comparing the branches
+
+A dagger (†) marks a word the branch replaced; the source is given below the table.
+
+| Meaning | Proto-1 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 |
+|---|---|---|---|---|---|---|---|
+| person | \**yūla* | *yula* | *youla* | *yʊla* | *ila* | *yüülä* | *yūla* |
+| man | \**kʰadra* | *kádrà* | *xaðra* | *kətlə* | *qadra* | *kadra* | *kadra* |
+| woman | \**yuta* | *wena* † | *yuta* | *yʊta* | *ita* | *yüttä* | *yutʼa* |
+| father | \**tʰata* | *táta* | *θata* | *tata* | *tsta* | *tatta* | *tatʼa* |
+| head | \**kʰep* | *kép* | *tolle* † | *kɛp* | *χamq* † | *čep* | *kepʼ* |
+| eye | \**sīn* | *sin* | *sein* | *sɪn* | *nil* † | *siin* | *sīn* |
+| hand | \**mak* | *mak* | *mak* | *mak* | *χums* † | *mak* | *makʼ* |
+| heart | \**kʷir* | *pir* | *kwir* | *kpɪl* | *kʷir* | *kvir* | *kʷʼir* |
+| blood | \**wor* | *pirpas* † | *wor* | *wɔl* | *wur* | *wor* | *vor* |
+| bone | \**xast* | *púr* † | *hast* | *hast* | *χast* | *haste* | *xastʼ* |
+| water | \**kʷas* | *pas* | *kwas* | *kpas* | *kʷas* | *kvas* | *kʷʼas* |
+| fire | \**xera* | *hera* | *hera* | *hɛla* | *χra* | *herra* | *xera* |
+| sun | \**ēro* | *iero* | *īre* | *ɲɔsɪn* † | *wuχar* † | *eero* | *ēro* |
+| sky | \**ňōw* | *ñuow* | *nūw* | *pɛɛtɪ* † | *ñuw* | *nööw* | *ňōv* |
+| mountain | \**gʷar* | *bàr* | *pela* † | *sɔɔk* † | *tlaqʷ* † | *var* | *tlʼux* † |
+| tree | \**pʰelt* | *pél* | *felt* | *pɛɛt* | *pfilt* | *tsit* † | *peltʼ* |
+| night | \**xoč* | *lietna* † | *wene* † | *hɔc* | *χuš* | *höč* | *xočʼ* |
+| house | \**kʰatʰ* | *kát* | *urre* † | *sal* † | *qats* | *oy* † | *kat* |
+| dog | \**xalpa* | *halpa* | *sax* † | *haapa* | *gʷiz* † | *halpa* | *xivt* † |
+| grain | \**kʰaš* | *káš* | *xaš* | *kas* | *qaš* | *čäs* | *kaš* |
+| see | \**lōt-* | *luot* | *lūt* | *lɔt* | *lut* | *loot* | *lōtʼ* |
+| die | \**nuld-* | *tór* † | *lak-* † | *naɔl* † | *gut-* † | *nulde* | *nuld* |
+| three | \**tʰal* | *tál* | *θal* | *tal* | *tsal* | *tal* | *tal* |
+| name | \**ťeli* | *čeli* | *čele* | *cɛlɪ* | *čli* | *telli* | *ťʼel* |
+
+Replacements:
+- **1.1:** *wena* "woman" is the old word for spouse; *pirpas* "blood" is "heart-water"; *lietna* "night" is "not-day"; *tór* "die" is "go"; *púr* "bone" is the old forebear root (see *Branch 1.1*).
+- **1.2:** all from [[langfam-468s-0306w|Family 20]]: *tolle* (\**tolli*), *pela* "mountain" (\**pæla* "slope"), *wene* (\**hwæny*), *urre* (\**yrro*), *sax* (\**ssæx*), *lak-* (\**hlæk-*).
+- **1.3:** *ɲɔsɪn* "sun" is "sky-eye"; *pɛɛtɪ* "sky" is "tree-shade", the canopy; *sɔɔk* is the old word for hill; *sal* "hut" is the old willow, now any bent sapling; *naɔl* "die" is "not be". The old mountain word *kpəl* now names the giants.
+- **1.4:** from [[langfam-036s-0454w|Family 37]]: *χamq* (\**ʁəmq*), *nil* (\**nəɬ*), *χums* (\**ʁʷəmc*), *tlaqʷ* (\**ƛ'aq'ʷ*), *gʷiz* (\**gʷəz*); from the Hirkhē ([[langfam-022s-0566w|Family 16]]): *wuχar* (\**voxar*), *gut-* (\**ghot-*). The old words for head, eye and hand became prepositions.
+- **1.5:** *oy* "tent, household" and *tsit* "pine" from [[langfam-428n-0576e|Family 7]] (\**oj*, \**tz'it*). The old tree word *pelte* now means driftwood.
+- **1.6:** *tlʼux* "mountain" and *xivt* "dog" from the Berkapkhē of branch 11.2 (\**tł'ux̱*, \**x̱iwt*).
+
+**Regular sound correspondences.** The most useful are these. In 1.1 "H" and "L" mean a high or low tone on the next vowel. In 1.3 "+heavy" means the next vowel, and then the whole word, becomes heavy.
+
+| Proto-1 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 |
+|---|---|---|---|---|---|---|
+| \**p, t, k* | p, t, k | p, t, k | p, t, k | p, t, k | p, t, k (doubled after a short first vowel) | pʼ, tʼ, kʼ |
+| \**pʰ, tʰ, kʰ* | p, t, k + H | f, θ, x | p, t, k | pf, ts, q | p, t, k; hp, ht, hk after a vowel | p, t, k |
+| \**b, d, g* | b, d, g + L | v, ð, ɣ | p, t, k + heavy | b, d, g | b, d, g | b, d, g |
+| \**kʷ, gʷ* | p, b + L | kw, w | kp, kp + heavy | kʷ, gʷ | kv, v | kʷʼ, gʷ |
+| \**q* | ʔ | k | k | ʕ | q | qʼ |
+| \**x* | h | h | h | χ | h | x |
+| \**ť, ď* | č, ǰ | č, ž | c, c + heavy | č, j | t, d + front vowels | ťʼ, ď |
+| \**ē, ō* | ie, uo | ī, ū | ɛ, ɔ (e, o if heavy) | i, u | ee, oo | ē, ō |
+| \**ā* | a | ā | a | a | aa | ō |
+| \**ī, ū* | i, u | ei, ou | ɪ, ʊ (i, u if heavy) | i, u | ii, uu | ī, ū |
+| final \**-i, -o* | -i, -o | both -e | -ɪ, -ɔ | -i, -u | -i, -o | lost with umlaut, -o |
+
+### Branch 1.1
+
+*About 246 million speakers today; centred around 22°N 23°E, from the central sea to the equatorial forests of Ēkudō; tropical rainforest, dry forest and savanna. Proto-1.1 was spoken about 6,000 years ago around the Pumiin hills, near 22°N 20°E. Rain-fed farmers, with a niche fringe of forest and coast peoples.*
+
+Branch 1.1 is the family's giant, with three speakers in every four. It is the branch the neighbours know: the island seafarers took their tones and drummed register from it (see [[langfam-070n-0098w|Family 34]]).
+
+**Sound changes.**
+1. \**kʷ* and \**gʷ* became plain labials *p* and *b*: \**kʷir* > \**pir* (heart), \**gʷar* > \**bàr* (mountain).
+2. **Tonogenesis.** An aspirated stop raised the pitch of the vowel after it, even across *r* or *l*; a voiced stop lowered it. The aspirates then lost their breath, leaving only the high tone: \**kʰaš* > \**káš* (grain), \**tʰata* > \**táta* (father). The voiced stops stayed voiced. Like the "depressor" consonants of some southern African languages, they still carry the low tone: \**dolq* > \**dòlʔ* (pot). Every syllable now has a high, a mid (unmarked) or a low tone.
+3. In words of more than one syllable, the final consonant was lost. This took away almost every case ending: \**kʰadrar* (man, ergative) fell together with \**kʰadra* as \**kádrà*.
+4. A final stop after *l, r, m, n* was lost: \**pʰelt* > \**pél* (tree), \**sartʰ* > \**sar* (village).
+5. Long \**ē* and \**ō* broke into *ie* and *uo*, and the other long vowels became short: \**ēro* > \**iero* (sun), \**lōt-* > \**luot-* (see).
+6. \**q* became a glottal stop *ʔ*; \**h* was lost; \**x* weakened to *h*: \**lāqo* > \**laʔo* (lake), \**hosi* > \**osi*, \**xera* > \**hera*.
+7. The soft consonants simplified: \**ť* > *č*, \**ď* > *ǰ*, \**ň* > *ñ*, \**ľ* > *y*, \**ř* > *r*.
+
+**Grammar.**
+- **Ergative by word order.** When the case endings went (change 3), the ergative and the absolutive looked alike. Speakers had long added the absolutive noun after the verb as an afterthought ("he broke it, the pot"), and this became the rule. The absolutive now follows the verb, whether it is the object of a transitive verb or the subject of an intransitive one, and the ergative agent stays in front. The result is an ergative pattern carried by word order alone, which is very rare on Earth.
+- **What survived.** Gender vowels survive, because they are vowels: *-a* living, *-i* shade, *-o* holy, none for things. The verb still ends in the gender vowel of the absolutive. Only the locative *-ti* survives of the cases. Pronouns are one syllable, so they kept their final *r*: \**ma* "I" against \**mar* "I (agent)".
+- **Aspect.** The verb keeps the softened perfective: \**luot* "see" against \**luoč* "see fully".
+
+| Proto-1.1 | Gloss | Translation |
+|---|---|---|
+| \**Kádrà krápu dòlʔ.* | man break-PST pot | The man broke the pot. |
+| \**Krápu dòlʔ.* | break-PST pot | The pot broke. |
+| \**Mar luočurno rudò.* | I.ERG see.PFV-PST-1SG.ERG-HOLY river.HOLY | I saw the river (the god). |
+
+**The dead in the thing gender.** In Proto-1.1 the dead left the shade gender for the thing gender: a dead grandparent is \**púr*, "bones", not \**púrti*. Its speakers believed the dead leave entirely, and that what remains is bones and a name. So the root \**pʰurt-* "forebear" became the everyday word for any bone, and replaced \**xast*. A ghost story still uses the shade form, but as a tale of something that cannot be. "Changing the vowel" at a burial became "taking the vowel away".
+
+**New words.** The tropical vocabulary is new, built from old roots or borrowed:
+- \**pél-kép* "palm" ("head-tree", a tree that is all crown);
+- \**lubì* "yam", \**pobà* "oil palm" and \**dàgà* "rainy season", of unknown origin, probably from the dry-forest farmers whom 1.1 absorbed (their low tones come from the voiced stops, as usual);
+- \**ʔaš-pas* "monsoon wind" ("wind-water");
+- \**halpa rudò* "crocodile" ("the river god's dog");
+- \**túl-pél* "slit drum" ("ear-timber");
+- from the island seafarers (Family 34): \**lóme* "sea" and \**káwe* "net".
+
+The crop words travelled on. Branch 7.4 of [[langfam-428n-0576e|Family 7]] borrowed them from eastern 1.1 as *lumbi* "yam", *pomba* "oil palm" and *ndanga* "rainy season". There 1.1's low-toned voiced stops became prenasalized stops. Family 7's branch 7.5 also gained tones, high from ejectives and low from voiced stops, in the same area and in the same way as 1.1's.
+
+**Speech and use.**
+- **The drummed register.** Around the Pumiin hills, whose people speak by drumming on their chests, villages learned to play the three tones on a log drum with three lips, one beat to a syllable. Drum phrases are fixed and wordy, to keep words that drum alike apart. A message drummed between villages is answered with the same phrase, to show it was heard right.
+- **Pitch and rank.** Speaking to an elder, people keep their voice low in its range. A high voice to an elder sounds like a drum call: loud, public and rude.
+- **Respect for the bones.** Since the dead are things, they are kept and handled. Bones are cleaned and kept in the house, and are addressed by name. In grammar, though, they are always "it".
+
+**Words.**
+
+| Proto-1 | Proto-1.1 | Meaning |
+|---|---|---|
+| \**yūla* | \**yula* | person |
+| \**kʰadra* | \**kádrà* | man |
+| \**yuta* | \**yuta* | woman |
+| \**tʰata* | \**táta* | father |
+| \**ama* | \**ama* | mother |
+| \**nipa* | \**nipa* | child |
+| \**kʰep* | \**kép* | head |
+| \**sīn* | \**sin* | eye |
+| \**kʷir* | \**pir* | heart |
+| \**kʷas* | \**pas* | water |
+| \**lāqo* | \**laʔo* | lake |
+| \**gʷar* | \**bàr* | mountain |
+| \**pʰelt* | \**pél* | tree, timber |
+| \**drūn* | \**drùn* | oak |
+| \**pʰīn* | \**pín* | seed |
+| \**xēs* | \**hies* | salt |
+| \**ēro* | \**iero* | sun |
+| \**ňōw* | \**ñuow* | sky |
+| \**lēt* | \**liet* | day |
+| \**ťeli* | \**čeli* | name |
+| \**kʰaš* | \**káš* | grain |
+| \**dolq* | \**dòlʔ* | pot |
+| \**taruka* | \**taruka* | ox |
+| \**gorna* | \**gòrna* | pig |
+| \**lōt-* | \**luot* | see |
+| \**dōs* | \**dùos* | star |
+
+### Branch 1.2
+
+*About 37 million speakers today; centred around 13°S 19°W, on the eastern coast of Bēsadō; tropical rainforest and dry forest, with temperate rainforest in the hills. Proto-1.2 was spoken about 5,600 years ago near the coast, around 8°S 15°W. Rain-fed farmers; one daughter (1.2.4) grows wet rice.*
+
+The ancestors of 1.2 crossed the sea from the central branches' lands and settled a coast already held by the herders of [[langfam-468s-0306w|Family 20]] and by several small highland peoples. Proto-1.2 is the family's "whispering" branch: almost every stop became a fricative.
+
+**Sound changes.**
+1. \**h* was lost, then \**x* weakened to *h*: \**hosi* > \**ose*, \**xera* > \**hera*.
+2. The aspirates became fricatives, through the Proto-Western affricates: \**pʰ* > *f*, \**tʰ* > *θ*, \**kʰ* > *x*: \**pʰurt-* > \**furt*, \**kʰatʰ* > \**xaθ*.
+3. The voiced stops became fricatives too: \**b d g* > *v ð ɣ*, \**ď* > *ž*. \**gʷ* became *w*, and \**kʷ* became the cluster *kw*: \**dolq* > \**ðolk* (pot), \**gʷar* > \**war*.
+4. \**q* merged with *k*. The soft consonants hardened: \**ť* > *č*; \**ň, ľ, ř* > *n, l, r*.
+5. Final unstressed \**-i* and \**-o* merged as *-e*: \**pʰurti* (ghost) and \**pʰurto* (ancestor-god) both became \**furte*.
+6. A vowel shift: \**ī* > *ei*, \**ū* > *ou*, and then \**ē* > *ī*, \**ō* > *ū*: \**sīn* > \**sein* (eye), \**drūn* > \**ðroun*, \**ēro* > \**īre* (sun), \**lōro* > \**lūre* (moon).
+
+**Grammar.**
+- **Three genders.** Change 5 joined the shade and holy genders as the **unseen gender** in *-e*. The theology followed the sound change: 1.2 priests teach that ghosts and gods are one people, the unseen, and that the dead join the gods. Living *-a* and thing (no ending) stay apart.
+- **The ergative became a nominative.** Family 20 and the highland peoples mark subjects alike, whatever the verb. Bilingual speakers carried that habit into their Family 1 speech. The ergative ending *-r* spread to the subjects of intransitive verbs, and shade and thing nouns, which never had an ergative, took it too. The old absolutive, with no ending, is now the object and citation form. The result is a **marked nominative**: the subject carries the ending and the object is bare, as in some Cushitic languages. The verb's gender vowel moved over to agree with the subject.
+- **Verb second.** From Family 20, Proto-1.2 took verb-second order: the finite verb comes second, after whatever the speaker puts first. The language kept four cases: nominative *-r*, bare object, genitive *-s* and locative *-te*.
+
+| Proto-1.2 | Gloss | Translation |
+|---|---|---|
+| \**Xaðrar θorura.* | man-NOM go-PST-LIV | The man went. |
+| \**Forðu fenurī youlīr.* | field-PL sow-PST-LIV.PL people-NOM | The fields, the people sowed (them). |
+
+**New words.**
+- From Family 20, the highland herders: *tolle* "head", *pela* "mountain" (from "slope"), *wene* "night", *urre* "house", *sax* "dog", *lak-* "die" (a polite word, at first), and words for the steep fields, such as *pella* "terrace".
+- The coast and rainforest words are native compounds: \**kwas-war* "waterfall" ("water-mountain"), \**īre-felt* "palm" ("sun-tree").
+- The rice words of 1.2.4 came later, by sea.
+
+**Speech and use.**
+- **The unseen are addressed together.** Prayers open with \**ki furte*, "you unseen", which calls on gods and the family dead at once. To single out one's own dead in a prayer is thought greedy.
+- **The first word.** In a verb-second language, what comes first is what the sentence is about. Polite speech puts the listener or their household first. Blunt speech puts the thing wanted first.
+
+**Words.**
+
+| Proto-1 | Proto-1.2 | Meaning |
+|---|---|---|
+| \**yūla* | \**youla* | person |
+| \**kʰadra* | \**xaðra* | man |
+| \**tʰata* | \**θata* | father |
+| \**nipa* | \**nipa* | child |
+| \**pʰurt-* | \**furt* | forebear |
+| \**sīn* | \**sein* | eye |
+| \**tʰul* | \**θul* | ear |
+| \**kʷir* | \**kwir* | heart |
+| \**hosi* | \**ose* | breath, soul |
+| \**rūd-* | \**rouð* | flowing water |
+| \**lāqo* | \**lāke* | lake |
+| \**pʰelt* | \**felt* | tree, timber |
+| \**drūn* | \**ðroun* | oak |
+| \**pʰīn* | \**fein* | seed |
+| \**ēro* | \**īre* | sun |
+| \**lōro* | \**lūre* | the great moon; a month |
+| \**ňumi* | \**nume* | dream |
+| \**ťeli* | \**čele* | name |
+| \**pʰord* | \**forð* | field |
+| \**kʰaš* | \**xaš* | grain |
+| \**kʰatʰ* | \**xaθ* | house |
+| \**dolq* | \**ðolk* | pot |
+| \**ďalq* | \**žalk* | millstone |
+| \**lōt-* | \**lūt* | see |
+| \**damb-* | \**ðamv* | know |
+| \**tʰal* | \**θal* | three |
+
+### Branch 1.3
+
+*About 15 million speakers today; centred around 0°S 17°E; lowland rainforest (96 %). Proto-1.3 was spoken about 6,200 years ago on the forest's northern edge, around 3°N 18°E. Most speakers live by the forest: they hunt, gather, fish and trade with farmers. A few have gone back to farming.*
+
+Branch 1.3 is the family's surprise: the descendants of grain farmers became forest people. They live around the [[giant-growth-basin|giant-growth basins]] of the [[hanekhe|Hanëkhē]], whose language ([[langfam-068s-0148e|Family 56]]) survives as a relic inside the branch's range.
+
+**Sound changes.**
+1. Long vowels became short.
+2. \**kʷ* and \**gʷ* became the double stops *kp* and *gb*.
+3. Every vowel became **light**, said with the throat narrow: *a ɛ ɪ ɔ ʊ*.
+4. After a voiced stop (even across a liquid), a vowel was instead **heavy**, said with the root of the tongue pushed forward and the throat wide: *ə e i o u*. This is the same kind of contrast as "advanced tongue root" in many African languages.
+5. **Heaviness is dominant**: one heavy vowel makes every vowel of the word heavy. \**kʰadra* > \**kətlə* (man); \**ilda* > \**iitə*.
+6. All stops fell together as voiceless: \**b d g* > *p t k*, the aspirates lost their breath, \**gb* became *kp*, and \**ť ď č* > *c*. The old voicing now survives only as the heaviness of the vowels.
+7. An initial stop lost a following liquid (\**kʰrap-* > \**kap-*). *r* merged with *l*, and \**ř ľ* > *y*.
+8. \**h* was lost and \**x* became *h*; \**š, ts* > *s*; \**ň* > *ɲ*.
+9. A nasal voiced the stop after it: \**tʰunk* > \**tʊŋg* (winter), \**damb-* > \**təmb-* (know).
+10. *l* before a consonant was lost, lengthening the vowel: \**pʰurt-* > \**pʊʊt*, \**dolq* > \**took*, \**gorna* > \**koonə*.
+
+**Grammar.**
+- **A fifth gender, for the great.** To speakers of Proto-1.3 the Hanëkhē were "mountains", \**kpəl* (\**gʷar*). They are people three metres tall who live for centuries and remember everything. The word became a suffix, *-kpə*, used for the giants, then for the largest beasts and trees, and then for anything the speaker wishes to honour. As the **great gender**, it takes its own agreement on the verb. Because *kpə* is heavy, it makes the verb heavy too.
+- **A hearing evidential.** In the forest one hears far more than one sees. The verb \**kʰul-* "hear" became a suffix *-kʊl*, "known by ear": a sentence without it claims the speaker saw the event.
+- **Kept.** Ergative case (*-l*, from \**-r*), verb-final order and the other genders. Grain-farming words lost their meanings: \**kas* (grain) now means any wild grass-seed, \**talʊka* (ox) the forest buffalo, and \**tək-* (plough) "to dig with a stick".
+
+| Proto-1.3 | Gloss | Translation |
+|---|---|---|
+| \**Kətləl kpəl locul-kpə.* | man-ERG giant see.PFV.PST-GREAT | The man saw a giant. (The great-gender ending has made the verb heavy: *lɔcʊl* > *locul*.) |
+| \**Haapa nɛkʊl-kʊl.* | dog come.PST-HEARD | A dog came (I heard it). |
+
+**New words.**
+- \**pɛɛtɪ* "sky", literally "the tree's shade" (shade gender), since the sky is the canopy; \**ɲɔsɪn* "sun", "sky-eye".
+- \**sal* "hut", from the old willow word, now any bent sapling.
+- From the Hanëkhē (Family 56) come names for the giant plants and game of the basins, and the custom of greeting them by their lineage.
+
+**Speech and use.**
+- **Hunting speech.** Game is never named on the hunt. The buffalo is "the heavy one", the forest pig "the digger". A hunter who names his prey aloud is blamed if it escapes.
+- **Speaking up to the great.** Speech to a Hanëkhē is slow and loud, and every word is put into the great gender, even "you". Children practise it as a game.
+- **Quiet in the forest.** Among themselves in the forest, speakers whisper. The hearing evidential makes rumour easy to spot.
+
+**Words.**
+
+| Proto-1 | Proto-1.3 | Meaning |
+|---|---|---|
+| \**kʰadra* | \**kətlə* | man |
+| \**yuta* | \**yʊta* | woman |
+| \**nipa* | \**nɪpa* | child |
+| \**ilda* | \**iitə* | younger sibling |
+| \**pʰurt-* | \**pʊʊt* | forebear |
+| \**sīn* | \**sɪn* | eye |
+| \**kʷir* | \**kpɪl* | heart |
+| \**kʷas* | \**kpas* | water |
+| \**hosi* | \**ɔsɪ* | breath, soul |
+| \**tsolk* | \**sɔɔk* | hill |
+| \**pʰelt* | \**pɛɛt* | tree, timber |
+| \**drūn* | \**tun* | oak |
+| \**xera* | \**hɛla* | fire |
+| \**ēro* | \**ɛlɔ* | sun |
+| \**ňumi* | \**ɲʊmɪ* | dream |
+| \**ťeli* | \**cɛlɪ* | name |
+| \**kʰaš* | \**kas* | grain |
+| \**ďalq* | \**cəək* | millstone |
+| \**dolq* | \**took* | pot |
+| \**taruka* | \**talʊka* | ox |
+| \**gorna* | \**koonə* | pig |
+| \**xalpa* | \**haapa* | dog |
+| \**damb-* | \**təmb* | know |
+| \**tʰunk* | \**tʊŋg* | winter |
+| \**lōt-* | \**lɔt* | see |
+
+### Branch 1.4
+
+*About 14 million speakers today; centred around 7°S 46°W, in the uplands of eastern Bēsadō; tropical dry forest, rainforest, and temperate rainforest higher up. Its smallest daughters (1.4.5, 1.4.6) live on the ice fields above 3,000 m. Proto-1.4 was spoken about 5,400 years ago around 4°S 44°W. Rain-fed farmers, with niche hill peoples.*
+
+Branch 1.4 settled among the ejective-rich mountain people of [[langfam-036s-0454w|Family 37]], with the Hirkhē ([[langfam-022s-0566w|Family 16]]) on its western side and Hunkhē relics to the north. It is the family's Berber: three vowels, clusters at the start of words, a verb that comes first and carries its subject as a prefix.
+
+**Sound changes.**
+1. The old affricates simplified: \**ts* > *s*, \**č* > *š*.
+2. The back of the mouth moved back: \**q* > *ʕ* (a pharyngeal), \**x* > *χ* (a uvular fricative), \**kʰ* > *q*.
+3. The other aspirates became affricates: \**pʰ* > *pf*, \**tʰ* > *ts*. These are the Proto-Western affricates, kept.
+4. The soft consonants: \**ť* > *č*, \**ď* > *j*, \**ň* > *ñ*, \**ľ ř* > *l r*.
+5. Five vowels became three: *e* > *i*, *o* > *u*, and length was lost.
+6. Stress moved to the end of the word, and **a short first vowel before a single consonant was lost**: \**taruka* > \**truka* (ox), \**nipa* > \**npa* (child), \**tʰata* > \**tsta* (father).
+7. A *y* or *w* left before a consonant became *i* or *u*: \**yūla* > *yla* > \**ila* (person).
+
+**Grammar.**
+- **Prefix conjugation.** Subject pronouns stood before the verb. Change 6 stripped their vowels and fused them on as prefixes: \**ma kʰul* > \**mqul* "I hear", \**ki kʰul* > \**kqul* "you hear", \**sa kʰul* > \**squl* "he, she hears", \**mēli kʰul* > \**mliqul* "we hear". The prefix marks the subject of every verb, transitive or not, so the ergative was lost. The case endings were given up too, in favour of word order and prepositions. 1.4's neighbours to the west also mark subjects alike.
+- **Verb first.** With the subject already on the verb, the verb moved to the front, as in Family 37. Order is verb–subject–object.
+- **Prepositions from the body.** As in many languages, body parts became prepositions: \**qip* "head" > "on", \**sin* "eye" > "before", \**mak* "hand" > "by, with". New words for the body parts themselves were then borrowed from Family 37.
+- **Gender survives by accident.** The third-person prefix kept its gender vowel only where change 6 could not take it, before a root that starts with two consonants: \**saqrap* "he breaks", \**suqrap* "the god breaks", \**siqrap* "it breaks". The same happens after the negative *n-*, which itself took the deleted vowel's place: \**nsuqul* "the god does not hear". Everywhere else the prefix is just *s-*. Learners find this the hardest thing in the language.
+
+| Proto-1.4 | Gloss | Translation |
+|---|---|---|
+| \**Squl qadra npa.* | 3SG-hear man child | The man hears the child. |
+| \**Nsuqul χru.* | NEG-3SG.HOLY-hear god | The god does not hear. |
+
+**New words.**
+- From Family 37: \**χamq* "head", \**nil* "eye", \**χums* "hand", \**tlaqʷ* "mountain", \**gʷiz* "dog", \**kʷult* "glacier" (\**k'ʷəlt'*), \**kʷač* "bamboo" (\**k'ʷač'*). Their ejectives became plain stops.
+- From the Hirkhē: \**wuχar* "sun", \**gut-* "die", \**dugar* "millet", \**gizam* "cattle", \**tazur-* "duel with words".
+- For the ice-field daughters, words for crevasse and snow-bridge were built later from "mouth" and "back".
+
+**Speech and use.**
+- **Word duels.** From the Hirkhē, 1.4 speakers took formal duels of words, \**tazur-*, for settling disputes between villages. The insults are built on gender: a duellist who calls the other's ancestors *si-* "it" has crossed the line.
+- **Guests and the Hunkhē.** In the north, where Hunkhē live alongside 1.4 speakers, a lip-free way of speaking grew up for talk with them, with *p b m* said as *h ɦ n*. In one sub-branch (1.4.3) it has become the ordinary pronunciation, an areal change shared with the small branch 1.18.
+
+**Words.**
+
+| Proto-1 | Proto-1.4 | Meaning |
+|---|---|---|
+| \**yūla* | \**ila* | person |
+| \**kʰadra* | \**qadra* | man |
+| \**yuta* | \**ita* | woman |
+| \**nipa* | \**npa* | child |
+| \**tʰata* | \**tsta* | father |
+| \**kora* | \**kra* | elder sibling |
+| \**wena* | \**una* | spouse |
+| \**pʰurt-* | \**pfurt* | forebear |
+| \**kʷir* | \**kʷir* | heart |
+| \**xast* | \**χast* | bone |
+| \**lāqo* | \**lʕu* | lake |
+| \**pʰelt* | \**pfilt* | tree, timber |
+| \**xera* | \**χra* | fire |
+| \**ēro* | \**iru* | sun |
+| \**lōro* | \**lru* | the great moon; a month |
+| \**tisa* | \**tsa* | the small moon, "the quick one" |
+| \**ňumi* | \**ñmi* | dream |
+| \**ťeli* | \**čli* | name |
+| \**kʰaš* | \**qaš* | grain |
+| \**kʰatʰ* | \**qats* | house |
+| \**ďalq* | \**jalʕ* | millstone |
+| \**taruka* | \**truka* | ox |
+| \**raša* | \**rša* | cow |
+| \**misa* | \**msa* | sheep |
+| \**kʰanu* | \**qnu* | hundred |
+| \**xāro* | \**χru* | god (holy gender) |
+
+### Branch 1.5
+
+*About 2 million speakers today; centred around 61°N 80°E, on the northern tundra of Ēkudō, from 37°E to 90°E; tundra, with some steppe and forest-steppe. Proto-1.5 was spoken about 5,200 years ago, around 57°N 70°E. Herders of the northern deer (70 %), with hunters and fishers.*
+
+The ancestors of 1.5 were farmers who moved north beyond where grain will grow, and became herders. The branch kept the old ergative intact, and its sounds took on a northern look: long vowels and doubled consonants, preaspiration, and front–back vowel harmony.
+
+**Sound changes.**
+1. The soft consonants fronted the vowels next to them (*a o u* > *ä ö ü*), then lost their softness: \**raša* > \**rässä* (cow), \**ňumi* > \**nümmi* (dream).
+2. **Front harmony.** A front vowel spread through the rest of the word, so every word is now front (*ä ö ü*) or back (*a o u*), with *e* and *i* neutral.
+3. No word may begin with two consonants; the first is dropped: \**drūn* > \**ruun* (oak), \**kʰrap-* > \**rap-* (break).
+4. **Preaspiration.** An aspirate after a vowel became *h* + stop: \**kʰatʰ* > *kaht* (house), \**pʰurtikʰ* > \**purtihče* (ghost, ablative; see change 8). Elsewhere the aspirates became plain.
+5. **Heavy first syllables.** After a short first vowel, a single consonant was doubled: \**taruka* > \**tarruka*, \**nipa* > \**nippa*.
+6. Long vowels are written double: \**sīn* > \**siin*.
+7. \**h* was lost at the start of words, and \**x* became *h*; \**kʷ* > *kv*, \**gʷ* > *v*.
+8. A word could not end in two consonants: final clusters took *-e* (*-ä* in front words): \**tʰunk* > \**tunke* > \**tunče* (winter), \**ďalq* > \**dälqä* (millstone).
+9. *k* became *č* before front vowels: \**kʰep* > \**čep* (head), \**ki* > \**či* (you).
+
+**Grammar.**
+- **The ergative intact.** Only living and holy nouns have an ergative; a shade agent is still ablative and a thing agent still instrumental.
+- **Agglutinative.** The endings were straightened out so that number and case come one after another: *yüülä* "person", *yüülä-r* (ergative), *yüülee* "people", *yüülee-r* (ergative).
+- **Ancestors in the holy gender.** On the tundra, the herd's welfare was put in the hands of the ancestors. Worshipped forebears moved into the holy gender, which can take the ergative, so the ancestors now act in grammar. Ordinary ghosts stay in the shade gender and still act only "from" (ablative).
+- **A perfective made of vowels.** The old perfective softened the root's last consonant. Under change 1 the softness passed into the vowels, so 1.5 marks the perfective by **front harmony**: *lootur* "saw" against *löötür* "saw through, saw fully".
+
+| Proto-1.5 | Gloss | Translation |
+|---|---|---|
+| \**Yüülär tarruka löötürä.* | person-ERG deer see.PFV-PST-LIV | The person saw the deer (fully, clearly). |
+| \**Purtor kahte herrur.* | forebear.HOLY-ERG house burn-PST | The ancestor burned the house. (Proto-1 used the ablative: \**pʰurtikʰ kʰatʰ xerur*, "from the ghost, the house burned".) |
+
+**New words.**
+- **Herd words** reuse the farm vocabulary: \**tarruka* (ox) now means the draught deer; \**čäs* (grain) means reindeer moss, the herd's "grain"; \**porde* (field) is a pasture; \**rak-* (plough) means to drive a sledge, "to furrow the snow".
+- **Snow words** are built from \**polče* (snow) and \**ris* (frost): \**polče-kal* "crust" ("snow-stone"), \**ris-ossi* "breath-frost on fur". Speakers distinguish more than forty kinds of snow by what it does to a sledge.
+- **Loans** from [[langfam-428n-0576e|Family 7]] to the south: \**oy* "tent, household" (\**oj*), \**tsit* "pine" (\**tz'it*).
+
+**Speech and use.**
+- **The ancestors are consulted.** Before a herd moves, the eldest addresses the ancestors in the holy ergative ("the forebear leads"), so that the move is theirs and not the family's.
+- **No counting of the herd aloud.** Animals are counted in silence or by a game of pebbles; to say the number aloud invites loss.
+
+**Words.**
+
+| Proto-1 | Proto-1.5 | Meaning |
+|---|---|---|
+| \**yūla* | \**yüülä* | person |
+| \**yuta* | \**yüttä* | woman |
+| \**tʰata* | \**tatta* | father |
+| \**ama* | \**amma* | mother |
+| \**kora* | \**korra* | elder sibling |
+| \**wena* | \**wenna* | spouse |
+| \**pʰurt-* | \**purte* | forebear |
+| \**kʰep* | \**čep* | head |
+| \**xast* | \**haste* | bone |
+| \**hosi* | \**ossi* | breath, soul |
+| \**lenč* | \**lenče* | tongue |
+| \**ēro* | \**eero* | sun |
+| \**ňōw* | \**nööw* | sky |
+| \**pʰolk* | \**polče* | snow |
+| \**tʰunk* | \**tunče* | winter |
+| \**ťeli* | \**telli* | name |
+| \**ňumi* | \**nümmi* | dream |
+| \**kʰaš* | \**čäs* | grain |
+| \**kʰatʰ* | \**kahte* | house |
+| \**ďalq* | \**dälqä* | millstone |
+| \**taruka* | \**tarruka* | ox |
+| \**raša* | \**rässä* | cow |
+| \**misa* | \**missa* | sheep |
+| \**drūn* | \**ruun* | oak |
+| \**kʰrap-* | \**rap* | break |
+| \**nuld-* | \**nulde* | die |
+
+### Branch 1.6
+
+*About 1.6 million speakers today; centred around 37°N 12°E, on the mountainous western coast of the old homeland region; temperate rainforest and broadleaf forest below glaciers, 87 % within reach of the sea. Proto-1.6 was spoken about 4,600 years ago around 40°N 15°E. Rain-fed farmers, with fishers and upland niche peoples.*
+
+Branch 1.6 is the homeland branch: it stayed nearest the family's first country and changed least in grammar. It keeps all seven cases, the four genders and the ergative. Its sounds changed a great deal, through long bilingualism with the [[berkapkhe|Berkapkhē]] of branch 11.2 ([[langfam-448n-0251e|Family 11]]). It is also the only major branch with Retachiw loans, from the centuries when the empire's lake country lay to its north-east.
+
+**Sound changes.**
+1. **Ejectives.** All plain stops and affricates became ejective, made with a closed glottis: \**p t k q kʷ ts č ť* > *pʼ tʼ kʼ qʼ kʷʼ tsʼ čʼ ťʼ*. Bilingual speakers heard Family 1's plain stops as the Berkapkhē ejectives. The Berkapkhē loan \**qaxt* "oath" thereby regained its ejectives: \**qʼaxtʼ*.
+2. The aspirates became plain: \**pʰ tʰ kʰ* > *p t k*. The three series are now plain, ejective and voiced, as in Berkapkhē.
+3. **Umlaut.** A back vowel was fronted when the next syllable held *i*: *a o u* > *æ ø y* (and long \**ā ō ū* > *ǣ ǿ ȳ*).
+4. Final short *-i* was then lost in words of more than one syllable.
+5. *w* became *v*.
+6. Long \**ā* rounded to *ō*: \**xāro* > \**xōro* (god), \**sār* > \**sōr* (year).
+
+**Grammar.**
+- **Conservative.** Verb-final, ergative, with seven cases and the proto system of shade agents in the ablative and thing agents in the instrumental.
+- **The shade gender is now marked by umlaut.** Changes 3 and 4 took the shade ending *-i* but left its trace in the root: \**purtʼa* "a living grandparent", \**purtʼo* "an ancestor-god", \**pyrtʼ* "a grandparent's ghost", \**purtʼ* "the bones". The verb agrees by umlaut too. "Changing the vowel" at a burial is now literal: the root vowel itself is changed. The locative works the same way: \**kat* "house", \**kættʼ* "in the house".
+- **The oath mood.** Berkapkhē has a binding mood for oaths, and 11.2 brought it into the area. Proto-1.6 built its own from the borrowed noun \**qʼaxtʼ*, "oath", placed after the verb's person ending. A promise in this mood can be enforced at law.
+
+| Proto-1.6 | Gloss | Translation |
+|---|---|---|
+| \**Mar rȳd lōťʼyrn.* | I.ERG riverbed.SHADE see.PFV-PST-1SG.ERG-SHADE | I saw the old riverbed. (Proto-1 \**Mar rūdi lōťurni*) |
+| \**Mar kaš ralnqʼaxtʼ.* | I.ERG grain give-1SG.ERG-OATH | I swear to give the grain. |
+
+**New words.**
+- **From the Berkapkhē** (11.2): \**tlʼux* "mountain", \**xivt* "dog", \**kʼvit* "glacier, old snow" (\**k'wit*), and words for contracts and witnesses.
+- **From Retachiw**, borrowed during the empire (4,800–3,000 years ago) in their Old Imperial forms, with plain stops, so after the ejective change:
+  - \**kuna* "sea";
+  - \**get-* "write";
+  - \**daw* "province";
+  - \**qor* "decree";
+  - \**waq* "market";
+  - \**qasun* "iron";
+  - \**har*, the empire's gods, kept apart from native \**xōro*, the gods of places.
+- **Coast words** are native: \**kʷʼas-kʼal* "skerry" ("water-stone"), \**lōqʼo-xōro* "fjord" ("lake of the god").
+
+**Speech and use.**
+- **Oaths at law.** A sworn statement must contain the oath mood. Courts in 1.6 lands ask a witness to repeat their evidence with *-qʼaxtʼ*, as Berkapkhē courts ask for the binding mood.
+- **The house-folk.** The small [[aruseli|Aruseli]], who live hidden in old houses, are spoken of in the holy gender, as \**kat-xōro*, "the house's god". To call one "it" is believed to drive it out of the house.
+- **Two words for god.** A speaker who swears by \**har* means the law and the state; one who swears by \**xōro* means the river or the mountain. In a dispute, the second oath counts for more.
+
+**Words.**
+
+| Proto-1 | Proto-1.6 | Meaning |
+|---|---|---|
+| \**yuta* | \**yutʼa* | woman |
+| \**tʰata* | \**tatʼa* | father |
+| \**kora* | \**kʼora* | elder sibling |
+| \**nipa* | \**nipʼa* | child |
+| \**pʰurt-* | \**purtʼ* | forebear |
+| \**kʰep* | \**kepʼ* | head |
+| \**mak* | \**makʼ* | five ("hand") |
+| \**kʷir* | \**kʷʼir* | heart |
+| \**hosi* | \**høs* | breath, soul |
+| \**tsil* | \**tsʼil* | hair |
+| \**kʷas* | \**kʷʼas* | water |
+| \**lāqo* | \**lōqʼo* | lake |
+| \**tsolk* | \**tsʼolkʼ* | hill |
+| \**pʰolk* | \**polkʼ* | snow |
+| \**ňumi* | \**ňym* | dream |
+| \**ťeli* | \**ťʼel* | name |
+| \**qul* | \**qʼul* | hearth |
+| \**dolq* | \**dolqʼ* | pot |
+| \**taruka* | \**tʼarukʼa* | ox |
+| \**xalpa* | \**xalpʼa* | dog |
+| \**xāro* | \**xōro* | god (holy gender) |
+| \**sār* | \**sōr* | year |
+| \**tsūq* | \**tsʼūqʼ* | count, reckon |
+| \**kʰrap-* | \**krapʼ* | break |
+| \**lōt-* | \**lōtʼ* | see |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 1.7 | 980,000 | 1°N 38°E | coastal rainforest; farmers | Central (gulf coast). Low and mid tones merged, leaving two; took tripling for emphasis from the island seafarers of Family 95 |
+| 1.8 | 770,000 | 34°N 105°E | alpine meadow and taiga, at 2,900 m; herders | Eastern inland. The holy gender became a mark of height: anything above the tree line takes it |
+| 1.9 | 230,000 | 31°N 103°E | alpine meadow, the wettest land of the family; herders | Eastern inland. Vowels before nasals became nasal vowels; the living gender split into "herded" and "wild" |
+| 1.10 | 190,000 | 2°S 5°W | coastal rainforest; farmers | Western coast, closest to 1.2: marked nominative, but *θ* became *t*; canoe words from Family 34 |
+| 1.11 | 180,000 | 27°N 90°E | upland taiga; forest niche peoples | Eastern inland. Voiced stops became prenasalised (*mb, nd, ŋg*); counts in fours, on the fingers without the thumb |
+| 1.12 | 170,000 | 32°N 86°E | Mediterranean scrub; herders | Eastern inland. Lost the shade gender: ghosts are spoken of in the holy gender |
+| 1.13 | 150,000 | 17°S 40°W | upland rainforest; farmers | Western, between 1.2 and 1.4: 1.2-like nouns with 1.4-like subject prefixes, from long mixing |
+| 1.14 | 130,000 | 31°N 89°E | thornscrub; niche | Eastern inland. Old long vowels became falling tones |
+| 1.15 | 110,000 | 42°N 53°W | Mediterranean coast; farmers | Western, far north. Final stress, with the gender vowels kept as stressed endings; herding words from Family 89 |
+| 1.16 | 100,000 | 4°S 54°W | alpine meadow and ice, at 2,800 m; niche | Western upland, beside the Hirkhē. The 1.4 changes, but with five vowels |
+| 1.17 | 91,000 | 59°N 119°E | taiga at 1,000 m; niche | Tundra group, farthest east. Holy nouns lost their ergative; directions by the wind, from Family 31 |
+| 1.18 | 83,000 | 5°N 48°W | coastal rainforest; farmers | Western upland. Lost all lip sounds under a Hunkhē substrate (Family 64): *p b m* > *h ɦ n*, and rounded vowels unrounded |
+| 1.19 | 76,000 | 4°N 38°E | coastal rainforest; farmers | Central (gulf coast), sister of 1.7. A high tone spreads one syllable to the right |
+| 1.20 | 72,000 | 6°N 49°W | coastal rainforest; niche | Western upland, sister of 1.18. Kept its lip sounds, but took a sniffed consonant and smell words from the Hunkhē |
+| 1.21 | 52,000 | 5°N 27°E | coastal dry forest; farmers | Central (gulf coast). The drummed register is used for more things than speech; lost the past tense |
+| 1.22 | 40,000 | 2°N 44°E | coastal rainforest; niche | Central (gulf coast). Moved the dead back into the shade gender, against the rest of the central branches |
+| 1.23 | 37,000 | 57°N 61°E | upland tundra; herders | Tundra group, sister of 1.5. Front harmony, but no preaspiration; loans from Family 7 |
+| 1.24 | 33,000 | 11°S 5°E | coastal rainforest; farmers | Central (west coast). Tones collapsed into a stress accent |
+| 1.25 | 30,000 | 25°N 67°E | coastal thornscrub; herders | Central (far east coast). Herders who returned to verb-final order |
+| 1.26 | 29,000 | 6°S 54°W | temperate rainforest at 2,200 m; farmers | Western upland. Caseless and verb-first like 1.4; kept the gender vowels on nouns |
+| 1.27 | 27,000 | 4°S 11°E | coastal rainforest; niche | Central, with 1.3. Dominant harmony and the great gender, used for whales |
+| 1.28 | 23,000 | 3°S 6°W | coastal rainforest; farmers | Western coast. Fricatives voiced at the start of words |
+| 1.29 | 19,000 | 10°S 6°E | coastal rainforest; farmers | Central (west coast), sister of 1.24. Nasal vowels from lost final nasals |
+| 1.30 | 17,000 | 37°N 83°E | coastal marsh; niche | Eastern inland. Reed-marsh fishers; classifiers for reeds and fish |
+| 1.31 | 13,000 | 27°N 73°E | coastal thornscrub; niche | Central (far east coast). Shore gatherers; lost tone; seafarer loans |
+| 1.32 | 12,000 | 2°S 7°W | coastal rainforest; farmers | Western coast, close to 1.28. Lost the nominative *-r* again, and marks subjects by order |
+| 1.33 | 12,000 | 13°N 8°E | thornscrub; herders | Central (west coast). Voiced stops became implosives (*ɓ ɗ*) |
+| 1.34 | 8,000 | 58°N 13°E | coastal taiga; farmers | Homeland group, with 1.6. Ejectives like 1.6, but kept final *-i* and so has no umlaut |
+| 1.35 | 6,800 | 50°N 93°E | glacier coast; foragers and fishers | Tundra group. Foragers on the ice; the richest ice vocabulary of the family |
+| 1.36 | 5,400 | 13°S 38°W | desert coast; fishers and foragers | Western coast. Fishers who lost the farming words |
+| 1.37 | 5,200 | 46°N 50°W | tundra; herders | Western, far north. Built a herd vocabulary of its own, independently of 1.5 |
+| 1.38 | 5,000 | 25°N 66°E | coastal thornscrub; herders | Central (far east coast), sister of 1.25 |
+| 1.39 | 4,400 | 47°N 51°W | tundra coast; herders | Western, far north, sister of 1.37 |
+| 1.40 | 680 | 10°S 47°W | mangrove; niche | Western upland. A small 1.4 offshoot living among mangroves |
+| 1.41 | 129 | 63°N 89°E | tundra coast; herders | Tundra group. Almost gone; its last speakers also speak 1.5 |
+| 1.42 | 104 | 21°N 44°E | coastal thornscrub; herders | Central (gulf coast). Almost gone |
+| 1.43 | 0 | 35°N 107°E | (extinct) | Eastern inland. Known only from place names and a few loans in neighbouring languages |

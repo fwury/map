@@ -1,0 +1,32 @@
+# Proto-Family 1 -> Proto-1.2 (Bēsadō coast branch, c. 5,800 years ago)
+V = a e i o u ā ē ī ō ū
+- -> 0
+# 1. h is lost, then x weakens to h
+h -> 0
+x -> h
+# 2. aspirates become fricatives
+pʰ -> f
+tʰ -> θ
+kʰ -> x
+# 3. voiced stops become fricatives; labiovelars
+gʷ -> w
+kʷ -> kw
+b -> v
+d -> ð
+ď -> ž
+g -> ɣ
+# 4. uvular merges with velar; soft consonants harden
+q -> k
+ť -> č
+ň -> n
+ľ -> l
+ř -> r
+# 5. unstressed final -i and -o merge as -e (shade and holy fall together)
+({V}[^#]*)[io]# => \1e#
+# 6. the long-vowel shift
+ī -> ei
+ū -> ou
+ē -> ī
+ō -> ū
+
+

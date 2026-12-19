@@ -1,0 +1,64 @@
+# Proto-Family 1 -> Proto-1.3 (rainforest branch, c. 6,000 years ago)
+C = p t k kp gb c s m n ɲ l y w b d g ď ť č q pʰ tʰ kʰ ts š x h
+P = a e i o u
+Lt = a ɛ ɪ ɔ ʊ
+Hv = ə e i o u
+Vd = b d ď g gʷ
+L = r l ř ľ
+- -> 0
+# 1. long vowels shorten
+ā -> a
+ē -> e
+ī -> i
+ō -> o
+ū -> u
+# 2. labiovelars become labial-velars (gb later falls together with kp)
+kʷ -> kp
+gʷ -> gb
+# 3. every vowel becomes "light" (said with a narrow throat) ...
+{P} -> {Lt}
+# 4. ... except after a voiced stop, where it is "heavy" (wide throat, raised)
+{Lt} -> {Hv} / {Vd}_
+{Lt} -> {Hv} / {Vd}{L}_
+# 5. heaviness is dominant: it spreads to every vowel of the word
+
+([əeiou][^#]*?)a => \1ə
+([əeiou][^#]*?)ɛ => \1e
+([əeiou][^#]*?)ɪ => \1i
+([əeiou][^#]*?)ɔ => \1o
+([əeiou][^#]*?)ʊ => \1u
+a([^#]*?[əeiou]) => ə\1
+ɛ([^#]*?[əeiou]) => e\1
+ɪ([^#]*?[əeiou]) => i\1
+ɔ([^#]*?[əeiou]) => o\1
+ʊ([^#]*?[əeiou]) => u\1
+# 6. all stops fall together as voiceless (gb becomes kp)
+b -> p
+d -> t
+ď -> c
+g -> k
+pʰ -> p
+tʰ -> t
+kʰ -> k
+ť -> c
+č -> c
+q -> k
+# 7. stop + liquid onsets lose the liquid; r and l merge as l
+r -> 0 / #{C}_
+l -> 0 / #{C}_
+ř -> y
+ľ -> y
+r -> l
+# 8. fricatives: h is lost and x weakens to h; š and ts become s; ň becomes ɲ
+h -> 0
+x -> h
+š -> s
+ts -> s
+ň -> ɲ
+# 9. a nasal before a stop makes it voiced (prenasalised); other medial clusters simplify
+mp -> mb
+nt -> nd
+nk -> ŋg
+# 10. l before a consonant is lost, lengthening the vowel before it
+VV = a ɛ ɪ ɔ ʊ ə e i o u
+({VV})l(?=[^aɛɪɔʊəeiou#]) => \1\1
