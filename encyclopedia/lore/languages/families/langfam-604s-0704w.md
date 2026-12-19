@@ -281,7 +281,7 @@ Numbers are decimal: 1 \**tok*, 2 \**gimi*, 3 \**yoz*, 4 \**kemel*, 5 \**poxo*, 
 
 ### In the daughters
 
-- **Branch 29.1** (about 6 million speakers, two-thirds of the family) crossed to Selidō and is centred around 51°S 122°W, on land that once belonged to Family 27. Half its speakers now farm. It took from Family 27 its words for fields and grain (\**ciṛpa* became *tsirpa*), and its western languages took the shown-or-real particles of Family 5.
+- **Branch 29.1** (about 6 million speakers, two-thirds of the family) crossed to Selidō and is centred around 51°S 122°W, on land that once belonged to Family 27. Half its speakers now farm. It took from Family 27 its words for fields and grain (\**ciṛpa* became *tsirpa*), and its western languages took the shown-or-real particles of Family 5 (Proto-5.1 *ouneth* "seen in truth", *feynu* "shown").
 - **Sub-branch 29.1.2** (about 450,000, around 58°S 90°W, on tundra and cold coasts) still herds and keeps the most Gawikhē words.
 - **Branch 29.2** (about 2.5 million, in conifer forest around 44°S 59°W) became mostly farmers. Its herd collective turned into an ordinary plural for every noun, and its harmony is weakening.
 - **Branch 29.3** (about 410,000, on tundra around 67°S 62°W) lives almost entirely by herding. It keeps every part of the system and has split the herd collective for snow-deer into a "drove" on the move and a "herd" at rest.
