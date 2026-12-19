@@ -43,21 +43,21 @@ The inspect panel lists the traditions followed at a point and their shares.
 
 ## 2. Results
 
-**Second version (after review):** many small traditions instead of a few large ones. No tradition is dominant.
+**Second version (after review):** many small traditions instead of a few large ones. No tradition is dominant; one, the caravan faith, has a wider reach (6.5 %).
 
 | | Share of world population |
 |---|---|
-| Spreading traditions (main allegiance) | 42 % |
-| Local traditions | 38 % |
-| Other peoples' own ways | 20 % |
+| Spreading traditions (main allegiance) | 45 % |
+| Local traditions | 36 % |
+| Other peoples' own ways | 19 % |
 
 ### Spreading traditions
 
 There are 80: the 18 named ones anchored at real places, plus 62 generated.
 - **Sizes:**
-  - The largest has 69M followers, under 3 % of the world.
-  - The 10th has 28M and the 40th 8M.
-  - The ten largest together hold under half of all followers of spreading traditions.
+  - Apart from the caravan faith (6.5 %, below), the largest has 69M followers, under 3 % of the world.
+  - The 10th has 33M and the 40th 7M.
+  - The ten largest together hold about half of all followers of spreading traditions.
 - **Powers:** 36 traditions involve powers that exist (54 % of followers), in 20 different roles:
   - captivity, contract, deception, hunting, husbandry, marriage, oblivion, patronage, self-ascension, starvation, union;
   - process-powers such as the monsoon and a returning fever;
@@ -76,26 +76,26 @@ The 20 largest:
 
 | # | Kind | Powers | Homeland | Followers | In homeland family | Families |
 |---|---|---|---|---|---|---|
-| 1 | ancestor-state cult | ascended ancestors | west Selidō | 69M | 72 % | 4 |
-| 2 | monsoon keepers | process power | southwest Ēkudō | 64M | 33 % | 8 |
+| 1 | caravan founder-faith | ascended founder | Mirage Country | 163M | 10 % | 9 |
+| 2 | ancestor-state cult | ascended ancestors | west Selidō | 69M | 72 % | 4 |
 | 3 | rebirth lineages | — | southwest Ēkudō | 63M | 54 % | 2 |
-| 4 | law-keeping community | — | northeast Ēkudō | 54M | 93 % | 2 |
-| 5 | state god-husbandry | husbandry | northeast Ēkudō | 54M | 94 % | 1 |
-| 6 | temple pantheon and oracles | worship | west Bēsadō | 51M | 96 % | 1 |
-| 7 | diviners' network | — | northeast Ēkudō | 48M | 95 % | 3 |
-| 8 | festival league | — | northwest Ēkudō | 41M | 43 % | 4 |
-| 9 | festival league | — | south Ēkudō | 34M | 53 % | 5 |
-| 10 | caravan founder-faith | ascended founder | Mirage Country | 28M | 40 % | 4 |
-| 11 | lineage married to a power | marriage | west Bēsadō | 26M | 100 % | 1 |
-| 12 | ancestor ladder | ascended ancestors | south Ēkudō | 25M | 92 % | 3 |
-| 13 | bound-god wardens | captivity | northwest Ēkudō | 25M | 91 % | 3 |
-| 14 | rebirth lineages | — | northeast Ēkudō | 22M | 93 % | 2 |
+| 4 | monsoon keepers | process power | southwest Ēkudō | 63M | 33 % | 8 |
+| 5 | law-keeping community | — | northeast Ēkudō | 53M | 94 % | 2 |
+| 6 | state god-husbandry | husbandry | northeast Ēkudō | 52M | 94 % | 1 |
+| 7 | diviners' network | — | northeast Ēkudō | 46M | 95 % | 3 |
+| 8 | temple pantheon and oracles | worship | west Bēsadō | 43M | 96 % | 1 |
+| 9 | festival league | — | northwest Ēkudō | 34M | 45 % | 4 |
+| 10 | festival league | — | south Ēkudō | 33M | 55 % | 5 |
+| 11 | ancestor ladder | ascended ancestors | south Ēkudō | 25M | 92 % | 3 |
+| 12 | lineage married to a power | marriage | west Bēsadō | 23M | 100 % | 1 |
+| 13 | rebirth lineages | — | northeast Ēkudō | 22M | 93 % | 2 |
+| 14 | bound-god wardens | captivity | northwest Ēkudō | 22M | 92 % | 3 |
 | 15 | contemplative school | starvation | southeast Bēsadō | 21M | 43 % | 5 |
-| 16 | diviners' network | — | north Ēkudō | 20M | 77 % | 3 |
-| 17 | mourning cult of a fallen god | oblivion refused | a Godfall | 20M | 54 % | 2 |
-| 18 | mask-feeders | deception | central Selidō | 20M | 46 % | 2 |
-| 19 | spring pilgrimage faith | union | Bright Spring of the Crowned Plain | 19M | 100 % | 1 |
-| 20 | lineage law | — | northwest Ēkudō | 18M | 95 % | 2 |
+| 16 | mourning cult of a fallen god | oblivion refused | a Godfall | 20M | 54 % | 2 |
+| 17 | mask-feeders | deception | central Selidō | 20M | 46 % | 2 |
+| 18 | memory school | — | east Selidō | 16M | 95 % | 2 |
+| 19 | spring pilgrimage faith | union | Bright Spring of the Crowned Plain | 16M | 100 % | 1 |
+| 20 | diviners' network | — | north Ēkudō | 15M | 74 % | 3 |
 
 "In homeland family" is the share of followers whose main language family is that of the homeland. "Families" counts the language families with at least 2 % of the followers. The full list is in `planning/religions/traditions.json`.
 
@@ -104,7 +104,17 @@ The 20 largest:
 - **Crossing many families:**
   - The monsoon keepers span 8 families: the monsoon power is fed wherever the monsoon falls.
   - The festival leagues, the contemplative school and the sea-lane cult cross 4–5 families each.
-- **The caravan faith** is now one tradition among many (28M). It still keeps a liturgical language from its homeland and a trading-city centre in south Bēsadō. **Room to push back:** a portable faith of an ascended founder, carried by caravans, is the most plausible candidate for one larger tradition. I can let it grow back to 100–150M (about 5 %) if you want one faith with a wider reach.
+- **The caravan faith** is the one wider faith, by your choice: 164M followers, 6.5 % of the world, across 9 language families. Only 10 % of its followers speak the language family of its homeland. It is the portable faith of an ascended founder, carried by caravans. It took root in four trading cities, three of them in Ēkudō, which now holds 52 % of its followers. It is split into six denominations: regional churches around the homeland, the trading cities and its far frontier, each with its own main language. The inspect panel names the denomination.
+
+  | Denomination | Seat | Followers | Main language family |
+  |---|---|---|---|
+  | 1 | homeland, northwest Bēsadō | 51M | Family 15 (northwest Bēsadō steppe herders) |
+  | 2 | trading city, northwest Ēkudō | 42M | Family 7 (northwest Ēkudō grain farmers) |
+  | 3 | frontier, west Bēsadō | 25M | Family 2 (west Bēsadō grain farmers) |
+  | 4 | trading city, north Ēkudō | 25M | Family 10 (north Ēkudō grain farmers) |
+  | 5 | trading city, south Ēkudō | 12M | Family 1 (northwest Ēkudō grain farmers) |
+  | 6 | trading city, south Ēkudō | 6M | Family 18 (northeast Ēkudō grain farmers) |
+
 - **Grave-Fog Valley** itself is Gordër country, so the cult of the visible dead is rooted in the nearest human land.
 - **The third bright spring** (1.8° N, 113.05° E) lies in Gulikhē country and has no human tradition; it is holy to the Gulikhē.
 

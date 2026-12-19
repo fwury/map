@@ -20,7 +20,7 @@ writes the religions themselves (doctrine, practice, names, history). Read these
   - `followers`, `regions_majority`, `regions_present`;
   - `homeland_language` (the Stage 12 family label), `liturgical_language` (whether it carries one);
   - `followers_in_homeland_family`, `language_families_reached`, `top_language_families`;
-  - `by_continent`, `second_centres` (trading cities, missions, colonies).
+  - `by_continent`, `second_centres` (trading cities, missions, colonies), `denominations` (the caravan faith: six regional churches, each with seat and main language).
 - **people** (32): the own ways of peoples with languages of their own, with a one-line
   seed (`kind`).
 - **local** (15): the types of local tradition, with how many local traditions of each type

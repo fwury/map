@@ -101,7 +101,8 @@ GREAT = [
          start=(2500, 4500), budget=200, peak=0.75, liturgy=False, place="a bright spring",
          note="the power of the bright spring, fed by pilgrims"),
     dict(key="caravan", kind="caravan founder-faith", powers="ascended founder", mode="trade", home=("place", 35.35, -102.15),
-         start=(1300, 1900), budget=420, peak=0.75, liturgy=True, place="Mirage Country",
+         start=(1300, 1900), budget=680, peak=0.85, liturgy=True, place="Mirage Country", centres_n=4,
+         denominations=6,
          note="an ascended merchant-lawgiver, portable because he belongs to no place; its holy city is the mirage"),
     dict(key="state-1", kind="state god-husbandry", powers="husbandry", mode="state", home=("hearth", 0), start=(2500, 4200),
          budget=260, peak=0.75, liturgy=True,
@@ -588,7 +589,7 @@ def run(n: int = 2048) -> dict:
         reach[~np.isfinite(d)] = 0
         # second centres: far trading cities where the faith took root and spread again
         # (trade, sea lanes, missions), and colonies of a state cult across the sea
-        n2 = {"trade": 2, "maritime": 2, "monastic": 1, "elite": 1, "state": 1}.get(G["mode"], 0)
+        n2 = G.get("centres_n", {"trade": 2, "maritime": 2, "monastic": 1, "elite": 1, "state": 1}.get(G["mode"], 0))
         G["centres"] = []
         if n2:
             if G["mode"] == "state":
@@ -598,7 +599,7 @@ def run(n: int = 2048) -> dict:
             else:
                 ok = (city > 2e5) & (d > 1.6 * bud) & (d < 5 * bud)
                 kind2 = "mission" if G["mode"] == "monastic" else "trading city"
-            ok &= share.sum(1) < 0.3
+            ok &= share.sum(1) < (0.6 if G.get("denominations") else 0.3)
             cand = np.where(ok)[0]
             cand = cand[np.argsort(-city[cand] * np.exp(rng.normal(0, 0.7, len(cand))))]
             for c_ in cand:
@@ -610,7 +611,7 @@ def run(n: int = 2048) -> dict:
                     G["centres"].append(int(c_))
             if G["centres"]:
                 d2 = dijkstra(Gr, indices=G["centres"], min_only=True, limit=bud)
-                frac2 = 0.3 if G["mode"] == "state" else 0.4
+                frac2 = 0.3 if G["mode"] == "state" else (0.6 if G.get("denominations") else 0.4)
                 r2 = 0.8 / (1 + np.exp((d2 / (frac2 * bud) - 1) * 6))
                 r2[~np.isfinite(d2)] = 0
                 reach = np.maximum(reach, r2)
@@ -626,6 +627,7 @@ def run(n: int = 2048) -> dict:
         share *= (1 - new)[:, None]
         share[:, gi] += new
         G["d"] = d
+        G["G"] = Gr
         log(f"  {G['key']:12s} {G['start_y']:5d} y  home {lat[G['home_r']]:6.1f},{lon[G['home_r']]:7.1f}  "
             f"regions {(new > 0.05).sum():5d}  followers {(new * reg_pop).sum() / 1e6:6.1f}M  centres {len(G['centres'])}")
 
@@ -643,6 +645,38 @@ def run(n: int = 2048) -> dict:
     for k, o in enumerate(own):
         gp += share * (o["pop"] * o["conv"])[:, None]
         sp_pop[k] = (o["pop"] * (1 - share.sum(1) * o["conv"])).sum()
+    # denominations of the larger faiths: regional churches around the homeland, the second
+    # centres and the farthest reaches, split on the faith's own travel graph
+    denom = {}
+    for gi, G in enumerate(great):
+        nd = G.get("denominations")
+        if not nd:
+            continue
+        mem = share[:, gi] > 0.03
+        seeds_ = [G["home_r"]] + [c_ for c_ in G["centres"] if mem[c_]]
+        dd = dijkstra(G["G"], indices=seeds_, min_only=True)
+        while len(seeds_) < nd:
+            cand_ = np.where(mem & np.isfinite(dd), dd * np.sqrt(gp[:, gi] + 1), -1)
+            nx = int(np.argmax(cand_))
+            if cand_[nx] <= 0:
+                break
+            seeds_.append(nx)
+            dd = np.minimum(dd, dijkstra(G["G"], indices=nx))
+        _, _, src_ = dijkstra(G["G"], indices=seeds_, min_only=True, return_predecessors=True)
+        fol_ = [float(gp[mem & (src_ == q), gi].sum()) for q in seeds_]
+        rank_ = np.argsort(-np.array(fol_))
+        num_ = {seeds_[q]: i + 1 for i, q in enumerate(rank_)}
+        dl = np.full(NR, -1)
+        dl[mem] = [num_.get(int(q), -1) for q in src_[mem]]
+        denom[gi] = dl
+        G["denoms"] = [dict(code=num_[seeds_[q]], centre={"lat": round(float(lat[seeds_[q]]), 2),
+                                                        "lon": round(float(lon[seeds_[q]]), 2), "where": where(seeds_[q])},
+                            seat="homeland" if seeds_[q] == G["home_r"] else
+                            ("trading city" if seeds_[q] in G["centres"] else "frontier"),
+                            followers=int(fol_[q]),
+                            main_language=lfams[int(np.bincount(np.maximum(lfam[mem & (src_ == seeds_[q])], 0),
+                                                                weights=gp[mem & (src_ == seeds_[q]), gi]).argmax())]["label"])
+                       for q in rank_]
     for r in range(NR):
         if pop[r] <= 0:
             reg.append([]); continue
@@ -660,7 +694,8 @@ def run(n: int = 2048) -> dict:
             reg.append([]); continue
         top = sorted(ent.items(), key=lambda kv: -kv[1])
         dominant[r] = top[0][0]
-        reg.append([[k_, round(v / tt * 100, 1)] for k_, v in top[:5] if v / tt >= 0.01])
+        reg.append([[k_, round(v / tt * 100, 1)] + ([f"denomination {denom[k_][r]}"] if k_ in denom and denom[k_][r] > 0 else [])
+                    for k_, v in top[:5] if v / tt >= 0.01])
     gp_people = gp.sum(0)
     for j in range(len(FOLK)):
         mm = folk == j
@@ -697,6 +732,7 @@ def run(n: int = 2048) -> dict:
             homeland={"lat": round(la, 2), "lon": round(lo, 2), "where": where(h), "place": G.get("place")},
             start_years_ago=G["start_y"], followers=int(fol.sum()),
             regions_majority=majority,
+            denominations=G.get("denoms"),
             second_centres=[{"lat": round(float(lat[c_]), 2), "lon": round(float(lon[c_]), 2), "where": where(c_),
                              "kind": "colony" if G["mode"] == "state" else
                              ("mission" if G["mode"] == "monastic" else "trading city")} for c_ in G["centres"]], regions_present=int((share[:, gi] > 0.05).sum()),

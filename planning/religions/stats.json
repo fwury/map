@@ -2,336 +2,336 @@
  "great_traditions": 80,
  "local_traditions": 1200,
  "peoples_ways": 32,
- "followers_great_share": 0.422,
- "followers_local_share": 0.379,
- "followers_peoples_share": 0.199,
- "regions_great_main": 8977,
+ "followers_great_share": 0.451,
+ "followers_local_share": 0.355,
+ "followers_peoples_share": 0.194,
+ "regions_great_main": 10699,
  "no_human_homeland": [
   "spring-east"
  ],
  "great": [
   [
-   "Tradition 1 (ancestor-state cult, west Selidō)",
-   69472312,
+   "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+   163489617,
+   0.102,
+   9
+  ],
+  [
+   "Tradition 2 (ancestor-state cult, west Selidō)",
+   69338741,
    0.719,
    4
   ],
   [
-   "Tradition 2 (monsoon keepers, southwest Ēkudō)",
-   63985460,
-   0.329,
-   8
-  ],
-  [
    "Tradition 3 (rebirth lineages, southwest Ēkudō)",
-   63413012,
+   63433669,
    0.536,
    2
   ],
   [
-   "Tradition 4 (law-keeping community, northeast Ēkudō)",
-   54432447,
-   0.931,
+   "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+   63055439,
+   0.334,
+   8
+  ],
+  [
+   "Tradition 5 (law-keeping community, northeast Ēkudō)",
+   53372508,
+   0.94,
    2
   ],
   [
-   "Tradition 5 (state god-husbandry, northeast Ēkudō)",
-   54065062,
-   0.942,
-   1
-  ],
-  [
-   "Tradition 6 (temple pantheon and oracles, west Bēsadō)",
-   50994314,
-   0.963,
+   "Tradition 6 (state god-husbandry, northeast Ēkudō)",
+   52281160,
+   0.941,
    1
   ],
   [
    "Tradition 7 (diviners' network, northeast Ēkudō)",
-   47517545,
-   0.953,
+   46372296,
+   0.954,
    3
   ],
   [
-   "Tradition 8 (festival league, northwest Ēkudō)",
-   41145188,
-   0.432,
+   "Tradition 8 (temple pantheon and oracles, west Bēsadō)",
+   42888930,
+   0.962,
+   1
+  ],
+  [
+   "Tradition 9 (festival league, northwest Ēkudō)",
+   34172349,
+   0.452,
    4
   ],
   [
-   "Tradition 9 (festival league, south Ēkudō)",
-   33860140,
-   0.534,
+   "Tradition 10 (festival league, south Ēkudō)",
+   32978022,
+   0.548,
    5
   ],
   [
-   "Tradition 10 (caravan founder-faith, northwest Bēsadō)",
-   27901058,
-   0.403,
-   4
+   "Tradition 11 (ancestor ladder, south Ēkudō)",
+   25261581,
+   0.918,
+   3
   ],
   [
-   "Tradition 11 (lineage married to a power, west Bēsadō)",
-   25843498,
+   "Tradition 12 (lineage married to a power, west Bēsadō)",
+   22533963,
    1.0,
    1
   ],
   [
-   "Tradition 12 (ancestor ladder, south Ēkudō)",
-   25131394,
-   0.923,
-   3
-  ],
-  [
-   "Tradition 13 (bound-god wardens, northwest Ēkudō)",
-   24618117,
-   0.91,
-   3
-  ],
-  [
-   "Tradition 14 (rebirth lineages, northeast Ēkudō)",
-   22049414,
+   "Tradition 13 (rebirth lineages, northeast Ēkudō)",
+   22030768,
    0.927,
    2
   ],
   [
-   "Tradition 15 (contemplative school, southeast Bēsadō)",
-   21252091,
-   0.426,
-   5
-  ],
-  [
-   "Tradition 16 (diviners' network, north Ēkudō)",
-   20051435,
-   0.773,
+   "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+   21978582,
+   0.919,
    3
   ],
   [
-   "Tradition 17 (mourning cult of a fallen god, southeast Ēkudō)",
+   "Tradition 15 (contemplative school, southeast Bēsadō)",
+   21272760,
+   0.427,
+   5
+  ],
+  [
+   "Tradition 16 (mourning cult of a fallen god, southeast Ēkudō)",
    19792883,
    0.535,
    2
   ],
   [
-   "Tradition 18 (mask-feeders, central Selidō)",
-   19652294,
+   "Tradition 17 (mask-feeders, central Selidō)",
+   19578655,
    0.462,
    2
   ],
   [
-   "Tradition 19 (spring pilgrimage faith, west Bēsadō)",
-   19125829,
-   0.995,
-   1
-  ],
-  [
-   "Tradition 20 (lineage law, northwest Ēkudō)",
-   18226928,
-   0.951,
-   2
-  ],
-  [
-   "Tradition 21 (sea-lane cult, island)",
-   16514420,
-   0.088,
-   5
-  ],
-  [
-   "Tradition 22 (memory school, east Selidō)",
+   "Tradition 18 (memory school, east Selidō)",
    16324338,
    0.952,
    2
   ],
   [
-   "Tradition 23 (name-forgetters, north Ēkudō)",
-   14167418,
-   0.996,
+   "Tradition 19 (spring pilgrimage faith, west Bēsadō)",
+   15791516,
+   0.995,
    1
   ],
   [
-   "Tradition 24 (dream readers, north Bēsadō)",
-   13063381,
-   0.954,
+   "Tradition 20 (diviners' network, north Ēkudō)",
+   14887613,
+   0.74,
+   3
+  ],
+  [
+   "Tradition 21 (lineage law, northwest Ēkudō)",
+   12474426,
+   0.936,
    2
   ],
   [
-   "Tradition 25 (god-king conduit, southeast Ēkudō)",
-   12341880,
-   0.683,
+   "Tradition 22 (dream readers, north Bēsadō)",
+   12281792,
+   0.956,
+   2
+  ],
+  [
+   "Tradition 23 (sea-lane cult, island)",
+   12109821,
+   0.112,
+   5
+  ],
+  [
+   "Tradition 24 (god-king conduit, southeast Ēkudō)",
+   11777150,
+   0.714,
    4
   ],
   [
+   "Tradition 25 (name-forgetters, north Ēkudō)",
+   11363629,
+   0.998,
+   1
+  ],
+  [
    "Tradition 26 (lineage law, southeast Bēsadō)",
-   11160928,
+   11201994,
    0.759,
    5
   ],
   [
-   "Tradition 27 (storm-oath brotherhood, large-island)",
-   11090020,
-   0.79,
-   3
-  ],
-  [
-   "Tradition 28 (lineage law, northwest Ēkudō)",
-   10267024,
-   0.987,
-   1
-  ],
-  [
-   "Tradition 29 (ascetic wanderers, south Ēkudō)",
-   10232978,
+   "Tradition 27 (ascetic wanderers, south Ēkudō)",
+   10232666,
    0.973,
    2
   ],
   [
-   "Tradition 30 (festival league, southeast Ēkudō)",
-   10143260,
-   0.367,
-   4
+   "Tradition 28 (storm-oath brotherhood, large-island)",
+   10202159,
+   0.785,
+   3
   ],
   [
-   "Tradition 31 (school of the clean death, central Selidō)",
+   "Tradition 29 (school of the clean death, central Selidō)",
    10003641,
    0.704,
    5
   ],
   [
-   "Tradition 32 (mask-feeders, west Ēkudō)",
-   9810936,
-   0.989,
-   1
+   "Tradition 30 (festival league, southeast Ēkudō)",
+   9915534,
+   0.375,
+   4
   ],
   [
-   "Tradition 33 (ancestor ladder, northwest Bēsadō)",
-   9743884,
+   "Tradition 31 (ancestor ladder, northwest Bēsadō)",
+   9452015,
    0.959,
    2
   ],
   [
-   "Tradition 34 (diviners' network, southeast Bēsadō)",
-   9302182,
+   "Tradition 32 (diviners' network, southeast Bēsadō)",
+   9319856,
    0.995,
    1
   ],
   [
-   "Tradition 35 (ascetic wanderers, central Nuzudō)",
-   8864864,
-   0.918,
+   "Tradition 33 (mask-feeders, west Ēkudō)",
+   8952245,
+   0.989,
+   1
+  ],
+  [
+   "Tradition 34 (ascetic wanderers, central Nuzudō)",
+   8175047,
+   0.95,
    2
   ],
   [
-   "Tradition 36 (spring-keepers' covenant, west Bēsadō)",
-   8347351,
-   0.186,
-   3
-  ],
-  [
-   "Tradition 37 (ancestor ladder, southeast Ēkudō)",
+   "Tradition 35 (ancestor ladder, southeast Ēkudō)",
    8002898,
    0.515,
    7
   ],
   [
-   "Tradition 38 (healing order, southwest Ēkudō)",
-   7999006,
+   "Tradition 36 (healing order, southwest Ēkudō)",
+   8002821,
    1.0,
    1
   ],
   [
-   "Tradition 39 (absorption cult, east Ēkudō)",
-   7757037,
+   "Tradition 37 (absorption cult, east Ēkudō)",
+   7757048,
    0.893,
    3
   ],
   [
-   "Tradition 40 (city-power cult, northeast Ēkudō)",
-   7678947,
+   "Tradition 38 (city-power cult, northeast Ēkudō)",
+   7662363,
    1.0,
    1
   ],
   [
+   "Tradition 39 (lineage law, northwest Ēkudō)",
+   7498048,
+   0.983,
+   1
+  ],
+  [
+   "Tradition 40 (spring-keepers' covenant, west Bēsadō)",
+   6821903,
+   0.191,
+   3
+  ],
+  [
    "Tradition 41 (peace communes, north Ēkudō)",
-   7264987,
-   0.348,
+   6638345,
+   0.359,
    3
   ],
   [
-   "Tradition 42 (dream readers, east Bēsadō)",
-   6622688,
-   0.547,
-   2
-  ],
-  [
-   "Tradition 43 (dream readers, central Bēsadō)",
-   6602814,
-   0.732,
-   3
-  ],
-  [
-   "Tradition 44 (name-forgetters, southeast Ēkudō)",
+   "Tradition 42 (name-forgetters, southeast Ēkudō)",
    6599463,
    0.944,
    2
   ],
   [
-   "Tradition 45 (cult of the visible dead, north Ēkudō)",
-   6175348,
-   0.025,
-   4
-  ],
-  [
-   "Tradition 46 (name-forgetters, north Selidō)",
-   5914026,
-   0.97,
+   "Tradition 43 (dream readers, east Bēsadō)",
+   6551346,
+   0.539,
    2
   ],
   [
-   "Tradition 47 (memory school, southeast Bēsadō)",
-   5458166,
+   "Tradition 44 (dream readers, central Bēsadō)",
+   5976421,
+   0.753,
+   3
+  ],
+  [
+   "Tradition 45 (name-forgetters, north Selidō)",
+   5873038,
+   0.972,
+   2
+  ],
+  [
+   "Tradition 46 (memory school, southeast Bēsadō)",
+   5448502,
    0.825,
    2
   ],
   [
-   "Tradition 48 (bargain courts, west Selidō)",
-   5169913,
+   "Tradition 47 (bargain courts, west Selidō)",
+   5169868,
    0.941,
    2
   ],
   [
-   "Tradition 49 (veneration of living beings, central Ēkudō)",
-   5129029,
-   0.79,
-   2
+   "Tradition 48 (cult of the visible dead, north Ēkudō)",
+   5085728,
+   0.014,
+   1
   ],
   [
-   "Tradition 50 (sacrificial temple cult, southeast Bēsadō)",
-   4653172,
-   0.933,
-   2
+   "Tradition 49 (sacrificial temple cult, southeast Bēsadō)",
+   4916530,
+   0.885,
+   3
   ],
   [
-   "Tradition 51 (guest-right covenant, west Ēkudō)",
-   4370337,
-   0.868,
-   2
-  ],
-  [
-   "Tradition 52 (city-power cult, southeast Bēsadō)",
-   4247105,
-   0.549,
+   "Tradition 50 (city-power cult, southeast Bēsadō)",
+   4072268,
+   0.576,
    5
   ],
   [
+   "Tradition 51 (guest-right covenant, west Ēkudō)",
+   4003030,
+   0.881,
+   2
+  ],
+  [
+   "Tradition 52 (veneration of living beings, central Ēkudō)",
+   3821951,
+   0.777,
+   2
+  ],
+  [
    "Tradition 53 (ascetic wanderers, southeast Bēsadō)",
-   3758316,
-   0.506,
+   3783782,
+   0.505,
    3
   ],
   [
    "Tradition 54 (civic philosophy, central Nuzudō)",
-   3649659,
-   0.979,
+   3321278,
+   0.984,
    1
   ],
   [
@@ -347,165 +347,165 @@
    3
   ],
   [
-   "Tradition 57 (mediums of a strange power, central Bēsadō)",
-   3177799,
-   0.38,
-   4
-  ],
-  [
-   "Tradition 58 (tithe to the strongest, southeast Selidō)",
+   "Tradition 57 (tithe to the strongest, southeast Selidō)",
    2982929,
    0.238,
    3
   ],
   [
-   "Tradition 59 (mystery initiation, south Ēkudō)",
+   "Tradition 58 (mystery initiation, south Ēkudō)",
    2957876,
    0.364,
    3
   ],
   [
-   "Tradition 60 (tithe to the strongest, south Ēkudō)",
-   2803370,
+   "Tradition 59 (tithe to the strongest, south Ēkudō)",
+   2803429,
    0.999,
    1
   ],
   [
-   "Tradition 61 (warrior brotherhood, south Ēkudō)",
+   "Tradition 60 (warrior brotherhood, south Ēkudō)",
    2653870,
    0.93,
    3
   ],
   [
-   "Tradition 62 (memory school, west Ēkudō)",
-   2501654,
-   1.0,
-   1
+   "Tradition 61 (mediums of a strange power, central Bēsadō)",
+   2559771,
+   0.347,
+   4
   ],
   [
-   "Tradition 63 (lineage married to a power, southeast Bēsadō)",
-   2468094,
-   0.912,
+   "Tradition 62 (lineage married to a power, southeast Bēsadō)",
+   2469354,
+   0.913,
    2
   ],
   [
-   "Tradition 64 (millenarian movement, large-island)",
-   2404801,
+   "Tradition 63 (millenarian movement, large-island)",
+   2384190,
    0.991,
    1
   ],
   [
-   "Tradition 65 (herders' prophet movement, northwest Ēkudō)",
-   2107312,
-   0.887,
-   2
-  ],
-  [
-   "Tradition 66 (peace communes, southwest Ēkudō)",
-   1915729,
+   "Tradition 64 (peace communes, southwest Ēkudō)",
+   1915712,
    0.934,
    2
   ],
   [
-   "Tradition 67 (healing order, central Ēkudō)",
-   1749761,
-   0.45,
+   "Tradition 65 (memory school, west Ēkudō)",
+   1783018,
+   1.0,
+   1
+  ],
+  [
+   "Tradition 66 (herders' prophet movement, northwest Ēkudō)",
+   1692075,
+   0.874,
    2
   ],
   [
-   "Tradition 68 (self-ascension sect, southwest Ēkudō)",
-   1458593,
+   "Tradition 67 (self-ascension sect, southwest Ēkudō)",
+   1459677,
    0.797,
    2
   ],
   [
-   "Tradition 69 (mystery initiation, southwest Ēkudō)",
-   1393225,
-   0.665,
+   "Tradition 68 (mystery initiation, southwest Ēkudō)",
+   1403649,
+   0.664,
    2
   ],
   [
-   "Tradition 70 (healing order, west Selidō)",
+   "Tradition 69 (healing order, west Selidō)",
    1224220,
    1.0,
    1
   ],
   [
+   "Tradition 70 (healing order, central Ēkudō)",
+   1178780,
+   0.483,
+   2
+  ],
+  [
    "Tradition 71 (witness and oath faith, northwest Bēsadō)",
-   1204119,
+   1126245,
    1.0,
    1
   ],
   [
    "Tradition 72 (god-farmers' guild, southeast Ēkudō)",
-   1186065,
-   0.462,
+   1060827,
+   0.429,
    4
   ],
   [
-   "Tradition 73 (star reckoners, north Bēsadō)",
-   1178069,
-   0.609,
-   3
-  ],
-  [
-   "Tradition 74 (rebirth lineages, south Ēkudō)",
+   "Tradition 73 (rebirth lineages, south Ēkudō)",
    891324,
    1.0,
    1
   ],
   [
+   "Tradition 74 (star reckoners, north Bēsadō)",
+   885291,
+   0.68,
+   4
+  ],
+  [
    "Tradition 75 (eclipse-hour faith, island)",
-   695143,
-   0.113,
+   704895,
+   0.106,
    2
   ],
   [
    "Tradition 76 (peace communes, north Selidō)",
-   660747,
+   651328,
    0.999,
    1
   ],
   [
    "Tradition 77 (the godless Quiet, island)",
-   244551,
+   244554,
    0.848,
    2
   ],
   [
    "Tradition 78 (millenarian movement, island)",
-   226395,
-   0.119,
+   196429,
+   0.13,
    2
   ],
   [
-   "Tradition 79 (herd-migration power, northwest Ēkudō)",
-   156554,
+   "Tradition 79 (ecstatic trance-dance, east Bēsadō)",
+   108312,
    1.0,
    1
   ],
   [
-   "Tradition 80 (ecstatic trance-dance, east Bēsadō)",
-   108750,
+   "Tradition 80 (herd-migration power, northwest Ēkudō)",
+   95437,
    1.0,
    1
   ]
  ],
  "local": {
-  "ancestors": 179299996,
-  "hearth": 292400094,
-  "place": 141763949,
-  "shamanic": 24190149,
-  "sky": 13720929,
-  "rains": 156775007,
-  "masks": 84431535,
-  "sea": 2427881,
-  "taboo": 1341241,
-  "sacrifice": 754190,
-  "peaks": 11365775,
-  "sites": 606200,
-  "gift": 735040,
-  "custom": 14529849,
-  "waters": 22726431
+  "ancestors": 165035831,
+  "hearth": 277423583,
+  "place": 135957334,
+  "shamanic": 20994925,
+  "sky": 12202904,
+  "rains": 140153207,
+  "masks": 82316693,
+  "sea": 2276867,
+  "taboo": 1372885,
+  "sacrifice": 567931,
+  "peaks": 11479667,
+  "sites": 542351,
+  "gift": 514324,
+  "custom": 14387692,
+  "waters": 21594587
  }
 }
