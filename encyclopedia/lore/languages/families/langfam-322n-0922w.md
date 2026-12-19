@@ -40,3 +40,239 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (67 % of its borders), [[langfam-290n-0901w|Family 39 (Talkhē 1)]] (33 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. Like its neighbour [[langfam-290n-0901w|Family 39 (Talkhē 1)]], it is a survivor of the older mosaic, at least nine thousand years old, and its speakers are [[talkhe]]. The two families are not related. Scholars have looked for a link for centuries and found nothing but a handful of loans: the Talkhē once spoke many families, and these two are what is left. Because Talkhē live three hundred years and change their speech slowly, this one too is reconstructed more firmly than its age would suggest. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | at least 9,000 years ago, around 32°N 92°W |
+| Homeland | dry shrubland and steppe, with cold desert to the south; herding goats, sheep and cattle, with some farming |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; low-pitched pitch accent; long vowels |
+| Signature | generation person: pronouns and verbs mark the generation of the person meant, counted from the speaker |
+| Neighbours then | the unrelated Talkhē of Family 39 to the south-east; human foragers of the plains, whose languages have vanished |
+
+### Sounds
+
+**Consonants.** Twenty. The family's mark is a full row of **retroflex** consonants, written with a dot below. They are made with the tip of the tongue curled back against the roof of the mouth.
+
+| | Labial | Alveolar | Retroflex | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ṭ* | \**k* | |
+| Voiced stop | \**b* | \**d* | \**ḍ* | \**g* | |
+| Nasal | \**m* | \**n* | \**ṇ* | \**ŋ* | |
+| Fricative | | \**s* | \**ṣ* | | \**h* |
+| Liquid | | \**l*, \**r* | \**ḷ* | | |
+| Glide | \**w* | \**y* | | | |
+
+*ŋ* is the *ng* of *sing*, and *y* is /j/.
+
+**Vowels.** Five, *i e a o u*, each short or long. Long vowels are written double: \**kaaṣi* (goat).
+
+**Pitch accent.** Each word has at most one **low** syllable, marked with a grave accent (*à*). The other syllables are spoken high. Most pitch-accent languages mark a high syllable; this one marks a low one, which gives Talkhē speech its deep, dropping sound to outsiders. Some words have no low syllable at all. The accent distinguishes words: \**ṭàaḷu* (herd) against \**ṭaaḷù* (dust). On a long vowel the low pitch falls on its first half.
+
+**Syllables.** CV, CVV or CVC. A syllable may end only in *n*, *ṇ*, *ŋ*, *l*, *ḷ* or *r*, and there are no clusters at the start of a word. Roots are typically one long syllable and one short: \**hòoṇa* (camp), \**ḷoori* (water).
+
+### Nouns
+
+Nouns take a plural suffix and then a case suffix. None of these suffixes carries the low accent, so the noun keeps its own.
+
+| Case | Suffix | Example |
+|---|---|---|
+| Nominative | none | \**kaaṣi* a goat |
+| Accusative | \**-ko* | \**kaaṣi-ko* (someone drives) the goat |
+| Genitive | \**-ṇa* | \**ṇàa-ṇa ṭàaḷu* my herd |
+| Dative | \**-ree* | \**ṇàa-ree* to me |
+| Locative | \**-ḍu* | \**hòoṇa-ḍu* in the camp |
+| Ablative | \**-tooŋ* | \**kuuṇi-tooŋ* from the well |
+| Comitative | \**-saa* | \**ṇuu-saa* with a sibling |
+
+The plural is \**-ḷuu*: \**kaaṣi-ḷuu-ko* (the goats, as object).
+
+### Pronouns: generation person
+
+With three-hundred-year lives, a Talkhē camp held five or six generations alive at once. The grammar made every mention of a person say which generation they belonged to, counted from the speaker. This is **generation person**: where most languages distinguish only "I", "you" and "he or she", this one adds a generation to "you" and "he or she".
+
+The generations were pictured as the courses of a stone wall, the older ones lying deeper. The marker for the parents' generation is \**ḍùu*, "lower course"; the younger generations are "higher".
+
+| Generation | Marker | "You" | "He, she" |
+|---|---|---|---|
+| Great-grandparents and deeper | \**-kòoru* | \**tii-kòoru* | \**ŋaa-kòoru* |
+| Grandparents | \**-ṭàami* | \**tii-ṭàami* | \**ŋaa-ṭàami* |
+| Parents | \**-ḍùu* | \**tii-ḍùu* | \**ŋaa-ḍùu* |
+| One's own | none | \**tii* | \**ŋaa* |
+| Children | \**-sii* | \**tii-sii* | \**ŋaa-sii* |
+| Grandchildren | \**-ṇee* | \**tii-ṇee* | \**ŋaa-ṇee* |
+| Great-grandchildren and higher | \**-yuu* | \**tii-yuu* | \**ŋaa-yuu* |
+
+Plurals add \**-ḷuu*: \**ŋaa-ḍùu-ḷuu*, "they of the parents' generation". The first person is \**ṇàa* (I). It has two plurals: \**ṇàa-ḷuu*, "we of one generation", and \**ṇàa-ṭoo*, "we of many generations", from \**ṭoo*, the "stack" of all the generations in one camp.
+
+The markers carry their own pitch: the deeper generations are low, the higher ones are not. Talkhē say that one speaks of elders "in the low voice".
+
+### Verbs
+
+The verb comes last:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Negation | \**-maa* |
+| Aspect | \**-ṇu* (completed), \**-ra* (ongoing), \**-kii* (future) |
+| Person | \**-yo* (I, we), \**-ti* (you), \**-ŋa* (he, she, they) |
+| Generation | the markers above, after "you" and "he, she"; \**-ṭoo* after "we" for several generations |
+| Question | \**-ho* |
+
+The verb agrees with its subject in generation as well as person:
+- \**ṭàaḷ-ṇu-ŋa-sii*, "he or she of my children's generation drove (the herd)";
+- \**ṭaaḷ-ṇu-ŋa-kòoru*, "he or she of my great-grandparents' generation drove (the herd)".
+
+**Dominant low.** The elder markers overrule the word's own accent. A word can have only one low syllable, so when \**-ṭàami*, \**-ḍùu* or \**-kòoru* is added, the root loses its low pitch, as \**ṭàaḷ-* does above. Every verb about an elder therefore ends on a low, falling note.
+
+### Kinship
+
+The kin terms are built on generation, and they extend as far as the living generations do. One root, \**ṇuu* (kin), takes the generation markers. A suffix gives sex, \**-ro* (male) or \**-ḷe* (female), and the prefix \**kaa-* (own, direct) can single out the direct line when it matters.
+
+| Term | Covers |
+|---|---|
+| \**ṇuu* | sibling or cousin: any kin of one's own generation |
+| \**ṇuu-ḍùu-ro*, \**ṇuu-ḍùu-ḷe* | father, uncles; mother, aunts |
+| \**kaa-ṇuu-ḍùu-ro* | one's own father, when it must be said |
+| \**ṇuu-ṭàami* | any kin of the grandparents' generation |
+| \**ṇuu-kòoru* | any kin of the great-grandparents' generation or deeper |
+| \**ṇuu-sii* | child, nephew or niece |
+| \**ṇuu-ṇee*, \**ṇuu-yuu* | grandchild; great-grandchild |
+
+Lineal and collateral relatives (one's own parents against their siblings) are normally not told apart. Generation is what counts.
+
+### Numbers
+
+The family counts in tens. Larger numbers put the multiplier first: \**ṣaari-ruuṇ* (20, "two tens"), \**ruuṇ ṭòola* (13, "ten three"). Herders kept tallies of their animals in tens.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**hùuṇ* | 2 \**ṣaari* | 3 \**ṭòola* | 4 \**ḍeeŋ* | 5 \**pàaḷa* |
+| 6 \**ṇooṣi* | 7 \**gùuḷe* | 8 \**ṭiiran* | 9 \**ḍàaki* | 10 \**ruuṇ* |
+
+A hundred is \**ṣèeṇu* and a thousand \**yàaṇa*.
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives and relative clauses come before the noun, and case suffixes after it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋaa-ṭàami ṇàa-ree ḷoori-ko puur-ṇu-ŋa-ṭàami.* | 3-G+2 1SG-DAT water-ACC give-PFV-3-G+2 | One of my grandparents' generation gave me water. |
+| \**Ŋaa-sii kaaṣi-ḷuu-ko ṭàaḷ-ṇu-ŋa-sii.* | 3-G−1 goat-PL-ACC herd-PFV-3-G−1 | One of my children's generation drove the goats. |
+| \**Ŋaa-kòoru kaaṣi-ḷuu-ko ṭaaḷ-ṇu-ŋa-kòoru.* | 3-G+3 goat-PL-ACC herd-PFV-3-G+3 | One of my great-grandparents' generation drove the goats. |
+| \**Tii-ḍùu ḍaan-kii-ti-ḍùu-ho?* | 2-G+1 come-FUT-2-G+1-Q | Will you (of my parents' generation) come? |
+| \**Ṇàa-ṭoo hùuṇ hòoṇa-ḍu ṇaar-ra-yo-ṭoo.* | 1-STACK one camp-LOC dwell-IPFV-1-STACK | We of all generations live in one camp. |
+| \**Ṇàa-ṇa ṇuu-ro ŋaa-ṇee-ko kaal-ṇu-ŋa.* | 1SG-GEN kin-M 3-G−2-ACC see-PFV-3 | My brother saw one of my grandchildren's generation. |
+
+### Speech and use
+
+- **Address by generation.** People of other generations were addressed by generation, never by name: an elder was \**tii-ṭàami*, "you of the grandparents' generation", or \**ṇuu-ṭàami*, "grandparent-kin". Names were used only within one's own generation, where they were a mark of equality. Calling an elder by name treated them as one's own generation, which was presumptuous. Calling someone younger by an elder's marker was mockery.
+- **Reckoning a stranger.** Strangers had to settle their generations before they could speak properly at all, since every "you" and every verb needed a marker. They reckoned it from a well-known elder whom both could count from, often the founder of a well or a camp who was still alive: "I am three courses above the Well-Founder", "and I am two". The difference set the markers. Until it was settled, both used the parents'-generation marker to each other, a polite "mutual deepening" that put each below the other.
+- **The low voice.** Speaking to an elder in a high, raised voice treated them as younger, and was rude in a way that went beyond loudness. The young spoke to the old in their lowest register, so the pitch of the voice matched the pitch of the grammar.
+- **The generation ladder.** In serious matters, such as herd rights, marriages and disputes, no one spoke directly to someone more than two generations away. A great-grandchild's request went to the great-grandparent through the generations between. A message that skipped a course of the wall was taken as a slight to the course it skipped.
+- **Talk within a generation.** Within one generation speech was free, joking was common, and herds were often held in common by all the siblings and cousins of one generation.
+
+### Vocabulary
+
+The vocabulary is that of herders in dry shrubland and steppe, with a little farming by springs and ditches. It is rich in words for herds, milk, wells, thornbush and dust, and has no inherited words for the sea or for deep forest.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ḍaaṇo* | person, Talkhē | |
+| \**ṇuu* | kin; sibling, cousin | Takes the generation markers |
+| \**ṭoo* | stack: all the generations of one camp | |
+| \**kooḷa* | spouse | |
+| \**ḍùu* | lower course of a wall; the parents' generation | |
+| \**kòoṇ* | head | |
+| \**ṭeeli* | eye | |
+| \**ḷeeḍa* | ear | |
+| \**waaḷa* | mouth | |
+| \**hoori* | hand | |
+| \**ṭuuḍa* | foot | |
+| \**ṣiilu* | bone | |
+| \**pàaḍi* | skin; the mineral skin | |
+| \**reeŋa* | blood | |
+| \**ḍùuḷu* | heart | |
+| \**hàaṣi* | breath | |
+| \**kaaṣi* | goat | |
+| \**meeḷa* | sheep | |
+| \**ṇòoḍa* | cattle | |
+| \**ṭàaḷu* | herd | |
+| \**ṣuuri* | milk | |
+| \**kuḍi* | curd, cheese | |
+| \**poḷi* | wool | |
+| \**ṭeeŋ* | horn | |
+| \**gòoṭa* | fold, pen | |
+| \**ḷeeŋa* | pasture | |
+| \**hòoṇa* | camp | |
+| \**ḍaayi* | tent | |
+| \**ṣoon* | dog | |
+| \**ḷoori* | water | |
+| \**kuuṇi* | well | |
+| \**kiiḷa* | spring | |
+| \**ṭuuru* | dry gully | |
+| \**waaṭi* | rain | |
+| \**ṭaaḷù* | dust | |
+| \**suuli* | wind | |
+| \**kàaḍi* | thornbush | |
+| \**meeḍu* | shrub | |
+| \**ṇiiyo* | young grass; yellow-green | |
+| \**gàaṭu* | stone | |
+| \**poori* | salt | |
+| \**ṭiiḷa* | hill | |
+| \**yaaḷa* | plain | |
+| \**ḍòoŋa* | mountain | |
+| \**heeḷa* | sun | |
+| \**ṇòomi* | the great moon; a month | |
+| \**ṇoomi-sii* | the small moon | "The moon's child-generation" |
+| \**ṭiiṇi* | star | |
+| \**waaṇa* | sky | |
+| \**ḍiiyu* | day | |
+| \**ḍòoru* | night; black | |
+| \**ṭuuḷi* | year | |
+| \**seeḷu* | light; white | |
+| \**kàaṇi* | red | |
+| \**baaḷi* | grain | |
+| \**paaṇa* | field | |
+| \**kooḷu* | ditch, channel | |
+| \**àaḷ-* | be | |
+| \**ṇaar-* | dwell | |
+| \**kaal-* | see | |
+| \**ḍeeṇ-* | hear | |
+| \**ṭeer-* | know | |
+| \**biiḷ-* | say | |
+| \**kooḷ-* | eat | |
+| \**uuṇ-* | drink | |
+| \**ḍaan-* | come | |
+| \**ṣee-* | go | |
+| \**puur-* | give | |
+| \**gaḷ-* | take | |
+| \**ṭàaḷ-* | drive, herd | |
+| \**ṣuur-* | milk | From \**ṣuuri*, milk |
+| \**ḷoor-* | water (animals) | From \**ḷoori*, water |
+| \**ṇaaḍ-* | sleep | |
+| \**ṣiiḷ-* | be born | |
+| \**ṭàar-* | die | |
+
+**Colours.** There are five colour words: \**seeḷu* (light, white), \**ḍòoru* (dark, black), \**kàaṇi* (red), \**ṇiiyo* (yellow and green together, the colour of young grass in a dry land) and \**daavìn* (blue and grey together, the colour of sky and stone). The split differs from that of many five-colour languages, which join green with blue. Here green joins yellow, and blue joins grey.
+
+**Loans.** All the old loans come from Family 39:
+- \**daavìn* (blue-grey), from Family 39's \**ðâvin* (blue stone), with *d* for the foreign *ð*;
+- \**kaluuna* (chalk, lime), from \**kalūna*.
+
+Family 39 took \**ṭàaḷu* (herd) in return.
+
+### In the daughters
+
+- **Branch 46.1** (about 1.3 million speakers, centred around 30°N 93°W in forest and wooded grassland) has turned mostly to farming. It keeps generation person in its pronouns, but its verbs now agree only in person. Its speakers say this is because farming camps are smaller and hold fewer generations.
+- **Branch 46.2** (about 1.1 million, around 35°N 87°W, irrigated farming in dry shrubland) lies against branch 39.3 of Family 39. It borrowed that family's elder-witnessed evidential as a separate word, \**gooḍu*, "an elder saw it".
+- **Branch 46.3** (about 870,000, around 35°N 95°W, herding in thorn scrub) is the most conservative. It keeps all seven generation steps, the dominant low accent and the generation ladder.
+- **The western herding branches** (46.4 and 46.5, together about 155,000) have added a fourth step above and below. Branch 46.4, the farthest west, around 29°N 99°W, now distinguishes the great-great-grandparents' generation from the great-grandparents'.
+- **Branches 46.6 and 46.7** (about 30,000 each, in cold desert around 27°N 94–97°W) merged the retroflex consonants with the plain ones. The lost retroflexes left a trace in the pitch: a vowel that once followed one is now spoken low, so these languages have far more low syllables than the proto.

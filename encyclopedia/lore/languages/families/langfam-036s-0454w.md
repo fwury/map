@@ -45,3 +45,291 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (46 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (34 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (6 % of its borders), Family 104 (southeast Bēsadō lowland relics) (2 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (2 % of its borders), Family 178 (southeast Bēsadō highland isolate) (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known only by reconstruction, and only in outline. It was spoken nearly nine thousand years ago, and its daughters have had all that time to drift apart. Most of what follows rests on the two high branches in the homeland mountains, which changed least. Reconstructed forms are marked with an asterisk. Forms that rest on a single branch are marked (?).
+
+| | |
+|---|---|
+| Spoken | about 8,900 years ago, around 4°S 45°W |
+| Homeland | wet mountain forest, cloud forest and alpine meadow below glaciers, about 1,900 m up; foraging, hunting and small hillside gardens |
+| Typology | agglutinative and prefixing; ergative–absolutive; verb–subject–object; about twenty cases, all of them prefixes |
+| Signature | inherited-trait possession: a trait believed to come from a dead relative is possessed like a body part |
+| Neighbours then | lowland forest peoples to the east, whose last languages survive as Family 104 (southeast Bēsadō lowland relics); the highland people of Family 178 (southeast Bēsadō highland isolate) to the south; and the [[hirkhe]] of the hot country to the west |
+
+### Sounds
+
+**Consonants.** About 48, one of the largest sets reconstructed anywhere. Stops and affricates come in three series: voiced, plain and ejective. An ejective, written with an apostrophe, is made with the throat shut and popped open, which gives it a hard, clicking edge. Velars, uvulars and pharyngeals can also be made with rounded lips, written ʷ.
+
+| | Labial | Alveolar | Lateral | Postalveolar | Velar | Uvular | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|---|---|
+| Voiced stop | \**b* | \**d* | | | \**g*, \**gʷ* | | | |
+| Plain stop | \**p* | \**t* | | | \**k*, \**kʷ* | \**q*, \**qʷ* | | \**ʔ* |
+| Ejective stop | \**p'* | \**t'* | | | \**k'*, \**k'ʷ* | \**q'*, \**q'ʷ* | | |
+| Voiced affricate | | \**dz* | | \**dž* | | | | |
+| Plain affricate | | \**c* | \**ƛ* | \**č* | | | | |
+| Ejective affricate | | \**c'* | \**ƛ'* | \**č'* | | | | |
+| Voiceless fricative | | \**s* | \**ɬ* | \**š* | \**x*, \**xʷ* | \**χ*, \**χʷ* | \**ħ*, \**ħʷ* (?) | \**h* |
+| Voiced fricative | | \**z* | | \**ž* | \**ɣ* | \**ʁ*, \**ʁʷ* | \**ʕ*, \**ʕʷ* (?) | |
+| Nasal | \**m* | \**n* | | | | | | |
+| Liquid | | \**r* | \**l* | | | | | |
+| Glide | \**w* | | | \**y* | | | | |
+
+*c* is /ts/ and *dz* its voiced partner; *č* is /tʃ/, *dž* /dʒ/, *š* /ʃ/ and *ž* /ʒ/. *ɬ* is a voiceless lateral fricative, a hissed *l*. *ƛ* is the affricate /tɬ/, a *t* released into that hiss. *x* is the sound in Scottish *loch*; *χ* is the same made further back, against the uvula, and *ʁ* is its voiced partner, a gargled *r*. *ħ* is a whispered *h* squeezed from deep in the throat, and *ʕ* its voiced partner, a strangled sound. *ʔ* is the glottal stop and *y* is /j/. The rounded pharyngeals are found only in branch 37.2.
+
+**Vowels.** Only four: *i*, *ə*, *a*, *u*. *ə*, a short neutral "uh", is by far the commonest, and it comes and goes between consonants. *i* and *u* are rare, and most of them stand next to *y*, *w* or a rounded consonant.
+
+**Clusters.** A word can begin with three consonants: \**t'q'aɬ* (cliff), \**ɬɣəɬ* (forest). Two rules shape them.
+- **Laryngeal agreement.** Stops and affricates that stand side by side must belong to the same series: both voiced, both plain or both ejective. A prefix gives way to the root. The prefix \**k'ʷə-* (your) loses its ejective before \**qʷaɬ* (lineage), giving \**kʷqʷaɬ* (your lineage).
+- **Losing the ə.** Most prefixes are a consonant plus *ə*. The *ə* drops when the next syllable begins with a single consonant, so \**ʔə-* (ergative) and \**χʷədz* (man) give \**ʔχʷədz*. It stays before a cluster, and between two consonants made at the same place. A chain of prefixes therefore alternates: \**yə-* (his) + \**ƛ'ə-* (ancestral) + \**ʕəmar* (patience) gives \**yəƛ'ʕəmar*.
+
+**Stress** falls on the last syllable of the root. Prefixes are never stressed, which is why so many of them have worn down to a single consonant.
+
+### Nouns
+
+**Ergative alignment.** The language is ergative: it treats the subject of an intransitive verb ("the woman went") like the object of a transitive one ("the man killed *the deer*"), and marks the subject of a transitive verb ("*the man* killed") separately. The first two stand bare, in the absolutive case; the third takes the ergative prefix \**ʔə-*.
+
+**Cases.** About twenty, and all of them are prefixes. Case prefixes are rare in the world's languages; here they are old prepositions that fused with their nouns long before the proto was spoken. Eight cases mark roles:
+
+| Case | Prefix | Use |
+|---|---|---|
+| Absolutive | none | subject of an intransitive verb; object of a transitive one |
+| Ergative | \**ʔə-* | subject of a transitive verb |
+| Genitive | \**ʁə-* | owner of something alienable (see below) |
+| Dative | \**nə-* | receiver; one who feels or wants |
+| Comitative | \**χʷə-* | together with |
+| Instrumental | \**bə-* | by means of |
+| Causal | \**ʕə-* | because of, for fear of |
+| Essive | \**žə-* | as, in the role of |
+
+Twelve more mark place. Each is built from one of four positions and one of three movements:
+
+| | At | To | From |
+|---|---|---|---|
+| In | \**tə-* | \**wə-tə-* | \**c'ə-tə-* |
+| On | \**qə-* | \**wə-qə-* | \**c'ə-qə-* |
+| Under | \**gə-* | \**wə-gə-* | \**c'ə-gə-* |
+| Beside | \**lə-* | \**wə-lə-* | \**c'ə-lə-* |
+
+"On" is the case of slopes, ledges and peaks; "under" is the case of the forest canopy and the glacier's edge.
+
+**Number.** Nouns are usually left without number. The plural prefix \**ɬə-* and the dual prefix \**q'ə-* (from \**q'ʷa*, two) stand next to the root. A plural can become a word of its own: \**ɣəɬ* (tree), \**ɬɣəɬ* (trees, forest).
+
+**Possession.** There are two kinds.
+- **Inalienable** possession covers body parts, kin, one's lineage and inherited traits. The possessor is a prefix on the noun: \**ħʁʷəmc* (my hand), \**ħgʷəd* (my father).
+- **Alienable** possession covers everything else. The possessor follows in the genitive: \**dəɣ ʁħa* (house of-me), "my house".
+
+**Inherited-trait possession.** The speakers believed that much of a person's character was left to them by the dead of their line: a grandmother's courage, a father's temper, an uncle's luck in the hunt. A trait of one's own making is an ordinary abstract noun, possessed alienably. A trait believed to come from the dead is possessed inalienably, like a hand or a father, and also takes the ancestral prefix \**ƛ'ə-*, which grew out of the noun \**ƛ'əʁ* (ancestor):
+
+| Form | Literally | Meaning |
+|---|---|---|
+| \**q'ʷalc' ʁħa* | courage of-me | my courage (my own, from no one) |
+| \**ħəƛ'q'ʷalc'* | my-ancestral-courage | the courage in me that came from the dead |
+| \**ħəƛ'q'ʷalc' ħnəq'ʷ* | my-ancestral-courage my-grandmother | my grandmother's courage in me |
+
+The trait is thus at once a part of the living person, who is its grammatical owner, and the dead relative's, who is named after it. It cannot be given, sold or lost. It passes on only at death, with the verb \**ɣəb* (pass into). Traits held this way include courage, patience, temper, stubbornness, luck in the hunt, skill of hand and a singing voice.
+
+### Verbs
+
+The verb comes first in the clause, and everything in it except the root is a prefix:
+
+| Slot | Forms |
+|---|---|
+| Negation | \**č'a-* |
+| Tense and aspect | none (ongoing), \**kə-* (completed), \**zə-* (future), \**χa-* (habitual) |
+| Absolutive person | the person prefixes (see Pronouns); none for "him, her, it" |
+| Dative person | a person prefix plus \**nə-*: \**ħnə-* (to me, for me) |
+| Ergative person | the person prefixes; \**yə-* for "he, she, it" |
+| Causative | \**ʁa-* (make someone do) |
+| Root | |
+
+The same person prefixes fill each slot, and only their order tells them apart:
+- \**kək'ʷəħʁʷəs*, "I saw you" (*kə-* PFV, *k'ʷə-* you as absolutive, *ħ-* I as ergative, *ʁʷəs* see);
+- \**kħək'ʷʁʷəs*, "you saw me";
+- \**kəħʕar*, "I went", where the "I" of an intransitive verb takes the absolutive slot, like the "me" of "you saw me".
+
+### Pronouns
+
+Free pronouns are used only for emphasis, since the verb already carries the persons. Their prefix forms are given in brackets.
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st | \**ħa* (\**ħə-*) | \**ħaq'* (\**ħq'ə-*) | \**ħaɬ* (\**ħɬə-*) |
+| 2nd | \**k'ʷa* (\**k'ʷə-*) | \**k'ʷaq'* (\**k'ʷq'ə-*) | \**k'ʷaɬ* (\**k'ʷɬə-*) |
+| 3rd | \**ya* (\**yə-*) | \**yaq'* (\**yq'ə-*) | \**yaɬ* (\**yɬə-*) |
+
+The dual and plural endings are the same as the noun's dual and plural prefixes.
+
+### Kinship
+
+The kin terms are of the **Omaha** type, built on descent through the father. Relatives on the mother's side are named by her line rather than by generation: a man calls his mother's brother's son by the same word as his mother's brother, however young the boy is.
+
+| Term | Covers |
+|---|---|
+| \**gʷəd* | father; father's brother |
+| \**ʕan* | mother; mother's sister; mother's brother's daughter |
+| \**χʷəm* | mother's brother; his son, and his son's son |
+| \**ʔəɬa* | father's sister |
+| \**t'aq'* | brother; the sons of father's brother and of mother's sister |
+| \**ʁaz* | sister; the daughters of father's brother and of mother's sister |
+| \**kʷəl* | (said by a man) sister's child; father's sister's child |
+| \**dzəɣ*, \**ɬəʕ* | son, daughter; (said by a man) brother's son and daughter |
+| \**ħʷač* (?), \**nəq'ʷ* | grandfather, grandmother |
+| \**ƛ'əʁ* | ancestor; any dead member of the line |
+
+### Numbers
+
+The family counts in tens. The teens are "ten with three", with the comitative: \**t'əq'ʷ χʷɬəc* (13). The tens are "ten two", \**t'əq'ʷ q'ʷa* (20), the multiplier following, as modifiers do. The word for a hundred is \**ƛ'əmč'*.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**ʔəχ* | 2 \**q'ʷa* | 3 \**ɬəc* | 4 \**ʕaq'* | 5 \**χəmq* |
+| 6 \**dəɬʁ* | 7 \**cəʁʷ* | 8 \**ħəmš* | 9 \**žəq* | 10 \**t'əq'ʷ* |
+
+### Word order
+
+Verb, subject, object. The possessed comes before its possessor, and adjectives, numerals and relative clauses follow their noun. There are no prepositions as separate words; the case prefixes do their work.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kək'ʷəħʁʷəs.* | PFV-2SG.ABS-1SG.ERG-see | I saw you. |
+| \**Kəyʕəƛ ʔχʷədz ƛ'ək'.* | PFV-3SG.ERG-kill ERG-man deer | The man killed the deer. |
+| \**Kʕar zəʁʷ wtəɬɣəɬ.* | PFV-go woman to-in-PL-tree | The woman went into the forest. |
+| \**ʔəɬ ħəƛ'q'ʷalc' ħnəq'ʷ.* | be 1SG-ANC-courage 1SG-grandmother | My grandmother's courage is in me. |
+| \**Kəɣəb yəƛ'ʕəmar wtəydzəɣ.* | PFV-pass.into 3SG-ANC-patience to-in-3SG-son | His inherited patience passed into his son. |
+| \**Č'aħč'əq' kʷqʷaɬ.* | NEG-1SG.ERG-know 2SG-lineage | I do not know your lineage. |
+
+### Speech and use
+
+- **Reciting the line.** Strangers who met on a mountain path recited their lineages before anything else, father to father, back to a founder. The recitation had its own chant-like delivery and a fixed formula: "X, son of Y, in whom is Z's patience". It stopped when the two found a shared ancestor, and that ancestor fixed the kin terms they would use for each other. Because Omaha terms follow lines rather than generations, nobody knew how to address a stranger until both lines had been heard. The last example above, "I do not know your lineage", was the polite way to ask for one. Rights to hunting grounds and garden slopes were argued the same way, by reciting.
+- **Naming the dead one carries.** Speakers introduced themselves by the traits they carried and the dead who had left them: "my grandmother's courage-in-me, my mother's brother's luck-in-me". To leave a known trait unnamed was to slight its giver.
+- **Praise and apology.** Praise was given to the dead through the living. One did not say "you are brave" but "your grandmother's courage is strong in you", and the answer thanked the grandmother. Faults could be passed back the same way: "it is my father's temper in me" was a recognised apology, which the hearer accepted without argument. Speaking of one's own courage alienably, as a thing of one's own, was boasting. Saying it of someone else was a grave insult, since it implied they had no ancestors to inherit from.
+- **The sharing at a death.** After a death the dead person's name was not spoken until the mourners met to share out the traits, declaring which descendant now carried which. From then on the dead were named only as givers, after a trait.
+- **The mother's brother.** Speech to the mother's brother and his line was formal and careful, because they were the "mother's people" from whom some traits came. Speech between a man and his \**kʷəl* was free, and joking was expected.
+
+### Vocabulary
+
+The vocabulary is that of foragers and gardeners in rain-soaked cloud forest on steep mountains, below glaciers. It has many words for mist, moss, ice, cliffs and slopes, and for tubers, beans and bamboo. It has no inherited words for the open sea, for deserts or for herd animals.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ʔaʕ* | person | \**ɬʔaʕ*, people |
+| \**χʷədz* | man | |
+| \**zəʁʷ* | woman | |
+| \**cəq* | child | |
+| \**gʷəd* | father, father's brother | |
+| \**ʕan* | mother, mother's sister | Also mother's brother's daughter |
+| \**χʷəm* | mother's brother | Also his son and son's son |
+| \**ʔəɬa* | father's sister | |
+| \**t'aq'* | brother | |
+| \**ʁaz* | sister | |
+| \**dzəɣ* | son | |
+| \**ɬəʕ* | daughter | |
+| \**nəq'ʷ* | grandmother | |
+| \**ƛ'əʁ* | ancestor, the dead of the line | Source of the ancestral prefix \**ƛ'ə-* |
+| \**qʷaɬ* | lineage | |
+| \**χəmc'* | ghost, a dead person who has not been shared out | |
+| \**q'ʷalc'* | courage | |
+| \**ʕəmar* | patience | |
+| \**ħəžd* | temper, anger | |
+| \**dzaʁ* | stubbornness | |
+| \**χʷəsk* | luck in the hunt | |
+| \**čəlx* | skill of hand | |
+| \**ɬaməɣ* | singing voice | From \**ɬam*, sing |
+| \**ʁəmq* | head | |
+| \**nəɬ* | eye | |
+| \**ʔaχ* | ear | |
+| \**čaʕ* | mouth | |
+| \**ʁʷəmc* | hand | |
+| \**ƛəχ* | foot | |
+| \**k'ʷəc'* | bone | |
+| \**ʔəžʁ* | blood; red | |
+| \**ħədz* | heart | |
+| \**ħəh* | breath | |
+| \**zəmɬ* | hair | |
+| \**qʷəbž* | belly | |
+| \**ƛ'aq'ʷ* | mountain | |
+| \**ʔəɬq'* | peak | |
+| \**ʁal* | slope | |
+| \**t'q'aɬ* | cliff | Probably from \**ƛ'q'aɬ*, climb |
+| \**ħəmɣ* | cave | |
+| \**k'ʷəlt'* | ice, glacier | |
+| \**səχʷ* | snow; white | |
+| \**ʔasq* | rain | |
+| \**ʔəmħ* | mist, cloud | |
+| \**ʁʷa* | water | |
+| \**c'arχ* | torrent, mountain stream | |
+| \**q'əč'* | stone | |
+| \**gədž* | earth, soil | |
+| \**ʔaq'ʷ* | fire | \**ʔaq'ʷ ħədz*, hearth ("fire's heart") |
+| \**χəq* | smoke | |
+| \**ɬʕar* | sun | |
+| \**ƛaʁʷ* | the great moon; a month | |
+| \**cəq ƛaʁʷ* | the small moon | "The moon's child" |
+| \**cəɬc* | star | |
+| \**ħarq* | sky | |
+| \**χʷa* | wind | |
+| \**ʁəmš* | day | |
+| \**t'ək'ʷ* | night; black | |
+| \**χəlt* | year | |
+| \**ɣəɬ* | tree | \**ɬɣəɬ*, forest |
+| \**ħəmq'* | tree fern | |
+| \**k'ʷač'* | bamboo | |
+| \**ʕəlž* | moss; green, blue | |
+| \**ʁəlc* | yellow | |
+| \**qʷaz* | high meadow | |
+| \**ʔəčk* | tuber | |
+| \**dəɬg* | bean | |
+| \**qʷəʁ* | gourd | |
+| \**ħəlq* | garden plot | |
+| \**ƛ'ək'* | deer | |
+| \**χʷəƛ'* | mountain cat | |
+| \**ʔəšq* | bear | |
+| \**gʷəz* | dog | |
+| \**k'ʷarq'* | vulture | |
+| \**ʁʷəlč* | snake | |
+| \**zəz* | bee | |
+| \**c'aq'ʷ* | bow | |
+| \**dəɣ* | house | |
+| \**qaɬ* | path | |
+| \**ʔəɬ* | be, be in | |
+| \**ʁʷəs* | see | |
+| \**ɬəʔ* | hear | |
+| \**č'əq'* | know | |
+| \**gəɬ* | say | \**gəɬgəɬ*, recite a lineage |
+| \**ʁəp* | eat | |
+| \**ʕəq* | drink | |
+| \**ɬq'a* | give | |
+| \**ʁʷəχ* | take | |
+| \**ʕar* | go | |
+| \**dəb* | come | |
+| \**ƛ'q'aɬ* | climb | |
+| \**ħəžʁ* | go down | |
+| \**k'ʷəƛ'* | carry | |
+| \**ʁʷəɬt* | hunt | |
+| \**ʕəƛ* | kill | |
+| \**c'əq'* | dig | |
+| \**ɬam* | sing | |
+| \**ʕəχʷ* | weep, mourn | |
+| \**χəʕ* | sleep | |
+| \**ɬəʁʷ* | live | |
+| \**č'əɬ* | die | |
+| \**ɣəb* | pass into (of a trait) | |
+
+Numbers are given above. There are five colour words. *White*, *black* and *red* are the words for snow, night and blood; *yellow* is \**ʁəlc*; and one word, \**ʕəlž*, the word for moss, covers both green and blue, so a glacier's blue and a meadow's green were the same colour.
+
+**Loans.**
+- **From the lowland forest peoples** (Family 104's ancestors): \**muyaq* (salt) and \**ʔunu* (woven cloth). Both have more vowels than native words, and *u* where native words have *ə*.
+- **From the people of Family 178:** \**tutuq* (a highland tuber), with the same foreign look.
+- **From the Hirkhē:** \**šiħis* (obsidian, glassy stone), traded up from the hot lowlands.
+
+### In the daughters
+
+- **Branch 37.1** (about 2.8 million speakers, centred around 18°S 40°W in temperate and subtropical rainforest) moved south and took up farming. It lost the pharyngeals, which coloured the vowels next to them before they vanished: \**ʕan* (mother) became a word with a long, low *a*, and the four vowels grew to seven. It kept the ergative but cut the local cases from twelve to eight.
+- **Branch 37.2** (about 1.6 million, around 6°S 47°W, on alpine meadow at about 2,300 m) is the most conservative. It alone keeps the rounded pharyngeals and all twelve local cases. Its lineage recitations still run to twenty generations.
+- **Branch 37.3** (about 229,000, on the coast around 23°S 45°W) and the tiny **37.9** live beside Family 1. They lost the ergative, and their subjects now stand bare whatever the verb. They keep inherited-trait possession, but only for traits from the father's line.
+- **Branch 37.4** (about 181,000, in dry forest around 9°S 49°W) fused the case prefixes with the noun roots, so that many nouns now have two or three irregular stems.
+- **The glacier branches** (37.5–37.8 and 37.10, together under 125,000 speakers) live high on the ice margins; 37.8 lives at about 3,600 m. They have the family's richest vocabulary for snow and ice. In 37.8 and 37.10 the ancestral prefix is also used for passes and icefields believed to hold the dead of a lineage.

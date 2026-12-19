@@ -40,3 +40,250 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (55 % of its borders), [[langfam-322n-0922w|Family 46 (Talkhē 2)]] (38 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (7 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. It is a survivor of the older mosaic, at least nine thousand years old, but its reconstruction is far firmer than that age would suggest. Its speakers are [[talkhe]], who live three hundred years, so nine thousand years is only about thirty of their lifetimes. Their languages change slowly, the daughters are still close, and the oldest living elders recite songs and sayings in forms very near the proto. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | at least 9,000 years ago, around 29°N 90°W |
+| Homeland | limestone and crystal country in cold desert, with wooded grassland at its edges; stone-tending and quarrying, some farming and goat herding |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; very long words; three vowel lengths |
+| Signatures | pause length as grammar; an evidential for what an elder witnessed |
+| Neighbours then | the Talkhē of [[langfam-322n-0922w|Family 46 (Talkhē 2)]] to the north and west, who are unrelated in language; human foragers of the steppe, whose languages have vanished |
+
+### Sounds
+
+**Consonants.** Eighteen. There is no *p*, a gap found in many languages, and no clusters at the start or end of a word.
+
+| | Labial | Dental | Alveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**b* | | \**t*, \**d* | \**k*, \**g* | |
+| Voiceless fricative | \**f* | \**þ* | \**s* | \**x* | \**h* |
+| Voiced fricative | \**v* | \**ð* | | | |
+| Nasal | \**m* | | \**n* | | |
+| Liquid | | | \**l*, \**r* | | |
+| Glide | \**w* | | \**y* | | |
+
+*þ* is the *th* of English *thin* and *ð* the *th* of *this*. *x* is the sound in Scottish *loch*, and *y* is /j/.
+
+**Vowels.** Five, *a e i o u*, each in **three lengths**: short (*a*), long (*ā*) and overlong (*â*). The overlong vowel is held for about twice as long as the long one. Length distinguishes words: \**dōra* (stone) against \**dôra* ([[living-stone|living stone]], "the stone that endures"). It also marks grammar (see Verbs).
+
+**Prosody.** There is no stress. The voice sinks slowly through a clause and rises again at the start of the next.
+
+**Syllables and words.** Syllables are CV or CVC. Two consonants may meet inside a word, but a word ends only in a vowel or in *n*, *l*, *r* or *s*. Roots are two or three syllables long, and with their suffixes most words run to five or more: \**gērol-ka-gōðu-mu* (they grew it, an elder saw it).
+
+**Pauses.** Silence is part of the grammar. Scholars write the two grammatical pauses with bars:
+
+| Pause | Written | Length in Talkhē speech | Meaning |
+|---|---|---|---|
+| Clause pause | ‖ | two to four seconds | the end of a clause |
+| Topic pause | ‖‖ | ten seconds or more | the end of a topic; the turn may pass |
+
+A pause cannot be heard in a written record, but every daughter keeps the two lengths, and the oldest songs are taught with their silences counted. Short breathing breaks inside a clause carry no meaning.
+
+### Nouns
+
+Nouns take a plural suffix and then a case suffix. The subject stands bare; the object takes the accusative.
+
+| Case | Suffix | Example |
+|---|---|---|
+| Nominative | none | \**gōðura* the elder |
+| Accusative | \**-ðo* | \**gōðura-ðo* (someone sees) the elder |
+| Genitive | \**-lu* | \**gōðura-lu hûna* the elder's house |
+| Dative | \**-me* | \**gōðura-me* to the elder |
+| Locative | \**-si* | \**vēlan-si* in the city |
+| Ablative | \**-dona* | \**ūvala-dona* from the cave |
+| Comitative | \**-vela* | \**garu-vela* with a brother |
+
+The plural is \**-mōn*: \**gōðura-mōn-ðo* (the elders, as object).
+
+### Verbs
+
+The verb comes last and carries a long chain of suffixes:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Negation | \**-ēsi* |
+| Aspect | \**-ka* (completed), \**-ne* (ongoing) |
+| Evidential | see below |
+| Person | \**-ðe* (I), \**-ko* (you), none (he, she, it), \**-ðemu* (we), \**-komu* (you all), \**-mu* (they) |
+
+**The enduring aspect.** Making the root's vowel overlong turns "stand" into "stand for ages": \**sēl-ne* (it stands), \**sêl-ne* (it stands and will go on standing). The enduring form is used of mountains, living stone, grown cities and the very old. Using it of a short-lived thing is a figure of speech for something that has outlasted its kind.
+
+**Evidentials.** An evidential is a suffix that says how the speaker knows what they say. Every completed event the speaker did not do themselves needs one:
+
+| Evidential | Suffix | Meaning |
+|---|---|---|
+| Seen | \**-þi* | I saw it myself |
+| Elder-witnessed | \**-gōðu* | a living elder saw it and told me |
+| Heard | \**-sela* | someone else told me |
+| Tradition | \**-vūmar* | it is known from the dead |
+| Inferred | \**-rāvi* | I conclude it from what I see |
+
+**The elder-witnessed evidential** comes from \**gōðura* (elder, grandparent). It ranks just below the speaker's own sight and well above hearsay. Because elders live three hundred years, an event can be reported as "witnessed" for nearly three centuries after it happened. The form depends on the elder being alive: when the elder dies, everything they alone saw moves to the tradition evidential.
+
+**Pauses as grammar.** Clauses separated by a clause pause are independent and follow each other in time: "I came ‖ I saw the stone" means "I came, and later I saw the stone". Clauses run together without a pause make one sentence, and the first is subordinate to the second: "I came I saw the stone" means "when I came, I saw the stone". There are no words for "and then" or "when". The pause does that work.
+
+**Questions** have no particle. The speaker holds the final vowel of the verb, at level pitch, instead of falling silent. Scholars write the held vowel with three dots: \**vōs-ka-ko…* (did you see it?).
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ðēla* | \**ðēla-mu* |
+| 2nd | \**kōva* | \**kōva-mu* |
+| 3rd | \**ina* | \**ina-mu* |
+
+Free pronouns are used mostly for emphasis. For addressing elders, see Speech and use.
+
+### Numbers
+
+The family counts in tens, and it has separate words for very large numbers. Folk tradition ties them to the reckoning of long lives: \**vâsamon*, a hundred thousand, is also "the days of a life", since a three-hundred-year life holds about 115,000 days.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**hīla* | 2 \**dova* | 3 \**sēre* | 4 \**gūla* | 5 \**vōre* |
+| 6 \**ilþa* | 7 \**kūda* | 8 \**nēva* | 9 \**þōla* | 10 \**ēlas* |
+
+| Value | Word | Notes |
+|---|---|---|
+| 100 | \**gōran* | a century; also an elder's age in centuries |
+| 1,000 | \**dâlun* | |
+| 10,000 | \**ēþila* | |
+| 100,000 | \**vâsamon* | "the days of a life" |
+| 1,000,000 | \**hōnaril* | |
+| 100,000,000 | \**þâlavan* | |
+| 1,000,000,000,000 | \**ūmaðen* | "as many as the grains in a mountain" |
+
+The numbers in between are compounds: ten million is \**ēlas hōnaril*.
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives and relative clauses come before the noun, and case suffixes after it. A relative clause is simply a clause run into its noun without a pause.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Gōðura hûna-ðo gērol-ka-þi ‖* | elder house-ACC grow-PFV-SEEN ‖ | The elder grew the house (I saw it). |
+| \**Vēlan-si gūnar alūn-ka-gōðu ‖* | city-LOC war come-PFV-ELDER ‖ | War came to the city (an elder saw it). |
+| \**Alūn-ka-ðe ‖ dōra-ðo vōs-ka-ðe ‖* | come-PFV-1SG ‖ stone-ACC see-PFV-1SG ‖ | I came. Later, I saw the stone. |
+| \**Alūn-ka-ðe dōra-ðo vōs-ka-ðe ‖* | come-PFV-1SG stone-ACC see-PFV-1SG ‖ | When I came, I saw the stone. |
+| \**Hōlvan sêl-ne ‖‖* | mountain stand.ENDURING-IPFV ‖‖ | The mountain stands, and will stand. (End of topic.) |
+| \**Gōðura-ðo vōs-ka-ko…* | elder-ACC see-PFV-2SG… | Did you see the elder? |
+
+### Speech and use
+
+- **Long turns.** A turn ran for minutes. A speaker kept it through every clause pause and gave it up only at a topic pause. Speaking into a clause pause was the worst discourtesy in the language: it meant the speaker's thought was not worth waiting for. Listeners showed attention with a low, closed-mouth hum during the pauses, never with words.
+- **The etiquette of slowness.** A quick answer was an insult, because it showed the question had not been weighed. A proverb says "a quick word is a light stone". A request was answered at the earliest after one topic pause, and a serious one on another day. Talkhē meeting short-lived peoples found their speech "a rattle of pebbles". The other side, in turn, took the Talkhē's clause pauses for the end of their turn and interrupted, and the misunderstanding is still a stock theme in stories on both sides.
+- **Witness and its loss.** Claiming an elder's witness falsely was a serious wrong, since the elder could be asked. When an elder died, their kin recited the events that only that elder had seen, with the elder-witnessed suffix, for the last time. Afterwards the same events took the tradition suffix. A Talkhē saying for a death is "the world became hearsay".
+- **Address by centuries.** Elders were addressed by the number of centuries they had lived, with \**gōran* (hundred): \**sēre-gōran*, "three-hundred", for the very oldest. Calling an elder by a smaller number than their due was a slight, and calling someone young by a large one was mockery.
+- **Greeting.** The usual greeting asked after the mineral skin: "is your stone whole?". The answer was a topic pause followed by "it endures", in the enduring aspect.
+
+### Vocabulary
+
+The vocabulary is that of stone-tenders, quarriers and small farmers and herders in cold, dry limestone and crystal country. It is rich in words for stone, crystal, dust, springs and stars, and poor in words for water plants or the sea.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ūðan* | person, Talkhē | |
+| \**gōðura* | elder; grandparent | Source of the elder-witnessed suffix |
+| \**dōmi* | father | |
+| \**ēnu* | mother | |
+| \**sōli* | child | |
+| \**sōlidu* | son | |
+| \**sōlime* | daughter | |
+| \**garu* | brother | |
+| \**haldi* | sister | |
+| \**tavōs* | uncle (either side) | |
+| \**ēmila* | aunt (either side) | |
+| \**doval* | cousin | "Second ones", from \**dova*, two |
+| \**ilmeri* | spouse | |
+| \**hūra* | head | |
+| \**vīla* | eye | |
+| \**ōlan* | ear | |
+| \**gamu* | mouth | |
+| \**darīva* | hand | |
+| \**būdan* | foot | |
+| \**kōras* | bone | |
+| \**fela* | skin | \**dōrafela*, the mineral skin ("stone-skin") |
+| \**ēnþa* | blood | |
+| \**mōrun* | heart | |
+| \**hāþa* | breath | |
+| \**dōra* | stone; grey | |
+| \**dôra* | living stone | Overlong vowel: "enduring stone" |
+| \**kalūna* | chalk, limestone; white | |
+| \**sīrel* | crystal | |
+| \**ūsva* | black stone; black | |
+| \**ginþa* | ochre; red | |
+| \**hōven* | sulphur; yellow | |
+| \**melþe* | green copper-stone; green | |
+| \**ðâvin* | blue stone; blue | |
+| \**kīrlas* | quarry | |
+| \**ūvala* | cave | |
+| \**ēlvo* | spring | |
+| \**navar* | river | |
+| \**īma* | water | |
+| \**ðūsa* | salt | |
+| \**fāri* | dust | |
+| \**mīra* | sand | |
+| \**hōlvan* | mountain | |
+| \**būra* | hill | |
+| \**sēfal* | plain | |
+| \**hōral* | wind | |
+| \**ēmas* | rain | |
+| \**þīra* | frost | |
+| \**vēsil* | snow | |
+| \**vōþa* | fire | |
+| \**ilda* | tree | |
+| \**fōlin* | grass | |
+| \**gēdra* | thornbush | |
+| \**ālan* | sun | |
+| \**ūlmar* | the great moon; a month | |
+| \**ūlmaril* | the small moon | Diminutive of the great moon |
+| \**sūdan* | star | |
+| \**ōþaral* | sky | |
+| \**lāre* | day | |
+| \**ðōna* | night | |
+| \**ētan* | year | |
+| \**mēgan* | goat | |
+| \**hēra* | grain | |
+| \**dalan* | field | |
+| \**hûna* | house (grown from living stone) | |
+| \**vēlan* | city (grown) | |
+| \**gūnar* | war | |
+| \**ān-* | be | |
+| \**vōs-* | see | |
+| \**ōr-* | hear | |
+| \**þīm-* | know | |
+| \**mōran-* | remember | From \**mōrun*, heart |
+| \**bōran-* | say | |
+| \**kōd-* | eat | |
+| \**nāf-* | drink | |
+| \**alūn-* | come | |
+| \**ūl-* | go | |
+| \**tēl-* | give | |
+| \**hāg-* | take | |
+| \**būdar-* | carry | From \**būdan*, foot |
+| \**gērol-* | grow, shape (living stone) | |
+| \**sēl-* | stand, remain | \**sêl-*, stand for ages |
+| \**ōlav-* | wait | |
+| \**hōm-* | sleep | |
+| \**ēnir-* | be born | |
+| \**dōlv-* | die | |
+
+**Colours.** There are seven colour words, and every one is the name of a mineral: chalk (white), stone (grey), black stone, ochre (red), sulphur (yellow), copper-stone (green) and blue stone. A colour is named by the mineral, or with the suffix \**-ēn* (-like): \**ginþēn*, "ochre-like", red. The grey of stone, \**dōra*, is also the colour of Talkhē skin, and it is the only colour word used of people.
+
+Kinship is of the **Eskimo** type, like English: father, mother, brother and sister are set apart from uncles, aunts and cousins, and all cousins share one word. With one or two children in a lifetime, most Talkhē had few cousins.
+
+**Loans.** Loans are few. \**tālu* (flock) came from Family 46's \**ṭàaḷu*, with the retroflex *ṭ* and *ḷ* and the low pitch replaced by native sounds.
+
+### In the daughters
+
+- **Branch 39.1** (about 2.5 million speakers, centred around 28°N 87°W in cold desert and wooded grassland) is mostly farming. It is close enough to the proto that its speakers can follow the oldest songs. Its only large change is a new *p*, from *b* at the start of words.
+- **Branch 39.2** (about 930,000, around 31°N 84°W, irrigated farming in cold desert) borders the human herders of Family 15. Its clause pause has shortened to about a second, and many speakers fill it with a particle, \**hā*, so that short-lived neighbours can hear it.
+- **Branch 39.3** (about 680,000, around 34°N 86°W) lies against branch 46.2 of Family 46. It borrowed a generation suffix from it, which marks elders two generations up in the second person.
+- **The small herding branches** (39.4–39.7, together about 350,000, in cold and hot desert to the west and south) have merged the long and overlong vowels. They mark the enduring aspect with a separate word, \**sêl*, "enduring", placed before the verb.

@@ -42,3 +42,243 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (86 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (6 % of its borders), Family 92 (Hanëgawi) (4 % of its borders), Family 73 (Mulpik 2) (3 % of its borders), Family 106 (Mulpik 3) (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction, but only in outline. It is a survivor of the older mosaic, at least nine thousand years old. Its speakers are [[mulpik]], who learn speech by exact imitation of their elders, so the daughters have kept old sounds well; but they also borrow freely, and much of the old vocabulary has been replaced. Reconstructed forms are marked with an asterisk, and uncertain ones with (?).
+
+| | |
+|---|---|
+| Spoken | at least 9,000 years ago, around 47°N 148°E |
+| Homeland | wet, cold mountain forest of broadleaf trees and conifers, with cliffs and some coast; gliding foragers and terrace farmers |
+| Typology | isolating; nominative–accusative; verb–subject–object; six contour tones; call-sounds that human throats cannot make |
+| Signature | quotation by voice imitation: reported speech is given in the original speaker's own voice, and the voice itself shows the source |
+| Neighbours then | the unrelated Mulpik of Families 73 and 106; the [[hanegawi]] of the inland mountain forests (Family 92); the [[nahkhe]] of the coast. The humans of [[langfam-434n-1542e|Family 3]], now the family's main neighbour, arrived about 3,900 years ago |
+
+### Sounds
+
+Mulpik speak with a beak and a bird's voice-box, the syrinx, which sits deep in the chest where the windpipe divides. A beak has no lips, so the native sounds include **no labial consonants** (no *p*, *b*, *m*, *f* or *w*) and **no rounded vowels**. Mulpik can reproduce human labials perfectly by imitation, but they use them only in quotation.
+
+**Consonants.** Twelve ordinary consonants:
+
+| | Alveolar | Palatal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**t* | | \**k* | \**q* | \**ʔ* |
+| Fricative | \**s* | | \**x* | | \**h* |
+| Nasal | \**n* | | \**ŋ* | | |
+| Liquid | \**l*, \**r* | | | | |
+| Glide | | \**y* | | | |
+
+**Call-sounds.** Three more sounds belong to the language as fully as *t* or *k*, but no human can make them. Human scholars write them with borrowed symbols:
+
+| Call-sound | Written | How it is made |
+|---|---|---|
+| The **beak-clap** | *ǂ* | the beak snapped shut, a dry knock like two sticks struck together. It is used as a consonant: \**ǂa⁵¹* (greet). The symbol is borrowed from click notation, but the sound is not a click. |
+| The **rattle** | *ṙ* | fast knocking pulses from the syrinx, twenty or thirty a second, whose speed rises or falls through the syllable. It stands in place of a vowel: \**kṙ⁵¹* (claw). A trilled human *r* is a poor copy. |
+| The **chord** | *+* between two tone marks | the two sides of the syrinx sound two different glides at once on one syllable: \**ta³⁵⁺⁵¹*. A human voice can only sing one pitch at a time. |
+
+**Vowels.** Five, all unrounded: *i*, *e*, *a*, *ɤ* (like the *u* of *but*, further back) and *ɯ* (an *oo* without rounded lips).
+
+**Tones.** Every syllable carries one of six tones, and every tone is a glide: there are no level tones. Scholars write them with numbers for pitch, from 1 (lowest) to 5 (highest). The Mulpik themselves name them after movements in flight.
+
+| Tone | Written | Contour | Example |
+|---|---|---|---|
+| Climb | ¹⁵ | from low to high | \**sɯ¹⁵* updraft |
+| Stoop | ⁵¹ | from high to low, as in a dive | \**sɯ⁵¹* downdraft |
+| Lift | ³⁵ | from middle to high | \**ta³⁵* glide |
+| Settle | ³¹ | from middle to low | \**sɯ³¹* wind |
+| Dip | ²¹⁴ | down, then up | \**kɤ²¹⁴* stone |
+| Arc | ¹⁴¹ | up, then down | \**ŋaŋ¹⁴¹* wing |
+
+Tone is often iconic: rising air has a climbing tone and falling air a stooping one. A change of tone also makes new words from old: \**ŋin³⁵* (blood), \**ŋin⁵¹* (red); \**hɤ⁵¹* (breath), \**hɤ¹⁵* (voice).
+
+**Syllables.** A syllable is a vowel or a rattle, with an optional consonant before it and an optional *n* or *ŋ* after it. Most words are one syllable long.
+
+### Grammar
+
+The language is **isolating**: words do not change their form. Grammar is carried by word order, by small separate words, and by the chord.
+
+**Particles.** Before the verb stand \**ki³¹* (completed), \**ha¹⁵* (future) and \**ʔɤ²¹⁴* (not); the ongoing aspect is unmarked. A question begins with \**hɯ³⁵*.
+
+**Prepositions.** \**ti¹⁵* (in, at), \**la⁵¹* (to), \**sɤ³¹* (from) and \**ŋe¹⁴¹* (with). Tone keeps many words apart that would otherwise sound alike: \**ti¹⁵* (in) and \**ti³⁵* (you).
+
+**The chord as "together".** Sounding a syllable as a chord adds a second voice, and the second voice adds a second actor. A chord with a stooping second voice (or a climbing one, if the syllable already stoops) turns a word into its collective: \**ta³⁵* (glide), \**ta³⁵⁺⁵¹* (glide together, as a flock); \**qe¹⁵* (tree), \**qe¹⁵⁺⁵¹* (forest). The plural pronouns are made the same way.
+
+**Word order.** Verb, subject, object. Possessors and adjectives follow the noun, the adjective first: \**ʔi³¹ ǂi¹⁵ ŋa³¹* (feather beyond-violet I), "my beyond-violet feathers".
+
+### Quotation by voice imitation
+
+The family's signature is how it reports speech. A Mulpik reporting what someone said does not retell it. They **say it again, in that person's own voice**: the same words, pitch, accent, hesitations and mood, reproduced exactly. The verb is \**hɤ¹⁵* (voice, give voice to); its subject is the person quoted, and its object is the imitation itself. Scholars write the imitation between double angle brackets:
+
+- \**Ki³¹ hɤ¹⁵ hɤn³¹ ⟪…⟫*, "Grandmother voiced: ⟪…⟫", followed by her words in her voice.
+
+The imitation is its own evidence. Because the hearer hears the source's actual voice, it shows who spoke, how they spoke, and how faithfully they are being reported. A reported speech needs no evidential suffix (a mark of how the speaker knows something), since the voice does that work.
+
+A speaker who cannot or will not imitate must report in their own voice. They use the verb \**ten⁵¹* (say) and the particle \**le³¹* ("in my voice"). This is a weaker kind of report, close to "they say that…": it admits that the words are the speaker's own.
+
+The same rule covers sounds that are not speech. A Mulpik who heard a rockfall reports it by sounding the rockfall, and the sound counts as testimony.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ŋa³¹* | \**ŋa³¹⁺⁵¹* |
+| 2nd | \**ti³⁵* | \**ti³⁵⁺⁵¹* |
+| 3rd | \**sɤ¹⁵* | \**sɤ¹⁵⁺⁵¹* |
+
+### Kinship
+
+The kin terms are of the **Hawaiian** type, the simplest kind: they mark only generation and sex. One's father and all his and one's mother's brothers share one word; one's brothers and all one's male cousins share another.
+
+| Term | Covers |
+|---|---|
+| \**hɤn³¹* | any relative of the grandparents' generation |
+| \**tɤ³⁵* | father; any man of the parents' generation |
+| \**ʔin⁵¹* | mother; any woman of the parents' generation |
+| \**ke²¹⁴* | brother; any male cousin |
+| \**ŋɯ¹⁵* | sister; any female cousin |
+| \**ʔaŋ¹⁴¹* | child; any relative of the children's generation |
+
+### Numbers
+
+The family counts in **eights**, the four clawed fingers of each hand. Eight is the beak-clap word \**ǂa³⁵*, and sixty-four is the same word as a chord, \**ǂa³⁵⁺⁵¹*, "eights together". Numbers in between are "eight two" (16) and "eight with one" (9), \**ǂa³⁵ ŋe¹⁴¹ ʔa¹⁵*.
+
+| | | | |
+|---|---|---|---|
+| 1 \**ʔa¹⁵* | 2 \**kɯ³¹* | 3 \**sɤ²¹⁴* | 4 \**qe⁵¹* |
+| 5 \**hin³⁵* | 6 \**lɤ¹⁴¹* | 7 \**tɯŋ³¹* | 8 \**ǂa³⁵* |
+
+### Colours
+
+There are nine colour words, and two of them name colours that humans cannot see. Like many birds, Mulpik see light beyond violet, and their black feathers, which look plain to human eyes, carry patterns in it.
+
+| Word | Colour |
+|---|---|
+| \**se⁵¹* | white |
+| \**ʔɤn³¹* | black |
+| \**hɯ²¹⁴* | grey |
+| \**ŋin⁵¹* | red |
+| \**ri¹⁵* | yellow |
+| \**tɯ³⁵* | green |
+| \**yɤ¹⁴¹* | blue |
+| \**ǂi¹⁵* | beyond-violet: the sheen of feathers, the bloom on waxy berries, the markings of some flowers |
+| \**ǂi¹⁵⁺⁵¹* | beyond-violet mixed with red or yellow, as on some berries and in feather patterns: a colour with no place in the human rainbow |
+
+The mixed colour is named with the chord, as a "together" of two colours. Human scholars long took both words for poetry, and translated them as "black" or "shining".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ki³¹ ta³⁵ ŋa³¹ la⁵¹ ʔaŋ⁵¹.* | PFV glide 1SG to mountain | I glided to the mountain. |
+| \**Ki³¹ ta³⁵⁺⁵¹ ŋa³¹⁺⁵¹ sɤ³¹ qa²¹⁴.* | PFV glide.TOGETHER 1.PL from cliff | We glided from the cliff together. |
+| \**Ki³¹ hɤ¹⁵ hɤn³¹ ⟪…⟫.* | PFV voice grandparent ⟪…⟫ | Grandmother said: ⟪…⟫ (her words, in her voice). |
+| \**Ki³¹ ten⁵¹ hɤn³¹ le³¹ ha¹⁵ nɤ³¹.* | PFV say grandparent OWN.VOICE FUT rain | Grandmother said (in my words) that it will rain. |
+| \**Hɯ³⁵ ki³¹ ken⁵¹ ti³⁵ qɤn³⁵ ti¹⁵ qe¹⁵⁺⁵¹?* | Q PFV see 2SG person in tree.TOGETHER | Did you see anyone in the forest? |
+| \**ʔɤ²¹⁴ ken⁵¹ sɤ¹⁵ ʔi³¹ ǂi¹⁵ ŋa³¹.* | NEG see 3SG feather beyond.violet 1SG | They do not see the beyond-violet of my feathers. |
+
+### Speech and use
+
+- **Respectful quotation.** To quote someone exactly, in a single voice, after naming them, was a mark of respect. It said that their words were worth keeping whole. Students repeated their teachers' sayings in the teachers' voices for life, and a teaching was valued by how many voices back it could be heard.
+- **Mockery.** Mockery used the chord. The mocker sounded the imitation with one side of the syrinx and their own voice with the other, so the quoted words came out with a running commentary beside them. The chord form of \**hɤ¹⁵* (voice) is \**hɤ¹⁵⁺⁵¹*, "mock". To mock an equal was an act of open hostility. Mocking the weak was shameful. But a teacher could mock the proud, and stories of arrogant lords who heard their own boasts sung back at them in two voices are among the oldest the family has.
+- **Forging a voice.** Putting false words into someone's voice was the gravest crime the language could commit. A proven forger's voice was "dead": from then on no one accepted a quotation from them, and they could report only in their own voice, with \**le³¹*.
+- **The voices of the dead.** At a death the kin spoke the dead person's last words in their voice. Afterwards only chosen kin could quote the dead, and only on set occasions. Human neighbours who heard a dead person's voice coming from a cliff took the Mulpik for spirits, and many still do.
+- **Greeting.** Mulpik greeted each other across cliffs with the clap call \**ǂa⁵¹ ǂa⁵¹*, answered with \**ǂa¹⁵ ǂa¹⁵*. Family 3 borrowed the call much later as \**qaqa*, replacing the clap with a human *q*.
+- **Other species.** Mulpik quoted humans and other peoples in their own voices, with all their labials. Their speech about other peoples was therefore full of foreign sounds, all held inside quotation.
+
+### Vocabulary
+
+The vocabulary is that of gliding foragers and terrace farmers in cold, wet mountain forest above the sea. It has many words for air currents, cliffs, weather and trees, and none for desert, steppe or herds.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**qɤn³⁵* | person, Mulpik | |
+| \**sa⁵¹* | stranger; any other people | |
+| \**hɤn³¹* | grandparent | Any relative of that generation |
+| \**tɤ³⁵* | father | Any man of the parents' generation |
+| \**ʔin⁵¹* | mother | Any woman of the parents' generation |
+| \**ke²¹⁴* | brother, male cousin | |
+| \**ŋɯ¹⁵* | sister, female cousin | |
+| \**ʔaŋ¹⁴¹* | child | |
+| \**ʔɤŋ²¹⁴* | teacher | |
+| \**lin³¹* | hermit | |
+| \**kɯŋ⁵¹* | beak | |
+| \**ne³⁵* | eye | |
+| \**ŋaŋ¹⁴¹* | wing | |
+| \**ʔi³¹* | feather | |
+| \**teŋ³¹* | hand | |
+| \**kṙ⁵¹* | claw | |
+| \**qaŋ²¹⁴* | foot | |
+| \**kɤ³⁵* | bone | |
+| \**ŋin³⁵* | blood | \**ŋin⁵¹*, red |
+| \**tɯn¹⁴¹* | heart | |
+| \**hɤ⁵¹* | breath | \**hɤ¹⁵*, voice |
+| \**sɯŋ³¹* | throat, voice-box | |
+| \**ʔaŋ⁵¹* | mountain | |
+| \**tin³⁵* | peak | |
+| \**qa²¹⁴* | cliff | |
+| \**qɤ³¹* | nest, home | |
+| \**sɯ¹⁵* | updraft | |
+| \**sɯ⁵¹* | downdraft | |
+| \**sɯ³¹* | wind | |
+| \**ṙa²¹⁴* | storm | |
+| \**nɤ³¹* | rain; to rain | |
+| \**se³⁵* | snow | \**se⁵¹*, white |
+| \**hɯ³¹* | fog | \**hɯ²¹⁴*, grey |
+| \**ʔi¹⁵* | water | |
+| \**li³¹* | river | |
+| \**lɤŋ⁵¹* | sea | |
+| \**kɤ²¹⁴* | stone | |
+| \**qe¹⁵* | tree | \**qe¹⁵⁺⁵¹*, forest |
+| \**yaŋ³¹* | conifer | |
+| \**tɯ³¹* | leaf | \**tɯ³⁵*, green |
+| \**kɯ¹⁴¹* | nut | |
+| \**ʔin³⁵* | berry | |
+| \**ri⁵¹* | seed, grain | |
+| \**tɤŋ³¹* | terrace field | |
+| \**ǂɯ³¹* | bird (any non-speaking bird) | |
+| \**ʔen³⁵* | shrine | |
+| \**kṙ¹⁵* | blade | "Made claw" |
+| \**han⁵¹* | sun | |
+| \**yɯ³⁵* | the great moon; a month | |
+| \**yɯ²¹⁴* | the small moon | |
+| \**ti⁵¹* | star | |
+| \**ya¹⁵* | sky | |
+| \**nin¹⁵* | day | |
+| \**ʔɤn³¹* | night; black | |
+| \**qan²¹⁴* | year | |
+| \**ta³⁵* | glide | |
+| \**ta⁵¹* | dive | |
+| \**ni³¹* | land, perch | |
+| \**ken⁵¹* | see | |
+| \**ni¹⁵* | hear | |
+| \**na²¹⁴* | know | |
+| \**ten⁵¹* | say (in one's own voice) | |
+| \**hɤ¹⁵* | voice, quote by imitation | \**hɤ¹⁵⁺⁵¹*, mock |
+| \**qa³⁵* | call | |
+| \**ǂa⁵¹* | greet | |
+| \**ŋɯn⁵¹* | eat | |
+| \**ʔi²¹⁴* | drink | From \**ʔi¹⁵*, water |
+| \**se¹⁴¹* | give | |
+| \**ka³¹* | take | |
+| \**sa³⁵* | go | |
+| \**ʔe³¹* | come | |
+| \**ri²¹⁴* | sow | From \**ri⁵¹*, seed |
+| \**tɤŋ¹⁵* | build | |
+| \**ṙe⁵¹* | fight | |
+| \**tin²¹⁴* | teach | |
+| \**ni¹⁴¹* | sleep | |
+| \**hen³⁵* | live | |
+| \**kɯn²¹⁴* | die | |
+
+**Loans.**
+- **From the Hanëgawi:** \**ǂɤ³¹ ǂɤ³¹ ǂɤ³¹* (danger; a warning), an imitation of the Hanëgawi warning knock on wood, made with the beak-clap. The two peoples kept to their own forests, and this is the only word that can be traced to them.
+- **From the coast:** \**ŋaqa⁵¹* (?) (salt), probably from the Nahkhē.
+
+### In the daughters
+
+- **Branch 30.1** (about 3.6 million speakers, centred around 49°N 142°E in high taiga at about 1,400 m) is the most conservative. It keeps all six tones and all three call-sounds, and it is the branch of the great cliff monasteries.
+- **Branch 30.2** (about 3.3 million, around 43°N 141°E, on the coast and in dry woodland) has lived beside Family 3 for more than three thousand years. It borrowed hundreds of words, and because Mulpik copy perfectly, it kept them in their human shape. It is now the only branch with *p*, *m* and *f* outside quotation, all of them in loans.
+- **Branch 30.3** (about 860,000, around 50°N 138°E, in drier inland forest) merged the dip and arc tones, leaving five. Its chord marks only the plural.
+- **Branch 30.5** (about 230,000, in temperate rainforest around 44°N 133°E) lost the own-voice report altogether. There, anything heard must be imitated or left unsaid, and the particle \**le³¹* survives only in the phrase "a dead voice", meaning a liar.
+- **Branch 30.7** (about 63,000, on the coast around 41°N 149°E) has the family's largest sea vocabulary. Much of it imitates the calls of seabirds.

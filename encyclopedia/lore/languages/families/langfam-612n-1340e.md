@@ -43,3 +43,276 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (84 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (13 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (2 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (0 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is of middle age, and its daughters have drifted far apart over a very large, thinly peopled land, but its core grammar can be rebuilt with fair confidence from the herding branches near the homeland. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,850 years ago, around 61°N 134°E |
+| Homeland | cold desert, dry steppe and tundra, with taiga in the valleys; hunting, and herding of deer |
+| Typology | polysynthetic; active–stative; verb first; lexical suffixes |
+| Signatures | directions set by the prevailing wind; a large set of demonstratives marking distance, height, visibility and shape |
+| Neighbours then | the farmers of [[langfam-434n-1217e|Family 18]] to the south; the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] on the distant coast |
+
+### Sounds
+
+**Consonants.** Twenty-one. There are uvulars but no ejectives. Instead, the nasals, *l* and the glides each have a **glottalized** partner, written with a comma above (*m̓*): a sound squeezed through a tightened throat, with a catch at its start.
+
+| | Labial | Alveolar | Postalveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t*, \**c* | | \**k* | \**q* | \**ʔ* |
+| Fricative | | \**s* | \**š* | \**x* | \**x̌* | \**h* |
+| Nasal | \**m*, \**m̓* | \**n*, \**n̓* | | | | |
+| Lateral | | \**l*, \**l̓* | | | | |
+| Glide | \**w*, \**w̓* | | \**y*, \**y̓* | | | |
+
+*c* is /ts/ and *š* /ʃ/. *x* is the sound in Scottish *loch*, and *x̌* the same made further back, against the uvula. *q* is a *k* made at the uvula, and *ʔ* is the glottal stop.
+
+**Vowels.** Three: *a*, *i*, *u*. Next to *q* and *x̌* they are pulled lower and further back, so that *i* sounds close to *e* and *u* close to *o*.
+
+**Syllables and stress.** Roots are mostly one syllable, CVC. Suffixes pile consonants together, and a short murmured vowel is heard between some of them but not written: \**qa-tiq-x̌ip-ʔi* (I walked upwind). Stress falls on the root.
+
+### Verbs
+
+A verb can make a whole sentence. It is built from a root and a long chain of affixes:
+
+| Slot | Forms |
+|---|---|
+| Agent | prefix: who acts on purpose (see below) |
+| Root | |
+| Incorporated noun | a generic object: \**ʔaw̓t-tiw̓*, "deer-drive" |
+| Lexical suffix | body parts and surroundings (see below) |
+| Wind direction | \**-x̌ip*, \**-ciw̓*, \**-ʔal̓*, \**-qut* |
+| Applicative | \**-mi* (for, on behalf of) |
+| Patient | suffix: who undergoes or is affected |
+| Aspect | none (ongoing), \**-ʔi* (completed), \**-ʔuš* (future) |
+
+**Active–stative alignment.** Most languages treat "I walked" and "I fell" alike, since both have one participant. This one does not. It asks whether the participant acts on purpose. One who acts by will takes an **agent prefix**; one who undergoes, suffers or feels takes a **patient suffix**, whether or not there is anyone else in the sentence:
+- \**qa-tiq-ʔi*, "I walked" (agent);
+- \**puc-x̌a-ʔi*, "I fell" (patient);
+- \**qis-x̌a*, "I am cold" (patient);
+- \**qa-puc-ʔi*, "I jumped down", that is, "I fell on purpose" (agent).
+
+The last pair shows that the choice is the speaker's, and it carries meaning.
+
+| | Agent prefix | Patient suffix |
+|---|---|---|
+| I | \**qa-* | \**-x̌a* |
+| you | \**ʔi-* | \**-ci* |
+| he, she, it | none | none |
+| we two | \**qal-* | \**-x̌al* |
+| you two | \**ʔil-* | \**-cil* |
+| they two | \**l-* | \**-l* |
+| we all | \**qat-* | \**-x̌at* |
+| you all | \**ʔit-* | \**-cit* |
+| they all | \**t-* | \**-t* |
+
+**Lexical suffixes.** A set of suffixes names body parts and parts of the surroundings, much as the separate nouns do, but inside the verb. Several have free nouns of the same shape.
+
+| Suffix | Meaning | Example |
+|---|---|---|
+| \**-imx̌* | hand | \**qa-ʔuk-imx̌-ʔi*, "I warmed my hands" |
+| \**-šin* | foot, track | \**sip-šin*, "follow tracks" |
+| \**-ul̓* | face, front | |
+| \**-itx̌* | back, behind | |
+| \**-am̓* | water, liquid | |
+| \**-ix* | snow, snowy ground | |
+| \**-icq* | fire, hearth | |
+| \**-uw̓* | tent, dwelling | |
+
+### Directions by the wind
+
+The family has no words for north, south, east and west. Directions are set by **the long wind**, \**x̌ipa*, the cold wind that blows across the homeland from the northwest for most of the winter. Four suffixes, on verbs and on demonstratives, name the quarters:
+
+| Suffix | Direction | Roughly |
+|---|---|---|
+| \**-x̌ip* | upwind, into the long wind | northwest |
+| \**-ciw̓* | downwind, with the long wind | southeast |
+| \**-ʔal̓* | across the wind, on the sun's side | southwest |
+| \**-qut* | across the wind, on the shadow side | northeast |
+
+The quarters are fixed by the long wind, not by whatever wind is blowing that day, which has its own word, \**sut*. A herder says a lost animal "went downwind" even on a still summer day.
+
+Hunters had practical reasons to think this way. Game smells a hunter who is upwind of it, so hunters approached from downwind. Snow drifts, the lean of bushes and the shape of dunes all line up with the long wind, so anyone could read the directions from the ground.
+
+### Demonstratives
+
+The family's demonstratives (words like "this" and "that") are among the largest sets reconstructed. Each is built from a root, which says whether the thing is visible, how high it is and what shape it has, and a suffix for distance. A wind suffix can follow.
+
+| | Above the speaker | Level | Below the speaker |
+|---|---|---|---|
+| Visible, compact (a person, a tent, a stone) | \**ʔu-* | \**ta-* | \**ki-* |
+| Visible, extended (a herd, a ridge, a river, a snowfield) | \**ʔul-* | \**tal-* | \**kil-* |
+| Not visible (heard, smelled, behind a rise) | \**x̌u-* | \**ha-* | \**si-* |
+| Enclosed (in a tent, under snow, in a burrow) | \**mu-* | | |
+
+Distance: \**-n* (near), \**-m* (middle distance), \**-y* (far). So \**ta-n* is "this one here", \**kil-m* "that stretch down there", and \**tal-y-ciw̓* "that long line far off downwind", as a herd strung out on a plain. With ten roots, three distances and four wind suffixes (or none), the system has 150 forms.
+
+Every noun phrase begins with a demonstrative, and there is no word for "the". A speaker cannot mention a thing without saying whether they can see it, where it lies, and whether it is one thing or a spread.
+
+### Pronouns
+
+Free pronouns are used for emphasis. The third person comes from the far demonstrative \**ta-y*.
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st | \**qam̓* | \**qam̓al* | \**qam̓at* |
+| 2nd | \**ʔin̓* | \**ʔin̓al* | \**ʔin̓at* |
+| 3rd | \**tay* | \**tayal* | \**tayat* |
+
+### Numbers
+
+The family counts in **twenties**, fingers and toes together. Five is "hand", ten "two hands", fifteen "three hands", and twenty is "a whole person". Herds were counted in twenties.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**ʔiw̓* | 2 \**l̓aq* | 3 \**x̌ut* | 4 \**mic* | 5 \**ʔimx̌* ("hand") |
+| 10 \**l̓aq-imx̌* | 15 \**x̌ut-imx̌* | 20 \**tumul̓* ("a whole person") | 40 \**l̓aq tumul̓* | 400 \**tumul̓ tumul̓* |
+
+Six to nine are "hand one" to "hand four": \**ʔimx̌ ʔiw̓* (6).
+
+### Word order
+
+The verb comes first. When full nouns are given, the subject usually follows the verb and the object comes last, each led by its demonstrative. Because the verb already carries its persons, and objects are often incorporated, many sentences are a single verb.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Qa-tiq-x̌ip-ʔi.* | 1SG.AG-walk-UPWIND-CMPL | I walked upwind. |
+| \**Puc-x̌a-ʔi.* | fall-1SG.PAT-CMPL | I fell. |
+| \**Qis-x̌a.* | be.cold-1SG.PAT | I am cold. |
+| \**Qa-ʔaw̓t-tiw̓.* | 1SG.AG-drive-deer | I herd deer. |
+| \**W̓aš-ʔi ta-n x̌aya tal-y-ciw̓ tiw̓.* | see-CMPL DEM.VIS.LEVEL-NEAR woman DEM.VIS.EXT.LEVEL-FAR-DOWNWIND deer | This woman saw the deer, strung out far off downwind. |
+| \**Nuk-mi-x̌at-ʔi ʔu-m tiqx̌ip.* | lie.down-APPL-1PL.PAT-CMPL DEM.VIS.ABOVE-MID upwind.walker | The upwind-walker lay down for us up there. (We killed the elk on the slope.) |
+
+### Speech and use
+
+- **The hunters' silence.** On the hunt, speech was kept to a minimum. Hunters used hand signs, and when they had to speak, they whispered.
+- **The wind carries words.** Game was believed to hear its name as well as to smell the hunter. No one named a wild animal while upwind of where it might be, since the wind would carry the word to it.
+- **Avoidance names.** Wild animals had avoidance names, used everywhere and always on the hunt: the elk was "the upwind-walker", \**tiqx̌ip*, because game walks into the wind; the wolf was "the singer", \**ʔul̓ul̓*. The bear was called "grandparent", \**x̌an̓*, and its true name was avoided so well that no daughter keeps it. Herded deer, by contrast, were named plainly.
+- **The animal lies down.** A hunter never described a kill with an agent prefix. The animal was said to "lie down for us", in the patient form for the hunters, as in the last example above. The kill was thus the animal's gift, and the hunters were only those who received it. The plain verb \**x̌at* (kill) was used of slaughtering herd animals and of killing enemies.
+- **Honest demonstratives.** Because every noun phrase states whether its speaker sees the thing, a visible form for something unseen was a lie. A herder reporting a missing animal with \**ta-y* ("there, visible, far") instead of \**ha-y* ("there, unseen, far") was claiming to have seen it, and was held to that claim.
+- **Arriving openly.** A visitor approached a camp from upwind, so that the camp's dogs and people caught the visitor's scent early. Coming from downwind was the hunter's approach, and was hostile. The greeting to a guest is \**ʔi-huy-ciw̓-ʔi*, "you came downwind", that is, "you came openly".
+
+### Vocabulary
+
+The vocabulary is that of deer herders and hunters in a cold, dry, windy land. It has many words for snow, wind, cold and the hides and gear of herding, and none for the sea, farming or warm-climate plants: those came later, from neighbours.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tum̓* | person | \**tumul̓*, twenty |
+| \**qiʔ* | man | |
+| \**x̌aya* | woman | |
+| \**mut* | child | |
+| \**tic* | father | |
+| \**ʔin̓aq* | mother | |
+| \**x̌al* | brother | |
+| \**luw̓* | sister | |
+| \**qip* | son | |
+| \**sin̓* | daughter | |
+| \**pat* | uncle (either side) | |
+| \**maš* | aunt (either side) | |
+| \**ʔikit* | cousin | One word for all cousins |
+| \**x̌an̓* | grandparent | Also the avoidance name for the bear |
+| \**cuk* | grandchild | |
+| \**l̓im* | spouse | |
+| \**kip* | head | |
+| \**sum̓* | eye | |
+| \**qan* | ear | |
+| \**pix̌* | nose | |
+| \**cuq* | mouth | |
+| \**ʔimx̌* | hand; five | |
+| \**šin* | foot; track | |
+| \**x̌aw̓* | bone | |
+| \**cil̓* | blood; red | |
+| \**l̓uk* | heart | |
+| \**hay* | breath | |
+| \**wis* | hair | |
+| \**pal̓* | skin, hide | |
+| \**nis* | fat | |
+| \**piq* | snow; white | |
+| \**qaw̓* | ice | |
+| \**cic* | frost | |
+| \**x̌ipa* | the long wind | Source of \**-x̌ip*, upwind |
+| \**sut* | wind (of the day) | |
+| \**w̓aq* | sky | |
+| \**hil* | sun | |
+| \**miy̓* | the great moon; a month | |
+| \**l̓apl̓ap* | the small moon | "The quick one", from \**l̓ap*, quick |
+| \**cikt* | star | |
+| \**tas* | day | |
+| \**muq* | night; dark, black | |
+| \**nap* | year | |
+| \**suk* | winter | |
+| \**lam* | summer | |
+| \**tak* | mountain | |
+| \**pul* | hill | |
+| \**y̓al* | plain, steppe | |
+| \**wak* | gravel desert | |
+| \**cuy* | tundra | |
+| \**nuw̓* | river | |
+| \**sam̓* | lake | |
+| \**ʔam̓* | water | |
+| \**cut* | stone | |
+| \**ʔicq* | fire | |
+| \**puš* | smoke | |
+| \**l̓aš* | larch | |
+| \**w̓ix* | birch | |
+| \**y̓us* | willow | |
+| \**w̓al* | lichen; green, blue | |
+| \**cas* | grass | |
+| \**mus* | berry | |
+| \**tiw̓* | deer (herded) | |
+| \**qax̌* | dog | |
+| \**tiqx̌ip* | elk ("upwind-walker") | Avoidance name |
+| \**ʔul̓ul̓* | wolf ("singer") | Avoidance name, from \**ʔul̓*, sing |
+| \**puy̓* | hare | |
+| \**caw̓* | fish | |
+| \**x̌al̓* | antler | |
+| \**ʔuw̓* | tent | |
+| \**qal̓* | sled | |
+| \**sic* | rope, lasso | |
+| \**ʔat* | be | |
+| \**tiq* | walk | |
+| \**puc* | fall | |
+| \**qis* | be cold | |
+| \**ʔuk* | warm | |
+| \**w̓aš* | see | |
+| \**nuš* | hear | |
+| \**sil* | know | |
+| \**lup* | say | |
+| \**cak* | eat | |
+| \**max̌* | drink | |
+| \**muy* | give | |
+| \**luq* | take | |
+| \**huy* | come | |
+| \**wit* | go | |
+| \**ʔaw̓t* | drive, herd | |
+| \**sip* | hunt | |
+| \**x̌at* | kill (a herd animal, an enemy) | |
+| \**nuk* | lie down | Of game: be killed |
+| \**ʔul̓* | sing | |
+| \**tus* | sew | |
+| \**lix* | sleep | |
+| \**hal* | live | |
+| \**y̓uq* | die | |
+
+**Colours.** There are four colour words: \**piq* (white, snow), \**muq* (dark, black), \**cil̓* (red, blood, which also covers yellow and brown) and \**w̓al* (lichen, which covers green and blue).
+
+Kinship is of the **Eskimo** type: parents and siblings have their own words, set apart from uncles, aunts and cousins, and all cousins share one word, \**ʔikit*.
+
+**Loans.**
+- **From Family 18:** \**hatap* (grain, flour) and \**pilu* (clay pot), for goods traded north from the farms.
+- **From the Nahkhē:** \**sinaw* (the sea, salt water), known by report long before any branch reached a coast.
+
+### In the daughters
+
+- **Branch 31.1** (about 4 million speakers, centred around 66°N 112°E in very dry cold desert) moved far west of the homeland. There the long wind blows from a different quarter, but 31.1 kept the old wind words as fixed compass points, so its "upwind" now means northwest whatever the wind does.
+- **Branch 31.2** (about 1.7 million, around 65°N 162°E, in taiga and steppe) did the opposite. Its wind words follow the local prevailing wind, which there blows from the north, so its quarters are rotated against those of 31.1.
+- **Branch 31.3** (about 1.1 million, around 59°N 135°E, near the homeland) is the most conservative, and the main source for the demonstratives. It keeps all 150 forms.
+- **Branch 31.4** (about 600,000, around 55°N 122°E, on the steppe) took up farming beside Families 18 and 3. It lost most of its lexical suffixes, and its verbs now usually come last.
+- **Branch 31.5** (about 410,000, in tundra around 62°N 174°E) has grown the hunting euphemisms into a full avoidance vocabulary, with a second name for most animals, tools and weapons.
+- **Branch 31.8**, a pocket of about 2,000 herders on the tundra coast around 61°N 178°W, across the strait from the rest of the family, kept the wind directions but added a fifth, "seaward".
