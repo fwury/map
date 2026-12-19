@@ -56,7 +56,7 @@ The ancestor of every language in the family is known only by reconstruction, an
 | Homeland | wet mountain forest, cloud forest and alpine meadow below glaciers, about 1,900 m up; foraging, hunting and small hillside gardens |
 | Typology | agglutinative and prefixing; ergative–absolutive; verb–subject–object; about twenty cases, all of them prefixes |
 | Signature | inherited-trait possession: a trait believed to come from a dead relative is possessed like a body part |
-| Neighbours then | lowland forest peoples to the east, whose last languages survive as Family 104 (southeast Bēsadō lowland relics); the highland people of Family 178 (southeast Bēsadō highland isolate) to the south; and the [[hirkhe]] of the hot country to the west |
+| Neighbours then | the upland forest peoples to the east, whose last languages survive as Family 104 (southeast Bēsadō lowland relics); the highland people of Family 178 (southeast Bēsadō highland isolate) to the south; and the [[hirkhe]] of the hot country to the west |
 
 ### Sounds
 
@@ -322,7 +322,7 @@ The vocabulary is that of foragers and gardeners in rain-soaked cloud forest on 
 Numbers are given above. There are five colour words. *White*, *black* and *red* are the words for snow, night and blood; *yellow* is \**ʁəlc*; and one word, \**ʕəlž*, the word for moss, covers both green and blue, so a glacier's blue and a meadow's green were the same colour.
 
 **Loans.**
-- **From the lowland forest peoples** (Family 104's ancestors): \**muyaq* (salt) and \**ʔunu* (woven cloth). Both have more vowels than native words, and *u* where native words have *ə*.
+- **From the upland forest peoples** (Family 104's ancestors): \**muyaq* (salt) and \**ʔunu* (woven cloth). Both have *u* where native words have *ə*. Family 104 has only two vowels, but its rounded consonants colour the vowel beside them, and Family 37's speakers heard that colouring as *u*.
 - **From the people of Family 178:** \**tutuq* (a highland tuber), with the same foreign look.
 - **From an early Hirkhē language** (perhaps the forebears of Family 16, or of Family 91): \**šiħis* (obsidian, glassy stone), traded up from the hot lowlands.
 
