@@ -293,4 +293,274 @@ Its expansion reached 1,759 regions, but Families 5 and 29, and in part branch 2
 - **Branch 27.4** (about 890,000 speakers, in high boreal forest around 52°S 118°W) is the most conservative. It keeps all six places of articulation and still uses the avoidance register.
 - **Branch 27.1** (about 4.8 million, around 51°S 106°W, partly on the coast) merged the dental and ridge consonants, so *ṯ* became *t* and *ṉ* became *n*. It built its words for boats and the sea from its own roots, such as "tree" and "lake", rather than borrowing them.
 - **Branch 27.2** (about 4.6 million, around 52°S 127°W) lives beside the heartland of Family 29 and borrowed heavily from it, words for sheep and wool among them. With those loans *s* and *sh* entered the language, its first fricatives. It has dropped the avoidance pronouns, keeping only "same set" and "alternate sets".
-- **Branch 27.3** (about 1.2 million, in taiga around 58°S 111°W, where many live by hunting and trapping) neighbours the [[gawikhe]], about 10,000 of whom speak its languages. It took from them words for glacier ice and for the dead kept in it.
+- **Branch 27.3** (about 1.2 million, in taiga around 58°S 111°W, where many live by hunting and trapping) neighbours the [[gawikhe]], about 10,000 of whom speak its languages. It took from them words for glacier ice and for the dead kept in it. Like 27.1, with which it forms an Eastern group, it merged the dental and ridge consonants.
+
+## The branches
+
+Family 27 is about 5,700 years old, about the age of Indo-European when its first branches parted. Its four surviving branches are as far apart as Indo-Iranian and Germanic: clearly related, with regular sound laws and many shared roots, but each has a sound system of its own, and two have changed their grammar a great deal. About half of the basic words in the comparison below still match across all three major branches; the rest have been lost, replaced or merged into other words. The four branches are only the southern remnant of the family. Its northern branches, in the homeland and beyond, were absorbed into Families 5 and 29 and branch 2.2 of Family 2, and survive only as loans in those languages. The speakers are humans, and their languages changed at the ordinary human rate.
+
+**Subgrouping.** The branches fall into two groups. Branch 27.2, in the west, has kept the dental consonants and lost the retroflex ones. The three southern branches all lost the retroflex *l*, \**ḷ*, and of these, 27.1 and 27.3 also merged the dentals with the ridge consonants, a change they must have made together before they parted. They form an Eastern group. The high branch 27.4 is the most conservative, and stands alone inside the southern group.
+
+```
+Proto-27 (about 5,700 years ago, 36°S 118°W)
+├── 27.2 (Proto-27.2 about 3,600 years ago; 52°S 127°W)
+└── Southern group (about 4,400 years ago): ḷ > l
+    ├── 27.4 (about 3,300 years ago; high taiga, 52°S 118°W)
+    └── Eastern group (about 3,900 years ago): ṯ ṉ > t n
+        ├── 27.1 (Proto-27.1 about 3,200 years ago; southeast coast, 51°S 106°W)
+        └── 27.3 (Proto-27.3 about 3,000 years ago; southern taiga, 58°S 111°W)
+```
+
+### Comparing the branches
+
+All branch forms come from the ordered sound changes in `planning/conlang/sound-changes/F27/`. They are the forms of the branch protos, not of any one modern language.
+
+| Meaning | Proto-27 | 27.1 | 27.2 | 27.3 |
+|---|---|---|---|---|
+| person | \**yaku* | *yak* | *yako* | *yakə* |
+| man | \**pinta* | *pida* | *pinta* | *intə* |
+| woman | \**ñaṛa* | *ñaṛa* | *yara* | *ñaṛə* |
+| child | \**kayu* | *ke* | *kayo* | *ayə* |
+| head | \**kuṇi* | *kuṇ* | *kone* | *uṭṇə* |
+| ear | \**wiṉa* | *wina* | *wiṉa* | *witnə* |
+| hand | \**maṇṭi* | *maḍ* | *mante* | *maṇṭə* |
+| heart | \**ñuṇṭu* | *ñuḍ* | *yonto* | *ñuṇṭə* |
+| water | \**kaṉa* | *kana* | *kaṉa* | *atnə* |
+| snow | \**pulaṛ* | *pulaṛ* | *pular* | *ulaṛ* |
+| lake | \**muṉṯa* | *muda* | *muṉṯa* | *muntə* |
+| tree | \**ṯalpi* | *talp* | *ṯalpe* | *alpə* |
+| sky | \**yampa* | *yaba* | *yampa* | *yampə* |
+| sun | \**yaaṇi* | *yaṇ* | *yaane* | *yaṭṇə* |
+| field | \**ṭaaṉa* | *ṭana* | *taaṉa* | *ṭatnə* |
+| grain | \**ciṛpa* | *čiṛpa* | *cirpa* | *iṛpə* |
+| deer | \**kawuṭa* | *koṭa* | *kauta* | *awuṭə* |
+| house | \**ṯaawi* | *to* | *ṯaawe* | *tawə* |
+| ghost | \**ñiwi* | *ñiw* | *yiwe* | *ñiwə* |
+| see | \**nalku* | *nalk* | *nalko* | *nalkə* |
+| die | \**paṉṯi* | *pad* | *paṉṯe* | *antə* |
+| two | \**kiṭi* | *kiṭ* | *kite* | *iṭə* |
+| we two (alternate sets) | \**ṯilyu* | *tily* | *ṯilyo* | *ilyə* |
+
+*ṯ* and *ṉ* are made with the tongue against the teeth; a dot below (*ṭ ṇ ṛ*) marks a sound made with the tongue tip curled back. *č* is the *ch* of *church*, *ǰ* the *j* of *judge*, *ə* the neutral vowel of *about*.
+
+**Main correspondences.**
+
+| Proto-27 | 27.1 | 27.2 | 27.3 |
+|---|---|---|---|
+| \**ṯ ṉ* (dental) | *t n* | *ṯ ṉ* | *t n* |
+| \**ṭ ṇ ṛ* (retroflex) | *ṭ ṇ ṛ* | *t n r* | *ṭ ṇ ṛ* |
+| \**ḷ* | *l* | *l* | *l* |
+| \**mp nt ṇṭ ñc ngk* | *b d ḍ ǰ g* | kept | kept |
+| \**c* | *č* | *c* | *c* |
+| a stop at the start, before a short vowel | kept | kept | lost |
+| \**ñ-* at the start | *ñ* | *y* | *ñ* |
+| \**m n ṇ ñ ng* between vowels | kept | kept | *pm tn ṭṇ cñ kng* |
+| long vowels | short | kept | short |
+| final \**-i, -u* | lost | *-e, -o* | *-ə* |
+| final \**-a* | kept | kept | *-ə* |
+| \**awu, ayu* | *o, e* | *awo, ayo*; *au* where the middle vowel was lost | kept |
+
+### Branch 27.1
+
+*About 4.8 million speakers today; centred around 51°S 106°W, on the southeast coast; cool broadleaf forest with some conifers; Proto-27.1 spoken about 3,200 years ago; rain-fed farming of grain in forest clearings, pigs, and fishing on the coast.*
+
+Branch 27.1 is the largest of the family and the only one that reached the sea. It has two sub-branches.
+
+**Sound changes.** In order:
+1. **\**ḷ* > *l*** (shared with the whole southern group): \**ṉaḷi* > *nal* (grass).
+2. **Dentals merge with ridge sounds** (shared with 27.3): \**ṯ* > *t*, \**ṉ* > *n*. \**ṯaka* > *taka* (mouth).
+3. **Voiced stops.** A nasal before a stop at the same place fused with it into a voiced stop: \**mp nt ṇṭ ñc ngk* > *b d ḍ ǰ g*. \**yampa* > *yaba* (sky), \**maṇṭi* > *maḍ* (hand), \**ṯiinku* > *tig* (dog). This gave the family its first contrast of voicing: *yaba* (sky) against *wapa* (fire).
+4. **Long vowels shortened.** \**kaapu* > *kap* (give).
+5. **Contraction.** *a* with a following glide and high vowel became a mid vowel: \**awu*, \**awi* > *o*, \**ayu*, \**ayi* > *e*. \**kawuṭa* > *koṭa* (deer), \**kayu* > *ke* (child), \**ṯaawi* > *to* (house). The three-vowel system became five.
+6. **Final high vowels lost.** A final short *i* or *u* dropped: \**yaku* > *yak* (person), \**ṯalpi* > *talp* (tree). Words may now end in a stop or a cluster, which the proto forbade.
+7. **\**c* > *č*:** \**ciṛpa* > *čiṛpa* (grain).
+
+Change 6 hit only the end of a word, so a stem keeps its vowel before an ending: *nalk* "sees" but *nalkuñar* "I saw".
+
+**Grammar.**
+- **Endings merged.** Change 6 made the possessor singular \**-ki* and the wish ending \**-ku* both *-k*, and the plural subject \**-ṭu* and plural possessor \**-ṭi* both *-ṭ*. The plural possessor was given up: "of the people" is now said with the source ending, *-b* (from \**-mpi*), so *-b* means both "from" and "of".
+- **Kin relation on the verb.** In verb–subject–object order the subject pronoun stood right after the verb. The dual and plural pronouns fused onto the verb as endings, so the verb itself now says how the people are related: *yaṛipiṇtaṇ* "we two (same side) went", *yaṛipiṇtily* "we two (parent and child) went". A free pronoun is no longer needed, and is used only for emphasis.
+- **The noun dual narrowed** to natural pairs: eyes, ears, hands, feet, and a married couple. For anything else *kiṭ* (two) is used with the plain noun.
+
+| Proto-27.1 | Gloss | Translation |
+|---|---|---|
+| *Yaṛipiṇtily ṭana-ṇa.* | go-DU.PST-we.two.ALT field-PLACE | We two (mother and child) went to the field. |
+| *Kapuṛa ṭima čiṛpa-ña katu-ṇa.* | give-3SG.PST father grain-OBJ child-PLACE | The father gave grain to the child. |
+
+**New words.** The family had no words for the sea, and 27.1 built them from its own roots rather than borrowing:
+- *yaba muda* "sky-lake", the sea, since it runs to the sky;
+- *talp muda* "lake-tree", a boat;
+- *kana tig* "water-dog", a seal;
+- *kač muda* "lake-frost", salt, from the white crust it leaves on rocks;
+- *ñuṛal yaba* "sky-river", the tide.
+
+**Speech and use.**
+- **The sea as an in-law.** Fishers held that the sea, like a spouse's mother, must not be spoken to directly. At sea they switched to the old avoidance register: water is *ṭuṭ* (from \**ṭuuṭi*), fire *yiṛṭa*. Elsewhere avoidance speech is fading; on the boats it is kept strictly.
+- **Greeting.** The old greeting by dual pronoun survives as *Taṇ!* or *Tily!*
+
+**Words.**
+
+| Proto-27 | Proto-27.1 | Meaning |
+|---|---|---|
+| \**yaku* | *yak* | person |
+| \**pinta* | *pida* | man |
+| \**kayu* | *ke* | child |
+| \**ṭiima* | *ṭima* | father |
+| \**ñaali* | *ñal* | mother |
+| \**kawu* | *ko* | mother's brother |
+| \**wayi* | *we* | elder sibling |
+| \**kuṇi* | *kuṇ* | head |
+| \**maṇṭi* | *maḍ* | hand |
+| \**ñuṇṭu* | *ñuḍ* | heart |
+| \**waawu* | *wo* | breath |
+| \**kaṉa* | *kana* | water |
+| \**muṉṯa* | *muda* | lake |
+| \**ṯalpi* | *talp* | tree |
+| \**yampa* | *yaba* | sky |
+| \**ṭuṇṭa* | *ṭuḍa* | the great moon |
+| \**ṯiinku* | *tig* | dog |
+| \**kawuṭa* | *koṭa* | deer |
+| \**ṯaawi* | *to* | house |
+| \**kulampa* | *kulaba* | village |
+| \**ñiwi* | *ñiw* | ghost |
+| \**paṉṯi* | *pad* | die |
+| \**kiṇṭa* | *kiḍa* | red |
+| \**yuṉṯu* | *yud* | one |
+
+### Branch 27.2
+
+*About 4.6 million speakers today; centred around 52°S 127°W, in the west; broadleaf and conifer forest, drier than the rest of the family's land; Proto-27.2 spoken about 3,600 years ago; rain-fed grain farming, and in the modern languages sheep and cattle.*
+
+Branch 27.2 left the rest of the family first. Its land borders the heartland of Family 29, and much of what is distinctive in its modern languages comes from that neighbour.
+
+**Sound changes.** In order:
+1. **Syncope.** In a word of three syllables or more, a short second vowel between single consonants was lost: \**kawuṭa* > *kawṭa*.
+2. ***u* before a retroflex** opened to *o*: \**ñuṇṭu* > *ñoṇṭu*, \**muṛu* > *moṛu*.
+3. **Retroflexes lost.** \**ṭ ṇ ṛ ḷ* merged with *t n r l*. The dentals stayed apart, so 27.2 contrasts *ṯ* and *t*, *ṉ* and *n*, where 27.1 and 27.3 contrast *t* and *ṭ*. \**ṭaaṉa* > *taaṉa* (field).
+4. **Diphthongs.** A glide before a consonant became a vowel: *kawṭa* > *kauta* (deer).
+5. **\**ñ-* > *y-*** at the start of a word: \**ñaṛa* > *yara* (woman), \**ñiwi* > *yiwe* (ghost).
+6. **Final high vowels opened:** final *-i* > *-e*, *-u* > *-o*. \**yaku* > *yako*, \**ṯalpi* > *ṯalpe*. Long vowels were kept.
+
+**Grammar.**
+- **Avoidance pronouns lost.** The in-law forms (\**ṯumpa* and its partners) went out of use, and with them most of the avoidance register. Only "same set" and "alternate sets" survive. Western villages were small and married among themselves, so a spouse's parents were often already close kin, and the avoidance rules lost their point.
+- **The alternate-set forms became respectful.** Because the alternate set holds one's parents' generation, its pronouns came to be used for anyone owed respect: *kilyo* "you two (alternate)" is said to a pair of elders, or to a chief and his wife, whether related or not.
+- **Verb last, in the modern languages.** About 1,800 years ago Family 29's herders reached 27.2's borders, and many households became bilingual. Family 29 puts the verb last, and so do most modern 27.2 languages. The proto still put the verb first.
+
+| Language | Sentence | Gloss | Translation |
+|---|---|---|---|
+| Proto-27.2 | *Yaripiin ṯaane taaṉa-na.* | go-DU.PST we.two.SAME field-PLACE | We two (sisters) went to the field. |
+| Modern 27.2.1 | *Ṯaane sheko-shir-ña nalkupiin.* | we.two.SAME cattle-HERD-OBJ see-DU.PST | We two saw the herd of cattle. |
+
+**New words.** The loans from Family 29 came after the proto, into the modern languages. With them came the family's first fricatives, *s* and *sh*:
+- *sheko* (cattle), from \**sheko*; *turu* (sheep), from \**turu*; *pishi* (cheese), from \**pishi*; *loko* (felt), from \**loko*;
+- *yuku* (wool), from \**yuxu*: the *x* was not taken in, and became *k*;
+- *woso* (milk), from \**ozo*, with a *w* added, since no word of the family may begin with a vowel;
+- the herd collective *-shir* (from \**-shIr*), now used for herds, flocks and crowds.
+
+In return Family 29 took the farmers' words for fields and grain, among them \**ciṛpa* as *tsirpa*: herders heard 27.2's palatal *c* as *ts*.
+
+**Speech and use.**
+- **Greeting by flocks.** Beside the old greeting by dual pronoun, *Ṯaane!*, 27.2 speakers who keep sheep greet in the herders' way, asking after the animals before the people.
+- **A milder etiquette.** With the avoidance rules gone, a man may speak to his wife's mother, but only in the alternate-set forms, the "respect" forms of the modern languages.
+
+**Words.**
+
+| Proto-27 | Proto-27.2 | Meaning |
+|---|---|---|
+| \**yaku* | *yako* | person |
+| \**ñaṛa* | *yara* | woman |
+| \**kayu* | *kayo* | child |
+| \**ñaali* | *yaale* | mother |
+| \**kuṇi* | *kone* | head |
+| \**tuṛku* | *torko* | foot |
+| \**ñuṇṭu* | *yonto* | heart |
+| \**caṛi* | *care* | hair |
+| \**kaṉa* | *kaṉa* | water |
+| \**pulaṛ* | *pular* | snow |
+| \**ñuṛal* | *yoral* | river |
+| \**yuṇṭu* | *yonto* | forest |
+| \**kaṛuṇ* | *karon* | oak |
+| \**ṭuṇṭa* | *tonta* | the great moon |
+| \**puṛṭa* | *porta* | year |
+| \**ṭaaṉa* | *taaṉa* | field |
+| \**ciṛpa* | *cirpa* | grain |
+| \**kawuṭa* | *kauta* | deer |
+| \**muṛu* | *moru* | bear |
+| \**ṭaala* | *taala* | spirit, god |
+| \**kuṛi* | *kore* | luck |
+| \**ñiwi* | *yiwe* | ghost |
+| \**mukuṛ* | *mukor* | black |
+
+*Yonto* means both "heart" and "forest", after changes 2, 3 and 5; the modern languages say *yonto ṯalpe* "tree-forest" for the forest.
+
+### Branch 27.3
+
+*About 1.2 million speakers today; centred around 58°S 111°W, in the far south; taiga and conifer forest, the coldest land of the family; Proto-27.3 spoken about 3,000 years ago; grain farming in short summers, and hunting and trapping, by which many still live.*
+
+Branch 27.3 has the most changed look in the family. Its neighbours are the [[gawikhe]], about 10,000 of whom speak its languages.
+
+**Sound changes.** In order:
+1. **\**ḷ* > *l*** (southern group).
+2. **Dentals merge with ridge sounds** (Eastern group, shared with 27.1).
+3. **Initial dropping.** A stop at the start of a word was lost before a short vowel, so many words now begin with a vowel, which the proto never allowed: \**pinta* > *inta*, \**kaṉa* > *aṉa*, \**ciṛpa* > *iṛpa*. Before a long vowel the stop stayed: \**kaapu* > *kapu*.
+4. **Long vowels shortened.**
+5. **Pre-stopping.** A nasal between vowels gained a stop at the same place before it: *m* > *pm*, *n* > *tn*, *ṇ* > *ṭṇ*, *ñ* > *cñ*, *ng* > *kng*. *Aṉa* > *atna* (water), \**maṇi* > *maṭṇa* (earth), \**ṭiima* > *ṭipma* (father).
+6. **Final vowels became *ə*.** *Atna* > *atnə*, *inta* > *intə*.
+
+Earth has the same three changes in the Arandic languages of central Australia, where initial dropping, pre-stopped nasals and a final *ə* also came together.
+
+**Grammar.**
+- **Person lost in the pronouns, and rebuilt.** The dual and plural pronouns showed person by their first consonant. Before a long vowel it survived: \**ṯaaṇi*, \**kaaṇi*, \**paaṇi* > *taṭṇə*, *kaṭṇə*, *paṭṇə*. Before a short vowel it was lost, and the alternate-set forms \**ṯilyu*, \**kilyu*, \**pilyu* all fell together as *ilyə*. Speakers rebuilt person by putting the singular pronoun first, and the pair fused: *wiṭilyə* "I and one of the other side", *utnilyə* "you and one of the other side", *alilyə* "he or she and one of the other side". Across the gap of the generations, 27.3 names one person and then the relation; within the same set the old pronouns still serve.
+- **Endings merged.** Change 6 left the object and place endings as *-ñə* and *-ṇə*, and the plural subject and possessor both as *-ṭə*. As in 27.1 the plural possessor was replaced, here by the place ending.
+- **Homophones.** The changes made many words alike: *alpə* is both "stone" and "tree", *uṛə* both "flour" and "luck". Context usually tells them apart, and "tree" is often said in full, *alpə yuṇṭə* "forest *alpə*".
+
+| Proto-27.3 | Gloss | Translation |
+|---|---|---|
+| *Yaṛipiṇ wiṭilyə ṭatna-ṇə.* | go-DU.PST I.ALT field-PLACE | I and my mother went to the field. |
+| *Nalkuṛə kolar-ñə ula-ṇə.* | see-3SG.PST ice-dead-OBJ other.side-PLACE | He saw one of the ice-dead among the dead. |
+
+**New words.** From the Gawikhē came words for glacier ice and for the dead kept in it:
+- *yakar*, glacier, old blue ice (Gawikhē *yakër*, glacier);
+- *kolar*, one of the dead kept in the ice, who may be visited for advice;
+- *nirkə*, the snow-deer, from the word that also gave Family 29 \**nirgo*.
+
+For trapping, 27.3 built names from old roots: *ñiwə awuṭə* "ghost-deer", the white winter hare, and *ilə uṛə* "wolf's luck", a snare.
+
+**Speech and use.**
+- **The other side.** *Ulə*, "the other side" (\**ṭula*), came to mean the dead as well, who are pictured as the farthest of the alternate generations. Speaking to the dead in the ice, people use the alternate-set pronouns, as to a parent.
+- **Visiting the ice.** Following Gawikhē custom, some 27.3 families keep their dead in the glacier edge and visit them. The visit opens with the old harmonic greeting, *Taṭṇə!*, "we two, same side!", if the dead person is a grandparent.
+
+**Words.**
+
+| Proto-27 | Proto-27.3 | Meaning |
+|---|---|---|
+| \**yaku* | *yakə* | person |
+| \**pinta* | *intə* | man |
+| \**ñaṛa* | *ñaṛə* | woman |
+| \**kayu* | *ayə* | child |
+| \**ṭiima* | *ṭipmə* | father |
+| \**ñaali* | *ñalə* | mother |
+| \**kuṇi* | *uṭṇə* | head |
+| \**wiṉa* | *witnə* | ear |
+| \**ṯaka* | *akə* | mouth |
+| \**kaṉa* | *atnə* | water |
+| \**maṇi* | *maṭṇə* | earth |
+| \**pulaṛ* | *ulaṛ* | snow |
+| \**ṯiṇṭil* | *iṇṭil* | ice |
+| \**kaaci* | *kacə* | frost |
+| \**yaaṇi* | *yaṭṇə* | sun |
+| \**kiṇa* | *iṭṇə* | day |
+| \**ṭulpa* | *ulpə* | winter |
+| \**kawuṭa* | *awuṭə* | deer |
+| \**ciḷi* | *ilə* | wolf |
+| \**ṯaawi* | *tawə* | house |
+| \**ñiwi* | *ñiwə* | ghost |
+| \**ṭula* | *ulə* | the other side; the dead |
+| \**maṛku* | *maṛkə* | hunt |
+| \**paṉṯi* | *antə* | die |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 27.4 | 890,000 | 52°S 118°W | boreal forest about 800 m up; grain farming | The most conservative: it keeps all six places of articulation (only \**ḷ* merged with *l*, as in all southern branches), the long vowels, and the full avoidance register with its in-law pronouns. |

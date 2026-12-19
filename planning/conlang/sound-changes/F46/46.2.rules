@@ -1,0 +1,23 @@
+# Proto-46 -> Proto-46.2 (about 3,800 years ago, in the irrigated shrubland around 35°N 87°W)
+(\s) => #\1#
+
+# 1. The retroflex sibilant becomes sh
+ṣ -> sh
+
+# 2. The retroflex nasal and lateral merge with n and l; the retroflex stops ṭ ḍ stay
+ṇ -> n
+ḷ -> l
+
+# 3. k before a front vowel becomes č
+k(?=[eièì]) => č
+
+# 4. h is lost at the start of a word
+h -> 0 / #_
+
+# 5. Voiced stops at the start of a word lose their voice: b d ḍ g > p t ṭ k
+b -> p / #_
+d -> t / #_
+ḍ -> ṭ / #_
+g -> k / #_
+
+#(\s)# => \1

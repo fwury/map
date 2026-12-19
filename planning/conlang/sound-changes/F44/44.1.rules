@@ -1,0 +1,27 @@
+# Proto-44 -> Proto-44.1 (about 4,000 years ago, north of the homeland around 33°S 142°W)
+(\s) => #\1#
+
+V = a e i o u
+L = â ê î ô û
+H = á é í ó ú
+
+# 1. hw becomes f (the two-lipped f)
+hw -> f
+
+# 2. Dentals merge with the alveolars: þ > s, ð > z
+þ -> s
+ð -> z
+
+# 3. Voiced fricatives weaken: v > w, zh > y, gh > h at the start of a word and is lost elsewhere
+v -> w
+zh -> y
+gh -> h / #_
+gh -> 0
+
+# 4. Tone: a long vowel becomes a short vowel with high tone
+{L} -> {H}
+
+# 5. A short unstressed vowel between a sonorant and s is lost (endings and plurals shorten)
+([aeiouáéíóú][^#]*[lrmn])[aeiou](?=s#) => \1
+
+#(\s)# => \1

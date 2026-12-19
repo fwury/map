@@ -1,0 +1,30 @@
+# Proto-46 -> Proto-46.1 (about 4,000 years ago, in the wooded uplands around 30°N 93°W)
+(\s) => #\1#
+
+V = a e i o u
+LOW = à è ì ò ù
+STR = á é í ó ú
+
+# 1. The low pitch becomes stress: the low syllable is now the loud one (written with an acute).
+#    A word with no low syllable is stressed on its first syllable.
+{LOW} -> {STR}
+^#([^aeiouáéíóú#-]*)([aeiou])(?![^#]*[áéíóú]) => #\1ˈ\2
+ˈa => á
+ˈe => é
+ˈi => í
+ˈo => ó
+ˈu => ú
+
+# 2. Long vowels shorten outside the stressed syllable
+(?<![áéíóú])([aeiou])\1 => \1
+
+# 3. Voiced stops between vowels become fricatives or a flap: b d g > v ð gh, ḍ > ṛ
+(?<=[aeiouáéíóú])b(?=[aeiouáéíóú]) => v
+(?<=[aeiouáéíóú])d(?=[aeiouáéíóú]) => ð
+(?<=[aeiouáéíóú])g(?=[aeiouáéíóú]) => gh
+(?<=[aeiouáéíóú])ḍ(?=[aeiouáéíóú]) => ṛ
+
+# 4. Apocope: a final short vowel after a stressed long syllable is lost
+([áéíóú][aeiou][^aeiouáéíóú#\s-]+)[aeiou]# => \1#
+
+#(\s)# => \1

@@ -276,3 +276,203 @@ Family 39 took \**ṭàaḷu* (herd) in return.
 - **Branch 46.3** (about 870,000, around 35°N 95°W, herding in thorn scrub) is the most conservative. It keeps all seven generation steps, the dominant low accent and the generation ladder.
 - **The western herding branches** (46.4 and 46.5, together about 155,000) have added a fourth step above and below. Branch 46.4, the farthest west, around 29°N 99°W, now distinguishes the great-great-grandparents' generation from the great-grandparents'.
 - **Branches 46.6 and 46.7** (about 30,000 each, in cold desert around 27°N 94–97°W) merged the retroflex consonants with the plain ones. The lost retroflexes left a trace in the pitch: a vowel that once followed one is now spoken low, so these languages have far more low syllables than the proto.
+
+## The branches
+
+Family 46 is at least 9,000 years old, and a human family of that age would have branches as far apart as those of Afroasiatic. Its speakers are [[talkhe]], who live three hundred years, so the language has passed through only about thirty lifetimes and has changed slowly. Like its unrelated neighbour [[langfam-290n-0901w|Family 39]], its branches are about as far apart as the Romance languages: plainly related, with most basic words in common. But they have parted in what matters most to the family, the marking of generations. One major branch has turned its pitch into stress and dropped generation from its verbs; the other keeps the pitch and the generations, and has taken an evidential from Family 39.
+
+**Subgrouping.** Branch 46.1, in the south, stands alone. The Northern group (46.2 and 46.3) turned the retroflex *ṣ* into *sh*. The Western herders (46.4 and 46.5) added a fourth generation step above and below. The Southern desert pair (46.6 and 46.7) merged all the retroflexes with plain consonants.
+
+```
+Proto-46 (9,000 years ago or more, 32°N 92°W)
+├── 46.1 (Proto-46.1 about 4,000 years ago; 30°N 93°W)
+├── Northern group (about 5,500 years ago): ṣ > sh
+│   ├── 46.3 (35°N 95°W)
+│   └── 46.2 (Proto-46.2 about 3,800 years ago; 35°N 87°W)
+├── Western herders (about 4,500 years ago): a fourth generation step
+│   ├── 46.4 (29°N 99°W)
+│   └── 46.5 (33°N 98°W)
+└── Southern desert pair (about 3,000 years ago): retroflexes merged
+    ├── 46.6 (27°N 94°W)
+    └── 46.7 (27°N 97°W)
+```
+
+### Comparing the branches
+
+All branch forms come from the ordered sound changes in `planning/conlang/sound-changes/F46/`, and are those of the branch protos.
+
+| Meaning | Proto-46 | 46.1 | 46.2 |
+|---|---|---|---|
+| person, Talkhē | \**ḍaaṇo* | *ḍáaṇ* | *ṭaano* |
+| kin | \**ṇuu* | *ṇúu* | *nuu* |
+| spouse | \**kooḷa* | *kóoḷ* | *koola* |
+| head | \**kòoṇ* | *kóoṇ* | *kòon* |
+| eye | \**ṭeeli* | *ṭéel* | *ṭeeli* |
+| hand | \**hoori* | *hóor* | *oori* |
+| heart | \**ḍùuḷu* | *ḍúuḷ* | *ṭùulu* |
+| goat | \**kaaṣi* | *káaṣ* | *kaashi* |
+| cattle | \**ṇòoḍa* | *ṇóoṛ* | *nòoḍa* |
+| herd | \**ṭàaḷu* | *ṭáaḷ* | *ṭàalu* |
+| dust | \**ṭaaḷù* | *ṭaḷú* | *ṭaalù* |
+| milk | \**ṣuuri* | *ṣúur* | *shuuri* |
+| curd | \**kuḍi* | *kúṛi* | *kuḍi* |
+| camp | \**hòoṇa* | *hóoṇ* | *òona* |
+| water | \**ḷoori* | *ḷóor* | *loori* |
+| spring | \**kiiḷa* | *kíiḷ* | *čiila* |
+| thornbush | \**kàaḍi* | *káaṛ* | *kàaḍi* |
+| stone | \**gàaṭu* | *gáaṭ* | *kàaṭu* |
+| night; black | \**ḍòoru* | *ḍóor* | *ṭòoru* |
+| grain | \**baaḷi* | *báaḷ* | *paali* |
+| ditch, channel | \**kooḷu* | *kóoḷ* | *koolu* |
+| see | \**kaal-* | *káal-* | *kaal-* |
+| come | \**ḍaan-* | *ḍáan-* | *ṭaan-* |
+| I | \**ṇàa* | *ṇáa* | *nàa* |
+
+In 46.1 an acute (*á*) marks the stressed syllable; in 46.2, as in the proto, a grave (*à*) marks the low one. A dot below marks a retroflex consonant, and *ṛ* is a retroflex flap.
+
+**Main correspondences.**
+
+| Proto-46 | 46.1 | 46.2 |
+|---|---|---|
+| low pitch (*à*) | stress (*á*); a word without a low syllable is stressed on its first | kept |
+| long vowel outside the stressed or low syllable | short | long |
+| final short vowel after a stressed long syllable | lost | kept |
+| \**b d g ḍ* between vowels | *v ð gh ṛ* | *b d g ḍ* |
+| \**b d g ḍ* at the start | kept | *p t k ṭ* |
+| \**ṣ* | *ṣ* | *sh* |
+| \**ṇ ḷ* | *ṇ ḷ* | *n l* |
+| \**k* before *e, i* | *k* | *č* |
+| \**h-* at the start | *h* | lost |
+
+### Branch 46.1
+
+*About 1.3 million speakers today; centred around 30°N 93°W; broadleaf forest, wooded grassland and steppe; Proto-46.1 spoken about 4,000 years ago; mostly rain-fed farming, with herding.*
+
+Branch 46.1 has four sub-branches. Its speakers moved into the wetter uplands and turned to farming, and their language has the most changed look in the family.
+
+**Sound changes.** In order:
+1. **Pitch became stress.** The low syllable became the loud one, and words with no low syllable came to be stressed on their first: \**ṭàaḷu* > *ṭáaḷu* (herd), \**kaaṣi* > *káaṣi* (goat). The old contrast survives as a contrast of stress: *ṭáaḷu* "herd" against *ṭaaḷú* "dust".
+2. **Long vowels shortened** outside the stressed syllable: *ṭaaḷú* > *ṭaḷú* (dust), \**daavìn* > *davín* (blue-grey).
+3. **Lenition.** Voiced stops between vowels became fricatives, and *ḍ* a retroflex flap: \**kuḍi* > *kúṛi* (curd), \**pàaḍi* > *páaṛi* (skin).
+4. **Apocope.** A final short vowel after a stressed long syllable was lost: *káaṣi* > *káaṣ* (goat), \**ḍaaṇo* > *ḍáaṇ* (person), \**hoori* > *hóor* (hand). Words may now end in *ṭ*, *ṣ*, *ṛ* or *y*, which the proto never allowed.
+
+**Grammar.**
+- **Generation left the verb.** The proto's elder markers were low, and with change 1 they became stressed. On a verb, a stressed marker pulled the stress off the root, and change 2 then shortened the root: \**puur-ṇu-ŋa-ṭàami* became *pur-ṇu-ŋa-ṭáam*, with the verb "give" barely audible. Speakers dropped the marker from the verb, and kept it on the pronoun. 46.1 speakers add that a farming household is smaller than a herding camp and holds fewer generations, so the marker is less often needed.
+- **The pronouns keep it.** *Ŋa-ṭáam* is still "he or she of my grandparents' generation", *ti-ḍúu* "you of my parents' generation". The pronoun is now required in every sentence about another generation, since the verb no longer says it.
+- **Endings that come and go.** Apocope affects only the end of a word, so a noun keeps its vowel before an ending: *káaṣ* "goat", but *káaṣi-ko* "the goat (object)".
+
+| Proto-46.1 | Gloss | Translation |
+|---|---|---|
+| *Ŋa-ṭáam ṇáa-re ḷóori-ko púur-ṇu-ŋa.* | 3-G+2 1SG-DAT water-ACC give-PFV-3 | One of my grandparents' generation gave me water. |
+| *Ti-ḍúu ḍáan-ki-ti-ho?* | 2-G+1 come-FUT-2-Q | Will you (of my parents' generation) come? |
+
+**New words.** For farming in the uplands, from old roots and from neighbours:
+- *báaḷ páaṇ* "grain-field", a ploughed field, and *ḷóor páaṇ* "water-field", a wet meadow;
+- *kóoḷ-ṭóo* "spouse-stack", a farming household, as against the herders' camp;
+- from the Talkhē of [[langfam-290n-0901w|Family 39]], branch 39.1: *dóora*, living stone, from \**dôra*, now used of the grown stone of field walls.
+
+**Speech and use.**
+- **The soft voice.** With the low pitch gone, speaking to an elder "in the low voice" became speaking softly. A raised voice to an elder is as rude as ever.
+- **Names spread.** Because verbs no longer show generation, names are used more freely, even to elders of the parents' generation. Grandparents and older are still addressed only as *ṇu-ṭáam*, "grandparent-kin".
+
+**Words.**
+
+| Proto-46 | Proto-46.1 | Meaning |
+|---|---|---|
+| \**ḍaaṇo* | *ḍáaṇ* | person, Talkhē |
+| \**kooḷa* | *kóoḷ* | spouse |
+| \**ṭeeli* | *ṭéel* | eye |
+| \**ḷeeḍa* | *ḷéeṛ* | ear |
+| \**waaḷa* | *wáaḷ* | mouth |
+| \**hoori* | *hóor* | hand |
+| \**ṭuuḍa* | *ṭúuṛ* | foot |
+| \**pàaḍi* | *páaṛ* | skin; the mineral skin |
+| \**ḍùuḷu* | *ḍúuḷ* | heart |
+| \**kaaṣi* | *káaṣ* | goat |
+| \**meeḷa* | *méeḷ* | sheep |
+| \**ṇòoḍa* | *ṇóoṛ* | cattle |
+| \**ṭàaḷu* | *ṭáaḷ* | herd |
+| \**kuḍi* | *kúṛi* | curd |
+| \**hòoṇa* | *hóoṇ* | camp |
+| \**ḷoori* | *ḷóor* | water |
+| \**kàaḍi* | *káaṛ* | thornbush |
+| \**meeḍu* | *méeṛ* | shrub |
+| \**ṭaaḷù* | *ṭaḷú* | dust |
+| \**ṇòomi* | *ṇóom* | the great moon |
+| \**baaḷi* | *báaḷ* | grain |
+| \**paaṇa* | *páaṇ* | field |
+| \**daavìn* | *davín* | blue-grey |
+| \**-kòoru* | *-kóor* | great-grandparents' generation |
+
+### Branch 46.2
+
+*About 1.1 million speakers today; centred around 35°N 87°W; dry shrubland, steppe and cold desert; Proto-46.2 spoken about 3,800 years ago; irrigated farming by springs and ditches, with herding.*
+
+Branch 46.2 lies against branch 39.3 of the unrelated Family 39, and the two have traded grammar across the border. It has four sub-branches.
+
+**Sound changes.** In order:
+1. **\**ṣ* > *sh*** (shared with 46.3): \**kaaṣi* > *kaashi* (goat), \**ṣuuri* > *shuuri* (milk).
+2. **\**ṇ ḷ* > *n l*.** The retroflex nasal and lateral merged with the plain ones; the retroflex stops *ṭ* and *ḍ* stayed. \**ḷoori* > *loori* (water), \**ṇuu* > *nuu* (kin).
+3. **\**k* > *č* before *e* and *i*:** \**kiiḷa* > *čiila* (spring), \**-kii* > *-čii* (future).
+4. **\**h-* lost** at the start of a word: \**hòoṇa* > *òona* (camp), \**hoori* > *oori* (hand).
+5. **Initial voiced stops devoiced:** \**ḍaaṇo* > *ṭaano* (person), \**baaḷi* > *paali* (grain), \**gàaṭu* > *kàaṭu* (stone). Inside a word they stay voiced, so the noun *ṭùu* "lower course" still has the marker *-ḍùu* beside it.
+
+The low pitch accent and the long vowels are kept.
+
+**Grammar.**
+- **The elder-witnessed evidential, as a word.** From 39.3 came *gooḍu*, "an elder saw it", from Family 39's suffix \**-gōðu*, with *ḍ* for the foreign *ð*. Family 46 had no evidentials; 46.2 took one as a free word placed after the verb. It ranks above plain report and is used only while the elder lives.
+- **Generation person kept in full,** with the dominant low on the verb. In return, branch 39.3 borrowed the grandparents' marker, *-ṭàami*.
+- **The stack became the village.** \**Ṇàa-ṭoo*, "we of many generations", came to mean "we who share a channel": the families along one irrigation ditch, whatever their generation. A ditch community is a new unit, wider than a camp, and the old word for the camp's stack of generations was the nearest fit.
+
+| Proto-46.2 | Gloss | Translation |
+|---|---|---|
+| *Ŋaa-ṭàami kaashi-luu-ko ṭaal-nu-ŋa-ṭàami gooḍu.* | 3-G+2 goat-PL-ACC herd-PFV-3-G+2 ELDER.SAW | One of my grandparents' generation drove the goats (an elder saw it). |
+| *Nàa-ṭoo ùun koolu-ḍu naar-ra-yo-ṭoo.* | 1-STACK one ditch-LOC dwell-IPFV-1-STACK | We of one channel live along a single ditch. |
+
+**New words.** For irrigation, mostly from old roots:
+- *koolu* (ditch), the old word, now the main channel; *koolu-sii* "ditch-child", a side channel, with the children's-generation marker;
+- *loori-kòoru* "great-grandparent water", the first water let into a channel each spring, which must reach the oldest household first;
+- from Family 39: *kiirla* (quarry), from \**kīrlas*, which kept its *k* because it came after change 3.
+
+**Speech and use.**
+- **The ditch ladder.** The generation ladder now runs along the channel as well as through the camp: water rights are asked of the oldest household on the ditch through the households between.
+- **Witness across the border.** Bilingual speakers on the 39.3 border use *gooḍu* exactly as Family 39 uses its suffix, and lose it, as Family 39 does, when the elder dies.
+
+**Words.**
+
+| Proto-46 | Proto-46.2 | Meaning |
+|---|---|---|
+| \**ḍaaṇo* | *ṭaano* | person, Talkhē |
+| \**ṇuu* | *nuu* | kin |
+| \**ḍùu* | *ṭùu* | lower course; the parents' generation |
+| \**kòoṇ* | *kòon* | head |
+| \**hoori* | *oori* | hand |
+| \**ṣiilu* | *shiilu* | bone |
+| \**ḍùuḷu* | *ṭùulu* | heart |
+| \**hàaṣi* | *àashi* | breath |
+| \**kaaṣi* | *kaashi* | goat |
+| \**ṇòoḍa* | *nòoḍa* | cattle |
+| \**ṭàaḷu* | *ṭàalu* | herd |
+| \**ṣuuri* | *shuuri* | milk |
+| \**gòoṭa* | *kòoṭa* | fold, pen |
+| \**hòoṇa* | *òona* | camp |
+| \**ḍaayi* | *ṭaayi* | tent |
+| \**ḷoori* | *loori* | water |
+| \**kiiḷa* | *čiila* | spring |
+| \**gàaṭu* | *kàaṭu* | stone |
+| \**heeḷa* | *eela* | sun |
+| \**ḍòoru* | *ṭòoru* | night; black |
+| \**baaḷi* | *paali* | grain |
+| \**kooḷu* | *koolu* | ditch, channel |
+| \**ḍaan-* | *ṭaan-* | come |
+| \**ṣèeṇu* | *shèenu* | hundred |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 46.3 | 870,000 | 35°N 95°W | thorn scrub, cold desert and steppe; herding | The most conservative: keeps all seven generation steps, the dominant low accent and the generation ladder. Shares *ṣ* > *sh* with 46.2. |
+| 46.4 | 96,000 | 29°N 99°W | steppe and thorn scrub; herding | Western herders, the farthest west; has a fourth step above and below, telling the great-great-grandparents' generation from the great-grandparents'. |
+| 46.5 | 59,000 | 33°N 98°W | thorn scrub and steppe; herding | Western herders; the fourth step exists below only, for great-great-grandchildren. |
+| 46.6 | 31,000 | 27°N 94°W | cold desert; herding | Southern desert pair: retroflexes merged with plain consonants, leaving a low pitch on the vowel after them. |
+| 46.7 | 29,000 | 27°N 97°W | cold desert; herding | Southern desert pair; the same merger, so it has far more low syllables than the proto. |

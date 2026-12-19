@@ -1,0 +1,43 @@
+# Proto-27 -> Proto-27.3 (about 3,000 years ago, in the southern taiga around 58°S 111°W)
+# Step 0: one letter per sound (undone at the end); a space between words counts as a word edge
+(\s) => #\1#
+ng -> ŋ
+nk -> ŋk
+ly -> ʎ
+
+V = a i u
+N = m n ṇ ñ ŋ
+PN = pm tn ṭṇ cñ kŋ
+C = p ṯ t ṭ c k m ṉ n ṇ ñ ŋ l ḷ ʎ r ṛ w y
+
+# 1. (Southern group) retroflex l merges with plain l
+ḷ -> l
+
+# 2. (Eastern group, shared with 27.1) dentals merge with the ridge sounds
+ṯ -> t
+ṉ -> n
+
+S = p ṯ t ṭ c k
+# 3. Initial dropping: a stop at the start of a word is lost before a short vowel
+^#({S})([aiu])(?!\2) => #\2
+
+# 4. Long vowels shorten
+aa -> a
+ii -> i
+uu -> u
+
+# 5. Pre-stopping: a single nasal between vowels gains a stop before it
+({V})(m|n|ṇ|ñ|ŋ)(?={V}) => \1§\2
+§m => pm
+§n => tn
+§ṇ => ṭṇ
+§ñ => cñ
+§ŋ => kŋ
+
+# 6. Every final vowel becomes a neutral ə
+[aiu]# => ə#
+
+# 7. Spelling
+ŋ -> ng
+ʎ -> ly
+#(\s)# => \1

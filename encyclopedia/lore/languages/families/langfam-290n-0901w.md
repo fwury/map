@@ -283,7 +283,200 @@ Kinship is of the **Eskimo** type, like English: father, mother, brother and sis
 
 ### In the daughters
 
-- **Branch 39.1** (about 2.5 million speakers, centred around 28°N 87°W in cold desert and wooded grassland) is mostly farming. It is close enough to the proto that its speakers can follow the oldest songs. Its only large change is a new *p*, from *b* at the start of words.
+- **Branch 39.1** (about 2.5 million speakers, centred around 28°N 87°W in cold desert and wooded grassland) is mostly farming. It is close enough to the proto that its speakers can follow the oldest songs. Its only large sound change is a new *p*, from *b* at the start of words.
 - **Branch 39.2** (about 930,000, around 31°N 84°W, irrigated farming in cold desert) borders the human herders of Family 15. Its clause pause has shortened to about a second, and many speakers fill it with a particle, \**hā*, so that short-lived neighbours can hear it.
 - **Branch 39.3** (about 680,000, around 34°N 86°W) lies against branch 46.2 of Family 46. It borrowed a generation suffix from it, which marks elders two generations up in the second person.
 - **The small herding branches** (39.4–39.7, together about 350,000, in cold and hot desert to the west and south) have merged the long and overlong vowels. They mark the enduring aspect with a separate word, \**sêl*, "enduring", placed before the verb.
+
+## The branches
+
+Family 39 is at least 9,000 years old. A human family of that age would have branches as far apart as those of Afroasiatic. Family 39's branches are far closer, because its speakers are [[talkhe]], who live three hundred years: the whole history of the family spans only about thirty Talkhē lifetimes, and each child learns from elders who may have heard the oldest songs from the singers' own grandchildren. In what they share, the branches are about as far apart as the Romance languages: obviously related, with most basic words in common and regular sound laws. Branch 39.1 has hardly moved, and its speakers still follow the oldest songs, much as a reader of Icelandic can follow the sagas. The others differ more in grammar than in words: one has turned its pauses into a word, and the western herders have lost a vowel length.
+
+**Subgrouping.** Branch 39.1, in the centre, has no close relative. The Northeastern group (39.2 and 39.3) turned the dental fricatives *þ* and *ð* into *s* and *z*. The Western herding group (39.4–39.7) merged the long and overlong vowels and marks the enduring aspect with a separate word.
+
+```
+Proto-39 (9,000 years ago or more, 29°N 90°W)
+├── 39.1 (Proto-39.1 about 4,000 years ago; 28°N 87°W)
+├── Northeastern group (about 5,000 years ago): þ ð > s z
+│   ├── 39.2 (Proto-39.2 about 3,500 years ago; 31°N 84°W)
+│   └── 39.3 (34°N 86°W)
+└── Western herding group (about 4,500 years ago): â > ā; enduring word sêl
+    ├── 39.4 (26°N 91°W)
+    ├── 39.5 (28°N 90°W)
+    ├── 39.6 (29°N 92°W)
+    └── 39.7 (26°N 95°W)
+```
+
+### Comparing the branches
+
+All branch forms come from the ordered sound changes in `planning/conlang/sound-changes/F39/`, and are those of the branch protos.
+
+| Meaning | Proto-39 | 39.1 | 39.2 |
+|---|---|---|---|
+| person, Talkhē | \**ūðan* | *ūðan* | *ūzan* |
+| elder | \**gōðura* | *gōðura* | *gōzra* |
+| son | \**sōlidu* | *sōlidu* | *sōldu* |
+| aunt | \**ēmila* | *ēmila* | *ēmla* |
+| foot | \**būdan* | *pūdan* | *būdan* |
+| blood | \**ēnþa* | *ēnþa* | *ēnsa* |
+| stone | \**dōra* | *dōra* | *dōra* |
+| living stone | \**dôra* | *dôra* | *dōʔra* |
+| ochre; red | \**ginþa* | *ginþa* | *jinsa* |
+| blue stone | \**ðâvin* | *ðâvin* | *zāʔvin* |
+| quarry | \**kīrlas* | *kīrlas* | *čīrlas* |
+| cave | \**ūvala* | *ūvala* | *ūvla* |
+| salt | \**ðūsa* | *ðūsa* | *zūsa* |
+| hill | \**būra* | *pūra* | *būra* |
+| frost | \**þīra* | *þīra* | *sīra* |
+| fire | \**vōþa* | *wōþa* | *vōsa* |
+| sky | \**ōþaral* | *ōþaral* | *ōsral* |
+| house | \**hûna* | *hûna* | *hūʔna* |
+| see | \**vōs-* | *wōs-* | *vōs-* |
+| say | \**bōran-* | *pōran-* | *bōran-* |
+| grow (stone) | \**gērol-* | *gērol-* | *jērol-* |
+| stand for ages | \**sêl-* | *sêl-* | *sēʔl-* |
+| I | \**ðēla* | *ðēla* | *zēla* |
+
+A macron (*ā*) marks a long vowel and a circumflex (*â*) an overlong one. *ʔ* is a catch in the throat, a glottal stop. *č* and *j* are the sounds of *church* and *judge*.
+
+**Main correspondences.**
+
+| Proto-39 | 39.1 | 39.2 |
+|---|---|---|
+| \**b-* at the start | *p-* | *b-* |
+| \**þ ð* | *þ ð* | *s z* |
+| \**x* | *h* | *x* |
+| \**v* before *o, u* | *w* | *v* |
+| overlong \**â ê î ô û* | kept | *āʔ ēʔ īʔ ōʔ ūʔ* |
+| \**k g* before *e, i* | *k g* | *č j* |
+| short second vowel in a long word | kept | lost between single consonants |
+
+### Branch 39.1
+
+*About 2.5 million speakers today; centred around 28°N 87°W; cold desert, wooded grassland and broadleaf forest; Proto-39.1 spoken about 4,000 years ago; mostly rain-fed farming, with stone-tending, herding and some quarrying.*
+
+Branch 39.1 is the largest and the most conservative. It has four sub-branches, and its oldest songs are still sung in forms close to the proto.
+
+**Sound changes.** In order:
+1. **A new *p*.** \**b* at the start of a word became *p*: \**būdan* > *pūdan* (foot), \**bōran-* > *pōran-* (say), \**būra* > *pūra* (hill). Inside a word *b* stays. The proto had no *p* at all, so this is the branch's one large sound change.
+2. **\**x* > *h*,** a merger of two sounds.
+3. **\**v* > *w* before a rounded vowel:** \**vōs-* > *wōs-* (see), \**-vūmar* > *-wūmar* (tradition).
+
+Every other sound, all three vowel lengths and the pauses are kept.
+
+**Grammar.**
+- **A future from "wait".** The proto had no future: what was to come was said with the ongoing aspect. 39.1 farmers, who plan a year ahead, made one from \**ōlav-* (wait), placed after the root: *alūn-ōlav-ðe* "I will come", literally "I come-wait". Earth has the same path in the English *going to*, from a verb of motion.
+- **Tradition as farming lore.** The tradition evidential, *-wūmar*, now covers farming lore as well as the words of the dead: "rain comes after frost" is said with it, as something one knows but did not see.
+- **Everything else** is kept: the five evidentials, the enduring aspect by overlong vowels, and the pause grammar.
+
+| Proto-39.1 | Gloss | Translation |
+|---|---|---|
+| *Gōðura hûna-ðo gērol-ka-þi ‖* | elder house-ACC grow-PFV-SEEN ‖ | The elder grew the house (I saw it). |
+| *Ēmas alūn-ōlav ‖* | rain come-FUT ‖ | Rain will come. |
+| *Þīra-dona ēmas alūn-ne-wūmar ‖‖* | frost-ABL rain come-IPFV-TRAD ‖‖ | After frost comes rain, as is known. |
+
+**New words.**
+- **From the [[nukhkhe]] of Family 26,** short-lived neighbours to the south: *talaya*, the slow crumbling of stone, from \**tl'aya* (grit, fine dust), with a vowel added to break the foreign *tl*. Talkhē had watched stone crumble for lifetimes, but had no single word for it.
+- **From the human herders of [[langfam-307n-0948w|Family 15]],** later than Proto-39.1: *rimba* (barley), from \**rimp*. 39.1 had *p* only at the start of a word, so the loan took *b*.
+- **For farming,** from old roots: *dalan-hēra* "field-grain", seed corn; *ēmas-dalan* "rain-field", a field without channels.
+
+**Speech and use.**
+- **The oldest songs.** 39.1 elders teach the songs with their silences counted, and the young can follow them without a glossary. A singer who shortens a clause pause is corrected.
+- **Waiting and planning.** The new future is considered a little hasty by the elders. Speaking of next year's harvest in it is fine; speaking of an elder's death in it is a grave rudeness.
+
+**Words.**
+
+| Proto-39 | Proto-39.1 | Meaning |
+|---|---|---|
+| \**ūðan* | *ūðan* | person, Talkhē |
+| \**gōðura* | *gōðura* | elder |
+| \**dōmi* | *dōmi* | father |
+| \**ēnu* | *ēnu* | mother |
+| \**tavōs* | *tawōs* | uncle |
+| \**doval* | *doval* | cousin |
+| \**būdan* | *pūdan* | foot |
+| \**darīva* | *darīva* | hand |
+| \**dōra* | *dōra* | stone |
+| \**dôra* | *dôra* | living stone |
+| \**kalūna* | *kalūna* | chalk; white |
+| \**ēlvo* | *ēlwo* | spring |
+| \**būra* | *pūra* | hill |
+| \**hōlvan* | *hōlvan* | mountain |
+| \**vōþa* | *wōþa* | fire |
+| \**hēra* | *hēra* | grain |
+| \**dalan* | *dalan* | field |
+| \**hûna* | *hûna* | house |
+| \**vōs-* | *wōs-* | see |
+| \**bōran-* | *pōran-* | say |
+| \**būdar-* | *pūdar-* | carry |
+| \**gērol-* | *gērol-* | grow (stone) |
+
+### Branch 39.2
+
+*About 930,000 speakers today; centred around 31°N 84°W; cold desert; Proto-39.2 spoken about 3,500 years ago; irrigated farming by springs and channels, with stone-tending and niche crafts.*
+
+Branch 39.2 borders the human herders of Family 15, and has changed more than any other branch to be understood by short-lived neighbours. It has three sub-branches.
+
+**Sound changes.** In order:
+1. **\**þ ð* > *s z*** (shared with 39.3): \**ūðan* > *ūzan* (person), \**ēnþa* > *ēnsa* (blood).
+2. **Syncope.** In a word of three syllables or more, a short second vowel between single consonants was lost: \**gōðura* > *gōzra* (elder), \**sōlidu* > *sōldu* (son), \**ūvala* > *ūvla* (cave). Words still end only in a vowel or *n, l, r, s*, but inside them consonants now meet freely.
+3. **The glottal catch.** An overlong vowel became a long vowel cut off by a glottal stop: \**dôra* > *dōʔra* (living stone), \**hûna* > *hūʔna* (house). Danish has a similar catch, its *stød*.
+4. **Palatalisation.** *k* and *g* before *e* and *i* became *č* and *j*: \**kīrlas* > *čīrlas* (quarry), \**gērol-* > *jērol-* (grow).
+
+**Grammar.**
+- **The pause became a word.** The clause pause shortened to about a second, too short for human neighbours to tell from a breath, and speakers began to fill it with *hā*. In time *hā* took over the pause's grammar: clauses with *hā* between them follow each other in time, clauses without it make one sentence, as before. *Hā* is now a conjunction, "and then"; the topic pause is kept.
+- **The enduring aspect is a catch.** Change 3 turned the overlong vowel of the enduring aspect into a glottal catch: *sēl-ne* "it stands", *sēʔl-ne* "it stands for ages". The catch is now a grammatical marker that can be added to any root with a long vowel.
+- **Seen and "in".** The seen evidential \**-þi* became *-si*, the same as the locative ending. They never stand on the same kind of word, so no confusion arises.
+
+| Proto-39.2 | Gloss | Translation |
+|---|---|---|
+| *Gōzra hūʔna-zo jērol-ka-si ‖* | elder house-ACC grow-PFV-SEEN ‖ | The elder grew the house (I saw it). |
+| *Alūn-ka-ze hā dōra-zo vōs-ka-ze ‖* | come-PFV-1SG and.then stone-ACC see-PFV-1SG ‖ | I came, and then I saw the stone. |
+| *Hōlvan sēʔl-ne ‖‖* | mountain stand.ENDURING-IPFV ‖‖ | The mountain stands, and will stand. |
+
+**New words.** From the human herders of [[langfam-307n-0948w|Family 15]], who arrived after Proto-39.2 (that family is only about 3,100 years old), so these loans belong to the modern languages. A vowel was added at the end, since Talkhē words cannot end in a stop:
+- *kuwelda* (horse), from \**kweld*, with *u* to break the cluster at the start;
+- *tafsa* (wool), from \**tafs*; *veksa* (plough), from \**veks*; *zapta* (bread), from \**zapt*.
+
+The herders in turn took \**halnum*, "a Talkhē lifetime", and words for cut stone.
+
+**Speech and use.**
+- **Two speeds.** With humans, 39.2 speakers use short pauses and *hā*. Among themselves, in the old way, the full clause pause is still used, and *hā* is dropped as a "human word".
+- **Quick answers.** The proverb "a quick word is a light stone" survives, but 39.2 speakers will answer a human on the same day, and say so with a courtesy formula: *"I answer as the short-lived do"*.
+
+**Words.**
+
+| Proto-39 | Proto-39.2 | Meaning |
+|---|---|---|
+| \**ūðan* | *ūzan* | person, Talkhē |
+| \**gōðura* | *gōzra* | elder |
+| \**sōlidu* | *sōldu* | son |
+| \**sōlime* | *sōlme* | daughter |
+| \**ēmila* | *ēmla* | aunt |
+| \**ēnþa* | *ēnsa* | blood |
+| \**hāþa* | *hāsa* | breath |
+| \**dôra* | *dōʔra* | living stone |
+| \**ginþa* | *jinsa* | ochre; red |
+| \**melþe* | *melse* | copper-stone; green |
+| \**ðâvin* | *zāʔvin* | blue stone; blue |
+| \**kīrlas* | *čīrlas* | quarry |
+| \**ūvala* | *ūvla* | cave |
+| \**ðūsa* | *zūsa* | salt |
+| \**þīra* | *sīra* | frost |
+| \**ōþaral* | *ōsral* | sky |
+| \**ðōna* | *zōna* | night |
+| \**hûna* | *hūʔna* | house |
+| \**þīm-* | *sīm-* | know |
+| \**gērol-* | *jērol-* | grow (stone) |
+| \**sêl-* | *sēʔl-* | stand for ages |
+| \**ðēla* | *zēla* | I |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 39.3 | 680,000 | 34°N 86°W | cold desert and steppe; niche crafts and herding | Lies against branch 46.2 of Family 46 and borrowed its grandparents'-generation marker \**-ṭàami* as *-tāmi*, used after "you" for elders two generations up. Shares *þ ð* > *s z* with 39.2. |
+| 39.4 | 149,000 | 26°N 91°W | cold desert and thorn scrub; niche and herding | Western herding group: long and overlong vowels merged, and the enduring aspect is the word *sêl* before the verb. |
+| 39.5 | 125,000 | 28°N 90°W | cold desert and scrub, near the homeland; niche and herding | Western herding group; the clause pause has lengthened, and a turn can last an hour. |
+| 39.6 | 66,000 | 29°N 92°W | cold desert; herding | Western herding group; lives entirely by herding, and has built a whole herding vocabulary on \**tālu* (flock), the old loan from Family 46. |
+| 39.7 | 14,000 | 26°N 95°W | hot and cold desert; herding and foraging | Western herding group, the farthest southwest; has lost the elder-witnessed evidential, merging it with "heard". |

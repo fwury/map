@@ -1,0 +1,26 @@
+# Proto-39 -> Proto-39.2 (about 3,500 years ago, around 31°N 84°W)
+(\s) => #\1#
+
+OV = â ê î ô û
+LV = ā ē ī ō ū
+V = a e i o u ā ē ī ō ū â ê î ô û
+
+# 1. (Northeastern group, shared with 39.3) the dental fricatives become sibilants: þ > s, ð > z
+þ -> s
+ð -> z
+
+# 2. Syncope: in a word of three syllables or more, a short second vowel between single consonants is lost
+^#([^aeiouāēīōūâêîôû#-]*{V}[^aeiouāēīōūâêîôû#-])[aeiou]([^aeiouāēīōūâêîôû#-])(?={V}) => #\1\2
+
+# 3. Overlong vowels become long vowels cut off by a glottal catch
+â -> āʔ
+ê -> ēʔ
+î -> īʔ
+ô -> ōʔ
+û -> ūʔ
+
+# 4. k and g before front vowels become č and j
+k(?=[eiēīêî]) => č
+g(?=[eiēīêî]) => j
+
+#(\s)# => \1

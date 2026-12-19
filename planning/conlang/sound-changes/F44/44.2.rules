@@ -1,0 +1,22 @@
+# Proto-44 -> Proto-44.2 (about 4,500 years ago, in the homeland hills around 37°S 142°W)
+(\s) => #\1#
+
+V = a e i o u â ê î ô û
+FRONT = e i ê î
+
+# 1. The velar fricative weakens to h
+x -> h
+
+# 2. Voiced gh becomes a glide: y before front vowels, w elsewhere
+gh -> y / _{FRONT}
+gh -> w
+
+# 3. s and z before i become sh and zh
+s(?=[iî]) => sh
+z(?=[iî]) => zh
+
+# 4. Breaking: long ê and ô become the diphthongs ie and uo
+ê -> ie
+ô -> uo
+
+#(\s)# => \1

@@ -1,0 +1,17 @@
+# Proto-37 -> Proto-37.2 (about 4,500 years ago, on the high meadows around 6°S 47°W)
+(\s) => #\1#
+
+# 1. Voiced stops and affricates become prenasalised
+dž => ndž
+dz => ndz
+(?<![n])d(?![zž]) => nd
+b => mb
+g => ŋg
+
+# 2. The voiced velar fricative merges with the uvular one
+ɣ -> ʁ
+
+# 3. After a rounded consonant, a becomes o
+ʷa => ʷo
+
+#(\s)# => \1

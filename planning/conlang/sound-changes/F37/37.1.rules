@@ -1,0 +1,30 @@
+# Proto-37 -> Proto-37.1 (about 5,000 years ago, in the southern rainforest around 18°S 40°W)
+(\s) => #\1#
+
+PH = ʕʷ ħʷ ʕ ħ
+# 1. Pharyngeals colour a neighbouring vowel and vanish: a > ā, ə > a
+a{PH} => ā
+{PH}a => ā
+ə{PH} => a
+{PH}ə => a
+ʕʷ => w
+ħʷ => w
+ʕ => 
+ħ => 
+
+# 2. Rounding moves onto the vowels: ə and a next to a rounded consonant become o
+[əa]([^aəiuoeā#\s-]{1,2})ʷ(?=[^aəiuoeā]|$) => o\1
+ʷ[əa] => o
+[əa](?=w) => o
+ʷ => 
+
+# 3. ə next to a palatal consonant becomes e
+ə(?=[yšžč]) => e
+(?<=[yšžč])ə => e
+
+# 4. Uvulars merge with velars
+q -> k
+χ -> x
+ʁ -> ɣ
+
+#(\s)# => \1

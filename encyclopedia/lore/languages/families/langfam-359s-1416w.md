@@ -260,3 +260,203 @@ Besides six colours, the Galkhē have two terms for qualities of light: \**liþl
 - **Branch 44.4** (about 650,000, around 34°S 138°W), where many fields are irrigated, borrowed words for channels and sluices from Family 5. With them it admitted stops, *p*, *t* and *c*, for the first time in perhaps ten thousand years. They have since spread into sound-imitating words.
 - **Branches 44.5 and 44.6** (together about 300,000, on coasts around 30°S) took sea words from the seafarers of Family 38, turning their *b*, *d* and *g* into *v*, *ð* and *gh*.
 - **Branch 44.7** (about 117,000, around 37°S 136°W) uses the veiled register so much that breathy voice has become a contrast in ordinary words.
+
+## The branches
+
+Family 44 is at least 9,000 years old, as old as any family in the world. A human family of that age would have branches as far apart as those of Afroasiatic, sharing little more than pronouns and a few hundred roots. Family 44's branches are much closer. The [[galkhe]] live about two hundred years, and a speaker learns from grandparents who learned from theirs, so the language passes through far fewer hands in 9,000 years than a human one would. Scholars count the branches about as far apart as those of a human family half the age, such as Indo-European: some branches have changed their sound systems a great deal, two have tones or diphthongs the others lack, and one has a new way of making the past. But all of them keep the shown-or-real endings, the veiled pronoun and, until loans broke the rule in 44.4, the ban on stops.
+
+**Subgrouping.** Branch 44.2 never left the homeland hills and has no close relative. Three groups lie around it. The Northern group (44.1, and the coastal pair 44.5 and 44.6) shares the change of \**hw* to *f*. The Eastern group (44.4 and 44.7) merged \**sh* and \**zh* with *s* and *z*. Branch 44.3, in the west, stands alone.
+
+```
+Proto-44 (9,000 years ago or more, 36°S 142°W)
+├── 44.2 (Proto-44.2 about 4,500 years ago; the homeland hills, 37°S 142°W)
+├── Northern group (about 6,000 years ago): hw > f
+│   ├── 44.1 (Proto-44.1 about 4,000 years ago; 33°S 142°W)
+│   └── Northern coast (about 3,500 years ago)
+│       ├── 44.5 (30°S 137°W)
+│       └── 44.6 (30°S 144°W)
+├── Eastern group (about 5,500 years ago): sh zh > s z
+│   ├── 44.4 (34°S 138°W)
+│   └── 44.7 (37°S 136°W)
+└── 44.3 (about 5,000 years ago; west, 35°S 147°W)
+```
+
+### Comparing the branches
+
+All branch forms come from the ordered sound changes in `planning/conlang/sound-changes/F44/`, and are those of the branch protos.
+
+| Meaning | Proto-44 | 44.1 | 44.2 |
+|---|---|---|---|
+| father | \**hûva* | *húwa* | *hûva* |
+| mother | \**nyêmi* | *nyémi* | *nyiemi* |
+| brother | \**zêlu* | *zélu* | *zielu* |
+| elder | \**aulâ* | *aulá* | *aulâ* |
+| head | \**hwâma* | *fáma* | *hwâma* |
+| eye | \**sîla* | *síla* | *shîla* |
+| mouth | \**venya* | *wenya* | *venya* |
+| heart | \**ðûsi* | *zúsi* | *ðûshi* |
+| hill | \**hlîma* | *hlíma* | *hlîma* |
+| cave | \**ghaura* | *haura* | *waura* |
+| door | \**sêni* | *séni* | *sieni* |
+| evergreen oak | \**ghelm* | *helm* | *yelm* |
+| leaf | \**lîf* | *líf* | *lîf* |
+| bee | \**hwiza* | *fiza* | *hwiza* |
+| fox | \**zhêna* | *yéna* | *zhiena* |
+| dusk | \**hwône* | *fóne* | *hwuone* |
+| night | \**zhôma* | *yóma* | *zhuoma* |
+| light | \**xêla* | *xéla* | *hiela* |
+| truth | \**aunâþ* | *aunás* | *aunâþ* |
+| black | \**muþ* | *mus* | *muþ* |
+| see | \**nyel-* | *nyel-* | *nyel-* |
+| give | \**ðen-* | *zen-* | *ðen-* |
+| I | \**ên* | *én* | *ien* |
+
+*á, é, í, ó, ú* mark a high tone in 44.1; *ie* and *uo* are diphthongs, said as one syllable. *sh* and *zh* are /ʃ ʒ/, *þ* and *ð* the *th* of *thin* and *this*, *x* the *ch* of Scottish *loch*.
+
+**Main correspondences.**
+
+| Proto-44 | 44.1 | 44.2 |
+|---|---|---|
+| \**hw* | *f* | *hw* |
+| \**þ ð* | *s z* | *þ ð* |
+| \**v* | *w* | *v* |
+| \**zh* | *y* | *zh* (*zh* also from *z* before *i*) |
+| \**gh* | *h-* at the start, lost elsewhere | *y* before *e, i*; *w* elsewhere |
+| \**x* | *x* | *h* |
+| \**s z* before *i* | *s z* | *sh zh* |
+| long \**â ê î ô û* | short, high tone: *á é í ó ú* | *â ie î uo û* |
+
+### Branch 44.2
+
+*About 960,000 speakers today; centred around 37°S 142°W, in the homeland hills; Mediterranean woodland and scrub; Proto-44.2 spoken about 4,500 years ago; hidden gardens and orchards, and rain-fed grain farming.*
+
+Branch 44.2 is the most conservative in the family. It keeps every pair of evidential endings and the full veiled register.
+
+**Sound changes.** In order:
+1. **\**x* > *h*:** \**xêla* > *hêla* (light). The two sounds merged.
+2. **\**gh* became a glide:** *y* before a front vowel, *w* elsewhere. \**ghelm* > *yelm* (evergreen oak), \**ghaura* > *waura* (cave).
+3. **Palatalisation.** *s* and *z* before *i* became *sh* and *zh*: \**sîla* > *shîla* (eye), \**zil-* > *zhil-* (hear), \**ðasi* > *ðashi* (you, plural).
+4. **Breaking.** Long *ê* and *ô* became the diphthongs *ie* and *uo*: \**sêni* > *sieni* (door), \**zhôma* > *zhuoma* (night), \**ên* > *ien* (I).
+
+So the branch lost two sounds, *x* and *gh*, and gained no new ones; *sh* and *zh* only became more common. Galkhē who speak other branches call 44.2 "the old speech", and scholars rely on it more than on any other branch.
+
+**Grammar.**
+- **Little has changed.** Nouns keep both declensions and all three cases; verbs keep the root-vowel past (*nyel-*, past *nyol-*) and all fourteen evidential endings.
+- **Two kinds of "we".** \**Mêwa* (we) split. *Miewa* alone now means "we of this hill", without the person spoken to; "we, you included" is *miewa ðas*, "we and you". The hill must stay hidden, and a stranger who is told "we" should not be able to tell whether they belong to it. A Galkhē who says *miewa ðas* to a visitor has accepted them as a guest of the hill. Languages that tell an exclusive from an inclusive "we" are common on Earth, as in Tok Pisin's *mipela* and *yumi*.
+- **The veiled plural.** The veiled pronoun *wie* gained a plural, *wien* "some people", with the ending of *han* (they).
+
+| Proto-44.2 | Gloss | Translation |
+|---|---|---|
+| *Ha nyoliv siene.* | 3SG see.PST-3SG.SHOWN door.OBJ | She saw a door (but it was shown). |
+| *Wien vonivan þa hlîmu.* | VEILED.PL go.PST-3PL.SHOWN into hill-OBJ | Some people went into the hill, it is told. |
+| *Miewa ðas ven-emâ lo wauru.* | we you go-1PL.TRUE to cave.OBJ | We (and you with us) are going to the cave. |
+
+**New words.** Few, since the homeland changed little. Late loans came from the human farmers of [[langfam-390s-1450w|Family 5]], whose land surrounds the hills, entering without their stops:
+- *ðrevan*, a human, from \**drevan* (person);
+- *woveþ*, a barrow, from \**gobeth* (mound). Humans believe the old mounds are Galkhē homes, and the Galkhē use the human word, with some irony, for a hill that is only a hill;
+- *voreh*, a sheep, from \**borech*.
+
+**Speech and use.**
+- **The veiled register** is used as in the proto: breathy, unnamed, every statement about oneself shown.
+- **Guest-speech.** Saying *miewa ðas* to a stranger is the formal welcome into a hill. Until it is said, a visitor is addressed only with the veiled pronoun.
+- **Long silence** before an answer is still the mark of a considered reply.
+
+**Words.**
+
+| Proto-44 | Proto-44.2 | Meaning |
+|---|---|---|
+| \**hûva* | *hûva* | father |
+| \**nyêmi* | *nyiemi* | mother |
+| \**hlôri* | *hluori* | mother's brother |
+| \**sêwa* | *siewa* | father's sister |
+| \**zêlu* | *zielu* | brother |
+| \**ziuma* | *zhiuma* | father's brother's child |
+| \**sîla* | *shîla* | eye |
+| \**ðûsi* | *ðûshi* | heart |
+| \**ezhi* | *ezhi* | bone |
+| \**ghaura* | *waura* | cave |
+| \**sêni* | *sieni* | door |
+| \**ivlê* | *ivlie* | hidden door |
+| \**ghelm* | *yelm* | evergreen oak |
+| \**zhêna* | *zhiena* | fox |
+| \**hlêun* | *hlieun* | the great moon |
+| \**hwône* | *hwuone* | dusk |
+| \**zhôma* | *zhuoma* | night |
+| \**xêla* | *hiela* | light |
+| \**fêniu* | *fieniu* | a showing |
+| \**hêso* | *hieso* | name |
+| \**ôla* | *uola* | sheen |
+| \**zil-* | *zhil-* | hear |
+| \**mêwa* | *miewa* | we (of this hill) |
+
+### Branch 44.1
+
+*About 1.1 million speakers today; centred around 33°S 142°W, north of the homeland; Mediterranean woodland and scrub, with warm rainforest in sub-branch 44.1.3; Proto-44.1 spoken about 4,000 years ago; rain-fed farming, with gathering in the forest.*
+
+Branch 44.1 is the largest in the family. It has three sub-branches, the northernmost of which, 44.1.3, reached the rainforest.
+
+**Sound changes.** In order:
+1. **\**hw* > *f*** (shared with the Northern group): \**hwâma* > *fâma* (head), \**hwiza* > *fiza* (bee).
+2. **Dentals merge with the alveolars:** \**þ* > *s*, \**ð* > *z*. \**aunâþ* > *aunâs* (truth), \**ðen-* > *zen-* (give), the same as *zen* (two).
+3. **Voiced fricatives weaken.** \**v* > *w*, \**zh* > *y*, and \**gh* became *h* at the start of a word and was lost elsewhere: \**venya* > *wenya* (mouth), \**zhêna* > *yêna* (fox), \**ghaura* > *haura* (cave). Only *z* is left of the voiced fricatives.
+4. **Tone.** A long vowel became a short one with a high tone: *fâma* > *fáma*, \**lîf* > *líf*. Length is gone, and tone does its work: \**sêni* (door) > *séni*.
+5. **Endings shorten.** A short vowel between a sonorant and a final *s* was lost: \**hlîmes* > *hlíms* (of a hill). The same happens to the "you" ending *-as* after roots in *l, r, m, n*: *nyels*, you see.
+
+**Grammar.**
+- **A new past with "go".** The old past by root vowel (*nyel-*, past *nyol-*) became irregular after changes 3 and 4, and 44.1 replaced it with a phrase: the past of "go", *won-*, with the evidential ending, followed by the bare verb. "She went see the hill" means "she saw the hill". Catalan does the same with *anar* (go): *va veure*, "he saw". The old past forms survive in a few common verbs, and in songs.
+- **Evidentials on the auxiliary.** The shown-or-real endings now sit on *won-*, so the evidential comes early in the sentence, before the main verb.
+- **Possessor before the noun.** With the possessor ending shortened to *-s*, possessors moved before their noun, as a fixed phrase: *hlíms séni* "the hill's door".
+
+| Proto-44.1 | Gloss | Translation |
+|---|---|---|
+| *Ha wona nyel hlímu.* | 3SG go.PST-3SG.TRUE see hill.OBJ | She saw the hill (in truth). |
+| *Ha woniw nyel hlíms séne.* | 3SG go.PST-3SG.SHOWN see hill-POSS door.OBJ | She saw the hill's door (but it was shown). |
+
+**New words.** The proto had no words for rainforest. Sub-branch 44.1.3 built them from old roots:
+- *helm liwes* "oak of the water", "wet oak", for the great evergreen rainforest trees;
+- *fiula yóma* "night-flower", for the forest orchids that open at dusk, the Galkhē's morning;
+- *yóma líf* "night-leaf", the dark undergrowth;
+- *misu ufra* "rain-fruit", for the forest's soft fruits.
+
+**Speech and use.**
+- **Answering the human greeting.** The human farmers to the south greet with *Onath!*, borrowed long ago from the Galkhē \**aunâþ*. Galkhē of 44.1 who trade with them answer with their own form, *Aunás!*, and humans hear it as an accent of their own word.
+- **The veiled register** is kept at the hill's edge, but in 44.1.3, where the forest itself hides a house, it is used less, and breathy voice is kept for the dusk greeting only.
+
+**Words.**
+
+| Proto-44 | Proto-44.1 | Meaning |
+|---|---|---|
+| \**hûva* | *húwa* | father |
+| \**nyêmi* | *nyémi* | mother |
+| \**hlôri* | *hlóri* | mother's brother |
+| \**zêlu* | *zélu* | brother |
+| \**aulâ* | *aulá* | elder |
+| \**hwâma* | *fáma* | head |
+| \**venya* | *wenya* | mouth |
+| \**rova* | *rowa* | foot |
+| \**ezhi* | *eyi* | bone |
+| \**ðûsi* | *zúsi* | heart |
+| \**ghaura* | *haura* | cave |
+| \**suvi* | *suwi* | hollow, inner room |
+| \**mova* | *mowa* | earth |
+| \**ghelm* | *helm* | evergreen oak |
+| \**zûma* | *zúma* | grain |
+| \**hwiza* | *fiza* | bee |
+| \**þiulu* | *siulu* | moth |
+| \**zhêna* | *yéna* | fox |
+| \**hwône* | *fóne* | dusk |
+| \**zhôma* | *yóma* | night |
+| \**vasha* | *washa* | fire |
+| \**sâva* | *sáwa* | white |
+| \**zhâr* | *yár* | red |
+| \**hwin-* | *fin-* | sing |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 44.3 | 680,000 | 35°S 147°W | woodland and rainforest, partly on the coast; farming and gathering | The farthest west and the earliest to leave. Its plural ending \**-ai* spread to every noun, so it has one declension. |
+| 44.4 | 650,000 | 34°S 138°W | dry woodland; rain-fed and irrigated farming | Borrowed its words for channels and sluices from Family 5, *crath mülin* and *čirẽ mülin*, as *craþ mulin* and *cire mulin*, and with them admitted *p*, *t* and *c*, the first stops in the family for perhaps ten thousand years. They have since spread into words that imitate sounds. |
+| 44.5 | 160,000 | 30°S 137°W | woodland on the north coast; farming, some irrigated | With 44.6, took sea words from the seafarers of [[langfam-082s-1375w|Family 38]], turning their *b*, *d* and *g* into *v*, *ð* and *gh*. |
+| 44.6 | 150,000 | 30°S 144°W | woodland, rainforest and savanna on the north coast; farming | Shares the Family 38 loans with 44.5; its rainforest words are its own, not 44.1.3's. |
+| 44.7 | 120,000 | 37°S 136°W | dry woodland; farming | Uses the veiled register so much that breathy voice has become a contrast in ordinary words. |

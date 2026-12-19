@@ -1,0 +1,13 @@
+# Proto-39 -> Proto-39.1 (about 4,000 years ago, around 28°N 87°W)
+(\s) => #\1#
+
+# 1. b at the start of a word becomes p: the family's first p
+b -> p / #_
+
+# 2. The velar fricative x weakens to h
+x -> h
+
+# 3. v before a rounded vowel becomes w
+v(?=[oōôuūû]) => w
+
+#(\s)# => \1

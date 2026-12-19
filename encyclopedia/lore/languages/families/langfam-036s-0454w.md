@@ -333,3 +333,204 @@ Numbers are given above. There are five colour words. *White*, *black* and *red*
 - **Branch 37.3** (about 229,000, on the coast around 23°S 45°W) and the tiny **37.9** live beside Family 1. They lost the ergative, and their subjects now stand bare whatever the verb. They keep inherited-trait possession, but only for traits from the father's line.
 - **Branch 37.4** (about 181,000, in dry forest around 9°S 49°W) fused the case prefixes with the noun roots, so that many nouns now have two or three irregular stems.
 - **The glacier branches** (37.5–37.8 and 37.10, together under 125,000 speakers) live high on the ice margins; 37.8 lives at about 3,600 m. They have the family's richest vocabulary for snow and ice. In 37.8 and 37.10 the ancestral prefix is also used for passes and icefields believed to hold the dead of a lineage.
+
+## The branches
+
+Family 37 is about 8,900 years old, near the limit for any family in the world. Its branches are as far apart as those of Afroasiatic: the two large branches share perhaps a third of their basic words, and much of that shows only through regular correspondences. One branch has lost the throat sounds that give the family its character, gained three vowels and shed most of its local cases; the other keeps the largest consonant set of any living language and the full machinery of prefixes. What holds the family together is the prefixing verb, the ergative, the pronoun prefixes and the inherited-trait possession, which every branch still uses. The speakers are humans, and their languages changed at the ordinary human rate.
+
+**Subgrouping.** The branches fall into two groups. The Southern group (37.1, and the coastal pair 37.3 and 37.9) lost the pharyngeals. The Highland group, which never left the mountains, turned its voiced stops into prenasalised ones (*mb*, *nd*, *ŋg*); it holds 37.2, the dry-forest branch 37.4 and the glacier branches.
+
+```
+Proto-37 (about 8,900 years ago, 4°S 45°W)
+├── Southern group (about 6,500 years ago): pharyngeals lost
+│   ├── 37.1 (Proto-37.1 about 5,000 years ago; 18°S 40°W)
+│   └── Coast pair (about 3,500 years ago): 37.3 (23°S 45°W), 37.9 (23°S 46°W)
+└── Highland group (about 6,000 years ago): b d g > mb nd ŋg
+    ├── 37.4 (dry forest, 9°S 49°W)
+    ├── 37.2 (Proto-37.2 about 4,500 years ago; high meadows, 6°S 47°W)
+    └── Glacier group (about 3,000 years ago): 37.5, 37.6, 37.7, 37.8, 37.10
+```
+
+### Comparing the branches
+
+All branch forms come from the ordered sound changes in `planning/conlang/sound-changes/F37/`, and are those of the branch protos.
+
+| Meaning | Proto-37 | 37.1 | 37.2 |
+|---|---|---|---|
+| person | \**ʔaʕ* | *ʔā* | *ʔaʕ* |
+| man | \**χʷədz* | *xodz* | *χʷəndz* |
+| woman | \**zəʁʷ* | *zoɣ* | *zəʁʷ* |
+| father | \**gʷəd* | *god* | *ŋgʷənd* |
+| mother | \**ʕan* | *ān* | *ʕan* |
+| lineage | \**qʷaɬ* | *koɬ* | *qʷoɬ* |
+| head | \**ʁəmq* | *ɣəmk* | *ʁəmq* |
+| hand | \**ʁʷəmc* | *ɣomc* | *ʁʷəmc* |
+| heart | \**ħədz* | *adz* | *ħəndz* |
+| blood; red | \**ʔəžʁ* | *ʔežɣ* | *ʔəžʁ* |
+| mountain | \**ƛ'aq'ʷ* | *ƛ'ok'* | *ƛ'aq'ʷ* |
+| ice, glacier | \**k'ʷəlt'* | *k'olt'* | *k'ʷəlt'* |
+| water | \**ʁʷa* | *ɣo* | *ʁʷo* |
+| sun | \**ɬʕar* | *ɬār* | *ɬʕar* |
+| sky | \**ħarq* | *ārk* | *ħarq* |
+| tree | \**ɣəɬ* | *ɣəɬ* | *ʁəɬ* |
+| garden plot | \**ħəlq* | *alk* | *ħəlq* |
+| dog | \**gʷəz* | *goz* | *ŋgʷəz* |
+| house | \**dəɣ* | *dəɣ* | *ndəʁ* |
+| see | \**ʁʷəs* | *ɣos* | *ʁʷəs* |
+| go | \**ʕar* | *ār* | *ʕar* |
+| come | \**dəb* | *dəb* | *ndəmb* |
+| two | \**q'ʷa* | *k'o* | *q'ʷo* |
+| I | \**ħa* | *ā* | *ħa* |
+
+*ā* is a long, low *a*, made far back in the mouth. *ŋg* is the *ng* of *finger*. The other letters are as in the proto section above.
+
+**Main correspondences.**
+
+| Proto-37 | 37.1 | 37.2 |
+|---|---|---|
+| \**ʕ ħ* next to *a* | lost; *a* > *ā* | kept |
+| \**ʕ ħ* next to *ə* | lost; *ə* > *a* | kept |
+| \**ʕʷ ħʷ* | *w* | kept |
+| \**b d g gʷ dz dž* | kept | *mb nd ŋg ŋgʷ ndz ndž* |
+| \**q q' χ ʁ* (uvular) | *k k' x ɣ* | kept |
+| \**ɣ* (velar) | *ɣ* | *ʁ* |
+| rounded \**Cʷ* | plain, with *o* in the vowel beside it | kept; *a* > *o* after it |
+| \**ə* next to *y, š, ž, č* | *e* | *ə* |
+
+### Branch 37.2
+
+*About 1.6 million speakers today; centred around 6°S 47°W, on alpine meadow at about 2,300 m, near the homeland; wet mountain forest, meadow and glacier edge; Proto-37.2 spoken about 4,500 years ago; hunting, herding and hillside gardens.*
+
+Branch 37.2 is the most conservative in the family, and most of the proto rests on it. It alone keeps the rounded pharyngeals and all twelve local cases.
+
+**Sound changes.** In order:
+1. **Prenasalised stops** (shared with the Highland group). Every voiced stop and affricate gained a nasal before it: \**gʷəd* > *ŋgʷənd* (father), \**dzəɣ* > *ndzəɣ* (son), \**dəb* > *ndəmb* (come). The voiced series now always sounds nasal-led: *mb*, *nd*, *ŋg*, *ŋgʷ*, *ndz*, *ndž*.
+2. **\**ɣ* > *ʁ*.** The velar fricative moved back and merged with the uvular one: \**ɣəɬ* > *ʁəɬ* (tree), *ndzəɣ* > *ndzəʁ* (son).
+3. **Rounding colours *a*.** After a rounded consonant, *a* became *o*: \**qʷaɬ* > *qʷoɬ* (lineage), \**ʁʷa* > *ʁʷo* (water), \**k'ʷa* > *k'ʷo* (you).
+
+**Grammar.**
+- **Kept almost whole.** The twenty case prefixes, the ergative, the prefix order of the verb and the Omaha kin terms all survive.
+- **An ancestral habitual.** The habitual prefix \**χa-* fused with the ancestral prefix \**ƛ'ə-* into *χaƛ'-* "as the line has always done". It is used of customs that the dead are believed to keep watching: *χaƛ'ŋgəɬŋgəɬ* "(we) recite the line, as it is done". Leaving it off a custom suggests the custom is new, or one's own.
+- **The ancestral prefix on places.** As in the glacier branches, *ƛ'ə-* is also used for meadows and hunting grounds held by a lineage, which are thus possessed like a trait: *yəƛ'qʷoz* "the high meadow of his line".
+
+| Proto-37.2 | Gloss | Translation |
+|---|---|---|
+| *Kəyʕəƛ ʔχʷəndz ƛ'ək'.* | PFV-3SG.ERG-kill ERG-man deer | The man killed the deer. |
+| *Kʕar zəʁʷ wtəɬʁəɬ.* | PFV-go woman to-in-PL-tree | The woman went into the forest. |
+| *χaƛ'ŋgəɬŋgəɬ ħɬəqʷoɬ.* | HAB.ANC-recite 1PL-lineage | We recite our lineage, as the line has always done. |
+
+**New words.**
+- **Gave and took with Family 1.** About 5,400 years ago, before Proto-37.2, the forebears of 37.2 lent words to Proto-1.4 of [[langfam-461n-0234e|Family 1]], which settled beside them: \**ʁəmq* (head), \**nəɬ* (eye), \**ʁʷəmc* (hand), \**ƛ'aq'ʷ* (mountain), \**gʷəz* (dog), \**k'ʷəlt'* (glacier) and \**k'ʷač'* (bamboo), which 1.4 took as \**χamq*, \**nil*, \**χums*, \**tlaqʷ*, \**gʷiz*, \**kʷult* and \**kʷač*. The flow later turned: 37.2 has *rša* (cow), *msa* (sheep) and *qaš* (grain) from Proto-1.4 \**rša*, \**msa* and \**qaš*, with their clusters kept as they were, since 37.2 likes clusters as much as 1.4 does.
+- **Herding and the meadows.** From its own roots: *qʷoz ʁʷo* "meadow-water", a tarn; *k'ʷəlt' ħəmʁ* "glacier cave", a summer shelter for herders.
+
+**Speech and use.**
+- **Long recitations.** Lineage recitations still run to twenty generations, and the ancestral habitual marks every step: "X, son of Y, as the line has done".
+- **Meadow rights.** Claims to a summer meadow are argued by reciting which ancestor held it, with the ancestral prefix on the meadow's name.
+
+**Words.**
+
+| Proto-37 | Proto-37.2 | Meaning |
+|---|---|---|
+| \**χʷədz* | *χʷəndz* | man |
+| \**gʷəd* | *ŋgʷənd* | father |
+| \**dzəɣ* | *ndzəʁ* | son |
+| \**qʷaɬ* | *qʷoɬ* | lineage |
+| \**q'ʷalc'* | *q'ʷolc'* | courage |
+| \**ħəžd* | *ħəžnd* | temper |
+| \**dzaʁ* | *ndzaʁ* | stubbornness |
+| \**ħədz* | *ħəndz* | heart |
+| \**qʷəbž* | *qʷəmbž* | belly |
+| \**ħəmɣ* | *ħəmʁ* | cave |
+| \**ʁʷa* | *ʁʷo* | water |
+| \**gədž* | *ŋgəndž* | earth |
+| \**χʷa* | *χʷo* | wind |
+| \**ɣəɬ* | *ʁəɬ* | tree |
+| \**k'ʷač'* | *k'ʷoč'* | bamboo |
+| \**qʷaz* | *qʷoz* | high meadow |
+| \**dəɬg* | *ndəɬŋg* | bean |
+| \**gʷəz* | *ŋgʷəz* | dog |
+| \**k'ʷarq'* | *k'ʷorq'* | vulture |
+| \**dəɣ* | *ndəʁ* | house |
+| \**gəɬ* | *ŋgəɬ* | say |
+| \**dəb* | *ndəmb* | come |
+| \**ɣəb* | *ʁəmb* | pass into (of a trait) |
+| \**q'ʷa* | *q'ʷo* | two |
+
+### Branch 37.1
+
+*About 2.8 million speakers today; centred around 18°S 40°W, far south of the homeland; temperate and subtropical rainforest, with some alpine meadow; Proto-37.1 spoken about 5,000 years ago; rain-fed farming on terraced slopes, with forest gathering.*
+
+Branch 37.1 is the largest in the family. Its speakers moved south down the mountain chain and became farmers. It has three sub-branches.
+
+**Sound changes.** In order:
+1. **Pharyngeals lost** (shared with the Southern group). Before vanishing they coloured the vowel beside them: *a* became a long, low *ā*, and *ə* became *a*. \**ʕan* > *ān* (mother), \**ɬʕar* > *ɬār* (sun), \**ħədz* > *adz* (heart), \**ʕəmar* > *amar* (patience). Rounded \**ʕʷ* and \**ħʷ* left a *w*.
+2. **Rounding moved onto the vowels.** A rounded consonant lost its rounding and turned the *ə* or *a* beside it into *o*: \**gʷəd* > *god* (father), \**qʷaɬ* > *qoɬ* (lineage), \**ƛ'aq'ʷ* > *ƛ'oq'* (mountain). The prefix \**wə-* (to) became a bare *w*, which was lost.
+3. ***ə* > *e* next to *y, š, ž, č*:** \**q'əč'* > *q'eč'* (stone), \**ʔəžʁ* > *ʔežʁ* (blood).
+4. **Uvulars merged with velars.** \**q q' χ ʁ* > *k k' x ɣ*: *qoɬ* > *koɬ*, \**ʁəmq* > *ɣəmk* (head).
+
+The result is a branch with seven vowels (*i e ə a ā o u*) where the proto had four, and about thirty consonants where it had forty-eight.
+
+**Grammar.**
+- **The first person lost and rebuilt.** The prefix for "I", \**ħə-*, vanished with its pharyngeal wherever its *ə* had already dropped: \**ħʁʷəmc* "my hand" became plain *ɣomc*, and \**kək'ʷəħʁʷəs* "I saw you" became *kək'oɣos*, with no "I" left in it. Where the *ə* had stayed, it survived as *a-*: *aƛ'k'olc'*, "my inherited courage". Speakers filled the gap with the free pronoun *ā* (from \**ħa*), placed after the verb in the subject's slot. In 37.1 "I" is now a separate word; every other person is still a prefix.
+- **Eight local cases, not twelve.** With \**wə-* gone, "at" and "to" fell together: *tə-* means both "in" and "into", *qə-* both "on" and "onto". Four positions and two movements (at or to, and from) give eight cases.
+- **The ergative kept.** The ergative prefix \**ʔə-* survives, and the person prefixes keep their order.
+- **The ancestral plot.** Farming gave inherited-trait possession a new use. A field worked by one's forebears is possessed like a trait, with the ancestral prefix: *aƛ'alk* "my plot from the dead", *yeƛ'alk* "his". Like a trait, it cannot be sold, and passes on only at a death. A plot cleared in one's own life is possessed alienably.
+
+| Proto-37.1 | Gloss | Translation |
+|---|---|---|
+| *Keyaƛ ʔxodz ƛ'ək'.* | PFV-3SG.ERG-kill ERG-man deer | The man killed the deer. |
+| *Kār zoɣ təɬɣəɬ.* | PFV-go woman in-PL-tree | The woman went into the forest. |
+| *Kək'oɣos ā.* | PFV-2SG.ABS-see I | I saw you. |
+| *Kəɣəb yeƛ'alk teydzəɣ.* | PFV-pass.into 3SG-ANC-plot in-3SG-son | His plot from the dead passed into his son. |
+
+**New words.**
+- **From [[langfam-461n-0234e|Family 1]],** the farmers of the lowlands: *kaš* (grain) from Proto-1 \**kʰaš*, *taruk* (ox) from \**taruka*, *misa* (sheep) from \**misa*.
+- **For terraces and fields,** from old roots: *ɣal ƛ'ok'* "mountain-slope", a terrace; *kalk* "on the plot", a field hut.
+- **Forest crops:** *ʔečk* (tuber) now means the planted yam, and wild tubers are *ʔečk təɬɣəɬ* "tuber in the forest".
+
+**Speech and use.**
+- **Short recitations.** Lineage recitations stop at the founder of the village, seldom more than seven generations back. The village, not the line, is where strangers settle their kin terms.
+- **Praise through the field.** As one praises the dead through a trait, a good harvest from an inherited plot is praised as the forebears' work: "your grandmother's plot is generous".
+
+**Words.**
+
+| Proto-37 | Proto-37.1 | Meaning |
+|---|---|---|
+| \**ʔaʕ* | *ʔā* | person |
+| \**χʷədz* | *xodz* | man |
+| \**zəʁʷ* | *zoɣ* | woman |
+| \**gʷəd* | *god* | father |
+| \**ʕan* | *ān* | mother |
+| \**χʷəm* | *xom* | mother's brother |
+| \**ɬəʕ* | *ɬa* | daughter |
+| \**nəq'ʷ* | *nok'* | grandmother |
+| \**q'ʷalc'* | *k'olc'* | courage |
+| \**ʕəmar* | *amar* | patience |
+| \**ħəžd* | *ažd* | temper |
+| \**χʷəsk* | *xosk* | luck in the hunt |
+| \**ʁəmq* | *ɣəmk* | head |
+| \**čaʕ* | *čā* | mouth |
+| \**ʁʷəmc* | *ɣomc* | hand |
+| \**ħədz* | *adz* | heart |
+| \**ʔəžʁ* | *ʔežɣ* | blood; red |
+| \**ƛ'aq'ʷ* | *ƛ'ok'* | mountain |
+| \**səχʷ* | *sox* | snow; white |
+| \**ʁʷa* | *ɣo* | water |
+| \**ɬʕar* | *ɬār* | sun |
+| \**ʕəlž* | *alž* | moss; green, blue |
+| \**ħəlq* | *alk* | garden plot |
+| \**ʕəq* | *ak* | drink |
+| \**χəʕ* | *xa* | sleep |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 37.3 | 229,000 | 23°S 45°W | subtropical and tropical rainforest on the coast; farming | Lives beside Family 1 and lost the ergative: subjects stand bare whatever the verb. Keeps inherited-trait possession, but only for traits from the father's line. |
+| 37.4 | 181,000 | 9°S 49°W | dry forest and rainforest; niche peoples of the hills | Fused the case prefixes with the noun roots, so many nouns have two or three irregular stems. |
+| 37.5 | 43,000 | 6°S 52°W | alpine meadow at 2,400 m; niche | Glacier group. Rich snow and ice vocabulary built on \**səχʷ* and \**k'ʷəlt'*. |
+| 37.6 | 35,000 | 4°S 49°W | ice and glacier at 2,700 m; niche | Glacier group. Uses the "under" case for everything beneath the ice, living or dead. |
+| 37.7 | 29,000 | 1°S 46°W | alpine meadow at 2,100 m; niche | Glacier group, the farthest north; lost the dual. |
+| 37.8 | 9,000 | 4°S 50°W | ice at about 3,600 m; niche | Glacier group. The ancestral prefix is also used for passes and icefields believed to hold the dead of a lineage. |
+| 37.9 | 9,000 | 23°S 46°W | broadleaf forest on the coast; farming | Like 37.3, lost the ergative beside Family 1. |
+| 37.10 | 7,000 | 5°S 53°W | ice at about 3,300 m; foraging | Glacier group. Shares the ancestral prefix on passes and icefields with 37.8. |

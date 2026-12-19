@@ -1,0 +1,38 @@
+# Proto-27 -> Proto-27.2 (about 3,600 years ago, in the west around 52°S 127°W)
+# Step 0: one letter per sound (undone at the end); a space between words counts as a word edge
+(\s) => #\1#
+ng -> ŋ
+nk -> ŋk
+ly -> ʎ
+
+V = a i u o e
+R = ṭ ṇ ṛ ḷ
+P = t n r l
+C = p ṯ t ṭ c k m ṉ n ṇ ñ ŋ l ḷ ʎ r ṛ w y
+
+# 1. Syncope: in a word of three syllables or more, a short second vowel between single consonants is lost
+^#([^aiueo#]*[aiueo]{1,2})([^aiueo#])[iu]([^aiueo#])(?=[aiueo]) => #\1\2\3
+^#([^aiueo#]*[aiueo]{1,2})([^aiueo#])a([^aiueo#])(?=[aiueo][^aiueo#]*[aiueo]) => #\1\2\3
+
+# 2. u (short or long) before a retroflex consonant opens to o
+uu -> oo / _{R}
+u -> o / _{R}
+
+# 3. The retroflex consonants merge with the plain ridge sounds; the dentals stay apart
+{R} -> {P}
+
+# 4. A glide before a consonant becomes the second half of a diphthong
+w -> u / {V}_{C}
+y -> i / {V}_{C}
+
+# 5. ñ at the start of a word loses its nasal and becomes y
+ñ -> y / #_
+
+# 6. A final short high vowel opens: i > e, u > o
+([^i])i# => \1e#
+([^u])u# => \1o#
+
+# 7. Spelling
+ŋ -> ng
+ʎ -> ly
+#(\s)# => \1
