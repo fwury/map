@@ -1,0 +1,638 @@
+[
+ {
+  "key": "gulikhe",
+  "name": "Gulikhē",
+  "population": 89957652,
+  "subgroups": [
+   {
+    "name": "The Lily-Sea Folk",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Marsh Clans",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 2038640,
+    "in_own_states": 0.0,
+    "in_other_states": 0.342,
+    "in_zones": 0.658,
+    "states": []
+   },
+   {
+    "name": "The Terrace Serpent-Clans",
+    "form": "commons",
+    "structure": "serpent-clans",
+    "government": null,
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.013,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Monsoon Port-Principalities",
+    "form": "principalities",
+    "structure": "port principality",
+    "government": "merchant princes",
+    "population": 1982339,
+    "in_own_states": 0.215,
+    "in_other_states": 0.299,
+    "in_zones": 0.0,
+    "states": [
+     141
+    ]
+   },
+   {
+    "name": "The Stilt-City Kingdoms",
+    "form": "kingdoms",
+    "structure": "stilt-city kingdom",
+    "government": "sacred monarchy bound by oaths to the swamp powers (deposed if the floods fail)",
+    "population": 21908238,
+    "in_own_states": 0.639,
+    "in_other_states": 0.203,
+    "in_zones": 0.002,
+    "states": [
+     35,
+     55
+    ]
+   },
+   {
+    "name": "The Coiled Throne",
+    "form": "empire",
+    "structure": "delta empire",
+    "government": "hereditary court with a priesthood of river powers and a corps of hydraulic engineers",
+    "population": 64028434,
+    "in_own_states": 0.795,
+    "in_other_states": 0.08,
+    "in_zones": 0.032,
+    "states": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "key": "berkapkhe",
+  "name": "Berkapkhē",
+  "population": 79221738,
+  "subgroups": [
+   {
+    "name": "The Thorn-Country Herders",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Red Cities",
+    "form": "cities",
+    "structure": "red city",
+    "government": "merchant council",
+    "population": 9683996,
+    "in_own_states": 0.264,
+    "in_other_states": 0.712,
+    "in_zones": 0.016,
+    "states": [
+     99,
+     131,
+     140,
+     155
+    ]
+   },
+   {
+    "name": "The Valley Clans",
+    "form": "commons",
+    "structure": "valley clan assemblies",
+    "government": null,
+    "population": 1086290,
+    "in_own_states": 0.0,
+    "in_other_states": 0.644,
+    "in_zones": 0.078,
+    "states": []
+   },
+   {
+    "name": "The Iron Khanates",
+    "form": "kingdoms",
+    "structure": "iron khanate",
+    "government": "khan with a fortress nobility",
+    "population": 68451451,
+    "in_own_states": 0.965,
+    "in_other_states": 0.031,
+    "in_zones": 0.001,
+    "states": [
+     13,
+     20,
+     24,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "key": "nukhkhe",
+  "name": "Nukhkhē",
+  "population": 62922003,
+  "subgroups": [
+   {
+    "name": "The Dust Wanderers",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 622967,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Harbour Guild-Towns",
+    "form": "embedded",
+    "structure": null,
+    "government": null,
+    "population": 636494,
+    "in_own_states": 0.0,
+    "in_other_states": 0.403,
+    "in_zones": 0.099,
+    "states": []
+   },
+   {
+    "name": "The Pumice Drifters",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Ash-Isle Commons",
+    "form": "confederacy",
+    "structure": "island commonwealth",
+    "government": "village assemblies and craft guilds, with no king",
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Rift Smith-Clans",
+    "form": "commons",
+    "structure": "smith-clans",
+    "government": null,
+    "population": 14398107,
+    "in_own_states": 0.0,
+    "in_other_states": 0.046,
+    "in_zones": 0.712,
+    "states": []
+   },
+   {
+    "name": "The Fault-Line Farmers",
+    "form": "commons",
+    "structure": "rebuilding communes",
+    "government": null,
+    "population": 47264433,
+    "in_own_states": 0.0,
+    "in_other_states": 0.132,
+    "in_zones": 0.608,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "nahkhe",
+  "name": "Nahkhē",
+  "population": 59894110,
+  "subgroups": [
+   {
+    "name": "The Coral-Tower Peoples",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 83227,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Kelp Coast Clans",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 12563713,
+    "in_own_states": 0.0,
+    "in_other_states": 0.616,
+    "in_zones": 0.001,
+    "states": []
+   },
+   {
+    "name": "The Upwelling Fleets",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 179906,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Lagoon Kingdoms",
+    "form": "kingdoms",
+    "structure": "lagoon kingdom",
+    "government": "king chosen from the families of the best divers",
+    "population": 47067263,
+    "in_own_states": 0.193,
+    "in_other_states": 0.131,
+    "in_zones": 0.053,
+    "states": [
+     75,
+     98,
+     100,
+     124
+    ]
+   },
+   {
+    "name": "The Pearl Houses",
+    "form": "principalities",
+    "structure": "pearl house",
+    "government": "great family house headed by its best divers",
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "hirkhe",
+  "name": "Hirkhē",
+  "population": 54948796,
+  "subgroups": [
+   {
+    "name": "The Singing Stone Clans",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Mirrorflat Pilgrim Towns",
+    "form": "cities",
+    "structure": "pilgrim town",
+    "government": "shrine priesthood",
+    "population": 119069,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Lava-Country Forges",
+    "form": "principalities",
+    "structure": "forge principality",
+    "government": "forge-masters' council",
+    "population": 492231,
+    "in_own_states": 0.0,
+    "in_other_states": 0.247,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Ember Steppe Herders",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 7517507,
+    "in_own_states": 0.0,
+    "in_other_states": 0.106,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Salt Caravaneers",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 46819987,
+    "in_own_states": 0.0,
+    "in_other_states": 0.331,
+    "in_zones": 0.117,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "alakapkhe",
+  "name": "Alakapkhē",
+  "population": 34997706,
+  "subgroups": [
+   {
+    "name": "The Root-Bridge Builders",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 1205251,
+    "in_own_states": 0.0,
+    "in_other_states": 0.003,
+    "in_zones": 0.959,
+    "states": []
+   },
+   {
+    "name": "The Upper-Crown Towns",
+    "form": "cities",
+    "structure": "crown-town",
+    "government": "council of elders",
+    "population": 950503,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Deck Lineages",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 32841950,
+    "in_own_states": 0.0,
+    "in_other_states": 0.142,
+    "in_zones": 0.44,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "talkhe",
+  "name": "Talkhē",
+  "population": 7945941,
+  "subgroups": [
+   {
+    "name": "The Pinnacle Refuges",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Crystal Wardens",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 5809815,
+    "in_own_states": 0.0,
+    "in_other_states": 0.806,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Grown Cities",
+    "form": "cities",
+    "structure": "grown city",
+    "government": "council of the eldest",
+    "population": 2136125,
+    "in_own_states": 0.238,
+    "in_other_states": 0.539,
+    "in_zones": 0.0,
+    "states": [
+     137
+    ]
+   }
+  ]
+ },
+ {
+  "key": "lamhankhe",
+  "name": "Lamhankhē",
+  "population": 24840539,
+  "subgroups": [
+   {
+    "name": "The Lake Courts",
+    "form": "kingdoms",
+    "structure": "lake court",
+    "government": "monarch who reigns three or four centuries",
+    "population": 786179,
+    "in_own_states": 0.0,
+    "in_other_states": 0.364,
+    "in_zones": 0.194,
+    "states": []
+   },
+   {
+    "name": "The Valley Retreats",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 152694,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.273,
+    "states": []
+   },
+   {
+    "name": "The Forest Holds",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 23901665,
+    "in_own_states": 0.0,
+    "in_other_states": 0.567,
+    "in_zones": 0.126,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "alawankhe",
+  "name": "Alawankhē",
+  "population": 3999999,
+  "subgroups": [
+   {
+    "name": "Duskleaf Alawankhē",
+    "form": "confederacy",
+    "structure": "forest confederacy",
+    "government": "council of the forest clans",
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "Old-Growth Alawankhē",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 3999999,
+    "in_own_states": 0.0,
+    "in_other_states": 1.0,
+    "in_zones": 0.0,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "dalkhe",
+  "name": "Dalkhē",
+  "population": 4192291,
+  "subgroups": [
+   {
+    "name": "The Cloudsea Herders",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 1392283,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Summit Hermitages",
+    "form": "commons",
+    "structure": "summit hermitages",
+    "government": null,
+    "population": 2800008,
+    "in_own_states": 0.0,
+    "in_other_states": 0.082,
+    "in_zones": 0.785,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "hanekhe",
+  "name": "Hanëkhē",
+  "population": 2000000,
+  "subgroups": [
+   {
+    "name": "The Herd-Keepers",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 0,
+    "in_own_states": 0.0,
+    "in_other_states": 0.0,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "The Basin Farmers",
+    "form": "principalities",
+    "structure": "giants' basin realm",
+    "government": "assembly of the basin towns",
+    "population": 2000000,
+    "in_own_states": 0.203,
+    "in_other_states": 0.797,
+    "in_zones": 0.0,
+    "states": [
+     138
+    ]
+   }
+  ]
+ },
+ {
+  "key": "hunkhe",
+  "name": "Hunkhē",
+  "population": 44923336,
+  "subgroups": [
+   {
+    "name": "Savanna Hunkhē",
+    "form": "kingdoms",
+    "structure": "hunting kingdom",
+    "government": "king chosen by tests of tracking",
+    "population": 41689426,
+    "in_own_states": 0.441,
+    "in_other_states": 0.177,
+    "in_zones": 0.213,
+    "states": [
+     31,
+     41,
+     61
+    ]
+   },
+   {
+    "name": "River Hunkhē",
+    "form": "embedded",
+    "structure": null,
+    "government": null,
+    "population": 3233909,
+    "in_own_states": 0.0,
+    "in_other_states": 0.675,
+    "in_zones": 0.15,
+    "states": []
+   }
+  ]
+ },
+ {
+  "key": "mulpik",
+  "name": "Mulpik",
+  "population": 10366458,
+  "subgroups": [
+   {
+    "name": "Storm Mulpik",
+    "form": "stateless",
+    "structure": null,
+    "government": null,
+    "population": 8728014,
+    "in_own_states": 0.0,
+    "in_other_states": 0.483,
+    "in_zones": 0.0,
+    "states": []
+   },
+   {
+    "name": "Mountain Mulpik",
+    "form": "principalities",
+    "structure": "martial order",
+    "government": "grand master of a martial order",
+    "population": 1638444,
+    "in_own_states": 0.157,
+    "in_other_states": 0.172,
+    "in_zones": 0.0,
+    "states": [
+     153
+    ]
+   }
+  ]
+ },
+ {
+  "key": "hittup",
+  "name": "Hittup",
+  "population": 19998656,
+  "subgroups": [
+   {
+    "name": "Hittup herd-lineages",
+    "form": "commons",
+    "structure": "herd-lineages",
+    "government": null,
+    "population": 19998656,
+    "in_own_states": 0.0,
+    "in_other_states": 0.453,
+    "in_zones": 0.441,
+    "states": []
+   }
+  ]
+ }
+]
