@@ -504,3 +504,13 @@ Then, in 43.2 alone:
 | 43.5 | 68,000 | 20°S 58°W | basalt and lava-river country beside the [[talin]]; farmers | Canyon. Has a set of signs for the colours and movements of Talin crests. |
 | 43.6 | 1,600 | 20°S 59°W | ice above 3,000 m | Canyon, Ice group. Signing in heavy mittens, it lost most finger handshapes, and the clicks have grown into a fuller system that carries some words. |
 | 43.7 | 400 | 21°S 59°W | ice above 3,000 m | Canyon, Ice group. Like 43.6, with even fewer handshapes. |
+
+### Loans and influence on other families
+
+What this family lends is sign. The canyon trade sign of 43.1 is used by every people around the canyons.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-022s-0566w|Family 16]], 16.3 | the canyon trade sign; a signed secret register and signed negation | 43.1 trade sign | used beside speech | Reversal survives there as a sign run backwards |
+| [[langfam-408s-0497w|Family 13]], 13.3 | the canyon trade sign; a fifth evidential, "shown by hand" | 43.1 trade sign | used for trade | |
+| [[langfam-419s-0574w|Family 33]], 33.6 | hand signs on moonlit nights | 43.1 trade sign, in a local form shaped by 43.2 | used in place of the murmured night form | |

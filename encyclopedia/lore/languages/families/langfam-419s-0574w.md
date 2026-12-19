@@ -533,3 +533,17 @@ Then, in 33.2 alone:
 | 33.10 | 91,000 | 38°S 64°W | cold desert, scrub and steppe; caravaners | Homeland branch. Its speakers learned the hill farmers' tongue of Family 2 as well, and took a few of its class suffixes for loanwords. |
 | 33.11 | 19,000 | 29°S 34°W | cold desert oases; irrigators and traders | Oasis group, the closest relative of 33.1. |
 | 33.12 | 3,300 | 27°S 34°W | steppe; herders | Oasis group. Went back from oasis life to herding, and rebuilt a full night form from the caravan jargon. |
+
+### Loans and influence on other families
+
+The Hirkhē of the cold desert lent their trade words, and parts of their night form, to the human herders and farmers around them.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-408s-0497w|Family 13]], Proto-13 | camel, caravan, gypsum | \**barġ*, \**wakâsh*, \**tilz* | \**barak*, \**wakash*, \**tiles* | *ġ* > *k*; final clusters broken |
+| [[langfam-408s-0497w|Family 13]], 13.1 | oasis, windlass well, rock salt | 33.1 *tawîf*, *baxûl*, *shikel* | *tawip*, *bakhul*, *shikel* | 13.1 has no *f* |
+| [[langfam-009s-1129w|Family 2]], Proto-2.4 | salt, well, thornbush | \**shikl*, \**baxûl*, \**qinz* (likely through 33.9) | \**sikil*, \**baqul*, \**qinis-q* | *x* heard as *q* |
+| [[langfam-229s-0615w|Family 43]], 43.2 | night words; a "heard" evidential | the night form, and its particle \**shu* "heard in the dark" (33.6) | signs; a muffled click | From the caravans of 33.6 |
+
+Features:
+- **In 2.4:** *k* pulled back to *q*, plurals and aspect by vowel change, and a night form (the well is "the sweet place", the ghost "the one who listens", after \**luqûs* "listeners").

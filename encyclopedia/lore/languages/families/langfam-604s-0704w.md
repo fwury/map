@@ -277,7 +277,7 @@ Numbers are decimal: 1 \**tok*, 2 \**gimi*, 3 \**yoz*, 4 \**kemel*, 5 \**poxo*, 
 - \**uskar* (sea ice);
 - \**tumek* (house of packed snow).
 
-**Loans from Family 2.** The southern farmers of Family 2 gave the herders their words for grain and storage: \**nama* (grain), from \**nàma-wo*, and \**safu* (granary), from \**sàfu-dɛ*. The loans lost their tones and class suffixes.
+**Loans from Family 2.** The southern farmers of Family 2 gave the herders their words for grain and storage: \**nama* (grain) and \**safu* (granary), from Branch 2.4 \**nama* and \**safu-t* (Proto-2 \**nàma-wo*, \**sàfu-dɛ*). The loans lost their tones and class suffixes.
 
 ### In the daughters
 
@@ -356,7 +356,7 @@ The herders who became 29.1 crossed the sea to Selidō with their flocks and too
 4. \**ts* at the start of a word lost its stop: \**tsozon* (man) > *sozon*, \**tsuk* (see) > *suk*.
 
 **Grammar.**
-- **An article.** The pronoun \**ale* (he, she, it), shortened to *al*, came to stand before a noun as a definite article: *al turu* "the sheep". The Family 27 farmers had an article, and missed it. This is how the Romance articles grew from Latin *ille*.
+- **An article.** The pronoun \**ale* (he, she, it), shortened to *al*, came to stand before a noun as a definite article: *al turu* "the sheep". The article grew among the herders themselves; the Family 27 farmers had none. This is how the Romance articles grew from Latin *ille*.
 - **Fields counted like flocks.** The herd collective now also counts standing crops: *nama-shir* is "a field of grain", and *yoz nama-shir* "three fields". The herders' habit of counting units, not heads, passed to the grain.
 - **The verb begins to move.** Proto-29.1 is still subject–object–verb, but in stories a verb of motion can come first: *Dem-pe ale* "He came". Family 27 and [[langfam-390s-1450w|Family 5]] both put the verb first, and the later western languages of 29.1 went further. They also took the shown-or-real particles of Family 5 (\**onath* "seen in truth", \**fenu* "shown").
 
@@ -465,3 +465,16 @@ The herders who became 29.1 crossed the sea to Selidō with their flocks and too
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 29.3 | 410,000 | 67°S 62°W | tundra on the coast; herders of snow-deer and sheep | The most conservative branch. It keeps every part of the herd number system, and has split the collective for snow-deer into a "drove" on the move and a "herd" at rest. |
+
+### Loans and influence on other families
+
+The herders lent their herd words, their herd collective and their verb-last order to the farmers they lived among.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-364s-1178w|Family 27]], 27.2 (modern languages) | cattle, sheep, cheese, felt, wool, milk; herd collective | \**sheko*, \**turu*, \**pishi*, \**loko*, \**yuxu*, \**ozo*, \**-shIr* | *sheko*, *turu*, *pishi*, *loko*, *yuku*, *woso*, *-shir* | About 1,800 years ago, from early 29.1: *yuku* before rule 2, *w* added to *ozo*; with them came *s* and *sh* |
+| [[langfam-084n-0920w|Family 8]], 8.3 | frost, sheep | early 29.2 *ser*, *turu* | *sér*, *túr* | Less than 2,000 years ago |
+| [[langfam-009s-1129w|Family 2]], 2.9 | herding and the herd collective | \**-shIr* | (form not given there) | From 29.1 speakers |
+
+Features:
+- **Verb last.** Most modern 27.2 languages put the verb last under bilingualism with 29.1.

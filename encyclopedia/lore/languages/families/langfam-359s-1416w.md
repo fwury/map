@@ -460,3 +460,16 @@ Branch 44.1 is the largest in the family. It has three sub-branches, the norther
 | 44.5 | 160,000 | 30°S 137°W | woodland on the north coast; farming, some irrigated | With 44.6, took sea words from the seafarers of [[langfam-082s-1375w|Family 38]], turning their *b*, *d* and *g* into *v*, *ð* and *gh*. |
 | 44.6 | 150,000 | 30°S 144°W | woodland, rainforest and savanna on the north coast; farming | Shares the Family 38 loans with 44.5; its rainforest words are its own, not 44.1.3's. |
 | 44.7 | 120,000 | 37°S 136°W | dry woodland; farming | Uses the veiled register so much that breathy voice has become a contrast in ordinary words. |
+
+### Loans and influence on other families
+
+Galkhē words for sight and illusion passed to the human farmers around the hills.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-390s-1450w|Family 5]], Proto-5 | "truly seen", "shown", hidden door, glimmer | \**aunâþ*, \**fêniu*, \**ivlê*, \**liþli* | \**onath*, \**fenu*, \**ivle*, \**lithil* | Taken as particles, since the Galkhē endings could not be borrowed |
+| [[langfam-364s-1178w|Family 27]], Proto-27 | name for the hill-folk; phantom | \**wê*, \**fêniu* | \**wiiyu*, \**piiñu* | Fricatives made stops |
+
+Features:
+- **The shown-or-real evidential** of Family 5, and its greeting *Onath!*, which 44.1 answers with *Aunás!*.
+- Some scholars credit Galkhē bilingual households with pushing Family 5's lenition further.

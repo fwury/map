@@ -249,6 +249,7 @@ The vocabulary is that of stone-tenders, quarriers and small farmers and herders
 | \**lāre* | day | |
 | \**ðōna* | night | |
 | \**ētan* | year | |
+| \**halnūma* | a lifetime, about three hundred years | Lent to Family 15 as \**halnum* (added to fit the loan) |
 | \**mēgan* | goat | |
 | \**hēra* | grain | |
 | \**dalan* | field | |
@@ -462,6 +463,7 @@ The herders in turn took \**halnum*, "a Talkhē lifetime", and words for cut sto
 | \**kīrlas* | *čīrlas* | quarry |
 | \**ūvala* | *ūvla* | cave |
 | \**ðūsa* | *zūsa* | salt |
+| \**halnūma* | *halnūma* | a lifetime (added to fit the loan) |
 | \**þīra* | *sīra* | frost |
 | \**ōþaral* | *ōsral* | sky |
 | \**ðōna* | *zōna* | night |
@@ -480,3 +482,14 @@ The herders in turn took \**halnum*, "a Talkhē lifetime", and words for cut sto
 | 39.5 | 125,000 | 28°N 90°W | cold desert and scrub, near the homeland; niche and herding | Western herding group; the clause pause has lengthened, and a turn can last an hour. |
 | 39.6 | 66,000 | 29°N 92°W | cold desert; herding | Western herding group; lives entirely by herding, and has built a whole herding vocabulary on \**tālu* (flock), the old loan from Family 46. |
 | 39.7 | 14,000 | 26°N 95°W | hot and cold desert; herding and foraging | Western herding group, the farthest southwest; has lost the elder-witnessed evidential, merging it with "heard". |
+
+### Loans and influence on other families
+
+This family's unrelated Talkhē neighbours of Family 46 took stone and witness words from it, and the human herders of Family 15 took a few.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-322n-0922w|Family 46]], Proto-46 | blue-grey; chalk | \**ðâvin*, \**kalūna* | \**daavìn*, \**kaluuna* | Old loans; *d* for *ð* |
+| [[langfam-322n-0922w|Family 46]], 46.1 | living stone | 39.1 *dôra* | *dóora* | |
+| [[langfam-322n-0922w|Family 46]], 46.2 | elder-witnessed evidential; quarry | 39.3 *-gōzu* (Proto-39 \**-gōðu*), *kīrlas* | *gooḍu*, *kiirla* | 39.3 has had *ð* > *z* for about 5,000 years, so *ḍ* stands for its *z* |
+| [[langfam-307n-0948w|Family 15]], Proto-15 | a Talkhē lifetime; words for cut stone | 39.2 *halnūma* (added to fit the loan) | \**halnum* | About 2,500–3,000 years ago; final vowel dropped |

@@ -477,3 +477,16 @@ Change 5 merged \**xuwe* (woman) and \**xabe* (longhouse) as *hwe*.
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 48.3 | about 670,000 | 12°S 79°E | cool, wet highland rainforest up to about 1,800 m; all foragers | The most conservative branch: keeps *x*, the glottal stop and harmony exactly as in the proto. It split the dream evidential in two, for dreams that come by themselves and dreams sought by fasting, which rank higher. |
+
+### Loans and influence on other families
+
+Speakers of this family in the forests east of 48.2 shifted to Family 6, and left their mark on branch 6.3.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-392s-0811e|Family 6]], 6.3 | honey, hammock, a dream that foretells | \**ʔũ*, \**ʔĩxã*, \**mãxĩ* (48.2 *ʔũ*, *ʔĩhã*, *mãhĩ*) | *ų́*, *į́hą̀*, *mą́hį̀* | |
+
+Features:
+- **Nasal harmony** in 6.3, from the speakers who shifted.
+- **Dreams.** 6.3 took the respect for dreams, though it treats a dream-deed as done under another's will.
+- **\**p* > *f*** is shared by 48.2 and 6.3, an areal change.

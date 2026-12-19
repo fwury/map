@@ -324,7 +324,7 @@ Numbers are given above. There are five colour words. *White*, *black* and *red*
 **Loans.**
 - **From the lowland forest peoples** (Family 104's ancestors): \**muyaq* (salt) and \**ʔunu* (woven cloth). Both have more vowels than native words, and *u* where native words have *ə*.
 - **From the people of Family 178:** \**tutuq* (a highland tuber), with the same foreign look.
-- **From the Hirkhē:** \**šiħis* (obsidian, glassy stone), traded up from the hot lowlands.
+- **From an early Hirkhē language** (perhaps the forebears of Family 16, or of Family 91): \**šiħis* (obsidian, glassy stone), traded up from the hot lowlands.
 
 ### In the daughters
 
@@ -534,3 +534,15 @@ The result is a branch with seven vowels (*i e ə a ā o u*) where the proto had
 | 37.8 | 9,000 | 4°S 50°W | ice at about 3,600 m; niche | Glacier group. The ancestral prefix is also used for passes and icefields believed to hold the dead of a lineage. |
 | 37.9 | 9,000 | 23°S 46°W | broadleaf forest on the coast; farming | Like 37.3, lost the ergative beside Family 1. |
 | 37.10 | 7,000 | 5°S 53°W | ice at about 3,300 m; foraging | Glacier group. Shares the ancestral prefix on passes and icefields with 37.8. |
+
+### Loans and influence on other families
+
+The forebears of 37.2 lent words, and their verb-first order, to the human farmers of Family 1 who settled beside them.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-461n-0234e|Family 1]], Proto-1.4 | head, eye, hand, mountain, dog, glacier, bamboo | \**ʁəmq*, \**nəɬ*, \**ʁʷəmc*, \**ƛ'aq'ʷ*, \**gʷəz*, \**k'ʷəlt'*, \**k'ʷač'* | \**χamq*, \**nil*, \**χums*, \**tlaqʷ*, \**gʷiz*, \**kʷult*, \**kʷač* | About 5,400 years ago; ejectives made plain |
+
+Features:
+- **Verb first.** 1.4 moved its verb to the front, as in this family.
+- **Body words.** 1.4 turned its old words for head, eye and hand into prepositions and took the new ones above.

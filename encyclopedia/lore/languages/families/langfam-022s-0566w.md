@@ -628,3 +628,24 @@ Change 4 broke some reversal pairs: \**zhom-* "open" and \**mozh-* "close" are n
 | 16.6 | about 86,000 | 7°N 95°W | thornscrub at about 270 m; specialists | Western group, nearest to 16.2, but split from it before the echo vowels and the fixed word order: it keeps free order with the auxiliary second, and merged *ë* with *a*, not *e*. |
 | 16.7 | about 7,700 | 6°N 50°W | wet coastal savanna at sea level; rain-fed farming | Central group, with 16.1. The only branch that lives wholly by farming. It lost sibilant harmony altogether, and reversal survives only as a children's game. |
 | 16.8 | 733 | 24°S 56°W | hot desert with about 70 mm of rain; foraging | Southern group, sister of 16.3, sharing its lenition (*b d g* > *v dh gh*) but not its final devoicing. Its reversal pairs are therefore still exact, and its secret register, still spoken, is said to be the purest left. It keeps the hidden hand-count in fours. |
+
+### Loans and influence on other families
+
+Hirkhē words and habits reached the Hunkhē, two human families and, at second hand, a third. Most went with cattle.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-461n-0234e|Family 1]], Proto-1.4 | sun, die, millet, cattle, word duel | pre-Proto-16 \**voxar*, \**ghot-*, \**dogar*, \**gëzam*, \**tazur-* | \**wuχar*, \**gut-*, \**dugar*, \**gizam*, \**tazur-* | About 5,400 years ago, from Hirkhē speech a thousand years older than Proto-16 but already of its shape (see above); *ë* and *o* fitted to 1.4's three vowels |
+| [[langfam-408s-0497w|Family 13]], 13.4 | millet, upland cattle | \**dogar*, \**gëzam* | *tùkàr*, *kìsam* | Second-hand, through 1.4 \**dugar*, \**gizam* |
+| [[langfam-056n-0619w|Family 17]], Proto-17 | cattle, salt | pre-Proto-16 \**gëzam*, \**ṣoẓ* | \**gesã*, \**saś* | Before 5,950 years ago; *z* > *s*, final *m* > nasal vowel |
+| [[langfam-056n-0619w|Family 17]], 17.1 | owner's mark, millet | \**kezh*, \**dogar* | *kes*, *dagar* | *o* heard as *a*, as in the oldest loans |
+| [[langfam-056n-0619w|Family 17]], 17.2 | butterfat, herd, waterhole, tease | 16.1 *dalis*, *tumar*, *hezh*, *gizal-* | *dalis*, *tunar*, *hez*, *gizal-* | *n* for *m* in a mouth without lips |
+| [[langfam-056n-0619w|Family 17]], 17.4 | lion, owner's mark, thorn fence | 16.2 *gazur*, *kezhe*, *ṣareẓe* | *gasər*, *keś*, *śares* | Through the forms of 16.2, with its echo vowels |
+| [[langfam-056n-0619w|Family 17]], 17.7 | sea; locative and perlative endings | 16.4 *hëlon*, *-ex*, *-ëg* | *helan*, *-eh*, *-ak* | Coastal bilingualism |
+| [[langfam-056n-0619w|Family 17]], 17.8 | milk, field | 16.1 *ruzh*, *tilef* | *ruś*, *tileh* | *h* for *f* |
+| [[langfam-084n-0920w|Family 8]], Proto-8.1 | cattle, thorn fence, wet season, dry season, man | late Proto-16 \**gëzam*, \**ṣarëẓ*, \**xabon*, \**baxon*, \**xorel* | *gézam*, *sáres*, *xábon*, *báxon*, *xorél* | About 3,600 years ago, from the western Hirkhē, before 16.1's *x* > *h* |
+
+Features:
+- **Reversal.** 8.1 speakers took it as a game (*xábon* and *báxon*), 8.12 made it a rule of word-building, and 17.2 uses it for teasing only.
+- **Word duels** passed to 1.4 with the word \**tazur-*.
+- **The *nugël* register** is known to Hunkhē bilinguals of 17.2 and 17.8.

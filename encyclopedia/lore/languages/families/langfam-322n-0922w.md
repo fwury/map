@@ -420,7 +420,7 @@ Branch 46.2 lies against branch 39.3 of the unrelated Family 39, and the two hav
 The low pitch accent and the long vowels are kept.
 
 **Grammar.**
-- **The elder-witnessed evidential, as a word.** From 39.3 came *gooḍu*, "an elder saw it", from Family 39's suffix \**-gōðu*, with *ḍ* for the foreign *ð*. Family 46 had no evidentials; 46.2 took one as a free word placed after the verb. It ranks above plain report and is used only while the elder lives.
+- **The elder-witnessed evidential, as a word.** From 39.3 came *gooḍu*, "an elder saw it", from 39.3 *-gōzu* (Family 39 \**-gōðu*), with *ḍ* for the foreign *z*. Family 46 had no evidentials; 46.2 took one as a free word placed after the verb. It ranks above plain report and is used only while the elder lives.
 - **Generation person kept in full,** with the dominant low on the verb. In return, branch 39.3 borrowed the grandparents' marker, *-ṭàami*.
 - **The stack became the village.** \**Ṇàa-ṭoo*, "we of many generations", came to mean "we who share a channel": the families along one irrigation ditch, whatever their generation. A ditch community is a new unit, wider than a camp, and the old word for the camp's stack of generations was the nearest fit.
 
@@ -476,3 +476,12 @@ The low pitch accent and the long vowels are kept.
 | 46.5 | 59,000 | 33°N 98°W | thorn scrub and steppe; herding | Western herders; the fourth step exists below only, for great-great-grandchildren. |
 | 46.6 | 31,000 | 27°N 94°W | cold desert; herding | Southern desert pair: retroflexes merged with plain consonants, leaving a low pitch on the vowel after them. |
 | 46.7 | 29,000 | 27°N 97°W | cold desert; herding | Southern desert pair; the same merger, so it has far more low syllables than the proto. |
+
+### Loans and influence on other families
+
+The Talkhē of Family 39 took herd and generation words from this family.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-290n-0901w|Family 39]], Proto-39 | flock | \**ṭàaḷu* | \**tālu* | Retroflexes and low pitch replaced; 39.6 built its herding words on it |
+| [[langfam-290n-0901w|Family 39]], 39.3 | grandparents'-generation marker | 46.2 \**-ṭàami* | *-tāmi* | Used after "you" for elders two generations up |

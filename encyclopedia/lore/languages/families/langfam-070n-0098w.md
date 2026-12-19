@@ -472,3 +472,12 @@ The implosives and both tones are kept as in the proto. With rule 2, almost ever
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 34.3 | about 300,000 | 81°N 77°E | cold conifer, broadleaf and boreal forest on a far northern coast | The northern outlier, now farmers. Lost its tones, which became a stress accent on the old high-toned syllable, and with them the drummed register, apart from a few fixed calls. Built cold words from old roots: snow is "rain-feathers", ice "stone-sea". Its direction words serve as a compass on land. It surrounds the tiny relic Family 201 and took from it words for sledges and the northern animals. |
+
+### Loans and influence on other families
+
+The seafarers took far more from Family 1 than they gave, but a few sea and canoe words went the other way.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-461n-0234e|Family 1]], 1.1 | sea, net | \**lóme*, \**káwe* | \**lóme*, \**káwe* | Family 1 lists them in Proto-1.1, about 6,000 years ago; only the forebears of the seafarers, long before Proto-34, can have lent them |
+| [[langfam-461n-0234e|Family 1]], 1.10 | canoe words | western 34.1 | (forms not given there) | |

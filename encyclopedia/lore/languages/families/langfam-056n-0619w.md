@@ -829,3 +829,22 @@ So *ti¹y* (eye, from \**diñ*) and *ti²y* (hand, from \**tiñ*) now differ by 
 | 17.9 | about 320,000 | 10°S 88°W | savanna, dry forest and thornscrub at about 400 m; irrigation farming | Southwestern group, sister of 17.7. Shares its nasal harmony but kept *r*. Its irrigation farmers count water turns by the small moon, \**ŝire*. |
 | 17.10 | about 43,000 | 0° 44°W | very wet dry forest (about 3,500 mm of rain) at about 780 m; farming | Eastern group, sister of 17.5, with its three vowels but none of its syncope. The sniff \**ĥ* merged with the snort *hn*, so the smell evidential is now a snort. |
 | 17.11 | 335 | 4°S 68°W | thornscrub on a dry coast; farming | Southern group, with 17.2. Kept the glottal stop and the nasal vowels that 17.2 lost. The last relic on the coast: it keeps the old greeting by smell, now also offered to the human fishers around it. |
+
+### Loans and influence on other families
+
+Hunkhē smell words travelled to the Hirkhē and to the human farmers of Family 8; the lip-free mouth travelled with them.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-022s-0566w|Family 16]], Proto-16 | follow a scent; suspicious stranger; ghost | \**ŝir-*, \**ĥires*, \**hnagi* | \**shir-*, \**xires*, \**nagi* | Before 4,300 years ago; inhaled sounds replaced by Hirkhē fricatives |
+| [[langfam-022s-0566w|Family 16]], 16.1 | smell of the first grass; smell of an abandoned camp | 17.2 *hari*, *tuzi* | *hari*, *tuzi* | |
+| [[langfam-022s-0566w|Family 16]], 16.2 | hyena, scavenger; smell of home | 17.4 *hnas*, *sel* | *nasa*, *sel* | *n* for the snort |
+| [[langfam-022s-0566w|Family 16]], 16.4 | smell of rain and the first storm | 17.7 *ĩsã* | *isan* | |
+| [[langfam-084n-0920w|Family 8]], Proto-8.1 | smell of rain; smell of an abandoned place | early Southern \**ĩsa*, \**tuŝi* | *ísa*, *túsi* | About 3,600 years ago, before 17.2 voiced *s* and turned final *a* to *ë* |
+| [[langfam-084n-0920w|Family 8]], 8.10 | smell of kin, of a stranger, of rot, of smoke | 17.6 *se²li²*, *hi³re²s*, *na²k*, *tẽ¹s* | the same | Used to split 8.10's smelled demonstrative in four |
+
+Features:
+- **The smell demonstrative** of Proto-8 owes its spread to Hunkhē neighbours, then still pre-Proto-17.
+- **A tracker evidential** in 16.1, built on the loan *shir*.
+- **Lip sounds.** 16.4's *f* > *h* and *v* > *w* began among households bilingual with 17.7; Hunkhē speakers of 8.10 replace the lip sounds.
+- **Lip-free speech.** Branch 1.4 of [[langfam-461n-0234e|Family 1]] speaks to 17.5 with *p b m* said as *h ɦ n*; in 1.4.3 this is now the ordinary pronunciation.

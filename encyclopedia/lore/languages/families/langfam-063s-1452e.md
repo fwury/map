@@ -444,3 +444,11 @@ Change 3 made "name, word" (*kolu*) sound the same as "we, many" (*kolu*). Speak
 |---|---|---|---|---|
 | 45.3 | about 270,000 | 5°S 143°E | cold, very wet hill forest up to 1,500 m; farming and foraging | Hill group, sister of 45.2. Broke the CV rule: unstressed vowels dropped, so \**nyabo* became *nyab*, and clusters appeared. Took many hill words from Families 83 and 88. |
 | 45.4 | about 230,000 | 7°S 145°E | coastal rainforest; foragers and fishers | Lowland group, sister of 45.1. Never wakes a rested word, so its loss is the fastest in the long run; its words for the sea, reef fish and canoes all come from its neighbours. |
+
+### Loans and influence on other families
+
+No loanwords from this family have been traced, but its best-known custom has a parallel to the south.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-366s-1352e|Family 12]], 12.8 | the word taboo after a death | the resting of words that sound like the name of the dead | the same custom | Family 12 compares it with this family's but does not say it was borrowed |

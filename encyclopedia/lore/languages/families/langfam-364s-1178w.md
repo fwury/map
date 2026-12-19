@@ -564,3 +564,20 @@ For trapping, 27.3 built names from old roots: *ñiwə awuṭə* "ghost-deer", t
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 27.4 | 890,000 | 52°S 118°W | boreal forest about 800 m up; grain farming | The most conservative: it keeps all six places of articulation (only \**ḷ* merged with *l*, as in all southern branches), the long vowels, and the full avoidance register with its in-law pronouns. |
+
+### Loans and influence on other families
+
+Most of this family's old land was taken by others, and its words and habits survive in their languages, often through speakers who shifted.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-009s-1129w|Family 2]], Proto-2.2 | snow, winter, oak, fir, pig, deer | \**pulaṛ*, \**ṭulpa*, \**kaṛuṇ*, \**ṭiwa*, \**ṉuku*, \**kawuṭa* | \**pulaṛ-wo*, \**ṭulpa-wo*, \**kaṛuṇ-ka*, \**ṭiwa-ka*, \**nuku-ka*, \**kawuṭa-ka* | About 3,000 years ago, from speakers who shifted to 2.2; retroflexes kept |
+| [[langfam-390s-1450w|Family 5]], Proto-5 | birch, fir | \**palyi*, \**ṭiwa* | \**palji*, \**tiwa* | Before 3,550 years ago; the stops kept |
+| [[langfam-390s-1450w|Family 5]], 5.1 (eastern sub-branches) | pig, deer, bear, snow | \**ṉuku*, \**kawuṭa*, \**muṛu*, \**pulaṛ* | *nucu*, *cawuta*, *muru*, *pular* | About 2,000 years ago, after 5.1's own sound changes |
+| [[langfam-390s-1450w|Family 5]], 5.1.2 and 5.1.3 | object particle | object ending \**-ña* (likeliest source) | (form not given there) | Used before objects whose first consonant lost its soft grade |
+| [[langfam-604s-0704w|Family 29]], Proto-29.1 | grain, field | \**ciṛpa*, \**ṭaaṉa* (27.2 *cirpa*, *taaṉa*) | *tsirpa*, *tana* | About 1,800 years ago; palatal *c* heard as *ts* |
+
+Features:
+- **In 2.2:** no fricatives, stress on the first syllable, retroflex consonants, verb–subject–object order, and a dual "we two" on the model of the three numbers.
+- **In 5.1.2 and 5.1.3:** shifting speakers, who had no fricatives, turned *v dh gh* into stops.
+- **In 29.1:** verb-first order for verbs of motion in stories.

@@ -304,7 +304,7 @@ The vocabulary is that of herders and grain farmers on the edge of the steppe, w
 
 **Loans.**
 - **From Family 8:** \**sumal* (millet), with its tones lost.
-- **From the Talkhē:** \**halnum*, "a Talkhē lifetime", about three hundred years, used for any very long age; and some words for cut stone.
+- **From the Talkhē:** \**halnum* (from Family 39 \**halnūma*; 39.2 *halnūma*), "a Talkhē lifetime", about three hundred years, used for any very long age; and some words for cut stone.
 - **From the Nukhkhē:** \**ćurp* (bronze) and a few smithing words.
 - **From the Senahip:** no words at all, since they have no voices. The coupling frame was made from the family's own words to deal with them.
 

@@ -460,7 +460,7 @@ Branch 1.1 is the family's giant, with three speakers in every four. It is the b
 - \**ʔaš-pas* "monsoon wind" ("wind-water");
 - \**halpa rudò* "crocodile" ("the river god's dog");
 - \**túl-pél* "slit drum" ("ear-timber");
-- from the island seafarers (Family 34): \**lóme* "sea" and \**káwe* "net".
+- from the forebears of the island seafarers (Family 34): \**lóme* "sea" and \**káwe* "net".
 
 The crop words travelled on. Branch 7.4 of [[langfam-428n-0576e|Family 7]] borrowed them from eastern 1.1 as *lumbi* "yam", *pomba* "oil palm" and *ndanga* "rainy season". There 1.1's low-toned voiced stops became prenasalized stops. Family 7's branch 7.5 also gained tones, high from ejectives and low from voiced stops, in the same area and in the same way as 1.1's.
 
