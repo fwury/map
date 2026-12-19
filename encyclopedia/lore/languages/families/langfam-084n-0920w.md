@@ -61,3 +61,258 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 71 (Nukhkhē 6) (1.2 million), Family 209 (south Bēsadō highland isolate) (4,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known only by reconstruction. The family is old and its 22 branches are scattered across almost 60° of latitude, so the daughters differ widely. Scholars rebuild the proto-language mainly from the branches that stayed in the rainforest near the homeland, which kept the three tones and the full set of demonstratives. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,950 years ago, around 8°N 92°W |
+| Homeland | tropical rainforest and dry forest of the lowlands, about 300 m up; early farming of grain, yams and gourds in forest clearings |
+| Typology | isolating; subject–object–verb; serial verbs; nominative–accusative; three tones |
+| Signature | demonstratives by sense: "this one I see", "that one I hear", "that one I smell" |
+| Neighbours then | the [[haneinkhe]] of the night forests to the southwest ([[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]]), the old Nukhkhē families of the hills, among them [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]], and [[hunkhe]] herders to the east |
+
+### Sounds
+
+**Consonants.** About 22. Beside the ordinary stops there are two **implosives**, *ɓ* and *ɗ*, made by drawing air inwards while the voice sounds, and two **labial-velars**, *kp* and *gb*, made with the lips and the back of the tongue closed at the same moment. Both are single sounds, not clusters.
+
+| | Labial | Alveolar | Palatal | Velar | Labial-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | | \**k* | \**kp* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | \**g* | \**gb* | |
+| Implosive | \**ɓ* | \**ɗ* | | | | |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | | |
+| Fricative | \**f*, \**v* | \**s* | | | | \**h* |
+| Liquid | | \**l* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+**Vowels.** Seven: *i e ɨ a ə o u*. *ɨ* is a high central vowel (between *i* and *u*) and *ə* a mid central one, as in the first syllable of English *about*.
+
+**Tone.** Every syllable carries one of three level tones, written with a superscript digit after it: ³ high, ² mid, ¹ low. Tone alone separates many words:
+- \**ŋa¹* "know", \**ŋa³* "bite";
+- \**wo¹* "that (seen, far)", \**wo³* "pass, go beyond";
+- \**fu¹* "that (smelled)", \**fu³* "smell".
+
+**Syllables.** Every syllable is a consonant plus a vowel (CV); there are no clusters and no final consonants. Roots have one or two syllables, and most longer words are compounds.
+
+**Sound-words.** The language had a large class of vivid sound-words (ideophones), which keep one tone throughout and are often doubled or tripled: \**gbu³gbu³* (the thud of heavy rain), \**si¹si¹si¹* (a hiss, a snake in the leaves), \**ɗe³ɗe³* (a flash of light through the canopy). Several ordinary words come from them: \**gbu³* "rain", \**si³si³* "the small moon", the one that flickers.
+
+### Nouns
+
+Nouns do not change their form. There is no case, gender or obligatory number. A plural can be shown with \**ɗa²* (many) after the noun: \**ɗo²ku¹ ɗa²* "people".
+
+Inside the noun phrase, the possessor and the describing word come first and the demonstrative comes last: \**ye³ŋo¹ gba¹ʔa³ ni³*, "this house of the woman" (woman house this-seen). Postpositions follow the noun: \**ɓa¹* (at, in), \**lo²* (from).
+
+### The demonstratives
+
+The signature of the family is a set of demonstratives that say **which sense** tells the speaker where the thing is. In the forest most things are heard or smelled long before they are seen, and the grammar follows the hunter's and the gardener's ear.
+
+| Form | Meaning | Example |
+|---|---|---|
+| \**ni³* | this, near, seen | \**te¹ŋe² ni³*, this tree (here, in view) |
+| \**wo¹* | that, far, seen | \**ŋo²lo² wo¹*, that village (over there, in view) |
+| \**gbe²* | that, heard but not seen | \**kpa³yo¹ gbe²*, that leopard (I hear it moving) |
+| \**fu¹* | that, smelled but not seen | \**ha³sə¹ fu¹*, that fire (I smell its smoke) |
+| \**ʔa²* | that, known: already named, or remembered, but not sensed now | \**ŋo²lo² ʔa²*, the village we spoke of |
+
+Two of them come from verbs of sensing with a change of tone: \**gbe²* from \**gbe¹* "hear", and \**fu¹* from \**fu³* "smell". Scholars think the smell demonstrative was the last to join the set, and that contact with the Hunkhē, who live by smell, made it common.
+
+The heard demonstrative shows distance by stretching its vowel, as the sound-words do: \**gbe²e²e²* is "that, heard far off". The same forms serve as words for places ("here-seen", "there-heard") and as third-person pronouns (see *Pronouns*). Spirits of the forest, which are believed to be heard and never seen, take \**gbe²* by nature: the common word for a spirit, \**gbe²su¹*, is "the heard being".
+
+### Verbs
+
+Verbs do not change their form either. Time and aspect are shown by particles at the end of the clause:
+
+| Particle | Meaning |
+|---|---|
+| none | a general truth or habit |
+| \**ʔo²* | ongoing |
+| \**tə¹* | done, completed |
+| \**ka³* | will, about to, intends to |
+| \**mu¹* | not (after the aspect particle) |
+
+**Serial verbs.** Most events are told with a chain of verbs that share one subject and one set of particles. Each verb may take its own object, which stands before it. Serial verbs are rare in verb-final languages, but they are attested on Earth, and here they do the work that prepositions, instrument cases and comparison do elsewhere:
+
+| Chain | What it does | Example |
+|---|---|---|
+| take … V | instrument | \**ke³ɗe¹ ko¹ ŋa²mo¹ se³*, knife take meat cut: "cut meat with a knife" |
+| carry … give | recipient | \**ɓə¹lo² kpa² ñə²ñə² ve²*, grain carry mother give: "bring grain to mother" |
+| carry come, carry go | direction | \**yo¹ɓu² kpa² ɓa³*, water carry come: "bring water" |
+| pass … V | comparison | \**ko³wa¹ wo³ kpa²*, sibling pass carry: "carry more than one's sibling" |
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ŋə¹* | \**ŋə¹ ɗa²* |
+| 2nd | \**ho³* | \**ho³ ɗa²* |
+| 3rd | \**e²*, or a demonstrative: \**ni³*, \**wo¹*, \**gbe²*, \**fu¹*, \**ʔa²* | \**e² ɗa²* |
+| Logophoric | \**sɨ³* | \**sɨ³ ɗa²* |
+
+The **logophoric** pronoun \**sɨ³* is used only inside reported speech or thought, and only for the person whose words or thoughts are reported. It removes the ambiguity of English "she said she would go": with \**sɨ³* the one who goes is the one who spoke; with \**e²* it is somebody else.
+
+A third person in view can be called by the seen demonstratives, one out of view by \**gbe²* or \**fu¹*. Speakers choose among them for politeness as much as for sense (see *Speech and use*).
+
+### Numbers
+
+The numbers are decimal, but the decimal base is built from fives. Ten is "two fives" (\**wu²ɗu¹*, fused from \**wu²lo¹ ɗu¹*, "hand two"):
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**kpe³* | 2 \**ɗu¹* | 3 \**fə³* | 4 \**gbo¹yi²* | 5 \**wu²lo¹* "hand" |
+| 6 \**wu²lo¹ kpe³* | 7 \**wu²lo¹ ɗu¹* | 8 \**wu²lo¹ fə³* | 9 \**wu²lo¹ gbo¹yi²* | 10 \**wu²ɗu¹* "two fives" |
+
+Tens are counted in "two-fives": twenty is \**wu²ɗu¹ ɗu¹*, thirty \**wu²ɗu¹ fə³*. A hundred is \**kpo³ʔo¹*, "granary", the measure of a full grain store.
+
+### Word order
+
+Subject, object, verb, then the particles. In a serial chain each object stands before its own verb. Possessors and describing words come before the noun, demonstratives after it, postpositions after the noun phrase. Reported speech comes before the verb \**kpo²* (say), like any other object.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ye³ŋo¹ ke³ɗe¹ ko¹ ŋa²mo¹ se³ tə¹.* | woman knife take meat cut PFV | The woman cut the meat with a knife. |
+| \**Kpa³yo¹ gbe² ve¹le³ wo³ ʔo².* | leopard DEM.HEARD path pass IPFV | A leopard (I can hear it) is crossing the path. |
+| \**Ha³sə¹ fu¹ vi³lo¹ ɓa¹ ʔi² ʔo².* | fire DEM.SMELLED forest in be IPFV | There is a fire in the forest (I can smell it). |
+| \**Ye³ŋo¹ sɨ³ ŋo²lo² lɨ³ ka³ kpo² tə¹.* | woman LOG village go FUT say PFV | The woman said that she (herself) would go to the village. |
+| \**Ye³ŋo¹ e² ŋo²lo² lɨ³ ka³ kpo² tə¹.* | woman 3SG village go FUT say PFV | The woman said that he or she (someone else) would go to the village. |
+| \**Si¹ŋe¹ gbe² ŋa³ mu¹.* | snake DEM.HEARD bite NEG | "The snake you hear does not bite." (a proverb: beware the quiet one) |
+
+### Speech and use
+
+- **Proverbs instead of plain words.** Refusals, warnings and complaints were made through proverbs. A speaker opens with \**gbo³ʔo¹ ɗa² kpo²* ("the old ones say") and leaves the listener to apply the saying. To say "your son-in-law is lazy" outright was an insult; to say "the yam does not dig itself" in his hearing was wisdom. Explaining a proverb to an older person was rude, since it implied they could not understand it.
+- **Speaking through a go-between.** Requests for marriage, debts and quarrels went through a go-between, who repeats the words with the logophoric pronoun: "your neighbour says that he (\**sɨ³*) wants his field back". The pronoun keeps the claim with the person who made it, so the go-between cannot be blamed for it. A go-between who switches to \**e²* is adding words of their own, and listeners notice.
+- **Politeness by sense.** Calling a person present by the seen demonstrative (\**ni³*, "this one I'm looking at") is blunt, like pointing. Elders, in-laws and guests are called by the heard demonstrative, \**gbe²*, even when they stand in plain view: "the one whose voice I hear". The smelled demonstrative used of a person is an insult.
+- **Greeting.** A person heard on a forest path before being seen is greeted with \**Ho³ gbe¹ ʔo²!*, "I hear you!" The answer is the speaker's own name, so the two can tell each other from spirits, which do not give names.
+- **The dead.** The dead are named once more at the burial and afterwards referred to as \**ʔa²*, "the known one", never by the demonstratives of sense. To say "I heard him" of a dead man is to claim he walks as a ghost.
+
+### Vocabulary
+
+The vocabulary is that of forest farmers who cleared plots in rainforest and dry forest. It has words for the wet and dry seasons, yams, gourds, palms, leopards and frogs, and none for snow, frost or the sea. The southern branches built their cold-country words later, from native roots.
+
+Nouns and verbs are cited in the same way, as bare roots with their tones.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ɗo²ku¹* | person | |
+| \**ŋu³ɓe¹* | man | |
+| \**ye³ŋo¹* | woman | |
+| \**ɓi³ɗe¹* | child; nephew, niece | Any child of one's own generation |
+| \**gu¹ʔu²* | father; father's or mother's brother | Any man of the parents' generation |
+| \**ñə²ñə²* | mother; father's or mother's sister | Any woman of the parents' generation |
+| \**ko³wa¹* | sibling; cousin | Any person of one's own generation in the kin |
+| \**gbo³ʔo¹* | grandparent; the old ones | Any person of the grandparents' generation |
+| \**lu¹ve²* | spouse | |
+| \**fa¹ŋi³* | stranger, guest | |
+| \**se³ɗi¹* | healer | |
+| \**kpo¹lu²* | head | |
+| \**ɗe³fi¹* | eye | From \**ɗe³* (see) |
+| \**gbə¹lə¹* | ear | |
+| \**hu²fo¹* | nose | |
+| \**wa³ɗa¹* | mouth | |
+| \**wu²lo¹* | hand; five | |
+| \**ta¹kpe²* | foot | |
+| \**ʔo¹ŋu¹* | belly; the seat of feeling | "My belly is hot", I am angry |
+| \**ke¹gu²* | bone | |
+| \**ɗə³mi¹* | blood | |
+| \**ha¹ɓa²* | skin | |
+| \**yo¹ɓu²* | water | |
+| \**gbu³* | rain | From the sound-word \**gbu³gbu³* |
+| \**so²ŋo¹* | river | |
+| \**vi³lo¹* | forest | |
+| \**te¹ŋe²* | tree | |
+| \**fi³ɗa¹* | leaf | |
+| \**ŋu¹lu¹* | vine, liana | |
+| \**ɗe²ɓe¹* | palm | |
+| \**kpa¹ʔu³* | stone | |
+| \**ɗi¹ga²* | earth, soil | |
+| \**ha³sə¹* | fire | |
+| \**fu¹ʔə²* | smoke | "The smelled thing" |
+| \**yə³wə³* | sun | |
+| \**gbe¹le³* | the great moon; a month | |
+| \**si³si³* | the small moon | "The flicker", from its 12-day cycle |
+| \**ŋe³ɗe³* | star | |
+| \**wə²la¹* | sky | |
+| \**ho¹vu²* | cloud | |
+| \**hu³wu¹* | wind | |
+| \**ʔe³yə²* | day | |
+| \**kpu¹ʔa¹* | night | From \**kpu¹* (dark) |
+| \**ŋu²ɓə¹* | year | |
+| \**ʔa¹lə²* | time, season | \**gbu³ ʔa¹lə²*, the wet season ("rain time"); \**ha³sə¹ ʔa¹lə²*, the dry season ("fire time", when plots are burned) |
+| \**gu³da¹* | field, cleared plot | From \**gu¹* (dig) |
+| \**ɓə¹lo²* | grain | |
+| \**ŋə³bi¹* | yam | |
+| \**ʔo²fi¹* | bean | |
+| \**gbo¹ŋa¹* | gourd | |
+| \**ki³yi¹* | seed | |
+| \**ʔu³ku¹* | digging stick | |
+| \**ɗu¹ŋu¹* | mortar | From \**ɗu²* (pound) |
+| \**kpo³ʔo¹* | granary; a hundred | |
+| \**se²ŋe¹* | grain beer | |
+| \**lo³gu¹* | pot | |
+| \**gba¹ʔa³* | house | |
+| \**ŋo²lo²* | village | |
+| \**ve¹le³* | path | |
+| \**ke³ɗe¹* | knife | |
+| \**ŋa²mo¹* | meat | |
+| \**hə¹ɗi²* | dog | |
+| \**kə³ka¹* | fowl | |
+| \**si¹ŋe¹* | snake | |
+| \**gbi³ʔi¹* | monkey | |
+| \**kpa³yo¹* | leopard | |
+| \**ʔo¹kpo¹* | frog | From its call |
+| \**fe¹fe³* | bird | |
+| \**nu³ɓo¹* | fish | |
+| \**ɗi³ɗi³* | bee; honey | |
+| \**se¹ʔe¹* | ant | |
+| \**gbe²su¹* | spirit of the forest | "The heard being" |
+| \**ɗa²mo¹* | ghost | |
+| \**ʔu³wa³* | god | |
+| \**fe³lo¹* | luck | From \**fe³* (light) |
+| \**kpu¹fe²* | blight, a curse on a field | From \**kpu¹* (dark) |
+| \**kpu¹* | dark, black | The four colours: dark, light, red, and green-blue |
+| \**fe³* | light, white | |
+| \**ɗa³ŋa¹* | red, yellow | Blood, ripe fruit, fire |
+| \**yu²yu²* | green, blue | Leaves, the sky, unripe fruit |
+| \**ʔi²* | be | |
+| \**lɨ³* | go | |
+| \**ɓa³* | come | |
+| \**ɗe³* | see | |
+| \**gbe¹* | hear | Source of \**gbe²* (that, heard) |
+| \**fu³* | smell | Source of \**fu¹* (that, smelled) |
+| \**ŋa¹* | know | |
+| \**ŋa³* | bite | |
+| \**kpo²* | say | Also introduces reported speech |
+| \**ɗɨ¹* | eat | |
+| \**mə³* | drink | |
+| \**ko¹* | take | First verb of the instrument chain |
+| \**ve²* | give | |
+| \**kpa²* | carry | |
+| \**wo³* | pass, go beyond | Verb of the comparison chain |
+| \**se³* | cut | |
+| \**ga³* | make | |
+| \**tu¹* | plant | |
+| \**gu¹* | dig | |
+| \**kpi³* | harvest | |
+| \**ha¹* | cook | |
+| \**ɗu²* | pound grain | |
+| \**gbo³* | hit | |
+| \**ŋo¹* | sleep | |
+| \**yi³* | live | |
+| \**ʔu¹* | die | |
+| \**lə²* | sing | |
+
+**Kinship.** The kin terms sort people by generation and sex only. A father and his brothers, and the mother's brothers, are all \**gu¹ʔu²*; siblings and all cousins are \**ko³wa¹*; one's own children and one's siblings' children are all \**ɓi³ɗe¹*. Anthropologists call this a generational ("Hawaiian") system. Speakers who needed to be exact said "the \**gu¹ʔu²* who begot me".
+
+**Loans.** The proto-language had few loans that can be shown. \**ɗa²mo¹* (ghost) may come from the Hanëinkhē, who describe the dead in detail, and the smell demonstrative's spread is laid to the Hunkhē. Words for metal came later and separately into each branch.
+
+### In the daughters
+
+- **Branch 8.1** (about 47 million speakers, around 3°S 69°W, some 3,000 km southeast of the homeland, in dry forest and rainforest) moved the demonstratives of sense to the end of the clause, where they became **evidentials**, endings that show how the speaker knows: seen \**ni³* became "I witnessed it", heard \**gbe²* became "I heard it, or was told", and smelled \**fu¹* became "I infer it from traces". This branch borders the Hirkhē and Hunkhē families of the south Bēsadō area, which mark the source of knowledge heavily.
+- **Branch 8.2** (about 32 million, around 8°N 130°W, in very wet rainforest) lies at the foot of the Nukhkhē mountains of Family 19. It borrowed their mining words, breaking up the consonant clusters to fit its own syllables: Nukhkhē *krît* (metal) became *ki²ri³ti¹*. It kept all three tones and the full set of demonstratives.
+- **Branch 8.3** (about 5 million, around 51°S 73°W, in cold conifer forest) and the small far-southern branches (8.7, 8.16, 8.18, 8.20) merged the mid and low tones, leaving two. They made words for snow and ice from old roots: "white rain" (\**fe³ gbu³*) for snow, "stone water" for ice. In the open conifer forest the smelled demonstrative fell out of use except in hunters' speech.
+- **Branch 8.5** (about 710,000, around 19°N 118°W, in hot desert) lost the word for the wet season and split the seen-far demonstrative into two, "far, in view" and "far, at the edge of sight in the heat shimmer".
+- **The island branches** 8.13 and 8.17 (around 3°S 148°W, on coasts and karst pinnacles) lost the implosives, which became plain *b* and *d*.

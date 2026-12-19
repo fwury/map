@@ -39,3 +39,252 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (42 % of its borders), Family 61 (Watsipik) (31 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (15 % of its borders), [[langfam-146s-1321e|Family 23 (Hittup 1, main)]] (8 % of its borders), Family 84 (Dalkhē 2) (3 % of its borders), Family 154 (southeast Ēkudō highland relics) (1 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more, and like other families of that age it is known only thinly. Two things make it easier to rebuild than most: the [[dalkhe]] live for a century and a half, so their languages change more slowly per year than those of humans, and their whistled and sung forms preserve the tones of words that the spoken forms have worn down. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 26°S 126°E |
+| Homeland | high country around 2,500 m: cold, wet conifer forest, alpine meadows and the drifting sky-meadow isles; hunting and gathering, herding of long-haired animals, and hardy crops in the valleys |
+| Typology | agglutinative, suffixing; nominative–accusative; subject–verb–object; three level tones |
+| Signatures | spoken, sung and whistled forms of one language; duet grammar, borrowed from the Watsipik, in which the listener supplies the tense |
+| Neighbours then | the [[watsipik]] of the sky-meadow isles (Family 61); other Dalkhē, speakers of Family 84; human foragers of the high valleys, ancestors of Family 154; and, far below, the early farmers whose speech later became [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] |
+
+### Sounds
+
+The sound system is shaped to survive being whistled and sung. In a whistle, a speaker keeps only pitch and the way each syllable starts, so the proto-language puts as much of its meaning as it can into those two things.
+
+**Consonants.** Fourteen, in three kinds that sound clearly different when whistled:
+
+| Kind | In a whistle | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stops | a sharp break in the note | \**p* | \**t* | \**k* | |
+| Fricatives | a rough, breathy flutter | \**f* | \**s* | \**x* | \**h* |
+| Sonorants | a smooth slide into the note | \**m*, \**w* | \**n*, \**l*, \**r*, \**y* | \**ŋ* | |
+
+Within each kind, the front consonants (labial and alveolar) make the whistle slide up into the vowel and the velars make it slide down, so a practised listener can often tell *p* from *k* as well.
+
+**Vowels.** Four: *i, e, a, u*, each short or long (written double: *aa*). In the whistle, vowel quality is lost.
+
+**Tones.** Three level tones: high (*á*), mid (unmarked) and low (*à*). A long vowel can carry two tones, giving a rise (*aá*) or a fall (*áa*). The tones are the backbone of the whistled form: each tone is a pitch, and a whistled sentence is a melody of high, mid and low notes broken by stops, flutters and slides.
+
+**Syllables.** CV, CVV or CVN, where N is *m*, *n* or *ŋ*. Stress plays no part.
+
+**Whistle-proof words.** Because the whistle drops vowels, two words that differ only in a vowel would sound the same when whistled. Scholars have counted such pairs in the reconstructed vocabulary and found far fewer than chance would give: where vowels alone keep two common words apart, the words almost always differ in tone or length as well. The likeliest explanation is that over thousands of years, words that clashed in the whistle were dropped or reshaped.
+
+### The three forms
+
+The proto-language had three forms, which the daughters still keep:
+
+| Form | Range | What it keeps |
+|---|---|---|
+| **Spoken** | conversation | everything |
+| **Sung** | across a valley, a few hundred metres | tones set to fixed intervals; vowels long; most suffixes kept |
+| **Whistled** | from summit to summit or isle to isle, several kilometres | tones and consonant kinds only; case suffixes dropped; word order and duet answers carry the grammar |
+
+The sung form is not music in the ordinary sense. The melody is the tones of the words, raised to a carrying pitch. When the Dalkhē make music, they compose against those tones, and a song whose melody contradicts the words' tones is heard as nonsense.
+
+### Nouns
+
+Nouns take suffixes for number and for most cases. Subject and object are unmarked and shown by word order.
+
+| Suffix | Meaning | Example |
+|---|---|---|
+| \**-laa* | plural | \**muŋú-laa* herds |
+| \**-yu* | genitive (follows the possessed noun) | \**kàtu xálu-yu* the person's house |
+| \**-fe* | locative: at, on | \**wíílu-fe* on the isle |
+| \**-mu* | allative: to | \**taŋá-mu* to the mountain |
+| \**-tú* | ablative: from | \**ŋaawa-tú* from the valley |
+| \**-hì* | with, by means of | \**wènu-hì* by rope |
+
+In the whistled form, these suffixes are dropped and the meaning is left to the verb and the context: "cross isle" means "cross to the isle".
+
+### Verbs
+
+The verb follows the subject and precedes the object, and is built from suffixes:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Aspect | none (ongoing), \**-sí* (completed), \**-ŋà* (habitual) |
+| Subject | \**-fi* (I), \**-tu* (you and I), \**-we* (you), none (he, she, it); \**-m* added for "and others" |
+| Tense | \**-hù* (past), \**-hu* (present), \**-hú* (future) |
+
+**Tense by tone alone.** The three tenses are the same syllable, *hu*, on a low, mid or high tone. In a whistle, this makes tense a single note at the end of the verb: low for the past, mid for the present, high for the future.
+
+### Duet grammar
+
+The family's signature is a grammar of **duets**, borrowed from the [[watsipik]]. Watsipik sing in pairs, each partner finishing the other's phrases, and the Dalkhē of the sky-meadow isles, their neighbours and partners since before the proto-language, adopted the pattern into their own speech.
+
+**The open clause.** A speaker may stop a statement before the tense and hold the last note on a level pitch. This leaves the clause open. The listener then closes it by singing or saying the tense syllable alone:
+- **low** \**hù*: "it was so" (it happened);
+- **mid** \**hu*: "it is so" (it is happening);
+- **high** \**hú*: "it will be so" (it has not happened yet);
+- **rising** \**hàá*: "so you say" (the listener does not know).
+
+The listener's answer is part of the grammar of the speaker's sentence. It also does work that a plain tense cannot: the listener vouches for the statement, or corrects it. A speaker who says "the herds crossed to the isle" and leaves it open, and gets a high \**hú* in reply, has been told that the herds have not crossed yet.
+
+**When a clause may be left open.** Only when the listener could know the answer: news of shared work, of the weather, of the herds. A speaker's private news must be closed by the speaker. Leaving it open would be asking the listener to vouch for what they cannot know, which is either a joke or a trap.
+
+**Why it lasted.** Over long distances, the duet is also a receipt. A whistled message left open across a valley is answered with one note, which tells the caller both that the message arrived and what the listener knows of it.
+
+### Pronouns
+
+Persons are organized on the **minimal–augmented** pattern, which is rare on Earth. The smallest groups are "I", "you and I", "you" and "he or she"; each can then be augmented by adding others:
+
+| | Minimal | Augmented (+ others) |
+|---|---|---|
+| Speaker (I, not you) | \**fì* | \**fìmi* (we, not you) |
+| Speaker and listener | \**tuú* (you and I) | \**tuúmi* (you, I and others) |
+| Listener | \**wè* | \**wèmi* (you all) |
+| Others | \**la* | \**lami* (they) |
+
+"You and I" is a person of its own, not a plural: it is the pair of a duet. The verb's subject suffixes follow the same pattern.
+
+### Numbers
+
+The family counts in **tens**. The numbers one to ten differ in tone melody, length or consonant kind, so that each can be whistled without confusion:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**nì* | 2 \**lúu* | 3 \**saŋ* | 4 \**fée* | 5 \**hima* |
+| 6 \**kalú* | 7 \**tíya* | 8 \**wùŋà* | 9 \**seŋé* | 10 \**maa* |
+
+Tens are counted by placing the number after \**maa*: \**maa lúu* (20). A hundred is \**xúuli*.
+
+### Word order
+
+Subject, verb, object, then other phrases. Possessors follow the possessed noun, with \**-yu*; adjectives and relative clauses follow the noun. In the whistled form, word order is strict, since it is the only clue to who did what to whom.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Muŋú-laa seŋá-sí-hù wíílu-mu.* | herd.animal-PL cross-PFV-PST isle-ALL | The herds crossed to the isle. |
+| A: \**Muŋú-laa seŋá-sí wíílu-mu…* B: \**Hù.* | A: herd.animal-PL cross-PFV isle-ALL OPEN B: PST | A: The herds crossed to the isle… B: (They did.) |
+| A: \**Muŋú-laa seŋá-sí wíílu-mu…* B: \**Hú.* | A: herd.animal-PL cross-PFV isle-ALL OPEN B: FUT | A: The herds crossed to the isle… B: (They will: not yet.) |
+| \**Tuú tufá-tu-hú sàlíí-mu.* | 1+2 go-1+2-FUT bridge-ALL | You and I will go to the bridge. |
+| \**Fìmi lúuna-ŋà-fim-hu.* | 1AUG sing-HAB-1AUG-PRS | We (not you) sing. |
+| \**Xálu tilí-sí-hù kíyà.* | person see-PFV-PST eagle | The person saw an eagle. |
+
+### Speech and use
+
+- **Conversation as duet.** A good conversation is a duet, with each speaker leaving some clauses open for the other. Someone who closes every clause themselves is "singing alone": cold, or boastful. Elders leave clauses open for the young, to see whether they know the answer; to close an elder's clause wrongly is an embarrassment, but to refuse to close it is a rudeness.
+- **Call-and-response across valleys.** A long-range call begins with the caller's **whistle name**, a short tone melody that each person is given in childhood, then the listener's, then the message, left open. The listener answers with the tense note. An unanswered call is repeated three times; if no answer comes, the caller assumes misfortune and goes to look.
+- **Answering the Watsipik.** The Watsipik cannot speak the Dalkhē's languages, nor the Dalkhē sing the Watsipik's many-voiced songs, but the two meet in whistles and in the duet. A Watsipik phrase left open is answered by a Dalkhē with a tense note, and the reverse. The later guild of Dalkhē interpreters grew out of this.
+- **The unanswered line.** At a funeral, one clause about the dead is sung and left open, and no one closes it. It is the only time that leaving a clause unanswered is right.
+- **Marriage.** A marriage is made by a duet: each partner sings a line about their shared life, left open, and the other closes it with the future \**hú*.
+
+### Kin and colour
+
+**Kinship** is of the Eskimo type, the system of English: the immediate family has its own terms, and other relatives are grouped by how far away they are, with all cousins under one term.
+
+| Term | Covers |
+|---|---|
+| \**yìlu* | mother |
+| \**táfe* | father |
+| \**kéŋa* | brother |
+| \**lìise* | sister |
+| \**hùli* | aunt (either side) |
+| \**hàwu* | uncle (either side) |
+| \**tumèè* | cousin, of any kind |
+| \**wéwè* | grandparent |
+| \**kúni* | child |
+
+With lives of a century and a half and few children, Dalkhē households were small and long-lasting, and a separate, close vocabulary for the immediate family suited them.
+
+**Colours.** Five basic terms: \**ŋùmu* (black), \**fíi* (white), \**tàsà* (red; also "blood"), \**líwé* (yellow) and \**saaŋá* (blue and green together: sky, ice, meadow).
+
+### Vocabulary
+
+The vocabulary is that of high-country people above the clouds: snow, ice, fog, cliffs, larch and fir, eagles, long-haired herd animals and the drifting isles. It has no words for palms, the sea or tropical crops.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**xálu* | person | |
+| \**tèlu* | man | |
+| \**mìya* | woman | |
+| \**selèŋ* | spouse | |
+| \**kúfu* | head | |
+| \**tíli* | eye | Cf. \**tilí-* "see": a tone pair |
+| \**hàni* | ear | Also "hear" |
+| \**fámù* | mouth | |
+| \**xúuxu* | throat | The voice's seat |
+| \**múuli* | chest, lungs | |
+| \**hàa* | breath | |
+| \**líinà* | voice | \**líinàlíinà* "echo" |
+| \**pése* | hand | |
+| \**kèla* | foot | |
+| \**sùnu* | bone | |
+| \**tàsà* | blood; red | |
+| \**yúwi* | hair; wool | |
+| \**taŋá* | mountain, summit | |
+| \**xìpi* | cliff | |
+| \**ŋaawa* | valley | |
+| \**wíílu* | sky-meadow isle | Holy: the isles are living |
+| \**lúme* | meadow | |
+| \**muusú* | cloud | Also the sea of cloud below the summits |
+| \**hìxi* | fog | |
+| \**síima* | snow | |
+| \**kélí* | ice | |
+| \**fùuwa* | wind | |
+| \**tùntúŋ* | thunder | |
+| \**púusa* | rain | |
+| \**sìlu* | stream | |
+| \**ŋùla* | lake | |
+| \**kàta* | stone | |
+| \**xíini* | sun | |
+| \**luulá* | the great moon; a month | |
+| \**tisí* | the small moon | |
+| \**wiyíí* | star | |
+| \**hááta* | sky | |
+| \**tùfi* | conifer | |
+| \**fàxe* | larch | |
+| \**súxi* | grass | |
+| \**kíyà* | eagle | |
+| \**muŋú* | long-haired herd animal | |
+| \**xiilè* | milk | |
+| \**sàwu* | hardy grain | (?) |
+| \**pùlu* | tuber | |
+| \**támu* | field | |
+| \**kàtu* | stone house | |
+| \**wènu* | rope | |
+| \**sàlíí* | rope bridge | |
+| \**hùla* | fire | |
+| \**xixí* | smoke | |
+| \**ŋùmu* | black | |
+| \**fíi* | white | |
+| \**líwé* | yellow | |
+| \**saaŋá* | blue-green | |
+| \**yee-* | be | |
+| \**tufá-* | go | |
+| \**wìli-* | come | |
+| \**kàli-* | climb | |
+| \**pìí-* | leap | Between isles and ledges |
+| \**seŋá-* | cross over | |
+| \**tilí-* | see | |
+| \**wúú-* | call (far) | |
+| \**fíifi-* | whistle | |
+| \**lúuna-* | sing | |
+| \**taalí-* | answer; close a duet | |
+| \**meŋé-* | say | |
+| \**sùsi-* | know | |
+| \**kámà-* | eat | |
+| \**sipí-* | drink | |
+| \**náwè-* | give | |
+| \**xèŋe-* | take | |
+| \**pìŋa-* | die | |
+| \**ŋèe-* | sleep | |
+| \**yùla-* | live | |
+
+**Loans from the Watsipik.** The Watsipik cannot make the sounds of Khēhol languages, and the Dalkhē could borrow only whistled approximations of their song: \**tiílìtí* (a duet; any song in two parts), \**wíìwí* (a Watsipik; "singer"), and a few names of birds. The duet grammar itself is the deepest loan.
+
+### In the daughters
+
+- **Branch 47.1** (about 1.8 million speakers, around 29°S 131°E, in high conifer forest, many of them farmers) made the sung form its everyday speech for public life. Its open clauses spread to every question: one asks by leaving a statement open.
+- **Branch 47.2** (about 810,000, around 25°S 134°E, in one of the wettest and foggiest parts of the range, mostly foragers) uses the whistled form most, because fog hides the speaker but not the whistle. It reduced its vowels to three, which the whistle never needed.
+- **Branch 47.3** (about 450,000, around 25°S 128°E, in drier country with irrigated fields) borrowed from the steppe herders of [[langfam-406s-1216e|Family 4]] and lost the minimal–augmented pronouns for a plain singular and plural. Its whistled form became a set of herding calls.
+- **Branch 47.4** (about 320,000, around 20°S 136°E, in wet conifer forest) borrowed many farming words from [[langfam-366s-1352e|Family 12]], which makes up more of the family's border than any other.
+- **Branches 47.5 and 47.6** (about 8,000 speakers each, herders on alpine meadows above 3,200 m, near the homeland) are tiny and the most conservative. They keep all four duet answers and most of the Watsipik loans, and they still live beside the Watsipik.

@@ -40,3 +40,242 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 201 (northeast Ēkudō northern relics) (6,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is well reconstructed. It was spoken only about 3,100 years ago, and although its daughters now lie scattered across a huge sea, from the far south to the far north, they remain recognizably close. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 3,100 years ago, around 7°N 10°W |
+| Homeland | a tropical coast of rainforest and savanna, with islands offshore; gardens of tubers and fruit trees, fishing, and voyaging in outrigger canoes |
+| Typology | symmetrical voice; verb-initial; CV syllables; two register tones |
+| Signatures | tripling (a doubled word means "many", a tripled word "all"); directions by the swell |
+| Neighbours then | the central and coastal branches of [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]], from whom it took its tones and its drummed register; the [[hanekhe]] of the coast to the east |
+
+### Sounds
+
+**Consonants.** Twelve. Two are implosives, stops made by drawing the voice inward, written *ɓ* and *ɗ*. There are no voiced stops of the ordinary kind and no velar nasal.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* | |
+| Implosive | \**ɓ* | \**ɗ* | | |
+| Fricative | \**f* | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | | |
+| Approximant | \**w* | \**l* | | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Tones.** Every syllable has a high or a low tone. High is marked with an acute accent (*á*); low is unmarked. Tone distinguishes words: \**lóme* "sea" but \**lomé* "blue-green, sea-coloured"; \**kawe* "catch" but \**káwe* "net". It also carries grammar (see *Verbs*).
+
+The tones are not inherited. The family's ancestors took them from their neighbours, the central branches of Family 1, during a long period of bilingualism. Family 1's aspirated stops had become high tones there and its voiced stops low tones, and the seafarers' loans from Family 1 show the same match: Family 1 \**kʰaš* (grain) appears as \**kásu*, with a high tone where the aspirate stood.
+
+**Syllables.** Every syllable is a consonant and a vowel, or a bare vowel at the start of a word. There are no clusters and no closed syllables. Words are mostly two syllables long.
+
+### Nouns and markers
+
+Nouns do not change for case or number. Their role is shown by a small particle in front of them:
+
+| Marker | Marks |
+|---|---|
+| \**ɗo* | the **pivot**: the one participant the verb is "about" |
+| \**te* | any other core participant (the doer or the thing done to, when not the pivot) |
+| \**fa* | places, recipients and other obliques |
+
+### Verbs
+
+The family has **symmetrical voice**, the system best known on Earth from the Philippines. Any one of several participants can be made the pivot of the clause, and the verb carries an affix that says which role the pivot plays. No voice is basic, and none is a demoted "passive": a clause with the thing done to as pivot is as ordinary as one with the doer as pivot.
+
+| Voice | Affix | The pivot is |
+|---|---|---|
+| Actor | \**ɓa-* | the doer |
+| Patient | \**-li* | the thing done to |
+| Place | \**-ta* | the place where it happens |
+| Conveyance | \**hu-* | the thing moved, used or given |
+
+**Aspect by tone.** The voice affix also carries aspect, by its tone alone: high for a completed act, low for one that is going on or not yet done.
+- \**ɓá-kawe* "caught (actor in focus)"; \**ɓa-kawe* "is catching, will catch".
+- \**kawe-lí* "was caught (patient in focus)"; \**kawe-li* "is being caught".
+
+The pivot is usually definite: "the fish" rather than "a fish". So the choice of voice also says what the listener already knows about.
+
+**Tripling.** A whole word can be doubled or tripled, with its tones:
+- a doubled noun means "many": \**kawo* "fish", \**kawokawo* "many fish";
+- a tripled noun means "all, every one": \**kawokawokawo* "all the fish";
+- a doubled verb means "again and again": \**fesufesu* "paddle and paddle";
+- a tripled verb means "to the very end, completely": \**fesufesufesu* "paddle all the way".
+
+Some doubled words became ordinary nouns: \**hole* "tree", \**holehole* "forest"; \**wehá* "house", \**wehawehá* "village".
+
+### Pronouns
+
+The family distinguishes an **inclusive "we"** (you and I, with or without others) from an **exclusive "we"** (I and others, but not you):
+
+| | Singular | Plural | All |
+|---|---|---|---|
+| 1st exclusive | \**wí* | \**wíwí* | \**wíwíwí* |
+| 1st inclusive | | \**selí* | \**selíselíselí* |
+| 2nd | \**ɓu* | \**ɓuɓu* | \**ɓuɓuɓu* |
+| 3rd | \**ne* | \**nene* | \**nenene* |
+
+Apart from the inclusive \**selí*, the plurals are simply the singulars doubled, and "all of us, all of you, all of them" are the singulars tripled. Pronouns take the same markers as nouns: \**ɗo wí* "I (as pivot)".
+
+### Directions by the swell
+
+The family's directions are not left and right, nor sunrise and sunset, but the **swell**: the long ocean waves that roll steadily from one quarter of the sea. Canoe crews steer by its feel under the hull, by night and in fog, when stars and coast cannot be seen.
+
+| Proto-form | Direction |
+|---|---|
+| \**pisú* | upswell: the quarter the swell comes from |
+| \**muló* | downswell: the quarter it runs toward |
+| \**kéta* | across the swell, toward the sunrise side |
+| \**nawe* | across the swell, toward the sunset side |
+
+The same words are used on land, out of sight of the sea: a house has an upswell wall and a downswell wall, and a sleeper lies with the head upswell. In the homeland the great swell came from roughly the southwest. As the daughters spread, the words were kept but fixed to new seas (see *In the daughters*).
+
+### Numbers
+
+The family counts in **tens**. Five is "hand".
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**nú* | 2 \**ɗali* | 3 \**téso* | 4 \**hópi* | 5 \**ɓéke* ("hand") |
+| 6 \**sumo* | 7 \**hilé* | 8 \**ɗofú* | 9 \**niwá* | 10 \**púsa* |
+
+Tens are counted by placing the number before \**púsa*: \**ɗali púsa* (20). A hundred is \**ɓoló*. Because doubling means "many", a number word is never doubled: \**púsapúsa* would mean "tens and tens", not a hundred.
+
+### Word order
+
+The verb comes first, then the other participants, and the pivot last: verb, \**te*-phrase, \**fa*-phrase, \**ɗo*-phrase. Adjectives follow the noun, possessors follow the possessed, and relative clauses follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ɓá-kawe te kawo ɗo heta.* | AV.DONE-catch OTHER fish PIVOT man | The man caught fish. |
+| \**Kawe-lí te heta ɗo kawo.* | catch-PV.DONE OTHER man PIVOT fish | The man caught the fish. |
+| \**Kawe-tá te heta ɗo ɓosi.* | catch-LV.DONE OTHER man PIVOT reef | The reef is where the man caught fish. |
+| \**Kawe-lí te wíwí ɗo kawokawokawo.* | catch-PV.DONE OTHER 1EXCL.PL PIVOT fish×3 | We (not you) caught all the fish. |
+| \**Hú-lesó te ne fa pína ɗo kéfa.* | CV.DONE-give OTHER 3SG OBL child PIVOT hook | She gave the hook to the child. |
+| \**Ɓa-sema fa pisú ɗo selí.* | AV.NOT.YET-go OBL upswell PIVOT 1INCL | Let us go upswell. |
+
+### Speech and use
+
+- **The drummed register.** Speakers could carry speech on drums, a custom learned from Family 1's central branches, who had it in turn from the [[pumiin]]. A log drum with a high and a low lip plays the tones of a phrase, one beat per syllable. With only two tones and short words, many phrases drum alike, so every common word has a fixed **drum epithet** that makes it unmistakable: a canoe is drummed as "the hull that eats the swell", a death as "the one who went downswell". Each person also has a drum name. From shore, drums announced arrivals, deaths, storms and shoals of fish; on the water, crews beat the same phrases on the hulls to keep together in the dark.
+- **At sea, "we" is always inclusive.** Aboard a canoe everyone, even a stranger, is \**selí*. To say exclusive \**wíwí* on board is to split the crew, and it is taken as a threat or as a curse on the voyage.
+- **The swell is not named in bad weather.** When the sea is rising, \**ɗáwu* (swell) is replaced by "the old one", and storms are spoken of only as "the weather from upswell".
+- **The steerer speaks last.** On a canoe, the crew speaks first and the steerer, addressed only by title, gives the decision. In the drummed register, the steerer's phrases end with a roll.
+- **Hailing.** Canoes meeting at sea call "From which swell?", and the answer names a home island by its direction: "Upswell of the reef islands". To answer with a lie is to forfeit the guest's right to water and food.
+- **Tripling as an oath.** Oaths are tripled: \**selíselíselí* "all of us, every one". A promise said once is a plan; said three times, it binds.
+
+### Kin and colour
+
+**Kinship** is of the generational (Hawaiian) type: relatives are sorted only by generation and, above one's own, by sex. A father and all men of his generation are \**ɗema*; a mother and all women of hers are \**nóle*; siblings and cousins alike are \**sámo*; everyone of the children's generation is \**pína*. A canoe's crew, often several households, addressed each other with these terms.
+
+**Colours.** Four basic terms: \**ɗumu* (black, dark), \**páha* (white, light), \**hési* (red; also "blood") and \**lomé* (green and blue together, the colour of shallow sea and of leaves).
+
+### Vocabulary
+
+The vocabulary is that of tropical coastal gardeners and sea-voyagers. It has words for reefs, sails, outriggers, turtles and sharks, but none for snow or ice, which the far northern branch built for itself.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ɗúsa* | person | |
+| \**heta* | man | |
+| \**nísu* | woman | |
+| \**pína* | child; anyone of the children's generation | |
+| \**ɗema* | father; any man of the parents' generation | |
+| \**nóle* | mother; any woman of the parents' generation | |
+| \**sámo* | sibling or cousin | |
+| \**ɓúhe* | grandparent | |
+| \**wáfe* | spouse | |
+| \**ɗoká* | steerer; to steer | |
+| \**ɗuku* | head | |
+| \**mesá* | eye | |
+| \**tulí* | ear | |
+| \**hufo* | mouth | |
+| \**ɓéke* | hand; five | |
+| \**taló* | foot | |
+| \**ɗiwi* | bone | |
+| \**hési* | blood; red | |
+| \**ɗomu* | heart | |
+| \**sufa* | breath | |
+| \**wesi* | hair | |
+| \**kúla* | skin | |
+| \**pono* | belly | |
+| \**lóme* | sea | |
+| \**ɗáwu* | swell | |
+| \**sesé* | breaking wave | |
+| \**mewo* | tide | Ruled by the small moon |
+| \**níwe* | current | |
+| \**ɓosi* | reef | |
+| \**tasu* | beach | |
+| \**ɓuta* | island | |
+| \**hálo* | canoe | |
+| \**pufi* | outrigger | |
+| \**liwó* | sail; to sail | |
+| \**fesu* | paddle; to paddle | |
+| \**ɗalú* | rope | |
+| \**kawo* | fish | |
+| \**káwe* | net | |
+| \**kéfa* | fish-hook | |
+| \**ɗúɗu* | shark | |
+| \**ponú* | turtle | |
+| \**tíke* | shell | |
+| \**pólo* | log drum; to drum | |
+| \**síni* | star | |
+| \**ɗóle* | sun | |
+| \**nalé* | the great moon; a month | |
+| \**tutí* | the small moon | "The quick one", which drives the tides |
+| \**ɗáfa* | sky | |
+| \**ɓeso* | cloud | |
+| \**húsu* | rain | |
+| \**fetá* | wind | |
+| \**ɗóɗo* | thunder | |
+| \**hole* | tree | \**holehole* forest |
+| \**ɗási* | palm | |
+| \**lufe* | fruit | |
+| \**ɓamá* | tuber | |
+| \**pélu* | garden | |
+| \**wehá* | house | \**wehawehá* village |
+| \**loso* | fire | |
+| \**kíɓo* | stone | |
+| \**muná* | earth | |
+| \**ɗumu* | black, dark | |
+| \**páha* | white, light | |
+| \**lomé* | blue-green | |
+| \**sema* | go | |
+| \**nóho* | come | |
+| \**tile* | see | |
+| \**ɗuní* | hear | |
+| \**hámi* | know | |
+| \**ɓila* | say | |
+| \**kuhá* | eat | |
+| \**mína* | drink | |
+| \**lesó* | give | |
+| \**kapo* | take | |
+| \**kawe* | catch | |
+| \**tomá* | make | |
+| \**ɗele* | sleep | |
+| \**hefu* | live | |
+| \**nusá* | die | |
+| \**wisó* | sing | |
+| \**lúmo* | swim | |
+| \**seɓú* | plant | |
+| \**koɗa* | dig | |
+
+**Loans from Family 1.** The seafarers' loans from Family 1's central branches are mostly words for farm goods they traded for. They show the tone match described under *Sounds*, the change of *r* to *l* and of voiced stops to implosives:
+
+| Proto-form | Meaning | Family 1 |
+|---|---|---|
+| \**kásu* | grain | \**kʰaš* |
+| \**ɗolo* | clay pot | \**dolq* |
+| \**misa* | sheep | \**misa* |
+| \**taluka* | ox | \**taruka* |
+
+### In the daughters
+
+- **Branch 34.1** (about 5.8 million speakers) has two halves: one around 1°S 21°W, and one around 12°N 30°E on coasts next to Family 1's largest branch. Both merged the place and conveyance voices, leaving three. The eastern half borrowed so heavily from Family 1 that some of its languages gained a third, middle tone. The drummed register is strongest here, and its epithets have grown into a poetry of their own.
+- **Branch 34.2** (about 1.6 million, around 59°S 30°W, in warm, wet coastal forest) found the great swell running from a different quarter and re-anchored its direction words to it, so that "upswell" in 34.2 and "upswell" in 34.1 point different ways. It extended tripling to adjectives: \**páhapáhapáha* "utterly white".
+- **Branch 34.3** (about 300,000, around 81°N 77°E, farmers in cold conifer and boreal forest) is the far northern outlier. It lost its tones, which became a stress accent, and with them the drummed register, apart from a few fixed calls. It built words for the cold from old roots: snow is "rain-feathers", ice "stone-sea". Its direction words now serve as a compass on land, far from any swell. It surrounds a tiny relic, Family 201, from which it took words for sledges and the northern animals.

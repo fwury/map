@@ -47,3 +47,215 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-056n-0619w|Family 17 (Hunkhē 1, main)]] (33 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (23 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (18 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (11 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (7 % of its borders), [[langfam-096s-0866w|Family 35 (Nukhkhē 3)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known only by reconstruction, and the reconstruction is thin. The family is a survivor of the older mosaic, at least 9,000 years old, and its speakers are [[nukhkhe]], whose short generations make a language change quickly. The fourteen branches share only part of their grammar and a few hundred roots, many of them changed beyond easy recognition. Scholars agree on the outline of the verb and on the wearing-away aspect, which every branch keeps in some form. Many single forms are uncertain; the least certain are marked "(?)". Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 9,000 years ago or earlier, around 8°S 78°W |
+| Homeland | hills of tropical dry forest about 800 m high, with rainforest in the wetter valleys; foraging and early gardening |
+| Typology | polysynthetic, with noun incorporation; ergative–absolutive; verb-final |
+| Signature | a wearing-away aspect for things that crumble, fade or are forgotten slowly |
+| Neighbours then | [[langfam-096s-0866w|Family 35 (Nukhkhē 3)]] to the west, other Nukhkhē languages of the older mosaic that are now lost, and probably the forebears of the [[hunkhe]] to the east |
+
+### Sounds
+
+**Consonants.** About 22. The family has **ejectives**, written with an apostrophe (*t'*, *k'*): sounds made with a closed throat, so that the air is pushed out by raising the larynx, with a sharp pop. It also has two **lateral affricates**: *tl* is a *t* released along the sides of the tongue, as an *l*; *tl'* is its ejective partner. *lh* is a voiceless *l*, made with breath, as in Welsh *ll*. All of these are single sounds.
+
+| | Labial | Alveolar, palatal | Lateral | Velar | Rounded velar | Glottal |
+|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | | \**k* | \**kʷ* | \**ʔ* |
+| Ejective stop | | \**t'* | | \**k'* | \**kʷ'* | |
+| Affricate | | \**ts* | \**tl* | | | |
+| Ejective affricate | | \**ts'* | \**tl'* | | | |
+| Fricative | | \**s* | \**lh* | \**x* | \**xʷ* | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid | | | \**l* | | | |
+| Glide | \**w* | \**y* | | | | |
+
+**Vowels.** Four: *i e a o*. There is no *u*; the rounded velars carry most of the rounding.
+
+**Stress and syllables.** Syllables are CV or CVC, with no clusters inside a syllable. Stress falls on the next-to-last syllable of the word, so it moves as prefixes and suffixes are added. Words are long: a verb with its prefixes and an incorporated noun often has six or seven syllables.
+
+### Nouns
+
+Nouns have only two case forms: the bare absolutive, and the ergative in \**-k'e*, which marks the subject of a transitive verb (one who does something to something). The intransitive subject and the object stand bare. A possessed noun takes the prefix \**ʔi-* (his, her, its) after its possessor: \**hiyo ʔi-t'ape*, "mother her-shelter", "mother's shelter". There is no plural; the number words, or \**hoholo* (many), are used when it matters.
+
+Nouns are not often used on their own. Most objects, and many instruments and places, are built into the verb (see *Incorporation*).
+
+### Verbs
+
+The verb is the heart of the clause and often the whole of it. It is built from up to seven slots:
+
+| Slot | Forms |
+|---|---|
+| 1. Ergative person | \**k'o-* (I), \**lhe-* (you), none (he, she, it), \**k'oy-* (we), \**lhey-* (you all), \**we-* (they) |
+| 2. Absolutive person | \**tsi-* (me), \**pe-* (you), none (him, her, it), \**tsiw-* (us), \**pew-* (you all), \**ʔa-* (them) |
+| 3. Incorporated noun | any noun root |
+| 4. Verb root | |
+| 5. Derivation | causative \**-sa*, applicative \**-wi* (for, on behalf of) |
+| 6. Aspect | none (ongoing), \**-ki* (done), \**-tl'ay* (wearing away) |
+| 7. Mood | none (statement), \**-he* (a polite question or request) |
+
+So \**k'o-pe-xʷen-ki* is "I knew you", and \**lhe-tsi-t'an* "you hear me".
+
+**Incorporation.** A noun can be put inside the verb, between the person prefixes and the root. The incorporated noun is no longer a particular thing but a kind of thing, and the verb becomes intransitive: its subject moves from the ergative to the absolutive. Compare:
+- \**K'olo k'o-yesa-ki*, "I made the pot" (a particular pot; I am the ergative);
+- \**Tsi-k'olo-yesa-ki*, "I did pot-making, I made pots" (no particular pot; I am now the absolutive).
+
+With \**wase* (give), the incorporated thing makes room for the receiver, who becomes the absolutive: \**lhe-tsi-tosa-wase*, "you food-give me".
+
+### The wearing-away aspect
+
+The signature of the family is a third aspect beside "ongoing" and "done". The suffix \**-tl'ay* marks an event that ends slowly and without a clear moment: a pot crumbling, a path growing over, a colour fading, a name being forgotten. It comes from the noun \**tl'aya* (grit, fine dust), so it first meant "go to dust".
+
+| Root | Done (\**-ki*) | Wearing away (\**-tl'ay*) |
+|---|---|---|
+| \**tlix* (break) | \**tlix-ki*, it broke | \**tlix-tl'ay*, it is crumbling |
+| \**hosa* (lie, be there) | \**hosa-ki*, it lay there (and was taken) | \**hosa-tl'ay*, it is wearing away where it lies |
+| \**xʷen* (know, remember) | \**xʷen-ki*, (I) knew it | \**xʷen-tl'ay*, (I) am forgetting it |
+| \**t'elh* (be pale) | \**t'elh-ki*, it went pale | \**t'elh-tl'ay*, it is fading |
+
+The two suffixes can be stacked: \**-tl'ay-ki* is "has worn away completely, gone without anyone seeing it go".
+
+The aspect suits the land the speakers lived in. On the thin ground of Nukhkhē country, daub walls, wooden posts, cloth and even soft stone wore out within a lifetime, termites ate what rot did not, and the dead left no ghosts, only fading memories. Thaumaturgists see in it the thin substrate, on which forms hold poorly; the speakers saw only that nothing lasts.
+
+### Pronouns
+
+The person prefixes do the work of pronouns. Free pronouns exist only for emphasis: \**k'oʔo* (I), \**lheʔe* (you), \**hoʔo* (he, she, it).
+
+### Numbers
+
+The family has number words only for one, two and three. Everything above that is "many":
+
+| 1 | 2 | 3 | many |
+|---|---|---|---|
+| \**wik* | \**k'ese* | \**lhopa* | \**hoholo* |
+
+Larger amounts are counted with **tally words**: \**tsex* (a notch), \**tl'ok* (a knot) and \**tox* (a pebble). A speaker cuts notches or ties knots and names them one by one, "notch, notch, notch, notch", or holds up the tally stick and says \**tsex-hoholo*, "this many notches". Exact counting belonged to the object, not to the words.
+
+### Word order
+
+The verb comes last. Free nouns, when they are used at all, come before it, usually the ergative first. The possessor comes before the possessed noun. Many sentences are a single verb.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**K'olo tlix-ki.* | pot break-DONE | The pot broke. |
+| \**K'olo tlix-tl'ay.* | pot break-WEAR | The pot is crumbling. |
+| \**Selo-k'e k'olo tlix-ki.* | sibling-ERG pot break-DONE | The brother (or sister) broke the pot. |
+| \**Tsi-k'olo-yesa-ki.* | 1SG.ABS-pot-make-DONE | I made pots. |
+| \**Lhase tsiw-tsele-xʷen-tl'ay.* | grandparent 1PL.ABS-name-know-WEAR | We are slowly forgetting grandmother's name. |
+| \**Lhe-tsi-tosa-wase-he?* | 2SG.ERG-1SG.ABS-food-give-POLITE | Would you give me some food? |
+
+### Speech and use
+
+- **Speaking of loss.** The done aspect is for pots and sticks. Used of a person, a friendship, a home or a memory, it is brutal, as if the thing had been snapped off. From the day of a death the dead person "is wearing away" (\**holi-tl'ay*). For about a year their name is still said; then the kin say that they "have worn away" (\**holi-tl'ay-ki*), and the name is free to be given to a child.
+- **Politeness by incorporation.** A free noun points at a particular thing. "I want your knife" with a free noun is a demand. With the noun incorporated, "I knife-want", it is modest and vague, and the owner may offer any knife or none. Requests, offers, and mentions of another person's kin, body or goods were incorporated. Free nouns for someone else's things belonged to quarrels.
+- **Telling against the wear.** Since nothing the speakers made would last, their knowledge lived in stories. Tellers close with a fixed line, "so that it does not wear away", and listeners repeat the last sentence back. A story that no one can repeat is said to have "worn away".
+- **Debts by tally.** Debts were kept on notched sticks, since there were no words for large numbers. The creditor kept the stick. Breaking it, with the done aspect, \**tsexa tlix-ki*, ended the debt.
+
+### Vocabulary
+
+The vocabulary is that of foragers and early gardeners in hill forest. It has words for termites, daub, tubers, the dry season and the rains, and none for snow or the sea. Many forms are uncertain, and the list is shorter than for younger families.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tlehi* | person | |
+| \**kʷ'atlo* | man | |
+| \**tsewa* | woman | |
+| \**kʷ'eya* | father; father's brother; father's sister's son | See *Kinship* |
+| \**taʔo* | father's sister; father's sister's daughter | |
+| \**hiyo* | mother; mother's sister | |
+| \**watla* | mother's brother | |
+| \**selo* | sibling; mother's sister's child; father's brother's child | |
+| \**tsoxi* | child; a man's mother's brother's child | |
+| \**lhase* | grandparent | |
+| \**nehi* | spouse | |
+| \**tsele* | name | |
+| \**tl'oma* | head | |
+| \**xoti* | eye | \**xot*, see |
+| \**t'ana* | ear | \**t'an*, hear |
+| \**lepa* | mouth | \**lep*, say |
+| \**pilo* | hand | |
+| \**kʷito* | foot | |
+| \**tsaki* | bone | |
+| \**lhemo* | blood | |
+| \**hewe* | breath | |
+| \**paxa* | skin | |
+| \**meʔa* | water | \**meʔ*, drink |
+| \**tlotlo* | rain; the wet season | |
+| \**xola* | the dry season | |
+| \**setla* | river | |
+| \**pexo* | hill | |
+| \**tl'eka* | stone | |
+| \**tl'aya* | grit, fine dust | Source of the wearing-away aspect |
+| \**poʔe* | clay | |
+| \**tsapo* | daub wall | |
+| \**kʷex* | wood | |
+| \**wala* | tree | |
+| \**t'ilo* | forest | |
+| \**lhapi* | leaf | |
+| \**tsoma* | fire | \**tsom*, burn |
+| \**hiʔi* | ash | |
+| \**naxo* | sun | |
+| \**t'oyo* | the great moon; a month | |
+| \**lhitsi* | the small moon (?) | |
+| \**ts'ili* | star | |
+| \**yemo* | sky | |
+| \**helo* | day | |
+| \**ts'ota* | night | |
+| \**ts'ets'e* | termite | |
+| \**tl'opo* | tuber | |
+| \**ʔini* | seed | |
+| \**kopa* | gourd | |
+| \**lhaʔe* | fruit | |
+| \**k'ama* | honey | |
+| \**tsatlo* | deer | |
+| \**wiwi* | bird | |
+| \**selhe* | snake | |
+| \**ʔatsi* | dog (?) | |
+| \**k'olo* | pot | |
+| \**t'eke* | stone blade | \**t'ek*, cut |
+| \**ʔotl'o* | path | |
+| \**t'ape* | shelter, house | |
+| \**tsexa* | tally stick | \**tsex*, a notch |
+| \**tl'ok* | knot | |
+| \**tox* | pebble | |
+| \**tosa* | food | \**tos*, eat |
+| \**letla* | story | \**letl*, tell |
+| \**kʷ'ala* | ochre; red | |
+| \**mox* | dark | Also green and blue |
+| \**t'elh* | light, pale | Also yellow; as a verb, "be pale" |
+| \**hosa* | lie, be there | |
+| \**yo* | go | |
+| \**ʔala* | come | |
+| \**xʷen* | know, remember | With \**-tl'ay*, forget |
+| \**wase* | give | |
+| \**kʷ'ip* | take | |
+| \**yesa* | make | |
+| \**tlix* | break | |
+| \**kʷ'ox* | dig | |
+| \**lhok* | carry | |
+| \**holi* | die | |
+| \**tsaw* | live | |
+| \**nem* | sleep | |
+| \**wiya* | sing | |
+| \**wik*, \**k'ese*, \**lhopa* | one, two, three | |
+| \**hoholo* | many | Doubled form |
+
+**Kinship.** The terms follow the mother's line. A father's sister's son is called "father" and her daughter is called by the father's sister's own term, whatever their age, because they belong to the father's mother's line, and a man calls his mother's brother's children his "children". Anthropologists call this a "Crow" system. It suggests that land and shelter passed from mother to daughter.
+
+**Colours.** Three: dark (\**mox*), light (\**t'elh*) and red (\**kʷ'ala*, from the word for ochre).
+
+**Loans.** No loans can be shown with confidence at this depth.
+
+### In the daughters
+
+- **Branch 26.1** (about 5.9 million speakers, around 6°S 79°W, in the homeland hills) keeps incorporation, the ergative and the wearing-away aspect, which it has extended to illness and old age.
+- **Branch 26.2** (about 2 million, around 8°N 89°W, far to the north beside Family 8) lost much of its incorporation under contact with the isolating languages of Family 8, and its nouns now stand free. The wearing-away suffix became a remote past: "long ago" is "worn away".
+- **Branches 26.3–26.6** (together about 3 million, around 0–9°N and 69–78°W) turned the lateral affricates into *k* and *k'*, a change also known on Earth, and lost the voiceless *lh*.
+- **Branches 26.7–26.9** (together about 700,000, around 28–32°N, in temperate forest) are the only ones with snow. They called it "rain that wears away", from \**tlotlo* and \**-tl'ay*.

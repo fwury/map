@@ -42,3 +42,235 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (42 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (26 % of its borders), [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]] (12 % of its borders), [[langfam-022n-1267w|Family 19 (Nukhkhē 1, main)]] (11 % of its borders), [[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]] (6 % of its borders), Family 74 (Hanëinkhē 3) (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known only by reconstruction, and thinly. The family is a survivor of the older mosaic, at least 9,000 years old, spoken by [[nukhkhe]] of the wet lowlands. Its nine branches agree on the shape of words, the tones and most of the classifiers, and on a small but striking borrowing from the [[haneinkhe]]: a way of saying "I feel it in the stone". Many single roots are uncertain, and these are marked "(?)". Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 9,000 years ago or earlier, around 3°N 116°W |
+| Homeland | very wet lowland forest, about 700 m up, with over 4,000 mm of rain a year, swamps and floods; foraging, fishing and garden plots |
+| Typology | isolating; subject–verb–object; numeral classifiers by shape; five level tones |
+| Signature | a "felt in the stone" evidential, borrowed from the Hanëinkhē, used for omens and hunches |
+| Neighbours then | the Hanëinkhē of the caves and night forests: the forebears of [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]] and [[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]], and Family 74 (Hanëinkhē 3); and other Nukhkhē languages now lost |
+
+### Sounds
+
+**Consonants.** About 20. Stops come in three series: plain, aspirated (with a puff of breath, written *ph th kh*) and voiced. *c* is like English *ch*, *ny* like Spanish *ñ*, *ng* the sound in *sing*, which may begin a word.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**c* | \**k* | \**ʔ* |
+| Aspirated stop | \**ph* | \**th* | | \**kh* | |
+| Voiced stop | \**b* | \**d* | | | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | \**ng* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five: *i e a o u*, and the two-vowel glides *ia* and *ua*.
+
+**Tone.** Five level tones, marked with accents. Five-level systems are very rare, but they are attested on Earth.
+
+| Tone | Written | Example |
+|---|---|---|
+| Extra-high | double acute: *a̋*, *ő* | \**lőm* (felt in the stone) |
+| High | acute: *á* | \**pháng* (five, hand) |
+| Mid | unmarked: *a* | \**lat* (long thing; rope) |
+| Low | grave: *à* | \**bùm* (round thing; fruit) |
+| Extra-low | double grave: *ȁ*, *ȍ* | \**thȁ* (stone) |
+
+**Syllables.** Every root is one syllable: (C)V(C), where the final consonant may only be *m*, *n*, *ng* or *ʔ*. Longer words are compounds of roots, each keeping its tone.
+
+### Nouns and classifiers
+
+Nouns never change. A noun that is counted, or pointed at, needs a **classifier**: a word that sorts it by its shape. The classifiers are ordinary nouns used in a second job:
+
+| Classifier | As a noun | Shape | What it counts |
+|---|---|---|---|
+| \**dőn* | post | upright | people, trees, posts, standing stones |
+| \**lat* | rope, vine | long and thin | snakes, eels, fish, rivers, paths, spears |
+| \**pha̋* | leaf | flat | leaves, mats, hides, fields |
+| \**bùm* | fruit | round | fruit, stones, heads, eggs, the sun and moons |
+| \**sȍ* | seed | small grains | seeds, insects, stars, raindrops |
+| \**khùng* | pot | hollow | pots, houses, boats, caves, baskets |
+
+Masses (water, mud, smoke) take no classifier and are counted by the pot or the handful.
+
+The noun phrase runs: noun, number, classifier, demonstrative. \**Thȁ khai bùm* is "two stones" (stone two round); \**kőm tȍm dőn ní* "these three trees". The demonstratives are \**ní* (this) and \**ʔó* (that).
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ʔȁm* | \**ʔȁm pàng* |
+| 2nd | \**thi̋* | \**thi̋ pàng* |
+| 3rd | a **classifier**: \**dőn*, \**lat*, \**pha̋*, \**bùm*, \**sȍ*, \**khùng* | the classifier with \**pàng* |
+
+There is no general word for "he", "she" or "it". A third person is named by the shape of what is meant: \**dőn* ("the upright one") is a person or a tree, \**lat* a snake or a river, \**bùm* a fruit, a stone, or a small child. Choosing an unexpected classifier for a person is a joke or an insult (see *Speech and use*).
+
+### Verbs
+
+Verbs never change. A few particles do the work of tense and negation: \**sȁ* (will) and \**mȁ* (not) before the verb, \**lȅ* (done, already) at the end of the clause. Verbs follow one another freely: \**thán thȍ* (carry come), "bring".
+
+### Evidentials
+
+At the very end of a statement the speaker may put a particle that says how they know it:
+
+| Particle | Meaning | Origin |
+|---|---|---|
+| none | seen, or simply true | |
+| \**wȅ* | I was told, people say | From \**wȅ* (say) |
+| \**lőm* | felt in the stone: I sense it, it is an omen | A Hanëinkhē loan |
+
+\**Lőm* is the signature of the family. The Hanëinkhē sense the world around them directly, through what the academies call the substrate, and their languages mark that kind of knowledge. The Nukhkhē of this family cannot sense it. They took the word from Hanëinkhē neighbours, probably from the ancestor of a Family 28 verb for reading the ground, and used it for what they did feel: hunches, forebodings, and omens read from birds, floods and the way stones lie. A speaker who says it presses a hand to the ground or to a stone carried for the purpose.
+
+### Numbers
+
+The family counts in **fives**, by the hand:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**nó* | 2 \**khai* | 3 \**tȍm* | 4 \**ruʔ* | 5 \**pháng* "hand" |
+| 6 \**pháng nó* | 10 \**khai pháng* | 15 \**tȍm pháng* | 20 \**ruʔ pháng* | 25 \**rőng* |
+
+Fifty is \**khai rőng* (two twenty-fives), and 125, five twenty-fives, is \**wàm*.
+
+### Word order
+
+Subject, verb, object. The noun comes first in its phrase, followed by the number, the classifier and the demonstrative. Evidential particles end the sentence.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Bàn thán thȁ khai bùm.* | man carry stone two CL.ROUND | The man is carrying two stones. |
+| \**Sím kȁn pȅ tȍm lat lȅ.* | woman eat fish three CL.LONG done | The woman has eaten three fish. |
+| \**Lat pȉ lȅ.* | CL.LONG go done | It (the snake) has gone. |
+| \**Mȕn sȁ thȍ lőm.* | rain will come STONE | Rain is coming; I feel it in the stone. |
+| \**Thȁng sȁ thȍ wȅ.* | flood will come HEARSAY | A flood is coming, they say. |
+| \**Thȁ kőng.* | stone keep | "Let the stone keep it." (the answer to an omen) |
+
+### Speech and use
+
+- **Taking on an omen.** A statement with \**lőm* is a pledge. If the omen comes true, the speaker gains standing; if it fails, they lose face, and people say "the stone did not know them". Someone who uses \**lőm* too often is a braggart, and children (under about ten, before they are grown) do not use it at all.
+- **The answer.** An omen is not argued with. The listener answers \**Thȁ kőng*, "let the stone keep it", which means "noted". To disagree, one must set one's own \**lőm* against it, and the two speakers then wait to see whose stone was right.
+- **Forbidden omens.** No one says \**lőm* about the death, illness or children of a person who is present. Such a foreboding is told quietly to a third person, who decides whether to pass it on, and who then passes it on with \**wȅ*, "it is said", so that no one owns it.
+- **Classifiers as tact and insult.** A person is \**dőn*, "the upright one". A small child may be called \**bùm*, "the round one", fondly. An adult called \**bùm* or \**khùng* ("the hollow one") is being mocked, and calling a person \**lat*, "the long thin one", the shape of snakes and eels, was an old insult for a sly person.
+- **Hanëinkhē listeners.** Hanëinkhē who learned the language found its use of their word funny, since they knew the speakers felt nothing in the ground at all. The Nukhkhē, in turn, thought the Hanëinkhē used it far too often.
+
+### Vocabulary
+
+The vocabulary is that of foragers, fishers and gardeners in a very wet lowland forest, rich in words for rain, floods, mud, leeches and fish. It has no words for snow, cold or mountains.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kȁʔ* | person | |
+| \**bàn* | man | |
+| \**sím* | woman | |
+| \**cén* | child | |
+| \**thàm* | father; father's brother | See *Kinship* |
+| \**nyȅ* | mother; mother's sister | |
+| \**kői* | father's sister | |
+| \**lùng* | mother's brother | |
+| \**dȁ* | sibling; father's brother's or mother's sister's child | |
+| \**mang* | father's sister's or mother's brother's child | |
+| \**phȕ* | grandparent | |
+| \**rìa* | spouse | |
+| \**nóng* | head | |
+| \**tȁ* | eye | |
+| \**ngúʔ* | ear; hear | |
+| \**mőʔ* | mouth | |
+| \**pháng* | hand; five | |
+| \**càng* | foot | |
+| \**kȍng* | bone | |
+| \**lȁm* | blood | |
+| \**ʔȍ* | water | |
+| \**mȕn* | rain; the wet season | |
+| \**thȁng* | flood | |
+| \**khàu* | river | |
+| \**lȁu* | swamp | |
+| \**tȍʔ* | mud | |
+| \**thȁ* | stone | |
+| \**rȕ* | ground | |
+| \**pàu* | forest | |
+| \**kőm* | tree | |
+| \**dőn* | post | Classifier for upright things |
+| \**lat* | rope, vine | Classifier for long things |
+| \**pha̋* | leaf | Classifier for flat things |
+| \**bùm* | fruit | Classifier for round things |
+| \**sȍ* | seed | Classifier for small grains |
+| \**khùng* | pot | Classifier for hollow things |
+| \**ʔán* | palm | |
+| \**khȍ* | tuber | |
+| \**bàu* | gourd | |
+| \**phi̋* | fire | |
+| \**khȕ* | smoke | |
+| \**ráng* | sun | |
+| \**ngȁi* | the great moon; a month | |
+| \**ngȁi sȍ* | the small moon, "seed moon" | |
+| \**ríʔ* | star | |
+| \**ʔőn* | sky | |
+| \**mȍm* | cloud | |
+| \**hűng* | wind | |
+| \**lán* | day | |
+| \**tȕm* | night | |
+| \**kháu* | year | |
+| \**pȅ* | fish | |
+| \**ʔéng* | frog | |
+| \**lù* | snake | |
+| \**tűʔ* | bird | |
+| \**wőn* | dog (?) | |
+| \**kȁm* | turtle | |
+| \**thȉn* | leech | |
+| \**ʔi̋* | mosquito | |
+| \**rȅn* | house | |
+| \**mȁng* | dugout boat | |
+| \**khém* | knife | |
+| \**wàng* | path | |
+| \**ngȍ* | omen | |
+| \**phőʔ* | luck | |
+| \**ʔȕm* | black | The six colours |
+| \**phőn* | white | |
+| \**dàng* | red | |
+| \**líʔ* | yellow | |
+| \**nàu* | green | |
+| \**thȅng* | blue | |
+| \**ʔȁ* | be | |
+| \**pȉ* | go | |
+| \**thȍ* | come | |
+| \**mȅn* | see | |
+| \**rȉʔ* | know | |
+| \**wȅ* | say | Source of the hearsay particle |
+| \**sȕ* | touch | |
+| \**kȁn* | eat | |
+| \**ʔúm* | drink | |
+| \**hȁʔ* | give | |
+| \**bȉ* | take | |
+| \**thán* | carry | |
+| \**rȁng* | make | |
+| \**cȍ* | cut | |
+| \**pȍng* | plant | |
+| \**khú* | dig | |
+| \**kőng* | keep | |
+| \**nȕ* | sleep | |
+| \**mȍʔ* | die | |
+| \**sőn* | live | |
+| \**rȍʔ* | fall | |
+| \**nó*, \**khai*, \**tȍm*, \**ruʔ*, \**pháng* | one to five | |
+| \**rőng* | twenty-five | |
+
+**Kinship.** The father's brother is a "father" and the mother's sister a "mother", and their children are "siblings". The father's sister and the mother's brother have their own terms, and their children are cousins, \**mang*, the people one might marry. Anthropologists call this an "Iroquois" system.
+
+**Colours.** Six: black, white, red, yellow, green and blue. Blue is kept apart from green as the colour of deep river water and of the sky after rain.
+
+**Loans.** \**Lőm*, from the Hanëinkhē (see *Evidentials*). Its source form cannot yet be fixed until the Hanëinkhē families are reconstructed.
+
+### In the daughters
+
+- **Branch 36.1** (about 3.5 million speakers, around 3°N 108°W, in the wettest forest, beside the Hanëinkhē) keeps all five tones and has turned \**lőm* into a full omen mood, used with a set of verbs for reading signs.
+- **Branch 36.2** (about 990,000, around 6°S 115°W, in rainforest) merged the extra-low tone with the low, leaving four.
+- **Branches 36.3 and 36.4** (together about 600,000, around 1–2°N 96–99°W, near Family 40) were long bilingual with Hanëinkhē. They use \**lőm* most sparingly of all, as if aware of what the word meant to its first owners.
+- **The northern branches** 36.6–36.9 (together about 140,000, around 16–23°N, in desert, steppe and scrub) lost the words for floods and leeches and cut the classifiers to three: long, round, and all others.
+- Family 19's branch 19.3, a neighbour on the west, took classifiers by shape from this family.
