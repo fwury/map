@@ -51,3 +51,278 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (56 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (40 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (4 % of its borders), Family 71 (Nukhkhē 6) (0 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is only 4,300 years old, but its speakers are [[nukhkhe]], who reach adulthood at about ten and rarely live past fifty. A Nukhkhē generation is about half as long as a human one, and the language changed about twice as fast: 18 branches grew in a time that gives human families five or six. The daughters are therefore further apart than their age suggests. Scholars rebuild the proto-language mainly from branch 19.1 in the homeland mountains and from the old mining words kept in all branches. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 4,300 years ago, around 2°N 127°W |
+| Homeland | very wet mountains about 1,400 m high, with temperate rainforest above and dry forest in the valleys; foraging, small garden plots, mining and stoneworking |
+| Typology | root-and-tune: a pitch melody pressed onto the root marks the part of speech; ergative–absolutive; subject–object–verb |
+| Signature | directions by the rock: "toward the hard rock" and "toward the soft rock" instead of left and right |
+| Neighbours then | [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] in the lowlands, the forebears of [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] to the east, and other Nukhkhē: [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] and Family 71 (Nukhkhē 6) |
+
+### Sounds
+
+**Consonants.** About 24. Glottal stop is written *ʔ*, *kʷ* and *xʷ* are made with rounded lips, *q* is a *k* made further back, at the uvula, and *x* is the sound of Scottish *loch*.
+
+| | Labial | Alveolar | Post-alveolar | Velar | Rounded velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | | \**k* | \**kʷ* | \**q* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | \**g* | | | |
+| Affricate | | \**ts* | \**ch* | | | | |
+| Fricative | \**f* | \**s*, \**z* | \**sh* | \**x* | \**xʷ* | | \**h* |
+| Nasal | \**m* | \**n* | | | | | |
+| Liquid | | \**l*, \**r* | | | | | |
+| Glide | \**w* | | \**y* | | | | |
+
+**Vowels.** Only three: *a i u*. Vowels are few and consonants are many. Roots carry most of their meaning in their consonants, which cluster freely.
+
+**Syllables.** Clusters of up to three consonants may begin a syllable (\**tkr-*, \**str-*, \**psk-*, \**kʷl-*), and up to two may end it (\**-mp*, \**-nk*, \**-sk*, \**-xt*, \**-lx*). Two-syllable roots join clusters in the middle (\**-sp-*, \**-tsk-*). Most roots have a single vowel: \**tkrup*, \**psul*, \**kʷlunk*.
+
+**Tunes.** Every content word carries one of four melodies, which is laid over the whole root. The melody is a morpheme in its own right: it says what part of speech the word is. It is written with accents on the vowels:
+
+| Tune | Written (one vowel; two vowels) | Makes the root a… |
+|---|---|---|
+| Falling (high–low) | *â*; *á…à* | thing (noun) |
+| Rising (low–high) | *ǎ*; *à…á* | doing (verb) |
+| High | *á*; *á…á* | quality (adjective; also numbers) |
+| Low | *à*; *à…à* | place or way (directions, adverbs, pronouns) |
+
+Grammatical endings and small particles have no tune of their own and are written without accents.
+
+### Root and tune
+
+A root without a tune is not a word. Pressing a tune onto it makes one, and most roots are used with two, three or all four tunes:
+
+| Root | Thing (falling) | Doing (rising) | Quality (high) | Place or way (low) |
+|---|---|---|---|---|
+| \**krit* | \**krît* metal | \**krǐt* smelt, work metal | \**krít* hard and bright | \**krìt* along the metal vein |
+| \**tkar* | \**tkâr* hard rock | \**tkǎr* ring under the pick, resist | \**tkár* hard | \**tkàr* toward the hard rock |
+| \**psul* | \**psûl* soft rock | \**psǔl* crumble, give way | \**psúl* soft | \**psùl* toward the soft rock |
+| \**kʷlunk* | \**kʷlûnk* mine, tunnel | \**kʷlǔnk* tunnel, dig in | \**kʷlúnk* hollow | \**kʷlùnk* underground, inside the mountain |
+| \**lis* | \**lîs* daylight | \**lǐs* grow light | \**lís* white, pale | \**lìs* outward, toward daylight |
+| \**tramp* | \**trâmp* water channel | \**trǎmp* drain, lead water | \**trámp* running (of water) | \**tràmp* along the channel |
+
+This is unlike the root-and-pattern words of Earth's Semitic languages, where vowels are slotted between the consonants. Here the vowel belongs to the root and only the pitch changes.
+
+### Nouns
+
+Nouns are a root with the falling tune. They have no gender and no obligatory plural; a number or \**grúl* (many) can stand before them.
+
+The language is **ergative**: the subject of a transitive verb (the one who does something to something) takes an ending, while the subject of an intransitive verb and the object of a transitive verb stand bare. The bare form is called the absolutive. The ergative ending also marks the tool, so "the man struck the rock" and "he struck it with a pick" use the same ending:
+
+| Case | Ending | Example |
+|---|---|---|
+| Absolutive | none | \**drûk* the man (goes; is struck) |
+| Ergative and instrument | \**-ra* | \**drûk-ra* the man (strikes); \**drîk-ra* with a pick |
+| Genitive | \**-shi* | \**drûk-shi kûxt* the man's shelter |
+| Locative | \**-ta* | \**kʷlûnk-ta* in the mine |
+| Dative | \**-ku* | \**tâp-ku* to the child |
+
+### Directions by the rock
+
+The family has no words for left and right. Space is reckoned from the rock, in miners' terms:
+
+| Direction | Meaning |
+|---|---|
+| \**tkàr* | toward the hard rock: the side where the pick rings and the stone resists |
+| \**psùl* | toward the soft rock: the side where the stone crumbles and the work goes fast |
+| \**xʷàt* | inward, toward the working face (\**xʷât*) |
+| \**lìs* | outward, toward daylight |
+| \**qàm* | up, toward the summit (\**qâm*) |
+| \**dùp* | down, toward the bottom of the shaft (\**dûp*) |
+
+The rock directions are the low-tune forms of the words for hard rock and soft rock, so a speaker literally says "hard-rock-ward" and "soft-rock-ward". They work in the dark, where left and right mean nothing to a gang crawling in different directions, and they work outside too: every valley has a known hard side, the ridges of hard stone, and a soft side, the slopes of rotten stone and landslides. "Pass it to me on your hard-rock side" changes its meaning as the speaker turns, which outsiders find maddening.
+
+Later thaumaturgists noticed that the hard side usually lies toward denser substrate, where stone holds its shape. The miners knew only how the stone rang under the pick.
+
+### Verbs
+
+The verb comes last. It is a root with the rising tune, followed by endings for the absolutive person and then for aspect:
+
+| Slot | Forms |
+|---|---|
+| Absolutive person | \**-n* (me), \**-p* (you), none (him, her, it), \**-ns* (us), \**-ps* (you all), \**-s* (them) |
+| Aspect | none (ongoing or habitual), \**-k* (done) |
+
+Small particles stand before the verb: \**ʔu* (intends to, will) and \**ʔa* (not). So \**tsǎnk* is "I went" (go-me-done), \**tsǎpk* "you went", \**tsǎk* "it went", \**tsǎsk* "they went". The endings pile up into heavy clusters, which is normal for this family.
+
+### Pronouns
+
+Pronouns carry the low tune, like the other pointing words. Each has an absolutive and an ergative form, and the two are not built from each other:
+
+| | Absolutive | Ergative |
+|---|---|---|
+| I | \**nà* | \**tkìn* |
+| you | \**pù* | \**psù* |
+| he, she, it | \**wà* | \**xʷìk* |
+| we | \**nàs* | \**tkìs* |
+| you all | \**pùs* | \**psùs* |
+| they | \**wàs* | \**xʷìs* |
+
+### Numbers
+
+The family counts in **sixes**. Speakers count the five fingers and then the closed fist, \**gâr*, whose high-tune form is the number six. Numbers take the high tune:
+
+| | | | | | |
+|---|---|---|---|---|---|
+| 1 \**kít* | 2 \**trú* | 3 \**xáp* | 4 \**spúr* | 5 \**chím* | 6 \**gár* "fist" |
+
+Seven is "six one" (\**gár kít*), twelve "two sixes" (\**trú gár*), thirteen \**trú gár kít*. Thirty-six is \**klúts*, from \**klûts* (ore basket): a full basket was reckoned as six fists of six.
+
+### Word order
+
+Subject, object, verb. Possessors (in the genitive), qualities, numbers and directions come before the noun or verb they describe. Endings follow the noun; there are no separate postpositions.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Nà tkàr tsǎnk.* | 1SG.ABS hard.rock-ward go-1SG-DONE | I went toward the hard rock. |
+| \**Tkìn krît krǐtk.* | 1SG.ERG metal smelt-DONE | I smelted the metal. |
+| \**Drûk-ra drîk-ra psûl tkrǔp.* | man-ERG pick-ERG soft.rock strike | The man is striking the soft rock with a pick. |
+| \**Psûl psǔlk.* | soft.rock crumble-DONE | The soft rock crumbled. |
+| \**Nàs psùl ʔu kʷlǔnkns.* | 1PL.ABS soft.rock-ward will tunnel-1PL | We will tunnel toward the soft rock. |
+| \**Pílàk-ra nà tsǐkn.* | gang.boss-ERG 1SG.ABS watch-1SG | The gang boss is watching me. |
+
+### Speech and use
+
+- **Fast speech.** Ordinary speech is very fast. The vowels of particles and endings drop out, and listeners follow the tunes, which survive even when a vowel vanishes, riding on a neighbouring *r*, *l*, *m* or *n*. Slow, careful speech is how one talks to a small child or a foreigner; used to a grown Nukhkhē it is an insult.
+- **The guild cant.** Mining gangs spoke a cant in front of outsiders. Its main trick was to say words on the wrong tune (a noun on the rising tune, a verb on the falling one), which turns plain speech into nonsense for anyone not in the gang. It also used kennings: a rich seam was "a fat sister", metal "the sleeper". The cant may explain why the farmers of Family 2 took so few words from the miners, and only plain ones.
+- **Little politeness.** There are no honorifics and no special forms for elders, in a people where an elder may be forty. Requests are bare verbs: \**Kǎts!* "Take it!" Thanks are not said. The one who receives something repeats the verb with the done ending, \**kǎtsk* ("taken"), which acknowledges it. Praise is suspect, and a gang boss who praises a worker is assumed to want something.
+- **Warning calls.** The one fixed formula is the warning cry in the mine. A shout of \**psǔl!* ("it gives!") must be answered by every member of the gang with their own position, \**tkàr!* or \**psùl!*, so the boss can count them in the dark.
+- **Greeting.** Friends greet each other with \**Tkár psúl?*, "hard or soft?", meaning "how goes the work?" The answer is one of the two words.
+- **Names and the dead.** The Nukhkhē leave no ghosts, and the language has no word for one. The dead are named freely, and a dead person's name is often given to the next child born in the gang.
+
+### Vocabulary
+
+The vocabulary is that of foragers and miners in wet, misty mountains. It is rich in words for stone, ore, water and landslides, and has no inherited words for snow, the sea or large herds. Words for grain and fields came from farming neighbours.
+
+Nouns are cited with the falling tune, verbs with the rising tune, qualities and numbers with the high tune.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**xlâp* | person | |
+| \**drûk* | man | |
+| \**sîmp* | woman | |
+| \**tâp* | child | |
+| \**dâts* | father | |
+| \**shnâ* | mother | |
+| \**kʷâr* | uncle | Father's or mother's brother |
+| \**tsîl* | aunt | Father's or mother's sister |
+| \**grîp* | brother | |
+| \**zûx* | sister | |
+| \**slûp* | cousin | Any cousin, on either side |
+| \**xûrt* | grandparent | |
+| \**mrîs* | spouse | |
+| \**tâmsk* | work gang, crew | The basic social unit |
+| \**pílàk* | gang boss | "The one who reads the rock" |
+| \**qûl* | outsider; a tall one | Any of the larger peoples; from \**qúl* (tall) |
+| \**ptûr* | head | |
+| \**tsîk* | eye | \**tsǐk*, see, watch |
+| \**xʷâl* | ear | \**xʷǎl*, hear |
+| \**shpûr* | mouth | |
+| \**drâm* | hand | |
+| \**gâr* | fist | \**gár*, six |
+| \**spâk* | foot | |
+| \**grûm* | back | |
+| \**klâts* | bone | |
+| \**srâp* | blood | |
+| \**hûs* | breath | |
+| \**xlû* | water | \**xlǔ*, drink |
+| \**spât* | rain | \**grúl spât* ("big rain"), the wettest months |
+| \**pxûm* | mist, cloud | |
+| \**qrîl* | stream | |
+| \**drûsk* | landslide | \**drǔsk*, slide |
+| \**qâm* | summit, mountain | \**qàm*, up |
+| \**tsûp* | valley | |
+| \**ʔûrx* | cave | |
+| \**dûp* | pit, shaft bottom | \**dùp*, down |
+| \**xʷât* | working face | \**xʷàt*, inward |
+| \**tkâr* | hard rock | See above |
+| \**psûl* | soft rock | See above |
+| \**grâs* | stone, loose rock | |
+| \**mlûp* | clay | |
+| \**shîr* | sand, grit | |
+| \**krît* | metal | Source of Family 2 *kirítì* |
+| \**tsîps* | seam, ore vein | |
+| \**kʷrîk* | haematite, red ore | \**kʷrík*, red |
+| \**tsrûl* | malachite, green ore | \**tsrúl*, green |
+| \**mlîk* | galena, lead ore | \**mlík*, grey, lead-shine |
+| \**pshâr* | ochre; sulphur | \**pshár*, yellow |
+| \**xûrp* | charcoal | \**xúrp*, black |
+| \**lîs* | daylight | \**lís*, white |
+| \**ʔâxt* | fire | \**ʔǎxt*, burn |
+| \**pûsk* | smoke | |
+| \**xîlt* | forest | |
+| \**ʔîrk* | tree | |
+| \**frîsp* | tree fern | |
+| \**mûls* | moss | |
+| \**trîs* | sun | |
+| \**gûlk* | the great moon; a month | |
+| \**zîk* | the small moon | |
+| \**ptîs* | spark; star | \**ptǐs*, strike sparks |
+| \**ʔâlk* | night | |
+| \**trûx* | year | |
+| \**gdâ* | garden plot | Loan, see below |
+| \**blû* | grain | Loan, see below |
+| \**dûsk* | tuber | |
+| \**pûrk* | nut | |
+| \**mûrsk* | mushroom | |
+| \**tsâlx* | honey | |
+| \**tûrx* | grub (eaten) | |
+| \**zûkt* | rat | |
+| \**flâts* | bat | |
+| \**sxîl* | snake | |
+| \**grûkʷ* | frog | |
+| \**tsîlp* | bird | |
+| \**hîrk* | dog | |
+| \**drîk* | pick | |
+| \**pûts* | hammer | |
+| \**tsrîp* | wedge | |
+| \**klûts* | ore basket | \**klúts*, thirty-six |
+| \**shrûp* | rope | |
+| \**ʔîlk* | lamp | |
+| \**trâmp* | water channel | Source of Family 2 *tarámpa* |
+| \**kʷlûnk* | mine, tunnel | Source of Family 2 *kulúŋgu* |
+| \**pxûr* | spoil heap | |
+| \**kûxt* | shelter, house | |
+| \**hûlx* | bad air, "the choke" | Gas in a mine; it is not thought of as a spirit |
+| \**zîps* | luck; a good seam | |
+| \**ʔǐ* | be | |
+| \**tsǎ* | go | |
+| \**hǔ* | come | |
+| \**shkǐp* | know | |
+| \**bǎr* | say | |
+| \**zǎm* | eat | |
+| \**kǎts* | take | |
+| \**dǐx* | give | |
+| \**tkrǔp* | strike | |
+| \**kʷrǎsp* | break | |
+| \**frǎp* | make | |
+| \**klǔts* | carry | From \**klûts* (ore basket) |
+| \**pǐsk* | gather, forage | |
+| \**xǐps* | count | |
+| \**qǎm* | climb | |
+| \**shlǐm* | sleep | \**shlîm*, "the sleeper", metal in the cant |
+| \**xrǐp* | live | |
+| \**tǔlp* | die | |
+| \**qúl* | tall | |
+| \**grúl* | big; many | |
+
+**Kinship.** Parents are kept apart from their siblings, and the father's side is not told from the mother's side: there is one word for any uncle, one for any aunt, and one for any cousin. Anthropologists call this a lineal ("Eskimo") system. It suits a people who live in small work gangs, not in large clans.
+
+**Colours.** There are six, and five of them are the high-tune forms of nouns for ores and minerals: black (charcoal), white (daylight), red (haematite), yellow (ochre), green (malachite) and grey (galena). The sky is "grey" on most days in this rainy country, and in all branches it is "lead-coloured".
+
+**Loans.** A few farming words came from the lowland farmers of Family 8. The Nukhkhē dropped the vowels of syllables they did not stress and so made clusters of their own: Family 8 \**gu³da¹* (field) became \**gdâ* (garden plot), and \**ɓə¹lo²* (grain) became \**blû*. Borrowing ran the other way too: the farmers of Family 2 took \**krît*, \**trâmp* and \**kʷlûnk* and broke up their clusters with vowels, giving *kirítì*, *tarámpa* and *kulúŋgu*. The falling tune of the Nukhkhē nouns survives in Family 2 as a high tone followed by a low one.
+
+### In the daughters
+
+- **Branch 19.1** (about 29 million speakers, around the homeland at 2°N 127°W) keeps the four tunes and the rock directions, but in 4,300 years it has already split into four sub-branches. In most of them two-vowel roots lost one vowel, and the tune is crowded onto the vowel that remains.
+- **Branch 19.2** (about 2.7 million, around 6°N 141°W, in lowland rainforest and cloud forest) left the mines for forest foraging. Its speakers reinterpreted the rock directions: "toward the hard rock" now means "uphill, toward the ridges", and "toward the soft rock" means "downhill, toward the rivers".
+- **Branch 19.3** (about 1.4 million, around 1°N 117°W, in very wet forest) lies beside the Nukhkhē of Family 36, and took from them classifiers by shape, which it uses with numbers.
+- **The northern branches** (19.4, 19.7, 19.10 and 19.13, in savanna and dry forest) merged the high and rising tunes, so that qualities and verbs fell together. Adjectives there are now simply verbs.
+- **The desert branches** 19.16–19.18 (fewer than 31,000 speakers in all, around 15–17°N, in hot desert) are foragers. They kept the rock directions for the desert floor: "hard" is the gravel and rock pavement, "soft" the sand.

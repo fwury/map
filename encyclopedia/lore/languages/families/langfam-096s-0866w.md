@@ -38,3 +38,231 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (57 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (28 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (13 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known only by reconstruction, and thinly. The family is a survivor of the older mosaic, at least 9,000 years old, kept alive in the cold, wet mountains where farmers did not follow. Its five branches agree on the sound system, the case endings and the unusual word order, but share fewer roots than their small number would suggest, since their [[nukhkhe]] speakers live short lives and change their speech fast. Uncertain forms are marked "(?)". Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 9,000 years ago or earlier, around 10°S 87°W |
+| Homeland | cold mountain rainforest about 1,600 m high, in almost constant mist and rain; foraging, trapping and small gardens |
+| Typology | agglutinative and suffixing; ergative–absolutive; object–subject–verb |
+| Signatures | counting in twenties; demonstratives for absent things |
+| Neighbours then | [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] in the lower hills to the east, and other Nukhkhē languages of the older mosaic that are now lost |
+
+### Sounds
+
+**Consonants.** About 28. Besides the usual places, the family has a **retroflex** series, made with the tip of the tongue curled back, written with a dot below (*ṭ ḍ ṇ ṣ ḷ*), and a palatal series (*c j ñ*, as in *ch*, *j* and Spanish *ñ*). *q* is a *k* made at the uvula, and *kw*, *gw* are made with rounded lips.
+
+| | Labial | Dental | Retroflex | Palatal | Velar | Rounded velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**ṭ* | \**c* | \**k* | \**kw* | \**q* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | \**ḍ* | \**j* | \**g* | \**gw* | | |
+| Fricative | | \**s* | \**ṣ* | | \**x* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ṇ* | \**ñ* | \**ŋ* | | | |
+| Liquid | | \**l*, \**r* | \**ḷ* | | | | | |
+| Glide | \**w* | | | \**y* | | | | |
+
+**Length.** Both consonants and vowels can be short or long, and length alone separates words. A long consonant (a **geminate**) is written double (*ṇṇ*), a long vowel likewise (*aa*). There are five vowel qualities, *i e a o u*, so ten vowels in all.
+
+**Timing in morae.** The language counts time in **morae**, units of syllable weight. A short vowel is one mora, a long vowel two, and the first half of a geminate one more. Each mora takes about the same time, so a three-mora word is audibly longer than a two-mora one:
+- \**saṇa* (moss): two morae;
+- \**saṇṇa* (mist): three morae, with the long *ṇṇ*;
+- \**saaṇa* (echo): three morae, with the long *aa*.
+
+Every word has at least two morae. Syllables are CV or CVV, and a geminate closes the syllable before it. There are no other clusters. Words carry no stress; a statement ends with a slight fall.
+
+### Nouns
+
+Nouns take a plural suffix and then a case suffix. The language is **ergative**: the subject of a transitive verb takes the ergative ending, while the subject of an intransitive verb and the object of a transitive verb stand bare, in the absolutive.
+
+| Case | Ending | Example |
+|---|---|---|
+| Absolutive | none | \**maaḍe* deer |
+| Ergative | \**-ṇi* | \**ṭobbo-ṇi* the man (does something) |
+| Genitive | \**-ja* | \**ṭobbo-ja ḍuuyi* the man's shelter |
+| Dative | \**-kke* | \**yeeṣi-kke* to the woman |
+| Locative | \**-ḍu* | \**wakko-ḍu* in the forest |
+| Ablative | \**-mmo* | \**ḍoŋŋa-mmo* from the ridge |
+| Comitative | \**-laa* | \**ḷiiṇa-laa* with a sibling |
+
+The plural is \**-ttu*, before the case: \**maaḍe-ttu-ṇi* (the deer, plural, as agents).
+
+### Demonstratives for absent things
+
+The family has two demonstratives for things in view and three for things that are not there. Each says *why* the thing is absent:
+
+| Form | Meaning | Example |
+|---|---|---|
+| \**ii* | this, here, in view | \**ii tiiru*, this tree |
+| \**ʔoo* | that, there, in view | \**ʔoo ḍoŋŋa*, that ridge |
+| \**ḍaa* | that, gone: it was here and is no more | \**ḍaa ŋuuḷi*, last month; \**ḍaa ʔoṇṇe*, the late grandmother |
+| \**ḷuu* | that, beyond: it exists out of sight | \**ḷuu baaḷe*, my spouse, who is away; \**ḷuu ṇuura*, the valley over the ridge |
+| \**cee* | that, not yet: it is expected | \**cee ṭippa*, the coming rain; \**cee cuppi*, the child to be born |
+
+In mist so thick that the next tree is often hidden, much of what a person talks about is out of sight. The absent demonstratives also do the work of tense in the noun phrase: \**ḍaa ŋuuḷi* is "the moon that is gone", last month, and \**cee ŋuuḷi* "the moon to come", next month. The Nukhkhē leave no ghosts, so the dead take \**ḍaa*, like eaten food and burnt wood.
+
+### Verbs
+
+The verb comes last. It takes a tense suffix and then a suffix for the **absolutive** person: the intransitive subject, or the object of a transitive verb. The ergative is not marked on the verb.
+
+| Slot | Forms |
+|---|---|
+| Tense | none (present), \**-ri* (past), \**-ṣo* (future) |
+| Absolutive person | \**-ñi* (me), \**-wu* (you), \**-ṭa* (him, her, it), \**-ñoo* (us), \**-wuu* (you all), \**-ṭoo* (them) |
+
+Negation is \**mii* before the verb.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ñii* | \**ñoo* |
+| 2nd | \**wuu* | \**wuuro* |
+| 3rd | \**ṭaa*, or a demonstrative | \**ṭoo* |
+
+Pronouns take the case endings: \**ñii-ṇi* (I, ergative). The verb's person suffixes are worn-down forms of these pronouns (see *Word order*).
+
+### Numbers
+
+The family counts in **twenties**, the fingers and toes of one person, with five, a hand, as a smaller step:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**qee* | 2 \**ḍuṇu* | 3 \**ṣoppa* | 4 \**kwiila* | 5 \**maaga* "hand" |
+| 6 \**maaga qee* | 10 \**ḍuṇu maaga* "two hands" | 15 \**ṣoppa maaga* | 20 \**keḷḷo* "a whole person" | 400 \**ñoggu* |
+
+Numbers above twenty count twenties and add the rest with the comitative: 21 is \**keḷḷo qee-laa* ("twenty with one"), 40 is \**ḍuṇu keḷḷo* ("two twenties").
+
+### Word order
+
+The normal order is **object, subject, verb**, one of the rarest orders among Earth's languages. Possessors, numbers and demonstratives come before the noun.
+
+Scholars trace it to an older, ordinary subject–object–verb language through three stages:
+1. **Topic-fronting.** Speakers often moved the object to the front as a topic, with a pause and a pronoun in its old place: "The deer, the man killed it."
+2. **Loss of the pause.** The construction became so common that the pause disappeared, and the pronoun \**ṭaa* "it" fused with the verb as a suffix, \**-ṭa*. This is the origin of the verb's absolutive person suffixes, which explains why they agree with the object and not with the subject.
+3. **The fronting length.** In the proto-language a fronted object still lengthens its last vowel by one mora, the trace of the old pause: \**maaḍe* (deer) becomes \**maaḍee* at the head of a transitive clause. A word that already ends in a long vowel does not change.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Maaḍee ṭobbo-ṇi ḍaṭṭa-ri-ṭa.* | deer.FRONT man-ERG kill-PST-3SG | The man killed the deer. |
+| \**Ṭobbo ṭuu-ri-ṭa.* | man go-PST-3SG | The man went. |
+| \**Wuu ñii-ṇi meela-ri-wu.* | 2SG 1SG-ERG see-PST-2SG | I saw you. |
+| \**Ḷuu baaḷe ṇuura-ḍu ʔaa-ṭa.* | DEM.BEYOND spouse valley-LOC be-3SG | My spouse is (away) in the valley. |
+| \**Ḍaa ŋuuḷi-ḍu ṭippa ʔaa-ri-ṭa.* | DEM.GONE moon-LOC rain be-PST-3SG | Last month there was rain. |
+| \**Cee ṭippa ṇee-ṣo-ṭa.* | DEM.NOT.YET rain come-FUT-3SG | The coming rain will reach us. |
+
+### Speech and use
+
+- **Topic first, in talk as well.** The cycle that made the word order has begun again in conversation. A speaker names the topic alone, often with a demonstrative (\**ḷuu ṇuura…*, "the valley beyond…"), and waits. The listener repeats the topic word, and only then does the speaker go on. Going straight to the point without naming the topic is abrupt; interrupting before the topic has been echoed is rude.
+- **Absent, not gone.** Choosing between the absent demonstratives is a matter of tact. Asking after someone's spouse with \**ḍaa* instead of \**ḷuu* says that they are gone for good: dead, or left. Saying it by mistake calls for an apology, and saying it on purpose is the strongest way to tell a person their marriage is over.
+- **Echo-calls.** Across valleys in the mist, people talk by calling. A call is built in morae: a fixed count of long vowels and geminates, usually eight morae, so that it carries and its echo comes back whole. The caller waits for the echo to die before the answer comes; answering inside the echo is a sign of a stranger or a child. Each household has its own pattern of long and short morae, which works as its name across the valley. Calls for people out of sight use \**ḷuu*: \**ḷuu wuu!*, "you, beyond!"
+- **Greeting.** A visitor greets with the topic of the visit: \**ii ḍuuyi*, "this shelter". The host repeats it, which is the welcome.
+
+### Vocabulary
+
+The vocabulary is that of foragers and trappers in cold, misty forest, with many words for moss, mist, cane and ridges. It has a word for frost on the high crests, but none for snow, the sea or herds.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ṇaaku* | person | |
+| \**ṭobbo* | man | |
+| \**yeeṣi* | woman | |
+| \**cuppi* | child | |
+| \**gwaaḍi* | father; father's brother | See *Kinship* |
+| \**yoḷḷe* | mother; mother's sister; mother's brother's daughter | |
+| \**ŋaaru* | mother's brother; mother's brother's son | |
+| \**ṭekka* | father's sister | |
+| \**ḷiiṇa* | sibling; father's brother's or mother's sister's child | |
+| \**kuṇṇi* | sister's child; father's sister's child | |
+| \**ʔoṇṇe* | grandparent | |
+| \**baaḷe* | spouse | |
+| \**qoṭṭu* | head | |
+| \**meeli* | eye | \**meela*, see |
+| \**kuuja* | ear | \**kuuje*, hear |
+| \**ṣaba* | mouth | \**ṣabe*, say |
+| \**maaga* | hand; five | |
+| \**ḍiiku* | foot | |
+| \**ṭikki* | bone | |
+| \**ṇaara* | blood | |
+| \**huuyi* | breath | |
+| \**jaaḷu* | water | \**jaaḷe*, drink |
+| \**ṭippa* | rain | |
+| \**saṇṇa* | mist, cloud | |
+| \**saṇa* | moss | |
+| \**saaṇa* | echo | \**saaṇe*, call across a valley |
+| \**ḷaasu* | frost (?) | On the high crests only |
+| \**kwaṭṭi* | stream | |
+| \**ḍoŋŋa* | ridge | |
+| \**ṇuura* | valley | |
+| \**tuḷa* | stone | |
+| \**tuḷḷa* | cliff | |
+| \**guuḍa* | cave | |
+| \**wakko* | forest | |
+| \**tiiru* | tree | |
+| \**paṭṭa* | tree fern | |
+| \**ṣeggi* | cane | |
+| \**loppi* | leaf | |
+| \**jiiri* | fire | \**jiire*, burn |
+| \**kuṣṣu* | smoke | |
+| \**poṭṭo* | hearth | |
+| \**meṇṇo* | sun | |
+| \**ŋuuḷi* | the great moon; a month | |
+| \**ŋuḷi* | the small moon | Shorter by a mora than the great moon |
+| \**kiṇṇe* | star | |
+| \**raawa* | sky | |
+| \**ṭeeli* | day | |
+| \**qoqqo* | night | |
+| \**jooḍa* | year | |
+| \**qaṭṭi* | the cold season | \**qaṭṭa*, be cold |
+| \**maaḍe* | deer | \**maaḍa*, hunt |
+| \**gurru* | wild pig | |
+| \**ṣiiḷa* | bird | |
+| \**gwaaṇa* | frog | |
+| \**ḷoṣṣo* | snake | |
+| \**ruppa* | dog (?) | |
+| \**goḍḍi* | nut | |
+| \**pooṇa* | tuber | |
+| \**ciiṇi* | berry | |
+| \**ñaaga* | honey | |
+| \**ṭuuṭu* | mushroom | |
+| \**koḷa* | snare, net | |
+| \**ṣaggo* | spear | |
+| \**keṣṣi* | stone blade | \**keṣṣe*, cut |
+| \**kaṭa* | cord | |
+| \**ḍuuyi* | shelter | |
+| \**raṭṭa* | path | |
+| \**ʔaa* | be | |
+| \**ṭuu* | go | |
+| \**ṇee* | come | |
+| \**ṇiise* | know | |
+| \**ḍokka* | eat | |
+| \**ŋaṭṭe* | give | |
+| \**ṭoka* | take | |
+| \**ḍaṭṭa* | kill | |
+| \**kweeṇa* | climb | |
+| \**ruuga* | carry | |
+| \**pooso* | make | |
+| \**ŋoomo* | sleep | |
+| \**ḷoḍḍa* | die | |
+| \**ʔaaṇṇa* | live | |
+| \**koññu* | black | The five colours |
+| \**ṭaḷḷa* | white | |
+| \**qiṣṣa* | red | |
+| \**gaayi* | yellow | |
+| \**yiiwo* | green, blue | Moss and the far ridges |
+
+**Kinship.** The terms follow the father's line. The mother's brother's son is called by the same word as the mother's brother, and the mother's brother's daughter by the word for mother, whatever their age, because they belong to the mother's father's line. Father's brothers are "fathers" and their children "siblings". Anthropologists call this an "Omaha" system. It suggests that trapping grounds passed from father to son.
+
+**Loans.** None can be shown with confidence at this depth.
+
+### In the daughters
+
+- **Branch 35.1** (about 2.5 million speakers, around the homeland at 10°S 86°W) keeps the fronting length, all three absent demonstratives and the echo-calls.
+- **Branch 35.2** (about 2 million, around 12°S 88°W, in the wettest mountains, near the coast) lost the fronting length when its long final vowels shortened. Object–subject–verb survives there by word order and verb agreement alone. It took words for grain and fields from its farming neighbours in Family 2.
+- **Branch 35.3** (about 660,000, around 8°S 84°W, in lower and warmer dry forest beside Family 26) is drifting back to subject–object–verb under its neighbours' influence, and uses the old order only when the object is a topic: the cycle has turned full circle.
+- **Branch 35.4** (about 330,000, around 16°S 87°W, the highest and coldest branch, near 1,950 m) made the echo-calls into a whistled register that can carry whole sentences, counted in morae.
+- **Branch 35.5** (about 300,000, around 13°S 86°W) merged "gone" and "beyond" into one absent demonstrative and keeps only "not yet" apart.

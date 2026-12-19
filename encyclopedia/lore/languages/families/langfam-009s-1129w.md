@@ -271,7 +271,7 @@ Nouns are cited with their usual class suffix; verbs are cited as roots.
 | \**kémba* | hundred | |
 
 **Loans from the Nukhkhē.** A few words for metal and stonework came from the Nukhkhē of the western highlands. Their consonant clusters were broken up with vowels:
-- \**kirítì* (metal);
+- \**kiríti* (metal);
 - \**tarámpa* (water channel);
 - \**kulúŋgu* (mine, tunnel).
 
