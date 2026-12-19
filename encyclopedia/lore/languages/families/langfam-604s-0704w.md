@@ -34,7 +34,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] (31 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (26 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (16 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (15 % of its borders), Family 77 (Gawikhē) (7 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (4 % of its borders).
+[[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] (31 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (26 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (16 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (15 % of its borders), [[langfam-578s-1180w|Family 77 (Gawikhē)]] (7 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (4 % of its borders).
 
 ## Relic pockets
 

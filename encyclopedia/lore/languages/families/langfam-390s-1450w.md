@@ -41,7 +41,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (42 % of its borders), [[langfam-082s-1375w|Family 38 (island seafarers)]] (28 % of its borders), [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (16 % of its borders), [[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] (8 % of its borders), Family 123 (south Selidō desert herders) (4 % of its borders), Family 128 (island seafarers) (1 % of its borders).
+[[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (42 % of its borders), [[langfam-082s-1375w|Family 38 (island seafarers)]] (28 % of its borders), [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (16 % of its borders), [[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] (8 % of its borders), [[langfam-609s-1210w|Family 123 (south Selidō desert herders)]] (4 % of its borders), [[langfam-163s-1073w|Family 128 (island seafarers)]] (1 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

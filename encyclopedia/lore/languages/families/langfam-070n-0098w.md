@@ -34,7 +34,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (73 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (16 % of its borders), Family 89 (northeast Bēsadō desert herders) (7 % of its borders), Family 56 (Hanëkhē) (1 % of its borders), Family 95 (island seafarers) (1 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (1 % of its borders).
+[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (73 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (16 % of its borders), [[langfam-411n-0657w|Family 89 (northeast Bēsadō desert herders)]] (7 % of its borders), [[langfam-068s-0148e|Family 56 (Hanëkhē)]] (1 % of its borders), [[langfam-012n-0542e|Family 95 (island seafarers)]] (1 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (1 % of its borders).
 
 ## Relic pockets
 

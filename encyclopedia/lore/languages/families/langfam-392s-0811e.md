@@ -42,7 +42,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (40 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (21 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (14 % of its borders), [[langfam-317s-1021e|Family 41 (south Ēkudō grain farmers)]] (8 % of its borders), Family 68 (southwest Ēkudō lowland relics) (5 % of its borders), [[langfam-068s-0917e|Family 32 (Alakapkhē 2)]] (5 % of its borders).
+[[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (40 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (21 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (14 % of its borders), [[langfam-317s-1021e|Family 41 (south Ēkudō grain farmers)]] (8 % of its borders), [[langfam-166s-0793e|Family 68 (southwest Ēkudō lowland relics)]] (5 % of its borders), [[langfam-068s-0917e|Family 32 (Alakapkhē 2)]] (5 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

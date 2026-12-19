@@ -39,7 +39,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (18 % of its borders), Family 63 (Nukhkhē 5) (16 % of its borders), [[langfam-322n-0922w|Family 46 (Talkhē 2)]] (13 % of its borders), [[langfam-070n-0098w|Family 34 (island seafarers)]] (10 % of its borders), [[langfam-290n-0901w|Family 39 (Talkhē 1)]] (9 % of its borders), Family 114 (Senahip) (7 % of its borders).
+[[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (18 % of its borders), [[langfam-129n-1271w|Family 63 (Nukhkhē 5)]] (16 % of its borders), [[langfam-322n-0922w|Family 46 (Talkhē 2)]] (13 % of its borders), [[langfam-070n-0098w|Family 34 (island seafarers)]] (10 % of its borders), [[langfam-290n-0901w|Family 39 (Talkhē 1)]] (9 % of its borders), [[langfam-380n-1012w|Family 114 (Senahip)]] (7 % of its borders).
 
 ## Relic pockets
 

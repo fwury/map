@@ -61,8 +61,8 @@ def _put(path, front, block):
 
 
 def main():
-    fams = json.loads((S12 / "families.json").read_text())
-    events = json.loads((S12 / "events.json").read_text())
+    fams = json.loads((S12 / "families.json").read_text().replace("Vēsadō", "Bēsadō"))  # old builds
+    events = json.loads((S12 / "events.json").read_text().replace("Vēsadō", "Bēsadō"))
     peo = json.loads((BUILD / "stages" / "s11" / "peoples.json").read_text())
     art = {p["name"]: p["article"] for p in peo}
     art["Humans"] = "humans"
@@ -73,7 +73,8 @@ def main():
 
     def link(fid):
         f = by_id[fid]
-        return f"[[{fid}|{f['label']}]]" if fid in big_ids else f["label"]
+        # every family with an article of its own (the small ones are written by the conlang work)
+        return f"[[{fid}|{f['label']}]]" if fid in big_ids or (FAMDIR / f"{fid}.md").exists() else f["label"]
 
     FAMDIR.mkdir(parents=True, exist_ok=True)
     keep = set()
@@ -126,9 +127,10 @@ def main():
                   "Small families surviving inside its range: " + ", ".join(
                       f"{g['label']} ({_pop(g['speakers'])[6:]})" for g in rel[:12]) + "."]
         _put(FAMDIR / f"{f['id']}.md", front, "\n".join(L))
-    # remove generated articles of families that no longer exist, if untouched
+    # remove generated articles of families that no longer exist, if untouched (articles of
+    # small families that still exist are kept: the conlang work writes them)
     for pth in FAMDIR.glob("langfam-*.md"):
-        if pth.stem not in keep:
+        if pth.stem not in keep and pth.stem not in by_id:
             t = pth.read_text(encoding="utf-8")
             outside = re.sub(re.escape(BEGIN) + ".*?" + re.escape(END), "", t, flags=re.S)
             if outside.strip().count("\n") <= 7:          # only front matter left

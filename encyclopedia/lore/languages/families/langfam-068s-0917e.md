@@ -37,7 +37,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (88 % of its borders), Family 68 (southwest Ēkudō lowland relics) (12 % of its borders).
+[[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (88 % of its borders), [[langfam-166s-0793e|Family 68 (southwest Ēkudō lowland relics)]] (12 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

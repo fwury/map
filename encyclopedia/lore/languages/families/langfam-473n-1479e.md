@@ -40,7 +40,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (86 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (6 % of its borders), Family 92 (Hanëgawi) (4 % of its borders), Family 73 (Mulpik 2) (3 % of its borders), Family 106 (Mulpik 3) (2 % of its borders).
+[[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (86 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (6 % of its borders), [[langfam-502n-1477e|Family 92 (Hanëgawi)]] (4 % of its borders), [[langfam-468n-1511e|Family 73 (Mulpik 2)]] (3 % of its borders), [[langfam-392n-1393e|Family 106 (Mulpik 3)]] (2 % of its borders).
 <!-- /languages -->
 
 ## The proto-language

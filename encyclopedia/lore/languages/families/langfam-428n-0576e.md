@@ -38,7 +38,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (61 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (19 % of its borders), [[langfam-448n-0251e|Family 11 (Berkapkhē)]] (17 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (2 % of its borders), Family 49 (Hapkap) (1 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (1 % of its borders).
+[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (61 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (19 % of its borders), [[langfam-448n-0251e|Family 11 (Berkapkhē)]] (17 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (2 % of its borders), [[langfam-313n-1000e|Family 49 (Hapkap)]] (1 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (1 % of its borders).
 <!-- /languages -->
 
 ## The proto-language
