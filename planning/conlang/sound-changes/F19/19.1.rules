@@ -1,0 +1,39 @@
+# Proto-Family 19 -> Proto-19.1 (the homeland highlands, about 3,000 years ago)
+# Tunes: falling â, rising ǎ, high á, low à; plain vowels in toneless endings.
+I = i î ǐ í ì
+E = e ê ě é è
+U = u û ǔ ú ù
+O = o ô ǒ ó ò
+UV = q x xʷ
+LOWR = q x xʷ r
+STOP = p t k q
+
+# 0. Notation: the digraphs sh and ch are treated as single sounds.
+sh -> š
+ch -> č
+
+# 1. Uvular lowering: i and u open to e and o next to a uvular (q, x)
+#    or before r. Three vowels become five.
+{I} -> {E} / {UV}_
+{U} -> {O} / {UV}_
+{I} -> {E} / _{LOWR}
+{U} -> {O} / _{LOWR}
+
+# 2. Old h is lost.
+h -> 0
+
+# 3. Rounded velars become labials.
+kʷ -> p
+xʷ -> f
+
+# 4. x weakens to h; before l it makes a voiceless l, written lh.
+x -> h
+hl -> lh
+
+# 5. Preaspiration: s before a stop at the start of a word becomes h.
+s -> h / #_{STOP}
+
+# 6. Notation back. The new s + h (from s + x) falls together with sh.
+sh -> š
+š -> sh
+č -> ch

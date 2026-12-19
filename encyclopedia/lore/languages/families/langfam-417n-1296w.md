@@ -314,3 +314,202 @@ The vocabulary is that of coastal farmers in a land of wet winters and dry summe
 - **Branch 24.2** (about 790,000, on the coasts around 47°N 155°W) is the most conservative. It keeps the vowels and the long consonants, and it put nearly all sea creatures into the "many" class. The pair class grew: twins, the two tides of a day and the two halves of a net are all pairs.
 - **Branch 24.3** (about 700,000, on wet tropical coasts around 34°N 151°W) lost the pair class, merging it with the "one" class, so *kulamed* now simply means "eyes". The word \**jemir* was carried over to an oily palm fruit.
 - **Branches 24.4 and 24.5** (about 11,000 and 4,000 speakers, on desert coasts around 20–24°N) became fishers and foragers. Their farming words shifted: \**kazmin* (barley) now means the seed of wild grasses, and \**dacor* (sow) means to scatter bait.
+
+## The branches
+
+Family 24 began to spread about 5,150 years ago. Its speakers are humans, so its languages changed at the ordinary human rate, and its branches have had about as long to drift apart as the oldest branches of Indo-European, Hittite against Sanskrit. They are clearly related, and the inverse infix survives in all of them, but they look very different. One branch, 24.1, holds nine in ten of the family's speakers and has worn its words down to heavy initial clusters. The island and desert branches kept the vowels and the long consonants, and they are the ones that let scholars rebuild the proto. The branches share between a third and a half of a hundred-word list in the most distant pairs, and more between 24.1 and 24.2, since 24.2 changed little.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-24.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
+
+**Subgrouping.** Two groups and one branch on its own:
+- **Mainland** (24.1) stayed on the Mediterranean coast and spread inland. Only it lost the vowel of the first syllable.
+- **Island** (24.2, 24.3) crossed the sea to the west. Both turned the uvular *q* into a glottal stop and softened single voiced stops between vowels (\**kobed* > *kovet*).
+- **Desert Coast** (24.4, 24.5) went south along the dry coasts and became fishers and foragers. Both shifted their farming words to wild things.
+
+```
+Proto-Family 24 (about 5,150 years ago, around 42°N 130°W)
+├── Mainland
+│   └── 24.1   (Proto-24.1 about 3,800 years ago)
+├── Island (split about 4,600 years ago)
+│   ├── 24.2   (about 3,500 years ago)
+│   └── 24.3
+└── Desert Coast (split about 4,500 years ago)
+    ├── 24.4
+    └── 24.5
+```
+
+### Comparing the branches
+
+| Proto | 24.1 | 24.2 | Meaning |
+|---|---|---|---|
+| \**namuq* | nmux | namuʔ | person |
+| \**kobed* | kbed | kovet | man |
+| \**ʔelib* | lib | ʔelip | woman |
+| \**tiñam* | tñam | tiñam | child |
+| \**halej* | hlej | haley | guest |
+| \**qumal* | xmal | ʔumal | head |
+| \**kamed* | kmed | kamet | eyes |
+| \**ladim* | ldim | laðim | hands |
+| \**tobor* | tbor | tovor | feet |
+| \**kossal* | kossal | kossal | blood |
+| \**ʔumaq* | max | ʔumaʔ | sea |
+| \**sipan* | span | sipan | fish |
+| \**tasel* | tsel | tasel | the two moons |
+| \**wadep* | udep | waðep | sky |
+| \**budeñ* | bdeñ | buðeñ | house |
+| \**kazmin* | kazmin | kazmin | barley |
+| \**jemir* | jmir | yemir | olives |
+| \**ciram* | cram | siram | door |
+| \**gomer* | gmer | gomer | fire |
+| \**temak* | tmak | temak | see |
+| \**dacor* | dcor | dasor | sow |
+| \**qopel* | xpel | ʔopel | take |
+| \**talip* | tlip | talip | three |
+
+**Main sound correspondences.** "∅" means the sound was lost.
+
+| Proto | 24.1 | 24.2 |
+|---|---|---|
+| vowel of an open first syllable | ∅ | kept |
+| \**ʔ* before a consonant (after that loss) | ∅ | — |
+| \**w-*, \**y-* before a consonant (after that loss) | u-, i- | — |
+| \**q* | x | ʔ |
+| \**b*, \**d*, \**g* between vowels | b, d, g | v, ð, gh |
+| \**b*, \**d*, \**g* at the end of a word | b, d, g | p, t, k |
+| \**c* (ts) | c | s |
+| \**j* (as in *judge*) | j | y |
+
+### Branch 24.1
+
+*About 17.2 million speakers today · centred around 40°N 126°W, on and inland from the Mediterranean coast · Mediterranean woodland and scrub, with pine forest on the hills · Proto-24.1 spoken about 3,800 years ago · rain-fed farmers of barley, olives, figs and vines, with goats and sheep*
+
+Branch 24.1 stayed in the homeland's kind of country and spread over most of it. It is by far the largest branch. The family's final stress hit it hardest: it lost the vowel of the first syllable in most words, and the words that were left begin with clusters of two or three consonants, a look unlike any other branch.
+
+**Sound changes** (`24.1.rules`):
+1. **Pretonic syncope.** Stress was always on the last syllable, so the vowel of an open first syllable was lost when another vowel followed: \**dacor* (sow) became \**dcor*, \**temak* (see) \**tmak*, \**tulasel* (one moon) \**tlasel*. A first syllable closed by a long consonant or a cluster kept its vowel: \**kossal* (blood), \**kazmin* (barley), \**hallej* (guest-friend).
+2. A glottal stop that now stood before a consonant was lost: \**ʔelib* (woman) became \**ʔlib* and then \**lib*, \**ʔumaq* (sea) \**max*.
+3. A *w* or *y* that now stood before a consonant became a vowel: \**wakal* (plough) became \**ukal*, \**wolin* (river) \**ulin*.
+4. The uvular *q* became the fricative *x*, as in Scottish *loch*: \**namuq* (person) became \**nmux*, \**qopel* (take) \**xpel*.
+
+**Grammar.**
+- **The inverse as a returning vowel.** The infix \**-ul-* lost its own vowel by rule 1 and shrank to *l*. Its *l* blocked the loss of the root's first vowel, which was no longer in the first syllable. So the inverse form now shows an *l* and the vowel that the plain form lost: \**bdeñ* "a house", \**bludeñ* "houses"; \**jmir* "olives", \**jlemir* "one olive"; \**kmed* "(a person's two) eyes", \**klamed* "one eye". To a learner it looks like a broken plural in Arabic, a change of the whole word's shape.
+- **The doubled nouns stand out.** Nouns made by doubling the middle consonant kept their first vowel, while their verbs lost it: \**dcor* "sow", but \**daccor* "sower"; \**ldim* "hands", but \**laddim* "oar".
+- **Particles became prefixes.** The short particles before nouns lost their vowels and fused with the noun: \**di* (definite object) became the prefix \**d-*, \**fe* (to) \**f-*, \**gu* (from) \**g-*, \**ci* (with) \**c-*. So "the barley", as an object, is \**d-kazmin*, and "to the house" \**f-bdeñ*. This made the clusters heavier still, and it gave 24.1 something close to case prefixes.
+- Verb–subject–object order, the aspect suffix \**-ot* and the subject suffixes are kept: \**-xa* (I), \**-se* (you), \**-al* (they).
+
+| Proto-24.1 | Gloss | Translation |
+|---|---|---|
+| \**Dcorot lib d-kazmin.* | sow-CPL woman OBJ-barley | The woman sowed the barley. |
+| \**Dcorotal lelib d-kazmin.* | sow-CPL-3PL woman.INV OBJ-barley | The women sowed the barley. |
+| \**Xpelxa tlobor.* | take-1SG foot.INV | I take one foot (said on leaving: "I will be back"). |
+
+**New words.**
+- **Size endings, later and in the east.** Long after Proto-24.1, the eastern dialects of 24.1.1 came to border branch 15.3 of [[langfam-307n-0948w|Family 15]], whose herders measure size against a thing's own kind. They took the two endings, as \**-is* ("nearer to our size than its kind usually is") and \**-ark* ("further from it"); 24.1 has no *ś*, so it used *s*. The endings follow the inverse form when there is one: \**jlemir-ark*, "one tiny olive".
+- **Horses**, with the endings, from the same herders, and words for felt and curds from the desert herders of Family 118, already known in the proto.
+- **Pine nuts.** In sub-branch 24.1.3, on the wet coast around 49°N 138°W where olives do not grow, \**jmir* (olives) now means pine nuts, and it keeps its "many" class.
+
+**Speech and use.**
+- **Shrink the gift, enlarge the house** survives in full, and the returning vowel makes it audible: a host offers "one olive", \**jlemir*, and a guest praises "your houses", \**bludeñ zi sed*.
+- **The third night** is kept, but in the large towns of 24.1.1 a guest's errand may be asked on the second night, which country speakers find rude.
+- The leaving formula \**Xpelxa tlobor* is unchanged, and the host's answer is still that the foot "lives at the hearth": \**Ñmor ʔa cul*.
+
+**Words.**
+
+| Proto-Family 24 | Proto-24.1 | Meaning |
+|---|---|---|
+| \**namuq* | \**nmux* | person |
+| \**kobed* | \**kbed* | man |
+| \**ʔelib* | \**lib* | woman |
+| \**tiñam* | \**tñam* | child |
+| \**jimaq* | \**jmax* | spouse |
+| \**halej* | \**hlej* | guest, stranger |
+| \**kwemar* | \**kwmar* | host |
+| \**qumal* | \**xmal* | head |
+| \**suruq* | \**srux* | ears |
+| \**ʔapun* | \**pun* | mouth |
+| \**zikin* | \**zkin* | teeth |
+| \**dumej* | \**dmej* | heart |
+| \**ʔilaz* | \**laz* | sun |
+| \**zuñun* | \**zñun* | stars |
+| \**sopar* | \**spar* | rain |
+| \**fuqal* | \**fxal* | wind |
+| \**qedum* | \**xdum* | night |
+| \**ʔareb* | \**reb* | the dry summer |
+| \**ʔorad* | \**rad* | field |
+| \**ʔicul* | \**cul* | hearth |
+| \**ñakal* | \**ñkal* | dog |
+| \**zizin* | \**zzin* | bees |
+| \**walub* | \**ulub* | god |
+| \**sibel* | \**sbel* | ghost |
+| \**ñomor* | \**ñmor* | live |
+
+### Branch 24.2
+
+*About 790,000 speakers today · centred around 47°N 155°W, on the coasts of the western islands · temperate broadleaf forest and temperate rainforest, cool and wet, by the sea · Proto-24.2 spoken about 3,500 years ago · farmers and inshore fishers*
+
+Branch 24.2 crossed the sea to the islands of the far west, cooler and wetter than the homeland. It is the most conservative branch: it keeps the vowels, the long consonants and the infixes, and scholars rebuild the proto mostly from it and the desert branches. Its changes are few and soft, but they give it a sound of its own: its voiced stops turned into fricatives between vowels, and its uvular became a catch in the throat.
+
+**Sound changes** (`24.2.rules`):
+1. The uvular *q* became a glottal stop: \**namuq* (person) became \**namuʔ*, \**qopel* (take) \**ʔopel*.
+2. **Spirantisation.** A single *b*, *d* or *g* between vowels became the fricative *v*, *ð* (as in *this*) or *gh* (a soft *g* made without closing): \**kobed* (man) became \**koved*, \**ladim* (hands) \**laðim*. Long *bb*, *dd*, *gg* stayed stops, so \**laddim* (oar) is unchanged and still different from \**laðim*.
+3. A voiced stop at the end of a word lost its voice: \**koved* became \**kovet*, \**ʔelib* (woman) \**ʔelip*.
+4. The affricate *c* (ts) became *s*, and *j* (as in *judge*) became *y*: \**ciram* (door) became \**siram*, \**jemir* (olives) \**yemir*.
+
+**Grammar.**
+- **The pair class grew.** On the islands, things that come in twos became "pair" nouns, like eyes and oxen in the proto: twins, the two tides of a day, the two halves of a net, the two sides of a boat. With the inverse infix they mean one alone: \**nuzal* "the (two) tides of the day", \**nuluzal* "one tide".
+- **Sea creatures are "many".** Nearly every sea creature joined the "many" class, as fish had been in the proto, since they are met in shoals, beds and herds: seals, shellfish, even whales. A single whale is an inverse form, a thing met alone against its kind.
+- **A definite article.** The object particle \**di* spread to every definite noun, subject or object, and became an article: \**di kovet* "the man". Objects are now shown only by their place after the subject.
+- Verb–subject–object order and the aspect and person suffixes are unchanged, apart from sound: \**-ʔa* (I), from \**-qa*.
+
+| Proto-24.2 | Gloss | Translation |
+|---|---|---|
+| \**Dasorot di ʔelip di kazmin.* | sow-CPL the woman the barley | The woman sowed the barley. |
+| \**Temakotʔa di nuzal.* | see-CPL-1SG the tides | I watched the tides (both of the day). |
+
+**New words.**
+- **Olives become roe.** Olives do not grow on the islands. \**yemir* (from \**jemir*, olives) passed to fish roe, the many small oily things of the new land, and keeps its "many" class: \**yulemir* is a single egg.
+- **Sea life**, built from old words: a seal is \**ʔumaʔ-ñakal*, "sea dog"; kelp is \**ʔumaʔ-zuran*, "sea grass".
+- **Weather.** The islands have rain all year, and \**lumiz* (the wet winter) now means simply "the year's rain", while \**ʔarep* (the dry summer) is the few weeks of calm between storms.
+
+**Speech and use.**
+- **Guests from the sea.** Guest-right extends to the shipwrecked. A stranger cast ashore is a \**haley* at once, and the third-night rule is counted from the night they are found.
+- **Twins as luck.** Since twins are a "pair", a single twin is an inverse form, "one alone". Calling a surviving twin by the inverse is a way of mourning the other.
+- The courtesy of numbers is kept: hosts offer "one fish" with the inverse, even when serving a whole shoal.
+
+**Words.**
+
+| Proto-Family 24 | Proto-24.2 | Meaning |
+|---|---|---|
+| \**namuq* | \**namuʔ* | person |
+| \**kobed* | \**kovet* | man |
+| \**ʔelib* | \**ʔelip* | woman |
+| \**gobaz* | \**govaz* | forebear |
+| \**jimaq* | \**yimaʔ* | spouse |
+| \**halej* | \**haley* | guest, stranger |
+| \**qumal* | \**ʔumal* | head |
+| \**kamed* | \**kamet* | eyes |
+| \**ladim* | \**laðim* | hands |
+| \**tobor* | \**tovor* | feet |
+| \**ñirab* | \**ñirap* | hair |
+| \**gobal* | \**goval* | belly |
+| \**ʔumaq* | \**ʔumaʔ* | sea |
+| \**baleb* | \**balep* | waves |
+| \**melec* | \**meles* | salt |
+| \**cikkel* | \**sikkel* | the small moon |
+| \**wadep* | \**waðep* | sky |
+| \**noben* | \**noven* | day |
+| \**qedum* | \**ʔeðum* | night |
+| \**koroc* | \**koros* | year |
+| \**bodiq* | \**boðiʔ* | oak |
+| \**budeñ* | \**buðeñ* | house |
+| \**jalor* | \**yalor* | village |
+| \**jabaq* | \**yavaʔ* | press |
+| \**ʔaban* | \**ʔavan* | be, stay |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 24.3 | 700,000 | 34°N 151°W | wet tropical and temperate rainforest on island coasts; farmers | Island, with 24.2: *q* > *ʔ* and soft stops between vowels. It lost the pair class, merging it with the "one" class, so *kulamed* now simply means "eyes"; \**jemir* passed to an oily palm fruit. |
+| 24.4 | 11,000 | 20°N 132°W | hot desert coast; fishers and foragers | Desert Coast. \**kazmin* (barley) now means the seed of wild grasses, and \**dacor* (sow) means to scatter bait. Keeps every vowel and all the infixes. |
+| 24.5 | 4,000 | 24°N 120°W | hot desert coast; foragers and fishers | Desert Coast, with the same shift of farming words. Its verbal inverse now marks how often fish come: plain \**lebat* "fish (in season)", inverse "fish once, by luck". |

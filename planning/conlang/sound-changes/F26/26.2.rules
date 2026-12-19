@@ -1,0 +1,43 @@
+# Proto-Family 26 -> Proto-26.2 (the northern rainforest beside Family 8, about 3,500 years ago)
+# Internal notation: c = ts, ƛ = tl, ɬ = lh, q = kʷ, X = xʷ; ' marks an ejective.
+V = i e a o
+VH = í é á ó
+AV = i e a o í é á ó ə
+C = p t k q ʔ c ƛ s ɬ x X h m n l w y
+
+# 0. Notation.
+ts -> c
+tl -> ƛ
+lh -> ɬ
+kʷ -> q
+xʷ -> X
+
+# 1. Tonogenesis: a vowel after an ejective takes high tone,
+#    and the ejective loses its glottal closure.
+{V} -> {VH} / '_
+' -> 0
+
+# 2. All laterals fall together as l: tl and lh become l.
+ƛ -> l
+ɬ -> l
+
+# 3. Labial-velars, as in Family 8: kʷ becomes kp, xʷ becomes f.
+q -> kp
+X -> f
+
+# 4. x becomes h.
+x -> h
+
+# 5. A glottal stop between vowels is lost, and the two vowels fuse
+#    into one long vowel of the first quality: taʔo > taa.
+({AV})-?ʔ-?{AV} => \1\1
+
+# 6. A final short e or o (always unstressed) becomes ə.
+(?<![eoéó])[eo](?=#) => ə
+
+# 7. Open syllables: every final consonant is lost, at the end of a word
+#    or of a root before an ending.
+(?<=[iíeéaáoóə])(kp|{C})(?=-|#) => 
+
+# 8. Notation back.
+c -> ts

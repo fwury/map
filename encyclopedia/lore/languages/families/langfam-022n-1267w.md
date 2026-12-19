@@ -326,3 +326,303 @@ Nouns are cited with the falling tune, verbs with the rising tune, qualities and
 - **Branch 19.3** (about 1.4 million, around 1°N 117°W, in very wet forest) lies beside the Nukhkhē of Family 36, and took from them classifiers by shape, which it uses with numbers.
 - **The northern branches** (19.4, 19.7, 19.10 and 19.13, in savanna and dry forest) merged the high and rising tunes, so that qualities and verbs fell together. Adjectives there are now simply verbs.
 - **The desert branches** 19.16–19.18 (fewer than 31,000 speakers in all, around 15–17°N, in hot desert) are foragers. They kept the rock directions for the desert floor: "hard" is the gravel and rock pavement, "soft" the sand.
+
+## The branches
+
+Family 19 began to spread about 4,300 years ago. In human terms that is the age of the Semitic languages since Akkadian. But its speakers are [[nukhkhe]], who are grown at ten and old at forty, and a Nukhkhē generation is half a human one. Counted in generations, the family has had as long to change as a human family of eight or nine thousand years, and its branches have drifted almost as far apart as the branches of Earth's Afroasiatic. The homeland branch 19.1 still keeps the four tunes and the heavy clusters of the proto. The western forest branch 19.2 wore its words down to single syllables closed by a glottal stop or *h*, lost its verb endings and its ergative, and now marks objects instead. The eastern branch 19.3 turned the tunes into level tones and took shape classifiers from Family 36, so that it now looks like its neighbours more than its sisters. Distant branches share perhaps a third to a half of a hundred-word list. The rock directions are the thread that runs through all of them, although the forest branches now use them for uphill and downhill, and the desert branches for gravel and sand.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-19.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
+
+**Subgrouping.** Four groups can be told apart:
+- **Highland** (19.1 and 19.15) stayed in and below the homeland mountains. They keep the four tunes and the initial clusters.
+- **Western** (19.2, 19.5, 19.11, 19.12, 19.14) went down into the lowland rainforest to the west. All of them lost the first consonant of an initial pair (\**tkâr* > *kâr*), closed final stops in a glottal stop, and use the rock directions for uphill and downhill.
+- **Eastern** (19.3, 19.6, 19.8, 19.9) went east and south into very wet forest beside the Nukhkhē of Family 36. All of them narrowed their final consonants to *m*, *n*, *ŋ* and *ʔ*, as Family 36 does. 19.3 and 19.6 also have shape classifiers; 19.8 and 19.9, further south, do not.
+- **Northern** (19.4, 19.7, 19.10, 19.13, and the **Desert** branches 19.16–19.18) went north into savanna, dry forest and desert. All of them merged the high and rising tunes, so that qualities became verbs.
+
+```
+Proto-Family 19 (about 4,300 years ago, around 2°N 127°W)
+├── Highland
+│   ├── 19.1   (Proto-19.1 about 3,000 years ago)
+│   └── 19.15
+├── Western (split about 3,800 years ago)
+│   ├── 19.2   (about 3,100 years ago)
+│   ├── 19.5
+│   └── 19.11, 19.12, 19.14
+├── Eastern (split about 3,900 years ago)
+│   ├── 19.3   (about 3,200 years ago)
+│   ├── 19.6
+│   └── 19.8, 19.9
+└── Northern (split about 3,700 years ago)
+    ├── 19.4, 19.7, 19.10, 19.13
+    └── Desert (about 2,500 years ago)
+        └── 19.16, 19.17, 19.18
+```
+
+### Comparing the branches
+
+Tunes are written as in the proto: circumflex for falling (things), háček for rising (doings), acute for high (qualities), grave for low (places and ways). In 19.3 they have become level tones: grave is low, acute high, macron mid, double grave extra-low.
+
+| Proto | 19.1 | 19.2 | 19.3 | Meaning |
+|---|---|---|---|---|
+| \**xlâp* | lhâp | shâʔ | hàʔ | person |
+| \**drûk* | drûk | jûʔ | dùʔ | man |
+| \**sîmp* | sîmp | sîm | sìm | woman |
+| \**tâp* | tâp | tâʔ | tàʔ | child |
+| \**ptûr* | ptôr | tûr | tʰùn | head |
+| \**tsîk* | tsîk | tsîʔ | tsìʔ | eye |
+| \**xʷâl* | fâl | hwâl | hàn | ear |
+| \**drâm* | drâm | jâm | dàm | hand |
+| \**spâk* | hpâk | pâʔ | pʰàʔ | foot |
+| \**srâp* | srâp | shâʔ | sàʔ | blood |
+| \**xlû* | lhû | shû | hù | water |
+| \**pxûm* | phôm | hûm | pʰùm | mist, cloud |
+| \**tkâr* | tkâr | kâr | kʰàn | hard rock |
+| \**psûl* | psûl | sûl | pʰùn | soft rock |
+| \**krît* | krît | chîʔ | kìʔ | metal |
+| \**kʷlûnk* | plûnk | pyûn | kùŋ | mine, tunnel |
+| \**ʔâxt* | ʔâht | ʔâh | ʔàʔ | fire |
+| \**trîs* | trîs | chîh | tìʔ | sun |
+| \**hîrk* | êrk | hîr | hìn | dog |
+| \**shkǐp* | shkǐp | kǐʔ | kʰíʔ | know |
+| \**tkrǔp* | tkrǔp | chǔʔ | kʰúʔ | strike |
+| \**tǔlp* | tǔlp | tǔl | tún | die |
+| \**grúl* | grúl | júl | gūn | big, many |
+
+**Main sound correspondences.** "∅" means the sound was lost.
+
+| Proto | 19.1 | 19.2 | 19.3 |
+|---|---|---|---|
+| \**q* | q | k | k |
+| \**kʷ* | p | kʷ; p before an old *r* or *l* | k |
+| \**xʷ* | f | hw | h |
+| \**x* | h; *lh* in \**xl* | h; *sh* in \**xl*, \**xr* | h |
+| \**h* | ∅ | h | h |
+| \**sp-*, \**st-*, \**sk-* | hp-, ht-, hk- | p-, t-, k- | pʰ-, tʰ-, kʰ- |
+| \**tk-*, \**pt-* | tk-, pt- | k-, t- | kʰ-, tʰ- |
+| \**ps-* | ps- | s- | pʰ- |
+| \**tr-*, \**kr-*, \**kl-*; \**dr-*, \**gr-* | kept | ch-; j- | t-, k-; d-, g- |
+| \**i*, \**u* | e, o beside *q* or *x* and before *r*; else i, u | i, u | i, u |
+| final \**-p*, \**-t*, \**-k* | kept | -ʔ | -ʔ |
+| final \**-s*, \**-x* | kept | -h | -ʔ |
+| final \**-l*, \**-r* | kept | kept | -n |
+| final clusters | kept | first consonant only | first consonant only; \**-nk* > -ŋ |
+| tunes | four contours | four contours | four level tones |
+
+### Branch 19.1
+
+*About 28.5 million speakers today · centred around 2°N 127°W, in the homeland mountains · temperate rainforest above, dry forest in the valleys, about 1,600 m · Proto-19.1 spoken about 3,000 years ago · hill farmers, miners and stoneworkers*
+
+Branch 19.1 never left the homeland. Its speakers still mine, but most of them now farm terraced plots in the valleys, a way of life they learned from their lowland neighbours in branch 2.5 of [[langfam-009s-1129w|Family 2]] and branch 8.2 of [[langfam-084n-0920w|Family 8]]. It is the most conservative branch, and scholars rebuild the family proto mainly from it.
+
+**Sound changes** (`19.1.rules`):
+1. **Uvular lowering.** *i* and *u* opened to *e* and *o* next to *q* or *x*, and before *r*. The three vowels became five: \**qûl* (outsider) became \**qôl*, \**ptûr* (head) \**ptôr*, \**shîr* (sand) \**shêr*.
+2. The old *h* was lost: \**hûs* (breath) became \**ûs*, \**hîrk* (dog) \**êrk*.
+3. The rounded velars became lip sounds: *kʷ* > *p*, *xʷ* > *f*. \**kʷlûnk* (mine) became \**plûnk*, \**xʷâl* (ear) \**fâl*.
+4. *x* weakened to *h*, filling the gap left by rule 2. Before *l* it made a voiceless *l*, written *lh* (as Welsh *ll*): \**xlâp* (person) became \**lhâp*, \**xlû* (water) \**lhû*.
+5. **Preaspiration.** *s* before a stop at the start of a word became *h*, a puff of breath before the stop: \**spâk* (foot) became \**hpâk*, \**spúr* (four) \**hpór*.
+
+**Grammar.**
+- **Split ergativity by aspect.** The done aspect stays ergative, as in the proto. For ongoing action a new phrase took over: "the man is at the striking of the rock", with the root on its falling (thing) tune, the locative \**-ta* and the verb \**ʔǐ* (be). In it the doer stands bare and the thing done takes the genitive. So the ongoing aspect is now accusative in shape. Earth's Hindi and many Mayan languages split their alignment the same way. The new phrase came from the work gang, where a boss asked "who is at the hauling?" far more often than "who hauled it?"
+- **Tunes and rock directions** are kept in full. 19.1 still makes new words by changing the tune: the loan \**kûnd* (yam) gave \**kǔnd* (dig yams).
+- **Person on the verb.** The absolutive endings are kept, and in the new ongoing phrase they ride on \**ʔǐ*: \**ʔǐn* (I am at…), \**ʔǐs* (they are at…).
+
+| Proto-19.1 | Gloss | Translation |
+|---|---|---|
+| \**Drûk-ra drîk-ra psûl tkrǔpk.* | man-ERG pick-ERG soft.rock strike-DONE | The man struck the soft rock with a pick. |
+| \**Drûk psûl-shi tkrûp-ta ʔǐ.* | man soft.rock-GEN striking-LOC be | The man is striking the soft rock. ("is at the soft rock's striking") |
+
+**New words.**
+- **Farming**, from branch 2.5 of Family 2, whose speakers worked channels beside them for three thousand years. Each loan lost the vowels it did not stress and took the falling tune: \**kûnd* (yam) from 2.5 *kún-da*, \**jâmd* (hoe) from *jám-da*, \**dndâl* (beans) from *danda-la*. 19.1 had already given that branch its rock directions and its clusters.
+- **Terraces**: \**trâmp* (water channel) gave a family of terrace words, among them \**trǎmp* (lead water onto a terrace) and \**tràmp* (along the terrace edge).
+- **Lead-coloured sky.** As in all branches, the grey sky is \**mlík*. 19.1 added \**prík lîs* ("red daylight") for the rare clear evening.
+
+**Speech and use.**
+- The guild cant survives as a register for anything secret, not just mining. The trick of the wrong tune is now used for jokes too: a noun said on the rising tune is a pun, and children learn the cant by punning.
+- The warning cry is unchanged: \**psǔl!* is answered with \**tkàr!* or \**psùl!* from each member of the gang.
+- On the terraces, as in the mines, every field has a hard side and a soft side, and boundary disputes are argued in rock directions.
+
+**Words.**
+
+| Proto-Family 19 | Proto-19.1 | Meaning |
+|---|---|---|
+| \**xlâp* | \**lhâp* | person |
+| \**drûk* | \**drûk* | man |
+| \**sîmp* | \**sîmp* | woman |
+| \**kʷâr* | \**pâr* | uncle |
+| \**xûrt* | \**hôrt* | grandparent |
+| \**qûl* | \**qôl* | outsider, a tall one |
+| \**ptûr* | \**ptôr* | head |
+| \**xʷâl* | \**fâl* | ear |
+| \**shpûr* | \**shpôr* | mouth |
+| \**spâk* | \**hpâk* | foot |
+| \**hûs* | \**ûs* | breath |
+| \**xlû* | \**lhû* | water |
+| \**pxûm* | \**phôm* | mist, cloud |
+| \**ʔûrx* | \**ʔôrh* | cave |
+| \**xʷât* | \**fât* | working face |
+| \**kʷrîk* | \**prîk* | haematite, red ore |
+| \**xûrp* | \**hôrp* | charcoal |
+| \**xîlt* | \**hêlt* | forest |
+| \**ʔîrk* | \**ʔêrk* | tree |
+| \**hîrk* | \**êrk* | dog |
+| \**kʷlûnk* | \**plûnk* | mine, tunnel |
+| \**kûxt* | \**kôht* | shelter, house |
+| \**dǐx* | \**děh* | give |
+| \**xǐps* | \**hěps* | count |
+| \**spúr* | \**hpór* | four |
+
+### Branch 19.2
+
+*About 2.7 million speakers today · centred around 6°N 141°W · lowland rainforest with some cloud forest, about 750 m · Proto-19.2 spoken about 3,100 years ago · forest foragers and specialist trappers*
+
+Branch 19.2 left the mines for the forest west of the homeland. There was no ore and no shaft in its new land, and its speakers lived by foraging and trapping. Between it and the homeland lay branch 8.2 of [[langfam-084n-0920w|Family 8]], an isolating language with no ergative, and 19.2 was in close contact with it for most of its history.
+
+**Sound changes** (`19.2.rules`):
+1. The uvular *q* moved forward to *k*: \**qâm* (summit) became \**kâm*.
+2. Of two obstruents (stops and fricatives) at the start of a word, the first was lost: \**tkâr* (hard rock) became \**kâr*, \**psûl* (soft rock) \**sûl*, \**ptûr* (head) \**tûr*, \**shpûr* (mouth) \**pûr*.
+3. *r* and *l* after a first consonant became *y*: \**mlûp* (clay) became \**myûp*.
+4. **Palatalisation.** The new *ty*, *tsy*, *ky* became *ch*; *dy*, *gy* became *j*; *sy*, *xy*, *zy* became *sh*; *kʷy* became *py*. So \**drûk* (man) became \**jûʔ*, \**krît* (metal) \**chîʔ*, \**xlâp* (person) \**shâʔ*, \**kʷlûnk* (mine) \**pyûn*.
+5. A final cluster kept only its first consonant: \**sîmp* (woman) became \**sîm*, \**tâmsk* (gang) \**tâm*.
+6. **Weak codas.** A final stop or affricate closed in a glottal stop, and a final fricative became *h*: \**tâp* (child) became \**tâʔ*, \**lîs* (daylight) \**lîh*.
+7. *x* and *xʷ* weakened to *h* and *hw*: \**xʷâl* (ear) became \**hwâl*.
+
+**Grammar.**
+- **From ergative to accusative.** Rules 5 and 6 stripped the verb of its endings: \**tsǎnk* (I went), \**tsǎpk* (you went) and \**tsǎk* (it went) all became *tsǎʔ* or *tsǎn*, and the done ending *-k* vanished. With no person on the verb, free pronouns became obligatory, and speakers settled on the absolutive set (\**nà*, \**pù*, \**wà*) for every subject. The ergative pronouns survive only in old sayings. The noun ending \**-ra* became a plain instrument, "with". To mark objects, 19.2 took the dative \**-ku*, first only for persons and animals (as in Spanish *a*), then for any definite object. Contact with the subject-first, unmarked-subject languages of Family 8 helped this along.
+- **Aspect by particle.** The done aspect is now the particle \**kǎʔ*, after the verb, from \**kǎts* (take): "take it as done".
+- The order stays subject–object–verb, and the four tunes still mark the part of speech.
+- **Rock directions** now mean the lie of the land: \**kàr* is "uphill, toward the ridges", \**sùl* "downhill, toward the rivers". \**hwàʔ* (once "toward the working face") means "deeper into the forest", and \**lìh* "toward a clearing".
+
+| Proto-19.2 | Gloss | Translation |
+|---|---|---|
+| \**Nà kàr tsǎ kǎʔ.* | 1SG uphill go DONE | I went uphill. |
+| \**Jûʔ hîr-ku jîʔ-ra chǔʔ.* | man dog-OBJ stick-INS strike | The man is striking the dog with a stick. |
+
+**New words.**
+- **Merger and renaming.** Rule 6 made \**spâk* (foot) and \**spât* (rain) both \**pâʔ*. "Foot" kept the word, and rain was renamed \**hûm-shû*, "mist-water".
+- **Forest words**, made from old roots: \**chîʔ* (once "metal") is now a snare wire or any shiny trap part; \**pyûn* (once "mine") is a burrow; \**tâm* (gang) is a hunting party.
+- **The pick**, \**jîʔ*, is now a digging stick.
+- **Trade words** from branch 8.2 of Family 8 for salt, cloth and pots, which 19.2 did not make.
+
+**Speech and use.**
+- The warning cry of the mine became a hunting call: a shout of \**sǔl!* ("it gives!") means "game below", and the hunters answer with their positions, \**kàr!* or \**sùl!*, uphill or downhill of it.
+- Fast speech went further than anywhere else. Many words are a single syllable, and listeners follow the tune and the glottal stop.
+- Thanks are still not said. The receiver repeats the verb with \**kǎʔ*, which is now literally "taken": \**Kǎʔ kǎʔ*.
+
+**Words.**
+
+| Proto-Family 19 | Proto-19.2 | Meaning |
+|---|---|---|
+| \**xlâp* | \**shâʔ* | person |
+| \**drûk* | \**jûʔ* | man |
+| \**sîmp* | \**sîm* | woman |
+| \**tâp* | \**tâʔ* | child |
+| \**grîp* | \**jîʔ* | brother |
+| \**mrîs* | \**myîh* | spouse |
+| \**ptûr* | \**tûr* | head |
+| \**xʷâl* | \**hwâl* | ear |
+| \**shpûr* | \**pûr* | mouth |
+| \**drâm* | \**jâm* | hand |
+| \**klâts* | \**châʔ* | bone |
+| \**qrîl* | \**chîl* | stream |
+| \**qâm* | \**kâm* | summit, mountain |
+| \**mlûp* | \**myûʔ* | clay |
+| \**trîs* | \**chîh* | sun |
+| \**trûx* | \**chûh* | year |
+| \**sxîl* | \**hîl* | snake |
+| \**grûkʷ* | \**jûʔ* | frog |
+| \**trâmp* | \**châm* | water channel; now a stream bed |
+| \**kʷlûnk* | \**pyûn* | mine; now a burrow |
+| \**shkǐp* | \**kǐʔ* | know |
+| \**tkrǔp* | \**chǔʔ* | strike |
+| \**xrǐp* | \**shǐʔ* | live |
+| \**grúl* | \**júl* | big, many |
+
+"Frog" and "man" both became \**jûʔ*. Frogs are now \**sùl-jûʔ*, "downhill man", a forest joke that became the ordinary word.
+
+### Branch 19.3
+
+*About 1.4 million speakers today · centred around 1°N 117°W · very wet forest, over 4,500 mm of rain, about 900 m · Proto-19.3 spoken about 3,200 years ago · gardeners and farmers*
+
+Branch 19.3 went east into the wet forest, where it met the Nukhkhē of [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]]. The two peoples were both small and short-lived, gardened the same land and married across the language line. 19.3 kept the ergative and the verb-final order of its own family, but its sounds, its tones and its counting moved toward Family 36.
+
+**Sound changes** (`19.3.rules`):
+1. The rounded and uvular consonants moved forward and lost their rounding: *kʷ* > *k*, *xʷ* > *x*, *q* > *k*. \**qâm* (summit) became \**kàm*.
+2. An initial *s* or *sh* before a stop became breath after it: \**spâk* (foot) became \**pʰàʔ*.
+3. Of two initial stops the first was lost and the second breathed: \**tkâr* (hard rock) became \**kʰàn*, \**ptûr* (head) \**tʰùn*. A voiced stop before another simply dropped: \**gdâ* (garden plot) became \**dà*.
+4. A stop before *s*, *sh* or *x* became a breathed stop: \**psûl* (soft rock) became \**pʰùn*, \**pxûm* (mist) \**pʰùm*.
+5. *r* and *l* after a first consonant were lost: \**drûk* (man) became \**dùʔ*, \**krît* (metal) \**kìʔ*.
+6. A final cluster kept only its first consonant, except that *nk* became *ŋ*: \**kʷlûnk* (mine) became \**kùŋ*.
+7. **Codas as in Family 36.** Final *l* and *r* became *n*; every other final consonant except a nasal became a glottal stop. Only *m*, *n*, *ŋ* and *ʔ* can end a word, exactly the set allowed in Family 36.
+8. *x* became *h*: \**xlâp* (person) became \**hàʔ*.
+9. **Level tones.** The four tunes flattened, each to the pitch it ended on: falling (things) became low, rising (doings) high, high (qualities) mid, and low (places and ways) extra-low. The tones still mark the part of speech, but now as levels, like the five level tones of Family 36: \**kʰàn* "hard rock", \**kʰán* "resist", \**kʰān* "hard", \**kʰȁn* "toward the hard rock".
+
+**Grammar.**
+- **Shape classifiers.** Rules 5 to 7 made many words sound alike: \**kìʔ* is both "metal" and "red ore", \**pʰùn* is "soft rock", "mouth" and "spoil heap", and \**kīʔ* is "one", "red" and "hard and bright". Counting needed a way to keep things apart, and 19.3 took one from Family 36: a number is followed by a word that sorts the thing by its shape. The six classifiers are loans from Family 36 nouns, fitted to 19.3's sounds and tones: \**dún* (upright: people, trees, posts), \**lāʔ* (long: snakes, rivers, paths), \**pʰá* (flat: leaves, mats, fields), \**bùm* (round: stones, fruit, heads), \**sȕ* (small grains: seeds, stars, insects), \**kʰùŋ* (hollow: pots, houses, caves). Unlike Family 36, 19.3 puts the number and classifier before the noun, as its own family puts every modifier.
+- **The ergative survives**, as a separate particle \**ra* after the noun phrase. The other case endings are particles too: \**shi* (of), \**ta* (in, at), \**ku* (to).
+- **The verb lost its endings.** Rule 7 turned \**-n*, \**-p* and \**-s* into nasals or glottal stops and merged them, and the done \**-k* vanished. Pronouns are obligatory, and the done aspect is the particle \**tún* after the verb, from \**tǔlp* (die, be finished).
+- The order stays subject–object–verb.
+
+| Proto-19.3 | Gloss | Translation |
+|---|---|---|
+| \**Dùʔ ra tū bùm gàʔ kʰúʔ.* | man ERG two CL.ROUND stone strike | The man is striking two stones. |
+| \**Nȁ kʰȁn tsá tún.* | 1SG hard.rock-ward go DONE | I went toward the hard rock. |
+
+**New words.**
+- **The classifiers** above, from Family 36 \**dőn*, \**lat*, \**pha̋*, \**bùm*, \**sȍ* and \**khùng*. 19.3 has no *o*, so it used *u*, and no extra-high tone, so it used high.
+- **Garden words** from Family 36: \**pȕŋ* (plant) from \**pȍng*, \**kʰȕ* (tuber) from \**khȍ*, \**bàw* (gourd) from \**bàu*, \**mȁŋ* (dugout boat) from \**mȁng*.
+- **Floods.** The homeland had landslides, not floods; 19.3 extended \**dùʔ* (from \**drûsk*, landslide) to a river in flood, "the slide of water". It now sounds like \**dùʔ* "man" (from \**drûk*), and the classifier tells them apart: a man is counted with \**dún*, a flood with \**lāʔ*.
+
+**Speech and use.**
+- The classifiers took on Family 36's manners: a person is \**dún*, "the upright one", and calling a grown person \**bùm*, "the round one", is mockery.
+- Bilingual speakers say the rock directions to Family 36 neighbours, who have none, and the phrase "toward the hard rock" became a byword in Family 36 villages for a stubborn person.
+- The greeting \**Kʰān pʰūn?* ("hard or soft?") survives, but the answer is now a crop: a good harvest is "hard".
+
+**Words.**
+
+| Proto-Family 19 | Proto-19.3 | Meaning |
+|---|---|---|
+| \**xlâp* | \**hàʔ* | person |
+| \**drûk* | \**dùʔ* | man |
+| \**sîmp* | \**sìm* | woman |
+| \**kʷâr* | \**kàn* | uncle |
+| \**ptûr* | \**tʰùn* | head |
+| \**xʷâl* | \**hàn* | ear |
+| \**drâm* | \**dàm* | hand |
+| \**spâk* | \**pʰàʔ* | foot |
+| \**pxûm* | \**pʰùm* | mist, cloud |
+| \**qrîl* | \**kìn* | stream |
+| \**tkâr* | \**kʰàn* | hard rock |
+| \**psûl* | \**pʰùn* | soft rock |
+| \**krît* | \**kìʔ* | metal |
+| \**kʷlûnk* | \**kùŋ* | mine, tunnel |
+| \**ʔîrk* | \**ʔìn* | tree |
+| \**gdâ* | \**dà* | garden plot |
+| \**trâmp* | \**tàm* | water channel |
+| \**tsǎ* | \**tsá* | go |
+| \**shkǐp* | \**kʰíʔ* | know |
+| \**bǎr* | \**bán* | say |
+| \**tkrǔp* | \**kʰúʔ* | strike |
+| \**tǔlp* | \**tún* | die; be finished |
+| \**grúl* | \**gūn* | big, many |
+| \**trú* | \**tū* | two |
+| \**gár* | \**gān* | six |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 19.4 | 890,000 | 13°N 115°W | dry forest and savanna, about 670 m; farmers | Northern. Merged the high and rising tunes, so that qualities are verbs ("the rock hards"); it uses the low tune for adverbs only, and has three tunes left. |
+| 19.5 | 770,000 | 4°N 139°W | coastal rainforest; foragers and gardeners | Western, on the coast. The only branch with sea words, all compounds: the sea is "the water without a soft side". |
+| 19.6 | 650,000 | 5°N 108°W | wet dry forest, about 1,000 m; farmers | Eastern, nearest to 36.1 of Family 36. Has the shape classifiers, and also uses the "felt in the stone" particle of Family 36 for omens. |
+| 19.7 | 520,000 | 15°N 130°W | savanna and broadleaf woods, about 950 m; farmers, some herders | Northern. Merged high and rising tunes; it counts herd animals with the old ore-basket number, \**klúts* (thirty-six), as "a full herd". |
+| 19.8 | 440,000 | 8°S 116°W | rainforest; foragers | Eastern, south. Has the narrow codas of the group but no classifiers; final glottal stops became a creaky voice on the vowel. |
+| 19.9 | 440,000 | 6°S 116°W | rainforest; gardeners and foragers | Eastern, south. Close to 19.8; lost the extra-low tone, so that place words fell together with things. |
+| 19.10 | 190,000 | 12°N 132°W | coastal savanna; farmers | Northern. Merged high and rising tunes; broke up its initial clusters with a vowel, the only branch to do so. |
+| 19.11 | 98,000 | 1°N 143°W | very wet rainforest, about 970 m; specialist foragers | Western. Kept \**q* as a uvular, unlike its group, and uses it in a hushed hunting register. |
+| 19.12 | 87,000 | 3°N 138°W | rainforest; specialist foragers | Western. Lost the low tune: directions now take the falling tune, like nouns. |
+| 19.13 | 72,000 | 7°N 132°W | dry savanna; farmers | Northern. Merged high and rising tunes; the rock directions became the two banks of a seasonal river. |
+| 19.14 | 72,000 | 3°N 137°W | lowland rainforest; specialist foragers | Western. Lost the ergative like 19.2, but marks objects with the old locative \**-ta* instead of \**-ku*. |
+| 19.15 | 63,000 | 2°N 129°W | coastal rainforest below the homeland; farmers | Highland. Lives beside branch 2.5 of Family 2 and took its three-vowel rhythm back with interest: many words end in an echo vowel. |
+| 19.16 | 24,000 | 16°N 127°W | hot desert and thornscrub; foragers, a few herders | Desert. "Hard" is the gravel and rock pavement, "soft" the sand. Lost \**xlû* (water) and calls water "the soft drink of the hard rock", from rock pools. |
+| 19.17 | 5,000 | 17°N 126°W | hot desert; foragers | Desert. Close to 19.16; uses the rock directions for the two sides of a dune: the hard windward face and the soft slip face. |
+| 19.18 | 2,000 | 16°N 118°W | hot desert; foragers | Desert, the furthest east. Counts in sixes still, but by the knuckles of one hand, three on each of two fingers. |

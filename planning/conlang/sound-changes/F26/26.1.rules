@@ -1,0 +1,35 @@
+# Proto-Family 26 -> Proto-26.1 (the homeland hills, about 4,000 years ago)
+# Internal notation: c = ts, ƛ = tl, ɬ = lh, q = kʷ (each one sound); ' marks an ejective.
+V = i e a o u
+C = p t k q ʔ c ƛ s ɬ x h m n l w y b d g ɢ
+
+# 0. Notation.
+ts -> c
+tl -> ƛ
+lh -> ɬ
+kʷ -> q
+xʷ -> X
+
+# 1. o becomes u: the empty high back slot is filled.
+o -> u
+
+# 2. Plain stops become voiced between vowels (never ejectives).
+({V})p(?={V}) => \1b
+({V})t(?={V}) => \1d
+({V})k(?={V}) => \1g
+({V})q(?={V}) => \1ɢ
+
+# 3. Apocope: a final vowel after a single consonant is lost,
+#    since the stress stood on the syllable before it. This also strips the
+#    last vowel of an ending after a vowel: -ki > -k, -k'e > -k', -he > -h.
+({V}-?)({C}'?)-?{V}# => \1\2#
+
+# 4. The rounded fricative xʷ becomes w.
+X -> w
+
+# 5. Notation back.
+ɢ -> gʷ
+q -> kʷ
+c -> ts
+ƛ -> tl
+ɬ -> lh

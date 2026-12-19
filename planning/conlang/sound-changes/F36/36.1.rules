@@ -1,0 +1,33 @@
+# Proto-Family 36 -> Proto-36.1 (the wettest forest, beside the Hanëinkhē, about 3,500 years ago)
+# Tones: extra-high a̋, high á, mid a, low à, extra-low ȁ (all five kept).
+A = a á à ȁ a̋
+O = o ó ò ȍ ő
+E = ɛ ɛ́ ɛ̀ ɛ̏ ɛ̋
+OO = ɔ ɔ́ ɔ̀ ɔ̏ ɔ̋
+
+# 0. Notation: ng and ny are single sounds.
+ng -> ŋ
+ny -> ɲ
+
+# 1. Old h is lost; s becomes h; th becomes s (a chain shift).
+h -> 0 / #_
+s -> h
+th -> s
+
+# 2. The other aspirates become fricatives: ph > f, kh > x.
+ph -> f
+kh -> x
+
+# 3. Voiced stops become implosives, as in the farming languages around (areal).
+b -> ɓ
+d -> ɗ
+
+# 4. The diphthongs ai and au become open ɛ and ɔ; the tone moves onto them.
+{A} -> {E} / _i
+i -> 0 / {E}_
+{A} -> {OO} / _u
+u -> 0 / {OO}_
+
+# 5. Notation back.
+ŋ -> ng
+ɲ -> ny

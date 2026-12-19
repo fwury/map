@@ -1,0 +1,39 @@
+# Proto-Family 35 -> Proto-35.2 (the coastal mountains, about 3,300 years ago)
+V = i e a o u
+FRONT = i e ii ee
+LONG = ii ee aa oo uu
+SHORT = i e a o u
+ACC = í é á ó ú
+FRONTA = i e í é
+GEM = pp tt ṭṭ cc kk qq bb dd ḍḍ jj gg ss ṣṣ mm nn ṇṇ ññ ŋŋ ll ḷḷ rr
+SING = p t ṭ c k q b d ḍ j g s ṣ m n ṇ ñ ŋ l ḷ r
+
+# 1. Long vowels at the end of a word shorten (this undid the fronting length).
+{LONG} -> {SHORT} / _#
+
+# 2. Geminates become single consonants (kwkw > kw as well).
+kwkw -> kw
+{GEM} -> {SING}
+
+# 3. Accent for length: the remaining long vowels shorten and take a high pitch.
+#    Mora timing is gone; a word now has one accented syllable, or none.
+{LONG} -> {ACC}
+
+# 4. Dentals become fricatives: t > θ, d > ð.
+t -> θ
+d -> ð
+
+# 5. The retroflexes lose their curl: ṭ ḍ > t d; ṇ ḷ fall together with n l; ṣ > sh.
+ṭ -> t
+ḍ -> d
+ṇ -> n
+ḷ -> l
+ṣ -> sh
+
+# 6. The palatal c is written ch; q becomes k; kw becomes p before a front vowel.
+c -> ch
+q -> k
+kw -> p / _{FRONTA}
+
+# 7. A glottal stop at the start of a word is lost.
+#ʔ => #

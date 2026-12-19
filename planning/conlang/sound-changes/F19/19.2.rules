@@ -1,0 +1,49 @@
+# Proto-Family 19 -> Proto-19.2 (the western lowland forest, about 3,100 years ago)
+OBS = p t k kʷ q b d g c č f s z š x xʷ h
+LIQ = r l
+CY = ty ky kʷy qy py by dy gy my fy sy zy šy xy cy
+C = p t k kʷ q ʔ b d g c č f s z š x xʷ h m n l r w y
+V = a i u â î û ǎ ǐ ǔ á í ú à ì ù
+
+# 0. Notation: sh and ch as single sounds.
+sh -> š
+ch -> č
+ts -> c
+
+# 1. Uvulars move forward: q becomes k.
+q -> k
+
+# 2. Initial clusters of two obstruents lose their first member.
+#{OBS}(?={OBS}) => #
+
+# 3. r and l after a consonant at the start of a word become y.
+#({C}){LIQ} => #\1y
+
+# 4. Palatalisation: t, ts, k, q, kʷ + y become č; d, g + y become j; s, z, x, š + y become š.
+ty -> č
+cy -> č
+ky -> č
+kʷy -> py
+dy -> j
+gy -> j
+sy -> š
+zy -> š
+xy -> š
+šy -> š
+
+# 5. Final clusters keep only their first consonant.
+({V}{C})({C})+# => \1#
+({V})(kʷ|xʷ)({C})+# => \1\2#
+
+# 6. Final stops close in a glottal stop; final fricatives become h.
+(p|c|t|kʷ|k|b|d|g|č)# => ʔ#
+(xʷ|x|s|z|š|f)# => h#
+
+# 7. Remaining x and xʷ weaken to h and hw.
+xʷ -> hw
+x -> h
+
+# 8. Notation back.
+c -> ts
+š -> sh
+č -> ch

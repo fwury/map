@@ -1,0 +1,26 @@
+# Proto-Family 24 -> Proto-24.1 (the Mediterranean coast and hills, about 3,800 years ago)
+# Internal notation: K = kw (one sound).
+V = a e i o u
+C = p t k K q ʔ b d g c j f s z h m n ñ l r w y
+
+# 0. Notation.
+kw -> K
+
+# 1. Pretonic syncope. Stress was on the last syllable, so the vowel of an
+#    open first syllable was lost when another vowel followed: dacor > dcor,
+#    temak > tmak, tulasel > tlasel. A closed first syllable (before a long
+#    consonant) kept its vowel: kossal.
+#({C}){V}({C})(?={V}) => #\1\2
+
+# 2. A glottal stop before a consonant was lost: ʔelib > ʔlib > lib.
+#ʔ(?={C}) => #
+
+# 3. Initial w and y before a consonant became the vowels u and i: wakal > wkal > ukal.
+#w(?={C}) => #u
+#y(?={C}) => #i
+
+# 4. The uvular q became the fricative x (as in Scottish loch).
+q -> x
+
+# 5. Notation back.
+K -> kw

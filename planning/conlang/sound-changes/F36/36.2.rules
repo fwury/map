@@ -1,0 +1,34 @@
+# Proto-Family 36 -> Proto-36.2 (the southern rainforest, about 3,200 years ago)
+XL = ȁ ȅ ȉ ȍ ȕ
+L = à è ì ò ù
+
+# 0. Notation: ng and ny are single sounds; c is the palatal stop.
+ng -> ŋ
+ny -> ɲ
+ph -> P
+th -> T
+kh -> K
+
+# 1. The extra-low tone merges with the low: five tones become four.
+{XL} -> {L}
+
+# 2. Chain shift of the stops (in this order):
+#    (a) the voiced stops b and d weaken to w and l;
+#    (b) the plain stops p, t, k, c become voiced b, d, g, j;
+#    (c) the aspirates lose their breath and become plain p, t, k.
+b -> w
+d -> l
+p -> b
+t -> d
+k -> g
+c -> j
+P -> p
+T -> t
+K -> k
+
+# 3. Final nasals fall together as ng.
+[mnŋ]# => ŋ#
+
+# 4. Notation back.
+ŋ -> ng
+ɲ -> ny

@@ -347,7 +347,7 @@ Tones are written as in the proto: double acute extra-high, acute high, no mark 
 
 *About 3.5 million speakers today · centred around 3°N 108°W · the wettest forest of the family, over 4,500 mm of rain a year, about 870 m · Proto-36.1 spoken about 3,500 years ago · farmers in forest clearings*
 
-Branch 36.1 lives in the wettest forest of the family, beside the Hanëinkhē of [[langfam-027n-0978w|Family 40]] and [[langfam-012s-1032w|Family 28]], the people from whom the family first took \**lőm*. It keeps all five tones and the six classifiers, and it has made the omen particle into a full mood of the verb, with a set of verbs for reading signs.
+Branch 36.1 lives in the wettest forest of the family, beside the Hanëinkhē of [[langfam-027n-0978w|Family 40]], from whose forebears the family first took \**lőm*, and of [[langfam-012s-1032w|Family 28]]. It keeps all five tones and the six classifiers, and it has made the omen particle into a full mood of the verb, with a set of verbs for reading signs.
 
 **Sound changes** (`36.1.rules`):
 1. **Chain shift of the fricatives.** An old *h* at the start of a word was lost; *s* became *h*; and the aspirated *th* became *s*. So \**hűng* (wind) became \**űng*, \**sím* (woman) \**hím*, \**thȁ* (stone) \**sȁ*.

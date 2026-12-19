@@ -1,0 +1,44 @@
+# Proto-Family 35 -> Proto-35.1 (the homeland mountains, about 3,500 years ago)
+# Mora timing is kept: no rule here adds or removes a mora.
+V = i e a o u
+FRONT = i e
+
+# 1. Voiced geminates become prenasalised stops; the nasal keeps the first mora.
+bb -> mb
+ḍḍ -> ṇḍ
+dd -> nd
+jj -> ñj
+gg -> ŋg
+
+# 2. The palatal stops become fricatives: c > sh, j > zh.
+c -> sh
+j -> zh
+
+# 3. Velars before a front vowel become palatal stops (a new c and j).
+kk -> cc / _{FRONT}
+k -> c / _{FRONT}
+g -> j / _{FRONT}
+
+# 4. Chain shift of the stops: dental t, d become ts, dz;
+#    then the retroflex stops ṭ, ḍ move forward to plain t, d.
+#    (The retroflex nasal, lateral and sibilant stay.)
+t -> ʦ
+d -> dz
+ṭ -> t
+ḍ -> d
+
+# 5. The rounded velars become lip sounds; the uvular q becomes a glottal stop.
+kw -> p
+gw -> b
+q -> ʔ
+
+# 6. Long e and o break into rising diphthongs (still two morae).
+ee -> ie
+oo -> uo
+
+# 7. s becomes h between vowels.
+({V})s(?={V}) => \1h
+
+# 8. Notation: ʦ is written ts, and the long ʦʦ is written tts.
+ʦʦ -> tts
+ʦ -> ts

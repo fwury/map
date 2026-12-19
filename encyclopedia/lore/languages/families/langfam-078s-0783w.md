@@ -259,3 +259,228 @@ The vocabulary is that of foragers and early gardeners in hill forest. It has wo
 - **Branch 26.2** (about 2 million, around 8°N 89°W, far to the north beside Family 8) lost much of its incorporation under contact with the isolating languages of Family 8, and its nouns now stand free. The wearing-away suffix became a remote past: "long ago" is "worn away".
 - **Branches 26.3–26.6** (together about 3 million, around 0–9°N and 69–78°W) turned the lateral affricates into *k* and *k'*, a change also known on Earth, and lost the voiceless *lh*.
 - **Branches 26.7–26.9** (together about 700,000, around 28–32°N, in temperate forest) are the only ones with snow. They called it "rain that wears away", from \**tlotlo* and \**-tl'ay*.
+
+## The branches
+
+Family 26 is at least 9,000 years old, and its speakers are [[nukhkhe]], whose generations are half as long as human ones. Counted in generations it is as old as a human family of fifteen or more thousand years, older than any family on Earth that linguists can prove. Its branches are therefore further apart than the branches of Afroasiatic. Distant branches share perhaps a sixth to a quarter of a hundred-word list, and many of those cognates are hard to see: Proto-26.1 \**tl'um* and Proto-26.2 \**lóma* are the same word for "head". What holds the family together is a small core: the ergative ending \**-k'e*, the person prefixes, the done suffix \**-ki*, and above all the wearing-away suffix \**-tl'ay*, which survives in every branch, though not always with its old meaning.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-26.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise. The branch protos are much younger than the family: about 3,000 to 3,500 years old, set off from it by five thousand years of unrecorded change.
+
+**Subgrouping.** Four groups can be told apart, and one branch stands alone:
+- **Homeland** (26.1) stayed in the hills of the first home. It keeps the incorporation, the ejectives and the lateral affricates.
+- **Eastern** (26.3, 26.4, 26.5, 26.6) went east into rainforest and dry forest. All of them turned *tl* and *tl'* into *k* and *k'* and lost the voiceless *lh*.
+- **Northwestern** (26.2, 26.10, 26.12) went north beside the farmers of Family 8. All of them turned their ejectives into high tone, and all have lost most of the incorporation.
+- **Savanna** (26.11, 26.13, 26.14) lives on the dry grasslands between. They share a new plural, made by doubling the first syllable, from \**hoholo* (many).
+- **Northern** (26.7, 26.8, 26.9) went far north into temperate forest, the only branches with snow, which they call "rain that wears away".
+
+```
+Proto-Family 26 (about 9,000 years ago or earlier, around 8°S 78°W)
+├── Homeland
+│   └── 26.1   (Proto-26.1 about 3,000 years ago)
+├── Eastern (split about 7,500 years ago)
+│   └── 26.3, 26.4, 26.5, 26.6
+├── Northwestern (split about 7,000 years ago)
+│   ├── 26.2   (about 3,500 years ago)
+│   └── 26.10, 26.12
+├── Savanna (split about 6,500 years ago)
+│   └── 26.11, 26.13, 26.14
+└── Northern (split about 6,000 years ago, perhaps from the Savanna group)
+    └── 26.7, 26.8, 26.9
+```
+
+The higher branching is uncertain. At this depth the groups can be shown, but not how they relate to one another.
+
+### Comparing the branches
+
+An apostrophe marks an ejective. In 26.2 an acute accent marks high tone; other syllables are low.
+
+| Proto | 26.1 | 26.2 | Meaning |
+|---|---|---|---|
+| \**tlehi* | tleh | lehi | person |
+| \**kʷ'atlo* | kʷ'atl | kpálə | man |
+| \**tsewa* | tsew | tsewa | woman |
+| \**tsoxi* | tsux | tsohi | child |
+| \**tl'oma* | tl'um | lóma | head |
+| \**xoti* | xud | hoti | eye |
+| \**t'ana* | t'an | tána | ear |
+| \**pilo* | pil | pilə | hand |
+| \**kʷito* | kʷid | kpitə | foot |
+| \**lhemo* | lhem | lemə | blood |
+| \**meʔa* | meʔ | mee | water |
+| \**tlotlo* | tlutl | lolə | rain |
+| \**tl'eka* | tl'eg | léka | stone |
+| \**tsoma* | tsum | tsoma | fire |
+| \**naxo* | nax | nahə | sun |
+| \**ts'ili* | ts'il | tsíli | star |
+| \**k'olo* | k'ul | kólə | pot |
+| \**t'ape* | t'ab | tápə | house |
+| \**xʷen* | wen | fe | know |
+| \**kʷ'ip* | kʷ'ip | kpí | take |
+| \**tlix* | tlix | li | break |
+| \**holi* | hul | holi | die |
+| \**k'ese* | k'es | késə | two |
+
+**Main sound correspondences.** "∅" means the sound was lost.
+
+| Proto | 26.1 | 26.2 |
+|---|---|---|
+| \**p*, \**t*, \**k*, \**kʷ* | b, d, g, gʷ between vowels; else kept | p, t, k, kp |
+| ejectives \**t'*, \**k'*, \**ts'*, \**tl'*, \**kʷ'* | kept | t, k, ts, l, kp, with high tone on the next vowel |
+| \**tl* | tl | l |
+| \**lh* | lh | l |
+| \**x* | x | h |
+| \**xʷ* | w | f |
+| \**o* | u | o; ə at the end |
+| \**e* | e | e; ə at the end |
+| final vowel after one consonant | ∅ | kept |
+| final consonant | kept | ∅ |
+| \**VʔV* | Vʔ (final vowel lost) | long vowel |
+
+### Branch 26.1
+
+*About 5.9 million speakers today · centred around 6°S 79°W, in the homeland hills · tropical dry forest about 900 m up, with rainforest in the wetter valleys · Proto-26.1 spoken about 3,000 years ago · hill farmers*
+
+Branch 26.1 never left the hills of the first home. It is the largest branch and the most conservative in grammar: it keeps the incorporation, the ergative, and the wearing-away aspect, which it has extended to illness and old age. Its sounds, though, have changed a great deal. It lost the last vowel of most words and made new voiced stops, so it looks quite unlike the long, vowel-final words of the proto.
+
+**Sound changes** (`26.1.rules`):
+1. *o* became *u*, filling the empty high back place: \**k'olo* (pot) became \**k'ulo*, and then \**k'ul*.
+2. **Voicing.** Plain stops became voiced between vowels; ejectives did not. \**t'ape* (house) became \**t'abe*, \**xoti* (eye) \**xudi*, \**kʷito* (foot) \**kʷidu*. The family had had no voiced stops before.
+3. **Apocope.** A final vowel after a single consonant was lost, since the stress always stood on the syllable before it. \**tlehi* (person) became \**tleh*, \**t'abe* \**t'ab*, \**xudi* \**xud*. The rule also cut the last vowel of an ending after a vowel: the ergative \**-k'e* became *-k'*, the done \**-ki* became *-k*, the polite \**-he* became *-h*. After a consonant they kept their vowel.
+4. The rounded fricative *xʷ* became *w*: \**xʷen* (know) became \**wen*.
+
+**Grammar.**
+- **Free and bound stems.** Rule 3 took the last vowel only at the end of a word. Inside a verb, or before an ending, a noun kept it. So most nouns now have two stems, a short free one and a longer bound one: \**t'ab* "house", but \**t'abe-k'* "house (ergative)" and \**tsi-t'abe-yesa-k* "I did house-building". Learners must learn both, and the bound stem is how scholars recover the old vowels.
+- **Endings with two shapes.** For the same reason the endings have a short form after a vowel and a full one after a consonant: \**yesa-k* "made" but \**tlix-ki* "broke".
+- **Wearing away, extended.** \**-tl'ay* now covers illness and age. "To grow old" is \**tsaw-tl'ay*, "to live wearing away", and a failing body part is incorporated into \**husa* (lie): \**tsi-xudi-husa-tl'ay*, "my eyes are failing" ("I eye-lie wearing away"). A sick person is never said to be "ill" with a plain verb; that would sound as if the illness had snapped them.
+- Incorporation, the ergative and the verb-final order are unchanged.
+
+| Proto-26.1 | Gloss | Translation |
+|---|---|---|
+| \**Selu-k' k'ul tlix-ki.* | sibling-ERG pot break-DONE | The brother (or sister) broke the pot. |
+| \**Lhas tsaw-tl'ay.* | grandparent live-WEAR | Grandmother is growing old. |
+
+**New words.**
+- **Farming.** As the branch took up field crops, it borrowed from the early farmers of [[langfam-009s-1129w|Family 2]] who reached the eastern foot of the hills, in forms close to Proto-2.1: \**nam* (grain) from *nama-wo*, \**kab* (field) from *gaɓa-ɗɛ*, \**tsem* (hoe) from *jɛ̄mbe-ɗɛ*. The endings were dropped, as 26.1 drops its own final vowels.
+- **Numbers.** The tally words became numerals. Four is \**k'es-k'es* (two two), five \**pil* (hand), and ten \**tsex-pil*, "a notched hand", the mark cut on a tally stick for every ten.
+- **Illness words** built on \**-tl'ay*: \**lhem-tl'ay* (fever, "the blood is wearing away"), \**hew-tl'ay* (a cough that lingers).
+
+**Speech and use.**
+- The year of mourning is kept: the dead "are wearing away" (\**huli-tl'ay*, with the bound stem) for a year, then "have worn away", and the name is free.
+- Old people are spoken of only with the wearing-away aspect. To say that a grandparent "is old" with a plain verb is to say they are already gone.
+- Debts are still kept on tally sticks, and breaking the stick ends them: \**tsex tlix-ki*.
+
+**Words.**
+
+| Proto-Family 26 | Proto-26.1 | Meaning |
+|---|---|---|
+| \**tlehi* | \**tleh* | person |
+| \**kʷ'atlo* | \**kʷ'atl* | man |
+| \**tsewa* | \**tsew* | woman |
+| \**hiyo* | \**hiy* | mother |
+| \**selo* | \**sel* | sibling |
+| \**lhase* | \**lhas* | grandparent |
+| \**tsele* | \**tsel* | name |
+| \**tl'oma* | \**tl'um* | head |
+| \**xoti* | \**xud* | eye |
+| \**lepa* | \**leb* | mouth |
+| \**kʷito* | \**kʷid* | foot |
+| \**tsaki* | \**tsag* | bone |
+| \**meʔa* | \**meʔ* | water |
+| \**tlotlo* | \**tlutl* | rain; the wet season |
+| \**tl'eka* | \**tl'eg* | stone |
+| \**tl'aya* | \**tl'ay* | grit, fine dust |
+| \**tsapo* | \**tsab* | daub wall |
+| \**lhapi* | \**lhab* | leaf |
+| \**ts'ota* | \**ts'ud* | night |
+| \**tl'opo* | \**tl'ub* | tuber |
+| \**kopa* | \**kub* | gourd |
+| \**t'eke* | \**t'eg* | stone blade |
+| \**t'ape* | \**t'ab* (bound \**t'abe-*) | shelter, house |
+| \**xʷen* | \**wen* | know, remember |
+| \**hoholo* | \**huhul* | many |
+
+### Branch 26.2
+
+*About 2.0 million speakers today · centred around 8°N 89°W · upland rainforest and dry forest, about 970 m · Proto-26.2 spoken about 3,500 years ago · farmers and specialist foragers*
+
+Branch 26.2 lives far to the north of the homeland, beside branch 8.10 of [[langfam-084n-0920w|Family 8]], in the old heartland of that farming family. For thousands of years the two peoples shared valleys, and most 26.2 speakers could speak the Family 8 language as well. Family 8 is isolating and tonal, with simple consonant-and-vowel syllables. 26.2 went the same way: it lost much of its incorporation, its nouns now stand free, its syllables are open, and it has tone.
+
+**Sound changes** (`26.2.rules`):
+1. **Tonogenesis.** A vowel after an ejective took a high tone, and the ejective lost its glottal closure. \**t'ana* (ear) became \**tána*, \**k'olo* (pot) \**kólo*. Tone now does the work the ejectives did: \**ló* "knot" (from \**tl'ok*) against \**lo* "carry" (from \**lhok*).
+2. All the laterals fell together as *l*: \**tlix* (break) became \**lix*, \**lhemo* (blood) \**lemo*, \**tl'oma* (head) \**lóma*.
+3. **Labial-velars.** *kʷ* became *kp*, made with lips and tongue-back closed at once, as in Family 8, and *xʷ* became *f*: \**kʷ'atlo* (man) became \**kpálo*, \**xʷen* (know) \**fen*.
+4. *x* became *h*: \**xoti* (eye) became \**hoti*.
+5. A glottal stop between vowels was lost and the two vowels fused into one long vowel: \**meʔa* (water) became \**mee*, \**taʔo* (father's sister) \**taa*.
+6. A short final *e* or *o*, always unstressed, became *ə*: \**kpálo* became \**kpálə*, \**t'ape* \**tápə*.
+7. **Open syllables.** Every final consonant was lost, at the end of a word and at the end of a root before an ending: \**tlix* (break) became \**li*, \**mox* (dark) \**mo*, \**xʷen* \**fe*. The many short verbs of the proto became single syllables, and several fell together: \**xot* (see) became \**ho*, \**lep* (say) and \**letl* (tell) both \**le*.
+
+**Grammar.**
+- **Incorporation given up.** Bilingual speakers built their sentences on the Family 8 pattern, with every noun free. Incorporation survives only in a few fixed verbs, such as \**tsi-kólo-yesa-ki* "I made pots", now one word for "be a potter". The person prefixes remain.
+- **An optional ergative.** The order subject–object–verb, shared with Family 8, now shows who did what, and \**-ké* (from \**-k'e*) is used only when the doer is unexpected or stressed, "it was the man who broke it". Earth's Tibetan languages use their ergative in much the same way.
+- **Serial verbs** for instruments and helpers, as in Family 8: "man blade take food cut".
+- **The remote past.** The wearing-away suffix, now \**-lá*, became a remote past: "long ago" is "worn away". Stories of the forebears are told in it from start to end.
+
+| Proto-26.2 | Gloss | Translation |
+|---|---|---|
+| \**Kpálə kólə li-ki.* | man pot break-DONE | The man broke the pot. |
+| \**Kpálə-ké kólə li-ki.* | man-ERG pot break-DONE | It was the man who broke the pot. |
+| \**Kpálə tékə kpí tosa té-ki.* | man blade take food cut-DONE | The man cut the food with a blade. |
+| \**Lasə tápə yesa-lá.* | grandparent house make-REMOTE | Long ago, grandmother built the house. |
+
+**New words.**
+- **From Family 8** (branch 8.10 and its forebears), for crops and clearings: \**pəlo* (grain) from *ɓə¹lo²*, \**kúta* (field) from *gu³da¹*. Family 8's high tone became 26.2's high tone and its other tones low, and its implosives and voiced stops, which 26.2 lacks, became plain stops.
+- **Sound-words** (vivid words for sounds and sights, often doubled), a habit of Family 8: \**kpukpu* (the thud of a falling fruit), \**sisisi* (a snake in the leaves).
+- **A vague demonstrative**, \**ʔa*, after a noun: "a thing of the kind we know", from the Family 8 demonstrative \**ʔa²* (known, not sensed now). It took over the politeness that incorporation used to carry (see below).
+- \**mee* (water, from \**meʔa*) is also the word for a spring, since the forest has many.
+
+**Speech and use.**
+- **Politeness by vagueness.** Without incorporation, a request names a particular thing and sounds like a demand. 26.2 speakers add \**ʔa*: \**tékə ʔa kó-kpí-hə*, "may I take a blade, of the known kind", which leaves the owner free to offer any blade or none.
+- **Telling in the remote past.** The stories that "keep things from wearing away" are now told entirely in the remote past. The teller still closes with the old line, "so that it does not wear away", and the listeners repeat the last sentence back.
+- Many 26.2 speakers also use the sense demonstratives of their Family 8 neighbours when speaking that language, but not in their own.
+
+**Words.**
+
+| Proto-Family 26 | Proto-26.2 | Meaning |
+|---|---|---|
+| \**tlehi* | \**lehi* | person |
+| \**kʷ'atlo* | \**kpálə* | man |
+| \**kʷ'eya* | \**kpéya* | father |
+| \**taʔo* | \**taa* | father's sister |
+| \**lhase* | \**lasə* | grandparent |
+| \**tl'oma* | \**lóma* | head |
+| \**xoti* | \**hoti* | eye |
+| \**t'ana* | \**tána* | ear |
+| \**kʷito* | \**kpitə* | foot |
+| \**paxa* | \**paha* | skin |
+| \**meʔa* | \**mee* | water |
+| \**tlotlo* | \**lolə* | rain; the wet season |
+| \**tl'eka* | \**léka* | stone |
+| \**t'ilo* | \**tílə* | forest |
+| \**ts'ota* | \**tsóta* | night |
+| \**ts'ets'e* | \**tsétsé* | termite |
+| \**k'ama* | \**káma* | honey |
+| \**k'olo* | \**kólə* | pot |
+| \**kʷ'ala* | \**kpála* | ochre; red |
+| \**t'elh* | \**té* | light, pale |
+| \**xʷen* | \**fe* | know, remember |
+| \**kʷ'ip* | \**kpí* | take |
+| \**kʷ'ox* | \**kpó* | dig |
+| \**tlix* | \**li* | break |
+| \**hoholo* | \**hoholə* | many |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 26.3 | 940,000 | 9°N 72°W | coastal rainforest; farmers and specialist foragers | Eastern. *tl* and *tl'* became *k* and *k'*, and *lh* was lost, as in all its group; it also lost the ergative ending and marks the doer by a prefix alone. |
+| 26.4 | 780,000 | 0° 69°W | dry forest and savanna; farmers | Eastern. Has the group's *k* for *tl*; turned the wearing-away suffix into a mark of the dry season's slow work: crops ripening, rivers falling. |
+| 26.5 | 720,000 | 6°N 72°W | dry forest and rainforest; farmers | Eastern. Has the group's *k* for *tl*; built a full set of number words from tally words, the only branch to count past ten in words. |
+| 26.6 | 540,000 | 5°N 78°W | dry forest; farmers | Eastern, the westernmost of its group. Has the group's *k* for *tl*; its incorporated nouns became noun-class prefixes on the verb, so that every verb shows the kind of thing it acts on. |
+| 26.7 | 340,000 | 32°N 79°W | temperate broadleaf forest, cold winters; farmers | Northern. Snow is "rain that wears away"; it extended the aspect to the seasons, so that autumn is "the year wearing away". |
+| 26.8 | 210,000 | 28°N 85°W | temperate forest and wooded steppe; farmers | Northern. Shares the snow word; lost the ejectives entirely, without tone, so that its words are the plainest-sounding of the family. |
+| 26.9 | 150,000 | 30°N 75°W | temperate forest and cold desert; farmers, a few herders | Northern. Shares the snow word; its herders count animals with knots on a cord, and \**tl'ok* (knot) became the word for a head of livestock. |
+| 26.10 | 140,000 | 10°N 87°W | upland dry forest; farmers | Northwestern. Has the group's high tone from ejectives, and a second, low tone from old final glottal stops. |
+| 26.11 | 110,000 | 3°N 86°W | savanna; farmers | Savanna. Plural by doubling the first syllable; verb-initial order, unique in the family. |
+| 26.12 | 100,000 | 12°N 84°W | lowland dry forest; farmers | Northwestern. Tone from ejectives; it lost the wearing-away suffix as a verb ending and kept it only as a word for "old, worn". |
+| 26.13 | 50,000 | 2°N 85°W | savanna; farmers | Savanna. Plural by doubling; turned *lh* into *s* and *tl* into *ts*. |
+| 26.14 | 31,000 | 3°N 80°W | savanna; herders | Savanna. Plural by doubling; the only herding branch, it uses the wearing-away aspect for a herd that is slowly dwindling. |

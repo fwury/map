@@ -266,3 +266,212 @@ The vocabulary is that of foragers and trappers in cold, misty forest, with many
 - **Branch 35.3** (about 660,000, around 8°S 84°W, in lower and warmer dry forest beside Family 26) is drifting back to subject–object–verb under its neighbours' influence, and uses the old order only when the object is a topic: the cycle has turned full circle.
 - **Branch 35.4** (about 330,000, around 16°S 87°W, the highest and coldest branch, near 1,950 m) made the echo-calls into a whistled register that can carry whole sentences, counted in morae.
 - **Branch 35.5** (about 300,000, around 13°S 86°W) merged "gone" and "beyond" into one absent demonstrative and keeps only "not yet" apart.
+
+## The branches
+
+Family 35 is at least 9,000 years old, and its speakers are [[nukhkhe]], whose generations are half as long as human ones. In generations it is as old as a human family of fifteen or more thousand years, beyond the reach of Earth's comparative method. Its five branches all live within a few hundred kilometres of the homeland, in the same misty mountains, and they agree on more of the grammar than the age would suggest: the case endings, the ergative, the object-first order and the absent demonstratives. But their sounds have drifted very far. Distant branches share perhaps a fifth of a hundred-word list, and the shared words often look quite different: Proto-35.1 \**tsiiru* and Proto-35.2 \**θíru* are the same word for "tree", and \**ʔottu* and \**kotu* the same word for "head". The two large branches went opposite ways over timing: 35.1 kept the mora-counted rhythm of the proto, and 35.2 gave it up for a pitch accent.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-35.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise. The branch protos are much younger than the family: about 3,000 years old.
+
+**Subgrouping.** Three groups can be told apart:
+- **Upland** (35.1, 35.4) kept the mora timing and the echo-calls. Both turned voiced geminates into prenasalised stops (\**ṭobbo* > *tombo*).
+- **Southwestern** (35.2, 35.5) lost the mora timing. Both turned the dental *t* into *θ*, as in English *thin*, and lost the curl of the retroflex nasal and lateral.
+- **Eastern** (35.3) lives alone in the lower, warmer forest beside Family 26.
+
+```
+Proto-Family 35 (about 9,000 years ago or earlier, around 10°S 87°W)
+├── Upland (split about 7,000 years ago)
+│   ├── 35.1   (Proto-35.1 about 3,000 years ago)
+│   └── 35.4
+├── Southwestern (split about 6,500 years ago)
+│   ├── 35.2   (about 2,800 years ago)
+│   └── 35.5
+└── Eastern (split about 7,500 years ago)
+    └── 35.3
+```
+
+### Comparing the branches
+
+A dot below marks a retroflex sound in 35.1 (as in the proto); doubled letters are long. In 35.2 an acute accent marks the accented syllable, which comes from an old long vowel.
+
+| Proto | 35.1 | 35.2 | Meaning |
+|---|---|---|---|
+| \**ṇaaku* | ṇaaku | náku | person |
+| \**ṭobbo* | tombo | tobo | man |
+| \**yeeṣi* | yieṣi | yéshi | woman |
+| \**cuppi* | shuppi | chupi | child |
+| \**qoṭṭu* | ʔottu | kotu | head |
+| \**meeli* | mieli | méli | eye |
+| \**kuuja* | kuuzha | kúja | ear |
+| \**ḍiiku* | diiku | díku | foot |
+| \**ṭikki* | ticci | tiki | bone |
+| \**ṇaara* | ṇaara | nára | blood |
+| \**jaaḷu* | zhaaḷu | jálu | water |
+| \**ṭippa* | tippa | tipa | rain |
+| \**saaṇa* | saaṇa | sána | echo |
+| \**tuḷa* | tsuḷa | θula | stone |
+| \**tiiru* | tsiiru | θíru | tree |
+| \**jiiri* | zhiiri | jíri | fire |
+| \**kiṇṇe* | ciṇṇe | kine | star |
+| \**qoqqo* | ʔoʔʔo | koko | night |
+| \**kweeṇa* | pieṇa | péna | climb |
+| \**ḍaṭṭa* | datta | data | kill |
+| \**ʔaaṇṇa* | ʔaaṇṇa | ána | live |
+| \**kwiila* | piila | píla | four |
+| \**keḷḷo* | ceḷḷo | kelo | twenty |
+
+**Main sound correspondences.**
+
+| Proto | 35.1 | 35.2 |
+|---|---|---|
+| \**t*, \**d* | ts, dz | θ, ð |
+| \**ṭ*, \**ḍ* | t, d | t, d |
+| \**ṇ*, \**ḷ* | ṇ, ḷ | n, l |
+| \**ṣ* | ṣ | sh |
+| \**c*, \**j* | sh, zh | ch, j |
+| \**k*, \**g* before *i* or *e* | c, j | k, g |
+| \**kw*, \**gw* | p, b | kw, gw; *p* before *i* or *e* |
+| \**q* | ʔ | k |
+| \**bb*, \**ḍḍ*, \**gg* | mb, ṇd, ŋg | b, d, g |
+| other long consonants | kept | short |
+| \**ee*, \**oo* | ie, uo | é, ó |
+| other long vowels | kept | accented short vowel; short at the end of a word |
+| \**s* between vowels | h | s |
+
+### Branch 35.1
+
+*About 2.5 million speakers today · centred around 10°S 86°W, around the homeland · cold mountain rainforest about 1,650 m up, with dry forest below and páramo on the crests · Proto-35.1 spoken about 3,000 years ago · trappers and specialist foragers, with gardens*
+
+Branch 35.1 stayed in the mist of the homeland. It keeps the fronting length, all three absent demonstratives and the echo-calls, and it keeps the mora timing on which the calls depend: none of its sound changes added or took away a mora. Its consonants, though, went through a chain shift that gives it a look of its own.
+
+**Sound changes** (`35.1.rules`):
+1. **Prenasalisation.** Long voiced stops became a nasal and a stop. The nasal keeps the first mora, so the word's length is unchanged: \**ṭobbo* (man) became \**ṭombo*, \**ṣaggo* (spear) \**ṣaŋgo*.
+2. The palatal stops became fricatives: *c* > *sh*, *j* > *zh* (as in *measure*). \**cuppi* (child) became \**shuppi*, \**jiiri* (fire) \**zhiiri*.
+3. *k* and *g* before *i* or *e* became palatal stops, a new *c* and *j*: \**kiṇṇe* (star) became \**ciṇṇe*, \**ṭikki* (bone) \**ṭicci*.
+4. **Chain shift.** The dental *t* and *d* became the affricates *ts* and *dz*: \**tiiru* (tree) became \**tsiiru*. The retroflex stops *ṭ* and *ḍ* then moved forward into the empty places as plain *t* and *d*: \**ṭobbo* became \**tombo*, \**ḍiiku* (foot) \**diiku*. The retroflex nasal, lateral and sibilant stayed.
+5. The rounded velars became lip sounds, *kw* > *p* and *gw* > *b*, and the uvular *q* became a glottal stop: \**kweeṇa* (climb) became \**pieṇa*, \**gwaaḍi* (father) \**baadi*, \**qoṭṭu* (head) \**ʔottu*.
+6. Long *ee* and *oo* broke into the rising diphthongs *ie* and *uo*, still two morae: \**meeli* (eye) became \**mieli*, \**pooṇa* (tuber) \**puoṇa*.
+7. *s* became *h* between vowels: \**ṇiise* (know) became \**ṇiihe*.
+
+**Grammar.**
+- **Subject prefixes.** In object–subject–verb order, the subject stands right before the verb. The ergative pronouns there wore down and fused with the verb, just as the object pronoun \**ṭaa* had fused at its end long before: \**ñii-ṇi* became the prefix \**ñiṇ-* (I), \**wuu-ṇi* \**wuṇ-* (you), \**ñuo-ṇi* \**ñoṇ-* (we). Third persons have no prefix. The verb now shows both persons, the subject in front and the object behind, and free pronouns are used only for stress.
+- **The fronting length** is kept: \**maade* (deer) becomes \**maadie* at the head of a transitive clause. Under rule 6, the added mora shows as a diphthong.
+- The absent demonstratives \**daa* (gone), \**ḷuu* (beyond) and \**shie* (not yet) are kept, with the tense work they do in the noun phrase.
+
+| Proto-35.1 | Gloss | Translation |
+|---|---|---|
+| \**Maadie ñiṇ-datta-ri-ta.* | deer.FRONT 1SG.ERG-kill-PST-3SG | I killed the deer. |
+| \**Ḷuu baaḷe ṇuura-du ʔaa-ta.* | DEM.BEYOND spouse valley-LOC be-3SG | My spouse is (away) in the valley. |
+
+**New words.**
+- **Daub walls.** From the hill farmers of [[langfam-078s-0783w|Family 26]] (branch 26.1) 35.1 learned to build walls of clay and sticks, and took the word: \**tsaabu* from 26.1 *tsab*. It was given a long vowel, since every 35.1 word must have at least two morae.
+- **Trapping.** Old words took new jobs: \**koḷa* (snare) is now any trap, and \**kata* (cord) the trigger line of a deadfall. A good trapping ground is \**shie maade*, "the deer not yet", a place where deer are expected.
+- **Gardens.** \**puoṇa* (tuber) now covers the root crops grown in clearings below the mist, which 35.1 speakers learned to plant in its later centuries.
+
+**Speech and use.**
+- The echo-calls are kept, and the household patterns of long and short morae are now also inherited as personal names: a child takes its household's call with one mora changed.
+- Topic-first talk is kept, and the listener's echo of the topic is now expected even in a quarrel. Refusing to echo is the strongest way to end a conversation.
+- The new subject prefixes have made free pronouns into a mark of emphasis. Saying \**ñii-ṇi* "I myself" before a verb that already has \**ñiṇ-* sounds like boasting.
+
+**Words.**
+
+| Proto-Family 35 | Proto-35.1 | Meaning |
+|---|---|---|
+| \**ṭobbo* | \**tombo* | man |
+| \**yeeṣi* | \**yieṣi* | woman |
+| \**cuppi* | \**shuppi* | child |
+| \**gwaaḍi* | \**baadi* | father |
+| \**ṭekka* | \**tekka* | father's sister |
+| \**qoṭṭu* | \**ʔottu* | head |
+| \**kuuja* | \**kuuzha* | ear |
+| \**ṭikki* | \**ticci* | bone |
+| \**ḷaasu* | \**ḷaahu* | frost |
+| \**kwaṭṭi* | \**patti* | stream |
+| \**ḍoŋŋa* | \**doŋŋa* | ridge |
+| \**tuḷḷa* | \**tsuḷḷa* | cliff |
+| \**ṣeggi* | \**ṣeŋji* | cane |
+| \**poṭṭo* | \**potto* | hearth |
+| \**ṭeeli* | \**tieli* | day |
+| \**jooḍa* | \**zhuoda* | year |
+| \**qaṭṭi* | \**ʔatti* | the cold season |
+| \**gwaaṇa* | \**baaṇa* | frog |
+| \**goḍḍi* | \**goṇdi* | nut |
+| \**ciiṇi* | \**shiiṇi* | berry |
+| \**keṣṣi* | \**ceṣṣi* | stone blade |
+| \**pooso* | \**puoho* | make |
+| \**ŋoomo* | \**ŋuomo* | sleep |
+| \**ḷoḍḍa* | \**ḷoṇda* | die |
+| \**qiṣṣa* | \**ʔiṣṣa* | red |
+
+### Branch 35.2
+
+*About 2.0 million speakers today · centred around 12°S 88°W · the wettest mountains of the family, about 1,750 m, temperate rainforest with Mediterranean scrub on the coastward slopes · Proto-35.2 spoken about 2,800 years ago · specialist foragers and traders, with some farming*
+
+Branch 35.2 lives southwest of the homeland, in the wettest mountains of the family, where the ranges come down toward the sea. Its speakers traded down the slopes with the farmers of [[langfam-009s-1129w|Family 2]], who hold more than half of the family's borders, and took words for grain and fields from them. Its great change was the loss of the mora timing. Long vowels at the ends of words shortened, which took away the fronting length, and the remaining long vowels and consonants were replaced by a single accented syllable.
+
+**Sound changes** (`35.2.rules`):
+1. A long vowel at the end of a word shortened: \**ʔaa* (be) became \**ʔa*, \**ṭuu* (go) \**ṭu*. The fronted object \**maaḍee* is now no different from plain \**maaḍe* (deer).
+2. Long consonants became short: \**ṭobbo* (man) became \**ṭobo*, \**saṇṇa* (mist) \**saṇa*.
+3. **Accent for length.** The remaining long vowels shortened and took a high pitch, so that a word has one accented syllable or none: \**ṇaaku* (person) became \**ṇáku*, \**meeli* (eye) \**méli*. Where the proto had told words apart by length, 35.2 tells them apart by accent: \**sána* "echo" against \**sana* "mist".
+4. The dentals became fricatives: *t* > *θ* (as in *thin*), *d* > *ð* (as in *this*). \**tiiru* (tree) became \**θíru*, \**tuḷa* (stone) \**θula*.
+5. The retroflexes lost their curl: *ṭ* and *ḍ* became plain *t* and *d*, *ṇ* and *ḷ* fell together with *n* and *l*, and *ṣ* became *sh*. \**ṭippa* (rain) became \**tipa*, \**yeeṣi* (woman) \**yéshi*.
+6. The palatal *c* is now an affricate, written *ch*; *q* became *k*; and *kw* became *p* before *i* or *e*: \**cuppi* (child) became \**chupi*, \**qoṭṭu* (head) \**kotu*, \**kweeṇa* (climb) \**péna*.
+7. A glottal stop at the start of a word was lost: \**ʔoṇṇe* (grandparent) became \**one*.
+
+**Grammar.**
+- **Object–subject–verb without the length.** Rule 1 erased the fronting length, the old sign of a fronted object. The order survives all the same, held in place by the ergative \**-ni* on the subject and by the verb's agreement with the object, \**-ta*, \**-to* and the rest.
+- **A "beyond" evidential.** The demonstrative \**lu* (that, beyond: it exists out of sight) moved onto the verb as a prefix, \**lu-*, for events the speaker did not see. In a land where mist hides most of the world, much of what anyone reports happened out of sight, and saying so became a matter of grammar. Unmarked verbs are now taken as seen.
+- **"Gone" as remote past.** \**da* (gone) followed it as \**da-*, a prefix for the distant past, beside the old past suffix \**-ri* for recent events.
+
+| Proto-35.2 | Gloss | Translation |
+|---|---|---|
+| \**Máde tobo-ni data-ri-ta.* | deer man-ERG kill-PST-3SG | The man killed the deer (I saw it). |
+| \**Máde tobo-ni lu-data-ri-ta.* | deer man-ERG BEYOND-kill-PST-3SG | The man killed the deer (out of my sight). |
+
+**New words.**
+- **Grain and fields**, from the Family 2 farmers below the mountains, in forms close to Proto-2.1: \**gabade* (field) from *gaɓa-ɗɛ*, \**namawo* (grain) from *nama-wo*, \**jembe* (hoe) from *jɛ̄mbe-ɗɛ*. 35.2 has no implosives, so *ɓ* and *ɗ* became *b* and *d*. The Family 2 class endings were not understood and became part of the word, except in "hoe", where the ending was dropped.
+- **Renamings.** Rule 2 made \**saṇṇa* (mist) and \**saṇa* (moss) both \**sana*. "Mist" kept it, and moss became \**θíru-sana*, "tree mist". \**tuḷa* (stone) and \**tuḷḷa* (cliff) both became \**θula*, and the cliff is now \**θula-doŋa*, "stone ridge".
+- **The coast.** The sea, seen from the slopes but seldom reached, is \**jálu-ráwa*, "water sky".
+
+**Speech and use.**
+- The echo-calls gave way with the morae. Calls across the valleys are now accent patterns: a household is known by where its call puts the high pitch.
+- **Seen or not seen.** A trader who leaves out \**lu-* claims to have seen the thing. Getting it wrong in a bargain is lying, and the proverb says "a trader's mist is thicker than the valley's".
+- The greeting with the topic of the visit is kept: \**i dúyi*, "this shelter", echoed by the host.
+
+**Words.**
+
+| Proto-Family 35 | Proto-35.2 | Meaning |
+|---|---|---|
+| \**ṇaaku* | \**náku* | person |
+| \**yoḷḷe* | \**yole* | mother |
+| \**ŋaaru* | \**ŋáru* | mother's brother |
+| \**ḷiiṇa* | \**lína* | sibling |
+| \**ʔoṇṇe* | \**one* | grandparent |
+| \**baaḷe* | \**bále* | spouse |
+| \**ṣaba* | \**shaba* | mouth |
+| \**maaga* | \**mága* | hand; five |
+| \**huuyi* | \**húyi* | breath |
+| \**ṭippa* | \**tipa* | rain |
+| \**ḷaasu* | \**lásu* | frost |
+| \**ṇuura* | \**núra* | valley |
+| \**guuḍa* | \**gúda* | cave |
+| \**tiiru* | \**θíru* | tree |
+| \**kuṣṣu* | \**kushu* | smoke |
+| \**ŋuuḷi* | \**ŋúli* | the great moon; a month |
+| \**raawa* | \**ráwa* | sky |
+| \**ṣiiḷa* | \**shíla* | bird |
+| \**ḷoṣṣo* | \**losho* | snake |
+| \**ñaaga* | \**ñága* | honey |
+| \**ḍuuyi* | \**dúyi* | shelter |
+| \**ṇiise* | \**níse* | know |
+| \**ʔaaṇṇa* | \**ána* | live |
+| \**qiṣṣa* | \**kisha* | red |
+| \**yiiwo* | \**yíwo* | green, blue |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 35.3 | 660,000 | 8°S 84°W | lower, warmer dry forest and savanna, about 1,000 m; farmers | Eastern. Drifting back to subject–object–verb under its Family 26 neighbours, and uses the old order only when the object is a topic: the cycle has turned full circle. It also lost the retroflexes altogether, merging them with the dentals. |
+| 35.4 | 330,000 | 16°S 87°W | the highest and coldest land, about 1,950 m, with páramo; specialist foragers | Upland, with 35.1: prenasalised geminates and full mora timing. It made the echo-calls into a whistled register that can carry whole sentences, counted in morae. |
+| 35.5 | 300,000 | 13°S 86°W | temperate and tropical rainforest; foragers and farmers | Southwestern, with 35.2: *θ* for *t*. Merged "gone" and "beyond" into one absent demonstrative and keeps only "not yet" apart. |

@@ -1,0 +1,21 @@
+# Proto-Family 24 -> Proto-24.2 (the western island coasts, about 3,500 years ago)
+V = a e i o u
+VD = b d g
+FR = v ð gh
+VDF = b d g
+VLF = p t k
+
+# 1. The uvular q became a glottal stop.
+q -> ʔ
+
+# 2. Single voiced stops between vowels became fricatives (long ones stayed stops).
+({V})b(?={V}) => \1v
+({V})d(?={V}) => \1ð
+({V})g(?={V}) => \1gh
+
+# 3. Voiced stops at the end of a word lost their voice.
+{VDF} -> {VLF} / _#
+
+# 4. The affricate c (ts) became s; j (as in judge) became y.
+c -> s
+j -> y

@@ -1,0 +1,53 @@
+# Proto-Family 19 -> Proto-19.3 (the eastern wet forest beside Family 36, about 3,200 years ago)
+TUNE = â î û ǎ ǐ ǔ á í ú à ì ù
+LEVEL = à ì ù á í ú ā ī ū ȁ ȉ ȕ
+STOP = p t k
+OBS = p t k b d g c č f s z š x h
+C = p t k q ʔ b d g c č f s z š x h m n l r w y pʰ tʰ kʰ
+V = a i u â î û ǎ ǐ ǔ á í ú à ì ù
+
+# 0. Notation: sh, ch and ts as single sounds.
+sh -> š
+ch -> č
+ts -> c
+
+# 1. Rounded and uvular consonants lose their rounding and move forward.
+kʷ -> k
+xʷ -> x
+q -> k
+
+# 2. Initial s or sh before a stop becomes breath after it: sp > pʰ.
+#[sš]({STOP}) => #\1ʰ
+
+# 3. Initial stop + stop: the first is lost and the second breathed: tk > kʰ.
+#{STOP}({STOP}) => #\1ʰ
+
+#    (a voiced stop before another simply drops: gd > d)
+#[bdg]([bdg]) => #\1
+
+# 4. Initial stop + s, sh or x makes a breathed stop: ps > pʰ.
+#({STOP})[sšx] => #\1ʰ
+
+# 5. r and l after a consonant at the start of a word are lost.
+#({C})[rl] => #\1
+
+# 6. Final clusters keep only their first consonant, except that n + k becomes ng.
+nk# -> ŋ#
+({V}{C})({C})+# => \1#
+
+# 7. Codas narrow to the set of Family 36: l and r become n; stops,
+#    affricates and fricatives become a glottal stop.
+[lr]# => n#
+[ptkbdgcčfszšxh]# => ʔ#
+
+# 8. x becomes h.
+x -> h
+
+# 9. The tunes flatten into four level tones (areal, as in Family 36):
+#    falling > low, rising > high, high > mid, low > extra-low.
+{TUNE} -> {LEVEL}
+
+# 10. Notation back.
+c -> ts
+š -> sh
+č -> ch
