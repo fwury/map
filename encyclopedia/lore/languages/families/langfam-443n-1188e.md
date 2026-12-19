@@ -239,6 +239,7 @@ The vocabulary is that of a coastal people who lived as much in the water as on 
 | \**hlite* | skin | |
 | \**hlewa* | breath; to breathe | |
 | \**tahlusu* | sea | |
+| \**sinawa* | salt water, brine | Lent to Family 31 as \**sinaw* (added to fit the loan) |
 | \**kohe* | wave | |
 | \**yolo* | swell | |
 | \**pesa* | surf | |
@@ -553,3 +554,15 @@ Rule 4 changed the look of the language completely: the proto's strictly open sy
 | 14.12 | about 950 | 8°S 156°E | tropical rainforest on a hot coast | Mangrove, with 14.11. Hums at five pitches under water but has only three vowels above it: *e* and *o* merged with *i* and *u*. |
 | 14.13 | about 220 | 33°N 144°E | coastal marsh | Outer Sea. A marsh people who dive in brackish lagoons; their word for "the deep" (\**ǃuyu*) now means a deep pool in the marsh. |
 | 14.14 | about 200 | 58°N 115°E | dry steppe on a cold coast | Northern, with 14.10. Farms rather than herds; the same click losses. |
+
+### Loans and influence on other families
+
+The Nahkhē lent sea words to the inland peoples behind their coasts, and their tide prefixes to one human branch.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-434n-1542e|Family 3]], Proto-3 | sea, boat, tide | \**tahlusu*, \**tsuwaǃa*, \**hlohlu* | \**tałus*, \**tsuwaq*, \**łołu* | About 3,900 years ago, from the Eastern Nahkhē (forebears of 14.2 and 14.9) while they still had the click; final vowels dropped. |
+| [[langfam-473n-1479e|Family 30]], 30.2 | boat | \**tsuwaǃa* | *tsuwaq* | Second-hand, through Family 3. |
+| [[langfam-434n-1217e|Family 18]], 18.1 | sea, fish, shellfish | \**tahlusu*, \**ǀiku*, \**kopi* | *talusu*, *tsiku*, *kobi* | *kobi* is old (it went through 18.1's voicing); *tsiku* came later. Names for salt, shell beads and dried fish reached Proto-18 too, but are not preserved. |
+| [[langfam-612n-1340e|Family 31]], Proto-31 | sea, salt water | \**sinawa* (added to fit the loan) | \**sinaw* | Known by report, before any branch reached a coast; final vowel dropped. 31.8 made its "seaward" direction from it. |
+| [[langfam-264n-0991e|Family 10]], 10.11 | tide words; the rising and falling prefixes | 14.3 \**wa-*, \**ne-* (\**wahu*, \**nehe*) | *wa-*, *ne-* | From its neighbour 14.3, at 30°N 106°E; they replaced 10.11's aspect prefixes. |

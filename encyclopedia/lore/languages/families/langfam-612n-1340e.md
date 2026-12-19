@@ -463,7 +463,7 @@ Branch forms are those of each branch's proto-language, derived from the family 
 2. A word-initial glottal stop was lost: \**ʔin̓aq* > *in̓aq* (mother). (Shared with the other Eastern branches.)
 3. The short murmured vowel that the proto had between some consonants became a full vowel, *ə* (the *a* of *about*): \**ʔimx̌* > *iməx̌* (hand), \**cikt* > *cikət* (star), \**ʔicq* > *icəq* (fire). (Shared with the other Eastern branches.)
 
-The uvulars, the glottalized resonants and *c* all survive. Family 3.3's loans from 31.2, such as *piq* (snow) and *qal̓* (sledge), show these sounds as 31.2 still has them.
+The uvulars, the glottalized resonants and *c* all survive. Family 3.3's loans from 31.2, such as *qaw̓* (river ice) and *qal̓* (sledge), show these sounds as 31.2 still has them.
 
 **Grammar.**
 - **Rotated winds.** The proto's *In the daughters* records that 31.2's wind words follow the local prevailing wind, which here blows from the north. So *-x̌ip* (upwind) means north and *-ciw̓* (downwind) south. The two "across" suffixes were reinterpreted by the sun: *-ʔal̓* (the sun's side) is now the morning side, east, and *-qut* (the shadow side) the evening side, west. A 31.1 speaker and a 31.2 speaker using the same word, "upwind", point 45 degrees apart.
@@ -585,3 +585,17 @@ The uvulars, the glottalized resonants and *c* all survive. Family 3.3's loans f
 | 31.6 | about 240,000 | 71°N 133°E | cold desert and tundra on the far northern coast | Central. Has only two of the three demonstrative heights: "above" and "level" merged on its flat, treeless land. |
 | 31.7 | about 110,000 | 55°N 129°E | taiga at about 1,300 m | Western. Mountain farmers; the wind suffixes now name directions up and down the valleys, not across the land. |
 | 31.8 | about 2,000 | 61°N 178°W | tundra on the coast, across the strait | Eastern. Kept the wind directions but added a fifth, "seaward", from the Nahkhē loan *sinaw* (sea). |
+
+### Loans and influence on other families
+
+The herders lent the words of the steppe, the snow and the hunt to the farmers of Family 3, and with them a way of speaking about will and chance.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-434n-1542e|Family 3]], 3.2 | herded deer, drive a herd, open steppe, gravel desert | \**tiw̓*, \**ʔaw̓t*, \**y̓al*, \**wak* | *tiw*, *awt-*, *jal*, *wak* | After about 3,400 years ago, from the Western herders (forebears of 31.4); glottalized sounds and the initial glottal stop made plain. |
+| [[langfam-434n-1542e|Family 3]], 3.3 | packed snow, river ice, rime, the dead of winter, larch, sledge | 31.2 *piq*, *qaw̓*, *cic*, *suk*, *l̓aš*, *qal̓* | *piʔ*, *qaw̓*, *tsits*, *suk*, *l̓aš*, *qal̓* | From 31.2 and 31.5. *piq* came early enough to go through 3.3's *q* > *ʔ*; the rest keep their sounds. *c* heard as *ts*. |
+
+Features:
+- **Family 3, 3.3:** active–stative alignment; the avoidance names "the singer" (\**ʔul̓ul̓*, wolf) and "the upwind-walker" (\**tiqx̌ip*, elk), translated; the glottalized resonants.
+- **Family 3, 3.2:** \**f* became *p*, through bilingual herders, since Family 31 has no *f*.
+- **[[langfam-461n-0234e|Family 1]], 1.17:** directions set by the wind, from its Western neighbours (31.1).

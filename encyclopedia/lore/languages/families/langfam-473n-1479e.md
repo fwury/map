@@ -488,3 +488,12 @@ Beyond this core, the branches have replaced much of their vocabulary: 30.2 has 
 | 30.7 | about 63,000 | 41°N 149°E | broadleaf forest on a dry coast | Southern. The family's largest sea vocabulary, much of it imitating seabirds' calls. |
 | 30.8 | about 6,000 | 48°N 131°E | broadleaf forest at about 1,000 m | Western Highland, the westernmost; the rattle *ṙ* lost its rising and falling speed and became a plain buzz. |
 | 30.9 | about 1,250 | 46°N 130°E | broadleaf forest at about 800 m | Western Highland, beside 30.8; keeps a counting word for sixty-four, the chord of eight, as an ordinary numeral. |
+
+### Loans and influence on other families
+
+Mulpik borrow far more than they lend, since few other peoples can copy their sounds. Two loans are known.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-434n-1542e|Family 3]], Proto-3 | the greeting call | \**ǂa⁵¹ ǂa⁵¹* | \**qaqa* (a crow's call; a crow; a name for 30.2 speakers) | About 3,900 years ago, from the Southern Mulpik who became 30.2; the beak-clap replaced by a human *q*. |
+| [[langfam-443n-1188e|Family 14]], 14.2 | a Mulpik, a crow-person | 30.2 *kɤn³⁵* (\**qɤn³⁵*) | *ken* | The rising tone heard as stress. |

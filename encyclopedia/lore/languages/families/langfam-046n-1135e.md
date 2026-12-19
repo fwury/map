@@ -581,3 +581,23 @@ From the Alakapkhē came *pèri* (bird) from \**pèrí*, which replaced the old 
 | 9.8 | 7,000 | 11°N 94°E | upland dry forest; rain-fed farming | Took the whistled register from its Alakapkhē neighbours, and whistles its oaths on hot breath. Hot consonants merged with plain ones, as in 9.3. |
 | 9.9 | 5,000 | 2°N 98°E | upland forest; rain-fed farming | Took the Alakapkhē canopy layers into its verbs of motion, adapted to the slope: uphill, downhill, and "down to the water". Hot consonants merged with plain ones, as in 9.3. |
 | 9.10 | 263 | 15°N 104°E | mangroves on the coast | The only coastal branch. The sea, which is never still, is the opposite of the holy pools: the dead are never spoken to over it, and elders go inland to a pool to address them. Its sea words come from human neighbours. |
+
+### Loans and influence on other families
+
+The Gulikhē lent words for fire, pots, wet farming and the marsh to the peoples around them, and with them the long vowels and slow tempo of the equatorial language area. Forms are Proto-9 unless stated.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-007s-0980e|Family 21]], Proto-21 | fire, clay pot | \**ḥewa*, \**kume* | \**héwa*, \**kùme* | About 6,500 years ago, from the forebears of Proto-9, with the pots themselves; *ḥ* heard as *h*. |
+| [[langfam-264n-0991e|Family 10]], Southern group (10.3, 10.7) | sun, night, fire, water, heart, head, father, mother, pool | \**taayi*, \**muuye*, \**ḥewa*, \**saawe*, \**nuumo*, \**kaapo*, \**paaye*, \**yoowe*, \**ngoolu* | 10.3 *taayi*, *muuye*, *hewa*, *saawe*, *nuumo*, *kaapo*, *paa*, *ŋoolu*; 10.7 *tàyi*, *mùye*, *hewa*, *pàye*, *yòwe* | About 5,900–5,000 years ago, into the Southern group before it split: the shapes are older than 9.1's *p* > *f* and final *e* > *i* and the Northern group's *w* > *v*. 10.3 shortened *paaye* to *paa*; 10.7 hears the long vowels as a low tone. |
+| [[langfam-264n-0991e|Family 10]], 10.1 | marsh grain, for rice | \**ʼunu* | *ʔunu* | Came north with rice itself. |
+| [[langfam-264n-0991e|Family 10]], 10.8 | words for wells, salt licks, thorn fences and scrub trades | 9.3 and 9.8 words (not recorded) | — | From the hill Gulikhē of 9.3 and 9.8, its neighbours to the south. |
+| [[langfam-264n-0991e|Family 10]], 10.9 | rainforest words, such as rattan | 9.7 words (not recorded) | — | 9.7 is a rainforest branch, not a coastal one, so 10.9's sea, salt and mangrove words came from Family 25 or were coined. |
+| [[langfam-406s-1216e|Family 4]], 4.6 | fire, dugout canoe, fish, marsh grain | \**ḥewa*, \**peeso*, \**hiiko*, \**ʼunu* | *hewa*, *peeso*, *hiiko*, *unu* | About 3,000 years ago, from the Upland-west Gulikhē (9.9 or its forebears): plain *h* and the lost initial glottal stop fit them, and the unbroken *ee* rules out 9.2. |
+| [[langfam-443n-1188e|Family 14]], 14.1.4 | taro, sago palm | 9.1 *kooʼa*, *leleʼu* | *kōa*, *leleu* | Within the last 3,600 years, on the homeland coast; the glottal stop dropped, as 14.1 has none between vowels. |
+
+Features:
+- **Family 10, 10.3:** breathy vowels became long; topic first, subject–verb–object; a lengthened verb for lasting action; oaths on a long breath; the dead addressed at still pools.
+- **[[langfam-038s-1026e|Family 25]], 25.8:** long vowels and a slow tempo.
+- **Family 4, 4.6:** long vowels, topic-first subject–verb–object order, and slow speech as respect.
+- **[[langfam-366s-1352e|Family 12]], 12.3:** long vowels, as across the equatorial area.

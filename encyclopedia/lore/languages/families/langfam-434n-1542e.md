@@ -779,3 +779,18 @@ The result has about fourteen consonants, no clusters, all syllables open, and l
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
 | 3.8 | about 30,000 | 21°N 160°E | a high, wet island near 3.7, rainforest below and an ice cap on its peak | Shares the change of *s* to *h* with 3.7 but kept the final consonants that 3.7 lost; the only tropical branch whose word for snow, from \**xöt*, still means snow, for the ice on its mountain. |
+
+### Loans and influence on other families
+
+Family 3's farmers lent their field and grain words to the peoples of the northern coasts and the taiga. Most of these loans are older than the branch sound changes, so they keep the proto shape.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-473n-1479e|Family 30]], 30.2 | field, forest, tree, grain, sow, grind, plough, oil-fruit, ox | \**łaqan*, \**łuqat*, \**tsorqo*, \**tsöri*, \**mepi*, \**fürüt*, \**qoxsa*, \**sapa*, \**mörčü* | *łaqan*, *łuqat*, *tsorqo*, *tsöri*, *mepi*, *fürüt*, *qoxsa*, *sapa*, *mörčü* | From about 3,600 years ago, from the forebears of 3.1, before its rules 3–5, so *q*, *ts* and *č* are kept. Copied exactly, on a high–low pitch (*ła⁴⁴qan¹¹*). |
+| [[langfam-473n-1479e|Family 30]], 30.2 | boat | \**tsuwaq* | *tsuwaq* | A Nahkhē word in Family 3, passed on. |
+| [[langfam-443n-1188e|Family 14]], 14.2 | field, oil-fruit, grain, ox | \**łaqan*, \**sapa*, \**tsöri*, \**mörčü* | *hlaqan*, *sapa*, *tsori*, *mortsu* | Soon after the farmers reached the coast, before 3.1's rule 3. *ł* heard as *hl*, front rounded vowels as plain ones, *č* as *ts*. |
+| [[langfam-612n-1340e|Family 31]], 31.2 | grain, field | \**tsöri*, \**łaqan* | *curi*, *l̓aqan* | From the forebears of 3.3, before 3.3 turned *q* after a vowel into *ʔ* (before about 3,000 years ago). *ts* heard as *c*, *ł* as *l̓*. |
+
+Features:
+- **Family 14, Eastern group (14.2, 14.9):** the clicks became *q*, *ts* and *hl*, the sounds Family 3 speakers used for them. Since both branches share it, the change began in late Proto-Eastern, just as the farmers arrived about 3,900 years ago.
+- **Family 30, 30.2:** the time distances, copied with 30.2's own time nouns after *ki³¹*; level pitches first came in with Family 3 loans.

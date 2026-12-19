@@ -965,7 +965,7 @@ The eastern lowland branch lives beside the resettlers of [[langfam-038s-1026e|F
 
 The southern branches gave words, and one piece of grammar, to the Gulikhē (see [[langfam-046n-1135e|Family 9]]):
 - **Branch 9.2** took its irrigation and farm words from the family: *koko* "channel" (\**qhoq*), *wokowoko* "sluice" (\**gwokgwok*), and the words for ox (\**thol*), barley (\**ka's*) and millet (\**phiŋ*). The final vowels match the echo vowels of 10.8 (*xoko*, *gwokgwoko*, *tholo*, *kasa*, *fingi*), so the loans probably came from that branch or its ancestor, whose southern edge reaches toward 9.2's marshes.
-- **Branch 9.1** took *taamu* "debt" (\**ta'm*) and *kulu* "human lord" (\**qhur*), most likely from the ancestor of 10.9 (*tam*, *khur*), where the creaky vowel had already gone.
+- **Branch 9.1** took *taamu* "debt" (\**ta'm*) and *kulu* "human lord" (\**qhur*), most likely from the ancestor of 10.9 (now *tam*, *khur*), while *ta'm* still had its creaky vowel, which the Gulikhē heard as length.
 - **Branch 9.4**, which lives inside 10.3's range, borrowed the addressee prefixes themselves. It sorts listeners by age, not by who will outlive whom, since the Gulikhē live about as long as humans and found the lifespan reckoning odd.
 
 ### Smaller branches
@@ -975,3 +975,19 @@ The southern branches gave words, and one piece of grammar, to the Gulikhē (see
 | 10.10 | 230,000 | 29°N 107°E | temperate rainforest, 1,650 m up, more than 4,000 mm of rain | Eastern highland. Breathy and creaky voice merged into one "marked" voice, so hearsay and the dead level now sound the same. Speakers say that all rumour comes from the dead. |
 | 10.11 | 18,000 | 30°N 106°E | alpine meadow and humid forest on a very wet mountain coast | Eastern highland. The family's only coastal branch. It lives beside the Nahkhē of [[langfam-443n-1188e|branch 14.3]] and took their tide words. The Nahkhē rising and falling tide prefixes replaced its own aspect prefixes. |
 | 10.12 | about 150 | 35°N 112°E | | Northern. The smallest branch keeps only two levels: rememberers and everyone else. |
+
+### Loans and influence on other families
+
+This gathers the family's loans to its neighbours, including those under *Loans out of the family* above. Several of the words are Hapkap words that the family passed on.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-046n-1135e|Family 9]], 9.1 | debt, human lord | \**ta'm*, \**qhur* (10.9 *tam*, *khur*) | *taamu*, *kulu* | From the forebears of 10.9 while *ta'm* still had its creak, which the Gulikhē heard as length; a final vowel added. |
+| [[langfam-046n-1135e|Family 9]], 9.2 | channel, sluice, ox, barley | 10.8 *xoko*, *gwokgwoko*, *tholo*, *kasa* (\**qhoq*, \**gwokgwok*, \**thol*, \**ka's*) | *koko*, *wokowoko*, *tolo*, *kaasa* | From 10.8 or its forebears, after its echo vowels, about 3,100 years ago or later. \**qhoq* and \**gwokgwok* are Hapkap words. |
+| [[langfam-046n-1135e|Family 9]], 9.2 | millet (meaning only) | \**phiŋ* (10.8 *fingi*) | *pini* | Inherited *pini* "seed" took the meaning "millet". |
+| [[langfam-007s-0980e|Family 21]], 21.4 | millet, hill field | \**phiŋ*, \**tam* | *pini*, *tama* | After about 3,800 years ago, from Southern-group forms before 10.7 lost its final consonants; a final vowel added. |
+
+Features:
+- **Family 9, 9.4:** the addressee prefixes, sorted by age instead of lifespan.
+- **Family 9, 9.2:** verb-first order, as in its Family 10 neighbours.
+- **Family 21, 21.4:** subject markers moved before the verb and fused with it, on the model of the prefix chain; stress on the last syllable, as in the hill speech.
