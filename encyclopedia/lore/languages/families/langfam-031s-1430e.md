@@ -34,3 +34,185 @@ Family 108 (southeast Ēkudō rainforest relics) is one of the old families of h
 
 [[langfam-032s-1437e|Family 60 (southeast Ēkudō rainforest relics)]] (40 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (38 % of its borders), [[langfam-040s-1418e|Family 88 (southeast Ēkudō highland relics)]] (22 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-108 was spoken 9,000 years ago or more on the drier western edge of the forest, by people who were already gardeners: they planted tubers and banana-like plants in clearings burned out of the dry forest, long before grain reached the region. Their grammar is simple in form, with short words that never change, and two tones. What makes it remarkable is a mood carried by tone alone. A verb said entirely on a low pitch is "hoped for", and anything that depends on luck, above all the harvest, may only be spoken of in that mood. Only one branch is still widely spoken, and the reconstruction rests on it and on the word lists of the last speakers of the other two. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 3°S 143°E |
+| Homeland | warm dry forest with patches of rainforest around 650 m, with a long dry season; gardening of tubers and banana-like plants in burned clearings, with pigs, and foraging in the wetter forest |
+| Typology | isolating; nominative–accusative and topic-prominent; topic first, then subject–object–verb; two tones |
+| Signature | the hope mood: a verb said wholly on low tone is "hoped for", and the harvest may be spoken of only in it |
+| Neighbours then | the ancestors of Family 60 in the wetter forest to the east, and of Family 88 in the highlands to the west |
+
+### Sounds
+
+**Consonants.** Seventeen. *c* is /tʃ/ (English *ch*) and *j* /dʒ/; *ŋ* is the *ng* of "sing".
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop or affricate | \**p* | \**t* | \**c* | \**k* | |
+| Voiced stop or affricate | \**b* | \**d* | \**j* | \**g* | |
+| Fricative | \**f* | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Lateral and flap | | \**l*, \**r* | | | |
+| Glide | \**w* | \**y* | | | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Tone.** Every syllable is high or low. High tone is left unmarked, and low tone is written with a grave accent: \**ka* "see" (high), \**kàm* "hand" (low), \**bàni* "come" (low–high).
+
+**Syllables.** CV or CV closed by a nasal (*m, n, ŋ*). Most words have one or two syllables.
+
+### Nouns
+
+Nouns never change. There is no case, number or gender. The possessor comes first: \**dòm dàla* "the man's garden". Counting uses classifiers after the number: \**tum* for plants and tubers, \**bi* for animals, \**nam* (also "person") for people: \**lùbi tum mùn* "two tubers".
+
+### Verbs
+
+Verbs never change their sounds, but they change their tones. Aspect and negation are particles:
+
+| Particle | Position | Meaning |
+|---|---|---|
+| \**ma* | before the verb | will |
+| \**ci* | before the verb | not |
+| \**fe* | after the verb | going on |
+| \**kò* | after the verb | done |
+| \**à* | end of the sentence | question |
+
+**The hope mood.** Any verb can be said with every syllable on low tone, and it then means "may it be so; if luck allows":
+
+| Plain | Hope mood |
+|---|---|
+| \**mìle* "grow" | \**mìlè* "may it grow" |
+| \**jaka* "dig" | \**jàkà* "may (the digging) go well" |
+| \**lo* "go" | \**lò* "may (someone) go, if all is well" |
+| \**bàni* "come" | \**bànì* "may it come" |
+
+Because of this, **no verb root is low throughout**: every verb has at least one high syllable, so that its hope-mood form is always distinct. Scholars think the mood began as a low-toned particle, \**mò* (?) "perhaps", which merged with the verb and spread its low tone over it; any verb that was already all low was reshaped or replaced.
+
+The hope mood is used for everything whose outcome is not in human hands: the harvest, rain, a birth, the success of a hunt, a journey's end. To say such a thing in the plain mood is to "count" it, and counted things are what blight and envy fall on.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ŋa* | \**ŋàsi* |
+| 2nd | \**yo* | \**yòsi* |
+| 3rd | \**hì* | \**hìsi* |
+
+The plural \**-si* is the only suffix-like element in the language, and it occurs only on pronouns.
+
+### Word order
+
+A sentence opens with its **topic**, the thing it is about, followed by the particle \**ne*. Then comes the comment, in subject–object–verb order: \**Dàla ne, dòm mùn pàla kò* "As for the garden, the man has planted tubers". The topic need not be the subject; it can be the object, a place or a time, and it is often left out once it is clear. Possessors and numbers precede the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Dàla ne, dòm mùn pàla kò.* | garden TOP man tuber plant DONE | The man has planted tubers in the garden. |
+| \**Tùma ne, mùn mìlè.* | harvest TOP tuber grow.HOPE | As for the harvest, may the tubers grow. |
+| \**Wòro ne, dòm ci ka kò.* | ghost TOP man not see DONE | The ghost, the man did not see. |
+| \**Mòŋa ne, dèle bànì.* | wet.season TOP rain come.HOPE | May the rains come this wet season. |
+| \**Yo bùru ma kùwi à?* | 2SG pig will slaughter Q | Will you slaughter the pig? |
+
+### Speech and use
+
+- **Never count the harvest.** Asked how a garden is doing, a gardener answers in the hope mood, or with a complaint: "the tubers are small; may they grow". Saying "the harvest will be big" in the plain mood is believed to bring blight, \**ròfi*, sent by the garden spirits, \**ŋàm*, or drawn by the envy of neighbours. When a harvest fails, the first question asked is who counted it.
+- **Requests in the hope mood.** Asking a favour in the hope mood ("may you give") is polite: it leaves the outcome to luck, as if the listener were not being pressed. A plain-mood request is an order, and is used only to children and dogs.
+- **Low speech is humble.** Speaking on a low pitch in general is a sign of modesty, and speakers addressing elders lower their voice until the high tones are barely higher than the low.
+- **Opening a topic.** Conversations open by naming a topic and leaving it hanging: \**Dèle ne…* "The rain…". The listener takes it up. To start with a full sentence is abrupt.
+- **The ancestors own the gardens.** Gardens pass down a lineage, and a garden is spoken of as its first planter's: "grandfather Kùdi's garden" may be farmed by his great-grandchildren. The word \**kùdi* "ancestor" is the respectful way to refer to any planter long dead.
+
+### Vocabulary
+
+The vocabulary is that of early gardeners in a land with a long dry season. It has words for clearing by fire, planting cuttings, weeding and fencing, but none for grain, which came much later.
+
+**Colours.** Three terms: \**kùŋ* (dark; also "night"), \**pùku* (pale; also "ash") and \**ràŋ* (red; also "blood").
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nam* | person; classifier for people | |
+| \**dòm* | man | |
+| \**cela* | woman | |
+| \**bì* | child | |
+| \**baku* | father | |
+| \**mìno* | mother | |
+| \**sàŋ* | sibling | |
+| \**ŋòro* | grandparent | |
+| \**jilo* | spouse | |
+| \**kùdi* | ancestor; first planter of a garden | |
+| \**wòro* | ghost | |
+| \**ŋàm* | garden spirit | |
+| \**pòŋ* | head | |
+| \**lì* | eye | |
+| \**tèma* | ear | |
+| \**fù* | mouth | |
+| \**kàm* | hand | |
+| \**dìŋ* | foot | |
+| \**ràŋ* | blood; red | |
+| \**cùm* | bone | |
+| \**dùdu* | heart | |
+| \**bòn* | belly | |
+| \**dàla* | garden | |
+| \**mùn* | tuber | |
+| \**jòŋa* | banana-like plant | |
+| \**sìli* | cutting, seedling | |
+| \**kùra* | digging stick | |
+| \**lèfo* | fence | |
+| \**tùma* | harvest | |
+| \**ròfi* | blight | |
+| \**pìsa* | weed; to weed | |
+| \**càm* | the dry season | |
+| \**mòŋa* | the wet season | |
+| \**dèle* | rain | |
+| \**nù* | water | |
+| \**lìnu* | river | |
+| \**wèn* | fire | |
+| \**sìfo* | smoke | |
+| \**pùku* | ash; pale | |
+| \**dòŋ* | stone | |
+| \**tìm* | earth | |
+| \**ŋàli* | sun | |
+| \**bèŋa* | the great moon; a month | |
+| \**fèŋ* | the small moon | |
+| \**mèle* | star | |
+| \**lànu* | sky | |
+| \**kùŋ* | night; dark | |
+| \**sò* | day | |
+| \**bùru* | pig | |
+| \**wàk* | dog | |
+| \**cìŋ* | bird | |
+| \**lo* | go | |
+| \**bàni* | come | |
+| \**jam* | eat | |
+| \**sùpe* | drink | |
+| \**ka* | see | |
+| \**dìko* | hear | |
+| \**cebi* | know | |
+| \**teŋ* | say | |
+| \**lèna* | give | |
+| \**tòla* | take | |
+| \**pàla* | plant | |
+| \**jaka* | dig | |
+| \**mìle* | grow | |
+| \**weke* | ripen | |
+| \**càpa* | burn a clearing | |
+| \**kùwi* | slaughter; harvest (tubers) | |
+| \**fìyo* | cook | |
+| \**nùno* | sleep | |
+| \**pùsa* | die | |
+| \**kèn* | one | |
+| \**lùbi* | two | |
+| \**tàso* | three | |
+
+**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], into Branch 108.1: *pàkule* (grain) from \**pakule* and *simòka* (clay pot) from \**simoka*. Both were themselves Nahkhē loans from the farmers of Family 18, so grain reached Family 108 at third hand. The new words were given a low first syllable, the commonest pattern for nouns.
+
+### In the daughters
+
+- **Branch 108.1** (about 370,000 speakers, in dry forest and rainforest around 3°S 142°E, mostly farmers) keeps the hope mood in full and extended it to nouns: a field of grain can be named in a low "hoped" form, *pàkùlè*, before it is harvested. It added grain to its gardens from the Nahkhē and from its highland neighbours.
+- **Branch 108.2** has about 25 speakers, elderly, around 1°S 141°E. It is the only branch to keep a third tone, a fall on long vowels, which scholars think the proto-language had in a few words but cannot reconstruct with confidence.
+- **Branch 108.3** has 11 speakers, around 1°S 143°E. Its speakers use the hope mood for almost everything about the future, "so as not to count anything", and the plain future has nearly gone.

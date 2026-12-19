@@ -33,3 +33,181 @@ Family 102 (southeast Ēkudō highland relics) is one of the old families of hum
 
 [[langfam-118s-1408e|Family 70 (southeast Ēkudō highland relics)]] (35 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (32 % of its borders), [[langfam-139s-1437e|Family 136 (southeast Ēkudō lowland relics)]] (28 % of its borders), [[langfam-124s-1401e|Family 86 (southeast Ēkudō highland relics)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-102 was spoken 9,000 years ago or more in the wettest country of the region: forested hills near the southern coast that take more than 4,000 mm of rain a year. Its speakers lived by sharing, and the right to ask was taken for granted. What the language regulates is how much one asks. Every request is marked for the size of the burden it lays on the listener, and a heavy request must be made in a roundabout form that no one would use for a small one. The two branches agree closely, so the reconstruction is firmer than for most relic families. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 13°S 144°E |
+| Homeland | very wet, cool hill rainforest around 1,000 m, reaching down to the coast; foraging, with shellfish from the shore and nuts and pandanus from the hills |
+| Typology | agglutinative and suffixing; split ergative (only agents that are not people are marked); subject–object–verb; postposed case endings |
+| Signature | request grading: every request is marked as light, ordinary or heavy |
+| Neighbours then | the ancestors of Family 136 in the high forest to the south, and of Families 70 and 86 in the highlands to the north and west |
+
+### Sounds
+
+**Consonants.** Eighteen. The palatal series is written with an acute accent: *ḱ* is /c/ (a *k* made against the hard palate), *ǵ* /ɟ/, *ń* /ɲ/ (as in Spanish *ñ*) and *ś* /ɕ/ (a soft *sh*).
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ḱ* | \**k* | |
+| Voiced stop | \**b* | \**d* | \**ǵ* | \**g* | |
+| Fricative | | \**s* | \**ś* | | \**h* |
+| Nasal | \**m* | \**n* | \**ń* | \**ŋ* | |
+| Lateral and trill | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five, *a, e, i, o, u*, each short or long. Long vowels are written double: \**śoo* "rain", \**ńoo* "give".
+
+**Syllables and stress.** CV and CVV; no consonant ends a syllable. Stress falls on the first syllable.
+
+### Nouns
+
+Nouns take case endings, and a plural \**-ḱu* for people and animals.
+
+| Case | Ending | Use |
+|---|---|---|
+| Unmarked | — | subject of an intransitive verb; object; a human subject of a transitive verb |
+| Ergative–instrumental | \**-ńe* | a subject of a transitive verb that is not a person; also "with, by means of" |
+| Dative | \**-ma* | to, for |
+| Locative | \**-ri* | at, in |
+| Ablative | \**-ki* | from |
+
+**Split ergativity.** A transitive subject is marked only when it is not a person. "The man put out the fire" has no ending on "man"; "the rain put out the fire" puts the ergative on "rain". The ending is the instrumental "with", and speakers feel the rain, a falling tree or a pig as a means by which things happen, not as a doer. Spirits and ghosts, which act by will, are left unmarked like people. Whether a dog is unmarked is a matter of affection, and the daughters disagree.
+
+**Space** is set by the sea: \**mooba-ri* "seaward" and \**ńeemu-ri* "forestward" (literally "at the sea" and "at the forest") are used even far inland and indoors.
+
+### Verbs
+
+The verb takes a tense and a person ending: present (none), past \**-su*, future \**-lo*; then \**-n* (I), \**-ś* (you), none (he, she, it), \**-mu* (we), \**-ro* (you all), \**-ḱu* (they). So \**ǵobe-su-n* "I hunted", \**dee-lo-ro* "you all will go".
+
+**Requests.** In place of tense and person, a request takes one of three grades:
+
+| Grade | Form | Used for |
+|---|---|---|
+| Light | \**-ḱa* | what is freely shared and not returned: a light from the fire, a share of water, passing something |
+| Ordinary | \**-ǵe* | a share of food, a loan of a tool, help for a morning |
+| Heavy | \**-rańa*, with the speaker named as "this person" | a whole kill, a share of a stored nut harvest, a marriage, a child to raise; anything that must be repaid |
+
+The heavy form is built from \**rańa* "say": \**ńoo-rańa* "it would be said, 'give'". The asker does not appear as "I" but as \**ńaro-ni* "this person", and a heavy request is not complete until the asker has named the return: "this person will repay with honey".
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ńe* | \**mua* |
+| 2nd | \**śo* | \**roo* |
+| 3rd | \**ku* | \**kuḱu* |
+
+Pronouns are always people, so they never take the ergative.
+
+### Word order
+
+Subject, object, verb. Possessors precede the possessed noun; adjectives follow it. A heavy request often begins with the return, before the thing asked for.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kobe haḱi ḱusa-su.* | man fire put.out-PST | The man put the fire out. |
+| \**Śoo-ńe haḱi ḱusa-su.* | rain-ERG fire put.out-PST | The rain put the fire out. |
+| \**Haḱi ńoo-ḱa.* | fire give-LIGHT | Pass me a light. |
+| \**Ńaro-ni paane ńoo-rańa; daańa-ńe hoǵa-lo-n.* | person-this fish give-HEAVY honey-INS repay-FUT-1SG | Would fish be given to this person? I will repay with honey. |
+
+### Speech and use
+
+- **Grading is judged.** Using the heavy form for a light thing is sarcasm ("would a light be given to this person?" means "you never share anything"). Using the light form for a heavy thing is greed, and the listener may simply not answer.
+- **Refusing.** A light request cannot be refused. An ordinary one is refused with a fixed excuse, \**Ńeemu-ńe ǵami-su* "the forest has eaten it", which everyone knows is an excuse and no one challenges. A heavy one may be refused openly, and that is no insult: the asker has said it is heavy.
+- **In-laws.** Everything asked of a parent-in-law is asked in the heavy form, even water, and everything they ask is granted.
+- **Children** are taught the grades early, and a child's first heavy request, usually for a share of meat at a feast, is celebrated.
+- **Kinship** is of the generational (Hawaiian) type: all relatives of one's parents' generation are "fathers" and "mothers", and all cousins are siblings. Since anyone of the parents' generation can be asked, the grading, not the kin term, says what a request costs.
+
+### Vocabulary
+
+The vocabulary is that of foragers between cold, wet hills and the sea. It is rich in words for rain, mist, moss and leeches.
+
+**Colours.** Four terms: \**kooru* (dark; also "night"), \**seli* (light; also "star"), \**roońa* (red; also "blood") and \**loḱo* (grey-green, the colour of moss; also "moss").
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ńaro* | person | \**ńaro-ni* "this person" in heavy requests |
+| \**kobe* | man | |
+| \**ḱiila* | woman | |
+| \**ǵuni* | child | |
+| \**taaḱo* | father; any man of the parents' generation | |
+| \**meeśa* | mother; any woman of the parents' generation | |
+| \**śuba* | sibling; cousin | |
+| \**paańi* | grandparent | |
+| \**lodu* | spouse | |
+| \**huuḱe* | ghost | |
+| \**ǵoopa* | head | |
+| \**miḱi* | eye | |
+| \**ńula* | ear | |
+| \**haśa* | mouth | |
+| \**kiro* | hand | |
+| \**dalu* | foot | |
+| \**ǵesi* | bone | |
+| \**roońa* | blood; red | |
+| \**tumu* | heart | |
+| \**bańa* | belly | |
+| \**ḱoda* | tree | |
+| \**ńeemu* | forest; forestward | |
+| \**loḱo* | moss; grey-green | |
+| \**ǵiri* | tree fern | |
+| \**śepa* | leaf | |
+| \**ńoge* | pandanus | |
+| \**ḱeni* | nut | |
+| \**bora* | tuber | |
+| \**uri* | water | |
+| \**śoo* | rain | |
+| \**śośo* | drizzle | |
+| \**haamu* | mist | |
+| \**ǵaru* | river | |
+| \**mooba* | sea; seaward | |
+| \**beka* | stone | |
+| \**nopa* | earth | |
+| \**haḱi* | fire | |
+| \**muśe* | smoke | |
+| \**tiiḱa* | sun | |
+| \**luba* | the great moon; a month | |
+| \**ńińi* | the small moon | |
+| \**seli* | star; light | |
+| \**ǵawe* | sky | |
+| \**kooru* | night; dark | |
+| \**ńuda* | day | |
+| \**ḱowi* | cold | |
+| \**śiri* | leech | |
+| \**ńabe* | pig | |
+| \**wiiśa* | bird | |
+| \**śilu* | snake | |
+| \**paane* | fish | |
+| \**daańa* | honey | |
+| \**dee* | go | |
+| \**wora* | come | |
+| \**ńoo* | give | |
+| \**ḱabu* | take | |
+| \**seḱi* | ask | |
+| \**hoǵa* | repay | |
+| \**buńi* | share out | |
+| \**ǵami* | eat | |
+| \**umu* | drink | |
+| \**ḱesu* | see | |
+| \**ńeru* | hear | |
+| \**tobi* | know | |
+| \**rańa* | say | source of the heavy request |
+| \**ḱusa* | put out (a fire) | |
+| \**ǵobe* | hunt | |
+| \**suubo* | cook | |
+| \**maḱu* | die | |
+| \**ḱoo* | one | |
+| \**ruńa* | two | |
+| \**sabi* | three | |
+
+**Loans.** From [[langfam-366s-1352e|Family 12]], whose farmers now border both branches: *teko* (fowl) from \**ṭə̀k* and *kuulu* (grave) from \**kúl*. Fowl came as gifts and were asked for in the heavy form from the start; in both branches the word is still used as a byword for an outsize request.
+
+### In the daughters
+
+- **Branch 102.1** (about 250,000 speakers, in warm, very wet forest around 13°S 143°E at about 700 m, with a third of its people on the coast) added a fourth grade between ordinary and heavy, for requests made of people from another band. Its sea vocabulary has grown from \**mooba* into a whole set of words for surf and reef.
+- **Branch 102.2** (about 165,000, in cool temperate rainforest around 12°S 143°E at about 1,500 m) marks every transitive subject with the ergative, people included, after long contact with its highland neighbours. It kept the three request grades but lost the "this person" of the heavy one, which is now an ordinary 1st-person form.

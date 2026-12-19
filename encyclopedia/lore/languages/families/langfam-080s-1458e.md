@@ -35,3 +35,139 @@ Family 122 (southeast Ēkudō rainforest relics) is one of the old families of h
 
 It survives as a relic pocket inside the range of [[langfam-063s-1452e|Family 45 (southeast Ēkudō rainforest relics)]].
 <!-- /languages -->
+
+## The proto-language
+
+Proto-122 was spoken 9,000 years ago or more on a stretch of forested coast in the south, and its speakers have been surrounded by [[langfam-063s-1452e|Family 45]] for as long as either can be traced. The two share a fear of the newly dead, and a belief that a ghost finds its way home by the sound of familiar words. They answer it differently. Family 45 bans the words of the dead and replaces them; Family 122 turns its words round. During mourning, every word spoken near the bereaved is said with its syllables reversed, so that the ghost hears nothing it knows. The two branches are close, and the proto-language is fairly well known. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 8°S 146°E |
+| Homeland | hot, very wet coastal rainforest, from the shore up to about 400 m; fishing from canoes, shellfish, starch palms |
+| Typology | agglutinative and suffixing; nominative–accusative; verb–object–subject; mostly CV syllables |
+| Signature | the turned-round register: in mourning, words are said with their syllables reversed |
+| Neighbours then | the ancestors of [[langfam-063s-1452e|Family 45]] on every side inland; the sea in front |
+
+### Sounds
+
+**Consonants.** Sixteen. The glottal stop is written *q*, as in Family 45; *ts* is a single sound.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**q* (/ʔ/) |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Affricate | | \**ts* | | |
+| Fricative | | \**s* | | \**h* (?) |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Lateral and flap | | \**l*, \**r* | | |
+| Glide | \**w* | | | |
+
+**Vowels.** Five, *a, e, i, o, u*, which can stand in pairs in one syllable: *ae, ao, ai, au, oe, ue*.
+
+**Syllables.** CV or CVV, with no final consonants: \**gaoti* "fish" is *gao-ti*. Stress falls on the first syllable. The register of the dead depends on this shape: because every syllable is a neat unit, any word can be turned round.
+
+### Grammar
+
+**The verb** comes first and takes suffixes: tense, then the subject. Tense is \**-ra* (past), \**-ki* (future) or nothing (present). Subject endings are \**-u* (I), \**-i* (you), none (he, she, it), \**-ta* (we, with you), \**-me* (we, without you), \**-ni* (you all), \**-ao* (they).
+
+**Nouns** take a plural \**-tsa* and a locative \**-pe* "at, in, by means of". There is no case for subject or object; their positions show them.
+
+**Order** is verb, object, subject: \**Qanu-ra gaoti tsiko* "ate fish child", "the child ate the fish". Other phrases follow the subject. Possessors follow the possessed noun.
+
+**Pronouns** are \**qau* (I), \**sei* (you), \**na* (he, she, it), \**tae* (we, with you), \**mae* (we, without you), \**nie* (you all), \**nao* (they).
+
+**The turned-round register.** From a death until the next great moon, the bereaved and everyone who speaks to them or near the grave reverse their words:
+- the syllables of every noun, verb and pronoun are said back to front: \**gaoti* "fish" becomes \**tigao*, \**tsiko* "child" \**kotsi*;
+- a one-syllable word with two vowels swaps them: \**pao* "go" becomes \**poa*;
+- endings are not turned: \**qanu-ra* "ate" becomes \**nuqa-ra*;
+- the name of the dead is turned round for ever. The reversed name becomes an ordinary word, and the person is remembered by it.
+
+Fluent adults speak the register almost as fast as ordinary speech. Children learn it at their first funeral.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Qanu-ra gaoti tsiko.* | eat-PST fish child | The child ate the fish. |
+| \**Nuqa-ra tigao kotsi.* | eat-PST fish child (turned) | The child ate the fish. (Said in a house of mourning.) |
+| \**Pao-ki-ta kaore-pe.* | go-FUT-1PL.INCL canoe-by | Let us go by canoe. |
+
+### Speech and use
+
+- **Speaking at the grave.** Turned speech is required within sight of a new grave and in the house of the dead. Speaking plainly there invites the ghost to follow the speaker home, and a person who falls ill after a funeral is asked whether they "spoke straight".
+- **Mourners speak little.** Though the register is easy, the bereaved themselves say as little as possible, and what they say is whispered.
+- **Ending the mourning.** At the next great moon the eldest of the household speaks the first plain sentence, \**Pao-ra na* "he has gone", and ordinary speech returns.
+- **Names of the dead.** Turned names are honoured. A child may be given a grandparent's turned name, but never the plain one, which belongs to the ghost.
+- **With Family 45.** Speakers of Family 45 nearby, who must replace the words of their own dead, often take 122's turned words as their replacements, since a turned word is new to any ghost.
+
+### Vocabulary
+
+The vocabulary is that of a coastal forest people who fished from canoes. Unlike Family 45, the family has its own words for the sea, the reef and boats.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**taqo* | person | |
+| \**bao* | man | |
+| \**nae* | woman | |
+| \**tsiko* | child | |
+| \**maqa* | father | |
+| \**nau* | mother | |
+| \**tuqa* | sibling | |
+| \**kaoli* | grandparent | |
+| \**qoamu* | ghost | |
+| \**tseru* | grave | |
+| \**tsoka* | mourning | |
+| \**raqa* | name | |
+| \**pola* | head | |
+| \**tsido* | eye | |
+| \**qaeli* | ear | |
+| \**bara* | mouth | |
+| \**kuqe* | hand | |
+| \**teru* | foot | |
+| \**roe* | blood | |
+| \**saoti* | bone | |
+| \**kopu* | tree | |
+| \**taegi* | forest | |
+| \**raepa* | leaf | |
+| \**noqu* | starch palm | |
+| \**ripo* | palm starch | |
+| \**qaru* | water | |
+| \**tsaenu* | sea | |
+| \**pesuo* | shore | |
+| \**daeko* | reef | |
+| \**ruasa* | wave | |
+| \**raumi* | tide | |
+| \**kaore* | canoe | |
+| \**pida* | paddle; to paddle | |
+| \**gaoti* | fish | |
+| \**qumu* | shellfish | |
+| \**naoqi* | turtle | |
+| \**seti* | rain | |
+| \**qai* | fire | |
+| \**tsaro* | sun | |
+| \**daori* | the great moon; a month | |
+| \**ripu* | the small moon | it pulls the tides |
+| \**loqa* | night | |
+| \**qabo* | pig | |
+| \**pao* | go | |
+| \**tuni* | come | |
+| \**rade* | see | |
+| \**tsuqi* | hear | |
+| \**bera* | say | |
+| \**qanu* | eat | |
+| \**topa* | drink | |
+| \**dau* | give | |
+| \**qosi* | die | |
+| \**tsera* | bury | related to \**tseru* "grave" |
+| \**ŋoe* | weep | |
+| \**bisa* | turn round | \**bera bisa*, "turned speech" |
+| \**qeta* | one | |
+| \**sipo* | two | |
+| \**taudi* | three | |
+
+**Loans.** From [[langfam-063s-1452e|Family 45]], early enough to be shared by both branches: \**gubili* (starch palm, the tall upland kind) from \**gubili*, and \**qasi*, Family 45's word for "the rested one". In Proto-122 \**qasi* became a polite filler for a word one does not want to say, the same use it has in Family 45 itself.
+
+### In the daughters
+
+- **Branch 122.1** (about 130,000 speakers, all on the coast around 8°S 145°E) extended turned speech to the sea. Fishermen turn the names of sharks and of dangerous reefs while in a canoe, so that the sea does not hear itself named.
+- **Branch 122.2** (about 110,000, in the hills behind the coast around 7°S 146°E at about 450 m, half of them inland) took up Family 45's custom alongside its own: after a death it rests the dead person's name, as Family 45 does, and turns everything else round. Its vocabulary has churned faster than 122.1's as a result.

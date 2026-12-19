@@ -34,3 +34,208 @@ Family 67 (southeast Ēkudō rainforest relics) is one of the old families of hu
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (40 % of its borders), [[langfam-048s-1485e|Family 75 (southeast Ēkudō rainforest relics)]] (24 % of its borders), [[langfam-006s-1467e|Family 52 (southeast Ēkudō lowland relics)]] (21 % of its borders), [[langfam-018s-1492e|Family 129 (southeast Ēkudō rainforest relics)]] (9 % of its borders), [[langfam-032s-1437e|Family 60 (southeast Ēkudō rainforest relics)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-67 was spoken 9,000 years ago or more in the hot lowland forest of the central east. Its ordinary grammar is plain: short words that never change, set in subject–verb–object order. Beside it stands a second vocabulary, the **ideophones**: vivid words that depict a sound, a movement, a light or a feeling, and that break the sound rules of the ordinary words. Scholars reconstruct about three hundred ideophones for the proto-language, and the daughters have thousands each. The ordinary words are rebuilt with fair confidence; the ideophones change so freely that only those shared by all three branches are given. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 2°S 148°E |
+| Homeland | hot, wet lowland rainforest around 330 m; foraging, with starch palms and fishing in forest streams |
+| Typology | isolating, with serial verbs; nominative–accusative; subject–verb–object; prepositions; nasal vowels |
+| Signature | a huge class of ideophones, with sound rules of their own and a carrier verb, \**ŋga* "go like, be like" |
+| Neighbours then | the ancestors of Family 52 to the west, Family 75 to the south, Family 129 to the east, and the isolate Family 151 beyond it |
+
+### Sounds
+
+**Consonants.** Sixteen in ordinary words. The glottal stop is written *ʔ*.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | \**ʔ* |
+| Prenasalised stop | \**mb* | \**nd* | | \**ŋg* | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Lateral | | \**l* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five oral vowels, *a, e, i, o, u*, and five nasal ones, written with a raised *n*: *aⁿ, eⁿ, iⁿ, oⁿ, uⁿ*. The nasal vowels come from an older final *-n* and *-m*, which nasalised the vowel and then disappeared. A prenasalised stop before a nasal vowel is said as a plain nasal, so *mbuⁿʔa* "pig" is heard as [muⁿʔa] in fast speech.
+
+**Syllables.** Ordinary words are CV, with no consonant at the end. Most roots are one or two syllables long. There is no tone and no fixed stress.
+
+**The sounds of ideophones.** Ideophones follow other rules:
+- they may end in a consonant: \**pooŋ*, \**lok*;
+- they may use *r* and the bilabial trill *ʙ*, which ordinary words lack (the trill is shared with Family 52 next door);
+- their vowels can be held as long as the speaker likes, and the length means something: \**heeeeŋ* is "far away", and the longer the vowel, the further;
+- they carry pitch: a high voice makes the thing small or quick, a low voice large or slow;
+- they repeat freely, in twos, threes or more.
+
+### Nouns
+
+Nouns never change form. There is no case, gender or number; a plural is shown with \**mbeⁿmbe* "many" after the noun when it matters. The possessor follows the possessed noun, joined by \**ni*: \**heⁿ ni lako* "the man's fire". Adjectives are few: most qualities are verbs (\**ŋgemi* "be dark") or ideophones.
+
+**Space** is reckoned by the parts of things (an intrinsic frame): a tree has a "face" (the side its lean points to) and a "back", a house a "mouth" and a "rump". Words for left and right exist but are rarely used for direction.
+
+### Verbs
+
+Verbs do not change either. Time and aspect are shown by particles:
+
+| Particle | Position | Meaning |
+|---|---|---|
+| \**wa* | before the verb | will, going to |
+| \**mbu* | before the verb | not |
+| \**poⁿ* | end of the clause | done, completed |
+| \**si* | end of the clause | going on |
+| \**ʔe* | end of the sentence | question |
+
+**Serial verbs.** Two or more verbs are strung together with no linking word to describe one event: \**kiⁿ yaⁿ* (take go) "take away", \**lopo moʔo* (fall sit) "land", \**taⁿko moⁿ* (hunt die) "hunt down and kill". Serial verbs also do the work of many prepositions: \**pilo heʔe ŋa* (make give me) "make for me".
+
+### Ideophones
+
+The ideophones are the family's signature. They are not a fringe of sound words, as in most languages, but a whole word class, with a meaning range as wide as the verbs:
+
+| Domain | Example | Meaning |
+|---|---|---|
+| Sound | \**pooŋ* | a fruit dropping into deep water |
+| Sound | \**mboʔmboʔ* | a pig grunting as it feeds |
+| Motion | \**ʙuʙuʙu* | a heavy animal crashing through undergrowth |
+| Motion | \**yeleyele* | a vine swaying after something has passed |
+| Distance | \**heeeeŋ* | far off, out of sight |
+| Fit | \**lok* | snug, well fitted, at ease |
+| Light | \**siⁿsiⁿsiⁿ* | sun glittering on wet leaves |
+| Colour | \**taⁿtaⁿ* | glowing red, as embers |
+| Touch | \**kerekere* | rough, scaly |
+| Taste | \**ʔup* | swallowing something good in one go |
+| Feeling | \**ndiriri* | a creeping fear in the back |
+| Rain | \**tik tik tik* | the last drops off the leaves after rain |
+
+Ideophones are used in two ways. They follow a clause as a kind of adverb: \**ʔoⁿso lopo ʔa ndu, pooŋ* "the fruit fell into the water, *pooŋ*". Or they become the predicate, with the carrier verb \**ŋga* "go like, be like": \**mbuⁿʔa ŋga ʙuʙuʙu* "the pig went *ʙuʙuʙu*". Because ideophones can stand as predicates, a story can be told almost wholly in them.
+
+**Colours** are a good example. There are only three basic colour terms, \**ŋgemi* (dark), \**sile* (bright; also "sun") and \**seⁿ* (red; also "blood"). Everything else is said with ideophones, which name a colour together with its sheen and its source: \**taⁿtaⁿ* (ember-red), \**siⁿsiⁿsiⁿ* (glitter on wet leaves), \**ŋgaaa* (the open pale of a sudden clearing).
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ŋa* | \**taⁿ* (with you), \**meⁿ* (without you) |
+| 2nd | \**ko* | \**kowa* |
+| 3rd | \**ʔi* | \**ʔiwa* |
+
+### Word order
+
+Subject, verb, object. Prepositions precede their noun (\**ʔa* "at, in, to", \**mbi* "with", \**ndo* "from"), possessors and adjectives follow the noun, and ideophones come last.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋa taⁿko mbuⁿʔa poⁿ.* | 1SG hunt pig CMPL | I hunted a pig. |
+| \**Mbuⁿʔa ŋga ʙuʙuʙu.* | pig go.like IDEO | The pig went crashing off through the undergrowth. |
+| \**Ko kiⁿ yoⁿ yaⁿ ʔa ŋgoⁿla.* | 2SG take fish go to river | You took the fish down to the river. |
+| \**Lako yaⁿ ŋga heeeeŋ.* | man go go.like IDEO | The man went off, far, far away. |
+| \**Taⁿ wa pilo heⁿ ʔa ndaⁿwa ʔe?* | 1PL.INCL FUT make fire in forest Q | Shall we make a fire in the forest? |
+
+### Speech and use
+
+- **"How does it go?"** The everyday greeting is \**Ŋga ʔe?* "Going like what?", and the reply is an ideophone: \**Lok!* "Snug!", or, from someone unwell, a low, drawn-out \**ŋuuu*. The answer is judged as a performance.
+- **Storytellers** are valued by how many ideophones they command, and how well they voice them: pitch, length and gesture all count. A good teller "has many sounds".
+- **Mocking.** Describing someone's walk with a walking ideophone is a joke among friends and an insult from anyone else. Children are scolded for "giving sounds" to their elders.
+- **Mourning is flat.** The bereaved use no ideophones until the next great moon. Speaking "flat" is how a mourner is recognised, and to answer a mourner's greeting with an ideophone is cruel.
+- **Asking indirectly.** People do not say "give me". They describe their own state with an ideophone (\**ʔup*, a hungry swallow), and the listener offers.
+- **Kinship** is of the Eskimo type, the commonest among foragers who reckon descent on both sides: the speaker's own parents and siblings have their own terms, while all uncles and aunts share one word, \**kaⁿsa*, and all cousins another, \**liⁿmo*.
+
+### Vocabulary
+
+The vocabulary is that of lowland foragers who fished the forest streams and lived on starch palms.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋgaⁿ* | person | |
+| \**lako* | man | |
+| \**seʔi* | woman | |
+| \**ndoⁿ* | child | |
+| \**mbalo* | father | |
+| \**yaⁿno* | mother | |
+| \**towe* | sibling | |
+| \**kaⁿsa* | uncle, aunt | |
+| \**liⁿmo* | cousin | |
+| \**hoⁿmo* | grandparent | |
+| \**liⁿpa* | spouse | |
+| \**mboⁿ* | ghost | |
+| \**kopo* | head | |
+| \**ndisi* | eye | |
+| \**taⁿli* | ear | |
+| \**wuⁿ* | mouth | |
+| \**liki* | hand | |
+| \**taku* | foot | |
+| \**ʔoⁿpo* | belly | |
+| \**ʔumbo* | heart | |
+| \**kili* | bone | |
+| \**seⁿ* | blood; red | |
+| \**pewa* | skin | |
+| \**yuⁿlu* | hair | |
+| \**ʔako* | tree | |
+| \**ndaⁿwa* | forest | |
+| \**lepe* | leaf | |
+| \**woⁿli* | vine | |
+| \**mbiⁿlo* | starch palm | |
+| \**saⁿka* | palm starch | |
+| \**kuho* | tuber | |
+| \**ʔoⁿso* | fruit | |
+| \**ndu* | water | |
+| \**ŋgoⁿla* | river | |
+| \**suⁿ* | rain | |
+| \**taⁿpi* | stone | |
+| \**nuⁿ* | earth | |
+| \**mbole* | mud | |
+| \**heⁿ* | fire | |
+| \**hupu* | smoke | |
+| \**sile* | sun; bright | |
+| \**weⁿla* | the great moon; a month | |
+| \**tiⁿti* | the small moon | |
+| \**kiⁿsi* | star | |
+| \**loⁿmo* | sky | |
+| \**ŋgemi* | night; be dark | |
+| \**saⁿ* | day | |
+| \**mbuⁿʔa* | pig | |
+| \**tewe* | bird | |
+| \**koⁿʔo* | frog | |
+| \**ʔalaⁿ* | snake | |
+| \**yoⁿ* | fish | |
+| \**mbiⁿmbi* | grub | |
+| \**naⁿpe* | bee; honey | |
+| \**yaⁿ* | go | |
+| \**nde* | come | |
+| \**ŋga* | go like, be like | carrier of ideophones |
+| \**kiⁿ* | take | |
+| \**heʔe* | give | |
+| \**ŋoⁿ* | eat | |
+| \**mila* | drink | |
+| \**teⁿ* | see | |
+| \**noⁿ* | hear | |
+| \**ʔuⁿ* | say | |
+| \**sine* | know | |
+| \**pilo* | make | |
+| \**luⁿ* | sleep | |
+| \**ʔoⁿmbe* | die | |
+| \**taⁿko* | hunt | |
+| \**kupi* | dig | |
+| \**sahe* | cook | |
+| \**ndeke* | climb | |
+| \**lopo* | fall | |
+| \**moʔo* | sit, stay | |
+| \**leⁿle* | sing | |
+| \**hiⁿhi* | laugh | |
+| \**tolo* | one | |
+| \**ʔeⁿsa* | two | |
+| \**kaⁿŋi* | three | |
+| \**mbeⁿmbe* | many | |
+
+**Loans.** Into Branch 67.2, which has farmed beside [[langfam-366s-1352e|Family 12]] for millennia: *mbeⁿ* (grain) from \**bə́ṇ*, *ndipi* (field) from \**ḍîp* and *luku* (gourd) from \**ḷúk*. The final *ṇ* of "grain" became a nasal vowel, exactly as the family's own final nasals had done thousands of years before.
+
+### In the daughters
+
+- **Branch 67.1** (about 1 million speakers, in hot lowland forest around 3°S 148°E, foragers) has the largest ideophone class of any language known, with more than five thousand recorded. Some of its ideophones have hardened into ordinary verbs, so that its verb list keeps growing out of them.
+- **Branch 67.2** (about 200,000, around 2°S 147°E, two in five of them farmers) lost most of the motion ideophones and kept those of sound. It borrowed its farming words from Family 12, and from it a suffixing habit: some of its verbs now take endings.
+- **Branch 67.3** (about 180,000, in forest at about 500 m around 3°S 146°E, foragers, on the border of Family 52) lost the nasal vowels, which became oral vowels plus *ŋ*, and took the prenasalised trill *mʙ* from Family 52 into ordinary words, so that the trill is no longer a sound for ideophones alone.

@@ -33,3 +33,143 @@ Family 136 (southeast Ēkudō lowland relics) is one of the old families of huma
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (48 % of its borders), [[langfam-135s-1441e|Family 102 (southeast Ēkudō highland relics)]] (45 % of its borders), [[langfam-124s-1401e|Family 86 (southeast Ēkudō highland relics)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-136 was spoken 9,000 years ago or more in one of the wettest places in the world: cold, mossy mountain forest at 1,500–1,900 m, where about 5,000 mm of rain falls each year and mist rarely lifts. In that dim, dripping world, hue mattered less than sheen. The language has only two colour words, one for whatever glistens and one for whatever is dull, and it counts things by how they feel to the touch. The two branches are close enough for a confident reconstruction of the grammar; many plant words are uncertain. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 14°S 144°E |
+| Homeland | cold, constantly wet mountain forest at about 1,700 m, part tropical cloud forest and part temperate rainforest, thick with moss; foraging and trapping of small furred animals |
+| Typology | agglutinative and suffixing; ergative–absolutive; free word order (case-marked) |
+| Signature | two colour terms by sheen, "glistening" and "dull"; texture classifiers for counting |
+| Neighbours then | the ancestors of Family 102 in the lower, warmer hills to the north, and of Family 86 in the highlands to the west |
+
+### Sounds
+
+**Consonants.** Eighteen. *c* is /θ/ (English *th* in "thin"), *x* /x/ (as in Scottish *loch*), and *ñ* /ɲ/ (as in Spanish).
+
+| | Labial | Dental and alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | | \**c* (/θ/), \**s* | | \**x* | \**h* |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
+| Lateral and trill | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Syllables and stress.** CV, with a few CVC syllables closed by *n* or *r*. Stress falls on the first syllable.
+
+### Grammar
+
+**Case and order.** Proto-136 is **ergative**: the doer of a transitive verb takes \**-ñi*, while the subject of an intransitive verb and the object are bare. Other cases are \**-wa* "to, for", \**-xa* "at, in" and \**-cu* "from". Because the endings show who did what, the words of a sentence can come in any order; the first place goes to whatever is new or important. The ergative \**-ñi* matches Family 102's \**-ńe*, and scholars think one of the two families took it from the other when both still lived in the southern hills.
+
+**Verbs** take \**-to* for the past and \**-sa* for the future; the present is bare. They do not agree with their subjects, and pronouns are used freely: \**ne* (I), \**go* (you), \**ya* (he, she, it), \**neñe* (we), \**gowo* (you all), \**yaya* (they). The pronouns take the ergative too.
+
+**Sheen.** The only two colour words are \**liñe* "glistening" and \**ruxo* "dull". *Glistening* is anything wet, fresh or alive with light: dew, water, fresh blood, eyes, fish, wet leaves, the sun through mist. *Dull* is anything dry, old or matt: bark, earth, ash, dried blood, smoke. Both are verbs. Hue is given, when it is needed, by comparison ("blood-like", "moss-like"). The same thing changes term as it changes state: fresh blood \**liñe*, dried blood \**ruxo*; a leaf glistens in rain and is dull by evening.
+
+**Texture classifiers.** Numbers take a suffix that says what the counted things feel like:
+
+| Classifier | Texture | Counted things |
+|---|---|---|
+| \**-li* | smooth, slick | fish, eels, eggs, stream stones, wet leaves |
+| \**-xu* | furred, rough | possums, birds, moss cushions, bark |
+| \**-mo* | soft, yielding | fruit, grubs, living people, babies |
+| \**-ce* | stringy | vines, hair, cords |
+| \**-ka* | hard, brittle | bones, nuts, dry sticks, the dead |
+
+A thing that changes changes classifier, as with colour: a living person is counted with \**-mo*, a dead one with \**-ka*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Teco-ñi rudo-xu mutu seca-to.* | man-ERG two-FUR possum hunt-PST | The man caught two possums. |
+| \**Mutu rudo-xu seca-to teco-ñi.* | possum two-FUR hunt-PST man-ERG | Two possums, the man caught. (Same meaning; the possums are the point.) |
+| \**Xira ruxo-to.* | blood dull-PST | The blood has dried. (Literally "has gone dull".) |
+| \**Pixi liñe!* | child glisten | What a lovely child! (Literally "the child glistens".) |
+
+### Speech and use
+
+- **Praise and insult by sheen.** To call a person \**liñe* "glistening" is the highest praise: healthy, young, beautiful, well fed. \**Ruxo* "dull" said of a living person is an insult, or a sad statement about the very old and the sick.
+- **Talking in the mist.** When a party moves through thick mist, its members talk all the time, even about nothing, so that each knows where the others are. Silence in the mist is alarming, and someone who falls silent is called for at once. Talk of this kind has no content and needs none: it is answered with a hum.
+- **Counting the dead.** The switch from \**-mo* to \**-ka* is the polite way to say someone has died: "we are three-soft and one-hard now".
+- **Kinship** is of the Eskimo type, as in Family 67 far to the north: parents and siblings have their own terms, and other relatives are grouped as uncles, aunts and cousins.
+
+### Vocabulary
+
+The vocabulary is that of trappers in cold, wet mountain forest. It is rich in words for rain, moss and touch, and has no inherited word for pig: pigs did not live so high.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**añu* | person | |
+| \**teco* | man | |
+| \**wila* | woman | |
+| \**pixi* | child | |
+| \**bano* | father | |
+| \**yoce* | mother | |
+| \**xumo* | grandparent | |
+| \**dera* | spouse | |
+| \**lowi* | ghost | |
+| \**dumo* | head | |
+| \**liñi* | eye | related to \**liñe* "glisten" |
+| \**naxa* | ear | |
+| \**hupe* | mouth | |
+| \**kace* | hand | |
+| \**bexu* | foot | |
+| \**xira* | blood | |
+| \**suka* | bone | |
+| \**pelu* | skin | |
+| \**liñe* | glisten; glistening | |
+| \**ruxo* | be dull; dull | |
+| \**ruxa* | bark | "the dull one" |
+| \**mocu* | moss | |
+| \**ñaga* | lichen | |
+| \**tagu* | tree | |
+| \**cawo* | forest | |
+| \**pexi* | leaf | |
+| \**loco* | tree fern | |
+| \**kowa* | mountain bamboo | (?) |
+| \**ulo* | water | |
+| \**heco* | rain | |
+| \**ñiñi* | drizzle | |
+| \**gora* | downpour | |
+| \**xemi* | mist | |
+| \**liñu* | dew | |
+| \**dixo* | stream | |
+| \**roro* | waterfall | |
+| \**pana* | stone | |
+| \**xopo* | mud | |
+| \**tawi* | fire | |
+| \**rucu* | smoke | |
+| \**seni* | sun | |
+| \**loma* | the great moon; a month | |
+| \**kiñe* | the small moon | |
+| \**cire* | star | |
+| \**dogo* | night | |
+| \**xaña* | cold | |
+| \**mutu* | possum | |
+| \**tiwa* | bird | |
+| \**gage* | frog | |
+| \**pilu* | eel | |
+| \**poxe* | go | |
+| \**rena* | come | |
+| \**cebo* | see | |
+| \**nuxi* | touch, feel | |
+| \**mago* | eat | |
+| \**seca* | hunt, trap | |
+| \**toñe* | give | |
+| \**muxa* | die | |
+| \**sa* | one | |
+| \**rudo* | two | four is \**rudo rudo* |
+| \**kecu* | three | |
+
+**Loans.** From [[langfam-366s-1352e|Family 12]], which borders both branches today: *seña* (pig) from \**ṣə́ŋ* and *pena* (fence) from \**pə̂n*. The pig was counted with the furred classifier from the start. Branch 136.1 also took *teyi* (red) from \**ṭə́y*, its first colour word for a hue.
+
+### In the daughters
+
+- **Branch 136.1** (about 86,000 speakers, in tropical cloud forest around 14°S 143°E at about 1,500 m, foragers) has three colour terms, having added "red" from Family 12. Its speakers still describe colour first by sheen, and "red" is used mainly for things that do not change, such as ochre and feathers.
+- **Branch 136.2** (about 55,000, in cold temperate rainforest around 13°S 143°E at about 1,900 m, foragers) keeps the two-term system. It added a sixth classifier, *-gu*, "slimy", for slugs, fungi and rotting wood, which abound at that height.

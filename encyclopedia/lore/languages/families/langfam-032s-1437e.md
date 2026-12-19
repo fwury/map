@@ -34,3 +34,207 @@ Family 60 (southeast Ēkudō rainforest relics) is one of the old families of hu
 
 [[langfam-063s-1452e|Family 45 (southeast Ēkudō rainforest relics)]] (38 % of its borders), [[langfam-006s-1467e|Family 52 (southeast Ēkudō lowland relics)]] (26 % of its borders), [[langfam-031s-1430e|Family 108 (southeast Ēkudō rainforest relics)]] (17 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (12 % of its borders), [[langfam-017s-1480e|Family 67 (southeast Ēkudō rainforest relics)]] (4 % of its borders), [[langfam-048s-1485e|Family 75 (southeast Ēkudō rainforest relics)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-60 was spoken 9,000 years ago or more in the wettest hill forest of the region, where cloud sits on the ridges for much of the year and a hunter hears most things long before he sees them. Its grammar sorts the world by sound. Every noun belongs to one of three classes, for things that call, things that murmur and things that are silent, and the verb, which can hold a whole sentence, carries the class of whatever it acts on. The three branches agree well on the verb and its prefixes; the vocabulary is less certain, because Family 45 to the south took many of its replacement words from here and gave some back. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 3°S 144°E |
+| Homeland | very wet hill rainforest around 800 m (about 2,400 mm of rain), with cloud forest on the ridges; foraging, hunting and the tending of starch palms |
+| Typology | polysynthetic, with noun incorporation; active–stative; verb-final; no case |
+| Signature | noun classes by sound: things that call, things that murmur and things that are silent |
+| Neighbours then | the ancestors of [[langfam-063s-1452e|Family 45]] to the south, Family 52 to the northeast, Family 108 to the west, and Families 67 and 75 beyond the eastern hills |
+
+### Sounds
+
+**Consonants.** Sixteen. *ts* and *dz* are single sounds.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Affricate | | \**ts*, \**dz* | | |
+| Fricative | | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Lateral | | \**l* | | |
+| Glide | \**w* | \**y* | | |
+
+Unlike most of its neighbours, Proto-60 had no prenasalised stops. Scholars think it once did and turned them into plain voiced stops: the many *b, d, g* of the family match *mb, nd, ŋg* in old loans to and from Families 52 and 67.
+
+**Vowels.** Seven: *i, e, ɛ, a, ɔ, o, u*. *ɛ* is the open vowel of English "bed", *ɔ* that of British "lot".
+
+**Syllables and stress.** Syllables are CV, or CVh: *h* is the only consonant that can close a syllable, as in \**tsuhtsu* "rain" and \**bɔhgɔ* "pig". Stress falls on the next-to-last syllable of the word, so it moves as prefixes and suffixes are added.
+
+### Nouns
+
+Nouns have no case and no number. They do have a class, and the class is decided by sound:
+
+| Class | Prefix | Members |
+|---|---|---|
+| **Calling** | \**wa-* | things with a voice: people, birds, frogs, pigs, bats, thunder, ghosts (which whistle at night), the mouth |
+| **Murmuring** | \**sɛ-* | things that sound when they move or of themselves: water, rain, wind, fire, trees and leaves, insects, the belly and the heart |
+| **Silent** | \**da-* | everything else: stone, earth, mist, the sun and moons, fruit, fish, snakes, most parts of the body |
+
+The class prefix is not worn by the noun itself. It appears on the verb, on numbers and on demonstratives, whenever the noun is the patient of the clause (see below). The noun \**gɔsɛ* "river" is normally murmuring, but a river in flood is calling: \**gɔsɛ sɛ-gutu* "the river is rising", \**gɔsɛ wa-gutu* "the river is rising and roaring". Death moves a creature into the silent class, and a speaker who says \**da-* of a bird has said that it is dead.
+
+Folk belief sits behind the classes. Things that call can be called back, and so can be spoken to; things that murmur have no words but carry news (the wind, the rain on a roof); silent things neither speak nor listen. Snakes and fish are silent, and therefore dangerous: they give no warning.
+
+### Verbs
+
+The verb comes last, and it carries everything the clause needs. Its slots are:
+
+| Slot | Forms |
+|---|---|
+| Agent | \**nɔ-* (I), \**ti-* (you), none (he, she, it, they), \**dzɔ-* (we, with you), \**nɛ-* (we, without you), \**tsu-* (you all) |
+| Patient | \**mɔ-* (me), \**kɛ-* (you), \**bɔ-* (us, with you), \**mɛ-* (us, without you), \**kɔ-* (you all); for the 3rd person, the class prefix \**wa-*, \**sɛ-* or \**da-* |
+| Incorporated noun | a general object: \**bɔhgɔ-bɔtsɛ* "pig-hunt" |
+| Root | |
+| Aspect | none (ongoing), \**-ka* (completed), \**-mɛ* (habitual), \**-ɔh* (intended, future) |
+| Negation | \**-dzi* |
+
+**Active and stative.** Proto-60 is **active–stative**: a verb with one participant marks it as an agent if it acts by choice, and as a patient if things happen to it. "I went" is \**nɔ-tadɔ-ka*, with the agent prefix; "I fell" is \**mɔ-dɔpu-ka*, with the patient prefix. Going, coming, singing, climbing and calling are active; falling, dying, sleeping, being cold and rising water are stative. A transitive verb has both.
+
+This is why the sound classes show up so often: they are the 3rd-person patient prefixes. Anything that falls, dies, is cold or is acted on announces its class.
+
+**Incorporation.** A general object is taken into the verb, between the patient prefix and the root: \**nɔ-wa-bɔhgɔ-bɔtsɛ-ka* "I pig-hunted", that is, "I went pig-hunting". The class prefix stays and agrees with the incorporated noun. A specific object, already known to the listener, stays outside as a free noun before the verb: \**bɔhgɔ nɔ-wa-bɔtsɛ-ka* "I hunted the pig". Some nouns are never incorporated: personal names, kin terms, and \**suhwi* "ghost". To take a ghost into one's verb is to take it into one's mouth.
+
+### Pronouns
+
+The prefixes do most of the work. Free pronouns are used for emphasis, and the 3rd person has none: a demonstrative of the right class stands in.
+
+| | Free form | | 3rd person demonstratives | |
+|---|---|---|---|---|
+| I | \**nɔba* | | calling | \**wahɛ* |
+| you | \**tiba* | | murmuring | \**sɛhɛ* |
+| we (with you) | \**dzɔba* | | silent | \**dahɛ* |
+| we (without you) | \**nɛba* | | | |
+| you all | \**tsuba* | | | |
+
+### Word order
+
+The verb is last. Free nouns, when there are any, come before it, usually patient before agent if both are given, since the agent is normally clear from the prefix. Possessors precede the possessed noun. There are no adpositions: place is shown by incorporating a place noun (\**nɔ-sɛ-kɔdzu-tadɔ-ka* "I forest-went", "I went into the forest") or by a following verb.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Nɔ-wa-bɔhgɔ-bɔtsɛ-ka.* | 1A-CALL-pig-hunt-CMPL | I went pig-hunting. |
+| \**Siyɔ nɔ-wa-tɛhpɛ-ka, da-mɛhdɛ-ka.* | bird 1A-CALL-throw.at-CMPL SIL-die-CMPL | I hit the bird with a stone, and it fell dead. (Literally "it died silent".) |
+| \**Mɔ-tsɛhtsɛ, nɔ-sɛ-ŋaki-pitɔ-ɔh.* | 1P-be.cold 1A-MURM-fire-make-FUT | I'm cold; I'll make a fire. |
+| \**Gɔsɛ wa-gutu, dzɔ-tadɔ-ɔh-dzi.* | river CALL-rise 1PL.INCL.A-go-FUT-NEG | The river is in roaring flood; we won't go. |
+| \**Suhwi nɔ-wa-duŋu-ka.* | ghost 1A-CALL-hear-CMPL | I heard a ghost. |
+
+### Speech and use
+
+- **Quiet in the forest.** Outside the camp people speak low. Loud speech in the forest makes the speaker a "caller", and spirits and ghosts answer callers. Full voice belongs to the camp, and to the hunter who has made a kill.
+- **Arriving.** A visitor stops at the edge of the clearing and calls out, \**Wɔhwɔ!* ("mouth!", that is, "a voice is here"), and waits for an answer before entering. To walk into a camp without calling is to act like a ghost or a raider.
+- **The silent prefix as a curse.** Using \**da-* of a living person ("he lies silent") wishes death on them, and is the gravest insult in the language. For a few days after a death, the family keeps the calling prefix for the dead person, saying "he is still calling"; the change to the silent class is made at the burial, by the eldest, and is the formal moment of death.
+- **Those who cannot speak** are spoken of with the calling prefix. Their voice, people say, is in their hands.
+- **Kinship** is of the Crow type, reckoned through the mother's line. A father's sister and her daughter are called by the same term, \**tsiwɔ*, as if the daughter were of the older generation, because both belong to the father's lineage. The mother's sister is a "mother" and her children are siblings.
+
+### Vocabulary
+
+The vocabulary is that of foragers in a wet, misty forest. It is rich in words for sounds and poor in words for distance and sky. Class is given as C (calling), M (murmuring) or S (silent).
+
+**Colours.** Three terms: \**gɛnu* (dark; also "night"), \**pɔla* (light, pale) and \**pɛhsɛ* (red; also "blood"). Greens and yellows are named by the leaf or fruit they resemble.
+
+| Proto-form | Meaning | Class | Notes |
+|---|---|---|---|
+| \**tsɔlo* | person | C | |
+| \**gɔda* | man | C | |
+| \**ŋɛli* | woman | C | |
+| \**dimɛ* | child | C | |
+| \**ŋona* | mother; mother's sister | C | |
+| \**bawɛ* | father; father's brother | C | |
+| \**tsiwɔ* | father's sister; her daughter | C | Crow kinship |
+| \**luka* | sibling; mother's sister's child | C | |
+| \**hamɔ* | grandparent | C | |
+| \**suhwi* | ghost | C | never incorporated |
+| \**tɛlɔh* | forest spirit | C | (?) |
+| \**pudu* | head | S | |
+| \**sɛlɛ* | eye | S | |
+| \**dɔnɔ* | ear | S | |
+| \**wɔhwɔ* | mouth; voice | C | |
+| \**gisa* | hand | S | |
+| \**tɔbɛ* | foot | S | |
+| \**gugu* | belly | M | it rumbles |
+| \**dɛmɔ* | heart | M | it beats |
+| \**hɔhɛ* | breath | M | |
+| \**tsaki* | bone | S | |
+| \**pɛhsɛ* | blood; red | S | |
+| \**yɛlu* | hair | S | |
+| \**dzɔba* | tree | M | |
+| \**kɔdzu* | forest | M | |
+| \**pɛla* | leaf | M | |
+| \**ŋulu* | moss | S | |
+| \**tɛpɛ* | tree fern | M | |
+| \**lusi* | vine | S | |
+| \**bɛnɔ* | starch palm | M | |
+| \**dzɛmi* | palm starch | S | |
+| \**kɔsɔ* | tuber | S | |
+| \**ŋɛhsa* | fruit | S | |
+| \**tɔku* | nut | S | |
+| \**ludɛ* | water | M | |
+| \**gɔsɛ* | river | M | C when in flood |
+| \**tsuhtsu* | rain | M | |
+| \**mɔyɛ* | mist, cloud | S | |
+| \**huhbɔ* | wind | M | |
+| \**dɔdɔ* | thunder | C | |
+| \**ŋaki* | fire | M | |
+| \**sɛhpɔ* | smoke | S | |
+| \**kɔpɛ* | stone | S | |
+| \**dɛhka* | earth, ground | S | |
+| \**bɔlɔ* | mud | S | |
+| \**tsɛnɔ* | sun | S | |
+| \**yɔba* | the great moon; a month | S | |
+| \**ŋiyɔ* | the small moon | S | (?) |
+| \**pɔsi* | star | S | |
+| \**walɛ* | sky | S | |
+| \**gɛnu* | night; dark | S | |
+| \**taya* | day | S | |
+| \**bɔhgɔ* | pig | C | |
+| \**siyɔ* | bird | C | |
+| \**kɔwa* | frog | C | |
+| \**dzidzi* | cicada | M | |
+| \**bɛdzɛ* | bat | C | |
+| \**nɛhsa* | snake | S | |
+| \**mɔtu* | fish | S | |
+| \**tadɔ* | go | | active |
+| \**wɛsɔ* | come | | active |
+| \**kawɔ* | call out | | active |
+| \**ŋɔŋɔ* | sing | | active |
+| \**wɔbi* | climb | | active |
+| \**dɔpu* | fall | | stative |
+| \**mɛhdɛ* | die | | stative |
+| \**yuyu* | sleep | | stative |
+| \**tsɛhtsɛ* | be cold | | stative |
+| \**gutu* | rise (of water) | | stative |
+| \**nɛlɔ* | see | | |
+| \**duŋu* | hear | | |
+| \**hɛlɔ* | speak | | |
+| \**sɔhi* | know | | |
+| \**gaŋɔ* | eat | | |
+| \**nɔlu* | drink | | |
+| \**kɛdi* | give | | |
+| \**sɔba* | take | | |
+| \**pitɔ* | make | | |
+| \**bɔtsɛ* | hunt | | |
+| \**tɛhpɛ* | throw at | | |
+| \**tɔŋɔ* | cook | | |
+| \**sɔŋi* | weep, mourn | | |
+| \**bɛti* | one | | takes the class prefix |
+| \**dɔka* | two | | |
+| \**ŋɛtsɛ* | three | | |
+| \**sɔsɔ* | many | | |
+
+**Loans.**
+- **To and from [[langfam-063s-1452e|Family 45]].** The two families were neighbours from the start, and Family 45's custom of replacing the words of the dead drew on Proto-60 again and again. In the other direction, Proto-60 \**mɛsu* "honey" is Family 45's \**mesu*; it is the only word for a food that sits in the murmuring class by sound alone, because bees come with it.
+- **From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]**, into Branch 60.3: *tsuwaka* (dugout canoe) from \**tsuwaǃa*, with the click heard as *k*. Being a thing that floats silently, it was put in the silent class.
+
+### In the daughters
+
+- **Branch 60.1** (about 880,000 speakers, in hill rainforest at 700–800 m, around 3–4°S 145°E, all foragers) keeps all three classes and is the best witness to the verb. It added a fourth prefix for "things that whistle", taken from the calling class, for ghosts, certain birds and the wind in bamboo.
+- **Branch 60.2** (about 560,000, around 5°S 144°E, split between farmers in the warm lowland forest and foragers in the cold cloud forest above 1,100 m) merged the murmuring and silent classes in its farming half, leaving a two-way split between things with a voice and things without one. Its cloud-forest half kept all three.
+- **Branch 60.3** (about 180,000, in rainforest around 1°S 144°E, foragers, nearest the coast and the Nahkhē) stopped incorporating nouns. Its class prefixes fused with the commonest verbs, so that the classes now survive mainly as irregular verb stems.

@@ -33,3 +33,138 @@ Family 129 (southeast Ēkudō rainforest relics) is one of the old families of h
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (76 % of its borders), [[langfam-017s-1480e|Family 67 (southeast Ēkudō rainforest relics)]] (24 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-129 was spoken 9,000 years ago or more in the hill forest of the far east, where the day is measured less by the sun, rarely seen through the canopy, than by the animals: the birds at dawn, the stillness at midday, the cicadas at dusk and the frogs at night. Its past tenses are named after these choruses. A speaker who tells of something that happened since yesterday must say in which chorus it happened. The two branches agree on the tense endings and on the active–stative marking of nouns. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 2°S 149°E |
+| Homeland | very wet hill rainforest around 800 m, under a closed canopy; foraging and hunting |
+| Typology | agglutinative and suffixing; active–stative; subject–object–verb; nasal vowels |
+| Signature | chorus tenses: the recent past is divided by the animal chorus of the day part in which an event happened |
+| Neighbours then | the ancestors of Family 67 to the west and of the isolate Family 151 to the east |
+
+### Sounds
+
+**Consonants.** Sixteen. *kw* is a single sound, a *k* with rounded lips.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k*, \**kw* | |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Fricative | | \**s*, \**z* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Lateral | | \**l* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels.** Five oral vowels, *a, e, i, o, u*, and five nasal ones. Because every syllable ends in a vowel, a written *n* that is not followed by a vowel can only mark nasality: \**tunza* "woman" is /tũ.za/, \**tulun* "heart" is /tu.lũ/. The nasal vowels spread here from Family 67, whose ancestors lived just to the west.
+
+**Syllables and stress.** Strictly CV (with oral or nasal vowel). Stress falls on the first syllable.
+
+### Grammar
+
+**Active and stative.** Nouns that act by choice take the agent ending \**-ga*, whether the verb has an object or not; nouns that undergo something are bare. \**Mini gudu-ŋe* "the child fell (at dusk)", but \**Mini-ga gudu-ŋe* "the child jumped down (at dusk)": the same verb, with the agent ending, means the fall was deliberate. Other cases are \**-le* "at, in" and \**-mo* "from".
+
+**Chorus tenses.** The verb takes one tense ending:
+
+| Ending | Source | Meaning |
+|---|---|---|
+| \**-zu* | \**zuwi* "the dawn bird" | in the last dawn chorus |
+| \**-ta* | \**tamo* "stillness" | in the last midday stillness |
+| \**-ŋe* | \**ŋenze* "cicada" | in the last dusk chorus |
+| \**-po* | \**poro* "frog" | in the last night, while the frogs called |
+| \**-ri* | | before the last night: the remote past |
+| none | | now |
+| \**-kan* | | will, future |
+
+The four chorus tenses cover one cycle of day and night, counting back from the moment of speaking; anything older falls into the remote past. Every recent event must be put in one of them, as English must choose between "did" and "has done".
+
+**Pronouns** have agent forms with \**-ga*: \**na*, \**na-ga* (I), \**ki*, \**ki-ga* (you), \**lo*, \**lo-ga* (he, she, it), \**nan* (we), \**kin* (you all), \**lon* (they); the plurals are the singulars with a nasal vowel.
+
+**Order.** Subject, object, verb. Possessors precede the noun; adjectives follow it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Pelo-ga bonko kwete-zu.* | man-AG pig hunt-DAWN | The man hunted a pig at dawn this morning. |
+| \**Mini gudu-ŋe.* | child fall-DUSK | The child fell at dusk. |
+| \**Wanzi-ga dazu-po.* | ghost-AG come-NIGHT | A ghost came in the night. |
+| \**Na-ga diwo zubi-kan.* | 1SG-AG water drink-FUT | I will drink water. |
+
+### Speech and use
+
+- **Greetings by chorus.** People greet with the name of the chorus that is sounding: \**Zuwi!* at dawn, \**Ŋenze!* at dusk. A greeting given in silence at midday is \**Tamo*, said quietly.
+- **The stillness is suspicious.** Midday, when the forest falls quiet, is the time when ghosts and forest spirits are believed to walk. The midday tense \**-ta* therefore has a shade of secrecy: "he went off at midday" suggests he went where he should not. Lovers' meetings and thefts are told in it.
+- **Arranging to meet.** Times are set by chorus: "come at the cicadas" is a firm appointment, since the chorus starts within a few minutes every day.
+- **Wrong tense, wrong story.** Telling an event in the wrong chorus is the commonest way to be caught in a lie, because others remember what was calling at the time.
+
+### Vocabulary
+
+**Colours.** Four terms: \**dunbe* (dark; also "night"), \**tela* (bright; also "sun"), \**ninsa* (red; also "blood") and \**lipe* (green; also "leaf").
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**zoni* | person | |
+| \**pelo* | man | |
+| \**tunza* | woman | |
+| \**mini* | child | |
+| \**dewa* | father | |
+| \**yenzu* | mother | |
+| \**gubu* | grandparent | |
+| \**wanzi* | ghost | |
+| \**koto* | head | |
+| \**zile* | eye | |
+| \**kwalu* | ear | |
+| \**bonta* | mouth | |
+| \**pazi* | hand | |
+| \**duke* | foot | |
+| \**ninsa* | blood; red | |
+| \**tulun* | heart | |
+| \**wakan* | tree | |
+| \**zanbo* | forest | |
+| \**lipe* | leaf; green | |
+| \**diwo* | water | |
+| \**kwoza* | river | |
+| \**sunsu* | rain | |
+| \**hapo* | fire | |
+| \**tela* | sun; bright | |
+| \**bunu* | the great moon; a month | |
+| \**wizi* | the small moon | |
+| \**lonzi* | star | |
+| \**dunbe* | night; dark | |
+| \**zalo* | day | |
+| \**zuwi* | the dawn bird; dawn | source of \**-zu* |
+| \**tamo* | the midday stillness | source of \**-ta* |
+| \**ŋenze* | cicada; dusk | source of \**-ŋe* |
+| \**poro* | frog | source of \**-po* |
+| \**bonko* | pig | |
+| \**pizo* | bird | |
+| \**luzi* | snake | |
+| \**mezu* | honey | |
+| \**kele* | go | |
+| \**dazu* | come | |
+| \**hanu* | eat | |
+| \**zubi* | drink | |
+| \**tike* | see | |
+| \**pulun* | hear | |
+| \**wada* | say | |
+| \**zemi* | know | |
+| \**lonu* | give | |
+| \**kopa* | take | |
+| \**nenu* | sleep | |
+| \**zoko* | die | |
+| \**gudu* | fall; jump down | |
+| \**kwete* | hunt | |
+| \**zen* | one | |
+| \**kwizo* | two | |
+| \**daton* | three | |
+
+**Loans.** From [[langfam-366s-1352e|Family 12]], which now surrounds the family on three sides, into both branches: *kan* (clearing) from \**kə̂ṇ* and *ten* (year) from \**ṭə̌ŋ*. Both final nasals became nasal vowels. With *ten*, the family's speakers began to count years by the farmers' calendar; their own language had no word for a year.
+
+### In the daughters
+
+- **Branch 129.1** (about 100,000 speakers, around 2°S 149°E at about 780 m, foragers) split the dusk chorus in two, for the cicadas of early evening and the night birds that follow, giving five recent tenses.
+- **Branch 129.2** (about 75,000, around 2°S 150°E at about 880 m, foragers) reduced the four choruses to two, day and night, and uses the remote past for anything before the last sleep. It is the branch nearest the isolate Family 151, and shares with it the bilabial trill in a few animal words.

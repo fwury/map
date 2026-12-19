@@ -33,3 +33,136 @@ Family 121 (southeast Ēkudō rainforest relics) is one of the old families of h
 
 [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (50 % of its borders), [[langfam-021n-1447e|Family 103 (southeast Ēkudō rainforest relics)]] (32 % of its borders), [[langfam-006s-1467e|Family 52 (southeast Ēkudō lowland relics)]] (18 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-121 was spoken 9,000 years ago or more in the cloud forest of the northern hills, where mist hangs in the trees for much of the day. Its speakers had to say not only what they knew but how clearly they knew it. Every statement carries an ending that tells whether the speaker saw the thing clearly, glimpsed it through mist or half-light, or only heard it. The two branches agree well on these endings, which fuse with tense, and on the stress-driven changes in the verb stem. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 2°N 144°E |
+| Homeland | cloud forest and hill rainforest around 950 m, often in mist; foraging and hunting |
+| Typology | fusional, with stem alternation; nominative–accusative; subject–object–verb; free stress |
+| Signature | clarity evidentials: seen clearly, glimpsed (through mist, at dusk, at a distance) and heard |
+| Neighbours then | the ancestors of Family 103 just to the east, Family 52 to the south, and Family 78 in the hills to the northeast |
+
+### Sounds
+
+**Consonants.** Seventeen. *kh* is /x/ (as in Scottish *loch*) and *gh* /ɣ/, its voiced partner; the glottal stop is written *ʔ*.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Fricative | | \**s* | \**kh*, \**gh* | |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Lateral and trill | | \**l*, \**r* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Stress.** Stress is free and is written with an acute accent: \**ghóla* "person", \**sulúkh* "ghost". It matters for grammar, because unstressed root vowels are weakened: *o* becomes *u*, *e* becomes *i*, and *a* becomes *e*. When an ending takes the stress, the stem changes: \**sóle* "eat" has the past \**sulós*.
+
+**Syllables.** CV, or CV closed by *kh, s, m, n* or *ŋ*.
+
+### Grammar
+
+**Nouns** take fused endings for case and number. The subject is bare; the object takes \**-n* in the singular and \**-nis* in the plural; the possessor \**-ri*, plural \**-rus*; place \**-ghe*. The possessor follows the noun.
+
+**Verbs** end in a single fused suffix for tense and evidence. Every statement must have one:
+
+| | Present | Past |
+|---|---|---|
+| **Seen clearly** | \**-a* | \**-ós* |
+| **Glimpsed** | \**-úghe* | \**-ughín* |
+| **Heard** | \**-ém* | \**-émis* |
+
+The present "seen clearly" ending is unstressed, so the root keeps its strong vowel (\**sól-a* "eats, I see it"); all the others take the stress, and the root is weakened (\**sul-úghe* "eats, I glimpse it"). The **glimpsed** evidential is for anything seen but not seen well: through mist, at dusk, through leaves, at a distance, or in a dream. The **heard** evidential covers sounds and also what one was told.
+
+**Pronouns** are \**ʔéni* (I), \**kóro* (you), \**ʔáwa* (he, she, it), \**ʔenís* (we), \**kurús* (you all), \**ʔawás* (they). The verb has no person endings, so pronouns are used freely.
+
+**Order.** Subject, object, verb. A question is made with the clause-final particle \**ʔó*, and the listener answers in the evidential the speaker chose, or corrects it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tári ghóro-n ʔul-ós.* | man pig-ACC hunt-SEEN.PST | The man killed the pig. (I saw it clearly.) |
+| \**Ghóro ʔen-úghe.* | pig go-GLIMPSED.PRS | A pig is going past. (I can make it out in the mist.) |
+| \**Sulúkh mukh-émis.* | ghost come-HEARD.PST | A ghost came. (I heard it.) |
+| \**Kóro gúni-n ghim-ós ʔó?* | 2SG water-ACC drink-SEEN.PST Q | Did you drink the water? (Asked as if the speaker had seen it: a mild accusation.) |
+
+### Speech and use
+
+- **Do not claim too much.** To use "seen clearly" of something that happened in mist is a lie, and a speaker caught at it loses standing. Most people choose "glimpsed" when in any doubt, and boasting is done by over-claiming: "I saw it clearly" of a deed nobody else witnessed.
+- **Other people's business is glimpsed.** Speaking of another family's affairs, even when one saw them plainly, polite speakers use the glimpsed ending, as if they had not really looked. Gossip is therefore always "glimpsed", and the ending itself has become a hint that what follows is gossip.
+- **Ghosts are never seen clearly.** Ghosts can be glimpsed or heard. A person who says they saw a ghost clearly is claiming to be its close kin or its medium, and is believed only if the community already thinks so.
+- **Questions borrow the evidential.** A question asked with "seen clearly", like the last example above, accuses: it implies the asker saw. Neutral questions use "heard".
+- **Kinship** is of the Iroquois type, like Family 52's to the south: father's brothers are "fathers", mother's sisters are "mothers", and their children are siblings.
+
+### Vocabulary
+
+The vocabulary is that of hunters in cloud forest, with many words for mist, dew and drizzle.
+
+**Colours.** Three terms: \**dúkho* (dark; also "night"), \**ghúmo* (grey-white; also "mist") and \**ráta* (red; also "blood").
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ghóla* | person | |
+| \**tári* | man | |
+| \**nemú* | woman | |
+| \**kékho* | child | |
+| \**dóri* | father; father's brother | |
+| \**yáso* | mother; mother's sister | |
+| \**sulúkh* | ghost | |
+| \**kódo* | head | |
+| \**míli* | eye | |
+| \**tughá* | ear | |
+| \**ʔóba* | mouth | |
+| \**púkhe* | hand | |
+| \**gáne* | foot | |
+| \**ráta* | blood; red | |
+| \**khísi* | bone | |
+| \**bólo* | heart | |
+| \**ghúmo* | mist, cloud; grey-white | |
+| \**pirí* | drizzle | |
+| \**lóye* | dew | |
+| \**ʔíta* | tree | |
+| \**sákho* | forest | |
+| \**múkhu* | moss | |
+| \**tíli* | tree fern | |
+| \**gúni* | water | |
+| \**yóra* | river | |
+| \**kéba* | stone | |
+| \**ʔúkha* | fire | |
+| \**tíghe* | sun | |
+| \**léwa* | the great moon; a month | |
+| \**ʔíwi* | the small moon | |
+| \**ŋíri* | star | |
+| \**dúkho* | night; dark | |
+| \**ghóro* | pig | |
+| \**wíra* | bird | |
+| \**kúpa* | frog | |
+| \**ʔíŋo* | snake | |
+| \**nípe* | honey | |
+| \**néya* | see | |
+| \**khúri* | hear | |
+| \**ʔáno* | go | weak stem \**ʔen-* |
+| \**mókhi* | come | weak stem \**mukh-* |
+| \**sóle* | eat | weak stem \**sul-* |
+| \**ghíma* | drink | weak stem \**ghim-* |
+| \**rúbe* | say | |
+| \**tékha* | know | |
+| \**ʔúli* | hunt, kill | |
+| \**bíŋa* | give | |
+| \**kóye* | die | |
+| \**ʔéto* | one | |
+| \**líme* | two | |
+| \**khára* | three | |
+
+**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], who hold half of the family's borders today, into Branch 121.2: *yéso* (island) from \**yeso* and *ʔólo* (seabird) from \**ʼolo*. Both are used with the glimpsed ending by default, as things seen only from afar.
+
+### In the daughters
+
+- **Branch 121.1** (about 180,000 speakers, in the homeland's cloud forest around 2°N 144°E at about 1,000 m, foragers) keeps the three evidentials and added a fourth, "felt", for what is known by touch in the dark or by the skin, such as an approaching rain.
+- **Branch 121.2** (about 70,000, in lower rainforest around 1°N 144°E at about 750 m, foragers) lost the heard evidential, which merged with the glimpsed one into a single "not seen clearly". Its stems have stopped alternating, and the strong forms are used throughout.

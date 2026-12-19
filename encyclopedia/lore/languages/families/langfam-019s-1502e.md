@@ -28,3 +28,121 @@ Family 151 (southeast Ēkudō rainforest isolate) is a language isolate of human
 
 It survives as a relic pocket inside the range of [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+Family 151 is a single language with no known relatives: the last survivor of whatever family once filled the forest at the eastern tip of the region, now wholly surrounded by the farmers of [[langfam-366s-1352e|Family 12]]. With nothing to compare it to, scholars can reach back only by internal reconstruction (working out older forms from irregularities inside the language itself) and by comparing its two dialects. The result, "Pre-151", is perhaps 2,000 years old, far shallower and less certain than a family proto. It is nonetheless one of the strangest languages of the region. Its words are built like those of no neighbour, from two-consonant roots poured into vowel patterns, and it reckons left and right from the listener, never from the speaker. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | Pre-151 perhaps 2,000 years ago; the language has been in place 9,000 years or more, around 2°S 150°E |
+| Homeland | hot lowland rainforest around 500 m, with many small rivers; foraging, hunting and fishing |
+| Typology | templatic (root-and-pattern); ergative–absolutive; verb–subject–object |
+| Signature | listener-anchored space: left, right, front and behind are always the listener's |
+| Neighbours then | the forest relic families to the west (the ancestors of Families 129 and 67) until Family 12's farmers surrounded it |
+
+### Sounds
+
+**Consonants.** Sixteen, and every one except *ʔ* and *h* can be doubled. The bilabial trill *ʙ* (the "brr" of the lips) is found in a dozen roots, most of them for water creatures; it is shared with the old forest families to the west, Family 52 above all.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Trill | \**ʙ* | \**r* | | |
+| Fricative | | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Lateral | | \**l* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels.** Three, *a, i, u*, short or long (written double). They belong almost entirely to the patterns, not to the roots.
+
+**Syllables.** CV, CVV and CVC, with a closed syllable allowed before a doubled consonant or at the end of a word.
+
+### Grammar
+
+**Roots and patterns.** A root is two consonants, carrying a meaning such as \**k-l* "see" or \**m-ʙ* "swim". Words are made by fitting the root into a pattern of vowels and doubling:
+
+| Pattern | Meaning | \**k-l* "see" | \**m-ʙ* "swim" | \**l-m* "hunt" |
+|---|---|---|---|---|
+| C₁aC₂C₂a | completed act | \**kalla* "saw" | \**maʙʙa* "swam" | \**lamma* "hunted" |
+| C₁iC₂a | ongoing act | \**kila* "sees" | \**miʙa* "swims" | \**lima* "hunts" |
+| C₁iC₂C₂i | repeated act | \**killi* "keeps looking" | \**miʙʙi* "swims about" | \**limmi* "hunts often" |
+| C₁uC₂ | thing, result | \**kul* "eye" | \**muʙ* "fish" | \**lum* "game, prey" |
+| C₁aaC₂i | doer | \**kaali* "watcher" | \**maaʙi* "swimmer" | \**laami* "hunter" |
+| ʔaC₁C₂u | place | \**ʔaklu* "lookout" | \**ʔamʙu* "pool" | \**ʔalmu* "hunting ground" |
+
+Templatic morphology of this kind is famous from Earth's Semitic languages, whose roots mostly have three consonants. Pre-151's two-consonant roots leave only a small space for words, and the language makes up for it with many patterns. Internal reconstruction suggests the patterns were once suffixes and reduplications that fused with the root, which is why some kin terms and a few animal names still stand outside the system.
+
+**Case and order.** The agent of a transitive verb takes the ergative \**-na*; the patient and an intransitive subject are bare. The order is verb, subject, object: \**Lamma ŋa-na buk* "hunted I-ERG pig", "I hunted a pig". Pronouns are \**ŋa* (I), \**hu* (you), \**ʔi* (he, she, it), \**ŋaŋa* (we), \**huhu* (you all), \**ʔiʔi* (they).
+
+**Listener-anchored space.** The words for left, right, front and behind, \**wila*, \**daku*, \**ʔanu* and \**butu*, are always taken from the listener's body. If speaker and listener face each other, the tree on the speaker's right is \**wila*, "left", because it is on the listener's left. Only the parts of one's own body keep their own sides. Demonstratives work the same way: \**hii* "near you" and \**haa* "away from you" have no partner for "near me".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Lamma ŋa-na buk.* | hunt.CMPL 1SG-ERG pig | I hunted a pig. |
+| \**Dina dun wila.* | stand.ONG tree LEFT | The tree stands on your left. |
+| \**Miʙa muʙ hii daku.* | swim.ONG fish near.you RIGHT | A fish is swimming there, near you, on your right. |
+
+### Speech and use
+
+- **Guiding.** The frame comes from leading people through dense forest. A guide walks in front and calls directions back from the follower's point of view, and courtesy turned this into a rule for all speech: to speak of space from one's own body is to think only of oneself.
+- **Several listeners.** Speaking to a group, one anchors on its eldest member and turns to face them. Before a large gathering, where no single listener can be chosen, speakers switch to the rivers: "upstream", "downstream".
+- **Stories put the hearer inside.** A storyteller places events around the listener's own body: "the ghost came out on your left". Ghost stories are feared for this reason, and children ask to be told them "from behind", that is, with the teller standing behind them, so that the listener's left is also the teller's.
+
+### Vocabulary
+
+The roots below are given with one or two of their commonest words.
+
+| Root | Meaning | Common forms |
+|---|---|---|
+| \**k-l* | see | \**kila* sees; \**kul* eye |
+| \**t-r* | hear | \**tira* hears; \**tur* ear |
+| \**r-p* | speak | \**ripa* speaks; \**rup* word, voice |
+| \**n-ŋ* | eat | \**niŋa* eats; \**nuŋ* food |
+| \**ʔ-b* | drink | \**ʔiba* drinks; \**ʔub* water |
+| \**h-l* | give | \**hila* gives; \**hul* gift |
+| \**g-m* | carry | \**gima* carries; \**gum* basket, load |
+| \**s-r* | go | \**sira* goes; \**ʔasru* path |
+| \**w-y* | come | \**wiya* comes |
+| \**y-m* | sleep | \**yima* sleeps; \**yum* night |
+| \**p-t* | die | \**pita* dies; \**put* corpse |
+| \**l-m* | hunt | \**lima* hunts; \**laami* hunter |
+| \**m-ʙ* | swim | \**miʙa* swims; \**muʙ* fish |
+| \**ʙ-r* | splash, ripple | \**ʙirri* ripples; \**ʙur* stream |
+| \**k-ʙ* | croak | \**kuʙ* frog |
+| \**d-n* | stand | \**dina* stands; \**dun* tree |
+| \**b-k* | grub, root up | \**bika* roots up; \**buk* pig |
+| \**s-k* | rain | \**sika* it rains; \**suk* rain |
+| \**w-t* | burn | \**wita* burns; \**wut* fire |
+| \**t-m* | cut | \**tima* cuts; \**taami* knife |
+| \**n-l* | shine | \**nila* shines; \**nul* sun |
+| \**r-m* | grow (of plants) | \**rima* grows; \**rum* leaf; \**ʔarmu* forest |
+| \**s-l* | coil | \**silli* coils; \**sul* snake |
+| \**p-r* | fly | \**pira* flies; \**pur* bird |
+| \**h-n* | know | \**hina* knows |
+| \**d-ŋ* | weep | \**diŋa* weeps |
+| \**b-l* | count | \**bila* counts; \**bul* the great moon |
+| \**t-t* | hoe | \**tita* hoes; \**tut* hoe (from Family 12) |
+| \**d-p* | clear a field | \**dappa* cleared; \**dip* field (from Family 12) |
+| \**ʔunni* | mother | outside the patterns |
+| \**tiibu* | father | outside the patterns |
+| \**ʔuyu* | grandparent | outside the patterns |
+| \**hayu* | ghost | outside the patterns |
+| \**wila* | left (the listener's) | |
+| \**daku* | right (the listener's) | |
+| \**ʔanu* | in front (of the listener) | |
+| \**butu* | behind (the listener) | |
+| \**ʔitti* | one | |
+| \**kawu* | two | |
+| \**sullu* | three | |
+
+**Loans.** From [[langfam-366s-1352e|Family 12]], the only neighbour for thousands of years. Loans are not kept whole: they are taken apart into roots. \**cîṭ* "hoe" became the root \**t-t*, giving *tita* "hoes" and *tut* "hoe"; \**ḍîp* "field" became \**d-p*, giving *dappa* "cleared a field" and *dip* "field".
+
+### Today
+
+The language has about 64,000 speakers, in lowland forest around 1°S 150°E. It has two dialects. The **forest dialect**, spoken by foragers away from the rivers, keeps all the patterns and the strict listener-anchored frame. The **river dialect**, spoken in villages that trade with Family 12's farmers, has lost the repeated-act pattern and lets speakers use their own left and right when talking to outsiders, who otherwise find the language bewildering.
+
+Nearly every adult also speaks the local branch of Family 12. In the forest the isolate is the language of home, hunting and ritual, and children still learn it first. In the river villages many children now grow up with Family 12's language and understand the isolate without speaking it well. The language is not in immediate danger, but its river dialect is shrinking, and with it the dialect contrast on which Pre-151 depends.

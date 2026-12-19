@@ -35,3 +35,212 @@ Family 52 (southeast Ēkudō lowland relics) is one of the old families of human
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (31 % of its borders), [[langfam-032s-1437e|Family 60 (southeast Ēkudō rainforest relics)]] (28 % of its borders), [[langfam-017s-1480e|Family 67 (southeast Ēkudō rainforest relics)]] (16 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (16 % of its borders), [[langfam-019n-1443e|Family 121 (southeast Ēkudō rainforest relics)]] (6 % of its borders), [[langfam-021n-1447e|Family 103 (southeast Ēkudō rainforest relics)]] (3 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-52 was spoken 9,000 years ago or more in the hill forests of the central east, beside the ancestors of several other small families. Its four branches have drifted far apart, but they still share a sound that few languages in the world have, a trill made with the lips, and a way of telling events in long chains that keeps track of where each event happens as well as who does it. Scholars rebuild the proto-language mainly from Branch 52.1, which kept the trills, and Branch 52.3, which kept the old verb endings. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 1°S 147°E |
+| Homeland | warm hill rainforest around 750 m, with dry forest in the rain shadow and cloud forest on the ridges; foraging along named paths, with nut trees and palm stands tended by each band |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; postpositions; clause chaining with medial and final verbs |
+| Signature | switch-location: a chained verb says whether the next event has the same subject or a new one, and whether it happens in the same place or somewhere further along |
+| Neighbours then | the ancestors of the other forest relic families: Family 60 to the southwest, Family 67 to the southeast, and Families 103 and 121 in the hills to the north |
+
+### Sounds
+
+**Consonants.** Seventeen, counting the plain bilabial trill, which occurs only in calls and ideophones. Prenasalised sounds (a nasal and a stop or trill said as one sound) are single consonants. The bilabial trill /ʙ/ is the "brr" made by letting the lips vibrate, and it is written *ʙ*.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* | |
+| Prenasalised stop | \**mb* | \**nd* | \**ŋg* | |
+| Prenasalised trill | \**mʙ* (/ᵐʙ/) | \**ndr* (/ⁿr/) | | |
+| Plain trill | (\**ʙ*) | \**r* | | |
+| Fricative | | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Glide | \**w* | \**y* | | |
+
+There is no *l*, and no voiced stop without a nasal before it.
+
+**Where the trills came from.** In an older stage, *mb* was trilled before *u*: the lips, already rounded, were set flapping by the burst of air. A later change turned many *u* into *o* and *i*, and the trill stayed behind, so the proto-language contrasts \**mbosi* "pig" with \**mʙoko* "die". *ndr* arose in the same way, from *nd* before *r*. All four branches still have at least one trill, and neighbouring families have borrowed words with it.
+
+**Vowels.** Five: *a, e, i, o, u*, with no length or tone.
+
+**Syllables and stress.** Every syllable is a consonant and a vowel, and words start with a consonant. Roots have two syllables, rarely three. Stress falls on the first syllable.
+
+### Nouns
+
+Nouns have no gender and no case for subject or object. Plural *-sa* is added only to nouns for people: \**hondre-sa* "men".
+
+**Postpositions** are clitics on the last word of the noun phrase: \**=ŋa* "at, in, on", \**=ho* "from", \**=wo* "with", \**=ye* "to, for".
+
+**Possession.** Body parts and kin take a possessive suffix, the same as the person endings of the verb: \**tiko-ni* "my hand", \**kowe-ku* "your father". Other things are possessed with the linker \**ke*: \**ni ke rapo* "my fire". A path is possessed like a body part: \**mʙusu-ni* "my path" is the one my band walks, and it is part of who I am.
+
+### Verbs
+
+**Final verbs** end a sentence. They take a tense and a person suffix:
+
+| Tense | Suffix | | Person | Suffix |
+|---|---|---|---|---|
+| present | \**-ya* | | 1st singular | \**-ni* |
+| past (today and yesterday) | \**-ŋgo* | | 2nd singular | \**-ku* |
+| remote past | \**-so* | | 3rd singular | none |
+| future | \**-mbi* | | 1st plural, with you | \**-ri* |
+| | | | 1st plural, without you | \**-ŋe* |
+| | | | 2nd plural | \**-su* |
+| | | | 3rd plural | \**-to* |
+
+So \**wari-ŋgo-ni* "I went", \**tunu-mbi-to* "they will come". The prefix \**te-* negates: \**te-wari-ŋgo-ni* "I did not go".
+
+**Medial verbs.** A sentence is usually a chain of clauses. Only the last verb is a final verb; all the others are medial verbs, which have no tense or person of their own. Instead, each medial verb ends in a **switch-location** marker that looks ahead to the next clause and answers two questions: is the next subject the same, and does the next event happen in the same place?
+
+| | Same place | Moved on |
+|---|---|---|
+| **Same subject** | \**-mo* | \**-ra* |
+| **Different subject** | \**-ŋge* | \**-ndri* |
+
+A fifth ending, \**-hu* "while", joins two events that overlap in time, whatever their subjects.
+
+Switch-reference, the tracking of same or different subject, is common in the world's chaining languages. Tracking the place is not. Scholars trace it to the markers' sources: \**-mo* comes from \**mene* "stay", and \**-ra* from \**wari* "go", so that a chain once read "climb, staying; take, going; come". \**-ŋge* is the old demonstrative "that other one", and \**-ndri* (?) is probably \**-ŋge* fused with \**-ra*. Nobody in the family borrowed the idea: the nearest chaining languages lie in the highlands far to the west, and their markers look nothing like these.
+
+"Place" means a stretch of path or a camp, not a precise spot. To tell a story is to walk it, and the hearer follows the speaker from place to place by the endings alone.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ni* | \**ri* (with you), \**ŋe* (without you) |
+| 2nd | \**ku* | \**su* |
+| 3rd | \**ya* | \**to* |
+
+The person suffixes of the verb are the pronouns worn down, except that the 3rd singular has none.
+
+### Word order
+
+Subject, object, verb. Adjectives and numbers follow the noun, the possessor precedes it, and postpositions follow. Medial clauses always come before the final clause. A question word stays in place: \**Ku ane noso-ŋgo-ku?* "What did you eat?"
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ni mbosi seŋge-ŋgo-ni.* | 1SG pig hunt-PST-1SG | I hunted a pig. |
+| \**Ya ndari pembe-mo kendre pira-ra tunu-ŋgo.* | 3SG tree climb-SS.HERE nut take-SS.MOVE come-PST | He climbed the tree, picked the nuts there, and came back. |
+| \**Ni rapo=ŋa yoro-ŋge ku noso-ŋgo-ku.* | 1SG fire=at cook-DS.HERE 2SG eat-PST-2SG | I cooked at the fire, and you ate there. |
+| \**Hondre-sa mʙusu=ŋa wari-ndri simbe-sa yaru hapa-ŋgo-to.* | man-PL path=on go-DS.MOVE woman-PL tuber dig-PST-3PL | The men went off along the path, and the women dug tubers somewhere else. |
+| \**Ri ndriŋa=ho sumu-mo te-wari-mbi-ri.* | 1PL.INCL stream=from drink-SS.HERE NEG-go-FUT-1PL.INCL | Let us drink from the stream and not go on. |
+
+### Speech and use
+
+- **"Which path?"** Bands own named paths, and people are known by them. The greeting on meeting is \**Mʙusu ane?* "Which path?", and the answer names the path, often by the stream it follows. To walk another band's path without naming it is trespass, and naming it is asking leave.
+- **Stories need ground.** A narrative is a chain of medial verbs, and the hearers follow the places by the endings. A story that loses track of its places is "a story without ground", which is what a lie is called. Listeners murmur the last medial verb back to the teller to show they are still walking with them.
+- **Cousins and joking.** Kinship is of the Iroquois type: the father's brother is a "father" (\**kowe*), the mother's sister a "mother" (\**yendo*), and their children are siblings (\**ŋgasi*). The children of the mother's brother and the father's sister are \**hambe*, cross-cousins, the people one may marry. Between \**hambe* there is a joking relationship: they tease and insult each other freely, and taking offence is shameful.
+- **Respect for in-laws.** With a \**tomʙo*, a spouse's parent, the joking stops. One speaks to them in the plural, \**su* "you all", and never uses their path name.
+- **Silence on the hunt.** Once a hunt has left camp, hunters speak with hand signs. The first words spoken on return are the medial chain of the hunt, told in order, before anyone eats.
+
+### Vocabulary
+
+The vocabulary is that of hill-forest foragers who tended nut trees and palms and moved between camps along named paths. Words for the sea are absent.
+
+**Colours.** Four terms: \**ŋgunu* (dark), \**sise* (light), \**mʙara* (red) and \**nomba* (unripe: green and yellow).
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋgamo* | person | |
+| \**hondre* | man | |
+| \**simbe* | woman | |
+| \**nduka* | child | |
+| \**kowe* | father; father's brother | |
+| \**yendo* | mother; mother's sister | |
+| \**mʙaku* | mother's brother | |
+| \**siwe* | father's sister | |
+| \**ŋgasi* | sibling; parallel cousin | |
+| \**hambe* | cross-cousin; joking partner | |
+| \**mʙuri* | grandparent | |
+| \**rinda* | spouse | |
+| \**tomʙo* | parent-in-law | |
+| \**weni* | band, the people of one path | |
+| \**hanu* | ghost | |
+| \**kumʙu* | head | |
+| \**nisa* | eye | |
+| \**hiŋgo* | ear | |
+| \**wana* | mouth | |
+| \**tiko* | hand; five | |
+| \**ndrame* | foot, leg | |
+| \**koru* | bone | |
+| \**ramba* | blood | |
+| \**ŋundu* | heart | |
+| \**pesi* | skin | |
+| \**yuru* | hair | |
+| \**mosa* | belly | |
+| \**mʙusu* | path | possessed like a body part |
+| \**saŋgo* | fork in a path | also "decision" |
+| \**ŋgaŋa* | ahead (along the path) | |
+| \**hiwa* | behind (along the path) | |
+| \**rendi* | off the path, in the bush | |
+| \**pume* | upslope | |
+| \**seto* | downslope | |
+| \**ndari* | tree | |
+| \**ŋgowa* | forest | |
+| \**sape* | leaf | |
+| \**meru* | vine, rope | |
+| \**kendre* | nut tree; its nut | |
+| \**ŋgeri* | palm | |
+| \**pondo* | palm starch | |
+| \**yaru* | tuber | |
+| \**wuyo* | water | |
+| \**nduri* | river | |
+| \**ndriŋa* | stream | |
+| \**hesa* | rain | |
+| \**poyo* | mist | |
+| \**pasu* | stone | |
+| \**mundi* | earth | |
+| \**rapo* | fire | |
+| \**suŋgu* | smoke | |
+| \**kima* | sun; day | |
+| \**rumʙo* | the great moon; a month | |
+| \**yemi* | the small moon | (?) |
+| \**nindri* | star | |
+| \**koŋa* | sky | |
+| \**tumbe* | night | |
+| \**mbosi* | pig | |
+| \**kiyo* | bird | |
+| \**ŋgure* | large ground bird | |
+| \**sinde* | snake | |
+| \**wasi* | fish | |
+| \**mʙeŋa* | bee; honey | |
+| \**mene* | stay, be | source of \**-mo* |
+| \**wari* | go | source of \**-ra* |
+| \**tunu* | come | |
+| \**hiri* | see | |
+| \**ndoŋa* | hear | |
+| \**ŋgipa* | know | |
+| \**ramo* | say | |
+| \**noso* | eat | |
+| \**sumu* | drink | |
+| \**kaye* | give | |
+| \**pira* | take, pick | |
+| \**tondo* | make | |
+| \**ŋeni* | sleep | |
+| \**mʙoko* | die | |
+| \**seŋge* | hunt | |
+| \**hapa* | dig | |
+| \**yoro* | cook | |
+| \**pembe* | climb | |
+| \**siko* | weep, mourn | |
+| \**kosa* | one | |
+| \**ndrewe* | two | four is \**ndrewe ndrewe* |
+| \**wamʙi* | three | |
+| \**ane* | what, which | |
+
+**Loans.** None of the great families existed when Proto-52 was spoken, so its loans entered the daughters.
+- **From [[langfam-366s-1352e|Family 12]]**, into the farming Branches 52.2 and 52.4: *mbene* (grain) from \**bə́ṇ*, *sepe* (bean) from \**ṣə̂p*, and *tisi* (hoe) from \**cîṭ*. The tones were lost, and the final consonants gained a vowel.
+- **From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]**, into Branch 52.4: *kiku* (sea fish, salted) from \**ǀiku*, with the click heard as *k*, and *simo* (rope of fibre) from \**hlimo*.
+
+### In the daughters
+
+- **Branch 52.1** (about 880,000 speakers, around 1°S 145°E, in rainforest and cloud forest at about 970 m, all foragers) keeps both trills and all four switch-location endings. It added a fifth, "moved uphill", for the steep ridges of its country.
+- **Branch 52.2** (about 700,000, in the homeland around 1°S 147°E, half farmers, with dry forest to the north) lost the place half of the system. Settled in villages, its speakers no longer move from place to place within a story, and only same- and different-subject endings survive. The trill *mʙ* became plain *mb*.
+- **Branch 52.3** (about 420,000, in hot lowland forest around 2°S 146°E, foragers) dropped final vowels, so that \**mbosi* became *mbos*, and turned every *r* into a bilabial trill: the lip-trill, once rare, is now its commonest sound.
+- **Branch 52.4** (about 320,000, around 2°N 145°E at about 800 m, half farmers) borrowed most from its neighbours, both Family 12's crops and the Nahkhē's fish and rope. Its paths became field tracks, and "Which path?" is now a greeting about one's village.
