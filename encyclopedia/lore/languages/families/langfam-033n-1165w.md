@@ -265,7 +265,7 @@ The vocabulary is that of foragers, fishers and gardeners in a very wet lowland 
 
 **Colours.** Six: black, white, red, yellow, green and blue. Blue is kept apart from green as the colour of deep river water and of the sky after rain.
 
-**Loans.** \**Lőm*, from the Hanëinkhē (see *Evidentials*). Its source form cannot yet be fixed until the Hanëinkhē families are reconstructed.
+**Loans.** \**Lőm*, from the Hanëinkhē (see *Evidentials*). Its source is Family 40's \**ḷuum* (read the stone).
 
 ### In the daughters
 
@@ -478,3 +478,20 @@ Branch 36.2 went south, into rainforest that borders the farmers of branch 2.1 o
 | 36.7 | 40,000 | 21°N 90°W | steppe and desert; herders and foragers | Northern. Three classifiers; herd animals are counted with "round", so that a herd is "many round ones". |
 | 36.8 | 18,000 | 16°N 92°W | hot desert; specialist foragers | Northern. Three classifiers; it lost all final consonants but the glottal stop. |
 | 36.9 | 16,000 | 20°N 102°W | cold desert, about 960 m; herders and foragers | Northern. Three classifiers; the only branch with words for frost and cold, made from \**ʔȍ* (water) and \**thȁ* (stone): "stone water" is ice. |
+
+### Loans and influence on other families
+
+The family has lent more than it has borrowed: its shape classifiers, its omen particle and its garden words went to the Nukhkhē of Family 19 and to the farmers of Families 2 and 8.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-022n-1267w|Family 19]], 19.3 | the six shape classifiers | \**dőn*, \**lat*, \**pha̋*, \**bùm*, \**sȍ*, \**khùng* | \**dún*, \**lāʔ*, \**pʰá*, \**bùm*, \**sȕ*, \**kʰùŋ* | About 3,900–3,500 years ago, from pre-36.1 speakers, before 36.1 turned its aspirates into fricatives and its voiced stops into implosives; *o* heard as *u*, extra-high as high |
+| [[langfam-022n-1267w|Family 19]], 19.3 | plant, tuber, gourd, dugout boat | \**pȍng*, \**khȍ*, \**bàu*, \**mȁng* | \**pȕŋ*, \**kʰȕ*, \**bàw*, \**mȁŋ* | At the same time |
+| [[langfam-022n-1267w|Family 19]], 19.6 | the omen particle | 36.1 \**lőm* | the same | Used for omens |
+| [[langfam-084n-0920w|Family 8]], 8.2 | the round classifier | \**bùm* | not cited | With a plain *b*, so before 36.1's implosives |
+| [[langfam-009s-1129w|Family 2]], 2.1 | the omen particle | 36.1 \**lőm* | *lóm* | Extra-high heard as high; 36.2's later *lőng* also reached Family 2 speech |
+
+Features:
+- **Shape classifiers** passed to 19.3 and 19.6 of [[langfam-022n-1267w|Family 19]], and, with subject–verb–object order, to 8.2 of [[langfam-084n-0920w|Family 8]]. Branch 28.2 of [[langfam-012s-1032w|Family 28]] shares them as an areal feature.
+- **Final consonants.** The Eastern branches of Family 19 (19.3, 19.6, 19.8, 19.9) narrowed their finals to *m*, *n*, *ŋ* and *ʔ*, the set allowed here.
+- **Level tones.** 19.3 flattened its four tunes into level tones, like the five of this family.

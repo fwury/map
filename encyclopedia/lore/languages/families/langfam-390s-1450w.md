@@ -325,7 +325,7 @@ The six colour terms include one for blue and green together, a common pattern o
 ### In the daughters
 
 - **Branch 5.1** (about 122 million speakers, around 40°S 144°W) holds nearly the whole family and keeps all three grades. In its central sub-branch, 5.1.1 (about 55 million, around the homeland), the two evidential particles became required in every report of something seen. About 300,000 Galkhē speak languages of this family today, most of them in 5.1.1.
-- **Sub-branches 5.1.2 and 5.1.3** (about 29 million around 46°S 125°W, and 20 million around 32°S 120°W) spread east over the old land of Family 27, whose speakers shifted to them. That language had no fricatives, and the shifting speakers turned *v*, *dh* and *gh* into stops, so the soft grade of *b*, *d* and *g* disappeared. Objects beginning with those sounds are now marked by a particle borrowed from Family 27.
+- **Sub-branches 5.1.2 and 5.1.3** (about 29 million around 46°S 125°W, and 20 million around 32°S 120°W) spread east over the old land of Family 27, whose speakers shifted to them. That language had no fricatives, and the shifting speakers turned *v*, *dh* and *gh* into stops, so the soft grade of *b*, *d* and *g* disappeared. Objects beginning with those sounds are now marked by a particle *ña*, borrowed from Family 27's object ending \**-ña*.
 - **Sub-branch 5.1.4** (about 17 million, around 28°S 135°W) reached the dry western coast, where some fields are irrigated. It took words for boats and fish from the seafarers of Family 38.
 - **Branch 5.3** (about 93,000, on a tropical coast around 18°S 152°W) lives among the seafarers of Family 38, whose languages have no voiceless stops. Under their influence the radical *p*, *t* and *c* became *b*, *d* and *g*, so the radical and soft grades of stops fell together. Aspect is now marked by particles before the verb.
 - **The cold branches** (5.2, 5.4, 5.6 and 5.8, together about 250,000, between 55°S and 60°S) moved into conifer forest, tundra and the coast of the ice. They built their words for snow and ice from \**rethyn* (frost): "frost-rain" for snow, "frost-stone" for ice. Branches 5.4 and 5.6 herd on the tundra and count their animals by scores, keeping the old twenties after most of the family had begun to count in tens.
@@ -482,3 +482,17 @@ The seven small branches together have about 370,000 speakers. None has been rec
 | 5.6 | 9,000 | 60°S 164°W | tundra on the coast; herding | Gender in "you" was lost (\**tith* and \**tes* merged), but the polite plural "you" was not adopted either; one "you" serves everyone. Herders count by scores, like 5.4. |
 | 5.7 | 5,000 | 26°S 134°W | tropical savanna on the coast; farming | The evidential particles fused onto the verb as endings, so 5.7 has grammatical evidentials again, as the Galkhē do, though it took them first as words. |
 | 5.8 | 4,000 | 56°S 157°W | the edge of the ice sheet; fishing | Fishers on the ice extended "shown" to mirages and the false shores seen over cold water. Anything seen on the ice must be reported as *fenu* until someone has walked to it. |
+
+### Loans and influence on other families
+
+The family's farming words went to the seafarers of its west coast and to the Galkhē of its hills, and its borrowed evidential passed on to the herders of the south.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-082s-1375w|Family 38]], 38.1 | field, grain, plough, bread, quern, flour, goat | Proto-5.1 *torlẽ*, *simel*, *sârẽ*, *loth*, *creth* (stone), *peyleth* (white), *tisil* | *torele*, *simele*, *sare*, *lote*, *kerete*, *peleti*, *tisili* | After about 2,700 years ago, on the west coast; a vowel after every consonant, and *p t k* back in loans only |
+| [[langfam-359s-1416w|Family 44]], 44.2 | person, mound, sheep | \**drevan*, \**gobeth*, \**borech* | *ðrevan*, *woveþ*, *voreh* | Before 5.1's breaking (about 2,700 years ago), which would have given *dreyvẽ*, *goubeth*, *bourech*; stops replaced by fricatives |
+| [[langfam-359s-1416w|Family 44]], 44.4 | channel, sluice | 5.1 *crath mülin*, *čirẽ mülin* | *craþ mulin*, *cire mulin* | From the dry west; with them 44.4 admitted *p*, *t* and *c* |
+| [[langfam-604s-0704w|Family 29]], western 29.1 | the shown-or-real particles | \**onath*, \**fenu* (5.1 *ouneth*, *feynu*) | \**onath*, \**fenu* | Within the last 1,800 years; the particles are themselves Galkhē loans |
+
+Features:
+- **The shown-or-real evidential** reached Family 29 as two particles, as it had reached this family.

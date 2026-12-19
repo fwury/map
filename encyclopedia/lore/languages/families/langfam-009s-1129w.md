@@ -686,7 +686,7 @@ Branch 2.5 lies at the foot of the mountains of [[langfam-022n-1267w|Family 19 (
 
 *About 1.9 million speakers today · centred around 1°S 150°W · lowland rainforest and stone forest (fields of limestone pinnacles), on coasts with more than 3,000 mm of rain a year · Proto-2.6 spoken about 2,700 years ago · garden farmers and forest foragers*
 
-Branch 2.6 lives far out in the west, beside the largest branch of Family 8 (8.2.1, about 16 million speakers) and the Nukhkhē of Family 71. It changed more than any other large branch: its words wore down to single syllables, and it became isolating, like its Family 8 neighbours.
+Branch 2.6 lives far out in the west, beside Family 8's island branches 8.13 and 8.17, and 8.2 further east and the Nukhkhē of Family 71. It changed more than any other large branch: its words wore down to single syllables, and it became isolating, like its Family 8 neighbours.
 
 **Sound changes** (`2.6.rules`):
 1. *h* was lost, then *s* weakened to *h*, and *r* and *l* merged as *l*: \**síko-wo* (night) became \**hîk*.
@@ -819,3 +819,32 @@ The result is a language of open syllables and soft voiced consonants: \**nogona
 | 2.10 | 57,000 | 1°S 140°W | coastal rainforest; foragers | Island. Keeps all eight classes, but class 8 now holds lucky things of the sea and the reef: good fishing grounds, a whale stranded on the beach. |
 | 2.11 | 40,000 | 49°S 79°W | temperate rainforest on a rain coast; farmers | Far Southern. Has the bone words for ice and snow, but not the rounding harmony of 2.3; it lost its vowels to three, *i a u*. |
 | 2.12 | 11,000 | 28°S 128°W | Mediterranean scrub; herders | Split off early on the road south and kept its two tones, but lost the tonal cases; it shows the object by putting it first (object–subject–verb). It is the tonal neighbour that helped branch 5.5 of Family 5 turn its mutations into tone. |
+
+### Loans and influence on other families
+
+Family 2's farmers lent their words for crops, fields and tools to almost every neighbour, and each borrower took them from the branch beside it. Forms are those of the family proto or of the branch proto named.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-082s-1375w|Family 38]], the proto | yam, gourd, chicken, goat | \**kúnda-dɛ*, \**bɔ́ŋi-dɛ*, \**kúku-ka*, \**mbɛ̀ri-ka* | \**goda*, \**bongi*, \**gogo*, \**beri* | From early Western speakers, about 3,300–3,100 years ago; tones and class suffixes dropped, *p t k* made *b d g* |
+| [[langfam-082s-1375w|Family 38]], 38.2 | grain, field, beans, granary, hoe | Proto-2.4 *nama*, *gaba-t*, *dɛnɛ-l*, *safu-t*, *jɛme-t* | *nama*, *gabada*, *dene*, *safoda*, *yeme* | After about 2,300 years ago; final *t* heard as *d* and given a vowel |
+| [[langfam-082s-1375w|Family 38]], 38.2 | the object marker | Southern *ma* | *ma* | Taken with subject-first order |
+| [[langfam-022n-1267w|Family 19]], 19.1 | yam, hoe, beans | Proto-2.5 *kún-da*, *jám-da*, *danda-la* | \**kûnd*, \**jâmd*, \**dndâl* | Since about 2,900 years ago, with terrace farming; unstressed vowels dropped, falling tune added |
+| [[langfam-078s-0783w|Family 26]], 26.1 | grain, field, hoe | Proto-2.1 *nama-wo*, *gaɓa-ɗɛ*, *jɛ̄mbe-ɗɛ* | \**nam*, \**kab*, \**tsem* | About 3,000 years ago; endings dropped |
+| [[langfam-096s-0866w|Family 35]], 35.2 | field, grain, hoe | Proto-2.1 *gaɓa-ɗɛ*, *nama-wo*, *jɛ̄mbe-ɗɛ* | \**gabade*, \**namawo*, \**jembe* | About 2,800 years ago; implosives made plain, class endings kept as part of the word |
+| [[langfam-033n-1165w|Family 36]], 36.2 | grain, yam | Proto-2.1 *nama-wo*, *kúnda-ɗɛ* | \**náma-sò*, \**kúnda-wùng* | With 36.2's own class suffixes; its only words of two syllables |
+| [[langfam-012s-1032w|Family 28]], 28.1 | field, dog | \**gàba-dɛ*, \**bùla-ka* | \**gaba*, \**bula* | From the forebears of the family, before about 4,100 years ago |
+| [[langfam-604s-0704w|Family 29]], the proto | grain, granary | Proto-2.4 *nama*, *safu-t* (proto \**nàma-wo*, \**sàfu-dɛ*) | \**nama*, \**safu* | About 2,200 years ago; the Far Southern forms had already lost their tones |
+| [[langfam-027n-0978w|Family 40]], 40.2 | river | \**mbúya-ka* | \**buya* | Prenasalized *mb* simplified |
+| [[langfam-027n-0978w|Family 40]], 40.2 | the omen particle | 2.1 *lóm* | *lóm* | 2.1 had it from Family 36, which had it from Family 40's \**ḷuum*: the word came home |
+| [[langfam-390s-1450w|Family 5]], 5.5 | yam | \**kúnda-dɛ* | *cunda* | Most likely through the neighbouring branch 2.12 |
+
+Features:
+- **Implosives.** Branch 36.1 of [[langfam-033n-1165w|Family 36]] turned its voiced stops into implosives, as in 2.1 and in Family 8.
+- **Noun classes.** 36.2 made its classifiers into class suffixes on the model of 2.1, whose nouns always carry one.
+- **Class endings for loans.** Branch 33.10 of [[langfam-419s-0574w|Family 33]] fits some loanwords with the final class consonants of 2.4.
+- **Verb-final order.** Taken by 28.1 of [[langfam-012s-1032w|Family 28]] from the forebears of the family, and by 40.2 of [[langfam-027n-0978w|Family 40]].
+- **Tone.** 40.2 heard its whispered vowels as Family 2's low tone; 2.12 helped branch 5.5 of [[langfam-390s-1450w|Family 5]] turn its mutations into tone.
+- **Counting in tens.** Taken by 40.4; with Families 27 and 38, it led Proto-5.1 to count in tens.
+- **Subject first.** 38.2 of [[langfam-082s-1375w|Family 38]] moved its subject to the front, as its Southern neighbours do.
+- **Prenasalized stops** are shared with [[langfam-084n-0920w|Family 8]] across the west Bēsadō lowlands.

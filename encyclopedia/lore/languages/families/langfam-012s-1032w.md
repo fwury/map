@@ -435,7 +435,7 @@ Branch 28.2 is the most conservative branch of the family. Its speakers never le
 4. *p* softened to *f* between vowels: \**kopo* (bone) became \**kofo*, \**mopa* (take) \**mofa*.
 
 **Grammar.**
-- **Classifiers.** Proto-28.2 counts things with a classifier, a noun that names the shape of what is counted, between the numeral and the noun: \**paho koʔi cenu* (two round tubers, literally "two stone tuber"). The classifiers are \**koʔi* (stone) for round things, \**ʔoma* (tree) for long ones, \**sela* (leaf) for flat ones and \**taʔi* (person) for people. Classifiers are an areal feature of West Bēsadō, shared with the Nukhkhē of Family 36 and with Family 2.
+- **Classifiers.** Proto-28.2 counts things with a classifier, a noun that names the shape of what is counted, between the numeral and the noun: \**paho koʔi cenu* (two round tubers, literally "two stone tuber"). The classifiers are \**koʔi* (stone) for round things, \**ʔoma* (tree) for long ones, \**sela* (leaf) for flat ones and \**taʔi* (person) for people. Classifiers are an areal feature of West Bēsadō, shared with the Nukhkhē of Family 36; Family 2, beside them, sorts its nouns by class suffixes instead.
 - **Serial verbs became directions.** \**ʔiwa* (come) after a verb now means "towards the speaker", and \**hela* (walk) "away"; \**tiʔe* (give) after a verb means "for someone".
 - Everything else is as in the family proto: isolating, subject–verb–object, prepositions, the three demonstratives after the noun.
 

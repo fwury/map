@@ -484,3 +484,17 @@ Branch 26.2 lives far to the north of the homeland, beside branch 8.10 of [[lang
 | 26.12 | 100,000 | 12°N 84°W | lowland dry forest; farmers | Northwestern. Tone from ejectives; it lost the wearing-away suffix as a verb ending and kept it only as a word for "old, worn". |
 | 26.13 | 50,000 | 2°N 85°W | savanna; farmers | Savanna. Plural by doubling; turned *lh* into *s* and *tl* into *ts*. |
 | 26.14 | 31,000 | 3°N 80°W | savanna; herders | Savanna. Plural by doubling; the only herding branch, it uses the wearing-away aspect for a herd that is slowly dwindling. |
+
+### Loans and influence on other families
+
+Few words left this family, and those that did went to neighbours who met its speakers at work: miners, plasterers and the watchers of crumbling stone.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-056n-0619w|Family 17]], the proto | copper; tunnel, mine | Eastern group \**k'alhok* (copper), \**kitlo* (shaft, mine) | \**garuk*, \**kitu* | Before about 5,950 years ago, from Eastern speakers near the Hunkhē homeland, before the group turned *tl* into *k* and lost *lh*. The Hunkhē, with no ejectives, no laterals of this kind and no rounded vowels, heard *k'* as *g*, *lh* as *r*, *tl* as *t* and *o* as *u*. Both words added to fit the loan |
+| [[langfam-096s-0866w|Family 35]], 35.1 | daub wall | 26.1 *tsab* (proto \**tsapo*) | \**tsaabu* | About 3,000 years ago, with the building craft; lengthened to two morae |
+| [[langfam-290n-0901w|Family 39]], 39.1 | the slow crumbling of stone | \**tl'aya* (grit, fine dust) | *talaya* | From the Northern group (26.8, around 28°N 85°W, which lost its ejectives) beside 39.1; a vowel breaks the *tl* |
+
+Features:
+- **Verb-final order.** Branch 35.3 of [[langfam-096s-0866w|Family 35]] is drifting back to subject–object–verb under its 26.1 neighbours.
+- **Tone.** 26.2's high tone from ejectives belongs to a northern tonal area shared with [[langfam-084n-0920w|Family 8]] and branch 17.6 of [[langfam-056n-0619w|Family 17]].

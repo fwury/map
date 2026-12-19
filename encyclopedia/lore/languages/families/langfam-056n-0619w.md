@@ -295,7 +295,7 @@ Nouns are cited in their bare form; verbs as roots.
 
 These loans are older than Proto-Family 16 itself, which shows that the Hirkhē of the savanna already herded cattle and traded salt more than 5,000 years ago.
 
-**Loans from the Nukhkhē.** \**garuk* (copper) and \**kitu* (tunnel, mine) came from the Nukhkhē miners of Family 26.
+**Loans from the Nukhkhē.** \**garuk* (copper) and \**kitu* (tunnel, mine) came from the Nukhkhē miners of Family 26 (Eastern Nukhkhē \**k'alhok*, \**kitlo*).
 
 ### In the daughters
 

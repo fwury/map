@@ -247,7 +247,7 @@ Nouns are cited with the falling tune, verbs with the rising tune, qualities and
 | \**grâs* | stone, loose rock | |
 | \**mlûp* | clay | |
 | \**shîr* | sand, grit | |
-| \**krît* | metal | Source of Family 2 *kirítì* |
+| \**krît* | metal | Source of Family 2 *kiríti* |
 | \**tsîps* | seam, ore vein | |
 | \**kʷrîk* | haematite, red ore | \**kʷrík*, red |
 | \**tsrûl* | malachite, green ore | \**tsrúl*, green |
@@ -626,3 +626,17 @@ Branch 19.3 went east into the wet forest, where it met the Nukhkhē of [[langfa
 | 19.16 | 24,000 | 16°N 127°W | hot desert and thornscrub; foragers, a few herders | Desert. "Hard" is the gravel and rock pavement, "soft" the sand. Lost \**xlû* (water) and calls water "the soft drink of the hard rock", from rock pools. |
 | 19.17 | 5,000 | 17°N 126°W | hot desert; foragers | Desert. Close to 19.16; uses the rock directions for the two sides of a dune: the hard windward face and the soft slip face. |
 | 19.18 | 2,000 | 16°N 118°W | hot desert; foragers | Desert, the furthest east. Counts in sixes still, but by the knuckles of one hand, three on each of two fingers. |
+
+### Loans and influence on other families
+
+The miners lent few words, and only plain ones (see *The guild cant*), but the farmers below the mountains took their words for metal and tunnels, and with them the rock directions.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-009s-1129w|Family 2]], the proto | metal, water channel, mine | \**krît*, \**trâmp*, \**kʷlûnk* | \**kiríti*, \**tarámpa*, \**kulúŋgu* | Before about 4,100 years ago; clusters broken with vowels, the falling tune heard as high then low |
+| [[langfam-009s-1129w|Family 2]], 2.5 | toward the hard rock, toward the soft rock | 19.1 *tkàr*, *psùl* | \**tukár*, \**pusúl* | Since about 2,900 years ago; a vowel put between the first two consonants |
+| [[langfam-084n-0920w|Family 8]], 8.2 | metal, hard rock, soft rock, mine | \**krît*, \**tkâr*, \**psûl*, \**kʷlûnk* | *ki²ri³ti¹*, *ta²ka³ra¹*, *pu²su³lu¹*, *ku²lu³ŋgu¹* | About 3,200 years ago, before 19.1 made *kʷl-* into *pl-*; clusters broken with a copy of the vowel; *ta²ka³ra¹* also "towards the hard rock" |
+
+Features:
+- **Branch 2.5** of [[langfam-009s-1129w|Family 2]] took the ergative, with the same marker for the tool, three vowels, the rough *x*, and clusters made by dropping vowels, from its 19.1 neighbours.
+- **Proverbs.** "Toward the hard rock" became a byword for a stubborn person in [[langfam-033n-1165w|Family 36]] villages beside 19.3.

@@ -475,3 +475,7 @@ Branch 35.2 lives southwest of the homeland, in the wettest mountains of the fam
 | 35.3 | 660,000 | 8°S 84°W | lower, warmer dry forest and savanna, about 1,000 m; farmers | Eastern. Drifting back to subject–object–verb under its Family 26 neighbours, and uses the old order only when the object is a topic: the cycle has turned full circle. It also lost the retroflexes altogether, merging them with the dentals. |
 | 35.4 | 330,000 | 16°S 87°W | the highest and coldest land, about 1,950 m, with páramo; specialist foragers | Upland, with 35.1: prenasalised geminates and full mora timing. It made the echo-calls into a whistled register that can carry whole sentences, counted in morae. |
 | 35.5 | 300,000 | 13°S 86°W | temperate and tropical rainforest; foragers and farmers | Southwestern, with 35.2: *θ* for *t*. Merged "gone" and "beyond" into one absent demonstrative and keeps only "not yet" apart. |
+
+### Loans and influence on other families
+
+No article on another family records a loan or a feature taken from this one. Its contacts ran the other way: 35.1 took its daub wall from Family 26, 35.2 its grain and field words from Family 2, and 35.3 is moving toward the verb-final order of Family 26.

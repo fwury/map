@@ -244,7 +244,7 @@ The vocabulary is that of gardeners in a hot, wet forest of caves and sinkholes.
 | \**gul* | fear | |
 | \**maṭi̥* | forget | |
 
-**Loans.** A few words for metal and digging came from the Nukhkhē of Family 36, such as \**ṭirik* (?) (iron, metal). The borrowing also ran the other way. The verb \**ḷuum* (read the stone, sense the ground) passed into [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] as *lőm*, losing its retroflex *ḷ* and keeping its long vowel as *ő*. The Nukhkhē cannot read the stone, so in their languages the word became an evidential for what is "felt in the stone": omens, hunches, and what a miner knows through tremor and the feel of the rock.
+**Loans.** A few words for metal and digging came from the Nukhkhē of Family 36, such as \**kim* (knife), from Family 36 \**khém*, its *e* heard as *i*. The borrowing also ran the other way. The verb \**ḷuum* (read the stone, sense the ground) passed into [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] as *lőm*, losing its retroflex *ḷ* and keeping its long vowel as *ő*. The Nukhkhē cannot read the stone, so in their languages the word became an evidential for what is "felt in the stone": omens, hunches and forebodings.
 
 ### In the daughters
 

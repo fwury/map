@@ -489,3 +489,21 @@ Rule 1 made several pairs of words sound alike. "Forest" (\**viri*) fell togethe
 ### Smaller branches
 
 Family 38 has no branches beyond these two. Its one far-flung offshoot, sub-branch 38.1.2 on high islands around 7°S 155°E (about 200,000 speakers), is part of 38.1 and is described there.
+
+### Loans and influence on other families
+
+The seafarers lent their sea words to every farming people they met, first to the western branches of Family 2, while their own *p*, *t* and *k* were still stops, and later to Families 5 and 44.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-009s-1129w|Family 2]], Proto-Western (2.5, 2.6, 2.7, 2.10) | outrigger canoe, sea, reef, paddle | pre-Proto-38 \**tapo*, \**lodo*, \**saki*, \**page* (later \**safo*, \**lodo*, \**zahi*, \**fage*) | Proto-Western \**tapo*, \**lodo*, \**saki*, \**page*: 2.5 *tapu*, *ludu*, *saki*, *pagi*; 2.6 *tap*; 2.7 *davo*, *lodo*, *sagi*, *bage* | About 3,300–3,100 years ago, before *p t k* became *f s h* and old *s* became *z*; the canoe put in class 3 |
+| [[langfam-009s-1129w|Family 2]], 2.7 | head | \**gove* | \**gove* | Replaced 2.7's own "head", which had fallen together with "cloud" |
+| [[langfam-009s-1129w|Family 2]], 2.7 | the paucal prefix | \**le-* | \**le-* | \**le-nogovo* "a few people, a crew" |
+| [[langfam-009s-1129w|Family 2]], 2.7 | the moon bearings | \**dagho*, \**mabe*, \**ghoro*, \**nade* | \**dago*, \**mabe*, \**goro*, \**nade* | *gh* heard as *g* |
+| [[langfam-390s-1450w|Family 5]], 5.1.4 | boat, sail, sea fish | 38.1 *safo*, *lena*, *isa* (proto \**iza*) | *safo*, *lena*, *isa* | Within the last 1,800 years; *isa* shows 38.1's *z* > *s* |
+| [[langfam-359s-1416w|Family 44]], 44.5 and 44.6 | sea words | 38.1 forms | the same, with *v*, *ð*, *gh* for *b*, *d*, *g* | On the coasts around 30°S |
+
+Features:
+- **Branch 2.7** of [[langfam-009s-1129w|Family 2]], spoken by many seafarers who changed language, took the four vowels, the lack of voiceless stops, the loss of tone, verb–object–subject order and the sea register.
+- **Branch 5.3** of [[langfam-390s-1450w|Family 5]], living among the seafarers, turned *p t c* into *b d g* and lost most final consonants.
+- **Address by generation** has spread from 38.2 to the Family 2 speakers of its mixed villages.
