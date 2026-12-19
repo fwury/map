@@ -1279,6 +1279,26 @@ def export_polities(out, width, ST):
     layers.append({"id": "realms", "group": grp, "name": "Realms below and above", "kind": "imagery",
                    "url": "tiles/realms/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
                    "legend": [[x["label"], "#%02x%02x%02x" % tuple((rcol[k] * 255).astype(int))] for k, x in enumerate(rea)]})
+    # human culture types (the culture palette), which shape the politics
+    if (S14 / "culture.npy").exists():
+        import colorsys
+        from . import cultures as CUL
+        cu = np.load(S14 / "culture.npy").astype(np.int32)
+        cj = json.loads((S14 / "cultures.json").read_text())
+        nC = len(CUL.KEYS)
+        ccol = np.array([colorsys.hsv_to_rgb((k * 0.381) % 1.0, 0.55 + 0.3 * (k % 2), 0.95 - 0.25 * (k % 3 == 2))
+                         for k in range(nC)], np.float32)
+        cl = np.where(reg >= 0, np.r_[cu, -1][ri], -1)
+        rgba = np.zeros(reg.shape + (4,), np.uint8)
+        rgba[..., :3] = (np.r_[ccol, np.zeros((1, 3), np.float32)][np.where(cl >= 0, cl, nC)] * 255).astype(np.uint8)
+        rgba[..., 3] = np.where(cl >= 0, 215, 0)
+        tiles.write_pyramid(rgba, out / "tiles" / "cultures", MAX_Z, fmt="png", resample=Image.NEAREST)
+        FORM = {"state": "kingdoms", "patchwork": "rival small polities", "special": "a form of its own",
+                "stateless": "mostly stateless"}
+        layers.append({"id": "cultures", "group": grp, "name": "Human culture types", "kind": "imagery",
+                       "url": "tiles/cultures/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                       "legend": [[f"{x['name']} ({FORM[x['politics']]})", "#%02x%02x%02x" % tuple((ccol[k] * 255).astype(int))]
+                                  for k, x in enumerate(cj) if x["population"] > 0]})
     shutil.copy(S14 / "region_polities.json", out / "polities.json")
     extra["polities"] = {"url": "polities.json", "grid": "region"}
     return layers, extra

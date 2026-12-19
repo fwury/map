@@ -41,6 +41,11 @@ polities). Nothing here is built yet; this records what was decided.
 - Include major fallen empires across the long history.
 - A few colonies of the larger imperial states: some city-sized (like Hong Kong or
   Qingdao), some larger; not a peak colonial era, since most empires expand over land.
+- The states follow the culture palette (`docs/lore/cultures.md`): each region has one of
+  the 25 human culture types, and each type's politics shapes the map (rival temple-cities,
+  merchant republics and leagues, clan and hill lordships, horse confederations with one
+  steppe empire, caravan kingdoms, oasis cities, monastic realms, archipelago
+  thalassocracies and free ports, chiefdoms; stateless bands where the palette says so).
 
 ## Migration (Stage 15)
 - The distributions of peoples, language families and religions are nudged to match the states: each

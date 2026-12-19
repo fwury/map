@@ -40,6 +40,7 @@ from scipy.sparse.csgraph import dijkstra, connected_components
 from scipy.spatial import cKDTree
 
 from .. import sphere
+from .. import cultures as CU
 from ..planet import BUILD, load_planet
 from .s11_peoples import STEPPE, FSTEPPE, SAVANNA, COLDD, HOTD, XERIC, TUNDRA, TAIGA, POLARD, FOREST, up
 from .s12_languages import HOST
@@ -53,15 +54,37 @@ VERTICAL = {"haneinkhe": ("below", "cavern kingdom"), "gawipakh": ("below", "cav
             "dohak": ("below", "mound colony"), "yappakhkhe": ("above", "canopy realm")}
 
 # tiers: (count, separation km, strength, reach in travel days)
-TIERS = {"great": (14, 2400, 1.0, 160.0), "mid": (80, 800, 0.6, 85.0), "small": (30, 400, 0.4, 28.0)}
+TIERS = {"great": (14, 2400, 1.0, 160.0), "mid": (62, 800, 0.6, 85.0), "small": (20, 400, 0.4, 28.0)}
 # zones: patchworks of many small states, written up as one entry each
 N_ZONES = 30
 BIOME_MIN_POP = 2e6          # biomes with at least this many people get a state of their own
 N_COLONIAL = 3               # great maritime empires with colonies
 ZONE_REACH = 120.0
 THIN_K, THIN_LO, THIN_HI = 4.5, 0.2, 1.7     # thinly peopled land is costly to hold
-ZONE_UNIT = {"free cities": 0.6e6, "petty kingdoms": 1.2e6, "hill lordships": 0.4e6, "chiefdoms": 0.3e6,
-             "herding clans": 0.3e6, "scattered holds": 0.3e6, "temple lands": 0.5e6}
+ZONE_UNIT = {"free cities": 0.6e6, "petty kingdoms": 1.2e6, "hill lordships": 0.1e6, "chiefdoms": 0.3e6,
+             "herding clans": 0.3e6, "scattered holds": 0.3e6, "temple lands": 0.5e6, "rival temple-cities": 0.5e6,
+             "clan lordships": 0.5e6, "sea chieftaincies": 0.3e6}
+# culture types (worldgen/cultures.py): how hard each is for an ordinary kingdom to absorb
+CULT_COST = {"canal": 2.5, "terrace": 2.5, "olive": 1.7, "clan": 1.4, "plateau": 2.2, "horse": 1.6, "caravan": 1.2,
+             "oasis": 1.6, "salmon": 1.6, "archipelago": 1.8, "navigators": 2.5, "coldsea": 1.4,
+             "cattle": 3.0, "dryforage": 4.0, "canopy": 3.5, "riverforest": 3.0, "reed": 3.5, "taiga": 3.0,
+             "icecoast": 4.0, "reef": 4.0}
+# no ordinary kingdom has its seat in these
+NO_SEAT = {"canal", "terrace", "plateau", "archipelago", "navigators", "cattle", "dryforage", "canopy",
+           "riverforest", "reed", "taiga", "icecoast", "reef"}
+# kinds of polity the cultures call for: (kind, number, separation km, strength, reach)
+CULT_SEATS = {
+    "canal": ("citystate", 8, 120, 0.5, 9.0),          # rival temple-cities, never unified
+    "olive": ("citystate", 12, 300, 0.5, 12.0),        # merchant republics (some form leagues)
+    "oasis": ("citystate", 6, 300, 0.5, 8.0),          # oasis towns
+    "coldsea": ("chiefdom", 6, 400, 0.5, 25.0),        # sea chieftaincies (some form leagues)
+    "navigators": ("chiefdom", 4, 800, 0.5, 25.0),     # island chiefdoms
+    "salmon": ("chiefdom", 3, 500, 0.5, 15.0),         # house chiefdoms of the plank towns
+    "caravan": ("caravan", 3, 1500, 0.8, 120.0),       # caravan kingdoms and empires
+    "plateau": ("monastic", 3, 1000, 0.8, 140.0),      # monastic realms of the high plateaus
+    "archipelago": ("thalassocracy", 2, 1500, 1.0, 140.0),
+}
+N_FREE_PORTS = 3
 ZONE_FEATURES = [
     ("an annual peace-fair where all its lords meet, trade and settle feuds", "any"),
     ("a common law court that every member obeys and no single ruler controls", "any"),
@@ -292,6 +315,14 @@ def run(n: int = 2048) -> dict:
         hv = np.where(lfam >= 0)[0]
         _, j = cKDTree(xyz[hv]).query(xyz[gap])
         lfam[gap] = lfam[hv[j]]
+    # culture types of the culture palette
+    c_lm0 = [int(lm[int(np.argmax(xyz @ sphere.latlon_to_xyz(la_, lo_).reshape(3)))]) for la_, lo_ in CONT.values()]
+    vjs = json.loads((ST / "s08" / "volcanoes.json").read_text())["volcanoes"] if (ST / "s08" / "volcanoes.json").exists() else []
+    cu = CU.classify(regs, xyz, R_km, c_lm0, vjs)
+    ckey = np.array([CU.KEYS[c] if c >= 0 else "" for c in cu])
+    cmul = np.array([CULT_COST.get(k, 1.0) for k in ckey])
+    no_seat = np.isin(ckey, list(NO_SEAT))
+    isl_r = ~np.isin(lm, c_lm0)
     trads = json.loads((ST / "s13" / "traditions.json").read_text())
     rdom = np.load(ST / "s13" / "dominant.npy")
     gshare = np.load(ST / "s13" / "great_share.npy").astype(np.float32)
@@ -364,15 +395,24 @@ def run(n: int = 2048) -> dict:
     for r in order:
         if len([s_ for s_ in seats if s_["tier"] == "great"]) >= n:
             break
-        if hum_ok[r] and city_r[r] > 0 and far(r, sep):
+        if hum_ok[r] and city_r[r] > 0 and far(r, sep) and not no_seat[r]:
             add(r, "great", "state")
     # herding confederations
+    # (horse peoples of the cold grassland, tent peoples of the deserts); the strongest horse
+    # confederation has fused into a steppe empire
+    B1000 = ball(1000)
     hsc = np.array([herd[i].mean() for i in ball(500)]) * np.log10(pop + 10)
-    for r in np.argsort(-hsc)[:4000]:
-        if len([s_ for s_ in seats if s_["kind"] == "confederation"]) >= 6:
-            break
-        if hum_ok[r] and herd[r] > 0 and hsc[r] > 0 and far(r, 1400):
-            add(r, "mid", "confederation")
+    horse_pop = np.array([pop[ii][ckey[ii] == "horse"].sum() for ii in B1000])
+    for want_k, n_k in (("horse", 4), ("oasis", 2)):
+        got = 0
+        order_h = np.argsort(-(horse_pop if want_k == "horse" else hsc))
+        for r in order_h[:6000]:
+            if got >= n_k:
+                break
+            if hum_ok[r] and herd[r] > 0 and ckey[r] == want_k and far(r, 1400):
+                great_h = want_k == "horse" and got == 0
+                add(r, "great" if great_h else "mid", "confederation", steppe_empire=great_h)
+                got += 1
     # holds of the larger non-human peoples (surface peoples only)
     for i, k in enumerate(keys):
         if i == 0 or k in HOST or k in VERTICAL:
@@ -407,18 +447,51 @@ def run(n: int = 2048) -> dict:
             break
         if livable[r] and far(r, 600):
             add(r, "small", "domain")
+    # the political forms of the culture palette
+    setl_by_r = {}
+    for s_ in setl:
+        setl_by_r.setdefault(s_["region"], []).append(s_)
+    for ck, (kind_, n_k, sep_k, _, _) in CULT_SEATS.items():
+        mine = []
+        if kind_ in ("citystate",) or (kind_ == "chiefdom" and ck == "coldsea"):
+            cs_ = [s_ for s_ in setl if ckey[s_["region"]] == ck and
+                   (ck != "olive" or s_["setting"] in ("Seaport", "River-mouth port")) and
+                   (ck != "oasis" or s_["setting"] in ("Oasis", "Market town", "River port", "Confluence"))]
+            cand_r = [s_["region"] for s_ in sorted(cs_, key=lambda s_: -s_["pop"])]
+        else:
+            m_ = (ckey == ck) & livable
+            sc_c = np.array([pop[ii][m_[ii]].sum() for ii in ball(400 if ck != "archipelago" else 900)])
+            sc_c = np.where(m_ & (city_r > 0 if ck in ("caravan", "archipelago") else True), sc_c, -1)
+            cand_r = [int(r) for r in np.argsort(-sc_c)[:3000] if sc_c[r] > 2e5]
+        for r in cand_r:
+            if len(mine) >= n_k:
+                break
+            if all(km(r, q) > sep_k for q in mine) and far(r, 100 if kind_ in ("citystate",) else 300):
+                add(r, "mid" if kind_ in ("caravan", "monastic", "thalassocracy") else "small", kind_, culture=ck)
+                mine.append(r)
+    # free ports of the archipelago
+    fp = 0
+    for s_ in sorted([s_ for s_ in setl if ckey[s_["region"]] == "archipelago" and s_["setting"] in ("Seaport", "River-mouth port")],
+                     key=lambda s_: -s_["pop"]):
+        if fp >= N_FREE_PORTS:
+            break
+        if far(s_["region"], 450):
+            add(s_["region"], "small", "citystate", culture="archipelago")
+            fp += 1
+    log("culture seats: " + ", ".join(f"{k} {sum(1 for s_ in seats if s_['kind'] == k)}"
+                                      for k in ("citystate", "chiefdom", "caravan", "monastic", "thalassocracy", "confederation")))
     # mid and small states
     n, sep, _, _ = TIERS["mid"]
     order = np.argsort(-(hin[250] * (1 + up(city_r, 0, 1e6))) * np.exp(rng.normal(0, 0.3, NR)))
     for r in order:
         if len([s_ for s_ in seats if s_["tier"] == "mid" and s_["kind"] == "state"]) >= n:
             break
-        if hum_ok[r] and city_r[r] > 0 and far(r, sep) and \
-                all(km(r, s_["r"]) > 1300 for s_ in seats if s_["tier"] == "great"):
+        if hum_ok[r] and city_r[r] > 0 and far(r, sep) and not no_seat[r] and \
+                all(km(r, s_["r"]) > 1300 for s_ in seats if s_["tier"] == "great" and s_["kind"] == "state"):
             add(r, "mid", "state")
     n, sep, _, _ = TIERS["small"]
     sc_ = (np.log10(city_r + 1) + 0.8 * np.log10(dens + 1)) * np.exp(rng.normal(0, 0.4, NR))
-    sc_[~hum_ok | (dens < 3)] = -1
+    sc_[~hum_ok | (dens < 3) | no_seat] = -1
     for r in np.argsort(-sc_):
         if len([s_ for s_ in seats if s_["tier"] == "small" and s_["kind"] == "state"]) >= n or sc_[r] < 0:
             break
@@ -438,22 +511,42 @@ def run(n: int = 2048) -> dict:
         rc *= float(np.exp(rng.normal(0, 0.25)))
         if s_["kind"] == "confederation":
             st, rc = 0.8, 70.0 * float(np.exp(rng.normal(0, 0.2)))
+            if s_.get("steppe_empire"):
+                st, rc = 1.0, 150.0
+        if s_.get("culture") in CULT_SEATS:
+            _, _, _, st, rc = CULT_SEATS[s_["culture"]]
+            if s_["kind"] == "citystate" and s_["culture"] == "archipelago":
+                st, rc = 0.5, 6.0
         if s_["kind"] in ("refuge", "domain"):
             rc = 9.0
         strength[i], reach[i] = st, rc
         heapq.heappush(heap, (0.0, 0.0, int(s_["r"]), i))
 
+    SEA_F = {"thalassocracy": 0.2, "chiefdom": 0.45, "citystate": 0.7, "confederation": 3.0, "caravan": 3.0,
+             "monastic": 3.0}
+
     def node_cost(i, v):
         s_ = seats[i]
         c = thin[v]
         k = s_["kind"]
+        ck = s_.get("culture")
         if k == "confederation":
             c *= 0.45 if (herd[v] > 0 or grass[v] > 0) else 2.2
+            if ckey[v] in ("cattle", "taiga", "icecoast"):
+                c *= 2.0
         elif k == "hold":
             row = keys.index(s_["people"])
             c *= 0.5 if sh[row][v] >= 0.2 else 5.0
+        elif k == "caravan":
+            c *= 0.5 if ckey[v] in ("caravan", "oasis") else 2.5
+        elif k == "monastic":
+            c = min(c, 2.0) * (0.3 if ckey[v] == "plateau" else 4.0)
+        elif k == "thalassocracy":
+            c = min(c, 2.5) * (0.6 if ckey[v] in ("archipelago", "navigators") else 3.0)
+        elif k in ("citystate", "chiefdom"):
+            c = min(c, 2.5) * (1.0 if ckey[v] == ck else 2.5)
         else:
-            c *= 1.0 + 2.5 * (1 - hfrac[v])
+            c *= (1.0 + 2.5 * (1 - hfrac[v])) * cmul[v]
         return c
 
     while heap:
@@ -465,8 +558,8 @@ def run(n: int = 2048) -> dict:
             if owner[u] >= 0:
                 continue
             w = ew[k_]
-            if is_sea[k_] and seats[i]["kind"] == "confederation":
-                w *= 3
+            if is_sea[k_]:
+                w *= SEA_F.get(seats[i]["kind"], 1.0)
             nr_ = raw + w * node_cost(i, u)
             if nr_ > reach[i]:
                 continue
@@ -496,7 +589,10 @@ def run(n: int = 2048) -> dict:
             bi = int(bi)
             if bi in (0, 1, 2) or dm.get(bi) or pop[livable & (b == bi)].sum() < BIOME_MIN_POP:
                 continue
-            free = livable & (b == bi) & (owner < 0)
+            mb = livable & (b == bi)                 # biomes of stateless peoples keep their freedom
+            if pop[mb & np.isin(ckey, [k for k, v in CU.CULTURES.items() if v[1] == "stateless"])].sum() > 0.5 * pop[mb].sum():
+                continue
+            free = livable & (b == bi) & (owner < 0) & ~no_seat
             if not free.any():
                 continue
             cand_ = np.where(free)[0]
@@ -520,7 +616,7 @@ def run(n: int = 2048) -> dict:
             for u, k_ in nbrs[v]:
                 if owner[u] >= 0:
                     continue
-                nr_ = raw + ew[k_] * min(thin[u], 3.0) * (0.35 if b[u] == seats[i]["biome"] else 4.0)
+                nr_ = raw + ew[k_] * min(thin[u], 3.0) * min(cmul[u], 2.5) * (0.35 if b[u] == seats[i]["biome"] else 4.0)
                 if nr_ <= reach[i] and nr_ < best_b[u]:
                     best_b[u] = nr_
                     heapq.heappush(heap, (nr_, nr_, u, i))
@@ -531,9 +627,11 @@ def run(n: int = 2048) -> dict:
     pol_pop = np.bincount(owner[owner >= 0], weights=pop[owner >= 0], minlength=NP)
     pol_n = np.bincount(owner[owner >= 0], minlength=NP)
     for i in range(NP):
-        lim_ = (40_000 if seats[i]["kind"] in ("refuge", "domain") else 0.1e6 if seats[i]["kind"] == "biome" else
+        lim_ = (40_000 if seats[i]["kind"] in ("refuge", "domain", "citystate") else
+                0.1e6 if seats[i]["kind"] in ("biome", "chiefdom") else
+                0.2e6 if seats[i]["kind"] in ("monastic",) else
                 0.3e6 if (seats[i]["tier"] == "small" or seats[i]["kind"] == "confederation") else 0.8e6)
-        if pol_pop[i] < lim_ or pol_n[i] < 2:
+        if pol_pop[i] < lim_ or (pol_n[i] < 2 and seats[i]["kind"] != "citystate"):
             owner[owner == i] = -1
 
     # ------------------------------------------------------------------ colonies
@@ -573,7 +671,7 @@ def run(n: int = 2048) -> dict:
             lim = {"trading post": 2.5, "colony": 8.0, "colonial province": 25.0}[size]
             d = dijkstra(G_ew, indices=r, limit=lim)
             take = np.isfinite(d) & livable & (owner < 0) & (lm == lm[r])
-            if not take.any():
+            if not take.any() or pop[take].sum() < 5e4:
                 continue
             seats.append(dict(r=int(r), tier="small", kind="colony", colony_of=gi, colony_size=size))
             strength = np.r_[strength, 0.5]; reach = np.r_[reach, 0]
@@ -602,18 +700,19 @@ def run(n: int = 2048) -> dict:
     pol_pop = np.bincount(owner[owner >= 0], weights=pop[owner >= 0], minlength=NP)
     pol_area = np.bincount(owner[owner >= 0], weights=area[owner >= 0], minlength=NP)
     league_of = {}
-    city_states = [i for i in alive if seats[i]["tier"] == "small" and seats[i]["kind"] == "state"
-                   and coast[owner == i].any() and city_r[owner == i].sum() > 0]
+    city_states = [i for i in alive if seats[i].get("culture") in ("olive", "coldsea")
+                   and seats[i]["kind"] in ("citystate", "chiefdom")]
     rng.shuffle(city_states)
     n_league = 0
     for i in city_states:
-        if n_league >= 0 or i in league_of:      # leagues now live inside the zones
+        if n_league >= 3 or i in league_of:
             continue
         mem = [i]
-        for j in sorted(adj.get(i, {}), key=lambda j: -adj[i][j]):
-            if j in city_states and j not in league_of and len(mem) < 6:
+        for j in sorted(city_states, key=lambda j: km(seats[i]["r"], seats[j]["r"])):
+            if j != i and j not in league_of and len(mem) < 6 and seats[j]["culture"] == seats[i]["culture"] \
+                    and km(seats[i]["r"], seats[j]["r"]) < 1100:
                 mem.append(j)
-        if len(mem) >= 3:
+        if len(mem) >= 3 and rng.random() < 0.8:
             for j in mem:
                 league_of[j] = i
             n_league += 1
@@ -755,7 +854,11 @@ def run(n: int = 2048) -> dict:
         wpop = pop[mem]
         frac = lambda v: float((v[mem] * wpop).sum() / max(P, 1))
         f_farm, f_herd, f_coast = frac(farm), frac(herd), frac(coast.astype(float))
-        f_isl = frac(small_isl.astype(float)); f_rice = frac((live == 1).astype(float))
+        f_isl = frac(isl_r.astype(float)); f_rice = frac((live == 1).astype(float))
+        cw = np.bincount(cu[mem & (cu >= 0)], weights=pop[mem & (cu >= 0)], minlength=len(CU.KEYS))
+        main_c = CU.KEYS[int(cw.argmax())] if cw.sum() > 0 else ""
+        f_main_c = float(cw.max() / max(cw.sum(), 1))
+        seat_c = S_.get("culture") or main_c
         f_temp = frac(((t > 4) & (t < 16)).astype(float))
         f_hum = frac(hfrac)
         fams_ = np.bincount(lfam[mem], weights=wpop, minlength=len(lfams))
@@ -772,7 +875,7 @@ def run(n: int = 2048) -> dict:
             cap = cits[0]   # the court went where the people and money are
         tier = "great" if (S_["tier"] == "great" or P >= 30e6) else ("mid" if P >= 1.5e6 else "small")
         kind = S_["kind"]
-        f_dry = frac((p < 300).astype(float))
+        f_dry = frac(((p < 300) | np.isin(b, CU.DESERT)).astype(float))
         f_mtn = frac(up(emax - e, 800, 2500))
         f_cold = frac(np.isin(b, [TUNDRA, TAIGA, POLARD]).astype(float))
         f_marsh = frac(np.isin(b, [19, 18]).astype(float))
@@ -783,8 +886,21 @@ def run(n: int = 2048) -> dict:
                      ("tundra chiefdom", "northern realm") if f_cold > 0.6 and dens[mem].mean() < 5 else
                      ("forest chiefdom", "forest kingdom") if f_jungle > 0.7 and cap is None else None)
         # structure
+        CULT_FORM = {"temple": "mandala kingdom", "courtly": "court kingdom", "oracle": "oracle kingdom",
+                     "bronze": "sacred kingdom", "ash": "fire-temple realm", "olive": "maritime republic",
+                     "clan": "high kingship", "caravan": "caravan kingdom", "coldsea": "sea kingdom"}
         if i in seats_league:
-            structure = "league of city-states"
+            structure = ("league of city-states" if seats[i].get("culture") == "olive" else "trading league")
+        elif kind == "citystate":
+            structure = {"canal": "temple-city", "oasis": "oasis city", "archipelago": "free port"}.get(seat_c, "city-state")
+        elif kind == "chiefdom":
+            structure = {"navigators": "island chiefdom", "salmon": "house chiefdom"}.get(seat_c, "sea chieftaincy")
+        elif kind == "caravan":
+            structure = "caravan empire" if (tier == "great" or P > 10e6) else "caravan kingdom"
+        elif kind == "monastic":
+            structure = "monastic realm"
+        elif kind == "thalassocracy":
+            structure = "thalassocracy"
         elif kind == "colony":
             structure = S_.get("colony_size", "colony")
         elif kind == "hold":
@@ -794,11 +910,13 @@ def run(n: int = 2048) -> dict:
         elif kind == "domain":
             structure = "domain of a power"
         elif kind == "confederation" or f_herd > 0.5:
-            structure = "pastoral confederation" if tier != "great" else "steppe empire"
+            structure = ("tent confederation" if seat_c == "oasis" else
+                         "pastoral confederation" if tier != "great" else "steppe empire")
         elif tier == "great" and n_colonies.get(i, 0) >= 3:
             structure = "maritime empire"
         elif tier == "great":
-            structure = ("mandala empire" if f_rice > 0.35 else "thalassocracy" if f_isl > 0.4 else
+            structure = ("mandala empire" if (f_rice > 0.35 or (main_c == "temple" and f_main_c > 0.4)) else
+                         "thalassocracy" if f_isl > 0.4 else
                          "empire" if (n_fam >= 2 or A > 2.5e6 or n_pe >= 2) else "great kingdom")
         elif land_kind and (tier == "small" or rng.random() < 0.7):
             structure = land_kind[0] if tier == "small" else land_kind[1]
@@ -807,6 +925,7 @@ def run(n: int = 2048) -> dict:
             emp_core = any(x["ext"][S_["r"]] and mem[x["r"]] for x in emp)
             holy = any(mem[r_] for r_ in trad_home_r)
             structure = ("mandala kingdom" if f_rice > 0.35 else "island realm" if f_isl > 0.5 else
+                         CULT_FORM[main_c] if (main_c in CULT_FORM and f_main_c > 0.45 and rng.random() < 0.6) else
                          "rump empire" if (emp_core and rng.random() < 0.8) else
                          "temple realm" if (holy and rng.random() < 0.6) else
                          "federation of peoples" if (n_pe >= 2 and rng.random() < 0.7) else
@@ -826,13 +945,25 @@ def run(n: int = 2048) -> dict:
                 structure = "principality" if (P > 4e5 or rng.random() < 0.6) else "chiefdom"
         # government
         gw = dict(GOVERNMENTS)
-        if structure in ("chiefdom", "paramount chiefdom"):
+        CHIEFLY = ("chiefdom", "paramount chiefdom", "island chiefdom", "house chiefdom", "sea chieftaincy")
+        if structure in CHIEFLY:
             gw = {"chief and council": 5, "paramount chief": 3, "council of elders": 3, "sacred monarchy": 1,
                   "rule by the dead": 0.3, "communal federation": 0.3}
-        elif structure in ("pastoral confederation", "steppe empire"):
+        elif structure == "temple-city":
+            gw = {"temple state": 5, "theocracy": 2, "oligarchy of great houses": 1, "hereditary monarchy": 1}
+        elif structure == "monastic realm":
+            gw = {"theocracy": 5, "rule by the dead": 0.5, "academy state": 1}
+        elif structure == "thalassocracy":
+            gw = {"merchant republic": 3, "oligarchy of great houses": 2, "hereditary monarchy": 2, "diarchy": 1}
+        elif structure in ("caravan kingdom", "caravan empire"):
+            gw = {"hereditary monarchy": 4, "military state": 1, "merchant republic": 1, "elective monarchy": 1}
+        elif structure in ("oracle kingdom", "fire-temple realm"):
+            gw = {"sacred monarchy": 3, "theocracy": 2, "hereditary monarchy": 2, "temple state": 1}
+        elif structure in ("pastoral confederation", "steppe empire", "tent confederation"):
             gw = {"khan and kurultai": 6, "elective monarchy": 2, "council of elders": 1, "rotating crown": 1,
                   "military state": 1}
-        elif structure in ("city-state", "league of city-states"):
+        elif structure in ("city-state", "league of city-states", "trading league", "free port", "oasis city",
+                           "maritime republic"):
             gw = {"merchant republic": 5, "oligarchy of great houses": 3, "citizens' democracy": 1.5,
                   "guild state": 1.5, "hereditary monarchy": 1.5, "rule by lot": 0.6, "academy state": 0.5,
                   "temple state": 1, "magocracy": 0.6, "rule by judges": 0.4, "communal commune": 0.4}
@@ -847,7 +978,7 @@ def run(n: int = 2048) -> dict:
             gw = {"governor of the home state": 3, "charter company": 2}
         elif structure == "trading post":
             gw = {"charter company": 3, "governor of the home state": 1}
-        if structure not in ("chiefdom", "paramount chiefdom"):
+        if structure not in CHIEFLY:
             gw.pop("chief and council", None); gw.pop("paramount chief", None)
         if structure.startswith("mandala") or structure == "god-king":
             gw["sacred monarchy"] = gw.get("sacred monarchy", 0) + 6
@@ -889,9 +1020,9 @@ def run(n: int = 2048) -> dict:
                              and km(s_["region"], seats[j]["r"]) < 150], key=lambda s_: -s_["pop"])
                 if cj and cj[0] not in central:
                     central.append(cj[0])
-        if structure in ("pastoral confederation", "steppe empire"):
+        if structure in ("pastoral confederation", "steppe empire", "tent confederation"):
             capital_kind = "moving court" if rng.random() < 0.5 else "seasonal seat"
-        elif structure == "league of city-states":
+        elif structure in ("league of city-states", "trading league"):
             capital_kind = "member cities (council rotates)"
         elif cap is None:
             capital_kind = "seat (a chief's town)"
@@ -982,7 +1113,7 @@ def run(n: int = 2048) -> dict:
             state_language=st_lang, majority_language=lfams[maj_f]["label"],
             court_language_differs=bool(st_lang and st_lang != lfams[maj_f]["label"]),
             language_families=n_fam, state_religion=st_rel, religion_policy=rel_policy,
-            peoples=top_pe, special=special, special_key=fx[0], known_for=known_for, founded_years_ago=founded,
+            peoples=top_pe, culture=CU.CULTURES[main_c][0] if main_c else None, special=special, special_key=fx[0], known_for=known_for, founded_years_ago=founded,
             claims_empires=succ, relations=rel))
     # labels
     for x in polities:
@@ -1026,7 +1157,9 @@ def run(n: int = 2048) -> dict:
     zfree = (pid < 0) & livable
     B250 = ball(250)
     hz = np.array([pop[ii][zfree[ii]].sum() for ii in B250])
-    zsc = np.where(zfree & (dens >= 6), hz * np.exp(rng.normal(0, 0.3, NR)), -1)
+    zmul = np.where(np.isin(ckey, ["canal", "terrace", "clan", "olive", "coldsea"]), 2.0,
+                    np.where(np.isin(ckey, [k for k, v in CU.CULTURES.items() if v[1] == "stateless"]), 0.4, 1.0))
+    zsc = np.where(zfree & (dens >= 6), hz * zmul * np.exp(rng.normal(0, 0.3, NR)), -1)
     zseeds = []
     for r in np.argsort(-zsc):
         if zsc[r] < 0 or len(zseeds) >= 3 * N_ZONES:
@@ -1049,7 +1182,21 @@ def run(n: int = 2048) -> dict:
                 zbest[u] = nc_
                 heapq.heappush(heap, (nc_, u, k))
     zpop = np.bincount(zown[zown >= 0], weights=pop[zown >= 0], minlength=len(zseeds))
-    keep = [k for k in np.argsort(-zpop) if zpop[k] >= 3e6][:N_ZONES]
+    patch_seed = np.array([ckey[r] in ("canal", "terrace") for r in zseeds])
+    keep = [k for k in np.argsort(-zpop * np.where(patch_seed, 2.0, 1.0)) if zpop[k] >= (1.5e6 if patch_seed[k] else 3e6)][:N_ZONES]
+    # the terrace country: each mountain pocket of valley lordships is a zone of its own
+    free_t = (ckey == "terrace") & zfree & ~np.isin(zown, keep)
+    me_t = free_t[ea] & free_t[eb] & ~is_sea
+    _, comp_t = connected_components(csr_matrix((np.ones(int(me_t.sum())), (ea[me_t], eb[me_t])), shape=(NR, NR)),
+                                     directed=False)
+    ct_pop = np.bincount(comp_t[free_t], weights=pop[free_t], minlength=comp_t.max() + 1)
+    for c_ in np.argsort(-ct_pop)[:10]:
+        if ct_pop[c_] < 0.8e6:
+            break
+        mm = free_t & (comp_t == c_)
+        zseeds.append(int(np.where(mm)[0][np.argmax(pop[mm])]))
+        zown[mm] = len(zseeds) - 1
+        keep.append(len(zseeds) - 1)
     zone_of = np.full(NR, -1, np.int32)
     zones = []
     zfeat = list(rng.permutation(len(ZONE_FEATURES)))
@@ -1091,6 +1238,13 @@ def run(n: int = 2048) -> dict:
                     "temple lands": frac(claimed) * 3 + 0.4 * any(mem[r_] for r_ in home_r),
                     "chiefdoms": 1 - min(urban * 25, 1.0),
                     "petty kingdoms": frac(farm) * 0.7}
+            cwz = np.bincount(cu[mem & (cu >= 0)], weights=pop[mem & (cu >= 0)], minlength=len(CU.KEYS))
+            zc_k = CU.KEYS[int(cwz.argmax())] if cwz.sum() > 0 else ""
+            pref = {"canal": "rival temple-cities", "olive": "free cities", "terrace": "hill lordships",
+                    "clan": "clan lordships", "coldsea": "sea chieftaincies", "horse": "herding clans",
+                    "cattle": "herding clans", "oasis": "herding clans", "oracle": "temple lands"}.get(zc_k)
+            if pref:
+                sc_k[pref] = sc_k.get(pref, 0) + 1.2
             used_k = [z_["kind"] for z_ in zones]
             kind = max(sc_k, key=lambda k2: sc_k[k2] / (1 + 0.6 * used_k.count(k2)))
             kind_label = kind
@@ -1184,6 +1338,23 @@ def run(n: int = 2048) -> dict:
              "structures": {s: sum(1 for x in polities if x["structure"] == s) for s in sorted({x["structure"] for x in polities})},
              "governments": {s: sum(1 for x in polities if x["government"].split(" with ")[0] == s)
                              for s in sorted({x["government"].split(" with ")[0] for x in polities})}}
+    cult_out = []
+    for q, k in enumerate(CU.KEYS):
+        m_ = cu == q
+        Pq = float(pop[m_].sum())
+        sts = {}
+        for kk in set(pid[m_ & (pid >= 0)].tolist()):
+            if pop[m_ & (pid == kk)].sum() > 0.1 * pop[pid == kk].sum():
+                sts[polities[kk]["structure"]] = sts.get(polities[kk]["structure"], 0) + 1
+        cult_out.append(dict(key=k, name=CU.CULTURES[k][0], politics=CU.CULTURES[k][1], population=int(Pq),
+                             regions=int(m_.sum()),
+                             in_states=round(float(pop[m_ & held].sum() / max(Pq, 1)), 3),
+                             in_zones=round(float(pop[m_ & ~held & (zone_of >= 0)].sum() / max(Pq, 1)), 3),
+                             stateless=round(float(pop[m_ & ~held & (zone_of < 0)].sum() / max(Pq, 1)), 3),
+                             structures=dict(sorted(sts.items(), key=lambda kv: -kv[1]))))
+    stats["cultures"] = {x["name"]: [x["population"], x["in_states"], x["in_zones"], x["stateless"]] for x in cult_out}
+    np.save(OUT / "culture.npy", cu.astype(np.int16))
+    (OUT / "cultures.json").write_text(json.dumps(cult_out, ensure_ascii=False, indent=1))
     np.save(OUT / "polity.npy", pid)
     np.save(OUT / "realm.npy", realm_of)
     ext_arr = np.zeros((len(emp), NR), bool)
@@ -1205,10 +1376,14 @@ def run(n: int = 2048) -> dict:
                                                             if x["code"] in overl else "") for x in polities],
          "realms": [x["label"] for x in realms], "empires": [x["label"] for x in emp_out],
          "zones": [f"{x['label']}: about {x['small_states']} small polities" for x in zones],
-         "regions": [[int(pid[r]), int(realm_of[r]), emp_of[r], int(zone_of[r])] for r in range(NR)]},
+         "cultures": [f"{x['name']} ({x['politics']})" for x in cult_out],
+         "regions": [[int(pid[r]), int(realm_of[r]), emp_of[r], int(zone_of[r]), int(cu[r])] for r in range(NR)]},
         ensure_ascii=False, separators=(",", ":")))
     (OUT / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1))
-    log(json.dumps({k: v for k, v in stats.items() if k not in ("largest", "structures", "governments")}))
+    log(json.dumps({k: v for k, v in stats.items() if k not in ("largest", "structures", "governments", "cultures")}))
+    for x in cult_out:
+        log(f"  {x['name']:32s} {x['population'] / 1e6:6.0f}M  states {x['in_states']:.0%} zones {x['in_zones']:.0%} "
+            f"none {x['stateless']:.0%}  {x['structures']}")
     for x in zones:
         log(f"  {x['label']}: {x['population'] / 1e6:.1f}M, {x['area_km2'] / 1e6:.2f}M km2, ~{x['small_states']}")
     for row in stats["largest"]:

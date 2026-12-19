@@ -1,0 +1,458 @@
+[
+ {
+  "key": "canal",
+  "name": "Canal Cities",
+  "politics": "patchwork",
+  "population": 22235748,
+  "regions": 245,
+  "in_states": 0.458,
+  "in_zones": 0.374,
+  "stateless": 0.168,
+  "structures": {
+   "temple-city": 8,
+   "pastoral confederation": 1
+  }
+ },
+ {
+  "key": "temple",
+  "name": "Temple-Kingdoms",
+  "politics": "state",
+  "population": 18709699,
+  "regions": 77,
+  "in_states": 0.899,
+  "in_zones": 0.057,
+  "stateless": 0.044,
+  "structures": {
+   "Gulikhē hold": 2,
+   "great kingdom": 1,
+   "colony": 1
+  }
+ },
+ {
+  "key": "clan",
+  "name": "Clan Kingdoms",
+  "politics": "patchwork",
+  "population": 781395090,
+  "regions": 5431,
+  "in_states": 0.707,
+  "in_zones": 0.165,
+  "stateless": 0.128,
+  "structures": {
+   "high kingship": 12,
+   "empire": 5,
+   "Berkapkhē hold": 4,
+   "maritime republic": 4,
+   "sea chieftaincy": 4,
+   "maritime empire": 3,
+   "kingdom": 3,
+   "colony": 2,
+   "city-state": 2,
+   "Nukhkhē hold": 2,
+   "sea kingdom": 2,
+   "pastoral confederation": 2,
+   "principality": 2,
+   "monastic realm": 2,
+   "steppe empire": 1,
+   "Lamhankhē hold": 1,
+   "great kingdom": 1,
+   "temple realm": 1,
+   "feudal kingdom": 1,
+   "Hittup hold": 1,
+   "trading post": 1,
+   "Nahkhē hold": 1,
+   "Mulpik hold": 1,
+   "elective kingdom": 1,
+   "court kingdom": 1,
+   "corridor state": 1,
+   "Talkhē hold": 1,
+   "Dalkhē hold": 1
+  }
+ },
+ {
+  "key": "courtly",
+  "name": "Courtly Rice States",
+  "politics": "state",
+  "population": 77470858,
+  "regions": 405,
+  "in_states": 0.815,
+  "in_zones": 0.012,
+  "stateless": 0.173,
+  "structures": {
+   "empire": 2,
+   "high kingship": 2,
+   "maritime empire": 1,
+   "great kingdom": 1,
+   "caravan empire": 1,
+   "rump empire": 1,
+   "court kingdom": 1,
+   "kingdom": 1,
+   "corridor state": 1
+  }
+ },
+ {
+  "key": "olive",
+  "name": "Olive Republics",
+  "politics": "patchwork",
+  "population": 193035423,
+  "regions": 1587,
+  "in_states": 0.631,
+  "in_zones": 0.237,
+  "stateless": 0.131,
+  "structures": {
+   "city-state": 7,
+   "maritime republic": 4,
+   "maritime empire": 3,
+   "high kingship": 3,
+   "kingdom": 3,
+   "league of city-states": 2,
+   "principality": 2,
+   "empire": 1,
+   "Berkapkhē hold": 1,
+   "colony": 1,
+   "elective kingdom": 1
+  }
+ },
+ {
+  "key": "terrace",
+  "name": "Terrace Patchwork",
+  "politics": "patchwork",
+  "population": 25438749,
+  "regions": 422,
+  "in_states": 0.116,
+  "in_zones": 0.407,
+  "stateless": 0.477,
+  "structures": {
+   "feudal kingdom": 1,
+   "Nukhkhē hold": 1
+  }
+ },
+ {
+  "key": "plateau",
+  "name": "Plateau Monasteries",
+  "politics": "special",
+  "population": 10726746,
+  "regions": 392,
+  "in_states": 0.298,
+  "in_zones": 0.0,
+  "stateless": 0.702,
+  "structures": {
+   "monastic realm": 2
+  }
+ },
+ {
+  "key": "ash",
+  "name": "Ash-Soil Farmers",
+  "politics": "state",
+  "population": 32420115,
+  "regions": 312,
+  "in_states": 0.313,
+  "in_zones": 0.068,
+  "stateless": 0.619,
+  "structures": {
+   "empire": 1,
+   "feudal kingdom": 1,
+   "caravan kingdom": 1
+  }
+ },
+ {
+  "key": "horse",
+  "name": "Horse Confederations",
+  "politics": "special",
+  "population": 49237980,
+  "regions": 3000,
+  "in_states": 0.352,
+  "in_zones": 0.107,
+  "stateless": 0.542,
+  "structures": {
+   "pastoral confederation": 3,
+   "city-state": 1,
+   "steppe empire": 1,
+   "Talkhē hold": 1,
+   "oasis state": 1
+  }
+ },
+ {
+  "key": "cattle",
+  "name": "Cattle Age-Sets",
+  "politics": "stateless",
+  "population": 30645553,
+  "regions": 1493,
+  "in_states": 0.211,
+  "in_zones": 0.098,
+  "stateless": 0.691,
+  "structures": {
+   "Hittup hold": 1,
+   "Hirkhē hold": 1
+  }
+ },
+ {
+  "key": "bronze",
+  "name": "Bronze Kingdoms",
+  "politics": "state",
+  "population": 451383241,
+  "regions": 5206,
+  "in_states": 0.604,
+  "in_zones": 0.116,
+  "stateless": 0.28,
+  "structures": {
+   "sacred kingdom": 9,
+   "oracle kingdom": 5,
+   "kingdom": 5,
+   "Gulikhē hold": 4,
+   "trading post": 3,
+   "march": 3,
+   "great kingdom": 2,
+   "empire": 2,
+   "colony": 2,
+   "principality": 2,
+   "Alakapkhē hold": 2,
+   "caravan empire": 2,
+   "Hunkhē hold": 2,
+   "Hirkhē hold": 2,
+   "Nahkhē hold": 2,
+   "federation of peoples": 1,
+   "Hittup hold": 1,
+   "thalassocracy": 1,
+   "Nukhkhē hold": 1,
+   "temple realm": 1,
+   "elective kingdom": 1,
+   "caravan kingdom": 1,
+   "colonial province": 1,
+   "oasis state": 1
+  }
+ },
+ {
+  "key": "caravan",
+  "name": "Caravan Empires",
+  "politics": "special",
+  "population": 179501496,
+  "regions": 3735,
+  "in_states": 0.548,
+  "in_zones": 0.093,
+  "stateless": 0.359,
+  "structures": {
+   "caravan empire": 3,
+   "caravan kingdom": 3,
+   "Hirkhē hold": 2,
+   "great kingdom": 2,
+   "kingdom": 2,
+   "Nukhkhē hold": 2,
+   "principality": 1,
+   "Hittup hold": 1,
+   "sacred kingdom": 1,
+   "Hunkhē hold": 1,
+   "Gulikhē hold": 1,
+   "trading post": 1,
+   "temple realm": 1,
+   "oracle kingdom": 1
+  }
+ },
+ {
+  "key": "oasis",
+  "name": "Tent-and-Oasis Peoples",
+  "politics": "special",
+  "population": 69379905,
+  "regions": 3274,
+  "in_states": 0.339,
+  "in_zones": 0.037,
+  "stateless": 0.624,
+  "structures": {
+   "high kingship": 2,
+   "oasis city": 2,
+   "steppe empire": 1,
+   "city-state": 1,
+   "pastoral confederation": 1,
+   "court kingdom": 1,
+   "kingdom": 1,
+   "Talkhē hold": 1,
+   "tent confederation": 1,
+   "Dalkhē hold": 1
+  }
+ },
+ {
+  "key": "dryforage",
+  "name": "Dryland Foragers",
+  "politics": "stateless",
+  "population": 879960,
+  "regions": 649,
+  "in_states": 0.021,
+  "in_zones": 0.024,
+  "stateless": 0.955,
+  "structures": {}
+ },
+ {
+  "key": "canopy",
+  "name": "Canopy Peoples",
+  "politics": "stateless",
+  "population": 19491111,
+  "regions": 192,
+  "in_states": 0.624,
+  "in_zones": 0.1,
+  "stateless": 0.276,
+  "structures": {
+   "Alakapkhē hold": 2
+  }
+ },
+ {
+  "key": "riverforest",
+  "name": "River-Forest Horticulturalists",
+  "politics": "stateless",
+  "population": 67115331,
+  "regions": 1227,
+  "in_states": 0.143,
+  "in_zones": 0.14,
+  "stateless": 0.717,
+  "structures": {
+   "Hunkhē hold": 1,
+   "colony": 1,
+   "march": 1,
+   "corridor state": 1,
+   "oracle kingdom": 1,
+   "colonial province": 1,
+   "principality": 1
+  }
+ },
+ {
+  "key": "oracle",
+  "name": "Oracle Towns",
+  "politics": "state",
+  "population": 284357270,
+  "regions": 2605,
+  "in_states": 0.571,
+  "in_zones": 0.14,
+  "stateless": 0.289,
+  "structures": {
+   "oracle kingdom": 6,
+   "kingdom": 6,
+   "trading post": 5,
+   "march": 4,
+   "sacred kingdom": 4,
+   "great kingdom": 3,
+   "principality": 3,
+   "colony": 3,
+   "empire": 2,
+   "elective kingdom": 2,
+   "caravan kingdom": 2,
+   "colonial province": 2,
+   "Gulikhē hold": 1,
+   "paramount chiefdom": 1,
+   "Alakapkhē hold": 1,
+   "Hunkhē hold": 1,
+   "temple realm": 1,
+   "Nahkhē hold": 1,
+   "court kingdom": 1,
+   "corridor state": 1
+  }
+ },
+ {
+  "key": "reed",
+  "name": "Reed-Marsh Folk",
+  "politics": "stateless",
+  "population": 11089967,
+  "regions": 237,
+  "in_states": 0.506,
+  "in_zones": 0.272,
+  "stateless": 0.223,
+  "structures": {
+   "city-state": 1,
+   "pastoral confederation": 1,
+   "oasis state": 1
+  }
+ },
+ {
+  "key": "taiga",
+  "name": "Taiga Herder-Hunters",
+  "politics": "stateless",
+  "population": 22088281,
+  "regions": 616,
+  "in_states": 0.195,
+  "in_zones": 0.115,
+  "stateless": 0.691,
+  "structures": {
+   "Lamhankhē hold": 1,
+   "Dalkhē hold": 1
+  }
+ },
+ {
+  "key": "icecoast",
+  "name": "Ice-Coast Hunters",
+  "politics": "stateless",
+  "population": 7827799,
+  "regions": 566,
+  "in_states": 0.042,
+  "in_zones": 0.01,
+  "stateless": 0.948,
+  "structures": {}
+ },
+ {
+  "key": "salmon",
+  "name": "Salmon Coast",
+  "politics": "special",
+  "population": 32977841,
+  "regions": 266,
+  "in_states": 0.39,
+  "in_zones": 0.209,
+  "stateless": 0.401,
+  "structures": {
+   "house chiefdom": 2,
+   "Berkapkhē hold": 1,
+   "sea kingdom": 1
+  }
+ },
+ {
+  "key": "archipelago",
+  "name": "Archipelago Traders",
+  "politics": "special",
+  "population": 59957781,
+  "regions": 1701,
+  "in_states": 0.582,
+  "in_zones": 0.014,
+  "stateless": 0.404,
+  "structures": {
+   "free port": 3,
+   "thalassocracy": 2
+  }
+ },
+ {
+  "key": "navigators",
+  "name": "Ocean Navigators",
+  "politics": "special",
+  "population": 5534810,
+  "regions": 279,
+  "in_states": 0.244,
+  "in_zones": 0.0,
+  "stateless": 0.756,
+  "structures": {
+   "island chiefdom": 3
+  }
+ },
+ {
+  "key": "coldsea",
+  "name": "Cold-Sea Raiders",
+  "politics": "special",
+  "population": 46998476,
+  "regions": 1082,
+  "in_states": 0.452,
+  "in_zones": 0.143,
+  "stateless": 0.404,
+  "structures": {
+   "sea chieftaincy": 6,
+   "high kingship": 2,
+   "trading post": 1,
+   "city-state": 1,
+   "sea kingdom": 1,
+   "feudal kingdom": 1
+  }
+ },
+ {
+  "key": "reef",
+  "name": "Reef-Builders",
+  "politics": "stateless",
+  "population": 83236,
+  "regions": 20,
+  "in_states": 0.0,
+  "in_zones": 0.0,
+  "stateless": 1.0,
+  "structures": {}
+ }
+]

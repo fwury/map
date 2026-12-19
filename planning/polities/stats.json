@@ -1,95 +1,95 @@
 {
- "polities": 168,
+ "polities": 176,
  "great_polities": 16,
- "mid_polities": 112,
- "small_polities": 40,
- "held_population_share": 0.658,
- "held_land_share": 0.408,
- "zones": 30,
- "zone_population_share": 0.102,
- "zone_land_share": 0.089,
- "stateless_population_share": 0.24,
- "stateless_land_share": 0.504,
- "vassals_and_tributaries": 23,
- "leagues": 0,
- "colonies": 18,
+ "mid_polities": 102,
+ "small_polities": 58,
+ "held_population_share": 0.585,
+ "held_land_share": 0.366,
+ "zones": 38,
+ "zone_population_share": 0.139,
+ "zone_land_share": 0.106,
+ "stateless_population_share": 0.275,
+ "stateless_land_share": 0.527,
+ "vassals_and_tributaries": 26,
+ "leagues": 2,
+ "colonies": 20,
  "fallen_empires": 8,
  "vertical_realms": 10,
  "largest": [
   [
-   "Polity 1 (empire, northeast Ēkudō)",
-   95668636,
-   3265451
+   "Polity 1 (maritime empire, northeast Ēkudō)",
+   97194159,
+   3148430
   ],
   [
-   "Polity 2 (empire, north Ēkudō)",
-   77380154,
-   4660589
+   "Polity 2 (empire, south Ēkudō)",
+   72205071,
+   3489529
   ],
   [
-   "Polity 3 (maritime empire, south Ēkudō)",
-   69295787,
-   4004458
+   "Polity 3 (empire, north Ēkudō)",
+   65806984,
+   3027117
   ],
   [
    "Polity 4 (empire, east Selidō)",
-   61550351,
-   2630860
+   52978439,
+   2014371
   ],
   [
    "Polity 5 (empire, southeast Ēkudō)",
-   53187634,
-   2778096
+   43154642,
+   1957106
   ],
   [
    "Polity 6 (great kingdom, west Bēsadō)",
-   51358946,
-   1984478
+   38489462,
+   1399098
   ],
   [
    "Polity 7 (maritime empire, northwest Ēkudō)",
-   49985958,
-   2746213
+   38215240,
+   1822408
   ],
   [
-   "Polity 8 (empire, southeast Ēkudō)",
-   37055714,
-   1778062
-  ],
-  [
-   "Polity 9 (Gulikhē hold, south Ēkudō)",
+   "Polity 8 (Gulikhē hold, south Ēkudō)",
    36991708,
    2018120
   ],
   [
-   "Polity 10 (great kingdom, northeast Ēkudō)",
-   36687204,
-   1723725
+   "Polity 9 (empire, southwest Ēkudō)",
+   34135566,
+   1369574
   ],
   [
-   "Polity 11 (empire, southwest Ēkudō)",
-   35742296,
-   1447026
+   "Polity 10 (great kingdom, west Bēsadō)",
+   30380175,
+   1642239
   ],
   [
-   "Polity 12 (great kingdom, west Bēsadō)",
-   31495568,
-   1787266
+   "Polity 11 (caravan empire, west Bēsadō)",
+   28613005,
+   2068934
   ],
   [
-   "Polity 13 (temple realm, southwest Ēkudō)",
-   29094004,
-   1131816
+   "Polity 12 (steppe empire, north Bēsadō)",
+   26400539,
+   4920487
   ],
   [
-   "Polity 14 (Berkapkhē hold, northwest Ēkudō)",
-   24645983,
-   836893
+   "Polity 13 (thalassocracy, large-island)",
+   26055934,
+   3202470
   ],
   [
-   "Polity 15 (federation of peoples, central Selidō)",
-   24209285,
-   1189879
+   "Polity 14 (Lamhankhē hold, northwest Ēkudō)",
+   25392248,
+   1459244
+  ],
+  [
+   "Polity 15 (Berkapkhē hold, northwest Ēkudō)",
+   24794255,
+   843588
   ]
  ],
  "structures": {
@@ -105,52 +105,225 @@
   "Nahkhē hold": 3,
   "Nukhkhē hold": 2,
   "Talkhē hold": 1,
-  "city-state": 5,
-  "colonial province": 4,
-  "colony": 6,
+  "caravan empire": 3,
+  "caravan kingdom": 3,
+  "city-state": 10,
+  "colonial province": 2,
+  "colony": 7,
   "corridor state": 1,
-  "dual kingdom": 8,
-  "elective kingdom": 8,
+  "court kingdom": 1,
+  "elective kingdom": 2,
   "empire": 7,
-  "federation of peoples": 8,
-  "feudal kingdom": 7,
-  "great kingdom": 5,
-  "kingdom": 33,
-  "march": 5,
+  "federation of peoples": 1,
+  "feudal kingdom": 2,
+  "free port": 3,
+  "great kingdom": 4,
+  "high kingship": 12,
+  "house chiefdom": 2,
+  "island chiefdom": 3,
+  "kingdom": 10,
+  "league of city-states": 2,
+  "march": 4,
   "maritime empire": 3,
-  "marsh realm": 1,
-  "paramount chiefdom": 2,
-  "pastoral confederation": 4,
-  "principality": 15,
+  "maritime republic": 4,
+  "monastic realm": 2,
+  "oasis city": 2,
+  "oasis state": 1,
+  "oracle kingdom": 6,
+  "paramount chiefdom": 1,
+  "pastoral confederation": 3,
+  "principality": 7,
   "rump empire": 1,
-  "sea kingdom": 4,
-  "temple realm": 8,
-  "trading post": 8
+  "sacred kingdom": 9,
+  "sea chieftaincy": 6,
+  "sea kingdom": 2,
+  "steppe empire": 1,
+  "temple realm": 2,
+  "temple-city": 8,
+  "tent confederation": 1,
+  "thalassocracy": 2,
+  "trading post": 11
  },
  "governments": {
-  "aristocracy": 15,
-  "charter company": 9,
-  "chief and council": 1,
-  "citizens' democracy": 2,
-  "communal commune": 1,
+  "academy state": 4,
+  "aristocracy": 9,
+  "charter company": 12,
+  "chief and council": 3,
+  "citizens' democracy": 1,
   "communal federation": 2,
-  "council of elders": 16,
+  "council of elders": 17,
   "diarchy": 1,
-  "elective monarchy": 11,
+  "elective monarchy": 5,
   "governor of the home state": 8,
   "guild state": 2,
-  "hereditary monarchy": 30,
-  "khan and kurultai": 2,
-  "magocracy": 7,
-  "memory council": 9,
-  "merchant republic": 6,
-  "military state": 5,
-  "oligarchy of great houses": 7,
-  "pact of founding houses": 2,
-  "rotating crown": 6,
+  "hereditary monarchy": 31,
+  "khan and kurultai": 3,
+  "magocracy": 5,
+  "memory council": 4,
+  "merchant republic": 11,
+  "military state": 6,
+  "oligarchy of great houses": 9,
+  "pact of founding houses": 4,
+  "paramount chief": 4,
+  "regency for a child ruler": 1,
+  "rotating crown": 4,
   "rule by judges": 1,
-  "sacred monarchy": 12,
-  "temple state": 4,
-  "theocracy": 9
+  "rule by lot": 1,
+  "rule by the dead": 2,
+  "sacred monarchy": 9,
+  "temple state": 9,
+  "theocracy": 8
+ },
+ "cultures": {
+  "Canal Cities": [
+   22235748,
+   0.458,
+   0.374,
+   0.168
+  ],
+  "Temple-Kingdoms": [
+   18709699,
+   0.899,
+   0.057,
+   0.044
+  ],
+  "Clan Kingdoms": [
+   781395090,
+   0.707,
+   0.165,
+   0.128
+  ],
+  "Courtly Rice States": [
+   77470858,
+   0.815,
+   0.012,
+   0.173
+  ],
+  "Olive Republics": [
+   193035423,
+   0.631,
+   0.237,
+   0.131
+  ],
+  "Terrace Patchwork": [
+   25438749,
+   0.116,
+   0.407,
+   0.477
+  ],
+  "Plateau Monasteries": [
+   10726746,
+   0.298,
+   0.0,
+   0.702
+  ],
+  "Ash-Soil Farmers": [
+   32420115,
+   0.313,
+   0.068,
+   0.619
+  ],
+  "Horse Confederations": [
+   49237980,
+   0.352,
+   0.107,
+   0.542
+  ],
+  "Cattle Age-Sets": [
+   30645553,
+   0.211,
+   0.098,
+   0.691
+  ],
+  "Bronze Kingdoms": [
+   451383241,
+   0.604,
+   0.116,
+   0.28
+  ],
+  "Caravan Empires": [
+   179501496,
+   0.548,
+   0.093,
+   0.359
+  ],
+  "Tent-and-Oasis Peoples": [
+   69379905,
+   0.339,
+   0.037,
+   0.624
+  ],
+  "Dryland Foragers": [
+   879960,
+   0.021,
+   0.024,
+   0.955
+  ],
+  "Canopy Peoples": [
+   19491111,
+   0.624,
+   0.1,
+   0.276
+  ],
+  "River-Forest Horticulturalists": [
+   67115331,
+   0.143,
+   0.14,
+   0.717
+  ],
+  "Oracle Towns": [
+   284357270,
+   0.571,
+   0.14,
+   0.289
+  ],
+  "Reed-Marsh Folk": [
+   11089967,
+   0.506,
+   0.272,
+   0.223
+  ],
+  "Taiga Herder-Hunters": [
+   22088281,
+   0.195,
+   0.115,
+   0.691
+  ],
+  "Ice-Coast Hunters": [
+   7827799,
+   0.042,
+   0.01,
+   0.948
+  ],
+  "Salmon Coast": [
+   32977841,
+   0.39,
+   0.209,
+   0.401
+  ],
+  "Archipelago Traders": [
+   59957781,
+   0.582,
+   0.014,
+   0.404
+  ],
+  "Ocean Navigators": [
+   5534810,
+   0.244,
+   0.0,
+   0.756
+  ],
+  "Cold-Sea Raiders": [
+   46998476,
+   0.452,
+   0.143,
+   0.404
+  ],
+  "Reef-Builders": [
+   83236,
+   0.0,
+   0.0,
+   1.0
+  ]
  }
 }

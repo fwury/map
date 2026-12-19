@@ -247,7 +247,7 @@ async function main() {
   };
 
   // ---- polities at a point (Stage 14: polity, realm below or above, fallen empires) ----
-  let polTab: { polities: string[]; realms: string[]; empires: string[]; zones?: string[]; regions: [number, number, number[], number?][] } | null = null;
+  let polTab: { polities: string[]; realms: string[]; empires: string[]; zones?: string[]; cultures?: string[]; regions: [number, number, number[], number?, number?][] } | null = null;
   const politiesAt = async (lat: number, lon: number): Promise<[string, string][]> => {
     const pm = manifest.polities;
     if (!pm || !grids[pm.grid]) return [];
@@ -256,13 +256,14 @@ async function main() {
     if (!polTab) polTab = await (await fetch(DATA + pm.url)).json();
     const ent = polTab!.regions[r];
     if (!ent) return [];
-    const [p, rl, em, zn] = ent;
+    const [p, rl, em, zn, cn] = ent;
     const z = zn ?? -1;
     const rows: [string, string][] = [["Polity", p >= 0 ? polTab!.polities[p]
       : z >= 0 ? "none: a patchwork of small polities" : "none: stateless land"]];
     if (p < 0 && z >= 0 && polTab!.zones) rows.push(["Zone", polTab!.zones[z]]);
     if (rl >= 0) rows.push(["Realm below or above", polTab!.realms[rl]]);
     if (em.length) rows.push(["Fallen empires", em.map((k) => polTab!.empires[k]).join("; ")]);
+    if (cn !== undefined && cn >= 0 && polTab!.cultures) rows.push(["Human culture type", polTab!.cultures[cn]]);
     return rows;
   };
 
