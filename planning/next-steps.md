@@ -5,12 +5,18 @@ A plan for the six phases that come after the physical world, in the order you s
 1. Redistribute settlements
 2. Distribute species (no subspecies yet)
 3. Distribute languages (indigenous layer)
+3b. Sketch the major religions
 4. Distribute polities (present day, plus fallen empires)
 5. Redistribute species and languages under the polities
 6. Long-distance routes (trade routes, imperial roads, sea lanes)
 
-After these come the ethnolinguistic split of each species, religions, and the
-open-ended brainstorming you mentioned (perhaps in Claude chat).
+After these come the ethnolinguistic split of each species, the full religions step,
+and the open-ended brainstorming you mentioned (perhaps in Claude chat).
+
+**Decided since the first draft** (see `roadmap-decisions.md`): families no older than
+about 9,000 years; languages before polities; the religion sketch after languages and
+before polities; villages shown only up close; polities by simulation with pins; dragons
+and ensouled vessels removed; only "Today" layers on the map.
 
 Nothing here is built. Decisions already made are in `roadmap-decisions.md`; the agreed
 species plan is in `species-distribution-plan.md`. Where this plan disagrees with an
@@ -108,10 +114,10 @@ choose. For example:
 
 Each phase reads it, so a re-run never undoes a choice you made by hand.
 
-### 0.6 Two snapshots, kept side by side
+### 0.6 Indigenous layers are working data
 Phases 2 and 3 produce the **indigenous** layers; Phase 5 produces the **present** ones.
-Both stay in the data and on the map as a toggle ("Indigenous / Today"). This shows what
-conquest did, and it's what later work (ethnolinguistic groups, religions) needs.
+Only the present ("Today") layers are shown on the map. The indigenous ones stay in the
+pipeline's data, since Phase 5 and the ethnolinguistic work build on them.
 
 ---
 
@@ -522,7 +528,7 @@ religions** before Phase 4, kept outside the full religions step that comes late
   power) and a rough spread;
 - the many local faiths as a background, unnamed.
 
-See question 4.
+Decided: this is Phase 3b, after languages and before polities.
 
 ---
 
@@ -576,8 +582,8 @@ and Earth's pattern.
   plus local peoples drawn in.
 
 ### Outputs
-- **Present-day layers** for peoples and languages, shown next to the indigenous ones
-  with the "Indigenous / Today" toggle.
+- **Present-day layers** for peoples and languages: these replace the Phase 2–3 layers
+  on the map.
 - **Final city sizes and make-up.**
 - **Article updates:** the Distribution sections; language articles get "Present
   distribution" and "Relic pockets".
@@ -665,7 +671,7 @@ and Earth's pattern.
 | 1. Settlements | medium | a new stage after 9; mostly the gap filling and the new tiers |
 | 2. Species | large | the agreed plan, plus about 40 article rewrites and renames |
 | 3. Languages | large | the expansion simulation and the family tree; articles for 40–50 families |
-| (religion sketch) | small | only if you want it before polities |
+| 3b. Religion sketch | small | major traditions, homelands and holy places; after languages, before polities |
 | 4. Polities | very large | the history simulation, borders, fallen empires, 70–130 articles |
 | 5. Redistribution | medium | runs on the outputs of 2–4 |
 | 6. Routes | large | path-finding and network building; deep-zoom drawing |
@@ -678,21 +684,12 @@ and Earth's pattern.
 
 ---
 
-## 9. Open questions
+## 9. Answers
 
-Each has my recommendation, so "go with your recommendations" works.
-
-1. **Era table:** shall I draft the history skeleton (0.4) at the start of Phase 3, with
-   today's families no older than about 9,000 years and the earlier past surviving as
-   isolates, ruins and myths? *I'd say yes.*
-2. **Village tier:** 8,000–15,000 mapped villages and way-stations, shown only at deep
-   zoom, without articles? *I'd say yes.*
-3. **Polity method:** a history simulation with your pins as overrides (recommended), or
-   hand-designed great powers with the rest generated around them?
-4. **Religion sketch:** a light sketch of 5–10 major traditions before Phase 4, so
-   theocracies and holy sites have something to refer to? *I'd say yes.*
-5. **Dragons and the ensouled vessels:** the agreed species plan removes their articles.
-   Keep that, or keep them as special beings outside the species counts?
-   *I'd keep them as special beings.*
-6. **Map toggle:** keep both "Indigenous" and "Today" views of peoples and languages on
-   the map? *I'd say yes.*
+1. **Era table:** yes, drafted at the start of Phase 3; today's families no older than
+   about 9,000 years.
+2. **Village tier:** yes, shown only up close.
+3. **Polity method:** a history simulation with pins as overrides; hand edits expected.
+4. **Religion sketch:** yes, after peoples and languages, before polities (Phase 3b).
+5. **Dragons and ensouled vessels:** removed.
+6. **Map toggle:** no; only "Today" is shown.

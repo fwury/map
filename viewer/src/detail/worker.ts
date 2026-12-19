@@ -13,7 +13,7 @@
 
 import { initRivers, rasterRivers } from "./rivers";
 import { initVolcanoes, volcanoesIn, volcanoHeight, lastExcess, lastW, lastGround, lastProf, volcanoSurface, volcanoPlume, type VolcSurface } from "./volcano";
-import { initVeg, vegPixel, seaColour, coralTower, lilies, iceBlades, tidalFlat, heapedSea, stormCloud, remnantReef, seaStacks, broughtSea, type VegIn, type Storm } from "./veg";
+import { initVeg, vegPixel, seaColour, coralTower, lilies, iceBlades, tidalFlat, heapedSea, remnantReef, seaStacks, broughtSea, type VegIn } from "./veg";
 import { initCrown, crownIn, crownHeight, crownSurface } from "./crown";
 
 const TILE = 256;
@@ -21,7 +21,6 @@ let baseUrl = "";
 let template = "";
 let maxZ = 4;
 let radiusM = 7_645_000;
-let storm: Storm | null = null;      // Stage 8 Standing Storm
 
 // ----------------------------------------------------- glacial lake districts
 type LakeMap = { w: number; h: number; d: Uint8Array; d2: Uint8Array; d3: Uint8Array };
@@ -812,10 +811,6 @@ async function renderImage(level: number, x: number, y: number): Promise<{ img: 
         const a = volcanoPlume(vl, wx, wy, wz, pxM);
         if (a > 0) for (let c = 0; c < 3; c++) col[c] += ([206, 204, 200][c] - col[c]) * a;
       }
-      if (storm) {
-        const a = stormCloud(storm, wx, wy, wz, radiusM, pxM);
-        if (a > 0) for (let c = 0; c < 3; c++) col[c] += ([244, 245, 247][c] - col[c]) * a;
-      }
       void e;
       const o = (j * TILE + i) * 4;
       img[o] = col[0]; img[o + 1] = col[1]; img[o + 2] = col[2]; img[o + 3] = 255;
@@ -848,16 +843,6 @@ self.onmessage = async (ev: MessageEvent) => {
     if (m.lakes) loadLakes(m.baseUrl + m.lakes);
     if (m.water) { waterSpec = m.water; waterHave = new Set(m.water.tiles); }
     if (m.veg) { vegSpec = m.veg; vegHave = new Set(m.veg.tiles); }
-    const ps = m.veg?.powers?.storm;
-    if (ps) {
-      const la = ps.lat * Math.PI / 180, lo = ps.lon * Math.PI / 180;
-      storm = {
-        cx: [Math.cos(la) * Math.cos(lo), Math.cos(la) * Math.sin(lo), Math.sin(la)],
-        e: [-Math.sin(lo), Math.cos(lo), 0],
-        n: [-Math.sin(la) * Math.cos(lo), -Math.sin(la) * Math.sin(lo), Math.cos(la)],
-        r: ps.r_km, eye: ps.eye_km, sgn: ps.south ? -1 : 1,
-      };
-    }
     initVeg(perlin);
     initVolcanoes(m.veg?.powers?.volcanoes, radiusM, perlin);
     initCrown(m.veg?.powers?.crown, radiusM, perlin);

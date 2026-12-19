@@ -41,3 +41,19 @@ polities). Nothing here is built yet; this records what was decided.
 - Include major fallen empires across the long history.
 - A few colonies of the larger imperial states: some city-sized (like Hong Kong or
   Qingdao), some larger; not a peak colonial era, since most empires expand over land.
+
+## Answers to the next-steps brainstorm (`next-steps.md`)
+- **Order:** settlements → species → languages → **religions sketch** → polities →
+  redistribution of species and languages → routes. Languages come before polities.
+- **Language age:** the families on today's map come from roughly the last 9,000
+  years; the earlier past survives as isolates, ruins and myths. The era table is drafted
+  at the start of the languages phase.
+- **Villages and way-stations:** about 8,000–15,000 mapped, shown only up close, no
+  articles.
+- **Polities:** a history simulation with pins as overrides; expect hand edits after.
+- **Religions:** a light sketch of the major traditions after peoples and languages,
+  before polities.
+- **Dragons and ensouled vessels:** removed.
+- **Map views:** only the present ("Today") layers are shown; the indigenous layers are
+  working data, not a map view.
+- **Standing Storm:** its cloud visual is removed (the place, its rain and its label stay).

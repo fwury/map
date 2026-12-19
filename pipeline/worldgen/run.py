@@ -833,8 +833,7 @@ def export(out, planet):
         if veg is not None:      # the Brought Sea: saltier, greener water
             relief[lake_e & (veg["special"] == 56)] = (58, 132, 140)
     powers = json.loads((ST / "s08" / "powers.json").read_text()) if (ST / "s08" / "powers.json").exists() else {}
-    if "storm" in powers:
-        tiles.draw_storm(relief, powers["storm"], planet.radius_km)
+    # (the Standing Storm's clouds are no longer drawn: the place keeps its rain and label)
     if hyd:
         river_overlay = make_river_overlay(planet.radius_km * 1000, ST)
     tiles.write_pyramid(relief, out / "tiles" / "relief", MAX_Z, fmt="jpg", overlay=river_overlay)
