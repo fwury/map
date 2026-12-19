@@ -20,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages, s13_religions, s14_polities
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages, s13_religions, s14_polities, s15_migration
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -63,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (14, "Polities")
+STAGE = (15, "Migration")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -846,7 +846,9 @@ def export_peoples(out, width, ST, land):
     layers, insp, extra = [], {}, {}
     if not (S11 / "shares.npy").exists():
         return layers, insp, extra
-    sh = np.load(S11 / "shares.npy")                        # (1 + K, regions): humans first
+    S15 = ST / "s15"                                        # Stage 15 adjusts the shares for migration
+    SH = S15 if (S15 / "shares.npy").exists() else S11
+    sh = np.load(SH / "shares.npy")                         # (1 + K, regions): humans first
     anc = np.load(S11 / "ancestry.npy")
     peo = json.loads((S11 / "peoples.json").read_text())
     names = [p["name"] for p in peo]
@@ -959,7 +961,7 @@ def export_peoples(out, width, ST, land):
     np.where(has[::f, ::f], reg[::f, ::f], 65535).astype("<u2").tofile(out / "inspect" / "region.u16")
     insp["region"] = {"url": "inspect/region.u16", "type": "uint16", "width": iw, "height": iw // 2,
                       "nodata": 65535}
-    shutil.copy(S11 / "regions_top.json", out / "peoples.json")
+    shutil.copy(SH / "regions_top.json", out / "peoples.json")
     extra["peoples"] = {"url": "peoples.json", "grid": "region"}
     return layers, insp, extra
 
@@ -994,9 +996,11 @@ def export_languages(out, width, ST):
     if not (S12 / "families.json").exists():
         return layers, extra
     from scipy.spatial import cKDTree
-    fams = json.loads((S12 / "families.json").read_text())
-    dom = np.load(S12 / "dominant.npy")
-    brn = np.load(S12 / "dominant_branch.npy")
+    S15 = ST / "s15"                                        # Stage 15 adjusts the tables for migration
+    LG = S15 if (S15 / "families.json").exists() else S12
+    fams = json.loads((LG / "families.json").read_text())
+    dom = np.load(LG / "dominant.npy")
+    brn = np.load(LG / "dominant_branch.npy")
     regs = json.loads((ST / "s10" / "regions.json").read_text())
     reg = sphere.cube_to_equirect_nearest(np.load(ST / "s10" / "regions.npy"), width)
     d = np.where(reg >= 0, dom[np.maximum(reg, 0)], -1)
@@ -1046,7 +1050,7 @@ def export_languages(out, width, ST):
                    "legend": [["one family over a wide area (spread zone)", "#f0eee2"], ["a few", "#bed7a0"],
                               ["several", "#f0be50"], ["many families packed together", "#d25046"],
                               ["residual zone (8+ per 100,000 km²)", "#6e1e64"]]})
-    shutil.copy(S12 / "region_langs.json", out / "languages.json")
+    shutil.copy(LG / "region_langs.json", out / "languages.json")
     extra["languages"] = {"url": "languages.json", "grid": "region"}
     return layers, extra
 
@@ -1475,7 +1479,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13", "s14") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13", "s14", "s15") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -1556,6 +1560,7 @@ STAGE_MODULES = [
     ("language families", s12_languages),
     ("religions", s13_religions),
     ("polities", s14_polities),
+    ("migration", s15_migration),
 ]
 
 
@@ -1563,7 +1568,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12,13,14",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path
