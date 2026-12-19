@@ -315,6 +315,13 @@ The academies' main coining patterns:
 | root + *tër* | place for | *dostër* (observatory, "star-place") |
 | root + *jits* | written record | *dōjits* (map) |
 
+The academies' standard units of thaumaturgy are learned compounds of the same kind, named after the reference measurement:
+
+- *hirhap* ("warm-water", from *hir*, warm, and *hap*, water): the mana that warms a standard cup of water from melting ice to blood warmth.
+- *chirsokh* ("healing-cut", from *chirs*, healing, and *okh*, cut): the organisation restored in closing a standard cut.
+
+As learned words they skip the old sound changes, so *hirhap* keeps its *h* and *chirsokh* its *s* between vowels.
+
 *-tër* is not a word on its own: it is the reduced second half of old compounds with \**ter* (place), which the academies took as a suffix.
 
 ### Homophones and scholarly errors
@@ -510,7 +517,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *pas* | white | \**pas* | *Pazër* |
 | *jer* | red | \**ger* | *Jergër* |
 | *yak* | cold | \**yak* | *yakër* (glacier) |
-| *hir* | hot | \**xir* | |
+| *hir* | hot, warm | \**xir* | *hirhap* (the academies' unit of mana) |
 | *jiw* | narrow | \**giw* | *Jiw Tsikh* |
 | *kan* | one | \**kan* | |
 | *yap* | four | \**yap* | |
@@ -543,7 +550,8 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *mil* | learn | \**mil* | |
 | *lom* | sleep, dream | \**lom* | *lomk* (sleeper; *Lomk*, the ocean); *Lomhol* (dream-kin) |
 | *yun* | teach | \**yun* | |
-| *cher* | heal | \**ker* | *chirs* (healing); *Chirsërits* |
+| *cher* | heal | \**ker* | *chirs* (healing); *Chirsërits*; *chirsokh* (the academies' unit of pattern size) |
+| *okh* | cut; a cut, a wound | \**oq* | *chirsokh* |
 | *sangk* | work | \**sank* | |
 | *dehu* | wash away, sweep away (of water) | \**tʼexu* | *Ritsidëhu* (the Gnosiclysm) |
 
