@@ -64,9 +64,17 @@ polities). Nothing here is built yet; this records what was decided.
   peoples who live hidden among others (Tsutkhē, Oruinkhē, Hartsapkhē, Wimkhē, Lomep,
   Aruseli) speak their hosts' languages; Khēhol peoples keep their own only in their core.
   The era table is `planning/era-table.md`.
-- **Religions (Phase 3b, Stage 13):** a distribution, not doctrine. Much more varied than Earth, with no dominant faith: 80 smaller spreading traditions (largest under 3 %), many about powers in varied roles and more not about powers. About 1,200 local
+- **Religions (Phase 3b, Stage 13):** a distribution, not doctrine. Much more varied than Earth, with no dominant faith: 80 smaller spreading traditions (the caravan faith is largest at 6.5 %, with 6 denominations; the rest under 3 %), many about powers in varied roles and more not about powers. About 1,200 local
   traditions of 15 types and the own ways of other peoples. Named traditions spread
   from homelands at real places (bright springs, godfalls, Mirage Country, the Emptied
   Land, the farming hearths). Faith follows language loosely: cheaper within the homeland's
   family, much cheaper for trade and sea faiths. Brainstorm: `planning/religions-brainstorm.md`;
   brief: `planning/religions/`.
+- **Polities (Phase 4, Stage 14):** third version, a middle point; no pins yet.
+  - 146 states hold 65 % of people and 40 % of inhabited land.
+  - 30 patchwork zones of many small polities are written up as one entry each.
+  - The rest is stateless land, described by its peoples.
+  - Every state has a special feature (93 distinct among 146; more to come).
+  - Governance systems will come from `planning/governance-brainstorm.md`, fitted to each state's land, peoples, powers and faiths, not drawn at random.
+  - There are 8 fallen empires, and the underground and canopy peoples have their own realms on a separate layer.
+  - Data and brief: `planning/polities/`.

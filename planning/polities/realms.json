@@ -1,0 +1,176 @@
+[
+ {
+  "code": 1,
+  "people": "Hanëinkhē",
+  "layer": "below",
+  "kind": "cavern kingdom",
+  "government": "council of elders",
+  "population": 4661263,
+  "area_km2": 291578,
+  "seat": {
+   "lat": 0.22,
+   "lon": -99.89
+  },
+  "where": "west Bēsadō",
+  "beneath_or_above": [
+   "Polity 112 (colonial province, west Bēsadō)"
+  ],
+  "label": "Realm 1 (Hanëinkhē cavern kingdom, west Bēsadō)"
+ },
+ {
+  "code": 2,
+  "people": "Hanëinkhē",
+  "layer": "below",
+  "kind": "cavern kingdom",
+  "government": "council of elders",
+  "population": 2058773,
+  "area_km2": 159059,
+  "seat": {
+   "lat": -5.04,
+   "lon": -105.6
+  },
+  "where": "southwest Bēsadō",
+  "beneath_or_above": [],
+  "label": "Realm 2 (Hanëinkhē cavern kingdom, southwest Bēsadō)"
+ },
+ {
+  "code": 3,
+  "people": "Hanëinkhē",
+  "layer": "below",
+  "kind": "cavern kingdom",
+  "government": "hereditary monarchy",
+  "population": 2010417,
+  "area_km2": 116063,
+  "seat": {
+   "lat": 2.77,
+   "lon": -104.46
+  },
+  "where": "west Bēsadō",
+  "beneath_or_above": [
+   "Polity 25 (kingdom, west Bēsadō)"
+  ],
+  "label": "Realm 3 (Hanëinkhē cavern kingdom, west Bēsadō)"
+ },
+ {
+  "code": 4,
+  "people": "Hanëinkhē",
+  "layer": "below",
+  "kind": "cavern kingdom",
+  "government": "oracle court",
+  "population": 524049,
+  "area_km2": 105728,
+  "seat": {
+   "lat": -5.4,
+   "lon": -100.5
+  },
+  "where": "southwest Bēsadō",
+  "beneath_or_above": [],
+  "label": "Realm 4 (Hanëinkhē cavern kingdom, southwest Bēsadō)"
+ },
+ {
+  "code": 5,
+  "people": "Hanëinkhē",
+  "layer": "below",
+  "kind": "cavern kingdom",
+  "government": "council of elders",
+  "population": 2230891,
+  "area_km2": 152831,
+  "seat": {
+   "lat": 4.29,
+   "lon": -99.62
+  },
+  "where": "west Bēsadō",
+  "beneath_or_above": [
+   "Polity 25 (kingdom, west Bēsadō)"
+  ],
+  "label": "Realm 5 (Hanëinkhē cavern kingdom, west Bēsadō)"
+ },
+ {
+  "code": 6,
+  "people": "Hanëinkhē",
+  "layer": "below",
+  "kind": "cavern kingdom",
+  "government": "oracle court",
+  "population": 3462244,
+  "area_km2": 174497,
+  "seat": {
+   "lat": -1.05,
+   "lon": -106.48
+  },
+  "where": "west Bēsadō",
+  "beneath_or_above": [
+   "Polity 131 (principality, west Bēsadō)",
+   "Polity 6 (great kingdom, west Bēsadō)"
+  ],
+  "label": "Realm 6 (Hanëinkhē cavern kingdom, west Bēsadō)"
+ },
+ {
+  "code": 7,
+  "people": "Yappakhkhē",
+  "layer": "above",
+  "kind": "canopy realm",
+  "government": "elder of the high branches",
+  "population": 2957277,
+  "area_km2": 672341,
+  "seat": {
+   "lat": -20.09,
+   "lon": -60.42
+  },
+  "where": "southeast Bēsadō",
+  "beneath_or_above": [],
+  "label": "Realm 7 (Yappakhkhē canopy realm, southeast Bēsadō)"
+ },
+ {
+  "code": 8,
+  "people": "Yappakhkhē",
+  "layer": "above",
+  "kind": "canopy realm",
+  "government": "troop council",
+  "population": 975024,
+  "area_km2": 314293,
+  "seat": {
+   "lat": -26.17,
+   "lon": -53.83
+  },
+  "where": "southeast Bēsadō",
+  "beneath_or_above": [],
+  "label": "Realm 8 (Yappakhkhē canopy realm, southeast Bēsadō)"
+ },
+ {
+  "code": 9,
+  "people": "Gawipakh",
+  "layer": "below",
+  "kind": "cave hold",
+  "government": "council of elders",
+  "population": 889345,
+  "area_km2": 150255,
+  "seat": {
+   "lat": -1.59,
+   "lon": -102.7
+  },
+  "where": "west Bēsadō",
+  "beneath_or_above": [
+   "Polity 112 (colonial province, west Bēsadō)"
+  ],
+  "label": "Realm 9 (Gawipakh cave hold, west Bēsadō)"
+ },
+ {
+  "code": 10,
+  "people": "Dōhak",
+  "layer": "below",
+  "kind": "mound colony",
+  "government": "colony consensus by scent",
+  "population": 1862728,
+  "area_km2": 1671793,
+  "seat": {
+   "lat": -11.16,
+   "lon": 120.98
+  },
+  "where": "southeast Ēkudō",
+  "beneath_or_above": [
+   "Polity 20 (Hittup hold, southeast Ēkudō)",
+   "Polity 8 (empire, southeast Ēkudō)"
+  ],
+  "label": "Realm 10 (Dōhak mound colony, southeast Ēkudō)"
+ }
+]
