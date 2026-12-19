@@ -41,6 +41,7 @@ from scipy.spatial import cKDTree
 
 from .. import sphere
 from .. import cultures as CU
+from .. import species_politics as SPP
 from ..planet import BUILD, load_planet
 from .s11_peoples import STEPPE, FSTEPPE, SAVANNA, COLDD, HOTD, XERIC, TUNDRA, TAIGA, POLARD, FOREST, up
 from .s12_languages import HOST
@@ -65,7 +66,7 @@ ZONE_UNIT = {"free cities": 0.6e6, "petty kingdoms": 1.2e6, "hill lordships": 0.
              "herding clans": 0.3e6, "scattered holds": 0.3e6, "temple lands": 0.5e6, "rival temple-cities": 0.5e6,
              "clan lordships": 0.5e6, "sea chieftaincies": 0.3e6}
 # culture types (worldgen/cultures.py): how hard each is for an ordinary kingdom to absorb
-CULT_COST = {"canal": 2.5, "terrace": 2.5, "olive": 1.7, "clan": 1.4, "plateau": 2.2, "horse": 1.6, "caravan": 1.2,
+CULT_COST = {"canal": 2.5, "terrace": 2.5, "olive": 1.2, "clan": 1.0, "plateau": 2.2, "horse": 1.6, "caravan": 1.2,
              "oasis": 1.6, "salmon": 1.6, "archipelago": 1.8, "navigators": 2.5, "coldsea": 1.4,
              "cattle": 3.0, "dryforage": 4.0, "canopy": 3.5, "riverforest": 3.0, "reed": 3.5, "taiga": 3.0,
              "icecoast": 4.0, "reef": 4.0}
@@ -74,17 +75,17 @@ NO_SEAT = {"canal", "terrace", "plateau", "archipelago", "navigators", "cattle",
            "riverforest", "reed", "taiga", "icecoast", "reef"}
 # kinds of polity the cultures call for: (kind, number, separation km, strength, reach)
 CULT_SEATS = {
-    "canal": ("citystate", 8, 120, 0.5, 9.0),          # rival temple-cities, never unified
-    "olive": ("citystate", 12, 300, 0.5, 12.0),        # merchant republics (some form leagues)
-    "oasis": ("citystate", 6, 300, 0.5, 8.0),          # oasis towns
-    "coldsea": ("chiefdom", 6, 400, 0.5, 25.0),        # sea chieftaincies (some form leagues)
-    "navigators": ("chiefdom", 4, 800, 0.5, 25.0),     # island chiefdoms
-    "salmon": ("chiefdom", 3, 500, 0.5, 15.0),         # house chiefdoms of the plank towns
+    "canal": ("citystate", 5, 120, 0.5, 9.0),          # rival temple-cities, never unified
+    "olive": ("citystate", 6, 300, 0.5, 12.0),         # merchant republics (some form leagues)
+    "oasis": ("citystate", 4, 300, 0.5, 8.0),          # oasis towns
+    "coldsea": ("chiefdom", 4, 400, 0.5, 25.0),        # sea chieftaincies (some form leagues)
+    "navigators": ("chiefdom", 3, 800, 0.5, 25.0),     # island chiefdoms
+    "salmon": ("chiefdom", 2, 500, 0.5, 15.0),         # house chiefdoms of the plank towns
     "caravan": ("caravan", 3, 1500, 0.8, 120.0),       # caravan kingdoms and empires
-    "plateau": ("monastic", 3, 1000, 0.8, 140.0),      # monastic realms of the high plateaus
+    "plateau": ("monastic", 2, 1000, 0.8, 140.0),      # monastic realms of the high plateaus
     "archipelago": ("thalassocracy", 2, 1500, 1.0, 140.0),
 }
-N_FREE_PORTS = 3
+N_FREE_PORTS = 2
 ZONE_FEATURES = [
     ("an annual peace-fair where all its lords meet, trade and settle feuds", "any"),
     ("a common law court that every member obeys and no single ruler controls", "any"),
@@ -323,6 +324,19 @@ def run(n: int = 2048) -> dict:
     cmul = np.array([CULT_COST.get(k, 1.0) for k in ckey])
     no_seat = np.isin(ckey, list(NO_SEAT))
     isl_r = ~np.isin(lm, c_lm0)
+    # non-human peoples: subgroups and their politics (from the species articles)
+    tokm_ = lambda d_: 2 * R_km * np.arcsin(np.clip(d_ / 2, 0, 1))
+    d_coast_ = tokm_(cKDTree(xyz[coast]).query(xyz)[0])
+    d_volc_ = (tokm_(cKDTree(sphere.latlon_to_xyz(np.array([v["lat"] for v in vjs]), np.array([v["lon"] for v in vjs])).reshape(-1, 3)).query(xyz)[0])
+               if vjs else np.full(NR, np.inf))
+    lk_ = [x for x in json.loads((ST / "s06" / "lakes.json").read_text()) if x["area_km2"] > 300]
+    lake_near_ = (tokm_(cKDTree(sphere.latlon_to_xyz(np.array([x["lat"] for x in lk_]), np.array([x["lon"] for x in lk_])).reshape(-1, 3)).query(xyz)[0]) < 150) if lk_ else np.zeros(NR, bool)
+    city_any = np.zeros(NR, bool)
+    for s_ in setl:
+        city_any[s_["region"]] = True
+    SF = SPP.Feat(b=b, live=live, coast=coast, dcoast=d_coast_, relief=emax - e, island=isl_r, lm_area=lm_area[lm],
+                  mana=col("mana"), city=city_any, p=p, t=t, e=e, lat=lat, dens=dens, dvolc=d_volc_, lake_near=lake_near_)
+    SGI = {k: SPP.assign(SF, k) for k in SPP.SUBGROUPS}
     trads = json.loads((ST / "s13" / "traditions.json").read_text())
     rdom = np.load(ST / "s13" / "dominant.npy")
     gshare = np.load(ST / "s13" / "great_share.npy").astype(np.float32)
@@ -413,23 +427,35 @@ def run(n: int = 2048) -> dict:
                 great_h = want_k == "horse" and got == 0
                 add(r, "great" if great_h else "mid", "confederation", steppe_empire=great_h)
                 got += 1
-    # holds of the larger non-human peoples (surface peoples only)
+    # the non-human peoples: only subgroups whose articles describe states form them, and
+    # only where enough of them live in their own heartland
     for i, k in enumerate(keys):
-        if i == 0 or k in HOST or k in VERTICAL:
+        if k not in SPP.SUBGROUPS:
             continue
-        core = ((sh[i] >= 0.3) & livable)
-        tot = popk[i][core].sum()
-        if tot < 4e6:
-            continue
-        nh = int(np.clip(round(tot / 20e6), 1, 4))
-        sc_ = np.where(core, popk[i], 0)
-        got = 0
-        for r in np.argsort(-sc_):
-            if got >= nh or sc_[r] <= 0:
-                break
-            if far(r, 500):
-                add(r, "mid", "hold", people=k)
-                got += 1
+        heart = (sh[i] >= 0.3) & livable
+        for sgk, (sgname, form, sname, gov, _) in enumerate(SPP.SUBGROUPS[k]):
+            if form not in SPP.FORM_STATE:
+                continue
+            core = heart & (SGI[k] == sgk)
+            P_ = popk[i][core].sum()
+            if P_ < SPP.STATE_MIN:
+                continue
+            _, _, per_m, mx = SPP.FORM_GROW[form]
+            nh = int(np.clip(round(P_ * per_m), 1, mx)) if per_m else 1
+            sep_h = {"kingdoms": 500, "principalities": 250, "cities": 150}.get(form, 800)
+            if form == "cities":
+                cand_h = [s_["region"] for s_ in sorted(setl, key=lambda s_: -s_["pop"]) if core[s_["region"]]]
+                cand_h += [int(r) for r in np.argsort(-np.where(core, popk[i], 0))[:200] if core[r]]
+            else:
+                cand_h = [int(r) for r in np.argsort(-np.where(core, popk[i], 0))[:3000] if core[r]]
+            mine = []
+            for r in cand_h:
+                if len(mine) >= nh:
+                    break
+                if all(km(r, q) > sep_h for q in mine) and far(r, 120):
+                    add(r, "mid" if form in ("empire", "kingdoms", "confederacy") else "small", "hold",
+                        people=k, sub=sgk, form=form, sname=sname, gov=gov, subgroup=sgname)
+                    mine.append(r)
     # special places
     for nm in ("Emptied Land",):
         for x in feats:
@@ -513,6 +539,8 @@ def run(n: int = 2048) -> dict:
             st, rc = 0.8, 70.0 * float(np.exp(rng.normal(0, 0.2)))
             if s_.get("steppe_empire"):
                 st, rc = 1.0, 150.0
+        if s_["kind"] == "hold":
+            st, rc = SPP.FORM_GROW[s_["form"]][:2]
         if s_.get("culture") in CULT_SEATS:
             _, _, _, st, rc = CULT_SEATS[s_["culture"]]
             if s_["kind"] == "citystate" and s_["culture"] == "archipelago":
@@ -536,7 +564,7 @@ def run(n: int = 2048) -> dict:
                 c *= 2.0
         elif k == "hold":
             row = keys.index(s_["people"])
-            c *= 0.5 if sh[row][v] >= 0.2 else 5.0
+            c = min(c, 2.5) * ((0.5 if SGI[s_["people"]][v] == s_["sub"] else 1.5) if sh[row][v] >= 0.2 else 5.0)
         elif k == "caravan":
             c *= 0.5 if ckey[v] in ("caravan", "oasis") else 2.5
         elif k == "monastic":
@@ -627,11 +655,13 @@ def run(n: int = 2048) -> dict:
     pol_pop = np.bincount(owner[owner >= 0], weights=pop[owner >= 0], minlength=NP)
     pol_n = np.bincount(owner[owner >= 0], minlength=NP)
     for i in range(NP):
-        lim_ = (40_000 if seats[i]["kind"] in ("refuge", "domain", "citystate") else
+        lim_ = (40_000 if (seats[i]["kind"] in ("refuge", "domain", "citystate") or seats[i].get("form") == "cities") else
+                0.1e6 if seats[i].get("form") == "principalities" else
+                0.3e6 if seats[i].get("form") in ("kingdoms", "confederacy") else
                 0.1e6 if seats[i]["kind"] in ("biome", "chiefdom") else
                 0.2e6 if seats[i]["kind"] in ("monastic",) else
                 0.3e6 if (seats[i]["tier"] == "small" or seats[i]["kind"] == "confederation") else 0.8e6)
-        if pol_pop[i] < lim_ or (pol_n[i] < 2 and seats[i]["kind"] != "citystate"):
+        if pol_pop[i] < lim_ or (pol_n[i] < 2 and seats[i]["kind"] != "citystate" and seats[i].get("form") != "cities"):
             owner[owner == i] = -1
 
     # ------------------------------------------------------------------ colonies
@@ -886,9 +916,6 @@ def run(n: int = 2048) -> dict:
                      ("tundra chiefdom", "northern realm") if f_cold > 0.6 and dens[mem].mean() < 5 else
                      ("forest chiefdom", "forest kingdom") if f_jungle > 0.7 and cap is None else None)
         # structure
-        CULT_FORM = {"temple": "mandala kingdom", "courtly": "court kingdom", "oracle": "oracle kingdom",
-                     "bronze": "sacred kingdom", "ash": "fire-temple realm", "olive": "maritime republic",
-                     "clan": "high kingship", "caravan": "caravan kingdom", "coldsea": "sea kingdom"}
         if i in seats_league:
             structure = ("league of city-states" if seats[i].get("culture") == "olive" else "trading league")
         elif kind == "citystate":
@@ -904,7 +931,7 @@ def run(n: int = 2048) -> dict:
         elif kind == "colony":
             structure = S_.get("colony_size", "colony")
         elif kind == "hold":
-            structure = f"{peo[keys.index(S_['people'])]['name']} hold"
+            structure = f"{peo[keys.index(S_['people'])]['name']} {S_['sname']}"
         elif kind == "refuge":
             structure = "refuge settlement"
         elif kind == "domain":
@@ -925,7 +952,6 @@ def run(n: int = 2048) -> dict:
             emp_core = any(x["ext"][S_["r"]] and mem[x["r"]] for x in emp)
             holy = any(mem[r_] for r_ in trad_home_r)
             structure = ("mandala kingdom" if f_rice > 0.35 else "island realm" if f_isl > 0.5 else
-                         CULT_FORM[main_c] if (main_c in CULT_FORM and f_main_c > 0.45 and rng.random() < 0.6) else
                          "rump empire" if (emp_core and rng.random() < 0.8) else
                          "temple realm" if (holy and rng.random() < 0.6) else
                          "federation of peoples" if (n_pe >= 2 and rng.random() < 0.7) else
@@ -967,7 +993,7 @@ def run(n: int = 2048) -> dict:
             gw = {"merchant republic": 5, "oligarchy of great houses": 3, "citizens' democracy": 1.5,
                   "guild state": 1.5, "hereditary monarchy": 1.5, "rule by lot": 0.6, "academy state": 0.5,
                   "temple state": 1, "magocracy": 0.6, "rule by judges": 0.4, "communal commune": 0.4}
-        elif structure.endswith("hold"):
+        elif kind == "hold":
             gw = {"council of elders": 3, "memory council": 2, "hereditary monarchy": 2, "aristocracy": 1,
                   "pact of founding houses": 1}
         elif structure == "domain of a power":
@@ -994,8 +1020,10 @@ def run(n: int = 2048) -> dict:
         if lam > 0.15:
             gw["memory council"] = gw.get("memory council", 0) + 3
         government = wchoice(gw)
+        if kind == "hold" and S_.get("gov"):
+            government = S_["gov"]
         # mixed forms now and then
-        if tier != "small" and rng.random() < 0.25:
+        if tier != "small" and kind != "hold" and rng.random() < 0.25:
             extra = rng.choice(["with a magocratic council", "with a council of the dead", "with an oracle's veto",
                                 "with a citizens' assembly", "with a priestly senate", "with a merchants' chamber"])
             clash = {"with a magocratic council": "magocracy", "with a council of the dead": "rule by the dead",
@@ -1113,7 +1141,9 @@ def run(n: int = 2048) -> dict:
             state_language=st_lang, majority_language=lfams[maj_f]["label"],
             court_language_differs=bool(st_lang and st_lang != lfams[maj_f]["label"]),
             language_families=n_fam, state_religion=st_rel, religion_policy=rel_policy,
-            peoples=top_pe, culture=CU.CULTURES[main_c][0] if main_c else None, special=special, special_key=fx[0], known_for=known_for, founded_years_ago=founded,
+            peoples=top_pe, culture=CU.CULTURES[main_c][0] if main_c else None,
+            subgroup=(f"{S_['subgroup']} ({peo[keys.index(S_['people'])]['name']})" if kind == "hold" else None),
+            special=special, special_key=fx[0], known_for=known_for, founded_years_ago=founded,
             claims_empires=succ, relations=rel))
     # labels
     for x in polities:
@@ -1184,19 +1214,29 @@ def run(n: int = 2048) -> dict:
     zpop = np.bincount(zown[zown >= 0], weights=pop[zown >= 0], minlength=len(zseeds))
     patch_seed = np.array([ckey[r] in ("canal", "terrace") for r in zseeds])
     keep = [k for k in np.argsort(-zpop * np.where(patch_seed, 2.0, 1.0)) if zpop[k] >= (1.5e6 if patch_seed[k] else 3e6)][:N_ZONES]
-    # the terrace country: each mountain pocket of valley lordships is a zone of its own
-    free_t = (ckey == "terrace") & zfree & ~np.isin(zown, keep)
-    me_t = free_t[ea] & free_t[eb] & ~is_sea
-    _, comp_t = connected_components(csr_matrix((np.ones(int(me_t.sum())), (ea[me_t], eb[me_t])), shape=(NR, NR)),
-                                     directed=False)
-    ct_pop = np.bincount(comp_t[free_t], weights=pop[free_t], minlength=comp_t.max() + 1)
-    for c_ in np.argsort(-ct_pop)[:10]:
-        if ct_pop[c_] < 0.8e6:
-            break
-        mm = free_t & (comp_t == c_)
-        zseeds.append(int(np.where(mm)[0][np.argmax(pop[mm])]))
-        zown[mm] = len(zseeds) - 1
-        keep.append(len(zseeds) - 1)
+    # the terrace country: each mountain pocket of valley lordships is a zone of its own; so
+    # is each heartland of a non-human people that lives in assemblies, clans or communes
+    extra_label = {}
+    patch_sets = [((ckey == "terrace"), None, 10)]
+    for i_, k_ in enumerate(keys):
+        for sgk, (sgname, form, sname, _, _) in enumerate(SPP.SUBGROUPS.get(k_, [])):
+            if form == "commons":
+                patch_sets.append(((sh[i_] >= 0.3) & (SGI[k_] == sgk), f"{sname} ({peo[i_]['name']})", 4))
+    for mask_, lab_, nmax in patch_sets:
+        free_t = mask_ & zfree & ~np.isin(zown, keep)
+        me_t = free_t[ea] & free_t[eb] & ~is_sea
+        _, comp_t = connected_components(csr_matrix((np.ones(int(me_t.sum())), (ea[me_t], eb[me_t])), shape=(NR, NR)),
+                                         directed=False)
+        ct_pop = np.bincount(comp_t[free_t], weights=pop[free_t], minlength=comp_t.max() + 1)
+        for c_ in np.argsort(-ct_pop)[:nmax]:
+            if ct_pop[c_] < 0.8e6:
+                break
+            mm = free_t & (comp_t == c_)
+            zseeds.append(int(np.where(mm)[0][np.argmax(pop[mm])]))
+            zown[mm] = len(zseeds) - 1
+            keep.append(len(zseeds) - 1)
+            if lab_:
+                extra_label[len(zseeds) - 1] = lab_
     zone_of = np.full(NR, -1, np.int32)
     zones = []
     zfeat = list(rng.permutation(len(ZONE_FEATURES)))
@@ -1227,9 +1267,17 @@ def run(n: int = 2048) -> dict:
         pk = popk[:, mem].sum(1)
         top_pe = [(peo[q]["name"], round(float(pk[q] / max(P, 1)), 3)) for q in np.argsort(-pk)[:4] if pk[q] > 0.02 * P]
         surf = [q for q in np.argsort(-pk) if q > 0 and keys[q] not in VERTICAL and keys[q] not in HOST]
-        if frac(hfrac) < 0.5 and surf and pk[surf[0]] > 0.3 * P:
+        if k in extra_label:
+            kind = "scattered holds"; kind_label = extra_label[k]
+        elif frac(hfrac) < 0.5 and surf and pk[surf[0]] > 0.3 * P:
             q = int(surf[0])
             kind = "scattered holds"; kind_label = f"scattered {peo[q]['name']} holds"
+            if keys[q] in SPP.SUBGROUPS:                 # named for the people's main subgroup there
+                sgw = np.bincount(SGI[keys[q]][mem], weights=popk[q][mem], minlength=len(SPP.SUBGROUPS[keys[q]]))
+                sgk = int(sgw.argmax())
+                sgname, form, sname, _, _ = SPP.SUBGROUPS[keys[q]][sgk]
+                kind_label = f"{sname or sgname} ({peo[q]['name']})" if form == "commons" else \
+                    f"{sgname} ({peo[q]['name']}, {'no states' if form in ('stateless', 'embedded') else 'small polities'})"
         else:
             urban = sum(c_["pop"] for c_ in zc) / max(P, 1)
             sc_k = {"free cities": frac(coast.astype(float)) * min(len(zc) / 3, 1.0) * 1.6,
@@ -1353,6 +1401,25 @@ def run(n: int = 2048) -> dict:
                              stateless=round(float(pop[m_ & ~held & (zone_of < 0)].sum() / max(Pq, 1)), 3),
                              structures=dict(sorted(sts.items(), key=lambda kv: -kv[1]))))
     stats["cultures"] = {x["name"]: [x["population"], x["in_states"], x["in_zones"], x["stateless"]] for x in cult_out}
+    # the non-human subgroups: where they live, their political form and what they hold
+    sub_out = []
+    for i_, k_ in enumerate(keys):
+        if k_ not in SPP.SUBGROUPS:
+            continue
+        T_ = float(popk[i_].sum())
+        groups = []
+        for sgk, (sgname, form, sname, gov, _) in enumerate(SPP.SUBGROUPS[k_]):
+            m_ = SGI[k_] == sgk
+            w_ = popk[i_] * m_
+            P_ = float(w_.sum())
+            own = [kk for kk, x in enumerate(polities) if x.get("subgroup") == f"{sgname} ({peo[i_]['name']})"]
+            groups.append(dict(name=sgname, form=form, structure=sname, government=gov, population=int(P_),
+                               in_own_states=round(float(w_[np.isin(pid, own)].sum() / max(P_, 1)), 3),
+                               in_other_states=round(float(w_[(pid >= 0) & ~np.isin(pid, own)].sum() / max(P_, 1)), 3),
+                               in_zones=round(float(w_[(pid < 0) & (zone_of >= 0)].sum() / max(P_, 1)), 3),
+                               states=[polities[kk]["code"] for kk in own]))
+        sub_out.append(dict(key=k_, name=peo[i_]["name"], population=int(T_), subgroups=groups))
+    (OUT / "subgroups.json").write_text(json.dumps(sub_out, ensure_ascii=False, indent=1))
     np.save(OUT / "culture.npy", cu.astype(np.int16))
     (OUT / "cultures.json").write_text(json.dumps(cult_out, ensure_ascii=False, indent=1))
     np.save(OUT / "polity.npy", pid)

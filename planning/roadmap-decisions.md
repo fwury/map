@@ -41,11 +41,16 @@ polities). Nothing here is built yet; this records what was decided.
 - Include major fallen empires across the long history.
 - A few colonies of the larger imperial states: some city-sized (like Hong Kong or
   Qingdao), some larger; not a peak colonial era, since most empires expand over land.
-- The states follow the culture palette (`docs/lore/cultures.md`): each region has one of
-  the 25 human culture types, and each type's politics shapes the map (rival temple-cities,
-  merchant republics and leagues, clan and hill lordships, horse confederations with one
-  steppe empire, caravan kingdoms, oasis cities, monastic realms, archipelago
-  thalassocracies and free ports, chiefdoms; stateless bands where the palette says so).
+- The culture palette (`docs/lore/cultures.md`) is only a diversity check: the map should
+  have one plausible state for each of its 25 human culture types. It is not a design rule;
+  every state is designed on its own.
+- Non-human peoples follow their own articles, subgroup by subgroup
+  (`pipeline/worldgen/species_politics.py`). Not every people has a state: small peoples
+  never do, some live in assemblies, clans or lineages with no state above them (Nukhkhē,
+  Dalkhē, Hittup), and some are stateless by nature (Lamhankhē, Alawankhē, Storm Mulpik).
+  States: the Gulikhē delta empire and stilt-city kingdoms, the Berkapkhē iron khanates and
+  red cities, Nahkhē lagoon kingdoms, Hunkhē hunting kingdoms, a Talkhē grown city, a
+  Hanëkhē basin realm, a Mulpik martial order.
 
 ## Migration (Stage 15)
 - The distributions of peoples, language families and religions are nudged to match the states: each
@@ -82,13 +87,13 @@ polities). Nothing here is built yet; this records what was decided.
   Land, the farming hearths). Faith follows language loosely: cheaper within the homeland's
   family, much cheaper for trade and sea faiths. Brainstorm: `planning/religions-brainstorm.md`;
   brief: `planning/religions/`.
-- **Polities (Phase 4, Stage 14):** fourth version, close to final for the map; no pins yet.
-  - 168 states hold 66 % of people and 41 % of inhabited land.
+- **Polities (Phase 4, Stage 14):** sixth version, close to final for the map; no pins yet.
+  - 169 states hold 61 % of people and 38 % of inhabited land; 47 zones hold 14 %.
   - States range from trading posts and city-states to empires of about 100M people.
   - Structures follow each state's situation: rump empires, temple realms, marches, federations of peoples, desert and highland kingdoms, and so on.
   - Three maritime empires (at most two per landmass) hold 4–7 colonies each, as trading posts, colonies and colonial provinces, plus overseas protectorates.
   - Every biome with at least 2M people has a state of its own.
-  - 30 patchwork zones are written up as one entry each; the rest is stateless land.
+  - The patchwork zones are written up as one entry each; the rest is stateless land.
   - Governance systems will come from `planning/governance-brainstorm.md`, fitted to each state.
   - 8 fallen empires, and cave and canopy realms on their own layer.
   - Data and brief: `planning/polities/`.

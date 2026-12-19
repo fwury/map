@@ -45,29 +45,29 @@ Stages 11 to 13 themselves are left as they were, and the map uses this stage's 
 
 ## Results
 
-These numbers are for the fifth version of the states (built around the culture palette).
+These numbers are for the sixth version of the states (non-human peoples with their own politics).
 
-- **People shifted:** about 7.4 million, 0.3 % of the world. Most states are mainly human
-  and their cores look like their provinces, so few people change in the peoples table.
-- **Speakers shifted:** about 30 million, 1.2 % of the world. Language moves more than
+- **People shifted:** about 7.4 million, 0.3 % of the world. Most states are mainly one
+  people and their cores look like their provinces, so few people change in the peoples table.
+- **Speakers shifted:** about 31 million, 1.2 % of the world. Language moves more than
   ancestry, as state languages spread through provinces that speak something else.
-- **Regions whose main language family changed:** 15 of 40,577.
-- **Followers shifted:** about 25 million, 1.0 % of the world. **Regions whose main
-  tradition changed:** 192, more than for languages, because many regions already had two
+- **Regions whose main language family changed:** 10 of 40,577.
+- **Followers shifted:** about 26 million, 1.0 % of the world. **Regions whose main
+  tradition changed:** 197, more than for languages, because many regions already had two
   faiths close in size, so a small push tips them.
-- **Colonists and settlers abroad:** Polity 1 (northeast Ēkudō) and Polity 25 (west Selidō)
-  about 0.95 million each, Polity 7 (northwest Ēkudō) about 0.6 million.
-- **Families that gained most:** the state languages of the large powers (Families 12, 7
-  and 5, about +0.5 to 0.6 million speakers each), and Family 15, the language of the new
-  steppe empire's horse peoples (+0.4 million).
+- **Colonists and settlers abroad:** Polity 1 (northeast Ēkudō) about 1.5 million,
+  Polity 14 (west Selidō) about 1.2 million, Polity 2 (south Ēkudō) about 0.7 million.
+- **Families that gained most:** the state languages of the large powers (Family 3 +1.6
+  million; Families 25, 2, 12 and 5, about +0.45 to 0.63 million each).
 - **Families that lost most:** languages of provinces and minorities under those powers
-  (Family 6 −1.4 million, Family 4 −1.2 million, Family 1 −1.0 million) and the languages
-  of the Hunkhē and Nahkhē living inside human states (about −0.35 million each).
-- **Traditions that gained most:** the state faiths of the large powers: Tradition 1 (the
-  caravan founder-faith), 6, 5, 3, 7 and 11, each about +1 to 1.3 million; and the hearth
-  and field powers, the farmers' local religion, carried by settlers (+1.0 million).
-- **Traditions that lost most:** place-power covenants (−1.3 million), rain contracts,
-  Traditions 20, 37, 25 and 17, and the Talkhē ways (each −0.3 to −0.6 million).
+  (Family 10 −1.3 million, Family 4 −1.0 million, Family 6 −0.8 million, Family 7 −0.6
+  million) and Nahkhē 1 (−0.6 million), spoken by Nahkhē living inside human states.
+- **Traditions that gained most:** the state faiths of the large powers: Tradition 3
+  (+2.2 million), 7, 6 and 5 (each about +1 to 1.4 million); and the hearth and field
+  powers, the farmers' local religion, carried by settlers (+0.9 million).
+- **Traditions that lost most:** place-power covenants (−1.6 million), the Nahkhē ways,
+  Tradition 20, rain contracts, shamanic bargaining and the Lamhankhē ways (each −0.3 to
+  −0.5 million).
 - **Peoples spreading:** humans now reach 1 % or more in 390 more regions; among the other
   peoples, the Hanëinkhē (160 → 266 regions) and the Nahkhē (1,337 → 1,473) spread most,
   carried by the states they live in.
