@@ -288,7 +288,7 @@ Numbers are decimal; six to nine are separate roots (\**ciiṛu*, \**pikaṇ*, \
 
 ### In the daughters
 
-Its expansion reached 1,759 regions, but Families 5 and 29 took back 1,657 of them, so the homeland and the whole north are gone. Words of this family survive there as loans: Family 5 has \**palji* (birch) and \**tiwa* (fir), and the Selidō branch of Family 29 took many words for grain and fields.
+Its expansion reached 1,759 regions, but Families 5 and 29 took back 1,657 of them, so the homeland and the whole north are gone. Words of this family survive there as loans: Family 5 has \**palji* (birch) and \**tiwa* (fir), and Proto-5.1 also took \**ṉuku*, \**kawuṭa*, \**muṛu* and \**pulaṛ* (words for pig, deer, bear and snow), and the Selidō branch of Family 29 took many words for grain and fields.
 
 - **Branch 27.4** (about 890,000 speakers, in high boreal forest around 52°S 118°W) is the most conservative. It keeps all six places of articulation and still uses the avoidance register.
 - **Branch 27.1** (about 4.8 million, around 51°S 106°W, partly on the coast) merged the dental and ridge consonants, so *ṯ* became *t* and *ṉ* became *n*. It built its words for boats and the sea from its own roots, such as "tree" and "lake", rather than borrowing them.

@@ -1,0 +1,64 @@
+# Proto-9 -> Proto-9.2 (about 3,900 years ago, the western marshes and dry country)
+ng -> ŋ
+- -> 0
+V = a e i o u
+Vp = a e i o u
+Vh = á é í ó ú
+Vl = à è ì ò ù
+Vf = â ê î ô û
+C = p t k ʼ m n ŋ s h ẉ ṣ ḷ ḥ w l y r
+
+# Western group (shared with 9.3, 9.8 and 9.9)
+# W1. The glottal stop is lost at the start of a word
+ʼ -> 0 / #_
+# W2. ng merges with n
+ŋ -> n
+
+# 9.2 alone
+# 1. Overlong vowels merge with long ones (hooome > hoome)
+aaa -> aa
+eee -> ee
+iii -> ii
+ooo -> oo
+uuu -> uu
+# 2. Long ee and oo break into ia and ua before a consonant or at the end of a word
+ee -> ia / _{C}
+oo -> ua / _{C}
+ee -> ia / _#
+oo -> ua / _#
+# 3. Tonogenesis (a): a hot consonant loses its heat, and leaves a high tone on the vowel
+#    after it (ṣule > súle, "swear", against sule, "say")
+ẉ -> wH
+ṣ -> sH
+ḷ -> lH
+ḥ -> hH
+{Vp} -> {Vh} / H_
+H -> 0
+# 4. Tonogenesis (b): a glottal stop between vowels is lost, and leaves a low tone on the
+#    vowel after it (kooʼa > kooà)
+ʼ -> L / {V}_
+ʼ -> L / {Vh}_
+{Vp} -> {Vl} / L_
+L -> 0
+# 5. t between vowels becomes a tap r (kita > kira), as in the Alakapkhē languages around
+t -> r / {V}_{V}
+t -> r / {V}_{Vh}
+t -> r / {Vh}_{V}
+# 6. Short i, u and e are lost at the end of a word after a long vowel or a diphthong and one
+#    consonant (saawe > saaw, ngoolu > nual); then h at the end of a word is lost, and y or w
+#    after a matching vowel is absorbed into it
+#    The lost vowel leaves a falling tone on the long vowel before it (saawe > sâaw);
+#    a vowel that already has the high tone of a hot consonant keeps it (ṣaawe > sáaw)
+(aa|ii|uu|ia|ua)([^aeiouáéíóúàèìòù#])[ieu](?=#) => F\1\2
+(áa|íi|úu|ía|úa)([^aeiouáéíóúàèìòù#])[ieu](?=#) => \1\2
+{Vp} -> {Vf} / F_
+F -> 0
+h -> 0 / _#
+iiy -> ii / _#
+îiy -> îi / _#
+iy -> ii / _#
+uuw -> uu / _#
+ûuw -> ûu / _#
+uw -> uu / _#
+# Spelling
+ŋ -> ng

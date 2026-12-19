@@ -285,6 +285,8 @@ The vocabulary is that of foragers and gardeners living high in the trees. It is
 
 ### In the daughters
 
+- **Loans to the Gulikhē.** Branch 9.1 of Family 9 took \**wemo* and \**ràwa*, and branch 9.2 took \**pèrí* (bird) and \**ɓùɓu* (bee, honey), keeping their tones. Family 9's smaller branch 9.8 took this family's whistled register, and 9.9 its canopy-layer directions.
+
 - **Branch 21.2** (about 7.3 million speakers, around the homeland at 1°S 98°E, almost all in canopy-deck jungle) is the most conservative. It keeps all three tones, the four layers and the whistled register in daily use.
 - **Branch 21.1** (about 9.2 million, around 2°S 92°E) lives half by farming in dry forest. Many of its speakers now work the ground, so the floor suffix has lost its link to death; a new euphemism for dying, "go below the floor", took its place.
 - **Branch 21.3** (about 6 million, in rainforest around 5°N 93°E) has no fused deck. It merged the canopy and above-canopy suffixes, leaving three layers.

@@ -1,0 +1,32 @@
+# Proto-9 -> Proto-9.1 (about 4,300 years ago, the homeland marshes)
+# The vowel lengths, the hot consonants and the open syllables are all kept.
+ng -> ŋ
+V = a e i o u
+FRONT = i e
+
+C = p t k ʼ m n ŋ s h ẉ ṣ ḷ ḥ w l y f č š ts
+# 1. s becomes š (as in "ship") before i (sise > šise)
+s -> š / _i
+# 2. t becomes ts before i (tile > tsile)
+t -> ts / _i
+# 3. k becomes č (as in "church") before i and e (kita > čita)
+k -> č / _{FRONT}
+# 4. p between vowels becomes f, a soft breathy sound between the lips (lapu > lafu)
+p -> f / {V}_{V}
+# 5. h between vowels is lost after a long vowel; the long vowel then runs on into the next
+#    (tuuhe > tuue, said as two syllables)
+h -> 0 / {V}{V}_{V}
+# 6. The glottal stop before a long vowel at the start of a word becomes creaky voice on
+#    that vowel, written with a tilde under it: ʼuuuye > ṵṵṵye; before short vowels it stays
+ʼa(?=a) => a̰
+ʼe(?=e) => ḛ
+ʼi(?=i) => ḭ
+ʼo(?=o) => o̰
+ʼu(?=u) => ṵ
+# 7. Short e and o at the end of a word of two or more syllables rise to i and u
+#    (huwe > huwi, kaafo > kaafu). This comes after 1-3, so the new i does not change
+#    the consonant before it.
+e -> i / {V}{C}_#
+o -> u / {V}{C}_#
+# Spelling
+ŋ -> ng

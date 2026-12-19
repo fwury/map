@@ -1,0 +1,32 @@
+# Proto-5 -> Branch 5.3 (sketch for the comparison table only; tropical coast among Family 38)
+ngh -> ŋ̊
+ng -> ŋ
+th -> θ
+dh -> ð
+ch -> x
+gh -> ɣ
+c -> k
+y -> ɨ
+- -> 0
+V = a e i o u ɨ
+C = p b t d k g f v θ ð s x ɣ h m n ŋ l r w j z
+
+# 1. Under Family 38: voiceless stops become voiced (radical and soft grades of stops merge)
+p -> b
+t -> d
+k -> g
+# 2. th and dh become s and z; ch becomes h
+θ -> s
+ð -> z
+x -> h
+# 3. y merges with u
+ɨ -> u
+# 4. Clusters at the start of a word are broken by an echo vowel: br, dr, gr -> bVr ...
+^#([bdgf])([rl])({V}) => #\1\3\2\3
+# 5. Final consonants other than nasals are lost (Family 38 words end in vowels)
+[bdgfvszhɣlr](?=#) => 
+# 6. A final cluster left behind loses its last member too
+[bdgfvszhɣlr](?=#) => 
+# Spelling
+ŋ -> ng
+ɣ -> gh

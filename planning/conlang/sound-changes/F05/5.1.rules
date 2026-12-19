@@ -1,0 +1,65 @@
+# Proto-5 -> Proto-5.1 (about 2,700 years ago, in and around the homeland)
+# Step 0: rewrite the proto spelling with one letter per sound (undone at the end)
+ngh -> ŋ̊
+ng -> ŋ
+th -> θ
+dh -> ð
+ch -> x
+gh -> ɣ
+c -> k
+y -> ɨ
+j -> ʝ
+- -> 0
+
+V = a e i o u ɨ
+Vu = a e i o u ɨ
+Vs = A E I O U Ɨ
+AV = a e i o u ɨ A E I O U Ɨ
+C = p b t d k g f v θ ð s x ɣ h m n ŋ l r w ʝ
+FRONT = e i E I
+
+# 1. Mark the stress: on the second-to-last vowel, or on the only vowel
+({V})(?=[^aeiouɨ#]*{V}[^aeiouɨ]*#) => ˈ\1
+^#([^aeiouɨ]*)({V})([^aeiouɨ]*)#$ => #\1ˈ\2\3#
+{Vu} -> {Vs} / ˈ_
+ˈ -> 0
+
+# 2. Palatalisation: k and g before a front vowel become č and ǰ
+k -> č / _{FRONT}
+g -> ǰ / _{FRONT}
+
+# 3. Open-syllable breaking: stressed e, o, a before one consonant and a vowel
+E -> ei / _{C}{AV}
+O -> ou / _{C}{AV}
+A -> â / _{C}{AV}
+E -> ei / _{AV}
+O -> ou / _{AV}
+
+# 4. Reduction in the last syllable: unstressed a and o become e; unstressed y becomes i
+[ao](?=[^aeiouɨAEIOUƗ]*#) => e
+ɨ -> i
+
+# 5. Final unstressed -en becomes a nasal vowel
+en -> ẽ / _#
+
+# 6. Stressed y becomes ü
+Ɨ -> ü
+
+# 7. ch at the start of a word becomes h
+x -> h / #_
+
+# 8. Spelling: back to the family's usual letters
+A -> a
+E -> e
+I -> i
+O -> o
+U -> u
+θ -> th
+ð -> dh
+x -> ch
+ɣ -> gh
+ŋ̊ -> ngh
+ŋ -> ng
+k -> c
+ʝ -> j
+ei -> ey
