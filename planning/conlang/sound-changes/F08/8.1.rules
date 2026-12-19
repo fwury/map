@@ -1,0 +1,52 @@
+# Branch 8.1 (south-central): tone becomes stress; vowel harmony; lenition; apocope
+V = i e ɨ a ə o u
+T = ¹ ² ³
+C = kp gb p t k ʔ b d g ɓ ɗ m n ñ ŋ f v s h l w y x r ɣ
+# 1. Central vowels merge: ɨ with u, ə with a
+ɨ -> u
+ə -> a
+# 2. Lenition: plain voiced stops become fricatives or a flap between vowels
+b -> v / {V}{T}_
+d -> r / {V}{T}_
+g -> ɣ / {V}{T}_{V}
+# 3. Implosives become plain voiced stops
+ɓ -> b
+ɗ -> d
+# 4. Labial-velars lose their velar closure
+kp -> p
+gb -> b
+# 5. ŋ becomes n at the start of a word; ñ becomes ny; h becomes x
+ŋ -> n / #_
+ñ -> ny
+h -> x
+# 6. A glottal stop at the start of a word is lost
+ʔ -> 0 / #_
+# 7. Stress falls on the syllable with the higher tone (ties: the first)
+({V})¹({C}+)({V})([²³]) => \1¹\2\3!\4
+({V})²({C}+)({V})³ => \1²\2\3!³
+^#([^!]*?)({V})(?=[^!]*#$) => #\1\2!
+# 8. Tone is lost
+[¹²³] => 
+# 9. A medial glottal stop is lost; like vowels fuse into a long one
+({V})!ʔ\1 => \1!\1
+({V})ʔ\1! => \1!\1
+ʔ -> 0
+# 10. Vowel harmony: an unstressed vowel takes the frontness of the stressed one (a is neutral)
+([ie]!)({C}+)o => \1\2e
+([ie]!)({C}+)u => \1\2i
+o({C}+)([ie]!) => e\1\2
+u({C}+)([ie]!) => i\1\2
+([ou]!)({C}+)e => \1\2o
+([ou]!)({C}+)i => \1\2u
+e({C}+)([ou]!) => o\1\2
+i({C}+)([ou]!) => u\1\2
+# 11. An unstressed final i or u is lost after a consonant (not after y, w)
+([^yw!#])([iu])#$ => \1#
+# 12. Stress is written with an acute accent on words of two syllables or more
+^#([^aeiou]*[aeiou])!([^aeiou]*)#$ => #\1\2#
+^#([^aeiou]*[aeiou])!([aeiou])#$ => #\1\2#
+a! => á
+e! => é
+i! => í
+o! => ó
+u! => ú

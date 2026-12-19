@@ -313,6 +313,456 @@ Nouns and verbs are cited in the same way, as bare roots with their tones.
 
 - **Branch 8.1** (about 47 million speakers, around 3°S 69°W, some 3,000 km southeast of the homeland, in dry forest and rainforest) moved the demonstratives of sense to the end of the clause, where they became **evidentials**, endings that show how the speaker knows: seen \**ni³* became "I witnessed it", heard \**gbe²* became "I heard it, or was told", and smelled \**fu¹* became "I infer it from traces". This branch borders the Hirkhē and Hunkhē families of the south Bēsadō area, which mark the source of knowledge heavily.
 - **Branch 8.2** (about 32 million, around 8°N 130°W, in very wet rainforest) lies at the foot of the Nukhkhē mountains of Family 19. It borrowed their mining words, breaking up the consonant clusters to fit its own syllables: Nukhkhē *krît* (metal) became *ki²ri³ti¹*. It kept all three tones and the full set of demonstratives.
-- **Branch 8.3** (about 5 million, around 51°S 73°W, in cold conifer forest) and the small far-southern branches (8.7, 8.16, 8.18, 8.20) merged the mid and low tones, leaving two. They made words for snow and ice from old roots: "white rain" (\**fe³ gbu³*) for snow, "stone water" for ice. In the open conifer forest the smelled demonstrative fell out of use except in hunters' speech.
+- **Branch 8.3** (about 5 million, around 51°S 73°W, in cold conifer forest) and the small far-southern branches (8.7, 8.16, 8.18, 8.20) merged the mid and low tones, leaving two. They made words for snow and ice from old roots: "white rain" (\**fe³ gbu³*) for snow, "stone water" for ice. In the open conifer forest the smelled demonstrative fell out of use except in hunters' speech. Branch 8.4 shared the tone merger before losing tone altogether.
 - **Branch 8.5** (about 710,000, around 19°N 118°W, in hot desert) lost the word for the wet season and split the seen-far demonstrative into two, "far, in view" and "far, at the edge of sight in the heat shimmer".
 - **The island branches** 8.13 and 8.17 (around 3°S 148°W, on coasts and karst pinnacles) lost the implosives, which became plain *b* and *d*.
+
+## The branches
+
+Family 8 began to break up almost 7,000 years ago, and its branches have drifted about as far apart as Semitic, Cushitic and Chadic within Afroasiatic, or Hindi and Irish within Indo-European. Speakers of the four large branches could not understand each other at all. Some daughters still have three tones and no endings; others have lost tone altogether and built long chains of prefixes or suffixes. Word order, alignment and the old demonstratives of sense have gone different ways in each. In basic vocabulary the distant branches share perhaps a quarter of their words. The relationship shows mainly in regular sound correspondences, in the pronouns, and in shared oddities such as the logophoric pronoun \**sɨ³*, the "hand" that still means "five", and the sense-words, which survive in every branch in some form.
+
+**Subgrouping.** The homeland branches (8.9, 8.10) stayed in the rainforest and share no innovations, so they may not form a real group. The rest fall into three groups, by geography and by shared changes:
+
+- **Southern.** Moved south and southeast through the dry forest. In all its members the demonstratives of sense stopped being plain demonstratives and became grammar: evidentials, genders, an article. Within it, the **Far Southern** branches merged the mid and low tones, leaving two (8.4 later lost tone altogether).
+- **Western.** Moved west towards the Nukhkhē mountains and out to the islands. Its members count with shape classifiers, an areal feature of the west Bēsadō lowlands, and keep the implosives (except on the islands).
+- **Northern.** Moved north into broadleaf forest and taiga. Its members turned the implosives into nasals (\**ɓ* > *m*, \**ɗ* > *n*).
+
+Dates are rough, from the amount of change and from datable loans (see Branch 8.2).
+
+```
+Proto-8 (c. 6,950 years ago, 8°N 92°W)
+  Homeland branches: 8.9, 8.10 (no shared innovations)
+  Western (split c. 6,000)
+    8.2 (Proto-8.2 c. 3,200)
+    8.5
+    8.19
+    Islands (c. 4,000): 8.13, 8.17
+  Northern (split c. 5,800)
+    8.8
+    8.6, 8.11, 8.15 (c. 3,500)
+  Southern (split c. 6,200)
+    South-Central (c. 5,000)
+      8.1 (Proto-8.1 c. 3,600)
+      8.12
+      8.14
+      8.21, 8.22 (extinct)
+    Far Southern (c. 5,200; mid and low tones merge)
+      8.4 (Proto-8.4 c. 2,300)
+      Austral (c. 3,800)
+        8.3 (Proto-8.3 c. 2,500)
+        8.7, 8.16, 8.18, 8.20
+```
+
+**One root, four fates.** The serial verbs and the sense-words show best how far the four large branches have gone. Each branch took the same proto material and built something different from it:
+
+| Proto | 8.1 | 8.2 | 8.3 | 8.4 |
+|---|---|---|---|---|
+| \**ko¹* "take" (first verb of the instrument chain) | case suffix *-ko*/*-ke*, "with (a tool)" | preposition *ko¹*, "with" | still a serial verb, *ko* | verb prefix *xo-*, "with" (applicative) |
+| \**gbe²* "that, heard" | verb ending *-be*/*-bo*, "I heard it, I was told" | still a demonstrative | *ge*, a noun gender: animals, spirits, elders | *we*, a respectful pronoun for an elder |
+| \**fu¹* "that, smelled" | verb ending *-fu*/*-fi*, "I infer it from traces" | *hu¹*, still a demonstrative | *fu*, a gender in hunters' speech only | *-fu*, "so it turns out!" (surprise) |
+| \**ʔa²* "that, known" | verb ending *-a*, "as everyone knows" | still a demonstrative | *ʔa*, a noun gender: the dead, the absent, times | *a*, "the" (definite article) |
+| Tone | became stress | three tones kept, with new contours | two tones | lost; left long vowels |
+| Word order | subject–object–verb | subject–verb–object | subject–object–verb | verb–subject–object |
+| Type | agglutinative, suffixing | isolating | analytic, with genders | prefixing, head-marking |
+
+### Comparing the branches
+
+All forms below come from the regular sound changes listed under each branch. Words that a branch has replaced are marked †.
+
+| Meaning | Proto-8 | 8.1 | 8.2 | 8.3 | 8.4 |
+|---|---|---|---|---|---|
+| person | \**ɗo²ku¹* | *dok* | *ɗo²ku¹* | *rox* | *doxu* |
+| man | \**ŋu³ɓe¹* | *xorél* † | *ŋu³ɓe¹* | *ŋúw* | *nūbe* |
+| woman | \**ye³ŋo¹* | *yéŋe* | *yẽ³õ¹* | *yéŋ* | *yēŋo* |
+| child | \**ɓi³ɗe¹* | *bíde* | *ɓi³ɗe¹* | *wís* | *bīde* |
+| mother | \**ñə²ñə²* | *nyánya* | *ñə̃²ə̃²* | *ñəñ* | *ʎeʎe* |
+| eye | \**ɗe³fi¹* | *def* | *ɗe³hi¹* | *réf* | *dēfi* |
+| nose | \**hu²fo¹* | *xúfo* | *u²ho¹* | *huf* | *ufo* |
+| hand | \**wu²lo¹* | *wúlo* | *wu²lo¹* | *wul* | *wulo* |
+| water | \**yo¹ɓu²* | *yobú* | *yo¹ɓu²* | *yow* | *yobu* |
+| rain | \**gbu³* | *bu* | *gbu³* | *gú* | *wū* |
+| fire | \**ha³sə¹* | *xása* | *a³sə¹* | *hás* | *āse* |
+| sun | \**yə³wə³* | *yáwa* | *yə³wə³* | *yə́wə́* | *yēwē* |
+| stone | \**kpa¹ʔu³* | *paú* | *kpau¹³* | *kəʔú* | *kʷaū* |
+| tree | \**te¹ŋe²* | *teŋé* | *tẽ¹ẽ²* | *teŋ* | *θeŋe* |
+| house | \**gba¹ʔa³* | *baa* | *gbaa¹³* | *gəʔá* | *wā* |
+| path | \**ve¹le³* | *velé* | *we¹le³* | *vlé* | *velē* |
+| snake | \**si¹ŋe¹* | *síŋe* | *sĩ¹ẽ¹* | *siŋ* | *siŋe* |
+| fish | \**nu³ɓo¹* | *núbo* | *nu³ɓo¹* | *núw* | *nūbo* |
+| god | \**ʔu³wa³* | *úwa* | *ʔu³wa³* | *ʔúwá* | *ūwā* |
+| sky | \**wə²la¹* | *wála* | *wə²la¹* | *ʔúwá* † | *wela* |
+| see | \**ɗe³* | *de* | *ɗe³* | *ré* | *dē* |
+| smell | \**fu³* | *fu* | *hu³* | *fú* | *fū* |
+| know | \**ŋa¹* | *na* | *ŋa¹* | *ŋa* | *na* |
+| bite | \**ŋa³* | *na* | *ŋa³* | *ŋá* | *nā* |
+
+The words above were chosen because most of them survive in all four branches, which makes the correspondences easy to follow. On a longer list of 200 basic meanings, any two of the four large branches share only about 20–35 % of their words, the rest having been replaced by new coinages and loans. 8.1 lost its old word for "man" when \**ŋu³ɓe¹* and \**nu³ɓo¹* (fish) fell together as *núbo*, and took *xorél* from the Hirkhē (Family 16 \**xorel*). In 8.3, \**wə²la¹* (sky) fell together with \**ɓə¹lo²* (grain) as *wəl*, and the sky is now called *ʔúwá*, "god".
+
+**Main sound correspondences.** A hyphen after a form means "at the start of a word", one before it "at the end".
+
+| Proto | 8.1 | 8.2 | 8.3 | 8.4 |
+|---|---|---|---|---|
+| \**p* | p | p | p, -f | f |
+| \**t* | t | t | t, -s | θ |
+| \**k* | k | k; tʃ before i, e | k, -x | x |
+| \**kp* | p | kp | k, -x | kʷ |
+| \**gb* | b | gb | g, -x | w |
+| \**b* | b; v between vowels | mb | b, -f | p |
+| \**d* | d; r between vowels | nd | d, -s | t |
+| \**g* | g; ɣ between vowels | ŋg | g, -x | k |
+| \**ɓ* | b | ɓ | w | b |
+| \**ɗ* | d | ɗ | r, -s | d |
+| \**ŋ* | n-; ŋ | ŋ; lost between vowels (nasal vowels) | ŋ | n-; ŋ |
+| \**ñ* | ny | ñ; lost between vowels | ñ | ʎ |
+| \**f* | f | h | f | f |
+| \**h* | x | lost | h | lost |
+| \**ʔ* | lost | ʔ-; lost between vowels (contour tone) | ʔ | lost (long vowel) |
+| \**ɨ* | u | i | ə | i |
+| \**ə* | a | ə | ə | e |
+| high tone ³ | stress | ³ | ´ (high) | long vowel |
+| mid tone ² | stress (over low) | ² | low | short vowel |
+| low tone ¹ | unstressed | ¹ | low | short vowel |
+
+### Branch 8.1
+
+*About 47.5 million speakers today, centred around 3°S 69°W, some 3,000 km southeast of the homeland, in tropical dry forest, rainforest and savanna, with thornscrub at the dry edges. Proto-8.1 was spoken about 3,600 years ago. Rain-fed farming of grain and yams, with some irrigation in the drier south and cattle along the thornscrub edge.*
+
+8.1 is by far the largest branch, and it lies in the south Bēsadō language area, beside the Hirkhē of [[langfam-022s-0566w|Family 16]] and the Hunkhē of [[langfam-056n-0619w|Family 17]]. Its languages sound and work like their neighbours': toneless, with stress, vowel harmony and long words built of suffixes.
+
+**Sound changes** (from `8.1.rules`, in order):
+1. The central vowels merge with others: \**ɨ* becomes *u*, \**ə* becomes *a*.
+2. Plain voiced stops weaken between vowels: \**b* becomes *v*, \**d* a flap *r*, \**g* a fricative *ɣ* (as in Spanish *lago*).
+3. The implosives lose their inward air: \**ɓ* and \**ɗ* become plain *b* and *d*.
+4. The labial-velars lose their back closure: \**kp* becomes *p*, \**gb* becomes *b*.
+5. \**ŋ* becomes *n* at the start of a word; \**ñ* becomes *ny*; \**h* becomes a rough *x* (as in Scottish *loch*).
+6. A glottal stop at the start of a word is lost.
+7. **Tone becomes stress.** The syllable with the higher tone takes the stress; if both are equal, the first does. \**yo¹ɓu²* becomes *yobú*, \**ye³ŋo¹* becomes *yéŋe*.
+8. Tone is then lost.
+9. A glottal stop between vowels is lost; like vowels fuse into one long vowel: \**gba¹ʔa³* becomes *baa*.
+10. **Vowel harmony.** An unstressed vowel takes on the frontness of the stressed one: after a stressed *i* or *e*, *o* becomes *e* and *u* becomes *i*; after a stressed *u* or *o*, the reverse. *a* is neutral. So \**vi³lo¹* becomes *víle*, \**lu¹ve²* becomes *livé*, \**ke¹gu²* becomes *koɣú*.
+11. An unstressed final *i* or *u* is lost after a consonant: \**ɗo²ku¹* becomes *dok*, \**ɗe³fi¹* becomes *def*.
+12. Stress is written with an acute accent on words of more than one syllable.
+
+The result is a branch of closed syllables and two-syllable words with a clear stress, much softer than the proto: *v*, *r* and *ɣ* between vowels, and no implosives or tones.
+
+**Grammar.** The proto had no endings at all. 8.1 has dozens, and nearly all of them come from words that stood at the edges of the serial chain. In a verb-final language the first verb of a chain follows its own object ("knife take"), so the first verbs fused onto the nouns before them and became **case suffixes**. The particles and sense-words at the end of the clause fused onto the verb and became **verb suffixes**. Stress-based harmony then bound each new suffix to its word. Contact did the rest: the neighbouring Hirkhē and Hunkhē languages are toneless and full of suffixes, and many speakers of early 8.1 were bilingual in them.
+
+| Suffix | From | Meaning |
+|---|---|---|
+| *-ko*/*-ke* | \**ko¹* take | instrumental, "with (a tool)" |
+| *-pa* | \**kpa²* carry | comitative, "together with" |
+| *-wo*/*-we* | \**wo³* pass | comparative, "more than" |
+| *-ba* | \**ɓa¹* at | locative |
+| *-lo*/*-le* | \**lo²* from | ablative |
+| *-da* | \**ɗa²* many | plural (now obligatory) |
+
+The verb takes, in order: benefactive *-ve*/*-vo* (from \**ve²* give, the last verb of the "carry … give" chain), aspect (*-o*/*-e* ongoing, *-ta* done, *-ka* will), negation *-mu*/*-mi*, and then one of four **evidentials**, which every finished statement must have:
+
+| Ending | From | Meaning |
+|---|---|---|
+| *-ni*/*-nu* | \**ni³* this, seen | I witnessed it |
+| *-be*/*-bo* | \**gbe²* that, heard | I heard it, or was told |
+| *-fu*/*-fi* | \**fu¹* that, smelled | I infer it from traces (smell, tracks, signs) |
+| *-a* | \**ʔa²* that, known | as everyone knows: myth, custom, and anything said of the dead |
+
+Word order stays subject–object–verb, and alignment stays nominative. The logophoric pronoun *su* (\**sɨ³*) survives.
+
+| 8.1 | Gloss | Translation |
+|---|---|---|
+| *Yéŋe kéde-ke námo se-ta-ni.* | woman knife-INS meat cut-PFV-WIT | The woman cut the meat with a knife (I saw it). |
+| *Páyo velé wo-o-bo.* | leopard path pass-IPFV-HEARD | A leopard is crossing the path (I can hear it, or I was told). |
+| *Xása víle-ba i-e-fi.* | fire forest-LOC be-IPFV-INFER | There is a fire in the forest (I can tell from the smoke). |
+| *Yéŋe su nólo-ba lu-ka po-ta-nu.* | woman LOG village-LOC go-FUT say-PFV-WIT | The woman said that she herself would go to the village (I heard her say it). |
+
+**New words.** The dry forest and savanna were new land. From the Hirkhē herders of Family 16 came cattle and the seasons: *gézam* "cattle" (\**gëzam*), *sáres* "thorn fence" (\**ṣarëẓ*), and the pair *xábon* "wet season" and *báxon* "dry season" (\**xabon*, \**baxon*), which replaced the old "rain time" and "fire time". They brought a new sound, *z*. *xorél* "man" (\**xorel*) replaced the inherited word (see above). From the Hunkhē of Family 17 came a handful of abstract smell words, which suit the inferential ending: *ísa*, the smell of rain coming over dry ground (\**ĩsa*), and *túsi*, the dry smell of an abandoned place (\**tuŝi*). Native coinages include *víle fe* "open woodland" ("light forest") and *yobú velé* "irrigation ditch" ("water path").
+
+**Speech and use.**
+- **Evidentials as etiquette.** Saying *-ni* (I saw it) of another person's private affairs is an accusation, and courts make witnesses use it. In polite talk about neighbours, speakers choose *-be* (I was told), which passes the claim on without owning it, as the proto go-between did with the logophoric pronoun.
+- **Reversal play.** From the Hirkhē, 8.1 speakers took the game of saying a word backwards to mean its opposite. It never became grammar here (compare 8.12), but it is common in riddles and in the secret talk of young men: *xábon* and *báxon* are the model everyone knows.
+- **The fish pun.** Because the old word for "man" sounded like "fish", calling a man *núbo* is a well-known joke: "he swims in his mother's beer".
+
+**Words.**
+
+| Proto-8 | 8.1 | Meaning |
+|---|---|---|
+| \**ɗo²ku¹* | *dok* | person |
+| \**se³ɗi¹* | *sed* | healer |
+| \**ye³ŋo¹* | *yéŋe* | woman |
+| \**ɓi³ɗe¹* | *bíde* | child; nephew, niece |
+| \**gu¹ʔu²* | *guu* | father; father's or mother's brother |
+| \**ñə²ñə²* | *nyánya* | mother; father's or mother's sister |
+| \**gbo³ʔo¹* | *boo* | grandparent; the old ones |
+| \**lu¹ve²* | *livé* | spouse |
+| \**ɗe³fi¹* | *def* | eye |
+| \**hu²fo¹* | *xúfo* | nose |
+| \**wu²lo¹* | *wúlo* | hand; five |
+| \**yo¹ɓu²* | *yobú* | water |
+| \**vi³lo¹* | *víle* | forest |
+| \**kpa¹ʔu³* | *paú* | stone |
+| \**gu³da¹* | *gúra* | field, cleared plot |
+| \**ɓə¹lo²* | *baló* | grain |
+| \**ŋə³bi¹* | *nav* | yam |
+| \**gba¹ʔa³* | *baa* | house |
+| \**ŋo²lo²* | *nólo* | village |
+| \**ŋa²mo¹* | *námo* | meat |
+| \**nu³ɓo¹* | *núbo* | fish |
+| \**ɗa²mo¹* | *dámo* | ghost |
+| \**fe³lo¹* | *féle* | luck |
+| \**kpu¹fe²* | *pifé* | blight, a curse on a field |
+| \**gbo¹yi²* | *beyí* | four |
+
+### Branch 8.2
+
+*About 32 million speakers today, centred around 8°N 130°W, at the foot of the Nukhkhē mountains, in very wet rainforest (about 2,400 mm of rain a year) with savanna and dry forest inland and islands to the southwest. Proto-8.2 was spoken about 3,200 years ago. Forest gardening, gathering and fishing, with rain-fed farming on the drier ground and trade with the miners of the hills.*
+
+8.2 is the branch that kept most of the proto's grammar: three tones, no endings, serial verbs and the full set of sense-words. Scholars lean on it more than on any other when they rebuild the proto. But its sound has changed a great deal: it is a language of nasal vowels, prenasalised stops and gliding tones.
+
+**Sound changes** (from `8.2.rules`, in order):
+1. \**ɨ* merges with *i*.
+2. **Prenasalisation.** The plain voiced stops \**b*, \**d*, \**g* gain a nasal onset and become *mb*, *nd*, *ŋg*: \**gu³da¹* becomes *ŋgu³nda¹*. The implosives and *gb* are not affected. Prenasalised stops are an areal feature of the west Bēsadō lowlands, shared with [[langfam-009s-1129w|Family 2]].
+3. \**k* becomes *tʃ* (as in *church*) before *i* and *e*: \**ke³ɗe¹* becomes *tʃe³ɗe¹*.
+4. \**v* merges with *w*.
+5. **A chain shift.** \**h* is lost, and then \**f* weakens to *h*: \**ha³sə¹* becomes *a³sə¹*, \**fu³* becomes *hu³*.
+6. **Nasal vowels.** \**ŋ* and \**ñ* between vowels are lost, leaving both vowels nasal: \**ye³ŋo¹* becomes *yẽ³õ¹*, \**si¹ŋe¹* becomes *sĩ¹ẽ¹*.
+7. **Contour tones.** A glottal stop between vowels is lost, and the two syllables fuse into one long syllable that keeps both tones, so that the pitch glides: \**gbo³ʔo¹* becomes *gboo³¹* (falling), \**kpa¹ʔu³* becomes *kpau¹³* (rising).
+8. Two equal tones on one fused syllable are written once: \**kpu¹ʔa¹* becomes *kpua¹*.
+
+The family's dates rest partly on 8.2. The Nukhkhē of [[langfam-022n-1267w|Family 19]] borrowed \**gu³da¹* and \**ɓə¹lo²* as \**gdâ* and \**blû*, with a plain *g* and *d*, so prenasalisation had not yet happened when Proto-19 was spoken, about 4,300 years ago. Later, 8.2 borrowed Nukhkhē *krît* (metal) as *ki²ri³ti¹*, with a plain *k* before *i*. So that loan came after rule 3 had run its course.
+
+**Grammar.** The proto's isolating structure survives: words do not change their form, tone carries meaning, and aspect particles still close the clause. Two big changes came from the west.
+
+- **Subject–verb–object order.** The neighbouring Nukhkhē of [[langfam-033n-1165w|Family 36]] speak an isolating, verb-medial language, and 8.2 speakers traded with them for 3,000 years. Objects moved after their verbs. The first verbs of the serial chains, now placed before their objects, became **prepositions**: \**ko¹* "take" is now *ko¹* "with", and \**kpa²* "carry" is *kpa²* "along with". The proto's "knife take meat cut" is now "with knife cut meat".
+- **Shape classifiers.** A number must be followed by a word that sorts the thing counted by its shape, again as in Family 36. Most classifiers are 8.2's own nouns; the one for round things was borrowed from Nukhkhē 4 \**bùm*.
+
+| Classifier | Literally | Used for |
+|---|---|---|
+| *ɗo²ku¹* | person | people, and spirits that speak |
+| *tẽ¹ẽ²* | tree | upright things: trees, posts, standing stones |
+| *ŋu¹lu¹* | vine | long, thin things: snakes, rivers, paths, rope |
+| *hi³ɗa¹* | leaf | flat things: leaves, mats, hides, fields |
+| *tʃi³yi¹* | seed | small things: seeds, insects, stars, raindrops |
+| *lo³ŋgu¹* | pot | hollow things: pots, houses, canoes |
+| *mbu¹mu¹* | (loan) | round things: fruit, yams, stones, heads, the moons |
+
+The noun phrase keeps the proto order, with the demonstrative last: noun, number, classifier, sense-word. Alignment is still nominative, and the logophoric pronoun *si³* is still used.
+
+| 8.2 | Gloss | Translation |
+|---|---|---|
+| *Yẽ³õ¹ ko¹ tʃe³ɗe¹ se³ ŋa²mo¹ tə¹.* | woman with knife cut meat PFV | The woman cut the meat with a knife. |
+| *Ŋə³mbi¹ ɗu¹ mbu¹mu¹ ni³* | yam two CL.ROUND DEM.SEEN | these two yams |
+| *Kpa³yo¹ gbe² wo³ we¹le³ ʔo².* | leopard DEM.HEARD pass path IPFV | A leopard (I can hear it) is crossing the path. |
+| *Sĩ¹ẽ¹ gbe² ŋa³ mu¹.* | snake DEM.HEARD bite NEG | "The snake you hear does not bite." The proto proverb, word for word. |
+
+**New words.** At the foot of the mountains 8.2 borrowed the miners' vocabulary of [[langfam-022n-1267w|Family 19]], breaking up each Nukhkhē cluster with a copy of the vowel. The root vowel takes high tone, the vowel before it mid, the one after it low: *ki²ri³ti¹* "metal" (*krît*), *ta²ka³ra¹* "hard rock" (*tkâr*), *pu²su³lu¹* "soft rock" (*psûl*), *ku²lu³ŋgu¹* "mine, tunnel" (*kʷlûnk*). These loans brought a new sound, *r*. Miners also took over the Nukhkhē directions, so *ta²ka³ra¹* also means "towards the hard rock". The sea, heard through the trees long before it is seen, is *yo¹ɓu² gbe²*, "the heard water". The heaviest rains of the year are named by the old sound-word, *gbu³gbu³gbu³*.
+
+**Speech and use.**
+- **Drum speech.** With three level tones and gliding ones, 8.2 can be drummed. Villages pass messages on slit drums that copy the tones of a phrase. A drummed message is reported with *gbe²*, "the heard one", like a spirit's voice, and in old belief a drum left out in the rain can speak by itself.
+- **Proverbs and go-betweens** survive almost exactly as in the proto. 8.2 is the only large branch in which a go-between still repeats claims with the logophoric pronoun, and the only one in which calling an elder by the heard demonstrative is still everyday politeness.
+- **Counting the living.** Counting people with the "person" classifier is neutral; counting them with the "seed" classifier is contempt ("small fry"). Spirits are counted as persons, which is a way of keeping on good terms with them.
+
+**Words.**
+
+| Proto-8 | 8.2 | Meaning |
+|---|---|---|
+| \**ɗo²ku¹* | *ɗo²ku¹* | person |
+| \**ye³ŋo¹* | *yẽ³õ¹* | woman |
+| \**ñə²ñə²* | *ñə̃²ə̃²* | mother; father's or mother's sister |
+| \**fa¹ŋi³* | *hã¹ĩ³* | stranger, guest |
+| \**hu²fo¹* | *u²ho¹* | nose |
+| \**ʔo¹ŋu¹* | *ʔõ¹ũ¹* | belly; the seat of feeling |
+| \**ke¹gu²* | *tʃe¹ŋgu²* | bone |
+| \**ha¹ɓa²* | *a¹ɓa²* | skin |
+| \**so²ŋo¹* | *sõ²õ¹* | river |
+| \**fi³ɗa¹* | *hi³ɗa¹* | leaf |
+| \**ha³sə¹* | *a³sə¹* | fire |
+| \**fu¹ʔə²* | *huə¹²* | smoke |
+| \**ŋe³ɗe³* | *ŋe³ɗe³* | star |
+| \**kpu¹ʔa¹* | *kpua¹* | night |
+| \**gu³da¹* | *ŋgu³nda¹* | field, cleared plot |
+| \**ŋə³bi¹* | *ŋə³mbi¹* | yam |
+| \**gbo¹ŋa¹* | *gbõ¹ã¹* | gourd |
+| \**se²ŋe¹* | *sẽ²ẽ¹* | grain beer |
+| \**lo³gu¹* | *lo³ŋgu¹* | pot |
+| \**gba¹ʔa³* | *gbaa¹³* | house |
+| \**kə³ka¹* | *kə³ka¹* | fowl |
+| \**si¹ŋe¹* | *sĩ¹ẽ¹* | snake |
+| \**ɗa³ŋa¹* | *ɗã³ã¹* | red, yellow |
+| \**yu²yu²* | *yu²yu²* | green, blue |
+| \**fu¹* | *hu¹* | that (smelled) |
+
+### Branch 8.3
+
+*About 5 million speakers today, centred around 51°S 73°W, more than 6,500 km south of the homeland, in cold conifer forest and mixed broadleaf forest (mean temperature about 7 °C, with snow every winter). Proto-8.3 was spoken about 2,500 years ago. Rain-fed farming of hardy grain in forest clearings.*
+
+8.3 is the largest of the Austral branches, the farthest from the rainforest that any of the family's languages travelled. It kept two of the three tones and the serial verbs. It turned its sense-words into a gender system and gained a split ergative alignment, and it wore its words down to one syllable: a branch of short, heavy words ending in *x*, *s*, *f* and glottal stops.
+
+**Sound changes** (from `8.3.rules`, in order):
+1. **Mid and low tone merge**, leaving high and low. The other Far Southern branches share this change.
+2. \**ɨ* merges with \**ə*.
+3. \**ɓ* becomes *w*, \**ɗ* becomes *r*. The labial-velars lose their lip closure: \**kp* becomes *k*, \**gb* becomes *g*.
+4. **Syncope.** A low vowel in the first syllable is lost before a high-toned syllable when *l*, *w*, *y* or *r* follows it, making new clusters: \**ve¹le³* becomes *vlé*, \**gbe¹le³* (great moon) becomes *glé*. Before other consonants it weakens to *ə*: \**fa¹ŋi³* becomes *fəŋí*.
+5. **Apocope.** A final low vowel is lost: \**ko³wa¹* becomes *ków*, \**ŋa²mo¹* becomes *ŋam*. Most two-syllable words become one syllable.
+6. **Final hardening.** Consonants left at the end of a word become voiceless fricatives: *k* and *g* become *x*, *t*, *d* and *r* become *s*, *p*, *b* and *v* become *f*. So \**ɗo²ku¹* becomes *rox*, \**ɓi³ɗe¹* becomes *wís*, \**lu¹ve²* becomes *luf*.
+7. High tone is written with an acute accent; low tone is left unmarked.
+
+Apocope made many words sound alike. \**ʔo²fi¹* (bean) and \**ʔo¹kpo¹* (frog) became *ʔof* and *ʔox*, close enough for jokes; \**ɓə¹lo²* (grain) and \**wə²la¹* (sky) both became *wəl*, and the sky was renamed (see *Comparing the branches*).
+
+**Grammar.** Two big changes, both built from old material.
+
+**Genders by sense.** In the open conifer forest, smell carries less and sight carries further. The smelled sense-word fell out of everyday use (see *In the daughters*). The other sense-words were used so often after nouns that they stopped pointing at anything and became obligatory, like an article. Then each noun settled on one of them, whatever the speaker could actually see or hear, and the sense-words became **genders**. Adjectives and the verb's pronoun agree with them.
+
+| Gender | From | Holds |
+|---|---|---|
+| seen, *ní* | \**ni³* this, seen | most tangible things: tools, crops, houses, the land, ordinary people |
+| heard, *ge* | \**gbe²* that, heard | wild animals, spirits, the wind and thunder, elders and in-laws |
+| known, *ʔa* | \**ʔa²* that, known | the dead, the absent, names, times and seasons, words and promises |
+| smelled, *fu* | \**fu¹* that, smelled | game on the trail; used only in hunters' speech |
+
+The far-seen \**wo¹* stays an ordinary demonstrative, *wo*, "that one over there". So a leopard is heard-gender even when it stands in plain sight, an old person is heard-gender out of the old politeness, and a dead man moves into the known gender at his burial. Moving a living person into the known gender is a curse.
+
+**Split ergativity.** For possession 8.3 used the locative: "at me a house is" for "I have a house". This was extended to finished actions: "at the woman the meat is cut" for "the woman has cut the meat". The old postposition \**ɓa¹* (at), now *-wa*, thus became an **ergative** ending, marking the doer of a transitive verb, but only with the completed aspect *tə*. With ongoing and future verbs the subject stays unmarked, as in the proto. Many Earth languages have a split of this kind; the Indo-Iranian languages built theirs the same way.
+
+Word order stays subject–object–verb, serial verbs are still used (*ko* "take" still opens the instrument chain), and the plural is *ra* (\**ɗa²*).
+
+| 8.3 | Gloss | Translation |
+|---|---|---|
+| *Yéŋ ní ŋam ní sé ʔo.* | woman SEEN meat SEEN cut IPFV | The woman is cutting the meat. |
+| *Yéŋ ní-wa kés ní ko ŋam ní sé tə.* | woman SEEN-ERG knife SEEN take meat SEEN cut PFV | The woman cut the meat with a knife. |
+| *Káy ge vlé ní wó ʔo.* | leopard HEARD path SEEN pass IPFV | A leopard is crossing the path. |
+| *Ram ʔa ŋə ge tə mu.* | ghost KNOWN 1SG hear PFV NEG | I did not hear the ghost. (said to deny that a dead man walks) |
+
+**New words.** The proto had no words for snow, frost or long winters. 8.3 built them from old roots: *fé gú* "snow" ("white rain", \**fe³ gbu³*), *kəʔú yow* "ice" ("stone water"), *fé gú ʔal* "winter" ("snow time"), and *kés teŋ* "pine, fir" ("knife tree", for its needles). From the herders of [[langfam-604s-0704w|Family 29]] to the south it borrowed *sér* "frost" (\**sere*) and *túr* "sheep" (\**turu*). The wet season of the proto lost its meaning, and *gú ʔal* ("rain time") now means the muddy thaw of spring.
+
+**Speech and use.**
+- **The hunters' gender.** Hunters still put game on the trail into the smelled gender, *fu*, and switch it to the seen gender once the animal is in view. Using *fu* in the village marks a hunter's boast, or a man pretending to be one.
+- **Winter speech.** During the deep winter, the time of the dead, the dead are not named at all, even with the known gender; people say *ʔal ʔa*, "those of the season".
+- **Bluntness.** With fewer and shorter words, 8.3 speakers have dropped the proto's long proverbs. They are known among their neighbours for plain speech, and a riddle in two syllables passes for wit.
+
+**Words.**
+
+| Proto-8 | 8.3 | Meaning |
+|---|---|---|
+| \**ɗo²ku¹* | *rox* | person |
+| \**ŋu³ɓe¹* | *ŋúw* | man |
+| \**ɓi³ɗe¹* | *wís* | child; nephew, niece |
+| \**gu¹ʔu²* | *guʔ* | father; father's or mother's brother |
+| \**gbo³ʔo¹* | *góʔ* | grandparent; the old ones |
+| \**lu¹ve²* | *luf* | spouse |
+| \**kpo¹lu²* | *kol* | head |
+| \**ɗe³fi¹* | *réf* | eye |
+| \**ta¹kpe²* | *tax* | foot |
+| \**yo¹ɓu²* | *yow* | water |
+| \**gbu³* | *gú* | rain |
+| \**vi³lo¹* | *víl* | forest |
+| \**te¹ŋe²* | *teŋ* | tree |
+| \**kpa¹ʔu³* | *kəʔú* | stone |
+| \**ɗi¹ga²* | *rix* | earth, soil |
+| \**kpu¹ʔa¹* | *kuʔ* | night |
+| \**ŋu²ɓə¹* | *ŋuw* | year |
+| \**ɓə¹lo²* | *wəl* | grain |
+| \**gba¹ʔa³* | *gəʔá* | house |
+| \**ʔo¹kpo¹* | *ʔox* | frog |
+| \**ve¹le³* | *vlé* | path |
+| \**si¹ŋe¹* | *siŋ* | snake |
+| \**ɗa²mo¹* | *ram* | ghost |
+| \**fe³lo¹* | *fél* | luck |
+| \**wu²ɗu¹* | *wus* | ten |
+
+### Branch 8.4
+
+*About 1.5 million speakers today, centred around 33°S 69°W, on a mountainous coast: Mediterranean woodland and scrub, broadleaf forest, pockets of warm rainforest in the valleys, and glaciers on the heights. Three-quarters of its land touches the sea. Proto-8.4 was spoken about 2,300 years ago. Rain-fed farming of grain and vines on terraces, with fishing and gathering.*
+
+8.4 left the Far Southern group early and settled a coast that none of its relatives knew. Of the four large branches it is the most changed. It has no tone at all, its stops have shifted one step along a chain, its verbs carry prefixes, and its clauses begin with the verb.
+
+**Sound changes** (from `8.4.rules`, in order):
+1. **Mid and low tone merge**, as in the other Far Southern branches.
+2. \**ɨ* merges with *i*, \**ə* with *e*.
+3. **Tone becomes length.** Vowels with high tone become long, and then tone is lost: \**ŋa³* "bite" becomes *nā*, while \**ŋa¹* "know" becomes *na*.
+4. (A bookkeeping step in the rules file: \**kp* and \**gb* are set aside so that rule 5 does not touch them.)
+5. **The stop shift**, a chain like the Germanic one: \**p t k* become the fricatives *f θ x* (*θ* as in *thin*); \**b d g* lose their voice and become *p t k*; the implosives \**ɓ ɗ* become plain *b d*. So \**ta¹kpe²* becomes *θakʷe*, \**ke¹gu²* becomes *xeku*, \**ɗo²ku¹* becomes *doxu*.
+6. \**kp* becomes *kʷ*; \**gb* becomes *w*: \**kpa³yo¹* becomes *kʷāyo*, \**gbu³* becomes *wū*.
+7. \**h* and \**ʔ* are lost; like vowels that meet fuse into one long vowel: \**gba¹ʔa³* becomes *wā*, \**gu¹ʔu²* becomes *kū*.
+8. \**ŋ* becomes *n* at the start of a word; \**ñ* becomes *ʎ* (a palatal *l*, as in Italian *gli*).
+
+Long vowels are now the only trace of the old high tone, and they keep a few old contrasts alive: *fū* "smell" beside *fu* (from the smelled demonstrative \**fu¹*), *nā* "bite" beside *na* "know", *wō* "pass" beside *wo* "that, far".
+
+**Grammar.** 8.4's verbs absorbed the serial chain from the front. When the object of the first verb was already known, it was left out, and the two verbs stood side by side: "take cut", "carry come". The first verb then fused onto the second as an **applicative prefix**, which adds an extra participant to the verb. At the same time the free pronouns, which stood just before the verb, fused onto it as **subject prefixes**. Once the verb carried its own subject and its extra participants, the full nouns became optional, and speakers added them after the verb, as afterthoughts ("he-cut-with-it, the woman, the knife, the meat"). That afterthought order became the rule: 8.4 is now **verb–subject–object**, the only verb-initial branch in the family. The aspect particles, already after the verb, became suffixes.
+
+| Prefix or suffix | From | Meaning |
+|---|---|---|
+| *ne-*, *ō-*, *e-*, *sī-* | \**ŋə¹*, \**ho³*, \**e²*, \**sɨ³* | I, you, he or she, he or she (the reported speaker) |
+| *xo-* | \**ko¹* take | with (a tool) |
+| *kʷa-* | \**kpa²* carry | along with |
+| *ve-* | \**ve²* give | for (someone) |
+| *ba-* | \**ɓa¹* at | at, to (a place) |
+| *wō-* | \**wo³* pass | more than |
+| *-o*, *-θe*, *-xā*, *-mu* | \**ʔo²*, \**tə¹*, \**ka³*, \**mu¹* | ongoing, done, will, not |
+| *-fu* | \**fu¹* that, smelled | **mirative**: "so it turns out!", news the speaker did not expect |
+
+The sense-words mostly faded. The smelled one became the mirative ending, a step from "I can tell by the smell" to "I have just found out". The known one, \**ʔa²*, became the definite article *a*, "the", after the noun. The heard one, *we*, survives only as a respectful pronoun for an elder. Alignment stays nominative, and the logophoric pronoun survives as the prefix *sī-*.
+
+| 8.4 | Gloss | Translation |
+|---|---|---|
+| *E-xo-sē-θe yēŋo a xēde namo.* | 3SG-INS-cut-PFV woman DEF knife meat | The woman cut the meat with a knife. |
+| *E-nā-θe-fu siŋe a.* | 3SG-bite-PFV-MIR snake DEF | So the snake did bite after all! |
+| *E-kʷo-θe yēŋo a sī-ba-lī-xā nolo.* | 3SG-say-PFV woman DEF LOG-LOC-go-FUT village | The woman said that she herself would go to the village. |
+
+**New words.** The proto had no word for the sea. 8.4 made one from \**yo¹ɓu² wo³*, "water that goes beyond": *yobuwō*. A glacier is *wū kʷaū*, "rain-stone", a word first used for hail. From the herders of [[langfam-408s-0497w|Family 13]] inland came animals and salt: *kelata* "horse" (\**kelat*), *sepeke* "sheep" (\**chepek*), *sore* "salt" (\**shør*). These came after the stop shift, which is why they keep *k* and *t* as they were. The vine, \**ŋu¹lu¹*, now *nulu*, was the forest liana; on the terraces it is the grapevine.
+
+**Speech and use.**
+- **The mirative in stories.** Storytellers mark each turn of a tale with *-fu*, and a story told without it is flat. Using *-fu* of something the listener has told you is sarcasm: "oh, really!"
+- **Respect without sense.** With the heard demonstrative gone from everyday speech, respect is shown by the pronoun *we* for elders, and by putting the elder's name before the verb, against the normal order, which is felt as old-fashioned and solemn.
+- **Sea taboo.** Fishers at sea do not use the word *yobuwō*, which might call the sea's attention. They say *a*, "the known one", the same word used for the dead.
+
+**Words.**
+
+| Proto-8 | 8.4 | Meaning |
+|---|---|---|
+| \**ɗo²ku¹* | *doxu* | person |
+| \**ŋu³ɓe¹* | *nūbe* | man |
+| \**ye³ŋo¹* | *yēŋo* | woman |
+| \**gu¹ʔu²* | *kū* | father; father's or mother's brother |
+| \**ko³wa¹* | *xōwa* | sibling; cousin |
+| \**kpo¹lu²* | *kʷolu* | head |
+| \**ta¹kpe²* | *θakʷe* | foot |
+| \**ke¹gu²* | *xeku* | bone |
+| \**ɗə³mi¹* | *dēmi* | blood |
+| \**gbu³* | *wū* | rain |
+| \**ha³sə¹* | *āse* | fire |
+| \**yə³wə³* | *yēwē* | sun |
+| \**kpa¹ʔu³* | *kʷaū* | stone |
+| \**te¹ŋe²* | *θeŋe* | tree |
+| \**gba¹ʔa³* | *wā* | house |
+| \**lo³gu¹* | *lōku* | pot |
+| \**ŋa²mo¹* | *namo* | meat |
+| \**gbi³ʔi¹* | *wī* | monkey |
+| \**kpa³yo¹* | *kʷāyo* | leopard |
+| \**fe¹fe³* | *fefē* | bird |
+| \**ʔu³wa³* | *ūwā* | god |
+| \**kpu¹* | *kʷu* | dark, black |
+| \**fe³* | *fē* | light, white |
+| \**kpe³* | *kʷē* | one |
+| \**wu²ɗu¹* | *wudu* | ten |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 8.5 | 710,000 | 19°N 118°W | hot desert; specialist livelihoods | Western group. Lost the word for the wet season, and split the far-seen demonstrative into "far, in view" and "far, at the edge of sight in the heat shimmer". |
+| 8.6 | 660,000 | 37°N 75°W | temperate broadleaf forest; farming | Northern group. Turned tone into voice quality: old low-tone syllables are said with a breathy, murmured voice, the others with a plain voice. |
+| 8.7 | 650,000 | 53°S 81°W | cold conifer coast; specialist livelihoods | Austral group (two tones). A glottal stop fused with the following stop, making a series of ejectives (stops made with a burst of air from the closed throat). |
+| 8.8 | 580,000 | 28°N 72°W | mixed forest, subtropical forest and savanna; farming | Northern group. The heard demonstrative became a definite article. Its word for millet, *su¹ma²lo¹*, was borrowed by [[langfam-307n-0948w|Family 15]] as \**sumal*. |
+| 8.9 | 330,000 | 12°N 83°W | tropical dry forest; farming | A homeland branch and the most conservative: all five sense-words, three tones and the proverb customs, with a fourth, rising tone from lost *h*. |
+| 8.10 | 180,000 | 9°N 88°W | upland rainforest, about 900 m; specialist livelihoods | A homeland branch beside [[langfam-078s-0783w|Family 26]]'s branch 26.2, which lost much of its incorporation under contact with it, and near the Hunkhē of branch 17.6. It split the smelled demonstrative into four, using Hunkhē abstract smell words: "that (smells of kin)", "of a stranger", "of rot", "of smoke". Many of its Hunkhē speakers replace the lip sounds. |
+| 8.11 | 150,000 | 38°N 73°W | broadleaf forest on the coast; farming | Northern group. Lost all final vowels after *l*, *m* and *n*, and uses the far-seen demonstrative for "out at sea". |
+| 8.12 | 130,000 | 8°S 52°W | upland dry forest, about 1,000 m; farming | South-Central group, closest to the Hirkhē heartland. Made the Hirkhē reversal for opposites a regular rule of word-building: saying a root backwards gives its opposite. |
+| 8.13 | 74,000 | 3°S 149°W | coastal rainforest on islands; specialist livelihoods | Island group, with 8.17: the implosives became plain *b* and *d*. A rich vocabulary of reef and canoe words. |
+| 8.14 | 72,000 | 16°S 91°W | wet Mediterranean scrub on a high coast, about 1,500 m; specialist livelihoods | South-Central group. Tone moved one syllable to the right, so each word's tones sit on the syllable after the one that first bore them. |
+| 8.15 | 70,000 | 39°N 73°W | taiga at about 1,000 m, mean temperature below freezing; farming | Northern group, the coldest of all. Final vowels became voiceless (whispered), and snow is "the quiet": the heard demonstrative used as a noun. |
+| 8.16 | 69,000 | 49°S 78°W | conifer coast below an ice sheet; farming | Austral group (two tones). All stops between vowels weakened to fricatives or glides. |
+| 8.17 | 53,000 | 3°S 148°W | karst pinnacles on the coast; farming | Island group, with 8.13: implosives became *b* and *d*. Gained an "echo" demonstrative, "that, heard echoing", from life among the stone towers. |
+| 8.18 | 45,000 | 52°S 76°W | conifer coast; farming | Austral group (two tones). Final nasals were lost, leaving nasal vowels. |
+| 8.19 | 39,000 | 35°N 150°W | alpine meadow above the sea; herding | Western group, the only herders. The heard demonstrative became the call used to bring in the animals, and every herd has its own call-name. |
+| 8.20 | 15,000 | 47°S 76°W | ice-sheet coast; farming | Austral group (two tones). The logophoric pronoun became a plain reflexive, "-self". |
+| 8.21 | none | 19°S 60°W | not recorded | South-Central group, extinct. Known from place names and a few loans in neighbouring languages. |
+| 8.22 | none | 20°S 60°W | not recorded | South-Central group, extinct. Known from place names only; it may have been a dialect of 8.21. |

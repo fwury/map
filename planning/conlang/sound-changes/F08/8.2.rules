@@ -1,0 +1,24 @@
+# Branch 8.2 (west): keeps three tones, implosives and labial-velars; CV syllables kept
+V = i e ɨ a ə o u
+T = ¹ ² ³
+Vf = i e
+# 1. The high central vowel merges with i
+ɨ -> i
+# 2. Plain voiced stops become prenasalised (areal: Family 2 and the west Bēsadō lowlands)
+(?<!g)b => mb
+d => nd
+g(?!b) => ŋg
+# 3. k becomes tʃ before front vowels
+k -> tʃ / _{Vf}
+# 4. v merges with w
+v -> w
+# 5. h is lost; then f weakens to h (a chain shift)
+h -> 0
+f -> h
+# 6. ŋ and ñ between vowels are lost, leaving both vowels nasal
+({V})({T})[ŋñ]({V}) => \1̃\2\3̃
+# 7. A glottal stop between vowels is lost; the vowels fuse into one long syllable that keeps both tones (a contour)
+({V})({T})ʔ\1({T}) => \1\1\2\3
+({V})({T})ʔ({V})({T}) => \1\3\2\4
+# 8. Two equal tones on one syllable are written once
+([¹²³])\1 => \1

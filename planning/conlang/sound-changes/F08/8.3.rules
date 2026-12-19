@@ -1,0 +1,34 @@
+# Branch 8.3 (far south): mid and low tone merge; syncope and apocope; final fricatives
+V = i e ɨ a ə o u
+C = p t k ʔ b d g m n ñ ŋ f v s h l w y r
+# 1. Mid tone merges with low (shared with 8.4, 8.7, 8.16, 8.18, 8.20)
+² -> ¹
+# 2. ɨ merges with ə
+ɨ -> ə
+# 3. Implosives: ɓ becomes w, ɗ becomes r; labial-velars lose their lip closure and become plain velars
+ɓ -> w
+ɗ -> r
+kp -> k
+gb -> g
+# 4. A low vowel before a high syllable is lost after a single consonant if l, w, y or r follows; otherwise it weakens to ə
+^#({C})({V})¹([lwyr])({V})³ => #\1\3\4³
+^#({C})({V})¹({C})({V})³ => #\1ə¹\3\4³
+# 5. A final low vowel is lost
+({V}[¹³])({C})({V})¹#$ => \1\2#
+# 6. Final consonants harden into voiceless fricatives
+k -> x / _#
+g -> x / _#
+t -> s / _#
+d -> s / _#
+p -> f / _#
+b -> f / _#
+v -> f / _#
+r -> s / _#
+# 7. High tone is written with an acute accent; low is unmarked
+a³ => á
+e³ => é
+i³ => í
+o³ => ó
+u³ => ú
+ə³ => ə́
+¹ => 

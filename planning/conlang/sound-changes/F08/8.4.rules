@@ -1,0 +1,43 @@
+# Branch 8.4 (southwest coast): tone lost into vowel length; a stop shift
+V = i e ɨ a ə o u ā ē ī ō ū
+Vs = a e i o u
+Vl = ā ē ī ō ū
+# 1. Mid tone merges with low (shared with the far-southern branches)
+² -> ¹
+# 2. Central vowels merge: ɨ with i, ə with e
+ɨ -> i
+ə -> e
+# 3. High-tone vowels become long; then tone is lost
+{Vs} -> {Vl} / _³
+[¹³] => 
+# 4. Labial-velars are set aside (written Q, G) before the stop shift
+kp -> Q
+gb -> G
+# 5. The stop shift: p t k become f θ x; b d g become p t k; implosives become b d
+p -> f
+t -> θ
+k -> x
+b -> p
+d -> t
+g -> k
+ɓ -> b
+ɗ -> d
+# 6. kp becomes kʷ, gb becomes w
+Q -> kʷ
+G -> w
+# 7. h and ʔ are lost; like vowels then fuse into a long vowel
+h -> 0
+ʔ -> 0
+ā[aā] => ā
+ē[eē] => ē
+ī[iī] => ī
+ō[oō] => ō
+ū[uū] => ū
+a[ā] => ā
+e[ē] => ē
+i[ī] => ī
+o[ō] => ō
+u[ūu] => ū
+# 8. ŋ becomes n at the start of a word; ñ becomes ʎ
+ŋ -> n / #_
+ñ -> ʎ
