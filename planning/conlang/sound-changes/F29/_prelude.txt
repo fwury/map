@@ -1,0 +1,5 @@
+# --- Spelling to sound (not a sound change)
+sh -> š
+ts -> c
+ng -> ŋ
+j -> ǰ

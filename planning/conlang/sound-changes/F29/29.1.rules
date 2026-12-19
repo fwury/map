@@ -1,0 +1,26 @@
+# --- Categories
+V = a e i o u
+C = p t k b d g c ǰ s z š x h m n ŋ l r w y v ɣ
+F = e i
+# --- Spelling to sound (not a sound change)
+sh -> š
+ts -> c
+ng -> ŋ
+j -> ǰ
+# --- Branch 29.1, from about 1,800 years ago
+# 1. Old *h is lost at the start of a word.
+h -> 0 / #_
+# 2. Then *x weakens to h.
+x -> h
+# 3. Voiced stops between vowels weaken: b > v, g > gh (a fricative), d > r.
+b -> v / {V}_{V}
+g -> ɣ / {V}_{V}
+d -> r / {V}_{V}
+# 4. The affricate *ts loses its stop at the start of a word: ts > s.
+c -> s / #_
+# --- Spelling
+c -> ts
+ǰ -> j
+š -> sh
+ɣ -> gh
+ŋ -> ng

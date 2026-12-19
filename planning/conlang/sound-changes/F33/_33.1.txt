@@ -1,0 +1,15 @@
+# --- Branch 33.1, from about 5,000 years ago
+# 1. The long *â is rounded and raised to ô.
+â -> ô
+# 2. The uvular stop *q becomes a glottal stop.
+q -> ʔ
+# 3. Final pairs of consonants are broken up by e: *dagn > dagen.
+({V})({C})({C})# => \1\2e\3#
+# 4. A glottal stop at the end of a syllable is lost and lengthens the vowel before it.
+aʔ({C}|#) => â\1
+iʔ({C}|#) => î\1
+uʔ({C}|#) => û\1
+eʔ({C}|#) => ê\1
+# --- Spelling
+ʔ -> '
+š -> sh

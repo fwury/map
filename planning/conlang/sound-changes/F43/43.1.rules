@@ -1,0 +1,14 @@
+# --- Categories (handshape letters, location vowels, movement letters)
+H = t s k p v f h g r n m l
+L = i e a u o
+M = k r l n s x y
+# --- Proto-Canyon (43.1, 43.5, 43.6, 43.7), about 7,000 years ago
+# C1. Weak drop: a two-handed sign whose hands move the same way loses its second hand.
+#({H})\1({L})({M}) => #\1\2\3
+# --- Branch 43.1, from about 6,000 years ago
+# 1. Lowering: a sign made above the head with a path movement (straight, arc or twist) drops to the head.
+i -> e / _r
+i -> e / _l
+i -> e / _s
+# 2. The claw, when it moves along a path, opens into the bent hand: r > g.
+#r({L})(r|l) => #g\1\2

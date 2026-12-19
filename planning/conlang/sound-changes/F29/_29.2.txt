@@ -1,0 +1,17 @@
+# --- Branch 29.2, from about 1,700 years ago
+# 1. Palatalization: *k and *g become ch and j before e and i; *s becomes sh before i.
+k -> č / _{F}
+g -> ǰ / _{F}
+s -> š / _i
+# 2. Final low vowels *e and *o are lost after a single consonant in words of two or more syllables.
+({V}{C})(e|o)# => \1#
+# 3. *z loses its voice: z > s.
+z -> s
+# 4. *x becomes h before a vowel at the start of a word.
+x -> h / #_
+# --- Spelling
+c -> ts
+č -> ch
+ǰ -> j
+š -> sh
+ŋ -> ng

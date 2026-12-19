@@ -1,0 +1,7 @@
+# --- Proto-Southern (13.2, 13.7), about 3,600 years ago
+# S1. *z loses its voice everywhere and merges with s.
+z -> s
+# S2. Old voiced stops between vowels become fricatives: b > v, d > dh, g is lost.
+b -> v / {V}_{V}
+d -> ð / {V}_{V}
+g -> 0 / {V}_{V}

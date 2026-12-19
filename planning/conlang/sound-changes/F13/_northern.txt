@@ -1,0 +1,7 @@
+# --- Proto-Northern (13.1, 13.4), about 3,800 years ago
+# N1. Old *h is lost.
+h -> 0
+# N2. *kh weakens to h, taking the place of the lost sound.
+x -> h
+# N3. *z becomes r (rhotacism).
+z -> r

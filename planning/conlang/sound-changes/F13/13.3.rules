@@ -1,0 +1,32 @@
+# --- Categories
+V = a e i o y ø ā ē ī ō ū à è ì ò ù å ə ü ö
+C = p t k b d g c č s z š x h m n ŋ l r w j ʔ v ð ɣ f ǰ
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+ch -> č
+sh -> š
+kh -> x
+ts -> c
+ng -> ŋ
+# --- Proto-Western (13.3, 13.6, 13.8, 13.9), about 3,700 years ago
+# W1. *kh hardens to k at the start of a word, merging with k.
+x -> k / #_
+# W2. *sh and *ch merge as sh.
+č -> š
+# --- Branch 13.3, from about 3,200 years ago
+F = i y
+# 1. Palatalization before the high front vowels i and y: k > ch, g > j, s > sh, t > ts.
+k -> č / _{F}
+g -> ǰ / _{F}
+s -> š / _{F}
+t -> c / _{F}
+# 2. Word-final *-n becomes -ng.
+n -> ŋ / {V}_#
+# --- Spelling
+y -> ü
+ø -> ö
+c -> ts
+č -> ch
+ǰ -> j
+š -> sh
+x -> kh
+ŋ -> ng

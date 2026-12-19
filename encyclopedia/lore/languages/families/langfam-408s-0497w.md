@@ -345,3 +345,334 @@ Nouns are cited in their bare form; verbs as roots.
 - **Branch 13.5** (about 530,000, around 63°S 27°W) herds on cold steppe and tundra coast. It is the most conservative branch: it keeps all four evidentials, the duals and the taboo on counting the herd, and it has built dozens of new words for snow, ice and herd animals by age and coat.
 - **Branches 13.8 and 13.9** (about 29,000 and 5,000) are small herding and foraging groups among the glaciers around 41–44°S 72°W. They coined their ice words from \**bøs* (snow) and \**kerip* (stone): "stone-snow" for glacier ice.
 - The family is also spoken by about 112,000 Hirkhē and 5,000 Hunkhē living among its human speakers. Their varieties keep the smelled evidential in full use.
+
+## The branches
+
+Family 13 began to spread about 4,350 years ago. Its branches have had about as long to drift apart as the Semitic languages, or the Turkic languages from one end of their steppe to the other. They are plainly related: anyone who knows two of them can see that *kelat* (in three of them) and *kela'* are the same word for horse, and that *horon*, *sørøn*, *söröng* and *seren* are all "the herd". Over a list of about a hundred basic words, branches in the same group share three-quarters or more as regular cognates, and branches in different groups between half and two-thirds. The speakers are humans, so the language changed at the ordinary human pace.
+
+The branches have still gone different ways. One has tones and glottal stops, one has lost its rounding harmony, one has a new chain of vowels that makes its harmony look like the front–back harmony of Turkish, and one has palatal consonants and a fifth evidential learned from a sign language. One has moved its verb to second place, and one has become ergative. All four keep the core of the proto: suffixes in a fixed order, postpositions, the definite accusative and, in some form, the herders' evidentials.
+
+**Subgrouping.** The branches fall into three groups and one lone branch, each group marked by sound changes that all its members share:
+
+```
+Proto-Family 13 (about 4,350 years ago, 41°S 50°W)
+├── 13.5 (split about 4,000 years ago; the cold south-east coast)
+├── Northern (about 3,800 years ago): *h lost, *kh > h; *z > r
+│   ├── 13.1 (about 3,300 years ago)
+│   └── 13.4 (about 3,200 years ago)
+├── Western (about 3,700 years ago): initial *kh > k; *ch > sh
+│   ├── 13.3 (about 3,200 years ago)
+│   ├── 13.6
+│   └── Glacier: 13.8, 13.9
+└── Southern (about 3,600 years ago): *z > s; *b d g between vowels > v, dh, nothing
+    ├── 13.2 (about 3,100 years ago)
+    └── 13.7
+```
+
+The Northern group followed the grassland north into farmland, the Western group climbed into the high valleys toward the canyon country, and the Southern group went south and west into cold forest. 13.5 left first, along the coast to the south-east, and shares none of the group changes. 13.3 and 13.6 split late and are still close.
+
+### Comparing the branches
+
+All forms below come from regular sound changes (see the rules in `planning/conlang/sound-changes/F13/`). Nouns are given in their bare form, verbs as roots.
+
+| Meaning | Proto | 13.1 | 13.4 | 13.3 | 13.2 |
+|---|---|---|---|---|---|
+| person | \**aret* | *aret* | *are'* | *aret* | *aret* |
+| woman | \**ølyn* | *olun* | *ølyn* | *ölüng* | *elin* |
+| head | \**tøgøs* | *togos* | *tøkø̀s* | *tögös* | *tees* |
+| eye | \**tsik* | *tsikh* | *tsi'* | *tsik* | *tsik* |
+| hand | \**halim* | *alim* | *alim* | *halim* | *halim* |
+| foot | \**tøp* | *top* | *tø'* | *töp* | *tep* |
+| heart | \**ørøk* | *orokh* | *ørø'* | *örök* | *erek* |
+| water | \**shem* | *sem* | *shem* | *shem* | *shem* |
+| river | \**tøløn* | *tolon* | *tøløn* | *tölöng* | *telen* |
+| snow | \**bøs* | *bos* | *pø̀s* | *bös* | *bes* |
+| frost | \**chirik* | *shirikh* | *tsiri'* | *shirik* | *chirik* |
+| sun | \**teren* | *teren* | *teren* | *tereng* | *teren* |
+| night | \**khølyk* | *holuk* | *høly'* | *kölük* | *khelik* |
+| bay (coat) | \**zerek* | *rerekh* | *rere'* | *zerek* | *serek* |
+| horse | \**kelat* | *kelat* | *kela'* | *kelat* | *kelat* |
+| sheep | \**chepek* | *shepekh* | *tsepe'* | *shepek* | *chebek* |
+| wolf | \**bøløk* | *bolokh* | *pø̀lø'* | *bölök* | *belek* |
+| herd | \**sørøn* | *horon* | *sørøn* | *söröng* | *seren* |
+| milk | \**sødøm* | *hodom* | *søtø̀m* | *södöm* | *sedhem* |
+| track | \**izik* | *irikh* | *iri'* | *izik* | *isik* |
+| see | \**tøn-* | *ton-* | *tøn-* | *tön-* | *ten-* |
+| two | \**shøk* | *sokh* | *shø'* | *shök* | *shek* |
+| ten | \**chøn* | *shon* | *tsøn* | *shöng* | *chen* |
+
+The main regular correspondences:
+
+| Proto | 13.1 | 13.4 | 13.3 | 13.2 |
+|---|---|---|---|---|
+| \**h* | lost | lost | h | h |
+| \**kh* | h | h | k at the start of a word; kh elsewhere | kh |
+| \**z* | r | r | z | s |
+| \**s* | h at the start of a word; s elsewhere | s | sh before *i*, *y*; s elsewhere | s |
+| \**sh* | s | sh | sh | sh |
+| \**ch* | sh | ts | sh | ch |
+| \**b d g* | b d g | p t k, with a low tone on the next vowel | b d g | between vowels v, dh, lost |
+| \**p t k* between vowels | p t k | p t k | p t k | b d g |
+| \**k* | k; kh at the end of a word | k; ' at the end of a word | ch before *i*, *y*; k elsewhere | k; g between vowels |
+| \**-n* at the end of a word | n | n | ng | n |
+| \**o ø y* | å o u | o ø y | o ö ü | o (u in a closed last syllable), e, i |
+
+### Branch 13.1
+
+*About 42 million speakers today, two-thirds of the family; centred around 22°S 39°W, about 2,000 km north of the homeland; broadleaf forest, forest-steppe and open steppe at about 600 m, with the cold desert to the south-west; Proto-13.1 spoken about 3,300 years ago; rain-fed farmers of grain, who still keep some herds.*
+
+The Northern herders moved up the grassland into country wet enough for fields. Most of them became farmers within a few centuries. They lived beside the oasis towns of Branch 33.1 of the [[hirkhe]] (Family 33), and to the east beside Branch 20.1 of [[langfam-468s-0306w|Family 20]].
+
+**Sound changes.** After the three shared Northern changes:
+- N1. Old \**h* was lost: \**halim* (hand) > *alim*.
+- N2. \**kh* weakened to *h*, filling the gap: \**khølyk* (night) > *holuk*.
+- N3. \**z* became *r*: \**zerek* (bay) > *rerekh*.
+
+Then, in 13.1 alone:
+1. **A vowel chain shift.** \**o* moved up and back to *å* (the vowel of English *law*), \**ø* took its place as *o*, and \**y* moved back to *u*. The word for felt tent, \**otos*, is now *åtås*; \**tøløn* (river) is *tolon*; \**ølyk* (white) is *oluk*. Harmony survives, but the two sets are now *i e a* against *u o å*, so it looks like the front–back harmony of Turkish.
+2. \**s* at the start of a word became *h*: \**sørøn* (herd) > *horon*, \**sarin* (day) > *harin*.
+3. A push chain followed: \**sh* became *s*, and \**ch* became *sh*. So \**shør* (salt) is *sor* and \**chepek* (sheep) is *shepekh*.
+4. A *k* at the end of a word became the fricative *kh*: \**izik* (track) > *irikh*.
+
+**Grammar.**
+- **The verb comes second.** Branch 20.1 to the east puts the verb in second place in a main clause and at the end of a subordinate one. 13.1 took the same rule. The first place can hold the subject, the object, or a word of time or place. The trade went both ways: 20.1 took its trace evidential from 13.1 at the same time.
+- **The dual is gone except in pronouns.** *Ngenkit* (we two) and *hirkit* (you two) survive, but nouns and verbs have only singular and plural.
+- **The smelled evidential faded.** With \**h* lost, \**-hEr* became *-er* (*-or* in rounded words). It now sounds close to the accusative *-en*, and farmers had less use for it than herders. It survives in the trackers' trade and in one common word, *hedirer*, "a raid, I smell it", used for any trouble on the way. Seen *-me*, traced *-sikh* and reported *-ran* remain in full use.
+
+| 13.1 | Gloss | Translation |
+|---|---|---|
+| *Ngen tonhung kelaten.* | I see-PST-1SG horse-ACC | I saw the horse. |
+| *Kelat harhisikh shalakhtim.* | horse go-PST-TRACED fold-ABL | The horse has left the fold (its tracks show it). |
+
+**New words.**
+- From Branch 33.1 of the Hirkhē, words for oases, wells and salt: *tawip* (oasis, 33.1 *tawîf*; 13.1 has no *f*), *bakhul* (well with a windlass, 33.1 *baxûl*), *shikel* (rock salt as a trade good, 33.1 *shikel*). The inherited *sor* is still the word for salt at the table.
+- For the fields: *pirinjalat* (field, "grain pasture"), and *dalashor-* (to plough, "drive the earth"), from *dalas* and *hor-*.
+- *Olun* came to mean both "woman" and "smoke" when \**h* was lost. Smoke is now *ret-olun*, "fire's smoke", and *olun* alone is a woman.
+
+**Speech and use.**
+- **Asking after the fields.** Greetings moved from the herd to the harvest: *Pirinjalatir tålås ej?* "Is your field fat?" The answer must still name a small flaw.
+- **Traces in law.** The traced evidential became the language of boundary disputes. A witness who says that a neighbour moved a boundary stone *-sikh* claims to have read it from marks in the soil, and must show them.
+
+**Words.**
+
+| Proto | 13.1 | Meaning |
+|---|---|---|
+| \**aret* | *aret* | person |
+| \**tsemir* | *tsemir* | man |
+| \**ølyn* | *olun* | woman |
+| \**pisek* | *pisekh* | child |
+| \**øtøs* | *otos* | father |
+| \**tøgøs* | *togos* | head |
+| \**halim* | *alim* | hand |
+| \**ørøk* | *orokh* | heart |
+| \**shem* | *sem* | water |
+| \**zegen* | *regen* | spring, well |
+| \**bøs* | *bos* | snow |
+| \**khølyk* | *holuk* | night |
+| \**sarin* | *harin* | day |
+| \**shør* | *sor* | salt |
+| \**kelat* | *kelat* | horse |
+| \**chepek* | *shepekh* | sheep |
+| \**sørøn* | *horon* | herd |
+| \**chalak* | *shalakh* | fold, pen |
+| \**otos* | *åtås* | felt tent |
+| \**pirin* | *pirin* | grain |
+| \**izik* | *irikh* | track |
+| \**sar-* | *har-* | go |
+| \**tøn-* | *ton-* | see |
+| \**kham-* | *ham-* | eat |
+| \**sabar* | *habar* | five |
+
+### Branch 13.4
+
+*About 5.4 million speakers today; centred around 15°S 50°W, the family's farthest reach north; broadleaf forest and taiga in uplands at about 1,300 m, with 800 mm of rain; Proto-13.4 spoken about 3,200 years ago; rain-fed farmers almost entirely.*
+
+13.4 split from 13.1 and went further north into the forested uplands, among the farmers of Branch 1.4 of [[langfam-461n-0234e|Family 1]]. Its speakers gave up herding almost completely, and many of them descend from Family 1 farmers who took up the herders' language.
+
+**Sound changes.** After the shared Northern changes (N1–N3, see Branch 13.1):
+1. **Tones.** The voiced stops lost their voice and left a low tone on the next vowel, written with a grave accent: \**dalas* (earth) > *tàlas*, \**biret* (year) > *pìre'*. The old \**p t k* leave the vowel unmarked. Since \**z* had already become *r*, it left no tone. This is how tone arose in many languages of south-east Asia.
+2. A stop at the end of a word became a glottal stop, written ': \**chepek* (sheep) > *tsepe'*, \**byrøt* (nose) > *pỳrø'*.
+3. \**ch* and \**ts* merged as *ts*: \**chirik* (frost) > *tsiri'*.
+4. \**w* became *v*: \**wakash* (caravan) > *vakash*.
+
+13.4 keeps the six vowels and the rounding harmony of the proto.
+
+**Grammar.**
+- **An ergative.** Family 1 marks the doer of an action, not the one acted on. Its speakers, learning 13.4, did the same with the nearest suffix they had: the ablative \**-tIm* ("from"), since the doer is where the action comes from. In 13.4 the ablative marks the subject of a verb with an object; the subject of a verb without one stays bare. The same path, from "from" to the doer's case, is known on Earth.
+- **The accusative follows life, not definiteness.** The accusative \**-En* now marks living objects (people and animals) and leaves out things, whether definite or not. This copies the line between the living and the rest in the genders of Family 1.
+- The four evidentials remain, with the smelled one as *-er*.
+
+| 13.4 | Gloss | Translation |
+|---|---|---|
+| *Pø̀lø'tym tsepe'en hamhier.* | wolf-ERG sheep-ACC eat-PST-SMELLED | A wolf has eaten the sheep (I can smell it). |
+| *Tsemirtim keri' ophime.* | man-ERG stone take-PST-SEEN | The man took the stone (I saw it). |
+
+**New words.**
+- From Branch 1.4: *tùkàr* (millet), from \**dugar*, and *kìsam* (upland cattle), from \**gizam*. Both words came to 1.4 from the Hirkhē. The voiced stops of the loans were heard as low tone, the same sound a native *d* or *g* had become.
+- *Tsiri' pakan* "frost tree", for the conifers of the taiga.
+
+**Speech and use.**
+- **The envy-glance falls on fields.** The *nini'* now strikes crops, and a farmer never praises a field before the harvest is in. Asked about the crop, they say *Pirin tø̀nør* "the grain is whole", the old answer about the herd.
+- **Tone and calling.** Calls across a valley are sung on the word's own tones, so a name can be recognised far off even when its consonants are lost.
+
+**Words.**
+
+| Proto | 13.4 | Meaning |
+|---|---|---|
+| \**aret* | *are'* | person |
+| \**ølyn* | *ølyn* | woman |
+| \**gøzøk* | *kø̀rø'* | elder sibling |
+| \**tøgøs* | *tøkø̀s* | head |
+| \**byrøt* | *pỳrø'* | nose |
+| \**dalim* | *tàlim* | tongue |
+| \**tøp* | *tø'* | foot |
+| \**bøs* | *pø̀s* | snow |
+| \**zegen* | *rekèn* | spring, well |
+| \**biret* | *pìre'* | year |
+| \**dalas* | *tàlas* | earth, soil |
+| \**kerip* | *keri'* | stone |
+| \**bøgøn* | *pø̀kø̀n* | bull |
+| \**bøløk* | *pø̀lø'* | wolf |
+| \**chepek* | *tsepe'* | sheep |
+| \**sødøm* | *søtø̀m* | milk |
+| \**pirin* | *pirin* | grain |
+| \**dønør* | *tø̀nør* | whole |
+| \**dib-* | *tìp-* | come |
+| \**zib-* | *rip-* | drink |
+| \**hob-* | *op-* | take |
+| \**sabar* | *sapàr* | five |
+| \**zøbøl* | *røpø̀l* | hundred |
+
+### Branch 13.3
+
+*About 7.4 million speakers today; centred around 31°S 66°W, in the high country west of the homeland; taiga, with scrub and steppe, at about 1,600 m and a mean of 4.5 °C; Proto-13.3 spoken about 3,200 years ago; rain-fed farmers of hardy grain, with herders and traders.*
+
+The Western herders climbed into the high valleys between the Hirkhē deserts and the canyon country of the [[yappakhkhe]] ([[langfam-229s-0615w|Family 43]]). 13.3 grew up on the trade routes. Many of its speakers learned the canyon trade sign of Branch 43.1, used by every people of the area for markets and for talk with the Yappakhkhē.
+
+**Sound changes.** After the two shared Western changes:
+- W1. \**kh* hardened to *k* at the start of a word: \**khølyk* (night) > *kölük*, \**kham-* (eat) > *kam-*.
+- W2. \**ch* and \**sh* merged as *sh*: \**chepek* (sheep) > *shepek*.
+
+Then, in 13.3 alone:
+1. **Palatalization** before the high front vowels *i* and *y*: *k* became *ch*, *g* became *j*, *s* became *sh* and *t* became *ts*. So \**kirik* (lamb) is *chirik*, \**kirem* (son-in-law) *chirem*, \**sirin* (father's sister) *shiring* and \**tizen* (blessing) *tsizeng*. Before *e* and *a*, nothing changed: \**kelat* is still *kelat*.
+2. A final \**-n* became *-ng*: \**tøløn* (river) > *tölöng*, \**teren* (sun) > *tereng*.
+
+13.3 keeps all six vowels and the rounding harmony; they are written *ü* and *ö* in this branch.
+
+**Grammar.**
+- **A fifth evidential, "shown by hand".** News passed along the trade routes in sign gets its own suffix, *-lIm* (*-lim*, *-lüm*), worn down from \**halim* (hand): *Wakash sarkhilim* "The caravan has left (I was shown it in sign)". In strength it ranks just above the reported *-zan*: a sign seen with one's own eyes is better than words heard, but it is still someone else's news.
+- **Classifiers.** The canyon sign counts things with handshapes for kinds of thing. 13.3 speakers began to do the same in speech, putting a classifier noun between a numeral and its noun: *aret* (person) for people, *töp* (foot) for four-legged animals, *kerip* (stone) for lumps and loads, *terek* (hide) for flat things, *jünük* (wool) for threads, ropes and paths. *Irim töp kelat* is "three horses", literally "three foot horse".
+- The dual, all four old evidentials and the definite accusative are kept.
+
+| 13.3 | Gloss | Translation |
+|---|---|---|
+| *Shök töp kelat jalatse halchitme.* | two CL.FOOT horse pasture-LOC be-DU-SEEN | Two horses are in the pasture (I see them). |
+| *Wakash sarkhilim.* | caravan go-PST-SHOWN | The caravan has left (I was shown it in sign). |
+
+**New words.**
+- *Bös-pakang* "snow tree" for fir and larch, and *kerip-tölöng* "stone river" for a canyon.
+- Words went out as well. Branch 8.4 of [[langfam-084n-0920w|Family 8]], on the coast to the south-west, took *kelata* (horse), *sepeke* (sheep) and *sore* (salt) from 13.3 *kelat*, *shepek* and *shör*.
+
+**Speech and use.**
+- **The son-in-law speaks with his hands.** The rule that a man and his wife's father never speak to each other still holds. Where both know the trade sign, they now sign instead, with the *-lim* evidential when the matter is retold: hands are not a voice, so nobody has spoken.
+- **Market sign.** At a market, a bargain struck in sign is binding, and a trader who later denies it is treated like one who lies with the seen evidential.
+
+**Words.**
+
+| Proto | 13.3 | Meaning |
+|---|---|---|
+| \**aret* | *aret* | person |
+| \**ølyn* | *ölüng* | woman |
+| \**kirem* | *chirem* | spouse; son-in-law |
+| \**tøgøs* | *tögös* | head |
+| \**halim* | *halim* | hand |
+| \**tøp* | *töp* | foot |
+| \**kerip* | *kerip* | stone |
+| \**tøløn* | *tölöng* | river |
+| \**chirik* | *shirik* | frost |
+| \**bøs* | *bös* | snow |
+| \**pakan* | *pakang* | tree |
+| \**ken* | *keng* | sky |
+| \**khølyk* | *kölük* | night |
+| \**kirik* | *chirik* | lamb |
+| \**chepek* | *shepek* | sheep |
+| \**shør* | *shör* | salt |
+| \**jynyk* | *jünük* | wool |
+| \**terek* | *terek* | hide |
+| \**tizen* | *tsizeng* | blessing, luck |
+| \**kham-* | *kam-* | eat |
+| \**khedir-* | *kedir-* | raid |
+| \**irim* | *irim* | three |
+| \**chøn* | *shöng* | ten |
+
+### Branch 13.2
+
+*About 8.6 million speakers today; centred around 53°S 67°W, far to the south-west; broadleaf and conifer forest, with Mediterranean scrub, at about 330 m and a mean of 8 °C; Proto-13.2 spoken about 3,100 years ago; rain-fed farmers, with some forest crafts.*
+
+The Southern herders went into cold forest country, cleared fields and settled. Their neighbours were the farmers of Branch 8.3 of [[langfam-084n-0920w|Family 8]] and Branch 2.3 of [[langfam-009s-1129w|Family 2]].
+
+**Sound changes.** After the two shared Southern changes:
+- S1. \**z* lost its voice and merged with *s*: \**zerek* > *serek*.
+- S2. Voiced stops between vowels weakened: *b* > *v*, *d* > *dh* (as in English *this*), and *g* was lost: \**seber* (blue-roan) > *sever*, \**adar* (summer) > *adhar*, \**bøgøn* (bull) > *been*.
+
+Then, in 13.2 alone:
+1. **Lenition, second wave.** Once the old voiced stops had moved out of the way, the voiceless ones became voiced between vowels: \**chepek* > *chebek*, \**haper* (dog) > *haber*, \**lepet* (thin) > *lebet*. This is the same chain as in Welsh.
+2. \**o* became *u* in a closed last syllable: \**otos* (felt tent) > *odus*, \**tolos* (fat) > *tolus*.
+3. **The end of rounding harmony.** *y* and *ø* lost their rounding and became *i* and *e*: \**tøløn* (river) > *telen*, \**ølyk* (white) > *elik*. With *u* from rule 2, 13.2 has five vowels, *i e a o u*.
+4. *ng* at the start of a word became *n*: \**ngen* (I) > *nen*.
+
+**Grammar.**
+- **Fixed suffixes.** With the rounded front vowels gone, nothing was left to harmonize. Every suffix took one fixed form, mostly the unrounded one: accusative *-en*, genitive *-ir*, dative *-kha*, ablative *-tim*, plural *-nas*.
+- **The traced evidential became a perfect.** A herder reads tracks after the event, so "traced" came to mean "has happened, and the result is here". *-shik* now marks the perfect, and with things the speaker did not see it still carries a hint of "apparently", as the Turkish perfect in *-miş* does.
+- **Seen and smelled merged.** The smelled *-her* fell out of use, and the seen *-me* now covers anything the speaker witnessed with any sense. 13.2 has a three-way system: witnessed *-me*, reported *-san*, and none for one's own deeds.
+- **Coat words became colours.** \**zerek* (bay) is simply *serek* "red", *cheger* (dun) is "yellow", *sever* (blue-roan) is "blue".
+
+| 13.2 | Gloss | Translation |
+|---|---|---|
+| *Belek chebeken khamshik.* | wolf sheep-ACC eat-PRF | The wolf has eaten the sheep (it seems). |
+| *Kelat chalaktim sarkhime.* | horse fold-ABL go-PST-WIT | The horse left the fold (I saw it go). |
+
+**New words.**
+- *Kesten* (pine), from 8.3 *kés teŋ* "knife tree".
+- *Hesik* (nose), from *hes-* (sniff) with the noun ending of *isik* (track). It replaced *biret*, which had fallen together with *biret* (year).
+
+**Speech and use.**
+- **Southern loans to Family 2.** Branch 2.3 took its rounding harmony and the words *kelat-xa* (horse) and *cepek-xa* (sheep) from the Southern herders, before 13.2 itself lost harmony. The lender was most likely the ancestor of 13.7, which kept both rounding and the old *p* (see *Smaller branches*).
+- **Herd talk without herds.** The greeting about the herd survives as a formula, *Seren tolus ej?* "Is the herd fat?", asked even of townspeople who own no animals, and still answered with a flaw.
+
+**Words.**
+
+| Proto | 13.2 | Meaning |
+|---|---|---|
+| \**aret* | *aret* | person |
+| \**ølyn* | *elin* | woman |
+| \**øtøs* | *edes* | father |
+| \**tøgøs* | *tees* | head |
+| \**byrøt* | *biret* | nose (replaced, see New words) |
+| \**tøløn* | *telen* | river |
+| \**zegen* | *seen* | spring, well |
+| \**bøs* | *bes* | snow |
+| \**khølyk* | *khelik* | night |
+| \**zerek* | *serek* | bay; now "red" |
+| \**chøkør* | *cheger* | dun; now "yellow" |
+| \**seber* | *sever* | blue-roan; now "blue" |
+| \**ølyk* | *elik* | white |
+| \**bøgøn* | *been* | bull |
+| \**chepek* | *chebek* | sheep |
+| \**haper* | *haber* | dog |
+| \**sødøm* | *sedhem* | milk |
+| \**otos* | *odus* | felt tent |
+| \**tolos* | *tolus* | fat |
+| \**lepet* | *lebet* | thin |
+| \**sabar* | *savar* | five |
+| \**zøbøl* | *sevel* | hundred |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 13.5 | 530,000 | 63°S 27°W | cold steppe and tundra on the coast; herders | The most conservative branch. It keeps all four evidentials, the duals and the taboo on counting the herd, and it has dozens of new words for snow, ice and herd animals by age and coat. Its words keep the proto shape, *mørøk* (cow) and *sødøm* (milk); from these the seafarers of Branch 34.2 of [[langfam-070n-0098w|Family 34]] took *molóko* and *soɗómu* when they began to keep cattle. |
+| 13.6 | 410,000 | 28°S 63°W | forest-steppe and broadleaf forest at about 1,300 m; farmers and herders | Western; close to 13.3, but without its palatalization. Uses the canyon trade sign less, and has no fifth evidential. |
+| 13.7 | 51,000 | 53°S 66°W | conifer forest; farmers | Southern, beside 13.2, but it kept rounding harmony and the old *p t k* between vowels (*chepek*, not *chebek*). Lender of harmony and herd words to Branch 2.3 of Family 2. |
+| 13.8 | 29,000 | 44°S 72°W | alpine meadow and glacier; herders and foragers | Western, Glacier group. Ice words built from \**bøs* (snow) and \**kerip* (stone): "stone-snow" is glacier ice. |
+| 13.9 | 5,000 | 41°S 72°W | ice sheet; herders and foragers | Western, Glacier group. Shares the stone-snow words of 13.8, and counts herds by the old pebble pouches, never aloud. |

@@ -1,0 +1,18 @@
+# --- Branch 13.3, from about 3,200 years ago
+F = i y
+# 1. Palatalization before the high front vowels i and y: k > ch, g > j, s > sh, t > ts.
+k -> č / _{F}
+g -> ǰ / _{F}
+s -> š / _{F}
+t -> c / _{F}
+# 2. Word-final *-n becomes -ng.
+n -> ŋ / {V}_#
+# --- Spelling
+y -> ü
+ø -> ö
+c -> ts
+č -> ch
+ǰ -> j
+š -> sh
+x -> kh
+ŋ -> ng

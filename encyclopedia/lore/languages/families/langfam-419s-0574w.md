@@ -309,3 +309,227 @@ The proto-language is older than [[langfam-408s-0497w|Family 13]], whose human h
 - **Branch 33.3** (about 770,000, around 36°S 43°W) fishes in the salt lakes of the desert as well as herding. Having no inherited fish words, it built them from the CaCCân pattern ("little ones of the salt water") and borrowed others from Family 13.
 - **Branch 33.6** (about 350,000, around 27°S 54°W), herders and irrigators on high steppe, lives beside the Yappakhkhē. On moonlit nights its caravans now use Yappakhkhē hand signs instead of the murmured night form, which is quieter still.
 - **Branches 33.7 and 33.9** (about 300,000 and 120,000, around 40°S 56–60°W) remain near the homeland and are the most conservative. Their speakers still call the names of the caravan aloud at dawn.
+
+## The branches
+
+The family is at least 9,000 years old, as old as any family in the world, and its branches are as far apart as the branches of Afroasiatic. The [[hirkhe]] live to about a hundred and twenty, and long-lived speakers pass their speech on over fewer generations, so their languages change somewhat more slowly than human ones. Even so, the two largest branches, 33.1 and 33.2, would not be taken for relatives at first hearing. In everyday speech they share only about a third of their basic words. The rest have been replaced by loans or new words, or have moved in meaning. What ties them together are the pronouns, the root-and-pattern system (worn down in one branch, strengthened in the other), the caravan words, and regular correspondences such as \**q* : *'* : *k* and \**k* : *k* : *h*.
+
+**Subgrouping.**
+
+```
+Proto-Family 33 (9,000 years ago or more, 42°S 57°W)
+├── Eastern (about 7,000 years ago): *p > f; *ġ > g
+│   ├── Oasis (about 5,000 years ago)
+│   │   ├── 33.1 (about 3,500 years ago)
+│   │   ├── 33.4
+│   │   └── 33.11, 33.12
+│   └── Salt-lake (about 5,500 years ago): 33.3, 33.5, 33.8
+├── Upland (about 6,000 years ago): *k > h; *q > k
+│   ├── 33.2 (about 4,500 years ago)
+│   └── 33.6
+└── Homeland branches (no shared changes): 33.7, 33.9, 33.10
+```
+
+The Eastern Hirkhē went north-east across the desert toward the oases and salt lakes. The Upland Hirkhē went north into higher, colder steppe. The homeland branches never left the old caravan country around 40°S 56–64°W. They share no changes with each other, and each may have split off on its own.
+
+### Comparing the branches
+
+All forms come from regular sound changes (see `planning/conlang/sound-changes/F33/`). A dagger (†) marks an inherited word that is no longer the everyday word; the replacement is given in the branch's section.
+
+| Meaning | Proto | 33.1 | 33.2 |
+|---|---|---|---|
+| person | \**tamy* | *tamey* | *tamy* |
+| man | \**xidn* | *xiden* | *xëdn* |
+| woman | \**qaly* | *'aley* | *kaly* |
+| brother | \**kemis* | *kemis* | *hëmës* |
+| head | \**qumd* | *'umed* | *këmd* |
+| eye | \**pisl* | *fisel* | *pësl* |
+| hand | \**xamt* | *xamet* | *xamt* |
+| heart | \**laxd* | *laxed* | *laxd* |
+| blood | \**zafr* | *zafer* | *zafr* |
+| frost | \**qirx* | *'irex* | *kërx* |
+| water | \**dagn* | *dagen* | *dagn* |
+| well | \**baxûl* | *baxûl* | *baxul* |
+| salt | \**shikl* | *shikel* | *shëhl* |
+| stone | \**kimt* | *kimet* | *hëmt* |
+| star | \**yilq* | *yilê* | *yëlk* |
+| sun | \**hurp* | *huref* | *hërp* |
+| night | \**xawsh* | *xawesh* | *xawsh* |
+| camel | \**barġ* | *bareg* | *barġ* |
+| dog | \**hadr* | *hader* † | *hadr* |
+| path | \**saxk* | *saxek* | *saxh* |
+| ghost, "listener" | \**luqs* | *lu'es* | *lëks* |
+| see | \**xazap* | *xazaf* | *xadhap* |
+| die | \**sapax* | *safax* | *sapax* |
+| one | \**qad* | *'ad* | *kad* |
+| ten | \**tilb* | *tileb* | *tëlb* |
+
+The patterns survive in both branches, but they look very different. Here is the root \**q-r-x* (cold, frost) in six patterns:
+
+| Meaning | Proto | 33.1 | 33.2 |
+|---|---|---|---|
+| froze (CaCaC) | \**qarax* | *'arax* | *karax* |
+| is freezing (CiCâC) | \**qirâx* | *'irôx* | *kërax* |
+| cold (CaCîC) | \**qarîx* | *'arîx* | *karix* |
+| one who freezes (CâCiC) | \**qârix* | *'ôrix* | *karëx* |
+| frosts (CuCûC) | \**qurûx* | *'urûx* | *kërux* |
+| a little frost (CaCCân) | \**qarxân* | *'arxôn* | *karxan* |
+
+The main regular correspondences:
+
+| Proto | 33.1 | 33.2 |
+|---|---|---|
+| \**p* | f | p |
+| \**q* | ' (glottal stop); at the end of a syllable, a long vowel | k |
+| \**k* | k | h |
+| \**ġ* | g | ġ |
+| \**z* | z | z; dh between vowels |
+| short \**i e u* | i e u | all ë (a short central vowel) |
+| long \**â î û ê* | ô î û ê | a i u e (short) |
+| final pair of consonants | broken up by *e*: \**dagn* > *dagen* | kept: *dagn* |
+
+### Branch 33.1
+
+*About 3.6 million speakers today, nearly half the family; centred around 30°S 39°W, on the north-eastern edge of the desert; cold desert and thornscrub with steppe at its rim, about 380 m up, with 240 mm of rain; Proto-33.1 spoken about 3,500 years ago; oasis farmers, caravaners and traders.*
+
+The Eastern Hirkhē reached the oases of the north-east and settled them. When the herders of Family 13 came north (see [[langfam-408s-0497w|Family 13]], Branch 13.1), the oasis towns became their markets. Proto-33.1 was spoken at the start of that contact, and its daughters have been under Family 13 influence ever since.
+
+**Sound changes.** After the two Eastern changes:
+- E1. \**p* became *f*: \**pisl* (eye) > *fisel*, \**pirt* (load) > *firet*.
+- E2. The voiced uvular \**ġ* moved forward to *g*: \**barġ* (camel) > *bareg*.
+
+Then, in 33.1 alone:
+1. The long \**â* was rounded to *ô*: \**sâxik* (guide) > *sôxik*, \**wakâsh* (caravan) > *wakôsh*. A shift of the same kind turned Semitic *ā* into *ō* in Phoenician and Hebrew.
+2. The uvular stop \**q* became a glottal stop, written ': \**qumd* (head) > *'umed*.
+3. A final pair of consonants was broken up by *e*: \**dagn* (water) > *dagen*, \**xamt* (hand) > *xamet*.
+4. A glottal stop at the end of a syllable was lost and lengthened the vowel before it: \**yilq* (star) > *yilê*, \**habaq* (raided) > *habâ*.
+
+**Grammar.**
+- **Weak roots.** Rule 4 gave many roots a long vowel where a *q* had been. *Habâ* (raided) now looks like a word with two consonants and a long vowel, and speakers began to treat such roots that way, as Arabic and Hebrew treat roots with a weak consonant. A whole class of verbs now changes its long vowel instead of a lost consonant.
+- **A plural suffix.** Family 13 plurals take a suffix, *-nar* in 13.1. 33.1 took the suffix, at first for borrowed words (*kelatnar*, horses) and then for most native nouns. Broken plurals survive for people, animals and the old caravan words: *hubbô'* (raiders), *burûg* (camels), *yulû'* (stars).
+- **A traced evidential.** Beside the witnessed *ta* and the reported *gun*, 33.1 took a third particle, *sik*, from the Family 13 traced evidential (13.1 *-sikh*). Caravan guides use it for what they read in the sand.
+- **The night form became jargon.** Oasis farmers sleep at night and trade by day with humans, so the night form fell out of common use. It survives only on the caravans, as a set of fixed night words and formulas, not as a whole register.
+
+| 33.1 | Gloss | Translation |
+|---|---|---|
+| *Sôxik burûga daggan ta.* | guide camel.PL-ACC water.CAUS.PFV WIT | The guide watered the camels (I saw it). |
+| *Kelatnar dalaxu sik.* | horse-PL go.PFV-3PL TRACED | The horses have gone (their tracks show it). |
+
+**New words.**
+- **From Family 13**, hundreds of words for animals, food and farm work: *kelat* (horse), *horon* (herd), *shepex* (sheep, 13.1 *shepekh*), *aper* (dog, 13.1 *aper*), *pirin* (grain). Through these loans *p* came back into the language, thousands of years after it had become *f*. *Aper* has replaced the inherited *hader*, which now means a jackal.
+- **For the oases:** *dagnôn* (irrigation channel), "a little water", from the root \**d-g-n* in the CaCCân pattern.
+- *'Arrax*, "made it freeze", now means "kept (food) cool". Oasis Hirkhē keep storerooms cold by resting in them, drawing the heat out of the air, and hire themselves out to do it.
+
+**Speech and use.**
+- **Day manners for strangers.** The long greetings of the proto are kept, but are shortened for human traders, who find them slow. The oldest Hirkhē present still speaks first among Hirkhē.
+- **Dawn on the caravans only.** The guide's dawn roll call, which "takes back" each name from the listeners, is now said only on caravans that travelled by night. In the oasis towns nobody calls names at dawn.
+
+**Words.**
+
+| Proto | 33.1 | Meaning |
+|---|---|---|
+| \**tamy* | *tamey* | person |
+| \**qaly* | *'aley* | woman |
+| \**zalqân* | *zal'ôn* | child |
+| \**dawaġ* | *dawag* | father |
+| \**rimq* | *rimê* | spouse |
+| \**sâxik* | *sôxik* | caravan guide |
+| \**hâbiq* | *hôbî* | raider |
+| \**qumd* | *'umed* | head |
+| \**pisl* | *fisel* | eye |
+| \**shanq* | *shanê* | ear |
+| \**sagp* | *sagef* | foot |
+| \**dagn* | *dagen* | water |
+| \**tawîf* | *tawîf* | oasis |
+| \**qinz* | *'inez* | thornbush |
+| \**libâd* | *libôd* | sky |
+| \**yilq* | *yilê* | star |
+| \**zibâk* | *zibôk* | the small moon |
+| \**miqrân* | *mîrôn* | kid |
+| \**wakâsh* | *wakôsh* | caravan |
+| \**pirt* | *firet* | load |
+| \**habaq* | *habâ* | raid |
+| \**lapaq* | *lafâ* | drink |
+| \**paqar* | *fa'ar* | count |
+| \**labuq* | *labû* | five |
+
+### Branch 33.2
+
+*About 1.4 million speakers today; centred around 33°S 57°W, north of the homeland; cold desert and high steppe at about 730 m, with only 140 mm of rain and a mean of about 10 °C; Proto-33.2 spoken about 4,500 years ago; caravaners and herders of camels and goats.*
+
+The Upland Hirkhē moved north onto higher, colder ground and kept to the old life of caravans and herds. Of all the branches, 33.2 uses the night form most.
+
+**Sound changes.** After the two Upland changes:
+- U1. **The night leaks into the day.** \**k* became *h*, as it does in the night form: \**kimt* (stone) > *hëmt*, \**kemis* (brother) > *hëmës*. Speakers who spend half their lives murmuring by night began to say *k* the night way by day too.
+- U2. The uvular stop \**q* moved forward and took the place of *k*: \**qumd* (head) > *këmd*, \**qaly* (woman) > *kaly*.
+
+Then, in 33.2 alone:
+1. Short \**i*, \**e* and \**u* fell together as a short central vowel, written *ë* (the vowel of English *about*): \**pisl* (eye) > *pësl*, \**lumay* (mother) > *lëmay*.
+2. The long vowels lost their length: \**libâd* (sky) > *lëbad*, \**baxûl* (well) > *baxul*.
+3. \**z* became *dh* between vowels: \**xazap* (see) > *xadhap*, \**ezi* (I) > *ëdhë*.
+
+**Grammar.**
+- **Patterns of a and ë.** After rules 1 and 2 the patterns are carried by two kinds of vowel: full ones (*a*, and *i u e* from old long vowels) and the reduced *ë*. The system is still alive: *karax* (froze), *kërax* (is freezing), *karix* (cold), *karëx* (one who freezes), *kërux* (frosts). Speakers have extended it, making new words from roots by pattern more freely than any other branch.
+- **Evidentials on the verb.** The day particles fused with the verb into endings: witnessed *-ta*, reported *-gën*. The night particle *shu*, "heard in the dark", became a day ending too, *-shë*, for anything known only by sound, by day or by night.
+- **Pronouns dropped.** The night form leaves out pronouns. 33.2 does so by day as well, and the verb endings carry the person.
+
+| 33.2 | Gloss | Translation |
+|---|---|---|
+| *Yëluka xadhapë.* | star.PL-ACC see.PFV-1SG | I saw the stars. |
+| *Hëbbak tawif tër yamatushë.* | raider.PL oasis to arrive.PFV-3PL-HEARD | Raiders have come to the oasis (I heard them). |
+| *Sahn nëhul sa.* | water sweet.place WIT | Water at the well (I saw it). (night form) |
+
+**The night form.** It is kept in full. It preserves the old sounds: by night, old \**q* still becomes *x* and old \**k* becomes *h*, though by day both have moved. So the night form is a record of the sounds of Proto-Upland, kept because it is learned as a set of words, not made fresh from the day form.
+
+**New words.**
+- *Karxan*, "a little frost", is the frost-ring left by a resting Hirkhē, and is now the word for a night's camp.
+- Words with *k* came back in loans from the human herders of Family 13 to the west, such as *kelat* (horse). Native words have no *k* except from old \**q*.
+
+**Speech and use.**
+- **The night is creeping into the day.** Elders say the change of *k* to *h* shows that the listeners are gaining ground, and children who murmur by day are told to speak up.
+- **The dawn roll call** is kept on every caravan, and in the herding camps too.
+- **Grief.** A mourner speaks the night form indoors for a month after a death, as in the proto, and in 33.2 for a full year after the death of a parent.
+
+**Words.**
+
+| Proto | 33.2 | Meaning |
+|---|---|---|
+| \**tamy* | *tamy* | person |
+| \**qaly* | *kaly* | woman |
+| \**kemis* | *hëmës* | brother |
+| \**lumay* | *lëmay* | mother |
+| \**sâxik* | *saxëh* | caravan guide |
+| \**hâbiq* | *habëk* | raider |
+| \**qumd* | *këmd* | head |
+| \**hulk* | *hëlh* | mouth |
+| \**qisht* | *kësht* | bone |
+| \**hamz* | *hamz* | body-heat |
+| \**qirx* | *kërx* | frost |
+| \**dalk* | *dalh* | dune |
+| \**tilz* | *tëlz* | gypsum |
+| \**shikl* | *shëhl* | salt |
+| \**kimt* | *hëmt* | stone |
+| \**libâd* | *lëbad* | sky |
+| \**zibâk* | *zëbah* | the small moon |
+| \**maqr* | *makr* | goat |
+| \**wakâsh* | *wahash* | caravan |
+| \**zunâq* | *zënak* | the gods |
+| \**xazap* | *xadhap* | see |
+| \**tazam* | *tadham* | herd |
+| \**kiraz* | *hëraz* | nine |
+| \**hamk* | *hamh* | three |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 33.3 | 770,000 | 36°S 43°W | cold desert with salt lakes; herders and fishers | Salt-lake group. Having no inherited fish words, it built them from the CaCCân pattern ("little ones of the salt water") and borrowed others from Family 13. |
+| 33.4 | 500,000 | 32°S 45°W | cold desert and steppe at about 690 m; caravaners and herders | Oasis group, like 33.1, but it kept the night form in full. Long *â* became *ô* as in 33.1. |
+| 33.5 | 410,000 | 35°S 26°W | cold desert by the eastern sea; herders | Salt-lake group, the farthest east. Final pairs of consonants were cut to one: \**dagn* > *dag*. |
+| 33.6 | 350,000 | 27°S 54°W | high steppe at about 1,450 m; herders and irrigators | Upland group, with 33.2: *k* > *h*. Beside the [[yappakhkhe]], its caravans use Yappakhkhē hand signs on moonlit nights instead of the murmured night form. |
+| 33.7 | 300,000 | 40°S 56°W | cold desert near the homeland; caravaners and herders | Homeland branch, among the most conservative. The caravan names are still called aloud at dawn. |
+| 33.8 | 150,000 | 43°S 43°W | thornscrub and cold desert; caravaners and herders | Salt-lake group. Uvular *x* became *h*, so the night form and day form share more sounds than anywhere else. |
+| 33.9 | 120,000 | 41°S 60°W | cold desert and thornscrub; caravaners | Homeland branch, the most conservative; still calls the names at dawn. The likely lender of \**shikl* (salt), \**baxûl* (well) and \**qinz* (thornbush) to Branch 2.4 of [[langfam-009s-1129w|Family 2]], whose speakers heard *x* as *q*. |
+| 33.10 | 91,000 | 38°S 64°W | cold desert, scrub and steppe; caravaners | Homeland branch. Its speakers learned the hill farmers' tongue of Family 2 as well, and took a few of its class suffixes for loanwords. |
+| 33.11 | 19,000 | 29°S 34°W | cold desert oases; irrigators and traders | Oasis group, the closest relative of 33.1. |
+| 33.12 | 3,300 | 27°S 34°W | steppe; herders | Oasis group. Went back from oasis life to herding, and rebuilt a full night form from the caravan jargon. |

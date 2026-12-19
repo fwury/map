@@ -1,0 +1,16 @@
+# --- Branch 33.2, from about 4,500 years ago
+# 1. Short *i, *e and *u fall together as a short central vowel, ə (written ë).
+i -> ə
+e -> ə
+u -> ə
+# 2. The long vowels lose their length: â > a, î > i, û > u, ê > e.
+â -> a
+î -> i
+û -> u
+ê -> e
+# 3. *z becomes dh between vowels.
+z -> ð / {V}_{V}
+# --- Spelling
+ə -> ë
+ð -> dh
+š -> sh

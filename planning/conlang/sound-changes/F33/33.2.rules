@@ -1,0 +1,27 @@
+# --- Categories
+V = a e i u â ê î û ô ə
+S = a e i u
+C = p b t d k g q f s z š x ġ h m n l r w y ʔ ʕ θ ð
+# --- Spelling to sound (not a sound change)
+sh -> š
+# --- Proto-Upland (33.2, 33.6), about 6,000 years ago
+# U1. Night sounds leak into the day form: *k becomes h, as it does by night.
+k -> h
+# U2. The uvular stop moves forward: *q becomes k, filling the gap.
+q -> k
+# --- Branch 33.2, from about 4,500 years ago
+# 1. Short *i, *e and *u fall together as a short central vowel, ə (written ë).
+i -> ə
+e -> ə
+u -> ə
+# 2. The long vowels lose their length: â > a, î > i, û > u, ê > e.
+â -> a
+î -> i
+û -> u
+ê -> e
+# 3. *z becomes dh between vowels.
+z -> ð / {V}_{V}
+# --- Spelling
+ə -> ë
+ð -> dh
+š -> sh

@@ -1,0 +1,19 @@
+# --- Branch 13.2, from about 3,100 years ago
+# 1. Lenition, second wave: old voiceless stops between vowels become voiced.
+p -> b / {V}_{V}
+t -> d / {V}_{V}
+k -> g / {V}_{V}
+# 2. *o is raised to u in a closed final syllable.
+o -> u / _{C}#
+# 3. Rounding harmony breaks down: the front rounded vowels lose their rounding, y > i and ø > e.
+y -> i
+ø -> e
+# 4. Word-initial *ng becomes n.
+ŋ -> n / #_
+# --- Spelling
+c -> ts
+č -> ch
+š -> sh
+x -> kh
+ð -> dh
+ŋ -> ng

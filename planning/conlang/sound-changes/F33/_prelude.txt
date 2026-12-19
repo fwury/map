@@ -1,0 +1,2 @@
+# --- Spelling to sound (not a sound change)
+sh -> š

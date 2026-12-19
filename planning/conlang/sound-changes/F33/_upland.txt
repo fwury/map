@@ -1,0 +1,5 @@
+# --- Proto-Upland (33.2, 33.6), about 6,000 years ago
+# U1. Night sounds leak into the day form: *k becomes h, as it does by night.
+k -> h
+# U2. The uvular stop moves forward: *q becomes k, filling the gap.
+q -> k

@@ -285,3 +285,183 @@ Numbers are decimal: 1 \**tok*, 2 \**gimi*, 3 \**yoz*, 4 \**kemel*, 5 \**poxo*, 
 - **Sub-branch 29.1.2** (about 450,000, around 58°S 90°W, on tundra and cold coasts) still herds and keeps the most Gawikhē words.
 - **Branch 29.2** (about 2.5 million, in conifer forest around 44°S 59°W) became mostly farmers. Its herd collective turned into an ordinary plural for every noun, and its harmony is weakening.
 - **Branch 29.3** (about 410,000, on tundra around 67°S 62°W) lives almost entirely by herding. It keeps every part of the system and has split the herd collective for snow-deer into a "drove" on the move and a "herd" at rest.
+
+## The branches
+
+Family 29 is the youngest of the large and medium families. It began to spread only about 2,200 years ago, and its branches are about as far apart as the Romance languages: a speaker of one can pick out many words in another, as a Spaniard can in Italian or Romanian, but cannot follow a conversation. Nearly all basic words are still shared, and the differences lie mostly in sound changes and in a few grammatical shifts. The speakers are humans, so the language changed at the ordinary human pace.
+
+**Subgrouping.** The three branches split at nearly the same time, when the herders spread out from the southern grasslands in three directions. None of them shares a change with another, so they are three equal branches of the family:
+
+```
+Proto-Family 29 (about 2,200 years ago, 60°S 70°W)
+├── 29.1 (about 1,800 years ago): across the sea to Selidō
+├── 29.2 (about 1,700 years ago): north into the conifer forest
+└── 29.3 (about 1,800 years ago): the tundra coast
+```
+
+### Comparing the branches
+
+All forms come from regular sound changes (see `planning/conlang/sound-changes/F29/`). A dagger (†) marks a word that is no longer the everyday word.
+
+| Meaning | Proto | 29.1 | 29.2 |
+|---|---|---|---|
+| person | \**dulu* | *dulu* | *dulu* |
+| man | \**tsozon* | *sozon* | *tsoson* |
+| child | \**budi* | *buri* | *budi* |
+| mother's brother | \**kodo* | *koro* | *kod* |
+| father's sister | \**tsiki* | *siki* | *tsichi* |
+| brother | \**gedo* | *gero* | *jed* |
+| head | \**tubu* | *tuvu* | *tubu* |
+| eye | \**gilu* | *gilu* | *jilu* |
+| hand | \**tseme* | *seme* | *tsem* |
+| foot | \**sibu* | *sivu* | *shibu* |
+| fire | \**hiri* | *iri* | *hiri* |
+| snow | \**heze* | *eze* | *hes* |
+| night | \**hese* | *ese* | *hes* † |
+| wind | \**xoyo* | *hoyo* | *hoy* |
+| sun | \**kuri* | *kuri* | *kuri* |
+| lamb; the small moon | \**dibi* | *divi* | *dibi* |
+| sheep | \**turu* | *turu* | *turu* |
+| cow | \**sheko* | *sheko* | *shek* |
+| ram | \**gobo* | *govo* | *gob* |
+| wolf | \**sirix* | *sirih* | *shirix* |
+| see | \**tsuk* | *suk* | *tsuk* |
+| die | \**xuru* | *huru* | *huru* |
+| four | \**kemel* | *kemel* | *chemel* |
+| five | \**poxo* | *poho* | *pox* |
+
+The main regular correspondences:
+
+| Proto | 29.1 | 29.2 |
+|---|---|---|
+| \**h* at the start of a word | lost | h |
+| \**x* | h | h at the start of a word; x elsewhere |
+| \**b d g* between vowels | v r gh | b d g |
+| \**ts* at the start of a word | s | ts |
+| \**k g* before *e*, *i* | k g | ch j |
+| \**s* before *i* | s | sh |
+| \**z* | z | s |
+| final \**-e*, \**-o* after one consonant | kept | lost |
+
+### Branch 29.1
+
+*About 6 million speakers today, two-thirds of the family; centred around 51°S 122°W on Selidō, far west of the homeland across the sea; forest-steppe, grassland and Mediterranean scrub at about 230 m, cool and dry (5 °C, 330 mm); Proto-29.1 spoken about 1,800 years ago; half farmers, half herders.*
+
+The herders who became 29.1 crossed the sea to Selidō with their flocks and took grazing land from the farmers of [[langfam-364s-1178w|Family 27]]. Many of those farmers stayed and learned the herders' language, so 29.1 is a herders' language with a farmers' vocabulary for fields and grain.
+
+**Sound changes.**
+1. \**h* at the start of a word was lost: \**hiri* (fire) > *iri*, \**hiji* (daughter) > *iji*.
+2. Then \**x* weakened to *h*: \**xoyo* (wind) > *hoyo*, \**sirix* (wolf) > *sirih*.
+3. Voiced stops between vowels weakened: *b* > *v*, *d* > *r* (a tap, as in Spanish *pero*) and *g* > *gh* (a soft fricative): \**tubu* (head) > *tuvu*, \**kodo* (mother's brother) > *koro*, \**turu-gun* (a few sheep) > *turughun*. The same weakening happened in Spanish.
+4. \**ts* at the start of a word lost its stop: \**tsozon* (man) > *sozon*, \**tsuk* (see) > *suk*.
+
+**Grammar.**
+- **An article.** The pronoun \**ale* (he, she, it), shortened to *al*, came to stand before a noun as a definite article: *al turu* "the sheep". The Family 27 farmers had an article, and missed it. This is how the Romance articles grew from Latin *ille*.
+- **Fields counted like flocks.** The herd collective now also counts standing crops: *nama-shir* is "a field of grain", and *yoz nama-shir* "three fields". The herders' habit of counting units, not heads, passed to the grain.
+- **The verb begins to move.** Proto-29.1 is still subject–object–verb, but in stories a verb of motion can come first: *Dem-pe ale* "He came". Family 27 and [[langfam-390s-1450w|Family 5]] both put the verb first, and the later western languages of 29.1 went further. They also took the shown-or-real particles of Family 5 (\**onath* "seen in truth", \**fenu* "shown").
+
+| 29.1 | Gloss | Translation |
+|---|---|---|
+| *Ore al turu-shir-mi kot-pe-n.* | 1SG the sheep-HERD-OBJ take-PFV-1SG | I took the flock of sheep. |
+| *Ashe ulul-suh dem-yol-re.* | 3PL river-FROM come-IPFV-3PL | They are coming from the river. |
+
+**New words.**
+- From Family 27: *tsirpa* (grain), from \**ciṛpa*, and *tana* (field), from \**ṭaaṉa*. *Tsirpa* keeps its *ts*, so it was borrowed after rule 4, when the Family 27 farmers had already begun to shift.
+- *Nolo-shir*, "a herd of lakes", for the sea the herders crossed.
+- Words went the other way as well. About 1,800 years ago, as Proto-29.1 took shape, Branch 27.2 of Family 27 borrowed its herding words: *sheko* (cow), *turu* (sheep), *pishi* (cheese), *loko* (felt), *yuku* (wool), *woso* (milk) and the herd suffix *-shir*, and with them its first *s* and *sh*. *Yuku* comes from \**yuxu* before rule 2 made it *yuhu*, with *x* heard as *k*; *woso* is \**ozo* fitted to Family 27, which has no *z* and begins no word with a vowel. Branch 2.9 of [[langfam-009s-1129w|Family 2]] took up herding and the herd collective from 29.1 speakers.
+
+**Speech and use.**
+- **Counting sheaves.** The fear of counting heads passed to the harvest: sheaves are counted by the field, never one by one, and a reaper who counts aloud is thought to invite blight.
+- **The call form at sea.** The long-distance call form, root alone with the last vowel drawn out, was used between boats on the crossing, and is still the way ferrymen hail each other.
+
+**Words.**
+
+| Proto | 29.1 | Meaning |
+|---|---|---|
+| \**dulu* | *dulu* | person |
+| \**tsozon* | *sozon* | man |
+| \**imil* | *imil* | woman |
+| \**budi* | *buri* | child |
+| \**epo* | *epo* | father |
+| \**hiji* | *iji* | daughter |
+| \**tubu* | *tuvu* | head |
+| \**obe* | *ove* | mouth |
+| \**tseme* | *seme* | hand |
+| \**dobo* | *dovo* | heart |
+| \**tsiwi* | *siwi* | water |
+| \**hidu* | *iru* | cold |
+| \**neme* | *neme* | ewe; the great moon |
+| \**dibi* | *divi* | lamb; the small moon |
+| \**pesek* | *pesek* | grass |
+| \**tsalat* | *salat* | pasture |
+| \**gobo* | *govo* | ram |
+| \**bodok* | *borok* | bull |
+| \**yuxu* | *yuhu* | wool |
+| \**tsoxo* | *soho* | tent |
+| \**hilun* | *ilun* | count |
+| \**xol* | *hol* | say |
+| \**zibir* | *zivir* | shear |
+
+### Branch 29.2
+
+*About 2.5 million speakers today; centred around 44°S 59°W, north of the homeland; conifer forest, forest-steppe and Mediterranean scrub at about 240 m, cool and dry (5 °C, 370 mm); Proto-29.2 spoken about 1,700 years ago; mostly farmers, with some herders.*
+
+29.2 went north into the conifer forest, between Branch 13.2 of [[langfam-408s-0497w|Family 13]] to the south-west, Branch 2.4 of [[langfam-009s-1129w|Family 2]], and the [[hirkhe]] of the homeland branches of [[langfam-419s-0574w|Family 33]] (33.7, 33.9). Most of its speakers became farmers.
+
+**Sound changes.**
+1. **Palatalization.** *k* and *g* became *ch* and *j* before *e* and *i*, and *s* became *sh* before *i*: \**kemel* (four) > *chemel*, \**gedo* (brother) > *jed*, \**sibu* (foot) > *shibu*.
+2. **Final low vowels were lost.** A final *e* or *o* after a single consonant dropped: \**sheko* (cow) > *shek*, \**tseme* (hand) > *tsem*, \**epo* (father) > *ep*. The high vowels *i* and *u* stayed: \**turu* (sheep) is still *turu*.
+3. \**z* lost its voice: \**suzi* (blood) > *susi*, \**yoz* (three) > *yos*.
+4. \**x* at the start of a word became *h*: \**xuru* (die) > *huru*.
+
+**Grammar.**
+- **The herd collective became a plural.** Farmers had little need for flocks as units. *-shIr* now marks any number above a few, for every noun: *shek-sher* is simply "cows", *dulu-shir* "people". The paucal *-gUn* stays for two to about five.
+- **Harmony is weakening.** Rule 2 took away the low vowel at the end of many roots, and with it the clue to which suffixes they take: *shek* (cow) takes low suffixes (*shek-me*), but nothing in *shek* shows it. Children learn the suffix set word by word, and in the forest dialects the high set is spreading.
+
+| 29.2 | Gloss | Translation |
+|---|---|---|
+| *Od shek-sher-me kot-pe-n.* | 1SG cow-PL-OBJ take-PFV-1SG | I took the cows. |
+| *Tsuri turu-gun-mi tsuk-pi-x.* | 2SG sheep-PAUC-OBJ see-PFV-2SG | You saw a few sheep. |
+
+**New words.**
+- From the Hirkhē: *shikil* (salt), from \**shikl*, and *baxul* (well), from \**baxûl*.
+- *Hes* meant both "snow" (\**heze*) and "night" (\**hese*) after rule 2. Night is now *sox*, "the black", from \**zoxo*.
+- Branch 8.3 of [[langfam-084n-0920w|Family 8]] took *sér* (frost) and *túr* (sheep) from early 29.2 *ser* and *turu*.
+
+**Speech and use.**
+- **Asking after the fields.** The herders' greeting \**Turu-shir hesel-a?* "Are the flocks well?" became *Nama hesel-a?* "Is the grain well?"
+- **Herd words for people.** With the collective now a plain plural, *dulu-shir* is no longer an insult. The insult moved to the paucal: calling a family "a few people", *dulu-gun*, says they are too few to matter.
+
+**Words.**
+
+| Proto | 29.2 | Meaning |
+|---|---|---|
+| \**dulu* | *dulu* | person |
+| \**tsozon* | *tsoson* | man |
+| \**epo* | *ep* | father |
+| \**tsiki* | *tsichi* | father's sister |
+| \**gedo* | *jed* | brother |
+| \**gilu* | *jilu* | eye |
+| \**sibu* | *shibu* | foot |
+| \**obe* | *ob* | mouth |
+| \**heze* | *hes* | snow |
+| \**sere* | *ser* | frost |
+| \**neme* | *nem* | ewe; the great moon |
+| \**dere* | *der* | tree |
+| \**kosho* | *kosh* | larch |
+| \**giri* | *jiri* | day |
+| \**poro* | *por* | year |
+| \**turu* | *turu* | sheep |
+| \**sheko* | *shek* | cow |
+| \**nuzu* | *nusu* | dog |
+| \**geren* | *jeren* | leather |
+| \**loko* | *lok* | felt |
+| \**nose* | *nos* | know |
+| \**noko* | *nok* | sleep |
+| \**zoxo* | *sox* | black |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 29.3 | 410,000 | 67°S 62°W | tundra on the coast; herders of snow-deer and sheep | The most conservative branch. It keeps every part of the herd number system, and has split the collective for snow-deer into a "drove" on the move and a "herd" at rest. |

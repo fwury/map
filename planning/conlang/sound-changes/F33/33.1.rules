@@ -1,0 +1,26 @@
+# --- Categories
+V = a e i u â ê î û ô ə
+S = a e i u
+C = p b t d k g q f s z š x ġ h m n l r w y ʔ ʕ θ ð
+# --- Spelling to sound (not a sound change)
+sh -> š
+# --- Proto-Eastern (33.1, 33.3, 33.4, 33.5, 33.8, 33.11, 33.12), about 7,000 years ago
+# E1. *p becomes f everywhere, merging with f.
+p -> f
+# E2. The voiced uvular *ġ moves forward to a velar g.
+ġ -> g
+# --- Branch 33.1, from about 5,000 years ago
+# 1. The long *â is rounded and raised to ô.
+â -> ô
+# 2. The uvular stop *q becomes a glottal stop.
+q -> ʔ
+# 3. Final pairs of consonants are broken up by e: *dagn > dagen.
+({V})({C})({C})# => \1\2e\3#
+# 4. A glottal stop at the end of a syllable is lost and lengthens the vowel before it.
+aʔ({C}|#) => â\1
+iʔ({C}|#) => î\1
+uʔ({C}|#) => û\1
+eʔ({C}|#) => ê\1
+# --- Spelling
+ʔ -> '
+š -> sh

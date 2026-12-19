@@ -1,0 +1,7 @@
+# --- Branch 43.1, from about 6,000 years ago
+# 1. Lowering: a sign made above the head with a path movement (straight, arc or twist) drops to the head.
+i -> e / _r
+i -> e / _l
+i -> e / _s
+# 2. The claw, when it moves along a path, opens into the bent hand: r > g.
+#r({L})(r|l) => #g\1\2

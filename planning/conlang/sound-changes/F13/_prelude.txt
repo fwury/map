@@ -1,0 +1,6 @@
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+ch -> č
+sh -> š
+kh -> x
+ts -> c
+ng -> ŋ

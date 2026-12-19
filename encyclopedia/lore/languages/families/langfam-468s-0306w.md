@@ -420,7 +420,7 @@ The words that branch 1.2 of Family 1 took from 20.1's forebears were borrowed b
 | \**Ła teg kobnune-sik.* | the sheep fall-DOWN-PST.3SG-TRACE | The sheep fell down the slope (I can see from the traces). |
 
 **New words.**
-- \**-sik* (traced) and \**izik* (track), both from Family 13 (\**-shIk*, \**izik*).
+- \**-sik* (traced) and \**izik* (track), both from Family 13 (\**-shIk*, \**izik*), taken before Family 13's northern branches turned *z* into *r* (13.1 now has *irikh*).
 - \**kela* (summer pasture, from \**kkælla*) came to mean an upland field, and \**nula* (winter pasture) a valley farm.
 - \**sida* (forest) and \**fora* (tree), inherited, became the commonest nouns of the land; words for the subtropical trees of the valleys are new compounds of \**fora*.
 

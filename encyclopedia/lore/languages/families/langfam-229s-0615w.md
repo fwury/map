@@ -293,3 +293,214 @@ The vocabulary is that of canyon farmers, herders and silk-workers. It has signs
 - **Branch 43.3** (about 490,000, around 28°S 63°W), in cold desert and alpine meadow, has the largest lower stream: over twenty sources of knowledge, including "seen by another Yappakhkhē whose hands I saw".
 - **Branch 43.5** (about 68,000, around 20°S 58°W) lives in basalt and lava-river country beside the Talin, and has a set of signs for the colours and movements of Talin crests.
 - **Branches 43.6 and 43.7** (about 1,600 and 400) live on high ice above 3,000 m. Signing in heavy mittens, they have lost most finger-based handshapes, and the clicks have grown into a fuller system that carries some words.
+
+## The branches
+
+The family is at least 9,000 years old, and its branches are as far apart as those of Afroasiatic, or further. Signers of 43.1 and 43.2 cannot follow each other without long practice, and only about a quarter of their signs are still recognisably the same. The rest have been replaced, or have changed so much in shape, place and movement that only a comparison of the regular changes shows the link. Sign languages change in their own ways. Signs drift toward the centre of the signing space and toward the body; two-handed signs drop a hand; rare handshapes give way to common ones; and a sign that once looked like its meaning wears into an arbitrary form. The Yappakhkhē have added changes of their own, because they have two pairs of hands to share the work between.
+
+The changes below were found the same way as sound changes in spoken languages: by comparing the living sign languages, the old woven and carved records, and the signs borrowed by neighbours. They are regular. A handshape, a location or a movement changes in the same way in every sign where it occurs in the same setting. They are written with the transcription of the proto (handshape, then location, then movement) and were worked out with the same tool as the spoken families (`planning/conlang/sound-changes/F43/`).
+
+**Subgrouping.**
+
+```
+Proto-Family 43 (9,000 years ago or more, 23°S 61°W)
+├── Canyon (about 7,000 years ago): weak drop
+│   ├── 43.1 (about 6,000 years ago)
+│   ├── 43.5
+│   └── Ice: 43.6, 43.7
+└── Southern (about 7,000 years ago): the silk-drawing spin becomes a twist
+    ├── 43.2 (about 5,500 years ago)
+    ├── 43.3
+    └── 43.4
+```
+
+The Canyon group stayed in and around the basalt canyons of the homeland. The Southern group moved south onto the cold desert and high steppe, where some of them gave up silk-drawing from the wrist and spun silk onto spindles instead.
+
+### Comparing the branches
+
+All 43.2 signs are made with the lower hands (see Branch 43.2), so they are written with the degree sign. Doubled first letters mean both hands of the pair.
+
+| Meaning | Proto | 43.1 | 43.2 |
+|---|---|---|---|
+| a Yappakhkhē | \**ssa* | *ssa* | *°ssa* |
+| person | \**pal* | *pal* | *°pal* |
+| Hirkhē | \**hes* | *hes* | *°tas* |
+| Hunkhē | \**gel* | *gel* | *°nal* |
+| father | \**kek* | *kek* | *°kak* |
+| grandfather | \**kik* | *kik* | *°kak* |
+| brother | \**vak* | *vak* | *°vak* |
+| daughter | \**nun* | *nun* | *°nun* |
+| spouse | \**mmal* | *mal* | *°mmal* |
+| eye | \**pe* | *pe* | *°pa* |
+| silk | \**luy* | *luy* | *°lus* |
+| cloth | \**tton* | *ton* | *°tton* |
+| bridge | \**ttol* | *tol* | *°ttol* |
+| house | \**gga* | *gga* | *°nna* |
+| canyon | \**hhur* | *hur* | *°ttur* |
+| cliff | \**hir* | *her* | *°tar* |
+| river | \**hul* | *hul* | *°tul* |
+| water | \**nux* | *nux* | *°nux* |
+| rain | \**fir* | *fer* | *°var* |
+| sun | \**sin* | *sin* | *°san* |
+| day | \**ttex* | *tex* | *°ttax* |
+| tree | \**vir* | *ver* | *°var* |
+| herd beast | \**ror* | *gor* | *°nor* |
+| climb | \**rir* | *ger* | *°nar* |
+| see | \**sel* | *sel* | *°sal* |
+| go | \**vor* | *vor* | *°vor* |
+| die | \**pux* | *pux* | *°pux* |
+
+The main regular correspondences:
+
+| Proto | 43.1 | 43.2 |
+|---|---|---|
+| a two-handed sign with a movement (\**ttol*, \**hhur*) | one hand (*tol*, *hur*) | both lower hands (*°ttol*, *°ttur*) |
+| a two-handed sign held still (\**tto*, \**gga*) | both hands | both lower hands |
+| above the head (*i*), with a straight, arc or twist movement | at the head (*e*) | at the chest (*a*) |
+| above the head (*i*), otherwise | above the head | at the chest |
+| at the head (*e*) | at the head | at the chest |
+| edge hand *h* | *h* | flat hand *t* |
+| bent hand *g* | *g* | cupped hand *n* |
+| claw *r* | bent hand *g* when moving along a path; claw otherwise | cupped hand *n* |
+| three fingers *f* | *f* | two fingers *v* |
+| spin *y* | *y* | twist *s* |
+
+### Branch 43.1
+
+*About 2.6 million signers today, two-thirds of the family; centred around 20°S 60°W, in the canyon heartland; grassland, broadleaf and subtropical forest on the plateaus and canyon floors at about 820 m, with 820 mm of rain; Proto-43.1 signed about 6,000 years ago; terrace farmers, silk-workers, bridge-builders and interpreters.*
+
+43.1 holds the old canyon towns hung on silk cables. Its signers deal with every people around them, and its upper stream is the base of the canyon trade sign. That two-handed sign is used by the [[hirkhe]] of Branch 16.3 of [[langfam-022s-0566w|Family 16]], by the human herders of [[langfam-408s-0497w|Family 13]] (Branch 13.3 above all), and, in a local form shaped by 43.2, by the Hirkhē caravans of Branch 33.6 of [[langfam-419s-0574w|Family 33]] on moonlit nights.
+
+**Sign changes.** After the one Canyon change:
+- C1. **Weak drop.** A two-handed sign in which both hands make the same movement lost its second hand: \**ttol* (bridge, both flat hands arcing forward) > *tol*, \**hhur* (canyon) > *hur*, \**mmal* (spouse) > *mal*, \**ttex* (day) > *tex*. Signs held still with both hands kept them: *tto* (plain), *gga* (house). Human sign languages such as ASL and BSL show the same change.
+
+Then, in 43.1 alone:
+1. **Lowering.** A sign made above the head with a path movement (straight, arc or twist) dropped to the head: \**fir* (rain, three fingers moving down from above) > *fer*, \**vir* (tree) > *ver*, \**hir* (cliff) > *her*, \**pis* (ghost) > *pes*. Signs held or circling above the head kept their height, since their meaning is "up there": *sin* (sun), *nin* (great moon), *ssi* (the gods), *kik* (grandfather).
+2. **The claw opens.** A claw moving along a path became the bent hand: \**ror* (herd beast, the claw walking forward) > *gor*, \**rir* (climb) > *ger* (after rule 1).
+
+**Grammar.**
+- **The free hand holds the place.** Weak drop left one upper hand idle in many signs. 43.1 signers use it to hold a locus, the job the lower hands had in the proto (\**°pu*). This freed the lower stream to carry more.
+- **Aspect in the lower stream.** A source sign held through the clause now means the event is ongoing; the same sign closed with a tap on the final click means it is complete. So *°po* is "I see it happening", and *°pok* "I saw it happen, and it is over". Source and aspect are signed together, in one movement of the lower hands.
+- **Signs that point outward.** The trade sign carries only the upper stream. Over the centuries, 43.1 has moved some lower-stream meanings into the upper hands so that outsiders can follow: a question is now also shown by the upper hands opening toward the person asked.
+
+| Upper hands | Lower hands | Gloss | Translation |
+|---|---|---|---|
+| *gor·L vor·L→ ǃ* | *°pok* | beast(left) go(from-left) ǃ / SEEN.DONE | The herd beast went off (I saw it go). |
+| *tol·F gal ǃ* | *°lo* | bridge(far) build ǃ / FELT.ON.LINE | They are building a bridge over there (I feel it on the cable). |
+
+**New signs.**
+- *Tta nux*, "field water", for an irrigated terrace, and *ver sax*, "warm tree", for the fruit trees of the warm canyon floors.
+- *Tal pax*, "human telling", for the trade sign itself: the way of signing used with outsiders.
+
+**Speech and use.**
+- **The interpreter's still hands.** The proto rule that an interpreter holds *°ma* ("I was told") through the whole exchange is now a sworn duty in 43.1 towns. An interpreter's lower hands are watched by the Yappakhkhē on both sides.
+- **The private stream.** Outsiders see only the upper hands. At markets, 43.1 signers comment on the deal with their lower hands while they bargain with the upper ones. Doing so in front of a trader who cannot read it is thought shabby, and among themselves it is a common joke.
+
+**Words.**
+
+| Proto | 43.1 | Meaning |
+|---|---|---|
+| \**pal* | *pal* | person |
+| \**tal* | *tal* | human |
+| \**kek* | *kek* | father |
+| \**kik* | *kik* | grandfather |
+| \**mmal* | *mal* | spouse |
+| \**luy* | *luy* | silk |
+| \**lor* | *lor* | thread, cable |
+| \**llas* | *las* | weave |
+| \**tton* | *ton* | cloth |
+| \**ttol* | *tol* | bridge |
+| \**gga* | *gga* | house |
+| \**hhur* | *hur* | canyon |
+| \**hir* | *her* | cliff |
+| \**fir* | *fer* | rain |
+| \**ttex* | *tex* | day |
+| \**ssik* | *sik* | frost |
+| \**vir* | *ver* | tree |
+| \**tta* | *tta* | field, terrace |
+| \**ror* | *gor* | herd beast |
+| \**pis* | *pes* | ghost |
+| \**rir* | *ger* | climb |
+| \**ttes* | *tes* | sleep |
+| \**nor* | *nor* | give |
+
+### Branch 43.2
+
+*About 640,000 signers today; centred around 26°S 55°W, south-east of the canyons; taiga, high steppe and forest-steppe at about 1,800 m, with a mean of 5 °C; Proto-43.2 signed about 5,500 years ago; farmers of hardy grain and herders of herd beasts.*
+
+43.2 moved up onto cold, high ground. Its signers live beside the Hirkhē of Branch 33.6 of [[langfam-419s-0574w|Family 33]] and the [[hunkhe]] of Family 64.
+
+**Sign changes.** After the one Southern change:
+- S1. The spin of silk-drawing became a twist of the wrist: \**luy* (silk) > *lus*, \**lay* (spin silk) > *las*. The southern Yappakhkhē wound silk onto a spindle, and the sign followed the new gesture.
+
+Then, in 43.2 alone:
+1. **The content moved to the lower hands.** In the cold, signers kept their long upper arms wrapped in a cloak and signed with the short lower hands at the cloak's front opening. This "cloak form" became the ordinary form of the language. The lower hands had only six handshapes, and the twelve of the upper hands fell into them, keeping the spread hand and the two fingers, which the small hands learned. The edge hand became the flat hand (\**hes* "Hirkhē" > *°tas*), the bent hand and the claw became the cupped hand (\**gga* "house" > *°nna*, \**ror* "herd beast" > *°nor*), and three fingers became two (\**fir* "rain" > *°var*).
+2. **The upper places fell to the chest.** The lower hands cannot reach the head, so signs above the head and at the head moved to the chest, the top of the lower hands' space: \**sin* (sun) > *°san*, \**sel* (see) > *°sal*.
+
+**Mergers and repairs.** These changes made many signs alike. Each pair was set apart again:
+
+| Fell together | Repair |
+|---|---|
+| \**kek* father, \**kik* grandfather (*°kak*) | the elder generation is signed with both hands: *°kak* father, *°kkak* grandfather; also *°mmak* mother's brother against *°mak* cousin |
+| \**ta* hand, \**ti* sky (*°ta*) | the sky is now *°tto*, "the open" |
+| \**tta* field, \**tte* night (*°tta*) | "night" is still made with both upper hands over the eyes, the one sign the cloak never took, since covering the eyes is its meaning |
+| \**ssa* a Yappakhkhē, \**ssi* the gods (*°ssa*) | the gods are signed with the upper hands only, above the head, in the old way |
+| \**fir* rain, \**vir* tree (*°var*) | rain is now *°nux °var*, "water coming down" |
+| \**nor* give, \**ror* herd beast (*°nor*) | the beast is *°nor-nor*, with the movement doubled, the usual way to make a noun from a verb in 43.2 |
+| \**vak* brother, \**fak* count (*°vak*) | counting is now *°ko °vak*, "stone counting", with herders' pebbles |
+
+**Grammar.**
+- **The comment moved into clicks.** With the lower hands carrying the content, the old comment stream had nowhere to go. It went into the clicks at the end of the clause. A plain click is the signer's own knowledge; a double click, once emphasis, means "I saw it"; two clicks with a pause mean "I was told"; the rolled click still asks. Feelings are shown by the manner of signing, sharp or slow.
+- **A heard evidential, from the Hirkhē.** The Hirkhē caravans of 33.6 sign in Yappakhkhē on moonlit nights, and the trade went both ways. From their night particle "heard in the dark" came a muffled click for anything known only by sound.
+- **The open form.** Outdoors in summer, and across pastures, signers still use the upper hands at full size. The open form keeps many signs close to the proto, and is learned as a second form, much as the Hirkhē learn their night form.
+
+| Lower hands | Clicks | Gloss | Translation |
+|---|---|---|---|
+| *°nor-nor·L °vor·L→* | *ǃǃ* | beast(left) go(from-left) SEEN | The herd beast went off (I saw it). |
+| *°tul·F °nux* | *ǃ~* | river(far) water QUESTION | Is there water at the river over there? |
+
+**New signs.**
+- Hirkhē night words, taken as signs: a well is "the sweet place", signed "glad" + "open land", and the dead are "the quiet ones", signed as a lower hand held still at the belly.
+- *°var °tax*, "white rain", for snow, and *°var-var*, "trees", for the taiga.
+
+**Speech and use.**
+- **Opening the cloak.** To sign with the upper hands indoors is to "open the cloak". It is done for formal speeches, oaths and the dead, and is otherwise thought showy.
+- **Six eyes and a cloak.** Signers stand closer than in the canyons, since the cloak form is small. Gaze is still on the hands, never on the face.
+
+**Words.**
+
+| Proto | 43.2 | Meaning |
+|---|---|---|
+| \**pal* | *°pal* | person |
+| \**hes* | *°tas* | Hirkhē |
+| \**ve* | *°va* | Talin |
+| \**ken* | *°kan* | mother |
+| \**van* | *°van* | sister |
+| \**pe* | *°pa* | eye |
+| \**luy* | *°lus* | silk |
+| \**lay* | *°las* | spin silk |
+| \**llas* | *°llas* | weave |
+| \**gga* | *°nna* | house |
+| \**hhur* | *°ttur* | canyon |
+| \**hir* | *°tar* | cliff |
+| \**hul* | *°tul* | river |
+| \**hol* | *°tol* | wind |
+| \**sin* | *°san* | sun |
+| \**nin* | *°nan* | the great moon |
+| \**ttex* | *°ttax* | day |
+| \**fu* | *°vu* | grass |
+| \**sel* | *°sal* | see |
+| \**ke* | *°ka* | know |
+| \**kka* | *°kka* | carry |
+| \**tix* | *°tax* | white |
+| \**fo* | *°vo* | green |
+
+### Smaller branches
+
+| Branch | Signers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 43.3 | 490,000 | 28°S 63°W | cold desert, scrub and alpine meadow; traders and herders | Southern. It has the largest lower stream: over twenty sources of knowledge, including "seen by another Yappakhkhē whose hands I saw". |
+| 43.4 | 110,000 | 25°S 58°W | cold desert and alpine meadow at about 1,500 m; herders | Southern. Herders who sign across open pasture: the far-forward place, at arm's length, replaced the chest as the neutral place, so ordinary signs are made where other branches make distant ones. |
+| 43.5 | 68,000 | 20°S 58°W | basalt and lava-river country beside the [[talin]]; farmers | Canyon. Has a set of signs for the colours and movements of Talin crests. |
+| 43.6 | 1,600 | 20°S 59°W | ice above 3,000 m | Canyon, Ice group. Signing in heavy mittens, it lost most finger handshapes, and the clicks have grown into a fuller system that carries some words. |
+| 43.7 | 400 | 21°S 59°W | ice above 3,000 m | Canyon, Ice group. Like 43.6, with even fewer handshapes. |

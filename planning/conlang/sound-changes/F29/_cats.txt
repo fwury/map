@@ -1,0 +1,4 @@
+# --- Categories
+V = a e i o u
+C = p t k b d g c ǰ s z š x h m n ŋ l r w y v ɣ
+F = e i

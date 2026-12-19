@@ -1,0 +1,37 @@
+# --- Categories
+V = a e i o y ø ā ē ī ō ū à è ì ò ù å ə ü ö
+C = p t k b d g c č s z š x h m n ŋ l r w j ʔ v ð ɣ f ǰ
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+ch -> č
+sh -> š
+kh -> x
+ts -> c
+ng -> ŋ
+# --- Proto-Northern (13.1, 13.4), about 3,800 years ago
+# N1. Old *h is lost.
+h -> 0
+# N2. *kh weakens to h, taking the place of the lost sound.
+x -> h
+# N3. *z becomes r (rhotacism).
+z -> r
+# --- Branch 13.4, from about 3,200 years ago
+# 1. Tonogenesis: the voiced stops lose their voice and leave a low tone on the next vowel.
+b(a|e|i|o|y|ø) => p\1̀
+d(a|e|i|o|y|ø) => t\1̀
+g(a|e|i|o|y|ø) => k\1̀
+b -> p
+d -> t
+g -> k
+# 2. Word-final stops become a glottal stop.
+p -> ʔ / _#
+t -> ʔ / _#
+k -> ʔ / _#
+# 3. *ch and *ts merge as ts.
+č -> c
+# 4. *w becomes v.
+w -> v
+# --- Spelling
+c -> ts
+š -> sh
+ŋ -> ng
+ʔ -> '

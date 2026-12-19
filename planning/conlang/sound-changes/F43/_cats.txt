@@ -1,0 +1,4 @@
+# --- Categories (handshape letters, location vowels, movement letters)
+H = t s k p v f h g r n m l
+L = i e a u o
+M = k r l n s x y

@@ -1,0 +1,33 @@
+# --- Categories
+V = a e i o y ø ā ē ī ō ū à è ì ò ù å ə ü ö
+C = p t k b d g c č s z š x h m n ŋ l r w j ʔ v ð ɣ f ǰ
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+ch -> č
+sh -> š
+kh -> x
+ts -> c
+ng -> ŋ
+# --- Proto-Northern (13.1, 13.4), about 3,800 years ago
+# N1. Old *h is lost.
+h -> 0
+# N2. *kh weakens to h, taking the place of the lost sound.
+x -> h
+# N3. *z becomes r (rhotacism).
+z -> r
+# --- Branch 13.1, from about 3,300 years ago
+# 1. Vowel chain shift: *o > å, then *ø > o, then *y > u.
+o -> å
+ø -> o
+y -> u
+# 2. *s at the start of a word becomes h (merging with h from *kh).
+s -> h / #_
+# 3. Push chain behind rule 2: *sh becomes s, and *ch becomes sh.
+š -> s
+č -> š
+# 4. Word-final *-k after a vowel becomes a fricative, kh.
+k -> x / {V}_#
+# --- Spelling
+x -> kh
+c -> ts
+š -> sh
+ŋ -> ng

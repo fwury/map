@@ -1,0 +1,14 @@
+# --- Branch 43.2, from about 5,500 years ago: the cloak form
+# 1. The content moves to the lower hands, inside the cloak opening. Their handshapes were fewer; the upper
+#    shapes fall into them, keeping the spread hand and the two fingers, which the lower hands learned.
+#hh  => #tt
+#gg  => #nn
+#ff  => #vv
+#rr  => #nn
+#h  => #t
+#g  => #n
+#r  => #n
+#f  => #v
+# 2. The two upper locations (above the head, at the head) fall to the chest, the top of the lower hands' space.
+i -> a
+e -> a

@@ -1,0 +1,5 @@
+# --- Proto-Eastern (33.1, 33.3, 33.4, 33.5, 33.8, 33.11, 33.12), about 7,000 years ago
+# E1. *p becomes f everywhere, merging with f.
+p -> f
+# E2. The voiced uvular *ġ moves forward to a velar g.
+ġ -> g
