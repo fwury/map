@@ -374,7 +374,7 @@ const ephBed = (w: number, br: number) => 0.5 * w * (1 + 3.2 * br);
  *  wooded ones.  y: lateral offset (m) from the axis, W: water width (m).  Writes
  *  MT[0..2] = water, vegetated island, bare bar coverage. */
 const MT = [0, 0, 0];
-const IR: number[] = [], IH: number[] = [], IP: number[] = [], IV: number[] = [], IA: number[] = [], IT: number[] = [];
+const IR: number[] = [], IH: number[] = [], IP: number[] = [], IV: number[] = [], IA: number[] = [], IT: number[] = [], IS: number[] = [], IQ: number[] = [];
 function threads(U: number, y: number, W: number, m: number, m2: number, br: number, seed: number, pxM: number, rc: number) {
   const mb = smooth01((br - 0.2) / 0.25);
   // fixed cell length along the flow (~widths): U counts widths from the mouth, in the
@@ -400,7 +400,7 @@ function threads(U: number, y: number, W: number, m: number, m2: number, br: num
     // rounded head upstream (a half-disc of the island's own half-width), long taper
     // downstream; the outline wanders (no two islands the same shape)
     const h0 = Math.min(len * (0.025 + 0.05 * hash2(id, seed + 4)), 1.3);          // half-width, in widths
-    const dh = (1 - t) * len / Math.max(3 * h0, 0.1);                            // head: a 3:1 half-ellipse
+    const dh = (1 - t) * len / Math.max((1.3 + 0.6 * hash2(id, seed + 23)) * h0, 0.1);   // head: a blunt half-ellipse
     const head = dh >= 1 ? 1 : Math.sqrt(Math.max(0, 1 - (1 - dh) * (1 - dh)));
     const tl = Math.min(1, t / (0.45 + 0.3 * hash2(id, seed + 7)));
     const prof = head * Math.pow(Math.sin(0.5 * Math.PI * tl), 0.7 + 0.6 * hash2(id, seed + 8));
@@ -424,8 +424,22 @@ function threads(U: number, y: number, W: number, m: number, m2: number, br: num
   // keep within the belt the bounds allow, and inside the bend: a belt wider than the
   // bend's radius would fold over itself on the inside of the curve
   const allow = Math.max(0, Math.min(W * (1.3 * m + 0.7 * m2), 0.55 * rc - 0.6 * W));
-  const sc = sumH > allow ? allow / Math.max(sumH, 1e-6) : 1;
-  const Wg = W * (1 + 0.15 * Math.min(1, sc * sumH / W));    // split threads widen a little
+  // where the room runs short, islands give way one at a time (each fading out at its own
+  // place), not all narrowing together to one point where the threads would fan out
+  let used = 0;
+  if (sumH > allow) {
+    let rem = allow;
+    for (let q = 0; q < n; q++) IS[q] = hash2(IV[q], seed + 22);
+    for (let q = 0; q < n; q++) {
+      let b = -1;
+      for (let i = 0; i < n; i++) if (IS[i] >= 0 && (b < 0 || IS[i] > IS[b])) b = i;
+      const take = Math.min(IH[b], rem);
+      rem -= take; used += take;
+      IS[b] = -1; IQ[b] = take;
+    }
+    for (let i = 0; i < n; i++) IH[i] = IQ[i];
+  } else used = sumH;
+  const Wg = W * (1 + 0.15 * Math.min(1, used / W));    // split threads widen a little
   // water shares between the islands, unequal and varying along the river
   let wsum = 0;
   const G = MTG;
@@ -434,13 +448,13 @@ function threads(U: number, y: number, W: number, m: number, m2: number, br: num
     G[i] = d * (i < n ? 0.4 + 1.2 * vnoise(U / 4 + 3.7 * IV[i], seed + 15) : 1);
     wsum += G[i];
   }
-  const T = Wg + 2 * sumH * sc;
-  const off = 0.35 * (sumH * sc) * (2 * vnoise(U / 25, seed + 21) - 1);
+  const T = Wg + 2 * used;
+  const off = 0.35 * used * (2 * vnoise(U / 25, seed + 21) - 1);
   y -= off;
   let x = -0.5 * T, isl = 0, bar = 0;
   for (let i = 0; i < n; i++) {
     x += Wg * G[i] / wsum;
-    const hw2 = 2 * IH[i] * sc, hl = hw2 * IA[i], hr = hw2 - hl;
+    const hw2 = 2 * IH[i], hl = hw2 * IA[i], hr = hw2 - hl;
     const ci = x + hl;
     x += hw2;
     // each side's outline wanders on its own (scalloped, never two islands alike)
@@ -675,7 +689,7 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
   KX = cosC;
   const lines = mergeSegments(lines0);
   lines.sort((a, b) => b.L.q[b.L.q.length - 1] - a.L.q[a.L.q.length - 1]);
-  const mainPts = new Map<number, { s: number; x: number; y: number; dx: number; dy: number }[]>();
+  const mainPts = new Map<number, { s: number; x: number; y: number; dx: number; dy: number; hb: number }[]>();
   // confluences (metres along the main river) of the tributaries in view: the main river
   // is also placed around each, even off the tile, so every tile joins a tributary to
   // the same bent course
@@ -929,11 +943,11 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
       const own = mainPts.get(L.rid) ?? [];
       for (let j = 0; j < pts.length; j++) {
         const p = pts[j];
-        own.push({ s: p.s, x: p.x, y: p.y, dx: p.x - ptsBase[2 * j], dy: p.y - ptsBase[2 * j + 1] });
+        own.push({ s: p.s, x: p.x, y: p.y, dx: p.x - ptsBase[2 * j], dy: p.y - ptsBase[2 * j + 1], hb: splitHalf(p) });
       }
       for (let j = 0; j < auxPts.length; j++) {
         const p = auxPts[j];
-        own.push({ s: p.s, x: p.x, y: p.y, dx: p.x - auxBase[2 * j], dy: p.y - auxBase[2 * j + 1] });
+        own.push({ s: p.s, x: p.x, y: p.y, dx: p.x - auxBase[2 * j], dy: p.y - auxBase[2 * j + 1], hb: splitHalf(p) });
       }
       mainPts.set(L.rid, own);
     }
@@ -976,7 +990,13 @@ export async function rasterRivers(level: number, lon0: number, lat0: number, sp
  *  stretch is rebuilt as a smooth curve that arrives at ~20-35 degrees to the main
  *  river's downstream direction (flows merge; they do not meet head-on), ending on the
  *  main channel a little downstream of where the tributary starts to turn. */
-function joinTangent(pts: CP[], main: { s: number; x: number; y: number }[], sE: number, W: number, pxM: number) {
+/** how far out from the centreline a tributary should arrive: on a river split by
+ *  islands, in the outer channel on its own side (not across the islands) */
+function splitHalf(p: CP) {
+  if (multiM(p.br, p.an) <= 0.02) return 0;
+  return Math.max(0, 0.8 * multiHalf(p.w, p.br, p.an) - 0.45 * p.w);
+}
+function joinTangent(pts: CP[], main: { s: number; x: number; y: number; hb: number }[], sE: number, W: number, pxM: number) {
   const last = pts[pts.length - 1];
   // where the main river is near the mapped confluence
   let bi = -1, bd = Infinity;
@@ -1016,10 +1036,12 @@ function joinTangent(pts: CP[], main: { s: number; x: number; y: number }[], sE:
     if (d < jd) { jd = d; jb = j; }
   }
   if (jb < 0) return;
-  const J = main[jb];
+  const J0 = main[jb];
   T = tang(jb) ?? T;
   // approach from the tributary's side, angled into the main channel
-  const side = Math.sign(T[0] * (P0.y - J.y) - T[1] * (P0.x - J.x)) || 1;
+  const side = Math.sign(T[0] * (P0.y - J0.y) - T[1] * (P0.x - J0.x)) || 1;
+  // arrive in the outer channel on that side (normal to the left of T is (-T1, T0))
+  const J = { x: J0.x - side * T[1] * J0.hb, y: J0.y + side * T[0] * J0.hb };
   const phi = -side * (20 + 15 * hash2(jb, 77)) * Math.PI / 180;
   const T1x = Math.cos(phi) * T[0] - Math.sin(phi) * T[1], T1y = Math.sin(phi) * T[0] + Math.cos(phi) * T[1];
   const k0 = Math.max(0, ia - 2);
@@ -1189,7 +1211,8 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
         if (!resolved) {
           if (wpxLine > 0.5 && d < hwB + 1 && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01(d - hwB));
           const c = wpxLine >= 1 ? clamp01(0.5 * wpxLine + 0.5 - d) : wpxLine * clamp01(1 - d);
-          if (c > R.cov[o]) { R.cov[o] = c; R.eph[o] = eph ? 1 : 0; }
+          // (bigger rivers are drawn first: their islands stay dry land)
+          if (c > R.cov[o] && R.isl[o] + R.bar[o] < 0.5) { R.cov[o] = c; R.eph[o] = eph ? 1 : 0; }
           continue;
         }
         if (fStamp[o] !== stamp) { fStamp[o] = stamp; fD[o] = Infinity; touched.push(o); }
@@ -1260,6 +1283,8 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
     const m = eph ? 0 : multiM(br, an);
     const bed = eph ? ephBed(w, br) : multiHalf(w, br, an);
     const an_ = Math.abs(nn);
+    // an island or bar of a bigger river (drawn earlier) is not flooded by this one
+    const dry0 = R.isl[o] + R.bar[o] >= 0.5;
     const reach = eph || m > 0.02 ? Math.max(bed, hw) : hw * 1.05;
     if (an_ < reach + pxM && R.damp[o] > 0) R.damp[o] = Math.min(R.damp[o], clamp01((an_ - reach) / pxM));
     let water = 0, bar = 0, isl = 0;
@@ -1310,6 +1335,7 @@ function drawChannel(R: Raster, M: number, pts: CP[], pxM: number, qv: number,
       const fo = clamp01(Math.log10(A.sl / 0.004) * 0.8 * (f - 0.25) * 3);
       if (fo > R.foam[o]) R.foam[o] = fo;
     }
+    if (dry0) { water = 0; bar = 0; isl = 0; }
     if (water > R.cov[o]) {
       R.cov[o] = water; R.eph[o] = 0; R.tur[o] = tur;
       // deeper (darker) water along the thalweg of wide channels
