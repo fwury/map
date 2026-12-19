@@ -53,4 +53,5 @@ export interface Manifest {
   peoples?: { url: string; grid: string } | null;
   /** Stage 12: per-region language families, through the same region grid */
   languages?: { url: string; grid: string } | null;
+  religions?: { url: string; grid: string } | null;
 }

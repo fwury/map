@@ -64,3 +64,9 @@ polities). Nothing here is built yet; this records what was decided.
   peoples who live hidden among others (Tsutkhē, Oruinkhē, Hartsapkhē, Wimkhē, Lomep,
   Aruseli) speak their hosts' languages; Khēhol peoples keep their own only in their core.
   The era table is `planning/era-table.md`.
+- **Religions (Phase 3b, Stage 13):** a first distribution, not doctrine. About 1,200 local
+  traditions of 15 types, the own ways of other peoples, and ~18 great traditions spread
+  from homelands at real places (bright springs, godfalls, Mirage Country, the Emptied
+  Land, the farming hearths). Faith follows language loosely: cheaper within the homeland's
+  family, much cheaper for trade and sea faiths. Brainstorm: `planning/religions-brainstorm.md`;
+  brief: `planning/religions/`.

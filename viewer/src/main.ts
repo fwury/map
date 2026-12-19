@@ -232,6 +232,19 @@ async function main() {
       `${langTab!.families[i]}, branch ${code.split(".").slice(1).join(".")} ${pct >= 1 ? Math.round(pct) : "<1"}%`).join("; ")]];
   };
 
+  // ---- religions at a point (Stage 13: traditions followed in the region) ----
+  let religTab: { traditions: string[]; regions: [number, number][][] } | null = null;
+  const religionsAt = async (lat: number, lon: number): Promise<[string, string][]> => {
+    const rm = manifest.religions;
+    if (!rm || !grids[rm.grid]) return [];
+    const r = nearest(rm.grid, lat, lon)!;
+    if (r === grids[rm.grid].spec.nodata) return [];
+    if (!religTab) religTab = await (await fetch(DATA + rm.url)).json();
+    const top = religTab!.regions[r];
+    if (!top || !top.length) return [];
+    return [["Religions", top.map(([i, pct]) => `${religTab!.traditions[i]} ${pct >= 1 ? Math.round(pct) : "<1"}%`).join("; ")]];
+  };
+
   // ---- climograph (monthly temperature + precipitation, 1-degree grid) -------
   let monthly: Int16Array | null = null;
   const climograph = async (lat: number, lon: number, elev: number): Promise<string> => {
@@ -611,6 +624,7 @@ async function main() {
         }).filter(([, t]) => t !== "none"),
         ...(await peoplesAt(ll.lat, ll.lon)),
         ...(await languagesAt(ll.lat, ll.lon)),
+        ...(await religionsAt(ll.lat, ll.lon)),
         ["Latitude zone", z],
         ["Expected winds", w],
         ["Data", `Stage ${manifest.stage}: ${manifest.stageName}`],

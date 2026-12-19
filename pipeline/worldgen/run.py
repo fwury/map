@@ -20,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages, s13_religions
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -63,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (12, "Language families")
+STAGE = (13, "Religions")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -1051,6 +1051,108 @@ def export_languages(out, width, ST):
     return layers, extra
 
 
+FOLK_COLORS = {   # local tradition types (Stage 13)
+    "ancestors": (196, 160, 120), "hearth": (214, 196, 140), "place": (120, 160, 110), "shamanic": (150, 175, 200),
+    "sky": (190, 205, 225), "rains": (215, 170, 95), "masks": (110, 140, 95), "sea": (110, 160, 185),
+    "taboo": (120, 190, 180), "sacrifice": (170, 95, 90), "peaks": (165, 150, 175), "sites": (200, 140, 110),
+    "gift": (130, 150, 150), "custom": (200, 200, 195), "waters": (125, 175, 150),
+}
+
+
+def export_religions(out, width, ST):
+    """Stage 13 overlays: the main great tradition (strength by share, over the local
+    tradition types), the local tradition types, and religious diversity; plus the
+    per-region table for the inspect tool."""
+    S13 = ST / "s13"
+    layers, extra = [], {}
+    if not (S13 / "traditions.json").exists():
+        return layers, extra
+    trs = json.loads((S13 / "traditions.json").read_text())
+    share = np.load(S13 / "great_share.npy").astype(np.float32)
+    folk = np.load(S13 / "folk.npy").astype(np.int32)
+    dom = np.load(S13 / "dominant.npy")
+    rr = json.loads((S13 / "region_religions.json").read_text())["regions"]
+    NG = share.shape[1]
+    NR = len(folk)
+    great = [t for t in trs if t["group"] == "great"]
+    local = [t for t in trs if t["group"] == "local"]
+    reg = sphere.cube_to_equirect_nearest(np.load(ST / "s10" / "regions.npy"), width)
+    ri = np.maximum(reg, 0)
+    lived = np.array([len(x) > 0 for x in rr] + [False])[np.where(reg >= 0, reg, NR)]
+    grp = "Religions"
+    people_main = (dom >= NG) & (dom < NG + sum(1 for t in trs if t["group"] == "people"))
+
+    def edges_of(lab):
+        e = np.zeros(lab.shape, bool)
+        e[:, 1:] |= lab[:, 1:] != lab[:, :-1]
+        e[1:] |= lab[1:] != lab[:-1]
+        return e
+    top = share.argmax(1)
+    v = share.max(1)
+    gl = np.where(v >= 0.2, top, -1)
+    # neighbour-aware colours for the great traditions
+    lab = np.where(lived, gl[ri], -1)
+    nb = {}
+    for a_, b_ in ((lab[:, 1:], lab[:, :-1]), (lab[1:], lab[:-1])):
+        m = (a_ >= 0) & (b_ >= 0) & (a_ != b_)
+        for x, y in set(zip(a_[m].tolist(), b_[m].tolist())):
+            nb.setdefault(x, set()).add(y); nb.setdefault(y, set()).add(x)
+    order = sorted(range(NG), key=lambda i: -great[i]["followers"])
+    PAL = ["#e6194b", "#3cb44b", "#4363d8", "#f58231", "#911eb4", "#42d4f4", "#f032e6", "#bfef45", "#469990",
+           "#9a6324", "#800000", "#000075", "#ffe119", "#aaffc3", "#808000", "#dcbeff", "#fabed4", "#ffd8b1",
+           "#a9a9a9", "#fffac8", "#00a0a0", "#c04080"]
+    gcol = np.zeros((NG, 3), np.float32)
+    taken = {}
+    for k, i in enumerate(order):
+        bad = {taken[j] for j in nb.get(i, ()) if j in taken}
+        free = [c for c in PAL if c not in taken.values() and c not in bad] or [c for c in PAL if c not in bad] or PAL
+        taken[i] = free[0]
+        gcol[i] = [int(free[0][q:q + 2], 16) / 255 for q in (1, 3, 5)]
+    fcol = np.array([FOLK_COLORS.get(t["key"], (180, 180, 180)) for t in local], np.float32) / 255
+    base = np.where(folk[:, None] >= 0, fcol[np.maximum(folk, 0)] * 0.55 + 0.45 * 0.62, 0.62)
+    base[people_main] = (0.42, 0.42, 0.44)
+    a = np.clip((v - 0.1) / 0.5, 0, 1)[:, None] * (v >= 0.2)[:, None]
+    rc = base * (1 - a) + gcol[top] * a
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = np.clip(rc[ri] * 255, 0, 255).astype(np.uint8)
+    rgba[..., 3] = np.where(lived, 225, 0)
+    e = edges_of(lab) & lived
+    rgba[e] = (18, 18, 18, 240)
+    tiles.write_pyramid(rgba, out / "tiles" / "religions", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "religions", "group": grp, "name": "Great traditions", "kind": "imagery",
+                   "url": "tiles/religions/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[great[i]["label"], "#%02x%02x%02x" % tuple((gcol[i] * 255).astype(int))] for i in order]
+                   + [["paler: a smaller share (20-60%)", "#cccccc"],
+                      ["local traditions (muted; see Local traditions)", "#b4aa96"],
+                      ["other peoples' own ways", "#6b6b70"]]})
+    # local tradition types
+    fl = np.where(lived, folk[ri], -1)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = (fcol[np.maximum(fl, 0)] * 255).astype(np.uint8)
+    rgba[..., 3] = np.where(fl >= 0, 220, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "religions-local", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "religions-local", "group": grp, "name": "Local traditions", "kind": "imagery",
+                   "url": "tiles/religions-local/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[t["kind"], "#%02x%02x%02x" % FOLK_COLORS.get(t["key"], (180, 180, 180))]
+                              for t in local if t["followers"] > 0]})
+    # diversity: how mixed the region's allegiances are (1 - sum of squared shares)
+    dv = np.array([1 - sum((p_ / 100) ** 2 for _, p_ in x) if x else 0 for x in rr] + [0], np.float64)
+    STOPS = [(0.0, (240, 238, 226)), (0.35, (190, 215, 160)), (0.55, (240, 190, 80)), (0.7, (210, 80, 70)),
+             (1.0, (110, 30, 100))]
+    t_ = np.clip(dv / 0.75, 0, 1)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(t_, STOPS)[np.where(reg >= 0, reg, NR)]
+    rgba[..., 3] = np.where(lived, 210, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "religions-mix", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "religions-mix", "group": grp, "name": "Religious mix", "kind": "imagery",
+                   "url": "tiles/religions-mix/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["one tradition", "#f0eee2"], ["one main, a minority", "#bed7a0"],
+                              ["two in balance", "#f0be50"], ["several", "#d25046"], ["many, none above a third", "#6e1e64"]]})
+    shutil.copy(S13 / "region_religions.json", out / "religions.json")
+    extra["religions"] = {"url": "religions.json", "grid": "region"}
+    return layers, extra
+
+
 def glacial_lake_weights(ST, latest):
     """Where the deep-zoom renderer may scatter small glacial lakes (weights 0..1).
 
@@ -1212,6 +1314,9 @@ def export(out, planet):
     lg_layers, lg_extra = export_languages(out, width, ST)
     climate_layers = lg_layers + climate_layers
     pp_extra.update(lg_extra)
+    rl_layers, rl_extra = export_religions(out, width, ST)
+    climate_layers = rl_layers + climate_layers
+    pp_extra.update(rl_extra)
     climate_inspect.update(pp_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
@@ -1242,7 +1347,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -1321,6 +1426,7 @@ STAGE_MODULES = [
     ("groundwork: regions, travel, resources", s10_groundwork),
     ("peoples", s11_peoples),
     ("language families", s12_languages),
+    ("religions", s13_religions),
 ]
 
 
@@ -1328,7 +1434,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12,13",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path

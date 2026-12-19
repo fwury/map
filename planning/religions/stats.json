@@ -1,0 +1,139 @@
+{
+ "great_traditions": 18,
+ "local_traditions": 1200,
+ "peoples_ways": 32,
+ "followers_great_share": 0.378,
+ "followers_local_share": 0.431,
+ "followers_peoples_share": 0.191,
+ "regions_great_main": 9191,
+ "no_human_homeland": [
+  "spring-east"
+ ],
+ "great": [
+  [
+   "Tradition 1 (caravan founder-faith, northwest Vēsadō)",
+   339223021,
+   0.063,
+   11
+  ],
+  [
+   "Tradition 2 (state god-husbandry, northeast Ēkudō)",
+   130691120,
+   0.923,
+   3
+  ],
+  [
+   "Tradition 3 (ancestor-state cult, west Selidō)",
+   125520400,
+   0.597,
+   4
+  ],
+  [
+   "Tradition 4 (temple pantheon and oracles, west Vēsadō)",
+   62521321,
+   0.955,
+   2
+  ],
+  [
+   "Tradition 5 (state god-husbandry, northwest Ēkudō)",
+   50825810,
+   0.752,
+   2
+  ],
+  [
+   "Tradition 6 (contemplative school, southeast Vēsadō)",
+   39173494,
+   0.306,
+   5
+  ],
+  [
+   "Tradition 7 (sea-lane cult, island)",
+   35582767,
+   0.064,
+   9
+  ],
+  [
+   "Tradition 8 (god-king conduit, southeast Ēkudō)",
+   34711672,
+   0.472,
+   6
+  ],
+  [
+   "Tradition 9 (mourning cult of a fallen god, southeast Ēkudō)",
+   27043530,
+   0.444,
+   2
+  ],
+  [
+   "Tradition 10 (spring pilgrimage faith, west Vēsadō)",
+   27021945,
+   0.951,
+   2
+  ],
+  [
+   "Tradition 11 (civic philosophy, central Nuzudō)",
+   17028418,
+   0.444,
+   5
+  ],
+  [
+   "Tradition 12 (herders' prophet movement, northwest Ēkudō)",
+   12554870,
+   0.621,
+   2
+  ],
+  [
+   "Tradition 13 (cult of the visible dead, north Ēkudō)",
+   12312467,
+   0.021,
+   4
+  ],
+  [
+   "Tradition 14 (spring pilgrimage faith, west Vēsadō)",
+   11544254,
+   0.205,
+   3
+  ],
+  [
+   "Tradition 15 (sacrificial temple cult, southeast Vēsadō)",
+   7573304,
+   0.804,
+   3
+  ],
+  [
+   "Tradition 16 (eclipse-hour faith, island)",
+   6895760,
+   0.083,
+   3
+  ],
+  [
+   "Tradition 17 (witness and oath faith, northwest Vēsadō)",
+   3958978,
+   1.0,
+   1
+  ],
+  [
+   "Tradition 18 (the godless Quiet, island)",
+   60339,
+   0.681,
+   2
+  ]
+ ],
+ "local": {
+  "ancestors": 198311212,
+  "hearth": 390738214,
+  "place": 148138105,
+  "shamanic": 23513101,
+  "sky": 20777575,
+  "rains": 146287030,
+  "masks": 97158333,
+  "sea": 2311047,
+  "taboo": 1298816,
+  "sacrifice": 750847,
+  "peaks": 10770570,
+  "sites": 567088,
+  "gift": 434120,
+  "custom": 15164452,
+  "waters": 20640193
+ }
+}
