@@ -617,3 +617,9 @@ Branch 28.4 lives closest to the Gawipakh and to Family 74 (Hanëinkhē 3). It s
 |---|---|---|---|---|
 | 28.5 | 970,000 | 0° 105°W | tropical dry forest, very wet (about 4,800 mm of rain a year), rain-fed farming | Northern group, with 28.2. Under almost constant cloud the shafts of light are rare, and the shaft demonstrative merged with the light one, leaving only "in the light" and "in the dark". |
 | 28.6 | 310,000 | 6°S 101°W | savanna and thornscrub on the coast; half herders, half farmers | Southern group, with 28.1. It lives in the open sun, with no skylights: its shaft demonstrative now means "in the sun's glare" and its dark one "in the shade", and the whisper etiquette has faded. |
+
+### Loans and influence on other families
+
+No other family's article names a word taken from Family 28. Its influence is areal:
+- **Whispered vowels** are shared with [[langfam-027n-0978w|Family 40]], the unrelated Hanëinkhē family next door. The feature is older than either reconstruction, and which family had it first is not known.
+- **Cave and night words** in branch 36.1 of [[langfam-033n-1165w|Family 36]] come from Hanëinkhē neighbours, Family 28 or Family 40; their sources have not been fixed.

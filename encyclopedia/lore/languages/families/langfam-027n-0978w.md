@@ -218,6 +218,7 @@ The vocabulary is that of gardeners in a hot, wet forest of caves and sinkholes.
 | \**suḷu* | snake | |
 | \**pupaḷ* | moth | |
 | \**ṇiḷu̥* | ghost; a shape lingering in the stone | |
+| \**ḍaamu̥* | the dead, the departed | Added to fit the loan into Proto-8 (see *Loans and influence on other families*) |
 | \**ḷaa* | light, white | |
 | \**guṇ* | dark, black | |
 | \**saa* | go | |
@@ -462,3 +463,19 @@ Branch 40.2 lives among speakers of Family 2, whose languages arrived about 4,10
 |---|---|---|---|---|
 | 40.3 | 870,000 | 2°N 97°W | tropical dry forest reaching the east coast, rain-fed farming | Lost most of the retroflex series, keeping only *ṭ*: *ḍ ṣ ṇ ḷ* merged with *d s n l*. It kept the long vowels unchanged. |
 | 40.4 | 1,300 | 2°S 99°W | dry thornscrub on the coast, rain-fed farming | Southern group, with 40.2. Gave up counting in fours for the tens of its Family 2 neighbours. |
+
+### Loans and influence on other families
+
+The stone-readers' word for their gift travelled furthest: through the Nukhkhē it reached human farmers, and it came home again to 40.2.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-033n-1165w|Family 36]], Proto-36 | "felt in the stone" | \**ḷuum* (read the stone) | \**lőm* | From the family's forebears, before Proto-36; passed on to 2.1 of [[langfam-009s-1129w|Family 2]] as *lóm* |
+| [[langfam-012s-1032w|Family 28]], 28.2 | read the stone; boundary stone | \**ḷuum*, \**ṭima*, kept in 40.1 | \**luʔun*, \**tima* | The long vowel split by a glottal stop, *m* made *n*; the reader's courts came with \**tima* |
+| [[langfam-012s-1032w|Family 28]], 28.3 | the deep stone (top evidential); sea | Southern \**ḍuul*, \**muṇa* | \**ṭūl*, \**muna* | Before about 3,500 years ago, while the Southern branches still had retroflexes (40.2 now has *ǰuul*) |
+| [[langfam-012s-1032w|Family 28]], 28.3 | "stand on the stone" (call a reader) | Southern \**ṭuṇ ḍuul paḷ* | \**ṭuṇ ṭūl paḷ* | Barely adapted |
+| [[langfam-084n-0920w|Family 8]], Proto-8 (possible) | ghost | \**ḍaamu̥* (the dead; added to fit the loan) | \**ɗa²mo¹* | Before about 6,950 years ago; the retroflex heard as an implosive, the whispered vowel as low tone |
+
+Features:
+- **28.3 of Family 28** converged on its Southern neighbours: retroflex consonants, three vowels with long ones, the ladder of evidentials at the end of the sentence, the possessor before the noun, and plural by copying the first syllable.
+- **Whispered vowels** are shared with Family 28 as an areal feature; which family had them first is not known.

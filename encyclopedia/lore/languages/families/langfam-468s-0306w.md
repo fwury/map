@@ -534,3 +534,15 @@ Branch 20.2 lives higher than any other branch of the family, among glaciers. It
 | 20.4 | 1,100 | 69°S 25°W | polar desert and ice on the coast; fishing | Split early. "Up" now means inland towards the ice, "down" out to sea, and "across" along the shore. |
 | 20.5 | 73 | 22°S 65°W | high mountains | Western group. Its last speakers are old; it kept the three-gender pronouns intact. |
 | 20.6, 20.7, 20.8 | no speakers left | around 19–20°S 59–60°W | highlands | Western group. Known from place names and remembered words; their speakers shifted to their neighbours' languages. |
+
+### Loans and influence on other families
+
+The highland herders were the first to hold the eastern coast, and the farmers who came after them took their words and their word order.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-461n-0234e|Family 1]], Proto-1.2 | head, slope, night, house, dog, die, terrace | 20.1's forebears, still with the proto forms: \**tolli*, \**pæla*, \**hwæny*, \**yrro*, \**ssæx*, \**hlæk-*, \**ppella* | *tolle*, *pela* (mountain), *wene*, *urre*, *sax*, *lak-* (die, at first polite), *pella* (terrace) | About 5,600 years ago, on the coast near 8°S 15°W, before 20.1's own sound changes (see *Branch 20.1*) |
+
+Features:
+- **Verb second.** Proto-1.2 of Family 1 took it from 20.1's forebears, and branch 13.1 of [[langfam-408s-0497w|Family 13]] took it from 20.1.
+- **Subjects marked alike.** Bilingual 1.2 speakers carried the nominative–accusative habit of Family 20 into their own speech, which turned their ergative into a marked nominative.

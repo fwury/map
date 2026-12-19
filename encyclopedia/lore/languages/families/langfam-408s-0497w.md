@@ -435,7 +435,7 @@ Then, in 13.1 alone:
 4. A *k* at the end of a word became the fricative *kh*: \**izik* (track) > *irikh*.
 
 **Grammar.**
-- **The verb comes second.** Branch 20.1 to the east puts the verb in second place in a main clause and at the end of a subordinate one. 13.1 took the same rule. The first place can hold the subject, the object, or a word of time or place. The trade went both ways: 20.1 took its trace evidential from 13.1 at the same time.
+- **The verb comes second.** Branch 20.1 to the east puts the verb in second place in a main clause and at the end of a subordinate one. 13.1 took the same rule. The first place can hold the subject, the object, or a word of time or place. The trade went both ways, but earlier: 20.1 had taken its trace evidential and the word *izik* (track) from the forebears of the Northern herders, before they turned *z* into *r*.
 - **The dual is gone except in pronouns.** *Ngenkit* (we two) and *hirkit* (you two) survive, but nouns and verbs have only singular and plural.
 - **The smelled evidential faded.** With \**h* lost, \**-hEr* became *-er* (*-or* in rounded words). It now sounds close to the accusative *-en*, and farmers had less use for it than herders. It survives in the trackers' trade and in one common word, *hedirer*, "a raid, I smell it", used for any trouble on the way. Seen *-me*, traced *-sikh* and reported *-ran* remain in full use.
 
@@ -676,3 +676,22 @@ Then, in 13.2 alone:
 | 13.7 | 51,000 | 53°S 66°W | conifer forest; farmers | Southern, beside 13.2, but it kept rounding harmony and the old *p t k* between vowels (*chepek*, not *chebek*). Lender of harmony and herd words to Branch 2.3 of Family 2. |
 | 13.8 | 29,000 | 44°S 72°W | alpine meadow and glacier; herders and foragers | Western, Glacier group. Ice words built from \**bøs* (snow) and \**kerip* (stone): "stone-snow" is glacier ice. |
 | 13.9 | 5,000 | 41°S 72°W | ice sheet; herders and foragers | Western, Glacier group. Shares the stone-snow words of 13.8, and counts herds by the old pebble pouches, never aloud. |
+
+### Loans and influence on other families
+
+The herders lent their animal words, and their way of marking what is known from tracks, to farmers and other herders on every side.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-009s-1129w|Family 2]], 2.3 | horse, sheep | Southern, probably the ancestor of 13.7: \**kelat*, \**chepek* | \**kelat-xa*, \**cepek-xa* | Before 13.2 voiced *p* (13.2 *chebek*) and lost harmony (see *Branch 13.2*) |
+| [[langfam-084n-0920w|Family 8]], 8.4 | horse, sheep, salt | 13.3 *kelat*, *shepek*, *shör* | *kelata*, *sepeke*, *sore* | After 8.4's stop shift, so within the last 2,300 years |
+| [[langfam-468s-0306w|Family 20]], Proto-20.1 | traced evidential, track | Proto-13 \**-shIk*, \**izik* | \**-sik*, \**izik* | About 4,200 years ago, before the Northern herders turned *z* into *r* (13.1 *irikh*) |
+| [[langfam-419s-0574w|Family 33]], 33.1 | horse, herd, sheep, dog, grain | 13.1 *kelat*, *horon*, *shepekh*, *aper*, *pirin* | *kelat*, *horon*, *shepex*, *aper*, *pirin* | From the start of contact, after Proto-13.1 (about 3,300 years ago); brought *p* back into 33.1 |
+| [[langfam-419s-0574w|Family 33]], 33.1 | plural suffix, traced evidential | 13.1 *-nar*, *-sikh* | *-nar*, *sik* | The plural first on loans, then on most native nouns |
+| [[langfam-419s-0574w|Family 33]], 33.2 | horse | 13.3 *kelat* | *kelat* | Brought *k* back into 33.2 |
+| [[langfam-419s-0574w|Family 33]], 33.3 | fish words | not cited | not cited | |
+| [[langfam-070n-0098w|Family 34]], 34.2 | cow, milk | 13.5 *mørøk*, *sødøm* | *molóko*, *soɗómu* | Rounded vowels made plain, *r* as *l*, *d* as *ɗ*, a final vowel added |
+
+Features:
+- **Rounding harmony** passed to 2.3 of Family 2, from the same Southern lenders.
+- **Evidence from tracks.** 20.1 and 33.1 took the traced evidential itself; 2.3 built its own trace marker on the same idea.

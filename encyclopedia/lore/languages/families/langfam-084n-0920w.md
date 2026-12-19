@@ -307,7 +307,7 @@ Nouns and verbs are cited in the same way, as bare roots with their tones.
 
 **Kinship.** The kin terms sort people by generation and sex only. A father and his brothers, and the mother's brothers, are all \**gu¹ʔu²*; siblings and all cousins are \**ko³wa¹*; one's own children and one's siblings' children are all \**ɓi³ɗe¹*. Anthropologists call this a generational ("Hawaiian") system. Speakers who needed to be exact said "the \**gu¹ʔu²* who begot me".
 
-**Loans.** The proto-language had few loans that can be shown. \**ɗa²mo¹* (ghost) may come from the Hanëinkhē, who describe the dead in detail, and the smell demonstrative's spread is laid to the Hunkhē. Words for metal came later and separately into each branch.
+**Loans.** The proto-language had few loans that can be shown. \**ɗa²mo¹* (ghost) may come from the Hanëinkhē, who describe the dead in detail (perhaps Family 40 \**ḍaamu̥*, "the dead"), and the smell demonstrative's spread is laid to the Hunkhē. Words for metal came later and separately into each branch.
 
 ### In the daughters
 
@@ -707,7 +707,7 @@ The sense-words mostly faded. The smelled one became the mirative ending, a step
 | *E-nā-θe-fu siŋe a.* | 3SG-bite-PFV-MIR snake DEF | So the snake did bite after all! |
 | *E-kʷo-θe yēŋo a sī-ba-lī-xā nolo.* | 3SG-say-PFV woman DEF LOG-LOC-go-FUT village | The woman said that she herself would go to the village. |
 
-**New words.** The proto had no word for the sea. 8.4 made one from \**yo¹ɓu² wo³*, "water that goes beyond": *yobuwō*. A glacier is *wū kʷaū*, "rain-stone", a word first used for hail. From the herders of [[langfam-408s-0497w|Family 13]] inland came animals and salt: *kelata* "horse" (\**kelat*), *sepeke* "sheep" (\**chepek*), *sore* "salt" (\**shør*). These came after the stop shift, which is why they keep *k* and *t* as they were. The vine, \**ŋu¹lu¹*, now *nulu*, was the forest liana; on the terraces it is the grapevine.
+**New words.** The proto had no word for the sea. 8.4 made one from \**yo¹ɓu² wo³*, "water that goes beyond": *yobuwō*. A glacier is *wū kʷaū*, "rain-stone", a word first used for hail. From the herders of [[langfam-408s-0497w|Family 13]] inland came animals and salt: *kelata* "horse", *sepeke* "sheep", *sore* "salt", from 13.3 *kelat*, *shepek*, *shör* (Proto-13 \**kelat*, \**chepek*, \**shør*). These came after the stop shift, which is why they keep *k* and *t* as they were. The vine, \**ŋu¹lu¹*, now *nulu*, was the forest liana; on the terraces it is the grapevine.
 
 **Speech and use.**
 - **The mirative in stories.** Storytellers mark each turn of a tale with *-fu*, and a story told without it is flat. Using *-fu* of something the listener has told you is sarcasm: "oh, really!"
@@ -753,7 +753,7 @@ The sense-words mostly faded. The smelled one became the mirative ending, a step
 | 8.7 | 650,000 | 53°S 81°W | cold conifer coast; specialist livelihoods | Austral group (two tones). A glottal stop fused with the following stop, making a series of ejectives (stops made with a burst of air from the closed throat). |
 | 8.8 | 580,000 | 28°N 72°W | mixed forest, subtropical forest and savanna; farming | Northern group. The heard demonstrative became a definite article. Its word for millet, *su¹ma²lo¹*, was borrowed by [[langfam-307n-0948w|Family 15]] as \**sumal*. |
 | 8.9 | 330,000 | 12°N 83°W | tropical dry forest; farming | A homeland branch and the most conservative: all five sense-words, three tones and the proverb customs, with a fourth, rising tone from lost *h*. |
-| 8.10 | 180,000 | 9°N 88°W | upland rainforest, about 900 m; specialist livelihoods | A homeland branch beside [[langfam-078s-0783w|Family 26]]'s branch 26.2, which lost much of its incorporation under contact with it, and near the Hunkhē of branch 17.6. It split the smelled demonstrative into four, using Hunkhē abstract smell words: "that (smells of kin)", "of a stranger", "of rot", "of smoke". Many of its Hunkhē speakers replace the lip sounds. |
+| 8.10 | 180,000 | 9°N 88°W | upland rainforest, about 900 m; specialist livelihoods | A homeland branch beside [[langfam-078s-0783w|Family 26]]'s branch 26.2, which lost much of its incorporation under contact with it, and near the Hunkhē of branch 17.6. It split the smelled demonstrative into four, using Hunkhē abstract smell words from 17.6: "that (smells of kin)", "of a stranger", "of rot", "of smoke" (*se²li²*, *hi³re²s*, *na²k*, *tẽ¹s*). Many of its Hunkhē speakers replace the lip sounds. |
 | 8.11 | 150,000 | 38°N 73°W | broadleaf forest on the coast; farming | Northern group. Lost all final vowels after *l*, *m* and *n*, and uses the far-seen demonstrative for "out at sea". |
 | 8.12 | 130,000 | 8°S 52°W | upland dry forest, about 1,000 m; farming | South-Central group, closest to the Hirkhē heartland. Made the Hirkhē reversal for opposites a regular rule of word-building: saying a root backwards gives its opposite. |
 | 8.13 | 74,000 | 3°S 149°W | coastal rainforest on islands; specialist livelihoods | Island group, with 8.17: the implosives became plain *b* and *d*. A rich vocabulary of reef and canoe words. |
@@ -766,3 +766,28 @@ The sense-words mostly faded. The smelled one became the mirative ending, a step
 | 8.20 | 15,000 | 47°S 76°W | ice-sheet coast; farming | Austral group (two tones). The logophoric pronoun became a plain reflexive, "-self". |
 | 8.21 | none | 19°S 60°W | not recorded | South-Central group, extinct. Known from place names and a few loans in neighbouring languages. |
 | 8.22 | none | 20°S 60°W | not recorded | South-Central group, extinct. Known from place names only; it may have been a dialect of 8.21. |
+
+### Loans and influence on other families
+
+Family 8 lent farm and village words to its neighbours, and its sounds and sentence shapes spread through the lowlands around its old heartland. The words below are those the other families' articles name.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-022n-1267w|Family 19]], Proto-19 | field, grain | Proto-8 \**gu³da¹*, \**ɓə¹lo²* | \**gdâ* (garden plot), \**blû* | By about 4,300 years ago, before 8.2 made *g* and *d* prenasal (see *Branch 8.2*) |
+| [[langfam-022n-1267w|Family 19]], 19.2 | words for salt, cloth and pots | 8.2 (forms not cited) | not cited | Long trade across the hills |
+| [[langfam-022s-0566w|Family 16]], 16.2 | grain beer, village, cleared field | 8.1 *séŋe*, *nólo*, *gúra* | *senge*, *nolo*, *gura* | After Proto-8.1 (about 3,600 years ago); *ng* for *ŋ* |
+| [[langfam-056n-0619w|Family 17]], 17.6 | grain beer, village, ghost | Proto-8 \**se²ŋe¹*, \**ŋo²lo²*, \**ɗa²mo¹*, unchanged in the homeland branches | *se²ŋe¹*, *ŋo²lo²*, *ta²no¹* | Taken with their tones; *n* for *m*, since Hunkhē has no lip sounds |
+| [[langfam-078s-0783w|Family 26]], 26.2 | grain, field | 8.10 and its forebears, from \**ɓə¹lo²*, \**gu³da¹* | \**pəlo*, \**kúta* | High tone kept high, the others made low; implosives and voiced stops made plain |
+| [[langfam-078s-0783w|Family 26]], 26.2 | a vague "known" demonstrative | \**ʔa²* (that, known) | \**ʔa* | Took over the politeness incorporation had carried |
+| [[langfam-408s-0497w|Family 13]], 13.2 | pine | 8.3 *kés teŋ* "knife tree" | *kesten* | After Proto-8.3 (about 2,500 years ago) |
+| [[langfam-307n-0948w|Family 15]], Proto-15 | millet | 8.8 *su¹ma²lo¹* | \**sumal* | About 3,100 years ago; tones and last vowel lost |
+| [[langfam-009s-1129w|Family 2]], 2.6 | words for forest fruits and lianas | 8.2 (forms not cited) | cut to one syllable | By Proto-2.6 (about 2,700 years ago) |
+
+Features:
+- **Implosives** passed to branch 2.1 of [[langfam-009s-1129w|Family 2]] and, as an areal feature, to the Eastern branches of [[langfam-033n-1165w|Family 36]].
+- **Serial verbs** spread to 2.1 and 2.6 of Family 2 (2.6 marks the object with "take") and to 26.2 of Family 26, for instruments and helpers.
+- **Isolating type, tone and open syllables.** 2.6 and 26.2 became isolating beside Family 8, and 17.6 nearly so; 17.6 and 26.2 gained tone, making a tonal area of three families. The open syllables of 8.1 gave 16.2 its echo vowels.
+- **Word order.** 16.2 and 26.2 settled on subject–object–verb, as in the proto and 8.1; bilingual 17.6 speakers put the subject first.
+- **Sounds and words of sound.** 26.2 took the labial-velar *kp* and the habit of doubled sound-words (\**kpukpu*, the thud of a falling fruit).
+- **A definite article.** 15.1 of Family 15 probably followed the northern branches (8.8) in making an article.
+- **Way of life.** 19.1 of Family 19 learned terrace farming partly from 8.2; 19.2 lost its ergative during long bilingualism with 8.2.

@@ -404,7 +404,7 @@ Branch 24.1 stayed in the homeland's kind of country and spread over most of it.
 | \**Xpelxa tlobor.* | take-1SG foot.INV | I take one foot (said on leaving: "I will be back"). |
 
 **New words.**
-- **Size endings, later and in the east.** Long after Proto-24.1, the eastern dialects of 24.1.1 came to border branch 15.3 of [[langfam-307n-0948w|Family 15]], whose herders measure size against a thing's own kind. They took the two endings, as \**-is* ("nearer to our size than its kind usually is") and \**-ark* ("further from it"); 24.1 has no *ś*, so it used *s*. The endings follow the inverse form when there is one: \**jlemir-ark*, "one tiny olive".
+- **Size endings, later and in the east.** Long after Proto-24.1, the eastern dialects of 24.1.1 came to border branch 15.3 of [[langfam-307n-0948w|Family 15]], whose herders measure size against a thing's own kind. They took the two endings in their 15.3 shapes, *-ix* (from Proto-15 \**-iś*) and *-ār* (*-ark-* before a case ending), as \**-ix* ("nearer to our size than its kind usually is") and \**-ar* ("further from it"). The endings follow the inverse form when there is one: \**jlemir-ar*, "one tiny olive".
 - **Horses**, with the endings, from the same herders, and words for felt and curds from the desert herders of Family 118, already known in the proto.
 - **Pine nuts.** In sub-branch 24.1.3, on the wet coast around 49°N 138°W where olives do not grow, \**jmir* (olives) now means pine nuts, and it keeps its "many" class.
 
@@ -513,3 +513,15 @@ Branch 24.2 crossed the sea to the islands of the far west, cooler and wetter th
 | 24.3 | 700,000 | 34°N 151°W | wet tropical and temperate rainforest on island coasts; farmers | Island, with 24.2: *q* > *ʔ* and soft stops between vowels. It lost the pair class, merging it with the "one" class, so *kulamed* now simply means "eyes"; \**jemir* passed to an oily palm fruit. |
 | 24.4 | 11,000 | 20°N 132°W | hot desert coast; fishers and foragers | Desert Coast. \**kazmin* (barley) now means the seed of wild grasses, and \**dacor* (sow) means to scatter bait. Keeps every vowel and all the infixes. |
 | 24.5 | 4,000 | 24°N 120°W | hot desert coast; foragers and fishers | Desert Coast, with the same shift of farming words. Its verbal inverse now marks how often fish come: plain \**lebat* "fish (in season)", inverse "fish once, by luck". |
+
+### Loans and influence on other families
+
+The olive and fig farmers lent their mass nouns, with the inverse forms, to the herders on their eastern border.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-307n-0948w|Family 15]], 15.3 | olives, one olive | 24.1 *jmir*, *jlemir* | \**mir*, \**lemir* | After Proto-15.3 (about 2,300 years ago); the first consonant dropped, as 15.3 allows no initial cluster |
+| [[langfam-307n-0948w|Family 15]], 15.3 | figs, one fig | 24.1 *tnax*, *tlunax* (Proto-24 \**tunaq*, \**tulunaq*) | \**nax*, \**lunax* | The same; 24.1 had already turned *q* into *x* |
+
+Features:
+- **Inverse forms as separate words.** 15.3 learned "olives" and "one olive" as two unrelated words, and offers "one olive" as a courtesy, as 24.1 hosts do.

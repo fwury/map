@@ -540,7 +540,7 @@ Branch 15.3 went west to a coast of wet winters and dry summers, and borders Fam
 | \**Tōl mibsa kelsul.* | man sheep-ACC see-PST | The man saw the sheep. |
 
 **New words.**
-- **From Family 24**, through the dialects of branch 24.1, which had dropped the vowel of an unstressed first syllable: \**mir* (olives) from *jmir*, with \**lemir* (one olive) from *jlemir*; \**nak* (figs) from *tnaq*, with \**lunak* (one fig) from *tlunaq*. 15.3 allows no word to begin with two consonants, so the first one was dropped. With the infix hidden, "olives" and "one olive" became two unrelated-looking words, learned separately.
+- **From Family 24**, through the dialects of branch 24.1, which had dropped the vowel of an unstressed first syllable: \**mir* (olives) from *jmir*, with \**lemir* (one olive) from *jlemir*; \**nax* (figs) from *tnax*, with \**lunax* (one fig) from *tlunax*. 15.3 allows no word to begin with two consonants, so the first one was dropped. With the infix hidden, "olives" and "one olive" became two unrelated-looking words, learned separately.
 - \**dēl pēl* (the sea, "water steppe"), from \**ðelv* (water) and \**pelf* (steppe), since the family had no word for the sea.
 - \**ēz kwiv* (spruce, "snow tree"), in the taiga of 15.3.1.
 
@@ -585,3 +585,14 @@ Branch 15.3 went west to a coast of wet winters and dry summers, and borders Fam
 | 15.4 | 960,000 | 24°N 119°W | cold desert, Mediterranean scrub and thornscrub on the coast; herding | Western group, with 15.3. Lost all cases but the accusative and genitive, and makes new postpositions from body nouns: "head" for "on", "belly" for "in". |
 | 15.5 | 880,000 | 18°N 100°W | hot desert; oasis and trading niches, some herding | Desert group, with 15.2. Has a full night register, with its own words for water, fire and the herd, used on the night roads. |
 | 15.6 | 3,300 | 45°N 65°W | tundra; herding | Eastern group, with 15.1. Built a large snow vocabulary from \**kwiv* (snow) and \**roźt* (frost). |
+
+### Loans and influence on other families
+
+The herders' frontier speech left farm and herd words with the Talkhē, and their size endings with the olive farmers of the west coast.
+
+| Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
+|---|---|---|---|---|
+| [[langfam-290n-0901w|Family 39]], 39.2 | horse, wool, plough, bread | Proto-15 \**kweld*, \**tafs*, \**veks*, \**zapt* | *kuwelda*, *tafsa*, *veksa*, *zapta* | About 3,000–2,500 years ago, from frontier speech that still had *kw* (before 15.1 turned it into *p*); a final vowel added |
+| [[langfam-290n-0901w|Family 39]], 39.1 | barley | Proto-15 \**rimp* | *rimba* | Later than Proto-39.1; *b* because 39.1 had *p* only at the start of a word |
+| [[langfam-417n-1296w|Family 24]], 24.1 (eastern 24.1.1) | size-for-kind endings | 15.3 *-ix* (from \**-iś*) and *-ār* (*-ark-* before an ending) | \**-ix*, \**-ar* | Long after Proto-24.1, from Proto-15.3 or later (after about 2,300 years ago), when *ś* had already become *x* |
+| [[langfam-417n-1296w|Family 24]], 24.1 (eastern 24.1.1) | horses | 15.3 \**kwēl* (from \**kweld*) | not cited | Taken with the endings |
