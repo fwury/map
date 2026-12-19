@@ -1,0 +1,15 @@
+# Branch 3.1 (homeland, temperate forest and vine country).
+# Conservative: keeps all eight vowels and the full harmony.
+V = i e ü ö ı a u o
+C = p t k q ts č f s ł š x h m n ŋ l r w j ʁ
+
+# 1. Word-initial *h is lost: *hasu > asu.
+h -> 0 / #_
+# 2. *x weakens to h (it now fills the gap left by rule 1).
+x -> h
+# 3. *q between vowels becomes the uvular fricative ʁ (a French r): *łuqat > łuʁat.
+q -> ʁ / {V}_{V}
+# 4. *ts loses its stop and merges with s: *tsel > sel.
+ts -> s
+# 5. *č then moves into the empty slot and becomes ts (a chain shift): *üčür > ütsür.
+č -> ts

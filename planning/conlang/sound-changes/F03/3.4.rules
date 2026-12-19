@@ -1,0 +1,34 @@
+# Branch 3.4 (tropical rainforest, around 20°N 144°E).
+# Proto-Southern changes first, then the Western Southern change, then 3.4's own.
+V = i e ɨ a u o
+Vh = i ɨ u
+Vn = e a o
+C = p t k q ts č c f s ł š x h m n ŋ l r w j
+
+# Proto-Southern 1. Front rounded vowels unround: ü > i, ö > e (harmony collapses).
+ü -> i
+ö -> e
+# Proto-Southern 2. *x merges with h.
+x -> h
+# Western Southern. *ts loses its stop: ts > s.
+ts -> s
+# 3.4: 1. *ı becomes central ɨ.
+ı -> ɨ
+# 2. *q merges with k.
+q -> k
+# 3. *č becomes c (a ch made with the flat of the tongue), *š merges with s, *ł with l, *f with h.
+č -> c
+š -> s
+ł -> l
+f -> h
+# 4. Words of two syllables lose the second; its trace survives as a tone on the first.
+#    A closed second syllable leaves a falling tone (â); an open high vowel (i, ɨ, u) a high tone (á); an open low one (e, a, o) a low tone (à).
+#({C}?)({V})({C}){C}?{V}{C}# => #\1\2̂\3#
+#({C}?)({V})({C}){C}?{Vh}# => #\1\2́\3#
+#({C}?)({V})({C}){C}?{Vn}# => #\1\2̀\3#
+# 5. Final consonants simplify: h is lost; s and c become t; r and l become n.
+h -> 0 / _#
+s -> t / _#
+c -> t / _#
+r -> n / _#
+l -> n / _#

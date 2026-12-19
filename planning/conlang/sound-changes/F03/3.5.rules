@@ -1,0 +1,41 @@
+# Branch 3.5 (equatorial rainforest and savanna, around 2°N 154°E).
+# Run on proto-3.5.tsv, where class-forming possessive prefixes are written on the nouns that froze with them,
+# joined by = (a live verb prefix keeps its hyphen and is not affected).
+V = i e ı a u o
+C = p t k q ts č c s ł š x h m n ŋ l r w j f
+
+# Proto-Southern 1. ü > i, ö > e.
+ü -> i
+ö -> e
+# Proto-Southern 2. *x merges with h.
+x -> h
+# 1. *ı merges with u.
+ı -> u
+# 2. *ł merges with l, *š with s, *q with k; *ts and *č merge as c (English ch).
+ł -> l
+š -> s
+q -> k
+ts -> c
+č -> c
+# 3. *p between vowels weakens to w: *papu > pawu.
+p -> w / {V}_{V}
+# 4. *h between vowels is lost, leaving a long vowel or a vowel pair: *taxa > taa.
+h -> 0 / {V}_{V}
+# 5. Frozen prefixes: the "my" prefix loses its vowel; "his" becomes i- (y- before a vowel); "our" is levelled to mo-.
+#n[iu]=({V}) => #ɲ\1
+#n[iu]= => #n
+#j[iu]=({V}) => #y\1
+#j[iu]= => #i
+#me= => #mo
+= -> 0
+# 6. A nasal before a voiceless stop or affricate voices it (prenasalized stops): *ni-taxa > ndaa.
+np -> mb
+mp -> mb
+nt -> nd
+nk -> ŋg
+ŋk -> ŋg
+nc -> nj
+ns -> nz
+nf -> mv
+nh -> n
+nl -> nd

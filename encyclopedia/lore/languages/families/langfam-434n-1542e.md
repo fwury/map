@@ -255,7 +255,527 @@ The vocabulary is that of temperate farmers with grain, vines and oil-bearing fr
 
 ### In the daughters
 
-- **Branch 3.1** (about 159 million, around the homeland) keeps the full harmony and all five time distances.
+- **Branch 3.1** (about 159 million, around the homeland) keeps the full harmony and all five time distances, and added a sixth, "within the dozen years".
 - **Branch 3.2** (about 38 million, inland around 55°N 118°E) lost the small-moon distance, merging it with "today", and its prefixes began to fuse.
 - **Branch 3.3** (about 24 million, in the taiga around 60°N 175°E) keeps the dual and has the richest snow and ice vocabulary of the family.
 - **The southern branches** (3.4–3.7, in the tropics around 20°N 144°E and south) lost front rounded vowels and with them most of the harmony. They took their words for tropical crops from the peoples they settled among.
+
+## The branches
+
+The family began to spread about 3,900 years ago, so its branches are about as far apart as the Semitic languages (Arabic, Hebrew, Amharic) or the Turkic ones (Turkish, Yakut, Chuvash). Anyone who knows one branch can see that the others are related: the pronouns, the numerals and most of the verb prefixes are plainly the same. But the branches have gone very different ways. One turned its vowel harmony into a contrast in the consonants; one turned its lost syllables into tones and gave up its prefixes; one froze its possessive prefixes into noun classes; one took up the clause chains of a neighbouring family. The branch proto-languages share roughly 60–85 % of their basic vocabulary with each other, and today's languages 40–70 %. Branch 3.4 is the outlier, as Chuvash is among the Turkic languages.
+
+**Subgrouping.** The southern branches share three changes that no northern branch has: front rounded vowels unrounded (\**ü* > *i*, \**ö* > *e*), \**x* merged with *h*, and the harmony collapsed. They form a real subgroup, Southern, which left the homeland first. Inside it, 3.4 and 3.6 share the loss of the stop in \**ts* and a set of crop words from the same lowland relic peoples, and 3.7 and 3.8 share the change of \**s* to *h*. The three northern branches share no innovation that the south lacks. They are best seen as three separate lines that stayed near the homeland and in loose contact with it, not as one subgroup.
+
+```
+Proto-3 (about 3,900 years ago, around 43°N 154°E)
+├── 3.1                 Proto-3.1 about 2,700 years ago, in the homeland
+├── 3.2                 split about 3,400; Proto-3.2 about 3,000
+├── 3.3                 split about 3,400; Proto-3.3 about 3,000
+└── Southern            split about 3,500; Proto-Southern about 3,300
+    ├── Western Southern    about 3,000
+    │   ├── 3.4             Proto-3.4 about 2,700
+    │   └── 3.6             Proto-3.6 about 2,600
+    ├── 3.5                 Proto-3.5 about 2,800
+    └── Eastern Isles       about 2,900
+        ├── 3.7             Proto-3.7 about 2,500
+        └── 3.8
+```
+
+### Comparing the branches
+
+Branch forms are those of each branch's proto-language, derived from the family proto by the sound changes below. 3.5 nouns are cited with the class prefixes they froze with (see Branch 3.5).
+
+| Meaning | Proto | 3.1 | 3.2 | 3.3 | 3.4 | 3.5 | 3.6 | 3.7 |
+|---|---|---|---|---|---|---|---|---|
+| person | \**xatul* | *hatul* | *xatul* | *xatəl* | *hât* | *ihatul* | *haθul* | *atu* |
+| man | \**tumaq* | *tumaq* | *tumaq* | *tumaʔ* | *tûm* | *itumak* | *tmaχ* | *tuma* |
+| woman | \**ełin* | *ełin* | *ješin* | *ełən* | *ên* | *yelin* | *ełin* | *eli* |
+| child | \**pötsi* | *pösi* | *pʲotsʲ* | *pötsə* | *pét* | *ipeci* | *pesi* | *pesi* |
+| mother | \**ömi* | *ömi* | *jomʲ* | *ömə* | *ém* | *ɲemi* | *emi* | *emi* |
+| head | \**pöt* | *pöt* | *pʲot* | *pöt* | *pet* | *mbet* | *peθ* | *pe* |
+| eye | \**qıs* | *qıs* | *qis* | *qıs* | *kɨt* | *ŋgus* | *qıs* | *ke* |
+| hand | \**tsemük* | *semük* | *tsʲemʲuk* | *tsemək* | *sêm* | *njemik* | *semix* | *semi* |
+| foot | \**taxa* | *taha* | *taxa* | *taː* | *tà* | *ndaa* | *taha* | *taa* |
+| blood | \**fıq* | *fıq* | *piq* | *xʷıʔ* | *hɨk* | *mvuk* | *fıχ* | *fe* |
+| water | \**ołu* | *ołu* | *oš* | *ołə* | *ón* | *moolu* | *ołu* | *olu* |
+| rain | \**fıra* | *fıra* | *pira* | *xʷıra* | *hɨ̀n* | *fura* | *fra* | *fera* |
+| snow | \**xöt* | *höt* | *xʲot* | *xöt* | *het* | *het* | *heθ* | *e* |
+| sun | \**ułaq* | *ułaq* | *ušaq* | *ułaʔ* | *ûn* | *ulak* | *ułaχ* | *ula* |
+| star | \**fiłim* | *fiłim* | *pʲišim* | *xʷiłəm* | *hîn* | *filim* | *fłim* | *fili* |
+| fire | \**pısaq* | *pısaq* | *pisaq* | *pısaʔ* | *pɨ̂t* | *mopusak* | *psaχ* | *peha* |
+| tree | \**tsorqo* | *sorqo* | *tsorqo* | *tsor̓o* | *sòn* | *corko* | *sorqo* | *soko* |
+| forest | \**łuqat* | *łuʁat* | *šuqat* | *łuʔat* | *lûk* | *molukat* | *łχaθ* | *luka* |
+| dog | \**kipi* | *kipi* | *čipʲ* | *kipə* | *kíp* | *ikiwi* | *kɸi* | *ʔipi* |
+| sheep | \**łoxo* | *łoho* | *šoxo* | *łoː* | *lò* | *iloo* | *łoho* | *loo* |
+| see | \**tsel* | *sel* | *tsʲel* | *tsel* | *sen* | *cel* | *sel* | *se* |
+| give | \**tułu* | *tułu* | *tuš* | *tułə* | *tún* | *tulu* | *tłu* | *tulu* |
+| two | \**nuxu* | *nuhu* | *nux* | *nuː* | *nú* | *nuu* | *nhu* | *nuu* |
+| three | \**sili* | *sili* | *sʲilʲ* | *silə* | *sín* | *sili* | *sli* | *hili* |
+
+**Main sound correspondences.**
+
+| Proto | 3.1 | 3.2 | 3.3 | 3.4 | 3.5 | 3.6 | 3.7 |
+|---|---|---|---|---|---|---|---|
+| \**q* | *q*; *ʁ* between vowels | *q* | *q* at the start; *ʔ* after a vowel | *k* | *k* | *q* at the start; *χ* after a vowel | *k* |
+| \**k* | *k* | *k*; *č* before front vowels | *k* | *k* | *k* | *k*; *x* after a vowel | *ʔ* |
+| \**p*, \**t* | *p*, *t* | *p*, *t*; *pʲ*, *tʲ* before front vowels | *p*, *t* | *p*, *t* | *p* (*w* between vowels), *t* | *p*, *t*; *ɸ*, *θ* after a vowel | *p*, *t* |
+| \**ts* | *s* | *ts*, *tsʲ* | *ts* | *s* | *c* | *s* | *s* |
+| \**č* | *ts* | *č* | *č* | *c* (final *t*) | *c* | *č* | *s* |
+| \**s* | *s* | *s*, *sʲ* | *s* | *s* (final *t*) | *s* | *s* | *h* |
+| \**ł* | *ł* | *š* | *ł* | *l* (final *n*) | *l* | *ł* | *l* |
+| \**f* | *f* | *p* | *xʷ* | *h* | *f* | *f* | *f* |
+| \**x* | *h* | *x* | *x*; lost between vowels | *h* | *h*; lost between vowels | *h* | lost |
+| \**ü*, \**ö* | *ü*, *ö* | *u*, *o* after a palatalized consonant | *ü*, *ö* | *i*, *e* | *i*, *e* | *i*, *e* | *i*, *e* |
+| \**ı* | *ı* | *i* | *ı* | *ɨ* | *u* | *ı* | *e* |
+| second syllable | kept | final high vowel lost | high vowels reduced to *ə* | lost, leaving a tone | kept | first-syllable high vowel lost instead | final consonant lost |
+
+### Branch 3.1
+
+*About 159 million speakers today · centred around 42°N 155°E, in the homeland · temperate broadleaf forest, dry vine-and-oil scrub and, in its southern sub-branches, subtropical forest · Proto-3.1 spoken about 2,700 years ago · rain-fed grain, vine and oil-fruit farming.*
+
+3.1 is the branch that stayed. Its speakers never left the homeland's forest and scrub, and its proto is the closest of all to the family proto: a reader of Proto-3 can read Proto-3.1 almost at sight.
+
+**Sound changes.**
+1. Word-initial \**h* is lost: \**hasu* > *asu* (breath), \**haqa* > *aʁa* (live).
+2. \**x* weakens to *h*, refilling the gap: \**xatul* > *hatul*.
+3. \**q* between vowels becomes the uvular fricative *ʁ*, like a French *r*: \**łuqat* > *łuʁat*. The change stopped at prefix boundaries, which speakers kept distinct, so \**qu-qom* stays *qu-qom*.
+4. \**ts* loses its stop and merges with *s*: \**tsel* > *sel*.
+5. \**č* then moves into the empty slot and becomes *ts*, a chain shift: \**üčür* > *ütsür*.
+
+All eight vowels and the full two-way harmony survive.
+
+**Grammar.** The structure is the proto's: verb–subject–object, prefixes for subject, object and time distance, no case. Three things are new.
+- **A definite article.** The 3rd person pronoun \**sa* came to be put before nouns already known to the listener, as "he-the-person", and became a harmonizing prefix *sa-*/*se-*. Large settled kingdoms with written-down land meant much talk about particular fields and particular tenants, which may have favoured it.
+- **A sixth time distance.** Beside the proto's five, 3.1 grew *qolA-*, "within the dozen years", from its own word for twelve (*qolah*). It began in leases and vine contracts: a vineyard takes years to bear, and a dozen years was the usual term.
+- **The dual left the verb.** "We two" and "they two" merged into the plural prefixes. The free pronoun *su* (\**tsu*) survives only for a married couple: "we, the two of us".
+
+| 3.1 | Gloss | Translation |
+|---|---|---|
+| *Ni-łe-sel-it sa-hatul.* | 1SG.SUBJ-MONTH-see-PFV the-person | I saw the person (within the great moon). |
+| *Ła-qola-qom-ut sa-łoho.* | 3PL.SUBJ-DOZENYEARS-take-PFV the-sheep | They took the sheep (within the dozen years). |
+
+**New words.** 3.1 built a large vocabulary of vine, press and oil from its own roots: *wilił* came to mean both vine and wine, and *sapa* (oil-fruit) gave the words for press, jar and lamp. Its southern sub-branches (3.1.3, 3.1.4, in subtropical and coastal forest) took words for fruit trees and paddy land from the peoples there. 3.1 is also the source of the hundreds of loans in Mulpik branch [[langfam-473n-1479e|30.2]]. Because the Mulpik copy perfectly, 30.2 preserves some of them in a shape older than any 3.1 language now has, with *q* still between vowels, and scholars use them to date rule 3.
+
+**Speech and use.**
+- **Six distances, six degrees of trust.** With a sixth distance the scale of promises grew: "within the dozen years" is a vow of patience, used for planting vines and for marriage. Using it for a small debt is mockery.
+- **The old house.** In long-settled farmland, households speak of the [[aruseli]] who live under the floor with the "our" prefix (*mo-*), as they would of a field or a grandparent, never with the bare noun. A family that once used the bare noun is said to have lost theirs that same year.
+- **Greeting.** The proto greeting survives almost whole: *Qu-fasa-t ilüp?* "Did the small moon pass you well?"
+
+**Words.**
+
+| Proto | 3.1 | Meaning |
+|---|---|---|
+| \**xatul* | *hatul* | person |
+| \**ełin* | *ełin* | woman |
+| \**pötsi* | *pösi* | child |
+| \**saxım* | *sahım* | lord, landholder (was "chief") |
+| \**kerüm* | *kerüm* | guest; tenant |
+| \**tsemük* | *semük* | hand |
+| \**taxa* | *taha* | foot |
+| \**üčür* | *ütsür* | heart |
+| \**hasu* | *asu* | breath |
+| \**qaxa* | *qaha* | river |
+| \**möxö* | *möhö* | the great moon; a month |
+| \**ilüp* | *ilüp* | the small moon |
+| \**łuqat* | *łuʁat* | forest |
+| \**łaqan* | *łaʁan* | field |
+| \**tsöri* | *söri* | grain |
+| \**wilił* | *wilił* | vine; wine |
+| \**sapa* | *sapa* | oil-fruit, its oil |
+| \**mörčü* | *mörtsü* | ox |
+| \**saqa* | *saʁa* | cow |
+| \**tsel* | *sel* | see |
+| \**haqa* | *aʁa* | live |
+| \**qolax* | *qolah* | twelve |
+
+### Branch 3.2
+
+*About 38 million speakers today · centred around 55°N 118°E, far inland to the northwest · temperate forest, dry scrub and, on its eastern edge, cold desert · Proto-3.2 spoken about 3,000 years ago · rain-fed farming, with herding in the dry east (3.2.4).*
+
+3.2 went inland, away from the sea and the Nahkhē, into country held by the herders of [[langfam-612n-1340e|Family 31]] and the farmers of [[langfam-434n-1217e|Family 18]]. It changed more in grammar than any northern branch.
+
+**Sound changes.**
+1. \**f* becomes *p*: \**fasa* > *pasa*. Family 31, its neighbour, has no *f*, and bilingual herders are the likely source.
+2. \**h* merges with *x*: \**hasu* > *xasu*.
+3. \**ł* merges with *š*: \**łuqat* > *šuqat*.
+4. \**k* before a front vowel becomes *č*: \**kipi* > *čipi*.
+5. Other consonants before a front vowel become **palatalized**, said with the tongue raised towards *y* and written *ʲ*: \**nür* > *nʲür*.
+6. A front vowel at the start of a word gains a *j* before it: \**ömi* > *jömʲi*.
+7. \**ü* and \**ö* unround and move back to *u* and *o*. The front–back difference now lives in the consonant, not the vowel: the old vowel harmony has become a harmony of plain and palatalized consonants, as happened in early Slavic.
+8. \**ı* merges with *i*. It never palatalized anything, so *ti* (from \**tı*) and *tʲi* (from \**ti*) stay apart.
+9. A final high vowel after a single consonant is lost: \**pötsi* > *pʲotsʲ*, \**kipi* > *čipʲ*. Words now end in palatalized consonants, and the language took on its characteristic hushing, close-packed sound.
+10. When two prefixes stand together, the first loses its vowel and they fuse: \**ni-ti-* > *nʲtʲi-*.
+
+**Grammar.**
+- **Fused prefixes.** Rule 10 turned the transparent chain of subject and object prefixes into a set of **portmanteaus**, single prefixes that carry both persons at once (*nʲtʲi-* "I→you", *nʲše-* "I, within the month"). Learners must memorize them, and the branch is the family's one fusional language.
+- **The small moon lost.** The small-moon prefix \**qU-* merged with "today" (no prefix), leaving four distances. Inland, far from the sea, the twelve-day moon meant little: it is the small moon that drives the strong tides, and 3.2's speakers had no tides to watch.
+- **Verb last, with case.** Family 18, with its long verb-final chains, was the prestige language of the farms to the east, and 3.2 moved its verb to the end of the clause: subject–object–verb. The prepositions, now after their nouns, were worn down into **case suffixes**, which still harmonize through the consonant: *šuqat-ta* "in the forest" but *nʲur-tʲe* "in the lake". The same shift is seen on the other side in Family 31's branch 31.4, which went verb-final beside Families 18 and 3.
+- **No dual.** The dual merged into the plural.
+
+| 3.2 | Gloss | Translation |
+|---|---|---|
+| *Tumaq šuqat-ta pasa.* | man forest-LOC go | The man goes into the forest. |
+| *Nʲtʲi-tsʲel-iŋ.* | 1SG>2SG-see-FUT | I will see you (soon). |
+
+**New words.** From Family 31 came the words of the dry east and its herds: *tiw* (herded deer, from Family 31's \**tiw̓*), *awt-* (to drive a herd, from \**ʔaw̓t*), *jal* (open steppe, from \**y̓al*) and *wak* (gravel desert, from \**wak*), with the glottalized sounds made plain. From the Family 18 farmers of branch 18.4 came *sako* (millet, from \**sáko*), *xaku* (hemp, from 18.4's *hagu*) and *xoka* (clay pot, from 18.4's *hoka*), with the voiced *g* heard as *k*. The vine grows poorly in 3.2's cold inland country, so *wilʲiš* came to mean any climbing plant, and *sapa*, the oil-fruit, came to mean butter and rendered fat.
+
+**Speech and use.**
+- **Vague promises.** With "today" and "within the small moon" merged, the firmest promise a 3.2 speaker can make is "within the great moon". Neighbours from 3.1 call them slippery; 3.2 speakers say a man who names the day is a man who expects to be doubted.
+- **Hushing speech.** Palatalized, "soft" pronunciation is the polite register; hardening a word (saying *tumaq* with a deliberately back, rough *q*) is how herders and young men sound tough.
+- **Greeting.** The small-moon greeting was replaced: one asks *Mʲoxʲo pasa?* "Is the month going?", that is, "is the month going well?"
+
+**Words.**
+
+| Proto | 3.2 | Meaning |
+|---|---|---|
+| \**xatul* | *xatul* | person |
+| \**ełin* | *ješin* | woman |
+| \**pötsi* | *pʲotsʲ* | child |
+| \**ömi* | *jomʲ* | mother |
+| \**kerüm* | *čerʲum* | guest |
+| \**pöt* | *pʲot* | head |
+| \**tsemük* | *tsʲemʲuk* | hand |
+| \**kistü* | *čistʲu* | bone |
+| \**üčür* | *jučur* | heart |
+| \**ołu* | *oš* | water |
+| \**nür* | *nʲur* | lake |
+| \**xöt* | *xʲot* | snow |
+| \**küf* | *čup* | ice |
+| \**möxö* | *mʲoxʲo* | the great moon; a month |
+| \**fiłim* | *pʲišim* | star |
+| \**sixür* | *sʲixʲur* | wind |
+| \**łaqan* | *šaqan* | field, ploughland |
+| \**tsöri* | *tsʲorʲ* | grain |
+| \**sapa* | *sapa* | butter, fat (was "oil-fruit") |
+| \**füri* | *pʲurʲ* | year |
+| \**kipi* | *čipʲ* | dog |
+| \**fasa* | *pasa* | go |
+| \**pöšü* | *pʲoš* | die |
+| \**kiski* | *čisči* | reap |
+
+### Branch 3.3
+
+*About 24 million speakers today · centred around 60°N 175°E, in the far northeast · taiga, mixed forest and wooded steppe, with tundra in the far north (3.3.3) · Proto-3.3 spoken about 3,000 years ago · hardy grain farming, with herding in the north.*
+
+3.3 carried farming into the taiga, beside the herders of [[langfam-612n-1340e|Family 31]] (branches 31.2 and 31.5) and the [[hemgawi]] of the cold coasts. Many [[hartsapkhe]], about three million around 54°N 164°E, speak 3.3 languages.
+
+**Sound changes.**
+1. \**f* becomes *xʷ*, a "loch" sound made with rounded lips: \**fasa* > *xʷasa*.
+2. A resonant followed by \**q* fuses with it into a **glottalized resonant**, said with a catch in the throat: \**tsorqo* > *tsor̓o*, \**tsoŋqa* > *tsoŋ̓a*. These sounds were common in Family 31, and later loans from it brought many more.
+3. \**q* after a vowel becomes a glottal stop: \**tumaq* > *tumaʔ*, \**łuqat* > *łuʔat*. At the start of a word *q* stays.
+4. \**x* and \**h* between vowels are lost, and the first vowel lengthens and swallows the second: \**taxa* > *taː*, \**saxım* > *saːm*.
+5. Stress is fixed on the first syllable, and later short high vowels reduce to a murmured *ə*: \**xatul* > *xatəl*, \**ołu* > *ołə*. Harmony survives only in the first syllable and in suffixes with *a*/*e*; the reduced vowels are neutral.
+
+**Grammar.**
+- **Active and stative.** Family 31 treats one who acts on purpose differently from one who undergoes. 3.3 copied the idea with its own material. With an intransitive verb, a speaker who acts uses the subject prefix, and one who suffers uses the **object** prefix: *nu-mumə-t* "I lay down to sleep" but *pu-mumə-t* "I fell asleep (it took me)". This is the family's only change of alignment.
+- **The dual kept, and spread.** 3.3 kept the dual prefixes (\**tsU-*, \**kU-*, \**sU-*) and added a dual for nouns, a suffix from the numeral "two": *tsemək-nuː* "both hands". It is used for pairs that belong together: hands, snowshoes, sledge runners, the two posts of a door, a married couple.
+- **All five distances kept**, but the year is counted in winters (see below).
+
+| 3.3 | Gloss | Translation |
+|---|---|---|
+| *Pu-mumə-t.* | 1SG.PAT-sleep-PFV | I fell asleep (in spite of myself). |
+| *Tsu-łe-xʷasa-t, tsemək-nuː.* | 1DU-MONTH-go-PFV hand-DU | We two went (within the great moon), hand in hand. |
+
+**New words.** 3.3 has the richest snow and ice vocabulary of the family. To the inherited *xöt* (snow), *tsirə* (frost) and *küxʷ* (ice) it added:
+- from Family 31: *piʔ* (lying, packed snow, from \**piq* "snow; white"), *qaw̓* (river ice, from \**qaw̓*), *tsits* (rime on branches, from \**cic* "frost") and *suk* (the dead of winter, from \**suk*);
+- compounds of its own: *xöt-ołə* "snow-water" (slush), *xöt-xʷiłəm* "star-snow" (fine dry flakes that glitter), *łuʔat-xöt* "forest-snow" (snow caught in branches, which falls in clumps), *küxʷ-qıs* "ice-eye" (thin ice over a hole), and *füri*'s descendant *xʷürə*, which now means "winter" as well as "year".
+- from Family 31 also *l̓aš* (larch) and *qal̓* (sledge), kept with their glottalized sounds; and from the Hemgawi, a few words for seals and pelts.
+
+**Speech and use.**
+- **Inherited debt.** Among the Hartsapkhē, who believe that a debt to the power that claimed their line passes down with the blood, the farthest distance used with the future, *ni-to-tułə-ŋ* "I will give beyond the year", came to mean "my line will pay". Said by a Hartsapkhē, it binds their children; said by anyone else, it is an empty promise, and 3.3 speakers of other descent avoid it in trade.
+- **Avoidance names.** From Family 31 came the habit of not naming the bear, the wolf and the elk on the hunt; 3.3 speakers use "the old one", "the singer" and "the upwind-walker", the last two translated from Family 31.
+- **Greeting.** "How many winters has your house?" A host answers with the number of winters the hearth has burnt, a boast and a welcome at once.
+
+**Words.**
+
+| Proto | 3.3 | Meaning |
+|---|---|---|
+| \**xatul* | *xatəl* | person |
+| \**tumaq* | *tumaʔ* | man |
+| \**pötsi* | *pötsə* | child |
+| \**saxım* | *saːm* | chief |
+| \**taxa* | *taː* | foot |
+| \**fıq* | *xʷıʔ* | blood |
+| \**hasu* | *hasə* | breath |
+| \**qaxa* | *qaː* | river |
+| \**xöt* | *xöt* | snow (falling or new) |
+| \**tsiri* | *tsirə* | frost |
+| \**küf* | *küxʷ* | ice |
+| \**möxö* | *möː* | the great moon; a month |
+| \**sixür* | *siːr* | wind |
+| \**tsorqo* | *tsor̓o* | tree |
+| \**łuqat* | *łuʔat* | forest |
+| \**pöhü* | *pöː* | earth |
+| \**tsöri* | *tsörə* | grain, hardy grain |
+| \**füri* | *xʷürə* | winter; year |
+| \**łoxo* | *łoː* | sheep |
+| \**tsoŋqa* | *tsoŋ̓a* | pig |
+| \**fasa* | *xʷasa* | go |
+| \**mumu* | *mumə* | sleep |
+| \**fürüt* | *xʷürət* | grind |
+
+### Branch 3.4
+
+*About 21 million speakers today · centred around 20°N 144°E, in the tropical lowlands of the east · rainforest · Proto-3.4 spoken about 2,700 years ago · forest gardening, gathering and specialist trades, with some rain-fed farming.*
+
+3.4 is the family's outlier. Its speakers moved into rainforest already full of small, old peoples (the lowland and rainforest relic Families 51, 69, 94 and 100), gave up the grain-and-sheep life of the homeland for forest gardens, and mixed with their neighbours for centuries. Its words became single syllables with tones, and its grammar lost almost all its prefixes.
+
+**Sound changes.** Proto-Southern changes first:
+1. Front rounded vowels unround: \**ü* > *i*, \**ö* > *e*. With them most of the harmony went (Proto-Southern).
+2. \**x* merges with *h* (Proto-Southern).
+3. \**ts* loses its stop: *ts* > *s* (Western Southern, shared with 3.6).
+
+Then 3.4's own:
+4. \**ı* becomes a central *ɨ*.
+5. \**q* merges with *k*; \**č* becomes *c* (a *ch* made with the flat of the tongue); \**š* merges with *s*, \**ł* with *l*, and \**f* with *h*.
+6. **Tonogenesis.** Words of two syllables lose the second, and its trace survives as a **tone** on the first. A closed second syllable leaves a falling tone (*â*); an open one with a high vowel leaves a high tone (*á*); an open one with a low vowel leaves a low tone (*à*). Old one-syllable words keep a level tone, unmarked. So \**tumaq* > *tûm*, \**kipi* > *kíp*, \**taxa* > *tà*, but \**qom* > *kom*. Four tones arise from nothing, and the pitch of each word records the vowel it lost.
+7. Final consonants simplify: *h* is lost; *s* and *c* become *t*; *r* and *l* become *n*: \**hasu* > *hát*, \**ołu* > *ón*.
+
+Many words fell together: \**kistü* (bone) and \**kiski* (reap) are both *kít*. Speakers resolved them by compounding and by classifiers.
+
+**Grammar.** The whole prefix chain collapsed.
+- **Isolating.** With final syllables gone and prefixes reduced to single syllables, every morpheme became a separate word. Subject and object prefixes gave way to free pronouns (*ni* I, *ki* you, *sa* he, she); the time prefixes became optional particles before the verb (*ku* within the small moon, *la* within the month, *sɨ* within the year, *to* before this year). Most sentences carry none.
+- **Subject–verb–object**, because with no prefixes on the verb, the order of nouns alone now says who did what. The relic languages around them are verb-medial too.
+- **Serial verbs**: several verbs in a row for one event. *kom … hàt* "take … go" means "take away".
+- **Classifiers** with numbers, partly borrowed and partly from 3.4's own nouns: *hât* (person) for people, *sòn* (tree) for long things, *kɨt* (eye) for round things such as fruit, seeds and eyes, and *pon*, from the relic languages, for animals.
+
+| 3.4 | Gloss | Translation |
+|---|---|---|
+| *Tûm la kom lò.* | man MONTH take sheep | The man took the sheep (within the great moon). |
+| *Tûm kom sín pon lò hàt lûk.* | man take three CL.ANIMAL sheep go forest | The man took three sheep away into the forest. |
+
+**New words.** Almost everything that grows was named from the relic languages: words for taro, yams, the starch palm, rattan, wild honey and dozens of forest trees. Of the proto's farm words, *lâk* (\**łaqan*, field) now means a garden clearing, *sén* (\**tsöri*, grain) means "seed", and *sàp* (\**sapa*) means palm oil. With no snow, *het* (\**xöt*) means hail, and *ki* (\**küf*, ice) means glass or quartz. 3.4 has replaced more basic vocabulary than any other branch, perhaps a third of it.
+
+**Speech and use.**
+- **Speaking low in the forest.** Under the canopy, people speak in a low voice and with few words, and a classifier alone may stand for a noun: "three long-ones" for three spears. The habit is shared with the relic peoples.
+- **Tones as play.** Because so many words differ only in tone, puns are the commonest form of wit, and riddles turn on homophones like *kít*, bone and reap.
+- **Greeting.** "Eaten?" (*Pùn?*); the answer names what one ate.
+
+**Words.**
+
+| Proto | 3.4 | Meaning |
+|---|---|---|
+| \**xatul* | *hât* | person; classifier for people |
+| \**tumaq* | *tûm* | man |
+| \**pötsi* | *pét* | child |
+| \**papu* | *páp* | father |
+| \**qıs* | *kɨt* | eye; classifier for round things |
+| \**tsemük* | *sêm* | hand |
+| \**taxa* | *tà* | foot |
+| \**hasu* | *hát* | breath |
+| \**ołu* | *ón* | water |
+| \**xöt* | *het* | hail (was "snow") |
+| \**küf* | *ki* | glass, quartz (was "ice") |
+| \**ułaq* | *ûn* | sun |
+| \**xumaq* | *hûm* | cloud |
+| \**tsorqo* | *sòn* | tree; classifier for long things |
+| \**łuqat* | *lûk* | forest |
+| \**łaqan* | *lâk* | garden clearing |
+| \**tsöri* | *sén* | seed |
+| \**sapa* | *sàp* | palm oil |
+| \**mörčü* | *mén* | forest ox |
+| \**łoxo* | *lò* | sheep |
+| \**qom* | *kom* | take |
+| \**fasa* | *hàt* | go |
+| \**pura* | *pùn* | eat |
+| \**kiski* | *kít* | reap, cut |
+
+### Branch 3.5
+
+*About 6.4 million speakers today · centred around 2°N 154°E, almost on the equator · rainforest and savanna · Proto-3.5 spoken about 2,800 years ago · rain-fed farming and forest gathering.*
+
+3.5 went farthest from the homeland, more than 4,000 km to the south. It settled beside the rainforest relic peoples of Families 67 and 129 and the isolate Family 151.
+
+**Sound changes.**
+1. \**ü* > *i*, \**ö* > *e* (Proto-Southern).
+2. \**x* merges with *h* (Proto-Southern).
+3. \**ı* merges with *u*: \**fıra* > *fura*.
+4. \**ł* merges with *l*, \**š* with *s*, \**q* with *k*; \**ts* and \**č* merge as *c* (English *ch*).
+5. \**p* between vowels weakens to *w*: \**papu* > *pawu*.
+6. \**h* between vowels is lost, leaving a long vowel: \**taxa* > *taa*.
+7. The possessive prefixes that froze onto nouns fuse with them (see Grammar): "my" loses its vowel, "his" becomes *i-*, "our" is levelled to *mo-*.
+8. A nasal before a voiceless stop or affricate voices it, giving **prenasalized stops**: *n* + *t* > *nd*, *n* + *k* > *ŋg*, *n* + *p* > *mb*, *n* + *f* > *mv*; *n* + *l* > *nd*; *n* + *h* > *n*. So \**ni-taxa* "my foot" > *ndaa* "foot".
+
+**Grammar.**
+- **Noun classes from possession.** The proto custom of always naming kin and land with a possessive prefix (see the proto's *Speech and use*) hardened into grammar. Body parts and kin were always "mine" in citation, communal things always "ours", people and animals always "his" or "hers". The prefixes froze and became **noun-class markers**:
+  - *n-* (from \**nI-* "my"): body parts and kin, *ndaa* (foot), *mbawu* (father), *ŋgus* (eye);
+  - *mo-* (from \**mO-* "our"): what a village holds in common, *moolu* (water), *molakan* (field), *mopusak* (fire), *molukat* (forest);
+  - *i-* (from \**jI-* "his, her"): people and animals, one of them, *ihatul* (person), *iloo* (sheep);
+  - *la-* (from \**łA-* "their"): people and animals, more than one, *la-loo* (sheep, many).
+  Verbs agree with the class of their subject, copying its prefix, as in the Bantu languages. Possession is now shown with a following pronoun: *mbawu ni*, "my father".
+- **Verb–subject–object kept**, with the subject prefixes and the time distances.
+- **"The rains" instead of the year.** At the equator there are two rainy seasons a year and no winter. The year distance \**sI-* came to mean "within this rains", half a year, and *firi* (\**füri*) now means one rainy season.
+
+| 3.5 | Gloss | Translation |
+|---|---|---|
+| *I-fasa ihatul ta molukat.* | CL.ONE-go CL.ONE-person in CL.OURS-forest | The person goes into the forest. |
+| *La-su-kom-ut la-loo.* | CL.MANY-RAINS-take-PFV CL.MANY-sheep | They took the sheep (within this rains). |
+
+**New words.** Words for yams, plantains and other root crops, for savanna grasses and for the tree-dwelling animals of the canopy came from the relic Families 67, 129 and 151. With no snow or ice, *het* (\**xöt*) came to mean "white", *kif* (\**küf*) means hail, and *ciri* (\**tsiri*, frost) means a chill or fever.
+
+**Speech and use.**
+- **"Ours" as a claim.** Putting a new thing into the *mo-* class is a public statement that it belongs to the village. When a well or a field is disputed, the quarrel is fought over the prefix: one side says *mo-*, the other the plain noun.
+- **Counting the rains.** Ages are counted in rains, so a 3.5 speaker's age is about double what a northerner would say, a constant source of jokes with traders.
+- **Greeting.** *Fura wal?* "Is there rain?"; a dry season answer is a polite *wal*, "there is", whatever the sky.
+
+**Words.**
+
+| Proto | 3.5 | Meaning |
+|---|---|---|
+| \**xatul* | *ihatul* | person |
+| \**tumaq* | *itumak* | man |
+| \**ełin* | *yelin* | woman |
+| \**papu* | *mbawu* | father |
+| \**ömi* | *ɲemi* | mother |
+| \**qosa* | *ŋgosa* | elder sibling |
+| \**pöt* | *mbet* | head |
+| \**qıs* | *ŋgus* | eye |
+| \**ama* | *ɲama* | mouth |
+| \**tsemük* | *njemik* | hand |
+| \**taxa* | *ndaa* | foot |
+| \**kistü* | *ŋgisti* | bone |
+| \**fıq* | *mvuk* | blood |
+| \**łiw* | *ndiw* | hair |
+| \**ołu* | *moolu* | water |
+| \**pısaq* | *mopusak* | fire |
+| \**łaqan* | *molakan* | field |
+| \**xöt* | *het* | white (was "snow") |
+| \**tsiri* | *ciri* | chill, fever (was "frost") |
+| \**füri* | *firi* | a rainy season (was "year") |
+| \**kipi* | *ikiwi* | dog |
+| \**łoxo* | *iloo* | sheep |
+| \**tsel* | *cel* | see |
+| \**mepi* | *mewi* | sow |
+
+### Branch 3.6
+
+*About 2.1 million speakers today · centred around 23°N 140°E, west of 3.4 · rainforest, dry tropical forest and, in the north (3.6.2, around 34°N), dry scrub · Proto-3.6 spoken about 2,600 years ago · rain-fed farming and forest trades.*
+
+3.6 is 3.4's closest relative, but the two went opposite ways. Its northern neighbours were not small relic peoples but the farmers of [[langfam-434n-1217e|Family 18]]'s branch 18.3, in the mountain rainforest around 27°N 144°E, and it was their grammar it copied.
+
+**Sound changes.**
+1. \**ü* > *i*, \**ö* > *e* (Proto-Southern).
+2. \**x* merges with *h* (Proto-Southern).
+3. \**ts* > *s* (Western Southern, shared with 3.4).
+4. **Spirantization.** A stop after a vowel becomes a fricative: *p* > *ɸ* (a *f* made with both lips), *t* > *θ* (as in *thin*), *k* > *x*, *q* > *χ* (a *x* made at the uvula). It works across prefix and suffix boundaries too, so stops alternate with fricatives inside the word, as in Hebrew: *qom* (take) but *su-χom-uθ* (took, within the year).
+5. Stress moves to the last syllable, and a high vowel (*i*, *ı*, *u*) in an unstressed first syllable is lost. This gives the clusters the proto forbade: \**tumaq* > *tmaχ*, \**kipi* > *kɸi*, \**łuqat* > *łχaθ*, \**fiłim* > *fłim*. Words with the same consonant on both sides (\**mumu*) keep the vowel.
+
+3.6 is the only southern branch that kept the lateral *ł*, and the only one with fricatives in every position. Its words look like those of the Berber languages, with heavy clusters and few vowels.
+
+**Grammar.**
+- **Verb last.** The order became subject–object–verb, and the prepositions came to follow their nouns: *łχaθ ta* "in the forest".
+- **Clause chains, borrowed.** From 18.3 came the habit of telling an event as a chain of verbs where only the last carries tense, and the markers that link them: *-pa* "and then, same subject" and *-my* "the same body, moved by something else", the possession marker of Family 18 (18.3's form of \**-hmy*, with the voiceless *m* voiced). Both were borrowed after rule 4 had run its course, so *-pa* keeps its *p* even after a vowel: a proof of the loan's date.
+- **The time distances survive, but only on the last verb** of a chain; earlier verbs carry *-pa* or *-my* instead.
+- Front–back harmony survives only in a few prefixes with *a*/*e*.
+
+| 3.6 | Gloss | Translation |
+|---|---|---|
+| *Tmaχ łχaθ ta fasa-pa, łoho su-χom-uθ.* | man forest in go-SS sheep YEAR-take-PFV | The man went into the forest and took a sheep (within the year). |
+| *Sa mumu-my, łału-θ.* | 3SG sleep-POSS sing-PFV | He was asleep; then something moved his body, and it sang. |
+
+**New words.** From 18.3: *ture* (a healer who judges whether a body was moved by a spirit, from Family 18 \**dúre*, with the *d* heard as *t*) and *moxa* (clay pot, from 18.3's *móka*, borrowed early enough for its *k* to spirantize). From the lowland relics of Families 51 and 125, shared in part with 3.4: words for taro, the starch palm and the fruit trees of the dry forest.
+
+**Speech and use.**
+- **Disowning deeds.** Like Family 18's speakers, 3.6 speakers disown acts with *-my*: "my body slept, was moved, struck him". A *ture* must confirm the claim, and the *ture*'s fee, counted in moons, is a fixed part of every dispute.
+- **Holding the floor.** A speaker keeps the turn as long as the chain runs, and only the final verb, with its tense, lets another speak. Interrupting a *-pa* is rude.
+- **Greeting.** *Fasa-pa?* "Going, and then …?" The other finishes the chain.
+
+**Words.**
+
+| Proto | 3.6 | Meaning |
+|---|---|---|
+| \**xatul* | *haθul* | person |
+| \**tumaq* | *tmaχ* | man |
+| \**papu* | *paɸu* | father |
+| \**pöt* | *peθ* | head |
+| \**xułu* | *hłu* | ear |
+| \**tsemük* | *semix* | hand |
+| \**fıq* | *fıχ* | blood |
+| \**fıra* | *fra* | rain |
+| \**tsiri* | *sri* | frost (on the high ground) |
+| \**ułaq* | *ułaχ* | sun |
+| \**ilüp* | *iliɸ* | the small moon |
+| \**fiłim* | *fłim* | star |
+| \**qułan* | *qłan* | sky |
+| \**sixür* | *shir* | wind |
+| \**pısaq* | *psaχ* | fire |
+| \**łuqat* | *łχaθ* | forest, thicket |
+| \**xuqa* | *hχa* | mountain |
+| \**łaqan* | *łaχan* | field |
+| \**füri* | *fri* | year |
+| \**kipi* | *kɸi* | dog |
+| \**tsiwi* | *swi* | bird |
+| \**pura* | *pra* | eat |
+| \**tułu* | *tłu* | give |
+| \**nili* | *nli* | come |
+
+### Branch 3.7
+
+*About 1.9 million speakers today · centred around 23°N 161°E, on a wet, forested island far to the east · rainforest down to the shore · Proto-3.7 spoken about 2,500 years ago · rain-fed farming and inshore fishing.*
+
+3.7's ancestors crossed the sea, probably in boats copied from the Nahkhē (\**tsuwaq*), and found an island with no other people on it. With no one to borrow from, they named a whole new land from their own words.
+
+**Sound changes.**
+1. \**ü* > *i*, \**ö* > *e* (Proto-Southern).
+2. \**x* merges with *h* (Proto-Southern).
+3. All *h* is lost: \**hasu* > *asu*, \**taxa* > *taa*.
+4. \**s* and \**š* become *h* (Eastern Isles, shared with 3.8): \**sapa* > *hapa*.
+5. \**ts* and \**č* then become *s*, a chain shift into the empty slot: \**tsemük* > *semük*.
+6. \**k* becomes a glottal stop, and \**q* then moves forward to *k*, a second chain shift: \**kipi* > *ʔipi*, \**qom* > *kom*.
+7. \**ł* merges with *l*; \**ı* with *e*.
+8. Of two consonants between vowels, the first is lost: \**kistü* > *ʔiti*.
+9. Final consonants are lost, so every syllable is open: \**tumaq* > *tuma*.
+
+The result has about fourteen consonants, no clusters, all syllables open, and long runs of vowels: *mee* (month), *pei* (earth), *hii* (wind). It sounds like the island languages of Earth's Pacific.
+
+**Grammar.**
+- **Verb–object–subject.** With rule 9 the person suffixes went, and the subject prefixes made the subject noun redundant. Speakers began to add it at the end, after a slight pause, as an afterthought ("took the sheep, the man"), and the afterthought became the rule.
+- **"We" split by the dual.** The proto dual "we two" (\**tsu* > *su*) came to mean "we, you and I", and *mo* "we, not you". A dual became an **inclusive–exclusive** distinction, a change Earth languages also show.
+- **A tide distance.** The small moon drives the strong tides, and an island people fishing the reef watched it closely. From *lolu* (tide, the proto's Nahkhē loan \**łołu*), 3.7 made a new prefix *lo-*, "with this tide", the shortest distance in the family, a few hours.
+
+| 3.7 | Gloss | Translation |
+|---|---|---|
+| *Ku-ko loo tuma.* | SMALLMOON-take sheep man | The man took the sheep (within the small moon). |
+| *Su-lo-faha.* | 1INCL-TIDE-go | Let's go out with this tide (you and I). |
+
+**New words.** There was no one to borrow from, so everything new was a compound or a metaphor: *fili-uka* "mountain-star" for a white flower of the high forest; *e* (\**xöt*, snow) for the white of surf and foam; *ʔi* (\**küf*, ice) for hail. Directions on the island are by the land: *uka* (\**xuqa*, mountain) means "inland, uphill" and *talu* (\**tałus*, sea) "seaward", and both are used for directions in the house and on the body ("your seaward hand").
+
+**Speech and use.**
+- **"You and I".** Using the inclusive *su* to a stranger is a strong invitation, close to an offer of friendship; using the exclusive *mo* in their hearing shuts them out, and is used deliberately to end a bargain.
+- **Tide talk.** Appointments are set by the tide, not the hour or the day, and "with this tide" is the firm promise that "within the small moon" was in the homeland.
+- **Greeting.** "Seaward or inland?", the question of where one is going.
+
+**Words.**
+
+| Proto | 3.7 | Meaning |
+|---|---|---|
+| \**xatul* | *atu* | person |
+| \**tumaq* | *tuma* | man |
+| \**pötsi* | *pesi* | child |
+| \**qosa* | *koha* | elder sibling |
+| \**kerüm* | *ʔeri* | guest |
+| \**qıs* | *ke* | eye |
+| \**kistü* | *ʔiti* | bone |
+| \**hasu* | *ahu* | breath |
+| \**xöt* | *e* | foam, surf (was "snow") |
+| \**küf* | *ʔi* | hail (was "ice") |
+| \**möxö* | *mee* | the great moon; a month |
+| \**sixür* | *hii* | wind |
+| \**xuqa* | *uka* | mountain; inland, uphill |
+| \**tałus* | *talu* | sea; seaward |
+| \**łołu* | *lolu* | tide |
+| \**tsuwaq* | *suwa* | boat |
+| \**łaqan* | *laka* | garden plot |
+| \**sapa* | *hapa* | oil-fruit, oil |
+| \**kipi* | *ʔipi* | dog |
+| \**łoxo* | *loo* | sheep |
+| \**tsoŋqa* | *soka* | pig |
+| \**sosu* | *hohu* | know |
+| \**fasa* | *faha* | go |
+| \**kiski* | *ʔiʔi* | reap, cut |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 3.8 | about 30,000 | 21°N 160°E | a high, wet island near 3.7, rainforest below and an ice cap on its peak | Shares the change of *s* to *h* with 3.7 but kept the final consonants that 3.7 lost; the only tropical branch whose word for snow, from \**xöt*, still means snow, for the ice on its mountain. |

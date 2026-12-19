@@ -1,0 +1,28 @@
+# Branch 3.7 (island rainforest, around 23°N 161°E).
+V = i e ı a u o
+C = p t k q ts ʦ č f s ł š x h m n ŋ l r w j ʔ
+
+# Proto-Southern 1. ü > i, ö > e.
+ü -> i
+ö -> e
+# Proto-Southern 2. *x merges with h.
+x -> h
+# 1. *h (old *h and *x) is lost: *hasu > asu, *taxa > taa.
+h -> 0
+# Eastern Isles. *s and *š become h: *sapa > hapa (*ts is unaffected).
+ts -> ʦ
+s -> h
+š -> h
+# 2. *ts and *č then become s (a chain shift into the empty slot).
+ʦ -> s
+č -> s
+# 3. *k becomes a glottal stop, and *q then moves forward to k (a second chain shift): *kipi > ʔipi, *qom > kom.
+k -> ʔ
+q -> k
+# 4. *ł merges with l; *ı with e.
+ł -> l
+ı -> e
+# 5. Of two consonants between vowels, the first is lost: *kistü > ʔiti.
+({V}){C}({C}) => \1\2
+# 6. Final consonants are lost: every syllable is now open.
+{C} -> 0 / _#

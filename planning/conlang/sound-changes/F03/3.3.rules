@@ -1,0 +1,20 @@
+# Branch 3.3 (taiga, around 60°N 175°E).
+# Glottal sounds, long vowels and reduced unstressed vowels, beside Family 31.
+V = i e ü ö ı a u o ə
+C = p t k q ts č f s ł š x h m n ŋ l r w j ʔ xʷ m̓ n̓ ŋ̓ l̓ r̓ w̓ j̓
+
+# 1. *f becomes a rounded xʷ (a "loch" sound with the lips rounded): *fasa > xʷasa.
+f -> xʷ
+# 2. A resonant followed by *q fuses with it into a glottalized resonant: *tsorqo > tsor̓o.
+mq -> m̓
+nq -> n̓
+ŋq -> ŋ̓
+lq -> l̓
+rq -> r̓
+# 3. *q after a vowel becomes a glottal stop ʔ: *tumaq > tumaʔ, *łuqat > łuʔat.
+q -> ʔ / {V}_
+# 4. *x and *h between vowels are lost; the first vowel lengthens and swallows the second: *taxa > taː.
+({V})[xh]{V} => \1ː
+# 5. Stress fixed on the first syllable; later short high vowels reduce to ə: *xatul > xatəl.
+({V}ː?{C}+)[iüıu] => \1ə
+({V}ː?{C}+)[iüıu] => \1ə

@@ -1,0 +1,29 @@
+# Branch 3.2 (inland, around 55°N 118°E).
+# Front vowels pass their frontness to the consonant before them; the vowel system shrinks.
+V = i e ü ö ı a u o
+Vf = i e ü ö
+P = p t ts s n l r m x
+Pj = pʲ tʲ tsʲ sʲ nʲ lʲ rʲ mʲ xʲ
+C = p t k q ts č s š x m n ŋ l r w j pʲ tʲ tsʲ sʲ nʲ lʲ rʲ mʲ xʲ
+
+# 1. *f becomes p, as in neighbouring Family 31, which has no f: *fasa > pasa.
+f -> p
+# 2. *h merges with *x: *hasu > xasu.
+h -> x
+# 3. *ł merges with š: *łuqat > šuqat.
+ł -> š
+# 4. *k before a front vowel becomes č: *kipi > čipi.
+k -> č / _{Vf}
+# 5. Other consonants before a front vowel become palatalized (said with the tongue raised, as y): *nür > nʲür.
+{P} -> {Pj} / _{Vf}
+# 6. A front vowel at the start of a word gains a j before it: *ömi > jömʲi.
+#([eüö]) => #j\1
+# 7. Front rounded vowels unround and back: ü > u, ö > o. The front/back contrast now lives in the consonants.
+ü -> u
+ö -> o
+# 8. *ı merges with i (it never palatalized, so tı and tʲi stay apart).
+ı -> i
+# 9. A final high vowel after a single consonant is lost in words of two syllables or more: *pötsi > pʲots.
+({V}{C})[iu]# => \1#
+# 10. When two prefixes stand together, the first loses its vowel and the pair fuses: *ni-ti- > nʲtʲi-.
+#({C})[ieaou]-({C}[ieaou]-) => #\1\2
