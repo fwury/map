@@ -206,6 +206,13 @@ Subject, object, verb. The possessor comes before the possessed, adjectives befo
 | \**Kalem qul kʰrapur.* | stone-INS hearth break-PST | A stone broke the hearth ("with a stone, the hearth broke"). |
 | \**Yūlēr pʰordu pʰenuru.* | person-PL.ERG field-PL sow-PST-THING.PL | The people sowed the fields. |
 
+### Speech and use
+
+- **Gender as tact and insult.** Putting a living person into the shade gender (\**pʰurti* for one's own living grandparent, say) means "as good as dead". It is the gravest insult the language allows. At a burial the mourners speak the dead person's name with the living ending for the last time, then with the shade ending. The daughters call this "changing the vowel", and the phrase means "to bury".
+- **Blame without an agent.** Because a thing can only act in the instrumental, speakers avoid blame by treating a person's act as a thing's: \**makem dolq kʰrapur*, "with a hand, the pot broke", rather than "you broke the pot". The polite way to admit a fault is to use the ergative of oneself: \**mar … kʰrapurn*, "I broke it".
+- **Greeting.** The common greeting asks whether the other lives: \**Ki pʰōsak?* ("Do you live?"). The answer is \**Pʰōsam*, "I live". Among the dead's kin, during mourning, the greeting is left unasked.
+- **Speaking of gods.** Holy-gender nouns are not used as titles for people. Calling a chief by a holy-gender form was blasphemy in the proto period. Some imperial daughters later used it as flattery for kings.
+
 ### Vocabulary
 
 The reconstructed vocabulary is that of temperate farmers in a forest and lake country. It has words for frost, snow, oak and willow, plough and millstone, but none for palms, coral or the monsoon. The tropical branches built those words separately, from native roots or from the languages they absorbed.

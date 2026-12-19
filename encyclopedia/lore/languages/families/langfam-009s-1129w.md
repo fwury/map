@@ -47,3 +47,237 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (25 % of its borders), [[langfam-022n-1267w|Family 19 (Nukhkhē 1, main)]] (21 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (9 % of its borders), [[langfam-082s-1375w|Family 38 (island seafarers)]] (8 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (6 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is young, and its daughters are still close enough that much of the proto-language can be read almost directly from them. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 4,100 years ago, around 1°S 113°W |
+| Homeland | tropical dry forest and forest edge; hoe farming of grain and tubers |
+| Typology | agglutinative and suffixing; eight noun classes; subject–object–verb; nominative–accusative |
+| Signatures | case marked by tone alone; a noun class for blessed things |
+| Neighbours then | Family 8, and the Nukhkhē of the highlands to the west |
+
+### Sounds
+
+**Consonants.** About 23. There are no clusters except prenasalized stops, which count as single sounds.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**c* | \**k* | |
+| Voiced stop | \**b* | \**d* | \**j* | \**g* | |
+| Prenasalized stop | \**mb* | \**nd* | \**nj* | \**ŋg* | |
+| Nasal | \**m* | \**n* | \**ny* | \**ŋ* | |
+| Fricative | \**f* | \**s* | | | \**h* |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+*c* and *j* are /tʃ/ and /dʒ/.
+
+**Vowels.** Seven: *i e ɛ a ɔ o u*. There is no length.
+
+**Tone.** Two levels: high, marked with an acute (*á*), and low, unmarked. A falling tone (*â*) arises where high and low meet on one syllable. Tone distinguishes words (\**túma* "plant" against \**tuma* "be quiet") and also marks case.
+
+**Syllables.** Open: CV, or CV plus a nasal before the next consonant (\**kún.da*). Words are mostly two or three syllables.
+
+### Nouns
+
+**Noun classes.** Every noun carries a class suffix, and adjectives, numerals, pronouns and the verb all agree with it.
+
+| Class | Suffix | Holds | Example |
+|---|---|---|---|
+| 1 | \**-na* | a person | \**núgu-na* a person |
+| 2 | \**-bu* | people (plural of 1) | \**núgu-bu* people |
+| 3 | \**-ka* | a living thing that is not a person: animals, trees, rivers, the sun and moons | \**gɛ́ndɛ-ka* a tree |
+| 4 | \**-ji* | plural of 3 | \**gɛ́ndɛ-ji* trees |
+| 5 | \**-dɛ* | a thing: tools, body parts, places, houses | \**kúbi-dɛ* a house |
+| 6 | \**-lɔ* | plural of 5 | \**kúbi-lɔ* houses |
+| 7 | \**-wo* | masses, liquids and abstractions, with no plural | \**jɛ̀ri-wo* water |
+| 8 | \**-yá* | blessed things, singular and plural alike | \**ŋgúru-yá* a blessed spring |
+
+As in many class languages, changing a root's class changes its meaning:
+- \**nyúni-ka* "bee", \**nyúni-wo* "honey" ("bee-stuff");
+- \**lɔ́ŋo* "sleep", \**lɔ́ŋo-wo* "dream";
+- \**ŋgúru-dɛ* "spring", \**ŋgúru-yá* "blessed spring";
+- \**bíne-na* "child", \**bíne-yá* "marked child".
+
+**The blessed class.** Class 8 holds what the speakers believed to be blessed or lucky: springs that never fail, fields that yield twice, the first grain of a harvest, gods and sacred groves. It also holds children born with faint shining lines in the skin and eyes. The suffix comes from the verb \**yá* (shine), so these are "bright things". A thing moves into class 8 when people come to see it as blessed, and out again when its luck fails.
+
+Later scholars noticed that the class follows land and springs that are rich in mana, and that the "marked children" are [[oruinkhe]], who are born on the densest ground in the world, in this family's homeland. The speakers knew nothing of mana. They saw luck, brightness and plenty, and sorted the world by that. About 4 million Oruinkhē still speak languages of this family.
+
+**Case by tone.** The tone of the class suffix alone shows the noun's role:
+
+| Case | Tone of the suffix | Example |
+|---|---|---|
+| Subject | low | \**yàli-na* the woman (does something) |
+| Object | high | \**yàli-ná* (someone does something to) the woman |
+| Possessor | falling | \**yàli-nâ kúbi-dɛ* the woman's house |
+
+Other roles use postpositions after the noun: \**ra* (in, at), \**ndo* (from), \**fe* (to, for), \**ku* (with).
+
+Class 8 already has a high tone, so a blessed noun looks the same as subject and as object. When a blessed noun is the object, the speaker puts \**ma* before it: \**ma ŋgúru-yá* (the blessed spring, as object). This small exception became important in the daughters (see below).
+
+### Verbs
+
+The verb comes last. It is built as root, then extensions, then tense and aspect, then subject agreement.
+
+| Slot | Forms |
+|---|---|
+| Extensions | causative \**-si-*, applicative \**-nɔ-* (for, on behalf of), reciprocal \**-ŋga-*, passive \**-ku-* |
+| Tense and aspect | imperfective \**-a*, perfective \**-i*, future \**-ndɛ*, habitual \**-sa* |
+| Subject | class suffix for third persons (\**-na*, \**-bu*, \**-ka*, …, \**-yá*); \**-m* (I), \**-n* (you), \**-mbu* (we, without you), \**-ŋa* (we, with you), \**-nyu* (you all) |
+
+Negation is the suffix \**-kɔ* after the tense.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**mì* | \**mbù* (without you); \**ŋàmbu* (with you) |
+| 2nd | \**ŋà* | \**nyù* |
+| 3rd | \**ɛ-* with the class suffix: \**ɛna* (person), \**ɛbu* (people), \**ɛka*, \**ɛdɛ*, … | |
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives and relative clauses come before the noun, and postpositions after it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Yàli-na kúnda-dɛ́ túla-i-na.* | woman-SUBJ yam-OBJ cook-PFV-CL1 | The woman cooked the yam. |
+| \**Núgu-bu nàma-wó jɛ́-a-bu.* | person-PL.SUBJ grain-OBJ eat-IPFV-CL2 | The people eat grain. |
+| \**Fámba-na ma ŋgúru-yá tála-i-na.* | chief-SUBJ OBJ spring-BLESSED see-PFV-CL1 | The chief saw the blessed spring. |
+| \**Bíne-yá ŋgúru-dɛ́ tála-i-yá.* | child-BLESSED spring-OBJ see-PFV-CL8 | The marked child saw the spring. |
+| \**Yàli-nâ kúbi-dɛ* | woman-POSS house-CL5 | the woman's house |
+
+### Speech and use
+
+- **Blessing and boasting.** Placing someone else's child, field or spring in class 8 is a compliment and a wish of luck. Placing one's own in it is boasting, and believed to make the luck fail. A mother calls her own marked child \**bíne-na*, as if ordinary, while visitors call it \**bíne-yá*.
+- **Requests for someone's benefit.** Requests are made with the applicative ("cook it for the house", "carry it for the child") rather than with a bare command. A bare imperative is used only to children and animals.
+- **Greeting by the season.** Greetings ask after the weather of the moment: in the wet season "has the rain found you?", in the dry season "is your water near?". The answers are always good, whatever the truth.
+- **Tone and anger.** Because tone marks case, a speaker who shouts or mumbles can confuse subject and object. Proverbs warn that "an angry mouth beats the wrong man", and disputes are settled in a slow, careful voice.
+
+### Vocabulary
+
+The vocabulary is that of hoe farmers in tropical dry forest. It has words for the dry and wet seasons, yams, gourds, termites and palms. It has no inherited words for snow or frost: the southern branches, which moved into temperate land, made their own.
+
+Nouns are cited with their usual class suffix; verbs are cited as roots.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**núgu-na* | person | |
+| \**gòmba-na* | man | |
+| \**yàli-na* | woman | |
+| \**bíne-na* | child | \**bíne-yá*, a marked child |
+| \**tàta-na* | father | |
+| \**mìma-na* | mother | |
+| \**ŋgɔ́ri-na* | elder sibling | |
+| \**sɔ̀ndi-na* | younger sibling | |
+| \**fámba-na* | chief | |
+| \**hɔ́yi-na* | stranger, guest | |
+| \**ŋáka-na* | healer, diviner | |
+| \**túmbu-dɛ* | head | |
+| \**ŋíri-dɛ* | eye | |
+| \**túku-dɛ* | ear | |
+| \**nyàŋa-dɛ* | mouth | |
+| \**bɔ́ko-dɛ* | hand | |
+| \**kɛ́nde-dɛ* | foot | |
+| \**fùsa-dɛ* | bone | |
+| \**dùndu-dɛ* | heart | |
+| \**mɔ̀nyo-wo* | blood | |
+| \**hùfu-wo* | breath | |
+| \**sìsi-lɔ* | hair | Plural only |
+| \**jɛ̀ri-wo* | water | |
+| \**fúla-wo* | rain | \**fúlaŋa-wo*, the wet season |
+| \**kàma-wo* | the dry season | |
+| \**mbúya-ka* | river | Class 3: rivers are alive |
+| \**mbɔ̀ŋa-dɛ* | pond, pool | |
+| \**ŋgúru-dɛ* | spring | \**ŋgúru-yá*, a blessed spring |
+| \**síndi-wo* | forest | |
+| \**gɛ́ndɛ-ka* | tree | |
+| \**tòmbo-ka* | palm | |
+| \**hàla-wo* | grass | |
+| \**tálo-dɛ* | stone | |
+| \**ndòmo-wo* | earth, soil | |
+| \**súku-wo* | sand | |
+| \**mbàsa-wo* | fire | |
+| \**fùfu-wo* | smoke | |
+| \**wúri-ka* | sun | |
+| \**ŋgàla-ka* | the great moon; a month | |
+| \**ŋgàla-kâ bíne-na* | the small moon, "the moon's child" | Possessor with falling tone |
+| \**yàlu-wo* | sky | |
+| \**dùbu-dɛ* | cloud | |
+| \**fɛ́fɛ-wo* | wind | |
+| \**lùmo-dɛ* | day | |
+| \**síko-wo* | night | |
+| \**sàmbu-dɛ* | year | |
+| \**gàba-dɛ* | field | |
+| \**nàma-wo* | grain | |
+| \**kúnda-dɛ* | yam, tuber | |
+| \**ndɛ̀ndɛ-lɔ* | beans | Plural only |
+| \**bɔ́ŋi-dɛ* | gourd | |
+| \**mbíli-dɛ* | seed | |
+| \**sàfu-dɛ* | granary | |
+| \**jɛ́mbe-dɛ* | hoe | |
+| \**lòmba-wo* | grain beer | |
+| \**nyùŋa-dɛ* | cooking pot | |
+| \**kúbi-dɛ* | house | |
+| \**fàndo-dɛ* | village | |
+| \**mbɛ̀ri-ka* | goat | |
+| \**kúku-ka* | chicken | |
+| \**bùla-ka* | dog | |
+| \**nyúni-ka* | bee | \**nyúni-wo*, honey |
+| \**mbúmbu-ka* | termite | |
+| \**síli-ka* | snake | |
+| \**ŋgándu-ka* | crocodile | |
+| \**kɔ́ŋi-ka* | monkey | |
+| \**kɛ́rɛ-ka* | parrot | |
+| \**wúla-yá* | god | Class 8 |
+| \**bɛ́ri-wo* | luck, blessing | |
+| \**kúfi-ka* | ghost | Class 3: ghosts are believed to walk |
+| \**li* | be | |
+| \**dɔ* | go | |
+| \**nyí* | come | |
+| \**tála* | see | |
+| \**gúŋa* | hear | |
+| \**sɔ́ma* | know | |
+| \**kɛ́la* | say | |
+| \**jɛ́* | eat | |
+| \**mɔ́na* | drink | |
+| \**fá* | give | |
+| \**bɔ̀* | take | |
+| \**mbàga* | make | |
+| \**túma* | plant | |
+| \**kɔ́ra* | hoe, dig | |
+| \**sámba* | harvest | |
+| \**nyɛ́ŋi* | grind | |
+| \**túla* | cook | |
+| \**níŋa* | live | |
+| \**kúma* | die | |
+| \**lɔ́ŋo* | sleep | \**lɔ́ŋo-wo*, a dream |
+| \**hɛ́ma* | sing | |
+| \**bɛ́ndɛ* | dance | |
+| \**yá* | shine, be bright | Source of class 8 |
+| \**bɛ́ri* | bless | |
+| \**gò* | one | |
+| \**ndí* | two | |
+| \**sà* | three | |
+| \**nàyi* | four | |
+| \**tòlu* | five | Six to nine are "five-one" (\**tòlu gò*) to "five-four" |
+| \**fíta* | ten | \**fíta ndí*, twenty |
+| \**kémba* | hundred | |
+
+**Loans from the Nukhkhē.** A few words for metal and stonework came from the Nukhkhē of the western highlands. Their consonant clusters were broken up with vowels:
+- \**kirítì* (metal);
+- \**tarámpa* (water channel);
+- \**kulúŋgu* (mine, tunnel).
+
+### In the daughters
+
+- **Branch 2.1** (about 178 million speakers, around the homeland) keeps the tones, the tonal cases and all eight classes. It is the most conservative branch.
+- **Branch 2.2** (about 70 million, around 42°S 118°W) moved south into temperate land and lost its tones. With the tones went the tonal cases, so the daughters made the old \**ma*, once used only for blessed objects, into the marker of every object. Branch 2.2 now marks objects with a particle before the noun, and the blessed class has merged with class 7.
+- **Branches 2.3 and 2.4**, farther south, did the same, and coined words for frost and snow from \**fùsa* (bone): "bone-water" for ice.
+- **The western branches** (2.5–2.7 and 2.10, on coasts and islands) took sea vocabulary from the island seafarers of Family 38.
