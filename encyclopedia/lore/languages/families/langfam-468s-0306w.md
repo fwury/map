@@ -313,3 +313,224 @@ The vocabulary is that of upland herders and terrace farmers in a cool, wet land
 - **Sub-branch 20.1.4** (about 1.7 million, on alpine meadows around 7°S 50°W, at about 2,250 m) kept the fullest system and added a fourth direction, "over the pass", for the far side of a ridge.
 - **Branch 20.2** (about 460,000, around 28°S 59°W, at about 2,750 m) turned its fortis stops into ejectives, popped out with a closed throat, so that *tt* became *tʼ*. Its calling register is the loudest in the family.
 - **Branch 20.4** (about 1,100 speakers, fishers on the polar coast around 69°S 25°W) has "up" for inland towards the ice, "down" for out to sea, and "across" for along the shore.
+
+## The branches
+
+Family 20 began to spread about 6,100 years ago, so its branches have had as long to drift apart as the early branches of Indo-European, Indo-Iranian against Germanic. They are clearly related but clearly different: the two large branch protos share perhaps two-fifths of a hundred-word list, and today's languages less. Nearly all its speakers are humans, who change their languages at an ordinary pace. The family's history is lopsided. One branch, 20.1, went north into forested uplands and now holds 98 % of the speakers; the others stayed in the high mountains, or reached the polar coast, and are small. The small branches matter to scholars because they kept things 20.1 lost, and 20.1 matters because it was in contact with the most neighbours.
+
+Every branch kept the slope directions, the family's signature, though some re-anchored them to rivers, coasts or passes. The branches differ most in what they did with the family's two strengths of consonant. 20.1 turned the contrast into one of voice; 20.2 turned the strong consonants into ejectives.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-20.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
+
+**Subgrouping.**
+- **Northern** is 20.1 alone. Its ancestors went north early: about 5,600 years ago they were on the coast near 8°S 15°W, where the ancestors of branch 1.2 of Family 1 landed among them and took words and verb-second order from them. That coast later passed to Family 1, and 20.1 is now centred further south and west.
+- **Western** (20.2, 20.3 and the tiny or extinct 20.5 to 20.8) went west into the high ranges around 20–30°S 59–65°W. They share the loss of a final vowel after a single consonant, which erased several case endings.
+- **20.4**, on the polar coast, split off early on the road south.
+
+```
+Proto-Family 20 (about 6,100 years ago, around 47°S 31°W)
+├── 20.4   (split about 5,000 years ago)
+├── Northern (split about 5,800 years ago)
+│   └── 20.1   (Proto-20.1 about 4,200 years ago)
+└── Western (split about 5,300 years ago)
+    ├── 20.2   (Proto-20.2 about 4,000 years ago)
+    ├── 20.3
+    └── 20.5, 20.6, 20.7, 20.8
+```
+
+### Comparing the branches
+
+*ł* is a voiceless *l*, written *hl* in 20.2 and in the proto; *ʼ* marks an ejective, a consonant popped out with the throat closed; *χ* is a rough sound at the back of the throat; *č* is *ch*.
+
+| Proto | 20.1 | 20.2 | Meaning |
+|---|---|---|---|
+| \**hlyna* | łina | hlyn | person |
+| \**ttoni* | toni | tʼon | man |
+| \**ffela* | fela | fel | woman |
+| \**poti* | bodi | pot | child |
+| \**tolli* | doli | tol | head |
+| \**ppyn* | pin | pʼyn | eye |
+| \**tsapa* | dzaba | tsap | hand |
+| \**kkwir* | kwir | kʷʼir | foot |
+| \**ttæfa* | teva | tʼæf | blood |
+| \**xoppo* | hopo | χopʼ | bone |
+| \**pæla* | bela | pæl | slope |
+| \**kkora* | kora | kʼor | peak |
+| \**kora* | gora | kor | hollow, hole |
+| \**ccal* | čal | cʼal | stone |
+| \**ffy* | fi | fy | snow |
+| \**hwæny* | feni | hwæn | night |
+| \**ttek* | teg | tʼek | sheep |
+| \**tek* | deg | tek | thread |
+| \**ssæx* | seh | sæχ | dog |
+| \**yrro* | iro | yr | house |
+| \**kkiru* | kiru | kʼir | sun |
+| \**hlæk-* | łeg- | hlæk- | die |
+| \**tas-* | das- | tas- | go |
+| \**kkæl* | kel | kʼæl | up-slope |
+| \**nun* | nun | nun | down-slope |
+| \**hlat* | ład | hlat | across |
+| \**ox* | oh | oχ | one |
+| \**tsakka* | dzaka | tsakʼ | ten |
+| \**kkællo* | kelo | kʼæl | to the summer pasture (LOC) |
+| \**ppirkkæle* | pirkele | pʼirkʼæl | she came up (come-UP-PST.3SG) |
+
+**Main sound correspondences.** "∅" means the sound was lost.
+
+| Proto | 20.1 | 20.2 |
+|---|---|---|
+| lenis \**p*, \**t*, \**k*, \**kw* | b, d, g, gw | p, t, k, kw |
+| fortis \**pp*, \**tt*, \**kk*, \**kkw* | p, t, k, kw | pʼ, tʼ, kʼ, kʷʼ |
+| lenis \**ts*, \**c* | dz, j | ts, c |
+| fortis \**tts*, \**cc* | ts, č | tsʼ, cʼ |
+| \**f*, \**ff* | v, f | f, f |
+| \**s*, \**ss* | s (z between vowels), s | s, s |
+| \**ll*, \**rr* | l, r | l, r |
+| \**hl*, \**hw* | ł, f | hl, hw |
+| \**x*, \**h* | h, ∅ | χ, h |
+| \**æ*, \**y* | e, i | æ, y |
+| \**mm*, \**nn* | m, n | mm, nn |
+| a final vowel after a single consonant | kept | ∅ |
+
+### Branch 20.1
+
+*About 35 million speakers today · centred around 28°S 29°W · temperate broadleaf and subtropical humid forest on uplands at about 1,150 m, with taiga on the heights and rainforest in the valleys · Proto-20.1 spoken about 4,200 years ago · rain-fed farmers, with herding and other trades on the margins*
+
+Branch 20.1 carried the family far north. Its forebears passed along the coast where Family 1's branch 1.2 later settled, and the branch itself met [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]], from which it took a trace evidential. Its speakers became farmers in forested hill country, but kept the slope system, which still suits their land.
+
+**Sound changes** (`20.1.rules`):
+1. **Strength became voice.** The lenis stops and affricates became voiced: *p t k kw ts c* > *b d g gw dz j*. Then the fortis ones became plain voiceless sounds: *pp tt kk kkw tts cc* > *p t k kw ts č*. So \**tek* (thread) became \**deg* and \**ttek* (sheep) \**teg*; \**kora* (hollow) became \**gora* and \**kkora* (peak) \**kora*. The pairs stay apart, but by voice, not by strength.
+2. The same for the other sounds: lenis *f* became *v*, lenis *s* became *z* between vowels, fortis *ff* and *ss* became plain *f* and *s*, and *ll*, *rr* merged with *l*, *r*: \**ttæfa* (blood) became \**teva*, \**tolli* (head) \**doli*.
+3. *h* was lost, then *x* weakened to *h*, and the voiceless *hw* became *f*: \**xoppo* (bone) became \**hopo*, \**hwæny* (night) \**fæny*, and by change 4 \**feni*.
+4. **Five vowels.** *æ* became *e*, and the central vowel *y* became *i* (except as the glide *y* before a vowel): \**ppyn* (eye) became \**pin*, \**pæla* (slope) \**bela*.
+5. Long *mm* and *nn* became short: \**fenna* (grass) became \**vena*.
+
+The words that branch 1.2 of Family 1 took from 20.1's forebears were borrowed before these changes: 1.2 *tolle* (head) and *wene* (night) reflect \**tolli* and \**hwæny*, not Proto-20.1 \**doli* and \**feni*. A pleasing accident: 1.2 *pela* (mountain) comes from \**pæla* (slope), but Proto-20.1 *pela* means "terrace", from \**ppella*; its slope is \**bela*.
+
+**Grammar.**
+- **Verb-second** is kept, exactly as in the proto: the verb comes second in a main clause and last in a subordinate one. It is the order branch 1.2 took from 20.1's forebears.
+- **A trace evidential.** From Family 13 the branch took \**-sik*, from Family 13 \**-shIk* (traced, "read from tracks"). It follows the verb's person ending and means that the speaker knows the thing from its traces: tracks, dung, a broken fence, an empty fold. 20.1 took only this one; a statement with no evidential is still the normal way to report what one saw. Herding families on the Family 13 frontier, who followed strays across the border, brought it in.
+- **An article.** The near "across" demonstrative \**ładi* (here at my height), the most neutral of the six, wore down to \**ła* and became the definite article: \**ła teg* (the sheep). Up-slope and down-slope demonstratives keep their full meaning.
+- **Gender** in the pronouns is kept in Proto-20.1. Its largest daughter, 20.1.1, later merged the masculine and neuter.
+
+| Proto-20.1 | Gloss | Translation |
+|---|---|---|
+| \**Ter doskelen-sik kelo.* | ram.NOM.PL go.PST-UP-3PL.PST-TRACE summer.pasture-LOC | The rams went up to the summer pasture (the tracks show it). |
+| \**Ye čirig o teg kobnune.* | 1SG know-1SG that sheep fall-DOWN-PST.3SG | I know that the sheep fell down the slope. |
+| \**Ła teg kobnune-sik.* | the sheep fall-DOWN-PST.3SG-TRACE | The sheep fell down the slope (I can see from the traces). |
+
+**New words.**
+- \**-sik* (traced) and \**izik* (track), both from Family 13 (\**-shIk*, \**izik*).
+- \**kela* (summer pasture, from \**kkælla*) came to mean an upland field, and \**nula* (winter pasture) a valley farm.
+- \**sida* (forest) and \**fora* (tree), inherited, became the commonest nouns of the land; words for the subtropical trees of the valleys are new compounds of \**fora*.
+
+**Speech and use.**
+- **Speaking up-slope** survives: a superior is \**kelwa* (that one up there) whatever the ground.
+- **Track talk.** Saying \**-sik* of something one in fact saw is a way of keeping one's distance: "so the tracks say". Herders use it for theft, to accuse without accusing.
+- In the savanna sub-branch 20.1.2 the slopes were re-anchored to rivers, and on the alpine meadows of 20.1.4 a fourth direction, "over the pass", was added (see *In the daughters*).
+
+**Words.**
+
+| Proto-Family 20 | Proto-20.1 | Meaning |
+|---|---|---|
+| \**hlyna* | \**łina* | person |
+| \**ttoni* | \**toni* | man |
+| \**ffela* | \**fela* | woman |
+| \**poti* | \**bodi* | child |
+| \**tolli* | \**doli* | head |
+| \**ppyn* | \**pin* | eye |
+| \**xæsso* | \**heso* | ear |
+| \**tsapa* | \**dzaba* | hand |
+| \**ttæfa* | \**teva* | blood |
+| \**xoppo* | \**hopo* | bone |
+| \**pæla* | \**bela* | slope |
+| \**kkora* | \**kora* | peak |
+| \**ccinna* | \**čina* | pass |
+| \**hlotto* | \**łoto* | cairn |
+| \**ccal* | \**čal* | stone |
+| \**ffy* | \**fi* | snow |
+| \**tsara* | \**dzara* | ice |
+| \**hwæny* | \**feni* | night |
+| \**ttek* | \**teg* | sheep |
+| \**ssæx* | \**seh* | dog |
+| \**ffaro* | \**faro* | milk |
+| \**yrro* | \**iro* | house |
+| \**kkæl* | \**kel* | up-slope |
+| \**hlat* | \**ład* | across |
+| \**tas-* | \**das-* | go |
+| \**ppir-* | \**pir-* | come |
+| \**hlæk-* | \**łeg-* | die |
+
+### Branch 20.2
+
+*About 460,000 speakers today · centred around 28°S 59°W, at about 2,750 m · taiga, alpine meadow, ice and fellfield, about −3 °C on average · Proto-20.2 spoken about 4,000 years ago · high-mountain herders and hunters, with a little barley in sheltered valleys*
+
+Branch 20.2 lives higher than any other branch of the family, among glaciers. It turned its strong consonants into ejectives and lost the last vowel of most words, which took several case endings with it.
+
+**Sound changes** (`20.2.rules`):
+1. **Ejectives.** The fortis stops and affricates were made with the throat closed and popped out: *pp tt kk kkw tts cc* became *pʼ tʼ kʼ kʷʼ tsʼ cʼ*. \**ttek* (sheep) became \**tʼek*, \**ccal* (stone) \**cʼal*. Ejectives are loud and carry across thin air.
+2. The other fortis sounds merged with the lenis ones: *ff* > *f*, *ss* > *s*, *ll* > *l*, *rr* > *r*.
+3. *x* moved back to the uvular *χ*: \**xæl* (rain) became \**χæl*.
+4. **Apocope.** The last vowel of a word of two or more syllables was lost after a single consonant: \**ccoru* (father) became \**cʼor*, \**tolli* (head, by change 2 \**toli*) \**tol*, \**kkora* (peak) \**kʼor*. After two consonants the vowel stayed: \**ccinna* (pass) is \**cʼinna*.
+
+**Grammar.**
+- **Case endings lost.** Change 4 removed every case ending that was a single vowel: the accusative \**-u* and \**-i*, the locative \**-o* and the nominative plural \**-æ*. Only endings with a consonant survived: the genitive \**-en* and \**-yn*, and the locative plural \**-ox*.
+- **Subject first.** With no accusative, verb-second order could no longer show who did what when an object came first. The subject now always takes the first place, so a main clause is subject–verb–object; subordinate clauses are still verb-final.
+- **Slope words as postpositions.** The lost locative was replaced by the slope roots, placed after the noun: \**kʼor kʼæl* (up at, up to the peak), \**nos nun* (down in the valley), \**yr hlat* (at the house, at the same height). So even a place must now say which way the slope runs from the speaker.
+- **A new past.** The third-person singular past ending \**-e* was lost, so "she came up" and "she comes up" fell together. The far ending of the demonstratives, \**-wa* (over there), was added to mark the past: \**pʼirkʼæl-wa* (she came up), "comes up, over there in time".
+
+| Proto-20.2 | Gloss | Translation |
+|---|---|---|
+| \**Tʼær toskʼælen kʼor kʼæl.* | ram.PL go.PST-UP-3PL.PST peak UP | The rams went up to the peak. |
+| \**Sæ pʼirkʼæl-wa nunwa.* | 3SG.F come-UP-PST DEM.DOWN.FAR | She came up from down there. |
+
+**New words.**
+- \**tsar kʼor* (glacier, "ice peak"), from \**tsara* (ice) and \**kkora* (peak).
+- \**fy kʼopnun* (avalanche, "snow falls down"), a verb phrase turned noun.
+- \**cʼinna* (pass), inherited, is the most important place-word: each pass has a name, and like the peaks the great passes are "he" or "she".
+
+**Speech and use.**
+- **The loudest calls.** The calling register of the family is at its loudest here. Every ejective is popped as hard as possible, and a call carries across a glacier.
+- **Silence on the ice.** On glaciers and under snow slopes calling is forbidden, for fear of avalanches, and people speak in a murmur without ejectives, which they call "speaking without stones".
+- The cairns of the dead are on the highest ground of all, and the phrase \**Hlotʼ kʷʼæt cʼal* ("the cairn has taken a stone") is still used for a death.
+
+**Words.**
+
+| Proto-Family 20 | Proto-20.2 | Meaning |
+|---|---|---|
+| \**hlyna* | \**hlyn* | person |
+| \**ttoni* | \**tʼon* | man |
+| \**ffela* | \**fel* | woman |
+| \**poti* | \**pot* | child |
+| \**tolli* | \**tol* | head |
+| \**ppyn* | \**pʼyn* | eye |
+| \**xæsso* | \**χæs* | ear |
+| \**tsapa* | \**tsap* | hand |
+| \**ttæfa* | \**tʼæf* | blood |
+| \**xoppo* | \**χopʼ* | bone |
+| \**pæla* | \**pæl* | slope |
+| \**kkora* | \**kʼor* | peak |
+| \**ccinna* | \**cʼinna* | pass |
+| \**hlotto* | \**hlotʼ* | cairn |
+| \**ccal* | \**cʼal* | stone |
+| \**ffy* | \**fy* | snow |
+| \**tsara* | \**tsar* | ice |
+| \**hwæny* | \**hwæn* | night |
+| \**ttek* | \**tʼek* | sheep |
+| \**ssæx* | \**sæχ* | dog |
+| \**ffaro* | \**far* | milk |
+| \**yrro* | \**yr* | house |
+| \**kkæl* | \**kʼæl* | up-slope |
+| \**hlat* | \**hlat* | across |
+| \**tas-* | \**tas-* | go |
+| \**ppir-* | \**pʼir-* | come |
+| \**hlæk-* | \**hlæk-* | die |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 20.3 | 105,000 | 18°S 61°W | temperate broadleaf forest at about 1,100 m; rain-fed farming | Western group. Its fortis consonants became long (geminate) consonants between vowels and plain ones elsewhere. |
+| 20.4 | 1,100 | 69°S 25°W | polar desert and ice on the coast; fishing | Split early. "Up" now means inland towards the ice, "down" out to sea, and "across" along the shore. |
+| 20.5 | 73 | 22°S 65°W | high mountains | Western group. Its last speakers are old; it kept the three-gender pronouns intact. |
+| 20.6, 20.7, 20.8 | no speakers left | around 19–20°S 59–60°W | highlands | Western group. Known from place names and remembered words; their speakers shifted to their neighbours' languages. |

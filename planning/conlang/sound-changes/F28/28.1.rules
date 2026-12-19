@@ -1,0 +1,48 @@
+# Proto-Family 28 -> Proto-28.1 (the lowland branch: dry forest, rainforest and marsh)
+# Notation: voiceless (whispered) vowels are written as capitals while the rules run,
+# so that a rule on a voiced vowel cannot touch its whispered partner.
+VR = ḁ e̥ i̥ o̥ u̥
+VU = A E I O U
+V = a e i o u
+U = A E I O U
+AV = a e i o u A E I O U
+RND = o u O U
+FR = i e I E
+{VR} -> {VU}
+
+# 1. The clicks are lost: dental ǀ became t, alveolar ǃ became k.
+ǀ -> t
+ǃ -> k
+
+# 2. The glottal stop is lost. At the start of a word it simply goes. Between vowels
+#    it becomes a glide: w next to a rounded vowel, y next to a front one; between
+#    two a's it vanishes and the vowels run together.
+ʔ -> 0 / #_
+ʔ -> w / {RND}_
+ʔ -> w / _{RND}
+ʔ -> y / {FR}_
+ʔ -> y / _{FR}
+aʔa => a
+ʔ -> 0
+
+# 3. h is lost, and then x weakens to h.
+h -> 0
+x -> h
+
+# 4. Lowland voicing: a stop between two voiced vowels becomes voiced.
+VLS = p t c k
+VDS = b d j g
+{VLS} -> {VDS} / {V}_{V}
+
+# 5. The remaining c (tʃ) becomes s; f becomes p.
+c -> s
+f -> p
+
+# 6. ñ becomes n.
+ñ -> n
+
+# 7. Apocope: a final voiced i or u is lost after m, n, l or r when a voiced vowel
+#    stands before that consonant. A whispered vowel before it protects it.
+({V})([mnlr])[iu]# => \1\2#
+
+{VU} -> {VR}

@@ -1,0 +1,50 @@
+# Proto-Family 28 -> Proto-28.3 (the long-vowel branch, near Family 40)
+VR = ḁ e̥ i̥ o̥ u̥
+VU = A E I O U
+V = a e i o u
+VL = ā ē ī ō ū
+U = A E I O U
+AV = a e i o u A E I O U ā ē ī ō ū
+RND = o u O U ō ū
+C = p t c k ʔ f s x h m n ñ l r w y ǀ ǃ
+{VR} -> {VU}
+
+# 1. The clicks became plain t.
+ǀ -> t
+ǃ -> t
+
+# 2. Whisper length enters full speech (a). A voiced vowel before a glottal stop and
+#    another vowel is held long, as whisperers held it, and the glottal stop is lost.
+#    Two like vowels then run together.
+{V} -> {VL} / _ʔ{AV}
+ʔ -> 0 / {VL}_
+āa => ā
+ēe => ē
+īi => ī
+ōo => ō
+ūu => ū
+
+# 3. Whisper length (b). A whispered vowel at the end of a word, after a syllable
+#    with a voiced vowel, is clipped to nothing, and the voiced vowel is held long.
+{V} -> {VL} / _{C}{U}#
+({VL}{C}){U}# => \1#
+
+# 4. Retroflexion: t and s became retroflex ṭ and ṣ before a rounded vowel; x became ṣ.
+t -> ṭ / _{RND}
+s -> ṣ / _{RND}
+x -> ṣ
+
+# 5. Three vowels: e merged with i, and o with u, voiced, whispered and long alike.
+e -> i
+o -> u
+E -> I
+O -> U
+ē -> ī
+ō -> ū
+
+# (After the merger, two like vowels run together again.)
+īi => ī
+ūu => ū
+
+{VU} -> {VR}
+

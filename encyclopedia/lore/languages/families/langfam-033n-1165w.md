@@ -124,7 +124,7 @@ At the very end of a statement the speaker may put a particle that says how they
 | \**wȅ* | I was told, people say | From \**wȅ* (say) |
 | \**lőm* | felt in the stone: I sense it, it is an omen | A Hanëinkhē loan |
 
-\**Lőm* is the signature of the family. The Hanëinkhē sense the world around them directly, through what the academies call the substrate, and their languages mark that kind of knowledge. The Nukhkhē of this family cannot sense it. They took the word from Hanëinkhē neighbours, probably from the ancestor of a Family 28 verb for reading the ground, and used it for what they did feel: hunches, forebodings, and omens read from birds, floods and the way stones lie. A speaker who says it presses a hand to the ground or to a stone carried for the purpose.
+\**Lőm* is the signature of the family. The Hanëinkhē sense the world around them directly, through what the academies call the substrate, and their languages mark that kind of knowledge. The Nukhkhē of this family cannot sense it. They took the word from Hanëinkhē neighbours, from Family 40's \**ḷuum*, "read the stone" (the same verb that Family 28's branch 28.2 later borrowed as *luʔun*), and used it for what they did feel: hunches, forebodings, and omens read from birds, floods and the way stones lie. A speaker who says it presses a hand to the ground or to a stone carried for the purpose.
 
 ### Numbers
 
@@ -274,3 +274,207 @@ The vocabulary is that of foragers, fishers and gardeners in a very wet lowland 
 - **Branches 36.3 and 36.4** (together about 600,000, around 1–2°N 96–99°W, near Family 40) were long bilingual with Hanëinkhē. They use \**lőm* most sparingly of all, as if aware of what the word meant to its first owners.
 - **The northern branches** 36.6–36.9 (together about 140,000, around 16–23°N, in desert, steppe and scrub) lost the words for floods and leeches and cut the classifiers to three: long, round, and all others.
 - Family 19's branch 19.3, a neighbour on the west, took classifiers by shape from this family.
+
+## The branches
+
+Family 36 is at least 9,000 years old, and its speakers are [[nukhkhe]], whose generations are half as long as human ones. In generations it is as old as a human family of fifteen or more thousand years. Its branches have drifted at least as far apart as the branches of Earth's Afroasiatic. Because every word is a single syllable, there is little room for a word to change without becoming another word, and branches that look alike on the page often share few cognates: distant branches have perhaps a fifth of a hundred-word list in common. The family holds together through its tones, the shape of its syllables, the classifiers and the omen particle \**lőm*, which every branch keeps in some form.
+
+The family has lent more than it has borrowed. Its shape classifiers passed to branch 19.3 of [[langfam-022n-1267w|Family 19]] and, with subject–verb–object order, to branch 8.2 of [[langfam-084n-0920w|Family 8]], whose round classifier is Family 36 \**bùm*. Its omen particle passed to branch 2.1 of [[langfam-009s-1129w|Family 2]] as *lóm*.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-36.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise. The branch protos are much younger than the family: about 3,000 to 3,500 years old.
+
+**Subgrouping.** Three groups can be told apart:
+- **Eastern** (36.1, 36.3, 36.4) stayed in the wettest lowland forest, near the Hanëinkhē. All three turned the aspirated stops into fricatives (\**pháng* > *fáng*) and keep the five tones.
+- **Southern** (36.2) went south into rainforest. It merged the extra-low tone with the low, and its stops went through a chain shift.
+- **Northern** (36.5, 36.6, 36.7, 36.8, 36.9) went north into humid forest and then into desert, steppe and scrub. All of them cut the classifiers from six to three: long, round, and all others.
+
+```
+Proto-Family 36 (about 9,000 years ago or earlier, around 3°N 116°W)
+├── Eastern (split about 7,000 years ago)
+│   ├── 36.1   (Proto-36.1 about 3,500 years ago)
+│   └── 36.3, 36.4
+├── Southern (split about 7,500 years ago)
+│   └── 36.2   (about 3,200 years ago)
+└── Northern (split about 6,500 years ago)
+    ├── 36.5
+    └── 36.6, 36.7, 36.8, 36.9 (about 3,000 years ago)
+```
+
+### Comparing the branches
+
+Tones are written as in the proto: double acute extra-high, acute high, no mark mid, grave low, double grave extra-low. 36.2 has no extra-low.
+
+| Proto | 36.1 | 36.2 | Meaning |
+|---|---|---|---|
+| \**kȁʔ* | kȁʔ | gàʔ | person |
+| \**bàn* | ɓàn | wàng | man |
+| \**sím* | hím | síng | woman |
+| \**cén* | cén | jéng | child |
+| \**thàm* | sàm | tàng | father |
+| \**tȁ* | tȁ | dà | eye |
+| \**pháng* | fáng | páng | hand; five |
+| \**càng* | càng | jàng | foot |
+| \**lȁm* | lȁm | làng | blood |
+| \**ʔȍ* | ʔȍ | ʔò | water |
+| \**thȁng* | sȁng | tàng | flood |
+| \**khàu* | xɔ̀ | kàu | river |
+| \**thȁ* | sȁ | tà | stone |
+| \**kőm* | kőm | gőng | tree |
+| \**phi̋* | fi̋ | pi̋ | fire |
+| \**ngȁi* | ngɛ̏ | ngài | the great moon |
+| \**pȅ* | pȅ | bè | fish |
+| \**tűʔ* | tűʔ | dűʔ | bird |
+| \**kȁn* | kȁn | gàng | eat |
+| \**bȉ* | ɓȉ | wì | take |
+| \**thán* | sán | táng | carry |
+| \**khai* | xɛ | kai | two |
+| \**lőm* | lőm | lőng | felt in the stone |
+
+**Main sound correspondences.** "∅" means the sound was lost.
+
+| Proto | 36.1 | 36.2 |
+|---|---|---|
+| \**p*, \**t*, \**k*, \**c* | p, t, k, c | b, d, g, j |
+| \**ph*, \**th*, \**kh* | f, s, x | p, t, k |
+| \**b*, \**d* | ɓ, ɗ | w, l |
+| \**s* | h | s |
+| \**h* | ∅ at the start of a word | h |
+| \**ai*, \**au* | ɛ, ɔ | ai, au |
+| final \**-m*, \**-n*, \**-ng* | -m, -n, -ng | -ng |
+| extra-low tone | extra-low | low |
+
+### Branch 36.1
+
+*About 3.5 million speakers today · centred around 3°N 108°W · the wettest forest of the family, over 4,500 mm of rain a year, about 870 m · Proto-36.1 spoken about 3,500 years ago · farmers in forest clearings*
+
+Branch 36.1 lives in the wettest forest of the family, beside the Hanëinkhē of [[langfam-027n-0978w|Family 40]] and [[langfam-012s-1032w|Family 28]], the people from whom the family first took \**lőm*. It keeps all five tones and the six classifiers, and it has made the omen particle into a full mood of the verb, with a set of verbs for reading signs.
+
+**Sound changes** (`36.1.rules`):
+1. **Chain shift of the fricatives.** An old *h* at the start of a word was lost; *s* became *h*; and the aspirated *th* became *s*. So \**hűng* (wind) became \**űng*, \**sím* (woman) \**hím*, \**thȁ* (stone) \**sȁ*.
+2. The other aspirates became fricatives: *ph* > *f*, *kh* > *x*. \**pháng* (hand) became \**fáng*, \**khùng* (pot) \**xùng*.
+3. **Implosives.** The voiced stops became implosives, made by drawing air inwards, as in the farming languages around (Families 2 and 8): \**bàn* (man) became \**ɓàn*, \**dőn* (post) \**ɗőn*. Branch 8.2 of Family 8 borrowed the round classifier with a plain *b*, so that loan is older than this change.
+4. The diphthongs *ai* and *au* became the open vowels *ɛ* and *ɔ*, keeping their tone: \**khai* (two) became \**xɛ*, \**khàu* (river) \**xɔ̀*, \**ngȁi* (moon) \**ngɛ̏*.
+
+**Grammar.**
+- **The omen mood.** In the proto, \**lőm* was a particle at the end of a statement. In 36.1 it moved to stand before the verb, like the other particles of time and mood, and became a mood: "it will come, as the stone tells me". Since it now stands beside the verb, it fused with a handful of verbs into compounds for reading signs: \**lőm-mȅn* "read by sight" (birds, the lie of stones), \**lőm-ngúʔ* "read by ear" (bird calls, the river's voice), \**lőm-hȕ* "read by touch" (pressing a hand to a stone, from \**sȕ*, touch). Children still do not use it.
+- **The pledge remains.** As in the proto, a statement in the omen mood is a pledge, and the answer is still "let the stone keep it", now \**Sȁ kőng*.
+- Subject–verb–object order, the six classifiers and the hearsay particle \**wȅ* are unchanged.
+
+| Proto-36.1 | Gloss | Translation |
+|---|---|---|
+| \**Ɓàn sán sȁ xɛ ɓùm.* | man carry stone two CL.ROUND | The man is carrying two stones. |
+| \**Mȕn lőm hȁ sȍ.* | rain OMEN will come | Rain will come; I feel it in the stone. |
+
+**New words.**
+- **Reading signs**: the compounds above, and nouns made from them: \**ngȍ ɗàng* ("red omen"), a sign of danger read from the colour of the river.
+- **Cave and night words** from the Hanëinkhē, with whom 36.1 has traded for thousands of years. 36.1 adapted them to its single-syllable words; their sources await the reconstruction of the Hanëinkhē families.
+- **Clearings.** As the branch took up farming, \**pȍng* (plant) gave \**pȍng-fa̋*, "planted flat-thing", a garden plot counted with the flat classifier.
+
+**Speech and use.**
+- **Shared omens.** Reading signs became a task for groups. Several people read the same sign and each states it in the omen mood; the one whose reading comes true gains standing, and the others say "my stone was deaf".
+- The ban on omens about a person who is present is kept and widened: one may not use the omen mood at all in the presence of a pregnant woman or a sick child.
+- Hanëinkhē who speak 36.1 avoid the omen mood with Nukhkhē listeners, out of courtesy, since the Nukhkhē cannot feel the ground and the Hanëinkhē can.
+
+**Words.**
+
+| Proto-Family 36 | Proto-36.1 | Meaning |
+|---|---|---|
+| \**sím* | \**hím* | woman |
+| \**thàm* | \**sàm* | father |
+| \**dȁ* | \**ɗȁ* | sibling |
+| \**phȕ* | \**fȕ* | grandparent |
+| \**pháng* | \**fáng* | hand; five |
+| \**thȁng* | \**sȁng* | flood |
+| \**khàu* | \**xɔ̀* | river |
+| \**lȁu* | \**lɔ̏* | swamp |
+| \**thȁ* | \**sȁ* | stone |
+| \**pàu* | \**pɔ̀* | forest |
+| \**dőn* | \**ɗőn* | post; classifier for upright things |
+| \**pha̋* | \**fa̋* | leaf; classifier for flat things |
+| \**bùm* | \**ɓùm* | fruit; classifier for round things |
+| \**sȍ* | \**hȍ* | seed; classifier for small grains |
+| \**khùng* | \**xùng* | pot; classifier for hollow things |
+| \**bàu* | \**ɓɔ̀* | gourd |
+| \**phi̋* | \**fi̋* | fire |
+| \**kháu* | \**xɔ́* | year |
+| \**hűng* | \**űng* | wind |
+| \**thȉn* | \**sȉn* | leech |
+| \**khém* | \**xém* | knife |
+| \**dàng* | \**ɗàng* | red |
+| \**thȅng* | \**sȅng* | blue |
+| \**hȁʔ* | \**ȁʔ* | give |
+| \**sőn* | \**hőn* | live |
+
+### Branch 36.2
+
+*About 990,000 speakers today · centred around 6°S 115°W · lowland rainforest, about 500 m · Proto-36.2 spoken about 3,200 years ago · specialist foragers, with gardens*
+
+Branch 36.2 went south, into rainforest that borders the farmers of branch 2.1 of [[langfam-009s-1129w|Family 2]]. Family 2 sorts every noun into one of eight classes, marked by suffixes. Many 36.2 speakers spoke a Family 2 language too, and 36.2 grew a class system of its own out of its classifiers. It also merged two of its tones and pushed its stops through a chain shift, so that it sounds very unlike 36.1.
+
+**Sound changes** (`36.2.rules`):
+1. The extra-low tone merged with the low: five tones became four. \**thȁ* (stone) and \**thàm* (father) now share a tone.
+2. **Chain shift of the stops**, in three steps. First the voiced *b* and *d* weakened to *w* and *l*: \**bàn* (man) became \**wàn*, \**dőn* (post) \**lőn*. Then the plain stops *p*, *t*, *k*, *c* became voiced *b*, *d*, *g*, *j*: \**pȅ* (fish) became \**bè*, \**kȁʔ* (person) \**gàʔ*, \**cén* (child) \**jén*. Last, the aspirates lost their breath and became plain *p*, *t*, *k*: \**pháng* (hand) became \**páng*, \**thȁ* (stone) \**tà*.
+3. Final nasals fell together as *ng*: \**wàn* became \**wàng*, \**sím* (woman) \**síng*, \**lőn* \**lőng*.
+
+**Grammar.**
+- **Classifiers become classes.** In the proto, a classifier followed a noun only when it was counted or pointed at. In 36.2 it came to follow almost every noun, as Family 2 nouns always carry a class suffix, and fused with it. The six classifiers are now noun-class suffixes: \**-lőng* (upright: people, trees), \**-lad* (long: snakes, fish, rivers), \**-pa̋* (flat), \**-wùng* (round), \**-sò* (small grains), \**-kùng* (hollow). A noun's class must be learned, and numbers and demonstratives follow the noun without a classifier of their own: \**tà-wùng kai* "two stones".
+- **The classes clear up homophones.** Rules 1 to 3 made many words alike: \**tàng* is "father" and "flood", \**làng* "blood" and "red", \**gàng* "eat" and "turtle". The class suffix tells the nouns apart: \**tàng-lőng* "father", \**tàng-lad* "flood", the long thing that runs.
+- **Pronouns by class.** As in the proto, a third person is named by its shape, now by the class suffix alone: \**lőng* "he, she (a person)", \**lad* "it (a snake, a river)".
+- Subject–verb–object order and the particles stay as in the proto. \**Lőng* (the omen particle, from \**lőm*) is kept at the end of the sentence, and is now also a word for "hunch". It sounds like the upright class \**-lőng*, and speakers like to say that "the upright one knows".
+
+| Proto-36.2 | Gloss | Translation |
+|---|---|---|
+| \**Wàng-lőng táng tà-wùng kai.* | man-UPRIGHT carry stone-ROUND two | The man is carrying two stones. |
+| \**Síng-lőng gàng bè-lad dòng lè.* | woman-UPRIGHT eat fish-LONG three done | The woman has eaten three fish. |
+
+**New words.**
+- **Crops from Family 2**, kept with their two syllables, the only words of more than one syllable in the branch: \**náma-sò* (grain, in the small-grains class) from 2.1 *nama-wo*, \**kúnda-wùng* (yam, in the round class) from *kúnda-ɗɛ*.
+- **Forest foraging.** \**lad* (rope, vine) also became the class of everything a forager pulls: vines, lianas, fishing lines.
+- **Sky words**: with the extra-low tone gone, \**ngài* (the great moon) and \**ngài sò* (the small moon, "seed moon") are told apart only by the second word, and the small moon is now simply \**sò*.
+
+**Speech and use.**
+- The old insults by shape became insults by class: calling a person \**-wùng* ("round") or \**-kùng* ("hollow") is mocking, and a sly person is \**-lad*.
+- Bilingual speakers carry 36.2's omen word into Family 2 speech, where 2.1 already had *lóm*, and the two languages argue over whose hunch it was first.
+- Hearsay with \**wè* is the polite way to pass on bad news, as in the proto.
+
+**Words.**
+
+| Proto-Family 36 | Proto-36.2 | Meaning |
+|---|---|---|
+| \**kȁʔ* | \**gàʔ* | person |
+| \**bàn* | \**wàng* | man |
+| \**sím* | \**síng* | woman |
+| \**cén* | \**jéng* | child |
+| \**dȁ* | \**là* | sibling |
+| \**tȁ* | \**dà* | eye |
+| \**pháng* | \**páng* | hand; five |
+| \**càng* | \**jàng* | foot |
+| \**kȍng* | \**gòng* | bone |
+| \**mȕn* | \**mùng* | rain; the wet season |
+| \**thȁ* | \**tà* | stone |
+| \**kőm* | \**gőng* | tree |
+| \**dőn* | \**lőng* | post; class of upright things |
+| \**lat* | \**lad* | rope, vine; class of long things |
+| \**bùm* | \**wùng* | fruit; class of round things |
+| \**khùng* | \**kùng* | pot; class of hollow things |
+| \**tȕm* | \**dùng* | night |
+| \**pȅ* | \**bè* | fish |
+| \**tűʔ* | \**dűʔ* | bird |
+| \**khém* | \**kéng* | knife |
+| \**mȅn* | \**mèng* | see |
+| \**bȉ* | \**wì* | take |
+| \**cȍ* | \**jò* | cut |
+| \**pȍng* | \**bòng* | plant |
+| \**tȍm* | \**dòng* | three |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 36.3 | 400,000 | 2°N 96°W | dry forest on a coast; farmers | Eastern. Has the group's fricatives for the aspirates. Long bilingual with the Hanëinkhē of Family 40, it uses \**lőm* most sparingly of all, as if aware of what the word meant to its first owners. |
+| 36.4 | 220,000 | 1°N 99°W | lowland dry forest; farmers | Eastern. Close to 36.3 and sparing with \**lőm* in the same way; it lost the extra-high tone instead of the extra-low. |
+| 36.5 | 140,000 | 12°N 108°W | subtropical humid forest, about 970 m; farmers | Northern. Three classifiers (long, round, all others); its words for floods became words for the summer storms. |
+| 36.6 | 68,000 | 23°N 91°W | thornscrub and desert; specialist foragers | Northern. Lost the words for floods and leeches; with three classifiers, it uses "long" for the dry watercourses it follows. |
+| 36.7 | 40,000 | 21°N 90°W | steppe and desert; herders and foragers | Northern. Three classifiers; herd animals are counted with "round", so that a herd is "many round ones". |
+| 36.8 | 18,000 | 16°N 92°W | hot desert; specialist foragers | Northern. Three classifiers; it lost all final consonants but the glottal stop. |
+| 36.9 | 16,000 | 20°N 102°W | cold desert, about 960 m; herders and foragers | Northern. Three classifiers; the only branch with words for frost and cold, made from \**ʔȍ* (water) and \**thȁ* (stone): "stone water" is ice. |

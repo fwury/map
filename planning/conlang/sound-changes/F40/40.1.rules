@@ -1,0 +1,26 @@
+# Proto-Family 40 -> Proto-40.1 (the inland branch)
+# Notation: whispered vowels are capitals while the rules run.
+VR = ḁ i̥ u̥
+VU = A I U
+AV = a i u A I U
+{VR} -> {VU}
+
+# 1. Plain s became h, merging with the old h. Retroflex ṣ was untouched.
+s -> h
+
+# 2. Between vowels the voiced stops became fricatives (b > v, d > ð, g > ɣ), and
+#    retroflex ḍ became the retroflex flap ɽ.
+VS = b d g ḍ
+VF = v ð ɣ ɽ
+{VS} -> {VF} / {AV}_{AV}
+
+# 3. Long a and long i were raised and rounded or lowered: aa > oo, ii > ee.
+aa -> oo
+ii -> ee
+
+# 4. A voiced stop at the end of a word lost its voice.
+FS = b d g ḍ
+FT = p t k ṭ
+{FS} -> {FT} / _#
+
+{VU} -> {VR}

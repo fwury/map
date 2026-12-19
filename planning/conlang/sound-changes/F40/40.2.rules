@@ -1,0 +1,28 @@
+# Proto-Family 40 -> Proto-40.2 (the coastal branch among Family 2)
+# Notation: whispered vowels are capitals while the rules run.
+VR = ḁ i̥ u̥
+VU = A I U
+VLOW = à ì ù
+OBS = p t ṭ k b d ḍ g s ṣ
+{VR} -> {VU}
+
+# 1. Echo vowels: a stop or a hissing sound at the end of a word was released with a
+#    whispered copy of the vowel before it, as in careful whisper.
+(a|A)({OBS})# => \1\2A#
+(i|I)({OBS})# => \1\2I#
+(u|U)({OBS})# => \1\2U#
+
+# 2. h was lost.
+h -> 0
+
+# 3. The retroflexes moved back to the palate: ṭ > č, ḍ > ǰ, ṣ > š; retroflex ṇ
+#    merged with n, and retroflex ḷ became r.
+ṭ -> č
+ḍ -> ǰ
+ṣ -> š
+ṇ -> n
+ḷ -> r
+
+# 4. Tonogenesis: every whispered vowel became a voiced vowel on a low tone. Other
+#    vowels are high, left unmarked.
+{VU} -> {VLOW}

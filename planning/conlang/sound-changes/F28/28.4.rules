@@ -1,0 +1,48 @@
+# Proto-Family 28 -> Proto-28.4 (the rainforest branch beside the Gawipakh)
+VR = ḁ e̥ i̥ o̥ u̥
+VU = A E I O U
+V = a e i o u
+U = A E I O U
+{VR} -> {VU}
+
+# 1. Clicks from whispers: a stop before a whispered vowel became a click
+#    (p > ʘ bilabial, t > ǀ dental, c > ǂ palatal, k > ǃ alveolar), and s became
+#    the lateral click ǁ.
+p -> ʘ / _{U}
+t -> ǀ / _{U}
+c -> ǂ / _{U}
+k -> ǃ / _{U}
+s -> ǁ / _{U}
+
+# 2. A sonorant before a whispered vowel became voiceless (written with h), and a
+#    glottal stop before one became h.
+SON = m n ñ l r w y
+([mnñlrwy])(?={U}) => h\1
+ʔ -> h / _{U}
+
+# 3. The whispered vowels became voiced. The whisper now lives in the consonant.
+{U} -> {V}
+
+# 4. A glottal stop at the start of a word, or between vowels, was lost, and two like
+#    vowels then ran together. ñ became ŋ.
+ʔ -> 0 / #_
+ʔ -> 0 / {V}_{V}
+aa -> a
+ee -> e
+ii -> i
+oo -> o
+uu -> u
+ñ -> ŋ
+
+# 5. k (where it had not become a click) weakened to a glottal stop.
+k -> ʔ
+
+# 6. Nasal vowels: n between two vowels nasalized the vowel before it and was lost.
+VN = ã ẽ ĩ õ ũ
+{V} -> {VN} / _n{V}
+n -> 0 / {VN}_{V}
+ãa => ã
+ẽe => ẽ
+ĩi => ĩ
+õo => õ
+ũu => ũ

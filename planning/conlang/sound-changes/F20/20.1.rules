@@ -1,0 +1,52 @@
+# Proto-Family 20 -> Proto-20.1 (the northern branch: forested uplands)
+# Notation: fortis consonants (written double in the proto) become capitals while the
+# rules run, and hl, hw become ɬ, ʍ, so that no rule mistakes them for two sounds.
+kkw -> Q
+tts -> Z
+pp -> P
+tt -> T
+kk -> K
+cc -> C
+ff -> F
+ss -> S
+ll -> L
+rr -> R
+hl -> ɬ
+hw -> ʍ
+V = i y u e o æ a
+
+# 1. The strength contrast became a voicing contrast. Lenis stops and affricates
+#    became voiced (p t k kw ts c > b d g gw dz j); then the fortis ones became plain
+#    voiceless sounds (pp tt kk kkw tts cc > p t k kw ts č).
+LEN = p t kw k ts c
+VCD = b d gw g dz j
+{LEN} -> {VCD}
+FOR = P T Q K Z C
+PLN = p t kw k ts č
+{FOR} -> {PLN}
+
+# 2. The same for the fricatives: lenis f became v; lenis s became z between vowels;
+#    fortis ff and ss became plain f and s. Fortis ll and rr merged with l and r.
+f -> v
+s -> z / {V}_{V}
+F -> f
+S -> s
+L -> l
+R -> r
+
+# 3. h was lost, and then x weakened to h. The voiceless w (hw) became f.
+h -> 0
+x -> h
+ʍ -> f
+
+# 4. Five vowels: æ became e, and the central vowel y became i. (Before a vowel, y is
+#    the glide and stays.)
+æ -> e
+y(?![iyueoæa]) => i
+
+# 5. Long nasals were shortened: mm > m, nn > n.
+mm -> m
+nn -> n
+
+# The voiceless l is written ł.
+ɬ -> ł

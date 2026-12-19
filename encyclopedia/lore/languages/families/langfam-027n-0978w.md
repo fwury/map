@@ -251,3 +251,214 @@ The vocabulary is that of gardeners in a hot, wet forest of caves and sinkholes.
 - **Branch 40.2** (about 1.5 million, on the coast around 0° 100°W, a third of them rice farmers) lives among speakers of Family 2, whose language arrived about 4,100 years ago. Its voiceless vowels turned into low-toned vowels, giving it two tones like its neighbours. In mixed courts, readers of this branch give stone testimony to human judges.
 - **Branch 40.3** (about 870,000, on the coast around 2°N 97°W) lost most of the retroflex series, keeping only *ṭ*, but kept the long vowels.
 - **Branch 40.4** (about 1,300 speakers, on a dry stretch of coast around 2°S 99°W) has given up counting in fours for the tens of its neighbours.
+
+## The branches
+
+Family 40 is at least 9,000 years old, and its branches are as far apart as those of Afroasiatic. The Hanëinkhē are not among the long-lived peoples, so their languages are taken to change at an ordinary pace. The family is small in speakers and in land, and its four branches never moved far, but they had time. Of a hundred basic words, branch protos from different groups share perhaps a quarter to a third that can be shown to be cognate. What holds them together is the core of the grammar that every branch kept: the pronouns, the relational nouns, the counting in fours, and above all the ladder of evidentials at the end of the sentence, with the stone at the top.
+
+The branches differ in sound and in what they did with that ladder. The inland branch kept it and lengthened it. The southern coastal branch moved into the orbit of Family 2: it turned its whispered vowels into a low tone and put its verb last. Another coastal branch lost most of its retroflex consonants, and a tiny one gave up counting in fours.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-40.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
+
+**Subgrouping.** Branches 40.2 and 40.4, on the southern coasts, form a **Southern** group: both lost *h*, and both took words from Family 2. Branch 40.1 inland and branch 40.3 on the eastern coast each stand alone.
+
+```
+Proto-Family 40 (9,000 years ago or more, around 3°N 98°W)
+├── 40.1   (split about 7,000 years ago; Proto-40.1 about 5,000 years ago)
+├── 40.3   (split about 7,000 years ago)
+└── Southern (split about 6,500 years ago)
+    ├── 40.2   (Proto-40.2 about 3,500 years ago)
+    └── 40.4
+```
+
+### Comparing the branches
+
+Retroflex consonants have a dot below; *ɽ* is a retroflex flap. In 40.2 a grave accent marks the low tone; other vowels are high.
+
+| Proto | 40.1 | 40.2 | Meaning |
+|---|---|---|---|
+| \**ḷiyu* | ḷiyu | riyu | person |
+| \**gaḍa* | gaɽa | gaǰa | man |
+| \**ṣimi* | ṣimi | šimi | woman |
+| \**biṣ* | biṣ | bišì | child |
+| \**ṭuku* | ṭuku | čuku | head |
+| \**ṇuḍ* | ṇuṭ | nuǰù | eye |
+| \**ṭan* | ṭan | čan | hand |
+| \**padu* | paðu | padu | foot |
+| \**ṭiiṣ* | ṭeeṣ | čiišì | blood |
+| \**hasi̥* | hahi̥ | asì | breath |
+| \**ḍuul* | ḍuul | ǰuul | the deep stone |
+| \**ṭaan* | ṭoon | čaan | cave |
+| \**ṣaa* | ṣoo | šaa | rain |
+| \**ṭaap* | ṭoop | čaapà | fire, hearth |
+| \**ṣuuṇ* | ṣuuṇ | šuun | sun |
+| \**baaḍu* | booɽu | baaǰu | the great moon |
+| \**ṇuuḍ* | ṇuuṭ | nuuǰù | night |
+| \**saa* | hoo | saa | go |
+| \**ṇaa* | ṇoo | naa | see |
+| \**ḍiṭ* | ḍiṭ | ǰičì | die |
+| \**gab* | gap | gabà | take |
+| \**maṭi̥* | maṭi̥ | mačì | forget |
+| \**dami* | dami | dami | two |
+| \**suṇ* | huṇ | sun | four |
+| \**su̥ṭ* | hu̥ṭ | sùčù | EV: told |
+
+**Main sound correspondences.** "∅" means the sound was lost.
+
+| Proto | 40.1 | 40.2 |
+|---|---|---|
+| \**s* | h | s |
+| \**h* | h | ∅ |
+| \**b*, \**d*, \**g* | b, d, g; v, ð, ɣ between vowels; p, t, k at the end of a word | b, d, g |
+| \**ṭ* | ṭ | č |
+| \**ḍ* | ḍ; ɽ between vowels; ṭ at the end of a word | ǰ |
+| \**ṣ* | ṣ | š |
+| \**ṇ*, \**ḷ* | ṇ, ḷ | n, r |
+| \**aa*, \**ii*, \**uu* | oo, ee, uu | aa, ii, uu |
+| whispered vowels | whispered | low tone |
+| a final stop or *s*, *ṣ* | kept | followed by an echo vowel on a low tone |
+
+### Branch 40.1
+
+*About 1.9 million speakers today · centred around 4°N 101°W, inland · tropical dry forest with caves and sinkholes, about 220 m up · Proto-40.1 spoken about 5,000 years ago · rain-fed garden farmers*
+
+Branch 40.1 kept everything the family proto had, and built on it. Its stone courts are the most elaborate in the family, and it split the remembered reading into three by the moons.
+
+**Sound changes** (`40.1.rules`):
+1. Plain *s* became *h*, merging with the old *h*; retroflex *ṣ* was untouched. \**saa* (go) became \**haa*, \**hasi̥* (breath) \**hahi̥*, and the report particle \**su̥ṭ* became \**hu̥ṭ*.
+2. Between vowels, the voiced stops became fricatives (*b* > *v*, *d* > *ð*, *g* > *ɣ*), and retroflex *ḍ* became a retroflex flap, *ɽ*, the sound of Hindi *ṛ*: \**gaḍa* (man) became \**gaɽa*, \**padu* (foot) \**paðu*, \**gibu* (skylight) \**givu*.
+3. Long *a* became long *o*, and long *i* long *e*: \**ṭaan* (cave) became \**ṭoon*, \**ṇaa* (see; seen) \**ṇoo*, and \**haa* (go, from change 1) \**hoo*.
+4. A voiced stop at the end of a word lost its voice: \**ṇuḍ* (eye) became \**ṇuṭ*, \**gab* (take) \**gap*, \**wiḍ* (house) \**wiṭ*.
+
+**Grammar.**
+
+**The ladder of the moons.** The family proto had one particle, \**ḍuulu̥*, for a reading made once and remembered. Proto-40.1 has three, reckoned by the two moons. \**Ḍuulu̥* now means a reading within the small moon's twelve days. A reading within the great moon's thirty-five days is \**ḍuul booɽu̥*, "stone of the great moon", with the last vowel whispered like the other low particles. A reading older than that is \**ḍuul ṇiḷu̥*, "ghost of a reading", from the word for a shape lingering in the stone. The full ladder, from highest to lowest:
+
+| Rank | Particle | Source |
+|---|---|---|
+| 1 | \**ḍuul* | read in the stone, now or just now |
+| 2 | \**ṇoo* | seen |
+| 3 | \**ki̥* | heard |
+| 4 | \**ḍuulu̥* | read within the small moon, and remembered |
+| 5 | \**ḍuul booɽu̥* | read within the great moon, and remembered |
+| 6 | \**hu̥ṭ* | told by someone else |
+| 7 | \**ḍuul ṇiḷu̥* | read longer ago: "a ghost of a reading" |
+| 8 | \**ḷi̥ṣ* | reasoned or guessed |
+
+A reading older than a great moon ranks below being told: a fresh report from someone who saw is worth more than one's own fading memory.
+
+- **Copying for verbs.** The plural by copying the first syllable spread from nouns to verbs, where it means a repeated act: \**ṭum* (drink), \**ṭuṭum* (drink again and again); \**kuṭ* (dig), \**kukuṭ* (dig over a whole bed).
+- Word order, the relational nouns, the particles and counting in fours are unchanged.
+
+| Proto-40.1 | Gloss | Translation |
+|---|---|---|
+| \**Yawa ka ḍaḷ ṇi duṇi ḍuul booɽu̥.* | 3PL PFV steal 1SG yam EV.STONE.GREAT.MOON | They stole my yams (I read it within this great moon). |
+| \**Ya ka hoo ṭoon ḍum ṇoo.* | 3SG PFV go cave inside EV.SEEN | They went into the cave (I saw it). |
+
+**New words.**
+- \**ḍuul booɽu̥* and \**ḍuul ṇiḷu̥*, the new evidentials, built from \**baaḍu* (great moon) and \**ṇiḷu̥* (ghost).
+- \**kaḷi hooṣ* (an open field, "surface garden"), for gardens cleared in the forest above the caves, from \**kaḷi* (garden) and \**haaṣ* (sky, the surface).
+- \**gaḷu duṇi* (a tally of yams, "a sixteen of yams"), the basket by which yams are counted and taxed, from \**gaḷu* (sixteen).
+
+**Speech and use.**
+- **Bring it within the small moon.** The proverb of the proto, "what the stone has let go, the mouth cannot carry", became a rule of court. A claim brought within the small moon can be argued with \**ḍuulu̥*; after the great moon only with \**ḍuul ṇiḷu̥*, which loses to any fresh report.
+- **Readers keep the moons.** Every court has a moon-keeper beside the reader, whose task is to say which moon a reading falls in.
+- The courtesy of not reading is kept as in the proto, with the formula \**Ṇi bul ḷuum hu* on entering a house.
+
+**Words.**
+
+| Proto-Family 40 | Proto-40.1 | Meaning |
+|---|---|---|
+| \**ḷiyu* | \**ḷiyu* | person |
+| \**gaḍa* | \**gaɽa* | man |
+| \**ṣimi* | \**ṣimi* | woman |
+| \**biṣ* | \**biṣ* | child |
+| \**ṭuku* | \**ṭuku* | head |
+| \**ṇuḍ* | \**ṇuṭ* | eye |
+| \**padu* | \**paðu* | foot |
+| \**haḍi* | \**haɽi* | skin |
+| \**hasi̥* | \**hahi̥* | breath |
+| \**ḍuul* | \**ḍuul* | the deep stone; truth |
+| \**ṭaan* | \**ṭoon* | cave |
+| \**ṣaa* | \**ṣoo* | rain |
+| \**ṭaap* | \**ṭoop* | fire, hearth |
+| \**gus* | \**guh* | smoke |
+| \**baaḍu* | \**booɽu* | the great moon; a month |
+| \**ṇuuḍ* | \**ṇuuṭ* | night |
+| \**gaab* | \**goop* | year |
+| \**haaṣ* | \**hooṣ* | sky; the surface |
+| \**saa* | \**hoo* | go |
+| \**ṇaa* | \**ṇoo* | see |
+| \**tiiṇ* | \**teeṇ* | know |
+| \**gab* | \**gap* | take |
+| \**ḍiṭ* | \**ḍiṭ* | die |
+| \**kuḍ* | \**kuṭ* | dig |
+
+### Branch 40.2
+
+*About 1.5 million speakers today · centred around 0° 100°W, on the coast · tropical dry forest, with paddies on the coast · Proto-40.2 spoken about 3,500 years ago · rain-fed farmers, with wet rice in a third of the land*
+
+Branch 40.2 lives among speakers of Family 2, whose languages arrived about 4,100 years ago, and beside branch 28.3 of Family 28. It is the branch that changed most. Its whispered vowels turned into low-toned vowels, giving it two tones like its neighbours, and it puts the verb last, as Family 2 does.
+
+**Sound changes** (`40.2.rules`):
+1. **Echo vowels.** A stop or a hissing sound at the end of a word was released with a whispered copy of the vowel before it, as careful whisperers released it: \**ḍiṭ* (die) became \**ḍiṭi̥*, \**gab* (take) \**gabḁ*, \**wiḍ* (house) \**wiḍi̥*. Words could now end only in a vowel, a nasal, *l*, *ḷ* or *w*, like the words of Family 2.
+2. *h* was lost: \**haṇa* (spouse) became \**aṇa*, and the second person \**hu* became \**u*.
+3. **The retroflexes moved.** *ṭ*, *ḍ* and *ṣ* became the palatal *č*, *ǰ* and *š* (the sounds of English *ch*, *j* and *sh*); retroflex *ṇ* merged with *n*, and retroflex *ḷ* became *r*: \**ṭaan* (cave) became \**čaan*, \**ḍuul* (stone) \**ǰuul*, \**ḷuum* (read the stone) \**ruum*.
+4. **Tonogenesis.** Every whispered vowel became a voiced vowel on a low tone; all other vowels are high. Low tone is written with a grave accent and high is left unmarked: \**hasi̥* (breath) became \**asì*, \**ḍiṭi̥* (die, from change 1) \**ǰičì*, \**maṭi̥* (forget) \**mačì*. Bilingual speakers heard the whispered vowels as the low tone of their Family 2 neighbours, whose languages have two tones.
+
+**Grammar.**
+- **Verb-final order.** The object now comes before the verb, as in Family 2: \**Yawa ni duni ka ǰar* (they my yams stole). The family's relational nouns already followed their noun and its possessors already came first, so the change of the verb's place was the only one needed to match the neighbours. The evidential stays at the very end.
+- **Gossip on a low tone.** The lower evidentials, which the proto whispered, are now low-toned: \**kì* (heard), \**ǰuulù* (read once, remembered), \**sùčù* (told), \**rìšì* (guessed). A rumour is now said low rather than whispered.
+- **Stone testimony for human courts.** 40.2 readers give evidence to Family 2 judges, who cannot read the stone. For them a reader speaks in a fixed form: the statement, then \**ǰuul*, then the name of a thing at the spot that anyone can see (a post, a stone, a tree), so that the human judge can go and stand there too.
+
+| Proto-40.2 | Gloss | Translation |
+|---|---|---|
+| \**Yawa ni duni ka ǰar ǰuul.* | 3PL 1SG yam PFV steal EV.STONE | They stole my yams (I read it in the stone). |
+| \**Gaǰa ka ǰičì sùčù.* | man PFV die EV.REPORT | The man has died, I am told. |
+
+**New words.**
+- \**buya* (river), from Family 2 (*mbúya*), with the prenasalized *mb* simplified.
+- \**ruu-kari* (paddy, "water-garden"), from \**ḷuu* (water) and \**kaḷi* (garden), for the wet rice of sub-branch 40.2.1.
+- \**bul-ruum* (a human judge, "non-reader"), from the negative \**bul* and \**ruum* (read the stone).
+- \**muna* (sea), the inherited word, now in daily use on the coast.
+
+**Speech and use.**
+- **Mixed courts.** In mixed courts, readers of this branch give stone testimony to human judges. A human judge can weigh it but not check it, so readers who lie are punished harder than any other witness.
+- **The omen word comes home.** The Nukhkhē evidential *lőm*, which came from the family's \**ḷuum*, reached 40.2 speakers again through *lóm* of branch 2.1 of Family 2. They use *lóm* for a human's hunch and \**ruum* for a reading, and they find the pairing funny.
+- Low-toned gossip is the norm; saying a rumour on a high tone sounds like a false claim to have read it.
+
+**Words.**
+
+| Proto-Family 40 | Proto-40.2 | Meaning |
+|---|---|---|
+| \**ḷiyu* | \**riyu* | person |
+| \**gaḍa* | \**gaǰa* | man |
+| \**ṣimi* | \**šimi* | woman |
+| \**biṣ* | \**bišì* | child |
+| \**ṭuku* | \**čuku* | head |
+| \**ṇuḍ* | \**nuǰù* | eye |
+| \**padu* | \**padu* | foot |
+| \**haḍi* | \**aǰi* | skin |
+| \**hasi̥* | \**asì* | breath |
+| \**ḍuul* | \**ǰuul* | the deep stone; truth |
+| \**ṭaan* | \**čaan* | cave |
+| \**ṣaa* | \**šaa* | rain |
+| \**ṭaap* | \**čaapà* | fire, hearth |
+| \**gus* | \**gusù* | smoke |
+| \**baaḍu* | \**baaǰu* | the great moon; a month |
+| \**ṇuuḍ* | \**nuuǰù* | night |
+| \**gaab* | \**gaabà* | year |
+| \**haaṣ* | \**aašà* | sky; the surface |
+| \**saa* | \**saa* | go |
+| \**ṇaa* | \**naa* | see |
+| \**tiiṇ* | \**tiin* | know |
+| \**gab* | \**gabà* | take |
+| \**ḍiṭ* | \**ǰičì* | die |
+| \**kuḍ* | \**kuǰù* | dig |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 40.3 | 870,000 | 2°N 97°W | tropical dry forest reaching the east coast, rain-fed farming | Lost most of the retroflex series, keeping only *ṭ*: *ḍ ṣ ṇ ḷ* merged with *d s n l*. It kept the long vowels unchanged. |
+| 40.4 | 1,300 | 2°S 99°W | dry thornscrub on the coast, rain-fed farming | Southern group, with 40.2. Gave up counting in fours for the tens of its Family 2 neighbours. |

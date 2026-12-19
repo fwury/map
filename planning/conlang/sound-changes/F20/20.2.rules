@@ -1,0 +1,38 @@
+# Proto-Family 20 -> Proto-20.2 (the high-mountain branch, 2,700 m and above)
+kkw -> Q
+tts -> Z
+pp -> P
+tt -> T
+kk -> K
+cc -> C
+ff -> F
+ss -> S
+ll -> L
+rr -> R
+hl -> ɬ
+hw -> ʍ
+V = i y u e o æ a
+C = p t k kw ts c P T K Q Z C f F s S ɬ x h m n l L r R w ʍ y
+
+# 1. Ejectives: the fortis stops and affricates were made with a closed throat and
+#    popped out: pp tt kk kkw tts cc > pʼ tʼ kʼ kʷʼ tsʼ cʼ.
+FOR = P T Q K Z C
+EJ = pʼ tʼ kʷʼ kʼ tsʼ cʼ
+{FOR} -> {EJ}
+
+# 2. The other fortis sounds merged with the lenis ones: ff > f, ss > s, ll > l, rr > r.
+F -> f
+S -> s
+L -> l
+R -> r
+
+# 3. x became uvular χ.
+x -> χ
+
+# 4. Apocope: the last vowel of a word of two or more syllables was lost after a
+#    single consonant. (A verb stem's hyphen counts as the end of the word.)
+({V}(?:pʼ|tʼ|kʷʼ|kʼ|tsʼ|cʼ|kw|ts|[ptkcfsɬχhmnlrwʍy]))[iyueoæa](?=#) => \1
+
+# The voiceless l and w are written hl and hw.
+ɬ -> hl
+ʍ -> hw

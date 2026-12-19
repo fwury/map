@@ -1,0 +1,21 @@
+# Proto-Family 28 -> Proto-28.2 (the conservative dry-forest branch)
+VR = ḁ e̥ i̥ o̥ u̥
+VU = A E I O U
+AV = a e i o u A E I O U
+FR = i e I E
+{VR} -> {VU}
+
+# 1. s became h, merging with the old h.
+s -> h
+
+# 2. c (tʃ) and x (ʃ) both became s, refilling the gap.
+c -> s
+x -> s
+
+# 3. k became c (tʃ) before a front vowel, voiced or whispered.
+k -> c / _{FR}
+
+# 4. p softened to f between vowels.
+p -> f / {AV}_{AV}
+
+{VU} -> {VR}
