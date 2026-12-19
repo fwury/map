@@ -53,7 +53,39 @@ VERTICAL = {"haneinkhe": ("below", "cavern kingdom"), "gawipakh": ("below", "cav
             "dohak": ("below", "mound colony"), "yappakhkhe": ("above", "canopy realm")}
 
 # tiers: (count, separation km, strength, reach in travel days)
-TIERS = {"great": (13, 2600, 1.0, 190.0), "mid": (95, 850, 0.6, 50.0), "small": (300, 260, 0.38, 16.0)}
+TIERS = {"great": (12, 2600, 1.0, 140.0), "mid": (36, 1100, 0.6, 75.0), "small": (0, 0, 0.38, 16.0)}
+# zones: patchworks of many small states, written up as one entry each
+N_ZONES = 22
+ZONE_REACH = 150.0
+THIN_K, THIN_LO, THIN_HI = 6.0, 0.2, 1.7     # thinly peopled land is costly to hold
+ZONE_UNIT = {"free cities": 0.6e6, "petty kingdoms": 1.2e6, "hill lordships": 0.4e6, "chiefdoms": 0.3e6,
+             "herding clans": 0.3e6, "scattered holds": 0.3e6, "temple lands": 0.5e6}
+ZONE_FEATURES = [
+    ("an annual peace-fair where all its lords meet, trade and settle feuds", "any"),
+    ("a common law court that every member obeys and no single ruler controls", "any"),
+    ("a sacred grove at its heart where no war may be fought", "any"),
+    ("two great houses whose feud divides every town in it", "any"),
+    ("a shared trade tongue, spoken by everyone and native to no one", "any"),
+    ("every lord in it claims the crown of the same fallen empire", "empire"),
+    ("mercenary companies that hire out to the great powers on every side", "border"),
+    ("a buffer between great powers, each bribing its lords against the other", "border2"),
+    ("a common temple whose priests arbitrate between its rulers", "any"),
+    ("a league that forms only in war and dissolves when peace returns", "any"),
+    ("its rulers are chosen by a power that favours none of them for long", "any"),
+    ("pirate harbours that every navy hunts and none has cleared", "coast"),
+    ("a moving war: some part of it is always fighting, never the same part twice", "any"),
+    ("its towns pay one another in hostages, not coin", "any"),
+    ("a single great market town that everyone shares and nobody rules", "city"),
+    ("refugees from every neighbouring war, who brought their own laws", "any"),
+    ("a road of shrines that pilgrims walk end to end, protected by custom", "any"),
+    ("an old marriage web: every ruling family is cousin to every other", "any"),
+    ("an outlaw country where the great powers send their exiles", "any"),
+    ("its villages elect a new war-leader each spring and depose them each autumn", "rural"),
+    ("a borderland of forts abandoned by an empire, now held by their garrisons' heirs", "border"),
+    ("a mana-rich ground that no state has held for long", "mana"),
+    ("its peoples keep a calendar of truces, and break it only on fixed days", "any"),
+    ("every valley is its own realm, and their councils meet once a generation", "mountain"),
+]
 
 GOVERNMENTS = {   # name: base weight
     "hereditary monarchy": 10, "elective monarchy": 3, "sacred monarchy": 4, "aristocracy": 4,
@@ -306,7 +338,7 @@ def run(n: int = 2048) -> dict:
         if livable[a_] and livable[b_]:
             nbrs[a_].append((int(b_), k_)); nbrs[b_].append((int(a_), k_))
     # land that is hard to rule: thinly peopled
-    thin = 1 + 3.0 * (1 - up(np.log10(dens + 0.01), -0.3, 1.2))
+    thin = 1 + THIN_K * (1 - up(np.log10(dens + 0.01), THIN_LO, THIN_HI))
 
     # ------------------------------------------------------------------ seats
     city_r = np.zeros(NR)
@@ -335,7 +367,7 @@ def run(n: int = 2048) -> dict:
     # herding confederations
     hsc = np.array([herd[i].mean() for i in ball(500)]) * np.log10(pop + 10)
     for r in np.argsort(-hsc)[:4000]:
-        if len([s_ for s_ in seats if s_["kind"] == "confederation"]) >= 7:
+        if len([s_ for s_ in seats if s_["kind"] == "confederation"]) >= 4:
             break
         if hum_ok[r] and herd[r] > 0 and hsc[r] > 0 and far(r, 1400):
             add(r, "mid", "confederation")
@@ -345,16 +377,16 @@ def run(n: int = 2048) -> dict:
             continue
         core = ((sh[i] >= 0.3) & livable)
         tot = popk[i][core].sum()
-        if tot < 2.5e6:
+        if tot < 6e6:
             continue
-        nh = int(np.clip(round(tot / 18e6), 1, 5))
+        nh = int(np.clip(round(tot / 30e6), 1, 3))
         sc_ = np.where(core, popk[i], 0)
         got = 0
         for r in np.argsort(-sc_):
             if got >= nh or sc_[r] <= 0:
                 break
             if far(r, 500):
-                add(r, "mid" if tot / nh > 6e6 else "small", "hold", people=k)
+                add(r, "mid", "hold", people=k)
                 got += 1
     # special places
     for nm in ("Emptied Land",):
@@ -369,7 +401,7 @@ def run(n: int = 2048) -> dict:
                         add(r, "small", "refuge")
     csc = np.array([claimed[i].mean() for i in ball(250)]) * np.log10(pop + 10)
     for r in np.argsort(-csc)[:3000]:
-        if len([s_ for s_ in seats if s_["kind"] == "domain"]) >= 3 or csc[r] <= 0.15:
+        if len([s_ for s_ in seats if s_["kind"] == "domain"]) >= 2 or csc[r] <= 0.15:
             break
         if livable[r] and far(r, 600):
             add(r, "small", "domain")
@@ -442,51 +474,11 @@ def run(n: int = 2048) -> dict:
                 heapq.heappush(heap, (npr, nr_, u, i))
     log(f"grown: {int((owner >= 0).sum())} of {int(livable.sum())} inhabited regions held")
 
-    # second round: chiefdoms and small states (or holds) in the populated gaps between states
-    gap_sc = np.where((owner < 0) & livable & (dens >= 4), np.log10(pop + 1) * np.exp(rng.normal(0, 0.4, NR)), -1)
-    n0 = len(seats)
-    used2 = []
-    for r in np.argsort(-gap_sc):
-        if gap_sc[r] < 0 or len(seats) - n0 >= 260:
-            break
-        if any(km(r, q) < 300 for q in used2):
-            continue
-        used2.append(int(r))
-        if hfrac[r] < 0.5:
-            q = int(np.argmax(popk[1:, r])) + 1
-            if keys[q] in HOST or keys[q] in VERTICAL:
-                continue
-            seats.append(dict(r=int(r), tier="small", kind="hold", people=keys[q]))
-        else:
-            seats.append(dict(r=int(r), tier="small", kind="state"))
-    NP = len(seats)
-    strength = np.r_[strength, np.full(NP - n0, 0.38)]
-    reach = np.r_[reach, 20.0 * np.exp(rng.normal(0, 0.25, NP - n0))]
-    best = np.full(NR, np.inf)
-    heap = [(0.0, 0.0, int(seats[i]["r"]), i) for i in range(n0, NP)]
-    heapq.heapify(heap)
-    while heap:
-        pr, raw, v, i = heapq.heappop(heap)
-        if owner[v] >= 0:
-            continue
-        owner[v] = i
-        for u, k_ in nbrs[v]:
-            if owner[u] >= 0:
-                continue
-            nr_ = raw + ew[k_] * node_cost(i, u)
-            if nr_ > reach[i]:
-                continue
-            npr = nr_ / strength[i]
-            if npr < best[u]:
-                best[u] = npr
-                heapq.heappush(heap, (npr, nr_, u, i))
-    log(f"gap round: {NP - n0} more seats; {int((owner >= 0).sum())} regions held")
-
     # drop polities too small to count
     pol_pop = np.bincount(owner[owner >= 0], weights=pop[owner >= 0], minlength=NP)
     pol_n = np.bincount(owner[owner >= 0], minlength=NP)
     for i in range(NP):
-        if pol_pop[i] < 40_000 or (pol_n[i] < 2 and seats[i]["tier"] != "small"):
+        if pol_pop[i] < (40_000 if seats[i]["kind"] in ("refuge", "domain") else 1.0e6) or pol_n[i] < 2:
             owner[owner == i] = -1
 
     # ------------------------------------------------------------------ colonies
@@ -496,7 +488,7 @@ def run(n: int = 2048) -> dict:
     n_col = 0
     rng.shuffle(greats)
     for gi in greats:
-        if n_col >= 6:
+        if n_col >= 3:
             break
         home = seats[gi]["r"]
         opts = []
@@ -543,7 +535,7 @@ def run(n: int = 2048) -> dict:
     rng.shuffle(city_states)
     n_league = 0
     for i in city_states:
-        if n_league >= 8 or i in league_of:
+        if n_league >= 0 or i in league_of:      # leagues now live inside the zones
             continue
         mem = [i]
         for j in sorted(adj.get(i, {}), key=lambda j: -adj[i][j]):
@@ -631,6 +623,9 @@ def run(n: int = 2048) -> dict:
         lim = 140 * float(np.exp(rng.normal(0, 0.25)))
         d = dijkstra(G_all, indices=int(r), limit=lim)
         ext = np.isfinite(d) & livable & (hfrac > 0.3)
+        if area[ext].sum() < 1.2e6:          # too small to have been an empire
+            eused.pop()
+            continue
         fell = int(rng.uniform(250, 3800) // 50 * 50)
         dur = int(rng.uniform(150, 900) // 10 * 10)
         cause = rng.choice(["civil war over the succession", "invasion from the steppe", "plague and famine",
@@ -745,6 +740,8 @@ def run(n: int = 2048) -> dict:
             gw = {"communal federation": 2, "citizens' democracy": 1, "council of elders": 1}
         elif structure.startswith("colon"):
             gw = {"governor of the home state": 3, "charter company": 2}
+        if structure not in ("chiefdom", "paramount chiefdom"):
+            gw.pop("chief and council", None); gw.pop("paramount chief", None)
         if structure.startswith("mandala") or structure == "god-king":
             gw["sacred monarchy"] = gw.get("sacred monarchy", 0) + 6
         if any(r_ in mana_well_r for r_ in np.where(mem)[0]):
@@ -763,7 +760,11 @@ def run(n: int = 2048) -> dict:
         if tier != "small" and rng.random() < 0.25:
             extra = rng.choice(["with a magocratic council", "with a council of the dead", "with an oracle's veto",
                                 "with a citizens' assembly", "with a priestly senate", "with a merchants' chamber"])
-            government = f"{government} {extra}"
+            clash = {"with a magocratic council": "magocracy", "with a council of the dead": "rule by the dead",
+                     "with a priestly senate": "theocracy", "with a merchants' chamber": "merchant republic",
+                     "with a citizens' assembly": "citizens' democracy"}
+            if clash.get(str(extra)) != government:
+                government = f"{government} {extra}"
         # central cities
         central = []
         if cap is not None:
@@ -833,9 +834,10 @@ def run(n: int = 2048) -> dict:
         tests["goods"] = gd_best is not None
         specific = [x for x in SPECIAL if x[2] not in ("any",) and tests.get(x[2], False)]
         prio = [x for x in specific if x[2].startswith(("f:", "p:")) or x[2] in ("eclipse", "manawell", "claimed", "goods")]
-        cands_ = [x for x in prio if used_feat.get(x[0], 0) < (1 if x[2].startswith("f:") else 3)]
+        cands_ = [x for x in prio if used_feat.get(x[0], 0) < 1]
         if not cands_:
-            pool = [x for x in SPECIAL if tests.get(x[2], False)]
+            pool = [x for x in SPECIAL if tests.get(x[2], False) and not used_feat.get(x[0])] or \
+                   [x for x in SPECIAL if tests.get(x[2], False)]
             w_ = np.array([1 / (1 + 6 * used_feat.get(x[0], 0)) ** 2 for x in pool])
             cands_ = [pool[int(rng.choice(len(pool), p=w_ / w_.sum()))]]
         fx = cands_[int(rng.integers(len(cands_)))]
@@ -910,6 +912,104 @@ def run(n: int = 2048) -> dict:
         for r in np.where(x["ext"])[0]:
             emp_of[r].append(k)
 
+    # ------------------------------------------------------------------ zones
+    # Populous land outside the states is grouped into patchwork zones: many small states,
+    # city leagues, chiefdoms or clan holds, written up as one entry each. The rest stays
+    # stateless: bands, villages and wilderness, described by its peoples.
+    zfree = (pid < 0) & livable
+    B250 = ball(250)
+    hz = np.array([pop[ii][zfree[ii]].sum() for ii in B250])
+    zsc = np.where(zfree & (dens >= 6), hz * np.exp(rng.normal(0, 0.3, NR)), -1)
+    zseeds = []
+    for r in np.argsort(-zsc):
+        if zsc[r] < 0 or len(zseeds) >= 3 * N_ZONES:
+            break
+        if all(km(r, q) > 900 for q in zseeds):
+            zseeds.append(int(r))
+    zown = np.full(NR, -1)
+    zbest = np.full(NR, np.inf)
+    heap = [(0.0, r, k) for k, r in enumerate(zseeds)]
+    while heap:
+        c0, v, k = heapq.heappop(heap)
+        if zown[v] >= 0:
+            continue
+        zown[v] = k
+        for u, k_ in nbrs[v]:
+            if zown[u] >= 0 or not zfree[u] or dens[u] < 2:
+                continue
+            nc_ = c0 + ew[k_] * thin[u]
+            if nc_ < ZONE_REACH and nc_ < zbest[u]:
+                zbest[u] = nc_
+                heapq.heappush(heap, (nc_, u, k))
+    zpop = np.bincount(zown[zown >= 0], weights=pop[zown >= 0], minlength=len(zseeds))
+    keep = [k for k in np.argsort(-zpop) if zpop[k] >= 3e6][:N_ZONES]
+    zone_of = np.full(NR, -1, np.int32)
+    zones = []
+    zfeat = list(rng.permutation(len(ZONE_FEATURES)))
+    used_zf = set()
+
+    def zone_feature(mem, zc, nbz):
+        ok = {"any": True, "coast": coast[mem].mean() > 0.15, "mountain": up(emax - e, 800, 2500)[mem].mean() > 0.3,
+              "mana": claimed[mem].mean() > 0.1 or any(s_["region"] in mana_well_r for s_ in zc),
+              "border": len(nbz) >= 1, "border2": len({polities[j]["code"] for j in nbz}) >= 2,
+              "rural": len(zc) <= 2, "empire": any(x["ext"][mem].mean() > 0.3 for x in emp),
+              "city": len(zc) >= 1 and zc[0]["pop"] > 100_000}
+        pool = [k2 for k2 in zfeat if ZONE_FEATURES[k2][1] != "any" and ok[ZONE_FEATURES[k2][1]] and k2 not in used_zf]
+        pool += [k2 for k2 in zfeat if ZONE_FEATURES[k2][1] == "any" and k2 not in used_zf]
+        k2 = pool[0] if pool else zfeat[0]
+        used_zf.add(k2)
+        return ZONE_FEATURES[k2][0]
+    home_r = [int(np.argmax(xyz @ sphere.latlon_to_xyz(t_["homeland"]["lat"], t_["homeland"]["lon"]).reshape(3)))
+              for t_ in trads if t_.get("homeland")]
+    for zi, k in enumerate(keep):
+        mem = zown == k
+        zone_of[mem] = zi
+    for zi, k in enumerate(keep):
+        mem = zone_of == zi
+        P = float(pop[mem].sum()); A = float(area[mem].sum())
+        wpop = pop[mem]
+        frac = lambda v: float((v[mem] * wpop).sum() / max(P, 1))
+        zc = sorted([s_ for s_ in setl if mem[s_["region"]]], key=lambda s_: -s_["pop"])
+        pk = popk[:, mem].sum(1)
+        top_pe = [(peo[q]["name"], round(float(pk[q] / max(P, 1)), 3)) for q in np.argsort(-pk)[:4] if pk[q] > 0.02 * P]
+        surf = [q for q in np.argsort(-pk) if q > 0 and keys[q] not in VERTICAL and keys[q] not in HOST]
+        if frac(hfrac) < 0.5 and surf and pk[surf[0]] > 0.3 * P:
+            q = int(surf[0])
+            kind = "scattered holds"; kind_label = f"scattered {peo[q]['name']} holds"
+        else:
+            urban = sum(c_["pop"] for c_ in zc) / max(P, 1)
+            sc_k = {"free cities": frac(coast.astype(float)) * min(len(zc) / 3, 1.0) * 1.6,
+                    "hill lordships": frac(up(emax - e, 600, 2200)) * 1.3,
+                    "herding clans": frac(herd) * 1.6,
+                    "temple lands": frac(claimed) * 3 + 0.4 * any(mem[r_] for r_ in home_r),
+                    "chiefdoms": 1 - min(urban * 25, 1.0),
+                    "petty kingdoms": frac(farm) * 0.7}
+            used_k = [z_["kind"] for z_ in zones]
+            kind = max(sc_k, key=lambda k2: sc_k[k2] / (1 + 0.6 * used_k.count(k2)))
+            kind_label = kind
+        units = int(np.clip(round(P / ZONE_UNIT[kind]), 4, 120))
+        seed = zseeds[k]
+        fams_ = np.bincount(lfam[mem], weights=wpop, minlength=len(lfams))
+        tr_ = rtop[mem]
+        tw = np.bincount(tr_[tr_ >= 0], weights=wpop[tr_ >= 0], minlength=NG) if (tr_ >= 0).any() else np.zeros(NG)
+        nbz = sorted({int(pid[u]) for r_ in np.where(mem)[0] for u, _ in nbrs[r_] if pid[u] >= 0})
+        zones.append(dict(
+            code=zi + 1, kind=kind_label, population=int(P), area_km2=int(A), where=where(seed),
+            small_states=units,
+            main_cities=[dict(lat=c_["lat"], lon=c_["lon"], pop=c_["pop"], tier=c_["tier"], setting=c_["setting"])
+                         for c_ in zc[:4]],
+            seat={"lat": round(float(lat[seed]), 2), "lon": round(float(lon[seed]), 2)},
+            language_families=[lfams[f]["label"] for f in np.argsort(-fams_)[:3] if fams_[f] > 0.1 * P],
+            main_traditions=[trads[t_]["label"] for t_ in np.argsort(-tw)[:3] if tw[t_] > 0.1 * P],
+            peoples=top_pe, feature=zone_feature(mem, zc, nbz),
+            bordering_states=[polities[j]["label"] for j in nbz][:8],
+            claims_empires=[k2 + 1 for k2, x in enumerate(emp) if x["ext"][mem].mean() > 0.3]))
+    for x in zones:
+        x["label"] = f"Zone {x['code']} ({x['kind']}, {x['where']})"
+        x["id"] = (f"zone-{abs(x['seat']['lat']) * 10:03.0f}{'n' if x['seat']['lat'] >= 0 else 's'}-"
+                   f"{abs(x['seat']['lon']) * 10:04.0f}{'e' if x['seat']['lon'] >= 0 else 'w'}")
+    log(f"{len(zones)} zones")
+
     # ------------------------------------------------------------------ vertical realms
     realms = []
     realm_of = np.full(NR, -1, np.int32)
@@ -966,6 +1066,11 @@ def run(n: int = 2048) -> dict:
     stats = {"polities": len(polities), **{f"{k}_polities": v for k, v in tiers_n.items()},
              "held_population_share": round(float(pop[held].sum() / pop.sum()), 3),
              "held_land_share": round(float(area[held].sum() / area[livable].sum()), 3),
+             "zones": len(zones),
+             "zone_population_share": round(float(pop[zone_of >= 0].sum() / pop.sum()), 3),
+             "zone_land_share": round(float(area[zone_of >= 0].sum() / area[livable].sum()), 3),
+             "stateless_population_share": round(float(pop[(~held) & (zone_of < 0)].sum() / pop.sum()), 3),
+             "stateless_land_share": round(float(area[livable & (~held) & (zone_of < 0)].sum() / area[livable].sum()), 3),
              "vassals_and_tributaries": len(overlord), "leagues": n_league, "colonies": n_col,
              "fallen_empires": len(emp_out), "vertical_realms": len(realms),
              "largest": [[x["label"], x["population"], x["area_km2"]] for x in polities[:15]],
@@ -981,6 +1086,8 @@ def run(n: int = 2048) -> dict:
     (OUT / "polities.json").write_text(json.dumps(polities, ensure_ascii=False, indent=1))
     (OUT / "empires.json").write_text(json.dumps(emp_out, ensure_ascii=False, indent=1))
     (OUT / "realms.json").write_text(json.dumps(realms, ensure_ascii=False, indent=1))
+    (OUT / "zones.json").write_text(json.dumps(zones, ensure_ascii=False, indent=1))
+    np.save(OUT / "zone.npy", zone_of)
     overl = {}
     for x in polities:
         for kk in ("vassal_of", "tributary_of", "colony_of"):
@@ -990,10 +1097,13 @@ def run(n: int = 2048) -> dict:
         {"polities": [f"{x['label']}: {x['government']}" + (f"; {overl[x['code']][0]} of Polity {overl[x['code']][1]}"
                                                             if x["code"] in overl else "") for x in polities],
          "realms": [x["label"] for x in realms], "empires": [x["label"] for x in emp_out],
-         "regions": [[int(pid[r]), int(realm_of[r]), emp_of[r]] for r in range(NR)]},
+         "zones": [f"{x['label']}: about {x['small_states']} small polities" for x in zones],
+         "regions": [[int(pid[r]), int(realm_of[r]), emp_of[r], int(zone_of[r])] for r in range(NR)]},
         ensure_ascii=False, separators=(",", ":")))
     (OUT / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1))
     log(json.dumps({k: v for k, v in stats.items() if k not in ("largest", "structures", "governments")}))
+    for x in zones:
+        log(f"  {x['label']}: {x['population'] / 1e6:.1f}M, {x['area_km2'] / 1e6:.2f}M km2, ~{x['small_states']}")
     for row in stats["largest"]:
         log(f"  {row}")
     log(json.dumps(stats["structures"], ensure_ascii=False))

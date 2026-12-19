@@ -1220,15 +1220,31 @@ def export_polities(out, width, ST):
     rgba = np.zeros(reg.shape + (4,), np.uint8)
     rgba[..., :3] = (pc[np.where(lab >= 0, lab, len(po))] * 255).astype(np.uint8)
     rgba[..., 3] = np.where(lab >= 0, 215, 0)
+    # patchwork zones: hatched in a muted colour, with a thin rim
+    zcol = None
+    if (S14 / "zone.npy").exists():
+        zone = np.load(S14 / "zone.npy")
+        nz = int(zone.max()) + 1
+        zcol = 0.55 * _greedy_colors(max(nz, 1), {}, 7) + 0.45 * np.array([0.6, 0.6, 0.6], np.float32)
+        zl = np.r_[zone, -1][ri]
+        on = (zl >= 0) & (lab < 0)
+        yy, xx = np.indices(reg.shape)
+        hatch = ((xx + yy) // 3) % 3 == 0
+        rgba[on, :3] = (zcol[zl[on]] * 255).astype(np.uint8)
+        rgba[on, 3] = np.where(hatch[on], 210, 70)
+        ez = edges_of(zl) & on
+        rgba[ez] = (60, 60, 60, 200)
+        del yy, xx, hatch
     e = edges_of(lab) & (reg >= 0) & ((lab >= 0) | np.roll(lab >= 0, 1, 0) | np.roll(lab >= 0, 1, 1))
     rgba[e] = (15, 15, 15, 235)
     tiles.write_pyramid(rgba, out / "tiles" / "polities", MAX_Z, fmt="png", resample=Image.NEAREST)
-    big = [x for x in po if x["tier"] == "great"]
+    big = po[:20]
     layers.append({"id": "polities", "group": grp, "name": "Polities", "kind": "imagery",
                    "url": "tiles/polities/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
                    "legend": [[x["label"], "#%02x%02x%02x" % tuple((col[code[x["code"]]] * 255).astype(int))] for x in big]
                    + [["vassals, tributaries and colonies: tinted toward their overlord", "#cccccc"],
-                      ["no colour: stateless land", "#444444"]]})
+                      ["hatched: patchwork zones of many small polities", "#999999"],
+                      ["no colour: stateless land (bands, villages, wilderness)", "#444444"]]})
     del rgba
     # fallen empires: newest on top, each with its colour and a dark rim
     ecol = _greedy_colors(len(emp), {}, 11)

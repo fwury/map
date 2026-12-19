@@ -70,8 +70,10 @@ polities). Nothing here is built yet; this records what was decided.
   Land, the farming hearths). Faith follows language loosely: cheaper within the homeland's
   family, much cheaper for trade and sea faiths. Brainstorm: `planning/religions-brainstorm.md`;
   brief: `planning/religions/`.
-- **Polities (Phase 4, Stage 14):** a first map, no pins yet. 681 polities, mostly the size of
-  Earth's pre-modern states, with 15 great powers (largest about 60M). Every polity has a
-  special feature and, where it fits, central cities. 8 fallen empires, which today's states
-  claim. The underground and canopy peoples have their own realms on a separate layer.
-  Brainstorm: `planning/polities-brainstorm.md`; data and brief: `planning/polities/`.
+- **Polities (Phase 4, Stage 14):** second version, no pins yet. About 70 states that each earn
+  an article (great powers of 30–100M people and kingdoms of a few million), 22 patchwork zones
+  of many small polities written up as one entry each, and stateless land (two thirds of
+  inhabited land, about 40 % of people) described by its peoples. Every state has a unique
+  special feature and, where it fits, central cities. 8 fallen empires. The underground and
+  canopy peoples have their own realms on a separate layer. Brainstorm:
+  `planning/polities-brainstorm.md`; data and brief: `planning/polities/`.
