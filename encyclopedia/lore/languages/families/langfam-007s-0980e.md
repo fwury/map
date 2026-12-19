@@ -40,3 +40,253 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (47 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (26 % of its borders), [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] (12 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (12 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (3 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the Alakapkhē languages of the main lineage is known by reconstruction. The branches stay closer than their age suggests, because most of them still live in the canopy where their language was formed and still use its whistled form every day. A whistle keeps the tones and the shape of the consonants, so tone has been unusually stable. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,550 years ago, around 1°S 98°E |
+| Homeland | the canopy-deck jungle, where the treetops have fused into a second ground high above the forest floor; foraging, with gardens on the deck |
+| Typology | agglutinative and suffixing; verb–subject–object; nominative–accusative; prepositions; three register tones |
+| Signatures | canopy-layer directions, required on every verb of motion; a whistled register |
+| Neighbours then | the ancestors of the [[gulikhe]] to the east, and the resettlers of [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] on the ground below and to the southeast |
+
+### Sounds
+
+**Consonants.** Twelve. Two of them are **implosives**: stops made while the voice box drops, which pulls air inward and gives a hollow, gulped *b* and *d*.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | | \**k* | |
+| Implosive | \**ɓ* | \**ɗ* | | | |
+| Nasal | \**m* | \**n* | | | |
+| Fricative | | \**s* | | | \**h* |
+| Flap | | \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+*r* is a single quick tap, as in Spanish *pero*.
+
+**Vowels.** Five: *a e i o u*. There is no length.
+
+**Tone.** Every syllable carries one of **three level tones**:
+
+| Tone | Written | Example |
+|---|---|---|
+| High | acute: *á* | \**sára* red |
+| Mid | unmarked: *a* | \**sara* to rot |
+| Low | grave: *à* | \**sàra* termite nest |
+
+**Syllables.** Strictly open: every syllable is one consonant and one vowel. Roots have two or three syllables. Words never begin with a vowel.
+
+### The whistled register
+
+Any sentence can be whistled instead of spoken. Across the canopy a whistle carries several hundred paces through leaves that would swallow a voice. In the whistle:
+- the three tones become three pitch levels;
+- each consonant becomes a way of moving between them: a stop is a sharp break, an implosive a quick dip, *m n r w y* a smooth slide, and *s* and *h* a breathy onset;
+- vowels tilt the pitch within its level, *i* and *e* a little higher, *o* and *u* a little lower.
+
+Because tone carries so much, a whistled sentence is easy to follow for anyone who knows the topic. Whistled forms of tonal Earth languages work the same way, as in the whistled courting talk of the Hmong.
+
+### Nouns
+
+Nouns have **no case**. Their role in the clause comes from word order, and other relations from prepositions: \**ní* (at, in), \**só* (from), \**wà* (to) and \**pì* (with).
+
+Nouns take the same number endings as the pronouns: \**-ra* for two and \**-ma* for more. \**Tèku* is "brother", \**tèku-ra* "two brothers", \**tèku-ma* "brothers".
+
+The possessor follows the noun: \**yìmo hoɓí* "grandmother's house".
+
+### The canopy layers
+
+The Alakapkhē divide the forest into four layers, and their language makes speakers name one with **every verb of motion**. A verb such as "go", "climb" or "leap" cannot stand without a layer suffix. The tone of the suffix rises with the layer:
+
+| Layer | Suffix | Tones | What it is |
+|---|---|---|---|
+| The forest floor | \**-ɗòmù* | low, low | the ground; the land of the dead |
+| The understory | \**-yà* | low | the dim middle: trunks, lianas, shade |
+| The canopy | \**-we* | mid | the woven deck; home, gardens, villages |
+| Above the canopy | \**-sí* | high | the emerging crowns, sun and sky |
+
+The suffix names the layer where the motion **ends**. If the path crosses layers, the layer it starts in may come first, followed by \**-so* (from):
+- \**ɓéru-we* "climb (within the canopy)";
+- \**ɓéru-yà-so-we* "climb from the understory up to the canopy".
+
+**The floor and death.** Most Alakapkhē never set foot on the forest floor, which they hold to be the underworld of the dead. "Go to the floor" (\**wìra-ɗòmù*) is the ordinary way to say "die". So the floor suffix is never used of a living relative, even one who really does climb down. For that, speakers use the understory suffix and the adverb \**ɗìri* (further).
+
+Equatorial languages of other families also mark vertical direction, on slopes as well as in the canopy. Scholars believe the habit spread from the Alakapkhē.
+
+### Verbs
+
+The verb comes first and takes suffixes:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Source layer | a layer suffix plus \**-so* (motion verbs, optional) |
+| Goal layer | \**-ɗòmù*, \**-yà*, \**-we*, \**-sí* (motion verbs, required) |
+| Aspect | none (ongoing), \**-tá* (completed), \**-nè* (future) |
+| Subject | \**-ɗí* (I), \**-kò* (you), none (he, she, it), and the dual and plural forms in the table below |
+
+Negation is the particle \**ɓa* before the verb.
+
+### Pronouns
+
+The pronouns distinguish **one, two and more than two**. The verb's subject suffixes are the same forms.
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st | \**ɗí* | \**ɗíra* | \**ɗíma* |
+| 2nd | \**kò* | \**kòra* | \**kòma* |
+| 3rd | \**yè* | \**yèra* | \**yèma* |
+
+The dual is common in everyday talk, because Alakapkhē travel the canopy in pairs, one climber always holding a line for the other.
+
+### Numbers
+
+The family counts in **fives**, on one hand. The word for five is "hand".
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**tòmi* | 2 \**ráɓo* | 3 \**sùme* | 4 \**kawí* | 5 \**ɓàki* |
+
+Higher numbers are counted in hands, with \**nò* (and) before what is left over: \**ɓàki nò ráɓo* (7), \**ráɓo ɓàki* (10), \**ráɓo ɓàki nò sùme* (13). Twenty-five, a hand of hands, has its own word, \**nèwo*.
+
+### Word order
+
+Verb, subject, object. Prepositions come before their nouns; possessors and adjectives follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ɓéru-yà-so-we-tá-ɗí.* | climb-UNDERSTORY-FROM-CANOPY-PFV-1SG | I climbed from the understory up to the deck. |
+| \**Wìra-we-tá tèku wà yìmo.* | go-CANOPY-PFV brother to house | Brother went (across the deck) to the house. |
+| \**Wìra-ɗòmù-tá hoɓí.* | go-FLOOR-PFV grandparent | Grandmother has gone to the floor: she has died. |
+| \**Yáwa-yà-nè-ɗíra.* | swing-UNDERSTORY-FUT-1DU | We two will swing down into the understory. |
+| \**Ɗáme-tá-yèma kàra.* | eat-PFV-3PL fruit | They ate the fruit. |
+| \**Ɓa nísa-tá-kò mòro.* | NEG see-PFV-2SG ghost | You did not see a ghost. |
+
+### Speech and use
+
+**Whistle names.** Every Alakapkhē has a whistle name, a short tune given in childhood. A call across the canopy opens with the hearer's whistle name, then the caller's, then the message. To open with one's own name is to shout about oneself, and is rude.
+
+**Answering.** A call must be answered at once, if only with the hearer's own name whistled back. An unanswered call is repeated twice. After the third, silence means someone has fallen, and everyone within hearing goes to look.
+
+**Never whistle down.** Whistling toward the floor is forbidden, and whistling anyone's name downward most of all, because the dead may answer. At night nobody whistles: night whistles are the dead calling up from below.
+
+**Speaking from above.** To speak aloud to someone standing lower is to speak as the sky speaks to the forest. A younger person who meets an elder on a lower branch climbs down to their level before speaking. Whistling counts as having no level, so it is the polite way to talk between layers.
+
+**Voice and whistle.** Spoken voice is for the same branch and the same fire. The whistle is for distance, for work and for courting. Whistled courting songs, in which a whole conversation runs in tunes, are a large part of the oral tradition.
+
+### Vocabulary
+
+The vocabulary is that of foragers and gardeners living high in the trees. It is rich in words for branches, lianas, fruit, resin and light. It has words for mud and the dead, both of the floor below, but none for the sea, for snow, or for fields and herds.
+
+**Kinship.** The kinship system is of the *Hawaiian* type: relatives are sorted only by generation and sex. Every man of one's parents' generation is called by the word for father, every woman by the word for mother, and every cousin by the word for brother or sister.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ɗeyú* | person, an Alakapkhē | |
+| \**ɗeyú ɗòmù* | ground peoples | "people of the floor": half among the dead |
+| \**pàɓo* | father; any man of the parents' generation | |
+| \**nìwa* | mother; any woman of the parents' generation | |
+| \**hoɓí* | grandparent; anyone of that generation | |
+| \**tèku* | brother; male cousin | |
+| \**síra* | sister; female cousin | |
+| \**mìyo* | child; niece, nephew | |
+| \**ɓúyo* | grandchild | |
+| \**ràni* | spouse | |
+| \**mòro* | ghost | |
+| \**ɓòtu* | head | |
+| \**níri* | eye | |
+| \**yàso* | ear | |
+| \**wòɗe* | mouth | |
+| \**ɓàki* | hand; five | |
+| \**sùpo* | foot | |
+| \**hàpi* | big toe; grip | |
+| \**ɗìra* | bone | the bones go brittle away from the deep forest |
+| \**réme* | blood | |
+| \**túnu* | heart | |
+| \**sóhi* | breath | |
+| \**ɗòmù* | the forest floor; the land of the dead | |
+| \**yàru* | the understory | |
+| \**wemo* | the canopy deck; home | |
+| \**síki* | the sky above the canopy; a crown that rises above it | |
+| \**tòro* | tree trunk | |
+| \**rápe* | branch | |
+| \**mùsu* | liana | |
+| \**ɗìmi* | aerial root | |
+| \**yépe* | leaf | |
+| \**mésé* | flower | |
+| \**kàra* | fruit | |
+| \**ɓóko* | nut | |
+| \**ɗúrami* | resin | |
+| \**nàpa* | sap | |
+| \**wàmu* | garden on the deck | |
+| \**pèrí* | bird | |
+| \**sìɓí* | feather | |
+| \**yàwora* | snake | |
+| \**kèni* | ant | |
+| \**sàra* | termite nest | |
+| \**ɓùɓu* | bee; honey | |
+| \**rèko* | climbing animal, tree-dweller | |
+| \**pèpè* | mud | |
+| \**hára* | sun | |
+| \**nómo* | the great moon; a month | |
+| \**kìsí* | the small moon | "the quick one" |
+| \**síre* | star | |
+| \**ɗùro* | rain | |
+| \**pùre* | mist | |
+| \**mòse* | cloud | |
+| \**wáye* | wind | |
+| \**ràsá* | day; daylight | |
+| \**ɗùpo* | night | |
+| \**héwa* | fire | loan, see below |
+| \**yìmo* | house | woven into the branches |
+| \**ràwa* | net; woven work | also "weave" |
+| \**sòra* | basket | |
+| \**tòki* | blade | |
+| \**wìra* | go | |
+| \**téma* | come | |
+| \**ɓéru* | climb | |
+| \**pàsi* | leap | |
+| \**yáwa* | swing | |
+| \**ɗòko* | fall | |
+| \**ràmi* | walk along a branch | |
+| \**nísa* | see | |
+| \**yàte* | hear | |
+| \**késo* | know | |
+| \**wòra* | say | |
+| \**hìwí* | whistle | |
+| \**tàmo* | give | |
+| \**ɓéyo* | take | |
+| \**ɗáme* | eat | |
+| \**sùɓu* | drink | |
+| \**ɗùsu* | sleep | |
+| \**háyo* | live | |
+| \**tàki* | make | |
+| \**ɓìri* | shape living wood | the craft of root bridges |
+| \**sémo* | gather | |
+| \**yòpa* | plant | |
+| \**sara* | rot | |
+
+**Colours and light.** Five basic colours: \**péra* (white, pale), \**ɗùmo* (black, dark), \**sára* (red), \**kíyo* (yellow) and \**nàwi* (green and blue). Beside them stands a set of words for **qualities of light**, used of places and times as much as of things:
+- \**pìripíri*, dappled, flecked with sun: the light of the deck, and a word for home and safety;
+- \**yòyo*, shaded, the green gloom of the understory;
+- \**ɗòɗò*, the grey dimness of the floor;
+- \**sísí*, glare, the light above the canopy;
+- \**némé*, the wet shine on leaves after rain;
+- \**hárára*, gold light slanting through leaves at evening.
+
+**Loans.**
+- **From the ancestors of the Gulikhē:** \**héwa* (fire, for firing pots) and \**kùme* (clay pot), with the pots themselves. The Alakapkhē had no hot consonants and heard the Gulikhē *ḥ* as *h*.
+- **From the resettlers of Family 25:** \**ɗàpa*, a safe patch of floor where ground peoples farm, from their word for safe ground. It is the only word for a place on the floor that is not about death.
+
+### In the daughters
+
+- **Branch 21.2** (about 7.3 million speakers, around the homeland at 1°S 98°E, almost all in canopy-deck jungle) is the most conservative. It keeps all three tones, the four layers and the whistled register in daily use.
+- **Branch 21.1** (about 9.2 million, around 2°S 92°E) lives half by farming in dry forest. Many of its speakers now work the ground, so the floor suffix has lost its link to death; a new euphemism for dying, "go below the floor", took its place.
+- **Branch 21.3** (about 6 million, in rainforest around 5°N 93°E) has no fused deck. It merged the canopy and above-canopy suffixes, leaving three layers.
+- **Branch 21.4** (about 2 million, in hill forest around 7°N 97°E, 780 m up) farms almost entirely. It reinterpreted the layers as positions on a slope, from valley floor to ridge, and merged mid and low tone.
+- **Branch 21.7** (about 180,000, around 8°S 95°E, over 1,000 m up) has lost the whistled register but keeps whistle names.

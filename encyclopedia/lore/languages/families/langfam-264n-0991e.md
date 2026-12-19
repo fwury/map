@@ -51,3 +51,285 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 49 (Hapkap) (3 million).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known by reconstruction. The family is old, and its twelve branches now run from the taiga to the tropical savanna, so they differ a great deal. Scholars rebuild the proto-language mainly from the branches around the homeland, which kept the three voice qualities of the vowels best. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 7,450 years ago, around 26°N 99°E |
+| Homeland | upland broadleaf forest above the great river valley, with cold winters; farming of millet and beans on hill fields, with irrigated river lowlands nearby |
+| Typology | agglutinative and prefixing; verb–subject–object; nominative–accusative; prepositions; vowels in three voice qualities |
+| Signatures | honorifics by relative lifespan; counting in fives, sevens and elevens; breathy voice for hearsay |
+| Neighbours then | the [[hapkap]] of the river channels; the [[wimkhe]] of the river courts and the humans who served them; and, to the south, the ancestors of the [[gulikhe]] |
+
+### Sounds
+
+**Consonants.** Twenty-eight. Stops come in three series: plain, aspirated (with a puff of breath, written with *h*) and voiced.
+
+| | Labial | Alveolar | Postalveolar | Palatal | Velar | Labio-velar | Uvular |
+|---|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**c* | | \**k* | \**kw* | \**q* |
+| Aspirated stop | \**ph* | \**th* | \**ch* | | \**kh* | \**khw* | \**qh* |
+| Voiced stop | \**b* | \**d* | \**j* | | \**g* | \**gw* | |
+| Fricative | \**f* | \**s* | | | \**x* | | |
+| Nasal | \**m* | \**n* | | \**ñ* | \**ŋ* | | |
+| Liquid | | \**l*, \**r* | | | | | |
+| Glide | \**w* | | | \**y* | | | |
+
+*c* and *j* are /tʃ/ and /dʒ/, and *ch* is an aspirated /tʃ/. *ñ* is the *ny* of Spanish *año*, *ŋ* the *ng* of *sing*, *x* the *ch* of Scottish *loch*, and *q* a *k* made further back, at the uvula. There is no plain *h*.
+
+**Vowels.** Five qualities, *a e i o u*, each in three **voice qualities**. That makes fifteen vowels.
+
+| Voice | Spelling | Sound |
+|---|---|---|
+| Modal (plain) | *a* | ordinary voice |
+| Breathy | *ah* | a murmured, sighing voice, with breath escaping |
+| Creaky | *a'* | a tight, crackling voice, low in the throat |
+
+Because there is no plain *h*, an *h* after a stop marks aspiration and an *h* after a vowel marks breathy voice. The three voices distinguish words:
+- \**bor*, stone;
+- \**bohr*, mist;
+- \**bo'r*, bone.
+
+Gujarati and some languages of the Mekong use breathy voice in a similar way. Three-way contrasts like this one are known on Earth, but they are rare.
+
+**Syllables and stress.** Every syllable begins with a consonant. Syllables are CV or CVC, and only *m n ŋ l r s* may end a syllable. There are no clusters. Stress falls on the root, which comes last in the verb.
+
+### Nouns
+
+Nouns have **no case**. Their roles in the clause come from word order and the verb's prefixes, and other relations from prepositions: \**bi* (in, at), \**xor* (from), \**lam* (to) and \**de* (with).
+
+Plural is optional, shown by the prefix \**si-*: \**bahn* (person), \**si-bahn* (people).
+
+The possessor follows the possessed noun with nothing between them: \**ta'n qhur* "the lord's house", \**bahn ŋel* "people of light", the family's name for the Wimkhē.
+
+### Verbs
+
+The verb comes first in the clause and carries a chain of prefixes before the root:
+
+| Slot | Forms |
+|---|---|
+| 1. Negation | \**xi-* |
+| 2. Addressee | \**se-* (to one who will outlive me), none (to a peer), \**ŋa-* (to one who will die before me), \**ru'-* (to the dead) |
+| 3. Subject | \**ka-* (I), \**te-* (you), \**wo-* (he, she, it), \**ñi-* (we), \**tu-* (you all), \**ra-* (they) |
+| 4. Object | \**pi-* (me), \**ce-* (you), none (him, her, it), \**mo-* (us), \**cu-* (you all), \**ŋe-* (them) |
+| 5. Direction | \**xa-* (uphill), \**mu-* (downhill); on verbs of motion |
+| 6. Aspect | none (ongoing), \**su-* (completed), \**ba-* (future), \**le-* (habitual) |
+| Root | |
+
+So \**se-ka-ce-ba-ŋol* is "I will serve you", said to someone who will outlive the speaker.
+
+**The addressee slot.** Slot 2 marks the person being spoken to, even when they play no part in the sentence. "The lord has come" changes its form depending on who hears it. Earth has a few languages that do this, such as Basque, where it marks familiar address. Here the slot marks lifespan (see *Speaking by lifespan*).
+
+**Hearsay by breathy voice.** A speaker who did not see what they report, but heard it from others, says the subject prefix with breathy voice:
+- \**wo-su-gwel* "he ate";
+- \**woh-su-gwel* "he ate, they say".
+
+A marker like this is an *evidential*: grammar that shows how the speaker knows something. Breathy voice is half a whisper, the voice of passing on what others said. In the first person the hearsay form is used of things done unawares, in sleep or fever: \**kah-su-thum* "I said it, they tell me".
+
+**Direction.** Verbs of motion take a prefix for uphill or downhill. The homeland was a country of steep hill fields above a river, and "up" and "down" were the main directions. The prefixes match the vertical directions found across the equatorial language area.
+
+### Speaking by lifespan
+
+The family's best-known feature is a set of four **speech levels by relative lifespan**. The speaker chooses the level by asking: *will this person outlive me?*
+
+| Level | Addressee prefix | "You" | Used to |
+|---|---|---|---|
+| The rememberers | \**se-* | \**seŋ* | someone who will outlive the speaker: the long-lived, the gods, children |
+| Peers | none | \**tel* | someone with about as long left to live |
+| The leavers | \**ŋa-* | \**ŋan* | someone who will die first: the old, the dying |
+| The dead | \**ru'-* | \**ru'm* | the dead, at graves and offerings |
+
+The levels began in the courts of the great river: early, short-lived chiefly courts of the kind that rose and fell many times before the first lasting states, some 6,000 years ago. There human servants waited on the Wimkhē, who live long when watched and admired, and treated with envoys of other long-lived peoples. A servant spoke to a Wimkhē as to a "rememberer": one who would still be alive, and might still remember the servant, after the servant was dead. Respect went to whoever would carry one's memory.
+
+Among humans the same logic turns the usual order upside down:
+- a grandmother speaks to her grandchild in the rememberer level, because the child will outlive her;
+- the grandchild answers in the leaver level, which is tender rather than low;
+- adults of an age speak as peers.
+
+The dead level is spoken in creaky voice, the voice of age and of the grave. Gods outlive everyone and are always addressed as rememberers.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**kam* | \**ñis* |
+| 2nd | four levels: \**seŋ*, \**tel*, \**ŋan*, \**ru'm* | the same with \**si-*: \**si-tel* |
+| 3rd | \**won* | \**ran* |
+
+### Numbers
+
+The family counts in **fives, then sevens, then elevens**. This matches the calendar:
+- five days make a week;
+- seven weeks make a month of 35 days;
+- eleven months make the year of 385 days.
+
+The digits are \**tun* (1), \**gwe* (2), \**sor* (3) and \**phaŋ* (4). Five is \**bel*, which is also "week". Six to nine are built on it: \**beltun* (6), \**belgwe* (7), \**belsor* (8), \**belphaŋ* (9). Ten is \**ños*.
+
+Above that, numbers are counted like days. Weeks (5) are counted up to six, months (35) up to ten, and years (385) without limit. Each count follows its unit:
+
+| Number | Proto-form | Literally |
+|---|---|---|
+| 23 | \**bel phaŋ, sor* | four weeks, three |
+| 35 | \**ñu'r* | a month |
+| 100 | \**ñu'r gwe, bel beltun* | two months, six weeks |
+| 385 | \**khwam* | a year |
+| 1,000 | \**khwam gwe, ñu'r beltun, bel phaŋ* | two years, six months, four weeks |
+
+Earth's closest match is the way the Maya counted days, by twenties and then eighteens. It is likely that the reckoning grew up in the river courts, which counted tribute and festivals by days. Scholars have proposed that the academy's calendar of 5-day weeks, 7-week months and 11-month years comes from this family's court reckoning.
+
+### Word order
+
+Verb, subject, object. Prepositions come before their nouns; possessors and adjectives follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Wo-su-gwel nuŋ phiŋ.* | 3SG.SUBJ-PFV-eat man millet | The man ate the millet. |
+| \**Woh-su-gwel nuŋ phiŋ.* | 3SG.SUBJ.HEARSAY-PFV-eat man millet | The man ate the millet, they say. |
+| \**Se-wo-su-thin qhur.* | ADDR.OUTLIVE-3SG.SUBJ-PFV-come lord | The lord has come (said to someone who will outlive the speaker). |
+| \**Ŋa-te-su-thin.* | ADDR.LEAVE-2SG.SUBJ-PFV-come | You have come (said to someone who will die first, such as a grandparent). |
+| \**Ru'-ka-ce-le-khwi'n.* | ADDR.DEAD-1SG.SUBJ-2SG.OBJ-HAB-remember | I remember you always (said to the dead). |
+| \**Xi-ra-xa-su-kwal si-bahn lam tam.* | NEG-3PL.SUBJ-UPHILL-PFV-go PL-person to hill.field | The people did not go up to the hill fields. |
+
+In the third example the lord is the subject, but the honour goes to the hearer.
+
+### Speech and use
+
+**The river courts.** The levels were sharpest in the courts. A Wimkhē weakens when no one attends to them, so a servant's speech to them had to show attention as well as respect. Every sentence began with \**Se-ka-ce-ce'm* "I watch you" before its business. The Wimkhē answered their servants in the leaver level, tenderly: everyone at court knew which side would grieve for the other. Court etiquette called the two "the long voice" and "the short voice".
+
+**Choosing the level.** Among humans the level follows the expected span of life, not rank:
+- a lord in his fifties speaks to his young heir as a rememberer;
+- a man who learns that a friend is mortally ill moves to the leaver level, and the change is often how the sick learn how ill they are;
+- using the dead level to a living person is a curse: "you are dead to me".
+
+**Hearsay etiquette.** News is passed on in breathy voice. A plain-voiced report claims that the speaker saw the thing. In the river courts a witness who spoke of what they had not seen in plain voice was punished as a liar. People who spread rumours are called "breathers".
+
+**Kin address.** Kin call each other by kin term rather than by name. The kinship system is unusually precise (see *Vocabulary*), so the term says exactly how the two are related.
+
+**Speaking to the Hapkap.** The Hapkap cannot speak human languages. Farmers who keep a bargain with them go to the water's edge, leave an offering, and speak a fixed formula mixed with imitations of Hapkap croaks. The bargain itself is \**bo'q*, a croak-word (see *Loans*).
+
+### Vocabulary
+
+The vocabulary is that of hill farmers in a temperate upland with cold winters: millet and beans, hill fields and terraces, oak and chestnut, pigs, goats and oxen, and words for snow and frost. Words for irrigation are loans.
+
+**Kinship.** The kinship system is of the type anthropologists call *Sudanese*: almost every relative has their own term. Each uncle and aunt is named by his or her link to the speaker, and so is each kind of cousin.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**bahn* | person | |
+| \**nuŋ* | man | |
+| \**ña'l* | woman | |
+| \**pi'n* | child | |
+| \**bo'm* | father | |
+| \**ñe'n* | mother | |
+| \**khal* | father's brother | |
+| \**pir* | father's sister | |
+| \**dum* | mother's brother | |
+| \**wel* | mother's sister | |
+| \**gam* | elder brother | |
+| \**ŋos* | elder sister | |
+| \**cil* | younger sibling | |
+| \**xun* | father's brother's child | |
+| \**pe'r* | father's sister's child | |
+| \**dus* | mother's brother's child | |
+| \**yom* | mother's sister's child | |
+| \**taŋ* | son | |
+| \**mel* | daughter | |
+| \**qho'n* | grandparent | |
+| \**qhur* | lord | |
+| \**bahn ŋel* | Wimkhē | "people of light" |
+| \**thu'r* | head | |
+| \**ñil* | eye | |
+| \**khwen* | ear | |
+| \**gaŋ* | mouth | |
+| \**phal* | hand | |
+| \**keŋ* | foot | |
+| \**bo'r* | bone | |
+| \**ce'n* | blood | |
+| \**lohm* | heart | |
+| \**sahn* | breath | |
+| \**jel* | water | |
+| \**gwaŋ* | river | |
+| \**phu'n* | rain | |
+| \**qahs* | snow | |
+| \**kher* | frost | |
+| \**khi'l* | ice | |
+| \**bohr* | mist | |
+| \**bor* | stone | |
+| \**thos* | mountain | |
+| \**mur* | earth, soil | |
+| \**tam* | hill field, terrace | |
+| \**ŋur* | forest | |
+| \**yaŋ* | tree | |
+| \**khun* | oak; acorn | |
+| \**goŋ* | chestnut | |
+| \**phe'n* | grass | |
+| \**sa'm* | sun | |
+| \**ñu'r* | the great moon; a month; 35 | |
+| \**ñu'r cil* | the small moon | "younger moon" |
+| \**phis* | star | |
+| \**gel* | sky | |
+| \**muhs* | cloud | |
+| \**fu'r* | wind | |
+| \**khos* | fire | |
+| \**tahm* | ash | |
+| \**ŋel* | light; the glow of the Wimkhē | |
+| \**khi'm* | day | |
+| \**jom* | night | |
+| \**bel* | week; five | |
+| \**khwam* | year; 385 | |
+| \**phiŋ* | millet | |
+| \**ka's* | barley | |
+| \**ñum* | bean | |
+| \**qhel* | granary | |
+| \**qa'r* | sickle | |
+| \**gwis* | pig | |
+| \**me'r* | goat | |
+| \**thol* | ox | |
+| \**khwi* | dog | |
+| \**ta'n* | house | |
+| \**ta'm* | debt | |
+| \**phor* | judge | |
+| \**ye* | be | |
+| \**phi'r* | see | |
+| \**gom* | hear | |
+| \**ñel* | know | |
+| \**thum* | say | |
+| \**mos* | give | |
+| \**jur* | take | |
+| \**kwal* | go | |
+| \**thin* | come | |
+| \**gwel* | eat | |
+| \**lur* | drink | |
+| \**yohs* | sleep | |
+| \**khoŋ* | die | |
+| \**ras* | live | |
+| \**bin* | make | |
+| \**bam* | carry | |
+| \**tur* | sow | |
+| \**qa'l* | reap | |
+| \**cer* | hoe, dig | |
+| \**ŋol* | serve | |
+| \**ce'm* | watch, attend to | |
+| \**khwi'n* | remember | |
+| \**li'm* | sing | |
+
+**Colours.** Eight basic terms: \**phes* (white), \**gu'm* (black), \**kis* (red), \**sahl* (yellow), \**ŋin* (green), \**thel* (blue), \**mu'n* (brown) and \**wa'r* (purple). Purple was the dye of the river courts. The glow of a Wimkhē is not a colour but \**ŋel*, light.
+
+**Loans from the Hapkap.** A small relic people of Hapkap still lives inside the family's range. Hapkap communicate with croaks and clicks, and the family's irrigation words are human imitations of them. They break the family's own rules, being the only words that end in a stop:
+- \**qhoq*, irrigation channel;
+- \**gwokgwok*, sluice, weir;
+- \**bo'q*, an offering at the water's edge, and the bargain it seals.
+
+### In the daughters
+
+- **Branch 10.1** (about 28 million speakers, around 26°N 101°E) keeps the four levels, the three voice qualities and the hearsay prefix.
+- **Branch 10.2** (about 15 million, around 30°N 86°E) lies nearest the old court cities. Its creaky vowels became a low tone and its breathy vowels a falling tone, as happened in Vietnamese. Its hearsay prefix is now a falling tone on the subject.
+- **Branch 10.3** (about 11 million, in tropical dry forest around 18°N 103°E) borders the Gulikhē. It turned breathy vowels into long ones, so hearsay is marked by vowel length, and it took the slow tempo of the equatorial area.
+- **Branch 10.4** (about 11 million, around 36°N 98°E) irrigates a fifth of its fields and has the largest stock of Hapkap croak-words.
+- **Branch 10.6** (about 5 million, in taiga around 33°N 105°E, 1,800 m up) has a rich vocabulary of snow. It merged the dead level with the rememberer level, on the grounds that the dead also outlive the living.
+- **Branch 10.12** (about 150 speakers, around 35°N 112°E) is the smallest. It keeps only two levels, rememberers and everyone else.

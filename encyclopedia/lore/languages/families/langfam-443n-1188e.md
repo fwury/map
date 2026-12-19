@@ -47,3 +47,282 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (40 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (33 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (9 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (4 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (2 % of its borders), Family 99 (island highland relics) (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the main Nahkhē languages is known by reconstruction. Nahkhē live a little longer than humans, and their branches hug the same kind of coast everywhere, so the family has stayed fairly close for its age. The homeland branch holds almost all its speakers. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,650 years ago, around 44°N 119°E |
+| Homeland | a warm, forested coast with strong tides; fishing, diving and shellfish gathering, with gardens on the shore and in the shallows |
+| Typology | agglutinative and prefixing; verb–subject–object; nominative–accusative; prepositions; open syllables |
+| Signatures | tidal aspect; an underwater register of hums and clicks; directions by swell and tide |
+| Neighbours then | the inland farmers of [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] |
+
+### Sounds
+
+**Consonants.** Fourteen ordinary consonants and three **clicks**.
+
+| | Labial | Alveolar | Lateral | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | | \**k* | \**ʼ* |
+| Affricate | | \**ts* | | | | |
+| Fricative | | \**s* | \**hl* | | | \**h* |
+| Nasal | \**m* | \**n* | | | \**ng* | |
+| Approximant | \**w* | | \**l* | \**y* | | |
+| Click | | \**ǀ*, \**ǃ* | \**ǁ* | | | |
+
+*ʼ* is a glottal stop, *ng* the sound in *sing*, and *hl* a voiceless *l* with breath hissing past the sides of the tongue, like Welsh *ll*.
+
+The clicks are made with air trapped in the mouth, not breath from the lungs. The tongue seals the mouth front and back, pulls down to make a pocket of low pressure, and lets go:
+- *ǀ* is a dental click, the "tsk" of disapproval;
+- *ǃ* is a sharp pop made with the tongue tip on the ridge behind the teeth;
+- *ǁ* is a lateral click, the sound of urging a horse.
+
+**Where the clicks came from.** On Earth, clicks are ordinary speech sounds only in southern and eastern Africa. The one exception is Damin, a ceremonial register of the Lardil of Australia, taught at initiation. The Nahkhē clicks have a similar history.
+
+They began in the underwater register (see below). A diver holding their breath cannot speak normally without losing air, but can click: a click uses only the air already in the mouth, and carries sharply through water. Over many generations divers coined click words for what they met below: fish, reefs, pearls, sharks, the deep. These words came up with the divers and entered everyday speech. Zulu and Xhosa took clicks from neighbouring languages; the Nahkhē took them from a register of their own language.
+
+In the proto-language about one root in ten has a click, nearly all of them words of the sea: \**ǀiku* (fish), \**ǁoko* (reef), \**ǃele* (pearl), \**ǃaka* (shark).
+
+**Vowels.** Five: *a e i o u*.
+
+**Syllables.** Strictly open: every syllable is one consonant and one vowel. A word never begins with a vowel; where one seems to, there is a glottal stop. Roots have two or three syllables. Stress is even.
+
+### The underwater register
+
+Under water the Nahkhē speak the same language, with the same grammar, by humming and clicking. The nostrils are closed and the lips sealed. Air is pushed gently back and forth between the lungs and the closed mouth, never let out, and makes a whistling hum. Each sound has a fixed equivalent:
+
+| Spoken | Under water |
+|---|---|
+| vowels | five pitches of the hum: *i* highest, then *e*, *a*, *o*, *u* lowest |
+| *t ts s* | dental click *ǀ* |
+| *k ʼ ng* | sharp click *ǃ* |
+| *l hl* | lateral click *ǁ* |
+| *p m w* | the hum stopped and restarted behind closed lips |
+| *n y h* | a slide in the pitch of the hum |
+| *ǀ ǃ ǁ* | the same click, doubled |
+
+Many words sound alike under water, so divers rely on context, and on a few dozen words used only there: warnings, "rise now", "shark", "come down to me".
+
+### Nouns
+
+Nouns have **no case and no plural**. Number lies with the verb and the pronouns. Other relations are shown by prepositions: \**ʼi* (at, in), \**nu* (from), \**su* (to) and \**hoʼi* (with).
+
+The possessor follows the possessed noun: \**tsuwaǃa hlako* "the man's boat".
+
+### Verbs
+
+The verb comes first and carries a chain of prefixes:
+
+| Slot | Forms |
+|---|---|
+| 1. Negation | \**se-* |
+| 2. Tide (aspect) | \**wa-* on the rising (begun), \**ne-* on the falling (ending), \**tsu-* at slack (a state); none for a bare event |
+| 3. Strength | \**ǃo-* at spring tide (fully, with force), \**pi-* at neap tide (a little, faintly) |
+| 4. Subject | see *Pronouns*; none for "he, she, it" |
+| 5. Direction | \**ǁu-* swellward, \**li-* shoreward, \**po-* floodward, \**hle-* ebbward, \**mu-* down, \**ha-* up |
+| Root | |
+
+**Tidal aspect.** Aspect is how an action unfolds in time. The Nahkhē describe it by the tide:
+- "on the rising" (\**wa-*) is an action beginning;
+- "on the falling" (\**ne-*) is an action coming to an end;
+- "at slack" (\**tsu-*) is a state that holds.
+
+The prefixes come from the verbs \**wahu* (rise), \**nehe* (ebb, fall) and \**tsumi* (lie slack). The small moon raises strong tides and brings spring tides about every six days, so the Nahkhē lived by a tide that was always noticeably on the move.
+
+**Strength.** Slot 3 carries the tide's other measure. The spring tide, the big water, means "fully, with force"; the neap tide, the small water, means "a little, faintly":
+- \**wa-ǃo-tsiyo* "it is starting to pour";
+- \**wa-pi-tsiyo* "it is starting to drizzle".
+
+The prefixes come from \**ǃoǃo* (spring tide) and \**pipi* (neap tide).
+
+**Direction.** Directions are absolute, taken from the sea, not from left and right:
+- **swellward** (\**ǁu-*), out toward where the swell comes from;
+- **shoreward** (\**li-*), the way the swell runs;
+- **floodward** (\**po-*) and **ebbward** (\**hle-*), the two ways the tidal current runs along the coast;
+- **down** (\**mu-*), toward the deep, and **up** (\**ha-*), toward the air.
+
+On land too, a Nahkhē says that a cup is "floodward" of the bowl.
+
+### Pronouns
+
+The pronouns distinguish **one, two, three and more**. The forms for three, a *trial*, are as common as the dual. Nahkhē dived in threes: two went down and one kept the boat and counted.
+
+| | Singular | Dual | Trial | Plural |
+|---|---|---|---|---|
+| 1st | \**ke* | \**kehli* | \**kesa* | \**kemo* |
+| 2nd | \**wu* | \**wuhli* | \**wusa* | \**wumo* |
+| 3rd | \**ya* | \**yahli* | \**yasa* | \**yamo* |
+
+The subject prefixes have the same forms, except that "he, she, it" has none.
+
+### Numbers
+
+The family counts in **tens**. Ten is \**ǁame*, "the webs", the webbing of both hands spread.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**weka* | 2 \**lowa* | 3 \**tsihi* | 4 \**nale* | 5 \**yapi* |
+| 6 \**hlomi* | 7 \**kotse* | 8 \**sono* | 9 \**selo* | 10 \**ǁame* |
+
+Higher numbers: \**lowa ǁame tsihi* (23).
+
+### Word order
+
+Verb, subject, object. Prepositions come before their nouns; possessors and adjectives follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Wa-ke-mu-ǃuma.* | RISING-1SG-DOWN-dive | I am beginning to dive (down). |
+| \**Ne-pamu sane ǀiku.* | FALLING-eat woman fish | The woman is finishing eating the fish. |
+| \**Tsu-kehli-ʼane ʼi yeso.* | SLACK-1DU-live at island | We two live on the island. |
+| \**Wa-ǃo-tsiyo.* | RISING-SPRING-rain | It is starting to pour. |
+| \**Se-kesa-ǁu-hila nu hate.* | NEG-1TRIAL-SWELLWARD-go from shore | We three did not go out from the shore. |
+| \**Wa-wuhli-po-ʼoli.* | RISING-2DU-FLOODWARD-swim | You two are starting to swim floodward. |
+
+### Speech and use
+
+**Greeting by the tide.** People greet each other with the tide as it stands: \**Wahu!* "Rising!" on a rising tide, \**Nehe!* on a falling one, \**Tsumi!* at slack. The answer repeats the word twice. On spring-tide days speakers add \**ǃoǃo* (big water). A Nahkhē always knows the state of the tide, so a wrong greeting is a sign of someone long away from the sea. Such a person is teased as \**tiki* (dry).
+
+**Directions.** Directions are given by swell and tide, never by left and right. Children learn the four sea-directions before they can swim. A speaker who loses track of them is said to be "turned around", as if drunk.
+
+**Under water.** The underwater register has its own etiquette:
+- the leader of the dive speaks first;
+- no one clicks while another's hum is going; a touch on the forearm asks for a turn;
+- talk below is short, with no greetings and no politeness forms: air is life;
+- no one lies, boasts or curses below, because the powers of the deep are listening;
+- what is said below is not repeated above. Bargains and secrets were often settled under water for this reason.
+
+**In front of others.** At the surface, and in harbours, the hum-and-click register serves as a private language, which no human can follow. Trading Nahkhē used it to confer in front of their customers. Human traders took this as a sign of bad faith.
+
+**The first catch.** The first catch of each season was offered to the deep with a set formula, spoken under water.
+
+### Vocabulary
+
+The vocabulary is that of a coastal people who lived as much in the water as on land. It is rich in words for the sea, tides, fish and shellfish, and poor in words for the inland. Words for grain and pots are loans from the farmers inland.
+
+**Kinship.** The kinship system is of the *Eskimo* type, like English: the speaker's own family (parents, siblings, children) has its own terms, and other relatives are lumped by kind: one word for all uncles, one for all aunts, one for all cousins.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**temu* | person, a Nahkhē | |
+| \**temu tiki* | a land person, a human | "dry person" |
+| \**hlako* | man | |
+| \**sane* | woman | |
+| \**poʼi* | child | |
+| \**toʼa* | father | |
+| \**ʼeni* | mother | |
+| \**kalo* | uncle | |
+| \**mehe* | aunt | |
+| \**hlumo* | brother | |
+| \**nayu* | sister | |
+| \**mawi* | cousin | |
+| \**tisu* | son | |
+| \**lehe* | daughter | |
+| \**nuna* | grandparent | |
+| \**pena* | grandchild | |
+| \**tumu* | head | |
+| \**nolo* | eye | |
+| \**heli* | ear | |
+| \**ʼawa* | mouth | |
+| \**seke* | hand | |
+| \**ǁame* | the webbing of the hands; ten | |
+| \**tapo* | foot | |
+| \**tsiwa* | bone | |
+| \**muto* | blood | |
+| \**ʼotu* | heart | |
+| \**sumo* | fat, blubber | |
+| \**hlite* | skin | |
+| \**hlewa* | breath; to breathe | |
+| \**tahlusu* | sea | |
+| \**kohe* | wave | |
+| \**yolo* | swell | |
+| \**pesa* | surf | |
+| \**hlohlu* | tide | |
+| \**wahu* | rise (of the tide) | |
+| \**nehe* | fall, ebb | |
+| \**tsumi* | lie slack | |
+| \**ǃoǃo* | spring tide | "big water" |
+| \**pipi* | neap tide | "small water" |
+| \**tsala* | current | |
+| \**ǁoko* | reef | |
+| \**ǀala* | kelp, sea plants | |
+| \**tewe* | sand | |
+| \**hate* | shore | |
+| \**paka* | rock | |
+| \**pilo* | the shallows | |
+| \**ǃuyu* | the deep | |
+| \**nowe* | lagoon | |
+| \**yeso* | island | |
+| \**ǀiku* | fish | |
+| \**kopi* | shellfish | |
+| \**ǃele* | pearl | |
+| \**ǁewe* | octopus | |
+| \**ǃaka* | shark | |
+| \**pukewe* | seal, sea mammal | |
+| \**tsatsa* | crab | |
+| \**ʼolo* | seabird | |
+| \**hope* | fresh water | |
+| \**tsiyo* | rain; to rain | |
+| \**heʼa* | wind | |
+| \**nuhu* | cloud | |
+| \**loke* | sun; day | |
+| \**heno* | night | |
+| \**yuna* | the great moon; a month | |
+| \**tsiki* | the small moon | "the puller", which moves the tides |
+| \**pihi* | star | |
+| \**ʼaye* | sky | |
+| \**sika* | fire | |
+| \**lawe* | house | |
+| \**tsuwaǃa* | boat | |
+| \**sapo* | paddle; to paddle | |
+| \**ʼupe* | net; to net | |
+| \**hlimo* | rope | |
+| \**tewi* | garden | \**ǀala tewi*, a garden of sea plants |
+| \**tiki* | dry | |
+| \**ǃuma* | dive | |
+| \**ʼoli* | swim | |
+| \**hila* | go | |
+| \**lisu* | come | |
+| \**teyo* | see | |
+| \**nese* | hear | |
+| \**ʼiwa* | know | |
+| \**koli* | say | |
+| \**yewe* | sing | |
+| \**tohe* | give | |
+| \**nipe* | take | |
+| \**pamu* | eat | |
+| \**tsilo* | drink | |
+| \**muna* | sleep | |
+| \**tsoke* | die | |
+| \**ʼane* | live | |
+| \**kasu* | make | |
+| \**ǀeka* | catch fish | |
+
+**Colours.** Four basic terms: \**pela* (white, light), \**muku* (black, dark), \**meʼe* (red, yellow) and \**yase* (green and blue). Beside them stands a large set of **sea colours**, each the colour of a kind of water:
+- \**ǀewa*, the bright green of shallow water over sand;
+- \**ǃumu*, the blue-black of deep water;
+- \**pesapesa*, surf-white;
+- \**ǀalaǀala*, the brown-green of water in kelp;
+- \**hopehope*, the cloudy brown of sea water where a river or rain runs in;
+- \**tsumitsumi*, the glassy clearness of water at slack;
+- \**tsikitsiki*, the silver of the small moon on night water.
+
+**Loans.** From the inland farmers came \**pakule* (grain) and \**simoka* (clay pot). The source forms in the farmers' own language have not been reconstructed.
+
+**Words lent to Family 3.** When the farmers of Family 3 reached the coast, about 3,900 years ago, they took their sea words from the Nahkhē. Family 3 allowed closed syllables, so it dropped the final vowels, and it heard the Nahkhē sounds through its own:
+- \**tahlusu* (sea) became Family 3 \**tałus*, with *hl* heard as *ł*;
+- \**tsuwaǃa* (boat) became \**tsuwaq*, with the click heard as a deep *q*;
+- \**hlohlu* (tide) became \**łołu*.
+
+### In the daughters
+
+- **Branch 14.1** (about 59 million speakers, along the homeland coast around 44°N 119°E) keeps the clicks, the tidal aspect and the underwater register. Its clicks have spread beyond sea words into some everyday ones.
+- **Branch 14.2** (about 150,000, on a dry, mild coast around 43°N 141°E) lives on a coast with weak tides. Its tidal prefixes have become a plain past, present and future: the rising became a future, the falling a past.
+- **Branches 14.3, 14.4 and 14.7** (about 107,000 together, on cool, very wet mountain coasts around 30–33°N 106°E) dive in cold water and dive less. Under water they click without humming, and their four colour terms have grown to six.
+- **Branches 14.10 and 14.14** (about 1,600 together, on cold steppe coasts around 55–58°N 115–118°E) live among herders, and 14.10 has taken up herding. They lost the clicks, which became *t*, *k* and *hl*, and they no longer use the underwater register. Their greeting still names the tide.
+- **Branches 14.11 and 14.12** (about 2,000 together, on tropical mangrove coasts around 7°S 156–160°E) are the family's southern outliers. They use the underwater register more than any other branch, and have dozens of words for mangrove roots and mud.

@@ -46,3 +46,246 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (24 % of its borders), [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (21 % of its borders), [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (13 % of its borders), [[langfam-007s-0980e|Family 21 (Alakapkhē 1, main)]] (9 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (8 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (8 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known by reconstruction, but only thinly. At about 8,900 years it is among the oldest families on the map, and its eleven branches have drifted far apart, so many words can be traced in only a few of them. Forms that rest on only two or three branches are marked "(?)". Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 8,900 years ago, around 4°S 103°E |
+| Homeland | hill country of tropical rainforest and dry forest, about 900 m up, resettled after the Slow Recovery; foraging and small gardens on ground that had been emptied and in places blighted |
+| Typology | agglutinative and suffixing; subject–object–verb; nominative–accusative; case suffixes |
+| Signature | every place word takes a classifier for safe, blighted or bright ground |
+| Neighbours then | the [[alakapkhe]] in the canopy above, and other peoples of the old mosaic whose languages have not survived |
+
+### Sounds
+
+**Consonants.** About 20. The family's mark is a set of four **glottalised sonorants**: *m*, *n*, *l* and *w* said with a catch in the throat, as in some languages of the Pacific Northwest of North America. They are written with an apostrophe before the letter.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**'* |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Glottalised nasal | \**'m* | \**'n* | | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glottalised liquid | | \**'l* | | | |
+| Glide | \**w* | | \**y* | | |
+| Glottalised glide | \**'w* | | | | |
+
+An apostrophe alone, before a vowel, is a glottal stop; before *m n l w* it marks a single glottalised sound. *ŋ* is the *ng* of *sing*.
+
+The glottalised sounds are rare in most words but crowd into words of danger: blight, flight, warning, the dead. Scholars cannot tell whether the catch in the voice gave these words their feeling, or the feeling drew the sounds.
+
+**Vowels.** Five: *a e i o u*.
+
+**Syllables and stress.** Syllables are CV or CVC. Glottalised sounds begin syllables and never end them; voiced stops never end them either. Stress falls on the first syllable.
+
+### Nouns
+
+**Case.** Nouns take case suffixes:
+
+| Case | Suffix | Example |
+|---|---|---|
+| Subject | none | \**gem* the person |
+| Object | \**-ek* | \**ŋal-ek* the tuber (as object) |
+| Possessor | \**-u* | \**gem-u lum* the person's house |
+| At, in | \**-ta* | |
+| From | \**-pur* | |
+| To | \**-ŋa* | |
+
+**Ground classifiers.** Every word for a place carries a classifier before its case suffix. The classifier says what kind of ground the place is:
+
+| Classifier | From the noun | Ground | What people saw |
+|---|---|---|---|
+| \**-dap* | \**dap*, firm earth | safe ground | ordinary land: what is planted grows, the water can be drunk |
+| \**-'nok* | \**'nok*, blight | blighted ground | grey, dead land: plants wither, animals sicken, the water tastes of metal |
+| \**-hin* | \**hin*, brightness | bright ground | strangely fertile land: crops grow too tall and too fast, fruit comes out of season, animals grow large |
+
+All three kinds of ground can be seen, and the speakers knew them by sight, taste and harvest. "Place word" covers much more than names. The classifier is required on common nouns of place ("village", "field", "spring"), on place names, and on "here", "there" and "home":
+- \**teŋ-dap* the village (on safe ground);
+- \**rak-hin-ta* in the field (on bright ground);
+- \**ta-'nok-ŋa* to that (blighted) place.
+
+The classifier can change. When blight creeps into a field, the field becomes \**rak-'nok*; when ground grows bright, it becomes \**rak-hin*. Saying a place's classifier is a statement about it, and people argued over them as over boundaries.
+
+**Bright ground** was welcome and feared at once. It fed people well, but folk tradition held that it was "too strong": crops could be grown there, but people should not sleep there, and a child born on it would be strange.
+
+The people who spoke the proto-language were among the first to resettle land emptied in the Slow Recovery. Academy scholars later identified their blighted ground as land still marked by old magical blight, and their bright ground as land rich in mana. The speakers knew nothing of mana; they sorted the land by what it did to their crops, their beasts and their children.
+
+### Verbs
+
+The verb comes last and takes suffixes in this order:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Negation | \**-be* |
+| Aspect | none (ongoing), \**-ris* (completed), \**-ga* (future) |
+| Mood | none (statement), \**-'lu* (apprehensive: "lest", "or else it might"), \**-ti* (command) |
+| Subject | \**-na* (I), \**-mu* (you), none (he, she, it), \**-gas* (we, with you), \**-ner* (we, without you), \**-'mas* (you all), \**-tar* (they) |
+
+**The apprehensive mood** marks something feared: an event the speaker wants to prevent. \**Tuk-'lu-mu* is "you might go", that is, "mind you don't go". On Earth such a mood is found in many languages of Australia. Its reconstruction here rests on three branches, but its glottalised *'l* fits the family's words of danger.
+
+### Pronouns
+
+The pronouns separate **"we" with the hearer from "we" without**:
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**nas* | \**gas* (with you), \**ner* (without you) |
+| 2nd | \**mur* | \**'mas* |
+| 3rd | \**tel* | \**tar* |
+
+The distinction mattered between bands resettling the same valleys. \**Ner-u teŋ-dap* "our (not your) village" drew a line; \**gas-u teŋ-dap* invited someone in.
+
+### Numbers
+
+The family counts in **tens**, on the fingers:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**tem* | 2 \**ruŋ* | 3 \**sal* | 4 \**biŋ* | 5 \**rok* |
+| 6 \**lup* | 7 \**hek* | 8 \**wat* | 9 \**pen* | 10 \**'mak* |
+
+Tens are counted with the multiplier first: \**ruŋ 'mak sal* (23). A hundred is \**sutem* (?), "the whole count".
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives and numerals come before the noun; case suffixes mark the roles.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Gem teŋ-dap-ŋa tuk-ris.* | person village-SAFE-TO go-PFV | The person went to the village. |
+| \**Nas rak-hin-ta ŋal-ek bun-ga-na.* | 1SG field-BRIGHT-IN tuber-OBJ plant-FUT-1SG | I will plant tubers in the bright field. |
+| \**'Wa! Ta-'nok-ŋa tuk-'lu-mu.* | WARNING that-BLIGHT-TO go-APPR-2SG | Look out! Mind you don't go there (to the blighted place). |
+| \**Tar tis-'nok-pur buŋ-ek ŋus-be-ris-tar.* | 3PL spring-BLIGHT-FROM water-OBJ drink-NEG-PFV-3PL | They did not drink water from the blighted spring. |
+| \**Ner ya-dap-ta bes-ner.* | 1PL.EXCL here-SAFE-IN live-1PL.EXCL | We (not you) live here. |
+
+### Speech and use
+
+**Never naming blighted places.** A blighted place is never called by its name. Speakers believed that naming it would draw the blight after them. Instead they used:
+- the blighted classifier alone, with "that": \**ta-'nok* "that (blighted) place";
+- a safe place nearby: "beyond the river", "past the red stones".
+
+When blight took a named place, its name was dropped, and within a generation it was forgotten. So the family's old place names are all names of safe or bright ground. The names of the lost places survive only as gaps in the record.
+
+**The warning register.** Danger has its own way of speaking, used by anyone who sees blight, a sick animal or a stranger:
+- it opens with \**'Wa!*;
+- it drops all personal names and every place name, keeping only classifiers and "this" and "that";
+- every verb takes the apprehensive mood;
+- it is said low and fast, and the hearer must repeat the warning back word for word before doing anything else.
+
+Children learn the warning register before they learn to count.
+
+**Bright ground.** People spoke softly about bright ground and did not praise it aloud. To boast of a rich field was thought to invite its turning.
+
+**Greeting.** The greeting is a single word: \**Dap?* "Safe?", answered \**Dap.* To answer with a different classifier is to bring news, and the whole household stops to hear it.
+
+### Vocabulary
+
+The vocabulary is that of foragers and gardeners resettling hill forest: tubers and fruit trees, digging sticks and fences, springs and streams, and many words for the condition of the land. It has no inherited words for the sea or for snow.
+
+**Kinship.** The kinship system is of the *Hawaiian* type: relatives are sorted only by generation and sex. Uncles are called "father", aunts "mother", and cousins "brother" and "sister".
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**gem* | person | |
+| \**dun* | man | |
+| \**nil* | woman | |
+| \**pek* | child; niece, nephew | |
+| \**paŋ* | father; any man of the parents' generation | |
+| \**nem* | mother; any woman of the parents' generation | |
+| \**hus* | grandparent; anyone of that generation | |
+| \**ker* | brother; male cousin | |
+| \**lis* | sister; female cousin | |
+| \**wal* | spouse | |
+| \**'nuk* | the dead; a corpse | |
+| \**tom* | head | |
+| \**nek* | eye | |
+| \**'lem* | ear | |
+| \**ham* | mouth | |
+| \**bis* | hand | |
+| \**dok* | foot | |
+| \**kos* | bone | |
+| \**ruk* | blood | |
+| \**hut* | heart | |
+| \**bon* | belly | |
+| \**dap* | firm earth; safe ground | |
+| \**'nok* | blight; blighted ground | |
+| \**hin* | brightness; bright ground | |
+| \**buŋ* | water | |
+| \**tis* | spring | |
+| \**'wehar* | river | |
+| \**saŋ* | rain | |
+| \**pot* | mud | |
+| \**kep* | stone | |
+| \**buk* | hill | |
+| \**sumal* | forest | |
+| \**wis* | tree | |
+| \**riŋ* | leaf | |
+| \**yus* | fruit | |
+| \**ŋal* | tuber | |
+| \**tok* | seed | |
+| \**kur* | fire | |
+| \**hos* | smoke | |
+| \**pus* | ash | |
+| \**rot* | sun; day | |
+| \**gos* | night | |
+| \**yel* | the great moon; a month | |
+| \**'wir* | the small moon | (?) |
+| \**tim* | star | |
+| \**hom* | sky | |
+| \**yap* | dog | |
+| \**bur* | pig | |
+| \**'wen* | deer | (?) |
+| \**tit* | bird | |
+| \**'lis* | snake | |
+| \**pal* | fish | |
+| \**kik* | grub, insect | |
+| \**rak* | field, garden | |
+| \**korok* | digging stick | |
+| \**lum* | house | |
+| \**teŋ* | village | |
+| \**sor* | path | |
+| \**tenul* | boundary stone | (?) |
+| \**'malak* | warning post | a stake marking blighted ground |
+| \**ya* | here | always with a classifier |
+| \**ta* | there, that | always with a classifier |
+| \**tuk* | go | |
+| \**hal* | come | |
+| \**dek* | walk | |
+| \**'wik* | flee | |
+| \**'lap* | warn | |
+| \**sek* | see | |
+| \**'nor* | hear | |
+| \**gim* | know | |
+| \**pak* | say | |
+| \**sap* | give | |
+| \**rem* | take | |
+| \**nom* | eat | |
+| \**ŋus* | drink | |
+| \**yat* | sleep | |
+| \**ŋok* | die | |
+| \**bes* | live, dwell | |
+| \**bun* | plant | |
+| \**kor* | dig | |
+| \**pul* | burn, clear by burning | |
+
+**Colours.** Four basic terms. Three are the usual first three on Earth: \**kil* (white, light), \**rum* (black, dark, and also green and blue) and \**mer* (red, and also yellow). The fourth is unusual: \**'wos*, grey, the colour of blighted ground and of ash. On Earth a fourth colour term is almost always green or yellow. Here the colour that mattered most was the colour of the blight.
+
+**Loans.** From the ancestors of the Alakapkhē in the canopy above came \**bubu* (honey) and \**karam* (canopy fruit), with the trade in both. The canopy implosive *ɓ* became plain *b*.
+
+The family also lent words. Its \**dap* became Alakapkhē *ɗàpa* (a safe patch of floor) and its \**'nok* became Gulikhē *ʼano* (barren ground).
+
+### In the daughters
+
+- **Branch 25.1** (about 8 million speakers, around 11°S 84°E, in cooler hill forest up to 1,300 m) has little bright ground. Its bright classifier faded into a word for "lucky", leaving two classifiers, safe and blighted.
+- **Branch 25.2** (about 5.5 million, in dry forest around 6°S 125°E) turned its glottalised sonorants into a glottal stop before a plain one, and later into creaky voice on the vowel before.
+- **Branch 25.3** (about 1.6 million, around 0° 86°E) lives on the floor beneath the Alakapkhē canopy. It took canopy-layer words from them and now marks its place words for both ground and layer.
+- **Branch 25.8** (about 194,000, in savanna around 7°N 113°E) lives beside the Gulikhē and took long vowels and slow tempo from them. Its warning register is spoken drawn-out instead of fast.
+- **Branch 25.11** (about 9,000, herding in thornscrub around 7°S 89°E) extended the ground classifiers to pasture and to herds: an animal that has grazed blighted ground takes the blighted classifier.

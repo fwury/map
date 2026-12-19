@@ -43,3 +43,297 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (32 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (28 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (13 % of its borders), [[langfam-007s-0980e|Family 21 (Alakapkhē 1, main)]] (9 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (8 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the Gulikhē languages is known by reconstruction. Gulikhē live about as long as humans, so their speech has changed at an ordinary pace, and after 6,800 years the outlying branches differ deeply. But the homeland branch holds nearly all the speakers and has kept most of the old sound system, so the reconstruction is fairly secure. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,800 years ago, around 5°N 114°E |
+| Homeland | monsoon lowlands of dry and wet tropical forest, marshes and still pools, away from the sea; farming of marsh grain and tubers on flooded fields, with fishing |
+| Typology | analytic: words barely change their form; topic-prominent; subject–verb–object; prepositions; no tone, three vowel lengths |
+| Signatures | the hot-breath register, spoken on air heated in the throat; lengthening a verb's vowel for lasting or repeated action |
+| Neighbours then | the [[alakapkhe]] of the canopy forests to the west; the resettlers of [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] to the southwest; and, later, the farmers of [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] spreading south |
+
+### Sounds
+
+**Consonants.** Sixteen. Four of them are made with the heat organ in the throat. The speaker pushes breath across the ridged chamber, which warms and roughens it, and shapes the outflow with the tongue or the lips. Scholars call these the **hot consonants** and write them with a dot below.
+
+| | Labial | Alveolar | Lateral | Palatal | Velar | Throat |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | | \**k* | \**ʼ* |
+| Nasal | \**m* | \**n* | | | \**ng* | |
+| Plain fricative | | \**s* | | | | \**h* |
+| Hot fricative | \**ẉ* | \**ṣ* | \**ḷ* | | | \**ḥ* |
+| Approximant | \**w* | | \**l* | \**y* | | |
+
+*ʼ* is a glottal stop and *ng* is the sound in English *sing*.
+
+The hot consonants:
+- *ḥ* is a deep hiss from the chamber itself, lower and rougher than *h*;
+- *ṣ* is a hoarse *s* with a rasp beneath it;
+- *ḷ* is a rough, breathy *l* blown out past the sides of the tongue;
+- *ẉ* is a long hot breath through rounded lips.
+
+On a cool morning a hot consonant leaves a faint wisp of steam in the air. About one root in twelve has one.
+
+The heat organ matures in adolescence. Children cannot make the hot consonants, and say the plain ones instead: *s* for *ṣ*, *l* for *ḷ*, *w* for *ẉ*, *h* for *ḥ*. Mastering them is the bodily sign of adulthood.
+
+There are no voiced stops and no *r*.
+
+**Vowels.** Five, *a e i o u*, each in **three lengths**: short (*a*), long (*aa*) and overlong (*aaa*). As in Estonian, the overlong vowel is not just longer; it is held with an even, slowly falling loudness. The three lengths distinguish words:
+- \**ke*, stone;
+- \**kee*, a scale (of the skin);
+- \**keee*, a long time, an age.
+
+**Tempo.** Speech is slow and even, with long pauses. A slow metabolism may set the pace; the three lengths need room to be heard. Pauses also do work in conversation (see *Speech and use*).
+
+**Syllables.** A syllable is a consonant (or none) and a vowel of any length: \**a*, \**ku*, \**suu*, \**hooo*. No consonant ends a syllable. Two different vowels side by side belong to two syllables. Most roots have one or two syllables. Stress is weak and falls evenly.
+
+### Nouns and particles
+
+Nouns never change their form. They have no case, no gender and no plural:
+- number is shown by a numeral, or by \**tuu* (many) before the noun;
+- possessors and adjectives follow the noun: \**taaku ʼoona* "the clan's house", \**ngoolu ngaa* "a cool pool";
+- other relations are shown by four prepositions: \**ka* (in, at), \**mu* (from), \**lo* (to, for) and \**yo* (with).
+
+**Topic and comment.** A sentence usually opens with a topic, marked by the particle \**naa*, and then gives a full clause about it. The topic need not play any part in the clause. It sets the scene, as in Mandarin or Japanese:
+- \**Ngoolu naa, hiiko tuu.* "As for the pool, fish (are) many": the pool has plenty of fish.
+
+### Verbs
+
+Verbs do not change for person, number or tense. Time and mood come from particles:
+- before the verb, \**pu* (not) and \**ho* (will, intend to);
+- after the verb, \**tee* (done, finished);
+- at the end of a question, \**ʼo*.
+
+**Lengthening.** The one piece of real morphology is iconic: a longer sound for a longer action. Lengthening the first vowel of a verb by one step makes the action **lasting**: going on, repeated, or done bit by bit.
+
+| Plain | Meaning | Lengthened | Meaning |
+|---|---|---|---|
+| \**muka* | eat | \**muuka* | be eating; eat again and again |
+| \**kita* | see | \**kiita* | watch, keep looking |
+| \**luse* | swim | \**luuse* | be swimming; swim about |
+| \**teho* | take | \**teeho* | take one by one |
+| \**ngoono* | sleep | \**ngooono* | be asleep; sleep on and on |
+
+A few verbs already have an overlong vowel and cannot lengthen further. They name actions that are lasting by nature: \**hooome* (wait), \**suuumi* (soak, bathe), \**yeeena* (remember). To say that such an action ended, a speaker adds \**tee*: \**hooome tee*, "waited (and stopped)".
+
+Storytellers stretch verbs further for effect (*muuuuka*, "ate and ate for days"). This is play, not grammar, but every daughter language does it.
+
+### The hot-breath register
+
+Any utterance can be spoken on heated breath, drawn through the chamber. The voice turns hoarse and the breath steams. In this **hot register** every plain *s*, *l*, *w* and *h* becomes hot, and the other sounds stay as they are:
+
+| Cool breath | Hot breath |
+|---|---|
+| \**ʼIi laku paya lo woo.* "I give you the field." | \**ʼIi ḷaku paya ḷo ẉoo.* "I pledge you the field." |
+
+The difference matters. **Only hot speech binds.** A promise made on cool breath is talk; the same words spoken hot are an oath, and a broken oath falls on the whole clan. The speakers took the breath's heat to be the heat of life, so an oath gave away a piece of one's own life. (Academy scholars later found that the hot breath works by channelling mana through the chamber. The speakers knew nothing of that.)
+
+**Hot words.** Hot consonants also appear in ordinary speech, in words that began as hot-register forms and kept their meaning. Many come in pairs:
+
+| Cool word | Hot word |
+|---|---|
+| \**sule*, say | \**ṣule*, swear |
+| \**laku*, give | \**ḷaku*, pledge; give as a binding gift |
+| \**huwe*, breath | \**ḥuwe*, hot breath; a sworn word |
+| \**saawe*, water | \**ṣaawe*, still water as a power |
+
+**When it is used.** The hot register is used:
+- for oaths, bargains and marriage vows;
+- for the first oath of an adult, the rite that marks the end of childhood;
+- for any commitment made before elders;
+- before the powers of still water, and to the dead.
+
+**Words for the dead.** The register has a few words of its own, which cool speech avoids. The chief is \**ḥoope*, the dead. In cool speech they are "those below" (\**lee ka ʼeeso*, "they in the film (of the water)"). Elders speak to the dead by leaning over a still pool and breathing hot words onto its surface, so that the steam lies on the water.
+
+### Pronouns
+
+The pronouns have **no number**. \**ʼIi* is "I" or "we", as context shows. Where number matters, speakers add a numeral or \**tuu* (many): \**ʼii paa* "we two".
+
+| | Form |
+|---|---|
+| 1st person | \**ʼii* |
+| 2nd person | \**woo* |
+| 3rd person | \**lee* |
+| the clan | \**ʼoona* |
+
+The fourth pronoun is the word for "clan". It means "we of my clan" or "they of their clan". It is used when a clan speaks or acts as one, above all in oaths: \**ʼOona ṣule* "the clan swears". A Gulikhē counts a group by its blood before its size.
+
+### Numbers
+
+The family counts in **eights**. The count runs along the four fingers of each hand, and the thumb touches each finger in turn, so the thumbs are not counted. Some Earth languages, such as Yuki of California, count the same way.
+
+| | | | |
+|---|---|---|---|
+| 1 \**ʼimo* | 2 \**paa* | 3 \**teyu* | 4 \**kowa* |
+| 5 \**luhe* | 6 \**ngawi* | 7 \**sepo* | 8 \**pakowa* |
+
+\**Kowa* also means "hand", and \**pakowa* (8) is "two hands", shortened from \**paa kowa*. Higher numbers count in eights: \**pakowa ʼimo* (9), \**paa pakowa teyu* (19). Sixty-four, eight eights, is \**heemu*, which is also a basket of grain.
+
+### Word order
+
+Topic first, then subject, verb, object. Prepositions come before their nouns, and possessors and adjectives follow the noun. Particles of negation and intent stand before the verb, and \**tee* after it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**ʼIi muka ʼunu.* | 1 eat marsh.grain | I eat marsh grain. |
+| \**ʼIi muuka ʼunu.* | 1 eat.LASTING marsh.grain | I am eating marsh grain; I keep eating it. |
+| \**Ngoolu naa, ḥoope ḥooome.* | pool TOP the.dead wait (HOT) | As for the pool, the dead wait in it. |
+| \**ʼIi ḷaku paya ḷo ẉoo.* | 1 pledge field to 2 (HOT) | I pledge you the field (and am bound). |
+| \**Lee pu kita tee hiiko.* | 3 NEG see done fish | She did not see the fish. |
+| \**Yaana ho luuse ka ngoolu ʼo?* | woman will swim.LASTING in pool Q | Will the woman be swimming in the pool? |
+
+In the third example, \**ḥoope* exists only in the hot register, so the whole sentence is spoken hot, and \**hooome* (wait) becomes \**ḥooome*.
+
+### Speech and use
+
+**Silence.** An answer comes after a pause, and the more respect is owed, the longer the pause. A quick reply sounds like a child's: thoughtless, and cool. Silence is the time a listener takes to let a question settle.
+
+**Elders speak first.** In any gathering the eldest present speaks first, even if only to say \**ʼE* ("It is"). Then the others speak in order of age. A young person who speaks before an elder is said to "speak on moving water", and nothing they say counts.
+
+**Ending a turn.** A speaker ends a turn with \**weeʼe* ("it is settled", said of water that has stopped moving). Until it is said, the others wait, however long the pause.
+
+**Greeting.** The usual greeting is a topic sentence: \**Saawe woo naa, ʼoso ʼo?* "Your water: is it still?" The answer is the lengthened verb, \**ʼOoso* "It is (lasting) still." A neighbour's water is their household, their luck and their peace.
+
+**Names.** A name begins with the clan's name. In public a person is called by the clan name alone. Using a personal name by itself is for kin and lovers.
+
+**Promises.** Nothing promised on cool breath can be claimed. A child's promise binds no one, and an adult who wants a promise to be taken lightly makes it cool on purpose. Gulikhē held that humans, who have no hot breath, could not swear at all. A bargain with a human was bound only when a Gulikhē witness repeated it on hot breath and stood surety for it.
+
+### Vocabulary
+
+The vocabulary is that of farmers on flooded fields in monsoon forest and marsh. It has words for marsh grain, taro and sago, lilies, mud and mist, and many words for still and moving water. The homeland lay inland: there are no inherited words for the sea, and none for snow or frost.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tuuhe* | person, a Gulikhē | |
+| \**ngaapi* | human | "cool throat", from \**ngaa* (cool) and \**pii* (throat) |
+| \**teewo* | man | |
+| \**yaana* | woman | |
+| \**wiinu* | child; one's own or a same-sex sibling's child | |
+| \**luko* | an opposite-sex sibling's child | |
+| \**ʼuuuye* | elder | from \**ʼuye* (long, tall): "the long one" |
+| \**paaye* | father; father's brother | |
+| \**yoowe* | mother; mother's sister | |
+| \**kaalu* | mother's brother | the oath-guardian of his sister's children |
+| \**heeya* | father's sister | |
+| \**tooma* | elder sibling; elder parallel cousin | |
+| \**suni* | younger sibling; younger parallel cousin | |
+| \**weeku* | cross-cousin | the preferred spouse |
+| \**ʼoona* | clan; we or they of the clan | |
+| \**ḥoope* | the dead | hot register only |
+| \**kaapo* | head | |
+| \**niiye* | eye | |
+| \**ʼeeso* | inner eyelid; a film on still water | |
+| \**tile* | ear | |
+| \**poohi* | mouth | |
+| \**leeli* | tongue | |
+| \**pii* | throat | |
+| \**ḥaaḷu* | the heat organ | |
+| \**huwe* | breath | |
+| \**ḥuwe* | hot breath; a sworn word | |
+| \**kee* | scale | |
+| \**kowa* | hand; four | |
+| \**peku* | foot | |
+| \**tuuso* | bone | |
+| \**ṣemi* | blood | hot: blood is warm |
+| \**nuumo* | heart | |
+| \**loope* | belly | |
+| \**saawe* | water | |
+| \**ṣaawe* | still water as a power | |
+| \**ngoolu* | pool, still pond | |
+| \**mekoo* | marsh | |
+| \**kalawa* | river | |
+| \**ʼupo* | rain | |
+| \**yeemu* | the wet season | |
+| \**ṣeeke* | the dry season | hot: "the hot time" |
+| \**noope* | water lily | |
+| \**kemo* | mud | |
+| \**sise* | reed | |
+| \**huula* | mist, marsh fog | |
+| \**hiiko* | fish | |
+| \**ʼopo* | frog | |
+| \**yuuhi* | snake | |
+| \**meeleku* | crocodile | |
+| \**tiiwi* | bird | |
+| \**ngii* | biting fly, mosquito | |
+| \**lapu* | tree | |
+| \**ʼeleka* | forest | |
+| \**ḥewa* | fire | |
+| \**suumo* | smoke | |
+| \**puule* | ash | |
+| \**ke* | stone | |
+| \**tumo* | earth, soil | |
+| \**sepe* | sand | |
+| \**taayi* | sun; day | |
+| \**muuye* | night | |
+| \**noo* | the great moon; a month | |
+| \**noo wiinu* | the small moon | "child moon" |
+| \**pisi* | star | |
+| \**ʼaayu* | sky | |
+| \**mooki* | cloud | |
+| \**lowe* | wind | |
+| \**keena* | year | |
+| \**keee* | a long time, an age | |
+| \**paya* | flooded field | |
+| \**ʼunu* | marsh grain | |
+| \**kooʼa* | taro | |
+| \**leleʼu* | sago palm | |
+| \**pini* | seed | |
+| \**toku* | digging stick | |
+| \**peeso* | dugout canoe | for pools and channels |
+| \**lulo* | net | |
+| \**kume* | pot | |
+| \**ḥeepi* | kiln | fired with the breath |
+| \**taaku* | house | |
+| \**wenu* | post, stilt | |
+| \**peepa* | white, pale | one of five colours |
+| \**ʼumi* | black, dark; deep blue | the colour of deep still water |
+| \**ṣeʼa* | red | hot |
+| \**ʼiloo* | yellow | |
+| \**weyu* | green | |
+| \**ʼe* | be | |
+| \**kita* | see | |
+| \**ʼumo* | hear | |
+| \**nesu* | know | |
+| \**sule* | say | |
+| \**ṣule* | swear | |
+| \**laku* | give | |
+| \**ḷaku* | pledge | |
+| \**teho* | take | |
+| \**pawe* | go | |
+| \**yoki* | come | |
+| \**muka* | eat | |
+| \**ʼiyu* | drink | |
+| \**ngoono* | sleep | |
+| \**hipa* | die | |
+| \**wase* | live | |
+| \**peli* | make | |
+| \**ʼoso* | rest, be still | |
+| \**hooome* | wait | |
+| \**suuumi* | soak, bathe | |
+| \**yeeena* | remember | |
+| \**ḥaki* | dry with the breath | used of grain and fog |
+| \**tuno* | plant | |
+| \**kepa* | reap | |
+| \**luse* | swim | |
+| \**mulo* | dive | |
+| \**yaayo* | sing | |
+
+There are five basic colours: white, black, red, yellow and green. Blue belongs with black, as the colour of deep, still water.
+
+**Loans.**
+- **From the Alakapkhē:** words for canopy goods, traded down to the forest edge: \**tulami* (resin, incense) and \**sipi* (bright feather, plume). Gulikhē has no *r*, so the canopy *r* became *l*.
+- **From the resettlers of Family 25:** \**ʼano* (barren ground, dead land), from their word for blighted ground. The Gulikhē had no glottalised *n* and split it into a glottal stop and a vowel.
+
+### In the daughters
+
+- **Branch 9.1** (about 84 million speakers, around the homeland) keeps all three vowel lengths, the hot consonants and the hot register. Its lengthened verbs have spread from aspect into narrative: a story is told in lengthened forms throughout. The human languages around it took long vowels and slow tempo from it, which is the core of the equatorial language area.
+- **Branch 9.2** (about 4.8 million, around 3°N 93°E) lives in marsh and thornscrub and farms by irrigation. Overlong vowels merged with long ones. To keep the aspect, the lengthened verb became a doubled one: *muka* "eat", *mumuka* "keep eating". It took its irrigation words from neighbouring human languages.
+- **Branches 9.3, 9.8 and 9.9** (about 300,000 together, in upland dry forest between 2° and 11°N, 93–98°E) live in cooler hills. In everyday speech the hot consonants merged with the plain ones, so the hot register is now a matter of the breath alone, and the hot words survive only in oaths.
+- **Branches 9.5 and 9.6** (about 60,000 and 46,000, in desert and thornscrub around 8°S 112–119°E) left the marshes. The words for still water moved to wells and cisterns: *ngoolu* (pool) now means "well". Their elders speak to the dead over the well-water.
+- **Branch 9.10** (about 260 speakers, in mangroves around 15°N 104°E) is the only coastal branch. It took its few sea words from neighbouring human languages.
