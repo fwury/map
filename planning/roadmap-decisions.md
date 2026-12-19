@@ -42,6 +42,12 @@ polities). Nothing here is built yet; this records what was decided.
 - A few colonies of the larger imperial states: some city-sized (like Hong Kong or
   Qingdao), some larger; not a peak colonial era, since most empires expand over land.
 
+## Migration (Stage 15)
+- The distributions of peoples and language families are nudged to match the states: each
+  state's core peoples and languages spread a little through its provinces, provincials
+  move to the capital, and the colonial empires settle their colonies. No large-scale
+  change: about 0.3 % of the world's people and 1.3 % of its speakers shift.
+
 ## Answers to the next-steps brainstorm (`next-steps.md`)
 - **Order:** settlements → species → languages → **religions sketch** → polities →
   redistribution of species and languages → routes. Languages come before polities.
