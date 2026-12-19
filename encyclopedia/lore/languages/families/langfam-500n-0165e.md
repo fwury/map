@@ -274,3 +274,199 @@ The vocabulary is that of a people who tend an old broadleaf forest and live fro
 - **Branch 42.2** (about 1 million, around 47°N 19°E) lives on the forest's edge facing the farmland of [[langfam-461n-0234e|Family 1]]. It merged the addressed suffix into the attended one, turned *kp* and *gb* into *p* and *b*, and borrowed Family 1 words for fields and grain.
 - **Branch 42.4** (about 500,000, around 48°N 22°E) borders the Berkapkhē. It treats any promise made in the attended mood as binding, much as the Berkapkhē treat their binding mood, and it keeps ejectives in its Berkapkhē loanwords.
 - **Branches 42.3 and 42.5** (about 800,000 and 380,000, around 51°N 20°E and 50°N 23°E) added a fourth attention suffix for the power's attention arriving or leaving, and divided the greens further, to eight.
+
+## The branches
+
+Family 42 is a survivor of the old mosaic, at least 9,000 years old, and the [[alawankhe]] live about 150 years. Long lives slow a language down a little, since each generation passes it on over a longer span, and the family has changed perhaps as much as a human family of 6,000 to 7,000 years would. That is still as much as the oldest farming families: its branches differ about as much as the Semitic languages differ from Berber or Cushitic. All five branches live in one forest, but they have had a very long time to drift apart, and a 42.1 speaker cannot understand 42.2 at all. The branch proto-languages share perhaps 45–55 % of a basic word list; today's languages, 30–45 %. What holds them together is a small core: the pronouns, the ergative \**-kpe* in its various shapes, the three attention suffixes, the hand count and a few dozen roots with regular correspondences. The family proto is thin, and so are the branch protos; the forms below are less certain than those of younger families.
+
+**Subgrouping.** The **heart** branches (42.1, 42.3, 42.5) keep the labial-velar stops and the long vowels; 42.3 and 42.5 share a fourth attention suffix and eight greens, and form a closer pair. The **edge** branches (42.2, 42.4), on the forest's southern and eastern rims, share the loss of vowel length and long contact with outsiders: the farmers of [[langfam-461n-0234e|Family 1]] and the Berkapkhē of [[langfam-448n-0251e|Family 11]].
+
+```
+Proto-42 (9,000 years ago or more, around 50°N 17°E)
+├── Heart               split about 6,500
+│   ├── 42.1            Proto-42.1 about 4,800, in the forest's heart
+│   └── Eastern heart   about 5,000: 42.3, 42.5
+└── Edge                split about 6,500
+    ├── 42.2            Proto-42.2 about 5,200 (47°N 19°E)
+    └── 42.4
+```
+
+The branch forms are those of each branch's proto-language, derived from the family proto by ordered sound changes (files in `planning/conlang/sound-changes/F42/`).
+
+### Comparing the branches
+
+A dagger (†) marks a word the branch replaced.
+
+| Meaning | Proto-42 | 42.1 | 42.2 |
+|---|---|---|---|
+| Alawankhē | \**hwiima* | *hwiima* | *fim* |
+| person | \**yawa* | *yaw* | *yawa* |
+| man | \**hooma* | *hooma* | *hom* |
+| woman | \**wuli* | *wuli* | *wul* |
+| guest, stranger | \**gbali* | *gbàli* | *bal* |
+| head | \**kuu* | *kuu* | *kepe* † |
+| eye | \**nyini* | *nyini* | *nyin* |
+| hand; five | \**woho* | *woo* | *woho* |
+| foot | \**taga* | *takà* | *taga* |
+| heart | \**gboni* | *gbòni* | *bon* |
+| tree | \**temi* | *temi* | *tem* |
+| oak | \**dulu* | *tùlu* | *dul* |
+| mushroom | \**pumu* | *fumu* | *pum* |
+| leaf | \**pewe* | *few* | *pewe* |
+| deer | \**dalo* | *tàlo* | *dal* |
+| night | \**dugu* | *tùkù* | *dugu* |
+| sun | \**wele* | *wele* | *wel* |
+| fire | \**kaaso* | *fele gbàli* † | *kaso* |
+| axe | \**tongo* | *yaagbò* † | *tono* |
+| see | \**kpee-* | *kpee-* | *pe-* |
+| hear; attend | \**hwaa-* | *hwaa-* | *fa-* |
+| die | \**gbu-* | *gbù-* | *bu-* |
+| one | \**kpo* | *kpo* | *po* |
+| four | \**gbana* | *gbàna* | *ban* |
+| I | \**nge* | *nge* | *ne* |
+
+Replacements: in 42.1 the polite words of the attended register became the only words (see *Branch 42.1*): "fire" is \**pele gbali* "the bright guest", and "axe" is \**yaagbo* "the asking tool". In 42.2 "head" is *kepe*, from Family 1 \**kʰep*.
+
+**Regular sound correspondences.**
+
+| Proto-42 | 42.1 | 42.2 |
+|---|---|---|
+| \**kp*, \**gb* | *kp*, *gb* | *p*, *b* |
+| \**p* | *f* | *p* |
+| \**b*, \**d*, \**g* | *p*, *t*, *k*, with low tone on the next vowel (*b*, *d*, *g* after a nasal) | *b*, *d*, *g* |
+| \**d* between vowels | *l* | *d* |
+| \**t* before *i* | *ts* | *t* |
+| \**hw*, \**hy* | *hw*, *hy* | *f*, *s* |
+| \**ng* | *ng* | *n* |
+| \**h* between like vowels | lost, leaving a long vowel | *h* |
+| long vowels | long | short |
+| final vowel | lost after *y* or *w* | lost after *m*, *n*, *l* |
+
+### Branch 42.1
+
+*About 1.3 million speakers today · centred around 50°N 17°E, in the heart of the forest · old broadleaf forest (mean about 8.5 °C) · Proto-42.1 spoken about 4,800 years ago · forest tending and gathering, without clearing, in a region whose other peoples farm.*
+
+42.1 is the branch that stayed where the power's attention is strongest. It keeps the three attention suffixes, the labial-velar stops and the six greens, but its sounds have moved a long way.
+
+**Sound changes.**
+1. Plain \**p* becomes *f*: \**pumu* > *fumu* (mushroom), \**pele* > *fele* (light). *kp* is not touched.
+2. *h* between two like vowels is lost, and they make one long vowel: \**woho* > *woo* (hand), \**toho* > *too* (ear), \**huhu* > *huu* (owl).
+3. After *y* or *w*, a final short vowel is lost: \**yawa* > *yaw* (person), \**nyoyo* > *nyoy* (hazel), \**pewe* > *few* (leaf). This gave the family its first closed syllables outside the nasals.
+4. \**d* between vowels becomes *l*: \**gbudu* > *gbulu* (root).
+5. \**t* before *i* becomes *ts*: \**hoti* > *hotsi* (three).
+6. **Low tone.** A vowel after a voiced stop (*b*, *d*, *g*, *gb*) takes a low pitch, written with a grave accent: \**gboni* > *gbòni* (heart).
+7. Then \**b*, \**d*, \**g* lose their voice, except after a nasal; *gb* keeps it. The tone alone now keeps the old contrast: \**dalo* > *tàlo* (deer) against \**taku* > *taku* (stone); \**bina* > *pìna* (child). After rule 1 had removed the old *p*, this refilled it.
+
+**Grammar.**
+- **Kept.** Ergative and absolutive, verb last, the slot order root–aspect–agreement–attention, and all three attention suffixes: *-he*, *-ko*, *-hwa*.
+- **Endings worn down.** Rule 3 cut the dative \**-wa* to *-w* and the comitative \**-yu* to *-y* after a vowel: *pìnaw* "to the child", *otay* "with father". Rule 2 turned the attended *-he* into a lengthening after the 3rd plural *-ye*: \**beletoyehe* > *pèletoyee* "they gathered (in its hearing)".
+- **The polite words won.** In the heart of the forest the power attends almost always, so the polite words of attended speech came to be used everywhere, and the blunt ones died: fire is *fele gbàli* "the bright guest", an axe *yaagbò* "the asking tool", and to fell a tree is only *yaawa-* "ask to lie down". \**kpasa-* "cut" and \**hyoo-* "burn" survive only as curses.
+
+| Proto-42.1 | Gloss | Translation |
+|---|---|---|
+| *Ngekpe huupàma pèletoyee.* | I-ERG nut-PL gather-PFV-3PL-ATT | I gathered the nuts (said in its hearing). |
+| *Hoomakpe tùlu yaawatohe.* | man-ERG oak ask.to.lie.down-PFV-ATT | The man felled the oak (said in its hearing). |
+
+**New words.** Few. The Lake Court words reached 42.1 early, since *tòosi* "star" (\**doosi*) went through rules 6 and 7. The [[lamhankhe]] of [[langfam-486n-0245e|Family 22]], the Alawankhē's old allies, gave words for counting long spans: *amaali* "a century" (Family 22 \**amâl*). In the other direction, as the Family 11 article records, the Berkapkhē of 11.3 took forest words from 42.1: *nyuy* "hazel" from 42.1 *nyoy*, *hulu* "lime tree" from *hulo*, and the polite words for cutting trees.
+
+**Speech and use.**
+- **Always heard.** Since the power nearly always attends here, the unattended *-ko* is used less than anywhere else, and a clause in *-ko* is a small event: it means "it is not listening just now", and people lower their voices further, not raise them.
+- **No curses in the trees.** The old blunt verbs are spoken only at the forest's edge, facing outward, when the attention is felt to be elsewhere.
+
+**Words.**
+
+| Proto-42 | 42.1 | Meaning |
+|---|---|---|
+| \**hwiima* | *hwiima* | Alawankhē |
+| \**yawa* | *yaw* | person |
+| \**gbali* | *gbàli* | guest, stranger |
+| \**toho* | *too* | ear |
+| \**woho* | *woo* | hand; five |
+| \**taga* | *takà* | foot |
+| \**gboni* | *gbòni* | heart |
+| \**kuge* | *kukè* | bone |
+| \**yoyo* | *yoy* | hair |
+| \**dulu* | *tùlu* | oak |
+| \**hulo* | *hulo* | lime tree |
+| \**nyoyo* | *nyoy* | hazel |
+| \**huuba* | *huupà* | nut |
+| \**pumu* | *fumu* | mushroom |
+| \**pewe* | *few* | leaf |
+| \**gbudu* | *gbùlu* | root |
+| \**dalo* | *tàlo* | deer |
+| \**huhu* | *huu* | owl |
+| \**dugu* | *tùkù* | night |
+| \**pupe* | *fufe* | snow |
+| \**dii-* | *tìi-* | eat |
+| \**bele-* | *pèle-* | gather |
+| \**gbeya-* | *gbèya-* | thank |
+| \**dimbo-* | *tìmbò-* | hide |
+
+### Branch 42.2
+
+*About 1.0 million speakers today · centred around 47°N 19°E, on the forest's southern edge · broadleaf forest facing open farmland (mean about 10 °C) · Proto-42.2 spoken about 5,200 years ago · forest gathering, with small fields and orchards worked in the human way.*
+
+42.2 lives where the forest meets the fields of [[langfam-461n-0234e|Family 1]]'s farmers. Its speakers are often out of the trees, where the power's attention does not reach, and its grammar and sounds have moved toward the farmers'.
+
+**Sound changes.**
+1. The labial-velar stops become plain: \**kp* > *p*, \**gb* > *b*: \**kpee-* > *pe-* (see), \**gboko* > *boko* (boar).
+2. \**hw* becomes *f*, and \**hy* becomes *s*: \**hwanu* > *fan* (year), \**hyele* > *sel* (blood).
+3. Long vowels become short: \**hooma* > *hom* (man), \**Nyaama* > *nyam* (the great moon).
+4. In words of two syllables or more, a final short vowel is lost after *m*, *n* or *l*: \**dulu* > *dul* (oak), \**temi* > *tem* (tree), \**pumu* > *pum* (mushroom). The closed syllables are those of the farmers' languages.
+5. \**ng* merges with *n*: \**ngulu* > *nul* (bear), \**tongo* > *tono* (axe).
+
+**Grammar.**
+- **Two attention suffixes.** As the family article records, the addressed suffix (*-fa*, from \**-hwa*) merged into the attended *-he*. Speech to the power and speech in its hearing are no longer told apart.
+- **The bare clause.** Out in the fields the power never attends, and speakers there stopped marking attention at all. A clause with no attention suffix is now normal in 42.2, and means "said out of the forest": *Homape kasa beleto* "The man gathered the grain." The unattended *-ko* is kept for the forest, when the power is elsewhere.
+- **Number rebuilt.** Rule 3 merged \**nge* "I" and \**ngee* "we" as *ne*, \**wo* and \**woo* as *wo*, and the agreement suffixes \**-mi* and \**-mii* as *-mi*. The plural was rebuilt with the old plural of people and animals, \**-ma*: *nema* "we", *woma* "you all", *-mima* "we (as subject of the verb)".
+
+| Proto-42.2 | Gloss | Translation |
+|---|---|---|
+| *Nepe hubam beletoyehe.* | I-ERG nut-PL gather-PFV-3PL-ATT | I gathered the nuts (said in its hearing). |
+| *Nemape fi beyanahe.* | we-ERG POWER thank-IPFV-ATT | We thank you (to the power; the old addressed form is gone). |
+| *Homape kasa beleto.* | man-ERG grain gather-PFV | The man gathered the grain (said in the fields). |
+
+**New words.** From Family 1 came the fields and their grain, fitted to 42.2's sounds (no *r*, few clusters): *pol* "field" (Family 1 \**pʰord*, through \**polo*, so borrowed before rule 4), *kasa* "grain" (\**kʰaš*), *pene-* "sow" (\**pʰen-*), *dalaka-* "plough" (\**drak-*), *taluka* "ox" (\**taruka*), *sul* "flour" (\**tsūr*), and *kepe* "head" (\**kʰep*), which replaced the native word. The six greens shrank to four: \**pele* "light" and \**kpelu* "yellow-green" both became *pel*, and the merged word now means "pale, bleached".
+
+**Speech and use.**
+- **"Gone grey-green".** 42.2 speakers spend long hours out of the trees, and their colour is paler than the heartland's. Heart branches call them *sowa*, "gone grey-green" (42.2 *sowa*), and they have taken the name for themselves.
+- **Fields are silent.** Quarrels, bargains and complaints are saved for the fields, where no one is listening. A 42.2 proverb says that a farmer's field is "a room with the door shut".
+- **Greeting.** The old question survives, but is asked only under the trees: *Fipe wo fanawohe?* "Does it hear you?" In the fields people greet with a bare *Wo?* "You?"
+
+**Words.**
+
+| Proto-42 | 42.2 | Meaning |
+|---|---|---|
+| \**hwiima* | *fim* | Alawankhē |
+| \**hooma* | *hom* | man |
+| \**wuli* | *wul* | woman |
+| \**gbali* | *bal* | guest, stranger |
+| \**nyini* | *nyin* | eye |
+| \**kpanu* | *pan* | skin |
+| \**hyele* | *sel* | blood |
+| \**gboni* | *bon* | heart |
+| \**temi* | *tem* | tree |
+| \**dulu* | *dul* | oak |
+| \**kpaka* | *paka* | beech |
+| \**hulo* | *hul* | lime tree |
+| \**pumu* | *pum* | mushroom |
+| \**yuma* | *yum* | honey |
+| \**dalo* | *dal* | deer |
+| \**gboko* | *boko* | boar |
+| \**ngulu* | *nul* | bear |
+| \**wele* | *wel* | sun |
+| \**Nyaama* | *nyam* | the great moon; a month |
+| \**hwanu* | *fan* | year |
+| \**kaaso* | *kaso* | fire |
+| \**tongo* | *tono* | axe |
+| \**kpee-* | *pe-* | see |
+| \**hwaa-* | *fa-* | hear; attend |
+| \**hyoo-* | *so-* | burn |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 42.3 | 810,000 | 51°N 20°E | broadleaf forest | Eastern heart, with 42.5. A fourth attention suffix for the power's attention arriving or leaving; eight greens |
+| 42.4 | 500,000 | 48°N 22°E | broadleaf forest on the Berkapkhē border | Edge, with 42.2. Treats any promise made in the attended mood as binding, and seals bargains with the Berkapkhē twice, in their binding mood and in its own attended mood; keeps ejectives in its Berkapkhē loans |
+| 42.5 | 380,000 | 50°N 23°E | broadleaf forest | Eastern heart, sister of 42.3. Shares the fourth suffix and eight greens; its labial-velars became doubled stops (*kp* > *pp*) between vowels |

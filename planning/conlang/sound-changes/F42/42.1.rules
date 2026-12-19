@@ -1,0 +1,48 @@
+# Branch 42.1: sound changes from Proto-42 to Proto-42.1 (c. 4,800 years ago)
+V = a e i o u à è ì ò ù
+VP = a e i o u
+VL = à è ì ò ù
+B = b d g ɠ
+Nas = m n ɲ ŋ
+# --- Preprocessing: lower-case names; one symbol per sound (spelling only) ---
+N => n
+K => k
+kp -> ƙ
+gb -> ɠ
+hw -> ʍ
+hy -> ç
+ny -> ɲ
+ng -> ŋ
+# 1. Plain p becomes f.
+p -> f
+# 2. h between two like vowels is lost, and the vowels make one long vowel.
+aha => aa
+ehe => ee
+ihi => ii
+oho => oo
+uhu => uu
+# 3. After y or w, a final short vowel is lost.
+({V})([yw])[aeiou]# => \1\2#
+# 4. d between vowels becomes l.
+d -> l / {VP}_{VP}
+# 5. t before i becomes ts.
+t -> ts / _i
+# 6. A vowel after a voiced stop (b, d, g, gb) takes low tone (written with a grave accent).
+{VP} -> {VL} / {B}_
+# 7. Then b, d and g lose their voice, except after a nasal; gb keeps it. The low tone alone keeps the old contrast.
+({Nas})b => \1B
+b -> p
+B -> b
+({Nas})d => \1D
+d -> t
+D -> d
+({Nas})g => \1G
+g -> k
+G -> g
+# --- Back to the family's spelling ---
+ƙ -> kp
+ɠ -> gb
+ʍ -> hw
+ç -> hy
+ɲ -> ny
+ŋ -> ng

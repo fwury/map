@@ -1,0 +1,29 @@
+# Branch 42.2: sound changes from Proto-42 to Proto-42.2 (c. 5,200 years ago)
+V = a e i o u
+# --- Preprocessing ---
+N => n
+K => k
+kp -> ƙ
+gb -> ɠ
+hw -> ʍ
+hy -> ç
+ny -> ɲ
+ng -> ŋ
+# 1. The labial-velar stops kp and gb become plain p and b.
+ƙ -> p
+ɠ -> b
+# 2. hw becomes f, and hy becomes s.
+ʍ -> f
+ç -> s
+# 3. Long vowels become short.
+aa -> a
+ee -> e
+ii -> i
+oo -> o
+uu -> u
+# 4. In words of two syllables or more, a final short vowel is lost after m, n or l.
+(#[^#-]*{V})([mnl])[aeiou]# => \1\2#
+# 5. ng merges with n.
+ŋ -> n
+# --- Spelling ---
+ɲ -> ny

@@ -1,0 +1,19 @@
+# Branch 22.4: sound changes from Proto-22 to Proto-22.4 (c. 3,400 years ago)
+VL = â ê î ô û
+VT = á é í ó ú
+# --- Preprocessing ---
+H => h
+L => l
+F => f
+dh -> ð
+th -> θ
+hw -> ʍ
+# 1. Long vowels become short vowels with high tone.
+{VL} -> {VT}
+# 2. hw becomes f.
+ʍ -> f
+# 3. y at the start of a word becomes j (as in English "jam").
+y -> j / #_
+# --- Spelling ---
+ð -> dh
+θ -> th

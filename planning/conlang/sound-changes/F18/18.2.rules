@@ -1,0 +1,29 @@
+# Branch 18.2: sound changes from Proto-18 to Proto-18.2 (c. 5,600 years ago)
+V = a e i o u y á é í ó ú ý
+# --- Preprocessing ---
+T => t
+K => k
+hng -> ŋ̊
+ng -> ŋ
+hm -> m̥
+hn -> n̥
+ts -> ʦ
+# 1. The voiceless nasals become nasal + voiceless stop: hm > mp, hn > nt, hng > nk, also at the start of a word.
+m̥ -> mp
+n̥ -> nt
+ŋ̊ -> ŋk
+# 2. s becomes h.
+s -> h
+# 3. ts loses its stop and fills the gap as s (a chain shift).
+ʦ -> s
+# 4. The central vowel y merges with i.
+y -> i
+ý -> í
+# 5. l merges with r.
+l -> r
+# 6. A final r is lost.
+r -> 0 / _#
+# 7. k between vowels becomes a glottal stop (written ʔ).
+k -> ʔ / {V}_{V}
+# --- Spelling ---
+ŋ -> ng

@@ -1,0 +1,20 @@
+# Branch 22.3: sound changes from Proto-22 to Proto-22.3 (c. 3,200 years ago)
+V = a e i o u â ê î ô û ei ou
+# --- Preprocessing ---
+H => h
+L => l
+F => f
+dh -> ð
+th -> θ
+hw -> ʍ
+# 1. Long ê and ô become the diphthongs ei and ou.
+ê -> ei
+ô -> ou
+# 2. dh and th become z and s.
+ð -> z
+θ -> s
+# 3. h is lost at the start of a word, and hw becomes plain w.
+h -> 0 / #_
+ʍ -> w
+# 4. v between vowels becomes w.
+v -> w / {V}_{V}

@@ -1,0 +1,29 @@
+# Branch 18.3: sound changes from Proto-18 to Proto-18.3 (c. 4,200 years ago)
+V = a e i o u y á é í ó ú ý
+# --- Preprocessing ---
+T => t
+K => k
+hng -> ŋ̊
+ng -> ŋ
+hm -> m̥
+hn -> n̥
+ts -> ʦ
+# 1. The voiceless nasals gain voice and merge with m, n and ng.
+m̥ -> m
+n̥ -> n
+ŋ̊ -> ŋ
+# 2. kw becomes p.
+kw -> p
+# 3. ts becomes ch (as in English "church").
+ʦ -> č
+# 4. s becomes sh before i and y.
+s -> š / _i
+s -> š / _í
+s -> š / _y
+s -> š / _ý
+# 5. j (the y of English "yes") becomes z.
+j -> z
+# --- Spelling ---
+ŋ -> ng
+č -> ch
+š -> sh

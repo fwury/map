@@ -309,3 +309,370 @@ These are the words that reached Family 1, the Berkapkhē, the [[alawankhe]] and
 - **Branch 22.5** (about 1 million, around 65°N 22°E, in tundra and northern forest, partly herding) lives in thin, poor land, where Lamhankhē age faster and die younger. Its tense system has been rescaled: the "elder's life" now covers little more than a human grandparent's memory, and its speakers are mocked in the south for calling recent things ancient.
 - **Branch 22.3** (about 1.9 million, on the coasts around 40°N 35°E) is the only seagoing branch, and borrowed its sea vocabulary from its human neighbours.
 - **Branch 22.9** (about 21,000, in high mountain forest at 1,700 m around 47°N 32°E) belongs to scholars' retreats in the high valleys. It keeps the learned register more fully than any other branch and still recites archive texts in it.
+
+## The branches
+
+Family 22 is about 6,050 years old, but its speakers live five or six hundred years, and its branches are far closer than that age suggests. Lamhankhē pass a language on over few, very long generations, and a child learns it from parents and grandparents who are still alive and still correcting. Six thousand years of Lamhankhē speech have changed about as much as 1,500 to 2,000 years of human speech. The major branches stand to one another roughly as Spanish, Italian and Portuguese do: plainly one language family at first hearing, with the same pronouns, the same case endings and the same four vowel grades in the verb, and differing mostly in sound and in some new grammar learned from neighbours. Their proto-languages share about 90 % of a basic word list, and today's languages still share 75–85 %.
+
+The one exception is the north. A Lamhankhē who lives in thin land ages fast (see [[lamhankhe]]), and the speakers of 22.5, in tundra and poor northern forest, live perhaps half as long as those of the heartland. Their speech has changed about twice as fast, and 22.5 is the family's Romanian: the same language underneath, but worn and reshaped.
+
+**Subgrouping.** The heartland branches (22.1, 22.6, 22.8, 22.9) share the raising of long \**ô* to *û*; they stayed in or near the Lake Court country and in touch with it. 22.2 and 22.7, in the east, share the hardening of \**th* and \**dh* to *t* and *d*. The southeastern branches (22.3, 22.4), near the coasts, are a looser group: they share mainly an early loan for the sea, *gelwe*, from [[langfam-428n-0576e|Family 7]]'s coastal speakers (\**q'ilew*), and some scholars treat them as two separate lines. 22.5 left first, for the north.
+
+```
+Proto-22 (about 6,050 years ago, around 49°N 25°E)
+├── Northern            split about 4,500
+│   └── 22.5            Proto-22.5 about 3,800 (65°N 22°E)
+├── Eastern             split about 4,000
+│   ├── 22.2            Proto-22.2 about 2,900 (45°N 69°E)
+│   └── 22.7
+├── Southeastern        split about 4,000
+│   ├── 22.3            Proto-22.3 about 3,200 (40°N 35°E)
+│   └── 22.4            Proto-22.4 about 3,400 (50°N 36°E)
+└── Heartland           the Lake Court country
+    ├── 22.1            Proto-22.1 about 2,500, in the homeland
+    ├── 22.6, 22.8
+    └── 22.9            the scholars' retreats
+```
+
+The branch forms below are those of each branch's proto-language, derived from the family proto by ordered sound changes (files in `planning/conlang/sound-changes/F22/`). For 22.1 they are the household forms; its formal speech is closer still to the proto-language.
+
+### Comparing the branches
+
+A dagger (†) marks a word the branch replaced.
+
+| Meaning | Proto-22 | 22.1 | 22.2 | 22.3 | 22.4 | 22.5 |
+|---|---|---|---|---|---|---|
+| person | \**lâmwe* | *lâmwe* | *lâmwe* | *lâmwe* | *lámwe* | *lamwə* |
+| brief one | \**hwema* | *hwema* | *xwema* | *wema* | *fema* | *kwemə* |
+| monarch | \**ârnel* | *ârnel* | *ârnel* | *ârnel* | *árnel* | *arnel* |
+| guest | \**sîthe* | *sîdhe* | *sîte* | *sîse* | *síthe* | *sittə* |
+| head | \**dôma* | *dûma* | *dôma* | *douma* | *dóma* | *dommə* |
+| hand | \**halva* | *halva* | *halv* | *alva* | *halva* | *halbə* |
+| blood | \**êru* | *êru* | *êru* | *eiru* | *éru* | *errə* |
+| heart | \**hwîn* | *hwîn* | *xwîn* | *wîn* | *fín* | *kwin* |
+| breath, life | \**yêva* | *yêva* | *yêva* | *yeiwa* | *jéva* | *yebbə* |
+| oak | \**dêrva* | *dêrva* | *dêrv* | *deirva* | *dérva* | *derbə* |
+| lake | \**lûrna* | *lûrna* | *lûrn* | *lûrna* | *lúrna* | *lurnə* |
+| island | \**hôlma* | *hûlma* | *hôlm* | *oulma* | *hólma* | *holmə* |
+| stone | \**dhorm* | *dorm* | *dorm* | *zorm* | *dhorm* | *dorm* |
+| ice | \**thêl* | *thêl* | *têl* | *seil* | *thél* | *tel* |
+| sun | \**Hêlwe* | *hêlwe* | *hêlw* | *eilwe* | *hélwe* | *helwə* |
+| great moon | \**Lômi* | *lûmi* | *lômi* | *loumi* | *lómi* | *lommə* |
+| wolf | \**hwalm* | *hwalm* | *xwalm* | *walm* | *falm* | *kwalm* |
+| beaver | \**lôva* | *lûva* | *lôva* | *louwa* | *lóva* | *lobbə* |
+| fire | \**ruthe* | *rudhe* | *rute* | *ruse* | *ruthe* | *rutə* |
+| see | \**vith-* | *vith-* | *vit-* | *vis-* | *vith-* | *bit-* |
+| speak | \**hwil-* | *hwil-* | *xwil-* | *lesi-* † | *fil-* | *kwil-* |
+| sleep | \**fil-* | *fil-* | *fil-* | *fil-* | *nyúm-* † | *fil-* |
+| two | \**thâ* | *thâ* | *tâ* | *sâ* | *thá* | *ta* |
+| ten | \**dhanu* | *danu* | *danu* | *zanu* | *dhanu* | *danə* |
+
+Replacements: in 22.3, \**hwil-* "speak" became *wil-* and fell together with "come", so speakers made a new verb from \**lethi* "tongue", *lesi-*. In 22.4, "speak" became *fil-* and fell together with "sleep"; "speak" kept the form, and "sleep" became *nyúm-*, from *nyúme* "night". In 22.1 "beaver" fell together with \**lûva* "dugout boat"; both are *lûva*, and context keeps them apart.
+
+**Regular sound correspondences.**
+
+| Proto-22 | 22.1 | 22.2 | 22.3 | 22.4 | 22.5 |
+|---|---|---|---|---|---|
+| \**th* | *th*; *dh* between vowels | *t* | *s* | *th* | *t* |
+| \**dh* | *d* at the start; *dh* elsewhere | *d* | *z* | *dh* | *d* |
+| \**hw* | *hw* | *xw* | *w* | *f* | *kw* |
+| \**v* | *v* | *v* | *w* between vowels | *v* | *b* |
+| \**h* at the start | *h* | *h* | lost | *h* | *h* |
+| \**y* at the start | *y* | *y* | *y* | *j* | *y* |
+| \**ny*, \**ly* | *ny*, *ly* | *ny*, *ly* | *ny*, *ly* | *ny*, *ly* | *n*, *l* |
+| \**â ê î ô û* | *â ê î û û* | *â ê î ô û* | *â ei î ou û* | *á é í ó ú* (high tone) | short; the next consonant doubles before a vowel |
+| final short vowel | kept | lost after a liquid and a consonant | kept | kept | *ə* |
+
+### Branch 22.1
+
+*About 13.2 million speakers today · centred around 49°N 25°E, in the homeland · broadleaf and northern forest with lakes and wetlands, some dry scrub to the south (mean about 4 °C) · Proto-22.1 spoken about 2,500 years ago · forest tending, hunting and fishing, with orchards and small fields learned from human neighbours, in a region that is otherwise farmland.*
+
+22.1 is the branch of the Lake Courts, and the most conservative branch of a conservative family. Its court speech differs from the proto-language mainly in vocabulary; its household speech has made three small changes.
+
+**Sound changes.**
+1. \**dh* at the start of a word hardens to *d*: \**dhorm* > *dorm* (stone), \**dhûla* > *dûla* (winter), \**dhanu* > *danu* (ten).
+2. \**th* between vowels is voiced to *dh*: \**ruthe* > *rudhe* (fire), \**lethi* > *ledhi* (tongue).
+3. Long \**ô* is raised to *û*: \**dôma* > *dûma* (head), \**Lômi* > *lûmi* (the great moon). It merged with old *û*, so \**lôva* "beaver" and \**lûva* "dugout boat" are both *lûva*.
+
+The court register does not make these changes. A courtier says *dhorm* and *Lômi* as the proto-language did, and the household forms count as country speech.
+
+**Grammar.** All four tense grades and all five second-person forms survive. Three things are new.
+- **The court \**nâ*.** The pronoun for the eldest generation alive is used for any reigning monarch, whatever their age: a monarch is "eldest" by office. A young monarch addressed with *ne* "you, of my generation" has been insulted.
+- **Negation joined the verb.** The particle \**ul* fused with the verb as a prefix: *ul-vith* "does not see". Before the lengthened grade it is *ulâ-*, so that the negative itself shows that the event lies beyond memory: *ulâvâth* "no one ever saw".
+- **The rememberer.** Courts tracked who still remembered what (see the proto-language's *Speech and use*). 22.1 made of this a clause-final particle, *yirm* "remembers", followed by the name of a living witness: *Ârnelol sîm rel, yirm Thelvi* "The monarch gave the law (within my life), and Thelvi remembers it." It does not change the tense; it names the person whose death would change it.
+
+| Proto-22.1 (household) | Gloss | Translation |
+|---|---|---|
+| *Yenol rîvel ul-veth.* | I-ERG deer NEG-see.MY.LIFE | I did not see the deer (within my life). |
+| *Nâ wolen, yirm orwe.* | you.ELDEST come.ELDER.LIFE-2SG, remembers grandparent | You came (before I was born), Majesty, and a grandparent remembers it. |
+
+**The learned register.** In 22.1 the register is still alive as the courts' own speech. It keeps *q*, *x*, *ts* and final stops in recitation, and new words are still coined in it for law and astronomy, such as *qêlan-dôs* "star record", the court's list of the small moon's risings. Household speech keeps the softened forms (*hâr*, *sûga*, *gêlan*). Knowing which form to use, and when, is the first thing taught to a courtier's child.
+
+**New words.** The human farmers around the courts gave 22.1 the words of their fields, mostly from [[langfam-461n-0234e|Family 1]]: *kâsa* "grain" (Family 1 \**kʰaš*), *fûrda* "field" (\**pʰord*, with its first vowel treated as a long *ô* and raised), *tharuka* "ox" (\**taruka*). Orchards, which Lamhankhē do keep, took native names: *nyûl-ilmar* "berry forest", an orchard.
+
+**Speech and use.**
+- **A death lengthens.** When an old courtier dies, a herald reads out the events that now pass into the lengthened grade, and the archive's verbs are changed. The ceremony is called, in court words, *Ilmar dôma*, "the forest loses a head".
+- **Two speeds.** Court speech is slower than household speech, and a courtier who answers a ruling within the day is thought to be flattering.
+
+**Words.**
+
+| Proto-22 | 22.1 | Meaning |
+|---|---|---|
+| \**lâmwe* | *lâmwe* | person |
+| \**sîthe* | *sîdhe* | guest |
+| \**dôma* | *dûma* | head |
+| \**ilin* | *ilin* | eye |
+| \**halva* | *halva* | hand |
+| \**hwîn* | *hwîn* | heart |
+| \**ilmar* | *ilmar* | forest |
+| \**dêrva* | *dêrva* | oak |
+| \**hwirl* | *hwirl* | birch |
+| \**lûrna* | *lûrna* | lake |
+| \**hôlma* | *hûlma* | island |
+| \**dhorm* | *dorm* | stone |
+| \**dhûla* | *dûla* | winter |
+| \**Hêlwe* | *hêlwe* | sun |
+| \**Lômi* | *lûmi* | the great moon; a month |
+| \**ôlwe* | *ûlwe* | year |
+| \**dhûrva* | *dûrva* | elk |
+| \**lôva* | *lûva* | beaver |
+| \**ruthe* | *rudhe* | fire |
+| \**vith-* | *vith-* | see |
+| \**hwil-* | *hwil-* | speak |
+| \**nyir-* | *nyir-* | die, "pass beyond" |
+
+### Branch 22.2
+
+*About 6.5 million speakers today · centred around 45°N 69°E, far east of the homeland, among the human speakers of [[langfam-428n-0576e|Family 7]]'s branch 7.1 · conifer and broadleaf forest, with some scrub and forest-steppe, partly on the coast · Proto-22.2 spoken about 2,900 years ago · forest tending and hunting, with clerks, archivists and witnesses in human towns.*
+
+22.2 lives in and around the old Retachiw lake country, among human farmers who wrote everything down. It is the family's literate branch.
+
+**Sound changes.**
+1. \**th* and \**dh* become the stops *t* and *d*: \**thêl* > *têl* (ice), \**dhorm* > *dorm* (stone), \**vith-* > *vit-* (see). The same change happened in 22.7, its eastern sister.
+2. \**hw* hardens to *xw*, with the *x* of Scottish *loch*: \**hwalm* > *xwalm* (wolf), \**hwema* > *xwema* (brief one). The sound *x* came into household speech from the learned register and from Family 7, and *hw* moved onto it.
+3. A short final vowel is lost after a liquid and a consonant: \**halva* > *halv* (hand), \**lûrna* > *lûrn* (lake), \**Hêlwe* > *hêlw* (sun). Other final vowels stay: \**dôma* > *dôma*. The heavy endings sound like those of Family 7.
+
+**Grammar.**
+- **A fifth tense: "beyond memory, but written".** As Family 7's article already records, 22.2 built a new tense on the 7.1 written suffix (Family 7 \**-gitz*, 7.1 *-yitz*). It is the lengthened grade with the suffix *-îts*: *vâtîts* "was seen, beyond memory, and it is written". The *ts* is a learned sound, kept because the suffix came with writing. In 22.2 courts it ranks above the plain lengthened grade, which now means legend: something no one remembers and no one wrote.
+- **Split ergativity.** Family 7 marks the doer of a transitive verb only in the perfective. 22.2, spoken by many bilinguals, came to mark it only in the past grades. In the present grade the doer is bare, like the object: *Yen lûrn vit* "I see the lake", but *Yenol rîvel vet* "I saw the deer".
+- **Endings kept.** The loss of final vowels touched nouns, not endings, since case endings were felt as separate parts: *lûrn* "lake", but *lûrnalan* "in the lake".
+
+| Proto-22.2 | Gloss | Translation |
+|---|---|---|
+| *Yen lûrn vit.* | I lake see.NOW | I see the lake. |
+| *Ârnelol sîm lâmwetî râlîts.* | monarch-ERG law person-PL.DAT give.BEYOND-WRIT | The monarch gave the law to the people (beyond memory, but written). |
+
+**The learned register.** In 22.2 the register met writing, and became a written language: the *Xwâlvê* (from \**Hwâlvê*) is written in the script of the human towns, and archive copies are made in it. Its learned sounds are fully alive, and *x* and *ts* spread from it into ordinary speech. A record in the *Xwâlvê* is the strongest proof a 22.2 court knows.
+
+**New words.** From Family 7: *xêt* "barley" (\**xet*) and the vocabulary of fields, tax and contract. From Retachiw, in this area and in the empire's time: *gîts* "a writing, a record" (Retachiw *gits*), the source of the new tense's meaning, and words for scribe and seal.
+
+**Speech and use.**
+- **Witnesses for hire.** Like the Lamhankhē of Family 7's branch 7.3, 22.2 speakers are paid to vouch for old events in human disputes. A 22.2 witness who can also show a record speaks with *-îts*, and the case ends.
+- **The e-grade grievance.** 22.2 speakers speak of whole human kingdoms in the e-grade, "within my life". In the towns of 7.1 this is heard as contempt, and polite 22.2 clerks use the lengthened grade of human history in human company, against their own grammar.
+
+**Words.**
+
+| Proto-22 | 22.2 | Meaning |
+|---|---|---|
+| \**lâmwe* | *lâmwe* | person |
+| \**hwema* | *xwema* | brief one |
+| \**sîthe* | *sîte* | guest |
+| \**halva* | *halv* | hand |
+| \**lethi* | *leti* | tongue |
+| \**hwîn* | *xwîn* | heart |
+| \**dêrva* | *dêrv* | oak |
+| \**hwirl* | *xwirl* | birch |
+| \**lûrna* | *lûrn* | lake |
+| \**hôlma* | *hôlm* | island |
+| \**dhorm* | *dorm* | stone |
+| \**thêl* | *têl* | ice |
+| \**sêlva* | *sêlv* | frost |
+| \**Hêlwe* | *hêlw* | sun |
+| \**thûr* | *tûr* | wind |
+| \**ôlwe* | *ôlw* | year |
+| \**dhûrva* | *dûrv* | elk |
+| \**hwalm* | *xwalm* | wolf |
+| \**ruthe* | *rute* | fire |
+| \**thir-* | *tir-* | go |
+| \**vith-* | *vit-* | see |
+| \**hwil-* | *xwil-* | speak |
+
+### Branch 22.3
+
+*About 1.9 million speakers today · centred around 40°N 35°E, on the southern coasts · broadleaf and conifer forest with patches of temperate rainforest, 80 % within reach of the sea (mean about 11 °C) · Proto-22.3 spoken about 3,200 years ago · fishing, sailing and coastal trade, with forest tending inland.*
+
+22.3 is the family's only seagoing branch. Its ancestors came down to the coast from the forests and learned the sea from human neighbours, the speakers of Family 7's branch 7.6 and the Berkapkhē of [[langfam-448n-0251e|Family 11]]'s branch 11.6.
+
+**Sound changes.**
+1. Long \**ê* and \**ô* become the diphthongs *ei* and *ou*: \**thêl* > *seil* (ice), \**dôma* > *douma* (head).
+2. \**dh* and \**th* become *z* and *s*: \**dhorm* > *zorm* (stone), \**ruthe* > *ruse* (fire).
+3. *h* is lost at the start of a word, and \**hw* becomes plain *w*: \**halva* > *alva* (hand), \**Hêlwe* > *eilwe* (sun), \**hwalm* > *walm* (wolf). \**hwil-* "speak" fell together with \**wil-* "come", and was replaced (see above).
+4. \**v* between vowels becomes *w*: \**yêva* > *yeiwa* (breath), \**lûva* > *lûwa* (boat).
+
+**Grammar.**
+- **Seaward and landward.** Two new cases grew from nouns in the locative: *-gelwan* "seaward", from *gelwe* "sea" with \**-lan*, and *-ilman* "landward", from \**ilm* "tree", that is "toward the trees". They are used with verbs of motion and of facing: *Walm-ilman sir* "The wolf goes inland."
+- **The brief one aboard.** Lamhankhē crewed with humans, and the "brief one" pronoun *wen* became the ordinary "you" for any shipmate, Lamhankhē or human, and lost its sting. Generation pronouns are kept for kin and for anyone met on land.
+- **Shorter pauses.** The grammar of slowness thinned. The proto-language's long pause between clauses is gone in 22.3, and clauses are joined by a new particle, *ei* "and then" (from \**êva* "day", via "next day").
+
+| Proto-22.3 | Gloss | Translation |
+|---|---|---|
+| *Yenol lûwa-gelwan vis.* | I-ERG boat-SEAWARD see.NOW | I see the boat out to sea. |
+| *Wenol yalm lirv, ei sir!* | you.SHIPMATE-ERG fish take.NOW, then go.NOW | Take the fish, shipmate, and go! |
+
+**The learned register.** It dwindled. The courts were far away, and seafarers had no archives. What survives is star lore: the register's star names are used for steering, in household shape, and *dous* (\**dôs*) "star" also means "a heading". A few oath words remain for sealing cargo bargains.
+
+**New words.** The sea came from the human neighbours, with Family 7's ejective *q'* heard as *g* and *x* as *h*: *gelwe* "sea" (Family 7 \**q'ilew*, 7.6 *q'elw*), *gelwo* "ship" (7.6 *q'elw-oh* "sea-house"), *froha* "salt" (7.6 *prox*). Seals, gulls and tides were named from native roots: *louwa-gelwe* "sea-beaver", a seal.
+
+**Speech and use.**
+- **A pause can drown.** On deck an answer must come at once, and 22.3 speakers are thought rude and hurried by the heartland.
+- **Stars as witnesses.** A bargain made at sea is sworn "under the stars" in register words, since no court is near.
+
+**Words.**
+
+| Proto-22 | 22.3 | Meaning |
+|---|---|---|
+| \**lâmwe* | *lâmwe* | person |
+| \**hwema* | *wema* | brief one |
+| \**sîthe* | *sîse* | guest |
+| \**dôma* | *douma* | head |
+| \**halva* | *alva* | hand |
+| \**êru* | *eiru* | blood |
+| \**hwîn* | *wîn* | heart |
+| \**yêva* | *yeiwa* | breath, life |
+| \**dêrva* | *deirva* | oak |
+| \**vêna* | *veina* | hazel |
+| \**hôlma* | *oulma* | island |
+| \**ruvar* | *ruwar* | river |
+| \**dhorm* | *zorm* | stone |
+| \**thêl* | *seil* | ice |
+| \**Hêlwe* | *eilwe* | sun |
+| \**êva* | *eiwa* | day |
+| \**yalm* | *yalm* | fish |
+| \**rêna* | *reina* | net |
+| \**lûva* | *lûwa* | dugout boat; boat |
+| \**ruthe* | *ruse* | fire |
+| \**thir-* | *sir-* | go |
+| \**vith-* | *vis-* | see |
+
+### Branch 22.4
+
+*About 1.1 million speakers today · centred around 50°N 36°E, on cold northern coasts · conifer and broadleaf forest with forest-steppe, half of it within reach of the sea (mean about 4.5 °C) · Proto-22.4 spoken about 3,400 years ago · forest tending and fishing, with some herding.*
+
+22.4 lives beside the Berkapkhē of [[langfam-448n-0251e|Family 11]]'s branch 11.4 and the seal people, the [[hemgawi|Hemgawi]], on their northern shores. It is the family's tonal branch.
+
+**Sound changes.**
+1. **Long vowels become short vowels with high tone**, marked with an acute: \**lâmwe* > *lámwe* (person), \**Lômi* > *lómi* (the great moon). Speakers had always held long vowels on a higher pitch; when the length was lost, the pitch remained.
+2. \**hw* becomes *f*: \**hwalm* > *falm* (wolf), \**hwîn* > *fín* (heart). \**hwil-* "speak" fell together with \**fil-* "sleep".
+3. \**y* at the start of a word becomes *j*, as in English *jam*: \**yêva* > *jéva* (breath), \**yalm* > *jalm* (fish).
+
+**Grammar.**
+- **Tone as tense.** The lengthened grade became a high-tone grade: *váth-* "saw, beyond memory", against *vith-*, *veth-*, *voth-*. Every plural ending also had a long vowel, so plurals now end in a high tone: absolutive *-í*, ergative *-úl*, and the verb's plural agreement *-mí*, *-ní*, *-í*. Speakers hear high tone as "many, or far": a single tone marks both plural and remote time.
+- **Three-way marking.** The Berkapkhē mark the doer, the intransitive subject and the object each in its own way. Bilinguals in 22.4 began to mark a definite object with the dative *-the*, so that 22.4, like Family 7's 7.6 farther west, now has three ways of marking. The pattern is areal.
+- **"Sleep" replaced.** After the merger of "speak" and "sleep", *fil-* kept "speak", and "sleep" became *nyúm-*, "to night", from *nyúme*.
+
+| Proto-22.4 | Gloss | Translation |
+|---|---|---|
+| *Jenol dóma-the veth.* | I-ERG head-DEF.OBJ see.MY.LIFE | I saw the head (that one). |
+| *Árnelol sím lámwethí rál.* | monarch-ERG law person-PL.DAT give.BEYOND | The monarch gave the law to the people (beyond living memory). |
+
+**The learned register.** It was lost as a register, but its words came back by another road. The Berkapkhē had long ago borrowed Lake Court words in their own shape, and 22.4 took some of them back from 11.4: *tus* "star (in reckoning)" beside native *dós*, and *tsuq-* "reckon, keep a tally", with the Berkapkhē sounds kept. Scholars in the heartland find this comic: 22.4 counts with its own word, returned by strangers.
+
+**New words.** From the Hemgawi came the words for seals and their pelts, which matter on that coast more than anywhere: *húska* "a pelt that is a self", the living skin a Hemgawi takes off on land, never used for an animal's hide; and *húska-lirv* "pelt-taker", the worst name one can give a person. The sea word *gelwe* (Family 7 \**q'ilew*) is shared with 22.3. Herding words were built from *rível* "deer": *rível-síthe* "guest deer", a tame deer.
+
+**Speech and use.**
+- **Never the pelt.** 22.4 speakers never speak of a Hemgawi pelt in the e-grade "within my life" unless the owner is present, since it may sound as if the speaker had seen it taken off, and so knew where it was kept.
+- **Singing tense.** Because tone carries tense, 22.4 songs keep the pitch of words, and an old song sung to a new tune can change which events it calls remote.
+
+**Words.**
+
+| Proto-22 | 22.4 | Meaning |
+|---|---|---|
+| \**lâmwe* | *lámwe* | person |
+| \**hwema* | *fema* | brief one |
+| \**ârnel* | *árnel* | monarch |
+| \**dôma* | *dóma* | head |
+| \**êru* | *éru* | blood |
+| \**hwîn* | *fín* | heart |
+| \**yêva* | *jéva* | breath, life |
+| \**dêrva* | *dérva* | oak |
+| \**lûrna* | *lúrna* | lake |
+| \**thêl* | *thél* | ice |
+| \**fîn* | *fín* | snow |
+| \**Hêlwe* | *hélwe* | sun |
+| \**Lômi* | *lómi* | the great moon; a month |
+| \**nyûme* | *nyúme* | night |
+| \**rîvel* | *rível* | deer |
+| \**hwalm* | *falm* | wolf |
+| \**yalm* | *jalm* | fish |
+| \**lûva* | *lúva* | dugout boat |
+| \**yirm-* | *jirm-* | remember |
+| \**hwil-* | *fil-* | speak |
+| \**yim-* | *jim-* | eat |
+
+### Branch 22.5
+
+*About 1.0 million speakers today · centred around 65°N 22°E, far north of the homeland · tundra and cold conifer forest, partly on the coast (mean about −2 °C, very dry) · Proto-22.5 spoken about 3,800 years ago · herding of tame deer, with hunting, fishing and gathering.*
+
+22.5 lives in thin, poor land, where Lamhankhē age faster and die younger, perhaps at two or three centuries. Its speech has changed about twice as fast as the heartland's, and it is the most changed branch in sound and in grammar.
+
+**Sound changes.**
+1. \**hw* hardens to *kw*: \**hwalm* > *kwalm* (wolf), \**hwema* > *kwemə* (brief one).
+2. The soft fricatives harden: \**v* > *b*, \**dh* > *d*, \**th* > *t*: \**velm* > *belm* (bone), \**dhorm* > *dorm* (stone), \**thêl* > *tel* (ice).
+3. \**ny* and \**ly* lose their palatal quality: \**nyelm* > *nelm* (spruce), \**lyuva* > *lubə* (ear).
+4. **Length moves to the consonant.** A long vowel before a single consonant and a vowel becomes short, and the consonant is doubled: \**yêva* > *yebbə* (breath), \**rîvel* > *ribbel* (deer), \**Lômi* > *lommə* (the great moon). This is how Swedish and Norwegian rebalanced their syllables.
+5. Other long vowels become short: \**lûrna* > *lurnə* (lake), \**hwîn* > *kwin* (heart).
+6. A final vowel after the first syllable is reduced to *ə* (the vowel of English *about*): \**halva* > *halbə* (hand).
+
+**Grammar.**
+- **Tenses rescaled.** As the family article notes, the o-grade, "within an elder's life", now covers little more than what a grandparent remembers, and the lengthened grade, now marked by a short *a* and a doubled consonant (*batt-* before a vowel, from \**vâth-*), covers anything older than about a century. Southern Lamhankhē mock 22.5 speakers for "calling yesterday ancient".
+- **Fewer generations.** Short lives leave fewer generations alive at once. The pronoun of the eldest generation, \**nâ*, has died out, and the kin terms above the grandparent merged into one, *anwə* "ancestor" (from \**ânwe*).
+- **A new plural.** Rule 6 wore the plural ending \**-î* down to *-ə*, like any final vowel. The collective *-ar*, which the proto-language had in \**ilmar* "many trees, forest", became the plural: *lamwar* "people", *ribbelar* "deer (many)".
+
+| Proto-22.5 | Gloss | Translation |
+|---|---|---|
+| *Orwel ribbel bot.* | grandparent-ERG deer see.ELDER.LIFE | A grandparent saw the deer (within a grandparent's memory). |
+| *Arnelol sim lamwartə ral.* | monarch-ERG law person-PL-DAT give.BEYOND | The monarch gave the law to the people (more than a century ago). |
+
+**The learned register.** Lost. No archives survived in the north. A few household words live on as herders' charm words: *har* "god", and *kiggə* (\**kîgu*) "a charm, a spell said over the herd".
+
+**New words.** Words for herding and the tundra were made from old roots: *ribbel-sittə* "guest deer", a tame deer; *ribbel-lurnə* "deer lake", a summer pasture; *fin-dorm* "snow-stone", hard crust; *tel-ewə* "ice water", meltwater.
+
+**Speech and use.**
+- **Faster speech.** 22.5 speakers pause less and answer sooner. Heartland Lamhankhē call them hasty, and humans find them the easiest Lamhankhē to deal with.
+- **Counting the years honestly.** Because their lives are shorter, 22.5 speakers greet with smaller numbers: *Mur olwə!* "Three years!" is already a long absence.
+
+**Words.**
+
+| Proto-22 | 22.5 | Meaning |
+|---|---|---|
+| \**lâmwe* | *lamwə* | person |
+| \**hwema* | *kwemə* | brief one |
+| \**sîthe* | *sittə* | guest |
+| \**dôma* | *dommə* | head |
+| \**lyuva* | *lubə* | ear |
+| \**halva* | *halbə* | hand |
+| \**velm* | *belm* | bone |
+| \**êru* | *errə* | blood |
+| \**yêva* | *yebbə* | breath, life |
+| \**nyelm* | *nelm* | spruce |
+| \**vêna* | *bennə* | hazel |
+| \**lûrna* | *lurnə* | lake |
+| \**dhorm* | *dorm* | stone |
+| \**dhûla* | *dullə* | winter |
+| \**Lômi* | *lommə* | the great moon; a month |
+| \**nyûme* | *nummə* | night |
+| \**rîvel* | *ribbel* | deer |
+| \**dhûrva* | *durbə* | elk |
+| \**hwalm* | *kwalm* | wolf |
+| \**lôva* | *lobbə* | beaver |
+| \**vith-* | *bit-* | see |
+| \**nyir-* | *nir-* | die, "pass beyond" |
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 22.6 | 300,000 | 38°N 15°E | Mediterranean woodland on the coast; forest tending among farmers | Heartland. Vowel length became stress, so the lengthened grade is a stressed root: *vath-* against unstressed *veth-* |
+| 22.7 | 150,000 | 48°N 61°E | broadleaf forest and forest-steppe | Eastern, sister of 22.2: *th*, *dh* > *t*, *d*, but kept final vowels and has no written tense |
+| 22.8 | 56,000 | 47°N 16°E | broadleaf forest, inside the Alawankhē forest | Heartland. Took from its old allies, the [[alawankhe]] of [[langfam-500n-0165e|Family 42]], a final particle *he* for speech said in the forest power's hearing, used out of courtesy, since Lamhankhē cannot feel it |
+| 22.9 | 21,000 | 47°N 32°E | high boreal forest at about 1,700 m; scholars' retreats | Heartland. Keeps the learned register more fully than any other branch and still recites archive texts in it; uvular *q* has entered even household speech |

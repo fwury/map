@@ -1,0 +1,26 @@
+# Branch 18.1: sound changes from Proto-18 to Proto-18.1 (c. 4,600 years ago)
+V = a e i o u y á é í ó ú ý
+# --- Preprocessing: lower-case names; one symbol per sound (spelling only) ---
+T => t
+K => k
+hng -> ŋ̊
+ng -> ŋ
+hm -> m̥
+hn -> n̥
+ts -> ʦ
+# 1. Between vowels, b and g become the fricatives v and gh (as in Dutch "dag"), and d becomes r.
+b -> v / {V}_{V}
+g -> ɣ / {V}_{V}
+d -> r / {V}_{V}
+# 2. Then p, t and k between vowels are voiced to b, d and g (a chain shift: the new b d g do not merge with the old).
+p -> b / {V}_{V}
+t -> d / {V}_{V}
+k -> g / {V}_{V}
+# 3. ts loses its stop and merges with s.
+ʦ -> s
+# --- Back to the family's spelling ---
+ŋ̊ -> hng
+ŋ -> ng
+m̥ -> hm
+n̥ -> hn
+ɣ -> gh

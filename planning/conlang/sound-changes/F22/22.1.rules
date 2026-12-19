@@ -1,0 +1,17 @@
+# Branch 22.1: sound changes from Proto-22 to Proto-22.1 (household speech, c. 2,500 years ago)
+V = a e i o u â ê î ô û
+# --- Preprocessing: lower-case names; one symbol per sound (spelling only) ---
+H => h
+L => l
+F => f
+dh -> ð
+th -> θ
+# 1. dh at the start of a word hardens to d.
+ð -> d / #_
+# 2. th between vowels is voiced to dh.
+θ -> ð / {V}_{V}
+# 3. Long ô is raised to û.
+ô -> û
+# --- Back to the family's spelling ---
+ð -> dh
+θ -> th

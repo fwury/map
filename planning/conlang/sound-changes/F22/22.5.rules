@@ -1,0 +1,35 @@
+# Branch 22.5: sound changes from Proto-22 to Proto-22.5 (c. 3,800 years ago)
+V = a e i o u ə
+C = p b t d k g f v θ ð s h m n ɲ ʎ l r w ʍ y
+# --- Preprocessing ---
+H => h
+L => l
+F => f
+dh -> ð
+th -> θ
+hw -> ʍ
+ny -> ɲ
+ly -> ʎ
+# 1. hw hardens to kw.
+ʍ -> kw
+# 2. The soft fricatives harden: v > b, dh > d, th > t.
+v -> b
+ð -> d
+θ -> t
+# 3. ny and ly lose their palatal quality.
+ɲ -> n
+ʎ -> l
+# 4. A long vowel before a single consonant and a vowel becomes short, and the consonant is doubled.
+â({C})(?={V}) => a\1\1
+ê({C})(?={V}) => e\1\1
+î({C})(?={V}) => i\1\1
+ô({C})(?={V}) => o\1\1
+û({C})(?={V}) => u\1\1
+# 5. Other long vowels become short.
+â -> a
+ê -> e
+î -> i
+ô -> o
+û -> u
+# 6. A final vowel after the first syllable is reduced to ə.
+({V}[^#aeiouə-]+)[aeiou]# => \1ə#

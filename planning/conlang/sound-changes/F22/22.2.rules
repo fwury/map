@@ -1,0 +1,26 @@
+# Branch 22.2: sound changes from Proto-22 to Proto-22.2 (c. 2,900 years ago)
+V = a e i o u â ê î ô û
+VS = a e i o u
+Liq = l r
+C = p b t d k g f v θ ð s h m n ɲ ʎ l r w ʍ y
+# --- Preprocessing ---
+H => h
+L => l
+F => f
+dh -> ð
+th -> θ
+hw -> ʍ
+ny -> ɲ
+ly -> ʎ
+rr -> ř
+# 1. th and dh become stops t and d.
+θ -> t
+ð -> d
+# 2. hw hardens to xw (x as in Scottish loch).
+ʍ -> xw
+# 3. A short final vowel is lost after a liquid and a consonant.
+{VS} -> 0 / {Liq}{C}_#
+# --- Spelling ---
+ɲ -> ny
+ʎ -> ly
+ř -> rr
