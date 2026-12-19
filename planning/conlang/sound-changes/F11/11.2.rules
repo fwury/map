@@ -1,0 +1,35 @@
+# Branch 11.2 (the west, among Family 1), from Proto-Family 11
+C = p t k kw q qw ʔ p' t' k' k'w q' q'w ts tł ch ts' tł' ch' s ł sh x xw x̱ x̱w ḥ h s' ł' x̱' ʕ m n w r l y b d g gw dz dl j z
+U = q qw q' q'w x̱ x̱w x̱'
+Ej = p' t' k' k'w q' q'w ts' tł' ch' s' ł' x̱'
+Vd = b d g gw ɢ ɢw dz dl j z l ɣ
+- -> 0
+T -> t
+
+# 1. (Western) The pharyngeals are lost: ḥ becomes h, ʕ disappears
+ḥ -> h
+ʕ -> 0
+# 2. Next to a uvular, i is lowered to e and u to o
+i -> e / {U}_
+i -> e / _{U}
+u -> o / {U}_
+u -> o / _{U}
+# 3. Ejectives become voiced
+{Ej} -> {Vd}
+# 4. The uvulars merge with the velars
+ɢw -> gw
+ɢ -> g
+qw -> kw
+q -> k
+x̱w -> xw
+x̱ -> x
+# 5. The laterals become plain: tł > tl, ł > l, dl > l
+tł -> tl
+dl -> l
+ł -> l
+# 6. A glottal stop at the start of a word is lost
+ʔ -> 0 / #_
+# 7. A final t after another voiceless obstruent is lost; a final d after one becomes t
+POb = p k x s
+t -> 0 / {POb}_#
+d -> t / {POb}_#

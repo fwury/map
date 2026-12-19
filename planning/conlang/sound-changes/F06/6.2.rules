@@ -1,0 +1,59 @@
+# Branch 6.2 (the western coasts), from Proto-Family 6
+# While the rules run, an accented vowel is written as a capital letter.
+Va = á é í ó ú ą́ ę́ į́ ǫ́ ų́
+VA = A E I O U Ą Ę Į Ǫ Ų
+Vn = ą ę į ǫ ų
+Vno = a e i o u
+VnA = Ą Ę Į Ǫ Ų
+VoA = A E I O U
+V = a e i o u ą ę į ǫ ų A E I O U Ą Ę Į Ǫ Ų
+F = e i E I y
+C = p b t d k g kw ' ts s h m n ny r l w y č ŋ
+{Va} -> {VA}
+
+# 1. Nasal vowels lose their nasality at the end of a word
+{Vn} -> {Vno} / _#
+# 2. Elsewhere a nasal vowel becomes a vowel plus a nasal consonant before the next consonant
+({Vn}|{VnA})(?={C}) => \1N
+{VnA} -> {VoA}
+{Vn} -> {Vno} / _N
+Ny -> nj
+N -> m / _p
+N -> m / _b
+N -> ŋ / _k
+N -> ŋ / _g
+N -> ŋ / _w
+N -> 0 / _n
+N -> 0 / _m
+N -> nd / _r
+N -> 0 / _ny
+N -> n
+# 3. The old h is lost
+h -> 0
+# 4. The glottal stop is lost; two like vowels that meet become one long vowel
+' -> 0
+Ii -> Ī
+# 5. s becomes h (but not after a nasal)
+s -> h / #_
+s -> h / {V}_
+# 6. Voiceless stops are voiced after a nasal and between vowels
+p -> b / {V}_{V}
+t -> d / {V}_{V}
+k -> g / {V}_{V}
+p -> b / m_
+t -> d / n_
+k -> g / ŋ_
+# 7. Velars and t become č before front vowels
+g -> j / _{F}
+k -> č / _{F}
+d -> j / #_{F}
+t -> č / _{F}
+kw -> p
+ŋj -> nj
+# 8. Final vowels: e > i, o > u
+e -> i / _#
+o -> u / _#
+# 9. Stress moves to the next-to-last syllable; it is no longer written
+{VoA} -> {Vno}
+{VnA} -> {Vno}
+Ī -> ī

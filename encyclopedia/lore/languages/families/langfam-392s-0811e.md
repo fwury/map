@@ -283,3 +283,323 @@ Family 41 took \**bę́ra* (grain) and \**kísu* (digging stick) in return. Word
 - **Branch 6.3** (about 30 million, in tropical forest around 13°S 84°E) turned its pitch accent into a system of two tones, and widened the possessed form to cover what is done in dreams.
 - **Branch 6.4** (about 6.6 million, on the coast around 29°S 101°E) lives beside [[langfam-317s-1021e|Family 41]] and shares its harvest blessings and its custom of never praising crops or children.
 - **The southern branches** (6.5, 6.7 and 6.8, a little over half a million speakers together, on cold coasts around 49–53°S) made words for snow and ice from "light rain" and "stone water".
+
+## The branches
+
+The family is about 5,650 years old, about the age of Indo-European when its eastern and western branches first parted. Its branches have drifted about as far apart as Sanskrit and Old Norse: they are plainly related through regular sound laws and shared oddities of grammar, but no two of them can be understood by each other's speakers. Distant branches share perhaps 30–50 % of their basic vocabulary. Each branch has replaced many of the old words; the table below shows only words that survive everywhere.
+
+Two old irregularities give the relationship away in every branch. The first is the possessed prefix \**'í-*, which took the accent from the root. Every branch still shows the theft, each in its own way: in 6.1 the root loses its breath (see below), in 6.3 the root goes low, in 6.4 its vowel stays short. The second is the nasal plural, which survives as a nasal ending in 6.1 and 6.4, as nasal harmony in 6.3, and in 6.2 only as fossils in a few pronouns.
+
+**Subgrouping.** The branches fall into three groups, by geography and by shared innovations. The tropical branch 6.3 left first, northward into the forests. The western coasts (6.2 and 6.9) parted next; both lost nasality at the ends of words. The rest stayed in the south and east. They share a layer of cattle words borrowed from [[langfam-406s-1216e|Family 4]] before they split, such as \**kúru* (cattle), and so did not separate until after Family 4's herders arrived.
+
+```
+Proto-Family 6 (about 5,650 years ago)
+├── 6.3 Northern (left about 5,000 years ago; Proto-6.3 about 3,400)
+├── Western (about 4,700)
+│   ├── 6.2 (Proto-6.2 about 3,600)
+│   └── 6.9 (split off about 3,200)
+└── Southeastern (about 4,300)
+    ├── 6.1 (Proto-6.1 about 3,000)
+    ├── Eastern (about 3,900)
+    │   ├── 6.4 (Proto-6.4 about 2,600)
+    │   └── 6.6
+    └── Southern (about 3,600)
+        ├── 6.5
+        ├── 6.7
+        └── 6.8
+```
+
+### Comparing the branches
+
+| Meaning | Proto | 6.1 | 6.2 | 6.3 | 6.4 |
+|---|---|---|---|---|---|
+| person | \**rúno* | *rúno* | *runu* | *rúnù* | *rūn* |
+| man | \**dúse* | *ðúse* | *duhi* | *dúsì* | *ɗūs* |
+| woman | \**yą́ni* | *yą́ne* | *yani* | *yą́nį̀* | *yān* |
+| child | \**kóri* | *kǿre* | *kori* | *kórì* | *kōr* |
+| god | \**'ásiwa* | *'ǽʃiwa* | *ahiwa* | *ásìwà* | *āsiu* |
+| head | \**póku* | *póhko* | *pogu* | *fókù* | *pōk* |
+| eye | \**tíri* | *tíre* | *čiri* | *tírì* | *tīr* |
+| ear | \**kwą́ne* | *kwą́ne* | *pani* | *kpą́nį̀* | *kwān* |
+| hand; five | \**mą́ka* | *mą́hka* | *maŋga* | *mą́ką̀* | *māŋk* |
+| foot | \**tési* | *téʃe* | *čehi* | *tésì* | *tēs* |
+| blood; red | \**'íri* | *'íre* | *iri* | *írì* | *īr* |
+| water | \**bę́to* | *vę́hto* | *bendu* | *bę́tų̀* | *ɓēnt* |
+| sun | \**tę́wa* | *tę́wa* | *čeŋwa* | *tę́wą̀* | *tēŋ* |
+| star | \**pí'i* | *pí'e* | *pī* | *fíí* | *pīi* |
+| fire | \**dę́ka* | *ðę́hka* | *jeŋga* | *dę́ką̀* | *ɗēŋk* |
+| stone | \**kwépa* | *kwéhpa* | *peba* | *kpéfà* | *kwēp* |
+| grain | \**bę́ra* | *vę́ra* | *bendra* | *bę́ną̀* | *ɓēnd* |
+| house | \**'ę́to* | *'ę́hto* | *endu* | *ę́tų̀* | *ēnt* |
+| dog | \**kawíni* | *kawíne* | *kawini* | *kàwínì* | *kawīn* |
+| see | \**tíne* | *tíne* | *čini* | *tínì* | *tīn* |
+| die | \**ką́to* | *ką́hto* | *kandu* | *ką́tų̀* | *kānt* |
+| dream | \**'óme* | *'óme* | *omi* | *ómì* | *ōm* |
+
+The main regular correspondences:
+
+| Proto | 6.1 | 6.2 | 6.3 | 6.4 |
+|---|---|---|---|---|
+| \**b*, \**d*, \**g* | *v*, *ð*, *ɣ* | *b*, *d*, *g*; *j* before *e*, *i* (for *d* only at the start of a word) | *b*, *d*, *g*; *m*, *n*, *ŋ* after a nasal vowel | *ɓ*, *ɗ*, *g* |
+| \**p*, \**t*, \**k* | *p*, *t*, *k*; *hp*, *ht*, *hk* after the accent | *b*, *d*, *g* between vowels; *t*, *k* > *č* before *e*, *i* | *f*, *t*, *k* | *p*, *t*, *k* |
+| \**kw* | *kw* | *p* | *kp* | *kw* |
+| \**s* | *s*; *ʃ* before *i* | *h* | *s* | *s* |
+| \**h* | *h*; *x* before back vowels | lost | *h* | *h* |
+| \**'* (glottal stop) | *'* | lost | lost; the next vowel is high | lost |
+| \**ą* (nasal vowel) | *ą* | *an*, *aŋ*, *am* before a consonant; *a* at the end | *ą*, and the nasality spreads | *an* |
+| final \**-i*, \**-u* | *-e*, *-o* | *-i*, *-u* (\**-e*, \**-o* raised to them) | *-ì*, *-ù* | lost |
+| the accent | pitch accent | stress on the next-to-last syllable | high tone | a long vowel |
+
+### Branch 6.1
+
+*About 50 million speakers · centred around 35°S 82°E, the homeland · Mediterranean woodland and scrub, with broadleaf forest to the south · Proto-6.1 spoken about 3,000 years ago · rain-fed farmers of grain and oil-trees, and now of cattle*
+
+The homeland branch changed least in grammar, but its sounds took a turn of their own. Its speech sounds soft and breathy: the voiced stops became fricatives, and stops after the accent are breathed.
+
+**Sound changes** (in order):
+1. **Umlaut.** An accented *a*, *o* or *u* moved to the front of the mouth when the next syllable had *i*: \**kóri* > *kǿre* (child), \**nyóti* > *nyǿte* (heart), \**kwási* > *kwǽʃe* (reap). *ǿ* is the vowel of German *schön*, *ǽ* that of English *cat*.
+2. **s before i** became *ʃ* (the *sh* of *ship*): \**tési* > *téʃe* (foot).
+3. **Final vowels merged in pairs:** final *-i* became *-e*, and final *-u* became *-o*. This happened after umlaut, so the *e* of *kǿre* still shows an old *i*.
+4. **Voiced stops became fricatives** between vowels and at the start of a word: \**b d g* > *v ð ɣ*, so \**dúse* > *ðúse* (man), \**gą́ru* > *ɣą́ro* (hill). *ð* is the *th* of *this*, and *ɣ* is a *g* said without closing the mouth.
+5. **The affricate** \**ts* became *θ*, the *th* of *thin*.
+6. **h before a back vowel** became *x*, as in Scottish *loch*: \**hóta* > *xóta* (father).
+7. **Preaspiration.** A voiceless stop after the accented vowel is now preceded by a puff of breath, written *h*: \**páka* > *páhka* (strike), \**'ę́to* > *'ę́hto* (house). This is rare on Earth, where Icelandic is the best-known example.
+
+**Grammar.** Proto-6.1 kept verb–object–subject order, the active–stative prefixes, the nasal plural and the oracle forms. Its changes are smaller, but they touch the family's signature:
+- **The possessed form became audible in the root.** Because \**'í-* takes the accent from the root, the root's stop never comes after the accent and is never breathed. Every speaker hears the difference between *wa-ya-páhka* (he struck, meaning to) and *wa-'í-ru-paka* (he struck, moved by a god). Priests call the plain root "the god's breathless word".
+- **A witness suffix.** The homeland courts accepted a possessed confession only if someone had seen the signs. Over centuries the verb \**tíne* (see), spoken after the possessed verb in court, became a suffix, *-tine*, the family's first suffix on a verb. A possessed form without it now sounds like an excuse.
+- **The plural became an ending.** Final oral vowels weakened, but the nasal vowels of the plural did not, so *ðúse* (man) against *ðúsę* (men) is now a contrast of endings: *-e* against *-ę*.
+
+| 6.1 | Gloss | Translation |
+|---|---|---|
+| *Wa-ya-páhka kawíne ðúse.* | PFV-3.WILL-strike dog man | The man struck the dog (on purpose). |
+| *Wa-'í-ru-paka-tine kawíne ðúse.* | PFV-POSSESSED-3.UNWILL-strike-SEEN dog man | The man struck the dog (a god moved him, and the signs were seen). |
+
+**New words.** The branch borrowed cattle and dairy words from [[langfam-406s-1216e|Family 4]] branch 4.1, its eastern neighbour, fitting them to the CV syllable before its own sound changes ran: *kúro* (cattle) from Proto-6.1 \**kúru*, from Family 4 \**qurt*; *θúhpo* (calf) from \**tsúpu*, Family 4 \**tsupt*; *núhko* (milk) from \**núku*, Family 4 \**nuqs*. For the cooler broadleaf forest of its south it uses compounds: "cold grove" for an oak wood, "leaf-dropper" for any tree that sheds in winter.
+
+**Speech and use.**
+- **The oracles survive.** The springs and groves of the homeland still have vessels, and the god's "I", *wa-'í-hto-tine* "I, the god, saw it through this body", is still used by them alone. In that form the breath falls on the prefix *to-*, right after the accent.
+- **Breathlessness as reverence.** Because possessed roots are said without breath, priests and singers speak hymns with every breath removed, as if a god were speaking. Children imitate this in play, which is thought unlucky.
+
+**Words.**
+
+| Proto-form | 6.1 | Meaning |
+|---|---|---|
+| \**rúno* | *rúno* | person |
+| \**dúse* | *ðúse* | man |
+| \**kóri* | *kǿre* | child |
+| \**hóta* | *xóhta* | father |
+| \**'ásiwa* | *'ǽʃiwa* | god |
+| \**nyą́ko* | *nyą́hko* | spirit |
+| \**'ą́ri* | *'ą́re* | vessel; a possessed person |
+| \**póku* | *póhko* | head |
+| \**nyóti* | *nyǿhte* | heart |
+| \**súpu* | *súhpo* | hair |
+| \**bę́to* | *vę́hto* | water |
+| \**hómi* | *hǿme* | cloud |
+| \**dę́ka* | *ðę́hka* | fire |
+| \**kwépa* | *kwéhpa* | stone |
+| \**nóbe* | *nóve* | soil |
+| \**gą́ru* | *ɣą́ro* | hill |
+| \**tą́ki* | *tą́hke* | tree |
+| \**bóna* | *vóna* | field |
+| \**kúpa* | *kúhpa* | granary |
+| \**'ę́to* | *'ę́hto* | house |
+| \**páka* | *páhka* | strike |
+| \**'ítu* | *'íhto* | shake, tremble |
+| \**kwási* | *kwǽʃe* | reap |
+
+### Branch 6.2
+
+*About 35 million speakers · centred around 28°S 57°E, along the western coasts · Mediterranean scrub in the south, tropical rainforest in the north · Proto-6.2 spoken about 3,600 years ago · farmers, with some fishing and trading niches*
+
+The western branch moved furthest from the family's grammar. It is subject–verb–object, nominative, and close to analytic, with particles where the proto had prefixes. It sounds unlike any other branch: no glottal stops, no nasal vowels, many *h*, *č* and nasal-plus-stop clusters such as *nd* and *ŋg*.
+
+**Sound changes:**
+1. **Final nasal vowels lost their nasality**: \**dúsę* (men) became the same as \**dúse* (man). This destroyed the nasal plural.
+2. **Other nasal vowels split into a vowel and a nasal consonant** before the next consonant: \**mą́ka* > *manka*, \**bę́to* > *bento*. Before *r* a *d* grew between them: \**bę́ra* > *bendra* (grain).
+3. **\**h* was lost**: \**hóta* > *oda* (father).
+4. **The glottal stop was lost**: \**'ą́ri* > *andri* (vessel). Two vowels that came together became one long one: \**pí'i* > *pī* (star).
+5. **\**s* became *h***, filling the gap left by the old *h*: \**dúse* > *duhi* (man).
+6. **Stops were voiced** between vowels and after nasals: \**páka* > *paga*, *manka* > *maŋga* (hand).
+7. **Palatalization.** *t* and *k* became *č* (the *ch* of *church*), and *g*, and *d* at the start of a word, became *j* (as in *judge*), before *e* and *i*: \**tíri* > *čiri* (eye), \**démi* > *jemi* (give).
+8. **\**kw* became *p***: \**kwą́ne* > *pani* (ear).
+9. **Final vowels rose**: *-e* > *-i*, *-o* > *-u*.
+10. **The accent became stress** on the next-to-last syllable, so it no longer tells words apart, and it is not written.
+
+**Grammar.**
+- **Subject first.** Proto-Family 6 put the subject last, but speakers often moved a known subject to the front as a topic, as in Malagasy. In 6.2 the fronted order became the rule: *Da duhi wa ya-baga da kawini* "the man struck the dog". With subject and object on either side of the verb, the old aspect and negation prefixes loosened into particles before the verb.
+- **The will split collapsed.** The willed prefixes became plain subject agreement for every verb: *do-* (I), *wi-* (you), *ya-* (he, she). The unwilled set survives only in a "befalling" construction with no subject: *Wa mo-newa* "I fell", literally "it befell me falling". The possessed form is gone. A speaker who wants to say a god moved them uses a causative with *jemi* (give): *Su ahiwa wa ya-jemi da duhi paga da kawini*, "the god made the man strike the dog".
+- **A new plural.** With the nasal plural lost, speakers counted: "man two". The numeral *hori* (two, from \**sóri*) became a plural suffix: *duhi-hori* (men). Only the pronouns keep a trace of the old plural: *toŋga* (we), from \**tǫ́ka*, against *toga* (I), from \**tóka*, and *winsi* (you all) against *wihi* (you).
+- **Two genders from the demonstratives.** The proto had no third-person pronoun and four demonstratives. In 6.2 two of them became articles: *da* (from *ida*, \**híta* "this one near me") for anything that can be seen, and *su* (from *ensu*, \**'ę́su* "the unseen one") for gods, the dead, ghosts and spirits. Every noun now takes one or the other, so the language has two genders, **seen** and **unseen**. The idea probably came from [[langfam-461n-0234e|Family 1]], whose branch 1.1 is the branch's northern neighbour and which sorts nouns into the living, shades, the holy and things. 6.2 kept only the line that mattered most to it, between what the eye can find and what it cannot.
+
+| 6.2 | Gloss | Translation |
+|---|---|---|
+| *Da duhi wa ya-baga da kawini.* | the.SEEN man PFV 3-strike the.SEEN dog | The man struck the dog. |
+| *Su ahiwa wa ya-jemi da duhi paga da kawini.* | the.UNSEEN god PFV 3-give the.SEEN man strike the.SEEN dog | The god made the man strike the dog. |
+
+The initial *b* of *baga* in the first sentence is the root \**páka* voiced after the prefix vowel; said alone, the verb is *paga*. Such alternations at the start of words are the only trace of the proto's prefix chains.
+
+**New words.** In the northern rainforest the branch coined *yonda čiwa* (rain grove) for wet forest and named its trees by use. From Family 1 it took *ohi* (a ghost) from Family 1 \**hosi* (breath, soul, a shade), and *welu* (blessing, the richness of land) from \**wēlo*. Both are unseen nouns. Its fishing communities made a large vocabulary of winds from \**wíru* (wind): *wiru-pani* "ear wind", the steady breeze that can be heard before it is felt.
+
+**Speech and use.**
+- **The courts lost the will.** Without the willed and unwilled forms, confessions must say in words whether an act was meant. Western courts swear witnesses to the question "*ya* or *mo*?", the old prefixes used as nouns: deed or mishap.
+- **Calling the living "unseen".** Using *su* for a living person present is a curse, as \**'ę́su* was in the proto. Using it for a person who has left on a long voyage is a kindness: it places them with the protecting dead.
+
+**Words.**
+
+| Proto-form | 6.2 | Meaning |
+|---|---|---|
+| \**dúse* | *duhi* | man |
+| \**túsa* | *tuha* | elder sibling |
+| \**'ą́ri* | *andri* | vessel; a possessed person |
+| \**tíri* | *čiri* | eye |
+| \**kwą́ne* | *pani* | ear |
+| \**mą́ka* | *maŋga* | hand; five |
+| \**tési* | *čehi* | foot |
+| \**kwíta* | *pida* | bone |
+| \**'ųmára* | *umara* | sea |
+| \**wą́so* | *wansu* | tide |
+| \**kwą́ri* | *pandri* | the great moon; a month |
+| \**pí'i* | *pī* | star |
+| \**hómi* | *omi* | cloud |
+| \**dę́ka* | *jeŋga* | fire |
+| \**gą́ru* | *gandru* | hill |
+| \**wą́ra* | *wandra* | oil-tree; its oil |
+| \**bę́ra* | *bendra* | grain |
+| \**tę́ri* | *čendri* | pot |
+| \**mę́ke* | *menji* | goat |
+| \**démi* | *jemi* | give |
+| \**húku* | *ugu* | take |
+| \**kéro* | *čeru* | go |
+| \**sę́wo* | *heŋwu* | live |
+| \**tę́ku* | *čeŋgu* | sow |
+
+### Branch 6.3
+
+*About 30 million speakers · centred around 13°S 84°E · tropical rainforest, savanna and dry forest · Proto-6.3 spoken about 3,400 years ago · farmers, with many foragers and gardeners in the forest*
+
+The northern branch went into the tropical forest, among the old relic peoples of the lowlands. It took from them nasal harmony and a respect for dreams, and from the resettlers to its north a verb-final order. It is now a tone language, subject–object–verb, still active–stative, in which a dreamer's acts count as acts done under possession.
+
+**Sound changes:**
+1. **The glottal stop was lost, and the vowel after it was said high**: \**'ųmára* > *ų́mą́ną̀* (sea), with two high syllables. Such words broke the rule of one accent per word, and from them the accent became a **tone** (see 6).
+2. **\**kw* became *kp***, a *k* and *p* said at once, as in Yoruba: \**kwą́ne* > *kpą́nį̀* (ear).
+3. **\**ts* became *s*, and \**p* became *f***: \**póku* > *fókù* (head).
+4. **Nasal harmony.** Nasality spreads rightward from a nasal vowel through the rest of the word: later vowels become nasal, *b d g* become *m n ŋ*, *r* and *l* become *n*, and *y* becomes *ny*. Voiceless consonants let it pass. \**gą́ru* > *gą́nų̀* (hill), \**pą́yo* > *fą́nyų̀* (eat). This is the feature of [[langfam-127s-0792e|Family 48]], whose speakers lived in these forests before the farmers came; it is an areal feature, not a family one.
+5. **Low e and o rose** to *i* and *u*. High syllables keep five vowels, low syllables have only three.
+6. **Tone.** The accented syllable and the syllable after a lost glottal stop are high (acute); all others are low (grave).
+
+**Grammar.**
+- **Verb last.** Under the influence of [[langfam-038s-1026e|Family 25]], whose speakers border the branch to the north, the verb moved to the end: *Dúsì kàwínì wàyàfákà* "the man struck the dog". The relational nouns that stood before their nouns in the proto now follow them as postpositions: *ę́tų̀ túfì* "behind the house", literally "house back".
+- **Nasal harmony changed the plural.** A plural subject prefix such as \**tǫ-* (we) now nasalizes the whole verb after it: *wàtų̀kę́nų̀* "we went", where the root \**kéro* (go) has become *kę́nų̀*. Plural subjects are therefore heard throughout the verb. On nouns, where harmony often makes the last vowel nasal anyway, the old plural failed, and the branch now doubles the first syllable for people and animals: *dú-dúsì* (men). Other nouns have no plural.
+- **Dreams as possession.** The possessed prefix, now *í-* with a high tone, covers acts done in dreams: *Kàwínì wàímùfàkà* "I struck the dog, in a dream (or a spirit moved me)". The forest peoples of Family 48 counted a dream as knowledge equal to sight. The farmers of 6.3 did not adopt that ranking, but they did decide that a dreamer acts under another's will, so a dream-deed cannot be confessed as one's own.
+
+| 6.3 | Gloss | Translation |
+|---|---|---|
+| *Dúsì kàwínì wàyàfákà.* | man dog PFV-3.WILL-strike | The man struck the dog (on purpose). |
+| *Kàwínì wàímùfàkà.* | dog PFV-DREAM-1.UNWILL-strike | I struck the dog (in a dream, or moved by a spirit). |
+
+**New words.** From Family 48 the branch took *ų́* (honey, Family 48 \**ʔũ*), *į́hą̀* (hammock, \**ʔĩxã*) and *mą́hį̀* (a dream that foretells, \**mãxĩ*), beside its own *ómì* (any dream). From [[langfam-068s-0917e|Family 32]] it took a class of sound-words, such as *tùtùtù* (rain pattering), \**tututu* there. From Family 25 it took *nókù* (blighted ground), from \**'nok*. For savanna it coined *kpéfà bónà* "stone field", open land where crops fail.
+
+**Speech and use.**
+- **Morning telling.** Households tell their dreams at first light, each in the dream form. A dream in which one harmed a neighbour must be told to that neighbour, who answers *í-* "it was not you".
+- **Tone and secrecy.** Because tone carries meaning, the branch has a hummed form of speech, used by hunters and by lovers, which keeps only the melody of each word.
+
+**Words.**
+
+| Proto-form | 6.3 | Meaning |
+|---|---|---|
+| \**'ą́su* | *ą́sų̀* | cross cousin |
+| \**nyą́ko* | *nyą́kų̀* | spirit |
+| \**'ą́ri* | *ą́nį̀* | vessel; a possessed person |
+| \**póku* | *fókù* | head |
+| \**kwą́ne* | *kpą́nį̀* | ear |
+| \**mą́ka* | *mą́ką̀* | hand; five |
+| \**kwíta* | *kpítà* | bone |
+| \**súpu* | *súfù* | hair |
+| \**'ųmára* | *ų́mą́ną̀* | sea |
+| \**kwą́ri* | *kpą́nį̀* | the great moon; a month |
+| \**pí'i* | *fíí* | star |
+| \**'ą́na* | *ą́ną̀* | sky |
+| \**gą́ru* | *gą́nų̀* | hill |
+| \**pę́na* | *fę́ną̀* | leaf |
+| \**wą́ra* | *wą́ną̀* | oil-tree; its oil |
+| \**bę́ra* | *bę́ną̀* | grain |
+| \**tę́ri* | *tę́nį̀* | pot |
+| \**kę́ra* | *kę́ną̀* | say |
+| \**pą́yo* | *fą́nyų̀* | eat |
+| \**'ą́yu* | *ą́nyų̀* | come |
+| \**yų́ne* | *yų́nį̀* | sleep |
+| \**kwási* | *kpásì* | reap |
+| \**'óme* | *ómì* | dream |
+
+### Branch 6.4
+
+*About 6.6 million speakers · centred around 29°S 101°E, on the eastern coast · tropical rainforest and dry forest, with some scrub · Proto-6.4 spoken about 2,600 years ago · farmers, with fishing and forest niches*
+
+The eastern branch lives beside [[langfam-317s-1021e|Family 41]], whose speakers once held most of the coast, and beside branch 4.1 of [[langfam-406s-1216e|Family 4]], which took over much of their land. Its words were worn down to single closed syllables, like Family 41's own, and it took that family's noun classes and blessing mood. It is verb–subject–object, with short, clipped words and long vowels.
+
+**Sound changes:**
+1. **The glottal stop was lost.**
+2. **Nasal vowels became a vowel and *n***, as Family 41's speakers heard them: \**bę́to* > *bento*.
+3. **\**b* and \**d* became implosives** *ɓ* and *ɗ*, made by drawing air inward. The sound came in with Family 41 loans and then took over the native words.
+4. **The accented vowel became long**: *bento* > *bēnto*. Length is now the only trace of the accent.
+5. **Final unaccented oral vowels were lost**: \**dúse* > *ɗūs* (man), *bēnto* > *ɓēnt* (water). The *n* of a nasal vowel stayed, so the nasal plural survives as an ending: *ɗūsen* (men).
+6. **Final clusters were simplified**: *nr* > *nd* (\**bę́ra* > *ɓēnd*, grain), *nw* > *ŋ* (\**tę́wa* > *tēŋ*, sun), *ny* > *ñ*, and *-iw* > *-iu* (\**'ásiwa* > *āsiu*, god).
+7. **\**kw* lost its rounding at the end of a word.**
+
+**Grammar.**
+- **Verb, subject, object.** Bilingual speakers carried over Family 41's order, and the subject now follows the verb directly: *Wa-ya-pāk ɗūs kawīn* "the man struck the dog".
+- **Fertility classes.** The branch took Family 41's classes whole, with their prefixes: blessed *ɓo-* (Family 41 \**'bo-*) and barren *se-* (\**sè-*), with ordinary nouns unmarked. Fields, seed and children move between them as in Family 41: *ɓo-ɓēnd* (blessed grain, kept for sowing), *se-ɓōn* (a field that failed).
+- **The will split became fixed.** Each verb now takes one set, willed or unwilled, and speakers can no longer choose. *Pāk* (strike) is willed, *nēw* (fall) unwilled.
+- **The possessed prefix became a mark of the gods.** *Ī-* (from \**'í-*) now marks any act in which a god or spirit takes part, not only possession. It is used when a god gives, rains or heals, and it combines with Family 41's blessing mood *ɗa-* (\**'da-*). The root after *ī-* keeps a short vowel, because it lost its accent in the proto. The use looks like the surviving inverse of branch 4.1, which is marked only when a god is involved, and the two probably grew together.
+
+| 6.4 | Gloss | Translation |
+|---|---|---|
+| *Wa-ya-pāk ɗūs kawīn.* | PFV-3.WILL-strike man dog | The man struck the dog. |
+| *Ɗa-ī-ya-ɗem ɓo-āsiu ɓēnd.* | BLESS-GOD-3.WILL-give BLESSED-god grain | May the god give grain. |
+
+**New words.** From Family 41: *lēm* (fish; to fish, \**lem*), *hāb* (canoe, \**hàb*), *dāp* (yam, \**dàp*), *kwīl* (palm, \**kwil*). These loans came after the implosive change, so the branch again has plain *b* and *d*, but only in borrowed words. Older loans in the family proto went through every change: *ɗagū* (the harvest blessing, Proto-6 \**dagú*) and *sukān* (taro, \**suką́*).
+
+**Speech and use.**
+- **Never praise.** As in Family 41 and branch 4.1, crops and children are never praised. A mother calls her healthy child *ki-se-kōr*, "my barren child".
+- **Saying the blessing.** The first sheaf is greeted with *ɗa-ī-* "may it be, with the god", answered with *ɗagū*.
+
+**Words.**
+
+| Proto-form | 6.4 | Meaning |
+|---|---|---|
+| \**rúno* | *rūn* | person |
+| \**dúse* | *ɗūs* | man |
+| \**yą́ni* | *yān* | woman |
+| \**hóta* | *hōt* | father |
+| \**'ásiwa* | *āsiu* | god |
+| \**nyą́ko* | *nyāŋk* | spirit |
+| \**'ą́ri* | *ānd* | vessel; a possessed person |
+| \**mą́ka* | *māŋk* | hand; five |
+| \**bę́to* | *ɓēnt* | water |
+| \**rǫ́pe* | *rōmp* | river |
+| \**wą́so* | *wāns* | tide |
+| \**tę́wa* | *tēŋ* | sun |
+| \**kwą́ri* | *kwānd* | the great moon; a month |
+| \**nóbe* | *nōɓ* | soil |
+| \**yǫ́ta* | *yōnt* | forest, grove |
+| \**tą́ki* | *tāŋk* | tree |
+| \**bę́ra* | *ɓēnd* | grain |
+| \**nį́si* | *nīns* | seed |
+| \**bóna* | *ɓōn* | field |
+| \**rą́sa* | *rāns* | village |
+| \**démi* | *ɗēm* | give |
+| \**bą́si* | *ɓāns* | hear |
+| \**ką́to* | *kānt* | die |
+| \**'ą́yu* | *āñ* | come |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 6.5 | 510,000 | 53°S 92°E | cool conifer forest on the coast; farming and fishing | Southern group. Shares the southern snow words with 6.7 and 6.8: snow is "light rain" (\**kíwa pésa*), ice "stone water" (\**kwépa bę́to*). Lost the possessed prefix, and blames bad luck on the cold instead: a willed verb with "frost" as its subject. |
+| 6.6 | 90,000 | 31°S 97°E | coastal rainforest; foraging and fishing | Eastern group, close to 6.4. Lost the will split altogether, but kept the possessed prefix for the acts of hunters, who say the forest spirits guide the spear. |
+| 6.7 | 13,000 | 49°S 108°E | cold, dry conifer coast | Southern group. Turned the four demonstratives into a set of distances along the shore, and has the family's only words for sea ice. |
+| 6.8 | 2,000 | 52°S 97°E | conifer coast | Southern group. Keeps the strict CV syllable and the pitch accent, and is the most conservative in sound. |
+| 6.9 | 1,800 | 54°S 57°E | ice coast; fishing | Western group, the last outpost of 6.2's ancestors. Lost final nasal vowels as 6.2 did, and now makes plurals by lengthening the last vowel. Its ice is "hard sea", made independently of the southern branches. |

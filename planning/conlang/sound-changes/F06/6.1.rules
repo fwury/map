@@ -1,0 +1,40 @@
+# Branch 6.1 (the homeland branch), from Proto-Family 6
+# While the rules run, an accented vowel is written as a capital letter.
+Va = á é í ó ú ą́ ę́ į́ ǫ́ ų́
+VA = A E I O U Ą Ę Į Ǫ Ų
+Vo = a e i o u
+V = a e i o u ą ę į ǫ ų A E I O U Ą Ę Į Ǫ Ų Æ Ø Y æ ø y
+BK = a o u ą ǫ ų A O U Ą Ǫ Ų
+C = p b t d k g kw ' ts s h m n ny r l w y v ð ɣ ʃ θ x
+{Va} -> {VA}
+
+# 1. i-umlaut: an accented a, o, u is fronted when the next syllable has i
+Back = A O U
+Front = Æ Ø Y
+{Back} -> {Front} / _{C}i
+{Back} -> {Front} / _{C}į
+# 2. s becomes ʃ before i, y and the new front vowels
+s -> ʃ / _i
+s -> ʃ / _I
+s -> ʃ / _Y
+# 3. Final unaccented vowels merge in pairs: -i with -e, -u with -o
+i -> e / _#
+u -> o / _#
+# 4. Voiced stops become fricatives between vowels and at the start of a word
+b -> v / {V}_{V}
+d -> ð / {V}_{V}
+g -> ɣ / {V}_{V}
+b -> v / #_
+d -> ð / #_
+g -> ɣ / #_
+# 5. The affricate ts becomes θ
+ts -> θ
+# 6. h becomes x before back vowels
+h -> x / _{BK}
+# 7. Preaspiration: a voiceless stop after the accented vowel is preceded by a breath of h
+({VA}|Æ|Ø|Y)(kw|p|t|k)(?=[aeiouąęįǫų]) => \1h\2
+# 8. Write the accent again
+{VA} -> {Va}
+AE = Æ Ø Y
+ae = ǽ ǿ ý
+{AE} -> {ae}

@@ -1,0 +1,30 @@
+# Branch 11.1 (the homeland), from Proto-Family 11
+V = a i u ā ī ū
+Vs = a i u
+Vl = ā ī ū
+C = p t k kw q qw ʔ p' t' k' k'w q' q'w ts tł ch ts' tł' ch' s ł sh x xw x̱ x̱w ḥ h s' ł' x̱' ʕ m n w r l y
+- -> 0
+T -> t
+
+# 1. The ejective fricatives become ejective affricates (x̱' becomes q')
+(?<!t)s' => ts'
+(?<!t)ł' => tł'
+x̱' -> q'
+# 2. The voiced pharyngeal ʕ is lost, and the vowel next to it becomes long; at the start of a word it leaves ʔ
+{Vs} -> {Vl} / _ʕ
+{Vs} -> {Vl} / #ʕ_
+ʕ -> ʔ / #_
+ʕ -> 0
+# 3. A glottal stop at the end of a word is lost, and the vowel before it becomes long
+{Vs} -> {Vl} / _ʔ#
+ʔ -> 0 / _#
+# 4. Velars become palatal before i (but not after s): k > ch, k' > ch', x > sh
+(?<!s)k(?=[iī]) => ch
+(?<!s)k'(?=[iī]) => ch'
+x(?=[iī]) => sh
+# 5. The pharyngeal ḥ before a consonant is lost, and the vowel before it becomes long
+{Vs} -> {Vl} / _ḥ{C}
+ḥ -> 0 / {Vl}_{C}
+# 6. A plain stop before t becomes a fricative: pt > ft, qt > x̱t
+p -> f / _t
+q -> x̱ / _t

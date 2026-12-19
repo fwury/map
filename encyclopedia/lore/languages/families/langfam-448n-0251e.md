@@ -294,3 +294,255 @@ The inherited vocabulary is that of upland farmers in broadleaf forest. Words fo
 - **Branch 11.3** (about 5.8 million, around 52°N 9°E) lost the dual. Its binding mood no longer hardens the root; the suffix alone remains.
 - **Branches 11.4 and 11.5** (about 460,000 and 220,000, in taiga around 52–55°N 31–35°E) lost the ejective fricatives and built a large vocabulary for snow and frost from \**k'wit* and \**s'iq*.
 - **Branch 11.6** (about 120,000, on the coast around 43°N 39°E) borders [[langfam-428n-0576e|Family 7]]. It took Family 7's written evidential and Retachiw words for writing, and its contracts must be both spoken in the binding mood and written.
+
+## The branches
+
+The family is about 6,900 years old, as old as Indo-European or older. A human family of that age would have branches as far apart as Irish and Bengali. The Berkapkhē branches are closer than that, for three reasons:
+- **Generations are longer.** A Berkapkhē lives about a hundred years and has children later than a human does. Each new generation learns the language afresh and changes it a little, and 6,900 years hold about 170 Berkapkhē generations, against about 275 human ones. In generations, the family is about as old as a human family of 4,300 years.
+- **Children learn from the old.** A household often holds four generations, so children hear their great-grandparents' speech every day, and old forms die slowly.
+- **Old words carry obligations.** A binding passes to heirs (see *Speech and use* above), and an oath sworn by a forebear has to be understood generations later. Families kept the old words because they still owed by them.
+
+The result is a family that looks like Semitic in its spread of differences. Distant branches still share about 45–55 % of their basic vocabulary, and regular sound laws link every word. But their grammars have moved far apart where they met other peoples: one branch is ergative and verb-final, one accusative and verb-medial, and the homeland branch is still tripartite and object–verb–subject.
+
+**Subgrouping.** The branches fall into an eastern and a western group. The **eastern** branches (11.1, 11.4, 11.5, 11.6) share one innovation: the ejective fricatives \**s'*, \**ł'* and \**x̱'* became ejective affricates. The **western** branches (11.2, 11.3, 11.7) share another: the pharyngeals were lost, \**ḥ* becoming *h* and \**ʕ* disappearing. Within the west, 11.3 and 11.7 form a far-western pair, which levelled the binding mood (see below).
+
+```
+Proto-Family 11 (about 6,900 years ago)
+├── Eastern (split about 5,700 years ago)
+│   ├── 11.1 (Proto-11.1 about 3,000)
+│   ├── 11.6 (split about 4,500)
+│   └── Northern (about 4,000)
+│       ├── 11.4
+│       └── 11.5 (split about 2,500)
+└── Western (about 5,700)
+    ├── 11.2 (Proto-11.2 about 3,500)
+    └── Far western (about 4,800)
+        ├── 11.3 (Proto-11.3 about 2,800)
+        └── 11.7 (split about 3,300)
+```
+
+### Comparing the branches
+
+| Meaning | Proto | 11.1 | 11.2 | 11.3 |
+|---|---|---|---|---|
+| person | \**tłit* | *tłit* | *tlit* | *tłiθ* |
+| man | \**q'aws* | *q'aws* | *gaws* | *qawəs* |
+| woman | \**ʔaḥt* | *ʔāt* | *aht* | *hahət* |
+| head | \**ʔuts* | *ʔuts* | *uts* | *hus* |
+| horn | \**ḥiłq* | *ḥiłq* | *hilk* | *hiłəq* |
+| eye | \**tsiq* | *tsiq* | *tsek* | *tsiχ* |
+| ear | \**ł'uk* | *tł'uk* | *luk* | *łux* |
+| hand | \**tłiks* | *tłiks* | *tliks* | *tłixəs* |
+| blood | \**sast'* | *sast'* | *sast* | *sasət* |
+| water | \**qwa* | *qwa* | *kwa* | *qwa* |
+| river | \**x̱uts'* | *x̱uts'* | *xodz* | *χuts* |
+| snow | \**k'wit* | *k'wit* | *gwit* | *kwiθ* |
+| sun | \**ʕaq* | *ʔāq* | *ak* | *haχ* |
+| the great moon; a month | \**Tłaʕs* | *tłās* | *tlas* | *tłas* |
+| night | \**tł'ił* | *tł'ił* | *lil* | *tłił* |
+| fire | \**x̱at* | *x̱at* | *xat* | *χaθ* |
+| goat | \**ts'up* | *ts'up* | *dzup* | *tsuf* |
+| oath | \**q'axt'* | *q'axt'* | *gaxt* | *qaxət* |
+| see | \**k'is-* | *ch'is* | *gis* | *kis* |
+| give | \**ts'ik-* | *ts'ik* | *dzik* | *tsix* |
+| die | \**łux̱-* | *łux̱* | *lox* | *łuχ* |
+
+The main regular correspondences:
+
+| Proto | 11.1 | 11.2 | 11.3 |
+|---|---|---|---|
+| \**p'*, \**t'*, \**k'*, \**q'* (ejectives) | *p'*, *t'*, *k'*, *q'* (*ch'* before *i*) | *b*, *d*, *g*, *g* | *p*, *t*, *k*, *q* |
+| \**ts'*, \**tł'*, \**ch'* | *ts'*, *tł'*, *ch'* | *dz*, *l*, *j* | *ts*, *tł*, *ch* |
+| \**s'*, \**ł'*, \**x̱'* (ejective fricatives) | *ts'*, *tł'*, *q'* | *z*, *l*, *ɣ* | *s*, *ł*, *χ* |
+| \**p*, \**t*, \**k*, \**q* after a vowel | *p*, *t*, *k*, *q* | *p*, *t*, *k*, *k* | *f*, *θ*, *x*, *χ* |
+| \**q*, \**x̱* (uvulars) | *q*, *x̱* | *k*, *x* (and *i*, *u* next to them > *e*, *o*) | *q*, *χ* |
+| \**ł*, \**tł* | *ł*, *tł* | *l*, *tl* | *ł*, *tł* (*ł* after a vowel) |
+| \**ḥ* | *ḥ*; lost before a consonant, lengthening the vowel | *h* | *h* |
+| \**ʕ* | lost, lengthening the vowel | lost | lost |
+| \**ʔ-* at the start | *ʔ* | lost | *h* |
+| final consonant pair | kept | \**-st*, \**-pt*, \**-xt* > *-s*, *-p*, *-x* | broken by *ə*: *-sət*, *-fət* |
+
+### Branch 11.1
+
+*About 52 million speakers · centred around 45°N 25°E, the homeland · oak and beech uplands, with dry scrub to the south and taiga and temperate rainforest at the edges · Proto-11.1 spoken about 3,000 years ago · rain-fed farmers of barley, goats and sheep*
+
+The homeland branch is the most conservative. It keeps the binding mood with its hardening, the three-way marking of agent, intransitive subject and object, the dual and object–verb–subject order. Its sound is still hard and clipped, but it has gained long vowels and a set of hushing consonants before *i*.
+
+**Sound changes:**
+1. **The ejective fricatives became ejective affricates** (the eastern innovation): \**s'iq* > *ts'iq* (frost), \**ł'uk* > *tł'uk* (ear), and \**x̱'* became *q'*.
+2. **\**ʕ* was lost, lengthening the vowel beside it**, and at the start of a word left a glottal stop: \**Tłaʕs* > *tłās* (the great moon), \**ł'aʕ* > *tł'ā* (ghost), \**ʕaq* > *ʔāq* (sun).
+3. **A final glottal stop was lost, lengthening the vowel**: \**naʔ* > *nā* (I), \**taʔ* > *tā* (father).
+4. **Velars became hushing sounds before *i***, except after *s*: \**k'is-* > *ch'is-* (see), \**kił* > *chił* (granary), \**x* > *sh*.
+5. **\**ḥ* before a consonant was lost, lengthening the vowel**: \**ʔaḥt* > *ʔāt* (woman).
+6. **A stop before *t* became a fricative**: \**ʔupt* > *ʔuft* (cloud), \**saqt* > *sax̱t* (year).
+
+Changes 2, 3 and 5 gave the branch long vowels, which the proto lacked. The three vowels are now six: *a i u* and *ā ī ū*.
+
+**Grammar.** The branch changed little, and much of what changed was caused by sound:
+- **A new second person.** Change 4 turned the second-person suffix \**-ki* into *-chi*, while the object prefix \**k'u-* (you) kept its *k'*. The branch's contracts therefore sound different from all the others': *Kashutł' ʔits'ikx̱ichi, tarqutł' k'uts'ik't'ła* "If you give me grain, I am bound to give you an ox."
+- **Hardening of *ł*.** Because \**ł'* became *tł'*, a root ending in *ł* now hardens to *tł'* in the binding mood: *k'wał-* (make), *k'watł't'* "he is bound to make".
+- **The inherited binding.** A binding that passed from a forebear is marked with a new ending, *-t'ut*, the binding suffix followed by the perfective, "bound and still bound": *ḥaq't'utła* "I am bound to pay (by my forebears' oath)". It is the only suffix in the family that comes after the mood. This is a new category: Proto-Family 11 had no way to say that an obligation had been inherited, only the law that it was.
+
+| 11.1 | Gloss | Translation |
+|---|---|---|
+| *Ḥaqsutł' ḥaq't'utła ʔuq'.* | debt-OBJ pay-BIND-INH-1SG I.AGT | I am bound to pay the debt (my forebears swore it). |
+| *Kashutł' ʔits'ikx̱ichi, tarqutł' k'uts'ik't'ła.* | grain-OBJ 1.OBJ-give-COND-2SG ox-OBJ 2.OBJ-give-BIND-1SG | If you give me grain, I am bound to give you an ox. |
+
+**New words.** The eastern sub-branches on the coast around 41°N 38°E borrowed *q'iliw* (sea) from [[langfam-428n-0576e|Family 7]] \**q'ilew*, with the vowels fitted to three. From the [[alawankhe]] of [[langfam-500n-0165e|Family 42]], along the northwestern edge, came forest words such as *wanya* (wolf, \**wanya*) and *pum* (mushroom, \**pumu*). The northern sub-branches in the taiga made words for snow from *k'wit* (snow), such as *k'wit-ʔāq* "snow sun", the glare off fields of snow.
+
+**Speech and use.**
+- **Bargains with the Alawankhē.** Along the border with Alawankhē branch 42.4, bargains between the two peoples are sealed twice, once in the binding mood and once in the Alawankhē attended mood. The Alawankhē of that branch treat any attended promise as binding, a custom they say they learned from their Berkapkhē neighbours.
+- **The heirs' day.** Once in each generation, a household gathers its living members to hear every inherited binding recited in the *-t'ut* form, so that no heir can claim not to know.
+
+**Words.**
+
+| Proto-form | 11.1 | Meaning |
+|---|---|---|
+| \**tłit* | *tłit* | person |
+| \**ʔaḥt* | *ʔāt* | woman |
+| \**ts'ix̱* | *ts'ix̱* | household head |
+| \**ł'uk* | *tł'uk* | ear |
+| \**sast'* | *sast'* | blood |
+| \**ł'iq* | *tł'iq* | earth |
+| \**s'iq* | *ts'iq* | frost |
+| \**ł'ap* | *tł'ap* | sky |
+| \**ʕaq* | *ʔāq* | sun |
+| \**Tłaʕs* | *tłās* | the great moon; a month |
+| \**ʔupt* | *ʔuft* | cloud |
+| \**saqt* | *sax̱t* | year |
+| \**ʔipt* | *ʔift* | sheep |
+| \**kił* | *chił* | granary |
+| \**ł'aʕ* | *tł'ā* | ghost, spirit |
+| \**tłaqt'* | *tłax̱t'* | contract |
+| \**k'is-* | *ch'is* | see |
+| \**s'ip-* | *ts'ip* | drink |
+| \**k'its'-* | *ch'its'* | reap |
+| \**ʔałt* | *ʔałt* | high |
+
+### Branch 11.2
+
+*About 21 million speakers · centred around 41°N 11°E · Mediterranean scrub and broadleaf forest · Proto-11.2 spoken about 3,500 years ago · rain-fed farmers*
+
+The western branch moved into the lands of [[langfam-461n-0234e|Family 1]], and Family 1's speakers lived beside and among it for thousands of years. It became subject–object–verb and ergative like its neighbours, and its sounds were remade on the model of theirs: the ejectives became voiced stops, the uvulars merged with the velars, and the language gained *e* and *o*.
+
+**Sound changes:**
+1. **The pharyngeals were lost** (the western innovation): \**ḥ* > *h*, and \**ʕ* disappeared.
+2. **i and u were lowered next to uvulars** to *e* and *o*: \**tsiq* > *tsek* (eye), \**x̱uł* > *xol* (mouth). These were only the uvular sounds of *i* and *u* in the proto, the sounds that Family 1 speakers heard as *e* and *o*; they became separate vowels when change 4 removed the uvulars.
+3. **The ejectives became voiced**: \**p' t' k' q'* > *b d g g*, \**ts'* > *dz*, \**ch'* > *j*, \**s'* > *z*: \**ts'up* > *dzup* (goat), \**q'aws* > *gaws* (man). The neighbours had voiced stops but no ejectives, and bilingual speakers made the ejectives their voiced partners.
+4. **The uvulars merged with the velars**: \**q* > *k*, \**x̱* > *x*.
+5. **The laterals were simplified**: \**tł* > *tl*, \**ł* > *l*, and the voiced *dl* from \**tł'* > *l*.
+6. **A glottal stop at the start of a word was lost**: \**ʔurq* > *urk* (barley).
+7. **A final *t* after another voiceless consonant was lost**: \**ʔupt* > *up* (cloud), \**k'wast* > *gwas* (tusk). A final *d* there became *t*.
+
+**Grammar.**
+- **Subject, object, verb.** The subject moved from the end of the sentence to the front, as in Family 1: *Gawsog dzup gisut* "the man saw the goat".
+- **Ergative.** The object ending, now *-ul* (from \**-utł'*), fell out of use, first on objects placed right before the verb and then everywhere, since Family 1's absolutive has no ending. The object and the intransitive subject are now both bare, and only the agent is marked, with *-og* (from \**-uq'*). The pronouns show the merger most clearly: the old object forms won, so *nil* (from \**nitł'*) means both "me" and "I" in *Nil tlutla* "I came", and \**naʔ* survives only in songs.
+- **Only the living act.** Family 1 lets only living and holy beings take the ergative, and 11.2 took over the rule. A thing that acts is put in the instrumental, *-mil* (from \**-mił*). The old curse "the river shall take him" is now *Xodzmil hil xabd*, "with the river, him taken-be-bound".
+- **Binding by voicing.** Since the ejectives became voiced stops, the binding mood's hardening became **voicing**: the root's last consonant is voiced and *-d* added. *Hakla* is "I pay", *hagdla* "I am bound to pay". The binding mood therefore survives fully, but sounds soft where the homeland's is hard.
+
+| 11.2 | Gloss | Translation |
+|---|---|---|
+| *Gawsog dzup gisut.* | man-ERG goat see-PFV | The man saw the goat. |
+| *Xodzmil hil xabd.* | river-INS 3SG take-BIND | The river shall take him. (a curse) |
+
+**New words.** The mergers made homophones, and some were replaced from Family 1. \**ʕaq* (sun) and \**ʔaq* (spring) both became *ak*, so the sun is now *ero*, from Family 1 \**ēro* (the sun, in the holy gender). \**tł'ux̱* (mountain) and \**łux̱-* (die) both became *lox*, and the mountain is now *gwar*, from Family 1 \**gʷar*. From Family 1 also came *rasha* (cow, \**raša*) and *ilg-* (haunt, of the dead, \**ilg-*). For the Mediterranean the branch coined *lim-xat* "fruit-tree fire" for the oil-tree, whose oil burns in lamps.
+
+**Speech and use.**
+- **Soft oaths.** Homeland Berkapkhē think western binding sounds unserious, and joke that a western oath "has no horns".
+- **Binding with the neighbours.** Because humans of Family 1 can now hear the binding mood (as voiced stops rather than ejectives), they learned to tell a promise from a statement of intent, and the two peoples made contracts in 11.2 for centuries. The western Berkapkhē have the mildest reputation among humans of any branch.
+
+**Words.**
+
+| Proto-form | 11.2 | Meaning |
+|---|---|---|
+| \**q'aws* | *gaws* | man |
+| \**ʔaḥt* | *aht* | woman |
+| \**sk'aw* | *sgaw* | guest |
+| \**x̱ust'* | *xost* | enemy |
+| \**ts'ix̱* | *dzex* | household head |
+| \**ḥiłq* | *hilk* | horn |
+| \**k'wast* | *gwas* | tusk |
+| \**tsiq* | *tsek* | eye |
+| \**q'uł* | *gol* | bone |
+| \**tł'ux̱* | *lox* | mountain |
+| \**k'ats* | *gats* | stone |
+| \**ʔuxt* | *ux* | oak |
+| \**x̱uts'* | *xodz* | river |
+| \**ts'a* | *dza* | rain |
+| \**k'wit* | *gwit* | snow |
+| \**s'iq* | *zek* | frost |
+| \**ts'up* | *dzup* | goat |
+| \**q'axt'* | *gaxt* | oath |
+| \**ts'iq't'* | *dzegd* | curse |
+| \**k'is-* | *gis* | see |
+| \**ts'ik-* | *dzik* | give |
+| \**t'iq-* | *dek* | strike |
+| \**q'ix-* | *gex* | go |
+
+### Branch 11.3
+
+*About 5.8 million speakers · centred around 52°N 9°E, in the far west · broadleaf forest, with some conifer, scrub and temperate rainforest · Proto-11.3 spoken about 2,800 years ago · rain-fed farmers*
+
+The far-western branch lost its ejectives without replacing them, softened its stops after vowels into fricatives, and broke up its final clusters with a short vowel. It sounds breathy and soft: *łaf* (sky), *χaθ* (fire), *hasət* (foot). Its grammar became accusative and subject–verb–object.
+
+**Sound changes:**
+1. **The pharyngeals were lost** (the western innovation).
+2. **Lenition.** A plain stop or affricate after a vowel became a fricative: *p t k q* > *f θ x χ*, *ts* > *s*, *tł* > *ł*. *θ* is the *th* of *thin*, *χ* a rasping *x* at the back of the throat. Ejectives were not affected: \**ł'ap* > *łaf* (sky), but \**k'its'-* > *kits* (reap).
+3. **The uvular fricative** \**x̱* is written *χ*.
+4. **The ejectives became plain**: \**ts'up* > *tsuf* (goat). Because this came after change 2, the old contrast of plain and ejective lives on as fricative against stop: *χas* (burn, from \**x̱ats-*) against *kits* (reap, from \**k'its'-*).
+5. **The glottal stop was lost**, and a vowel at the start of a word took *h*: \**ʔast* > *hast* (foot).
+6. **A final pair of consonants was broken by *ə***, a short, neutral vowel like the *a* of *about*: *hast* > *hasət*, \**q'aws* > *qawəs* (man).
+
+**Grammar.**
+- **Accusative.** The agent ending \**-uq'* was lost, and the agent and the intransitive subject are now both bare. The object keeps its ending, *-utł*. The branch is therefore accusative, like most languages of Earth, though none of its neighbours is.
+- **Subject, verb, object.** With the agent unmarked, a subject at the end of the sentence was easily mistaken for an object. Speakers moved it to the front, as a topic, and the order became fixed: *Qawəs kisuθ tsufutł* "the man saw the goat".
+- **No dual.** The dual endings were lost, and "two" is said with the numeral.
+- **The binding mood was levelled.** Before change 2, speakers began to use the plain root in the binding mood, so that only the suffix marked it: *haχtła* "I am bound to pay", beside *haχła* "I pay". A few old hardened forms survive as frozen nouns, and they show what happened: *tsiqət* (a curse) still has the stop *q* of the old hardened root, while the verb it comes from, *tsiχ* (wound), has the fricative. In the same way *qaxət* (an oath) stands beside *qax* (tie).
+
+| 11.3 | Gloss | Translation |
+|---|---|---|
+| *Qawəs kisuθ tsufutł.* | man see-PFV goat-OBJ | The man saw the goat. |
+| *Na haχtła haχsutł.* | I pay-BIND-1SG debt-OBJ | I am bound to pay the debt. (an oath) |
+
+**New words.** \**ʔaq* (spring), \**ʕaq* (sun) and \**ḥaq-* (pay) all became *haχ*. The verb kept the form, the spring became *haχ qwa* "spring water", and the sun is now *χaθ łaf* "fire of the sky". From the Alawankhē of branch 42.1, east of the branch, came words for the forest: *nyuy* (hazel, Family 42 \**nyoyo*), *hulu* (lime tree, \**hulo*), and the custom words for cutting trees.
+
+**Speech and use.**
+- **Speaking in the forest.** Near the Alawankhē, Berkapkhē of 11.3 avoid binding sentences in the woods. They say a binding spoken there is heard by the forest as well as by the witnesses, and the forest does not forget.
+- **The listener's turn.** Since the subject now comes first, a speaker is bound as soon as the verb is spoken. The old rule against interrupting a binding verb has become a rule against interrupting anyone at all, and 11.3 speakers are known among their neighbours for long, patient silences.
+
+**Words.**
+
+| Proto-form | 11.3 | Meaning |
+|---|---|---|
+| \**tłit* | *tłiθ* | person |
+| \**q'aws* | *qawəs* | man |
+| \**ʔaḥt* | *hahət* | woman |
+| \**x̱ust'* | *χusət* | enemy |
+| \**ʔuts* | *hus* | head |
+| \**ḥiłq* | *hiłəq* | horn |
+| \**tłiks* | *tłixəs* | hand |
+| \**ʔast* | *hasət* | foot |
+| \**ł'uk* | *łux* | ear |
+| \**x̱ip't* | *χipət* | cliff |
+| \**k'ats* | *kas* | stone |
+| \**ʔupt* | *hufət* | cloud |
+| \**x̱at* | *χaθ* | fire |
+| \**tłup* | *tłuf* | ash |
+| \**ts'up* | *tsuf* | goat |
+| \**ʔipt* | *hifət* | sheep |
+| \**q'at* | *qaθ* | hearth |
+| \**q'axt'* | *qaxət* | oath |
+| \**ts'iq't'* | *tsiqət* | curse |
+| \**ts'iq-* | *tsiχ* | wound, harm |
+| \**x̱ap-* | *χaf* | take |
+| \**ts'aq-* | *tsaχ* | eat |
+| \**k'its'-* | *kits* | reap |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 11.4 | 460,000 | 52°N 35°E | mixed, boreal and conifer forest in hills, partly on the coast; farming | Northern group. Lost the ejective fricatives with the other eastern branches and built a large vocabulary of snow and frost from \**k'wit* and \**s'iq*. |
+| 11.5 | 220,000 | 55°N 31°E | taiga, the coldest land of the family; farming | Northern group, close to 11.4. Turned the counting fist (\**x̱wal*, six) into a word for a winter month, and counts the dark season in fists. |
+| 11.6 | 120,000 | 43°N 39°E | broadleaf forest on the coast; farming | Eastern group. Lives beside branch 7.6 of [[langfam-428n-0576e|Family 7]]. Took that family's written evidential as *-kits* (Family 7 \**-gitz*) and Retachiw words for writing, such as *kit-* (write, \**get-*). Its contracts must be both spoken in the binding mood and written. |
+| 11.7 | 20,000 | 53°N 15°E | broadleaf forest; farming | Far-western group with 11.3. Keeps the dual that 11.3 lost, which shows that 11.3 lost it after the two parted. |

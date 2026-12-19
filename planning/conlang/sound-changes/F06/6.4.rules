@@ -1,0 +1,39 @@
+# Branch 6.4 (the eastern coast, beside Family 41), from Proto-Family 6
+# While the rules run, an accented vowel is written as a capital letter.
+Va = á é í ó ú ą́ ę́ į́ ǫ́ ų́
+VA = A E I O U Ą Ę Į Ǫ Ų
+Vn = ą ę į ǫ ų
+Vo = a e i o u
+VnA = Ą Ę Į Ǫ Ų
+VoA = A E I O U
+Vlong = ā ē ī ō ū
+V = a e i o u ą ę į ǫ ų A E I O U Ą Ę Į Ǫ Ų ā ē ī ō ū
+C = p ɓ t ɗ k g kw ' ts s h m n ny r l w y ŋ b d
+{Va} -> {VA}
+
+# 1. The glottal stop is lost
+' -> 0
+# 2. A nasal vowel becomes a vowel plus n (as Family 41 heard them)
+({Vn}|{VnA}) => \1n
+{VnA} -> {VoA}
+{Vn} -> {Vo}
+nn -> n
+# 3. b and d become implosives
+b -> ɓ
+d -> ɗ
+# 4. The accented vowel becomes long; accent is no longer written
+{VoA} -> {Vlong}
+# 5. Final unaccented oral vowels are lost (but not the n of an old nasal vowel)
+{Vo} -> 0 / {C}_#
+# 6. A final w after i becomes u; a final nasal plus r becomes nd; nk becomes ŋk;
+#    a final nasal plus w or y becomes one nasal sound
+iw -> iu / _#
+nr -> nd / _#
+nk -> ŋk / _#
+nkw -> ŋk / _#
+np -> mp / _#
+nɓ -> m / _#
+nw -> ŋ / _#
+ny -> ñ / _#
+# 7. kw loses its rounding at the end of a word
+kw -> k / _#

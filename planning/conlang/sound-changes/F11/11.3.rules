@@ -1,0 +1,44 @@
+# Branch 11.3 (the far west), from Proto-Family 11
+V = a i u ə
+C = p t k kʷ q qʷ ʔ p' t' k' k'ʷ q' q'ʷ ts tł ch ts' tł' ch' s ł sh x xʷ x̱ x̱ʷ ḥ h s' ł' x̱' ʕ m n w r l y f θ χ χʷ
+Ej = p' t' k' k'ʷ q' q'ʷ ts' tł' ch' s' ł' x̱'
+Pl = p t k kʷ q qʷ ts tł ch s ł χ
+- -> 0
+T -> t
+# (While the rules run, rounded consonants are written with ʷ so that they count as one sound.)
+k'w -> k'ʷ
+q'w -> q'ʷ
+kw -> kʷ
+qw -> qʷ
+x̱w -> x̱ʷ
+xw -> xʷ
+
+# 1. (Western) The pharyngeals are lost: ḥ becomes h, ʕ disappears
+ḥ -> h
+ʕ -> 0
+# 2. Plain stops and affricates after a vowel become fricatives (ejectives are not affected)
+({V})ts(?!') => \1s
+({V})tł(?!') => \1ł
+({V})ch(?!') => \1sh
+({V})p(?!') => \1f
+({V})t(?![s'ł]) => \1θ
+({V})k(?!') => \1x
+({V})q(?!') => \1χ
+# 3. The uvular fricatives are written χ
+x̱ʷ -> χʷ
+x̱ -> χ
+# 4. Ejectives become plain stops and affricates
+{Ej} -> {Pl}
+# 5. A glottal stop is lost; a vowel at the start of a word then takes h
+ʔ -> 0
+#(?=[aiu]) => #h
+# 6. A final cluster of two consonants is broken by ə (affricates count as one sound)
+ts -> ʦ
+tł -> ƛ
+sh -> ʃ
+({C}|ʦ|ƛ|ʃ)({C}|ʦ|ƛ|ʃ)# => \1ə\2#
+ʦ -> ts
+ƛ -> tł
+ʃ -> sh
+# 7. Rounded consonants are written with w again
+ʷ -> w

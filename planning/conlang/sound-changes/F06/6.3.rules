@@ -1,0 +1,51 @@
+# Branch 6.3 (the northern forests), from Proto-Family 6
+# While the rules run, a high-pitched vowel is written as a capital letter.
+Va = á é í ó ú ą́ ę́ į́ ǫ́ ų́
+VA = A E I O U Ą Ę Į Ǫ Ų
+Vlow = a e i o u ą ę į ǫ ų
+Vor = a e i o u A E I O U
+Vna = ą ę į ǫ ų Ą Ę Į Ǫ Ų
+NV = ą ę į ǫ ų Ą Ę Į Ǫ Ų
+C = p b t d k g kp ' ts s h m n ny r l w y ŋ
+Cvd = b d g r l y
+Cnas = m n ŋ n n ny
+{Va} -> {VA}
+
+# 1. A glottal stop is lost, but the vowel after it is said high
+'{Vlow} => GL\g<0>
+GL'a => A
+GL'e => E
+GL'i => I
+GL'o => O
+GL'u => U
+GL'ą => Ą
+GL'ę => Ę
+GL'į => Į
+GL'ǫ => Ǫ
+GL'ų => Ų
+' -> 0
+# 2. The labio-velar kw becomes the double stop kp
+kw -> kp
+# 3. ts becomes s, and p becomes f (but not in the new kp)
+ts -> s
+p -> f
+kf -> kp
+# 4. Nasal harmony: nasality spreads rightward from a nasal vowel through the rest of the word
+{Cvd} -> {Cnas} / {NV}_
+{Vor} -> {Vna} / {NV}{C}_
+{Cvd} -> {Cnas} / {NV}_
+{Vor} -> {Vna} / {NV}{C}_
+{Cvd} -> {Cnas} / {NV}_
+{Vor} -> {Vna} / {NV}{C}_
+{Vor} -> {Vna} / {NV}_
+# 5. Low-pitched e and o rise to i and u
+e -> i
+o -> u
+ę -> į
+ǫ -> ų
+# 6. Tone is written: acute for high, grave for low
+VH = A E I O U Ą Ę Į Ǫ Ų
+Vh = á é í ó ú ą́ ę́ į́ ǫ́ ų́
+Vl = à è ì ò ù ą̀ ę̀ į̀ ǫ̀ ų̀
+{Vlow} -> {Vl}
+{VH} -> {Vh}
