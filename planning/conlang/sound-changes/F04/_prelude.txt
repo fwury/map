@@ -1,0 +1,12 @@
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+qhw -> χʷ
+qh -> χ
+qw -> qʷ
+kw -> kʷ
+gw -> gʷ
+ts -> ʦ
+ch -> ʧ
+tl -> ƛ
+sh -> ʃ
+lh -> ɬ
+ng -> ŋ

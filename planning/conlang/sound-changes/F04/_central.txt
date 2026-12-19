@@ -1,0 +1,9 @@
+# --- Proto-Central (shared by 4.2, 4.5, 4.7, 4.9 and 4.10), about 3,700 years ago
+# C1. The hushing affricate loses its stop: *ch > sh.
+ʧ -> ʃ
+# C2. Word-initial *ng becomes n.
+ŋ -> n / #_
+# C3. A word-final *q after a vowel, sonorant or *lh becomes a glottal stop.
+R = m n ŋ r l w y ɬ
+q -> ʔ / {V}_#
+q -> ʔ / {R}_#

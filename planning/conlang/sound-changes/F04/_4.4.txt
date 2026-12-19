@@ -1,0 +1,21 @@
+# --- Branch 4.4, from about 3,300 years ago
+# 1. The affricates lose their stop: *ts > s, *ch > sh, *tl > lh.
+ʦ -> s
+ʧ -> ʃ
+ƛ -> ɬ
+# 2. Voiceless stops become fricatives, except after s or sh: p > f, t > th, k > kh.
+(?<![sʃ])p => f
+(?<![sʃ])t => θ
+(?<![sʃ])k => x
+# 3. Voiced stops lose their voice and fill the gap: b > p, d > t, g > k.
+b -> p
+d -> t
+g -> k
+# --- Spelling
+θ -> th
+xʷ -> khw
+x -> kh
+kʷ -> kw
+ɬ -> lh
+ʃ -> sh
+ŋ -> ng

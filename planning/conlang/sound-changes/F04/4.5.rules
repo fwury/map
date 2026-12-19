@@ -1,0 +1,51 @@
+# --- Categories (sounds written as single symbols after the first block)
+V = a e i u o ä ö ü ə á é í ú à è ì ù ə̀ â ê î û aa ee ii uu
+C = p t k kʷ q qʷ b d g gʷ ʦ ʧ ʤ ƛ s ʃ ɬ χ χʷ x xʷ h hʷ f θ m n ŋ r l w y ʔ ɓ ɗ
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+qhw -> χʷ
+qh -> χ
+qw -> qʷ
+kw -> kʷ
+gw -> gʷ
+ts -> ʦ
+ch -> ʧ
+tl -> ƛ
+sh -> ʃ
+lh -> ɬ
+ng -> ŋ
+# --- Proto-Central (shared by 4.2, 4.5, 4.7, 4.9 and 4.10), about 3,700 years ago
+# C1. The hushing affricate loses its stop: *ch > sh.
+ʧ -> ʃ
+# C2. Word-initial *ng becomes n.
+ŋ -> n / #_
+# C3. A word-final *q after a vowel, sonorant or *lh becomes a glottal stop.
+R = m n ŋ r l w y ɬ
+q -> ʔ / {V}_#
+q -> ʔ / {R}_#
+# --- Branch 4.5, from about 2,800 years ago
+F = e i
+# 1. Velars are palatalized before front vowels: *k > ch, *g > j (not the labialized ones).
+k -> ʧ / _{F}
+g -> ʤ / _{F}
+# 2. The new sounds are hushing, so harmony makes the whole word hushing.
+s(?=[^#]*[ʃʧʤ]) => ʃ
+ʦ(?=[^#]*[ʃʧʤ]) => ʧ
+([ʃʧʤ][^#]*?)s => \1ʃ
+([ʃʧʤ][^#]*?)ʦ => \1ʧ
+# 3. After a labialized consonant, a is rounded to o.
+a -> o / ʷ_
+# 4. The final glottal stop (from *q) is lost, and the vowel before it is lengthened: *walq > waal.
+({V})({C}?)ʔ# => \1\1\2#
+# --- Spelling
+χʷ -> qhw
+χ -> qh
+qʷ -> qw
+kʷ -> kw
+gʷ -> gw
+ɬ -> lh
+ʃ -> sh
+ʧ -> ch
+ʤ -> j
+ʦ -> ts
+ƛ -> tl
+ŋ -> ng

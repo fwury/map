@@ -1,0 +1,13 @@
+# --- Proto-Western (shared with the other western branch), about 3,800 years ago
+# W1. The lateral obstruents join the hushing sibilants: *lh > sh, *tl > ch.
+ɬ -> ʃ
+ƛ -> ʧ
+# W2. The uvular fricatives weaken to h.
+χʷ -> hʷ
+χ -> h
+# W3. Sibilant harmony re-applies: a word with a new hushing sound turns its hissing ones hushing too.
+s(?=[^#]*[ʃʧ]) => ʃ
+ʦ(?=[^#]*[ʃʧ]) => ʧ
+([ʃʧ][^#]*?)s => \1ʃ
+([ʃʧ][^#]*?)ʦ => \1ʧ
+ʃʃ -> ʃ

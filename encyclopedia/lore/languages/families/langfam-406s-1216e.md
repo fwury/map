@@ -48,7 +48,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## The proto-language
 
-The ancestor of every language in the family is known by reconstruction. The family is young, and its ten branches still share most of their grammar, though the farming branches of the west have worn it down. Reconstructed forms are marked with an asterisk.
+The ancestor of every language in the family is known by reconstruction. The family is young enough that its ten branches are plainly related, though many of them, the farming branches above all, have since reshaped its grammar (see "The branches" below). Reconstructed forms are marked with an asterisk.
 
 | | |
 |---|---|
@@ -345,7 +345,581 @@ The vocabulary is that of herders on dry grassland and scrub with cold winters. 
 
 - **Branch 4.1** (about 101 million, half the family, far to the west around 32°S 98°E) settled as farmers in Mediterranean woodland, on land that had belonged to [[langfam-317s-1021e|Family 41]]. Here the inverse is weakest: it survives only when a god or spirit is involved, and otherwise the language has plain subject and object prefixes. From the Family 41 speakers it absorbed, it took words for tropical crops and the custom of never praising crops or children.
 - **Branch 4.2** (about 29 million, on the cold uplands around 32°S 121°E) borders Hittup branch 23.2 and keeps the inverse strongest of all, with herd and wild animals still kept apart. It has also borrowed a relay count for news.
-- **Branches 4.3 and 4.6** (about 21 and 7.8 million) moved north into tropical savanna, around 6°S 134°E and 6°S 95°E. They simplified the heavy codas, so that \**qurt* (cattle) became *kur*, and merged the uvulars with the velars.
+- **Branches 4.3 and 4.6** (about 21 and 7.8 million) moved north into tropical savanna, around 6°S 134°E and 6°S 95°E, and **Branch 4.4** (about 17 million) into the desert edge around 20°S 114°E. Together they form the northern group. They simplified the heavy codas, so that \**qurt* (cattle) became *kur* (4.3 *kúr*, 4.4 *khur*, 4.6 *kuru*), and merged the uvulars with the velars.
 - **Branch 4.5** (about 16 million, around 45°S 145°E) is the most conservative in the east. It has the largest set of coat terms, more than eighty, and the strictest avoidance register.
 - **Branch 4.7** (about 2.4 million, in the highlands around 23°S 128°E) lives below the [[dalkhe]] isles and took from them a whistled form of speech, used to call herds and talk across valleys.
 - **Branch 4.10** (about 1,100 speakers, on alpine meadows at about 3,400 metres) is the last group that lives wholly by herding. It still counts animals in fours and sixteens.
+
+## The branches
+
+Family 4 began to spread about 4,200 years ago, and its branches have had about as long to drift apart as the Semitic languages, or the Turkic languages from the far west to the far north-east. They are plainly related: anyone who knows two of them can see that *'urot*, *xurt*, *kúr*, *khur*, *kuru*, *qort*, *qurt* and *qur'* are all the same word for cattle. Taken over a list of about a hundred basic words, branches in the same group still share three-quarters or more of them as regular cognates, and branches in different groups between about half and two-thirds; 4.1 and 4.6, the most changed, share just under half. But the branches have gone far in different directions. One has tones, one has ejectives, one has vowel harmony, one has turned its voiceless stops into fricatives and one ends every word in a vowel. Four (4.2, 4.4, 4.5 and 4.7) have kept the polysynthetic, verb-final grammar of the proto, while the others have become verb-first, ergative, case-marking or nearly isolating.
+
+The clearest line runs through the inverse. Branches that still border the [[hittup]] (4.2 and 4.4) keep it fully, and 4.2 has made it richer. The eastern forest branches (4.5, 4.7) keep it with fewer ranks. The northern branches, among the grain farmers of Family 12 and the forest peoples of the equator, turned it into object marking (4.3) or a passive (4.6). The western branches lost it most completely: 4.1 kept it only for the gods, and 4.8 turned it into an ergative construction.
+
+**Subgrouping.** The branches fall into three groups, each marked by sound changes that all its members share:
+
+```
+Proto-Family 4 (about 4,200 years ago, 41°S 122°E)
+├── Western (about 3,800 years ago): *lh > sh, *tl > ch; *qh > h
+│   ├── 4.1 (about 3,300 years ago)
+│   └── 4.8 (about 3,000 years ago)
+├── Northern (about 3,700 years ago): uvulars merge with velars; final clusters cut to one consonant
+│   ├── 4.4 (about 3,300 years ago)
+│   ├── 4.3 (about 3,200 years ago)
+│   └── 4.6 (about 3,000 years ago)
+└── Central (about 3,700 years ago): *ch > sh; initial *ng > n; final *q > glottal stop
+    ├── 4.2 (about 3,000 years ago)
+    ├── Eastern (about 3,300 years ago)
+    │   ├── 4.5 (about 2,800 years ago)
+    │   └── 4.9
+    └── Highland (about 3,200 years ago)
+        ├── 4.7 (about 2,600 years ago)
+        └── 4.10
+```
+
+The Western group went west across the lands of Family 41 and then south to the cold coast. The Northern group went north into savanna and desert, the Central group stayed on and around the homeland uplands. The three Northern branches split at nearly the same time, so their order is uncertain.
+
+### Comparing the branches
+
+All forms below come from regular sound changes (see the rules in `planning/conlang/sound-changes/F04/`). A dagger (†) marks a word that is inherited but no longer the everyday word for that meaning; the replacement is given in the branch's section.
+
+| Meaning | Proto | 4.1 | 4.8 | 4.3 | 4.4 | 4.6 | 4.2 | 4.5 | 4.7 |
+|---|---|---|---|---|---|---|---|---|---|
+| person | \**yalq* | *yala'* | *yalx* | *yal* | *yal* | *yala* | *yal'* | *yaal* | *yal'* |
+| woman | \**nutl* | *nuts* | *nüts* | *nut* | *nulh* | *nudu* | *nutl* | *nutl* | *nuh* |
+| child | \**tseqw* | *tsep* | *tsex* | *tsékw* | *sekhw* | *segwe* | *tseqw* | *tseqw* | *se'* |
+| father | \**taqh* | *tah* | *tah* | *tâ* | *thakh* | *taa* | *taqh* | *taqh* | *tah* |
+| head | \**qump* | *'umop* | *xump* | *kúm* | *khum* | *kumu* | *qomp* | *qump* | *qum'* |
+| eye | \**dilq* | *ɗile'* | *dilx* | *tìl* | *til* | *dili* | *dil'* | *diil* | *dil'* |
+| hand | \**tamq* | *tama'* | *tamx* | *tám* | *tham* | *tama* | *t'am* | *taam* | *tam'* |
+| heart | \**nulhp* | *nusop* | *nüsp* | *nul* | *nulh* | *nulu* | *nulhp* | *nulhp* | *nu'* |
+| sun | \**qhwelt* | *felet* | *hölt* | *wél* | *khwel* | *wele* | *qhwelt* | *qhwelt* | *qhwel'* |
+| water | \**walq* | *wala'* † | *walx* | *wal* † | *wal* | *wala* | *wal'* | *waal* | *wal'* |
+| river | \**gerq* | *gere'* | *gerx* | *kìr* | *ker* | *gere* | *ger'* | *jeer* | *ger'* |
+| stone | \**tekw* | *tep* | *tek* | *tékw* | *thekhw* | *tegwe* | *tekw* | *tekw* | *te'* |
+| fire | \**ruqs* | *ru'os* | *ruxs* | *ruk* | *rukh* | *rugu* † | *roqs* | *ruqs* | *ru'* |
+| cattle | \**qurt* | *'urot* | *xurt* | *kúr* | *khur* | *kuru* | *qort* | *qurt* | *qur'* |
+| dog | \**watl* | *wats* | *wäts* | *wat* | *walh* | *wada* | *watl* | *watl* | *wah* |
+| milk | \**nuqs* | *nu'os* | *nuxs* | *nuk* | *nukh* | *nugu* | *noqs* | *nuqs* | *nu'* |
+| see | \**tseng* | *tseng* | *tseng* | *tséng* | *seng* | *senge* | *tseng* | *tseng* | *seng* |
+| eat | \**hemq* | *heme'* | *hemx* | *hém* | *hem* | *heme* | *hem'* | *heem* | *hem'* |
+| die | \**purq* | *puro'* | *purx* | *púr* | *fur* | *puru* | *p'ur* | *puur* | *pur'* |
+| hoofprint, track | \**ilhq* | *'ise'* | *isx* | *il* | *ilh* | *ili* | *ilh'* | *iilh* | *i'* |
+
+† Replaced in everyday speech: 4.1 *nim* (water, from Family 41); 4.3 *tâk* (water, from Family 12); 4.6 *hewa* (fire, from the Gulikhē).
+
+The main regular correspondences:
+
+| Proto | 4.1 | 4.8 | 4.3 | 4.4 | 4.6 | 4.2 | 4.5 | 4.7 |
+|---|---|---|---|---|---|---|---|---|
+| \**q* (start of word) | ' | x | k | kh | k | q | q | q |
+| \**q* (end of word) | ' with a vowel before it | x | lost | lost | lost | ', or an ejective at the start of the word | long vowel | ' |
+| \**qh* | h | h | h; at the end, falling tone | kh | h; at the end, long vowel | qh | qh | qh; at the end, h |
+| \**kw*, \**gw* | p, ɓ | k, g + rounded vowel | kw (high tone), kw (low tone) | khw, kw | kw, w | kw, gw | kw, gw; *a* > *o* after them | kw, gw |
+| \**p t k* | p t k | p t k | p t k, high tone | f th kh | p t k; b d g between vowels | p t k; ejective if the root ended in \**q* | p t k; *k* > *ch* before *e, i* | p t k; ' at the end of a syllable |
+| \**b d g* | ɓ ɗ g | b d g | p t k, low tone | p t k | b d g | b d g | b d g; *g* > *j* before *e, i* | b d g; ' at the end of a syllable |
+| \**lh* | s | s (front vowels) | l, high tone | lh | l | lh | lh | lh; h at the end of a syllable |
+| \**tl* | ts | ts (front vowels) | t | lh | t | tl | tl | lh |
+| \**sh* | s | s (front vowels) | ṣ | sh | s | sh | sh | sh; h at the end of a syllable |
+| \**ts* | ts | ts | ts | s | s | ts | ts | s |
+| Final cluster, \**qurt* | broken up: *'urot* | kept: *xurt* | first consonant: *kúr* | first consonant: *khur* | first consonant + echo vowel: *kuru* | kept: *qort* | kept: *qurt* | sonorant + ': *qur'* |
+
+### Branch 4.1
+
+*About 101 million speakers today, half the family; centred around 32°S 98°E and reaching from 27°S to 52°S; Mediterranean woodland and scrub; Proto-4.1 spoken about 3,300 years ago; farmers of grain, oil-trees and yams, who still keep cattle.*
+
+The herders who became Branch 4.1 drove their cattle west into the farmland of [[langfam-317s-1021e|Family 41]], and took most of it. Few of today's speakers descend from those herders alone: most descend from Family 41 farmers who shifted to the herders' language over many generations. They carried their own habits of speech into it, and 4.1 is the branch that sounds least like the proto.
+
+**Sound changes.** After the three shared Western changes (W1–W3):
+- W1. The lateral obstruents joined the hushing set: \**lh* became *sh* and \**tl* became *ch*.
+- W2. The uvular fricatives weakened to *h*: \**qh* > *h*, \**qhw* > *hw*.
+- W3. Harmony re-applied to the new hushing sounds, so \**qwalhs* became Proto-Western \**qwashsh*, then \**qwash*.
+
+Then, in 4.1 alone:
+1. Sibilant harmony collapsed. The hushing sounds merged with the hissing ones, *sh* > *s* and *ch* > *ts*, as Family 41 had only *s*.
+2. The labialized consonants became labials: \**kw* and \**qw* > *p*, \**gw* > *b*, \**hw* > *f*. So \**kwelh* (man) is *pes* and \**qhwelt* (sun) is *felet*.
+3. The uvular stop became a glottal stop, written ': \**qurt* > *'urot*.
+4. A word could no longer begin with a vowel, and took a glottal stop: \**ust* (give) > *'usot*.
+5. Final clusters were broken up with a copy of the root's vowel: \**tamq* > *tama'*, \**tirsk* > *tiresik*. Family 41 allowed only one consonant at the end of a syllable.
+6. \**b* and \**d* became implosives, *ɓ* and *ɗ*, like the 'b and 'd of Family 41.
+7. In every syllable after the first, *u* fell to *o* and *i* to *e*, giving five vowels.
+
+The result has open and simple closed syllables only, five vowels, no uvulars and no lateral fricatives.
+
+**Grammar.**
+- **The verb comes first.** Family 41 was verb–subject–object, and the farmers who shifted kept their word order: the verb now opens the sentence, and nouns follow it.
+- **The ranks became noun classes.** Family 41 put a class prefix on every noun. Its speakers took the herders' rank prefixes, which had appeared only on the verb, and put them on nouns as well: *ye-nuts* (PERSON-woman), *mu-'urot* (HERD-cow), *pi-pile'* (WILD-bird), with no prefix for things. The verb agrees with them.
+- **Plain subject and object.** The two prefix slots of the verb now mean subject and then object, whatever their rank. "The bull gored me" was inverse in the proto (\**qa-mu-gwi-tsunk-ek*); in 4.1 the bull simply comes first.
+- **The inverse survives only for the gods.** When a god or spirit is one of the participants, the old order holds: the god's prefix *tsa-* comes first, and a person acting on a god takes the inverse *ɓi-*.
+- **Incorporation was lost**, except in a few fixed verbs.
+- **A barren class.** From Family 41 came a sixth prefix, *se-*, from \**sè-*, the barren class. It is used for one's own children, crops and herds (see "Speech and use").
+
+| 4.1 | Gloss | Translation |
+|---|---|---|
+| *Ye-mu-nu'os-ek ye-nuts mu-'urot.* | PERSON-HERD-milk-PFV PERSON-woman HERD-cow | The woman milked the cow. |
+| *Mu-'a-tsunok-ek mu-ɓah.* | HERD-1-gore-PFV HERD-bull | The bull gored me. |
+| *Tsa-'a-ɓi-tseng-ek.* | GOD-1-INV-see-PFV | I saw the god. |
+| *Kat-ise' gu-se-tsep.* | be-TRACE 2-BARREN-child | Your (poor) child seems well. |
+
+**New words.** Words for crops and the warm coast came from Family 41: *ɗap* (yam, \**dàp*), *sukam* (taro, \**sùkam*), *pil* (palm, \**kwil*, with its *kw* made *p* like native ones), *ɓun* (rain, \**'bun*) and *nim* (water, \**nim*). *Nim* is now the everyday word, and the inherited *wala'* means only water given to the gods. The oil-tree is *wara*, from Family 6 \**wą́ra*. The Family 41 word \**lil* (praise) survives as *lil*, a word used only in curses. Words went the other way too: Branch 6.1 of [[langfam-392s-0811e|Family 6]] took *kúru* (cattle) from early Proto-4.1 \**qurt*, before its *q* became a glottal stop.
+
+**Speech and use.**
+- **Anti-praise.** The custom came from Family 41. Nobody praises crops, children or herds, least of all their own: one's own go in the barren class (*se-tsep*, "my poor child"), and praise of another's is given with the trace ending and the barren prefix, as in the fourth example above. A Family 41 blessing mood, *ɗa-* (from \**'da-*), is the only safe way to wish growth on anything.
+- **Fixed directions.** *'Erek* (upwind) and *sapas* (downwind) no longer follow the wind. They mean west and east.
+- **Avoidance became politeness.** The mother-in-law register shrank to the wife's mother alone, and its words spread into polite speech: *'uso'* (take in) is now the courteous word for "eat" to any guest.
+
+**Words.**
+
+| Proto | 4.1 | Meaning |
+|---|---|---|
+| \**yalq* | *yala'* | person |
+| \**kwelh* | *pes* | man |
+| \**nutl* | *nuts* | woman |
+| \**tseqw* | *tsep* | child |
+| \**qump* | *'umop* | head |
+| \**dilq* | *ɗile'* | eye |
+| \**tamq* | *tama'* | hand |
+| \**nulhp* | *nusop* | heart |
+| \**gwumt* | *ɓumot* | belly |
+| \**qhwelt* | *felet* | sun |
+| \**turq* | *turo'* | the great moon; a month |
+| \**tlush* | *tsus* | rain |
+| \**walq* | *wala'* | water |
+| \**gerq* | *gere'* | river |
+| \**dult* | *ɗulot* | tree |
+| \**qurt* | *'urot* | cattle, a cow |
+| \**baqh* | *ɓah* | bull |
+| \**watl* | *wats* | dog |
+| \**nuqs* | *nu'os* | milk; to milk |
+| \**ilhq* | *'ise'* | hoofprint, track |
+| \**tseng* | *tseng* | see |
+| \**qwet* | *pet* | say |
+| \**ust* | *'usot* | give |
+| \**qhwaps* | *fapas* | wild dog |
+| \**gwit* | *ɓit* | dun |
+
+### Branch 4.8
+
+*About 1.5 million; nearly all in 4.8.1, around 50°S 99°E, in cool conifer forest near the southern coast, with a few thousand fishers (4.8.2) on the polar coast around 61°S 114°E; Proto-4.8 spoken about 3,000 years ago; farmers and herders, and on the far coast fishers and sealers.*
+
+Branch 4.8 is the sister of 4.1. Its ancestors went on south, past the edge of Family 41's land, into cold forest that no one farmed. Far from both the Hittup and the Family 41 farmers, it changed in its own way.
+
+**Sound changes.** After the shared Western changes W1–W3 (see Branch 4.1):
+1. Labialization moved onto the next vowel: \**kwa* > *ko*, \**kwe* > *kö*, \**kwi* > *kü*. So \**kwelh* (man) is *kös* and \**gwit* (dun) is *güt*.
+2. **Harmony moved from the consonants to the vowels.** In a word with hushing sounds, *a*, *u* and *o* were fronted to *ä*, *ü* and *ö*: \**nutl* (woman), Proto-Western \**nuch*, became *nüch*.
+3. Then the hushing sounds merged with the hissing ones, *sh* > *s*, *ch* > *ts*. Only the vowels now show which set a word belonged to: *nüts* (woman) against *tsunk* (horn). The branch has front–back vowel harmony, with *e* and *i* neutral, as in Finnish on Earth.
+4. The uvular stop became a velar fricative: \**q* > *x* (as in Scottish *loch*), so \**qurt* > *xurt*.
+5. *h* was lost before a consonant.
+
+**Grammar.**
+- **From inverse to ergative.** Away from the Hittup, the ranks blurred, and speakers began to use the inverse whenever the one acted on was what the talk was about, with the doer added by the postposition \**dap* (from): "the bull, from it I-was-gored". Over the centuries this became the ordinary way to say any transitive sentence. Today the doer of a transitive verb takes the suffix *-dap* (an **ergative** case), the one acted on takes nothing, and the old inverse *gü-* marks the verb as transitive. The person prefixes agree with the one acted on, or with the only participant of an intransitive verb. The same path, from a passive-like form to an ergative, is known on Earth in Polynesian and in the Indo-Aryan languages.
+- **Rank prefixes were lost**, except *tsä-* for gods and spirits.
+- **Suffixes follow the vowel harmony:** *-dap* becomes *-däp* and *-ang* becomes *-äng* after a front-vowel word.
+- Word order stays verb-final: doer, then the one acted on, then the verb.
+
+| 4.8 | Gloss | Translation |
+|---|---|---|
+| *Nüts-däp xurt gü-nuxs-ek.* | woman-ERG cow TR-milk-PFV | The woman milked the cow. |
+| *Bah-dap xa-gü-tsunk-ek.* | bull-ERG 1-TR-gore-PFV | The bull gored me. |
+| *Xa-luxs-ek.* | 1-sleep-PFV | I slept. |
+
+**New words.** The branch built its words for sea and ice from its own roots: *säpx-xesm* (sea, "salt lake", harmonized as one word), *tek-walx* (ice, "stone water", a calque of the same word in the southern branches of [[langfam-392s-0811e|Family 6]]), *wälx-wäts* (seal, "water dog") and *walx-tengk* (fish, "water game"). *Dult* (tree) narrowed to mean a conifer. The fishers of 4.8.2 have more than twenty words for sea ice, most of them compounds of *tek-walx*.
+
+**Speech and use.**
+- **Naming the doer is an accusation.** Because the ergative comes from "from", a sentence with *-dap* lays the deed at someone's door. Polite speech leaves the doer out: *Xurt gü-gelp-ek-isx*, "the cow has been taken, by the signs", is how a theft is first reported.
+- **Wind words on the ice coast.** In 4.8.2 the cold wind always blows off the ice, so *säps* (downwind) means "seaward" and *xerk* (upwind) "inland, towards the ice". The dead are laid out *säps*, facing the sea.
+
+**Words.**
+
+| Proto | 4.8 | Meaning |
+|---|---|---|
+| \**kwelh* | *kös* | man |
+| \**nutl* | *nüts* | woman |
+| \**qalhk* | *xäsk* | mother's brother |
+| \**qwalhs* | *xös* | spouse's parent who must be avoided |
+| \**dush* | *düs* | elder sibling |
+| \**tseqw* | *tsex* | child |
+| \**qwilh* | *xüs* | the small moon |
+| \**qhwelt* | *hölt* | sun |
+| \**tlush* | *tsüs* | rain |
+| \**kwemp* | *kömp* | snow |
+| \**walq* | *walx* | water |
+| \**gerq* | *gerx* | river |
+| \**qelhm* | *xesm* | lake |
+| \**qhwalh* | *hös* | open grassland |
+| \**qurt* | *xurt* | cattle, a cow |
+| \**watl* | *wäts* | dog |
+| \**lhukt* | *sükt* | pasture |
+| \**ilhq* | *isx* | hoofprint, track |
+| \**qwet* | *xöt* | say |
+| \**tlup* | *tsüp* | drink |
+| \**shulk* | *sülk* | hair |
+| \**gwit* | *güt* | dun |
+| \**qam* | *xam* | hear |
+
+### Branch 4.2
+
+*About 29 million; centred around 32°S 121°E on cold uplands 800–1,600 metres high, from 27°S to 43°S and east to 135°E; boreal forest with patches of steppe; Proto-4.2 spoken about 3,000 years ago; farmers of hardy grain, with irrigated valleys and some herding.*
+
+Branch 4.2 stayed nearest the homeland and nearest the Hittup. It shares a long border with Hittup Branch 23.2, and it is the branch in which the Hittup inverse is strongest. Its sounds are close to the proto's: it keeps the uvulars, *sh* and *lh* (which Branch 23.2 hears as *s* and *hl* in the words it borrows).
+
+**Sound changes.** After the shared Central changes:
+- C1. The hushing affricate lost its stop: \**ch* > *sh*.
+- C2. Word-initial \**ng* became *n*: \**ngaps* (ear) > *naps*.
+- C3. A final \**q* after a vowel, sonorant or *lh* became a glottal stop: \**walq* (water) > *wal'*.
+
+Then, in 4.2 alone:
+1. Next to a uvular, *u* fell to *o* and *i* to *e*. These had been the proto's own way of saying them; they became separate vowels where the uvular was later lost or changed. So \**qurt* > *qort*, \**qhist* > *qhest*.
+2. **The glottal flip.** Where a root began with a voiceless stop or affricate and ended in the new glottal stop, the glottal catch moved to the first consonant, which became **ejective** (said with a pop from the closed throat, written *t'*). So \**tamq* (hand) > *t'am*, \**purq* (die) > *p'ur* and \**tsirq* (frost) > *ts'ir*. Elsewhere the glottal stop stays at the end: \**dilq* (eye) > *dil'*. Ejectives are common in high country on Earth too, in the Caucasus and the Andes.
+
+**Grammar.**
+- **The inverse is strongest here.** 4.2 keeps all the proto ranks, with herd and wild animals still apart, and has added one.
+- **A rank for the dead.** In the proto a dead person rose to the gods' rank. 4.2 gave the dead a rank of their own, between the gods and the living, with the prefix *p'u-*, shortened from *p'ur* (die; a dead one). The change began in the east, in 4.2.1, where many of the family's [[oruinkhe]] speakers live: they feel the dead as a presence, and do not count them as gods. So "the dead watch over us" is direct, and "I heard the dead one" is inverse.
+- **A relay count.** From the Hittup of 23.2, 4.2 took the habit of counting the relays a piece of news has passed through. It built the ending from its own early Hittup loan *der* (courier's news) and the animal numerals: *-ber'-der* (by one relay), *-bel-der* (two), *-nar-der* (three), *-gwun-der* (four), and *-der-der* (relay of relays: rumour), a calque of Hittup \**-dhe-dhe*.
+- **More incorporation.** Besides herd nouns, roads and news can now be built into the verb: *qa-yul-ya'-ek*, "I road-went", "I travelled".
+
+| 4.2 | Gloss | Translation |
+|---|---|---|
+| *Yen-mun-gelp-ek-bel-der.* | PERSON.AUG-HERD.AUG-take-PFV-two-RELAY | People have taken the herd (so the news says, at the second relay). |
+| *Mun-pin-gwi-gelp-ek-ilh'.* | HERD.AUG-WILD.AUG-INV-take-PFV-TRACE | Wild beasts have taken the herd (by the tracks). |
+| *P'u-qan-tseng-ang.* | DEAD-1.AUG-see-HAB | The dead watch over us. |
+| *P'u-qa-gwi-qam-ek.* | DEAD-1-INV-hear-PFV | I heard the dead one. |
+
+**New words.** From the Hittup: *ngura* (\**ngoora*, forest, thicket, a place to avoid), which in 4.2's taiga became the word for the forest itself, and has kept its menace; *mul* (\**hmool*, herd-lineage), used for a farming lineage with its dead; *dero* (\**dheero*, courier). Grain farming on cold ground uses the old loan *ban* (grain), now meaning a hardy barley-like grain. Clearing forest is "turning *ngura* into *dip*" (tilled field).
+
+**Speech and use.**
+- **Relay etiquette.** As among the Hittup, news without its count is suspect. A speaker who drops the count has claimed to have seen it, and news marked *-der-der* cannot be sworn to before the elders.
+- **Speaking for the dead.** Oruinkhē mediums report what the dead say with the dead rank and the hearsay ending. To use the dead rank falsely, to claim a dead person's word for a land suit, is a crime in many 4.2 law codes.
+- The old greeting survives with the new glottal: *Mun-kat-ilh'?* "Are the herds well, by the signs?" It is said even by farmers with no herds.
+
+**Words.**
+
+| Proto | 4.2 | Meaning |
+|---|---|---|
+| \**tamq* | *t'am* | hand |
+| \**pamq* | *p'am* | cloud |
+| \**turq* | *t'ur* | the great moon; a month |
+| \**tsirq* | *ts'ir* | frost |
+| \**purq* | *p'ur* | die |
+| \**pilq* | *p'il* | bird |
+| \**pelhq* | *p'elh* | brindled |
+| \**yalq* | *yal'* | person |
+| \**dilq* | *dil'* | eye |
+| \**walq* | *wal'* | water |
+| \**gerq* | *ger'* | river |
+| \**qurt* | *qort* | cattle, a cow |
+| \**qump* | *qomp* | head |
+| \**qhist* | *qhest* | bone |
+| \**qwilh* | *qwelh* | the small moon |
+| \**nuqs* | *noqs* | milk; to milk |
+| \**luqs* | *loqs* | sleep |
+| \**ilhq* | *ilh'* | hoofprint, track |
+| \**ngaps* | *naps* | ear |
+| \**lhaps* | *lhaps* | downwind |
+| \**shulk* | *shulk* | hair |
+| \**tlush* | *tlush* | rain |
+
+### Branch 4.5
+
+*About 16 million; mostly in 4.5.1, around 39°S 132°E, in boreal forest and forest-steppe, with 4.5.2 in mixed forest around 29°S 141°E and a few thousand herders (4.5.3) in cold desert near 45°S 145°E; Proto-4.5 spoken about 2,800 years ago; farmers of hardy grain, with forest crafts and some herding.*
+
+Branch 4.5 is the most conservative branch in the east. It keeps the heavy codas, the uvulars, the polysynthetic verb and sibilant harmony, which it has even extended. Its neighbours to the south are the farmers of [[langfam-366s-1352e|Family 12]] around their homeland.
+
+**Sound changes.** After the shared Central changes C1–C3 (see Branch 4.2):
+1. Velars were palatalized before front vowels: \**k* > *ch* and \**g* > *j* before *e* and *i*, but not the labialized ones. So \**gerq* (river) > *jeer* and \**kenk* (to) > *chenk*.
+2. The new *ch* and *j* are hushing sounds, so harmony made the whole word hushing: \**gelp-ek-ast* (took, they say) > *jelp-ek-asht*.
+3. After a labialized consonant, *a* was rounded to *o*: \**kwat* (mouth) > *kwot*, \**qhwaps* (wild dog) > *qhwops*.
+4. The final glottal stop of C3 was lost, and the vowel before it lengthened: \**walq* > Proto-Central \**wal'* > *waal*. Long vowels are written double.
+
+**Grammar.** The grammar is close to the proto's, with three changes:
+- **Herd and wild animals share one rank**, *mu-*, as the forest farmers met fewer of either.
+- **A future tense.** The verb \**yaq* (go), put after another verb, became a future suffix, *-yaa*, as English *going to* is becoming one.
+- **Directions by rivers.** In the forest the wind is weak and changeable. The wind words now follow the rivers: *qerk* (upwind) means "upstream" and *lhaps* (downwind) "downstream".
+
+| 4.5 | Gloss | Translation |
+|---|---|---|
+| *Jeer lhaps qa-qurt-qhamp-yaa.* | river downstream 1-cattle-drive-FUT | I will drive the cattle downriver. |
+| *Tlan-uulh-ek-iilh.* | GOD.AUG-take.in(AV)-PFV-TRACE | She (my wife's mother) has eaten, by the signs. |
+| *Ye-jelp-ek-asht.* | PERSON-take-PFV-HEARSAY | He took it, they say. |
+
+**New words.** From Family 12: *tol* (house, \**tôl*), *kul* (grave, \**kúl*) and *ken* (terraced slope, \**kə̂ṇ*), borrowed after the palatalization, so *ken* did not become *chen*. Words went the other way too: Branch 12.1 took *kûr* (cattle), *nûk* (to milk) and *dâm* (a herd counted as wealth) from early Central forms of \**qurt*, \**nuqs* and \**damb*, the last the avoidance word for cattle. The branch has the largest set of coat terms in the family, more than eighty, most made by compounding the proto terms, with harmony across the whole compound: *shungk-chamt*, "white-faced and red-and-white pied", from \**shungk* + \**tsamt*.
+
+**Speech and use.**
+- **The strictest avoidance.** A son-in-law speaking of his wife's mother uses the avoidance words, the gods' rank, the trace ending, and the **augmented** prefix, as if she were several people: *tlan-*, not *tla-*. A man who slips into the plain register in her hearing pays a fine of cattle.
+- **The dead are avoided too.** The dead are spoken of in the avoidance register, and laid out downstream of the village (*lhaps*), not downwind.
+- **Coat recitation.** Bride-wealth is announced by reciting each animal's coat term; a herd of forty is a recital of forty compounds, and getting one wrong shames the giver.
+
+**Words.**
+
+| Proto | 4.5 | Meaning |
+|---|---|---|
+| \**gelq* | *jeel* | younger sibling |
+| \**gerq* | *jeer* | river |
+| \**gelhp* | *jelhp* | curds |
+| \**gelp* | *jelp* | take |
+| \**kwat* | *kwot* | mouth |
+| \**qwalhs* | *qwolhs* | spouse's parent who must be avoided |
+| \**qhwalh* | *qhwolh* | open grassland |
+| \**qhwaps* | *qhwops* | wild dog |
+| \**qhwaqt* | *qhwoqt* | red with black legs and tail |
+| \**walq* | *waal* | water |
+| \**tamq* | *taam* | hand |
+| \**turq* | *tuur* | the great moon; a month |
+| \**melq* | *meel* | sheep |
+| \**dilq* | *diil* | eye |
+| \**qurt* | *qurt* | cattle, a cow |
+| \**shungk* | *shungk* | white-faced |
+| \**tsamt* | *tsamt* | red-and-white pied |
+| \**pelhq* | *peelh* | brindled |
+| \**lhamq* | *lhaam* | dark about the muzzle |
+| \**qerk* | *qerk* | upwind |
+| \**lhaps* | *lhaps* | downwind |
+
+### Branch 4.7
+
+*About 2.4 million; almost all in 4.7.1, around 20°S 128°E, in highland broadleaf forest about 1,200 metres up, below the [[dalkhe]] isles, with a small group (4.7.2) on cold steppe around 27°S 130°E; Proto-4.7 spoken about 2,600 years ago; terrace farmers, with some herding.*
+
+Branch 4.7 climbed into the wet highlands below the sky-meadow isles of the Dalkhē of [[langfam-262s-1261e|Family 47]], and lives beside the [[watsipik]] and Dalkhē Branch 47.3. From the Dalkhē it took a whistled form of speech, used to call herds and to talk across valleys.
+
+**Sound changes.** After the shared Central changes C1–C3 (see Branch 4.2):
+1. \**ts* lost its stop and became *s*; \**tl* became *lh*.
+2. Every stop at the end of a syllable became a glottal stop: \**qurt* > *qur'*, \**tamq* > *tam'*.
+3. Every fricative at the end of a syllable became *h*: \**tlush* (rain) > *lhuh*.
+4. An *h* next to a glottal stop was lost, and two glottal stops became one: \**hesk* (breath) > *he'*.
+
+Syllables now end only in a vowel, a sonorant, *h* or a glottal stop. This suits the whistle: a glottal stop is a clean break in the note, and *h* a breathy fade.
+
+**Grammar.**
+- **One rank for animals.** As in 4.5, herd and wild animals share one rank. The inverse is otherwise kept.
+- **Duet answers.** The Dalkhē finish one another's clauses, a habit they took from the Watsipik. 4.7 took the habit from them. A speaker may leave a verb without its aspect and evidential, and the listener completes it, with the endings fused into a separate word. The answer confirms, and also says how the listener knows. A verb left open is a question; a listener who will not finish it is refusing to vouch for it.
+
+| 4.7 | Gloss | Translation |
+|---|---|---|
+| *Qa-qur'-qham'-e'.* | 1-cattle-drive-PFV | I drove the cattle. |
+| A: *Yen-mun-gel'?* B: *Eki'.* | A: PERSON.AUG-ANIMAL.AUG-take B: PFV.TRACE | A: People took the animals? B: (They) did, by the tracks. |
+
+The answer *eki'* is the regular 4.7 form of the fused endings \**-ek-ilhq*.
+
+**The whistled form.** The Dalkhē whistle the tones of their language. Family 4 has no tones, so 4.7 whistles its **vowels** instead, as the Silbo of the Canary Islands does on Earth: *i* is the highest note, then *e*, then *a*, and *u* the lowest. A glottal stop breaks the note, *h* lets it fade, and sonorants slide into it. It carries several kilometres across a valley.
+
+**New words.** From the Dalkhē: *tali*, the duet answer, from \**taalí-* (answer, close a duet); *wilu* (sky-meadow isle, \**wíílu*); *sawu* (a hardy grain, \**sàwu*); *mungu* (a long-haired herd animal, \**muŋú*); and *pipi* (to whistle, \**fíifi-*, its *f* heard as *p*). Loans also went the other way: Branch 12.5 of [[langfam-366s-1352e|Family 12]], 4.7's eastern neighbour, took *kúr* (cattle) from early 4.7 \**qurt*, before its final *t* became a glottal stop, together with 4.7's herd calls and the idea of ranking the participants of a verb, which it rebuilt as a direct–inverse system of its own.
+
+**Speech and use.**
+- **The whistle loophole.** A son-in-law may not speak to his wife's mother, but a whistle is not speech. In 4.7 much of the talk between in-laws goes by whistle, from the far side of a field.
+- **Leaving room.** Leaving a statement open for the listener to finish is polite. To finish all your own verbs, especially about your own crops or herds, is heard as boasting.
+- The whistle is also how herders call their animals; each household has its own call, and stealing a call is like stealing a brand.
+
+**Words.**
+
+| Proto | 4.7 | Meaning |
+|---|---|---|
+| \**yalq* | *yal'* | person |
+| \**nutl* | *nuh* | woman |
+| \**tseqw* | *se'* | child |
+| \**qalhk* | *qa'* | mother's brother |
+| \**qump* | *qum'* | head |
+| \**tamq* | *tam'* | hand |
+| \**nulhp* | *nu'* | heart |
+| \**hesk* | *he'* | breath |
+| \**qhist* | *qhi'* | bone |
+| \**tlurk* | *lhur'* | foot |
+| \**tlush* | *lhuh* | rain |
+| \**qhast* | *qha'* | sky |
+| \**walq* | *wal'* | water |
+| \**gerq* | *ger'* | river |
+| \**qurt* | *qur'* | cattle, a cow |
+| \**nuqs* | *nu'* | milk; to milk |
+| \**tsupt* | *su'* | calf |
+| \**ilhq* | *i'* | hoofprint, track |
+| \**tlup* | *lhu'* | drink |
+| \**ust* | *u'* | give |
+| \**kat* | *ka'* | be |
+| \**tseng* | *seng* | see |
+| \**qam* | *qam* | hear |
+| \**angk* | *ang'* | sing |
+
+### Branch 4.3
+
+*About 21 million; centred around 6°S 134°E, from 20°S almost to the equator; tropical savanna, thornscrub and dry forest; Proto-4.3 spoken about 3,200 years ago; farmers of millet, tubers and beans, with irrigated valleys.*
+
+Branch 4.3 went north into the savanna, among the farmers of [[langfam-366s-1352e|Family 12]] (branches 12.2 to the west and 12.6 to the east) and near Hittup Branch 23.1. It became the tonal branch of the family, and much of its grammar was remade on Family 12's model.
+
+**Sound changes.** After the shared Northern changes:
+- N1. The uvulars merged with the velars: \**q* > *k*, \**qh* > *x*, \**qw* > *kw*.
+- N2. A final cluster kept only its first consonant: \**qurt* > *kur*, \**tamq* > *tam*.
+
+Then, in 4.3 alone:
+1. **Tone was born from the first consonant.** A syllable after a voiced stop took a low tone (*à*), and one after a voiceless obstruent a high tone (*á*). Others are mid, and unmarked.
+2. A final \**x* or \**h* was lost, leaving a falling tone (*â*): \**taqh* (father) > *tâ*.
+3. Then the voiced stops lost their voice, so tone alone now tells \**b* from \**p*: \**baqh* (bull) > *pâ*, \**puqh* (smoke) > *pû*.
+4. Low-tone syllables are said with a breathy voice, which raised their vowels: *a* > *ə*, *e* > *i*. So \**dap* (from) > *tə̀p* and \**gerq* (river) > *kìr*.
+5. The hushing sounds became retroflex, as in Family 12: *sh* > *ṣ*, *ch* > *c*. The laterals lost their friction, *lh* > *l* and *tl* > *t*.
+6. *x* became *h*, and *xw* became *w*: \**qhwelt* (sun) > *wél*.
+
+Changes 1 and 3 are the same register split that Family 12's branch 12.6 went through just to the east, where voiced stops also lowered the tone and then lost their voice. It is an areal change, spread among bilingual neighbours, not a sign of common descent. Nearly all 4.3 words are a single syllable, and 12.6 heard 4.3 *kúr* (cattle) with its high tone when it borrowed it as *kur¹*.
+
+**Grammar.**
+- **Case suffixes.** The postpositions fused with the noun and became case endings, as in Family 12: locative *-ul* (at, in), ablative *-tə̀p* (from), dative *-kén* (to) and comitative *-hás* (with).
+- **The inverse became object marking.** The rank and inverse prefixes wore away, and the verb now agrees only with its subject, by person prefixes (*ká-* I, *kù-* you, *sí-* you and I, *ye-* a person; nothing for an animal or thing). But the old ranks live on in the object: an object that outranks its subject takes the dative *-kén*. A person gored by a cow, any god, and the hearer are marked; a cow milked by a woman is not. This is **differential object marking**, as in Spanish *vi a Juan* against *vi la casa*.
+- **The dead suffix.** From Family 12's nominal tense, 4.3 took one suffix, *-tə̀w*, from \**-ḍə̀w* (dead and at rest). It is used of dead kin, most often in offerings: *tâ-tə̀w*, "my late father".
+- Word order stays subject–object–verb.
+
+| 4.3 | Gloss | Translation |
+|---|---|---|
+| *Nut kúr ye-nuk-ek.* | woman cow PERSON-milk-PFV | The woman milked the cow. |
+| *Kúr nut-kén tsún-ek.* | cow woman-OBJ gore-PFV | The cow gored the woman. |
+| *Tâ-tə̀w-kén pâ ká-us-ek.* | father-DEAD-DAT bull 1-give-PFV | I gave a bull to my late father. |
+
+**New words.** Most farming and household words came from Family 12, from early forms of branches 12.2 and 12.6 that were still close to the proto, with their tones: *tôy* (god, \**ḍôy*), *tôl* (house, \**tôl*), *kôl* (tuber, \**kôḷ*), *lúk* (gourd, \**ḷúk*), *pə̂y* (honey, \**pə̂y*) and *tâk* (water, \**dâk*), which has replaced inherited *wal* in daily speech. The inherited *tís* (\**tisk*, scrub) now means thornscrub, and *kìr* (\**gerq*, river) a river that runs only in the wet season.
+
+**Speech and use.**
+- **Offerings to the dead** are made in the dative with the dead suffix, as in the third example. Family 12's lingering ghosts were not borrowed: in 4.3 the dead are either at rest or among the gods.
+- **The greeting** asks after cattle even where few are kept: *Kúr kát-il?* "Are the cattle well, by the signs?"
+- **Tone and courtesy.** Speaking to an elder, one draws the falling tones out long; a clipped falling tone sounds curt.
+
+**Words.**
+
+| Proto | 4.3 | Meaning |
+|---|---|---|
+| \**qurt* | *kúr* | cattle, a cow |
+| \**taqh* | *tâ* | father |
+| \**baqh* | *pâ* | bull |
+| \**puqh* | *pû* | smoke |
+| \**dush* | *tùṣ* | elder sibling |
+| \**gelq* | *kìl* | younger sibling |
+| \**dilq* | *tìl* | eye |
+| \**gerq* | *kìr* | river |
+| \**dult* | *tùl* | tree |
+| \**gwumt* | *kwùm* | belly |
+| \**shulk* | *ṣúl* | hair |
+| \**tlush* | *túṣ* | rain |
+| \**qhwelt* | *wél* | sun |
+| \**nulhp* | *nul* | heart |
+| \**tamq* | *tám* | hand |
+| \**walq* | *wal* | water |
+| \**kat* | *kát* | be |
+| \**tseng* | *tséng* | see |
+| \**qam* | *kám* | hear |
+| \**lhaps* | *láp* | downwind |
+| \**tseqw* | *tsékw* | child |
+
+### Branch 4.4
+
+*About 17 million; centred around 20°S 114°E, from the equatorial coast near 8°S to the cold deserts at 27°S; savanna, hot desert and thornscrub; Proto-4.4 spoken about 3,300 years ago; nearly half live by caravan trade, salt and gold, and the rest by farming and herding.*
+
+Branch 4.4 went north-west into the desert edge, along the western side of the [[dohak]] mound country, where Hittup Branch 23.3 runs. It is the second branch that still borders the Hittup, and keeps the inverse at full strength.
+
+**Sound changes.** After the shared Northern changes N1 and N2 (see Branch 4.3):
+1. The affricates lost their stop: \**ts* > *s*, \**ch* > *sh*, \**tl* > *lh*.
+2. **The voiceless stops became fricatives**, except after *s* or *sh*: *p* > *f*, *t* > *th*, *k* > *kh*. So \**tik* (one) > *thikh* and \**purt* (grass) > *fur*.
+3. **The voiced stops then lost their voice** and filled the gap: *b* > *p*, *d* > *t*, *g* > *k*. So \**dilq* (eye) > *til* and \**baqh* (bull) > *pakh*.
+
+Changes 2 and 3 form a chain, like Grimm's law in the Germanic languages on Earth. The branch has many fricatives and no voiced stops.
+
+**Grammar.**
+- **The inverse at full strength**, with one change taken from the Hittup of 23.3: the hearer now outranks the speaker. "You saw me" is direct, and "I saw you" inverse, which speakers explain as modesty, as the Hittup do.
+- **Herd and wild animals share one rank**, as in 4.5 and 4.7.
+- **A smell evidential.** Beside the trace ending, 4.4 has *-hes*, "known by smell", from *hes* (breath). Caravaneers smell water, smoke and rain before they see them.
+
+| 4.4 | Gloss | Translation |
+|---|---|---|
+| *Ku-kha-seng-ekh.* / *Ku-kha-kwi-seng-ekh.* | 2-1-see-PFV / 2-1-INV-see-PFV | You saw me. / I saw you. |
+| *Wal khath-hes.* | water be-SMELL | There is water (I can smell it). |
+
+**New words.** From the Hittup of 23.3, taken before the chain shift: *kurturu* (the Dōhak, Hittup \**goordooru*, "mound-people") and *kalkar* (gold, \**ghaalgaar*, "sun-stone"). The inherited *nal* (spring, waterhole) now means an oasis, and *lhilh* (dust) the open desert.
+
+**Speech and use.**
+- **The Dōhak and the ranks.** The proto put "speaking peoples" in the second rank. The Dōhak have no voice, so the grammar puts them with wild beasts. Traders who deal with the mounds give them the people rank as a courtesy; raiders do not, and the choice of prefix tells a listener which kind of man is talking.
+- **Silent trade.** Trade at the mounds follows the Hittup custom: grain is laid at the edge and metal taken later. Traders speak of the goods, never to the Dōhak, and the smell evidential is used for what the mound "says".
+- **The god-held.** About 1.2 million [[hartsapkhe]] speak 4.4 around its northern coast. Their neighbours sometimes speak of them with the gods' rank prefix *lha-*, as people held by a power. Some Hartsapkhē take this as respect, others as an insult.
+
+**Words.**
+
+| Proto | 4.4 | Meaning |
+|---|---|---|
+| \**tik* | *thikh* | one |
+| \**kat* | *khath* | be |
+| \**taqh* | *thakh* | father |
+| \**tamq* | *tham* | hand |
+| \**pamq* | *fam* | cloud |
+| \**purt* | *fur* | grass |
+| \**tekw* | *thekhw* | stone |
+| \**qwet* | *khweth* | say |
+| \**baqh* | *pakh* | bull |
+| \**gerq* | *ker* | river |
+| \**dilq* | *til* | eye |
+| \**dult* | *tul* | tree |
+| \**gwit* | *kwith* | dun |
+| \**kwat* | *khwath* | mouth |
+| \**tlurk* | *lhur* | foot |
+| \**tsupt* | *suf* | calf |
+| \**qhwaps* | *khwaf* | wild dog |
+| \**hesk* | *hes* | breath |
+| \**nutl* | *nulh* | woman |
+| \**qurt* | *khur* | cattle, a cow |
+| \**watl* | *walh* | dog |
+
+### Branch 4.6
+
+*About 7.8 million; centred around 6°S 95°E, with sub-branches from 13°S 93°E to 4°S 109°E; tropical savanna and dry forest, a quarter of it near the coast; Proto-4.6 spoken about 3,000 years ago; farmers of millet and marsh grain, with fishing on the coast.*
+
+Branch 4.6 went furthest north-west, among the resettlers of [[langfam-038s-1026e|Family 25]], the [[alakapkhe]] of [[langfam-007s-0980e|Family 21]] and, to the north, the [[gulikhe]] of [[langfam-046n-1135e|Family 9]]. It has the softest sound and the simplest grammar in the family.
+
+**Sound changes.** After the shared Northern changes N1 and N2 (see Branch 4.3):
+1. *x* became *h*, and *xw* and \**gw* became *w*.
+2. *h* at the end of a syllable was lost, and the vowel before it lengthened: \**taqh* (father) > *taa*. Long vowels are written double, as in the Gulikhē languages around.
+3. Harmony was lost: every sibilant and affricate became *s*, and the laterals lost their friction, *lh* > *l*, *tl* > *t*.
+4. *t* and *k* became *ch* before *i*: \**tik* (one) > *chik*.
+5. **An echo vowel.** A final consonant took a copy of the vowel before it, so every word now ends in a vowel: *kur* > *kuru*, *tam* > *tama*.
+6. Voiceless stops became voiced between vowels: \**kwat* (mouth) > *kwata* > *kwada*.
+
+**Grammar.**
+- **From prefixes to words.** With the echo vowel, every prefix and suffix became a syllable or two of its own, and speakers began to treat them as words. The rank prefixes were lost; the person prefixes were replaced by the free pronouns (*kala* I, *gulu* you, *sili* you and I, *yele* he or she, *kana* we). The aspect and evidential endings became particles after the verb: *ege* (completed), *anga* (habitual), *ili* (trace), *asa* (hearsay).
+- **Subject–verb–object, topic first.** Word order changed to subject–verb–object, as in the Gulikhē languages, and any noun can be put first as a topic and then picked up again.
+- **The inverse became a passive.** The old inverse prefix survives as the particle *wi*, which turns a verb passive. The doer may be added with *daba* (from).
+- The minimal–augmented pronouns survive: *kala* "I" against *kana* "we, not you".
+
+| 4.6 | Gloss | Translation |
+|---|---|---|
+| *Nudu nugu ege kuru.* | woman milk PFV cow | The woman milked the cow. |
+| *Kala wi sunu ege, baa daba.* | I PASS gore PFV, bull from | I was gored by a bull. |
+| *Kuru, kala senge ege.* | cattle, I see PFV | The cattle, I saw them. |
+
+**New words.** From the Gulikhē: *hewa* (fire, \**ḥewa*), which replaced inherited *rugu*, now "hearth"; *peeso* (dugout canoe, \**peeso*); *hiiko* (fish, \**hiiko*) and *unu* (marsh grain, \**ʼunu*). From Family 25: *noko* (blighted ground, \**'nok*), with its glottal catch lost.
+
+**Speech and use.**
+- **The passive is polite.** A complaint is made in the passive, without the doer: *Kuru wi gele ege*, "the cattle were taken", rather than naming the thief.
+- **Slow speech for respect.** As among the Gulikhē, a respectful speaker draws long vowels out longer still; quick speech to an elder is rude.
+- **The greeting** follows the new word order, topic first: *Kuru, kada?* "The cattle, are they well?"
+
+**Words.**
+
+| Proto | 4.6 | Meaning |
+|---|---|---|
+| \**yalq* | *yala* | person |
+| \**qalhk* | *kala* | mother's brother |
+| \**nutl* | *nudu* | woman |
+| \**witl* | *widi* | father's sister |
+| \**tseqw* | *segwe* | child |
+| \**qump* | *kumu* | head |
+| \**kwat* | *kwada* | mouth |
+| \**tamq* | *tama* | hand |
+| \**taqh* | *taa* | father |
+| \**baqh* | *baa* | bull |
+| \**puqh* | *puu* | smoke |
+| \**qurt* | *kuru* | cattle, a cow |
+| \**nuqs* | *nugu* | milk; to milk |
+| \**ruqs* | *rugu* | fire |
+| \**tisk* | *chisi* | scrub |
+| \**tlirt* | *chiri* | swear |
+| \**kat* | *kada* | be |
+| \**yaq* | *yaga* | go |
+| \**watl* | *wada* | dog |
+| \**gwit* | *widi* | dun |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 4.9 | about 3,400 | 37°S 145°E | coastal temperate steppe; rain-fed farming | Eastern group, sister of 4.5, sharing its long vowels (*waal*, water). As a farming people with no herds, it uses the animal numerals to count sheaves of grain. |
+| 4.10 | about 1,100 | 21°S 136°E | alpine meadow at about 3,400 m; herding | Highland group, sister of 4.7. The last wholly herding group: it still counts animals in fours and sixteens, up to *yurur yurur* (256), and uses whistling only for herd calls. |

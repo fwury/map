@@ -1,0 +1,52 @@
+# --- Categories (sounds written as single symbols after the first block)
+V = a e i u o ä ö ü ə á é í ú à è ì ù ə̀ â ê î û aa ee ii uu
+C = p t k kʷ q qʷ b d g gʷ ʦ ʧ ʤ ƛ s ʃ ɬ χ χʷ x xʷ h hʷ f θ m n ŋ r l w y ʔ ɓ ɗ
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+qhw -> χʷ
+qh -> χ
+qw -> qʷ
+kw -> kʷ
+gw -> gʷ
+ts -> ʦ
+ch -> ʧ
+tl -> ƛ
+sh -> ʃ
+lh -> ɬ
+ng -> ŋ
+# --- Proto-Northern (shared by 4.3, 4.4 and 4.6), about 3,700 years ago
+# N1. The uvulars merge with the velars.
+χʷ -> xʷ
+χ -> x
+q -> k
+# N2. A word-final cluster keeps only its first consonant: *qurt > kur.
+({V}{C})(?:{C})+# => \1#
+# --- Branch 4.6, from about 3,000 years ago
+# 1. x becomes h; the labialized *xw and *gw become w.
+xʷ -> w
+gʷ -> w
+x -> h
+# 2. h is lost at the end of a syllable, and the vowel before it is lengthened.
+({V})h(?={C}|#) => \1\1
+# 3. Harmony is lost: every sibilant and affricate becomes s; the laterals lose their friction.
+ʃ -> s
+ʧ -> s
+ʦ -> s
+ƛ -> t
+ɬ -> l
+# 4. t and k become ch before i.
+t -> ʧ / _i
+k -> ʧ / _i
+# 5. Echo vowel: a final consonant is followed by a copy of the vowel before it, so every word ends in a vowel.
+({V})({C})# => \1\2\1#
+# 6. Voiceless stops become voiced between vowels.
+p -> b / {V}_{V}
+t -> d / {V}_{V}
+kʷ -> gʷ / {V}_{V}
+k -> g / {V}_{V}
+ʧ -> ʤ / {V}_{V}
+# --- Spelling
+ʧ -> ch
+ʤ -> j
+kʷ -> kw
+gʷ -> gw
+ŋ -> ng

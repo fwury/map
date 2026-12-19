@@ -1,0 +1,3 @@
+# --- Categories (sounds written as single symbols after the first block)
+V = a e i u o ä ö ü ə á é í ú à è ì ù ə̀ â ê î û aa ee ii uu
+C = p t k kʷ q qʷ b d g gʷ ʦ ʧ ʤ ƛ s ʃ ɬ χ χʷ x xʷ h hʷ f θ m n ŋ r l w y ʔ ɓ ɗ

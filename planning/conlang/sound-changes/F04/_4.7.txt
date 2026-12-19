@@ -1,0 +1,27 @@
+# --- Branch 4.7, from about 2,600 years ago
+S = p t k kʷ q qʷ b d g gʷ
+Fr = s ʃ ɬ χ χʷ ʦ
+# 1. The hissing affricate loses its stop (*ts > s), and *tl becomes lh.
+ʦ -> s
+ƛ -> ɬ
+# 2. Every stop at the end of a syllable becomes a glottal stop.
+{S} -> ʔ / _{C}
+{S} -> ʔ / _#
+# 3. Every fricative at the end of a syllable becomes h.
+{Fr} -> h / _{C}
+{Fr} -> h / _#
+# 4. h and a glottal stop together leave only the glottal stop; two glottal stops become one.
+hʔ -> ʔ
+ʔh -> ʔ
+ʔʔ -> ʔ
+hh -> h
+# --- Spelling
+χʷ -> qhw
+χ -> qh
+qʷ -> qw
+kʷ -> kw
+gʷ -> gw
+ɬ -> lh
+ʃ -> sh
+ŋ -> ng
+ʔ -> '

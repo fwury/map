@@ -1,0 +1,43 @@
+# --- Categories (sounds written as single symbols after the first block)
+V = a e i u o ä ö ü ə á é í ú à è ì ù ə̀ â ê î û aa ee ii uu
+C = p t k kʷ q qʷ b d g gʷ ʦ ʧ ʤ ƛ s ʃ ɬ χ χʷ x xʷ h hʷ f θ m n ŋ r l w y ʔ ɓ ɗ
+# --- Spelling to sound: the proto digraphs become single symbols (not a sound change)
+qhw -> χʷ
+qh -> χ
+qw -> qʷ
+kw -> kʷ
+gw -> gʷ
+ts -> ʦ
+ch -> ʧ
+tl -> ƛ
+sh -> ʃ
+lh -> ɬ
+ng -> ŋ
+# --- Proto-Northern (shared by 4.3, 4.4 and 4.6), about 3,700 years ago
+# N1. The uvulars merge with the velars.
+χʷ -> xʷ
+χ -> x
+q -> k
+# N2. A word-final cluster keeps only its first consonant: *qurt > kur.
+({V}{C})(?:{C})+# => \1#
+# --- Branch 4.4, from about 3,300 years ago
+# 1. The affricates lose their stop: *ts > s, *ch > sh, *tl > lh.
+ʦ -> s
+ʧ -> ʃ
+ƛ -> ɬ
+# 2. Voiceless stops become fricatives, except after s or sh: p > f, t > th, k > kh.
+(?<![sʃ])p => f
+(?<![sʃ])t => θ
+(?<![sʃ])k => x
+# 3. Voiced stops lose their voice and fill the gap: b > p, d > t, g > k.
+b -> p
+d -> t
+g -> k
+# --- Spelling
+θ -> th
+xʷ -> khw
+x -> kh
+kʷ -> kw
+ɬ -> lh
+ʃ -> sh
+ŋ -> ng

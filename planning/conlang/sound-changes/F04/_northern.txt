@@ -1,0 +1,7 @@
+# --- Proto-Northern (shared by 4.3, 4.4 and 4.6), about 3,700 years ago
+# N1. The uvulars merge with the velars.
+χʷ -> xʷ
+χ -> x
+q -> k
+# N2. A word-final cluster keeps only its first consonant: *qurt > kur.
+({V}{C})(?:{C})+# => \1#

@@ -1,0 +1,27 @@
+# --- Branch 4.8, from about 3,000 years ago
+# 1. Labialization moves onto the following vowel: *kwa > ko, *kwe > kö, *kwi > kü.
+ʷa => o
+ʷe => ö
+ʷi => ü
+ʷu => u
+ʷ => 
+hʷ -> w
+# 2. Harmony moves from the consonants to the vowels: in a hushing word, a > ä, u > ü, o > ö.
+a(?=[^#]*[ʃʧ]) => ä
+u(?=[^#]*[ʃʧ]) => ü
+o(?=[^#]*[ʃʧ]) => ö
+([ʃʧ][^#]*?)a => \1ä
+([ʃʧ][^#]*?)u => \1ü
+([ʃʧ][^#]*?)o => \1ö
+([ʃʧ][^#]*?)a => \1ä
+([ʃʧ][^#]*?)u => \1ü
+# 3. The hushing set then merges with the hissing one; the vowels alone keep the difference.
+ʃ -> s
+ʧ -> ʦ
+# 4. The uvular stop becomes a velar fricative.
+q -> x
+# 5. h is lost before a consonant, lengthening nothing (it had already weakened from *qh).
+h -> 0 / {V}_{C}
+# --- Spelling
+ʦ -> ts
+ŋ -> ng

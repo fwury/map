@@ -1,0 +1,35 @@
+# --- Branch 4.3, from about 3,200 years ago
+Vp = a e i u
+Vlo = à è ì ù
+Vhi = á é í ú
+Vd = b d g gʷ
+Vl = p t k kʷ x xʷ s ʃ ʦ ʧ ƛ ɬ h
+Vall = a e i u á é í ú à è ì ù
+Vfall = â ê î û â ê î û â ê î û
+# 1. Tone is born from the first consonant: low after a voiced stop, high after a voiceless obstruent.
+{Vp} -> {Vlo} / {Vd}_
+{Vp} -> {Vhi} / {Vl}_
+# 2. A final *x or *h is lost, leaving a falling tone.
+{Vall} -> {Vfall} / _x#
+{Vall} -> {Vfall} / _h#
+x -> 0 / _#
+h -> 0 / _#
+# 3. The voiced stops lose their voice; tone alone now keeps *b from *p.
+b -> p
+d -> t
+g -> k
+# 4. Low-tone syllables are said with breathy voice, which raises their vowels: a > ə, e > i.
+à -> ə̀
+è -> ì
+# 5. Hushing sounds become retroflex, as in Family 12; the laterals lose their friction.
+ʃ -> ṣ
+ʧ -> c
+ɬ -> l
+ƛ -> t
+# 6. x becomes h; xw becomes w.
+xʷ -> w
+x -> h
+# --- Spelling
+kʷ -> kw
+ʦ -> ts
+ŋ -> ng

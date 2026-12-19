@@ -1,0 +1,23 @@
+# --- Branch 4.2, from about 3,000 years ago
+U = q qʷ χ χʷ
+T = p t k kʷ q qʷ ʦ ƛ
+# 1. Next to a uvular, high vowels are lowered: u > o, i > e (the old allophones of the proto).
+u -> o / _{U}
+u -> o / {U}_
+i -> e / _{U}
+i -> e / {U}_
+# 2. Glottal flip: the glottal stop moves to a voiceless stop at the start of the root, which becomes ejective.
+#({T})([^#]*)ʔ# => #\1ʼ\2#
+# --- Spelling
+χʷ -> qhw
+χ -> qh
+qʷ -> qw
+kʷ -> kw
+gʷ -> gw
+ɬ -> lh
+ʃ -> sh
+ʦ -> ts
+ƛ -> tl
+ŋ -> ng
+ʔ -> '
+ʼ -> '

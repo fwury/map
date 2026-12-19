@@ -1,0 +1,27 @@
+# --- Branch 4.5, from about 2,800 years ago
+F = e i
+# 1. Velars are palatalized before front vowels: *k > ch, *g > j (not the labialized ones).
+k -> ʧ / _{F}
+g -> ʤ / _{F}
+# 2. The new sounds are hushing, so harmony makes the whole word hushing.
+s(?=[^#]*[ʃʧʤ]) => ʃ
+ʦ(?=[^#]*[ʃʧʤ]) => ʧ
+([ʃʧʤ][^#]*?)s => \1ʃ
+([ʃʧʤ][^#]*?)ʦ => \1ʧ
+# 3. After a labialized consonant, a is rounded to o.
+a -> o / ʷ_
+# 4. The final glottal stop (from *q) is lost, and the vowel before it is lengthened: *walq > waal.
+({V})({C}?)ʔ# => \1\1\2#
+# --- Spelling
+χʷ -> qhw
+χ -> qh
+qʷ -> qw
+kʷ -> kw
+gʷ -> gw
+ɬ -> lh
+ʃ -> sh
+ʧ -> ch
+ʤ -> j
+ʦ -> ts
+ƛ -> tl
+ŋ -> ng
