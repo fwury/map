@@ -53,11 +53,11 @@ VERTICAL = {"haneinkhe": ("below", "cavern kingdom"), "gawipakh": ("below", "cav
             "dohak": ("below", "mound colony"), "yappakhkhe": ("above", "canopy realm")}
 
 # tiers: (count, separation km, strength, reach in travel days)
-TIERS = {"great": (12, 2600, 1.0, 140.0), "mid": (36, 1100, 0.6, 75.0), "small": (0, 0, 0.38, 16.0)}
+TIERS = {"great": (14, 2400, 1.0, 160.0), "mid": (80, 800, 0.6, 85.0), "small": (30, 400, 0.4, 28.0)}
 # zones: patchworks of many small states, written up as one entry each
-N_ZONES = 22
-ZONE_REACH = 150.0
-THIN_K, THIN_LO, THIN_HI = 6.0, 0.2, 1.7     # thinly peopled land is costly to hold
+N_ZONES = 30
+ZONE_REACH = 120.0
+THIN_K, THIN_LO, THIN_HI = 4.5, 0.2, 1.7     # thinly peopled land is costly to hold
 ZONE_UNIT = {"free cities": 0.6e6, "petty kingdoms": 1.2e6, "hill lordships": 0.4e6, "chiefdoms": 0.3e6,
              "herding clans": 0.3e6, "scattered holds": 0.3e6, "temple lands": 0.5e6}
 ZONE_FEATURES = [
@@ -367,7 +367,7 @@ def run(n: int = 2048) -> dict:
     # herding confederations
     hsc = np.array([herd[i].mean() for i in ball(500)]) * np.log10(pop + 10)
     for r in np.argsort(-hsc)[:4000]:
-        if len([s_ for s_ in seats if s_["kind"] == "confederation"]) >= 4:
+        if len([s_ for s_ in seats if s_["kind"] == "confederation"]) >= 6:
             break
         if hum_ok[r] and herd[r] > 0 and hsc[r] > 0 and far(r, 1400):
             add(r, "mid", "confederation")
@@ -377,9 +377,9 @@ def run(n: int = 2048) -> dict:
             continue
         core = ((sh[i] >= 0.3) & livable)
         tot = popk[i][core].sum()
-        if tot < 6e6:
+        if tot < 4e6:
             continue
-        nh = int(np.clip(round(tot / 30e6), 1, 3))
+        nh = int(np.clip(round(tot / 20e6), 1, 4))
         sc_ = np.where(core, popk[i], 0)
         got = 0
         for r in np.argsort(-sc_):
@@ -478,7 +478,7 @@ def run(n: int = 2048) -> dict:
     pol_pop = np.bincount(owner[owner >= 0], weights=pop[owner >= 0], minlength=NP)
     pol_n = np.bincount(owner[owner >= 0], minlength=NP)
     for i in range(NP):
-        if pol_pop[i] < (40_000 if seats[i]["kind"] in ("refuge", "domain") else 1.0e6) or pol_n[i] < 2:
+        if pol_pop[i] < (40_000 if seats[i]["kind"] in ("refuge", "domain") else (0.3e6 if seats[i]["tier"] == "small" else 0.8e6)) or pol_n[i] < 2:
             owner[owner == i] = -1
 
     # ------------------------------------------------------------------ colonies
@@ -924,7 +924,7 @@ def run(n: int = 2048) -> dict:
     for r in np.argsort(-zsc):
         if zsc[r] < 0 or len(zseeds) >= 3 * N_ZONES:
             break
-        if all(km(r, q) > 900 for q in zseeds):
+        if all(km(r, q) > 800 for q in zseeds):
             zseeds.append(int(r))
     zown = np.full(NR, -1)
     zbest = np.full(NR, np.inf)
