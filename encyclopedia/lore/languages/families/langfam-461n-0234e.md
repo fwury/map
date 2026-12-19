@@ -82,3 +82,251 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 56 (Hanëkhē) (2 million), Family 95 (island seafarers) (520,000), Family 105 (Pumiin) (400,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of every language in the family is known only by reconstruction. Scholars rebuild it by comparing the oldest attested branches, especially the homeland branches of the northwest, which changed least. Forms reconstructed this way are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 8,600 years ago, around 46°N 23°E |
+| Homeland | temperate broadleaf forest, lakes and river valleys; early grain farming |
+| Typology | fusional; ergative–absolutive; subject–object–verb; postpositions |
+| Signature | four genders by how a thing exists, in the speakers' belief: living, shade, holy, thing |
+| Neighbours then | the [[berkapkhe]], the [[lamhankhe]] and their Lake Courts, and the [[alawankhe]] |
+
+### Sounds
+
+**Consonants.** About 30. Stops come in three series: plain, aspirated and voiced. Coronal consonants and *k* also have a "soft" (palatalized) partner, written with a caron. Softening is part of the grammar (see *Verbs*).
+
+| | Labial | Coronal | Soft coronal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**ť* | \**k*, \**kʷ* | \**q* | |
+| Aspirated stop | \**pʰ* | \**tʰ* | | \**kʰ* | | |
+| Voiced stop | \**b* | \**d* | \**ď* | \**g*, \**gʷ* | | |
+| Affricate | | \**ts* | \**č* | | | |
+| Fricative | | \**s* | \**š* | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | \**ň* | | | |
+| Liquid | | \**l*, \**r* | \**ľ*, \**ř* | | | |
+| Glide | \**w* | | \**y* | | | |
+
+The soft partners are: *t* → *ť*, *d* → *ď*, *s* → *š*, *n* → *ň*, *l* → *ľ*, *r* → *ř*, and *k* → *č*.
+
+**Vowels.** Five, *a e i o u*, each short or long (*ā ē ī ō ū*). The endings *-a*, *-i* and *-o*, and no ending at all, mark the four genders (see *Nouns*).
+
+**Syllables and stress.** Syllables may be as heavy as CCVCC:
+- Words may begin with a stop plus a liquid (*pr-, tl-, kʰr-*) or *s* plus a stop.
+- Words may end in a sonorant plus an obstruent (*-lt, -rk, -mb*) or any consonant plus *s*.
+
+Stress always falls on the first syllable. The reduction of unstressed endings in the daughters comes from this.
+
+### Nouns
+
+Every noun belongs to one of four genders, which sort things by how they exist in the speakers' belief:
+
+| Gender | Ending | What it holds |
+|---|---|---|
+| I. Living | *-a* | what moves and grows by itself: people, animals, fire, the small moon ("the quick one") |
+| II. Shade | *-i* | what has no body but is still there: ghosts, breath, dreams, echoes, shadows, reflections, memories, old riverbeds |
+| III. Holy | *-o* | what is worshipped or feared: gods, the sun, the great moon, rivers, lakes, sacred places |
+| IV. Thing | no ending | everything else: stone, tools, body parts, houses, most plants |
+
+The genders are not fixed to the root. A speaker puts a root into a gender according to how the thing exists, and the meaning changes with it:
+
+| Root | Living | Shade | Holy | Thing |
+|---|---|---|---|---|
+| \**pʰurt-* (forebear) | \**pʰurta* a living grandparent | \**pʰurti* a grandparent's ghost | \**pʰurto* an ancestor worshipped as a god | \**pʰurt* a grandparent's bones |
+| \**rūd-* (flowing water) | | \**rūdi* an old riverbed, a dry course | \**rūdo* a river, as a god | \**rūd* water in a channel |
+| \**pʰelt-* (tree) | \**pʰelta* a sacred tree, one that hears | \**pʰelti* a stump; a tree's shade | | \**pʰelt* a tree, timber |
+
+The daughter branches disagree over where the dead belong:
+- the homeland branches keep the dead in the shade gender;
+- most of branch 1.1 moved them into the thing gender;
+- some northern branches moved ancestors into the holy gender.
+
+Priests of different branches can tell from a single word what a speaker believes about the dead, and scholars sometimes call this the oldest theological dispute carried in grammar. It is folk belief, not learning: the speakers knew nothing of what the academies' thaumaturgy calls patterns, remnants and persisted powers.
+
+**The genders and thaumaturgy.** The academies' thaumaturgists call this the "persistence gender", because the shade and holy genders line up loosely with what they call lingering remnants and persisted powers. They argue over what that means:
+- **The old-observation view:** the first speakers noticed real things, since ghosts and powers do exist.
+- **The ordinary-belief view:** this is the ordinary sorting of spirits and gods that many peoples make.
+
+The fit is poor in places. Dreams, echoes and reflections share the shade gender with real remnants, and the holy gender takes in every river and lake, though only some of them hold a persisted power.
+**Case and number.** Endings fuse gender, number and case. There are seven cases and two numbers.
+
+| Case | I sg | I pl | II sg | II pl | III sg | III pl | IV sg | IV pl |
+|---|---|---|---|---|---|---|---|---|
+| Absolutive | *-a* | *-ē* | *-i* | *-ī* | *-o* | *-ō* | – | *-u* |
+| Ergative | *-ar* | *-ēr* | (ablative) | (ablative) | *-or* | *-ōr* | (instrumental) | (instrumental) |
+| Genitive | *-as* | *-ēs* | *-is* | *-īs* | *-os* | *-ōs* | *-es* | *-us* |
+| Dative | *-ay* | *-ē* | *-i* | *-ī* | *-oy* | *-ō* | *-ay* | *-u* |
+| Locative | *-ati* | *-ēči* | *-iči* | *-īči* | *-oti* | *-ōti* | *-ti* | *-uti* |
+| Ablative | *-akʰ* | *-ēkʰ* | *-ikʰ* | *-īkʰ* | *-okʰ* | *-ōkʰ* | *-ekʰ* | *-ukʰ* |
+| Instrumental | *-am* | *-ēm* | *-im* | *-īm* | *-om* | *-ōm* | *-em* | *-um* |
+
+Two features follow from the genders:
+- **Only living and holy nouns have an ergative.** In the speakers' belief a ghost does not act with its own hands, so a shade agent goes in the ablative: "from the ghost, the door opened". A thing cannot act at all, so a thing as agent goes in the instrumental: "with the stone, the hearth broke".
+- **The plural dative merged with the absolutive** in the living and holy genders, and the locative *t* softened to *č* before *i*. These are the first irregularities, and the daughters inherit and multiply them.
+
+### Verbs
+
+The verb comes last and agrees with the **absolutive** in gender and number, using the same vowels as the nouns. A transitive verb also marks the person of a first- or second-person ergative.
+
+The verb is built as root, then tense, then ergative person, then absolutive agreement:
+
+| Slot | Forms |
+|---|---|
+| Root | plain for the imperfective; **softened** final consonant for the perfective (\**lōt-* "see", \**lōť-* "saw once, saw fully") |
+| Tense | none for non-past, \**-ur-* for past |
+| Ergative person | \**-n-* (I), \**-tʰ-* (you), \**-nar-* (we), \**-tʰar-* (you all); none for third persons |
+| Absolutive agreement | gender vowels *-a, -ē, -i, -ī, -o, -ō*, none or *-u*; \**-m* (me), \**-k* (you) |
+
+Negation is the particle \**na* before the verb. The optative is \**-ēn-*, the causative \**-sk-*. Relative clauses are participles in \**-ul-*, placed before the noun.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ma* | \**mēli* (we, without you); \**maki* (we, with you: "I and you") |
+| 2nd | \**ki* | \**kēli* |
+| 3rd | demonstrative \**s-* with the gender vowel: \**sa*, \**si*, \**so*, \**se* | \**sē*, \**sī*, \**sō*, \**su* |
+
+Pronouns decline like living nouns: \**mar* (I, ergative), \**kir* (you, ergative).
+
+### Word order
+
+Subject, object, verb. The possessor comes before the possessed, adjectives before nouns, relative clauses before nouns, and postpositions after them. Adjectives agree with their noun in gender and number but not in case; only the noun takes the case ending: \**gʷado rūdoti* (at the great river).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Mar rūdo lōťurno.* | I-ERG river.HOLY see.PFV-PST-1SG.ERG-HOLY | I saw the river (the river as a god). |
+| \**Mar rūdi lōťurni.* | I-ERG riverbed.SHADE see.PFV-PST-1SG.ERG-SHADE | I saw the old riverbed. |
+| \**Pʰurtikʰ kʰatʰ xerur.* | forebear-SHADE.ABL house burn-PST | The ancestor's ghost burned the house ("from the ghost, the house burned"). |
+| \**Kalem qul kʰrapur.* | stone-INS hearth break-PST | A stone broke the hearth ("with a stone, the hearth broke"). |
+| \**Yūlēr pʰordu pʰenuru.* | person-PL.ERG field-PL sow-PST-THING.PL | The people sowed the fields. |
+
+### Vocabulary
+
+The reconstructed vocabulary is that of temperate farmers in a forest and lake country. It has words for frost, snow, oak and willow, plough and millstone, but none for palms, coral or the monsoon. The tropical branches built those words separately, from native roots or from the languages they absorbed.
+
+Nouns are cited in their usual gender; the gender vowel can be changed as described above. Verbs are cited as roots.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**yūla* | person | Living |
+| \**kʰadra* | man | |
+| \**yuta* | woman | |
+| \**nipa* | child | |
+| \**tʰata* | father | |
+| \**ama* | mother | |
+| \**kora* | elder sibling | |
+| \**ilda* | younger sibling | |
+| \**wena* | spouse | |
+| \**pʰurt-* | forebear | Any gender, see above |
+| \**raxta* | chief, "the one who apportions" | From \**rax-* (share out) |
+| \**lasta* | guest, stranger | |
+| \**kʰep* | head | Thing |
+| \**sīn* | eye | |
+| \**tʰul* | ear | |
+| \**mak* | hand; five | |
+| \**tʰag* | foot | |
+| \**xast* | bone | |
+| \**wor* | blood | |
+| \**kʷir* | heart | |
+| \**hosi* | breath, soul | Shade: what remains when a person dies |
+| \**lenč* | tongue | |
+| \**tsil* | hair | |
+| \**kʷas* | water | |
+| \**rūd-* | flowing water | \**rūdo* river (holy), \**rūdi* old riverbed |
+| \**lāqo* | lake | Holy; the lakes of the Lake Courts |
+| \**gʷar* | mountain | \**gʷaro*, a mountain as a god |
+| \**tsolk* | hill | |
+| \**heš* | forest | |
+| \**pʰelt* | tree, timber | \**pʰelta*, a sacred tree |
+| \**drūn* | oak | |
+| \**sar* | willow | |
+| \**pʰīn* | seed | |
+| \**tʰiš* | grass | |
+| \**kal* | stone | |
+| \**xēs* | salt | |
+| \**xera* | fire | Living: fire eats, grows and dies |
+| \**ēro* | sun | Holy |
+| \**lōro* | the great moon; a month | Holy; its 35-day cycle |
+| \**tisa* | the small moon, "the quick one" | Living; its 12-day cycle |
+| \**ňōw* | sky | |
+| \**pʰolk* | snow | |
+| \**riš* | frost | |
+| \**qaš* | wind | |
+| \**hulp* | cloud | |
+| \**lēt* | day | |
+| \**xoč* | night | |
+| \**sār* | year | |
+| \**tʰunk* | winter | |
+| \**ilan* | summer | |
+| \**wēlo* | blessing; the richness of good land | Holy. Later, in learned use, the word for mana |
+| \**sorn* | bedrock, the deep ground | |
+| \**ňumi* | dream | Shade, from \**ňum-* (sleep) |
+| \**ťeli* | name | Shade: a name outlasts its bearer |
+| \**pʰord* | field | |
+| \**kʰaš* | grain | |
+| \**tsūr* | flour | |
+| \**ďalq* | millstone | |
+| \**kʰatʰ* | house | |
+| \**sartʰ* | village | |
+| \**qul* | hearth | |
+| \**dolq* | pot | |
+| \**taruka* | ox | |
+| \**raša* | cow | |
+| \**misa* | sheep | |
+| \**xalpa* | dog | |
+| \**gorna* | pig | |
+| \**hōl-* | be, exist | |
+| \**tʰor-* | go | |
+| \**nek-* | come | |
+| \**lōt-* | see | |
+| \**kʰul-* | hear | |
+| \**damb-* | know | |
+| \**xab-* | say | |
+| \**tsom-* | eat | |
+| \**sulb-* | drink | |
+| \**ral-* | give | |
+| \**qem-* | take | |
+| \**kʰar-* | make | |
+| \**pʰōs-* | live | |
+| \**nuld-* | die | |
+| \**ilg-* | remain, haunt | What the dead do when they do not leave |
+| \**ňum-* | sleep | |
+| \**xer-* | burn | Related to \**xera* (fire) |
+| \**kʰrap-* | break | |
+| \**pʰen-* | sow | |
+| \**kʷert-* | reap | |
+| \**drak-* | plough | |
+| \**qord-* | grind | |
+| \**tʰrup-* | thresh | |
+| \**xel-* | sing | |
+| \**ham* | one | |
+| \**ses* | two | |
+| \**tʰal* | three | |
+| \**nal* | four | |
+| \**mak* | five ("hand") | Six to nine are "hand-one" (\**makham*) to "hand-four" |
+| \**dor* | ten | |
+| \**kʰanu* | hundred | |
+
+**Old learned loans.** A small layer of words came from the learned register of the Lamhankhē Lake Courts, which kept words of the pre-Gnosiclysm learned language. The same words reached Proto-Retachiw a few thousand years later, so the two languages share them without being related:
+
+| Proto-form | Meaning | Retachiw |
+|---|---|---|
+| \**xāro* | god (holy gender) | *har* |
+| \**sīm* | law | *shim* |
+| \**dōs* | star | *dos* |
+| \**tsūq* | count, reckon | *tsukh* |
+
+**Loans from the Berkapkhē.** \**qaxt* (oath) and a few words for horn and contract came from the [[berkapkhe]], whose language has a mood for binding oaths. They lost their ejectives in the borrowing.
+
+### In the daughters
+
+- **Branch 1.1** (about 246 million speakers, around 22°N 23°E) moved into the tropics. Its aspirated stops became high tones and its voiced stops low tones, giving it register tones. Around a Pumiin relic it also developed a drummed form of speech, carried by tone and rhythm alone, which its neighbours the island seafarers adopted.
+- **The homeland branches** in the northwest kept the fullest case system and the clearest genders. They took ejectives from the Berkapkhē and a layer of Retachiw loans during the empire.
+- **Branch 1.5**, tundra herders around 61°N 80°E, kept the old ergative system intact and added a large vocabulary for herds and snow.
+- **Branches 1.2 and 1.4**, across the sea on the eastern coast of Bēsadō, lost the ergative and became nominative under contact with their neighbours.
