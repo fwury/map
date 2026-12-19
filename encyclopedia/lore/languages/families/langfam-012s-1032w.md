@@ -43,3 +43,233 @@ Family 79 (Gawipakh) (30 % of its borders), [[langfam-033n-1165w|Family 36 (Nukh
 
 Small families surviving inside its range: Family 79 (Gawipakh) (900,000).
 <!-- /languages -->
+
+## The proto-language
+
+Family 28 is a survivor of the older mosaic of languages, at least 9,000 years old, and its branches have drifted far apart. Its reconstruction is thinner and less certain than that of the younger farming families. The languages are isolating, with almost no endings, so there is little grammar to compare; scholars rebuild the proto-language mostly from shared words, sound correspondences and fixed phrases. Reconstructed forms are marked with an asterisk, and forms that rest on only two branches are marked "(?)".
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 1°S 103°W |
+| Homeland | the skylight caverns of the Cenote Plain and the dry forest above them; gardens and orchards on the cavern floors, under the shafts of light |
+| Speakers | [[haneinkhe]], the great-eyed people |
+| Typology | isolating; subject–verb–object; nominative–accusative; prepositions; serial verbs |
+| Signature | demonstratives by light and dark: in the light, in the dark, in the shaft of light |
+| Neighbours then | the [[gawipakh]] of Family 79 (Gawipakh), who shared its caves; the other Hanëinkhē of [[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]] and Family 74 (Hanëinkhē 3); and the [[nukhkhe]] of [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] |
+
+### Sounds
+
+**Consonants.** About 18. There are no voiced stops: the language puts its voicing contrast in the vowels instead.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**c* | \**k* | \**ʔ* |
+| Fricative | \**f* | \**s* | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | \**ñ* | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+| Click | | \**ǀ* (dental), \**ǃ* (alveolar) | | | |
+
+*c* is /tʃ/, *x* is /ʃ/ (as in "ship"), *ñ* is /ɲ/, and *ʔ* is a glottal stop. The two **clicks** are sucking sounds made by pulling the tongue away from the teeth (*ǀ*, the "tut" of disapproval) or from the ridge behind them (*ǃ*, a hollow pop). They are marginal: they occur only in echo-words and in loans from the Gawipakh (see below).
+
+**Vowels.** Five qualities, *a e i o u*, each either **voiced** or **voiceless**. A voiceless vowel is whispered: the mouth takes the vowel's shape but the voice is switched off. Voiceless vowels are written with a ring below: *ḁ e̥ i̥ o̥ u̥*. The contrast distinguishes words:
+- \**mo* (water) and \**mo̥* (breath);
+- \**ʔosa* (voice; call aloud) and \**ʔo̥sa* (whisper);
+- \**wori* (remember) and \**wo̥ri* (forget, let go);
+- \**sela* (walk) and \**se̥la* (creep, walk without a sound).
+
+Every word has at least one voiced vowel, except a small closed set of **quiet words** whose vowels are all voiceless: the negative \**mḁ*, the particle \**ʔo̥* (still, ongoing), and the dark demonstrative \**hu̥*. Stress falls on the first voiced vowel of the word.
+
+The origin of the voiceless vowels lies before the reconstruction. The unrelated Family 40 next door has them too, so the feature is areal. Both peoples live in caves, where a voiced vowel rings off the stone and a whispered one does not.
+
+**Syllables.** Open (CV), with *n* or *ʔ* allowed at the end of a word. Most words have one or two syllables, and longer words are compounds.
+
+### Nouns and demonstratives
+
+Nouns do not change their form. Number is left to context, to numerals, or to the particle \**ñe* (several) before the noun. Possessors follow the possessed noun without any linking word: \**ʔoxa nelu* (the woman's chamber). Prepositions come before the noun: \**pe* (in, at), \**ro* (from), \**lu* (to), \**ti* (with).
+
+**Demonstratives by light.** The family's signature is a set of demonstratives that say nothing about distance. Instead they say what light the thing is in:
+
+| Form | Meaning | Use |
+|---|---|---|
+| \**ni* | the one in the light | lit by a lamp, a fire, or the daylight at a cave mouth |
+| \**hu̥* | the one in the dark | unlit, but known by sound, by touch, or by the sense of shape the Hanëinkhē have in darkness |
+| \**loʔe* | the one in the shaft of light | standing in one of the shafts that fall through the skylights |
+
+There is no word for "this here" or "that over there". A pot an arm's length away in the dark is \**tula hu̥*. The sunlit mouth of the cave, a long walk off, is \**cana ni*. The demonstrative follows the noun: \**ruʔa ni* (the cave in the light).
+
+**The shaft of light.** The third form comes from the noun \**loʔe* (shaft of light). The shafts move across the cavern floor through the day, and gardens and paths are laid out by them, so \**loʔe* is also a word of time: on its own it means "at the hour of the shaft", around noon. In the same way \**hu̥* means "at night".
+
+### Verbs
+
+Verbs do not change their form either. Particles before the verb add tense and aspect: \**pa* (done, past), \**su* (will, intend), \**ʔo̥* (still going on). Negation is the quiet word \**mḁ*, also before the verb.
+
+**Serial verbs.** Direction, result and purpose are shown by putting verbs side by side without any linking word, as the neighbouring West Bēsadō languages also do:
+- \**wolo huru ʔiwa* (carry fire come), "bring fire";
+- \**mopa kenu sela* (take tuber walk), "take the tuber away";
+- \**hu̥ri ʔalu* (feel know), "find out by feeling one's way".
+
+### Pronouns
+
+The pronouns are plain: there are two, and they show no number, gender or case.
+
+| | Form |
+|---|---|
+| 1st | \**ʔa* (I, we) |
+| 2nd | \**wi* (you) |
+| 3rd | none: the demonstratives \**ni*, \**hu̥* and \**loʔe* serve instead |
+
+A plural is made with \**ñe* when it matters: \**ñe ʔa* (we). Because the third person is always a demonstrative, a speaker cannot mention someone without saying what light they stand in.
+
+### Echo-words
+
+The family shared its caves with the [[gawipakh]], who find their way by echoes. From them it took a class of **echo-words**, which describe a space by the way a sound comes back from it. Most of the Gawipakh's own calls are too high for any other people to hear, but the Hanëinkhē, with their acute hearing, catch the lower edge of them and the clicks that go with them. They make echo-words in a fixed shape: a syllable followed by its own whispered copy, because an echo is the same sound, fainter.
+
+| Proto-form | Meaning |
+|---|---|
+| \**ǀoǀo̥* | a long, narrow passage: the echo comes back late and thin |
+| \**ǃaǃḁ* | a high, wide hall: the echo comes back broad |
+| \**ǀiǀi̥ǀi̥* | a place hung with roots or dripstone: the echo comes back broken |
+| \**ǃuǃu̥* | water below, unseen |
+| \**poʔpo̥* | a dead end: the sound is swallowed |
+
+Echo-words act as verbs: \**ruʔa ni ǃaǃḁ* (the cave in the light echoes broad). The name of the Gawipakh themselves is an echo-word, \**ǀiǀi̥*.
+
+### Numbers
+
+The family counts in tens. Numbers from 11 to 19 are "ten with one" (\**taʔa ti ʔi*), and the tens are "two ten" (\**paso taʔa*).
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**ʔi* | 2 \**paso* | 3 \**cele* | 4 \**xoti* | 5 \**rana* |
+| 6 \**sumi* | 7 \**ʔepa* | 8 \**noxu* | 9 \**kiru* | 10 \**taʔa* |
+
+### Word order
+
+Subject, verb, object. Prepositions come before the noun. Adjectives, which are verbs of state, follow the noun, and so do demonstratives, possessors and relative clauses; relative clauses begin with \**ke*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**ʔA pa cumu mo ni.* | 1 PST drink water DEM.LIGHT | I drank the water (the water in the light). |
+| \**Kiʔi hu̥ se̥la lu ruʔa.* | child DEM.DARK creep to cave | The child in the dark is creeping to the cave. |
+| \**Nelu loʔe tise kenu pe rasu.* | woman DEM.SHAFT plant tuber in garden | The woman in the shaft of light is planting tubers in the garden. |
+| \**Wi wolo huru ʔiwa.* | 2 carry fire come | Bring the fire. |
+| \**Ruʔa ni ǃaǃḁ.* | cave DEM.LIGHT ECHO.WIDE | The cave in the light is a broad hall. |
+| \**ʔA mḁ wo̥ri ni.* | 1 NEG forget DEM.LIGHT | I have not forgotten the one in the light. |
+
+### Speech and use
+
+- **Whisper in the dark.** In the caverns a voiced word rings off the stone and carries to every chamber. Ordinary polite speech in the dark, in passages and near sleepers is therefore whispered: every vowel is devoiced. To keep words apart, whisperers hold the vowels that are voiced in full speech longer and clip the voiceless ones short. So \**mo* (water) is whispered long and \**mo̥* (breath) short, and length carries the contrast that voice carries in full speech.
+- **Voice belongs to the shaft.** Full voice is for the shafts of light, the open forest floor, markets and the noon rites. Speaking aloud in a dark chamber is either an alarm or an insult, as if the hearer were deaf or far away.
+- **Soft refusals.** The negative \**mḁ* is a quiet word, so "no" is whispered even in full speech. A refusal spoken with a voiced vowel is a slammed door.
+- **"You stand in the light."** Since the third person is always a demonstrative, speaking of someone present as \**hu̥* (in the dark) can sound like talking behind their back. Courtesy calls a present person \**ni* (in the light) even in darkness, or a lamp is brought. Calling an honoured guest or an oracle \**loʔe* (in the shaft) is the highest praise.
+- **Turn-taking by click.** A soft dental click, \**ǀ*, ends a speaker's turn and tells a listener to go on. Listeners click quietly to show they are following, and silence means doubt. The habit is thought to come from living among the Gawipakh, whose clicks are the only part of their speech other peoples hear.
+- **Keeping peace with the Gawipakh.** No fire or smoke was carried under a Gawipakh roost, and their caves were named only with echo-words, never with the ordinary word \**ruʔa*. The great-eyed people carried messages between the Gawipakh and others.
+
+### Vocabulary
+
+The vocabulary is that of cave-dwelling gardeners in a hot, wet land: cavern, skylight, fungus, moss, pool, fruit and tuber. There are no inherited words for frost, snow or open grassland. There are also no words for hue. The great-eyed people see well in dim light but poorly in colour, and the family has only three colour words, all of brightness.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**taʔi* | person; one of the great-eyed people | |
+| \**ʔoro* | man | |
+| \**nelu* | woman | |
+| \**kiʔi* | child | \**ʔoro kiʔi* son, \**nelu kiʔi* daughter |
+| \**wosu* | father | |
+| \**ʔime* | mother | |
+| \**sani* | brother | |
+| \**teli* | sister | |
+| \**ruci* | cousin | Any cousin, on either side |
+| \**fomo* | uncle | Either parent's brother |
+| \**liwa* | aunt | Either parent's sister |
+| \**xaʔe* | spouse | |
+| \**mḁsu* | grandparent | |
+| \**ʔune* | eye | |
+| \**ciru* | ear | |
+| \**tomu* | head | |
+| \**fala* | hand | |
+| \**peʔo* | foot | |
+| \**hasu* | mouth | |
+| \**lino* | skin | |
+| \**xemi* | blood | |
+| \**kopo* | bone | |
+| \**nuʔo* | heart | |
+| \**mo̥* | breath | |
+| \**ʔosa* | voice; call aloud | |
+| \**ʔo̥sa* | whisper | |
+| \**ruʔa* | cave, cavern | |
+| \**loku* | skylight: a hole in the cavern roof | |
+| \**loʔe* | shaft of light; noon | Also the demonstrative |
+| \**koʔi* | stone | |
+| \**ñaro* | cave wall, the living rock | |
+| \**mo* | water | |
+| \**moti* | pool | |
+| \**ǃumo* | underground stream | Echo-word \**ǃuǃu̥* plus \**mo* |
+| \**ʔupa* | rain | |
+| \**sena* | the surface, the world above | |
+| \**wani* | sun | Also "glare, pain in the eyes" |
+| \**pexi* | the great moon; a month | Its 35-day cycle; moonlight in the skylights was the best light for work |
+| \**siʔo* | the small moon | (?) |
+| \**ñiʔi* | star | |
+| \**hu̥no* | night | |
+| \**ʔilun* | day | From \**ilu* (bright) |
+| \**tewa* | year | |
+| \**ñuwe* | forest | |
+| \**ʔoma* | tree | |
+| \**ñeri* | root | |
+| \**wiʔa* | fruit | |
+| \**xela* | leaf | |
+| \**lu̥ʔi* | moss | |
+| \**ǃomi* | cave fungus | From the Gawipakh, who farm it |
+| \**tise* | seed; plant | |
+| \**rasu* | garden under a skylight | |
+| \**kenu* | tuber | |
+| \**xoʔa* | digging stick; dig | |
+| \**huru* | fire | |
+| \**rusi* | lamp | |
+| \**xo̥ne* | smoke | |
+| \**pḁsi* | ash | |
+| \**tula* | pot | |
+| \**ʔoxa* | sleeping chamber, dwelling | |
+| \**cana* | doorway, mouth of a passage | |
+| \**ǀiǀi̥* | a Gawipakh | Echo-word |
+| \**maʔi* | blind cave fish | |
+| \**ñiki* | insect | |
+| \**ʔo̥xe* | ghost | The dead are believed to whisper |
+| \**ilu* | bright | |
+| \**tḁno* | dim | |
+| \**ho̥mu* | dark | |
+| \**te* | be, sit, stay | |
+| \**sela* | walk | |
+| \**se̥la* | creep, walk silently | |
+| \**ʔiwa* | come | |
+| \**tewi* | see | |
+| \**ñaso* | hear | |
+| \**hu̥ri* | feel the shape of something in the dark | |
+| \**ʔalu* | know | |
+| \**ʔeni* | say | |
+| \**kapo* | eat | |
+| \**cumu* | drink | |
+| \**tiʔe* | give | |
+| \**mopa* | take | |
+| \**wolo* | carry | |
+| \**nesi* | make | |
+| \**ʔuni* | live | |
+| \**xu̥la* | die | |
+| \**ñomo* | sleep | |
+| \**te̥ʔu* | fear | (?) |
+| \**wori* | remember | |
+| \**wo̥ri* | forget, let go | Deliberate forgetting was a duty: see [[haneinkhe]] |
+
+**Loans.** From the Gawipakh came the echo-words, the clicks, and \**ǃomi* (cave fungus). Nothing else can be traced, since the Gawipakh's own speech is almost wholly beyond human and Hanëinkhē voices.
+
+### In the daughters
+
+- **Branch 28.2** (about 2 million speakers, in the dry forest around 3°N 104°W) is the most conservative. It keeps the voiced and voiceless vowels, the three light demonstratives and the whisper etiquette almost unchanged.
+- **Branch 28.1** (about 3.1 million, in the lowlands around 2°S 103°W) left the caves for open farming and rice. In its marshy coastal sub-branch 28.1.2 the voiceless vowels disappeared, but before they went they raised the pitch of the syllable before them. The sub-branch now has two tones, like its West Bēsadō neighbours.
+- **Branch 28.3** (about 2 million, around 0° 100°W) turned the length of whispered speech into ordinary vowel length, so that it now has long and short vowels as well as voiced and voiceless ones.
+- **Branch 28.4** (about 1.2 million, in the rainforest around 3°S 106°W) lives closest to the Gawipakh and to Family 74. Its echo-words grew into a class of several hundred, and clicks entered ordinary words.
+- **Branch 28.6** (about 310,000, on the savanna coast around 6°S 101°W, half of them herders) lives in the open sun, with no skylights. Its shaft demonstrative now means "in the sun's glare" and its dark one "in the shade", and the whisper etiquette has faded.

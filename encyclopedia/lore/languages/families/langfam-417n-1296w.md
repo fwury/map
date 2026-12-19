@@ -40,3 +40,277 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (44 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (33 % of its borders), Family 118 (northwest Bēsadō desert herders) (12 % of its borders), Family 63 (Nukhkhē 5) (10 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known by reconstruction. One branch, 24.1, holds more than nine in ten of today's speakers, but it has worn its words down badly. The small branches on the islands and the desert coasts matter far more than their numbers suggest, because they kept the vowels and the infixes that 24.1 lost. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,150 years ago, around 42°N 130°W |
+| Homeland | Mediterranean woodland and scrub along a coast, with pine forest on the hills behind; rain-fed barley, olives, figs and vines, goats and sheep, and inshore fishing |
+| Typology | agglutinative, with infixes as well as prefixes and suffixes; verb–subject–object; nominative–accusative; prepositions |
+| Signature | inverse number: one infix means "the unexpected number" for each noun |
+| Neighbours then | the desert herders of Family 118 (northwest Bēsadō desert herders) inland to the east, and the [[nukhkhe]] of Family 63 (Nukhkhē 5) in the broken hills to the south |
+
+### Sounds
+
+**Consonants.** About 22. Most of them can also be **long (geminate)**, held for about twice as long; long consonants are written double.
+
+| | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k*, \**kw* | \**q* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | \**g* | | |
+| Affricate | | \**c* | \**j* | | | |
+| Fricative | \**f* | \**s*, \**z* | | | | \**h* |
+| Nasal | \**m* | \**n* | \**ñ* | | | |
+| Liquid | | \**l*, \**r* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+*c* is /ts/, *j* is /dʒ/, *ñ* is /ɲ/, *kw* is a *k* with rounded lips, and *ʔ* is the catch in the throat between the two halves of "uh-oh".
+
+**Long consonants.** Every consonant except *ʔ*, *h*, *w* and *y* can be long, but only between vowels: \**keppel* (stones), \**kossal* (blood). Length is also grammar. Doubling the middle consonant of a root makes a noun for someone or something that does the action by habit or trade: \**dacor* (sow) gives \**daccor* (sower), \**wakal* (plough) gives \**wakkal* (a plough), and \**halej* (guest) gives \**hallej* (guest-friend, someone who is always welcome).
+
+**Vowels.** Five, *a e i o u*. There is no vowel length: length lives in the consonants instead.
+
+**Stress.** Stress always falls on the **last syllable** of the word, so it moves as endings are added: \**temák* (see), \**temakót* (saw), \**temakotqá* (I saw). It is predictable and not written. This final stress caused the great loss of vowels in branch 24.1 (see below).
+
+**Word shape.** The typical root is **CVCVC**: two syllables, beginning and ending in a consonant (\**temak*, \**dacor*, \**kamed*). Pronouns, numerals and particles may be shorter. No syllable begins or ends with two consonants, so clusters occur only across a syllable boundary.
+
+### Nouns
+
+**Inverse number.** The family's signature is a number system with a single marker that means "the unexpected number". Every noun has a **default number**, the number in which its thing is usually met. The plain noun means that number. The infix \**-ul-*, placed after the first consonant of the root, means "not the usual number":
+
+| Default | Plain form means | With \**-ul-* means | Examples |
+|---|---|---|---|
+| One | one | two or more | person, house, boat, sun, tree, dog, guest |
+| Many | a group or a mass | one alone | barley, olives, figs, fish, sheep, stones, stars, bees, waves |
+| Two | a pair | one alone, or more than two | eyes, ears, hands, feet, oars, yoked oxen, the two moons |
+
+So:
+- \**budeñ* a house, \**buludeñ* houses;
+- \**jemir* olives, \**julemir* one olive;
+- \**kamed* (a person's two) eyes, \**kulamed* one eye, or the eyes of many people;
+- \**tasel* the moons (the pair in the sky), \**tulasel* one moon.
+
+The class of each noun must be learned, and it reflects the farmers' life rather than nature. Sheep and goats are "many" because they come in flocks, but the ox is "two", because oxen are yoked in pairs for the plough. The two moons are a pair: they are named together, and only one of them alone is "unusual".
+
+**The infix on other words.** Adjectives follow the noun and have default number "one". They take \**-ul-* only when the noun is plural in fact, whatever the noun itself shows. This produces the family's best-known puzzle: in \**jemir qulodum* (black olives) the noun is plain and the adjective is marked, while in \**julemir qodum* (one black olive) the noun is marked and the adjective is plain.
+
+**Counting.** A numeral takes whichever form of the noun matches the count: \**ñub julemir* (one olive), \**talip jemir* (three olives), \**talip buludeñ* (three houses), \**kwar kamed* (two eyes), \**talip kulamed* (three eyes).
+
+**Roles.** Nouns have no case. The subject follows the verb and the object follows the subject. A definite object is marked with the particle \**di* before it. Other roles use prepositions: \**ʔa* (in, at), \**gu* (from), \**fe* (to, for), \**ci* (with). The possessor follows the possessed noun, joined by \**zi*: \**budeñ zi kwemar* (the host's house).
+
+### Verbs
+
+The verb comes first in the clause. It is built from an optional prefix, the root with any infixes, an aspect suffix and a subject suffix.
+
+| Slot | Forms |
+|---|---|
+| Prefix | \**ba-* future and intention; \**ha-* causative |
+| Infixes | \**-ez-* undergoer (passive); \**-ul-* the unexpected number of acts |
+| Aspect | none for ongoing or habitual; \**-ot* completed |
+| Subject | \**-qa* I, \**-se* you, none for he, she or it; \**-qal* we, \**-sel* you all, \**-al* they |
+
+When both infixes are present, \**-ez-* comes first: \**t-ez-ul-emak* (be seen again and again).
+
+**Verbal number.** Verbs have a default number too, and \**-ul-* reverses it. Verbs of a single act (strike, throw, step, arrive) become repeated: \**kopot* (strike), \**kulopot* (beat, strike again and again). Verbs of a repeated activity (row, thresh, weave, knock) become a single stroke: \**ciruc* (row), \**culiruc* (pull the oar once); \**torob* (thresh), \**tulorob* (strike once with the flail). Nouns and verbs share one idea: \**-ul-* marks whatever is not as expected.
+
+Negation is the particle \**nup* before the verb. A yes-or-no question ends with \**ʔo*.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**qan* | \**qulan* |
+| 2nd | \**sed* | \**suled* |
+| 3rd | \**hab* | \**hulab* |
+
+The plural pronouns are the singulars with the inverse infix, since a person is a "one" noun. There is no gender, no dual, and no difference between "we with you" and "we without you". Free pronouns are optional as subjects, since the verb's suffix already shows the person.
+
+### Numbers
+
+The family counts in tens. Numbers from 11 to 19 are "ten with three" (\**kopir ci talip*), and the tens are "two tens" (\**kwar kopir*) and so on. Numerals come before the noun.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**ñub* | 2 \**kwar* | 3 \**talip* | 4 \**mozar* | 5 \**dobet* |
+| 6 \**saqal* | 7 \**ʔiruz* | 8 \**pinal* | 9 \**ganit* | 10 \**kopir* |
+
+The word for a hundred is \**jalaz*.
+
+### Kinship
+
+The kin terms sort relatives by whether the link runs through a parent's **same-sex** or **opposite-sex** sibling. The father's brother is called "father" and the mother's sister "mother", and their children are called "brother" and "sister". The mother's brother and the father's sister have their own terms, and so do their children, the **cross-cousins**, who were the preferred marriage partners.
+
+| Term | Covers |
+|---|---|
+| \**dazab* | father; father's brother |
+| \**nenat* | mother; mother's sister |
+| \**kwaruz* | mother's brother |
+| \**pirij* | father's sister |
+| \**qaron*, \**tilib* | elder and younger sibling, including the children of a \**dazab* or a \**nenat* |
+| \**wazen* | cross-cousin: the child of a \**kwaruz* or a \**pirij* |
+| \**bacil* | one's own child, or the child of a same-sex sibling |
+| \**ruñec* | the child of an opposite-sex sibling |
+
+### Word order
+
+Verb, subject, object. Prepositions come before the noun. Adjectives, possessors and relative clauses follow the noun; relative clauses begin with \**ki*. Numerals come before the noun. Question words go first.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Dacorot ʔelib di kazmin.* | sow-CPL woman OBJ barley | The woman sowed the barley. |
+| \**Dacorotal ʔulelib di kazmin.* | sow-CPL-3PL woman.INV OBJ barley | The women sowed the barley. |
+| \**Nakapotqa ñub julemir qodum.* | eat-CPL-1SG one olive.INV black | I ate one black olive. |
+| \**Pacarot kwemar di ciram, halajotal hulalej.* | open-CPL host OBJ door, arrive-CPL-3PL guest.INV | The host opened the door, and the guests arrived. |
+| \**Culirucot kobed.* | row.INV-CPL man | The man pulled the oar once. |
+| \**Qopelqa tulobor.* | take-1SG foot.INV | I take one foot (said on leaving: "I will be back"). |
+
+### Speech and use
+
+The homeland lay on a coast where strangers came by road and by sea, and its speech is built around the guest.
+
+- **Guest-right.** Anyone who comes to the door is a \**halej* (guest) and must be fed before being asked anything. The guest stands at the threshold and says \**Halajqa, nup qopelqa* ("I arrive; I take nothing"). The host answers \**Pacarot ciram* ("The door is opened"). The completed aspect matters: the door is spoken of as already open, as if it had never been shut.
+- **No questions before the third night.** A guest's name, kin and errand are not asked until the third night. Until then the household calls the guest only \**halej*. Asking sooner implies that the guest is a thief or an enemy. A guest who has eaten salt at the hearth becomes a \**hallej* (guest-friend), and the bond passes to both families' children.
+- **Shrink the gift, enlarge the house.** The inverse marker is the main tool of politeness. The host offers food in the singular of "many" nouns: "take one olive, one fig" (\**julemir*, \**tulunaq*), even over a loaded table. The guest praises in the plural of "one" nouns: "your houses" (\**buludeñ zi sed*) for a single house, meaning the household and its forebears. A host who says "take the olives" sounds as if counting the cost. A guest who says "your house" sounds as if they had noticed only the walls.
+- **Strangers as cross-kin.** An unrelated older host is addressed as \**kwaruz* (mother's brother) and his wife as \**pirij* (father's sister). Cross-kin are the people one marries and trades with, not one's own line. Calling a stranger "father" or "brother" would claim the same line, which only adoption allows.
+- **Leaving.** A departing guest says \**Qopelqa tulobor* ("I take one foot"). One foot goes and the other stays, so the guest will come back. The host answers \**Ñomor ʔa ʔicul* ("It lives at the hearth"). A guest who leaves without the formula ends the friendship.
+
+### Vocabulary
+
+The vocabulary is that of coastal farmers in a land of wet winters and dry summers. It has words for olives, figs, vines, barley, pine and oak, tides, nets and oars, but none for palms, monsoon or snowfields. In the table, the default number of a noun is given as **1** (one), **M** (many) or **2** (pair) where it matters.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**namuq* | person | 1 |
+| \**kobed* | man | 1 |
+| \**ʔelib* | woman | 1 |
+| \**tiñam* | child | 1 |
+| \**gobaz* | forebear | 1 |
+| \**jimaq* | spouse | 1 |
+| \**halej* | guest, stranger | 1; from \**halaj* (arrive) |
+| \**hallej* | guest-friend | Doubled \**halej*: "one who is always a guest" |
+| \**kwemar* | host | 1 |
+| \**mollap* | chief, "keeper of the granary" | Doubled \**molap* (granary) |
+| \**qumal* | head | 1 |
+| \**kamed* | eye | 2 |
+| \**suruq* | ear | 2 |
+| \**ʔapun* | mouth | 1 |
+| \**zikin* | tooth | M |
+| \**liñaz* | tongue | 1 |
+| \**ladim* | hand | 2 |
+| \**tobor* | foot | 2 |
+| \**ñirab* | hair | M |
+| \**ʔasup* | bone | 1 |
+| \**kossal* | blood | M |
+| \**dumej* | heart | 1 |
+| \**gobal* | belly | 1 |
+| \**ʔumaq* | sea | 1 |
+| \**baleb* | wave | M |
+| \**nuzal* | tide | 1; the strong tides follow the small moon |
+| \**tikal* | shore | 1 |
+| \**melec* | salt | M |
+| \**sipan* | fish | M |
+| \**kwapin* | boat | 1 |
+| \**laddim* | oar | 2; doubled \**ladim* (hand), "the hand that is always working" |
+| \**sirrep* | net | Doubled \**sirep* (weave) |
+| \**ʔilaz* | sun | 1 |
+| \**tasel* | the two moons | 2; \**tulasel*, one moon |
+| \**gadur* | the great moon; a month | Its 35-day cycle |
+| \**cikkel* | the small moon, "the hurrier" | Doubled \**cikel* (hurry); its 12-day cycle |
+| \**zuñun* | star | M |
+| \**wadep* | sky | 1 |
+| \**mozol* | cloud | M |
+| \**sopar* | rain | |
+| \**fuqal* | wind | |
+| \**noben* | day | 1 |
+| \**qedum* | night | 1 |
+| \**koroc* | year | 1 |
+| \**lumiz* | the wet winter | |
+| \**ʔareb* | the dry summer | |
+| \**ganub* | earth, soil | |
+| \**keppel* | stones | M |
+| \**dorum* | hill | 1 |
+| \**qazel* | mountain | 1 |
+| \**wolin* | river | 1 |
+| \**tumid* | spring | 1 |
+| \**jarap* | forest | 1 |
+| \**kwalil* | tree | 1 |
+| \**bodiq* | oak | 1 |
+| \**sennar* | pine | M; pines grow in stands |
+| \**lepez* | leaf | M |
+| \**zuran* | grass | M |
+| \**gomer* | fire | 1 |
+| \**ʔorad* | field | 1 |
+| \**kazmin* | barley | M |
+| \**jemir* | olive | M |
+| \**ñalat* | oil | |
+| \**tunaq* | fig | M |
+| \**ʔenaj* | vine | 1 |
+| \**muraq* | wine | |
+| \**ñocap* | bread, loaves | M |
+| \**gorin* | threshing floor | 1 |
+| \**ricaw* | sickle | 1 |
+| \**molap* | granary | 1 |
+| \**ʔicul* | hearth | 1 |
+| \**budeñ* | house | 1 |
+| \**ciram* | door | 1 |
+| \**jalor* | village | 1 |
+| \**bemur* | sheep | M |
+| \**kozib* | goat | M |
+| \**duruq* | ox | 2: a yoke of oxen |
+| \**ñakal* | dog | 1 |
+| \**zizin* | bee | M |
+| \**mezen* | honey | |
+| \**walub* | god | 1 |
+| \**sibel* | ghost | 1 |
+| \**ganeq* | blessing | |
+| \**jopeñ* | curse | |
+| \**pelel* | white | |
+| \**qodum* | black | |
+| \**zemar* | red | |
+| \**lisap* | yellow | |
+| \**tuluk* | green and blue | One word for both, the colour of sea and young barley |
+| \**ʔaban* | be, stay | |
+| \**bamuk* | go | |
+| \**tirap* | come | |
+| \**halaj* | arrive | |
+| \**temak* | see | |
+| \**suqur* | hear | |
+| \**jedal* | know | |
+| \**ruqel* | say | |
+| \**nakap* | eat | |
+| \**sulop* | drink | |
+| \**meraz* | give | |
+| \**qopel* | take | |
+| \**kadum* | make | |
+| \**pacar* | open | |
+| \**ñomor* | live | |
+| \**pozan* | die | |
+| \**duñam* | sleep | |
+| \**dacor* | sow | One act: \**dulacor*, sow again and again |
+| \**kwasil* | reap | |
+| \**wakal* | plough | |
+| \**torob* | thresh | Repeated: \**tulorob*, strike once |
+| \**jabaq* | press (olives, grapes) | |
+| \**ciruc* | row | Repeated: \**culiruc*, one stroke |
+| \**lebat* | fish | |
+| \**sirep* | weave | Repeated |
+| \**kopot* | strike | One act: \**kulopot*, beat |
+| \**murin* | sing | |
+| \**cikel* | hurry | |
+
+**Loans.**
+- **From the desert herders of Family 118:** \**zubar* (felt) and \**ʔaruk* (dried curds), traded for oil and figs.
+- **From the Nukhkhē:** \**tikirap* (copper) and \**pulukak* (kiln). Their clusters were broken up with vowels, which makes them the only three-syllable roots in the old vocabulary. They still take the infix in the usual place: \**tulikirap* (lumps of copper, as against the metal).
+
+### In the daughters
+
+- **Branch 24.1** (about 17 million speakers, around 40°N 126°W) holds nine in ten of the family's speakers. Final stress made it drop the vowel of unstressed first syllables: \**dacor* became *dcor*, and \**temak* became *tmak*. The inverse infix shrank to a consonant inside the new clusters, so \**tulasel* (one moon) became *tlasel*. The branch now has heavy word-initial clusters, quite unlike the proto-language. Its eastern dialects border Family 15 and took that family's size-for-kind endings.
+- **Sub-branch 24.1.3** (about 1.2 million, on the wet coast around 49°N 138°W) lives where olives do not grow. Its word for olives, from \**jemir*, now means pine nuts, and it keeps its "many" class.
+- **Branch 24.2** (about 790,000, on the coasts around 47°N 155°W) is the most conservative. It keeps the vowels and the long consonants, and it put nearly all sea creatures into the "many" class. The pair class grew: twins, the two tides of a day and the two halves of a net are all pairs.
+- **Branch 24.3** (about 700,000, on wet tropical coasts around 34°N 151°W) lost the pair class, merging it with the "one" class, so *kulamed* now simply means "eyes". The word \**jemir* was carried over to an oily palm fruit.
+- **Branches 24.4 and 24.5** (about 11,000 and 4,000 speakers, on desert coasts around 20–24°N) became fishers and foragers. Their farming words shifted: \**kazmin* (barley) now means the seed of wild grasses, and \**dacor* (sow) means to scatter bait.

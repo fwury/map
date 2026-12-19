@@ -45,3 +45,273 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 63 (Nukhkhē 5) (1.5 million), Family 114 (Senahip) (300,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known by reconstruction. The family is young, about 3,100 years old, and its daughters are still close, so the proto-language can be rebuilt with some confidence. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 3,100 years ago, around 31°N 95°W |
+| Homeland | forest-steppe and open grassland between broadleaf woods and cold desert; herding of sheep, cattle and horses, with rain-fed barley |
+| Typology | agglutinative and suffixing; subject–object–verb; nominative–accusative; postpositions |
+| Signatures | size measured against the thing's own kind; a fixed "shown, not said" frame for what the Senahip place in the mind |
+| Neighbours then | [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]]; the [[talkhe]] of [[langfam-322n-0922w|Family 46 (Talkhē 2)]] and [[langfam-290n-0901w|Family 39 (Talkhē 1)]]; the [[nukhkhe]] of Family 63 (Nukhkhē 5); and the [[senahip]] of the deserts to the north-west |
+
+### Sounds
+
+**Consonants.** About 25, with many fricatives.
+
+| | Labial | Dental | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | | \**t*, \**d* | | \**k*, \**g*, \**kw* | |
+| Affricate | | | | \**ć*, \**dź* | | |
+| Fricative | \**f*, \**v* | \**þ*, \**ð* | \**s*, \**z* | \**ś*, \**ź* | | \**h* |
+| Nasal | \**m* | | \**n* | | \**ŋ* | |
+| Liquid | | | \**l*, \**r* | | | |
+| Glide | \**w* | | | \**j* | | |
+
+*þ* is the *th* of "thin" and *ð* the *th* of "this". The acute marks the palatal series, made with the middle of the tongue raised: *ś* and *ź* are soft hissing sounds, between *s* and *sh*, and *ć* and *dź* are the matching affricates. *j* is the *y* of "yes", *ŋ* the *ng* of "sing", and *kw* is *k* with rounded lips.
+
+**Vowels.** Five full vowels, *a e i o u*, and a short, weak **schwa**, *ə* (the *a* of "about"). The schwa is never stressed. It appears only to break up a cluster that an ending would otherwise make too heavy: \**kels-* (see) plus \**-þ* (I) gives \**kelsəþ* (I see).
+
+**Syllables.** No word begins with two consonants, but many end in two. The typical root is **CVCC**, and the allowed final pairs are:
+- a sonorant and then an obstruent: \**korþ* (oak), \**dalk* (hand), \**vimp* (heart), \**jelś* (woman);
+- a fricative and then a stop: \**gaśt* (bone), \**movk* (cloud), \**hoźg* (winter);
+- a stop and then *s*: \**kops* (head), \**taks* (stone).
+
+**Stress.** Stress falls on the root, on its first full vowel. Endings are never stressed, and in quick speech their vowels already tended towards schwa, which is where the daughters' reduced endings come from.
+
+### Nouns
+
+Endings follow the root in a fixed order: root, size, number, case.
+
+**Size measured against kind.** The family's signature is a pair of size endings that do not mean "big" and "small". Each measures a thing against the usual size of **its own kind**, and then says which way it departs from that usual size: **towards** the speaker's own size, or **away** from it.
+
+| Ending | Name | Meaning |
+|---|---|---|
+| none | | about the usual size for its kind |
+| \**-iś* | "nearer" | unusual for its kind, in the direction of the speaker's own size |
+| \**-ark* | "farther" | unusual for its kind, away from the speaker's own size |
+
+For a human speaker:
+- **things smaller than people** (lambs, cups, Nukhkhē): \**-ark* makes them smaller and \**-iś* larger. \**Pulkark* is a tiny lamb; \**tiśkiś* is a Nukhkhē who is big for a Nukhkhē.
+- **things larger than people** (horses, oaks, houses, Talkhē): \**-iś* makes them smaller and \**-ark* larger. \**Kweldiś* is a small horse; \**kweldark* is a huge one; \**barþiś* is a Talkhē who is small for a Talkhē.
+
+So "big for a Nukhkhē" and "small for a Talkhē" take the same ending, \**-iś*: both are closer to a human's size than their kind usually is. A tiny lamb and a huge horse both take \**-ark*.
+
+The system grew on a frontier where three kinds of people met: the small, quick-living Nukhkhē, the heavy, long-lived Talkhē, and the humans who spoke the language. Plain words for "big" and "small" measured everyone against humans, which gave offence. The endings let speakers say "big for one of their own people" without that comparison. They still have one point of view built in: the direction is always "towards us" or "away from us". When Nukhkhē or Talkhē speak the daughter languages, they take their own size as the measure, and the endings flip. A small human is \**-ark* for a human speaker but \**-iś* in the mouth of a Nukhkhē.
+
+**Size and people.** For human beings, the speakers' own kind, \**-iś* has no literal meaning: a person cannot be "nearer to human size" than a human. It became an **endearment**, added to names, kin terms and "you" (see *Speech and use*). \**-ark* on a human marks any oddity of size, very tall or very short, and is rude.
+
+**Number and case.**
+
+| Ending | Use | Example |
+|---|---|---|
+| \**-ev* | plural | \**mibsev* sheep (several) |
+| none | nominative (subject) | \**tolp* the man |
+| \**-a* | accusative (object) | \**mibsa* the sheep (object) |
+| \**-in* | genitive | \**tolpin* of the man |
+| \**-ok* | dative | \**tolpok* to the man |
+| \**-ið* | locative | \**ðilkið* in the field |
+| \**-ust* | ablative | \**heŋkust* from the mountain |
+| \**-elk* | comitative | \**ruźkelk* with the dog |
+
+A full form: \**pulk-ark-ev-a* (lamb-FARTHER-PL-ACC), "the tiny lambs" as object.
+
+### Verbs
+
+The verb comes last. Endings follow the root in the order: negative, tense, person, number.
+
+| Slot | Forms |
+|---|---|
+| Negative | \**-ug-* |
+| Tense | none for present, \**-ul* past, \**-oj* future |
+| Person | \**-þ* (first), \**-n* (second), none (third) |
+| Number | \**-ev* for a plural subject, the same ending as on nouns |
+
+So \**dar-ul-þ* (I went), \**dar-ul-þ-ev* (we went), \**dar-ug-ul* (he, she or it did not go). Other endings make participles and derived nouns: \**-esk* forms a participle ("shown", "said"), \**-ip* links clauses ("and then"), and \**-uŋk* makes agent nouns: \**tarv* (herd) gives \**tarvuŋk* (herder).
+
+### The coupling frame
+
+North-west of the homeland lay the bright springs and mirage country of the [[senahip]], who have no voices. They speak by coupling with the mind of a listener and placing images and words directly into it. To the person who receives them, these feel exactly like seeing and hearing. The speakers of the proto-language treated the Senahip as spirits of the desert, and they treated what they received from them with care.
+
+Anything received in this way was repeated with a fixed opening frame:
+
+> \**Ćelmesk, voŋkugesk: …*  
+> show-PTCP, say-NEG-PTCP  
+> "Shown, not said: …"
+
+The frame marks the report as something placed in the mind, not heard with the ears. It protects the speaker, who cannot be held to have said it, and it warns the listener that it may be an illusion. In the proto-language the frame is a fixed phrase with no grammar of its own. In one branch it later became an ordinary verb ending (see *In the daughters*).
+
+### Pronouns
+
+There are no plural pronouns. The three singular pronouns take the ordinary plural ending, \**-ev*, exactly as nouns do.
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**aþ* | \**aþev* |
+| 2nd | \**wiŋ* | \**wiŋev* |
+| 3rd | \**ið* | \**iðev* |
+
+Pronouns also take case endings (\**aþok*, to me) and size endings (\**wiŋiś*, dear you). There is no gender.
+
+### Numbers
+
+The family counts in tens. Numbers from 11 to 19 are "ten with one" (\**þoms ojkelk*), using the comitative ending, and the tens are "two tens" (\**saþ þoms*).
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**ojk* | 2 \**saþ* | 3 \**kelf* | 4 \**orź* | 5 \**gisk* |
+| 6 \**vorþ* | 7 \**rapt* | 8 \**zelk* | 9 \**naŋk* | 10 \**þoms* |
+
+A hundred is \**dzalt*.
+
+### Word order
+
+Subject, object, verb. Possessors, adjectives, numerals and relative participles all come before the noun, and postpositions after it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tolp mibsa kelsul.* | man sheep-ACC see-PST | The man saw the sheep. |
+| \**Tiśkiś kweldarka kweldul.* | Nukhkhē-NEARER horse-FARTHER-ACC ride-PST | A Nukhkhē, big for a Nukhkhē, rode a huge horse. |
+| \**Barþiś aþok pulkarka ruvul.* | Talkhē-NEARER 1-DAT lamb-FARTHER-ACC give-PST | A Talkhē, small for a Talkhē, gave me a tiny lamb. |
+| \**Aþev ðilkið rimpa ðeŋkulþev.* | 1-PL field-LOC barley-ACC sow-PST-1-PL | We sowed barley in the field. |
+| \**Wiŋiś, zaptarka ruvən?* | 2-NEARER bread-FARTHER-ACC give-2 | Dear, would you give me a little bread? |
+| \**Ćelmesk, voŋkugesk: ðelv zoltið hajoj.* | show-PTCP say-NEG-PTCP water spring-LOC be-FUT | Shown, not said: there will be water at the spring. |
+
+### Speech and use
+
+- **Make requests small.** A polite request shrinks what is asked for. Since the size endings measure against each thing's kind and against the speaker, the shrinking ending depends on the thing: a little bread is \**zaptark*, but the loan of a smallish horse is \**kweldiś*. Children who put the wrong ending on a thing are laughed at kindly, and getting sizes right is part of growing up.
+- **Make the hearer dear.** \**-iś* on "you", on names and on kin terms is the everyday mark of warmth and courtesy among humans: \**wiŋiś* (dear you), \**ðaŋkiś* (dear father). A request without it sounds like an order.
+- **Frontier courtesy.** With the Nukhkhē, \**-iś* literally means "big for a Nukhkhē", a compliment, so it works as well as it does among humans. With the Talkhē it literally means "small for a Talkhē", which in their eyes is the size of youth. A human who calls a Talkhē elder \**barþiś* sounds as if speaking to a child. Frontier speech therefore used bare forms, with no size ending, for the Talkhē, and saved \**-iś* for humans and Nukhkhē.
+- **Lowering one's own.** Speakers shrink what they give and what they own: "my little tent", "a scrap of felt". \**-ark* on another person's herd ("your huge herd") is praise; on another person's body it is an insult.
+- **The frame as etiquette.** Repeating a Senahip message without the frame passes it off as one's own words, which counts as lying. Nothing that came by the frame can be sworn to, and no one is held to a promise received that way.
+
+### Vocabulary
+
+The vocabulary is that of herders and grain farmers on the edge of the steppe, with woods to one side and cold desert to the other. It has words for horses, felt, curds, frost and snow, oak and steppe grass, but none for the sea or for tropical crops, which the southern branches had to coin or borrow. There are seven colour words.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**maźd* | person, human | \**maźdev*, people, "our kind" |
+| \**tolp* | man | |
+| \**jelś* | woman | |
+| \**pisk* | child | |
+| \**ðaŋk* | father | |
+| \**imze* | mother | |
+| \**goźt* | brother | |
+| \**ilfa* | sister | |
+| \**kwerþ* | cousin | Any cousin, on either side |
+| \**ruvk* | uncle | Either parent's brother |
+| \**nelt* | aunt | Either parent's sister |
+| \**ozba* | grandparent | |
+| \**harź* | spouse | |
+| \**tiśk* | a Nukhkhē | |
+| \**barþ* | a Talkhē | |
+| \**ćelmuŋk* | a Senahip, "one who shows" | From \**ćelm-* (show) |
+| \**kops* | head | |
+| \**veð* | eye | |
+| \**hilś* | ear | |
+| \**ćeŋk* | tooth | |
+| \**loþ* | tongue | |
+| \**śalk* | hair | |
+| \**dalk* | hand | |
+| \**pið* | foot | |
+| \**gaśt* | bone | |
+| \**zoŋ* | blood | |
+| \**vimp* | heart | |
+| \**ulb* | belly | |
+| \**ðelv* | water | |
+| \**ośk* | river | |
+| \**zolt* | spring | |
+| \**pird* | rain | |
+| \**kwiv* | snow | |
+| \**roźt* | frost | |
+| \**haśk* | wind | |
+| \**movk* | cloud | |
+| \**gerþ* | sun | |
+| \**temb* | the great moon; a month | Its 35-day cycle |
+| \**ripi* | the small moon | Its 12-day cycle |
+| \**zirk* | star | |
+| \**kiv* | day | |
+| \**ðomp* | night | |
+| \**jelt* | year | |
+| \**lezd* | summer | |
+| \**hoźg* | winter | |
+| \**pelf* | steppe, open grassland | |
+| \**dumk* | forest | |
+| \**ezg* | tree | |
+| \**korþ* | oak | |
+| \**sinþ* | grass | |
+| \**taks* | stone | |
+| \**heŋk* | mountain | |
+| \**bolś* | hill | |
+| \**źomb* | earth, soil | |
+| \**zilp* | sand | |
+| \**ðarp* | desert, dry land | |
+| \**ćuks* | salt | |
+| \**kweld* | horse; ride | |
+| \**mibs* | sheep | |
+| \**pulk* | lamb | |
+| \**ðejś* | goat | |
+| \**vosk* | cow, cattle | |
+| \**ruźk* | dog | |
+| \**tarv* | herd; to herd | |
+| \**hilp* | pasture | |
+| \**tafs* | wool | |
+| \**ðub* | felt | |
+| \**imþ* | milk; to milk | |
+| \**kiśk* | curds | |
+| \**koźb* | tent | |
+| \**ðilk* | field | |
+| \**rimp* | barley, grain | |
+| \**zapt* | bread | |
+| \**veks* | plough | |
+| \**ćalp* | sickle | |
+| \**uspa* | god | |
+| \**nelk* | ghost | |
+| \**pist* | luck | |
+| \**pirś* | white | |
+| \**gośk* | black | |
+| \**varð* | red | |
+| \**zilt* | yellow | |
+| \**tavk* | green | |
+| \**nelś* | blue | |
+| \**hosp* | brown | The colour of felt, horses and ploughed earth |
+| \**haj-* | be | |
+| \**dar-* | go | |
+| \**vim-* | come | |
+| \**kels-* | see | |
+| \**tonk-* | hear | |
+| \**ziv-* | know | |
+| \**voŋk-* | say | |
+| \**ćelm-* | show | |
+| \**gav-* | eat | |
+| \**simp-* | drink | |
+| \**ruv-* | give | |
+| \**pelt-* | take | |
+| \**kald-* | make | |
+| \**ojv-* | live | |
+| \**hulś-* | die | |
+| \**ulź-* | sleep | |
+| \**nimb-* | dream | |
+| \**ðeŋk-* | sow | |
+| \**korś-* | reap | |
+| \**lavś-* | sing | |
+
+**Loans.**
+- **From Family 8:** \**sumal* (millet), with its tones lost.
+- **From the Talkhē:** \**halnum*, "a Talkhē lifetime", about three hundred years, used for any very long age; and some words for cut stone.
+- **From the Nukhkhē:** \**ćurp* (bronze) and a few smithing words.
+- **From the Senahip:** no words at all, since they have no voices. The coupling frame was made from the family's own words to deal with them.
+
+### In the daughters
+
+- **Branch 15.1** (about 41 million speakers, centred around 38°N 76°W, in forest-steppe and broadleaf woods) carried the family east, away from most Talkhē and Nukhkhē. In its largest sub-branch, 15.1.1 (about 25 million), the size endings lost their link to kind: the descendant of \**-ark* is now a plain diminutive for everything, and that of \**-iś* only an endearment.
+- **Sub-branch 15.1.3** (about 4.5 million, around 35°N 102°W, in scrub and cold desert next to the Senahip's mirage country) turned the coupling frame into a verb ending. *-ćem*, from \**ćelmesk*, now marks anything the speaker "was shown": Senahip messages, but also dreams, visions and mirages. It became an ordinary evidential, a marker of how the speaker knows.
+- **Branch 15.2** (about 3.8 million, in cold desert around 24°N 109°W, including singing-stone country) broke up the final clusters by adding vowels, and coined a set of words for the sounds of the singing stones.
+- **Branch 15.3** (about 2.5 million, herders around 37°N 121°W on the Mediterranean coast and in the taiga) now borders Family 24. It took a few nouns from that family together with their inverse forms, so that "olives" and "one olive" are two unrelated-looking words.
+- **Branch 15.6** (about 3,300 speakers, tundra herders around 45°N 65°W) built a large snow vocabulary from \**kwiv* and \**roźt*.

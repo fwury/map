@@ -37,3 +37,217 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (45 % of its borders), [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]] (30 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (24 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 40 is a survivor of the older mosaic, at least 9,000 years old, and is not related to Family 28, the other great family of the Hanëinkhē, though the two share a border and some habits of sound. Its reconstruction is thinner and less certain than that of the younger families, and it rests mainly on vocabulary and on the very stable particles that end every sentence. Reconstructed forms are marked with an asterisk, and doubtful ones with "(?)".
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 3°N 98°W |
+| Homeland | caves and night-forest in the tropical dry forest north-east of the Cenote Plain, reaching a short stretch of coast; garden farming of tubers and fruit |
+| Speakers | [[haneinkhe]], the great-eyed people |
+| Typology | isolating; subject–verb–object; nominative–accusative; relational nouns instead of prepositions; sentence-final particles |
+| Signature | a stone evidential, "I read it in the stone", ranked above sight |
+| Neighbours then | the Hanëinkhē of [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]] to the south-west, and the [[nukhkhe]] of [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] |
+
+### Sounds
+
+**Consonants.** About 18. Unlike Family 28, this family has voiced stops, and it has a full **retroflex** series, made with the tongue tip curled back against the roof of the mouth. Retroflex consonants are written with a dot below.
+
+| | Labial | Dental | Retroflex | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ṭ* | | \**k* | |
+| Voiced stop | \**b* | \**d* | \**ḍ* | | \**g* | |
+| Fricative | | \**s* | \**ṣ* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ṇ* | | | |
+| Lateral | | \**l* | \**ḷ* | | | |
+| Glide | \**w* | | | \**y* | | |
+
+**Vowels.** Only three qualities, *a i u*, but each comes in three kinds: short, **long** (written double: *aa ii uu*) and **voiceless** (whispered, written with a ring below: *ḁ i̥ u̥*). That gives nine vowels:
+- \**ṭan* (hand) and \**ṭaan* (cave);
+- \**ḍiṭ* (die) and \**ḍiiṭ* (?) (rot);
+- \**hasi̥* (breath), whose second vowel is whispered.
+
+Voiceless vowels are always short, and they never stand in the first syllable of a word. They occur in later syllables and in the particles that lean on the word before them. Family 28 has its voiceless vowels anywhere, but not long vowels or retroflexes. The shared habit of whispering vowels is an areal feature of the two families, which suits life in caves, where a whispered vowel does not ring off the stone.
+
+**Syllables and stress.** Syllables are CV, CVV or CVC. A word may end in a nasal, a lateral, *s* or *ṣ*, or a stop. Every word begins with a consonant. Stress falls on the first long vowel, or else on the first syllable.
+
+### Nouns
+
+Nouns do not change for case. A plural is made by **copying the first syllable**: \**ṭaan* (cave), \**ṭaṭaan* (caves, many caves); \**ṭima* (boundary stone), \**ṭiṭima* (the boundary stones). The copy is used only when number matters.
+
+The possessor comes **before** the noun: \**ṇi ṭaan* (my cave), \**gaḍa wiḍ* (the man's house). Adjectives come after it.
+
+**Relational nouns.** There are no prepositions. Place is shown by a noun for a part of space, placed after the noun it belongs to:
+- \**ṭaan ḍum* (cave inside), "in the cave";
+- \**ḍuul paḷ* (stone top), "on the stone";
+- \**dalu wis* (tree side), "beside the tree";
+- \**wiḍ giṇ* (house base), "under the house";
+- \**ṭaan sab* (cave front), "before the cave".
+
+### Verbs
+
+Verbs do not change. Particles before the verb add aspect and mood: \**ka* (done, completed), \**ṣuu* (will, intend). Negation is \**bul*, also before the verb.
+
+### Evidentials
+
+Every statement about something other than the speaker's own doings ends with an **evidential**: a particle saying how the speaker knows. The family's signature is that the highest of them is not sight. It is reading the stone.
+
+In the speakers' belief, everything that happens leaves its shape in the deep stone, \**ḍuul*, and the stone keeps it for a while, lit or unlit. The great-eyed people perceive those shapes directly, as they perceive the shape of a dark cave. They call this "reading" (\**ḷuum*). The academies' thaumaturgists identify it with what they call reading the substrate. The speakers themselves say only that the stone holds things, and that they read it.
+
+| Rank | Particle | Source |
+|---|---|---|
+| 1 | \**ḍuul* | read in the stone, now or just now |
+| 2 | \**ṇaa* | seen |
+| 3 | \**ki̥* | heard |
+| 4 | \**ḍuulu̥* | read in the stone once, and remembered |
+| 5 | \**su̥ṭ* | told by someone else |
+| 6 | \**ḷi̥ṣ* | reasoned or guessed |
+
+Three rules govern the ranking:
+- **The highest source available must be used.** Anyone who has both seen a thing and read it must say \**ḍuul*. Saying only \**ṇaa* then implies that one did not read, or is hiding something.
+- **The stone outranks the eye.** Eyes are dazzled by light and fooled in darkness, by paint, by masks and by mirage. The stone holds the shape whether or not anything is lit, and in the speakers' belief it cannot be painted over.
+- **A remembered reading falls below hearing.** The great-eyed people perceive far more than they can keep. A reading is so full that the memory of it soon blurs, while a sight or a sound is narrow and stays sharp. A reading from yesterday is therefore worth less than a sound heard today. Its particle is \**ḍuul* with a whispered vowel added, as if the reading had "gone quiet".
+
+The two highest particles are voiced. The four lower ones end in, or consist of, whispered vowels, so that gossip, hearsay and guesswork are literally spoken in a whisper.
+
+A statement about the speaker's own acts takes no evidential: \**Ṇi bul ḷuum hu* (I have not read you).
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ṇi* | \**ṇiwa* |
+| 2nd | \**hu* | \**huwa* |
+| 3rd | \**ya* | \**yawa* |
+
+The plural *-wa* is found only in the pronouns. There is no gender and no dual.
+
+### Numbers
+
+The family counts in **fours**. The count is kept on the four gaps between the fingers of one hand, and the word for four, \**suṇ*, also means "the gaps of the hand".
+
+| | | | |
+|---|---|---|---|
+| 1 \**ṭu* | 2 \**dami* | 3 \**kaal* | 4 \**suṇ* |
+| 5 \**suṇ ṭu* | 6 \**suṇ dami* | 7 \**suṇ kaal* | 8 \**dami suṇ* |
+
+Twelve is \**kaal suṇ* (three fours). Sixteen, four fours, has its own word, \**gaḷu*, and so, probably, does sixty-four, \**biṣaan* (?). Fifteen is \**kaal suṇ kaal* (three fours and three).
+
+### Word order
+
+Subject, verb, object, then the evidential at the very end. Possessors come before the noun; adjectives and relational nouns come after it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Yawa ka ḍaḷ ṇi duṇi ḍuul.* | 3PL PFV steal 1SG yam EV.STONE | They stole my yams (I read it in the stone). |
+| \**Ya ka saa ṭaan ḍum ṇaa.* | 3SG PFV go cave inside EV.SEEN | They went into the cave (I saw it). |
+| \**Gaḍa ka ḍiṭ su̥ṭ.* | man PFV die EV.REPORT | The man has died, I am told. |
+| \**Ṭima ka ṭuṇ dalu wis ḍuulu̥.* | boundary.stone PFV stand tree side EV.STONE.REMEMBERED | The boundary stone stood beside the tree (I read it once, long ago). |
+| \**Biṣ ṣuu saa ṭaṭaan ḍum ḷi̥ṣ.* | child FUT go PL~cave inside EV.GUESS | The child will go into the caves, I suppose. |
+| \**Ṇi bul ḷuum hu.* | 1SG NEG read 2SG | I have not read you (said on entering another's house). |
+
+### Speech and use
+
+- **Reading the stone settles disputes.** Quarrels over boundaries, theft, debts and injuries are settled where they happened. Both parties and a reader stand on the spot, and the reader is called with the formula \**Ṭuṇ ḍuul paḷ!* ("Stand on the stone!"). What the reader then states with \**ḍuul* cannot be overturned by any witness who only saw or heard. Claiming \**ḍuul* falsely was the gravest of lies, and in many daughter cultures it still carries exile.
+- **Bring it before the stone forgets.** The shapes in the stone fade, so a dispute must be brought quickly. A claim brought late can only be argued with remembered readings and lower particles, and it is weak. The proverb runs: "What the stone has let go, the mouth cannot carry."
+- **The courtesy of not reading.** The same sense that settles disputes is intrusive at home. Reading another person's body, belongings or chamber without leave is a trespass. A visitor says \**Ṇi bul ḷuum hu* ("I have not read you") on entering. Speaking of someone's health or feelings to their face, a polite speaker uses \**ṇaa* (seen) or lower even after reading them; \**ḍuul* about another's body is the privilege of a healer, or a rebuke. A polite downgrade is therefore normal in the house and suspect in a dispute, and children must learn which is which.
+- **Gossip in whispers.** Because hearsay and guesses take whispered particles, retelling rumour aloud sounds odd. A speaker who wants to stand behind a story must go and read the place.
+
+### Vocabulary
+
+The vocabulary is that of gardeners in a hot, wet forest of caves and sinkholes. It has words for caves, skylights, lamps, tubers, fruit and moths, but none for frost, snow or open grassland. There are three colour words: light, dark and red. The great-eyed people see colour poorly, and red is the colour of blood and of lamp flame, the one hue that matters in the dark.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ḷiyu* | person | |
+| \**gaḍa* | man | |
+| \**ṣimi* | woman | |
+| \**biṣ* | child | |
+| \**paṇu* | father | |
+| \**yiṇa* | mother | |
+| \**daku* | brother | |
+| \**daḷi* | sister | |
+| \**suwal* | cousin | Any cousin, on either side |
+| \**kuṇa* | uncle | Either parent's brother |
+| \**liḷa* | aunt | Either parent's sister |
+| \**haṇa* | spouse | |
+| \**ṭuuṭi* | grandparent | |
+| \**ḍuul-ḷuum* | reader, judge: "stone-reader" | |
+| \**ṭuku* | head | |
+| \**ṇuḍ* | eye | |
+| \**kuḷa* | ear | |
+| \**bum* | mouth | |
+| \**ṭan* | hand | |
+| \**padu* | foot | |
+| \**haḍi* | skin | |
+| \**kaṭi* | bone | |
+| \**ṭiiṣ* | blood; red | |
+| \**luṇu* | heart | |
+| \**hasi̥* | breath | |
+| \**ḍuul* | the deep stone; truth | "It is stone" means "it is true" |
+| \**ṭaan* | cave | |
+| \**gibu* | skylight, sinkhole | |
+| \**ḷuu* | water | |
+| \**ṣaa* | rain | |
+| \**muṇa* | sea | |
+| \**ṭiṇu* | fish | |
+| \**ṭila* | forest | |
+| \**dalu* | tree | |
+| \**biḷa* | fruit | |
+| \**ṣiṇ* | seed | |
+| \**kaḷi* | garden | |
+| \**duṇi* | yam, tuber | |
+| \**ṭima* | boundary stone; boundary | |
+| \**wiḍ* | house, chamber | |
+| \**ṭaap* | fire, hearth | |
+| \**ḷimu* | lamp | |
+| \**gus* | smoke | |
+| \**puḷi* | ash | |
+| \**ṣuuṇ* | sun | |
+| \**baaḍu* | the great moon; a month | Its 35-day cycle |
+| \**kiṭi* | the small moon | |
+| \**bisa* | star | |
+| \**ṇuuḍ* | night | |
+| \**ḷaam* | day | |
+| \**gaab* | year | |
+| \**haaṣ* | sky; the surface | |
+| \**suḷu* | snake | |
+| \**pupaḷ* | moth | |
+| \**ṇiḷu̥* | ghost; a shape lingering in the stone | |
+| \**ḷaa* | light, white | |
+| \**guṇ* | dark, black | |
+| \**saa* | go | |
+| \**wiṇ* | come | |
+| \**ṇaa* | see | Source of the evidential |
+| \**kiw* | hear | Source of \**ki̥* |
+| \**ḷuum* | read the stone, sense the ground | Borrowed by the Nukhkhē of Family 36 as *lőm* |
+| \**tiiṇ* | know | |
+| \**bal* | say | |
+| \**siḷ* | lie, deceive | |
+| \**piṣ* | eat | |
+| \**ṭum* | drink | |
+| \**dun* | give | |
+| \**gab* | take | |
+| \**ḍaḷ* | steal | |
+| \**buṇ* | plant | |
+| \**kuḍ* | dig | |
+| \**ṭuṇ* | stand | |
+| \**ṭuḷ* | hold, keep | |
+| \**haam* | live | |
+| \**ḍiṭ* | die | |
+| \**yiib* | sleep | |
+| \**gul* | fear | |
+| \**maṭi̥* | forget | |
+
+**Loans.** A few words for metal and digging came from the Nukhkhē of Family 36, such as \**ṭirik* (?) (iron, metal). The borrowing also ran the other way. The verb \**ḷuum* (read the stone, sense the ground) passed into [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] as *lőm*, losing its retroflex *ḷ* and keeping its long vowel as *ő*. The Nukhkhē cannot read the stone, so in their languages the word became an evidential for what is "felt in the stone": omens, hunches, and what a miner knows through tremor and the feel of the rock.
+
+### In the daughters
+
+- **Branch 40.1** (about 1.9 million speakers, inland around 4°N 101°W) kept everything and enlarged the evidential ladder. It split the remembered reading by the moons: read within the small moon, within the great moon, or longer ago.
+- **Branch 40.2** (about 1.5 million, on the coast around 0° 100°W, a third of them rice farmers) lives among speakers of Family 2, whose language arrived about 4,100 years ago. Its voiceless vowels turned into low-toned vowels, giving it two tones like its neighbours. In mixed courts, readers of this branch give stone testimony to human judges.
+- **Branch 40.3** (about 870,000, on the coast around 2°N 97°W) lost most of the retroflex series, keeping only *ṭ*, but kept the long vowels.
+- **Branch 40.4** (about 1,300 speakers, on a dry stretch of coast around 2°S 99°W) has given up counting in fours for the tens of its neighbours.

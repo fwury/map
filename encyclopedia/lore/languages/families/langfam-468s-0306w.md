@@ -47,3 +47,269 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Small families surviving inside its range: Family 181 (southeast Bēsadō highland isolate) (16,000).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known by reconstruction. The family is about 6,100 years old, and one branch, 20.1, holds nearly all of its speakers today; the small high-mountain and polar branches are important witnesses because they kept old features that 20.1 lost. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,100 years ago, around 47°S 31°W |
+| Homeland | cool, wet highlands about 1,200 m up: beech and mixed forest on the slopes, high pastures above the tree line, snow in winter; herding of sheep and goats between summer and winter pastures, with barley on terraces |
+| Typology | lightly fusional; nominative–accusative; verb-second in main clauses, verb-final in subordinate clauses |
+| Signature | slope directions (up-slope, down-slope, across) in every demonstrative and every verb of motion |
+| Neighbours then | older highland peoples whose languages have not survived; no recorded family bordered the homeland |
+
+### Sounds
+
+**Consonants.** About 30. Most stops, affricates and some fricatives and liquids come in two strengths, **lenis** (weak) and **fortis** (strong). Fortis consonants are held longer and articulated with more force, and they stay voiceless between vowels, where lenis ones tend to be voiced. Fortis consonants are written double, **even at the start of a word**: *ttek* (sheep), *kkora* (peak).
+
+| | Labial | Alveolar | Palatal | Velar | Labio-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Lenis stop | \**p* | \**t* | | \**k* | \**kw* | |
+| Fortis stop | \**pp* | \**tt* | | \**kk* | \**kkw* | |
+| Lenis affricate | | \**ts* | \**c* | | | |
+| Fortis affricate | | \**tts* | \**cc* | | | |
+| Fricative | \**f*, \**ff* | \**s*, \**ss*, \**hl* | | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* | \**ng* | | |
+| Liquid | | \**l*, \**ll*, \**r*, \**rr* | | | | |
+| Glide | \**w*, \**hw* | | \**y* | | | |
+
+*c* is /tɕ/, close to the *ch* of "cheap"; *hl* is a voiceless *l*, made by blowing air past the sides of the tongue; *hw* is a voiceless *w*; *x* is the *ch* of Scottish "loch"; *ny* and *ng* are single sounds.
+
+The strength contrast distinguishes words: \**kora* (hollow) and \**kkora* (peak); \**tek* (thread) and \**ttek* (sheep); \**tyl* (lip) and \**ttyl* (pasture).
+
+**Vowels.** Seven: *i, y, u, e, o, æ, a*. *y* is a high central vowel, between *i* and *u* (/ɨ/), and *æ* is the *a* of "cat". There is no length and no harmony.
+
+**Stress and syllables.** Stress falls on the first syllable. Syllables are CV or CVC; a word does not begin with two different consonants, though it may begin with a fortis one.
+
+### Nouns
+
+Nouns have no gender. One ending shows **case and number together**, which is the "light fusion" of the family: there is no separate plural ending followed by a case ending. A final vowel of the stem drops before an ending.
+
+| Case | Singular | Plural |
+|---|---|---|
+| Nominative | none | \**-æ* |
+| Accusative | \**-u* | \**-i* |
+| Genitive | \**-en* | \**-yn* |
+| Locative (at, to, in) | \**-o* | \**-ox* |
+
+So \**kkælla* (summer pasture), locative \**kkællo* (at or to the summer pasture). A few common nouns form their plural by changing the vowel: \**ttor* (ram), \**ttær* (rams), accusative \**ttæri*.
+
+### Slope directions
+
+The homeland was a land of steep valleys, and every journey there goes up, down or along a slope. The family's signature is that **no demonstrative and no verb of motion can be used without saying which**. There is no neutral "this", "that", "go" or "come".
+
+The three directions are:
+- **up-slope**, \**kkæl*: towards the heights, the summer pastures and the peaks;
+- **down-slope**, \**nun*: towards the valley floor, the winter pastures and the streams;
+- **across**, \**hlat*: along the slope at the same height, or across a valley to the same height on the other side.
+
+**Demonstratives.** Every demonstrative is built from a slope root plus a distance ending, \**-i* (near) or \**-wa* (far):
+
+| | Near | Far |
+|---|---|---|
+| Up-slope | \**kkæli* (this, up here) | \**kkælwa* (that, up there) |
+| Down-slope | \**nuni* (this, down here) | \**nunwa* (that, down there) |
+| Across | \**hlati* (this, here at my height) | \**hlatwa* (that, over there at my height) |
+
+A thing at the speaker's feet on level ground is \**hlati*. A house on the far side of the valley, at the same height, is \**hlatwa*.
+
+**Verbs of motion.** Every verb of motion takes one of the three slope roots as a suffix, between the root and the ending: \**tas-kkæl-* (go up), \**tas-nun-* (go down), \**tas-hlat-* (go across). The same holds for come, run, carry, drive, roll and fall. "Fall up-slope" is possible: it means to be thrown or blown upward.
+
+**Beyond space.** The slope also organises time, life and rank, in the speakers' belief:
+- **The year** is the movement of the herds. Summer is \**kkætyxæ*, "the up-slope days", and winter \**nutyxæ*, "the down-slope days".
+- **Life**: a child is born "coming down" (\**ppirnun-*), a bride "goes across" to the household she marries into, and the dead "go up" to the cairns on the heights, where they walk the high paths.
+- **Rank**: a request "goes up", and a gift from a chief "comes down".
+
+### Verbs
+
+Verbs end in a fused ending that shows tense, person and number together. A dozen of the commonest verbs also change their vowel from *a* to *o* in the past: \**tas-* (go), past \**tos-*.
+
+| | Present | Past |
+|---|---|---|
+| 1st singular | \**-ik* | \**-yk* |
+| 2nd singular | \**-u* | \**-y* |
+| 3rd singular | none | \**-e* |
+| 1st plural | \**-ix* | \**-yx* |
+| 2nd plural | \**-uhl* | \**-yhl* |
+| 3rd plural | \**-æn* | \**-en* |
+
+So \**taskkælik* (I go up), \**toskkælen* (they went up). The future is the present with \**ffæ* (soon) placed after the verb. Negation is \**ny* after the verb.
+
+### Pronouns
+
+The third person has **three genders**, masculine, feminine and neuter, in both numbers.
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ye* | \**hwa* |
+| 2nd | \**ttu* | \**ttuxa* |
+| 3rd masculine | \**so* | \**son* |
+| 3rd feminine | \**sæ* | \**sæn* |
+| 3rd neuter | \**sy* | \**syn* |
+
+Pronouns take the noun endings but keep their own vowel: \**yeu* (me), \**soen* (his).
+
+Gender follows the speakers' beliefs about persons, not grammar:
+- men and male animals that have a name are masculine; women and named female animals are feminine;
+- **children are neuter until they are named**, at a naming feast in their second year;
+- unnamed animals, things and places are neuter, except **named peaks**, which are masculine or feminine, because each great peak was believed to be a person;
+- a mixed group of men and women takes the neuter plural, \**syn*, like a herd.
+
+### Numbers
+
+The family counts in tens. Numbers above ten are counted "up-slope": eleven is "ten up one" (\**tsakka kkæl ox*). The tens are "two tens" (\**kæf tsakka*) and so on.
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**ox* | 2 \**kæf* | 3 \**nirro* | 4 \**hwessa* | 5 \**ttepp* |
+| 6 \**suxa* | 7 \**ccilo* | 8 \**ppora* | 9 \**yfo* | 10 \**tsakka* |
+
+A hundred is \**kkwamma*.
+
+### Word order
+
+**Verb-second.** In a main clause the verb is always the second element. The first place may be taken by the subject, the object, a demonstrative, a place or a time, usually whatever the sentence is about; the subject then follows the verb. In a subordinate clause, introduced by \**ho* (that) or \**ke* (who, which), the verb goes to the end. Adjectives and possessors come before the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ttær toskkælen kkællo.* | ram.NOM.PL go.PST-UP-3PL.PST summer.pasture-LOC | The rams went up to the summer pasture. |
+| \**Kkællo toskkælen ttær.* | summer.pasture-LOC go.PST-UP-3PL.PST ram.NOM.PL | To the summer pasture the rams went up. |
+| \**Nunwa ppirkkæle sæ.* | DEM.DOWN.FAR come-UP-PST.3SG 3SG.F | From down there she came up. |
+| \**Ye ccyrik ho ttek kkopnune.* | 1SG know-1SG that sheep fall-DOWN-PST.3SG | I know that the sheep fell down the slope. |
+| \**Tsakka tteki ttarhlatik ye hlatwa.* | ten sheep-ACC.PL drive-ACROSS-1SG 1SG DEM.ACROSS.FAR | I am driving ten sheep across, over there. |
+| \**Hlotto kkwæte ccalu.* | cairn take-PST.3SG stone-ACC | The cairn has taken a stone (someone has died). |
+
+### Speech and use
+
+- **The calling register.** Herders on opposite sides of a valley talk by shouting, and the family has a fixed register for it. Every consonant becomes fortis, vowels are drawn out, and the pitch rises on the last syllable. The slope word is shouted first, on its own, and then the verb, so the calling register is the one place where the verb need not come second: \**Kkææl! Tooskkææleen ttææær!* ("Up! The rams went up!").
+- **Opening and answering.** A call begins with the hearer's name or with \**Hwooo!*, and must be answered with \**Hwæ!* ("heard"). An unanswered call is repeated three times; after that the caller assumes trouble, and the people of the valley go to look. Failing to answer a call one has heard is among the worst insults.
+- **What may be called.** A call is heard by everyone in the valley, so only news and work are called, never private matters. Deaths are called with a fixed phrase, \**Hlotto kkwæte ccalu* ("The cairn has taken a stone"). The name of a dead person is never called across a valley: the dead walk the high paths, and they would turn back at their name.
+- **Speaking up-slope.** Respect is placed above. A person of higher standing is referred to with the up-slope demonstratives, \**kkælwa* ("that one up there"), whatever the ground, and a speaker's own house and gifts are "down here", \**nuni*. On a path, the one climbing greets the one above first, and the one above answers; on level ground, the younger greets first.
+- **"It" as an insult.** Calling an adult \**sy* (it) treats them as an unnamed child or an animal, and implies that they have no family to have named them. A named ram or a lead ewe, by contrast, is "he" or "she", and so is a peak.
+
+### Vocabulary
+
+The vocabulary is that of upland herders and terrace farmers in a cool, wet land of steep slopes. It has words for snow, ice, frost, fog, passes, ridges and cairns, but none for palms, deserts or the sea; the branches that reached the coast and the tropics borrowed or coined their own.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hlyna* | person | |
+| \**ttoni* | man | |
+| \**ffela* | woman | |
+| \**poti* | child | |
+| \**ccoru* | father | |
+| \**ymæ* | mother | |
+| \**kkwen* | brother | |
+| \**sæfa* | sister | |
+| \**nysse* | cousin | Any cousin, on either side |
+| \**ttappa* | uncle | Either parent's brother |
+| \**hleya* | aunt | Either parent's sister |
+| \**fyre* | spouse | |
+| \**ussa* | grandparent | |
+| \**ttarru* | herder | From \**ttar-* (drive) |
+| \**tolli* | head | |
+| \**ppyn* | eye | |
+| \**xæsso* | ear | |
+| \**ummo* | mouth | |
+| \**tyl* | lip | |
+| \**hlussa* | throat | |
+| \**kkwola* | voice | |
+| \**tsapa* | hand | |
+| \**kkwir* | foot | |
+| \**myro* | heart | |
+| \**ttæfa* | blood | |
+| \**xoppo* | bone | |
+| \**pæla* | slope | |
+| \**kkora* | peak | Named peaks are "he" or "she" |
+| \**kora* | hollow, hole | |
+| \**hwæta* | ridge | |
+| \**ccinna* | pass | |
+| \**nossa* | valley | |
+| \**hlotto* | cairn | Where the dead are laid, on the heights |
+| \**ccal* | stone | |
+| \**ffy* | snow | |
+| \**tsara* | ice | |
+| \**hlik* | frost | |
+| \**mussa* | fog, cloud on the slope | |
+| \**xæl* | rain | |
+| \**nyppa* | spring | |
+| \**rokka* | stream | |
+| \**ssita* | forest | |
+| \**hwora* | tree | |
+| \**fenna* | grass | |
+| \**ttyl* | pasture | |
+| \**kkælla* | summer pasture, high up | From \**kkæl* (up-slope) |
+| \**nulla* | winter pasture, low down | From \**nun* (down-slope) |
+| \**kkiru* | sun | |
+| \**tsemmo* | the great moon; a month | Its 35-day cycle |
+| \**pytta* | the small moon | Its 12-day cycle |
+| \**hlenni* | star | |
+| \**tyxa* | day | |
+| \**hwæny* | night | |
+| \**xorra* | year | |
+| \**kkætyxæ* | summer, "the up-slope days" | |
+| \**nutyxæ* | winter, "the down-slope days" | |
+| \**ttek* | sheep | |
+| \**tek* | thread | |
+| \**ttor* | ram | Plural \**ttær* |
+| \**hwyn* | goat | |
+| \**ssæx* | dog | |
+| \**tæna* | flock, herd | |
+| \**ffaro* | milk | |
+| \**koppe* | cheese | |
+| \**xyna* | wool | |
+| \**ppella* | terrace, plot | |
+| \**ttussa* | barley | |
+| \**mattsa* | hoe | |
+| \**yrro* | house | |
+| \**fæffa* | byre | |
+| \**ccosu* | hearth | |
+| \**hlæppa* | village | |
+| \**nyre* | ghost | |
+| \**ppæsse* | luck | |
+| \**kkyl* | white | |
+| \**ttum* | black | |
+| \**ccæf* | red | |
+| \**wenna* | yellow | |
+| \**ssul* | green | |
+| \**hlymo* | blue | |
+| \**koru* | brown | |
+| \**fæxa* | grey | The colour of fog, wool and stone |
+| \**hy-* | be | |
+| \**tas-* | go | Past \**tos-*; always with a slope suffix |
+| \**ppir-* | come | Always with a slope suffix |
+| \**hwet-* | run | Always with a slope suffix |
+| \**fæn-* | carry | Always with a slope suffix |
+| \**ttar-* | drive (a herd) | Always with a slope suffix |
+| \**kkop-* | fall | Always with a slope suffix |
+| \**ttoll-* | roll | Always with a slope suffix |
+| \**nem-* | see | |
+| \**ssæl-* | hear | |
+| \**hwæl-* | call across a valley | |
+| \**ccyr-* | know | |
+| \**xan-* | say | |
+| \**mæcc-* | eat | |
+| \**ffyl-* | drink | |
+| \**tsor-* | give | |
+| \**kkwæt-* | take | |
+| \**pyn-* | make | |
+| \**yl-* | live | |
+| \**hlæk-* | die | |
+| \**myss-* | sleep | |
+| \**ffar-* | milk | |
+| \**tseff-* | shear | |
+| \**hlor-* | sow | |
+
+**Loans.** None can be traced with certainty. A handful of words for high-mountain plants and animals have no cognates in other branches and may come from the lost highland peoples around the homeland.
+
+### In the daughters
+
+- **Branch 20.1** (about 35 million speakers, centred around 28°S 29°W, in forested uplands at about 1,150 m) carried the family far north. There it met [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]], which marks how a thing is known by its traces, and took a trace evidential from it. Its largest sub-branch, 20.1.1 (about 25 million), merged the masculine and neuter pronouns.
+- **Sub-branch 20.1.2** (about 6.3 million, around 24°S 51°W, in lower savanna country reaching the coast) lost its steep slopes and re-anchored the system to water: "up-slope" now means upstream, "down-slope" downstream or seaward, and "across" means across the river.
+- **Sub-branch 20.1.4** (about 1.7 million, on alpine meadows around 7°S 50°W, at about 2,250 m) kept the fullest system and added a fourth direction, "over the pass", for the far side of a ridge.
+- **Branch 20.2** (about 460,000, around 28°S 59°W, at about 2,750 m) turned its fortis stops into ejectives, popped out with a closed throat, so that *tt* became *tʼ*. Its calling register is the loudest in the family.
+- **Branch 20.4** (about 1,100 speakers, fishers on the polar coast around 69°S 25°W) has "up" for inland towards the ice, "down" for out to sea, and "across" for along the shore.
