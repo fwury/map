@@ -487,10 +487,10 @@ Thaumaturgy combines several methods:
 
 #### Measurement
 
-Mana cannot be observed directly, so it is measured through its effects. Comparing traditions required units based on workings that every tradition can perform, so that results from a song-mage, a name-carver and a trance healer could be set side by side. The academies chose two such workings: warming water, which every culture does for cooking, washing or tea, and closing a cut, which every healing tradition knows. The resulting units are now standard across the academies of both continents.
+Mana cannot be observed directly, so it is measured through its effects. Comparing traditions required units based on workings that every tradition can perform, so that results from a song-mage, a name-carver and a trance healer could be set side by side. The academies chose two such workings: warming water, which every culture does for cooking, washing or tea, and closing a cut, which every healing tradition knows. The resulting units are now standard across the academies of both continents. Their names are learned compounds in Retachiw, the academies' shared language.
 
 - **The hirhap** ("warm-water," from *hir*, warm, and *hap*, water) is the unit of mana and energy. It was defined as the mana that warms one standard cup of water from the temperature of melting ice to blood warmth, corrected for the efficiency of the tradition performing the working. After the Law of Equivalence was established, the hirhap was recognised as a unit of energy like any other. It is a small amount, about the energy in a bite of bread.
-- **The chirsokh** ("heal-cut," from *chirs*, heal, and *okh*, cut) is the unit of pattern size. It is the amount of organisation restored in closing a standard cut: a clean cut through the skin, one thumb-width long, closed slowly enough that speed adds no cost. Pattern sizes of wards, wounds, bodies and remnants are all given in chirsokh.
+- **The chirsokh** ("healing-cut," from *chirs*, healing, and *okh*, cut) is the unit of pattern size. It is the amount of organisation restored in closing a standard cut: a clean cut through the skin, one thumb-width long, closed slowly enough that speed adds no cost. Pattern sizes of wards, wounds, bodies and remnants are all given in chirsokh.
 
 The two units are linked by the Law of Least Cost. Under the standard agitation of the calibration hall where the units were fixed, imposing one chirsokh costs at least about half a hirhap. On quieter ground it costs less, and on agitated ground more.
 
@@ -649,4 +649,4 @@ Students in the qualitative branch need less advanced mathematics but more train
 | Unit | Measures | Definition |
 |---|---|---|
 | hirhap ("warm-water") | mana and energy | the mana that warms one standard cup of water from melting ice to blood warmth |
-| chirsokh ("heal-cut") | pattern size | the organisation restored in closing a standard cut, one thumb-width long |
+| chirsokh ("healing-cut") | pattern size | the organisation restored in closing a standard cut, one thumb-width long |
