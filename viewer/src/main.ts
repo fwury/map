@@ -246,6 +246,23 @@ async function main() {
       `${religTab!.traditions[i]}${den ? `, ${den}` : ""} ${pct >= 1 ? Math.round(pct) : "<1"}%`).join("; ")]];
   };
 
+  // ---- polities at a point (Stage 14: polity, realm below or above, fallen empires) ----
+  let polTab: { polities: string[]; realms: string[]; empires: string[]; regions: [number, number, number[]][] } | null = null;
+  const politiesAt = async (lat: number, lon: number): Promise<[string, string][]> => {
+    const pm = manifest.polities;
+    if (!pm || !grids[pm.grid]) return [];
+    const r = nearest(pm.grid, lat, lon)!;
+    if (r === grids[pm.grid].spec.nodata) return [];
+    if (!polTab) polTab = await (await fetch(DATA + pm.url)).json();
+    const ent = polTab!.regions[r];
+    if (!ent) return [];
+    const [p, rl, em] = ent;
+    const rows: [string, string][] = [["Polity", p >= 0 ? polTab!.polities[p] : "stateless"]];
+    if (rl >= 0) rows.push(["Realm below or above", polTab!.realms[rl]]);
+    if (em.length) rows.push(["Fallen empires", em.map((k) => polTab!.empires[k]).join("; ")]);
+    return rows;
+  };
+
   // ---- climograph (monthly temperature + precipitation, 1-degree grid) -------
   let monthly: Int16Array | null = null;
   const climograph = async (lat: number, lon: number, elev: number): Promise<string> => {
@@ -626,6 +643,7 @@ async function main() {
         ...(await peoplesAt(ll.lat, ll.lon)),
         ...(await languagesAt(ll.lat, ll.lon)),
         ...(await religionsAt(ll.lat, ll.lon)),
+        ...(await politiesAt(ll.lat, ll.lon)),
         ["Latitude zone", z],
         ["Expected winds", w],
         ["Data", `Stage ${manifest.stage}: ${manifest.stageName}`],

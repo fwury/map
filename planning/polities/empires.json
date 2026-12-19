@@ -1,0 +1,226 @@
+[
+ {
+  "code": 1,
+  "label": "Fallen empire 1 (central Selidō, fell ~1900 years ago)",
+  "capital": {
+   "lat": -41.59,
+   "lon": -131.58,
+   "today": "a capital still"
+  },
+  "rose_years_ago": 2700,
+  "fell_years_ago": 1900,
+  "cause_of_fall": "a long drought",
+  "area_km2": 11120460,
+  "people_today": 196394242,
+  "court_language": "Family 5 (west Selidō grain farmers)",
+  "language_families": 2,
+  "successors": [
+   "Polity 2 (empire, central Selidō)",
+   "Polity 22 (great kingdom, west Selidō)",
+   "Polity 25 (kingdom, central Selidō)",
+   "Polity 26 (kingdom, east Selidō)",
+   "Polity 45 (feudal kingdom, south Selidō)",
+   "Polity 52 (kingdom, west Selidō)",
+   "Polity 75 (kingdom, north Selidō)",
+   "Polity 81 (feudal kingdom, west Selidō)",
+   "Polity 85 (kingdom, west Selidō)",
+   "Polity 102 (feudal kingdom, central Selidō)"
+  ]
+ },
+ {
+  "code": 2,
+  "label": "Fallen empire 2 (southwest Ēkudō, fell ~1900 years ago)",
+  "capital": {
+   "lat": -12.53,
+   "lon": 76.51,
+   "today": "a capital still"
+  },
+  "rose_years_ago": 2660,
+  "fell_years_ago": 1900,
+  "cause_of_fall": "over-extension and revolt of the provinces",
+  "area_km2": 3466092,
+  "people_today": 59538706,
+  "court_language": "Family 59 (southwest Ēkudō lowland relics)",
+  "language_families": 2,
+  "successors": [
+   "Polity 10 (empire, southwest Ēkudō)",
+   "Polity 123 (kingdom, southwest Ēkudō)",
+   "Polity 126 (kingdom, southwest Ēkudō)",
+   "Polity 164 (kingdom, southwest Ēkudō)",
+   "Polity 174 (kingdom, southwest Ēkudō)",
+   "Polity 175 (kingdom, southwest Ēkudō)",
+   "Polity 233 (kingdom, southwest Ēkudō)",
+   "Polity 242 (kingdom, southwest Ēkudō)",
+   "Polity 251 (kingdom, southwest Ēkudō)",
+   "Polity 255 (league of city-states, southwest Ēkudō)"
+  ]
+ },
+ {
+  "code": 3,
+  "label": "Fallen empire 3 (southwest Ēkudō, fell ~1800 years ago)",
+  "capital": {
+   "lat": -37.01,
+   "lon": 74.05,
+   "today": "a ruin or a provincial town"
+  },
+  "rose_years_ago": 2260,
+  "fell_years_ago": 1800,
+  "cause_of_fall": "a Godfall in its heartland",
+  "area_km2": 8892147,
+  "people_today": 159341009,
+  "court_language": "Family 6 (southwest Ēkudō grain farmers)",
+  "language_families": 2,
+  "successors": [
+   "Polity 6 (empire, south Ēkudō)",
+   "Polity 13 (feudal kingdom, southwest Ēkudō)",
+   "Polity 35 (kingdom, southwest Ēkudō)",
+   "Polity 51 (feudal kingdom, southwest Ēkudō)",
+   "Polity 64 (feudal kingdom, southwest Ēkudō)",
+   "Polity 68 (kingdom, southwest Ēkudō)",
+   "Polity 77 (kingdom, south Ēkudō)",
+   "Polity 87 (league of city-states, southwest Ēkudō)",
+   "Polity 100 (feudal kingdom, southwest Ēkudō)",
+   "Polity 118 (kingdom, southwest Ēkudō)"
+  ]
+ },
+ {
+  "code": 4,
+  "label": "Fallen empire 4 (east Selidō, fell ~1350 years ago)",
+  "capital": {
+   "lat": -44.48,
+   "lon": -107.48,
+   "today": "a ruin or a provincial town"
+  },
+  "rose_years_ago": 1960,
+  "fell_years_ago": 1350,
+  "cause_of_fall": "the trade routes moved away",
+  "area_km2": 3529589,
+  "people_today": 70822082,
+  "court_language": "Family 2 (west Bēsadō grain farmers)",
+  "language_families": 3,
+  "successors": [
+   "Polity 2 (empire, central Selidō)",
+   "Polity 26 (kingdom, east Selidō)",
+   "Polity 102 (feudal kingdom, central Selidō)",
+   "Polity 104 (kingdom, east Selidō)",
+   "Polity 146 (kingdom, north Selidō)",
+   "Polity 149 (feudal kingdom, southeast Selidō)",
+   "Polity 159 (feudal kingdom, east Selidō)",
+   "Polity 179 (feudal kingdom, southeast Selidō)",
+   "Polity 199 (feudal kingdom, east Selidō)",
+   "Polity 241 (kingdom, northeast Selidō)"
+  ]
+ },
+ {
+  "code": 5,
+  "label": "Fallen empire 5 (north Ēkudō, fell ~1500 years ago)",
+  "capital": {
+   "lat": 25.96,
+   "lon": 92.06,
+   "today": "a ruin or a provincial town"
+  },
+  "rose_years_ago": 1900,
+  "fell_years_ago": 1500,
+  "cause_of_fall": "its state power grew too strong and turned on it",
+  "area_km2": 11198355,
+  "people_today": 123867987,
+  "court_language": "Family 10 (north Ēkudō grain farmers)",
+  "language_families": 3,
+  "successors": [
+   "Polity 1 (empire, north Ēkudō)",
+   "Polity 42 (feudal kingdom, northwest Ēkudō)",
+   "Polity 53 (feudal kingdom, north Ēkudō)",
+   "Polity 54 (kingdom, central Ēkudō)",
+   "Polity 55 (kingdom, northwest Ēkudō)",
+   "Polity 80 (feudal kingdom, north Ēkudō)",
+   "Polity 95 (feudal kingdom, north Ēkudō)",
+   "Polity 125 (kingdom, west Ēkudō)",
+   "Polity 138 (kingdom, north Ēkudō)",
+   "Polity 184 (feudal kingdom, north Ēkudō)"
+  ]
+ },
+ {
+  "code": 6,
+  "label": "Fallen empire 6 (west Bēsadō, fell ~900 years ago)",
+  "capital": {
+   "lat": -1.0,
+   "lon": -114.83,
+   "today": "a capital still"
+  },
+  "rose_years_ago": 1130,
+  "fell_years_ago": 900,
+  "cause_of_fall": "its state power grew too strong and turned on it",
+  "area_km2": 8063947,
+  "people_today": 136806380,
+  "court_language": "Family 2 (west Bēsadō grain farmers)",
+  "language_families": 1,
+  "successors": [
+   "Polity 3 (empire, west Bēsadō)",
+   "Polity 50 (kingdom, west Bēsadō)",
+   "Polity 63 (kingdom, west Bēsadō)",
+   "Polity 82 (kingdom, west Bēsadō)",
+   "Polity 86 (kingdom, west Bēsadō)",
+   "Polity 94 (kingdom, west Bēsadō)",
+   "Polity 99 (kingdom, southwest Bēsadō)",
+   "Polity 107 (kingdom, west Bēsadō)",
+   "Polity 113 (corridor state, west Bēsadō)",
+   "Polity 116 (kingdom, west Bēsadō)"
+  ]
+ },
+ {
+  "code": 7,
+  "label": "Fallen empire 7 (northeast Ēkudō, fell ~500 years ago)",
+  "capital": {
+   "lat": 42.18,
+   "lon": 155.17,
+   "today": "a capital still"
+  },
+  "rose_years_ago": 910,
+  "fell_years_ago": 500,
+  "cause_of_fall": "civil war over the succession",
+  "area_km2": 8149565,
+  "people_today": 202035719,
+  "court_language": "Family 3 (northeast Ēkudō grain farmers)",
+  "language_families": 1,
+  "successors": [
+   "Polity 4 (great kingdom, northeast Ēkudō)",
+   "Polity 15 (kingdom, northeast Ēkudō)",
+   "Polity 18 (kingdom, northeast Ēkudō)",
+   "Polity 27 (kingdom, northeast Ēkudō)",
+   "Polity 41 (kingdom, northeast Ēkudō)",
+   "Polity 60 (kingdom, northeast Ēkudō)",
+   "Polity 65 (kingdom, northeast Ēkudō)",
+   "Polity 66 (Mulpik hold, northeast Ēkudō)",
+   "Polity 84 (feudal kingdom, northeast Ēkudō)",
+   "Polity 90 (kingdom, northeast Ēkudō)"
+  ]
+ },
+ {
+  "code": 8,
+  "label": "Fallen empire 8 (northwest Ēkudō, fell ~550 years ago)",
+  "capital": {
+   "lat": 47.41,
+   "lon": 24.75,
+   "today": "a ruin or a provincial town"
+  },
+  "rose_years_ago": 810,
+  "fell_years_ago": 550,
+  "cause_of_fall": "invasion from the steppe",
+  "area_km2": 4125728,
+  "people_today": 76188108,
+  "court_language": "Family 1 (northwest Ēkudō grain farmers)",
+  "language_families": 2,
+  "successors": [
+   "Polity 16 (Lamhankhē hold, northwest Ēkudō)",
+   "Polity 30 (empire, northwest Ēkudō)",
+   "Polity 44 (Berkapkhē hold, northwest Ēkudō)",
+   "Polity 74 (kingdom, northwest Ēkudō)",
+   "Polity 131 (kingdom, northwest Ēkudō)",
+   "Polity 134 (league of city-states, northwest Ēkudō)",
+   "Polity 212 (feudal kingdom, northwest Ēkudō)",
+   "Polity 237 (kingdom, northwest Ēkudō)",
+   "Polity 248 (kingdom, northwest Ēkudō)",
+   "Polity 300 (principality, northwest Ēkudō)"
+  ]
+ }
+]

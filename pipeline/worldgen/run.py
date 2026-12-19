@@ -20,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages, s13_religions
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages, s13_religions, s14_polities
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -63,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (13, "Religions")
+STAGE = (14, "Polities")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -1159,6 +1159,109 @@ def export_religions(out, width, ST):
     return layers, extra
 
 
+def _greedy_colors(n, nb, rng_seed=7):
+    """Distinct colours for n items so that neighbours differ (greedy, by index)."""
+    import colorsys
+    rng = np.random.default_rng(rng_seed)
+    cand = np.array([colorsys.hsv_to_rgb(h, s_, v) for h in np.arange(36) / 36 for s_, v in
+                     ((0.75, 0.92), (0.5, 0.82), (0.85, 0.75), (0.35, 0.95))], np.float32)
+    out = np.zeros((n, 3), np.float32)
+    done = np.zeros(n, bool)
+    for i in range(n):
+        nc = [out[j] for j in nb.get(i, ()) if done[j]]
+        if nc:
+            dmin = np.min([((cand - c) ** 2).sum(1) for c in nc], 0)
+        else:
+            dmin = np.ones(len(cand))
+        k = int(np.argmax(dmin + 0.05 * rng.random(len(cand))))
+        out[i] = cand[k]; done[i] = True
+    return out
+
+
+def export_polities(out, width, ST):
+    """Stage 14 overlays: polities (vassals tinted toward their overlord), fallen empires,
+    and the vertical realms of the cave and canopy peoples; plus the per-region table."""
+    S14 = ST / "s14"
+    layers, extra = [], {}
+    if not (S14 / "polities.json").exists():
+        return layers, extra
+    po = json.loads((S14 / "polities.json").read_text())
+    emp = json.loads((S14 / "empires.json").read_text())
+    rea = json.loads((S14 / "realms.json").read_text())
+    pid = np.load(S14 / "polity.npy")
+    realm = np.load(S14 / "realm.npy")
+    ext = np.load(S14 / "empires.npy")
+    NR = len(pid)
+    reg = sphere.cube_to_equirect_nearest(np.load(ST / "s10" / "regions.npy"), width)
+    ri = np.where(reg >= 0, reg, NR)
+    grp = "Polities"
+
+    def edges_of(lab):
+        e = np.zeros(lab.shape, bool)
+        e[:, 1:] |= lab[:, 1:] != lab[:, :-1]
+        e[1:] |= lab[1:] != lab[:-1]
+        return e
+    edges = json.loads((ST / "s10" / "edges.json").read_text())
+    ea = np.array([x["a"] for x in edges]); eb = np.array([x["b"] for x in edges])
+    nb = {}
+    m = (pid[ea] >= 0) & (pid[eb] >= 0) & (pid[ea] != pid[eb])
+    for a_, b_ in set(zip(pid[ea][m].tolist(), pid[eb][m].tolist())):
+        nb.setdefault(a_, set()).add(b_); nb.setdefault(b_, set()).add(a_)
+    col = _greedy_colors(len(po), nb)
+    code = {x["code"]: k for k, x in enumerate(po)}
+    for k, x in enumerate(po):
+        rel = x["relations"]
+        o = rel.get("vassal_of") or rel.get("tributary_of") or rel.get("colony_of")
+        if o in code:
+            col[k] = 0.45 * col[k] + 0.55 * col[code[o]] * 1.1
+    col = np.clip(col, 0, 1)
+    pc = np.r_[col, np.zeros((1, 3), np.float32)]
+    lab = np.r_[pid, -1][ri]
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = (pc[np.where(lab >= 0, lab, len(po))] * 255).astype(np.uint8)
+    rgba[..., 3] = np.where(lab >= 0, 215, 0)
+    e = edges_of(lab) & (reg >= 0) & ((lab >= 0) | np.roll(lab >= 0, 1, 0) | np.roll(lab >= 0, 1, 1))
+    rgba[e] = (15, 15, 15, 235)
+    tiles.write_pyramid(rgba, out / "tiles" / "polities", MAX_Z, fmt="png", resample=Image.NEAREST)
+    big = [x for x in po if x["tier"] == "great"]
+    layers.append({"id": "polities", "group": grp, "name": "Polities", "kind": "imagery",
+                   "url": "tiles/polities/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[x["label"], "#%02x%02x%02x" % tuple((col[code[x["code"]]] * 255).astype(int))] for x in big]
+                   + [["vassals, tributaries and colonies: tinted toward their overlord", "#cccccc"],
+                      ["no colour: stateless land", "#444444"]]})
+    del rgba
+    # fallen empires: newest on top, each with its colour and a dark rim
+    ecol = _greedy_colors(len(emp), {}, 11)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    for k in range(len(emp)):                      # emp is oldest first
+        on = np.r_[ext[k], False][ri]
+        rgba[on, :3] = (ecol[k] * 255).astype(np.uint8)
+        rgba[on, 3] = 150
+        rim = edges_of(on.astype(np.int8)) & on
+        rgba[rim] = (25, 25, 25, 230)
+    tiles.write_pyramid(rgba, out / "tiles" / "empires", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "empires", "group": grp, "name": "Fallen empires", "kind": "imagery",
+                   "url": "tiles/empires/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[x["label"], "#%02x%02x%02x" % tuple((ecol[k] * 255).astype(int))] for k, x in enumerate(emp)]
+                   + [["overlaps: the later empire is drawn on top", "#cccccc"]]})
+    del rgba
+    # vertical realms
+    rcol = _greedy_colors(len(rea), {}, 5)
+    rl = np.r_[realm, -1][ri]
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = (np.r_[rcol, np.zeros((1, 3), np.float32)][np.where(rl >= 0, rl, len(rea))] * 255).astype(np.uint8)
+    rgba[..., 3] = np.where(rl >= 0, 220, 0)
+    e = edges_of(rl) & (rl >= 0)
+    rgba[e] = (15, 15, 15, 235)
+    tiles.write_pyramid(rgba, out / "tiles" / "realms", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "realms", "group": grp, "name": "Realms below and above", "kind": "imagery",
+                   "url": "tiles/realms/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[x["label"], "#%02x%02x%02x" % tuple((rcol[k] * 255).astype(int))] for k, x in enumerate(rea)]})
+    shutil.copy(S14 / "region_polities.json", out / "polities.json")
+    extra["polities"] = {"url": "polities.json", "grid": "region"}
+    return layers, extra
+
+
 def glacial_lake_weights(ST, latest):
     """Where the deep-zoom renderer may scatter small glacial lakes (weights 0..1).
 
@@ -1323,6 +1426,9 @@ def export(out, planet):
     rl_layers, rl_extra = export_religions(out, width, ST)
     climate_layers = rl_layers + climate_layers
     pp_extra.update(rl_extra)
+    po_layers, po_extra = export_polities(out, width, ST)
+    climate_layers = po_layers + climate_layers
+    pp_extra.update(po_extra)
     climate_inspect.update(pp_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
@@ -1353,7 +1459,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13", "s14") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -1433,6 +1539,7 @@ STAGE_MODULES = [
     ("peoples", s11_peoples),
     ("language families", s12_languages),
     ("religions", s13_religions),
+    ("polities", s14_polities),
 ]
 
 
@@ -1440,7 +1547,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12,13",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12,13,14",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path

@@ -1,0 +1,155 @@
+{
+ "polities": 681,
+ "great_polities": 15,
+ "mid_polities": 277,
+ "small_polities": 389,
+ "held_population_share": 0.867,
+ "held_land_share": 0.653,
+ "vassals_and_tributaries": 89,
+ "leagues": 8,
+ "colonies": 6,
+ "fallen_empires": 8,
+ "vertical_realms": 10,
+ "largest": [
+  [
+   "Polity 1 (empire, north Ēkudō)",
+   61269688,
+   6514214
+  ],
+  [
+   "Polity 2 (empire, central Selidō)",
+   55298955,
+   3841246
+  ],
+  [
+   "Polity 3 (empire, west Bēsadō)",
+   51312759,
+   2513511
+  ],
+  [
+   "Polity 4 (great kingdom, northeast Ēkudō)",
+   49565151,
+   1800386
+  ],
+  [
+   "Polity 5 (empire, northwest Ēkudō)",
+   48755231,
+   3582536
+  ],
+  [
+   "Polity 6 (empire, south Ēkudō)",
+   43822638,
+   4556935
+  ],
+  [
+   "Polity 7 (empire, southeast Ēkudō)",
+   39991489,
+   2753160
+  ],
+  [
+   "Polity 8 (Hunkhē hold, central Bēsadō)",
+   39524889,
+   3869347
+  ],
+  [
+   "Polity 9 (empire, southeast Ēkudō)",
+   39036001,
+   3063743
+  ],
+  [
+   "Polity 10 (empire, southwest Ēkudō)",
+   34869457,
+   2135373
+  ],
+  [
+   "Polity 11 (Berkapkhē hold, northwest Ēkudō)",
+   33317037,
+   1147830
+  ],
+  [
+   "Polity 12 (empire, west Bēsadō)",
+   31858632,
+   2812085
+  ],
+  [
+   "Polity 13 (feudal kingdom, southwest Ēkudō)",
+   28144986,
+   1046092
+  ],
+  [
+   "Polity 14 (Berkapkhē hold, northwest Ēkudō)",
+   24577987,
+   837282
+  ],
+  [
+   "Polity 15 (kingdom, northeast Ēkudō)",
+   24479623,
+   1289610
+  ]
+ ],
+ "structures": {
+  "Alakapkhē hold": 7,
+  "Berkapkhē hold": 4,
+  "Dalkhē hold": 2,
+  "Gulikhē hold": 14,
+  "Hanëkhē hold": 1,
+  "Hirkhē hold": 16,
+  "Hittup hold": 2,
+  "Hunkhē hold": 4,
+  "Lamhankhē hold": 1,
+  "Mulpik hold": 3,
+  "Nahkhē hold": 25,
+  "Nukhkhē hold": 17,
+  "Talkhē hold": 2,
+  "Watsipik hold": 1,
+  "chiefdom": 86,
+  "city-state": 33,
+  "colonial province": 2,
+  "colony": 2,
+  "corridor state": 1,
+  "domain of a power": 1,
+  "empire": 10,
+  "feudal kingdom": 41,
+  "great kingdom": 3,
+  "kingdom": 188,
+  "league of city-states": 8,
+  "mandala kingdom": 1,
+  "paramount chiefdom": 68,
+  "pastoral confederation": 8,
+  "principality": 129,
+  "refuge settlement": 1
+ },
+ "governments": {
+  "academy state": 3,
+  "aristocracy": 58,
+  "charter company": 1,
+  "chief and council": 83,
+  "citizens' democracy": 6,
+  "communal commune": 3,
+  "communal federation": 6,
+  "council of elders": 101,
+  "diarchy": 6,
+  "elective monarchy": 20,
+  "governor of the home state": 3,
+  "guild state": 7,
+  "hereditary monarchy": 114,
+  "khan and kurultai": 3,
+  "magocracy": 11,
+  "memory council": 28,
+  "merchant republic": 33,
+  "military state": 14,
+  "oligarchy of great houses": 28,
+  "pact of founding houses": 13,
+  "paramount chief": 55,
+  "regency for a child ruler": 5,
+  "rotating crown": 6,
+  "rule by a power": 1,
+  "rule by creditors": 3,
+  "rule by judges": 2,
+  "rule by lot": 3,
+  "rule by the dead": 3,
+  "sacred monarchy": 34,
+  "temple state": 10,
+  "theocracy": 18
+ }
+}
