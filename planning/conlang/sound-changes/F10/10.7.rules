@@ -1,0 +1,52 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Southern: final *-l became -n.
+l(?=[#\x20]) => n
+# 2. Register tones. Creaky vowels became high (á), breathy vowels low (à), and plain
+#    vowels after an aspirated stop high as well; all other vowels are mid (unmarked).
+Hi = á é í ó ú
+Lo = à è ì ò ù
+Asp = P T C K Ḱ Q
+{Vc} -> {Hi}
+{Vb} -> {Lo}
+{V} -> {Hi} / {Asp}_
+# 3. Final consonants: nasals became nasalization of the vowel (written -n); all other
+#    final consonants were lost. Syllables are now open.
+[mŋ](?![aeiouáéíóúàèìòù]) => n
+[lrsqk](?![aeiouáéíóúàèìòù]) =>
+# 4. Aspiration was lost: *ph *th *ch *kh *khw *qh > p t c k kw k; *q > k; *x > h.
+P -> p
+T -> t
+C -> c
+K -> k
+Ḱ -> ḱ
+Q -> k
+q -> k
+x -> h
+# 5. *s became h, and then *c lost its stop and became s.
+s -> h
+c -> s
+# --- Spelling ---
+ḱ -> kw
+ǵ -> gw
+ñ -> ny

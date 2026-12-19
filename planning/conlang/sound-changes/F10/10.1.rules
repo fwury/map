@@ -1,0 +1,65 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Upland: *khw lost its lip-rounding and fell together with *kh.
+Ḱ -> K
+# 2. Plain voiced *b *d became implosives, sucked inwards (as in Vietnamese and Sindhi).
+b -> ɓ
+d -> ɗ
+# 3. Labio-velars became double stops, closed at lips and velum at once: *kw > kp, *gw > gb.
+ḱ -> kp
+ǵ -> gb
+# 4. Uvulars left the back of the mouth: *q > glottal stop, *qh > x.
+q -> ʔ
+Q -> x
+# 5. The affricates moved forward: *c *ch *j > ts tsh dz.
+c -> ʦ
+C -> ʦʰ
+j -> ʣ
+# 6. Velars before front vowels became new palatal affricates c ch j (/tʃ tʃʰ dʒ/).
+Vel = k K g
+Pal = č Č ǰ
+Fr = e i ë ï ẽ ĩ
+{Vel} -> {Pal} / _{Fr}
+# 7. Prefix syncope: a plain (modal) *e *i *u in a verb prefix dropped when another
+#    prefix followed. Breathy and creaky prefixes kept their vowels, so hearsay and the
+#    dead level survive.
+([^\x20#\-aeiouäëïöüãẽĩõũ])[eiu]-(?=[^#\x20]*-) => \1-
+- -> 0
+# 8. Back vowels in plain voice moved up one step, a chain shift: *u > ʉ, then *o > u.
+#    Breathy and creaky *o *u stayed put.
+u -> ʉ
+o -> u
+# --- Spelling ---
+Vb2 = a̤ e̤ i̤ o̤ ṳ
+Vc2 = a̰ ḛ ḭ o̰ ṵ
+{Vb} -> {Vb2}
+{Vc} -> {Vc2}
+P -> ph
+T -> th
+K -> kh
+Č -> ch
+č -> c
+ǰ -> j
+ʦʰ -> tsh
+ʦ -> ts
+ʣ -> dz

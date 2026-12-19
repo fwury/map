@@ -1,0 +1,66 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Upland: *khw lost its lip-rounding and fell together with *kh.
+Ḱ -> K
+# 2. Northern: final *-s became a lateral fricative ł (/ɬ/).
+s(?=[#\x20]) => ł
+# 3. Breathy voice moved from the vowel to the consonant before it: plain stops became
+#    aspirated, voiced stops breathy-voiced (bh dh jh gh), and sonorants voiceless
+#    (hm hn hl hr hw hy ...). The vowel itself became plain.
+Cpl = p t c k ḱ q
+Cas = P T C K Ḱ Q
+Cvd = b d j g ǵ
+Cbr = bʱ dʱ jʱ gʱ ǵʱ
+Son = m n ñ ŋ l r w y
+Svl = hm hn hñ hŋ hl hr hw hy
+{Cpl} -> {Cas} / _{Vb}
+{Cvd} -> {Cbr} / _{Vb}
+{Son} -> {Svl} / _{Vb}
+{Vb} -> {V}
+# 4. Creaky voice became a glottal stop after the vowel: *bo'r > boʔr.
+([ãẽĩõũ]) => \1ʔ
+{Vc} -> {V}
+# 5. The mid vowels rose and merged with the high ones: *e > i, *o > u. Three vowels remain.
+e -> i
+o -> u
+# 6. Velars became uvular before a and u: *k *kh > q qh.
+Kv = k K
+Qv = q Q
+Bk = a u
+{Kv} -> {Qv} / _{Bk}
+# 7. The prefixes fused with the root.
+- -> 0
+# --- Spelling ---
+P -> ph
+T -> th
+C -> ch
+K -> kh
+Q -> qh
+Ḱ -> khw
+ḱ -> kw
+ǵʱ -> gwh
+ǵ -> gw
+bʱ -> bh
+dʱ -> dh
+jʱ -> jh
+gʱ -> gh

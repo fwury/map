@@ -333,3 +333,645 @@ The vocabulary is that of hill farmers in a temperate upland with cold winters: 
 - **Branch 10.4** (about 11 million, around 36°N 98°E) irrigates a fifth of its fields and has the largest stock of Hapkap croak-words.
 - **Branch 10.6** (about 5 million, in taiga around 33°N 105°E, 1,800 m up) has a rich vocabulary of snow. It merged the dead level with the rememberer level, on the grounds that the dead also outlive the living.
 - **Branch 10.12** (about 150 speakers, around 35°N 112°E) is the smallest. It keeps only two levels, rememberers and everyone else.
+
+## The branches
+
+The family is about 7,450 years old, as old as Afroasiatic or Indo-European. Its branches have drifted about as far apart as Semitic, Berber and Chadic, or as Greek, Irish and Hindi. A speaker of one branch cannot follow another, and some branches no longer look alike at all. One is tonal and isolating, like Vietnamese; one puts the verb last and its endings after it; one builds snow into its verbs. What still ties them together is a set of regular sound correspondences, the pronouns and numerals, the fossils of the old prefix chain, and above all the lifespan levels, which every branch remembers in some form, even the one that has given them up.
+
+On the 20 basic words in the table below, the most distant branches share between 40 and 55 %. On a longer list of 200 everyday words, scholars count 20 to 35 %. That is the Afroasiatic range.
+
+**Subgrouping.** The twelve branches fall into three groups. Each is defined by a sound change that all its members share and the others lack, and each also fits the map.
+
+```
+Proto-10 (about 7,450 years ago, around 26°N 99°E)
+├── Upland (about 6,300 years ago): *khw > kh
+│   ├── 10.1 (the homeland hills)
+│   └── Northern (about 5,600 years ago): final *-s > ł
+│       ├── 10.4
+│       ├── 10.12
+│       └── Eastern highland (about 4,800 years ago): no separate dead level
+│           ├── 10.6
+│           ├── 10.10
+│           └── 10.11
+├── Western (about 6,100 years ago): *q, *qh > k, kh
+│   ├── 10.2
+│   ├── 10.5
+│   └── 10.8
+└── Southern (about 5,900 years ago): final *-l > -n
+    ├── 10.3
+    ├── 10.7
+    └── 10.9
+```
+
+- **The Upland group** stayed in the hills around and north of the homeland.
+- **The Western group** went down the great river to the court cities and then southwest into drier country.
+- **The Southern group** went down into the tropical lowlands, where it met the Gulikhē.
+
+The three groups split within a few centuries of one another, soon after the family began to spread. That is why the tree has three main branches and not two.
+
+### Comparing the branches
+
+Twenty basic words. Forms marked † are not the old word but a replacement: a loan or a new coinage (see each branch). The regular reflex of the old word often survives in another sense. Tones in 10.2 are written with pitch numbers (⁵¹ is a fall from high to low). Accents in 10.7 are register tones: *á* high, *à* low, unmarked mid.
+
+| Meaning | Proto | 10.1 | 10.2 | 10.3 | 10.4 | 10.5 | 10.6 | 10.7 | 10.8 | 10.9 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| person | \**bahn* | *ɓa̤n* | *pan⁵¹* | *mbaan* | *ban* | *vən* | *bhan* | *bàn* | *bąna* | *pean* |
+| child | \**pi'n* | *pḭn* | *pin²¹* | *piʔ* | *pʼit* | *bɪn* | *siŋ* † | *pín* | *pene* | *pin* |
+| father | \**bo'm* | *ɓo̰m* | *tan²¹ khui³³* † | *paa* † | *bop* | *tata* † | *buʔm* | *pàye* † | *xala* † | *pang* † |
+| mother | \**ñe'n* | *ñḛn* | *nhien²¹* | *nyeʔ* | *ñet* | *ama* † | *ñiʔn* | *yòwe* † | *wele* † | *niem* † |
+| head | \**thu'r* | *thṵr* | *thui²¹* | *kaapo* † | *kʼup* † | *tʊr* | *thuʔr* | *bòtu* † | *thoro* | *thur* |
+| eye | \**ñil* | *ñil* | *nhiu³³* | *nyin* | *ñil* | *nyɪl* | *phiʔr* † | *nyin* | *nyili* | *ñin* |
+| hand | \**phal* | *phal* | *phau³³* | *pan* | *brakʼ* † | *pal* | *phal* | *pán* | *fala* | *pih* † |
+| bone | \**bo'r* | *ɓo̰r* | *poi²¹* | *mboʔ* | *bot* | *vɔr* | *buʔr* | *bó* | *bɔrɔ* | *puor* |
+| blood | \**ce'n* | *tsḛn* | *cien²¹* | *ceʔ* | *cʼet* | *jɛn* | *ciʔn* | *sén* | *kisi* † | *cen* |
+| heart | \**lohm* | *lo̤m* | *luom⁵¹* | *nuumo* † | *låm* | *sən* † | *hlum* | *lòn* | *lǫmo* | *luom* |
+| water | \**jel* | *dzel* | *kwat³³* † | *saawe* † | *zhel* | *zhɛl* | *jil* | *jen* | *jele* | *pung* † |
+| stone | \**bor* | *ɓur* | *kau³³* † | *mbo* | *kekʼ* † | *vɔr* | *bur* | *bo* | *boro* | *kep* † |
+| sun | \**sa'm* | *sa̰m* | *sam²¹* | *taayi* † | *lar* † | *kɪn* † | *gil* † | *tàyi* † | *sama* | *rot* † |
+| fire | \**khos* | *khus* | *khot³³* | *hewa* † | *koł* | *kɔs* | *qhuł* | *hewa* † | *xoso* | *kur* † |
+| night | \**jom* | *dzum* | *cuom²⁴* | *muuye* † | *zhom* | *zhɔn* | *ñuʔr* † | *mùye* † | *gomo* † | *cuom* |
+| dog | \**khwi* | *chi* | *xau³³pa³³* † | *kwi* | *tʼac* † | *xalpa* † | *khi* | *kwí* | *xwi* | *khwi* |
+| eat | \**gwel* | *gbel* | *cui²⁴* † | *ŋgwen* | *wel* | *wɛl* | *gwil* | *gwen* | *gwele* | *kwien* |
+| die | \**khoŋ* | *kpal rṵm* † | *ru²¹* † | *ŋoolu* † | *xorkʼwal* † | *yos* † | *bhur* † | *kwan ŋu* † | *sąna* † | *kan* † |
+| I | \**kam* | *kam* | *kam³³* | *kam* | *kʼam* | *gan* | *qam* | *kan* | *kama* | *ngon* † |
+| two | \**gwe* | *gbe* | *kwie²⁴* | *ŋgwe* | *we* | *wɛ* | *gwi* | *gwe* | *gwe* | *kwie* |
+
+The main regular correspondences:
+
+| Proto | 10.1 | 10.2 | 10.3 | 10.4 | 10.5 | 10.6 | 10.7 | 10.8 | 10.9 |
+|---|---|---|---|---|---|---|---|---|---|
+| \**p* | p | p | p | pʼ | b | p | p | p | p |
+| \**ph* | ph | ph | p | p | p | ph | p (high tone) | f | ph |
+| \**b* | ɓ | p (rising tone) | mb | b | v | b | b | b | p (+ diphthong) |
+| \**c* | ts | c | c | cʼ | j | c | s | c | c |
+| \**k* | k, c before *e i* | k | k | kʼ | g | k, q before *a u* | k | k | k |
+| \**q* | ʔ | k | k | qʼ | g | q | k | k | k |
+| \**khw* | kh, ch | f | kw | k | kw | kh, qh | kw (high tone) | xw | khw |
+| \**gw* | gb | kw | ŋgw | w | w | gw | gw | gw | kw |
+| \**s* (final) | s | -t | -h | -ł | s | -ł | lost | -s + echo vowel | -h |
+| \**l* (final) | l | -u | -n | l | l | l | -n (nasal vowel) | -l + echo vowel | -n |
+| breathy \**ah* | a̤ | falling tone ⁵¹ | aa (long) | a (lowered: \**oh* > å) | ə (tense) | onset aspirated | à (low tone) | ą (nasal) | ea (diphthong) |
+| creaky \**a'* | a̰ | low tone ²¹ | aʔ (final lost) | final sonorant > stop | a (merged) | aʔ (before the final) | á (high tone) | a (lowered: \**e'* > ɛ) | a (merged) |
+
+The three words \**bor* (stone), \**bohr* (mist) and \**bo'r* (bone) show the voice qualities at work in every branch: 10.1 *ɓur*, *ɓo̤r*, *ɓo̰r*; 10.2 *poi²⁴*, *poi⁵¹*, *poi²¹*; 10.3 *mbo*, *mboo*, *mboʔ*; 10.4 *bor*, *bår*, *bot*; 10.6 *bur*, *bhur*, *buʔr*; 10.7 *bo*, *bò*, *bó*; 10.8 *boro*, *bǫro*, *bɔrɔ*; 10.9 *puor* for all three. Only 10.5 and 10.9 lost the three-way contrast here: 10.5 merged stone and bone as *vɔr*, and 10.9 merged all three.
+
+### Branch 10.1
+
+*About 28 million speakers · centred near 26°N 101°E, the homeland hills · temperate broadleaf forest, with taiga in the high north and subtropical forest in the south; about 950 m up, 1,440 mm of rain · Proto-10.1 spoken about 3,600 years ago · hill farmers of millet, beans and barley, with some irrigated valleys*
+
+The largest branch never left the homeland. Its speakers kept the three voice qualities, the hearsay prefix and all four lifespan levels, and scholars lean on it more than on any other branch to rebuild the proto-language. It is conservative in what it kept, not in how it sounds: its stops and its verbs have changed a great deal.
+
+**Sound changes.**
+1. *\*khw* lost its lip-rounding and fell together with *\*kh* (shared with the whole Upland group).
+2. Plain voiced *\*b* and *\*d* became **implosives**, *ɓ* and *ɗ*, made by drawing air inwards with the larynx (as in Vietnamese and Sindhi).
+3. The labio-velars became **double stops**, closed at the lips and the soft palate at once: *\*kw* > *kp*, *\*gw* > *gb* (as in Yoruba).
+4. The uvulars left the back of the mouth: *\*q* became a glottal stop *ʔ*, and *\*qh* became *x*.
+5. The affricates moved forward: *\*c, \*ch, \*j* > *ts, tsh, dz*.
+6. *k, kh, g* before *e* and *i* became new *c, ch, j* (/tʃ tʃʰ dʒ/), filling the gap left by step 5.
+7. **Prefix syncope**: a plain *e, i* or *u* in a verb prefix dropped when another prefix followed. Breathy and creaky prefixes kept their vowels, which is why the hearsay prefix and the dead level survived. Verbs now begin with clusters such as *sk-*, *xr-* and *ŋats-*, which the proto-language did not allow.
+8. In plain voice the back vowels moved up one step: *\*u* > *ʉ*, then *\*o* > *u*. Breathy and creaky *o* and *u* stayed put: *\*bor* > *ɓur* (stone), but *\*bo'r* > *ɓo̰r* (bone).
+
+**Grammar.** Verb first, then subject and object, as in the proto. The big change is **fusion**. Once syncope had stripped the vowels from the prefix chain, the prefixes ran together into blocks that can no longer be cut cleanly. *Skats-* is "I to you, speaking to one who will outlive me", in one piece; *ŋats-* is "you, to one who will die first". Linguists call such fused markers *portmanteaus*. The language went from agglutinative to fusional in its verbs, while its nouns stayed simple.
+
+The hearsay form is still breathy voice on the subject prefix. In 10.1 it does even more work than before, because syncope made breathy prefixes the only ones that never lose their vowel:
+
+| 10.1 | Gloss | Translation |
+|---|---|---|
+| *Wusʉgbel nʉŋ phiŋ.* | 3SG.PFV.eat man millet | The man ate the millet. |
+| *Wo̤sʉgbel nʉŋ phiŋ.* | 3SG.HEARSAY.PFV.eat man millet | The man ate the millet, they say. |
+| *Skatsɓaŋul.* | OUTLIVE.1SG>2SG.FUT.serve | I will serve you (to one who will outlive me). |
+| *Xraxasʉkpal.* | NEG.3PL.UPHILL.PFV.go | They did not go up. |
+
+**New words.** The branch's southern sub-branch (10.1.1) reaches subtropical and even tropical forest, its northern one (10.1.2) taiga at 1,600 m. Rice came up from the south with its Gulikhē name, *ʔunu* (Proto-9 \**ʼunu*, marsh grain). The northern hills coined *chḭl-ɓur* "glacier", literally "ice-stone". The word for "die" was replaced by a phrase, *kpal rṵm*, "go to the dead". The old verb \**khoŋ* survives as *khuŋ*, but only of animals and crops.
+
+**Speech and use.**
+- The four levels are used much as in the proto-language. In the old farmhouses of the homeland, households speak to their [[aruseli]] at the hearth in the rememberer level. An Aruseli lives two or three centuries and will remember the family after its members are dead. To use the peer level to one is an insult that is believed to drive it from the house.
+- A plain-voiced report is still a claim to have seen the thing. Village courts still ask a witness to repeat a statement "in a plain voice".
+
+| Proto | 10.1 | Meaning |
+|---|---|---|
+| \**bahn* | *ɓa̤n* | person |
+| \**nuŋ* | *nʉŋ* | man |
+| \**ña'l* | *ña̰l* | woman |
+| \**bo'm* | *ɓo̰m* | father |
+| \**bo'r* | *ɓo̰r* | bone |
+| \**bohr* | *ɓo̤r* | mist |
+| \**bor* | *ɓur* | stone |
+| \**lohm* | *lo̤m* | heart |
+| \**khwen* | *chen* | ear |
+| \**keŋ* | *ceŋ* | foot |
+| \**gel* | *jel* | sky |
+| \**gwaŋ* | *gbaŋ* | river |
+| \**jel* | *dzel* | water |
+| \**cil* | *tsil* | younger sibling |
+| \**qahs* | *ʔa̤s* | snow |
+| \**khi'm* | *chḭm* | day |
+| \**qa'r* | *ʔa̰r* | sickle |
+| \**sa'm* | *sa̰m* | sun |
+| \**ñu'r* | *ñṵr* | the great moon; a month; 35 |
+| \**kwal* | *kpal* | go |
+| \**ce'm* | *tsḛm* | watch, attend to |
+| \**khwi'n* | *chḭn* | remember |
+| \**qhoq* | *xuʔ* | irrigation channel (Hapkap loan) |
+
+### Branch 10.2
+
+*About 15 million speakers · centred near 30°N 86°E, nearest to the old court cities of the great river · broadleaf forest and Mediterranean scrub, with hot and cold desert at the edges; about 1,000 mm of rain · Proto-10.2 spoken about 4,300 years ago · farmers, a fifth of them on irrigated land, and many in the trades of the court towns*
+
+This is the branch of the courts, and it has changed the most of all. Its words are single syllables with tones, it has almost no prefixes left, and it puts the subject first. It looks like a different family from 10.1 until the correspondences are worked out.
+
+**Sound changes.**
+1. *\*q* and *\*qh* fell together with *\*k* and *\*kh* (shared with the Western group).
+2. **Tonogenesis** (the birth of tones). Each syllable took a pitch from its vowel: creaky became a low tone (²¹), breathy a falling tone (⁵¹), plain a mid tone (³³). Vietnamese got some of its tones the same way.
+3. A plain syllable after a voiced stop was said lower at the start and became a rising tone (²⁴). Then the voiced stops lost their voice: *\*b, \*d, \*j, \*g, \*gw* > *p, t, c, k, kw*. So *\*bor* "stone" became *poi²⁴*, apart from *poi⁵¹* "mist" and *poi²¹* "bone" only by tone.
+4. *\*khw* became *f*; *\*ch* became *s*.
+5. *e* and *o* broke into the diphthongs *ie* and *uo* in open syllables and before nasals.
+6. Final consonants weakened: *\*-r* > *-i*, *\*-l* > *-u*, *\*-s* > *-t*.
+
+The result has four tones, and most words are one syllable of the shape CV, CVN or CVi/u.
+
+**Grammar.** The language is now **isolating**: words do not change form, and grammar is done by word order and separate small words.
+- **The prefix chain fell apart.** Sound change made every prefix a full syllable with its own tone, and they came loose as separate particles: aspect (*su³³* completed, *pa²⁴* future, *lie³³* habitual), negation (*xi³³*), direction (*xa³³* up, *mu³³* down).
+- **Subject first.** With the subject prefix detached, the noun subject moved to the front as a topic, and the order became subject–verb–object. In a plain statement the old subject prefix is dropped when a noun subject is present. It survives in one place: as *wuo⁵¹*, with the falling tone of hearsay. The proto-language's hearsay prefix is thus the only person marker the language still uses with a noun subject.
+- **The addressee moved to the end.** The addressee prefixes became particles at the end of the sentence, like the polite particles of Thai.
+
+| 10.2 | Gloss | Translation |
+|---|---|---|
+| *Nung³³ su³³ cui²⁴ phing³³.* | man PFV eat millet | The man ate the millet. |
+| *Nung³³ wuo⁵¹ su³³ cui²⁴ phing³³.* | man 3SG.HEARSAY PFV eat millet | The man ate the millet, they say. |
+| *Khui³³ su³³ thin³³ sie³³.* | lord PFV come OUTLIVE | The lord has come (to one who will outlive me). |
+
+**The levels grew.** At court the levels did not fade; they multiplied. The rememberer level split in two. The old particle *sie³³* is now used to children, heirs and the long-lived in general. A new, higher particle *ciem²¹* (from \**ce'm* "watch") is used to the [[wimkhe]], the gods and the ruler. It comes from the court greeting \**se-ka-ce-ce'm* "I watch you", which servants once said before every sentence to a Wimkhē and which wore down to a closing word. With peers (no particle), *nga³³* to leavers and *ru²¹* to the dead, that makes five levels.
+
+The court also built a **respect vocabulary**, as Javanese and Korean did. The old verb *kweu²⁴* "eat" is now used only of animals and of oneself. Of anyone else one says *cui²⁴*, "receive" (\**jur* "take"). One's father is *tan²¹ khui³³*, "lord of the house". To die is *ru²¹*, the old dead-level prefix made into a verb: "to go over to the dead".
+
+**New words.**
+- Irrigation words from the [[hapkap]] of the river channels: *khok³³* "channel", *kwok²⁴kwok²⁴* "weir", *pok²¹* "offering at the water's edge".
+- From the scattered branches of [[langfam-461n-0234e|Family 1]] (1.11, 1.12, 1.14), whose speakers live among 10.2's: *kwat³³* "water", which replaced the old word in everyday speech (Proto-1 \**kʷas*), *kau³³* "stone" (\**kal*) and *xau³³pa³³* "dog" (\**xalpa*), one of the branch's few two-syllable words.
+- *Pan⁵¹ ngeu³³*, the Wimkhē, keeps the proto-language's "people of light".
+
+**Speech and use.**
+- Court speech is a career. Scribes and stewards learn the five particles and the respect words as a craft, and a wrong particle to a Wimkhē can end a post.
+- Hearsay etiquette survives in the tone. Gossip is called "falling talk", and a falling-tone report given in court is not accepted as evidence.
+
+| Proto | 10.2 | Meaning |
+|---|---|---|
+| \**bahn* | *pan⁵¹* | person |
+| \**nuŋ* | *nung³³* | man |
+| \**ña'l* | *nhau²¹* | woman |
+| \**bo'r* | *poi²¹* | bone |
+| \**bohr* | *poi⁵¹* | mist |
+| \**phal* | *phau³³* | hand |
+| \**khwen* | *fien³³* | ear |
+| \**lohm* | *luom⁵¹* | heart |
+| \**sahn* | *san⁵¹* | breath |
+| \**gwaŋ* | *kwang²⁴* | river |
+| \**khi'm* | *khim²¹* | day |
+| \**phiŋ* | *phing³³* | millet |
+| \**ka's* | *kat²¹* | barley |
+| \**gwis* | *kwit²⁴* | pig |
+| \**thol* | *thou³³* | ox |
+| \**qhur* | *khui³³* | lord |
+| \**ta'n* | *tan²¹* | house |
+| \**thin* | *thin³³* | come |
+| \**thum* | *thum³³* | say |
+| \**ce'm* | *ciem²¹* | watch, attend to |
+| \**khwi'n* | *fin²¹* | remember |
+| \**seŋ* | *sieng³³* | you (to one who will outlive me) |
+| \**ru'm* | *rum²¹* | you (to the dead) |
+
+### Branch 10.3
+
+*About 11.5 million speakers · centred near 18°N 103°E · tropical dry forest and savanna, about 230 m up, 23 °C, 1,070 mm of rain · Proto-10.3 spoken about 4,000 years ago · rain-fed farmers of the lowlands, on the Gulikhē border*
+
+The branch went down from the hills into the tropical lowlands and spent four thousand years beside the [[gulikhe]]. It is the core member of the equatorial language area on the family's side: long vowels, a slow even tempo, and a borrowed habit of stretching the verb.
+
+**Sound changes.**
+1. Final *\*-l* became *-n* (shared with the Southern group).
+2. **Breathy vowels became long vowels**: *\*bahn* > *mbaan* "person". This happened under Gulikhē influence, whose languages have three vowel lengths.
+3. Creaky vowels closed with a glottal stop, which swallowed any final consonant: *\*bo'r* > *mboʔ* "bone", *\*ta'n* > *taʔ* "house".
+4. Final *\*-r* was lost, and final *\*-s* weakened to *-h*.
+5. Voiced stops became **prenasalized**: *\*b, \*d, \*j, \*g, \*gw* > *mb, nd, nj, ŋg, ŋgw*.
+6. Aspiration was lost; *\*q* merged with *k*; *\*x* became *h*.
+
+Step 3 caused many mergers. Father (\**bo'm*) and bone (\**bo'r*) both became *mboʔ*. House (\**ta'n*) and debt (\**ta'm*) both became *taʔ*, which villagers say is only right. The word for father was replaced by the Gulikhē *paa*.
+
+**Grammar.** The prefixes stayed: the branch is still agglutinative and prefixing. But the order changed, and vowel length took on two jobs.
+- **Topic first.** Gulikhē speech is topic-prominent and subject–verb–object. 10.3 put the topic of the sentence (usually the subject) before the verb, which still agrees with it through its prefix. The order is now subject–verb–object.
+- **Hearsay by length.** Because breathy became long, the hearsay prefix is now a long vowel: *wo-* "he" but *woo-* "he, they say".
+- **Ongoing action by length.** From the Gulikhē the branch took the iconic rule that a longer vowel means a longer action. Lengthening the root vowel makes an action ongoing or repeated: *ŋgwen* "eat", *ŋgween* "keep eating". The length belongs to different slots: on the subject prefix it means hearsay, on the root it means duration.
+
+| 10.3 | Gloss | Translation |
+|---|---|---|
+| *Nuŋ wo-su-ŋgwen piŋ.* | man 3SG-PFV-eat millet | The man ate the millet. |
+| *Nuŋ woo-su-ŋgwen piŋ.* | man 3SG.HEARSAY-PFV-eat millet | The man ate the millet, they say. |
+| *Nuŋ wo-ŋgween piŋ.* | man 3SG-eat.ONGOING millet | The man is eating and eating millet. |
+
+All four lifespan levels survive as prefixes (*se-*, none, *ŋa-*, *ruʔ-*). The Gulikhē live about as long as humans, so a farmer speaks to a Gulikhē neighbour as a peer.
+
+**New words.** The tropical lowland needed a new vocabulary, and much of it came from the Gulikhē. Their loans stand out because they have two syllables, which almost no native word has: *taayi* "sun", *muuye* "night", *hewa* "fire" (Proto-9 \**ḥewa*), *saawe* "water", *nuumo* "heart", *kaapo* "head", *paa* "father", *ŋoolu* "pool". The swap of such basic words is the mark of long bilingualism: many 10.3 villages were half Gulikhē. To die is *ŋoolu*, "to go to the pool", after the Gulikhē belief that the dead live below still water. The old \**qahs* "snow" survives as *kaah* "hail".
+
+**Speech and use.**
+- The equatorial tempo: speech is slow, and to speak fast is rude, "the talk of hill people".
+- The dead level is used at still pools, where 10.3 farmers, like their Gulikhē neighbours, speak to the dead below the surface.
+- Oaths are sworn with a long breath on the last word, an imitation of the Gulikhē hot-breath oath.
+
+| Proto | 10.3 | Meaning |
+|---|---|---|
+| \**bahn* | *mbaan* | person |
+| \**nuŋ* | *nuŋ* | man |
+| \**pi'n* | *piʔ* | child |
+| \**bo'r* | *mboʔ* | bone |
+| \**bohr* | *mboo* | mist |
+| \**bor* | *mbo* | stone |
+| \**ñil* | *nyin* | eye |
+| \**phal* | *pan* | hand |
+| \**qahs* | *kaah* | snow |
+| \**phu'n* | *puʔ* | rain |
+| \**muhs* | *muuh* | cloud |
+| \**tahm* | *taam* | ash |
+| \**phiŋ* | *piŋ* | millet |
+| \**gwis* | *ŋgwih* | pig |
+| \**ta'n* | *taʔ* | house |
+| \**ta'm* | *taʔ* | debt |
+| \**thin* | *tin* | come |
+| \**gwel* | *ŋgwen* | eat |
+| \**yohs* | *yooh* | sleep |
+| \**li'm* | *liʔ* | sing |
+| \**kam* | *kam* | I |
+| \**sor* | *so* | three |
+
+### Branch 10.4
+
+*About 10.9 million speakers · centred near 36°N 98°E, the family's northern edge · broadleaf forest, taiga and Mediterranean scrub, with cold desert to the south; 8.5 °C, 640 mm of rain · Proto-10.4 spoken about 3,900 years ago · farmers, a fifth of them on irrigated land*
+
+The northern branch faces another language area. To its north lies [[langfam-428n-0576e|Family 7]]'s eastern branch (7.2), and inside its range live the herders of [[langfam-434n-1217e|Family 18]]'s branch 18.5. Both put the verb last and add endings after it, and Family 7 has ejectives. Under their influence 10.4 turned the family's grammar inside out: verb-final, suffixing and partly ergative.
+
+**Sound changes.**
+1. *\*khw* > *kh* (Upland).
+2. Final *\*-s* became *ł*, a lateral fricative like Welsh *ll* (shared with the Northern group).
+3. The plain voiceless stops became **ejectives**, said with a closed glottis and a popping release: *\*p, \*t, \*c, \*k, \*kw, \*q* > *pʼ, tʼ, cʼ, kʼ, kʼw, qʼ*. This is a Family 7 sound.
+4. After a creaky vowel, a final sonorant hardened into a stop: *\*-m* > *-p*, *\*-n, \*-l, \*-r* > *-t*, *\*-ŋ* > *-k*. Then creaky voice was lost: *\*bo'r* > *bot* "bone".
+5. Breathy vowels lost their murmur and dropped one step: *\*eh* > *æ*, *\*ih* > *e*, *\*oh* > *å*, *\*uh* > *o*: *\*bohr* > *bår* "mist".
+6. Aspiration was lost, so the old aspirates are now the plain stops, against the ejectives.
+7. *\*j* became *zh*, and *\*gw* became *w*.
+8. The old prefixes fused with the root.
+
+Because of step 4, the branch is full of words ending in stops, which the proto-language allowed only in Hapkap croak-words.
+
+**Grammar.**
+- **The prefixes died and suffixes grew.** In the old verb-first order a pronoun subject came straight after the verb. These pronouns fused with it as endings: *wel-kʼam* "I eat" (\**kam*), *wel-tʼel* "you eat". Auxiliary verbs after the verb became more endings: *-koŋ* (completed, from \**khoŋ* "die", through "be finished") and *-kʼwal* (future, from \**kwal* "go"). The old prefixes survive only frozen inside some verbs.
+- **Verb last.** Under the pressure of the neighbours the noun subject and object moved before the verb, and the prepositions became postpositions: subject–object–verb.
+- **Split ergativity**, as in Family 7. In the completed aspect the subject of a transitive verb is marked with *-xor* (from \**xor* "from": "the millet was eaten from the man"). In other aspects it is unmarked. The same path from "from" to an agent marker is known on Earth.
+- **Hearsay** could no longer be marked by breathy voice. It is now the suffix *-tum*, from \**thum* "say".
+- **Two levels and a silence.** The addressee became a suffix at the end of the verb: *-seŋ* for rememberers, nothing for peers, *-ŋan* for leavers. The dead level is gone. The dead are not spoken to at all, but spoken of in the third person at their graves, a habit scholars link to Family 7's ghost-fear.
+
+| 10.4 | Gloss | Translation |
+|---|---|---|
+| *Nuŋ piŋ wel.* | man millet eat | The man eats millet. |
+| *Nuŋ-xor piŋ wel-koŋ.* | man-ERG millet eat-PFV | The man ate the millet. |
+| *Nuŋ-xor piŋ wel-koŋ-tum.* | man-ERG millet eat-PFV-HEARSAY | The man ate the millet, they say. |
+| *Qur tin-koŋ-seŋ.* | lord come-PFV-OUTLIVE | The lord has come (to one who will outlive me). |
+
+**New words.**
+- The family's largest stock of Hapkap croak-words, because this is the branch that irrigates nearest the old channels: *qoqʼ* "channel", *wokʼwokʼ* "weir", *boqʼ* "offering", and dozens more for parts of the channel, the seasons of water and the moods of the Hapkap. Most end in an ejective, which suits the branch's sound.
+- From Family 7: *kʼup* "head", *brakʼ* "hand", *kekʼ* "stone", *lar* "sun" and *tʼac* "dog". Several of these are basic words, a sign of long intermarriage on the border.
+- To die is *xor-kʼwal*, "go away from". The old \**khoŋ* became the completed suffix and is no longer felt as "die".
+- 10.4 counts grain and water shares in tens, after Family 7's markets, but keeps the 5-7-11 calendar.
+
+**Speech and use.**
+- Water bargains with the Hapkap are spoken almost entirely in croak-words, with 10.4 endings attached.
+- The hearsay suffix *-tum* is obligatory in court and in water disputes. A plain verb is a sworn claim to have seen the thing.
+
+| Proto | 10.4 | Meaning |
+|---|---|---|
+| \**bahn* | *ban* | person |
+| \**pi'n* | *pʼit* | child |
+| \**ña'l* | *ñat* | woman |
+| \**bo'm* | *bop* | father |
+| \**bo'r* | *bot* | bone |
+| \**bohr* | *bår* | mist |
+| \**thos* | *toł* | mountain |
+| \**qahs* | *qʼał* | snow |
+| \**muhs* | *moł* | cloud |
+| \**jel* | *zhel* | water |
+| \**gwaŋ* | *waŋ* | river |
+| \**gwis* | *wił* | pig |
+| \**ka's* | *kʼał* | barley |
+| \**ta'm* | *tʼap* | debt |
+| \**phor* | *por* | judge |
+| \**gwel* | *wel* | eat |
+| \**thum* | *tum* | say |
+| \**xor* | *xor* | from |
+| \**qhoq* | *qoqʼ* | irrigation channel (Hapkap loan) |
+| \**gwokgwok* | *wokʼwokʼ* | sluice, weir (Hapkap loan) |
+| \**bo'q* | *boqʼ* | offering at the water's edge (Hapkap loan) |
+
+### Branch 10.5
+
+*About 5.7 million speakers · centred near 19°N 91°E · Mediterranean scrub, broadleaf forest, steppe and thornscrub; 18 °C, 650 mm of rain · Proto-10.5 spoken about 3,500 years ago · farmers and irrigators, with a fifth herding cattle and goats*
+
+The branch moved southwest into drier, open country. It kept the verb first and the prefixes, but the voice qualities became vowel qualities, and those now spread through the whole word.
+
+**Sound changes.**
+1. *\*q, \*qh* > *k, kh* (Western).
+2. **Voice quality became vowel quality.** Plain and creaky vowels became *lax* (said with a slack tongue root): *a ɛ ɪ ɔ ʊ*. Breathy vowels, said with a lowered larynx, became *tense*: *ə e i o u*.
+3. **Dominant vowel harmony.** One tense vowel anywhere in a word makes every vowel in it tense. Kalenjin and other Nilotic languages have the same kind of harmony.
+4. **A chain shift of the stops**, in three steps. The voiced stops became fricatives (*\*b, \*d, \*j, \*g, \*gw* > *v, z, zh, gh, w*). Then the plain stops became voiced (*\*p, \*t, \*c, \*k, \*kw* > *b, d, j, g, gw*). Then the aspirates lost their aspiration (*\*ph, \*th, \*ch, \*kh, \*khw* > *p, t, c, k, kw*). Each series moved into the place the one before had left, much as in Grimm's law in Germanic.
+5. Final *\*-m* merged with *-n*.
+
+**Grammar.** Verb–subject–object and prefixing, as in the proto. Two things are new.
+- **Hearsay became a whole-word harmony.** The breathy hearsay prefix became tense, and by harmony it turns the whole verb tense: *wɔ-sʊ-wɛl* "he ate", *wo-su-wel* "he ate, they say". A verb whose root is already tense cannot show the contrast: *gə-su-yos* is both "I slept" and "I slept, they tell me". Speakers add *tʊn* "they say" when it matters.
+- **Unwilled acts.** In the proto-language, the hearsay form of "I" was used of things done unawares. In 10.5 this grew into a new system. An act that happens to the speaker, not one the speaker does, takes the **object** prefix as its subject: *bi-su-yos* "sleep came over me", against *gə-su-yos* "I lay down to sleep". Linguists call this *active–stative* alignment. It is used with sleeping, falling, fainting, forgetting and being possessed.
+
+| 10.5 | Gloss | Translation |
+|---|---|---|
+| *Wɔ-sʊ-wɛl nʊŋ pɪŋ.* | 3SG-PFV-eat man millet | The man ate the millet. |
+| *Wo-su-wel nʊŋ pɪŋ.* | 3SG.HEARSAY-PFV-eat man millet | The man ate the millet, they say. |
+| *Bɪ-sʊ-kɔŋ.* | 1SG.UNWILLED-PFV-die | I fainted (literally "death took me"). |
+
+**New words.**
+- Herding words for the steppe: *tɔl* (ox) became the word for any cattle, *mɛr* (goat) took in sheep, and a new set of words for brands, wells and grazing rounds was coined.
+- From the Family 1 villages nearby: the nursery words *tata* "father" and *ama* "mother", which pushed out the old kin terms, and *xalpa* "dog". Because 10.5 borrowed them after its chain shift, they keep their *p* and *t* unvoiced.
+- *Kɪn*, from \**khi'm* "day", now means "sun", and *sən*, from \**sahn* "breath", means "heart". To die is *yos*, "to sleep". The new word for "sleep" is *nyʊm*, from Proto-1 \**ňum-*.
+
+**Speech and use.**
+- The levels are kept, and herders extend them to beasts. An old ox is spoken to in the leaver level, a young bull in the rememberer level.
+- The unwilled forms matter in law: a cattle-killing confessed with *bɪ-* ("it happened to me") is treated as an accident.
+
+| Proto | 10.5 | Meaning |
+|---|---|---|
+| \**bahn* | *vən* | person |
+| \**nuŋ* | *nʊŋ* | man |
+| \**pi'n* | *bɪn* | child |
+| \**bo'r* | *vɔr* | bone |
+| \**bohr* | *vor* | mist |
+| \**bor* | *vɔr* | stone |
+| \**gam* | *ghan* | elder brother |
+| \**dum* | *zʊn* | mother's brother |
+| \**tam* | *dan* | hill field, terrace |
+| \**thol* | *tɔl* | ox |
+| \**me'r* | *mɛr* | goat |
+| \**gwis* | *wɪs* | pig |
+| \**qa'r* | *gar* | sickle |
+| \**phiŋ* | *pɪŋ* | millet |
+| \**kwal* | *gwal* | go |
+| \**gwel* | *wɛl* | eat |
+| \**yohs* | *yos* | sleep |
+| \**ye* | *yɛ* | be |
+| \**kam* | *gan* | I |
+| \**bel* | *vɛl* | week; five |
+| \**tun* | *dʊn* | one |
+| \**sahl* | *səl* | yellow |
+
+### Branch 10.6
+
+*About 4.9 million speakers · centred near 33°N 105°E, 1,800 m up · taiga (two-thirds) and broadleaf forest; 3 °C, 1,300 mm of rain · Proto-10.6 spoken about 3,300 years ago · hill farmers of the cold forest, beside the sky-burial grounds of the Berepkhē*
+
+The coldest and highest branch. It has only three vowels, a heavy, consonant-laden sound, a large vocabulary for snow, and verbs that swallow their nouns.
+
+**Sound changes.**
+1. *\*khw* > *kh* (Upland).
+2. Final *\*-s* > *ł* (Northern).
+3. **Breathy voice moved to the consonant before it.** Plain stops became aspirated, voiced stops breathy-voiced (*bh, dh, jh, gh*), and sonorants voiceless (*hm, hn, hl, hw, hy*). The vowel became plain: *\*bahn* > *bhan* "person", *\*lohm* > *hlum* "heart", *\*muhs* > *hmuł* "cloud".
+4. Creaky voice became a glottal stop after the vowel: *\*bo'r* > *buʔr* "bone".
+5. The mid vowels rose and merged with the high ones: *\*e* > *i*, *\*o* > *u*. Only *a, i, u* remain.
+6. *k* and *kh* became uvular *q, qh* before *a* and *u*: *\*kam* > *qam* "I", *\*khun* > *qhun* "oak".
+7. The prefixes fused with the root.
+
+**Grammar.**
+- **Noun incorporation.** Nouns for snow, ice, wood and the hill field are built into the verb, between the aspect and the root: *wu-su-qhas-cir* "he snow-dug", "he dug out of the snow". The incorporated noun is the generic thing; a separate noun object is a particular one. Earth's incorporating languages (Chukchi, Mohawk) work the same way. The branch is now polysynthetic in its verbs.
+- **Verb–object–subject.** Since incorporated objects sit inside the verb, a free object stays next to the verb too, and the subject moves to the end.
+- **Hearsay by aspiration.** The hearsay prefix is now marked on its consonant: *wusugwil* "he ate", *hwusugwil* "he ate, they say".
+- **Three levels.** The branch merged the dead level with the rememberer level, on the grounds that the dead also outlive the living. This goes with its funeral custom. The 10.6 villages give their dead to the [[berepkhe]], who eat them on the burial grounds of the plateau and so, it is believed, free them to rise as mist. The dead are not under the ground but in the air, still present, and they are addressed as rememberers.
+
+| 10.6 | Gloss | Translation |
+|---|---|---|
+| *Wusugwil phiŋ nuŋ.* | 3SG.PFV.eat millet man | The man ate the millet. |
+| *Hwusugwil phiŋ nuŋ.* | 3SG.HEARSAY.PFV.eat millet man | The man ate the millet, they say. |
+| *Wusuqhascir nuŋ.* | 3SG.PFV.snow.dig man | The man dug through the snow. |
+
+**New words.**
+- Snow: *qhał* (\**qahs*) is snow in general, and the branch has more than forty words built on it and on *khir* "frost" and *khiʔl* "ice": crusted snow, snow that will bear a man, snow that hides a stream, snow-light at night.
+- To die is *bhur*, "to become mist" (\**bohr* "mist"), after the belief above.
+- *Siŋ* "child" comes from the rememberer pronoun \**seŋ*: since every child is spoken to as one who will outlive you, the word for "you" became the word for "child".
+- *Phiʔr* "eye" comes from \**phi'r* "see"; *gil* (\**gel* "sky") now means "sun"; *ñuʔr* "moon" also means "night".
+- From the Berepkhē, who cannot speak, the branch took no words but a sign: an open palm turned down over the dead, now part of every 10.6 funeral.
+
+**Speech and use.**
+- Snow talk is a craft. Before a winter journey the elders "name the snow", listing what they expect on the road, and the young repeat it.
+- Because the dead are addressed as rememberers, a mourner and a child are spoken to in the same level. Funeral songs often play on this.
+
+| Proto | 10.6 | Meaning |
+|---|---|---|
+| \**bahn* | *bhan* | person |
+| \**bo'r* | *buʔr* | bone |
+| \**bohr* | *bhur* | mist |
+| \**lohm* | *hlum* | heart |
+| \**muhs* | *hmuł* | cloud |
+| \**qahs* | *qhał* | snow |
+| \**kher* | *khir* | frost |
+| \**khi'l* | *khiʔl* | ice |
+| \**fu'r* | *fuʔr* | wind |
+| \**thos* | *thuł* | mountain |
+| \**ŋur* | *ŋur* | forest |
+| \**khun* | *qhun* | oak; acorn |
+| \**yaŋ* | *yaŋ* | tree |
+| \**tahm* | *tham* | ash |
+| \**sahn* | *san* | breath |
+| \**seŋ* | *siŋ* | you (to one who will outlive me) |
+| \**ru'm* | *ruʔm* | you (to the dead) |
+| \**ŋan* | *ŋan* | you (to one who will die first) |
+| \**khwi'n* | *khiʔn* | remember |
+| \**kwal* | *kwal* | go |
+
+### Branch 10.7
+
+*About 4 million speakers · centred near 6°N 102°E, the family's southern edge · tropical dry forest and savanna; 26 °C, 1,060 mm of rain · Proto-10.7 spoken about 3,000 years ago · rain-fed farmers, with a few herders*
+
+The branch went furthest south, almost to the equator, between the Gulikhē to the east and the [[langfam-007s-0980e|Alakapkhē (Family 21)]] to the west. Like Family 21 it has register tones, and its syllables are open, so its speech sounds quite unlike the clipped, consonant-heavy hill branches.
+
+**Sound changes.**
+1. Final *\*-l* > *-n* (Southern).
+2. **Register tones.** Creaky vowels became high (*á*), breathy vowels low (*à*), and plain vowels after an aspirated stop high as well. All others are mid. Unlike 10.2, it has level tones only, the pattern of Family 21.
+3. Final nasals became nasalization of the vowel (written *-n*). All other final consonants were lost. Every syllable is now open.
+4. Aspiration was lost (leaving its trace in the high tone); *\*q* merged with *k*; *\*x* became *h*.
+5. *\*s* became *h*, and then *\*c* lost its stop and became *s*.
+
+**Grammar.**
+- **Case prefixes.** In the proto-language prepositions came before nouns. In 10.7 they lost their stress and fused with the noun as prefixes, so the branch now has a small case system on the front of the noun, which is rare on Earth: *bi-tán* "in the house", *lan-tó* "to the mountain", *ho-gwan* "from the river", *de-bàn* "with a person".
+- **Verb first** still, with the prefix chain intact: subject, object, aspect and direction prefixes, and a hearsay form marked by low tone on the subject: *wo-* "he", *wò-* "he, they say".
+- **Five, not 5-7-11.** Near the equator, 10.7 kept the five-day week but counts goods by fives and tens; the old seven and eleven survive only in the names of the calendar.
+
+| 10.7 | Gloss | Translation |
+|---|---|---|
+| *Wo-hu-gwen nun pín.* | 3SG-PFV-eat man millet | The man ate the millet. |
+| *Wò-hu-gwen nun pín.* | 3SG.HEARSAY-PFV-eat man millet | The man ate the millet, they say. |
+| *Wo-hu-kwan nun lan-tó.* | 3SG-PFV-go man to-mountain | The man went to the mountain. |
+
+The four levels survive: *he-* (to rememberers), none, *ŋa-* (to leavers) and *rú-* (to the dead). Speakers now say the dead level on a high tone, the creak having become pitch.
+
+**New words.**
+- From the Gulikhē: *tàyi* "sun", *mùye* "night", *hewa* "fire", *pàye* "father", *yòwe* "mother". The long vowels of the Gulikhē words are heard in 10.7 as a low tone. The same loans reached 10.3, but there they keep their long vowels.
+- From Family 21: *bòtu* "head" (Proto-21 \**ɓòtu*) and words for canopy trees and fruits.
+- To die is *kwan ŋu*, "to go to the forest". The Alakapkhē believe the forest floor is the land of the dead, and 10.7 took over the phrase along with the belief.
+
+**Speech and use.**
+- Tone lets 10.7 speakers whistle their speech across the savanna, a habit learned from the Alakapkhē canopy whistlers. Herders call to each other in whistled sentences.
+- Speech is slow, as across the equatorial area, and greetings are long.
+
+| Proto | 10.7 | Meaning |
+|---|---|---|
+| \**bahn* | *bàn* | person |
+| \**pi'n* | *pín* | child |
+| \**bo'r* | *bó* | bone |
+| \**bohr* | *bò* | mist |
+| \**bor* | *bo* | stone |
+| \**ñil* | *nyin* | eye |
+| \**phal* | *pán* | hand |
+| \**sahn* | *hàn* | breath |
+| \**jel* | *jen* | water |
+| \**gwaŋ* | *gwan* | river |
+| \**phu'n* | *pún* | rain |
+| \**ŋur* | *ŋu* | forest |
+| \**bel* | *ben* | week; five |
+| \**phiŋ* | *pín* | millet |
+| \**gwis* | *gwi* | pig |
+| \**ta'n* | *tán* | house |
+| \**gwel* | *gwen* | eat |
+| \**thum* | *tún* | say |
+| \**bi* | *bi* | in, at |
+| \**lam* | *lan* | to |
+| \**xor* | *ho* | from |
+| \**de* | *de* | with |
+
+### Branch 10.8
+
+*About 2.1 million speakers · centred near 15°N 96°E · thornscrub, savanna and steppe, with some rainforest; 24 °C, 650 mm of rain · Proto-10.8 spoken about 3,100 years ago · farmers, herders and peoples of niche trades, in about equal thirds*
+
+The branch of the dry southwest is the one that gave up the lifespan levels. It also gave every word a final vowel and moved its grammar into a cluster of small words that sits second in the sentence.
+
+**Sound changes.**
+1. *\*q, \*qh* > *k, kh* (Western).
+2. Creaky vowels lost their creak and dropped one step: *\*e'* > *ɛ*, *\*i'* > *e*, *\*o'* > *ɔ*, *\*u'* > *o*.
+3. **Breathy vowels became nasal vowels**: *\*bahn* > *bąna*. Breath and nasality sound alike to the ear, and the same shift is known on Earth (linguists call it *rhinoglottophilia*).
+4. The aspirated stops became fricatives: *\*ph, \*th, \*ch, \*kh, \*khw* > *f, th* (/θ/), *sh, x, xw*.
+5. **Echo vowels**: a word-final consonant took a copy of the vowel before it: *\*bor* > *boro* "stone", *\*phis* > *fisi* "star". Sardinian and some languages of Papua New Guinea do the same.
+
+**Grammar.**
+- **Second-position clitics.** The prefixes for negation, subject, object and aspect came loose from the verb. They now form a fixed cluster that attaches to whatever comes first in the clause: a noun, an adverb or the verb itself. Serbo-Croatian and Warlpiri have clusters like this. Word order is otherwise free, and the first word is the one the speaker wants to stress.
+- **Hearsay by nasality.** The breathy subject became nasal, so *wo=* "he" and *wǫ=* "he, they say" survive inside the cluster.
+- **No levels.** The addressee slot is gone. The herders' camps mixed families, ages and peoples, and the sharp lifespan etiquette of the farming villages did not survive among them. Respect is now shown by kin terms and by the polite verb *ngolo* "serve", put before a request.
+
+| 10.8 | Gloss | Translation |
+|---|---|---|
+| *Nungu=wosu gwele fingi.* | man=3SG.PFV eat millet | The man ate the millet. |
+| *Fingi=wǫsu gwele nungu.* | millet=3SG.HEARSAY.PFV eat man | It was millet the man ate, they say. |
+| *Xiwosu gwele nungu.* | NEG.3SG.PFV eat man | The man did not eat. |
+
+**New words.**
+- The kin system was simplified. *Xala*, once "father's brother", now means "father" and every man of his generation in the clan. *Wele*, once "mother's sister", means "mother". Herding clans pool their children, and the precise Sudanese system gave way to a broader one.
+- *Kisi* "red" now means "blood", and *gomo* "black" means "night". To die is *sąna*, "to breathe out" (\**sahn* "breath").
+- Words for wells, salt licks, thorn fences and the many niche trades of the scrub (salt-boiling, honey-hunting, gum-tapping) are new, many of them from the hill Gulikhē of branches 9.3 and 9.8 nearby.
+
+**Speech and use.**
+- A speaker who uses the old rememberer prefix *se-* is mocked as a "court talker". The levels survive only in a few fixed greetings.
+- Herders keep a short-word register of clitic clusters for calling across a herd: *Xiwosu!* "He hasn't!"
+
+| Proto | 10.8 | Meaning |
+|---|---|---|
+| \**bahn* | *bąna* | person |
+| \**nuŋ* | *nungu* | man |
+| \**ña'l* | *nyala* | woman |
+| \**bo'r* | *bɔrɔ* | bone |
+| \**bohr* | *bǫro* | mist |
+| \**bor* | *boro* | stone |
+| \**lohm* | *lǫmo* | heart |
+| \**thol* | *tholo* | ox |
+| \**me'r* | *mɛrɛ* | goat |
+| \**khwi* | *xwi* | dog |
+| \**phiŋ* | *fingi* | millet |
+| \**gwis* | *gwisi* | pig |
+| \**phis* | *fisi* | star |
+| \**gel* | *gele* | sky |
+| \**thos* | *thoso* | mountain |
+| \**khos* | *xoso* | fire |
+| \**fu'r* | *foro* | wind |
+| \**yohs* | *yǫso* | sleep |
+| \**thin* | *thini* | come |
+| \**gwel* | *gwele* | eat |
+| \**kis* | *kisi* | red |
+| \**gu'm* | *gomo* | black |
+
+### Branch 10.9
+
+*About 1.1 million speakers · centred near 15°N 111°E, reaching the coast · tropical dry forest and rainforest; 25 °C, 1,300 mm of rain · Proto-10.9 spoken about 2,900 years ago · rain-fed farmers*
+
+The eastern lowland branch lives beside the resettlers of [[langfam-038s-1026e|Family 25]] and took much of their grammar: verb-final order, ground classifiers and many basic words. Its own prefixes wore down to faint "minor syllables", so its words look like those of Khmer.
+
+**Sound changes.**
+1. Final *\*-l* > *-n* (Southern).
+2. Creaky voice was lost without trace.
+3. A plain vowel after a voiced stop became breathy; then the voiced stops lost their voice (*\*b, \*d, \*j, \*g, \*gw* > *p, t, c, k, kw*).
+4. *\*q, \*qh* merged with *k, kh*; *\*x* became *h*; final *\*-s* became *-h*.
+5. **Minor syllables.** Every prefix vowel was reduced to *ə*: *\*wo-su-gwel* > *wəsəkwien*.
+6. **Breathy voice became vowel quality**, as in Khmer: the breathy vowels rose and broke into diphthongs: *\*a* > *ea*, *\*e* > *ie*, *\*o* > *uo*, *\*i* > *ii*, *\*u* > *uu*. So *\*bahn* > *pean* "person", *\*gwel* > *kwien* "eat", *\*bor* > *puor* "stone".
+
+**Grammar.**
+- **The prefixes stopped carrying meaning.** After step 5, *kə-* (I), *cə-* (you) and *sə-* (to a rememberer) all became *ə* syllables that hearers could barely tell apart. The person prefixes and the hearsay prefix were lost as living grammar and survive only in fossil verbs. Free pronouns took their place, and hearsay is now the particle *thum* "say" at the end of the sentence.
+- **Verb last**, from Family 25: subject–object–verb, with the old prepositions now after the noun.
+- **Ground classifiers.** From Family 25 the branch took its classifiers for land: *tap* "safe ground", *nok* "blighted ground", *hin* "bright ground" (Proto-25 \**dap*, \**'nok*, \**hin*). Every word for a field, path or place takes one.
+- **Lifespan of the one spoken about.** With the addressee prefixes gone, the old "you" words became third-person words ranked by lifespan: *seng* "he, who will outlive me", *won* "he, a peer", *ngan* "he, who will die first", *rum* "he, the dead one". The levels moved from the hearer to the person spoken about, the way Korean and Thai rank people by the words they use for them. For "I", speakers say *ngon* "servant" (\**ŋol* "serve").
+
+| 10.9 | Gloss | Translation |
+|---|---|---|
+| *Nung phing wəsəkwien.* | man millet ate | The man ate the millet. |
+| *Nung phing wəsəkwien thum.* | man millet ate say | The man ate the millet, they say. |
+| *Ngon tam tap lam kəsəkwan.* | I.HUMBLE hill.field CLF.SAFE to went | I went to the safe hill field. |
+
+**New words.**
+- From Family 25: *pang* "father", *niem* "mother", *pih* "hand", *pung* "water", *kep* "stone", *kur* "fire" and *rot* "sun". Like 10.4, 10.9 lost basic words wholesale to a neighbour.
+- To die is *kan* (\**qa'l* "reap"), "to be reaped", a farmer's euphemism.
+- Words for the coast and the rainforest (sea, salt, mangrove, rattan) were coined or borrowed from Family 25 and the Gulikhē of branch 9.7.
+
+**Speech and use.**
+- Choosing the right third-person word is the core of politeness. To call a living elder *rum* "the dead one" is a curse, as using the dead level to the living was in the proto-language.
+- Fields are always named with their classifier, and a farmer who says *nok* of a neighbour's field is accusing it of blight.
+
+| Proto | 10.9 | Meaning |
+|---|---|---|
+| \**bahn* | *pean* | person |
+| \**nuŋ* | *nung* | man |
+| \**pi'n* | *pin* | child |
+| \**bo'r* | *puor* | bone |
+| \**bohr* | *puor* | mist |
+| \**dum* | *tuum* | mother's brother |
+| \**gam* | *keam* | elder brother |
+| \**gwaŋ* | *kweang* | river |
+| \**phu'n* | *phun* | rain |
+| \**yaŋ* | *yang* | tree |
+| \**tam* | *tam* | hill field, terrace |
+| \**ñum* | *ñum* | bean |
+| \**gwel* | *kwien* | eat |
+| \**jom* | *cuom* | night |
+| \**seŋ* | *seng* | you (to one who will outlive me) |
+| \**won* | *won* | he, she, it |
+| \**ŋan* | *ngan* | you (to one who will die first) |
+| \**ru'm* | *rum* | you (to the dead) |
+| \**gu'm* | *kuum* | black |
+| \**thol* | *thon* | ox |
+
+### Loans out of the family
+
+The southern branches gave words, and one piece of grammar, to the Gulikhē (see [[langfam-046n-1135e|Family 9]]):
+- **Branch 9.2** took its irrigation and farm words from the family: *koko* "channel" (\**qhoq*), *wokowoko* "sluice" (\**gwokgwok*), and the words for ox (\**thol*), barley (\**ka's*) and millet (\**phiŋ*). The final vowels match the echo vowels of 10.8 (*xoko*, *gwokgwoko*, *tholo*, *kasa*, *fingi*), so the loans probably came from that branch or its ancestor, whose southern edge reaches toward 9.2's marshes.
+- **Branch 9.1** took *taamu* "debt" (\**ta'm*) and *kulu* "human lord" (\**qhur*), most likely from the ancestor of 10.9 (*tam*, *khur*), where the creaky vowel had already gone.
+- **Branch 9.4**, which lives inside 10.3's range, borrowed the addressee prefixes themselves. It sorts listeners by age, not by who will outlive whom, since the Gulikhē live about as long as humans and found the lifespan reckoning odd.
+
+### Smaller branches
+
+| Branch | Speakers | Centred near | Land | Most distinctive change |
+|---|---|---|---|---|
+| 10.10 | 230,000 | 29°N 107°E | temperate rainforest, 1,650 m up, more than 4,000 mm of rain | Eastern highland. Breathy and creaky voice merged into one "marked" voice, so hearsay and the dead level now sound the same. Speakers say that all rumour comes from the dead. |
+| 10.11 | 18,000 | 30°N 106°E | alpine meadow and humid forest on a very wet mountain coast | Eastern highland. The family's only coastal branch. It lives beside the Nahkhē of [[langfam-443n-1188e|branch 14.3]] and took their tide words. The Nahkhē rising and falling tide prefixes replaced its own aspect prefixes. |
+| 10.12 | about 150 | 35°N 112°E | | Northern. The smallest branch keeps only two levels: rememberers and everyone else. |

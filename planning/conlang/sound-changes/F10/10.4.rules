@@ -1,0 +1,54 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Upland: *khw lost its lip-rounding and fell together with *kh.
+Ḱ -> K
+# 2. Northern: final *-s became a lateral fricative ł (/ɬ/, Welsh ll).
+s(?=[#\x20]) => ł
+# 3. Plain voiceless stops became ejectives (Family 7 contact): *p *t *c *k *kw *q > pʼ tʼ cʼ kʼ kʼw qʼ.
+Pl = p t c k ḱ q
+Ej = pʼ tʼ cʼ kʼ ǩ qʼ
+{Pl} -> {Ej}
+# 4. After a creaky vowel, a final sonorant hardened into a plain stop:
+#    *-m > -p, *-n *-l *-r > -t, *-ŋ > -k. Creaky voice was then lost.
+Son = m n ŋ l r
+Stp = p t k t t
+{Son} -> {Stp} / {Vc}_
+{Vc} -> {V}
+# 5. Breathy vowels lost their murmur and dropped one step: *ah > a, *eh > æ, *ih > e,
+#    *oh > å (/ɔ/), *uh > o.
+Low = a æ e å o
+{Vb} -> {Low}
+# 6. Aspiration was lost: *ph *th *ch *kh *qh > p t c k q (plain, now opposed to the ejectives).
+P -> p
+T -> t
+C -> c
+K -> k
+Q -> q
+# 7. *j became zh (/ʒ/); *gw became w.
+j -> ʒ
+ǵ -> w
+# 8. The old verb prefixes fused with the root.
+- -> 0
+# --- Spelling ---
+ǩ -> kʼw
+ʒ -> zh

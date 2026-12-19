@@ -1,0 +1,59 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Western: the uvulars fell together with the velars: *q > k, *qh > kh.
+q -> k
+Q -> K
+# 2. Tonogenesis from voice quality. Every syllable took a pitch from its vowel:
+#    creaky > low ²¹, breathy > falling ⁵¹, plain > mid ³³. The tone mark is written at
+#    the end of the syllable (after any final consonant, i.e. one not followed by a vowel).
+([ãẽĩõũ])((?:[mnŋlrsk])(?![aeiouäëïöüãẽĩõũ]))? => \1\2²¹
+([äëïöü])((?:[mnŋlrsk])(?![aeiouäëïöüãẽĩõũ]))? => \1\2⁵¹
+([aeiou])((?:[mnŋlrsk])(?![aeiouäëïöüãẽĩõũ]))? => \1\2³³
+{Vb} -> {V}
+{Vc} -> {V}
+# 3. Plain syllables after a voiced stop were said lower at the start and became rising ²⁴;
+#    then the voiced stops lost their voice (*b > p, *d > t, *j > c, *g > k, *gw > kw).
+([bdjgǵ])([aeiou])([mnŋlrsk]?)³³ => \1\2\3²⁴
+b -> p
+d -> t
+j -> c
+g -> k
+ǵ -> ḱ
+# 4. *khw became f; *ch lost its stop and became s.
+Ḱ -> f
+C -> s
+# 5. Mid vowels broke into rising diphthongs in open syllables and before nasals:
+#    *e > ie, *o > uo.
+e(?=[mnŋ]?[¹²³⁴⁵]) => ie
+o(?=[mnŋ]?[¹²³⁴⁵]) => uo
+# 6. Final consonants weakened: *-r > -i, *-l > -u, *-s > -t.
+r(?=[¹²³⁴⁵]) => i
+l(?=[¹²³⁴⁵]) => u
+s(?=[¹²³⁴⁵]) => t
+# --- Spelling --- (hyphens mark the old prefixes, now written as separate words)
+P -> ph
+T -> th
+K -> kh
+ḱ -> kw
+ñ -> nh
+ŋ -> ng

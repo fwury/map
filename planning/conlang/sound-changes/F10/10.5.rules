@@ -1,0 +1,75 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Western: the uvulars fell together with the velars: *q > k, *qh > kh.
+q -> k
+Q -> K
+# 2. Voice quality became vowel quality. Plain and creaky vowels became "slack" (lax):
+#    a ɛ ɪ ɔ ʊ. Breathy vowels, said with a lowered larynx, became "tense": ə e i o u.
+Lax = a ɛ ɪ ɔ ʊ
+Ten = ə e i o u
+{V} -> {Lax}
+{Vc} -> {Lax}
+{Vb} -> {Ten}
+# 3. Dominant harmony: one tense vowel makes every vowel in the word tense (as in Kalenjin).
+#    Spreads leftwards, then rightwards (repeated to reach the whole word).
+a(?=[^#\x20]*[əeiou]) => ə
+ɛ(?=[^#\x20]*[əeiou]) => e
+ɪ(?=[^#\x20]*[əeiou]) => i
+ɔ(?=[^#\x20]*[əeiou]) => o
+ʊ(?=[^#\x20]*[əeiou]) => u
+([əeiou][^#\x20]*?)a => \1ə
+([əeiou][^#\x20]*?)ɛ => \1e
+([əeiou][^#\x20]*?)ɪ => \1i
+([əeiou][^#\x20]*?)ɔ => \1o
+([əeiou][^#\x20]*?)ʊ => \1u
+([əeiou][^#\x20]*?)a => \1ə
+([əeiou][^#\x20]*?)ɛ => \1e
+([əeiou][^#\x20]*?)ɪ => \1i
+([əeiou][^#\x20]*?)ɔ => \1o
+([əeiou][^#\x20]*?)ʊ => \1u
+# 4. A chain shift of the stops, in three steps:
+#    voiced stops became fricatives (*b *d *j *g *gw > v z zh gh w),
+b -> v
+d -> z
+j -> ʒ
+g -> ɣ
+ǵ -> w
+#    plain stops became voiced (*p *t *c *k *kw > b d j g gw),
+p -> b
+t -> d
+c -> j
+k -> g
+ḱ -> ǵ
+#    and aspirated stops lost their aspiration (*ph *th *ch *kh *khw > p t c k kw).
+P -> p
+T -> t
+C -> c
+K -> k
+Ḱ -> kw
+# 5. Final *-m merged with -n.
+m(?=[#\x20]) => n
+# --- Spelling ---
+ǵ -> gw
+ɣ -> gh
+ʒ -> zh
+ñ -> ny

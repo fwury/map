@@ -1,0 +1,60 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Western: the uvulars fell together with the velars: *q > k, *qh > kh.
+q -> k
+Q -> K
+# 2. Creaky vowels lost their creak and dropped one step: *a' > a, *e' > ɛ, *i' > e,
+#    *o' > ɔ, *u' > o.
+CrL = a ɛ e ɔ o
+{Vc} -> {CrL}
+# 3. Breathy vowels became nasal vowels (breath and nasality sound alike to the ear;
+#    the same shift is known on Earth): *ah > ą, *eh > ę, ...
+Nas = ą ę į ǫ ų
+{Vb} -> {Nas}
+# 4. The aspirated stops became fricatives: *ph *th *ch *kh *khw > f th sh x xw.
+P -> f
+T -> θ
+C -> ʃ
+K -> x
+Ḱ -> xw
+# 5. Echo vowels: a word-final consonant took a copy of the vowel before it (oral):
+#    *bor > bor-o. Nearly every word now ends in a vowel.
+(a)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2a
+(e)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2e
+(i)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2i
+(o)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2o
+(u)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2u
+(ɛ)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2ɛ
+(ɔ)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2ɔ
+(ą)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2a
+(ę)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2e
+(į)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2i
+(ǫ)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2o
+(ų)([^aeiouɛɔąęįǫų\-#\x20]+)(?=[#\x20]) => \1\2u
+# --- Spelling ---
+θ -> th
+ʃ -> sh
+ḱ -> kw
+ǵ -> gw
+ñ -> ny
+ŋ -> ng

@@ -1,0 +1,52 @@
+# --- Common first step (spelling only, not a sound change) ---
+# The proto spelling uses h and ' for voice quality and aspiration. Rewrite it as one
+# symbol per sound: breathy vowels ä ë ï ö ü, creaky vowels ã ẽ ĩ õ ũ, aspirated stops
+# P T C K Q, khw = Ḱ, kw = ḱ, gw = ǵ. Word ends are # or a space, so word-final rules are
+# written as raw rules with (?=[#\x20]).
+V = a e i o u
+Vb = ä ë ï ö ü
+Vc = ã ẽ ĩ õ ũ
+AV = a e i o u ä ë ï ö ü ã ẽ ĩ õ ũ
+{V} -> {Vb} / _h
+h -> 0 / {Vb}_
+{V} -> {Vc} / _'
+' -> 0
+khw -> Ḱ
+kh -> K
+ph -> P
+th -> T
+ch -> C
+qh -> Q
+kw -> ḱ
+gw -> ǵ
+# --- Branch changes ---
+# 1. Southern: final *-l became -n.
+l(?=[#\x20]) => n
+# 2. Creaky voice was lost without trace.
+{Vc} -> {V}
+# 3. A plain vowel after a voiced stop became breathy; then the voiced stops lost their
+#    voice (*b *d *j *g *gw > p t c k kw). Breathy voice now marks the old voiced stops.
+Cvd = b d j g ǵ
+Cvl = p t c k ḱ
+{V} -> {Vb} / {Cvd}_
+{Cvd} -> {Cvl}
+# 4. The uvulars fell together with the velars; *x became h; final *-s became -h.
+q -> k
+Q -> K
+x -> h
+s(?=[#\x20]) => h
+# 5. Prefix vowels were reduced to ə, giving "minor syllables" before the root.
+[aeiouäëïöü](?=-) => ə
+- -> 0
+# 6. Breathy voice became vowel quality (as in Khmer): the breathy vowels rose and broke
+#    into diphthongs: *a > ea, *e > ie, *i > ii, *o > uo, *u > uu.
+Rg = ea ie ii uo uu
+{Vb} -> {Rg}
+# --- Spelling ---
+P -> ph
+T -> th
+C -> ch
+K -> kh
+Ḱ -> khw
+ḱ -> kw
+ŋ -> ng
