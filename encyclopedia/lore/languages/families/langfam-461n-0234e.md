@@ -76,7 +76,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-070n-0098w|Family 34 (island seafarers)]] (15 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (10 % of its borders), [[langfam-428n-0576e|Family 7 (northwest Ēkudō grain farmers)]] (10 % of its borders), [[langfam-448n-0251e|Family 11 (Berkapkhē)]] (10 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (9 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Vēsadō desert herders)]] (5 % of its borders).
+[[langfam-070n-0098w|Family 34 (island seafarers)]] (15 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (10 % of its borders), [[langfam-428n-0576e|Family 7 (northwest Ēkudō grain farmers)]] (10 % of its borders), [[langfam-448n-0251e|Family 11 (Berkapkhē)]] (10 % of its borders), [[langfam-046n-1135e|Family 9 (Gulikhē)]] (9 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (5 % of its borders).
 
 ## Relic pockets
 

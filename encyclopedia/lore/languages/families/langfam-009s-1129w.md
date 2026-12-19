@@ -1,6 +1,6 @@
 ---
 id: langfam-009s-1129w
-title: Family 2 (west Vēsadō grain farmers)
+title: Family 2 (west Bēsadō grain farmers)
 type: Language family
 template: language
 aliases: [Family 2]
@@ -20,7 +20,7 @@ aliases: [Family 2]
 
 ## Overview
 
-Family 2 (west Vēsadō grain farmers) spread with farming from a homeland around 1°S 113°W, beginning about 4,100 years ago. Today it is spoken in 3,132 regions over about 21,657,586 km², and it is the main family in 2,579 of them.
+Family 2 (west Bēsadō grain farmers) spread with farming from a homeland around 1°S 113°W, beginning about 4,100 years ago. Today it is spoken in 3,132 regions over about 21,657,586 km², and it is the main family in 2,579 of them.
 
 Its expansion reached 3,951 regions; later expansions took back 819 of them.
 
@@ -45,5 +45,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] (25 % of its borders), [[langfam-022n-1267w|Family 19 (Nukhkhē 1, main)]] (21 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (9 % of its borders), [[langfam-082s-1375w|Family 38 (island seafarers)]] (8 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (6 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (6 % of its borders).
+[[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (25 % of its borders), [[langfam-022n-1267w|Family 19 (Nukhkhē 1, main)]] (21 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (9 % of its borders), [[langfam-082s-1375w|Family 38 (island seafarers)]] (8 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (6 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (6 % of its borders).
 <!-- /languages -->

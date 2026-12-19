@@ -26,7 +26,7 @@ Yappakhkhē live in canyons, gorges, and cliff country, where they build towns o
 **Where:** the canyon country of Basalt Cliff Country (about 20°S 59°W).
 
 **Population:** about 3.9 million, 0.2 % of all sapient people (provisional until the polities phase).
-- **Range:** about 999,263 km², 100 % on Vēsadō.
+- **Range:** about 999,263 km², 100 % on Bēsadō.
 - **Cities:** about 73,000 live in the mapped towns and cities (2 %).
 - **Refuges:** later farmers took much of their best land; they hold out where farming is poor or where the ground favours them.
 - **Mixing:** not of the genus Khēhol, so they have no children with humans; they live beside them.

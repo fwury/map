@@ -34,7 +34,7 @@ Most Hartsapkhē live as minorities in the cities and ports of other peoples, of
 **Where:** Claimed and Torn ground wherever it lies, most of all in Selidō's south (about 44°S 127°W), the northeast of Ēkudō (about 54°N 165°E) and the equatorial coast (about 8°S 116°E); as city minorities around them.
 
 **Population:** about 10 million, 0.4 % of all sapient people (provisional until the polities phase).
-- **Range:** about 7,223,171 km², 48 % on Selidō, 45 % on Ēkudō, 6 % on Vēsadō.
+- **Range:** about 7,223,171 km², 48 % on Selidō, 45 % on Ēkudō, 6 % on Bēsadō.
 - **Lineages:** the range is broken into separate pieces, each on its way to becoming its own people: about 4.5 million around 44°S 127°W; about 3 million around 54°N 164°E; about 1.2 million around 8°S 117°E.
 - **Cities:** about 480,000 live in the mapped towns and cities (5 %).
 - **Neighbours:** [[humans]] (82 %), [[hittup]] (2 %), [[gulikhe]] (1 %), [[hemgawi]] (1 %) (the share of each among the people living where they live).

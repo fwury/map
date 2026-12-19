@@ -14,34 +14,34 @@ Family names are placeholders until their languages are named.
 | Family | Speakers | Spread with | Age (years) | Branches |
 |---|---|---|---|---|
 | [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] | 320 million | farming | 8,600 | 43 |
-| [[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] | 268 million | farming | 4,100 | 12 |
+| [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] | 268 million | farming | 4,100 | 12 |
 | [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] | 253 million | farming | 3,900 | 8 |
 | [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] | 196 million | herding | 4,200 | 10 |
 | [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] | 122 million | farming | 3,550 | 8 |
 | [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] | 122 million | farming | 5,650 | 9 |
 | [[langfam-428n-0576e|Family 7 (northwest Ēkudō grain farmers)]] | 98 million | farming | 4,350 | 7 |
-| [[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] | 90 million | farming | 6,950 | 22 |
+| [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] | 90 million | farming | 6,950 | 22 |
 | [[langfam-046n-1135e|Family 9 (Gulikhē)]] | 90 million | farming | 6,800 | 10 |
 | [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] | 84 million | farming | 7,450 | 12 |
 | [[langfam-448n-0251e|Family 11 (Berkapkhē)]] | 79 million | farming | 6,900 | 7 |
 | [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] | 79 million | farming | 8,000 | 11 |
-| [[langfam-408s-0497w|Family 13 (southeast Vēsadō steppe herders)]] | 64 million | herding | 4,350 | 9 |
+| [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] | 64 million | herding | 4,350 | 9 |
 | [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] | 60 million | seafaring | 6,650 | 14 |
-| [[langfam-307n-0948w|Family 15 (northwest Vēsadō steppe herders)]] | 49 million | herding | 3,100 | 6 |
+| [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] | 49 million | herding | 3,100 | 6 |
 | [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] | 46 million | herding | 4,300 | 8 |
 | [[langfam-056n-0619w|Family 17 (Hunkhē 1, main)]] | 42 million | herding | 5,950 | 11 |
 | [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] | 40 million | farming | 7,950 | 11 |
 | [[langfam-022n-1267w|Family 19 (Nukhkhē 1, main)]] | 37 million | resettlement of thinly held land | 4,300 | 18 |
-| [[langfam-468s-0306w|Family 20 (southeast Vēsadō desert herders)]] | 36 million | herding | 6,100 | 8 |
+| [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] | 36 million | herding | 6,100 | 8 |
 | [[langfam-007s-0980e|Family 21 (Alakapkhē 1, main)]] | 27 million | resettlement of thinly held land | 6,550 | 7 |
 | [[langfam-486n-0245e|Family 22 (Lamhankhē 1, main)]] | 24 million | resettlement of thinly held land | 6,050 | 9 |
 | [[langfam-146s-1321e|Family 23 (Hittup 1, main)]] | 19 million | herding | 6,300 | 11 |
-| [[langfam-417n-1296w|Family 24 (northwest Vēsadō grain farmers)]] | 19 million | farming | 5,150 | 5 |
+| [[langfam-417n-1296w|Family 24 (northwest Bēsadō grain farmers)]] | 19 million | farming | 5,150 | 5 |
 | [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] | 17 million | resettlement of thinly held land | 8,900 | 11 |
 | [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] | 12 million | none | 9,000 | 14 |
 | [[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] | 12 million | farming | 5,700 | 4 |
 | [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]] | 9.6 million | none | 9,000 | 6 |
-| [[langfam-604s-0704w|Family 29 (south Vēsadō steppe herders)]] | 8.9 million | herding | 2,200 | 3 |
+| [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] | 8.9 million | herding | 2,200 | 3 |
 | [[langfam-473n-1479e|Family 30 (Mulpik 1)]] | 8.8 million | none | 9,000 | 9 |
 | [[langfam-612n-1340e|Family 31 (northeast Ēkudō steppe herders)]] | 8.1 million | herding | 5,850 | 8 |
 | [[langfam-068s-0917e|Family 32 (Alakapkhē 2)]] | 8 million | none | 9,000 | 6 |
@@ -49,7 +49,7 @@ Family names are placeholders until their languages are named.
 | [[langfam-070n-0098w|Family 34 (island seafarers)]] | 7.7 million | seafaring | 3,100 | 3 |
 | [[langfam-096s-0866w|Family 35 (Nukhkhē 3)]] | 5.8 million | none | 9,000 | 5 |
 | [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] | 5.4 million | none | 9,000 | 9 |
-| [[langfam-036s-0454w|Family 37 (southeast Vēsadō resettlers)]] | 5 million | resettlement of thinly held land | 8,900 | 10 |
+| [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] | 5 million | resettlement of thinly held land | 8,900 | 10 |
 | [[langfam-082s-1375w|Family 38 (island seafarers)]] | 4.6 million | seafaring | 3,100 | 2 |
 | [[langfam-290n-0901w|Family 39 (Talkhē 1)]] | 4.5 million | none | 9,000 | 7 |
 | [[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]] | 4.2 million | none | 9,000 | 4 |
@@ -71,7 +71,7 @@ Family names are placeholders until their languages are named.
 | Family 51 (east Ēkudō lowland relics) | 2.4 million | around 23°N 143°E | Humans, Tsutkhē | speech |
 | Family 52 (southeast Ēkudō lowland relics) | 2.3 million | around 1°S 147°E | Humans, Tsutkhē | speech |
 | Family 53 (island rainforest relics) | 2.3 million | around 14°S 168°W | Humans, Tsutkhē | speech |
-| Family 54 (southeast Vēsadō lowland relics) | 2.3 million | around 17°S 22°W | Humans, Tsutkhē | speech |
+| Family 54 (southeast Bēsadō lowland relics) | 2.3 million | around 17°S 22°W | Humans, Tsutkhē | speech |
 | Family 55 (southwest Ēkudō lowland relics) | 2.3 million | around 12°S 82°E | Humans, Tsutkhē | speech |
 | Family 56 (Hanëkhē) | 2 million | around 7°S 15°E | Hanëkhē | speech |
 | Family 57 (Dōhak) | 2 million | around 12°S 118°E | Dōhak | scent and antenna touch |
@@ -79,7 +79,7 @@ Family names are placeholders until their languages are named.
 | Family 59 (southwest Ēkudō lowland relics) | 1.7 million | around 13°S 76°E | Humans, Tsutkhē | speech |
 | Family 60 (southeast Ēkudō rainforest relics) | 1.6 million | around 3°S 144°E | Humans, Tsutkhē | speech |
 | Family 61 (Watsipik) | 1.6 million | around 24°S 129°E | Watsipik | polyphonic song |
-| Family 62 (southeast Vēsadō lowland relics) | 1.5 million | around 16°S 21°W | Humans, Tsutkhē | speech |
+| Family 62 (southeast Bēsadō lowland relics) | 1.5 million | around 16°S 21°W | Humans, Tsutkhē | speech |
 | Family 63 (Nukhkhē 5) | 1.5 million | around 13°N 127°W | Nukhkhē | speech |
 | Family 64 (Hunkhē 2) | 1.5 million | around 3°S 48°W | Hunkhē | speech |
 | Family 65 (Berepkhē) | 1.5 million | around 35°N 105°E | Berepkhē | sign, scent and touch |
@@ -93,24 +93,24 @@ Family names are placeholders until their languages are named.
 | Family 73 (Mulpik 2) | 1.2 million | around 47°N 151°E | Mulpik | speech |
 | Family 74 (Hanëinkhē 3) | 1.2 million | around 1°S 107°W | Hanëinkhē | speech |
 | Family 75 (southeast Ēkudō rainforest relics) | 1.2 million | around 5°S 148°E | Humans, Tsutkhē | speech |
-| Family 76 (southeast Vēsadō highland relics) | 1 million | around 15°S 28°W | Humans, Tsutkhē | speech |
+| Family 76 (southeast Bēsadō highland relics) | 1 million | around 15°S 28°W | Humans, Tsutkhē | speech |
 | Family 77 (Gawikhē) | 980,000 | around 58°S 118°W | Gawikhē | speech |
 | Family 78 (southeast Ēkudō rainforest relics) | 970,000 | around 5°N 146°E | Humans, Tsutkhē | speech |
 | Family 79 (Gawipakh) | 900,000 | around 1°S 103°W | Gawipakh | ultrasonic calls |
 | Family 80 (Hunkhē 3) | 890,000 | around 12°N 95°W | Hunkhē | speech |
 | Family 81 (island highland relics) | 880,000 | around 12°S 169°W | Humans, Tsutkhē | speech |
-| Family 82 (southeast Vēsadō highland relics) | 860,000 | around 19°S 26°W | Humans, Tsutkhē | speech |
+| Family 82 (southeast Bēsadō highland relics) | 860,000 | around 19°S 26°W | Humans, Tsutkhē | speech |
 | Family 83 (southeast Ēkudō highland relics) | 840,000 | around 6°S 141°E | Humans, Tsutkhē | speech |
 | Family 84 (Dalkhē 2) | 810,000 | around 22°S 129°E | Dalkhē | speech |
 | Family 85 (Khemguli) | 800,000 | around 1°S 83°E | Khemguli | speech |
 | Family 86 (southeast Ēkudō highland relics) | 740,000 | around 12°S 140°E | Humans, Tsutkhē | speech |
 | Family 87 (southeast Ēkudō lowland relics) | 690,000 | around 3°S 133°E | Humans, Tsutkhē | speech |
 | Family 88 (southeast Ēkudō highland relics) | 670,000 | around 4°S 142°E | Humans, Tsutkhē | speech |
-| Family 89 (northeast Vēsadō desert herders) | 660,000 | around 41°N 66°W | Humans, Tsutkhē | speech |
+| Family 89 (northeast Bēsadō desert herders) | 660,000 | around 41°N 66°W | Humans, Tsutkhē | speech |
 | Family 90 (Hittup 2) | 620,000 | around 32°S 116°E | Hittup | speech |
 | Family 91 (Hirkhē 3) | 610,000 | around 15°S 57°W | Hirkhē | speech |
 | Family 92 (Hanëgawi) | 600,000 | around 50°N 148°E | Hanëgawi | long calls, whistles and wood-knocking, with gesture close up |
-| Family 93 (southeast Vēsadō highland relics) | 570,000 | around 12°S 22°W | Humans, Tsutkhē | speech |
+| Family 93 (southeast Bēsadō highland relics) | 570,000 | around 12°S 22°W | Humans, Tsutkhē | speech |
 | Family 94 (east Ēkudō lowland relics) | 520,000 | around 21°N 143°E | Humans, Tsutkhē | speech |
 | Family 95 (island seafarers) | 520,000 | around 1°N 54°E | Humans, Tsutkhē | speech |
 | Family 96 (Jerin) | 500,000 | around 7°S 113°W | Jerin | growls and rumbling calls |
@@ -121,22 +121,22 @@ Family names are placeholders until their languages are named.
 | Family 101 (east Ēkudō rainforest relics) | 420,000 | around 18°N 145°E | Humans, Tsutkhē | speech |
 | Family 102 (southeast Ēkudō highland relics) | 420,000 | around 13°S 144°E | Humans, Tsutkhē | speech |
 | Family 103 (southeast Ēkudō rainforest relics) | 420,000 | around 2°N 145°E | Humans, Tsutkhē | speech |
-| Family 104 (southeast Vēsadō lowland relics) | 410,000 | around 18°S 36°W | Humans, Tsutkhē | speech |
+| Family 104 (southeast Bēsadō lowland relics) | 410,000 | around 18°S 36°W | Humans, Tsutkhē | speech |
 | Family 105 (Pumiin) | 400,000 | around 20°N 17°E | Pumiin | chest drumming |
 | Family 106 (Mulpik 3) | 390,000 | around 39°N 139°E | Mulpik | speech |
-| Family 107 (southeast Vēsadō highland relics) | 380,000 | around 18°S 27°W | Humans, Tsutkhē | speech |
+| Family 107 (southeast Bēsadō highland relics) | 380,000 | around 18°S 27°W | Humans, Tsutkhē | speech |
 | Family 108 (southeast Ēkudō rainforest relics) | 370,000 | around 3°S 143°E | Humans, Tsutkhē | speech |
 | Family 109 (southwest Ēkudō lowland relics) | 360,000 | around 10°S 77°E | Humans, Tsutkhē | speech |
 | Family 110 (southeast Ēkudō highland relics) | 360,000 | around 2°S 132°E | Humans, Tsutkhē | speech |
 | Family 111 (northwest Ēkudō northern relics) | 340,000 | around 60°N 29°E | Humans, Tsutkhē | speech |
 | Family 112 (southeast Ēkudō highland relics) | 320,000 | around 7°S 137°E | Humans, Tsutkhē | speech |
-| Family 113 (southeast Vēsadō highland relics) | 320,000 | around 14°S 26°W | Humans, Tsutkhē | speech |
+| Family 113 (southeast Bēsadō highland relics) | 320,000 | around 14°S 26°W | Humans, Tsutkhē | speech |
 | Family 114 (Senahip) | 300,000 | around 38°N 101°W | Senahip | mind-coupling |
 | Family 115 (Gordër) | 300,000 | around 34°N 106°E | Gordër | stamping through the ground, and hand signs |
 | Family 116 (southeast Ēkudō highland relics) | 290,000 | around 8°S 139°E | Humans, Tsutkhē | speech |
 | Family 117 (southwest Ēkudō lowland isolate) (isolate) | 280,000 | around 14°S 75°E | Humans, Alakapkhē | speech |
-| Family 118 (northwest Vēsadō desert herders) | 280,000 | around 37°N 112°W | Humans, Tsutkhē | speech |
-| Family 119 (southeast Vēsadō highland relics) | 270,000 | around 16°S 31°W | Humans, Tsutkhē | speech |
+| Family 118 (northwest Bēsadō desert herders) | 280,000 | around 37°N 112°W | Humans, Tsutkhē | speech |
+| Family 119 (southeast Bēsadō highland relics) | 270,000 | around 16°S 31°W | Humans, Tsutkhē | speech |
 | Family 120 (southeast Ēkudō highland relics) | 250,000 | around 10°S 138°E | Humans, Tsutkhē | speech |
 | Family 121 (southeast Ēkudō rainforest relics) | 250,000 | around 2°N 144°E | Humans, Tsutkhē | speech |
 | Family 122 (southeast Ēkudō rainforest relics) | 240,000 | around 8°S 146°E | Humans, Tsutkhē | speech |
@@ -147,30 +147,30 @@ Family names are placeholders until their languages are named.
 | Family 127 (Talin) | 190,000 | around 21°S 58°W | Talin | crest colour and movement |
 | Family 128 (island seafarers) | 190,000 | around 16°S 107°W | Humans | speech |
 | Family 129 (southeast Ēkudō rainforest relics) | 180,000 | around 2°S 149°E | Humans, Tsutkhē | speech |
-| Family 130 (southeast Vēsadō highland relics) | 170,000 | around 13°S 17°W | Humans, Tsutkhē | speech |
-| Family 131 (southeast Vēsadō highland relics) | 160,000 | around 12°S 26°W | Humans, Tsutkhē | speech |
+| Family 130 (southeast Bēsadō highland relics) | 170,000 | around 13°S 17°W | Humans, Tsutkhē | speech |
+| Family 131 (southeast Bēsadō highland relics) | 160,000 | around 12°S 26°W | Humans, Tsutkhē | speech |
 | Family 132 (southeast Ēkudō highland relics) | 150,000 | around 1°S 135°E | Humans | speech |
 | Family 133 (southeast Ēkudō highland relics) | 150,000 | around 16°S 139°E | Humans | speech |
-| Family 134 (southeast Vēsadō rainforest relics) | 140,000 | around 21°S 22°W | Humans | speech |
+| Family 134 (southeast Bēsadō rainforest relics) | 140,000 | around 21°S 22°W | Humans | speech |
 | Family 135 (southeast Ēkudō highland isolate) (isolate) | 140,000 | around 1°S 130°E | Humans | speech |
 | Family 136 (southeast Ēkudō lowland relics) | 140,000 | around 14°S 144°E | Humans | speech |
-| Family 137 (southeast Vēsadō highland relics) | 140,000 | around 8°S 51°W | Humans | speech |
-| Family 138 (southeast Vēsadō highland relics) | 140,000 | around 13°S 29°W | Humans | speech |
+| Family 137 (southeast Bēsadō highland relics) | 140,000 | around 8°S 51°W | Humans | speech |
+| Family 138 (southeast Bēsadō highland relics) | 140,000 | around 13°S 29°W | Humans | speech |
 | Family 139 (northwest Ēkudō northern relics) | 120,000 | around 67°N 82°E | Humans | speech |
 | Family 140 (southeast Ēkudō highland relics) | 120,000 | around 12°S 137°E | Humans | speech |
-| Family 141 (southeast Vēsadō highland isolate) (isolate) | 110,000 | around 12°S 20°W | Humans | speech |
-| Family 142 (southeast Vēsadō highland isolate) (isolate) | 110,000 | around 25°S 44°W | Humans | speech |
+| Family 141 (southeast Bēsadō highland isolate) (isolate) | 110,000 | around 12°S 20°W | Humans | speech |
+| Family 142 (southeast Bēsadō highland isolate) (isolate) | 110,000 | around 25°S 44°W | Humans | speech |
 | Family 143 (southeast Ēkudō highland isolate) (isolate) | 110,000 | around 1°S 132°E | Humans | speech |
 | Family 144 (southeast Ēkudō highland relics) | 100,000 | around 5°S 142°E | Humans | speech |
-| Family 145 (southeast Vēsadō highland relics) | 98,000 | around 7°S 50°W | Humans | speech |
+| Family 145 (southeast Bēsadō highland relics) | 98,000 | around 7°S 50°W | Humans | speech |
 | Family 146 (Lamhankhē 2) | 97,000 | around 48°N 66°E | Lamhankhē | speech |
 | Family 147 (southeast Ēkudō desert relics) | 81,000 | around 8°S 128°E | Humans | speech |
 | Family 148 (Hunkhē 4) | 77,000 | around 1°N 96°W | Hunkhē | speech |
 | Family 149 (island resettlers) | 76,000 | around 36°N 111°E | Humans | speech |
-| Family 150 (southeast Vēsadō highland isolate) (isolate) | 64,000 | around 17°S 28°W | Humans | speech |
+| Family 150 (southeast Bēsadō highland isolate) (isolate) | 64,000 | around 17°S 28°W | Humans | speech |
 | Family 151 (southeast Ēkudō rainforest isolate) (isolate) | 64,000 | around 2°S 150°E | Humans | speech |
 | Family 152 (southeast Ēkudō highland isolate) (isolate) | 52,000 | around 1°S 131°E | Humans | speech |
-| Family 153 (southeast Vēsadō highland isolate) (isolate) | 51,000 | around 10°S 48°W | Humans | speech |
+| Family 153 (southeast Bēsadō highland isolate) (isolate) | 51,000 | around 10°S 48°W | Humans | speech |
 | Family 154 (southeast Ēkudō highland relics) | 50,000 | around 20°S 136°E | Humans | speech |
 | Family 155 (southeast Ēkudō highland relics) | 42,000 | around 6°S 141°E | Humans | speech |
 | Family 156 (Hirkhē 4) | 42,000 | around 4°S 60°W | Hirkhē | speech |
@@ -186,23 +186,23 @@ Family names are placeholders until their languages are named.
 | Family 166 (island relics) | 30,000 | around 47°N 134°W | Humans | speech |
 | Family 167 (island seafarers) | 28,000 | around 6°N 9°E | Humans | speech |
 | Family 168 (northeast Ēkudō lowland relics) | 25,000 | around 27°N 148°E | Humans | speech |
-| Family 169 (southeast Vēsadō highland isolate) (isolate) | 25,000 | around 10°S 23°W | Humans | speech |
+| Family 169 (southeast Bēsadō highland isolate) (isolate) | 25,000 | around 10°S 23°W | Humans | speech |
 | Family 170 (island isolate) (isolate) | 24,000 | around 47°N 1°W | Humans | speech |
 | Family 171 (north Ēkudō lowland relics) | 21,000 | around 37°N 102°E | Humans | speech |
 | Family 172 (southeast Ēkudō highland isolate) (isolate) | 21,000 | around 12°S 138°E | Humans | speech |
 | Family 173 (southeast Ēkudō highland relics) | 20,000 | around 6°S 140°E | Humans | speech |
-| Family 174 (southeast Vēsadō highland relics) | 20,000 | around 8°S 52°W | Humans | speech |
+| Family 174 (southeast Bēsadō highland relics) | 20,000 | around 8°S 52°W | Humans | speech |
 | Family 175 (southeast Ēkudō highland isolate) (isolate) | 20,000 | around 15°S 138°E | Humans | speech |
 | Family 176 (island isolate) (isolate) | 19,000 | around 19°N 54°E | Humans | speech |
 | Family 177 (southeast Ēkudō highland isolate) (isolate) | 18,000 | around 15°S 139°E | Humans | speech |
-| Family 178 (southeast Vēsadō highland isolate) (isolate) | 17,000 | around 17°S 39°W | Humans | speech |
+| Family 178 (southeast Bēsadō highland isolate) (isolate) | 17,000 | around 17°S 39°W | Humans | speech |
 | Family 179 (southeast Ēkudō highland relics) | 17,000 | around 6°S 139°E | Humans | speech |
-| Family 180 (southeast Vēsadō highland isolate) (isolate) | 17,000 | around 6°S 50°W | Humans | speech |
-| Family 181 (southeast Vēsadō highland isolate) (isolate) | 16,000 | around 25°S 47°W | Humans | speech |
-| Family 182 (southeast Vēsadō highland relics) | 16,000 | around 10°S 23°W | Humans | speech |
+| Family 180 (southeast Bēsadō highland isolate) (isolate) | 17,000 | around 6°S 50°W | Humans | speech |
+| Family 181 (southeast Bēsadō highland isolate) (isolate) | 16,000 | around 25°S 47°W | Humans | speech |
+| Family 182 (southeast Bēsadō highland relics) | 16,000 | around 10°S 23°W | Humans | speech |
 | Family 183 (island highland relics) | 14,000 | around 51°S 80°W | Humans | speech |
 | Family 184 (island isolate) (isolate) | 13,000 | around 33°S 175°W | Humans | speech |
-| Family 185 (southeast Vēsadō highland relics) | 12,000 | around 33°S 67°W | Humans | speech |
+| Family 185 (southeast Bēsadō highland relics) | 12,000 | around 33°S 67°W | Humans | speech |
 | Family 186 (northeast Ēkudō island relics) | 12,000 | around 69°N 174°E | Humans | speech |
 | Family 187 (island isolate) (isolate) | 11,000 | around 9°N 149°W | Humans | speech |
 | Family 188 (island northern relics) | 11,000 | around 54°S 93°E | Humans | speech |
@@ -213,20 +213,20 @@ Family names are placeholders until their languages are named.
 | Family 193 (island isolate) (isolate) | 9,000 | around 26°S 27°W | Humans | speech |
 | Family 194 (island isolate) (isolate) | 8,000 | around 30°N 107°E | Humans | speech |
 | Family 195 (island isolate) (isolate) | 8,000 | around 12°S 159°E | Humans | speech |
-| Family 196 (southeast Vēsadō highland isolate) (isolate) | 8,000 | around 11°S 24°W | Humans | speech |
+| Family 196 (southeast Bēsadō highland isolate) (isolate) | 8,000 | around 11°S 24°W | Humans | speech |
 | Family 197 (island isolate) (isolate) | 8,000 | around 39°N 144°E | Humans | speech |
 | Family 198 (island isolate) (isolate) | 8,000 | around 51°N 145°W | Humans | speech |
 | Family 199 (northeast Ēkudō lowland relics) | 8,000 | around 28°N 142°E | Humans | speech |
 | Family 200 (island isolate) (isolate) | 7,000 | around 9°N 135°W | Humans | speech |
 | Family 201 (northeast Ēkudō northern relics) | 6,000 | around 69°N 126°E | Humans | speech |
 | Family 202 (island isolate) (isolate) | 6,000 | around 10°S 165°E | Humans | speech |
-| Family 203 (northwest Vēsadō northern isolate) (isolate) | 5,000 | around 52°N 139°W | Humans | speech |
+| Family 203 (northwest Bēsadō northern isolate) (isolate) | 5,000 | around 52°N 139°W | Humans | speech |
 | Family 204 (island isolate) (isolate) | 5,000 | around 3°S 95°W | Humans | speech |
-| Family 205 (southeast Vēsadō highland isolate) (isolate) | 5,000 | around 6°S 54°W | Humans | speech |
+| Family 205 (southeast Bēsadō highland isolate) (isolate) | 5,000 | around 6°S 54°W | Humans | speech |
 | Family 206 (island northern relics) | 5,000 | around 52°S 84°W | Humans | speech |
 | Family 207 (island isolate) (isolate) | 5,000 | around 11°N 145°E | Humans | speech |
 | Family 208 (island isolate) (isolate) | 5,000 | around 8°N 76°E | Humans | speech |
-| Family 209 (south Vēsadō highland isolate) (isolate) | 4,000 | around 34°S 70°W | Humans | speech |
+| Family 209 (south Bēsadō highland isolate) (isolate) | 4,000 | around 34°S 70°W | Humans | speech |
 | Family 210 (island isolate) (isolate) | 3,000 | around 57°N 42°W | Humans | speech |
 | Family 211 (island isolate) (isolate) | 3,000 | around 53°N 28°W | Humans | speech |
 | Family 212 (Lamhankhē 3) (isolate) | 3,000 | around 50°N 68°E | Lamhankhē | speech |

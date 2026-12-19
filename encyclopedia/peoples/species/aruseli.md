@@ -32,7 +32,7 @@ Aruseli are among the most welcome of all the other peoples, and many families t
 **Where:** nowhere of their own: in the old houses of long-settled farmland.
 
 **Population:** about 800,000, 0.03 % of all sapient people (provisional until the polities phase).
-- **Range:** about 30,976,554 km², 60 % on Ēkudō, 20 % on Vēsadō, 16 % on Selidō, 3 % on Nuzudō.
+- **Range:** about 30,976,554 km², 60 % on Ēkudō, 20 % on Bēsadō, 16 % on Selidō, 3 % on Nuzudō.
 - **Cities:** about 75,000 live in the mapped towns and cities (9 %).
 - **Mixing:** not of the genus Khēhol, so they have no children with humans; they live beside them.
 - **Neighbours:** [[humans]] (96 %) (the share of each among the people living where they live).

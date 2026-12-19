@@ -24,7 +24,7 @@ Their long lives give them long memories. Talkhē elders often remember events t
 **Where:** Living Stone and the wooded grassland beside it (about 29–30°N 93°W).
 
 **Population:** about 7.9 million, 0.3 % of all sapient people (provisional until the polities phase).
-- **Range:** about 2,130,766 km², 100 % on Vēsadō.
+- **Range:** about 2,130,766 km², 100 % on Bēsadō.
 - **Cities:** about 2,000 live in the mapped towns and cities (0 %).
 - **Refuges:** later farmers took much of their best land; they hold out where farming is poor or where the ground favours them.
 - **Neighbours:** [[humans]] (3 %) (the share of each among the people living where they live).

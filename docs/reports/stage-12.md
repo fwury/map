@@ -45,11 +45,11 @@ This is the **indigenous** layer: it shows languages before states levelled them
 Of the 239 families, 181 are human and 58 belong to other peoples. 40 of the 43 expansions survive as families; 3 were swallowed by later ones. The largest is **Family 1**, farmers from northwest Ēkudō about 8,600 years ago, with about 320 million speakers and 43 branches.
 
 **Spread zones:** Ēkudō's interior (two farming families and a herding family), the northern forests and tundra of both continents, and Selidō.
-**Residual zones:** the rugged, wet east of Vēsadō and Ēkudō's long east coast and its islands, with many small families and isolates.
+**Residual zones:** the rugged, wet east of Bēsadō and Ēkudō's long east coast and its islands, with many small families and isolates.
 
 ## 3. Placeholder names
 
-Families are called "Family 7 (west Vēsadō grain farmers)" until they are named. The number is the family's rank by speakers. Article ids come from the homeland coordinates (`langfam-461n-0234e`), so they stay put when the numbers change on a re-run. Re-running the stage with the same inputs gives the same families.
+Families are called "Family 7 (west Bēsadō grain farmers)" until they are named. The number is the family's rank by speakers. Article ids come from the homeland coordinates (`langfam-461n-0234e`), so they stay put when the numbers change on a re-run. Re-running the stage with the same inputs gives the same families.
 
 ## 4. Known issues and choices for you
 

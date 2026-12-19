@@ -1,6 +1,6 @@
 ---
 id: langfam-468s-0306w
-title: Family 20 (southeast Vēsadō desert herders)
+title: Family 20 (southeast Bēsadō desert herders)
 type: Language family
 template: language
 aliases: [Family 20]
@@ -20,7 +20,7 @@ aliases: [Family 20]
 
 ## Overview
 
-Family 20 (southeast Vēsadō desert herders) spread with herding from a homeland around 47°S 31°W, beginning about 6,100 years ago. Today it is spoken in 781 regions over about 5,047,077 km², and it is the main family in 505 of them.
+Family 20 (southeast Bēsadō desert herders) spread with herding from a homeland around 47°S 31°W, beginning about 6,100 years ago. Today it is spoken in 781 regions over about 5,047,077 km², and it is the main family in 505 of them.
 
 Its expansion reached 3,118 regions; later expansions took back 2,337 of them.
 
@@ -41,9 +41,9 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-408s-0497w|Family 13 (southeast Vēsadō steppe herders)]] (37 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (22 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Vēsadō resettlers)]] (13 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (9 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (5 % of its borders), Family 104 (southeast Vēsadō lowland relics) (3 % of its borders).
+[[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (37 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (22 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (13 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (9 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (5 % of its borders), Family 104 (southeast Bēsadō lowland relics) (3 % of its borders).
 
 ## Relic pockets
 
-Small families surviving inside its range: Family 181 (southeast Vēsadō highland isolate) (16,000).
+Small families surviving inside its range: Family 181 (southeast Bēsadō highland isolate) (16,000).
 <!-- /languages -->

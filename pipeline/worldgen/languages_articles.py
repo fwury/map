@@ -7,7 +7,7 @@
 * one overview article of all families, with the small families and isolates as a table;
 * the list of simulated expansions at the end of planning/era-table.md.
 
-Family names are placeholders ("Family 7 (west Vēsadō grain farmers)") until conlanging;
+Family names are placeholders ("Family 7 (west Bēsadō grain farmers)") until conlanging;
 the article ids come from the homeland's coordinates, so they survive re-numbering.
 """
 from __future__ import annotations

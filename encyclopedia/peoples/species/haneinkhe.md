@@ -24,7 +24,7 @@ Their constant reading has a cost described by the Reading Principle: they can p
 **Where:** the Cenote Plain (about 2°S 101°W), with large communities in the cities around it.
 
 **Population:** about 15 million, 0.6 % of all sapient people (provisional until the polities phase).
-- **Range:** about 1,066,417 km², 100 % on Vēsadō.
+- **Range:** about 1,066,417 km², 100 % on Bēsadō.
 - **Cities:** about 1.8 million live in the mapped towns and cities (12 %).
 - **Refuges:** later farmers took much of their best land; they hold out where farming is poor or where the ground favours them.
 - **Neighbours:** [[humans]] (5 %), [[gawipakh]] (3 %) (the share of each among the people living where they live).

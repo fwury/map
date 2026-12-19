@@ -9,7 +9,7 @@
   "homeland": {
    "lat": 9.04,
    "lon": -102.88,
-   "where": "west Vēsadō",
+   "where": "west Bēsadō",
    "place": "the Bright Spring of the Crowned Plain"
   },
   "start_years_ago": 3900,
@@ -17,21 +17,21 @@
   "regions_majority": 21,
   "second_centres": [],
   "regions_present": 2195,
-  "homeland_language": "Family 2 (west Vēsadō grain farmers)",
+  "homeland_language": "Family 2 (west Bēsadō grain farmers)",
   "liturgical_language": false,
   "followers_in_homeland_family": 0.951,
   "language_families_reached": 2,
   "top_language_families": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.951
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.037
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.008
    ],
    [
@@ -39,15 +39,15 @@
     0.003
    ],
    [
-    "Family 118 (northwest Vēsadō desert herders)",
+    "Family 118 (northwest Bēsadō desert herders)",
     0.001
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.997
+   "Bēsadō": 0.997
   },
   "code": 10,
-  "label": "Tradition 10 (spring pilgrimage faith, west Vēsadō)"
+  "label": "Tradition 10 (spring pilgrimage faith, west Bēsadō)"
  },
  {
   "id": "relig-008s-1455w",
@@ -59,7 +59,7 @@
   "homeland": {
    "lat": -0.76,
    "lon": -145.5,
-   "where": "west Vēsadō",
+   "where": "west Bēsadō",
    "place": "a bright spring"
   },
   "start_years_ago": 3600,
@@ -67,17 +67,17 @@
   "regions_majority": 112,
   "second_centres": [],
   "regions_present": 697,
-  "homeland_language": "Family 2 (west Vēsadō grain farmers)",
+  "homeland_language": "Family 2 (west Bēsadō grain farmers)",
   "liturgical_language": false,
   "followers_in_homeland_family": 0.205,
   "language_families_reached": 3,
   "top_language_families": [
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.735
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.205
    ],
    [
@@ -89,17 +89,17 @@
     0.011
    ],
    [
-    "Family 24 (northwest Vēsadō grain farmers)",
+    "Family 24 (northwest Bēsadō grain farmers)",
     0.0
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.866,
+   "Bēsadō": 0.866,
    "Selidō": 0.012,
    "islands": 0.122
   },
   "code": 14,
-  "label": "Tradition 14 (spring pilgrimage faith, west Vēsadō)"
+  "label": "Tradition 14 (spring pilgrimage faith, west Bēsadō)"
  },
  {
   "id": "relig-390s-1450w",
@@ -129,7 +129,7 @@
     0.597
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.307
    ],
    [
@@ -137,7 +137,7 @@
     0.052
    ],
    [
-    "Family 29 (south Vēsadō steppe herders)",
+    "Family 29 (south Bēsadō steppe herders)",
     0.026
    ],
    [
@@ -146,7 +146,7 @@
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.015,
+   "Bēsadō": 0.015,
    "Selidō": 0.972,
    "islands": 0.013
   },
@@ -163,7 +163,7 @@
   "homeland": {
    "lat": -20.64,
    "lon": -36.43,
-   "where": "southeast Vēsadō",
+   "where": "southeast Bēsadō",
    "place": null
   },
   "start_years_ago": 3000,
@@ -173,28 +173,28 @@
    {
     "lat": 44.18,
     "lon": -132.41,
-    "where": "northwest Vēsadō",
+    "where": "northwest Bēsadō",
     "kind": "mission"
    },
    {
     "lat": -10.58,
     "lon": -87.76,
-    "where": "south Vēsadō",
+    "where": "south Bēsadō",
     "kind": "mission"
    }
   ],
   "regions_present": 2473,
-  "homeland_language": "Family 20 (southeast Vēsadō desert herders)",
+  "homeland_language": "Family 20 (southeast Bēsadō desert herders)",
   "liturgical_language": true,
   "followers_in_homeland_family": 0.306,
   "language_families_reached": 5,
   "top_language_families": [
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.338
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.306
    ],
    [
@@ -202,19 +202,19 @@
     0.179
    ],
    [
-    "Family 24 (northwest Vēsadō grain farmers)",
+    "Family 24 (northwest Bēsadō grain farmers)",
     0.053
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.035
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.998
+   "Bēsadō": 0.998
   },
   "code": 6,
-  "label": "Tradition 6 (contemplative school, southeast Vēsadō)"
+  "label": "Tradition 6 (contemplative school, southeast Bēsadō)"
  },
  {
   "id": "relig-434n-1542e",
@@ -390,7 +390,7 @@
   "homeland": {
    "lat": -0.93,
    "lon": -112.9,
-   "where": "west Vēsadō",
+   "where": "west Bēsadō",
    "place": null
   },
   "start_years_ago": 1800,
@@ -398,17 +398,17 @@
   "regions_majority": 680,
   "second_centres": [],
   "regions_present": 2697,
-  "homeland_language": "Family 2 (west Vēsadō grain farmers)",
+  "homeland_language": "Family 2 (west Bēsadō grain farmers)",
   "liturgical_language": false,
   "followers_in_homeland_family": 0.955,
   "language_families_reached": 2,
   "top_language_families": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.955
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.029
    ],
    [
@@ -416,19 +416,19 @@
     0.012
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.003
    ],
    [
-    "Family 118 (northwest Vēsadō desert herders)",
+    "Family 118 (northwest Bēsadō desert herders)",
     0.0
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.99
+   "Bēsadō": 0.99
   },
   "code": 4,
-  "label": "Tradition 4 (temple pantheon and oracles, west Vēsadō)"
+  "label": "Tradition 4 (temple pantheon and oracles, west Bēsadō)"
  },
  {
   "id": "relig-379n-1036w",
@@ -440,7 +440,7 @@
   "homeland": {
    "lat": 37.93,
    "lon": -103.58,
-   "where": "northwest Vēsadō",
+   "where": "northwest Bēsadō",
    "place": "Mirage Country"
   },
   "start_years_ago": 1750,
@@ -467,7 +467,7 @@
    }
   ],
   "regions_present": 22345,
-  "homeland_language": "Family 15 (northwest Vēsadō steppe herders)",
+  "homeland_language": "Family 15 (northwest Bēsadō steppe herders)",
   "liturgical_language": true,
   "followers_in_homeland_family": 0.063,
   "language_families_reached": 11,
@@ -477,7 +477,7 @@
     0.163
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.162
    ],
    [
@@ -494,13 +494,13 @@
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.324,
+   "Bēsadō": 0.324,
    "Ēkudō": 0.61,
    "Nuzudō": 0.033,
    "islands": 0.027
   },
   "code": 1,
-  "label": "Tradition 1 (caravan founder-faith, northwest Vēsadō)"
+  "label": "Tradition 1 (caravan founder-faith, northwest Bēsadō)"
  },
  {
   "id": "relig-341n-0954w",
@@ -512,7 +512,7 @@
   "homeland": {
    "lat": 34.12,
    "lon": -95.41,
-   "where": "northwest Vēsadō",
+   "where": "northwest Bēsadō",
    "place": "Witness Meadow"
   },
   "start_years_ago": 1600,
@@ -520,21 +520,21 @@
   "regions_majority": 181,
   "second_centres": [],
   "regions_present": 882,
-  "homeland_language": "Family 15 (northwest Vēsadō steppe herders)",
+  "homeland_language": "Family 15 (northwest Bēsadō steppe herders)",
   "liturgical_language": false,
   "followers_in_homeland_family": 1.0,
   "language_families_reached": 1,
   "top_language_families": [
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     1.0
    ]
   ],
   "by_continent": {
-   "Vēsadō": 1.0
+   "Bēsadō": 1.0
   },
   "code": 17,
-  "label": "Tradition 17 (witness and oath faith, northwest Vēsadō)"
+  "label": "Tradition 17 (witness and oath faith, northwest Bēsadō)"
  },
  {
   "id": "relig-046s-0411w",
@@ -546,7 +546,7 @@
   "homeland": {
    "lat": -4.61,
    "lon": -41.09,
-   "where": "southeast Vēsadō",
+   "where": "southeast Bēsadō",
    "place": "the Charnel Terraces"
   },
   "start_years_ago": 1550,
@@ -571,7 +571,7 @@
     0.804
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.091
    ],
    [
@@ -579,7 +579,7 @@
     0.074
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.016
    ],
    [
@@ -588,11 +588,11 @@
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.911,
+   "Bēsadō": 0.911,
    "Ēkudō": 0.089
   },
   "code": 15,
-  "label": "Tradition 15 (sacrificial temple cult, southeast Vēsadō)"
+  "label": "Tradition 15 (sacrificial temple cult, southeast Bēsadō)"
  },
  {
   "id": "relig-379n-1064e",
@@ -687,7 +687,7 @@
     0.139
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.099
    ],
    [
@@ -696,7 +696,7 @@
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.067,
+   "Bēsadō": 0.067,
    "Ēkudō": 0.863,
    "islands": 0.07
   },
@@ -807,7 +807,7 @@
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.236,
+   "Bēsadō": 0.236,
    "Ēkudō": 0.343,
    "Nuzudō": 0.192,
    "islands": 0.228
@@ -847,20 +847,20 @@
     0.083
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.065
    ],
    [
-    "Family 62 (southeast Vēsadō lowland relics)",
+    "Family 62 (southeast Bēsadō lowland relics)",
     0.012
    ],
    [
-    "Family 93 (southeast Vēsadō highland relics)",
+    "Family 93 (southeast Bēsadō highland relics)",
     0.007
    ]
   ],
   "by_continent": {
-   "Vēsadō": 0.86,
+   "Bēsadō": 0.86,
    "islands": 0.14
   },
   "code": 16,

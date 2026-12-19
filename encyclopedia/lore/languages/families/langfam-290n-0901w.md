@@ -38,5 +38,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-307n-0948w|Family 15 (northwest Vēsadō steppe herders)]] (55 % of its borders), [[langfam-322n-0922w|Family 46 (Talkhē 2)]] (38 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (7 % of its borders).
+[[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (55 % of its borders), [[langfam-322n-0922w|Family 46 (Talkhē 2)]] (38 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (7 % of its borders).
 <!-- /languages -->

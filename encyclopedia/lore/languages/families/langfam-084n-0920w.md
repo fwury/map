@@ -1,6 +1,6 @@
 ---
 id: langfam-084n-0920w
-title: Family 8 (central Vēsadō grain farmers)
+title: Family 8 (central Bēsadō grain farmers)
 type: Language family
 template: language
 aliases: [Family 8]
@@ -20,7 +20,7 @@ aliases: [Family 8]
 
 ## Overview
 
-Family 8 (central Vēsadō grain farmers) spread with farming from a homeland around 8°N 92°W, beginning about 6,950 years ago. Today it is spoken in 2,627 regions over about 17,464,342 km², and it is the main family in 1,384 of them.
+Family 8 (central Bēsadō grain farmers) spread with farming from a homeland around 8°N 92°W, beginning about 6,950 years ago. Today it is spoken in 2,627 regions over about 17,464,342 km², and it is the main family in 1,384 of them.
 
 Its expansion reached 11,195 regions; later expansions took back 8,568 of them.
 
@@ -55,9 +55,9 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] (26 % of its borders), [[langfam-022n-1267w|Family 19 (Nukhkhē 1, main)]] (16 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (11 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Vēsadō steppe herders)]] (10 % of its borders), [[langfam-056n-0619w|Family 17 (Hunkhē 1, main)]] (7 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (5 % of its borders).
+[[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (26 % of its borders), [[langfam-022n-1267w|Family 19 (Nukhkhē 1, main)]] (16 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (11 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (10 % of its borders), [[langfam-056n-0619w|Family 17 (Hunkhē 1, main)]] (7 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (5 % of its borders).
 
 ## Relic pockets
 
-Small families surviving inside its range: Family 71 (Nukhkhē 6) (1.2 million), Family 209 (south Vēsadō highland isolate) (4,000).
+Small families surviving inside its range: Family 71 (Nukhkhē 6) (1.2 million), Family 209 (south Bēsadō highland isolate) (4,000).
 <!-- /languages -->

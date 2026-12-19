@@ -32,7 +32,7 @@ Lomep are mostly welcome, but not everywhere. Some peoples believe that they ste
 **Where:** nowhere of their own: among humans, mostly in towns and cities.
 
 **Population:** about 1 million, 0.04 % of all sapient people (provisional until the polities phase).
-- **Range:** about 51,476,940 km², 56 % on Ēkudō, 27 % on Vēsadō, 10 % on Selidō, 4 % on Nuzudō.
+- **Range:** about 51,476,940 km², 56 % on Ēkudō, 27 % on Bēsadō, 10 % on Selidō, 4 % on Nuzudō.
 - **Cities:** about 140,000 live in the mapped towns and cities (14 %).
 - **Mixing:** not of the genus Khēhol, so they have no children with humans; they live beside them.
 - **Neighbours:** [[humans]] (95 %) (the share of each among the people living where they live).

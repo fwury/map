@@ -32,7 +32,7 @@ That is far more than anyone should build in full. A suggested order:
 ## Fields in `families.json`
 
 - **id**: the article id (`langfam-461n-0234e`, from the homeland's coordinates). It is stable across re-runs.
-- **code, label**: the rank by speakers and the placeholder name, e.g. "Family 7 (west Vēsadō grain farmers)". Both are placeholders, to be replaced by real names.
+- **code, label**: the rank by speakers and the placeholder name, e.g. "Family 7 (west Bēsadō grain farmers)". Both are placeholders, to be replaced by real names.
 - **people, modality**: who speaks it, and how it is carried.
   - Human families are spoken. 13 families of other peoples are not spoken aloud: they use scent, sign, crest colour, drumming, stamping, ultrasound, mind-coupling and others.
   - Species anatomy is in `encyclopedia/peoples/species/`.
@@ -56,5 +56,5 @@ That is far more than anyone should build in full. A suggested order:
 - **Time depth:** the families on today's map are at most ~9,000 years old. Anything older survives only as isolates, substrate words and place names.
 - **The ancient learned language:** the language of the civilization destroyed in the Gnosiclysm, about 20,000 years ago. It survives only through the Lamhankhē Lake Courts, whose court language changed very little. Old learned loanwords may come from there, as Retachiw's *har* and *shim* did.
 - **Retachiw:** a dead family. Proto-Retachiw is about 5,500 years old and the empire lasted 4,800–3,000 years ago. Its words can be loans into the families the empire ruled.
-- **Ēkudō, Vēsadō, Selidō, Nuzudō** are the native names of the continents (East, West, South, the Isle).
+- **Ēkudō, Bēsadō, Selidō, Nuzudō** are the native names of the continents (East, West, South, the Isle).
 - **States:** they will level these families later, in Phase 5. Expect some branches to become imperial languages and others to shrink.

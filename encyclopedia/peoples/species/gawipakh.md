@@ -24,7 +24,7 @@ Most Gawipakh eat fruit, nectar, and insects, and many are skilled farmers of ca
 **Where:** the caves of the Cenote Plain, shared with the Hanëinkhē.
 
 **Population:** about 900,000, 0.04 % of all sapient people (provisional until the polities phase).
-- **Range:** about 166,835 km², 98 % on Vēsadō.
+- **Range:** about 166,835 km², 98 % on Bēsadō.
 - **Cities:** they do not live in towns or cities.
 - **Refuges:** later farmers took much of their best land; they hold out where farming is poor or where the ground favours them.
 - **Mixing:** not of the genus Khēhol, so they have no children with humans; they live beside them.

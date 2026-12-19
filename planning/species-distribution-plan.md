@@ -82,7 +82,7 @@ Answers given since then override it where they differ (see `roadmap-decisions.m
 | **Dōhak** | Gold-bearing mound country on the East's southern steppe (110–132°E, 24–11°S) | | |
 | **Pumiin** | Dry scrubby hills on the Isle: an island population, reachable by slave-raiders' ships | | |
 | **Senahip** | Mirage Country | | |
-| **Oruinkhē** (new) | The densest substrate: Vēsadō's equatorial west (5°N 105°W) and Ēkudō's deep-substrate south (35°S 135°E). Absorbs the former "Marked humans" subspecies | Grave-speaker communities in nearby cities | ~6 million |
+| **Oruinkhē** (new) | The densest substrate: Bēsadō's equatorial west (5°N 105°W) and Ēkudō's deep-substrate south (35°S 135°E). Absorbs the former "Marked humans" subspecies | Grave-speaker communities in nearby cities | ~6 million |
 | **Hartsapkhē** (new) | Claimed and Torn ground (Stage 8 conditions): Selidō's south, Ēkudō's northeast, the equatorial coast | City minorities and mercenaries; share capped at 30 % | ~10 million |
 | **Hittup** (new, genus Tuphol) | The steppes of Ēkudō, from the mound country south to 38°S; nomadic | Couriers in the steppe cities | ~20 million |
 | **Hemgawi** (new, genus Lophol) | Cold northern coasts of Ēkudō (55°N, 40–165°E) | | ~1.5 million |

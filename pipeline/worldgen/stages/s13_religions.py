@@ -147,7 +147,7 @@ MODES = {   # language-border cost, sea multiplier, local-power resistance
     "elite": dict(lang=0.7, sea=0.8, res=0.6),
 }
 
-CONT = {"Vēsadō": (24.3, -100.5), "Ēkudō": (-35.2, 134.9), "Selidō": (-39.7, -123.8), "Nuzudō": (19.4, 20.8)}
+CONT = {"Bēsadō": (24.3, -100.5), "Ēkudō": (-35.2, 134.9), "Selidō": (-39.7, -123.8), "Nuzudō": (19.4, 20.8)}
 
 
 def run(n: int = 2048) -> dict:

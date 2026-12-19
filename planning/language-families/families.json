@@ -93,7 +93,7 @@
     0.094
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.051
    ]
   ],
@@ -3231,7 +3231,7 @@
  {
   "id": "langfam-009s-1129w",
   "code": 2,
-  "label": "Family 2 (west Vēsadō grain farmers)",
+  "label": "Family 2 (west Bēsadō grain farmers)",
   "size": "large",
   "kind": "farming",
   "people": "Humans",
@@ -3299,7 +3299,7 @@
   },
   "neighbours": [
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.251
    ],
    [
@@ -7398,7 +7398,7 @@
   },
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.425
    ],
    [
@@ -7406,7 +7406,7 @@
     0.278
    ],
    [
-    "Family 29 (south Vēsadō steppe herders)",
+    "Family 29 (south Bēsadō steppe herders)",
     0.162
    ],
    [
@@ -10149,7 +10149,7 @@
  {
   "id": "langfam-084n-0920w",
   "code": 8,
-  "label": "Family 8 (central Vēsadō grain farmers)",
+  "label": "Family 8 (central Bēsadō grain farmers)",
   "size": "large",
   "kind": "farming",
   "people": "Humans",
@@ -10214,7 +10214,7 @@
   },
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.265
    ],
    [
@@ -10226,7 +10226,7 @@
     0.109
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.102
    ],
    [
@@ -10241,7 +10241,7 @@
   "enclave_in": null,
   "relic_pockets_inside": [
    "Family 71 (Nukhkhē 6)",
-   "Family 209 (south Vēsadō highland isolate)"
+   "Family 209 (south Bēsadō highland isolate)"
   ],
   "branches": [
    {
@@ -17137,7 +17137,7 @@
  {
   "id": "langfam-408s-0497w",
   "code": 13,
-  "label": "Family 13 (southeast Vēsadō steppe herders)",
+  "label": "Family 13 (southeast Bēsadō steppe herders)",
   "size": "medium",
   "kind": "herding",
   "people": "Humans",
@@ -17208,7 +17208,7 @@
     0.334
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.187
    ],
    [
@@ -17216,7 +17216,7 @@
     0.115
    ],
    [
-    "Family 29 (south Vēsadō steppe herders)",
+    "Family 29 (south Bēsadō steppe herders)",
     0.084
    ],
    [
@@ -17224,7 +17224,7 @@
     0.076
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.072
    ]
   ],
@@ -19173,7 +19173,7 @@
  {
   "id": "langfam-307n-0948w",
   "code": 15,
-  "label": "Family 15 (northwest Vēsadō steppe herders)",
+  "label": "Family 15 (northwest Bēsadō steppe herders)",
   "size": "medium",
   "kind": "herding",
   "people": "Humans",
@@ -19241,7 +19241,7 @@
   },
   "neighbours": [
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.18
    ],
    [
@@ -20151,7 +20151,7 @@
     0.418
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.162
    ],
    [
@@ -20159,15 +20159,15 @@
     0.117
    ],
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.083
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.078
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.05
    ]
   ],
@@ -21157,15 +21157,15 @@
     0.18
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.156
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.065
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.003
    ],
    [
@@ -23902,11 +23902,11 @@
   },
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.555
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.401
    ],
    [
@@ -24732,7 +24732,7 @@
  {
   "id": "langfam-468s-0306w",
   "code": 20,
-  "label": "Family 20 (southeast Vēsadō desert herders)",
+  "label": "Family 20 (southeast Bēsadō desert herders)",
   "size": "medium",
   "kind": "herding",
   "people": "Humans",
@@ -24794,7 +24794,7 @@
   },
   "neighbours": [
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.366
    ],
    [
@@ -24802,7 +24802,7 @@
     0.217
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.13
    ],
    [
@@ -24814,13 +24814,13 @@
     0.054
    ],
    [
-    "Family 104 (southeast Vēsadō lowland relics)",
+    "Family 104 (southeast Bēsadō lowland relics)",
     0.026
    ]
   ],
   "enclave_in": null,
   "relic_pockets_inside": [
-   "Family 181 (southeast Vēsadō highland isolate)"
+   "Family 181 (southeast Bēsadō highland isolate)"
   ],
   "branches": [
    {
@@ -29188,7 +29188,7 @@
  {
   "id": "langfam-417n-1296w",
   "code": 24,
-  "label": "Family 24 (northwest Vēsadō grain farmers)",
+  "label": "Family 24 (northwest Bēsadō grain farmers)",
   "size": "medium",
   "kind": "farming",
   "people": "Humans",
@@ -29245,15 +29245,15 @@
   },
   "neighbours": [
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.439
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.332
    ],
    [
-    "Family 118 (northwest Vēsadō desert herders)",
+    "Family 118 (northwest Bēsadō desert herders)",
     0.125
    ],
    [
@@ -30957,15 +30957,15 @@
     0.332
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.232
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.179
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.109
    ],
    [
@@ -32013,7 +32013,7 @@
   },
   "neighbours": [
    [
-    "Family 29 (south Vēsadō steppe herders)",
+    "Family 29 (south Bēsadō steppe herders)",
     0.721
    ],
    [
@@ -32021,7 +32021,7 @@
     0.179
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.1
    ]
   ],
@@ -32438,7 +32438,7 @@
     0.143
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.12
    ]
   ],
@@ -33194,7 +33194,7 @@
  {
   "id": "langfam-604s-0704w",
   "code": 29,
-  "label": "Family 29 (south Vēsadō steppe herders)",
+  "label": "Family 29 (south Bēsadō steppe herders)",
   "size": "medium",
   "kind": "herding",
   "people": "Humans",
@@ -33260,11 +33260,11 @@
     0.314
    ],
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.255
    ],
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.156
    ],
    [
@@ -33276,7 +33276,7 @@
     0.073
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.045
    ]
   ],
@@ -36158,7 +36158,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.754
    ],
    [
@@ -36170,7 +36170,7 @@
     0.023
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.003
    ]
   ],
@@ -38308,11 +38308,11 @@
     0.733
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.164
    ],
    [
-    "Family 89 (northeast Vēsadō desert herders)",
+    "Family 89 (northeast Bēsadō desert herders)",
     0.072
    ],
    [
@@ -38613,7 +38613,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.573
    ],
    [
@@ -38621,7 +38621,7 @@
     0.283
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.128
    ],
    [
@@ -39292,11 +39292,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.421
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.262
    ],
    [
@@ -39972,7 +39972,7 @@
  {
   "id": "langfam-036s-0454w",
   "code": 37,
-  "label": "Family 37 (southeast Vēsadō resettlers)",
+  "label": "Family 37 (southeast Bēsadō resettlers)",
   "size": "medium",
   "kind": "foraging",
   "people": "Humans",
@@ -40036,7 +40036,7 @@
     0.459
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.337
    ],
    [
@@ -40044,15 +40044,15 @@
     0.059
    ],
    [
-    "Family 104 (southeast Vēsadō lowland relics)",
+    "Family 104 (southeast Bēsadō lowland relics)",
     0.02
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.019
    ],
    [
-    "Family 178 (southeast Vēsadō highland isolate)",
+    "Family 178 (southeast Bēsadō highland isolate)",
     0.017
    ]
   ],
@@ -40675,7 +40675,7 @@
   },
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.479
    ],
    [
@@ -40687,7 +40687,7 @@
     0.054
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.051
    ],
    [
@@ -40695,7 +40695,7 @@
     0.023
    ],
    [
-    "Family 29 (south Vēsadō steppe herders)",
+    "Family 29 (south Bēsadō steppe herders)",
     0.014
    ]
   ],
@@ -40954,7 +40954,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.551
    ],
    [
@@ -41887,7 +41887,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.45
    ],
    [
@@ -42999,7 +42999,7 @@
     0.373
    ],
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.176
    ],
    [
@@ -43011,7 +43011,7 @@
     0.124
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.097
    ],
    [
@@ -45278,7 +45278,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.672
    ],
    [
@@ -49757,7 +49757,7 @@
  {
   "id": "langfam-165s-0224w",
   "code": 54,
-  "label": "Family 54 (southeast Vēsadō lowland relics)",
+  "label": "Family 54 (southeast Bēsadō lowland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -49813,23 +49813,23 @@
     0.251
    ],
    [
-    "Family 62 (southeast Vēsadō lowland relics)",
+    "Family 62 (southeast Bēsadō lowland relics)",
     0.236
    ],
    [
-    "Family 113 (southeast Vēsadō highland relics)",
+    "Family 113 (southeast Bēsadō highland relics)",
     0.228
    ],
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.182
    ],
    [
-    "Family 134 (southeast Vēsadō rainforest relics)",
+    "Family 134 (southeast Bēsadō rainforest relics)",
     0.046
    ],
    [
-    "Family 131 (southeast Vēsadō highland relics)",
+    "Family 131 (southeast Bēsadō highland relics)",
     0.015
    ]
   ],
@@ -53738,7 +53738,7 @@
  {
   "id": "langfam-155s-0212w",
   "code": 62,
-  "label": "Family 62 (southeast Vēsadō lowland relics)",
+  "label": "Family 62 (southeast Bēsadō lowland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -53789,7 +53789,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.422
    ],
    [
@@ -53797,11 +53797,11 @@
     0.239
    ],
    [
-    "Family 93 (southeast Vēsadō highland relics)",
+    "Family 93 (southeast Bēsadō highland relics)",
     0.229
    ],
    [
-    "Family 130 (southeast Vēsadō highland relics)",
+    "Family 130 (southeast Bēsadō highland relics)",
     0.11
    ]
   ],
@@ -54085,11 +54085,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.954
    ],
    [
-    "Family 24 (northwest Vēsadō grain farmers)",
+    "Family 24 (northwest Bēsadō grain farmers)",
     0.04
    ],
    [
@@ -54097,11 +54097,11 @@
     0.003
    ],
    [
-    "Family 118 (northwest Vēsadō desert herders)",
+    "Family 118 (northwest Bēsadō desert herders)",
     0.003
    ]
   ],
-  "enclave_in": "Family 15 (northwest Vēsadō steppe herders)",
+  "enclave_in": "Family 15 (northwest Bēsadō steppe herders)",
   "relic_pockets_inside": [],
   "branches": [
    {
@@ -54597,7 +54597,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.52
    ],
    [
@@ -58064,7 +58064,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.959
    ],
    [
@@ -58072,7 +58072,7 @@
     0.041
    ]
   ],
-  "enclave_in": "Family 8 (central Vēsadō grain farmers)",
+  "enclave_in": "Family 8 (central Bēsadō grain farmers)",
   "relic_pockets_inside": [],
   "branches": [
    {
@@ -58799,7 +58799,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.458
    ],
    [
@@ -59270,7 +59270,7 @@
  {
   "id": "langfam-154s-0279w",
   "code": 76,
-  "label": "Family 76 (southeast Vēsadō highland relics)",
+  "label": "Family 76 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -59313,23 +59313,23 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.306
    ],
    [
-    "Family 138 (southeast Vēsadō highland relics)",
+    "Family 138 (southeast Bēsadō highland relics)",
     0.181
    ],
    [
-    "Family 113 (southeast Vēsadō highland relics)",
+    "Family 113 (southeast Bēsadō highland relics)",
     0.121
    ],
    [
-    "Family 150 (southeast Vēsadō highland isolate)",
+    "Family 150 (southeast Bēsadō highland isolate)",
     0.099
    ],
    [
-    "Family 107 (southeast Vēsadō highland relics)",
+    "Family 107 (southeast Bēsadō highland relics)",
     0.082
    ],
    [
@@ -59609,11 +59609,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 29 (south Vēsadō steppe herders)",
+    "Family 29 (south Bēsadō steppe herders)",
     1.0
    ]
   ],
-  "enclave_in": "Family 29 (south Vēsadō steppe herders)",
+  "enclave_in": "Family 29 (south Bēsadō steppe herders)",
   "relic_pockets_inside": [],
   "branches": [
    {
@@ -62539,7 +62539,7 @@
  {
   "id": "langfam-191s-0263w",
   "code": 82,
-  "label": "Family 82 (southeast Vēsadō highland relics)",
+  "label": "Family 82 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -62594,7 +62594,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 107 (southeast Vēsadō highland relics)",
+    "Family 107 (southeast Bēsadō highland relics)",
     0.312
    ],
    [
@@ -62602,15 +62602,15 @@
     0.306
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.265
    ],
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.1
    ],
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.018
    ]
   ],
@@ -65055,7 +65055,7 @@
  {
   "id": "langfam-411n-0657w",
   "code": 89,
-  "label": "Family 89 (northeast Vēsadō desert herders)",
+  "label": "Family 89 (northeast Bēsadō desert herders)",
   "size": "small",
   "kind": "herding",
   "people": "Humans",
@@ -65118,7 +65118,7 @@
     0.511
    ],
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.217
    ],
    [
@@ -65126,7 +65126,7 @@
     0.166
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.106
    ]
   ],
@@ -66004,15 +66004,15 @@
     0.093
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.056
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.026
    ],
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.019
    ]
   ],
@@ -66674,7 +66674,7 @@
  {
   "id": "langfam-124s-0223w",
   "code": 93,
-  "label": "Family 93 (southeast Vēsadō highland relics)",
+  "label": "Family 93 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -66721,7 +66721,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 62 (southeast Vēsadō lowland relics)",
+    "Family 62 (southeast Bēsadō lowland relics)",
     0.394
    ],
    [
@@ -66729,19 +66729,19 @@
     0.268
    ],
    [
-    "Family 141 (southeast Vēsadō highland isolate)",
+    "Family 141 (southeast Bēsadō highland isolate)",
     0.15
    ],
    [
-    "Family 113 (southeast Vēsadō highland relics)",
+    "Family 113 (southeast Bēsadō highland relics)",
     0.079
    ],
    [
-    "Family 182 (southeast Vēsadō highland relics)",
+    "Family 182 (southeast Bēsadō highland relics)",
     0.071
    ],
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.039
    ]
   ],
@@ -68670,7 +68670,7 @@
  {
   "id": "langfam-180s-0356w",
   "code": 104,
-  "label": "Family 104 (southeast Vēsadō lowland relics)",
+  "label": "Family 104 (southeast Bēsadō lowland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -68709,11 +68709,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.714
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.214
    ],
    [
@@ -69069,7 +69069,7 @@
  {
   "id": "langfam-181s-0274w",
   "code": 107,
-  "label": "Family 107 (southeast Vēsadō highland relics)",
+  "label": "Family 107 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -69124,23 +69124,23 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 82 (southeast Vēsadō highland relics)",
+    "Family 82 (southeast Bēsadō highland relics)",
     0.327
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.296
    ],
    [
-    "Family 119 (southeast Vēsadō highland relics)",
+    "Family 119 (southeast Bēsadō highland relics)",
     0.16
    ],
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.117
    ],
    [
-    "Family 150 (southeast Vēsadō highland isolate)",
+    "Family 150 (southeast Bēsadō highland isolate)",
     0.074
    ],
    [
@@ -70025,7 +70025,7 @@
  {
   "id": "langfam-143s-0261w",
   "code": 113,
-  "label": "Family 113 (southeast Vēsadō highland relics)",
+  "label": "Family 113 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -70072,23 +70072,23 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.523
    ],
    [
-    "Family 131 (southeast Vēsadō highland relics)",
+    "Family 131 (southeast Bēsadō highland relics)",
     0.206
    ],
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.165
    ],
    [
-    "Family 93 (southeast Vēsadō highland relics)",
+    "Family 93 (southeast Bēsadō highland relics)",
     0.059
    ],
    [
-    "Family 196 (southeast Vēsadō highland isolate)",
+    "Family 196 (southeast Bēsadō highland isolate)",
     0.047
    ]
   ],
@@ -70250,7 +70250,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.993
    ],
    [
@@ -70258,7 +70258,7 @@
     0.007
    ]
   ],
-  "enclave_in": "Family 15 (northwest Vēsadō steppe herders)",
+  "enclave_in": "Family 15 (northwest Bēsadō steppe herders)",
   "relic_pockets_inside": [],
   "branches": [
    {
@@ -70907,7 +70907,7 @@
  {
   "id": "langfam-368n-1121w",
   "code": 118,
-  "label": "Family 118 (northwest Vēsadō desert herders)",
+  "label": "Family 118 (northwest Bēsadō desert herders)",
   "size": "small",
   "kind": "herding",
   "people": "Humans",
@@ -70958,15 +70958,15 @@
   },
   "neighbours": [
    [
-    "Family 15 (northwest Vēsadō steppe herders)",
+    "Family 15 (northwest Bēsadō steppe herders)",
     0.495
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.435
    ],
    [
-    "Family 24 (northwest Vēsadō grain farmers)",
+    "Family 24 (northwest Bēsadō grain farmers)",
     0.066
    ],
    [
@@ -71114,7 +71114,7 @@
  {
   "id": "langfam-164s-0311w",
   "code": 119,
-  "label": "Family 119 (southeast Vēsadō highland relics)",
+  "label": "Family 119 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -71161,15 +71161,15 @@
     0.52
    ],
    [
-    "Family 107 (southeast Vēsadō highland relics)",
+    "Family 107 (southeast Bēsadō highland relics)",
     0.26
    ],
    [
-    "Family 150 (southeast Vēsadō highland isolate)",
+    "Family 150 (southeast Bēsadō highland isolate)",
     0.13
    ],
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.09
    ]
   ],
@@ -72257,7 +72257,7 @@
     0.585
    ],
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.231
    ],
    [
@@ -72479,7 +72479,7 @@
     0.33
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.33
    ],
    [
@@ -72793,7 +72793,7 @@
  {
   "id": "langfam-135s-0174w",
   "code": 130,
-  "label": "Family 130 (southeast Vēsadō highland relics)",
+  "label": "Family 130 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -72832,7 +72832,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 62 (southeast Vēsadō lowland relics)",
+    "Family 62 (southeast Bēsadō lowland relics)",
     0.444
    ],
    [
@@ -72840,11 +72840,11 @@
     0.389
    ],
    [
-    "Family 134 (southeast Vēsadō rainforest relics)",
+    "Family 134 (southeast Bēsadō rainforest relics)",
     0.13
    ],
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.037
    ]
   ],
@@ -72912,7 +72912,7 @@
  {
   "id": "langfam-119s-0258w",
   "code": 131,
-  "label": "Family 131 (southeast Vēsadō highland relics)",
+  "label": "Family 131 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -72959,19 +72959,19 @@
     0.479
    ],
    [
-    "Family 113 (southeast Vēsadō highland relics)",
+    "Family 113 (southeast Bēsadō highland relics)",
     0.372
    ],
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.064
    ],
    [
-    "Family 138 (southeast Vēsadō highland relics)",
+    "Family 138 (southeast Bēsadō highland relics)",
     0.043
    ],
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.043
    ]
   ],
@@ -73266,7 +73266,7 @@
  {
   "id": "langfam-209s-0222w",
   "code": 134,
-  "label": "Family 134 (southeast Vēsadō rainforest relics)",
+  "label": "Family 134 (southeast Bēsadō rainforest relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -73316,11 +73316,11 @@
     0.702
    ],
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.214
    ],
    [
-    "Family 130 (southeast Vēsadō highland relics)",
+    "Family 130 (southeast Bēsadō highland relics)",
     0.083
    ]
   ],
@@ -73592,7 +73592,7 @@
  {
   "id": "langfam-075s-0509w",
   "code": 137,
-  "label": "Family 137 (southeast Vēsadō highland relics)",
+  "label": "Family 137 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -73638,23 +73638,23 @@
     0.35
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.212
    ],
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.175
    ],
    [
-    "Family 145 (southeast Vēsadō highland relics)",
+    "Family 145 (southeast Bēsadō highland relics)",
     0.125
    ],
    [
-    "Family 174 (southeast Vēsadō highland relics)",
+    "Family 174 (southeast Bēsadō highland relics)",
     0.112
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.025
    ]
   ],
@@ -73726,7 +73726,7 @@
  {
   "id": "langfam-132s-0288w",
   "code": 138,
-  "label": "Family 138 (southeast Vēsadō highland relics)",
+  "label": "Family 138 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -73768,7 +73768,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.488
    ],
    [
@@ -73776,7 +73776,7 @@
     0.465
    ],
    [
-    "Family 131 (southeast Vēsadō highland relics)",
+    "Family 131 (southeast Bēsadō highland relics)",
     0.047
    ]
   ],
@@ -74136,7 +74136,7 @@
  {
   "id": "langfam-116s-0197w",
   "code": 141,
-  "label": "Family 141 (southeast Vēsadō highland isolate)",
+  "label": "Family 141 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -74178,7 +74178,7 @@
     0.525
    ],
    [
-    "Family 93 (southeast Vēsadō highland relics)",
+    "Family 93 (southeast Bēsadō highland relics)",
     0.475
    ]
   ],
@@ -74218,7 +74218,7 @@
  {
   "id": "langfam-251s-0437w",
   "code": 142,
-  "label": "Family 142 (southeast Vēsadō highland isolate)",
+  "label": "Family 142 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -74256,11 +74256,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.632
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.368
    ]
   ],
@@ -74508,7 +74508,7 @@
  {
   "id": "langfam-067s-0501w",
   "code": 145,
-  "label": "Family 145 (southeast Vēsadō highland relics)",
+  "label": "Family 145 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -74550,19 +74550,19 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.35
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.25
    ],
    [
-    "Family 180 (southeast Vēsadō highland isolate)",
+    "Family 180 (southeast Bēsadō highland isolate)",
     0.233
    ],
    [
-    "Family 137 (southeast Vēsadō highland relics)",
+    "Family 137 (southeast Bēsadō highland relics)",
     0.167
    ]
   ],
@@ -75242,7 +75242,7 @@
  {
   "id": "langfam-166s-0278w",
   "code": 150,
-  "label": "Family 150 (southeast Vēsadō highland isolate)",
+  "label": "Family 150 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -75280,15 +75280,15 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 76 (southeast Vēsadō highland relics)",
+    "Family 76 (southeast Bēsadō highland relics)",
     0.479
    ],
    [
-    "Family 119 (southeast Vēsadō highland relics)",
+    "Family 119 (southeast Bēsadō highland relics)",
     0.271
    ],
    [
-    "Family 107 (southeast Vēsadō highland relics)",
+    "Family 107 (southeast Bēsadō highland relics)",
     0.25
    ]
   ],
@@ -75488,7 +75488,7 @@
  {
   "id": "langfam-096s-0482w",
   "code": 153,
-  "label": "Family 153 (southeast Vēsadō highland isolate)",
+  "label": "Family 153 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -75526,11 +75526,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.711
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.289
    ]
   ],
@@ -76302,7 +76302,7 @@
     0.333
    ],
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.25
    ],
    [
@@ -77292,7 +77292,7 @@
  {
   "id": "langfam-103s-0232w",
   "code": 169,
-  "label": "Family 169 (southeast Vēsadō highland isolate)",
+  "label": "Family 169 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -77334,11 +77334,11 @@
     0.588
    ],
    [
-    "Family 182 (southeast Vēsadō highland relics)",
+    "Family 182 (southeast Bēsadō highland relics)",
     0.294
    ],
    [
-    "Family 196 (southeast Vēsadō highland isolate)",
+    "Family 196 (southeast Bēsadō highland isolate)",
     0.118
    ]
   ],
@@ -77797,7 +77797,7 @@
  {
   "id": "langfam-083s-0522w",
   "code": 174,
-  "label": "Family 174 (southeast Vēsadō highland relics)",
+  "label": "Family 174 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -77835,7 +77835,7 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.4
    ],
    [
@@ -77843,11 +77843,11 @@
     0.3
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.15
    ],
    [
-    "Family 137 (southeast Vēsadō highland relics)",
+    "Family 137 (southeast Bēsadō highland relics)",
     0.15
    ]
   ],
@@ -78176,7 +78176,7 @@
  {
   "id": "langfam-169s-0393w",
   "code": 178,
-  "label": "Family 178 (southeast Vēsadō highland isolate)",
+  "label": "Family 178 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -78214,11 +78214,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.55
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.45
    ]
   ],
@@ -78396,7 +78396,7 @@
  {
   "id": "langfam-060s-0500w",
   "code": 180,
-  "label": "Family 180 (southeast Vēsadō highland isolate)",
+  "label": "Family 180 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -78434,11 +78434,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 145 (southeast Vēsadō highland relics)",
+    "Family 145 (southeast Bēsadō highland relics)",
     0.538
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.462
    ]
   ],
@@ -78478,7 +78478,7 @@
  {
   "id": "langfam-245s-0468w",
   "code": 181,
-  "label": "Family 181 (southeast Vēsadō highland isolate)",
+  "label": "Family 181 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -78516,15 +78516,15 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 20 (southeast Vēsadō desert herders)",
+    "Family 20 (southeast Bēsadō desert herders)",
     0.825
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.175
    ]
   ],
-  "enclave_in": "Family 20 (southeast Vēsadō desert herders)",
+  "enclave_in": "Family 20 (southeast Bēsadō desert herders)",
   "relic_pockets_inside": [],
   "branches": [
    {
@@ -78560,7 +78560,7 @@
  {
   "id": "langfam-103s-0226w",
   "code": 182,
-  "label": "Family 182 (southeast Vēsadō highland relics)",
+  "label": "Family 182 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -78602,11 +78602,11 @@
     0.587
    ],
    [
-    "Family 169 (southeast Vēsadō highland isolate)",
+    "Family 169 (southeast Bēsadō highland isolate)",
     0.217
    ],
    [
-    "Family 93 (southeast Vēsadō highland relics)",
+    "Family 93 (southeast Bēsadō highland relics)",
     0.196
    ]
   ],
@@ -78712,11 +78712,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 2 (west Vēsadō grain farmers)",
+    "Family 2 (west Bēsadō grain farmers)",
     0.5
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.5
    ]
   ],
@@ -78857,7 +78857,7 @@
  {
   "id": "langfam-326s-0673w",
   "code": 185,
-  "label": "Family 185 (southeast Vēsadō highland relics)",
+  "label": "Family 185 (southeast Bēsadō highland relics)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -78895,11 +78895,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.733
    ],
    [
-    "Family 13 (southeast Vēsadō steppe herders)",
+    "Family 13 (southeast Bēsadō steppe herders)",
     0.267
    ]
   ],
@@ -79753,7 +79753,7 @@
  {
   "id": "langfam-107s-0243w",
   "code": 196,
-  "label": "Family 196 (southeast Vēsadō highland isolate)",
+  "label": "Family 196 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -79795,15 +79795,15 @@
     0.419
    ],
    [
-    "Family 113 (southeast Vēsadō highland relics)",
+    "Family 113 (southeast Bēsadō highland relics)",
     0.258
    ],
    [
-    "Family 54 (southeast Vēsadō lowland relics)",
+    "Family 54 (southeast Bēsadō lowland relics)",
     0.194
    ],
    [
-    "Family 169 (southeast Vēsadō highland isolate)",
+    "Family 169 (southeast Bēsadō highland isolate)",
     0.129
    ]
   ],
@@ -80358,7 +80358,7 @@
  {
   "id": "langfam-516n-1390w",
   "code": 203,
-  "label": "Family 203 (northwest Vēsadō northern isolate)",
+  "label": "Family 203 (northwest Bēsadō northern isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -80504,7 +80504,7 @@
  {
   "id": "langfam-059s-0544w",
   "code": 205,
-  "label": "Family 205 (southeast Vēsadō highland isolate)",
+  "label": "Family 205 (southeast Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -80546,11 +80546,11 @@
     0.553
    ],
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     0.263
    ],
    [
-    "Family 37 (southeast Vēsadō resettlers)",
+    "Family 37 (southeast Bēsadō resettlers)",
     0.184
    ]
   ],
@@ -80842,7 +80842,7 @@
  {
   "id": "langfam-342s-0698w",
   "code": 209,
-  "label": "Family 209 (south Vēsadō highland isolate)",
+  "label": "Family 209 (south Bēsadō highland isolate)",
   "size": "small",
   "kind": "background",
   "people": "Humans",
@@ -80880,11 +80880,11 @@
   "expansion": null,
   "neighbours": [
    [
-    "Family 8 (central Vēsadō grain farmers)",
+    "Family 8 (central Bēsadō grain farmers)",
     1.0
    ]
   ],
-  "enclave_in": "Family 8 (central Vēsadō grain farmers)",
+  "enclave_in": "Family 8 (central Bēsadō grain farmers)",
   "relic_pockets_inside": [],
   "branches": [
    {

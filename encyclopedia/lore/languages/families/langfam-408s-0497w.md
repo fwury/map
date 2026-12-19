@@ -1,6 +1,6 @@
 ---
 id: langfam-408s-0497w
-title: Family 13 (southeast Vēsadō steppe herders)
+title: Family 13 (southeast Bēsadō steppe herders)
 type: Language family
 template: language
 aliases: [Family 13]
@@ -20,7 +20,7 @@ aliases: [Family 13]
 
 ## Overview
 
-Family 13 (southeast Vēsadō steppe herders) spread with herding from a homeland around 41°S 50°W, beginning about 4,350 years ago. Today it is spoken in 2,126 regions over about 14,823,278 km², and it is the main family in 1,321 of them.
+Family 13 (southeast Bēsadō steppe herders) spread with herding from a homeland around 41°S 50°W, beginning about 4,350 years ago. Today it is spoken in 2,126 regions over about 14,823,278 km², and it is the main family in 1,321 of them.
 
 Its expansion reached 2,358 regions; later expansions took back 232 of them.
 
@@ -42,5 +42,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-419s-0574w|Family 33 (Hirkhē 2)]] (33 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Vēsadō desert herders)]] (19 % of its borders), Family 64 (Hunkhē 2) (12 % of its borders), [[langfam-604s-0704w|Family 29 (south Vēsadō steppe herders)]] (8 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (8 % of its borders), [[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] (7 % of its borders).
+[[langfam-419s-0574w|Family 33 (Hirkhē 2)]] (33 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (19 % of its borders), Family 64 (Hunkhē 2) (12 % of its borders), [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (8 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (8 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (7 % of its borders).
 <!-- /languages -->

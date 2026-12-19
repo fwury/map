@@ -7,7 +7,7 @@ spoken-by: Scholars, officials, diplomats and long-distance traders, as a second
 script: The Retachiw alphabet; official romanization
 aliases: [Retāri Chiw]
 ---
-**Retachiw** (formally **Retāri Chiw**, "tongue of the scholars") is the classical language of a fallen empire, revived as the shared written language of scholarship, cartography and diplomacy on both Dukdō and Ukdō. It has almost no native speakers. Scholars, officials, merchants and diplomats learn it as a second language, and it is the reference language for maps, gazetteers and encyclopedias, including this one.
+**Retachiw** (formally **Retāri Chiw**, "tongue of the scholars") is the classical language of a fallen empire, revived as the shared written language of scholarship, cartography and diplomacy on both Bēsadō and Ēkudō. It has almost no native speakers. Scholars, officials, merchants and diplomats learn it as a second language, and it is the reference language for maps, gazetteers and encyclopedias, including this one.
 
 Retachiw is the only surviving member of its language family. Its modern standard is regulated by the academies (*ritstër*, "knowledge-place") and written in its own alphabet, with an official romanization.
 
@@ -128,7 +128,7 @@ Short *a, e, i, o, u, ë* (schwa) and *ü*; long *ā, ē, ī, ō, ū*. Schwa has
 
 Stress falls on the first syllable of every word, including foreign names, which makes them sound native.
 
-Native words allow at most two consonants together inside a word. Words may begin with *s* plus a stop (*st-*, *sk-*), and may end in a sonorant plus an obstruent (*tsirk*, cliff; *rint*, ore; *sangk*, work) or any consonant plus *s* (*rits*, knowledge). Elsewhere a vowel was inserted: *i* in inherited words, *ë* in learned ones.
+Native words allow at most two consonants together inside a word. Words may begin with *s* plus a stop (*st-*, *sk-*) or with *skh-*, from an old \**sq-* (*Skhal*), and may end in a sonorant plus an obstruent (*tsirk*, cliff; *rint*, ore; *sangk*, work) or any consonant plus *s* (*rits*, knowledge). Elsewhere a vowel was inserted: *i* in inherited words, *ë* in learned ones.
 
 ## Sound changes
 
@@ -341,16 +341,26 @@ Retachiw is the standard language of maps, but it does not replace local names. 
 4. A feature that neighbouring peoples name differently gets a neutral descriptive name, so the map does not take sides: *Jiw Tsikh* (Narrow Strait).
 5. Features with no local name get descriptive names: *Khir Kuna* (North Sea).
 
-Old imperial names are worn-down compounds, and their generic parts often differ from the modern words: *Pazër* (White River, \**pas-ʔor*) ends in *-ër* where the modern word is *or*, and *Jergër* (Red Mountain, \**ger-kʼor*) ends in *-gër* where the modern word is *gor*. The continents and oceans are named relative to the Archipelago, so that neither continent serves as the reference point.
+Old imperial names are worn-down compounds, and their generic parts often differ from the modern words: *Pazër* (White River, \**pas-ʔor*) ends in *-ër* where the modern word is *or*, and *Jergër* (Red Mountain, \**ger-kʼor*) ends in *-gër* where the modern word is *gor*.
 
-| Name | Feature | Meaning |
-|---|---|---|
-| Dukdō | Western continent | dusk-land |
-| Ukdō | Eastern continent | dawn-land |
-| Hilwan | Archipelago between the continents | island-collection |
-| Duk Hanëkuna | Western ocean | western great sea |
-| Uk Hanëkuna | Eastern ocean | eastern great sea |
-| Ritsidëhu | The Gnosiclysm | washing-away of knowledge |
+### Continents and oceans
+
+The continents are named as a family, after a Classical legend in which the lands are kin: an elder sibling, a younger sibling, a child, and a guest who came among them. The names are older than the academies, which kept them although they rank the continents. Scholars of Ēkudō have long objected to being the "younger" land, and some write the neutral *Duk Dō* (west land) and *Uk Dō* (east land) instead.
+
+The four great oceans are named for what they do to ships: old sailors' names that the academies adopted.
+
+| Name | Feature | Meaning | Notes |
+|---|---|---|---|
+| [[continent-243n-1005w]] | Western continent | elder-sibling land | *bēsa*, from \**baysa*. As in *Kēl*, the *ay* became *ē* only late, after *s* had stopped softening between vowels, so the *s* survived |
+| [[continent-352s-1350e]] | Eastern continent | younger-sibling land | *ēku*, from \**eʔku* |
+| [[continent-397s-1238w]] | Southern island continent | child land | *seli*, child |
+| [[continent-194n-0208e]] | Central continent | guest land | *nuzu*, guest or friend, from \**nusu* |
+| Serk | [[ocean-169n-1724w]] (northern tropical ocean) | the scar | after the seabed fracture running through it |
+| Lomk | [[ocean-170n-1724w]] (northern tropical ocean) | the sleeper | *lom*, sleep, with the old agent ending \**-k*; its northern half freezes in winter |
+| Skhal | [[ocean-389n-0360w]] (northern temperate ocean) | the grinder | \**sqal*; after its pack ice |
+| Kēl | [[ocean-449s-0046e]] (southern temperate ocean) | the swallower | \**kayl*, whose *ay* became *ē* only after palatalization had passed, so the *k* stayed |
+| Selidōri Hanëkuna | [[ocean-376s-0903w]] (southern subtropical ocean) | the great sea of Selidō | a descriptive name |
+| Ritsidëhu | The Gnosiclysm | washing-away of knowledge | |
 
 ## Species names
 
@@ -367,10 +377,10 @@ The following passage is written in the academies' encyclopedic style. Each sent
 
 | Retachiw | Gloss | Translation |
 |---|---|---|
-| *Hilwan Dukdō o Ukdōri pumidë sop.* | archipelago Dukdō and Ukdō-GEN belly-LOC sit | The Archipelago lies between Dukdō and Ukdō. |
-| *Hilwandë yets hilka lākhër.* | archipelago-LOC hundred island-PL exist-REP | It is reported to contain a hundred islands. |
+| *Nuzudō Bēsadō o Ēkudōri pumidë sop.* | Nuzudō Bēsadō and Ēkudō-GEN belly-LOC sit | Nuzudō lies between Bēsadō and Ēkudō. |
+| *Nuzudōri kunadë yets hilka lākhër.* | Nuzudō-GEN sea-LOC hundred island-PL exist-REP | A hundred islands are reported in its sea. |
 | *Khēwan hatbin tsikhkakhal nahë.* | person.COLL boat-INS strait-PL-PERL float-3PL | People cross the straits by boat. |
-| *Hilwanri khēwan wakhë.* | archipelago-GEN person.COLL trade-3PL | The people of the Archipelago are traders. |
+| *Hilkari khēwan wakhë.* | island-PL-GEN person.COLL trade-3PL | The people of the islands are traders. |
 | *Harë hilka kunatsu hakōlë aru.* | god-PL island-PL sea-ABL raise-PFV.PST-3PL TRAD | According to legend, the gods raised the islands from the sea. |
 | *Hurgërë hilka hakōlëzē.* | volcano-PL island-PL raise-PFV.PST-3PL-INFR | Volcanoes probably raised the islands. |
 
@@ -388,7 +398,10 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *hol* | clan, kin | \**xol* | *holsël* (together); genus names |
 | *oru* | elder, ancestor; honorary elder | \**oru* | |
 | *pira* | woman | \**kʷira* | Anim. plural *pirā* |
-| *seli* | child | \**seli* | Anim. plural *selyë* |
+| *seli* | child | \**seli* | Anim. plural *selyë*; *Selidō* |
+| *ēku* | younger sibling | \**eʔku* | *Ēkudō* |
+| *bēsa* | elder sibling | \**baysa* | *Bēsadō* |
+| *nuzu* | guest, friend | \**nusu* | *Nuzudō* |
 | *reta* | scholar, "knower" | \**ret-a* | Plural *retā*; from *ret* |
 | *mila* | learner, student | \**mil-a* | From *mil* (learn) |
 | *yuna* | teacher | \**yun-a* | From *yun* (teach) |
@@ -397,7 +410,8 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *shim* | law | \**sim* (loan) | |
 | *chikhu* | magic | \**kiqu* (loan) | *Chikhurits* (thaumaturgy) |
 | *chiw* | tongue, language | \**qʼiw* | *Retachiw*; *dōchiw* (foreign language) |
-| *sota* | house | \**sota* | |
+| *sota* | house | \**sota* | *Sotahol* (house-kin) |
+| *skhal* | millstone, grinder | \**sqal* | *Skhal* (the ocean) |
 | *hat* | boat | \**hat* | *hatkham* (port) |
 | *jila* | school | \**gila* | *Dōjila* |
 | *tsot* | thing | \**tsot* | |
@@ -419,12 +433,15 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *kham* | mouth; (learned) harbour | \**qam* | *Khamwan* (delta, "mass of mouths") |
 | *han* | breath, life | \**ħen* | |
 | *suk* | blood | \**suk* | |
+| *serk* | scar | \**serk* | *Serk* (the ocean) |
+| *kēl* | gullet, swallower | \**kayl* | *Kēl* (the ocean) |
+| *tup* | hoof | \**tup* | *Tuphol* (hoof-kin) |
 
 ### Land, water and sky
 
 | Root | Meaning | Proto-form | Notes and derivatives |
 |---|---|---|---|
-| *dō* (1) | land | \**daw* | *Dukdō*, *Ukdō*, *Dōrits* |
+| *dō* (1) | land | \**daw* | *Bēsadō*, *Ēkudō*, *Dōrits* |
 | *gor* | mountain | \**kʼor* | Anim.; *-gër* in old compounds |
 | *gal* | hill (formerly also forest) | \**gal*, \**kʼal* | *hun'gal* |
 | *tal* | stone | \**tal* | |
@@ -454,8 +471,8 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *wim* | light | \**wim* | |
 | *dos* | star | \**dos* (loan) | *dostër* (observatory) |
 | *muk* | night | \**muk* | |
-| *duk* | dusk; west | \**duk* | *Dukdō* |
-| *uk* | dawn; east | \**ʔuk* | *Ukdō* |
+| *duk* | dusk; west | \**duk* | *Duk Dō* (the west land) |
+| *uk* | dawn; east | \**ʔuk* | *Uk Dō* (the east land) |
 | *khir* | north | \**qir* | |
 | *tsuza* | tower | \**tsusa* | |
 
@@ -476,6 +493,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *gazhi* | cattle | \**gasi* | Anim. |
 | *dichi* | insect | \**diki* | Anim. |
 | *rah* | runner, swift beast | \**rax* | Anim. |
+| *lop* | seal | \**lop* | Anim.; *Lophol* (seal-kin) |
 
 ### Qualities and numbers
 
@@ -523,6 +541,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *tsukh* | count | \**tsuq* (loan) | *Tsukhrits* (mathematics) |
 | *tsut* | change form | \**tsut* | |
 | *mil* | learn | \**mil* | |
+| *lom* | sleep, dream | \**lom* | *lomk* (sleeper; *Lomk*, the ocean); *Lomhol* (dream-kin) |
 | *yun* | teach | \**yun* | |
 | *cher* | heal | \**ker* | *chirs* (healing); *Chirsërits* |
 | *sangk* | work | \**sank* | |
@@ -548,3 +567,4 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *-yë* | Optative | \**-ye* |
 | *-nu*, *-ar* | Active and resultative participles | \**-nu*, \**-ar* |
 | *-s* | Verbal noun (with the *i*-grade) | \**-s* |
+| *-k* | Old agent ending, no longer productive (*lomk*, sleeper) | \**-k* |

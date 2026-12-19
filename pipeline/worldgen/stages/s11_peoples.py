@@ -472,7 +472,7 @@ def run(n: int = 2048) -> dict:
     (OUT / "regions_top.json").write_text(json.dumps({"names": names, "regions": top_r}, separators=(",", ":")))
     (OUT / "settlements.json").write_text(json.dumps(city_out, separators=(",", ":")))
     cont = {}
-    for nm, (la_, lo_) in {"Vēsadō": (24.3, -100.5), "Ēkudō": (-35.2, 134.9), "Selidō": (-39.7, -123.8),
+    for nm, (la_, lo_) in {"Bēsadō": (24.3, -100.5), "Ēkudō": (-35.2, 134.9), "Selidō": (-39.7, -123.8),
                            "Nuzudō": (19.4, 20.8)}.items():
         rr = int(_region_index(np.array([la_]), np.array([lo_]), reg)[0])
         cont[nm] = lm == lm[rr]

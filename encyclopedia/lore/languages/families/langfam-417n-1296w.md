@@ -1,6 +1,6 @@
 ---
 id: langfam-417n-1296w
-title: Family 24 (northwest Vēsadō grain farmers)
+title: Family 24 (northwest Bēsadō grain farmers)
 type: Language family
 template: language
 aliases: [Family 24]
@@ -20,7 +20,7 @@ aliases: [Family 24]
 
 ## Overview
 
-Family 24 (northwest Vēsadō grain farmers) spread with farming from a homeland around 42°N 130°W, beginning about 5,150 years ago. Today it is spoken in 260 regions over about 1,466,482 km², and it is the main family in 259 of them.
+Family 24 (northwest Bēsadō grain farmers) spread with farming from a homeland around 42°N 130°W, beginning about 5,150 years ago. Today it is spoken in 260 regions over about 1,466,482 km², and it is the main family in 259 of them.
 
 Its expansion reached 728 regions; later expansions took back 468 of them.
 
@@ -38,5 +38,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-307n-0948w|Family 15 (northwest Vēsadō steppe herders)]] (44 % of its borders), [[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] (33 % of its borders), Family 118 (northwest Vēsadō desert herders) (12 % of its borders), Family 63 (Nukhkhē 5) (10 % of its borders).
+[[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (44 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (33 % of its borders), Family 118 (northwest Bēsadō desert herders) (12 % of its borders), Family 63 (Nukhkhē 5) (10 % of its borders).
 <!-- /languages -->

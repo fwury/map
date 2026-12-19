@@ -1,6 +1,6 @@
 ---
 id: langfam-307n-0948w
-title: Family 15 (northwest Vēsadō steppe herders)
+title: Family 15 (northwest Bēsadō steppe herders)
 type: Language family
 template: language
 aliases: [Family 15]
@@ -20,7 +20,7 @@ aliases: [Family 15]
 
 ## Overview
 
-Family 15 (northwest Vēsadō steppe herders) spread with herding from a homeland around 31°N 95°W, beginning about 3,100 years ago. Today it is spoken in 2,543 regions over about 17,732,675 km², and it is the main family in 2,150 of them.
+Family 15 (northwest Bēsadō steppe herders) spread with herding from a homeland around 31°N 95°W, beginning about 3,100 years ago. Today it is spoken in 2,543 regions over about 17,732,675 km², and it is the main family in 2,150 of them.
 
 Its expansion reached 2,584 regions; later expansions took back 41 of them.
 
@@ -39,7 +39,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] (18 % of its borders), Family 63 (Nukhkhē 5) (16 % of its borders), [[langfam-322n-0922w|Family 46 (Talkhē 2)]] (13 % of its borders), [[langfam-070n-0098w|Family 34 (island seafarers)]] (10 % of its borders), [[langfam-290n-0901w|Family 39 (Talkhē 1)]] (9 % of its borders), Family 114 (Senahip) (7 % of its borders).
+[[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (18 % of its borders), Family 63 (Nukhkhē 5) (16 % of its borders), [[langfam-322n-0922w|Family 46 (Talkhē 2)]] (13 % of its borders), [[langfam-070n-0098w|Family 34 (island seafarers)]] (10 % of its borders), [[langfam-290n-0901w|Family 39 (Talkhē 1)]] (9 % of its borders), Family 114 (Senahip) (7 % of its borders).
 
 ## Relic pockets
 

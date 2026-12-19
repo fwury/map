@@ -37,7 +37,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-Family 79 (Gawipakh) (30 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (27 % of its borders), [[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]] (17 % of its borders), Family 74 (Hanëinkhē 3) (14 % of its borders), [[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] (12 % of its borders).
+Family 79 (Gawipakh) (30 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (27 % of its borders), [[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]] (17 % of its borders), Family 74 (Hanëinkhē 3) (14 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (12 % of its borders).
 
 ## Relic pockets
 

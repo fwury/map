@@ -26,7 +26,7 @@ Nearly every people that knows them considers them monsters, and many legends of
 **Where:** Hoodoo Valley.
 
 **Population:** about 190,000, 0.01 % of all sapient people (provisional until the polities phase).
-- **Range:** about 137,128 km², 100 % on Vēsadō.
+- **Range:** about 137,128 km², 100 % on Bēsadō.
 - **Lineages:** the range is broken into separate pieces, each on its way to becoming its own people: about 150,000 around 20°S 58°W; about 22,000 around 23°S 60°W.
 - **Cities:** they do not live in towns or cities.
 - **Refuges:** later farmers took much of their best land; they hold out where farming is poor or where the ground favours them.

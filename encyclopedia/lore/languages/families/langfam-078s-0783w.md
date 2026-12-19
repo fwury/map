@@ -45,5 +45,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-056n-0619w|Family 17 (Hunkhē 1, main)]] (33 % of its borders), [[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] (23 % of its borders), [[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] (18 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Vēsadō steppe herders)]] (11 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (7 % of its borders), [[langfam-096s-0866w|Family 35 (Nukhkhē 3)]] (5 % of its borders).
+[[langfam-056n-0619w|Family 17 (Hunkhē 1, main)]] (33 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (23 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (18 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (11 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (7 % of its borders), [[langfam-096s-0866w|Family 35 (Nukhkhē 3)]] (5 % of its borders).
 <!-- /languages -->

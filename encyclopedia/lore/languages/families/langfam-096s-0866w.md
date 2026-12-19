@@ -36,5 +36,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] (57 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (28 % of its borders), [[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] (13 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (2 % of its borders).
+[[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (57 % of its borders), [[langfam-078s-0783w|Family 26 (Nukhkhē 2)]] (28 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (13 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (2 % of its borders).
 <!-- /languages -->

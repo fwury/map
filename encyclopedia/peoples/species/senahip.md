@@ -26,7 +26,7 @@ Nearly every culture that knows of them considers them spirits. In the desert re
 **Where:** Mirage Country.
 
 **Population:** about 300,000, 0.01 % of all sapient people (provisional until the polities phase).
-- **Range:** about 327,363 km², 100 % on Vēsadō.
+- **Range:** about 327,363 km², 100 % on Bēsadō.
 - **Cities:** they do not live in towns or cities.
 - **Refuges:** later farmers took much of their best land; they hold out where farming is poor or where the ground favours them.
 - **Mixing:** not of the genus Khēhol, so they have no children with humans; they live beside them.

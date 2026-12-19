@@ -32,11 +32,11 @@ WHERE = {
     "gulikhe": "the monsoon deltas and marshes of Ēkudō's equatorial coast (about 104–113°E), spreading "
                "along the warm wet lowlands and coasts",
     "berkapkhe": "wet oceanic highlands near 42.6°N 26.3°E, beside the human farmland of Ēkudō's northwest",
-    "nukhkhe": "the young, thinly grounded ranges of Vēsadō's equatorial highlands (about 3°N 124°W), with "
+    "nukhkhe": "the young, thinly grounded ranges of Bēsadō's equatorial highlands (about 3°N 124°W), with "
                "communities that migrate along the mountains and quarters in the cities around them",
     "nahkhe": "the Coral-Tower Archipelago and nearby island coasts, and as sea nomads along the coasts of "
               "the sea around 32°N 128°E",
-    "hirkhe": "the central desert of Vēsadō (about 18°S 54°W), with fire-adapted groups in Basalt Cliff "
+    "hirkhe": "the central desert of Bēsadō (about 18°S 54°W), with fire-adapted groups in Basalt Cliff "
               "Country, and a southern lineage in the desert beyond the steppe",
     "alakapkhe": "the Canopy-Deck Jungle, and a second lineage in the rainforest near 21°S 78°E",
     "talkhe": "Living Stone and the wooded grassland beside it (about 29–30°N 93°W)",
@@ -50,7 +50,7 @@ WHERE = {
     "hanekhe": "the Giant-Growth Basin only",
     "gawikhe": "the ice-free southern coasts of Selidō (about 60°S 117°W), beside human hunters",
     "wimkhe": "the court cities of the great river valley near 33°N 92°E, and other courts within reach",
-    "hunkhe": "the savanna of Vēsadō, thinning out onto the steppe south of the central desert",
+    "hunkhe": "the savanna of Bēsadō, thinning out onto the steppe south of the central desert",
     "mulpik": "the wet forested mountains of Ēkudō's northeast coast (about 45°N 141°E)",
     "yappakhkhe": "the canyon country of Basalt Cliff Country (about 20°S 59°W)",
     "watsipik": "the Sky-Meadow Isles, beside the Dalkhē",
@@ -62,12 +62,12 @@ WHERE = {
     "hanegawi": "the remote mountain forests of Ēkudō's northeast interior (about 49°N 148°E)",
     "khemguli": "the deep lakes and river pools around the Lake of Wrong Tides",
     "gawipakh": "the caves of the Cenote Plain, shared with the Hanëinkhē",
-    "jerin": "the equatorial rainforest and mangrove deltas of Vēsadō (about 6°S 112°W)",
+    "jerin": "the equatorial rainforest and mangrove deltas of Bēsadō (about 6°S 112°W)",
     "dohak": "the gold-bearing mound country of Ēkudō's southern steppe (about 110–132°E, 24–11°S)",
     "pumiin": "the dry scrubby hills of Nuzudō, the Isle (about 22°N 18°E)",
     "senahip": "Mirage Country",
     "talin": "Hoodoo Valley",
-    "oruinkhe": "the densest ground in the world: Vēsadō's equatorial west (about 5°N 105°W) and the deep-substrate "
+    "oruinkhe": "the densest ground in the world: Bēsadō's equatorial west (about 5°N 105°W) and the deep-substrate "
                 "country of Ēkudō's south (about 35°S 135°E)",
     "hartsapkhe": "Claimed and Torn ground wherever it lies, most of all in Selidō's south (about 44°S 127°W), "
                   "the northeast of Ēkudō (about 54°N 165°E) and the equatorial coast (about 8°S 116°E); as city "

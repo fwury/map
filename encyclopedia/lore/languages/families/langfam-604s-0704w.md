@@ -1,6 +1,6 @@
 ---
 id: langfam-604s-0704w
-title: Family 29 (south Vēsadō steppe herders)
+title: Family 29 (south Bēsadō steppe herders)
 type: Language family
 template: language
 aliases: [Family 29]
@@ -20,7 +20,7 @@ aliases: [Family 29]
 
 ## Overview
 
-Family 29 (south Vēsadō steppe herders) spread with herding from a homeland around 60°S 70°W, beginning about 2,200 years ago. Today it is spoken in 522 regions over about 3,378,883 km², and it is the main family in 513 of them.
+Family 29 (south Bēsadō steppe herders) spread with herding from a homeland around 60°S 70°W, beginning about 2,200 years ago. Today it is spoken in 522 regions over about 3,378,883 km², and it is the main family in 513 of them.
 
 ## Branches
 
@@ -34,7 +34,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] (31 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Vēsadō steppe herders)]] (26 % of its borders), [[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] (16 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (15 % of its borders), Family 77 (Gawikhē) (7 % of its borders), [[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] (4 % of its borders).
+[[langfam-364s-1178w|Family 27 (central Selidō grain farmers)]] (31 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (26 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (16 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (15 % of its borders), Family 77 (Gawikhē) (7 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (4 % of its borders).
 
 ## Relic pockets
 

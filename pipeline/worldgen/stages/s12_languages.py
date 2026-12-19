@@ -333,7 +333,7 @@ def run(n: int = 2048) -> dict:
             f"families now {len(np.unique(fam[fam >= 0]))}")
 
     # where a homeland lies, in words: "northeast Ēkudō", "an island"
-    CONT = {"Vēsadō": (24.3, -100.5), "Ēkudō": (-35.2, 134.9), "Selidō": (-39.7, -123.8), "Nuzudō": (19.4, 20.8)}
+    CONT = {"Bēsadō": (24.3, -100.5), "Ēkudō": (-35.2, 134.9), "Selidō": (-39.7, -123.8), "Nuzudō": (19.4, 20.8)}
     # a continent is the part of its landmass nearest its centre point (two pairs of
     # continents are joined by land)
     cxyz = np.array([sphere.latlon_to_xyz(la_, lo_) for la_, lo_ in CONT.values()]).reshape(-1, 3)

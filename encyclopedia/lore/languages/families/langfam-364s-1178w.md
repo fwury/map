@@ -37,5 +37,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-604s-0704w|Family 29 (south Vēsadō steppe herders)]] (72 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (18 % of its borders), [[langfam-009s-1129w|Family 2 (west Vēsadō grain farmers)]] (10 % of its borders).
+[[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]] (72 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (18 % of its borders), [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (10 % of its borders).
 <!-- /languages -->

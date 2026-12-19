@@ -40,5 +40,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (37 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Vēsadō steppe herders)]] (18 % of its borders), Family 127 (Talin) (15 % of its borders), Family 91 (Hirkhē 3) (12 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Vēsadō desert herders)]] (10 % of its borders), [[langfam-419s-0574w|Family 33 (Hirkhē 2)]] (4 % of its borders).
+[[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (37 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (18 % of its borders), Family 127 (Talin) (15 % of its borders), Family 91 (Hirkhē 3) (12 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (10 % of its borders), [[langfam-419s-0574w|Family 33 (Hirkhē 2)]] (4 % of its borders).
 <!-- /languages -->

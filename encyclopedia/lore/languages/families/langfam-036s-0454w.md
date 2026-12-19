@@ -1,6 +1,6 @@
 ---
 id: langfam-036s-0454w
-title: Family 37 (southeast Vēsadō resettlers)
+title: Family 37 (southeast Bēsadō resettlers)
 type: Language family
 template: language
 aliases: [Family 37]
@@ -20,7 +20,7 @@ aliases: [Family 37]
 
 ## Overview
 
-Family 37 (southeast Vēsadō resettlers) spread with resettlement of thinly held land from a homeland around 4°S 45°W, beginning about 8,900 years ago. Today it is spoken in 73 regions over about 473,475 km², and it is the main family in 73 of them.
+Family 37 (southeast Bēsadō resettlers) spread with resettlement of thinly held land from a homeland around 4°S 45°W, beginning about 8,900 years ago. Today it is spoken in 73 regions over about 473,475 km², and it is the main family in 73 of them.
 
 Its expansion reached 1,489 regions; later expansions took back 1,416 of them.
 
@@ -43,5 +43,5 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## Neighbours
 
-[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (46 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Vēsadō desert herders)]] (34 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (6 % of its borders), Family 104 (southeast Vēsadō lowland relics) (2 % of its borders), [[langfam-084n-0920w|Family 8 (central Vēsadō grain farmers)]] (2 % of its borders), Family 178 (southeast Vēsadō highland isolate) (2 % of its borders).
+[[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (46 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (34 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (6 % of its borders), Family 104 (southeast Bēsadō lowland relics) (2 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (2 % of its borders), Family 178 (southeast Bēsadō highland isolate) (2 % of its borders).
 <!-- /languages -->

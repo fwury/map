@@ -26,7 +26,7 @@ Tsutkhē usually live hidden among other peoples, passing as members of the loca
 **Where:** nowhere of their own: a small hidden share wherever humans live.
 
 **Population:** about 12 million, 0.5 % of all sapient people (provisional until the polities phase).
-- **Range:** about 163,815,344 km², 56 % on Ēkudō, 26 % on Vēsadō, 10 % on Selidō, 4 % on Nuzudō.
+- **Range:** about 163,815,344 km², 56 % on Ēkudō, 26 % on Bēsadō, 10 % on Selidō, 4 % on Nuzudō.
 - **Cities:** about 520,000 live in the mapped towns and cities (4 %).
 - **Neighbours:** [[humans]] (95 %) (the share of each among the people living where they live).
 

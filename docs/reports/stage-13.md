@@ -57,12 +57,12 @@ A great tradition is the largest allegiance in about 9,200 of 40,577 regions. Mu
 
 | # | Kind | Homeland | Began | Followers | In homeland family | Families |
 |---|---|---|---|---|---|---|
-| 1 | caravan founder-faith | Mirage Country, northwest Vēsadō | ~1,750 y ago | 339M | 6 % | 11 |
+| 1 | caravan founder-faith | Mirage Country, northwest Bēsadō | ~1,750 y ago | 339M | 6 % | 11 |
 | 2 | state god-husbandry | northeast Ēkudō | ~3,000 | 131M | 92 % | 3 |
 | 3 | ancestor-state cult | west Selidō | ~3,400 | 126M | 60 % | 4 |
-| 4 | temple pantheon and oracles | west Vēsadō | ~1,800 | 63M | 96 % | 2 |
+| 4 | temple pantheon and oracles | west Bēsadō | ~1,800 | 63M | 96 % | 2 |
 | 5 | state god-husbandry | northwest Ēkudō | ~2,900 | 51M | 75 % | 2 |
-| 6 | contemplative school | high plateau, southeast Vēsadō | ~3,000 | 39M | 31 % | 5 |
+| 6 | contemplative school | high plateau, southeast Bēsadō | ~3,000 | 39M | 31 % | 5 |
 | 7 | sea-lane cult | islands near 39° N, 9° W | ~1,200 | 36M | 6 % | 9 |
 | 8 | god-king conduit | wet-rice country, southeast Ēkudō | ~1,400 | 35M | 47 % | 6 |
 | 9 | mourning cult of a fallen god | a Godfall, southeast Ēkudō | ~1,300 | 27M | 44 % | 2 |
@@ -70,7 +70,7 @@ A great tradition is the largest allegiance in about 9,200 of 40,577 regions. Mu
 | 11 | civic philosophy | the largest city, central Nuzudō | ~2,250 | 17M | 44 % | 5 |
 | 12 | herders' prophet movement | northwest Ēkudō | ~650 | 13M | 62 % | 2 |
 | 13 | cult of the visible dead | Grave-Fog Valley | ~1,500 | 12M | 2 % | 4 |
-| 14 | spring pilgrimage faith | bright spring, west Vēsadō | ~3,600 | 12M | 21 % | 3 |
+| 14 | spring pilgrimage faith | bright spring, west Bēsadō | ~3,600 | 12M | 21 % | 3 |
 | 15 | sacrificial temple cult | Charnel Terraces | ~1,550 | 8M | 80 % | 3 |
 | 16 | eclipse-hour faith | an island on an eclipse track | ~1,200 | 7M | 8 % | 3 |
 | 17 | witness and oath faith | Witness Meadow | ~1,600 | 4M | 100 % | 1 |
@@ -82,7 +82,7 @@ Faith and language correlate without matching:
   - The caravan faith is the clearest case: its liturgical language belongs to a small desert-herder family, but 94 % of its followers speak other languages.
   - It took root in three trading cities in Ēkudō, and 60 % of its followers are now on that continent.
 - **Second centres:**
-  - The god-king cult planted a colony in south Vēsadō.
+  - The god-king cult planted a colony in south Bēsadō.
   - The sacrificial temple cult planted one on an island.
   - The contemplative school spread to two mission centres.
 - **Grave-Fog Valley** itself is Gordër country, so the cult of the visible dead is rooted in the nearest human land. Almost none of its followers speak the language of its holy valley.
