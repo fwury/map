@@ -20,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -63,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (11, "Where the peoples live")
+STAGE = (12, "Language families")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -964,6 +964,93 @@ def export_peoples(out, width, ST, land):
     return layers, insp, extra
 
 
+def family_colors(fams):
+    """A colour per language family, chosen so neighbouring families differ in hue (greedy,
+    largest first); small families muted."""
+    import colorsys
+    ids = {f["id"]: i for i, f in enumerate(fams)}
+    cand = np.arange(48) / 48.0
+    hue = np.full(len(fams), -1.0)
+    for i, f in enumerate(fams):
+        nb = [hue[ids[j]] for j, _ in f.get("neighbours", []) if j in ids and hue[ids[j]] >= 0]
+        used = [h for h in hue[:i] if h >= 0]
+        def score(h):
+            dn = min([min(abs(h - x), 1 - abs(h - x)) for x in nb] or [0.5])
+            du = min([min(abs(h - x), 1 - abs(h - x)) for x in used[-6:]] or [0.5])
+            return dn * 3 + du + 0.01 * ((h * 7.3 + i * 0.37) % 1)
+        hue[i] = max(cand, key=score)
+    out = np.zeros((len(fams), 3), np.float32)
+    for i, f in enumerate(fams):
+        s_, v = {"small": (0.3, 0.62), "medium": (0.62, 0.86)}.get(f["size"], (0.78, 0.95))
+        out[i] = colorsys.hsv_to_rgb(hue[i], s_, v)
+    return out
+
+
+def export_languages(out, width, ST):
+    """Stage 12 overlays: language families (shaded by branch) and their diversity, plus the
+    per-region table for the inspect tool (it shares the Stage 11 region grid)."""
+    S12 = ST / "s12"
+    layers, extra = [], {}
+    if not (S12 / "families.json").exists():
+        return layers, extra
+    from scipy.spatial import cKDTree
+    fams = json.loads((S12 / "families.json").read_text())
+    dom = np.load(S12 / "dominant.npy")
+    brn = np.load(S12 / "dominant_branch.npy")
+    regs = json.loads((ST / "s10" / "regions.json").read_text())
+    reg = sphere.cube_to_equirect_nearest(np.load(ST / "s10" / "regions.npy"), width)
+    d = np.where(reg >= 0, dom[np.maximum(reg, 0)], -1)
+    has = d >= 0
+    di = np.maximum(d, 0)
+    bb = np.where(has, brn[np.maximum(reg, 0)], 0)
+    col = family_colors(fams)
+    grp = "Languages"
+
+    def edges_of(lab):
+        e = np.zeros(lab.shape, bool)
+        e[:, 1:] |= lab[:, 1:] != lab[:, :-1]
+        e[1:] |= lab[1:] != lab[:-1]
+        return e
+    shade = 0.72 + 0.28 * ((bb * 7) % 5) / 4.0
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = np.clip(col[di] * shade[..., None] * 255, 0, 255).astype(np.uint8)
+    rgba[..., 3] = np.where(has, 225, 0)
+    eb_ = edges_of(np.where(has, d * 64 + bb, -1)) & has
+    rgba[eb_] = (rgba[eb_].astype(np.int16) * 0.75).astype(np.uint8)
+    ef = edges_of(d) & has
+    rgba[ef] = (18, 18, 18, 240)
+    tiles.write_pyramid(rgba, out / "tiles" / "languages", MAX_Z, fmt="png", resample=Image.NEAREST)
+    big = [i for i, f in enumerate(fams) if f["size"] != "small"]
+    layers.append({"id": "languages", "group": grp, "name": "Language families", "kind": "imagery",
+                   "url": "tiles/languages/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [[fams[i]["label"], "#%02x%02x%02x" % tuple((col[i] * 255).astype(int))] for i in big]
+                   + [["small families and isolates (muted)", "#9e9e9e"], ["branches: shades of one colour", "#cccccc"]]})
+    del rgba
+    # diversity: families per 100,000 km2 within 300 km
+    lat = np.array([r["lat"] for r in regs]); lon = np.array([r["lon"] for r in regs])
+    xyz = sphere.latlon_to_xyz(lat, lon).reshape(-1, 3)
+    R = load_planet().radius_km
+    rad = 300.0
+    idx = cKDTree(xyz).query_ball_point(xyz, 2 * math.sin(rad / R / 2))
+    nf = np.array([len(set(int(dom[j]) for j in ii if dom[j] >= 0)) for ii in idx], np.float64)
+    dens = nf / (math.pi * rad ** 2) * 1e5
+    DIV_STOPS = [(0.0, (240, 238, 226)), (0.25, (190, 215, 160)), (0.5, (240, 190, 80)), (0.75, (210, 80, 70)),
+                 (1.0, (110, 30, 100))]
+    t = np.clip(np.log2(np.maximum(dens, 0.35) / 0.35) / np.log2(8 / 0.35), 0, 1)
+    rgba = np.zeros(reg.shape + (4,), np.uint8)
+    rgba[..., :3] = _ramp(t, DIV_STOPS)[np.maximum(reg, 0)]
+    rgba[..., 3] = np.where(has, 210, 0)
+    tiles.write_pyramid(rgba, out / "tiles" / "languages-diversity", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "languages-diversity", "group": grp, "name": "Language diversity", "kind": "imagery",
+                   "url": "tiles/languages-diversity/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["one family over a wide area (spread zone)", "#f0eee2"], ["a few", "#bed7a0"],
+                              ["several", "#f0be50"], ["many families packed together", "#d25046"],
+                              ["residual zone (8+ per 100,000 km²)", "#6e1e64"]]})
+    shutil.copy(S12 / "region_langs.json", out / "languages.json")
+    extra["languages"] = {"url": "languages.json", "grid": "region"}
+    return layers, extra
+
+
 def glacial_lake_weights(ST, latest):
     """Where the deep-zoom renderer may scatter small glacial lakes (weights 0..1).
 
@@ -1122,6 +1209,9 @@ def export(out, planet):
     climate_inspect.update(gw_inspect)
     pp_layers, pp_inspect, pp_extra = export_peoples(out, width, ST, land)
     climate_layers = pp_layers + climate_layers
+    lg_layers, lg_extra = export_languages(out, width, ST)
+    climate_layers = lg_layers + climate_layers
+    pp_extra.update(lg_extra)
     climate_inspect.update(pp_inspect)
     print(f"  wrote tiles in {time.time()-t0:.1f}s")
 
@@ -1152,7 +1242,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -1230,6 +1320,7 @@ STAGE_MODULES = [
     ("people & settlements", s09_settlements),
     ("groundwork: regions, travel, resources", s10_groundwork),
     ("peoples", s11_peoples),
+    ("language families", s12_languages),
 ]
 
 
@@ -1237,7 +1328,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path

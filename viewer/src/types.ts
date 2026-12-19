@@ -51,4 +51,6 @@ export interface Manifest {
   monthly?: { url: string; nlat: number; nlon: number; lapse_K_km: number } | null;
   /** Stage 11: per-region peoples, looked up through the region inspect grid */
   peoples?: { url: string; grid: string } | null;
+  /** Stage 12: per-region language families, through the same region grid */
+  languages?: { url: string; grid: string } | null;
 }

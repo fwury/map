@@ -26,7 +26,10 @@ peoples:
   #   Hirkhē: {lat: -17.9, lon: -53.5}
 
 languages:
-  # The homeland of a language family (by its placeholder code once it exists).
+  # Extra expansions for Stage 12, added to the simulated ones. Name: {lat, lon,
+  # kind (farming | herding | seafaring | foraging), start (years ago), budget (days,
+  # default 450; simulated ones run ~120-1000), carrier (humans or a people's key)}.
+  #   Lake-country farmers: {lat: 49.0, lon: 22.0, kind: farming, start: 6000, budget: 400}
   homelands: {}
 
 religions:

@@ -60,3 +60,7 @@ polities). Nothing here is built yet; this records what was decided.
 - **New species (Phase 2):** Oruinkhē, Hartsapkhē (Khēhol); Hittup, Hemgawi, Lomep, Aruseli (other
   genera); the phenomenon Khēpils. Names coined by the conlang session from Retachiw roots
   (*tup* "hoof", *lop* "seal", *lom* "dream" are new). Gulikhē ~90M, Hunkhē ~45M, humans ~77 %.
+- **Languages (Phase 3, Stage 12):** indigenous layer simulated over the last 9,000 years;
+  peoples who live hidden among others (Tsutkhē, Oruinkhē, Hartsapkhē, Wimkhē, Lomep,
+  Aruseli) speak their hosts' languages; Khēhol peoples keep their own only in their core.
+  The era table is `planning/era-table.md`.
