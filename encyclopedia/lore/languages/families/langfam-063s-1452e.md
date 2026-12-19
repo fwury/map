@@ -41,3 +41,227 @@ Family 60 (southeast Ēkudō rainforest relics) (36 % of its borders), Family 75
 
 Small families surviving inside its range: Family 122 (southeast Ēkudō rainforest relics) (240,000).
 <!-- /languages -->
+
+## The proto-language
+
+Of all the families of this size, this is among the hardest to reconstruct. It is 9,000 years old or more, like the other relic families, but its speakers also have a custom that wears away vocabulary much faster than ordinary change: when a person dies, their name and every word that sounds like it are banned. The four branches share so few everyday words that early scholars doubted they were related at all. What can be rebuilt is a grammar of particles, a few hundred roots, and a clear picture of the custom itself. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 6°S 145°E |
+| Homeland | hot, very wet lowland and hill rainforest, mostly inland; foraging, with starch palms and wild tubers |
+| Typology | isolating; nominative–accusative; subject–object–verb; postpositions; strict CV syllables |
+| Signature | word taboo after a death: the name of the dead and all words that sound like it are "rested" and replaced |
+| Neighbours then | the ancestors of the other rainforest and highland relic families around it: Families 60, 75 and 122 in the forest, and Families 83, 88 and 144 in the hills to the west |
+
+### Sounds
+
+**Consonants.** Sixteen. The glottal stop is written *q*, and the palatal nasal *ny*.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**q* (/ʔ/) |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | \**f* | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ny* (/ɲ/) | | |
+| Lateral | | \**l* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five: *a, e, i, o, u*, with no length or tone.
+
+**Syllables and stress.** Every syllable is exactly one consonant and one vowel. Words begin with a consonant and end in a vowel, and most roots have two or three syllables: \**nyabo* "person", \**qobira* "fish", \**gogowo* "thunder". Stress falls on the first syllable.
+
+This rigid shape matters for the taboo: with few possible syllables, many words share their opening syllables with someone's name, so every death bans more than one word.
+
+### Grammar
+
+The language is **isolating**: words never change form. Grammar is carried by word order and by small particles.
+
+**Order.** Subject, object, verb. Possessors come before what they possess, joined by the linker \**qe*: \**hemu qe qolo* "the grandparent's name". Adjectives follow the noun. Postpositions follow their noun.
+
+**Particles.**
+
+| Particle | Position | Meaning |
+|---|---|---|
+| \**lo* | after the verb | done, completed |
+| \**ge* | after the verb | going on |
+| \**bi* | after the verb | will, intended |
+| \**fu* | before the verb | not |
+| \**he* | end of the sentence | question |
+| \**ho* | after the first noun | topic: "as for…" |
+| \**qe* | between two nouns | linker: possessor \**qe* possessed |
+| \**te* | after a noun | at, in |
+| \**soga* | after a noun | from |
+| \**uki* | after a noun | with |
+| \**pane* | after a noun | to, for (also the verb "give") |
+| \**qasi* | in place of a noun or verb | "the rested one": stands in for a banned word |
+
+**Nouns** have no plural. Number is added only when it matters, with the three number words after the noun.
+
+**Verbs** do not change for person, tense or aspect. Serial verbs are common: \**sabe mufo* (eat come) "come and eat", \**koli heli* (take go) "take away".
+
+### Pronouns
+
+Pronouns have three numbers, matching the family's three number words:
+
+| | Singular | Dual | Plural |
+|---|---|---|---|
+| 1st | \**ko* | \**koso* | \**kolu* |
+| 2nd | \**hi* | \**hiso* | \**hilu* |
+| 3rd | \**ta* | \**taso* | \**talu* |
+
+The dual and plural were once separate words, \**so* (pair) and \**lu* (crowd), but they had already fused with the pronouns in the proto-language.
+
+### Numbers
+
+There are only three number words: \**tewa* (one), \**mida* (two) and \**hayogo* (many, more than two). Exact small numbers can be built by pairing, \**mida mida* (two and two), but there is no word for three, and larger amounts are shown by laying out sticks or pointing at the body. Among foragers who shared food rather than counting it, little more was needed.
+
+### The word taboo
+
+The family's signature is a **taboo on the words of the dead**:
+
+- **Names are words.** Every person is named with an ordinary word or phrase: "kingfisher", "rope", "rain-at-night". Names of the dead are never spoken again.
+- **The taboo spreads by sound.** When a person dies, their name is "rested", and so is every word that begins with the same two syllables. When a woman named \**Tilomi* died, \**tilo* "rope, liana" was rested with her name, and \**timu* "boil" was not.
+- **The rested words are replaced.** At the burial, the eldest of the band announces a substitute, and everyone repeats it. Replacements come from four sources:
+  - a description: "rope" became \**sodi qe nyulu*, "the tree's hair";
+  - a word borrowed from a neighbouring family;
+  - a word from another band of the same family, where it was never banned;
+  - an old rested word that has "woken" (see below).
+- **Words wake.** A rested word is not destroyed. When the last person who knew the dead has died, which is usually within two generations, the word may be used again. Bands often choose not to wake a word once the replacement has settled in.
+- **Some words are safe.** Particles, pronouns, the three numbers and kin terms are never names, and the taboo does not touch them.
+
+The result is that the vocabulary of each band churns from one generation to the next. Over 9,000 years, this has left the four branches with only about one word in ten of their basic vocabulary in common, where other families of this age share one in four or five.
+
+**How scholars reconstruct anything.** Three things make a reconstruction possible:
+1. **The safe words.** The particles, pronouns, numbers and kin terms are untouched by the taboo, so they change only by ordinary sound change. They are the backbone of the comparison, and the sound correspondences between the branches were worked out from them.
+2. **Many witnesses.** A word rested in one band usually lives on in another, and a word lost in one branch may survive in the next. With dozens of local languages to compare, scholars can often find each old root somewhere. They call this "finding the word where it slept".
+3. **The patterns of replacement.** Replacements leave tracks. The same description ("the tree's hair") turns up in several branches, as an old phrase that each one woke at a different time. And loans from the neighbouring families can be recognized by sounds that the family's own words do not have.
+
+Roots found in all four branches are given without a mark below. Roots found in only two are marked (?), and many common meanings have no reconstruction at all.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ko qobira sabe lo.* | 1SG fish eat DONE | I ate fish. |
+| \**Dugo mida nogu dage ge.* | man two pig hunt ONGOING | The two men are hunting pig. |
+| \**Hilu bolagi te heli bi.* | 2PL forest at go WILL | You (all) will go into the forest. |
+| \**Taso hemu qe qolo fu bewa.* | 3DU grandparent LINK name NOT say | The two of them do not say the grandparent's name. |
+| \**Ko qasi koli bi.* | 1SG rested.one take WILL | I'll take the… the rested thing. (Said of a rope, just after \**tilo* was banned.) |
+| \**Ko sodi qe nyulu koli bi.* | 1SG tree LINK hair take WILL | I'll take the rope (literally "the tree's hair", the replacement). |
+
+### Speech and use
+
+- **Names are kept light.** Adults are addressed by kin terms or by the name of a child ("father of Kingfisher"), not by their own names. A name spoken often is believed to "grow heavy", and a heavy name takes more words with it when its owner dies.
+- **Resting and giving.** At a burial the eldest rests the words with a fixed formula, \**Qolo hayogo nobi* (word many sleep, "the words sleep"), and gives the replacements one by one. Children are taught the new words that same night.
+- **Breaking the taboo.** To say a rested word near the dead person's kin is to call the ghost back among them. It is an insult, and it must be paid for with food. Said by accident, it is covered at once with \**qasi*, which the listeners accept without comment.
+- **A courtesy word.** Because anyone may stumble on a rested word, \**qasi* became a polite hesitation word too: a speaker who is unsure of the right word, or does not want to name something unlucky, says \**qasi* and lets the listener understand.
+- **Visiting.** A visitor to another band first asks what is resting there: \**Qasi he?* "What sleeps?" The hosts list the rested words, and the visitor avoids them for the length of the stay. Bands that share many rested words count each other as close kin.
+- **Waking a word.** A word is woken at a feast, by the eldest, who says it aloud for the first time in years. It is an occasion for joking, because the young have never heard it and the old have half forgotten it.
+
+### Kin and colour
+
+**Kinship** is of the generational (Hawaiian) type, the simplest system known: kin are sorted only by generation and, above one's own, by sex. A father and his brothers are all \**bogi*; a mother, her sisters and the father's sisters are all \**noqe*; all siblings and cousins are \**sanyu*; all of the children's generation are \**kidu*; all of the grandparents' generation are \**hemu*. Since kin terms are never names, they are among the family's best-preserved words.
+
+**Colours.** Only two basic terms: \**degu* (dark and cool: black, blue, green, unripe) and \**fobi* (light and warm: white, red, yellow, ripe). Colour is otherwise described by comparison: "like blood", "like a new leaf".
+
+### Vocabulary
+
+The vocabulary is that of rainforest foragers, mostly away from the coast. Words for the sea and for boats are not reconstructible; the coastal branch took them from its neighbours.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nyabo* | person | |
+| \**dugo* | man | (?) |
+| \**sewi* | woman | (?) |
+| \**bogi* | father; any man of the parents' generation | Safe word |
+| \**noqe* | mother; any woman of the parents' generation | Safe word |
+| \**sanyu* | sibling or cousin | Safe word |
+| \**kidu* | child; anyone of the children's generation | Safe word |
+| \**hemu* | grandparent; an elder | Safe word |
+| \**wodi* | spouse | |
+| \**lagowe* | band, camp group | (?) |
+| \**qolo* | name; word | The same root: a name is a word |
+| \**yaboqe* | ghost | |
+| \**mibu* | the dead; to die | |
+| \**pugo* | head | |
+| \**nyede* | eye | |
+| \**ladi* | ear | |
+| \**qafo* | mouth | |
+| \**lebi* | tongue | (?) |
+| \**dogi* | hand | |
+| \**gesu* | foot | (?) |
+| \**kuyo* | bone | |
+| \**wosa* | blood | |
+| \**bodo* | heart | |
+| \**hufe* | breath | |
+| \**nyulu* | hair | |
+| \**tapi* | skin | (?) |
+| \**fudo* | belly | |
+| \**sodi* | tree | |
+| \**bolagi* | forest | |
+| \**nyafu* | leaf | |
+| \**tilo* | rope, liana | Often rested; replaced by \**sodi qe nyulu* in several branches |
+| \**qewa* | fruit | |
+| \**gubili* | starch palm | |
+| \**pefo* | palm starch | |
+| \**dabo* | tuber | |
+| \**nogu* | wild pig | |
+| \**wigade* | bird | (?); replaced in three branches |
+| \**qobira* | fish | |
+| \**lifo* | snake | |
+| \**kokade* | frog | |
+| \**nyipi* | bat | |
+| \**yuwi* | grub | |
+| \**mesu* | bee; honey | |
+| \**dela* | water | |
+| \**gumo* | river | |
+| \**sowo* | rain | |
+| \**bobe* | mud | |
+| \**hapi* | stone | (?) |
+| \**nufa* | fire | |
+| \**doye* | sun | |
+| \**bulo* | the great moon; a month | (?) |
+| \**tibu* | the small moon | (?) |
+| \**nyinyi* | star | |
+| \**hega* | sky | |
+| \**muli* | cloud | |
+| \**fesu* | wind | |
+| \**gogowo* | thunder | |
+| \**sene* | day | |
+| \**dumo* | night | |
+| \**degu* | dark, cool | |
+| \**fobi* | light, warm | |
+| \**kode* | be, stay | |
+| \**heli* | go | |
+| \**mufo* | come | |
+| \**nyela* | see | |
+| \**ladu* | hear | Related to \**ladi* "ear" (?) |
+| \**gise* | know | |
+| \**bewa* | say | |
+| \**sabe* | eat | |
+| \**dulu* | drink | |
+| \**pane* | give | Also "to, for" |
+| \**koli* | take | |
+| \**tifo* | make | |
+| \**nobi* | sleep | |
+| \**dage* | hunt | |
+| \**qubo* | dig | |
+| \**lefe* | cook | |
+| \**nyogo* | carry | |
+| \**salo* | climb | |
+| \**woye* | sing | |
+| \**hosi* | weep, mourn | |
+| \**qasi* | rest, put aside; the rested one | |
+| \**tewa* | one | Safe word |
+| \**mida* | two | Safe word |
+| \**hayogo* | many | Safe word |
+
+**Loans.** Because replacements are often borrowed, the family is full of loans, but they cannot be dated: most entered the daughters, not the proto-language. A few loans from the highland families (83, 88) are shared by all four branches and may be old, such as \**qibo* (?) "taro-like tuber of the hills", whose sounds fit the highland languages better than this one.
+
+### In the daughters
+
+- **Branch 45.1** (about 2.7 million speakers, around 4°S 145°E, all forest foragers) applies the taboo most strictly: here a single shared first syllable is enough to rest a word. It changes vocabulary fastest of all, and most of its replacements are borrowed from Families 60 and 75.
+- **Branch 45.2** (about 310,000, in the hills around 6°S 144°E at about 800 m, half farmers) lives in larger, settled villages, and there the taboo binds only the dead person's own kin. Its vocabulary has churned least, and it is the scholars' best witness to the proto-language.
+- **Branch 45.3** (about 270,000, in the cold, very wet hills around 5°S 143°E, up to 1,500 m) broke the CV rule: unstressed vowels dropped, so that \**nyabo* became *nyab*, and new clusters appeared. It took many hill words from Families 83 and 88.
+- **Branch 45.4** (about 230,000, on the coast around 7°S 145°E, foragers) never wakes rested words; once banned, a word is gone. Its words for the sea, fish of the reef and canoes all come from its neighbours.

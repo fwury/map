@@ -39,3 +39,283 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (88 % of its borders), Family 68 (southwest Ēkudō lowland relics) (12 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known only thinly. It was spoken 9,000 years ago or more, and all six branches now lie far to the southwest of the homeland, so the comparison has to bridge both a great age and a long migration. Scholars reconstruct its sounds and its endings with some confidence and its vocabulary less well. Reconstructed forms are marked with an asterisk; forms that rest on only two branches are marked (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 7°S 92°E |
+| Homeland | the upper storeys of tropical rainforest near the coast, with patches of dry forest; foraging in the canopy, with small gardens kept in the leaf litter of the high branches |
+| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb; case suffixes |
+| Signatures | a large class of ideophones (sound-words); canopy-layer directions on verbs of motion, shared with Family 21 |
+| Neighbours then | other [[alakapkhe]] to the north and east, among them the ancestors of the speakers of [[langfam-007s-0980e|Family 21 (Alakapkhē 1, main)]]; human foragers of the forest floor, whose languages are lost |
+
+The homeland lay close to where Family 21 later formed. The family's speakers left it long ago and moved southwest along the rainforest, and today's [[alakapkhe]] of this lineage live around 15–25°S, 74–80°E. Family 21's speakers stayed behind.
+
+### Sounds
+
+**Consonants.** Sixteen. Stops come in a voiceless and a voiced series. The glottal stop is rare: it occurs only in a handful of loans and in ideophones.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+*y* is the glide /j/, as in English *yes*.
+
+**Vowels.** Seven: three high, three mid and one low. The two central vowels are written with a diaeresis.
+
+| | Front | Central | Back |
+|---|---|---|---|
+| High | \**i* | \**ï* (/ɨ/) | \**u* |
+| Mid | \**e* | \**ë* (/ə/) | \**o* |
+| Low | | \**a* | |
+
+**Syllables and stress.** Syllables are CV or CVC. Only a nasal (*m, n, ŋ*) or *r* may close a syllable, so there are no clusters at the start of a word and none of more than two consonants inside it. Stress falls on the first syllable of the root, and suffixes are unstressed. The family has no tone; Family 21's three register tones were never part of it.
+
+**The ideophones break the rules.** The sound-words described below have a phonology of their own, as ideophones often do:
+- they may end in a voiceless stop, and may double it: \**tokkok*, \**dïp*;
+- they may use two sounds found nowhere else: a voiceless lateral, written *hl* (\**hlïhlï*, the hiss of wind in high leaves), and a lip trill, written *brr* (\**brrë*, wingbeats);
+- any vowel may be stretched for as long as the speaker likes (\**wëëëŋ*, a long swing);
+- a final vowel may be whispered.
+
+### Nouns
+
+Nouns have no gender and no obligatory plural. A plural suffix \**-hor* is added when number matters: \**tolo* child, \**tolohor* children.
+
+Case is marked by suffixes:
+
+| Case | Suffix | Example |
+|---|---|---|
+| Nominative | – | \**yahë* a person (as subject) |
+| Accusative | \**-ba* | \**yahëba* a person (as object) |
+| Genitive | \**-ŋi* | \**ëmŋi* my, of me |
+| Locative | \**-te* | \**lahoyte* in the canopy |
+| Allative | \**-ru* | \**haroru* to the river |
+| Ablative | \**-dom* | \**dëgïdom* from the floor |
+| Instrumental | \**-wa* | \**tumwa* with a blowpipe |
+
+**Only persons take the accusative.** \**-ba* marks an object that is a person, a named animal or a spirit. Other objects are bare: \**kawu sërupitam* "I picked fruit", but \**yahëba wïrtam* "I called the person". This is differential object marking, and it is common on Earth too.
+
+**The four layers.** The forest is divided into four storeys, and each has its own noun:
+
+| Noun | Layer | Belief |
+|---|---|---|
+| \**dëgï* | the forest floor | the underworld, where the dead walk; soil |
+| \**bëlam* | the understory | the middle, dim and crowded |
+| \**lahoy* | the canopy | home: where people live, garden and sleep |
+| \**siyaŋ* | the emergent crowns above the canopy, and the sky | where the crown spirits live |
+
+### Verbs
+
+The verb comes last and is built from suffixes:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Layer | \**-dë* (to the floor), \**-bë* (to the understory), \**-la* (to the canopy), \**-si* (above the canopy), \**-yo* (along the same layer) |
+| Aspect | none (ongoing), \**-pi* (completed), \**-ko* (habitual) |
+| Tense | none (present), \**-ta* (past), \**-bu* (future, wished) |
+| Negation | \**-ma* |
+| Subject | \**-m* (I), \**-ŋ* (you), none (he, she, it), \**-mor* (we), \**-ŋor* (you all), \**-r* (they) |
+
+**Canopy-layer directions.** Every verb of motion must name the layer it ends in: \**ëwa-la-* "climb up into the canopy", \**ëwa-si-* "climb out above it", \**ëhu-dë-* "fall to the floor". A motion that stays on one level takes \**-yo*. The layer suffixes are worn-down forms of the four layer nouns (\**dëgï* → \**-dë*, \**bëlam* → \**-bë*, \**lahoy* → \**-la*, \**siyaŋ* → \**-si*), which is one of the clearest pieces of grammaticalization in the reconstruction.
+
+Family 21 has the same four-way system, though its forms are unrelated. The two families probably built it in contact, in the north, before this family's speakers moved away: the grammar was copied, but not the words. Verbs other than motion may take a layer suffix too: \**sïr-dë-* "look down at", \**bëre-la-* "say up to (someone higher)".
+
+**Death is a direction.** The plain verb "die", \**kïdu-*, is avoided. One says that a person "went to the floor", \**taŋ-dë-pi-ta*, because the forest floor is the land of the dead.
+
+### Ideophones
+
+The family's signature is a whole part of speech of **ideophones**: words that depict a sound, a movement, a sight or a feeling directly, like English *thud* or *zigzag*, but far more numerous and used in ordinary grammar. About 150 can be traced to the proto-language, and the daughters have thousands.
+
+Ideophones take no suffixes. They stand just before the verb, either with a full verb, which they colour, or with the light verb \**ni-* "go so, be so", which turns the ideophone itself into the predicate:
+- \**Kawu tokkok ëhudëpita.* "The fruit fell to the floor, *tokkok*."
+- \**Kawu tokkok nita.* "The fruit went *tokkok*."
+
+They fall into five groups by sense:
+
+| Group | Examples |
+|---|---|
+| Sound | \**tokkok* (a fruit hitting the floor far below), \**brrë* (wingbeats), \**hlïhlï* (wind in the high leaves), \**gudum* (thunder) |
+| Movement | \**wëŋ* (a swing on an arm), \**dïp* (landing exactly on a branch), \**sororo* (sliding down a liana), \**pak* (a sudden stop) |
+| Sight | \**pïrïp* (light flickering through leaves), \**ŋaŋaŋ* (the glossy dark of wet leaves), \**pïpïpï* (dappled sun), \**ŋaw* (sudden darkness) |
+| Touch | \**dëbdëb* (springy, giving underfoot), \**kirkir* (rough bark), \**mumu* (soft moss) |
+| Feeling | \**tututu* (the cold creep of fear of the floor), \**hëŋhëŋ* (contentment after eating) |
+
+They have a small grammar of their own:
+- said once, an ideophone is one event: \**dïp* "landed";
+- doubled, it is repeated: \**dïpdïp* "hopping from branch to branch";
+- with a stretched vowel, it is drawn out: \**dïïïp* "a long swing ending in a landing";
+- with a final glottal stop, it ends abruptly: \**wëŋʔ* "swung and stopped dead".
+
+**Ideophones carry colour.** The proto-language has only three colour words (dark, light, red), but the sight ideophones describe the look of things in great detail, and much of what other languages say with colour words this one said with ideophones of light and sheen.
+
+Many ordinary nouns and verbs grew out of ideophones: \**sororo* "liana" (from the slide), \**wëŋ-* "swing", \**dïp-* "leap", \**pïrïp* "the small moon", which flickers through its phases in twelve days.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ëm* | \**ëmor* |
+| 2nd | \**aŋ* | \**aŋor* |
+| 3rd | \**hi* | \**hir* |
+
+There is no inclusive "we" and no dual. The plural adds the same \**-(h)or* as nouns, and the verb's subject endings are worn-down pronouns. Pronouns take case like nouns, and always take the accusative: \**ëmba* "me".
+
+### Numbers
+
+The family counts in **tens**. The numbers one to nine are unanalysable, and ten is "hand-hand", the root for hand doubled:
+
+| | | | | |
+|---|---|---|---|---|
+| 1 \**tem* | 2 \**dola* | 3 \**saŋi* | 4 \**boru* | 5 \**imu* |
+| 6 \**hëlo* | 7 \**wïsa* | 8 \**kitam* | 9 \**ŋore* | 10 \**yaryaru* |
+
+Tens are counted by multiplying: \**dola yaryaru* (20). A hundred is \**ëhaŋ*.
+
+### Word order
+
+Subject, object, verb. Possessors come before what they possess, with the genitive (\**ëmŋi bodë* "my father"). Adjectives are stative verbs, and they precede the noun as relative clauses. Ideophones come right before the verb. Questions end in the particle \**e*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kawu tokkok ëhu-dë-pi-ta.* | fruit IDEO(thud) fall-FLOOR-PFV-PST | The fruit fell to the floor: *tokkok*! |
+| \**Tolohor dïpdïp ëwa-si-ta-r.* | child-PL IDEO(hop-hop) climb-ABOVE-PST-3PL | The children hopped up into the high crowns, *dïp-dïp*. |
+| \**Ëm kawu sëru-pi-ta-m.* | I fruit pick-PFV-PST-1SG | I picked fruit. |
+| \**Ëmŋi bodë ëmba wïr-ta.* | I-GEN man.of.parents'.generation I-ACC call-PST | My father (or uncle) called me. |
+| \**Ëmor taŋ-dë-bu-ma-mor.* | we go-FLOOR-FUT-NEG-1PL | We will not go down to the floor (we will not die). |
+| \**Imba ŋaŋaŋ ni.* | leaf IDEO(wet-dark-glossy) be.so | The leaf gleams dark and wet. |
+
+### Speech and use
+
+- **Ideophones in storytelling.** Telling a story is a performance. The teller acts out every ideophone with the whole body: the arm sweeps for \**wëŋ*, the hand drops for \**tokkok*, the voice shakes for \**tututu*. Listeners answer each ideophone by repeating it back. The echo is the sign that they are following. An ideophone left unechoed is a "fallen fruit": the teller must go back and tell that part again, and a story that keeps falling is abandoned.
+- **Owned sound-words.** A good teller coins new ideophones, and a new ideophone belongs to its story and travels with it. This is why so many ideophones are shared only by neighbouring daughter languages: they spread along the routes of the stories.
+- **Serious speech.** In council and when speaking to an elder of the grandparents' generation, ideophones are avoided as childish and loud. A council speaker who drops one in is joking, or mocking the person who spoke before.
+- **Floor words are whispered.** Ideophones for the sounds of the forest floor (footsteps, the grunt of a pig, the rustle of leaf litter) are whispered, and some are not said at night, when the dead walk there.
+- **Speaking up and down.** The person higher in the trees speaks first, because "a voice falls easily". Someone arriving from below asks before climbing: \**Ëwa-la-bu-m e?* "May I come up into the canopy?" To refuse is a grave insult.
+
+### Kin and colour
+
+**Kinship** is of the generational (Hawaiian) type: relatives are sorted by generation and, in the parents' generation, by sex, and nothing else. A father and his brothers are all \**bodë*; a mother and her sisters, and the father's sisters, are all \**ëyo*; siblings and all cousins are \**nuro*; one's own children and one's siblings' children are all \**tolo*. In a canopy village of a few linked households, this matched how children were raised: by every adult of the generation above.
+
+**Colours.** Three basic terms: \**dëm* (dark: black, blue, deep green, the shaded floor), \**pëlë* (light: white, yellow, pale green, the sunlit crowns) and \**ira* (red: red, orange, ripe fruit, blood). Finer distinctions were made with the sight ideophones.
+
+### Vocabulary
+
+The reconstructed vocabulary is that of canopy foragers and gardeners in warm, wet forest near the sea. It has words for figs, lianas, resin, honey and hornbills, but none for frost or grassland. Words for the things of the forest floor are few, and several are loans from the people who lived there.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**yahë* | person | |
+| \**rokom* | man | |
+| \**ŋïla* | woman | |
+| \**tolo* | child; anyone of the children's generation | |
+| \**bodë* | father; any man of the parents' generation | |
+| \**ëyo* | mother; any woman of the parents' generation | |
+| \**nuro* | sibling or cousin; anyone of one's own generation | |
+| \**ahamo* | grandparent; anyone two generations up | |
+| \**piraŋ* | spouse | |
+| \**hëbor* | household | |
+| \**ŋobo* | head | |
+| \**sïri* | eye | Related to \**sïr-* "see" |
+| \**dowa* | ear | Also "hear" |
+| \**hamë* | mouth | |
+| \**ralu* | arm | |
+| \**yaru* | hand | Doubled in \**yaryaru* "ten" |
+| \**tëgo* | foot | The grasping foot |
+| \**wërë* | bone | |
+| \**ira* | blood; red | |
+| \**huŋa* | breath | |
+| \**sëmi* | hair | |
+| \**ripa* | skin | |
+| \**woro* | belly | |
+| \**dëgï* | forest floor; the underworld; soil | |
+| \**bëlam* | understory | |
+| \**lahoy* | canopy; home | |
+| \**siyaŋ* | the high crowns; sky | |
+| \**dëre* | tree | |
+| \**riwa* | branch | |
+| \**sororo* | liana | From the ideophone "sliding" |
+| \**imba* | leaf | |
+| \**kawu* | fruit | |
+| \**nëŋi* | fig | |
+| \**pipo* | flower | |
+| \**tëgër* | resin | |
+| \**mïhë* | honey | |
+| \**mïmïm* | bee | From the ideophone "buzzing" |
+| \**këlë* | bird | |
+| \**wïlu* | snake | |
+| \**koroŋ* | frog | |
+| \**mëri* | grub | |
+| \**bëda* | palm | |
+| \**ŋïm* | water | Also "drink" |
+| \**tutur* | rain | From the ideophone \**tututu* (pattering) |
+| \**haro* | river | |
+| \**oŋowa* | sea | Seen from the high crowns |
+| \**heyo* | sun | |
+| \**ohaŋ* | the great moon; a month | |
+| \**pïrïp* | the small moon | From the ideophone "flickering" |
+| \**tïtïŋ* | star | |
+| \**rëmo* | cloud | |
+| \**hoŋoŋ* | wind | |
+| \**gudum* | thunder | |
+| \**aru* | fire | |
+| \**wudë* | smoke | |
+| \**lëmi* | day | |
+| \**tuga* | night | |
+| \**bïnar* | year; the rains | |
+| \**hama* | garden | Kept in leaf litter on broad branches |
+| \**ruŋi* | tuber | |
+| \**bïla* | gourd | |
+| \**wïdë* | platform house | Woven into the branches |
+| \**ëlër* | rope | |
+| \**saŋa* | woven bridge | |
+| \**kïba* | basket | |
+| \**tum* | blowpipe | Also "shoot with a blowpipe" |
+| \**yawaŋ* | ghost | One of the dead who walk the floor |
+| \**hiloŋ* | crown spirit | |
+| \**mërë* | luck; a good fruiting | |
+| \**dëm* | dark | |
+| \**pëlë* | light | |
+| \**ni-* | go so, be so | The light verb of ideophones |
+| \**taŋ-* | go | |
+| \**ëru-* | come | |
+| \**ëwa-* | climb | |
+| \**ëhu-* | fall | |
+| \**wëŋ-* | swing | From an ideophone |
+| \**dïp-* | leap, land | From an ideophone |
+| \**sïr-* | see | |
+| \**hïnam-* | know | |
+| \**bëre-* | say | |
+| \**gëla-* | eat | |
+| \**yoŋ-* | give | |
+| \**kar-* | take | |
+| \**tïbo-* | weave | |
+| \**huru-* | sleep | |
+| \**kïdu-* | die | Avoided; see *Verbs* |
+| \**halu-* | sing | |
+| \**wïr-* | call | |
+| \**sëru-* | pick | |
+| \**bïŋ-* | dig | |
+| \**hëgo-* | plant | |
+| \**ponë-* | carry | |
+
+**Loans.**
+- **From the ancestors of Family 21's speakers:** \**kaʔok* (a large fruit-eating bird) and \**saʔiru* (a whistled call from tree to tree). The glottal stop entered the language with words like these. This family has no whistled register, but it borrowed the word for one.
+- **From the human foragers of the floor:** \**bëtu* (stone), \**gorogo* (wild pig) and a few words for floor plants. The Alakapkhē seldom went down, and they named the things of the floor with the words of the people who lived there.
+
+### In the daughters
+
+- **Branch 32.1** (about 2.9 million speakers, around 19°S 79°E, almost all rainforest foragers) has the richest ideophones of the family, with several thousand. It merged \**ï* with \**i*, and its layer suffixes are now required on every verb, even "say" and "see".
+- **Branch 32.2** (about 2.6 million, around 22°S 76°E) lives where the forest is drier and its canopy broken, and most of its speakers farm. The "canopy" and "above the canopy" layers merged, so its layer system became a plain up and down. \**ë* became *a* (\**bëlam* > *balam*), and it took many farming words from [[langfam-392s-0811e|Family 6]], which makes up most of the family's border.
+- **Branches 32.4 and 32.5** (about 570,000 and 500,000, on the coast around 23–24°S, 74–79°E) dropped final vowels, giving closed syllables and new clusters, and lost the accusative. In both, the word for the forest floor also came to mean "beach".
+- **Branch 32.6** (about 490,000, around 16°S 80°E, foragers) is the most conservative branch. Its ideophones can take verb endings directly, so that "go *tokkok*" became a verb of its own.

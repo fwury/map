@@ -36,3 +36,254 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 Family 68 (southwest Ēkudō lowland relics) (33 % of its borders), Family 55 (southwest Ēkudō lowland relics) (27 % of its borders), Family 50 (southwest Ēkudō lowland relics) (24 % of its borders), Family 59 (southwest Ēkudō lowland relics) (10 % of its borders), [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family is known only thinly. It was spoken 9,000 years ago or more in a residual zone, a hilly country where many small, unrelated families have survived side by side, and its three branches have each borrowed heavily from their neighbours. Its sound system and its long verbs are reconstructed with some confidence; much of its vocabulary is uncertain. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 13°S 79°E |
+| Homeland | tropical rainforest and dry forest in hill country around 700 m, with cool cloud forest on the higher ridges; foraging, with gardens of tubers and palms |
+| Typology | polysynthetic; nominative–accusative; verb–subject–object; nasal harmony |
+| Signature | a dream evidential, "I learned it in a dream", ranked equal with sight |
+| Neighbours then | the ancestors of the other small families of the southwest lowlands: Family 50, Family 55, Family 59 and Family 68 |
+
+### Sounds
+
+**Consonants.** About nineteen oral consonants, and no nasal consonants of their own. The sounds *m, n, ñ, ŋ, ŋʷ* occur only as the nasal forms of voiced consonants (see *Nasal harmony*).
+
+| | Labial | Alveolar | Palatal | Velar | Labio-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**c* | \**k* | \**kʷ* | \**ʔ* |
+| Affricate | | \**ts* | | | | |
+| Voiced stop | \**b* (~ *m*) | \**d* (~ *n*) | | \**g* (~ *ŋ*) | \**gʷ* (~ *ŋʷ*) | |
+| Fricative | \**f* | \**s* | \**š* | \**x* | | \**h* |
+| Flap | | \**r* (~ *n*) | | | | |
+| Glide | \**w* (~ *w̃*) | | \**j* (~ *ñ*) | | | |
+
+*c* is /tʃ/, *š* /ʃ/, *x* /x/ and *j* the glide /j/.
+
+**Vowels.** Five: *i, y, u, e, a*, where *y* is a high central vowel /ɨ/. There is no *o*. Each vowel has a nasal partner, written with a tilde: *ĩ, ỹ, ũ, ẽ, ã*.
+
+**Syllables and stress.** Syllables are CV or V. There are no clusters and no closed syllables. Stress falls on the last syllable of the root.
+
+**Nasal harmony.** Every morpheme (root or affix) is either oral or nasal as a whole. Nasality then spreads rightward from a nasal morpheme through everything that follows it in the word:
+- vowels become nasal;
+- voiced stops become nasal consonants: *b* → *m*, *d* → *n*, *g* → *ŋ*, *gʷ* → *ŋʷ*;
+- *r* becomes *n*, *j* becomes *ñ*, and *w* is nasalized;
+- voiceless consonants stay voiceless but let the nasality pass through them.
+
+Nothing spreads leftward, so an oral prefix before a nasal root stays oral. The result is that the same suffix looks different in different words. The perfective \**-ra* and the seen evidential \**-di* appear as *-ra-di* in an oral word, but as *-nã-nĩ* after anything nasal:
+- \**sady-ra-di* "went (I saw it)";
+- \**ʔũ-gʷade-ra-di* → \**ʔũŋʷãnẽnãnĩ* "gathered honey (I saw it)", because \**ʔũ* (honey) is nasal.
+
+Forms in this article are written as they were pronounced, with harmony applied.
+
+### Nouns
+
+Nouns have no case and no gender. A plural \**-tu* is optional. Roles in the clause are shown by word order and by the verb.
+
+**Possession** splits nouns in two:
+- body parts and kin are **inalienable** and always carry a possessor prefix, the same as the verb's subject prefixes: \**ã-pũ* "my hand", \**ša-pũ* "your hand";
+- everything else is **alienable** and is possessed through the linker \**xa-*: \**ã-xa-xabe* → \**ãxãxãmẽ* "my house".
+
+Because the first-person prefix \**ã-* is nasal, everything a speaker calls "mine" is spoken through the nose. Later grammarians of the family's daughters noticed this and turned it into a saying: "the self lives in the nose", whose word, \**ĩʔĩ*, is itself nasal.
+
+### Verbs
+
+The verb comes first and can hold a whole sentence: prefixes for subject and object, an incorporated noun, the root, and suffixes for direction, aspect and the source of the speaker's knowledge.
+
+| Slot | Forms |
+|---|---|
+| Negation | \**ku-* |
+| Subject | \**ã-* (I), \**ša-* (you), none (he, she, it), \**ũ-* (we), \**šu-* (you all), \**ry-* (they) |
+| Object | \**xi-* (me), \**ce-* (you), none (him, her, it), \**xu-* (us), \**cu-* (you all), \**ka-* (them) |
+| Incorporated noun | an object noun taken into the verb: \**duxa-kyje-* "tuber-dig" |
+| Root | |
+| Applicative | \**-si* (to or for someone), \**-pa* (at a place) |
+| Aspect | none (ongoing), \**-ra* (completed), \**-ki* (habitual), \**-se* (future, intended) |
+| Evidential | \**-di* (seen), \**-mã* (dreamed), \**-ša* (told), \**-ke* (inferred from traces) |
+
+**Incorporation.** A general object is normally taken into the verb, and the free noun is dropped: "I tuber-dug", not "I dug tubers". A specific object, one already known to the listener, stands outside the verb as a free noun.
+
+**Evidentials** are suffixes that say how the speaker knows what they say. Every statement about the past must have one. There are four:
+
+| Evidential | Suffix | Used for |
+|---|---|---|
+| Seen | \**-di* | what the speaker witnessed while awake |
+| Dreamed | \**-mã* | what the speaker learned in a dream |
+| Told | \**-ša* | what someone else said |
+| Inferred | \**-ke* | what the speaker worked out from traces |
+
+**The dream evidential.** The family's signature is that a dream counts as a way of knowing, and a strong one. The evidentials are ranked:
+1. seen and dreamed, equal;
+2. told;
+3. inferred.
+
+When two people report the same event with different evidentials, the higher one wins: a dream outranks hearsay, and hearsay outranks a guess from tracks. When sight and dream disagree, neither outranks the other, and the question is settled at the morning dream-telling (see *Speech and use*).
+
+The dreamed evidential also has uses that sight cannot cover:
+- **The dead and the spirits.** In the speakers' belief, the dead are not seen by day, but they visit in dreams. Their messages are reported with \**-mã*.
+- **The future.** With the future \**-se*, the dream evidential makes a prophecy: \**kʷiri-se-mã* "it will rain (I dreamed it)". Without an evidential, \**-se* is only an intention.
+
+The dream suffix is itself nasal, and comes from the root \**mãxĩ* "dream". Everything that follows it in the word is nasalized, so a dreamed clause is audibly "in the nose" from that point on.
+
+### Pronouns
+
+Free pronouns are used only for emphasis, since the verb's prefixes carry person. Each is the prefix doubled around a glottal stop:
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ãʔã* | \**ũʔũ* |
+| 2nd | \**šaʔa* | \**šuʔu* |
+| 3rd | \**ixa* | \**ryʔy* |
+
+There is no inclusive "we" and no dual. Both first-person forms are nasal, so the speaker's own person always nasalizes the verb it is prefixed to.
+
+### Numbers
+
+The family counts in **fives**, on the hand. Nasal harmony makes the system unusually easy to hear: the root \**pũ* "hand" is nasal, so whatever follows it in a number is nasalized, while what comes before it stays oral.
+
+| | | |
+|---|---|---|
+| 1 \**ce* | 6 \**pũñãcẽ* ("hand and one") | 15 \**xirapũ* ("three hands") |
+| 2 \**pady* | 7 \**pũñãpãnỹ* ("hand and two") | 20 \**kʷebepũ* ("four hands") |
+| 3 \**xira* | 8 \**pũñãxĩnã* ("hand and three") | 25 \**pũpũ* ("hand of hands") |
+| 4 \**kʷebe* | 9 \**pũñãkʷẽmẽ* ("hand and four") | |
+| 5 \**pũ* ("hand") | 10 \**padypũ* ("two hands") | |
+
+A multiplier comes before \**pũ* and keeps its oral form; an added number comes after \**pũ* and the linker \**ja* "and", and is nasalized. So \**pady* (two) is oral in \**padypũ* (ten) but nasal in \**pũñãpãnỹ* (seven).
+
+### Word order
+
+Verb, subject, object: \**Paxe-ra-di tuci kʷifa* "the man took the fish (I saw it)". Possessed nouns come before their possessors, adjectives after nouns, and relative clauses after nouns. There are no adpositions: place and recipient are added to the verb with the applicatives \**-pa* and \**-si*. Questions replace the evidential with \**-he*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Xi-xedu-ra-mã ãcã.* | 1SG.OBJ-come-PFV-DREAM grandmother | Grandmother came to me (I dreamed it). |
+| \**Xi-xedu-ra-di ãcã.* | 1SG.OBJ-come-PFV-SEEN grandmother | Grandmother came to me (I saw it). Said of a dead grandmother, this is a claim to have seen a ghost awake. |
+| \**Ã-sãnỹ-nã-nĩ.* | 1SG-go-PFV-SEEN | I went. (From \**ã-sady-ra-di*: the nasal prefix nasalizes the whole verb.) |
+| \**Ša-ʔũ-ŋʷãnẽ-nã-nĩ.* | 2SG-honey-gather-PFV-SEEN | You gathered honey (I saw it). (From \**ša-ʔũ-gʷade-ra-di*.) |
+| \**Ry-duxa-kyje-ra-ša xuwe.* | 3PL-tuber-dig-PFV-TOLD woman | The women dug tubers, I was told. |
+| \**Kʷiri-se-mã.* | rain-FUT-DREAM | It will rain (I dreamed it). |
+
+### Speech and use
+
+- **The morning dream-telling.** At first light, before anyone eats, the household of a mother's line gathers at the hearth. The eldest woman of the line opens it with \**Ce-deta-ra-he ŋũsẽ?* (2SG.OBJ-give-PFV-Q night, "Did the night give you anything?"), and each person in turn tells what they dreamed, children first and the eldest last. A dream told there with \**-mã* becomes the household's knowledge.
+- **Food closes the dream.** Once a person has eaten, their dream is "closed". After that they may still tell it, but only with the told evidential \**-ša*, as if passing on someone else's report. A dream that is not told at the hearth loses its rank.
+- **No one argues with a dream.** A dream cannot be contradicted with words. One can only "dream against it" by bringing another dream to a later morning, or bring an eyewitness. When a dream and an eyewitness disagree, the eldest woman decides between them.
+- **False dreams.** Lying with \**-mã* is the worst kind of lie. In the daughter languages, a person caught at it may be barred from the dream evidential at the hearth for a year, and must say "I was told" about their own dreams.
+- **Messages from the dead.** A dream in which a dead person speaks must be passed on to that person's own line, even if the dreamer belongs to another house.
+- **Greeting.** Through the day, people greet each other with the shortened morning question, \**Deta-ra-he?* "Did it give?", and answer "it gave" or "it was closed".
+
+### Kin and colour
+
+**Kinship** is of the Crow type, the counterpart of a matrilineal society, in which descent and the house pass through women. Father's sisters and their daughters are called by one term down the generations, because they belong to the same line:
+
+| Term | Covers |
+|---|---|
+| \**ʔãnẽ* | mother; mother's sister |
+| \**kʷaxi* | father; father's brother; father's sister's son |
+| \**hyje* | father's sister; father's sister's daughter |
+| \**cegu* | mother's brother |
+| \**sida* | elder sibling; elder child of mother's sister or father's brother |
+| \**rifu* | younger sibling; younger child of mother's sister or father's brother |
+| \**xyry* | child; for a man, also his mother's brother's children |
+| \**ãcã* | grandmother |
+| \**guse* | grandfather |
+
+**Colours.** Three basic terms: \**dyxa* (dark and cool colours), \**tewe* (light: white, yellow, pale) and \**xagʷa* (red, which is also "blood").
+
+### Vocabulary
+
+The vocabulary is that of hill-country foragers and gardeners in warm, wet forest, with the sea not far off. It has words for palms, honey, bitter tubers that must be soaked and the spotted forest cat, but none for snow, steppe or grain.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**haxu* | person | |
+| \**tuci* | man | |
+| \**xuwe* | woman | |
+| \**mãʔĩ* | spouse | Nasal |
+| \**xabe* | longhouse of a mother's line | |
+| \**pifa* | head | |
+| \**ʔesi* | eye | |
+| \**tuxu* | ear | |
+| \**jure* | mouth | |
+| \**ĩʔĩ* | nose | Nasal; "where the self lives" |
+| \**pũ* | hand; five | Nasal |
+| \**tyga* | foot | |
+| \**kʷira* | bone | |
+| \**mũnũ* | heart | Nasal |
+| \**hãsĩ* | breath; soul | Nasal; what leaves a sleeper and goes dreaming |
+| \**fesi* | hair | |
+| \**pire* | skin | |
+| \**guxa* | belly | |
+| \**jabi* | tree | |
+| \**ribe* | leaf | |
+| \**ceje* | fruit | |
+| \**tũʔã* | palm | Nasal |
+| \**wise* | liana | |
+| \**duxa* | bitter tuber | Soaked before eating |
+| \**ʔũ* | honey | Nasal |
+| \**sawe* | water | |
+| \**tiwa* | river | |
+| \**kʷiri* | rain | |
+| \**pãxẽ* | sea | Nasal; (?) |
+| \**kʷeta* | stone | |
+| \**bure* | hill | |
+| \**gisu* | earth | |
+| \**sipe* | fire | Also "burn" |
+| \**hadi* | sun | |
+| \**mãnỹ* | the great moon; a month | Nasal |
+| \**cire* | the small moon | |
+| \**suʔi* | star | |
+| \**dube* | cloud | |
+| \**fewa* | wind | |
+| \**ŋũsẽ* | night | Nasal |
+| \**tecu* | day | |
+| \**šigʷe* | spotted forest cat | |
+| \**rira* | monkey | |
+| \**budi* | forest pig | |
+| \**ceʔe* | bird | |
+| \**kʷifa* | fish | |
+| \**buse* | snake | |
+| \**xite* | garden | |
+| \**suba* | spear | |
+| \**gʷita* | basket | |
+| \**ʔĩxã* | hammock; sleep | Nasal |
+| \**mãxĩ* | dream; to dream | Nasal; source of the dream evidential \**-mã* |
+| \**kexu* | spirit | |
+| \**dyxa* | dark | |
+| \**tewe* | light | |
+| \**xagʷa* | red; blood | |
+| \**ʔe-* | be | |
+| \**sady-* | go | |
+| \**xedu-* | come | |
+| \**cida-* | see | Source of the seen evidential \**-di* (?) |
+| \**tuxa-* | hear | Related to \**tuxu* "ear" |
+| \**jifi-* | know | |
+| \**rewa-* | say, tell | |
+| \**gaʔe-* | eat | |
+| \**sigʷi-* | drink | |
+| \**deta-* | give | |
+| \**paxe-* | take | |
+| \**kira-* | make | |
+| \**bisa-* | live | |
+| \**tycu-* | die | |
+| \**ruse-* | sing | |
+| \**kyje-* | dig | |
+| \**gʷade-* | gather | |
+| \**fiʔe-* | hunt | |
+| \**ʔaba-* | carry | |
+| \**ruwa-* | plant | |
+
+**Loans.** Loans from the neighbouring relic families are hard to separate from native words, since none of those families has been reconstructed in depth. The likeliest candidates are plant and animal names shared with Family 55 and Family 68, such as \**šigʷe* (spotted forest cat) and \**tũʔã* (palm).
+
+### In the daughters
+
+- **Branch 48.1** (about 1.5 million speakers, around 14°S 78°E, half farmers, near the coast) made harmony spread both ways, so a nasal root now nasalizes its prefixes too. In its towns, where some [[lomep]] live among the speakers, a sleeper whose dream was eaten has nothing to tell at the hearth, and a fixed phrase, "I dreamed, but it was eaten", became a fifth evidential.
+- **Branch 48.2** (about 1.1 million, around 14°S 80°E, forest foragers and dry-forest farmers) stopped harmony at the edge of each morpheme, so suffixes no longer change after a nasal root. It took words for grain and fields from [[langfam-392s-0811e|Family 6]], whose farmers reached its edges.
+- **Branch 48.3** (about 670,000, in the cool, wet highlands around 12°S 79°E, up to about 1,800 m, all foragers) is the most conservative. It split the dream evidential in two: dreams that come by themselves, and dreams sought by fasting, which rank higher.
