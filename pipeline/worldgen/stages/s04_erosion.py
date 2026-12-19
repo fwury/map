@@ -95,7 +95,9 @@ def run(n: int = 2048, iters: int = 26) -> dict:
     rng_f = np.random.default_rng(planet.seed + 44)
     wn_ = np.stack([ndi.gaussian_filter(rng_f.standard_normal((n, n)), 3) for _ in range(6)]).reshape(-1)
     eps_f = np.exp(rng_f.standard_normal(N_ := h.size) + 2.5 * wn_ / wn_.std())
-    eps_f = (0.02 * eps_f / np.median(eps_f)).astype(np.float32)
+    # capped: the lognormal tail reaches tens of km, and chains of such steps across a
+    # filled flat built needle spikes (716 km at one cube corner)
+    eps_f = np.minimum(0.02 * eps_f / np.median(eps_f), 2.0).astype(np.float32)
     del wn_, N_
     A = None
     A_crit = 3.0 * float(np.median(cell_m2)) * 0.6       # channels start at ~3 wet cells

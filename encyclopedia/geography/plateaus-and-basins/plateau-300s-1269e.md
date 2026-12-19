@@ -1,0 +1,7 @@
+---
+id: plateau-300s-1269e
+title: Plateau
+type: Plateau
+feature: plateau-300s-1269e
+---
+The **Plateau** is a high plateau on the [[continent-352s-1350e]] of about 1,153,924 km², with a mean elevation of 1,894 m. The dominant cover is boreal forest (taiga). The climate averages -2 °C over the year, with about 851 mm of precipitation.

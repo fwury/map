@@ -139,11 +139,6 @@ def run(n: int = 2048) -> dict:
     ocean = _down(L("s06", "ocean"), "nearest").astype(bool)
     land = ~ocean
     elev = _down(L("s06", "elevation"))
-    # Stage 4 leaves needle spikes where depression filling stacked its random steps
-    # (up to hundreds of km at one cube corner): cap at the surrounding pre-erosion rim
-    rim = sphere.cube_filter(_down(L("s04", "elevation_pre"), "max"), lambda m: ndi.maximum_filter(m, 5), 3)
-    n_spike = int((elev > rim + 300).sum())
-    elev = np.minimum(elev, rim + 300)
     if (ST / "s08" / "elev_delta.npy").exists():
         elev = elev + _down(L("s08", "elev_delta"))
     hi = np.maximum(elev, 0)
@@ -569,7 +564,7 @@ def run(n: int = 2048) -> dict:
         by_biome[BIOMES[int(code)]] = {"over_4_days": round(float(al[sel][g_ > 4].sum() / a_), 3),
                                        "over_10_days": round(float(al[sel][g_ > 10].sum() / a_), 3),
                                        "median_days": round(float(np.median(g_)), 1)}
-    stats = {"regions": K, "elevation_spikes_capped": n_spike, "region_area_km2_median": int(np.median(r_area)),
+    stats = {"regions": K, "region_area_km2_median": int(np.median(r_area)),
              "region_area_km2_p10_p90": [int(np.quantile(r_area, 0.1)), int(np.quantile(r_area, 0.9))],
              "landmasses": int(ncomp), "land_edges": len(land_edges), "sea_edges": len(sea_edges),
              "median_days_per_100km_foot": round(float(np.median(foot[lm]) * 100), 2),

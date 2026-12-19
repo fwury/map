@@ -1,7 +1,0 @@
----
-id: savanna-083n-1123w
-title: Savanna
-type: Savanna
-feature: savanna-083n-1123w
----
-The **Savanna** is a savanna on the [[continent-243n-1005w]] of about 490,553 km² in the northern equatorial latitudes, running roughly north to south. The dominant cover is tropical savanna. The climate averages 25 °C over the year, with about 875 mm of precipitation.

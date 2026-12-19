@@ -157,13 +157,24 @@ the impossible "highest point" figures:
 so rivers wander across the flats. That step has an extremely long tail: its median is
 0.02 m, but its largest values reach tens of kilometres, and a chain of them stacks up.
 
-**For now:** this stage caps elevation at 300 m above the highest pre-erosion ground
-within ~25 km (832 cells at its grid). Its travel costs and pass heights are not affected
-by the spikes.
+**Fixed in Stage 4:** the random step is now capped at 2 m. After the re-run:
+- the highest ground is 7,682 m;
+- no cell rises more than 3.6 km above where it started (the 94 cells above 3 km are deep
+  basins legitimately filled to their spill level);
+- the climate is unchanged; 119 coast cells flipped.
 
-**The proper fix** (cap the random step in Stage 4) changes river courses wherever they
-cross filled flats. River and lake articles are keyed by location, so some could detach
-from their features. It's waiting for your go-ahead.
+**What moved:** river courses changed wherever they crossed filled flats, and the terminal
+lakes shrank (endorheic lake area 1.26 → 0.93 million km², all lakes 2.45 → 2.16 million
+km²). Stage 9 picks city sites greedily, so small changes cascaded: 72 of 279 cities moved
+more than 20 km. Of the 1,883 articles, 186 were keyed to a feature that changed:
+- all 186 were untouched stubs (no hand edits), so they were replaced by fresh stubs for
+  the new features;
+- 64 links in other articles were moved to the matching new feature (by overlap, or by
+  source and mouth for rivers); 3 with no match became plain text;
+- features you had trashed came back with new ids, so 153 of the new stubs went
+  straight to the trash, matched to the trashed feature they replace.
+
+This stage's temporary cap is gone.
 
 ## Open questions
 
