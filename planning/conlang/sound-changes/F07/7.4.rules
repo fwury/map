@@ -1,0 +1,55 @@
+# Branch 7.4: sound changes from Proto-7 to Proto-7.4 (c. 3,200 years ago)
+V = a e i o u
+C = p t k kʷ b d g gʷ pʼ tʼ kʼ kʷʼ ʦ ʧ ʦʼ ʧʼ s z ʃ x h f m n ɲ l r w y ɓ ɗ ɠ ʄ
+Ej = pʼ tʼ kʼ kʷʼ ʦʼ ʧʼ
+Imp = ɓ ɗ ɠ ɠʷ ʄ ʄ
+Vd = b d g gʷ
+Pn = ᵐb ⁿd ᵑg ᵑgʷ
+# --- Preprocessing: one symbol per sound (spelling only, not a sound change) ---
+Q => q
+C => c
+R => r
+- -> 0
+tz' -> ʦʼ
+ch' -> ʧʼ
+k'w -> kʷʼ
+tz -> ʦ
+ch -> ʧ
+ny -> ɲ
+kw -> kʷ
+gw -> gʷ
+qw -> qʷ
+x -> ʃ
+j -> x
+' -> ʼ
+# 1. (South group, shared with 7.5 and 7.7) Uvulars move forward and merge with the velars.
+qʷ -> kʷ
+qʼ -> kʼ
+q -> k
+# 2. (South group, shared with 7.5 and 7.7) x (as in ship) merges with s.
+ʃ -> s
+# 3. Ejectives become implosives, made with the throat moving down; tz' and ch' both become ʄ.
+{Ej} -> {Imp}
+# 4. At the start of a word, s before a consonant is lost, and r or l after a consonant is lost.
+s -> 0 / #_{C}
+#({C})[rl] => #\1
+# 5. A consonant before another consonant inside a word is lost.
+({V})({C})(?=({C})) => \1
+# 6. A word may not end in a consonant: a final consonant takes an echo of the vowel before it.
+({V})({C})# => \1\2\1#
+# 7. Voiced stops become prenasalized (mb, nd, ng).
+{Vd} -> {Pn}
+# 8. x (as in loch) weakens to h.
+x -> h
+# --- Romanization (spelling only) ---
+x -> j
+ʃ -> x
+ʦ -> tz
+ʧ -> ch
+ɲ -> ny
+kʷ -> kw
+gʷ -> gw
+ʼ -> '
+ᵐb -> mb
+ⁿd -> nd
+ᵑg -> ng

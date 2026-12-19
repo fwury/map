@@ -1,0 +1,52 @@
+# Branch 7.3: sound changes from Proto-7 to Proto-7.3 (c. 3,300 years ago)
+V = a e i o ü
+VL = aa ee ii oo üü
+Ej = pʼ tʼ kʼ qʼ kʷʼ ʦʼ ʧʼ
+Pl = p t k q kʷ ʦ ʧ
+Cn = p t k q b d g pʼ tʼ kʼ qʼ ʦ ʦʼ s z ʃ h f m n ɲ l r w y
+# --- Preprocessing: one symbol per sound (spelling only, not a sound change) ---
+Q => q
+C => c
+R => r
+- -> 0
+tz' -> ʦʼ
+ch' -> ʧʼ
+k'w -> kʷʼ
+tz -> ʦ
+ch -> ʧ
+ny -> ɲ
+kw -> kʷ
+gw -> gʷ
+qw -> qʷ
+x -> ʃ
+j -> x
+' -> ʼ
+# 1. (West group, shared with 7.6) ch and ch' lose their hushing quality and merge with tz and tz'.
+ʧʼ -> ʦʼ
+ʧ -> ʦ
+# 2. (West group, shared with 7.6) x (as in loch) weakens to h.
+x -> h
+# 3. u is fronted to ü (as in German).
+u -> ü
+# 4. After a vowel, ejectives become plain stops, and the vowel before them grows long.
+{V} -> {VL} / _{Ej}
+{Ej} -> {Pl} / {VL}_
+# 5. Voiced stops become voiceless at the end of a word.
+b -> p / _#
+d -> t / _#
+g -> k / _#
+# 6. l at the end of a syllable becomes u, making diphthongs (al > au, il > iu).
+l -> u / {V}_#
+l -> u / {V}_{Cn}
+# 7. The new diphthongs ou and üu level to long oo and üü.
+ou -> oo
+üu -> üü
+# --- Romanization (spelling only) ---
+x -> j
+ʃ -> x
+ʦ -> tz
+ʧ -> ch
+ɲ -> ny
+kʷ -> kw
+gʷ -> gw
+ʼ -> '

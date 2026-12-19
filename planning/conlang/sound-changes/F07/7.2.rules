@@ -1,0 +1,81 @@
+# Branch 7.2: sound changes from Proto-7 to Proto-7.2 (c. 3,300 years ago)
+V = a e i o u
+VL = ā ē ī ō ū
+VLx = a e i o u
+Obs = p t k q b d g pʼ tʼ kʼ qʼ ʦ ʧ ʦʼ ʧʼ s z ʃ x f h
+C = p t k q b d g pʼ tʼ kʼ qʼ ʦ ʧ ʦʼ ʧʼ s z ʃ x f h m n l r w y
+Lab = p b
+Den = t d
+Vel = k g
+Fri = s ʃ h ʦ ʧ z
+# --- Preprocessing: one symbol per sound (spelling only, not a sound change) ---
+Q => q
+C => c
+R => r
+- -> 0
+tz' -> ʦʼ
+ch' -> ʧʼ
+k'w -> kʷʼ
+tz -> ʦ
+ch -> ʧ
+ny -> ɲ
+kw -> kʷ
+gw -> gʷ
+qw -> qʷ
+x -> ʃ
+j -> x
+' -> ʼ
+# 1. (Inner group, shared with 7.1) Labiovelars become labials.
+kʷʼ -> pʼ
+kʷ -> p
+gʷ -> b
+qʷ -> q
+# 2. (Inner group, shared with 7.1) The palatal nasal merges with n.
+ɲ -> n
+# 3. An s or x before a stop at the start of a word is lost (sp' > p', xt > t).
+s -> 0 / #_{Obs}
+ʃ -> 0 / #_{Obs}
+# 4. A stop and a liquid at the start of a word are parted by an echo of the following vowel (br-a > bara).
+#([pbtdkgq]ʼ?)([rl])([aeiou]) => #\1\3\2\3
+# 5. Chain shift, step 1: plain voiceless stops become aspirated; plain affricates become fricatives.
+p(?!ʼ) => pʰ
+t(?!ʼ) => tʰ
+k(?!ʼ) => kʰ
+q(?!ʼ) => kʰ
+ʦ(?!ʼ) => s
+ʧ(?!ʼ) => ʃ
+# 6. Chain shift, step 2: ejectives lose their glottal closure and fill the empty plain slots.
+ʼ -> 0
+# 7. Uvular q (from q') merges with k; x (as in loch) becomes h; x (as in ship) becomes s.
+q -> k
+x -> h
+ʃ -> s
+# 8. A syllable may end only in n, ng, r or a vowel (the Family 18 pattern).
+#    At the end of a word: m > n and l > r; labial and dental stops > n; velar stops > ng;
+#    fricatives and affricates > r.
+m -> n / _#
+({C})({Lab}|{Den})ʰ?# => \1n#
+({V})({Lab}|{Den})ʰ?# => \1n#
+({V})({Vel})ʰ?# => \1ŋ#
+({V})({Fri})# => \1r#
+({C})({Obs})ʰ?# => \1#
+l -> r / _#
+# 9. Inside a word, l before a consonant becomes r; other obstruents before a consonant are lost.
+l -> r / _{C}
+(?<=[^#])({Obs})ʰ?(?={C}) => 
+# 10. w at the end of a word merges with the vowel before it: ew, iw > ū; aw, ow > ō.
+[ei]w# => ū#
+[aou]w# => ō#
+# --- Romanization (spelling only) ---
+x -> j
+ʃ -> x
+ʦ -> tz
+ʧ -> ch
+ɲ -> ny
+kʷ -> kw
+gʷ -> gw
+ʼ -> '
+pʰ -> ph
+tʰ -> th
+kʰ -> kh
+ŋ -> ng

@@ -326,3 +326,476 @@ The inherited vocabulary is that of rain-fed farmers in dry woodland near the se
 - **Branch 7.3** (about 9 million, in the conifer forests around 61°N 38°E) lost the ejectives after vowels, where they became plain stops, and built a vocabulary for snow and ice from \**kwil* (snow). It lives beside Lamhankhē of [[langfam-486n-0245e|Family 22]] and borrowed more Lake Court words than any other branch.
 - **Branch 7.4** (about 6 million, in savanna and rainforest around 22°N 63°E) turned its ejectives into implosives, made with the throat moving down instead of up. It dropped the formal pronoun and uses kin terms for politeness instead.
 - **Branch 7.6** (about 3.7 million, on the coasts around 46°N 28°E) lives closest to the Berkapkhē homeland. It borrowed their custom of binding speech: a contract there is sealed by saying it twice, once in the written evidential and once in a special oath form built on \**q'axat*.
+
+## The branches
+
+Proto-7 was spoken about 4,350 years ago, and its daughters have had about as long to drift apart as the Semitic languages, or the Turkic. They are still plainly related. Most basic words have regular partners in every branch, the pronouns and numerals are recognisable across the family, and every branch keeps some trace of the four evidentials. In a list of 100 basic words, the two closest major branches (7.1 and 7.2) share about 65 cognates, and the most distant pairs (7.2 against 7.4 or 7.6) about 45. But inside that frame the branches have moved far. One became tonal, one lost the ergative while another made it universal, one built its verbs on vowel patterns, one has no vowel *a*, and their sound systems have gone in six different directions.
+
+The branch protos were all spoken between about 3,400 and 3,000 years ago: inside the last centuries of the Retachiw empire or just after its fall. Each branch absorbed Retachiw to a different depth. The branches that stayed inside the empire to its end (7.1 and 7.6) took a second, Classical layer of loans and Retachiw habits of citation. Those that left early (7.2, 7.4) kept only the old layer, and lost much of it.
+
+**Subgrouping.** The branches fall into three groups, by geography and by changes that each group shares. The dates are the approximate times when each group, and then each branch, stopped being one speech community.
+
+```
+Proto-7 (about 4,350 years ago; homeland around 43°N 58°E)
+├── West group (split off about 4,000 years ago): ch merges with tz; x (as in loch) becomes h
+│   ├── 7.6   (Proto-7.6 about 3,400 years ago; western coasts, beside the Berkapkhē)
+│   └── 7.3   (Proto-7.3 about 3,300 years ago; northern conifer forest, beside the Lamhankhē)
+├── South group (split off about 3,900 years ago): uvulars merge with velars; x (as in ship) becomes s
+│   ├── 7.5   (Proto-7.5 about 3,300 years ago; southeastern river plains and marsh)
+│   ├── 7.4   (Proto-7.4 about 3,200 years ago; southern savanna and rainforest)
+│   └── 7.7   (Proto-7.7 about 2,900 years ago; southwestern rainforest)
+└── Inner group (split about 3,700 years ago): labiovelars become labials; ny merges with n
+    ├── 7.2   (Proto-7.2 about 3,300 years ago; far eastern scrub, beside Family 18)
+    └── 7.1   (Proto-7.1 about 3,000 years ago; the homeland and its spread)
+```
+
+The Inner group is the least secure. Branch 7.2 is the eastern end of the old homeland dialects, and its two shared changes with 7.1 may have spread along a chain of villages rather than from one common ancestor.
+
+All branch forms below are reconstructed Proto-7.x forms. The asterisk is left off them in tables. Each branch keeps its own spelling of new sounds, explained in its section; *x* is still /ʃ/ and *j* /x/ throughout.
+
+### Comparing the branches
+
+| Meaning | Proto-7 | 7.1 | 7.2 | 7.3 | 7.4 | 7.5 | 7.6 |
+|---|---|---|---|---|---|---|---|
+| person | \**chab* | chav | san | tzap | chamba | chap | tzop |
+| man | \**k'ob* | k'uov | kon | k'op | ɠombo | kóp | k'op |
+| woman | \**imal* | imal | imar | imau | imala | imal | imlh |
+| child | \**p'it* | p'it | pin | p'it | ɓiti | pít | p'it |
+| house | \**oj* | oj | or | oh | oho | oh | oh |
+| eye | \**ux* | ux | irkhar † | üx | usu | us | ux |
+| hand | \**brak'* | brak' | barang | braak | mbaɠa | pràʼ | prok' |
+| foot | \**dok'* | duok' | dong | dook | ndoɠo | tòʼ | tok' |
+| blood | \**ch'ur* | ch'ur | chur | tz'ür | ʄuru | chúr | s'ur |
+| heart | \**nuk'* | nuk' | nung | nüük | nuɠu | núʼ | nuk' |
+| water | \**ul* | ul | ur | üü | ulu | ul | ulh |
+| stone | \**kek'* | chiek' | kheng | keek | keɠe | kéʼ | kek' |
+| mountain | \**t'rem* | t'riem | teren | t'rem | ɗeme | trém | t'rem |
+| snow | \**kwil* | pil | phir | kwiu | kwili | kwil | kwilh |
+| barley | \**xet* | xiet | sen | xet | sete | set | xet |
+| goat | \**kret* | kriet | kheren | kret | kete | kret | kret |
+| god | \**t'eq* | t'iekh | teng | t'eq | ɗeke | ték | t'eq |
+| ghost | \**wil* | wil | wir | wiu | wili | wil | wilh |
+| see | \**ilk-* | ilk | ir | iuk | iki | ilk | ilk |
+| give | \**dap'-* | dap' | dan | daap | ndaɓa | tàʼ | top' |
+| die | \**k'wen-* | p'ien | pen | kw'en | ɠʷene | kwén | kw'en |
+| eat | \**p'ak-* | p'ak | pang | p'ak | ɓaka | pák | p'ok |
+| writing | \**gitz* | yitz | gir | gitz | ngitzi | kìch | kitz |
+| two | \**p'ar* | p'ar | par | p'ar | ɓara | pár | p'or |
+| three | \**k'ex* | ch'iex | ker | k'ex | ɠese | kés | k'ex |
+| ten | \**kwet* | piet | phen | kwet | kwete | kwet | kwet |
+
+† Not the inherited word. In 7.2 \**ux* "eye" became *ur*, the same as *ur* "water", and was replaced by *irkhar*, the regular descendant of \**ilkal* "witness, one who sees".
+
+**Regular correspondences.** The main sound laws, read across. "V̄" means the vowel before grows long; "+ high" and "+ low" mean the next vowel takes that tone.
+
+| Proto-7 | 7.1 | 7.2 | 7.3 | 7.4 | 7.5 | 7.6 |
+|---|---|---|---|---|---|---|
+| \**p* | p | ph | p | p | p | p |
+| \**p'* | p' | p | p' (after a vowel: V̄ + p) | ɓ | p + high | p' |
+| \**b* | b (after a vowel: v) | b (at the end: n) | b (at the end: p) | mb | p + low | p |
+| \**k* | k (before e, i: ch) | kh | k | k | k | k |
+| \**k'* | k' (before e, i: ch') | k (at the end: ng) | k' (after a vowel: V̄ + k) | ɠ | k + high (at the end: ʼ) | k' |
+| \**q* | kh | kh | q | k | k | q |
+| \**q'* | q' | k | q' (after a vowel: V̄ + q) | ɠ | k + high | q' |
+| \**kw* | p | ph | kw | kw | kw | kw |
+| \**ch* | ch | s | tz | ch | ch | tz |
+| \**tz'*, \**ch'* | tz', ch' | tz, ch | tz' | ʄ | ch + high | s' |
+| \**x* (/ʃ/) | x | s | x | s | s | x |
+| \**j* (/x/) | j | h | h | h | h | h |
+| \**l* (at the end) | l | r | u | l + echo vowel | l | lh |
+| \**a* | a | a | a | a | a | o |
+| \**e* (first syllable, after a consonant) | ie | e | e | e | e | e |
+| \**u* | u | u | ü | u | u | u (o next to q) |
+
+### Branch 7.1
+
+*About 61 million speakers today; centred around 42°N 59°E, in the homeland's woodland and scrub, with broadleaf forest and forest-steppe to the north and east; Proto-7.1 spoken about 3,000 years ago, as the empire fell; rain-fed farmers of barley, wheat, vines and oil trees.*
+
+Branch 7.1 never left the homeland, and it never left the empire either. Its ancestors were the clerks, tax-farmers and litigants of the inner provinces until the last Retachiw governors withdrew. It is the most conservative branch in grammar, and the most Retachiw in vocabulary and manners.
+
+**Sound changes.**
+1. **Labiovelars become labials** (shared with 7.2): \**kw*, \**k'w*, \**gw* > *p*, *p'*, *b*. So \**kwet* "ten" > *piet*, \**gwen* "ox" > *bien*.
+2. **\**ny* merges with *n*** (shared with 7.2).
+3. **Plain \**q* becomes a fricative**, the uvular /χ/, written *kh*. The ejective *q'* stays. Classical Retachiw made the same change in the same centuries, and the two are one areal change, spread by bilingual scribes: \**waq* "market" > *wakh*, as in Classical *wakh*.
+4. **Palatalization.** Before *e* and *i*, \**k* and \**k'* become *ch* and *ch'*, and \**g* becomes *y*: \**kek'* "stone" > *chiek'*, \**gitz* "writing" > *yitz*. The change also split verb endings: the perfective \**-ak'* becomes *-ach'* before the witnessed \**-i* (*sparach'i* "he sowed, I saw it").
+5. **Lenition.** After a vowel, voiced stops become fricatives: *b* > *v*, *d* > *dh*, *g* > *gh*. \**k'ob* "man" > *k'uov*, \**t'eb* "field" > *t'iev*.
+6. **Breaking.** A stressed *e* or *o* after a consonant becomes a rising diphthong, *ie* or *uo*: \**xet* "barley" > *xiet*, \**dok'* "foot" > *duok'*. This is the change that gives 7.1 its look.
+7. **Unstressed *e* and *o* rise** to *i* and *u*: \**q'ilew* "sea" > *q'iliw*, \**sparom* "he sows" > *sparum*, \**k'obek'* "man (ergative)" > *k'uovik'*.
+
+**Grammar.** Branch 7.1 keeps the split ergative, the four evidentials and the ejectives. Its changes are of style and register, mostly from Retachiw:
+- **A fifth evidential.** Classical Retachiw marked tradition with *aru* "old" after the verb. Branch 7.1 took the word and gave it the same job. *Aru* stands where a perfective evidential would stand, and claims the backing of custom: no one saw it, no one wrote it, but everyone has always known it. Courts rank it below the written evidential and above the witnessed one for questions of custom, such as rights of way and the shares of a threshing floor.
+- **The written evidential as style.** The written \**-gitz*, now *-yitz*, became the mark of formal prose: legal and religious texts put it on nearly every verb, true record or not. In speech it stayed exact, and the old law against false use of it held.
+- **Participles for relative clauses.** The agent noun in \**-al* (as in \**ilkal* "witness") became a participle that can head a relative clause, the Retachiw way of building one: *xiet sparal k'uov* "the man who sows barley".
+- Its neighbours borrowed from it. The Lamhankhē of [[langfam-486n-0245e|Family 22]]'s branch 22.2, who live among 7.1 speakers, built their "beyond memory, but written" tense on the 7.1 written suffix.
+
+| Proto-7.1 | Gloss | Translation |
+|---|---|---|
+| \**K'uovik' xiet sparach'i.* | man-ERG barley sow-PFV.WIT | The man sowed the barley (I saw it). |
+| \**Q'awik' t'iev t'iekhich ojma dap'ak'yitz.* | lord-ERG field god-GEN house-DAT give-PFV-WRIT | The lord gave the field to the god's house (so it is written). |
+| \**Q'awik' t'iev t'iekhich ojma dap'ak' aru.* | lord-ERG field god-GEN house-DAT give-PFV TRAD | The lord gave the field to the god's house (so it has always been). |
+
+**New words.** The land stayed the same, so 7.1 coined few words for it. Its new words are learned. It borrowed a second time from Classical Retachiw, so many old loans now have a Classical twin with a different meaning:
+
+| Old loan (from Proto-7) | Meaning now | Classical loan | Meaning |
+|---|---|---|---|
+| *yitz* | a deed, a written record | *jits* | scripture; learning |
+| *yiet-* | write down, register | *jet-* | compose, write as an author |
+| *sim* | village custom | *shim* | the law of a lord or a state |
+| *daw* | district | *dō* | land, a realm |
+| *rietaq'iw* | (the imperial language, in old ballads) | *Retachiw* | the imperial language |
+
+The two layers show the empire's sound changes in order: the old loan *rietaq'iw* still has the uvular that Classical *Retachiw* had already turned into *ch*. One word met itself: \**kiqu* "learned magic" became *chikhu* by 7.1's own palatalization, which is the Classical form too. Other Classical loans include *aru* (tradition), *rits* (knowledge) and *mila* (student).
+
+**Speech and use.**
+- **Two citations.** A careful speaker cites a custom with *aru* and a deed with *-yitz*, and a judge may ask "*aru* or *yitz*?", that is, "by custom or by deed?" The question survives as an idiom for "prove it".
+- **Answering down.** The old habit of scribes answering *ojin* with *ak* became a rule of 7.1 courts: a judge answers every party with the familiar *ak*, and a party who answers the judge with *ak* is fined.
+- **The greeting** \**Oj owom?* "does the house stand?" survives everywhere in 7.1 as *Oj owum?*
+
+**Words.**
+
+| Proto-7 | Proto-7.1 | Meaning |
+|---|---|---|
+| \**chab* | chav | person |
+| \**k'ob* | k'uov | man |
+| \**imal* | imal | woman |
+| \**oj* | oj | house, household |
+| \**q'aw* | q'aw | lord |
+| \**gex* | yiex | stranger |
+| \**brak'* | brak' | hand; pledge |
+| \**dok'* | duok' | foot |
+| \**kek'* | chiek' | stone |
+| \**q'ilew* | q'iliw | sea |
+| \**xoq* | xuokh | forest |
+| \**k'ol* | k'uol | oil tree |
+| \**grem* | griem | vine |
+| \**xet* | xiet | barley |
+| \**drob* | druov | honey |
+| \**t'eb* | t'iev | field |
+| \**t'eq* | t'iekh | god |
+| \**k'el-* | ch'iel | go |
+| \**trem-* | triem | know |
+| \**k'wen-* | p'ien | die |
+| \**k'rop-* | k'ruop | swear |
+| \**qor* | khuor | decree |
+| \**tzuq-* | tzukh | count, assess |
+
+### Branch 7.2
+
+*About 12 million speakers today; centred around 44°N 96°E, in dry evergreen scrub far east of the homeland, with some irrigated valleys; Proto-7.2 spoken about 3,300 years ago; rain-fed farmers, with herds of goats and sheep and some irrigation.*
+
+Branch 7.2 is the family's eastern edge. Its ancestors walked out of the empire's reach early, settled among the farmers and herders of [[langfam-434n-1217e|Family 18]], and lived bilingual with them for centuries. No branch changed more. Its words were cut down to Family 18's syllable shape, its ergative is gone, and its sentences are built as Family 18 builds them.
+
+**Sound changes.**
+1. **Labiovelars become labials** (shared with 7.1).
+2. **\**ny* merges with *n*** (shared with 7.1).
+3. **Initial *s* and *x* before a stop are lost**: \**sp'ur* "wind" > *pur*, \**sk'ab* "terrace" > *kan*.
+4. **Initial clusters are broken** by an echo of the next vowel: \**brun* "year" > *burun*, \**kret* "goat" > *kheren*. Family 18 allows no clusters at the start of a syllable.
+5. **Chain shift, first step.** Plain voiceless stops become aspirated (*ph*, *th*, *kh*), and the plain affricates *tz* and *ch* become the fricatives *s* and /ʃ/.
+6. **Chain shift, second step.** The ejectives lose their glottal closure and become plain *p*, *t*, *k*, *tz*, *ch*, filling the slots that step 1 emptied. The old three-way contrast (plain, ejective, voiced) survives as aspirated, plain, voiced: \**kek'* "stone" > *kheng*, but \**k'ob* "man" > *kon*.
+7. **Mergers.** Uvular *q* (from \**q'*) merges with *k*; \**j* becomes *h*; \**x* becomes *s*.
+8. **Codas.** A syllable may end only in *n*, *ng*, *r* or a vowel, as in Family 18. At the end of a word, *m* becomes *n*; labial and dental stops become *n*; velar and uvular stops become *ng*; fricatives and affricates become *r*; and *l* becomes *r*. So \**dok'* "foot" > *dong*, \**xet* "barley" > *sen*, \**ach'* "earth" > *ar*, \**ul* "water" > *ur*.
+9. **Inside a word**, *l* before a consonant becomes *r*, and other consonants before a consonant are lost.
+10. **Final *w*** merges with the vowel before it: \**q'ilew* "sea" > *kilū*, \**daw* "province" > *dō*.
+
+Long vowels are written with a macron (*ū*), and the aspirates as *ph*, *th*, *kh*.
+
+**Grammar.**
+- **Fully accusative.** The ergative is gone. Bilinguals matched 7.2 to Family 18, which marks the object, not the doer; and once the ergative \**-ek'* had become *-eng*, it sounded like the end of many ordinary nouns (*kheng* "stone", *dong* "foot") and was easily dropped. The accusative *-ru* now marks a definite object in every tense, and the verb always agrees with its subject.
+- **Aspect became tense.** The three aspects became tenses on the Family 18 model: past *-ang* (from the perfective \**-ak'*), present *-on* (from \**-om*) and future *-ing* (from \**-iq*).
+- **Clause chaining.** Like Family 18, a 7.2 sentence is a chain of clauses in which only the last verb, the final verb, carries tense, evidential and person. The verbs before it are **medial verbs**, which carry only a marker that looks ahead. 7.2 built these markers from its own case endings: the ablative \**-xol* "from" became *-sor* "and then, same subject", and the dative \**-ma* "to, for" became *-ma* "and then, someone else". The calque is close: Family 18's own markers are \**-pa* and \**-ta-*.
+- **Evidentials on the final verb.** The witnessed, reported and inferred evidentials survive, but only on the final verb, where they cover the whole chain. The written evidential was lost: few 7.2 speakers ever saw a register. Its source word \**gitz* survives as *gir*, a notch on a tally stick.
+
+| Proto-7.2 | Gloss | Translation |
+|---|---|---|
+| \**Kon teka kersor, seru pharaki.* | man field-LOC go-SS barley-ACC sow-PST.WIT | The man went to the field and sowed the barley (I saw it). |
+| \**Kon tuma, ni irkhakin.* | man come-DS I see-PST.WIT-1SG | The man came, and I saw him. |
+
+**Numbers.** The numerals were kept whole, and they travelled. [[langfam-434n-1217e|Family 18]]'s branches 18.5 and 18.6, herders who border 7.2, took them for counting herds, because their own body count needs both hands free: *sor* 1, *par* 2, *ker* 3, *non* 4, *son* 5, *taro* 6, *kenu* 7, *beren* 8, *kur* 9, *phen* 10, *tzan* 100.
+
+**New words.** From Family 18 came the crops and animals of its farms: *sako* millet (Proto-18 \**sáko*), *kepe* bean (\**kepe*) and *mangu* pig (\**hmangu*, without its voiceless nasal, which 7.2 lacks). Words for dry country and water were built from old roots: *ur-tzor* "water-burn", a dry riverbed; *ten-ur* "field-water", an irrigation channel. Erosion left many homophones: *sun* is "hear" (\**chun-*), "winter" (\**xut'*) and the negative (\**tzum*), and *san* is both "person" and "say". Context and the clause chain keep them apart.
+
+**Speech and use.**
+- **Holding the floor.** 7.2 speakers took the Family 18 rule that a speaker keeps the turn until the final verb. A 7.2 story, like a Family 18 one, is judged by how long a chain its teller can carry.
+- **Witness by chain.** The old three-clause witness formula became one chain: *irsor, sunsor, barang dapaki* "seeing, and hearing, I gave my hand to it".
+- **Household greeting.** The greeting is still about the house: *Or owon?* "Does the house stand?", with the answer *Owon*.
+
+**Words.**
+
+| Proto-7 | Proto-7.2 | Meaning |
+|---|---|---|
+| \**chab* | san | person |
+| \**k'ob* | kon | man |
+| \**imal* | imar | woman |
+| \**p'it* | pin | child |
+| \**oj* | or | house, household |
+| \**ilkal* | irkhar | witness; (later) eye |
+| \**brak'* | barang | hand |
+| \**kroch* | khoror | bone |
+| \**nuk'* | nung | heart |
+| \**xuq'* | sung | horn |
+| \**ul* | ur | water |
+| \**sp'ur* | pur | wind |
+| \**prax* | pharar | salt |
+| \**xet* | sen | barley |
+| \**gwen* | ben | ox |
+| \**t'eb* | ten | field |
+| \**brun* | burun | year |
+| \**t'rok-* | torong | plough |
+| \**bluq-* | bulung | grind |
+| \**dap'-* | dan | give |
+| \**p'ak-* | pang | eat |
+| \**gitz* | gir | (writing) > tally notch |
+
+### Branch 7.3
+
+*About 9 million speakers today, among them many of the family's [[lamhankhe|Lamhankhē]] speakers; centred around 61°N 38°E, in conifer forest with long winters (mean about 5 °C), partly on the coast; Proto-7.3 spoken about 3,300 years ago; farmers of hardy grain, with hunting, trapping and fishing.*
+
+Branch 7.3 went north into the conifer forests where the Lamhankhē of [[langfam-486n-0245e|Family 22]] still lived. It took more from them than any other branch: words, a whole alignment, and a new way of vouching for the past.
+
+**Sound changes.**
+1. **\**ch* and \**ch'* merge with *tz* and *tz'*** (shared with 7.6): \**chab* "person" > *tzap*.
+2. **\**j* becomes *h*** (shared with 7.6): \**oj* "house" > *oh*.
+3. **\**u* is fronted to *ü*** everywhere: \**ux* "eye" > *üx*, \**brun* "year" > *brün*.
+4. **Ejectives after a vowel become plain**, and the vowel before them grows long (written double): \**brak'* "hand" > *braak*, \**nuk'* "heart" > *nüük*. At the start of a word the ejectives stay: \**t'rem* "mountain" > *t'rem*. The long vowels came out just as the Lamhankhē long vowels sound, and 7.3 speakers keep the length in Lamhankhē loans that the other branches shortened.
+5. **Final devoicing**: \**k'ob* "man" > *k'op*, \**dub* "sky" > *düp*.
+6. **\**l* at the end of a syllable becomes *u***, making diphthongs: \**kwil* "snow" > *kwiu*, \**ilkal* "witness" > *iukau*, \**t'il* "ear" > *t'iu*.
+7. **Levelling.** The new *ou* and *üu* become long *oo* and *üü*: \**k'ol* "oil tree" > *k'oo*, \**ul* "water" > *üü*.
+
+**Grammar.**
+- **Fully ergative.** 7.3 extended the ergative from the perfective to every aspect, and the accusative \**-ru* died out. The doer of a transitive verb is always marked; the subject of an intransitive verb and the object are always bare, and the verb always agrees with the bare noun. This is the pattern of the Lamhankhē, whose speech is ergative throughout, and many early 7.3 speakers spoke both.
+- **The long-lived evidential.** The Lamhankhē count time by lifespans, and a Lamhankhē can be an eyewitness to events five centuries old. 7.3 made a fifth evidential of this, from the old loan \**arum* "a reign, an age", now *arüm*. It says: "one of the long-lived saw it, and has told me". It outranks both the written and the reported evidentials, since the witness is alive and can be asked. A human can never use it of their own knowledge.
+- **Long vowels as a mark of the perfective.** The perfective \**-ak'* became *-aak*, so a perfective verb ends in a long vowel and a stop (*daapaak* "gave"), against the short *-om* of the imperfective. Speakers who knew Lamhankhē heard this as the vowel grades of Lamhankhē verbs, and some later 7.3 languages lengthen the root vowel too, as a second mark of the perfective.
+
+| Proto-7.3 | Gloss | Translation |
+|---|---|---|
+| \**K'obeek xet sparom.* | man-ERG barley sow-IPFV | The man sows the barley. |
+| \**Q'aweek t'ep ohma daapaak arüm.* | lord-ERG field house-DAT give-PFV LONG | The lord gave the field to the house (one of the long-lived saw it). |
+
+**New words.** The snow vocabulary grew from \**kwil*, now *kwiu*, as compounds: *kwiu-keek* "snow-stone", ice; *kwiu-üü* "snow-water", meltwater; *kwiu-dook* "snow-foot", a snowshoe; *kwiu-p'ot* "snow-trace", tracks in snow, the hunter's main evidence (the inferential \**-p'ot* is used of nothing so often); *kwiu-k'üp* "snow-head", the hard crust that will bear a man. From the Lake Courts and their forests came words for forest animals and lake life, with their long vowels kept: *duurva* elk (Lake Court \**dhûrva*), *riivel* deer (\**rîvel*), *luuva* dugout boat (\**lûva*), *yalm* fish (\**yalm*) and *hwirl* birch (\**hwirl*). These loans brought *v* into the language. The record word \**qelan* "archive" kept its old meaning, but is used most of the Lamhankhē's own memory: "it is in her *qelan*" means "she remembers it".
+
+**Speech and use.**
+- **Asking the long-lived.** In land disputes, both sides may go to a Lamhankhē neighbour, and a statement with *arüm* ends the case. Lamhankhē are paid for such witness, and a few households live by it.
+- **Speaking slowly.** 7.3 speakers are known among the other branches for long pauses and long vowels; they say that one does not hurry speech in front of someone who will remember it for five hundred years.
+- **Winter speech.** In midwinter, when the dead were believed to walk on the snow crust, the word *wiu* "ghost" was avoided, and people said *kwiu-p'ot* "the tracks" instead.
+
+**Words.**
+
+| Proto-7 | Proto-7.3 | Meaning |
+|---|---|---|
+| \**chab* | tzap | person |
+| \**k'ob* | k'op | man |
+| \**imal* | imau | woman |
+| \**ilkal* | iukau | witness |
+| \**ux* | üx | eye |
+| \**brak'* | braak | hand |
+| \**dok'* | dook | foot |
+| \**nuk'* | nüük | heart |
+| \**xuq'* | xüüq | horn |
+| \**kwil* | kwiu | snow |
+| \**ul* | üü | water |
+| \**kek'* | keek | stone |
+| \**xoq* | xoq | forest |
+| \**tz'it* | tz'it | pine |
+| \**k'ol* | k'oo | (oil tree) > any resinous tree |
+| \**xut'* | xüüt | winter |
+| \**ub* | üp | night |
+| \**wil* | wiu | ghost |
+| \**jal-* | hau | live |
+| \**k'wen-* | kw'en | die |
+| \**dap'-* | daap | give |
+| \**ilk-* | iuk | see |
+| \**arum* | arüm | an age; the long-lived evidential |
+
+### Branch 7.4
+
+*About 6 million speakers today; centred around 22°N 63°E, in tropical savanna and rainforest far south of the homeland (mean about 20 °C); Proto-7.4 spoken about 3,200 years ago; farmers of tropical crops, some of them cattle herders.*
+
+Branch 7.4 went the furthest south, out of the woodland and into the tropics, where it settled beside the tonal speakers of [[langfam-461n-0234e|Family 1]]'s branch 1.1. It has the most changed look of any branch: open syllables, implosives and prenasalized stops.
+
+**Sound changes.**
+1. **Uvulars become velars** (shared with 7.5 and 7.7): \**q*, \**q'*, \**qw* > *k*, *k'*, *kw*.
+2. **\**x* merges with *s*** (shared with 7.5 and 7.7).
+3. **Ejectives become implosives.** An implosive is made with the throat moving down instead of up, so that air is drawn briefly into the mouth: *p'* > *ɓ*, *t'* > *ɗ*, *k'* > *ɠ*, *k'w* > *ɠʷ*; *tz'* and *ch'* both become the palatal implosive *ʄ*. So \**p'it* "child" > *ɓiti*, \**ch'ur* "blood" > *ʄuru*.
+4. **Initial clusters are cut down.** An *s* before a consonant is lost, and so is an *r* or *l* after one: \**brak'* "hand" > *mbaɠa*, \**sp'ur* "wind" > *ɓuru*.
+5. **Inside a word**, a consonant before another consonant is lost: \**ilkal* "witness" > *ikala*.
+6. **Echo vowels.** A word may not end in a consonant, so a final consonant takes a copy of the vowel before it: \**lar* "sun" > *lara*, \**xet* "barley" > *sete*.
+7. **Voiced stops become prenasalized**, beginning with a brief nasal hum: *b*, *d*, *g*, *gw* > *mb*, *nd*, *ng*, *ngw*. \**dok'* "foot" > *ndoɠo*.
+8. **\**j* becomes *h*.**
+
+Two sets of words fell together: \**trem-* "know" and \**tem* "boundary" are both *teme*, and \**buq* "bread" and \**bluq-* "grind" are both *mbuku*.
+
+**Grammar.**
+- **No formal pronoun.** The formal \**ojin* was dropped. Politeness is done with kin terms, used to strangers as well as relatives, and the verb is put in the third person: one asks "will father's brother give…?", not "will you give…?" The precise kinship of the proto made this easy, because each term says exactly what relation is claimed. Terms of the father's side (*ɠoho* father's brother, *wela* father's sister) are used to people of one's own village; terms of the mother's side (*tzimi* mother's brother, *mutzu* mother's sister) to strangers, who are treated as kin by marriage.
+- **A living article.** The Family 1 neighbours sort every noun by how it exists. 7.4 took a simpler version: a noun for a living being may take the article *su*, from the pronoun \**sul* "he, she" (regularly *sulu*, worn down as a little word). Nouns for things, and for the dead, never take it. The neighbouring Family 1 speakers also count the dead among things.
+- **Ergative only for things.** In the perfective, a living doer is now bare, and only a doer that is not alive takes the ergative *-eɠe*: a flood, a fire, a ghost. Since a ghost is not living, any harm blamed on the dead is said with the ergative, and the form is the usual way to accuse a ghost.
+- **Three evidentials.** The written evidential fell out of use; its source word survives as *ngitzi*, a cut mark on a tally stick or a scar given at initiation.
+
+| Proto-7.4 | Gloss | Translation |
+|---|---|---|
+| \**Ɠoho, keru nima ndaɓomo?* | father's.brother goat-ACC I-DAT give-IPFV | Father's brother (sir), will you give me the goat? |
+| \**Ɠombo su ʄumbu ʄosenaɠi.* | man the.LIVING granary burn-CAUS-PFV.WIT | The man burned the granary (I saw it). |
+| \**Wileɠe ʄumbu ʄosenaɓoto.* | ghost-ERG granary burn-CAUS-PFV-INFER | A ghost burned the granary (judging by the traces). |
+
+**New words.** Most tropical words came from the neighbouring Family 1 speakers: *luɓi* yam, *pomba* oil palm and *ndanga* the rainy season. The old *lewe* "oil" now means palm oil. Others were built from old roots: *soko-ulu* "forest-water", the rainforest; *ɗumbu-lara* "coming sun", the dry season; *ngwene-oho* "ox-house", a cattle camp. The proto vine and oil tree did not grow, and *ngeme* (vine) came to mean any climbing plant.
+
+**Speech and use.**
+- **Kin for strangers.** Choosing the right kin term for a stranger is the first act of any meeting; a wrong side (father's for mother's) is a mild insult, a wrong generation a serious one.
+- **Accusing the dead.** A household that suspects a ghost names it in the ergative before witnesses, and then makes an offering to it; the ergative is withdrawn when the harm stops.
+- **The greeting** \**Oj owom?* survives as *Oho owomo?*
+
+**Words.**
+
+| Proto-7 | Proto-7.4 | Meaning |
+|---|---|---|
+| \**chab* | chamba | person |
+| \**k'ob* | ɠombo | man |
+| \**imal* | imala | woman |
+| \**p'it* | ɓiti | child |
+| \**oj* | oho | house |
+| \**brak'* | mbaɠa | hand |
+| \**ch'ur* | ʄuru | blood |
+| \**lar* | lara | sun |
+| \**ap'* | aɓa | rain |
+| \**sp'ur* | ɓuru | wind |
+| \**ul* | ulu | water |
+| \**t'rem* | ɗeme | mountain |
+| \**xoq* | soko | forest |
+| \**gwen* | ngwene | ox |
+| \**kret* | kete | goat |
+| \**t'eb* | ɗembe | field |
+| \**ch'ub* | ʄumbu | granary |
+| \**wil* | wili | ghost |
+| \**q'oj* | ɠoho | father's brother; sir |
+| \**k'wen-* | ɠʷene | die |
+| \**dap'-* | ndaɓa | give |
+| \**tz'or-* | ʄoro | burn |
+| \**gitz* | ngitzi | (writing) > tally mark, scar |
+
+### Branch 7.5
+
+*About 5.4 million speakers today; centred around 27°N 75°E, on warm river plains of scrub, marsh and steppe near the coast; Proto-7.5 spoken about 3,300 years ago; farmers of irrigated and rain-fed fields, with herds on the steppe.*
+
+Branch 7.5 moved southeast to the low river plains, where water had to be shared by canal. It is the family's tonal branch, and it is the only one whose verbs are built on vowel patterns. It left the empire early, but not its scribal habits: canal boards kept rolls, and the written evidential grew new uses.
+
+**Sound changes.**
+1. **Uvulars become velars** (shared with 7.4 and 7.7).
+2. **\**x* merges with *s*** (shared with 7.4 and 7.7).
+3. **Prothesis.** A word that begins with *s* and a consonant gains an *e* in front: \**sp'ur* "wind" > *espúr*, \**spar-* "sow" > *espar*.
+4. **Tonogenesis.** A vowel after an ejective, directly or across *r*, *l*, *w* or *y*, takes a **high** tone (*á*); a vowel after a voiced stop takes a **low** tone (*à*). Other vowels are mid and unmarked: \**t'rem* "mountain" > *trém*, \**grem* "vine" > *krèm*.
+5. **A final ejective becomes a glottal stop** (written *ʼ*), and the vowel before it takes high tone, unless it already has a tone: \**nuk'* "heart" > *núʼ*, but \**dok'* "foot" > *tòʼ*.
+6. **The old contrasts collapse into tone.** All remaining ejectives become plain, and voiced stops lose their voice. Ejective, plain and voiced stops now differ only by the tone of the next vowel: *kés* "three" (\**k'ex*) against *kès* "stranger" (\**gex*). The same thing happened in [[langfam-461n-0234e|Family 1]]'s neighbouring branch 1.1, whose voiced stops also left low tones, and the change is areal.
+7. **\**tz* merges with *ch*; \**j* becomes *h*.**
+
+**Grammar.**
+- **Aspect by vowel.** In Proto-7.5 the vowel of the aspect suffix spread back into the verb root, so that a root's own vowel was replaced by *o* in the imperfective, *a* in the perfective and *i* in the prospective: *esporom* "sows", *esparakí* "sowed (I saw it)", *espirik* "will sow"; and *tòpóm* "gives", *tàpáʼ* "gave", *tìpík* "will give". The tone belongs to the syllable, not to the vowel's quality, so it survives the change. The suffixes were short and are now often dropped, and the root's consonants alone carry its meaning, much as in the root-and-pattern verbs of Earth's Semitic languages. The nouns never did this.
+- **Split ergative, kept.** The ergative still marks the doer of a perfective verb, so in practice an *a*-vowel verb takes an ergative doer and an *o*- or *i*-vowel verb a bare one.
+- **The written evidential spreads.** In the other branches \**-gitz* is used only in the perfective, of finished acts on record. In 7.5 it was extended to the imperfective and the prospective, for acts that a record **requires**: whose turn it is to open the sluice, which field takes water on which day. A verb in the prospective with *-kìch* means "it is your turn by the roll". It is an evidential of duty, not of the past.
+
+| Proto-7.5 | Gloss | Translation |
+|---|---|---|
+| \**Kópèʼ set esparakí.* | man-ERG barley sow.PFV-WIT | The man sowed the barley (I saw it). |
+| \**Ohin téprù ulsinikkìchhin.* | you.FORMAL field-ACC irrigate.PROSP-WRIT-2SG.FORMAL | You (formal) are to water the field (by the roll). |
+
+**New words.** Words for canal country were built from old roots: *ul-tem* "water-edge", a canal; *ul-chol* "water-one", a turn at the water; *ulsen* "make water", to irrigate; *kílew-ul* "sea-water", the brackish water of the lower delta. The marsh and steppe brought herding words, mostly built from *kret* (goat) and *ep* (sheep). The [[hapkap|Hapkap]], who live in the canals and cannot speak the family's languages, are called *ul-kúp* "water-heads", for the water held in the hollow of their heads. Bargains with them were written into the canal rolls, with the written evidential, and were read aloud each year at the water's edge.
+
+**Speech and use.**
+- **The roll is read.** At the start of each irrigation season the canal scribe reads the roll aloud, every line in the prospective with *-kìch*. Arguing with a line so read was arguing with the canal.
+- **Tone and insult.** Because tone keeps many words apart, puns between tones are the basis of 7.5 riddles and insults, and saying a respected name on the wrong tone is a deliberate slight.
+- **Keeping faith with the Hapkap.** A broken Hapkap bargain is said to be "out of the roll", and a farmer who breaks one, even by mistake, loses his turn at the water until he makes amends.
+
+**Words.**
+
+| Proto-7 | Proto-7.5 | Meaning |
+|---|---|---|
+| \**k'ob* | kóp | man |
+| \**p'it* | pít | child |
+| \**k'up* | kúp | head |
+| \**brak'* | pràʼ | hand |
+| \**dok'* | tòʼ | foot |
+| \**nuk'* | núʼ | heart |
+| \**xuq'* | súʼ | horn |
+| \**ap'* | áʼ | rain |
+| \**sp'ur* | espúr | wind |
+| \**q'ub* | kúp | river |
+| \**q'ilew* | kílew | sea |
+| \**bul* | pùl | hill |
+| \**t'rem* | trém | mountain |
+| \**grem* | krèm | vine |
+| \**drob* | tròp | honey |
+| \**t'eb* | tép | field |
+| \**sk'ab* | eskáp | terrace |
+| \**brun* | prùn | year |
+| \**t'eq* | ték | god |
+| \**dap'-* | tàʼ | give |
+| \**k'el-* | kél | go |
+| \**dil-* | tìl | judge |
+| \**gitz* | kìch | writing; the roll evidential |
+
+"Head" and "river" fell together as *kúp*, and 7.5 speakers call a river's source its *kúp*, "head", as a pun.
+
+### Branch 7.6
+
+*About 3.7 million speakers today; centred around 46°N 28°E, on the forested western coasts, mostly broadleaf, with some conifer and humid forest (mean about 10 °C); Proto-7.6 spoken about 3,400 years ago; rain-fed farmers by the sea.*
+
+Branch 7.6 went west, to the coasts nearest the homeland of the [[berkapkhe|Berkapkhē]] ([[langfam-448n-0251e|Family 11]]), and it stayed inside the empire until the end. Its speakers were neighbours, partners and sometimes bondsmen of the Berkapkhē, and both its sound and its grammar moved toward theirs.
+
+**Sound changes.**
+1. **\**ch* and \**ch'* merge with *tz* and *tz'*** (shared with 7.3).
+2. **\**j* becomes *h*** (shared with 7.3).
+3. **The ejective affricate becomes an ejective fricative**: *tz'* (old *tz'* and *ch'*) > *s'*, a hissed *s* made with the throat closed, as in Berkapkhē: \**ch'ur* "blood" > *s'ur*, \**tz'it* "pine" > *s'it*.
+4. **Voiced stops lose their voice** and merge with the plain stops, as the Berkapkhē have none: \**brak'* "hand" > *prok'*, \**dub* "sky" > *tup*.
+5. **Uvular lowering.** Next to *q*, *q'* or *qw*, *i* becomes *e* and *u* becomes *o*: \**xuq'* "horn" > *xoq'*, \**q'ilew* "sea" > *q'elw*. The verb "press (oil, grapes)" \**q'ip-* fell together with \**q'ep* "debt", and both are *q'ep*.
+6. **\**a* becomes *o***, leaving four vowels, *e i o u*: \**lar* "sun" > *lor*, \**p'ar* "two" > *p'or*. No other branch lost a vowel.
+7. **Syncope.** The vowel of a closed final syllable is lost in any word of two syllables or more: \**imal* "woman" > *imlh*, \**ojin* "you (formal)" > *ohn*, \**sparom* "he sows" > *sporm*. This gives 7.6 heavy final clusters, like those of Berkapkhē.
+8. **\**l* becomes the voiceless lateral *lh*** (/ɬ/, as in Welsh *ll*) at the end of a word and after a voiceless consonant: \**ul* "water" > *ulh*, \**bluq-* "grind" > *plhoq*.
+
+**Grammar.**
+- **Tripartite alignment.** The Berkapkhē mark the doer, the intransitive subject and the object each in its own way. 7.6 arrived at the same pattern by keeping both halves of the old split everywhere: the ergative *-k'* (from \**-ek'*, after syncope) marks every transitive doer, and the accusative *-ru* every definite object, in every aspect, while the intransitive subject stays bare.
+- **Binding speech.** A contract is sealed by saying it twice: once with the written evidential, as a record, and once in an **oath form**, which adds *-q'oxt* to the verb. *Q'oxt* is \**q'axat*, the old loan from Berkapkhē \**q'axt'* "oath", which syncope has worn back to nearly its Berkapkhē shape. In the oath form the subject goes to the end of the clause, as in Berkapkhē, so that, as there, no one is bound until the binding verb and its subject have both been said.
+- **Neighbours borrowed back.** Berkapkhē [[langfam-448n-0251e|branch 11.6]], on the same coast, took the 7.6 written evidential and requires its own contracts to be both bound and written.
+
+| Proto-7.6 | Gloss | Translation |
+|---|---|---|
+| \**K'opk' xetru sporm.* | man-ERG barley-ACC sow-IPFV | The man sows the barley. |
+| \**K'op t'upm.* | man come-IPFV | The man comes. |
+| \**Nik' prok'ru top'ok'ktz. Prok'ru top'q'oxt nik'.* | I-ERG hand-ACC give-PFV-WRIT. hand-ACC give-OATH I-ERG | I gave my hand (so it is written). I give my hand, bound. |
+
+**New words.** The coast called for words for the sea and its work, mostly built from old roots: *q'elw-oh* "sea-house", a boat; *xilh-tem* "hair-boundary", a net; *q'elw-kret* "sea-goat", a seal. From the Berkapkhē came the vocabulary of honour and witness: *tlhoq* "remember, hold in the horns" (Berkapkhē \**tł'uq-*), whose witnesses answer a contract with *xoq'-q'o tlhoq-n* "I hold it in the horn", a calque of the Berkapkhē formula though humans have no horns; and *tlhoqt'* "a contract between equals" (\**tłaqt'*). These loans brought the lateral affricate *tlh* into the language. From Classical Retachiw, 7.6 took the legal *shim* "law", beside its own *sim*, now "custom of the coast".
+
+**Speech and use.**
+- **Saying it twice.** Every contract, marriage and sale is spoken twice, written and bound. A bargain said only once is a promise, and a promise binds no one.
+- **Not breaking in.** As among the Berkapkhē, interrupting someone in the middle of an oath form is forbidden, since the speaker is not yet bound and the interruption would leave the oath unmade.
+- **The horn formula.** Witnesses touch their own foreheads where a Berkapkhē's horns would be. Outsiders find this comic, and 7.6 speakers do not.
+
+**Words.**
+
+| Proto-7 | Proto-7.6 | Meaning |
+|---|---|---|
+| \**chab* | tzop | person |
+| \**imal* | imlh | woman |
+| \**ilkal* | ilklh | witness |
+| \**brak'* | prok' | hand; pledge |
+| \**dok'* | tok' | foot |
+| \**ch'ur* | s'ur | blood |
+| \**xuq'* | xoq' | horn |
+| \**lar* | lor | sun |
+| \**Q'emal* | q'emlh | the great moon |
+| \**ul* | ulh | water |
+| \**q'ilew* | q'elw | sea |
+| \**prax* | prox | salt |
+| \**tz'it* | s'it | pine |
+| \**grem* | krem | vine |
+| \**t'ach* | t'otz | dog |
+| \**q'ep* | q'ep | debt |
+| \**q'ip-* | q'ep | press (oil, grapes) |
+| \**bluq-* | plhoq | grind |
+| \**tz'or-* | s'or | burn |
+| \**ojin* | ohn | you (formal) |
+| \**gitz* | kitz | writing, a record |
+| \**q'axat* | q'oxt | oath; the oath form |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 7.7 | about 540,000 | 26°N 38°E | tropical rainforest on hills at about 450 m, very wet (about 1,650 mm of rain a year); rain-fed farming | The South group's most isolated branch. It turned its ejectives into a glottal catch before plain stops, so that each old ejective is now a pause followed by a stop, and it gave up the evidentials of the perfective for a single particle meaning "it is known". |

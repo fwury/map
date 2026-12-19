@@ -1,0 +1,56 @@
+# Branch 7.1: sound changes from Proto-7 to Proto-7.1 (c. 3,000 years ago)
+# Run: python3 planning/conlang/sca.py planning/conlang/sound-changes/F07/7.1.rules planning/conlang/sound-changes/F07/proto.tsv
+V = a e i o u
+VF = e i
+# --- Preprocessing: one symbol per sound (spelling only, not a sound change) ---
+Q => q
+C => c
+R => r
+- -> 0
+tz' -> ʦʼ
+ch' -> ʧʼ
+k'w -> kʷʼ
+tz -> ʦ
+ch -> ʧ
+ny -> ɲ
+kw -> kʷ
+gw -> gʷ
+qw -> qʷ
+x -> ʃ
+j -> x
+' -> ʼ
+# 1. (Inner group, shared with 7.2) Labiovelars become labials.
+kʷʼ -> pʼ
+kʷ -> p
+gʷ -> b
+qʷ -> q
+# 2. (Inner group, shared with 7.2) The palatal nasal merges with n.
+ɲ -> n
+# 3. Plain *q becomes the fricative χ (written kh), as in Classical Retachiw; ejective q' stays.
+q(?!ʼ) => χ
+# 4. Velars before front vowels: k k' become ch ch'; g becomes y.
+kʼ -> ʧʼ / _{VF}
+k -> ʧ / _{VF}
+g -> y / _{VF}
+# 5. Voiced stops after a vowel become fricatives (b > v, d > dh, g > gh).
+b -> v / {V}_
+d -> ð / {V}_
+g -> ɣ / {V}_
+# 6. Stressed (first-syllable) e and o break into the rising diphthongs ie and uo.
+^(#[^aeiou]+)e => \1ie
+^(#[^aeiou]+)o => \1uo
+# 7. Unstressed (non-initial) e and o rise to i and u.
+({V}[^aeiou]+)e => \1i
+({V}[^aeiou]+)o => \1u
+χ -> kh
+ð -> dh
+ɣ -> gh
+# --- Romanization (spelling only) ---
+x -> j
+ʃ -> x
+ʦ -> tz
+ʧ -> ch
+ɲ -> ny
+kʷ -> kw
+gʷ -> gw
+ʼ -> '

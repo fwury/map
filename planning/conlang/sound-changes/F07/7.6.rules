@@ -1,0 +1,56 @@
+# Branch 7.6: sound changes from Proto-7 to Proto-7.6 (c. 3,400 years ago)
+V = a e i o u
+C = p t k q kʷ qʷ b d g gʷ pʼ tʼ kʼ qʼ kʷʼ ʦ ʦʼ sʼ s z ʃ h f m n ɲ l ɬ r w y
+Vd = b d g gʷ
+Vl = p t k kʷ
+Unv = p t k q kʷ qʷ pʼ tʼ kʼ qʼ kʷʼ ʦ ʦʼ sʼ s ʃ h f
+# --- Preprocessing: one symbol per sound (spelling only, not a sound change) ---
+Q => q
+C => c
+R => r
+- -> 0
+tz' -> ʦʼ
+ch' -> ʧʼ
+k'w -> kʷʼ
+tz -> ʦ
+ch -> ʧ
+ny -> ɲ
+kw -> kʷ
+gw -> gʷ
+qw -> qʷ
+x -> ʃ
+j -> x
+' -> ʼ
+# 1. (West group, shared with 7.3) ch and ch' lose their hushing quality and merge with tz and tz'.
+ʧʼ -> ʦʼ
+ʧ -> ʦ
+# 2. (West group, shared with 7.3) x (as in loch) weakens to h.
+x -> h
+# 3. The ejective affricate tz' loses its stop and becomes the ejective fricative s', as in Berkapkhē.
+ʦʼ -> sʼ
+# 4. Voiced stops lose their voice and merge with the plain stops (the Berkapkhē have no voiced stops).
+{Vd} -> {Vl}
+# 5. Next to a uvular (q, q', qw), i is lowered to e and u to o.
+i -> e / _q
+u -> o / _q
+i -> e / q_
+u -> o / q_
+i -> e / qʼ_
+u -> o / qʼ_
+# 6. a is rounded to o and merges with it, leaving four vowels (e i o u).
+a -> o
+# 7. Syncope: in a word of two or more syllables, the vowel of a closed last syllable is lost.
+({V}{C}*?)({C})[aeiou]({C})# => \1\2\3#
+# 8. l becomes the voiceless lateral ɬ (written lh) at the end of a word and after a voiceless consonant.
+l -> ɬ / _#
+l -> ɬ / {Unv}_
+# --- Romanization (spelling only) ---
+x -> j
+ʃ -> x
+ʦ -> tz
+ʧ -> ch
+ɲ -> ny
+kʷ -> kw
+gʷ -> gw
+ʼ -> '
+ɬ -> lh
