@@ -1,0 +1,27 @@
+# Proto-Family 15 -> Proto-15.1 (the eastern branch: forest-steppe and broadleaf woods)
+V = a e i o u ə
+C = p b t d k g kw ć dź f v þ ð s z ś ź h m n ŋ l r w j
+OBS = p b t d k g č dž f v þ ð s z š ž
+# 1. Umlaut: a, o and u were fronted (to e, ö, ü) when the next syllable had i.
+UB = a o u
+UF = e ö ü
+{UB} -> {UF} / _{C}{C}i
+{UB} -> {UF} / _{C}i
+
+# 2. kw became p.
+kw -> p
+
+# 3. The palatal series moved back to the palate-alveolar position:
+#    ś ź ć dź > š ž č dž.
+PAL = dź ć ś ź
+PA = dž č š ž
+{PAL} -> {PA}
+
+# 4. Final devoicing: a voiced obstruent at the end of a word lost its voice, and so
+#    did one before a final voiceless obstruent. (A verb stem's hyphen counts as an end.)
+VCD = dž b d g v ð z ž
+VCL = č p t k f þ s š
+{VCD} -> {VCL} / _#
+{VCD} -> {VCL} / _-#
+{VCD} -> {VCL} / _{VCL}#
+{VCD} -> {VCL} / _{VCL}-#

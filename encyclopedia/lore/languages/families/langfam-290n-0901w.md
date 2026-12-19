@@ -434,7 +434,7 @@ Branch 39.2 borders the human herders of Family 15, and has changed more than an
 | *Alūn-ka-ze hā dōra-zo vōs-ka-ze ‖* | come-PFV-1SG and.then stone-ACC see-PFV-1SG ‖ | I came, and then I saw the stone. |
 | *Hōlvan sēʔl-ne ‖‖* | mountain stand.ENDURING-IPFV ‖‖ | The mountain stands, and will stand. |
 
-**New words.** From the human herders of [[langfam-307n-0948w|Family 15]], who arrived after Proto-39.2 (that family is only about 3,100 years old), so these loans belong to the modern languages. A vowel was added at the end, since Talkhē words cannot end in a stop:
+**New words.** From the human herders of [[langfam-307n-0948w|Family 15]], who arrived after Proto-39.2 (that family is only about 3,100 years old), so these loans came after Proto-39.2, about 2,500–3,000 years ago, from Family 15 frontier speech that still had *kw* (before Proto-15.1 turned it into *p*). A vowel was added at the end, since Talkhē words cannot end in a stop:
 - *kuwelda* (horse), from \**kweld*, with *u* to break the cluster at the start;
 - *tafsa* (wool), from \**tafs*; *veksa* (plough), from \**veks*; *zapta* (bread), from \**zapt*.
 

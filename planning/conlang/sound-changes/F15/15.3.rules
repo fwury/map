@@ -1,0 +1,24 @@
+# Proto-Family 15 -> Proto-15.3 (the western branch: Mediterranean coast and taiga)
+V = a e i o u ə
+VL = ā ē ī ō ū ə
+C = p b t d k g kw ć dź f v þ ð s z ś ź h m n ŋ l r w j
+# 1. Final clusters were simplified: the last consonant was lost at the end of a word,
+#    and the vowel before it was lengthened. Before an ending the cluster stays.
+a({C}){C}(?=[-#]) => ā\1
+e({C}){C}(?=[-#]) => ē\1
+i({C}){C}(?=[-#]) => ī\1
+o({C}){C}(?=[-#]) => ō\1
+u({C}){C}(?=[-#]) => ū\1
+
+# 2. f became h.
+f -> h
+
+# 3. The dental fricatives became stops: þ > t, ð > d.
+þ -> t
+ð -> d
+
+# 4. The palatals split up: ś > x (as in Scottish "loch"), ź > j (y), ć > č, dź > j.
+dź -> j
+ć -> č
+ś -> x
+ź -> j

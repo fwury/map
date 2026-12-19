@@ -1,0 +1,28 @@
+# Proto-Family 15 -> Proto-15.2 (the cold-desert branch of the singing stones)
+V = a e i o u ə
+C = p b t d k g kw ć dź f v þ ð s z ś ź h m n ŋ l r w j
+# 1. Echo vowels: a final pair of consonants was broken up by a copy of the root vowel.
+a({C})({C})(?=[-#]) => a\1a\2
+e({C})({C})(?=[-#]) => e\1e\2
+i({C})({C})(?=[-#]) => i\1i\2
+o({C})({C})(?=[-#]) => o\1o\2
+u({C})({C})(?=[-#]) => u\1u\2
+
+# 2. In a syllable after the stressed one, e and o were raised to i and u.
+#    (Written three times, since each pass reaches only every other syllable.)
+({V}{C}+)e => \1i
+({V}{C}+)o => \1u
+({V}{C}+)e => \1i
+({V}{C}+)o => \1u
+({V}{C}+)e => \1i
+({V}{C}+)o => \1u
+
+# 3. v became w; then the dental fricatives þ and ð became f and v.
+v -> w
+þ -> f
+ð -> v
+
+# 4. The palatal series lost its palatal quality: ś ź ć dź > s z ts dz.
+PAL = dź ć ś ź
+PL = dz ts s z
+{PAL} -> {PL}

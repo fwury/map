@@ -311,7 +311,277 @@ The vocabulary is that of herders and grain farmers on the edge of the steppe, w
 ### In the daughters
 
 - **Branch 15.1** (about 41 million speakers, centred around 38°N 76°W, in forest-steppe and broadleaf woods) carried the family east, away from most Talkhē and Nukhkhē. In its largest sub-branch, 15.1.1 (about 25 million), the size endings lost their link to kind: the descendant of \**-ark* is now a plain diminutive for everything, and that of \**-iś* only an endearment.
-- **Sub-branch 15.1.3** (about 4.5 million, around 35°N 102°W, in scrub and cold desert next to the Senahip's mirage country) turned the coupling frame into a verb ending. *-ćem*, from \**ćelmesk*, now marks anything the speaker "was shown": Senahip messages, but also dreams, visions and mirages. It became an ordinary evidential, a marker of how the speaker knows.
+- **Sub-branch 15.1.3** (about 4.5 million, around 35°N 102°W, in scrub and cold desert next to the Senahip's mirage country) turned the coupling frame into a verb ending. *-čem*, from \**ćelmesk* (Proto-15.1 \**čelmesk*), now marks anything the speaker "was shown": Senahip messages, but also dreams, visions and mirages. It became an ordinary evidential, a marker of how the speaker knows.
 - **Branch 15.2** (about 3.8 million, in cold desert around 24°N 109°W, including singing-stone country) broke up the final clusters by adding vowels, and coined a set of words for the sounds of the singing stones.
 - **Branch 15.3** (about 2.5 million, herders around 37°N 121°W on the Mediterranean coast and in the taiga) now borders Family 24. It took a few nouns from that family together with their inverse forms, so that "olives" and "one olive" are two unrelated-looking words.
 - **Branch 15.6** (about 3,300 speakers, tundra herders around 45°N 65°W) built a large snow vocabulary from \**kwiv* and \**roźt*.
+
+## The branches
+
+Family 15 is young. Its expansion began about 3,100 years ago, and its branches differ about as much as the old Germanic languages did from each other: Gothic, Old Norse and Old English, each about two thousand years from their common ancestor. They are plainly related. Most basic words are shared, roughly two-thirds to four-fifths of a hundred-word list in the most distant pairs, and the sound correspondences are easy to see. Nearly all its speakers are humans, who change their languages at an ordinary pace. The grammar of the proto (endings for size, case, tense and person; verb-final order) survives in every branch, but each branch wore down or rebuilt the ends of its words in its own way, and each met different neighbours.
+
+The family's roots end in two consonants (\**tolp*, \**korþ*, \**gaśt*), and that is where the branches part most clearly. The eastern branch kept the clusters and devoiced them; the desert branch broke them up with an echo of the vowel; the western branch dropped the last consonant and lengthened the vowel instead.
+
+Branch forms quoted below are those of each branch's own proto-language (Proto-15.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
+
+**Subgrouping.** Three groups, by geography and shared changes:
+- **Eastern** (15.1, 15.6) went east and north-east, into the forest-steppe and as far as the tundra. Both turned \**kw* into *p* and devoiced final consonants.
+- **Desert** (15.2, 15.5) went into the cold and hot deserts to the south-west. Both break up final clusters with an echo vowel.
+- **Western** (15.3, 15.4) went west to the coast. Both lost the last consonant of a final cluster, leaving long vowels.
+
+```
+Proto-Family 15 (about 3,100 years ago, around 31°N 95°W)
+├── Eastern (split about 2,800 years ago)
+│   ├── 15.1   (Proto-15.1 about 2,500 years ago)
+│   └── 15.6
+├── Desert (split about 2,700 years ago)
+│   ├── 15.2   (Proto-15.2 about 2,400 years ago)
+│   └── 15.5
+└── Western (split about 2,700 years ago)
+    ├── 15.3   (Proto-15.3 about 2,300 years ago)
+    └── 15.4
+```
+
+### Comparing the branches
+
+A macron marks a long vowel. *š ž č* are the *sh*, *zh* and *ch* sounds; *ts* and *dz* are single sounds; in 15.3 *x* is the *ch* of Scottish "loch" and *j* the *y* of "yes". The last two rows show endings: the genitive, and the past tense with the first person.
+
+| Proto | 15.1 | 15.2 | 15.3 | Meaning |
+|---|---|---|---|---|
+| \**maźd* | mašt | mazad | māj | person, human |
+| \**tolp* | tolp | tolup | tōl | man |
+| \**jelś* | jelš | jelis | jēl | woman |
+| \**pisk* | pisk | pisik | pīs | child |
+| \**ðaŋk* | ðaŋk | vaŋak | dāŋ | father |
+| \**kops* | kops | kopus | kōp | head |
+| \**veð* | veþ | wev | ved | eye |
+| \**dalk* | dalk | dalak | dāl | hand |
+| \**gaśt* | gašt | gasat | gāx | bone |
+| \**vimp* | vimp | wimip | vīm | heart |
+| \**ðelv* | ðelf | veliw | dēl | water |
+| \**kwiv* | pif | kwiw | kwiv | snow |
+| \**roźt* | rošt | rozut | rōj | frost |
+| \**gerþ* | gerþ | gerif | gēr | sun |
+| \**taks* | taks | takas | tāk | stone |
+| \**kweld* | pelt | kwelid | kwēl | horse |
+| \**mibs* | mips | mibis | mīb | sheep |
+| \**ruźk* | rušk | ruzuk | rūj | dog |
+| \**tarv* | tarf | taraw | tār | herd |
+| \**rimp* | rimp | rimip | rīm | barley, grain |
+| \**korþ* | korþ | koruf | kōr | oak |
+| \**ćelm-* | čelm- | tselim- | čēl- | show |
+| \**kels-* | kels- | kelis- | kēl- | see |
+| \**saþ* | saþ | saf | sat | two |
+| \**þoms* | þoms | fomus | tōm | ten |
+| \**tolpin* | tölpin | tolpin | tolpin | of the man (GEN) |
+| \**darulþ* | darulþ | daruluf | darūl | I went (go-PST-1) |
+
+**Main sound correspondences.**
+
+| Proto | 15.1 | 15.2 | 15.3 |
+|---|---|---|---|
+| \**ś*, \**ź*, \**ć*, \**dź* | š, ž, č, dž | s, z, ts, dz | x, j, č, j |
+| \**þ*, \**ð* | þ, ð | f, v | t, d |
+| \**v* | v | w | v |
+| \**f* | f | f | h |
+| \**kw* | p | kw | kw |
+| a voiced consonant at the end of a word | voiceless | kept | kept |
+| two consonants at the end of a word | kept | split by an echo of the root vowel | the second lost, the vowel long |
+| \**e*, \**o* after the stressed syllable | e, o | i, u | e, o |
+| \**a*, \**o*, \**u* before *i* in the next syllable | e, ö, ü | a, o, u | a, o, u |
+
+### Branch 15.1
+
+*About 41 million speakers today · centred around 38°N 76°W · forest-steppe, broadleaf woods, open steppe and some Mediterranean scrub, about 220 m up · Proto-15.1 spoken about 2,500 years ago · rain-fed farmers of barley and millet, with herders on the steppe edge*
+
+Branch 15.1 carried the family east, away from most of the Talkhē and Nukhkhē, into the woods and farmland where the family has most of its speakers today. Its speakers became farmers first and herders second.
+
+**Sound changes** (`15.1.rules`):
+1. **Umlaut.** A root vowel *a*, *o* or *u* was fronted to *e*, *ö* or *ü* when the next syllable had an *i*. Bare roots rarely have one, but the endings \**-iś* (nearer), \**-in* (genitive) and \**-ið* (locative) do, so roots now change their vowel before them: \**tolp* (man), \**tölpin* (of the man); \**ðaŋk* (father), \**ðeŋkiš* (dear father); \**barþ* (a Talkhē), \**berþiš* (a Talkhē, small for one).
+2. \**kw* became *p*: \**kweld* (horse) became \**peld*, \**kwiv* (snow) \**piv*, \**kwerþ* (cousin) \**perþ*. The change can be dated by the Talkhē of [[langfam-290n-0901w|Family 39]], who met the family's first herders on the eastern frontier, around 28–31°N 84–87°W, before it happened. Their branch 39.2 still has *kuwelda* (horse) from \**kweld*, beside *tafsa* (wool), *veksa* (plough) and *zapta* (bread) from \**tafs*, \**veks* and \**zapt*, and branch 39.1 has *rimba* (barley) from \**rimp*. Those four words came through Proto-15.1 unchanged, but \**kweld* did not, so the loans are older than Proto-15.1.
+3. The palatal series moved back: *ś ź ć dź* became *š ž č dž*. \**ćelm-* (show) became \**čelm-*, \**jelś* (woman) \**jelš*.
+4. **Final devoicing.** A voiced consonant at the end of a word lost its voice, and so did one before a final voiceless one: \**maźd* (person) became \**mašt*, \**veð* (eye) \**veþ*, \**kweld* (horse, from change 2 \**peld*) \**pelt*, \**hoźg* (winter) \**hošk*. The plural \**-ev* became \**-ef*.
+
+**Grammar.**
+- **A definite article.** The third-person pronoun \**ið* (from change 4, \**iþ*) came to stand before a noun as "the": \**iþ tolp* (the man). The northern branches of Family 8, the farmers east of the homeland, made an article out of a demonstrative at about the same time, and 15.1 probably followed their example.
+- **A new future.** The verb \**vim-* (come) after a verb stem became a future: \**dar vimþ* (I will go, "go I-come"). The old future in \**-oj* lives on as a wish: \**hajoj* (may it be).
+- **Umlaut in the paradigm.** Because of change 1, many nouns have two root vowels, one in the plain form and one before the endings with *i*. Speakers learn the pairs as part of the word.
+- The size endings, the cases and verb-final order are kept. Their later history is told in *In the daughters*: in sub-branch 15.1.1 the size endings lost their link to kind, and in 15.1.3 the coupling frame became an evidential.
+
+| Proto-15.1 | Gloss | Translation |
+|---|---|---|
+| \**Iþ tolp mibsa kelsul.* | the man sheep-ACC see-PST | The man saw the sheep. |
+| \**Iþ tiškiš iþ peldarka peldul.* | the Nukhkhē-NEARER the horse-FARTHER-ACC ride-PST | The Nukhkhē, big for a Nukhkhē, rode the huge horse. |
+| \**Ðeŋkiš, zaptarka ruvən?* | father-NEARER bread-FARTHER-ACC give-2 | Dear father, would you give me a little bread? |
+
+**New words.**
+- \**veksuŋk* (ploughman), from \**veks* (plough) with the agent ending.
+- \**korþ dumk* (an oak wood), for the broadleaf woods of the east.
+- \**sumal* (millet), the old loan from branch 8.8 of Family 8, became a staple in the warm southern sub-branches 15.1.2 and 15.1.4.
+- By change 2, \**kweld* (horse; ride) and \**pelt-* (take) both became *pelt*. Many daughters replaced "take" with other verbs to avoid the clash.
+
+**Speech and use.**
+- Polite requests still shrink what is asked for, and \**-iš* on names and kin terms is still the mark of warmth.
+- Far from the Talkhē and Nukhkhē, the size endings were used less and less for other peoples and more and more for things: this is the road that led 15.1.1 to a plain diminutive.
+
+**Words.**
+
+| Proto-Family 15 | Proto-15.1 | Meaning |
+|---|---|---|
+| \**maźd* | \**mašt* | person, human |
+| \**jelś* | \**jelš* | woman |
+| \**pisk* | \**pisk* | child |
+| \**ðaŋk* | \**ðaŋk* | father |
+| \**goźt* | \**gošt* | brother |
+| \**kops* | \**kops* | head |
+| \**veð* | \**veþ* | eye |
+| \**dalk* | \**dalk* | hand |
+| \**gaśt* | \**gašt* | bone |
+| \**ðelv* | \**ðelf* | water |
+| \**kwiv* | \**pif* | snow |
+| \**roźt* | \**rošt* | frost |
+| \**hoźg* | \**hošk* | winter |
+| \**pelf* | \**pelf* | steppe, open grassland |
+| \**taks* | \**taks* | stone |
+| \**heŋk* | \**heŋk* | mountain |
+| \**ðarp* | \**ðarp* | desert, dry land |
+| \**kweld* | \**pelt* | horse; ride |
+| \**mibs* | \**mips* | sheep |
+| \**ruźk* | \**rušk* | dog |
+| \**koźb* | \**košp* | tent |
+| \**zapt* | \**zapt* | bread |
+| \**ćelm-* | \**čelm-* | show |
+| \**voŋk-* | \**voŋk-* | say |
+| \**lavś-* | \**lafš-* | sing |
+
+### Branch 15.2
+
+*About 3.8 million speakers today · centred around 24°N 109°W · cold desert with some hot desert, thornscrub and singing-stone country, about 510 m up · Proto-15.2 spoken about 2,400 years ago · oasis gardeners, salt-diggers, caravaneers and a few herders*
+
+Branch 15.2 went into the cold desert, where few of the family's herds could live, and its speakers took to the oases and the caravan roads. It borders the Senahip's country and includes the singing stones, rocks that hum, whine and crack as the desert heats and cools.
+
+**Sound changes** (`15.2.rules`):
+1. **Echo vowels.** A pair of consonants at the end of a word was broken up by a copy of the root vowel: \**tolp* (man) became \**tolop*, \**taks* (stone) \**takas*, \**gaśt* (bone) \**gaśat*.
+2. In a syllable after the stressed one, *e* and *o* were raised to *i* and *u*: \**tolop* became \**tolup*, \**kwerþ* (cousin) \**kwereþ* and then \**kweriþ* (by change 3, \**kwerif*). Endings were raised too: the dative \**-ok* became \**-uk*.
+3. *v* became *w*; then the dental fricatives *þ* and *ð* became *f* and *v*: \**ðelv* (water) became \**veliw*, \**korþ* (oak) \**koruf*.
+4. The palatals lost their palatal quality: *ś ź ć dź* became *s z ts dz*. \**ćelm-* (show) became \**tselim-*.
+
+**Grammar.**
+- **Two stems.** The echo vowel appears only at the end of a word. Before a vowel ending the old cluster comes back: \**tolup* (man), \**tolpa* (man, as object); \**mibis* (sheep), \**mibsa*. Every noun with a final cluster now has a short stem and a long one.
+- **Marked objects only when known.** The accusative \**-a* is now used only for a definite object, one already known to the hearer. An indefinite object is bare. Traders' talk, about goods not yet seen, made the bare object common, and \**-a* became a mark of "the one we spoke of".
+- **The coupling frame** survives as a fixed phrase, \**Tselmisik, woŋkugisik* ("shown, not said"), for messages from the Senahip and for mirages. It did not become an ending here.
+
+| Proto-15.2 | Gloss | Translation |
+|---|---|---|
+| \**Tolup mibis kelsul.* | man sheep see-PST | The man saw some sheep. |
+| \**Tolup mibsa kelsul.* | man sheep-ACC see-PST | The man saw the sheep (the ones we spoke of). |
+
+**New words.**
+- **Sounds of the singing stones**, new words that imitate them: \**hum* (the low hum of the stones at dawn), \**ŋiŋ* (their whine in the wind), \**tsak* (the crack of a stone cooling at dusk), \**wuwu* (the deep drone said to come before a storm). They act as verbs: "the stones *ŋiŋ*".
+- \**takas lawsuŋuk* (a singing stone, "stone singer"), from \**taks* (stone) and \**lavśuŋk* (singer).
+- \**zolut* (spring, from \**zolt*) now means an oasis, and \**vomup* (night, from \**ðomp*) also the time for travel.
+
+**Speech and use.**
+- **Night speech.** Caravans travel by night, and night talk is soft and spare: size endings are dropped, and the singing-stone words are not used after dark, lest the stones answer.
+- **Measured water.** The size endings are used for water above all. A host offers \**velwarak* ("a tiny water", from \**ðelv-ark*) even when the jars are full, and a guest praises "your huge spring".
+- The Senahip frame is spoken before any report of a mirage, so that no one can be blamed for a lake that was not there.
+
+**Words.**
+
+| Proto-Family 15 | Proto-15.2 | Meaning |
+|---|---|---|
+| \**maźd* | \**mazad* | person, human |
+| \**jelś* | \**jelis* | woman |
+| \**pisk* | \**pisik* | child |
+| \**ðaŋk* | \**vaŋak* | father |
+| \**goźt* | \**gozut* | brother |
+| \**kops* | \**kopus* | head |
+| \**veð* | \**wev* | eye |
+| \**dalk* | \**dalak* | hand |
+| \**gaśt* | \**gasat* | bone |
+| \**ðelv* | \**veliw* | water |
+| \**kwiv* | \**kwiw* | snow |
+| \**roźt* | \**rozut* | frost |
+| \**hoźg* | \**hozug* | winter |
+| \**pelf* | \**pelif* | steppe, open grassland |
+| \**taks* | \**takas* | stone |
+| \**heŋk* | \**heŋik* | mountain |
+| \**ðarp* | \**varap* | desert, dry land |
+| \**kweld* | \**kwelid* | horse; ride |
+| \**mibs* | \**mibis* | sheep |
+| \**ruźk* | \**ruzuk* | dog |
+| \**koźb* | \**kozub* | tent |
+| \**zapt* | \**zapat* | bread |
+| \**ćelm-* | \**tselim-* | show |
+| \**voŋk-* | \**woŋuk-* | say |
+| \**lavś-* | \**lawas-* | sing |
+
+### Branch 15.3
+
+*About 2.5 million speakers today · centred around 37°N 121°W, on the west coast, and inland into the taiga around 38°N 104°W · Mediterranean woodland and scrub, with boreal forest inland, about 390 m up · Proto-15.3 spoken about 2,300 years ago · herders, with rain-fed and irrigated farming*
+
+Branch 15.3 went west to a coast of wet winters and dry summers, and borders Family 24, the olive and fig farmers of the north-west coast. Its eastern sub-branch, 15.3.1, lives in cold country with taiga.
+
+**Sound changes** (`15.3.rules`):
+1. **Final clusters simplified.** The last consonant of a final pair was lost, and the vowel before it was lengthened: \**tolp* (man) became \**tōl*, \**gaśt* (bone) \**gāś*, \**korþ* (oak) \**kōr*. Before a vowel ending the pair stays: \**tolpin* (of the man).
+2. *f* became *h*: \**ilfa* (sister) became \**ilha*.
+3. The dental fricatives became stops: *þ* > *t*, *ð* > *d*. \**aþ* (I) became \**at*, \**veð* (eye) \**ved*.
+4. The palatals split up: *ś* became *x* (as in Scottish "loch"), *ź* became *j* (the *y* of "yes"), *ć* became *č*, and *dź* became *j*. \**gāś* (bone) became \**gāx*, \**roźt* (frost) \**rōj*.
+
+**Grammar.**
+- **Two stems.** As in 15.2, but the other way round: the plain form is short and the form before an ending keeps the lost consonant. \**Tōl* (man), \**tolpa* (man, as object), \**tolpin* (of the man). Learners must know the hidden consonant, which only the endings show.
+- **"I" by vowel length.** The first-person ending \**-þ* followed the past tense \**-ul*, so a past verb with "I" ended in a cluster, and change 1 removed it: \**darulþ* (I went) became \**darūl*. "He went" is \**darul*. In the past tense, the length of the last vowel is now the only mark of the first person. In the present, where no cluster formed, the ending survives as *-t*: \**kelsət* (I see).
+- **Nouns with their inverse forms.** From Family 24 the branch took a handful of nouns for things counted in a mass, together with their "one alone" forms, as two separate words (see *New words*). The plural ending \**-ev* is never put on them.
+
+| Proto-15.3 | Gloss | Translation |
+|---|---|---|
+| \**At mibsa kelsūl.* | 1SG sheep-ACC see-PST.1SG | I saw the sheep. |
+| \**At lemir gavūl.* | 1SG one.olive eat-PST.1SG | I ate one olive. |
+| \**Tōl mibsa kelsul.* | man sheep-ACC see-PST | The man saw the sheep. |
+
+**New words.**
+- **From Family 24**, through the dialects of branch 24.1, which had dropped the vowel of an unstressed first syllable: \**mir* (olives) from *jmir*, with \**lemir* (one olive) from *jlemir*; \**nak* (figs) from *tnaq*, with \**lunak* (one fig) from *tlunaq*. 15.3 allows no word to begin with two consonants, so the first one was dropped. With the infix hidden, "olives" and "one olive" became two unrelated-looking words, learned separately.
+- \**dēl pēl* (the sea, "water steppe"), from \**ðelv* (water) and \**pelf* (steppe), since the family had no word for the sea.
+- \**ēz kwiv* (spruce, "snow tree"), in the taiga of 15.3.1.
+
+**Speech and use.**
+- **Two courtesies at one table.** 15.3 hosts shrink what they offer twice over, with the inverse singular of Family 24 and the family's own "farther" ending: \**lemirār* ("one tiny olive"), from \**lemir* and \**-ark*.
+- The size endings are still used for the Talkhē and Nukhkhē with the old frontier care.
+
+**Words.**
+
+| Proto-Family 15 | Proto-15.3 | Meaning |
+|---|---|---|
+| \**maźd* | \**māj* | person, human |
+| \**jelś* | \**jēl* | woman |
+| \**pisk* | \**pīs* | child |
+| \**ðaŋk* | \**dāŋ* | father |
+| \**goźt* | \**gōj* | brother |
+| \**kops* | \**kōp* | head |
+| \**veð* | \**ved* | eye |
+| \**dalk* | \**dāl* | hand |
+| \**gaśt* | \**gāx* | bone |
+| \**ðelv* | \**dēl* | water |
+| \**kwiv* | \**kwiv* | snow |
+| \**roźt* | \**rōj* | frost |
+| \**hoźg* | \**hōj* | winter |
+| \**pelf* | \**pēl* | steppe, open grassland |
+| \**taks* | \**tāk* | stone |
+| \**heŋk* | \**hēŋ* | mountain |
+| \**ðarp* | \**dār* | desert, dry land |
+| \**kweld* | \**kwēl* | horse; ride |
+| \**mibs* | \**mīb* | sheep |
+| \**ruźk* | \**rūj* | dog |
+| \**koźb* | \**kōj* | tent |
+| \**zapt* | \**zāp* | bread |
+| \**ćelm-* | \**čēl-* | show |
+| \**voŋk-* | \**vōŋ-* | say |
+| \**lavś-* | \**lāv-* | sing |
+
+### Smaller branches
+
+| Branch | Speakers | Centre | Land | Most distinctive change |
+|---|---|---|---|---|
+| 15.4 | 960,000 | 24°N 119°W | cold desert, Mediterranean scrub and thornscrub on the coast; herding | Western group, with 15.3. Lost all cases but the accusative and genitive, and makes new postpositions from body nouns: "head" for "on", "belly" for "in". |
+| 15.5 | 880,000 | 18°N 100°W | hot desert; oasis and trading niches, some herding | Desert group, with 15.2. Has a full night register, with its own words for water, fire and the herd, used on the night roads. |
+| 15.6 | 3,300 | 45°N 65°W | tundra; herding | Eastern group, with 15.1. Built a large snow vocabulary from \**kwiv* (snow) and \**roźt* (frost). |
