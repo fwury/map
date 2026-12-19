@@ -26,3 +26,85 @@ Family 180 (southeast Bēsadō highland isolate) is a language isolate of humans
 
 [[langfam-067s-0501w|Family 145 (southeast Bēsadō highland relics)]] (54 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (46 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. Its ancestor, Pre-180, is reached only by comparing its dialects and by internal reconstruction; it reaches back perhaps two thousand years and is less certain than a family's proto-language. The language itself is one of the oldest in the region, spoken on the high ice of the northern ranges, at about 4,000 m. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-180: perhaps 2,000 years ago, around 6°S 50°W; the language is 9,000 years old or more |
+| Homeland | glacier ice and rock about 4,000 m up, well below freezing; hunting birds and mountain goats on the rock, storing meat frozen in the ice |
+| Typology | agglutinative and suffixing; ergative–absolutive; verb–subject–object; pitch accent |
+| Signature | numbers by doubling and halving: one, two, four, eight, sixteen |
+| Neighbours then | the ice-guides of [[langfam-067s-0501w|Family 145]] to the south; the herders of [[langfam-075s-0509w|Family 137]] to the southwest; the mountain peoples of [[langfam-036s-0454w|Family 37]] to the northeast |
+
+### Sounds
+
+About 18 consonants: *p, t, k, q* (a *k* against the uvula), *ʔ*, *s, x* (a rasping *ch* made against the uvula), *h*, *m, n, ŋ*, *l, r*, *w, y* and the affricate *ts*. Five vowels, *a, e, i, o, u*. Each word has one syllable on a **high pitch**, marked with an acute, and its place can tell words apart: \**qára* "meat", \**qará* "frozen".
+
+### Grammar
+
+The language is **ergative**: the doer of a transitive act takes \**-ki*, and the subject of an intransitive verb and the object stand bare. The verb comes first and takes the past \**-ta* or the future \**-ŋo*; then come the subject and the object. Numerals and possessors come before the noun.
+
+**Numbers.** The family's signature. The number words are built by doubling, not by fives or tens:
+
+| | | |
+|---|---|---|
+| 1 \**sí* | 2 \**ŋá* | 4 \**ŋaŋá* ("two-two") |
+| 8 \**qóru* ("a share-set") | 16 \**túme* ("a cache") | 32 \**ŋá túme* ("two caches") |
+
+Other numbers are sums, largest first: 3 is \**ŋá-sí* (two-one), 7 \**ŋaŋá-ŋá-sí* (four-two-one), 12 \**qóru-ŋaŋá* (eight-four). Fractions are halves of halves: \**pélu* "half", \**pélu pélu* "quarter".
+
+The system comes from the frozen meat on which the people lived. A carcass, or a block of fat, was divided by cutting it in half, and each half in half again, so that every share was equal. Caches were filled and emptied the same way, and the words for "eight" and "sixteen" were once the names of a household's set of shares and of a full meat cache.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Pélu-ta tíwa-ki qára.* | halve-PST mother-ERG meat | Mother halved the meat. |
+| \**Tíqa-ta ŋíru-ki ŋaŋá-ŋá-sí kúli.* | bring-PST hunter-ERG four-two-one bird | The hunter brought seven birds. |
+
+### Speech and use
+
+- **The ice's share.** An odd number cannot be halved, and the one left over in any sharing is "the ice's", given back to the glacier for the dead. In speech, an odd number is often said with that ending: seven is "four, two and the ice's one".
+- **Fair talk.** It is rude to give a person an odd count of anything, and a trader who offers "three" is asked, smiling, whether the dead are coming too.
+- **Counting people.** Living people are never counted aloud, in case the ice counts them as well. A household is described by its shares: "a house of eight shares".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**háma* | person | |
+| \**ŋíru* | hunter; man | |
+| \**nirá* | woman | |
+| \**tíwa* | mother | |
+| \**apó* | father | |
+| \**kíto* | child | |
+| \**qára* | meat | |
+| \**qará* | frozen | |
+| \**lúpa* | fat | |
+| \**túme* | meat cache; sixteen | |
+| \**pélu* | half | Also the verb "halve" |
+| \**yíqa* | ice | |
+| \**sumá* | snow | |
+| \**tóku* | rock | |
+| \**kúli* | bird | |
+| \**rása* | mountain goat | |
+| \**xóna* | wind | |
+| \**húli* | sun | |
+| \**mórqa* | the great moon; a month | |
+| \**tétse* | the small moon | |
+| \**náwi* | night | |
+| \**ʔíta* | fire | |
+| \**tíqa* | bring | |
+| \**sóŋ* | go | |
+| \**lemá* | see | |
+| \**qúti* | eat | |
+| \**héru* | die | |
+
+**Loans.** None can be traced in Pre-180; the modern loans are given under *Today*.
+
+### Today
+
+The language is spoken by about 16,700 people around 6°S 50°W, still on the high ice. The two dialects differ in their counting: the northern one keeps the pure doubling system, while the southern one, in daily trade with its neighbours, counts goods in tens with words from [[langfam-036s-0454w|Family 37]] (*téqu* "ten", from \**t'əq'ʷ*) and keeps the doubling numbers for sharing food. Most speakers also speak a language of Family 37 or of [[langfam-067s-0501w|Family 145]], whose borders it shares about equally. The language is threatened, but holds on in the households that still keep ice caches.

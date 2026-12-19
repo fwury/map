@@ -33,3 +33,117 @@ Family 137 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (35 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (21 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (18 % of its borders), [[langfam-067s-0501w|Family 145 (southeast Bēsadō highland relics)]] (12 % of its borders), [[langfam-083s-0522w|Family 174 (southeast Bēsadō highland relics)]] (11 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more, on the alpine meadows below the glaciers of the northern ranges of southeast Bēsadō. Its speakers followed and penned half-wild herds of a mountain sheep, perhaps the earliest herders of the region. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 8°S 51°W |
+| Homeland | cool, very wet alpine meadow about 2,600 m up, below glaciers; following and penning half-wild mountain sheep, hunting |
+| Typology | fusional, with root ablaut; tripartite alignment; verb–subject–object |
+| Signature | the herd register: a pharyngealised voice, its own verb endings and an "us-with-the-herd" person for speaking to animals |
+| Neighbours then | the ice peoples of [[langfam-067s-0501w|Family 145]] and [[langfam-060s-0500w|Family 180]] to the northeast; the glacier foragers of [[langfam-083s-0522w|Family 174]] to the southwest; the ancestors of [[langfam-036s-0454w|Family 37]] further northeast |
+
+### Sounds
+
+**Consonants.** Eighteen. *c* is /ts/, *x* is /ʃ/ (the *sh* of "ship"), and *q* is a *k* made against the uvula.
+
+| | Labial | Alveolar | Postalveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p, b* | \**t, d* | | \**k, g* | \**q* | |
+| Affricate | | \**c* | | | | |
+| Fricative | \**f* | \**s* | \**x* | | | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid, glide | \**w* | \**l, r* | \**y* | | | |
+
+**Vowels.** Ten: *i, e, a, o, u*, each plain or **pharyngealised**, written with a caron (*ǐ, ě, ǎ, ǒ, ǔ*). A pharyngealised vowel is said with the tongue root pulled back into the throat, a deep, rough sound. These vowels are the remains of older pharyngeal consonants, like Family 37's, which coloured their vowels and then disappeared. Stress falls on the first syllable; syllables are CV or CVC.
+
+### Grammar
+
+**Tripartite alignment.** The language marks three roles separately: the subject of an intransitive verb (S) is bare; the doer of a transitive verb (A) takes one ending; its object (O) takes another. Endings fuse case and number:
+
+| | Singular | Plural |
+|---|---|---|
+| Intransitive subject | none | \**-i* |
+| Agent | \**-ǎn* | \**-ǐn* |
+| Object | \**-u* | \**-o* |
+| Genitive | \**-ra* | \**-ri* |
+| Locative | \**-qe* | \**-qi* |
+
+A few old nouns make their plural by changing the root vowel instead: \**qal* "ram", plural \**qol*.
+
+**Verbs** show aspect by **ablaut**, the root's vowel: *e* for an act going on, *a* for one done, *i* for one intended or still to come: \**ter-* "drive", \**tar-* "drove", \**tir-* "will drive". A fused ending gives the person and number of the subject: \**-m* (I), \**-s* (you), none (he, she, it), \**-mo* (we), \**-so* (you all), \**-r* (they).
+
+**Order.** Verb, subject, object; possessors and adjectives follow the noun.
+
+**The herd register.** The family's signature is a register for speaking to animals, with three marks:
+- **the voice**: every vowel of the utterance is pharyngealised, in a deep, rough voice that carries across a meadow and that the sheep obey;
+- **the endings**: imperatives to animals take \**-ǒq* (to one) or \**-ǔq* (to the herd), and there is a person that exists nowhere else, \**-ǎqa*, "let us go, I and you animals", which includes the herd in "we";
+- **the names**: animals are called by their coat, and a predator is never named on the pasture. The mountain cat, \**gǒro*, is there only \**xǎlu*, "the listener".
+
+**Colour is coat.** The basic colour terms are the names of sheep coats: \**pel* (white), \**mor* (black), \**ruka* (red-brown), \**sax* (grey), \**doli* (dun), \**bǎxa* (piebald), \**tǐtǐ* (speckled) and \**finu* (white-faced). Snow is "white", the sky "grey", a fox "red-brown".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ker kodu.* | go.ONGOING child | The child is going. |
+| \**Tar kodu-ǎn dax-o.* | drive.DONE child-A ewe-O.PL | The child drove the ewes. |
+| \**Tir-m qal-u.* | drive.FUTURE-1SG ram-O | I will drive the ram. |
+| \**Kěr-ǎqa! Wěn-ǒq, Pěl!* | go.ONGOING-HERD.WE walk-HERD.IMP.SG White | Let's go, all of us! Walk on, White! |
+
+### Speech and use
+
+- **Who may use the herd voice.** Any herder may speak to the sheep in the herd register, but using it to a person is an insult, "speaking to them as to sheep". Between close friends and siblings it is a joke, and the "herd-we" \**-ǎqa* became the ordinary way for a mother to coax a child.
+- **Pasture silence.** Predators' names are banned on the pasture, and so are words for death and falling. A lost sheep "went to the peak" (\**kar qoru-qe*).
+- **Kinship** is of the Sudanese type, in which nearly every relative has a separate word: father \**dapo*, mother \**ise*, father's brother \**kolo*, mother's brother \**nawu*, father's sister \**sili*, mother's sister \**mexe*. Cousins are named through these: "kolo's child". Herds passed down each line separately, and every share had to be named.
+- **Greeting** is by asking after the herd, \**Ker ǔra?* ("Is the herd going?"), and the answer, \**Ker*, "It goes", is required even when it does not.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**wano* | person | |
+| \**gida* | man | |
+| \**nesu* | woman | |
+| \**kodu* | child | |
+| \**dax* | ewe | |
+| \**qal* | ram | Plural \**qol* |
+| \**ǔra* | herd | |
+| \**howa* | wool | |
+| \**cora* | fold, pen of stones | |
+| \**tǎpi* | salt | Given to the herd |
+| \**gǒro* | mountain cat | Never said on the pasture: \**xǎlu* "the listener" |
+| \**bǒqa* | head | |
+| \**rǐx* | eye | |
+| \**fami* | hand | |
+| \**ǒfu* | blood | |
+| \**ledo* | meadow | |
+| \**qoru* | peak | |
+| \**qǎso* | glacier | |
+| \**tǐra* | ice | |
+| \**belu* | stone | |
+| \**ǐwa* | water | |
+| \**suru* | stream | |
+| \**lofa* | sun | |
+| \**ruwo* | the great moon; a month | |
+| \**cici* | the small moon | |
+| \**qǔma* | night | |
+| \**tafo* | fire | |
+| \**ker-* | go | Ablaut \**kar-*, \**kir-* |
+| \**wen-* | walk | |
+| \**ter-* | drive (a herd) | |
+| \**lem-* | see | |
+| \**ped-* | eat | |
+| \**dem-* | give | |
+| \**mer-* | die | |
+| \**qěw-* | call the herd | Always pharyngealised |
+
+**Loans.** One old word is shared with [[langfam-036s-0454w|Family 37]]: \**qac* (?) "high meadow", from its \**qʷaz*. Later, [[langfam-468s-0306w|Family 20]] gave the main branch its domestic animals and dairy: \**ttek* (sheep) became 137.1 *tek*, a tame sheep as against a native \**dax*, and \**ffaro* (milk) became *faro*.
+
+### In the daughters
+
+- **Branch 137.1** (about 123,000 speakers, around 6°S 52°W, on alpine meadow at about 2,550 m) took sheep, goats and milking from Family 20 and now herds them; it uses the herd register for dogs too. Its pharyngealised vowels have become plain long vowels in ordinary speech and survive as such only in the herd voice.
+- **Branch 137.2** (about 14,000, around 5°S 51°W, on the ice at about 3,300 m) lost its herds long ago, but not the register. It speaks to the glacier in the herd voice as "the white herd", and its prayers use the "herd-we": "let us go, I and you ice".

@@ -28,3 +28,81 @@ Family 181 (southeast Bēsadō highland isolate) is a language isolate of humans
 
 It survives as a relic pocket inside the range of [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]].
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. Its ancestor, Pre-181, is reached only by comparing its dialects and by internal reconstruction; it reaches back perhaps two thousand years and is much less certain than a family's proto-language. The language itself is far older, a survivor in the fog forest above the sea cliffs of the far southeast, now an island of speech surrounded by Family 20. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-181: perhaps 2,000 years ago, around 24°S 46°W; the language is 9,000 years old or more |
+| Homeland | cold, foggy conifer forest on mountains that fall straight to the sea, about 2,000 m up; fowling for seabirds and their eggs on the cliffs, gathering shellfish at their foot |
+| Typology | agglutinative and prefixing; nominative–accusative; verb–object–subject |
+| Signature | metathesis as grammar: swapping a word's last vowel and consonant marks a finished act or a known thing |
+| Neighbours then | the herders of [[langfam-468s-0306w|Family 20]] on every landward side; the hill farmers of [[langfam-251s-0437w|Family 142]] to the east |
+
+### Sounds
+
+About 20 consonants: *p, t, k, b, d, g*, *ŧ* /θ/ (as in "thin"), *đ* /ð/ (as in "this"), *s, h*, *ł* (a hissed *l*), *l, r*, *m, n*, *w* and *y*. Five vowels, *a, e, i, o, u*; two like vowels together make a long one. Roots have two syllables, consonant–vowel–consonant–vowel: \**luka* "woman", \**wila* "cliff". Stress falls on the first syllable.
+
+### Grammar
+
+**Metathesis.** The family's signature. Any root can swap its last vowel and last consonant, so that \**wila* becomes \**wial*, and \**luka* \**luak*:
+- on a **verb**, the plain form is an act going on or not yet done, and the swapped form an act finished: \**raŧu* "climb, be climbing", \**rauŧ* "have climbed";
+- on a **noun**, the plain form is a thing new to the talk, and the swapped form a thing already known, like "the" against "a": \**wila* "a cliff", \**wial* "the cliff".
+
+The swap goes back to a lost suffix, probably *-i*, that marked completion and known things. It drew the stress and the final vowel towards itself, and when it wore away, the vowel was left standing before the last consonant.
+
+**Verbs** take subject prefixes: \**na-* (I), \**ŧi-* (you), none (he, she), \**ło-* (we), \**đe-* (you all), \**ha-* (they). The negative is \**be-*, before them.
+
+**Order.** Verb, object, subject: the verb first, then its object, and the subject at the end. Possessors follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Na-kepo ŧumi.* / \**Na-keop ŧuim.* | 1SG-eat egg / 1SG-eat.DONE egg.KNOWN | I am eating an egg. / I have eaten the egg. |
+| \**Rauŧ wial luak.* | climb.DONE cliff.KNOWN woman.KNOWN | The woman has climbed the cliff. |
+
+### Speech and use
+
+- **Do not finish the absent.** A fowler on the cliffs is spoken of only in plain, unfinished forms until they are home: "she is climbing", never "she has climbed". A finished verb said of a person still out was believed to finish them, by a fall. The fowler's own return is announced with the first finished verb of the day: \**Rauŧ!* "Climbed!"
+- **Modesty at the table.** A host offers food in the plain, "new" forms, as if it were nothing special: "an egg, some fish". The guest praises it in the known forms: "the egg, the fish", as something worth remembering.
+- **Names** are never swapped. A person's name has no "known" form, since every person is known; swapping one was a curse that "finished" its bearer.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**teru* | person | |
+| \**gaŧe* | man | |
+| \**luka* | woman | |
+| \**piđo* | child | |
+| \**wila* | cliff | |
+| \**ŧoga* | sea | |
+| \**hulo* | fog | |
+| \**dena* | conifer | |
+| \**ŧumi* | egg | |
+| \**kawe* | seabird | |
+| \**nepi* | shellfish | |
+| \**ełu* | rope | |
+| \**hari* | hand | |
+| \**ŧebu* | stone | |
+| \**ŧalo* | water | |
+| \**bira* | fire | |
+| \**mołe* | sun | |
+| \**ruŧa* | the great moon; a month | |
+| \**ŧiŧi* | the small moon | Tides follow it |
+| \**gona* | night | |
+| \**raŧu* | climb | Finished \**rauŧ* |
+| \**kepo* | eat | Finished \**keop* |
+| \**lađe* | fall | |
+| \**sewi* | see | |
+| \**hoka* | come | |
+| \**mire* | die | |
+
+**Loans.** None can be traced in Pre-181; the modern loans are given under *Today*.
+
+### Today
+
+The language is spoken by about 16,300 people around 23°S 46°W, on the same cliffs and in the same forest, entirely surrounded by speakers of [[langfam-468s-0306w|Family 20]]. Almost all are bilingual, and the language has taken many herding words from Family 20, such as *wini* "goat" from \**hwyn*. Family 20's verb-second order has entered the younger speakers' speech, so that the subject now often comes first. Metathesis remains fully alive: the young use it even in Family 20 words, swapping *wini* to *wiin* for "the goat". The language is threatened, as fowling declines and families move down to the herders' towns.

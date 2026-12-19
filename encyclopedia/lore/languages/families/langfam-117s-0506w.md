@@ -22,3 +22,72 @@ aliases: [Family 223]
 
 Family 223 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,925 km².
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives, and its island no neighbours. Its ancestor, Pre-223, is reached only by internal reconstruction and by comparing the island's two shore dialects, and reaches back perhaps two thousand years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-223: perhaps 2,000 years ago, on an island around 12°S 51°W; the language is 9,000 years old or more |
+| Homeland | a hot, almost rainless desert island, low and rocky, with rain caught in cisterns; fishing from boats and the shore, turtle-hunting |
+| Typology | isolating; nominative–accusative; verb–subject–object |
+| Signature | sun-side and shade-side: an absolute frame by the side of things the sun strikes |
+| Neighbours then | none |
+
+### Sounds
+
+One of the smallest sound systems known: eight consonants, *p, t, k, q* (a *k* against the uvula), *s, m, n, r*, and three vowels, *a, i, u*, each short or long (written double). Syllables may end in *n, r* or *s*: \**qaran* "boat", \**rasu* "fish". Stress falls on the first syllable.
+
+### Grammar
+
+Words never change. The verb comes first, then the subject, then the object, then places. \**Ka* before the verb marks the past, \**ra* negates.
+
+**Sun-side and shade-side.** The family's signature. At 12°S the noon sun stands to the north for most of the year, so every rock, boat and house has a sunlit side, \**sin*, and a shaded side, \**qum*. Every location is given by them: \**sin tuqa* "on the sun-side of the rock", \**qum qaran* "in the shade of the boat". The rising and setting sides are \**piras* and \**kuras*. The same words serve for north and south: "go shade-ward" is "go south".
+
+Twice a year the sun passes straight overhead and, for a few days, nothing has a shade side. Those are "the days when the sides sleep". The frame fails, no boat goes out, and speech uses only "seaward" and "inland".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ka kuqa kurin rasu.* | PST catch man fish | The man caught a fish. |
+| \**Pin sami rasu qum tuqa.* | put woman fish shade rock | The woman puts the fish on the shade side of the rock. |
+
+### Speech and use
+
+The shade side is the side of honour. A guest is seated \**qum*, and to "give someone the sun side" is to insult them. The greeting is \**Siin qum nu?* ("Is your shade cool?"), answered \**Siin* ("Cool").
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kurin* | man | |
+| \**sami* | woman | |
+| \**tiku* | child | |
+| \**rasu* | fish | |
+| \**ninis* | net | |
+| \**qaran* | boat | |
+| \**masa* | sea | |
+| \**tuqa* | rock | |
+| \**quru* | fresh water; cistern | |
+| \**nunu* | turtle | |
+| \**sin* | sun; sun-side, north | |
+| \**qum* | shade; shade-side, south | |
+| \**piras* | east | "Rising side" |
+| \**kuras* | west | "Sinking side" |
+| \**tuun* | night | |
+| \**marun* | the great moon; a month | |
+| \**raqa* | the small moon | Its tides set the fishing |
+| \**kuqa* | catch | |
+| \**pin* | put | |
+| \**mun* | go | |
+| \**sar* | see | |
+| \**masi* | die | |
+| \**siin* | cool | |
+
+**Loans.** None; the island had no neighbours.
+
+### Today
+
+The language is spoken by about 1,600 people, all on the island, in two shore dialects that differ mainly in vowel length. Traders from the mainland now come, and a few words have arrived with them, such as *tusa* "barley" from \**ttussa* in a language of [[langfam-468s-0306w|Family 20]]. It is still the only language used at home and at sea, but is endangered by its size alone.

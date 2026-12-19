@@ -26,3 +26,80 @@ Family 178 (southeast Bēsadō highland isolate) is a language isolate of humans
 
 [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (55 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (45 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. Its ancestor, Pre-178, is reached only by comparing its two dialects and by internal reconstruction, and reaches back perhaps two thousand years; it is far shallower and less certain than a family's proto-language. The language itself is far older. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-178: perhaps 2,000 years ago, around 17°S 38°W; the language is 9,000 years old or more |
+| Homeland | ice fields and the sheltered rock valleys between them, about 4,000 m up and well below freezing; hunting birds and trapping in the valleys, guiding traders over the passes |
+| Typology | fusional; nominative–accusative; subject–object–verb |
+| Signature | ingressive speech as grammar: words spoken on the in-breath are "kept": oaths, assent, the names of the dead |
+| Neighbours then | the herders of [[langfam-468s-0306w|Family 20]] below; the mountain peoples of [[langfam-036s-0454w|Family 37]] to the north; the trappers of [[langfam-180s-0356w|Family 104]] to the east |
+
+### Sounds
+
+About 24 consonants, rich in hissing and lateral sounds, which can be made with the mouth nearly closed behind a hood: *s, z, sz* /ʃ/, *ż* /ʒ/, *c* /ts/, *cz* /tʃ/, *rz* (a trilled *r* with a buzz), *ł* (a hissed *l*), *l*, and *ch* /x/, beside *p, t, k, b, d, g, m, n, r, w, j* (/j/) and *h*. There are six vowels, *a, e, i, o, u* and *y* /ɨ/. Stress falls on the first syllable.
+
+**Ingressive speech.** Any word can be said on the out-breath, as usual, or on the **in-breath**, by speaking while drawing air in. Ingressive words are written here with ↓ before them.
+
+### Grammar
+
+**Nouns** take fused endings for case and number: nominative (none; plural \**-ei*), accusative \**-ał* (\**-ił*), genitive \**-cze* (\**-czi*), locative \**-ru* (\**-ri*). **Verbs** take fused endings for person and tense: present \**-sz* (I), \**-c* (you), none (he, she); past \**-szo*, \**-co*, \**-o*. Order is subject, object, verb, with possessors before the noun.
+
+**The kept mood.** The family's signature. Breath, \**chuła*, was believed to be a person's life, and the frozen wind of the high ice to steal it. A word breathed out goes into the wind; a word breathed in stays inside the speaker. So whatever must be kept is said inward:
+- **oaths and promises**: a verb said on the in-breath is binding. \**weł-sz* is "I go"; \**↓weł-sz* is "I will go, I promise";
+- **assent**: "yes" and the listener's "mm" are always inward, \**↓hy*;
+- **the names of the dead**, which must not be given to the wind;
+- **the mountain's name**, which is never said outward at all.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Szura chołe-ał ruł-o.* | hunter bird-ACC kill-PST.3SG | The hunter killed a bird. |
+| \**Sze rużno-ru ↓weł-sz.* | 1SG pass-LOC ↓go-PRS.1SG | I will go to the pass: I swear it. |
+
+### Speech and use
+
+- **Listening is breathing in.** A listener answers every phrase with an inward \**↓hy*. Silence means disagreement, and an outward "yes" means "yes, but I will not hold to it".
+- **Promises** are kept or broken by breath: a person who made a promise outward is not bound, and a trader who wants a guide's word waits until the guide says it inward.
+- **Speaking of the dead** is done inward, quietly, with the name drawn in and the rest said out. A dead person's name breathed out is believed to call the wind to the house.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**luci* | person | |
+| \**szura* | hunter; man | |
+| \**mirze* | woman | |
+| \**ceło* | child | |
+| \**chuła* | breath; life | |
+| \**wiszy* | ghost | |
+| \**łodra* | ice field | |
+| \**sziwo* | snow | |
+| \**rużno* | pass | |
+| \**kuczo* | valley | |
+| \**zymra* | wind | The breath-stealer |
+| \**gyrzo* | sun | |
+| \**mesza* | the great moon; a month | |
+| \**ciry* | the small moon | |
+| \**hoczu* | night | |
+| \**chołe* | bird | |
+| \**kuła* | mountain goat | |
+| \**żybo* | snare | |
+| \**ruho* | fire | |
+| \**weł-* | go | |
+| \**ruł-* | kill | |
+| \**ryn-* | see | |
+| \**łum-* | die | |
+| \**↓hy* | yes; mm | Always inward |
+| \**↓ce* | no | Always inward |
+
+**Loans.** None can be traced in Pre-178; the modern loans are given under *Today*.
+
+### Today
+
+The language is spoken by about 17,100 people around 18°S 37°W, still on the high ice and in its valleys. Its two dialects differ in how much is said inward: the eastern one makes every first-person verb inward in formal speech, so that a speech of one's own is "kept" throughout. Speakers are bilingual in a language of [[langfam-468s-0306w|Family 20]] or of [[langfam-036s-0454w|Family 37]], which share its borders about equally, and have taken words from both: *łoto* "cairn" from Family 20's \**hlotto*, *kał* "path" from Family 37's \**qaɬ*. Their inward "yes" carries over into those languages too. The language is threatened as families move down from the ice.

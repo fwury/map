@@ -33,3 +33,149 @@ Family 104 (southeast Bēsadō lowland relics) is one of the old families of hum
 
 [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (71 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (21 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (7 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more, by trappers in the cold, wet conifer forests of the high southeastern mountains. Its two branches are close neighbours, so the grammar can be rebuilt with fair confidence; forms found in only one branch are marked (?). It is known for one of the largest sets of consonants ever reconstructed, set against only two vowels, and for a verb that names whose luck an act depends on. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 18°S 36°W |
+| Homeland | cold, very wet conifer forest about 2,750 m up, with snow much of the year; trapping fur animals, hunting deer, gathering conifer seeds and resin |
+| Typology | polysynthetic and prefixing; ergative–absolutive; subject–object–verb; the verb carries up to four persons |
+| Signature | the luck argument: verbs of chance must say whose luck the act rides on |
+| Neighbours then | the ancestors of [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] in the mountains to the north; the high-ice people of [[langfam-169s-0393w|Family 178 (southeast Bēsadō highland isolate)]] to the west; perhaps the forerunners of [[langfam-164s-0311w|Family 119 (southeast Bēsadō highland relics)]] to the northeast |
+
+### Sounds
+
+**Consonants.** Sixty-six. Most places in the mouth have a voiced, a plain and an ejective stop or affricate, and many can also be made with rounded lips (written *w*) or with the tongue raised (written *y*). An ejective, made with the throat shut and popped open, is written with a line under the letter (*ṯ, ḵ, q̱*).
+
+| | Labial | Dental | Hissing | Soft hissing | Hushing | Lateral | Velar | Uvular | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Voiced | \**b* | \**d, dw* | \**dz* | \**dź* | \**dž, džw* | | \**g, gy, gw* | | | |
+| Plain | \**p* | \**t, tw* | \**c* | \**ć* | \**č, čw* | | \**k, ky, kw* | \**q, qy, qw* | | \**ʾ, ʾw* |
+| Ejective | \**p̱* | \**ṯ, ṯw* | \**c̱* | \**ć̱* | \**č̱, č̱w* | \**ḻ* | \**ḵ, ḵy, ḵw* | \**q̱, q̱y, q̱w* | | |
+| Voiceless fricative | \**f* | | \**s* | \**ś* | \**š, šw* | \**ł* | \**x, xw* | \**ẋ, ẋw* | \**ḩ* | \**h* |
+| Voiced fricative | | | \**z* | \**ź* | \**ž, žw* | | \**ğ, ğw* | \**ġ, ġw* | \**ʿ* | |
+| Nasal, liquid, glide | \**m, w* | \**n, r* | | | | \**l* | \**y* | | | |
+
+*c* is /ts/; *ć, ś* are soft, between *ts, s* and *ch, sh*; *č, š, ž* are /tʃ, ʃ, ʒ/. *ł* is a hissed *l*. *x* is the *ch* of "loch", *ẋ* the same against the uvula, *ğ, ġ* their voiced partners. *ḩ* is a whispered *h* squeezed in the throat, *ʿ* its voiced partner, *ʾ* the glottal stop.
+
+**Vowels.** Only two: *e*, a short "uh" (/ə/), and *a*. They differ only in height; their other colours come from the consonants beside them, so \**ḵwe* (go) was said [kʼu] and \**ḵyeś* (bone) [kʼiɕ]. The work vowels do elsewhere is done here by the consonants.
+
+**Syllables and stress.** Words begin with up to three consonants. Roots are short, often one consonant and a vowel: \**ḵa* "head", \**ḻe* "eye". Stress falls on the root, never on a prefix.
+
+### Nouns
+
+Nouns have no gender and four cases: the bare **absolutive** (the subject of an intransitive verb, the object of a transitive one); the **oblique** \**-ra* (the doer of a transitive act, the possessor, the receiver); the **instrumental** \**-ʾa*; and the **locative** \**-ḵe*. The plural \**-xwa* is optional. Possessors are prefixed: \**se-ḵa* "my head".
+
+### Verbs
+
+The verb carries everyone involved in the act. Up to four persons stand before the root, each in a fixed slot:
+
+| Slot | Marks | Form |
+|---|---|---|
+| 1 | Absolutive: the one who goes, or the thing acted on | person prefix; none for "him, her, it" |
+| 2 | Receiver: to or for whom | person prefix + \**ne-* |
+| 3 | Luck-holder: on whose luck | person prefix + \**ẋwa-* |
+| 4 | Ergative: the doer of a transitive act | person prefix |
+| Root | | |
+| Suffixes | tense, negation | \**-ġa* (past), \**-ṯa* (future), \**-ḵe* (habitual), \**-ʿa* (not) |
+
+The person prefixes are the same in every slot: \**se-* (I), \**we-* (you), \**ye-* (he, she, it; none in slot 1), \**ḩe-* (we), \**ʾwe-* (you all), \**ʾa-* (they).
+
+**The luck argument.** The family's signature is slot 3. Every person was believed to carry a store of luck, which a chancy act draws on and a failure spends. About seventy verbs of chance (hunt, snare, fell a tree, cross ice, find, lose, give birth, heal) must fill the slot; other verbs cannot. It may hold:
+- **one's own luck**, the doer named twice: \**se-ẋwa-se-ʿaṯ-ġa* "I hunted on my luck";
+- **a lent luck**, another person's: \**we-ẋwa-se-ʿaṯ-ġa* "I hunted on your luck";
+- **the forest's luck**, \**qwa-ẋwa-*, for acts no person's luck could cover, such as crossing a glacier;
+- **a ghost's luck**, \**śa-ẋwa-*, from \**śaġe* "ghost", which only the dead person's kin may use, in the year after the death.
+
+Family 37 next door shares the belief that luck belongs to a person, but possesses luck in the hunt as a trait inherited from the dead. Here luck is a participant in every chancy act, and can be lent like a tool.
+
+### Pronouns
+
+Free pronouns, used only for emphasis, are the prefixes with *a*: \**sa*, \**wa*, \**ya*, \**ḩa*, \**ʾwa*, \**ʾaya*.
+
+### Word order
+
+Subject, object, verb, though nouns are often left out, since the verb holds every person. Adjectives follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Sa žwaḵa se-ẋwa-se-ʿaṯ-ġa.* | 1SG deer 1SG-LUCK-1SG.ERG-hunt-PST | I killed a deer, on my own luck. |
+| \**Baḵe-ra žwaḵa we-ẋwa-ye-ʿaṯ-ġa.* | father-OBL deer 2SG-LUCK-3SG.ERG-hunt-PST | Father killed a deer on your luck. |
+| \**ʿAʾe-ra ćaġe ćaʾe-ra ye-ne-se-ẋwa-ye-ġap̱-ġa.* | grandparent-OBL marten child-OBL 3SG-DAT-1SG-LUCK-3SG.ERG-snare-PST | Grandmother snared a marten for the child, on my luck. |
+| \**Ḩep̱a-ḵe ḩe-qwa-ẋwa-łaq-ṯa.* | stream-LOC 1PL-FOREST-LUCK-cross-FUT | We will cross the stream on the forest's luck. |
+
+### Speech and use
+
+- **Lending luck.** A young hunter asks an elder for luck with a fixed request, \**Ẋwaś se-ne-we-ṯaz* ("give me luck"). The elder answers by naming the game, not by saying yes, and from then on the hunter puts the elder in the luck slot.
+- **Feeding a lent luck.** A failed hunt on borrowed luck spends the lender's store, and the borrower owes the first fur of the next catch to "feed" it back.
+- **Never praise luck.** Praise is believed to spend luck, so it is praised backwards: "your luck sleeps heavily" means it is great and resting.
+- **Greeting.** People meeting in the forest say \**Ẋwaś ʾe?* ("Is there luck?"), and the answer is always modest: \**ʾE, ze* ("There is, one").
+- **Children** are believed to have no luck before their first snare, and their chancy acts are spoken on the mother's luck.
+
+**Kin and colour.** Kin terms are of the Iroquois type: parallel cousins are "siblings", cross cousins (\**ḵwaśa*) the preferred spouses. Four colour terms: dark, white, red and "resin" (yellow, green, brown).
+
+### Vocabulary
+
+The vocabulary is that of cold-forest trappers. There are no inherited words for the sea, grain or herd animals.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ḵyaʿe* | person; twenty | Twenty is "a whole person", fingers and toes |
+| \**ćaʾe* | child | |
+| \**baḵe* | father; father's brother | |
+| \**ḩaya* | mother; mother's sister | |
+| \**qwaze* | mother's brother | |
+| \**ṯeḩa* | father's sister | |
+| \**dźaġe* | sibling; parallel cousin | |
+| \**ḵwaśa* | cross cousin | The preferred spouse |
+| \**ʿaʾe* | grandparent | |
+| \**ẋwaś* | luck | Source of the luck prefix \**ẋwa-* |
+| \**śaġe* | ghost | |
+| \**ḵa* | head | |
+| \**ḻe* | eye | |
+| \**ġwaze* | ear | From \**ġwa* "hear" |
+| \**p̱a* | hand and arm | |
+| \**łaḵe* | leg and foot | |
+| \**źaṯe* | blood; red | |
+| \**qwaḵe* | forest | Source of \**qwa-* "the forest's (luck)" |
+| \**ṯeṯe* | conifer seed | |
+| \**p̱aʿe* | resin; yellow, green | |
+| \**šwa* | snow | \**šwaś*, white |
+| \**ḵwaḵ* | ice | |
+| \**ḩe* | water | |
+| \**ḩep̱a* | stream | "Water's arm" |
+| \**č̱are* | stone | |
+| \**maʾe* | fire | |
+| \**dwaḵe* | sun | |
+| \**ğwe* | night; dark | |
+| \**ćeće* | the small moon | "The twitcher", from its quick 12-day cycle; the great moon is \**ʾwała* |
+| \**ćaġe* | marten | The main fur animal |
+| \**žwaḵa* | deer | |
+| \**ġap̱e* | snare | \**ġap̱*, to snare |
+| \**ḵwe* | go | |
+| \**ġwa* | hear | |
+| \**śaṯe* | know | |
+| \**ḩeʾe* | drink | From \**ḩe* "water" |
+| \**ṯaz* | give | |
+| \**qwa* | take | |
+| \**ʿaṯ* | hunt, kill game | Luck verb |
+| \**ḵyaṯ* | fell a tree | Luck verb |
+| \**łaq* | cross (ice, a torrent) | Luck verb |
+| \**čwe* | find | Luck verb |
+| \**ḩaḵe* | die | |
+| \**ze* | one | |
+| \**ṯwa* | two | |
+| \**p̱aze* | five | "Arm-one" |
+| \**p̱aṯwa* | ten | "Arms-two" |
+
+**Loans.** One old loan comes from [[langfam-036s-0454w|Family 37]]: \**ẋweḻ* (?) "mountain cat", from its \**χʷəƛ'*. Later loans entered the branches: from [[langfam-468s-0306w|Family 20]], \**ttek* (sheep) as 104.1 *ṯek* and \**koppe* (cheese) as 104.2 *kwap̱e*; from [[langfam-461n-0234e|Family 1]], \**kʰaš* (grain) as 104.1 *kaś*.
+
+### In the daughters
+
+- **Branch 104.1** (about 281,000 speakers, around 19°S 35°W, in conifer forest at about 2,700 m) merged the pharyngeals with *h* and *ʾ* and the soft uvulars with the plain ones, leaving about 54 consonants, and grew a third vowel, *i*. The luck slot is now required only with hunting and trapping verbs.
+- **Branch 104.2** (about 130,000, a little to the northwest, around 19°S 35°W, in the colder and wetter forest at about 2,800 m) kept all 66 consonants and only two vowels. It lets the luck slot hold two persons at once, for luck pooled by a hunting pair, and its speakers say that 104.1 "has let its luck go thin".

@@ -33,3 +33,84 @@ Family 174 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (40 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (30 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (15 % of its borders), [[langfam-075s-0509w|Family 137 (southeast Bēsadō highland relics)]] (15 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by foragers of the glaciers in the northern ranges of southeast Bēsadō: people who crossed the ice roped together, hunted birds and rock-rabbits on the rock islands, and dug roots on the moraines in the short summer. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 8°S 52°W |
+| Homeland | glacier ice and moraine about 3,200 m up, cold and very wet; foraging: birds, eggs, rock-rabbits, moraine roots |
+| Typology | agglutinative; split ergative (nouns ergative, pronouns nominative); subject–object–verb |
+| Signature | rope persons: pronouns for people roped together on the ice, beside the inclusive and exclusive "we" |
+| Neighbours then | the herders of [[langfam-075s-0509w|Family 137]] to the northeast; the ancestors of [[langfam-059s-0544w|Family 205]] on the ice to the northwest; the ancestors of [[langfam-036s-0454w|Family 37]] further off |
+
+### Sounds
+
+About 22 consonants, many written with two letters: *ch* /tʃ/, *sh* /ʃ/, *zh* /ʒ/, *th* /θ/ (as in "thin"), *kh* /x/ (as in "loch") and *gh*, its voiced partner. The others are *p, t, k, b, d, g, s, z, m, n, ng, l, r, w, y*. There are four vowels, *a, i, o, u*. Syllables are CV or CVC, and stress falls on the first.
+
+### Grammar
+
+**Split ergativity.** Nouns are ergative: the doer of a transitive act takes \**-gha*, and the subject of an intransitive verb and the object stand bare. Pronouns are nominative: they have a subject form, and an object form in \**-m*, whatever the verb.
+
+**Rope persons.** The family's signature. Besides "I", "you", "he, she", an **inclusive** "we" (you and I) and an **exclusive** "we" (they and I, not you), there is a set of persons for people tied on the same rope:
+
+| | Ordinary | On my rope |
+|---|---|---|
+| we | \**nathi* (incl.), \**nau* (excl.) | \**khoz* (the two of us), \**khozu* (all of us on this rope) |
+| you | \**thi* | \**thikho* |
+| he, she | \**u* | \**ukho* |
+
+The rope forms come from \**kho* "rope". They mean that the speaker's life hangs on the other person's, and the other's on the speaker's.
+
+**Verbs** come last and take the past \**-ch* or future \**-ri*. Place is shown by case: locative \**-li*, ablative \**-sa*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Shuzi-gha ghoru zhaka-ch.* | man-ERG bird kill-PST | The man killed a bird. |
+| \**Khozu zhuma-li thaki-ri; ukho-m zhur.* | ROPE.PL ice-LOC cross-FUT; ROPE.3SG-OBJ watch | We on this rope will cross the ice; watch him on our rope. |
+
+### Speech and use
+
+- **On the rope** only rope persons are used, and the ordinary "you" would sound like cutting the rope. The one at the front speaks first; the one at the back answers every call with \**Kho!* ("rope!"), to show it is still taut.
+- **Rope-kin.** People who once held each other in a fall stay \**thikho* to each other for life, off the ice too, and owe each other food and shelter. Calling someone \**thikho* who has never shared a rope with you is a claim on them, and rude.
+- **The dead** who fell while roped remain \**ukho* in the speech of their partners. Their names are not said; "him on my rope" is enough.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ruzi* | person | |
+| \**shuzi* | man | |
+| \**miza* | woman | |
+| \**biru* | child | |
+| \**kho* | rope | Source of the rope persons |
+| \**zhuma* | ice | |
+| \**ghali* | snow | |
+| \**tako* | crevasse | |
+| \**dirom* | moraine | |
+| \**gul* | rock island in the ice | |
+| \**ghoru* | bird | |
+| \**pithu* | egg | |
+| \**zhaba* | rock-rabbit | |
+| \**nuch* | root | |
+| \**yoru* | fire | |
+| \**sumi* | sun | |
+| \**lothu* | the great moon; a month | |
+| \**kiki* | the small moon | |
+| \**khaba* | hand | |
+| \**ashu* | foot | |
+| \**thaki-* | cross | |
+| \**zhaka-* | kill | |
+| \**zhur-* | watch, keep an eye on | |
+| \**mor-* | go | |
+| \**ghad-* | fall | |
+| \**lum-* | die | |
+
+### In the daughters
+
+- **Branch 174.1** (about 11,000 speakers, around 6°S 53°W, on the ice at about 3,100 m) extended the rope persons to marriage: a spouse is \**thikho* from the wedding, and "untying" (\**kho-sa*, "from the rope") is the word for divorce. From [[langfam-084n-0920w|Family 8]], whose farmers live below, it took \**ɓə¹lo²* (grain) as *bolo*.
+- **Branch 174.2** (about 8,800, around 6°S 53°W, higher, at about 3,350 m) keeps the rope persons for the ice only, but added a rope dual for you, \**thikhoz*, "you two on one rope", used by a leader calling to the pair behind.

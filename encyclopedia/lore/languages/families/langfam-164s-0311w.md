@@ -33,3 +33,111 @@ Family 119 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (52 % of its borders), [[langfam-181s-0274w|Family 107 (southeast Bēsadō highland relics)]] (26 % of its borders), [[langfam-166s-0278w|Family 150 (southeast Bēsadō highland isolate)]] (13 % of its borders), [[langfam-154s-0279w|Family 76 (southeast Bēsadō highland relics)]] (9 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more, on some of the wettest ground in the world: the boggy páramo and dripping cloud forest of the southeast Bēsadō highlands. Its two branches are close, so its grammar is well known. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 16°S 31°W |
+| Homeland | cold, extremely wet páramo of bogs and cushion plants about 2,900 m up, above dripping temperate rainforest; hunting deer, gathering bog tubers, cutting peat |
+| Typology | agglutinative and suffixing; ergative–absolutive; free word order, verb-final by default; four noun classes by humanness and sex; case stacking |
+| Signature | kin-chain reference: people are named by possessive chains ("my mother's brother's daughter"), and each link carries the cases of all the links above it |
+| Neighbours then | the ancestors of the other highland relics to the east, [[langfam-181s-0274w|Family 107]], [[langfam-166s-0278w|Family 150]] and [[langfam-154s-0279w|Family 76]]; perhaps the trappers of [[langfam-180s-0356w|Family 104]] to the southwest |
+
+### Sounds
+
+**Consonants.** Twenty-five, including a set of **voiceless nasals**, *hm, hn, hŋ*, breathed through the nose without voice, and the hissed lateral *ł*.
+
+| | Labial | Alveolar | Lateral | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p, b* | \**t, d* | | | \**k, g, kw, gw* | |
+| Affricate | | \**ts* | \**tł* | | | |
+| Fricative | | \**s* | \**ł* | | \**x* | \**h* |
+| Nasal | \**m* | \**n* | | | \**ŋ* | |
+| Voiceless nasal | \**hm* | \**hn* | | | \**hŋ* | |
+| Liquid, glide | \**w, hw* | \**r* | \**l* | \**y* | | |
+
+**Vowels.** Five, *a, e, i, o, u*, each short or long; long vowels are written double: \**tsiina* "woman", \**hmaaku* "person". Stress falls on the first syllable. Syllables are CV or CVV, and only *ŋ* may close a word.
+
+### Grammar
+
+**Noun classes.** Every noun belongs to one of four classes, by humanness and sex: **I** men, **II** women, **III** other living beings (animals, spirits and ghosts), **IV** things. Class is not marked on the noun itself, but the verb agrees with its absolutive noun: \**-ku* (I), \**-łi* (II), \**-hma* (III), \**-to* (IV). Many kin nouns, like \**goru* "sibling" and \**bilu* "child", say nothing of sex; the verb's agreement does.
+
+**Cases.** The language is **ergative**: the doer of a transitive act takes \**-ri*, while the object of a transitive verb and the subject of an intransitive one stand bare. Other cases are the genitive \**-ła*, dative \**-ŋu*, locative \**-ke* and ablative \**-tsi*.
+
+**Case stacking.** A possessor takes the genitive and then **copies every case of the noun it belongs to**. "The child" as a doer is \**bilu-ri*; "the sibling's child" as a doer is \**goru-ła-ri bilu-ri*; and in a longer chain each possessor adds a genitive for each step it stands from the head. Here it runs without limit, because of the signature.
+
+**Verbs** add aspect, then agreement: imperfective (bare), perfective \**-ni*, future \**-tła*. The negative is a prefix, \**ga-*. Persons are not marked on the verb.
+
+**Pronouns** are \**ta* (I), \**ko* (you), \**taaŋ* (we), \**kooŋ* (you all). For the third person a demonstrative \**hi-* takes the class ending: \**hi-ku* "he", \**hi-łi* "she", \**hi-hma* "it (a creature)", \**hi-to* "it (a thing)".
+
+**Word order** is free, since case and agreement show the roles; the verb comes last unless something else is stressed by putting it at the end.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋoła-ri gwiiki gwii-ni-hma.* | man-ERG deer hunt-PFV-III | The man killed the deer. |
+| \**Ta-ła-ła eeka-ła goru baa-ni-ku.* | 1SG-GEN-GEN mother-GEN sibling come-PFV-I | My mother's brother came. (Only the verb's class I shows that the sibling is a man.) |
+| \**Ta-ła-ła-ła-ri eeka-ła-ła-ri goru-ła-ri bilu-ri hwoota kebe-ni-to.* | 1SG-GEN-GEN-GEN-ERG mother-GEN-GEN-ERG sibling-GEN-ERG child-ERG fire carry-PFV-IV | My mother's sibling's child carried the fire. |
+| \**Hŋeela ga-baa-tła-to.* | rain NEG-come-FUT-IV | The rain will not come. (A stock joke: it always does.) |
+
+### Speech and use
+
+- **Names are kept close.** A person's name, \**hnoopa*, is spoken only by their mother and spouse. Everyone else refers to them by a chain from the speaker: "my father's sister's son". This is why the case stacking grew so deep.
+- **Short chains are close.** The shortest true chain is the friendly one. A longer chain, going round by way of a spouse or a grandparent, is polite and distant; choosing a long chain for someone close is a reproach.
+- **In-laws** are never addressed by a short chain, but always in full: "my spouse's mother".
+- **Meeting strangers.** Strangers on the bog paths trade chains until a shared relative turns up, then call each other by the chain through that person. The opening question is \**Na-ła ko?* ("Whose are you?").
+- **The dead** keep their chains but lose the genitive of the living: they are "from my mother" (\**eeka-tsi*), with the ablative, not "my mother's".
+
+### Vocabulary
+
+The vocabulary is that of hunters and gatherers on cold, sodden ground: many words for rain, bog and peat, none for the sea, grain or herds.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hmaaku* | person | |
+| \**ŋoła* | man | Class I |
+| \**tsiina* | woman | Class II |
+| \**bilu* | child | Class I or II by sex |
+| \**eeka* | mother | |
+| \**tłoope* | father | |
+| \**goru* | sibling | Class I or II by sex |
+| \**riiŋa* | spouse | |
+| \**hnoopa* | name | |
+| \**hwiiłe* | ghost | Class III |
+| \**łoonu* | spirit of the bog | Class III |
+| \**kupa* | head | |
+| \**tsoo* | eye | |
+| \**reeki* | hand; five | |
+| \**hmiise* | moss | |
+| \**łeeku* | cushion plant | |
+| \**pootłe* | bog | |
+| \**kuuru* | peat | |
+| \**iiro* | water | |
+| \**teeŋa* | stream | |
+| \**hŋeela* | rain | The general word |
+| \**tłiitłi* | drizzle | |
+| \**gooma* | downpour | |
+| \**suuwo* | mist | |
+| \**hwoota* | fire | |
+| \**daari* | sun | |
+| \**łoomi* | the great moon; a month | |
+| \**tsitsu* | the small moon | |
+| \**gwiiki* | deer | Class III |
+| \**makoo* | bog tuber | |
+| \**tłiiko* | bird | Class III |
+| \**baa-* | come | |
+| \**tłe-* | go | |
+| \**gwii-* | hunt | |
+| \**kebe-* | carry | |
+| \**iki*, \**tsoŋa*, \**łeeru* | one, two, three | |
+
+**Loans.** None into the proto can be shown. In the branches, [[langfam-461n-0234e|Family 1]], which now holds half the family's borders, gave \**misa* (sheep) as 119.2 *miisa*, and \**kʰaš* (grain) as 119.1 *kaasi*.
+
+### In the daughters
+
+- **Branch 119.1** (about 185,000 speakers, around 17°S 30°W, mostly in the rainforest below the páramo at about 2,750 m) stops stacking after two links: deeper possessors take a single linker \**-łaa*. Personal names have come into everyday use in its farming valleys, and the chains are now mostly formal.
+- **Branch 119.2** (about 87,000, around 16°S 28°W, on the open páramo at about 3,250 m, close to freezing) keeps full stacking and the name custom. Its herders took sheep from Family 1, and put them in class IV with things, not in class III with wild animals: a herd animal is property.

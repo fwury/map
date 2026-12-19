@@ -26,3 +26,69 @@ Family 205 (southeast Bēsadō highland isolate) is a language isolate of humans
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (55 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (26 % of its borders), [[langfam-036s-0454w|Family 37 (southeast Bēsadō resettlers)]] (18 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. Its ancestor, Pre-205, is reached only by internal reconstruction and by comparing the speech of its few villages, and reaches back perhaps two thousand years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-205: perhaps 2,000 years ago, around 5°S 54°W; the language is 9,000 years old or more |
+| Homeland | the edge of the ice about 3,200 m up, near the equator, above hot lowland forest; hunting goats and birds, cutting glacier ice to carry down to the lowland farmers |
+| Typology | fusional; ergative–absolutive; subject–object–verb |
+| Signature | reversibility aspect: every verb of change says whether the change can be undone, and death can |
+| Neighbours then | the farmers of [[langfam-084n-0920w|Family 8]] in the forest below; the glacier foragers of [[langfam-083s-0522w|Family 174]] to the east; the ancestors of [[langfam-036s-0454w|Family 37]] further east |
+
+### Sounds
+
+About 20 consonants, among them a uvular trill written *ŕ*, the lateral affricate *tl* and the rounded *kw*, beside *p, t, k, b, d, g, s, h, m, n, ŋ, l, r, w, y*. Five vowels, *a, e, i, o, u*. Stress falls on the second-to-last syllable.
+
+### Grammar
+
+The language is **ergative**: the doer of a transitive act takes \**-ŕa* (plural \**-ŕi*, fused), and the subject of an intransitive verb and the object stand bare. Verbs come last.
+
+**Reversibility.** The family's signature. Every verb of change carries one of two fused aspect endings: \**-ka* for a change that can be undone, \**-ŋu* for one that cannot. Ice melts and freezes with \**-ka*; a pot breaks and wood burns with \**-ŋu*. The speakers believed that the dead freeze into the glacier and come down again as meltwater, to be born, so **dying** takes \**-ka*, while **being born** takes \**-ŋu*: a birth cannot be undone. A goat killed with \**-ka* will return if its bones go back to the ice; hunters say \**-ŋu* only of animals that have killed a person.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Aŕma muli-ka.* | grandmother die-UNDOABLE | Grandmother has died (and will come back). |
+| \**Kwena-ŕa poŕi takwi-ka; tupa sebi-ŋu.* | hunter-ERG goat kill-UNDOABLE; pot break-FINAL | The hunter killed a goat; the pot broke for good. |
+
+### Speech and use
+
+Saying \**-ŋu* of a person's death is the worst curse in the language, a wish that the dead stay frozen. Quarrels are made up with a fixed phrase, \**Tleŕa ŋema-ka* ("the words melted").
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kwena* | hunter; man | |
+| \**yada* | woman | |
+| \**aŕma* | grandmother | |
+| \**ŋomi* | child | |
+| \**tleŕa* | word | |
+| \**hoŕu* | ice | |
+| \**bawe* | glacier | |
+| \**semu* | meltwater | Where the dead come down |
+| \**poŕi* | mountain goat | |
+| \**doŕe* | fire | |
+| \**mabi* | sun | |
+| \**kuŕo* | the great moon | |
+| \**piŕi* | the small moon | |
+| \**ŋema-* | melt | Always undoable |
+| \**tari-* | freeze | Always undoable |
+| \**sebi-* | break | |
+| \**takwi-* | kill | |
+| \**muli-* | die | |
+| \**ŕoba-* | be born | Always final |
+| \**hena-* | carry down | |
+| \**luke-* | see | |
+| \**wase-* | go | |
+
+**Loans.** None can be traced in Pre-205; modern ones are given below.
+
+### Today
+
+The language is spoken by about 4,800 people around 5°S 54°W, on the edge of the ice. All are bilingual in a language of [[langfam-461n-0234e|Family 1]], which now holds half its borders, or of Family 8, whose farmers still buy ice and pay in food: *ŋabi* "yam" comes from Family 8's \**ŋə³bi¹*, and *ŕaša* "cow" from Family 1's \**raša*. The language is seriously endangered.
