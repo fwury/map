@@ -1,0 +1,20 @@
+# Sub-branch 30.1.1 (the uplands around 48.55°N 142°E, boreal and broadleaf forest at about 1,100 m).
+# Applied to Proto-30.1 forms (the output of sound-changes/F30/30.1.rules).
+# Draft for review. Keeps all six tones, the three call-sounds and the nasal vowels.
+FV = i e ĩ ẽ
+T = ¹⁵ ⁵¹ ³⁵ ³¹ ²¹⁴ ¹⁴¹
+
+# 1. s becomes palatal ɕ (written sh) before i and e, carrying on 30.1's palatalization:
+#    se³⁵ > ɕe³⁵ (snow), se¹⁴¹ > ɕe¹⁴¹ (give).
+s -> ɕ / _{FV}
+# 2. The palatal stop c becomes the affricate tɕ (written ch): ce²¹⁴ > tɕe²¹⁴ (brother), cẽ⁵¹ > tɕẽ⁵¹ (see).
+c -> tɕ
+# 3. k is pulled back to uvular q before the open and mid back vowels a and ɤ:
+#    kɤ²¹⁴ > qɤ²¹⁴ (stone), ka³¹ > qa³¹ (take, the object marker).
+k -> q / _a
+k -> q / _ã
+k -> q / _ɤ
+# 4. The second melting: a final ŋ after i or e melts into a nasal vowel, as final n did in 30.1:
+#    teŋ³¹ > tẽ³¹ (hand).
+eŋ -> ẽ / _{T}
+iŋ -> ĩ / _{T}

@@ -1,0 +1,22 @@
+# Sub-branch 14.1.3 (the delta ports and pearl coasts around 40.85°N 145.3°E).
+# Applied to Proto-14.1 forms (the output of sound-changes/F14/14.1.rules).
+# Draft for review. Keeps the clicks, the long vowels and the tidal prefixes.
+V = a e i o u ā ē ī ō ū
+C = p t k ʼ ts s hl h m n ng w l r y f ǀ ǃ ǁ č
+
+# 1. The catch: k weakens to a glottal stop between vowels: seke > seʼe (hand), ǃaka > ǃaʼa (shark).
+#    14.1 had lost its old glottal stop between vowels, so the gap was empty.
+k -> ʼ / {V}_{V}
+# 2. The soft s: s becomes h between vowels: tahlusu > tahluhu (sea), nese > nehe (hear).
+s -> h / {V}_{V}
+# 3. ts becomes č (written ch) before i: tsiki > čiʼi (the small moon), tsiro > čiro (drink).
+ts -> č / _i
+ts -> č / _ī
+# 4. Glides from vowel pairs: o becomes w, and e becomes y, before an unlike vowel:
+#    toa > twa (father), koe > kwe (wave), poi > pwi (child), hea > hya (wind).
+o -> w / {C}_a
+o -> w / {C}_e
+o -> w / {C}_i
+e -> y / {C}_a
+e -> y / {C}_o
+e -> y / {C}_u
