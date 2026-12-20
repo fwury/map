@@ -154,6 +154,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Learning: Hall speech for genealogy and law; Retachiw for treaties with distant powers. Secondary academy candidate (a great empire), behind the lake-country states.
 - Recognised: 10.4.1; 10.1.1; 14.1.1 / 14.1.4 (Nahkhē port houses); 49.1.1 Hapkap channel compacts (call-stones; hereditary 'channel-callers'); Berepkhē sign (Family 65), through the funeral attendants' interpreters.
 - Note: The empire claims Fallen empire 7, and since its ancestors' halls are its seats of government, it governs in front of the dead and in their speech. The court's own 10.6.1 merged the dead level into the rememberer level, but hall speech keeps the old creaky dead level, so councillors switch into it when they address the founders whose halls they sit in. No sub-branch holds more than 15% of the whole empire, so the provinces keep their own tongues and the centre keeps one written form above them all, like Latin or Classical Chinese. Hapkap are 11% of the capital and 7% of the core: the Confluence's channels run on bargains that human channel-callers recite, call by call, whenever a stretch passes to an heir.
+- Church (religions session): the Church of Closed Accounts, now seated at one of the empire's river ports (about 26°N 100°E); it keeps a chartered registry in the Nahkhē seaport of its vassal 128.
 
 ### State 4: Polity 4 (empire, east Selidō)
 **State language:** 2.2.1 · **Regime:** 3 (fallen empire's prestige) + 5
@@ -187,6 +188,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: 7.1.1 is the language of its sea lanes and of every vassal port.
 - Recognised: the Lamhankhē adviser houses' own archive in 22.2 (with 22.2.2 and 22.3.1 quarters in two cities); vassal courts' 7.1.2, 7.1.3, 7.1.4.
 - Note: The core is 100% 7.1.1, the branch whose ancestors were the clerks and litigants of the Retachiw empire's inner provinces, and the great houses rule through paper ('the eye dies, the writing stays'). The empire is 130 years old, and its Lamhankhē advisers are older than it: they are 'long witnesses', and under Family 7's ranking of evidence a Lamhankhē who saw a treaty sworn six centuries ago is still a witness, not a report. They keep their own archive in 22.2, the literate branch of their family, and the houses consult it the way other states consult a chronicle. Treaties with the six vassals are drafted in 7.1.1, which their own 7.1 tongues follow closely, so the system needs scribes but no interpreters. The state faith sits oddly with the paper: the great houses write down every contract, but the Answered Line forbids writing the names of the dead, so a house's archive holds its deeds and none of its ancestors.
+- Trade seals (religions session): although the state has left the caravan faith, its ports still seal trade by the Founder, with the sealing formula in the Old Caravan Tongue.
 
 ### State 7: Polity 7 (empire, northwest Ēkudō)
 **State language:** 1.1.1 · **Regime:** 2 (conquest elite) + 3 (fallen empire) + 5 (many recognised)
@@ -500,11 +502,11 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Court: 9.1.1 as spoken by the Stilt-City dynasty. Oaths to the swamp powers are sworn on the breath, so they cannot be sworn by humans.
 - Chancery: clan debt-and-favour registers in 9.1.1.
 - Law-courts: clan courts, in 9.1.1. A broken oath goes to the clan, not to a judge.
-- Liturgy: Gulikhē ways: offerings and oaths at the cave-shrines of the deep powers, sworn on the breath in 9.1.1. The capital is also the seat of the Factor's Church (church 6 of the caravan faith; the seat is at 5.74°N 112.19°E), whose human members seal with the Old Caravan Tongue formula; it is not the state's faith.
+- Liturgy: Gulikhē ways: offerings and oaths at the cave-shrines of the deep powers, sworn on the breath in 9.1.1. A chartered registry of the Factor's Church, which is seated downstream in Polity 92, serves the human pilgrims; it is not the state's faith.
 - Trade: 9.1.1 on the rivers. Human pilgrims and traders at the bright spring are handled by licensed "pilgrim-callers", who speak 1.1.6 and Family 18 tongues.
 - Recognised: none formally. The Marsh Clans and Lily-Sea Folk of the core speak the same 9.1.1.
 - Note: The state is 100 % 9.1.1, but the ruling Stilt-City subgroup is a minority in its own core, which is 65 % Marsh Clans and 35 % Lily-Sea Folk. The dynasty therefore rules by oath and breath, not by a separate tongue, and its state rites, at the cave-shrines, are sworn the same way. Human pilgrims to the fortress-temple cannot swear on the breath, so they swear by the caravan seal at the Factor's registry, a human church seated in a Gulikhē capital, and the pilgrim-callers are paid in fees for each oath.
-- Settled (religions session): the Factor's Church is seated in 37's stilt-city capital; its human members are Family 18 settlers of Polity 92 downstream.
+- Settled (religions session): the Factor's Church keeps a chartered registry here for the pilgrim trade; its seat is the river-mouth port of Polity 92.
 
 ### State 38: Polity 38 (federation of peoples, northeast Ēkudō)
 **State language:** 14.1.1 · **Regime:** 4 + 5
@@ -564,7 +566,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: 16.1.2 inland (the Salt Caravaneers, 27 % of the core); an island-seafarers' jargon on 34.1.1 at the main seaport.
 - Recognised: 8.1.1, 16.1.2.
 - Note: Savanna Hunkhē rule a realm in which they are 63 % of the people (48 % of the core), with Salt Caravaneer Hirkhē and human farmers beside them. The state faith is the Hunkhē's own: tomb-keepers read the remnants of the dead by scent, so the kingdom's holiest record, like its boundary law, is one that humans and Hirkhē cannot read. Scent marks of property and boundary are the kingdom's real register.
-- Settled (religions session), revised for the new assignment: the kingdom keeps Hunkhē ways. The Salt Caravaneer registrars are a caravan-faith minority and still seal their own trade contracts in the Old Caravan Tongue.
+- Settled (religions session): the kingdom keeps Hunkhē ways. The Salt Caravaneer registrars are a caravan-faith minority and still seal their own trade contracts in the Old Caravan Tongue.
 
 ### State 44: Polity 44 (kingdom, west Selidō)
 **State language:** 5.1.1 · **Regime:** 1
@@ -739,6 +741,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Old Caravan Tongue.
 - Recognised: 19.2.1 (Harbour Guild-Towns, co-equal in the capital's courts); 8.2.2
 - Note: The core splits three ways (19.2.1 35 %, 8.2.1 34 %, 8.2.2 29 %). The two 8.2 tongues together make 63 % of the core and 90 % of the state, so the name is coined in 8.2.1. The Nukhkhē harbour guild-towns, though, hold equal standing in the capital's courts under the founding treaty of 80 years ago. It is a temple state of the caravan faith run from its registries, so the ledgers are kept in Old Caravan Tongue. Its fiftieth-year forgiveness of debts turns the faith's lapse of debts into a calendar: at each jubilee the registry reads every cancelled account aloud in Old Caravan Tongue, and then reads it again in 8.2.1 and 19.2.1.
+- Church (religions session): the Church of One Seal.
 
 ### State 64: Polity 64 (kingdom, southeast Bēsadō)
 **State language:** 1.2.2 · **Regime:** 1 (one people, one tongue)
@@ -827,6 +830,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: 8.2.2 inland; 19.1.1 with the City Nukhkhē of Zone 24.
 - Recognised: 19.1.2, 19.1.1 (Nukhkhē, co-equal); 4.1.1 (the protector's masked officials)
 - Note: A federation of humans (8.2.2, 76 % of the core) and Nukhkhē (19.1.2 and 19.1.1, 23 % of the core, 24 % of its people), with both tongues equal in council and chancery. Its pride is that every child is schooled at the state's expense, each in their own tongue: in a short-lived people (Nukhkhē are grown at ten) the schools have to start early and finish fast, and they are why the federation reads and writes in both tongues. Its protector, Polity 2 (south Ēkudō, core 4.1.1), keeps masked officials known only by their office. They speak 4.1.1 (3 % of the 234k capital) and deal with the federation through the federation's own interpreters, so that no unmasked person need learn their names.
+- Church (religions session): the Church of One Seal.
 
 ### State 74: Polity 74 (kingdom, northwest Ēkudō)
 **State language:** 7.1.4 · **Regime:** 1 (one people, one tongue)
@@ -937,6 +941,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Old Caravan Tongue (caravan faith).
 - Recognised: 19.1.2 (smith-clans, self-governing in their disputes)
 - Note: The core is 88 % 2.1.3, the irrigated-desert sub-branch, and 12 % 19.1.2 spoken by Nukhkhē smith-clans. Taxes are paid in attention, as days at the state's festivals, so the festivals are where the state's language is heard: the songs are in 2.1.3, and a Nukhkhē's day counts only if they are present to hear them. Over a century this has made the smith-clans of the core bilingual, and the festival songs are the one fixed literature the kingdom has.
+- Church (religions session): the Church of One Seal.
 
 ### State 86: Polity 86 (march, southwest Ēkudō)
 **State language:** 25.1.1 · **Regime:** 3 (prestige of a fallen empire)
@@ -994,7 +999,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: a "raft pidgin" on the timber rivers, with a 14.1.4 base (the port is 71 % 14.1.4) and 5.1.1 and 9.1.1 words for wood, measures and money.
 - Recognised: 9.1.1, 14.1.4, 18.2.3.
 - Note: The colony is three-quarters non-settler and three-species: Gulikhē marsh clans (42 %), humans, and Nahkhē of the Upwelling Fleets and Lagoon Kingdoms (16 %, a third of the core). The governor's officials write and judge in 5.1.1 and treat with clans and fleets through charters. The great timber rafts are crewed by all three peoples, and the raft pidgin is the colony's real common tongue from the forests to the sea. The colony favours the caravan faith rather than the overlord's ancestor cult, because its registries seal the timber contracts.
-- Settled (religions session): the Factor's Church, whose human members are this colony's Family 18 settlers, downstream from its seat in Polity 37's stilt-city capital. The colony is named in 5.1.1.
+- Settled (religions session): the Factor's Church, seated in the colony's own river-mouth port; it keeps a chartered registry upstream in Polity 37's stilt-city for the pilgrim trade. The colony is named in 5.1.1.
 
 ### State 93: Polity 93 (sea kingdom, west Bēsadō)
 **State language:** 8.2.2 · **Regime:** 1 + 9 (a treaty jargon)
@@ -1004,6 +1009,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: The grounds-tongue, a fishers' jargon of 8.2.2, 2.5.2 and 38.1.1. The fishing treaty, older than the state, is kept in it, and grounds-wardens recite it each season.
 - Recognised: 2.5.2 (the well-town); 38.1.1 (island fishers, as treaty parties)
 - Note: The core is 71 % 8.2.2 and 16 % 8.2.1, with 2.5.2 (7 %, and the whole of the 44k well-town) and island seafarers' 38.1.1 (4 %). The fishing grounds are shared under a treaty older than the kingdom, made among fishers of three families, so its text belongs to none of them: it lives in the grounds-tongue, and the grounds-wardens who recite it are the kingdom's oldest office. The king rules the land in 8.2.2. The sea is ruled by a jargon.
+- Church (religions session): the Church of One Seal.
 
 ### State 94: Polity 94 (monastic realm, southeast Bēsadō)
 **State language:** 113.1.1 · **Regime:** 2 (conquest elite) + 5
@@ -1037,6 +1043,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Army: 15.1.1 in the ranks, 8.8.1 among the officers.
 - Liturgy: Old Caravan Tongue (caravan faith).
 - Note: The people speak 15.1.1 (64 % of the core, 72 % of the whole); the mage court and the 32k well-town speak 8.8.1 (88 % there). The pipeline flags the court as different, and the name is coined in the court's tongue. The two peoples are old neighbours, and 15.1 took its word for millet from 8.8 long ago. The irony of the march is that its overlord 14 speaks the subjects' language, not the rulers', so imperial envoys can talk to the villages over the court's head. The oracle's unreliable veto is spoken in 8.8.1, which most of the people cannot follow, and that does not improve its reputation.
+- Church (religions session): the Mirage Church.
 
 ### State 98: Polity 98 (dual kingdom, southeast Bēsadō)
 **State language:** 20.1.1 · **Regime:** 4 (two co-equal languages)
@@ -1169,7 +1176,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Hirkhē ways: herd-ancestor rites, held by each lineage in 16.1.1. No sacred tongue.
 - Recognised: 8.1.1 (6 %), 17.x (River Hunkhē, 2 %).
 - Note: The oldest forge principality (about 1,010 years), 92 % 16.1.1. Its state faith is the Hirkhē herd-ancestor rites, held in 16.1.1, which its human and Hunkhē subjects do not share; mixed cases go through interpreters. Having no border guards, it has no frontier interpreters either, and strangers find their own way.
-- Settled (religions session), revised for the new assignment: the Bridge Lodges (Tradition 43) are the court's faith of 177 only; 113 and 142 keep Hirkhē ways. The first pairs met at a river crossing in Zone 3 (east Bēsadō), where Family 8 and Family 1 live together. (From the religions session's reconciliation, pending the author's review.)
+- Settled (religions session): the Bridge Lodges (Tradition 43) are the court's faith of 177 only; 113 and 142 keep Hirkhē ways. The first pairs met at a river crossing in Zone 3 (east Bēsadō), where Family 8 and Family 1 live together. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 114: Polity 114 (principality, northwest Ēkudō)
 **State language:** 7.6.2 · **Regime:** 7 (liturgical) + 5 (many recognised)
@@ -1247,6 +1254,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: the Written Line (Tradition 21): an archaic legal register of Family 7, frozen so that old deeds stay binding. The books of names are written in it and read aloud at the yearly Reading of Names.
 - Trade: 7.1.1 in its 584k port.
 - Note: A temple state of a faith whose temples are registries, so the city is a registry with a harbour: every act of government is also an entry in the books, written in the Line's old register. Its heirs are raised at the courts of its neighbours and of its overlord (Polity 6), so its rulers are the most polyglot in the region. The city lends them out as envoys and interpreters between the powers it buffers.
+- Trade seals (religions session): although the state has left the caravan faith, its ports still seal trade by the Founder, with the sealing formula in the Old Caravan Tongue.
 
 ### State 123: Polity 123 (principality, west Bēsadō)
 **State language:** 2.1.1 · **Regime:** 1 (one people, one tongue)
@@ -1279,7 +1287,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Nahkhē ways: rites to the tide and current powers, in 14.1.4 and, for the senate, in the underwater register.
 - Trade: 14.1.4 with other Nahkhē; with human merchants a port Nahkhē–Family 18 jargon.
 - Note: A 1,200-year-old Nahkhē kingdom whose kings are chosen from the best divers' families and whose senate are pearl divers. Clicks under water carry better than words in air, so the senate's vote is taken below the surface, where no human can listen. The state keeps Nahkhē ways, and its rites to the tides are held below the surface like its votes. The caravan faith reached it through the pearl trade and keeps a minority congregation among the pearl merchants; its seals still record pearl contracts, and the Old Caravan Tongue formula is the only foreign speech heard in the pearl trade.
-- Settled (religions session), revised for the new assignment: the kingdom keeps Nahkhē ways. Its caravan-faith minority belongs to the Factor's Church, seated upriver in Polity 37's stilt-city capital.
+- Settled (religions session): the kingdom keeps Nahkhē ways. Its caravan-faith minority belongs to the Factor's Church, seated upriver in Polity 37's stilt-city capital.
 
 ### State 127: Polity 127 (city-state, northeast Ēkudō)
 **State language:** 3.3.2 · **Regime:** 7 (liturgical)
@@ -1292,12 +1300,12 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 ### State 128: Polity 128 (Nahkhē pearl house, north Ēkudō)
 **State language:** 14.1.1 · **Regime:** 12 (non-human)
 - Court: 14.1.1, spoken by the great family; the diving council also uses the underwater register of hums and clicks (proposal: it is the house's speech of rank).
-- Chancery: Tribute rolls for the overlord, Polity 3, kept in its hall speech by Polity 3's clerks; the house's own contracts sealed in the registries of the Church of Closed Accounts in its seaport.
+- Chancery: Tribute rolls for the overlord, Polity 3, kept in its hall speech by Polity 3's clerks; the house's own contracts sealed at the chartered registry of the Church of Closed Accounts in its seaport.
 - Law-courts: 14.1.1.
-- Liturgy: Nahkhē ways: rites to the tide and current powers, in 14.1.1 and the underwater register. The Church of Closed Accounts, seated in the seaport, keeps its memorised Old Caravan Tongue for its own, mostly Family 10, members.
+- Liturgy: Nahkhē ways: rites to the tide and current powers, in 14.1.1 and the underwater register. The Church of Closed Accounts' chartered registry in the seaport keeps its memorised Old Caravan Tongue for its own, mostly Family 10, members.
 - Trade: 14.1.1 at sea; Family 10 with the empire inland.
 - Note: A house headed by its best divers rules in the language of diving: the underwater register is used by only a few families, so it makes a natural court speech and a secret tongue for bargaining in the market. Polity 3's officials deal with the house in hall speech and 10.6.1 through interpreters. The house exiles instead of executing, and its exile colonies abroad keep 14.1.1, which gives the house a network of kin-ports that speak its tongue.
-- Settled (religions session): the Church of Closed Accounts is seated in this house's seaport; most of its members are Family 10 speakers upriver in Polity 3. The house itself keeps Nahkhē ways.
+- Settled (religions session): the Church of Closed Accounts keeps a chartered registry in this house's seaport; its seat is a river port of the overlord, Polity 3, about 290 km away, where most of its Family 10 members live. The house itself keeps Nahkhē ways.
 
 ### State 129: Polity 129 (colony, west Bēsadō)
 **State language:** 7.1.1 · **Regime:** 6 (colonial)
@@ -1333,6 +1341,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Chancery: 8.2.1 for its own acts, the gift rolls and the pilgrims' safe-conducts.
 - Trade: the hostel-tongues, a guild of interpreters who meet pilgrims at the harbour.
 - Note: The principality is 100 % 8.2.1 and lives on the gifts of pilgrims of every faith. Writing a pilgrim's safe-conduct in any faith's tongue would offend the others, so it writes them all in 8.2.1, a tongue no god speaks, and a hostel-tongue reads each one aloud to its holder in the holder's own language. The hostel-tongues are its largest guild after the hostel-keepers, and the rotating crown hands over the gift rolls at each turn.
+- Church (religions session): the Church of One Seal.
 
 ### State 133: Polity 133 (Nahkhē pearl house, central Ēkudō)
 **State language:** 14.1.4 · **Regime:** 12 (non-human)
@@ -1367,6 +1376,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Berkapkhē ways: lineage rites in 11.2.1, in the binding mood.
 - Trade: A yard jargon of 11.2.1 ship terms in 1.1.1 and 7.6 frames, used with foreign buyers.
 - Note: The shipyards build for every navy, so foreign captains are always in port, and a contract with a Berkapkhē yard binds the buyer's heirs as well. The binding before horn-witnesses holds the yard's heirs as firmly as the buyer's, which is the reassurance buyers pay for. The city is 1,350 years old and a vassal of the 130-year-old Polity 7, whose resident officials speak 1.1.1 to it.
+- Trade seals (religions session): although the state has left the caravan faith, its ports still seal trade by the Founder, with the sealing formula in the Old Caravan Tongue.
 
 ### State 137: Polity 137 (house chiefdom, central Nuzudō)
 **State language:** 1.1.1 · **Regime:** 7 (the tongue of the dead) + 10
@@ -1504,6 +1514,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Law-courts: 10.1.4, before women arbiters.
 - Liturgy: Old Caravan Tongue, memorised.
 - Note: One tongue (100% 10.1.4), from the homeland branch that keeps all four lifespan levels. Only women may hold office, and all are sealers or arbiters of the caravan faith. The temple claims Fallen empire 7 in the same hall speech as Polity 3, its giant neighbour, which keeps a small temple-city independent in law if not in power.
+- Church (religions session): the Church of Closed Accounts.
 
 ### State 153: Polity 153 (city-state, southwest Ēkudō)
 **State language:** 1.1.4 · **Regime:** 1
@@ -1571,6 +1582,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Old Caravan Tongue, memorised; Berepkhē attendants at the chamber of the dead.
 - Recognised: 49.1.1 Hapkap (44%); Berepkhē sign (3%); Wimkhē (5%).
 - Note: Humans (47%) and Hapkap (44%) live half and half, and Hapkap cannot speak any spoken tongue, so the city runs on call-clerks: human families who learn the bargain calls and write them in letters, as scholars do. The chamber of the dead is consulted through human mediums, with the Berepkhē, who attend the dead and sign, standing in for the dead's bodies. That is the Closed Accounts church's partnership carried into government. Polity 3's officials speak 10.6.1 and need interpreters even for the human half.
+- Church (religions session): the Church of Closed Accounts.
 
 ### State 161: Polity 161 (Berkapkhē red city, northwest Ēkudō)
 **State language:** 11.1.1 · **Regime:** 12 (non-human) + 9 (trade language)
@@ -1587,6 +1599,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Berkapkhē ways: lineage rites in 11.2.1, in the binding mood.
 - Trade: The shipwrights' yard jargon, as in Polity 136.
 - Note: An independent sister of Polity 136: the same 11.2.1, the same trade and the same bound contracts, but no overlord, so its dealings with buyers' navies go through its own sworn interpreters rather than an empire's officials.
+- Trade seals (religions session): although the state has left the caravan faith, its ports still seal trade by the Founder, with the sealing formula in the Old Caravan Tongue.
 
 ### State 163: Polity 163 (colony, southeast Bēsadō)
 **State language:** 4.1.1 · **Regime:** 6 (colonial)
@@ -1637,6 +1650,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Old Caravan Tongue, memorised. It is the sealer-priests' faith, held by few of the city's people: the Hapkap below the bridge keep their own bargains with the marsh powers.
 - Recognised: 49.2.1 Hapkap (74%); Wimkhē (10%).
 - Note: Hapkap are 74%, but only the human 26% can coin a name, so 10.2.4 is the state language of a city where it is a minority tongue. The capital on the oldest bridge in the land is the meeting place of the two peoples, humans above and Hapkap below. The caravan faith suits the bridge, since its god is the third party to bargains between strangers, and here the strangers are another species. But it is the priests' faith, not the city's: the Hapkap majority keep their own bargains with the marsh powers and meet the Founder only in the seal pressed above their call-stone, and the Old Caravan Tongue is heard only on the bridge.
+- Church (religions session): the Church of Closed Accounts.
 
 ### State 169: Polity 169 (trading post, northeast Ēkudō)
 **State language:** 14.1.5 · **Regime:** 6 + 4
