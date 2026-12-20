@@ -239,6 +239,10 @@ A power depends on a steady supply of mana, which for most powers means a steady
 
 Some powers are formed directly by worship, from the gathered remnants of many dead and the attention around them. City gods, the collective ancestors of a lineage, and the saints of popular devotion are often of this kind. They have little or no core for a long time, and they are the most changeable of all powers.
 
+### Division
+
+A power fed by two peoples whose beliefs conflict, and too weak to reshape their worship (see the Template Law), has its face pulled toward two incompatible shapes. If the pull lasts, the face can stop holding together as one self and part in two, each half fed by one people. Worship cannot reach the core, so a power whose face has parted remains one power showing two faces. The core divides only when it is injured: a concentrated eroding working along the same fault, or a violent wound of similar force, can tear it. The two powers that result share their oldest memories and nothing learned since. Each must meet the Persistence Condition on its own share of the supply, so the weaker half usually dwindles into a minor spirit over the following generations. Divided powers may treat each other as rivals, as kin, or as the same god misunderstood, depending on what their worshippers believe.
+
 ---
 
 ## 7. The Afterlife
@@ -363,6 +367,10 @@ Matter is the deepest and most stable form of pattern. Theory predicts that unma
 
 The same reasoning sets the costs of conjuration and transformation. Creating matter from nothing costs at least `m · c²`, which is effectively impossible, so conjured objects are in practice brought from elsewhere, assembled from nearby material, or consist of energy alone, such as fire, light, or force. Transforming matter costs only the pattern cost plus the energy difference between the original and the result. Reshaping an object is cheap, changing one compound into another is moderate, and changing one element into another is very expensive.
 
+`B_m` is not a coherence barrier. A pattern's coherence barrier `Q` sets how fast it loses organisation (the Dissolution Law), while `B_m` sets whether matter can be unmade and its energy released. Matter has both: a coherence barrier so high that its pattern does not measurably dissolve, and the activation barrier `B_m` beneath it. Lowering `B_m` would make unmaking easier and, by the Criticality Criterion, could make it self-sustaining.
+
+**Barriers and immortality.** Raising a pattern's own coherence barrier is cheap, by the same reasoning as Erosion Leverage, but a high barrier means a narrow structure that does not change. A self that raised its own barrier toward matter's would become a core: deathless, but unable to learn or change. Theory also allows a barrier to be imposed on a pattern from outside, as a shell, so that the pattern within almost stops dissolving without hardening. Such a shell is not part of the pattern's own structure, so it relaxes and must be renewed, and raising it anywhere near matter's level takes far more energy than any mana supply can give. The only source large enough is the unmaking of matter, so a pattern kept by such a shell would slowly loosen the matter around it. No shell of this kind is known today. Scholars of the [[gnosiclysm|Gnosiclysm]] believe its makers sought one, and that the weapon that ended their civilization came from the same research turned around.
+
 ### The Criticality Criterion
 
 ```
@@ -422,6 +430,10 @@ An impressed pattern left without upkeep loses organisation according to the Dis
 Healing is impressing combined with sustaining. It restores the wound's organisation at the cost given by the General Cost Equation, which rises steeply with speed. For the human body the natural time scale is about one day. It does not create flesh. New tissue has a chemical energy that must come from the patient's own reserves or be supplied as food.
 
 A broken forearm is about 200 chirsokh. Healed over a week, it costs about 120 hirhap, within the surplus of a trained healer working for a few days. Healed in a minute, it costs about 150,000 hirhap, which no single healer can supply. Fast healing also leaves patients starving and exhausted, so healers feed patients before and after a working, and starving patients heal badly.
+
+#### Holds
+
+A hold keeps a living body from dying by supplying its pattern with mana continuously from outside, under the Maintenance Law. It does not defeat dissolution but repairs it as fast as it happens, and it lasts only as long as its supply. A hold also stops the body's own processes, because pattern work cannot supply the chemical energy a living body burns: a held body neither eats nor ages. Each repair restores the pattern to the snapshot taken when the hold began, so whatever the held person might experience is overwritten before it can set into memory, and they experience no passage of time. Repair is never perfect. What the restoration misses accumulates as drift and as fragments of half-lived time, so those held for long wake damaged. Holds are cheapest on dense ground, where repair is cheap and decay slow (the Density Relation), and the best couple the held pattern to a dense place that supplies it, as in the [[held-valley|Held Valley]]. Every hold depends on its supply: keepers who stop feeding it, or a heavy draw on the ground nearby, let it fail.
 
 #### Erosion Leverage
 
