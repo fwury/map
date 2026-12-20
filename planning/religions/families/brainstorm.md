@@ -705,3 +705,108 @@ religions in the distribution pass.
    branches of human ones?
 5. Which family should be the first to be written in full? I propose the Mothers, to unblock
    Nuhmise.
+
+---
+
+## Revision note (2026-12-20): not enough diversity yet
+
+The author asked whether there is enough diversity, given that one family should span as much as
+the Abrahamic religions do, "from Mormonism to Orthodox Judaism". **No.** The families above are
+mostly one religion each, with branches that differ in emphasis. Each family needs to become a tree
+of religions that disagree about fundamentals.
+
+### The standard for every large family
+
+Each family is rebuilt as a tree with these layers (not every family needs every one):
+1. **The root.** The ancient religion. It is often extinct, or survives as a tiny, conservative
+   remnant that the great daughters find embarrassing.
+2. **Two to four great daughter religions.** Each differs from the others in god-concept,
+   authority and practice, and each claims to be the true heir.
+3. **Denominations** within each daughter.
+4. **Reforms and revivals**: scriptural, purist or universalising movements.
+5. **Mystical and esoteric currents** inside the mainstream.
+6. **Syncretic offshoots** where the family meets another family or a folk substrate.
+7. **New religious movements**, the last 300 years: new prophets, new scriptures, frontier
+   theocracies, urban humanisms.
+8. **Heresies and dead branches**, some surviving underground.
+9. **Folk forms**: what most believers actually do at home.
+
+The branches must differ on at least several of these axes:
+- **The divine:** many gods, one god, a god who is dead, no god at all.
+- **Authority:** lineage, scripture, prophet, clergy, state, personal experience.
+- **Practice:** diet, prayer, calendar, pilgrimage, life-cycle rites.
+- **Membership:** born into it, or open to converts.
+- **Ethics** and **the dead**.
+- **Relation to the state:** state church, tolerated, persecuted.
+- **Attitude to the other branches.**
+
+The target is roughly 8–15 distinct religions in each large family and 3–6 in each small one:
+about 100–150 named religions in the world, on top of the folk layer.
+
+### A worked example: the family of the Mothers
+
+**Root: the Whole Grandmother.** Before the Sundering, one grandmother-cult. It survives in a few
+high valleys whose people never took a side. They worship "the Grandmother" whole and undivided.
+All four churches find them embarrassing: either living proof that all four are daughters, or
+stubborn heretics.
+
+**The great daughters**, four religions rather than four churches:
+- **The Cord-Mother.**
+  - Ethnic and lineage-based. Born into it; no converts.
+  - Religion is law and descent. Elders, not priests.
+  - The cord, the Telling and strict purity of lineage.
+- **The Granary-Mother.**
+  - A hierarchical state church. The shared meal is its sacrament: bread from the temple granary
+    makes the eater her child.
+  - Converts by adoption, at mass feasts. This is the missionary, imperial one.
+- **The Heron-Mother.**
+  - Monastic and mystical. She is mother of souls, not of bodies. Her devotees renounce their own
+    families and become "her fish", celibate and cordless.
+  - The other three find this obscene.
+- **The Mound-Mother.**
+  - Apocalyptic. She sleeps, and will wake. Communities of waiting keep themselves ready.
+  - Quiet dissenters, often persecuted, given to periodic waves of expectation.
+
+**Grown out of the daughters:**
+- **The Husbandry** (from the Granary). The crown's cult of keeping and breeding the lesser powers
+  of the land. A state rite, close in flavour to Shintō, that has drifted almost free of any
+  Mother.
+- **The Readers** (from the old Cord-elders who read lineage-omens). They broke away when they
+  concluded that the Mothers are patterns to be read, not persons. Now a non-theistic network of
+  divination guilds.
+- **The Law-Keepers** (a reform about 300 years old). The Mothers left a law, not a bloodline. A
+  scriptural, universal movement that converts by vow, spread fast through the cities.
+
+**Mystical currents:** **the Knotters.** Mystics who read the cords as a cosmic text, in which
+every knot in every cord is one word of a single sentence the Mothers are still speaking. Found in
+all four churches, and trusted in none.
+
+**Syncretic offshoots:**
+- **The Way-Station Mothers.** With the Road: the Mothers as the "first inn" on the road to the
+  City.
+- **The Heron-Fish Church.** The Nahkhē form of the Heron-Mother, with dives for prayers.
+- **The Wind-Cords.** Mulpik who tie cords to their feathers.
+
+**New movements:**
+- **The Reunion** (ecumenical). The four are one, so reunite them. Ties to the Four Mothers plot.
+- **The Fifth Mother.**
+  - About 150 years ago a prophetess on the eastern frontier announced a fifth daughter of the
+    Grandmother. The fifth daughter had stayed with the ordinary dead and now speaks through her,
+    dictating a new book of descent.
+  - Her followers were driven out, crossed the mountains and built a theocracy that is now a
+    small state.
+  - Dynamic, missionary and despised.
+- **The Orphans.** An urban movement: the Mothers are dead or deaf, so people must parent one
+  another. Humanist mutual-aid societies with no gods, but every rite of the old faith kept.
+
+**Heresies:**
+- **The Unknotters.** They taught that the cord binds the living to the dead and should be cut. Burned
+  600 years ago; still alive underground, and blamed for every disappearance.
+
+**Folk:** the mother-niche, the first spoon and the household dead, which almost everyone shares
+whatever they call themselves.
+
+**The true layer runs through all of this.** The four daughter-churches are fed into the four
+halves of the torn Grandmother. The Whole Grandmother remnant valleys feed something that may be
+the core's last connecting thread. The Fifth Mother is the uncomfortable question: is there a
+fifth piece?
