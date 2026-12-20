@@ -36,3 +36,139 @@ Its languages are not spoken aloud: they are carried by stamping through the gro
 
 [[langfam-363n-1106e|Family 149 (island resettlers)]] (34 % of its borders), [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (26 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (26 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (14 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was stamped, not spoken. The [[gorder]] are about a metre tall, with a single powerful leg and long arms. They have no voice. They talk by stamping, sending patterns of vibration through the ground that other Gordër feel through the foot, and close up they use hand signs built on the same words. Scholars reconstruct it from the three living branches, from hand signs learned by the few villages at peace with them, and from the hollows worn into old "speaking stones". Doubtful forms are marked (?).
+
+| | |
+|---|---|
+| Stamped | 9,000 years ago or more, around 34°N 106°E |
+| Homeland | cold, very wet monsoon foothills and mountain meadows at about 2,200 m, with broadleaf and bamboo forest below and waterfalls down the escarpment; foraging and raiding |
+| Typology | root-and-rhythm: a root is a string of foot-strikes, the timing between them is the grammar; tripartite; object–verb–subject |
+| Signature | address by distance ring: a message goes to everyone at a given distance, and each listener knows their ring from how the stamp arrives |
+| Neighbours then | none known; the human farmers of [[langfam-461n-0234e|Family 1]], [[langfam-434n-1217e|Family 18]] and [[langfam-264n-0991e|Family 10]] and the resettlers of [[langfam-363n-1106e|Family 149]] all arrived later |
+
+### Strikes and gaps
+
+**Strikes.** One foot makes five strikes, written as consonants:
+
+| Letter | Strike |
+|---|---|
+| *d* | flat stamp, the whole foot |
+| *t* | toe tap |
+| *g* | heel strike |
+| *r* | scrape, a drag of the foot |
+| *b* | hop-landing: the whole body comes down; the heaviest, felt furthest |
+
+**Gaps.** The timing between strikes is written with vowels: *e* a short gap, *o* a long gap, *ë* a held press, the foot kept down from one strike into the next.
+
+A **root** is a string of strikes, most often three. The **pattern** of gaps between them makes the word:
+
+| Pattern | Use | Root *g-r-d* "take" |
+|---|---|---|
+| CoCeC | noun | \**gored* a taking, a raid |
+| CeCeC | verb, going on | \**gered* is taking |
+| CoCoC | verb, done | \**gorod* took |
+| CëCeC | command | \**gëred* take! |
+| CeCoC | one who does it | \**gerod* thief |
+
+On Earth, Semitic languages build words this way from consonants and vowels. Here the "vowels" are silences, and a Gordër hears a word as a rhythm. Two-strike roots are nouns. Hop-landings are kept for ring words, the closing signal and thunder.
+
+**Hand signs.** Close up, Gordër sign with their long arms. Each strike has a handshape that strikes the other palm (flat hand, fingertips, heel of the hand, a drag across the palm, a fist), with the same timing. A signed word is the stamped word played on the hand, and it can be felt as well as seen, so it works in the dark.
+
+### Grammar
+
+**Alignment** is tripartite: the agent of a transitive verb, its object and the subject of an intransitive verb are each marked differently. The agent takes a heel strike, *-eg*; the object a toe tap, *-et*; the intransitive subject nothing.
+
+**Order** is object, verb, agent; intransitive verb, subject. A drag before the verb, *rë-*, negates it. A question ends with a single scrape, *r*.
+
+**Rings.** Everyone in range feels a stamp, so there is no private message underfoot. A sharp stamp reaches a far listener twice: first as a quick jolt through the rock, then as a slower roll along the ground. The further away, the longer the gap between the two. A Gordër knows from the feel how far off the stamper stands. The grammar uses this. Each message opens with a **ring word** that says which distance it is for:
+
+| Ring word | Ring |
+|---|---|
+| \**bët* | the first ring: the near slopes |
+| \**bot* | the second ring: the next valley |
+| \**bobot* | the far ring: beyond the next valley |
+
+Listeners outside the named ring keep still and ignore it. The ring words are also the only second-person pronouns: "you" is "you of the second ring", \**bot-et*. Close to a stamper, inside sight, Gordër sign instead.
+
+**Turns.** A stamper cannot feel well while stamping. So every message closes with \**rob*, scrape and hop-landing, "over", and no one answers before it.
+
+**Ground.** Rock carries best; soaked soil worst. In the monsoon the range shrinks to a slope, and Gordër stamp from **speaking stones**, slabs of bedrock that are worn into hollows by generations of feet.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Bot. Tog-et dogot terot-eg. Rob.* | 2RING. salt-O leave.DONE human-A. OVER | To the next valley: the humans have left salt. |
+| \**Bobot. Teret rod. Rob.* | FARRING. crack.ONGOING bamboo. OVER | To the far ring: bamboo is cracking. |
+| \**Bët. Tog-et gëred! Rob.* | 1RING. salt-O take.CMD. OVER | Near slopes: take the salt! |
+| \**Bot-et rë-togot dëd-eg r. Rob.* | 2RING-O NEG-feel.DONE Gordër-A Q. OVER | Did the Gordër over there not feel you? |
+
+### Speech and use
+
+- **Keeping still.** A listener who is not addressed stands still, so as not to blur the ground. Moving during someone else's message is rude.
+- **The bamboo.** For centuries villagers have driven the Gordër off by burning bamboo so that it cracks and bangs. The proto-language names humans \**terot*, "crackers". A crack felt underfoot is painful, and \**teret* "is cracking" is also the warning to flee.
+- **Salt and quiet.** Where villages leave salt and keep quiet in certain seasons, the peace is sealed in signs: an interpreter signs the salt word and the hand flat on the ground, "quiet ground".
+- **Hop-landings.** A hop-landing outside a ring word or a warning is a challenge.
+
+**Kinship** is of the Omaha type: kin are reckoned through the father's line, and a mother's brother's son is called by the same word as the mother's brother.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**dëd* | a Gordër | "The pressed stamp" |
+| \**terot* | human | "Cracker" |
+| \**gëg* | father | |
+| \**tëd* | mother | |
+| \**teg* | mother's brother; his son | Omaha type |
+| \**ted* | sibling | |
+| \**tet* | child | |
+| \**dod* | grandparent | |
+| \**ret* | spouse | |
+| \**god* | the leg, the foot | |
+| \**tët* | hand | |
+| \**dog* | ground | |
+| \**gotod* | bedrock | |
+| \**doted* | speaking stone | |
+| \**reg* | mud | |
+| \**gor* | mountain | |
+| \**toreg* | waterfall | "The long rumble" |
+| \**tor* | water | |
+| \**ror* | rain | |
+| \**rod* | bamboo | |
+| \**rodod* | bamboo forest | |
+| \**toret* | a crack, a bang | |
+| \**gob* | thunder | |
+| \**tog* | salt | |
+| \**godet* | food | |
+| \**tër* | sun | |
+| \**dor* | the great moon; a month | (?) |
+| \**der* | the small moon | (?) |
+| \**det* | day | |
+| \**rer* | night | |
+| \**dedet* | go (\**dodot* went) | |
+| \**teded* | come | |
+| \**gered* | take | |
+| \**deget* | leave, put down | |
+| \**gedet* | eat | |
+| \**teget* | feel through the foot | |
+| \**dered* | stamp, speak | |
+| \**teter* | sign | |
+| \**teret* | crack | |
+| \**reteg* | hurt | |
+| \**degeg* | raid | |
+| \**geger* | flee | |
+| \**geteg* | climb | |
+| \**reder* | sleep | |
+| \**reged* | die | |
+
+**Loans.** The one human word all Gordër know is the word for salt, felt through the ground when villagers chant at an offering. Branch 115.1 signs the offering salt with a heel and a held press, copying the one long syllable of Family 1's \**xēs* (see [[langfam-461n-0234e|Family 1]]), to keep it apart from salt they take.
+
+### In the daughters
+
+- **Branch 115.1** (about 177,000, around 34°N 106°E), on the wet escarpment and its coast, stamps least: in soaked ground it signs most of its talk, and its ring words survive mainly as pronouns.
+- **Branch 115.2** (about 76,000, around 38°N 106°E), on high meadows near 2,800 m, stamps the most. Frozen ground carries far in winter, and it has a fourth ring, \**bobobot*.
+- **Branch 115.3** (about 47,000, around 37°N 106°E), on a coast of forest and fellfield, has worn the done pattern down to a single long gap.

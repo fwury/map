@@ -36,3 +36,192 @@ Its languages are not spoken aloud: they are carried by long calls, whistles and
 
 [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (68 % of its borders), [[langfam-473n-1479e|Family 30 (Mulpik 1)]] (32 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was never spoken in the human sense. The [[hanegawi]] cannot make the sounds of any Khēhol language. They talk in deep calls made on both the out-breath and the in-breath, in whistles, in knocks on wood, and close up in soft calls with touch and gesture. Scholars reconstruct it from the three living branches, from the few forest peoples who have quiet agreements with the Hanëgawi and have learned some of their calls, and from one knock copied by their old neighbours the Mulpik. Most of the grammar is clear; much of the vocabulary is uncertain. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Called | 9,000 years ago or more, around 50°N 148°E |
+| Homeland | cold, wet mountain forest at about 1,200 m, broadleaf on the lower slopes and conifer above; foraging in small family groups, for nuts, berries, roots, shoots and honey |
+| Typology | strings of call pulses with knocked particles between them; symmetrical voice; verb-final; three registers by range |
+| Signature | the disguised far register: long-range messages are made only of sounds the forest itself makes |
+| Neighbours then | the crow-people [[mulpik]] of the coastal mountain forests (Family 30 (Mulpik 1)); the humans of [[langfam-434n-1542e|Family 3]] arrived about 3,900 years ago |
+
+### Calls, whistles and knocks
+
+**Pulses.** A Hanëgawi word is a string of call pulses. Each pulse has one of four resonances, set by the shape of the huge throat and lips:
+
+| Letter | Resonance | Sound to a human ear |
+|---|---|---|
+| *u* | rounded, low | a hoot |
+| *a* | open | a deep bark or "whoa" |
+| *i* | narrow, high | a squealing hoot, almost a whistle |
+| *m* | lips closed | a hum, felt in the chest |
+
+Each pulse is made either on the **out-breath** (written plain) or on the **in-breath** (written with a grave accent: *ù à ì m̀*). The in-breath pulse is hoarser and quieter. A pulse is short or long (written double: *uu*, *àa*). That gives sixteen pulse types. Pulses are written with a middle dot between them: \**uu·àa* (a Hanëgawi). Most roots have two or three pulses, and the breath often swings out and in, as in a long panting call.
+
+**Knocks.** Hanëgawi knock on trunks and hollow logs with knuckles and palms. Knocks are never part of a root. They are the grammar: small particles placed between the calls. There are three:
+- *T*, a sharp knuckle knock;
+- *D*, a dull thud of the palm on hollow wood;
+- *R*, a roll, a fast flurry of knocks.
+
+**Whistles.** At middle range the lips whistle a word instead of calling it. The whistle keeps the pitch order of the resonances (*m* lowest, then *u*, *a*, *i*) and the breath direction, but loses their colour.
+
+**Touch.** Close up, a speaker does not knock. The particles are made as touches on the listener's arm or shoulder: *T* is a tap, *D* a firm press, *R* a stroke.
+
+### Nouns
+
+Nouns do not change for case. The plural repeats the last pulse: \**uu·m* (tree), \**uu·m·m* (trees). A possessor comes before the thing possessed, with nothing between: \**mm·u àa·i* (mother hand), "mother's hand".
+
+The grammar of roles is **voice**, of the kind linguists call symmetrical: no participant is marked by its own form. Instead, the first noun of the clause is its **pivot**, the one the clause is about, and a knock just after the verb says what part the pivot played:
+
+| Knock | Voice | The pivot is… |
+|---|---|---|
+| *T* | doer voice | the one who acts |
+| *D* | done-to voice | the one acted on |
+| *R* | place voice | the place where it happens |
+
+Any participant can be made the pivot, so no voice is "passive".
+
+### Verbs
+
+The verb comes last, then the voice knock, then the other particles:
+
+| Form | Meaning |
+|---|---|
+| plain verb | general, habitual: "she picks berries", "bears eat honey" |
+| last pulse repeated | going on: \**a·u* "go", \**a·u·u* "going" |
+| \**u·m* after the knock | done, completed |
+| \**m̀* before the verb | not |
+| \**ì* at the end | question: a short rising in-breath |
+
+### Pronouns
+
+| | |
+|---|---|
+| \**m·m* | I |
+| \**ì·m* | you |
+| \**a·m* | he, she |
+| \**m·u·m* | we, our family group |
+| \**ì·u·m* | you all; another family group |
+
+There is no pronoun for strangers. Other peoples are named by their kind.
+
+### Word order
+
+The pivot, then the other participants, then the place, then the verb, its voice knock and its particles. Adjectives and numbers follow the noun. Direction words are nouns that stand before the verb. Directions run by the slope, as everywhere in mountain forest: \**ì·ìi* upslope, \**ù·ùu* downslope, \**a·aa* across the slope.
+
+### The three ranges
+
+The signature of the family is a grammar of range. What can be said depends on how far it must carry.
+
+- **Near** (within reach): soft calls, gestures and touch. The full language.
+- **Middle** (across a clearing or a ravine): loud calls or whistles, with knocks as particles. Still the full language, but kept short.
+- **Far** (from one ridge to the next, kilometres away): the **disguised register**. It is made only of sounds the forest makes by itself: the drumming of a woodpecker (*R*), the thud of a falling branch (*D*), an owl's hoot (\**uu·uu*), the moan of wind (\**m·ùu·m*). The timing is kept uneven, as natural sounds are. It has no free grammar, only about sixty fixed messages, each a short sequence: "R – D" means "hunters below; stay high". To a human hunter, the far register is the noise of the woods.
+
+The register grew from the oldest fact in Hanëgawi history: they have always been hunted. A loud call tells a hunter where a Hanëgawi stands. A woodpecker tells them nothing.
+
+**The one open signal.** One knock is never disguised: \**T T T*, three sharp, evenly spaced knocks, the warning "danger, flee". A message meant only for kin is hidden; a warning is for every creature in the forest. The Mulpik copied it as \**ǂɤ³¹ ǂɤ³¹ ǂɤ³¹* (see [[langfam-473n-1479e|Family 30]]).
+
+**Darkness** does not matter to calls and knocks, but the near register's gestures fail at night. Night speech uses touch alone, and its particles are pressed into the listener's arm.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**A·m i·ù·i i·à T u·m.* | 3SG berry pick DOER DONE | She picked berries. |
+| \**I·ù·i a·m i·à D u·m.* | berry 3SG pick DONE.TO DONE | The berries, she picked them. |
+| \**Ì·i·ì ù·ùu a·u·u T ì?* | human downslope go-ON DOER Q | Are the humans going down the slope? |
+| \**Àa·uu mm·a à·ì·ì R.* | hollow.log father knock-ON PLACE | Father is knocking on the hollow log (it is there that he knocks). |
+| *R – D – uu·uu* | (far register) woodpecker, branch, owl | Hunters on the lower slope; keep high until dark. |
+
+### Speech and use
+
+- **The in-breath of the dead.** Ghosts are believed to call only on the in-breath, \**ù·m·ù* ("the inhaled one"). A long string of in-breath pulses at night is unlucky, and at night the living swing their calls out-breath, even where the grammar would allow the in-breath.
+- **Touch as courtesy.** In near speech the listener answers each particle with a touch back. A listener who does not return the touch has stopped listening, and the speaker falls silent.
+- **Silence in the group.** Inside a family group, most talk is near talk. A loud call near the group's sleeping place is rude, because it gives the place away. Children are taught to whistle before they are taught to call.
+- **Greeting another group.** Two groups meeting at a ridge exchange their group names in the middle register, then each repeats the other's, then both fall silent for a while before coming closer.
+- **With other peoples.** Hanëgawi do not speak to hunters. With the few forest peoples who have agreements with them, contact runs through a handful of signs and through gifts left at agreed trees. A knock pattern left unanswered at such a tree means the agreement still holds.
+
+**Kinship** is of the Eskimo type, the one that suits small family groups: the lineal kin (mother, father, brother, sister) have their own terms, while all aunts and uncles share two terms and all cousins share one. Kin terms end in *u* for females and *a* for males. **Colours** have three terms: dark, pale, and ruddy (the colour of red Hanëgawi hair).
+
+### Vocabulary
+
+The vocabulary is that of mountain foragers in cold, wet forest. It has words for snow, nuts, honey and the slope, and no inherited words for fields, herds or the sea.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**uu·àa* | a Hanëgawi | "Great-call" |
+| \**u·i* | family group | |
+| \**ì·i·ì* | human | "The shrill ones" |
+| \**a·à·a* | dog | The bark itself |
+| \**i·mm* | Mulpik, crow-person | |
+| \**mm·u* | mother | |
+| \**mm·a* | father | |
+| \**u·mm·u* | aunt (either side) | |
+| \**u·mm·a* | uncle (either side) | |
+| \**ìi·u* | sister | |
+| \**ìi·a* | brother | |
+| \**a·ìi* | cousin | Either sex |
+| \**i·i* | child | |
+| \**uu·mm* | grandparent | |
+| \**m·àa·m* | mate | |
+| \**àa·i* | hand; five | |
+| \**à·u* | foot | |
+| \**i·ù* | eye | |
+| \**m·à* | mouth | |
+| \**u·m·u* | hair, pelt | |
+| \**uu·m* | tree | |
+| \**uu·m·uu·m* | forest | "Tree-tree" |
+| \**àa·uu* | hollow log, knocking tree | |
+| \**m·i* | nut | |
+| \**i·ù·i* | berry | |
+| \**mm·ù* | root, tuber | |
+| \**i·ii·m* | honey | |
+| \**a·ì* | deer | |
+| \**uu·uu* | owl | |
+| \**i·àa* | woodpecker | |
+| \**ùu·m* | water | |
+| \**ùu·m·a* | stream | |
+| \**à·m* | stone | |
+| \**àa·u·àa* | mountain, ridge | |
+| \**ì·ìi* | upslope | |
+| \**ù·ùu* | downslope | |
+| \**a·aa* | across the slope | |
+| \**ìi·m* | snow | |
+| \**i·m·i* | rain | |
+| \**m·ùu·m* | wind | |
+| \**ii·àa* | sky | |
+| \**aa·i* | sun | |
+| \**uu·i* | the great moon; a month | |
+| \**u·ì·u* | the small moon | (?) |
+| \**aa·a* | day | |
+| \**mm·à* | night | |
+| \**ì·i·aa* | fire | "Human-light": only hunters make it |
+| \**ù·m·ù* | ghost | "The inhaled one" |
+| \**mm·i* | dark | |
+| \**ii·a* | pale | |
+| \**à·i·a* | ruddy | |
+| \**a·u* | go | |
+| \**u·a* | come | |
+| \**ì·a·ì* | climb | |
+| \**i·à* | pick, gather | |
+| \**m·a* | eat | |
+| \**mm·ù·mm* | sleep | |
+| \**ì·ii* | see | |
+| \**u·ìi* | hear | |
+| \**àa·aa* | call, speak | |
+| \**à·ì* | knock | |
+| \**m·mm·ù* | hide | |
+| \**ù·mm* | die | |
+| \**u* | one | \**u·u* two, \**u·u·u* three, \**u·u·u·u* four |
+
+**Loans.** The Hanëgawi cannot copy the words of other peoples, so their loans copy sounds, not words. The best known is the hunters' dog-call: Branch 92.1 calls a hunting dog \**ki·pi* in a two-note whistle, a copy of the call Family 3 hunters give their dogs, which is their word for dog, \**kipi* (see [[langfam-434n-1542e|Family 3]]). Loans out are the warning knock taken by the Mulpik (above).
+
+### In the daughters
+
+- **Branch 92.1** (about 363,000, around 49°N 145°E) holds the broadleaf forest at about 1,000 m. In both sub-branches, **92.1.1** (205,000) and **92.1.2** (158,000, around 51°N 148°E), farmers now surround the forest, and the far register has grown to several hundred messages, including the sounds of axes and cartwheels, which a human now hears as other humans at work.
+- **Branch 92.2** (about 197,000, around 48°N 151°E) lives in wet conifer forest at about 1,600 m. Deep snow muffles knocks for half the year, so whistles have taken over the particles, and the in-breath and out-breath pulses have merged in whistling. **92.2.2** (about 3,400, near 2,000 m) keeps a winter language of touch alone, used in the snow-dens.
+- **Branch 92.3** (about 39,000, around 50°N 151°E), in dry broadleaf forest, knocks the most: its knocks carry best in dry wood, and some content words have become knock patterns.

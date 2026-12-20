@@ -40,3 +40,110 @@ Its languages are not spoken aloud: they are carried by mind-coupling. They cann
 
 It survives as a relic pocket inside the range of [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]].
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was neither spoken nor signed. The [[senahip]] have no voices and almost no solid body. They talk by coupling with the mind of another and placing images, sounds and words directly into what the other sees and hears. To the one who receives it, a showing is indistinguishable from seeing and hearing. It is the hardest of all families to reconstruct. What survives is a set of recurring **shown sounds** (sounds no throat makes, which the Senahip bind to images as names), a stock of recurring images, and a grammar of how scenes are shown. The evidence is the accounts of the desert peoples among whom each of the five branches lives, who have written down the "spirit names" they heard in the mind, and of a handful of thaumaturgists. Doubtful forms are marked (?).
+
+| | |
+|---|---|
+| Shown | 9,000 years ago or more, around 38°N 101°W |
+| Homeland | cold, very dry desert and scrub woodland around bright springs and mirage country |
+| Typology | scene-composing: a "word" is a shown sound bound to an image; roles are shown in the scene, not marked; scenes in sequence for time, overlaid for cause |
+| Signature | viewpoint as grammar: every scene is shown through someone's eyes, and the choice of eyes carries person and source of knowledge together |
+| Neighbours then | probably the ancestors of the [[nukhkhe]] of [[langfam-129n-1271w|Family 63 (Nukhkhē 5)]], and older desert peoples whose languages are lost; the human herders of [[langfam-307n-0948w|Family 15]] arrived about 3,100 years ago |
+
+### Showing
+
+**Shown sounds.** The Senahip name things with sounds that exist only in the listener's mind: long sighing tones, chimes, a dry rustle, voiced breath. Desert peoples write them with long, breathy vowels, and scholars follow them, with a circumflex on each vowel and *hh* for a long breath: \**hhâl* (a Senahip), \**îlâ* (a bright spring). Each shown sound comes bound to an image, and the pair is the unit of the language. The forms here are only the listeners' approximations.
+
+**Range and dark.** Accounts agree that a Senahip is near when it shows; its range is not known. Darkness makes no difference, since a scene shown at night is seen as if in daylight. Accounts differ on whether one Senahip can show to several minds at once. Nothing is written: the language is recorded only in the retellings of those who received it.
+
+### Grammar
+
+**Viewpoint.** Every scene is shown through a set of eyes, and there is no neutral way to show anything. The viewpoints are the family's grammar of person and source at once:
+
+| Viewpoint | How the scene looks | Meaning |
+|---|---|---|
+| mine | as the Senahip saw it, from where it stood | I saw this; first-hand |
+| yours | as the listener would see it, from where they stand | you; what you will see, should do, may meet |
+| no one's | from above, with no edge of a watcher | what is known to all; always so |
+| another's | with the edge of another's chosen form at the rim | another showed me this; reported |
+| faded | dim and washed, as if seen through thin air | long ago; shown by one who has since faded |
+
+**Clarity.** A sharp scene is certain. A hazy scene is a guess, a fear or a possibility. Clarity is graded, and with it the speaker's certainty.
+
+**Sequence and overlay.** Scenes shown one after another happened in that order. A scene laid translucent over another means that one follows from the other: "if", "because", "where".
+
+**Roles.** Who did what is shown, not marked: the one who moves toward the other acts, the one who stays still undergoes it.
+
+**Negation.** A scene is shown and then wiped away: "not so".
+
+**The seam.** A Senahip can show a scene with a thin border around it, a seam where it meets what the listener really sees. The seam says "this is shown, not there". Scholars count it as grammar, since its absence changes the meaning: a seamless scene claims to be real.
+
+**What is not there.** No colour words are known: colour is shown, not named. Numbers too are shown, as so many things in the scene. No kin terms are known. The unit the accounts describe is the **spring group**, the Senahip of one spring.
+
+### Examples
+
+| Shown sounds | Viewpoint and manner | Translation |
+|---|---|---|
+| \**hhâl âlô îlâ* | mine; sharp; seamed | I drifted to the bright spring. |
+| \**nûhh lîn* | yours; hazy; seamed | You may meet a human coming. |
+| \**hhâl hhîl* over \**hûn* | no one's; sharp; overlaid | On thinning ground, we fade. |
+| \**hôsâ wîl*, then wiped | another's; seamed | There is no water in the mirage, they showed me. |
+
+### Speech and use
+
+- **The seam is honesty.** Showing a scene without the seam to someone who does not know the Senahip is deceit. The many stories of desert spirits who tempt travellers with false water are, scholars think, stories of seamless showings.
+- **The chosen form.** A Senahip shows itself to others in whatever form it chooses, its **guise**, \**wîsâ*. Among themselves, to show one's true form, a ripple in bright air, is intimate. To strangers a Senahip shows a guise, and keeps the same one, which serves as its name.
+- **Greeting.** Two Senahip of different springs greet each other by each showing their own spring.
+- **Other peoples.** With other peoples, a Senahip shows words in the listener's own language, so it needs no interpreter. Family 15's speakers keep a fixed frame for whatever reaches them this way, \**Ćelmesk, voŋkugesk* "Shown, not said" (see [[langfam-307n-0948w|Family 15]]), and call the Senahip \**ćelmuŋk*, "one who shows". How a Senahip takes in an answer is not known; the accounts say it answers what was said aloud.
+
+### Vocabulary
+
+| Shown sound | Meaning | Image bound to it |
+|---|---|---|
+| \**hhâl* | a Senahip | a ripple in bright air |
+| \**ôwê* | spring group | a spring with ripples above it |
+| \**wîsâ* | guise, chosen form | a figure that changes as it is watched |
+| \**sêlû* | any solid being | a heavy shadow |
+| \**nûhh* | human | a dark upright shape |
+| \**nôl* | herd beast | a herd seen from above |
+| \**îlâ* | bright spring | glitter on water at noon |
+| \**wîl* | water | |
+| \**hôsâ* | mirage | water lying on the sand |
+| \**yêhhô* | ground that holds | air shimmering over the ground |
+| \**hûn* | ground that thins | grey ground under flat light |
+| \**sâ* | sand | |
+| \**hhô* | stone | |
+| \**sîwê* | scrub | |
+| \**lûlâ* | tree by a spring | |
+| \**wêhh* | bird | |
+| \**lôl* | sun | |
+| \**nêl* | the great moon | (?) |
+| \**nîl* | the small moon | (?) |
+| \**wâhh* | wind | |
+| \**lâw* | heat haze | |
+| \**yîl* | fire | |
+| \**sûhh* | night | |
+| \**âlô* | drift, go | |
+| \**lîn* | come | |
+| \**nâw* | hold together, be whole | |
+| \**hhîl* | fade; die | a form thinning to nothing |
+| \**sôhh* | show, couple with a mind | |
+| \**hêw* | see | |
+| \**hûhh* | hear | |
+| \**îhh* | the seam | a thin bright border |
+| \**sâsâ* | many | |
+
+The two kinds of ground are the Senahip's own terms for what keeps them alive. The thaumaturgists equate "ground that holds" with mana-rich ground; to the Senahip it is the ground where they do not fade.
+
+**Loans.** A shown sound can be any sound at all, so the Senahip borrow words whole and exactly. Branches 114.1 and 114.2 name the horse \**kweld*, Family 15's own word (see [[langfam-307n-0948w|Family 15]]), shown just as a herder says it.
+
+### In the daughters
+
+- **Branch 114.1** (about 115,000, around 38°N 103°W), in scrub woodland among herders and farmers, shows words in Family 15's languages so often that many of its shown sounds have been replaced by herders' words.
+- **Branch 114.2** (about 109,000, around 35°N 106°W), among irrigated fields, has split "yours" into a viewpoint for commands and one for warnings.
+- **Branch 114.3** (about 30,000, around 34°N 102°W), in cold desert, keeps the oldest shown sounds; desert peoples there call them "the old names".
+- **Branch 114.4** (about 29,000, around 35°N 103°W) is said to show without the seam to its own kind, and to keep the seam only for strangers.
+- **Branch 114.5** (about 17,000, around 36°N 100°W), the smallest, uses the faded viewpoint for everything past.

@@ -37,3 +37,126 @@ Its languages are not spoken aloud: they are carried by crest colour and movemen
 
 [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (58 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (23 % of its borders), [[langfam-150s-0568w|Family 91 (Hirkhē 3)]] (8 % of its borders), [[langfam-135s-0536w|Family 160 (Hirkhē 5)]] (5 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was neither spoken nor signed with the hands. The [[talin]] have no voice beyond a hiss. They talk with the crest of long, scaled plumes on the head, which can shift through a range of colours and move in many ways. Only a handful of outsiders have learned to read it, most of them Yappakhkhē interpreters, and the reconstruction rests on their accounts and on comparing the four living branches. Doubtful forms are marked (?).
+
+| | |
+|---|---|
+| Displayed | 9,000 years ago or more, around 21°S 58°W |
+| Homeland | dry, rocky uplands of basalt and old lava flows, hot and cold desert and steppe, with hoodoo valleys of standing rock; hunting and foraging |
+| Typology | polysynthetic: one crest display packs the verb and its participants; direct–inverse; topic hue first, then the movement |
+| Signature | hue reference: each participant is given a colour when it is introduced, and afterwards a flash of that colour alone refers to it |
+| Neighbours then | the four-handed [[yappakhkhe]] of the canyons ([[langfam-229s-0615w|Family 43]]); the [[hirkhe]] of [[langfam-150s-0568w|Family 91 (Hirkhē 3)]] and [[langfam-135s-0536w|Family 160 (Hirkhē 5)]] |
+
+### Hues and movements
+
+The crest has two channels. **Colour** changes slowly, over about a breath. **Movement** is fast. Scholars write hues as vowels and movements as consonants:
+
+| Hue | Colour | | Movement | Crest |
+|---|---|---|---|---|
+| *ā* | gold | | *f* | fanned: plumes spread |
+| *ē* | green | | *l* | laid flat |
+| *ī* | blue-violet | | *r* | rippled, base to tip |
+| *ō* | red | | *s* | swept to one side |
+| *ū* | umber | | *z* | quivering |
+| *å* | pale | | *n* | raised erect |
+| *ø* | dark | | *th* | tossed back |
+
+A **noun** is a hue held while the crest makes one or two movements: \**īf* (a Talin: blue-violet, fanned), \**ūl* (a human: umber, laid flat, "the flat-crested"). A **verb** is a movement, or a string of two, made in whatever hue the crest holds at the time. A hue held still with no movement is a colour word.
+
+**Range and dark.** Colour flashes can be read far across sunlit rock; movements only at a few paces. Far talk is colour alone. At night hues cannot be seen, and movement only close up in bright moonlight, so night talk is short. The one night signal is the hiss, an alarm. Talin are cold-blooded, and at dawn their crests are dull and slow.
+
+### Grammar
+
+**Hue reference.** When a participant is introduced, its noun's hue becomes its tag. After that, a short flash of that hue alone means "it". Two participants who share a hue cannot both keep it: the second is re-tinted to a free hue, which it keeps until the talk ends. Pale (*å*) always means the speaker and dark (*ø*) the listener, so five hues are left for other participants. Family 43 keeps track of people by placing them in space; the Talin keep track of them by colour.
+
+**The verb display.** A clause is one display: the hue flashes of its participants, highest-ranked first, then the verb. The ranking is: speaker, listener, Talin, other living beings, things. If the higher-ranked participant acts on the lower, the display is **direct**. If the lower acts on the higher, a toss, *th-*, comes before the verb: the **inverse**. "I see him" and "he sees me" show the same hues in the same order; only the toss differs.
+
+**Endings.** A quiver after the verb, *z*, means done. Laying the crest flat, *l*, means not. Holding the crest raised at the end, *n*, asks a question.
+
+**Colours.** Eleven terms: the seven crest hues held still, and four colours the crest cannot make, named by blending two hues: \**øå* grey, \**ōå* pink, \**ōā* orange, \**īå* pale sky-blue.
+
+**Directions** run by the old lava flows: \**øsn* "upflow", toward the vents, and \**øsl* "downflow".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ūl. Ū rn z.* | human. UMBER come DONE | A human came. |
+| \**Å-ū fs.* | 1-UMBER see | I see him (the human). |
+| \**Å-ū th-fs.* | 1-UMBER INV-see | He sees me. |
+| \**Ø-ū th-fs l n.* | 2-UMBER INV-see NOT Q | Didn't the human see you? |
+
+### Speech and use
+
+- **Speaking is bowing.** To be read, a Talin lowers its head and presents the crest. The listener watches the crest, never the eyes. Raising the head and meeting another's eyes is the stare that freezes prey and attackers alike; among Talin it is the gravest threat. Whether it holds another Talin is not recorded, but Talin behave as if it does.
+- **Tints are courtesy.** Re-tinting someone a listener has already tinted is a correction, and rude. Giving a guest one's own favoured hue is an honour.
+- **Fading out.** A speaker ends by letting the crest settle to its resting colour. Changing colour again before the other has settled interrupts them.
+- **Other peoples.** Talin have been hunted for centuries, often by hunters who blindfold themselves or use mirrors, so a blindfolded stranger can never be spoken to. Contact runs through Yappakhkhē interpreters, who can read the crests and sign the canyon trade sign.
+
+**Kinship** is generational (Hawaiian) and built on the clutch: all of one's own generation are clutch-mates, \**ōs*; all of the elder generation are \**ōr*.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**īf* | a Talin | The greeting display |
+| \**ūl* | human | "Flat-crested" |
+| \**ēz* | Yappakhkhē | "Quivering": the four hands |
+| \**āth* | Hirkhē | |
+| \**ōr* | parent; anyone of the elder generation | |
+| \**ōs* | clutch-mate: sibling, cousin | |
+| \**ōth* | child | |
+| \**ōrn* | grandparent | |
+| \**īz* | mate | |
+| \**ål* | egg | |
+| \**ås* | ghost | |
+| \**īrf* | crest | |
+| \**øz* | eye; the stare | |
+| \**ōl* | blood | |
+| \**ūn* | hoodoo, standing rock | |
+| \**ūs* | canyon | |
+| \**øl* | basalt | |
+| \**øs* | lava flow | |
+| \**ās* | sand | |
+| \**ūz* | dust | |
+| \**īr* | water | |
+| \**ōz* | fire | |
+| \**ēf* | grass | |
+| \**ēn* | tree | |
+| \**ār* | prey animal | |
+| \**ūr* | herd beast | |
+| \**āf* | sun | |
+| \**ān* | day | |
+| \**øn* | night | |
+| \**īn* | sky | |
+| \**ån* | the great moon | |
+| \**åz* | the small moon | (?) |
+| \**rn* | come | |
+| \**rs* | go | |
+| \**fs* | see | |
+| \**nz* | stare, hold with the eyes | |
+| \**fr* | display, speak | |
+| \**zf* | know | |
+| \**thr* | eat | |
+| \**sz* | hunt | |
+| \**thz* | bite, kill | |
+| \**ls* | flee | |
+| \**lz* | hide | |
+| \**fl* | bask | |
+| \**ll* | sleep | |
+| \**lth* | die | |
+| \**lr* | lay eggs | |
+| \**sf* | give | |
+| \**nr* | climb | |
+
+**Loans.** Talin cannot copy a hand sign with the crest, so loans are calques. The proto-language named the Yappakhkhē by their quivering hands. Branch 127.1 uses one Yappakhkhē sign itself, \**nux* "water" (see [[langfam-229s-0615w|Family 43]]), made with the hand and only to outsiders. Loans out: Family 43's Branch 43.5 has signs for the colours and movements of Talin crests.
+
+### In the daughters
+
+- **Branch 127.1** (about 151,000, around 21°S 59°W), the largest, lives among irrigated fields, herds and basalt. It has reduced hue reference to three free hues and marks more with movement.
+- **Branch 127.2** (about 22,000, around 23°S 59°W), in some of the driest desert anywhere, talks most by colour alone, at long range.
+- **Branch 127.3** (about 20,000, around 21°S 60°W) lives in cold, wet basalt country above 3,000 m. Cold dulls the crest for much of the day, and its speakers talk in short bursts at midday. Its dull hues have merged into four.
+- **Branch 127.4** (about 660, around 19°S 58°W), in hot desert, is nearly gone; its few speakers also use the hand signs of the canyon trade.

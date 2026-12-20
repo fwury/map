@@ -35,3 +35,184 @@ Its languages are not spoken aloud: they are carried by growls and rumbling call
 | 96.5 | 39,000 | 10°S 111°W | 1 |
 | 96.6 | 4,900 | 7°S 109°W | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. The [[jerin]] have voices, but not Khēhol voices: their throats make growls, coughs, hisses and low rumbling calls, and no vowels in the human sense. Their language is built from these. Other peoples cannot reproduce it, and very few understand it, so the reconstruction rests almost wholly on comparing the six living branches, recorded by a handful of forest interpreters. The grammar is fairly clear; the vocabulary is thin, and doubtful forms are marked with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 7°S 113°W |
+| Homeland | hot, very wet lowland rainforest, with mangrove deltas on the coast; night hunting of forest game, alone or in small family groups |
+| Typology | fusional: growl stems change by force; ergative; verb–object–subject, with a ground word first |
+| Signature | ground-owner marking: every clause names whose territory it happens on |
+| Neighbours then | probably the ancestors of the [[nukhkhe]] of [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] to the north-west; the humans of [[langfam-009s-1129w|Family 2]] arrived about 4,100 years ago |
+
+### Sounds
+
+**Units.** Jerin words are strings of six sounds, written with consonant letters because none of them is a vowel. Scholars call them units rather than consonants: each is a whole gesture of the throat and mouth.
+
+| Letter | Unit | How it is made |
+|---|---|---|
+| *r* | growl | voiced, deep in the throat, mouth half open |
+| *ŕ* | snarl | a growl with the lips drawn back; higher and harsher |
+| *m* | rumble | voiced, mouth closed; very low |
+| *h* | chuff | a short huff through the nose |
+| *k* | cough | a sharp burst from the chest |
+| *x* | hiss | breath forced through the teeth; a spit |
+
+Most roots have two or three units: \**hŕm* (eye), \**xmr* (river). There are no vowels anywhere, and nothing to separate the units except their own onsets.
+
+**Force.** Each unit can be made with three grades of force. Force is grammar, not emphasis:
+
+| Grade | Written | Use |
+|---|---|---|
+| light | plain: \**rk* | nouns; verbs that are going on or habitual |
+| full | first unit doubled: \**rrk* | verbs that are done |
+| heavy | dot under the first unit: \**ṛk* | commands, threats and warnings |
+
+So one verb root gives \**rk* "goes, is going", \**rrk* "went" and \**ṛk* "go!". This is why scholars call the language fusional: aspect and mood are carried by the shape of the stem itself.
+
+**Range.** Words built on *m* carry furthest. The night rumble, a long rumbling call made at dusk by each adult on its own ground, can be felt rather than heard by humans a kilometre away. Darkness does not matter: the Jerin hunt and talk at night.
+
+### Nouns
+
+Nouns do not change for number. Possession puts the thing possessed first and the owner second: \**mr hr* (ground 1SG), "my ground". A heavy noun does not exist: force belongs to verbs.
+
+Alignment is **ergative**: the agent of a transitive verb takes the clitic \**=k*, a short cough, while the object and the subject of an intransitive verb are unmarked. "I went" and "he ate *me*" treat "I" and "me" alike.
+
+### Verbs
+
+Besides force, verbs take a prefix of negation, a hiss \**x-*, and a question, a double chuff \**hh* at the end of the clause. There is no tense beyond the force grades.
+
+### Pronouns
+
+| | Singular | Plural (a family group) |
+|---|---|---|
+| 1 | \**hr* | \**hrr* |
+| 2 | \**rh* | \**rhh* |
+| 3 | \**kr* | \**krr* |
+
+The plural doubles the last unit. Jerin rarely live in groups larger than a family, and there is no inclusive "we".
+
+### Word order and the ground
+
+Every clause begins with a **ground word**, which says whose territory the event happens on. Then come the verb, the object and the subject (or agent with \**=k*).
+
+| Ground word | Meaning |
+|---|---|
+| \**km* | on my ground |
+| \**hm* | on your ground |
+| \**rm* | on another Jerin's ground |
+| \**mh* | on the ground of the dead: a dead Jerin's territory |
+| \**xm* | on no one's ground: rivers, deep swamp |
+| \**ŕm* | on taken ground: land cleared and held by other peoples |
+
+The ground word is the family's signature. Leaving it out is not ungrammatical in the daughters, but it is in every branch a mark of a child or a stranger. It decides much else: a heavy verb on one's own ground is a warning, the same verb on another's ground a challenge.
+
+**The ground of the dead.** When a Jerin dies, its territory is not taken at once. It stays "the dead one's ground" for a season, and the neighbours patrol its edges but do not hunt in it. Forest peoples who watched Jerin guard empty ground came to see them as guardians of the boundary between the living and the dead.
+
+**Directions** are reckoned from one's own territory: \**hmŕ* "denward", toward the den, and \**ŕmx* "boundward", toward the scent-marks at the edge.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Km rrk hr.* | my.ground go.FULL 1SG | I went (on my own ground). |
+| \**Rm hhkr mŕh kr=k.* | other's.ground eat.FULL pig 3SG=ERG | He ate the pig on someone else's ground. |
+| \**Km ṛxk rh!* | my.ground leave.HEAVY 2SG | Get off my ground! |
+| \**Mh x-rk hrr.* | dead's.ground NEG-go 1PL | We do not go onto the dead one's ground. |
+| \**Hm mk mŕh hh?* | your.ground be pig Q | Are there pigs on your ground? |
+
+### Speech and use
+
+- **Asking leave.** A Jerin at the edge of another's territory stops and gives three light coughs, \**k k k*, then waits. The owner answers with the night rumble or does not answer. Silence means "keep out".
+- **Force as courtesy.** On another's ground a guest speaks only in light and full force. One heavy word is enough to start a fight.
+- **Speaking of the dead.** On the ground of the dead, Jerin use light force only, even for things done, and never give the night rumble there.
+- **Mother and cubs.** Between a mother and her cubs the ground word is often left out, since they share one ground. This intimacy is the only place where it is dropped by adults.
+- **Other peoples.** Jerin do not speak to humans. A few forest peoples who honour them leave meat at the boundary marks, and interpreters among them know the ground words and the warning \**ṛxk*, which is the one Jerin word many forest people can recognise.
+
+**Kinship** is descriptive, of the type called Sudanese: kin are named by chaining basic terms, possessed first and owner second: \**kmh hmr* "mother's littermate". **Colours**: four terms, \**mxr* dark, \**hŕr* bright, \**xmk* cool (blue and green) and \**ŕkm* warm (red, orange and yellow). Like the great cats they descend from, Jerin see few hues, and the terms follow their eyes.
+
+### Vocabulary
+
+The vocabulary is that of night hunters of the rainforest and its deltas.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**rŕh* | a Jerin | |
+| \**xkŕ* | human | "Pelt-taker" (?) |
+| \**hmr* | mother | |
+| \**rmk* | mate; father | |
+| \**hŕ* | cub | |
+| \**kmh* | littermate | |
+| \**mr* | ground, territory | |
+| \**hŕm* | eye | |
+| \**kŕ* | claw | |
+| \**kx* | tooth | |
+| \**rx* | fur, pelt | |
+| \**rmx* | tail | |
+| \**hx* | nose | |
+| \**mhk* | tongue | |
+| \**ŕhm* | blood | |
+| \**rŕm* | tree | |
+| \**mrr* | forest | (?) |
+| \**xmr* | river | |
+| \**xr* | water | |
+| \**xhm* | rain | |
+| \**mxk* | mud | |
+| \**xŕm* | mangrove | |
+| \**kmr* | stone | |
+| \**hmk* | sky | |
+| \**ŕk* | sun | |
+| \**mrk* | night | |
+| \**ŕkh* | day | |
+| \**ŕmh* | the great moon; a month | |
+| \**ŕmk* | the small moon | (?) |
+| \**mrmr* | thunder | |
+| \**xŕk* | fire | |
+| \**hkm* | deer | |
+| \**mŕh* | pig | |
+| \**kŕh* | monkey | |
+| \**hxk* | bird | |
+| \**xmh* | fish | |
+| \**xkx* | snake | |
+| \**hmx* | ghost | |
+| \**mxr* | dark | |
+| \**hŕr* | bright | |
+| \**xmk* | cool: blue, green | |
+| \**ŕkm* | warm: red, yellow | |
+| \**hmŕ* | denward | |
+| \**ŕmx* | boundward | |
+| \**rk* | go | |
+| \**krm* | come | |
+| \**rxk* | leave, go away | |
+| \**mk* | be, stay | |
+| \**hkr* | eat | |
+| \**xkh* | drink | |
+| \**ŕhk* | hunt | |
+| \**ŕkr* | kill | |
+| \**hŕx* | see | Related to \**hŕm* "eye" |
+| \**mhr* | hear | |
+| \**hmh* | smell | |
+| \**rxm* | scent-mark | |
+| \**mhm* | sleep | |
+| \**mrx* | die | |
+| \**ŕrk* | climb | |
+| \**xrm* | swim | |
+| \**khm* | give | |
+| \**kŕm* | take | |
+| \**rmh* | call, speak | |
+| \**k* | one | Counting is by coughs: \**k k* two, \**k k k* three |
+| \**krŕ* | many | |
+
+**Loans.** Jerin take livestock, and Branch 96.1, nearest the farmers, names the goat \**mŕr*, a growled copy of Family 2's \**mbɛ̀ri-ka* (see [[langfam-009s-1129w|Family 2]]): the nasal became a rumble and the *r* a snarl. Loans out are not known.
+
+### In the daughters
+
+- **Branch 96.1** (about 244,000, around 3°S 112°W) lives in rainforest now cut by rice fields. Most of its ground is "taken ground", and it has split \**ŕm* into ground taken long ago (which Jerin cross freely) and newly taken ground (which they raid).
+- **Branch 96.2** (about 78,000, around 7°S 110°W), in drier forest, has lost the full grade: done and going on now share the light stem, and a cough after the verb marks the past.
+- **Branch 96.3** (about 73,000, around 5°S 116°W), in the wettest forest, keeps the proto system most fully, with all six ground words.
+- **Branch 96.4** (about 59,000, around 9°S 114°W), in hill forest at about 235 m, has a seventh ground word for the ground of a cub not yet grown.
+- **Branch 96.5** (about 39,000, around 10°S 111°W), at the drier edge of the forest, has turned the night rumble into a fixed roll-call: each adult's rumble has its own rhythm, used as a name.
+- **Branch 96.6** (about 4,900, around 7°S 109°W) lives on a dry forest coast. Its speakers swim in the deltas, and it has grown a set of hissed words, which carry better than rumbles over water.

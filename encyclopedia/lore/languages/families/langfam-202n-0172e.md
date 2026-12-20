@@ -38,3 +38,186 @@ Its languages are not spoken aloud: they are carried by chest drumming. They can
 
 It survives as a relic pocket inside the range of [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was drummed, not spoken. The [[pumiin]] have no head and no voice box. Their eyes and mouth lie in the upper chest, under a bony brow, and below them the chest holds resonating chambers that they strike with their hands and tune with the muscles of the chest wall. Drum language leaves good traces: drum phrases are formal and conservative, the three branches are still partly understood by one another, and the human drummers of Family 1 kept some old Pumiin drum habits. The reconstruction is firmer than for most relic families, though many words are doubtful (?).
+
+| | |
+|---|---|
+| Drummed | 9,000 years ago or more, around 20°N 17°E |
+| Homeland | warm, dry hill country of thornscrub and evergreen scrub, with desert to one side; foraging for seeds, roots, gourds and game, with some small gardens |
+| Typology | isolating: one beat, one meaning; nominative; free order, with the role of each word set by the beat it falls on |
+| Signature | metrical case: the subject falls on the downbeat of a bar, the object on its third beat |
+| Neighbours then | none known; whatever families lived around the hills have vanished. The humans of [[langfam-461n-0234e|Family 1]] arrived about 6,000 years ago |
+
+### Beats
+
+**Chambers.** The chest has three chambers that ring at different pitches. Scholars write them as vowels:
+
+| Letter | Chamber | Pitch |
+|---|---|---|
+| *i* | the small upper chamber, under the eyes | high |
+| *a* | the middle chamber | middle |
+| *u* | the deep chamber, at the base of the chest | low |
+
+**Strikes.** Each chamber can be struck three ways, and each strike can be open (the chamber rings) or damped (the chest wall tightens at once and mutes it):
+
+| Strike | Open | Damped |
+|---|---|---|
+| flat palm | *p* | *b* |
+| fingertips | *t* | *d* |
+| heel of the hand | *k* | *g* |
+
+A beat is one strike on one chamber: \**pa*, \**gu*, \**ti*. A **squeeze** of the chest wall while a chamber rings bends its note upward; it is written with an acute: \**pá*. Squeeze is contrastive, like a tone: \**ka* (father), \**ká* (the bony brow).
+
+**Chords.** Two hands can strike two chambers at the same moment with the same strike. A chord is written with both vowels: \**kau* (heel on middle and deep), \**tai* (fingertips on middle and upper).
+
+That gives 18 plain beats, 18 squeezed beats and 18 chords: a large inventory for a language of beats. Most words are one beat or two.
+
+**Range.** Open heel strikes on the deep chamber carry for kilometres across dry hills, further in the cool of night. Damped beats are for close talk. Darkness does not matter.
+
+### Nouns
+
+Nouns do not change form. There is no plural: number is given by numerals or left to context. A possessor beat comes before the thing possessed: \**du pa* (mother hand), "mother's hand".
+
+### Verbs
+
+Verbs do not change form either. Particles carry tense, aspect and mood, each on a weak beat:
+
+| Particle | Meaning | Position |
+|---|---|---|
+| \**dú* | done | after the verb |
+| \**bí* | will, intended | after the verb |
+| \**ga* | not | on the weak beat before the verb |
+| \**tiu* | question | a chord left ringing after the last bar |
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1 | \**ki* | \**kai* |
+| 2 | \**ti* | \**tai* |
+| 3 | \**pi* | \**pai* |
+
+The plurals are chords: the same strike on two chambers, "the voice doubled".
+
+### Word order: metrical case
+
+Pumiin is drummed in bars of four beats. Beat 1 is strong, beat 3 half-strong, beats 2 and 4 weak. The role of a noun is shown by where in the bar it falls:
+
+| Position | Role |
+|---|---|
+| beat 1 (the downbeat) | subject |
+| beat 3 | object |
+| beats 2 and 4 | the verb, its particles, adjectives |
+| the lead-in: one or two quick beats before a bar line | place or goal |
+
+Because the metre marks the role, the order of words is free across bars. The object may come in the first bar and the subject in the second, which puts the object first as the topic. Within the bar, the positions are fixed. A drummer who has nothing to put on a beat rests (written –). Bars are written between bar lines.
+
+On Earth no language marks case by metre, although drum and song languages follow metre closely. Scholars think the Pumiin system grew from beat itself: a chest drum cannot add endings to its words, but it can place them.
+
+### Numbers
+
+Counting is in fours, by the bar: \**bi* (1), \**ba* (2), \**bu* (3), \**bau* (4, "a bar"), \**bai* (16, "a line", four bars). Five is "a bar and one": \**bau bi*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**\| du gá bá dú \|* | mother(S) carry water(O) DONE | Mother carried water. |
+| \**\| – – bá gá \| du dú – – \|* | – – water(O) carry \| mother(S) DONE – – | The water, mother carried it. |
+| \**ka gu \| ki pá – bí \|* | hill(GOAL) \| 1SG(S) go – WILL | I will go to the hill. |
+| \**\| ti ga bá bú \| tiu* | 2SG(S) NOT water(O) drink \| Q | Haven't you drunk water? |
+
+### Speech and use
+
+- **Damped is polite.** Close talk is damped and quiet. Open strikes near someone are loud, public and rude, the way shouting is.
+- **Falling into the tempo.** A greeting is not a phrase but a tempo. The visitor drums a few bars, and the host answers in the same tempo. To agree is "to drum in someone's bar"; to quarrel is to drum against their metre.
+- **Listening.** A listener lays both hands flat on the chest, covering the chambers. Since the eyes sit just above them, a speaker can see at once who is listening and who has hands ready to answer.
+- **Hill calls.** Messages between hill camps use open deep strikes, and every common word has a fixed longer form for distance, so that words that drum alike are not confused.
+- **Other peoples.** Pumiin have been taken by slave raiders for centuries and speak to strangers rarely. Contact runs through the drum: the human drummers of Family 1's central branches play their own tones on log drums, and some Pumiin understand those drum phrases. This is the one shared channel between the two.
+
+**Kinship** is of the Crow type: kin are reckoned through the mother's line, and a father's sister's son is called "father", \**ka*, because he is a man of the father's line. **Colours**: five terms, white, black, red, yellow and one for green and blue. **Directions** follow the sun: sunrise, sunset, the sun side (south, where the sun stands at noon) and the shade side (north).
+
+### Vocabulary
+
+The vocabulary is that of foragers in dry scrub hills, rich in seeds, roots and thorns. It has no inherited words for the sea, for snow or for herds.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**pau* | a Pumiin | "The whole drum" |
+| \**tu* | person, of any kind | |
+| \**gi ka* | human | "Taker" (?) |
+| \**du* | mother, mother's sister | |
+| \**ka* | father; father's sister's son | Crow type |
+| \**gu* | mother's brother | |
+| \**ta* | sibling | |
+| \**pi ta* | child | |
+| \**gi* | grandparent | |
+| \**tú* | spouse | |
+| \**pa* | hand | |
+| \**kau* | chest, drum; voice | |
+| \**dí* | eye | |
+| \**ti ba* | mouth | |
+| \**ká* | brow | The bony ridge over the shoulders |
+| \**ka gi* | foot | |
+| \**bú ka* | heart | |
+| \**pí* | sun | |
+| \**pu* | the great moon; a month | |
+| \**pú* | the small moon | |
+| \**ti ti* | star | |
+| \**pi pa* | sky | |
+| \**pi pi* | day | |
+| \**gu gu* | night | |
+| \**pí ta* | sunrise, east | |
+| \**pí da* | sunset, west | |
+| \**pí bu* | the sun side, south | |
+| \**gu bu* | the shade side, north | |
+| \**ka gu* | hill | |
+| \**ku* | stone | |
+| \**ga ga* | sand | |
+| \**bá* | water | |
+| \**bá gu* | spring | |
+| \**ti pa* | rain | |
+| \**pi bi* | wind | |
+| \**ká ti* | fire | |
+| \**ti ki* | thorn | |
+| \**da ti* | scrub, bush | |
+| \**ti ka* | thorn fruit | (?) |
+| \**di da* | seed | |
+| \**gu bi* | root, tuber | |
+| \**gau* | gourd | |
+| \**tí pa* | honey | |
+| \**ki di* | lizard | |
+| \**pa ti* | gazelle | |
+| \**gu da* | ghost | |
+| \**ta tí* | luck | (?) |
+| \**pi ti* | white | |
+| \**gu ku* | black | |
+| \**ká bu* | red | |
+| \**tí ti* | yellow | |
+| \**du bi* | green, blue | |
+| \**pá* | go | |
+| \**pú* | come | |
+| \**gá* | carry | |
+| \**dá* | give | |
+| \**kú* | take | |
+| \**ba ki* | eat | |
+| \**bú* | drink | |
+| \**dí ta* | see | From \**dí* "eye" |
+| \**di bu* | hear, feel a beat | |
+| \**bu ta* | drum, speak | |
+| \**gu ta* | sleep | |
+| \**gu ká* | die | |
+| \**ka da* | dig | |
+| \**da ga* | sit | |
+| \**pa pá* | flee | |
+
+**Loans.** The herders of Branch 105.3 drum the word for cow as \**ká ga*, two beats with the first squeezed: a copy of the two syllables of Family 1's \**raša* (see [[langfam-461n-0234e|Family 1]]), learned from human herders. **Loans out:** Family 1's Branch 1.1 learned its drummed register around the Pumiin hills, and with it the Pumiin habit of answering a drummed message with the same phrase, to show it was heard right. Whether any of its drum phrases are Pumiin is not known.
+
+### In the daughters
+
+- **Branch 105.1** (about 270,000, around 23°N 17°E) holds the dry thornscrub and the desert edge. It keeps metrical case strictly and has added a second lead-in position for "from".
+- **Branch 105.2** (about 107,000, around 24°N 17°E) lives in wetter evergreen scrub at about 1,100 m and farms. It has lost the squeeze: squeezed beats became chords, so its words are longer. Its farmers notch the beats of important messages on sticks, the only Pumiin writing.
+- **Branch 105.3** (about 23,000, around 21°N 20°E) herds cattle and goats in thornscrub. It has three-beat bars, with no place for an object between the verbs, and marks the object with a damped chord before it instead.
