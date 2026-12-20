@@ -17,7 +17,7 @@ name will be coined in.
   power.
 - **Colonies.** Colonies, colonial provinces and trading posts founded by their overlord
   take the overlord's language as their state language. Where the colony was an older
-  state taken over by a charter company (69, 103, 169, 172), its own name survives as the
+  state taken over by a charter company (103, 169, 172), its own name survives as the
   state language and the overlord's officials use their own name for it beside it.
 - **Non-vocal majorities.** Where the majority cannot speak (Hapkap, Berepkhē), the state
   is named in the language of whoever keeps its records.
@@ -35,8 +35,8 @@ Counting each kind a state combines (most states combine two):
 
 | Kind | States |
 |---|---|
-| 1 One people, one tongue | 51 |
-| 2 Conquest elite | 13 |
+| 1 One people, one tongue | 50 |
+| 2 Conquest elite | 14 |
 | 3 Prestige of a fallen empire | 15 |
 | 4 Two co-equal languages | 27 |
 | 5 Many recognised, one working | 32 |
@@ -113,8 +113,7 @@ jargon (Zone 2) and the galley jargon of 67.
 
 ## Open questions
 
-Sent to the main session; answers will be folded in. Each entry's own **Questions** line
-says what it depends on.
+Round 2 with the main session is settled: each entry's **Settled** line records the answer. Questions about the religion drafts went to the religions session; the entries affected carry an **Open (religions session)** line, and their choices stand until it replies.
 
 ## States
 
@@ -141,7 +140,7 @@ says what it depends on.
 - Trade: 4.1.1 along the whole coast.
 - Recognised: 41.1.1 (the 180k seaport, 85 % 41.1.1), 6.1.1 (western marches), and each vassal's own tongue inside its own walls.
 - Note: The core is 100 % 4.1.1 and the empire 79 %, so the working language was never in doubt. What makes the state distinctive is its two old tongues from two different peoples. It claims Fallen empire 6, whose court spoke Family 4, so its edicts look back to that throne. Its state religion keeps its formulae in archaic Family 6, so births and deathbeds are handled in its western neighbours' ancestral tongue. The masks and the office voice fit together: a masked prefect is addressed the way a god is, and an official never says "I".
-- Questions: Did Fallen empire 6 write? If it did not, the Old Throne Tongue becomes Polity 2's own invention, about 700 years old, and the regime is 5 alone.
+- Settled: Fallen empire 6 did write. The Old Throne Tongue is its written court language, kept by Polity 2 and its ring.
 
 ### State 3: Polity 3 (empire, north Ēkudō)
 **State language:** 10.6.1 · **Regime:** 3 (fallen empire) + 5 (many recognised) + 11 (cross-species)
@@ -164,7 +163,7 @@ says what it depends on.
 - Learning: Retachiw, at the temple schools of the capital.
 - Recognised: 5.1.3 (the western provinces, 18 %), in local courts and tax rolls.
 - Note: The core and every city speak 2.2.1, and the empire calls itself the heir of Fallen empire 8, whose Family 2 court sat on land that now speaks 2.2.1; its clerks keep that court's style as proof of the claim, the way a successor keeps the regalia. The 5.1.3 provinces were taken from Family 5 country (the same people whose homeland gave the empire its religion), so they keep their tongue in local business. The rule that no judge may be local makes the law-courts the most foreign place in the empire: judges arrive speaking a 2.3.2-coloured 2.2.1, memorise the cases and rule from memory. Its capital, a 508,000-strong mana-well city, is an academy candidate.
-- Questions: Which neighbour supplies the judges? I propose Polity 100 (famous memory of judgements); the alternative is Polity 29 (same language, women-only office).
+- Settled: the judges come from Polity 100, the sea chieftaincy with no written law and a famous memory of judgements. They hear cases in their own 2.x speech, with the empire's clerks writing the rulings down.
 
 ### State 5: Polity 5 (empire, southeast Ēkudō)
 **State language:** 12.1.2 · **Regime:** 2 (conquest elite) + 5
@@ -175,7 +174,6 @@ says what it depends on.
 - Liturgy: the mourning cult has no liturgical language and laments in the vernacular, but the dead god's names and titles are only ever said in the form the first mourners used, an older 12.1 that the priests teach by rote.
 - Recognised: 4.5.1, 4.2.1, 4.2.2 (provincial courts); 12.1.1 (the cult's homeland district, 15 % of the empire).
 - Note: Half the empire speaks Family 4 (4.5.1 alone is 19 %), but the theocracy grew from the Family 12 farmers who live on and around the fallen god's body, and the court has never spoken anything else (`court differs`). The mourners hold that a name not spoken in its first form is a name half-taken, so the god's titles are the one fixed piece of language in the state. The herder provinces are left their own tongues and their own judges; the empire asks for tribute, horsemen and mourners, not for speech. The 9 % Oruinkhē in the core are prized as gate-keepers and lament-singers, but speak 12.1.2 like their neighbours.
-- Questions: Academy candidate (third in this group): a great empire with a priesthood that already keeps fixed old forms.
 
 ### State 6: Polity 6 (maritime empire, northwest Ēkudō)
 **State language:** 7.1.1 · **Regime:** 1 (one people, one tongue) + 5 (many recognised)
@@ -198,7 +196,7 @@ says what it depends on.
 - Learning: Retachiw. Academy candidate: the old lake country, with the Lake Courts and their learned register inside the core.
 - Recognised: 11.1.1, 11.2.1, 11.1.3, 11.2.2 (Berkapkhē, 54% of the empire); 22.1.1 (Lake Courts) and their learned register; 42.x (Alawankhē, 6% of the core).
 - Note: A human court speaking 1.1.1 (31% of the empire, 49% of the core) rules a realm in which Berkapkhē are 54%: a conquest elite at the scale of the empire, though not in its core. The silent council is a written diglossia: councillors write their arguments on tablets in the ward-script, a tongue nobody speaks at home, so every word is already a record and nothing can be overheard. The old imperial heartland now speaks Berkapkhē 11.1.1, so the empire claims a dead crown whose country no longer speaks its tongue. Berkapkhē subjects trust bound speech, not writing, and the empire's compromise is a tablet read aloud in full before horn-witnesses, since a binding broken off before its last word binds no one.
-- Questions: The Wardens draft says the human empire on the Wardens' home ground 'no longer privileges the faith', but the data has Polity 7 favouring Tradition 14. Which holds?
+- Open (religions session): The Wardens draft says the human empire no longer favours the faith; the data has Polity 7 favouring Tradition 14, and that is followed here. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 8: Polity 8 (Gulikhē delta empire, southeast Ēkudō)
 **State language:** 9.1.2 · **Regime:** 12 (non-human state) + 5
@@ -210,7 +208,7 @@ says what it depends on.
 - Trade: 9.1.2 on the rivers; at the river port held by Family 25 resettlers (61 %), a Gulikhē–25.2.1 river jargon.
 - Recognised: 9.1.1 (the Monsoon Port, Terrace, Stilt-City and Lily-Sea clans), 18.2.3, 4.4.1 and 25.2.1 (human communities, about 8 %, with their own headmen).
 - Note: The empire is 91 % Gulikhē; the pipeline's Family 4 majority does not survive the levelled data, so the state language is simply the throne's 9.1.2. Five Gulikhē subgroups each keep their clan speech, and clan law comes before the throne's law, so the empire works as a hierarchy of clan spokesmen rather than through a single tongue. The royal house's claim to a Gulikhē princess is tested in public every coronation: the new ruler must swear the accession oath on the breath, in 9.1.2, and the court watches for the heat. The engineers, who measure floods against marks laid down generations ago, are the delta's only Retachiw readers, and the natural seat of an academy.
-- Questions: Is the royal house human, Gulikhē or mixed? If human, the breath-oath at coronation becomes a famous evasion, and the court language is an adopted one (regime 2 as well). Strongest academy candidate in this group.
+- Settled: the royal house is Gulikhē (the Coiled Throne subgroup); the state is about 99 % Gulikhē.
 
 ### State 9: Polity 9 (empire, southwest Ēkudō)
 **State language:** 48.1.1 · **Regime:** 2 (conquest elite) + 5
@@ -222,7 +220,7 @@ says what it depends on.
 - Learning: Retachiw, at the oracle college of the capital.
 - Recognised: 6.3.1, 1.1.2, 6.3.5, 32.3.3 (the Alakapkhē quarter of the southern port), and the 48.2 and 48.3 tongues and 68.1.1 of the core.
 - Note: The pipeline marks the court as different (Family 48 over a Family 6 majority). The core is a mosaic of relic tongues (48.1.1 19 %, 48.2.1 14 %, 48.3.1 11 %…), and 6.3.1 and 1.1.2 together make up over half the empire. The relic tongue's authority is folk belief, not conquest alone. Family 48 gave 6.3 its dream respect, so 6.3 speakers themselves hold that dreams come in the old forest tongue, which is why it suits a theocracy of Oracle Towns. The 300-year frozen war has made the camp cant of the line one of the empire's real languages.
-- Questions: `empires.json` lists Polity 9 as a successor of Fallen empire 4, but the digest gives it no claim. Does it claim the empire? The S4 chancery assumes at least a custodial claim.
+- Settled: Polity 9 holds much of Fallen empire 4's land but does not claim its legacy. It keeps the Old Ruin script only as custodian of the old provincial archives.
 
 ### State 10: Polity 10 (great kingdom, west Bēsadō)
 **State language:** 2.1.1 · **Regime:** 1 (one people, one tongue)
@@ -235,7 +233,7 @@ says what it depends on.
 - Recognised: Old Caravan Tongue (the Church of One Seal's chartered registry town, for sealing only)
 - Academy candidate: yes
 - Note: The whole kingdom speaks 2.1.1 (97 %, core 100 %). It stands on the ground where Family 2 was born (1°S 113°W) and where Fallen empire 2 ruled, so the court sees no need for a classical form: it holds that its everyday speech is the empire's own, the eldest tongue, and that every other Family 2 language is a fall from it. That makes it the opposite of State 25, which reveres an old written form. The pantheon's homeland and the Church of One Seal's fortified registry town both lie here, so two sacred registers live side by side in hostile coexistence: oracles in plain 2.1.1, sealers in Old Caravan Tongue learned by rote. Because its law turns on predicting eclipses exactly, it is an academy candidate.
-- Questions: The Church of One Seal's seat (−1.11, −111.23 in traditions.json) is exactly State 10's seat, although State 10's religion is Tradition 8. I have made the registry town a chartered enclave inside 10, keeping its Old Caravan Tongue. Confirm this, or move the church's seat to neighbouring 91 (a caravan-faith state).
+- Open (religions session): The Church of One Seal's registry town is a chartered enclave inside 10. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 11: Polity 11 (great kingdom, west Bēsadō)
 **State language:** 2.1.2 · **Regime:** 1 + 5 (one working tongue, chartered quarters)
@@ -256,7 +254,7 @@ says what it depends on.
 - Trade: "quay-talk", a port jargon of 34.1 words on 1.3 grammar, in every harbour of the realm.
 - Recognised: 56.1.1, by charter, for the Hanëkhē lock-and-canal guild; lock signals are passed in the Hanëkhē rumble register, which humans feel only as a pressure in the chest.
 - Note: The pipeline's court differs from the majority, and the data shows why: a thin crust of Family 34 seafarers (15 %) rules a realm three-quarters Family 1, from a capital that still speaks their tongue. Like many sea-raider elites, the houses rule through the clerks of the people they took, so the laws are written in 1.3.2 and spoken in 34.1.2. The guild of Hanëkhē (14 % of the core) holds its locks under a charter written in 1.3.2 but negotiated in slow 1.3.2 through guild speakers, because the giants' own tongue is not learned by humans. Its seaport at 13°N in Nuzudō, still 1.1.1-speaking, is the remnant of a wider rule over the Oracle Towns' coast (see questions).
-- Questions: Is Polity 12 the "island thalassocracy" whose foreign rule the Unheld survived in central Nuzudō (wanderers-and-healers.md, §2, layer 4)? It is the rival of Polity 17 and holds a 1.1.1 port near it, so it fits.
+- Open (religions session): Polity 12 is taken to be the thalassocracy whose rule the Unheld survived. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 13: Polity 13 (maritime empire, west Selidō)
 **State language:** 5.1.1 · **Regime:** 1 + 7 (liturgical)
@@ -279,7 +277,7 @@ says what it depends on.
 - Recognised: 39.1.1, 39.2.1, 39.3.1, 46.2.1 (Talkhē peoples; their elders' testimony); the vassals' own court languages (72, 81, 97)
 - Academy candidate: yes
 - Note: The core is 100 % 15.1.1, but 16 % of the subjects are Talkhē of three peoples speaking four languages from two unrelated families (39.1.1, 39.2.1, 39.3.1, 46.2.1). The empire does not ask them to shift: their elders are its memory of the Gnosiclysm, and it believes a testimony is worthless once translated. So it keeps testimony-keepers, memorisers raised among the Talkhē who repeat the elders' words in the elders' own tongue. Its three vassals each work in their own tongue (72 in 15.1.1 with minorities, 81 without writing, 97 with a mage court speaking 8.8.1) and send tribute through envoys who speak 15.1.1. Telling dreams is a subject's duty, and dreams told in a Talkhē language go to bilingual sorters. It is an academy candidate for its testimony archive and its link to the Lake Courts.
-- Questions: The Listening Lodges draft (festivals-and-dreams.md §5) says Tradition 22 is also the state faith of "a Clan Kingdoms high kingship with two official languages and a ruling caste of translators". In polities.json that special now belongs to Polity 79 (southeast Ēkudō), whose faith is not Tradition 22, and the only Tradition 22 states are 14 and 72. Should the draft line go?
+- Open (religions session): The Listening Lodges' translator-caste kingship is now Polity 79 and is dropped from Tradition 22 here. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 15: Polity 15 (caravan empire, west Bēsadō)
 **State language:** 2.1.1 · **Regime:** 9 (trade-language state) + 1
@@ -299,7 +297,6 @@ says what it depends on.
 - Trade: 4.3.2 and 12.2 on the river ports; with the Dōhak mounds, silent trade (see note).
 - Recognised: 4.3.2, 4.3.4, 25.2.1, 25.2.2, 18.2.1, 23.1.3 (Hittup lineages, by charter as relay-keepers); Dōhak mound colonies (57.1.1, 57.2.1) by custom only.
 - Note: No language holds a fifth of this empire, and the Family 12 dynasty rules through its relay stations rather than through any shared speech. The Hittup couriers repeat messages word for word in the sender's language, and the "relay-criers" are trusted precisely because they do not translate; a dispatch arrives in 12.2.3 even in a 4.3.2 province, where a station clerk renders it. The Concordat's date is carried along the same roads, so the relay is half sacred. The 2 % Dōhak have no voice at all: trade with the mounds is done by "mound-callers", mostly from Hittup lineages that have dealt with the mounds for generations, who lay out food at a fixed stone and take the metal left in exchange, with a few agreed scent-marked tokens for "more", "enough" and "war".
-- Questions: Second academy candidate? (I lean no: a monarchy of relay roads rather than of letters.)
 
 ### State 17: Polity 17 (great kingdom, central Nuzudō)
 **State language:** 1.1.1 · **Regime:** 1 + 7 (liturgical)
@@ -309,7 +306,7 @@ says what it depends on.
 - Liturgy: the Shrine Tongue, archaic Family 1 of the old shrine courts, which the civic philosophy (Tradition 54) uses for its maxims and oaths of office.
 - Learning: Retachiw at the capital, for diplomacy with Polity 12 and the coast.
 - Note: A kingdom of 21 million, entirely 1.1.1, does not need a second language for its people; it needs one for its officials, and the civic philosophy gives them the Shrine Tongue, the pre-conquest court speech the Unheld also kept through the years of foreign rule. Its strangest feature is the archive: there is almost none on paper, because a person's skin is the legal record, and a clerk who reads tattoos is the closest thing it has to a registrar ("skin-readers"). Its vassals (80, 137, 148) take the overlord's officials in 1.1.1 with no interpreter. The 1.5-million mana-well capital is an academy candidate.
-- Questions: The Unheld draft says a restored Oracle Towns kingdom, about 170 years ago, made the Unheld its favoured faith. Polity 17 (founded 160 years ago) fits the date but favours Tradition 54; Polity 53 favours Tradition 34 but was founded 290 years ago. Which is meant?
+- Open (religions session): The Unheld's restored kingdom does not match the data exactly. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 18: Polity 18 (march, northeast Ēkudō)
 **State language:** 3.1.1 · **Regime:** 1 + 3
@@ -329,7 +326,7 @@ says what it depends on.
 - Trade: Brokers fluent in 7.6 handle the coast trade toward Polity 140 and the free port of Polity 172. 7.6 already has an oath form built on the Berkapkhē model, so a contract can be bound in both tongues.
 - Recognised: 11.1.2; 11.1.4.
 - Note: Berkapkhē law rests on the binding mood, and a binding counts only before witnesses who 'hold it in their horns'. The khanate made the bell the witness every village hears, so a law rung at the hour binds everyone within earshot. A binding counts only once the whole sentence is spoken, so a peal broken off before its last stroke binds no one, and cutting a bell-rope is treason. The khanate patronises several faiths, and the bells keep the hours for all of them.
-- Questions: The pipeline gives the majority family as Family 7, but the shares are 100% Family 11. Is the pipeline's 'majority' a stale region-level field? The same happens for 21, 83, 115, 136, 144, 161 and 162 (Family 1).
+- Settled: the pipeline's majority family was picked before Stage 15's levelling; the levelled shares (100 % Family 11) are followed, here and in the other Berkapkhē states.
 
 ### State 20: Polity 20 (caravan empire, southeast Ēkudō)
 **State language:** 12.2.1 · **Regime:** 1 + 9
@@ -340,7 +337,7 @@ says what it depends on.
 - Trade: on the caravan roads, a "road speech": a 12.2 jargon full of 4.3.1 herding and pack-animal words, used with the 18 % 4.3.1 herders and the Hittup lineages.
 - Recognised: 12.2.4 (the second capital).
 - Note: A people speaking one tongue at home (12.2 is about 65 % of the empire and 93 % of the core), so the interesting divisions are of register, not language. The sung constitution keeps an older stage of 12.2.1 alive, the way the Hittup relays keep old courier formulas, and the law-singers' choir is the closest thing the state has to a chancery of record. Outside the cities the caravan trade in hides, feathers and ivory runs on road speech, which every drover knows and no court uses. Its rival, State 16, keeps the same feast calendar, so the two empires share a sacred tongue that neither speaks.
-- Questions: The Concordat draft mentions "a glass-making caravan republic"; here the caravan state is a hereditary monarchy. Assume the draft refers to an earlier run?
+- Open (religions session): The Feast Concordat draft's caravan republic is taken to be this caravan empire. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 21: Polity 21 (Berkapkhē iron khanate, northwest Ēkudō)
 **State language:** 11.1.1 · **Regime:** 12 (non-human) + 7 (liturgical)
@@ -370,7 +367,7 @@ says what it depends on.
 - Trade: 14.1.5 in the capital (64 %) and along the coast.
 - Recognised: 3.4.2 (49 % of the whole country, the provinces), 3.4.3, 3.7.1.
 - Note: The capital is a Pearl House port (14.1.5, 64 %) at the head of a human hinterland (core 3.4.1, 70 %), and the republic is a partnership of the two. The rule against conferring under water exists because Nahkhē councillors once settled council business in the hum-and-click register, which no human can follow. The soldiers it hires out bring home the hire-talk, which is the closest thing the republic has to a common tongue for its 3.4.2 provinces.
-- Questions: the core is 3.4.1, but 3.4.2 is the largest language of the whole state (49 %). Should 3.4.2 be named as the provincial standard?
+- Settled: 3.4.2, the largest language of the whole state (49 %), is the provincial standard; 3.4.1 stays the state language.
 
 ### State 24: Polity 24 (rump empire, west Bēsadō)
 **State language:** 2.1.1 · **Regime:** 3 (fallen empire) + 5
@@ -388,7 +385,7 @@ says what it depends on.
 - Law-courts: 2.1.1.
 - Liturgy: The inscription tongue, chanted at the ruin-shrine by wall-readers.
 - Note: The realm speaks 2.1.1 without exception, yet the temple realm works in a language no one has spoken for 2,800 years: the inscriptions of the ruined imperial capital, which it keeps as a shrine. It favours no single faith, and its own sacred object is the empire itself, with the walls as scripture; a king is crowned by reading the oldest wall aloud. Its Oruinkhē (8 %) speak 2.1.1, but they are hired at the shrine to hear the imperial dead, and their sayings are written down in the inscription tongue. Rival 15 claims the same empire and works in a merchants' jargon, a contrast both sides like to point out.
-- Questions: Fallen empire 2's capital (0.28°N 114.92°W) is about 1,100 km from State 25's seat. Is the shrine-ruin 25 keeps the empire's real capital (then inside or near 10, 59 or 91?) or a provincial capital within 25?
+- Settled: the ruin 25 keeps is a provincial capital of Fallen empire 2, kept as a shrine; the imperial capital itself lies 1,100 km away, a ruin outside 25.
 
 ### State 26: Polity 26 (feudal kingdom, southwest Ēkudō)
 **State language:** 6.1.1 · **Regime:** 1 (one people, one tongue)
@@ -404,7 +401,7 @@ says what it depends on.
 - Trade: 16.1.1, the speech of the Salt Caravaneers and Ember Steppe herders.
 - Recognised: 16.1.1 (the Hirkhē clans), 17.8.1, 17.5.1, 17.1.5 (Hunkhē).
 - Note: The pipeline gives Family 8 as both state and majority language, but after levelling the core is 84 % 16.1.1 and Hirkhē are 84 % of it. That is a theocracy of human reciters over Hirkhē caravan clans. The state's name is coined in 8.1.1 because it is the Litany's state: its officials are chosen by a poetry examination in the Litany's archaic register, and a Hirkhē candidate who wants office must master a human sacred register sung in tones. Many Hirkhē clan sons do, and their long lives make them the empire's best singers. Because the Litany refuses writing, the empire's memory is sung or knotted, and its caravan books are Hirkhē.
-- Questions: Is 8.1.1 right for the name? 16.1.1 is the alternative if the main session prefers the majority over the religion.
+- Settled: 8.1.1, for the Long Litany; this document supersedes the pipeline's pick.
 
 ### State 28: Polity 28 (kingdom, southwest Ēkudō)
 **State language:** 6.2.1 · **Regime:** 1
@@ -476,7 +473,7 @@ says what it depends on.
 - Law-courts: in either tongue, at the plaintiff's choice.
 - Recognised: 8.3.1 (10 %).
 - Note: A restored state is touchy about language. After centuries of foreign rule, 2.4.1 (61 %, all of the core) is the restored tongue, and the state's name and capital are coined in it. The dual crown and the citizens' democracy give 13.2.1 (28 %) equal standing: in the assembly a speaker may use either, and paired **answerers** repeat each speech in the other tongue. 8.3.1 speakers have a protected right to petition in their own tongue, though not a seat.
-- Questions: Who ruled it during the centuries of foreign rule? If it was a Family 13 power, the co-equal 13.2.1 crown becomes a pointed compromise.
+- Settled: the foreign rulers were a Family 13 herding power, ancestors of today's Polity 102. That makes the co-equal 13.2.1 crown a pointed compromise: the restored state shares its throne with the tongue of its former masters' kin.
 
 ### State 36: Polity 36 (kingdom, northwest Ēkudō)
 **State language:** 1.1.1 · **Regime:** 4 (two co-equal)
@@ -497,7 +494,7 @@ says what it depends on.
 - Trade: 9.1.1 on the rivers. Human pilgrims and traders at the bright spring are handled by licensed "pilgrim-callers", who speak 1.1.6 and Family 18 tongues.
 - Recognised: none formally. The Marsh Clans and Lily-Sea Folk of the core speak the same 9.1.1.
 - Note: The state is 100 % 9.1.1, but the ruling Stilt-City subgroup is a minority in its own core, which is 65 % Marsh Clans and 35 % Lily-Sea Folk. The dynasty therefore rules by oath and breath, not by a separate tongue. The caravan faith's ledger suits a people who already keep clan debts for centuries, and the Factor's Church sits in the capital. Human pilgrims to the fortress-temple cannot swear on the breath, so they swear by the caravan seal, and the pilgrim-callers are paid in fees for each oath.
-- Questions: `drafts/caravan-faith.md` places the Factor's Church "among Family 18 speakers", but after levelling the capital is 100 % 9.1.1, and Family 18 appears only in the pipeline's pre-levelling majority. Should the Factor's congregation be a human Family 18 merchant quarter too small to show, or should the draft say Gulikhē?
+- Open (religions session): The Factor's Church is taken to have a human merchant congregation in 37's capital. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 38: Polity 38 (federation of peoples, northeast Ēkudō)
 **State language:** 14.1.1 · **Regime:** 4 + 5
@@ -509,7 +506,7 @@ says what it depends on.
 - Recognised: 18.1.1 (co-equal), 3.2.2 (31 % of the whole country, the seat tenantry).
 - Note: This is the homeland coast of both Family 14 (around 44° N 119° E) and Family 18 (43° N 122° E), and the federation is the old partnership of Kelp Coast divers (core 65 %, capital 91 % 14.1.1) and Family 18 farmers (core 35 %). Family 3 came last, with the Returning Seats, so the landlords' registers are in a third tongue. The capital, among the bones of a giant beast and with 1.36 million people the largest city in the group, is where the three meet. The "bone-heralds" who proclaim every act in all three tongues are a hereditary office.
 - Academy candidate: yes.
-- Questions: the pipeline gives Family 18 as the state and majority family, but the core and capital are 14.1.1. Is 14.1.1 acceptable as the state language?
+- Settled: 14.1.1 (core 65 %, capital 91 %); this document supersedes the pipeline's Family 18.
 
 ### State 39: Polity 39 (dual kingdom, southwest Ēkudō)
 **State language:** 1.1.4 · **Regime:** 4 (two co-equal) + 8 (learned state)
@@ -544,7 +541,7 @@ says what it depends on.
 - Trade: the river ports deal with the Alakapkhē of the neighbouring canopy through 21.3.1-speaking go-betweens called "rope-brokers", who trade at the foot of the trees, since most Alakapkhē will not come down to the floor.
 - Recognised: 21.3.1 (Alakapkhē, 6 %), in the Deck Lineages' and Root-Bridge Builders' own villages.
 - Note: The kingdom is 92 % 1.1.2 (core 99 %), an inland river kingdom governed by lot and a merchants' chamber. Its tax is paid by attending its festivals, so the festival language, 1.1.2, is in effect the tax language. The 8 % Alakapkhē live above the floor and are counted by the rope-brokers, not by the ward rolls.
-- Questions: `drafts/festivals-and-dreams.md` gives the "audience levy" (tax in festival days) to "the great military empire of south Ēkudō (Clan Kingdoms)" under the Stage League (Tradition 10). In the data, that special belongs to Polity 42, a mid Oracle Towns kingdom of Tradition 4. Which is right?
+- Open (religions session): The audience levy is taken to belong to Polity 42. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 43: Polity 43 (Hunkhē hunting kingdom, east Bēsadō)
 **State language:** 17.1.1 · **Regime:** 12 (non-human state) + 11
@@ -556,7 +553,7 @@ says what it depends on.
 - Trade: 16.1.2 inland (the Salt Caravaneers, 27 % of the core); an island-seafarers' jargon on 34.1.1 at the main seaport.
 - Recognised: 8.1.1, 16.1.2.
 - Note: Savanna Hunkhē rule a realm in which they are 63 % of the people (48 % of the core), with Salt Caravaneer Hirkhē and human farmers beside them. The state faith prays in the Old Caravan Tongue, full of the lip sounds Hunkhē cannot make cleanly, so Hunkhē seal-formulas come out "lipless". Whether a lipless seal binds is the kingdom's standing quarrel with stricter churches, and many Hunkhē hire a human or Hirkhē **seal-speaker** to say the formula for them. Scent marks of property and boundary are the kingdom's real register, and humans cannot read them.
-- Questions: Which caravan church do the east Bēsadō faithful follow (Mirage Church by default)? The lipless-seal dispute should fit its stance on vernacular.
+- Open (religions session): The Mirage Church is used as a placeholder. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 44: Polity 44 (kingdom, west Selidō)
 **State language:** 5.1.1 · **Regime:** 1
@@ -616,7 +613,7 @@ says what it depends on.
 - Liturgy: the monsoon keepers' calendar, called in 1.1.2 and 25.1.1. The oracle's veto is announced in the Old Ruin Tongue, which helps nobody understand it.
 - Recognised: 1.1.2 (73 % of the whole).
 - Note: The pipeline marks the court as different: Family 25 rules a 1.1.2 majority, and the core is split 53 % 25.1.1 against 47 % 1.1.2. The claim on Fallen empire 4 brings in a third, dead tongue that neither people speaks. The realm is famous for its unreliable oracle, and it is fitting that the oracle speaks a language almost no one can check.
-- Questions: The Tenancies section of `drafts/peace-communes.md` has the southwestern empire fall to "plague and famine about 2,200 years ago", while `empires.json` has Fallen empire 4 fall to a Godfall about 2,650 years ago. Polity 50 matches that draft's "temple realm that shelters heretics" (Caravan Empires culture). Is it the same empire?
+- Open (religions session): Fallen empire 4 fell to a Godfall about 2,650 years ago (empires.json is authoritative). The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 51: Polity 51 (kingdom, north Ēkudō)
 **State language:** 18.1.1 · **Regime:** 1 (one people, one tongue)
@@ -720,7 +717,7 @@ says what it depends on.
 - Liturgy: Truce Games: proclamations in the heralds' archaic Family 1.
 - Trade: Under the market peace, 7.2.1 with 18.1.2 traders from the chiefdoms of Zone 19; 7.2 has long lived bilingual with Family 18.
 - Note: This is taken to be the Truce Games draft's 'kingdom with no written law, whose judges are Townless too'. Law lives in remembered verdicts and in the heralds' formulas, which are spoken in an archaic Family 1 that is no one's mother tongue, on purpose. The great market's peace is proclaimed by heralds in that same tongue each season, so the market belongs to no member either. The court speaks plain 7.2.1, and nothing the state does is written down.
-- Questions: Is Polity 62 the Truce Games draft's 'kingdom with no written law'? It is the only Olive Republics state in this group that favours Tradition 9.
+- Open (religions session): Polity 62 is taken to be the Truce Games' kingdom with no written law. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 63: Polity 63 (kingdom, west Bēsadō)
 **State language:** 8.2.1 · **Regime:** 7 (liturgical) + 4
@@ -759,7 +756,7 @@ says what it depends on.
 - Fleet: 13.1.1, with a deck jargon of borrowed sea-words.
 - Liturgy: on the Day of the revolt, the founders' oath is recited in the mixed galley jargon the slaves spoke, kept word for word though no one now speaks it.
 - Note: The kingdom is 100 % 13.1.1 today. The slaves who founded it came from many shores and rose together in a galley-and-dock jargon. The kingdom keeps that jargon for one day a year: the oath and the founders' names are recited in it, and children learn it by rote as the "free tongue". It holds that 13.1.1 was the masters' language, even though it is now everyone's.
-- Questions: Who were the slaveholders? If they were a Family 13 power, the irony stands; if not, the jargon should lean on their tongue.
+- Settled: the slaveholders were 13.1.1-speaking lords, so the irony stands: the free kingdom speaks its former masters' tongue and keeps the slaves' jargon only for the Day.
 
 ### State 68: Polity 68 (march, northwest Ēkudō)
 **State language:** 7.1.2 · **Regime:** 1 (one people, one tongue)
@@ -778,7 +775,7 @@ says what it depends on.
 - Liturgy: seat register (Tradition 13) among the 3.2 tenantry.
 - Recognised: 3.2.2, 3.2.1, 14.1.1.
 - Note: A shipbuilding province (founded 860 years ago) that Polity 13's company took over. Settlers are 12 % and the port is 27 % 5.1.1, so the company governs a country that speaks 3.2.2 (core 40 %) and 14.1.1 (33 %). Every navy buys its ships, and every ship's terms for rigging and hull come from the slipway jargon, which has spread to the shipyards of half the world. The name is the company's, and the old local name in 3.2.2 survives in the yards.
-- Questions: name it in the company's 5.1.1 or keep the pre-colonial 3.2.2 name?
+- Settled: named in the company's 5.1.1; the pre-colonial 3.2.2 name survives in local use.
 
 ### State 70: Polity 70 (feudal kingdom, southwest Ēkudō)
 **State language:** 6.2.2 · **Regime:** 4 (two co-equal)
@@ -787,7 +784,7 @@ says what it depends on.
 - Trade: the coin itself. Money-changers across half a continent read its two legends, and its weight-names have become a counting jargon in markets far beyond the kingdom.
 - Liturgy: Threshold register.
 - Note: The core is split 55 % 6.2.2 against 45 % 6.1.1, and the port speaks 6.1.1. These are two branches that cannot understand each other, in a feudal kingdom whose great fiefs follow the language line. A bilingual coin is the most widely read text this region produces.
-- Questions: Polity 174 has the same special ("coins are the trade currency of half a continent"), also in southwest Ēkudō. Should one become the minter of the other's coin, or should each be given its own half (land trade for 70, sea trade for 174)?
+- Settled: the two mints split the trade. Polity 70's coin rules the land routes and caravans; Polity 174's coin rules the sea lanes. Each accepts the other's at a fixed rate.
 
 ### State 71: Polity 71 (march, south Ēkudō)
 **State language:** 4.1.3 · **Regime:** 1 + 7
@@ -872,7 +869,7 @@ says what it depends on.
 - Law-courts: in the litigants' half-language; a case between halves is heard through a translator.
 - Recognised: 45.1.2 (the second official language); 45.1.3, 45.4.1 and the Family 75 villages (75.1.1, 75.3.1) are each attached to one half or the other.
 - Note: The two halves are the kingdom's two moieties, each with its own mask societies. Family 45 rests the name of the dead and every word that sounds like it, and each half rests words only for its own dead, so 45.1.1 and 45.1.2 drift apart year by year and nobody outside the "translator caste" keeps up with both. The translators, who must learn every rested word and its replacement in both halves, have become the kingdom's ruling caste. A translator's death is a crisis: their own name, and every word like it, must be rested in both tongues at once.
-- Questions: Is the translator caste the same body as the magocratic council, or a separate caste that serves it? (I have written it as overlapping.)
+- Settled: the translator caste and the magocratic council are the same body.
 
 ### State 80: Polity 80 (march, central Nuzudō)
 **State language:** 1.1.1 · **Regime:** 1
@@ -908,7 +905,7 @@ says what it depends on.
 - Learning: Retachiw for astronomy and reckoning. Academy candidate (the great observatory).
 - Recognised: 11.1.3 (Thorn-Country Herders, 17%).
 - Note: A Berkapkhē city with a human-sized reach: its observatory sets its neighbours' calendar, and the Wardens' ward-calendar depends on eclipse predictions. A calendar has to be read by everyone, so the astronomers publish it in Retachiw, the neutral learned tongue, and swear to it in 11.2.1. The oldest Berkapkhē words for star and reckoning are Lake Court learned words, and the astronomers like to say that their craft came from the same teachers as Retachiw's.
-- Questions: The Wardens draft has a Berkapkhē astronomer-state that holds the Wardens as its state faith and sets the ward calendar. In the data the astronomer city is Polity 83, which patronises several faiths, and the Berkapkhē state that favours Tradition 14 is the khanate, Polity 21. Which is meant?
+- Open (religions session): The astronomer city is Polity 83 and the Berkapkhē Wardens state is Polity 21. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 84: Polity 84 (kingdom, northwest Ēkudō)
 **State language:** 7.3.1 · **Regime:** 9 (trade language)
@@ -951,7 +948,7 @@ says what it depends on.
 - Liturgy: Old Court tongue (Clean Table).
 - Recognised: 66.1.1 (Hemgawi, 4 %).
 - Note: The culture is Cold-Sea Raider, and the raider branch 3.3 holds the court, while two-thirds of the people speak the farmers' 3.1.2 (68 %, port 83 %). I read this as an old seizure of the salt roads by a 3.3.1 sea-lineage, kept up by a council of the dead, all of whom were raiders. The officials are paid in salt, count in salt and have never needed a pen. The empire's salt-scribe is the only clerk in the country.
-- Questions: the pipeline has no court difference here. Is a 3.3.1 raider court over 3.1.2 farmers acceptable? If so, should the state be named in 3.3.1 instead?
+- Settled: a conquest elite of 3.3.1 sea-raiders over 3.1.2 farmers. The country keeps its 3.1.2 name; the dynasty and its titles are 3.3.1.
 
 ### State 89: Polity 89 (kingdom, northeast Ēkudō)
 **State language:** 3.1.1 · **Regime:** 1 + 7 (liturgical)
@@ -984,7 +981,7 @@ says what it depends on.
 - Trade: a "raft pidgin" on the timber rivers, with a 14.1.4 base (the port is 71 % 14.1.4) and 5.1.1 and 9.1.1 words for wood, measures and money.
 - Recognised: 9.1.1, 14.1.4, 18.2.3.
 - Note: The colony is three-quarters non-settler and three-species: Gulikhē marsh clans (42 %), humans, and Nahkhē of the Upwelling Fleets and Lagoon Kingdoms (16 %, a third of the core). The governor's officials write and judge in 5.1.1 and treat with clans and fleets through charters. The great timber rafts are crewed by all three peoples, and the raft pidgin is the colony's real common tongue from the forests to the sea. The colony favours the caravan faith rather than the overlord's ancestor cult, because its registries seal the timber contracts.
-- Questions: The pipeline gives Family 18 as state language and Family 1 as majority; the levelled data favours the overlord's 5.1.1 at the top and 14.1.4 in the core. Is 5.1.1 right for naming? Which caravan church serves the colony (the Factor's Church, among Family 18 speakers in south Ēkudō, is the nearest)?
+- Open (religions session): No caravan church is named for this colony yet. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then. The colony is named in 5.1.1.
 
 ### State 93: Polity 93 (sea kingdom, west Bēsadō)
 **State language:** 8.2.2 · **Regime:** 1 + 9 (a treaty jargon)
@@ -1043,7 +1040,7 @@ says what it depends on.
 - Trade: 2.6.1 in the seaport (86 %).
 - Recognised: 8.2.1 (co-equal crown)
 - Note: A dual kingdom of an inland 8.2.1 people (80 % of the core) and a coastal 2.6.1 people (the 31k seaport is 86 % 2.6.1). The court speaks 2.6.1 (the pipeline flags it as different), so the name is coined in 2.6.1. Its seats of government are its ancestors' halls, and each crown's hall speaks its own ancestors' tongue, so neither language can be put above the other. The regent for the child-king must be heard in both halls.
-- Questions: As a dual kingdom it may have two names. Coin a single 2.6.1 name (as the pipeline's state language says), or a pair (2.6.1 and 8.2.1)?
+- Settled: the dual kingdom has a pair of names, one in 2.6.1 and one in 8.2.1, used side by side in every charter.
 
 ### State 100: Polity 100 (sea chieftaincy, island)
 **State language:** 2.3.2 · **Regime:** 10 (no official language) + 7
@@ -1098,7 +1095,7 @@ says what it depends on.
 - Liturgy: the caravan faith; contracts in the vernacular, the sealing formula in the Old Caravan Tongue **[script proposal: the caravan seal script]**.
 - Recognised: 22.1.5 and 22.1.3 (the Lamhankhē, 30 %), under guest-right compacts; the Lamhankhē holds deal with the crown through their own envoys.
 - Note: A 1.1.1 aristocracy shares the island with Lamhankhē (30 %: the Forest Holds and the Lake Courts) whose lives span five centuries. It claims Fallen empire 3, which fell 2,650 years ago; the Lake Courts' oral tradition preserves the imperial forms better than any human archive, so the kingdom's claim rests on what the long-lived remember, and the royal heralds learn the old forms from them. Strict guest-right is spoken in formulae every visitor must hear and answer, in 1.1.1 or in a Lamhankhē tongue.
-- Questions: Which caravan church does it follow? I assume the Counting-House Church (northwest Ēkudō), which allows vernacular contracts.
+- Open (religions session): The Counting-House Church is used as a placeholder. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 107: Polity 107 (principality, west Bēsadō)
 **State language:** 2.1.2 · **Regime:** 1 + 7 (a liturgical layer)
@@ -1106,7 +1103,7 @@ says what it depends on.
 - Chancery: 2.1.2. The glass formulas are written only in the liturgical tongue and kept in the ancestral hall.
 - Liturgy: Archaic Family 4 (Tradition 11, ancestor ladder of south Ēkudō), for the princely house's ancestor rites.
 - Note: The principality is 98 % 2.1.2, but its capital is the ancestor ladder's colony-seat in west Bēsadō (traditions.json), a faith brought from south Ēkudō with a liturgical language of its own. The princely ancestors are addressed in archaic Family 4, and the state entrusts its one great secret to them: the glass recipes are written in the ancestors' tongue and stored in their hall, so the law that guards the secret is also a language barrier. It claims Fallen empire 5 but does little with the claim.
-- Questions: Does the princely house descend from the south Ēkudō colonists who brought Tradition 11? If so, the regime would read 2 + 7 (a fully assimilated conquest house that keeps its old tongue only for its ancestors).
+- Settled: the princely house descends from the south Ēkudō colonists who brought Tradition 11. The regime is 2 + 7: a fully assimilated conquest house that keeps its old tongue only for its ancestors.
 
 ### State 108: Polity 108 (city-state, northwest Bēsadō)
 **State language:** 24.1.1 · **Regime:** 1 + 6 (protectorate)
@@ -1147,7 +1144,6 @@ says what it depends on.
 - Law-courts: 12.4.1, with judgements recorded in Retachiw.
 - Learning: Retachiw.
 - Note: A city of one tongue that no neighbour recognises. Since a neighbour's clerk will not accept a letter from a "king" whom that clerk does not recognise, the city writes everything abroad in Retachiw, whose formal letters are addressed from office to office and need no titles, and it hires academy-trained clerks to run its harbour. Good government by trained clerks is the city's answer to non-recognition, and its record-keeping is admired in the ports that will not admit it exists.
-- Questions: Academy candidate (second in this group, as a small learned port).
 
 ### State 113: Polity 113 (Hirkhē forge principality, east Bēsadō)
 **State language:** 16.1.1 · **Regime:** 12 (non-human state) + 11
@@ -1156,7 +1152,7 @@ says what it depends on.
 - Law-courts: 16.1.1; for mixed parties, the Bridge Lodges' sign creole of dream-signs.
 - Recognised: 8.1.1 (6 %), 17.x (River Hunkhē, 2 %).
 - Note: The oldest forge principality (about 1,010 years), 92 % 16.1.1. Its state tradition, the Bridge Lodges (Tradition 43), swears neighbours who share no tongue into pairs, and their dream-telling grew a sign creole. The principality uses that creole as its civic channel with human and Hunkhē subjects. Hunkhē can sign what they cannot say with their lips, and so the creole suits them better than speech. Having no border guards, it has no frontier interpreters either. Strangers find their own way, and the lodges teach them the creole.
-- Questions: Is 113 the "Hirkhē-hold Bronze Kingdom whose capital stands on a bridge" in the Bridge Lodges draft? The draft says the lodges began with Family 8 and Family 1 pairs there, but 113's data has almost no Family 1 speakers.
+- Open (religions session): Polity 113 is taken to be the Bridge Lodges' bridge capital; the draft's Family 1 pairs do not fit the data. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 114: Polity 114 (principality, northwest Ēkudō)
 **State language:** 7.6.2 · **Regime:** 7 (liturgical) + 5 (many recognised)
@@ -1193,7 +1189,7 @@ says what it depends on.
 - Law-courts: the hired foreign judges speak their own tongue; every case goes through two sworn **court-tongues**, one for each party.
 - Recognised: 13.1.4 (11 %).
 - Note: The oasis town is almost evenly split, 13.1.1 at 54 % and Mirrorflat Hirkhē 33.1.4 at 44 %. The elders' council therefore works in both, and the state's name is coined in 13.1.1 only because humans hold the larger share overall (61 %). Judges are hired from a neighbouring state so that none is local, which means none speaks either litigant's language natively. The oasis is proud of that, since a judge who needs an interpreter cannot be whispered to. Its diviners (the Cairn Moots) are split over whether Hirkhē hearths may cast a stone, and here, unusually, they do.
-- Questions: Which neighbouring state supplies the judges? Their tongue should be named.
+- Settled: the judges come from Polity 102, the pastoral confederation to the west, and judge in 13.1.1 through the oasis's sworn interpreters, so no judge can be bribed in the local tongue.
 
 ### State 118: Polity 118 (tent confederation, northeast Ēkudō)
 **State language:** 31.3.2 · **Regime:** 10 (no official language)
@@ -1265,7 +1261,7 @@ says what it depends on.
 - Liturgy: the sealing formula in the Old Caravan Tongue; the rest of the registry in 14.1.4.
 - Trade: 14.1.4 with other Nahkhē; with human merchants a port Nahkhē–Family 18 jargon.
 - Note: A 1,200-year-old Nahkhē kingdom whose kings are chosen from the best divers' families and whose senate are pearl divers. Clicks under water carry better than words in air, so the senate's vote is taken below the surface, where no human can listen. The caravan faith reached it through the pearl trade, and its seals now record pearl contracts; the Old Caravan Tongue formula is the only foreign speech used in the state's business.
-- Questions: Which caravan church serves the lagoon (Factor's Church or Harbour Houses)? The Harbour Houses' creole formulas would suit a sea people.
+- Open (religions session): No caravan church is named here yet. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 127: Polity 127 (city-state, northeast Ēkudō)
 **State language:** 3.3.2 · **Regime:** 7 (liturgical)
@@ -1283,7 +1279,7 @@ says what it depends on.
 - Liturgy: Old Caravan Tongue, memorised (Church of Closed Accounts usage).
 - Trade: 14.1.1 at sea; Family 10 with the empire inland.
 - Note: A house headed by its best divers rules in the language of diving: the underwater register is used by only a few families, so it makes a natural court speech and a secret tongue for bargaining in the market. Polity 3's officials deal with the house in hall speech and 10.6.1 through interpreters. The house exiles instead of executing, and its exile colonies abroad keep 14.1.1, which gives the house a network of kin-ports that speak its tongue.
-- Questions: The Church of Closed Accounts is seated at about 25.86°N 102.61°E, about 45 km from this house's 407k seaport (99% 14.1.1), but the draft calls it a Family 10 river-valley city. Which polity holds the church's seat?
+- Open (religions session): The Church of Closed Accounts' seat lies near this house's seaport. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 129: Polity 129 (colony, west Bēsadō)
 **State language:** 7.1.1 · **Regime:** 6 (colonial)
@@ -1294,7 +1290,7 @@ says what it depends on.
 - Trade: Raft-talk, a pidgin of 40.2.1 and 7.1.1 used on the timber rafts and in the 1.1-million river-mouth port.
 - Recognised: 40.2.1, 28.3.1 (Hanëinkhē headmen's courts)
 - Note: The colony is 72 % Hanëinkhē (40.2.1 57 %, 28.3.1 15 %) under 28 % settlers from Polity 6 speaking 7.1.1, so the name is the colonists'. Hanëinkhē find sunlight painful, so the colony's dealings with them run at night, in the headmen's courts and along the raft-runs. Raft-talk grew up on the timber rafts that float down to the port. The Hanëinkhē make the colony's best clerks, because their custom is to forget on purpose and to set down only what matters. They are also the only go-betweens for the Gawipakh of neighbouring Zone 6.
-- Questions: The pipeline gives Family 38 (island seafarers) as 129's state and majority language, but the data shows no Family 38 speakers (40.2.1, 7.1.1, 28.3.1). I used 7.1.1, the overlord's language. Is the Family 38 entry an error?
+- Settled: 7.1.1, the overlord's language; this document supersedes the pipeline's Family 38.
 
 ### State 130: Polity 130 (city-state, south Ēkudō)
 **State language:** 6.4.1 · **Regime:** 9 (trade-language state) + 4
@@ -1388,7 +1384,7 @@ says what it depends on.
 - Trade: The harbour chain: toll-clerks ('chain-speakers') who take the toll in any tongue that reaches the port.
 - Recognised: 22.3.2 (Lamhankhē, the seagoing branch, 30%).
 - Note: The coordinates of the Counting-House Church's seat fall on this city, a 527k great city, so its usage, the Founder's formula in his own words and everything else in the vernacular, is this state's language policy. The chain across the harbour makes it a toll port whose clerks must deal with every ship. 7.6.1 is the Family 7 branch closest to the Berkapkhē, with an oath form on their model, which serves its trade with the khanate behind it (Polity 19).
-- Questions: The Counting-House Church's seat (43.14°N 38.08°E) falls on Polity 140's city. Please confirm.
+- Open (religions session): The Counting-House Church's seat is taken to be in 140's great city. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 141: Polity 141 (Hanëkhē giants' basin realm, large-island)
 **State language:** 56.2.1 · **Regime:** 12 (non-human) + 4 + 11 (partly)
@@ -1518,7 +1514,7 @@ says what it depends on.
 - Liturgy: the yearly tribute is a rite, sung in both tongues and in the underwater register.
 - Recognised: 18.1.1 (44 %), equal in practice.
 - Note: Upwelling Fleets Nahkhē (56 %) and Family 18 islanders (44 %) near both families' homeland coast, with no writing and no need of it. Every public word has two voices, so neither people hears the chief second-hand. The ritual tribute is the one moment the chiefdom says something in all its channels at once.
-- Questions: the tribute goes to whom? The digest gives no overlord.
+- Settled: the tribute goes to Polity 38, the federation of peoples across the strait, whose Nahkhē houses share the chiefdom's sea-powers. It is sung once a year and costs a single canoe-load of shell.
 
 ### State 157: Polity 157 (house chiefdom, northeast Ēkudō)
 **State language:** 3.2.1 · **Regime:** 1
@@ -1543,7 +1539,7 @@ says what it depends on.
 - Liturgy: the Old Caravan Tongue for the sealing formula, contracts in the vernacular (the Counting-House Church).
 - Trade: a harbour pidgin of 7.1 words on 8.1.2.
 - Note: A small 8.1.2 island under the protection of Polity 6, whose officials speak their own 7.1.1 and deal with the islanders through a harbour pidgin and a few island-born clerks. The caravan faith probably came with the protector's ships from northwest Ēkudō, so its church is the Counting-House Church, which lets contracts be written in the vernacular and keeps the Old Caravan Tongue only for the seal.
-- Questions: Confirm the church (Counting-House) for this island.
+- Open (religions session): The Counting-House Church is used as a placeholder. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 160: Polity 160 (temple-city, north Ēkudō)
 **State language:** 10.4.3 · **Regime:** 11 (cross-species)
@@ -1626,7 +1622,7 @@ says what it depends on.
 - Trade: 7.1.1 and 14.1.5, with 3.4.1 for the coast.
 - Liturgy: none set; the company's people pray in the Old Caravan Tongue, while the post keeps Nahkhē ways.
 - Note: A restored state reborn after centuries under foreign rule. I read the rebirth as the old Pearl House port winning back its name and council under Polity 6's charter. Settlers are now half the town (7.1.1 50 %), so the post is a co-dominion in two tongues. The name is the restored one, in 14.1.5, since reclaiming it was the point.
-- Questions: "restored state" and "colony of 6" sit awkwardly together. Is a self-governing house under a company charter the intended reading?
+- Settled: yes; a self-governing Pearl House under a company charter.
 
 ### State 170: Polity 170 (Hirkhē forge principality, southeast Bēsadō)
 **State language:** 16.1.6 · **Regime:** 12 (non-human state) + 10
@@ -1650,7 +1646,7 @@ says what it depends on.
 - Trade: 'Quay-talk' (proposal): a port pidgin of 4.1.1 and 7.6.1 with Berkapkhē oath words.
 - Recognised: 7.6.1 (the founders' people); 22.3.2 (Lamhankhē, 20%).
 - Note: Founded 1,260 years ago by a slave revolt and now a colony of Polity 2 with 35% settlers, it has two layers that do not speak to each other: the metropole's 4.1.1 at the top and the freedmen's 7.6.1 below, where the revolt day is kept. The 626k seaport is 70% 7.6.1 and 30% Lamhankhē, so the settlers seem to live outside the city, and quay-talk is how the two meet. The name stays in 7.6.1, since the town and its name are older than the colony.
-- Questions: The 626k seaport shows no 4.1.1 although settlers are 35% of the state. Do the settlers live in a separate fort or district?
+- Settled: the settlers live in a walled settler quarter beside the port, which speaks 4.1.1; the port itself speaks 7.6.1.
 
 ### State 173: Polity 173 (Hirkhē pilgrim town, east Bēsadō)
 **State language:** 16.1.2 · **Regime:** 12 (non-human state) + 5
@@ -1729,7 +1725,7 @@ says what it depends on.
 - Trade: a "tide pidgin" of 14.1.2 and 5.1.1, with the Coral-Tower Nahkhē, who are the other half.
 - Recognised: 14.1.2.
 - Note: A 1,270-year-old post where Polity 13's factors and Coral-Tower Nahkhē live in equal numbers. The factor's books are in the metropole's script; to the Nahkhē and the forest peoples inland it is an unreadable mark, which is what the special feature records. Everyday business runs in the tide pidgin, timed by the tides that the Nahkhē ways keep sacred.
-- Questions: The pipeline gives Family 108 (a forest relic family) as state language, but no 108 speakers appear in the levelled data. Is the "unreadable script" meant to be Polity 13's own script (my reading), or a local one?
+- Settled: the unreadable script is Polity 13's own company script; the post is named in 5.1.1.
 
 ### State 183: Polity 183 (trading post, northwest Ēkudō)
 **State language:** 5.1.1 · **Regime:** 6 (colonial) + 9 (trade language)

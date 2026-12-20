@@ -41,9 +41,6 @@
     "6.1.1",
     "vassals' own tongues"
    ],
-   "questions": [
-    "Did Fallen empire 6 write? If not, the Old Throne Tongue is Polity 2's own ~700-year-old invention and the regime is 5 alone."
-   ],
    "academy": true
   },
   {
@@ -85,9 +82,6 @@
    "recognised": [
     "5.1.3"
    ],
-   "questions": [
-    "Which neighbour supplies the judges? Proposed Polity 100; alternative Polity 29."
-   ],
    "academy": false
   },
   {
@@ -108,7 +102,6 @@
     "4.2.2",
     "12.1.1"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -149,9 +142,6 @@
     "22.1.1 (Lake Courts) and their learned register",
     "42.x (Alawankhē, 6% of the core)"
    ],
-   "questions": [
-    "The Wardens draft says the human empire on the Wardens' home ground 'no longer privileges the faith', but the data has Polity 7 favouring Tradition 14. Which holds?"
-   ],
    "academy": true
   },
   {
@@ -172,9 +162,6 @@
     "18.2.3",
     "4.4.1",
     "25.2.1"
-   ],
-   "questions": [
-    "Is the royal house human, Gulikhē or mixed? If human, the court language is adopted (add regime 2) and the coronation breath-oath is a famous evasion."
    ],
    "academy": true
   },
@@ -201,9 +188,6 @@
     "48.3.1",
     "68.1.1"
    ],
-   "questions": [
-    "empires.json lists Polity 9 as a successor of Fallen empire 4 but the digest gives no claim: does it claim it?"
-   ],
    "academy": false
   },
   {
@@ -220,9 +204,6 @@
    "trade": "2.1.1. The river-mouth port (5.8 million) is so large that foreign seafarers learn its speech, not the other way round.",
    "recognised": [
     "Old Caravan Tongue (the Church of One Seal's chartered registry town, for sealing only)"
-   ],
-   "questions": [
-    "The Church of One Seal's seat (−1.11, −111.23 in traditions.json) is exactly State 10's seat, although State 10's religion is Tradition 8. I have made the registry town a chartered enclave inside 10, keeping its Old Caravan Tongue. Confirm this, or move the church's seat to neighbouring 91 (a caravan-faith state)."
    ],
    "academy": true
   },
@@ -259,9 +240,6 @@
    "recognised": [
     "56.1.1 (Hanëkhē lock guild, by charter; rumble-register lock signals)"
    ],
-   "questions": [
-    "Is Polity 12 the island thalassocracy whose foreign rule the Unheld survived (wanderers-and-healers.md §2)?"
-   ],
    "academy": false
   },
   {
@@ -293,10 +271,6 @@
    "recognised": [
     "39.1.1, 39.2.1, 39.3.1, 46.2.1 (Talkhē peoples; their elders' testimony)",
     "the vassals' own court languages (72, 81, 97)"
-   ],
-   "questions": [
-    "The Listening Lodges draft (festivals-and-dreams.md §5) says Tradition 22 is also the state faith of \"a Clan Kingdoms high kingship with two official languages and a ruling caste of translators\". In polities.json that special now belongs to Polity 79 (southeast Ēkudō), whose faith is not Tradition 22, and the only Tradition 22 states are 14 and 72. Should the draft line go?",
-    "Is the \"ancient learned tongue\" that Talkhē elders recognise in some sendings Classical Retachiw? I have assumed so."
    ],
    "academy": true
   },
@@ -337,7 +311,6 @@
     "57.1.1 (custom)",
     "57.2.1 (custom)"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -352,9 +325,6 @@
    "law_courts": "1.1.1; oaths and verdicts in the Shrine Tongue",
    "liturgy": "the Shrine Tongue (archaic Family 1), for Tradition 54's maxims and oaths",
    "learning": "Retachiw at the capital",
-   "questions": [
-    "The Unheld draft's restored kingdom (~170 years ago, favours the Unheld): Polity 17 (founded 160, favours T54) or Polity 53 (favours T34, founded 290)?"
-   ],
    "academy": false
   },
   {
@@ -385,9 +355,6 @@
     "11.1.2",
     "11.1.4"
    ],
-   "questions": [
-    "The pipeline gives the majority family as Family 7, but the shares are 100% Family 11. Is the pipeline's 'majority' a stale region-level field? The same happens for 21, 83, 115, 136, 144, 161 and 162 (Family 1)."
-   ],
    "academy": false
   },
   {
@@ -404,9 +371,6 @@
    "trade": "'road speech', a 12.2 jargon with 4.3.1 herding words, on the caravan roads",
    "recognised": [
     "12.2.4"
-   ],
-   "questions": [
-    "The Concordat draft names 'a glass-making caravan republic'; here it is a hereditary monarchy. Draft from an earlier run?"
    ],
    "academy": false
   },
@@ -462,10 +426,8 @@
     "3.4.3",
     "3.7.1"
    ],
-   "questions": [
-    "Should 3.4.2 (49% whole) be named as provincial standard?"
-   ],
-   "academy": false
+   "academy": false,
+   "provincial_standard": "3.4.2"
   },
   {
    "code": 24,
@@ -494,9 +456,6 @@
    "chancery": "The inscription tongue: the 2.1 of Fallen empire 2, copied from the walls of the ruined capital. Royal acts are written in it and proclaimed in 2.1.1.",
    "law_courts": "2.1.1.",
    "liturgy": "The inscription tongue, chanted at the ruin-shrine by wall-readers.",
-   "questions": [
-    "Fallen empire 2's capital (0.28°N 114.92°W) is about 1,100 km from State 25's seat. Is the shrine-ruin 25 keeps the empire's real capital (then inside or near 10, 59 or 91?) or a provincial capital within 25?"
-   ],
    "academy": false
   },
   {
@@ -526,9 +485,6 @@
     "17.8.1",
     "17.5.1",
     "17.1.5"
-   ],
-   "questions": [
-    "Name in 8.1.1 (the Litany theocracy, pipeline Family 8) or 16.1.1 (84% of the core)?"
    ],
    "academy": false
   },
@@ -653,9 +609,6 @@
    "recognised": [
     "8.3.1"
    ],
-   "questions": [
-    "Who ruled it during the centuries of foreign rule?"
-   ],
    "academy": false
   },
   {
@@ -687,9 +640,6 @@
    "liturgy": "Old Caravan Tongue formula, terms in 9.1.1 (Factor's Church seat)",
    "trade": "9.1.1; licensed 'pilgrim-callers' for human pilgrims (1.1.6, Family 18)",
    "recognised": [],
-   "questions": [
-    "caravan-faith.md puts the Factor's Church among Family 18 speakers, but the capital is 100% 9.1.1 after levelling: a small human Family 18 merchant quarter, or should the draft say Gulikhē?"
-   ],
    "academy": false
   },
   {
@@ -707,9 +657,6 @@
    "recognised": [
     "18.1.1",
     "3.2.2"
-   ],
-   "questions": [
-    "Pipeline gives Family 18 as state language; core and capital are 14.1.1. Accept 14.1.1?"
    ],
    "academy": false
   },
@@ -776,9 +723,6 @@
    "recognised": [
     "21.3.1"
    ],
-   "questions": [
-    "festivals-and-dreams.md gives the audience levy to a great Clan Kingdoms military empire under Tradition 10; the data give it to Polity 42 (mid Oracle Towns kingdom, Tradition 4). Which is right?"
-   ],
    "academy": false
   },
   {
@@ -797,9 +741,6 @@
    "recognised": [
     "8.1.1",
     "16.1.2"
-   ],
-   "questions": [
-    "Which caravan church do east Bēsadō faithful follow? (lipless-seal dispute)"
    ],
    "academy": false
   },
@@ -871,7 +812,6 @@
     "23.1.1",
     "84.1.1"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -889,7 +829,6 @@
     "12.6.1",
     "23.1.1"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -905,9 +844,6 @@
    "liturgy": "monsoon calendar in 1.1.2 and 25.1.1; the oracle's veto pronounced in the Old Ruin Tongue",
    "recognised": [
     "1.1.2"
-   ],
-   "questions": [
-    "peace-communes.md has the southwestern empire fall to plague and famine ~2,200 years ago; empires.json has Fallen empire 4 fall to a Godfall ~2,650 years ago. Same empire?"
    ],
    "academy": false
   },
@@ -1077,9 +1013,6 @@
    "law_courts": "Townless judges hear cases in 7.2.1 and pronounce the verdict in the heralds' archaic Family 1, which belongs to no party.",
    "liturgy": "Truce Games: proclamations in the heralds' archaic Family 1.",
    "trade": "Under the market peace, 7.2.1 with 18.1.2 traders from the chiefdoms of Zone 19; 7.2 has long lived bilingual with Family 18.",
-   "questions": [
-    "Is Polity 62 the Truce Games draft's 'kingdom with no written law'? It is the only Olive Republics state in this group that favours Tradition 9."
-   ],
    "academy": false
   },
   {
@@ -1150,9 +1083,6 @@
    ],
    "army": "fleet: 13.1.1 with a deck jargon",
    "liturgy": "the founders' oath recited yearly in the slaves' galley jargon",
-   "questions": [
-    "Who were the slaveholders, and what did they speak?"
-   ],
    "academy": false
   },
   {
@@ -1184,9 +1114,6 @@
     "3.2.1",
     "14.1.1"
    ],
-   "questions": [
-    "Name in company 5.1.1 or keep pre-colonial 3.2.2 name?"
-   ],
    "academy": false
   },
   {
@@ -1201,9 +1128,6 @@
    "trade": "the coin's two legends and its weight-names as a market counting jargon",
    "recognised": [
     "6.1.1"
-   ],
-   "questions": [
-    "Polities 70 and 174 share the special 'coins are the trade currency of half a continent': split land/sea, or make one the minter of the other's coin?"
    ],
    "academy": false
   },
@@ -1291,7 +1215,6 @@
    "recognised": [
     "4.2.1 (co-equal)"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -1355,9 +1278,6 @@
     "75.1.1",
     "75.3.1"
    ],
-   "questions": [
-    "Is the translator caste the same body as the magocratic council (written as overlapping) or separate?"
-   ],
    "academy": false
   },
   {
@@ -1415,9 +1335,6 @@
    "learning": "Retachiw for astronomy and reckoning. Academy candidate (the great observatory).",
    "recognised": [
     "11.1.3 (Thorn-Country Herders, 17%)"
-   ],
-   "questions": [
-    "The Wardens draft has a Berkapkhē astronomer-state that holds the Wardens as its state faith and sets the ward calendar. In the data the astronomer city is Polity 83, which patronises several faiths, and the Berkapkhē state that favours Tradition 14 is the khanate, Polity 21. Which is meant?"
    ],
    "academy": true
   },
@@ -1493,9 +1410,6 @@
    "recognised": [
     "66.1.1"
    ],
-   "questions": [
-    "Accept a 3.3.1 raider court over 3.1.2 farmers (pipeline has no court difference)? If so, name in 3.3.1?"
-   ],
    "academy": false
   },
   {
@@ -1553,10 +1467,6 @@
     "9.1.1",
     "14.1.4",
     "18.2.3"
-   ],
-   "questions": [
-    "Pipeline gives Family 18 / majority Family 1; levelled data favours 5.1.1 (overlord) and 14.1.4 (core). Confirm 5.1.1 for naming.",
-    "Which caravan church serves the colony (Factor's Church nearest)?"
    ],
    "academy": false
   },
@@ -1661,10 +1571,8 @@
    "recognised": [
     "8.2.1 (co-equal crown)"
    ],
-   "questions": [
-    "As a dual kingdom it may have two names. Coin a single 2.6.1 name (as the pipeline's state language says), or a pair (2.6.1 and 8.2.1)?"
-   ],
-   "academy": false
+   "academy": false,
+   "co_name_language": "8.2.1"
   },
   {
    "code": 100,
@@ -1763,24 +1671,18 @@
     "22.1.5",
     "22.1.3"
    ],
-   "questions": [
-    "Which caravan church? Assumed the Counting-House Church."
-   ],
    "academy": false
   },
   {
    "code": 107,
    "state_language": "2.1.2",
    "regime": [
-    1,
+    2,
     7
    ],
    "court": "2.1.2.",
    "chancery": "2.1.2. The glass formulas are written only in the liturgical tongue and kept in the ancestral hall.",
    "liturgy": "Archaic Family 4 (Tradition 11, ancestor ladder of south Ēkudō), for the princely house's ancestor rites.",
-   "questions": [
-    "Does the princely house descend from the south Ēkudō colonists who brought Tradition 11? If so, the regime would read 2 + 7 (a fully assimilated conquest house that keeps its old tongue only for its ancestors)."
-   ],
    "academy": false
   },
   {
@@ -1809,7 +1711,6 @@
    "chancery": "laws woven into tapestries (proposal: Gulikhē weave-script), read aloud in 9.1.1",
    "law_courts": "judges must be 'weave-readers'; either sub-branch",
    "trade": "9.1.x; woven tallies for dyes and spices",
-   "questions": [],
    "academy": false
   },
   {
@@ -1838,7 +1739,6 @@
    "recognised": [
     "14.1.2 (co-equal)"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -1852,7 +1752,6 @@
    "chancery": "Retachiw for laws, charters and letters abroad; 12.4.1 for local tax and harbour books",
    "law_courts": "12.4.1, judgements recorded in Retachiw",
    "learning": "Retachiw",
-   "questions": [],
    "academy": false
   },
   {
@@ -1868,9 +1767,6 @@
    "recognised": [
     "8.1.1",
     "17.x (River Hunkhē)"
-   ],
-   "questions": [
-    "Is 113 the Bridge Lodges' bridge-capital Hirkhē kingdom? Its data has almost no Family 1."
    ],
    "academy": false
   },
@@ -1921,7 +1817,6 @@
    "chancery": "temple script (proposal: conduit script), read only by the conduit's priests and the princes",
    "liturgy": "9.1.2; the king's words when the power speaks are recorded verbatim in the conduit script",
    "trade": "9.1.2, unwritten contracts sworn on the breath",
-   "questions": [],
    "academy": false
   },
   {
@@ -1935,9 +1830,6 @@
    "law_courts": "hired foreign judges in their own tongue, through two sworn court-tongues",
    "recognised": [
     "13.1.4"
-   ],
-   "questions": [
-    "Which neighbouring state supplies the judges?"
    ],
    "academy": false
   },
@@ -2036,7 +1928,6 @@
    "court": "9.1.1 in an archaic register copied from the living saint",
    "chancery": "9.1.1 (proposal: weave-script)",
    "liturgy": "9.1.1 (cave-shrines of the deep powers)",
-   "questions": [],
    "academy": false
   },
   {
@@ -2065,9 +1956,6 @@
    "chancery": "14.1.4 in caravan-faith registries (proposal: caravan seal script)",
    "liturgy": "Old Caravan Tongue sealing formula; rest in 14.1.4",
    "trade": "14.1.4; port Nahkhē-Family 18 jargon with human merchants",
-   "questions": [
-    "Which caravan church serves the lagoon (Factor's Church or Harbour Houses)?"
-   ],
    "academy": false
   },
   {
@@ -2095,9 +1983,6 @@
    "law_courts": "14.1.1.",
    "liturgy": "Old Caravan Tongue, memorised (Church of Closed Accounts usage).",
    "trade": "14.1.1 at sea; Family 10 with the empire inland.",
-   "questions": [
-    "The Church of Closed Accounts is seated at about 25.86°N 102.61°E, about 45 km from this house's 407k seaport (99% 14.1.1), but the draft calls it a Family 10 river-valley city. Which polity holds the church's seat?"
-   ],
    "academy": false
   },
   {
@@ -2113,9 +1998,6 @@
    "trade": "Raft-talk, a pidgin of 40.2.1 and 7.1.1 used on the timber rafts and in the 1.1-million river-mouth port.",
    "recognised": [
     "40.2.1, 28.3.1 (Hanëinkhē headmen's courts)"
-   ],
-   "questions": [
-    "The pipeline gives Family 38 (island seafarers) as 129's state and majority language, but the data shows no Family 38 speakers (40.2.1, 7.1.1, 28.3.1). I used 7.1.1, the overlord's language. Is the Family 38 entry an error?"
    ],
    "academy": false
   },
@@ -2270,9 +2152,6 @@
    "recognised": [
     "22.3.2 (Lamhankhē, the seagoing branch, 30%)"
    ],
-   "questions": [
-    "The Counting-House Church's seat (43.14°N 38.08°E) falls on Polity 140's city. Please confirm."
-   ],
    "academy": false
   },
   {
@@ -2322,7 +2201,6 @@
     "60.1.1 (custom)",
     "52.1.1 (custom)"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -2499,9 +2377,6 @@
    "recognised": [
     "18.1.1"
    ],
-   "questions": [
-    "To whom is the ritual tribute paid?"
-   ],
    "academy": false
   },
   {
@@ -2527,7 +2402,6 @@
    "recognised": [
     "12.8.2"
    ],
-   "questions": [],
    "academy": false
   },
   {
@@ -2542,9 +2416,6 @@
    "army": "8.1.2 (militia month)",
    "liturgy": "Old Caravan Tongue sealing formula, vernacular contracts (Counting-House Church)",
    "trade": "harbour pidgin of 7.1 words on 8.1.2",
-   "questions": [
-    "Confirm the Counting-House Church for this island."
-   ],
    "academy": false
   },
   {
@@ -2628,7 +2499,6 @@
    "court": "12.7.1",
    "chancery": "none written: laws carried by bell peals kept by 'bell-wardens'",
    "liturgy": "vernacular (millenarian movement)",
-   "questions": [],
    "academy": false
   },
   {
@@ -2689,9 +2559,6 @@
    "recognised": [
     "7.1.1"
    ],
-   "questions": [
-    "Is a self-governing restored house under a company charter the intended reading of 'restored state' + 'colony of 6'?"
-   ],
    "academy": false
   },
   {
@@ -2735,9 +2602,6 @@
     "7.6.1 (the founders' people)",
     "22.3.2 (Lamhankhē, 20%)"
    ],
-   "questions": [
-    "The 626k seaport shows no 4.1.1 although settlers are 35% of the state. Do the settlers live in a separate fort or district?"
-   ],
    "academy": false
   },
   {
@@ -2770,9 +2634,6 @@
    "recognised": [
     "6.3.4"
    ],
-   "questions": [
-    "See Polity 70: shared 'coins of half a continent' special."
-   ],
    "academy": false
   },
   {
@@ -2798,7 +2659,6 @@
    "court": "12.7.2 (officers by lot)",
    "chancery": "12.7.2",
    "trade": "port jargon of 12.7 with sailors' words; 'guest-speakers' recite guest-right in the visitor's tongue",
-   "questions": [],
    "academy": false
   },
   {
@@ -2858,7 +2718,6 @@
    "court": "4.5.2",
    "chancery": "4.5.2; tribute and letters to State 5 in 12.1.2 by the overlord's resident 'tribute-clerk'",
    "liturgy": "mourning cult in the vernacular; sacred names in the old godfall form",
-   "questions": [],
    "academy": false
   },
   {
@@ -2870,7 +2729,6 @@
    "court": "128.2.1",
    "chancery": "128.2.1 toll books",
    "trade": "harbour jargon of 128.2.1 and Family 38; pilots use the Family 128 route-song register; 'chain-clerks' name the toll",
-   "questions": [],
    "academy": false
   },
   {
@@ -2884,9 +2742,6 @@
    "trade": "'tide pidgin' of 14.1.2 and 5.1.1",
    "recognised": [
     "14.1.2"
-   ],
-   "questions": [
-    "Pipeline gives Family 108 but no 108 speakers in levelled data. Is the unreadable script Polity 13's own (assumed) or a local one?"
    ],
    "academy": false
   },
