@@ -259,6 +259,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Recognised: 56.1.1, by charter, for the Hanëkhē lock-and-canal guild; lock signals are passed in the Hanëkhē rumble register, which humans feel only as a pressure in the chest.
 - Note: The pipeline's court differs from the majority, and the data shows why: a thin crust of Family 34 seafarers (15 %) rules a realm three-quarters Family 1, from a capital that still speaks their tongue. Like many sea-raider elites, the houses rule through the clerks of the people they took, so the laws are written in 1.3.2 and spoken in 34.1.2. The guild of Hanëkhē (14 % of the core) holds its locks under a charter written in 1.3.2 but negotiated in slow 1.3.2 through guild speakers, because the giants' own tongue is not learned by humans. Its seaport at 13°N in Nuzudō, still 1.1.1-speaking, is the remnant of a wider rule over the Oracle Towns' coast (see questions).
 - Settled (religions session): Polity 12 is not the thalassocracy the Unheld survived (that is 33). Its houses and their marine follow the Sworn of the Storm (Tradition 28), the court's faith, which few of the farmers share; the sailors' oaths are sworn in the court's 34.1.2, so the realm's one sacred oath is in the tongue most subjects do not speak. (From the religions session's reconciliation, pending the author's review.)
+- Settled (main session): the Sworn of the Storm is held by about 14 %; the rest follow place-power covenants or mask societies (26 % each). The court took up a faith of Family 1 farmers while speaking 34.1.2 itself, so its storm oaths are sworn in the court's tongue to a farmers' god.
 
 ### State 13: Polity 13 (maritime empire, west Selidō)
 **State language:** 5.1.1 · **Regime:** 1 + 7 (liturgical)
@@ -446,6 +447,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: 20.1.1 in the four seaports.
 - Recognised: 13.1.1, 13.1.2 (the Family 13 provinces, 48 % of the people).
 - Note: The core is entirely 20.1.1, but nearly half the kingdom speaks Family 13, the tongue of the homeland of the city-power cult (Tradition 50) that its court favours. The cult is the capital's and the great houses', not the provinces', and they feed it in their own 20.1.1. The noble houses settle feuds by marriage, so a high household commonly has a 13.1 mother and a 20.1 father, and the houses' **marriage-brokers** act as the realm's go-betweens and interpreters. The merchant republic's assembly works in 20.1.1. Each Family 13 province keeps its own court tongue by charter, sealed in the marriage that brought it in.
+- Settled (main session): the city-power cult (Tradition 50) is held by about 6 % of the people; most follow the hearth and field powers (69 %) or Tradition 15 (16 %). Court and people share the cult's language family but not the cult, so its rites are heard in a familiar tongue by people who do not keep them.
 
 ### State 32: Polity 32 (kingdom, southwest Ēkudō)
 **State language:** 6.2.3 · **Regime:** 4 (two co-equal languages)
@@ -710,6 +712,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Chancery: 13.1.1.
 - Liturgy: the city-power cult (Tradition 50), the court's faith, held by few of its people. The city's power is fed in plain 13.1.1, with no sacred tongue.
 - Note: 99 % 13.1.1, so the people's tongue is not in question. A commune with a child on the throne for three reigns running has made the ruler's spoken word a formality: the formulas are in a stiff, archaic 13.1.1 that no child could make up, and the commune is proud of that. It shares its language with its rival 67, so the quarrel between them is about cities and powers (Tradition 50), not tongues. Here the city-power cult is the faith of the court and the commune's council, and few of the people share it.
+- Settled (main session): the city-power cult is held by about 7 %; most follow the hearth and field powers (57 %) or Tradition 32 (23 %). The people speak the cult's own 13.1.1 without keeping it.
 
 ### State 61: Polity 61 (elective kingdom, west Bēsadō)
 **State language:** 2.1.1 · **Regime:** 1 (one people, one tongue)
@@ -766,6 +769,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: the court favours the city-power cult (Tradition 50), held by few of its people; the city's power is fed in plain 13.1.1. On the Day of the revolt, the founders' oath is recited in the mixed galley jargon the slaves spoke, kept word for word though no one now speaks it.
 - Note: The kingdom is 100 % 13.1.1 today. The slaves who founded it came from many shores and rose together in a galley-and-dock jargon. The kingdom keeps that jargon for one day a year: the oath and the founders' names are recited in it, and children learn it by rote as the "free tongue". It holds that 13.1.1 was the masters' language, even though it is now everyone's.
 - Settled: the slaveholders were 13.1.1-speaking lords, so the irony stands: the free kingdom speaks its former masters' tongue and keeps the slaves' jargon only for the Day.
+- Settled (main session): the city-power cult is held by about 11 %; most follow Tradition 32 or the hearth and field powers (41 % each). The freedmen speak the cult's 13.1.1 but keep other gods, a pointed fit for a kingdom founded against its masters.
 
 ### State 68: Polity 68 (march, northwest Ēkudō)
 **State language:** 7.1.2 · **Regime:** 1 (one people, one tongue)
