@@ -423,6 +423,9 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *jila* | school | \**gila* | *Dōjila* |
 | *tsot* | thing | \**tsot* | |
 | *watsi* | song | \**wati* | |
+| *uza* | memory | \**ʔusa* | |
+| *kos* | rage, wrath | \**qʼos* | |
+| *dū* | silence | \**tʼuʔ* | |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -519,8 +522,12 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *yak* | cold | \**yak* | *yakër* (glacier) |
 | *hir* | hot, warm | \**xir* | *hirhap* (the academies' unit of mana) |
 | *jiw* | narrow | \**giw* | *Jiw Tsikh* |
+| *yot* | former, earlier | \**yot* | |
+| *dan* | other; against | \**tʼan* | |
 | *kan* | one | \**kan* | |
 | *yap* | four | \**yap* | |
+| *tsun* | five | \**tsun* | |
+| *lū* | ten | \**luʔ* | |
 | *yets* | hundred | \**yets* | |
 
 ### Verbs
@@ -531,7 +538,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *bek* | go | \**gʷek* | Irregular; past from *tū* |
 | *tū* | depart | \**tuʔ* | |
 | *dir* | come | \**dir* | *dirshidë* (at the coming) |
-| *sop* | dwell, sit, lie | \**sop* | *sofin* |
+| *sop* | dwell, sit, lie | \**sop* | *sofin*; *sips* (seat, sitting) |
 | *dop* | take | \**dob* | *dovin* |
 | *pel* | make | \**kʷel* | Past *kalōlin* |
 | *ret* | see, know | \**ret* | *rits* (knowledge); *-rët* |
@@ -540,7 +547,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *ep* | eat | \**eb* | *ips* (eating) |
 | *jet* | carve, write | \**get* | *jits* (writing) |
 | *har* (2) | die | \**ħer* | *hirs* (death) |
-| *khor* | say | \**qor* | *-khër* (reported) |
+| *khor* | say | \**qor* | *-khër* (reported); *khirs* (tale, telling), a near-homophone of *khir* (north) |
 | *sē* | suppose, think | \**say* | *-sē*, *-zē* (inferred) |
 | *hak* | raise, build | \**hak* | |
 | *nah* | swim, float | \**nax* | |
@@ -554,6 +561,16 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *okh* | cut; a cut, a wound | \**oq* | *chirsokh* |
 | *sangk* | work | \**sank* | |
 | *dehu* | wash away, sweep away (of water) | \**tʼexu* | *Ritsidëhu* (the Gnosiclysm) |
+| *yam* | swear | \**yam* | *yims* (oath, pact) |
+| *nod* | bind, tie | \**nod* | Citation form *not* (final devoicing), but *nodin* (I bind); *nodar* (bound) |
+| *got* | curse | \**kʼot* | *gotar* (cursed) |
+| *met* | restrain | \**metʼ* | *medin* (I restrain); *mits* (restraint) |
+| *nik* | ask, seek | \**nik* | *nichin* (I ask); *niks* (inquiry) |
+| *hok* | climb, reach | \**ħok* | *hochin* (I climb); *hiks* (climbing, ambition) |
+| *lak* | forget | \**lakʷ* | *lapin* (I forget), by the labiovelar split; *liks* (forgetting) |
+| *tsom* | pity, spare | \**tsom* | *tsims* (mercy) |
+| *tsō* | end, cease | \**tsoħ* | *tsohin* (I end), like *lahin*; *tsōnu* (ending) |
+| *gap* | hunt | \**kʼap* | *gafin* (I hunt) |
 
 ### Grammatical endings
 
