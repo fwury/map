@@ -113,7 +113,7 @@ jargon (Zone 2) and the galley jargon of 67.
 
 ## Open questions
 
-Round 2 with the main session is settled: each entry's **Settled** line records the answer. Questions about the religion drafts went to the religions session; the entries affected carry an **Open (religions session)** line, and their choices stand until it replies.
+Round 2 with the main session is settled: each entry's **Settled** line records the answer. Questions about the religion drafts went to the religions session; its answers are recorded as **Settled (religions session)** lines, pending the author's review of its drafts.
 
 ## States
 
@@ -196,7 +196,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Learning: Retachiw. Academy candidate: the old lake country, with the Lake Courts and their learned register inside the core.
 - Recognised: 11.1.1, 11.2.1, 11.1.3, 11.2.2 (Berkapkhē, 54% of the empire); 22.1.1 (Lake Courts) and their learned register; 42.x (Alawankhē, 6% of the core).
 - Note: A human court speaking 1.1.1 (31% of the empire, 49% of the core) rules a realm in which Berkapkhē are 54%: a conquest elite at the scale of the empire, though not in its core. The silent council is a written diglossia: councillors write their arguments on tablets in the ward-script, a tongue nobody speaks at home, so every word is already a record and nothing can be overheard. The old imperial heartland now speaks Berkapkhē 11.1.1, so the empire claims a dead crown whose country no longer speaks its tongue. Berkapkhē subjects trust bound speech, not writing, and the empire's compromise is a tablet read aloud in full before horn-witnesses, since a binding broken off before its last word binds no one.
-- Open (religions session): The Wardens draft says the human empire no longer favours the faith; the data has Polity 7 favouring Tradition 14, and that is followed here. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): Polity 7 holds the Wardens' faith (Tradition 14), as does the Berkapkhē khanate 21. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 8: Polity 8 (Gulikhē delta empire, southeast Ēkudō)
 **State language:** 9.1.2 · **Regime:** 12 (non-human state) + 5
@@ -254,7 +254,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: "quay-talk", a port jargon of 34.1 words on 1.3 grammar, in every harbour of the realm.
 - Recognised: 56.1.1, by charter, for the Hanëkhē lock-and-canal guild; lock signals are passed in the Hanëkhē rumble register, which humans feel only as a pressure in the chest.
 - Note: The pipeline's court differs from the majority, and the data shows why: a thin crust of Family 34 seafarers (15 %) rules a realm three-quarters Family 1, from a capital that still speaks their tongue. Like many sea-raider elites, the houses rule through the clerks of the people they took, so the laws are written in 1.3.2 and spoken in 34.1.2. The guild of Hanëkhē (14 % of the core) holds its locks under a charter written in 1.3.2 but negotiated in slow 1.3.2 through guild speakers, because the giants' own tongue is not learned by humans. Its seaport at 13°N in Nuzudō, still 1.1.1-speaking, is the remnant of a wider rule over the Oracle Towns' coast (see questions).
-- Open (religions session): Polity 12 is taken to be the thalassocracy whose rule the Unheld survived. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): Polity 12 is not the thalassocracy the Unheld survived (that is 33). Its marine follows the Sworn of the Storm (Tradition 28) as its leading faith; the sailors' oaths are sworn in the court's 34.1.2. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 13: Polity 13 (maritime empire, west Selidō)
 **State language:** 5.1.1 · **Regime:** 1 + 7 (liturgical)
@@ -277,7 +277,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Recognised: 39.1.1, 39.2.1, 39.3.1, 46.2.1 (Talkhē peoples; their elders' testimony); the vassals' own court languages (72, 81, 97)
 - Academy candidate: yes
 - Note: The core is 100 % 15.1.1, but 16 % of the subjects are Talkhē of three peoples speaking four languages from two unrelated families (39.1.1, 39.2.1, 39.3.1, 46.2.1). The empire does not ask them to shift: their elders are its memory of the Gnosiclysm, and it believes a testimony is worthless once translated. So it keeps testimony-keepers, memorisers raised among the Talkhē who repeat the elders' words in the elders' own tongue. Its three vassals each work in their own tongue (72 in 15.1.1 with minorities, 81 without writing, 97 with a mage court speaking 8.8.1) and send tribute through envoys who speak 15.1.1. Telling dreams is a subject's duty, and dreams told in a Talkhē language go to bilingual sorters. It is an academy candidate for its testimony archive and its link to the Lake Courts.
-- Open (religions session): The Listening Lodges' translator-caste kingship is now Polity 79 and is dropped from Tradition 22 here. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): No religious claim on 14 from the Listening Lodges; their second state is the march 72. The translator-caste kingship is 79's, and not a Tradition 22 state. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 15: Polity 15 (caravan empire, west Bēsadō)
 **State language:** 2.1.1 · **Regime:** 9 (trade-language state) + 1
@@ -306,7 +306,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: the Shrine Tongue, archaic Family 1 of the old shrine courts, which the civic philosophy (Tradition 54) uses for its maxims and oaths of office.
 - Learning: Retachiw at the capital, for diplomacy with Polity 12 and the coast.
 - Note: A kingdom of 21 million, entirely 1.1.1, does not need a second language for its people; it needs one for its officials, and the civic philosophy gives them the Shrine Tongue, the pre-conquest court speech the Unheld also kept through the years of foreign rule. Its strangest feature is the archive: there is almost none on paper, because a person's skin is the legal record, and a clerk who reads tattoos is the closest thing it has to a registrar ("skin-readers"). Its vassals (80, 137, 148) take the overlord's officials in 1.1.1 with no interpreter. The 1.5-million mana-well capital is an academy candidate.
-- Open (religions session): The Unheld's restored kingdom does not match the data exactly. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): No link to the Unheld; their state is 53. 17 uses the Shrine Tongue through its civic philosophy (Tradition 54) alone. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 18: Polity 18 (march, northeast Ēkudō)
 **State language:** 3.1.1 · **Regime:** 1 + 3
@@ -337,7 +337,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: on the caravan roads, a "road speech": a 12.2 jargon full of 4.3.1 herding and pack-animal words, used with the 18 % 4.3.1 herders and the Hittup lineages.
 - Recognised: 12.2.4 (the second capital).
 - Note: A people speaking one tongue at home (12.2 is about 65 % of the empire and 93 % of the core), so the interesting divisions are of register, not language. The sung constitution keeps an older stage of 12.2.1 alive, the way the Hittup relays keep old courier formulas, and the law-singers' choir is the closest thing the state has to a chancery of record. Outside the cities the caravan trade in hides, feathers and ivory runs on road speech, which every drover knows and no court uses. Its rival, State 16, keeps the same feast calendar, so the two empires share a sacred tongue that neither speaks.
-- Open (religions session): The Feast Concordat draft's caravan republic is taken to be this caravan empire. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): A Feast Concordat (Tradition 30) state, with 16. Its bells became law-singers, which is why its constitution is sung. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 21: Polity 21 (Berkapkhē iron khanate, northwest Ēkudō)
 **State language:** 11.1.1 · **Regime:** 12 (non-human) + 7 (liturgical)
@@ -541,7 +541,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: the river ports deal with the Alakapkhē of the neighbouring canopy through 21.3.1-speaking go-betweens called "rope-brokers", who trade at the foot of the trees, since most Alakapkhē will not come down to the floor.
 - Recognised: 21.3.1 (Alakapkhē, 6 %), in the Deck Lineages' and Root-Bridge Builders' own villages.
 - Note: The kingdom is 92 % 1.1.2 (core 99 %), an inland river kingdom governed by lot and a merchants' chamber. Its tax is paid by attending its festivals, so the festival language, 1.1.2, is in effect the tax language. The 8 % Alakapkhē live above the floor and are counted by the rope-brokers, not by the ward rolls.
-- Open (religions session): The audience levy is taken to belong to Polity 42. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): The Stage League's audience levy is 42's, taken about 250 years ago from one of the league's daughter centres; the state faith is the monsoon keepers' (Tradition 4). (From the religions session's reconciliation, pending the author's review.)
 
 ### State 43: Polity 43 (Hunkhē hunting kingdom, east Bēsadō)
 **State language:** 17.1.1 · **Regime:** 12 (non-human state) + 11
@@ -613,7 +613,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: the monsoon keepers' calendar, called in 1.1.2 and 25.1.1. The oracle's veto is announced in the Old Ruin Tongue, which helps nobody understand it.
 - Recognised: 1.1.2 (73 % of the whole).
 - Note: The pipeline marks the court as different: Family 25 rules a 1.1.2 majority, and the core is split 53 % 25.1.1 against 47 % 1.1.2. The claim on Fallen empire 4 brings in a third, dead tongue that neither people speaks. The realm is famous for its unreliable oracle, and it is fitting that the oracle speaks a language almost no one can check.
-- Open (religions session): Fallen empire 4 fell to a Godfall about 2,650 years ago (empires.json is authoritative). The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): The temple realm expels whomever its oracle names a heretic (the Tenancies draft). Fallen empire 4 fell to a Godfall about 2,650 years ago in every draft. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 51: Polity 51 (kingdom, north Ēkudō)
 **State language:** 18.1.1 · **Regime:** 1 (one people, one tongue)
@@ -717,7 +717,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Truce Games: proclamations in the heralds' archaic Family 1.
 - Trade: Under the market peace, 7.2.1 with 18.1.2 traders from the chiefdoms of Zone 19; 7.2 has long lived bilingual with Family 18.
 - Note: This is taken to be the Truce Games draft's 'kingdom with no written law, whose judges are Townless too'. Law lives in remembered verdicts and in the heralds' formulas, which are spoken in an archaic Family 1 that is no one's mother tongue, on purpose. The great market's peace is proclaimed by heralds in that same tongue each season, so the market belongs to no member either. The court speaks plain 7.2.1, and nothing the state does is written down.
-- Open (religions session): Polity 62 is taken to be the Truce Games' kingdom with no written law. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): The one state favouring the Truce Games (Tradition 9): its market lies under a peace no war may break. The slave-revolt republic is 172, which still sends a team to the games. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 63: Polity 63 (kingdom, west Bēsadō)
 **State language:** 8.2.1 · **Regime:** 7 (liturgical) + 4
@@ -905,7 +905,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Learning: Retachiw for astronomy and reckoning. Academy candidate (the great observatory).
 - Recognised: 11.1.3 (Thorn-Country Herders, 17%).
 - Note: A Berkapkhē city with a human-sized reach: its observatory sets its neighbours' calendar, and the Wardens' ward-calendar depends on eclipse predictions. A calendar has to be read by everyone, so the astronomers publish it in Retachiw, the neutral learned tongue, and swear to it in 11.2.1. The oldest Berkapkhē words for star and reckoning are Lake Court learned words, and the astronomers like to say that their craft came from the same teachers as Retachiw's.
-- Open (religions session): The astronomer city is Polity 83 and the Berkapkhē Wardens state is Polity 21. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): The observatory city patronises several faiths and is the Wardens' contractor for eclipse dates, not a believer; the Wardens' Berkapkhē state is 21. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 84: Polity 84 (kingdom, northwest Ēkudō)
 **State language:** 7.3.1 · **Regime:** 9 (trade language)
@@ -1152,7 +1152,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Law-courts: 16.1.1; for mixed parties, the Bridge Lodges' sign creole of dream-signs.
 - Recognised: 8.1.1 (6 %), 17.x (River Hunkhē, 2 %).
 - Note: The oldest forge principality (about 1,010 years), 92 % 16.1.1. Its state tradition, the Bridge Lodges (Tradition 43), swears neighbours who share no tongue into pairs, and their dream-telling grew a sign creole. The principality uses that creole as its civic channel with human and Hunkhē subjects. Hunkhē can sign what they cannot say with their lips, and so the creole suits them better than speech. Having no border guards, it has no frontier interpreters either. Strangers find their own way, and the lodges teach them the creole.
-- Open (religions session): Polity 113 is taken to be the Bridge Lodges' bridge capital; the draft's Family 1 pairs do not fit the data. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): The Bridge Lodges (Tradition 43) are the state faith of 113, 142 and 177. The first pairs met at a river crossing in Zone 3 (east Bēsadō), where Family 8 and Family 1 live together, not in 113; 113 took up the lodges and their sign creole later. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 114: Polity 114 (principality, northwest Ēkudō)
 **State language:** 7.6.2 · **Regime:** 7 (liturgical) + 5 (many recognised)
