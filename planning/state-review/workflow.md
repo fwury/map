@@ -39,6 +39,16 @@ changes from the main session are marked **(proposed)** until the author approve
 
 When everything about the state is discussed and changed, update all the articles it touches.
 
+## Depth by size (author, 2026-12-20)
+
+- **Large states:** full articles, polished city articles, and articles for their magical sites,
+  important peaks and other notable features. Expect to spend real time on each.
+- **Medium states:** every section, in less detail. Every city still gets its own article.
+- **Small states:** a short overview article. Still review their religions in detail, and name
+  all their cities and towns.
+- Every city, town and geographical feature in a state gets a conlanged name that replaces the
+  placeholder.
+
 ## Then its cities
 
 After the state: its largest city and its other cities (towns later). Flesh each out so it feels
@@ -51,11 +61,26 @@ lived in.
   peace"); people; gods; anything else.
 - No English proper names. Refer to places, states, peoples and religions by their own names.
 
+## Titles and openings (author, 2026-12-20)
+
+- **Title:** the English form, built from the conlanged name plus an English generic, with the
+  other names as aliases: `Bay of Qwerty (aliases: Tala Qwertyan, Kwërti-genitive form)`.
+  Use "Mount X", "X Sea" or "Sea of X", and so on, whichever fits the form (a genitive in the
+  source usually gives "Sea of X").
+- **Opening:** the English name in bold first, then the other names in brackets, the local
+  language first and Retachiw second:
+  `The **Bay of Qwerty** ([[Local language]]: **Tala Qwertyan**, "bay of [[Qwerty]]";
+  [[Retachiw]]: **…**) …`
+  Give a literal gloss in quotes only when it helps.
+
 ## Spirit
 
 - Draw on the whole range of human cultures, so the world feels more diverse than the real one.
   Avoid anglocentric, eurocentric and orientalist defaults, and stereotypical high fantasy.
 - The world should feel exciting, explorable, and full of interesting things.
+- Every state and city needs something that makes it unique and could carry endless main quests
+  and side quests. Do not overdo it: packing in quirks makes a world feel fried. Keep it
+  realistic, with a few strong premises that follow from the data, and ordinary life around them.
 
 ## Review rule
 
