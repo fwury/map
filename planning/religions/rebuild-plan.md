@@ -1,0 +1,76 @@
+# Religions: the rebuild (plan)
+
+Decided with the author on 2026-12-20. Every religion is to be rebuilt. The existing drafts in
+`drafts/` are superseded, but strong ideas may be salvaged into richer faiths. The articles
+already approved stay as fixed points: `encyclopedia/lore/history/gnosiclysm.md`,
+`encyclopedia/lore/powers/aruharwan.md`, `encyclopedia/lore/organizations/mits-hol.md` and
+`retnwe.md`. The cosmology also stays.
+
+## The author's rules
+
+- **Mythic and deep.** Most large religions are mythical, with a rich history and real
+  theology, philosophy and ethics as applicable. None should be flat.
+- **Practice first.** Write from the believer's side, and that begins with practices and
+  traditions, since that is how people experience religion: daily and weekly devotions, diet,
+  fasting, prayer, places of gathering, charity, festivals, rites of passage. Myth, theology
+  and history matter as much, but daily life comes first in the writing.
+- **Mostly theistic or spiritual.**
+  - About 20–30 % are non-theistic. These are still spiritual and rich, as Buddhism, Daoism
+    and Confucianism are.
+  - At most 2–3 are explicitly atheistic or anti-theistic.
+- **Large religions syncretise wherever they spread.** They show the internal diversity of
+  Christianity, Islam, Hinduism and Buddhism: regional forms, local saints and spirits,
+  absorbed gods, and blends with other families in border areas.
+- **Religious families follow conquest and history.** Great families spread with empires,
+  trade, migration and conversion.
+- **Isolated peoples keep local folk religions** that can differ between neighbouring tribes
+  or villages.
+- **Great variety, and no fantasy clichés.** Avoid:
+  - elemental pantheons, a sun-king of the gods, or a war god in the Ares mould;
+  - good-against-evil dualism and dark lords;
+  - "old gods against new gods" as a shortcut;
+  - popes, holy knights or spell-casting clerics by default;
+  - chosen-one prophecies, evil necromancer cults, druids;
+  - thin reskins of real religions. Borrow mechanisms, combined from many cultures.
+- **The cosmology stays hidden underneath.** Believers do not know it and do not talk like it.
+  Each religion gets a short "what is really true" note; it is never the starting point.
+
+## Order of work
+
+1. **The sacred history of the world** (first; see below).
+2. **The great powers**: a roster drawn from the history.
+3. **Sites**: fallen gods, battlefields, prisons, sleeping cores and scars, placed on the map,
+   many buried or hidden.
+4. **Religious families**: built on the sacred history and on conquest, trade and migration.
+   Stage 13 homelands and spreads are reused where they fit, and the families are regrouped
+   through an overrides file.
+5. **A pilot family** to set the bar: the northeast one, which unblocks Nuhmise (Polity 1).
+6. The other families, then mid-sized faiths, local religions, and the non-human peoples' ways.
+7. **Update `principles.md`** to these rules. It currently pushes against richness: it says
+   creeds are the exception, that founders, scripture and myths each need a reason, and it
+   aims for about half the religions not to be about powers.
+
+## The sacred history: how it is built
+
+- **Two layers, as in the Gnosiclysm article:**
+  - **what actually happened**, which no one in the world knows in full;
+  - **how peoples remember it**: myths, variant tellings, contradictions.
+
+  A religion is then one interpretation of shared events, as flood myths and dying gods recur
+  across real cultures.
+- **Rich and varied.** Many cosmological events: wars between powers, betrayals, marriages,
+  captivities, sunderings, falls and tragic tales. Not all are wars; many are small, strange or
+  sad.
+- **The world is full of their remnants**: fallen gods, divided powers, sleeping cores and
+  scarred land, many buried, forgotten or misread.
+- **It must fit what is already fixed:**
+  - the cosmology: no true creator; land-born powers; cores and faces; division; godfalls;
+  - the era table;
+  - the Gnosiclysm, and the Aruharwan with their oath;
+  - the moons as old personified powers;
+  - the fallen empires' causes of fall (two Godfalls in their heartlands; a state power that
+    starved);
+  - the magical places already on the map: five Godfalls, the Standing Storm, the
+    Weather-Scar, the Emptied Land, the Wandering Massif, the Fade Country, the Mana Sink, the
+    Halted Season, the Held Valley, the Marked Field, the Witness Meadow, the Remnant Reef, the
+    Ward-Line Country and others.
