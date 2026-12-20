@@ -233,7 +233,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Recognised: Old Caravan Tongue (the Church of One Seal's chartered registry town, for sealing only)
 - Academy candidate: yes
 - Note: The whole kingdom speaks 2.1.1 (97 %, core 100 %). It stands on the ground where Family 2 was born (1°S 113°W) and where Fallen empire 2 ruled, so the court sees no need for a classical form: it holds that its everyday speech is the empire's own, the eldest tongue, and that every other Family 2 language is a fall from it. That makes it the opposite of State 25, which reveres an old written form. The pantheon's homeland and the Church of One Seal's fortified registry town both lie here, so two sacred registers live side by side in hostile coexistence: oracles in plain 2.1.1, sealers in Old Caravan Tongue learned by rote. Because its law turns on predicting eclipses exactly, it is an academy candidate.
-- Open (religions session): The Church of One Seal's registry town is a chartered enclave inside 10. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): the Church of One Seal's walled, chartered registry enclave lies in 10's river-mouth metropolis. Its eclipse law, which ends oaths and debts at each eclipse, is a standing quarrel with the church.
 
 ### State 11: Polity 11 (great kingdom, west Bēsadō)
 **State language:** 2.1.2 · **Regime:** 1 + 5 (one working tongue, chartered quarters)
@@ -494,7 +494,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: 9.1.1 on the rivers. Human pilgrims and traders at the bright spring are handled by licensed "pilgrim-callers", who speak 1.1.6 and Family 18 tongues.
 - Recognised: none formally. The Marsh Clans and Lily-Sea Folk of the core speak the same 9.1.1.
 - Note: The state is 100 % 9.1.1, but the ruling Stilt-City subgroup is a minority in its own core, which is 65 % Marsh Clans and 35 % Lily-Sea Folk. The dynasty therefore rules by oath and breath, not by a separate tongue. The caravan faith's ledger suits a people who already keep clan debts for centuries, and the Factor's Church sits in the capital. Human pilgrims to the fortress-temple cannot swear on the breath, so they swear by the caravan seal, and the pilgrim-callers are paid in fees for each oath.
-- Open (religions session): The Factor's Church is taken to have a human merchant congregation in 37's capital. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): the Factor's Church is seated in 37's stilt-city capital; its human members are Family 18 settlers of Polity 92 downstream.
 
 ### State 38: Polity 38 (federation of peoples, northeast Ēkudō)
 **State language:** 14.1.1 · **Regime:** 4 + 5
@@ -553,7 +553,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: 16.1.2 inland (the Salt Caravaneers, 27 % of the core); an island-seafarers' jargon on 34.1.1 at the main seaport.
 - Recognised: 8.1.1, 16.1.2.
 - Note: Savanna Hunkhē rule a realm in which they are 63 % of the people (48 % of the core), with Salt Caravaneer Hirkhē and human farmers beside them. The state faith prays in the Old Caravan Tongue, full of the lip sounds Hunkhē cannot make cleanly, so Hunkhē seal-formulas come out "lipless". Whether a lipless seal binds is the kingdom's standing quarrel with stricter churches, and many Hunkhē hire a human or Hirkhē **seal-speaker** to say the formula for them. Scent marks of property and boundary are the kingdom's real register, and humans cannot read them.
-- Open (religions session): The Mirage Church is used as a placeholder. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): the Mirage Church, in its homeland.
 
 ### State 44: Polity 44 (kingdom, west Selidō)
 **State language:** 5.1.1 · **Regime:** 1
@@ -981,7 +981,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: a "raft pidgin" on the timber rivers, with a 14.1.4 base (the port is 71 % 14.1.4) and 5.1.1 and 9.1.1 words for wood, measures and money.
 - Recognised: 9.1.1, 14.1.4, 18.2.3.
 - Note: The colony is three-quarters non-settler and three-species: Gulikhē marsh clans (42 %), humans, and Nahkhē of the Upwelling Fleets and Lagoon Kingdoms (16 %, a third of the core). The governor's officials write and judge in 5.1.1 and treat with clans and fleets through charters. The great timber rafts are crewed by all three peoples, and the raft pidgin is the colony's real common tongue from the forests to the sea. The colony favours the caravan faith rather than the overlord's ancestor cult, because its registries seal the timber contracts.
-- Open (religions session): No caravan church is named for this colony yet. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then. The colony is named in 5.1.1.
+- Settled (religions session): the Factor's Church, whose human members are this colony's Family 18 settlers, downstream from its seat in Polity 37's stilt-city capital. The colony is named in 5.1.1.
 
 ### State 93: Polity 93 (sea kingdom, west Bēsadō)
 **State language:** 8.2.2 · **Regime:** 1 + 9 (a treaty jargon)
@@ -1095,7 +1095,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: the caravan faith; contracts in the vernacular, the sealing formula in the Old Caravan Tongue **[script proposal: the caravan seal script]**.
 - Recognised: 22.1.5 and 22.1.3 (the Lamhankhē, 30 %), under guest-right compacts; the Lamhankhē holds deal with the crown through their own envoys.
 - Note: A 1.1.1 aristocracy shares the island with Lamhankhē (30 %: the Forest Holds and the Lake Courts) whose lives span five centuries. It claims Fallen empire 3, which fell 2,650 years ago; the Lake Courts' oral tradition preserves the imperial forms better than any human archive, so the kingdom's claim rests on what the long-lived remember, and the royal heralds learn the old forms from them. Strict guest-right is spoken in formulae every visitor must hear and answer, in 1.1.1 or in a Lamhankhē tongue.
-- Open (religions session): The Counting-House Church is used as a placeholder. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): the Counting-House Church.
 
 ### State 107: Polity 107 (principality, west Bēsadō)
 **State language:** 2.1.2 · **Regime:** 2 (an assimilated conquest house) + 7 (a liturgical layer)
@@ -1261,7 +1261,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: the sealing formula in the Old Caravan Tongue; the rest of the registry in 14.1.4.
 - Trade: 14.1.4 with other Nahkhē; with human merchants a port Nahkhē–Family 18 jargon.
 - Note: A 1,200-year-old Nahkhē kingdom whose kings are chosen from the best divers' families and whose senate are pearl divers. Clicks under water carry better than words in air, so the senate's vote is taken below the surface, where no human can listen. The caravan faith reached it through the pearl trade, and its seals now record pearl contracts; the Old Caravan Tongue formula is the only foreign speech used in the state's business.
-- Open (religions session): No caravan church is named here yet. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): the Factor's Church, seated upriver in Polity 37's stilt-city capital.
 
 ### State 127: Polity 127 (city-state, northeast Ēkudō)
 **State language:** 3.3.2 · **Regime:** 7 (liturgical)
@@ -1279,7 +1279,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Liturgy: Old Caravan Tongue, memorised (Church of Closed Accounts usage).
 - Trade: 14.1.1 at sea; Family 10 with the empire inland.
 - Note: A house headed by its best divers rules in the language of diving: the underwater register is used by only a few families, so it makes a natural court speech and a secret tongue for bargaining in the market. Polity 3's officials deal with the house in hall speech and 10.6.1 through interpreters. The house exiles instead of executing, and its exile colonies abroad keep 14.1.1, which gives the house a network of kin-ports that speak its tongue.
-- Open (religions session): The Church of Closed Accounts' seat lies near this house's seaport. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): the Church of Closed Accounts is seated in this house's seaport; most of its members are Family 10 speakers upriver in Polity 3.
 
 ### State 129: Polity 129 (colony, west Bēsadō)
 **State language:** 7.1.1 · **Regime:** 6 (colonial)
@@ -1384,7 +1384,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Trade: The harbour chain: toll-clerks ('chain-speakers') who take the toll in any tongue that reaches the port.
 - Recognised: 22.3.2 (Lamhankhē, the seagoing branch, 30%).
 - Note: The coordinates of the Counting-House Church's seat fall on this city, a 527k great city, so its usage, the Founder's formula in his own words and everything else in the vernacular, is this state's language policy. The chain across the harbour makes it a toll port whose clerks must deal with every ship. 7.6.1 is the Family 7 branch closest to the Berkapkhē, with an oath form on their model, which serves its trade with the khanate behind it (Polity 19).
-- Open (religions session): The Counting-House Church's seat is taken to be in 140's great city. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Settled (religions session): the Counting-House Church is seated in 140's great city.
 
 ### State 141: Polity 141 (Hanëkhē giants' basin realm, large-island)
 **State language:** 56.2.1 · **Regime:** 12 (non-human) + 4 + 11 (partly)
@@ -1536,10 +1536,10 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Court: 8.1.2, in the chief's council.
 - Chancery: none of its own; the protector's resident keeps registers in 7.1.1, and the caravan registry keeps the only local records.
 - Army: 8.1.2; every adult's month of service is called in the chief's tongue.
-- Liturgy: the Old Caravan Tongue for the sealing formula, contracts in the vernacular (the Counting-House Church).
+- Liturgy: the Old Caravan Tongue for the sealing formula, contracts in the vernacular (the Mirage Church).
 - Trade: a harbour pidgin of 7.1 words on 8.1.2.
-- Note: A small 8.1.2 island under the protection of Polity 6, whose officials speak their own 7.1.1 and deal with the islanders through a harbour pidgin and a few island-born clerks. The caravan faith probably came with the protector's ships from northwest Ēkudō, so its church is the Counting-House Church, which lets contracts be written in the vernacular and keeps the Old Caravan Tongue only for the seal.
-- Open (religions session): The Counting-House Church is used as a placeholder. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
+- Note: A small 8.1.2 island under the protection of Polity 6, whose officials speak their own 7.1.1 and deal with the islanders through a harbour pidgin and a few island-born clerks. The islanders hold to the Mirage Church, the faith's homeland church, while the protector keeps a Counting-House registry at the chief's town; so the island seals twice, once in each church's manner.
+- Settled (religions session): the Mirage Church, with a Counting-House registry kept by the protector.
 
 ### State 160: Polity 160 (temple-city, north Ēkudō)
 **State language:** 10.4.3 · **Regime:** 11 (cross-species)
