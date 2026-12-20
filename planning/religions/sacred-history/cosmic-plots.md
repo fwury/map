@@ -1,6 +1,6 @@
 # Great cosmic plots: proposal (2026-12-20)
 
-Status: **draft for the author.** These are world-scale threads, running now, that grow out of the
+Status: **approved by the author, 2026-12-20 (all fifteen kept).** These are world-scale threads, running now, that grow out of the
 sacred history (`skeleton.md`). Each can carry a long story arc, and each gives smaller hooks in
 many places.
 
