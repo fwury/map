@@ -1,0 +1,3095 @@
+{
+ "notes": "Official-language arrangements of the states (and lingua francas of the zones). Language codes are sub-branches from planning/language-families/families.json. regime numbers refer to the kinds in planning/conlang/state-languages.md. academy = hosts a Retachiw academy.",
+ "states": [
+  {
+   "code": 1,
+   "state_language": "3.1.1",
+   "regime": [
+    3,
+    5
+   ],
+   "court": "3.1.1",
+   "chancery": "Old Court tongue (archaic Family 3) for edicts and charters; plain 3.1.1 for tax rolls; Canon hand",
+   "law_courts": "3.1.1; vassals keep their own",
+   "army": "3.1.1",
+   "liturgy": "Old Court tongue (archaic Family 3) (Clean Table law)",
+   "learning": "Retachiw; Old Court tongue (archaic Family 3)",
+   "recognised": [
+    "3.1.2",
+    "3.1.3",
+    "14.1.3 (vassal 90)",
+    "30.1.1 (vassal 150)"
+   ],
+   "academy": true
+  },
+  {
+   "code": 2,
+   "state_language": "4.1.1",
+   "regime": [
+    5,
+    3
+   ],
+   "court": "4.1.1; masked officials speak in the 'office voice' (third person, god-inverse forms)",
+   "chancery": "Old Throne Tongue (archaic written 4.1 of Fallen empire 6), imperial ledger hand",
+   "law_courts": "local tongues (6.1.1, 41.1.1) through sworn 'second mouths'; verdicts in Old Throne Tongue",
+   "army": "4.1.1",
+   "liturgy": "Threshold register (archaic Family 6 of Tradition 3)",
+   "learning": "Retachiw",
+   "trade": "4.1.1",
+   "recognised": [
+    "41.1.1",
+    "6.1.1",
+    "vassals' own tongues"
+   ],
+   "questions": [
+    "Did Fallen empire 6 write? If not, the Old Throne Tongue is Polity 2's own ~700-year-old invention and the regime is 5 alone."
+   ],
+   "academy": true
+  },
+  {
+   "code": 3,
+   "state_language": "10.6.1",
+   "regime": [
+    3,
+    5,
+    11
+   ],
+   "court": "10.6.1, the cold-hill speech of the founding clans (42% of the core, 73% of the Confluence capital).",
+   "chancery": "'Hall speech': the written court form of Fallen empire 7 (archaic Family 10, nearest today to 10.1), in a hall script (proposal). A law binds only once it has been read aloud in an ancestors' hall.",
+   "law_courts": "Provincial tongues (10.1.1, 10.4.1, 10.1.2, 10.2.x; 14.1.1 and 14.1.4 in the Nahkhē seaports) through salaried 'tongue-clerks'; the judgment is entered in hall speech.",
+   "army": "10.6.1 words of command; river and coastal levies take orders in 10.1.1 and under their own Nahkhē captains in 14.1.",
+   "liturgy": "Old Caravan Tongue, recited from memory in the manner of the Church of Closed Accounts; few understand it.",
+   "learning": "Hall speech for genealogy and law; Retachiw for treaties with distant powers. Secondary academy candidate (a great empire), behind the lake-country states.",
+   "recognised": [
+    "10.4.1",
+    "10.1.1",
+    "14.1.1 / 14.1.4 (Nahkhē port houses)",
+    "49.1.1 Hapkap channel compacts (call-stones; hereditary 'channel-callers')",
+    "Berepkhē sign (Family 65), through the funeral attendants' interpreters"
+   ],
+   "academy": false
+  },
+  {
+   "code": 4,
+   "state_language": "2.2.1",
+   "regime": [
+    3,
+    5
+   ],
+   "court": "2.2.1 (temple hierarchy)",
+   "chancery": "imperial style of Fallen empire 8 (old Family 2 court form), Empire 8 chancery hand",
+   "law_courts": "2.2.1, before Borrowed Judges hired from a neighbour (proposed Polity 100); 5.1.3 via court interpreters",
+   "army": "2.2.1",
+   "liturgy": "none sacred: the mask-power is fed in the local tongue",
+   "learning": "Retachiw at temple schools",
+   "recognised": [
+    "5.1.3"
+   ],
+   "questions": [
+    "Which neighbour supplies the judges? Proposed Polity 100; alternative Polity 29."
+   ],
+   "academy": false
+  },
+  {
+   "code": 5,
+   "state_language": "12.1.2",
+   "regime": [
+    2,
+    5
+   ],
+   "court": "12.1.2",
+   "chancery": "12.1.2; tribute rolls add lineage names as heard",
+   "law_courts": "provincial tongue (4.5.1, 4.2.1, 4.2.2) under a mourner-priest; 'lament-clerk' records in 12.1.2",
+   "army": "cavalry in 4.2.1; temple guard in 12.1.2",
+   "liturgy": "vernacular laments; the dead god's names only in an older 12.1 form taught by rote",
+   "recognised": [
+    "4.5.1",
+    "4.2.1",
+    "4.2.2",
+    "12.1.1"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 6,
+   "state_language": "7.1.1",
+   "regime": [
+    1,
+    5
+   ],
+   "court": "7.1.1, the council of great houses.",
+   "chancery": "7.1.1 in the clerks' hand (proposal: the Retachiw alphabet adapted to Family 7), thick with Classical Retachiw formulas: rulings open 'in the law, in the writing' and close on the written evidential.",
+   "law_courts": "7.1.1; in the vassal cities their own 7.1 tongues, which the imperial clerks read without interpreters.",
+   "liturgy": "Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage).",
+   "learning": "Retachiw. Academy candidate: a great power on the edge of the old Retachiw lake country, speaking the most Retachiw-laden branch of Family 7.",
+   "trade": "7.1.1 is the language of its sea lanes and of every vassal port.",
+   "recognised": [
+    "the Lamhankhē adviser houses' own archive in 22.2 (with 22.2.2 and 22.3.1 quarters in two cities)",
+    "vassal courts' 7.1.2, 7.1.3, 7.1.4"
+   ],
+   "academy": false
+  },
+  {
+   "code": 7,
+   "state_language": "1.1.1",
+   "regime": [
+    2,
+    3,
+    5
+   ],
+   "court": "1.1.1 aloud; the high council itself deliberates in silence, on tablets in the ward-script (archaic Family 1, the court tongue of Fallen empire 3 and of the Wardens' bindings).",
+   "chancery": "Decrees and council acts in the ward-script; tax rolls of the human core in 1.1.1. Proposal: the ward-script is the old imperial script of Fallen empire 3, kept alive by the Wardens.",
+   "law_courts": "Berkapkhē provinces judge in 11.1.1, 11.2.1 and 11.1.3 by binding oath before 'horn-witnesses'; Lake Court lords judge their own people in 22.1.1; the crown's courts in 1.1.1.",
+   "army": "1.1.1 for the core; Berkapkhē levies under their own officers in 11.1.1.",
+   "liturgy": "The Wardens' ward-script (archaic Family 1): the same written tongue as the council's tablets.",
+   "learning": "Retachiw. Academy candidate: the old lake country, with the Lake Courts and their learned register inside the core.",
+   "recognised": [
+    "11.1.1, 11.2.1, 11.1.3, 11.2.2 (Berkapkhē, 54% of the empire)",
+    "22.1.1 (Lake Courts) and their learned register",
+    "42.x (Alawankhē, 6% of the core)"
+   ],
+   "questions": [
+    "The Wardens draft says the human empire on the Wardens' home ground 'no longer privileges the faith', but the data has Polity 7 favouring Tradition 14. Which holds?"
+   ],
+   "academy": true
+  },
+  {
+   "code": 8,
+   "state_language": "9.1.2",
+   "regime": [
+    12,
+    5
+   ],
+   "court": "9.1.2",
+   "chancery": "9.1.2 (proposal: carved form of the Gulikhē weave-script); clan rolls and flood registers",
+   "law_courts": "9.1.1 in west and south, 9.1.2 elsewhere; oaths on the breath before a 'breath-witness'",
+   "army": "9.1.2 to clan officers, who command levies in clan speech",
+   "learning": "Retachiw among the hydraulic engineers (surveys, levels, river charts)",
+   "trade": "9.1.2; a Gulikhē-25.2.1 river jargon at the resettlers' port",
+   "recognised": [
+    "9.1.1",
+    "18.2.3",
+    "4.4.1",
+    "25.2.1"
+   ],
+   "questions": [
+    "Is the royal house human, Gulikhē or mixed? If human, the court language is adopted (add regime 2) and the coronation breath-oath is a famous evasion."
+   ],
+   "academy": true
+  },
+  {
+   "code": 9,
+   "state_language": "48.1.1",
+   "regime": [
+    2,
+    5
+   ],
+   "court": "48.1.1, decrees in the dream evidential",
+   "chancery": "48.1.1 decrees; provincial rolls in 6.3.1 in the Old Ruin script",
+   "law_courts": "local tongues (6.3.1, 1.1.2, 6.3.5) with temple 'dream-readers'",
+   "army": "camp cant of 6.3.1 and 1.1.2 on the fortified line; formal orders in 48.1.1",
+   "liturgy": "no separate tongue; monsoon calendar called in 6.3.1",
+   "learning": "Retachiw",
+   "recognised": [
+    "6.3.1",
+    "1.1.2",
+    "6.3.5",
+    "32.3.3",
+    "48.2.1",
+    "48.2.2",
+    "48.3.1",
+    "68.1.1"
+   ],
+   "questions": [
+    "empires.json lists Polity 9 as a successor of Fallen empire 4 but the digest gives no claim: does it claim it?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 10,
+   "state_language": "2.1.1",
+   "regime": [
+    1
+   ],
+   "court": "2.1.1; the priestly senate speaks it in a formal temple register.",
+   "chancery": "2.1.1, in the grain-empire script (proposal). The senate's shadow-reckoners keep the eclipse tables and the list of oaths and debts that end at each eclipse.",
+   "law_courts": "2.1.1. Oaths and loans are sworn \"to the next shadow\" and lapse when the eclipse comes.",
+   "liturgy": "2.1.1. Tradition 8 has no sacred tongue, and its oracles answer in vernacular verse.",
+   "learning": "Retachiw, among the shadow-reckoners, who exchange eclipse tables with the academies.",
+   "trade": "2.1.1. The river-mouth port (5.8 million) is so large that foreign seafarers learn its speech, not the other way round.",
+   "recognised": [
+    "Old Caravan Tongue (the Church of One Seal's chartered registry town, for sealing only)"
+   ],
+   "questions": [
+    "The Church of One Seal's seat (−1.11, −111.23 in traditions.json) is exactly State 10's seat, although State 10's religion is Tradition 8. I have made the registry town a chartered enclave inside 10, keeping its Old Caravan Tongue. Confirm this, or move the church's seat to neighbouring 91 (a caravan-faith state)."
+   ],
+   "academy": true
+  },
+  {
+   "code": 11,
+   "state_language": "2.1.2",
+   "regime": [
+    1,
+    5
+   ],
+   "court": "2.1.2.",
+   "chancery": "2.1.2, in the grain-empire script. Imperial titles claimed from Fallen empire 5 are written in their old 2.1.1 shape.",
+   "law_courts": "2.1.2. The Nukhkhē craft-quarters' guild courts sit in 26.2.1, and the Hunkhē river towns' wardens are heard through interpreters in 17.4.2.",
+   "liturgy": "Old Caravan Tongue (Church of One Seal: purist, learned by rote).",
+   "trade": "2.1.2 on the rivers. Instrument and tuning names are Nukhkhē (26.2.1) words wherever the instruments are sold.",
+   "recognised": [
+    "26.2.1 (Nukhkhē craft-quarters)",
+    "17.4.2 (River Hunkhē towns)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 12,
+   "state_language": "34.1.2",
+   "regime": [
+    2,
+    5
+   ],
+   "court": "34.1.2 (house-speech of the seafaring houses)",
+   "chancery": "1.3.2, by clerks of the capital island; house seals",
+   "law_courts": "each province's tongue (1.3.1, 1.3.2, 1.3.3, 1.2.6, 1.1.1, 11.2.3) with interpreters",
+   "army": "fleet in 34.1.2 with the sea register",
+   "trade": "quay-talk: port jargon of 34.1 words on 1.3 grammar",
+   "recognised": [
+    "56.1.1 (Hanëkhē lock guild, by charter; rumble-register lock signals)"
+   ],
+   "questions": [
+    "Is Polity 12 the island thalassocracy whose foreign rule the Unheld survived (wanderers-and-healers.md §2)?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 13,
+   "state_language": "5.1.1",
+   "regime": [
+    1,
+    7
+   ],
+   "court": "5.1.1",
+   "chancery": "ancestors' register (archaic Family 5) for annals and decrees; 5.1.1 for ordinary business; on the empire's secret paper",
+   "army": "5.1.1",
+   "liturgy": "archaic Family 5 (Tradition 2)",
+   "learning": "Retachiw for charts and diplomacy",
+   "academy": false
+  },
+  {
+   "code": 14,
+   "state_language": "15.1.1",
+   "regime": [
+    5
+   ],
+   "court": "15.1.1, in the moving court and the kurultai.",
+   "chancery": "15.1.1, written in the caravan seal script (proposal), which the khans borrowed from caravan-faith scribes for decrees, tribute rolls and the post.",
+   "army": "15.1.1.",
+   "liturgy": "The Listening Lodges' answering register, an archaic court form of Family 15 with no grammatical form for a promise.",
+   "learning": "Talkhē testimony, kept word for word in the elders' own tongues by testimony-keepers who travel with the court. A small office copies the sendings that come in the ancient learned tongue for the Lake Courts, in Retachiw.",
+   "trade": "15.1.1.",
+   "recognised": [
+    "39.1.1, 39.2.1, 39.3.1, 46.2.1 (Talkhē peoples; their elders' testimony)",
+    "the vassals' own court languages (72, 81, 97)"
+   ],
+   "questions": [
+    "The Listening Lodges draft (festivals-and-dreams.md §5) says Tradition 22 is also the state faith of \"a Clan Kingdoms high kingship with two official languages and a ruling caste of translators\". In polities.json that special now belongs to Polity 79 (southeast Ēkudō), whose faith is not Tradition 22, and the only Tradition 22 states are 14 and 72. Should the draft line go?",
+    "Is the \"ancient learned tongue\" that Talkhē elders recognise in some sendings Classical Retachiw? I have assumed so."
+   ],
+   "academy": true
+  },
+  {
+   "code": 15,
+   "state_language": "2.1.1",
+   "regime": [
+    9,
+    1
+   ],
+   "court": "2.1.1 in the merchant council.",
+   "chancery": "2.1.1, in the grain-empire script, dated by the republic's own calendar. Treaties carry two datings, entered by the day-turners, clerks who convert dates between calendars.",
+   "law_courts": "2.1.1; commercial cases in the road tongue.",
+   "trade": "The road tongue, a caravan jargon built on 2.1.1 and 2.1.3 with Old Caravan Tongue words for weights, credit and sealing. It is used for bills, tallies and caravan contracts, and with the Nukhkhē (19.3.1) and foreign caravans.",
+   "academy": false
+  },
+  {
+   "code": 16,
+   "state_language": "12.2.3",
+   "regime": [
+    2,
+    5,
+    11
+   ],
+   "court": "12.2.3",
+   "chancery": "12.2.3",
+   "law_courts": "provincial tongue: 4.3.2, 25.2.1/25.2.2, 18.2.1",
+   "army": "12.2.3; Hittup relays carry dispatches verbatim in the sender's language (relay lineages speak 23.1.3)",
+   "liturgy": "Feast Concordat: archaic Family 4 register",
+   "trade": "4.3.2 and 12.2 on the river ports; silent trade with Dōhak mounds via Hittup 'mound-callers' and scent tokens",
+   "recognised": [
+    "4.3.2",
+    "4.3.4",
+    "25.2.1",
+    "25.2.2",
+    "18.2.1",
+    "23.1.3",
+    "57.1.1 (custom)",
+    "57.2.1 (custom)"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 17,
+   "state_language": "1.1.1",
+   "regime": [
+    1,
+    7
+   ],
+   "court": "1.1.1",
+   "chancery": "the tattoo is the record (shrine marks on skin); decrees proclaimed aloud",
+   "law_courts": "1.1.1; oaths and verdicts in the Shrine Tongue",
+   "liturgy": "the Shrine Tongue (archaic Family 1), for Tradition 54's maxims and oaths",
+   "learning": "Retachiw at the capital",
+   "questions": [
+    "The Unheld draft's restored kingdom (~170 years ago, favours the Unheld): Polity 17 (founded 160, favours T54) or Polity 53 (favours T34, founded 290)?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 18,
+   "state_language": "3.1.1",
+   "regime": [
+    1,
+    3
+   ],
+   "chancery": "Old Court tongue (archaic Family 3), Canon hand",
+   "law_courts": "3.1.1, with sworn pilgrim interpreters (gate-tongues)",
+   "liturgy": "Old Court tongue (archaic Family 3)",
+   "trade": "3.1.1; Hartsapkhē brokers",
+   "academy": false
+  },
+  {
+   "code": 19,
+   "state_language": "11.1.1",
+   "regime": [
+    12
+   ],
+   "court": "11.1.1 (56% of the core), the speech of the Iron Khanates; nobles of 11.1.2 answer in their own.",
+   "chancery": "Nothing on paper. Proposal, 'bell-law': decrees are composed as peals, rung from the capital and repeated tower to tower; bell-wardens keep the peal-books on notched staves.",
+   "law_courts": "11.1.x binding speech; the village bell stands as the witness.",
+   "army": "11.1.1.",
+   "trade": "Brokers fluent in 7.6 handle the coast trade toward Polity 140 and the free port of Polity 172. 7.6 already has an oath form built on the Berkapkhē model, so a contract can be bound in both tongues.",
+   "recognised": [
+    "11.1.2",
+    "11.1.4"
+   ],
+   "questions": [
+    "The pipeline gives the majority family as Family 7, but the shares are 100% Family 11. Is the pipeline's 'majority' a stale region-level field? The same happens for 21, 83, 115, 136, 144, 161 and 162 (Family 1)."
+   ],
+   "academy": false
+  },
+  {
+   "code": 20,
+   "state_language": "12.2.1",
+   "regime": [
+    1,
+    9
+   ],
+   "court": "12.2.1",
+   "chancery": "12.2.1 for tax rolls and caravan licences; the constitution is sung by 'law-singers' in an older metrical 12.2.1",
+   "law_courts": "12.2.1; 12.2.4 in the second capital with a law-singer present",
+   "liturgy": "Feast Concordat: archaic Family 4 register",
+   "trade": "'road speech', a 12.2 jargon with 4.3.1 herding words, on the caravan roads",
+   "recognised": [
+    "12.2.4"
+   ],
+   "questions": [
+    "The Concordat draft names 'a glass-making caravan republic'; here it is a hereditary monarchy. Draft from an earlier run?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 21,
+   "state_language": "11.1.1",
+   "regime": [
+    12,
+    7
+   ],
+   "court": "11.1.1.",
+   "chancery": "Bindings are held in memory by sworn horn-witnesses; the only writing is the Wardens' ward-registers in the ward-script (archaic Family 1), kept by ward-masons.",
+   "law_courts": "11.1.1 binding speech; 11.1.5 in the north (17%).",
+   "army": "11.1.1.",
+   "liturgy": "The ward-script (archaic Family 1), a human holy tongue that Berkapkhē ward-masons learn by rote.",
+   "recognised": [
+    "11.1.5",
+    "11.1.4"
+   ],
+   "academy": false
+  },
+  {
+   "code": 22,
+   "state_language": "2.1.1",
+   "regime": [
+    8,
+    3
+   ],
+   "court": "2.1.1; the mages' council deliberates and minutes in Retachiw",
+   "chancery": "Retachiw for council decrees; old Family 2 (court tongue of Fallen empire 2) for titles, seals, coin legends",
+   "law_courts": "2.1.1",
+   "learning": "Retachiw",
+   "recognised": [
+    "19.1.3"
+   ],
+   "academy": true
+  },
+  {
+   "code": 23,
+   "state_language": "3.4.1",
+   "regime": [
+    4,
+    9
+   ],
+   "court": "3.4.1 and 14.1.5 co-equal (dry-floor rule)",
+   "chancery": "3.4.1 and 14.1.5; hire contracts also in the client's tongue",
+   "law_courts": "3.4.1 inland, 14.1.5 in port wards",
+   "army": "hire-talk (camp jargon on 3.4.1)",
+   "trade": "14.1.5",
+   "recognised": [
+    "14.1.5",
+    "3.4.2",
+    "3.4.3",
+    "3.7.1"
+   ],
+   "questions": [
+    "Should 3.4.2 (49% whole) be named as provincial standard?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 24,
+   "state_language": "2.1.1",
+   "regime": [
+    3,
+    5
+   ],
+   "court": "2.1.1 among the living councillors.",
+   "chancery": "The tongue of the dead: the court register of Fallen empire 5 as its records preserve it, written in the grain-empire script.",
+   "law_courts": "2.1.1, and 40.1.1 or 40.1.2 for Hanëinkhē parties. Oruinkhē dead-askers take the testimony of the dead in whatever tongue the dead spoke, and it is entered in the old register.",
+   "trade": "2.1.1 on the rivers.",
+   "recognised": [
+    "40.1.1, 40.1.2 (Hanëinkhē, 36 % of the core)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 25,
+   "state_language": "2.1.1",
+   "regime": [
+    7,
+    3
+   ],
+   "court": "2.1.1.",
+   "chancery": "The inscription tongue: the 2.1 of Fallen empire 2, copied from the walls of the ruined capital. Royal acts are written in it and proclaimed in 2.1.1.",
+   "law_courts": "2.1.1.",
+   "liturgy": "The inscription tongue, chanted at the ruin-shrine by wall-readers.",
+   "questions": [
+    "Fallen empire 2's capital (0.28°N 114.92°W) is about 1,100 km from State 25's seat. Is the shrine-ruin 25 keeps the empire's real capital (then inside or near 10, 59 or 91?) or a provincial capital within 25?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 26,
+   "state_language": "6.1.1",
+   "regime": [
+    1
+   ],
+   "court": "6.1.1; the oracle's veto binds only in the possessed 'god's I' forms",
+   "chancery": "6.1.1",
+   "academy": false
+  },
+  {
+   "code": 27,
+   "state_language": "8.1.1",
+   "regime": [
+    7,
+    5
+   ],
+   "court": "8.1.1 among the reciter-priests; archaic sung Litany register of Family 8 on high days",
+   "chancery": "oral: poetry examination and appointments sung in the Litany register; accounts on tally cords and in 16.1.1",
+   "law_courts": "local tongue (mostly 16.1.1) through reciter-family interpreters",
+   "liturgy": "archaic Family 8, sung (Tradition 46)",
+   "trade": "16.1.1",
+   "recognised": [
+    "16.1.1",
+    "17.8.1",
+    "17.5.1",
+    "17.1.5"
+   ],
+   "questions": [
+    "Name in 8.1.1 (the Litany theocracy, pipeline Family 8) or 16.1.1 (84% of the core)?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 28,
+   "state_language": "6.2.1",
+   "regime": [
+    1
+   ],
+   "chancery": "6.2.1; birth and death registers in the Threshold register on tablets",
+   "law_courts": "6.2.1; 6.2.3 at the 87k port before a royal judge",
+   "liturgy": "Threshold register (archaic Family 6 of Tradition 3)",
+   "trade": "quarantine formulary in 6.2.1, 6.2.3, 4.1.1 and Old Throne Tongue phrases",
+   "recognised": [
+    "6.2.2",
+    "6.2.3"
+   ],
+   "academy": false
+  },
+  {
+   "code": 29,
+   "state_language": "2.2.1",
+   "regime": [
+    1
+   ],
+   "court": "2.2.1 in the women's register of office",
+   "chancery": "2.2.1 in a women's cursive of the Empire 8 hand",
+   "law_courts": "2.2.1; 27.1.1 and 27.1.2 through tongue-women",
+   "trade": "2.2.1",
+   "academy": false
+  },
+  {
+   "code": 30,
+   "state_language": "38.1.1",
+   "regime": [
+    7,
+    2
+   ],
+   "court": "38.1.1 (seafaring lineages of the capital port)",
+   "chancery": "archaic 5.1.4 (name-forgetters' liturgical tongue), written by the temple",
+   "law_courts": "5.1.4 before temple judges",
+   "liturgy": "archaic 5.1.4, with the forgotten name as a gap; sound taboos in everyday 5.1.4",
+   "trade": "38.1.1",
+   "recognised": [
+    "5.1.3"
+   ],
+   "academy": false
+  },
+  {
+   "code": 31,
+   "state_language": "20.1.1",
+   "regime": [
+    5
+   ],
+   "court": "20.1.1",
+   "chancery": "20.1.1; marriage contracts in both partners' tongues",
+   "law_courts": "13.1.1 and 13.1.2 in the Family 13 provinces",
+   "trade": "20.1.1",
+   "recognised": [
+    "13.1.1",
+    "13.1.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 32,
+   "state_language": "6.2.3",
+   "regime": [
+    4
+   ],
+   "court": "great houses 6.2.3; assembly 6.2.3 and 6.1.2; each lot-ruler has a 'tongue-twin'",
+   "chancery": "laws written in both 6.2.3 and 6.1.2",
+   "law_courts": "the litigant's tongue",
+   "liturgy": "Threshold register (archaic Family 6 of Tradition 3)",
+   "recognised": [
+    "6.1.2",
+    "6.1.1",
+    "6.2.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 33,
+   "state_language": "1.1.1",
+   "regime": [
+    1,
+    9
+   ],
+   "court": "1.1.1 at both capitals",
+   "chancery": "1.1.1",
+   "army": "fleet in reef-talk (34.1/34.2 sea jargon in 1.1.1)",
+   "liturgy": "covenants renewed in the founders' speech (700-year-old Family 1)",
+   "trade": "reef-talk and 1.1.1; 1.1.4 at the far eastern port",
+   "recognised": [
+    "1.1.4",
+    "1.1.5",
+    "1.7.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 34,
+   "state_language": "6.1.1",
+   "regime": [
+    7
+   ],
+   "court": "6.1.1",
+   "chancery": "archaic temple form of Family 6 (close to the Threshold register)",
+   "army": "6.1.1 wall roster and watch calls",
+   "liturgy": "each patronised cult its own; temple courts in the archaic form",
+   "academy": false
+  },
+  {
+   "code": 35,
+   "state_language": "2.4.1",
+   "regime": [
+    4
+   ],
+   "court": "2.4.1 and 13.2.1",
+   "chancery": "2.4.1 and 13.2.1, both binding",
+   "law_courts": "either, at the plaintiff's choice",
+   "recognised": [
+    "8.3.1"
+   ],
+   "questions": [
+    "Who ruled it during the centuries of foreign rule?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 36,
+   "state_language": "1.1.1",
+   "regime": [
+    4
+   ],
+   "court": "1.1.1 and 22.1.2 side by side at the electoral diet; a Lamhankhē elector speaks in 22.1.2, and the diet waits for the answer, sometimes until the next day.",
+   "chancery": "1.1.1 written in the Lake script (proposal), which only the kingdom's clerks and its Lamhankhē archivists can read.",
+   "law_courts": "Each party's own tongue; mixed cases go to a paired bench of one human and one Lamhankhē judge.",
+   "liturgy": "Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage).",
+   "learning": "Valley Retreats scholars (Lamhankhē, 5–6%); Retachiw for foreigners.",
+   "recognised": [
+    "22.1.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 37,
+   "state_language": "9.1.1",
+   "regime": [
+    12,
+    7
+   ],
+   "court": "9.1.1 of the Stilt-City dynasty; oaths sworn on the breath",
+   "chancery": "clan debt registers in 9.1.1, sealed with the Old Caravan Tongue formula in the caravan seal script",
+   "law_courts": "clan courts in 9.1.1",
+   "liturgy": "Old Caravan Tongue formula, terms in 9.1.1 (Factor's Church seat)",
+   "trade": "9.1.1; licensed 'pilgrim-callers' for human pilgrims (1.1.6, Family 18)",
+   "recognised": [],
+   "questions": [
+    "caravan-faith.md puts the Factor's Church among Family 18 speakers, but the capital is 100% 9.1.1 after levelling: a small human Family 18 merchant quarter, or should the draft say Gulikhē?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 38,
+   "state_language": "14.1.1",
+   "regime": [
+    4,
+    5
+   ],
+   "court": "14.1.1 and 18.1.1",
+   "chancery": "14.1.1 and 18.1.1 in two columns; seat registers in archaic Family 3",
+   "law_courts": "each people its own; mixed cases in both",
+   "liturgy": "seat register (archaic Family 3); first-catch formula under water",
+   "learning": "Retachiw",
+   "recognised": [
+    "18.1.1",
+    "3.2.2"
+   ],
+   "questions": [
+    "Pipeline gives Family 18 as state language; core and capital are 14.1.1. Accept 14.1.1?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 39,
+   "state_language": "1.1.4",
+   "regime": [
+    4,
+    8
+   ],
+   "court": "two crowns: 1.1.4 and 6.2.4",
+   "chancery": "joint acts and council minutes in Retachiw; each crown's acts in its own tongue",
+   "law_courts": "each crown's tongue",
+   "liturgy": "Tradition 68 rites spoken in 6.2.4, unwritten",
+   "learning": "Retachiw",
+   "recognised": [
+    "6.2.4",
+    "6.2.5"
+   ],
+   "academy": false
+  },
+  {
+   "code": 40,
+   "state_language": "6.3.2",
+   "regime": [
+    4
+   ],
+   "court": "6.3.2 and 4.6.1",
+   "chancery": "both tongues; guild charters in the guild town's tongue",
+   "law_courts": "guild courts in the guild's tongue",
+   "recognised": [
+    "4.6.1",
+    "25.1.2",
+    "25.1.3"
+   ],
+   "academy": false
+  },
+  {
+   "code": 41,
+   "state_language": "27.2.1",
+   "regime": [
+    4
+   ],
+   "court": "27.2.1 (sacred king)",
+   "chancery": "27.2.1 for granary rolls and royal acts; 5.1.2 for contracts and judgements",
+   "law_courts": "5.1.2 in the bargain courts (many advocates Hartsapkhē)",
+   "army": "27.2.1",
+   "recognised": [
+    "5.1.2 (co-equal)",
+    "29.1.1",
+    "5.1.5"
+   ],
+   "academy": false
+  },
+  {
+   "code": 42,
+   "state_language": "1.1.2",
+   "regime": [
+    1
+   ],
+   "court": "1.1.2",
+   "chancery": "1.1.2; festival rolls by ward",
+   "trade": "'rope-brokers' speaking 21.3.1 deal with the Alakapkhē at the foot of the trees",
+   "recognised": [
+    "21.3.1"
+   ],
+   "questions": [
+    "festivals-and-dreams.md gives the audience levy to a great Clan Kingdoms military empire under Tradition 10; the data give it to Polity 42 (mid Oracle Towns kingdom, Tradition 4). Which is right?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 43,
+   "state_language": "17.1.1",
+   "regime": [
+    12,
+    11
+   ],
+   "court": "17.1.1",
+   "chancery": "caravan seals witnessed in the Old Caravan Tongue; clauses recorded by Hirkhē registrars in 16.1.2",
+   "law_courts": "17.1.1; others through interpreters; scent evidence by Hunkhē nose-witnesses",
+   "army": "no standing army; muster call-set of horns and lip-sound-free 17.1.1 words",
+   "liturgy": "Old Caravan Tongue (Tradition 1)",
+   "trade": "16.1.2 inland; 34.1.1-based jargon at the seaport",
+   "recognised": [
+    "8.1.1",
+    "16.1.2"
+   ],
+   "questions": [
+    "Which caravan church do east Bēsadō faithful follow? (lipless-seal dispute)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 44,
+   "state_language": "5.1.1",
+   "regime": [
+    1
+   ],
+   "court": "5.1.1",
+   "chancery": "plain 5.1.1 (not the ancestors' register)",
+   "liturgy": "archaic Family 5 in royal rites; heretics pray in the vernacular",
+   "learning": "small Retachiw circle among exiled heretics",
+   "academy": false
+  },
+  {
+   "code": 45,
+   "state_language": "1.1.5",
+   "regime": [
+    1
+   ],
+   "court": "1.1.5 (the seaport capital is 91% 1.1.5).",
+   "chancery": "1.1.5.",
+   "army": "1.1.5, but the war-beasts are handled in the keepers' calls (proposal): a hereditary jargon of whistles and clipped words that no outsider is taught, and a large part of why no neighbour has tamed the beasts.",
+   "liturgy": "Mask-feeders: no liturgical tongue. The public mask-power is named and fed in the vernacular; the true power is never named aloud.",
+   "recognised": [
+    "1.1.3 (48% of the core: the inland half of the kingdom)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 46,
+   "state_language": "8.1.3",
+   "regime": [
+    1
+   ],
+   "chancery": "8.1.3; census of the living and the dead on tally cords",
+   "academy": false
+  },
+  {
+   "code": 47,
+   "state_language": "6.1.3",
+   "regime": [
+    7,
+    5
+   ],
+   "court": "6.1.3",
+   "chancery": "Threshold register (archaic Family 6 of Tradition 3); tribute letters to Polity 2 in Old Throne Tongue",
+   "law_courts": "6.1.3 inland, 6.4.1 on the coast",
+   "army": "pirate houses' flag and signal code; orders in 6.1.3",
+   "liturgy": "Threshold register (archaic Family 6 of Tradition 3)",
+   "recognised": [
+    "6.4.1",
+    "6.1.4"
+   ],
+   "academy": false
+  },
+  {
+   "code": 48,
+   "state_language": "4.3.3",
+   "regime": [
+    4
+   ],
+   "court": "4.3.3",
+   "chancery": "4.3.3; assembly decisions read in 4.3.3 and 12.5.1",
+   "law_courts": "4.3.3 or 12.5.1, the defendant's choice",
+   "recognised": [
+    "12.5.1 (co-equal)",
+    "23.1.1",
+    "84.1.1"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 49,
+   "state_language": "4.3.1",
+   "regime": [
+    4,
+    10
+   ],
+   "court": "4.3.1 with 12.6.1 and 23.1.1 heard equally",
+   "chancery": "none: no written law",
+   "law_courts": "parties' own language; three colleges of 'rememberers of judgement', one per people",
+   "liturgy": "old form of Family 18 (god-farmers' guild)",
+   "recognised": [
+    "12.6.1",
+    "23.1.1"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 50,
+   "state_language": "25.1.1",
+   "regime": [
+    2,
+    3
+   ],
+   "court": "25.1.1",
+   "chancery": "Old Ruin Tongue (written 6.3 of Fallen empire 4) for titles, grants and claims; everyday records in 25.1.1",
+   "law_courts": "1.1.2 in the countryside, 25.1.1 in the capital",
+   "liturgy": "monsoon calendar in 1.1.2 and 25.1.1; the oracle's veto pronounced in the Old Ruin Tongue",
+   "recognised": [
+    "1.1.2"
+   ],
+   "questions": [
+    "peace-communes.md has the southwestern empire fall to plague and famine ~2,200 years ago; empires.json has Fallen empire 4 fall to a Godfall ~2,650 years ago. Same empire?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 51,
+   "state_language": "18.1.1",
+   "regime": [
+    1
+   ],
+   "court": "18.1.1 (99% of the core).",
+   "chancery": "18.1.1.",
+   "liturgy": "Cult of the visible dead: no liturgical tongue. The dead are consulted in the vernacular they spoke.",
+   "academy": false
+  },
+  {
+   "code": 52,
+   "state_language": "20.1.2",
+   "regime": [
+    4,
+    6
+   ],
+   "court": "20.1.2 and 1.2.2",
+   "chancery": "20.1.2 and 1.2.2; treaties with the protector in 7.1.1 with a Retachiw copy",
+   "recognised": [
+    "37.1.1"
+   ],
+   "overlord_officials": "Polity 6's resident and factors in 7.1.1, with sworn dragomans",
+   "academy": false
+  },
+  {
+   "code": 53,
+   "state_language": "1.1.1",
+   "regime": [
+    1
+   ],
+   "court": "1.1.1 in the commune assemblies",
+   "chancery": "1.1.1, little written; toll tally sticks",
+   "law_courts": "1.1.1; Unheld witnesses carry verdicts in the Shrine Tongue",
+   "liturgy": "the Shrine Tongue (Tradition 34)",
+   "trade": "road-gangs learn the neighbours' tongues",
+   "academy": false
+  },
+  {
+   "code": 54,
+   "state_language": "42.2.1",
+   "regime": [
+    2,
+    12,
+    5
+   ],
+   "court": "42.2.1, the Duskleaf clans' tongue (48% of the capital). Heart-clan delegates (42.1.x) cannot follow it and speak through clan go-betweens.",
+   "chancery": "No writing of its own. Treaties with Polity 7 are written by human clerks in 1.1.1 and sworn by the Alawankhē in the attended register.",
+   "law_courts": "Disputes are heard in the attended register, where and when the forest's power is felt to listen, because no one lies in its hearing; a duel is the last appeal when no attended statement settles the case.",
+   "army": "Clan by clan, in each clan's own tongue.",
+   "liturgy": "The Wardens' ward-script is read by human ward-masons; the Alawankhē keep their own address to the forest power.",
+   "trade": "1.1.1 with the farmers and with Polity 7; 42.2 has borrowed Family 1 words for field, grain and plough for millennia.",
+   "recognised": [
+    "1.1.1 (30%)",
+    "22.1.1 (Lamhankhē, 13%)",
+    "11.3.1 (Berkapkhē, 10% of the core)",
+    "42.1.x, 42.3.1 (heart clans)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 55,
+   "state_language": "24.1.1",
+   "regime": [
+    1
+   ],
+   "court": "24.1.1, on board the flagship.",
+   "chancery": "24.1.1. Charters are dated \"given at sea\".",
+   "army": "24.1.1 in a deck cant full of 24.1.4 words, from the coast crews.",
+   "trade": "24.1.1. The harbours deal with the fleet through boat-heralds who row out to it.",
+   "academy": false
+  },
+  {
+   "code": 56,
+   "state_language": "13.1.2",
+   "regime": [
+    7
+   ],
+   "court": "13.1.2 (abbots' council)",
+   "chancery": "archaic Family 20 (the contemplative school's sacred tongue), read out in 13.1.2",
+   "law_courts": "13.1.2 or 20.1.1; sentences of exile in the sacred tongue",
+   "liturgy": "archaic Family 20 (Tradition 15)",
+   "recognised": [
+    "20.1.1",
+    "33.1.3"
+   ],
+   "academy": false
+  },
+  {
+   "code": 57,
+   "state_language": "8.1.2",
+   "regime": [
+    8,
+    11
+   ],
+   "court": "8.1.2 among the academy masters; Retachiw in their disputations.",
+   "chancery": "The weave. Laws are drafted in Retachiw and 8.1.2, then woven into tapestry, and the tapestry is the law.",
+   "law_courts": "8.1.2 and 17.3.2. Every judge must pass the weave-reading.",
+   "liturgy": "Old Caravan Tongue for the sealing formula.",
+   "learning": "Retachiw.",
+   "trade": "The lip-less trade tongue of Zone 8 in the seaports.",
+   "recognised": [
+    "17.3.2, 17.3.1 (Hunkhē, federated)"
+   ],
+   "academy": true
+  },
+  {
+   "code": 58,
+   "state_language": "7.1.1",
+   "regime": [
+    6
+   ],
+   "court": "7.1.1 in the governor's household (Polity 6).",
+   "chancery": "7.1.1, in the Counting-House Church's manner: contracts in the vernacular, the sealing formula in Old Caravan Tongue.",
+   "law_courts": "The governor's court in 7.1.1. Local courts sit in 24.1.1, 24.1.2 or 24.1.3, with sworn harbour-tongues as interpreters.",
+   "liturgy": "The rulers follow the caravan faith; the majority follow Tradition 31 (no sacred tongue).",
+   "trade": "A harbour pidgin of 7.1.1 and 24.1.1 in the 255k seaport, which is 27 % 7.1.1.",
+   "recognised": [
+    "24.1.1, 24.1.2, 24.1.3 (local courts)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 59,
+   "state_language": "2.1.1",
+   "regime": [
+    1
+   ],
+   "court": "2.1.1. The ruling lineage addresses the power it is wedded to in a bride-speech, an avoidance register of 2.1.1 such as one uses to in-laws, which commoners may not use.",
+   "chancery": "2.1.1, in the grain-empire script.",
+   "trade": "At the bridge toll-houses, many tongues, through Hartsapkhē bond-brokers.",
+   "academy": false
+  },
+  {
+   "code": 60,
+   "state_language": "13.1.1",
+   "regime": [
+    1
+   ],
+   "court": "13.1.1, spoken for the child ruler by a 'voice of the throne'",
+   "chancery": "13.1.1",
+   "academy": false
+  },
+  {
+   "code": 61,
+   "state_language": "2.1.1",
+   "regime": [
+    1
+   ],
+   "court": "2.1.1.",
+   "chancery": "2.1.1. Acts are dated by the reigning queen's or king's year. Letters to the overlord (11) are written in 2.1.2 by tribute-clerks.",
+   "liturgy": "Old Caravan Tongue (caravan faith).",
+   "academy": false
+  },
+  {
+   "code": 62,
+   "state_language": "7.2.1",
+   "regime": [
+    10
+   ],
+   "court": "7.2.1 (100% of the core).",
+   "chancery": "None: the kingdom has no written law (Truce Games draft).",
+   "law_courts": "Townless judges hear cases in 7.2.1 and pronounce the verdict in the heralds' archaic Family 1, which belongs to no party.",
+   "liturgy": "Truce Games: proclamations in the heralds' archaic Family 1.",
+   "trade": "Under the market peace, 7.2.1 with 18.1.2 traders from the chiefdoms of Zone 19; 7.2 has long lived bilingual with Family 18.",
+   "questions": [
+    "Is Polity 62 the Truce Games draft's 'kingdom with no written law'? It is the only Olive Republics state in this group that favours Tradition 9."
+   ],
+   "academy": false
+  },
+  {
+   "code": 63,
+   "state_language": "8.2.1",
+   "regime": [
+    7,
+    4
+   ],
+   "court": "8.2.1 among the temple officers.",
+   "chancery": "Old Caravan Tongue for the registries (contracts, debts, the jubilee roll); 8.2.1 for proclamations.",
+   "law_courts": "8.2.1 and 8.2.2; the harbour guild-towns' own courts sit in 19.2.1, with equal standing in the capital.",
+   "liturgy": "Old Caravan Tongue.",
+   "recognised": [
+    "19.2.1 (Harbour Guild-Towns, co-equal in the capital's courts)",
+    "8.2.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 64,
+   "state_language": "1.2.2",
+   "regime": [
+    1
+   ],
+   "liturgy": "archaic Family 20 (Tradition 15), learned by monks and retired rulers",
+   "academy": false
+  },
+  {
+   "code": 65,
+   "state_language": "6.3.3",
+   "regime": [
+    5
+   ],
+   "court": "6.3.3",
+   "chancery": "almost none: laws spoken at the rock and kept by 'rock-rememberers'; treaties written in 6.3.3",
+   "law_courts": "the district's tongue",
+   "recognised": [
+    "6.4.3",
+    "25.4.1",
+    "41.2.1",
+    "25.5.2",
+    "25.4.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 66,
+   "state_language": "17.1.4",
+   "regime": [
+    11,
+    10
+   ],
+   "court": "17.1.4 (17.1.1 among River Hunkhē lords)",
+   "chancery": "none; scent-marked boundary stones and tomb-posts",
+   "law_courts": "speaker's tongue; human villages through Hunkhē mark-readers",
+   "army": "17.1.4; war decided by the college of seers",
+   "recognised": [
+    "8.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 67,
+   "state_language": "13.1.1",
+   "regime": [
+    1
+   ],
+   "army": "fleet: 13.1.1 with a deck jargon",
+   "liturgy": "the founders' oath recited yearly in the slaves' galley jargon",
+   "questions": [
+    "Who were the slaveholders, and what did they speak?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 68,
+   "state_language": "7.1.2",
+   "regime": [
+    1
+   ],
+   "court": "7.1.2 in the guild hall.",
+   "chancery": "7.1.2 in the clerks' hand; tribute and treaties with the overlord, Polity 6, in its 7.1.1, which the march's clerks write without help.",
+   "law_courts": "7.1.2.",
+   "academy": false
+  },
+  {
+   "code": 69,
+   "state_language": "5.1.1",
+   "regime": [
+    6,
+    9
+   ],
+   "court": "5.1.1 (company)",
+   "chancery": "5.1.1 on the metropole's secret paper",
+   "law_courts": "company court 5.1.1 with interpreters; villages 3.2.2/14.1.1",
+   "army": "5.1.1",
+   "trade": "slipway jargon (pidgin of 5.1.1 and 14.1.1 with 3.2.2)",
+   "liturgy": "seat register among tenantry",
+   "recognised": [
+    "3.2.2",
+    "3.2.1",
+    "14.1.1"
+   ],
+   "questions": [
+    "Name in company 5.1.1 or keep pre-colonial 3.2.2 name?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 70,
+   "state_language": "6.2.2",
+   "regime": [
+    4
+   ],
+   "court": "6.2.2 and 6.1.1",
+   "chancery": "either tongue; coin legends in 6.2.2 (face) and 6.1.1 (reverse)",
+   "liturgy": "Threshold register (archaic Family 6 of Tradition 3)",
+   "trade": "the coin's two legends and its weight-names as a market counting jargon",
+   "recognised": [
+    "6.1.1"
+   ],
+   "questions": [
+    "Polities 70 and 174 share the special 'coins are the trade currency of half a continent': split land/sea, or make one the minter of the other's coin?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 71,
+   "state_language": "4.1.3",
+   "regime": [
+    1,
+    7
+   ],
+   "court": "4.1.3",
+   "chancery": "4.1.3; bonds and debt ledgers in Old Throne Tongue, ledger hand",
+   "law_courts": "4.1.3",
+   "liturgy": "archaic Family 4 of the ancestor ladder (Tradition 11, homeland here)",
+   "recognised": [
+    "4.8.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 72,
+   "state_language": "15.1.1",
+   "regime": [
+    5
+   ],
+   "court": "15.1.1 among the mages.",
+   "chancery": "15.1.1, in the caravan seal script, as at the overlord's court.",
+   "law_courts": "Each community in its own tongue: 15.1.1, 8.6.1, 89.1.1, 8.11.1.",
+   "army": "15.1.1. Before each ritual war, hereditary war-heralds who speak the enemy's tongue meet the other side's heralds to recite the season and the rules.",
+   "liturgy": "The Listening Lodges' answering register. The oracle's veto is spoken in it, so the oracle can forbid but never promise.",
+   "recognised": [
+    "8.6.1",
+    "89.1.1",
+    "8.11.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 73,
+   "state_language": "8.2.2",
+   "regime": [
+    4,
+    6
+   ],
+   "court": "8.2.2 in the elective monarch's council, where the Nukhkhē members speak 19.1.2 and are answered in it.",
+   "chancery": "8.2.2 and 19.1.2, side by side.",
+   "law_courts": "8.2.2, or 19.1.2 / 19.1.1 for Nukhkhē parties. Hartsapkhē bond-brokers stand surety in cases between the peoples.",
+   "liturgy": "Old Caravan Tongue for the sealing formula.",
+   "learning": "The state schools teach every child to read their own tongue (8.2.2 or 19.1.x), and the best pupils go on to Retachiw.",
+   "trade": "8.2.2 inland; 19.1.1 with the City Nukhkhē of Zone 24.",
+   "recognised": [
+    "19.1.2, 19.1.1 (Nukhkhē, co-equal)",
+    "4.1.1 (the protector's masked officials)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 74,
+   "state_language": "7.1.4",
+   "regime": [
+    8
+   ],
+   "court": "7.1.4.",
+   "chancery": "Classical Retachiw for charters and for the library's own acts; 7.1.4 for local tax rolls; tribute to Polity 6 in 7.1.1.",
+   "law_courts": "7.1.4.",
+   "liturgy": "Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage). The Ledger halls copy exemplars in the Old Caravan Tongue itself.",
+   "learning": "Retachiw; the state's income is copying fees. Academy candidate, first choice in this group.",
+   "trade": "7.1.4 in its two large ports; books go out in Retachiw.",
+   "recognised": [
+    "7.4.2 (6–9%)"
+   ],
+   "academy": true
+  },
+  {
+   "code": 75,
+   "state_language": "23.2.1",
+   "regime": [
+    12,
+    4
+   ],
+   "court": "23.2.1 and 4.2.1",
+   "chancery": "none; water law recited",
+   "law_courts": "blind water-judges hear either tongue and judge in the gait metre of 23.2.1",
+   "trade": "4.2.1 in the river-port town",
+   "recognised": [
+    "4.2.1 (co-equal)"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 76,
+   "state_language": "1.1.5",
+   "regime": [
+    1
+   ],
+   "court": "1.1.5",
+   "chancery": "1.1.5",
+   "law_courts": "1.1.3 in the outer districts",
+   "trade": "fishing treaty recited by hereditary 'net-reciters' in an archaic 1.1",
+   "recognised": [
+    "1.1.3"
+   ],
+   "academy": false
+  },
+  {
+   "code": 77,
+   "state_language": "1.4.1",
+   "regime": [
+    6,
+    1
+   ],
+   "court": "1.4.1",
+   "chancery": "1.4.1; chain toll books in 4.1.1",
+   "trade": "ship-and-toll pidgin of 4.1.1 and 1.4.1",
+   "overlord_officials": "Polity 2's chain-reeve and clerks in 4.1.1",
+   "academy": false
+  },
+  {
+   "code": 78,
+   "state_language": "3.2.3",
+   "regime": [
+    1,
+    8
+   ],
+   "court": "3.2.3",
+   "chancery": "3.2.3 (Canon hand); magocratic council minutes and the glass secret in Retachiw",
+   "law_courts": "3.2.3; glass-secret trials in Retachiw",
+   "liturgy": "seat register",
+   "learning": "Retachiw",
+   "recognised": [
+    "3.2.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 79,
+   "state_language": "45.1.1",
+   "regime": [
+    4
+   ],
+   "court": "45.1.1; magocratic council through translators",
+   "chancery": "unwritten; decrees proclaimed in both official tongues",
+   "law_courts": "litigants' half-language; translator between halves",
+   "recognised": [
+    "45.1.2 (co-official)",
+    "45.1.3",
+    "45.4.1",
+    "75.1.1",
+    "75.3.1"
+   ],
+   "questions": [
+    "Is the translator caste the same body as the magocratic council (written as overlapping) or separate?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 80,
+   "state_language": "1.1.1",
+   "regime": [
+    1
+   ],
+   "court": "1.1.1",
+   "chancery": "1.1.1 and the overlord's shrine marks; Polity 17 officials use 1.1.1",
+   "army": "wall-watch calls and passwords in the Shrine Tongue",
+   "liturgy": "the Shrine Tongue (Tradition 54)",
+   "academy": false
+  },
+  {
+   "code": 81,
+   "state_language": "15.1.3",
+   "regime": [
+    10,
+    4
+   ],
+   "court": "15.1.3 and 46.3.1, both spoken in the kurultai on the barges. Barge-callers repeat each speech in the other tongue.",
+   "chancery": "None. Agreements are sworn at Witness Meadow, and the meadow's replays are the record.",
+   "law_courts": "Oaths before witnesses, in the swearer's own tongue.",
+   "liturgy": "Tradition 71 has no sacred tongue.",
+   "trade": "15.1.3 along the river.",
+   "recognised": [
+    "46.3.1 (Talkhē, equal in the kurultai)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 82,
+   "state_language": "2.2.2",
+   "regime": [
+    1,
+    7
+   ],
+   "court": "2.2.2",
+   "chancery": "2.2.2; tribute documents in Polity 4's imperial style",
+   "liturgy": "archaic Family 5 (Tradition 2), a foreign sacred tongue",
+   "trade": "2.2.2 and quay-talk",
+   "academy": false
+  },
+  {
+   "code": 83,
+   "state_language": "11.2.1",
+   "regime": [
+    12,
+    8
+   ],
+   "court": "11.2.1, the merchant council of astronomers.",
+   "chancery": "Council acts in 11.2.1, bound by oath. The calendar and the eclipse tables are written in Retachiw, with copies in 1.1.1 for Polity 7 and in 11.1.1 for the Berkapkhē neighbours.",
+   "law_courts": "11.2.1; 11.1.3 for the Thorn-Country Herders.",
+   "learning": "Retachiw for astronomy and reckoning. Academy candidate (the great observatory).",
+   "recognised": [
+    "11.1.3 (Thorn-Country Herders, 17%)"
+   ],
+   "questions": [
+    "The Wardens draft has a Berkapkhē astronomer-state that holds the Wardens as its state faith and sets the ward calendar. In the data the astronomer city is Polity 83, which patronises several faiths, and the Berkapkhē state that favours Tradition 14 is the khanate, Polity 21. Which is meant?"
+   ],
+   "academy": true
+  },
+  {
+   "code": 84,
+   "state_language": "7.3.1",
+   "regime": [
+    9
+   ],
+   "court": "7.3.1, the merchant republic's council; Lamhankhē houses sit with it and speak 22.2.1.",
+   "chancery": "7.3.1 in the clerks' hand. Contracts about old matters are countersigned by paid Lamhankhē 'long witnesses'.",
+   "liturgy": "Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage).",
+   "trade": "'Fair-speech' (proposal): a 7.3.1-based market jargon with Lamhankhē and Hemgawi words, used under the market peace by Hemgawi seal-hunters (66.2.2) and traders from the sea chieftaincies of Zone 15.",
+   "recognised": [
+    "22.2.1 (Lamhankhē, 25% of the core)",
+    "66.2.2 (Hemgawi, 3%)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 85,
+   "state_language": "2.1.3",
+   "regime": [
+    1
+   ],
+   "court": "2.1.3.",
+   "chancery": "2.1.3. The tax rolls are attendance rolls, which day-counters keep at each festival.",
+   "law_courts": "2.1.3; the Nukhkhē smith-clans (19.1.2) settle their own disputes.",
+   "liturgy": "Old Caravan Tongue (caravan faith).",
+   "recognised": [
+    "19.1.2 (smith-clans, self-governing in their disputes)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 86,
+   "state_language": "25.1.1",
+   "regime": [
+    3
+   ],
+   "court": "25.1.1; court verse in the Old Ruin Tongue",
+   "chancery": "Old Ruin Tongue (written 6.3 of Fallen empire 4) for titles and the oath to the overlord; everyday 25.1.1",
+   "recognised": [
+    "1.1.2",
+    "98.2.1"
+   ],
+   "overlord_officials": "Polity 9's envoys speak 48.1.1 through the march's interpreters; decrees arrive in the dream evidential",
+   "academy": false
+  },
+  {
+   "code": 87,
+   "state_language": "3.3.1",
+   "regime": [
+    1
+   ],
+   "chancery": "little writing; plain 3.3.1",
+   "liturgy": "Clean Table law read in plain 3.3.1 (vernacular, heretical)",
+   "recognised": [
+    "66.1.3 (seal-peace)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 88,
+   "state_language": "3.1.2",
+   "regime": [
+    2
+   ],
+   "court": "3.3.1 (raider chiefs)",
+   "chancery": "none: salt tallies; imperial salt-scribe writes tribute in 3.1.1 / Old Court tongue (archaic Family 3)",
+   "law_courts": "3.1.2 village councils; council of the dead speaks old 3.3.1",
+   "liturgy": "Old Court tongue (archaic Family 3)",
+   "recognised": [
+    "66.1.1"
+   ],
+   "questions": [
+    "Accept a 3.3.1 raider court over 3.1.2 farmers (pipeline has no court difference)? If so, name in 3.3.1?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 89,
+   "state_language": "3.1.1",
+   "regime": [
+    1,
+    7
+   ],
+   "court": "3.1.1; crown ceremonies in Old Court tongue (archaic Family 3)",
+   "chancery": "royal acts in Old Court tongue (archaic Family 3) (Canon hand); guild parliament rolls in plain 3.1.1",
+   "liturgy": "Old Court tongue (archaic Family 3) (Kept Canon)",
+   "academy": false
+  },
+  {
+   "code": 90,
+   "state_language": "3.1.1",
+   "regime": [
+    9,
+    4
+   ],
+   "court": "3.1.1 and 14.1.3 in the assembly",
+   "chancery": "3.1.1 toll books, Canon hand",
+   "law_courts": "14.1.3 river-mouth wards, 3.1.1 upriver",
+   "trade": "toll-talk (river jargon of 3.1.1 and 14.1.3, clicked numerals)",
+   "recognised": [
+    "14.1.3"
+   ],
+   "academy": false
+  },
+  {
+   "code": 91,
+   "state_language": "2.1.1",
+   "regime": [
+    1
+   ],
+   "court": "2.1.1.",
+   "chancery": "Two ledgers. The flood-priests keep the tax rolls in 2.1.1, years counted from the flood. The sealers keep the contract registry with purist Old Caravan Tongue formulas (Church of One Seal).",
+   "liturgy": "Old Caravan Tongue, learned by rote.",
+   "academy": false
+  },
+  {
+   "code": 92,
+   "state_language": "5.1.1",
+   "regime": [
+    6,
+    5
+   ],
+   "court": "5.1.1 (governor of Polity 13)",
+   "chancery": "5.1.1",
+   "law_courts": "5.1.1 for settlers and the port; chartered clan (9.1.1) and fleet (14.1.4) courts",
+   "liturgy": "caravan faith: Old Caravan Tongue sealing formula, registries in 5.1.1",
+   "trade": "'raft pidgin' on the timber rivers: 14.1.4 base with 5.1.1 and 9.1.1 words",
+   "recognised": [
+    "9.1.1",
+    "14.1.4",
+    "18.2.3"
+   ],
+   "questions": [
+    "Pipeline gives Family 18 / majority Family 1; levelled data favours 5.1.1 (overlord) and 14.1.4 (core). Confirm 5.1.1 for naming.",
+    "Which caravan church serves the colony (Factor's Church nearest)?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 93,
+   "state_language": "8.2.2",
+   "regime": [
+    1,
+    9
+   ],
+   "court": "8.2.2 at the sacred king's court.",
+   "chancery": "8.2.2.",
+   "liturgy": "Old Caravan Tongue for sealing; the sacred king's rites in 8.2.2.",
+   "trade": "The grounds-tongue, a fishers' jargon of 8.2.2, 2.5.2 and 38.1.1. The fishing treaty, older than the state, is kept in it, and grounds-wardens recite it each season.",
+   "recognised": [
+    "2.5.2 (the well-town)",
+    "38.1.1 (island fishers, as treaty parties)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 94,
+   "state_language": "113.1.1",
+   "regime": [
+    2,
+    5
+   ],
+   "court": "113.1.1",
+   "chancery": "1.2.4 (lineage law and pedigrees as received)",
+   "law_courts": "each valley's relic tongue through monk-interpreters",
+   "trade": "1.2.4 and Retachiw for medicine labels and herbals",
+   "recognised": [
+    "54.1.2",
+    "54.2.1",
+    "76.1.2",
+    "76.1.1",
+    "131.1.1",
+    "62.2.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 95,
+   "state_language": "4.1.1",
+   "regime": [
+    3,
+    7
+   ],
+   "court": "4.1.1",
+   "chancery": "Old Throne Tongue (archaic written 4.1 of Fallen empire 6)",
+   "liturgy": "secret archaic Family 6 register (near 6.4) of the initiates (Tradition 58); the oligarchy's class tongue",
+   "learning": "Retachiw",
+   "academy": false
+  },
+  {
+   "code": 96,
+   "state_language": "6.1.1",
+   "regime": [
+    1,
+    3
+   ],
+   "court": "6.1.1 (citizens' assembly)",
+   "chancery": "6.1.1; tribute and claims on Fallen empire 6 in Old Throne Tongue by foreign scribes",
+   "liturgy": "Threshold register (archaic Family 6 of Tradition 3)",
+   "academy": false
+  },
+  {
+   "code": 97,
+   "state_language": "8.8.1",
+   "regime": [
+    2
+   ],
+   "court": "8.8.1, the mages' tongue.",
+   "chancery": "8.8.1.",
+   "law_courts": "Villages are heard in 15.1.1 through village-speakers.",
+   "army": "15.1.1 in the ranks, 8.8.1 among the officers.",
+   "liturgy": "Old Caravan Tongue (caravan faith).",
+   "academy": false
+  },
+  {
+   "code": 98,
+   "state_language": "20.1.1",
+   "regime": [
+    4
+   ],
+   "court": "20.1.1 and 1.2.5",
+   "chancery": "20.1.1 and 1.2.5",
+   "trade": "canal boatmen's jargon of both",
+   "academy": false
+  },
+  {
+   "code": 99,
+   "state_language": "2.6.1",
+   "regime": [
+    4,
+    2
+   ],
+   "court": "2.6.1 in the regency council, which must also speak 8.2.1.",
+   "chancery": "Both, side by side: every act is issued twice, once from each ancestors' hall.",
+   "law_courts": "8.2.1 inland, 2.6.1 in the port.",
+   "trade": "2.6.1 in the seaport (86 %).",
+   "recognised": [
+    "8.2.1 (co-equal crown)"
+   ],
+   "questions": [
+    "As a dual kingdom it may have two names. Coin a single 2.6.1 name (as the pipeline's state language says), or a pair (2.6.1 and 8.2.1)?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 100,
+   "state_language": "2.3.2",
+   "regime": [
+    10,
+    7
+   ],
+   "court": "2.3.2",
+   "chancery": "none: unwritten law held by law-rememberers",
+   "liturgy": "archaic Family 20 (Tradition 15 mission at the capital); the only books on the island",
+   "academy": false
+  },
+  {
+   "code": 101,
+   "state_language": "1.1.4",
+   "regime": [
+    1
+   ],
+   "court": "1.1.4",
+   "chancery": "1.1.4",
+   "liturgy": "rain contracts recited in frozen old 1.1.4 by the priestly senate",
+   "academy": false
+  },
+  {
+   "code": 102,
+   "state_language": "13.1.1",
+   "regime": [
+    10
+   ],
+   "court": "13.1.1 at the moving court and kurultai",
+   "chancery": "none; cattle census on tally cords",
+   "liturgy": "each tradition in the priestly senate in its own tongue",
+   "academy": false
+  },
+  {
+   "code": 103,
+   "state_language": "14.1.3",
+   "regime": [
+    6,
+    5
+   ],
+   "court": "7.1.1 (company factors)",
+   "chancery": "company accounts 7.1.1; laws in the law-weave",
+   "law_courts": "judge reads the weave aloud in the parties' tongue (14.1.3, 3.6.1 or 7.1.1)",
+   "trade": "14.1.3; 7.1.1 among settlers",
+   "liturgy": "none set (settlers: Old Caravan Tongue)",
+   "recognised": [
+    "3.6.1",
+    "7.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 104,
+   "state_language": "35.1.1",
+   "regime": [
+    12
+   ],
+   "court": "none; assemblies and guild halls in 35.1.1",
+   "chancery": "guild records in 35.1.1; spoken oaths of office",
+   "trade": "2.1.x with human neighbours, via harbour-wives",
+   "recognised": [
+    "35.1.2",
+    "35.2.1",
+    "35.3.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 105,
+   "state_language": "1.2.1",
+   "regime": [
+    1,
+    9
+   ],
+   "court": "1.2.1",
+   "army": "fleet: 34.1.1",
+   "trade": "port pidgin of 34.1.1 and 1.2.1",
+   "recognised": [
+    "34.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 106,
+   "state_language": "1.1.1",
+   "regime": [
+    3,
+    5
+   ],
+   "court": "1.1.1",
+   "chancery": "old imperial Family 1 (Fallen empire 3) for charters and genealogies; 1.1.1 otherwise",
+   "liturgy": "caravan faith: vernacular contracts, sealing formula in the Old Caravan Tongue",
+   "recognised": [
+    "22.1.5",
+    "22.1.3"
+   ],
+   "questions": [
+    "Which caravan church? Assumed the Counting-House Church."
+   ],
+   "academy": false
+  },
+  {
+   "code": 107,
+   "state_language": "2.1.2",
+   "regime": [
+    1,
+    7
+   ],
+   "court": "2.1.2.",
+   "chancery": "2.1.2. The glass formulas are written only in the liturgical tongue and kept in the ancestral hall.",
+   "liturgy": "Archaic Family 4 (Tradition 11, ancestor ladder of south Ēkudō), for the princely house's ancestor rites.",
+   "questions": [
+    "Does the princely house descend from the south Ēkudō colonists who brought Tradition 11? If so, the regime would read 2 + 7 (a fully assimilated conquest house that keeps its old tongue only for its ancestors)."
+   ],
+   "academy": false
+  },
+  {
+   "code": 108,
+   "state_language": "24.1.1",
+   "regime": [
+    1,
+    6
+   ],
+   "court": "24.1.1.",
+   "chancery": "24.1.1. Treaties with the protector are written in 5.1.1 on the protector's own paper.",
+   "law_courts": "24.1.1; the protector's resident hears the protector's own nationals in 5.1.1.",
+   "trade": "24.1.1, with a harbour pidgin for the Selidō ships.",
+   "recognised": [
+    "5.1.1 (the protector's resident and nationals)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 109,
+   "state_language": "9.1.1",
+   "regime": [
+    12
+   ],
+   "court": "9.1.1 and 9.1.2 interchangeably",
+   "chancery": "laws woven into tapestries (proposal: Gulikhē weave-script), read aloud in 9.1.1",
+   "law_courts": "judges must be 'weave-readers'; either sub-branch",
+   "trade": "9.1.x; woven tallies for dyes and spices",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 110,
+   "state_language": "4.4.2",
+   "regime": [
+    10
+   ],
+   "court": "4.4.2 at the royal wells",
+   "chancery": "none: water rights recited by each well's 'well-voice' in 4.4.2 or 4.4.1",
+   "recognised": [
+    "4.4.1"
+   ],
+   "overlord_officials": "Polity 2's letters in Old Throne Tongue read aloud by a hired scribe at the seaport",
+   "academy": false
+  },
+  {
+   "code": 111,
+   "state_language": "3.5.2",
+   "regime": [
+    4
+   ],
+   "court": "3.5.2 and 14.1.2 in the guild council",
+   "chancery": "3.5.2",
+   "law_courts": "either; Nahkhē oaths may be sworn in the underwater register",
+   "recognised": [
+    "14.1.2 (co-equal)"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 112,
+   "state_language": "12.4.1",
+   "regime": [
+    1,
+    8
+   ],
+   "court": "12.4.1",
+   "chancery": "Retachiw for laws, charters and letters abroad; 12.4.1 for local tax and harbour books",
+   "law_courts": "12.4.1, judgements recorded in Retachiw",
+   "learning": "Retachiw",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 113,
+   "state_language": "16.1.1",
+   "regime": [
+    12,
+    11
+   ],
+   "court": "16.1.1 (forge-masters' council)",
+   "chancery": "forge-marks on bronze tallies; little prose",
+   "law_courts": "16.1.1; Bridge Lodges' dream-sign creole for mixed parties",
+   "recognised": [
+    "8.1.1",
+    "17.x (River Hunkhē)"
+   ],
+   "questions": [
+    "Is 113 the Bridge Lodges' bridge-capital Hirkhē kingdom? Its data has almost no Family 1."
+   ],
+   "academy": false
+  },
+  {
+   "code": 114,
+   "state_language": "7.6.2",
+   "regime": [
+    7,
+    5
+   ],
+   "court": "7.6.2, the council of arbiters.",
+   "chancery": "Every act of state is a sealed bargain: the formula in the Old Caravan Tongue, the terms in 7.6.2. The yearly tribute is renewed as such a bargain.",
+   "law_courts": "Arbiters hear cases in the parties' tongues: 7.6.2, 22.4.1 or 11.4.1.",
+   "liturgy": "Old Caravan Tongue, in the Counting-House usage.",
+   "trade": "7.6.2 in its one seaport.",
+   "recognised": [
+    "22.4.1 (Lamhankhē, 28%)",
+    "11.4.1 (Berkapkhē, 6%)",
+    "Hemgawi (2%)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 115,
+   "state_language": "11.3.1",
+   "regime": [
+    12
+   ],
+   "court": "11.3.1, the merchant council; 11.2.2 (26%) heard in its own tongue.",
+   "chancery": "The wall-roll: each family's turn on the wall is bound by oath and recited each season. Dealings with the overlord, Polity 7, go through its resident officials in 1.1.1, with tablets in the ward-script.",
+   "law_courts": "11.3.1 and 11.2.2.",
+   "army": "The wall rota, in 11.3.1.",
+   "liturgy": "Wardens: the ward-script (archaic Family 1).",
+   "trade": "11.3.1 in its 469k seaport; 1.1.1 with the overlord's merchants.",
+   "recognised": [
+    "11.2.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 116,
+   "state_language": "9.1.2",
+   "regime": [
+    12,
+    7
+   ],
+   "court": "9.1.2",
+   "chancery": "temple script (proposal: conduit script), read only by the conduit's priests and the princes",
+   "liturgy": "9.1.2; the king's words when the power speaks are recorded verbatim in the conduit script",
+   "trade": "9.1.2, unwritten contracts sworn on the breath",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 117,
+   "state_language": "13.1.1",
+   "regime": [
+    4
+   ],
+   "court": "13.1.1 and 33.1.4",
+   "chancery": "13.1.1 and 33.1.4",
+   "law_courts": "hired foreign judges in their own tongue, through two sworn court-tongues",
+   "recognised": [
+    "13.1.4"
+   ],
+   "questions": [
+    "Which neighbouring state supplies the judges?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 118,
+   "state_language": "31.3.2",
+   "regime": [
+    10
+   ],
+   "court": "31.3.2 in camp; kurultai hears each clan in its own tongue",
+   "chancery": "none; horse-counters memorise settlements",
+   "liturgy": "Old Court tongue (archaic Family 3) law expounded in Family 31",
+   "recognised": [
+    "31.1.2",
+    "31.2.2",
+    "31.3.1",
+    "31.6.1",
+    "31.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 119,
+   "state_language": "2.3.1",
+   "regime": [
+    1
+   ],
+   "liturgy": "archaic Family 5 (Tradition 29)",
+   "recognised": [
+    "2.3.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 120,
+   "state_language": "4.1.1",
+   "regime": [
+    6
+   ],
+   "court": "4.1.1 (company governors)",
+   "chancery": "4.1.1",
+   "law_courts": "4.1.1; 2.3.1 through company interpreters",
+   "trade": "harbour pidgin of 4.1.1 and 2.3.1",
+   "liturgy": "archaic Family 5 (Tradition 29)",
+   "overlord_officials": "Polity 2's charter company in 4.1.1",
+   "academy": false
+  },
+  {
+   "code": 121,
+   "state_language": "1.2.1",
+   "regime": [
+    1,
+    5
+   ],
+   "court": "1.2.1",
+   "chancery": "1.2.1; safe-conducts with a Retachiw copy",
+   "trade": "interpreters of the hostel quarter",
+   "recognised": [
+    "each chartered pilgrim hostel's tongue"
+   ],
+   "academy": false
+  },
+  {
+   "code": 122,
+   "state_language": "7.1.1",
+   "regime": [
+    7
+   ],
+   "court": "7.1.1; its rulers, raised at neighbouring courts, return with their hosts' tongues.",
+   "chancery": "The temple-state's acts are entered as sealed bargains in its great registry: the formula in the Old Caravan Tongue, the terms in 7.1.1.",
+   "law_courts": "Caravan arbiters, in 7.1.1.",
+   "liturgy": "Old Caravan Tongue (sealing formula), in the Counting-House usage.",
+   "trade": "7.1.1 in its 584k port.",
+   "academy": false
+  },
+  {
+   "code": 123,
+   "state_language": "2.1.1",
+   "regime": [
+    1
+   ],
+   "court": "2.1.1.",
+   "chancery": "None of its own. Each aristocratic house keeps an oral law-sayer, and the tribute rolls are written by the overlord's (State 10's) clerks.",
+   "law_courts": "2.1.1; the 38.2.1 fishers of the coast are heard in their own tongue.",
+   "recognised": [
+    "38.2.1 (coastal fishers)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 124,
+   "state_language": "9.1.1",
+   "regime": [
+    12
+   ],
+   "court": "9.1.1 in an archaic register copied from the living saint",
+   "chancery": "9.1.1 (proposal: weave-script)",
+   "liturgy": "9.1.1 (cave-shrines of the deep powers)",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 125,
+   "state_language": "73.1.1",
+   "regime": [
+    12
+   ],
+   "court": "73.1.1; voice-bearers repeat the child ruler in the child's voice",
+   "chancery": "none; treaties written in 3.1.1 by human clerks",
+   "army": "73.1.1 pulse calls",
+   "recognised": [
+    "73.1.2",
+    "73.2.1",
+    "3.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 126,
+   "state_language": "14.1.4",
+   "regime": [
+    12
+   ],
+   "court": "14.1.4; senate oaths and votes in the underwater register",
+   "chancery": "14.1.4 in caravan-faith registries (proposal: caravan seal script)",
+   "liturgy": "Old Caravan Tongue sealing formula; rest in 14.1.4",
+   "trade": "14.1.4; port Nahkhē-Family 18 jargon with human merchants",
+   "questions": [
+    "Which caravan church serves the lagoon (Factor's Church or Harbour Houses)?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 127,
+   "state_language": "3.3.2",
+   "regime": [
+    7
+   ],
+   "court": "3.3.2; judges rule by Clean Table law in Old Court tongue (archaic Family 3)",
+   "chancery": "Old Court tongue (archaic Family 3) with 3.3.2 gloss",
+   "law_courts": "Old Court tongue (archaic Family 3) law, 3.3.2 pleading; Hartsapkhē advocates",
+   "recognised": [
+    "66.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 128,
+   "state_language": "14.1.1",
+   "regime": [
+    12
+   ],
+   "court": "14.1.1, spoken by the great family; the diving council also uses the underwater register of hums and clicks (proposal: it is the house's speech of rank).",
+   "chancery": "Tribute rolls for the overlord, Polity 3, kept in its hall speech by Polity 3's clerks; the house's own contracts sealed in caravan registries.",
+   "law_courts": "14.1.1.",
+   "liturgy": "Old Caravan Tongue, memorised (Church of Closed Accounts usage).",
+   "trade": "14.1.1 at sea; Family 10 with the empire inland.",
+   "questions": [
+    "The Church of Closed Accounts is seated at about 25.86°N 102.61°E, about 45 km from this house's 407k seaport (99% 14.1.1), but the draft calls it a Family 10 river-valley city. Which polity holds the church's seat?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 129,
+   "state_language": "7.1.1",
+   "regime": [
+    6
+   ],
+   "court": "7.1.1 at the governor's palace (Polity 6).",
+   "chancery": "7.1.1. Hanëinkhē archive clerks keep the records.",
+   "law_courts": "The governor's court in 7.1.1. Hanëinkhē headmen's courts sit after dark, in 40.2.1 or 28.3.1.",
+   "liturgy": "Tradition 61 (mediums of a strange power) keeps its mission here; it has no sacred tongue.",
+   "trade": "Raft-talk, a pidgin of 40.2.1 and 7.1.1 used on the timber rafts and in the 1.1-million river-mouth port.",
+   "recognised": [
+    "40.2.1, 28.3.1 (Hanëinkhē headmen's courts)"
+   ],
+   "questions": [
+    "The pipeline gives Family 38 (island seafarers) as 129's state and majority language, but the data shows no Family 38 speakers (40.2.1, 7.1.1, 28.3.1). I used 7.1.1, the overlord's language. Is the Family 38 entry an error?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 130,
+   "state_language": "6.4.1",
+   "regime": [
+    9,
+    4
+   ],
+   "court": "assembly at the rock in 6.4.1 and 4.1.1",
+   "chancery": "both tongues; treaties in Old Throne Tongue",
+   "liturgy": "Threshold register (archaic Family 6 of Tradition 3)",
+   "trade": "harbour blend of 4.1.1 and 6.4.1",
+   "recognised": [
+    "4.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 131,
+   "state_language": "5.1.1",
+   "regime": [
+    5
+   ],
+   "court": "5.1.1 (merchant council)",
+   "chancery": "5.1.1",
+   "law_courts": "5.1.1; Galkhē through sworn door-speakers",
+   "liturgy": "archaic Family 5 (Tradition 2)",
+   "recognised": [
+    "58.1.3",
+    "58.3.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 132,
+   "state_language": "8.2.1",
+   "regime": [
+    1,
+    8
+   ],
+   "court": "8.2.1, under the rotating crown.",
+   "chancery": "8.2.1 for its own acts. The gift rolls and pilgrims' safe-conducts are written in Retachiw.",
+   "learning": "Retachiw.",
+   "trade": "The hostel-tongues, a guild of interpreters who meet pilgrims at the harbour.",
+   "academy": false
+  },
+  {
+   "code": 133,
+   "state_language": "14.1.4",
+   "regime": [
+    12
+   ],
+   "court": "14.1.4, the great family.",
+   "chancery": "The census of the living and the dead, kept as accounts by caravan sealers: the formula in the Old Caravan Tongue, names and sums in 14.1.4.",
+   "law_courts": "14.1.4.",
+   "liturgy": "Old Caravan Tongue.",
+   "trade": "14.1.4; Family 10 with Polity 3.",
+   "academy": false
+  },
+  {
+   "code": 134,
+   "state_language": "5.1.2",
+   "regime": [
+    8
+   ],
+   "court": "5.1.2 in speech, Retachiw in writing",
+   "chancery": "Retachiw",
+   "learning": "Retachiw at the palace school of the orphan heirs",
+   "trade": "5.1.2",
+   "academy": false
+  },
+  {
+   "code": 135,
+   "state_language": "14.1.3",
+   "regime": [
+    12,
+    11
+   ],
+   "court": "senate meets under water in the hum-and-click register",
+   "chancery": "law-weave",
+   "trade": "14.1.3; surface-speakers in 3.1.1 with humans",
+   "academy": false
+  },
+  {
+   "code": 136,
+   "state_language": "11.2.1",
+   "regime": [
+    12
+   ],
+   "court": "11.2.1.",
+   "chancery": "Ship contracts are bound twice: in the binding mood before Berkapkhē witnesses and under a caravan seal (formula in the Old Caravan Tongue). Dealings with the overlord, Polity 7, in 1.1.1.",
+   "liturgy": "Old Caravan Tongue, in the Counting-House usage.",
+   "trade": "A yard jargon of 11.2.1 ship terms in 1.1.1 and 7.6 frames, used with foreign buyers.",
+   "academy": false
+  },
+  {
+   "code": 137,
+   "state_language": "1.1.1",
+   "regime": [
+    7,
+    10
+   ],
+   "court": "1.1.1; the dead speak through mediums in the old voice (archaic 1.1.1)",
+   "chancery": "none: unwritten, remembered law",
+   "academy": false
+  },
+  {
+   "code": 138,
+   "state_language": "14.1.1",
+   "regime": [
+    12
+   ],
+   "court": "14.1.1",
+   "chancery": "law-weave",
+   "liturgy": "first-catch formula in old 14.1.1 under water",
+   "trade": "14.1.3 and 3.6.1 with Polity 103",
+   "recognised": [
+    "14.1.3"
+   ],
+   "academy": false
+  },
+  {
+   "code": 139,
+   "state_language": "7.5.1",
+   "regime": [
+    1,
+    11
+   ],
+   "court": "7.5.1, the temple council.",
+   "chancery": "'Restored' 7.5.1 (proposal): the written form of the time before foreign rule, purged of the conquerors' words, written on canal-board rolls.",
+   "law_courts": "7.5.1; water turns are drawn by lot at the Lot-House.",
+   "liturgy": "Lot-Houses: no liturgical tongue.",
+   "recognised": [
+    "49.6.1 Hapkap channel compacts (5%): human 'call-clerks' write the calls in letters and the Hapkap set call-stones"
+   ],
+   "academy": false
+  },
+  {
+   "code": 140,
+   "state_language": "7.6.1",
+   "regime": [
+    9
+   ],
+   "court": "7.6.1, the council of great houses; the Lamhankhē houses (22.3.2) sit and speak in their own tongue.",
+   "chancery": "7.6.1, the vernacular contract: the home of the rule that terms may be written in the vernacular and only the formula in the Old Caravan Tongue.",
+   "law_courts": "Caravan arbiters and the city's law schools, in 7.6.1.",
+   "liturgy": "Old Caravan Tongue (sealing formula only).",
+   "learning": "The Counting-House Church's law schools teach the Old Caravan Tongue, 7.6.1 and Retachiw. Secondary academy candidate.",
+   "trade": "The harbour chain: toll-clerks ('chain-speakers') who take the toll in any tongue that reaches the port.",
+   "recognised": [
+    "22.3.2 (Lamhankhē, the seagoing branch, 30%)"
+   ],
+   "questions": [
+    "The Counting-House Church's seat (43.14°N 38.08°E) falls on Polity 140's city. Please confirm."
+   ],
+   "academy": false
+  },
+  {
+   "code": 141,
+   "state_language": "56.2.1",
+   "regime": [
+    12,
+    4,
+    11
+   ],
+   "court": "56.2.1 and 56.1.2 co-equal in the assembly; assent in the rumble register",
+   "chancery": "none written; agreements in elders' memory and the settled mood",
+   "law_courts": "the speaker's Hanëkhē tongue; humans via step-callers",
+   "trade": "1.3.2, spoken slowly",
+   "recognised": [
+    "56.1.2 (co-equal)",
+    "1.3.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 142,
+   "state_language": "16.1.1",
+   "regime": [
+    12,
+    5
+   ],
+   "court": "16.1.1",
+   "chancery": "forge-marks and 16.1.1; quarantine law on bronze in 16.1.1, 8.1.1, 17.5.2",
+   "law_courts": "16.1.1",
+   "recognised": [
+    "8.1.1",
+    "17.5.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 143,
+   "state_language": "60.2.2",
+   "regime": [
+    10
+   ],
+   "court": "60.2.2; the alternating queen and king bring their household speech",
+   "chancery": "none: unwritten",
+   "law_courts": "village speech; 'tongue-carriers' between 60 and 52 speakers",
+   "recognised": [
+    "60.1.1 (custom)",
+    "52.1.1 (custom)"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 144,
+   "state_language": "11.1.1",
+   "regime": [
+    12
+   ],
+   "court": "11.1.1.",
+   "chancery": "Road-bindings: each toll treaty is bound by oath and cut on a toll-stone in the ward-script and 1.1.1 (proposal). Dealings with the overlord, Polity 7, in 1.1.1.",
+   "liturgy": "Wardens: the ward-script.",
+   "trade": "1.1.1 and 11.x with the neighbours whose roads it builds.",
+   "academy": false
+  },
+  {
+   "code": 145,
+   "state_language": "16.1.1",
+   "regime": [
+    12
+   ],
+   "court": "16.1.1 in a fixed impersonal office register",
+   "chancery": "forge-marks of offices",
+   "trade": "16.1.1",
+   "academy": false
+  },
+  {
+   "code": 146,
+   "state_language": "5.1.1",
+   "regime": [
+    6,
+    5
+   ],
+   "court": "5.1.1",
+   "chancery": "5.1.1 on metropole paper",
+   "law_courts": "each people its own court: 3.3.1, 5.1.1, 66.1.2 (shore court); mixed cases at governor's court with Hartsapkhē advocates",
+   "trade": "3.3.2 (port)",
+   "recognised": [
+    "3.3.1",
+    "66.1.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 147,
+   "state_language": "39.1.1",
+   "regime": [
+    12
+   ],
+   "court": "39.1.1, in the council of the eldest.",
+   "chancery": "None. The eldest are the archive, and the oldest songs are the law.",
+   "trade": "Quick-tongues, younger Talkhē who speak 15.1.1, sell horses and silk to the steppe.",
+   "academy": false
+  },
+  {
+   "code": 148,
+   "state_language": "1.1.1",
+   "regime": [
+    9
+   ],
+   "court": "1.1.1 (guild council)",
+   "chancery": "1.1.1; foreign debts in a bankers' style of 1.1.1 with Retachiw numerals and Retachiw copies",
+   "liturgy": "sea-lane cult: no sacred tongue",
+   "trade": "bankers' style, quay-talk, reef-talk",
+   "academy": false
+  },
+  {
+   "code": 149,
+   "state_language": "4.1.1",
+   "regime": [
+    6,
+    11
+   ],
+   "court": "4.1.1 (masked officials)",
+   "chancery": "4.1.1",
+   "law_courts": "4.1.1 with interpreters; 14.1.4 for Lagoon Kingdom cases",
+   "trade": "14.1.4 and 4.1.1",
+   "recognised": [
+    "14.1.4",
+    "18.2.6"
+   ],
+   "academy": false
+  },
+  {
+   "code": 150,
+   "state_language": "30.1.1",
+   "regime": [
+    12,
+    11
+   ],
+   "court": "30.1.1",
+   "chancery": "none; tribute and ritual-war rules written in 3.1.1 by imperial clerks",
+   "army": "30.1.1 (challenge called with the chord)",
+   "liturgy": "seat register (archaic Family 3), by mimicry",
+   "academy": false
+  },
+  {
+   "code": 151,
+   "state_language": "7.1.3",
+   "regime": [
+    4
+   ],
+   "court": "7.1.3 and 22.3.1 on the memory council, half human and half Lamhankhē rememberers.",
+   "chancery": "Little writing: the law is what the council remembers. Tribute and treaties with the overlord, Polity 6, are written in 7.1.1.",
+   "law_courts": "The council in either tongue; a duel is the last appeal.",
+   "recognised": [
+    "22.3.1 (Lamhankhē Forest Holds, 30%)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 152,
+   "state_language": "10.1.4",
+   "regime": [
+    7,
+    3
+   ],
+   "court": "10.1.4, a council of women.",
+   "chancery": "Hall speech of Fallen empire 7 for its charters (it claims that empire too); the sealed formula in the Old Caravan Tongue.",
+   "law_courts": "10.1.4, before women arbiters.",
+   "liturgy": "Old Caravan Tongue, memorised.",
+   "academy": false
+  },
+  {
+   "code": 153,
+   "state_language": "1.1.4",
+   "regime": [
+    1
+   ],
+   "court": "1.1.4",
+   "chancery": "1.1.4",
+   "army": "secret 'beast-call' of the great houses for the war-beasts",
+   "overlord_officials": "Polity 9's envoys speak 48.1.1; answered through one hereditary interpreter house",
+   "academy": false
+  },
+  {
+   "code": 154,
+   "state_language": "21.2.1",
+   "regime": [
+    12
+   ],
+   "court": "21.2.1",
+   "chancery": "classical verse form of 21.2 (the poetry examination)",
+   "law_courts": "21.2.1; floor-dwellers heard at the root-stair through 'root-callers'",
+   "recognised": [
+    "25.3.4"
+   ],
+   "academy": false
+  },
+  {
+   "code": 155,
+   "state_language": "6.4.2",
+   "regime": [
+    2
+   ],
+   "court": "6.4.2 of the pirate-descended houses",
+   "chancery": "6.4.2; tribute letters to Polity 2 in Old Throne Tongue",
+   "law_courts": "41.1.1 in the hinterland through temple interpreters",
+   "liturgy": "Stage League plays in 6.4.2 and 41.1.1 (no sacred tongue)",
+   "recognised": [
+    "41.1.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 156,
+   "state_language": "14.1.1",
+   "regime": [
+    10,
+    4
+   ],
+   "court": "paired speakers: every word of the chief in 14.1.1 and 18.1.1",
+   "chancery": "none (oral chants, genealogies)",
+   "liturgy": "ritual tribute sung in both tongues and the underwater register",
+   "recognised": [
+    "18.1.1"
+   ],
+   "questions": [
+    "To whom is the ritual tribute paid?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 157,
+   "state_language": "3.2.1",
+   "regime": [
+    1
+   ],
+   "chancery": "none; constitution sung by law-singers in archaic 3.2.1",
+   "law_courts": "law-singers sing the verse; council judges",
+   "academy": false
+  },
+  {
+   "code": 158,
+   "state_language": "5.1.1",
+   "regime": [
+    6
+   ],
+   "court": "5.1.1 aboard the governor's fleet",
+   "chancery": "5.1.1",
+   "law_courts": "5.1.1 on deck; shore settles its own in 12.8.2",
+   "trade": "'deck-speech', a 5.1.1-12.8.2 pidgin of the boatmen; petitions carried by 'deck-speakers'",
+   "recognised": [
+    "12.8.2"
+   ],
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 159,
+   "state_language": "8.1.2",
+   "regime": [
+    6,
+    7
+   ],
+   "court": "8.1.2",
+   "chancery": "none local; protector's resident in 7.1.1; caravan registry records",
+   "army": "8.1.2 (militia month)",
+   "liturgy": "Old Caravan Tongue sealing formula, vernacular contracts (Counting-House Church)",
+   "trade": "harbour pidgin of 7.1 words on 8.1.2",
+   "questions": [
+    "Confirm the Counting-House Church for this island."
+   ],
+   "academy": false
+  },
+  {
+   "code": 160,
+   "state_language": "10.4.3",
+   "regime": [
+    11
+   ],
+   "court": "10.4.3, the council of great houses.",
+   "chancery": "10.4.3 rolls; the channel bargains on Hapkap call-stones, copied by call-clerks; tribute to Polity 3 in hall speech.",
+   "law_courts": "Human cases in 10.4.3; Hapkap matters on the channel bank through call-clerks.",
+   "liturgy": "Old Caravan Tongue, memorised; Berepkhē attendants at the chamber of the dead.",
+   "recognised": [
+    "49.1.1 Hapkap (44%)",
+    "Berepkhē sign (3%)",
+    "Wimkhē (5%)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 161,
+   "state_language": "11.1.1",
+   "regime": [
+    12,
+    9
+   ],
+   "court": "11.1.1; its rulers, raised at neighbouring courts, speak their hosts' tongues.",
+   "chancery": "11.1.1 bindings.",
+   "liturgy": "Sea-lane cult: no liturgical tongue; sailors feed the strait powers in their own languages.",
+   "trade": "A sailors' pidgin of the two ports (proposal), shared with the crews of many nations who feed the sea-lane powers.",
+   "academy": false
+  },
+  {
+   "code": 162,
+   "state_language": "11.2.1",
+   "regime": [
+    12
+   ],
+   "court": "11.2.1.",
+   "chancery": "Like Polity 136: ship contracts bound before witnesses and under a caravan seal.",
+   "liturgy": "Old Caravan Tongue, in the Counting-House usage.",
+   "trade": "The shipwrights' yard jargon, as in Polity 136.",
+   "academy": false
+  },
+  {
+   "code": 163,
+   "state_language": "4.1.1",
+   "regime": [
+    6
+   ],
+   "court": "4.1.1 (company governors)",
+   "chancery": "lineage tattoo-glyphs; company register in 4.1.1",
+   "law_courts": "1.2.4 before temple judges; 4.1.1 for settlers",
+   "trade": "river-mouth pidgin of 4.1.1 and 1.2.4",
+   "overlord_officials": "Polity 2's charter company in 4.1.1",
+   "academy": false
+  },
+  {
+   "code": 164,
+   "state_language": "10.4.3",
+   "regime": [
+    11,
+    7
+   ],
+   "court": "10.4.3, a council of priests over sixty.",
+   "chancery": "10.4.3; the forbidden name is never written; tribute to Polity 3 in hall speech.",
+   "law_courts": "10.4.3; Hapkap matters at the channel bank through call-clerks.",
+   "liturgy": "Name-forgetters: no liturgical tongue, only a name that must not be said.",
+   "recognised": [
+    "49.1.1 Hapkap (60%)",
+    "Wimkhē (11%)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 165,
+   "state_language": "12.7.1",
+   "regime": [
+    1
+   ],
+   "court": "12.7.1",
+   "chancery": "none written: laws carried by bell peals kept by 'bell-wardens'",
+   "liturgy": "vernacular (millenarian movement)",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 166,
+   "state_language": "4.1.1",
+   "regime": [
+    6,
+    9
+   ],
+   "court": "4.1.1 (company directors)",
+   "chancery": "4.1.1",
+   "law_courts": "4.1.1 company court; last appeal by duel (Hartsapkhē champions)",
+   "trade": "post jargon: pidgin of 4.1.1 and 5.1.2",
+   "recognised": [
+    "5.1.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 167,
+   "state_language": "16.1.1",
+   "regime": [
+    12,
+    9
+   ],
+   "court": "16.1.1 through masked shrine offices and an unmasked 'mouth'",
+   "trade": "pilgrims' jargon of 16.1.1 and 8.1.1",
+   "academy": false
+  },
+  {
+   "code": 168,
+   "state_language": "10.2.4",
+   "regime": [
+    11,
+    7
+   ],
+   "court": "10.2.4, the sealer-priests.",
+   "chancery": "The bridge registry: each bargain between the two peoples is sealed twice on the bridge, with a caravan seal pressed above and a call-stone set in the bed below.",
+   "law_courts": "On the bridge, through bridge-callers (human call-clerks).",
+   "liturgy": "Old Caravan Tongue, memorised.",
+   "recognised": [
+    "49.2.1 Hapkap (74%)",
+    "Wimkhē (10%)"
+   ],
+   "academy": false
+  },
+  {
+   "code": 169,
+   "state_language": "14.1.5",
+   "regime": [
+    6,
+    4
+   ],
+   "court": "7.1.1 (company) and 14.1.5 (restored house council)",
+   "chancery": "charter in 7.1.1 and 14.1.5; house records in law-weave",
+   "trade": "7.1.1, 14.1.5, 3.4.1",
+   "liturgy": "none set (settlers: Old Caravan Tongue)",
+   "recognised": [
+    "7.1.1"
+   ],
+   "questions": [
+    "Is a self-governing restored house under a company charter the intended reading of 'restored state' + 'colony of 6'?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 170,
+   "state_language": "16.1.6",
+   "regime": [
+    12,
+    10
+   ],
+   "court": "16.1.6",
+   "chancery": "none beyond forge-marks",
+   "academy": false
+  },
+  {
+   "code": 171,
+   "state_language": "32.1.1",
+   "regime": [
+    12
+   ],
+   "court": "32.1.1",
+   "chancery": "32.1.1",
+   "liturgy": "monsoon keepers' calendar in 6.3.4 kept beside the town's own",
+   "trade": "6.3.4; every treaty needs a 'day-reckoner' to convert calendars",
+   "recognised": [
+    "6.3.4"
+   ],
+   "academy": false
+  },
+  {
+   "code": 172,
+   "state_language": "7.6.1",
+   "regime": [
+    6
+   ],
+   "court": "The governor's officials speak 4.1.1 (the core speech of Polity 2); the freedmen's memory council speaks 7.6.1.",
+   "chancery": "4.1.1 for the colony's acts; the memory council keeps the revolt day and its oath in 7.6.1, unwritten.",
+   "law_courts": "4.1.1 for settlers; 7.6.1 for townsfolk through 'quay-talk' interpreters.",
+   "liturgy": "Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage).",
+   "trade": "'Quay-talk' (proposal): a port pidgin of 4.1.1 and 7.6.1 with Berkapkhē oath words.",
+   "recognised": [
+    "7.6.1 (the founders' people)",
+    "22.3.2 (Lamhankhē, 20%)"
+   ],
+   "questions": [
+    "The 626k seaport shows no 4.1.1 although settlers are 35% of the state. Do the settlers live in a separate fort or district?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 173,
+   "state_language": "16.1.2",
+   "regime": [
+    12,
+    5
+   ],
+   "court": "16.1.2",
+   "chancery": "craft-guild books in 16.1.2, sealed with caravan seals",
+   "liturgy": "Old Caravan Tongue (Tradition 1)",
+   "trade": "16.1.2 and 17.1.1",
+   "recognised": [
+    "17.1.1",
+    "8.1.2"
+   ],
+   "academy": false
+  },
+  {
+   "code": 174,
+   "state_language": "32.2.2",
+   "regime": [
+    12,
+    9
+   ],
+   "court": "32.2.2",
+   "chancery": "32.2.2; coin legends in 6.3.4",
+   "trade": "6.3.4 (port and mint)",
+   "recognised": [
+    "6.3.4"
+   ],
+   "questions": [
+    "See Polity 70: shared 'coins of half a continent' special."
+   ],
+   "academy": false
+  },
+  {
+   "code": 175,
+   "state_language": "32.3.1",
+   "regime": [
+    12,
+    5
+   ],
+   "court": "32.3.1",
+   "law_courts": "32.3.1 on the canopy, 6.3.5 in the port; appeals between them go to the duel",
+   "recognised": [
+    "6.3.5"
+   ],
+   "academy": false
+  },
+  {
+   "code": 176,
+   "state_language": "12.7.2",
+   "regime": [
+    9
+   ],
+   "court": "12.7.2 (officers by lot)",
+   "chancery": "12.7.2",
+   "trade": "port jargon of 12.7 with sailors' words; 'guest-speakers' recite guest-right in the visitor's tongue",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 177,
+   "state_language": "16.1.1",
+   "regime": [
+    12,
+    11
+   ],
+   "court": "16.1.1 (shrine priesthood)",
+   "chancery": "16.1.1",
+   "law_courts": "8.1.1 and 17.5.1 in the confluence town, with interpreters",
+   "trade": "Bridge Lodges' dream-sign creole and 8.1.1 on the canals",
+   "recognised": [
+    "8.1.1",
+    "17.5.1"
+   ],
+   "academy": false
+  },
+  {
+   "code": 178,
+   "state_language": "32.1.1",
+   "regime": [
+    12
+   ],
+   "court": "32.1.1",
+   "chancery": "32.1.1",
+   "army": "companies take employers' orders through 'contract-speakers'; own calls in 32.1.1",
+   "recognised": [
+    "6.3.4"
+   ],
+   "academy": false
+  },
+  {
+   "code": 179,
+   "state_language": "7.1.1",
+   "regime": [
+    6,
+    9
+   ],
+   "court": "memory council in 7.1.1",
+   "chancery": "none locally (rulings memorised); factors' ledgers in 7.1.1",
+   "trade": "port pidgin of 7.1.1 and 2.1.5 with 35.2.2 words",
+   "recognised": [
+    "2.1.5",
+    "35.2.2"
+   ],
+   "overlord_officials": "Polity 6's factors in 7.1.1",
+   "academy": false
+  },
+  {
+   "code": 180,
+   "state_language": "4.5.2",
+   "regime": [
+    1
+   ],
+   "court": "4.5.2",
+   "chancery": "4.5.2; tribute and letters to State 5 in 12.1.2 by the overlord's resident 'tribute-clerk'",
+   "liturgy": "mourning cult in the vernacular; sacred names in the old godfall form",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 181,
+   "state_language": "128.2.1",
+   "regime": [
+    9
+   ],
+   "court": "128.2.1",
+   "chancery": "128.2.1 toll books",
+   "trade": "harbour jargon of 128.2.1 and Family 38; pilots use the Family 128 route-song register; 'chain-clerks' name the toll",
+   "questions": [],
+   "academy": false
+  },
+  {
+   "code": 182,
+   "state_language": "5.1.1",
+   "regime": [
+    6
+   ],
+   "court": "5.1.1 (the factor's household)",
+   "chancery": "5.1.1 in Polity 13's script, unreadable to neighbours",
+   "trade": "'tide pidgin' of 14.1.2 and 5.1.1",
+   "recognised": [
+    "14.1.2"
+   ],
+   "questions": [
+    "Pipeline gives Family 108 but no 108 speakers in levelled data. Is the unreadable script Polity 13's own (assumed) or a local one?"
+   ],
+   "academy": false
+  },
+  {
+   "code": 183,
+   "state_language": "5.1.1",
+   "regime": [
+    6,
+    9
+   ],
+   "court": "5.1.1, the charter company's factors (Polity 13's core speech).",
+   "chancery": "5.1.1 company books.",
+   "law_courts": "The company court in 5.1.1; trappers and seal-hunters through 'company talk' interpreters.",
+   "liturgy": "Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage).",
+   "trade": "'Company talk' (proposal): a fur-trade pidgin of 5.1.1 with 7.3.1, 22.2.1 and Hemgawi words; the fair's peace is proclaimed in it.",
+   "recognised": [
+    "7.3.1",
+    "22.2.1",
+    "66.2.3 (Hemgawi)"
+   ],
+   "academy": false
+  }
+ ],
+ "zones": [
+  {
+   "zone": 1,
+   "lingua_franca": "3.2.1 in the shared market town; market criers also in 3.1.2; Mulpik speak human tongues"
+  },
+  {
+   "zone": 2,
+   "lingua_franca": "none across three species; a 1.1.2-based mercenary camp jargon and the Harbour Houses' creole sealing jargon (Old Caravan Tongue formulae)"
+  },
+  {
+   "zone": 3,
+   "lingua_franca": "8.1.1 in markets; the Bridge Lodges' dream-sign creole at war-league musters across human, Hunkhē and Hirkhē lords"
+  },
+  {
+   "zone": 4,
+   "lingua_franca": "5.1.2; fort families keep Family 2 command words (probably from Fallen empire 8) as passwords and titles"
+  },
+  {
+   "zone": 5,
+   "lingua_franca": "7.2.1 market speech is the common tongue of the fifteen free cities; truces are proclaimed by Truce Games heralds in archaic Family 1, and Hapkap (14%) swim in the races and serve as truce-wardens, dealt with through channel call-clerks. The pirate harbours have their own cant, mixing 7.2.1, 7.5.1 and 10.2."
+  },
+  {
+   "zone": 6,
+   "lingua_franca": "No common tongue below the courts. Hanëinkhē (28.x, 74.1.1), Nukhkhē (36.1.x) and a few humans speak unrelated families. The cousin-courts of the marriage web use 2.1.1, the tongue of the big neighbours and of the pantheon's temples, as their family language. The Gawipakh (6 %) can be reached only through Hanëinkhē cave-readers."
+  },
+  {
+   "zone": 7,
+   "lingua_franca": "9.1.1; shrine-keepers greet human pilgrims (1.1.6) in their own tongue"
+  },
+  {
+   "zone": 8,
+   "lingua_franca": "Its trade tongue, native to no one, is built from 17.3 and 8.1 words but has no lip sounds, so that Hunkhē and humans can both speak it. Hirkhē salt caravans carry it beyond the zone, and State 57's seaports use it."
+  },
+  {
+   "zone": 9,
+   "lingua_franca": "17.1.2 serves as the river lingua franca. The two feuding houses each keep truce-carriers who are allowed to cross between their towns, and Salt Caravaneers (Hirkhē) carry Zone 8's trade tongue up the river."
+  },
+  {
+   "zone": 10,
+   "lingua_franca": "3.3.1 everywhere; common law court reads Clean Table law in Old Court tongue"
+  },
+  {
+   "zone": 11,
+   "lingua_franca": "1.1.5 only; truces proclaimed by heralds in a fixed archaic 1.1 formula"
+  },
+  {
+   "zone": 12,
+   "lingua_franca": "the 4.2 tongues (4.2.2 above all, the war-league's language); Hittup 23.2.1 speakers as go-betweens with State 75"
+  },
+  {
+   "zone": 13,
+   "lingua_franca": "Gulikhē 9.1.4 (41%), the Coiled Throne's speech, is the prestige and market tongue, with human 10.7 river speech as a second lingua franca. War-leaders elected each spring rarely last long enough to learn the other, so each village keeps a standing 'spring-and-autumn' interpreter who outlasts them."
+  },
+  {
+   "zone": 14,
+   "lingua_franca": "5.1.1; the Galkhē's mutually unintelligible Family 44 tongues reach humans through the keepers of the sacred grove"
+  },
+  {
+   "zone": 15,
+   "lingua_franca": "7.3.1 is the main coastal tongue. Towns pay one another in hostages, and the hostages grow up bilingual (7.3.1, 7.1.3, 22.2.1) and come home as the zone's go-betweens; fair-speech from Polity 84 serves at the markets."
+  },
+  {
+   "zone": 16,
+   "lingua_franca": "2.1.2, spilling over from State 11, is the common tongue of markets. Each refugee band keeps its own law-sayer and its own law, so there is a lingua franca but no common law."
+  },
+  {
+   "zone": 17,
+   "lingua_franca": "5.1.1 as prestige tongue, 5.1.2 half-understood; the choosing power's oracle speaks 5.1.1"
+  },
+  {
+   "zone": 18,
+   "lingua_franca": "none; truce heralds bilingual in 3.3.1/3.1.2/3.2.4"
+  },
+  {
+   "zone": 19,
+   "lingua_franca": "18.1.2 (69%) is common to most chiefdoms, and 7.2 speakers have long been bilingual in it. The priests of the common temple arbitrate in an old form of Family 18 and act as the chiefs' interpreters."
+  },
+  {
+   "zone": 20,
+   "lingua_franca": "3.2.1, plus an exiles' outlaw cant"
+  },
+  {
+   "zone": 21,
+   "lingua_franca": "'fair speech', a mixed 5.1.3/5.1.2 of the annual peace-fair, carried by fair-criers"
+  },
+  {
+   "zone": 22,
+   "lingua_franca": "ruling cousins bilingual in 5.1.1 and 5.1.4; Galkhē approached through mound-speakers"
+  },
+  {
+   "zone": 23,
+   "lingua_franca": "21.3.1, with 21.1.1 in ruling households through the marriage web; humans via Polity 42's rope-brokers"
+  },
+  {
+   "zone": 24,
+   "lingua_franca": "19.1.1 is spoken by three quarters of the zone and is the lingua franca. The human minorities (2.5.1, 8.2.2) learn it, and the cousin-courts of the marriage web also use it."
+  },
+  {
+   "zone": 25,
+   "lingua_franca": "no common tongue: 2.1.4 in markets, 26.1.x among smith-clans; wives of the marriage web as go-betweens"
+  },
+  {
+   "zone": 26,
+   "lingua_franca": "1.1.2; Khemguli (Family 85) addressed through pool-priests"
+  },
+  {
+   "zone": 27,
+   "lingua_franca": "4.4.1, shared by every ruling family of the marriage web; bilingual spouses as go-betweens with Hittup 23.3/23.5 lineages; silent trade with the few Dōhak"
+  },
+  {
+   "zone": 28,
+   "lingua_franca": "split 13.2.1 / 2.3.1 with 8.3.x; cousin-lords raised in both halves interpret at moots"
+  },
+  {
+   "zone": 29,
+   "lingua_franca": "3.4.1 inland, Pearl House 14.1 in ports; ruling cousin-houses trilingual by marriage; communes chant old Family 18 with Family 51 ground-names"
+  },
+  {
+   "zone": 30,
+   "lingua_franca": "none; 32.1.1 of the crown-towns and the ports' 6.3.4 serve as go-between tongues"
+  },
+  {
+   "zone": 31,
+   "lingua_franca": "19.1.1, 19.1.2 and 19.1.4 are close sisters and mostly understood across the clans. The 19.1 guild cant serves as a shared secret register against outsiders, including State 85."
+  },
+  {
+   "zone": 32,
+   "lingua_franca": "none; 'valley-speakers' interpret in chains at the once-a-generation council"
+  },
+  {
+   "zone": 33,
+   "lingua_franca": "37.1.1; 1.2.2 with the courts of 52 and 64"
+  },
+  {
+   "zone": 34,
+   "lingua_franca": "8.4.x and 13.3.x; the canyon trade sign (Family 43) used by 13.3 speakers serves as go-between"
+  },
+  {
+   "zone": 35,
+   "lingua_franca": "1.2.1 / 1.2.4 over relic highland tongues; Family 1 is the language of descent disputes"
+  },
+  {
+   "zone": 36,
+   "lingua_franca": "20.1.4"
+  },
+  {
+   "zone": 37,
+   "lingua_franca": "8.1.6 and 2.1.5/2.1.6; bilingual cousin-lords; 46's 8.1.3 has prestige"
+  },
+  {
+   "zone": 38,
+   "lingua_franca": "1.2.2 over relic valley tongues; 94's monk-interpreters pass through"
+  },
+  {
+   "zone": 39,
+   "lingua_franca": "9.1.6, with 9.1.3 in ruling households through the marriage web"
+  },
+  {
+   "zone": 40,
+   "lingua_franca": "Two sister tongues, 9.1.5 and 9.1.1, and no need for a lingua franca: through the marriage web every ruling house is bilingual from the cradle."
+  },
+  {
+   "zone": 41,
+   "lingua_franca": "One tongue, 11.1.1, and no writing. Assemblies bind by oath before witnesses, and the cousin-web means every ruler has kin who can witness."
+  },
+  {
+   "zone": 42,
+   "lingua_franca": "19.1.1 and 19.1.3 are close sisters and need no go-between. Dealings with States 22 and 59 run in 2.1.1, through the bridge brokers of 59."
+  },
+  {
+   "zone": 43,
+   "lingua_franca": "The communes are bilingual in two unrelated Nukhkhē tongues, 19.6.1 and 36.1.1, which have drifted towards each other (shape classifiers). Commune assemblies are held in both; with Tradition 8's temples and States 10, 24 and 25 they deal in 2.1.1."
+  },
+  {
+   "zone": 44,
+   "lingua_franca": "1.1.1 for the human majority, 22.1.2 among the Lamhankhē. The lords dispute the same fallen crown in the Lake Courts' learned register, so their quarrels are conducted in a tongue none of their subjects speaks."
+  },
+  {
+   "zone": 45,
+   "lingua_franca": "23.1 among the Hittup lineages; a herders' jargon with humans (4.3.x); silent trade with the Dōhak via Hittup mound-callers and scent tokens"
+  }
+ ]
+}
