@@ -528,6 +528,8 @@ The ancestors of 1.2 crossed the sea from the central branches' lands and settle
 - From Family 20, the highland herders: *tolle* "head", *pela* "mountain" (from "slope"), *wene* "night", *urre* "house", *sax* "dog", *lak-* "die" (a polite word, at first), and words for the steep fields, such as *pella* "terrace".
 - The coast and rainforest words are native compounds: \**kwas-war* "waterfall" ("water-mountain"), \**īre-felt* "palm" ("sun-tree").
 - The rice words of 1.2.4 came later, by sea.
+- From the cloud-forest people of [[langfam-165s-0224w|Family 54]], the hill dialects took *lome* "the afternoon cloud", from its \**lôme*.
+- In the valleys of 1.2.4, a sentence-final *qa* marks the local accent. It is the turn particle \**qa* "your turn" of [[langfam-116s-0197w|Family 141]], whose speakers nearly all speak 1.2.4 as well.
 
 **Speech and use.**
 - **The unseen are addressed together.** Prayers open with \**ki furte*, "you unseen", which calls on gods and the family dead at once. To single out one's own dead in a prayer is thought greedy.
