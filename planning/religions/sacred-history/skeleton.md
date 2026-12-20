@@ -37,6 +37,21 @@ written in full once the shape is agreed. Names are English placeholders.
 - **Variety of events.** Wars, yes. Also marriages, adoptions, hostages, exiles, betrayals,
   suicides, love affairs with mortals, gods that forgot their names, gods that were stolen,
   gods kept as livestock, and tragedies with no villain.
+- **Population decides what gods can exist** (author, 2026-12-20).
+  - Since the beginning of culture, people have fed minor powers, kept their dead and practised
+    folk religion. A band or a village can sustain a spirit of a spring or a lineage's
+    ancestors, but not a great power.
+  - **Great powers need many worshippers.** They appear only with farming, then cities, then
+    larger states and growing populations.
+  - Land-born powers (tides, seasons, mountains) existed before people, but as faceless
+    processes with no mind or will to speak of. People's attention gave them faces, and great
+    numbers of people made some of them great.
+  - The rise and fall of great powers therefore follows the rise and fall of human numbers.
+- **After the Gnosiclysm the world's population fell, and stayed low for a long time.**
+  - The effects of the unmaking spread across the world.
+  - The Oath's priesthoods persecuted scholars, which stopped new developments.
+  - With too few worshippers, most great powers starved, slept or ate each other.
+  - Great powers return only with the recovery of farming and states, thousands of years later.
 - **Non-human memory.** The long-lived peoples remember some events better than humans do:
   the Lamhankhē (five or six centuries each) and the Talkhē elders. Some events are known
   correctly *only* to them.
@@ -50,13 +65,13 @@ stay as they are.
 
 | Years ago | Age (placeholder) | In one line |
 |---|---|---|
-| before ~40,000 | **The Unwatched** | Only land-born powers and the Greater Moon. No one to feed or name them. |
-| ~40,000–30,000 | **The First Feeding** | People's attention gives powers faces. The first dead are kept as gods. |
-| ~30,000–20,000 | **The Age of Cities** | Farming, cities, the first states, many gods, the first wars between gods. The Dehuwan and the Danhol. |
+| before ~40,000 | **The Unwatched** | Only land-born powers: faceless processes such as tides, seasons and the motion of rock. |
+| ~40,000–30,000 | **The Small Gods** | Bands of foragers feed minor powers (springs, animals, lineage dead). Folk religion everywhere; no great powers. |
+| ~30,000–20,000 | **The Age of Cities** | Farming, then cities, then states. Population grows, and for the first time it can sustain great powers. Many gods, the first wars between gods. The Dehuwan and the Danhol. |
 | ~20,000 | **The Gnosiclysm** | The weapon, the Oath, the fall of the scholar-civilisation, the birth of the Lesser Moon. |
-| 20,000–14,000 | **The Custody** (the Long Dark) | The world collapses. Gods grown fat on the dead starve and eat each other. The Ten divide the dangers. |
-| 14,000–9,000 | **The Slow Recovery** | Repeated collapses, desperate workings, sacred landscapes made by force. |
-| 9,000–6,000 | **The Great Spreading** | Farmers carry their gods across the continents. Gods are divided between peoples. |
+| 20,000–14,000 | **The Custody** (the Long Dark) | The Loosening spreads, population collapses, scholars are hunted. Great powers starve, sleep or eat each other. The Ten divide the dangers. |
+| 14,000–9,000 | **The Slow Recovery** | Population stays low. Knowledge is suppressed, so recoveries fail. Farming and towns return and collapse again. Only small and middling gods. |
+| 9,000–6,000 | **The Great Spreading** | Farming finally spreads and populations grow. Great powers return: some new, many old sleeping cores woken under new names. Farmers carry their gods across the continents. |
 | 6,000–3,000 | **The Age of Hosts** | Herders and seafarers; the first lasting empires since the Gnosiclysm; great open wars between gods. The Retachiw empire (4,800–3,000). |
 | 3,000–1,000 | **The Age of Kingdoms** | Empires fall with their gods: three Godfalls, a starved state power, a would-be god-king. |
 | 1,000–now | **The Present Age** | The academies' revival, thaumaturgy, industry, and the Gnosiclysm's consequences returning. |
@@ -72,7 +87,8 @@ given for scars already on the map; **(new)** marks a site to add.
 
 1. **The Greater Moon's long solitude.**
    - *Happened:* The Greater Moon's power formed as the standing pattern of the great tide, long
-     before people. Its core remembers a sky with one god in it.
+     before people. It was a vast, faceless process, not yet a mind, until people looked up.
+     Its core remembers a sky with one presence in it.
    - *Scar:* none; the tides are its body.
    - *Remembered:* hardly at all, except in Talkhē lore: "there was a time the moon was alone".
 2. **The Walking Mountain begins to walk.**
@@ -89,18 +105,21 @@ given for scars already on the map; **(new)** marks a site to add.
    - *Remembered:* as the place a god fell through the world, the mouth of the underworld, or
      the place the dead are poured out.
 
-### The First Feeding (~40,000–30,000)
+### The Small Gods (~40,000–30,000)
 
 4. **The first faces.**
-   - *Happened:* Small bands of people fed the strong places around them (springs, peaks,
-     straits) with fear and gifts, and the land-born powers gained human-shaped faces for the
-     first time.
+   - *Happened:* Small bands of foragers fed the strong places around them (springs, peaks,
+     straits, the animals they hunted) with fear and gifts. The nearest land-born powers gained
+     small, human-shaped faces for the first time. Every band had its own spirits, and a
+     neighbouring band's were different. This is the world's first and longest layer of folk
+     religion, and in isolated places it never ended.
    - *Remembered:* in almost every culture as the time "when the gods learned to speak".
 5. **The Grandmother: the first of the dead kept as a god.**
    - *Happened:* In the east of Ēkudō, one woman's remnant was tended by her descendants for so
-     many generations, and absorbed so many of their dead, that she crossed into a power. She
-     is the oldest ascended power with a human core. For ten thousand years she was the
-     ancestor of a whole network of peoples.
+     many generations that she persisted. For ten thousand years she was a modest lineage
+     ancestor, one of thousands. She became great only when her descendants became the first
+     farmers of the east and their numbers grew (Age of Cities). She is the oldest ascended
+     power with a human core.
    - *Scar:* her first grave **(new site)**, a hill of graves now under farmland in eastern
      Ēkudō, unmarked.
    - *Remembered:* as the first mother, the first ancestor, the first ghost. See event 21 for
@@ -162,6 +181,41 @@ As in the approved articles, plus three additions.
 
 ### The Custody (20,000–14,000)
 
+13a. **The Loosening.**
+    - *Happened:* The weapon threw loosened matter into the air. Winds carried it around the
+      world, and where it settled it kept slowly unmaking itself, causing:
+      - a dust-dimmed sky for years;
+      - failed harvests;
+      - sickness: hair and memory lost, children not born;
+      - the slow ruin of fields and herds.
+
+      It came on top of the deepest cold of the glacial age. Within a few centuries most of the
+      world's people were dead. The world's population fell to a small fraction of its peak and
+      stayed there for thousands of years.
+    - *Scars:* thin layers of glassy dust in old soils everywhere, which thaumaturgists can date;
+      a few places where the dust pooled and still loosens **(new sites)**.
+    - *Remembered:* as the ash-years, the sickness of forgetting, and the time the sky went grey.
+13b. **The Hunting of the Learned.**
+    - *Happened:* The Oath's priesthoods hunted anyone who wrote, measured or asked how things
+      are made. This was the root of the Mits'hol and of the bans enforced by Silence and
+      Forgetting.
+      - Writing was lost in most of the world for thousands of years.
+      - Medicine, farming lore and the calendar were lost again and again, because nothing could
+        be written down safely.
+      - Every recovery failed for want of knowledge.
+    - *Remembered:* as virtue: the time the gods saved the world from pride. Only scattered
+      traditions, and the Lamhankhē, remember it as a dark age made on purpose.
+13c. **The Great Sleeping.**
+    - *Happened:* With so few people left, most great powers could not meet the Persistence
+      Condition. Within a few thousand years nearly all of them had starved down to sleeping
+      cores, been absorbed, or been eaten. The world was left to small gods again, plus:
+      - the Ten, fed by their custody and curses;
+      - the land-born powers, which need no worship to exist;
+      - one great eater (below).
+
+      Hundreds of sleeping cores lie under the world from this time, in ruined cities and on
+      abandoned holy ground.
+    - *Remembered:* as the gods' sleep, the gods' death, or the time the gods turned away.
 14. **The fat years and the Devourer.**
     - *Happened:* The powers of the Oath absorbed the Gnosiclysm's dead and grew enormous. Then
       the human population crashed, and the fattened gods began to starve. One power, here
@@ -231,6 +285,15 @@ As in the approved articles, plus three additions.
 
 ### The Great Spreading (9,000–6,000)
 
+24a. **The Wakings.**
+    - *Happened:* As farmers resettled the emptied lands, their worship reached sleeping cores in
+      old ruins and holy ground. Many of the "new" great gods of this age are old cores, woken
+      under new names. They keep their ancient memories behind new faces given by people who
+      knew nothing of them.
+    - *Scars:* every old holy site reused by later peoples, and a few woken gods that remember
+      exactly who they were and what they lost.
+    - *Remembered:* as the coming of the gods, finds of holy stones, gods that "came out of the
+      ground". This is the root of many religions' origin stories.
 25. **Seed-powers carried.**
     - *Happened:* Farming peoples spreading from their hearths carried the powers of their seed
       and fields, in relics, songs and soil. These powers divided, merged with local ones, and
@@ -410,7 +473,7 @@ fallen, captive, hidden or dying.
 
 | Power | Origin | True history | State today |
 |---|---|---|---|
-| **The Greater Moon** | land- (tide-) born; older than people | Alone in the sky for ages. Witness of the Oath. Knows the Lesser is young. | Active; among the most-fed powers in the world |
+| **The Greater Moon** | land- (tide-) born; older than people | A faceless process until people looked up; then the most-watched power in the world. Witness of the Oath. Knows the Lesser is young. | Active; among the most-fed powers in the world |
 | **The Lesser Moon** | born of the Gnosiclysm's terror, about 20,000 years ago | The youngest great sky power. Its feud with the Monsoon and the tide-powers began in the Eclipse War, and it may not have struck the blow it is blamed for. | Active |
 | **The Monsoon** | process power | Has recurred since before people. Grew a mind from attention. Its feud with the Lesser Moon makes it late or weak in some eclipse years. | Active |
 | **The Standing Storm** | a storm that stopped leaving | Killed the Isle-Mother and holds her island. | Active |
@@ -431,7 +494,7 @@ fallen, captive, hidden or dying.
 
 | Power | Origin | True history | State today |
 |---|---|---|---|
-| **The Grandmother** | the first human dead kept as a god | Ancestor of the eastern peoples. Her face divided, then her core was torn. | Divided into at least four "first mothers" |
+| **The Grandmother** | the first human dead kept as a god | A minor lineage ancestor for 10,000 years; great only once her descendants farmed. Her face divided, then her core was torn. | Divided into at least four "first mothers" |
 | **The Teacher (Yunahar)** | Dehuwan god | Taught the secret. Torn at the Gnosiclysm. | Fragments, in unknowing hosts |
 | **The Hearth of the Danhol** | Danhol god | Wrath's consort. Killed by the weapon. | Fallen (Godfall at 24.3°S 19.7°W) |
 
@@ -530,7 +593,10 @@ that its religions will tell in their own ways:
 
 ## 5. Questions for the author
 
-1. **The frame.** Do the ages and the frequency of open conflict feel right?
+1. **The frame.** Do the ages and the frequency of open conflict feel right? The population
+   rule is now built in: folk religion and small gods always; great powers only with farming,
+   cities and states; the collapse and the long low after the Gnosiclysm; great gods returning
+   only with the Spreading.
 2. **The Lesser Moon born of the Gnosiclysm.** This changes the sky's story: one moon ancient,
    one 20,000 years old. Keep it?
 3. **The Grandmother and her Sundering** as the great shared myth of eastern Ēkudō?
