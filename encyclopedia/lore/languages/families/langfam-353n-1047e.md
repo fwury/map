@@ -37,3 +37,186 @@ Its languages are not spoken aloud: they are carried by sign, scent and touch. T
 | 65.7 | 35,000 | 31°N 107°E | 2 |
 | 65.8 | 21,000 | 35°N 106°E | 2 |
 <!-- /languages -->
+
+## The proto-language
+
+The [[berepkhe]] cannot speak. Their throats make only low growls and hisses. They talk with their hands, touching their own bodies; in the dark they sign on the listener's arm; and they give their words a mood with scent. Their family is a survivor of the older mosaic, at least 9,000 years old. Few outsiders have ever learned a Berepkhē sign language, and the reconstruction rests almost wholly on comparing the eight living branches, through the few Berepkhē who have worked with scholars of the sky-burial peoples. Scholars write each sign as a syllable. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Signed | 9,000 years ago or more, around 35°N 105°E |
+| Homeland | a cold, wet high plateau at about 2,000 m, with taiga, alpine meadow and broadleaf forest in the valleys; scavenging and carrion-eating, attending the dead of the plateau's peoples |
+| Typology | contact sign with growl, hiss and scent; polysynthetic verbs; tripartite; verb-final |
+| Signature | contact sign: every sign is a touch on the body, on one's own body in light and on the listener's arm in the dark; the land is named as a lying body |
+| Neighbours then | human herders and foragers of the plateau and its valleys, whose languages are lost; the [[hapkap]] of the river basin to the south-west (Family 49) |
+
+### Signs
+
+**Touching, not pointing.** Yappakhkhē and human sign languages draw in the air in front of the body. Berepkhē signs never leave the body. Every sign is a **touch**: a hand of a given shape meets a given **site** on the signer's own body in a given way. Scholars write a sign as one syllable:
+- the opening **cluster** is the site;
+- the **vowel** is the kind of touch;
+- the **final** is the handshape.
+
+| Site | | Touch | | Handshape | |
+|---|---|---|---|---|---|
+| *br* | brow | *a* | press | *th* | flat hand |
+| *zh* | jaw, muzzle | *e* | stroke along | *k* | fist |
+| *dr* | throat | *i* | tap | *n* | one fingertip |
+| *gr* | chest | *o* | grip | *l* | claw, all fingers curled |
+| *kr* | belly | *u* | drag, with the claws | *m* | knuckles |
+| *sp* | shoulder | *â ê î ô û* | the same, with both hands | *x* | pinch |
+| *sk* | forearm | | | | |
+| *tr* | back of the other hand | | | | |
+| *st* | thigh | | | | |
+
+So \**grath* (a body laid out) is a flat hand pressed to the chest, and \**krâm* (human) is both sets of knuckles pressed to the belly.
+
+**Growl and hiss.** Two sounds lie over the signs. A low **growl**, written *·rr*, marks the doer of an act and adds insistence. A **hiss**, *·ss*, negates the sign it lies on, and alone is a warning.
+
+**Scent.** Before they sign, Berepkhē release one of three scents from glands at the wrist and throat, and the scent colours everything that follows: ⟨calm⟩, ⟨grief⟩ and ⟨threat⟩. Scent cannot be withdrawn, so a Berepkhē who has begun in grief cannot turn to jesting until the scent has gone.
+
+**In the dark.** Berepkhē eyes are made for the dark, and they sign easily by starlight. In full darkness, in tombs, caves and on clouded moonless nights, they **sign on the listener's arm**. Every site has its place there, from the brow at the listener's shoulder to the thigh at the wrist, and the signer's touches are made on the listener's skin. This "arm-signing" is the same language. It is also intimate, and is used by day between mates and with the dying.
+
+**At a distance.** Body signs are small. Across a meadow, Berepkhē rear up and use whole-arm signs, a small fixed set for "come", "danger", "food" and "the dead are ready". Downwind, scent carries further than sight.
+
+**Records.** The proto-language had no writing. Each lineage kept the cloths of its dead in a sealed jar, each still holding a little of a person's scent; opening the jar and naming each cloth was a recital of the lineage.
+
+### Nouns
+
+Every noun has a **home site**, the part of the body that stands for its kind:
+
+| Home site | Class |
+|---|---|
+| shoulder (*sp*) | living persons |
+| chest (*gr*) | the dead, and bodies laid out |
+| thigh (*st*) | animals |
+| jaw (*zh*) | food, carrion |
+| belly (*kr*) | ground, places, the land |
+| brow (*br*) | the sky, weather, the gods |
+| back of the hand (*tr*) | tools and things made |
+
+A noun's own sign may be made anywhere (\**krâm*, human, is made at the belly), but its class is the site where verbs end when they reach it. There is no plural: a sign made with both hands is "many".
+
+### Verbs
+
+A verb is a **stroke** that starts at one site and ends at another. The start, touch and hand are the verb's own root; the end is the class of the thing it acts on. Scholars write the root, a hyphen and the end site: \**skoth-st* (forearm, grip, flat hand, ending at the thigh) "carry an animal", \**skoth-gr* "carry a body", \**skoth-tr* "carry a tool". The verb thus carries its object inside it, as **incorporated** class, and the handshape shows how it is handled: a claw grips, a flat hand supports, a pinch takes something small. This packing of several meanings into one stroke is why the language is called **polysynthetic**.
+
+Intransitive verbs stay at one site: \**kruth* (lie down, rest), a claw dragged across the belly.
+
+**Moving over the land.** Verbs of motion end at the site of the land they reach, for the Berepkhē see their plateau as a **body lying on its back**: the high plateau, where the dead are laid out, is its brow; the middle valleys its belly; the low country its thighs; the side valleys its arms. \**sken-br* (forearm, stroke, fingertip, ending at the brow) is "go up onto the high plateau"; \**sken-st*, "go down to the low country". Places are named the same way: a valley is "the left forearm of the land".
+
+### Pronouns
+
+| | Sign |
+|---|---|
+| I | \**drath*: a flat hand pressed to the throat, where the growl is felt |
+| we | \**drâth*: both hands at the throat |
+| you | \**spin*, made on the listener's shoulder |
+| he, she | \**spin*, made on one's own shoulder |
+| the dead one | \**grin*: a fingertip tapped on one's own chest |
+
+The doer is marked by a growl laid over its sign, so \**drath·rr* is "I (did it)".
+
+### Word order
+
+The scent comes first, then the doer with its growl, then the object if it is signed at all, then the verb, last. This is a **tripartite** system: the doer of a transitive act is marked by the growl, the thing acted on by the verb's end site, and the subject of an intransitive verb by neither: \**stal kruth* "the beast lies down".
+
+### Examples
+
+| Sign | Gloss | Translation |
+|---|---|---|
+| ⟨calm⟩ \**drath·rr stal skoth-st* | CALM I·DOER beast carry-ANIMAL | I carry the beast. |
+| ⟨calm⟩ \**stal kruth* | CALM beast lie.down | The beast lies down. |
+| ⟨grief⟩ \**drâth·rr grin brêth-gr* | GRIEF we·DOER dead.one give.to.wind-BODY | We have laid our dead one out for the wind. |
+| ⟨threat⟩ \**krâm·rr drath brin-sp·ss* | THREAT human·DOER I see-PERSON·NOT | The humans did not see me. |
+| ⟨calm⟩ \**drâth sken-br* | CALM we go-BROW | We go up onto the high plateau. |
+
+### Speech and use
+
+**The two eatings.** The language has two verbs of eating. \**zhal-zh*, "eat", ends at the jaw, as food does. \**zhal-gr*, "eat the dead", ends at the chest, and is the sacred act that frees a person from the body; Berepkhē sign it only with ⟨grief⟩. Their own dead are never eaten. For them there is a third verb, \**brêth-gr*, both hands stroking up from the chest to the brow: "give to the wind", to lay out for the birds and the sky.
+
+**Mourning.** While a mourner keeps a cloth that still holds the scent of the dead, the dead person is signed at the chest, \**grin*, with their name, and the mourner signs in grief. When the scent has gone, the cloth goes into the lineage jar, and the dead are named only as "the given", \**brêth*. Mourning lasts as long as the scent, longer in the cold and shorter in the warm valleys.
+
+**Touch.** To sign on someone's arm is to claim closeness. Doing so to a stranger is an assault, except in full darkness or at a death. To refuse an offered arm is a rebuff.
+
+**Kin.** Kinship is of the type anthropologists call *Omaha*: descent runs through the father's line, and the mother's brother and his son share one term, \**spol*, across generations. A father and his brothers are \**spak*, a mother and her sisters \**spax*.
+
+**With others.** Few peoples have ever learned Berepkhē signs, and most hunt them. In the plateau country where the dead are laid out, humans and Berepkhē came to share a small **ground sign** of a dozen gestures for the work of the burial grounds: "come", "the body is ready", "wait", "done", "go". Its gestures are Berepkhē signs made in the air, since humans would not touch them.
+
+### Vocabulary
+
+The vocabulary is that of carrion-eaters of a cold, high, wooded plateau: the dead and their laying out, the beasts of the meadows and their bones, wind and frost. Colours are three: \**brith* (pale), \**grem* (dark) and \**zhul* (red: "blood at the jaw").
+
+| Sign | Meaning | Notes |
+|---|---|---|
+| \**zhôk* | a Berepkhē; "one of us" | Both fists gripping the jaw: "the strong-jawed" |
+| \**krâm* | human | "The buriers": both sets of knuckles at the belly |
+| \**span* | person, of any people | |
+| \**spak* | father, father's brother | |
+| \**spax* | mother, mother's sister | |
+| \**spol* | mother's brother; his son | Omaha kinship |
+| \**spen* | brother, male cousin on the father's side | |
+| \**spex* | sister, female cousin on the father's side | |
+| \**spim* | child | |
+| \**spûl* | mate | Both claws gripping the shoulders |
+| \**drath* | I; throat | |
+| \**zhath* | jaw, mouth | |
+| \**brath* | head | |
+| \**skath* | arm | |
+| \**stath* | leg | |
+| \**grath* | a body laid out; chest | |
+| \**grul* | bone | |
+| \**grex* | flesh | |
+| \**zhik* | blood | |
+| \**grin* | the dead one | |
+| \**brêth* | "the given": the dead after mourning | |
+| \**brux* | ghost | A pinch dragged across the brow: what lingers |
+| \**brôn* | the gods of the sky | |
+| \**bram* | sky | |
+| \**bril* | bird; the carrion birds | Partners at the burial grounds |
+| \**brek* | wind | |
+| \**bren* | sun, day | |
+| \**brum* | night | (?) |
+| \**brâx* | the great moon | |
+| \**brix* | the small moon | |
+| \**bruth* | snow | |
+| \**brin-* | see | |
+| \**krath* | ground, land | |
+| \**krun* | burial ground, the place of laying out | |
+| \**krul* | stone | |
+| \**krel* | water, stream | |
+| \**kren* | path | |
+| \**krok* | den, cave | |
+| \**krem* | meadow | |
+| \**krux* | forest | |
+| \**stal* | herd beast | |
+| \**stik* | wolf | Rival at the carcass |
+| \**sten* | deer | |
+| \**trax* | cloth | |
+| \**trox* | jar | See *Records* |
+| \**trek* | fire | Feared: humans burn Berepkhē dens |
+| \**zhal-* | eat (\**zhal-zh* food; \**zhal-gr* the dead) | |
+| \**zhen* | drink | |
+| \**skoth-* | carry | |
+| \**skak-* | strike, kill | |
+| \**skon-* | give | |
+| \**skox-* | take | |
+| \**sken-* | go | |
+| \**skin-* | come | |
+| \**brêth-* | give to the wind | |
+| \**drix* | smell | |
+| \**dren* | know | |
+| \**drok* | sign, say | |
+| \**kruth* | lie down, rest | |
+| \**krûl* | dig | |
+| \**grûx* | die | |
+
+**Loans.** None into the proto-language: no neighbour's speech could be signed. The **ground sign** of the burial grounds is the family's gift to others. The farmers of [[langfam-264n-0991e|Family 10]], who came up onto the plateau long after the proto-language, have no Berepkhē words, but their sky-burial branches use ground-sign gestures, among them the both-hands stroke from chest to brow for "the dead are given".
+
+### In the daughters
+
+- **Branch 65.1** (about 620,000 signers, around 34°N 102°E, in taiga and alpine meadow at about 2,400 m) holds the heart of the plateau and the largest sky-burial grounds. Its ground sign with the humans is the richest, with signs for each stage of the laying out.
+- **Branch 65.2** (about 350,000, around 29°N 100°E, in lower forest and steppe at about 1,800 m, with farming valleys) lives near the graveyards of buriers. Hunted there, its signers took to arm-signing by day, so as to make no visible sign.
+- **Branch 65.3** (about 280,000, around 37°N 97°E, in drier forest and scrub) has the most scent moods: it added ⟨shame⟩ and ⟨hunger⟩, and its ⟨threat⟩ split into "danger near" and "danger seen".
+- **Branches 65.4 and 65.7** (about 80,000 around 30°N 106°E, and 35,000 around 31°N 107°E, in very wet alpine meadow and temperate rainforest) live in rain and fog, where scent does not carry. Both use the growl more widely, and 65.7, near the coast, has signs for the sea, made at the belly.
+- **Branches 65.5, 65.6 and 65.8** (about 79,000 around 39°N 100°E, 38,000 around 39°N 105°E and 21,000 around 35°N 106°E) live in the coldest country, the last two on fellfield above 3,000 m. There signers wear wraps over their bodies for half the year, and have moved most sites to the bare face and hands.

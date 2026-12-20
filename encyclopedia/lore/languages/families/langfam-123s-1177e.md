@@ -38,3 +38,159 @@ Its languages are not spoken aloud: they are carried by scent and antenna touch.
 | 57.8 | 49,000 | 15°S 114°E | 3 |
 | 57.9 | 562 | 24°S 122°E | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The [[dohak]] have no voice. They speak with scents, chemical signals released from glands or laid on the walls of their tunnels, and with touches of the antennae. Their family is a survivor of the older mosaic, at least 9,000 years old, and its reconstruction is among the thinnest of all. No outsider can smell more than a little of a Dōhak message. Scholars rebuild the proto-language from the work of a few go-betweens, from comparing how the nine branches mark the same things, and from the deep chambers of old mounds, where marks laid long ago can still be read by Dōhak today. Each scent is written as a syllable, a convention of the scholars. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 118°E |
+| Homeland | warm forest-steppe and grassland with savanna and thornscrub, on ore-bearing ground; great earthen mounds, fungus gardens, herds of sap-insects, seed-gathering and mining |
+| Typology | scent blends with antenna strokes; ergative; no order in time, but layers by how fast each scent fades |
+| Signature | endorsement by strength: others add their scent to a mark they agree with, so its strength says how widely it is held; fading is tense |
+| Neighbours then | the [[hittup]] of the steppe, speaking languages older than [[langfam-146s-1321e|Family 23]]; no other people near the mounds |
+
+### Scents and touches
+
+**Two channels.** A Dōhak speaks in two ways at once. **Scent** is broadcast: it is released into the air or laid on a surface, everyone nearby receives it, and it lasts. **Antenna touch** is private and fast: two Dōhak touch antennae, and only they share it. Scent carries what is said; touch carries who is addressed, yes and no, questions and urgency.
+
+**Notes.** The units of scent are **notes**, single compounds, of which scholars count about 160 in the proto-language. A message is a **blend** of notes released together. Notes differ in how long they last, and this is the heart of the grammar. Scholars write them by class:
+- **heavy notes** (written with *d*, *g*, *b*) last for days or years: \**dib* (earth), \**gub* (gold);
+- **middle notes** (*m*, *n*, *l*, *r*, *h*, *w*) last for hours: \**rak* (dig);
+- **light notes** (*t*, *k*, *s*, *ts*, *p*) fade within minutes: \**kas* (danger).
+
+**Strength.** A note can be laid faint or strong. Because other Dōhak add their own scent to a mark they agree with, strength means how many hold it. Scholars mark three grades: plain for one Dōhak's scent (\**rak*), a macron for a chamber's, tens of Dōhak (\**rāk*), and a circumflex for the whole mound (\**râk*). The family's own name, as outsiders first learned it, is the greeting mark of a mound gate: \**dō+hak*, "home (chamber-strong) + come in (from one)".
+
+**Antenna strokes.** These are written in capitals: \**TIK* (a tap: "you", "this one"), \**SAR* (a stroke along the other's antenna: "yes", "I agree"), \**KRIT* (antennae crossed: "no", "not"), \**RURR* (a tremble: a question), \**DAB* (a press: "stop", "enough"), \**HUL* (a pull: "come, follow") and \**PAT* (taps, one for each thing counted).
+
+**Distance, wind and dark.** Darkness changes nothing: Dōhak speak in the black of their tunnels as well as in daylight. Distance and wind change everything. A blend carries downwind, a few metres for a quiet word and kilometres for an alarm, and cannot be received upwind at all. Inside a mound, air rises from cool depths to the chimneys, so a mark laid low is received above: the proto-language's main directions are \**rum-lu* (with the draught, upward and outward) and \**dor-lu* (into the tunnels, against it).
+
+**Records.** Scent laid on a wall is writing of a kind. Fresh marks are read and renewed; old ones lose their light and middle notes until only the heavy notes remain. The mounds keep deep chambers, \**bal*, where founding marks are laid at mound strength and renewed for generations. Some scholars suggest that this explains the gold. Earth drinks a scent and blurs it, but a mark laid on gold, which neither rusts nor soaks anything up, stays as it was laid; the oldest chambers are lined with metal. The Dōhak have never confirmed this, and it remains a guess.
+
+### Nouns
+
+A noun is a note. On its own it names a thing; to take part in a clause it is mixed with a **carrier**, a note that marks its role. There are four:
+
+| Carrier | Class | Role |
+|---|---|---|
+| \**dum* | heavy | **absolutive**: the one an event happens to, and the subject of a verb with no object |
+| \**tsi* | light | **ergative**: the doer of a verb with an object |
+| \**bor* | heavy | **remembered doer**: a doer of long ago, laid to last |
+| \**lu* | middle | place, path, direction |
+
+This is an **ergative** system: the subject of "the gold lies here" is marked like the object of "the digger smelts the gold", and the doer of a transitive act stands apart. The grammar follows the chemistry. The absolutive carrier is heavy and stays; the ergative carrier is light and goes within minutes. A wall mark that said "the diggers opened this tunnel" says, an hour later, "this tunnel was opened", and its doers are gone. To say who did something lastingly, the speaker must use \**bor*, the remembered doer. Names laid with \**bor* are those of founders and of the dead of the mound, and to lay someone's note with \**bor* is the highest honour the language has.
+
+### Verbs
+
+Verbs are mostly middle notes: \**rak* (dig), \**mel* (smelt), \**nam* (eat). They carry no endings. **Tense is fading.** A blend with all its layers is present: it was just laid. When its light notes are gone, it speaks of earlier that day; when only heavy notes remain, of long ago. A speaker who wants to speak of the past lays the blend already "aged", without its light notes: so the past tense is formed by leaving the doer out, or by laying it with \**bor*. **Aspect is renewal.** A mark renewed every day is habitual or lasting ("we dig here"); a mark laid once and left is a single event.
+
+### Pronouns
+
+| Person | Form | Notes |
+|---|---|---|
+| we, the mound | \**gâm* | Heavy, always laid at mound strength; the default speaker |
+| we of this chamber | \**nem* | Middle |
+| I | \**sik* | Light: each Dōhak's own scent, fading within minutes |
+| you | \**TIK* | An antenna tap, not a scent |
+| he, she, they | a role note | \**ner* (digger), \**hol* (feeder), \**mel* (smelter), \**rok* (guard) |
+
+The weights say what the Dōhak say: the mound lasts, the self least of all. The pronoun "you" exists only in touch, so one can speak *to* someone only by touching them; a blend laid on a wall speaks to whoever passes.
+
+### Word order
+
+A blend has no order in time: its notes are released together. What it has is **layering**. The heavy absolutive is the base, the thing the clause is about; the middle notes, verb and place, lie over it; the light notes, the doer and any urgency, lie on top and are the first thing a passer-by smells and the first to go. Scholars write a blend in the order in which it fades, last to first: the absolutive phrase, then the verb, then place, then the doer and light mood notes, joined by *+*. Antenna strokes are made during or just after the release.
+
+### Examples
+
+| Scent blend | Antenna | Gloss | Translation |
+|---|---|---|---|
+| \**gub-dum + mel + ner-tsi* | | gold-ABS + smelt + digger-ERG | A digger is smelting the gold. (Fresh; one Dōhak says so.) |
+| \**gūb-dum + mēl* | | gold-ABS + smelt (chamber strength) | The gold was smelted. (The doer has faded; a chamber vouches for it.) |
+| \**dag-dum + hum* | \**TIK RURR* | water-ABS + drink / you? | Have you drunk water? (The everyday greeting in a tunnel.) |
+| \**dib-dum + lam + dân-bor* | | earth-ABS + raise + mound.mother-REMEMBERED | The mound-mother raised this earth. (A founding mark of a deep chamber.) |
+| \**kul-dum + nok + rok-tsi* | \**KRIT* | human-ABS + take + guard-ERG / not | The guards did not take the human. |
+| \**pîs-dum + rin + dor-lu + kâs* | | intruder-ABS + go + tunnel-PATH + danger (mound strength) | Intruders in the tunnels! (An alarm, carried by the whole mound.) |
+
+### Speech and use
+
+**Agreeing and denying.** To agree with a mark is to lay one's own scent on it, which strengthens it. To deny it, one covers it with earth, \**dib*, or answers it with a blend bearing \**KRIT* to every Dōhak who passes. A statement held by one Dōhak alone is a proposal; a chamber-strong statement is fact; a mound-strong one is law.
+
+**Meeting.** Dōhak meet in the tunnels antenna to antenna. They stroke, \**SAR*, then ask \**TIK RURR* over a small blend: "have you eaten?", "have you drunk?". Every Dōhak carries the scent of its mound, and one who smells of another mound is an intruder until proved otherwise. Mounds speak to each other only in border chambers, where both mound notes are mixed.
+
+**Kin.** Kinship is by **feeding**, not by birth. Young Dōhak are fed mouth to mouth, and \**hol*, "feeder", is the word for any who fed one, the nearest thing to "parent". \**wen* is a brood-mate, fed at the same time. All the mound's young are children of the mound-mother, \**dân*, whose note is always laid at mound strength.
+
+**Talking to outsiders.** The Dōhak have no go-betweens. Other peoples cannot smell most of their notes, and the Dōhak cannot make a sound. What they share with the [[hittup]] and later the humans of the steppe is **silent trade**, a language of objects: grain laid at the mound's edge, metal left in its place, and things taken or left untouched. Hittup traders who know the custom read a heavy-smelling stone at the edge as "lay here". To most others, the Dōhak's only message is the alarm, and the guards that follow it.
+
+### Vocabulary
+
+The vocabulary is that of mound-builders on dry grassland: earth, ore, metal, tunnels and draughts, fungus gardens and sap-insect herds. Heavy notes name what lasts.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**gâm* | the mound; "we" | |
+| \**dân* | the mound-mother | Always at mound strength |
+| \**nem* | a chamber; "we of this chamber" | |
+| \**sik* | self; "I" | |
+| \**hol* | feeder: parent | See *Kin* |
+| \**wen* | brood-mate | |
+| \**ner* | digger | |
+| \**mel* | smelter; smelt, refine | |
+| \**rok* | guard | |
+| \**bun* | the dead of the mound | Heavy |
+| \**kul* | human, any outsider who walks upright | Light: "fleeting" |
+| \**pek* | a Hittup | (?) |
+| \**pis* | intruder, raider; a foreign scent | |
+| \**do* | home; the gate of a mound | |
+| \**hak* | come in; welcome | |
+| \**dib* | earth, clay | |
+| \**dor* | tunnel | |
+| \**bal* | deep chamber, archive | |
+| \**gur* | stone | |
+| \**gib* | ore, metal-bearing rock | |
+| \**gub* | gold | Heavy, the note for "unchanging" |
+| \**dag* | water | |
+| \**gan* | seed store | |
+| \**mos* | fungus garden | |
+| \**nil* | fungus, the garden crop | |
+| \**ham* | sap-insect; the herd | Kept for their sweet sap |
+| \**nob* | seed, grain | |
+| \**wol* | rain | Rain washes marks away |
+| \**rum* | draught, wind | |
+| \**lir* | sun, heat | |
+| \**nu* | night, cool | |
+| \**nul* | the great moon; a month | |
+| \**mil* | the small moon | |
+| \**tep* | fire, smoke | Light: alarm |
+| \**kas* | danger | |
+| \**tak* | now, quickly | |
+| \**rak* | dig | |
+| \**lam* | raise, build up | |
+| \**rin* | go | |
+| \**ral* | come | |
+| \**mur* | carry | |
+| \**han* | give | |
+| \**nok* | take | |
+| \**nam* | eat | |
+| \**hum* | drink | |
+| \**mul* | die | |
+| \**hes* | feed (mouth to mouth) | |
+| \**kit* | see | |
+| \**sun* | smell, read a mark | |
+| \**nis* | know | |
+| \**ler* | lay a mark; say | |
+| \**dum* | absolutive carrier | |
+| \**tsi* | ergative carrier | |
+| \**bor* | remembered-doer carrier | |
+| \**lu* | place carrier | |
+
+**Loans.** None. Nothing passed between the Dōhak and their neighbours' languages: the Hittup words for them and their gold, \**goordooru* "mound-people" and \**ghaalgaar* "sun-stone" in [[langfam-146s-1321e|Family 23]], are Hittup coinages, and the Dōhak name outsiders with their own notes (\**kul*, \**pek*).
+
+### In the daughters
+
+- **Branch 57.1** (about 510,000, around 11°S 121°E, in the wettest savanna of the range, almost all farming) lives where rain washes marks from the walls of the open country. It relies on antenna strokes far more than the others: its strokes grew into a grammar of their own, with taps for tense.
+- **Branches 57.2 and 57.3** (about 390,000 around 13°S 128°E, and 380,000 around 18°S 124°E, in forest-steppe and grassland) keep the largest herds of sap-insects and have dozens of herd notes. 57.2 also irrigates, and its marks for water turns are renewed daily, like a calendar.
+- **Branch 57.4** (about 230,000, around 23°S 125°E, the coolest of the large branches) has the slowest fading. Its middle notes last a day or more, and its speakers distinguish four grades of past where the others have three.
+- **Branches 57.5 and 57.7** (about 180,000 around 19°S 120°E, and 120,000 around 19°S 116°E, in the dry scrub of the west) live along the edge of the Hittup. 57.7 has the richest vocabulary of trade: a set of heavy marks laid on boundary stones, some of which Hittup traders of [[langfam-146s-1321e|Family 23]] (Branch 23.3) learned to read.
+- **Branches 57.6 and 57.8** (about 140,000 around 15°S 118°E, and 49,000 around 15°S 114°E, on open steppe, many herding) live near the homeland and are the most conservative.
+- **Branch 57.9** (about 560, around 24°S 122°E, on cold upland steppe at about 800 m) is a single mound. In the cold, its light notes fade slowly, and doers stay in its marks for hours.

@@ -36,3 +36,176 @@ Its languages are not spoken aloud: they are carried by quiet hoots, trills and 
 
 [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (67 % of its borders), [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (33 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The [[mukpik]] cannot speak. They talk at night in hoots, trills and soft clicks, many of them too low or too quiet for other peoples to hear. Their family is a survivor of the older mosaic, at least 9,000 years old. Its reconstruction rests on the three living branches and above all on the **Count**, the long recited record of killings that every roost keeps and that changes more slowly than everyday talk. Scholars write each hoot as a syllable. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 30°N 144°E |
+| Homeland | warm, wet coastal and hill rainforest, with cliffs and old ruins; hunting by night, roosting by day |
+| Typology | quiet hoots, trills, hums and clicks; agglutinative, suffixing; nominative; verb–subject–object |
+| Signature | the "felt-going" evidential, for knowledge from sensing a creature die, and the Count, by which the past is dated |
+| Neighbours then | the peoples of the coastal forest whose languages became [[langfam-273n-1475e|Family 168]] and [[langfam-283n-1423e|Family 199]] |
+
+### Hoots
+
+**The body that hoots.** A Mukpik has a broad face, very large eyes and a short beak. It calls from a swelling in the throat with the beak almost closed, so its hoots are low, soft and round. Its ears are set unevenly on the head, and a listener can tell from one hoot exactly where the caller sits. Mukpik hear far quieter sounds than any Khēhol.
+
+**Units.** There are five kinds of unit:
+- **hoots**, written *h* + vowel. The vowel is the pitch, in four steps: *u* (the deepest), *o*, *a*, *i* (the highest, still low to human ears). A doubled vowel is a long hoot: *huu*;
+- **swelling hoots**, starting from nothing: *w* + vowel;
+- a **trill**, *rr*, a quaver at the end of a hoot: *hurr*;
+- a **hum** with the beak shut, *m*, so quiet that only another Mukpik nearby can hear it;
+- a **click** of the beak, *c*.
+
+A word is one to three units, joined by short gaps, written with hyphens: \**hu-hoo* (a Mukpik). A long gap separates words.
+
+**Volume.** Every utterance is made at one of three volumes: the **murmur** of the roost and of mates, the **hoot** that carries across the forest, and the **cry**, used only for alarm. Low hoots carry a kilometre on a still night under the canopy. Mukpik prefer the murmur: a sound that carries is a sound a hunter can follow.
+
+**Day and night.** Mukpik talk at night. By day they roost, hidden, and speak only in clicks and hums, a reduced day form with a few dozen fixed words ("danger", "still", "come close", "sleep").
+
+**Records.** There is no writing. The past is kept in the Count (see below), recited by its keepers.
+
+### Nouns
+
+Nouns take suffixes. A trill on the last hoot makes a plural: \**hurr-ha* (human), \**hurr-harr* (humans). The object of a verb takes the click \**-c*: \**hi-hu-c* "the mouse (as object)". The subject is bare. This is a **nominative–accusative** system, like English "he" and "him". A possessor follows the thing possessed.
+
+### Verbs
+
+The verb comes first in the clause and carries a chain of suffixes: the root, then tense, then source.
+
+**Tense.** \**-wuu* past, \**-wii* future; the present is bare.
+
+**Source.** In the past tense, every statement must say how the speaker knows it. This is an **evidential**, a grammatical mark of the source of knowledge:
+
+| Suffix | Source |
+|---|---|
+| \**-hi* | seen |
+| \**-hu* | heard |
+| \**-m* | **felt going**: I felt it die |
+| \**-ha-ha* | told |
+| \**-ha-hu* | from the Count |
+
+**Felt going.** Mukpik feel a death. Near a creature that is dying they sense, they say, a thinning, a going-out, which no other people feels. The suffix \**-m*, a hum, marks knowledge of this kind, and it is the strongest evidence the language has: a death "felt going" is beyond question, stronger than one seen. Scholars of the academies have linked the sense to what they call the dissolving of the dying; the Mukpik know only that they feel the going, and that they must answer it.
+
+### The Count
+
+The Count, \**hu-ha-hu*, is the record of the Mukpik's dead who were killed: who was killed, where, and by whom, almost always by fire-bringers and roost-burners. It is recited at each new great moon, a line for each killing, in the order they happened, and each roost's Count is thousands of lines long. Keepers learn it whole. The Count is the Mukpik's history, and it is their calendar: the past is dated by its lines. "At the third line after the Burning of the Cliff Roost" is a date. Long ago means "early in the Count". Knowledge from the Count has its own evidential, \**-ha-hu*, and to say a thing with it is to say that it is remembered by all.
+
+### Pronouns
+
+| | Form |
+|---|---|
+| I | \**m*, a hum |
+| you | \**wo* |
+| he, she | \**ha* |
+| we (you and I) | \**m-wo* |
+| we (not you) | \**m-ha* |
+| they | \**harr* |
+
+"I" is the quietest sound in the language. To refer to oneself loudly is a boast; to hoot "I" at the cry volume is madness or a death-cry.
+
+### Word order
+
+The order is **verb–subject–object**: the verb with its suffixes, then the subject, then the object with \**-c*. Time phrases, often lines of the Count, come last. A question ends in a rising trill, \**-hirr*, on its last word.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Hu-wa-wuu-hi ha hi-hu-c.* | eat-PAST-SEEN he mouse-OBJ | He ate the mouse (I saw it). |
+| \**Ho-hu-wuu-m huu-huu.* | die-PAST-FELT grandparent | Grandmother died; I felt her go. |
+| \**Wa-hurr-wuu-ha-hu hurr-harr hu-ho-c.* | burn-PAST-COUNT human-PL roost-OBJ | The humans burned the roost (so the Count says). |
+| \**Wo-hu-wuu-ha-ha harr, ha-hu hu-hu-hu.* | go-PAST-TOLD they, line three | They left at the third line, I'm told. |
+| \**Hu-wo-wii wo-hirr?* | come-FUT you-Q | Will you come? |
+
+### Speech and use
+
+**Sitting the going.** When a Mukpik feels a creature dying, of any kind, it must go to it and sit nearby, silent, until the going ends. It calls its kin with the **going-call**, \**ho-hi*, hooted three times. Mukpik believe that no creature should go out unwitnessed. This is why they are seen near the dying, and why the peoples of the coast, who hear the going-call near a sick person's house, take it as a death foretold.
+
+**Quiet.** Loudness is rude, and dangerous. Talk between mates is murmured, much of it in hums, and a whole roost may consult without a sound a person could hear. The cry is reserved for alarm, and a Mukpik who cries without cause is shunned.
+
+**Turns.** Mukpik do not interrupt. A speaker ends a turn with a single soft click, and a listener who has nothing to add answers with one in return. Silence after a question is a refusal.
+
+**The Count and quarrels.** To recite a line of the Count to someone is to invoke the dead it names. Mukpik settle quarrels by agreeing which line an event belongs to, and the gravest insult is to say of a killing that "it is not in the Count".
+
+**Kin.** Mukpik pair for life, and kinship is of the type anthropologists call *Eskimo*, like English: the close family has its own terms, and all other kin of a generation are grouped together.
+
+**Outsiders.** The Mukpik have no go-betweens and want none. They regard humans and most others as murderers, call them \**hurr-ha*, "the loud ones", and avoid them. What others know of Mukpik speech is the going-call.
+
+### Vocabulary
+
+The vocabulary is that of night hunters of a warm forest: roosts, hollows, ruins, mice and insects, the moons, and fire, which is the enemy.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hu-hoo* | a Mukpik | "Soft caller" |
+| \**hurr-ha* | human; any loud people | |
+| \**wi-wi* | mate | |
+| \**hi-hi* | owlet, child | |
+| \**ho-wo* | father | |
+| \**hu-wu* | mother | |
+| \**ha-ha* | sibling | |
+| \**ha-hi* | cousin | |
+| \**ho-ho* | uncle | |
+| \**hu-hu* | aunt | |
+| \**huu-huu* | grandparent | |
+| \**hii-wi* | eye | |
+| \**wu-wu* | ear | |
+| \**wa-ha* | face | The feathered disc that gathers sound |
+| \**haa-wa* | wing-arm | |
+| \**wi-hi* | feather | |
+| \**hi-c* | claw | |
+| \**ho* | tree | |
+| \**ho-hurr* | forest | |
+| \**hu-ho* | roost, hollow | |
+| \**haa-c* | stone | |
+| \**ha-ho* | ruin | "Old stone"; many roosts are in ruins |
+| \**wu-hu* | water | |
+| \**wurr* | rain | |
+| \**wuu-wuu* | the sea | |
+| \**hoo-wu* | wind | |
+| \**huu* | night | |
+| \**hi-m* | day: "the blind time" | |
+| \**wuu-wa* | the great moon; a month | |
+| \**wi-wa* | the small moon | |
+| \**wi-c* | star | |
+| \**hi-hu* | mouse | |
+| \**hi-wi* | insect | |
+| \**huu-c* | snake | |
+| \**wa* | fire | |
+| \**wa-hu* | smoke | |
+| \**m-m* | ghost | Two hums: "a voice with no hoot" |
+| \**ho-hi* | the going; the going-call | |
+| \**hu-ha-hu* | the Count | |
+| \**ha-hu* | a line of the Count | |
+| \**hu-wa* | eat | |
+| \**wi-hu* | drink | |
+| \**haa* | fly | |
+| \**haa-haa* | glide | |
+| \**wo-hu* | go | |
+| \**hu-wo* | come | |
+| \**hii* | see | |
+| \**huu-wu* | hear | |
+| \**ho-wi* | know | |
+| \**hoo* | call, say | |
+| \**m-hu* | feel | |
+| \**wuu* | sleep | |
+| \**ho-hu* | die | |
+| \**ha-hurr* | kill | |
+| \**wa-hurr* | burn | |
+| \**hi-wa* | hunt | |
+| \**hu-hu-m* | sit the going | |
+| \**ha-wi* | give | |
+| \**wi-ha* | take | |
+| \**hu* | one | Counting is by hoots: \**hu-hu* two, \**hu-hu-hu* three |
+
+**Loans.** The Mukpik cannot copy the sounds of their neighbours and took nothing from them. Outward, the going-call went into the speech of the coast: the word of [[langfam-273n-1475e|Family 168]] for the night-bird, \**hohi*, copies \**ho-hi*, and the same family's omen evidential grew from hearing it. The great families that later surrounded the Mukpik, the Nahkhē of [[langfam-443n-1188e|Family 14]] and the farmers of [[langfam-434n-1542e|Family 3]], arrived thousands of years after the proto-language; the Mukpik name them, like all others, \**hurr-ha*.
+
+### In the daughters
+
+- **Branch 72.1** (about 740,000, around 33°N 148°E, in warm coastal rainforest, partly beside farms) is the largest. Its Count is the longest, and the lines of the last three thousand years are almost all of fires set by farmers clearing forest. It added a sixth evidential, "smelled smoke".
+- **Branch 72.2** (about 360,000, around 32°N 143°E, on the wet, cliffed coast) roosts on sea cliffs above the Nahkhē of [[langfam-443n-1188e|Family 14]]. Over the surf, murmurs cannot be heard, so it uses the hoot volume much more, and it has a set of words for the sea and its birds.
+- **Branch 72.3** (about 92,000, around 29°N 145°E, in the homeland forest and its ruins) is the most conservative. It still keeps the day form of clicks and hums in full, and its Count-keepers are consulted by the other branches over lines in dispute.

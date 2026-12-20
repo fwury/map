@@ -42,3 +42,171 @@ Its languages are not spoken aloud: they are carried by croaks and clicks. They 
 
 It survives as a relic pocket inside the range of [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+The [[hapkap]] cannot make the sounds of Khēhol speech. They talk with croaks and beak clicks, as easily under water as in air. Their family is a survivor of the older mosaic, at least 9,000 years old, and its reconstruction is thinner than any spoken one. It rests on the seven living branches, on what human farmers have copied from Hapkap calls for thousands of years, and on the bargain formulas that villages along the channels still keep. Scholars write each call with letters, as if it were a syllable. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 31°N 100°E |
+| Homeland | the water-lands of a dry, cold-wintered basin: river arms, spring-fed streams, reed marsh and ponds among steppe, scrub and cold desert; fishing and gathering in the water, and bargains with the peoples of the banks |
+| Typology | calls of croak and click; isolating; active–stative; object–verb–subject; a wet form and a dry form |
+| Signature | terms marking: every clause says how it stands to a sealed bargain |
+| Neighbours then | human fishers and foragers of the basin, whose languages are lost; the [[berepkhe]] on the high plateau to the north-east, signers of Family 65 |
+
+### Calls
+
+**The body that calls.** A Hapkap has a beak, not lips, and a throat built for croaking. The croak can be made with the beak shut, so it works under water, and the beak makes sharp clicks. On land, a Hapkap keeps its head level and croaks softly, because a loud, jerking croak can spill the water in the hollow of its head.
+
+**Units.** Each unit is a **call** with up to three parts:
+- an **onset**: none; *h*, a breathy start, made in air; *g*, a gurgle, made with water in the throat; or *b*, a beak-burst, the beak opened with a pop;
+- a **croak body**: *o* (low and round), *u* (gulped, the lowest, the call that carries furthest under water), *a* (open, middle) or *e* (thin and high, a squeak, made only in air). A doubled letter is a long croak: *oo*. A croak may end in a rattle, *r* (short) or *rr* (long), the throat vibrating like a frog's;
+- a **click** at the end: *p*, a soft click of the beak tip; *k*, a hard snap; *q*, a deep pop of the tongue inside the beak; or a double snap, *kk*. Runs of soft clicks are written *pp*, *ppp*.
+
+So \**hoq* (side-channel) is a breathy low croak closed by a deep pop. A word is one call or two, linked by a hyphen.
+
+**Wet and dry.** The two media give two forms of the same language. In the **wet** form, under water, the squeak *e* cannot be made and the onset *h* becomes *g*: \**hee* (I) is said \**goo* under water. But clicks carry for hundreds of metres along a channel, so the wet form is the form for distance. The **dry** form, in air, carries only a stone's throw. Darkness changes nothing.
+
+**The channels as a speaking tube.** Messages are clicked from stretch to stretch along a channel, each keeper passing them on. Directions follow the water: \**uk* toward the source, \**op* toward the tail, \**hak* out to the bank (the same word as "dry"), \**guq* down into the bed.
+
+**Recording.** Hapkap do not write. When a bargain is sealed, a stone, \**bork-boq*, is set in the channel bed, and its place, size and the shells set round it recall the terms. The stones are recited, one by one, when a stretch passes to an heir.
+
+### Nouns
+
+Nouns do not change form. Number is left to context or shown by **saying the call twice**, which also makes a row: \**gook* (block, dam), \**gook-gook* (a row of blocks, a weir). A possessor follows what it owns: \**huq hee* "my head-hollow".
+
+### Verbs
+
+Verbs do not change either. Small particles before the verb carry tense, aspect and negation: \**uu* (done, past), \**ee* (not yet, future), \**gook* (not; literally "dam, block"). Direction words follow the verb: \**hup uk* (go source-ward) "go upstream".
+
+**Active and inactive doers.** The doer of a willed act is followed by the snap particle \**ek*, "by will". A doer who did not choose, one who falls, sleeps, drowns or spills, stands bare. So \**Ooq gu ek* (swim he by-will) is "he swims", but \**Barr gu* (spill he) is "he spilled over" or "his head-water spilled". Such **active–stative** grammar sorts doers by control, not by whether the verb has an object.
+
+### Terms marking
+
+The family's signature is a set of particles at the end of every clause that place it against a **bargain**. Hapkap keep bargains to the letter, and the grammar makes the bargain the frame of every statement about the water.
+
+| Particle | Meaning | From |
+|---|---|---|
+| \**ap* | **kept**: the act is what a sealed bargain requires or allows | \**ap* "hold to" |
+| \**ak* | **owed**: the act is due under a bargain and not yet done | \**ak* "owe" |
+| \**akk* | **broken**: the act goes against the terms, whether meant or not | \**akk* "break" |
+| \**beep* | **offered**: the act is proposed, and waits for the offering to be taken | \**beep* "hold out" |
+| \**ook-ap* | **standing**: kept under a bargain sealed by someone now dead, an elder or an elder's partner | "elder" + "kept" |
+| none | **unbound**: the act lies outside every bargain, as wild things do | |
+
+Leaving the particle off is a claim, not a gap: to describe a farmer opening a sluice with no particle is to say the farmer has no bargain at all. The broken particle does not care about will: a doer without \**ek* who breaks the terms has still broken them, which is why farmers say a bargain can be broken "even unknowingly". A bargain outlives its maker, and its heirs speak of it with \**ook-ap* for as long as its stone lies in the bed.
+
+### Pronouns
+
+\**hee* (I; wet form \**goo*), \**hoo* (you; wet \**goo-p*) and \**gu* (he, she, it). Plurals double the call: \**hee-hee* (we), \**gu-gu* (they). The partner pronoun \**bop* is used for the other party of a sealed bargain, Hapkap or not, in place of "you" or "he". To call a human \**bop* is to say that the bargain holds; to call them \**hak-eep* (human, "bank-squeaker") again is to say that it has ended.
+
+### Numbers
+
+Hapkap count with runs of soft clicks after the croak *u*: \**up* (one), \**upp* (two), \**uppp* (three), \**upppp* (four). Five is \**hap*, "a hand", the webbed hand spread. Above twenty, counting gives way to \**guuk*, "a flood's worth".
+
+### Word order
+
+The basic order is **object–verb–subject**: the thing at stake comes first, then the act, then the one who does it, then the terms particle. The order is that of the bargain: "gourd — give — I". Particles of tense come before the verb, directions after it, and \**ek* after the doer. A question ends in a rattled squeak, \**herr*, said in air only; under water, a question is a click run left unfinished.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Oorp bap hee ek ap.* | gourd give I by.will KEPT | I give the gourd, as the bargain requires. |
+| \**Hoq uu gaarp bop ek ook-ap.* | channel PAST clear partner by.will STANDING | My partner cleared the channel, under the bargain our elders sealed. |
+| \**Guu uu barr hak-eep akk.* | water PAST spill human BROKEN | The human let the water run off (not meaning to), against the terms. |
+| \**Heerp beep hak-eep ek beep. Gurk hee ek herr?* | seed hold.out human by.will OFFERED. take.under I by.will Q | The human is holding out grain. Shall I take it under? |
+| \**Hup uk gu-gu ek.* | go source-ward they by.will | They swam off upstream. |
+| \**Hoo uu gook guurrk hee.* | you PAST not pull.under I | I did not drown you (it was not my doing). |
+
+### Speech and use
+
+**Sealing.** A bargain is made at the water's edge. The one who asks holds the offering out over the water, and the Hapkap answers with \**beep*, "offered". It becomes binding only when the Hapkap takes the offering under, \**gurk*, and then recites the terms back in full, ending \**ap*. An offering taken without the recital is a gift, not a bargain.
+
+**To the letter.** In talk about a bargain, a Hapkap says exactly what is meant: no "about", no "a few", no irony. The habit spills into ordinary talk, and other peoples find Hapkap blunt to the point of menace. A Hapkap tricked by loose words keeps to the words, not to what was meant.
+
+**Entering water.** Every stretch of water has a keeper. To enter it, one clicks one's own name-call into the water and waits for the keeper's answer. To swim in unannounced is an intrusion, and intruders were pulled under. Names are calls, inherited with the stretch.
+
+**The level head.** Out of water, Hapkap do not bow, which would spill the head-water. Respect is shown by raising the beak and keeping still. To bow to a Hapkap is an insult, since human stories tell of tricking them into bowing back.
+
+**Kin.** Kinship is of the *Hawaiian* type, sorting relatives by generation only. Hapkap hatch in clutches, and \**gup* covers clutch-mates, siblings and cousins alike (see *Vocabulary*).
+
+### Vocabulary
+
+The vocabulary is that of water-dwellers in a dry land, with few words for the country beyond the bank.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hap-kap* | a Hapkap; "one of the water" | The source of the name other peoples use |
+| \**hak-eep* | human | "Bank-squeaker": human voices sound thin to Hapkap |
+| \**ook* | elder: parent or anyone of the parents' generation | |
+| \**gup* | clutch-mate: sibling or cousin | |
+| \**eerp* | child, anyone of the next generation | |
+| \**huq* | the hollow of the head | |
+| \**huq-guu* | head-water | "Hollow-water" |
+| \**haq* | beak | |
+| \**goorr* | shell | |
+| \**hap* | hand; five | |
+| \**bep* | foot | |
+| \**eek* | eye; see | |
+| \**guu* | water | |
+| \**hoq* | side-channel; later a dug channel | |
+| \**gook* | block, dam; not | |
+| \**gook-gook* | weir, sluice | "Row of blocks" |
+| \**bur* | running water, stream | |
+| \**urrp* | pond | |
+| \**gurr* | marsh | |
+| \**oop* | silt, mud | |
+| \**herrk* | reed | |
+| \**guuk* | flood, high water; a year; "very many" | Years are counted from flood to flood |
+| \**bok* | ice | "Hard water"; ponds freeze in winter |
+| \**hak* | bank, dry land; dry; toward the bank | |
+| \**uk* | toward the source | |
+| \**op* | toward the tail | |
+| \**guq* | down into the bed | |
+| \**bork* | stone | |
+| \**bork-boq* | bargain-stone | See *Recording* |
+| \**boq* | offering; a bargain | |
+| \**guk* | fish | |
+| \**urrk* | frog | |
+| \**oorp* | gourd, melon | Wild gourds grew on the banks |
+| \**heerp* | seed, grain | Food of the bank peoples |
+| \**haa* | sun; day | |
+| \**oo* | the great moon; a month | |
+| \**ee* | the small moon | Also "not yet" |
+| \**bepp* | rain | |
+| \**urr* | a ghost: one whose head-water spilled | |
+| \**ook-uk* | the old one of the source | The spirit of a stream's head, owner of all its water |
+| \**hup* | go | |
+| \**hep* | come | |
+| \**ooq* | swim | |
+| \**urp* | hear | |
+| \**hoorr* | know | |
+| \**ark* | call, say | |
+| \**gok* | eat | |
+| \**guup* | fill the head; drink | |
+| \**oor* | sleep | |
+| \**hakk* | die | "Dry up" |
+| \**barr* | spill, run off | |
+| \**bap* | give | |
+| \**gap* | take | |
+| \**gurk* | take under: accept an offering | |
+| \**guurrk* | pull under, drown | |
+| \**gaarp* | dig, clear a channel | |
+| \**ap* | hold to, keep | |
+| \**ak* | owe | |
+| \**akk* | break | |
+| \**beep* | hold out, offer | |
+| \**up* | one | See *Numbers* |
+
+**Loans.** The Hapkap took no words from their neighbours; they name human things by the offering or by the act ("bank-seed", "bank-squeaker"). The loans run the other way. The farmers of [[langfam-264n-0991e|Family 10]] reached the basin long after the proto-language, and their irrigation words are human imitations of Hapkap calls, the only words in that family that end in a stop: Family 10 \**qhoq* (irrigation channel) from \**hoq*, \**gwokgwok* (sluice, weir) from \**gook-gook*, with the gurgle heard as *gw*, and \**bo'q* (an offering, and the bargain it seals) from \**boq*, with the beak-burst heard as *b* and the pop as a glottal catch and *q*.
+
+### In the daughters
+
+- **Branch 49.1** (about 920,000 speakers, around 31°N 98°E, at about 850 m among steppe, broadleaf forest and cold desert, where channels water both irrigated and rain-fed fields) holds the upland streams near the homeland. Its ponds freeze in winter, and it has a full set of under-ice calls.
+- **Branch 49.2** (about 800,000, around 30°N 92°E, the cold-desert lowlands of the great river at under 100 m, almost all irrigated) lives in the densest channels and beside the most humans. Its terms particles grew to eleven, including "kept by both" and "broken and mended".
+- **Branch 49.3** (about 650,000, around 30°N 87°E, in marsh, scrub and steppe at about 30 m) is the marsh branch. Its dry form is fading: the squeak *e* has merged with *a*.
+- **Branch 49.4** (about 450,000, around 30°N 95°E, cold desert and thornscrub, all irrigated) lives along long, narrow canals far from any river. Its message relays run for days along one canal.
+- **Branches 49.5 and 49.6** (about 150,000 around 35°N 92°E, and 36,000 around 31°N 82°E, both in scrub country with irrigation) are western outliers. 49.5 speaks of the herders' animals only in the unbound form: animals cannot keep bargains.
+- **Branch 49.7** (about 400 speakers, around 35°N 95°E) is a single small group. Its terms particles have shrunk to two, kept and broken.

@@ -38,3 +38,188 @@ Its languages are not spoken aloud: they are carried by polyphonic song. They ca
 
 [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] (61 % of its borders), [[langfam-223s-1293e|Family 84 (Dalkhē 2)]] (39 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The [[watsipik]] cannot speak the languages of Khēhol. They sing, and each singer sings two notes at once. Their family is a survivor of the older mosaic, at least 9,000 years old. Its reconstruction rests on the five living branches, on the songs that every colony learns by heart, and on what the Dalkhē, their neighbours since before the proto-language, copied into their own speech. Scholars write the song with letters, one syllable for each note of the upper voice and a letter after a slash for the note beneath it. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 24°S 129°E |
+| Homeland | cold, very wet cliff forest of conifers and larch, alpine meadows and the sky-meadow isles, at 2,000–3,000 m; foraging for seeds, berries and insects, in woven nest-towns on the cliffs |
+| Typology | two-voiced song; melodic words with ornaments; nominative; free order; the listener closes each clause |
+| Signature | harmonic case (the note of the under-voice marks each word's role) and the listener's cadence, the source of the Dalkhē duet |
+| Neighbours then | the [[dalkhe]] of the high isles and valleys, speakers of [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] and [[langfam-223s-1293e|Family 84 (Dalkhē 2)]] |
+
+### Song
+
+**The body that sings.** A Watsipik's voice-box lies deep in the chest where the windpipe divides, and each side of it sings on its own. A Watsipik can sing two notes at once, and move them separately. The upper voice is quick and agile; the lower, the **under-voice**, is slower and steadier. Watsipik ears separate the two easily; human ears hear one bright, buzzing sound.
+
+**The upper voice.** Words are carried by the upper voice as short figures of one to three notes. Scholars write each note as a syllable:
+- the **vowel** gives the pitch, in five steps relative to the singer's own home note: *i* (highest), *e*, *a* (the home note), *o*, *u* (lowest);
+- the **consonant** gives the attack: *p* a clean pulse, *t* a sharp start, *ts* a buzz, *s* a breathy start, *w* a swell from nothing, *l* a slur from the note before, *r* a trill;
+- a final *-k* means the note is cut off short.
+
+So \**tsulu* (berry) is a buzzing high-middle note slurred down to the lowest; \**watsi* (sing) is a swell on the home note, then a high buzz.
+
+**The under-voice** holds one note under each word. That note is the grammar: see *Nouns*.
+
+**Each singer's key.** Every Watsipik has a home note of their own, higher or lower, and sings everything relative to it. A singer's key is part of who they are, like a face. To sing in someone else's key is to quote them.
+
+**Distance, fog and dark.** Song carries across gorges and between isles for a kilometre or more, through fog that hides the singer. At a distance, though, the two voices blur into one, and the under-voice is lost. Long-range song, \**sotu*, therefore uses a small set of fixed one-voiced phrases ("come", "hawk", "rain coming", "I am here") and the cadences. Watsipik roost at night, and night is silent: song after dark is for mourning and for danger only.
+
+**Records.** The proto-language had no writing. Colonies keep long songs, learned whole, which hold their histories, their paths between the isles and the names of their dead.
+
+### Nouns
+
+Nouns do not change in form. Each word's role is sung by the **under-voice** beneath it, as a note relative to the singer's home note:
+
+| Under-voice | Written | Role |
+|---|---|---|
+| on the home note | */a* | **subject**, of any verb |
+| one step below | */o* | **object** |
+| far below | */u* | **place**: at, to |
+| one step above, a close clash | */e* | **for, to** (the one who receives) |
+| high above | */i* | **from, away**; cause |
+| silent | */–* | the **verb** |
+
+This is **harmonic case**. The roles are those of a nominative system, with one form for every subject, but the case is not an ending: it is sung at the same moment as the word. The verb is the only word sung in a single voice, so a clause is heard as a chord, a thin line and another chord.
+
+**Number.** Repeating the last note makes a plural: \**tsulu-lu* (berries). **Focus** is shown by dropping the under-voice an octave, written with a doubled slash: \**rawa//a* "the *hawk* (did it)".
+
+### Verbs
+
+Verbs are sung in the upper voice alone, and their aspect is in their ornament. A plain note is the bare event (\**pi*, eat); a long, wavering note is ongoing (\**pii*, be eating); a cut note is done and finished (\**pik*, eat up). Tense is not sung by the speaker at all. It belongs to the listener.
+
+### The listener's cadence
+
+A Watsipik statement is a duet. The singer stops before the end and holds the last note, written *~*: the clause is **open**. The listener then closes it with a two-voiced **cadence**, and the cadence gives the tense:
+
+| Cadence | Written | Meaning |
+|---|---|---|
+| falls to the home note | \**lu* | it was so |
+| holds the home note | \**la* | it is so |
+| rises | \**li* | it will be so |
+| two voices clash, unresolved | \**la/e* | so you say (the listener does not know) |
+
+The listener's cadence vouches for the statement, or corrects it. A singer who sings "the flock flew to the isle" and is answered with a rising \**li* has been told that it has not flown yet. A singer may also close their own clause, \**…, la*, but this is **singing alone**, and is right only for news the listener cannot know. These are the patterns the Dalkhē borrowed: their four duet answers, low, mid, high and rising, copy the Watsipik's four cadences.
+
+### Pronouns
+
+| | Form |
+|---|---|
+| I | \**wi* |
+| you | \**we* |
+| he, she | \**wo* |
+| you and I, the singing pair | \**wiwe* |
+| they | \**wo-wo* |
+
+\**wiwe*, the pair, is not a plural: it is the two partners of a duet, and it is the person of most love songs, work songs and vows. There is no "we" for larger groups; a colony speaks of itself as \**weso-weso*, "the nests".
+
+### Word order
+
+Because the under-voice carries every role, order is **free**: \**wo/a tsulu/o pik/–* and \**tsulu/o pik/– wo/a* both mean "he ate up the berries". The commonest order puts the newest word first. Only the cadence has a fixed place: last, and in another throat.
+
+### Examples
+
+| Song (singer ‖ listener) | Gloss | Translation |
+|---|---|---|
+| \**Wo/a tsulu/o pik/– ~ ‖ lu* | he/SUBJ berry/OBJ eat.DONE/V OPEN ‖ WAS | He ate up the berries. |
+| \**Wi/a pi/– tsulu-lu/o ~ ‖ li* | I/SUBJ eat/V berry-PL/OBJ OPEN ‖ WILL.BE | I'll eat berries. (The listener confirms it is still to come.) |
+| \**Lasu/u ralo/– wo-wo/a ~ ‖ la/e* | isle/PLACE fly/V they/SUBJ OPEN ‖ SO.YOU.SAY | They are flying to the isle, so you say. |
+| \**Wi/a tewa/– tsitse-tse/o we/e, la.* | I/SUBJ give/V seed-PL/OBJ you/FOR, IS | I'm giving you seeds. (Closed by the singer: the singer's own news.) |
+| \**Rawa//a tsiti/o tsepik/– suwa/i ~ ‖ lu* | hawk/SUBJ.FOCUS chick/OBJ take.DONE/V wind/FROM OPEN ‖ WAS | It was the *hawk* that took the chick, away on the wind. |
+
+### Speech and use
+
+**Leaving room.** A good singer leaves most clauses open, and a good listener closes them. To close every clause oneself is to sing alone: cold, boastful or grieving. Elders leave clauses open for the young as a test. To refuse to close a clause, to let it hang, is the strongest rudeness in the language, and the usual way to end a quarrel is for one partner to close the other's last open line with \**la*.
+
+**The dawn song.** Each colony sings at dawn before it scatters to forage. News is sung then, and anyone may close another's clause, so that false news is corrected in public before the day begins.
+
+**Pairs.** Watsipik pair for life. A pairing is sealed when each partner sings a line about their life together, left open, and the other closes it with \**li*, "it will be so". Partners afterwards sing in each other's key when apart, as a token.
+
+**Kin.** Kinship is of the type anthropologists call *Crow*: relatives are reckoned through the mother's line, and the father's sister and her daughter share one term, \**sewe*, across generations. A mother and her sisters are \**tule*, a father and his brothers \**polo*.
+
+**Others.** Other peoples hear one voice where there are two, and cannot sing the under-voice. With the Dalkhē the Watsipik meet in the duet: a Watsipik phrase left open is closed by a Dalkhē with a whistled or sung tense note, and the reverse. The Watsipik call all one-voiced peoples \**puru*, "single-throats". Song sung by a whole colony in unison is believed to reach the gods, \**tsetso*, and to bring the weather.
+
+### Vocabulary
+
+The vocabulary is that of cliff-dwellers in a cold, wet, high land: cliffs, fog, conifers, berries, isles and wind. There are no words for the sea.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**watsi-pik* | a Watsipik | "Closed song", a finished duet |
+| \**wiwe* | you and I, the pair | The Dalkhē's \**wíìwí* (see *Loans*) |
+| \**sulo* | person, anyone who sings or speaks | |
+| \**towa* | a Dalkhē | "Slow-voice" |
+| \**puru* | any one-voiced people | "Single-throat" |
+| \**tule* | mother, mother's sister | |
+| \**polo* | father, father's brother | |
+| \**sewe* | father's sister and her daughter | Crow kinship |
+| \**riri* | sibling | |
+| \**weli* | mate | |
+| \**tsiti* | chick, child | |
+| \**pesa* | wing-arm | |
+| \**tsupi* | beak | |
+| \**liru* | feather | |
+| \**tise* | eye; see | |
+| \**wolu* | the voice-box; "the two throats" | |
+| \**raso* | foot, claw | |
+| \**weso* | nest | \**weso-weso*, a nest-town, a colony |
+| \**reto* | cliff | |
+| \**rolu* | gorge | |
+| \**lasu* | sky-meadow isle | |
+| \**lowe* | meadow | |
+| \**tewo* | conifer | |
+| \**tsulu* | berry | |
+| \**tsitse* | seed | |
+| \**tsitsi* | insect | |
+| \**rawa* | hawk | |
+| \**woro* | the Dalkhē's herd beast | |
+| \**tapo* | stone | |
+| \**lawa* | water | |
+| \**lewa* | stream | |
+| \**sasu* | rain | |
+| \**tsiru* | snow | |
+| \**teli* | ice | |
+| \**wuwu* | fog, cloud | |
+| \**suwa* | wind | |
+| \**lili* | sky | |
+| \**ili* | sun | |
+| \**lisa* | day | |
+| \**puwu* | night | |
+| \**lirewa* | dawn; the dawn song | |
+| \**ulo* | the great moon; a month | |
+| \**ilu* | the small moon | |
+| \**tsetso* | the gods, the singers above | |
+| \**pupu* | a ghost: "a silent singer" | |
+| \**sepa* | luck | |
+| \**watsi* | sing, in two voices | |
+| \**tili-ti* | a duet, a song in two parts | |
+| \**rose* | close a clause; answer | |
+| \**sotu* | far song | |
+| \**sule* | say, tell | |
+| \**wolo* | hear | |
+| \**pola* | know | |
+| \**pi* | eat | |
+| \**sipi* | drink | |
+| \**ralo* | fly | |
+| \**tesa* | go | |
+| \**wila* | come | |
+| \**tewa* | give | |
+| \**tsepi* | take | |
+| \**wesi* | weave a nest | |
+| \**wuso* | sleep | |
+| \**puso* | die | |
+
+**Colours.** Seven basic terms: \**li* (white, bright), \**pu* (black, dark), \**tara* (red), \**wesa* (yellow), \**lolo* (green), \**suwi* (blue) and \**tsee*, the **bloom**: a colour of feathers, berries and some flowers that no other people can see. The Watsipik see further into the violet than Khēhol eyes do, and \**tsee* names what they see there. Many plumage patterns are \**tsee* patterns, invisible to others, and the Dalkhē long believed that Watsipik could see spirits.
+
+**Loans.** Nothing came into the proto-language from the Dalkhē, whose sounds the Watsipik had no need to copy. The loans went the other way. [[langfam-262s-1261e|Family 47]] took whistled approximations of Watsipik song: \**tiílìtí* (a duet; any song in two parts) from \**tili-ti*, its pitches following the upper voice, and \**wíìwí* (a Watsipik, "singer") from \**wiwe*, the pair pronoun, the word the Dalkhē heard Watsipik partners sing to each other most. The duet grammar itself went with them: the four duet answers of Family 47 are the four cadences above.
+
+### In the daughters
+
+- **Branch 61.1** (about 850,000 speakers, around 24°S 131°E, in cold cliff forest at about 2,700 m, mostly foraging) is the heartland of the cliff colonies and the most conservative. It keeps all five notes of the under-voice and the clashing cadence.
+- **Branch 61.2** (about 330,000, around 21°S 133°E, in the wettest taiga, partly farming) lives in fog for much of the year. Its long-range song grew into a full one-voiced register, and its under-voice has lost the "from" note, which now merges with the place note.
+- **Branch 61.3** (about 210,000, around 25°S 134°E, on alpine meadows above 3,000 m, beside Dalkhē herders) lives among the isles with the Dalkhē. It is the branch of the interpreters: its singers learned to whistle, and it has many duet formulas shared with [[langfam-262s-1261e|Family 47]] (Branches 47.5 and 47.6).
+- **Branch 61.4** (about 200,000, around 21°S 131°E, in lower forest of conifers and broadleaf trees, mostly farming) moved down the slopes. In its warmer, denser forest the two voices are sung closer together, and focus by octave has become the usual way to mark the subject.
+- **Branch 61.5** (about 11,000, around 22°S 130°E, on high meadow above 3,000 m, herding beside the Dalkhē) is the smallest. It sings to the herds, and its calls for the animals have become a third, one-voiced register.

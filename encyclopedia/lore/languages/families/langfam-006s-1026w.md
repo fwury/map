@@ -39,3 +39,149 @@ Its languages are not spoken aloud: they are carried by ultrasonic calls. They c
 
 It survives as a relic pocket inside the range of [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]].
 <!-- /languages -->
+
+## The proto-language
+
+The [[gawipakh]] find their way in the dark by calls too high for other peoples to hear, and their language is spoken mostly in the same high calls. To others they seem silent, apart from clicks. Their family is a survivor of the older mosaic, at least 9,000 years old. Its reconstruction rests on the four living branches, studied through [[haneinkhe]] go-betweens, and on the echo-words that the Hanëinkhē of [[langfam-012s-1032w|Family 28]] took from them in the caves they shared. Scholars write each call as a syllable. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 1°S 103°W |
+| Homeland | hot, very wet lowland rainforest over limestone, with sinkholes, caves and flooded grassland; roosting in caves, eating fruit, nectar and insects, and tending cave fungus |
+| Typology | calls above human hearing, with audible clicks; isolating; nominative; verb–object–subject |
+| Signature | echo-images: a thing is named by singing the echo it would return; an "echo-known" evidential |
+| Neighbours then | the [[haneinkhe]] who shared their caves, speakers of [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]] |
+
+### Calls
+
+**Three kinds of sound.** A Gawipakh makes three kinds of sound, and the language uses all three:
+- **sweeps**, calls above human hearing that slide in pitch. Scholars write them as syllables: the consonant is the shape, *f* falling, *v* rising, *s* flat, *z* a fast buzz of pulses; the vowel is the band, *i* (highest), *e* or *a* (lowest, still beyond human ears). Most words are two sweeps: \**fe-va* (person);
+- **clicks** of the tongue, which others can hear: *ǀ* (a sharp tut at the teeth) and *ǃ* (a hollow pop);
+- **low calls**, audible and short: *m* or *n* with a vowel, *mo*, *mi*, *nu*.
+
+**Echo copies.** A degree sign marks an echo copy: the same sound sung again, fainter, as it would come back from a surface: *ǃa°*. A hyphen between sound and copy is a short delay, a double hyphen a long one.
+
+**Distance and dark.** Darkness is the Gawipakh's home: the language was made for it. Distance is its limit. High calls fade fast in hot, wet air, and the sweeps carry only a few tens of metres. Talk is therefore close: across a roost, not across a valley. For distance the Gawipakh use the audible clicks and low calls, a small set of signals ("come", "danger", "fire", "out"), and these are all that other peoples hear. Heavy rain drowns the sweeps, and on stormy nights colonies stay in.
+
+**Records.** None. Routes through the caves are remembered as chains of echo-images, sung in order, a passage at a time.
+
+### Echo-images
+
+The family's signature is a class of **echo-images**. A Gawipakh knows the world by the echoes that come back from it, and can name a thing or a place by singing the echo it would return. An echo-image is a click followed by its echo copy, and the copy is shaped as the real echo would be:
+- the **delay** shows depth or distance: a long gap, *--*, is a long hall or a far wall;
+- the **band** shows breadth: an open vowel *a* is a broad echo, a close *i* a narrow one;
+- **breaks** show clutter: an echo that comes back in pieces, *ǀi-ǀi°ǀi°*, is a place hung with roots or dripstone;
+- **dullness** shows softness: a copy in a lower band than the call is a soft surface, fur, moss or leaves.
+
+| Echo-image | Meaning |
+|---|---|
+| \**ǃa--ǃa°* | a high, wide hall: the echo comes back late and broad |
+| \**ǀo--ǀo°* | a long, narrow passage: late and thin |
+| \**ǀi-ǀi°ǀi°* | a place hung with roots or dripstone: broken |
+| \**ǃu-ǃu°* | an underground stream: a pop over moving water |
+| \**ǀe-ǀe°* | still water, a pool: flat, hard and bright |
+| \**ǀi-ǀa°* | something soft hanging close, fur or leaves: dull |
+
+Echo-images act as verbs: \**ǃa--ǃa° se-va* (broad-echoes cave) "the cave is a great hall". There is no fixed number of them. Any Gawipakh can make a new one for a new place, and a listener who has never been there knows its shape. The Gawipakh themselves are named in the class: \**ǀi-ǀi°*, "small and close".
+
+### Nouns
+
+Nouns do not change. A plural is made by saying the word twice: \**za-fi za-fi* (humans). A possessor follows what it owns. Since the Gawipakh see little colour, they have no colour words beyond \**fe-fe* (dark) and \**sa-za* (glare); they describe surfaces by echo instead: hard, soft, wet, furred, hollow.
+
+### Verbs
+
+Verbs do not change either. Particles before the verb carry the rest:
+- **source**, first in the clause: \**si* "I sounded it myself", the **echo-known** evidential, the strongest; \**se* "I heard it"; \**sa* "I was told";
+- **tense**: \**ze* past, \**vi* future;
+- **negation**: \**zi*.
+
+"Echo-known" is the only source that tells shape, distance and texture together, and it outranks sight: Gawipakh distrust what others claim to have seen in the dark.
+
+**Directions** follow the roost. Gawipakh hang from the roof, so "up" is \**vi-fe*, roofward, toward where one hangs, and "down" is \**fa-va*, floorward; outward is \**mo*, toward the cave mouth and the light, and inward \**nu*, toward the deep. The two outer words are audible calls, because they are the words most often called across distance.
+
+### Pronouns
+
+\**fi* (I), \**fe* (you), \**fa* (he, she), \**fi-fi* (we, the colony) and \**ve*, "the one hanging beside me", used for one's neighbour in the roost, who in most colonies is kin.
+
+### Word order
+
+The order is **verb–object–subject**, with the source and tense particles before the verb and directions after it: \**Si ze ve-fa se-fe fa* "she ate the fruit (I sounded it)". The subject comes last because, scholars suggest, the speaker sounds the scene and the act first and the actor, already known, last.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Si ze ve-fa se-fe fa.* | ECHO PAST eat fruit she | She ate the fruit (I sounded it). |
+| \**ǃa--ǃa° se-va.* | broad-hall cave | The cave is a great hall. |
+| \**Sa ze fa-ze mo za-fi za-fi.* | TOLD PAST go outward human human | The humans went out of the cave, they say. |
+| \**Si zi ve-va ǃo-mi ve.* | ECHO NOT take fungus neighbour | My roost-neighbour did not take the fungus (I sounded it). |
+
+### Speech and use
+
+**Sounding someone.** To aim one's sweeps at another Gawipakh at close range is to "sound" them, and to learn their shape, their health and whether they are carrying young. Among kin this is care; between strangers it is rude, and colonies greet each other by turning slightly away.
+
+**Turn-taking.** In a crowded roost, many talk at once, each pitching their calls in a band a little apart. A soft click ends a turn; the Hanëinkhē took the habit from them.
+
+**Fire.** Humans are \**za-fi*, "fire-bearers", from \**za*, fire, a buzz like the crackle of flame. No word is more hated. Peace with forest peoples is kept without words: orchards are left unburned, fruit is left at the cave mouth, and no fire is carried beneath a roost.
+
+**Go-betweens.** Communication with outsiders goes through the [[haneinkhe]]. They hear the clicks and low calls and, with their acute ears, the lowest edge of the sweeps, and they say that they feel the rest; they carry messages between the Gawipakh and others.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ǀi-ǀi°* | a Gawipakh | Echo-image |
+| \**fe-va* | person | |
+| \**za-fi* | human | "Fire-bearer" |
+| \**se-si* | a Hanëinkhē | |
+| \**va-si* | mother | |
+| \**va-se* | father | |
+| \**fi-sa* | sibling | |
+| \**si-vi* | pup, child | |
+| \**ve-ze* | mate | |
+| \**sa-fe* | ear | |
+| \**fa-vi* | wing-hand | |
+| \**ze-fa* | mouth | |
+| \**fi-fa* | fur | |
+| \**se-va* | cave | |
+| \**va-fa* | roof; roost | |
+| \**fa-sa* | floor | |
+| \**ǃo-mi* | cave fungus | Click and low call |
+| \**se-fe* | fruit | |
+| \**ve-sa* | flower, nectar | |
+| \**fi-ze* | insect | |
+| \**sa-sa* | tree | |
+| \**va-za* | orchard | |
+| \**ze-ze* | blood | |
+| \**fe-se* | water | |
+| \**za-za* | rain | "The roar" |
+| \**za* | fire | |
+| \**za-se* | smoke | |
+| \**fe-fe* | night, dark | |
+| \**sa-za* | day, glare | |
+| \**ve-vi* | the great moon | |
+| \**vi-ve* | the small moon | |
+| \**fi-va* | fly | |
+| \**se-ze* | hang, roost | |
+| \**ve-fa* | eat | |
+| \**si-se* | drink | |
+| \**fa-ze* | go | |
+| \**va-ze* | come | |
+| \**si-fa* | sound: probe by echo | |
+| \**se-fi* | hear | |
+| \**sa-vi* | know | |
+| \**fa-fe* | call, say | |
+| \**va-ve* | give | |
+| \**ve-va* | take | |
+| \**ve-se* | tend (fungus, orchards) | |
+| \**se-se* | sleep | |
+| \**za-vi* | die | |
+
+**Loans.** Nothing came into the proto-language from the Hanëinkhē, whose voices are too low to matter in a Gawipakh roost. The loans went the other way, and they show what the Hanëinkhē could hear: only the clicks and the echo copies, the copies heard as whispers. [[langfam-012s-1032w|Family 28]] has \**ǃaǃḁ* (a high, wide hall) from \**ǃa--ǃa°*, \**ǀoǀo̥* (a long, narrow passage) from \**ǀo--ǀo°*, \**ǀiǀi̥ǀi̥* (a place hung with roots) from \**ǀi-ǀi°ǀi°*, \**ǃuǃu̥* (underground stream, inside \**ǃumo*) from \**ǃu-ǃu°*, \**ǀiǀi̥* (a Gawipakh) from \**ǀi-ǀi°*, and \**ǃomi* (cave fungus) from \**ǃo-mi*. The whole Hanëinkhē class of echo-words is modelled on the echo-images.
+
+### In the daughters
+
+- **Branch 79.1** (about 680,000, around 2°S 103°W, in rainforest with wet-rice fields and flooded grassland) holds most of the old caves. Its orchard colonies live beside farmers, and it has a large vocabulary of fruit trees and pollination, with a peace formula of low calls that farmers learned to answer.
+- **Branch 79.2** (about 120,000, around 1°S 99°W, on the forested coast) roosts in sea caves. Surf drowns the sweeps, so its audible clicks grew into a fuller system, with clicks in ordinary words.
+- **Branch 79.3** (about 100,000, around 4°S 102°W, in rainforest, mangrove and thornscrub) is split. 79.3.1 roosts in the mangroves; 79.3.2, in dry scrub among herders, is where the blood-drinking colonies live, and it has a set of words for livestock found nowhere else in the family.
+- **Branch 79.4** (about 570, around 2°S 99°W, in coastal thornscrub) is a single colony, so close to the Hanëinkhē go-betweens that half its talk with them is in clicks.
