@@ -11,6 +11,7 @@ Files (per-region lists removed; the full data is in `build/stages/s14/`):
 - `realms.json`: 10 realms below or above the surface, with the states they lie under or over.
 - `cultures.json`: the 25 human culture types of the culture palette (`docs/lore/cultures.md`), with their politics, people, how much of each lies in states, zones and stateless land, and the structures found there. Each state also names its main culture type. The palette is only a diversity check (one plausible state for each kind of society); it is not a design rule.
 - `subgroups.json`: the non-human peoples by subgroup (from their articles in `encyclopedia/peoples/species/`), with each subgroup's political form, population, states and how much of it lives in its own states, other states and zones. A state of a non-human subgroup names it in its `subgroup` field.
+- **State languages are decided in `planning/conlang/state-languages.md` (and `.json`, with a sub-branch per state).** It supersedes the `state_language` and `majority_language` fields of `polities.json`, which were picked before Stage 15's levelling.
 - `state-languages-data.json`: for choosing official languages: each state's and zone's language mix (family, branch, sub-branch) for the whole state, its core and its central cities; its peoples and non-human subgroups; its overlord and settlers; the court languages of the empires it claims; its state religion's homeland; and its ports and trade towns. Made by `python -m worldgen.polity_language_data`; notes inside.
 - `stats.json`: counts.
 
