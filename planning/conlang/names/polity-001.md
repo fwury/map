@@ -23,6 +23,25 @@ and the Retachiw sections of the F14 and F30 sketches.*
 - **Hyphens.** In 3.1.1 a written *h* after a vowel marks a long vowel. So a compound whose second part starts with *h* after a vowel, or with *l* + *h*, keeps its hyphen (*Qonsa-hona*, *Paril-hona*).
 - **Stress.** Retachiw stresses the first syllable; Family 3 stresses the root.
 
+## Decisions (author, 2026-12-20)
+
+The author asked the main session to choose. Chosen:
+
+| Item | Name | Title (aliases) |
+|---|---|---|
+| State | *Nuhmise*, "two colours" (demonym *Nuhmiseli*) | Nuhmise (aliases: Nuxumitse, Nūmise) |
+| The crown's formal claim | *Sohbey*, the name of Fallen empire 1, used by the crown in edicts as *Tsoxapöhü* | kept for Fallen empire 1 and the crown's style |
+| Crown's title | *Tymel* | Tymel (aliases: Tümel) |
+| Green Capital | crown *Tolka Ilek* "the white, clean town"; Canon *Tökürxoŋa* "the Founder's house" | Tolka Ilek (aliases: Tökürxoŋa, Tegyrhona) |
+| Violet Capital | *Milamigyl*, "horse market" | Milamigyl (aliases: Milamigül) |
+| Great river | *Sohrah*, "great river" | Sohrah River (aliases: Tsoxaqaxa, Sōrā Or) |
+| Western river | *Pereqah*, "west river" | Pere River (aliases: Pereqah, Pere Or) |
+| Northeast river | *Hetkah*, "snow river" | Hetkah River (aliases: Xötqaxa, Hetkā Or) |
+| Southern river | *Cirimkaha*, "silk river" (3.1.3) | Cirim River (aliases: Cirimkaha, Chirim Or) |
+
+All other names stand as drafted. The flagged look-alikes (*Kesir*, *Sohrah*, *Qaraqomal* and
+others) are accepted as they are; the author said not to worry about them.
+
 ## 1. The state
 
 | | Local name | Language | Literal gloss | Etymology | Retachiw | Suggested title (aliases) |

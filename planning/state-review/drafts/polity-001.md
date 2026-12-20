@@ -6,6 +6,19 @@ collected at the end, each with a recommendation.
 
 ---
 
+## Names chosen (2026-12-20)
+
+From `planning/conlang/names/polity-001.md` (see its Decisions section):
+
+- **The state:** *Nuhmise* ("two colours"), whose people are the *Nuhmiseli*. The crown is the *Tymel*, and it claims Fallen empire 1, *Sohbey*.
+- **The capitals:** the Green Capital is *Tolka Ilek* (the Canon calls it *Tökürxoŋa*); the Violet Capital is *Milamigyl*.
+- **The rivers:** *Sohrah* (great), *Pereqah* (western), *Ilinemise* (the violet line), *Hetkah* (northeast) and *Cirimkaha* (southern). The great river's delta is *Fisama*.
+- **The meadows:** *Qilhmaylmi*.
+
+Placeholders below still use the old English labels until the article is written.
+
+---
+
 ## 0. The data
 
 | | |
