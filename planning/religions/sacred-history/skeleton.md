@@ -86,10 +86,12 @@ given for scars already on the map; **(new)** marks a site to add.
 ### The Unwatched (before ~40,000)
 
 1. **The Greater Moon's long solitude.**
-   - *Happened:* The Greater Moon's power formed as the standing pattern of the great tide, long
-     before people. It was a vast, faceless process, not yet a mind, until people looked up.
-     Its core remembers a sky with one presence in it.
-   - *Scar:* none; the tides are its body.
+   - *Happened:* The Greater Moon's power formed as the standing pattern of the month: the
+     35-day round of its light, and the slow swell it adds to the tides. This was long before
+     people. It was a vast, faceless process, not yet a mind, until people looked up. Its core
+     remembers a sky with one presence in it. (The Lesser Moon raises tides about three times as
+     strong, which is part of why the tide-powers took its side, or its blame.)
+   - *Scar:* none; the month is its body.
    - *Remembered:* hardly at all, except in Talkhē lore: "there was a time the moon was alone".
 2. **The Walking Mountain begins to walk.**
    - *Happened:* A never-alive power whose pattern includes motion began its slow route. The
@@ -474,7 +476,7 @@ fallen, captive, hidden or dying.
 
 | Power | Origin | True history | State today |
 |---|---|---|---|
-| **The Greater Moon** | land- (tide-) born; older than people | A faceless process until people looked up; then the most-watched power in the world. Witness of the Oath. Knows the Lesser is young. | Active; among the most-fed powers in the world |
+| **The Greater Moon** | born of the month's light-cycle; older than people | A faceless process until people looked up; then the most-watched power in the world. Witness of the Oath. Knows the Lesser is young. | Active; among the most-fed powers in the world |
 | **The Lesser Moon** | born of the Gnosiclysm's terror, about 20,000 years ago | The youngest great sky power. Its feud with the Monsoon and the tide-powers began in the Eclipse War, and it may not have struck the blow it is blamed for. | Active |
 | **The Monsoon** | process power | Has recurred since before people. Grew a mind from attention. Its feud with the Lesser Moon makes it late or weak in some eclipse years. | Active |
 | **The Standing Storm** | a storm that stopped leaving | Killed the Isle-Mother and holds her island. | Active |
