@@ -35,3 +35,155 @@ Family 91 (Hirkhē 3) is one of the old families of the [[hirkhe]], a survivor o
 
 [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (70 % of its borders), [[langfam-206s-0583w|Family 127 (Talin)]] (11 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (9 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (6 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (3 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by desert [[hirkhe]], beside the canyons of the four-armed [[yappakhkhe]]. The Hirkhē live about 120 years, so their speech changes slowly, and the four branches are closer than their age would suggest. The proto-language can be reconstructed fairly well. What makes it hard is that part of it was never spoken: a small set of its words were signs made with the hands, and these are known from the daughters and from the Yappakhkhē themselves. Spoken forms are marked with an asterisk; signs are written in capitals, also with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 15°S 57°W |
+| Homeland | hot desert, salt flats and a dry coast, with thornscrub on the edges; salt-working and caravans across the flats, with small irrigated gardens at the springs |
+| Typology | agglutinative and prefixing; ergative–absolutive; verb–object–subject; prepositions |
+| Signature | signed words: about forty words, among them the numerals, every word for "this" and "that", the names of the dead and the names of wells, are made with the hands and never spoken |
+| Neighbours then | the signing Yappakhkhē of the canyons ([[langfam-229s-0615w|Family 43]]), 70 % of its border today; the [[talin]] of the rocky uplands ([[langfam-206s-0583w|Family 127]]); other early Hirkhē of the savanna to the north |
+
+### Sounds
+
+**Consonants.** Nineteen. The sound is dry and hissing, like that of the other Hirkhē families, but it has a pharyngeal *ħ*, made by squeezing the throat, which they lack.
+
+| | Labial | Alveolar | Postalveolar | Velar | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | | \**ʔ* |
+| Affricate | | | \**č* | | | |
+| Fricative | \**f* | \**s*, \**z* | \**š*, \**ž* | | \**ħ* | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Lateral | | \**l*, \**ł* | | | | |
+| Trill and glide | \**w* | \**r* | \**y* | | | |
+
+*č* is /tʃ/, *š* /ʃ/, *ž* /ʒ/, *ł* a voiceless *l* with breath hissing past the tongue (as in Welsh *ll*), and *ħ* the throaty *h* of Arabic.
+
+**Vowels.** Three, *a i u*, each short or long. Long vowels are written double: *aa ii uu*.
+
+**Syllables.** CV, CVV or CVC. Stress falls on the root, after the prefixes.
+
+### Signed words
+
+The family's signature is a **closed class of signed words**: words that exist only as signs, made with the hands while the voice pauses. A spoken sentence may contain one or several. The proto-language had about forty:
+- **the numerals** one to ten and twenty, from the Yappakhkhē counting signs: \**PA* (one finger), \**VA* (two), \**FA* (three), \**HA* (four), \**SA* (spread hand, five), and \**SSAX* (both hands flicked open twice, twenty);
+- **every pointing word.** There is no spoken "this", "that", "here" or "there", and no spoken "he", "she" or "they". The speaker points: \**P·F* (to a place set far off), \**P·L* (to one set on the left);
+- **the names of the dead**, each a name-sign given at birth beside the spoken name;
+- **wells, springs and salt pans**: \**NUX* (water, a well), \**HHES* (salt pan), and the name-signs of particular wells.
+
+**Where it came from.** Two things met. The Yappakhkhē cannot speak other peoples' languages, so a two-handed sign served as the trade language of the canyon edge long before the proto-language broke up. And on the salt flats at midday, Hirkhē caravans do not open their mouths: the air dries the throat, and water is counted. Midday talk on the flats was in the trade sign, and the signs for numbers, places and wells, used most often there, stayed signs at home. The Hirkhē have only two hands, so they make the Yappakhkhē's upper-hand signs and leave out the lower stream.
+
+**Signs in grammar.** A sign cannot take a spoken prefix. Where the grammar needs one, the prefix is said on a carrier syllable \**ʔa* just before the sign: \**ta-ʔa NUX* "at the well". In the absolutive, which has no prefix, the sign stands alone.
+
+### Nouns
+
+Nouns take case prefixes. The case of the one who acts on something (the **ergative**) is \**ʔi-*. The case of the one acted on, and of the subject of a verb with no object (the **absolutive**), has no prefix. So "the caravaneer" is \**ʔiħaduuł* when loading a beast, but \**ħaduuł* when asleep. The other cases are \**ma-* (to, for), \**ta-* (at, in) and \**su-* (from). There is no plural on nouns; number is shown on the verb or with a signed numeral.
+
+### Verbs
+
+The verb carries an aspect prefix, then agreement with the ergative, then agreement with the absolutive, then the root.
+
+| | Ergative (doer) | Absolutive |
+|---|---|---|
+| I | \**ni-* | \**na-* |
+| you | \**ku-* | \**ka-* |
+| he, she, it | \**ʔa-* | none |
+| we | \**niħ-* | \**naħ-* |
+| you all | \**kuħ-* | \**kaħ-* |
+| they | \**ʔaħ-* | \**ħa-* |
+
+The aspects are \**ša-* (done), \**ʔi-* (not yet, intended) and none (ongoing). So \**ša-ni-ka-čuf* (DONE-1SG.ERG-2SG.ABS-see) "I saw you", and \**ša-ħa-nuuz* "they slept".
+
+### Pronouns
+
+The first and second persons have spoken pronouns: \**nii* (I), \**kuu* (you), \**niħ* (we), \**kuħ* (you all). The third person has none: it is always a point.
+
+### Word order
+
+Verb, object, subject: the event first, then what it touched, then who did it. Prepositions and possessors come before their nouns, adjectives and signed numerals after.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Šaʔačuf HHES ʔiħaduuł.* | DONE-3.ERG-see SALT.PAN ERG-caravaneer | The caravaneer saw the salt pan. |
+| \**Šaniłuk ħuuri SA.* | DONE-1SG.ERG-load pack.beast FIVE | I loaded five pack beasts. |
+| \**Šaħuł P·L.* | DONE-die POINT.LEFT | She died (the one set on the left: a dead woman's name is never said). |
+| \**Šaħačaaz ta-ʔa HHES ziiłu.* | DONE-3PL.ABS-cross LOC-CARRIER SALT.PAN Hirkhē | The Hirkhē crossed the salt pan. |
+
+### Speech and use
+
+- **The closed mouth.** Between late morning and mid-afternoon on the flats, all talk is in signs. To speak aloud then is to waste water, and also to boast that one has water to waste.
+- **Wells are seen, not heard.** A well is named only with the hands, only face to face, and only to those with a right to it. Asking aloud "where is the water?" is an insult, an accusation that the hearer hides it.
+- **The silent dead.** At a death the spoken name is dropped for good, and the dead are known by the name-sign alone. A child may be given a dead person's spoken name only after three great-moons, when it has "cooled".
+- **Coolness.** Hirkhē are cool to the touch, and coolness is health. The greeting is "are you cool?" (\**kaziił?*, 2SG.ABS-cool), and the answer is to offer the forearm to be touched.
+
+### Vocabulary
+
+The vocabulary is that of salt-workers and caravaneers in very hot, very dry country, with a coast. It has many words for salt, heat, sand and stars to travel by, and none for snow or forest.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ziiłu* | person, a Hirkhē | "cool one" |
+| \**muzaħ* | human | "sweater" |
+| \**čiliš* | Yappakhkhē | "four-arm"; also a name-sign |
+| \**ħaduuł* | caravaneer | |
+| \**ʔaya* | mother | |
+| \**tumi* | father | |
+| \**ʔišak* | sibling | |
+| \**lati* | child | |
+| \**pušu* | elder, grandparent | |
+| \**zaami* | head | |
+| \**ʔiin* | eye | |
+| \**kuuš* | hand | also "sign, hand-word" |
+| \**ħaam* | mouth | |
+| \**sapu* | skin | |
+| \**riiz* | blood | |
+| \**łiru* | heat | |
+| \**ziił* | cool; well, healthy | |
+| \**ħis* | salt | |
+| \**HHES* | salt pan | sign, from the Yappakhkhē |
+| \**NUX* | water, well | sign |
+| \**mahu* | water to drink | spoken, for water already in the skin |
+| \**fazi* | sand | |
+| \**kaasu* | dune | |
+| \**tuł* | stone | |
+| \**šiħiš* | obsidian | traded; see *Loans* |
+| \**yaraħ* | sea | |
+| \**ʔuuz* | sun | |
+| \**ħamił* | the great moon; a month | |
+| \**piti* | the small moon | |
+| \**sułaš* | star | |
+| \**nuuzi* | night | the travelling time |
+| \**ħuuri* | pack beast | |
+| \**raaw* | waterskin | |
+| \**čupa* | date palm (?) | at the springs |
+| \**pał* | white | three colour terms |
+| \**kumu* | dark | |
+| \**ħaz* | red; hot-coloured | |
+| \**čuf* | see | |
+| \**łap* | say | |
+| \**ʔiš* | know | |
+| \**zaʔ* | drink | |
+| \**miš* | give | |
+| \**suf* | carry | |
+| \**łuk* | load | |
+| \**ħiiw* | go | |
+| \**tak* | come | |
+| \**čaaz* | cross (a flat) | |
+| \**kup* | dig | for salt and wells |
+| \**nuuz* | sleep | |
+| \**ħuł* | die | |
+
+**Loans.** The signed words are themselves loans, copied from the Yappakhkhē: \**NUX* is Family 43's \**nux* (water), \**HHES* its \**hhes*? (salt pan), and the numerals its \**pa*, \**va*, \**fa*, \**ha*, \**sa* and \**ssax*. Family 43 lists \**hhes* as a sign learned from the Hirkhē, so the salt-pan sign may have gone back and forth. Going the other way, [[langfam-036s-0454w|Family 37]]'s \**šiħis* (obsidian), from "an early Hirkhē language", is most likely this family's \**šiħiš*.
+
+### In the daughters
+
+- **Branch 91.1** (about 436,000 speakers, around 23°S 63°W, hot desert; salt-workers and caravaneers) has the most signed words, about 120. Its speakers sign the names of trade goods too, so that bargains on the flats are silent.
+- **Branch 91.2** (about 81,000, around 22°S 65°W, on the desert coast) signs fish and fishing grounds as it signs wells, and kept the three vowels.
+- **Branch 91.3** (about 55,000, around 29°S 64°W, irrigated farmers in thornscrub on the coast and up to 1,000 m) lives farthest from the canyons. It kept only the signed numerals and pointing words, and grew spoken words for "this" and "that".
+- **Branch 91.4** (about 36,000, around 24°S 59°W, cold desert; salt and herding) borders the Yappakhkhē heartland. It added nods and turns of the head where the Yappakhkhē use their lower hands, and took cattle words from Family 16, such as *gizam* from \**gëzam* (cow).

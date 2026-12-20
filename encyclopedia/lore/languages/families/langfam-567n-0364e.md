@@ -22,3 +22,74 @@ aliases: [Family 226]
 
 Family 226 (Lamhankhē 4) is a language isolate of the [[lamhankhe]]: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 8,663 km².
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. It is the speech of the northernmost [[lamhankhe]], who live at the edge of the inland ice. Its ancestor, Pre-226, is reached only by internal reconstruction and by comparing the speech of the camps. Lamhankhē live five or six hundred years and change their speech slowly, so Pre-226 reaches back perhaps four thousand years, to a time when the speakers still lived some 1,300 km to the southeast. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-226: perhaps 4,000 years ago, around 57°N 36°E; the language is 9,000 years old or more, and is spoken today around 67°N 22°E |
+| Homeland | then, northern forest and lakes; now, the margin of an ice sheet about 360 m up, bitterly cold and very dry; hunting wild reindeer and fishing the meltwater lakes |
+| Typology | polysynthetic; active–stative; verb-final |
+| Signature | numbered generations: kin are named by counting generations up and down, to the ninth, because a hold may have nine living generations |
+| Neighbours then | the Lamhankhē of [[langfam-486n-0245e|Family 22]] to the west; the farmers of [[langfam-461n-0234e|Family 1]] to the south |
+
+### Sounds
+
+About twenty consonants, rich in voiced fricatives written with digraphs: *v*, *dh* (as in *this*), *z*, *zh* (as in *pleasure*), *gh* (a soft rasping *g*), beside *p t k*, *f s h*, *m n*, *l r*, *w*. *l* and *n* can form a syllable on their own, written *ḷ* and *ṇ*: \**ḷdhov* "grandparent". Five vowels, *a e i o u*. Stress falls on the last syllable of the root.
+
+### Grammar
+
+**Polysynthetic and verb-final.** The verb comes last and holds the clause: a person prefix, an incorporated noun, the root and a tense suffix. Person prefixes are active–stative: \**a-* (I, acting), \**ma-* (I, undergoing), \**i-* (you, acting), \**mi-* (you, undergoing), and none for the third person. Tense is \**-ur* (past) or none (present). So \**aghoḷur* "I came", but \**mazoghur* "I froze".
+
+**Numbered generations.** The family's signature. A Lamhankhē reaches adulthood at about sixty and may live six hundred years, so a hold can have nine generations alive at once. Kin terms are built from \**ḷ-* (up), \**ṇ-* (down) and a numeral:
+
+| Term | Literally | Covers |
+|---|---|---|
+| \**ḷezh* | up-one | parent |
+| \**ḷdhov* | up-two | grandparent |
+| \**ḷghil* | up-three | great-grandparent |
+| \**ḷṇvi* | up-nine | the eldest living ancestor of the hold |
+| \**ṇezh* | down-one | child |
+| \**ṇdhov* | down-two | grandchild |
+| \**veza* | level | sibling, cousin of one's own generation |
+
+The numerals are \**ezh* (1), \**dhov* (2), \**ghil* (3), \**vaṇ* (4), \**zura* (5), \**ḷdha* (6), \**ovgha* (7), \**zhele* (8) and \**ṇvi* (9). There is no word for "ancestor" in general: each of the dead is remembered by their count.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ḷghil dhelvazhur.* | up-three ice-see-PAST | My great-grandparent saw the ice (when the hold first came north). |
+| \**Ḷṇvi, aghoḷur.* | up-nine 1.ACT-come-PAST | Eldest, I have come. |
+
+### Speech and use
+
+Everyone is addressed by their number, never by name, and a higher number is greater honour. The eldest, \**ḷṇvi*, speaks last in every council, and what they say ends it. The oldest speakers are the grandchildren of those who made the move north, about 1,200 years ago, so the journey is told by people who heard it from those who walked it. The greeting at a camp is a count: the visitor names their place in their own hold ("I am up-four of the lake hold").
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ḷazha* | person, one of our kind |
+| \**dhel* | ice; the ice sheet |
+| \**zogh* | frost, cold |
+| \**ghiva* | reindeer |
+| \**olve* | lake |
+| \**nuva* | fish |
+| \**pira* | fire |
+| \**ezhṇa* | sun |
+| \**ḷumi* | the great moon; a month |
+| \**voro* | night; the dark season |
+| \**sev* | snow shelter |
+| \**vazh-* | see |
+| \**ghoḷ-* | come |
+| \**zogh-* | freeze (stative) |
+| \**ḷav-* | hunt |
+| \**dhuṇ-* | die |
+| \**veza* | sibling, cousin |
+
+### Today
+
+About 1,100 people speak the language, in small camps at the ice edge around 67°N 22°E. They share the ice margin with the human foragers of [[langfam-675n-0220e|Family 215]], whose outdoor register they partly imitate in the cold, and many also speak a language of [[langfam-486n-0245e|Family 22]], whose Branch 22.5 lies to the south; *valam* (wolf), from Family 22's \**hwalm*, came to them by that road. Children are very few, perhaps one in a century in each hold. The language is not yet losing speakers, who will live for centuries, but it is not gaining them either.

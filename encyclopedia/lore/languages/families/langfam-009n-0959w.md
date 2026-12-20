@@ -32,3 +32,141 @@ Family 148 (Hunkhē 4) is one of the old families of the [[hunkhe]], a survivor 
 | 148.4 | 6,200 | 6°N 98°W | 1 |
 | 148.5 | 3,500 | 1°N 95°W | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by [[hunkhe]] of the equatorial dry forest, and is unrelated to [[langfam-056n-0619w|Family 17]], the main Hunkhē family, which came later to the same forests. The five branches are scattered among the Nukhkhē and Hanëinkhē, and each has borrowed from them, so the reconstruction is thin in places. Half of the grammar was never heard: it was seen, in the set of the speaker's ears. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 1°N 96°W |
+| Homeland | tropical dry forest with open savanna, hot all year, with a long wet season; forest-clearing farmers of tubers and grain, and hunters |
+| Typology | polysynthetic, with noun incorporation; ergative–absolutive; object–verb–subject; voiceless vowels |
+| Signature | ear-set: three postures of the ears are part of every sentence and carry its stance (claim, question, deference); in the dark, spoken particles stand in for them |
+| Neighbours then | the [[nukhkhe]] of [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] and the [[haneinkhe]] of [[langfam-027n-0978w|Family 40 (Hanëinkhē 2)]], both of the older mosaic |
+
+### Sounds
+
+The Hunkhē muzzle cannot close its lips firmly, so there are **no labial consonants and no rounded vowels**, as in Family 17. Family 17 adds inhaled consonants and nasal vowels; this family has neither. It has instead **voiceless vowels**, said on the breath alone, as in a whisper, beside ordinary voiced ones. They are written with a ring below: *i̥ e̥ ḁ*. They began, the Hunkhē say, in panting: a Hunkhē cools itself by panting, and in the heat of the dry season speech rides on the panting breath. The Hanëinkhē of Family 40 nearby have voiceless vowels too, so the feature is shared across the area.
+
+**Consonants.** Fifteen.
+
+| | Dental | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**t*, \**d* | | \**k*, \**g* | \**ʔ* |
+| Affricate | \**ts* | | | |
+| Fricative | \**s* | \**ʃ* | | \**h* |
+| Nasal | \**n* | \**ɲ* | \**ŋ* | |
+| Liquid | \**l*, \**r* | | | |
+| Glide | | \**j* | | |
+
+**Vowels.** Three, *i e a*, each voiced or voiceless: six in all. Syllables are CV or CVC; long consonants are common (\**takka*, tree). Stress falls on the root.
+
+### Grammar
+
+**Polysynthesis.** A verb is a whole clause: absolutive prefix, incorporated noun, root, aspect, and ergative suffix.
+
+| Slot | Forms |
+|---|---|
+| Absolutive (the one acted on, or the subject without an object) | \**ni-* (me), \**ki-* (you), none (him, her, it); \**te-* adds the plural |
+| Incorporated noun | a general object: \**hḁrri-tik-* "pig-eat" |
+| Aspect | none (ongoing), \**-gi* (done), \**-ʃa* (to come) |
+| Ergative (the doer) | \**-na* (I), \**-ka* (you), \**-ta* (he, she, it) |
+
+**Ergative.** The doer of an act on something is marked apart from everyone else: a free noun takes \**-ʃe*, \**ŋirde* (hunter) > \**ŋirdeʃe*, while the one acted on, and the subject of a verb with no object, stand bare.
+
+**Incorporation.** A general object is taken into the verb, as in \**hḁrritikgina* "I pig-ate". A known, specific object stands outside as a free noun.
+
+**Order.** Object, verb, subject. Possessors come before nouns; there are postpositions.
+
+**Pronouns.** \**nia* (I), \**kia* (you), \**tia* (he, she, it), with \**te-* for the plural and \**-ʃe* in the ergative.
+
+### Ear-set
+
+The family's signature is that **every sentence is said with the ears as well as the voice**. Hunkhē ears are tall and very mobile, and the proto-language made three of their postures obligatory:
+
+| Posture | Meaning | Night particle |
+|---|---|---|
+| **pricked**, both forward | a plain claim; certainty; "I mean it" | \**=ŋa* |
+| **turned**, one or both to the side | a question; doubt; "I am listening" | \**=hi* |
+| **flattened** against the head | deference: a request, an apology, speech to an elder | \**=ʔe* |
+
+A sentence without an ear-set is unfinished, like a sentence without its last word. There is no question word and no grammatical imperative: a question is a statement with turned ears, and a request a statement with flattened ones.
+
+**In the dark**, or at a distance, the ears cannot be seen, so the speaker adds the matching particle. This is the only time the particles are used among Hunkhē, and night speech is full of them.
+
+### Examples
+
+Ear-sets are shown with arrows: ⇑ pricked, ⇔ turned, ⇓ flattened.
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kaje teggita ŋirdeʃe.* ⇑ | deer see-DONE-3.ERG hunter-ERG | The hunter saw the deer. |
+| \**Hḁrritikgika.* ⇔ | pig-eat-DONE-2.ERG | Did you eat pig? |
+| \**Kigakgina.* ⇓ | 2.ABS-bite-DONE-1.ERG | I bit you; forgive me. |
+| \**Kaje teggita ŋirdeʃe =ŋa.* | deer see-DONE-3.ERG hunter-ERG =CLAIM | The hunter saw the deer (said at night). |
+
+### Speech and use
+
+- **Ears down to elders.** Everything said to an elder is said with flattened ears, whatever it is. An elder's answer with pricked ears closes the matter.
+- **Mismatch.** Pricked ears on an apology, or flattened ears on a boast, are heard as mockery. Children are scolded for "lying with the ears".
+- **Earless speech.** Humans and the other neighbours cannot set their ears. In Hunkhē company they must use the night particles all day, which sounds blunt and childish; a polite human adds \**=ʔe* to everything.
+- **Greeting.** Two Hunkhē meet with turned ears and \**ŋaski?* "do I smell you?", and answer with pricked ears and their own name.
+
+### Vocabulary
+
+The vocabulary is that of hunters and clearing farmers in hot dry forest. It has many words for smells, game and the seasons of rain, and none for cold.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ʔarŋa* | person, a Hunkhē | |
+| \**seskani* | human | "bare-face" |
+| \**ŋirde* | hunter | |
+| \**ʔeja* | mother | |
+| \**taʃʃi* | father | |
+| \**girri* | sibling | |
+| \**kinna* | child | |
+| \**tella* | ear | |
+| \**hisi* | nose | |
+| \**ani* | eye | |
+| \**sanki* | hand | |
+| \**dikka* | foot | |
+| \**hirra* | tail | |
+| \**rḁki* | blood | voiceless *a* |
+| \**takka* | tree | |
+| \**girre* | dry forest | |
+| \**sailla* | grassland | |
+| \**kanne* | clearing, field | |
+| \**ʔiske* | tuber | |
+| \**ʔana* | water | |
+| \**tiri* | rain; the wet season | |
+| \**kḁsa* | the dry season | voiceless *a*, "the panting time" |
+| \**gize* | fire | |
+| \**hagga* | sun | |
+| \**neila* | the great moon; a month | |
+| \**seŋi* | the small moon | |
+| \**kaje* | deer | |
+| \**hḁrri* | wild pig | |
+| \**ʃeki* | scent-mark | |
+| \**teg-* | see | |
+| \**til-* | hear | from \**tella* |
+| \**ŋas-* | smell | |
+| \**tik-* | eat | |
+| \**laʔ-* | drink | |
+| \**dan-* | give | |
+| \**kar-* | take | |
+| \**seg-* | go | |
+| \**rat-* | hunt | |
+| \**gak-* | bite | |
+| \**ŋer-* | say | |
+| \**nis-* | sleep | |
+| \**hett-* | die | |
+
+**Loans.** The daughters borrowed from the families around them, and had to fit lip-free words to their mouths. From the Nukhkhē of [[langfam-033n-1165w|Family 36]]: \**sȍ* (seed) became *se*, and \**khém* (knife) became *keŋ*, the *m* replaced by *ŋ*. From the Hanëinkhē of [[langfam-027n-0978w|Family 40]]: \**duṇi* (yam) became *tini*, the rounded *u* spread to *i*. From [[langfam-056n-0619w|Family 17]], when its speakers arrived: \**teka* (goat), unchanged.
+
+### In the daughters
+
+- **Branch 148.1** (about 31,000 speakers, around 2°N 93°W, dry forest reaching the coast) kept all three ear-sets and grew a fourth, "one ear back", for teasing.
+- **Branch 148.2** (about 19,000, around 5°N 95°W, dry forest and savanna) lives beside the Hunkhē of [[langfam-123n-0948w|Family 80]] and the Hirkhē of [[langfam-044s-0595w|Family 156]], and uses the night particles by day, as a courtesy to its neighbours.
+- **Branch 148.3** (about 18,000, around 2°N 98°W) borders the Hanëinkhē heartland, and made every word-final vowel voiceless.
+- **Branch 148.4** (about 6,200, around 6°N 98°W) and **Branch 148.5** (about 3,500, around 1°N 95°W, among the Nukhkhē of Family 36) are the smallest. 148.5 is the most conservative, and still has no question word.

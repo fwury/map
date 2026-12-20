@@ -22,3 +22,76 @@ aliases: [Family 212]
 
 Family 212 (Lamhankhē 3) is a language isolate of the [[lamhankhe]]: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 7,456 km².
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives, among the other [[lamhankhe]] languages or anywhere else. Its ancestor, Pre-212, is reached only by internal reconstruction and by comparing the speech of its holds. Because its speakers live five or six hundred years, the language changes very slowly, and Pre-212 reaches back perhaps four thousand years, twice as far as most isolates allow. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-212: perhaps 4,000 years ago, around 50°N 68°E; the language is 9,000 years old or more |
+| Homeland | forest-steppe of groves and grass; rain-fed farming and orchards, with hunting in the groves |
+| Typology | agglutinative; split ergative, by the lifespan of the doer; free word order, marked by case |
+| Signature | outlived persons: every third person is either one the speaker will outlive, or one who will outlive or match them |
+| Neighbours then | the Lamhankhē of [[langfam-476n-0657e|Family 146]] to the south; the Lamhankhē of [[langfam-486n-0245e|Family 22]] to the west; the early farmers of [[langfam-428n-0576e|Family 7]] to the south and east |
+
+### Sounds
+
+About eighteen consonants: *p t k*, *b d g*, *f s h*, *þ* (as in *thin*) and *ð* (as in *this*), *ŧ* (a *t* released into *þ*), *m n ŋ*, *l r*, *w*. Five vowels, *a e i o u*, each short or long; long vowels carry a grave accent (*à*). Most roots begin with a vowel (\**àrða*, field).
+
+### Grammar
+
+**Outlived persons.** The family's signature. There are two third-person pronouns:
+- \**ŋal*: one the speaker will outlive: a human, a beast, a tree of short life;
+- \**ðem*: one who will outlive the speaker or live as long: another Lamhankhē, an old oak, a mountain, the dead.
+
+A Lamhankhē speaking of a human always says \**ŋal*. A human child and a human king are equal in this.
+
+**Split by lifespan.** Which pronoun or noun is the doer decides the alignment. When the doer is short-lived, the clause is nominative: the doer stands bare and the object takes \**-ra*. When the doer is long-lived, the clause is ergative: the doer takes \**-ŧe* and the object stands bare. Only one of the two is ever marked, and the mark tells the listener whose life the deed belongs to. Word order is free, since the cases show the roles. Verbs take past \**-mo* and future \**-ise*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋal àrðara ekanmo.* | 3.OUTLIVED field-OBJ plough-PAST | He or she (a human) ploughed the field. |
+| \**Ðemŧe àrða ekanmo.* | 3.LASTING-DOER field plough-PAST | He or she (one of the long-lived) ploughed the field. |
+
+### Speech and use
+
+To call another Lamhankhē \**ŋal* is to wish them dead, and is never done, even of the sick. To call a human \**ðem* is the highest praise there is, given to a few human friends of a hold, and remembered for centuries after they die. Children are \**ðem* from birth. The greeting is "you are still here" (\**ewa ùnu*), answered "and you".
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ilðe* | person, one of our kind |
+| \**uŧa* | human |
+| \**oðe* | mother |
+| \**ibe* | father |
+| \**ulu* | child |
+| \**àse* | eye |
+| \**epa* | hand |
+| \**irum* | sun |
+| \**ewel* | the great moon; a month |
+| \**ðiwa* | the small moon |
+| \**omþa* | night |
+| \**aðra* | deer |
+| \**uŋe* | fire |
+| \**eru-* | live |
+| \**àrða* | field |
+| \**ewe* | grove |
+| \**oþa* | oak |
+| \**isel* | grain |
+| \**ulve* | water |
+| \**ubri* | season |
+| \**ena* | age, a long life |
+| \**ekan-* | plough |
+| \**ibar-* | see |
+| \**oŋ-* | say |
+| \**alu-* | die |
+| \**ewa* | you |
+| \**ùnu* | still, yet |
+
+### Today
+
+About 3,200 people speak the language, around 46°N 76°E, among human farmers of [[langfam-428n-0576e|Family 7]] (Branch 7.1). All speak a Family 7 language as well, and the farming vocabulary is full of loans from it, such as *ewen* (ox), from \**gwen*, given a vowel at the start in the native way. The language is not threatened by those neighbours, but by time: a hold of a few hundred adults may see one child in a century. Its speakers will be alive for centuries, so the language will outlast many human ones; but each generation is smaller than the last.

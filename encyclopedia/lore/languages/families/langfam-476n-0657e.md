@@ -31,3 +31,131 @@ Family 146 (Lamhankhē 2) is one of the old families of the [[lamhankhe]], a sur
 | 146.3 | 14,000 | 44°N 69°E | 1 |
 | 146.4 | 3,700 | 46°N 64°E | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by [[lamhankhe]] of the southern forest-steppe, a people unusual among the long-lived in that they farmed. It is unrelated to [[langfam-486n-0245e|Family 22]], the main Lamhankhē family. The Lamhankhē live five or six hundred years, and nine thousand years have changed this family about as much as a millennium and a half changes a human one: its four branches are still close, and the proto-language is reconstructed with confidence. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 48°N 66°E |
+| Homeland | warm forest-steppe of grass and scattered broadleaf groves on low ground; rain-fed farming of grain and orchards, with gathering in the groves |
+| Typology | isolating; nominative–accusative; subject–verb–object; prepositions; open syllables |
+| Signature | span aspect: five particles say how long an act or state lasts, from a breath to a long life |
+| Neighbours then | older Lamhankhē languages of the northern forests, the speech from which Family 22 later came; the ancestor of the isolate [[langfam-498n-0682e|Family 212]] to the north; human foragers of the steppe |
+
+### Sounds
+
+**Consonants.** Seventeen.
+
+| | Labial | Alveolar | Postalveolar | Velar | Labio-velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | \**q* | |
+| Fricative | \**f* | \**s* | \**x* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | | |
+| Liquid | | \**l*, \**r* | | | | |
+| Glide | \**w* | | \**j* | | | |
+
+The letters are used in their own way: *q* is /kʷ/, a *k* with rounded lips; *x* is /ʃ/, as in *ship*; *j* is the glide /j/, as in *yes*.
+
+**Vowels.** Six: *a e i o u* and *y*, a high central vowel /ɨ/.
+
+**Syllables and pitch.** Every syllable is open: CV or V. Words are one to three syllables. There is no stress to speak of; each phrase is said on a level pitch and falls at its end. Speech is slow, as among all Lamhankhē.
+
+### Grammar
+
+**Isolating.** Words never change their form. Grammar is carried by word order and by small particles before the verb.
+
+**Order.** Subject, verb, object, with prepositions (\**ti* at, \**ka* to, \**so* from, \**pe* with). Adjectives follow the noun, possessors precede it. A question ends in \**ha*. Negation is \**nu* before the verb.
+
+**Aspect.** \**to* before the verb marks a finished act; without it the act is ongoing or habitual. There is no tense.
+
+**Span aspect.** The family's signature is a second set of particles, which say how long an act or a state lasts. The longest two are beyond any human scale:
+
+| Particle | Span | From |
+|---|---|---|
+| \**fe* | a breath: a moment | \**fe* "breath" |
+| \**seno* | a day | \**seno* "day" |
+| \**lori* | a season | \**lori* "season, half-year" |
+| \**kumaje* | a short life: a human lifetime, about seventy years | \**kuma* "human" |
+| \**iwale* | a long life: a Lamhankhē lifetime, five hundred years or more | \**iwa* "a long life, an age" |
+
+The span particle stands before \**to* and the verb. It is optional with acts, but expected with every lasting state, every promise and every claim to land. The span is not a tense: \**Xe kumaje soqo nao* "I guard you (for a short life)" says nothing of when the guarding began. 
+
+**Pronouns.** \**xe* (I), \**nao* (you), \**qe* (he, she, it); the plural adds \**ri*.
+
+**Kinship** is of the type anthropologists call Eskimo, like English: parents, siblings and children have their own words, and all other kin are "the family's" (\**hoja*). Children are so rare that \**mio* (child) has no plural.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Xe lori to pane hamu.* | I SEASON DONE sow field | I sowed the field (for this season). |
+| \**Kuma kumaje tia ilo.* | human SHORT.LIFE live here | Humans live here (for a human lifetime: they will not stay). |
+| \**Xe iwale soqo nao.* | I LONG.LIFE guard you | I will guard you (for a long life): an oath of five centuries. |
+| \**Mio fe qaru.* | child BREATH laugh | The child laughed (for a moment). |
+
+### Speech and use
+
+- **Spans as courtesy.** The breath and the day are everyday spans. Saying \**iwale* of a human's deed is high praise or open mockery, depending on the deed; saying \**fe* of a Lamhankhē's work calls it fleeting, and is an insult.
+- **Leases.** Land is lent to humans and to the young "for a short life" (\**kumaje*), and every lease is spoken at a field's edge before witnesses.
+- **Unspoken spans.** A promise said with no span is understood as \**lori* (a season). Human envoys who leave it out believe they have promised forever.
+- **Greeting.** "Is it a good season?" (\**Lori lewi ha?*); the answer is "a good season", or, from the old, "a good age" (\**iwa lewi*).
+
+### Vocabulary
+
+The vocabulary is that of long-lived farmers and orchard-keepers in groves and grass. It has words for grain, fruit trees and leases, and none for the sea or for ice.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**irewa* | person, one of our kind | |
+| \**kuma* | human, short-lived one | |
+| \**iwa* | a long life; an age | |
+| \**osi* | mother | |
+| \**tejo* | father | |
+| \**sule* | sibling | |
+| \**mio* | child | no plural |
+| \**hoja* | kin, the family | all other relatives |
+| \**noru* | head | |
+| \**ili* | eye | |
+| \**laxa* | ear | long and narrow |
+| \**kane* | hand | |
+| \**fe* | breath | |
+| \**lewa* | heart | |
+| \**hamu* | field | |
+| \**pane* | grain; to sow | |
+| \**seqe* | fruit tree, orchard | |
+| \**lyni* | grove | |
+| \**tamo* | grass, steppe | |
+| \**ruwi* | water | |
+| \**nofe* | rain | |
+| \**piko* | stone | |
+| \**lori* | season, half-year | |
+| \**seno* | day | |
+| \**muxu* | night | |
+| \**tawe* | sun | |
+| \**rena* | the great moon; a month | |
+| \**hime* | fire | |
+| \**loxe* | deer | |
+| \**sima* | bee, honey | |
+| \**tia* | live, dwell | |
+| \**ilo* | here | |
+| \**masi* | see | |
+| \**hiru* | know, remember | one word for both |
+| \**wele* | say | |
+| \**nami* | eat | |
+| \**reku* | give | |
+| \**soqo* | guard, keep | |
+| \**qaru* | laugh | |
+| \**fymo* | die | |
+| \**lewi* | good | |
+
+**Loans.** The proto-language is older than its present neighbours, but its daughters have borrowed from them. From [[langfam-486n-0245e|Family 22]]: \**hwema* (brief one, a short-lived person) became 146.1 *hema*, a rude word for humans beside the polite *kuma*. From the farmers of [[langfam-428n-0576e|Family 7]]: \**xet* (barley) became *hete* and \**t'eb* (field) *tepe*, each given a final vowel to keep the syllables open.
+
+### In the daughters
+
+Change has been slow. A speaker of one branch can follow another with some effort, as a Spaniard can follow Italian.
+- **Branch 146.1** (about 44,000 speakers, around 44°N 66°E, forest-steppe farmers) lies against Branch 22.2 of Family 22, and borrowed most of its words for humans and human things from it.
+- **Branch 146.2** (about 35,000, around 39°N 67°E, the warmest and lowest ground) added a sixth span, "a reign" (about two centuries, the length of a Lamhankhē rule), between the short and the long life.
+- **Branch 146.3** (about 14,000, around 44°N 69°E, broadleaf forest and forest-steppe) is the most conservative; its speakers still name a span with every lease and promise.
+- **Branch 146.4** (about 3,700, around 46°N 64°E, upland forest-steppe at about 330 m) merged the breath and day spans, and now uses \**kumaje* also for "a long while", as its human neighbours hear it.

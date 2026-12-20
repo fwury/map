@@ -30,3 +30,95 @@ Family 156 (Hirkhē 4) is one of the old families of the [[hirkhe]], a survivor 
 | 156.2 | 15,000 | 6°N 96°W | 1 |
 | 156.3 | 6,000 | 7°N 95°W | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by [[hirkhe]] of the thornscrub around 4°S 60°W. Its speakers no longer live there. All three branches lie some 4,000 km to the west-northwest, in thornscrub among the [[hunkhe]], and the family's own songs tell of the long walk between. The Hirkhē live about 120 years, so the branches are still close, and the proto-language is reconstructed with fair confidence, although its homeland words can only be checked against the family's songs. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 4°S 60°W |
+| Homeland | hot, dry thornscrub, with short rains; guides through hot and dangerous ground, salt and charcoal makers, with small herds |
+| Typology | fusional; nominative–accusative; verb–subject–object; prepositions |
+| Signature | homeward bearing: the main direction of the language points to the lost homeland, 4,000 km away, and the dead walk that way |
+| Neighbours then | other early Hirkhē of the savanna, in the land where [[langfam-022s-0566w|Family 16]] later arose; Hunkhē of the dry forests to the north |
+
+### Sounds
+
+About twenty consonants, written with IPA letters: *p t k*, *b d g*, *f s ʃ h*, *z ʒ ɣ*, *m n ŋ*, *l r*, *j*. *ʃ* is the *sh* of *ship*, *ʒ* the *s* of *pleasure*, *ɣ* a soft, rasping *g*. Consonants may be long, written double (\**zaɣɣa*). Five vowels: *a e i o u*. Syllables are CV or CVC, and stress falls on the first syllable.
+
+### Grammar
+
+**Fusional.** Endings carry several meanings at once, and stems change.
+- **Nouns.** The subject ends in \**-a* and the object in \**-u*, replacing the noun's last vowel: \**ezza* (elder), object \**ezzu*. The plural doubles the middle consonant: \**zaɣa* (guide), \**zaɣɣa* (guides).
+- **Verbs.** One ending gives person, number and tense together. The past is \**-i* (I), \**-et* (you), \**-aʃ* (he, she, it), \**-emmi* (we), \**-etti* (you all), \**-aʃʃa* (they); the present has a second set.
+- **Order.** Verb, subject, object, with prepositions. Adjectives follow the noun.
+
+**Homeward bearing.** The family's signature is its compass. Directions are absolute (fixed to the land, not to the body), and their main axis is the line back to the homeland:
+
+| Direction | Form | Points to |
+|---|---|---|
+| homeward | \**ʃuma* | east-southeast, toward the old land |
+| outward | \**ʒeli* | west-northwest, the way the walk went |
+| homeward-right | \**naɣa* | south-southwest |
+| homeward-left | \**firo* | north-northeast |
+
+The bearing is kept with care. Guides correct it as they travel, by the sun's rising point and the stars, and teach children to point homeward from anywhere. The words are also used for time: what lies \**ʃuma* is the past, and the future lies \**ʒeli*. Daughter-language speakers who have never seen the homeland still sleep with their heads \**ʃuma*.
+
+**Pronouns.** \**en* (I), \**ti* (you), \**lo* (he, she, it), \**emme* (we), \**titte* (you all), \**loʃʃe* (they).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Sipaʃ zaɣa ʒeli.* | go-PAST.3SG guide outward | The guide went outward (west-northwest). |
+| \**Kolemmi ezzu ʃuma.* | lay-PAST.1PL elder.OBJ homeward | We laid the elder (in the grave) facing homeward. |
+
+### Speech and use
+
+- **Facing home.** Oaths are sworn facing \**ʃuma*, and a liar is said to "speak outward". Guests are seated on the homeward side of the fire, the place of honour.
+- **The dead walk home.** The dead are buried facing homeward, and are believed to walk back along the route, a journey of a lifetime. Mourners bless them with "the homeward road" (\**ʃuma ɣoli*).
+- **Song of the walk.** The route of the migration is kept in a long song, sung by guides, with a verse for each stage of the walk. Lines of it serve as proverbs.
+- **Greeting.** "Where is home?" (\**Ʃuma ini?*, homeward where), answered by pointing.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**heʒʒa* | person, a Hirkhē | |
+| \**zaɣa* | guide | |
+| \**ezza* | elder | |
+| \**ime* | mother | |
+| \**baro* | father | |
+| \**limi* | child | |
+| \**kotu* | head | |
+| \**sile* | eye | |
+| \**hanu* | hand | |
+| \**ʃuma* | homeward; the past | |
+| \**ʒeli* | outward; the future | |
+| \**ɣoli* | road, route | |
+| \**tamba* | thorn bush | |
+| \**ʒaru* | dust | |
+| \**puda* | water | |
+| \**nihi* | rain | |
+| \**kemir* | charcoal | |
+| \**zelu* | salt | |
+| \**ruɣa* | heat; hot ground | |
+| \**ogi* | sun | |
+| \**dalla* | the great moon; a month | |
+| \**ʃeni* | star | |
+| \**gemmo* | goat (?) | |
+| \**sip-* | go | |
+| \**kol-* | lay, bury | |
+| \**ruk-* | see | |
+| \**bel-* | say | |
+| \**ham-* | eat | |
+| \**dug-* | die | |
+
+**Loans.** In the new land, the daughters took words from the Hirkhē of Branch 16.6 of [[langfam-022s-0566w|Family 16]], such as \**ghazur* (lion, great cat), now *ɣaʒur*, and from the Hunkhē of [[langfam-123n-0948w|Family 80]] and [[langfam-009n-0959w|Family 148]] the names of local plants.
+
+### In the daughters
+
+- **Branch 156.1** (about 21,000 speakers, around 8°N 97°W, thornscrub; guides and charcoal makers) is the farthest outward. It still corrects the homeward bearing by the stars, and has the fullest song of the walk.
+- **Branch 156.2** (about 15,000, around 6°N 96°W) lies beside the Hunkhē of Family 80 and has lost the fusional plural, using their plural word instead.
+- **Branch 156.3** (about 6,000, around 7°N 95°W) borders Branch 16.6. Its \**ʃuma* has drifted to point due east, a slow error that the other branches mock.

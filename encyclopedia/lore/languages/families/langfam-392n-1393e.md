@@ -33,3 +33,174 @@ Family 106 (Mulpik 3) is one of the old families of the [[mulpik]], a survivor o
 
 [[langfam-473n-1479e|Family 30 (Mulpik 1)]] (60 % of its borders), [[langfam-443n-1188e|Family 14 (Nahkhē 1, main)]] (40 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by [[mulpik]] of a steep, rain-soaked coastal range, and it is unrelated to the other Mulpik families, [[langfam-473n-1479e|Family 30]] and [[langfam-468n-1511e|Family 73]]. Mulpik learn speech by exact imitation, so old sounds survive well in the two branches, but much of the vocabulary has been replaced, and the reconstruction is thin in places. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 39°N 139°E |
+| Homeland | temperate rainforest on steep coastal mountains around 800 m, with sea cliffs; very wet; gliding foragers with terrace gardens, cliff towns and shrines on the peaks |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; case suffixes; whistled vowels |
+| Signature | perch honorifics: every verb is said "upward", "level" or "downward", by whether the hearer perches above, beside or below the speaker |
+| Neighbours then | the Mulpik of [[langfam-473n-1479e|Family 30]] to the north, today 60 % of the border; the [[nahkhe]] of the coast below the cliffs, whose speech later became [[langfam-443n-1188e|Family 14]] |
+
+### Sounds
+
+A Mulpik speaks with a beak and a syrinx, the bird's voice-box deep in the chest. A beak has no lips, so, as in Family 30, there are **no labial consonants** and **no rounded vowels**. Family 30 builds its words from six gliding tones and calls; this family has no tones at all. It uses the syrinx differently: every vowel can be **voiced** or **whistled**.
+
+**Consonants.** Sixteen.
+
+| | Alveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|
+| Stop | \**t*, \**d* | \**k*, \**g* | \**q* | \**ʼ* |
+| Affricate | \**ts* | | | |
+| Fricative | \**s* | \**x* | | \**h* |
+| Nasal | \**n* | \**ŋ* | | |
+| Liquid | \**l*, \**r* | | | |
+| Glide | \**y* | | | |
+
+*ʼ* is a glottal stop, *q* a *k* made far back in the throat, and *x* the *ch* of Scottish *loch*.
+
+**Vowels.** Four: *i*, *e*, *a* and *ɨ* (a high central vowel, like the *u* in *put* without rounded lips). Each is either voiced, like a human vowel, or **whistled**: a pure, clear whistle from the syrinx, with no voice behind it, at the vowel's pitch. Whistled vowels are written with a circumflex: *î ê â ɨ̂*. A whistle carries much farther than a voiced vowel, across a ravine or up a cliff face, and humans can whistle only a poor copy.
+
+The contrast is often iconic: \**gatâ* (updraft) has a whistled final vowel, \**gata* (downdraft) a voiced one.
+
+**Syllables.** CV or CVC; a word may end in any consonant but *ʼ*. Stress falls on the first syllable.
+
+### Nouns
+
+Nouns take case suffixes: the subject is unmarked, and the object takes \**-ni*. Place is marked by \**-qe* (at, on), \**-ki* (to) and \**-xa* (from). The plural is \**-re*, and is often left out.
+
+### Verbs
+
+The verb ends in up to three suffixes: aspect, the subject's person, and the address form.
+
+| Slot | Forms |
+|---|---|
+| Aspect | none (ongoing), \**-tɨ* (done), \**-gâ* (to come) |
+| Person | \**-ŋi* (I), \**-si* (you), none (he, she, it), \**-ŋe* (we), \**-se* (you all), \**-ri* (they) |
+| Address | \**-sâ* (upward), \**-ʼa* (level), \**-ra* (downward) |
+
+There is no verb "to be". Its place is taken by \**tal-*, "to perch": \**Haldɨ qaradqe talsâ* "Grandmother is on the cliff", literally "perches on the cliff".
+
+### Perch honorifics
+
+The family's signature is that **every finished sentence is addressed up, across or down**. The last suffix of the verb says where the hearer perches compared with the speaker:
+- **upward** \**-sâ*, to someone above, ends on a whistle, the sound that carries up a cliff;
+- **level** \**-ʼa*, to someone on the same ledge, ends on a catch of the breath;
+- **downward** \**-ra*, to someone below, ends on a low voiced syllable.
+
+The forms began as calls. A Mulpik on a ledge calling to the ledge above whistles, and one calling down drops the voice. In a cliff town the height of a nest is also rank: elders and teachers nest highest, the young and newcomers lowest. So the address forms became honorifics, and they now follow rank even out of sight of any cliff. A speaker addresses an elder upward even when the elder stands below them on the path.
+
+The second person pronoun follows the same rule: \**sɨ̂* (whistled) is "you" said upward, \**sɨ* "you" said level or downward.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ʼin* | \**ʼire* |
+| 2nd | \**sɨ̂* (upward), \**sɨ* (level, downward) | \**sɨ̂re*, \**sɨre* |
+| 3rd | \**ka* | \**kare* |
+
+### Word order
+
+Subject, object, verb, with the address suffix always last. Adjectives and possessors come before the noun. Questions add \**-hɨ* after the address suffix.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Qagrani nistɨŋisâ.* | storm-OBJ see-DONE-1SG-UP | I saw the storm (said to an elder or a teacher). |
+| \**Sɨ qaradni ŋektɨsira.* | you cliff-OBJ climb-DONE-2SG-DOWN | You climbed the cliff (said to a student). |
+| \**Tâlni sentsaki hântini dartɨʼa.* | hermit human-to judgement-OBJ give-DONE-LEVEL | The hermit gave the human a judgement (said to an equal). |
+| \**Haldɨ qaradqe talsâ.* | grandmother cliff-on perch-UP | Grandmother is on the cliff (said to someone of her rank). |
+
+### Speech and use
+
+- **Never speak down to a peak.** Hermits live alone on the summits for decades, and everyone addresses them upward: lords, warriors and their own teachers. Stories of the proud humbled by a Mulpik teacher often turn on a visitor who spoke to a hermit in the level or downward form.
+- **Students.** A newcomer to an order, of any species, is addressed downward and must answer upward. The first time a teacher answers them in the level form marks the end of their first years.
+- **Giving way downward.** When an elder visits a lower ledge, the younger must step lower still, so that the heights match the speech.
+- **No voices.** Unlike their neighbours of Family 30, these Mulpik never quote by imitating someone's voice. To copy a senior's voice is to "speak from their perch", a grave insult. Reported words are retold in the speaker's own voice.
+- **Greeting.** "Are you perched?" (\**Talsisâhɨ?*, perch-2SG-UP-Q, to a senior); the answer is "I perch" in the matching form, \**Talŋiʼa* to an equal.
+
+### Vocabulary
+
+The vocabulary is that of gliders and terrace gardeners on wet, steep mountains above the sea. It has many words for winds, ledges, mist and rain, and none for dry country.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kaleq* | person, a Mulpik | |
+| \**sentsa* | human | "lip-face" |
+| \**dɨsɨr* | Nahkhē | "wet ones" |
+| \**ŋiye* | mother | |
+| \**teki* | father | |
+| \**qaye* | elder sibling | |
+| \**sɨri* | younger sibling | |
+| \**kitsi* | child, fledgling | |
+| \**haldɨ* | grandparent | |
+| \**yaŋe* | spouse, nest-mate | |
+| \**kɨrak* | head | |
+| \**tsaq* | beak | |
+| \**ninɨ* | eye | |
+| \**hɨsi* | ear | |
+| \**lagal* | wing-arm | one word for wing and arm |
+| \**giris* | hand, claw | |
+| \**dɨli* | feather | |
+| \**tsaka* | foot | |
+| \**hâsɨ* | breath | |
+| \**reke* | blood | |
+| \**katɨ* | bone | |
+| \**qarad* | cliff | |
+| \**tâl* | ledge, perch | |
+| \**ŋeldɨ* | mountain | |
+| \**sɨyɨ* | ravine | |
+| \**hendi* | tree | |
+| \**ʼirnɨ* | forest | |
+| \**sâkɨ* | fern | |
+| \**dese* | rain | |
+| \**hɨlɨ* | mist, cloud | |
+| \**sɨ̂ra* | wind | |
+| \**gatâ* | updraft | whistled |
+| \**gata* | downdraft | voiced |
+| \**qagra* | storm | |
+| \**kenaq* | torrent | |
+| \**yaŋal* | sea | |
+| \**dagi* | stone | |
+| \**hɨki* | snow | on the peaks |
+| \**eqâ* | sun | |
+| \**sitêr* | the great moon; a month | |
+| \**sitɨ* | the small moon | |
+| \**tîki* | star | |
+| \**ŋɨrɨ* | night | |
+| \**halê* | day | |
+| \**nesi* | berry | |
+| \**tseki* | seed, grain | |
+| \**ŋatsɨ* | blade | |
+| \**tâlni* | hermit | "perch-keeper" |
+| \**hânti* | judgement | |
+| \**ŋakra* | mountain power, spirit | |
+| \**hêya* | ghost | |
+| \**tal-* | perch; be | |
+| \**nis-* | see | |
+| \**hɨs-* | hear | |
+| \**qen-* | know | |
+| \**sar-* | say | |
+| \**gɨt-* | eat | |
+| \**ʼek-* | drink | |
+| \**dar-* | give | |
+| \**kel-* | take | |
+| \**sâya-* | glide | |
+| \**tetsa-* | fly level | tiring and short |
+| \**ŋek-* | climb | |
+| \**dɨr-* | fall | |
+| \**nɨr-* | sleep | |
+| \**qan-* | die | |
+
+**Loans.** From [[langfam-473n-1479e|Family 30]], its northern neighbour: \**tɤŋ³¹* (terrace field) as \**teŋ*, with *ɤ* heard as *e* and the tone lost. From the Nahkhē of [[langfam-443n-1188e|Family 14]], Branch 106.2 took sea words exactly as they sound, clicks and rounded vowels included, since a Mulpik can copy any sound: \**ǀiku* (fish), \**ǃele* (pearl) and \**tsuwaǃa* (boat). They stand apart as a foreign layer, the only words in the branch with lip-rounding.
+
+### In the daughters
+
+- **Branch 106.1** (about 289,000 speakers, around 39°N 140°E, rainforest and some dry woodland at about 800 m; terrace farmers) kept three address forms but turned the level form into the ordinary one. The upward whistle is now used only to elders, teachers and hermits.
+- **Branch 106.2** (about 96,000, around 39°N 142°E, the wettest coast, with sea cliffs; farmers and cliff fishers) added a fourth address form, "seaward", for the Nahkhē below the cliffs. It is downward in shape, but said with the Nahkhē loan words, and counts as polite.

@@ -33,7 +33,7 @@ Family 238 is an isolate known from its last speaker. Everything known about it 
 | Homeland | a small, hot, wet island of about 1,800 km², with reefs and lagoons; fishing, reef gathering and gardens |
 | Typology | fusional; nominative–accusative; verb–object–subject |
 | Signature | doubly articulated stops (*tp, dp, nm*), made at the lips and the teeth ridge at once |
-| Neighbours then | unknown; no related or neighbouring language survives |
+| Neighbours then | the [[nahkhe]] of [[langfam-050s-1357e|Family 189 (Nahkhē 2)]], in the coral towers off the same island; no related language survives |
 
 ### Sounds
 

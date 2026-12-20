@@ -22,3 +22,71 @@ aliases: [Family 232]
 
 Family 232 (Hemgawi 2) is a language isolate of the [[hemgawi]]: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 352 km².
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. It is spoken by a small colony of [[hemgawi]], the seal people, and is unrelated to the main Hemgawi family, [[langfam-615n-0358e|Family 66]], whose speakers live along the same coasts. Its ancestor, Pre-232, is reached only by internal reconstruction and by comparing the speech of two haul-outs, and reaches back perhaps 1,500 years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-232: perhaps 1,500 years ago, around 55°N 46°E; the language is 9,000 years old or more |
+| Homeland | the rocky shores and skerries of a cool island of scrub and dry woodland; fishing and squid hunting in the sea, gardens and sheep kept ashore with the islanders |
+| Typology | agglutinative and suffixing; nominative–accusative; verb-second |
+| Signature | wronged names: every place and people where Hemgawi were killed for their pelts carries a suffix of wrong, forever |
+| Neighbours then | the islanders of [[langfam-553n-0462e|Family 219]], who share the island; the Hemgawi of [[langfam-615n-0358e|Family 66]] (Branch 66.6) along the nearby coast |
+
+### Sounds
+
+About eighteen consonants: *p t k q*, *b d g*, *s h*, *m n ŋ*, and the rare uvular nasal *ɴ*, made with the back of the tongue against the uvula, as in a hum with the throat closed; *l r*, *w j*, and the glottal stop, written *'*. Six vowels: *a e i o u* and *y* (/ʏ/, as in German *hübsch*), each short or long; long vowels carry a macron (*ā*). The *y* and the verb-second order are shared with Family 219.
+
+### Grammar
+
+**Verb-second.** The finite verb comes second in the main clause, as in Family 219: any one element can come first, and the rest follows the verb. Nouns take \**-r* for the plural, \**-qa* for the object and \**-ne* for place; verbs take \**-ti* (past) or \**-lu* (future), and person endings.
+
+**Wronged names.** The family's signature. Names of places and of peoples carry one of three **standings**, as a suffix before any case ending:
+
+| Standing | Suffix | Used for |
+|---|---|---|
+| Friendly | none | places and peoples at peace with the colony |
+| Unknown | \**-ke* | strangers, and coasts not yet judged |
+| Wronged | \**-'ūn* | every place where Hemgawi were killed for their pelts, and every people who did it |
+
+A wronged name can never lose its suffix. Children learn the wronged places in long songs, a verse for each, and the songs are centuries old. A people can be moved from unknown to friendly, but never from wronged to friendly; the most it can earn is a second suffix, \**-'ūn-sa* "wronged, and mourned with us", given to those who have paid for a killing and joined the laments.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Taŋvala'ūnne ɴukti ōmyr.* | Long.Skerry-WRONGED-at die-PAST grandmother-PL | At Long Skerry (where we were wronged) our grandmothers died. |
+| \**Tavluke tōkti ŋārane.* | human-UNKNOWN come-PAST shore-at | Humans (strangers) came to the shore. |
+
+### Speech and use
+
+A stranger who lands is spoken of with \**-ke* until the colony has watched them through a full great-moon. To drop the wronged suffix from a place, even by a slip, is a betrayal of the dead, and the speaker must sing that place's verse in public. The islanders of Family 219 have always been friendly, and are named bare. The greeting is "is the sea kind?" (\**Hāla ēli?*), answered "kind to us".
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ōru* | person, one of us |
+| \**tavlu* | human |
+| \**hāla* | sea |
+| \**ŋāra* | shore |
+| \**sekko* | skerry |
+| \**daɴa* | pelt |
+| \**ōmy* | grandmother |
+| \**mēja* | mother |
+| \**kina* | pup, child |
+| \**qolu* | fish |
+| \**jēpa* | squid |
+| \**ūɴe* | current |
+| \**baŋi* | lament |
+| \**ɴuk-* | die |
+| \**tōk-* | come |
+| \**sēm-* | dive |
+| \**lū-* | see |
+| \**ēli* | kind, gentle |
+
+### Today
+
+About 500 people speak the language, on the shores of an island around 55°N 46°E. All speak the island language of Family 219 as well, and many also a Family 66 language; from 219 come *hesk* (guest), from \**hesk*, and *tēsa* (barley), from \**tejsa*. Children still learn it at the haul-out, but the colony is very small, and the language is critically endangered.

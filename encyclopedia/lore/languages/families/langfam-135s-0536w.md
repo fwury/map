@@ -33,3 +33,93 @@ Family 160 (Hirkhē 5) is one of the old families of the [[hirkhe]], a survivor 
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (33 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (25 % of its borders), [[langfam-206s-0583w|Family 127 (Talin)]] (18 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (18 % of its borders), [[langfam-022s-0566w|Family 16 (Hirkhē 1, main)]] (7 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more by [[hirkhe]] of the savanna around 14°S 54°W. Its two branches are far apart: one in the savanna near the east coast of Bēsadō, one in the desert far to the south. Hirkhē live about 120 years and their speech changes slowly, so the two branches still share much, and the reconstruction is fairly sure. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 14°S 54°W |
+| Homeland | hot tropical savanna, with patches of desert; farming of grain on the wetter ground, and some herding |
+| Typology | agglutinative and suffixing; tripartite; subject–object–verb; evidentials |
+| Signature | the warmth evidential: "I know it by the warmth left in it", from the Hirkhē's keen sense of heat |
+| Neighbours then | the signing Yappakhkhē of [[langfam-229s-0615w|Family 43]] and the [[talin]] of [[langfam-206s-0583w|Family 127]] to the southwest; other early Hirkhē of the desert |
+
+### Sounds
+
+About twenty consonants, with a retroflex series written with IPA letters: *ʈ ɖ ʂ ʐ ɳ*, made with the tongue tip curled back, beside plain *t d s z n*. The others are *p b k g h m l r j*. Five vowels: *i e a u* and a back *ɑ*, as in *father*, which contrasts with front *a*. Syllables are CV or CVC; stress falls on the root.
+
+### Grammar
+
+**Tripartite alignment.** Three roles have three different marks: the doer of a transitive act takes \**-ʐe*, its object takes \**-ɳi*, and the subject of a verb with no object takes nothing. Few languages on Earth are fully tripartite; Nez Perce is one.
+
+**Verbs** take tense, then an evidential, then person: past \**-ɑm*, future \**-ul*, present unmarked; person \**-n* (I), \**-t* (you), none (he, she, it), \**-nɑ* (we), \**-tɑ* (you all), \**-ri* (they). Order is subject, object, verb, with postpositions.
+
+**Evidentials.** Every statement about the past says how the speaker knows it:
+
+| Evidential | Suffix | Used for |
+|---|---|---|
+| Seen | \**-ʂi* | what the speaker saw |
+| Warmth | \**-ɳɑ* | what the speaker felt in the warmth left behind |
+| Told | \**-ke* | what someone said |
+
+**The warmth evidential.** Hirkhē feel heat as keenly as others feel wind; they move it from their own bodies without thinking, and sense where it lies in the ground, a seat or a body. In the proto-language that sense became a way of knowing. Warm ashes say a fire burned lately; a warm stone says someone sat on it; a warm patch of sand says an animal lay there. The warmth evidential ranks above "told" and, at night, above "seen". In its south Bēsadō setting it is a near relative of the trace and smell evidentials of Family 13 and the Hunkhē, but it rests on a sense only the Hirkhē have.
+
+**Pronouns.** \**ɳe* (I), \**ʈu* (you), \**ha* (he, she, it); plurals add \**-ri*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kaʂu ilo tuʂɑmɳɑ.* | stranger here sit-PAST-WARM | A stranger sat here (I feel the warmth left). |
+| \**ʐomaʐe gɑriɳi kaɖɑmʂi.* | herder-DOER cattle-OBJ drive-PAST-SEEN | The herder drove the cattle (I saw it). |
+
+### Speech and use
+
+- **Do not feel a seat in company.** Testing the warmth of a place someone has just left, in front of them, is like reading their letters. It is done only by trackers, and by elders settling a quarrel.
+- **Warm words.** A warm hand is a sign of fever or anger, and "warm words" are angry ones. A guest's hand is offered cool; a host who finds it warm asks after their health.
+- **The warmth outranks the tale.** In a dispute, "I felt it" (\**-ɳɑ*) beats "I was told" (\**-ke*), and at night it beats "I saw".
+- **Greeting.** Palms are touched, and the greeting is "cool hands" (\**ɖila ʈɑsi*).
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**heɳɖa* | person, a Hirkhē | |
+| \**kaʂu* | stranger | |
+| \**ʐoma* | herder | |
+| \**ɑja* | mother | |
+| \**ʈebu* | father | |
+| \**rine* | child | |
+| \**ʈɑsi* | hand | |
+| \**ʂelu* | eye | |
+| \**ɖila* | cool | |
+| \**ɳuɖa* | warmth | source of \**-ɳɑ* (?) |
+| \**pɑra* | heat, fire | |
+| \**ʂumi* | ash | |
+| \**gɑri* | cattle | |
+| \**teʐa* | grass, savanna | |
+| \**miɳu* | grain | |
+| \**lepɑ* | water | |
+| \**zuri* | rain | |
+| \**kɑlu* | sand | |
+| \**ʈiri* | stone | |
+| \**hɑɳi* | sun | |
+| \**bure* | the great moon; a month | |
+| \**ʐeli* | night | |
+| \**ilo* | here | |
+| \**tuʂ-* | sit | |
+| \**kaɖ-* | drive (beasts) | |
+| \**ʂik-* | see | the seen evidential \**-ʂi* comes from it |
+| \**ɳuk-* | feel warmth | |
+| \**bel-* | say | |
+| \**ham-* | eat | |
+| \**mur-* | die | |
+
+**Loans.** The daughters took farming and herding words from their present neighbours. 160.1 has *pirin* (grain) from Family 13's \**pirin*, and *raʂa* (cow) from Family 1's \**raša*; 160.2 has Family 13's \**mørøk* (cow) as *muruk*.
+
+### In the daughters
+
+- **Branch 160.1** (about 34,000 speakers, around 5°S 40°W, savanna farmers) lies among the farmers of Families 1 and 13. It split the warmth evidential into "warm" (lately) and "cooling" (some hours ago).
+- **Branch 160.2** (about 4,200, around 23°S 56°W, cold and hot desert; herders and foragers) lives where nights are cold. There a resting Hirkhē, drawing heat inward, leaves a ring of frost, and the branch added a **frost evidential**: "a Hirkhē slept here, I know it by the frost".
