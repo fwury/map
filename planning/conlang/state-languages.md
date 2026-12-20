@@ -1536,7 +1536,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Court: 8.1.2, in the chief's council.
 - Chancery: none of its own; the protector's resident keeps registers in 7.1.1, and the caravan registry keeps the only local records.
 - Army: 8.1.2; every adult's month of service is called in the chief's tongue.
-- Liturgy: the Old Caravan Tongue for the sealing formula, contracts in the vernacular (the Mirage Church).
+- Liturgy: the Old Caravan Tongue for the sealing formula (the Mirage Church); the protector's Counting-House registry writes contracts in the vernacular.
 - Trade: a harbour pidgin of 7.1 words on 8.1.2.
 - Note: A small 8.1.2 island under the protection of Polity 6, whose officials speak their own 7.1.1 and deal with the islanders through a harbour pidgin and a few island-born clerks. The islanders hold to the Mirage Church, the faith's homeland church, while the protector keeps a Counting-House registry at the chief's town; so the island seals twice, once in each church's manner.
 - Settled (religions session): the Mirage Church, with a Counting-House registry kept by the protector.
