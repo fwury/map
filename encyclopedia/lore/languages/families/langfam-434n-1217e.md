@@ -506,7 +506,7 @@ Plain *p*, *d* and *k* are untouched, so \**dúre* "healer" and the marker \**-p
 | *Mangu kawapa, mangamy, nóguri.* | pig go-SS sit-SB sleep-PST | The pig went along; then something moved its body and it sat; then it slept. |
 | *Nako nómene kawatonako.* | we.INCL field-LOC go-PRES-1PL.INCL | We (you and I) are going to the field. |
 
-**New words.** From the relic peoples of the lowlands (Families 51 and 168): *tápi* "tree fern" and *olo* "cloud forest". Old words shifted to the mountains: *nywo* (\**hnywo* "snow") is the mist on the peaks, and *gonda* "mountain" also means "the upper valley", where the forest peoples live.
+**New words.** From the relic peoples of the lowlands (Families 51 and 168): *tápi* "tree fern" and *olo* "cloud forest". Old words shifted to the mountains: *nywo* (\**hnywo* "snow") is the mist on the peaks, and *gonda* "mountain" also means "the upper valley", where the forest peoples live. Sub-branch 18.3.1, in the lowlands around 23°N 143°E, also took *buli* "yam" from [[langfam-227n-1425e|Family 51]]'s \**'buli*, without its implosive.
 
 **Speech and use.**
 - **Letting game go.** A hunter who says *-my* of an animal must not kill it, and other hunters will ask, "Did it sit *-my*?" before they share meat.

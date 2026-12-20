@@ -324,7 +324,7 @@ Numbers are given above. There are five colour words. *White*, *black* and *red*
 **Loans.**
 - **From the upland forest peoples** (Family 104's ancestors): \**muyaq* (salt) and \**ʔunu* (woven cloth). Both have *u* where native words have *ə*. Family 104 has only two vowels, but its rounded consonants colour the vowel beside them, and Family 37's speakers heard that colouring as *u*.
 - **From the people of Family 178:** \**tutuq* (a highland tuber), with the same foreign look.
-- **From an early Hirkhē language** (perhaps the forebears of Family 16, or of Family 91): \**šiħis* (obsidian, glassy stone), traded up from the hot lowlands.
+- **From an early Hirkhē language**, most likely the forebears of [[langfam-150s-0568w|Family 91]]: \**šiħis* (obsidian, glassy stone), traded up from the hot lowlands. Proto-91 has \**šiħiš*; the *s* at the end suggests the word came through a lowland dialect that had already lost the difference.
 
 ### In the daughters
 

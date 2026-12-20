@@ -284,7 +284,7 @@ The vocabulary is that of canyon farmers, herders and silk-workers. It has signs
 
 **Five colours.** The colour signs are unusual. Red and yellow share one sign, "warm", while green and blue have separate signs. On Earth, languages almost always split red from yellow before they split green from blue. Scholars link the Yappakhkhē order to their eyes and to their dyeing: their silk is coloured mainly with plant dyes in many greens and blues.
 
-**Borrowed signs.** Sign languages borrow by copying a sign's look, not its sound. The proto-language has signs for neighbouring peoples (above) and a few for desert things learned from the Hirkhē, such as \**hhes*? (salt pan, two edge hands twisting: "heat-flat"). Its own signs travelled further: the two-handed trade form gave signs to every family around it.
+**Borrowed signs.** Sign languages borrow by copying a sign's look, not its sound. The proto-language has signs for neighbouring peoples (above) and a few for desert things learned from the Hirkhē, such as \**hhes*? (salt pan, two edge hands twisting: "heat-flat"). The sign may have gone back and forth: [[langfam-150s-0568w|Family 91]], a Hirkhē family that signs some of its words at midday, uses it as \**HHES*. Its own signs travelled further: the two-handed trade form gave signs to every family around it.
 
 ### In the daughters
 
