@@ -36,3 +36,137 @@ Its expansion reached 410 regions; later expansions took back all but 19 of them
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (46 % of its borders), [[langfam-342n-1059e|Family 115 (Gordër)]] (31 % of its borders), [[langfam-369n-1021e|Family 171 (north Ēkudō lowland relics)]] (21 % of its borders), [[langfam-264n-0991e|Family 10 (north Ēkudō grain farmers)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 149 descends from herders who resettled the high meadows of the north Ēkudō highlands about 8,800 years ago, when that country had stood empty since the Slow Recovery. Their first spread reached far, but later expansions took back almost all of it, and the three branches spoken today are close: they share nearly all their endings and most of their words. As with Family 124, scholars therefore reconstruct a **young proto-language**, spoken by one surviving group about 3,100 years ago, from which today's branches spread again over the meadows and stony uplands west of the first homeland. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 3,100 years ago, around 36°N 104°E; the first spread began 8,800 years ago, around 36°N 111°E |
+| Homeland | high alpine meadow and stony fellfield at about 3,500 m, bitterly cold and very snowy; herding long-haired highland cattle and sheep, moving between summer and winter pastures |
+| Typology | fusional, with stem alternation; nominative–accusative; subject–object–verb |
+| Signature | precedent aspect: every verb says whether the act has been done in this place before, by the speaker's people, or is done here for the first time |
+| Neighbours then | the [[gorder]] ([[langfam-342n-1059e\|Family 115]]), voiceless and stamping, in the foothills to the south and east; [[langfam-369n-1021e\|Family 171]] on the meadows to the west; the uplands of [[langfam-461n-0234e\|Family 1]] and [[langfam-264n-0991e\|Family 10]] beyond |
+
+### Sounds
+
+**Consonants.** Fifteen: *p t k*, *b d g*, *c* (/ts/), *s*, *h*, *m n*, *l r*, *w y*.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t*, \**c* (/ts/) | \**k* | |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Fricative | | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | | |
+| Liquid and glide | \**w* | \**l*, \**r* | \**y* | |
+
+**Vowels.** Five oral vowels, *a e i o u*, and five nasal ones written with a tilde, *ã ẽ ĩ õ ũ*. Nasal vowels carry much of the grammar.
+
+**Syllables and stress.** Syllables are CV or CVC. Stress falls on the last vowel of the stem, and it is the stressed vowel that changes in the stem alternations below.
+
+### Grammar
+
+**Nouns** have endings that fuse case and number:
+
+| | Singular | Plural |
+|---|---|---|
+| Subject | none | \**-ĩ* |
+| Object | \**-t* | \**-tã* |
+| Possessor | \**-r* | \**-rõ* |
+| Place | \**-ce* | \**-cẽ* |
+
+**Verbs** change their stem for two things, and add a fused ending for person and number:
+
+- **Tense** by the final vowel: non-past keeps the root's vowel, past changes it to *o*: \**pela* "pitch (a tent)", past \**pelo*.
+- **Precedent** by nasalising the first vowel. The plain stem is **precedented**: the act has been done here before, by one's own people, and so it is safe. The nasal stem is **first-time**: no one of one's people has done it in this place.
+
+| | Precedented | First-time |
+|---|---|---|
+| Non-past | \**pela* "pitch (as before)" | \**pẽla* "pitch (here for the first time)" |
+| Past | \**pelo* | \**pẽlo* |
+
+Person endings: 1SG \**-k*, 2SG \**-s*, 3SG none, 1PL \**-kõ*, 2PL \**-sõ*, 3PL \**-ĩ*.
+
+The distinction is obligatory on verbs of doing (camping, grazing, cutting, building, burying, crossing a pass), and it is "this place" that counts, so the same act changes form from one valley to the next. Scholars trace it to the resettlement. The first herders came into a land believed to be full of the old dead, and every new act on it was a risk: grazing a meadow no one had grazed, crossing a pass no one had crossed. An act with a precedent had already been allowed by the land; a first act had to be announced to it.
+
+**Pronouns.** \**ãsi* "I", \**tewe* "you", \**ora* "he, she", with plurals \**ãsĩ*, \**tewẽ*, \**orã*: the plural is made by nasalising the last vowel, as in the noun endings.
+
+**Order.** Subject, object, verb; postpositions; possessors and adjectives before the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Sora-ce yube-t pela-k.* | pasture-LOC tent-OBJ pitch.PREC-1SG | I pitch the tent at the pasture (where we have camped before). |
+| \**Sora-ce yube-t pẽla-k.* | pasture-LOC tent-OBJ pitch.FIRST-1SG | I pitch the tent at the pasture (the first of us to camp here). |
+| \**Ruma-tã wari-ce temo-ĩ.* | ox-OBJ.PL pass-LOC drive.PAST.PREC-3PL | They drove the cattle over the pass (by the old way). |
+| \**Sĩ hona, wari-t tẽma-kõ.* | pardon land pass-OBJ cross.FIRST-1PL | Pardon us, land: we are crossing the pass for the first time. |
+
+### Speech and use
+
+- **Asking the land.** A first-time act is announced aloud with \**Sĩ hona*, "pardon, land", before it is done. Once it has been done without harm, the next person uses the plain, precedented stem. Elders keep track of what has a precedent where, and young herders ask them before going into a new valley.
+- **The quiet seasons.** The family's speakers have lived beside the Gordër for as long as they have been on the meadows. The Gordër have no voice and talk by stamping, which they feel through the foot, and they suffer badly from loud noise. In two seasons of the year, by long agreement, herders leave salt at marked stones and keep quiet: no shouting on the slopes, no drums, no splitting wood near the foothills. In those seasons only precedented stems are allowed. No one does anything new.
+- **Naming the Gordër.** They are never named in the quiet seasons, and at other times they are called \**ũpe-rõ*, "of the stamping", rather than by any word that might sound like a curse. Herders believe that a Gordër feels a curse through the ground.
+- **Greeting.** Travellers meeting on a pass ask \**Nĩ-ce pela-s?* "Where do you camp (as before)?", a question about a person's home pastures. Answering with a first-time stem is a way of saying one has been driven from home.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**mena* | person | |
+| \**dobu* | man | |
+| \**keli* | woman | |
+| \**ũri* | child | |
+| \**taba* | father | |
+| \**ĩma* | mother | |
+| \**soto* | sibling | |
+| \**hõdu* | ancestor; the old dead of the land | |
+| \**bure* | head | |
+| \**nika* | eye | |
+| \**luci* | ear | |
+| \**gama* | hand; arm | One word for both |
+| \**pedu* | leg and foot | One word for both |
+| \**rewi* | blood | |
+| \**hona* | land; the land as a power | |
+| \**sora* | pasture | |
+| \**wari* | pass | |
+| \**gẽto* | snowfield | |
+| \**sĩla* | snow | |
+| \**kobe* | stone | |
+| \**ruma* | highland ox | |
+| \**bida* | sheep | |
+| \**yube* | tent | |
+| \**doka* | dung fire | |
+| \**muli* | butter | |
+| \**ũpe* | stamping; the Gordër | |
+| \**hes* | salt | Loan; see below |
+| \**tari* | sun | |
+| \**Ãbo* | the great moon; a month | |
+| \**Lĩcu* | the small moon | |
+| \**cela* | star | |
+| \**hũna* | wind | |
+| \**pela* | pitch (a tent), camp | |
+| \**tema* | drive (a herd), cross | |
+| \**kari* | graze | |
+| \**dube* | cut | |
+| \**wela* | bury | |
+| \**nõsa* | see | |
+| \**luke* | hear | |
+| \**sĩ* | pardon; let it be allowed | |
+| \**nĩ* | what, which, where | |
+| \**gade* | eat | |
+| \**yumo* | drink | |
+| \**biro* | give | |
+| \**kõdi* | die | |
+| \**ita* | one | |
+| \**doba* | two | |
+| \**cẽri* | three | |
+
+**Loans.** Salt came up from the uplands of [[langfam-461n-0234e|Family 1]], and \**xēs* "salt" became \**hes*, the family's only root ending in a consonant. From the [[langfam-264n-0991e|Family 10]] farmers to the south-west came \**me'r* "goat" as \**mere* and \**ta'm* "debt" as \**tame*, "a herd owed in payment".
+
+### In the daughters
+
+- **Branch 149.1** (about 42,000 speakers, around 36°N 103°E, alpine herders) keeps the precedent aspect in full. It has added a third stem, with a nasal on both vowels, for acts done in a place where another people did them before: the land has seen it done, but not by one's own.
+- **Branch 149.2** (about 18,000, around 36°N 106°E, on bare fellfield at 3,800 m, beside the Gordër) gave up herding for hunting and gathering on the stony uplands. It keeps the quiet seasons most strictly, and has developed a whispered form of speech for them, with all nasal vowels made oral.
+- **Branch 149.3** (about 16,000, around 31°N 106°E, on warmer meadows at 2,750 m) lost the nasal vowels, which became oral vowels followed by *n*, and with them the old way of marking precedent. It now marks a first-time act with a particle, \**sin*, from \**sĩ* "pardon".

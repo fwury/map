@@ -22,3 +22,75 @@ aliases: [Family 215]
 
 Family 215 (northwest Ēkudō northern isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 8,663 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by about 2,500 foragers who live at the edge of the inland ice around 67°N 22°E, in the coldest homeland of any language in the batch, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-215, is reached only by internal reconstruction and by comparing its two forms of speech, indoor and outdoor, which preserve different stages of the same words. That reaches back perhaps 2,000 years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-215 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 67°N 22°E |
+| Homeland | the margin of an ice sheet about 360 m high, with a mean yearly temperature near −12 °C and almost no snowfall; hunting wild reindeer and arctic fox at the ice edge, trapping ptarmigan |
+| Typology | fusional; active–stative; subject–object–verb |
+| Signature | the outdoor register: in the open cold, every vowel after a word's first syllable is dropped by rule, leaving long consonant clusters; the full forms are used only indoors |
+| Neighbours then | none by land; the tundra peoples of [[langfam-604n-0294e\|Family 111]] to the south and east |
+
+### Sounds
+
+Seventeen consonants: *p t k*, *b d g*, *v s ș h*, *ț* (/ts/), *m n ŋ*, *l r*, *j*. The comma-below letters give the language its look: *ș* is the *sh* of *ship*, *ț* the *ts* of *cats*. Six vowels: *a e i o u* and *ă*, the neutral vowel of *about*. Indoors, syllables are CV or CVC and stress falls on the first syllable.
+
+### Grammar
+
+**Active and stative endings.** The verb's person ending depends on whether its subject acts on purpose or undergoes something. The endings fuse person with tense: \**-ma* "I (acting), past", \**-mi* "I (acting), present", \**-și* "I (undergoing), past", \**-șu* "I (undergoing), present"; the third person has none. \**velișaro-ma* "I hunted", \**ăvana-și* "I froze".
+
+**The outdoor register.** Outdoors in the deep cold, speakers keep the first syllable of each word whole and drop every later vowel. The rule is applied automatically, as part of the grammar: *velișaro-ma* "I hunted" is *velșrm* outdoors. The endings survive as bare consonants, and since each is distinct, the meaning is kept. Speakers explain it simply: open vowels let the cold into the chest. Indoors, by the fire, every word is said in full, and saying an outdoor form inside is rude, as if the speaker could not wait to leave.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ațuna velișaro-ma.* | fox hunt-1SG.ACT.PAST | I hunted the fox. (indoor form) |
+| \**Ațn velșrm.* | fox hunt-1SG.ACT.PAST | I hunted the fox. (outdoor form of the same sentence) |
+
+### Speech and use
+
+- **Short outside, long inside.** Outdoors, conversation is clipped and practical. Stories, news and courtesy wait for the shelter. A greeting at the door is a single outdoor word, \**Kivrș*, from indoor \**kivareșu*, "you are cold"; once inside, the full greeting is repeated.
+- **Children's speech.** Small children are taught indoor forms first and learn the outdoor rule as they begin to go out hunting. A child who speaks in outdoor forms indoors is told to "come in".
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ăbelu* | person |
+| \**tomira* | man |
+| \**sela* | woman |
+| \**puri* | child |
+| \**gavo* | head |
+| \**miri* | eye |
+| \**dolu* | hand |
+| \**ținaru* | blood |
+| \**kivăra* | wild reindeer |
+| \**ațuna* | arctic fox |
+| \**ropa* | ptarmigan |
+| \**iruva* | ice sheet |
+| \**sima* | snow |
+| \**nolu* | wind |
+| \**hela* | sun |
+| \**Ruva* | the great moon; a month |
+| \**Ițe* | the small moon |
+| \**bori* | fire |
+| \**ședu* | snow shelter |
+| \**velișaro-* | hunt |
+| \**ăvana-* | freeze, be cold (stative) |
+| \**kivare-* | be cold (of a person) |
+| \**laso-* | see |
+| \**moți-* | eat |
+| \**dura-* | die |
+| \**unu* | one |
+| \**teva* | two |
+
+**Loans.** From [[langfam-604n-0294e|Family 111]]'s \**kivra* "wild reindeer" came \**kivăra*, with a vowel inserted to fit the language's syllables. From the Lamhankhē of [[langfam-486n-0245e|Family 22]], to the south, came \**hwalm* "wolf", as *valam*.
+
+### Today
+
+The language (215.1, about 2,500 speakers) is spoken in small camps along the ice edge. Both registers are alive, and the outdoor forms have begun to replace the indoor ones among young hunters, who spend more time outside. Most speakers also know a language of Family 111 or Family 22. The language is endangered by its small number of speakers, but children still learn it.

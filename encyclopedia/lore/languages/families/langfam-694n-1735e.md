@@ -28,3 +28,86 @@ Family 186 (northeast Ēkudō island relics) is one of the old families of human
 |---|---|---|---|
 | 186.1 | 12,000 | 66°N 176°W | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+Family 186 is a relic of the older mosaic, 9,000 years old or more, kept on a cold island and the facing shore at the north-eastern edge of Ēkudō. Only one language survives, so its ancestor is reached as for an isolate: by internal reconstruction and by comparing dialects. The picture reaches back perhaps 2,500 years, and older stages are guesswork. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | perhaps 2,500 years ago; the family is a survivor of 9,000 years or more, around 69°N 174°E |
+| Homeland | treeless tundra and stony fellfield on a low island and its facing coasts, with sea ice for most of the year; hunting seals and walrus at the ice edge, fishing, birding on the cliffs |
+| Typology | agglutinative and suffixing; ergative, also in its syntax, with an antipassive; subject–object–verb |
+| Signature | ice tenses: the past is "fast ice" (solid, certain), the present "floe" (drifting), the future "open water" (where one cannot stand), and a guess is "rotten ice" |
+| Neighbours then | none known by land; later the herders of [[langfam-612n-1340e\|Family 31]] on the mainland coasts |
+
+### Sounds
+
+Sixteen consonants: *p t k q ɢ*, *m n ŋ*, *s x h*, *l ʟ r*, *w y*. The look comes from two rare sounds written with small capitals: *ʟ*, a **velar lateral**, an *l* made with the back of the tongue against the soft palate, and *ɢ*, a voiced *q* made at the uvula. Four vowels, *a e i u*. Syllables are CV or CVC; stress falls on the first syllable.
+
+### Grammar
+
+**Ergative case and ergative syntax.** The doer of a transitive act takes \**-ɢe*; the object and the subject of an intransitive verb are unmarked. The language is ergative in its syntax too: when two clauses are joined and a noun is left out of the second, it must be the unmarked one. To say "the man speared a seal and went home", where the man is the doer in the first clause, the first verb must be made intransitive with the **antipassive** \**-ʟi*. The man is then unmarked, and the seal moves to the oblique case \**-mi*.
+
+**Ice tenses.** Tense suffixes are the words for kinds of ice:
+
+| Suffix | Ice | Tense |
+|---|---|---|
+| \**-tuʟa* | fast ice, frozen to the shore | past, certain |
+| \**-iɢu* | drifting floe | present, going on |
+| \**-sana* | new thin ice | about to happen, just begun |
+| \**-maqe* | open water | future, not yet certain |
+| \**-xeʟi* | rotten spring ice | something heard or guessed, not seen |
+
+Speakers on the ice judge every step by these five states, and the tense system lays the same judgement on time. The future is open water, because no one can yet stand on it.
+
+**Pronouns.** \**ŋa* "I", \**ti* "you", \**si* "he, she", with plural \**-ʟu*. **Order.** Subject, object, verb; clauses are joined by \**-ŋa* "and then" on the earlier verb.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Suŋa-ɢe ʟemi tiqi-tuʟa.* | man-ERG seal spear-PAST | The man speared the seal. |
+| \**Suŋa ʟemi-mi tiqi-ʟi-ŋa, ika-tuʟa.* | man seal-OBL spear-ANTIP-AND.THEN go.home-PAST | The man speared a seal and went home. |
+| \**Ŋa ika-maqe.* | 1SG go.home-FUT | I may go home. (open water: not yet sure) |
+
+### Speech and use
+
+- **Speaking of the future.** A plan said in the open-water future is modest and safe. To say it in the fast-ice past, "I went home" of tomorrow, is a vow, and to break it is shameful. Hunters never speak of the next day's catch except in the open-water future.
+- **Rotten ice for news.** News from another camp is always told in \**-xeʟi*, even when it is surely true. To tell it in the fast-ice past claims one saw it, and a false claim of this kind is the worst kind of lie.
+- **Waiting.** Silence is normal in company; someone entering a house sits a while before speaking, and the host speaks first.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**suŋa* | man; person |
+| \**apke* | woman |
+| \**milu* | child |
+| \**tuqe* | head |
+| \**neɢa* | eye |
+| \**kapu* | hand |
+| \**ʟemi* | seal |
+| \**puɢan* | walrus |
+| \**yaqu* | bird |
+| \**teʟa* | sea ice |
+| \**muxi* | snow |
+| \**sapi* | sea |
+| \**ɢuli* | cliff |
+| \**tiqi* | spear; to spear |
+| \**ika* | go home |
+| \**wale* | see |
+| \**neʟu* | eat |
+| \**raku* | die |
+| \**xumi* | sun |
+| \**Telu* | the great moon; a month |
+| \**Liqi* | the small moon |
+| \**ʟapa* | lamp, fire |
+| \**esi* | one |
+| \**maɢa* | two |
+
+**Loans.** From the [[langfam-612n-1340e|Family 31]] herders of the mainland came \**qal̓* "sled", as *qaʟa*, the glottalised *l̓* heard as the velar lateral, and \**qax̌* "dog", as *qaxa*.
+
+### Today
+
+The language (186.1, about 11,500 speakers, around 66°N 176°W) has an island dialect and a mainland dialect. The island dialect keeps all five ice tenses; the mainland dialect, among Family 31 herders, has merged \**-sana* into \**-maqe*. Most adults also speak a Family 31 language. Children still learn the language, but fewer hunt on the ice, and young speakers use the ice tenses without knowing the ice words they come from.

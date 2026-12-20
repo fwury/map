@@ -22,3 +22,84 @@ aliases: [Family 208]
 
 Family 208 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 3,177 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It has survived from the mosaic of 9,000 years ago or more on a desert island around 8.5°N 76°E, one of three nearby islands whose languages (Families 208, 224 and 225) are unrelated. Its ancestor, Pre-208, is reached only by internal reconstruction and by comparing the speech of the island's two harbours, a shallow picture of perhaps 1,500 years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-208 perhaps 1,500 years ago; the language is a survivor of 9,000 years or more, around 8.5°N 76°E |
+| Homeland | a hot, flat desert island with almost no rain; fishing, turtle-catching, salt-making in pans on the shore, a few wells |
+| Typology | templatic (root-and-pattern); nominative–accusative; verb–subject–object |
+| Signature | the stranger register: a form of the language without patterns, used with every outsider, so that the real grammar is never learned by them |
+| Neighbours then | no land neighbours; the islanders of [[langfam-094n-0750e\|Family 224]] and [[langfam-037n-0764e\|Family 225]] by sea, and passing traders |
+
+### Sounds
+
+Nineteen consonants, among them four **emphatics**, said with the back of the tongue pulled toward the throat and written with a dot below: *ṭ ḍ ṣ ẓ*. The others are *b t d k ʔ*, *f s z h*, *m n*, *l r*, *w y*. Three vowels, *a i u*, short or long (*aa*). Stress falls on the last long vowel, or else on the first syllable.
+
+### Grammar
+
+**Roots and patterns.** Most roots are three consonants, and the vowels between them carry the grammar. From *k-ṣ-l* "catch (fish)":
+
+| Pattern | Form | Meaning |
+|---|---|---|
+| CiCaaC | \**kiṣaal* | caught (finished) |
+| CuCCa | \**kuṣla* | is catching |
+| CuCiiC | \**kuṣiil* | fisher |
+| CaCCuu | \**kaṣluu* | fishing ground |
+
+The verb comes first, then the subject, then the object: \**Kiṣaal ḍiima ṭilaf* "the woman caught a fish". When the subject is a pronoun it is a suffix on the verb: \**kiṣaal-ni* "I caught".
+
+**The stranger register.** With anyone not born on the island, speakers use a second form of the language. It has no patterns: each root is said in one fixed shape, CaCC, and grammar is carried by the particles \**kaa* "done" and \**muu* "not yet", and by subject–verb–object order. A trader can learn it in a season and get along well. But it is a deliberate wall: islanders never use the patterns with outsiders, and teaching them to one is a serious offence. Children learn the stranger register at about seven, as the way to speak "to boats". Scholars think the custom is one reason the language has survived among its larger neighbours: outsiders could trade with the island without ever learning enough to settle on it.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kiṣaal ḍiima ṭilaf.* | catch.FIN woman fish | The woman caught a fish. (ordinary speech) |
+| \**Ḍiima kaṣl ṭilaf kaa.* | woman catch fish DONE | The woman caught a fish. (stranger register) |
+
+### Speech and use
+
+- **Who is a stranger.** A spouse from another island speaks the stranger register at first and is taught the patterns only after the birth of a first child. Until then they are greeted with \**Ẓuum*, "guest", and after it with the island greeting.
+- **Water.** Water from the wells is asked for, never taken. The request is one word in the ongoing pattern, \**Nuẓfa?* "(may I be) drinking?", and the answer is the same root in the finished pattern, \**Niẓaaf*, "drunk", that is, "yes".
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**hurṣa* | man |
+| \**ḍiima* | woman |
+| \**biiẓu* | child |
+| \**ẓuum* | guest, stranger |
+| \**raḍf* | head |
+| \**ṭaana* | eye |
+| \**dumṣ* | hand |
+| \**ṭilaf* | fish |
+| \**hidaab* | turtle |
+| \**ʔulṭa* | sea |
+| \**ʔamṭu* | water |
+| \**minzu* | well |
+| \**ṣaawi* | salt |
+| \**ṭuffa* | sand |
+| \**ʔiiẓa* | sun |
+| \**Ṣaruu* | the great moon; a month |
+| \**Kilaaz* | the small moon |
+| \**ḍuuli* | fire |
+| \**wiḍam* | house |
+| \**k-ṣ-l* | catch fish |
+| \**n-ẓ-f* | drink |
+| \**r-f-ḍ* | see |
+| \**t-z-m* | come |
+| \**m-ḍ-l* | eat |
+| \**h-f-n* | die |
+| \**wiṣ* | one |
+| \**zulf* | two |
+
+**Loans.** None can be traced to a large family. A few sea words are shared with the neighbouring islands, such as 224's word for the flying fish, but which way they went is unknown.
+
+### Today
+
+The language (208.1, about 4,600 speakers) is spoken at the island's two harbours. The stranger register is still taught, and traders who have dealt with the island for decades often believe it is the whole language. Nearly all adults also speak the traders' languages. Children learn the island speech first, and the language is not under immediate threat.

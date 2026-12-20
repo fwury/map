@@ -22,3 +22,86 @@ aliases: [Family 225]
 
 Family 225 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,734 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by about 1,300 fishing people on a dry island of thornscrub around 3.7°N 76°E, south of the islands of Families 208 and 224, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-225, is reached only by internal reconstruction and by comparing the speech of its three fishing villages, a shallow picture of perhaps 1,500 years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-225 perhaps 1,500 years ago; the language is a survivor of 9,000 years or more, around 3.7°N 76°E |
+| Homeland | a hot, low island of thornscrub with a fringing reef; diving for shellfish and fish, line fishing from canoes |
+| Typology | isolating; active–stative; subject–verb–object |
+| Signature | breath reckoning: time, depth and distance are counted in held breaths, and \**haa* "breath" is the language's one measure word |
+| Neighbours then | no land neighbours; the islanders of [[langfam-085n-0764e\|Family 208]] and [[langfam-094n-0750e\|Family 224]] by sea |
+
+### Sounds
+
+Fourteen consonants: *p t k ʔ*, *m n ŋ*, *s h*, *l r*, *w y*, and *b*. Five vowels, *a e i o u*, short or long; long vowels are written double (*aa*). Syllables are CV or CVV, with *ŋ* allowed at the end; stress falls on the first syllable.
+
+### Grammar
+
+**Isolating.** Words do not change. The order is subject, verb, object; tense is shown by particles before the verb, \**ʔaa* "already" and \**po* "will".
+
+**Active and stative subjects.** The language has two sets of pronouns. The **active** set is used for someone who acts on purpose, the **stative** set for someone to whom something happens:
+
+| | Active | Stative |
+|---|---|---|
+| I | \**ŋo* | \**mii* |
+| you | \**ta* | \**kaa* |
+| he, she | \**ni* | \**hee* |
+
+A noun subject that acts on purpose is introduced by \**ʔe*; one that undergoes takes nothing. \**Ŋo luu* "I dived", but \**mii mapu* "I fainted (underwater)".
+
+**Breath reckoning.** Divers measure everything in held breaths. \**Haa* "breath" is used after numbers for time (how long a dive lasted, how long one waited), for depth (how many breaths it takes to reach the bottom) and for distance (how far one can swim underwater). It is the only measure word in the language: the day is not divided into hours, and a long wait is "fifty breaths". A diver's standing in the village is said in breaths: a "seven-breath man" or "seven-breath woman" is someone who can reach a seven-breath depth.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋo ʔaa luu pooki haa.* | 1SG.ACT already dive three breath | I dived to three breaths' depth. |
+| \**ʔe Kaaro tiŋa wuuŋa peŋe haa.* | ACT Kaaro wait canoe five breath | Kaaro waited five breaths for the canoe. |
+
+### Speech and use
+
+- **Requests in one breath.** A request should be short enough to make "in one breath". A long request is felt as pressure, and is answered with silence.
+- **Silence at sea.** On the reef, divers do not speak between dives; they count breaths by tapping fingers on the canoe's side, and the tapping is a code of its own.
+- **Death.** A death is told with \**Ni haa ʔoti*, "their breath is out", and in mourning the dead person's number of breaths is announced as their praise.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**yeele* | person |
+| \**baku* | man |
+| \**nuume* | woman |
+| \**kiʔi* | child |
+| \**pasu* | head |
+| \**miro* | eye |
+| \**haa* | breath; a held breath as a measure |
+| \**rooku* | chest, lungs |
+| \**wuuŋa* | canoe |
+| \**riipo* | reef |
+| \**hiiŋa* | sea |
+| \**soku* | fish |
+| \**kooŋe* | shellfish |
+| \**tepi* | thornbush |
+| \**ʔaasa* | sun |
+| \**Meela* | the great moon; a month |
+| \**Pili* | the small moon |
+| \**luu* | dive |
+| \**mapu* | faint, black out |
+| \**tiŋa* | wait |
+| \**ʔoti* | go out, end |
+| \**nene* | see |
+| \**hoʔa* | eat |
+| \**ʔiiŋ* | one |
+| \**weʔo* | two |
+| \**pooki* | three |
+| \**peŋe* | five |
+
+**Loans.** None can be traced to a large family. Many reef-fish names are shared with Family 208's island, in both directions.
+
+### Today
+
+The language (225.1, about 1,300 speakers) is spoken in three villages. Diving is still the island's living, and breath reckoning is in full use, though traders' hours are now known too. Most adults also speak a trade language of the mainland coasts. The language is endangered by its small size, but children still learn it.

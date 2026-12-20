@@ -36,3 +36,94 @@ Its expansion reached 422 regions; later expansions took back all but 12 of them
 
 [[langfam-451s-0383e|Family 216 (island isolate)]] (70 % of its borders), [[langfam-070n-0098w|Family 34 (island seafarers)]] (30 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 167 has the strangest map of any family in the batch. Its proto-language was spoken about 5,400 years ago by seafarers in the warm central sea, around 6°N 9°E, and their canoes carried it to hundreds of islands. Then Family 34's voyagers spread over the same sea and replaced it almost everywhere. Its only survivors are three small communities on the ice-bound coasts of the far south, between 55°S and 80°S, where no one followed them. The proto-language is reconstructed from these three; their shared words for tropical things (palms, turtles, coral), which none of them has seen for thousands of years, show where it began. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,400 years ago, around 6°N 9°E |
+| Homeland | warm islands and reefs of the central sea; fishing, gardens of tubers and palms, long canoe voyages |
+| Typology | isolating; ergative, marked by a particle; verb–object–subject |
+| Signature | even words: every word has an even number of syllables, a rule taken from paddling chant; short roots are filled out with an echo syllable |
+| Neighbours then | the island and coast peoples of the central sea, probably early branches of [[langfam-461n-0234e\|Family 1]]; [[langfam-070n-0098w\|Family 34]] arose two thousand years later |
+
+### Sounds
+
+Ten consonants, *p t k*, *m n*, *s h*, *l*, *w y*, and four vowels, *a e i o*. Syllables are strictly CV, and stress falls on the first syllable of each pair. The family's look comes from the **echo syllable**: a root with an odd number of syllables copies its last syllable to make the count even, and the copied vowel is written with a grave accent. So the root *ki* "go" is always \**kikì*, and *tamoli* "outrigger" is \**tamolilì*. The echo syllable is unstressed and short.
+
+### Grammar
+
+**Even words.** Every word, root or particle, has two or four syllables. Scholars explain the rule by paddling: the canoe songs of the family set one syllable to each half-stroke, and a word that ended mid-stroke was felt as a missed stroke. The rule spread from chant to all speech, and it is the one thing every branch has kept.
+
+**Isolating grammar.** Words never change. Grammar is carried by order and by two-syllable particles:
+
+| Particle | Meaning | Place |
+|---|---|---|
+| \**hapa* | past | before the verb |
+| \**time* | future | before the verb |
+| \**nehe* | ergative: marks the doer of a transitive act | before the doer |
+| \**sopo* | to, toward | before a noun |
+| \**mewe* | at, on | before a noun |
+| \**kele* | question | end of the sentence |
+
+**Order and alignment.** The verb comes first, then the object, then the subject: \**Hapa sesè tale nehe wane nana* "the man speared the fish" (on \**nana*, see below). The doer of a transitive act takes \**nehe*; the subject of an intransitive verb and the object take nothing. Pronouns are \**awa* "I", \**imo* "you", \**ele* "he, she", \**awawà* "we", \**imomò* "you all", \**elelè* "they": the plural is made by the echo syllable.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Hapa kikì wane nana.* | PAST go man so | The man went. (*nana* makes the word count even) |
+| \**Hapa sesè tale nehe wane nana.* | PAST spear fish ERG man so | The man speared the fish. |
+
+### Speech and use
+
+- **Odd speech is unlucky.** A sentence should also have an even number of words. A speaker who notices an odd count adds the filler \**nana*, "so", at the end. Leaving a sentence odd on a voyage was believed to unbalance the canoe.
+- **Pairs.** Requests and gifts are made in pairs: two fish, two words of thanks, two greetings. The standard greeting is a pair of questions, \**Kikì sopo hewa kele? Hapa mewe hewa kele?* "Going to where? Been at where?", each four words long
+- **The steerer speaks last.** In a canoe, the steerer closes every exchange, and the last word of an argument belongs to whoever sits at the stern.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**wane* | man; person | |
+| \**lise* | woman | |
+| \**pipì* | child | Root *pi* |
+| \**heka* | father | |
+| \**yewe* | mother | |
+| \**kolo* | head | |
+| \**leno* | eye | Survives only in 167.2; the others replaced it |
+| \**sasà* | hand | Root *sa* |
+| \**hene* | blood | |
+| \**wasa* | canoe | |
+| \**tamolilì* | outrigger | |
+| \**pewa* | paddle; to paddle | |
+| \**tale* | fish | |
+| \**hoso* (?) | turtle | Recorded as *hoso* in 167.3 and *hono* in 167.1, now for any large sea animal; the proto-form is uncertain |
+| \**kapi* | coral | Means "sea ice" in all three branches |
+| \**neme* | palm tree | Means "mast" in 167.1 |
+| \**hesa* | sea | |
+| \**lapa* | swell | |
+| \**itakakà* | island | Root *itaka* |
+| \**lewa* | sun | |
+| \**Moma* | the great moon; a month | |
+| \**Titì* | the small moon | |
+| \**pohe* | star | |
+| \**sesè* | spear; to spear | |
+| \**kikì* | go | |
+| \**yeye* | come | |
+| \**nono* | see | |
+| \**kaka* | eat | |
+| \**sile* | sing | |
+| \**ewa* | one | |
+| \**seso* | two | |
+| \**hewa* | where | |
+
+**Loans.** The proto-language's own loans are unknown. Its daughters took a few words from [[langfam-070n-0098w|Family 34]], the seafarers who replaced it: \**ɗáwu* "swell" became *tawo* in 167.1, and \**ɗalú* "rope" became *talo* in all three; both were already two syllables long, and both lost their *u*, a vowel the family lacks.
+
+### In the daughters
+
+- **Branch 167.1** (about 22,000 speakers, around 68°S 102°E, on a coast of fellfield and ice) is the largest. Its speakers hunt seals and seabirds along the ice edge. Old tropical words were turned to new things: \**kapi* "coral" is now sea ice, \**neme* "palm" is the mast, and snow is *selo pipì*, "sea-salt's child".
+- **Branch 167.2** (about 5,100, around 56°S 57°E, at the foot of glaciers on a wetter, milder coast) keeps a few herds of hardy sheep brought by later traders. It alone keeps \**leno* "eye".
+- **Branch 167.3** (about 1,250, around 80°S 3°E, on a polar desert coast with almost no snowfall, fishing through the ice) is the most remote language of the family, and perhaps of the world. Its speakers have extended the even rule to sentences: every sentence has four words, padded with \**nana* where needed.

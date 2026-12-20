@@ -33,3 +33,92 @@ Family 171 (north Ēkudō lowland relics) is one of the old families of humans, 
 
 [[langfam-363n-1106e|Family 149 (island resettlers)]] (53 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (47 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 171 is a relic of the older mosaic, 9,000 years old or more, still spoken on the high meadows of the north Ēkudō highlands at about 3,600 m. Its two branches are small and close together, and both have borrowed heavily from Family 149, whose resettlers surrounded them 8,800 years ago. The reconstruction is reliable for the sounds, the case endings and the herders' vocabulary, and thin elsewhere. Doubtful forms are marked (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 37°N 102°E |
+| Homeland | high alpine meadow at about 3,600 m, with stony fellfield above; bitter cold and heavy snow; herding long-haired highland cattle |
+| Typology | agglutinative and suffixing; tripartite; subject–object–verb |
+| Signature | coat words: the colour terms are the names of herd coats, nine of them, with a set of pattern words, and every animal is known by its coat |
+| Neighbours then | the [[gorder]] ([[langfam-342n-1059e\|Family 115]]) in the foothills to the south-east; the isolate [[langfam-351n-1063e\|Family 239]]; from 8,800 years ago the resettlers of [[langfam-363n-1106e\|Family 149]] |
+
+### Sounds
+
+Seventeen consonants: *p t k q*, *b d*, *s ħ ʕ h*, *m n*, *l r*, *w y*. The pharyngeals give the family its look: *ħ* is a hoarse *h* squeezed in the throat, *ʕ* its voiced partner, a sound like a gulp. *q* is a *k* made at the uvula. Five vowels, *a e i o u*, which are pulled back and lowered next to *ħ*, *ʕ* and *q*. Syllables are CV or CVC; stress falls on the first syllable.
+
+### Grammar
+
+**Tripartite case.** Each of the three main roles has its own form. The subject of an intransitive verb has no ending; the doer of a transitive act takes \**-qa*; the object takes \**-ʕi*. So "the black one ran off" is \**ħalu pino-ri*, but "the man milked the black one" is \**ʕalo-qa ħalu-ʕi saqe-ri*. Other cases: locative \**-de*, ablative \**-mos*, genitive \**-n*. Plural \**-ħe*.
+
+**Verbs** take tense and person suffixes: past \**-ri*, future \**-was*; 1SG \**-ma*, 2SG \**-tu*, 3SG none.
+
+**Coat words.** The family has no abstract colour words. Its colour terms are herders' names for coats:
+
+| Coat | Meaning | Also used for |
+|---|---|---|
+| \**ħalu* | black | night, deep water |
+| \**tiri* | white | snow, cloud |
+| \**soqa* | red-brown | blood, fire, autumn grass |
+| \**ʕame* | dun, yellowish grey | dry grass, sand |
+| \**pelo* | ash-grey | stone, rain sky |
+| \**nuʕa* | black with a white face | the half moon |
+| \**kasi* | piebald, black and white in patches | snow patches on rock |
+| \**mirħo* | brindled, striped | a hillside of scree |
+| \**dalu* | roan, white hairs through red | dawn |
+
+Pattern words are added after them: \**-tes* "with a blaze", \**-wiq* "with white feet", \**-ħun* "with a dark stripe down the back". Every animal is named by its coat and patterns (\**soqa-wiq* "red with white feet"), and a herder can describe any colour in the world by comparison with one. There is no word for green or blue: grass is "grass-coloured", the sky \**pelo* or \**tiri*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ħalu pino-ri.* | black.coat run-PAST | The black one ran off. |
+| \**ʕalo-qa soqa-wiq-ʕi saqe-ri.* | man-ERG red.coat-WHITE.FEET-OBJ milk-PAST | The man milked the red one with white feet. |
+
+### Speech and use
+
+- **Animals are not named like people.** Giving a herd animal a person's name is believed to give it a person's ghost, which will haunt the herd when it is slaughtered. Its coat is its name.
+- **Praise by coat.** Praising someone's herd is done by listing coats, never by counting animals, since a counted herd is believed to shrink. A guest who says "you have nine coats" pays the highest compliment.
+- **The quiet seasons.** Like their Family 149 neighbours, the herders keep quiet in two seasons of the year and leave salt for the Gordër. In those seasons a soft speech without pharyngeals is used, said to be "kind to the ground".
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ʕalo* | man; person |
+| \**teħi* | woman |
+| \**muqa* | child |
+| \**abo* | father (?) |
+| \**ʕene* | mother |
+| \**qoru* | head |
+| \**ħiti* | eye |
+| \**bame* | hand |
+| \**sowu* | blood |
+| \**ħoba* | highland ox |
+| \**tomur* | herd |
+| \**diħa* | pasture |
+| \**ħome* | snow |
+| \**qaser* | stone |
+| \**ʕure* | sun |
+| \**Tiħa* | the great moon; a month |
+| \**Mili* | the small moon |
+| \**nase* | star |
+| \**kel* | fire |
+| \**pino* | run |
+| \**saqe* | milk |
+| \**ħadi* | see |
+| \**tumu* | eat |
+| \**sila-* | die |
+| \**qiw* | one |
+| \**ħaʕu* | two |
+
+**Loans.** From [[langfam-264n-0991e|Family 10]] came \**me'r* "goat", as \**meʕre*, its glottal stop heard as *ʕ*. From [[langfam-461n-0234e|Family 1]] came \**sartʰ* "village", as \**sarte*, "winter camp of stone huts".
+
+### In the daughters
+
+- **Branch 171.1** (about 17,000 speakers, around 36°N 102°E, alpine herders) keeps all nine coats and the pattern words, and has taken Family 149's precedent aspect as a set of particles.
+- **Branch 171.2** (about 4,500, around 36°N 103°E, on stony fellfield at 3,900 m, no longer herders) still uses the coat words as its colour terms, though its speakers keep no herds. Children learn \**nuʕa* "black with a white face" from the moon, not from any animal.

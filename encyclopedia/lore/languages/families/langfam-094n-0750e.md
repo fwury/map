@@ -22,3 +22,75 @@ aliases: [Family 224]
 
 Family 224 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,444 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by about 1,600 people on a desert island around 9.4°N 75°E, close to the islands of Families 208 and 225, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-224, is reached by internal reconstruction, and here internal reconstruction has an unusual witness: the speech of children, which keeps two sounds that adults have lost. The picture reaches back perhaps 2,000 years. Reconstructed forms are marked with an asterisk and given in their adult form, with the child form where it differs.
+
+| | |
+|---|---|
+| Spoken | Pre-224 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 9.4°N 75°E |
+| Homeland | a hot, low desert island with very little rain; fishing, collecting shellfish and seabirds' eggs, catching flying fish by torchlight |
+| Typology | agglutinative and suffixing; nominative–accusative; verb–subject–object |
+| Signature | two sound systems by age: the upper front teeth are knocked out when a person comes of age, and adults have no *s* or *f*, saying *lh* and *p* instead; children keep them |
+| Neighbours then | no land neighbours; the islanders of [[langfam-085n-0764e\|Family 208]] and [[langfam-037n-0764e\|Family 225]] by sea |
+
+### Sounds
+
+Adults have fourteen consonants: *p t k*, *b d g*, *m n ŋ*, *lh* (/ɬ/, the Welsh *ll*), *h*, *l r*, *w y*. Children have two more, *s* and *f*. Five vowels, *a e i o u*. Syllables are CV; stress falls on the first syllable.
+
+**Why two systems.** At the coming-of-age rite, at about fourteen, the two upper front teeth are knocked out. Without them, *s* and *f* cannot be made: *s* turns into the lateral *lh*, and *f* into *p*. Children say \**sakiwa* "flying fish" and \**fema* "woman"; adults say \**lhakiwa* and \**pema*. Since the rule is regular, children's speech preserves the older sounds. It shows, for instance, that adult \**pema* "woman" once had *f*, while \**pale* "stone" always had *p*, because children say \**pale* too.
+
+### Grammar
+
+The verb comes first, then the subject, then the object. The verb takes suffixes for tense, \**-ne* past and \**-ka* future, and for the person of a pronoun subject, \**-o* I, \**-e* you. The object takes \**-ti* when it is a person; things are unmarked. Places take \**-ra* "at" and \**-nu* "from". Plurals are made by doubling the first syllable: \**pema* "woman", \**pepema* "women".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Lhiwa-ne pema lhakiwa.* | catch-PAST woman flying.fish | The woman caught a flying fish. (adult speech) |
+| \**Siwa-ne fema sakiwa.* | catch-PAST woman flying.fish | The woman caught a flying fish. (the same, said by a child) |
+
+### Speech and use
+
+- **Sounds mark age.** Adults never use *s* or *f*, even when they still could, and children use them until the rite. An adult who keeps their teeth, from illness or absence at the time of the rite, learns to say *lh* and *p* anyway.
+- **Talking to babies.** Adults use child sounds only when talking to small children, as a kind of baby talk. Using them to another adult is a crude joke, calling them a child.
+- **Strangers.** Foreigners, who speak with *s* and *f*, are said to "talk like children", and until they have lived a year on the island they are addressed with the plain, unhonoured pronoun used for the young.
+
+### Vocabulary
+
+| Adult form | Child form | Meaning |
+|---|---|---|
+| \**muna* | | person |
+| \**doka* | | man |
+| \**pema* | \**fema* | woman |
+| \**lhiri* | \**siri* | child |
+| \**kodu* | | head |
+| \**lhene* | \**sene* | tooth |
+| \**kileba* | | eye |
+| \**puhu* | \**fuhu* | hand |
+| \**lhakiwa* | \**sakiwa* | flying fish |
+| \**rago* | | fish |
+| \**pale* | | stone |
+| \**wamo* | | sea |
+| \**lhowe* | \**sowe* | reef |
+| \**hulha* | \**husa* | sand |
+| \**biro* | | torch, fire |
+| \**tuho* | | sun |
+| \**Tepo* | | the great moon; a month |
+| \**Lhoki* | \**Soki* | the small moon |
+| \**lhiwa* | \**siwa* | catch |
+| \**pori* | \**fori* | knock out |
+| \**neta* | | see |
+| \**hamu* | | eat |
+| \**wela* | | die |
+| \**pulhi* | \**fusi* | come of age |
+| \**teku* | | one |
+| \**dalo* | | two |
+
+**Loans.** None from a large family. The word \**lhakiwa* is shared, in local forms, with the neighbouring island of Family 208; which island first had it is not known.
+
+### Today
+
+The language (224.1, about 1,600 speakers) is spoken in one village and the fishing camps around it. The tooth rite is still performed, though some families now hold it later, at about eighteen. Most adults also speak a trade language of the mainland coasts. The language is endangered by its size, but children still learn it, and, as the islanders like to say, they learn it twice.

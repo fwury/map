@@ -22,3 +22,91 @@ aliases: [Family 221]
 
 Family 221 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 356 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by about 1,700 people on a low marsh island around 28°N 74°E, where the land is only a couple of metres above the sea, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-221, is reached only by internal reconstruction and by comparing the speech of the island's reed-bed hamlets, a shallow picture of perhaps 1,500 years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-221 perhaps 1,500 years ago; the language is a survivor of 9,000 years or more, around 28°N 74°E |
+| Homeland | a flat island of flooded grassland, reed beds and channels, warm and fairly dry, flooded by the sea at the spring tides; fowling, fishing, reed-cutting, houses on mounds |
+| Typology | agglutinative, with many cases; active–stative; subject–object–verb |
+| Signature | depth cases: a place is marked for how deep the water stands there, from dry ground to out of one's depth |
+| Neighbours then | none by land; the coasts of [[langfam-428n-0576e\|Family 7]] and [[langfam-461n-0234e\|Family 1]] across the water |
+
+### Sounds
+
+Sixteen consonants: *p t k*, *b d g*, *s h*, *m n ñ ŋ*, *l r*, *w y*. *ñ* is the *ny* of *canyon*. Five vowels, *a e i o u*, each plain or **creaky**, said with a low, rasping voice and written with a tilde below: *a̰ ḛ ḭ o̰ ṵ*. Creaky voice is part of the word, as a tone would be: \**ta* "go", \**ta̰* "knee". Syllables are CV or CVC, stress is on the first syllable.
+
+### Grammar
+
+**Depth cases.** For a person moving through the marsh, what matters about a place is how deep the water stands in it. Six place cases say so:
+
+| Case | Depth |
+|---|---|
+| \**-ñe* | on dry ground |
+| \**-ku* | ankle-deep |
+| \**-ta̰* | knee-deep (from \**ta̰* "knee") |
+| \**-ri* | waist-deep |
+| \**-mo̰* | chest-deep |
+| \**-sa* | out of one's depth, swimming or in a boat |
+
+Every statement of place carries one of them, and the same channel takes a different case at different tides: \**hulo-ku* "in the channel (at low water)", \**hulo-sa* "in the channel (at high water)". To say only "at the channel" is not possible.
+
+**Active and stative persons.** The verb ends in one of two sets of person suffixes. Acts done on purpose take the active set (\**-ma* I, \**-ni* you); things that happen to one take the stative set (\**-ḛ* I, \**-o̰* you); the third person has none. \**gidu-ma* "I waded", \**luwa-ḛ* "I sank". Other cases include the doer \**-ga* for a transitive subject, the object \**-n*, and the instrument \**-pi*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Na̰ ruwa-ri sumo-n ñeti-ma.* | 1SG reed.bed-WAIST reed-OBJ cut-1SG.ACT | I cut reeds standing waist-deep in the reed bed. |
+| \**Ki-ga hulo-sa seŋa-n poma?* | who-DOER channel-SWIM boat-OBJ take | Who took the boat through the channel at high water? |
+
+### Speech and use
+
+- **Greeting by depth.** People meeting on the paths ask \**Ñe-ku?* "dry or ankle?", that is, "how are things?"; the answer \**ñe* is good, \**mo̰* means trouble.
+- **The flood tide.** At the spring tides of the small moon, when the sea comes over the island, speech in the houses is kept low and nobody names the sea, which is spoken of as \**baro-sa*, "the one out of our depth".
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ḭla* | person |
+| \**hadi* | man |
+| \**pḛsa* | woman |
+| \**teni* | child |
+| \**kubo* | head |
+| \**mṵla* | eye |
+| \**ta̰* | knee |
+| \**seda* | waist |
+| \**ga̰bi* | chest |
+| \**hulo* | channel |
+| \**ruwa* | reed bed |
+| \**sumo* | reed |
+| \**seŋa* | reed boat |
+| \**ñaŋa* | mound, house-mound |
+| \**baro* | sea |
+| \**loḛ* | fish |
+| \**kawi* | waterbird |
+| \**ida̰* | water |
+| \**ruŋo* | sun |
+| \**Ma̰ni* | the great moon; a month |
+| \**Tiro̰* | the small moon |
+| \**ta* | go |
+| \**gidu* | wade |
+| \**poma* | take |
+| \**luwa* | sink |
+| \**ñeti* | cut |
+| \**bele* | see |
+| \**hamo* | eat |
+| \**ki* | who |
+| \**na̰* | I |
+| \**eto* | one |
+| \**doli* | two |
+
+**Loans.** From [[langfam-428n-0576e|Family 7]] came \**prax* "salt", as *paraha*, and \**buq* "bread", as *buku*, both with vowels inserted to break the clusters.
+
+### Today
+
+The language (221.1, about 1,700 speakers) has two dialects, north and south of the main channel. The south has reduced the depth cases to four, merging ankle with knee and chest with swimming. Nearly everyone also speaks a Family 7 language. The language is endangered: its speakers are few, and young people leave the island for the mainland coasts.

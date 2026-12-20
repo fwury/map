@@ -35,3 +35,76 @@ Family 201 (northeast Ēkudō northern relics) is one of the old families of hum
 
 It survives as a relic pocket inside the range of [[langfam-070n-0098w|Family 34 (island seafarers)]].
 <!-- /languages -->
+
+## The proto-language
+
+Family 201 is a relic of the older mosaic, 9,000 years old or more, from the polar coast of north-east Ēkudō. It has two branches: one of about 6,200 speakers on the far northern coast around 75°N 143°E, and one of about 250 on a glacier coast more than 2,000 km to the west. Family 34's seafarers now surround it on every side, and the reconstruction rests on these two very unequal witnesses. Reconstructed forms are marked with an asterisk; doubtful ones (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 69°N 126°E |
+| Homeland | polar desert and glacier edges on a coast frozen most of the year; hunting seals at breathing holes and at the ice edge, fishing, burning seal fat in stone lamps through the long night |
+| Typology | agglutinative and prefixing; direct–inverse; verb–subject–object |
+| Signature | oblique address: a reproach is never said to a person's face; it is said to the lamp, about "a certain someone", in a special third person that is meant for the hearer |
+| Neighbours then | none known; the seafarers of [[langfam-070n-0098w\|Family 34]] and the herders of [[langfam-612n-1340e\|Family 31]] came much later |
+
+### Sounds
+
+Sixteen consonants: *p t k q*, the **labialised** *kw qw xw*, said with rounded lips, *s x ɬ*, *m n ŋ*, *l*, *w y*. *x* is a back rasp, *ɬ* a breathy *l*. There are only three vowels, *a i u*, which sound lower and duller beside the uvulars. Syllables are CV or CVC; stress falls on the root.
+
+### Grammar
+
+**Direct and inverse.** Persons are ranked: speaker, hearer, other people, animals, things. A transitive verb takes the prefix of whichever participant ranks higher, and says by a second prefix which way the act goes. If the higher-ranked one acts on the lower, the verb is **direct** (no prefix); if the lower acts on the higher, it is **inverse** (\**ɬi-*). So \**ŋa-xwita qaɬi* "I saw the seal", but \**ŋa-ɬi-tumxa saxwi* "the bear chased me": in both, the verb carries "I", and only the inverse prefix shows who did what. Person prefixes: \**ŋa-* 1st, \**ki-* 2nd, \**u-* 3rd, \**qwa-* "oblique" (see below); plural \**-ɬu* at the end.
+
+**Oblique address.** The family's long nights were spent in crowded snow and stone houses, where an open quarrel could not be escaped. Reproach was therefore spoken to the lamp, about "a certain someone", with the oblique prefix \**qwa-*. Everyone present understands who is meant. Grammatically the hearer is moved down from the second rank to the lowest human rank, so the verb is often inverse, as if the person reproached were acted on rather than acting. The one reproached may not answer: answering admits it. The custom is reconstructed for the proto-language because both branches have the same prefix and the same word for "lamp" in this use, \**aɬu*, which in everyday speech means only "lamp".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋa-xwita qaɬi.* | 1-see seal | I saw the seal. |
+| \**Ŋa-ɬi-tumxa saxwi.* | 1-INV-chase bear | The bear chased me. |
+| \**Qwa-tuxa ɬami, aɬu.* | OBL-eat.up fat lamp | Lamp, a certain someone has eaten up the fat. (a reproach, meant for someone in the room) |
+
+### Speech and use
+
+- **The lamp hears complaints.** Besides reproach, the lamp is told sorrows and requests too delicate to make directly: "Lamp, a certain someone has no boots." Whoever can help does so without a word.
+- **Praise is also oblique.** Praising someone to their face is believed to draw the envy of the dead. It too goes through the lamp, with \**qwa-*.
+- **Silence.** In company, long silences are normal; a guest speaks only after the lamp has been trimmed by the host.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ɬapqa* (?) | person |
+| \**pilma* | man |
+| \**sakwi* | woman |
+| \**kuli* | child |
+| \**aɬu* | lamp |
+| \**ɬami* | fat, blubber |
+| \**qaɬi* | seal |
+| \**saxwi* | bear |
+| \**ŋiqu* | fish |
+| \**tiqwa* | sea ice |
+| \**pukwi* | new ice |
+| \**xaliq* | breathing hole (of a seal) |
+| \**masu* | ice edge, open water |
+| \**sula* | snow |
+| \**kwiɬa* | glacier |
+| \**ituq* | house |
+| \**xwita* | see |
+| \**tumxa* | chase |
+| \**tuxa* | eat up |
+| \**likwa* | die |
+| \**Qasu* | the great moon; a month |
+| \**Wiwi* | the small moon |
+| \**tiɬa* | the sun's return after the long night |
+| \**ata* | one |
+| \**mukwa* | two |
+
+**Loans.** The northern branch took \**hálo* "canoe" from [[langfam-070n-0098w|Family 34]] as *xalu*, and \**ʔuw̓* "tent" from [[langfam-612n-1340e|Family 31]] as *uwa*, a summer tent of hide.
+
+### In the daughters
+
+- **Branch 201.1** (about 6,200 speakers, around 75°N 143°E, on polar desert and glacier coast, hunting and fishing) keeps the direct–inverse system and the oblique address in full. Most adults also speak a Family 34 language.
+- **Branch 201.2** (about 250, around 78°N 60°E, on a glacier coast, fishing) lives far to the west. Its speakers say their ancestors came "in the strangers' canoes", and scholars think a small group travelled with early Family 34 voyagers. It has lost the inverse prefix and marks the doer with a suffix instead, but keeps \**qwa-* and the lamp. With only about 250 speakers, most of them old, it is close to being lost.

@@ -36,3 +36,144 @@ Its expansion reached 69 regions; later expansions took back all but 21 of them.
 
 [[langfam-434n-1217e|Family 18 (northeast Ēkudō grain farmers)]] (44 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (39 % of its borders), [[langfam-666n-0821e|Family 139 (northwest Ēkudō northern relics)]] (16 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 124 has two ages. Its people first came onto the northern tundra about 8,300 years ago, as foragers resettling land that had been empty since the Slow Recovery, and spread from around 66°N 100°E over a wide country. Later expansions took most of it back. The three branches spoken today are so close that they cannot descend from a language that old: they share most of their words, all of their endings and even their irregular verbs. Scholars therefore reconstruct a **young proto-language**, the speech of one surviving group about 2,400 years ago, which spread again over the tundra west of the homeland. The older layer, from the first resettlement, is glimpsed only in place names and in loans kept by Family 139. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,400 years ago, around 66°N 96°E; the family's first spread began 8,300 years ago, around 66°N 100°E |
+| Homeland | rolling tundra of low hills about 400 m high, cold, with moderate snow; reindeer herding on the hills and hunting, fishing and gathering in the hollows |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb; front–back vowel harmony |
+| Signature | lookout demonstratives: every "this" and "that" says whether the thing is level with, above or below the speaker, or across on the far rise, and whether it can be seen; third-person pronouns are the same eight words |
+| Neighbours then | [[langfam-666n-0821e\|Family 139]] to the west, the northern branches of [[langfam-434n-1217e\|Family 18 (northeast Ēkudō grain farmers)]] to the south-east and of [[langfam-461n-0234e\|Family 1 (northwest Ēkudō grain farmers)]] to the south-west |
+
+### Sounds
+
+**Consonants.** Seventeen. The family's look comes from *č* (the *ch* of *church*), *ǯ* (the *j* of *judge*), *š* (*sh*) and the dotless *ı*.
+
+| | Labial | Alveolar | Post-alveolar | Velar |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**č* | \**k* |
+| Voiced stop | \**b* | \**d* | \**ǯ* | \**g* |
+| Fricative | | \**s* | \**š* | \**x* |
+| Nasal | \**m* | \**n* | | \**ŋ* |
+| Liquid and glide | | \**l*, \**r* | \**y* | |
+
+**Vowels and harmony.** Seven vowels in two sets. The front set is *i, e, ä*; the back set is *ı* (/ɯ/, an *i* said with the tongue pulled back), *o, a*. *u* is neutral and goes with either. Every word takes its vowels from one set, and suffixes change to match the root: \**kire-sek* "saw" but \**palı-sak* "went".
+
+**Syllables and stress.** Syllables are CV or CVC. Stress falls on the first syllable of the root.
+
+### Grammar
+
+**Nouns** take suffixes for number and case, each in a front and a back form:
+
+| Case | Front | Back | Meaning |
+|---|---|---|---|
+| Accusative | \**-re* | \**-ra* | object |
+| Genitive | \**-ŋi* | \**-ŋı* | of |
+| Locative | \**-mi* | \**-mı* | at, in |
+| Ablative | \**-čen* | \**-čan* | from |
+| Allative | \**-ser* | \**-sar* | to |
+
+The plural is \**-ti* / \**-tı*. The subject has no ending.
+
+**Verbs** take suffixes for tense and person: past \**-sek* / \**-sak*, future \**-mu*, none for the present; negative \**-ber* / \**-bar* before tense. Person endings: 1SG \**-ri* / \**-rı*, 2SG \**-ke* / \**-ka*, 3SG none, 1PL \**-ni* / \**-nı*, 2PL \**-kesi* / \**-kası*, 3PL \**-ti* / \**-tı*.
+
+**Lookout demonstratives.** Herders spend their days on rises, watching the herd spread below them over the hills, and the demonstratives are a lookout's words. There are eight:
+
+| | Seen | Unseen |
+|---|---|---|
+| Level with me | \**ti* | \**tiŋ* |
+| Above me, up the slope | \**ka* | \**kaŋ* |
+| Below me, down the slope | \**mo* | \**moŋ* |
+| Across, on the far rise | \**sel* | \**seliŋ* |
+
+The unseen forms are for things known to be there but hidden: behind the ridge, in the hollow, inside the tent. They are used whenever the speaker knows where a thing is without seeing it, so that \**moŋ* "down there, out of sight" is the normal word for a herd grazing in a hollow.
+
+There are **no separate third-person pronouns**. "He", "she", "it" and "they" are these same eight words, so speaking of anyone means saying where they are and whether one can see them. A person whose whereabouts are unknown is referred to by name or with \**tiŋ*, "the unseen one at my level", as a neutral default.
+
+**Pronouns** for the first and second person: \**oro* "I", \**sä* "you", \**orotı* "we", \**säti* "you all".
+
+**Order.** Subject, object, verb, with postpositions; possessors and adjectives come first. Questions end in \**-ŋo* (\**-ŋe* after front vowels).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ǯoxa-tı moŋ-mı.* | herd.reindeer-PL DEM.DOWN.UNSEEN-LOC | The herd is down in the hollow, out of sight. |
+| \**Oro ka-ra kire-sek-ri.* | 1SG DEM.UP.SEEN-ACC see-PAST-1SG | I saw that one up the slope. |
+| \**Seliŋ ǯoxa-tı-ra ǯıga-sak.* | DEM.ACROSS.UNSEEN herd.reindeer-PL-ACC drive-PAST | Someone over beyond the far rise drove the reindeer. |
+| \**Sä kaŋ-sar palı-mu-ka-ŋo?* | 2SG DEM.UP.UNSEEN-ALL go-FUT-2SG-Q | Will you go up there, over the ridge? |
+
+### Speech and use
+
+- **No pointing.** Pointing at a herd is believed to show it to wolves. The demonstratives do the pointing instead, and a good herder can place an animal exactly with a word and a lift of the chin.
+- **The dead are "up and unseen".** The dead are spoken of with \**kaŋ*, as if just over the ridge above. To speak of a living elder with \**kaŋ* is therefore a bad omen, and to speak of anyone with \**moŋ*, "down and hidden", is an insult: it suggests skulking in hollows like a thief.
+- **Calling across the hills.** Herders call to each other over long distances with a drawn-out first syllable and the demonstrative at the end: "Herd — seliŋ!" means "the herd is past the far rise". These calls keep the old vowels better than ordinary speech.
+- **Asking for hospitality.** A traveller arriving at a camp does not ask to come in. They stand outside and say where they have come from with \**-čen* and a demonstrative, and the host invites them with \**ti-sar* "to here".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋuro* | person | |
+| \**täxi* | man | |
+| \**ilbe* | woman | |
+| \**kasu* | child | |
+| \**ebi* | father | |
+| \**äne* | mother | |
+| \**toyı* | elder brother | |
+| \**pigä* | younger sibling | |
+| \**bolı* | head | |
+| \**ŋesi* | eye | |
+| \**kulo* | ear | |
+| \**čapı* | hand | |
+| \**dämi* | foot | |
+| \**sälu* | blood | |
+| \**xolı* | breath, soul | |
+| \**ǯoxa* | herded reindeer | |
+| \**kiyä* | wild reindeer | |
+| \**täŋe* | lasso | |
+| \**guna* | sled | |
+| \**beru* | dog | Loan; see below |
+| \**gare* | corral, reindeer pen | Loan; one of the few words that break vowel harmony |
+| \**kalxo* | ptarmigan | Loan from Family 139 |
+| \**sırba* | wolf | |
+| \**tämi* | hill, rise | |
+| \**olgo* | hollow, valley | |
+| \**bärä* | lichen, reindeer moss | |
+| \**kel* | lake | |
+| \**ıroŋ* | river | |
+| \**soŋa* | snow | |
+| \**čige* | ice | |
+| \**bayo* | wind | |
+| \**täŋi* | sun | |
+| \**Olmo* | the great moon; a month | |
+| \**Kiči* | the small moon | |
+| \**xeli* | star | |
+| \**ǯaro* | fire | |
+| \**kesu* | tent | |
+| \**kire-* | see | |
+| \**tıla-* | hear | |
+| \**palı-* | go | |
+| \**säyi-* | come | |
+| \**ǯıga-* | drive (a herd) | |
+| \**ŋamı-* | eat | |
+| \**sıgo-* | drink | |
+| \**bereš-* | give | |
+| \**olu-* | die | |
+| \**biri* | one | |
+| \**ŋäk* | two | |
+| \**tora* | three | |
+
+**Loans.** From the northern branches of [[langfam-434n-1217e|Family 18]] came \**wéru* "dog", as \**beru* (the family had no *w*), and \**gáre* "fence", as \**gare* "corral". From [[langfam-461n-0234e|Family 1]] came \**xēs* "salt", as \**kes*. Family 139's \**kˀalxo* "ptarmigan" became \**kalxo*, its ejective lost; several hill names in the west of the range are Family 139 words. In the other direction, Family 139's daughters took \**ǯoxa* "herded reindeer" (139.2 *čoxa*), along with herding itself.
+
+### In the daughters
+
+Because the young proto is only about 2,400 years old, the branches differ mainly in sound, and a herder of one branch can follow the others after a few days' practice.
+
+- **Branch 124.1** (about 131,000 speakers, around 66°N 92°E, mixed herding and hunting) is the most conservative and the standard of comparison. It keeps all eight demonstratives and full vowel harmony.
+- **Branch 124.2** (about 59,000, around 66°N 84°E, almost entirely herders) lies in the west, beside Family 139. It merged *ı* with *i*, which broke the harmony of many suffixes, and added a ninth demonstrative, \**sel* + \**-ŋe*, for things seen far off on the horizon.
+- **Branch 124.3** (about 43,000, around 66°N 97°E, hunters, fishers and gatherers, few herds) gave up herding and with it the far-rise pair \**sel*, \**seliŋ*, which merged into the "above" forms. Its *č* and *ǯ* became *s* and *z*.

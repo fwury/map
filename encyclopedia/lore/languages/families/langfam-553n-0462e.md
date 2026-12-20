@@ -22,3 +22,89 @@ aliases: [Family 219]
 
 Family 219 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 352 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by about 1,750 farmers on a small, cool island around 55°N 46°E, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-219, is reached only by internal reconstruction and by comparing the speech of the island's villages, a shallow picture of perhaps 1,500 years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-219 perhaps 1,500 years ago; the language is a survivor of 9,000 years or more, around 55°N 46°E |
+| Homeland | a low island of cool, dry woodland and scrub, with mild winters for its latitude; farming of barley and beans, sheep, fishing in the shallows |
+| Typology | fusional, with clitics in second position; nominative–accusative; verb-second |
+| Signature | a body-omen evidential: a clitic says that the speaker knows something because their body told them, by a twitch, an itch, a ringing ear or a sneeze |
+| Neighbours then | none by land; across the water, the Lamhankhē of [[langfam-486n-0245e\|Family 22]] and the farmers of [[langfam-428n-0576e\|Family 7]] |
+
+### Sounds
+
+Seventeen consonants: *p t k*, *b d g*, *f s š h*, *v z*, *m n*, *l r*, *j*. *r* and *l* can stand alone as the core of a syllable, written *ŕ* and *ĺ*: \**dŕva* "oak", \**sĺm* "flock". Six vowels: *a e i o u* and *y* (/ʏ/, like German *ü* in *hübsch*). Stress is on the first syllable.
+
+### Grammar
+
+**Verb-second.** The finite verb always comes second in the main clause. Anything can come first, subject, object, time word, to put it in focus; the rest follows the verb: \**Ymna tolvy hesk* "today came a guest". Nouns and verbs have fused endings for case, number, person and tense: \**hesk* "guest", \**heska* (object); \**tolve* "comes", \**tolvy* "came".
+
+**Clitics in second position.** Small unstressed words attach to the end of the first word, before the verb. They mark the source of knowledge:
+
+| Clitic | Source |
+|---|---|
+| \**=se* | I saw it |
+| \**=na* | I was told |
+| \**=ŕk* | my body told me |
+
+The body-omen clitic \**=ŕk* covers a fixed set of signs every islander knows: a twitch of the left eye means a visitor is coming; an itching palm, a gift; a ringing in the right ear, someone speaking well of you, in the left, ill; a sneeze while speaking confirms what was just said. A statement with \**=ŕk* is taken seriously, about as seriously as one with \**=na*, though less than one with \**=se*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Hesk=ŕk tolve ymna.* | guest=BODY comes today | A guest is coming today (my eye twitched). |
+| \**Ymna=se tolvy hesk.* | today=SEEN came guest | Today a guest came; I saw them. |
+
+### Speech and use
+
+- **Answering an omen.** When someone reports an omen with \**=ŕk*, listeners answer \**Dŕva!* "Oak!", touching wood, so that a bad sign will not come true and a good one will stay.
+- **Sneezes settle arguments.** If a speaker sneezes while making a claim, the claim is accepted. In disputes over land, an old custom let the claimant repeat their claim until they sneezed or gave up.
+- **Guests.** Because guests are foretold, a host greets a visitor with \**Jy=ŕk!* "So it was (my body told me)!", which is a courtesy even when nothing twitched.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ĺdo* | person |
+| \**gerb* | man |
+| \**ivna* | woman |
+| \**vemi* | child |
+| \**hofu* | head |
+| \**sefo* | eye |
+| \**ulka* | ear |
+| \**detra* | hand |
+| \**tafy* | palm of the hand |
+| \**zibe* | twitch |
+| \**šafe* | itch |
+| \**hĺsa* | sneeze; to sneeze |
+| \**hesk* | guest |
+| \**byne* | sheep |
+| \**sĺm* | flock |
+| \**tejsa* | barley |
+| \**doly* | bean |
+| \**lysk* | sea |
+| \**nefra* | island |
+| \**ĺha* | sun |
+| \**Ryva* | the great moon; a month |
+| \**Kesty* | the small moon |
+| \**brigu* | fire |
+| \**hĺd* | house |
+| \**sape* | see |
+| \**tolve* | come |
+| \**ume* | eat |
+| \**ŕsa* | die |
+| \**ymna* | today |
+| \**jy* | so, thus |
+| \**ok* | one |
+| \**pĺe* | two |
+
+**Loans.** From the Lamhankhē of [[langfam-486n-0245e|Family 22]] came \**dêrva* "oak", as \**dŕva*, and \**hîvle* "honey", as *hyvle*; from [[langfam-428n-0576e|Family 7]] came \**t'ul* "wheat", as *tul*. That \**dŕva*, a loan, became the word said against bad omens suggests that the custom of touching wood came with it.
+
+### Today
+
+The language (219.1, about 1,750 speakers) is spoken in five villages. The west of the island has merged \**=na* and \**=ŕk*, so that "I was told" and "my body told me" are one clitic there. All speakers also know a language of Family 7 or Family 22, and young people increasingly use those at home. The language is endangered, but it is still learned by most children, and the omen clitic is often the last thing to go: even speakers who have switched to Family 7 add *=ŕk* to their sentences.

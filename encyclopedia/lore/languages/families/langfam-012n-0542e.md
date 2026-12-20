@@ -43,3 +43,176 @@ Its expansion reached 307 regions; later expansions took back all but 29 of them
 
 It survives as a relic pocket inside the range of [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of Family 95 was spoken about 4,350 years ago by farmers and sailors on the islands of the equatorial central sea, around 1°N 54°E. It is a young family, and its eight branches are still close: most of their basic words can be matched one for one, and the reconstruction is firm. What sets the family apart is a grammar for being at sea. On land, people travel to islands. At sea, the canoe stands still and the islands, stars and swells travel past it, and the verb says so. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 4,350 years ago, around 1°N 54°E |
+| Homeland | hot, wet island coasts with rainforest and, on the lee sides, dry forest; farming of tubers and palms, with grain bought from the mainland; fishing and long voyages between islands |
+| Typology | agglutinative and prefixing; nominative–accusative; subject–verb–object; prepositions |
+| Signature | the still canoe: at sea, a "voyage voice" makes the canoe the fixed point and the islands, stars and swells the movers; voyages are measured in the "steps" of a reference island under the star points |
+| Neighbours then | the southern outliers of [[langfam-461n-0234e\|Family 1 (northwest Ēkudō grain farmers)]], from whom grain, cattle and pots were bought; older island languages, now gone, that the family replaced |
+
+### Sounds
+
+**Consonants.** Fifteen. The family's look comes from its prenasalised stops, written with a raised nasal: *ᵐb, ⁿd, ᵑg* are single sounds, like the *mb* of *amber* said as one consonant. There are no plain voiced stops. *ʋ* is a soft *v* made without friction, between *v* and *w*.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Prenasalised stop | \**ᵐb* | \**ⁿd* | | \**ᵑg* | |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Fricative | | \**s* | | | \**h* |
+| Approximant | \**ʋ* | \**l* | \**y* | | |
+| Trill | | \**r* | | | |
+
+**Vowels.** Five: *a, e, i, o, u*, with no length.
+
+**Syllables and stress.** Syllables are CV or V, so words end in vowels: \**ᵐbuke* "island", \**tepaʋi* "the walking island", \**ⁿdula* "go". Stress falls on the next-to-last syllable of the word, prefixes included, so it moves as prefixes are added.
+
+### Nouns
+
+Nouns have two classes. **Animate** nouns are people, animals and spirits; **inanimate** nouns are everything else. The class shows in the verb's subject prefix and in the plural: animate nouns double their first syllable (\**ᵐbaso* "sailor", \**ᵐbaᵐbaso* "sailors"); inanimate nouns have no plural.
+
+Possession is marked by prefixes on the noun: \**ŋa-ʋoru* "my house", \**ko-ʋoru* "your house", \**i-ʋoru* "his or her house". Place is shown by prepositions before the noun: \**e* "at, in", \**ma* "to, toward", \**so* "from", \**ni* "with", \**lo* "on the line of (a star point)".
+
+### Verbs
+
+The verb is built from prefixes in a fixed order:
+
+| Slot | Prefixes |
+|---|---|
+| 1. Subject | \**ŋa-* 1SG, \**ko-* 2SG, \**i-* 3SG animate, \**ta-* 3 inanimate, \**ki-* 1PL inclusive, \**mi-* 1PL exclusive, \**yo-* 2PL, \**si-* 3PL animate |
+| 2. Tense and mood | \**ⁿda-* past, none for present, \**pe-* future or intended, \**ho-* wish, "may it be" |
+| 3. Voice | \**ʋa-* voyage voice |
+| 4. Root | \**ⁿdula* "go", \**hime* "come", \**tora* "step, walk", \**sapu* "paddle" … |
+
+**The voyage voice.** On land, motion is told as anywhere else: the traveller goes, the place stays. Once the canoe has lost sight of its home shore, that changes. The canoe and its crew are the fixed point, and everything outside moves:
+
+- The prefix \**ʋa-* goes on every verb of motion, and the **place becomes the subject**. "We are nearing the island" is said "the island is coming to us": \**ᵐbuke i-ʋa-hime e kiro*.
+- Islands, stars, swells and winds take **animate** agreement in the voyage voice (\**i-*, \**si-*), as if alive. On land, \**ᵐbuke* "island" is inanimate (\**ta-*).
+- Verbs whose subject is the crew lose their motion. The crew "hold" (\**rumi*), "keep the canoe" (\**ᵑgasa*) or "watch for" the island (\**maŋa*).
+
+**Steps of the walking island.** Over the horizon to the side of the course, the navigator holds in mind a **reference island**, \**tepaʋi* "the walking one", which cannot be seen. As the voyage goes on, it slides backward along the horizon, from under one star point to the next. The distance a voyage has run is counted in these **steps** (\**ŋaru*); a voyage of four steps is a long day and a night. The star points are the rising and setting places of fixed stars, and they take the preposition \**lo*: \**lo ᵑgoru Saŋe* "on the rising line of Saŋe".
+
+Scholars note that this is a workable way of navigating, not only a figure of speech. The grammar keeps the navigator's picture in front of everyone aboard, every time someone speaks.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ŋaʋe* | \**kiro* (inclusive, "you and we"), \**mile* (exclusive, "we, not you") |
+| 2nd | \**kole* | \**yoʋe* |
+| 3rd | \**ine* | \**sire* |
+
+The free pronouns are used for emphasis; the subject prefix alone is enough. At sea, a crew speaks of itself with inclusive \**kiro* even to strangers: the canoe is one body.
+
+### Word order
+
+Subject, verb, object: \**Ŋaʋe ŋa-sapu hoⁿdu* "I paddle the canoe". Prepositions come before their nouns, adjectives and possessor phrases after them, and a yes–no question adds a final \**ne*. In the voyage voice the order stays the same, but the subject is now the island or star.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋaʋe ŋa-pe-ⁿdula ma ᵐbuke.* | 1SG 1SG-FUT-go to island | I will go to the island. (said on land) |
+| \**ᵐBuke i-ʋa-hime e kiro.* | island 3SG.AN-VOY-come at 1PL.INCL | We are nearing the island. (lit. "the island is coming to us") |
+| \**Tepaʋi i-ⁿda-ʋa-tora lo ᵑgoru Saŋe.* | walking.island 3SG.AN-PAST-VOY-step on.line.of rising Saŋe | We have run one step. (lit. "the walking island has stepped to the rising line of Saŋe") |
+| \**Ki-ho-ᵑgasa hoⁿdu, rapo si-ʋa-ⁿdula ne?* | 1PL.INCL-WISH-keep canoe swell 3PL.AN-VOY-go Q | Let us hold the canoe: are the swells passing? |
+
+### Speech and use
+
+- **Never "we are going".** At sea, to say that the crew moves (\**ki-ⁿdula*) is to "loosen the canoe" from its place, and the sea will take it. A child who says it is corrected with \**Hoⁿdu ta-rumi*, "the canoe holds".
+- **The destination is not named.** Before departure, the island one sails for is called \**ᵐbuke ⁿdaru*, "the far one", so that it does not hear and drift away. Its name is spoken first when it is sighted, as a greeting: \**Ho-hime!* "May you come!"
+- **The navigator's chant.** Star points and steps are taught as chants on land, with pebbles laid out in a ring on a mat. The navigator speaks seldom at sea; when they do, everyone else is silent. Interrupting a navigator is the worst rudeness the family knows.
+- **Landing greetings.** Visitors who beach a canoe first say where they slept at sea, in steps: \**Ŋaru tosu*, "three steps". The hosts answer with the name of the reference island, to show they know the route; a host who cannot is thought a poor sailor.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**raŋe* | person | |
+| \**poᵑgi* | man | |
+| \**ŋiⁿda* | woman | |
+| \**sule* | child | |
+| \**ʋako* | father, father's brother | |
+| \**ŋeme* | mother, mother's sister | |
+| \**halu* | sibling; crewmate | "Crew are siblings" |
+| \**ⁿdeᵐbo* | elder, grandparent | |
+| \**ᵐbaso* | sailor | |
+| \**puni* | navigator | |
+| \**ᵑgolu* | head | |
+| \**miko* | eye | |
+| \**sono* | ear | |
+| \**ŋapa* | hand; five | |
+| \**tiᵑge* | foot | |
+| \**ʋuro* | blood; red | |
+| \**hesoli* | breath; spirit | |
+| \**ᵐbuke* | island | Inanimate on land, animate at sea |
+| \**tepaʋi* | the walking island, a reference island | From \**tora* "step" (?) |
+| \**ŋaru* | step (of the walking island); a stage of a voyage | |
+| \**ᵑgoru* | rising point of a star | |
+| \**ʋeli* | setting point of a star | |
+| \**hoⁿdu* | canoe | |
+| \**laso* | outrigger | |
+| \**pemu* | sail | |
+| \**sapu* | paddle; to paddle | |
+| \**yaro* | sea | |
+| \**rapo* | swell | |
+| \**kiⁿde* | breaking wave | |
+| \**mosu* | tide | |
+| \**lamo* | reef | |
+| \**ŋeli* | beach | |
+| \**ᵑgapo* | fish | |
+| \**tuŋa* | turtle | |
+| \**ruᵐbe* | shark | |
+| \**heŋo* | seabird | Used to find land |
+| \**siⁿde* | star | |
+| \**Saŋe* | a fixed star, a main star point | |
+| \**ralu* | sun | |
+| \**Pelaŋe* | the great moon; a month | |
+| \**Tiᵑgo* | the small moon | Its 12-day tides set the sailing season |
+| \**ʋoso* | wind | |
+| \**ŋumo* | rain | |
+| \**poli* | tree | |
+| \**ᵐbaᵑga* | palm | |
+| \**kuʋe* | tuber | |
+| \**ʋoru* | house | |
+| \**ⁿdoma* | fire | |
+| \**sele* | white, light | |
+| \**muri* | black, dark | |
+| \**laᵑgi* | blue-green, the colour of deep water | |
+| \**ⁿdula* | go | |
+| \**hime* | come | |
+| \**tora* | step, walk | |
+| \**rumi* | hold, stay | |
+| \**ᵑgasa* | keep (the canoe) on course | |
+| \**maŋa* | watch for | |
+| \**ŋisa* | see | |
+| \**mulo* | hear | |
+| \**seho* | know | |
+| \**pore* | say | |
+| \**ŋamu* | eat | |
+| \**sili* | drink | |
+| \**tuʋa* | give | |
+| \**ŋora* | swim | |
+| \**ⁿdoka* | one | |
+| \**reʋi* | two | |
+| \**tosu* | three | |
+| \**ᵐbaŋe* | four | |
+| \**ŋapa* | five ("hand") | |
+| \**ⁿdaru* | far | |
+
+**Loans from Family 1.** Grain, cattle, salt and pots came from the mainland farmers of [[langfam-461n-0234e|Family 1]], and their names with them. Family 1's \**kʰaš* "grain" became \**kasi*; \**taruka* "ox" became \**taruka*; \**xēs* "salt" became \**hesi*; and \**dolq* "pot" became \**ⁿdolo*, its final cluster broken up to fit the CV rule. [[langfam-070n-0098w|Family 34]], the later seafarers of the same sea, took the same Family 1 words independently (\**kásu*, \**taluka*, \**ɗolo*), so the two families' forms look alike without being related.
+
+### In the daughters
+
+- **Branch 95.1** (about 113,000 speakers, around 6°N 52°E, dry forest farmers) is the largest and has settled most fully on land. It keeps the voyage voice only in songs and in fishing within sight of shore, where it has come to mean "out of sight of home".
+- **Branch 95.2** (about 84,000, around 4°N 39°E, rainforest coast farmers) and **95.5** (about 60,000, around 1°N 39°E) lie in the far west, deep inside Family 1. Both took two register tones from Family 1's central branches, as Family 34 did, and turned the old stress into a high tone.
+- **Branch 95.3** (about 75,000, around 6°S 53°E) and **95.4** (about 74,000, around 2°S 39°E) are fishing and foraging peoples of the rainforest coasts. They keep the full voyage voice and the steps of the walking island, and 95.3 still names over thirty star points.
+- **Branch 95.6** (about 44,000, around 14°N 43°E, dry forest, thornscrub and savanna) farms and herds goats and cattle. Its herders extended \**ᵑgoru* "rising point" to the dry-season grazing grounds, and they speak of moving herds in a land form of the voyage voice: "the pasture comes".
+- **Branch 95.7** (about 37,000, around 6°N 55°E) lives in the island's cool, very wet hills at about 850 m. It has lost most sea words, and \**ᵐbuke* "island" now means "hill".
+- **Branch 95.8** (about 27,000, around 4°N 43°E, rainforest farmers) lost the prenasalised stops, which became plain *b, d, g*, the only branch to do so.

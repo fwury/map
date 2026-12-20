@@ -33,3 +33,83 @@ Family 162 (northwest Ēkudō northern relics) is one of the old families of hum
 
 [[langfam-604n-0294e|Family 111 (northwest Ēkudō northern relics)]] (68 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (32 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 162 is a relic of the older mosaic, 9,000 years old or more, with only two branches, which now lie far apart: one in the dry inland tundra near 68°N 32°E, beside Family 111, and one on the coast near 65°N 61°E. With two witnesses so different, the reconstruction is thin, and much of the grammar is known from the parts the branches share by chance. Doubtful forms are marked (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 63°N 45°E |
+| Homeland | cold, dry tundra about 220 m high, reaching the sea in the north; hunting wild reindeer and sea mammals, fishing |
+| Typology | fusional; ergative–absolutive; subject–object–verb; three genders (male, female, thing) shown on the verb |
+| Signature | namesake kinship: a child named after a dead relative takes over that person's place, so kin terms and gender agreement follow the name, not the child |
+| Neighbours then | the ancestors of [[langfam-604n-0294e\|Family 111]] to the west and of the isolate [[langfam-659n-0623e\|Family 214]] on the glacier coast to the east |
+
+### Sounds
+
+Seventeen consonants: *p t k*; the **preaspirated** stops *hp ht hk*, which are said with a puff of breath before the closure, as in some northern Earth languages, and occur only between vowels; *v s ð h*; *m n ŋ*; *l r*; *j*. *ð* is the *th* of *this*. Five vowels, *a e i o u*, short or long; long vowels are written double (*aa*). Stress falls on the first syllable; words have two or three syllables.
+
+### Grammar
+
+**Case.** The doer of a transitive act takes the ergative \**-ni*; the subject of an intransitive verb and the object of a transitive one are unmarked. Other cases fuse with number: locative \**-ssa* (plural \**-ssi*), ablative \**-tto* (plural \**-tti*).
+
+**Verbs** agree with the unmarked noun in **gender**, by a final vowel fused with tense: present \**-o* male, \**-e* female, \**-a* thing; past adds \**-ht-* before it. So \**neeð-o* "sees him", \**neeð-ht-e* "saw her".
+
+**Namesake kinship.** A child is named after a relative who has died, and the belief is that the dead person returns in the child. The child takes over the dead person's kin relations: a boy named after his mother's mother is "grandmother" (\**oomo*) to his own mother and is called so all his life. Grammar follows the name, not the body. Because \**oomo* is a woman's name-place, the boy takes **female** agreement on the verb whenever he is spoken of by that relation. Kin terms therefore have namesake forms, made by lengthening the first vowel: \**omo* "grandmother" (by birth), \**oomo* "grandmother" (by name, in address), and \**oomu*, with final *-u*, in speaking of the child rather than to them.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Aaði-ni lohpo neeð-ht-o.* | mother-ERG boy see-PAST-M | The mother saw the boy. |
+| \**Aaði-ni oomu neeð-ht-e.* | mother-ERG grandmother.NAMESAKE see-PAST-F | The mother saw her little son (lit. "saw grandmother", the boy named for her own mother). |
+
+### Speech and use
+
+- **Names are not spoken.** Personal names are the names of the dead and are rarely said aloud. People are addressed by the kin term their name gives them, so a small child may be called "grandfather" by half the camp.
+- **Authority by name.** A child carrying an elder's name is treated with some of that elder's respect: their opinions are asked, their requests are not refused. Scolding them is done through another relative, never directly, since it would be scolding the dead.
+- **Giving a name.** The name is given when the newborn first cries, and the eldest woman says \**Sihka-ðo!* "you have come back!" to the child, addressing the dead person.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**muuri* | person |
+| \**lohpo* | boy, son |
+| \**kihta* | girl, daughter |
+| \**aaði* | mother |
+| \**ivvi* | father |
+| \**omo* | grandmother (by birth); \**oomo* in address to a namesake |
+| \**appu* | grandfather |
+| \**saahpi* | name; the dead person who returns in it (?) |
+| \**sihka-* | come back |
+| \**neeð-* | see |
+| \**ammo-* | hear |
+| \**raht-* | eat |
+| \**vehko-* | hunt |
+| \**soll-* | die |
+| \**ruupe* | head |
+| \**ðeri* | eye |
+| \**kaasi* | hand |
+| \**veðu* | blood |
+| \**heeru* | wild reindeer |
+| \**ŋuvva* | seal (?) |
+| \**hakko* | fish |
+| \**lehpa* | snow |
+| \**jaasa* | ice |
+| \**vahte* | sea (?) |
+| \**haamo* | sun |
+| \**Haðu* | the great moon; a month |
+| \**Sippa* | the small moon |
+| \**kuhpe* | fire |
+| \**hesso* | tent |
+| \**ohti* | one |
+| \**kaaði* | two |
+
+**Loans.** Branch 162.1 took \**xalpa* "dog" from [[langfam-461n-0234e|Family 1]] as *halpa*, replacing an older word.
+
+### In the daughters
+
+- **Branch 162.1** (about 29,000 speakers, around 68°N 32°E, inland tundra beside Family 111) is surrounded by Family 111 and has taken long chains of suffixes from it. It keeps the namesake grammar strictly, but has lost the preaspirated stops, which became long stops (*pp, tt, kk*).
+- **Branch 162.2** (about 7,400, around 65°N 61°E, on the wetter coast, reindeer herders) keeps the preaspirated stops. It has extended namesake kinship to herd animals: a lead reindeer takes the name of a dead herder and is addressed by the herder's kin term.

@@ -22,3 +22,76 @@ aliases: [Family 214]
 
 Family 214 (northwest Ēkudō northern isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 3,408 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by about 3,000 foragers on a glacier-fringed coast around 66°N 62°E, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-214, is reached only by internal reconstruction and by comparing its eastern and western coast dialects, a picture reaching back perhaps 2,000 years. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-214 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 66°N 62°E |
+| Homeland | a narrow coast below an ice cap, with fjords that freeze in winter; hunting seals on the sea ice and at the floe edge, fishing, gathering birds' eggs |
+| Typology | agglutinative and prefixing; ergative–absolutive; verb–subject–object |
+| Signature | seals are persons: seals belong to the human gender, take human plurals and pronouns, and are spoken of with kin terms |
+| Neighbours then | none by land; across the water, the ancestors of [[langfam-632n-0454e\|Family 162]] (now its branch 162.2) |
+
+### Sounds
+
+Sixteen consonants, with a heavy back series: *c* is the uvular stop /q/ and *x* the uvular rasp /χ/, so a word like \**cixu* "ice cap" is all in the throat. The others are *p t k*, *s ɬ h*, *m n ŋ*, *l r*, *w y*, and the glottal stop *ʔ*. Three vowels, *a i u*. Consonants can be long, written double: \**ciŋŋu* "seal". Stress falls on the first syllable of the root.
+
+### Grammar
+
+**Two genders.** Every noun is either a **person** or a **thing**, and the verb agrees with the absolutive (the object, or the subject of an intransitive verb) by a prefix: \**u-* person, \**i-* thing, \**ux-* persons, \**ix-* things. Seals are persons. They take the person prefix, the person plural, and the human pronouns, while fish, whales, birds and reindeer are things.
+
+**Case** is marked by prefixes on the noun: ergative \**ta-* for the doer of a transitive act, oblique \**mi-* for places and instruments. The verb comes first, then the doer, then the object; tense is a prefix before the gender prefix, \**ka-* past, \**si-* future.
+
+**Kin terms for seals.** An old seal is "grandmother" (\**sannu*), a seal pup "grandchild" (\**pippa*), and hunters speak to the seal they are waiting for at a breathing hole as \**ʔiyu*, "cousin". The belief is that seals are people who live under the ice in houses of their own and put on seal skins to come up to the hunters. Scholars point out that the Tsutkhē, some of whom take seal form, live along northern coasts, and argue over whether the belief remembers them.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ka-u-xappi ta-sali ciŋŋu.* | PAST-PERS-spear ERG-man seal | The man speared the seal. |
+| \**Ka-i-xappi ta-sali tikka.* | PAST-THING-spear ERG-man fish | The man speared the fish. |
+
+### Speech and use
+
+- **Speaking to the catch.** A killed seal is given a drink of fresh water and addressed as a guest: \**ʔiyu, ʔitta!* "Cousin, drink!" Its bones are returned to the sea so that it can go home.
+- **Seals overhear.** On the ice, hunters do not boast or speak of the hunt directly; they talk of "visiting cousins". Saying \**ciŋŋu* "seal" on the ice is avoided, since the seals would hear themselves called.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**sali* | man |
+| \**muŋi* | woman |
+| \**tiwwa* | child |
+| \**sannu* | grandmother; an old seal |
+| \**pippa* | grandchild; a seal pup |
+| \**ʔiyu* | cousin; a seal (in hunting) |
+| \**ciŋŋu* | seal |
+| \**tikka* | fish |
+| \**ɬaxu* | whale |
+| \**cixu* | ice cap, glacier |
+| \**xalli* | sea ice |
+| \**ŋuta* | floe edge, open water |
+| \**ɬippa* | breathing hole |
+| \**suxa* | snow |
+| \**ruɬɬa* | sea |
+| \**xappi* | spear; to spear |
+| \**ʔitta* | drink |
+| \**ruci* | see |
+| \**tuɬu* | eat |
+| \**ɬaci* | die |
+| \**cuma* | sun |
+| \**Minu* | the great moon; a month |
+| \**Tiri* | the small moon |
+| \**macu* | lamp, fire |
+| \**ʔili* | one |
+| \**sappu* | two |
+
+**Loans.** From the Lamhankhē of [[langfam-486n-0245e|Family 22]], whose branches reach the coast west of the island, came \**vêlo* "bow", as *wilu*, its *e* and *o* fitted to the three vowels.
+
+### Today
+
+The language (214.1, about 3,000 speakers) has two dialects along the coast. Both keep the person gender for seals; the eastern dialect has added the walrus. Most adults also speak a language of Family 162.2 or of Family 1 for trade. Children still learn the language, but its future depends on the seal hunt, which fewer young people follow.

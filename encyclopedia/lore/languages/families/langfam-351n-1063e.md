@@ -24,3 +24,67 @@ Family 239 (north Ēkudō highland isolate) is a language isolate of humans: a s
 
 It has no living speakers.
 <!-- /languages -->
+
+## The proto-language
+
+This language has no living speakers and no known relatives. It was spoken in a high valley around 35°N 106°E, at the edge of the foothills where the Gordër live, and it is a survivor of the mosaic of 9,000 years ago or more. Everything known of it comes from **one scholar's word list**: a travelling academy scholar spent a winter in the valley, long after most of its people had shifted to a Family 149 language, and wrote down about 200 words and eleven sentences from two elderly sisters, the last who spoke it fluently. No ancestor, "Pre-239", can be reconstructed from so little. This section describes the language as the list shows it. Forms are given in the scholar's own spelling, in italics and without an asterisk, since they are recorded words, not reconstructions.
+
+| | |
+|---|---|
+| Spoken | until perhaps two centuries ago; a survivor of 9,000 years or more, around 35°N 106°E |
+| Homeland | a high valley between alpine meadow and the bamboo foothills; herding sheep and goats, gathering, some barley |
+| Typology | as far as can be told: agglutinative and suffixing; perhaps ergative; verb-final |
+| Signature | stamped words: a few words were tapped with the foot, for dealing with the Gordër, and the scholar wrote them as strokes |
+| Neighbours then | the [[gorder]] ([[langfam-342n-1059e\|Family 115]]) in the foothills; [[langfam-363n-1106e\|Family 149]] (branch 149.2) and [[langfam-369n-1021e\|Family 171]] on the meadows |
+
+### Sounds
+
+The scholar spelled by ear, in the conventions of the academies. They wrote *gh* for a sound they described as "a *g* rubbed in the throat", probably /ɣ/ or /ʁ/; doubled vowels for long ones; *ö* for a vowel "between *e* and *o*"; and an acute for stress, which they heard "most often at the end". They noted that the sisters "click the tongue softly before some words", and they did not know what to make of it. Modern scholars think it was a glottal stop.
+
+### Grammar
+
+The eleven sentences show the verb last and suffixes on both nouns and verbs. The ending *-gha* appears on "the man" in "the man killed the goat" but not in "the man came", which suggests an ergative case, though two sentences are too few to be sure. The past seems to be *-ös*, and the plural *-ni*.
+
+**Stamped words.** On one page the scholar wrote eight words not in letters but as rows of long and short strokes, with the note: "These they do not say. They strike them on the ground with the heel, and say that the stampers in the hills hear them." The words are glossed "peace", "salt", "go away", "we are few", "not us", "come and take", "sorry" and "the quiet season". The sisters told them that their grandparents had used them to speak to the Gordër, whose speech is stamping, when leaving salt at the boundary stones. No other human language of the area is known to have had them.
+
+### Examples
+
+| Recorded form | Gloss (modern) | Scholar's translation |
+|---|---|---|
+| *Áyo-gha teeké nurgh-ös.* | man-ERG(?) goat kill-PAST | The man has killed the goat. |
+| *Áyo ghelé-ös.* | man come-PAST | The man came. |
+
+### Speech and use
+
+The scholar noted that the sisters would not say the stamped words aloud, even to explain them, and that one of them, when the scholar asked about "the quiet season", stopped speaking for the rest of the evening. They also recorded a greeting, *Sumá-ni?* "(Are your) feet well?", which they took for a joke and later learned was the usual one.
+
+### Vocabulary
+
+| Recorded form | Meaning |
+|---|---|
+| *áyo* | man |
+| *biné* | woman |
+| *tú* | child |
+| *ghaamö* | head |
+| *iké* | eye |
+| *sumá* | foot |
+| *teeké* | goat |
+| *miisá* | sheep |
+| *ghuröd* | bamboo |
+| *kaaló* | stone; boundary stone |
+| *sinlá* | snow |
+| *yöpé* | salt |
+| *dörá* | sun |
+| *aaghé* | moon (the scholar does not say which) |
+| *ghelé-* | come |
+| *nurgh-* | kill |
+| *tasá-* | see |
+| *kumé-* | eat |
+| *ób* | one |
+| *ghési* | two |
+
+**Loans.** *Miisá* "sheep" is [[langfam-461n-0234e|Family 1]]'s \**misa*, and *sinlá* "snow" is [[langfam-363n-1106e|Family 149]]'s \**sĩla*, the nasal vowel heard by the scholar as *in*.
+
+### Today
+
+There are no speakers. The scholar's notebook survives in an academy library, and it is the only source. The people of the valley now speak a language of Family 149's branch 149.2. Some of them still tap a few rhythms on the ground at the boundary stones in the quiet seasons, without knowing what they mean; scholars who have compared them with the notebook believe that at least two are the old stamped words for "peace" and "salt".

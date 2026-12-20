@@ -22,3 +22,80 @@ aliases: [Family 194]
 
 Family 194 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,160 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It survives from the mosaic of 9,000 years ago or more on a forested island around 30°N 107°E, among the busy coasts of the large northern farming families. Its ancestor, Pre-194, is reached only by internal reconstruction and by comparing the speech of its upland and harbour villages. That reaches back perhaps 2,000 years, a shallower and less certain picture than a family proto. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-194 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 30°N 107°E |
+| Homeland | a hilly island of mild, moist subtropical forest, rising to about 700 m; terraced farming of taro and millet, fishing |
+| Typology | isolating, with sesquisyllabic words (a light syllable before the main one); nominative–accusative; subject–verb–object |
+| Signature | couplet speech: polite talk replaces plain words with four-part paired expressions |
+| Neighbours then | no land neighbours; by sea, the coasts of [[langfam-264n-0991e\|Family 10]], [[langfam-434n-1217e\|Family 18]] and the Nahkhē of [[langfam-443n-1188e\|Family 14]] |
+
+### Sounds
+
+Nineteen consonants: *p t k ʔ*, *b d*, *m n ny ŋ*, *s h*, *c* (/tʃ/), *j* (/dʒ/), *l r*, *w y*. Six vowels, *a e i o u ə*. Every vowel but *ə* can also be **breathy**, said with a sighing voice; breathy vowels are written with two dots below, *a̤ e̤ i̤ o̤ ṳ*, and the contrast is as important as a tone: \**pak* "split", \**pa̤k* "rope". Words are **sesquisyllabic**, "a syllable and a half": an optional light syllable with *ə* and no stress, then a full syllable ending in a vowel or in *-p, -t, -k, -ʔ, -m, -n, -ŋ, -y*: \**kə-lap* "terraced field", \**sə-mi̤t* "eye".
+
+### Grammar
+
+**Isolating.** Words do not change. Subject, verb, object; prepositions; adjectives and possessors after the noun. Time and aspect are particles: \**ʔen* "already", \**ca* "will", \**lo* "please, let", at the end of the clause. Plurals are made by doubling the main syllable: \**ruŋ* "house", \**ruŋ-ruŋ* "houses".
+
+**Couplet speech.** In polite speech a plain word is replaced by a **couplet**, a fixed four-part expression in which two related words are each paired with the same element. Plain \**pi̤ŋ* "food, millet" becomes \**ma̤ pi̤ŋ ma̤ ruk*, "eat millet, eat taro", for a meal; plain \**ruŋ* "house" becomes \**ruŋ tak ruŋ som*, "house-post, house-roof"; plain \**kə-noy* "child" becomes \**kə-noy ʔek kə-noy ʔa̤p*, "child of the back, child of the breast". There are hundreds of fixed couplets, and new ones are made on the same pattern by people with a gift for speech. The halves usually differ in their vowels, one plain and one breathy, which gives polite speech a rocking sound.
+
+**Pronouns.** \**ʔoŋ* "I", \**na̤* "you" (plain), \**ŋan* "you" (polite), \**ʔi* "he, she", plural with \**cəm* "together": \**ʔoŋ cəm* "we".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kə-noy ma̤ pi̤ŋ ʔen.* | child eat millet already | The child has eaten. |
+| \**Ŋan ma̤ pi̤ŋ ma̤ ruk lo.* | 2SG.POLITE eat millet eat taro please | Please eat. (lit. "you eat millet, eat taro", to a guest) |
+
+### Speech and use
+
+- **Who gets couplets.** Couplets are used to guests, elders and in-laws, and in all speech at weddings, funerals and the dividing of terraces. A speaker who uses them to a younger sibling is mocking them.
+- **Speaking in couplets is a skill.** Village disputes are settled by elders speaking in couplets; the one who runs out of fitting pairs first is felt to have lost the argument.
+- **Declining.** A guest declines food with a broken couplet, saying only the first half, \**ma̤ pi̤ŋ…*, and letting it trail off. The host knows to stop offering.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**mə-ra̤n* | person |
+| \**təŋ* | man |
+| \**kə-ma̤* | woman |
+| \**kə-noy* | child |
+| \**ʔek* | back |
+| \**ʔa̤p* | breast |
+| \**sə-mi̤t* | eye |
+| \**kə-tṳŋ* | head |
+| \**tay* | hand |
+| \**ruŋ* | house |
+| \**tak* | post |
+| \**som* | roof |
+| \**kə-lap* | terraced field |
+| \**ruk* | taro |
+| \**pa̤k* | rope |
+| \**pak* | split |
+| \**sə-ro̤t* | forest |
+| \**təm* | sea |
+| \**kə-ca* | fish |
+| \**hut* | rain |
+| \**ŋi̤t* | sun |
+| \**Ca̤m* | the great moon; a month |
+| \**Lə-ca̤m* | the small moon ("child moon") |
+| \**ma̤* | eat |
+| \**ʔok* | drink |
+| \**ne̤* | see |
+| \**cep* | die |
+| \**mut* | one |
+| \**ba̤ŋ* | two |
+
+**Loans.** From [[langfam-264n-0991e|Family 10]] came \**phiŋ* "millet" as \**pi̤ŋ*, the aspiration heard as breathy voice, and \**ta'm* "debt" as *tam*, now the debt of a bride's family.
+
+### Today
+
+The language (194.1, about 8,300 speakers) is spoken in about twenty villages. Upland villages keep the breathy vowels; in the harbour villages they are fading into a low pitch, as in the trade languages around them. Almost everyone also speaks a language of Family 10 or 18. Children still learn the language at home, but fewer learn the couplets, and elders fear that the polite speech, and with it the ways of settling disputes, will be lost first.

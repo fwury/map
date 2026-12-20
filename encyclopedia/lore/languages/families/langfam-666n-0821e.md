@@ -34,3 +34,135 @@ Family 139 (northwest Ēkudō northern relics) is one of the old families of hum
 
 [[langfam-657n-1003e|Family 124 (north Ēkudō resettlers)]] (51 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (49 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 139 is one of the relic families of the northern tundra, a survivor of the older mosaic 9,000 years old or more. Its three branches, each with about 40,000 speakers, lie close together around 66–68°N 80–84°E, so they have influenced each other throughout their history, and loans between them blur the picture. The sound system and the case endings are reconstructed with confidence; many roots are uncertain and marked (?). Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 67°N 82°E |
+| Homeland | flat, dry tundra about 250 m high, with many lakes; hunting wild reindeer and ptarmigan, fishing, gathering berries |
+| Typology | agglutinative and suffixing; ergative–absolutive; free word order, marked by case |
+| Signature | custodial possession: there is no word for "own"; a thing is "held" by someone, "from" someone and "for" someone, and leaving out where it came from is a claim to have made it |
+| Neighbours then | other northern relic families, now vanished; from 8,300 years ago, the first resettlers of [[langfam-657n-1003e\|Family 124]] to the east |
+
+### Sounds
+
+**Consonants.** Twenty-one, with a series of **ejectives**, stops made with a closed throat and a sharp pop. They are written with a raised glottal sign: *pˀ tˀ cˀ kˀ qˀ*. *c* is /ts/ and *x* is the uvular rasp /χ/, made far back, like the *ch* of Scottish *loch*; *q* is a *k* made at the uvula.
+
+| | Labial | Alveolar | Post-alveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Plain stop and affricate | \**p* | \**t*, \**c* | | \**k* | \**q* | |
+| Ejective | \**pˀ* | \**tˀ*, \**cˀ* | | \**kˀ* | \**qˀ* | |
+| Fricative | | \**s* | \**š* | | \**x* | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | | |
+| Liquid and glide | \**w* | \**l*, \**r* | \**y* | | | |
+
+**Vowels.** Only four: *a, e, i, o*. There is no *u*; scholars think an old *u* merged with *o*.
+
+**Syllables and stress.** Syllables are CV or CVC, and ejectives stand only at the start of a syllable. Stress falls on the first syllable.
+
+### Grammar
+
+**Case and alignment.** The language is **ergative**: the subject of a verb like "sleep" and the object of a verb like "hunt" take the same, unmarked form (the absolutive), while the doer of a transitive act takes the **ergative** \**-ŋat*. Other cases: dative \**-ra* "to, for (a person)", locative \**-ci* "at, in", ablative \**-tˀen* "from (a place)", instrumental \**-wi*. The plural is \**-qˀe*.
+
+**Free order.** Because the cases show who did what, words can come in any order. The first word is the topic, and the verb tends to come last, but \**Kiya tˀaqe-mi ne-ŋat* "the reindeer, I hunted it" is as normal as \**Ne-ŋat kiya tˀaqe-mi*.
+
+**Verbs** agree with the absolutive only, by suffixes: 1SG \**-n*, 2SG \**-t*, 3SG none, 1PL \**-neqˀ*, 2PL \**-teqˀ*, 3PL \**-qˀe*. Aspect suffixes go before agreement: \**-mi* finished, \**-s* going on, \**-sa* about to.
+
+**Custodial possession.** Body parts and kin take the person suffix directly: \**qˀaye-n* "my hand", \**apˀo-n* "my father". Everything else cannot be "mine" in that way. A tool, a tent, a sled, a dog is **held**, with the suffix \**-kˀa*, and two more suffixes say where it came from and where it is going:
+
+| Suffix | Meaning | Example |
+|---|---|---|
+| \**-kˀa* + person | held by | \**ciqˀa-kˀa-n* "the knife I hold" |
+| \**-xoq* | held from (the giver, maker or finder) | \**apˀo-n-xoq* "from my father" |
+| \**-sema* | kept for (the next holder) | \**isi-n-sema* "for my son" |
+
+Speakers say the full chain for anything of value: "the knife I hold from my father, for my son". Saying only \**-kˀa* claims that the holder made or found the thing; saying it of something given to you is boasting, and of something borrowed it is close to theft. The verbs follow the same idea: there is no "buy" or "own", only \**rexa* "take up (into keeping)" and \**tˀasi* "pass on".
+
+Scholars connect this with sharing on the tundra, where game and tools moved constantly between families and a hunter's luck was thought to depend on letting things go.
+
+**Pronouns.** \**ne* "I", \**tˀi* "you", \**ac* "he, she, it", \**neqˀ* "we", \**teqˀ* "you all", \**acqˀe* "they"; they take the cases like nouns.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kiya tˀaqe-mi ne-ŋat.* | wild.reindeer hunt-FIN 1SG-ERG | The reindeer, I hunted it. |
+| \**Ciqˀa-kˀa-n apˀo-n-xoq isi-n-sema.* | knife-HELD-1SG father-1SG-FROM son-1SG-FOR | It is my knife. (lit. "the knife I hold from my father for my son") |
+| \**Apˀo-ŋat ciqˀa ne-ra tˀasi-mi.* | father-ERG knife 1SG-DAT pass.on-FIN | Father passed the knife on to me. |
+| \**Ciqˀa-kˀa-t nima-sema?* | knife-HELD-2SG who-FOR | Who do you keep that knife for? (a polite request to borrow it) |
+
+### Speech and use
+
+- **Asking without asking.** To ask for a thing, one asks whom the holder keeps it for. The answer \**tˀi-sema*, "for you", hands it over; naming someone else is a gentle refusal.
+- **No thanks.** Thanking someone for a gift suggests they owned it and gave it up, and that is rude. The receiver instead names the giver in the \**-xoq* chain the next time the thing is used, so the gift is remembered aloud.
+- **Things of the dead.** When a holder dies, their things are "kept for" the dead person (\**-sema*) for one great moon and not used. Then the eldest of the family passes them on with the formula \**ac-xoq, tˀi-sema*, "from them, for you".
+- **Kin.** Kinship is of the Crow type: a father's sister and her daughter share one term (\**iyaqˀ*), so that the kin terms follow the female line across generations.
+- **Colour.** Four basic terms: \**qˀara* dark, \**pela* white, snowy, \**cˀiša* red, blood-coloured, and \**lakˀi* the yellow-green of lichen, which covers yellow, green and blue.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hato* | person | |
+| \**tˀoma* | man | |
+| \**yali* | woman | |
+| \**isi* | child; son | |
+| \**apˀo* | father | |
+| \**kˀene* | mother | |
+| \**iyaqˀ* | father's sister and her daughter | Crow type |
+| \**sixa* | sibling | |
+| \**noqˀa* | grandparent | (?) |
+| \**qˀaye* | hand | |
+| \**peri* | foot | (?) |
+| \**xima* | head | |
+| \**ceke* | eye | |
+| \**tˀala* | ear | |
+| \**cˀiša* | blood; red | |
+| \**hinax* | breath | |
+| \**kiya* | wild reindeer | |
+| \**kˀalxo* | ptarmigan | |
+| \**sotˀa* | lemming | |
+| \**kemer* | wolf | |
+| \**qˀorti* | fish | |
+| \**nolo* | lake | |
+| \**teyxa* | tundra, open land | |
+| \**lakˀi* | lichen; yellow-green | |
+| \**mayeqˀ* | cloudberry | |
+| \**sinta* | snow | |
+| \**qˀelme* | ice | |
+| \**hiwa* | wind | |
+| \**coti* | sun | |
+| \**Ameya* | the great moon; a month | |
+| \**Kˀiki* | the small moon | |
+| \**pelto* | star | (?) |
+| \**qˀara* | dark; night | |
+| \**pela* | white, snowy | |
+| \**ciqˀa* | knife | |
+| \**xeta* | sled | |
+| \**ŋaca* | tent | |
+| \**tˀeka* | fire | |
+| \**ciro* | dog | |
+| \**-kˀa* | held | |
+| \**rexa* | take up, take into keeping | |
+| \**tˀasi* | pass on, give | |
+| \**tˀaqe* | hunt | |
+| \**soqi* | see | |
+| \**kani* | hear | |
+| \**yema* | eat | |
+| \**melo* | drink | |
+| \**iwa* | go | |
+| \**tora* | come | |
+| \**kˀesa* | die | |
+| \**axo* | one | |
+| \**kˀeta* | two | |
+
+**Loans.** In the proto-language none can be identified. The daughters took \**xēs* "salt" from [[langfam-461n-0234e|Family 1]] as *xes*, and branch 139.2 took herding and its words from [[langfam-657n-1003e|Family 124]], among them 124's \**ǯoxa* "herded reindeer" as *čoxa*. Family 124 in turn took \**kˀalxo* "ptarmigan" as \**kalxo*.
+
+### In the daughters
+
+- **Branch 139.1** (about 40,000 speakers, around 67°N 81°E, hunters and fishers) keeps the ejectives and the full possession chain, and still has no word for "buy": trade is "taking up from" a stranger.
+- **Branch 139.2** (about 40,000, around 66°N 83°E, the warmest and wettest of the three; over two-fifths herders) took up reindeer herding from Family 124. Herd animals are the one class of thing it allows to be simply "mine", with a new suffix taken from \**-kˀa*: herders say this is because the animals were never anyone else's.
+- **Branch 139.3** (about 40,000, around 68°N 82°E, the coldest) turned the ejectives into glottal stops followed by plain consonants (*ʔk, ʔt*), and it lost the ergative case in everyday speech, keeping it only for animals and spirits that act.

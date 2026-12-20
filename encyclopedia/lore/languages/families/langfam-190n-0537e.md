@@ -22,3 +22,87 @@ aliases: [Family 176]
 
 Family 176 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 10,187 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is a survivor of the mosaic of 9,000 years ago or more, alone on a dry island of the central sea around 19°N 54°E. Its ancestor, Pre-176, can be reached only by internal reconstruction and by comparing its three dialects, which reaches back perhaps 2,000 years: a shallower and less certain picture than a family proto. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | Pre-176 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 19°N 54°E |
+| Homeland | a round, hilly island with dry savanna and thornscrub, about 400 m high in the middle; farming of millet and pulses with the short rains, goat-keeping, fishing on the reef |
+| Typology | agglutinative and prefixing; active–stative; object–verb–subject |
+| Signature | ring-island space: every verb of motion says whether it goes inland, seaward, sunwise round the island or against the sun |
+| Neighbours then | no land neighbours; traders of [[langfam-428n-0576e\|Family 7]] and [[langfam-461n-0234e\|Family 1]] by sea, and the seafarers of [[langfam-012n-0542e\|Family 95]] to the south |
+
+### Sounds
+
+Seventeen consonants: *p t k*, *b d g*, *m n ny ŋ*, *s h*, *ⱱ l r*, *w y*. The look of the language comes from *ⱱ*, the **labiodental flap**, a rare sound made by flicking the lower lip outward against the upper teeth, like a quick, soft *v*; and from *ə*, the neutral vowel of *about*. Six vowels: *a e i o u ə*. Syllables are CV; stress falls on the root's first syllable.
+
+### Grammar
+
+**Ring-island space.** The island is round, with a mountain in the middle, and space is reckoned on it as on a dial. There are four directions, and one of them must be prefixed to every verb of motion, carrying, looking or throwing:
+
+| Prefix | Direction |
+|---|---|
+| \**ⱱa-* | inland, toward the mountain |
+| \**nyi-* | seaward, toward the shore |
+| \**ku-* | sunwise round the island (the way the sun moves: east, south, west) |
+| \**tə-* | against the sun round the island |
+
+Left, right, north and south do not exist. A pot is "on the sunwise side of the hearth", a person's arm is "the inland arm" or "the seaward arm" depending on where they stand, and boats leave a beach "sunwise" or "against the sun". Off the island, at sea, speakers fall back on the last direction they set out in.
+
+**Active and stative persons.** The verb takes one of two sets of person prefixes, before the direction prefix. Acts done on purpose take the **agent** set (\**mə-* I, \**sa-* you, none for he or she); things that happen to someone take the **patient** set (\**ŋi-* I, \**lo-* you, none). So \**mə-tə-ⱱora* "I walked round against the sun", but \**ŋi-tə-lume* "I drifted round against the sun", carried by the current.
+
+**Order.** The object comes first, then the verb, then the subject: \**nyeka ku-taro Həmo* "Həmo drove the goats sunwise round". Scholars think the order arose from topic-fronting: the thing talked about came first, and the doer was added at the end when needed.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Nyeka ku-taro Həmo.* | goat SUNWISE-drive Həmo | Həmo drove the goats round the island, sunwise. |
+| \**Ŋi-tə-lume.* | 1SG.PAT-AGAINST.SUN-drift | I drifted round against the sun (the current took me). |
+
+### Speech and use
+
+- **Sunwise is right.** Going sunwise is the proper, lucky way: funerals go against the sun, and a guest who walks against the sun round a house is taken to be bringing bad news. Directions given "against the sun" are a polite way of warning someone off.
+- **Greeting.** People meeting on a path ask \**Sa-ku-ⱱora?* "Are you walking sunwise?", naming the direction the other person seems to be taking, and the answer is the direction they really are going. Two people going the same way walk on together.
+- **Rain.** The short rains come from the sea on one side of the island, and the words for good and bad luck are \**nyi-sabi* "rain from seaward" and \**ⱱa-sabi* "rain from inland", from the side the rain arrives.
+
+### Vocabulary
+
+| Proto-form | Meaning |
+|---|---|
+| \**ruⱱe* | person |
+| \**dela* | man |
+| \**sonə* | woman |
+| \**pipo* | child |
+| \**kəbu* | head |
+| \**misə* | eye |
+| \**ⱱalo* | arm and hand |
+| \**kədi* | foot |
+| \**ŋome* | island; the whole land |
+| \**hoⱱə* | mountain |
+| \**gəna* | shore |
+| \**lumə* | sea |
+| \**nyeka* | goat |
+| \**tamə* | millet |
+| \**sabi* | rain |
+| \**walu* | sun |
+| \**Ina* | the great moon; a month |
+| \**Pəri* | the small moon |
+| \**ruka* | fire |
+| \**taro* | drive (animals) |
+| \**ⱱora* | walk |
+| \**lume* | drift |
+| \**neⱱi* | see |
+| \**hamə* | eat |
+| \**budi* | die |
+| \**səka* | one |
+| \**diro* | two |
+
+**Loans.** From the [[langfam-428n-0576e|Family 7]] traders came \**kret* "goat", as *kərete*, now the word for a he-goat; \**xet* "barley", as *heta*, though the islanders grow millet; and \**q'ep* "debt", as *kepə*.
+
+### Today
+
+The language (176.1, about 18,600 speakers) is spoken all round the island in three dialects. The north and east dialects keep the four directions in full; the south-west dialect, on the side facing the trade harbour, now uses Family 7's left and right as well, with the old directions for walking and boats. Most adults speak a Family 7 language for trade, and children still learn the island language first. Its speakers are proud of it as "the speech that knows the island", and it is not under immediate threat.
