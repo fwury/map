@@ -40,3 +40,124 @@ Its expansion reached 597 regions; later expansions took back all but 10 of them
 
 [[langfam-082s-1375w|Family 38 (island seafarers)]] (33 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (33 % of its borders), [[langfam-142s-1679w|Family 53 (island rainforest relics)]] (22 % of its borders), [[langfam-390s-1450w|Family 5 (west Selidō grain farmers)]] (11 % of its borders), [[langfam-609s-1210w|Family 123 (south Selidō desert herders)]] (1 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 128 is the language of a seafaring people who set out about 5,100 years ago from islands off the west coast of Bēsadō, around 16°S, and spread across thousands of kilometres of the southern ocean, from the tropics to the edge of the polar ice. Its seven branches are scattered: one on the coast of Family 53's great island, one on the cold coasts of south Bēsadō, three among the tundra herders of Selidō, and one tiny group near 70°S. The proto-language is reconstructed with fair confidence, helped by the route songs, which keep older forms than ordinary speech. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 5,100 years ago, around 16°S 107°W |
+| Homeland | small, mild islands with forest and cool coasts; fishing and sailing, with gardens |
+| Typology | isolating; nominative; subject–verb–object in speech, verb–object–subject in song |
+| Signature | the route-song register: sailing routes are sung, in an older verb-first grammar |
+| Neighbours then | the farmers of Family 8 on the mainland coast; the seafarers of Family 38 came later |
+
+### Sounds
+
+**Consonants.** Thirteen: *p t k kw*, *m n ŋ*, *v s h*, *l r w*. There are no voiced stops.
+
+**Vowels.** Five, *a e i o u*. Two vowels side by side belong to two syllables, never to one diphthong, and the dieresis on the second marks this: \**taïme* "canoe" has three syllables, *ta-i-me*. Long runs of vowels are typical (\**pelaükeï* "outrigger").
+
+**Syllables.** CV and V only. Stress is on the first syllable in speech; in song, every syllable takes one note and none is stressed.
+
+### Grammar
+
+The language is **isolating**: words do not change. Grammar is carried by order and by particles.
+
+- **Aspect particles** stand before the verb: \**ke* (done), \**ri* (going on), \**sa* (coming, intended).
+- **Plural** is the particle \**ŋaï* before the noun, used only when number matters.
+- **Possession**: the possessor follows the thing, after \**ta*: \**taïme ta hakwa* "the navigator's canoe".
+- **Prepositions**: \**ve* (to), \**mo* (from), \**ha* (at, with).
+- **Pronouns**: \**au* (I), \**si* (you), \**ne* (he, she), \**aure* (we), \**sire* (you all), \**nere* (they). The forms with \**-re* are plurals.
+
+**Word order in speech** is subject–verb–object: \**Hakwa ke ŋikwa taïme* "the navigator sailed the canoe".
+
+**The route-song register.** Every voyage the people knew was kept as a song: a list of legs (\**toü*), each named by the star to steer by, the swell to cross, the birds and water colour to watch for, and the landfall. A navigator (\**hakwa*) learned dozens by heart. The songs are sung on a fixed melody, one note to a syllable, and their grammar differs from speech in three ways:
+1. **Verb first.** The order is verb–object–subject: "steers the star, the canoe".
+2. **The canoe is the speaker.** The subject of every song verb is the canoe, marked with the old particle \**e*; the crew and the navigator never appear.
+3. **No aspect particles.** Every leg is in a timeless present, so that a song sung on shore and a song sung at sea mean the same.
+
+Scholars take the song order to be the older one: the speech of the proto was moving from verb-first to verb-middle, and the songs froze the earlier stage, as hymns and laws often do. The register is the family's signature, and it is also how the reconstruction was made: many star and island names are known only from songs.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Hakwa ke ŋikwa taïme ve tovo.* | navigator PFV sail canoe to island | The navigator sailed the canoe to the island. (speech) |
+| \**Kure neïhu e taïme.* | steer star SUBJ canoe | The canoe steers by the star. (song) |
+| \**Seï pahaï e taïme, la ve Tovo-Pine.* | see seabird SUBJ canoe go to island-cloud | The canoe sees the seabird; it goes to Cloud Island. (song) |
+
+### Speech and use
+
+- **Who may sing.** Only a navigator, or one being trained, sings the route songs in full. Others may hum the melody, but singing the words without the right is like steering someone else's canoe.
+- **Crew kin.** Everyone who has sailed a long voyage in the same canoe calls the others \**ŋaïpa* "crewmate", the word for a sibling, and they may not marry.
+- **At sea,** no one says the name of the landfall until it is seen; the song names it, and the song is enough.
+
+### Vocabulary
+
+The words are those of tropical-to-temperate islanders: canoes, swells, stars, reefs, whales and seabirds. There is no inherited word for ice or snow, and the polar branches built theirs anew.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**naï* | person | |
+| \**vone* | man | |
+| \**heïla* | woman | |
+| \**pi* | child | |
+| \**tapo* | father | |
+| \**soüra* | mother | |
+| \**ŋaïpa* | sibling; crewmate | |
+| \**lekwa* | spouse | |
+| \**hoüŋo* | elder | |
+| \**hakwa* | navigator, keeper of songs | |
+| \**kwoïme* | head | |
+| \**seïra* | eye | |
+| \**laüte* | hand | |
+| \**rovi* | foot | |
+| \**taïme* | canoe | |
+| \**pelaükeï* | outrigger | |
+| \**lato* | sail | |
+| \**ŋine* | paddle; to paddle | |
+| \**kure* | steering oar; to steer | |
+| \**nowo* | rope | |
+| \**toü* | leg of a voyage | |
+| \**saïwe* | route song | |
+| \**neïhu* | star | |
+| \**wohe* | swell | |
+| \**poïle* | wave | |
+| \**lewuku* | current | |
+| \**moü* | sea | |
+| \**tovo* | island | |
+| \**kakaï* | reef | |
+| \**sira* | shore | |
+| \**pahaï* | seabird | |
+| \**noïpe* | fish | |
+| \**vaükwo* | whale | |
+| \**païma* | wind | |
+| \**kwuheï* | rain | |
+| \**pine* | cloud | |
+| \**leseï* | sun | |
+| \**Saïhuŋa* | the great moon; a month | |
+| \**Haü* | the small moon | |
+| \**ro* | night | |
+| \**pa* | fresh water | |
+| \**popa* | fire | |
+| \**wasaï* | house | |
+| \**neïlaïsa* | ghost of one drowned | |
+| \**ŋikwa* | sail (verb) | |
+| \**la* | go | |
+| \**seï* | see | From \**seïra* eye |
+| \**ni* | say | |
+| \**pe* | eat | |
+| \**wi* | give | |
+| \**hoko* | catch | |
+
+**Loans.** Branch 128.1 took *ŋolo* (village) from [[langfam-084n-0920w|Family 8]] \**ŋo²lo²*, losing the tones. The herding branches took the snow-deer from [[langfam-609s-1210w|Family 123]]: *kiwo* from \**ȝibo*, since the family has no *ȝ* or *b*. Branch 128.2 took *lapa* (taro) from [[langfam-082s-1375w|Family 38]] \**laba*.
+
+### In the daughters
+
+- **Branch 128.1** (about 98,000, around 54°S 81°W, cold conifer coast) is half the family. It kept the songs longest, and made the first word for ice, *moü-kwoïme* "sea-head".
+- **Branch 128.2** (about 68,000, around 15°S 167°W, on the rainforest coast of Family 53's island) borrowed possessive classifiers from Family 53 for canoes and fish.
+- **Branches 128.3, 128.4 and 128.5** (about 9,700, 7,700 and 7,100, around 59–61°S 154–165°W, on the tundra coast) became snow-deer herders among Family 123. They lost the route songs, but sing their herds' names to the same melody, in the same verb-first order.
+- **Branch 128.6** (342 speakers, around 70°S 164°E, on a polar coast, fishing) is the furthest south any seafarers reached. Its last song describes the way back north, which no one has sailed in living memory.
+- **Branch 128.7** (22 speakers, around 17°S 69°W) is all that remains of the family on the mainland coast, spoken by a few elderly fishers.

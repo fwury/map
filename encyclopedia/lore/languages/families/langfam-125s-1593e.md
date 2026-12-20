@@ -22,3 +22,95 @@ aliases: [Family 195]
 
 Family 195 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,528 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a hot island of dry forest in the southern ocean, about 400 km from the nearest branch of [[langfam-366s-1352e|Family 12]]. Its ancestor, here called Pre-195, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It had few affixes, but did much of its grammar by repeating words or parts of words, in five distinct ways. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 12°S 159°E; the line itself is 9,000 years old or more |
+| Homeland | hot, seasonally dry island forest near the coast; farming of yams and a hardy grain, with burning of the fields |
+| Typology | agglutinative and reduplicating; nominative–accusative; subject–verb–object |
+| Signature | five kinds of reduplication, each a grammatical category |
+| Neighbours then | none known; Family 12's seafaring farmers reached the area later |
+
+### Sounds
+
+- **Consonants:** *p t k*, *ts*, *m n*, *s h*, *l y w*: eleven.
+- **Syllabic nasals.** *m* and *n* can make a syllable alone, written with an acute: \**ḿna* "person" (two syllables, *ḿ-na*), \**tsoḿ* "fire".
+- **Vowels:** *a e i o u*.
+- **Syllables:** CV, a syllabic nasal, or CV plus a syllabic nasal. Stress is on the first syllable.
+
+### Grammar
+
+**Order** is subject–verb–object, with few affixes: a past suffix \**-lo*, a future particle \**ḿpa*, and prepositions.
+
+**Five reduplications.** Each copies a different part of the word, and each has its own meaning:
+
+| Pattern | Example | Meaning |
+|---|---|---|
+| Whole word | \**keme-keme* "yams"; \**ńpatu-ńpatu* "hit again and again" | plural; repeated action |
+| First syllable | \**ke-keme* "is (being) a yam"; \**ye-yeḿ* "is eating" | going on |
+| Last syllable | \**keme-me* "a small yam"; \**talo-lo* "a mere boy" | small, slight, somewhat |
+| Whole word with *u* for every vowel | \**hoḿ-huḿ* "rain here and there"; \**pomi-pumu* "field after field" | scattered, one by one |
+| Whole word three times | \**tiḿ-tiḿ-tiḿ* "stare"; \**pupe-pupe-pupe* "the full great moon" | utterly, to the full |
+
+The patterns stack: \**ye-yeḿ-yeḿ* (first syllable + whole word) is "keeps on eating, bit by bit".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Talo ye-yeḿ keme.* | man PROG-eat yam | The man is eating a yam. |
+| \**Ḿmi-ḿmi ńpatu-ńpatu-ńpatu metsi.* | child-PL hit-UTTERLY dog | The children gave the dog a thorough beating. |
+
+### Speech and use
+
+- **Modesty by the last syllable.** Adults speak of their own work and goods with the "slight" form: \**noyu-yu* "my little house", whatever its size. Using it of someone else's goods is belittling.
+- **Triple praise is for children.** Saying a thing three times is reserved for praising babies and for grief; praising an adult that way sounds mocking.
+- **Burning the fields** is announced with the scattered form, \**tsoḿ-tsuḿ* "fires here and there", as a warning to neighbours.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ḿna* | person | |
+| \**talo* | man; boy | |
+| \**hese* | woman | |
+| \**ḿmi* | child | |
+| \**ḿyu* | mother | |
+| \**teho* | father | |
+| \**noyu* | house | |
+| \**pomi* | field | |
+| \**keme* | yam | |
+| \**soti* | grain | |
+| \**nipo* | tree | |
+| \**hete* | leaf | |
+| \**ḿki* | stone | |
+| \**tsoḿ* | fire; burn | |
+| \**hoḿ* | rain | |
+| \**saḿ* | dry season | |
+| \**ḿlu* | water | |
+| \**mapa* | sun | |
+| \**Pupe* | the great moon; a month | |
+| \**Ńyanu* | the small moon | |
+| \**ḿpo* | night | |
+| \**metsi* | dog | |
+| \**wopo* | bird | |
+| \**ńpumo* | ghost | |
+| \**naḿ* | go | |
+| \**ḿhi* | come | |
+| \**tiḿ* | see | |
+| \**yeḿ* | eat | |
+| \**suyo* | give | |
+| \**hemo* | take | |
+| \**ńpatu* | hit | |
+| \**waḿ* | plant | |
+| \**ḿye* | say | |
+
+**Loans.** Two words came from Family 12's seafaring farmers: *pena* (a newer grain) from \**bə́ṇ*, and *teko* (fowl) from \**ṭə̀k*. Both reduplicate like native words: *teko-teko* "fowls".
+
+### Today
+
+About 8,300 people speak the language, on a hot island of dry forest around 12°S 159°E, where they farm. There are two dialects, north and south. The language is spoken by all ages and is not threatened. In the younger generation the "scattered" pattern is fading, replaced by the whole-word plural.

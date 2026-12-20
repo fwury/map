@@ -22,3 +22,84 @@ aliases: [Family 230]
 
 Family 230 (southeast Ēkudō northern isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,221 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on an icy coast in southeast Ēkudō, near the farmers of [[langfam-366s-1352e|Family 12]] and the Hittup of Family 90. Its ancestor, here called Pre-230, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Adults are never named: they are "the parent of" their eldest child, and the verb agrees with that status. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 35°S 143°E; the line itself is 9,000 years old or more |
+| Homeland | ice and snow on a cold, dry coast; fishing and sealing |
+| Typology | fusional; nominative–accusative; subject–object–verb |
+| Signature | teknonymy in grammar: adults are spoken of as "parent of" a child |
+| Neighbours then | the ancestors of Family 12's farmers, inland |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, retroflex *ṭ ḍ ṇ* written with a dot below, as in Family 12, *s*, *m n*, *l r*, *w y*: sixteen. The retroflex series is shared with Family 12 and may come from long contact.
+- **Vowels:** *a e i o u* and *ə*.
+- **Syllables:** CV and CVC. Stress is on the first syllable.
+
+### Grammar
+
+**Teknonymy.** Once a person has a child, their own name is never used again. They are \**ṇen* "parent of" plus the eldest child's name: \**ṇen Kosa* "Kosa's parent". A childless adult is \**rere* "sibling of" plus a younger sibling's name. Children keep their names.
+
+**Verbs** come last, and their endings fuse tense with the kind of subject. A third person who is a named child and one who is a "parent of" take different endings:
+
+| | Present | Past |
+|---|---|---|
+| I | \**-o* | \**-uk* |
+| you | \**-i* | \**-ik* |
+| a child | \**-a* | \**-ak* |
+| an adult ("parent of") | \**-əṭ* | \**-ənok* |
+
+So the verb alone tells whether a child or a grown person did something. Nouns take a few case suffixes, such as \**-lə* "to".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ṇen Kosa ḍuṇuṇ ṇiḍ-ənok.* | parent.of Kosa seal kill-PST.ADULT | Kosa's parent killed a seal. |
+| \**Mi patuk-lə debə-ak.* | child sea-ALL go-PST.CHILD | The child went to the sea. |
+
+### Speech and use
+
+- **A first birth** is celebrated as the day the parents "lose their names"; using a parent's old name afterwards is mockery.
+- **When an eldest child dies,** the parents take the next child's name, but only after a year in which they are called "parent of no one".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**goluṇ* | person | |
+| \**neṇok* | man | |
+| \**yuyil* | woman | |
+| \**mi* | child | |
+| \**ṇen* | parent of | |
+| \**rere* | sibling of | |
+| \**ləṭ* | name | |
+| \**ḍuṇuṇ* | seal | |
+| \**kosa* | fish | Also a common child's name |
+| \**ṭoṭ* | ice | |
+| \**tinul* | snow | |
+| \**patuk* | sea | |
+| \**wiṇo* | sun | |
+| \**Momul* | the great moon; a month | |
+| \**Ṭebuṇ* | the small moon | |
+| \**danol* | night | |
+| \**ṭilol* | lamp | |
+| \**gin* | fire | |
+| \**rewuk* | boat | |
+| \**taṇeṭ* | spear | |
+| \**ludəṭ* | ghost | |
+| \**ṇiḍ-* | kill | |
+| \**debə-* | go | |
+| \**nun-* | come | |
+| \**tawe-* | give | |
+
+**Loans.** From Family 12 came *ḍoy* (god), from \**ḍôy*, and *kul* (grave), from \**kúl*.
+
+### Today
+
+About 720 people speak the language, on an icy coast around 35°S 143°E, where they fish. There is one dialect. All adults also speak a Family 12 language. Only a few families still raise children in it, and it is endangered.

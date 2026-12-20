@@ -22,3 +22,95 @@ aliases: [Family 164]
 
 Family 164 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 6,755 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on hill islands off the southeast coast of Ēkudō, about 600 km from the nearest branch of [[langfam-366s-1352e|Family 12]]. Its ancestor, here called Pre-164, is reached only by internal reconstruction and by comparing the dialects, so it is shallower and less certain than the proto-language of a family. It had breathy stops, an active–stative grammar, and a set of counting words that sort things by how the hand holds them. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 28°S 150°E; the line itself is 9,000 years old or more |
+| Homeland | warm island rainforest in hills around 500 m, fairly dry for a rainforest; farming of tubers |
+| Typology | agglutinative, with numeral classifiers; active–stative; subject–verb–object |
+| Signature | grip classifiers: things are counted by how the hand holds them |
+| Neighbours then | none known; the farmers of Family 12 on the mainland were reached by trade |
+
+### Sounds
+
+- **Consonants:** *p t c k*, *b d j g*, the breathy-voiced *bh dh jh gh* (voiced with a sigh of breath), *m n ñ ŋ*, *s h l r w y*: twenty-one.
+- **Vowels:** *a e i o u*.
+- **Syllables:** open (CV), with stress on the first syllable.
+
+### Grammar
+
+**Active–stative alignment.** The verb takes a prefix for its subject, and there are two sets. Subjects who act on purpose take the **active** prefixes (\**ŋa-* I, \**hi-* you, \**i-* he or she); subjects to whom something happens take the **stative** ones (\**mu-* I, \**ku-* you, \**u-* he or she): \**ŋa-wi* "I went", but \**mu-lusa* "I fell". The object is not marked.
+
+**Grip classifiers.** A number never stands directly before a noun. Between them comes a classifier that says how the thing is held:
+
+| Classifier | Grip | For |
+|---|---|---|
+| \**ki* | pinch | seeds, beads, insects |
+| \**ghu* | fist | stones, tubers, fruit |
+| \**le* | flat palm | leaves, cloth, fish fillets |
+| \**ca* | two-handed scoop | water, flour, soil |
+| \**bhimu* | cradle in the arms | babies, pots, bundles |
+| \**roru* | shoulder | logs, poles, carcasses |
+| \**ñubo* | hooked finger | bags, strung fish, baskets |
+| \**dho* | led by the hand | people, walking animals |
+| \**jhu* | dragged | canoes, the dead |
+
+Counting a living person with \**jhu* (dragged) treats them as a corpse, and is the gravest insult in the language.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Yidade i-lu se bhimu guke.* | woman 3SG.ACT-give one CRADLE pot | The woman gave one pot. |
+| \**Ŋa-pañe lo ki tisi, mu-lusa.* | 1SG.ACT-eat three PINCH seed 1SG.STAT-fall | I ate three seeds and fell over. |
+
+### Speech and use
+
+- **Asking for food** is done with a classifier alone: "a fist?" means "could you spare a tuber?", and "a scoop?" asks for water.
+- **Guests** are counted with \**dho* (led by the hand) when they arrive, as a sign that the host takes charge of them.
+- **Excuses** use the stative prefixes: \**mu-pañe* "I ate (it happened to me)" is a confession that one could not help it.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**muhasa* | person | |
+| \**de* | man | |
+| \**yidade* | woman | |
+| \**ñeño* | baby | |
+| \**ma* | mother | |
+| \**ba* | father; two | |
+| \**gori* | tree | |
+| \**belo* | tuber | |
+| \**tisi* | seed | |
+| \**pebho* | stone | |
+| \**ri* | water | |
+| \**hiwu* | rain | |
+| \**jhumeko* | hill | |
+| \**nehu* | fire | |
+| \**rone* | sun | |
+| \**Polesi* | the great moon; a month | |
+| \**Wiyo* | the small moon | |
+| \**ŋodo* | night | |
+| \**mikusu* | house | |
+| \**guke* | pot | |
+| \**tarodha* | fish | |
+| \**rewuño* | pig | |
+| \**ñitebe* | bird | |
+| \**wi-* | go | |
+| \**mihe-* | see | |
+| \**pañe-* | eat | |
+| \**lu-* | give | |
+| \**lusa-* | fall | |
+| \**goro-* | sleep | |
+| \**se, ba, lo, yi, gha* | one to five | \**ba* "two" is also "father" (?) |
+
+**Loans.** From the Family 12 traders came *pehe* (honey), from \**pə̂y*, and *kuhi* (dog), from \**kúy*. Both take the classifier \**dho* (led by the hand) when counted, as animals that walk, even honey, perhaps because it came in jars carried on a string.
+
+### Today
+
+About 31,000 people speak the language, on hill islands around 28°S 150°E, where they farm. There are two dialects. Men who trade on the mainland also speak a Family 12 language, but the language is used at home by everyone and is not threatened. In the speech of younger people, the fist classifier \**ghu* is spreading to most things, as general classifiers do.

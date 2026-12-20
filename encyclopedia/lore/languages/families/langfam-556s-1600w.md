@@ -22,3 +22,80 @@ aliases: [Family 218]
 
 Family 218 (large-island northern isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 4,842 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on an ice coast of a large island in the far south, around 56°S, near the herders of Family 123, the farmers of Family 5 and the seafarers of Family 128. Its ancestor, here called Pre-218, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its verbs rank the beings of the sea above people, so every catch is spoken of as a gift. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 56°S 160°W; the line itself is 9,000 years old or more |
+| Homeland | an ice-bound coast, mild for its latitude; fishing, sealing and whaling from boats |
+| Typology | fusional; direct–inverse; verb–subject–object |
+| Signature | the receiving voice: what is taken from the sea is taken by its leave |
+| Neighbours then | none known; the farmers and herders came much later |
+
+### Sounds
+
+- **Consonants:** *p t k q*, *θ* (as in "thin"), *s*, *χ* (a uvular /χ/), *h*, *m n*, *l r w*: thirteen, written with Greek letters for the two fricatives.
+- **Vowels:** *a e i o u*.
+- **Syllables:** CV and CVC. Stress is on the first syllable.
+
+### Grammar
+
+**Direct and inverse.** Every transitive verb says whether the higher-ranked being acts on the lower (**direct**) or the lower on the higher (**inverse**). The ranks are: the sea and its beings (seals, whales, fish) above people, and people above land things. The endings fuse direction with tense:
+
+| | Present | Past |
+|---|---|---|
+| Direct | \**-a* | \**-eθ* |
+| Inverse | \**-o* | \**-uχ* |
+
+So any act of taking from the sea is inverse: \**mol-uχ rewel mowul* "the man took a seal (by its leave)". Speakers paraphrase the inverse as "the seal gave itself", and there is no grammatical way to say a man simply took a seal.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Mol-uχ rewel mowul.* | take-PST.INV man seal | The man took a seal (it let him). |
+| \**Θel-eθ rewel nimo.* | see-PST.DIR man child | The man saw the child. |
+
+### Speech and use
+
+- **Thanks to the catch.** A hunter returning says \**χus-a mowul* "the seal gives", in the direct form, since the seal outranks him.
+- **Boasting** of a catch in the direct form is a mistake a child makes, corrected at once: it is said to drive the seals away.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**han* | person | |
+| \**rewel* | man | |
+| \**wumi* | woman | |
+| \**nimo* | child | |
+| \**mowul* | seal | |
+| \**χewol* | whale | |
+| \**kul* | fish | |
+| \**θal* | sea | |
+| \**maθ* | ice | |
+| \**θu* | snow | |
+| \**qahuθ* | boat | |
+| \**kimaχ* | spear | |
+| \**χilal* | net | |
+| \**win* | sun | |
+| \**Tema* | the great moon; a month | |
+| \**Miχ* | the small moon | |
+| \**ton* | night | |
+| \**wus* | fire | |
+| \**θehe* | house | |
+| \**wuqes* | ghost | |
+| \**χus-* | give | |
+| \**mol-* | take | |
+| \**θel-* | see | |
+| \**haran-* | come | |
+| \**no-* | eat | |
+
+**Loans.** From [[langfam-390s-1450w|Family 5]]'s cold branches came *reθin* (frost), from \**rethyn*, and from [[langfam-163s-1073w|Family 128]] *taim* (plank boat), from \**taïme* "canoe". Neither is ranked with the sea beings.
+
+### Today
+
+About 1,900 people speak the language, on an ice coast around 56°S 160°W, where they fish. There is one dialect. Most adults also speak a Family 5 or Family 123 language. Children still learn it, but in fewer families each generation, and it is threatened.

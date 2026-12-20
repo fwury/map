@@ -22,3 +22,85 @@ aliases: [Family 222]
 
 Family 222 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,643 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a hot, low rainforest island on the equator, about 300 km from the nearest branch of [[langfam-009s-1129w|Family 2]]. Its ancestor, here called Pre-222, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its speakers believe that small children can see the dead, and the grammar gives a child's report its own evidential. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 2°S 143°W; the line itself is 9,000 years old or more |
+| Homeland | hot rainforest on a low island at sea level; farming of taro and palms, with pigs and fishing |
+| Typology | fusional; nominative–accusative; subject–verb–object |
+| Signature | the child-witness evidential: children see the dead |
+| Neighbours then | none known |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, the affricates *pf bv ts* (a *p* or *b* released through the lips and teeth, and /ts/), *f v s*, *m n*, *l r*: sixteen.
+- **Vowels:** *a e i o u*.
+- **Syllables:** open (CV). Stress is on the first syllable.
+
+### Grammar
+
+Order is subject–verb–object. **Verb endings** fuse tense with the source of the speaker's knowledge (an **evidential**):
+
+| | Ending |
+|---|---|
+| Present, seen | \**-a* |
+| Past, seen by the speaker | \**-o* |
+| Past, told by an adult | \**-etsi* |
+| Past, seen by a child | \**-upfe* |
+
+**The child witness.** Small children, until about the age of seven, are believed to see the dead and the spirits, who are invisible to adults. What a child reports is passed on with \**-upfe*, and for anything to do with the dead it outranks an adult's own sight. An adult who claims to have seen a ghost himself, with \**-o*, is suspected of lying or of being possessed.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Pfasu tsam-upfe tsavara.* | ghost come-PST.CHILD house | The dead one came to the house (a child saw it). |
+| \**Boru nip-o ravi.* | man see-PST.SEEN pig | The man saw the pig (I saw it happen). |
+
+### Speech and use
+
+- **The morning asking.** Elders ask the small children each morning whether anyone came in the night, and the answers settle questions of mourning and of sickness.
+- **Children are not hushed** when they speak of the dead; hushing a child is believed to offend the visitor.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**naro* | person | |
+| \**boru* | man | |
+| \**rine* | woman | |
+| \**kitso* | small child | |
+| \**tadi* | mother | |
+| \**dodo* | father | |
+| \**pfasu* | the dead, a ghost | |
+| \**bvinude* | spirit | |
+| \**tsavara* | house | |
+| \**gapa* | garden | |
+| \**pugi* | taro | |
+| \**dalavi* | palm | |
+| \**tasi* | water | |
+| \**tsipe* | rain | |
+| \**liroru* | sea | |
+| \**nutsa* | fish | |
+| \**ravi* | pig | |
+| \**kisike* | bird | |
+| \**vumitu* | sun | |
+| \**Novetsa* | the great moon; a month | |
+| \**Tsono* | the small moon | |
+| \**damo* | night | |
+| \**rero* | fire | |
+| \**nip-* | see | |
+| \**tsam-* | come | |
+| \**vol-* | go | |
+| \**tik-* | eat | |
+| \**pobv-* | die | |
+
+**Loans.** From Family 2's traders came *kuku* (chicken), from \**kúku-ka*, and *bula* (dog), from \**bùla-ka*. Dogs, like children, are believed to see the dead, and a dog's barking at nothing is reported with the child evidential.
+
+### Today
+
+About 1,700 people speak the language, on a hot, low island around 2°S 143°W, where they farm and fish. There is one dialect. Most adults also speak a Family 2 language. Children still learn it at home, but it is small and threatened.

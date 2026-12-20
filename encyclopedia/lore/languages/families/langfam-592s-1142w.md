@@ -22,3 +22,76 @@ aliases: [Family 227]
 
 Family 227 (south Selidō island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,328 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a cold, bare island near 59°S, off the south coast of Selidō, where winter days last only a few hours. Its ancestor, here called Pre-227, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its verbs mark whether an act was done in darkness, and darkness takes half the blame. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 59°S 114°W; the line itself is 9,000 years old or more |
+| Homeland | polar desert and ice on a cold, dry coast; fishing and sealing |
+| Typology | agglutinative; active–stative; subject–object–verb |
+| Signature | the dark aspect: acts done in darkness are only half the doer's |
+| Neighbours then | none known; the farmers of Family 27 and the herders of Family 123 came later to the coasts nearby |
+
+### Sounds
+
+- **Consonants:** *p t k b g*, the retroflexes *ʈ ɖ ɳ* (made with the tongue tip curled back), *s*, *m n*, *l r*, *j w*: fourteen.
+- **Vowels:** *a e i o u*.
+- **Syllables:** open (CV). Stress is on the first syllable.
+
+### Grammar
+
+**Active–stative.** A subject who acts takes the suffix \**-ɖi*; a subject to whom something happens, and any object, is bare. Verbs come last, with the past \**-ra*.
+
+**The dark aspect.** A verb can take \**-ɳu*, from \**ɳuja* "darkness", to say the act was done in the dark: at night, in the long winter dusk, in fog, or by a snow-blind person. An act in the dark is believed to be shared between the doer and the darkness, which "moves the hand". In disputes, harm done in the dark is paid for at half the price, and a speaker who confesses with \**-ɳu* claims that discount. In the light half of the year the suffix is rare; in winter it is everywhere.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kego-ɖi bulu biro-ra.* | man-ACT child hit-PST | The man hit the child. |
+| \**Kego-ɖi bulu biro-ɳu-ra.* | man-ACT child hit-DARK-PST | The man hit the child in the dark (and the dark shares the blame). |
+
+### Speech and use
+
+- **Lamps and witnesses.** Anyone who lights a lamp at a scene takes the dark aspect away from what follows, so a careful person lights one before an argument.
+- **Lovers' talk** is all in the dark aspect, which makes it, by custom, nobody's full responsibility.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**neji* | person | |
+| \**kego* | man | |
+| \**meje* | woman | |
+| \**bulu* | child | |
+| \**gabu* | seal | |
+| \**seli* | fish | |
+| \**supi* | ice | |
+| \**kimu* | snow | |
+| \**ɖolone* | sea | |
+| \**ɳuja* | darkness | Source of \**-ɳu* |
+| \**ʈirage* | light | |
+| \**wiɳu* | sun | |
+| \**Ɖiloɳa* | the great moon; a month | |
+| \**Koɳi* | the small moon | |
+| \**momuʈo* | lamp | |
+| \**pikaʈo* | boat | |
+| \**tujeru* | net | |
+| \**rutu* | knife | |
+| \**gokujo* | house | |
+| \**luguɳa* | ghost | |
+| \**biro-* | hit | |
+| \**jomi-* | take | |
+| \**weki-* | see | |
+| \**ɳumu-* | eat | |
+| \**suɳu-* | go | |
+| \**gape-* | come | |
+
+**Loans.** From [[langfam-364s-1178w|Family 27]] came *kawuʈa* (deer, known from traded hides), from \**kawuṭa*, and *muru* (bear), from \**muṛu*; the island has neither animal.
+
+### Today
+
+About 1,050 people speak the language, on a cold island around 59°S 114°W, where they fish. There is one dialect. Most also speak a Family 27 or Family 123 language. Children still learn it, but the language is threatened.

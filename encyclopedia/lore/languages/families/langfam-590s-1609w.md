@@ -22,3 +22,77 @@ aliases: [Family 231]
 
 Family 231 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 532 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by about five hundred people on a bare polar coast near 59°S, within a hundred kilometres of the herders of [[langfam-609s-1210w|Family 123]] and the farmers' herding branches of [[langfam-390s-1450w|Family 5]]. Its ancestor, here called Pre-231, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. In it, no statement is finished until the listener has repeated its verb. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 59°S 161°W; the line itself is 9,000 years old or more |
+| Homeland | polar desert on a cold coast; fishing, sealing and gathering |
+| Typology | isolating; nominative–accusative; free order, topic first |
+| Signature | the listener completes: no statement is finished until the hearer echoes its verb |
+| Neighbours then | the herders of Family 123 had reached the coast nearby |
+
+### Sounds
+
+- **Consonants:** *p t k*, the glottal stop *'*, *s h*, *ȝ* (/ɣ/, shared with Family 123), *m n*, *l r*, *w j*: thirteen.
+- **Vowels:** *a e i o u*.
+- **Syllables:** every word is one syllable, often closed: \**hak* "seal", \**su'* "ice".
+
+### Grammar
+
+Words do not change. The topic comes first, set off by a pause, and the rest follows in any order, though subject before verb is usual: \**Hak, wot kut* "the seal, the man took (it)". Number words are like Family 123's: \**son* (one), \**mal* (two), \**ȝan* (many), and nothing higher.
+
+**The echo.** A statement is not complete until the listener repeats its verb with the particle \**na*. Until then it is "not yet said": the speaker may still take it back, and nobody may act on it. An unechoed statement is a statement nobody heard, and a speaker who gets no echo has, in effect, been refused.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Hak, wot kut.* — \**Kut na.* | seal man take — take CONFIRM | "The seal, the man took it." — "Took it, yes." |
+| \**Le, mal tut me.* | child two fish eat | The child ate two fish. |
+
+### Speech and use
+
+- **Silence as no.** Withholding the echo is the polite way to disagree or refuse.
+- **Messages** carried by a third person are not complete until the receiver echoes them, and the messenger must bring back the echo.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hen* | person | |
+| \**wot* | man | |
+| \**nik* | woman | |
+| \**le* | child | |
+| \**hak* | seal | |
+| \**tut* | fish | |
+| \**kok* | bird | |
+| \**su'* | ice | |
+| \**suk* | snow | |
+| \**pek* | stone | |
+| \**ho* | sea | |
+| \**hil* | sun | |
+| \**Nok* | the great moon; a month | |
+| \**Ko* | the small moon | |
+| \**mu* | night | |
+| \**hot* | fire | |
+| \**tal* | lamp | |
+| \**put* | skin | |
+| \**son, mal, ȝan* | one, two, many | |
+| \**na* | yes (the echo particle) | |
+| \**wut* | go | |
+| \**jun* | come | |
+| \**sa'* | see | |
+| \**me* | eat | |
+| \**no'* | give | |
+| \**kut* | take | |
+| \**hu'* | say | |
+
+**Loans.** From Family 123 came *ȝip* (snow-deer), from \**ȝibo*, and probably the sound *ȝ* itself. Young people count with *gol* (three) and higher numbers from Family 5 \**gol*.
+
+### Today
+
+About 530 people speak the language, on a cold coast around 59°S 161°W. There is one dialect. All adults also speak a Family 123 or Family 5 language, and few children learn it. It is endangered. The echo has passed into the local speech of Family 123 as a habit of repeating verbs.

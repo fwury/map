@@ -26,3 +26,78 @@ Family 216 (island isolate) is a language isolate of humans: a single language w
 
 [[langfam-060n-0094e|Family 167 (island seafarers)]] (58 % of its borders), [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] (42 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on an ice-bound coast around 45°S, between the seafarers of [[langfam-060n-0094e|Family 167]] and the farmers of [[langfam-392s-0811e|Family 6]]. Its ancestor, here called Pre-216, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It had no imperative at all: nobody told anyone to do anything. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 45°S 38°E; the line itself is 9,000 years old or more |
+| Homeland | ice and snow on a cold coast at about 900 m and below; fishing and sealing |
+| Typology | agglutinative; ergative; object–verb–subject |
+| Signature | no imperative: requests are made by naming one's lack |
+| Neighbours then | unknown; Families 6 and 167 arrived later |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, *s z h*, *m n*, *l r*, *w j*: fifteen.
+- **Vowels:** seven: *a i u*, close *e o*, and open *è ò* (/ɛ ɔ/), written with a grave.
+- **Syllables:** open (CV). Stress is on the first syllable.
+
+### Grammar
+
+**Object–verb–subject.** In a transitive sentence the object comes first and the doer last, marked with the ergative \**-ne*: \**Mowò sòzo-ta buro-ne* "the fish, ate, the man". Intransitive sentences are subject–verb. Verbs take tense (\**-ta* past); nouns take possessor suffixes (\**-mi* my, \**-ha* your).
+
+**No imperative.** There is no command form, and no way to say "give me" or "go". A request is made by stating one's lack, with the privative case \**-dè* ("without"): \**Wòpi-mi lozò-dè gèkò* "my hands are empty of rope". The hearer answers with the offering particle \**ja* and the thing: \**Ja lozò*. Refusing is said as a lack too: "my rope is short". Scholars tie this to sharing in a hard place: once a lack is named, it is everyone's.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Mowò sòzo-ta buro-ne.* | fish eat-PST man-ERG | The man ate the fish. |
+| \**Wòpi-mi lozò-dè gèkò.* | hand-1SG rope-PRIV be.empty | My hands are empty of rope (please give me some rope). |
+
+### Speech and use
+
+- **A named lack must be answered.** Ignoring it is the worst rudeness, and a lack named at a feast must be met by the host.
+- **Children** learn early not to name lacks lightly; a child who says "my belly is empty" at another's fire shames the household.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**jetino* | person | |
+| \**buro* | man | |
+| \**rile* | woman | |
+| \**bigu* | child | |
+| \**wòpi* | hand | |
+| \**lozò* | rope | |
+| \**jònaba* | net | |
+| \**besè* | hook | |
+| \**mowò* | fish | |
+| \**gakèhi* | seal | |
+| \**sokère* | ice | |
+| \**pozòre* | snow | |
+| \**ròhè* | sea | |
+| \**dòko* | boat | |
+| \**tèpu* | fire | |
+| \**mezabu* | sun | |
+| \**Bilèlo* | the great moon; a month | |
+| \**Howuji* | the small moon | |
+| \**ròdòzi* | night | |
+| \**buzòno* | wind | |
+| \**jopine* | house | |
+| \**lèròza* | ghost | |
+| \**depodu* | food | |
+| \**sòzo-* | eat | |
+| \**teza-* | give | |
+| \**hène-* | see | |
+| \**wòbò-* | go | |
+| \**gèkò-* | be empty, lack | |
+
+**Loans.** From Family 6 came *kawini* (dog), from \**kawíni*, and the daughters use Family 6 words for grain and pots. Family 167, whose sailors many men work beside, has not yet been reconstructed in depth.
+
+### Today
+
+About 2,200 people speak the language, on an icy coast around 45°S 38°E, where they fish. There is one dialect. Many men also speak a Family 167 language from work at sea, and some Family 6 traders' speech. Among the young, a borrowed imperative has appeared, which older speakers hear as shockingly rude. The language is threatened.

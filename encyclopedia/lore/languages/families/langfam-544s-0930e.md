@@ -29,3 +29,97 @@ Family 188 (island northern relics) is one of the old families of humans, a surv
 | 188.1 | 11,000 | 58°S 121°E | 1 |
 | 188.2 | 447 | 71°S 103°E | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+Family 188 is spoken by fishing and foraging peoples on polar coasts south of Ēkudō. Its two branches are far apart: the main one around 58°S, and a few hundred people near 71°S, where the sun does not rise for weeks in winter. It is a very old family and the reconstruction is thin. Its most striking feature is that verbs of motion say what surface the motion was on. Reconstructed forms carry an asterisk, doubtful ones (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 54°S 93°E |
+| Homeland | polar desert and ice on a cold coast, very dry; fishing, sealing and gathering on the shore |
+| Typology | agglutinative and prefixing; active–stative; verb–subject–object |
+| Signature | surface agreement: verbs of motion agree with the surface (sea ice, land ice, open water, snow, rock, slush) |
+| Neighbours then | none known |
+
+### Sounds
+
+- **Consonants:** *p t k*, a uvular stop written with the old Greenlandic letter *ĸ* (/q/), *g*, *v s*, *m n ŋ*, *r l j*: thirteen.
+- **Vowels:** *a e i o u*, with long *aa ii uu* written double.
+- **Syllables:** CV and CVC, ending in *ĸ, t, n* or *ŋ*. Stress is on the first long vowel.
+
+### Grammar
+
+**Active–stative.** The verb's first prefix is its subject, and there are two sets: active (\**ŋa-* I, \**ti-* you, \**i-* he or she) for subjects who act, stative (\**mu-* I, \**ku-* you, \**a-* he or she) for subjects to whom things happen.
+
+**Surface agreement.** Every verb of motion takes a second prefix for the surface it happens on. The six surfaces follow the seasons of a polar coast:
+
+| Prefix | Surface |
+|---|---|
+| \**ĸi-* | sea ice |
+| \**ju-* | land ice, glacier |
+| \**pa-* | open water |
+| \**se-* | snow |
+| \**go-* | rock, bare land |
+| \**ve-* | slush, rotten ice |
+
+So \**i-ĸi-uugo* is "he walked (on sea ice)" and \**i-go-uugo* "he walked (on land)". A verb without a surface prefix sounds wrong, as if a word were missing. The prefix often carries the meaning alone: \**ti-ve-saaĸ?* "you ran on slush?" is a rebuke for recklessness.
+
+**Order.** Verb, subject, object, with prepositions.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**I-ĸi-uugo golit.* | 3SG.ACT-SEA.ICE-walk man | The man walked over the sea ice. |
+| \**A-ve-nuŋ iga.* | 3SG.STAT-SLUSH-fall child | The child fell through the slush. |
+
+### Speech and use
+
+- **Asking the ice.** The greeting on meeting someone off the ice is \**Ti-ĸi-uugo?* "you walked on the sea ice?", and the answer reports the state of the surface: a news exchange that has saved lives.
+- **Spring and autumn,** when the sea ice is changing, are spoken of as "slush months", and children are forbidden to use \**ve-* of themselves in play.
+- **The dead** are said to "walk on no surface": their motion verbs take no prefix.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**enaan* | person | |
+| \**golit* | man | |
+| \**sakuu* | woman | |
+| \**iga* | child | |
+| \**ĸeĸ* | sea ice | Source of \**ĸi-* |
+| \**aajuun* | glacier | Source of \**ju-* (?) |
+| \**paŋ* | open water | Source of \**pa-* |
+| \**sejet* | snow | Source of \**se-* |
+| \**ton* | rock | |
+| \**veĸe* | slush | Source of \**ve-* |
+| \**uuket* | seal | |
+| \**ŋuuĸ* | fish | |
+| \**muuŋaŋ* | whale | |
+| \**likii* | seabird | |
+| \**ranoĸ* | sledge | |
+| \**okun* | skin boat | |
+| \**jopiit* | spear | |
+| \**suula* | lamp | |
+| \**voŋ* | snow house | |
+| \**jiiraa* | sun | |
+| \**Iraaĸ* | the great moon; a month | |
+| \**Uŋuun* | the small moon | |
+| \**geŋon* | night | |
+| \**vaaleŋ* | wind | |
+| \**-uugo* | walk, go | |
+| \**-saaĸ* | run | |
+| \**-eru* | drag | |
+| \**-iniŋ* | paddle, swim | |
+| \**-nuŋ* | fall | |
+| \**-ŋe* | see | |
+| \**-guu* | eat | |
+| \**-puu* | kill | |
+
+**Loans.** Branch 188.1 took *vaasu* (tide) from [[langfam-392s-0811e|Family 6]] \**wą́so*, through traders whose coasts lie to the north.
+
+### In the daughters
+
+- **Branch 188.1** (about 10,600, around 58°S 121°E, polar desert and ice on the coast, fishing and foraging) keeps all six surfaces and has added a seventh for the new thin ice of autumn.
+- **Branch 188.2** (about 450, around 71°S 103°E, on a bare polar coast, fishing and other work) lives through weeks of winter darkness. It added a prefix for "an unseen surface", used for any motion in the dark, when no one can say what is underfoot.

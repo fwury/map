@@ -29,3 +29,87 @@ Family 213 (southwest Ēkudō island relics) is one of the old families of human
 | 213.1 | 2,600 | 82°S 11°W | 1 |
 | 213.2 | 470 | 77°S 34°E | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+Family 213 is spoken by two small peoples on the polar coasts, near 82°S and 77°S, where the sun stays below the horizon for months in winter and above it for months in summer. It is a very old family, and its reconstruction is thin. Since day and night mean little there, its speakers count time in sleeps. Reconstructed forms carry an asterisk, doubtful ones (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more; the family's homeland is given as around 41°S 65°E, but both branches now live far to the south |
+| Homeland | polar desert and ice on a coast with almost no snowfall; fishing, sealing and gathering on the shore |
+| Typology | isolating; active–stative; subject–verb–object |
+| Signature | time counted in sleeps, not days |
+| Neighbours then | unknown |
+
+### Sounds
+
+- **Consonants:** *p t k*, the fricatives *ɸ* (/ɸ/, a bilabial f), *s*, *ɣ* (/ɣ/), *h*, *m n ŋ*, *l*: eleven.
+- **Vowels:** *a e i o u*.
+- **Syllables:** every word is one closed or open syllable: \**ɸut* "seal", \**ŋo* "sleep".
+
+### Grammar
+
+Words do not change; order is subject–verb–object. **Pronouns** have two forms: an active one for subjects who act (\**mat* I, \**ɸu* you, \**ta* he or she) and a stative one for subjects to whom things happen, and for objects (\**ŋos* me, \**suŋ* you, \**lo* him, her).
+
+**Time in sleeps.** There is no word for a day. Time is counted in sleeps, and a particle before the verb places an act:
+
+| Particle | When |
+|---|---|
+| \**nu* | this waking, since one last slept |
+| \**ŋo* | one sleep ago |
+| \**ŋoŋo* | two sleeps ago |
+| \**ŋolas* | many sleeps ago |
+| \**ke ŋo*, \**ke ŋoŋo* | after one sleep, after two |
+
+A "sleep" is one person's sleep, so two people may count differently, and a journey is measured in "the sleeps of the slowest walker".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Mat ŋo ŋik ɸut.* | 1SG.ACT one.sleep.ago kill seal | I killed a seal one sleep ago. |
+| \**Ŋos nu kas.* | 1SG.STAT this.waking be.cold | I am cold (now). |
+
+### Speech and use
+
+- **Never wake a sleeper.** Waking someone steals their time; it is done only for danger or death.
+- **Greeting** after a journey: \**Ŋo his?* "How many sleeps?"
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nas* | person | |
+| \**ɣot* | man | |
+| \**les* | woman | |
+| \**mi* | child | |
+| \**ŋo* | sleep; one sleep ago | |
+| \**siŋ* | waking | |
+| \**ɸut* | seal | |
+| \**muk* | fish | |
+| \**kat* | ice | |
+| \**pes* | snow | |
+| \**ɸat* | wind | |
+| \**hiŋ* | sun; the light season | |
+| \**ŋok* | the long dark | |
+| \**Saŋ* | the great moon; a month | |
+| \**Lok* | the small moon | Its tides mark the dark season |
+| \**ŋus* | blubber | |
+| \**hat* | skin tent | |
+| \**kut* | knife | |
+| \**ɣit* | ghost | |
+| \**si* | go | |
+| \**ŋeŋ* | come | |
+| \**kiŋ* | see | |
+| \**tok* | eat | |
+| \**ŋik* | kill | |
+| \**kas* | be cold | |
+| \**his* | how many | |
+
+**Loans.** None can be shown in the proto. Branch 213.2 took *net* (shore) from [[langfam-392s-0811e|Family 6]] \**néti*, through seafarers.
+
+### In the daughters
+
+- **Branch 213.1** (about 2,600, around 82°S 11°W, polar desert on the coast) is among the southernmost peoples of the world. It added "half a sleep" for a nap, used to count hours on the trail.
+- **Branch 213.2** (about 470, around 77°S 34°E, on the ice, fishing) began to count light-season time by the sun's height, and keeps sleep counting for the dark.

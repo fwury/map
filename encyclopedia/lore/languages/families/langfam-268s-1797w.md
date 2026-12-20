@@ -22,3 +22,91 @@ aliases: [Family 191]
 
 Family 191 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 3,069 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a warm island in the southern ocean, the northern member of a cluster of three unrelated languages (with Family 163 and Family 184). Its ancestor, here called Pre-191, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It was a language of one-syllable words, with an object-first order that is rare on Earth, and it counted in fours. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 27°S 180°; the line itself is 9,000 years old or more |
+| Homeland | warm, fairly dry island rainforest near sea level; farming of taro and yams, with fishing |
+| Typology | isolating; ergative (by particle); object–subject–verb |
+| Signature | counting in fours, by the four-bundle |
+| Neighbours then | the speakers of Pre-163 and Pre-184 on the islands to the south |
+
+### Sounds
+
+- **Consonants:** *p t k b d*, *m n ŋ*, *s h l w y*: thirteen.
+- **Vowels:** *a e i o u*.
+- **Tone.** Every syllable is level or falling; the falling tone is written with a circumflex: \**ma* (the ergative particle) against \**mâ* "die", \**to* "tree" against \**tô* "night".
+- **Syllables:** every word is one syllable, CV or CVN, ending in *n* or *ŋ* if anything.
+
+### Grammar
+
+**Object–subject–verb.** The object comes first, then the doer marked by the particle \**ma*, then the verb: \**Yû ta ma teŋ* "the taro, the man ate". Intransitive sentences are subject–verb: \**Ta we* "the man went". Scholars think the order arose from fronting the object as a topic, which became fixed. A particle after the verb, \**yi*, marks a finished act: \**Ta we yi* "the man has gone".
+
+**Counting in fours.** Taro, yams and coconuts were tied in bundles of four for carrying and for gifts, and the number system grew from the bundle:
+
+| | |
+|---|---|
+| 1 \**ni* · 2 \**dô* · 3 \**suŋ* · 4 \**kô* ("bundle") | 5 \**kô ni* · 8 \**dô kô* · 12 \**suŋ kô* |
+| 16 \**bin* ("load", four bundles) | 64 \**lâ* ("canoe-load", four loads) |
+
+So 23 is \**bin, kô, suŋ* "a load, a bundle and three".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Yû ta ma teŋ.* | taro man ERG eat | The man ate the taro. |
+| \**Dô kô yû me ma kû.* | two four taro woman ERG take | The woman took eight taro (two bundles). |
+
+### Speech and use
+
+- **Gifts come in fours.** A gift of a whole number of bundles closes a debt; a gift with a remainder ("a bundle and three") leaves the giver owed, and is the usual way to open an exchange.
+- **Three is quarrel.** Giving exactly three of anything is an insult: the missing fourth is "kept back".
+- **Greeting** is by asking what someone carries: "How many bundles?"
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hê* | person | |
+| \**ta* | man | |
+| \**me* | woman | |
+| \**ŋi* | child | |
+| \**nun* | mother | |
+| \**pâ* | father | |
+| \**yû* | taro | |
+| \**bô* | yam | |
+| \**peŋ* | palm | |
+| \**to* | tree | |
+| \**dîn* | garden | |
+| \**di* | water | |
+| \**hûn* | rain | |
+| \**lun* | sea | |
+| \**lô* | canoe | Shared with 163 and 184 |
+| \**yiŋ* | fish | |
+| \**biŋ* | pig | |
+| \**bî* | bird | |
+| \**dû* | fire | |
+| \**yêŋ* | sun | |
+| \**Mâŋ* | the great moon; a month | |
+| \**Ŋeŋ* | the small moon | |
+| \**tô* | night | |
+| \**hâ* | house | |
+| \**sô* | ghost | |
+| \**teŋ* | eat | |
+| \**ŋa* | give | |
+| \**kû* | take | |
+| \**we* | go | |
+| \**po* | come | |
+| \**ŋâ* | see | |
+| \**mâ* | die | |
+
+**Loans.** Only the canoe word is shared with the neighbouring islands; it shows how all three languages cut a longer word to fit their own shapes.
+
+### Today
+
+About 9,300 people speak the language, on a warm island around 27°S 180°, where they farm and fish. There is one dialect with village differences. Counting by bundles survives in markets and gift exchange, while younger people count in tens borrowed from traders' languages. The language is used by all ages and is not threatened, though it is small.

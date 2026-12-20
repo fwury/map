@@ -22,3 +22,78 @@ aliases: [Family 228]
 
 Family 228 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 3,824 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by under a thousand fishers on a dry stretch of coast near the equator in west Bēsadō, close to speakers of [[langfam-084n-0920w|Family 8]] and of the Hunkhē languages. Its ancestor, here called Pre-228, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its speakers place everything by the sea current that runs along their coast. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 5°S 68°W; the line itself is 9,000 years old or more |
+| Homeland | thornscrub on a hot, dry coast at sea level, under 400 mm of rain; fishing |
+| Typology | isolating; ergative (by particle); subject–verb–object |
+| Signature | directions by the sea current |
+| Neighbours then | unknown |
+
+### Sounds
+
+- **Consonants:** *p t k*, aspirated *ph th kh*, *b d*, *m n ñ*, *s h*, *l w y*: fifteen.
+- **Vowels:** *a e i o u*.
+- **Syllables:** open (CV); most words have one or two syllables.
+
+### Grammar
+
+Words do not change. Order is subject–verb–object. The doer of a transitive act is followed by the particle \**ke*: \**Bethi ke bati kotu* "the man caught a fish". The subject of an intransitive verb has no particle.
+
+**Current directions.** A strong current runs along the coast, and the language places everything by it. There are four directions: \**thu* (up-current, where the current comes from), \**ba* (down-current), \**ñu* (toward the shore) and \**pa* (toward the open sea). They are used on land too: a house has an up-current wall, and a person sits "down-current of the fire". Since the coast bends, "up-current" points to different compass directions in different villages, but always to where the water comes from.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Bethi ke bati kotu.* | man ERG catch fish | The man caught a fish. |
+| \**Lubu wiñu ba.* | boat drift down.current | The boat drifted down-current. |
+
+### Speech and use
+
+- **The drowned** are said to have "gone down-current", and \**ba* is avoided in talk of a sick person.
+- **Guests** are seated up-current of the host, "where the fish come from".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hutho* | person | |
+| \**bethi* | man | |
+| \**nine* | woman | |
+| \**miki* | child | |
+| \**thu* | up-current | |
+| \**ba* | down-current | |
+| \**ñu* | shoreward | |
+| \**pa* | seaward | |
+| \**khuyo* | current | |
+| \**wiye* | sea | |
+| \**sulo* | shore | |
+| \**kotu* | fish | |
+| \**yapha* | net | |
+| \**lubu* | boat | |
+| \**yene* | water | |
+| \**phido* | rain | |
+| \**tobi* | cactus | |
+| \**biba* | fire | |
+| \**thayu* | sun | |
+| \**Howo* | the great moon; a month | |
+| \**Ña* | the small moon | |
+| \**mu* | night | |
+| \**bati* | catch | |
+| \**wiñu* | drift | |
+| \**te* | go | |
+| \**do* | come | |
+| \**su* | see | |
+| \**hu* | eat | |
+
+**Loans.** From Family 8 came *loku* (cooking pot), from \**lo³gu¹*, losing its tones and its *g*.
+
+### Today
+
+About 850 people speak the language, on a dry coast around 5°S 68°W, where they fish. There is one dialect. All adults are bilingual in a neighbouring language, and fewer children learn it each year. It is endangered.

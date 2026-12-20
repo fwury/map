@@ -28,3 +28,77 @@ Family 209 (south Bēsadō highland isolate) is a language isolate of humans: a 
 
 It survives as a relic pocket inside the range of [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken by foragers on the high ice of south Bēsadō, around 2,100 m, entirely surrounded by the farmers of [[langfam-084n-0920w|Family 8]]. Its ancestor, here called Pre-209, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It is the most ejective-rich language of the region, with no clicks, and it makes plurals by turning plain stops into ejectives. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 34°S 70°W; the line itself is 9,000 years old or more |
+| Homeland | high ice and snow around 2,100 m, very snowy; hunting highland deer and birds |
+| Typology | polysynthetic; ergative; subject–object–verb |
+| Signature | ejective fortition: turning a root's stops ejective makes it plural or intense |
+| Neighbours then | the ancestors of [[langfam-326s-0673w|Family 185]] on the ice to the north |
+
+### Sounds
+
+- **Consonants:** plain *p t k q*, ejective *p' t' k' q'* and *ts' tł'* (made with a closed throat and a pop of air), *s ł* (/ɬ/), *m n l r w*: seventeen, six of them ejective. There are no clicks.
+- **Vowels:** *a e i o u*.
+- **Syllables:** CV and CVC. Stress is on the root.
+
+Some scholars link the many ejectives to the thin air of high places, where they may cost less breath; others to the old Family 185 neighbours, who have a few.
+
+### Grammar
+
+The verb is long: ergative prefixes for the doer, absolutive suffixes for the object or intransitive subject, an incorporated noun, and tense (\**-s* past). Free nouns take ergative \**-ił*.
+
+**Ejective fortition.** Making a root's stops ejective makes it more: plural for nouns, repeated or forceful for verbs. \**kał* "ice", \**k'ał* "glacier, ice everywhere"; \**pona* "stone", \**p'ona* "boulder field"; \**kupes* "person", \**k'up'es* "people"; \**tole* "strike", \**t'ole* "strike again and again"; \**qen* "snow", \**q'en* "blizzard". Scholars note the sound itself is harder, so "more sound, more thing".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Roqan-ił łaq'a tole-s.* | man-ERG deer strike-PST | The man struck the deer. |
+| \**Q'en pok'u-s.* | snow.INTENS come-PST | A blizzard came. |
+
+### Speech and use
+
+- **Soft speech to elders.** Ejective forms said of a person are rough; elders are spoken of with plain stops even when many are meant.
+- **Hunters** tell their kills with fortition, and modest hunters understate by using plain forms.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kupes* | person | Plural \**k'up'es* |
+| \**roqan* | man | |
+| \**wewes* | woman | |
+| \**nipun* | child | |
+| \**łerił* | mother | |
+| \**ren* | father | |
+| \**kał* | ice | \**k'ał* glacier |
+| \**qen* | snow | \**q'en* blizzard |
+| \**pona* | stone | \**p'ona* boulder field |
+| \**qekił* | rock shelter | |
+| \**liwe* | sun | |
+| \**Tuk'* | the great moon; a month | |
+| \**Sek'* | the small moon | |
+| \**tł'os* | night | |
+| \**p'ał* | fire | |
+| \**łaq'a* | highland deer | |
+| \**kek'is* | bird | |
+| \**qaq'* | meat | |
+| \**weran* | hide | |
+| \**ts'arin* | ghost | |
+| \**tole-* | strike | |
+| \**pok'u-* | come | |
+| \**wen-* | go | |
+| \**t'eł-* | see | |
+| \**tł'en-* | eat | |
+
+**Loans.** Family 8's implosives were heard as ejectives: *k'et'e* (knife) from \**ke³ɗe¹*, and *p'ilo* (grain) from \**ɓə¹lo²*. Both resist fortition, and their plurals are made with a suffix.
+
+### Today
+
+About 4,200 people speak the language, on the high ice around 34°S 70°W, where they forage and hunt. There is one dialect. Almost all speakers also speak a Family 8 language, which they use at markets below the ice, and young people use it more and more at home. The language is threatened.

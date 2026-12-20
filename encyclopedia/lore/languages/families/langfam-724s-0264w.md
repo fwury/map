@@ -22,3 +22,90 @@ aliases: [Family 234]
 
 Family 234 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,837 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken near 72°S, on an ice coast far from any other people, where for months the light is glare off snow and for months it is twilight or dark. Its ancestor, here called Pre-234, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its colour words name kinds of light, not hues. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 72°S 26°W; the line itself is 9,000 years old or more |
+| Homeland | ice coast, very cold and dry, with months of darkness and months of sun; fishing and sealing |
+| Typology | polysynthetic; active–stative; verb-final |
+| Signature | colour words for light, not hue: nine words for whites, glares and darknesses |
+| Neighbours then | none known |
+
+### Sounds
+
+- **Consonants:** *p t k q*, *s x* (/x/), *m n*, *l r*, the palatal lateral *ʎ* and the velar lateral *ʟ* (a rare sound, an *l* made with the back of the tongue), *w j*: fourteen.
+- **Vowels:** *a e i o u*.
+- **Syllables:** CV and CVC. Stress is on the root.
+
+### Grammar
+
+**The verb** holds a person prefix, an incorporated noun and the root, then aspect (\**-sin* completed). The prefixes are **active** for subjects who act (\**ni-* I, \**i-* he or she) and **stative** for those to whom things happen (\**mo-* I, \**u-* he or she).
+
+**Light words.** Colour words are verbs ("be glare-white"), and the basic ones describe light:
+
+| Word | Light |
+|---|---|
+| \**ʎin* | glare: snow or ice in full sun |
+| \**sasan* | blue-white: snow in shade |
+| \**ʟoʟ* | grey-white: old ice, overcast sky |
+| \**worox* | dark of new ice and open water |
+| \**taxa* | twilight: the blue dimness that lasts for weeks |
+| \**soleʟ* | lamp-lit: the yellow of the inside of a house |
+| \**rex* | warm-bright: fire, blood, the low sun |
+| \**qox* | full dark |
+| \**ʎaxeq* | coloured: anything with a hue at all |
+
+There is no basic word for red, green or blue; a bird's feathers or a stone's colour are \**ʎaxeq*, "coloured", and are described by comparison.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**U-lus-ʎin.* | 3.STAT-snow-be.glare | The snow is glaring (in full sun). |
+| \**Rusex i-ʟaq-ʟepeʟ-sin.* | man 3.ACT-seal-kill-PFV | The man killed a seal. |
+
+### Speech and use
+
+- **Asking the light.** Plans are made by light, not by time: "when it is *taxa*", "before *qox*".
+- **Snow-blindness** is called "eaten by *ʎin*", and one does not praise a bright day aloud.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**jos* | person | |
+| \**rusex* | man | |
+| \**ʟapa* | woman | |
+| \**qi* | child | |
+| \**ʎo* | eye | |
+| \**ʎeʟ* | blood | Said to be \**rex* |
+| \**ʟaq* | seal | |
+| \**xix* | fish | |
+| \**kuq* | ice | |
+| \**lus* | snow | |
+| \**wewoq* | sea | |
+| \**san* | sun | |
+| \**Ran* | the great moon; a month | |
+| \**Mox* | the small moon | |
+| \**suq* | lamp | |
+| \**tos* | fire | |
+| \**ʎin* | glare | |
+| \**sasan* | blue-white | |
+| \**ʟoʟ* | grey-white | |
+| \**taxa* | twilight | |
+| \**qox* | full dark | |
+| \**ʎaxeq* | coloured | |
+| \**jis-* | see | |
+| \**jas-* | go | |
+| \**ʟepeʟ-* | kill | |
+| \**wesex-* | eat | |
+
+**Loans.** The daughters took hue words from [[langfam-468s-0306w|Family 20]], through traders: *sul* (green) from \**ssul* and *wen* (yellow) from \**wenna*. They are used for traded cloth and beads, never for snow or sky.
+
+### Today
+
+About 380 people speak the language, on an ice coast around 72°S 26°W, where they fish and seal. There is one dialect. A few adults also speak a Family 20 language. Few children are learning it, and it is endangered.

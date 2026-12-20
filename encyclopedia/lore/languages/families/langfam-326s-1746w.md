@@ -22,3 +22,96 @@ aliases: [Family 184]
 
 Family 184 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,081 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a small island of cloud forest in the southern ocean, the southernmost of a cluster of three unrelated languages (with Family 163 and Family 191). Its ancestor, here called Pre-184, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It was a polysynthetic language, in which one verb can hold a whole sentence, and it placed everything by the body parts of things. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 33°S 175°W; the line itself is 9,000 years old or more |
+| Homeland | cool, misty island cloud forest near the coast, around 300 m; foraging for fruit, birds and shellfish |
+| Typology | polysynthetic; nominative–accusative; verb-final |
+| Signature | intrinsic space only: every location is a body part of the landmark |
+| Neighbours then | the speakers of Pre-163 and Pre-191, a few hundred kilometres north by canoe |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, *ț* (/ts/), *f s ș* (/ʃ/), *h*, *m n*, *l r v*: sixteen.
+- **Vowels:** *a e i o u*.
+- **Syllables:** open (CV). Stress falls on the second-to-last syllable of the whole verb, so it moves as prefixes are added.
+
+### Grammar
+
+**The verb** holds, in order: a subject prefix (\**mo-* I, \**ha-* you, none for he or she, \**mi-* we, \**hi-* you all, \**so-* they), a **body-part locative**, an incorporated noun, the root, and an aspect suffix (\**-ra* done, \**-ne* going on, \**-ki* intended). Free nouns come before the verb.
+
+**Intrinsic space.** The language has no words for left and right, and no fixed directions such as "inland" or "east". A place is always a part of some landmark, named by a body-part prefix:
+
+| Prefix | From | Place |
+|---|---|---|
+| \**țu-* | \**țudo* head | on top of |
+| \**ne-* | \**neșo* face | in front of (the side a thing "faces": a house's door, a tree's lean, a rock's sea side) |
+| \**ru-* | \**rudo* back | behind |
+| \**ga-* | \**garo* belly | inside, underneath |
+| \**hu-* | \**hugu* foot | at the base of |
+| \**ra-* | \**rațe* flank | beside |
+| \**pe-* | \**pevi* mouth | at the opening of |
+
+Directions are given as a chain of landmarks: "at the big rock's foot, then at the fig's flank, then the stream's mouth".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Sunu țu-gihuhe-țona-ra.* | child HEAD-tree-climb-PFV | The child climbed to the top of the tree. |
+| \**Mo-ru-țato-na-ne.* | 1SG-BACK-house-sit-PROG | I am sitting behind the house. |
+
+### Speech and use
+
+- **No pointing.** Pointing at a person with the finger is rude; one names the landmark they stand by.
+- **Asking where someone is from** is \**Ha-hu-sa-ne?* "At whose foot are you?", and the answer names a hill, a tree or a rock, never a direction.
+- **Mist talk.** In thick mist, when landmarks vanish, people call to each other by naming what they are touching.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**netene* | person | |
+| \**ribe* | man | |
+| \**hana* | woman | |
+| \**sunu* | child | |
+| \**miteni* | mother | |
+| \**petesa* | father | |
+| \**țudo* | head | |
+| \**neșo* | face | |
+| \**rudo* | back | |
+| \**garo* | belly | |
+| \**hugu* | foot | |
+| \**rațe* | flank, side | |
+| \**pevi* | mouth | |
+| \**gihuhe* | tree | |
+| \**rabedu* | rock | |
+| \**tava* | hill | |
+| \**muho* | mist, cloud | |
+| \**higi* | water | |
+| \**borara* | sea | |
+| \**pele* | fire | |
+| \**kakuko* | sun | |
+| \**Rokogu* | the great moon; a month | |
+| \**Țoțu* | the small moon | |
+| \**vofa* | bird | |
+| \**tisabu* | fruit | |
+| \**țato* | house | |
+| \**roțo* | canoe | Shared with 163 and 191 |
+| \**go-* | go | |
+| \**rodo-* | come | |
+| \**sa-* | be at, stand | |
+| \**na-* | sit | |
+| \**țona-* | climb | |
+| \**te-* | eat | |
+
+**Loans.** Besides the shared canoe word, there are none that can be shown. The island is far from any large family.
+
+### Today
+
+About 13,000 people speak the language, on a cool, misty island around 33°S 175°W, where most still forage and fish. There are two dialects, windward and leeward, which differ mainly in their words for birds. Almost all speakers use the language at home; it is small but not at present threatened.

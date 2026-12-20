@@ -35,3 +35,78 @@ Family 206 (island northern relics) is one of the old families of humans, a surv
 
 It survives as a relic pocket inside the range of [[langfam-609s-1210w|Family 123 (south Selidō desert herders)]].
 <!-- /languages -->
+
+## The proto-language
+
+Family 206 is spoken by two small fishing peoples on the polar ice coast, around 76–79°S, surrounded by the herders' and fishers' languages of [[langfam-609s-1210w|Family 123]]. It is a very old family and the reconstruction is thin. Its speakers name each newborn for someone recently dead, and the child takes over that person's place among the kin, which the grammar records. Reconstructed forms carry an asterisk, doubtful ones (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 52°S 84°W |
+| Homeland | ice coast, very cold and dry; fishing and sealing through the ice |
+| Typology | fusional; ergative; verb–subject–object |
+| Signature | namesake kinship: a child named for a dead person inherits that person's kin terms |
+| Neighbours then | unknown; the herders of Family 123 came later |
+
+### Sounds
+
+- **Consonants:** *p t k g v s l m n r j*, with fortis (long, tense) *pp tt kk*, written double: about fourteen.
+- **Vowels:** *a e i o u* and the front rounded *œ*, which also has a grammatical use.
+- **Syllables:** CV and CVC. Stress is on the first syllable.
+
+### Grammar
+
+Verbs come first, with fused tense endings (\**-a* past). The doer of a transitive verb takes the ergative \**-en* (plural \**-ri*).
+
+**Namesake kinship.** A newborn is named for a recently dead person, and inherits that person's relations. If a baby girl is named for a dead grandfather, the grandfather's widow calls her "husband" and his children call her "father". Kin terms have a **namesake form**, made by changing the vowel to *œ*: \**kon* "father", \**kœn* "namesake-father, the child who carries my father's name"; \**lel* "mother", \**lœl*; \**vos* "husband", \**vœs*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tet-a kon-en kkunon.* | kill-PST father-ERG seal | Father killed a seal. |
+| \**Jœt-a kœn.* | come-PST father.NAMESAKE | The child who bears my father's name has come. |
+
+### Speech and use
+
+- **No scolding a namesake.** A child who carries a dead person's name is not scolded, since that would scold the dead.
+- **Naming the dead** is allowed only through the namesake: "my namesake-father", never the dead man's own name.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**latœs* | person | |
+| \**kon* | father | Namesake \**kœn* |
+| \**lel* | mother | Namesake \**lœl* |
+| \**vos* | husband | Namesake \**vœs* |
+| \**gok* | wife | Namesake \**gœk* |
+| \**ki* | child | |
+| \**nas* | grandparent | Namesake \**nœs* |
+| \**jogo* | name | |
+| \**kkunon* | seal | |
+| \**muk* | fish | |
+| \**gu* | breathing hole in the ice | |
+| \**kak* | ice | |
+| \**lotti* | sea | |
+| \**pe* | snow | |
+| \**kœtu* | wind | |
+| \**ppit* | sun | |
+| \**Nut* | the great moon; a month | |
+| \**Vi* | the small moon | |
+| \**kegon* | night; the dark season | |
+| \**kkol* | lamp | |
+| \**ppu* | spear | |
+| \**ttœmuk* | ghost | |
+| \**tet-* | kill | |
+| \**jœt-* | come | |
+| \**mœp-* | go | |
+| \**ruj-* | see | |
+| \**kkœl-* | die | |
+
+**Loans.** From Family 123's coastal branch came *kipo* (sledge dog), from \**ȝibo* "snow-deer", which that branch had already turned into "dog", and *sur* (sledge), from \**sur*.
+
+### In the daughters
+
+- **Branch 206.1** (about 2,400, around 76°S 68°W, ice coast, fishing) extended namesake forms to pronouns: "you-namesake" is used to a child bearing a dead relative's name.
+- **Branch 206.2** (about 2,300, around 79°S 70°W, ice coast, fishing) lost the *œ* vowel, and marks namesake kin with a prefix instead.

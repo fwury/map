@@ -22,3 +22,96 @@ aliases: [Family 204]
 
 Family 204 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,462 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a hot, dry island off the equatorial west coast of Bēsadō, about 300 km from the nearest branch of [[langfam-009s-1129w|Family 2]]. Its ancestor, here called Pre-204, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. On an island where rain is rare and the sea is everywhere, its nouns fell into two genders: things of the salt sea and things of fresh rain. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 3°S 95°W; the line itself is 9,000 years old or more |
+| Homeland | thornscrub and cactus on a hot, dry island at sea level, under 600 mm of rain; fishing, turtle hunting and gathering, with rain kept in rock cisterns |
+| Typology | fusional, with two genders; active–stative; verb–subject–object |
+| Signature | salt and fresh genders: every noun is of the sea or of rain |
+| Neighbours then | none known |
+
+### Sounds
+
+- **Consonants:** *p t k q*, *č ǰ* (/tʃ dʒ/), *s š* (/ʃ/), *x̌* (a uvular /χ/), *m n*, *l r*, *w y*: fifteen, written in the style of Americanist linguists.
+- **Vowels:** *a e i o u*.
+- **Syllables:** CV and CVC, ending in *q, š, n, l* or *r*. Stress is on the last syllable.
+
+### Grammar
+
+**Salt and fresh.** Every noun belongs to one of two genders:
+- **Salt**: the sea, fish, turtles, seabirds, salt, boats and nets, tears, sweat, and grown people;
+- **Fresh**: rainwater, cisterns, plants, seeds, lizards and land birds, fire, and children.
+
+A child is fresh until the first time they go to sea, and salt after. The dead become fresh again, "returned to the rain". Gender shows in agreement, not on the noun itself.
+
+**Active–stative, fused with gender.** A verb's ending fuses the kind of subject (acting or undergoing) with its gender:
+
+| | Salt | Fresh |
+|---|---|---|
+| Acting subject | \**-aš* | \**-iq* |
+| Undergoing subject | \**-oš* | \**-uq* |
+
+So \**šal-aš kur* "the man caught (it)", but \**sos-uq čir* "the child is crying". Demonstratives agree too: \**ša* "this (salt)", \**pi* "this (fresh)".
+
+**Order** is verb, subject, object.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Šal-aš kur čul.* | catch-ACT.SALT man fish | The man caught a fish. |
+| \**Sos-uq čir.* | cry-STAT.FRESH child | The child is crying. |
+
+### Speech and use
+
+- **Coming of age** is spoken of as "turning salt", and the first time a youth's verbs take salt endings, at the return from the first fishing trip, is celebrated.
+- **Rain is never wasted in words.** One may not speak of rain in the salt gender, even in jest; doing so is believed to keep it away.
+- **Weeping adults** are said to "make the sea", and are left alone.
+
+### Vocabulary
+
+| Proto-form | Meaning | Gender |
+|---|---|---|
+| \**nayoš* | person | salt (adult) |
+| \**kur* | man | salt |
+| \**masaq* | woman | salt |
+| \**čir* | child | fresh |
+| \**x̌an* | sea | salt |
+| \**šel* | salt | salt |
+| \**čul* | fish | salt |
+| \**rotaš* | turtle | salt |
+| \**yečeq* | seabird | salt |
+| \**komuq* | boat | salt |
+| \**tapun* | net | salt |
+| \**siwuq* | rain | fresh |
+| \**puq* | fresh water | fresh |
+| \**riǰen* | rain cistern | fresh |
+| \**ǰite* | cactus | fresh |
+| \**lin* | seed | fresh |
+| \**sičer* | lizard | fresh |
+| \**čax̌aš* | fire | fresh |
+| \**qan* | stone | salt |
+| \**war* | sun | salt |
+| \**Yupor* | the great moon; a month | fresh |
+| \**Kušu* | the small moon | salt (it pulls the tides) |
+| \**šuq* | night | fresh |
+| \**x̌o* | ghost | fresh |
+| \**lo-* | go | |
+| \**pu-* | drink | From \**puq* |
+| \**tul-* | eat | |
+| \**šal-* | catch | |
+| \**nač-* | see | |
+| \**mur-* | give | |
+| \**rum-* | die | |
+| \**sos-* | cry | |
+
+**Loans.** From Family 2's traders came *suku* (sand), from \**súku-wo*, which went into the salt gender, and *nama* (grain), from \**nàma-wo*, which went into the fresh, since it grows from rain.
+
+### Today
+
+About 5,000 people speak the language, on a hot, dry island around 3°S 95°W, where they fish and gather. There is one dialect. Many men also speak a Family 2 language, learned in trade, but the language is spoken at home and by children and is not threatened. The genders are fully alive, and every new word must be given one: imported iron is salt, and paper is fresh.

@@ -22,3 +22,77 @@ aliases: [Family 233]
 
 Family 233 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 3,891 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken near 71°S, about 140 km from the unrelated language of [[langfam-700s-1702w|Family 229]], with which it shares a few features of the polar coast. Its ancestor, here called Pre-233, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its speakers believe that every person and every animal has a light self and a dark self, and give each a name for each season. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 71°S 173°W; the line itself is 9,000 years old or more |
+| Homeland | ice coast, very cold, with months of darkness in winter; fishing and sealing |
+| Typology | agglutinative; split ergative; verb–subject–object |
+| Signature | dark-season names: people and animals have a second name for the long night |
+| Neighbours then | the ancestors of Family 229 on the neighbouring coast |
+
+### Sounds
+
+- **Consonants:** *p t k q*, the uvular trill *ʀ* (as in Family 229), *s h*, *m n ŋ*, *l*, *w j*: thirteen.
+- **Vowels:** *a e i o u* and *å* (/ɒ/).
+- **Syllables:** open (CV). Stress is on the first syllable.
+
+### Grammar
+
+**Shared and not shared.** Like Family 229, the language has *ʀ*, ergative nouns (the doer takes \**-ʀe*) and nominative pronouns, and it took that language's half-year tense: \**-ŋala* "in a light", \**-tulu* "in a dark". Unlike Family 229, it puts the verb first, has only open syllables, and has the vowel *å*.
+
+**Dark names.** Every person has two names: a light name, given at birth, and a dark name, given at the first winter. Seals, fish, whales and the sun itself have two names too. During the long dark, the light self is believed to sleep, and saying a light name wakes it into the cold, which harms its owner. So in the dark half-year only dark names are used, and the language's commonest nouns change with the season: a seal is \**ʀåso* in the light and \**wåqåqe* in the dark.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kåtaha-tulu sotame-ʀe wåqåqe.* | kill-DARK man-ERG seal(dark name) | The man killed a seal in the dark. |
+| \**Kåtaha-ŋala sotame-ʀe ʀåso.* | kill-LIGHT man-ERG seal(light name) | The man killed a seal in the light. |
+
+### Speech and use
+
+- **A curse** is to call someone by their light name in the dark; it is used only in the worst quarrels.
+- **The day the sun returns,** people call each other by their light names for the first time in months, which serves as the year's greeting.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**wune* | person | |
+| \**sotame* | man | |
+| \**pisunå* | woman | |
+| \**miji* | child | |
+| \**håse* | name | |
+| \**ʀåso* | seal (light name) | |
+| \**wåqåqe* | seal (dark name) | |
+| \**håkipi* | fish (light name) | |
+| \**tupapa* | fish (dark name) | |
+| \**kuquʀe* | whale | Has no dark name: whales leave in winter |
+| \**johiwe* | ice | |
+| \**jåwajo* | sea | |
+| \**naʀu* | snow | |
+| \**liʀeŋå* | sun (light name) | Its dark name is never reconstructed with certainty |
+| \**Qemåha* | the great moon; a month | |
+| \**Piŋu* | the small moon | |
+| \**tewo* | the light half-year | |
+| \**ŋåjola* | the dark half-year | |
+| \**heŋi* | lamp | |
+| \**nejohå* | ghost | |
+| \**kåtaha-* | kill | |
+| \**mowi-* | go | |
+| \**jiʀi-* | come | |
+| \**tijeli-* | see | |
+| \**wowu-* | eat | |
+| \**nosali-* | sleep | |
+| \**ŋikipe-* | call by name | |
+
+**Loans.** The half-year suffixes came from Family 229's \**-ŋal* and \**-tul*, with vowels added to fit open syllables.
+
+### Today
+
+About 480 people speak the language, on an ice coast around 71°S 173°W, where they fish and seal. There is one dialect. Some adults also speak the language of Family 229. Few children are learning it, and it is endangered; the two names are still given to every child.

@@ -36,3 +36,166 @@ Family 81 (island highland relics) is one of the old families of humans, a survi
 
 It survives as a relic pocket inside the range of [[langfam-142s-1679w|Family 53 (island rainforest relics)]].
 <!-- /languages -->
+
+## The proto-language
+
+Family 81 is spoken in the mountains of the island of [[langfam-142s-1679w|Family 53]], which surrounds it on every side. Its speakers have farmed terraces of tubers on the wet upper slopes for as long as anyone can trace, and their language is as old as Family 53's and wholly unrelated to it. The two have lived side by side for millennia: they share a few sounds and a handful of possessive classifiers, but differ in almost everything else. Family 81's own mark is a system of five evidentials, one of which every statement must carry. Reconstructed forms are marked with an asterisk.
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 169°W |
+| Homeland | tropical rainforest and cool, cloudy forest on island mountains around 800–1,100 m, very wet; farming of tubers on terraces |
+| Typology | agglutinative and suffixing; tripartite; subject–object–verb |
+| Signature | five obligatory evidentials, the highest of which is "known from the ancestors' songs" |
+| Neighbours then | the foragers of Family 53 on the slopes and coasts below |
+
+### Sounds
+
+**Consonants.** Fifteen. *ʋ* is a soft labiodental /ʋ/, and *ɽ* a flap made with the tongue curled back, the sound that most marks the family's speech to Family 53 ears.
+
+| | Labial | Alveolar | Retroflex | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | | | \**k* | \**ʔ* |
+| Fricative | | \**s* | | | | \**h* |
+| Nasal | \**m* | \**n* | | | \**ŋ* | |
+| Flap and liquid | | \**l* | \**ɽ* | | | |
+| Approximant | \**ʋ* | | | \**y* | | |
+
+**Vowels.** Five: *a e i o u*, all short.
+
+**Syllables.** CV and CVC, but the only consonants allowed at the end of a syllable are *-h* and *-ŋ*: \**noɽoh* "person", \**ʋiŋoŋ* "terrace". Stress is on the first syllable.
+
+**Shared and not shared.** Like Family 53, the language has *ŋ* and no clusters. Unlike it, it has voiced stops *b* and *d*, closed syllables and no long vowels.
+
+### Nouns
+
+Nouns take case suffixes, and the core cases are **tripartite**: the subject of an intransitive verb, the doer of a transitive verb and the object of a transitive verb each have their own form. Few languages on Earth do this for all nouns.
+
+| Role | Suffix | Example |
+|---|---|---|
+| Intransitive subject | none | \**ede* "the woman (went)" |
+| Transitive doer | \**-ka* | \**ede-ka* "the woman (dug it)" |
+| Transitive object | \**-ʋa* | \**ede-ʋa* "(saw) the woman" |
+| Place | \**-ne* | \**ʋiŋoŋ-ne* "on the terrace" |
+| Toward | \**-lo* | \**ŋobah-lo* "toward the mountain" |
+| Possessor | \**-yu* | \**moʔuŋ-yu* "of the grandmother" |
+
+A plural \**-deh* is used only for people.
+
+**Borrowed classifiers.** Seven possessive classifiers were taken from Family 53, with Family 81's sounds: \**kani* (to eat), \**yaɽi* (planted), \**saŋi* (raised animal), \**ɽoʔi* (house to live in), \**li* (worn), \**leʋo* (owned song) and \**ʔuku* (haunting ghost). In Family 81 they are optional, and only the planted class is common.
+
+### Verbs
+
+The verb comes last. After the root come tense, then evidential: \**oʔu-ʋi-ɽe* "dug (I saw it)". Tense is past \**-ʋi*, future \**-yo*, or none for the present. Verbs do not mark person; pronouns are dropped when they are clear.
+
+**The five evidentials.** Every statement in a main clause must say how the speaker knows it. (An evidential is a marker of the source of the speaker's knowledge.)
+
+| Evidential | Suffix | Used for |
+|---|---|---|
+| Song | \**-naŋ* | what is known from the ancestors' songs |
+| Seen | \**-ɽe* | what the speaker saw |
+| Heard | \**-taŋ* | what the speaker heard happen (a fall, a cry), not what was said |
+| Reasoned | \**-mih* | what the speaker worked out from results or signs |
+| Told | \**-soh* | what someone said; from \**soh-* "say" |
+
+They are ranked in that order: a song outranks an eyewitness, and anything outranks hearsay. The song evidential, from \**nani* "song", is the signature. The island's terraces were built by named ancestors, and who built which wall, who planted which grove and where each household's land ends is kept in long songs learned by heart. A claim to land is valid only when it is made with \**-naŋ*, and only a person who has learned the song may use the suffix. Scholars of the daughters note that the system makes a farmer's land title a matter of grammar.
+
+### Pronouns
+
+\**ŋa* (I), \**hu* (you), \**i* (he, she), \**ŋadeh* (we), \**hudeh* (you all), \**ideh* (they). They take the same case suffixes as nouns: \**ŋa-ka* "I (did it)", \**hu-ʋa* "(saw) you".
+
+### Word order
+
+Subject, object, verb. Possessors and adjectives come before the noun, and there are postpositions (the place cases). Kinship is of the Omaha type, as fits a people whose terraces pass down from father to son: a mother's brother's son is called by the same word as the mother's brother (\**duka*), and his daughter by the word for "mother" (\**ʔidah*), whatever their age.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Moʔuŋ-ka ʋiŋoŋ-ʋa oʔu-ʋi-naŋ.* | grandparent-ERG terrace-ACC dig-PST-SONG | The grandmother dug this terrace (so the songs say). |
+| \**Ede ta-ʋi-ɽe.* | woman go-PST-SEEN | The woman went (I saw her go). |
+| \**Ɽamih-ka yiɽo-ʋa ha-ʋi-taŋ.* | pig-ERG garden-ACC eat-PST-HEARD | A pig got into the garden (I heard it). |
+| \**Suhi lo-yo-mih.* | rain come-FUT-REASON | It will rain (I can tell from the signs). |
+
+### Speech and use
+
+- **Children speak in "told".** Until they are initiated, children may use only the seen, heard and told evidentials, and adults correct a child who says \**-mih* ("you are too young to reason").
+- **Song-keepers.** The people who know the land songs are the only ones who may say \**-naŋ*. Land disputes are settled at night, with each side's keeper singing the relevant verses; the one who falters loses.
+- **False witness.** Saying \**-ɽe* of something not seen is the gravest lie; the liar must use \**-soh* for everything, even what they see, until the next harvest.
+- **Greeting.** People meeting on the terraces ask \**Ʋe-ne ise-ʋi-ɽe?* "Seen anything today?", and the answer must carry an evidential: a polite reply gives some small thing seen, never "nothing".
+
+### Vocabulary
+
+The words are those of farmers on cool, wet mountains: tubers, terraces, springs, mist and digging sticks. There is a word for the sea, but it is seen only from the heights.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**noɽoh* | person | |
+| \**toŋ* | man | |
+| \**ede* | woman | |
+| \**miyu* | child | |
+| \**taʋah* | father; father's brother | |
+| \**ʔidah* | mother; mother's brother's daughter | Omaha kinship |
+| \**duka* | mother's brother; his son | Omaha kinship |
+| \**lahe* | father's sister | |
+| \**ese* | sibling | |
+| \**moʔuŋ* | grandparent | |
+| \**ameŋ* | ancestor | The named dead of the songs |
+| \**sodo* | spouse | |
+| \**ɽopoh* | head | |
+| \**uki* | eye | |
+| \**toh* | ear; hear | |
+| \**heɽa* | mouth | |
+| \**popaŋ* | hand | |
+| \**labu* | foot | |
+| \**sobu* | bone | |
+| \**eta* | blood; red | |
+| \**deheh* | liver; the seat of feeling | |
+| \**ɽaki* | taro-like tuber | The staple |
+| \**ʋiŋoŋ* | terrace | |
+| \**yiɽo* | garden | |
+| \**kelo* | digging stick | |
+| \**ote* | water | |
+| \**eʋi* | spring | |
+| \**suhi* | rain | |
+| \**memiŋ* | mist, cloud | |
+| \**ŋobah* | mountain | |
+| \**eɽo* | stone; terrace wall | |
+| \**domo* | earth | |
+| \**sidu* | fire | |
+| \**edu* | sun | |
+| \**Mehu* | the great moon; a month | |
+| \**Iɽa* | the small moon | |
+| \**nuʔi* | night | |
+| \**ʋe* | day | |
+| \**uɽo* | tree | |
+| \**deyuh* | leaf; green | |
+| \**ʔoʔo* | bird | |
+| \**ɽamih* | pig | |
+| \**ʔamoh* | sea | Seen from the heights |
+| \**nani* | song; sing | Source of \**-naŋ* |
+| \**ʋiŋuh* | spirit | |
+| \**ʔuku* | haunting ghost | From Family 53 \**ʔuku* |
+| \**ta-* | go | |
+| \**lo-* | come | |
+| \**ise-* | see | |
+| \**ebe-* | know | |
+| \**soh-* | say | Source of \**-soh* |
+| \**ha-* | eat | |
+| \**yu-* | drink | |
+| \**bo-* | give | |
+| \**di-* | take | |
+| \**na-* | plant | |
+| \**oʔu-* | dig | |
+| \**mu-* | harvest | |
+| \**emu-* | sleep | |
+| \**toŋah-* | die | |
+| \**lu-* | live | |
+
+**Loans.** The seven classifiers above come from Family 53's ancestor: \**kani*, \**yaɽi* (from \**yari-*), \**saŋi* (from \**saaŋi-*), \**ɽoʔi* (from \**rooʔi-*), \**li*, \**leʋo* (from \**lewo-*) and \**ʔuku*, which came with the noun for "ghost". Family 81 lacks long vowels, so \**saaŋi-* lost its length. Going the other way, Family 53's branches near the mountains borrowed *ʋiŋo* (terrace), and Branch 53.2 borrowed *naniŋ*, "a land song".
+
+### In the daughters
+
+- **Branch 81.1** (about 403,000, around 13°S 169°W, the highest and wettest land, around 1,100 m, terrace farmers with no coast) keeps all five evidentials. The song evidential has split: "from the songs" and "from a song I sang myself", which only a keeper may say.
+- **Branch 81.2** (about 295,000, around 11°S 168°W, lowland near the coast, with some irrigated fields and fishing) is the most changed. Its farmers left the terraces, and the song evidential faded with them: it survives only in the sentence that opens a land claim. It took many fishing words from Family 53.1.
+- **Branch 81.3** (about 181,000, around 13°S 171°W, around 850 m, in drier country where a fifth of the people herd) merged the heard and seen evidentials into one "witnessed" suffix, and added a new one for knowledge read from animal tracks.

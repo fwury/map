@@ -22,3 +22,81 @@ aliases: [Family 220]
 
 Family 220 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 409 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a hot, dry island off the equatorial west coast of Bēsadō, about 200 km from the nearest Hirkhē speakers of [[langfam-022s-0566w|Family 16]]. Its ancestor, here called Pre-220, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its speakers name the fingers after members of the family, and count with those names. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 7°S 91°W; the line itself is 9,000 years old or more |
+| Homeland | thornscrub on a hot, dry island at sea level; fishing, turtle hunting and gathering |
+| Typology | agglutinative and prefixing; nominative–accusative; verb–object–subject |
+| Signature | fingers named by kin, and counting by family |
+| Neighbours then | none known |
+
+### Sounds
+
+- **Consonants:** *p t k*, the glottal stop *ʼ*, *m n ñ*, *s h*, *l w y*: twelve.
+- **Vowels:** *a e i o u*.
+- **Syllables:** open (CV); the glottal stop often stands between two vowels (\**naʼi* "mother"). Stress is on the second-to-last syllable.
+
+### Grammar
+
+**Verb–object–subject.** The verb comes first with a subject prefix (\**ʼa-* I, \**ʼi-* you, \**u-* he or she, \**na-* we, \**ni-* you all, \**lu-* they), then the object, then the subject noun: \**U-nuku koʼise tiʼi* "ate the fish, the child".
+
+**Body and kin.** The arm and hand are one word, \**ñuha*, and the leg and foot another, \**kakoña*. The fingers are a household: the little finger is \**tiʼi* "child", the ring finger \**ñiʼi* "younger sibling", the middle \**luto* "father", the index \**poʼi* "elder sibling", and the thumb \**naʼi* "mother", who "holds the others". A whole hand is \**wunoʼe* "household".
+
+**Counting** goes up the fingers from the little one: 1 \**tiʼi*, 2 \**ñiʼi*, 3 \**luto*, 4 \**poʼi*, 5 \**naʼi* or \**wunoʼe*; 6 \**wunoʼe-tiʼi* "household and child", up to 10 \**wunoʼe-wunoʼe*, "two households".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**U-nuku koʼise tiʼi.* | 3SG-eat fish child | The child ate the fish. |
+| \**U-timu wunoʼe-tiʼi koʼise neleka.* | 3SG-take household-child fish person | The person took six fish. |
+
+### Speech and use
+
+- **Counting people** with kin numbers is avoided: one does not say that "father" people came, but "a household less two".
+- **Holding up the thumb** alone means "mother says no", and ends any argument among children.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**neleka* | person | |
+| \**naʼi* | mother; thumb; five | |
+| \**luto* | father; middle finger; three | |
+| \**poʼi* | elder sibling; index finger; four | |
+| \**ñiʼi* | younger sibling; ring finger; two | |
+| \**tiʼi* | child; little finger; one | |
+| \**wunoʼe* | household; hand | |
+| \**ñuha* | arm and hand | |
+| \**kakoña* | leg and foot | |
+| \**ñusopu* | head | |
+| \**meke* | eye | |
+| \**luñatu* | sea | |
+| \**koʼise* | fish | |
+| \**yaseto* | turtle | |
+| \**liʼu* | shell | |
+| \**ñopoyo* | seabird | |
+| \**tawi* | thornbush | |
+| \**yiʼi* | water | |
+| \**suʼe* | rain | |
+| \**loʼo* | fire | |
+| \**lesuñu* | sun | |
+| \**Yonote* | the great moon; a month | |
+| \**Muno* | the small moon | |
+| \**noho* | night | |
+| \**nuku-* | eat | |
+| \**timu-* | take | |
+| \**teʼu-* | see | |
+| \**paño-* | give | |
+| \**ñiñi-* | count | |
+
+**Loans.** From the Hirkhē of Family 16 came *sasa* (sand), from \**zaz*, and *koto* (stone for weights), from \**kot*.
+
+### Today
+
+About 1,700 people speak the language, on a hot, dry island around 7°S 91°W, where they fish and gather. There is one dialect. Many adults also speak a Hirkhē language for trade. Children still learn it, but the community is small and the language is threatened.

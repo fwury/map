@@ -22,3 +22,76 @@ aliases: [Family 229]
 
 Family 229 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 4,523 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken near 70°S, on an ice coast where the year is one long light and one long dark. Its only near neighbour, about 140 km away, is the unrelated language of Family 233. Its ancestor, here called Pre-229, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It counts the past and future not in days or years but in lights and darks. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 70°S 170°W; the line itself is 9,000 years old or more |
+| Homeland | ice coast, very cold and dry, with months of darkness in winter; fishing and sealing |
+| Typology | agglutinative; split ergative; subject–object–verb |
+| Signature | half-year tense: past and future counted in lights and darks |
+| Neighbours then | the ancestors of [[langfam-706s-1734w|Family 233]] on the neighbouring coast |
+
+### Sounds
+
+- **Consonants:** *p t k q*, a uvular trill *ʀ*, *s*, *m n ŋ*, *l*, *j w*: twelve.
+- **Vowels:** *a e i u*; there is no *o*.
+- **Syllables:** CV and CVC, ending in *q, ʀ, n* or *s*. Stress is on the first syllable.
+
+### Grammar
+
+**Split ergative.** Nouns are ergative: the doer of a transitive act takes \**-ʀi*. Pronouns are nominative: \**na* "I" is the same whether I act or not. Place is shown by cases such as \**-mi* "to".
+
+**Half-year tense.** The year is two halves, \**ŋalun* (the light) and \**tuliq* (the dark). A verb takes a half suffix, \**-ŋal* "in a light" or \**-tul* "in a dark", and then, if needed, a distance: none (the current or the most recent such half), \**-ja* (the one before), \**-siq* (long ago). The future adds \**-jas* first. So \**ʀaŋa-tul* "killed (it) in the dark just past, or this dark", \**ʀaŋa-ŋal-ja* "killed it the light before last", \**su-jas-ŋal* "will go in the coming light". A person's age is counted in darks survived.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kejun-ʀi qawuʀ ʀaŋa-tul.* | man-ERG seal kill-DARK | The man killed a seal this dark. |
+| \**Na lejas-mi su-jas-ŋal.* | 1SG sea-ALL go-FUT-LIGHT | I will go to the sea in the coming light. |
+
+### Speech and use
+
+- **The first light.** When the sun returns, people greet each other with \**ŋalun!* and tell what they did in the dark, all in the dark tense: the year's main storytelling.
+- **Promises** are made "for a light" or "for a dark", never for a number of days.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nes* | person | |
+| \**kejun* | man | |
+| \**tuʀas* | woman | |
+| \**ŋi* | child | |
+| \**ŋalun* | the light half-year | Source of \**-ŋal* |
+| \**tuliq* | the dark half-year | Source of \**-tul* |
+| \**qawuʀ* | seal | |
+| \**mimeq* | fish | |
+| \**ʀaq* | ice | |
+| \**jakuʀ* | sea ice | |
+| \**lejas* | sea | |
+| \**qis* | snow | |
+| \**ʀumin* | sun | |
+| \**Qume* | the great moon; a month | |
+| \**Jiŋes* | the small moon | |
+| \**seʀ* | lamp | |
+| \**ŋuqas* | blubber | |
+| \**ken* | spear | |
+| \**paq* | breathing hole | |
+| \**liqiʀ* | ghost | |
+| \**ʀaŋa-* | kill | |
+| \**su-* | go | |
+| \**lin-* | come | |
+| \**ŋulu-* | see | |
+| \**la-* | eat | |
+| \**kin-* | sleep | |
+
+**Loans.** The half suffixes passed to Family 233 as *-ŋala* and *-tulu*. Nothing in the reconstructed language is known to be borrowed.
+
+### Today
+
+About 840 people speak the language, on an ice coast around 70°S 170°W, where they fish and seal. There is one dialect. Some adults also know the language of Family 233 or a seafarers' language of Family 128. Children still learn it, but the community is tiny and the language is endangered.

@@ -22,3 +22,84 @@ aliases: [Family 202]
 
 Family 202 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,232 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a low island of coastal rainforest just off the shore where [[langfam-366s-1352e|Family 12]] farmers live, a little over 100 km away. Its ancestor, here called Pre-202, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It was a tone language, and its speakers sent messages between villages on slit drums that copy the tones of speech. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 10°S 165°E; the line itself is 9,000 years old or more |
+| Homeland | hot rainforest on a low island at sea level; farming of taro and pigs, with fishing |
+| Typology | isolating and tonal; nominative–accusative; subject–object–verb |
+| Signature | drummed speech on slit drums, with fixed drum epithets |
+| Neighbours then | none known on the island; Family 12's ancestors on the mainland coast |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, the labial-velar nasal *ŋm* (lips and back of the tongue closed at once), *m n*, *s h*, *l r w y*: fifteen.
+- **Vowels:** *a e i o u*.
+- **Tones.** Two: high, written with an acute (*á*), and low, unmarked. \**lo* "give" and \**ló* "take" differ only in tone.
+- **Syllables:** open (CV); most words have one or two syllables.
+
+### Grammar
+
+Words do not change. Order is subject–object–verb, with postpositions. Particles after the verb mark aspect (\**hé* done, \**ti* still going on) and questions (\**yá?*).
+
+**Drum speech.** Each village had a slit drum, a hollowed log with a high-sounding lip and a low-sounding lip. A drummer "speaks" by beating out the tones of a sentence. Since many words share the same tones (\**búmú* "pig" and \**Lóyá* "the great moon" both have two high tones), drummed speech uses **epithets**: fixed phrases that give each word a longer, unique tune. The pig is drummed as \**búmú táyo pú* "pig that strikes the garden"; death as \**lahu ŋmehú bó* "person the ghost came for". There were also drum names: every person had one, given at birth, and a drummer could call anyone by name across the island.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Togó búmú pú.* | man pig strike | The man killed the pig. |
+| \**Míra lunu bó hé.* | woman village come PFV | The woman has come to the village. |
+
+### Speech and use
+
+- **Drum names are private.** Saying a person's drum name aloud, rather than drumming it, is intimate, used only by a spouse or a mother.
+- **No drumming at night,** when the ghosts are believed to answer.
+- **Deaths and feasts** are always announced by drum first; telling of a death by mouth before the drum has spoken is a breach of mourning.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**lahu* | person | |
+| \**togó* | man | |
+| \**míra* | woman | |
+| \**be* | child | |
+| \**yá* | mother | Also the question particle (?) |
+| \**ŋmi* | father | |
+| \**lunu* | village | |
+| \**dólú* | slit drum | |
+| \**búmú* | pig | |
+| \**táyo* | garden | |
+| \**lopé* | taro | |
+| \**pu* | water | |
+| \**ruwá* | sea | |
+| \**hetó* | rain | |
+| \**wéda* | sun | |
+| \**Lóyá* | the great moon; a month | |
+| \**Yímu* | the small moon | |
+| \**ho* | night | |
+| \**pálu* | fire | |
+| \**daga* | fish | |
+| \**képú* | canoe | |
+| \**ŋmehú* | ghost | |
+| \**bó* | come | |
+| \**la* | go | |
+| \**yé* | see | |
+| \**dú* | eat | |
+| \**ti* | hear; still | |
+| \**pú* | strike, kill | |
+| \**wó* | say | |
+| \**lo* | give | |
+| \**ló* | take | |
+| \**lú* | die | |
+
+**Loans.** From Family 12 came *lúku* (gourd), from \**ḷúk*, and *síti* (hoe), from \**cîṭ*. Family 12's high and rising tones both became high.
+
+### Today
+
+About 6,000 people speak the language, on a low, hot island around 10°S 165°E, where they farm. There is one dialect. The slit drums are still beaten for deaths and feasts, and older men can drum long messages; few under forty can. Most adults also speak a Family 12 language for trade. The language is spoken by children and is not threatened, but drum speech is.

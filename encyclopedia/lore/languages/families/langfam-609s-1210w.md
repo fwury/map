@@ -42,3 +42,131 @@ Its expansion reached 1,247 regions; later expansions took back all but 22 of th
 
 Smaller families surviving inside its range: [[langfam-519s-0836w|Family 206 (island northern relics)]].
 <!-- /languages -->
+
+## The proto-language
+
+Family 123 is the language of the snow-deer herders of the south Selidō tundra. Its proto-language was spoken about 6,400 years ago, when herding families began to follow their deer west along the tundra belt; today the family runs some 2,500 km from its homeland, with two small branches carried much further, onto the coasts of the ice. Its branches are still close enough that most of the herd vocabulary can be matched word for word. The proto had no numbers beyond two. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 6,400 years ago, around 61°S 121°W |
+| Homeland | tundra near the coast, with glacier edges inland; cold and dry; herding of snow-deer |
+| Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb |
+| Signature | "one, two, many": counting the herd is unlucky, and each animal is known by name and mark |
+| Neighbours then | the ice-coast fishers whose descendants are [[langfam-519s-0836w|Family 206]]; the farmers of Family 5 and the seafarers of Family 38 arrived much later |
+
+### Sounds
+
+**Consonants.** Sixteen. Two are written with old letters: *ȝ* (yogh) for the velar fricative /ɣ/, and *ƕ* for a breathy, voiceless /ʍ/, as in a whispered "wh".
+
+| | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**q* | |
+| Voiced stop | \**b* | \**d* | | \**g* | | |
+| Fricative | \**ƕ* | \**s* | | \**ȝ* | | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid and glide | | \**l*, \**r* | \**j* | | | |
+
+**Vowels.** Five, *a e i o u*, each short or long; long vowels carry an acute: \**úbus* "grey-dun", \**múmo* "many". Length changes meaning (\**bati* "dark coat", \**báti* "night pasture").
+
+**Syllables.** CV and CVC; a syllable may end in *n, r, l, k, t* or *s*. Stress falls on the first long vowel, or on the first syllable.
+
+### Grammar
+
+**Nouns** take case suffixes: accusative \**-et*, dative \**-ná*, genitive \**-el*, locative \**-is*, ablative \**-dun*, comitative \**-qa*. There is no plural in the usual sense. Instead there are three numbers: singular (no suffix), dual \**-dún* (from \**dún* "two") and "many" \**-múm* (from \**múmo*).
+
+**Verbs** come last, with tense and then person: past \**-ád*, present and future unmarked; \**-mi* (I), \**-ti* (you), none (he, she), \**-mu* (we), \**-tu* (you all), \**-r* (they; \**-ur* after a consonant). There are no adpositions: place is shown by case.
+
+**No numbers beyond two.** The proto had \**rás* (one), \**dún* (two) and \**múmo* (many), and nothing else. This is not because its speakers could not count. Counting the herd was believed to bring loss: a herd that has been counted "knows its size", and wolves, storms and envy take the extra. Instead each deer had a name, and a herder checked the herd by **naming it through**, calling the animals over by name and coat and noticing who was missing. The verb \**qápar-* means "to look over the herd by name". No word for "count" is reconstructed.
+
+**The herd vocabulary** is large instead. Scholars reconstruct over sixty words for snow-deer: by sex and age (\**jáno* doe, \**kído* buck, \**lúl* fawn), by use (\**bútu* the gelded draught deer, \**gilur* the lead animal), by coat (\**úbus* grey-dun, \**bati* dark, \**ekít* blazed, \**píje* pied) and by temper (\**kelan* a wanderer, \**márú* tame, one that follows people). A deer's name was usually built from these: "the blazed wanderer".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Úbus-et, ekít-et, márú bútu-et qápar-ád-mi; kelan ȝel-ád.* | grey.dun-ACC blazed-ACC tame draught.deer-ACC look.over-PST-1SG wanderer be.lost-PST | I looked over the grey-dun, the blazed one and the tame draught deer; the wanderer is lost. |
+| \**Ƕídak-dún dú-ád-ur.* | guest-DU come-PST-3PL | Two guests came. |
+| \**Dúƕok-el ȝibo-múm mala-is jal-ur.* | herd.owner-GEN snow.deer-MANY tundra-LOC graze-3PL | The herd-owner's deer are grazing on the tundra. |
+
+### Speech and use
+
+- **Never ask "how many".** There is no word for "how many", and asking someone about the size of their herd, even in a roundabout way, is an accusation of greed. The polite question is \**Ȝibo-múm-ti márú?* "Are your deer tame?", and the polite answer, whatever the truth, is "enough for the snow".
+- **Names of the lost.** A deer that dies keeps its name for a year; the name may not be given to a fawn until the next calving, "so the dead one is not called back".
+- **Praise.** Praising another's animal is answered with a deprecation: "she is a wanderer" or "his antlers are thin".
+
+### Vocabulary
+
+The vocabulary is that of tundra herders: moss, snow, ice, sledges, hide tents, milk and fat. There is no word for a tree, only for a willow bush.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**súge* | person | |
+| \**útak* | man | |
+| \**inot* | woman | |
+| \**kíní* | child | |
+| \**bat* | father | |
+| \**ese* | mother | |
+| \**mípí* | elder | |
+| \**dúƕok* | herd-owner, head of a household | |
+| \**ƕídak* | guest | |
+| \**bíƕú* | head | |
+| \**ne* | eye | |
+| \**mal* | hand | |
+| \**úder* | foot | |
+| \**ágok* | blood | |
+| \**ȝibo* | snow-deer | |
+| \**jáno* | doe | |
+| \**kído* | buck | |
+| \**lúl* | fawn | |
+| \**bútu* | gelded draught deer | |
+| \**gilur* | lead deer | |
+| \**ƕiru* | herd | |
+| \**úȝol* | ear-mark | Cut into the ear to show the owner |
+| \**úȝat* | antler | |
+| \**úna* | milk | |
+| \**duger* | fat | |
+| \**iget* | hide | |
+| \**búlat* | hide tent | |
+| \**sur* | sledge | |
+| \**mala* | tundra | |
+| \**tíla* | moss, the deer's food | |
+| \**kús* | snow | |
+| \**sor* | ice | |
+| \**híl* | frost | |
+| \**ƕár* | wind | |
+| \**alút* | sea | |
+| \**anok* | lake | |
+| \**epút* | stone | |
+| \**not* | fire | |
+| \**gehi* | sun | |
+| \**Ibí* | the great moon; a month | |
+| \**Qiȝos* | the small moon | |
+| \**nor* | night | |
+| \**pal* | day | |
+| \**dúr* | winter | |
+| \**epis* | ghost | |
+| \**sulik* | luck | |
+| \**rás, dún, múmo* | one, two, many | |
+| \**ƕi-* | go | |
+| \**dú-* | come | |
+| \**nek-* | see | |
+| \**gil-* | know | |
+| \**has-* | say | |
+| \**lob-* | eat | |
+| \**ted-* | give | |
+| \**ƕodo-* | drive (deer) | |
+| \**jal-* | graze | |
+| \**qápar-* | look over the herd by name | |
+| \**ȝel-* | be lost | |
+| \**jun-* | die | |
+
+**Loans.** When the farmers of [[langfam-390s-1450w|Family 5]] reached the tundra, their herding branches (5.4 and 5.6) settled among Branch 123.1 and counted their own sheep by scores. Branch 123.1 took their numerals whole: *uȝ, sem, gol, amir, kirn* for 1–5 from \**uch, sem, gol, amyr, cirn*, and *gird* "a score" from \**gyrdh*. They are used for trade and for everything but the herd, which is still named through. The coastal branches took sea words from [[langfam-082s-1375w|Family 38]]: *bala* (net) from \**vala* and *nóbe* (whale) from \**nove*.
+
+### In the daughters
+
+- **Branch 123.1** (about 204,000, around 59°S 162°W, tundra, all herders) carried the family furthest west on the tundra and is now nine-tenths of its speakers. It has the borrowed numerals above and has lost the dual.
+- **Branch 123.3** (about 7,800, around 58°S 155°W, tundra on the coast, herders) is the most conservative, and still has no native or borrowed number above two.
+- **Branch 123.4** (about 6,300, around 63°S 159°W, on the ice, foraging, fishing and some herding) made the herd words over for seals: \**jáno* (doe) is now a cow seal, and \**qápar-* is to look over the seal rocks.
+- **Branch 123.2** (about 8,300, around 72°S 71°W, on the ice coast, all fishers) went furthest of all, by sledge along the ice. It has no deer left; \**ȝibo* means a sledge dog.
+- **Branch 123.5** (about 6,100, around 52°S 165°E, on ice and glacier) was carried across the sea by seafarers' boats. It keeps the deer words only in names and songs.

@@ -22,3 +22,87 @@ aliases: [Family 192]
 
 Family 192 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,522 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is spoken on a coastal rainforest island in the southern ocean, more than 1,700 km from the nearest other family. Its ancestor, here called Pre-192, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. It was an isolating language, in which words do not change their form, and in it possession ran the opposite way from most languages: the land owned its people. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,000 years ago, around 22°S 28°E; the line itself is 9,000 years old or more |
+| Homeland | warm, wet rainforest on a low island, with mangroves, lagoons and reefs; fishing and foraging |
+| Typology | isolating; nominative–accusative; verb–subject–object |
+| Signature | inverse possession: land, sea and ancestors own people, never the reverse |
+| Neighbours then | none known |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, *m n ŋ*, *s h l r w y*: fifteen.
+- **Vowels:** *a e i o u* and *ė*, a mid central /ə/, the commonest vowel.
+- **Syllables:** open (CV). Stress is on the first syllable.
+
+### Grammar
+
+Words never change. Order and particles do the work: verb, subject, object; \**ka* before the verb for the past and \**su* for the future; the possessor after the possessed thing (\**nasėmo dodi* "father's net").
+
+**Inverse possession.** A small set of nouns can only be possessors, never possessed: the island (\**tėŋėri*), the sea, the reef, the lagoon, the house, the ancestors (\**hasede*) and the ghosts. No one says "my island". One says \**yika tėŋėri* "the island's person", and the speaker is the thing owned. The same holds for rights: a man does not have fishing rights on a reef; he is "the reef's" (\**yika kikala*), and the reef can disown him. Nets, canoes, food and tools are possessed in the ordinary way.
+
+Pronouns: \**ėmė* (I), \**hėlė* (you), \**wėyo* (he, she), \**ėmėte* (we), \**hėlėte* (you all), \**wėyote* (they).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ka dawu dėnė regi.* | PST eat man fish | The man ate the fish. |
+| \**Yika kikala ėmė.* | person reef 1SG | I belong to the reef (lit. "I am the reef's person"). |
+
+### Speech and use
+
+- **Introductions** name what owns you: "the lagoon's, the house of the turtle's, the grandmother's". A stranger who says "my land" is heard as claiming to own a god.
+- **Disowning.** A wrongdoer is told \**Yika kikala hėlė mu* "You are not the reef's", which bars him from fishing there.
+- **The dead** pass from being "the house's" to being among the owners, and are spoken of as possessors from the day of burial.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**yika* | person; one who belongs | |
+| \**dėnė* | man | |
+| \**nenė* | woman | |
+| \**pilė* | child | |
+| \**dedi* | mother | |
+| \**dodi* | father | |
+| \**hasede* | ancestor | Owner only |
+| \**hiduno* | ghost | Owner only |
+| \**tėŋėri* | island, land | Owner only |
+| \**ronusa* | sea | Owner only |
+| \**kikala* | reef | Owner only |
+| \**deŋo* | lagoon | Owner only |
+| \**powėya* | house | Owner only |
+| \**taterė* | canoe | |
+| \**nasėmo* | net | |
+| \**regi* | fish | |
+| \**dėŋala* | turtle | |
+| \**ŋibė* | crab | |
+| \**hėmo* | mangrove | |
+| \**lorisi* | tree | |
+| \**pumo* | water | |
+| \**nimiha* | rain | |
+| \**yipuni* | sun | |
+| \**Mėromė* | the great moon; a month | |
+| \**Kėwė* | the small moon | |
+| \**bėgu* | night | |
+| \**dėbu* | fire | |
+| \**wenu* | go | |
+| \**lahė* | come | |
+| \**nėli* | see | |
+| \**dawu* | eat | |
+| \**kiri* | give | |
+| \**disi* | take | |
+| \**mu* | not | |
+
+**Loans.** None can be identified in the reconstructed language. Modern trade words came with seafarers, but they are recent.
+
+### Today
+
+About 9,300 people speak the language, on a low, wet island around 22°S 28°E, where most fish and forage. There are two dialects, lagoon and outer coast. Everyone speaks it, and the island's remoteness protects it; it is not threatened. Inverse possession has survived even in new words: a bought trade canoe is owned, but a share in a fishing ground granted by a chief is phrased as the sea owning its holder.

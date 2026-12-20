@@ -33,3 +33,83 @@ Family 185 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (73 % of its borders), [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (27 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Family 185 is spoken by two small foraging peoples on the high ice of south Bēsadō, around 2,200–2,500 m, above the farmers of [[langfam-084n-0920w|Family 8]] and the herders of [[langfam-408s-0497w|Family 13]]. It is a very old family, and its two branches share only about a third of their basic words, so the reconstruction is thin. Its speakers live with blizzards that can last for days, and their grammar sets apart what is said in a storm. Reconstructed forms carry an asterisk, doubtful ones (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 33°S 67°W |
+| Homeland | high ice and snow around 2,400 m, with bare ridges and ravines, very snowy; foraging, hunting highland deer and birds |
+| Typology | fusional; ergative; subject–object–verb |
+| Signature | storm talk: what is said in a blizzard does not bind |
+| Neighbours then | the ancestors of the isolate [[langfam-342s-0698w|Family 209]] on the ice to the south |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, a few ejectives *t' k'* (shared with Family 209), *s z ǧ* (/ɣ/) *ʒ* (/ʒ/), *m n r l w*: about twenty.
+- **Vowels:** *a e i o u*.
+- **Syllables:** CV and CVC, ending in *n, r, z, s* or *ǧ*. Stress is on the last syllable.
+
+### Grammar
+
+**Ergative.** The doer of a transitive verb takes \**-en* (\**-n* after a vowel); the subject of an intransitive verb and the object are bare.
+
+**Verbs** come last, with endings that fuse person and tense: \**melu-a* "I hunt", \**melu-i* "you hunt", \**melu* "he or she hunts", \**melu-or* "I hunted", \**melu-ar* "he or she hunted".
+
+**The storm mood.** When a blizzard is blowing, speakers switch every verb into a mood of its own: the stem vowel becomes *e* and the ending is \**-ez*, the same for every person. \**Besi-* "say" becomes \**bes-ez*, \**zaǧ-* "see" becomes \**zeǧ-ez*. Whatever is said in this mood does not bind: oaths, insults, confessions and promises made in a storm are void once it clears. Storms are therefore when people say what they cannot say otherwise, and when quarrels are aired and then forgotten. Scholars connect the custom with long confinement in snow shelters, where grudges had to be let out without starting feuds.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Toloz-en reper melu-ar.* | man-ERG deer hunt-PST.3SG | The man hunted a highland deer. |
+| \**Ʒar-en dapaz bes-ez.* | father-ERG oath say-STORM | Father swore an oath (in the storm, so it does not count). |
+
+### Speech and use
+
+- **Clearing words.** When the wind drops, the eldest in the shelter says \**Ǧaz ǧa-ar* "the storm has gone", and from then on no one may repeat what was said in it.
+- **Lying** in the storm mood is no lie; lying in plain speech about what was said in a storm is.
+- **Bargains** are never struck while snow is falling, in case the weather turns.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nekas* | person | |
+| \**toloz* | man | |
+| \**latiz* | woman | |
+| \**ki* | child | |
+| \**namar* | mother | |
+| \**ʒar* | father | |
+| \**ǧaz* | storm, blizzard | |
+| \**pas* | snow | |
+| \**muǧ* | ice | |
+| \**ʒuzer* | wind | |
+| \**rus* | rock | |
+| \**gokaz* | ravine | |
+| \**diwer* | sun | |
+| \**Besen* | the great moon; a month | |
+| \**Numez* | the small moon | |
+| \**lon* | night | |
+| \**baǧ* | fire | |
+| \**ritu* | hide | |
+| \**reper* | highland deer | |
+| \**wodar* | bird | |
+| \**dapaz* | oath | |
+| \**melu-* | hunt | |
+| \**besi-* | say | |
+| \**zaǧ-* | see | |
+| \**gus-* | eat | |
+| \**ǧa-* | go | |
+| \**we-* | come | |
+| \**ʒamis-* | lie, deceive | |
+| \**ʒeloǧ-* | die | |
+
+**Loans.** Branch 185.2 took *sor* (salt) from Family 13 \**shør*, and *ʒolim* (ghost) from \**chølym*; both branches took *namo* (meat bought from the farmers) from Family 8 \**ŋa²mo¹*.
+
+### In the daughters
+
+- **Branch 185.1** (about 6,600, around 33°S 67°W, the highest and snowiest ice, about 2,500 m) keeps the storm mood exactly, and uses it also in dense cloud.
+- **Branch 185.2** (about 5,600, around 33°S 68°W, around 2,250 m, a little milder) uses the storm mood also for talk at feasts, when beer is drunk, so that "speaking in storm" now means speaking under any licence.

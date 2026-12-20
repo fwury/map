@@ -22,3 +22,96 @@ aliases: [Family 163]
 
 Family 163 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 7,438 km².
 <!-- /languages -->
+
+## The proto-language
+
+This language has no known relatives. It is one of three unrelated languages on neighbouring islands in the southern ocean, with Family 184 and Family 191, and none of the three can be shown to be related to any other. Its ancestor, here called Pre-163, is reached only by internal reconstruction and by comparing the dialects, so it is shallower and less certain than the proto-language of a family. It was a fusional language, in which one ending carries several meanings at once, and its speakers had a strict rule: nothing awkward is said to a person's face. Reconstructed forms carry an asterisk.
+
+| | |
+|---|---|
+| Spoken | about 2,500 years ago, around 29°S 178°W; the line itself is 9,000 years old or more |
+| Homeland | warm, fairly dry island rainforest in hills around 550 m; farming of tubers and tree crops |
+| Typology | fusional; nominative–accusative; verb–subject–object |
+| Signature | speech through a go-between: requests, refusals and complaints are never said straight to the person concerned |
+| Neighbours then | the speakers of Pre-184 and Pre-191 on the islands nearby, reached by canoe |
+
+### Sounds
+
+- **Consonants:** *p t k b d g*, *ç* (/tʃ/), *f s*, *m n ŋ*, *l r*: fourteen.
+- **Vowels:** *a e i o u* and *ů*, a rounded central vowel /ʉ/, which carries grammar (see below).
+- **Syllables:** CV and CVC; a syllable may end in *n, l, s, r* or *t*. Stress is on the first syllable.
+
+### Grammar
+
+**Nouns** have fused endings for case and number: the subject is bare in the singular and takes \**-as* in the plural; the object takes \**-e* in the singular and \**-es* in the plural.
+
+**Verbs** come first. Their endings fuse person and tense, and the past changes the root vowel:
+
+| | Present | Past |
+|---|---|---|
+| I | \**kar-en* "I give" | \**kor-un* "I gave" |
+| you | \**kar-es* | \**kor-us* |
+| he, she | \**kar* | \**kor-ů* |
+
+**The relay mood.** Any request, refusal, proposal or complaint is made through a go-between, a \**gůn* ("mouth"), who carries it to the person concerned and brings back the answer. Verbs addressed through a mouth take a mood of their own: the root vowel becomes *ů* and the ending is \**-et*, "may he (be told to)...": \**kůr-et* "may he give". Nobody uses the relay mood to a person's face; when no mouth is to hand, it is said to a dog, a post or the fire, within the person's hearing. Scholars see it as a way of keeping the peace on small islands, where a refusal said face to face can start a feud.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Megar çoser nůt-e.* | eat.3SG man tuber-ACC | The man eats a tuber. |
+| \**Kůr-et don rotar-e.* | give-RELAY father canoe-ACC | (Mouth, tell him:) may the father give the canoe. |
+
+### Speech and use
+
+- **The mouth.** Every household has a usual mouth, often a mother's brother, and a mouth who distorts a message is disgraced.
+- **Marriage** is proposed entirely through mouths, and a refusal comes back as silence: the mouth simply does not return.
+- **Praise and greetings** are said face to face; only what might hurt goes round.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋanu* | person | |
+| \**çoser* | man | |
+| \**renůl* | woman | |
+| \**ne* | child | |
+| \**nun* | mother | |
+| \**don* | father | |
+| \**bon* | sibling | |
+| \**gůn* | mouth; go-between | |
+| \**kibul* | head | |
+| \**sit* | eye | |
+| \**gamůl* | hand | |
+| \**toŋut* | foot | |
+| \**nůt* | tuber | |
+| \**sekit* | tree | |
+| \**rel* | garden | |
+| \**laler* | rain | |
+| \**mon* | water | |
+| \**ŋitůn* | hill | |
+| \**goma* | stone | |
+| \**nus* | sea | |
+| \**rotar* | canoe | Shared with 184 and 191 |
+| \**fen* | fire | |
+| \**fan* | sun | |
+| \**Gokit* | the great moon; a month | |
+| \**Ŋiků* | the small moon | |
+| \**lapo* | night | |
+| \**febis* | bird | |
+| \**ŋofu* | ghost | |
+| \**kar-* | give | |
+| \**růgir-* | take | |
+| \**ren-* | go | |
+| \**nupar-* | come | |
+| \**kinus-* | see | |
+| \**půkul-* | say | |
+| \**megar-* | eat | |
+| \**çuse-* | marry | |
+| \**gok-* | refuse | Said only in the relay mood |
+
+**Loans.** The only certain loan is the canoe: \**rotar* matches Pre-184 \**roțo* and Pre-191 \**lô*, and no one can say which island lent it. The three islands also share the custom of the go-between, but only Pre-163 made it grammar.
+
+### Today
+
+About 35,000 people speak the language, on hilly, forested islands around 29°S 178°W, where they farm. There are three dialects, one for each of the larger islands. It is spoken by everyone, children included, and few speakers know another language, so it is not threatened. The relay mood is alive, though younger speakers now use it also for any polite request, as a softer "please".
