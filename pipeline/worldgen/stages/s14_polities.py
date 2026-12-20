@@ -86,6 +86,8 @@ CULT_SEATS = {
     "archipelago": ("thalassocracy", 2, 1500, 1.0, 140.0),
 }
 N_FREE_PORTS = 2
+REL_MIN = 5e6        # great traditions with this many followers get at least one state
+REL_SHARE = 0.15     # ...where at least this share of the state follows them
 ZONE_FEATURES = [
     ("an annual peace-fair where all its lords meet, trade and settle feuds", "any"),
     ("a common law court that every member obeys and no single ruler controls", "any"),
@@ -1157,6 +1159,58 @@ def run(n: int = 2048) -> dict:
         pid[owner == i] = k
     for x in polities:
         x.pop("_i")
+
+    # state religions, second pass: a non-human state favours its own people's ways where
+    # most of its people follow them, and every great tradition with REL_MIN followers or
+    # more is the favoured faith of at least one state (where it is strongest, taking the
+    # state from a tradition that keeps another state, or from a state that balances several)
+    rr_ = json.loads((ST / "s13" / "region_religions.json").read_text())["regions"]
+    fol = [dict() for _ in polities]
+    for r in range(NR):
+        if pid[r] >= 0 and pop[r] > 0:
+            for e_ in rr_[r]:
+                fol[pid[r]][e_[0]] = fol[pid[r]].get(e_[0], 0.0) + pop[r] * e_[1] / 100.0
+    lab_t = {t["label"]: j for j, t in enumerate(trads)}
+    ways_of = {t.get("key"): j for j, t in enumerate(trads) if t["group"] == "people"}
+    name_key = {pp["name"]: keys[i_] for i_, pp in enumerate(peo)}
+    fixed = set()
+
+    def set_rel(k, j):
+        polities[k]["state_religion"] = trads[j]["label"]
+        polities[k]["religion_policy"] = "favours one tradition"
+        fixed.add(k)
+
+    for k, x in enumerate(polities):
+        if not x.get("subgroup"):
+            continue
+        j = ways_of.get(name_key.get(x["subgroup"].rsplit("(", 1)[1][:-1]))
+        tot = sum(fol[k].values())
+        if j is not None and tot > 0 and (fol[k].get(j, 0) >= 0.5 * tot or fol[k].get(j, 0) >= max(fol[k].values())):
+            set_rel(k, j)
+    n_states = lambda j: sum(1 for x in polities if lab_t.get(x["state_religion"]) == j)
+    big = sorted((j for j, t in enumerate(trads) if t["group"] == "great" and int(t["followers"]) >= REL_MIN),
+                 key=lambda j: -int(trads[j]["followers"]))
+    for floor, allow_fixed in ((REL_SHARE, False), (0.05, True)):     # then a fallback where it is strongest
+        for j in big:
+            if n_states(j):
+                continue
+            best, bs = None, floor
+            for k, x in enumerate(polities):
+                tot = sum(fol[k].values())
+                if (k in fixed and not allow_fixed) or tot <= 0 or x["structure"] == "refuge settlement":
+                    continue
+                cur = lab_t.get(x["state_religion"])
+                if cur is not None and n_states(cur) < 2:
+                    continue
+                sj = fol[k].get(j, 0) / tot
+                if sj > bs:
+                    best, bs = k, sj
+            if best is not None:
+                set_rel(best, j)
+    for k, x in enumerate(polities):                      # a faith few of the people share
+        j, tot = lab_t.get(x["state_religion"]), sum(fol[k].values())
+        if j is not None and tot > 0 and fol[k].get(j, 0) < REL_SHARE * tot:
+            x["religion_policy"] = "favours the court's faith, held by few of its people"
 
     # empires: attributes
     emp_out = []

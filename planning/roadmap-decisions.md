@@ -97,6 +97,7 @@ polities). Nothing here is built yet; this records what was decided.
   - Three maritime empires (at most two per landmass) hold 4–7 colonies each, as trading posts, colonies and colonial provinces, plus overseas protectorates.
   - Every biome with at least 2M people has a state of its own.
   - The patchwork zones are written up as one entry each; the rest is stateless land.
+  - State religions: every great tradition with 5M followers or more is favoured by at least one state, except two spread too thinly to lead any state (Traditions 41 and 42, the peace communes and name-forgetters); non-human states favour their own people's ways where most follow them. Most people's ways and local religions have no state, as their peoples have none.
   - Governance systems will come from `planning/governance-brainstorm.md`, fitted to each state.
   - 8 fallen empires, and cave and canopy realms on their own layer.
   - Data and brief: `planning/polities/`.

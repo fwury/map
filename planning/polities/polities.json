@@ -197,8 +197,8 @@
   "majority_language": "Family 4 (southeast Ēkudō steppe herders)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 3 (rebirth lineages, southwest Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "state_religion": "Tradition 27 (ascetic wanderers, south Ēkudō)",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -579,7 +579,7 @@
   "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Tradition 39 (lineage law, northwest Ēkudō)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -752,8 +752,8 @@
   "majority_language": "Family 4 (southeast Ēkudō steppe herders)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Gulikhē ways (cave-shrines of the deep powers)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Gulikhē",
@@ -1075,8 +1075,8 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 28 (storm-oath brotherhood, large-island)",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -1405,7 +1405,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 54 (civic philosophy, central Nuzudō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -1525,8 +1525,8 @@
   "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Berkapkhē ways (lineage rites)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Berkapkhē",
@@ -1645,7 +1645,7 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+  "state_religion": "Berkapkhē ways (lineage rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -1759,8 +1759,8 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 37 (absorption cult, east Ēkudō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -2009,7 +2009,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 46 (memory school, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Hirkhē",
@@ -2130,8 +2130,8 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 18 (memory school, east Selidō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -2238,7 +2238,7 @@
   "court_language_differs": false,
   "language_families": 2,
   "state_religion": "Tradition 50 (city-power cult, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -2289,7 +2289,7 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 3 (rebirth lineages, southwest Ēkudō)",
+  "state_religion": "Tradition 36 (healing order, southwest Ēkudō)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -2580,7 +2580,7 @@
   "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Gulikhē ways (cave-shrines of the deep powers)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -2692,7 +2692,7 @@
   "court_language_differs": false,
   "language_families": 2,
   "state_religion": "Tradition 68 (mystery initiation, southwest Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -2797,7 +2797,7 @@
   "court_language_differs": true,
   "language_families": 2,
   "state_religion": "Tradition 47 (bargain courts, west Selidō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -2906,7 +2906,7 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Hunkhē ways (tomb-keeping and scent of remnants)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -3248,7 +3248,7 @@
   "court_language_differs": false,
   "language_families": 2,
   "state_religion": "Tradition 72 (god-farmers' guild, southeast Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -3515,7 +3515,7 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+  "state_religion": "Alawankhē ways (coupling with the forest's power)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -3688,7 +3688,7 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Tradition 44 (dream readers, central Bēsadō)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -3860,7 +3860,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 50 (city-power cult, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -3913,7 +3913,7 @@
   "majority_language": "Family 2 (west Bēsadō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Tradition 19 (spring pilgrimage faith, west Bēsadō)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -4232,7 +4232,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 50 (city-power cult, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -4946,7 +4946,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 54 (civic philosophy, central Nuzudō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -5100,8 +5100,8 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Berkapkhē ways (lineage rites)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Berkapkhē",
@@ -5760,7 +5760,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 58 (mystery initiation, south Ēkudō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -5925,7 +5925,7 @@
   "court_language_differs": false,
   "language_families": 2,
   "state_religion": "Tradition 50 (city-power cult, southeast Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -5974,8 +5974,8 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 2,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 40 (spring-keepers' covenant, west Bēsadō)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Humans",
@@ -6498,8 +6498,8 @@
   "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Gulikhē ways (cave-shrines of the deep powers)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Gulikhē",
@@ -6698,7 +6698,7 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 43 (dream readers, east Bēsadō)",
+  "state_religion": "Hirkhē ways (herd-ancestor rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -6821,7 +6821,7 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+  "state_religion": "Berkapkhē ways (lineage rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -7179,7 +7179,7 @@
   "majority_language": "Family 7 (northwest Ēkudō grain farmers)",
   "court_language_differs": false,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Tradition 21 (lineage law, northwest Ēkudō)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -7336,7 +7336,7 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 7 (diviners' network, northeast Ēkudō)",
+  "state_religion": "Mulpik ways (ascetic peak orders)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -7392,7 +7392,7 @@
   "majority_language": "Family 18 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Nahkhē ways (tide and current powers)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -7504,7 +7504,7 @@
   "majority_language": "Family 10 (north Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Nahkhē ways (tide and current powers)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -7558,7 +7558,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 61 (mediums of a strange power, central Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Hanëinkhē",
@@ -7771,7 +7771,7 @@
   "majority_language": "Family 10 (north Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Nahkhē ways (tide and current powers)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -7877,8 +7877,8 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Tradition 38 (city-power cult, northeast Ēkudō)",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Nahkhē",
@@ -7929,7 +7929,7 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Berkapkhē ways (lineage rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -8234,7 +8234,7 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 43 (dream readers, east Bēsadō)",
+  "state_religion": "Hirkhē ways (herd-ancestor rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -8287,7 +8287,7 @@
   "majority_language": "Family 60 (southeast Ēkudō rainforest relics)",
   "court_language_differs": false,
   "language_families": 2,
-  "state_religion": "Local: mask societies",
+  "state_religion": "Tradition 35 (ancestor ladder, southeast Ēkudō)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -8339,7 +8339,7 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+  "state_religion": "Berkapkhē ways (lineage rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -8384,8 +8384,8 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Hirkhē ways (herd-ancestor rites)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Hirkhē",
@@ -8496,8 +8496,8 @@
   "majority_language": "Family 15 (northwest Bēsadō steppe herders)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Talkhē ways (witness-keeping of the Gnosiclysm)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Talkhē",
@@ -8549,7 +8549,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 23 (sea-lane cult, island)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Humans",
@@ -8648,7 +8648,7 @@
   "majority_language": "Family 3 (northeast Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 13 (rebirth lineages, northeast Ēkudō)",
+  "state_religion": "Mulpik ways (ascetic peak orders)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -9227,7 +9227,7 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 23 (sea-lane cult, island)",
+  "state_religion": "Berkapkhē ways (lineage rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -9279,7 +9279,7 @@
   "majority_language": "Family 1 (northwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Berkapkhē ways (lineage rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -9545,8 +9545,8 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": null,
-  "religion_policy": "patronises several traditions to balance them",
+  "state_religion": "Hirkhē ways (herd-ancestor rites)",
+  "religion_policy": "favours one tradition",
   "peoples": [
    [
     "Hirkhē",
@@ -9607,7 +9607,7 @@
   "court_language_differs": false,
   "language_families": 1,
   "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Hapkap",
@@ -9765,7 +9765,7 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+  "state_religion": "Alakapkhē ways (forest bargains)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -9878,7 +9878,7 @@
   "majority_language": "Family 8 (central Bēsadō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+  "state_religion": "Hirkhē ways (herd-ancestor rites)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -9936,7 +9936,7 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+  "state_religion": "Alakapkhē ways (forest bargains)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -9990,7 +9990,7 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+  "state_religion": "Alakapkhē ways (forest bargains)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [
@@ -10094,7 +10094,7 @@
   "court_language_differs": true,
   "language_families": 1,
   "state_religion": "Tradition 43 (dream readers, east Bēsadō)",
-  "religion_policy": "favours one tradition",
+  "religion_policy": "favours the court's faith, held by few of its people",
   "peoples": [
    [
     "Hirkhē",
@@ -10150,7 +10150,7 @@
   "majority_language": "Family 6 (southwest Ēkudō grain farmers)",
   "court_language_differs": true,
   "language_families": 1,
-  "state_religion": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+  "state_religion": "Alakapkhē ways (forest bargains)",
   "religion_policy": "favours one tradition",
   "peoples": [
    [

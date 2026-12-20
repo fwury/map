@@ -249,7 +249,7 @@ Small peoples (under about 1.2M) never form states. The underground and canopy r
 8. **Attributes:** each state gets:
    - a structure (section 3) and a placeholder government;
    - its central cities and capital kind;
-   - its languages, state religion and policy;
+   - its languages, state religion and policy. The state religion is the main faith at its capital, with two corrections: a non-human state favours its own people's ways where most of its people follow them, and every great tradition with 5M followers or more is the favoured faith of at least one state (where it is strongest, never taking a tradition's only state). A faith held by under 15 % of the people is marked as the court's faith;
    - its peoples, goods and founding age;
    - its relations;
    - a special feature, repeated as rarely as possible.

@@ -899,17 +899,17 @@
     }
    ],
    "state_religion": {
-    "tradition": "Tradition 3 (rebirth lineages, southwest Ēkudō)",
-    "policy": "favours one tradition",
+    "tradition": "Tradition 27 (ascetic wanderers, south Ēkudō)",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
-     "lat": -41.89,
-     "lon": 77.39,
-     "where": "southwest Ēkudō",
+     "lat": -33.74,
+     "lon": 107.62,
+     "where": "south Ēkudō",
      "place": null
     },
-    "homeland_family": "Family 6 (southwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "6.1.1",
-    "liturgical_language": true
+    "homeland_family": "Family 4 (southeast Ēkudō steppe herders)",
+    "sub_branch_spoken_at_homeland_today": "4.1.1",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -3008,17 +3008,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Tradition 39 (lineage law, northwest Ēkudō)",
     "policy": "favours one tradition",
     "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
+     "lat": 41.73,
+     "lon": 59.72,
+     "where": "northwest Ēkudō",
+     "place": null
     },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "homeland_family": "Family 7 (northwest Ēkudō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "7.1.1",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -3939,8 +3939,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Gulikhē ways (cave-shrines of the deep powers)",
+    "policy": "favours one tradition",
+    "note": "the Gulikhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -5988,8 +5989,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Tradition 28 (storm-oath brotherhood, large-island)",
+    "policy": "favours the court's faith, held by few of its people",
+    "homeland": {
+     "lat": 1.72,
+     "lon": 16.92,
+     "where": "large-island",
+     "place": null
+    },
+    "homeland_family": "Family 1 (northwest Ēkudō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "1.3.4",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -7402,7 +7412,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 54 (civic philosophy, central Nuzudō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": 25.53,
      "lon": 23.25,
@@ -7793,8 +7803,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Berkapkhē ways (lineage rites)",
+    "policy": "favours one tradition",
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -8329,17 +8340,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+    "tradition": "Berkapkhē ways (lineage rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 46.12,
-     "lon": 23.36,
-     "where": "northwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 1 (northwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "11.1.1",
-    "liturgical_language": true
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -8792,8 +8795,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Tradition 37 (absorption cult, east Ēkudō)",
+    "policy": "favours one tradition",
+    "homeland": {
+     "lat": 17.35,
+     "lon": 152.09,
+     "where": "east Ēkudō",
+     "place": null
+    },
+    "homeland_family": "Family 3 (northeast Ēkudō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "3.4.2",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -9844,7 +9856,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 46 (memory school, southeast Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -2.57,
      "lon": -55.5,
@@ -10229,8 +10241,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Tradition 18 (memory school, east Selidō)",
+    "policy": "favours one tradition",
+    "homeland": {
+     "lat": -40.11,
+     "lon": -108.5,
+     "where": "east Selidō",
+     "place": null
+    },
+    "homeland_family": "Family 2 (west Bēsadō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "2.2.1",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -10634,7 +10655,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 50 (city-power cult, southeast Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -38.83,
      "lon": -27.55,
@@ -10822,17 +10843,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 3 (rebirth lineages, southwest Ēkudō)",
+    "tradition": "Tradition 36 (healing order, southwest Ēkudō)",
     "policy": "favours one tradition",
     "homeland": {
-     "lat": -41.89,
-     "lon": 77.39,
+     "lat": -39.31,
+     "lon": 65.17,
      "where": "southwest Ēkudō",
      "place": null
     },
     "homeland_family": "Family 6 (southwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "6.1.1",
-    "liturgical_language": true
+    "sub_branch_spoken_at_homeland_today": "6.2.3",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -11967,17 +11988,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Gulikhē ways (cave-shrines of the deep powers)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Gulikhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -12431,7 +12444,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 68 (mystery initiation, southwest Ēkudō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -24.09,
      "lon": 64.2,
@@ -12928,7 +12941,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 47 (bargain courts, west Selidō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -45.0,
      "lon": -140.31,
@@ -13419,17 +13432,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Hunkhē ways (tomb-keeping and scent of remnants)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Hunkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -14838,7 +14843,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 72 (god-farmers' guild, southeast Ēkudō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -1.33,
      "lon": 125.38,
@@ -16164,17 +16169,9 @@
     }
    ],
    "state_religion": {
-    "tradition": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+    "tradition": "Alawankhē ways (coupling with the forest's power)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 46.12,
-     "lon": 23.36,
-     "where": "northwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 1 (northwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "11.1.1",
-    "liturgical_language": true
+    "note": "the Alawankhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -16822,17 +16819,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Tradition 44 (dream readers, central Bēsadō)",
     "policy": "favours one tradition",
     "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
+     "lat": 11.23,
+     "lon": -74.49,
+     "where": "central Bēsadō",
+     "place": null
     },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "homeland_family": "Family 8 (central Bēsadō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "8.1.2",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -17419,7 +17416,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 50 (city-power cult, southeast Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -38.83,
      "lon": -27.55,
@@ -17604,17 +17601,17 @@
     }
    ],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Tradition 19 (spring pilgrimage faith, west Bēsadō)",
     "policy": "favours one tradition",
     "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
+     "lat": 9.04,
+     "lon": -102.88,
+     "where": "west Bēsadō",
+     "place": "the Bright Spring of the Crowned Plain"
     },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "homeland_family": "Family 2 (west Bēsadō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "2.1.1",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": false,
@@ -18775,7 +18772,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 50 (city-power cult, southeast Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -38.83,
      "lon": -27.55,
@@ -21606,7 +21603,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 54 (civic philosophy, central Nuzudō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": 25.53,
      "lon": 23.25,
@@ -22166,8 +22163,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Berkapkhē ways (lineage rites)",
+    "policy": "favours one tradition",
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -25176,7 +25174,7 @@
    ],
    "state_religion": {
     "tradition": "Tradition 58 (mystery initiation, south Ēkudō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -29.18,
      "lon": 93.3,
@@ -25734,7 +25732,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 50 (city-power cult, southeast Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": -38.83,
      "lon": -27.55,
@@ -25939,8 +25937,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Tradition 40 (spring-keepers' covenant, west Bēsadō)",
+    "policy": "favours one tradition",
+    "homeland": {
+     "lat": -0.76,
+     "lon": -145.5,
+     "where": "west Bēsadō",
+     "place": "a bright spring"
+    },
+    "homeland_family": "Family 2 (west Bēsadō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "2.6.1",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -27774,8 +27781,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Gulikhē ways (cave-shrines of the deep powers)",
+    "policy": "favours one tradition",
+    "note": "the Gulikhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -28512,17 +28520,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 43 (dream readers, east Bēsadō)",
+    "tradition": "Hirkhē ways (herd-ancestor rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 5.51,
-     "lon": -49.26,
-     "where": "east Bēsadō",
-     "place": null
-    },
-    "homeland_family": "Family 8 (central Bēsadō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "8.1.1",
-    "liturgical_language": false
+    "note": "the Hirkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -29016,17 +29016,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+    "tradition": "Berkapkhē ways (lineage rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 46.12,
-     "lon": 23.36,
-     "where": "northwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 1 (northwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "11.1.1",
-    "liturgical_language": true
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -30222,16 +30214,16 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Tradition 21 (lineage law, northwest Ēkudō)",
     "policy": "favours one tradition",
     "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
+     "lat": 48.25,
+     "lon": 56.34,
+     "where": "northwest Ēkudō",
+     "place": null
     },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
+    "homeland_family": "Family 7 (northwest Ēkudō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "7.1.1",
     "liturgical_language": true
    },
    "trade": {
@@ -30757,17 +30749,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 7 (diviners' network, northeast Ēkudō)",
+    "tradition": "Mulpik ways (ascetic peak orders)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 45.95,
-     "lon": 140.84,
-     "where": "northeast Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 3 (northeast Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "3.1.1",
-    "liturgical_language": false
+    "note": "the Mulpik's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -30909,17 +30893,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Nahkhē ways (tide and current powers)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Nahkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -31255,17 +31231,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Nahkhē ways (tide and current powers)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Nahkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -31507,7 +31475,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 61 (mediums of a strange power, central Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": 13.11,
      "lon": -86.0,
@@ -32220,17 +32188,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Nahkhē ways (tide and current powers)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Nahkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -32531,8 +32491,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Tradition 38 (city-power cult, northeast Ēkudō)",
+    "policy": "favours the court's faith, held by few of its people",
+    "homeland": {
+     "lat": 43.74,
+     "lon": 161.22,
+     "where": "northeast Ēkudō",
+     "place": null
+    },
+    "homeland_family": "Family 3 (northeast Ēkudō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "3.1.1",
+    "liturgical_language": false
    },
    "trade": {
     "coastal": true,
@@ -32684,17 +32653,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Berkapkhē ways (lineage rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -33769,17 +33730,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 43 (dream readers, east Bēsadō)",
+    "tradition": "Hirkhē ways (herd-ancestor rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 5.51,
-     "lon": -49.26,
-     "where": "east Bēsadō",
-     "place": null
-    },
-    "homeland_family": "Family 8 (central Bēsadō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "8.1.1",
-    "liturgical_language": false
+    "note": "the Hirkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -33927,9 +33880,17 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Local: mask societies",
+    "tradition": "Tradition 35 (ancestor ladder, southeast Ēkudō)",
     "policy": "favours one tradition",
-    "note": "the None's own ways: no single homeland, spoken in that people's own languages"
+    "homeland": {
+     "lat": 0.48,
+     "lon": 147.96,
+     "where": "southeast Ēkudō",
+     "place": null
+    },
+    "homeland_family": "Family 12 (southeast Ēkudō grain farmers)",
+    "sub_branch_spoken_at_homeland_today": "12.3.4",
+    "liturgical_language": true
    },
    "trade": {
     "coastal": false,
@@ -34068,17 +34029,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 14 (bound-god wardens, northwest Ēkudō)",
+    "tradition": "Berkapkhē ways (lineage rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 46.12,
-     "lon": 23.36,
-     "where": "northwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 1 (northwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "11.1.1",
-    "liturgical_language": true
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -34260,8 +34213,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Hirkhē ways (herd-ancestor rites)",
+    "policy": "favours one tradition",
+    "note": "the Hirkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -34587,8 +34541,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Talkhē ways (witness-keeping of the Gnosiclysm)",
+    "policy": "favours one tradition",
+    "note": "the Talkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -34724,7 +34679,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 23 (sea-lane cult, island)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": 38.79,
      "lon": -9.19,
@@ -35097,17 +35052,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 13 (rebirth lineages, northeast Ēkudō)",
+    "tradition": "Mulpik ways (ascetic peak orders)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 46.82,
-     "lon": 132.52,
-     "where": "northeast Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 3 (northeast Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "3.2.1",
-    "liturgical_language": true
+    "note": "the Mulpik's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -36950,17 +36897,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 23 (sea-lane cult, island)",
+    "tradition": "Berkapkhē ways (lineage rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 38.79,
-     "lon": -9.19,
-     "where": "island",
-     "place": null
-    },
-    "homeland_family": "Family 34 (island seafarers)",
-    "sub_branch_spoken_at_homeland_today": "34.1.1",
-    "liturgical_language": false
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -37103,17 +37042,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Berkapkhē ways (lineage rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Berkapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -38066,8 +37997,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": null,
-    "policy": "patronises several traditions to balance them"
+    "tradition": "Hirkhē ways (herd-ancestor rites)",
+    "policy": "favours one tradition",
+    "note": "the Hirkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": false,
@@ -38269,7 +38201,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": 37.93,
      "lon": -103.58,
@@ -38880,17 +38812,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+    "tradition": "Alakapkhē ways (forest bargains)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": -17.52,
-     "lon": 81.25,
-     "where": "southwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 6 (southwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "6.3.1",
-    "liturgical_language": false
+    "note": "the Alakapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -39422,17 +39346,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 1 (caravan founder-faith, northwest Bēsadō)",
+    "tradition": "Hirkhē ways (herd-ancestor rites)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": 37.93,
-     "lon": -103.58,
-     "where": "northwest Bēsadō",
-     "place": "Mirage Country"
-    },
-    "homeland_family": "Family 15 (northwest Bēsadō steppe herders)",
-    "sub_branch_spoken_at_homeland_today": "15.3.1",
-    "liturgical_language": true
+    "note": "the Hirkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -39628,17 +39544,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+    "tradition": "Alakapkhē ways (forest bargains)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": -17.52,
-     "lon": 81.25,
-     "where": "southwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 6 (southwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "6.3.1",
-    "liturgical_language": false
+    "note": "the Alakapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -39834,17 +39742,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+    "tradition": "Alakapkhē ways (forest bargains)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": -17.52,
-     "lon": 81.25,
-     "where": "southwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 6 (southwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "6.3.1",
-    "liturgical_language": false
+    "note": "the Alakapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
@@ -40257,7 +40157,7 @@
    "claimed_fallen_empires": [],
    "state_religion": {
     "tradition": "Tradition 43 (dream readers, east Bēsadō)",
-    "policy": "favours one tradition",
+    "policy": "favours the court's faith, held by few of its people",
     "homeland": {
      "lat": 5.51,
      "lon": -49.26,
@@ -40459,17 +40359,9 @@
    },
    "claimed_fallen_empires": [],
    "state_religion": {
-    "tradition": "Tradition 4 (monsoon keepers, southwest Ēkudō)",
+    "tradition": "Alakapkhē ways (forest bargains)",
     "policy": "favours one tradition",
-    "homeland": {
-     "lat": -17.52,
-     "lon": 81.25,
-     "where": "southwest Ēkudō",
-     "place": null
-    },
-    "homeland_family": "Family 6 (southwest Ēkudō grain farmers)",
-    "sub_branch_spoken_at_homeland_today": "6.3.1",
-    "liturgical_language": false
+    "note": "the Alakapkhē's own ways: no single homeland, spoken in that people's own languages"
    },
    "trade": {
     "coastal": true,
