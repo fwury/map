@@ -22,3 +22,69 @@ aliases: [Family 203]
 
 Family 203 (northwest Bēsadō northern isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 7,080 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 203 is an isolate of the northwest coast of Bēsadō, spoken by foragers below the glaciers around 52°N 139°W. It has no known relatives. Its ancestor, Pre-203, is reached only by internal reconstruction and by comparing the speech of the outer coast and the inner fjords, and so it is shallower and less certain than a family's proto-language. Its verbs are long and swallow their objects, and it speaks of hunting as a gift.
+
+| | |
+|---|---|
+| Spoken | Pre-203, perhaps 2,000–3,000 years ago, around 52°N 139°W; the language itself is far older |
+| Homeland | a wet fjord coast under ice caps, about 380 m up on average, with gravel beaches and rich tide flats; foraging for seals, fish, shellfish and seabirds |
+| Typology | polysynthetic, with noun incorporation; ergative–absolutive; verb-final |
+| Signature | the gift voice: prey is the agent of its own taking ("the seal gave itself to me") |
+| Neighbours then | the island isolate 198 offshore, the relics of Family 166 to the north, and later the farmers of [[langfam-417n-1296w|Family 24]] down the coast |
+
+### Sounds
+
+- **Consonants** (19): *p t k kʷ q qʷ ʔ*; *s ɬ x xʷ h*; *m n l w y*, and the affricates *ts* and *tɬ*. Labialisation is written with a raised *ʷ*. Unlike the isolates around it, Pre-203 has **no ejectives**; its back consonants and its *ɬ* are shared with them.
+- **Vowels** (4): *a i u* and *ə*. Unstressed vowels often drop to *ə* or vanish, leaving long clusters: \**tɬkʷsəm* "spruce".
+
+### Grammar
+
+**The verb** is a word-sentence. Its order is: ergative prefix (the doer: *n-* I, *k-* you, nothing for others), absolutive prefix (the one who undergoes: *ɬ-* me, *m-* you, nothing for others), an incorporated noun, the root, a voice suffix and tense (\**-ən* past). Nouns outside the verb come before it.
+
+**The gift voice.** Ordinary verbs of killing make the hunter the doer: \**nʔasəmkəsən* (1.ERG-seal-kill-PST), "I killed a seal". This is said only of enemies and vermin. Of game, the language uses the **gift voice** \**-ʔaɬ*: the animal becomes the doer, and the hunter the receiver, \**ɬʔasəmtiqʔaɬən*, "a seal gave itself into my hands". The belief behind it is that animals choose the hunter who has treated their kind well; boasting of a kill offends the whole kind, and they stop coming.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**ɬʔasəmtiqʔaɬən.* | 1.ABS-seal-take-GIFT-PST | A seal gave itself to me. |
+| \**Qʷiɬtsa mxʷulutiqʔaɬən?* | today 2.ABS-salmon-take-GIFT-PST | Did salmon give themselves to you today? (a greeting) |
+
+### Speech and use
+
+The greeting on the shore asks what "gave itself" to the other person. The answer is modest: even a great catch is "a little". A hunter thanks the animal aloud before butchering it, with the word \**kanəq* (see Loans). Names of the dead are not said for a year, and words that sound like them are replaced by descriptions.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tsəla* | person | |
+| \**ʔasəm* | seal | |
+| \**xʷulu* | salmon | |
+| \**tsəpi* | clam | |
+| \**qaɬ* | seabird | |
+| \**ɬuqʷ* | whale | |
+| \**tɬkʷsəm* | spruce | |
+| \**qʷalis* | glacier | |
+| \**sumu* | tide flat | |
+| \**xatsa* | canoe | |
+| \**hiɬ* | rain | |
+| \**ʔapin* | sun | |
+| \**kʷiɬu* | the great moon | |
+| \**tsitsiq* | the small moon; the tide | |
+| \**qʷiɬtsa* | today | |
+| \**-tiq-* | take, receive | |
+| \**-kəs-* | kill | Rude of game |
+| \**-ʔaɬ* | gift voice | |
+| \**-humi-* | eat | |
+| \**-sal-* | go | |
+| \**-pkʷ-* | see | |
+
+**Loans.** From the coast farmers of [[langfam-417n-1296w|Family 24]]: \**məlis* "salt" from \**melec*, and \**kanəq* "blessing; thanks to an animal" from \**ganeq*, which has no voiced stops to keep.
+
+### Today
+
+About 5,300 people speak the language, along both the outer coast and the fjords. Most also speak a language of Family 24, and the young use the gift voice less, though no one would boast of a kill in either language. It is endangered but still learned by children in the fjord villages.

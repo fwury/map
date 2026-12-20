@@ -22,3 +22,79 @@ aliases: [Family 187]
 
 Family 187 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 5,982 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 187 is an isolate, the only language of a low, flat savanna island at 9°N 149°W. It has no known relatives, so its ancestor, Pre-187, is reached only by internal reconstruction and by comparing the speech of the island's north and south ends. The result is shallower and less certain than a family's proto-language, but it shows a cattle people whose grammar treats a person and their ox almost as one body.
+
+| | |
+|---|---|
+| Spoken | Pre-187, perhaps 2,000–3,000 years ago, on the island around 9°N 149°W; the language itself is far older |
+| Homeland | hot, flat grassland with scattered trees, nowhere more than a few metres above the sea, with a long dry season; cattle herding, with milk and blood as staple foods |
+| Typology | agglutinative, prefixing; ergative–absolutive; verb–object–subject |
+| Signature | the companion beast: a person's own ox is possessed like a body part, and its name is the owner's praise name |
+| Neighbours then | none on the island; [[nukhkhe]] traders of [[langfam-022n-1267w|Family 19]] from the coasts to the east |
+
+### Sounds
+
+- **Consonants** (20): stops *p b*, dental *th dh* and alveolar *t d*, *k g ʔ*; nasals *m*, dental *nh*, alveolar *n*, *ŋ*; laterals dental *lh* and alveolar *l*; the tap *r* and the trill *rr*; *s h w y*. The digraphs *th dh nh lh* are single dental sounds, made with the tongue against the teeth.
+- **Vowels** (4): *a e i u*. No length, no tone.
+- **Words** are CV(C)CV, with stress on the root.
+
+### Grammar
+
+**Prefixes.** The verb starts with two person prefixes: first the absolutive (the one who undergoes, or the subject of a verb without an object), then the ergative (the doer). The tense prefix comes before both: \**ka-* past, \**si-* future. Third-person prefixes are zero; the first person is \**ŋa-*, the second \**ŋu-*.
+
+**Order** is verb, object, subject. A noun doer is marked with the particle \**nhi*: \**Kadhu bara nhi Lhiru* (PST-milk cow ERG Lhiru) "Lhiru milked the cow".
+
+**Possession.** Alienable things take the linker \**gu-* and a person prefix (\**guŋawadhu*, "my spear"). Body parts, close kin and **the companion beast** take the person prefix directly: \**ŋa-pirra* "my hand", \**ŋa-ruŋgu* "my ox".
+
+**The companion beast.** At initiation every young person is given an ox, \**ruŋgu*, which is possessed like a hand or a liver. Its colour pattern gives the owner a praise name: a boy whose ox is dun with a white face is called *Dun-face* in songs, and is greeted by it. When the ox dies, the owner mourns as for a kinsman and takes the inalienable prefix off the word.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kadhu bara nhi Lhiru.* | PST-(3.ABS)-(3.ERG)-milk cow ERG Lhiru | Lhiru milked the cow. |
+| \**Siŋaŋurri ŋaruŋgu du thali.* | FUT-(3.ABS)-1.ERG-lead 1-ox to pasture | I will lead my ox to the pasture. |
+
+### Speech and use
+
+Praise is sung, not said: herders compose verses to their companion oxen and are addressed in public by the ox-name. To insult someone's ox is to insult their body, and the offence is paid for in cattle. Strangers are greeted with \**Ŋuruŋgu?* "Your ox?", meaning "How are you?"; the answer is the ox's pattern name.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**yaŋu* | person | |
+| \**thabi* | father | |
+| \**nhene* | mother | |
+| \**pirra* | hand | Inalienable |
+| \**lharu* | liver | Seat of feeling |
+| \**ruŋgu* | companion ox | Inalienable |
+| \**bara* | cow | |
+| \**muthi* | calf | |
+| \**wega* | herd | |
+| \**dhurri* | milk | |
+| \**gelhi* | blood (drunk with milk) | |
+| \**thali* | pasture | |
+| \**du* | to, toward | |
+| \**kurru* | thorn fence, kraal | |
+| \**wadhu* | spear | |
+| \**hadhi* | grass | |
+| \**birri* | rain | |
+| \**ʔudhu* | sea | |
+| \**raŋi* | sun | |
+| \**thumba* | the great moon | |
+| \**nilha* | the small moon | |
+| \**-dhu* | milk (verb) | |
+| \**-ŋurri* | lead | |
+| \**-luthi* | see | |
+| \**-na* | eat | |
+| \**-baŋa* | die | |
+
+**Loans.** From the [[nukhkhe]] of [[langfam-022n-1267w|Family 19]]: \**kiriti* "metal, iron" from \**krît*, and \**hirika* "dog" from \**hîrk*, with vowels added to break the clusters.
+
+### Today
+
+About 11,000 people speak the language, and nearly all of the island's children learn it. The north and south dialects differ mainly in their ox-pattern words. Many men also speak the traders' languages of the mainland. The greater danger is the sea: the island lies only a few metres above it, and storms that drown the pastures also drown the herds that the grammar is built around.

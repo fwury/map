@@ -22,3 +22,76 @@ aliases: [Family 217]
 
 Family 217 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,094 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 217 is an isolate on a frozen, nearly barren island at 56°N 97°W, far from any other language. It has no known relatives; its ancestor, Pre-217, is reached only by internal reconstruction and by comparing the speech of its few hamlets, and it is shallower and less certain than a family's proto-language. It sorts the whole world by what a thing does in water.
+
+| | |
+|---|---|
+| Spoken | Pre-217, perhaps 2,000–3,000 years ago, around 56°N 97°W; the language itself is far older |
+| Homeland | polar desert and ice at sea level, with a mean of −13 °C and almost no snowfall; sealing and fishing through the ice, and gathering driftwood |
+| Typology | agglutinative, prefixing; hierarchical alignment; object–verb–subject |
+| Signature | buoyancy classes: every noun is classed as floating, sinking, drifting or lying on the ice |
+| Neighbours then | none known |
+
+### Sounds
+
+Sixteen consonants, with a contrast of **fortis** (strong, long) and **lenis** stops written double and single: \**tta* "seal" against \**ta* "you". Also *ŋ*, *s*, *ɬ* (written *lh*), *x* and *h*. Five vowels, short or long (with a circumflex: *â*).
+
+### Grammar
+
+**Buoyancy classes.** Every noun carries a class prefix:
+
+| Class | Prefix | Members |
+|---|---|---|
+| Floating | \**pu-* | wood, ice, seabirds, fat, boats |
+| Sinking | \**ke-* | stone, bone, people, tools |
+| Drifting (below the surface) | \**ŋa-* | fish, kelp, the drowned, ghosts |
+| Lying on the ice | \**si-* | hauled-out seals, sledges, snow, sleepers |
+
+Things change class with their state: a living seal in the water is drifting, \**ŋatta*; hauled out on the ice it is \**sitta*; a killed, fat seal floats, \**putta*. People are sinkers, and a drowned person becomes a drifter.
+
+**Hierarchy.** The verb does not mark subject and object directly. It marks which of the two ranks higher, by the order speaker, hearer, seal, other people, other things, with a **direct** prefix \**ni-* (the higher acts on the lower) or an **inverse** \**ka-* (the lower acts on the higher). Seals rank above people other than "I" and "you", because the seal decides whether to come to the hole.
+
+**Order** is object, verb, subject.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Sitta nipaxu kemma.* | ICE-seal DIRECT-spear SINK-1SG | I speared the seal on the ice. |
+| \**Kemma katukkâ ŋatta.* | SINK-1SG INVERSE-see DRIFT-seal | The seal in the water saw me. |
+
+### Speech and use
+
+At the breathing hole nobody speaks: the hunters talk only by hand signs, and the seal is never named until it lies on the ice. Long silences are normal in conversation, and a guest waits to be spoken to.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ma* | I | \**kemma* "I" as a noun |
+| \**ta* | you | |
+| \**ŋâl* | man, person | |
+| \**tta* | seal | Class shows its state |
+| \**ppaxi* | bearded seal | |
+| \**lhumu* | sea ice | |
+| \**sêku* | new ice | |
+| \**tuppa* | breathing hole | |
+| \**maŋi* | lead in the ice | |
+| \**hoti* | fish | |
+| \**hulu* | driftwood | Floating class: \**puhulu* |
+| \**kâsu* | stone | Sinking class |
+| \**ôri* | the dead | Drifting class: \**ŋaôri* |
+| \**sami* | sun | |
+| \**kuttu* | the great moon | |
+| \**ilha* | the small moon | |
+| \**-tukkâ* | see | |
+| \**-paxu* | spear | |
+| \**-hima* | eat | |
+| \**-lhoka* | sink | |
+
+### Today
+
+About 2,100 people speak the language. It has no neighbours to borrow from, and outsiders are rare. The young have begun to use the buoyancy prefixes less strictly, putting all seals in one class.

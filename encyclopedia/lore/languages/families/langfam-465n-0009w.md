@@ -22,3 +22,84 @@ aliases: [Family 170]
 
 Family 170 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 6,391 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 170 is an isolate: one language, spoken on a forested island at 47°N 1°W, with no known relatives. Its ancestor, Pre-170, can be reached only by internal reconstruction and by comparing its upland and coastal dialects, so it is shallower and less certain than the proto-language of a family. What can be rebuilt is a farming language of perhaps 2,000–3,000 years ago, already much like today's.
+
+| | |
+|---|---|
+| Spoken | Pre-170, perhaps 2,000–3,000 years ago, on the island around 47°N 1°W; the language itself is far older |
+| Homeland | a wet, hilly island of broadleaf and mixed forest, about 660 m up on average; farmers of barley, beans and orchards, in scattered named farmsteads |
+| Typology | fusional; nominative–accusative; verb-second; two pitch accents |
+| Signature | house possession: land, hearth, names and the dead belong to the house, not to people |
+| Neighbours then | none on the island; traders from the mainland, including the [[berkapkhe]] of [[langfam-448n-0251e|Family 11]] |
+
+### Sounds
+
+- **Consonants** (17): *p b t d k g f v s z h m n l r j w*. *j* is /j/.
+- **Vowels** (8): *i e æ a o u* and the front rounded *y* (/y/) and *œ* (/ø/). Front rounded vowels arose from *u* and *o* before an old *i* in the next syllable, which later fell away; the dialects show the steps.
+- **Pitch accent.** Every stressed syllable carries one of two tunes: accent 1, a single fall (unmarked), and accent 2, a fall and a second rise (marked with an acute). Accent 2 came from old two-syllable words that lost a vowel. It now does grammar: many nouns form their plural by accent alone, \**skylo* "field", \**skýlo* "fields".
+
+### Grammar
+
+**Nouns** have fused endings for case and number: subject unmarked, object \**-n*, possessor \**-s*. Accent 2 marks the plural; some nouns also change their vowel (\**tolv* "bridge", \**tœ́lv* "bridges").
+
+**Verbs** take fused endings for person and tense. The finite verb must stand second in the clause, whatever comes first: \**Mœrn sævo vi orkn* (tomorrow sow we barley) "Tomorrow we sow barley".
+
+**House possession.** Things are owned in two ways:
+- **by a person**, with suffixes \**-ve* my, \**-te* your, \**-se* his or her: tools, clothes, animals, food;
+- **by the house**, with the house name in the possessor case, or the house pronoun \**hœl* "our house": land, fields, orchards, the hearth, bees, names and the dead.
+
+"My field" cannot be said; only \**hœls skylo*, "our house's field". A name, too, belongs to the house: when a person dies, their name returns to the house and is given to the next child born there.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Mœrn sævo vi orkn ab hœls skýlo.* | tomorrow sow-1PL we barley-OBJ in house.our-POSS field.PL | Tomorrow we sow barley in our house's fields. |
+| \**Lyka gár kaldesen um hœls dǿd.* | Lyka give.PST spade-her-OBJ to house.our-POSS dead.PL | Lyka gave her own spade to our house's dead (at her grave). |
+
+### Speech and use
+
+People are addressed by their name and their house: \**Lyka Rumatolvs*, "Lyka of Wood-bridge". Asking someone's house is the polite way to begin; asking their own name first is a stranger's rudeness. Neighbours speak of each other's affairs only through the house ("Wood-bridge is building", \**Rumatolv dæmbar*), never through a person, which makes gossip sound like weather. Kin terms divide people into the house-born and the married-in.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hœl* | house, farmstead; "our house" | Also the house pronoun |
+| \**nyr* | person | |
+| \**mæla* | house-born kin | |
+| \**sœva* | married-in kin | |
+| \**tœvi* | father | |
+| \**nyma* | mother | |
+| \**bǿra* | sibling | Accent 2; \**bœra* "loaf" |
+| \**dǿd* | the dead of a house | Plural |
+| \**skylo* | field | |
+| \**ork* | barley | Loan |
+| \**pœsa* | bean | |
+| \**tanna* | orchard | |
+| \**bily* | bee | Owned by the house |
+| \**kalde* | spade | |
+| \**syp* | goat | Loan |
+| \**ruma* | wood, forest | |
+| \**dyl* | tree | |
+| \**tolv* | bridge | Plural \**tœ́lv* |
+| \**ra* | rain | |
+| \**hǽmi* | hearth | |
+| \**kœra* | sun | |
+| \**mæno* | the great moon | |
+| \**lile* | the small moon | |
+| \**sæv-* | sow | |
+| \**gær-* | give | \**gár* gave |
+| \**hip-* | know | |
+| \**lav-* | see | |
+| \**dæmb-* | build | |
+| \**mœrn* | tomorrow | |
+
+**Loans.** From the [[berkapkhe]] traders of [[langfam-448n-0251e|Family 11]]: \**ork* "barley" from \**ʔurq*, and \**syp* "goat" from \**ts'up*, with the ejectives and the glottal stop dropped.
+
+### Today
+
+The language has about 24,000 speakers, all on the island. It has two dialects: the uplands keep accent 2 on every old two-syllable word, and the coast has lost it in all but the plurals. Most adults also speak a trade language of the mainland. The language is not threatened: houses still pass down land and names, and the house possessive is used for them every day.

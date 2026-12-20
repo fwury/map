@@ -22,3 +22,67 @@ aliases: [Family 210]
 
 Family 210 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 3,341 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 210 is an isolate on a cold, stony island at 57°N 42°W, with no known relatives. Its ancestor, Pre-210, is reached only by internal reconstruction and by comparing the island's two settlements, and it is shallower and less certain than a family's proto-language. Its nearest neighbour is the isolate 236, on the ice cap of an island 125 km away; the two share a few sounds and seal words, and nothing else.
+
+| | |
+|---|---|
+| Spoken | Pre-210, perhaps 2,000–3,000 years ago, around 57°N 42°W; the language itself is far older |
+| Homeland | polar desert of rock and frost-heaved gravel, about 400 m up, with sea ice in winter; sealing, fowling and gathering on the shore |
+| Typology | isolating; nominative–accusative; subject–object–verb; two tones |
+| Signature | the first-days tense: a separate past for the world's beginning and for how things got their names |
+| Neighbours then | the people of the isolate 236 across the strait |
+
+### Sounds
+
+Fourteen consonants (*p t k q ʔ s x h m n ŋ l w y*) and five vowels. Words have a high tone (marked with an acute) or a low one (unmarked). A vowel at the end of a word is **voiceless**, a whisper, written with a ring below: \**kítḁ* "seal". The same whispered endings are heard in 236 across the strait, and are probably an old feature of both islands' speech.
+
+### Grammar
+
+Words never change. Order is subject, object, verb, and particles after the verb carry tense: \**pa* (done, recently), \**hóŋ* (long ago), \**la* (will).
+
+**The first-days tense.** A fourth particle, \**nó*, is a past used only for **the first days**, when the world was soft and things were being shaped. It appears in origin stories, and also whenever a speaker explains why something has its name: \**Kítḁ ŋúsu̥ ták nó*, "In the first days the seal took the sea." Using it of ordinary events is an insult: it calls a person as old and foolish as the world.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ŋa kítḁ ʔáli̥ pa.* | 1SG seal net DONE | I netted a seal. |
+| \**ʔáqi̥ híme̥ wós nó.* | raven sun steal FIRST.DAYS | In the first days the raven stole the sun. |
+
+### Speech and use
+
+Stories in the first-days tense may be told only in winter, when the sea is frozen. Elders who tell them are addressed as \**nósu̥*, "first-days person". Strangers from 236's island are welcomed with a shared seal meal before anyone speaks.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋa* | I | |
+| \**ʔísḁ* | person | |
+| \**kítḁ* | seal | Shared with 236 |
+| \**mutu̥* | bearded seal | |
+| \**ŋúsu̥* | sea | |
+| \**sáwi̥* | sea ice | |
+| \**qeli̥* | new ice | |
+| \**túpḁ* | breathing hole | |
+| \**leyḁ* | lead in the ice | |
+| \**ʔáqi̥* | raven | |
+| \**híme̥* | sun | |
+| \**xomḁ* | the great moon | |
+| \**pípi̥* | the small moon | |
+| \**sóku̥* | rock | |
+| \**hasḁ* | fire | |
+| \**yuŋ* | water | |
+| \**ták* | take | |
+| \**ʔáli̥* | net; to net | |
+| \**wós* | steal | |
+| \**kum* | eat | |
+| \**mó* | die | |
+| \**nó* | in the first days | |
+
+### Today
+
+About 3,300 people speak the language. It is the everyday language of both settlements; a few families on the strait also speak 236, and most marriages across the strait end with the couple using 210. It is not yet endangered.

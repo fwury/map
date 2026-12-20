@@ -22,3 +22,84 @@ aliases: [Family 198]
 
 Family 198 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 4,294 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 198 is an isolate, spoken on a glaciated island at 51°N 145°W. It has no known relatives; its ancestor, Pre-198, is reached only by internal reconstruction and by comparing the dialects of the island's three fjords, and it is shallower and less certain than the proto-language of a family. It has one of the smallest vowel systems in the world, three vowels, set against a large series of back consonants.
+
+| | |
+|---|---|
+| Spoken | Pre-198, perhaps 2,000–3,000 years ago, on the island around 51°N 145°W; the language itself is far older |
+| Homeland | an island under an ice cap, very wet and stormy, with narrow ice-free shores and bird cliffs; fowling, egg-gathering, sealing on the beaches and some trade |
+| Typology | isolating; topic-prominent, with no case for subject or object; topic first, then subject–verb–object |
+| Signature | dyadic kin terms: words for pairs ("the two who are mother and child") serve as pronouns |
+| Neighbours then | none on the island; the ancestors of the isolate 203 on the mainland coast, and the relics of Family 166 farther north |
+
+### Sounds
+
+- **Consonants** (21): plain *p t k q ʔ*, ejective *p' t' k' q'*, labialised *kʷ qʷ*; fricatives *s ł x* (velar) and *χ* (uvular), *h*; *m n l w y*. The contrast of velar *k x* with uvular *q χ* runs through the whole language: \**kat* "egg", \**qat* "cliff".
+- **Vowels** (3): *a i u*. Next to a uvular, *i* sounds as [e] and *u* as [o], which is why the language can sound as if it had five.
+- **Syllables** are CV or CVC; every word begins with a consonant.
+
+### Grammar
+
+Words never change form. A sentence opens with its **topic**, followed by a comment in subject–verb–object order; particles after the verb carry aspect (\**ła* done, \**qi* going on) and mood (\**ma* wish).
+
+**Dyadic kin terms.** Beside ordinary kin terms, the language has words for **pairs** of people by their relation to each other:
+
+| Pair term | Meaning |
+|---|---|
+| \**ninaq* | the two who are mother and child |
+| \**tapaq* | the two who are father and child |
+| \**sixuq* | the two who are siblings |
+| \**ʔiłaq* | the two who are spouses |
+| \**k'umaq* | the two who share a rope on the cliff |
+
+They serve as **pronouns**. A woman talking to her son says not "we" but \**ninaq*, and two brothers say \**sixuq qi* "we brothers are going". The rope-pair term is used of the two fowlers who hold each other's lives on the cliffs, and the bond lasts as long as kinship.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Qat, sixuq kat t'ip ła.* | cliff, sibling.pair egg take DONE | On the cliff, we two brothers took eggs. |
+| \**Ninaq, ʔiłaq χatu ma.* | mother.child.pair, spouse.pair come WISH | Mother (to her son): may you and your wife come. |
+
+### Speech and use
+
+The pair terms are warm, and using one is a claim of closeness; to call a man you are not related to \**sixuq* is to offer him brotherhood. People in a pair avoid each other's personal names entirely. Silence is valued: on the cliffs, rope partners speak only by tugs, and at home a long pause before answering shows respect.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ʔasu* | person | |
+| \**χiwa* | mother | |
+| \**tusa* | father | |
+| \**liχ* | child | |
+| \**kat* | egg | |
+| \**qat* | cliff | |
+| \**k'um* | rope | Source of \**k'umaq* |
+| \**tułiq* | seabird | |
+| \**muq'u* | seal | |
+| \**qʷalu* | ice, glacier | |
+| \**sapi* | snow | |
+| \**χuk* | sea | |
+| \**ʔupis* | beach | |
+| \**nit'u* | storm | |
+| \**miyaq* | sun | |
+| \**kʷila* | the great moon | |
+| \**tiq'it* | the small moon | |
+| \**t'ip* | take | |
+| \**χatu* | come | |
+| \**sił* | go | |
+| \**layi* | see | |
+| \**puq* | eat | |
+| \**χamu* | die | |
+| \**ła* | done | Particle |
+| \**qi* | going on | Particle |
+
+**Loans.** From the coast farmers of [[langfam-417n-1296w|Family 24]], traded for down and eggs: \**milik* "salt" from \**melec*, and \**qasmin* "barley" from \**kazmin*, fitted to the three vowels.
+
+### Today
+
+About 8,000 people speak the language, in three fjord dialects that differ mostly in vocabulary. It is still the language of every household. The pair terms are holding up well, though young speakers have begun to use a plain "we" with outsiders.

@@ -37,3 +37,127 @@ Its expansion reached 2,403 regions; later expansions took back all but 114 of t
 
 [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (50 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (44 % of its borders), [[langfam-417n-1296w|Family 24 (northwest Bēsadō grain farmers)]] (7 % of its borders), [[langfam-129n-1271w|Family 63 (Nukhkhē 5)]] (0 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-118 was spoken about 5,850 years ago in the hot desert around 37°N 112°W, a land with almost no rain, where people lived by camels, goats, salt and the few wells and oases. The family then spread with its herds over thousands of desert regions, south as far as 21°N, and kept only a scatter of them when farmers and later herders closed in. Its four branches still share most of the old grammar, so the reconstruction is secure.
+
+| | |
+|---|---|
+| Spoken | about 5,850 years ago, around 37°N 112°W |
+| Homeland | hot desert with some cold desert, about 470 m up and almost rainless; camel and goat herding, salt-carrying and well-keeping |
+| Typology | agglutinative, suffixing; vowel length as grammar; ergative–absolutive; verb–subject–object |
+| Signature | distance in waterings: places are said to be "at our water", "one water away", "two waters away" or "beyond the waters" |
+| Neighbours then | the forest farmers of [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] to the south-east, and the [[nukhkhe]] of Family 63 in the hills to the west; the coastal farmers of [[langfam-417n-1296w|Family 24]] arose on its western edge a little later |
+
+### Sounds
+
+**Consonants.** Twenty. *x* is the uvular /χ/, *ḥ* the pharyngeal /ħ/ and *ʿ* its voiced partner /ʕ/.
+
+| | Labial | Alveolar | Velar | Uvular | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**b* | \**t* \**d* | \**k* \**g* | \**q* | | \**ʔ* |
+| Fricative | \**f* | \**s* \**z* | | \**x* (/χ/) | \**ḥ* (/ħ/) \**ʿ* (/ʕ/) | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid | | \**l* \**r* | | | | |
+| Glide | \**w* | \**y* | | | | |
+
+**Vowels.** Five, *a e i o u*, short or long (written double). Stress falls on the first long vowel, or else on the first syllable.
+
+### Grammar
+
+**Length as grammar.** Lengthening the last vowel of a root is a grammatical act:
+- on nouns it makes a **herd plural**, for animals and things that come in drives or loads: \**ḥoxud* "camel", \**ḥoxuud* "the camels, a herd"; \**qaruz* "salt block", \**qaruuz* "a caravan's salt";
+- on verbs it makes the **ongoing** aspect: \**sit-* "go", \**sita* "went", \**siita* "was going";
+- on the distance endings it means **farther**: \**-tu* one water away, \**-tuu* two or more.
+
+**Ergative alignment.** The doer of a verb with an object takes \**-aḥ* (\**-ḥ* after a vowel); the object, and the subject of a verb without one, are bare. The verb agrees only with that bare noun, by a suffix after the tense (\**-a* past, \**-i* not past): \**-n* I, \**-k* you, nothing for "he, she", \**-nu* we, \**-ku* you all, \**-r* they.
+
+**Order.** Verb, doer, object: \**Dozma ʿezeḥ ḥoxuud* "Mother milked the camels". Possessors follow with \**-ni*.
+
+**Distance in waterings.** The family's signature. Location is not measured in days or steps, but by the wells a traveller must pass. A "water" is one stage of a camel's march, three to five days.
+
+| Ending | Meaning |
+|---|---|
+| \**-ki* | here: at the water we drink from |
+| \**-tu* | one water away |
+| \**-tuu* | two or more waters away |
+| \**-ʿam* | beyond the waters: country with no known well |
+
+The endings go on place nouns, or on the empty stem \**ha-*: \**hatuu* "far off". They also count time: \**ʿumurtu* "at the next watering". The "beyond" was also the land of the dead and of strangers, so \**ḥabʿam*, "a person of beyond", meant both a ghost and a foreigner.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Siitin hatuu.* | go.ONGOING-NPST-1SG there-TWO.WATERS | I am going two waters away. |
+| \**Dozma ʿezeḥ ḥoxuud ʿumurki.* | milk-PST mother-ERG camel.HERD well-OUR.WATER | Mother milked the camels at our well. |
+| \**Sitar ḥabʿam ʿumurʿam.* | go-PST-3PL person-BEYOND well-BEYOND | The ghosts went off to the waterless land. |
+
+### Speech and use
+
+- **Genealogy as greeting.** A stranger at the well names their father, grandfather and well before anything else. Kinship is of the Sudanese type: each relative has a term of their own, and cousins are named by chains (\**qolu-ni nubi*, "father's brother's child").
+- **Three waters of welcome.** A guest is fed for "three waters" without being asked their business. To ask earlier is to call them \**ḥabʿam*.
+- **No counting camels.** As among the herders of Family 89, the herd plural is never counted aloud; a man asked about his herd answers \**Ḥoxuud ʿumurki*, "the camels are at the water".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ḥab* | person | |
+| \**gidar* | man | |
+| \**suwa* | woman | |
+| \**nubi* | child | |
+| \**bazu* | father | Sudanese kinship |
+| \**ʿeze* | mother | |
+| \**qolu* | father's brother | |
+| \**xani* | mother's brother | |
+| \**deli* | father's sister | |
+| \**ʿine* | mother's sister | |
+| \**ʔaneb* | guest | |
+| \**qubol* | head | |
+| \**diz* | eye | |
+| \**leḥum* | hand; arm | |
+| \**ḥoxud* | camel | Herd plural \**ḥoxuud* |
+| \**ḥoxida* | she-camel in milk | |
+| \**garaz* | breeding bull camel | |
+| \**nubu* | camel calf | |
+| \**teʿa* | goat | |
+| \**dozm-* | milk | |
+| \**zubaar* | felt | Lent to Family 24 |
+| \**ʿaaruk* | dried curds | Lent to Family 24 |
+| \**xadi* | saddle | (?) |
+| \**qaruz* | salt block | Herd plural \**qaruuz*, a caravan's load |
+| \**ʿumur* | well, water-place | |
+| \**ifʿa* | water | |
+| \**ʔurz* | dune | |
+| \**qef* | gravel plain | |
+| \**towf* | date palm | |
+| \**kemir* | tent | |
+| \**ʿazil* | sun | |
+| \**fuʿu* | the great moon; a month | |
+| \**liḥ* | the small moon | |
+| \**yudel* | star | Guides by night |
+| \**haris* | wind | |
+| \**ʔodun* | fire | |
+| \**ḥabʿam* | ghost; foreigner | |
+| \**sit-* | go | |
+| \**wad-* | come | |
+| \**ʿaw-* | see | |
+| \**bewr-* | say | |
+| \**nek-* | eat | |
+| \**leʿ-* | drink | |
+| \**hor-* | give | |
+| \**ḥoq-* | die | |
+| \**wiz* | one | |
+| \**tiq* | two | |
+| \**gelu* | three | |
+
+**Loans.** From [[langfam-084n-0920w|Family 8]]: \**kede* "knife" from \**ke³ɗe¹*, and \**bulo* "grain bought at the oasis" from \**ɓə¹lo²*. In the other direction, [[langfam-417n-1296w|Family 24]] took \**zubaar* as \**zubar* (felt) and \**ʿaaruk* as \**ʔaruk* (dried curds), shortening the long vowels and turning *ʿ* into a glottal stop.
+
+### In the daughters
+
+- **Branch 118.1** (about 210,000 speakers, around 22°N 110°W, all hot desert) carried the herds farthest south. It shortened every long vowel except the herd plurals, so the ongoing aspect is now a separate word. Its oasis gardeners took *zoluut* "oasis garden" from Proto-15.2 \**zolut* of [[langfam-307n-0948w|Family 15]].
+- **Branch 118.2** (about 40,000, around 26°N 111°W, hot and cold desert) keeps the fullest vowel length and the old four distances.
+- **Branch 118.3** (about 23,000, around 25°N 116°W, cold desert at about 680 m, a fifth of them foragers) split "two waters away" into "two" and "three or more", following its longer marches.
+- **Branch 118.4** (about 5,000, around 22°N 119°W, on a desert coast, foragers only) lost its camels and counts distance in **coves** instead of wells: \**-tu* now means "one cove along the shore". Its fish words are new.

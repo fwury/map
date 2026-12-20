@@ -22,3 +22,69 @@ aliases: [Family 236]
 
 Family 236 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 359 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 236 is an isolate with only 133 speakers, on an ice-capped island at 58°N 40°W. It has no known relatives. Pre-236 can be reached only by internal reconstruction, since the language has no dialects left to compare, and it is the least certain of all the reconstructions in this region. Its closest neighbour, the isolate 210 across a 125 km strait, shares its whispered word endings and a few seal words, but its grammar is built on quite different lines.
+
+| | |
+|---|---|
+| Spoken | Pre-236, perhaps 2,000–3,000 years ago, around 58°N 40°W; the language itself is far older |
+| Homeland | an island almost wholly under an ice cap, about 900 m up on average, very cold and dry; hunting and fowling from the ice-free capes and the nunataks |
+| Typology | fusional; active–stative; subject–object–verb |
+| Signature | ice-flow directions: down-ice, up-ice and across-ice, with the dead travelling down-ice to the sea |
+| Neighbours then | the people of the isolate 210 across the strait |
+
+### Sounds
+
+Twenty consonants, including **voiceless sonorants** written *lh rh nh wh* beside *l r n w*: \**lhaku* "ice", \**laku* "rope". Five vowels; as in 210, a vowel at the end of a word is whispered, written with a ring below (\**kitḁ* "seal", a word shared with 210). There is no tone, which sets it apart from its neighbour.
+
+### Grammar
+
+**Fusional verbs.** One ending carries both person and whether the subject acts or undergoes: \**-ak* "I (acting)", \**-um* "I (undergoing)": \**sorak* "I climb", \**hium* "I freeze"; the third person has \**-e* (acting) and \**-ḁ* (undergoing). The past is shown by changing the root vowel (\**hi-* "freeze", \**hio-* "froze").
+
+**Ice-flow directions.** The ice cap moves, slowly but always, outward to the sea, and all directions are told by it:
+
+| Word | Meaning |
+|---|---|
+| \**rhem* | down-ice: the way the ice flows, toward the sea |
+| \**osk* | up-ice: toward the dome of the cap |
+| \**whil* | across the flow |
+
+These are suffixed to nouns and built into motion verbs. A thing dropped on the ice is said to "go down-ice", since in time it will. The dead are laid in crevasses, and the ice carries them **down-ice to the sea**, where they join the seals; so \**rhemḁ* "the down-ice ones" means the ancestors, and to die is \**rhemsoru̥*, "to climb down-ice".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kitḁ rhem sorak.* | seal down.ice climb-1.ACT | I am going down toward the seals. |
+| \**Ahta rhemḁ rhem hioḁ.* | father down.ice.ones down.ice freeze.PST-3.UND | (Said of a dead father:) Father has frozen his way down-ice to the ancestors. |
+
+### Speech and use
+
+Directions are never given by left and right; a child who says "left" is asked "left of what?". The ancestors are not named but called "the down-ice ones", and when a crevasse moans, people say the dead are walking.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ahta* | father | |
+| \**mela* | mother | |
+| \**nhawi* | person | |
+| \**lhaku* | ice | |
+| \**laku* | rope | |
+| \**kitḁ* | seal | Shared with 210 |
+| \**krewḁ* | crevasse | |
+| \**tupi* | nunatak, rock in the ice | |
+| \**whasḁ* | snow | |
+| \**rhem* | down-ice | |
+| \**osk* | up-ice | |
+| \**whil* | across the ice | |
+| \**rhemḁ* | the ancestors | |
+| \**sor-* | climb, go | |
+| \**hi-* | freeze | |
+| \**nuk-* | eat | |
+
+### Today
+
+Only 133 people speak the language, all adults; children grow up speaking 210, and most speakers are married into 210 families. The language is gravely endangered. Its ice-flow words survive best, because 210 speakers on the strait have begun to borrow them.

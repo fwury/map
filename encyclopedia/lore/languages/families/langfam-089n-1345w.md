@@ -22,3 +22,84 @@ aliases: [Family 200]
 
 Family 200 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 2,182 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 200 is an isolate, spoken on a savanna island at 9°N 135°W, with no known relatives. Its ancestor, Pre-200, can only be reached by internal reconstruction and by comparing the island's two dialects, so it is shallower and less certain than a family's proto-language. It is known for an extreme sound system: six consonants against twenty vowels.
+
+| | |
+|---|---|
+| Spoken | Pre-200, perhaps 2,000–3,000 years ago, on the island around 9°N 135°W; the language itself is far older |
+| Homeland | hot, low savanna island with a wet and a dry season; farmers of yams, millet and gourds in village fields |
+| Typology | agglutinative, suffixing (most suffixes are single vowels); nominative–accusative; subject–object–verb |
+| Signature | kin-finger numbers: the fingers are named by kin, and the numbers one to five are those kin terms |
+| Neighbours then | none on the island; [[nukhkhe]] traders of [[langfam-022n-1267w|Family 19]] from the coasts to the east |
+
+### Sounds
+
+- **Consonants** (6): *p t k m n h*. There are no fricatives besides *h*, no liquids and no glides.
+- **Vowels** (10 qualities, each short or long, so 20 in all): *i ɨ u*, *e ə o*, *ɛ ɔ*, *æ a*. Long vowels are written double. Vowels follow each other freely, up to four in a row, each its own syllable: \**hɔɛaɨ* "the dry season".
+- Words often begin with a vowel, and a third of all roots have no consonant at all: \**aɨ* "mother", \**ɛɔ* "rain".
+
+Scholars think old consonants such as *l*, *s* and *w* fell away between vowels, leaving the vowel clusters behind.
+
+### Grammar
+
+Grammar is carried by vowel suffixes. Nouns: object \**-ɛ*, place \**-ɔ*, possessor \**-ɨ*. Verbs: past \**-æ*, future \**-uu*, and person suffixes \**-i* (I), \**-u* (you), nothing (he, she), \**-ii* (we), \**-uu* (you all), \**-ə* (they). When a suffix vowel meets the same vowel at the end of a root, the two make a long vowel: \**kæ-* "dig", \**kææ* "dug".
+
+**Kin-finger numbers.** The five fingers are named by the members of a household, and counting runs from the smallest:
+
+| Number | Finger | Word | Kin meaning |
+|---|---|---|---|
+| 1 | little finger | \**tɨ* | child |
+| 2 | ring finger | \**nææ* | younger sibling |
+| 3 | middle finger | \**hɔo* | father, the tallest |
+| 4 | index finger | \**meɔ* | elder sibling |
+| 5 | thumb | \**aɨ* | mother, who holds the others |
+
+Six is "mother and child", \**aɨ tɨ*; ten is \**aɨ aɨ*, "two mothers", also the word for a household. Counting is "calling the household", and a hand is \**neaɨ*, "where the mother is".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Aɨ huuɔ meɔ ɛaɛɛ kææ.* | mother field-AT four yam-OBJ dig-PST | Mother dug four yams in the field. |
+| \**Ɨɔ hɔo tɨɔ ooɛ pauu.* | today father child-TO gourd-OBJ give-FUT | Today Father will give the child a gourd. |
+
+### Speech and use
+
+Because the numbers are kin, counting people is delicate: to count a family aloud is to "call" its members into the wrong places, so a host counts guests on the fingers in silence. Requests are made through kin: a man asks his elder sibling for help by holding up his index finger without a word.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ooa* | person | |
+| \**aɨ* | mother; five | |
+| \**hɔo* | father; three | |
+| \**meɔ* | elder sibling; four | |
+| \**nææ* | younger sibling; two | |
+| \**tɨ* | child; one | |
+| \**neaɨ* | hand | |
+| \**ɛaɛ* | yam | |
+| \**ɨmə* | millet | |
+| \**oo* | gourd | |
+| \**huu* | field | |
+| \**ɛɔ* | rain | |
+| \**hɔɛaɨ* | dry season | |
+| \**ææmi* | sea | |
+| \**tiə* | sun | |
+| \**ɔnu* | the great moon | |
+| \**pɨɨ* | the small moon | |
+| \**ɨɔ* | today | |
+| \**kæ-* | dig | |
+| \**pa-* | give | |
+| \**təə-* | eat | |
+| \**nɔ-* | see | |
+| \**hea-* | go | |
+
+**Loans.** From the [[nukhkhe]] of [[langfam-022n-1267w|Family 19]]: \**tuuhu* "tuber" from \**dûsk*, and \**tiipɨ* "luck" from \**zîps*, both with their clusters dissolved into the six-consonant system.
+
+### Today
+
+About 7,000 people speak the language, in a northern and a southern dialect; the southern one has merged *ɨ* with *ə*. It is spoken in every village, and children still learn to count on the household of their fingers.

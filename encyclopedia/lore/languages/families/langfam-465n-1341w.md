@@ -29,3 +29,88 @@ Family 166 (island relics) is one of the old families of humans, a survivor of t
 | 166.1 | 30,000 | 59°N 136°W | 1 |
 | 166.2 | 584 | 71°N 123°W | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+Family 166 is a relic of 9,000 years or more, with only two branches on far-apart northern islands. The branches share enough grammar and a few hundred roots to rebuild a proto-language, but its exact age and homeland are uncertain; the most likely home is the tundra coasts where the larger branch lives now. Doubtful forms are marked (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more; probably on the northern tundra coasts around 59°N 136°W |
+| Homeland | treeless tundra and stony fellfield by a sea that freezes in winter; reindeer herding on land, sealing and fishing on the ice |
+| Typology | agglutinative, suffixing; active–stative; subject–object–verb |
+| Signature | sea twins: every land creature has a twin in the sea, named by the same root with \**-li·* |
+| Neighbours then | other relic peoples of the northwest coast, among them the ancestors of the isolates 198 and 203 |
+
+### Sounds
+
+- **Consonants** (18): \**p t k ʔ*, ejectives \**p' t' k'*, the lateral affricates \**tł* and \**tł'*, the fricatives \**s ł x h*, the nasals \**m n ŋ*, and \**l w y*. Ejectives and the lateral sounds are shared with the isolates of the same coast.
+- **Vowels:** four, \**a e i o*, each short or long. Length is written with a raised dot: \**si·p* "new ice".
+- **Syllables** are CV(C); stress falls on the first long vowel.
+
+### Grammar
+
+**Active and stative.** The verb carries two sets of person suffixes. Acts that a person does or controls take the active set (\**-ma* I, \**-sa* you, \**-ta* he or she); states and things that happen to a person take the stative set (\**-no* I, \**-lo* you, nothing for the third person). So \**ʔaxomo-ma* "I go out on the ice" but \**ʔaxo·-no* "I am cold". Past is \**-i-* before the person suffix.
+
+**Order** is subject, object, verb. Place is a suffix \**-ka* (at, on); possessors come first.
+
+**Sea twins.** The sea, in the old belief, is the underside of the land, and everything above has its double below. The twin is named by adding \**-li·* to the land word:
+
+| Land | Sea twin |
+|---|---|
+| \**tuk'a* reindeer | \**tuk'ali·* seal |
+| \**ʔaxin* wolf | \**ʔaxinli·* orca |
+| \**k'ołk* raven | \**k'ołkli·* gull |
+| \**sop'* willow | \**sop'li·* kelp |
+| \**tłe·n* person | \**tłe·nli·* a drowned person |
+
+The drowned herd the seals below, as the living herd reindeer above. A hunter who kills a seal throws a little reindeer fat through the hole, to pay its herder.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tłe·n t'eŋka tuk'ali· k'apita.* | person floe.edge-AT reindeer-SEA kill-PST-ACT.3SG | The hunter killed a seal at the floe edge. |
+| \**Tłimoka ʔaxo·ino.* | breathing.hole-AT cold-PST-STAT.1SG | I was cold at the breathing hole. |
+
+### Speech and use
+
+Kinship is of the Eskimo type: parents and siblings have their own words, and all cousins share one. Out on the ice, people do not name the sea twins aloud: a seal is \**tuk'a*, "reindeer", as if the hunter were on land, so that the drowned herder does not hear their beast being hunted.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tłe·n* | person | |
+| \**k'ele* | father | |
+| \**ʔeme* | mother | |
+| \**sana* | sibling | |
+| \**ʔiłt* | cousin | All cousins |
+| \**tuk'a* | reindeer | |
+| \**tuk'ali·* | seal | "Sea reindeer" |
+| \**ʔaxin* | wolf | |
+| \**k'ołk* | raven | |
+| \**pał* | herd | |
+| \**si·p* | new, thin ice | |
+| \**łaxa* | fast ice, fixed to the shore | |
+| \**t'eŋ* | floe edge | |
+| \**ʔoxi* | lead, open crack in the ice | |
+| \**kełp'* | pressure ridge | |
+| \**tłimo* | seal's breathing hole | |
+| \**mo·s* | sea | |
+| \**sop'* | willow | |
+| \**ne·k* | moss, reindeer lichen | |
+| \**xot'* | fish | |
+| \**ʔaxo·* | cold | |
+| \**tełi* | sun | |
+| \**łome* | the great moon | |
+| \**k'ik'i* | the small moon | (?) |
+| \**ʔaxomo-* | go out on the ice | |
+| \**k'ap-* | kill | |
+| \**weł-* | eat | |
+| \**hino-* | see | |
+
+### In the daughters
+
+- **Branch 166.1** (about 30,000 speakers, around 59°N 136°W, on tundra and fellfield, half herders and half fishers) keeps the twin pairs as a living rule, and coins new ones: the boat is the twin of the sledge, *sałi* and *sałili*.
+- **Branch 166.2** (584 speakers, around 71°N 123°W, a frozen fellfield coast where people live by fishing and sealing alone) has no reindeer. Its word for seal is *tukali*, and it no longer knows the "land" half of it: speakers explain the word as "the seal", and use *tuka* only in old songs.

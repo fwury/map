@@ -22,3 +22,69 @@ aliases: [Family 211]
 
 Family 211 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 1,367 km².
 <!-- /languages -->
+
+## The proto-language
+
+Family 211 is an isolate, spoken by reindeer herders on a small tundra island at 53°N 28°W. It has no known relatives; its ancestor, Pre-211, is reached only by internal reconstruction and by comparing the speech of the island's herding groups, and it is shallower and less certain than a family's proto-language.
+
+| | |
+|---|---|
+| Spoken | Pre-211, perhaps 2,000–3,000 years ago, around 53°N 28°W; the language itself is far older |
+| Homeland | low, treeless tundra by the sea, mild for its latitude; reindeer herding on a small island where the pasture must be shared with care |
+| Typology | agglutinative, with many cases; tripartite; free order |
+| Signature | the timely mood: verbs say whether an act is done in its proper herd-season or out of it |
+| Neighbours then | none on the island; the isolates 210 and 236 lie about 950 km to the west |
+
+### Sounds
+
+Eighteen consonants, with **preaspirated** stops, a puff of breath before the stop, written *hp ht hk* (\**kuhpa* "calf"), and long consonants written double. Seven vowels, *a e i o u å ä*, where *å* is /ɔ/ and *ä* /æ/. Stress is on the first syllable.
+
+### Grammar
+
+**Tripartite alignment.** Three different forms: the subject of a verb with no object is bare, the doer of a verb with an object takes \**-ma*, and its object takes \**-ta*. Because every role is marked, word order is free and used for emphasis. Other cases: \**-vu* at, \**-ki* to, \**-hpo* from, \**-tår* with.
+
+**The timely mood.** The herders' year has eight seasons, from calving to crust-snow, and each has its proper work. A verb may take \**-åhk* "in its season" or \**-ihte* "out of season":
+- \**Kuhpata loppiåhk* "(they) mark the calves in season";
+- \**Kuhpata loppiihte* "(they) mark the calves out of season", that is, at the wrong time, against the herd's luck.
+
+The out-of-season form is also a reproach: \**Puhkiihte!* "You speak out of season!", said to a child who interrupts.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ruhtama ellota sullevu loppiåhk.* | father-AGT reindeer-OBJ crust.snow-AT mark-TIMELY | Father marks the reindeer in the crust-snow season, as is proper. |
+| \**Ello kettivu vaddiihte.* | reindeer first.snow-AT wander-UNTIMELY | The reindeer wander off in the first-snow season, which bodes ill. |
+
+### Speech and use
+
+Greetings name the season: "Good calving to you." Kinship is of the Crow type, reckoned through the mother's line, so a father's sister's daughter is called "father's sister" too. Asking for help outside the work's season must be done with the out-of-season form, as an apology.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ello* | reindeer | |
+| \**kuhpa* | calf | |
+| \**ruhta* | father | |
+| \**suvvi* | mother | |
+| \**ninno* | father's sister | Crow kinship |
+| \**pässu* | earmark | |
+| \**kuhppi* | calving season | First of eight |
+| \**vierä* | green-up season | |
+| \**ketti* | first snow | |
+| \**sulle* | crust snow | Last of eight |
+| \**rihka* | lichen | |
+| \**ohko* | sea | |
+| \**åhte* | sun | |
+| \**mahtu* | the great moon | |
+| \**tippe* | the small moon | |
+| \**loppi-* | mark (an ear) | |
+| \**vaddi-* | wander off | |
+| \**puhki-* | speak | |
+| \**sohti-* | milk | |
+| \**kalli-* | die | |
+
+### Today
+
+About 3,300 people speak the language. Herding is still the island's life, and the timely mood is in daily use. Contact with outsiders is rare; the language is small but stable.

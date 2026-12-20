@@ -35,3 +35,174 @@ Its expansion reached 883 regions; later expansions took back all but 27 of them
 
 [[langfam-070n-0098w|Family 34 (island seafarers)]] (51 % of its borders), [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]] (22 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (17 % of its borders), [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] (11 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+Proto-89 was spoken about 4,800 years ago on the coastal hills around 41°N 66°W, by people who farmed barley in the valleys and drove cattle, sheep and goats between forest and open steppe. From there the family spread with its herds across hundreds of regions, and lost nearly all of them again to the farmers and seafarers who came after. The two surviving branches are far apart and differ a good deal, but the old ablaut and the custom of the "uncounted" survive in both, which makes the reconstruction fairly secure.
+
+| | |
+|---|---|
+| Spoken | about 4,800 years ago, around 41°N 66°W |
+| Homeland | cool hill coast of mixed and conifer forest, with Mediterranean scrub and forest-steppe inland; barley farming in the valleys, cattle, sheep and goats on the open land |
+| Typology | fusional, with root ablaut; nominative–accusative; subject–verb–object; prepositions |
+| Signature | the uncounted: herds, grain and children take an "uncounted" number and may never be counted aloud |
+| Neighbours then | the forest farmers of [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]] to the south-west; the steppe herders of Family 15 and the seafarers of Family 34 came later |
+
+### Sounds
+
+**Consonants.** Twenty-two. *ç* is /tʃ/, *ş* /ʃ/, *x* /x/, *ğ* /ɣ/ and *y* /j/.
+
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p* \**b* | \**t* \**d* | \**ç* (/tʃ/) | \**k* \**g* | |
+| Fricative | \**f* \**v* | \**s* \**z* | \**ş* (/ʃ/) | \**x* \**ğ* (/ɣ/) | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Liquid | | \**l* \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five, *a e i o u*, each short or long (*ā ē ī ō ū*). Stress falls on the root. Roots are mostly one closed syllable (CVC), and their vowel is not fixed: it changes by **ablaut**, which carries much of the grammar.
+
+| Grade | Meaning | "drive (a herd)" | "milk" | "sow" |
+|---|---|---|---|---|
+| i-grade | going on, habitual | \**ğir-* | \**tiv-* | \**sik-* |
+| a-grade | done, finished | \**ğar-* | \**tav-* | \**sak-* |
+| u-grade | the result, the thing made | \**ğur* (a drove) | \**tuv* (milk) | \**suk* (seed) |
+| ā-grade | the uncounted | \**ğār* (the herds) | \**tāv* (milk-beasts) | \**sāk* (the sown grain) |
+
+### Nouns
+
+Nouns have four cases and three numbers, fused into one set of endings: singular, **counted** plural and **uncounted**. The uncounted is made by turning the root vowel into long *ā*, and it takes the singular endings.
+
+| \**buğ* "ox" | Singular | Counted | Uncounted |
+|---|---|---|---|
+| Subject | \**buğ* | \**buğiş* | \**bāğ* |
+| Object | \**buğu* | \**buğuş* | \**bāğu* |
+| Of | \**buğe* | \**buğiz* | \**bāğe* |
+| To, at | \**buğox* | \**buğix* | \**bāğox* |
+
+**The uncounted** is the family's signature. Livestock, grain, milk-beasts, children and a living person's years must be spoken of in the uncounted. A numeral cannot stand before them, and asking "how many?" of them is an insult. Herders believed that a counted thing has been noticed, and that a noticed thing is coveted by the **envious eye**, \**gaxu*, a hungry presence of the open country (later said to be the eye of the unburied dead). A herd is checked instead by "calling the names": every beast has a name, and at dusk the herder sings the names through. A gap in the song is a missing animal. Things that are no one's wealth, such as stones, stars, enemies and days, are counted freely.
+
+### Verbs
+
+Verbs take ablaut for aspect and fused endings for person.
+
+| \**ğir-* "drive" | Going on (i-grade) | Done (a-grade) |
+|---|---|---|
+| I | \**ğirem* | \**ğarom* |
+| you | \**ğireş* | \**ğarot* |
+| he, she | \**ğir* | \**ğare* |
+| we | \**ğiremo* | \**ğaromu* |
+| you all | \**ğireşo* | \**ğarotu* |
+| they | \**ğirer* | \**ğarar* |
+
+A **blessing mood**, the u-grade with \**-ya*, wishes an act well: \**ğurya* "may it be driven safely". Future is the going-on form with \**lim* (come) before it. Negation is \**na* before the verb.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**iva* | \**ivaş* (we, not you); \**ivşol* (you and I) |
+| 2nd | \**şol* | \**şoliş* |
+| 3rd | \**ka* | \**kaş* |
+
+The inclusive \**ivşol* is literally "I-you". \**ka* is also "that".
+
+### Word order
+
+Subject, verb, object: \**Iva ğirem bāğu* "I drive the cattle". Prepositions come before the noun, possessors and adjectives after it: \**pemu nirvae* "the woman's child". Questions put \**xe* first.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tiva ğare bāğu zovaox.* | father drive.DONE.3SG cattle.UNC.OBJ river.TO | Father has driven the cattle to the river. |
+| \**Nirva tiv tāvu, iva sakom sāku.* | woman milk.ON.3SG milk-beast.UNC.OBJ, 1SG sow.DONE.1SG grain.UNC.OBJ | The woman is milking the milk-beasts, and I have sown the grain. |
+| \**Na pixem pāmu ivae; pixem ziçuş: tol, iz, vari.* | NOT count.ON.1SG child.UNC.OBJ 1SG.OF; count.ON.1SG star.COUNTED.OBJ: one, two, three | I do not count my children; I count stars: one, two, three. |
+| \**Ğurya ğār şole!* | drive.RESULT.BLESS herd.UNC 2SG.OF | May your herds go safely! (a greeting) |
+
+### Speech and use
+
+- **Greeting.** People do not ask after a herd's size. They ask \**Xe yağar ğār şole?* "Have your herds been called?", and the answer is always \**Yağar, yağar*, "called, called", even after a loss.
+- **Praise needs a blessing.** To praise a beast or a child is to point the envious eye at it. Every praise is followed at once by the blessing mood or by spitting and saying \**ulŋ*, "blessing".
+- **Kinship** is of the Omaha type, as fits a family that passed herds from father to son. A father and his brothers are \**tiva*; a mother, her sisters and the mother's brother's daughter are all \**yaşi*; the mother's brother and his son are \**nuğa*, a joking partner who may tease a boy about his herd.
+- **Lending beasts.** A loan of cattle is never stated as a number, only by names: "I lend you Redhorn and Dusk".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hulan* | person | |
+| \**dorv* | man | |
+| \**nirva* | woman | |
+| \**pemu* | child | Uncounted \**pāmu* |
+| \**tiva* | father; father's brother | Omaha kinship |
+| \**yaşi* | mother; mother's sister; mother's brother's daughter | |
+| \**nuğa* | mother's brother; his son | Joking partner |
+| \**pelu* | father's sister | |
+| \**ağir* | elder sibling | |
+| \**siç* | younger sibling | |
+| \**hīvu* | grandparent | |
+| \**doxa* | spouse | |
+| \**kup* | head | |
+| \**loç* | eye | |
+| \**pirş* | hand; five | |
+| \**tum* | foot | |
+| \**zev* | blood | |
+| \**bul* | heart | |
+| \**ğir-* | drive a herd | \**ğur* a drove, \**ğār* the herds |
+| \**buğ* | ox; cattle | |
+| \**tiv-* | milk | \**tuv* milk, \**tāv* milk-beasts |
+| \**yolğ* | sheep | |
+| \**kesu* | goat | |
+| \**nuyu* | calf, lamb, kid | Any young of the herd |
+| \**sanğ* | herd dog | |
+| \**çiru* | fold, pen | |
+| \**fax* | wool | |
+| \**kūz* | curds | |
+| \**ilov* | summer pasture | |
+| \**yiğ-* | call (a name) | Also "check a herd" |
+| \**xum* | barley | Uncounted \**xām* |
+| \**sik-* | sow | \**suk* seed |
+| \**vel* | field | |
+| \**ruç* | hoe | |
+| \**nabu* | bread | |
+| \**dufa* | forest | |
+| \**ziv* | tree | |
+| \**kelv* | oak | |
+| \**mev* | grass | |
+| \**pox* | hill | |
+| \**fel* | stone | |
+| \**yum* | water | |
+| \**zova* | river | |
+| \**ğes* | sea | |
+| \**luş* | rain | |
+| \**fuğ* | snow | |
+| \**vaŋ* | fire | |
+| \**ilç* | sun | |
+| \**tumaş* | the great moon; a month | |
+| \**riya* | the small moon | |
+| \**ziç* | star | |
+| \**gova* | night | |
+| \**sanu* | year | A person's years are uncounted |
+| \**gaxu* | the envious eye | |
+| \**xaŋ* | ghost | |
+| \**ulŋ* | blessing | |
+| \**dir-* | go | \**dar-* went |
+| \**lim-* | come | |
+| \**gis-* | see | |
+| \**şiv-* | know | |
+| \**vix-* | say | |
+| \**hip-* | eat | |
+| \**mir-* | give | |
+| \**pix-* | count | |
+| \**zim-* | die | |
+| \**tol* | one | |
+| \**iz* | two | |
+| \**vari* | three | |
+
+**Loans.** From the forest farmers of [[langfam-084n-0920w|Family 8]]: \**buŋa* "gourd" from \**gbo¹ŋa¹*, with the labial-velar simplified and the tones lost, and \**pō* "granary" from \**kpo³ʔo¹*.
+
+### In the daughters
+
+- **Branch 89.1** (about 373,000 speakers, around 39°N 72°W, in mixed forest and taiga, now all farmers and half of them on the coast) gave up herding. The uncounted survives only for grain and children, and \**ğār* now means "wealth". It took boat and net words from the seafarers of [[langfam-070n-0098w|Family 34]]: *halo* (canoe, from \**hálo*), *kave* (net, from \**káwe*).
+- **Branch 89.2** (about 283,000, around 43°N 50°W, in scrub, forest-steppe and mountain pasture, three-quarters herders) kept the herds and the full ablaut. It took the horse from the steppe herders of [[langfam-307n-0948w|Family 15]] as *kelt* (from \**kweld*), and lent herding words to branch 1.15 of [[langfam-461n-0234e|Family 1]]. Its tundra group, 89.2.2 (about 19,000, around 47°N 50°W), herds reindeer, which it calls *tāvfuğ*, "snow milk-beasts", and never counts.
