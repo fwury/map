@@ -516,6 +516,9 @@ Etymologies should mix:
 
 ## 9. Decisions for you
 
+**Approved by the author, 2026-12-20: D1–D9 as recommended.** The religions come next and may
+change the state (see `religions-5-6-7.md`).
+
 | # | Decision | Recommendation |
 |---|---|---|
 | D1 | World technology baseline | Early-modern tools without firearms for now: printing, paper money, ocean ships, water and wind mills, mana mills as the industrial frontier, message-stones. Make it once for the world before Polity 2. |
