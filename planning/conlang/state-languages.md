@@ -1098,7 +1098,7 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Open (religions session): The Counting-House Church is used as a placeholder. The religions session is reconciling the drafts with the current polity codes and empire dates; the choice here stands until then.
 
 ### State 107: Polity 107 (principality, west Bēsadō)
-**State language:** 2.1.2 · **Regime:** 1 + 7 (a liturgical layer)
+**State language:** 2.1.2 · **Regime:** 2 (an assimilated conquest house) + 7 (a liturgical layer)
 - Court: 2.1.2.
 - Chancery: 2.1.2. The glass formulas are written only in the liturgical tongue and kept in the ancestral hall.
 - Liturgy: Archaic Family 4 (Tradition 11, ancestor ladder of south Ēkudō), for the princely house's ancestor rites.
