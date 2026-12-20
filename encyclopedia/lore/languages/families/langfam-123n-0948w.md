@@ -36,3 +36,165 @@ Family 80 (Hunkhē 3) is one of the old families of the [[hunkhe]], a survivor o
 | 80.8 | 648 | 7°N 99°W | 1 |
 | 80.9 | 318 | 24°N 81°W | 1 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the dry forests of central Bēsadō, and its nine branches have since scattered over 45 degrees of latitude, from tropical forest to cold steppe. Its speakers were [[hunkhe]], but it is unrelated to the other Hunkhē families, [[langfam-056n-0619w|Family 17]] and [[langfam-033s-0477w|Family 64]]. Words do not change their form, so the grammar rests on particles and tones, which the branches keep well. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°N 95°W |
+| Homeland | tropical dry forest opening onto savanna, about 450 m high; farming of grain and tubers in clearings, goat keeping and hunting |
+| Typology | isolating; nominative–accusative, topic-prominent; subject–verb–object; three tones |
+| Signature | scent-age tenses: past and future are told by how a scent would be, warm, slept-on, faded, gone, or still upwind |
+| Neighbours then | unknown; the forest peoples around it spoke languages now lost. The nearest old families today, the Hirkhē of [[langfam-419s-0574w|Family 33]] and the Nukhkhē of [[langfam-096s-0866w|Family 35]], touch only its outlying branches |
+
+### Sounds
+
+Like all Hunkhē languages, this one has **no lip sounds** and **no rounded vowels**, because a Hunkhē muzzle cannot close or round its lips. It makes up for them with pitch: the Hunkhē voice has a wide range, and the language uses it as **tone**.
+
+**Consonants.** Seventeen. *c* is /tʃ/, *j* /dʒ/, *ñ* /ɲ/, *x* the *ch* of *loch*, and *ʔ* a glottal stop.
+
+| | Dental | Palatal | Velar | Glottal |
+|---|---|---|---|---|
+| Stop and affricate | \**t*, \**d* | \**c*, \**j* | \**k*, \**g* | \**ʔ* |
+| Nasal | \**n* | \**ñ* | \**ŋ* | |
+| Fricative | \**s*, \**z* | | \**x* | \**h* |
+| Liquid and glide | \**l*, \**r* | \**y* | | |
+
+**Vowels.** Four, all unrounded: *i e a u* (*u* is [ɯ]).
+
+**Tones.** Three, one on each syllable:
+- **low**, unmarked: \**sik* (follow a trail);
+- **high**, with an acute: \**sík* (?) (thorn);
+- **whine**, with a caron: a high, rising pitch with a nasal edge, like a dog's whine: \**sǐk* (beg, plead).
+
+The whine tone is the family's own. It began, scholars think, as the plaintive pitch of pleading and greeting, and became an ordinary tone that keeps words apart.
+
+**Syllables.** Most roots are one syllable, CV or CVC, with the final consonant a nasal, *k*, *s*, *l* or *r*.
+
+### Nouns
+
+The language is **isolating**: words never change. Nouns have no case. Plural is the particle \**re* after the noun, used only when it matters. Possessors follow the noun (\**cik ñi*, my goat), and so do adjectives. Place words come before the noun: \**ki* (at), \**ʔa* (to), \**hu* (from).
+
+### Verbs
+
+Verbs do not change either. Before the verb stand the scent-age particles (below) and the negative \**ŋi*; a question ends with a whined \**ǎ*.
+
+### Word order
+
+Subject, verb, object. The language is **topic-prominent**: what the sentence is about may stand first, followed by the particle \**ʔe* and a pause, whatever its role: \**Dǎ ñi ʔe, …* "As for my father, …".
+
+### Scent-age tenses
+
+The family's signature is that **time is told by smell**. A Hunkhē reads in a scent how long ago someone passed: a warm scent is fresh, a scent that has been slept on is a day old, a faded scent is days or a moon old, and a gone scent is past knowing. The tense particles, placed before the verb, are these words:
+
+| Particle | Literally | Use |
+|---|---|---|
+| \**ŋá* | warm | now, or just now |
+| \**zǎ* | slept-on | since the last sleep: yesterday, last night |
+| \**ki* | faded | some days to a moon ago |
+| \**ruǎ* | gone | long ago, beyond any trace; also "dead" |
+| \**yá* | upwind | coming: the future |
+
+The future is "upwind" because a thing upwind can be smelled before it arrives: what is coming is already in the air. The tenses are used for all events, smelled or not: the rain of last month is "faded" though no one smelled it.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ñi* | \**ñi re* |
+| 2nd | \**ka* | \**ka re* |
+| 3rd | \**ti* | \**ti re* |
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ñi ŋá sik sára.* | 1SG WARM follow.trail antelope | I am on the antelope's trail. |
+| \**Ti zǎ hit cik ñi.* | 3SG SLEPT take goat 1SG | He took my goat yesterday. |
+| \**Dǎ ñi ʔe, ruǎ kǐt.* | father 1SG TOP, GONE die | My father died long ago. |
+| \**Dǐ yá ʔén.* | rain UPWIND come | Rain is coming. |
+
+### Speech and use
+
+- **Greeting by the whine.** Hunkhē greet with the whine tone, the voice rising: \**Ka ŋá ǎ?* "You, (here) now?" The louder and longer the whine, the warmer the welcome. Greeting a guest on a low tone is cold.
+- **Pleading.** Requests are whined: \**sǐk*, "plead", is also the polite way to ask for anything. Commands in level tones are for children and animals.
+- **The dead are "gone".** The particle for the remote past is also the word for the dead. To speak of a dead person in a nearer tense, "warm" or "slept-on", is to say their scent is still in the house, and is done only in the first days of mourning.
+- **Promises point upwind.** A promise is made in the upwind tense, and a careful speaker names the wind: "with the dry-season wind", meaning within the season.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hán* | person | |
+| \**gǎr* | man | |
+| \**niya* | woman | |
+| \**kiki* | child | |
+| \**ña* | mother | |
+| \**dǎ* | father | |
+| \**cǎri* | household, pack | |
+| \**jéla* | stranger | |
+| \**ŋǎs* | muzzle | |
+| \**tíl* | ear | |
+| \**sé* | eye | |
+| \**kár* | hand | |
+| \**dúk* | foot | |
+| \**gǎ* | tooth | |
+| \**cǐ* | blood | |
+| \**ŋal* | bone | |
+| \**hǐ* | scent | |
+| \**sák* | trail | |
+| \**ráku* | dry forest | |
+| \**dén* | tree | |
+| \**kaŋ* | field | |
+| \**cár* | grain | |
+| \**ŋut* | tuber | |
+| \**ʔí* | water | |
+| \**laŋ* | river | |
+| \**dǐ* | rain | |
+| \**kǎsa* | dry season | |
+| \**nír* | wet season | |
+| \**ʔǔŋ* | wind | |
+| \**kel* | stone | |
+| \**ʔaŋ* | fire | |
+| \**kǎl* | sun | |
+| \**ŋír* | the great moon; a month | |
+| \**sile* | the small moon | |
+| \**rén* | star | |
+| \**sán* | day | |
+| \**kúr* | night | |
+| \**cik* | goat | |
+| \**sára* | antelope | |
+| \**gúnu* | tomb | |
+| \**tú* | go | |
+| \**ʔén* | come | |
+| \**lá* | see | |
+| \**ní* | hear | |
+| \**hín* | sniff | |
+| \**ʔǐr* | scent-mark | |
+| \**sik* | follow a trail | |
+| \**kíŋ* | know | |
+| \**rǎ* | say | |
+| \**ñak* | eat | |
+| \**lik* | drink | |
+| \**dé* | give | |
+| \**hit* | take | |
+| \**sǐk* | beg, plead | |
+| \**zǎ* | sleep | Also the "slept-on" tense |
+| \**kǐt* | die | |
+| \**ác* | one | |
+| \**cǎ* | two | |
+| \**sǐr* | three | |
+
+**Loans.** None can be traced in the proto-language. The outlying daughters borrowed from the old families near them: Branch 80.6 took \**teka* (goat) from [[langfam-056n-0619w|Family 17]] as *téka*, giving it a high tone; Branch 80.5 took \**hadr* (dog) from [[langfam-419s-0574w|Family 33]] as *hádi*.
+
+### In the daughters
+
+- **Branch 80.1** (about 583,000 speakers, around 11°N 95°W, farmers in dry forest) is the homeland branch and the most conservative; all five scent-age tenses survive.
+- **Branch 80.2** (about 123,000, around 15°S 86°W, farmers with some watered fields) split "faded" into "faded" and "rained-out", for anything older than the last rains.
+- **Branch 80.3** (about 83,000, on cold forest-steppe around 30°S 59°W at about 1,200 m, farmers and herders) lost the whine tone, which merged with high.
+- **Branch 80.4** (about 76,000, on a savanna coast around 22°N 83°W) uses "upwind" for the seaward direction as well as the future.
+- **Branch 80.5** (about 13,000, on dry steppe around 34°S 57°W, herders) has borrowed from the Hirkhē, and lost two tones.
+- **Branch 80.6** (about 10,000, in thornscrub around 15°N 87°W, foragers) took words from Family 17.
+- **Branches 80.7, 80.8 and 80.9** (fewer than 2,000 speakers together, on a dry coast around 7°S 71°W, near 7°N 99°W, and near 24°N 81°W) are scattered remnants, each a single language. All three keep the warm and gone tenses and have lost the rest.

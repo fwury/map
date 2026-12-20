@@ -38,3 +38,190 @@ Family 64 (Hunkhē 2) is one of the old families of the [[hunkhe]], a survivor o
 
 [[langfam-408s-0497w|Family 13 (southeast Bēsadō steppe herders)]] (52 % of its borders), [[langfam-419s-0574w|Family 33 (Hirkhē 2)]] (44 % of its borders), [[langfam-229s-0615w|Family 43 (Yappakhkhē)]] (4 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more, and like other survivors of the older mosaic it is known only in outline. Its speakers were [[hunkhe]], but it is not related to [[langfam-056n-0619w|Family 17]], the great Hunkhē family of the north, and the two share only what Hunkhē anatomy forces on both. The verb, long and full of affixes, is well reconstructed; the vocabulary much less so. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 3°S 48°W |
+| Homeland | cold, dry forest-steppe on high ground, about 1,500 m; farming of grain in watered fields, goat and sheep herding, hunting |
+| Typology | polysynthetic; direct–inverse alignment; verb-final; noun incorporation |
+| Signature | scent obviation: a third person whose scent the speaker knows outranks one whose scent is strange |
+| Neighbours then | the [[hirkhe]] of the cold desert to the south, whose speech became [[langfam-419s-0574w|Family 33 (Hirkhē 2)]]; the signing [[yappakhkhe]] of [[langfam-229s-0615w|Family 43]]. The herders of [[langfam-408s-0497w|Family 13]] arrived about 4,300 years ago |
+
+### Sounds
+
+**No lips.** The Hunkhē mouth lies at the end of a long muzzle, and its lips cannot close or round. The language has no *p, b, m, f* or *w*, and no rounded vowels. It shares this with Family 17, but builds differently on it: where Family 17 has sounds made on the in-breath and nasal vowels, this family has growled vowels and sounds deep in the throat.
+
+**Consonants.** Nineteen. *c* is /tʃ/, *ñ* /ɲ/, *x* the *ch* of *loch*, *q* a *k* made at the uvula, *ħ* a hoarse *h* squeezed in the throat, and *ʔ* a glottal stop.
+
+| | Dental | Palatal | Velar | Uvular | Throat |
+|---|---|---|---|---|---|
+| Stop | \**t*, \**d* | \**c* | \**k*, \**g* | \**q* | \**ʔ* |
+| Nasal | \**n* | \**ñ* | \**ŋ* | | |
+| Fricative | \**s*, \**z* | | \**x* | | \**ħ*, \**h* |
+| Liquid and glide | \**l*, \**r* | \**y* | | | |
+
+**Vowels.** Four, all unrounded: *i e a u* (*u* is [ɯ], an *oo* with spread lips). Each can be plain or **growled**. A growled vowel is spoken with a rattle low in the throat, where the folds above the voice-box vibrate against each other: the sound of a dog's warning growl, softened into speech. Growled vowels are written with a macron below: *a̱ e̱ i̱ u̱*. They are ordinary sounds that keep words apart: \**nara* (household) and \**nara̱* (river). Humans hear them as a hoarse voice.
+
+**Syllables and stress.** CV and CVC. Stress falls on the root of the verb, and on the first syllable of other words.
+
+### Nouns
+
+Nouns take few affixes. The plural is \**-re*. Possession is a prefix, taken from the verb's person prefixes: \**ni-ñiki* (my child), \**ti-ñiki* (your child). There are no cases; roles are shown on the verb. The one essential noun suffix is the obviative \**-ziŋ* (see below).
+
+### Verbs
+
+The verb comes last and carries most of the clause:
+
+| Slot | Forms |
+|---|---|
+| Person | \**ni-* (I, me), \**ti-* (you), none (third person) |
+| Incorporated noun | a bare noun stem, usually the object |
+| Root | |
+| Direction | \**-e* (direct: the higher acts on the lower), \**-ħu* (inverse: the lower acts on the higher) |
+| Aspect | none (ongoing), \**-ta* (done), \**-ŋi* (will, about to) |
+| Number | \**-re*: more than one of the ranked participants |
+
+**Incorporation.** An object that is not a particular, known thing is built into the verb: \**cara-ħaz-e* (goat-herd-DIR), "goat-herding". A particular goat stays outside as a noun.
+
+### Scent obviation
+
+The family's signature is a ranking of persons by **scent**, the sense by which Hunkhē know each other. The verb has only one person prefix, for whichever participant ranks highest, and the direction suffix says whether that participant acts or is acted on. The ranking is:
+
+1. the speaker and the hearer;
+2. a **known** third person: one whose scent the speaker knows, such as kin, the household, the herd, a neighbour;
+3. a **strange** third person: one whose scent the speaker does not know. Such a noun takes \**-ziŋ*.
+
+When a higher rank acts on a lower one, the verb is direct; when a lower rank acts on a higher, it is inverse. So the same three words mean "I saw the stranger" or "the stranger saw me", depending on the suffix alone (see the examples).
+
+Grammars of this type are called **direct–inverse**, and on Earth they rank persons by speaker, hearer and how central a person is to the story. Here the ranking is by smell. A stranger becomes known by being smelled closely, which happens at a fixed moment, the greeting (see *Speech and use*); from then on, the stranger's noun drops \**-ziŋ* for good. A person known only by report stays strange, however famous.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| I | \**ni* | \**nire* |
+| you | \**ti* | \**tire* |
+| he, she, it (known) | \**ha̱* | \**ha̱re* |
+| he, she, it (strange) | \**ha̱ziŋ* | \**ha̱ziŋre* |
+
+### Word order
+
+The verb is last. The nouns before it come in any order, though known ones usually come before strange ones. Possessors are prefixed; adjectives follow the noun. Postpositions are few: \**-sa* (at), \**-tiq* (from).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ħanta-ziŋ ni-sar-e-ta.* | person-OBV 1-see-DIR-DONE | I saw the stranger. |
+| \**Ħanta-ziŋ ni-sar-ħu-ta.* | person-OBV 1-see-INV-DONE | The stranger saw me. |
+| \**Ŋe̱ri cara-ħaz-e.* | grandmother goat-herd-DIR | Grandmother is herding goats. |
+| \**Ni-ñiki kenu-ziŋ geq-ħu-ta.* | 1-child dog-OBV bite-INV-DONE | A strange dog bit my child. |
+| \**Ni-ħanta-zuħ-e-ta.* | 1-person-sniff-DIR-DONE | I have smelled the person. (Said once a guest is greeted: from now on they are known.) |
+
+### Speech and use
+
+- **The greeting is a smelling.** Strangers who meet stand muzzle to muzzle and smell each other at the neck. Until this is done, each refers to the other with \**-ziŋ*; once it is done, never again. To call a greeted guest "strange" is a deliberate insult, a way of saying "I do not know you".
+- **Strangers who cannot be smelled.** Humans and Hirkhē smell faintly to the Hunkhē and do not smell back. The proto-language already had a fixed phrase for such a greeting, \**zuħ-e ka̱* ("one sniff"), after which a human is treated as known, but in a single, weaker form.
+- **Growling.** A growled vowel stretched out is a warning. Speakers can lengthen the growl of any word, and a sentence spoken with long growls is a threat whatever its words. Polite speech keeps growls short.
+- **Scent-marking.** Household goods carry the household's scent, and a thing is "ours" because it smells of us. Taking something marked by another household is theft even when it lies on open ground.
+- **The dead.** The dead are known by the scent they leave in their houses, and they keep their place in the ranking until the scent fades, after which they are \**ħanta-ziŋ*, strangers again.
+
+### Vocabulary
+
+Roots contain no labial consonants and no rounded vowels.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ħanta* | person | |
+| \**kasir* | man | |
+| \**ŋisa̱* | woman | |
+| \**ñiki* | child | |
+| \**aya̱* | mother | |
+| \**ataq* | father | |
+| \**ŋe̱ri* | grandmother; any grandparent | |
+| \**ruci* | sibling | |
+| \**sela̱* | spouse | |
+| \**nara* | household, den-kin | Those who share a scent |
+| \**ziŋ* | stranger | Source of the obviative suffix |
+| \**qa̱sun* | muzzle, nose | |
+| \**ce̱ri* | ear | |
+| \**diki* | eye | |
+| \**leñ* | tongue | |
+| \**tara* | hand; five | |
+| \**qasu* | foot | |
+| \**ħuri* | fur | |
+| \**ña̱ru* | blood | |
+| \**ga̱ta* | bone | |
+| \**ħe̱ni* | scent | |
+| \**lata* | track, trace | |
+| \**kanħa* | open grassland | |
+| \**tasar* | grass | |
+| \**cutu* | forest | |
+| \**ŋanti* | tree | |
+| \**sa̱ci* | birch | (?) |
+| \**ʔeli* | water | |
+| \**nara̱* | river | |
+| \**ruħa* | watering ditch | |
+| \**sici* | rain | |
+| \**ka̱si* | snow | |
+| \**ʔiñe* | frost | |
+| \**ħaŋi* | wind | |
+| \**gire* | stone | |
+| \**du̱ra* | earth | |
+| \**ʔasa* | sun | |
+| \**tiruŋ* | the great moon; a month | |
+| \**caca* | the small moon | |
+| \**ziri* | star | |
+| \**yeñ* | day | |
+| \**ŋaq* | night | |
+| \**ka̱ŋa* | year | |
+| \**ʔate* | fire | |
+| \**ħuci* | smoke | |
+| \**cara* | goat | |
+| \**na̱qa* | sheep | |
+| \**kenu* | dog | |
+| \**ga̱ru* | wolf | |
+| \**ceta* | field | |
+| \**ŋaci* | grain | |
+| \**qa̱ŋi* | god | |
+| \**teña* | luck | |
+| \**ʔa-* | be | |
+| \**ki-* | go | |
+| \**ar-* | come | |
+| \**sar-* | see | |
+| \**ce̱r-* | hear | From \**ce̱ri* "ear" |
+| \**zuħ-* | sniff, smell closely | |
+| \**ri̱c-* | scent-mark | |
+| \**sut-* | follow a track | |
+| \**teŋ-* | know | |
+| \**ħac-* | say | |
+| \**gaz-* | eat | |
+| \**liq-* | drink | |
+| \**reñ-* | give | |
+| \**kat-* | take | |
+| \**geq-* | bite | |
+| \**ħaz-* | herd | |
+| \**qac-* | dig | |
+| \**ñaq-* | sleep | |
+| \**ci̱r-* | die | |
+| \**ra̱k-* | growl, warn | |
+| \**ka̱* | one | |
+| \**ri̱s* | two | |
+| \**ħaqa* | three | |
+| \**sanna* | four | |
+
+**Loans.** From the Hirkhē of [[langfam-419s-0574w|Family 33]] the proto-language took \**taza̱n* (herd), from that family's \**tazam* (herd), with *m* replaced by *n*. Later, the daughters took herding words from [[langfam-408s-0497w|Family 13]], among them \**izik* (track) as *iziq* in Branch 64.2.
+
+### In the daughters
+
+- **Branch 64.1** (about 1.2 million speakers, around 28°S 56°W, farmers with watered fields and herds in the forest-steppe, far south of the homeland) keeps the scent ranking whole and adds a fourth rank above the strange: the dead, whose scent is still in the house.
+- **Branch 64.2** (about 197,000, around 32°S 42°W, half herders) extended the known rank to animals: the household's goats outrank a neighbour's, and stealing stock is described with an inverse verb.
+- **Branch 64.3** (about 64,000, high and cold, around 29°S 57°W at about 2,100 m) lost the growled vowels, which became long vowels.
+- **Branch 64.4** (about 42,000, in warm, low forest-steppe around 23°S 52°W) gave up incorporation; objects now stand outside the verb.
+- **Branch 64.5** (about 2,600, in tropical dry forest around 8°S 52°W) kept only \**-ziŋ*, now a plain word for "stranger", and has no inverse.
+- **Branch 64.6** (about 2,000, fishers on a dry coast around 5°S 68°W) took a fish vocabulary from its human neighbours and uses the obviative for fish of unknown kinds.
+- **Branch 64.7** (about 1,200, around 22°S 50°W) is barely recorded. Its few words fit the 64.1 pattern.

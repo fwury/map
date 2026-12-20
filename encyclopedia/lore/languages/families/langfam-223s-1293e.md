@@ -35,3 +35,172 @@ Family 84 (Dalkhē 2) is one of the old families of the [[dalkhe]], a survivor o
 
 [[langfam-366s-1352e|Family 12 (southeast Ēkudō grain farmers)]] (39 % of its borders), [[langfam-243s-1286e|Family 61 (Watsipik)]] (39 % of its borders), [[langfam-406s-1216e|Family 4 (southeast Ēkudō steppe herders)]] (9 % of its borders), [[langfam-197s-1356e|Family 154 (southeast Ēkudō highland relics)]] (6 % of its borders), [[langfam-262s-1261e|Family 47 (Dalkhē 1)]] (6 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the high country of the Sky-Meadow Isles, beside the unrelated [[langfam-262s-1261e|Family 47 (Dalkhē 1)]]. Its speakers were [[dalkhe]], who live a century and a half, so the language has changed slowly and its four branches are still close. Its long-range form, a yodel rather than a whistle, keeps the voice pattern of every word, which makes the reconstruction firmer than usual. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 22°S 129°E |
+| Homeland | cold, very wet mountain country around 2,200 m: conifer and broadleaf forest, alpine meadow and high dry valleys above the clouds; farming of hardy grain, herding and gathering |
+| Typology | agglutinative, suffixing; active–stative; object–verb–subject; no tone |
+| Signature | the two voices: every syllable is spoken in chest voice or head voice, and the long-range form is a yodel; demonstratives by the cloud |
+| Neighbours then | the Dalkhē of [[langfam-262s-1261e|Family 47]]; the [[watsipik]] of the sky-meadow isles; human foragers of the high valleys, ancestors of [[langfam-197s-1356e|Family 154]]. The farmers of [[langfam-366s-1352e|Family 12]] reached the foothills later |
+
+### Sounds
+
+The Dalkhē have deep chests, large lungs and powerful voices. Family 47 put that power into whistles and tones; this family put it into the two registers of the voice itself.
+
+**Consonants.** Seventeen. *ts* is one sound, and *ʔ* a glottal stop.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t*, \**ts* | \**k* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Fricative | | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Liquid and glide | \**w* | \**l*, \**r*, \**y* | | |
+
+**Vowels and the two voices.** Five vowels, *a e i o u*, and every syllable is said in one of two voices:
+- **chest voice**, the full, low speaking voice, unmarked;
+- **head voice**, the light, high voice above the break (falsetto), written with a dot above the vowel: *ȧ ė i̇ ȯ u̇*.
+
+The voices keep words apart: \**sela* (stone) and \**sėla* (star); \**bȧsu* (herd) and \**basu* (wool). There is no tone; pitch within each voice is free.
+
+**Syllables.** CV and CVC, ending only in *n*, *ŋ*, *l* or *r*. Stress falls on the first syllable.
+
+**The yodel.** For calling across valleys, a speaker drops most consonants, keeps the vowels, and leaps between chest and head voice exactly as the words require. Each word's pattern of chest and head syllables is its "shape" in the yodel, and a practised ear recognises it across several kilometres.
+
+### Nouns
+
+Nouns take suffixes for number and place: \**-yė* (plural), \**-ma* (at), \**-ta* (to), \**-ri* (from), \**-hu* (with). Subject and object carry no case; the verb shows them.
+
+**Cloud demonstratives.** The Dalkhē live above the cloud, and their "this" and "that" say where a thing is relative to it:
+
+| Form | Where |
+|---|---|
+| \**i* | here, near the speaker |
+| \**ȯla* | above the cloud, in clear air |
+| \**hume* | in the cloud, unseen |
+| \**neka* | below the cloud, in the lowlands under it |
+
+The demonstrative follows the noun: \**tobu neka* (the village below the cloud).
+
+### Verbs
+
+The verb takes suffixes for aspect and for two kinds of person:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Aspect | none (ongoing), \**-ra* (done), \**-lė* (to come) |
+| Undergoer | \**-ni* (me), \**-si* (you), none (third person) |
+| Actor | \**-ka* (I), \**-tu* (you), none (third person) |
+
+**Active and stative.** The subject of a verb with no object takes the actor ending if it acts, the undergoer ending if it undergoes: \**tėsa-ra-ka* "I slid down (on purpose)", \**tėsa-ra-ni* "I slipped".
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ka* | \**kayė* |
+| 2nd | \**tu̇* | \**tu̇yė* |
+| 3rd | \**ho* | \**hoyė* |
+
+The second person is said in head voice, a courtesy that became the rule.
+
+### Word order
+
+Object, verb, subject. Scholars trace the order to the yodelled call, which names first what is being called about: "the herd, gathered, grandfather". Possessors and demonstratives follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Bȧsu-yė gola-ra-ka.* | herd-PL gather-DONE-1.ACT | I gathered the herds. |
+| \**Liko ruva-ra kėyo.* | lamb take-DONE eagle | The eagle took the lamb. |
+| \**Tėsa-ra-ni.* | slide-DONE-1.UND | I slipped. |
+| \**Tobu neka-ta duna-lė-ka.* | village below.cloud-to go.down-FUT-1.ACT | I will go down to the village below the clouds. |
+
+### Speech and use
+
+- **Head voice is courtesy.** Speaking to elders, guests and the contemplatives, a speaker lifts whole phrases into head voice. Speaking to an equal in head voice throughout is mockery.
+- **The yodel has rules.** A long-range call begins with the caller's yodel name, a pattern of chest and head, and ends with a falling chest syllable. A call ending in head voice is a call for help.
+- **Silence of the orders.** The contemplative orders speak only in chest voice, low and plain, and keep head voice for chant.
+- **Below the cloud.** \**Neka* also means "lowland, coarse". Lowlanders are \**heru neka*, "people below", which is neutral among the Dalkhē but became an insult in the daughters.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**heru* | person | |
+| \**amo* | man | |
+| \**sinė* | woman | |
+| \**piki* | child | |
+| \**ama* | mother | |
+| \**teda* | father | |
+| \**lona* | sibling | |
+| \**ȯro* | elder | |
+| \**kapu* | head | |
+| \**ėti* | eye | |
+| \**hulu* | chest | Also "chest voice" |
+| \**i̇wa* | head voice; a high call | |
+| \**raŋo* | hand | |
+| \**deku* | foot | |
+| \**sono* | bone | |
+| \**ruŋe* | blood | |
+| \**ha* | breath | |
+| \**tȧru* | summit | |
+| \**gila* | cliff | |
+| \**doŋa* | valley | |
+| \**hume* | cloud | Also "in the cloud" |
+| \**dorė* | cloudsea | |
+| \**sela* | stone | |
+| \**sėla* | star | |
+| \**neli* | snow | |
+| \**weya* | wind | |
+| \**piru* | rain | |
+| \**tolo* | stream | |
+| \**ŋara* | conifer | |
+| \**meda* | meadow | |
+| \**bȧsu* | herd | |
+| \**basu* | wool | |
+| \**liko* | lamb | |
+| \**kėyo* | eagle | |
+| \**gune* | grain | |
+| \**tobu* | village | |
+| \**taru* | rope | |
+| \**ani* | fire | |
+| \**sȯli* | sun | |
+| \**mėnu* | the great moon; a month | |
+| \**tisi̇* | the small moon | |
+| \**doyi* | day | |
+| \**loŋu* | night | |
+| \**ye-* | be | |
+| \**duna-* | go down | |
+| \**ira-* | climb | |
+| \**gola-* | gather | |
+| \**ruva-* | take | |
+| \**tėsa-* | slide | |
+| \**sun-* | see | |
+| \**olė-* | hear | |
+| \**neda-* | know | |
+| \**hela-* | say | |
+| \**i̇ri-* | yodel, call | |
+| \**pala-* | eat | |
+| \**sima-* | die | |
+| \**nu* | one | |
+| \**tȯri* | two | |
+| \**sapo* | three | |
+
+**Loans.** From Family 47 the proto-language took \**muŋu̇* (long-haired herd animal), from that family's \**muŋú*: its high tone became head voice, the usual match. The daughters later took \**bə́ṇ* (grain) from [[langfam-366s-1352e|Family 12]] as *bėn*, in the same way.
+
+### In the daughters
+
+The Dalkhē's long lives keep the branches close: they share more than half their basic words, and all keep the two voices.
+
+- **Branch 84.1** (about 562,000 speakers, around 20°S 132°E at about 1,900 m, farmers in forest and high dry valleys) is the most conservative and the one with most loans from the lowlands.
+- **Branch 84.2** (about 221,000, on alpine meadows around 19°S 134°E at about 2,800 m, gatherers and herders) uses the yodel most, and has a fifth demonstrative for "on the other cloud-island".
+- **Branch 84.3** (about 22,000, around 22°S 128°E at about 3,000 m, farmers and herders) lost head voice on unstressed syllables.
+- **Branch 84.4** (about 2,800, foragers around 24°S 129°E at about 3,600 m, the highest people of the family) speaks of everything below the cloud with \**neka*, and has no word for the lowlands' crops.

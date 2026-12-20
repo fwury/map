@@ -37,3 +37,188 @@ Family 71 (Nukhkhē 6) is one of the old families of the [[nukhkhe]], a survivor
 
 It survives as a relic pocket inside the range of [[langfam-084n-0920w|Family 8 (central Bēsadō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+The family is 9,000 years old or more and is spoken by [[nukhkhe]], who mature by ten and seldom live past fifty. Their languages change about twice as fast as human ones, and the four branches of this family have drifted so far apart that only the noun classes, the person prefixes and a few hundred roots can be rebuilt. It is unrelated to the other Nukhkhē families, and especially to [[langfam-022n-1267w|Family 19]] at its edge, with which it shares only a habit of sound. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 9°N 129°W |
+| Homeland | hot, extremely wet rainforest in hill country about 500 m high, with over 4,000 mm of rain a year; foraging, with tended palm and tuber patches |
+| Typology | agglutinative, with noun-class prefixes; active–stative; subject–verb–object |
+| Signature | rot classes: every noun is classed by how fast the thing decays, from stone to breath |
+| Neighbours then | unknown; the forest peoples around it spoke languages now lost. The farmers of [[langfam-084n-0920w|Family 8]], who now surround it, arrived much later |
+
+### Sounds
+
+**Consonants.** Twenty-one, with a **retroflex** series, made with the tongue tip curled back, written *tr dr nr sr*. Each is one sound, not a *t* plus an *r*.
+
+| | Labial | Alveolar | Retroflex | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**tr* | \**k* | |
+| Voiced stop | \**b* | \**d* | \**dr* | \**g* | |
+| Nasal | \**m* | \**n* | \**nr* | \**ŋ* | |
+| Fricative | | \**s* | \**sr* | | \**h* |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | | \**y* | |
+
+**Vowels.** Six: *a e i o u* and *ë*, a short /ə/ like the first vowel of *about*.
+
+**No tone.** The surrounding languages, of Family 8 and of the Nukhkhē of [[langfam-033n-1165w|Family 36]], are tonal. This family has none, which is one of the clearest signs that it is not related to them; its daughters have since begun to grow tones from lost consonants.
+
+**Syllables and stress.** (C)V(C): a syllable may lack a first consonant, but there are no clusters. Stress falls on the root, never on a prefix.
+
+### Nouns
+
+Every noun has a class prefix, and the classes sort things by **how long they last before they rot or vanish**:
+
+| Class | Prefix | What it holds | Examples |
+|---|---|---|---|
+| Stone | \**ga-* | what does not rot: stone, bone, shell, tooth, rivers, hills, sun, moons and stars | \**ga-trok* stone; \**ga-ru* bone |
+| Wood | \**nu-* | what lasts for years: trees, wood, rope, baskets, houses, and every living person and animal | \**nu-yera* woman; \**nu-bila* vine |
+| Flesh | \**ri-* | what rots in days: meat, fruit, leaves, fish, flowers, mushrooms, and a corpse | \**ri-nrapa* meat; \**ri-kulu* fruit |
+| Breath | \**hë-* | what is gone at once: words, songs, sounds, smells, smoke, dreams, names | \**hë-diru* song; \**hë-sumi* smoke |
+
+The plural adds \**si-* before the class prefix: \**si-nu-yera* (women).
+
+**Moving between classes.** A noun's class follows the thing's state, not the word. A living father is \**nu-apë*; at his death he becomes \**ri-apë*; when the body has gone into the forest floor, only his name is left, and he is spoken of as \**hë-apë*, "father-breath". The same root in two classes can mean two things: \**ga-ru* (bone) and \**ri-ru* (marrow).
+
+In the homeland's heat and rain, almost everything rots within days, and the flesh class is the largest. The classes match an old Nukhkhē experience: in their thin homelands nothing persists, the dead leave nothing behind, and things are known by how soon they will be gone.
+
+**Possession** is a suffix: \**-na* (my), \**-ti* (your), \**-yë* (his, her, its). \**Ri-apë-na* is "my (dead) father".
+
+### Verbs
+
+The verb comes between subject and object and takes two prefixes, then the root, then aspect:
+
+| Slot | Forms |
+|---|---|
+| Actor | \**na-* (I), \**ti-* (you), or the class prefix of a third person |
+| Undergoer | \**në-* (me), \**të-* (you), or the class prefix of a third person |
+| Root | |
+| Aspect | none (ongoing), \**-ka* (done), \**-ëm* (intended) |
+
+**Active and stative.** The language is **active–stative**: the subject of a verb with no object goes in the actor slot if it acts deliberately and in the undergoer slot if it merely undergoes. \**Na-sopa-ka* means "I jumped down", \**në-sopa-ka* "I fell"; \**na-hiri* is "I am cooling myself (in the stream)", \**në-hiri* "I am cold, feverish". Stative verbs of the flesh and breath classes, such as "rot" and "vanish", always take the undergoer slot.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**nana* | \**nati* (with you), \**nasë* (without you) |
+| 2nd | \**titi* | \**tisë* |
+| 3rd | the class prefix + \**-ë*: \**nu-ë* (he, she, living), \**ri-ë* (the dead one) | \**si-nu-ë* |
+
+### Word order
+
+Subject, verb, object. Possessive suffixes and adjectives follow the noun, and adjectives take the noun's class prefix. Prepositions come first: \**ma* (at, in), \**tre* (to), \**ko* (from).
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Na-sopa-ka.* / \**Në-sopa-ka.* | 1.ACT-drop-DONE / 1.UND-drop-DONE | I jumped down. / I fell. |
+| \**Nu-yera nu-nu-kras-ka nu-bila.* | WOOD-woman WOOD.ACT-WOOD.UND-cut-DONE WOOD-vine | The woman cut the vine. |
+| \**Ri-nrapa ri-dosë-ka.* | FLESH-meat FLESH.UND-rot-DONE | The meat has rotted. |
+| \**Ri-apë-na ri-tom-ka.* | FLESH-father-1SG FLESH.UND-die-DONE | My father has died. |
+| \**Hë-diru-ti hë-sëm-ka.* | BREATH-song-2SG BREATH.UND-vanish-DONE | Your song is over. (Also said kindly to someone who talks too long.) |
+
+### Speech and use
+
+- **"Still wood?"** The usual greeting, \**Nu-ë?*, asks whether the other is still in the wood class, that is, alive and well. The answer is \**Nu!* Among the old, who may be forty, it is a standing joke.
+- **The dead pass through the classes quickly.** Mourning lasts as long as the flesh class does, a few days. After that the dead are breath, their names are said freely for a while, and then they are not said at all, because, in the speakers' view, nothing is left to name.
+- **Food talk.** Since most food is in the flesh class, offering it is urgent: a host says \**ri-kulu ri-dosë-ëm*, "the fruit is about to rot", which means "eat now", and refusing it is a waste no one forgives.
+- **Words are breath.** A promise is in the breath class and lasts no longer than its sound; serious agreements are made "in stone" by placing a pebble, \**ga-trok*, between the two parties. Speakers of the daughters still say "put a stone on it".
+- **Plain speaking.** Like other Nukhkhē, the speakers had no priests and little ceremony. Requests are direct and are softened only by the intended aspect: \**ti-ko-ëm?* "you mean to take (it)?"
+
+### Vocabulary
+
+Nouns are given with the class prefix they usually take.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**nu-darë* | person | |
+| \**nu-gama* | man | |
+| \**nu-yera* | woman | |
+| \**nu-pisë* | child | |
+| \**nu-apë* | father; father's brother | |
+| \**nu-umi* | mother; mother's sister | |
+| \**nu-sene* | sibling; parallel cousin | |
+| \**nu-tolo* | cross cousin; spouse | |
+| \**nu-kaya* | band, camp | |
+| \**ga-tuku* | head (skull) | Stone class: the skull outlasts all |
+| \**ri-meda* | eye | |
+| \**hë-lina* | voice | |
+| \**ri-poda* | hand, arm | One word for both |
+| \**ri-ëra* | leg, foot | One word for both |
+| \**ga-ru* | bone | \**ri-ru* marrow |
+| \**ri-wela* | blood | |
+| \**hë-asu* | breath | |
+| \**ga-trok* | stone | |
+| \**ga-dirë* | river | |
+| \**ga-wolu* | hill | |
+| \**hë-uli* | rain | Breath class: it falls and is gone |
+| \**ri-nrumu* | mud | |
+| \**nu-palë* | tree | |
+| \**nu-bila* | vine | |
+| \**nu-tame* | palm | |
+| \**ri-semi* | leaf | |
+| \**ri-kulu* | fruit | |
+| \**ri-ëku* | tuber | |
+| \**ri-bena* | mushroom | |
+| \**ri-nrapa* | meat | |
+| \**nu-kodi* | pig | |
+| \**nu-mukë* | monkey | |
+| \**ri-tisa* | fish | Flesh class even alive |
+| \**nu-srala* | snake | |
+| \**nu-weya* | bird | |
+| \**ri-gimi* | egg | |
+| \**ri-dami* | honey | |
+| \**nu-sraka* | rope | |
+| \**nu-luku* | house | |
+| \**hë-sumi* | smoke | |
+| \**ri-ako* | fire | Flesh class: it eats and dies |
+| \**ga-yasë* | sun | |
+| \**ga-tolë* | the great moon; a month | |
+| \**ga-kiki* | the small moon | |
+| \**ga-nrei* | star | |
+| \**hë-diru* | song | |
+| \**hë-nimë* | name | |
+| \**hë-tuna* | dream | |
+| \**hë-badë* | word | |
+| \**ga-drë* | dark, black | |
+| \**ri-pelu* | light, pale | |
+| \**ri-ura* | red, ripe | |
+| \**nu-dolë* | green, alive | Three colour terms |
+| \**trusë* | go | |
+| \**hama* | come | |
+| \**sita* | see | |
+| \**nrëmo* | hear | |
+| \**kesi* | know | |
+| \**bade* | say | Noun \**hë-badë* |
+| \**dua* | eat | |
+| \**nima* | drink | |
+| \**ilo* | give | |
+| \**ko* | take | |
+| \**kras* | cut | |
+| \**sopa* | drop, fall | |
+| \**dosë* | rot | |
+| \**sëm* | vanish | |
+| \**tom* | die | |
+| \**hiri* | be cold; cool oneself | |
+| \**tapu* | gather, forage | |
+| \**yuri* | climb | |
+| \**ga-ika* | one | Numbers are in the stone class |
+| \**ga-lepa* | two | |
+| \**ga-trimi* | three | (?) |
+
+**Loans.** No loans can be traced in the proto-language. The daughters took farming words from [[langfam-084n-0920w|Family 8]], dropping its tones: \**ŋə³bi¹* (yam) became *ŋëbi*, in the flesh class, and in Branch 71.4 \**se²ŋe¹* (grain beer) became *hë-seŋe*, in the breath class, "because it is soon drunk".
+
+### In the daughters
+
+Fast change shows in every branch: in 9,000 years each has rebuilt its classes, and they share only about one basic word in ten.
+
+- **Branch 71.1** (about 783,000 speakers, around 1°N 146°W, foragers of the wettest rainforest) keeps all four classes, and has split the flesh class into "rots in a day" and "rots in a moon", the second for fruit that ripens slowly.
+- **Branch 71.2** (about 305,000, around 3°N 146°W, foragers on hills about 700 m high) lost the retroflexes, which merged with the plain consonants, and grew two tones from the lost contrast, an echo of the tonal languages around it.
+- **Branch 71.3** (about 82,000, around 1°N 143°W, lowland foragers) merged the stone and wood classes into one "lasting" class, leaving three.
+- **Branch 71.4** (about 78,000, around 2°N 151°W, farmers in dry forest) moved stored grain and dried meat from the flesh class into the wood class. Its speakers say that farming "made food last", and their grammar records it.

@@ -33,3 +33,182 @@ Family 73 (Mulpik 2) is one of the old families of the [[mulpik]], a survivor of
 
 [[langfam-434n-1542e|Family 3 (northeast Ēkudō grain farmers)]] (75 % of its borders), [[langfam-473n-1479e|Family 30 (Mulpik 1)]] (25 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the mountains inland from the northeast coast, beside the unrelated [[langfam-473n-1479e|Family 30 (Mulpik 1)]]. Its speakers were [[mulpik]], who learn speech by exact imitation, so the two branches have kept the old sounds with little change, while much of the old vocabulary has been replaced by borrowing. With only two branches to compare, the reconstruction is thin in places. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 47°N 151°E |
+| Homeland | cold, wet mountain forest of conifers and broadleaf trees, about 1,000 m high, with cliffs and ravines; gliding foragers and terrace farmers |
+| Typology | agglutinative, suffixing; ergative–absolutive; free word order (case-marked); no tone |
+| Signature | the glide frame: every place and motion is marked for how it is reached from here (by gliding down, by climbing up, or on the level) |
+| Neighbours then | the Mulpik of [[langfam-473n-1479e|Family 30]] in the mountains to the west and north. The farmers of [[langfam-434n-1542e|Family 3]], who now border it on three sides, arrived about 3,900 years ago |
+
+### Sounds
+
+Mulpik have beaks, so the language has **no labial consonants** and **no rounded vowels**. Unlike Family 30, it has **no tones** and no call-sounds that humans cannot make. Its speakers use the syrinx, the bird's voice-box, for length and loudness instead of pitch.
+
+**Consonants.** Sixteen. *q* is a *k* made at the uvula, *x* is a rasping /χ/ in the same place, and *ʔ* is a glottal stop.
+
+| | Alveolar | Palatal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**t* | | \**k* | \**q* | \**ʔ* |
+| Voiced stop | \**d* | | \**g* | | |
+| Fricative | \**s*, \**z* | | | \**x* | \**h* |
+| Nasal | \**n* | \**ñ* | \**ŋ* | | |
+| Liquid and glide | \**l*, \**r* | \**y* | | | |
+
+**Vowels.** Four, *i e a ï*, where *ï* is /ɯ/, an *oo* without rounded lips. Each can be short or long; long vowels are written double. Length carries the weight that tone carries in Family 30: \**sar-* (shed feathers) and \**saar-* (glide down).
+
+**Syllables and stress.** CV, CVC and CVVC. The loudest syllable is the first long one.
+
+**Pulses.** A crow's call comes in a series, and so does Mulpik grammar: the first syllable of a word can be repeated, once or twice, in quick pulses. One pulse makes a plural, two make a flock or a whole community: \**qiiŋ* (person), \**qi-qiiŋ* (people), \**qi-qi-qiiŋ* (all the people, the community). On a verb, pulses mean repetition: \**tak-* (strike), \**ta-tak-* (strike again and again).
+
+### Nouns
+
+The cases are suffixes. The one who acts on something takes the **ergative**; the one acted on and the subject of an intransitive verb take the bare **absolutive**.
+
+| Case | Ending |
+|---|---|
+| Absolutive | -∅ |
+| Ergative | \**-ki* |
+| Genitive | \**-ʔa* |
+| Comitative (with) | \**-lan* |
+
+### The glide frame
+
+The family's signature is a set of **spatial cases** that say how a place is reached from where the speaker is:
+
+| | At | To |
+|---|---|---|
+| **Below**: reachable by gliding down | \**-siin* | \**-saa* |
+| **Above**: reachable only by climbing or costly flight | \**-teq* | \**-ter* |
+| **Level**: reachable on foot | \**-laaq* | \**-laaŋ* |
+
+The Mulpik glide easily from a height but fly level only briefly, at great effort. Every place therefore has two distances: how far it is, and whether one can glide to it. A village across a ravine on a lower ledge is \**-siin*, near in effort; a field just above the house is \**-teq*, far in effort. The same is true of motion verbs: \**saar-* (glide down), \**teer-* (climb up), \**laaŋ-* (walk).
+
+The frame does not work by compass or by left and right. It changes as the speaker moves: what was "below" from the peak is "above" from the river.
+
+### Verbs
+
+The verb takes aspect and then the person of the absolutive (the one who undergoes, or the subject of an intransitive verb):
+
+| Slot | Forms |
+|---|---|
+| Root | with pulses for repeated action |
+| Aspect | none (ongoing), \**-raq* (done), \**-zi* (will) |
+| Absolutive person | \**-kï* (me), \**-ye* (you), none (him, her, it), plural with a pulse on the ending: \**-kï-kï* (us) |
+
+### Pronouns
+
+| | One | More | All |
+|---|---|---|---|
+| 1st | \**kï* | \**kïkï* | \**kïkïkï* |
+| 2nd | \**yee* | \**yeeyee* | \**yeeyeeyee* |
+| 3rd | \**neq* | \**neqneq* | \**neqneqneq* |
+
+The ergative adds \**-ki*: \**kïki* (I, acting on something).
+
+### Word order
+
+Order is free, because the cases show the roles. The first word is the one the speaker cares about most; neutral speech puts the verb last. Possessors in the genitive come before the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kï qeera-saa saar-raq-kï.* | 1SG river-BELOW.TO glide-DONE-1SG | I glided down to the river. |
+| \**Kïki gaasi tekar-ter neey-raq.* | 1SG.ERG seed terrace-ABOVE.TO carry-DONE | I carried the seed up to the terrace. |
+| \**Qi-qi-qiiŋ ʔeten-ter teer-raq.* | PULSE-PULSE-person shrine-ABOVE.TO climb-DONE | The whole community climbed up to the shrine. |
+| \**Zaraŋ ʔeeki-ki ta-tak-raq.* | stranger teacher-ERG PULSE-strike-DONE | The stranger, the teacher struck him again and again. |
+| \**Yee neeki-siin ʔaaq-ye?* | 2SG nest-BELOW.AT stay-2SG | Are you down there at the nest? |
+
+### Speech and use
+
+- **Directions by effort.** Asked the way, a speaker counts glides and climbs, never distance: "two glides and a climb". A route given in walking cases alone is a route for the old or the injured.
+- **Invitations.** To invite someone, one offers the easy way: \**saar-zi-ye*, "you will glide down (to us)", said even when the host must then climb to meet the guest halfway.
+- **Calling across a ravine.** A name called with two pulses carries further and means "come now"; with three, "danger". Three pulses used without danger is a serious breach.
+- **Discipline.** The mountain orders spoke in short, plain clauses, with the verb last and few pulses. Repetition (pulsed verbs) in front of a teacher was a fault of style, "pecking". To say one flew level (\**qaaz-*) a long way was a boast; the modest form is to say one glided.
+- **Other peoples.** The Mulpik reproduced the labials of human speech when they quoted it, but in their own words a human \**p* or \**m* was always replaced by *k* or *ŋ*.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**qiiŋ* | person (a Mulpik) | |
+| \**zaraŋ* | stranger, one of another people | |
+| \**ʔeeki* | teacher | |
+| \**darik* | student | |
+| \**ñaŋa* | mother | |
+| \**ʔete* | father | |
+| \**gisi* | sibling | |
+| \**ʔaye* | child | |
+| \**sinna* | elder | |
+| \**rïta* | beak | |
+| \**dilak* | eye | |
+| \**kasar* | wing, arm | One word: the arm is the wing |
+| \**ñiki* | hand | |
+| \**ʔeyaq* | claw | |
+| \**tega* | foot | |
+| \**zïri* | feather | |
+| \**gaak* | bone | Hollow; also "flute" |
+| \**hira* | blood | |
+| \**ʔasna* | breath | |
+| \**tïrak* | mountain | |
+| \**qalla* | cliff | |
+| \**ʔadaŋ* | ledge | |
+| \**zeeq* | ravine | |
+| \**neeki* | nest, home | |
+| \**qeera* | river | |
+| \**ʔili* | water | |
+| \**sïsï* | rain | |
+| \**kaaz* | snow | |
+| \**halik* | fog, cloud | |
+| \**kaŋas* | wind | |
+| \**tagïr* | stone | |
+| \**ñata* | tree | |
+| \**ʔegar* | conifer | |
+| \**liqa* | leaf | |
+| \**sirak* | nut | |
+| \**yanni* | berry | |
+| \**gaasi* | seed, grain | |
+| \**tekar* | terrace field | |
+| \**ʔeten* | shrine | |
+| \**kalza* | blade | |
+| \**tasar* | hare | |
+| \**ŋaaq* | hawk | |
+| \**heera* | sun | |
+| \**dïyaŋ* | the great moon; a month | |
+| \**qiqi* | the small moon | |
+| \**ñarik* | star | |
+| \**liiz* | day | |
+| \**ʔaarïŋ* | night | |
+| \**halaq* | year | |
+| \**laaŋ-* | walk | |
+| \**saar-* | glide down | |
+| \**teer-* | climb up | |
+| \**qaaz-* | fly level, labour in the air | |
+| \**ʔaaq-* | stay, perch | |
+| \**ŋiik-* | see | |
+| \**gaal-* | hear | |
+| \**zaan-* | know | |
+| \**diir-* | say | |
+| \**qeek-* | eat, peck | |
+| \**liiq-* | drink | |
+| \**ñaaz-* | give | |
+| \**neey-* | carry | |
+| \**tak-* | strike | |
+| \**sar-* | shed feathers | Compare \**saar-* "glide down" | |
+| \**tïnn-* | die | |
+| \**ʔeŋ* | one | |
+| \**gat* | two | |
+| \**saraq* | three | |
+
+**Loans.** From the Mulpik of Family 30 the proto-language took \**sii* (updraft), from that family's \**sɯ¹⁵*, with the climbing tone turned into length. The daughters took farming words from [[langfam-434n-1542e|Family 3]]: \**łaqan* (field) became *laqan*, and \**tsöri* (grain) became *seri*, losing its *ts* and its rounded vowel, which no Mulpik beak can make.
+
+### In the daughters
+
+- **Branch 73.1** (about 746,000 speakers, around 46°N 151°E, terrace farmers at about 900 m in mixed forest) lives beside the farmers of Family 3 and has many of their words. It added a fourth spatial grade, "across", for places reached by gliding over a ravine and landing level.
+- **Branch 73.2** (about 440,000, around 47°N 150°E, higher, at about 1,300 m in cold conifer forest) is the more conservative, and the one where the glide frame is used most strictly; it has also turned the pulses into a full counting system, in which three pulses on a noun is "a great many".

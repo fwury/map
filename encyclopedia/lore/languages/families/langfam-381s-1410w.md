@@ -32,3 +32,185 @@ Family 58 (Galkhē 2) is one of the old families of the [[galkhe]], a survivor o
 | 58.4 | 200,000 | 40°S 140°W | 2 |
 | 58.5 | 197,000 | 38°S 137°W | 2 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more, in the same hill country as the unrelated [[langfam-359s-1416w|Family 44 (Galkhē 1)]], its neighbour then and now. Its speakers, the [[galkhe]], live about two hundred years, so their speech has changed slowly and the five branches are still close. The reconstruction is unusually full for a family of this age. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 38°S 141°W |
+| Homeland | hollow hills and mounds in Mediterranean woodland and scrub, about 350 m high; hidden gardens and small fields, gathering in the scrub |
+| Typology | agglutinative, prefixing; nominative–accusative; verb–object–subject; prepositions |
+| Signature | two clocks: every past or future verb says whether time is reckoned inside the hill or outside it |
+| Neighbours then | the Galkhē of [[langfam-359s-1416w|Family 44]] in the hills to the north; human foragers of the scrub, whose languages are lost. The farmers of [[langfam-390s-1450w|Family 5]] came about 3,500 years ago |
+
+### Sounds
+
+The two Galkhē families took opposite paths. Family 44 lost all its stops; this one is built on them. Its speakers' own account is that in the long stone passages of a hill a hiss blurs into the sound of dripping water, while a clean stop carries. Scholars note that both stories fit their hills.
+
+**Consonants.** Twenty. Stops come in three series: plain, aspirated (with a puff of breath, written with *h*) and voiced. *q* is a stop made further back than *k*, at the uvula.
+
+| | Labial | Alveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**k* | \**q* | |
+| Aspirated stop | \**ph* | \**th* | \**kh* | \**qh* | |
+| Voiced stop | \**b* | \**d* | \**g* | | |
+| Nasal | \**m* | \**n* | \**ŋ* | | |
+| Fricative | | \**s* | | | \**h* |
+| Liquid and glide | \**w* | \**l*, \**r* | | | |
+
+*ph* is a *p* with breath, never an *f*.
+
+**Vowels.** Six: *a e i o u* and *y*, a central vowel /ɨ/ between *i* and *u*. The prefixes for objects all have *y*, and so do many words for the inside of the hill.
+
+**Syllables and stress.** CV or CVC. Stress falls on the root, after the prefixes.
+
+### Nouns
+
+Nouns take prefixes only. The plural is \**pa-*: \**phedy* (human), \**pa-phedy* (humans). Possession is shown by person prefixes on the possessed noun: \**na-tuqo* (my hill), \**si-tuqo* (your hill). Place is shown by prepositions: \**yu* (inside), \**sa* (outside), \**ti* (to), \**ko* (from), \**ba* (after).
+
+### Verbs
+
+The verb comes first in the clause and carries a chain of prefixes:
+
+| Slot | Forms |
+|---|---|
+| Tense | \**thi-* (past), none (present), \**qo-* (future) |
+| Clock | \**hu-* (inside time), \**ka-* (outside time); only with past and future |
+| Subject | \**na-* (I), \**si-* (you), none (he, she, it), \**ŋo-* (we), \**sy-* (you, plural), \**ri-* (they) |
+| Object | \**ky-* (me), \**thy-* (you), none (him, her, it), \**ŋy-* (us), \**my-* (you, plural), \**ry-* (them) |
+| Root | |
+
+### Two clocks
+
+The family's signature is that **time has two reckonings**. The Galkhē can hold the inside of their hills in a slowed state, so that a night inside may be a year outside. In the speakers' belief every place has its own time, and the hill's time is not the world's. A past or future verb must say which time it counts in:
+
+- \**hu-* "inside": reckoned by the hill's time, as the people inside lived it;
+- \**ka-* "outside": reckoned by the world's time, by sun and moons.
+
+The present takes no clock. "Now" is the one moment shared by both, which is why the Galkhē hold that a promise is only safe in the present tense.
+
+Time words follow the clock: \**khotu* is a night of inside time and \**dumu* a night outside. A sentence can count the same event twice, once by each clock (see the examples), and the gap between the two counts is the substance of every story about a guest who stayed one night under a hill.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**nako* | \**ŋoko* |
+| 2nd | \**siko* | \**syko* |
+| 3rd | \**heko* | \**riko* |
+
+The independent pronouns are used for emphasis; ordinary speech leaves them to the verb.
+
+### Word order
+
+Verb, object, subject: the subject comes last, if it is said at all. Scholars think this began as an afterthought, "he took it, the old one", that became the rule. Prepositions come before the noun, possessors are prefixes, and adjectives follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Thi-ka-na-rop tuqo.* | PST-OUT-1SG-see hill | I saw the hill (by the world's time). |
+| \**Qo-hu-ri-qam puku pa-phedy.* | FUT-IN-3PL-eat bread PL-human | The humans will eat the bread (in the hill's time). |
+| \**Thi-hu-dum khotu ty; thi-ka-bat ba damu kepa.* | PST-IN-sleep night.inside one; PST-OUT-return after year two | He slept one night inside; he came back two years later. |
+| \**Si-ky-rop qy?* | 2SG-1SG.OBJ-see Q | Do you see me? (Said through a seeming.) |
+| \**Thi-ka-ŋo-kar dyphe yu tuqo.* | PST-OUT-1PL-take changeling inside hill | We took the changeling into the hill. |
+
+### Speech and use
+
+- **The door question.** One who comes out of a hill greets the first person met with \**Kaly sa qy?*, "What day is it outside?" It is a greeting, not a real question, but it is answered properly, with the season and the moons.
+- **Promises name their clock.** A promise to meet "in a year" means nothing until the clock is said. To promise a human in inside time without saying so is the oldest Galkhē trick; to do it to another Galkhē is fraud. Careful speakers make promises in the present tense: "I am coming to you", repeated until it is done.
+- **Courtesy to the quick.** Humans are \**pa-phedy*, "the quick ones", since they age so fast. When speaking to them, a polite Galkhē uses only outside time, even for events inside the hill, so that the human can follow.
+- **Guest food.** A guest who eats bread in the hill falls under inside time, and food is offered with the formula \**Qo-hu-si-qam qy?* "Will you eat by the hill's time?" The guest may refuse, and is then given water only.
+- **Taking leave.** The Galkhē end a visit with \**Thi-ka-ha qy?*, "Has it been (long) outside?", a reminder to the guest to count the time.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**khaty* | person | |
+| \**dumaq* | hill-folk; the speakers' name for themselves | |
+| \**phedy* | human; "quick one" | |
+| \**dyphe* | changeling, a child of two kinds | |
+| \**tubo* | man | |
+| \**qela* | woman | |
+| \**dyku* | child | |
+| \**thoqe* | father; father's brother | Iroquois-type kinship |
+| \**neqo* | mother; mother's sister | |
+| \**sapu* | sibling; parallel cousin | |
+| \**ŋaru* | cross cousin | Marriage partner of choice |
+| \**qhoru* | elder, "long one" | |
+| \**kubu* | head | |
+| \**thini* | eye | |
+| \**dapo* | ear | |
+| \**qima* | mouth | |
+| \**pathe* | hand; five | |
+| \**doki* | foot | |
+| \**qhesu* | bone | |
+| \**reta* | blood | |
+| \**tumu* | heart | |
+| \**hyra* | breath | |
+| \**tuqo* | hill, mound; home | |
+| \**qopa* | cave, passage | |
+| \**bikhe* | hidden door | |
+| \**yuty* | the inside of a hill | |
+| \**sapa* | the open world, outside | |
+| \**kiro* | stone | |
+| \**dyqa* | earth, soil | |
+| \**ulu* | water | |
+| \**ŋiri* | spring | |
+| \**phaqa* | rain | |
+| \**thoko* | tree | |
+| \**qatu* | evergreen oak | |
+| \**sydo* | oil tree | |
+| \**tapa* | leaf | |
+| \**bily* | flower | |
+| \**rumi* | fruit | |
+| \**dara* | grain | |
+| \**puku* | bread | |
+| \**ŋoba* | honey | |
+| \**theko* | goat | |
+| \**qhumu* | owl | |
+| \**kaly* | sun; day | |
+| \**ŋona* | the great moon; a month | |
+| \**tipy* | the small moon | |
+| \**khiki* | star | |
+| \**dumu* | night (outside) | |
+| \**khotu* | night (inside) | |
+| \**damu* | year | |
+| \**sabe* | fire | |
+| \**budo* | shadow | |
+| \**qoro* | the dead | |
+| \**phino* | ghost | |
+| \**phir-* | hide by a seeming | |
+| \**ha-* | be | |
+| \**dak-* | go | |
+| \**tiq-* | come | |
+| \**bat-* | return | |
+| \**rop-* | see | |
+| \**dapu-* | hear | From \**dapo* "ear" |
+| \**kyt-* | know | |
+| \**bak-* | say | |
+| \**qam-* | eat | |
+| \**tho-* | give | |
+| \**kar-* | take | |
+| \**dum-* | sleep | From \**dumu* "night" |
+| \**qor-* | die | |
+| \**qhyt-* | wait | |
+| \**ty* | one | |
+| \**kepa* | two | |
+| \**doro* | three | |
+| \**qhepa* | four | |
+
+**Loans.** From the neighbouring Galkhē of Family 44 the proto-language took \**pheny* "an illusion cast by others", from that family's \**fêniu* (a showing, an image), with its *f* turned into the nearest sound this family had. Its own \**phir-* is used for one's own seemings, the loan for other people's. The daughters later took farming words from [[langfam-390s-1450w|Family 5]], such as *thorlan* (field) from \**torlan*.
+
+### In the daughters
+
+Slow change keeps the branches close: they share about half of their basic words, and all keep the two clocks.
+
+- **Branch 58.1** (about 970,000 speakers, around 38°S 142°W, farmers in scrub and oak woodland) is the most conservative. Its speakers live closest to the human farmers of Family 5 and have added a third clock, "human time", counted by human lifetimes.
+- **Branch 58.2** (about 292,000, around 36°S 140°W, in drier scrub) merged the aspirated and plain stops, so that *kh* and *k* fell together.
+- **Branch 58.3** (about 232,000, around 36°S 146°W, half on the coast) kept the clocks only in the past. Its future is always outside time, a change its speakers explain by trade with seafarers who would not deal in inside promises.
+- **Branch 58.4** (about 200,000, around 40°S 140°W, the coolest and wettest branch, with some temperate rainforest) turned the clock prefixes into an evidential: \**hu-* now also marks what one knows from inside the hill, and \**ka-* what one heard from outside.
+- **Branch 58.5** (about 197,000, around 38°S 137°W, in dry scrub) lost \**y*, which merged with *i*, and with it the vowel that marked objects. It now shows the object by word order alone.

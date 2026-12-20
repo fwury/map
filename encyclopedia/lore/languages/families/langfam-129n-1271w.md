@@ -38,3 +38,198 @@ Family 63 (Nukhkhē 5) is one of the old families of the [[nukhkhe]], a survivor
 
 It survives as a relic pocket inside the range of [[langfam-307n-0948w|Family 15 (northwest Bēsadō steppe herders)]].
 <!-- /languages -->
+
+## The proto-language
+
+This is one of the thinnest reconstructions of any family of its size. The family is 9,000 years old or more, and its speakers are [[nukhkhe]], who mature by ten and rarely live past fifty. A Nukhkhē generation is half as long as a human one, so the language has passed through twice as many mouths as a human language of the same age, and it has changed about twice as fast. The five branches now lie up to 2,800 km apart and share only about one basic word in ten. What scholars can rebuild is a sound system, a set of endings and a few hundred roots, many of them uncertain. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 13°N 127°W |
+| Homeland | cold, dry upland around 1,000 m, of conifer forest and dry scrub; farming of barley and roots on terraces, with goats and some gathering |
+| Typology | fusional; nominative–accusative; verb–subject–object; prepositions; stem alternation |
+| Signature | the tried evidential, "known by trying it with one's own hands", ranked above sight; a doubting form for what other peoples believe |
+| Neighbours then | other Nukhkhē and human peoples of the uplands, all now lost, and the [[senahip]] of [[langfam-380n-1012w|Family 114]]. The herders of [[langfam-307n-0948w|Family 15]], who now surround the family, arrived only about 3,100 years ago |
+
+### Sounds
+
+**Consonants.** Twenty-three. *c* is /ts/, *ś* is /ɕ/ (a soft *sh*), *x* is the rough *ch* of Scottish *loch*, and *q* is a *k* made at the uvula.
+
+| | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**q* | |
+| Voiced stop | \**b* | \**d* | | \**g* | | |
+| Affricate | | \**c* | | | | |
+| Fricative | \**f* | \**s*, \**z* | \**ś* | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | | |
+| Liquid and glide | \**w* | \**l*, \**r* | \**y* | | | |
+
+**Vowels.** Five full vowels, *a e i o u*, and a **fleeting vowel**, a short /ə/ written with an apostrophe. Almost every root has one in its first syllable: \**k'rat* (stone), \**s'rag* (river). The fleeting vowel is lost whenever an ending beginning with a vowel is added, so \**k'rat* has the object form \**kratu*. This one rule is the source of most of the clusters in the daughters, and of much of the family's fusional look.
+
+**Syllables and stress.** Stress falls on the full vowel of the root. Roots end in a consonant.
+
+### Nouns
+
+The endings fuse case and number:
+
+| | Singular | Plural |
+|---|---|---|
+| Subject | -∅ | \**-an* |
+| Object | \**-u* | \**-on* |
+| Possessor | \**-is* | \**-es* |
+| Place (at, in) | \**-e* | \**-en* |
+
+\**K'rat* (stone): \**kratu* (stone, as object), \**kraton* (stones, as object), \**krate* (on the stone). Other relations use prepositions before the noun. The possessor follows the noun: \**d'lom h'lunis* (the person's wall).
+
+### Verbs
+
+The verb comes first. **Tense** is shown inside the root: the past changes the root vowel, *a* to *e*, *o* to *u*, *e* to *i*. So \**k'raf-* (make) has the past stem \**kref-*. There is no future; the present covers it.
+
+The ending fuses person with **evidentiality**, the source of the speaker's knowledge:
+
+| | Tried | Seen | Told | Held |
+|---|---|---|---|---|
+| I | \**-ak* | \**-im* | \**-usk* | \**-ow* |
+| you | \**-at* | \**-it* | \**-ust* | \**-ot* |
+| he, she, it | \**-a* | \**-i* | \**-us* | \**-o* |
+
+A plural subject adds \**-'n* to the ending: \**krafak'n* (we make it, and know it works).
+
+### The tried evidential
+
+The family's signature is a scale of knowledge on which **trying beats seeing**:
+
+1. **Tried**: the speaker has done it, handled it or tested it. A wall one has leant on, a rope one has hung from, a field one has dug.
+2. **Seen**: the speaker saw it but did not test it.
+3. **Told**: someone said so.
+4. **Held**: other people believe it. This is the form for gods, spirits, ghosts, luck and the curses of priests.
+
+Seeing comes second because the eye is easily fooled: a wall may look sound and be rotten inside. The highest form is reserved for what has been put to the test, and a craftsman who says a joint will hold in the tried form stakes their name on it.
+
+The held form is the Nukhkhē view of religion turned into grammar. Their dead leave nothing behind, and they have no ghosts and no ancestor cult; the spirits of their neighbours are, to them, what others hold. Held is not mockery. It reports a belief faithfully, without sharing it.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**yak* | \**yak'n* |
+| 2nd | \**tut* | \**tut'n* |
+| 3rd | \**sa* | \**sa'n* |
+
+The pronouns are used only for emphasis, since the verb ending shows the subject. Like \**yelm*, they lack the fleeting vowel, a sign of their great age or of constant use.
+
+### Word order
+
+Verb, subject, object. Prepositions come first, possessors and adjectives follow the noun. A question is marked only by rising pitch.
+
+### Numbers
+
+The numerals are \**y'kos* (one), \**t'sik* (two), \**m'rel* (three), \**n'gol* (four), \**k'rum* (five, "hand"), and \**k'rum t'sik* (ten, "two hands"). Measurement is counted in hands, spans and the length of a forearm, the units of terrace builders.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Krefak dlomu.* | make.PST-1SG.TRIED wall-OBJ | I built the wall (and have tested it). |
+| \**Humi s'rag tpelu.* | take.PST-3SG.SEEN river bridge-OBJ | The river took the bridge (I saw it). |
+| \**Śnolo yelm grade.* | live-3SG.HELD spirit mountain-LOC | A spirit lives on the mountain (so they believe). |
+| \**Hlawus k'lim.* | be.open-3SG.TOLD pass | The pass is open, I am told. |
+| \**Pselat?* | test.PST-2SG.TRIED | Did you test it yourself? |
+
+### Speech and use
+
+- **"Did you try it?"** \**Pselat?* is the most common question in the language, and it is not rude. Every claim may be met with it, and a good answer is the tried form; a poor one is "I saw it", which invites the listener to go and test it.
+- **Boasting is checked.** Since the tried form stakes the speaker's name, using it falsely is lying in the worst way. A crew may make a liar repeat the claim in the held form, as if it were a belief of strangers.
+- **Talking about other peoples' gods.** The held form is the polite one. The Nukhkhē learned early that their neighbours' priests take even this as an insult, and traders' speech in several daughters has a softer "they say" used only in front of believers.
+- **Greeting.** People greet each other by the work in hand: \**Krafat?* "Are you making (something)?" The answer names the work.
+- **The young advise.** With lives of fifty years, a person of thirty is old. Councils listen to anyone who has done the thing in question, whatever their age, and the tried form decides who speaks first.
+
+### Vocabulary
+
+Most roots begin with a consonant, the fleeting vowel and a second consonant. Roots found in only two branches are marked (?).
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**h'lun* | person | |
+| \**x'lat* | tall one; any person not Nukhkhē | |
+| \**g'won* | man | |
+| \**y'ris* | woman | |
+| \**c'pi* | child | |
+| \**r'gat* | father | |
+| \**n'mi* | mother | |
+| \**k'set* | sibling | |
+| \**f'rin* | spouse | (?) |
+| \**m'tal* | work crew | |
+| \**t'kom* | head | |
+| \**c'ni* | eye | |
+| \**h'pal* | ear | |
+| \**g'sa* | mouth | |
+| \**k'rum* | hand; five | |
+| \**b'nok* | foot | |
+| \**s'kar* | bone | |
+| \**w'ret* | blood | |
+| \**h'sa* | breath | |
+| \**k'rat* | stone | |
+| \**d'lom* | wall; terrace wall | |
+| \**d'rew* | terrace | |
+| \**g'neś* | earth, soil | |
+| \**ś'mo* | water | |
+| \**s'rag* | river | |
+| \**l'wo* | spring | (?) |
+| \**p'ris* | rain | |
+| \**c'ku* | snow | |
+| \**x'rin* | frost | |
+| \**f'sul* | wind | |
+| \**g'rad* | mountain | |
+| \**k'lim* | pass | |
+| \**t'sel* | valley | |
+| \**n'hor* | forest | |
+| \**l'ref* | larch, conifer | |
+| \**z'mel* | grass | |
+| \**r'kan* | sun | |
+| \**h'nor* | the great moon; a month | |
+| \**c'tet* | the small moon | |
+| \**ś'pir* | star | |
+| \**y'kol* | day | |
+| \**m'lok* | night | |
+| \**t'wen* | year | |
+| \**h'mak* | fire | |
+| \**p'lag* | field | |
+| \**g'reś* | barley | |
+| \**w'nak* | bread | |
+| \**t'hek* | goat | |
+| \**k'yel* | dog | |
+| \**k'sop* | granary | |
+| \**t'pel* | bridge | |
+| \**s'nal* | rope | |
+| \**w'rek* | tool | |
+| \**yelm* | spirit (of other peoples' belief) | No fleeting vowel; perhaps a loan |
+| \**h'al-* | be | |
+| \**w'den-* | go | |
+| \**t'ros-* | come | |
+| \**k'neb-* | see | |
+| \**h'pol-* | hear | From \**h'pal* "ear" |
+| \**s'kel-* | know | |
+| \**w'ap-* | say | |
+| \**g'muś-* | eat | |
+| \**p'ron-* | give | |
+| \**h'om-* | take | |
+| \**k'raf-* | make | |
+| \**p'sal-* | try, test | |
+| \**r'pat-* | mend, rebuild | |
+| \**k'tas-* | break | |
+| \**h'law-* | be open | |
+| \**ś'nol-* | live, dwell | |
+| \**t'mek-* | die | |
+
+**Loans.** The proto-language has no loans that can be traced. The daughters have many, taken from [[langfam-307n-0948w|Family 15]] after its herders arrived: Branch 63.4 took \**tarv* (herd; to herd) as *tarw* and \**kweld* (horse) as *kweld*, the first horse word in the family.
+
+### In the daughters
+
+Fast change shows everywhere: the branches differ more than the branches of any long-lived family twice their age, and each has rebuilt the tense and evidential endings in its own way.
+
+- **Branch 63.1** (about 887,000 speakers, around 38°N 103°W, terrace farmers in cold conifer forest, far north of the homeland) lost the fleeting vowel in every position, so its words begin with clusters of three and four consonants: \**k'rat* became *krat* and \**t'kom* *tkom*. It kept all four evidentials.
+- **Branch 63.2** (about 437,000, around 33°N 110°W, farmers and herders in scrub and broadleaf forest) turned the fleeting vowel into a full *e* and lost the past by vowel change; it marks the past with a new particle from \**h'om-* (take).
+- **Branch 63.3** (about 109,000, around 27°N 107°W, in cold desert) merged seen and told, leaving three evidentials: tried, not tried, and held.
+- **Branch 63.4** (about 69,000, around 27°N 121°W, herders in dry scrub) took a herd vocabulary from Family 15 and a smell evidential from its Hunkhē trading partners, which now outranks seen but not tried.
+- **Branch 63.5** (about 1,400, on a hot desert coast around 24°N 119°W, shore foragers) is the smallest and fastest-changing of all. It has dropped every case ending and keeps the tried form only as a fixed reply, *psel*, "I tested it".

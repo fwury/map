@@ -39,3 +39,157 @@ Family 77 (Gawikhē) is one of the old families of the [[gawikhe]], a survivor o
 
 It survives as a relic pocket inside the range of [[langfam-604s-0704w|Family 29 (south Bēsadō steppe herders)]].
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the cold coasts and tundra of southern Selidō, and it is known only in outline. Its speakers were the [[gawikhe]], heavily furred people of the coldest inhabited lands, who live a little longer than humans; their languages have changed at about the human pace. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 58°S 118°W |
+| Homeland | tundra, cold forest and forest-steppe beside glaciers and an icy coast; herding of snow-deer, hunting of seals at the ice edge, and some hardy crops in sheltered valleys |
+| Typology | agglutinative, prefixing; ergative–absolutive; verb–subject–object |
+| Signature | the counsel evidential: "known from the ice-dead", graded by how many generations back the counsellor lived |
+| Neighbours then | unknown: human hunters of the cold coasts, whose languages are lost. The herders of [[langfam-604s-0704w|Family 29]], who now surround the family, arrived about 2,000 years ago |
+
+### Sounds
+
+**Consonants.** Eighteen, with a lateral series: *ɬ* is a voiceless *l* blown with a hiss, as in Welsh *ll*, and *tɬ* is a *t* released into it. *q* is a *k* made at the uvula, and *ʔ* a glottal stop.
+
+| | Labial | Alveolar | Lateral | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | \**q* | \**ʔ* |
+| Affricate | | \**ts* | \**tɬ* | | | |
+| Fricative | | \**s* | \**ɬ* | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | | |
+| Liquid and glide | \**w* | \**y* | \**l* | | | |
+
+**Vowels.** Five: *a e i o u*.
+
+**Syllables.** CV(C), with clusters of *s*, *ɬ* or *k* before another consonant at the start of a syllable (\**skoni*, \**kɬu-*). Stress falls on the root.
+
+The Gawikhē speak through thick facial hair with the mouth little opened against the cold, and scholars connect the laterals, made with the teeth almost closed, with this habit.
+
+### Nouns
+
+Nouns take prefixes for number and possession: \**i-* (plural): \**i-niɬgo* (snow-deer, plural); \**na-* (my), \**tu-* (your), \**a-* (his, her). There are no case endings. The agent of a transitive verb is introduced by the particle \**ɬa*; other roles use prepositions: \**ti* (to), \**ko* (from), \**se* (at, in).
+
+### Verbs
+
+The verb comes first and carries a chain of prefixes:
+
+| Slot | Forms |
+|---|---|
+| Evidential | none (seen, one's own), \**tɬa-* (heard from the living), \**kɬu-* (counsel of the near dead), \**ɬe-* (of the old dead), \**qo-* (of the deep dead) |
+| Negation | \**ʔe-* |
+| Aspect | \**so-* (done), none (ongoing or to come) |
+| Agent | \**ʔi-* (I), \**ɬi-* (you), \**a-* (he, she, they) |
+| Absolutive | \**na-* (me), \**tu-* (you), none (him, her, it) |
+| Root | |
+
+The verb agrees with the agent and with the absolutive (the one who undergoes, or the subject of a verb with no object). Ergative alignment shows in the prefixes: \**so-na-ɬup* (I slept) and \**so-a-na-kima* (he milked me, as a joke) share the same \**na-*.
+
+### The counsel evidential
+
+The family's signature comes from the way the Gawikhē treat their dead. They bury them in the ice, and in the cold the dead linger for generations; families visit the ice tombs for advice, and most can consult ancestors many generations back. The language marks advice from them as a source of knowledge, graded by depth:
+
+- \**kɬu-* "the near dead": a parent or grandparent who died within living memory. Their counsel is clear and detailed, and the living can check it.
+- \**ɬe-* "the old dead": ancestors known only by name. Their counsel is less clear, but it weighs more.
+- \**qo-* "the deep dead": the oldest, in the blue ice, beyond names. Their counsel is faint and general, about herds, routes and seasons, and it overrides all other advice. The lights in the winter sky are counted among them.
+
+Weight grows with depth while detail fades: to cite the deep dead for the day's route claims too much, and the near dead for the great migration too little. Scholars note that the dead of the glaciers do persist for generations in the cold; the Gawikhē say only that the ice keeps them.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ʔini* | \**ʔini-i* |
+| 2nd | \**ɬuti* | \**ɬuti-i* |
+| 3rd | \**ana* | \**ana-i* |
+
+### Word order
+
+Verb, agent, object: \**ɬa* marks the agent, so the order may change for emphasis. Prepositions come first; possessors and adjectives are prefixed or follow.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**So-na-ɬup.* | DONE-1ABS-sleep | I slept. |
+| \**So-a-kima ɬa ʔitsu niɬgo.* | DONE-3ERG-milk AGT woman snow.deer | The woman milked the snow-deer. |
+| \**Qo-tasu i-niɬgo ti sapa.* | DEEP.DEAD-go PL-snow.deer to coast | The herds are to go to the coast (the deep dead counsel it). |
+| \**Kɬu-ʔe-tu-kaɬo ti uskaɬ.* | NEAR.DEAD-NEG-2ABS-walk to sea.ice | You are not to go onto the sea ice (says one of the near dead). |
+
+### Speech and use
+
+- **Visiting the ice.** A family goes to the ice tomb with a formula, \**Tɬa-tu-skoni?* "Do you hear (us)?", and waits in silence. Whatever comes to mind is taken as counsel and reported afterwards in the counsel evidential.
+- **Ranking advice.** In a dispute, the deeper counsel wins. Elders' quarrels are therefore about depth: "my dead are older than yours".
+- **Speaking to strangers.** With traders from outside, the Gawikhē use only the plain and "heard from the living" forms. Counsel of the dead is not shared with those who have no dead in the ice.
+- **The long night.** In midwinter, when the sky lights are strongest, all talk of the coming year is in the deep-dead form, and plans are not made aloud until the lights fade.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ɬoya* | person (of the hair-people) | |
+| \**hatsi* | stranger, human | |
+| \**kanu* | man | |
+| \**ʔitsu* | woman | |
+| \**pito* | child | |
+| \**anse* | mother | |
+| \**oɬa* | father | |
+| \**siku* | sibling | |
+| \**tɬemi* | the dead in the ice | |
+| \**maskaɬ* | ice tomb | |
+| \**qopi* | head | |
+| \**seni* | eye | |
+| \**hapo* | hand | |
+| \**ɬaŋi* | body hair, coat | |
+| \**qosa* | bone | |
+| \**neyu* | blood | |
+| \**hasu* | breath | |
+| \**niɬgo* | snow-deer | Source of Family 29's \**nirgo* |
+| \**qaɬpu* | seal | Source of Family 29's \**kalbu* |
+| \**uskaɬ* | sea ice | Source of Family 29's \**uskar* |
+| \**sipa* | glacier | |
+| \**teɬa* | snow | |
+| \**ɬosqo* | blizzard | Source of Family 29's \**hosko* |
+| \**tumeq* | house of packed snow | Source of Family 29's \**tumek* |
+| \**sapa* | coast | |
+| \**kimo* | water | |
+| \**qaye* | stone | |
+| \**nako* | sun | |
+| \**ʔaɬi* | the great moon; a month | |
+| \**tits* | the small moon | |
+| \**ʔoyo* | the sky lights | |
+| \**tɬana* | night; the long winter night | |
+| \**iso* | day | |
+| \**poyo* | fire | |
+| \**kima* | milk; to milk | |
+| \**ɬup* | sleep | |
+| \**tasu* | go | |
+| \**kaɬo* | walk | |
+| \**nemu* | come | |
+| \**sile* | see | |
+| \**skoni* | hear | |
+| \**uqa* | know | |
+| \**ɬoki* | say | |
+| \**ʔamu* | eat | |
+| \**teni* | give | |
+| \**mokɬ* | herd | |
+| \**ɬiko* | hunt (at the ice edge) | |
+| \**tsaya* | die | |
+| \**ʔoni* | one | |
+| \**ɬasu* | two | |
+| \**pikɬa* | three | |
+
+**Loans.** The proto-language has no loans that can be traced. In the other direction, the herders of [[langfam-604s-0704w|Family 29]] took from early forms of this family their words for the far south: \**hosko* (blizzard), \**nirgo* (snow-deer), \**kalbu* (seal), \**uskar* (sea ice) and \**tumek* (house of packed snow). The lateral fricative, which they lacked, became *h* at the start of a word and *r* or *l* elsewhere. The daughters in turn took grain and sheep words from Family 29, among them \**turu* (sheep), as *turu*, in Branch 77.1.
+
+### In the daughters
+
+- **Branch 77.1** (about 398,000 speakers, around 57°S 112°W, farmers in cold forest) has many loans from Family 29. It merged the old and deep dead into one grade, keeping only "near" and "far" counsel.
+- **Branch 77.2** (about 223,000, in the homeland around 58°S 118°W, herders) is the most conservative and keeps all three grades of counsel.
+- **Branch 77.3** (about 175,000, on tundra coasts around 61°S 121°W, herders and seal hunters) added a fourth grade for the sky lights, above the deep dead.
+- **Branch 77.4** (about 99,000, on the coast around 61°S 110°W, herders) lost the ergative particle; roles are now shown only by the verb's prefixes.
+- **Branch 77.5** (about 64,000, on a forested coast around 56°S 126°W, farmers) changed *ɬ* to *s* everywhere, so that its words sound much like Family 29's.
+- **Branch 77.6** (about 23,000, on cold steppe around 55°S 118°W, herders) has no ice tombs left nearby, and uses the counsel forms only for dreams of the dead.

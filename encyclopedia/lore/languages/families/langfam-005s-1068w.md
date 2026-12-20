@@ -34,3 +34,190 @@ Family 74 (Hanëinkhē 3) is one of the old families of the [[haneinkhe]], a sur
 
 [[langfam-009s-1129w|Family 2 (west Bēsadō grain farmers)]] (46 % of its borders), [[langfam-012s-1032w|Family 28 (Hanëinkhē 1)]] (43 % of its borders), [[langfam-033n-1165w|Family 36 (Nukhkhē 4)]] (11 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the lowland forests west of the Cenote Plain, and like other survivors of the older mosaic it is known only in outline. Its speakers were [[haneinkhe]] of the night forests, but it is unrelated to the two great Hanëinkhē families, [[langfam-012s-1032w|Family 28]] and [[langfam-027n-0978w|Family 40]]. Where those are isolating, with words that never change, this family is fusional, and its signature lies in the way it changes its words. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 1°S 107°W |
+| Homeland | hot, very wet lowland of dry forest and rainforest, near the coast; night-active farmers of tubers and fruit trees, with gathering |
+| Typology | fusional; nominative–accusative; subject–object–verb; root ablaut |
+| Signature | kept and passing: every noun and verb is said either in a "kept" form, to be remembered, or a "passing" form, to be let go |
+| Neighbours then | the Hanëinkhē of [[langfam-012s-1032w|Family 28]] in the caverns to the east; the Nukhkhē of [[langfam-033n-1165w|Family 36]] in the wet lowlands to the south. The farmers of [[langfam-009s-1129w|Family 2]] arrived about 4,000 years ago |
+
+### Sounds
+
+The Hanëinkhē hear more keenly than any other people of the genus, and the language uses contrasts that most humans struggle to hear.
+
+**Consonants.** Twenty-one. The family's mark is a double series of front consonants: **dental**, with the tongue against the teeth (written with a line below: *t̲ d̲ n̲ s̲ l̲*), and **alveolar**, with the tongue on the ridge behind them (plain *t d n s l*). Human ears catch the difference only with training; to the speakers it is as plain as *t* against *k*. *ʼ* is a glottal stop.
+
+| | Labial | Dental | Alveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t̲* | \**t* | \**k* | \**ʼ* |
+| Voiced stop | \**b* | \**d̲* | \**d* | \**g* | |
+| Nasal | \**m* | \**n̲* | \**n* | \**ŋ* | |
+| Fricative | | \**s̲* | \**s* | | \**h* |
+| Liquid | | \**l̲* | \**l*, \**r* | | |
+| Glide | \**w* | | | | \**y* |
+
+\**Tama* (to plant) and \**t̲ama* (debt) differ only in the first consonant.
+
+**Vowels.** Five, *a e i o u*, short or long; long vowels carry a macron: *ā ē ī ō ū*. Length is the heart of the grammar (see below). Unlike its cave-dwelling neighbours, the family has no whispered vowels.
+
+**Syllables and stress.** CV and CVC. Stress falls on the root vowel.
+
+### Kept and passing
+
+The family's signature is a choice that runs through every sentence: whether a thing is to be **kept** or allowed to **pass**.
+
+The Hanëinkhē perceive far more than they can remember, and their cultures value deliberate forgetting. In this language, a speaker marks what must be remembered by **lengthening the root vowel** of a noun or verb. The short form is **passing**: said, heard, and then let go. The long form is **kept**: a name, a debt, a boundary, an oath, a death, a thing to be recalled later.
+
+- \**kosa* "path (passing)", \**kōsa* "path (kept)": the first is the path one happens to be on, the second a route to remember;
+- \**kar-* "see (passing)", \**kār-* "see (kept)": "I saw it" against "I saw it and hold it".
+
+A hearer is expected to remember the kept words of a conversation and not burden themselves with the rest. A story told all in passing forms is gossip; one told with too many kept forms is a weight on the listener. Later scholars link the custom to what the academies call the Reading Principle, the price of reading the world without limit; the speakers themselves say only that a mind must be swept.
+
+### Nouns
+
+The case and number endings are fused, and they follow the kept or passing stem. \**Kosa* (path):
+
+| | Singular | Plural |
+|---|---|---|
+| Subject | \**kosa* | \**kosi* |
+| Object | \**kosu* | \**kosun* |
+| Possessor | \**kosen* | \**kosin* |
+| Place (in, at) | \**kosari* | \**kosiri* |
+
+The kept forms are the same with a long root vowel: \**kōsa, kōsu, kōsen*. The possessor comes before the noun.
+
+### Verbs
+
+The verb comes last. Its endings fuse tense with the person and number of the subject; the root shows kept or passing by its vowel.
+
+| | Present | Past |
+|---|---|---|
+| I | \**-an* | \**-im* |
+| you | \**-as* | \**-it̲* |
+| he, she, it | \**-a* | \**-id̲* |
+| we | \**-anu* | \**-imu* |
+| you (plural) | \**-asu* | \**-it̲u* |
+| they | \**-ar* | \**-ir* |
+
+There is no future: the present covers it. Negation is \**ma* before the verb.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ne* | \**neri* |
+| 2nd | \**s̲i* | \**s̲iri* |
+| 3rd | \**t̲o* | \**t̲ori* |
+
+Pronouns have kept forms too, \**nē*, \**s̲ī*, \**t̲ō*, used when a speaker puts themselves on record: \**nē* is "I, and remember that it was I".
+
+### Word order
+
+Subject, object, verb. Possessors and adjectives come before the noun; postpositions follow it. Questions end with \**hu*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ne kosu karim.* | 1SG path.OBJ see.PST.1SG | I saw the path. (No need to remember it.) |
+| \**Ne kōsu kārim.* | 1SG path.KEPT.OBJ see.KEPT.PST.1SG | I saw the path, and hold it. |
+| \**T̲ori n̲ēmen t̲āmu pōrir.* | 3PL mother.KEPT.POSS debt.KEPT.OBJ pay.KEPT.PST.3PL | They paid my mother's debt. (Remember it.) |
+| \**Neri rōsen yāmu hūlanu.* | 1PL dead.KEPT.POSS name.KEPT.OBJ hold.KEPT.PRS.1PL | We keep the dead woman's name. |
+| \**Wuna sabari ya hu?* | fruit basket.LOC be.PRS.3SG Q | Is the fruit in the basket? |
+
+### Speech and use
+
+- **Sweeping.** A meeting ends with a sweeping: the eldest repeats the kept words of the meeting once more, and then the whole gathering says \**Kosu sakanu*, "we sweep the path", after which everything else said may be forgotten without fault.
+- **Release.** A kept thing can be let go formally. When a debt is paid, or a mourning ends, the matter is said once more in passing forms, and from then on no one may raise it. To bring up a released matter is a grave insult, "carrying dust back into the house".
+- **Burdening.** Speaking to someone mostly in kept forms loads them with what they must remember. It is done to a messenger or a student; done to an equal, it is a demand, and done to an elder, rude.
+- **Night speech.** The speakers were night-active, and bright day hurt their eyes. The ordinary greeting, said at dusk, is \**Ula s̲ēpa*, "the glare is over".
+- **Oracles.** Great-eyed readers who are consulted by others speak in passing forms throughout, so that their clients may keep only what they choose. A reading told in kept forms is a binding judgement.
+
+### Vocabulary
+
+Nouns are given in their passing form. The colour words are few, but the words for brightness are many, as befits a people who see well in the dark and are hurt by glare.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ŋāri* | person (great-eyed) | |
+| \**tolu* | man | |
+| \**heri* | woman | |
+| \**kibe* | child | |
+| \**aba* | father | |
+| \**n̲ema* | mother | |
+| \**sid̲o* | sibling | |
+| \**t̲oha* | spouse | |
+| \**rosa* | the dead | Nearly always kept: \**rōsa* |
+| \**yama* | name | Usually kept |
+| \**t̲ama* | debt | |
+| \**gura* | boundary | |
+| \**ebi* | eye | |
+| \**ŋil̲e* | ear | |
+| \**kuma* | head | |
+| \**pala* | hand | |
+| \**doru* | foot | |
+| \**t̲ika* | bone | |
+| \**ʼesi* | blood | |
+| \**huba* | breath | |
+| \**kosa* | path | |
+| \**wuna* | fruit | |
+| \**ubu* | tuber | |
+| \**tame* | seedling | From \**tam-* "plant" |
+| \**sabo* | basket | |
+| \**mele* | tree | |
+| \**n̲iru* | forest | |
+| \**lepa* | leaf | |
+| \**ʼani* | water | |
+| \**guru* | river | |
+| \**hoya* | rain | |
+| \**ruke* | mud | |
+| \**s̲ola* | stone | |
+| \**bita* | fire | |
+| \**ula* | glare, daylight | |
+| \**s̲ēpa* | over, finished | |
+| \**d̲ugo* | dusk | |
+| \**mira* | night | |
+| \**pēsa* | starlight | |
+| \**ŋola* | the great moon; a month | |
+| \**t̲iki* | the small moon | |
+| \**kaŋi* | star | |
+| \**t̲ewa* | year | |
+| \**kela* | dark (the colour) | |
+| \**bunu* | pale | |
+| \**rado* | red | Three colour terms |
+| \**l̲ima* | glimmer, faint light | |
+| \**s̲isi* | dazzle, painful light | |
+| \**ya-* | be | Irregular: \**ya* "is" |
+| \**dol-* | go | |
+| \**ʼen-* | come | |
+| \**kar-* | see | |
+| \**neŋ-* | hear | |
+| \**hul-* | hold, keep in mind | |
+| \**sak-* | sweep; forget on purpose | |
+| \**ral-* | say | |
+| \**ʼub-* | eat | |
+| \**mun-* | drink | |
+| \**gel-* | give | |
+| \**por-* | pay, repay | |
+| \**tam-* | plant | |
+| \**t̲ur-* | dig | |
+| \**sun-* | sleep | |
+| \**rot-* | die | |
+| \**lat̲-* | read (sense through the ground) | |
+| \**ʼebu* | one | |
+| \**sid̲i* | two | |
+| \**kolo* | three | |
+
+**Loans.** From the Hanëinkhē of Family 28 the proto-language took \**wōri* "a record, a thing told to be kept", from that family's \**wori* (remember); it entered in the kept form and has no passing one. The daughters took \**mȁng* (dugout boat) from [[langfam-033n-1165w|Family 36]] as *maŋ*, in the coastal branch, and \**nàma-wo* (grain) from [[langfam-009s-1129w|Family 2]] as *nama*, in the farming branch.
+
+### In the daughters
+
+- **Branch 74.1** (about 883,000 speakers, around 2°S 106°W, farmers in hot dry forest) is the most conservative. It turned the sweeping at the end of a meeting into a formal duty of a hereditary "sweeper", whose office has its own kept vocabulary.
+- **Branch 74.2** (about 274,000, around 5°S 105°W, foragers in coastal rainforest) lost the dental series, which merged with the alveolars, and with it many pairs such as \**tama* and \**t̲ama*. It keeps kept and passing, but marks them now with a tone instead of length.
+- **Branch 74.3** (about 6,600, in very wet hills around 0°N 106°W at about 760 m) has the fewest speakers and the most kept forms: almost every noun is now kept by default, and a special short form marks the passing, the opposite of the proto-language.

@@ -33,3 +33,163 @@ Family 85 (Khemguli) is one of the old families of the [[khemguli]], a survivor 
 | 85.5 | 35,000 | 5°S 78°E | 3 |
 | 85.6 | 28,000 | 2°S 77°E | 2 |
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the lakes and rivers of equatorial Ēkudō, and its speakers were the [[khemguli]], the lake-snake people. They are few and live for several centuries, and a language spoken by so few long-lived people has changed very slowly: the six branches are closer to each other than the branches of most human families a third of the age. Most of the grammar can be rebuilt; the gaps are in vocabulary, since much of each branch's speech is kept within single lake families. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 1°S 83°E |
+| Homeland | deep lakes, river pools and underwater caves in hot country of jungle, dry forest and savanna, about 450 m high; fishing and gathering in the water, with offerings and trade from the river peoples |
+| Typology | polysynthetic; nominative–accusative; verb-final; noun incorporation |
+| Signature | the water-taste evidential: "known by tasting the water", which brings word of what happened upstream |
+| Neighbours then | unknown: the river peoples of that time spoke languages now lost. The canopy people of [[langfam-007s-0980e|Family 21]] and the resettlers of [[langfam-038s-1026e|Family 25]] came later |
+
+### Sounds
+
+The Khemguli have a human-like head and upper body, but a long, narrow tongue and a weak voice, inherited from reptile forebears. Their speech is soft and full of hissing sounds; it has no voiced stops at all.
+
+**Consonants.** Seventeen. *ts* is one sound; *lh* is a voiceless *l* blown with a hiss (/ɬ/); *x* is the *ch* of *loch*; *q* is a *k* made at the uvula; *ʔ* is a glottal stop.
+
+| | Labial | Alveolar | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* | \**q* | \**ʔ* |
+| Affricate | | \**ts* | | | |
+| Fricative | | \**s*, \**lh* | \**x* | | \**h* |
+| Nasal | \**m* | \**n* | \**ŋ* | | |
+| Liquid and glide | \**w* | \**l*, \**y* | | | |
+
+**Long hisses.** *s* and *lh* can be doubled, held long like a snake's hiss: \**ʔassi* (blood), \**kissa* (offering). The long hiss is also expressive: any *s* drawn out is a warning.
+
+**Vowels.** Three, *a i u*, short or long; long vowels carry a macron: \**sāni* (river), \**sani* (scale).
+
+**Syllables.** CV, CVV and CVC. Stress falls on the first long vowel, otherwise on the first syllable.
+
+### Nouns
+
+Nouns take few endings: the plural \**-sa*, and place suffixes that work by the water: \**-pa* (in the water), \**-hu* (on the shore), \**-ki* (upstream of), \**-tu* (downstream of). Most nouns that are not particular are built into the verb.
+
+### Verbs
+
+The verb comes last and is long. It takes prefixes for subject and object, an incorporated noun, the root, and suffixes:
+
+| Slot | Forms |
+|---|---|
+| Subject | \**ni-* (I), \**ki-* (you), none (he, she, it); plural adds \**sa-* |
+| Object | \**na-* (me), \**ka-* (you), none (him, her, it) |
+| Incorporated noun | a bare noun stem |
+| Root | |
+| Aspect | none (ongoing), \**-ta* (done), \**-wa* (to come) |
+| Evidential | none (one's own act), \**-hi* (seen), \**-ssu* (tasted in the water), \**-lhi* (told) |
+
+### The water-taste evidential
+
+The family's signature is an **evidential**, a suffix that says how the speaker knows what they say, for **knowledge tasted in the water**. The Khemguli taste the water constantly, and the current carries upstream events down to them: blood from a fight, mud from a landslide, ash from a burning, the oil of a boat, the bitter taste of a death, the offerings poured into the river by the peoples above.
+
+- \**-ssu* is used for anything learned this way. It ranks with sight, and above report, for events upstream and out of sight.
+- A Khemguli living in a lake, with no current, uses it for what the springs and inflowing streams bring.
+- It is also the form for gifts: what the river peoples pour in as offering is "tasted", and a Khemguli acknowledges an offering by saying it in this form.
+
+Human river peoples long took the Khemguli's knowledge of distant events for spirit sight. The Khemguli explain it simply: the river tells those who taste it.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**nissi* | \**nissi-sa* |
+| 2nd | \**kiyu* | \**kiyu-sa* |
+| 3rd | \**ʔatu* | \**ʔatu-sa* |
+
+### Word order
+
+The verb is last; any free nouns come first, the subject usually before the object. Possessors precede the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Ni-qāsa-kupi-ta.* | 1-fish-catch-DONE | I caught fish. |
+| \**ʔassi tupa-ta-ssu.* | blood come.down-DONE-TASTED | Blood has come down the river (I tasted it). |
+| \**Tsami kissa-tali-wa-lhi.* | short.lived.one offering-bring-FUT-TOLD | The river people will bring offerings, I am told. |
+| \**Ki-lhuku-sāpu-ta?* | 2-flood-taste-DONE | Have you tasted the flood? |
+
+### Speech and use
+
+- **Accepting an offering.** When a gift is poured into the water, the Khemguli of that pool answers, if at all, with \**Ni-kissa-sāpu-ta-ssu*, "I have tasted the offering", which binds them to the agreement it seals. Silence means the gift is refused.
+- **Short-lived people.** Humans and other peoples are \**tsami*, "the short-lived", a word without contempt. A Khemguli speaks to them slowly and in short clauses, and keeps agreements with them over many human generations, addressing the grandchildren of the first party in the same words.
+- **Within the lake family.** Each lake is home to one family, and talk within it is spare: much is understood from tasting the shared water, and long speeches are for strangers and councils.
+- **The hiss.** Drawing out any *s* is a warning, and three long hisses in a row end a conversation.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**lhatu* | person (of the lake-snake people) | |
+| \**tsami* | short-lived one; human | |
+| \**ʔama* | mother | |
+| \**patu* | father | |
+| \**siku* | sibling | |
+| \**makki* | child | |
+| \**luna* | lake family | One family per lake |
+| \**tulu* | head | |
+| \**nasi* | eye | |
+| \**lhila* | tongue | |
+| \**ʔaku* | hand | |
+| \**mūssa* | coil, the long body | |
+| \**sani* | scale | |
+| \**ʔassi* | blood | |
+| \**hāwi* | breath | |
+| \**sāni* | river | |
+| \**hilu* | lake | |
+| \**kūpa* | underwater cave | |
+| \**ʔupi* | water | |
+| \**ŋāla* | spring | |
+| \**lhuku* | flood | |
+| \**tulpi* | mud | |
+| \**kassu* | stone | |
+| \**sāpa* | taste of the water | |
+| \**qāsa* | fish | |
+| \**pilha* | eel | |
+| \**muti* | frog | |
+| \**xalu* | reed | |
+| \**taŋi* | tree | |
+| \**lhaki* | jungle | |
+| \**kissa* | offering | |
+| \**tsiwa* | boat | |
+| \**ʔuxi* | fire, ash | |
+| \**sulu* | sun | |
+| \**ŋiya* | the great moon; a month | |
+| \**hiki* | the small moon | |
+| \**liya* | star | |
+| \**tāki* | a human lifetime | A unit of time |
+| \**ma-* | be | |
+| \**sulpa* | swim | |
+| \**tupa* | come down with the current | |
+| \**quli* | go up against the current | |
+| \**hisi* | see | |
+| \**luqa* | hear | |
+| \**sāpu* | taste | |
+| \**nami* | know | |
+| \**lhawa* | say | |
+| \**kupi* | catch | |
+| \**tali* | bring | |
+| \**ʔiku* | eat | |
+| \**hulu* | sleep | |
+| \**mista* | die | |
+| \**ʔin* | one | |
+| \**puqa* | two | |
+| \**lhalu* | three | |
+
+**Loans.** None can be traced in the proto-language. Branches 85.3 and 85.4 took \**mòro* (ghost) from [[langfam-007s-0980e|Family 21]] as *muru*, the first word for a ghost in the family: the Khemguli's own word for the dead is simply \**mista-ta*, "died".
+
+### In the daughters
+
+Very slow change keeps the branches close; they share about two-thirds of their basic words.
+
+- **Branch 85.1** (about 367,000 speakers, around 3°S 83°E, in the rivers and pools of dry forest and savanna) is the most conservative.
+- **Branch 85.2** (about 170,000, around 1°S 80°E) lives in pools across mixed country and has split the told evidential into "told by kin" and "told by the short-lived".
+- **Branch 85.3** (about 124,000, around 2°N 81°E, in jungle rivers near the coast) added a fifth evidential for the taste of the sea, used for news from the coast.
+- **Branch 85.4** (about 75,000, around 0°N 83°E, in the pools of the canopy jungle) has lost incorporation and keeps nouns outside the verb.
+- **Branch 85.5** (about 35,000, around 5°S 78°E, in the few deep pools of a dry, thorny land) uses the tasted form for rain as well, the only water that reaches them from far away.
+- **Branch 85.6** (about 28,000, around 2°S 77°E, in coastal rivers of the savanna) lost *lh*, which became *s*.

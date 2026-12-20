@@ -37,3 +37,194 @@ Family 56 (Hanëkhē) is one of the old families of the [[hanekhe]], a survivor 
 
 It survives as a relic pocket inside the range of [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]].
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more, like every survivor of the older mosaic. Its speakers, the [[hanekhe]], live two to three hundred years and have children only from about forty, so the language has passed through far fewer generations than a human one of the same age. The four branches are about as close as human languages that split 3,000 years ago, and scholars rebuild the proto-language with more confidence than its age would suggest. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 7°S 15°E |
+| Homeland | hot, very wet lowland rainforest of giant growth, mostly inland; gathering, hunting of giant game, and fields of giant grasses and ferns |
+| Typology | fusional; ergative–absolutive; subject–object–verb; case suffixes; stem ablaut |
+| Signatures | the settled mood, for what a council has weighed and agreed; rumbled vowels and a rumble register that carries through the ground |
+| Neighbours then | unknown: the peoples around the basin then spoke languages now lost. [[langfam-461n-0234e|Family 1]], which now surrounds the family, reached the region thousands of years later, and [[langfam-070n-0098w|Family 34 (island seafarers)]] is only about 3,100 years old |
+
+### Sounds
+
+The Hanëkhē are 2.5 to 3.5 metres tall, and their throats are built to scale: their voices are deep and their speech slow, about half the pace of human speech.
+
+**Consonants.** Nineteen, all made in the ordinary places. *ny* is /ɲ/ and *ŋ* is the *ng* of *sing*.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | \**j* | \**g* | |
+| Nasal | \**m* | \**n* | \**ny* | \**ŋ* | |
+| Fricative | \**f* | \**s* | | | \**h* |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five qualities, *a e i o u*, each either plain or **rumbled**. A rumbled vowel is spoken with a second, lower tone beneath the voice, at half its pitch, like the deep drone of throat-singing. A giant's larynx has large folds above the vocal cords, and these vibrate along with them. Rumbled vowels are written with a circumflex below: *a̭ ḙ i̭ o̭ ṷ*. The contrast keeps words apart: \**gola* (fern) and \**go̭la* (tree); \**samo* (take) and \**sa̭mo* (carry on the back).
+
+**Syllables and stress.** CV or CVC, where the final consonant can only be a nasal, *l* or *r*. Most roots have two syllables. Stress falls on the first.
+
+### The rumble register
+
+Pushed far enough down, the drone falls below human hearing. The proto-language had a **rumble register** in which a speaker says a short phrase with every vowel rumbled, very low and very loud. It carries through the ground and the trunks of the forest for several kilometres, and other Hanëkhē feel it through their feet. Humans in the forest feel only a pressure in the chest, and many of their stories of the "groaning trees" come from it.
+
+The register has a small, fixed stock of phrases: calls to gather, warnings of fire or flood, news of a death and the assent of a council. A rumble carries vowels and length but almost no consonants, so listeners know the phrases by their shape.
+
+### Nouns
+
+Nouns end in a vowel. The endings fuse case with number, and the plural also changes the stem: the final vowel becomes *-i*, and a back vowel in the first syllable moves to the front (*o* to *e*, *u* to *i*). So \**go̭la* (tree) has the plural \**gḙli*, and \**kṷru* (house) has \**ki̭ri*.
+
+| Case | Singular | Plural | Meaning |
+|---|---|---|---|
+| Absolutive | -∅ | -i | the one who undergoes; the subject of an intransitive verb |
+| Ergative | \**-ra̭n* | \**-ri̭n* | the one who acts on something |
+| Genitive | \**-de* | \**-di* | of |
+| Locative | \**-ma* | \**-mi* | at, in |
+| Ablative | \**-su* | \**-si* | from |
+| Comitative | \**-wo* | \**-wi* | with |
+
+**Ergative alignment.** The one who sleeps and the one who is struck take the same (bare) form; the one who strikes takes \**-ra̭n*. Its vowel is rumbled, and scholars connect this with the rumble of force: the ending may come from an old noun \**ra̭na* (strength, weight).
+
+Possessors come before the noun: \**naŋa-de kṷru* (my house).
+
+### Verbs
+
+The verb comes last. Its stem shows **aspect by ablaut**: the first vowel is *a* or *o* when the act is complete, *e* or *i* when it is going on. \**tabu* (felled) becomes \**tebu* (is felling); \**dolu* (went) becomes \**dilu* (is going). There is no tense: time is left to context and to time words.
+
+After the stem comes one ending, which fuses the person and number of the absolutive (the verb agrees with the one who undergoes, not the one who acts) with **mood**:
+
+| Absolutive | Open | Settled | Put |
+|---|---|---|---|
+| I | \**-na* | \**-na̭ŋ* | \**-nayo* |
+| you | \**-ti* | \**-ti̭ŋ* | \**-tiyo* |
+| he, she, it | -∅ | final vowel rumbled + \**-ŋ* | \**-yo* |
+| we | \**-mu* | \**-mṷŋ* | \**-muyo* |
+| you (plural) | \**-tu* | \**-tṷŋ* | \**-tuyo* |
+| they | \**-ri* | \**-ri̭ŋ* | \**-riyo* |
+
+### The settled mood
+
+The family's signature is a mood for **what has been settled**. The Hanëkhē are arbiters and historians, and among them a matter is not simply true or false: it is either open, or it has been weighed by a council (\**gṷrum*) and agreed.
+
+- **Open** is the ordinary mood: what the speaker saw, thinks or has heard. It makes no claim beyond the speaker.
+- **Settled** is for what a council has agreed: a boundary, a judgement, a debt, a death, and the events of the past as the elders have fixed them. The settled endings carry a rumble and *-ŋ*, and come from an old verb \**a̭ŋ-* "to be agreed", the sound with which a council assents.
+- **Put** is for a matter laid before others to weigh: a proposal, a claim brought to a council, or a question. A question is simply a statement in the put mood.
+
+To use the settled mood for one's own opinion is "speaking over the council", a grave insult. A later council can reopen a matter, and then its settled forms fall back to open; the daughters' oral histories record which councils settled what, sometimes thousands of years ago.
+
+### Pronouns
+
+| | Absolutive | Ergative |
+|---|---|---|
+| I | \**naŋa* | \**naŋa̭n* |
+| you | \**tiro* | \**ti̭n* |
+| he, she (a giant) | \**ewe* | \**ḙwen* |
+| he, she (a small person) | \**pipi* | \**pipi-ra̭n* |
+| we | \**muŋa* | \**muŋa̭n* |
+| you (plural) | \**turo* | \**tṷn* |
+| they | \**riwe* | \**ri̭wen* |
+
+The verb shows the absolutive, so pronouns are often left out. The "small one" is declined like a noun, which it was first: the proto-language sorted every third person by size, giant or not.
+
+### Word order
+
+Subject, object, verb; the possessor before the noun; adjectives after it. After the subject of a weighty statement, a speaker pauses for a breath; to leave it out sounds hasty.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Naŋa dolu-na.* | 1SG go.CPL-1SG.OPEN | I went. |
+| \**Naŋa̭n go̭la tabu.* | 1SG.ERG tree fell.CPL(3SG.OPEN) | I felled the tree. |
+| \**Wa̭nu-ra̭n kḙli samo-ri̭ŋ.* | flood-ERG village.PL take.CPL-3PL.SETTLED | The flood took the villages. (As the council has fixed it.) |
+| \**Ti̭n ŋuba sala-yo?* | 2SG.ERG giant.beast see.CPL-3SG.PUT | Did you see the great beast? |
+| \**Pipi-ra̭n gḙli tebu-ri.* | small.one-ERG tree.PL fell.ONG-3PL.OPEN | The small people are felling the trees. |
+
+### Speech and use
+
+- **Slowness is courtesy.** A quick answer is a careless one. A speaker waits before replying, and the longer the wait, the more weight is given to what was asked.
+- **The council's sound.** A council does not vote. When the matter is weighed, the elders rumble together, and the rumble is the agreement; from that moment the matter is spoken of in the settled mood. Silence in the rumble is a refusal, and one silent elder is enough to keep a matter open.
+- **Arbiters' rules.** A Hanëkhē called to judge between other peoples speaks only in the open and put moods until the judgement, and then gives it once, in the settled mood. The parties are expected to repeat it in the same form.
+- **Greeting by generation.** Since up to six generations of a family may be alive at once, a greeting names the generation of the one greeted relative to the speaker: \**Huwa-de huwa* (grandparent's grandparent) is a common, respectful address for a very old person.
+
+### Vocabulary
+
+The giant forms of plants and animals have their own roots, not size words.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hana* | person (a giant) | |
+| \**pipi* | small one; any smaller person | Reduplicated; also "child" in two branches |
+| \**ba̭wa* | man | |
+| \**nimḙ* | woman | |
+| \**jebu* | child | |
+| \**ama* | mother | |
+| \**dada* | father | |
+| \**huwa* | grandparent; any elder two generations up | Doubled for each further generation |
+| \**sene* | sibling or cousin | |
+| \**gṷrum* | council of elders | |
+| \**a̭ŋ-* | agree (as a council) | Source of the settled endings |
+| \**doŋa* | word; judgement | |
+| \**holo* | head | |
+| \**nyḙba* | eye | |
+| \**dala* | hand; five | |
+| \**fṷra* | foot | |
+| \**wḙni* | blood | |
+| \**hṷma* | breath; life | |
+| \**yo̭ri* | ghost | |
+| \**nṷla* | die | |
+| \**kṷru* | house | |
+| \**ko̭lo* | village, household | |
+| \**go̭la* | tree | |
+| \**gola* | fern | |
+| \**giŋa̭* | giant fern, its edible shoot | |
+| \**sṷba̭* | giant grass, grown for grain | |
+| \**yila* | forest | |
+| \**to̭ma* | basin; the low heart of the land | |
+| \**rimḙ* | rim of the basin, the higher ground | |
+| \**wa̭nu* | flood | |
+| \**ŋuma* | water | |
+| \**pa̭la* | stone | |
+| \**hoja* | fire | |
+| \**leru* | the great moon; a month | |
+| \**tili* | the small moon | |
+| \**ŋuba* | giant beast (any of the giant game) | |
+| \**ŋube* | ordinary beast, game | |
+| \**hṷla* | dark, black | |
+| \**bḙla* | light, white | |
+| \**ki̭nya̭* | red | |
+| \**wṷso̭* | green, unripe | |
+| \**yi̭mi* | yellow, ripe | |
+| \**dolu* | go | Ablaut: \**dilu* going |
+| \**nale* | come | |
+| \**sala* | see | |
+| \**ha̭mo* | know, remember | |
+| \**doŋe* | say | Related to \**doŋa* |
+| \**ra̭mo* | eat | |
+| \**gala* | give | |
+| \**samo* | take | |
+| \**sa̭mo* | carry on the back | |
+| \**tabu* | fell, cut down | |
+| \**ranu* | hunt | |
+| \**ko̭de* | weigh, judge | |
+| \**ḙma* | one | |
+| \**da̭* | two | (?) |
+| \**si̭ni* | three | |
+| \**dala* | five ("hand") | |
+| \**dala-da̭* | ten | |
+
+**Loans.** The proto-language has no loans that can be identified. The daughters took farming words from the central branches of [[langfam-461n-0234e|Family 1]] when its farmers reached the basin's edges: \**kʰaš* (grain) became *kasa̭* in Branches 56.3 and 56.4, and \**taruka* (ox) became *taluka*, an animal the giants found absurdly small. Branch 56.3 took \**hálo* (canoe) from [[langfam-070n-0098w|Family 34]] as *halo*.
+
+### In the daughters
+
+Because the Hanëkhē live so long, change is slow: the daughters still share about half their basic words, and every branch keeps the settled mood.
+
+- **Branch 56.1** (about 915,000 speakers, around 5°S 13°E, in the rainforest north of the homeland, nearly all gatherers and hunters) keeps the rumbled vowels and the rumble register best. It added a fourth mood, "remembered", for what an elder alive at the time recalls but no council has settled.
+- **Branch 56.2** (about 641,000, in the homeland around 7°S 15°E, mostly gatherers) is the most conservative. Its councils still meet in the old form, and scholars use its histories, which name the councils that settled each event, to date the branches' splits.
+- **Branch 56.3** (about 274,000, around 8°S 13°E, farmers, with much coast) lost the rumble on short vowels, so that only long syllables keep it, and turned the ergative into a marker of deliberate acts. It has the most loans from Family 1 and from the seafarers.
+- **Branch 56.4** (about 168,000, around 6°S 11°E, farmers near the coast) merged the open and put moods. It now marks questions with intonation alone, as its human neighbours do, but keeps the settled mood intact.
