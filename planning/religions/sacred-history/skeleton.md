@@ -259,9 +259,10 @@ As in the approved articles, plus three additions.
     - *Scar:* the **Lake of Wrong Tides** (1.8°S 80°E).
     - *Remembered:* by moon-cults as the theft of one of the Greater Moon's servants.
 21. **The Sundering of the Grandmother.**
-    - *Happened:* As her descendant peoples spread and drifted apart, their beliefs about her
-      diverged until her face divided, and then, in a war between two of them, her core was
-      torn. There are now at least four goddesses who share her oldest memories and nothing
+    - *Happened:* She survived the Long Dark as a small ancestor-spirit, fed by a few
+      descendants who never stopped tending her. When their descendants became farmers again
+      and spread (this event runs on into the Great Spreading), their beliefs about her diverged
+      until her face divided. Then, in a war between two of them, her core was torn. There are now at least four goddesses who share her oldest memories and nothing
       since. Each is a "first mother" to her own peoples, and each is sure the others are
       impostors.
     - *Remembered:* across eastern Ēkudō, in contradictory forms. This is one of the great
