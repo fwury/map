@@ -1,0 +1,832 @@
+{
+ "A": {
+  "label": "North-western wardens (NW Ēkudō, Nuzudō)",
+  "followers_M": 214.6,
+  "majority_regions": 4580,
+  "continents": {
+   "Ēkudō": 0.71,
+   "Nuzudō": 0.18,
+   "Bēsadō": 0.1
+  },
+  "branches_M": {
+   "Festival leagues of the interior, north": 27.5,
+   "Festival leagues of the interior, south": 26.6,
+   "Overseas conquest (SE Bēsadō)": 20.2,
+   "Nuzudō wanderers and civic schools, east": 18.5,
+   "Nuzudō wanderers and civic schools, west": 17.8,
+   "Lineage-law west, south": 16.1,
+   "Equatorial mask-feeders and memory schools, west": 13.3,
+   "Lineage-law west, north": 12.1,
+   "Warden heartland (FE3 country), west": 11.3,
+   "Warden heartland (FE3 country), east": 9.4,
+   "Equatorial mask-feeders and memory schools, east": 9.1
+  },
+  "top_polities": [
+   6,
+   17,
+   7,
+   36,
+   45,
+   53,
+   42,
+   62
+  ]
+ },
+ "B": {
+  "label": "Four Mothers (NE Ēkudō)",
+  "followers_M": 249.1,
+  "majority_regions": 2548,
+  "continents": {
+   "Ēkudō": 1.0
+  },
+  "branches_M": {
+   "Law-keepers of the north, south": 47.2,
+   "Law-keepers of the north, north": 44.1,
+   "Crown husbandry (Fallen empire 1 core), east": 25.1,
+   "Crown husbandry (Fallen empire 1 core), west": 24.6,
+   "Rebirth lineages of the west, east": 20.8,
+   "Rebirth lineages of the west, west": 20.8,
+   "Absorption cults of the south coast": 17.4,
+   "Diviners of the interior, east": 15.2,
+   "Diviners of the interior, west": 14.4,
+   "Peace communes": 10.6
+  },
+  "top_polities": [
+   1,
+   18,
+   23,
+   38,
+   78,
+   16,
+   87,
+   88
+  ]
+ },
+ "C": {
+  "label": "Northern forgetters (N Ēkudō)",
+  "followers_M": 61.6,
+  "majority_regions": 969,
+  "continents": {
+   "Ēkudō": 1.0
+  },
+  "branches_M": {
+   "Name-forgetters, south": 14.2,
+   "Diviners of the river plains": 11.9,
+   "Name-forgetters, north": 11.4,
+   "Grave-Fog keepers": 8.0,
+   "Beast-veneration of the south": 4.5
+  },
+  "top_polities": [
+   3,
+   51,
+   152
+  ]
+ },
+ "D": {
+  "label": "Monsoon faiths (SW Ēkudō)",
+  "followers_M": 180.8,
+  "majority_regions": 1844,
+  "continents": {
+   "Ēkudō": 0.99,
+   "Bēsadō": 0.01
+  },
+  "branches_M": {
+   "Rebirth lineages, west": 39.3,
+   "Monsoon keepers, east": 33.6,
+   "Rebirth lineages, east": 33.6,
+   "Monsoon keepers, west": 31.2,
+   "Healers and initiates of the south": 2.0
+  },
+  "top_polities": [
+   9,
+   2,
+   26,
+   28,
+   32,
+   34,
+   47,
+   40
+  ]
+ },
+ "E": {
+  "label": "Southern delta faiths (S and SE Ēkudō)",
+  "followers_M": 228.8,
+  "majority_regions": 3082,
+  "continents": {
+   "Ēkudō": 0.99
+  },
+  "branches_M": {
+   "Ancestor ladders of the far south, east": 26.1,
+   "Ancestor ladders of the far south, west": 21.3,
+   "Godfall mourners, north": 20.8,
+   "Godfall mourners, south": 19.8,
+   "God-king conduit (equatorial south)": 18.9,
+   "Eastern ladders and island millenarians": 18.0,
+   "Delta leagues of the southeast, west": 17.0,
+   "Delta leagues of the southeast, east": 15.7,
+   "Festival leagues of the southern plain, east": 15.2,
+   "Festival leagues of the southern plain, west": 13.7
+  },
+  "top_polities": [
+   2,
+   5,
+   16,
+   20,
+   49,
+   48,
+   71,
+   8
+  ]
+ },
+ "F": {
+  "label": "Spring and temple faiths (W Bēsadō)",
+  "followers_M": 161.4,
+  "majority_regions": 1836,
+  "continents": {
+   "Bēsadō": 0.82,
+   "Selidō": 0.18
+  },
+  "branches_M": {
+   "Temple pantheon (Fallen empire 2 core), east": 26.0,
+   "Temple pantheon (Fallen empire 2 core), west": 22.2,
+   "Crowned Spring pilgrims, west": 17.0,
+   "Power-married lineages, east": 16.6,
+   "Power-married lineages, west": 16.0,
+   "Crowned Spring pilgrims, east": 14.4,
+   "Selidōn memory schools (overseas), east": 13.7,
+   "Selidōn memory schools (overseas), west": 13.0,
+   "Western spring covenant": 6.5
+  },
+  "top_polities": [
+   10,
+   11,
+   4,
+   15,
+   25,
+   22,
+   24,
+   29
+  ]
+ },
+ "G": {
+  "label": "Caravan faith (NW Bēsadō, worldwide)",
+  "followers_M": 217.4,
+  "majority_regions": 4353,
+  "continents": {
+   "Bēsadō": 0.54,
+   "Ēkudō": 0.43,
+   "Nuzudō": 0.03
+  },
+  "branches_M": {
+   "Homeland caravan faith": 38.7,
+   "Old steppe dreamers and star-reckoners": 21.4,
+   "North-west coast ancestor ladder": 15.0,
+   "Northwestern Ēkudō caravan faith": 11.2,
+   "Northern Ēkudō caravan faith": 5.0,
+   "Southern trade-city caravan faith": 4.4,
+   "Witness and oath faith": 1.4,
+   "Frontier caravan faith of the west": 0.7
+  },
+  "top_polities": [
+   14,
+   3,
+   55,
+   58,
+   63,
+   72,
+   73,
+   84
+  ]
+ },
+ "H": {
+  "label": "Custody faiths (equatorial Bēsadō)",
+  "followers_M": 45.7,
+  "majority_regions": 581,
+  "continents": {
+   "Bēsadō": 1.0
+  },
+  "branches_M": {
+   "Eastern dream readers and memory schools": 16.0,
+   "Charnel faith (the kept dead)": 13.3,
+   "Dream readers of the uplands": 6.6
+  },
+  "top_polities": [
+   57,
+   46,
+   77,
+   27,
+   159,
+   97,
+   12
+  ]
+ },
+ "I": {
+  "label": "Southern contemplatives (SE Bēsadō)",
+  "followers_M": 84.0,
+  "majority_regions": 1586,
+  "continents": {
+   "Bēsadō": 1.0
+  },
+  "branches_M": {
+   "Dissolution contemplatives, east": 30.3,
+   "Dissolution contemplatives, west": 27.9,
+   "Steppe diviners and city-powers": 20.8
+  },
+  "top_polities": [
+   31,
+   52,
+   60,
+   56,
+   64,
+   67,
+   35,
+   100
+  ]
+ },
+ "J": {
+  "label": "Selidōn faiths (Selidō)",
+  "followers_M": 173.9,
+  "majority_regions": 1946,
+  "continents": {
+   "Selidō": 0.89,
+   "Bēsadō": 0.08,
+   "Ēkudō": 0.03
+  },
+  "branches_M": {
+   "Ancestor-state cult, east": 49.6,
+   "Ancestor-state cult, west": 47.0,
+   "Mask-feeders of the centre, west": 21.1,
+   "Clean-death schools of the south": 20.2,
+   "Mask-feeders of the centre, east": 17.9
+  },
+  "top_polities": [
+   4,
+   13,
+   30,
+   41,
+   44,
+   35,
+   82,
+   29
+  ]
+ },
+ "K": {
+  "label": "Sea faiths (central sea and islands)",
+  "followers_M": 34.1,
+  "majority_regions": 1074,
+  "continents": {
+   "Nuzudō": 0.57,
+   "Ēkudō": 0.27,
+   "Bēsadō": 0.16
+  },
+  "branches_M": {
+   "Storm-oath brotherhood": 15.7,
+   "Sea-lane cult": 2.6,
+   "Eclipse-hour and millenarians": 0.9
+  },
+  "top_polities": [
+   12,
+   33,
+   17,
+   105,
+   53,
+   39
+  ]
+ },
+ "N-gulikhe": {
+  "label": "Gulikhē ways",
+  "followers_M": 78.9,
+  "majority_regions": 799,
+  "continents": {
+   "Ēkudō": 1.0
+  },
+  "branches_M": {
+   "Gulikhē ways, unmixed": 52.8,
+   "Gulikhē ways, with E": 17.7,
+   "Gulikhē ways, with G": 5.0,
+   "Gulikhē ways, with C": 1.0,
+   "Gulikhē ways, with N-alakapkhe": 0.5,
+   "Gulikhē ways, with N-nahkhe": 0.2,
+   "Gulikhē ways, with B": 0.1,
+   "Gulikhē ways, with A": 0.0
+  },
+  "top_polities": [
+   8,
+   37,
+   109,
+   116,
+   92,
+   124
+  ]
+ },
+ "N-berkapkhe": {
+  "label": "Berkapkhē ways",
+  "followers_M": 66.1,
+  "majority_regions": 393,
+  "continents": {
+   "Ēkudō": 0.99
+  },
+  "branches_M": {
+   "Berkapkhē ways, unmixed": 35.3,
+   "Berkapkhē ways, with A": 24.0,
+   "Berkapkhē ways, with G": 6.5,
+   "Berkapkhē ways, with K": 0.3
+  },
+  "top_polities": [
+   7,
+   19,
+   21,
+   83,
+   115,
+   136,
+   144,
+   54
+  ]
+ },
+ "N-nukhkhe": {
+  "label": "Nukhkhē ways",
+  "followers_M": 56.7,
+  "majority_regions": 675,
+  "continents": {
+   "Bēsadō": 1.0
+  },
+  "branches_M": {
+   "Nukhkhē lineage 1 (4, -125)": 32.0,
+   "Nukhkhē lineage 2 (-10, -83)": 15.3,
+   "Nukhkhē lineage 3 (2, -106)": 9.2
+  },
+  "top_polities": [
+   15,
+   104,
+   11,
+   22,
+   73,
+   14,
+   63,
+   10
+  ]
+ },
+ "N-nahkhe": {
+  "label": "Nahkhē ways",
+  "followers_M": 53.6,
+  "majority_regions": 1077,
+  "continents": {
+   "Ēkudō": 1.0
+  },
+  "branches_M": {
+   "Nahkhē ways, unmixed": 37.6,
+   "Nahkhē ways, with B": 10.7,
+   "Nahkhē ways, with G": 1.9,
+   "Nahkhē ways, with C": 1.4,
+   "Nahkhē ways, with A": 0.5,
+   "Nahkhē ways, with E": 0.3,
+   "Nahkhē ways, with N-gulikhe": 0.2,
+   "Nahkhē ways, with F": 0.1,
+   "Nahkhē ways, with N-mulpik": 0.1,
+   "Nahkhē ways, with D": 0.1,
+   "Nahkhē ways, with J": 0.0
+  },
+  "top_polities": [
+   38,
+   3,
+   23,
+   1,
+   69,
+   103,
+   126,
+   128
+  ]
+ },
+ "N-hirkhe": {
+  "label": "Hirkhē ways",
+  "followers_M": 53.9,
+  "majority_regions": 1910,
+  "continents": {
+   "Bēsadō": 1.0
+  },
+  "branches_M": {
+   "Hirkhē lineage 1 (-5, -63)": 41.4,
+   "Hirkhē lineage 2 (-32, -45)": 8.2
+  },
+  "top_polities": [
+   27,
+   43,
+   113,
+   142,
+   145,
+   56,
+   167,
+   117
+  ]
+ },
+ "N-hunkhe": {
+  "label": "Hunkhē ways",
+  "followers_M": 49.9,
+  "majority_regions": 533,
+  "continents": {
+   "Bēsadō": 1.0
+  },
+  "branches_M": {
+   "Hunkhē ways, unmixed": 30.1,
+   "Hunkhē ways, with N-hirkhe": 2.0,
+   "Hunkhē ways, with H": 1.6,
+   "Hunkhē ways, with G": 1.2,
+   "Hunkhē ways, with F": 0.1,
+   "Hunkhē ways, with N-nukhkhe": 0.0,
+   "Hunkhē ways, with I": 0.0
+  },
+  "top_polities": [
+   43,
+   66,
+   27,
+   11
+  ]
+ },
+ "N-alakapkhe": {
+  "label": "Alakapkhē ways",
+  "followers_M": 34.3,
+  "majority_regions": 391,
+  "continents": {
+   "Ēkudō": 1.0
+  },
+  "branches_M": {
+   "Alakapkhē lineage 1 (-0, 94)": 26.1,
+   "Alakapkhē lineage 2 (-20, 77)": 6.8
+  },
+  "top_polities": [
+   42,
+   9,
+   154,
+   171,
+   174,
+   175,
+   178
+  ]
+ },
+ "N-lamhankhe": {
+  "label": "Lamhankhē ways",
+  "followers_M": 20.0,
+  "majority_regions": 12,
+  "continents": {
+   "Ēkudō": 0.99,
+   "Nuzudō": 0.01
+  },
+  "branches_M": {
+   "Lamhankhē lineage 1 (52, 22)": 0.1,
+   "Lamhankhē lineage 2 (53, 57)": 0.0
+  },
+  "top_polities": []
+ },
+ "N-hittup": {
+  "label": "Hittup ways",
+  "followers_M": 22.7,
+  "majority_regions": 532,
+  "continents": {
+   "Ēkudō": 1.0
+  },
+  "branches_M": {
+   "Hittup lineage 1 (-14, 124)": 9.0,
+   "Hittup lineage 2 (-38, 127)": 6.6
+  },
+  "top_polities": [
+   75,
+   5,
+   16,
+   48,
+   49,
+   20
+  ]
+ },
+ "N-haneinkhe": {
+  "label": "Hanëinkhē ways",
+  "followers_M": 13.8,
+  "majority_regions": 119,
+  "continents": {
+   "Bēsadō": 1.0
+  },
+  "branches_M": {
+   "Hanëinkhē ways, unmixed": 10.7,
+   "Hanëinkhē ways, with F": 1.9,
+   "Hanëinkhē ways, with G": 0.1
+  },
+  "top_polities": [
+   24,
+   129,
+   10
+  ]
+ },
+ "N-mulpik": {
+  "label": "Mulpik ways",
+  "followers_M": 10.0,
+  "majority_regions": 99,
+  "continents": {
+   "Ēkudō": 1.0
+  },
+  "branches_M": {
+   "Mulpik lineage 1 (48, 147)": 4.5,
+   "Mulpik lineage 2 (42, 142)": 3.6,
+   "Mulpik lineage 3 (51, 138)": 1.8
+  },
+  "top_polities": [
+   1,
+   125,
+   150,
+   69
+  ]
+ },
+ "N-talkhe": {
+  "label": "Talkhē ways",
+  "followers_M": 6.6,
+  "majority_regions": 285,
+  "continents": {
+   "Bēsadō": 1.0
+  },
+  "branches_M": {
+   "Talkhē ways, unmixed": 3.4,
+   "Talkhē ways, with G": 3.0
+  },
+  "top_polities": [
+   14,
+   81,
+   147
+  ]
+ },
+ "folk": {
+  "label": "Folk and local religion",
+  "followers_M": 382.0,
+  "majority_regions": 3795,
+  "continents": {
+   "Ēkudō": 0.53,
+   "Bēsadō": 0.31,
+   "Selidō": 0.08,
+   "Nuzudō": 0.07
+  },
+  "branches_M": {
+   "forest folk, Ēkudō": 12.3,
+   "forest folk, Bēsadō": 5.8,
+   "forest folk, Nuzudō": 4.6,
+   "Yappakhkhē local ways": 3.9,
+   "Dalkhē local ways": 3.9,
+   "highland folk, Bēsadō": 3.4,
+   "Alawankhē local ways": 3.2,
+   "remote folk, Ēkudō": 2.9,
+   "highland folk, Ēkudō": 2.8,
+   "Hanëkhē local ways": 2.2,
+   "Hapkap local ways": 1.7,
+   "Watsipik local ways": 1.6,
+   "herder folk, Bēsadō": 1.6,
+   "polar and tundra folk, Bēsadō": 1.3,
+   "polar and tundra folk, Ēkudō": 1.2,
+   "Mukpik local ways": 1.1,
+   "farming-village folk, Ēkudō": 1.0,
+   "polar and tundra folk, Selidō": 1.0,
+   "oasis folk, Ēkudō": 0.9,
+   "farming-village folk, Bēsadō": 0.8,
+   "Gawipakh local ways": 0.8,
+   "remote folk, Bēsadō": 0.7,
+   "Pumiin local ways": 0.5,
+   "herder folk, Ēkudō": 0.4,
+   "herder folk, Selidō": 0.4,
+   "herder folk, Nuzudō": 0.3,
+   "Hanëgawi local ways": 0.3,
+   "Senahip local ways": 0.3,
+   "Gordër local ways": 0.3,
+   "Gawikhē local ways": 0.2,
+   "Talin local ways": 0.2,
+   "farming-village folk, Selidō": 0.2,
+   "polar and tundra folk, Nuzudō": 0.1,
+   "remote folk, Selidō": 0.1,
+   "remote folk, Nuzudō": 0.0,
+   "island folk, Bēsadō": 0.0,
+   "fisher folk, Ēkudō": 0.0,
+   "highland folk, Nuzudō": 0.0,
+   "farming-village folk, Nuzudō": 0.0,
+   "island folk, Ēkudō": 0.0,
+   "Hirkhē local ways": 0.0,
+   "oasis folk, Bēsadō": 0.0,
+   "island folk, Selidō": 0.0,
+   "forest folk, Selidō": 0.0,
+   "Nahkhē local ways": 0.0,
+   "Hunkhē local ways": 0.0
+  },
+  "top_polities": [
+   12,
+   54,
+   79,
+   20,
+   46,
+   33,
+   3,
+   93
+  ]
+ },
+ "_blends": [
+  [
+   "D",
+   "E",
+   96.3
+  ],
+  [
+   "A",
+   "G",
+   78.0
+  ],
+  [
+   "C",
+   "G",
+   68.5
+  ],
+  [
+   "F",
+   "G",
+   62.7
+  ],
+  [
+   "F",
+   "J",
+   47.9
+  ],
+  [
+   "A",
+   "N-lamhankhe",
+   40.8
+  ],
+  [
+   "A",
+   "D",
+   22.5
+  ],
+  [
+   "H",
+   "N-hunkhe",
+   19.6
+  ],
+  [
+   "E",
+   "N-gulikhe",
+   19.0
+  ],
+  [
+   "E",
+   "N-hittup",
+   18.6
+  ],
+  [
+   "A",
+   "C",
+   18.0
+  ],
+  [
+   "A",
+   "K",
+   16.6
+  ],
+  [
+   "G",
+   "N-lamhankhe",
+   13.7
+  ],
+  [
+   "B",
+   "N-nahkhe",
+   11.9
+  ],
+  [
+   "N-hirkhe",
+   "N-hunkhe",
+   9.9
+  ],
+  [
+   "G",
+   "N-hunkhe",
+   5.4
+  ],
+  [
+   "D",
+   "N-alakapkhe",
+   5.2
+  ],
+  [
+   "G",
+   "H",
+   4.7
+  ],
+  [
+   "I",
+   "N-hirkhe",
+   3.8
+  ],
+  [
+   "B",
+   "C",
+   3.7
+  ],
+  [
+   "E",
+   "F",
+   3.3
+  ],
+  [
+   "F",
+   "N-nukhkhe",
+   3.0
+  ],
+  [
+   "G",
+   "N-talkhe",
+   2.7
+  ],
+  [
+   "F",
+   "N-hunkhe",
+   2.6
+  ],
+  [
+   "G",
+   "N-gulikhe",
+   2.2
+  ],
+  [
+   "A",
+   "I",
+   1.7
+  ],
+  [
+   "F",
+   "N-haneinkhe",
+   1.7
+  ],
+  [
+   "A",
+   "N-berkapkhe",
+   1.7
+  ],
+  [
+   "A",
+   "B",
+   1.6
+  ],
+  [
+   "B",
+   "G",
+   1.5
+  ],
+  [
+   "G",
+   "N-nukhkhe",
+   1.3
+  ],
+  [
+   "N-alakapkhe",
+   "N-gulikhe",
+   1.2
+  ],
+  [
+   "K",
+   "N-lamhankhe",
+   1.2
+  ],
+  [
+   "C",
+   "N-gulikhe",
+   1.1
+  ],
+  [
+   "G",
+   "N-hirkhe",
+   1.1
+  ],
+  [
+   "G",
+   "K",
+   1.1
+  ],
+  [
+   "B",
+   "F",
+   1.0
+  ],
+  [
+   "G",
+   "N-nahkhe",
+   1.0
+  ],
+  [
+   "H",
+   "N-hirkhe",
+   1.0
+  ],
+  [
+   "A",
+   "N-nahkhe",
+   0.8
+  ]
+ ],
+ "_world": {
+  "pop_M": 2500.0,
+  "folk_M": 382.0,
+  "folk_majority_pop_M": 103.4,
+  "blend_regions": 7667,
+  "blend_pop_M": 608.1
+ }
+}
