@@ -1,0 +1,98 @@
+# State review: workflow
+
+The author's plan for reviewing every state and writing its article, set on 2026-12-20. Proposed
+changes from the main session are marked **(proposed)** until the author approves them.
+
+## Order
+
+- Go through the states one at a time, in order of size (largest first).
+- **(proposed)** Instead, go by *cluster*: a great power with its vassals, colonies, protectorates
+  and neighbours, then the next cluster, in order of cluster size. Start with one pilot state to
+  settle the template before the rest.
+- After all states: the stateless religions; then stateless land only where cities or towns need
+  names.
+
+## For each state, review and decide
+
+1. **History.** General features and rough ideas to build on later; a third pass will flesh out
+   all histories in detail.
+2. **Geography.** Land, rivers, climate, and the major cities. City names go to the conlang
+   session (see *Names*).
+3. **Society**, with subsections in this order when split (larger states, or where a part
+   matters most):
+   - Government and politics, including national symbols;
+   - Economy;
+   - Technology;
+   - Military.
+4. **Demographics.**
+   - Peoples (from the data).
+   - Languages: include the conlang information. If the present-day languages do not exist yet,
+     the conlang session creates them.
+   - Religion: review each religion critically and change it if needed, with the religions
+     session. In the article, a summary of the religious make-up, with a short description of each
+     religion and any local adaptation.
+5. **Culture**, as one section for small states or with subsections in this order:
+   - Daily life: food, dress, housing, routines, education, agriculture, and so on;
+   - Holidays and traditions;
+   - Arts;
+   - Sports.
+
+When everything about the state is discussed and changed, update all the articles it touches.
+
+## Then its cities
+
+After the state: its largest city and its other cities (towns later). Flesh each out so it feels
+lived in.
+
+## Names
+
+- City etymologies should vary widely: features of the land or location; names left over from
+  older languages of the region; qualities the city aspires to (like Chang'an, "everlasting
+  peace"); people; gods; anything else.
+- No English proper names. Refer to places, states, peoples and religions by their own names.
+
+## Spirit
+
+- Draw on the whole range of human cultures, so the world feels more diverse than the real one.
+  Avoid anglocentric, eurocentric and orientalist defaults, and stereotypical high fantasy.
+- The world should feel exciting, explorable, and full of interesting things.
+
+## Review rule
+
+The author reads everything lore-like before it is committed officially, including what already
+exists for religions. Everything is open to change: a religion the author dislikes may be rebuilt.
+
+## Proposed additions (pending approval)
+
+- **Foundations first.** Before the first state, set:
+  - a world technology baseline;
+  - conventions for currencies, measures and titles;
+  - a rough history frame per region, built from the fallen empires, the era table and the
+    spread of religions.
+- **Freeze the state data.** No more reruns of Stage 14, so polity codes and borders stay fixed.
+  Any deliberate change goes into an overrides file that the pipeline applies, so that a rerun
+  cannot undo it.
+- **Depth by tier.**
+  - Great powers get full articles with subsections.
+  - Mid-sized states get standard articles.
+  - Small states, colonies and city-states get short articles with combined sections.
+  - Zones are written within their cluster.
+- **Infobox and etymology.**
+  - Every article opens with an infobox: endonym, capital, languages, religion, government,
+    population, area, currency and demonym.
+  - Every article has a name/etymology section.
+  - Government and politics includes foreign relations.
+- **Language before naming.** The conlang session builds a cluster's present-day languages before
+  any of its cities are named.
+- **Religions in their homeland.** A great tradition is reviewed as a whole when its homeland
+  state comes up, not piecemeal state by state.
+- **Drafts committed as drafts.**
+  - Drafts go to `planning/state-review/drafts/` and are committed there, because this container
+    is temporary and uncommitted work can be lost.
+  - Nothing moves into `encyclopedia/` until the author approves it.
+  - Each state comes as one dossier: the data, the proposed lore, and a list of open decisions.
+- **A customs ledger.** `planning/state-review/customs-ledger.md` logs every distinctive custom,
+  food, holiday, sport, symbol and naming pattern used, with its real-world inspirations. This
+  avoids repeats and keeps the range of inspirations wide.
+- **City caps.** A great power's cities are fleshed out to a set number; the rest get gazetteer
+  lines until the towns pass.
