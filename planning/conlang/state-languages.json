@@ -396,11 +396,10 @@
    "code": 22,
    "state_language": "2.1.1",
    "regime": [
-    8,
     3
    ],
-   "court": "2.1.1; the mages' council deliberates and minutes in Retachiw",
-   "chancery": "Retachiw for council decrees; old Family 2 (court tongue of Fallen empire 2) for titles, seals, coin legends",
+   "court": "2.1.1",
+   "chancery": "2.1.1 for ordinary acts; the mages' decrees, titles and seals in the old Family 2 register of Fallen empire 2",
    "law_courts": "2.1.1",
    "learning": "Retachiw",
    "recognised": [
@@ -664,11 +663,10 @@
    "code": 39,
    "state_language": "1.1.4",
    "regime": [
-    4,
-    8
+    4
    ],
    "court": "two crowns: 1.1.4 and 6.2.4",
-   "chancery": "joint acts and council minutes in Retachiw; each crown's acts in its own tongue",
+   "chancery": "paired 1.1.4 and 6.2.4 copies, binding only together",
    "law_courts": "each crown's tongue",
    "liturgy": "Tradition 68 rites spoken in 6.2.4, unwritten",
    "learning": "Retachiw",
@@ -940,14 +938,14 @@
    "code": 57,
    "state_language": "8.1.2",
    "regime": [
-    8,
+    4,
     11
    ],
-   "court": "8.1.2 among the academy masters; Retachiw in their disputations.",
-   "chancery": "The weave. Laws are drafted in Retachiw and 8.1.2, then woven into tapestry, and the tapestry is the law.",
+   "court": "8.1.2; Hunkhē delegates in 17.3.2 through interpreters",
+   "chancery": "the weave: laws drafted in 8.1.2 and 17.3.2, then woven",
    "law_courts": "8.1.2 and 17.3.2. Every judge must pass the weave-reading.",
    "liturgy": "Old Caravan Tongue for the sealing formula.",
-   "learning": "Retachiw.",
+   "learning": "Retachiw",
    "trade": "The lip-less trade tongue of Zone 8 in the seaports.",
    "recognised": [
     "17.3.2, 17.3.1 (Hunkhē, federated)"
@@ -1188,13 +1186,13 @@
    "code": 74,
    "state_language": "7.1.4",
    "regime": [
-    8
+    1
    ],
    "court": "7.1.4.",
-   "chancery": "Classical Retachiw for charters and for the library's own acts; 7.1.4 for local tax rolls; tribute to Polity 6 in 7.1.1.",
+   "chancery": "7.1.4; tribute to Polity 6 in 7.1.1",
    "law_courts": "7.1.4.",
    "liturgy": "Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage). The Ledger halls copy exemplars in the Old Caravan Tongue itself.",
-   "learning": "Retachiw; the state's income is copying fees. Academy candidate, first choice in this group.",
+   "learning": "Retachiw",
    "trade": "7.1.4 in its two large ports; books go out in Retachiw.",
    "recognised": [
     "7.4.2 (6–9%)"
@@ -1250,11 +1248,11 @@
    "state_language": "3.2.3",
    "regime": [
     1,
-    8
+    5
    ],
    "court": "3.2.3",
-   "chancery": "3.2.3 (Canon hand); magocratic council minutes and the glass secret in Retachiw",
-   "law_courts": "3.2.3; glass-secret trials in Retachiw",
+   "chancery": "3.2.3 in the Canon hand; council minutes in a cipher of it",
+   "law_courts": "3.2.3",
    "liturgy": "seat register",
    "learning": "Retachiw",
    "recognised": [
@@ -1326,13 +1324,12 @@
    "code": 83,
    "state_language": "11.2.1",
    "regime": [
-    12,
-    8
+    12
    ],
    "court": "11.2.1, the merchant council of astronomers.",
-   "chancery": "Council acts in 11.2.1, bound by oath. The calendar and the eclipse tables are written in Retachiw, with copies in 1.1.1 for Polity 7 and in 11.1.1 for the Berkapkhē neighbours.",
+   "chancery": "11.2.1, with sworn copies in 1.1.1 and 11.1.1 and a Retachiw copy for the academies",
    "law_courts": "11.2.1; 11.1.3 for the Thorn-Country Herders.",
-   "learning": "Retachiw for astronomy and reckoning. Academy candidate (the great observatory).",
+   "learning": "Retachiw",
    "recognised": [
     "11.1.3 (Thorn-Country Herders, 17%)"
    ],
@@ -1745,12 +1742,11 @@
    "code": 112,
    "state_language": "12.4.1",
    "regime": [
-    1,
-    8
+    1
    ],
    "court": "12.4.1",
-   "chancery": "Retachiw for laws, charters and letters abroad; 12.4.1 for local tax and harbour books",
-   "law_courts": "12.4.1, judgements recorded in Retachiw",
+   "chancery": "12.4.1; letters abroad in Retachiw",
+   "law_courts": "12.4.1",
    "learning": "Retachiw",
    "academy": false
   },
@@ -2038,11 +2034,11 @@
    "state_language": "8.2.1",
    "regime": [
     1,
-    8
+    9
    ],
    "court": "8.2.1, under the rotating crown.",
-   "chancery": "8.2.1 for its own acts. The gift rolls and pilgrims' safe-conducts are written in Retachiw.",
-   "learning": "Retachiw.",
+   "chancery": "8.2.1",
+   "learning": "Retachiw",
    "trade": "The hostel-tongues, a guild of interpreters who meet pilgrims at the harbour.",
    "academy": false
   },
@@ -2063,11 +2059,11 @@
    "code": 134,
    "state_language": "5.1.2",
    "regime": [
-    8
+    1
    ],
-   "court": "5.1.2 in speech, Retachiw in writing",
-   "chancery": "Retachiw",
-   "learning": "Retachiw at the palace school of the orphan heirs",
+   "court": "5.1.2",
+   "chancery": "5.1.2",
+   "learning": "Retachiw",
    "trade": "5.1.2",
    "academy": false
   },

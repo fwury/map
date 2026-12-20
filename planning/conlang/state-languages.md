@@ -25,7 +25,9 @@ name will be coined in.
   empire's court tongue, a scripture's language), the entry gives it a descriptive English
   name, such as "hall speech" or "the Old Throne Tongue".
 - **Retachiw** is the written language of the academies, cartography and diplomacy on both
-  Bēsadō and Ēkudō. It is no one's mother tongue. It is not the "ancient learned language"
+  Bēsadō and Ēkudō. It is no one's mother tongue. No state uses it as an official language:
+  states use it for learning and for diplomatic copies only. When the states are planned in
+  detail, one of the academy states will add it as an official academic language. It is not the "ancient learned language"
   of the pre-Gnosiclysm civilisation, which the Lamhankhē Lake Courts keep and which some
   powers and some Talkhē elders recognise.
 
@@ -35,15 +37,15 @@ Counting each kind a state combines (most states combine two):
 
 | Kind | States |
 |---|---|
-| 1 One people, one tongue | 50 |
+| 1 One people, one tongue | 52 |
 | 2 Conquest elite | 14 |
 | 3 Prestige of a fallen empire | 15 |
-| 4 Two co-equal languages | 27 |
-| 5 Many recognised, one working | 32 |
+| 4 Two co-equal languages | 28 |
+| 5 Many recognised, one working | 33 |
 | 6 Colonial | 21 |
 | 7 Liturgical state | 26 |
-| 8 Learned state (Retachiw) | 9 |
-| 9 Trade-language state | 20 |
+| 8 Learned state (Retachiw) | 0: none for now (see Conventions) |
+| 9 Trade-language state | 21 |
 | 10 No official language | 12 |
 | 11 Cross-species | 15 |
 | 12 Non-human state | 38 |
@@ -56,17 +58,17 @@ old Retachiw lake country.
 | State | Where | Why |
 |---|---|---|
 | 7 | northwest Ēkudō | The lake country itself, with the Lamhankhē Lake Courts in its core. The oldest academy. |
-| 74 | northwest Ēkudō | The library state; its chancery writes Classical Retachiw. |
+| 74 | northwest Ēkudō | The library state, which lives on copying Retachiw books. |
 | 83 | northwest Ēkudō | A Berkapkhē observatory city whose eclipse tables set its neighbours' calendars. |
 | 1 | northeast Ēkudō | The great empire of the northeast. |
 | 2 | south Ēkudō | The great maritime empire; Retachiw is used at both capitals. |
 | 8 | southeast Ēkudō | Hydraulic engineers who already chart the rivers in Retachiw. |
 | 57 | west Bēsadō | An academy state. |
-| 22 | southeast Bēsadō | A magocracy that writes its decrees in Retachiw and claims Fallen empire 2. |
+| 22 | southwest Bēsadō | A magocracy whose mages train at the academy; it claims Fallen empire 2. |
 | 10 | west Bēsadō | Its law depends on exact eclipse prediction. |
 | 14 | west Bēsadō | Keeps the Talkhē testimony archive, in correspondence with the Lake Courts. |
 
-Other states that write Retachiw (39, 78, 112, 134 and others) use it without an academy.
+The academies work in Retachiw, but none of these states governs in it. Other states use it only for learning and for diplomatic copies.
 
 ## Writing and record-keeping (proposals)
 
@@ -350,13 +352,13 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: The office of forgetting, here called 'the Unnamers', follows from the Berkapkhē bond: a binding passes to the heirs, so a name erased from the ward-registers, with its witnesses released from 'holding it in their horns', frees a whole lineage from its debts and its claims. The Wardens bind gods by their written names, and the khanate treats any written name as a handle, so writing is kept inside the precincts, in a tongue few of its people read. Its rivalry with Polity 7 is also a quarrel over the Wardens: the human empire holds the oldest precincts and their script, and this khanate holds the faith with the zeal of a convert.
 
 ### State 22: Polity 22 (kingdom, southwest Bēsadō)
-**State language:** 2.1.1 · **Regime:** 8 (learned state) + 3
-- Court: 2.1.1, except in the mages' council, which deliberates and minutes its rulings in Retachiw.
-- Chancery: two layers. Decrees of the mages' council are written in Retachiw. Titles, seals, coin legends and the king's style are in an old form of Family 2, the court tongue of Fallen empire 2, which the kingdom claims to continue.
+**State language:** 2.1.1 · **Regime:** 3 (prestige of a fallen empire)
+- Court: 2.1.1, in the mages' council as everywhere else.
+- Chancery: two layers. Ordinary acts are in 2.1.1. Decrees of the mages' council, titles, seals, coin legends and the king's style are in an old form of Family 2, the court tongue of Fallen empire 2, which the kingdom claims to continue.
 - Law-courts: 2.1.1.
-- Learning: Retachiw; academy candidate.
+- Learning: Retachiw, at the academy; the mages are trained there, but the state does not govern in it.
 - Recognised: 19.1.3, the speech of the Nukhkhē harbour guild-towns and Ash-Isle commons, whose guild masters sit in the guild parliament and may address it in their own tongue through a sworn **guild-crier**.
-- Note: The core is 98 % 2.1.1, so the people's tongue is not in question. A magocracy that trains its rulers at the academies puts Retachiw above it: a council ruling stands in Retachiw, and the parliament of guild masters, who mostly cannot read it, hears it read out in 2.1.1 by a **council-reader**. The guild masters resent that the law is written in a language none of them was born to. The old imperial register is kept for dignity: it holds the claim to Fallen empire 2 (fell about 2,800 years ago), which four of its rivals and neighbours also claim.
+- Note: The core is 98 % 2.1.1, so the people's tongue is not in question. The magocracy rules in the old imperial register to make its claim on Fallen empire 2 (fell about 2,800 years ago), which four of its rivals and neighbours also claim. The parliament of guild masters, who mostly cannot read the old register, hears each decree read out in 2.1.1 by a **council-reader**, and resents that the law is written in a form none of them was born to. The academy in the capital trains the mages, and its scholars are the kingdom's diplomats, but Retachiw stays the academy's language, not the crown's.
 
 ### State 23: Polity 23 (great kingdom, east Ēkudō)
 **State language:** 3.4.1 · **Regime:** 4 (two co-equal languages) + 9
@@ -509,14 +511,14 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Settled: 14.1.1 (core 65 %, capital 91 %); this document supersedes the pipeline's Family 18.
 
 ### State 39: Polity 39 (dual kingdom, southwest Ēkudō)
-**State language:** 1.1.4 · **Regime:** 4 (two co-equal) + 8 (learned state)
+**State language:** 1.1.4 · **Regime:** 4 (two co-equal)
 - Court: two crowns, 1.1.4 and 6.2.4.
-- Chancery: the magocratic council keeps its minutes and issues joint acts in Retachiw, which belongs to neither crown. Each crown issues its own acts in its own tongue.
+- Chancery: every joint act of the magocratic council is issued in paired copies, 1.1.4 and 6.2.4, written side by side on one sheet by a **pair-clerk** and binding only together. Each crown issues its own acts in its own tongue.
 - Law-courts: in each crown's tongue.
 - Liturgy: Tradition 68 (mystery initiation) has no written liturgy. Its rites are spoken in 6.2.4, the language of the faith's homeland.
-- Learning: Retachiw.
+- Learning: Retachiw, for the council's thaumaturgists.
 - Recognised: 6.2.5.
-- Note: The core is 94 % 1.1.4, but a quarter of the kingdom speaks branch 6.2 (6.2.4 16 %, 6.2.5 9 %), so the second crown is real. The theocracy's own faith comes from the 6.2.4 half, which gives the smaller crown the holier tongue. A magocratic council of academy-trained thaumaturgists is the natural place for Retachiw, and the council writes in it to stay neutral between the crowns. When the ruler serves the poorest at table, the custom is to speak the guest's tongue.
+- Note: The core is 94 % 1.1.4, but a quarter of the kingdom speaks branch 6.2 (6.2.4 16 %, 6.2.5 9 %), so the second crown is real. The theocracy's own faith comes from the 6.2.4 half, which gives the smaller crown the holier tongue. The council keeps the two crowns level by never choosing between them: a joint act with one column missing is void. When the ruler serves the poorest at table, the custom is to speak the guest's tongue.
 
 ### State 40: Polity 40 (dual kingdom, south Ēkudō)
 **State language:** 6.3.2 · **Regime:** 4 (two co-equal)
@@ -668,16 +670,15 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: A theocracy of the contemplative school governs in its scriptures' language, an old form of Family 20, though the capital speaks 13.1.2 (91 %). Because 20.1.1 speakers (36 % of the core) find the sacred tongue half-familiar, they fill the monasteries and the chancery out of proportion, and Family 13 families complain that the clergy is a Family 20 caste. Exile is the heaviest sentence, pronounced in the sacred tongue as a formula of "unbinding". The colonies of exiles abroad keep 13.1.2 and some keep the formula.
 
 ### State 57: Polity 57 (federation of peoples, central Bēsadō)
-**State language:** 8.1.2 · **Regime:** 8 (learned state) + 11
-- Court: 8.1.2 among the academy masters; Retachiw in their disputations.
-- Chancery: The weave. Laws are drafted in Retachiw and 8.1.2, then woven into tapestry, and the tapestry is the law.
+**State language:** 8.1.2 · **Regime:** 4 (two co-equal) + 11 (cross-species)
+- Court: 8.1.2 among the academy masters; Hunkhē delegates speak 17.3.2 through sworn interpreters.
+- Chancery: The weave. Laws are drafted in 8.1.2 and 17.3.2, then woven into tapestry, and the tapestry is the law.
 - Law-courts: 8.1.2 and 17.3.2. Every judge must pass the weave-reading.
 - Liturgy: Old Caravan Tongue for the sealing formula.
-- Learning: Retachiw.
+- Learning: Retachiw, at the academy.
 - Trade: The lip-less trade tongue of Zone 8 in the seaports.
-- Recognised: 17.3.2, 17.3.1 (Hunkhē, federated)
-- Academy candidate: yes
-- Note: A federation of humans (8.1.2, 92 % of the core) and Hunkhē (17.3.2 and 17.3.1, 12 % of the whole) governed by an academy. Hunkhē cannot say p, b or m, and their own languages use sounds humans hear poorly, so the federation trusts no spoken law. Its laws are woven, the one record both peoples read equally, by eye and by hand. The Hunkhē say they also read the dyes by scent, which human judges cannot. Retachiw is the academy's working language above both peoples. It is a strong academy candidate.
+- Recognised: 17.3.2, 17.3.1 (Hunkhē, federated).
+- Note: A federation of humans (8.1.2, 92 % of the core) and Hunkhē (17.3.2 and 17.3.1, 12 % of the whole) governed by an academy. Hunkhē cannot say p, b or m, and their own languages use sounds humans hear poorly, so the federation trusts no spoken law. Its laws are woven, the one record both peoples read equally, by eye and by hand. The Hunkhē say they also read the dyes by scent, which human judges cannot. The academy's masters work in Retachiw among themselves, but they govern in the federation's two tongues.
 
 ### State 58: Polity 58 (colonial province, northwest Bēsadō)
 **State language:** 7.1.1 · **Regime:** 6 (colonial)
@@ -816,15 +817,15 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: A federation of humans (8.2.2, 76 % of the core) and Nukhkhē (19.1.2 and 19.1.1, 23 % of the core, 24 % of its people), with both tongues equal in council and chancery. Its pride is that every child is schooled at the state's expense, each in their own tongue: in a short-lived people (Nukhkhē are grown at ten) the schools have to start early and finish fast, and they are why the federation reads and writes in both tongues. Its protector, Polity 2 (south Ēkudō, core 4.1.1), keeps masked officials known only by their office. They speak 4.1.1 (3 % of the 234k capital) and deal with the federation through the federation's own interpreters, so that no unmasked person need learn their names.
 
 ### State 74: Polity 74 (kingdom, northwest Ēkudō)
-**State language:** 7.1.4 · **Regime:** 8 (learned)
+**State language:** 7.1.4 · **Regime:** 1 (one people, one tongue)
 - Court: 7.1.4.
-- Chancery: Classical Retachiw for charters and for the library's own acts; 7.1.4 for local tax rolls; tribute to Polity 6 in 7.1.1.
+- Chancery: 7.1.4 for charters, the library's own acts and tax rolls; tribute to Polity 6 in 7.1.1.
 - Law-courts: 7.1.4.
 - Liturgy: Caravan faith: Old Caravan Tongue for the sealing formula only, terms in the vernacular (the Counting-House usage). The Ledger halls copy exemplars in the Old Caravan Tongue itself.
-- Learning: Retachiw; the state's income is copying fees. Academy candidate, first choice in this group.
-- Trade: 7.1.4 in its two large ports; books go out in Retachiw.
-- Recognised: 7.4.2 (6–9%).
-- Note: A library state lives on copying, and what the world pays to have copied is Retachiw (for the academies, cartographers and chanceries) and Ledger exemplars in the Old Caravan Tongue (for the caravan registries). So the state puts Retachiw above its own 7.1.4: its charters, its catalogues and its oath of office are in Retachiw. The faith holds that a corrupted copy changes the god, so the Ledger copyists count errors as damage and are fined by the line. The 319k seaport is the obvious seat for an academy.
+- Learning: Retachiw; the state's income is copying fees.
+- Trade: 7.1.4 in its two large ports; books go out in Retachiw and the Old Caravan Tongue.
+- Recognised: 7.4.2 (6–9 %).
+- Note: A library state lives on copying, and what the world pays to have copied is Retachiw (for the academies, cartographers and chanceries) and Ledger exemplars in the Old Caravan Tongue (for the caravan registries). Its copyists write both all day, but the kingdom itself governs in 7.1.4, and its catalogues are in 7.1.4 with Retachiw titles. The faith holds that a corrupted copy changes the god, so the Ledger copyists count errors as damage and are fined by the line.
 
 ### State 75: Polity 75 (pastoral confederation, southeast Ēkudō)
 **State language:** 23.2.1 · **Regime:** 12 (non-human state) + 4
@@ -852,15 +853,14 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: The kingdom is 100 % 1.4.1, and its sacrificial temple cult (Tradition 49) worships in that same tongue. The great chain is where language matters. Every ship pays to pass, the protector's clerks count the dues in 4.1.1, and the pidgin of the toll-boats is the first speech a foreign captain hears. Townsmen joke that the chain has its own language and the king does not speak it.
 
 ### State 78: Polity 78 (kingdom, northeast Ēkudō)
-**State language:** 3.2.3 · **Regime:** 1 + 8 (learned state)
+**State language:** 3.2.3 · **Regime:** 1 (one people, one tongue) + 5
 - Court: 3.2.3.
-- Chancery: laws and charters in 3.2.3, in the Canon hand. The magocratic council keeps its minutes and the glass secret in Retachiw, so that no glassworker can read them.
-- Law-courts: 3.2.3. Trials for betraying the glass secret are held in Retachiw before the council.
+- Chancery: laws and charters in 3.2.3, in the Canon hand. The magocratic council keeps its minutes in 3.2.3, in a cipher of the Canon hand that only councillors are taught.
+- Law-courts: 3.2.3; trials for betraying the glass secret are held in closed session before the council.
 - Liturgy: seat register (Tradition 13).
-- Learning: Retachiw.
+- Learning: Retachiw, for the council's thaumaturgists.
 - Recognised: 3.2.1 (33 % whole), as a minority right of long standing.
-- Note: The kingdom speaks 3.2.3 (core 65 %, capital 94 %). Its real power, the magocratic council, works in the academies' language, and that choice is part of how the glass secret is guarded: the formulas exist only in Retachiw, and the master glassmakers learn them by heart as Retachiw chants, without knowing their meaning. Learning Retachiw outside the council's licence is a crime.
-- Academy candidate: possible (a magocratic court with a reason to keep scholars).
+- Note: The kingdom speaks 3.2.3 (core 65 %, capital 94 %). Its real power, the magocratic council, guards the glass secret by keeping the formulas out of any language a glassworker can read: they are held as Retachiw chants that the master glassmakers learn by heart without knowing their meaning. Teaching Retachiw to a glassworker outside the council's licence is a crime.
 
 ### State 79: Polity 79 (kingdom, southeast Ēkudō)
 **State language:** 45.1.1 · **Regime:** 4 (two co-equal)
@@ -898,13 +898,13 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: A 2.2.2 kingdom of divers and merchants, vassal of Polity 4 (2.2.1, a close sister, so the overlord's officials need no interpreter). It follows the ancestor-state cult of Family 5 country, so its kings' ancestors are addressed in a foreign sacred tongue that the priests learn by rote, a source of quiet pride and some jokes. The pearl divers who form its senate vote by the divers' hand-signs they use under water, and the clerk records the signs in 2.2.2.
 
 ### State 83: Polity 83 (Berkapkhē red city, northwest Ēkudō)
-**State language:** 11.2.1 · **Regime:** 12 (non-human) + 8 (learned)
+**State language:** 11.2.1 · **Regime:** 12 (non-human)
 - Court: 11.2.1, the merchant council of astronomers.
-- Chancery: Council acts in 11.2.1, bound by oath. The calendar and the eclipse tables are written in Retachiw, with copies in 1.1.1 for Polity 7 and in 11.1.1 for the Berkapkhē neighbours.
+- Chancery: council acts in 11.2.1, bound by oath. The calendar and the eclipse tables are published in 11.2.1, with sworn copies in 1.1.1 for Polity 7 and in 11.1.1 for the Berkapkhē neighbours, and a Retachiw copy for the academies.
 - Law-courts: 11.2.1; 11.1.3 for the Thorn-Country Herders.
-- Learning: Retachiw for astronomy and reckoning. Academy candidate (the great observatory).
-- Recognised: 11.1.3 (Thorn-Country Herders, 17%).
-- Note: A Berkapkhē city with a human-sized reach: its observatory sets its neighbours' calendar, and the Wardens' ward-calendar depends on eclipse predictions. A calendar has to be read by everyone, so the astronomers publish it in Retachiw, the neutral learned tongue, and swear to it in 11.2.1. The oldest Berkapkhē words for star and reckoning are Lake Court learned words, and the astronomers like to say that their craft came from the same teachers as Retachiw's.
+- Learning: Retachiw for astronomy and reckoning, at the observatory's academy.
+- Recognised: 11.1.3 (Thorn-Country Herders, 17 %).
+- Note: A Berkapkhē city with a human-sized reach: its observatory sets its neighbours' calendar, and the Wardens' ward-calendar depends on its eclipse predictions. The calendar is sworn in 11.2.1 and copied into each client's tongue, so every client can hold the city to its oath in its own words. The oldest Berkapkhē words for star and reckoning are Lake Court learned words, and the astronomers like to say that their craft came from the same teachers as Retachiw's.
 - Settled (religions session): The observatory city patronises several faiths and is the Wardens' contractor for eclipse dates, not a believer; the Wardens' Berkapkhē state is 21. (From the religions session's reconciliation, pending the author's review.)
 
 ### State 84: Polity 84 (kingdom, northwest Ēkudō)
@@ -1138,12 +1138,12 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: The guild city is human-speaking, while the Nahkhē of the Coral-Tower peoples hold the coast and are the majority of the state. Each heir is raised at a neighbour's court, so the city's rulers come home speaking a foreign court tongue as well as their own, and are given a "home-speaker" to relearn the city's ways. The state's name follows the city and the pipeline (Family 3); the Nahkhē have their own name for it.
 
 ### State 112: Polity 112 (city-state, southeast Ēkudō)
-**State language:** 12.4.1 · **Regime:** 1 + 8 (learned state)
+**State language:** 12.4.1 · **Regime:** 1 (one people, one tongue)
 - Court: 12.4.1 (100 %).
-- Chancery: Retachiw for all laws, charters and letters abroad; 12.4.1 for local tax and harbour books.
-- Law-courts: 12.4.1, with judgements recorded in Retachiw.
-- Learning: Retachiw.
-- Note: A city of one tongue that no neighbour recognises. Since a neighbour's clerk will not accept a letter from a "king" whom that clerk does not recognise, the city writes everything abroad in Retachiw, whose formal letters are addressed from office to office and need no titles, and it hires academy-trained clerks to run its harbour. Good government by trained clerks is the city's answer to non-recognition, and its record-keeping is admired in the ports that will not admit it exists.
+- Chancery: 12.4.1 for laws, charters and harbour books; letters abroad go out in Retachiw, the ordinary language of diplomacy.
+- Law-courts: 12.4.1.
+- Learning: Retachiw, for its academy-trained harbour clerks.
+- Note: A city of one tongue that no neighbour recognises. A neighbour's clerk will not accept a letter from a "king" whom that clerk does not recognise, so the city writes abroad in Retachiw's formal style, which addresses office to office and needs no titles. It hires academy-trained clerks to run its harbour. Good government by trained clerks is the city's answer to non-recognition, and its record-keeping is admired in the ports that will not admit it exists.
 
 ### State 113: Polity 113 (Hirkhē forge principality, east Bēsadō)
 **State language:** 16.1.1 · **Regime:** 12 (non-human state) + 11
@@ -1310,12 +1310,11 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: A fifth of the city is Galkhē (19 %), the highest share of any state in the region, and every citizen must learn a craft, so the Galkhē are citizens through their guilds, chiefly of illusion-work and fine crafts. Their two tongues (58.1.3 and 58.3.1) are protected in guild charters, but they rarely come into the council themselves: door-speakers, human or half-Galkhē, speak for them at the hill-doors and in court. The working language of the republic is 5.1.1.
 
 ### State 132: Polity 132 (principality, west Bēsadō)
-**State language:** 8.2.1 · **Regime:** 1 + 8 (Retachiw as the neutral tongue)
+**State language:** 8.2.1 · **Regime:** 1 (one people, one tongue) + 9 (trade-language)
 - Court: 8.2.1, under the rotating crown.
-- Chancery: 8.2.1 for its own acts. The gift rolls and pilgrims' safe-conducts are written in Retachiw.
-- Learning: Retachiw.
-- Trade: The hostel-tongues, a guild of interpreters who meet pilgrims at the harbour.
-- Note: The principality is 100 % 8.2.1 and lives on the gifts of pilgrims of every faith. Writing a pilgrim's safe-conduct in any faith's tongue would offend the others, so it writes them in Retachiw, the tongue of no god and no people. The hostel-tongues are its largest guild after the hostel-keepers, and the rotating crown hands over the gift rolls, in Retachiw, at each turn.
+- Chancery: 8.2.1 for its own acts, the gift rolls and the pilgrims' safe-conducts.
+- Trade: the hostel-tongues, a guild of interpreters who meet pilgrims at the harbour.
+- Note: The principality is 100 % 8.2.1 and lives on the gifts of pilgrims of every faith. Writing a pilgrim's safe-conduct in any faith's tongue would offend the others, so it writes them all in 8.2.1, a tongue no god speaks, and a hostel-tongue reads each one aloud to its holder in the holder's own language. The hostel-tongues are its largest guild after the hostel-keepers, and the rotating crown hands over the gift rolls at each turn.
 
 ### State 133: Polity 133 (Nahkhē pearl house, central Ēkudō)
 **State language:** 14.1.4 · **Regime:** 12 (non-human)
@@ -1327,12 +1326,12 @@ Round 2 with the main session is settled: each entry's **Settled** line records 
 - Note: One people and one tongue (100% 14.1.4), but a Nahkhē one, and old (1,160 years). Counting the dead in the census and taxing their families for their upkeep is a caravan habit carried to its end: the dead stay on the books as open accounts, as in the Church of Closed Accounts, and the state's only real writing is that ledger.
 
 ### State 134: Polity 134 (city-state, central Selidō)
-**State language:** 5.1.2 · **Regime:** 8 (learned state)
-- Court: 5.1.2 in speech; Retachiw in writing.
-- Chancery: Retachiw.
-- Learning: Retachiw, at the palace school where the orphan heirs are raised.
+**State language:** 5.1.2 · **Regime:** 1 (one people, one tongue)
+- Court: 5.1.2.
+- Chancery: 5.1.2.
+- Learning: Retachiw beside 5.1.2 letters, at the palace school where the orphan heirs are raised.
 - Trade: 5.1.2 in its port (361,000).
-- Note: The people are entirely 5.1.2 (with 13 % Hartsapkhē, who speak it too), so the language choice here is about legitimacy, not about who speaks what. Its rulers adopt their heirs from among orphans, so the dynasty has no blood and no ancestors to appeal to, and it patronises several faiths so it has no sacred tongue either; it rules by schooling, and the school teaches Retachiw. A small academy candidate.
+- Note: The people are entirely 5.1.2 (with 13 % Hartsapkhē, who speak it too), so the language choice here is about legitimacy, not about who speaks what. Its rulers adopt their heirs from among orphans, so the dynasty has no blood and no ancestors to appeal to, and it patronises several faiths so it has no sacred tongue either. It rules by schooling: an heir is chosen by examination at the palace school, and the school's learning is the dynasty's claim.
 
 ### State 135: Polity 135 (Nahkhē pearl house, northeast Ēkudō)
 **State language:** 14.1.3 · **Regime:** 12 + 11 (cross-species)

@@ -43,7 +43,7 @@ branch as a fallback. The languages are not yet named.
    at the top, and a contact language or pidgin with the local people.
 7. **Liturgical state.** Temple realms, temple-cities and monastic realms work in the
    language of their scriptures, which may be no one's mother tongue.
-8. **Learned state.** A state that works in Retachiw, or puts it above its own tongue.
+8. **Learned state.** A state that works in Retachiw, or puts it above its own tongue. Not used for now: no state governs in Retachiw. One academy state will add it as an official academic language when the states are planned in detail.
 9. **Trade-language state.** Free ports, city-states and thalassocracies working in a
    lingua franca or a port pidgin (Sabir, Malay as trade language, Swahili).
 10. **No official language.** Confederacies, tent confederations and chiefdoms that never
