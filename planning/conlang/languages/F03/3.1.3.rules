@@ -1,0 +1,34 @@
+# Sub-branch 3.1.3 (the south: subtropical humid forest and rainforest, rice and silk country,
+# in contact with the Nahkhē coast clans and the southern branches of Family 3).
+# Proto-3.1 -> 3.1.3. Apply AFTER sound-changes/F03/3.1.rules:
+#   python3 planning/conlang/sca.py <(cat planning/conlang/sound-changes/F03/3.1.rules \
+#       planning/conlang/languages/F03/3.1.3.rules) planning/conlang/languages/F03/lexicon.tsv
+V = i e a o u ü ö ı
+FR = ü ö ı
+PL = i e u
+
+# 1. The vowels fall to the five of the coast (a e i o u), as in the Nahkhē tongues and the
+#    southern branches: ü > i, ö > e, ı > u. Harmony survives only as a habit of the prefixes.
+{FR} -> {PL}
+# 2. ł becomes plain l, š becomes s, the uvulars become velar or glottal:
+#    q > k, and ʁ (from *q between vowels) hardens to g, the only voiced stop:
+#    *łuqat > łuʁat > lugata.
+ł -> l
+š -> s
+q -> k
+ʁ -> g
+# 3. ts (from Proto-3 *č) becomes plain c, an English "ch": *üčür > ütsür > icir.
+ts -> c
+# 4. Final m and ŋ become n: *kerüm > kerin, *łaŋ > lan.
+m -> n / _#
+ŋ -> n / _#
+# 5. Echo vowel: any other final consonant takes a copy of the vowel before it, so that every
+#    word ends in a vowel or n, as Nahkhē words do: *tumaq > tumaka, *pöt > pete, *nür > niri.
+({V})(c|[^ieaoun\-# ])(?=#| ) => \1\2\1
+#    A one-consonant suffix at the end of a word takes the echo too: *teki-r* > *teki-ri*
+#    (founder), *mepi-t* > *mepi-ti* (sown), *pa-sapu-r* > *pa-sapu-ru* (never empty).
+({V})-(c|[^ieaoun\-# ])(?=#| ) => \1-\2\1
+#    (the echo vowel is unstressed; stress stays on the root's first syllable, so words now
+#    stress the antepenult: túmaka, níri.)
+# 6. Remaining ŋ (inside a word) is written ng.
+ŋ -> ng

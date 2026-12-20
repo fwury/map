@@ -1,0 +1,32 @@
+# Sub-branch 3.1.2 (the northern provinces: cool forest, taiga and forest-steppe; vassal 88).
+# Proto-3.1 -> 3.1.2. Apply AFTER sound-changes/F03/3.1.rules:
+#   python3 planning/conlang/sca.py <(cat planning/conlang/sound-changes/F03/3.1.rules \
+#       planning/conlang/languages/F03/3.1.2.rules) planning/conlang/languages/F03/lexicon.tsv
+# Hyphens mark morpheme boundaries, which the changes do not cross.
+V = i e ü ö ı a u o
+Hi = i ü u ı
+P = p t k
+
+# 1. Stress moves to the first syllable of the root, and a final high vowel (i ü u ı) after a
+#    single consonant is lost: *kipi > kip, *tsöri > söri > sör, *ołu > oł, *füri > für.
+#    It applies only at the end of a word: before a suffix (tökü-r, founder) or as the first
+#    part of a compound (söri-halpu, granary) the vowel stays.
+({V})(ts|[^{V}\-# ])[iüuı](?=#| ) => \1\2
+# 2. The voiceless stops p t k become aspirated at the end of a word (written ph th kh)
+#    and stay plain elsewhere: *kipi > kip > kiph, *pöt > pöth.
+({V}|[lrnmł]){P}(?=#| ) => \g<0>ʰ
+# 3. e is lowered to ä in every position: *tsel > säl, *ełin > äłin.
+e -> ä
+# 4. ʁ (from *q between vowels) stays a uvular fricative, written gh; after rule 1 it can end
+#    a word: *taqu > taʁu > taʁ.
+# 5. h between vowels (from *x) is kept; h before a consonant becomes x again (a harsh ch):
+#    *qoxsa > qohsa > qoxsa.
+(?<=[ieüöıauoä])h(?=[^ieüöıauoä\-# ]) => x
+
+# Spelling: ʁ is written gh, ŋ ng, ı y, š sh; aspiration ʰ is written h (ph th kh);
+# ł, ü, ö, ä and x are written as they are.
+ʁ -> gh
+ŋ -> ng
+ı -> y
+š -> sh
+ʰ -> h

@@ -1,0 +1,353 @@
+# Family 3 shared root lexicon: Proto-3 (late Proto-3 = the Old Court tongue) forms.
+# Columns: form <TAB> gloss <TAB> domain <TAB> source
+#   source: art = in the Family 3 article; tsv = in sound-changes/F03 proto.tsv or forms.tsv; new = coined here (draft)
+# Roots obey Proto-3 shape: CV/CVC syllables, no initial clusters, all vowels front (i e ü ö) or all back (ı a u o).
+# Compounds are written with a hyphen (modifier first, head last). Derived words: -q thing/result noun,
+#   -Ar/-r habitual (agent noun), -It/-t perfective (participle), -Iŋ/-ŋ future (participle).
+#
+# --- People and society ---
+xatul	person	people	art
+tumaq	man	people	art
+ełin	woman	people	art
+pötsi	child	people	art
+saxım	chief; (3.1) lord, landholder	rule	art
+kerüm	guest; (3.1) tenant	people	art
+öpür	stranger, outsider, foreigner	people	new
+tsimeŋ	a people, folk, nation	people	new
+nıqa	household, the people of one house	people	new
+tsoŋor	priest, feeder (of the gods)	faith	new
+xamur	speaker, herald; edict-reader	rule	new
+pümür	scribe, copyist	faith	new
+müše	elder (of a village)	people	new
+poxtul	warrior, soldier	rule	new
+mulaw	army, host	rule	new
+xopaq	servant, bondsman	people	new
+qınaw	smith	people	new
+kepil	herder	people	new
+sölür	trader, merchant	people	new
+xüsi	friend	people	new
+# --- Kin ---
+papu	father	kin	art
+ömi	mother	kin	art
+qosa	elder sibling	kin	art
+iłi	younger sibling	kin	art
+łaxo	grandparent, elder of the line	kin	new
+pemi	grandchild	kin	new
+quwa	ancestor, the dead of the house	kin	new
+üsün	spouse	kin	new
+tıruŋ	clan, lineage	kin	new
+xöje	heir	kin	new
+nuta	orphan, one without a house	kin	new
+# --- Body (used in landscape names) ---
+pöt	head	body	art
+qıs	eye	body	art
+xułu	ear	body	art
+ama	mouth	body	art
+tsemük	hand	body	art
+taxa	foot	body	art
+kistü	bone	body	art
+fıq	blood	body	art
+üčür	heart	body	art
+hasu	breath	body	art
+łiw	hair	body	art
+pünüs	face	body	new
+kuŋal	neck; (land) a pass	body	new
+tıpaq	back; (land) a ridge	body	new
+mürü	shoulder; (land) a spur	body	new
+# --- Land ---
+pöhü	earth	land	art
+qırtsa	stone	land	art
+xuqa	mountain	land	art
+ümük	hill	land	art
+łaqan	field	land	art
+łuqat	forest	land	art
+qomal	upland, high country	land	new
+taŋal	plain, open flat land	land	new
+hülmi	meadow, hay-land	land	new
+pułaq	marsh, fen	land	new
+nolqa	silt, river mud; delta land	land	new
+ołpa	hollow, basin, closed valley	land	new
+pečür	rift, cleft, gorge	land	new
+tuqur	cliff, crag	land	new
+kömer	coast, edge of the land	land	new
+xılma	sand, sandbank	land	new
+tsupu	cave	land	new
+nötül	valley	land	new
+xulpa	waste, heath, bare ground	land	new
+łöpe	clay	land	new
+qotsor	iron	land	new
+mölek	copper	land	new
+łiše	gold	land	new
+# --- Water ---
+ołu	water	water	art
+qaxa	river	water	art
+nür	lake	water	art
+fıra	rain	water	art
+xöt	snow	water	art
+tsiri	frost	water	art
+küf	ice	water	art
+xırtsı	stream, brook	water	new
+nüsür	well (dug well, well-spring)	water	new
+ileŋ	spring, source	water	new
+qałaŋ	waterfall, cataract	water	new
+łiŋe	cord, string; a chain (of lakes)	water	new
+kitsem	salt	water	new
+ölpü	flood	water	new
+salpu	pool, still water	water	new
+ıqur	current, the pull of a river	water	new
+# --- Sea (Nahkhē loans) ---
+tałus	sea	water	tsv
+tsuwaq	boat	water	tsv
+łołu	tide	water	tsv
+jesö	island	water	new
+nowo	bay, gulf, lagoon	water	new
+sınaw	brine, salt water	water	new
+łoqo	reef, sea rock	water	new
+tsikü	fish	animal	new
+# --- Sky and time ---
+ułaq	sun	sky	art
+möxö	the great moon; a month	sky	art
+ilüp	the small moon	sky	art
+fiłim	star	sky	art
+qułan	sky	sky	art
+xumaq	cloud	sky	art
+sixür	wind	sky	art
+pısaq	fire	sky	art
+łaj	day	time	art
+xosu	night	time	art
+füri	year	time	art
+nöšü	spring (season)	time	new
+paxu	summer	time	new
+qułta	autumn	time	new
+tsümer	winter	time	new
+łasu	dawn, morning	time	new
+pisel	dusk, evening	time	new
+kitse	today, now	time	new
+tsomu	rest, lie fallow	time	new
+# --- Directions ---
+tsanu	east	direction	new
+pöre	west	direction	new
+xüpel	north	direction	new
+taqaŋ	south	direction	new
+quntu	upstream; above	direction	new
+pursa	downstream; below	direction	new
+tsuma	middle, centre	direction	new
+pöŋi	far, beyond	direction	new
+iše	near, this side	direction	new
+# --- Plants ---
+tsorqo	tree	plant	art
+tsöri	grain	plant	art
+wilił	vine	plant	art
+sapa	oil-fruit, its oil	plant	art
+kösüm	pine, needle-tree	plant	new
+qołtu	oak	plant	new
+ülpi	birch	plant	new
+salaq	willow	plant	new
+łıqa	reed	plant	new
+ötü	grass	plant	new
+mele	flower	plant	new
+püle	leaf	plant	new
+tsöme	seed	plant	new
+xırpı	barley	plant	new
+pıłu	millet	plant	new
+čelme	wheat	plant	new
+murtsa	bean	plant	new
+tsütü	mulberry	plant	new
+qoxtu	heather-plant; the violet-leaved meadow plants	plant	new
+tsümül	moss	plant	new
+tıłqa	root	plant	new
+# --- Animals ---
+kipi	dog	animal	art
+mörčü	ox	animal	art
+saqa	cow	animal	art
+łoxo	sheep	animal	art
+tsoŋqa	pig	animal	art
+tsiwi	bird	animal	art
+qaqa	crow (Mulpik call-word)	animal	tsv
+mıla	horse	animal	new
+tüji	wolf	animal	new
+mułor	bear	animal	new
+sotsa	deer	animal	new
+tsiłek	fox	animal	new
+qoŋsa	wild boar	animal	new
+tsöpe	goat	animal	new
+qırpaw	eagle	animal	new
+łülü	crane (bird)	animal	new
+pötöl	swan	animal	new
+xısu	snake	animal	new
+tüme	bee	animal	new
+piłi	silkworm	animal	new
+ketsü	sable, fur-beast	animal	new
+upta	salmon	animal	new
+qumu	owl	animal	new
+# --- Farming and food ---
+tsöri-xalpu	granary (compound: grain-store)	farm	new
+xalpu	storehouse, granary	farm	new
+qotsıl	threshing floor	farm	new
+łamaq	furrow	farm	new
+pülük	plenty, abundance	virtue	new
+xotsa	sheaf	farm	new
+mıtsı	flour	food	new
+pöŋür	bread	food	new
+mesü	milk	food	new
+qımal	cheese	food	new
+ümil	honey	food	new
+tułqa	jar	farm	new
+sopal	table, eating-board	house	new
+kuroŋ	bowl	house	new
+pumsa	press (for wine and oil)	farm	new
+nölü	wool, fleece	farm	new
+töši	dye	farm	new
+čürüm	silk	farm	new
+tsumal	mill	farm	new
+# --- House and settlement ---
+xoŋa	house, homestead	settle	new
+łupa	door	settle	new
+seŋer	edge, rim; threshold	settle	new
+ötsel	hearth	settle	new
+tolqa	town, walled place	settle	new
+mikül	market	settle	new
+paŋur	road	settle	new
+łetsi	bridge	settle	new
+xaqo	ford	settle	new
+tsepür	wall, rampart	settle	new
+tıqar	fort, stronghold	settle	new
+nüqel	landing, harbour, port	settle	new
+pöküm	ruin, fallen walls	settle	new
+moruŋ	gate	settle	new
+sotaŋ	village	settle	new
+pirki	tower	settle	new
+qıjal	temple, god-house	faith	new
+čutsa	shrine (wayside, at a crossing)	faith	new
+# --- Rule ---
+ülük	crown, circlet	rule	new
+xoqa	rule, hold	rule	new
+tümel	sovereign, high lord	rule	new
+čiper	law	rule	new
+tüŋe	justice, right	virtue	new
+mulqı	tax, tithe	rule	new
+xılaq	seal, mark of authority	rule	new
+tsalur	throne, high seat	rule	new
+kiłer	border, boundary	rule	new
+# --- Faith and the Canon ---
+qıtsaw	god, power	faith	new
+qöŋi	spirit, small house-god	faith	new
+nimek	holy, set apart	faith	new
+iłek	white; clean, pure	colour	new
+tułuq	gift	faith	new
+pürem	blessing, favour	faith	new
+ponu	offering	faith	new
+soqo	keep, guard	faith	new
+xamuq	word	faith	new
+tsekü	read aloud	faith	new
+pümü	write, copy (by hand)	faith	new
+saŋal	scroll, book	faith	new
+pitük	letter, written sign	faith	new
+taruŋ	story, tale	faith	new
+tsoŋo	feed	faith	new
+łutsa	hunger, famine	faith	new
+kiskiq	harvest	faith	new
+tökü	set down, found	faith	new
+pajuq	feast	faith	new
+qoŋo	threshold-power's gift: a good crossing; luck	faith	new
+# --- Virtues and aspirations ---
+nümü	peace, quiet	virtue	new
+tüpü	full	quality	new
+tsapı	empty	quality	new
+paqıl	trust, pledge	virtue	new
+tsüŋür	honour, good name	virtue	new
+niwe	mercy	virtue	new
+xaŋu	wait, be patient	virtue	new
+xaŋuq	patience	virtue	new
+ükür	true	virtue	new
+ötür	strong, firm	quality	new
+# --- Qualities ---
+tsoxa	great, big	quality	new
+nüse	small	quality	new
+oxtu	old, ancient	quality	new
+pewi	new	quality	new
+fola	high	quality	new
+łıpa	deep, low	quality	new
+xolaw	long	quality	new
+paltı	wide, broad	quality	new
+čüpe	narrow	quality	new
+üjü	good	quality	new
+qatu	bad	quality	new
+xüŋe	bright, shining	colour	new
+qoru	black, dark	colour	new
+mıłaq	red	colour	new
+tsöle	yellow, grain-gold	colour	new
+nöwü	green, growing	colour	new
+qıłma	violet	colour	new
+kotsa	cold	quality	new
+püšü	warm	quality	new
+ułpa	sweet	quality	new
+tsıra	bitter, salt-tasting	quality	new
+möŋe	first	number	new
+mupu	last	number	new
+# --- Numbers ---
+tsi	one	number	tsv
+nuxu	two	number	tsv
+sili	three	number	tsv
+qaw	four	number	tsv
+fis	five	number	tsv
+łaŋ	six	number	tsv
+pöxü	seven	number	tsv
+xatsa	eight	number	tsv
+mili	nine	number	tsv
+taqu	ten	number	tsv
+ümüt	eleven	number	tsv
+qolax	twelve	number	tsv
+tsüxür	144, a dozen dozens	number	tsv
+paqa	half	number	new
+xopu	all, whole	number	new
+# --- Pronouns ---
+ni	I	pronoun	tsv
+ki	you	pronoun	tsv
+sa	he, she; that one	pronoun	tsv
+tsu	we two	pronoun	tsv
+mo	we	pronoun	tsv
+ła	they	pronoun	tsv
+# --- Verbs ---
+wal	be	verb	art
+tsel	see	verb	art
+nüŋ	hear	verb	art
+sosu	know	verb	art
+xamu	say	verb	art
+pura	eat	verb	art
+suqa	drink	verb	art
+tułu	give	verb	art
+qom	take	verb	art
+fasa	go	verb	art
+nili	come	verb	art
+tsamu	make	verb	art
+haqa	live	verb	art
+pöšü	die	verb	art
+mumu	sleep	verb	art
+mumuq	dream	verb	art
+łału	sing	verb	art
+mepi	sow	verb	art
+kiski	reap	verb	art
+qoxsa	plough	verb	art
+fürüt	grind	verb	art
+tömü	fall	verb	new
+tsiłe	shine	verb	new
+łoŋu	flow	verb	new
+kesi	cross (a river or line)	verb	new
+püte	meet, join	verb	new
+xatu	build	verb	new
+sutu	stand	verb	new
+öle	love, cherish	verb	new
+ıłtı	wash	verb	new
+lomu	fill	verb	new
+tiłe	bless	verb	new
+qaju	guard, watch	verb	new
+pala	split, divide	verb	new
+# --- Added ---
+mitse	colour, hue	colour	new
+tsulqa	realm, country	rule	new
+ümpe	name	people	new
+iłmi	silver	land	new
+püteq	meeting, confluence (from püte meet)	water	new
+qoru-łuqat	taiga ("black forest")	land	new
+qułan-mitse	sky-blue ("sky-colour")	colour	new

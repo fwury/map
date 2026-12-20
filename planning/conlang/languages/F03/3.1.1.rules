@@ -1,0 +1,52 @@
+# Sub-branch 3.1.1 (the court, army and core language of the homeland).
+# Proto-3.1 -> 3.1.1, about 2,700 years of change. Apply AFTER sound-changes/F03/3.1.rules:
+#   python3 planning/conlang/sca.py <(cat planning/conlang/sound-changes/F03/3.1.rules \
+#       planning/conlang/languages/F03/3.1.1.rules) planning/conlang/languages/F03/lexicon.tsv
+# Hyphens mark morpheme boundaries (prefixes, transparent compounds); the changes that need a
+# vowel on both sides do not cross them, as in Proto-3.1 rule 3.
+V = i e ü ö ı a u o ː
+P = p t k f
+B = b d g v
+
+# 1. Back unrounded ı merges with i (i is now neutral to harmony): *qıs > qis.
+ı -> i
+# 2. Mid front rounded ö unrounds to e (ü stays): *pöt > pet, *möhö > mehe.
+ö -> e
+# 3. w becomes v: *wilił > vilił.
+w -> v
+# 4. The uvular stop q becomes k except at the start of a root (word start or after a prefix):
+#    *tumaq > tumak, *sorqo > sorko, but qaha, qu-qom.
+(?<=[^#\- ])q => k
+# 5. Lenition: p t k f become b d g v between vowels: *xatul > hadul, *kipi > kibi, *sapa > saba.
+{P} -> {B} / {V}_{V}
+# 6. The lateral ł is voiced to plain l between vowels: *ołu > olu, *ełin > elin.
+ł -> l / {V}_{V}
+# 7. ʁ (from Proto-3 *q between vowels) merges with r, a uvular trill: *łuʁat > łurat.
+ʁ -> r
+# 8. h (from *x) is lost except at the start of a word.
+#    Between like vowels they contract to a long vowel: *qaxa > qaha > qaa.
+({V})h\1 => \1ː
+#    Before a high vowel a falling diphthong is left: *saxım > sahım > saim, *paxu > pau.
+({V})h(?=[iüu]) => \1
+#    Before another vowel the second vowel is swallowed and the first lengthened:
+#    *tsoxa > soha > soː, *łaxo > łaha > łaː.
+({V})h[eaoö] => \1ː
+#    Before a consonant or at the end of a word the vowel is lengthened: *qoxsa > qohsa > qoːsa.
+({V})h(?=[^{V}]) => \1ː
+# 9. i and ü before another vowel of the diphthongs left by rule 8 are lost, lengthening it:
+#    *sixür > sihür > siür > süːr.
+[iü](ü|e|a|u|o|i) => \1ː
+# 10. ŋ becomes n everywhere: *łaŋ > łan, *-Iŋ > -in.
+ŋ -> n
+# 11. j is lost at the start of a word before a high vowel; this is what turned the 3rd-person
+#     possessive *jI- into the linker i-/u-/ü-: *ju-łuqat > u-lhurat.
+H = i u ü
+j -> 0 / #_{H}
+
+# Spelling (romanization): ł is written lh, š is written sh, ü is written y, and a long vowel is written with
+# a following h (h is pronounced only at the start of a word, so a written h after a vowel is
+# always a length mark).
+ː -> h
+ł -> lh
+š -> sh
+ü -> y
