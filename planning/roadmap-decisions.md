@@ -59,7 +59,7 @@ polities). Nothing here is built yet; this records what was decided.
 - The distributions of peoples, language families and religions are nudged to match the states: each
   state's core peoples and languages spread a little through its provinces, provincials
   move to the capital, and the colonial empires settle their colonies. No large-scale
-  change: about 0.3 % of the world's people, 1.3 % of its speakers and 1.1 % of its
+  change: about 0.3 % of the world's people, 1.2 % of its speakers and 1.0 % of its
   faithful shift.
 
 ## Answers to the next-steps brainstorm (`next-steps.md`)

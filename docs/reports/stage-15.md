@@ -47,13 +47,13 @@ Stages 11 to 13 themselves are left as they were, and the map uses this stage's 
 
 These numbers are for the sixth version of the states (non-human peoples with their own politics).
 
-- **People shifted:** about 8.7 million, 0.3 % of the world. Most states are mainly one
+- **People shifted:** about 6.5 million, 0.3 % of the world. Most states are mainly one
   people and their cores look like their provinces, so few people change in the peoples table.
-- **Speakers shifted:** about 33 million, 1.3 % of the world. Language moves more than
+- **Speakers shifted:** about 30 million, 1.2 % of the world. Language moves more than
   ancestry, as state languages spread through provinces that speak something else.
-- **Regions whose main language family changed:** 14 of 40,577.
-- **Followers shifted:** about 29 million, 1.1 % of the world. **Regions whose main
-  tradition changed:** 238, more than for languages, because many regions already had two
+- **Regions whose main language family changed:** 11 of 40,577.
+- **Followers shifted:** about 25 million, 1.0 % of the world. **Regions whose main
+  tradition changed:** 202, more than for languages, because many regions already had two
   faiths close in size, so a small push tips them.
 - **Colonists and settlers abroad:** Polity 6 (northwest Ēkudō) about 1.3 million,
   Polity 13 (west Selidō) about 1.1 million, Polity 2 (south Ēkudō) about 0.65 million.

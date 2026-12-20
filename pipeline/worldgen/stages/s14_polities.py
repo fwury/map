@@ -1420,6 +1420,11 @@ def run(n: int = 2048) -> dict:
                                in_zones=round(float(w_[(pid < 0) & (zone_of >= 0)].sum() / max(P_, 1)), 3),
                                states=[polities[kk]["code"] for kk in own]))
         sub_out.append(dict(key=k_, name=peo[i_]["name"], population=int(T_), subgroups=groups))
+    sg_arr = np.full((len(keys), NR), -1, np.int8)        # subgroup per region, by people (-1: none)
+    for i_, k_ in enumerate(keys):
+        if k_ in SGI:
+            sg_arr[i_] = SGI[k_]
+    np.save(OUT / "subgroup.npy", sg_arr)
     (OUT / "subgroups.json").write_text(json.dumps(sub_out, ensure_ascii=False, indent=1))
     np.save(OUT / "culture.npy", cu.astype(np.int16))
     (OUT / "cultures.json").write_text(json.dumps(cult_out, ensure_ascii=False, indent=1))
