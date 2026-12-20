@@ -9,7 +9,7 @@ aliases: [Family 230]
 | | |
 |---|---|
 | Speakers | about 723 (under 0.01 % of all) |
-| Spoken by | no living speakers |
+| Spoken by | [[humans]] (723) |
 | Homeland | around 35°S 143°E |
 | Spread with | none: a survivor of the older mosaic |
 | Age | about 9,000 years or more |

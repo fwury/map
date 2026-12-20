@@ -62,8 +62,9 @@ def link(label):
 for f in fams:
     if f["size"] != "small":
         continue
+    by = f["speakers_by_people"] or ({f["people"] or "Humans": f["speakers"]} if f["speakers"] else {})
     sp = ", ".join(f"[[{art(k)}]] ({pop(v)})" if art(k) else f"{k} ({pop(v)})"
-                   for k, v in list(f["speakers_by_people"].items())[:6]) or "no living speakers"
+                   for k, v in list(by.items())[:6]) or "no living speakers"
     front = "\n".join(["---", f"id: {f['id']}", f"title: {f['label']}", "type: Language family",
                        "template: language", f"aliases: [Family {f['code']}]", "---"])
     iso = f["isolate"]

@@ -9,7 +9,7 @@ aliases: [Family 235]
 | | |
 |---|---|
 | Speakers | about 265 (under 0.01 % of all) |
-| Spoken by | no living speakers |
+| Spoken by | [[humans]] (265) |
 | Homeland | around 17°N 139°E |
 | Spread with | none: a survivor of the older mosaic |
 | Age | about 9,000 years or more |

@@ -9,7 +9,7 @@ aliases: [Family 228]
 | | |
 |---|---|
 | Speakers | about 852 (under 0.01 % of all) |
-| Spoken by | no living speakers |
+| Spoken by | [[humans]] (852) |
 | Homeland | around 5°S 68°W |
 | Spread with | none: a survivor of the older mosaic |
 | Age | about 9,000 years or more |

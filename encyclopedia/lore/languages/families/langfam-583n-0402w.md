@@ -9,7 +9,7 @@ aliases: [Family 236]
 | | |
 |---|---|
 | Speakers | about 133 (under 0.01 % of all) |
-| Spoken by | no living speakers |
+| Spoken by | [[humans]] (133) |
 | Homeland | around 58°N 40°W |
 | Spread with | none: a survivor of the older mosaic |
 | Age | about 9,000 years or more |
