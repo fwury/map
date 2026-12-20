@@ -34,3 +34,176 @@ Family 82 (southeast Bēsadō highland relics) is one of the old families of hum
 
 [[langfam-181s-0274w|Family 107 (southeast Bēsadō highland relics)]] (31 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (31 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (26 % of its borders), [[langfam-154s-0279w|Family 76 (southeast Bēsadō highland relics)]] (10 % of its borders), [[langfam-165s-0224w|Family 54 (southeast Bēsadō lowland relics)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the warm, forested lower slopes of the southern ranges. Unlike its neighbours, its speakers were gardeners: the oldest layer of the vocabulary already has words for planting, digging beds, harvesting tubers and brewing. Its three branches keep its two most striking features well, so the grammar is reconstructed with confidence. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 19°S 26°W |
+| Homeland | warm, wet forest on slopes at about 1,250 m, from rainforest in the valleys to cooler cloud forest and dry scrub on the ridges; gardens of tubers, peppers and fruit trees cut from the forest, with hunting and fishing |
+| Typology | agglutinative, with noun-class prefixes; active–stative; subject–object–verb; vowel harmony by tongue-root position |
+| Signature | hot and cold noun classes: everything is hot, cold or even, as in a folk medicine of balance, and the hot class changes the sound of the word |
+| Neighbours then | the ancestors of [[langfam-181s-0274w|Family 107]] in the high forest to the west, [[langfam-154s-0279w|Family 76]] on the páramo to the north and [[langfam-165s-0224w|Family 54]] to the northeast |
+
+### Sounds
+
+**Consonants.** Sixteen. *c* is /ts/, and *ʼ* is the glottal stop.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* | \**ʼ* |
+| Voiced stop | \**b* | \**d* | \**g* | |
+| Affricate | | \**c* | | |
+| Fricative | \**f* | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | | |
+| Liquid | | \**l*, \**r* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels and harmony.** Ten vowels, in two sets of five. The **full** vowels are said with the root of the tongue pushed forward, which widens the throat; the **hollow** vowels with it drawn back. Hollow vowels are written with a grave accent; *a* is always hollow, and its full partner is *ə*.
+
+| Full | *i* | *e* | *ə* | *o* | *u* |
+|---|---|---|---|---|---|
+| Hollow | *ì* | *è* | *a* | *ò* | *ù* |
+
+Every root is either full or hollow, and its prefixes and suffixes take the same set: \**se-kele-ri* "I saw" (full root \**kele*), but \**sè-hàlò-rì* "I went" (hollow root \**hàlò*). On Earth the same kind of harmony, by "advanced tongue root", is found across much of West Africa.
+
+**Syllables and stress.** CV and CVC. Stress falls on the root's first syllable.
+
+### Nouns
+
+Every noun has a class prefix. There are three classes, named by later grammarians after the folk medicine they encode:
+
+| Class | Singular | Plural | Members |
+|---|---|---|---|
+| Hot | \**ti-* | \**si-* | fire, sun, blood, meat, honey, peppers, brewed drink, fever, anger |
+| Cold | \**mu-* ~ \**mù-* | \**ru-* ~ \**rù-* | water, rain, tubers, fish, stone, the great moon, ghosts and the dead |
+| Even | \**kə-* ~ *ka-* | \**pe-* ~ \**pè-* | healthy people, animals, trees, tools, houses, the land |
+
+Health, in the speakers' belief, was balance between hot and cold. Hot foods were eaten against cold illnesses, and cold foods against fevers.
+
+**The hot class is dominant.** The cold and even prefixes take the vowels of the root, as other affixes do. The hot prefixes do the opposite: they make the whole word full. When a noun moves into the hot class, its vowels change:
+
+| Even or cold | Hot |
+|---|---|
+| \**ka-dòrà* "man" | \**ti-dorə* "man with a fever", "angry man" |
+| \**mù-yàkò* "water" | \**ti-yəko* "heated water" |
+| \**ka-pìlà* "child" | \**ti-pilə* "newborn", still hot from the birth |
+
+So a hot thing literally "sounds fuller", and speakers said so. The opposite move, putting a person in the cold class, \**mù-dòrà*, called them dead.
+
+### Verbs
+
+The verb carries prefixes for its participants, chosen by **role, not by grammatical subject**. This is **active–stative** alignment: one set of prefixes marks those who act, the other those who undergo or are in a state, whatever the verb.
+
+| | Actor | Undergoer |
+|---|---|---|
+| 1st | \**se-* ~ \**sè-* | \**we-* ~ \**wè-* |
+| 2nd | \**to-* ~ \**tò-* | \**ko-* ~ \**kò-* |
+| 3rd | \**i-* ~ \**ì-* | \**u-* ~ \**ù-* |
+
+So \**sè-hàlò-rì* "I went" (I acted), but \**wè-sìgà* "I am cold" and \**we-dulu* "I am feverish" (states that happen to me). Aspect follows the root: none (ongoing), \**-ri* ~ \**-rì* (completed), \**-be* ~ \**-bè* (future). A transitive verb takes both prefixes, actor first: \**se-ko-kele-ri* "I saw you".
+
+### Pronouns
+
+Free pronouns are used for emphasis. They have their own fixed vowels.
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**sèmà* | \**sèbì* |
+| 2nd | \**tole* | \**tobi* |
+
+Third persons are referred to by a noun or a demonstrative with a class prefix: \**ti-nu* "that (hot one)", \**mù-nù* "that (cold one)", \**kə-nu* "that (even one)".
+
+### Word order
+
+Subject, object, verb, with postpositions and the possessor before the noun: \**ka-dòrà kə-lowo* "the man's house". Adjectives follow the noun and take its class prefix and its harmony. Questions end in \**-de* ~ \**-dè*, and negation is the prefix \**ma-* ~ \**mə-* on the verb.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kə-mesi mu-dulkə i-u-gəli-ri.* | EVEN-woman COLD-tuber 3.ACT-3.UND-dig-CMPL | The woman dug up the tubers. |
+| \**Ka-dòrà ti-yəko ì-ù-pìyà-rì.* | EVEN-man HOT-water 3.ACT-3.UND-drink-CMPL | The man drank heated water. (Water moved to the hot class, and its vowels became full.) |
+| \**Ti-dorə mu-dulkə i-u-dəmə-ri.* | HOT-man COLD-tuber 3.ACT-3.UND-eat-CMPL | The fevered man ate tubers (a cold food, against his fever). |
+| \**Wè-sìgà.* | 1.UND-be.cold | I am cold. |
+
+### Speech and use
+
+- **The greeting** is \**Kò-tàmà-dè?* "Are you even?", that is, "are you in balance?". The answer \**Wè-tàmà* "I am even" is expected. To answer \**We-dulu* "I am hot" is to ask for help.
+- **Class as tact.** A grieving family is spoken of in the cold class for a month, and a new mother in the hot class until her child is named. Using the wrong class is a misdiagnosis, and an insult.
+- **Anger.** Calling someone \**ti-* to their face, "hot one", tells them they are angry and must cool down; it is the standard rebuke.
+- **The healer's speech.** Healers named foods and medicines by class in long chants, balancing each hot word with a cold one, so that the chant itself was "even".
+
+### Vocabulary
+
+The vocabulary is that of gardeners in warm, wet forest. It has words for planting, harvest, peppers and brewing, but none for snow, herds or grain.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**kə-wuye* | person | |
+| \**ka-dòrà* | man | |
+| \**kə-mesi* | woman | |
+| \**ka-pìlà* | child | Hot when newborn |
+| \**kə-yini* | mother | Kinship descriptive (Sudanese type): "mother's sister" is "mother's sibling" |
+| \**ka-mòyà* | father | |
+| \**kə-sule* | sibling | |
+| \**ka-ràwà* | spouse | |
+| \**ka-tòbà* | head | |
+| \**kə-nili* | eye | |
+| \**ka-sùwà* | ear | Source of \**-sùwà-* (hear) |
+| \**kə-mupe* | mouth | |
+| \**ka-làlì* | hand | |
+| \**ka-gùbè* | foot | |
+| \**ti-sele* | blood | Hot |
+| \**ka-kàbà* | bone | |
+| \**ka-hùrè* | breath, soul | |
+| \**ti-pəlo* | fire | Hot |
+| \**ti-həne* | sun | Hot |
+| \**mù-sèlà* | the great moon; a month | Cold |
+| \**mu-tiki* | the small moon | Cold |
+| \**mù-yàkò* | water | Cold |
+| \**mù-gìrà* | rain | Cold |
+| \**mù-kàbè* | stone | Cold |
+| \**mu-yobe* | fish | Cold |
+| \**mù-wàlì* | ghost, the dead | Cold |
+| \**mu-dulkə* | wild or planted tuber | Cold; an areal word, compare Family 54 \**tulka* |
+| \**ti-kodu* | meat | Hot |
+| \**ti-wəmə* | honey | Hot |
+| \**ti-bisi* | pepper | Hot |
+| \**ti-nəgo* | brewed tuber drink | Hot |
+| \**ti-dulu* | fever | Hot |
+| \**kə-gəru* | garden | |
+| \**ka-fàlà* | digging stick | |
+| \**kə-lowo* | house | |
+| \**ka-sòkò* | tree | |
+| \**kə-tobe* | mountain | |
+| \**ka-rùsè* | path | |
+| \**kə-pewe* | bird | |
+| \**ka-hòlì* | pig | |
+| \**-hàlò-* | go | |
+| \**-wuno-* | come | |
+| \**-kele-* | see | |
+| \**-sùwà-* | hear | |
+| \**-bəde-* | know | |
+| \**-yàlà-* | say | |
+| \**-dəmə-* | eat | |
+| \**-pìyà-* | drink | |
+| \**-lohi-* | give | |
+| \**-fùdà-* | plant | |
+| \**-gəli-* | dig | |
+| \**-màkò-* | harvest | |
+| \**-tibu-* | cook | |
+| \**-nùlè-* | sleep | |
+| \**-wàlì-* | die | "become cold" |
+| \**-sìgà-* | be cold | |
+| \**-tàmà-* | be even, be well | |
+
+**Loans.** All loans are in the daughters, which lie between Family 1 and the highland herders of Family 20. From Proto-20.1 of [[langfam-468s-0306w|Family 20]] branch 82.1 took *kə-kele* "upland field" (Proto-20.1 \**kela*, from Family 20 \**kkælla*) and *kə-pele* "terrace" (\**pela*, from \**ppella*); from branch 1.2 of [[langfam-461n-0234e|Family 1]] it took *ka-fèlà* "plank" (Proto-1.2 \**felt*, Family 1 \**pʰelt*). All entered the even class. Grain from Family 1 entered the hot class, since brewed grain "warms".
+
+### In the daughters
+
+- **Branch 82.1** (about 400,000 speakers, around 19°S 26°W, in mixed forest and scrub at about 1,350 m, farmers) kept the three classes and harmony intact, and added the herders' terraces to its gardens.
+- **Branch 82.2** (about 290,000, in lowland rainforest around 20°S 26°W, at about 800 m, farmers) lost the hollow *ò* and *ù*, which merged with the full vowels, so harmony survives only between *e* and *è*, *ə* and *a*.
+- **Branch 82.3** (about 170,000, in cooler cloud forest around 18°S 26°W, at about 1,800 m, half farmers, half foragers) lost the even class: everything is now hot or cold, and healthy people are "warm", a softened form of the hot class.

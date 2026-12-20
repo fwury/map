@@ -26,3 +26,88 @@ Family 169 (southeast Bēsadō highland isolate) is a language isolate of humans
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (59 % of its borders), [[langfam-103s-0226w|Family 182 (southeast Bēsadō highland relics)]] (29 % of its borders), [[langfam-107s-0243w|Family 196 (southeast Bēsadō highland isolate)]] (12 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. Its ancestor, which scholars call Pre-169, is reached only by **internal reconstruction** and by comparing the speech of its upper and lower valleys, so it is shallower and less certain than a family proto: it describes the language perhaps a thousand years ago. Its speakers live in valleys under the ice fields, where, they believe, their dead live on. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | the language has been here 9,000 years or more; Pre-169 describes it perhaps 1,000 years ago, around 10°S 23°W |
+| Homeland | cold, very wet valleys at about 2,600 m under glaciers and ice fields, with bog, scrub and meltwater streams; hunting deer and cavies, gathering tubers |
+| Typology | agglutinative, suffixing; ergative–absolutive; subject–object–verb; three vowels |
+| Signature | the ancestral "we": a first person that includes the speaker's dead |
+| Neighbours then | [[langfam-103s-0226w|Family 182]] in the next valleys, [[langfam-107s-0243w|Family 196]] on the ice to the west, and branch 1.2 of [[langfam-461n-0234e|Family 1]] below |
+
+### Sounds
+
+- **Consonants** (fifteen): *p, t, k, ʔ* (glottal stop), *ts*, *s, h*, *m, n, ŋ*, *l*, *ʎ* (a palatal *l*, like Italian *gl*), *r*, *w, y*.
+- **Vowels**: only three, *a, i, u*, each short or long; long vowels are written double: \**ʎaa* "the dead".
+- **Syllables** are CV, CVV or CVC, with stress on the first syllable.
+
+### Grammar
+
+**Ergative.** The subject of a transitive verb takes \**-ŋi*; the object and the subject of an intransitive verb are bare. Other endings are \**-ki* (at, to), \**-ta* (of) and \**-su* (from).
+
+**Verbs** take an aspect suffix, \**-pa* (completed) or \**-ru* (intended), and then a suffix for the absolutive person: \**-ni* (me), \**-tu* (you), none (him, her), \**-nim* (us, not you), \**-nit* (us, with you) and \**-niʎ* (us, with our dead).
+
+**The ancestral "we".** Besides "we without you" (\**nimu*) and "we with you" (\**nita*), the language has a third "we", \**niʎaa*, from \**ni* "I" and \**ʎaa* "the dead of one's line". It means "I, or we, together with our dead". It is used when the dead are counted as present or as sharing in the act: in claims to land and hunting grounds, in vows, in mourning, and before crossing the ice, where the dead were believed to live. Later scholars note that such a pronoun is unknown on Earth, though many Earth peoples speak of the dead as present.
+
+**Order.** Subject, object, verb. Possessors precede the noun with \**-ta*. Negation is \**ma* before the verb, and questions end in \**-ʔa*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Niʎaa-ŋi ʎuku tuuta-pa.* | 1PL.ANC-ERG deer hunt-CMPL | We and our dead hunted deer (here). (A claim to a hunting ground.) |
+| \**Niʎaa tama-ki wiira-pa-niʎ.* | 1PL.ANC valley-to come-CMPL-1PL.ANC | We came to this valley, with our dead. |
+
+### Speech and use
+
+- **Only for one's own.** Using \**niʎaa* includes only one's own line's dead. To use it on another family's ground claims their dead as one's own, which is theft.
+- **Children have no dead.** A child who says \**niʎaa* is told "you have no dead yet". The pronoun is learned at the first funeral a child attends.
+- **Quarrels.** Using the ancestral "we" in a quarrel brings the dead into it, and is taken as a threat.
+- **The greeting** asks after the other's dead: \**Tu-ta ʎaa siʎa-ʔa?* "Are your dead quiet?", answered \**Siʎa* "Quiet".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ni* | I | |
+| \**tu* | you | |
+| \**nimu* | we (not you) | |
+| \**nita* | we (with you) | |
+| \**niʎaa* | we (with our dead) | |
+| \**ʎaa* | the dead of one's line | Thought to live in the ice fields |
+| \**ʔuma* | person | |
+| \**kari* | man | |
+| \**wiʎu* | woman | |
+| \**tsitsa* | child | |
+| \**nuuna* | mother | |
+| \**pati* | father | |
+| \**ʎuku* | deer | |
+| \**kuuri* | cavy | |
+| \**yaŋa* | ice field, glacier | |
+| \**hiira* | snow | |
+| \**tama* | valley | |
+| \**wiri* | meltwater stream | |
+| \**suumi* | cloud | |
+| \**ʔira* | rain | |
+| \**tunu* | stone | |
+| \**ʔaŋi* | fire | |
+| \**ʎima* | house | |
+| \**tula* | wild tuber | An areal word; compare Family 54 \**tulka* |
+| \**kiʎa* | sun | |
+| \**muura* | the great moon | |
+| \**tuuta-* | hunt | |
+| \**wiira-* | come | |
+| \**yuka-* | see | |
+| \**siʎa-* | be quiet, rest | |
+| \**ʔaru-* | eat | |
+| \**munu-* | die, "go up to the ice" | |
+
+**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] the language took *purutu* "forebear (of the farmers)" from Proto-1.2 \**furt* (Family 1 \**pʰurt-*). It is used only for the farmers' ancestors; one's own dead are always \**ʎaa*.
+
+### Today
+
+About 25,000 people speak the language, in the glacier valleys around 11°S 24°W. The upper valleys keep long vowels; the lower valleys, nearer Family 1, have shortened them and borrowed many Family 1 words. Almost everyone also speaks a language of Family 1's branch 1.2. Children still learn the language in the upper valleys, but less so in the lower ones, and the ancestral "we" is the feature speakers say they would least like to lose: "in the other language, our dead cannot come with us".

@@ -33,3 +33,125 @@ Family 131 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (48 % of its borders), [[langfam-143s-0261w|Family 113 (southeast Bēsadō highland relics)]] (37 % of its borders), [[langfam-165s-0224w|Family 54 (southeast Bēsadō lowland relics)]] (6 % of its borders), [[langfam-132s-0288w|Family 138 (southeast Bēsadō highland relics)]] (4 % of its borders), [[langfam-154s-0279w|Family 76 (southeast Bēsadō highland relics)]] (4 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the high páramo of the northern ranges, under the ice, in one of the wettest places in the world. It is reconstructed from two branches, which agree closely on the verb and its vowel changes. Its speakers pictured time as a road walked backwards: what has happened lies in front, where it can be seen, and what is to come lies behind. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 26°W |
+| Homeland | cold, extremely wet páramo at about 3,150 m (about 3 °C on average, with over 5,000 mm of rain and sleet a year), under glaciers; hunting deer and wild grazers, snaring cavies, gathering tubers |
+| Typology | fusional, with tense by vowel change (ablaut); nominative–accusative; verb–subject–object |
+| Signature | the future is behind: past tense is "in front", future tense "behind", in grammar and in gesture |
+| Neighbours then | the ancestors of [[langfam-143s-0261w|Family 113]] to the south, [[langfam-165s-0224w|Family 54]] in the cloud forest below and [[langfam-132s-0288w|Family 138]] and [[langfam-154s-0279w|Family 76]] to the west |
+
+### Sounds
+
+**Consonants.** Eighteen. *þ* is the *th* of "thin" and *ð* the *th* of "this"; *ll* is a voiceless *l*, as in Welsh *Llan-*, and *rh* a voiceless trill.
+
+| | Labial | Dental | Alveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | | \**t* | \**k* | |
+| Voiced stop | \**b* | | \**d* | \**g* | |
+| Fricative | | \**þ*, \**ð* | \**s* | | \**h* |
+| Nasal | \**m* | | \**n* | | |
+| Lateral | | | \**l*, \**ll* | | |
+| Trill | | | \**r*, \**rh* | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five, *a, e, i, o, u*, each short or long; long vowels are written double: \**ðaaþ* "face, front".
+
+**Syllables and stress.** Most roots are one syllable, CVC. Doubled consonants are common at the end of roots (\**rhenn* "deer"). Stress falls on the root.
+
+### Grammar
+
+**Tense by ablaut.** Tense is shown by changing the root's vowel, and the changes picture time in space:
+- the **present** uses the plain root: \**þer-* "walk";
+- the **past**, "in front", lengthens the vowel: \**þeer-* "walked";
+- the **future**, "behind", moves the vowel to the back of the mouth: *a* and *e* become *o*, *i* becomes *u*: \**þor-* "will walk".
+
+Roots with *o* or *u* cannot move further back, and mark the future with the ending \**-ub* instead.
+
+**Person endings** follow, fused with number: \**-im* (I), \**-iþ* (you), none (he, she), \**-imi* (we), \**-iþi* (you all), \**-in* (they). So \**þerim* "I walk", \**þeerim* "I walked", \**þorim* "I will walk".
+
+**Front and back.** The words for front and back are also the words for past and future: \**ðaaþ* is the face, what lies before it and the time gone by; \**gub* is the back, what lies behind and the time to come. "Last year" is \**ðaaþ-ið*, "in front"; "next year" \**gub-ið*, "behind". Speakers pointed forward when they spoke of the past and over the shoulder when they spoke of the future. The reasoning, as later speakers explained it, is that one can see what has happened, and cannot see what has not. On Earth, the Aymara of the Andes picture time the same way.
+
+**Nouns** have an accusative \**-a* (plural \**-ad*), a genitive \**-ul* and a locative \**-ið*; the subject is bare.
+
+**Order.** Verb, subject, object: \**Keel gaþ rhenna* "the man saw the deer". Possessors and adjectives follow the noun. Negation is \**ma* before the verb.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Keel gaþ rhenna.* | see.PST man deer-ACC | The man saw the deer. |
+| \**Kol-iþ rhenna gub-ið?* | see.FUT-2SG deer-ACC back-LOC | Will you see deer tomorrow? (literally "behind") |
+| \**Ma nesim gub-a.* | NEG know-1SG back-ACC | I do not know the future. (A common saying: "I cannot see behind me".) |
+
+### Speech and use
+
+- **Plans are spoken humbly.** Since the future is behind one's back, talk of plans is hedged, and a person who speaks confidently about tomorrow is mocked as \**gub-kel*, "back-seer", a name also given to diviners.
+- **Diviners** looked over their shoulder into pools of meltwater to "see behind".
+- **The dead go ahead.** The dead have entered the past, so they walk "in front" of the living, and mourners say they will "follow the dead's backs". Speaking of the dead as "behind" is a curse, since it means they have not passed on.
+- **The greeting** is \**Duu ðaaþ-ið?* "What is in front?", that is, "what have you done today?".
+
+### Vocabulary
+
+The vocabulary is that of hunters on wet, high grassland under the ice. It has words for sleet, ice, fog and grazers, but none for trees of the lowlands, the sea or farming.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**lleþ* | person | |
+| \**gaþ* | man | |
+| \**ðima* | woman | |
+| \**pell* | child | |
+| \**innu* | mother | |
+| \**ruþ* | father | |
+| \**siib* | sibling | |
+| \**berra* | spouse | |
+| \**ðaaþ* | face, front; the past | |
+| \**gub* | back; the future | |
+| \**kuþ* | head | |
+| \**neeg* | eye | |
+| \**þull* | ear | |
+| \**dess* | hand | |
+| \**rhiþ* | foot | |
+| \**ðurn* | heart | |
+| \**rhud* | blood | |
+| \**anð* | breath, soul | |
+| \**ollo* | ice | |
+| \**sibbi* | snow | |
+| \**gell* | sleet | |
+| \**noþ* | cloud | |
+| \**mull* | fog | |
+| \**teþ* | rain | |
+| \**þaa* | water | |
+| \**lloþ* | lake | |
+| \**ker* | stone | |
+| \**tunn* | mountain | |
+| \**rhaas* | sun | |
+| \**ðeel* | the great moon; a month | |
+| \**ðiþi* | the small moon | |
+| \**nob* | night | |
+| \**rhenn* | deer | |
+| \**wiþ* | wild woolly grazer | |
+| \**bikk* | cavy | |
+| \**tann* | fire | |
+| \**bod* | house | |
+| \**duu* | what | |
+| \**þer-* | walk | |
+| \**dab-* | come | |
+| \**kel-* | see | |
+| \**nes-* | know | |
+| \**ðal-* | say | |
+| \**mib-* | eat | |
+| \**loð-* | die | Future \**loðub* |
+| \**ler-* | hunt | |
+
+**Loans.** All loans are in the daughters. Family 1 borders almost half the family's land today, and Branch 131.2 took from its branch 1.2 the numeral *þal* "three" (Proto-1.2 \**θal*, Family 1 \**tʰal*) and *num* "dream" (\**nume*, Family 1 \**ňumi*). A dream, in 131.2, is where one "sees behind", so dreams are told with future verbs.
+
+### In the daughters
+
+- **Branch 131.1** (about 93,000 speakers, on páramo around 13°S 27°W, at about 3,200 m) kept the ablaut, but lost vowel length, so the past is now marked by a falling pitch on the root.
+- **Branch 131.2** (about 66,000, on páramo and ice around 12°S 26°W, at about 3,100 m) kept all three stems and added a fourth, for the far future, with a doubled back vowel: *þoor-* "will walk, some day".

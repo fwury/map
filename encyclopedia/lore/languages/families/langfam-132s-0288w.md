@@ -33,3 +33,130 @@ Family 138 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-154s-0279w|Family 76 (southeast Bēsadō highland relics)]] (49 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (46 % of its borders), [[langfam-119s-0258w|Family 131 (southeast Bēsadō highland relics)]] (5 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the cloud forest of the far western ranges. It is reconstructed from two branches, and both show the same oddity: men and women speak differently, in their sounds, their pronouns and a few words. The split was already present in the proto-language, so scholars reconstruct two forms of many words. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 13°S 29°W |
+| Homeland | cool, very wet cloud forest of tree ferns and moss at about 2,100 m, with páramo on the ridges; hunting deer and cavies, gathering tubers and tree-fern pith |
+| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb |
+| Signature | men's and women's speech, different in sounds, pronouns and a few words |
+| Neighbours then | the ancestors of [[langfam-154s-0279w|Family 76]] on the páramo to the south and east, and of [[langfam-119s-0258w|Family 131]] to the northeast |
+
+### Sounds
+
+**Consonants.** Fifteen in men's speech. *tz* is /ts/, *dz* /dz/, and *rr* a trilled *r*.
+
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**p*, \**b* | \**t*, \**d* | \**k* | |
+| Affricate | | \**tz*, \**dz* | | |
+| Fricative | | \**s* | | \**h* |
+| Nasal | \**m* | \**n* | | |
+| Liquid | | \**l*, \**rr* | | |
+| Glide | \**w* | \**y* | | |
+
+**Vowels.** Five: *a, i, u, o* and *ë*, a short, neutral vowel like the *a* of "about".
+
+**Syllables and stress.** CV and CVC, with stress on the first syllable.
+
+**Two ways of speaking.** In women's speech three men's sounds are replaced: *tz* by *s*, *dz* by *z*, and *rr* by *l*. So the man's \**kurra* "deer" is the woman's \**kula*, and \**tziki* "eye" is \**siki*. Since *tz* is in many endings, almost every sentence shows who is speaking.
+
+### Grammar
+
+**Nouns** take case endings: none for the subject, \**-të* for the object, \**-rri* (women's \**-li*) for the possessor and \**-ko* for place. There is no gender and no plural, except \**-ma* for people.
+
+**Verbs** take tense, then person: past \**-tzë* (women's \**-së*), future \**-bë*, present none; then \**-n* (I), \**-k* (you), none (he, she), \**-nu* (we), \**-ku* (you all), \**-u* (they). So a man says \**tzëmi-tzë-n* "I saw", and a woman \**sëmi-së-n*.
+
+**Pronouns.** The first person differs entirely, and the second has a form for each sex of the person addressed:
+
+| | Men's speech | Women's speech |
+|---|---|---|
+| I | \**dzo* | \**ena* |
+| we | \**dzonu* | \**enanu* |
+| you (to a man) | \**ku* | \**ku* |
+| you (to a woman) | \**kë* | \**kë* |
+| he, she | \**hi* | \**hi* |
+
+**Siblings** are named by sex relative to the speaker: \**mirr* (women's \**mil*) is a sibling of one's own sex, \**tëka* one of the other sex.
+
+**Order.** Subject, object, verb, with postpositions and the possessor before the noun. Questions end in \**-më*, and statements are often closed by an assertive particle, men's \**rrë*, women's \**lë*.
+
+**Where the split came from.** The women's sounds match the ancestor of Family 76 to the south, which has no *tz*, *dz* or trilled *rr*. Scholars think that men of the family long married women from across the ridge, and that the wives' accent, passed from mother to daughter, hardened into a women's form of the language. Men kept the older sounds. On Earth, the Chukchi of Siberia have a women's speech of the same kind.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Dzo kurra-të tzëmi-tzë-n rrë.* | 1SG.M deer-OBJ see-PST-1SG ASSERT.M | I saw the deer. (A man speaking.) |
+| \**Ena kula-të sëmi-së-n lë.* | 1SG.F deer-OBJ see-PST-1SG ASSERT.F | I saw the deer. (A woman speaking.) |
+| \**Pirra uni-tzë-më?* | rain come-PST-Q | Has the rain come? (A man asking; a woman says \**Pila uni-së-më?*) |
+
+### Speech and use
+
+- **Children** of both sexes speak women's speech, since they learn from their mothers. Boys switch at initiation, and a boy's first sentence in men's speech, at the end of the ceremony, is his first act as a man.
+- **Quotation.** A speaker who quotes someone of the other sex uses that person's speech. Stories are told in both, and a good storyteller switches cleanly between them.
+- **Greeting.** Men greet each other with \**Rrë!*, women with \**Lë!*, and men and women with the full question \**Ku uni-k-më?* "Have you come?" (to a woman, \**Kë uni-k-më?*).
+- **Sibling avoidance.** A brother and sister (\**tëka*) do not speak directly once grown; each passes messages through a sibling of their own sex.
+
+### Vocabulary
+
+The vocabulary is that of foragers in cool cloud forest. It has words for tree ferns, moss and fog, but none for the sea or farming. Where women's speech differs, its form follows in the notes.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ëtza* | person | Women's \**ësa* |
+| \**korrë* | man | Women's \**kolë* |
+| \**mënu* | woman | |
+| \**pidzi* | child | Women's \**pizi* |
+| \**ëmmë* | mother | |
+| \**bodë* | father | |
+| \**mirr* | sibling of one's own sex | Women's \**mil* |
+| \**tëka* | sibling of the other sex | |
+| \**hunë* | spouse | |
+| \**kopë* | head | |
+| \**tziki* | eye | Women's \**siki* |
+| \**lunë* | ear | |
+| \**ëpa* | mouth | |
+| \**dzëbu* | hand | Women's \**zëbu* |
+| \**urrë* | heart | Women's \**ulë* |
+| \**namë* | blood | |
+| \**hëwë* | breath, soul | |
+| \**pumë* | cloud | |
+| \**dzëru* | fog | Women's \**zëru* |
+| \**pirra* | rain | Women's \**pila* |
+| \**ubi* | water | |
+| \**tzowa* | stream | Women's \**sowa* |
+| \**kërrë* | mountain | Women's \**këlë* |
+| \**tëbë* | stone | |
+| \**dzoko* | tree | Women's \**zoko* |
+| \**pëni* | tree fern | |
+| \**itzi* | sun | Women's \**isi* |
+| \**hamu* | the great moon; a month | |
+| \**tëtë* | the small moon | |
+| \**nëwë* | night | |
+| \**kurra* | deer | Women's \**kula* |
+| \**pëkë* | cavy | |
+| \**ohorr* | bear | Women's \**ohol* |
+| \**tzitzi* | bird | Women's \**sisi* |
+| \**hërrë* | fire | Women's \**hëlë* |
+| \**bëka* | house | |
+| \**nunë* | ghost | |
+| \**larro-* | go | Women's \**lalo-* |
+| \**uni-* | come | |
+| \**tzëmi-* | see | Women's \**sëmi-* |
+| \**hëki-* | know | |
+| \**bërra-* | say | Women's \**bëla-* |
+| \**mudzu-* | eat | Women's \**muzu-* |
+| \**tëmo-* | give | |
+| \**pëhu-* | die | |
+
+**Loans.** All loans are in the daughters. Branch 138.1 took *forrë* "field" from Proto-1.2 \**forð* of [[langfam-461n-0234e|Family 1]] (Family 1 \**pʰord*). The loan was fitted into both speeches at once: women say *folë*.
+
+### In the daughters
+
+- **Branch 138.1** (about 90,000 speakers, in cloud forest and páramo around 14°S 28°W, at about 2,100 m) keeps both speeches. Its women's speech has also lost the *h*, so the differences have grown.
+- **Branch 138.2** (about 48,000, in cloud forest around 13°S 28°W, at about 2,100 m) has nearly lost the split in sounds: younger men now use *s* and *l* like women, and only the pronouns *dzo* and *ena* remain apart.

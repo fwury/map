@@ -34,3 +34,165 @@ Family 107 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-191s-0263w|Family 82 (southeast Bēsadō highland relics)]] (33 % of its borders), [[langfam-468s-0306w|Family 20 (southeast Bēsadō desert herders)]] (30 % of its borders), [[langfam-164s-0311w|Family 119 (southeast Bēsadō highland relics)]] (16 % of its borders), [[langfam-154s-0279w|Family 76 (southeast Bēsadō highland relics)]] (12 % of its borders), [[langfam-166s-0278w|Family 150 (southeast Bēsadō highland isolate)]] (7 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the coldest forest of the southern ranges, at around 3,000 m, where the conifers give way to páramo and ice. In that cold every living thing shows its breath, and the language divided the world accordingly. Its three branches agree well on the noun endings and the genders; the verb endings are less certain. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 18°S 27°W |
+| Homeland | cold, wet conifer and cloud forest at about 3,000 m (about 2 °C on average), under páramo and glaciers, with hot springs in the valleys; hunting deer and cavies, trapping birds, gathering tubers and pine-like seeds |
+| Typology | fusional; split ergative, by gender; subject–object–verb; stress on the last syllable |
+| Signature | the steaming gender: whatever breathes steam in the cold is alive and grammatically "steaming"; a trace evidential later borrowed from Family 20 |
+| Neighbours then | the ancestors of [[langfam-191s-0263w|Family 82]] in the warmer forest to the east, [[langfam-154s-0279w|Family 76]] and [[langfam-166s-0278w|Family 150]] on the páramo to the north, and [[langfam-164s-0311w|Family 119]] to the west |
+
+### Sounds
+
+**Consonants.** Eighteen. Four are written with a circumflex: *ĉ* is /tʃ/ (*ch* in "church"), *ĝ* /dʒ/ (*j* in "jam"), *ŝ* /ʃ/ (*sh*) and *ĥ* /x/ (*ch* in Scottish "loch").
+
+| | Labial | Alveolar | Postalveolar | Velar |
+|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ĉ* | \**k* |
+| Voiced stop | \**b* | \**d* | \**ĝ* | \**g* |
+| Fricative | | \**s* | \**ŝ* | \**ĥ* |
+| Nasal | \**m* | \**n* | | |
+| Liquid | | \**l*, \**r* | | |
+| Glide | \**w* | | \**y* | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Syllables and stress.** CV and CVC. Stress always falls on the **last syllable**, so it moves when an ending is added: \**taŝón* "man", \**taŝonéŝ* "the man (as object)". Stress is predictable and is not written below.
+
+### Nouns
+
+**Two genders.** Every noun is **steaming** or **still**. Steaming nouns are those that, in the speakers' eyes, breathe out warmth: people, animals and birds, fire, hearths and cooking pots, hot springs, clouds, mountains that wear cloud, and ghosts, which were seen as cold breath drifting at night. Still nouns are everything else: stone, ice, water, trees, tools, and the bodies of the dead. The word for the gender itself is \**ĥawe* "steam, breath, soul".
+
+**Split ergativity.** Gender decides how a noun is marked in the sentence. Steaming things are expected to act, so they are marked when they are **acted on**; still things are expected to be acted on, so they are marked when they **act**:
+
+| | Steaming, singular | Steaming, plural | Still, singular | Still, plural |
+|---|---|---|---|---|
+| Subject of any verb | none | \**-en* | none (intransitive); \**-ĉe* (transitive) | \**-a*; \**-ĉa* |
+| Object | \**-(e)ŝ* | \**-oŝ* | none | \**-a* |
+| Possessor | \**-ro* | \**-ron* | \**-ri* | \**-ri* |
+| Place (at, to) | \**-pe* | \**-pe* | \**-pe* | \**-pe* |
+
+So a man who kills a deer is unmarked and the deer is marked; but when ice kills a man, **both** are marked, the ice as an unusual actor and the man as an unusual victim. On Earth, splits of this kind, by how likely a noun is to act, are found in many Australian languages.
+
+### Verbs
+
+The verb ends in one fused ending for the subject's person, its gender (in the third person) and tense:
+
+| | Present | Past |
+|---|---|---|
+| 1st | \**-um* | \**-im* |
+| 2nd | \**-oĥ* | \**-eĥ* |
+| 3rd, steaming | \**-ar* | \**-ir* |
+| 3rd, still | \**-an* | \**-in* |
+
+Plural subjects add \**-e* after the ending. Negation is \**ma* before the verb.
+
+**Unseen.** A suffix \**-tag*, from \**tag-* "hear", after the ending says that the speaker did not see the event, but heard or felt it, as one usually did in fog and in the dark forest. A statement without it claims sight. This two-way contrast is all that the proto-language had; the trace evidential came later (see *In the daughters*).
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ŝen* | \**ŝene* |
+| 2nd | \**ĥuk* | \**ĥuke* |
+| 3rd, steaming | \**ar* | \**are* |
+| 3rd, still | \**an* | \**ane* |
+
+The third-person pronouns are the source of the verb's third-person endings.
+
+### Word order
+
+Subject, object, verb. Possessors come before the noun, adjectives after it, and place endings attach to the last word of the phrase.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Taŝon tapuĥeŝ tuŝir.* | man deer-OBJ kill-3.STM.PST | The man killed the deer. |
+| \**Ĝarum-ĉe taŝoneŝ tuŝin.* | ice-ERG man-OBJ kill-3.STL.PST | The ice killed the man. (Both are marked.) |
+| \**Miĝar nile nilir.* | woman water drink-3.STM.PST | The woman drank water. (Neither is marked.) |
+| \**Ĥawel teŝul-pe nalir-tag.* | ghost house-to go-3.STM.PST-UNSEEN | A ghost went to the house (I heard it, but did not see it). |
+
+### Speech and use
+
+- **The greeting** on a cold morning is \**Ĥawoĥ?* "Are you steaming?", that is, "are you alive and well?". The answer is \**Ĥawum* "I am steaming".
+- **Gender as a wish.** To speak of a sick person with still endings is to wish them dead. To speak of a dead person with steaming endings is to say that they walk as a ghost, which no family wants to hear.
+- **Spending breath.** In the speakers' belief, steam is life, and a person has only so much. Outdoors in the cold, talk is short, and long speeches belong indoors by the hearth. A talkative person "steams away".
+- **Hot springs** are steaming and so are addressed as persons. Bathers greet the spring before entering and thank it after.
+
+### Vocabulary
+
+The vocabulary is that of hunters in cold high forest. It has words for frost, glaciers, hot springs and conifers, but none for the sea, palms or herds.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ĥumel* | person | Steaming |
+| \**taŝon* | man | |
+| \**miĝar* | woman | |
+| \**ĉipi* | child | |
+| \**aneŝ* | mother | |
+| \**ĥotal* | father | |
+| \**ŝuri* | sibling | |
+| \**ĝelum* | spouse | |
+| \**ĥawe* | steam, breath, soul | Steaming |
+| \**kopen* | head | |
+| \**liĉu* | eye | |
+| \**tagul* | ear | |
+| \**umeŝ* | mouth | |
+| \**paluĉ* | hand | |
+| \**ĝoti* | foot | |
+| \**ruŝam* | heart | |
+| \**ĉiren* | blood | Steaming while warm, still once spilt and cold |
+| \**seĉuk* | bone | Still |
+| \**muneĥ* | cloud | Steaming |
+| \**ŝelaŝ* | fog | Still |
+| \**piluŝ* | snow | |
+| \**ŝiki* | frost | |
+| \**ĝarum* | ice, glacier | Still |
+| \**ĥolut* | hot spring | Steaming |
+| \**nile* | water | Still |
+| \**teĉu* | rain | |
+| \**tukal* | stone | |
+| \**ĉoron* | mountain | Steaming when wrapped in cloud |
+| \**ruĝel* | conifer | |
+| \**ĝuloĥ* | forest | |
+| \**ŝumu* | moss | |
+| \**kirem* | sun | |
+| \**ĝiwa* | the great moon; a month | |
+| \**tiĉi* | the small moon | |
+| \**ŝinu* | star | |
+| \**ĝumaŝ* | night | |
+| \**tapuĥ* | deer | |
+| \**kuĉi* | cavy | |
+| \**ĝoruŝ* | bear | |
+| \**piĉel* | bird | |
+| \**ĥiĉe* | fire | Steaming |
+| \**tulam* | cooking pot | Steaming |
+| \**teŝul* | house | |
+| \**ĉaĝin* | spear | |
+| \**tuluk* | wild tuber | An areal word; compare Family 54 \**tulka* |
+| \**ĥawel* | ghost | Steaming; from \**ĥawe* |
+| \**ĥaw-* | breathe, steam; be alive | |
+| \**nal-* | go | |
+| \**tuĝ-* | come | |
+| \**liĉ-* | see | |
+| \**tag-* | hear | Source of \**-tag* (unseen) |
+| \**ĉum-* | eat | |
+| \**nil-* | drink | |
+| \**kar-* | give | |
+| \**tuŝ-* | kill | |
+| \**sut-* | die, "go still" | |
+| \**ĝar-* | freeze | |
+
+**Loans.** All loans are in the daughters, which border the herders and farmers of [[langfam-468s-0306w|Family 20]]. Branch 107.1 took from Proto-20.1 the trace suffix *-sik* (Proto-20.1 \**-sik*, which Family 20 had itself taken from [[langfam-408s-0497w|Family 13]] \**-shIk*), the noun *iĉik* "track" (\**izik*) and *tek* "sheep" (\**teg*, from Family 20 \**ttek*). Sheep entered the steaming gender at once.
+
+### In the daughters
+
+- **Branch 107.1** (about 170,000 speakers, in conifer forest around 17°S 28°W, at about 3,100 m; a third are farmers and herders) took the **trace evidential** *-sik* from its Family 20 neighbours, so it now has three sources: seen (no suffix), unseen *-tag* and traced *-sik*: *Tek tuĝir-sik* "a sheep came here (its tracks show it)". As in Family 20, saying *-sik* about something one saw keeps one's distance, and it is used to accuse without accusing.
+- **Branch 107.2** (about 160,000, in cloud forest under the glaciers around 17°S 27°W, at about 2,800 m) took *-sik* from 107.1 later, and made the glaciers steaming, since they "breathe" mist on warm days.
+- **Branch 107.3** (about 53,000, on the bitter páramo around 18°S 29°W, at about 3,600 m and below freezing on average) never took the trace evidential, and lost *-tag* as well. It kept the steaming gender in its purest form, and is the only branch that still treats fog as still.

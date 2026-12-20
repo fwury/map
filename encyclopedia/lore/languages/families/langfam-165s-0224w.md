@@ -35,3 +35,211 @@ Family 54 (southeast Bēsadō lowland relics) is one of the old families of huma
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (25 % of its borders), [[langfam-155s-0212w|Family 62 (southeast Bēsadō lowland relics)]] (24 % of its borders), [[langfam-143s-0261w|Family 113 (southeast Bēsadō highland relics)]] (23 % of its borders), [[langfam-154s-0279w|Family 76 (southeast Bēsadō highland relics)]] (18 % of its borders), [[langfam-209s-0222w|Family 134 (southeast Bēsadō rainforest relics)]] (5 % of its borders), [[langfam-119s-0258w|Family 131 (southeast Bēsadō highland relics)]] (2 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the cloud forest of the southeast Bēsadō ranges, among the ancestors of the other relic families that still surround it. It is the best known of the area's protos, because its four branches kept its most unusual feature, a set of changes to the first consonant of a word, in almost the same form. Scholars can rebuild that system, the pronouns and the verb endings with confidence; many nouns are less certain. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 17°S 22°W |
+| Homeland | cool, very wet cloud forest of tree ferns, moss and cane at about 2,600 m, with páramo grassland of giant rosette plants on the ridges above; foraging for wild tubers, tree-fern starch, cavies and mountain deer |
+| Typology | fusional; nominative–accusative; subject–verb–object; prepositions; grammar carried by changes to the first consonant of a word |
+| Signature | respect mutation: every noun, verb and adjective is said in a "hard" form to anyone of an older age set |
+| Neighbours then | the ancestors of the other relic families of the cloud forest and páramo: [[langfam-155s-0212w|Family 62]] to the east, [[langfam-143s-0261w|Family 113]] and [[langfam-119s-0258w|Family 131]] on the heights to the north, [[langfam-154s-0279w|Family 76]] to the west, and [[langfam-209s-0222w|Family 134]] towards the coast |
+
+### Sounds
+
+**Consonants.** Thirteen basic consonants. The glottal stop is written *ʔ*, and *c* is /tʃ/, the *ch* of "church".
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**c* | \**k* | \**ʔ* |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five, *a, e, i, o, u*, each short or long. Long vowels are written with a circumflex: \**tâma* "person", \**sûla* (?) "hot spring".
+
+**Syllables and stress.** Syllables are CV or CVC, and words have two or three syllables. Stress falls on the first syllable, which is why the first consonant of a word carries so much weight.
+
+**The three grades.** The first consonant of every noun, verb and adjective has three forms, called **grades** by scholars:
+- the **plain** grade, the citation form;
+- the **soft** grade, in which stops become glides or fricatives;
+- the **hard** grade, in which the consonant is said with the throat closed (glottalized), written with a dot below.
+
+| Plain | \**p* | \**t* | \**c* | \**k* | \**s* | \**m* | \**n* | \**l* | vowel |
+|---|---|---|---|---|---|---|---|---|---|
+| Soft | \**w* | \**r* | \**y* | \**h* | \**z* | \**w* | \**n* | \**l* | vowel |
+| Hard | \**p̣* | \**ṭ* | \**c̣* | \**ḳ* | \**ṣ* | \**ṃ* | \**ṇ* | \**ḷ* | \**ʔ* + vowel |
+
+So \**tâma* (person) has the soft form \**râma* and the hard form \**ṭâma*. A hard stop is popped out with the throat shut, much like an ejective; a hard \**ṃ*, \**ṇ* or \**ḷ* starts with a catch in the throat. *z* is found only as the soft grade of *s*. Two soft grades merged: \**p* and \**m* both soften to \**w*, so \**wîro* may be the plural of \**pîro* (net) or of \**mîro* (?) (wing).
+
+**Where the grades came from.** The branches show that both mutations were once separate words. The soft grade comes from old vowel-final prefixes, a plural \**a-* and a completive \**e-*, that softened the consonant after them and were then lost, much as the Celtic mutations of Earth came from lost endings of the word before. The hard grade comes from the word \**ʔe* "elder", once said before words addressed to the old; its glottal stop fused with the first consonant. Fossils keep both: \**ʔeke* "elder", the source, still has its own glottal stop, and the old prefix \**a-* survives in \**awu* "all".
+
+### Nouns
+
+Nouns have no case and no gender. Who did what is shown by word order.
+
+**Number by mutation.** The soft grade makes a plural: \**pici* (cavy), \**wici* (cavies); \**kelu* (man), \**helu* (men). Nouns beginning with *n*, *l* or a vowel cannot mutate, and add the word \**awu* "all" instead.
+
+**Possession.** The possessor follows the possessed noun, joined by \**i*: \**pato i kelu* "the man's shelter". Body parts and kin take a pronoun suffix instead: \**kopi-ka* "my hand-and-arm".
+
+The body is divided differently from most languages: \**kopi* is the whole arm from shoulder to fingertips, and \**tiku* the whole leg from hip to toes. There is no separate word for hand or foot; one says "the end of the arm".
+
+### Verbs
+
+**Endings.** A verb root ends in a vowel, which the ending replaces. The endings fuse the subject's person with the mood, and there is no separate number:
+
+| | Statement | Wish or command |
+|---|---|---|
+| 1st person | \**-em* | \**-ime* |
+| 2nd person | \**-os* | \**-u* |
+| 3rd person | \**-a* | \**-ilo* |
+
+So from \**tale-* (go): \**talem* "I go", \**talos* "you go", \**tala* "she goes", \**talu!* "go!", \**talilo* "let him go".
+
+**Aspect by mutation.** The soft grade marks a completed act: \**tala* "she goes", \**rala* "she went"; \**coka* "he eats", \**yoka* "he ate". The future is the particle \**mî* before the verb: \**mî tala* "she will go".
+
+**Respect overrides everything.** The hard grade is the respect grade (see below). A word has only one first consonant, so it cannot be hard and soft at once. When speaking to an elder, the plural is shown by \**awu* "all" and the completed aspect by the suffix \**-ne*: \**ṭala-ne* "she went" (said to an elder). Speech to elders is therefore slower and more analytic than speech among equals, and listeners hear that as dignified.
+
+### The respect mutation
+
+The family's signature joins the grades to its society. Children were initiated in groups every seventh year, and each group formed a named **age set** (\**sopi*) that moved through life together. Sets were ranked by age, and that rank decided the grade of every content word in a conversation:
+
+- **To a member of any older set**, a speaker uses the hard grade on every noun, verb and adjective, whatever it refers to: \**Ṭu ṭalos nu ṭûpe ye?* "Are you going up the mountain, elder?"
+- **To one's own set and to younger sets**, plain and soft grades are used as grammar requires: \**Tu talos nu tûpe ye?*
+- **To the set of one's grandparents' age** (two sets up), the hard grade is dropped again. Between alternate generations familiarity is expected, as in many Earth societies.
+
+Pronouns and small words never mutate, so the respect lies in the content of the sentence: a person speaking to an elder "hardens the world" for them. In the speakers' belief the throat catch was a small bow, made with the voice.
+
+### Pronouns
+
+The plural pronouns are soft grades of the singular ones, a pattern older than the proto-language:
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ka* | \**ha* |
+| 2nd | \**tu* | \**ru* |
+| 2nd, to an elder | \**ṭu* | \**ṭu awu* |
+| 3rd | \**pe* | \**we* |
+
+The respectful \**ṭu* is the only pronoun that takes a grade.
+
+### Word order
+
+Subject, verb, object, with prepositions and the possessor after the noun. Adjectives follow the noun and take the same grade as it does: \**helu yeka* "the tall men" (\**kelu*, \**ceka*). Questions end in \**ye*, negation is \**ma* before the verb, and the particle \**mî* marks the future.
+
+### Numbers
+
+The family counted in fives, with the arm as five: 1 \**tani*, 2 \**lowe*, 3 \**mupe*, 4 \**caca*, 5 \**kopi*. Six is \**kopi tani*, ten \**kopi lowe* ("two arms"), and twenty \**tâma* "a person", all four limbs.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Kelu nika tâku.* | man see-3.ST deer | The man sees the deer. |
+| \**Râma yoka wici.* | person.SOFT eat.SOFT-3.ST cavy.SOFT | The people ate the cavies. |
+| \**Ḳelu ṭala-ne nu ṭûpe.* | man.HARD go.HARD-3.ST-CMPL to mountain.HARD | The man went up the mountain. (Said to an elder.) |
+| \**Ka ma rawem lôme.* | 1SG NEG see.SOFT-1.ST afternoon.cloud | I did not see the afternoon cloud. (From \**tawe-* "notice", soft \**rawe-*.) |
+| \**Tu mî lupos rulka ye?* | 2SG FUT gather-2.ST tuber.SOFT Q | Will you gather tubers? |
+
+### Speech and use
+
+- **The set name.** Members of one age set call each other by the set's name, not their own. Personal names are for the family and for one's juniors.
+- **Mistakes are rude.** Forgetting to harden a word to an elder is taken as a deliberate slight. Hardening a word to someone younger is mockery: it means "you act as if you were old".
+- **Softening as tenderness.** Old people speak to small children in the soft grade, as if to many: "you lot", a fond plural.
+- **The cloud greeting.** Every afternoon the cloud climbs from the valleys into the forest. The usual greeting is \**Lôme milo tu ye?* "Has the cloud reached you?", answered \**Milo* "It came" or \**Ma milo* "Not yet". To an elder, every content word is hardened: \**Ḷôme ṃilo ṭu ye?*
+
+### Vocabulary
+
+The vocabulary is that of foragers in cool, wet mountain forest with grassland above. It has many words for cloud, drizzle and sleet, for tree ferns, moss, cane and the giant rosette plants, but none for the sea, grain or herds.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**tâma* | person; twenty | Soft \**râma* "people" |
+| \**kelu* | man | |
+| \**pino* | woman | |
+| \**cuwa* | child; nephew, niece | |
+| \**mina* | mother; any woman of the parents' generation | Kinship is generational, of the Hawaiian type |
+| \**kâto* | father; any man of the parents' generation | |
+| \**sela* | sibling; cousin | Anyone of one's own generation |
+| \**nûhe* | grandparent | Any of the grandparents' generation |
+| \**limo* | spouse | |
+| \**sopi* | age set | |
+| \**ʔeke* | elder | Source of the hard grade |
+| \**pulu* | head | |
+| \**nîki* | eye | |
+| \**tasa* | ear | |
+| \**lâwe* | mouth | |
+| \**kopi* | arm and hand; five | One word for the whole limb |
+| \**tiku* | leg and foot | |
+| \**cômo* | heart | |
+| \**sîla* | blood | |
+| \**kapo* | bone | |
+| \**hâwi* | breath; soul | |
+| \**pesu* | hair | |
+| \**lepa* | skin | |
+| \**nopu* | cloud | |
+| \**lôme* | the afternoon cloud | Rises from the valleys each afternoon |
+| \**tisi* | drizzle | |
+| \**kôla* | rain | |
+| \**ceke* | sleet | |
+| \**sêru* | ice | (?) |
+| \**sâpi* | water | |
+| \**kecu* | stream | |
+| \**sûla* | hot spring | (?) Also its salt |
+| \**tûpe* | mountain | |
+| \**tewo* | stone | |
+| \**mulo* | peat bog | |
+| \**pâki* | sun | |
+| \**melu* | the great moon; a month | |
+| \**kiwe* | the small moon | |
+| \**tiyi* | star | |
+| \**celo* | day | |
+| \**nûma* | night | |
+| \**kimo* | tree | |
+| \**patuma* | tree fern | Its pith was a staple starch |
+| \**colo* | giant rosette plant | Its woolly leaves lined beds |
+| \**lumu* | moss | |
+| \**sika* | cane | |
+| \**tulka* | wild tuber | An areal word; compare Family 62 \**tɨlkɨ* |
+| \**pici* | cavy | |
+| \**tâku* | mountain deer | |
+| \**mâsu* | bear | |
+| \**kolomi* | great vulture | |
+| \**cicîli* | hummingbird | |
+| \**ceni* | fire | |
+| \**pato* | shelter, house | |
+| \**lîme* | net | |
+| \**pîro* | net bag | |
+| \**ʔôla* | ghost | |
+| \**nale* | name | |
+| \**noku* | dark, black | One of four colour terms, with \**pesa* (light), \**cika* (red) and \**tolu* (green and blue) |
+| \**tale-* | go | |
+| \**milo-* | come; arrive | |
+| \**nike-* | see | |
+| \**tawe-* | notice | |
+| \**kâwi-* | know | |
+| \**lâpe-* | say | |
+| \**coke-* | eat | |
+| \**sule-* | drink | |
+| \**teka-* | give | |
+| \**kuli-* | take | |
+| \**pane-* | make | |
+| \**pûme-* | die | |
+| \**nomu-* | sleep | |
+| \**kesu-* | dig | Also "digging stick" |
+| \**lupa-* | gather | |
+| \**tapi-* | hunt | |
+| \**cawe-* | sing | |
+
+**Loans.** The proto-language is older than any of the great families around it, so its loans are all in the daughters. Branch 54.1 took words for farming and trade from branch 1.2 of [[langfam-461n-0234e|Family 1]]: *haso* "grain, bought flour" from Proto-1.2 \**xaš* (Family 1 \**kʰaš*), and *poro* "field" from \**forð* (Family 1 \**pʰord*). Both were fitted into the grade system at once, so *haso* is treated as the soft grade of a plain *kaso* that never existed, and speakers say *ḳaso* to an elder.
+
+### In the daughters
+
+- **Branch 54.1** (about 2 million speakers, around 16°S 25°W, in cloud forest and páramo at about 2,600 m, still foragers and specialists) kept all three grades. It extended the respect grade to pronouns, so *ḳa* "I" is now how one speaks of oneself to an elder.
+- **Branch 54.2** (about 150,000, on páramo and ice around 12°S 25°W, at about 3,400 m) lost the hard grade as a sound: the glottal catch became a high tone, so that respect is now carried by pitch on the first syllable.
+- **Branch 54.3** (about 81,000, in warm rainforest around 17°S 21°W, at about 1,100 m) gave up age sets. The hard grade survives only in addressing the dead and in a few fixed words.
+- **Branch 54.4** (about 36,000, in wet scrub woodland around 16°S 22°W, at about 2,300 m) lost the soft grade's plural. It now marks the plural with *awu*, and the soft grade only marks the past.

@@ -34,3 +34,179 @@ Family 93 (southeast Bēsadō highland relics) is one of the old families of hum
 
 [[langfam-155s-0212w|Family 62 (southeast Bēsadō lowland relics)]] (39 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (27 % of its borders), [[langfam-116s-0197w|Family 141 (southeast Bēsadō highland isolate)]] (15 % of its borders), [[langfam-143s-0261w|Family 113 (southeast Bēsadō highland relics)]] (8 % of its borders), [[langfam-103s-0226w|Family 182 (southeast Bēsadō highland relics)]] (7 % of its borders), [[langfam-165s-0224w|Family 54 (southeast Bēsadō lowland relics)]] (4 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the páramo of the northern ranges, a country of deep glacial valleys between ice fields to the north and rainforest falling away to the east. Its three branches agree well on the grammar, and especially on the order of words and on the mood that its speakers used to speak to the mountains. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 12°S 22°W |
+| Homeland | páramo grassland and bog at about 2,600 m, in steep valleys under glaciers, with rainforest in the gorges below; hunting deer and cavies, and gathering tubers and rosette-plant pith |
+| Typology | agglutinative, suffixing; ergative–absolutive; verb-second |
+| Signature | the echo mood: words spoken to the mountains, which the echo makes binding |
+| Neighbours then | the ancestors of [[langfam-155s-0212w|Family 62]] in the cloud forest to the south, [[langfam-116s-0197w|Family 141]] to the east, and [[langfam-143s-0261w|Family 113]], [[langfam-103s-0226w|Family 182]] and [[langfam-165s-0224w|Family 54]] around the ice fields |
+
+### Sounds
+
+**Consonants.** Nineteen, many written with two letters. *x* is /ʃ/, the *sh* of "ship"; *lh* is a voiceless *l*, made by blowing past the sides of the tongue; *tl* is a *t* released through the sides of the tongue, as in Nahuatl; *hw* is a voiceless *w*.
+
+| | Labial | Alveolar | Lateral | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | | \**k*, \**kw* | \**ʔ* |
+| Affricate | | \**ts* | \**tl* | | | |
+| Fricative | | \**s* | \**lh* | \**x* | \**hw* | \**h* |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid | | \**r* | \**l* | | | |
+| Glide | \**w* | | | \**y* | | |
+
+**Vowels.** Five, *a, e, i, o, u*, and the diphthongs *ai* and *au*.
+
+**Syllables and stress.** CV and CVC. Stress falls on the first syllable of the root.
+
+### Nouns
+
+The language is **ergative**: the subject of a transitive verb takes a special ending, the **ergative**, while the subject of an intransitive verb and the object of a transitive one are both left bare, the **absolutive**. So \**tokwe* "man" is bare in "the man came" and in "the deer saw the man", but \**tokwe-hwa* in "the man killed the deer".
+
+| Case | Ending | Use |
+|---|---|---|
+| Absolutive | none | intransitive subject; object |
+| Ergative | \**-hwa* | transitive subject; also "by means of" |
+| Genitive | \**-lhi* | possessor |
+| Locative | \**-ko* | at, in, to |
+| Ablative | \**-tsu* | from |
+
+Nouns have no gender. A plural \**-tu* is used only for people.
+
+### Verbs
+
+The verb takes suffixes for aspect, for mood and for the person of the absolutive:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Aspect | none (ongoing), \**-ki* (completed), \**-lho* (future) |
+| Absolutive person | \**-na* (me), \**-xi* (you), none (him, her, it); plural \**-tu* |
+| Mood | none (statement), \**-ka* (question), \**-tsi* (command), echo (see below) |
+
+**The echo mood.** The family's signature is a mood for words addressed to the mountains. It is formed by **copying the last vowel of the verb with an \**h* between**, like an echo: \**kwaso-lho-na* "I will return" becomes \**kwaso-lho-na-aha* "I will return (and the mountain hears it)".
+
+In the speakers' belief the mountains were listeners, and the echo was their answer. A word spoken in the echo mood and shouted across a valley so that the echo came back was **witnessed by the mountain** and could not be taken back. It was used for:
+- vows, oaths and marriage promises;
+- curses;
+- the naming of a child, whose name was shouted once into the valley;
+- the last calling of a dead person's name, after which it was not said again.
+
+An echo-mood word said where there is no echo, or in fog, which swallows the echo, is not binding. So no oaths were sworn on foggy days, and a promise "made in the fog" is one that does not count.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**nau* | \**nautu* |
+| 2nd | \**xie* | \**xietu* |
+| 3rd | \**ya* | \**yatu* |
+
+They take the case endings: \**nau-hwa* "I (doing something to someone)". As absolutives they are usually dropped, since the verb marks them.
+
+### Word order
+
+**The verb comes second.** In a statement, the verb is always the second element. The first place holds the **topic**, whatever the speaker is talking about, and may be the ergative subject, the object, or a word of time or place:
+- \**Tokwe-hwa itsi-ki taxe.* "The man killed the deer."
+- \**Taxe itsi-ki tokwe-hwa.* "The deer, the man killed it."
+- \**Telhu wani-ki-na.* "Yesterday I came."
+
+If nothing is topical, the first place is filled by the particle \**ai* "so it is". Yes-or-no questions put the verb first: \**Wani-ki-xi-ka?* "Did you come?". The echo mood also breaks the rule: there the **verb comes first**, so that the mountain hears the act before anything else.
+
+On Earth, verb-second order is best known from the Germanic languages, and the combination with ergativity from Kashmiri. Possessors come before the noun with \**-lhi*, adjectives after it.
+
+**Space.** Directions were not up and down the slope but **iceward** (\**sixi-ko*, towards the glaciers in the north) and **forestward** (\**nawe-ko*, towards the rainforest in the east), and every valley was described by these two.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tokwe-hwa itsi-ki taxe.* | man-ERG kill-CMPL deer | The man killed the deer. |
+| \**Telhu wani-ki-na.* | yesterday come-CMPL-1SG | Yesterday I came. |
+| \**Ai lhetu-ki hwolo.* | so.it.is die-CMPL bear | The bear has died. |
+| \**Kwaso-lho-na-aha, tlapi!* | return-FUT-1SG-ECHO mountain | I will return, mountain! (A vow, shouted across a valley.) |
+
+### Speech and use
+
+- **Shouting is for the mountains.** Ordinary speech is quiet. Raising the voice in a valley, outside the echo mood, is rude, because it calls the mountain to witness something it was not asked to hear.
+- **Witnesses.** When a vow was made, all who heard the echo were witnesses with the mountain. A person accused of breaking one is asked, before the witnesses, \**Hwaku-ki-xi-ka?* "Did you vow?", and cannot answer "no".
+- **Names.** Because a child's name was given in the echo mood, saying someone's name loudly in the open was a kind of oath. People used kin terms in the open air and names only indoors.
+- **The greeting** on a path is \**Sixi-ko? Nawe-ko?* "Iceward? Forestward?", asking which way the other is going.
+
+### Vocabulary
+
+The vocabulary is that of hunters in cold, high grassland between ice and rainforest. It has words for glaciers, echoes, fog and rosette plants, but none for the sea or farming.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**lhaku* | person | |
+| \**tokwe* | man | |
+| \**hwine* | woman | |
+| \**tsitsu* | child | |
+| \**nexi* | mother | Kinship of the Eskimo type: parents and siblings apart from all other relatives |
+| \**kwalhe* | father | |
+| \**hwatu* | sibling | |
+| \**xolo* | spouse | |
+| \**tsoko* | head | |
+| \**nitla* | eye | |
+| \**kwahi* | ear | |
+| \**uxe* | mouth | |
+| \**palhi* | hand | |
+| \**tlaku* | foot | |
+| \**lhoso* | heart | |
+| \**xewa* | blood | |
+| \**kitle* | bone | |
+| \**hwehwe* | breath, soul | |
+| \**tlapi* | mountain | Addressed as a listener |
+| \**lhohe* | echo | "the mountain's answer" |
+| \**totlo* | valley | |
+| \**sixi* | ice, glacier | Also "iceward" |
+| \**kwexe* | snow | |
+| \**ponu* | cloud | |
+| \**hwaru* | fog | |
+| \**tsala* | rain | |
+| \**uli* | water | |
+| \**lhatse* | stream | |
+| \**kotsa* | stone | |
+| \**sele* | grass | |
+| \**pitlo* | giant rosette plant | |
+| \**nawe* | forest | Also "forestward" |
+| \**xutu* | tree | |
+| \**weli* | sun | |
+| \**hwaso* | the great moon; a month | |
+| \**tlitli* | the small moon | |
+| \**ixe* | star | |
+| \**lhuma* | night | |
+| \**telhu* | yesterday | |
+| \**taxe* | deer | |
+| \**kwiki* | cavy | |
+| \**hwolo* | bear | |
+| \**lhakwa* | great vulture | |
+| \**potsa* | fire | |
+| \**kalhe* | house | |
+| \**tlemi* | spear | |
+| \**hwaku* | vow | |
+| \**yaxi* | ghost | |
+| \**pala-* | go | |
+| \**wani-* | come | |
+| \**kwaso-* | return | |
+| \**nitli-* | see | From \**nitla* (eye) |
+| \**lhoxe-* | know | |
+| \**tsupe-* | eat | |
+| \**itsi-* | kill | |
+| \**lhetu-* | die | |
+| \**hwaku-* | vow | |
+| \**tlake-* | hunt | |
+
+**Loans.** All loans are in the daughters. Branch 93.1 took from branch 1.2 of [[langfam-461n-0234e|Family 1]] *lhake* "lake" (Proto-1.2 \**lāke*, Family 1 \**lāqo*) and *tsele* "everyday name" (Proto-1.2 \**čele*, Family 1 \**ťeli*). The loan let speakers say a name aloud without the weight of the echo-given name, and it became the name used with strangers.
+
+### In the daughters
+
+- **Branch 93.1** (about 330,000 speakers, on páramo and in rainforest gorges around 14°S 21°W, at about 2,200 m) kept verb-second order but lost the ergative in nouns, under the influence of Family 1's branch 1.2, which also puts the verb second.
+- **Branch 93.2** (about 130,000, among glaciers around 12°S 22°W, at about 2,950 m) extended the echo mood to the ice: a vow may be shouted at a glacier's face, and an icefall that follows is the ice's answer.
+- **Branch 93.3** (about 106,000, on the highest, coldest páramo around 13°S 23°W, at about 3,550 m) is the most conservative; its echo vowel is now sung on a falling pitch, and its vows are a recognized song form.

@@ -22,3 +22,81 @@ aliases: [Family 193]
 
 Family 193 (island isolate) is a language isolate of humans: a single language with no known relatives, the last survivor of a family that covered more ground before the expansions of the last 9,000 years. It is spoken over about 6,498 km².
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives, and its island has no neighbours. Its ancestor, which scholars call Pre-193, is reached only by **internal reconstruction**, and by comparing the speech of the north and south shores; it is shallower and less certain than a family proto, and describes the language perhaps one or two thousand years ago. It is one of the most striking languages of the world to hear: many of its words, and some whole sentences, have no vowels at all. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | the language has been on the island 9,000 years or more; Pre-193 describes it perhaps 1,000–2,000 years ago, around 26°S 27°W |
+| Homeland | a warm, dry island of grassland (under 400 mm of rain a year) with lagoons, reefs and rocky shores; fishing with nets and spears, shellfish gathering, turtle hunting |
+| Typology | agglutinative; ergative–absolutive; verb–subject–object; words without vowels |
+| Signature | vowelless words, with consonants as the cores of syllables; and a fish calendar told by the small moon's tides |
+| Neighbours then | none; the island is far from any shore |
+
+### Sounds
+
+- **Consonants** (nineteen): *p, t, k, kw, q, qw, ʔ*; *ts*; *s, ɬ, x, xw, h*; *m, n, l*; *w, y*. *q* is a *k* made at the uvula, *x* the *ch* of "loch", *ɬ* a voiceless *l* (as in Welsh *ll*), and *kw, qw, xw* are said with rounded lips.
+- **Vowels**: three, *a, i, u*, and they are rare.
+- **Words without vowels.** Any consonant can carry a syllable, as the *n* of English "button" does. So \**sxwt* "fish", \**kwɬp* "net" and \**tqs* "spear" are whole words. Comparing the shores and old reduplicated forms shows where the vowels went: short *i* and *u* were lost between voiceless consonants, and then most short unstressed vowels. The south-shore \**tsit* "child" still has the vowel that the north shore has lost (\**tst*). On Earth, the Nuxalk language of the Pacific coast of North America has words of the same kind.
+
+### Grammar
+
+**Ergative.** The subject of a transitive verb takes the proclitic \**ɬ=* "by"; the object and the subject of an intransitive verb are bare.
+
+**Verbs** come first and take an aspect suffix, \**-tx* (completed) or \**-ɬk* (intended), then the absolutive person: \**-n* (me), \**-xw* (you), none (him, her, it). Free pronouns are \**ʔnts* (I), \**ʔnu* (you) and \**ta* (he, she).
+
+**Order.** Verb, subject, object: \**Tqs-tx ɬ=ʔmts sxwt* "the man speared a fish". Possessors follow the noun, and place is shown by \**ʔs* "at" before the noun.
+
+**The fish calendar.** The small moon goes through its phases every twelve days, raising strong tides at its new and full. Each run of spring tides was named after the fish that came in with it, and these names were the island's months: \**kwlkw-ʔasa* "the mullet tide", \**ʔtst-ʔasa* "the sardine tide", and so on through some thirty tides a year. Times are given by them: \**ʔs kwlkw-ʔasa* "at the mullet tide".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Tqs-tx ɬ=ʔmts sxwt.* | spear-CMPL ERG=man fish | The man speared a fish. |
+| \**Ɬks-tx-n.* | sleep-CMPL-1SG | I slept. (A whole sentence without a vowel.) |
+
+### Speech and use
+
+- **Calling over wind and water.** Vowelless words carry badly in the island's strong wind. When calling from canoe to canoe, speakers put an *a* into every syllable: \**Tqs-tx* becomes *Taqasatax*. This calling form is also used for songs, so the island's songs sound like a different language.
+- **The greeting** is \**Stam sxwt?* "Which fish?", that is, "which tide is it?", a way of asking how the fishing goes.
+- **Quiet speech.** Indoors, vowelless speech is the natural, intimate way of talking; children who add vowels are told they are "calling across the house".
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ɬqt* | person | |
+| \**ʔmts* | man | |
+| \**sɬkm* | woman | |
+| \**tst* | child | South shore \**tsit* |
+| \**kwm* | mother | |
+| \**xpt* | father | |
+| \**qtsxw* | sea | |
+| \**ʔasa* | spring tide; month | |
+| \**tqwm* | the small moon | Its tides set the calendar |
+| \**swla* | the great moon | |
+| \**ɬqa* | sun | |
+| \**xwxw* | wind | |
+| \**ʔqwa* | fresh water | Scarce on the island |
+| \**tsk* | rock | |
+| \**sxwt* | fish | |
+| \**kwlkw* | mullet | |
+| \**ʔtst* | sardine | |
+| \**qaqa* | turtle | |
+| \**ɬxm* | shellfish | |
+| \**kwɬp* | net | |
+| \**txwp* | canoe | |
+| \**sql* | fire | |
+| \**nxwm* | house | |
+| \**stam* | what, which | |
+| \**tqs* | spear; to spear | |
+| \**ɬks* | sleep | |
+
+**Loans.** The island has no neighbours, but traders from Family 1's coastal branches reached it. From them came *xas* "flour" (Proto-1.2 \**xaš*, Family 1 \**kʰaš*) and *tluk* "clay pot" (Proto-1.2 \**ðolk*, Family 1 \**dolq*), probably through a southern daughter of branch 1.2 of [[langfam-461n-0234e|Family 1]]. Since the vowel loss was long over, loans keep their vowels, and foreign words stand out at once.
+
+### Today
+
+About 8,900 people speak the language, all on the island. The north and south shores differ in how many vowels they have lost. The language is spoken by every generation, but many young people leave for the mainland, and men who trade speak a Family 1 language as well. Its isolation has protected it so far; it is vulnerable because its speakers are so few.

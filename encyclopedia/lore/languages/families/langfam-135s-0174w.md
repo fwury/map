@@ -33,3 +33,120 @@ Family 130 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-155s-0212w|Family 62 (southeast Bēsadō lowland relics)]] (44 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (39 % of its borders), [[langfam-209s-0222w|Family 134 (southeast Bēsadō rainforest relics)]] (13 % of its borders), [[langfam-165s-0224w|Family 54 (southeast Bēsadō lowland relics)]] (4 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the warm rainforest where the eastern ranges come down to the sea. It is reconstructed from two closely related branches, so its grammar is fairly certain but much of its vocabulary may be younger than it looks. Its most audible feature is nasality, which runs backwards through a word, and, in the hunters' register, through a whole sentence. Forms are written as they were pronounced, with nasality applied. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 14°S 17°W |
+| Homeland | warm, very wet lowland and hill rainforest at about 850 m, reaching the coast; hunting with blowpipes, fishing in rivers and on the shore, gathering fruit |
+| Typology | agglutinative; nominative–accusative; verb–object–subject; nasal harmony spreading leftward |
+| Signature | the murmured hunting register, in which a whole sentence is spoken through the nose |
+| Neighbours then | the ancestors of [[langfam-155s-0212w|Family 62]] in the cloud forest inland and [[langfam-209s-0222w|Family 134]] along the coast to the south |
+
+### Sounds
+
+**Consonants.** Sixteen. *ʔ* is the glottal stop.
+
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid | | \**r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Five oral vowels, *a, e, i, o, u*, and five nasal ones, written with a hook: *ą, ę, į, ǫ, ų*.
+
+**Stress** falls on the last syllable of the root. Syllables are CV.
+
+**Nasal harmony.** Whether a root is nasal is decided by its stressed, last vowel. Nasality then spreads **leftward**, towards the start of the word, through vowels and through the "soft" consonants *h*, *ʔ*, *w* and *y*. Any other consonant stops it. So in \**hąwį* "hunt", nasality runs back from *į* through *w* and *h* to the start; in \**sįhį* "eye", it stops at *s*; and in \**tikį* "child", it stops at *k*. Prefixes are caught too: \**ʔa-* "I" + \**hąwį* gives \**ʔą-hąwį* "I hunt". Nothing spreads rightward, so suffixes stay oral: \**ʔą-hąwį-ti* "I hunted".
+
+This is the reverse of the nasality of [[langfam-127s-0792e|Family 48]] in the southwest of Ēkudō, which runs forward, from a nasal morpheme to the end of the word.
+
+### Grammar
+
+**Order.** Verb, object, subject: \**Wa-kito-ti kąwą poro* "the man saw the monkey", literally "saw the monkey the man". Possessors follow the noun, adjectives follow the noun, and there are prepositions.
+
+**Verbs** take a prefix for the subject, \**ʔa-* (I), \**hi-* (you), \**wa-* (he, she, it) and \**ya-* (they), and suffixes for aspect: none (ongoing), \**-ti* (completed), \**-ka* (future). Because the prefixes begin with soft consonants, they take on the nasality of a nasal root: \**hį-yųhą-ti* "you came", but \**hi-kito-ti* "you saw". Alignment is nominative: the subject of every verb takes the same prefix.
+
+**Nouns** have no case. A plural \**-ru* is used for people and animals. The particle \**ʔo* before a noun marks it as already known.
+
+**The hunting register.** When hunters are close to game, they switch to a register in which **every vowel of the sentence is nasal** and the mouth is kept nearly closed. The result is a low, humming murmur that carries a few steps and, the hunters held, sounds to animals like bees or wind. Oral consonants are softened, and the harmony rule is overridden: everything is nasal. Children learned it as a game, and it was also used at night and near a sleeping baby. Scholars think the ordinary harmony may have grown from this register, as nasality from the hunters' speech fixed itself in words for game and stealth, many of which are nasal: \**hąwį* "hunt", \**yǫhį* "creep", \**hųwį* "game animal".
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Wa-kito-ti kąwą poro.* | 3-see-CMPL monkey man | The man saw the monkey. |
+| \**ʔą-hąwį-ti.* | 1-hunt-CMPL | I hunted. (The prefix \**ʔa-* is nasalized by the root.) |
+| \**Wą-yǫhį-ti ʔoyo.* | 3-creep-CMPL cat | The cat crept. |
+| \**Wą-yǫhį-tį ʔǫyǫ.* | 3-creep-CMPL cat | The cat crept. (The same sentence in the hunting register, with every vowel nasal.) |
+
+### Speech and use
+
+- **Silence on the trail.** Outside the hunting register, speech on a hunting trail is forbidden. A hunter who must speak aloud has, by speaking, ended the hunt.
+- **Murmur as intimacy.** Outside the hunt, the register is used between spouses at night and to calm children. Using it to an adult stranger is unsettling, "as if they were game".
+- **Tides.** On the coast the day's work follows the small moon's strong tides. The greeting there is \**Hąyų wą-yųhą-ti?* "Has the tide come?", and fishing is planned by its answer.
+
+### Vocabulary
+
+The vocabulary is that of hunters and fishers in warm rainforest by the sea. It has words for tides, monkeys, blowpipes and palms, but none for cold, snow or herds.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**hįyą* | person | |
+| \**poro* | man | |
+| \**ʔęwę* | woman | |
+| \**tikį* | child | |
+| \**yǫhų* | mother | |
+| \**tasa* | father | |
+| \**kodo* | head | |
+| \**sįhį* | eye | |
+| \**tųwą* | ear | |
+| \**bąʔų* | mouth | |
+| \**hųhų* | nose | Fully nasal |
+| \**rapi* | hand | |
+| \**kųyų* | heart | |
+| \**hąwą* | breath, soul | |
+| \**pąhą* | sea | |
+| \**hąyų* | tide | |
+| \**siro* | river | |
+| \**yąʔį* | water | |
+| \**turu* | rain | |
+| \**poko* | tree | |
+| \**tawi* | palm | |
+| \**kiri* | fruit | |
+| \**tapo* | sun | |
+| \**ʔįwą* | the great moon; a month | |
+| \**sesi* | the small moon | It "pulls the tide" |
+| \**rųhį* | night | |
+| \**kąwą* | monkey | |
+| \**budu* | forest pig | |
+| \**ʔoyo* | spotted cat | |
+| \**piri* | bird | |
+| \**kaso* | fish | |
+| \**hųwį* | game animal | |
+| \**pusi* | blowpipe | Also "shoot" |
+| \**pora* | canoe | |
+| \**tuʔi* | fire | |
+| \**ʔąhą* | spirit | |
+| \**tara-* | go | |
+| \**yųhą-* | come | |
+| \**kito-* | see | |
+| \**tųwę-* | hear | Compare \**tųwą* (ear) |
+| \**pasu-* | kill | |
+| \**hįʔį-* | die | |
+| \**ʔųmų-* | sleep | |
+| \**hąwį-* | hunt | |
+| \**yǫhį-* | creep | |
+
+**Loans.** All loans are in the daughters. From branch 1.2 of [[langfam-461n-0234e|Family 1]], whose farmers settled beside them, the coastal branch took *yora* "farmer, outsider" from Proto-1.2 \**youla* "person" (Family 1 \**yūla*), and *pei* "rice seed" from \**fein* "seed" (Family 1 \**pʰīn*), once the rice-growers of 1.2.4 had settled nearby. Both are oral, and the hunters say they "sound like farmers".
+
+### In the daughters
+
+- **Branch 130.1** (about 90,000 speakers, on the coast around 17°S 20°W, at about 600 m) kept the harmony intact. Its fishers made a second murmured register for the canoe, so as not to "wake the sea".
+- **Branch 130.2** (about 83,000, in hill rainforest inland around 16°S 20°W, at about 1,100 m) let nasality pass through *r* as well, which turned it into *n*: \**rųhį* "night" became *nųhį*. Its hunting register is still taught to every child.

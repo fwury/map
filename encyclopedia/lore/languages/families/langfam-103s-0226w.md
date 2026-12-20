@@ -33,3 +33,96 @@ Family 182 (southeast Bēsadō highland relics) is one of the old families of hu
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (59 % of its borders), [[langfam-103s-0232w|Family 169 (southeast Bēsadō highland isolate)]] (22 % of its borders), [[langfam-124s-0223w|Family 93 (southeast Bēsadō highland relics)]] (20 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more in the glacier valleys of the northern ranges. It is reconstructed from two small, close branches, so its grammar is fairly certain but its age is hard to see in it. Its society was divided into two halves by generation, and its pronouns say which half a person belongs to. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 10°S 23°W |
+| Homeland | cool, very wet valleys at about 2,450 m below glaciers, with cloud forest and bog; hunting, snaring birds, gathering tubers and cane shoots |
+| Typology | agglutinative; active–stative; subject–verb–object; stress on the last syllable |
+| Signature | generation halves: pronouns differ by whether a person is in the speaker's half (own generation, grandparents, grandchildren) or the other (parents, children) |
+| Neighbours then | [[langfam-103s-0232w|Family 169]] in the next valleys and [[langfam-124s-0223w|Family 93]] on the páramo to the south |
+
+### Sounds
+
+- **Consonants** (eighteen), written with letters of the phonetic alphabet: *p, b, t, d, k, g*, *tʃ* (as in "church"), *s, ʃ* ("sh"), *ʒ* (the *s* of "measure"), *h*, *m, n, ɲ* (as in Spanish *ñ*), *l, r*, *w, j* (the *y* of "yes").
+- **Vowels**: *i, e, a, o, u*.
+- **Stress** falls on the last syllable of a word: \**muˈro* "bear".
+
+### Grammar
+
+**Two halves.** Every person belongs to one of two **generation halves**. One's own generation, one's grandparents' and one's grandchildren's form one half; one's parents' and one's children's generations form the other. Halves alternate down the generations, so a grandmother and her granddaughter are in the same half. Anthropologists of Earth call these alternate-generation moieties; they are best known from Australia.
+
+**Pronouns** must say which half the person referred to is in, counted from the speaker:
+
+| | My half | The other half |
+|---|---|---|
+| you | \**do* | \**te* |
+| he, she | \**ʒa* | \**ɲu* |
+| they | \**ʒaba* | \**ɲuba* |
+| we | \**ʃima* (all of us in one half) | \**ʃiko* (we, across both halves) |
+
+"I" is \**ʃi*. Outsiders, who have no half, are \**ʃele*.
+
+**Active–stative verbs.** The person who acts is a prefix, the same as the pronoun: \**ʃi-*, \**do-*, \**te-*, \**ʒa-*, \**ɲu-*. The person who undergoes, or is in a state, is a suffix: \**-ʃi*, \**-do*, \**-te*, \**-ʒa*, \**-ɲu*. So \**ʃi-ʃeta-ɲu* "I saw him (of the other half)", but \**ʒiʃa-ʃi* "I am cold", where nothing is done by the speaker. Completed aspect is \**-ka* after the root.
+
+**Order.** Subject, verb, object, with prepositions. Possessors follow the noun.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**ʒa ʒa-ʃeta-ka muro.* | 3.MINE 3.MINE.ACT-see-CMPL bear | He (of my half) saw the bear. |
+| \**ɲu ʒiʃa-ɲu.* | 3.OTHER be.cold-3.OTHER.UND | She (of the other half) is cold. |
+
+### Speech and use
+
+- **Ease and respect.** Within one's own half, talk is easy, teasing is allowed, and grandparents and grandchildren share names and jokes. Across halves, talk is formal: children do not tease parents, and requests to the other half are made through someone of one's own.
+- **The two "we"s.** A speaker asking for help uses \**ʃiko*, "we, both halves", to call on the whole community; \**ʃima* draws a line, and in a dispute between halves it is a declaration of sides.
+- **Strangers** are first asked \**Do? Te?* "Mine? Other?", that is, "which half are you?", and a stranger who cannot answer is \**ʃele* and spoken to with care.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**ʃi* | I | |
+| \**do*, \**te* | you (my half, the other half) | |
+| \**ʒa*, \**ɲu* | he, she (my half, the other half) | |
+| \**ʃele* | outsider | Belongs to no half |
+| \**ʒeba* | half (of the people) | |
+| \**ʃomu* | person | |
+| \**bada* | man | |
+| \**ɲela* | woman | |
+| \**tʃupi* | child | |
+| \**ʒeme* | grandparent; grandchild | One word: they are in one half |
+| \**dowa* | parent | |
+| \**muro* | bear | |
+| \**sali* | deer | |
+| \**gutu* | cavy | |
+| \**tʃiri* | bird | |
+| \**liwa* | glacier | |
+| \**ponu* | snow | |
+| \**ʃawe* | cloud | |
+| \**ʒuli* | rain | |
+| \**wido* | water | |
+| \**kebu* | stone | |
+| \**tomi* | cane | |
+| \**tulo* | wild tuber | An areal word; compare Family 54 \**tulka* |
+| \**noha* | fire | |
+| \**lume* | house | |
+| \**ɲosi* | sun | |
+| \**ʃeta-* | see | |
+| \**ʒiʃa-* | be cold | |
+| \**pare-* | go | |
+| \**dumo-* | eat | |
+| \**kolu-* | die | |
+
+**Loans.** All loans are in the daughters. Branch 182.1 took *tata* from Proto-1.2 \**θata* "father" (Family 1 \**tʰata*) of [[langfam-461n-0234e|Family 1]], as a polite term for any Family 1 man. Since outsiders have no half, it fills a gap in the pronouns.
+
+### In the daughters
+
+- **Branch 182.1** (about 9,800 speakers, in the lower, milder glacier valleys around 11°S 23°W, at about 2,150 m) now uses *tata* as the pronoun for any outsider, man or woman, in place of the old *ʃele*.
+- **Branch 182.2** (about 5,800, in higher valleys around 11°S 23°W, at about 2,900 m) kept the halves in full and added a fourth "we", for "we of the other half than you".

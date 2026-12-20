@@ -34,3 +34,170 @@ Family 76 (southeast Bēsadō highland relics) is one of the old families of hum
 
 [[langfam-165s-0224w|Family 54 (southeast Bēsadō lowland relics)]] (31 % of its borders), [[langfam-132s-0288w|Family 138 (southeast Bēsadō highland relics)]] (18 % of its borders), [[langfam-143s-0261w|Family 113 (southeast Bēsadō highland relics)]] (12 % of its borders), [[langfam-166s-0278w|Family 150 (southeast Bēsadō highland isolate)]] (10 % of its borders), [[langfam-181s-0274w|Family 107 (southeast Bēsadō highland relics)]] (8 % of its borders), [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (8 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The ancestor of the family was spoken 9,000 years ago or more on the páramo of the western ranges, the cold, wet grassland of giant rosette plants above the cloud forest. Its three branches agree closely on the verb and on the tones, less on the vocabulary, which has been reshaped by long contact with the neighbouring relic families. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | 9,000 years ago or more, around 15°S 28°W |
+| Homeland | páramo grassland and bog at about 2,900 m, cold (about 4 °C) and wet all year, with cloud forest in the valleys below; foraging and hunting of deer and cavies, and gathering of wild tubers |
+| Typology | agglutinative, suffixing; marked nominative, shown only by tone; verb–subject–object |
+| Signature | the debt aspect: every verb of giving, helping or working says whether it opens a debt, repays one, or is free |
+| Neighbours then | the ancestors of [[langfam-165s-0224w|Family 54]] to the east, [[langfam-132s-0288w|Family 138]] to the north, [[langfam-143s-0261w|Family 113]] on the higher ranges, and [[langfam-166s-0278w|Family 150]] and [[langfam-181s-0274w|Family 107]] to the south |
+
+### Sounds
+
+**Consonants.** Fifteen. *ç* is /tʃ/, the *ch* of "church", and *ħ* is a fricative made deep in the throat, like a hoarse, strong *h*.
+
+| | Labial | Alveolar | Palatal | Velar | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**ç* | \**k* | | \**ʔ* |
+| Fricative | \**f* | \**s* | | | \**ħ* | |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid | | \**l*, \**r* | | | | |
+| Glide | \**w* | | \**y* | | | |
+
+**Vowels.** Five: *a, e, i, o, u*.
+
+**Tone.** Every syllable has a high tone, written with an acute (*á*), or a low tone, unmarked. In nouns, the tone of every syllable but the last is fixed in the dictionary: \**ħáma* "woman" has a high first syllable, \**teku* "man" a low one. The tone of the **last syllable belongs to the grammar** (see *Nouns*).
+
+**Syllables.** CV or CVC, with most roots of two syllables. A word may not begin with a vowel; the glottal stop fills the gap.
+
+### Nouns
+
+Nouns have no gender and no plural; \**-yi* "a group" may be added. The language has a **marked nominative**: the subject of every verb, transitive or not, takes a **high tone on its last syllable**, while the object and the citation form keep it low.
+
+| | Citation, object | Subject |
+|---|---|---|
+| man | \**teku* | \**tekú* |
+| woman | \**ħáma* | \**ħámá* |
+| deer | \**ráfu* | \**ráfú* |
+
+On Earth, tone marks case in some East African languages, such as Maasai, which also put the verb first. The other cases are suffixes: \**-ri* "to, for", \**-ni* "of" and \**-fo* "at, in". A noun with a suffix is never a subject, so the suffix itself takes the low tone.
+
+Scholars think the subject tone is the remains of a lost suffix \**-á* (?), whose vowel merged with the noun's last vowel and left only its pitch.
+
+### Verbs
+
+The verb comes first and carries suffixes in a fixed order:
+
+| Slot | Forms |
+|---|---|
+| Root | |
+| Debt | \**-kú* (opens a debt), \**-ret* (repays a debt), \**-sa* (free, no debt) |
+| Aspect | none (ongoing), \**-po* (completed), \**-ló* (future) |
+| Subject person | \**-m* (1st), \**-ç* (2nd), none (3rd); plural \**-yi* |
+
+**The debt aspect.** About forty verbs, those of giving, feeding, carrying for someone, helping, building and teaching, must take one of the three debt suffixes:
+- \**-kú* says that the act **opens a debt**: the receiver now owes the doer;
+- \**-ret* says that it **repays** an earlier debt and closes it;
+- \**-sa* says that it is **free**, and no debt follows.
+
+Free acts were allowed only within one hearth, towards small children and towards the dead. The suffix \**-kú* comes from \**kúmi*, the knotted cord on which every household kept its debts; \**-ret* (?) from \**réte-* "untie". Foragers who share game and labour need to remember who owes whom, and these people made the memory grammatical. Later scholars compare it with the reciprocal labour of Earth's Andes.
+
+### Pronouns
+
+| | Singular | Plural |
+|---|---|---|
+| 1st | \**ne* | \**neyi* |
+| 2nd | \**ħu* | \**ħuyi* |
+| 3rd | \**ya* | \**yayi* |
+
+As subjects they take the high tone like nouns: \**né*, \**ħú*, \**yá*. They are used only for emphasis, since the verb marks the subject.
+
+### Word order
+
+Verb, subject, object. Since the subject is marked by tone, the object may come before the subject when it is the topic, and the tone keeps the sentence clear: \**Fóko-po ráfu ħúnú* "the bear ate the deer" and \**Fóko-po ħúnú ráfu* mean the same. The possessor follows the noun with \**-ni*, adjectives follow the noun, and questions end in \**-wa*.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Táre-kú-po tekú pónte ħáma-ri.* | give-OPEN-CMPL man.SUBJ meat woman-to | The man gave meat to the woman (and she owes him). |
+| \**Táre-ret-po ħámá pónte teku-ri.* | give-REPAY-CMPL woman.SUBJ meat man-to | The woman gave meat back to the man (and her debt is closed). |
+| \**Yómi-sa-po-m píri.* | feed-FREE-CMPL-1 child | I fed the child (freely). |
+| \**Lúso-kú-ló-ç ne-wa?* | help-OPEN-FUT-2 1SG-Q | Will you help me (and I will owe you)? |
+
+### Speech and use
+
+- **There is no word for "thanks".** One says \**Né kúmi-fo ħu-ni* (I.SUBJ cord-in 2SG-of) "I am in your cord", that is, "I owe you". Answering \**Réte-ló-m* "I will untie it" promises repayment.
+- **The insult of the free gift.** Using \**-sa* to someone outside the hearth treats them as a child or a ghost, who cannot repay. A proud hunter refuses meat offered with \**-sa*.
+- **Refusing a debt.** The polite way to refuse a gift is to call it a repayment: if the giver says \**-kú*, the receiver answers with the same verb in \**-ret*, claiming that the giver already owed them.
+- **Settling day.** At every full great moon, households met and counted their cords knot by knot. Debts could be passed on, so that a knot owed to one family could be paid to another.
+- **Greeting.** Travellers greet with \**Fíne-kú-ç-wa?* "Are you carrying for someone?", meaning "are you on an errand of debt?". "No" means a visit.
+
+### Vocabulary
+
+The vocabulary is that of hunters and gatherers on a cold, wet high grassland. It has words for sleet, bog, giant rosette plants and deer, but none for the sea, palms or farming.
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**láwo* | person | |
+| \**teku* | man | |
+| \**ħáma* | woman | |
+| \**píri* | child | |
+| \**óçe* | father; father's brother | Kinship of the Omaha type |
+| \**tína* | mother; mother's sister; mother's brother's daughter | A mother's line is treated as one generation |
+| \**kawo* | mother's brother; his son | |
+| \**ruse* | sibling | |
+| \**pése* | spouse | |
+| \**kúmi* | knotted debt cord | Source of \**-kú* |
+| \**tóço* | knot; one debt | |
+| \**póko* | head | |
+| \**líse* | eye | |
+| \**ħúto* | ear | |
+| \**yépa* | mouth | |
+| \**mónu* | hand; five | |
+| \**sáke* | foot | |
+| \**rúma* | heart | |
+| \**ħéwe* | blood | |
+| \**tósu* | bone | |
+| \**wáfi* | breath, soul | |
+| \**múku* | cloud | |
+| \**lóla* | fog | |
+| \**ħali* | rain | |
+| \**çéçe* | sleet, hail | |
+| \**ríki* | ice | |
+| \**yáme* | water | |
+| \**ʔilo* | spring | |
+| \**kóta* | peak | |
+| \**ħamu* | stone | |
+| \**pusi* | grassland, páramo | |
+| \**ħóço* | giant rosette plant | |
+| \**tólka* | wild tuber | An areal word; compare Family 54 \**tulka* |
+| \**sáyi* | sun | |
+| \**lépo* | the great moon; a month | Debts are settled at its full |
+| \**çiçi* | the small moon | |
+| \**wiya* | star | |
+| \**náru* | night | |
+| \**ráfu* | deer | |
+| \**sówi* | cavy | |
+| \**ħúnu* | bear | |
+| \**kálala* | great vulture | |
+| \**pónte* | meat | |
+| \**ʔíla* | fire | |
+| \**fóyo* | house | |
+| \**náka* | spear | |
+| \**ħéru* | ghost | |
+| \**táre-* | give | |
+| \**yómi-* | feed | |
+| \**lúso-* | help | |
+| \**fíne-* | carry for someone | |
+| \**kére-* | build | |
+| \**réte-* | untie | Source of \**-ret* (?) |
+| \**wále-* | go | |
+| \**píla-* | come | |
+| \**níwe-* | see | |
+| \**sére-* | know | |
+| \**fóko-* | eat | |
+| \**káli-* | hunt | |
+
+**Loans.** All loans are in the daughters. Branch 76.1 took two farming words from branch 1.2 of [[langfam-461n-0234e|Family 1]]: *péyi* "seed" from Proto-1.2 \**fein* (Family 1 \**pʰīn*) and *sálka* "quern" from \**žalk* (Family 1 \**ďalq*). Both were given a low last syllable, like any native noun, so they can take the subject tone.
+
+### In the daughters
+
+- **Branch 76.1** (about 800,000 speakers, around 17°S 26°W, on páramo and in cloud forest at about 2,800 m) kept the tone case and the debt aspect. Under Family 1 influence, the debt suffixes spread to buying and selling, and \**-kú* now also means "on credit".
+- **Branch 76.2** (about 160,000, on the coldest páramo around 15°S 28°W, at about 3,100 m) lost the tones but kept the case: the high tone left a lengthened last vowel, so a subject now ends in a long vowel (*tekuu* "the man", as subject).
+- **Branch 76.3** (about 38,000, on lower, milder páramo around 14°S 27°W, at about 2,450 m) moved the verb to the end of the clause and made the subject tone a plain suffix *-a*, reversing the change scholars think created it.

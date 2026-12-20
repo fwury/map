@@ -26,3 +26,88 @@ Family 196 (southeast Bēsadō highland isolate) is a language isolate of humans
 
 [[langfam-461n-0234e|Family 1 (northwest Ēkudō grain farmers)]] (42 % of its borders), [[langfam-143s-0261w|Family 113 (southeast Bēsadō highland relics)]] (26 % of its borders), [[langfam-165s-0224w|Family 54 (southeast Bēsadō lowland relics)]] (19 % of its borders), [[langfam-103s-0232w|Family 169 (southeast Bēsadō highland isolate)]] (13 % of its borders).
 <!-- /languages -->
+
+## The proto-language
+
+The language has no known relatives. Its ancestor, which scholars call Pre-196, is reached only by **internal reconstruction** and by comparing the speech of its few valleys, so it is shallower and less certain than a family proto: it describes the language perhaps a thousand years ago. Its speakers live higher on the ice than any other people of the region, and they speak to each other in two ways: aloud in the valleys, and in a whisper on the ice. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+
+| | |
+|---|---|
+| Spoken | the language has been here 9,000 years or more; Pre-196 describes it perhaps 1,000 years ago, around 11°S 24°W |
+| Homeland | cold valleys and moraines at about 3,350 m among glaciers and ice fields, with bog and tussock grass; hunting wild grazers and deer, snaring birds, gathering tubers, crossing the ice to trade |
+| Typology | fusional; ergative–absolutive; object–verb–subject |
+| Signature | the ice register: on or near a glacier, speech is whispered and the ice is never named, "so the ice does not hear" |
+| Neighbours then | [[langfam-143s-0261w|Family 113]] to the southwest, [[langfam-165s-0224w|Family 54]] below to the south, [[langfam-103s-0232w|Family 169]] to the east, and branch 1.2 of [[langfam-461n-0234e|Family 1]] in the lower valleys |
+
+### Sounds
+
+- **Consonants** (seventeen): *p, t, k, ʔ* (glottal stop), *ts*, *s, x* (the *ch* of "loch"), *h*, *m, n*, the **voiceless nasals** *m̥, n̥* (breathed, as in a whisper), *l, r*, *w, y*.
+- **Vowels**: five full vowels, *a, e, i, o, u*, in stressed syllables, and three **reduced** ones, written with a breve (*ă, ĕ, ŏ*), in unstressed syllables.
+- **Stress** falls on the first syllable. Endings are unstressed, so they always have reduced vowels.
+- **Where the voiceless nasals came from.** Most words with *m̥* and *n̥* belong to the ice register or to quiet and stillness: \**n̥oka* "be quiet", \**m̥osă* (?) "whisper". Scholars think they began as the whispered nasals of the register and spread into ordinary speech, helped by the same sounds in Family 113 next door.
+
+### Grammar
+
+**Ergative, by endings that fuse case and number.**
+
+| | Singular | Plural |
+|---|---|---|
+| Absolutive (object; intransitive subject) | none | \**-ăn* |
+| Ergative (transitive subject) | \**-ĕt* | \**-ŏtă* |
+| Locative (at, on, in) | \**-ĕ* | \**-ăyĕ* |
+
+An ending replaces a final vowel: \**pina* "man", ergative \**pinĕt*.
+
+**Verbs** end in one fused ending for tense and the absolutive's person: present \**-ăm* (me), \**-ĕs* (you), none (him, her, it); past \**-om*, \**-es*, \**-ŏ*.
+
+**Order.** Object, verb, subject: \**Ruka xatŏ pinĕt* "the man killed the deer", literally "deer killed man-by". An intransitive clause is verb–subject. On Earth, object-first order is rare; the best-known example is Hixkaryana of the Amazon.
+
+### The ice register
+
+On a glacier, or close under one, the language changes:
+- **It is whispered.** Every voiced sound is said without voice. In the speakers' belief, the ice listens, and a loud voice wakes it: icefalls, crevasses opening, avalanches.
+- **The ice is not named.** The word for ice, \**seraka*, is replaced by \**kuma* "grandmother", and glacier words by kin words: a crevasse is "grandmother's mouth", meltwater "grandmother's milk".
+- **No names, no laughter.** People on the ice are called by their place in the line of walkers, as on a rope, and laughter is forbidden.
+
+### Examples
+
+| Proto-form | Gloss | Translation |
+|---|---|---|
+| \**Pina ʔaxŏ serakĕt.* | man take.PST.3 ice-ERG | The ice took the man. (Said in a valley.) |
+| \**Pina ʔaxŏ kumĕt.* | man take.PST.3 grandmother-ERG | The ice took the man. (Whispered, in the ice register.) |
+
+### Speech and use
+
+- **Crossing.** Before stepping onto the ice, the leader says aloud \**N̥oka!* "Quiet!", and from then on the party whispers. The first to speak aloud again, on the far side, thanks "grandmother" for letting them pass.
+- **Indoors** the register is used for sad news and for speaking of the dead, who are thought to lie in the ice.
+- **Loud people** are teased as "icefall-wakers"; a soft voice is a sign of good upbringing.
+
+### Vocabulary
+
+| Proto-form | Meaning | Notes |
+|---|---|---|
+| \**pina* | man | |
+| \**ʔelo* | woman | |
+| \**tsimo* | child | |
+| \**kuma* | grandmother | Also the ice, in the ice register |
+| \**seraka* | ice, glacier | Never said on the ice |
+| \**yaxo* | crevasse | On the ice: "grandmother's mouth" |
+| \**wesu* | meltwater | On the ice: "grandmother's milk" |
+| \**tamo* | stone | |
+| \**sono* | sun | |
+| \**m̥eni* | the great moon | |
+| \**ruka* | deer | |
+| \**pewa* | wild woolly grazer | |
+| \**tulu* | wild tuber | An areal word; compare Family 54 \**tulka* |
+| \**helo* | fire | |
+| \**kono* | house | |
+| \**ʔax-* | take | |
+| \**xat-* | kill | |
+| \**sun-* | see | |
+| \**n̥oka* | be quiet | Also the command "quiet!" |
+
+**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] in the lower valleys the language took *rută* "meltwater channel, ditch" from Proto-1.2 \**rouð* "flowing water" (Family 1 \**rūd-*). Being a foreign word, it is one of the few water words allowed on the ice.
+
+### Today
+
+About 8,200 people speak the language, in the highest valleys around 11°S 25°W. Nearly all adults also speak a Family 1 language, used for trade in the lower valleys, and some young families now raise children in it. The ice register is still used by everyone who crosses the glaciers, including Family 1 speakers who travel with them, who whisper in their own language. The language is endangered: it is still spoken by children in the upper valleys, but by fewer each generation.
