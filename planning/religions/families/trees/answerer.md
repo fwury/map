@@ -5,6 +5,21 @@ being designed one at a time. All names are English working names.
 
 *Rhythms revised 2026-12-21 at the author's request: no default weekly rite (see rebuild-plan.md).*
 
+*Revised 2026-12-22, approved by the author. Seven changes tie the family to the world religions
+and the revised cosmic plots (`options/IDEAS-3.md`, `sacred-history/cosmic-plots-revision.md`):*
+1. *the case is real (the complaint in the Sealed Archive);*
+2. *the licensed liars;*
+3. *the Reunion's dead in court;*
+4. *a god answers a summons;*
+5. *the Ending's Ferrymen at the Stripped Temple;*
+6. *three bids on the Long Eclipse;*
+7. *renames: the Horn's "Waking" becomes "the Homecoming" (the movement, "the Stirring"); the
+   Sworn's "Returners" become "the Second Clerks".*
+
+*Names: this family's Retachiw names are complete (`planning/conlang/names/answerers-family-names.md`).
+This file still carries the English working names and is to be converted in one pass (names rule,
+`rebuild-plan.md`).*
+
 The earlier draft of this family (`wardens.md`, built on the "bound-god wardens" idea from the
 first religion run) is withdrawn.
 
@@ -101,6 +116,10 @@ Lamhankhē have settled. Adherents call their religion simply "the Hearing".
 - **The end:** the **Last Hearing**, when every deposition is read and the world judged.
 - **Texts:** the **Rolls** (verdicts and dissents: scripture and case law); the **Dissents**,
   read devotionally; the **Forms of Asking**; the **Sealed Archive**.
+- **The Long Eclipse.** The courts have no teaching that the Last Hearing has a date, and the
+  Bench has ordered every court to sit in silence through the dark noon, with no case called and
+  no question put. The Askers' Schools call this cowardice: if the Lake will ever speak freely,
+  it will be then.
 
 ### Practice
 
@@ -120,6 +139,8 @@ Lamhankhē have settled. Adherents call their religion simply "the Hearing".
   Swearing**, the first oath (humans about 16, Lamhankhē about 60); marriage as a sworn contract
   heard before the court, divorce as another hearing (an amicable one is honourable); at death
   the final deposition, sometimes over days, and ashes scattered on the court's water.
+- **The unsworn.** Before the Swearing a lie is not perjury. See "The licensed liars" under
+  Society.
 - **Food:** a day's fast before testimony; no food or drink in court; the court's water is never
   drunk.
 - **Dress:** judges in lake-grey robes carrying a single reed; witnesses uncover their faces.
@@ -156,6 +177,23 @@ Lamhankhē have settled. Adherents call their religion simply "the Hearing".
 - **Blends:** the One Judge (the angry daughter); the Road's trading cities using basin courts for
   contracts; the Talkhē court of west Bēsadō, possibly older and connected.
 
+### The dead in court (the last 50 years)
+
+The Reunion's kept dead can speak (see `options/IDEAS-3.md`), and the courts already hold that a
+person lives on as their true words. So the question came quickly: can the dead testify?
+
+- **The Bench's ruling.** A kept dead person is admitted "as a deposition, not as a witness".
+  They can say what they knew when they died. They cannot be confronted with anything since, and
+  they cannot swear over the water, because they cannot come to it.
+- **The basin courts ignore the ruling.** Human-led courts near Reunion hospices hear the dead
+  in full. Murder victims have named their killers, and three people have been hanged on such
+  testimony.
+- **The Askers' interest.** The kept dead cannot learn, so they answer the same question the same
+  way every time. Askers travel to question them as practice for the Lake.
+- **The Bench's fear.** A court that hears the dead through the Terraces is hearing them through
+  another power, and the Lake has not been asked whether that power is a true witness. Nobody on
+  the Bench is willing to put the question.
+
 ### Society
 
 - Lake Court case law underlies civil law in most northwest states; living judges are walking
@@ -164,13 +202,38 @@ Lamhankhē have settled. Adherents call their religion simply "the Hearing".
   powerful a basin court is often a commoner's only hearing.
 - Lamhankhē and humans: humans complain of an ageless aristocracy of judges; Lamhankhē complain
   that humans want verdicts within a lifetime.
+- **The licensed liars.**
+  - **The rule.** Lying becomes perjury only at the Swearing: about 16 for humans, about 60 for
+    Lamhankhē. Until then a person's word binds nobody and damns nobody.
+  - **The trades.** The northwest's envoys, hagglers, actors, spies and tellers of tall tales
+    are therefore the unsworn young. Merchant houses send a fourteen-year-old to do the
+    bargaining and a sworn elder to sign. Lamhankhē under sixty serve as ambassadors for whole
+    careers.
+  - **The Late.** Some humans put off the Swearing for decades. They cannot hold office, testify
+    or marry before a court, and nobody trusts them, but everybody hires them.
+  - **The last lie.** The night before the Swearing a young person tells one great lie to their
+    family, who pretend to believe it. It is the best-loved custom of the faith.
 - Art: the calligraphy of the Rolls, Askers' oratory, reed-carving, the chant of the learned
   register.
 
 ### True layer
 
+- **The case is real.** The faith teaches that the world is a case being heard. It is.
+  - The oldest roll in the Sealed Archive is not testimony. It is a **complaint**, filed in
+    proper form by the fugitive scholars 20,000 years ago against the Ten of the Oath. The charge
+    is that the Custody (keeping the world ignorant for its own safety) was a greater crime than
+    the catastrophe it answered.
+  - It has never been heard, because a case must be moved by a proper party and the complainants
+    are long dead. Their heirs would be the children marked by the cursed scholars, whom the
+    Shelter is hiding without knowing why they matter.
+  - The few judges in each generation who can read the Archive know the complaint is there. They
+    have sat on it for forty sittings. This is the Clause in the Oath plot, and it is why the
+    Lake "waits".
 - **Answers are real and rare.** A handful of Askers over the centuries stumbled into the proper
   form without knowing why it worked.
+- **The kept dead are true witnesses of what they knew,** and the power that keeps them is
+  consuming them slowly. Old dead contradict their own earlier testimony in small ways, and no
+  court has noticed yet.
 - **The Horse Verdict was true:** the horse-powers did bear false witness. Burning them was the
   empire's choice; the dissent was right.
 - **The Answer was true.**
@@ -202,6 +265,7 @@ Oath**.
 | About 1,400 years ago | **The Appeal Schism** over whether the verdict on each soul is already sealed. |
 | About 900 years ago | Academy scholars note that the Lake Courts never answered most of what the Sworn say the Judge settled. The Sworn reply that the Judge answers in history, not in court. |
 | The last century | Sworn states demand sworn accounts from mills and mana-houses; the Sworn become trusted inspectors and auditors. The **Fire Sentence** grows violent in the south. |
+| About 35 years ago | **The Answered Summons.** A Summoner calls the god of a Reunion terrace to appear, and thousands of dead voices answer at once. It is the first summons in 2,650 years that has not ended in default. |
 
 ### Belief
 
@@ -223,6 +287,12 @@ Oath**.
   its dead's true words.
 - **Texts:** the **Clerk's Roll**; **the Sentences** (the Horse Verdict, the Answer, the Great
   Striking, and later verdicts pronounced in the Judge's name); the **Register of the Struck**.
+- **Fiction.** A story is a string of untrue statements. The Sworn allow tales only when they
+  open with the disowning formula, "this is not evidence", and they allow acting only to those
+  who have not yet taken the Oath. So Sworn theatre is played entirely by children under twelve,
+  and it is taken very seriously.
+- **The end is being dated.** Sentencers across the south preach that the Sentence will be read
+  at the dark noon of the Long Eclipse. The High Seat has neither confirmed nor denied it.
 - The Lake Courts' dissenting judge is a villain: "a verdict is not a sentence" is the founding lie
   of the Lamhankhē, the plea of a judge who pitied liars.
 
@@ -282,11 +352,28 @@ Oath**.
 - **The Fire Sentence** (southern syncretic, violent): merged with old cults of just anger; the
   faithful are the Judge's bailiffs and may burn shrines and sometimes worshippers. Condemned,
   growing.
-- **The Returners** (new): the Door should be opened but the Clerk was wrong to leave the court; go
-  back and ask properly. Allied with the Lake Courts' Open Door.
+- **The Second Clerks** (new; earlier written here as "the Returners"): the Door should be opened
+  but the Clerk was wrong to leave the court; go back and ask properly. Allied with the Lake
+  Courts' Open Door.
 - **The Struck** (heresy): the Judge has been summoned 3,000 years without appearing, so it is in
   default; keep only truth. A small godless circle; one of the world's few explicitly
-  anti-theistic movements.
+  anti-theistic movements. Since the Answered Summons it has its best argument: "a hill of bones
+  answered, and the Judge never has."
+
+### The Answered Summons
+
+The Summonses rest on one fact: a god called by name does not come. At a Reunion terrace the
+power was called and the dead answered, by name, in the hearing of a crowd.
+
+- **The High Seat's ruling.** The voices were the dead, who are in the Judge's custody and were
+  speaking out of it unlawfully. No god spoke, so the default stands. Speaking with the kept dead
+  is forbidden as tampering with prisoners.
+- **The Appellants** are less sure. If the dead can still speak, they can still appeal, and
+  southern Sentencers have begun visiting terraces to hear the appeals of dead Sworn.
+- **The Fire Sentence** burned a terrace in the south within the year. The Reunion's dead there
+  have been silent since.
+- **The Summoners' orders** now refuse to summon at any terrace, and this is the first limit
+  they have ever accepted.
 - **Folk forms:** village **oath-stones**; struck gods' names whispered at sowing.
 
 ### Society
@@ -314,6 +401,13 @@ Oath**.
   Abandoned was the Sworn's doing. Many powers fear the Summoners without knowing why.
 - **The Fire Sentence feeds the wrong god:** its cult sits on old cults of Wrath, so much of its
   worship reaches dying Wrath. It is one of the racers in the Inheritance of Wrath plot.
+- **The Answered Summons was neither side's truth.** The hoarder at the Terraces did not answer;
+  it does not know it was called. The dead answered because they were addressed. The burned
+  terrace's dead are gone, which is the first time the Sworn have killed the dead.
+- **The eclipse may break the procedure.** If seventy million look up expecting a judge who reads
+  sentence unasked, the surge goes to that face. The Answerer's core cannot speak unasked, and
+  its face would be made to. What a power does when face and core command opposite things is not
+  known. The Horn is asleep directly beneath the place where it would happen.
 - **Struck gods are not all gone.** The horned god sleeps under the Stripped Temple at the old
   capital, directly beneath the High Seat.
 
@@ -337,7 +431,8 @@ empire 3's old noble houses. Adherents call themselves **the Loyal** and their g
 | 2,650–2,000 years ago | **The Defence.** The refugees turn the One Judge's courtroom language around: the Horn was never tried by a true court. They begin the Defence and add to it every generation. |
 | About 1,900 years ago | **The Khanates.** Berkapkhē war-states arise claiming to guard the Horn's mountain until his return; centuries of war with the river kingdoms, read as one attempt to retake the temple. The human chronicles make them demons. |
 | About 900 years ago | **The Petition.** Valley Clan assemblies, having no rulers, are not barred by the Closed Door; they petition the Lake Courts for a retrial of the Great Striking. The Bench has kept it "under consideration" ever since. |
-| The last century | Mana instruments near the Stripped Temple register disturbances; the Waking movement grows; the Lake Courts' Dissenters take up the Petition. |
+| The last century | Mana instruments near the Stripped Temple register disturbances; the Stirring movement grows; the Lake Courts' Dissenters take up the Petition. |
+| About 15 years ago | **The Kind Offer.** Ferrymen of the Ending come to the old capital and offer the Horn an end to his hunger. |
 
 ### Belief
 
@@ -353,8 +448,11 @@ empire 3's old noble houses. Adherents call themselves **the Loyal** and their g
   chair that eats gods". The Lake is pitied as misused; the Loyal want its judgement.
 - **The dead** go up the mountain to wait at the Horn's first seat; their horns stay with the
   living.
-- **The end: the Waking.** The Horn rises, the temple is retaken, he goes home up the mountain, and
-  no Loyal is hungry again. Sects differ on what he does to those above him.
+- **The end: the Homecoming** (earlier written here as "the Waking"). The Horn rises, the temple
+  is retaken, he goes home up the mountain, and no Loyal is hungry again. Sects differ on what he
+  does to those above him. The Loyal do not date it, but at the dark noon of the Long Eclipse
+  every horn in the highlands will be blown toward the old capital, "so that he knows which way
+  is home".
 - **Texts:** **the Defence** (thousands of pages: promises kept, objections to the summons, new
   evidence; reading it is worship); **the Mountain Songs** (pre-Descent hymns); **the Hungry
   Book** (chronicle of the Hungry Years).
@@ -402,7 +500,7 @@ empire 3's old noble houses. Adherents call themselves **the Loyal** and their g
 
 ### Inner variety
 
-- **The Horn of the Khanates** (state church, martial): the Waking comes when the temple is
+- **The Horn of the Khanates** (state church, martial): the Homecoming comes when the temple is
   retaken by force. Largest and most political.
 - **The Valley Watch** (folk, patient): he wakes when fed enough. Keep the Watch, feed the pits,
   wait. Home of the masked dances mocking neighbours' demons, lately Sentencers and Summoners too.
@@ -412,7 +510,7 @@ empire 3's old noble houses. Adherents call themselves **the Loyal** and their g
   hunger, of a weight above. Their prophecies have caused at least two wars.
 - **The Red City Horn** (urban): ancestral identity, courtyard share-pits, the Hungry Day as a civic
   feast; often also the caravan faith. Called "valley Loyal" by the strict.
-- **The Waking** (new movement): takes the instruments' readings as proof he stirs; **feeding
+- **The Stirring** (new movement; earlier written here as "the Waking"): takes the instruments' readings as proof he stirs; **feeding
   houses** reading the Defence in shifts day and night; offerings smuggled into the old capital
   and buried above the temple.
 - **The Successors** (heresy): one khanate's ruling line claims to be the Horn awake. "A god is not
@@ -420,6 +518,23 @@ empire 3's old noble houses. Adherents call themselves **the Loyal** and their g
 - **The Hornless** (condemned folk practice): assimilated Berkapkhē who saw their horns down to
   pass among humans; treated as living apostasy.
 - **Blends:** border villages sharing an oath-stone and the Hungry Day with the Sworn.
+
+### The Kind Offer
+
+The Ending's Ferrymen offer release to gods as well as people (see `options/IDEAS-3.md`). About
+15 years ago they reached the Stripped Temple.
+
+- **What they offer.** The Horn has starved for 2,650 years. The Ferrymen sit above him and
+  recite, day after day, that he owes nothing and is owed nothing, and may stop.
+- **What the Loyal hear.** Their first law is that neglect is murder. To them this is the Great
+  Striking done a second time, kindly, and they hate it more than the first.
+- **The strange alliance.** The High Seat lets the Ferrymen sit. A god that chooses to end is no
+  longer a sleeper under their chair.
+- **The Dreamers** are divided. Some dream the old dreams of hunger and weight. A few now report
+  a new dream: the sleeper listening to a voice that asks nothing of him. They have been
+  forbidden to speak of it, and the Watch has had its first desertions in 2,000 years.
+- **The Petitioners** have added the Ferrymen to the Defence as a new wrong: tempting a prisoner
+  to die before his retrial.
 
 ### Society
 
@@ -441,8 +556,12 @@ empire 3's old noble houses. Adherents call themselves **the Loyal** and their g
   image and the Petitioners' image of a god acquitted compete. A won Petition may wake him
   vindicated and calm; a retaken temple may wake a war-god of a wronged people.
 - **The Dreamers' dreams are true.** The weight above is the Answerer's growing wrathful face, fed
-  by the High Seat directly overhead. Two powers are stacked on one site, and the Waking's
+  by the High Seat directly overhead. Two powers are stacked on one site, and the Stirring's
   instruments register both.
+- **The Kind Offer is working, a little.** The Ending does what it says. A sleeper who has been
+  fed on grievance for 2,650 years is being offered rest, and part of him wants it. Forgetting,
+  which the Ending feeds, would like the Answerer ended too, since the Answerer holds what the
+  scholars swore.
 - **The horns are his mark** from the old marking by the mountain powers; a strong waking may show
   in the next generation's horns.
 - **The Bench has stalled the Petition for 900 years** because a retrial would be a properly put
