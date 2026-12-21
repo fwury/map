@@ -50,6 +50,7 @@ The Mound-Mother's *Sēmchenari Jirs* (her Waking, in the Grandmother's family) 
 | the Ferrymen (the Ending's order that offers release to gods) | ***Hattsapnwë***; the order ***Hattsapnwëri Hol*** | boat-keepers | *hat* (boat) + *tsapnu*. In full, as the Ending's order, ***Wīslakhuri Hattsapnwë*** (the Ending is *Wīslakhu*, decided 2026-12-22) |
 | the Long Eclipse | ***Lam Mukimël*** | | Reused from the Feud |
 | the dark noon | ***Mul Imëlkap*** | the dark day-top | *imëlkap* (noon, "the top of the day"): *imël* + *kap* |
+| the Ember Steppe (the horse-powers' burned pastures) | ***Hurhit*** | the fire-grass | *hur* (fire) + *hit* (grass): a grassland that has burned since the Horse Verdict. The Ember Fast stays *Hurtsō* |
 
 ## Flags
 

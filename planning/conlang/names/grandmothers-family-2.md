@@ -83,7 +83,8 @@ undone.
 | the Question of the Terraces | ***Sēmdirkari Niks*** | | |
 | the Fulfilment party | ***Lāhol*** | the "it-is" kin | *lā* (be): those who say it is the Conduct |
 | the Counterfeit party | ***Rukhhol*** | the "lie" kin | Those who say it is false. "Taking in is a door. That is a jar" becomes ***Sotadop hufa lā; to pumi lā*** |
-| **The Long Eclipse** | ***Lam Mukimël*** | | Reused from the Feud names. "The dark noon" is simply *Mukimël* |
+| **The Long Eclipse** | ***Lam Mukimël*** | | Reused from the Feud names |
+| the dark noon | ***Mul Imëlkap*** | the dark day-top | As in `answerers-family-names-2.md`. *Mukimël* alone means "an eclipse" and is not used for the dark noon |
 
 ---
 
@@ -126,6 +127,9 @@ Every term in `mothers.md` that had no Retachiw form in `grandmothers-family.md`
 | the Choosing of a new Bearer | ***Tsapnudop*** | the taking of a Holder | |
 | the crossing shrines | ***lekhibikstërka*** | Crossing-places | |
 | the fat country (the green bank) | ***Evar Dō*** | the eaten land | The Tent's insult for the green half, plainly ***Tsewi Dō*** (green land) |
+| the violet country (the Tent's chosen pasture) | ***Lekhi Dō*** | the violet land | *lekhi* (violet). The pair to *Tsewi Dō* |
+| the green country, the green half of Nuhmise | ***Tsewi Dō*** | the green land | *tsewi* (green). The Tent calls it *Evar Dō* |
+| the Violetleaf Meadows | ***Qilmaülmi*** | "violet meadow" | The approved Retachiw form of the local 3.1.1 name *Qilhmaylmi* (polity-001.md). By the academies' place-name rules a feature with one local name keeps it, so *Lekhi Hitral* is not used |
 | sin: straying | ***kolnems*** | circuit-leaving | |
 | sin: fencing | ***dōtsap*** | land-holding | |
 | "join the Herd" | ***Mukri Gazhiwanwë bek*** | go to the Night-Herd | It avoids bare *Gazhiwan*, the herd-migration power of the sacred history |
