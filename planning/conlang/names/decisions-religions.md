@@ -62,3 +62,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 2. The towns' altered Door sign is *Mitsar Hufa* ("the restrained Door"), kept apart from the
    Lake Courts' *Nodar Hufa*. The echo of the *Mits'hol* is intended and unexplained in-world.
 3. All other forms accepted as recommended.
+
+## siege-names.md (2026-12-22)
+
+- No open choices. *Hali* stays shared by short rations, the limit and the mark; context separates
+  them, and the mark does not carry plot, so no separate *halijits*.
+- *Kham* for the Mouth, colliding with the One Sea's self-name, is accepted as intended.
