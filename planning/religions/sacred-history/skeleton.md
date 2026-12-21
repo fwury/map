@@ -366,8 +366,10 @@ As in the approved articles, plus three additions.
       64.2°E), her grave-tide.
     - *Remembered:* why eclipses are feared.
 32. **The Burning of the Horse-Powers** (about 4,000 years ago).
-    - *Happened:* In a steppe war, a herding host burned the shrines and pastures of its rivals'
-      horse-powers. The fire was impressed into the ground, and it has never cooled.
+    - *Happened:* The Lake Court judged the steppe's horse-powers false witnesses in a boundary
+      case (the Horse Verdict). A herding host allied to the Retachiw empire carried out the
+      verdict by burning their shrines and pastures. The herds that fled drifted south over the
+      centuries; their descendants are the Hittup. The fire was impressed into the ground, and it has never cooled.
     - *Scar:* the **Ember Steppe** (58.3°N 17.3°E).
     - *Remembered:* in herders' laments.
 33. **The Mountain Walls.**
@@ -382,7 +384,9 @@ As in the approved articles, plus three additions.
       homeland forgot it.
     - *Scar:* a foreign shrine in an old capital **(new site)**.
     - *Remembered:* as a sad folk tale, *the god who waited at the gate*.
-35. **The Retachiw empire's covenant with the Lakes** (4,800–3,000).
+35. **The Retachiw empire's covenant with the Lakes** (4,800–3,000). Approved in detail on
+    2026-12-21; see `families/trees/answerer.md` for the Answerer's nature, the Horse Verdict and
+    the Answer that ended the empire.
     - *Happened:* The empire's rulers drew learning from the Lake Courts, and through them from
       a pre-Gnosiclysm power of judgement, **the Answerer**, which still waits to give evidence
       about the Gnosiclysm.
