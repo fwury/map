@@ -213,3 +213,101 @@ marriages, not conversions. The One Judge's striking is seen as god-murder.
   the Ninth, it would also wed the remnant of a would-be god.
 - **The Drying Day records** are the world's best evidence of how powers starve; the Plain Water
   learned from them.
+
+---
+
+## 2. The One Sea (approved 2026-12-21)
+
+**About 8M adherents:** townspeople and learned families of Polity 3's cities and the river
+ports, and a coastal community by the Nahkhē pearl-house (Polity 128). Self-names: **the Salt**
+(the people) and **the Mouth** (the faith).
+
+### History
+
+| When | What happened |
+|---|---|
+| About 1,200 years ago | **The Genealogist of the Sink**, of the Sinking River, traces lineages *downstream*: every one ends in the sea, even their own river, which reaches it by rising as mist from the sink and falling as rain. "Every god is the sea on its way home." **The Book of the Mouth.** |
+| About 1,150 years ago | **The Mingling:** waters of different rivers poured together without wedding or genealogist; called theft-wedding; the followers are driven from the temple-cities. |
+| About 1,100–900 years ago | **The Salt-Houses** in the river ports, with a salt basin at the centre. Merchants join first. |
+| About 900 years ago | The One Sea bridges faith and the new academies; its teachers first lend the Genealogists' records to scholars. |
+| About 800 years ago | **The Salt Charter:** a confluence king grants the Salt their houses and burial; they serve as neutral court advisers. |
+| About 700 years ago | **The Shore:** pilgrims settle on the coast beside the Nahkhē, "the people who are already there". |
+| The last century | Urban growth and fashion among the educated; the Wide Mouth movement. |
+
+### Belief
+
+- **One Sea:** the final being containing everything; it created nothing; it is where everything
+  goes. The Snow is the Sea risen; the cycle is the Sea breathing.
+- **The gods are real and are the Sea in passage.** The Salt join any god's worship, the Carrying
+  included, while holding that which god hardly matters. Weddings change nothing important: "You
+  cannot divorce the sea from itself."
+- **The self is a drop that keeps its salt:** dissolved in the Sea but still itself. One's savour
+  is kept, one's possessions are not: "be someone worth dissolving".
+- **Ethics:** all people are kin at the mouth (cosmopolitan); equanimity; savour (character,
+  honesty, wit, kindness). The Confluence's water-sins plus **the closed bank**: treating one's own
+  river, people or god as separate, the root of all war.
+- **Texts:** **the Book of the Mouth**; **the Shore Sayings**; the Lineages read *forward*.
+
+### Practice
+
+- **Daily: salt on the tongue** ("I taste where I am going"); coastal salt is sacred and carrying
+  it inland is the merchants' pious trade.
+- **Every fifth day: the Mingling:** all members' house water poured into one salted basin,
+  silence until it stills, a reading and open discussion. Sacrilege to the Genealogists; many Salt
+  also do the Carrying the same day.
+- **Monthly (dark of the Greater Moon): the Reading Forward**, a lineage followed to the sea,
+  ending "…and into the Mouth."
+- **Yearly and lifetime:** **the Mouth Pilgrimage** once in a life, down a river to the coast,
+  where Nahkhē divers take pilgrims past the surf; they bring home seawater and salt. **Sink
+  Night** at the founder's oasis, watching the river die into the sand and the dawn mist rise.
+  Confluence festivals kept with Salt meanings ("They will meet again at the mouth").
+- **Life-cycle:** salt touched to a baby's lips; **the closing of the river**, a circle added to
+  the wrist end of the lineage tattoo at coming of age (the faith's mark); marriage without a
+  genealogist ("all matches meet at the mouth"), though many still pour the jars for peace; death
+  to the sea if affordable, otherwise salted ashes to any river, and not entered "into" the house
+  god (the Salt's sharpest family quarrel).
+- **Food:** fish from any river, their own included ("It is all the sea's fish"), the greatest
+  scandal to the Confluence.
+- **Dress:** the closed tattoo; white salt-cloth on pilgrimage; a salt pouch at the neck.
+
+### Organisation and places
+
+**Estuaries** (teachers "between river and sea", elected per house, of any lineage, sex, people or
+species; no hierarchy above the house). **Salt-Houses** (square halls round a salted basin, with
+libraries, debates, schools). **The Shore** (the coastal community, the nearest thing to a holy
+city). **The Sink** (the founder's oasis, oldest house). **Image:** a river line ending in a
+circle.
+
+### Inner variety
+
+- **The Salt-Houses** (orthodox, urban, contemplative).
+- **The Shore** (coastal; blended with Nahkhē sea-faith; they dive, and some have "heard the
+  Sea").
+- **The Single Channel** (popular lay devotion): choose one god (often the Cranes, the Quiet Reach
+  or the Grain-Wife) as one's channel to the Sea; closest to the Confluence.
+- **The Dissolvers** (mystics): dissolve the self while alive; wandering, owning nothing.
+- **The Merchant Salt:** salt, fish and shipping houses; the faith's network and funders.
+- **The Wide Mouth** (new): all faiths' gods are the Sea; interfaith gatherings and letters to the
+  Bench and the Mothers' churches. "We are not your current."
+- **The Salt Flat** (heresy): no Sea; everything evaporates and only salt (one's deeds) is left on
+  a dry flat. Nearly godless; friends of the Plain Water.
+
+### Society
+
+Neutral counsellors to Polity 3's monarchs since the Salt Charter; courted by both sides of the
+Second Wedding debate, which they call unimportant. Overrepresented in trade, academies and the
+professions. To the Confluence, a family quarrel. Seven centuries of intermarriage with the Nahkhē
+on the Shore. Art: downstream genealogies drawn into one circle; Salt-House architecture; formal
+debate; salt-glazed pottery.
+
+### True layer
+
+- **There is no Sea-being.**
+- **Their worship feeds the Confluence's gods,** especially the large ones favoured by the Single
+  Channel; the Salt are among the Confluence's best feeders.
+- **Their dead do not reach the Sea:** not taken up by the house god, they are absorbed by the
+  nearest power or dissolve. The house gods of Salt families are slowly thinning.
+- **The founder was roughly right about the long run:** large powers absorb small ones, and the
+  system tends toward fewer, larger gods; the Pruners and the Second Wedding speed it up.
+- **The Shore's divers heard real powers:** the Nahkhē's sea powers off the north coast, not one
+  sea.
