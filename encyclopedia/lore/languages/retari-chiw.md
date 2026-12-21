@@ -436,6 +436,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *hufa* | door | \**ħupa* | Spelled *hupa* |
 | *tsāl* | hunger, famine | \**tsaʔl* | |
 | *khelan* | archive, a record kept | \**qelan* (loan) | Plural *khelanka* |
+| *hali* | a measure, a due portion | \**ħeli* | Plural *halika*; *halitsot* (spoon) |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
