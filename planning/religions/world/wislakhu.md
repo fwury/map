@@ -16,7 +16,7 @@ at its first occurrence.
 
 **About 45M *wānwë*** (followers, "untiers"; one is a *wānu*), of whom perhaps 400,000 are
 monastics.
-- About 20M in south and tropical Ēkudō, where *Yunakhirs* settled after it left its birthplace.
+- About 20M in south and tropical Ēkudō, where *Wīslakhu* settled after it left its birthplace.
 - About 10M in the rest of Ēkudō, mostly in border country and river towns.
 - About 12M in Bēsadō, and about 3M on the islands and in Selidō's ports.
 
@@ -275,7 +275,7 @@ dying by nightfall, and mean to be there.
   *nodarka*, the washed-out *tsōretka* and the unnamed dead have fed *Liksëhar*, the power of what
   is let go. *Tē Tsaparë*'s rule of forgetting is worship, and they do not know they have a god.
 - ***Liksëhar* is the last lock.** It holds the method of the old world's weapon out of the world's
-  reach. *Wīslakhu* is in effect its priesthood. If *Yunakhirs* loses the world to *Holsël*, which
+  reach. *Wīslakhu* is in effect its priesthood. If *Wīslakhu* loses the world to *Holsël*, which
   keeps, and to the Shown, which writes everything down, the lock weakens (plot 15).
 - **The *Mits'hol* (the kin of Restraint) know this much:** that the houses are useful. *Wīssotaka*
   on dangerous borders are seldom burned, and nobody in them knows why.
