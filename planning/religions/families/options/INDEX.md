@@ -123,3 +123,9 @@ All agents stopped at the 5-hour limit, and the partial files were committed as 
   - Polity 122 keeps the Cut Book.
   - True layer: false names in the mill surveys protect the gods, and the One Judge's auditors unknowingly help the mills.
   - Branch 7.5's canal country moved to folk; Polity 6's houses are older than the 130-year-old state.
+- Gulikhē A: done (8 files, about 14,100 words; the main one is "the Still", about 7,000). Additions:
+  - The Long Lyers.
+  - The Basket Reckoning: the dead last only 3–4 centuries.
+  - The Callers' Southern Hope: breathing the war dead's names at the Godfall would feed the young god the Coiled One is grooming (links to plot 11).
+  - An eclipse rite.
+  - Flags: the Bright Spring's location (1.8°N 113°E vs the skeleton's 9.2°N 102.8°W); the Coiled One's cult is shared with southeast-ekudo.
