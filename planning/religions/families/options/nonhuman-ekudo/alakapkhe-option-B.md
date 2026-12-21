@@ -11,7 +11,7 @@ die, and which are now so old and vast that no one alive can say where the work 
 begins. A root-bridge started 2,000 years ago is not a thing but a person: it has its name, its
 will, its keepers, its feast. Each generation of keepers adds its span. To be Alakapkhē is to be
 **in the middle of something that started before you and will finish after you**. Worship is
-**tending**: every adult tends one Grown for life. The holiest place is a bridge that outlived its
+**tending**: every adult tends one Grown for life. The holiest place is a living bridge that outlived its
 city.
 
 **Type:** theistic; many local gods (the Grown), each with a keeping-house; tending as worship;
@@ -67,7 +67,7 @@ speak of the Grown as persons, to feast them, to ask them for things. A Grown's 
 its "mother", its keepers its "children". The practice of weaving the dead into the Grown dates from
 these centuries: to give the Grown back what it had taken.
 
-**The bridge that outlived its city (about 1,800 years ago).** A great upper-crown town on a Grown of
+**The Unkept (about 1,800 years ago).** A great upper-crown town on a Grown of
 the western edge was abandoned in a war with lowland raiders. Its keepers fled. When the lineages
 came back two centuries later, the town was gone but **its Grown had kept growing without tenders,
 in a shape no one had guided**: a single bridge-trunk a day's walk long, arching over the river,
@@ -157,8 +157,11 @@ grow strangely well in the mill-drained years.
 - The **Overfed God** and its heirs (the Knife, Polity 9; the Champion's Mourners at the Godfall)
   belong to other agents. This option gives the Godfall a forest consequence, and a hook: the
   Knife's discipline of cutting gods could see the Godfall Grown as its own enemy's offspring.
-- "**The bridge that outlived its city**" is listed in the skeleton as unplaced. This option places it
-  (the Unkept, about 1,800 years ago, western canopy edge). Check that no other agent claims it.
+- "**The bridge that outlived its city**" is an unplaced skeleton event (a small power of a single bridge,
+  fed by travellers for 3,000 years, in empty country). The Unkept is **not** that event: it is younger,
+  grown rather than built, and faceless. The skeleton's bridge may fit better at Polity 168 (temple-city of
+  the Confluence, "its capital stands on a bridge, and the bridge is the oldest building in the land").
+  If the author wants the Unkept to *be* that event, its age and nature must change.
 
 ## Hooks
 

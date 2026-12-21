@@ -57,3 +57,20 @@ Family II (Family 7; Polity 6):
   - **Nuzudō is claimed by both this area and seas.** "The Beat" and Seas A are both drum faiths.
   - **"The god who waited at the gate"** is claimed by both interior A (the isthmus power) and caravan A (Fallen empire 2's kept god); likewise "keeping strangers' gods" (interior A) is close to caravan A's lent gods. Pick one.
   - A's claim about the Knife's Hundred needs checking.
+
+## nonhuman-ekudo (per people; files `<people>-option-X.md`; small peoples in group files)
+- **Gulikhē (~85M):** A, the Still Water (pools and the clan dead; agent's pick) · B, the Kindling (the Bright Spring's church controls adulthood) · C, the Long Verbs (non-theistic way of waiting).
+- **Alakapkhē (~35M):** A, the Crowns and the Line (the "dead" calling from the floor were human foragers; pick) · B, the Grown (living bridges are gods) · C, the Fullness (non-theistic mana-in-the-bones; the Strict form would use an atheist slot).
+- **Hittup (~20M):** A, the Long Message (16 relayed lines that are the horse-powers' false testimony; pick) · B, the Grazing Covenant · C, the Warm Ground (a run to the Ember Steppe).
+- **Mulpik (~10M):** A, the Answering Cliffs (pick) · B, the Riders of the Returning Storms · C, the Weighing (the orders).
+- **Tsutkhē (~6.7M):** A, the Stillness (a person becomes a power, flagged) · B, the Two Faces (pick) · C, the Worn Face.
+- **Wimkhē (~420k):** the Lamps, the Watcher, the Unlit (recommended together).
+- **Small peoples:** two options each, in group files.
+- Flags:
+  - The Hittup origin contradicts the language articles; a northern lineage absorbed in the south is proposed.
+  - The Lily Sea is mapped only in Bēsadō.
+  - The Halted Season has two sets of coordinates.
+  - The Hapkap and the Alakapkhē are missing from the approved Confluence and Feud.
+  - The Wimkhē latitude conflicts with the Confluence's South streams.
+  - Polity 8's language data is wrong.
+  - Old-run names remain in the polity data.
