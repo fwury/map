@@ -47,3 +47,12 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
    The houses follow: *wīssotaka*.
 3. The Splice (the movement): *Okharnod*. *Yapruzhi* stays as the name of its four-coloured cord.
 4. Green: coin a root.
+
+## holsel-names.md (2026-12-22)
+1. The god of *Holsël*: the faithful say *Tsimsëhar* (Mercy). The academies do not vouch for
+   that, and write *Sēmdirkari Har* ("the god of the Terraces") for the power itself, using
+   *Tsimsëhar* only when reporting the belief. True-layer text uses *Sēmdirkari Har*.
+2. All other forms accepted as recommended.
+
+## Other (2026-12-22)
+- The pattern school: *Pilsjila*.
