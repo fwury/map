@@ -3,7 +3,7 @@
 (Renamed from "the family of the Mothers" on 2026-12-21, so that the family is not confused with its largest religion, the Mothers' Faith.)
 
 **Status:**
-- **The Grandmother**, **the Mothers' Faith** and **the Tent** were approved by the author on 2026-12-21.
+- **The Grandmother**, **the Mothers' Faith**, **the Tent** and **the Cold Current** were approved by the author on 2026-12-21.
 - The family's other religions are being redesigned from scratch, one at a time. The earlier
   Husbandry, Readers and Law-Keepers are withdrawn: they reused ideas from the first religion run.
 
@@ -320,7 +320,123 @@ the other's cord a copy.
 
 ---
 
+# 3. The Cold Current (approved, 2026-12-21)
+
+**About 12M believers** (about 8M humans and 4M Nahkhē), on the south and east coasts: around the
+Emptied Land just south of Nuhmise, and in Nuhmise's Nahkhē ports. The family's only religion of
+two species. Believers call themselves "the Warmers".
+
+## History
+
+| When | What happened |
+|---|---|
+| About 2,500 years ago | **The Calming.** A Heron priesthood hires god-killers against the eastern sea's goddess, "who stole our children". The warm current turns cold, and fish vanish, fog comes in, and famine follows. A stretch of coast goes dead: nothing haunts it and diviners go blind there. The Nahkhē call it "the current that lost its mother". |
+| About 2,450 years ago | **The First Penitent.** A Heron abbess walks into the dead coast and comes back unable to dream. She preaches that the Heron sinned, and that the coast's people are the killers' children, carrying a debt that cannot be paid. She is expelled, and starving fishers and bereaved Nahkhē follow her. |
+| About 2,400–2,000 years ago | **The Lighting.** The penitents keep fires along the shore every night, "to keep her warm", until the chain runs for hundreds of kilometres. Waves of persecution follow, the penitents being called slanderers of the Mother. |
+| About 1,600 years ago | **The Testimonies** are gathered: the most accurate history of a god-killing anywhere, including who paid the killers. The Heron church has spent centuries trying to discredit them. |
+| About 900 years ago | The ports grow, and the shore-fires become lighthouses. Sailors protect the faith. |
+| The last century | Mana mills come to the coast. The first instrument readings show the cold current warming slightly, and the faith splits over what that means. |
+
+## Belief
+
+- **Two mothers.**
+  - **She Who Was Warm**, the murdered sea-goddess, is dead. Warmers pray *about* her, not to her.
+  - **The Heron**, the mother who killed her, is not evil. She is a mother who never stopped
+    grieving. The core teaching: **grief that is not tended turns into murder.**
+- **The inherited debt.** "We are the killers' children." The coastal humans carry the debt, and
+  the Nahkhē members are **the Bereaved**, to whom it is owed. The faith is built on the two
+  living side by side.
+- **Ethics of repair.** Warm what was made cold, tend what was broken, never leave grief alone.
+  - The great sins are killing a mother (of any kind, including female animals with young and the
+    gods others hold as mothers) and leaving grief untended.
+  - Warmers oppose all killing and binding of gods.
+- **The dead.** No claim that they survive. They are owed to the sea. The dead coast shows what it
+  is to be wholly unmade.
+- **The end.** The Warm Tide: the current runs warm again. Most take it to mean the sea forgives;
+  a growing number take it to mean she comes back.
+- **Texts:** the *Testimonies*; the *Penitent's Sayings*; the *Shore Songs*, partly borrowed from
+  the Heron church's *Lake Songs*, which the Heron church calls theft.
+
+## Practice
+
+- **Daily:**
+  - **The shore-lamp**, burning all night on the household's seaward side.
+  - **The cold dive** for Nahkhē, at dawn, "until they feel what she felt".
+  - **No cold food**: everything is eaten warm, even water.
+- **The warm door.** In winter any cold person may enter a Warmer's house. Giving warmth (fuel,
+  blankets, hot food) is the central duty.
+- **Weekly:** a Testimony is read and the debt discussed, in a plain hall facing the sea.
+- **Monthly**, at the new moon: **the warmth-pair meal.** Every human household is paired with a
+  Nahkhē household, the pairing passed down for generations. In some ports whole streets are
+  paired.
+- **Yearly:**
+  - **The Day of the Calming** (midwinter): no fire anywhere all day, then the whole coast lit at
+    dusk, the **Lantern Night**.
+  - **The Warm Tide watch** (the strongest spring tide): the current's temperature is taken and
+    the result read out.
+- **Once in a life:** **the Silent Crossing**, a week's silent pilgrimage across the dead coast.
+- **Life-cycle:**
+  - **Birth.** The infant is shown to the sea, with a warm stone in its hand.
+  - **Naming.** Names come from the famine dead in the Testimonies.
+  - **Coming of age.** A first winter vigil alone at a shore-fire.
+  - **Marriage.** It often joins warmth-paired families.
+  - **Death.** Burial at sea in the cold current, in a cloth of a warm colour.
+  - **The Second Gift:** the dying choose to go into the dead coast to die, leaving nothing,
+    "so that she is not alone in it".
+- **Food:** no fish from the cold current (other fish, kelp and shellfish are allowed).
+- **Dress:** a warm red-orange collar band. Nahkhē wear a ribbon in the webbing of the left hand.
+
+## Organisation and places
+
+- **No hierarchy.** Shore communities govern themselves.
+- **The Lamp-keepers** are elected stewards of the lamp-houses. **The Testifiers** keep the
+  Testimonies.
+- **The Corpse-Keepers** are a monastic community living in the dead coast, in **the Unhaunted
+  House**, its only building. They keep the Crossing's road.
+- **Places:**
+  - the **lamp-houses**, lighthouse-temples that make this the safest coast in the east to sail;
+  - the Penitent's Cave;
+  - the edge-cairns of the dead coast.
+
+## Inner variety
+
+- **The Lamp Coast** (mainstream).
+- **The Bereaved Councils** (Nahkhē-led). They demand that the Heron church formally repent and
+  pay.
+- **The Corpse-Keepers** (monastic).
+- **The Reckoners** (militant). They trace the heirs of the god-killers. Most want shared penance,
+  some want something darker, and the killers' order may still exist.
+- **The Return** (the last century). The warming is her coming back. They now pray *to* the warmth,
+  and something answers. The mainstream calls it idolatry of a hope.
+- **The Unforgiving** (heresy). The Heron and the Grandmother are murderers. They reject every
+  Mother.
+- **Blends:**
+  - with the Nahkhē Breath;
+  - with Heron laypeople, who light a shore-lamp "just in case";
+  - with the dead coast's folk settlers, who live there because it has no ghosts or gods.
+
+## Society
+
+- **The churches.** The Heron church treats the Warmers as slanderers. The Cord and Granary
+  churches are quietly sympathetic.
+- **Ports and sailors** of every faith protect them, and coastal states pay the Lamp-keepers.
+- **Reputation.** Warmers are the region's best nurses and mourners, and they are called in to
+  sit with grieving families of any faith.
+- **Art:** lanterns, Nahkhē dive-songs in human voices, sea-glass, the Lantern Night.
+
+## The true layer
+
+- **She Who Was Warm is wholly gone** and cannot return.
+- **2,500 years of mourning have built a new power in the current.** It has no core. It is made
+  wholly of the Warmers' image of her (warm, forgiving) and holds none of her memory.
+- **It began to answer a century ago,** and it is the real cause of the warming. The Return feeds
+  it. It is kind because they imagined her kind. It is also hungry, and learning what it is.
+- **The Warmers' accusation is reshaping the Heron's face toward guilt.** With her grief, she is
+  slowly becoming a repentant goddess.
+- **The Second Gift is real annihilation.**
+
+---
+
 # The family's other religions
 
-Being designed one at a time. Next: **the Cold Current**, coastal penitents (Nahkhē and human)
-who mourn the sea-goddess their ancestors had killed.
+To decide: whether the family stops at three religions or gets a fourth.
