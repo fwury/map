@@ -53,7 +53,8 @@ witness, and everyone was sworn at coming of age.
    Answerer's face toward a wrathful judge. Approved in detail on 2026-12-21; see below.
 3. **The Horn Faith.** Berkapkhē loyalty to Fallen empire 3's horned mountain god, starved to
    sleep about 2,650 years ago. Approved in detail on 2026-12-21; see below.
-4. Optionally, a fourth.
+The family is complete with three religions (author, 2026-12-21: "next family").
+Retachiw names: `planning/conlang/names/answerers-family-names.md` (choices pending).
 
 ---
 
