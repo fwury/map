@@ -142,3 +142,10 @@ All agents stopped at the 5-hour limit, and the partial files were committed as 
 
 ## Cross-area note: faiths built on grammar or sound
 Grammar-rooted faiths now appear in SE Ēkudō A (noun tenses), interior E (imperfective naming), west-besado A and C, and SE Bēsadō A (evidential grammar). Sound and rhythm faiths appear in seas A, interior C and west C. Each is good alone; together they risk becoming a house style, so choose two or three at most.
+- south-ekudo A: done (the Path about 9,000 words, the Carried about 4,400, the Far Reckoning about 4,500, the Herd-Signs about 5,100, folk about 1,700). Changes:
+  - The stride is about 3 m.
+  - The Laid Road: counts are taken along a surveyed curve, and the Closing Count is about 1.8 million years.
+  - The Leaving Share has become a general disaster fund.
+  - The 64 clauses are read over 16 days; the stones are moved every 64 years.
+  - The crown's envoy claim is disputed.
+- **Cross-area note: the 13-year leap day is overused.** SE Bēsadō B (the Open Door; the Will's Partition), south-ekudo A (the Day Outside the Terms; the Far Reckoning's Audit) and Nukhkhē C all hang their great rite on it. Keep it for one or two at most.
