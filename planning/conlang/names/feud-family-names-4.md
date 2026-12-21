@@ -38,9 +38,9 @@ The earlier files carry pointers to this table.
 
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
-| the Advance Words | ***Yot Khorka*** | the early sayings | *yot* (former, earlier) |
+| the Advance Words | ***Yot Khorka*** | the early sayings | *yot* (former, earlier). The same as *Holsël*'s "early words" (`holsel-names.md`) |
 | the Open Vigil | ***Wahar Sips*** | the open sitting | The pair to the Hidden Vigil, *Dū Sips* |
-| the Kept | ***Tsaparë*** | the kept ones | Resultative of *tsap* (hold, keep) |
+| the Kept | ***Tsaparë*** | the kept ones | Resultative of *tsap* (hold, keep). The same word as *Holsël*'s "the kept" (`holsel-names.md`) |
 
 ## Remaining terms
 
