@@ -77,3 +77,8 @@ Family II (Family 7; Polity 6):
 
 ## Phase 2 progress (full-depth religion files)
 - southeast-besado A: done (the Following, the Mirror, the Circlers). Changes to the outline: the court faiths follow the polity data (Polity 60 "the Court of the Peg"; the Mirror's Bronze branch at the courts of 31, 67 and 98); Wrath now answers through dreams; a fourth Circler faction; the Mirror begins seeing Wrath as a grieving rider; Polity 52's saint is "the Long Sitter".
+
+## Usage limit (2026-12-22)
+All agents stopped at the 5-hour limit, and the partial files were committed as they stood (some full-depth files may end mid-text).
+- **Resumed:** the three unfinished first-step areas (south-ekudo, west-besado, nonhuman-besado) and the full-depth writing for each area's recommended option (SE Bēsadō B, equatorial B, SE Ēkudō A, Selidō A, caravan A, seas A, interior A and E, Gulikhē A).
+- **Paused:** the full-depth writing for the other options (SE Bēsadō C, equatorial A and C, SE Ēkudō B and C, Selidō B and C, caravan B and C, seas B and C, interior B, C and D, Gulikhē B and C, Alakapkhē and Hittup). They can be resumed later.
