@@ -366,79 +366,265 @@ Right about land-born powers. Acquaintance feeds the local power directly, and g
 gods as you pass truly makes them know you: a mundane-seeming true effect. Offerings of a
 ground's own are coupled to it by affinity; the rule is right for reasons no one knows.
 
-### 2. The Open (about 5M settled, plus sailors)
+### 2. The Open (about 5M settled, plus most working sailors of the central sea)
 
-**Type:** non-theistic sea way, not a religion in its own eyes; crew law and seamanship.
+**Type:** non-theistic sea way. It does not call itself a religion; its people would say
+it is "how the sea is", or "crew law". On land the same people are mostly Rooted.
+
+**Where:** Family 34 in all its branches (34.1 west and east, 34.2, 34.3), the fleets of
+Polity 12 and Polity 33, harbour towns on every coast of the central sea, and sailors of
+every people while they are at sea.
 
 #### Beliefs
 
-At sea there are no gods. Every god has a ground and the sea has none. So a sailor at sea is
-free of all gods and bound only by the crew. The ship is a ground of its own, a small one, made
-by hands, which has no god but the crew.
+Every god has a ground, and the sea has none. So the sea is the one place in the world
+that belongs to no god. A sailor who puts out from shore leaves every god behind, on the
+beach, with the gods of their birth-ground and the gods they were acquainted with on the
+way. At sea there is no one to greet, no one to offer to, no one to blame. There is the
+swell, the wind, the hull, and the crew.
+
+This is not a grief to the Open. It is freedom and it is weight: everything at sea is the
+crew's own doing. A ship that sinks sank because of what its crew did or did not do, or
+because the weather was stronger than any crew. No god is angry with you at sea; no god
+will save you.
+
+The ship is the one ground at sea. It was made by hands, and it has no god, because the
+Open hold that grounds made by hands do not grow gods (the Rooted disagree about fields).
+The crew is its people. The ship is therefore treated like ground in some ways: it has a
+name, its keel-wood is cut from one ground and named for it, and a sailor is "acquainted"
+with a ship when they first come aboard, by working a watch, not by offering. A sailor's
+ship is their ground at sea.
+
+Family 34's swell-directions sit easily in this: upswell, downswell and across are not
+gods but bearings, and the dead "went downswell", which is a way of saying they went where
+the sea goes, which is nowhere. Family 34 never names the swell in bad weather ("the old
+one"); the Open explains this not as fear of a god but as good manners toward a thing that
+can kill you, the way you do not shout at a bull.
+
+The Storm is weather: the worst weather in the world, standing still for six and a half
+thousand years. The Open do not pray to it. They know its bands, its seasons of reach, its
+rains; they know which ships went into it and did not come out. They respect it the way a
+miner respects a bad seam.
 
 #### Practices
 
-- **Loosening** at departure: sailors cover their ground-tattoos or remove ground tokens,
-  "leaving their grounds on the shore".
-- **Crew law**: all decisions at sea are made by crew council; the steerer speaks last.
-- **Landfall**: on landfall sailors are re-acquainted with the shore's god (they take up
-  the Rooted on land).
-- **Sea burial**: the dead at sea go to the sea; their bones cannot go home. A sailor's
-  family keeps a ground stone (from the sailor's birth-ground, never moved) in their honour.
-- **The Storm**: the Open treats the Storm as weather, the worst weather. No offerings.
+**Loosening.** At departure, as the ship clears the harbour mouth, every sailor "leaves
+their grounds": they cover any ground-tattoos with cloth bands (in Polity 17 ports these
+bands are elaborate), take off any ground tokens and give them to someone on shore, and
+say aloud, together, that they are leaving their gods on the land. It is short and
+matter-of-fact. Passengers who are Rooted are sometimes frightened by it; they do it too.
+
+**Crew law.** At sea everything is decided by the crew in council. The council is open to
+every hand; the steerer speaks last (a custom Family 34 had already, now carried by
+all). A decision of the council binds the whole ship and can overrule an owner's orders,
+by a custom that every thalassocracy of the central sea has had to accept. There are no
+oaths at sea, because there is no god to hear them; there is the crew's word, which is
+witnessed by the crew.
+
+**Watches as rhythm.** The Open has no festivals at sea. Its rhythm is the watch, the
+spring tides every six days by the Lesser Moon's run (which matter for harbour entries and
+reef passages, and so are crew council days), and the voyage.
+
+**Landfall.** On reaching shore, the sailor is "tied up" again: they go to the shore god's
+shrine and are acquainted (Rooted practice), uncover their ground-tattoos, and take back
+their tokens if they are home. Ports have **landfall shrines** where the harbour's own god
+receives every crew together; in the great port of Polity 17 (25.7°N 19.9°E) the landfall
+shrine is one of the busiest places in Nuzudō.
+
+**Dying at sea.** A sailor who dies at sea cannot go home; their bones are lost. This is
+the great sorrow of the Open, because sailors are also Rooted on land. The crew drops the
+body downswell with no rite but silence and a word from the steerer. On shore, the family
+keeps a **ground stone** from the sailor's birth-ground in the house: a stone that has
+never been moved off that ground, so that the family sits by it rather than bringing it in.
+(If the house is not on the sailor's birth-ground, the family goes to the stone.) The dead
+sailor's name is said at the stone once a year.
+
+**Open-born.** A child born at sea has no birth-ground. The Open says such a child
+"belongs to the crew"; the Rooted say they belong to no one. Open-born children have
+traditionally been raised by sailors and are a small, recognised class in harbour towns,
+proud and sometimes shunned.
+
+#### Organisation
+
+None beyond the ship. Harbour towns have sailors' halls where crews meet; Polity 12's great
+houses own fleets but must accept crew law; Polity 33's royal fleet is the most disciplined.
+Experienced steerers are honoured, and there is a loose custom of steerers' councils at the
+great ports that settle disputes between crews.
+
+#### Variety
+
+- **East Open** (central sea, Family 34.1 east, 2.7M around 12°N 30°E): the classic form;
+  Storm-knowledge is its great lore.
+- **West Open** (34.1 west, around 1°S 21°W): out of the Rooted's reach; there, the Open has
+  a shore side too, and some West Open sailors are not Rooted on land at all. They are the
+  nearest thing in the world to a godless people.
+- **Far South Open** (34.2, 59°S 30°W): cold seas; ice is ground that moves, and the Far
+  South Open quarrel among themselves about whether icebergs have gods.
+- **Silent Open** (34.3, 81°N 77°E): no drum, no tones; the same loosening and crew law.
+- **The Grounded** (minority among older sailors): hold that the ship *does* grow a god if
+  it sails long enough. They give old ships offerings of their own wood shavings. The Open
+  regard this as sentiment; the Rooted as a scandal (a god you can sail away with).
 
 #### True layer
 
-The Storm is a power and would answer offerings. The Open's crew law makes good seamanship:
-ships that keep it survive more. A mundane true effect.
+The sea is not godless. The Storm is a power born from dread, not a ground; the swell of
+the central sea is fed by Family 34's careful not-naming and is on its way to becoming a
+power; old ships truly do gather a little attention-fed pattern. But the Open is right
+that the land gods do not reach the sea, and its crew law has a mundane true effect: ships
+whose crews decide together and whose steerers speak last after hearing everyone make fewer
+fatal mistakes. Not praying to the Storm is also wiser than it looks: the Storm was made by
+dread, and the Open, which treats it as weather, feeds it less than any faith on the sea.
 
 ### 3. The Carried (about 10M)
 
-**Type:** polytheism of carried gods; covenant-based; the exception.
+**Type:** polytheism of carried and covenanted gods; ark-centred; the central sea's great
+exception to the Rooting.
 
-**Where:** Polity 33 (island J and its coasts).
+**Where:** Polity 33, the refugee thalassocracy (twin capitals at 8.8°N 31.9°E on island J
+and 13.9°N 30.8°E on Nuzudō's south coast; also a holding at 10.7°S 62.4°E). Its people
+are the refugees' descendants and those who have joined them.
 
 #### Beliefs
 
-Gods can be carried if the covenant is right. The refugees carried their gods across the
-sea in arks, and made covenants with island J's grounds to let them settle. The gods live in
-the arks and in the ground they were set into. The Carried pity the Rooted for their fear.
+The refugees who founded Polity 33 seven hundred years ago fled a fallen state across the
+sea. (The data does not say which; whoever writes that state's family should be asked.)
+They came with their gods in **arks**: chests of wood holding images, stones of the old
+temples, earth from the old shrines, the old gods' water in sealed jars. They knew the
+central sea's rule against carrying gods, because they met it on every shore; they broke
+it anyway, because the other choice was to leave their gods to die in a dead land.
+
+What they believe is that a god can be carried if a **covenant** is made: a binding
+agreement, with the gods of the new ground, to let the carried god settle in. They made
+these covenants on island J, one by one, setting each ark into a shrine on ground whose god
+agreed to share. The covenant is the centre of their faith: their gods live by the
+covenant, and the covenant must be renewed.
+
+They look on the Rooted with pity and some contempt: a people so frightened of losing a
+god that they will not take their gods anywhere. They point to themselves as proof. Their
+gods crossed the sea and live.
+
+The Mother's death, to them, was a covenant-less carrying. Her priests carried her in
+panic, with no agreement with the great isle's gods, and so the great isle's gods let her
+die. If they had made a covenant, she would have lived.
 
 #### Practices
 
-Yearly renewal of covenants; ark processions; offering from the old homeland's goods (traded
-from afar at great cost).
+- **Ark processions**: once a year, at each god's own festival (by the old homeland's
+  calendar, which no longer fits island J's seasons), the god's ark is carried out of its
+  shrine in procession through the city and back. The Rooted on the Nuzudō coast find this
+  shocking.
+- **Covenant renewal**: every thirteen years, at the leap day, the covenants are renewed at
+  each shrine: the ark-keepers go to the island god's place and speak the covenant again.
+  The leap day, which the Rooted keep as Unrooting Day, is the Carried's greatest feast:
+  the Covenant Day.
+- **Homeland offerings**: the carried gods are given offerings from the old homeland, or
+  as near as trade can bring: a particular grain, a particular wine, imported at great
+  cost. This is the opposite of the Rooted rule.
+- **Bones stay**: the Carried bury their dead in island J's ground and do not carry bones;
+  they say their homeland is gone and their dead belong to the covenant.
+
+#### Organisation
+
+Ark-keeper families, hereditary, one per ark, forming a council under the monarchy. The
+monarch is the keeper of the greatest ark.
 
 #### True layer
 
-Their carried gods died within three generations; island J's place-powers wear their names.
-The Carried worship island J's ground without knowing it.
+Their carried gods died. The images, stones and earth coupled the arks to powers far away
+across the sea, but those powers, cut from their worshippers by the flight, starved; the
+fallen state's lands had no one left to feed them, and the thin feeding through the arks
+was not enough. By the Template Law they became, at the end, what their last worshippers
+believed, and then faded. Within three generations each was gone.
+
+But the refugees kept worshipping at the shrines, on island J's ground, and the island's
+own place-powers, land-born and with cores, took the attention. Each place-power that held
+a shrine grew a new face: the carried god's name, image and stories. The "covenants" were
+in truth how the island's powers learned which faces to wear. Today the Carried worship
+island J's grounds under the names of foreign gods, which is what the Rooted would have
+told them to do in the first place, in a way. Neither side knows.
+
+This is the second twist in this option, and a different kind from the first: not a
+tragedy, but a gentler, stranger power than believed. The gods did not die in the sense
+that matters to worshippers. The island took them in.
 
 ---
 
 ## Folk religions
 
-- **Pumiin**: their own ways; regard humans as kidnappers.
-- **Hanëkhē**: memory and basin; honoured by the Rooted.
-- **The Stayers**: keep the hole of the Navel.
-- **Families 95, 167**: own folk ways, partly the Open.
+- **Pumiin** (dry hills, ~0.4M, stateless): the Pumiin have no gods in the Rooted sense;
+  their hills are where they belong, and they say so with their whole bodies. They regard
+  humans as kidnappers. The Rooted teaching that taking a Pumiin from the hills is
+  uprooting has made some Rooted villages near the hills into the Pumiin's quiet allies and
+  others, which profit from the trade, into hypocrites. Pumiin taken from the hills are
+  said to sicken; the true layer is that the Pumiin, being made by marking, are bound to the
+  powers of their homelands a little, and away from the hills they lose a strength they
+  never named.
+- **Hanëkhē** (great isle basins, ~2M): long-lived, mana-dependent giants who weaken away
+  from their basins. To the Rooted they are the purest "rooted bodies", people whose bodies
+  are their ground. The Hanëkhē do not worship in human ways; they remember. They remember
+  the Mother coming south "without her feet", and they are the only people who say plainly
+  that the priests carried her and she died of it. Rooted pilgrims come to Hanëkhē elders to
+  hear it. Polity 141, the Hanëkhē basin realm, receives them with courtesy and some
+  weariness.
+- **The Stayers** (Storm's eye, very few): the islanders who refused to leave. They hold
+  that the goddess is the island and that she is still there. They keep the Navel's hole,
+  empty, at the centre of a ring of standing stones that were the old temple's foundation.
+  They do not travel, and do not welcome visitors who come to take. Their rites are hidden;
+  visitors report long stillnesses. True layer: they are right that something of the
+  Mother is still in the island (the remnant), and their keeping of the hole has fed that
+  remnant for six thousand years, which may be why it has begun to pull.
+- **Stateless villages**: many of Nuzudō's 28M stateless people keep the Rooted in its
+  simplest form, with no ground-rolls or roads; some in the far west's dry country keep an
+  older yam farmers' custom of burying the dead in the fields, unreturned, so that the dead
+  feed the yam ground.
+- **Family 95** (1°N 54°E, 0.5M): an eastern sea people with gods of particular reefs,
+  which the Rooted can accept as grounds; many of their sailors take up the Open.
+- **Family 167** (polar, 28k): far from all of this; own ways.
+- **Isolates 176 and 192**: unknown folk ways.
 
 ## Far seas
 
-**The Remnant Reef**: to the Rooted, a ground grown at sea from the dead; to the Open, the one
-place at sea with a god. Families 38 and 128 share it as sanctuary. True layer: a small
-collective power from the battle's dead marks.
+**The Remnant Reef** (21.3°S 109.8°W). To the Rooted, who know of it from sailors, it is
+the strangest thing in the world: a ground grown at sea, out of the dead of two fleets. To
+the Open it is the one place on the sea where there may be a god, and Open sailors are
+uneasy there and do not loosen near it. To Families 38 and 128, whose ancestors fought the
+battle three thousand years ago, it is a shared sanctuary and cemetery, where both peoples
+sink their dead, hoping they join the reef. True layer: the battle's dead marked the reef,
+and the attention of mourners since has grown a small collective power in it, a reef
+ground with a face made of both fleets. It is weak and kind. It does not keep the dead.
 
 ## Conflicts and hooks
 
-- **The Navel**: should someone move it to calm the Storm? Moving it is the worst sin.
-- **The moving Storm** drifts toward the great isle.
-- **Carried vs Rooted**: Polity 33's existence is a scandal.
-- **Mills**: Unmoved vs Wellers.
-- **Pumiin and Hanëkhē capture as uprooting**.
+- **The Navel**: The Navel lies buried in the Godfall ruins. The remnant is pulling toward
+  it, and the Storm is drifting south as the island loses its hold. If the stone were dug
+  up and taken back to the island, the remnant would stop pulling, the island might anchor
+  the Storm again, and the Storm might stand still. Or the Mother's face and core might
+  rejoin and she might return. But carrying the stone is the very sin on which the faith is
+  founded. Rooted priests, Godfall keepers, Polity 12's great houses (whose coasts are in
+  the Storm's new path), and the Stayers will each want something different.
+- **The Storm on the move** threatens shipping lanes, Polity 12's coasts and the great isle.
+  The Open has no rite for it; the Rooted think it is a ground god gone mad; the Carried
+  offer to make a covenant with it.
+- **Carried vs Rooted**: Polity 33 is a scandal to Polity 53 and Polity 12, its rivals, and
+  religious hostility runs alongside trade rivalry.
+- **Mills**: the Unmoved sabotage mills as uprooting; the Wellers bless them.
+- **Pumiin and Hanëkhē capture as uprooting**: raiders and collectors are sinners in the
+  Rooted's eyes; the law of the polities often protects them anyway.
+- **Bones in the war**: armies of the polities carry their dead home; enemies seize bone
+  convoys as hostages. The bone-carriers' guild is neutral and is resented by all sides for
+  it.
+- **The One Judge's Sworn** (Answerer family) trade on Nuzudō's north coast and have no
+  ground-rule; the Rooted find them rootless.
 
 ## Fit and lore notes
 
-- Uses the language's thing gender for the dead.
-- The Carrying is a new detail; the skeleton's "open fight" stays true.
-- Polity 33's "fallen state across the sea" unspecified; its covenants become the Carried's.
+- Uses the language's thing gender for the dead ("what remains is bones and a name"), the
+  Hanëkhē article's long memory, and the Pumiin article's view of humans as kidnappers.
+- The Carrying is a new detail of the Drowning. The skeleton's "open fight over a
+  generation" stays true; "remembered as murdered mother" stays true for most sea-peoples
+  outside the Rooted.
+- The Storm's want (an anchor) fills Plot 12's "reasons to hold the island".
+- Plot 12's remnant pulling now has a cause and a direction (toward the Navel at Godfall).
+- Polity 33's "fallen state across the sea" remains unspecified; its "place-power
+  covenants" become the Carried's covenants.
+- The old Stage-15 sea-lane cult and storm-oath brotherhood are replaced.
