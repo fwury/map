@@ -113,3 +113,7 @@ All agents stopped at the 5-hour limit, and the partial files were committed as 
   - The 70-year half-time is reconciled with plot 3's "still themselves after 300 years".
   - The Sweepers speak Mercy's name nightly.
   - Name clash: "the Keeping" is also a Mits'hol alias and interior A's name.
+- seas A: done (the Drum about 7,000 words, the Hull about 4,300, the Hearing about 3,400 (suggested rename "the Listening": the Lake Courts already call themselves "the Hearing"), the Under-Saying about 2,000, plus movements and folk). Additions:
+  - The Hull's "Mother's Answer": knocks under the keel are the Isle-Mother's remnant moving the Storm (plot 12).
+  - The Machine Drum is forming a "god of the hum".
+  - The early-run state religions in the polity data are mapped to this option's forms.
