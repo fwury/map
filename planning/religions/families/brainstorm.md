@@ -740,8 +740,11 @@ The branches must differ on at least several of these axes:
 - **Relation to the state:** state church, tolerated, persecuted.
 - **Attitude to the other branches.**
 
-The target is roughly 8–15 distinct religions in each large family and 3–6 in each small one:
-about 100–150 named religions in the world, on top of the folk layer.
+~~The target is roughly 8–15 distinct religions in each large family.~~ **Revised by the author
+(2026-12-21): 2–4 major religions per family.** Each major religion carries its own internal
+variety as sects inside it: denominations, reforms, mystical currents, new movements, heresies and
+folk forms. That gives about 40 major religions in the world, each internally diverse, on top of
+the folk layer.
 
 ### A worked example: the family of the Mothers
 
