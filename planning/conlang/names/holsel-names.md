@@ -16,6 +16,11 @@
 *Lam Mukimël*, *Mul Imëlkap*. The Becoming is left unnamed, and nothing from *Wīslakhu* is
 named. No new roots were needed.*
 
+## Decisions (religions session, 2026-12-21)
+
+- Mercy: the faithful say *Tsimsëhar*; the academies write *Sēmdirkari Har* for the power itself and use *Tsimsëhar* only when reporting the belief.
+- Everything else accepted as written.
+
 ## Unifications and distinctions
 
 - **The kept = *Tsaparë*.** Unified with the Moon's Lovers' "the Kept". It is the same thing:
@@ -38,7 +43,7 @@ named. No new roots were needed.*
 |---|---|---|---|
 | the Asked (the faithful) | ***Nikarë*** | the asked ones | Resultative of *nik* (ask), animate plural. Kept apart from the Askers, *Niknwë* |
 | the kept | ***Tsaparë*** | the kept ones | Unified (see above) |
-| Mercy (the god) | ***Tsimsëhar*** | the mercy-god | The Ten's name |
+| Mercy (the god) | ***Sēmdirkari Har*** (the academies' name for the power); ***Tsimsëhar*** (the faith's name) | "the god of the Terraces"; "the mercy-god" | Scholars write *Tsimsëhar* only when reporting the belief that the god is the Ten's Mercy |
 | the Unasked | ***Tē Nikarë*** | the not-asked | Like *tē yamarë* (the unsworn) |
 | the Sent | ***Bektsirarë*** | the made-to-go | *bek* (go) + causative *-tsir* + resultative *-ar* |
 | Sitters | ***Sopnwë*** | those who sit | *sop* (sit) |
