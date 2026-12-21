@@ -239,7 +239,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 | the Summoners' orders | ***Dirtsirnwëri Holka*** | | |
 | the Still Hearts (mystical) | ***Khempumika*** | lake-insides | The mind "as flat as the Lake" |
 | the Fire Sentence | ***Hurkhims*** | the fire-sentence | |
-| the Returners | ***Dirnwë*** | those who come (back) | |
+| the Returners | ~~*Dirnwë*~~ (withdrawn) | those who come (back) | Withdrawn 2026-12-22: the movement is now the Second Clerks, ***Dan Shimjetnwë*** (`answerers-family-names-2.md`) |
 | the Struck (heresy) | ***Nemarë*** | the struck ones | |
 
 ---
@@ -266,7 +266,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 | the Khanates | ***Dek'haknuri Dōka*** | the horn-bearers' lands | |
 | Horn-bearers (the khans' title) | ***Dek'haknwë*** | horn-raisers | *dek* + *hak* (raise), with the apostrophe of *Pik'hol* |
 | the Petition | ***Dekri Niks*** | the Horn's inquiry | |
-| the Waking (end-time and movement) | ***Dekri Jirs***; the movement ***Jirs*** | | *gur* (wake) |
+| the Waking (end-time and movement) | ~~*Dekri Jirs*~~; the movement ~~*Jirs*~~ (both withdrawn) | | Withdrawn 2026-12-22: now the Homecoming, ***Dekri Sotawëbiks***, and the Stirring, ***Huri Dek*** (`answerers-family-names-2.md`) |
 | the valley (the second evil) | ***Tsem*** | | Plain |
 | "the chair that eats gods" | ***Harepnu Sips*** | the god-eating seat | *har* + *ep* + *-nu* |
 
@@ -309,7 +309,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 | the Petitioners | ***Dekniknwë*** | Horn-askers | Kept apart from the Askers, *Niknwë* |
 | the Dreamers | ***Gorlomnwë*** | mountain-dreamers | |
 | the Red City Horn | ***Jer Dek*** | the red horn | |
-| the Waking | *Jirs* | | As above |
+| the Stirring (formerly the Waking) | ***Huri Dek*** | the moving Horn | Replaces the withdrawn *Jirs*; see `answerers-family-names-2.md` |
 | the Successors (heresy) | ***Dekselyë*** | the Horn's children | |
 | the Hornless | ***Dekokharë*** | the horn-cut | *okhar* (cut) |
 | "valley Loyal" | ***Tsemri Yimstsapnwë*** | | |
