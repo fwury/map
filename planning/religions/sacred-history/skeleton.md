@@ -74,7 +74,7 @@ stay as they are.
 | 9,000–6,000 | **The Great Spreading** | Farming finally spreads and populations grow. Great powers return: some new, many old sleeping cores woken under new names. Farmers carry their gods across the continents. |
 | 6,000–3,000 | **The Age of Hosts** | Herders and seafarers; the first lasting empires since the Gnosiclysm; great open wars between gods. The Retachiw empire (4,800–3,000). |
 | 3,000–1,000 | **The Age of Kingdoms** | Empires fall with their gods: three Godfalls, a starved state power, a would-be god-king. |
-| 1,000–now | **The Present Age** | The academies' revival, thaumaturgy, industry, and the Gnosiclysm's consequences returning. |
+| 1,000–now | **The Present Age** | The academies' revival; in the last century, mana industry; and the Gnosiclysm's consequences returning. |
 
 ---
 
@@ -131,7 +131,8 @@ given for scars already on the map; **(new)** marks a site to add.
 
 6. **The bargain of fields.**
    - *Happened:* The first states made deals with powers: offerings in return for rain, safety
-     or victory. Priesthoods learned that attention could be managed and gods kept steady.
+     or victory. Priesthoods learned by practice that worship could be rationed and gods kept steady, without
+     knowing why it worked.
    - *Remembered:* as covenants and contracts. Many later faiths model their gods on these
      first bargains.
 7. **The first war between gods: the Rivers' War.**
@@ -194,7 +195,7 @@ As in the approved articles, plus three additions.
       It came on top of the deepest cold of the glacial age. Within a few centuries most of the
       world's people were dead. The world's population fell to a small fraction of its peak and
       stayed there for thousands of years.
-    - *Scars:* thin layers of glassy dust in old soils everywhere, which thaumaturgists can date;
+    - *Scars:* thin layers of glassy dust in old soils everywhere, which a few scholars have only recently begun to date, and still argue over;
       a few places where the dust pooled and still loosens **(new sites)**.
     - *Remembered:* as the ash-years, the sickness of forgetting, and the time the sky went grey.
 13b. **The Hunting of the Learned.**
@@ -427,13 +428,16 @@ As in the approved articles, plus three additions.
 ### The Present Age (1,000–now)
 
 44. **The academies' revival** (about 900 years ago). Classical Retachiw becomes the language
-    of learning, and thaumaturgy begins to explain the gods. Several powers notice, and some
-    do not like it.
+    of learning, and learning revives after millennia of suspicion. Nobody in the world knows how
+    powers or ascension work. The substrate-and-pattern theory is recent, and held by only a few
+    thaumaturgical scholars as the best model of the world; it is contested and far from accepted.
+    Mana became understood well enough for industry only about a hundred years ago. Several powers
+    notice the new learning, and some do not like it.
 45. **The Retaselyë return.** Children marked by cursed scholars are born in growing numbers
     near failing curses.
 46. **Wrath's seat broken** (recent). Wrath is dying, and its curses are failing.
 47. **Ambition stirs** at the Held Valley.
-48. **The drain of industry.** Mana mills and mill-blight are spreading. They weaken holds,
+48. **The drain of industry** (the last hundred years). Mana mills and mill-blight are spreading. They weaken holds,
     wards and sleeping cores everywhere: the Held Valley, the Heaped Sea's prison, the walled
     migration-god. The modern world is loosening the old bindings without knowing they exist.
 

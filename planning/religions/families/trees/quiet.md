@@ -35,9 +35,9 @@ after the gods have hurt you?**
 
 | | Quiet Houses | Patron Cities | The Hearth |
 |---|---|---|---|
-| The divine | powers are parasites made of attention | each city makes and owns its god | a grieving god who lost what it loved |
+| The divine | gods are parasites that feed on worship | each city makes and owns its god | a grieving god who lost what it loved |
 | Authority | the teacher and the discipline | the citizen assembly and the oracle | the grave-keepers' families |
-| Practice | withholding attention; silence at noon | feeding the city; civic games | mourning vigils at the grave |
+| Practice | withholding regard; silence at noon | feeding the city; civic games | mourning vigils at the grave |
 | The dead | no self survives; nothing is owed to them | citizens' dead strengthen the city | the dead keep the god company |
 | Membership | open; taught | by citizenship | by descent, with rare adoption |
 | State | the state faith of three kingdoms | the court faith of the feudal kingdoms | persecuted |
@@ -71,7 +71,7 @@ minorities in the cities of every neighbour.
 
 **What believers do:**
 - **The noon Quiet.** At noon, believers sit facing a blank wall for the length of a short
-  breath-count. The aim is not to pray, nor to empty the mind, but to *withhold attention*: to
+  breath-count. The aim is not to pray, nor to empty the mind, but to *withhold regard*: to
   notice the pull toward something larger and refuse it.
 - **The unsaid names.** No god's name is spoken. A Quiet believer who must refer to a power says
   "the hungry one there". Passing a shrine, they look at the ground.
@@ -79,18 +79,18 @@ minorities in the cities of every neighbour.
   library. The Houses run the region's schools and hospitals and are its best scholars. Quiet
   learning is respected even by enemies.
 - **Funerals.** Short and plain. The body is buried in an unmarked grave, with no name spoken over
-  it, so that nothing gathers around the remnant and it can fade cleanly.
-- **The yearly Fast of Attention.** For one week, believers avoid every festival, spectacle and
+  it, so that nothing gathers around the dead and they can go cleanly.
+- **The yearly Fast of Regard.** For one week, believers avoid every festival, spectacle and
   crowd, of any religion.
 - **Food.** No food from a temple or a sacrifice. The Quiet eat nothing that has been offered.
 - **Clergy.** Teachers, who are celibate or married by House custom. A teacher's authority comes
   from discipline, not from revelation.
 
 **Belief.**
-- Powers are patterns made of human attention, and they live by eating it.
+- Gods are made of human worship and regard, and they live by eating it.
 - The Loosened Ground and the Godfall are what powers and their worshippers do to the world.
 - There is no self after death, and nothing is owed to gods.
-- The ethical life is attention given to *people*: the sick, the student, the neighbour.
+- The ethical life is regard given to *people*: the sick, the student, the neighbour.
 - Magic and learning are not condemned, only worship.
 
 It is one of the world's two explicitly godless religions, and it is **anti-theistic**, not
@@ -147,13 +147,13 @@ the dual kingdom of **Polity 52** patronise it alongside the Quiet. About 35M (c
 - **Oracles, honestly doubtful.** The Oracle Network's sites answer questions, and its priests say
   openly that divination is unreliable. An answer comes with a stated confidence ("likely",
   "perhaps", "unknown"). This is unique in the world, and widely mocked as "the oracle of maybe".
-- **The dead.** A citizen's dead are buried inside the walls, so that their remnants strengthen
+- **The dead.** A citizen's dead are buried inside the walls, so that their spirits strengthen
   the city.
 - **Clergy.** Magistrates double as priests, and priesthoods are elected offices.
 
 **Belief.** Gods are made by people, so people should make *good* ones and own them. A city's
 power is its citizens' common work, like its walls. The Quiet Houses are right that gods eat
-attention; they are wrong that it is a crime. A well-fed god under the citizens' control is the
+worship; they are wrong that it is a crime. A well-fed god under the citizens' control is the
 best defence against wild gods. Their ethics are civic: honour, duty, liberality and pride in
 the city.
 
@@ -236,7 +236,7 @@ who is buried in the Godfall. They know only that their god visits it.
 
 ## Blends with neighbouring families
 
-- **The Wardens (A), Settlers' Law:** the conquest coast around the Godfall. The colonists absorbed
+- **The Wardens (A), Settlers' Law:** the conquest coast around the Godfall. The colonists took in
   local diviners and herder sky-rites, and persecute the Hearth.
 - **The Kept (H):** the southern Hirkhē Ledger, blended with the Quiet.
 - **The Unsworn (J):** Selidōn colonists in **Polity 35** (a dual kingdom, seat 41.2°S 68.6°W), and the

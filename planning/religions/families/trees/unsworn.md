@@ -34,7 +34,7 @@ Death.
   - The southern Diviners (finders of evidence)
 - **4. The Clean Death** (a non-theistic philosophy; about 30M).
   - The southern Schools
-  - The Pattern-Healers
+  - The Order-Healers
   - The Peace Communes
   - The Overseas Schools (Polity 119)
   - The Ledger-Burners (heresy)
@@ -80,7 +80,7 @@ stateless west and north. About 95M.
 - **The Accounting.** Once a year the dead council "reviews" the living officials by divination.
   Officials found wanting are dismissed by the dead. This is the actual mechanism of accountability
   in the west Selidō state.
-- **Funerals.** A commoner's remnant is "enrolled" in their dead ruler's household. The faithful
+- **Funerals.** A commoner's spirit is "enrolled" in their dead ruler's household. The faithful
   believe their grandparents serve their dead queen still.
 - **Clergy.** The *mouths*: officials who speak for the dead council. The emperor of Polity 13 is
   formally only the first mouth.
@@ -204,7 +204,7 @@ in its colours. A condemned power's stake is pulled and burned.
 **Sects:**
 - **The Bargain Courts** (Polity 41). The modern, professional, elite institution.
 - **The Oblivion Temples** (Polity 30). Monastic, austere, feared. They keep some prisoners in the
-  **Unrotting Forest** (30.9°S 131°W), whose dense ground slows every dissolution, so that powers
+  **Unrotting Forest** (30.9°S 131°W), where, it is said, nothing ever decays, so that powers
   condemned there take centuries to starve: *the Slow Prisons*.
 - **The Road-Tithers.** Merchant households who treat powers as tolls, and court as a business
   expense.
@@ -224,7 +224,7 @@ Unsworn Continent**).
 
 **Where:** born about 2,950 years ago in the far south of central Selidō (around 48.4°S 128.2°W).
 Its schools run through south Selidō. Overseas schools are the state faith of the Bēsadō sea
-chieftaincy of **Polity 119** (seat 50.4°S 74.8°W). The Peace Communes (Selidō), the Pattern-Healers
+chieftaincy of **Polity 119** (seat 50.4°S 74.8°W). The Peace Communes (Selidō), the Order-Healers
 (around 35.7°S 140.3°W) and the schools together number about 30M.
 
 **What believers do:**
@@ -232,18 +232,17 @@ chieftaincy of **Polity 119** (seat 50.4°S 74.8°W). The Peace Communes (Selid�
   quarrels made up, possessions given away in old age. Each believer keeps an *unfinished list*
   and works it down for life.
 - **The Unpacking.** Training in old age to "unpack" oneself: letting go of name, place and
-  memory, so that at death the remnant dissolves at once and *nothing remains to be absorbed or
-  fed on*.
+  memory, so that at death *nothing of them lingers to be taken or fed on*.
 - **Funerals.** There are none, properly. The dead are given to the sea or the fire by friends,
   without names and without a grave.
-- **Pattern medicine.** The Pattern-Healers teach a medicine of the body and its pattern as a way
+- **Order medicine.** The Order-Healers teach a medicine of the body's order as a way
   of life: diet, breathing, sleep. It is the region's best medicine.
 - **The Peace Communes.** Communities that refuse violence and live by shared labour, an ethical
   offshoot.
 - **Clergy.** Teachers and healers. There are no priests.
 
 **Belief.** There may be powers. They are not worth serving, and the gravest danger after death
-is to be *kept*: absorbed into a god, held by a court, or fed on. The good life is lived cleanly,
+is to be *kept*: swallowed by a god, held by a court, or fed on. The good life is lived cleanly,
 and the good death leaves the world owing nothing and owed nothing. It is non-theistic, but not
 godless: it does not deny the powers, it declines them.
 
@@ -251,7 +250,7 @@ godless: it does not deny the powers, it declines them.
 
 **Sects:**
 - **The southern Schools.** The mainstream.
-- **The Pattern-Healers.** The medical order. Respected everywhere; called on even by the Mask
+- **The Order-Healers.** The medical order. Respected everywhere; called on even by the Mask
   College.
 - **The Peace Communes.** The ethical radicals.
 - **The Overseas Schools** (Polity 119). Here the Clean Death is a state faith, which its own

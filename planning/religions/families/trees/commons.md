@@ -22,7 +22,7 @@ about most: whether to hold on or let go.
     wrong. About 18M.
     - the River Oracles
     - the Accountants
-    - mystics: the Horizon-Sitters
+    - mystics: the Far-Bank Sitters
   - **3. The Fog-Keepers**: hold on, because the dead can stay. About 11M.
     - the Valley Rite (the state faith of Polity 51)
     - the Guest-Dead
@@ -39,7 +39,7 @@ foreign state churches, which suits a faith about letting go of power.
 ## Root: the Unsaid Peace
 
 Fallen empire 7 broke in a succession war after a claimant, the Imprinted King, tried to compel
-his subjects' worship until he became a god. He failed partway, and his pattern spread through the
+his subjects' worship until he became a god. He failed partway, and his mark spread through the
 land instead. The war ended in an amnesty sworn as a religious oath: *the war's sides will never be
 named again*. A few lineages, the Amnesty-Keepers, still keep that oath literally. Fifty
 generations on, they will not say which side their ancestors fought for. Everything else in the
@@ -137,7 +137,7 @@ admitting it.
 
 ### What believers do
 - **Consultation.** Before marriages, journeys, plantings and lawsuits, one consults an oracle
-  site. The oracle reads the substrate and gives an answer *with its odds*: "seven in ten".
+  site. The oracle reads the river and gives an answer *with its odds*: "seven in ten".
 - **The Account of Misses.** Once a year, at every site, every prophecy of the year that failed is
   read aloud, and the oracle publicly asks forgiveness for each. Clients forgive by throwing a
   pebble into the river. A site with too many unforgiven misses closes.
@@ -148,7 +148,8 @@ admitting it.
 - **Food.** Fish from the oracle's river is eaten before a consultation. It is a custom, not a law.
 
 ### Belief
-The future can be read, but only to a horizon, and never fully. Being honest about error is the
+The future can be read, but only as far as the "far bank" (the oracles' name for the limit
+that their ledgers show no reading crosses), and never fully. Being honest about error is the
 highest virtue. One should hold plans the way the Release holds the dead: lightly. The Oracles
 call themselves the Release's "elder cousin", and the Release calls them "the cousin who counts".
 
@@ -159,13 +160,13 @@ A river with a ruler laid across it. Oracle sites are marked with tally-posts.
 - **The River Oracles** (the main network).
 - **The Accountants.** A reform that sees the oracles as a science and wants the ledgers pooled and
   studied. It sends its best readers to the academies, and its ledgers interest the academies'
-  thaumaturgists.
-- **Mystics: the Horizon-Sitters.** Readers who sit at the edge of the readable future, every day,
-  to feel where it ends. They report that the horizon is *shortening*: in recent decades the
+  scholars.
+- **Mystics: the Far-Bank Sitters.** Readers who sit at the edge of the readable future, every day,
+  to feel where it ends. They report that the far bank is *drawing closer*: in recent decades the
   future has grown harder to read.
 
 ### True layer
-The Horizon Rule is real, and the Horizon-Sitters' observation is true. Something is making the
+The Horizon Rule is real, and the Far-Bank Sitters' observation is true. Something is making the
 near future harder to read. Possible causes include the Long Eclipse, the Waking of Ambition, and
 the rising number of decisions that powers are taking. The plots decide which.
 

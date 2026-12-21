@@ -10,7 +10,7 @@ family shared by three species: humans, Hunkhē and Hirkhē.
 
 ## The tree
 
-- **Root: the Grave-Rings** (Long Dark to about 4,000 years ago; now a remnant).
+- **Root: the Grave-Rings** (Long Dark to about 4,000 years ago; now a survival).
 - **1. The Terraces** (humans; about 25M, growing fast). Keep the dead.
   - The Old Terrace (the state sacrificial cult of Polity 77)
   - The Gentle Keeping (the reform of the Terrace-Speaker, about 180 years old)
@@ -53,8 +53,8 @@ family shared by three species: humans, Hunkhē and Hirkhē.
 ## Root: the Grave-Rings
 
 After the Gnosiclysm, the Ten took custody of the dangers here. The people living around the Held
-Valley learned, by bitter experience, that **loose dead feed bad things**. Remnants that wander
-drift into the custody places and are absorbed by what is kept there. So they buried every
+Valley learned, by bitter experience, that **loose dead feed bad things**: the dead who wander
+are swallowed by what lies in the forbidden places. So they buried every
 dead person inside a ring of counted stones, one for each year of life, so that the dead
 "stay home".
 
@@ -112,7 +112,7 @@ faith's sign is a jar with a lid.
   they literally hold families' wealth alongside their dead.
 - **The Dwellers** (mystics). Living people who move into the niches and stay there for years,
   speaking with the kept, until they are more at home with the dead than the living.
-- **The Unkeepers** (heresy). Former priests who say that the dead *want to leave*: kept remnants
+- **The Unkeepers** (heresy). Former priests who say that the dead *want to leave*: the kept dead
   ask to be let go when priests aren't listening. They are persecuted and treated as grave-robbers.
 
 **True layer.** The Keeper is the **hoarder** that took Mercy's seat. The kept dead are real, and
@@ -177,13 +177,14 @@ mixed Hunkhē–human communities in Polities 27 and 57. About 50M, most of them
 converts are common in the borderlands.
 
 **What believers do:**
-- **Smelling the dead out.** The Hunkhē can smell remnants. A funeral does not end on a fixed day.
-  It ends when the scent of the dead person's remnant has faded, which can take weeks or decades.
+- **Smelling the dead out.** The Hunkhē can smell the dead after death, as a lingering presence
+  that is not the body's smell. A funeral does not end on a fixed day. It ends when the dead
+  person's scent has faded, which can take weeks or decades.
   Until then a family member "walks the dead out": they visit the grave daily and describe aloud
   the way out of the world.
 - **Scent-names.** Each person is known by their scent. Perfume is forbidden at rites, and it is
   a grave insult to wear one at a funeral.
-- **The hunt's debt.** Meat from a hunted animal is not eaten until its remnant has faded from the
+- **The hunt's debt.** Meat from a hunted animal is not eaten until its lingering scent has faded from the
   carcass, usually within a day. Eating "loud" meat is the commonest taboo.
 - **The scent-pouch.** Mourners keep a pouch of the dead person's clothing for a year and burn it
   when the scent is gone.
@@ -200,8 +201,8 @@ The Trail is never shown, only followed.
 
 **Sects:**
 - **The Court Trackers** (the royal religion of the hunting kingdoms). Formal, hierarchical,
-  legalistic. Remnant-scent is evidence in court: a murder is solved by smelling the victim's
-  remnant.
+  legalistic. The scent of the dead is evidence in court: a murder is solved by smelling the
+  victim's lingering presence.
 - **The grave-keepers of the villages** (folk). Small, family-based, and the faith most Hunkhē live.
 - **The Hired Noses.** Hunkhē who work for the Terraces as grave-attendants. This is a large
   economic migration, and theologically awkward: the Terraces keep the dead, and the Trail walks
@@ -209,7 +210,7 @@ The Trail is never shown, only followed.
 - **The Shrinking** (a new movement, about 20 years old). Hired Noses who came home saying that
   the kept dead of the Terraces *smell smaller every year*. They are mocked in the cities and
   taken seriously in the kingdoms. A diplomatic crisis is brewing.
-- **The Living Noses** (heresy). Trackers who hunt *remnants* for hire: to find the dead, question
+- **The Living Noses** (heresy). Trackers who hunt *the lingering dead* for hire: to find the dead, question
   them, or keep them from fading. They are treated as necromancers.
 
 **Blends:** with the Ledger (Hunkhē–Hirkhē towns; about 4M); with the Road (Hunkhē Road converts
@@ -287,7 +288,7 @@ empire (seat 4.1°N 100.4°W), and **Polity 129**, a Hanëinkhē colony, whose c
 Tradition 61, the "mediums of a power that was never alive".
 
 Their faith is listening:
-- long vigils in total darkness, perceiving the patterns around them;
+- long vigils in total darkness, sensing the shapes of everything around them;
 - mourning for the daylight they cannot bear;
 - reverence for the Night-Pool as the grave of a murdered daylight power.
 

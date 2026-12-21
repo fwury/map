@@ -11,7 +11,7 @@ holds her old island at its centre.
 ## The tree
 
 - **Root: the Isle-Mother's faith.**
-  - **1. The Mother's Remnant**: those who never swore. About 7M.
+  - **1. The Mother's Faithful**: those who never swore. About 7M.
     - the Loyalist islands
     - the Rock-Hermits
     - the Eclipse-Hour
@@ -41,7 +41,7 @@ then split three ways:
 
 ---
 
-## 1. The Mother's Remnant
+## 1. The Mother's Faithful
 
 **Where:** scattered island communities across the central sea, densest on the small islands south
 and east of the Storm. There is a pilgrimage presence at the Godfall (8.1°S 16°E), which lies

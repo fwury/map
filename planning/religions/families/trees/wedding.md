@@ -29,9 +29,9 @@ east Selidō (Polity 4), carried by settlers about 2,050 years ago.
     - The Covenant (a fortress-spring republic on the west coast; contract instead of union)
     - The River-Bride devotees
     - The Bottled Spring (a new movement)
-    - The Unabsorbed (a heresy; the Rememberers began here)
+    - The Untaken (a heresy; the Rememberers began here)
   - **3. The Rememberers** (honouring the dead in words only; no keeping, no calling back, no
-    absorbing). East Selidō.
+    giving to a god). East Selidō.
     - Houses of Record (the orthodox schools)
     - The Court Rememberers (Polity 4)
     - Speaking Masks (blended with the Unsworn)
@@ -46,7 +46,7 @@ east Selidō (Polity 4), carried by settlers about 2,050 years ago.
 | Authority | Oracles (the "spouses" of gods) and lineage heads | The Spring's priesthood and pilgrims' confraternities | Schools of recitation and written records |
 | Membership | Born into a household and its marriages | Anyone who drinks at the Spring | Born, or "entered in the record" by adoption |
 | Central act | The Great Wedding festival; marriage to a power | Pilgrimage, and union with the Spring at death | Recitation of the dead's deeds |
-| The dead | Remnants are honoured as in-laws for a few generations, then let go | Absorbed into the Spring: "union" | Remembered in words, never contacted |
+| The dead | Honoured as in-laws for a few generations, then let go | Taken into the Spring: "union" | Remembered in words, never contacted |
 | The state | Many kingdoms, each with its own marriages | The temple realm (Polity 25) and the Covenant republic | Imperial chroniclers of Polity 4 |
 
 ---
@@ -223,8 +223,8 @@ Spring. It is never given a body. The River is a long blue sash laid on the land
   mana and structure become part of it. No self survives (the cosmology's "union with a god").
 - The Spring is enormous, very old (about 3,900 years of pilgrimage) and full of the dead.
 - It is the Hoarder's opposite: the hoarder at Mercy's seat *keeps* its dead and eats them slowly;
-  the Spring *takes* them wholly and at once. Thaumaturgists who know both argue over which is
-  kinder.
+  the Spring *takes* them wholly and at once. Those few in the world who have seen both argue over
+  which is kinder.
 
 **Sects within the Crowned Spring:**
 - **Pilgrims of the Crown** (the mainstream).
@@ -246,11 +246,11 @@ Spring. It is never given a body. The River is a long blue sash laid on the land
   - The Crown has partly embraced it, for the money.
   - *True layer:* the bottling plants use mana mills to "keep the water bright", which slowly drains
     the Spring. That ties it to the mills that are loosening the old bindings.
-- **The Unabsorbed** (an old heresy, about 2,100 years old).
+- **The Untaken** (an old heresy, about 2,100 years old).
   - They refused to give their dead to the Spring: a person should end as a person, not as part of
     a god.
   - Persecuted. Most sailed to Selidō about 2,050 years ago and became the **Rememberers**.
-  - A remnant survives on the Crowned Plain itself, burying their dead secretly in dry ground.
+  - A small community survives on the Crowned Plain itself, burying their dead secretly in dry ground.
 
 **Folk forms.** Water-flasks hung by doors. A drop on the tongue of the dying. Pilgrim-shells,
 small white stones from the outflow, sewn on clothing.
@@ -266,18 +266,19 @@ Wedding's face-split.
 memory-school hearth near 40.1°S 108.5°W). They are the court and the eastern provinces of the
 empire of Polity 4. There is a blend zone with the Unsworn (F/J, about 48M).
 
-**Origin.** The Unabsorbed sailed from the Crowned Plain so that their dead would not be taken
+**Origin.** The Untaken sailed from the Crowned Plain so that their dead would not be taken
 into the Spring. In Selidō they found peoples who kept their dead in masks and bargained with them
-in court. The settlers set themselves against both: the dead must not be absorbed, kept or called
-back. They must be *remembered*.
+in court. The settlers set themselves against both: the dead must not be taken by a god, kept or
+called back. They must be *remembered*.
 
 **What believers do:**
 - **Recitation.** Every family has a **record**: the names and deeds of its dead, kept in memory
   by recitation and, in the last thousand years, also in writing. At every feast the record is
   recited. Children learn their great-grandparents' deeds as other children learn songs.
-- **The burial of the remnant.** At death a body is buried quickly, in dry, unmarked ground away
-  from the house. No grave-offerings are made, and no one speaks to the dead. A Rememberer who
-  feels a remnant near them recites its deeds *to others*, not to it, and lets it fade.
+- **The quiet burial.** At death a body is buried quickly, in dry, unmarked ground away from the
+  house. No grave-offerings are made, and no one speaks to the dead. A Rememberer who feels a dead
+  person's presence near them recites that person's deeds *to others*, not to them, and lets them
+  go.
 - **Houses of Record.** The temples are schools and archives. Masters of recitation keep
   whole lineages, towns and dynasties in memory, and some hold more than ten thousand names.
 - **The Year of Names.** Each year is named after a person who died in it. The calendar is
@@ -288,8 +289,8 @@ back. They must be *remembered*.
 
 **Belief.**
 - The dead are stories, not guests.
-- To call back a remnant is to wear a dead person's face over a fading thing. To let a god eat it
-  is worse.
+- To call back the dead is to put a beloved face on something that is only fading away. To let a
+  god eat them is worse.
 - The honour owed to the dead is truth: a full, honest record, with faults included.
 - The gods of the old country (the Spring and River) are honoured at a distance with small
   offerings, as one honours foreign kin. The sacred thing is memory itself.
@@ -311,7 +312,7 @@ records, never painted.
   legitimacy. An emperor's deeds will be recited forever, honestly, faults included, which is a
   real check on emperors.
 - **Speaking Masks** (blended with the Unsworn's mask-feeders).
-  - Masks that *recite* the dead's deeds but hold no remnant. An empty mask, worn by a reciter.
+  - Masks that *recite* the dead's deeds but hold no dead. An empty mask, worn by a reciter.
   - Selidōn neighbours find them eerie. The Rememberers' orthodox find them dangerously close to
     the real thing.
 - **Open Memory** (a reform, about 300 years old). Anyone's dead can be recorded, including
@@ -319,7 +320,7 @@ records, never painted.
   countryside collecting the names of the poor. Politically radical.
 - **The Callers** (a heresy, recent and growing).
   - Rememberers who took up Selidōn practice and began calling the dead back to *check the
-    records*: asking a remnant whether its recorded deeds are true.
+    records*: asking the dead whether its recorded deeds are true.
   - Orthodox Houses call this the end of everything the Rememberers stand for.
   - *True layer:* the remnants answer, but they take on what the living believe of them (the
     cosmology's fading remnants). So the Callers' "corrections" are slowly rewriting history to

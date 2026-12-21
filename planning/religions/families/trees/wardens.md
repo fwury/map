@@ -34,7 +34,7 @@ each carrying its own sects, reforms, mystics, new movements, heresies and folk 
     humans who go to law there.
     - The Shore Benches (Lamhankhē judges)
     - The Short Clerks (human court-congregations)
-    - mystics: the Register-Keepers (the Old Custody's last remnant)
+    - mystics: the Register-Keepers (the Old Custody's last survivors)
     - new movement: the Witness Call
 
 The remaining 10–15M of the family's figure is folk practice of the Warden type with no strong
@@ -87,7 +87,7 @@ Feeding about 9M, scattered wardens and blends about 10M.
   - A marriage joins two households' keys: each spouse gets a copy.
   - The dead are buried with a bar laid across the chest, "so that nothing gets in, and nothing
     wanders".
-- **Food.** Anything grown on loose ground (a godfall, a thin place, a mana-drained field) is
+- **Food.** Anything grown on loose ground (a godfall, a thin place, a mill-blighted field) is
   unclean. That makes Warden villages the first to notice mill-blight.
 - **Clergy.** Wardens are trained, salaried and inspected. Each holds keys to specific bound
   things. A warden's career is a ladder of keys.
@@ -216,7 +216,7 @@ mountain.
   - Held by the officials and townspeople, not by most of the people; the court faith rests on
     others' folk religions.
 - **Mystics: the Clause-Readers.** They hold that the founders' law is longer than anyone has
-  heard, and that the hidden clauses can be read in the substrate. Some read real things.
+  heard, and that the hidden clauses can be heard in still water and old stone. Some read real things.
   *True layer:* a few have found Old Custody wording that matches the Oath of the Ten.
 - **Heresy: the Bloodless.** The law should bind anyone who keeps it, not only those born into it.
   It was crushed three times and keeps coming back. It is close to the Law-Keepers reform among
@@ -353,7 +353,7 @@ when it has heard enough.
 - **The Short Clerks** (human court-congregations). For humans, "belonging to a court" is a
   membership passed down through families who have argued cases there for generations. The
   clerks' guild is the religion's human face.
-- **Mystics: the Register-Keepers.** The last living remnant of the Old Custody: a few thousand
+- **Mystics: the Register-Keepers.** The last survivors of the Old Custody: a few thousand
   hereditary keepers who once a year read aloud the empire's register of bound things, in the
   learned register that the sheltered scholars preserved. They add nothing; they only read. A few
   judges know what the archives really hold.

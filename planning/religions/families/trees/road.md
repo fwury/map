@@ -142,7 +142,8 @@ landscape. Holy animals are the pack-beasts, and killing one on the road is a se
   - Each lineage's founder is treated as a *milestone*: someone who walked ahead and marks the way.
   - Families raise milestone stones for founders. Descendants step their founders "forward", one
     stone further along the road, each generation, by moving the stone.
-  - A remnant fed this way may become a small power. The Gate's centre distrusts this.
+  - The Gate's centre distrusts this as ancestor-worship by the back door.
+  - *True layer:* a lineage's dead fed this way may become a small power.
 - **The Betrothed** (the W Bēsadō frontier, about 25M, blended with the Wedding).
   - In the Wedding's country the City became a *spouse*: every believer is betrothed to it, and
     life is a long engagement.
@@ -269,11 +270,13 @@ the old empires left unpaid".
   - The Counting-Houses think they have misunderstood the whole point; the Release thinks they
     are Release with extra paperwork.
 - **The Auditors** (mystics).
-  - They hold that the City's account is not of money but of *attention*: every look, every word
-    and every prayer is entered.
-  - They practise a severe economy of attention, counting even their glances.
-  - *True layer:* closest of anyone in the family to understanding what powers are. Thaumaturgists
-    find them fascinating.
+  - They hold that the City's account is not of money but of *regard*: every look, every word
+    and every prayer is entered to someone's credit.
+  - They practise a severe economy of regard, counting even their glances, and give theirs to
+    the City alone.
+  - *True layer:* closest of anyone in the family to the truth about what feeds powers, though
+    they put it in a ledger-mystic's language. The few scholars of the contested substrate theory
+    would recognise their own idea in it.
 - **The Debtors' Road** (a heresy, about 500 years old, revived among the urban poor).
   - The City forgives all debts at the gate, so the Ledger's accounts are a lie of the rich.
   - They refuse interest and burn debt-papers at the Settling.
@@ -402,7 +405,7 @@ the night road". Powers in dreams appear as *rooms* of the City.
   34.8°N 78.9°W).
   - They keep the calendar and read eclipses, and have computed **the Long Eclipse**. Their
     tables are the source for every scholar's date.
-  - They hold that the City's gate opens when the sky is darkest. Since the lodges absorbed them,
+  - They hold that the City's gate opens when the sky is darkest. Since the lodges took them in,
     they dream on eclipse nights.
 - **Waking Dreamers** (a new movement, about 60 years old). They hold that the dream-City is
   gradually becoming visible *by day*, in the Mirage Country and elsewhere, to those who have
@@ -446,8 +449,9 @@ the night road". Powers in dreams appear as *rooms* of the City.
   Smaller rites follow the seasons of rock: frost-split, seep and drip.
 - **Patience.** Hurrying a rite, a decision or a meal is impious. Human neighbours find Talkhē
   courts maddening and Talkhē contracts unbreakable.
-- **Death.** The dead are sealed into a niche beside their sentence. Talkhē remnants persist
-  unusually long in their dense substrate, and families visit them for centuries.
+- **Death.** The dead are sealed into a niche beside their sentence. Families say the dead stay
+  near their niches for centuries, and visit them as if they were living elders. (*True layer:*
+  remnants persist unusually long in the dense substrate.)
 
 **Belief.** The great powers are slow: caves, stone, crystal, the centuries-long cycles of water
 through limestone. Fast powers (weather, crowds, cities) are real but shallow. Wisdom is
@@ -463,8 +467,8 @@ oldest land-born powers in the west.
 ### The Witness Oath (about 1M; humans and Talkhē together, at the Witness Meadow)
 
 **What believers do.**
-- Oaths are sworn standing in the meadow, where the grass re-impresses the shapes of what
-  passed. A sworn act is *seen again* at dawn, so false oaths show.
+- Oaths are sworn standing in the meadow, where the grass shows again, in pale shapes, what
+  passed over it. A sworn act is *seen again* at dawn, so false oaths show.
 - Disputes over land and crossings are settled by watching the grass.
 - The recently dead are called as witnesses in the meadow: their pale shapes appear in the grass
   and are questioned.

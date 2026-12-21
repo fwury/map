@@ -91,7 +91,7 @@ like a sleeping animal; the oldest trees as "elders" with faces in their bark fo
 
 A prophet who walked the forest floor for a year, and lived, taught that the ground is not death
 but the *root* of the forest, and that the Alakapkhē should not fear it.
-- **Practice:** pilgrimages down to the floor, with braces and mana-charms; floor-shrines at the
+- **Practice:** pilgrimages down to the floor, with bone-braces and charms against the weakness; floor-shrines at the
   roots of the great trees; burial *in* the ground rather than on it.
 - **Status:** controversial and young. Many converts have gone to live in human towns, where their
   bones weaken, so the movement has become the faith of Alakapkhē who leave the forest.
@@ -172,6 +172,6 @@ There are tensions. The Custom's elders fear the young are "being eaten by gods"
 religions see Nukhkhē conversion as a great prize.
 
 **True layer.** The Nukhkhē are right that their homelands never grew powers. Their great
-communal feasts generate attention that goes *nowhere*, so it feeds nothing. Thaumaturgists find
-this fascinating. Some suspect that unfed attention is exactly what the Quiet Houses train for, and
+communal feasts generate attention that goes *nowhere*, so it feeds nothing. The few scholars who hold the contested substrate theory would find this
+fascinating if they knew of it; none has yet guessed it. Some may one day suspect that unfed attention is exactly what the Quiet Houses train for, and
 what Silence quietly collects.

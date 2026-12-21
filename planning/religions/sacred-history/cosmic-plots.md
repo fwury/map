@@ -99,7 +99,9 @@ faith can match this. It is spreading fast, and it is kind, sincere and full of 
 
 **Factions:**
 - The faithful, for whom this is the best news in history.
-- Thaumaturgists who have measured that the kept dead are slowly shrinking.
+- Hunkhē grave-attendants who say the kept dead *smell smaller* every year, and a few scholars
+  whose new mana instruments (less than a century old) seem to agree. Their findings are disputed
+  and widely mocked.
 - The hoarder, which needs more dead.
 - What remains of Mercy, a fallen core under its own seat, which may be the only thing that could
   unseat the hoarder.
@@ -153,7 +155,8 @@ that have no idea what they are feeding.
 **Factions:**
 - The awakened cores, each with 20,000-year-old memories and grudges, wearing new faces.
 - Established religions losing worshippers to them.
-- Academies trying to catalogue the old cores.
+- Academies trying to catalogue the new gods that speak dead languages, without knowing what they
+  are.
 - The Mits'hol, who regard every waking as a threat.
 
 **Use.** This is the engine for many smaller stories. A few wakings are world-scale: a Danhol
@@ -295,7 +298,8 @@ This fills the thin Selidō.
 
 ### 14. The Loosening Dug Up
 **True.** Glassy layers of loosened dust from the Gnosiclysm lie in the rock. They are a
-remarkable thaumaturgical reagent, cheap to mine and easy to work. The mana mills have started to
+remarkable reagent for the new mana industry (about a century old), cheap to mine and easy to
+work. The mana mills have started to
 use them. Loosened dust still loosens.
 
 **Seen.** Mining towns with a wasting sickness: hair loss, memory loss, failing births. It is the

@@ -39,7 +39,7 @@ How the four differ:
 
 | | Mothers' Faith | Husbandry | Readers | Law-Keepers |
 |---|---|---|---|---|
-| The divine | four (or one, or five) Mothers | the land's many powers, kept like livestock | powers are patterns to read; no worship | the Mothers as givers of a law |
+| The divine | four (or one, or five) Mothers | the land's many powers, kept like livestock | powers are signs to read, like weather; no worship | the Mothers as givers of a law |
 | Authority | lineage elders; church hierarchies | the crown and its keepers | guild masters; the reading itself | the written Law; elected judges |
 | Membership | birth (adoption in the Granary church) | residence in the realm | apprenticeship | a vow, open to anyone |
 | The dead | knotted into the cord; kept by the household | fed as minor powers at registered tombs | read, not tended | honoured, but given no power over the living |
@@ -210,7 +210,7 @@ emblem is a herdsman's crook.
 practice, since most people in the family consult a Reader.
 
 **What believers do:**
-- **The dawn reading.** Every Reader household reads the morning: the pattern of the hearth-ash,
+- **The dawn reading.** Every Reader household reads the morning: the shape of the hearth-ash,
   the first sounds, the weather in a bowl of water. They note it in a day-book.
 - **The guilds.** Professional Readers are trained in guilds by apprenticeship. Each guild reads
   one kind of thing:
@@ -221,25 +221,26 @@ practice, since most people in the family consult a Reader.
   - weather-readers.
 - **Consultations.** Marriages, journeys, building and burial are all timed by a reading. A Reader
   is hired, not obeyed.
-- **The Horizon.** Readers swear never to claim to read beyond the horizon (the Horizon Rule).
-  Breaking this oath expels a Reader from the guild.
+- **The Turn of the Year.** Readers swear never to claim to read past the turn of the year:
+  guild lore, learned from centuries of failed long readings, says that beyond it the signs go
+  blind. Breaking this oath expels a Reader from the guild.
 
-**What they believe.** Everything leaves a pattern, and patterns can be read. Powers are patterns
-like any other, to be read and not worshipped. The Readers are not hostile to gods: they read
+**What they believe.** Everything leaves a trace, as a footprint does, and traces can be read.
+Gods are like weather: to be read and not worshipped. The Readers are not hostile to gods: they read
 gods professionally for whoever pays. Their ethic is honesty in reading: say what you see, not
 what is wanted.
 
 **Origin.** They were the Cord-Mother's lineage-readers, who read omens in the cords. About 2,700
-years ago a group of them concluded that the Mothers were patterns to be read, not persons, and
+years ago a group of them concluded that the Mothers were signs to be read, not persons, and
 broke away.
 
 **Sects:**
 - **The Day-Book Houses** (the old guilds).
-- **The Archive** (a reform). They pool day-books into great archives to find patterns across
+- **The Archive** (a reform). They pool day-books into great archives to find recurrences across
   centuries. They are close to the academies, and are the first to have noticed the Long Eclipse's
   build-up.
 - **The Blind Readers** (mystics). They read in total darkness, in imitation of the Hanëinkhē, and
-  claim to touch the horizon itself.
+  claim to see past the turn of the year, which the guilds call a lie.
 
 **True layer.** Reading is real, cheap and accurate up to its horizon. The Archive's pooled
 records show the cosmic plots moving: the eclipse, the mills and the shifting of the Ten.
