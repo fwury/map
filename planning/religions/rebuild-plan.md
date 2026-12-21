@@ -129,3 +129,12 @@ writing, but in use today are:
 
 The academy chose it for being "harmonious" with the numbers; ordinary people complain about the
 conversions.
+
+## Shape and source rules (author, 2026-12-22)
+
+After reviewing the overnight options:
+- **No fixed shape.** A family is not "great polytheism + rival or reform faith + small non-theistic school". Shapes must differ between families.
+- **No theology based on grammar.**
+- Fill these gaps: a missionary religion across peoples; salvation or liberation; ecstatic, possession, festival and carnival religion; sacrifice-heavy states; prophets and revealed scripture; cosmic war.
+- New families and isolates are welcome; weak or duplicate ideas are removed.
+- The coordinator writes the ideas itself, because subagents repeated each other. Second-round ideas: `families/options/IDEAS-2.md`.
