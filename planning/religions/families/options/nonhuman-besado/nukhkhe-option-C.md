@@ -54,8 +54,8 @@ the high rifts made a vow that has shaped the Nukhkhē ever since: that their pe
 the Coming, that nothing would be taken from those not yet born, that the grey seams would never be
 dug, and that every birth would be counted aloud. The vow is the beginning of the Count. It is sung,
 not written: the **Count-songs** list each generation's number, the worst of the empty years, and
-the signs of the grey sickness (the greyish infants, the swollen joints, the cracking teeth, the
-night-cough) so that no one would mistake them again.
+the signs of the grey sickness (hair falling out in handfuls, the old forgetting the names of
+their children, wombs that fail, greyish infants) so that no one would mistake them again.
 
 **The Count-walls (about 19,000 years ago to the present).** At every birth the newborn's hand is
 pressed in red ochre onto a cliff face near the village: the **Count-wall**. Over twenty thousand
