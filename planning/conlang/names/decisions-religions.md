@@ -40,3 +40,10 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 ## feud-family-names.md
 1. The Arriving One (the Monsoon): *Dirnuhar*, to keep it apart from the One Judge's Returners
    (*Dirnwë*).
+
+## grandmothers-family-2.md (2026-12-22)
+1. The Reunion (world religion): *Holsël*.
+2. The Ending: *Wīslakhu*, adherent *wānu* (plural *wānwë*). *Tsōnu* stays free for its other uses.
+   The houses follow: *wīssotaka*.
+3. The Splice (the movement): *Okharnod*. *Yapruzhi* stays as the name of its four-coloured cord.
+4. Green: coin a root.
