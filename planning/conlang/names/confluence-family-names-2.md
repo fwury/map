@@ -78,10 +78,10 @@ All other forms stand as drafted.
 | the Salt-Houses (orthodox) | ***Uzhisotaka*** | | |
 | the Shore | ***Kunader*** | | |
 | the Single Channel (lay devotion) | ***Kan Ortsi*** | the one stream | *ortsi* is also the word for a stream of the faith, so the name says "the one-stream stream", a joke the Salt-Houses make |
-| the Dissolvers (mystics) | ***Dehunwë*** | those who wash away | |
+| the Dissolvers (mystics) | ***Dehunwë*** | those who wash away | — **Withdrawn 2026-12-22: removed from the religion; see `confluence-family-names-4.md`** |
 | the Merchant Salt | ***Wakhnu Uzhiwan*** | the trading Salt | *wakh* (trade) |
 | the Wide Mouth (movement) | ***Rokë Kham*** | the wide mouth | *rokë* (wide) |
-| the Salt Flat (heresy) | ***Uzhiral*** | salt-field | *ral* (field) |
+| the Salt Flat (heresy) | ***Uzhiral*** | salt-field | *ral* (field) — **Withdrawn 2026-12-22: removed from the religion; see `confluence-family-names-4.md`** |
 | **The closed bank (sin)** | ***Nodar Orgal*** | the bound river-bank | *orgal* (river-bank, "river-hill"). *Nodar* (bound, closed) as in *Nodar Hufa*. It avoids *\*order* ("river-foot"), an English look-alike |
 
 ## Sayings

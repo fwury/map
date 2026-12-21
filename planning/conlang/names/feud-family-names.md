@@ -94,7 +94,7 @@ myself.*
 | the Champion's Mourners | ***Dantsapnuri Wurnwë*** | | |
 | the Peacemakers | ***Tsōpelnwë*** | cease-makers | Retachiw has no word for "peace" |
 | the Last Night (movement) | ***Tsōnu Muk*** | | |
-| the Second Mother (heresy) | ***Selichena*** | the child-mother | The Mother reborn in a child. It avoids *Dan Chena*, which would read as "the Other's mother" |
+| the Second Mother (heresy) | ***Selichena*** | the child-mother | The Mother reborn in a child. It avoids *Dan Chena*, which would read as "the Other's mother" — **Withdrawn 2026-12-22: now the Tide-Child, *Nērseli*; see `feud-family-names-4.md`** |
 
 ## Sayings
 
