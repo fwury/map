@@ -1,6 +1,6 @@
 # The Homesick Sea
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md`.
 
 **Kind:** an isolate. One small people, one sea, no branches abroad. A religion of exile with one
