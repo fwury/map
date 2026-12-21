@@ -3,7 +3,7 @@
 (Renamed from "the family of the Mothers" on 2026-12-21, so that the family is not confused with its largest religion, the Mothers' Faith.)
 
 **Status:**
-- **The Grandmother**, **the Mothers' Faith**, **the Tent** and **the Cold Current** were approved by the author on 2026-12-21.
+- **The Grandmother**, **the Mothers' Faith**, **the Tent**, **the Cold Current** and **the Exemplars** were approved by the author on 2026-12-21.
 - The family's other religions are being redesigned from scratch, one at a time. The earlier
   Husbandry, Readers and Law-Keepers are withdrawn: they reused ideas from the first religion run.
 
@@ -453,6 +453,115 @@ two species. Believers call themselves "the Warmers".
 
 ---
 
-# The family's other religions
+# 4. The Exemplars (approved, 2026-12-21)
 
-To decide: whether the family stops at three religions or gets a fourth.
+**About 15M adherents**, mostly urban: officials, physicians and teachers. They dominate the civil
+service of Polity 18 and parts of Nuhmise's. They call themselves "those who take in".
+**Non-theistic**: they neither worship nor deny the gods.
+
+## History
+
+| When | What happened |
+|---|---|
+| About 1,500 years ago | **The Recorder.** A court physician spends twelve years in the high valleys during an epidemic and learns their tradition: that the Grandmother was a woman who lost her children to the sea and took in everyone else's. She writes the **Account** (the life) and the **Conduct** (maxims). |
+| About 1,490 years ago | **The Trial.** Tried for blasphemy by the Granary church, she refuses to recant: "I did not say she is less. I said she is someone we could become." She is exiled and dies running a frontier foundling house. |
+| About 1,400–900 years ago | **The Halls.** Secret study circles. Their members gain a name as incorruptible officials and physicians, and rulers hire them. |
+| About 900 years ago | The *Account* is copied into Classical Retachiw. The Exemplars become respectable, though never loved. |
+| About 300–100 years ago | **The Abolition.** A campaign against the legal status of the cordless. It succeeds in Polity 18 and is still being fought in Nuhmise. |
+| About 40 years ago | **The Second Account** publishes the valleys' name for the Grandmother. The valleys feel betrayed and close themselves off. The churches cry sacrilege. The name spreads through the cities. |
+
+## Belief
+
+- **She was a woman, and that is why she matters.** A goddess taking in strangers is no example; a
+  bereaved forager doing it is a demand on everyone. Worshipping her is a polite way of excusing
+  oneself.
+- **The gods:** "Whether the Mothers listen is not our business. What she did is." Exemplars
+  don't pray, and they don't mock those who do.
+- **Kinship is made by care.** Blood is an accident; taking someone in is an act.
+- **The four practices of the Conduct:**
+  - taking in;
+  - naming (remembering the unremembered);
+  - going out (seeking people, as she walked between the bands);
+  - enduring (care that lasts years).
+- **Sins:** turning away, which is the worst; forgetting the unclaimed; care as display.
+- **The dead:** no claims about their fate, but every name must be kept, above all those of the
+  unclaimed.
+- **No end of the world:** "There will always be someone at the door."
+- **Texts:** the *Account*; the *Conduct* (about 300 maxims); fifteen centuries of commentary;
+  the disputed *Second Account*.
+
+## Practice
+
+There is no worship. Practice is conduct, reflection and service.
+- **Daily:**
+  - **The stranger's name.** Learn one new person's name and say it before sleep (the mirror of
+    the Mothers' Faith's morning ancestor).
+  - **The evening reckoning.** In silence, whom you took in today and whom you turned away.
+  - **The extra bowl.** Always cook one bowl more than needed.
+- **Weekly:** **the Hall.** A study circle argues a passage against real cases. Every Hall has a
+  teacher; none has a priest.
+- **Monthly:** **the duty-day** in a house of taking-in.
+- **Yearly:**
+  - **The Day of the Unclaimed.** The year's unclaimed dead are buried and their names (or
+    descriptions) read in the square.
+  - **The Recorder's Day.** A day spent at a foundling house.
+- **No pilgrimage to the valleys.** They have forbidden it, and going is a grave breach.
+- **Life-cycle:**
+  - **The Taking.** Parents formally adopt their own newborn: "We take you in. You are ours because
+    we choose you."
+  - **Coming of age.** A first taking-in: a year's sponsorship of someone.
+  - **Marriage.** A contract of mutual taking-in.
+  - **Death.** A plain burial, and the name entered in the public roll alongside the unclaimed.
+- **Food:** only the extra bowl.
+- **Dress:** plain. Officials wear grey; physicians, an undyed sash.
+
+## Organisation and places
+
+- **The Halls.** Self-governing, with elected teachers. Senior Halls examine in the Conduct,
+  which carries prestige in public office.
+- **The houses of taking-in**: foundling houses, hospices, migrant lodgings and hospitals. In many
+  cities they are the main welfare system.
+- **The Recorders** keep the public rolls. In Polity 18 they have become the civil registry.
+- **No temples.** The Recorder's frontier foundling house still operates.
+
+## Inner variety
+
+- **The Hall tradition** (mainstream). Scholarly and civic.
+- **The Physicians.** A medical lineage from the Recorder.
+- **The Valley Party** (romantics). The valleys should be protected from everyone.
+- **The Severe** (sceptics). The gods are empty. Near the edge of godlessness, and asked by the
+  mainstream to keep quiet.
+- **The Reverent** (heresy). Lamps before her image: "they made her a goddess again, so they would
+  not have to be her."
+- **The Registrars** (modern reform). Universal civil registration, to end cordless status
+  everywhere.
+- **Blends:**
+  - Mothers' Faith families send children to the Halls.
+  - The Heron church's Wading Orders work alongside the houses of taking-in.
+  - The Warmers are their closest friends.
+
+## Society
+
+- **The churches.** The Cord church is hostile. The Granary church hires Exemplars and condemns
+  their books. The Heron church respects their houses. The Tent is indifferent.
+- **The state.** Preferred bureaucrats, and enemies of the hereditary aristocracy. Central to
+  Nuhmise's government by paper, and a quiet threat to a throne that rests on lineage.
+- **The name.** The Second Account's name has become a cultural phenomenon, and the Reunion
+  chants it.
+- **Art:** the commentary and the *case*, short moral dilemmas of office. The public rolls are
+  kept in fine calligraphy.
+
+## The true layer
+
+- **Their image of her is the only one that matches her core,** and matching worship is used almost
+  without cost. This prayerless school is, per person, her most nourishing food, and it feeds her
+  oldest memories. If the Mothers are reunited, this image could be the one that holds.
+- **The Second Account's name is hers.** Spoken by hundreds of thousands, it reaches all four
+  pieces at once: the first thing in 8,000 years that all four recognise. The Reunion doesn't know
+  what it is chanting.
+- **The Severe are wrong that the gods are empty,** and right that the churches profit from grief.
+
+---
+
+**The family is complete** with four religions. Next step: redistribute followers on the map, and
+names from the conlang session.
