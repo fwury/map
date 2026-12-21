@@ -106,6 +106,20 @@ was coined, ***dōn*** (bell), and it is in the dictionary.*
 
 The Soundings' own word is in the unknown language. These are the two Retachiw renderings.
 
+## Added after the review (2026-12-22)
+
+| Working name | Form | Gloss | Notes |
+|---|---|---|---|
+| "the Heap" (the believers' word for the standing sea) | ***Kunagor*** | the sea-mountain | The same compound as *Kunaër* (\**qʼuna-kʼor*), in its learned, unworn shape. The old sailors' name wore down to *Kunaër*; the Garrison says the compound plainly |
+| a tower / towers (generic) | ***tsuza*** / ***tsuzaka*** | | The existing root. A sounding-tower in full is *nātsukhtsuza* |
+| messes | ***ipsholka*** | | Plural of *ipshol* |
+| name-stones | ***khilatalka*** | | Plural of *khilatal* |
+| Line-wardens | ***tsuzatsapnwë*** | | Plural of *tsuzatsapnu* |
+| a reciter | ***khornu*** | | Singular of *khornwë* |
+| an Anchor | ***Talbeknu*** | | Singular of *Talbeknwë* |
+| a treasure-ship | ***tsefar hat*** | | Singular of *tsefar hatka* |
+| a log (one tower's record) | ***nātsukhjits*** | | Singular of *nātsukhjitska* |
+
 ## Remaining terms
 
 Other terms in `siege.md` without forms yet.
