@@ -1,4 +1,4 @@
-# Cosmic plots: proposed revision (2026-12-22) — PROPOSAL, not approved
+# Cosmic plots: revision (2026-12-22) — approved by the author, 2026-12-22
 
 The fifteen approved plots (`cosmic-plots.md`) stay. This proposes one spine under them, a change to
 how the clock works, deepenings of single plots, and three new threads. Nothing here contradicts the

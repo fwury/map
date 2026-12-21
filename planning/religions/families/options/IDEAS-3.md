@@ -1,4 +1,4 @@
-# Third round: the chosen religions, strengthened — DRAFT, nothing approved
+# Third round: the chosen religions, strengthened — approved in outline by the author, 2026-12-22
 
 Written 2026-12-22. The author chose these from `IDEAS-2.md` and asked for each to be raised to
 world-class, and for the borders to be redrawn around them. Not chosen this round, so dropped: the
@@ -296,3 +296,19 @@ writing.
 | Selidō | the Knack | every mission |
 | Seas and islands | the Ground | the Storm's Own; the Siege in the southern ocean; the Reunion in ports |
 | Non-human peoples | their own faiths, as chosen earlier (to confirm) | |
+
+---
+
+## Notes for the one-by-one pass (2026-12-22)
+
+**Family, religion or isolate.** Most entries above are single religions, not families. Working labels:
+- **Families** (one root, several daughter religions): the Grandmother's, the Answerer's, the Confluence, the Feud, the Two Children, the Nursery.
+- **Single religions with branches:** the Reunion, the Ending, the Shown, the Siege, the Path, the Unwritten, the River Road, the Becoming, the Warm House.
+- **Isolates and folk ways:** the Homesick Sea, the Two Grounds, the Storm's Own, the Ground (a mosaic), the Knack, Wrath's sects.
+
+**Motifs the approved Grandmother's family already uses, to change in the later entries:**
+- "Bags packed by the door" belongs to the Mound-Mother's church: change it in the Homesick Sea.
+- A chain of shore-fires belongs to the Cold Current: change the Siege's watch-fires.
+- "Motion is holiness; never two nights in one place" belongs to the Tent: change the Storm's Own.
+- The name "the Reunion" is used for a movement inside the Mothers' Faith: rename that movement.
+- The knotted cord is the Mothers' Faith's: the Ending's cord needs an explicit historical link to it, or another symbol.
