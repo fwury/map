@@ -114,12 +114,21 @@ Other terms in `homesick-sea.md` without forms yet.
 | the register of houses | ***sotakhelan*** | the house-record | *khelan* (record) |
 | the reed boat (for the dead) | ***wēkhat*** | the lamp-boat | It goes out with a lamp; Retachiw has no word for "reed" |
 | the great floods (feast tides) | ***Hanë Nērka*** | the great tides | |
-| the elders of the Far villages | ***wōnbēnri oruwë*** | the home-town's elders | |
+| the elders of the Far villages | ***wōnbēnri orwë*** | the home-town's elders | *orwë*, the animate plural of *oru* (*-u* + *-ë* > *-wë*). **Corrected 2026-12-22 from *oruwë*, which was wrong** |
 | the coming-of-age recital | ***Wōnbēnri Khirs*** | the telling of the home-town | |
 | the desert herder clans | ***Senadōri Gazhitsapnwë*** | the cattle-keepers of the sand-land | |
 
 **Not named:** the herders' own name for themselves, the real ocean's sailors, and the other
 faiths' terms.
+
+## Added after the review (2026-12-22)
+
+| Working name | Form | Gloss | Notes |
+|---|---|---|---|
+| "(he or she) remembers" | ***lāt*** | remembers | Third person singular present: the bare stem, as with *tsap*. "They remember" is *lātë*; "I remember" is *lātin* |
+| elders | ***orwë*** | elders | The existing plural of *oru*, as in *Wahar Orwë*. One elder is *oru* |
+| a village (on the Far Coast) | ***wōnbēn*** | a home-town | Already listed. Retachiw does not separate town from village: a village on this side is a plain *bēn* |
+| a hundred and forty villages | ***yets yap lū wōnbēnka*** | | A counting numeral before the noun |
 
 ## Flags
 
@@ -144,6 +153,7 @@ faiths' terms.
 
 - Listed terms: about 45.
 - Remaining terms: 7.
+- Added after the review: 4 (one of them a correction).
 - New roots: 2 (*wōn*, home; *lāt*, remember).
 
 ## New roots (approved; added to the dictionary)
