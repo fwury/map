@@ -445,6 +445,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *pāl* | bed | \**paʔl* | |
 | *gām* | bowl | \**gaʔm* | |
 | *wekha* | cloth | \**weqa* | |
+| *tsīl* | rope | \**tsiʔl* | |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body

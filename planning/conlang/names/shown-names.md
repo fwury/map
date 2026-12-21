@@ -13,7 +13,19 @@
 | A keeper of X | *-tsapnu* / *-tsapnwë* |
 | Number as a name | the numeral after its noun |
 
-*Ten new roots were coined. All are in the dictionary.*
+*Eleven new roots were coined. All are in the dictionary.*
+
+## Decisions (religions session, 2026-12-22)
+
+1. **The Rope god gets its own root**, ***tsīl*** (\**tsiʔl*; change 2, \**ʔ* lengthens the
+   vowel; *ts* is untouched by change 9). It is apart from *ruzhi* (cord), so the Rope god and the
+   Mothers' cords stay distinct. The god is ***Tsīl***, and its sign is *Tsīlri jitstsi*.
+2. **The towns' altered Door** is ***Mitsar Hufa***, "the restrained door". The echo of
+   *Mits'hol* is intended: the order that altered the sign is the order of restraint.
+   - The regular resultative of *met* (restrain) would be *medar*. *Mitsar* is a learned
+     formation on the noun *mits* (restraint), as the academies form words.
+   - The shut Eye stays *Nodar In*.
+3. **Everything else** is accepted as drafted.
 
 ## The sign pattern
 
@@ -55,7 +67,7 @@ In book order. **(new)** marks a new root.
 | 23 | the Moon | ***Kheli*** | *kheli* |
 | 24 | the Bed | ***Pāl*** | *pāl* **(new)**, \**paʔl* |
 | 25 | the Bowl | ***Gām*** | *gām* **(new)**, \**gaʔm* |
-| 26 | the Rope | ***Ruzhi*** | *ruzhi* (cord). The same word: a rope is a cord, and no second root is needed |
+| 26 | the Rope | ***Tsīl*** | *tsīl* **(new)**, \**tsiʔl*. Decided: its own root, apart from *ruzhi* (cord) |
 | 27 | the Father | ***Sehu*** | *sehu* **(new)**, \**sexu* |
 | 28 | the Star | ***Dos*** | *dos* |
 | 29 | the Thing | ***Tsot*** | *tsot* |
@@ -66,8 +78,8 @@ In book order. **(new)** marks a new root.
 
 Plain roots keep the sign-gods free of both.
 
-**The towns' altered signs.** The barred Door is *Nodar Hufa* (as the Lake Courts' Closed Door),
-and the shut Eye is *Nodar In*. The road people's are the bare *Hufa* and *In*.
+**The towns' altered signs.** The barred Door is ***Mitsar Hufa*** (decided; see above), and
+the shut Eye is *Nodar In*. The road people's are the bare *Hufa* and *In*.
 
 ## The religion and its people
 
@@ -166,14 +178,14 @@ learning, which is the existing *Mits'hol*.
 
 ## Open choices
 
-1. **The Rope:** *Ruzhi*, the same as cord (recommended), or a distinct root, if the religions
-   session wants the Rope god kept apart from the Mothers' cords.
+None. The Rope was decided: *tsīl*.
 
 ## Counts
 
 - Listed terms: about 95, including the 29 signs.
 - Remaining terms: 7.
-- New roots: 10: *tsōp*, *mēk*, *wēk*, *duru*, *khēp*, *kāt*, *pāl*, *gām*, *sehu* and *wekha*.
+- New roots: 11: *tsōp*, *mēk*, *wēk*, *duru*, *khēp*, *kāt*, *pāl*, *gām*, *sehu*, *wekha* and
+  *tsīl*.
 
 ## New roots (approved; added to the dictionary)
 
@@ -191,3 +203,4 @@ All were run through `rc.py`.
 | *gām* | bowl | \**gaʔm* | 2: *gām* |
 | *sehu* | father | \**sexu* | 4: *sehu* |
 | *wekha* | cloth | \**weqa* | 4: *wekha* |
+| *tsīl* | rope | \**tsiʔl* | 2: *tsīl* |
