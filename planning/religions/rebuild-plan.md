@@ -74,3 +74,24 @@ already approved stay as fixed points: `encyclopedia/lore/history/gnosiclysm.md`
     Weather-Scar, the Emptied Land, the Wandering Massif, the Fade Country, the Mana Sink, the
     Halted Season, the Held Valley, the Marked Field, the Witness Meadow, the Remnant Reef, the
     Ward-Line Country and others.
+
+## What the world knows (author, 2026-12-21)
+
+**Nobody in the world knows how ascension and powers work.** The cosmology (substrate, patterns,
+the Template Law, absorption, remnants, the Horizon Rule) is the *true layer* only.
+- **In-world status of the theory:** a few thaumaturgical scholars think the substrate-and-pattern
+  model is the best explanation of the world. It is a contested minority model, not accepted
+  science, and certainly not religious doctrine.
+- **Mana:** studied well enough to start mana-based industrialisation only in the last hundred
+  years or so. Mana mills, the measurement of mana and mill-blight are all new.
+- **Consequences for writing religions:**
+  - Believers explain things in their own terms: gods, spirits, ancestors, luck, sin,
+    cleanliness, law, debt and so on. Never in the cosmology's terms.
+  - A religion can *stumble on* a true effect by practice (rationing worship, keeping the dead,
+    reading omens), and its explanation of why it works is its own, and usually partly wrong.
+  - Words such as "pattern", "substrate", "absorption", "template" and "remnant" in a technical
+    sense appear only in true-layer notes, or in the mouths of those few scholars.
+  - Even scholars can't *measure* gods. At most they have new mana instruments, less than a
+    century old, and some disputed theories.
+- The older lore (`docs/lore/cosmology.md` §13 and the field descriptions) reads in places as
+  though the model were widely accepted. It needs reframing to match.
