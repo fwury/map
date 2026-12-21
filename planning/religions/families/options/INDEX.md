@@ -117,3 +117,9 @@ All agents stopped at the 5-hour limit, and the partial files were committed as 
   - The Hull's "Mother's Answer": knocks under the keel are the Isle-Mother's remnant moving the Storm (plot 12).
   - The Machine Drum is forming a "god of the hum".
   - The early-run state religions in the polity data are mapped to this option's forms.
+- interior-ekudo E: done (the Unwritten about 7,600 words, the Imperfect about 3,500, the Inscribers about 3,250, folk about 1,300). Additions:
+  - Calendar: summer for the written record, winter nights for telling the gods; new tellers are made on "Blind Nights" when both moons are dark.
+  - The dead are the gods' opposite: a finished life is written down after death.
+  - Polity 122 keeps the Cut Book.
+  - True layer: false names in the mill surveys protect the gods, and the One Judge's auditors unknowingly help the mills.
+  - Branch 7.5's canal country moved to folk; Polity 6's houses are older than the 130-year-old state.
