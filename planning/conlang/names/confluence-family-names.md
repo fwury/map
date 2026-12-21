@@ -10,10 +10,10 @@ the regular patterns of the earlier families:
 
 | Kind | Pattern |
 |---|---|
-| Day | *X-ri Wim* |
-| Days | *X-ri Wimka* |
+| Day | *X-ri Imël* |
+| Days | *X-ri Imëlka* |
 | Night | *X-ri Muk* |
-| Month | *X-kheli*† |
+| Month | *X-kheli* |
 | Journey-rite | *-biks* |
 | Written book | *-jits* |
 | Songs | *-watsika* |
@@ -22,18 +22,31 @@ the regular patterns of the earlier families:
 | A keeper of X | *-tsapnu* / *-tsapnwë* |
 | Specialist | *-reta* |
 
-**Marks.**
-- † marks a root or name from `sacred-history-names.md` that is still pending.
-- ‡ marks a root still pending in `grandmothers-family.md` (*gom*, bake; *khila*, name; *wur*,
-  mourn) or in `answerers-family-names.md` (*hufa*, door; *rak*, answer).
-- **(new)** marks a root coined here. There are three, listed at the end.
+**Marks.** **(new)** marks a root coined here; there are three, listed at the end. Roots from
+`sacred-history-names.md`, `grandmothers-family.md` (*gom*, bake; *khila*, name; *wur*, mourn)
+and `answerers-family-names.md` (*hufa*, door; *rak*, answer) are all approved.
+
+## Decisions (religions session, for the author, 2026-12-21)
+
+The author delegated the choices (see `decisions-religions.md`):
+
+1. **The Plain Water** is ***Pas Hap***.
+2. **The Unwedding** is ***Nodokh***.
+3. **The Cold Bride** is ***Yakpira***, "the cold woman". It replaces *Yak Nodarpira* as the
+   main form throughout.
+4. **The Clay River** is ***Kutëri Or***.
+5. **The South streams** are ***Hir Ortsika***.
+
+Everything else stands as recommended, *Ornod* included. The three new roots are approved and in
+the dictionary. Festival days now use the new root *imël* (day): *X-ri Imël*, plural *X-ri
+Imëlka* (see `academy-calendar.md`).
 
 **Shared terms**, rendered as in the earlier families:
 - *khemtsi* (basin, "little lake"), as in the Answerer's *Khemtsika*;
 - *nemar* (abandoned, orphaned, empty), as in *Nemarselyë* and *Nemar Tsōtër*;
-- *gomtër*‡ (oven, kiln);
+- *gomtër* (oven, kiln);
 - *hartër* (shrine) and *harsota* (temple);
-- *jetar* (carved, imprinted), as in *Jetar Henu*†, the Imprinted King.
+- *jetar* (carved, imprinted), as in *Jetar Henu*, the Imprinted King.
 
 ## The core vocabulary
 
@@ -58,11 +71,11 @@ the regular patterns of the earlier families:
 | the Great Wedding | ***Hanë Nod*** | | |
 | the Ninefold (the state god) | ***Tekuhar*** | nine-god | *teku* (new) |
 | the Matchmaker (the monarch's title) | ***Nodnu*** | the binder | |
-| the Unwedding | ***Nodokh*** | the wedding-cut | Alternative: ***Nodri Wīs***†, "the loosening of the bond" (*wā*†) |
+| the Unwedding | ***Nodokh*** | the wedding-cut | Alternative: ***Nodri Wīs***, "the loosening of the bond" (*wā*) |
 | the Ninth (the lost river god) | ***Teku*** | Nine | The cardinal serves as the ordinal, as in *Tsunchena*. The lost god is simply called "Nine" |
 | the Separate Waters (the era) | ***Okhar Hapka*** | the cut waters | |
 | the Second Wedding | ***Dan Nod*** | the other wedding | |
-| the Imprinted Province | ***Jetar Dō*** | the carved land | It pairs with *Jetar Henu*†, the Imprinted King. Not named before |
+| the Imprinted Province | ***Jetar Dō*** | the carved land | It pairs with *Jetar Henu*, the Imprinted King. Not named before |
 
 ## The religions
 
@@ -72,7 +85,7 @@ the regular patterns of the earlier families:
 | its self-name, "the Waters" | ***Hapka*** | the waters | Plural of *hap* |
 | "people of the Waters" | ***Hapkari Khēwan*** | | "I am of the Crane River" is *Na Lampikri Ortsu*, "I, from the Crane River" |
 | the One Sea | ***Kan Kuna*** | the one sea | |
-| the Plain Water | ***Pas Hap*** | clear water | *pas* (white, clear). Retachiw has no word for "plain". Alternative: ***Tsotri Hap***, "the water of things", which names their view that the gods are things people make. It echoes *Tsotkari Lām*† |
+| the Plain Water | ***Pas Hap*** | clear water | *pas* (white, clear). Retachiw has no word for "plain". Alternative: ***Tsotri Hap***, "the water of things", which names their view that the gods are things people make. It echoes *Tsotkari Lām* |
 
 ---
 
@@ -97,7 +110,7 @@ the regular patterns of the earlier families:
 | "gone into" (the house god) | ***sotaharwë twōl*** | went into the house god | *twōl*, the past of *bek* (go). Formula for the lineage records |
 | the Lineages (texts) | ***Harholka*** | | As above |
 | the Wedding Songs | ***Nodwatsika*** | | |
-| the Parting Laments | ***Okhwatsika*** | parting-songs | Alternative: *Wurwatsika*‡, "mourning-songs" |
+| the Parting Laments | ***Okhwatsika*** | parting-songs | Alternative: *Wurwatsika*, "mourning-songs" |
 
 ## The gods
 
@@ -109,12 +122,12 @@ the regular patterns of the earlier families:
 | the Flood | ***Dalhap*** | high water | |
 | the Drying | ***Dokh*** | the Dry | |
 | the Cranes | ***Lampikë*** | long-birds | *lam* (long) + *pik* (bird), animate plural; *lampik* is the scholars' word for a crane |
-| the Kiln | ***Gomtër***‡ | bake-place | The Grandmother's family's word for an oven |
+| the Kiln | ***Gomtër*** | bake-place | The Grandmother's family's word for an oven |
 | the Ice | ***Yakër*** | the glacier | Inherited (\**yak-ʔor*, "cold river"). It is animate, which suits the Snow's daughter |
 | **The Nine Rivers** | ***Teku Orë*** | the nine rivers | |
-| the Cold Bride | ***Yak Nodarpira*** | the cold bound woman | *nodarpira*, "bride". Alternative: ***Yakpira***, "the cold woman", shorter |
+| the Cold Bride | ***Yakpira*** | the cold woman | *yak* + *pira*. Alternative: ***Yak Nodarpira***, "the cold bound woman" (*nodarpira*, bride), longer |
 | the Long Ford | ***Lam Tsikh*** | the long crossing | *tsikh* (strait) for a crossing place |
-| the Salt Weeper | ***Uzhi Wurnu***‡ | the salt mourner | *uzhi* (salt, new); *wurnu*‡ (mourner) |
+| the Salt Weeper | ***Uzhi Wurnu*** | the salt mourner | *uzhi* (salt, new); *wurnu* (mourner) |
 | the Red Flood | ***Jer Dalhap*** | the red high water | |
 | the Quiet Reach | ***Dū Or*** | the silent river | |
 | the Crane River | ***Lampikri Or*** | | |
@@ -123,14 +136,14 @@ the regular patterns of the earlier families:
 | the Ninth | ***Teku*** | | |
 | **General terms** | | | |
 | a household god | ***sotahar*** | house-god | |
-| small gods | ***hartsyë***† | godlings | *hartsi*†, from the sacred-history names |
+| small gods | ***hartsyë*** | godlings | *hartsi*, from the sacred-history names |
 
 ## Practice
 
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
 | the morning pour | ***Ukhap*** | dawn-water | *uk* (dawn) |
-| the threshold stone | ***hufatal***‡ | door-stone | *hufa*‡ (door) |
+| the threshold stone | ***hufatal*** | door-stone | *hufa* (door) |
 | the first drop | ***Kaphap*** | head-water | *kap* (head, top) |
 | the house jar | ***sotapumi*** | house-belly | As the One Judge's *rukhtalri pumi*; Retachiw has no word for "jar" |
 | the water-jar shrine | ***sotahartër*** | house-shrine | |
@@ -138,17 +151,17 @@ the regular patterns of the earlier families:
 | the temple basin | ***harsotari khemtsi*** | the temple's little lake | |
 | the Reciting (monthly) | ***Holkhirs*** | lineage-telling | |
 | the Thaw | ***Kumri Tsō*** | the end of the snow | |
-| the Wedding Season | ***Nodkheli***† | wedding-month | Alternative without the pending root: ***Nodri Wimka***, "wedding days" |
-| the Unwedding (nine days of mourning) | ***Tekuri Wimka*** | the nine days | |
-| the Crane Days | ***Lampikëri Wimka*** | | |
-| the Drying Day | ***Dokhri Wim*** | | |
-| water-name | ***hapkhila***‡ | | *khila*‡ (name) |
+| the Wedding Season | ***Nodkheli*** | wedding-month | Alternative: ***Nodri Imëlka***, "wedding days" |
+| the Unwedding (nine days of mourning) | ***Tekuri Imëlka*** | the nine days | |
+| the Crane Days | ***Lampikëri Imëlka*** | | |
+| the Drying Day | ***Dokhri Imël*** | | |
+| water-name | ***hapkhila*** | | *khila* (name) |
 | the Source Walk | ***Tsitbiks*** | spring-going | |
 | the jar-pouring (marriage) | ***Hapnod*** | water-wedding | |
 | the parting of the jar (divorce) | ***Hapokh*** | water-cut | |
 | lineage tattoos | ***holjetarka*** | carved lineages | *jetar* (carved) |
 | "we are the ones who will feed it" | ***Nar sata ebtsiranar*** | we it will-feed | *ebtsir* (feed) + future *-an* + 1st plural *-nar*. Spoken by the assembly to the monarch, so the exclusive "we" |
-| "when the god first answered with one voice" | ***Hari kan chiwbin riksëdë*** | at the god's answering with one tongue | *riks*‡ (answer); a verbal noun in the locative, the usual subordinate clause |
+| "when the god first answered with one voice" | ***Hari kan chiwbin riksëdë*** | at the god's answering with one tongue | *riks* (answer); a verbal noun in the locative, the usual subordinate clause |
 
 ## Places, organisation and art
 
@@ -167,14 +180,14 @@ the regular patterns of the earlier families:
 
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
-| the Temple-City streams | ***Harsotadōri Ortsika*** | | Each is named by its river: *Yak Nodarpirari Ortsi* and so on |
+| the Temple-City streams | ***Harsotadōri Ortsika*** | | Each is named by its river: *Yakpirari Ortsi* and so on |
 | the Court stream | ***Nodnuri Ortsi*** | the Matchmaker's stream | |
 | the Second Wedding (movement) | ***Dan Nod*** | | As the hope itself |
 | the Source-Walkers | ***Tsitbeknwë*** | spring-goers | |
 | the Drowning Ones | ***Khamwëbeknwë*** | those who go to the mouth | They go downstream alive |
-| the South streams | ***Hir Ortsika*** | the warm streams | Retachiw has no word for "south". Alternative: ***Garwanri Ortsika***†, "the monsoon's streams" |
+| the South streams | ***Hir Ortsika*** | the warm streams | Retachiw has no word for "south". Alternative: ***Garwanri Ortsika***, "the monsoon's streams" |
 | the Guild streams | ***Sangkholri Ortsika*** | | |
-| the Kiln god (guild) | ***Gomtër***‡ | | As the great god |
+| the Kiln god (guild) | ***Gomtër*** | | As the great god |
 | the Loom god (guild) | ***Ruzhitër*** | cord-place | *ruzhi* (cord). Retachiw has no word for "loom" |
 | the Salt god (guild) | ***Uzhi*** | | |
 | the Bridge god (guild) | ***Orkhal*** | across the river | The perlative of *or*, used as a name |
@@ -202,31 +215,29 @@ the regular patterns of the earlier families:
   - I rejected a candidate for "nine" that resembled the Russian *Duma*, and one that resembled
     *Loki*.
 
-## Choices for the author
+## Choices for the author (decided; see Decisions)
 
 1. **The Confluence:** *Ornod* (recommended), from *or* (river) + *nod* (bind, marry).
 2. **The Plain Water:** *Pas Hap* (clear water), or *Tsotri Hap* (the water of things).
-3. **The Unwedding:** *Nodokh* (the wedding-cut), or *Nodri Wīs*† (the loosening of the bond).
+3. **The Unwedding:** *Nodokh* (the wedding-cut), or *Nodri Wīs* (the loosening of the bond).
 4. **The Cold Bride:** *Yak Nodarpira*, or the shorter *Yakpira*.
 5. **The Clay River:** *Kutëri Or* (mud-river), or a new root for clay (one more root).
-6. **The South streams:** *Hir Ortsika* (warm), or *Garwanri Ortsika*† (monsoon).
+6. **The South streams:** *Hir Ortsika* (warm), or *Garwanri Ortsika* (monsoon).
 
 ## Counts
 
 - Rendered items: about 120, everything in the request.
 - New roots: 3.
-- Pending roots used:
+- Roots and names from earlier files, all approved:
   - from the sacred-history names: *kheli*, *wā*, *hartsi*, *Garwan*, *Jetar Henu*;
   - from the earlier families: *gom*, *khila*, *wur*, *hufa*, *rak*.
 
-  Each has an alternative without the pending root where it matters.
-
-## New roots (for the dictionary after approval)
+## New roots (approved; now in the dictionary)
 
 All were run through `rc.py`.
 
 | Root | Meaning | Proto-form | Derivation | Principal forms |
 |---|---|---|---|---|
 | *teku* | nine | \**teqʼu* | 4: \**qʼ* > *k*; *k* before *u* escapes change 9 | *Tekuhar*, *Teku Orë* |
-| *dokh* | dry; dry up | \**tʼoq* | 4: \**tʼokh*; 5: *dokh* | *dokhin* (I dry up); *Dokhri Wim* |
+| *dokh* | dry; dry up | \**tʼoq* | 4: \**tʼokh*; 5: *dokh* | *dokhin* (I dry up); *Dokhri Imël* |
 | *uzhi* | salt | \**ʔusi* | 2: \**usi*; 8: \**uzi*; 9: *uzhi* | Plural *uzhika*; spelled *usi* |

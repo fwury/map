@@ -5,9 +5,8 @@ encyclopedia articles. The method follows `sacred-history-names.md`: learned ter
 Classical stems without sound changes; inherited words were run through the twelve sound
 changes in order (with the checker used there, `rc.py`).*
 
-*Some terms reuse roots proposed in `sacred-history-names.md` and not yet approved: **chena**
-(mother), **sēm** (grave, burial mound) and **nem** (leave, abandon). If any of those changes,
-the terms built on it change with it.*
+*Some terms reuse roots from `sacred-history-names.md`: **chena** (mother), **sēm** (grave,
+burial mound) and **nem** (leave, abandon). All are approved.*
 
 ---
 
@@ -21,7 +20,8 @@ The recommended choices are approved, and the Part 2 names are approved with the
 5. The Mothers' Faith: *Chenāri Lakhu*.
 
 The new roots *lakhu*, *ruzhi*, *sul* and *kol*, and *chena*, *sēm* and *nem* from the sacred-history
-names, are now in the Retachiw dictionary.
+names, are now in the Retachiw dictionary. The religions session's later decisions
+(`decisions-religions.md`, 2026-12-21) confirm all of this and change nothing here.
 
 ## Part 1. Classification terms
 
@@ -164,7 +164,7 @@ as \**sulinwë*; like *Retnwë*, the name is a learned formation.
 
 ---
 
-## Choices for the author
+## Choices for the author (decided; see Decisions)
 
 1. **The head word.** *Lakhu*, with *lakhuwan* / *lakhu* / *sota* / *lakhutsi* / *hol*, is
    recommended. *Khims* is the heavier alternative.
@@ -191,7 +191,7 @@ as \**sulinwë*; like *Retnwë*, the name is a learned formation.
 | *sul* | follow, go behind | \**sul* | none | *sulin* (I follow); *shils* (following; \**sil-s*, change 9); *sulnu* (follower); *Sulnwë* |
 | *kol* | ring, round, circuit | \**kʷol* | 6: *kol* | Plural *kolka* |
 
-The proposal also relies on three roots from `sacred-history-names.md` that are still awaiting
-approval: *chena* (mother), *sēm* (grave, burial mound) and *nem* (leave). It also uses three
+The proposal also relies on three roots from `sacred-history-names.md`, all approved and in the
+dictionary: *chena* (mother), *sēm* (grave, burial mound) and *nem* (leave). It also uses three
 new inherited compounds, which are not roots and need no dictionary entry: *khempik* (heron),
 *hurizëta* (tent) and *jensota* (granary, learned).

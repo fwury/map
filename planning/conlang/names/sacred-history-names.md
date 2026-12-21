@@ -24,6 +24,23 @@ phonotactics and dictionary.*
 
 ---
 
+## Decisions (religions session, for the author, 2026-12-21)
+
+The author delegated the choices (see `decisions-religions.md`). Every recommendation in this
+file is approved, and the twelve new roots are approved and now in the Retachiw dictionary.
+
+- **The age word** is *lām*. The series stands as recommended, with ***Henwëri Lām*** for the
+  age of kings (A9) and ***Tsi Lām*** for this age (A10).
+- **The moons** are ***Hanëkhëli*** (the Greater) and ***Danin*** (the Lesser).
+- **The Heaped Sea** is ***Kunaër***. **The Brought Sea** is ***Dōkuna***. **The Twice-Faced
+  God** is ***Tsi o Tori Har***.
+- **The Hunting of the Learned** is now ***Retāri Gap***, replacing *Retāri Jips*, whose
+  verbal noun looked like an English slur (see section 2).
+
+The "Choices" section below is kept as a record; the alternatives remain alternatives.
+
+---
+
 ## 1. The ages
 
 ### The word for "age": *lām* (new)
@@ -124,7 +141,7 @@ peoples who made the age, herders and seafarers.
 | Event | Name | Gloss | Layer |
 |---|---|---|---|
 | The Loosening | ***Wīs***; in full ***Tsotkari Wīs*** | the loosening (of things) | learned use of an inherited verbal noun |
-| The Hunting of the Learned | ***Retāri Jips*** | the scholars' hunting | learned |
+| The Hunting of the Learned | ***Retāri Gap*** | the scholars' hunt | learned |
 | The Great Sleeping | ***Hanë Lims*** | the great sleep | learned |
 | The Wakings | ***Jirsëka***; in full ***Harëri Jirsëka*** | the (gods') wakings | learned |
 
@@ -133,14 +150,15 @@ peoples who made the age, herders and seafarers.
 and in the Loosening it came apart.
 - *Alternative:* ***Hanë Wīs***, "the great loosening".
 
-**The Hunting of the Learned: *Retāri Jips*.** *Jips* is the verbal noun of *gap* (hunt):
-\**kʼip-s* > *gips* (change 5) > *jips* (change 9). The name echoes *Retāri Chiw*: the tongue of
-the scholars, and the hunting of the scholars. The Mits'hol's *Jitsgapnwë* (writing-hunters)
-are named from the same verb.
-- *Alternative:* ***Jitsri Jips***, "the hunting of writing", which names what was hunted
-  rather than who.
-- *Look-alike:* *jips* may suggest an English slur (*gyp*). It is the regular verbal noun and
-  hard to avoid; the alternative uses it too.
+**The Hunting of the Learned: *Retāri Gap*.** *Gap* (hunt) is used as a noun, "a hunt", the
+way the academies use *okh* (cut), *tsukh* (count) and *hak* (raise) as nouns. The name echoes
+*Retāri Chiw*: the tongue of the scholars, and the hunt of the scholars. The Mits'hol's
+*Jitsgapnwë* (writing-hunters) are named from the same verb.
+- *Alternative:* ***Jitsri Gap***, "the hunt of writing", which names what was hunted rather
+  than who.
+- *Replaced:* the first draft used *Retāri Jips*, with the regular verbal noun *jips*
+  (\**kʼip-s* > *gips* > *jips*). It looks like an English slur (*gyp*), so the academies'
+  noun use of the stem is preferred. *Jips* is not used anywhere.
 
 **The Great Sleeping: *Hanë Lims*.** *Lims*, the verbal noun of *lom* (sleep): \**lim-s*.
 - *Rejected:* *Harëri Lims*, "the gods' sleeping", which differs from *Harëri Yims* by one
@@ -358,7 +376,7 @@ is ***Nodar Khumā***, "the bound year".
 
 ---
 
-## 5. Choices for the author
+## 5. Choices for the author (decided; see Decisions)
 
 1. **The word for "age".** *Lām* is recommended. The alternative is to write the ages as
    compounds (*Tsotkalām*), which looks more technical but hides the genitive pattern shared
@@ -404,14 +422,14 @@ is ***Nodar Khumā***, "the bound year".
 - *Biksëhar* for the herd-migration power, too close to *Hiksëhar*.
 
 **Earth look-alikes checked.** *lām* is also the name of an Arabic letter. *Henu*, *Danin* and
-*nem* resemble minor foreign words, and *jips* resembles an English slur (see the Hunting).
-None is a famous name.
+*nem* resemble minor foreign words. *Jips* resembled an English slur and has been replaced (see
+the Hunting). None of the forms kept is a famous name.
 
 ---
 
 ## 7. New roots
 
-These roots go into the Retachiw dictionary (`encyclopedia/lore/languages/retari-chiw.md`) once the author approves the names; they are not added yet.
+These roots are approved and are now in the Retachiw dictionary (`encyclopedia/lore/languages/retari-chiw.md`).
 
 Twelve roots, all inherited, with Proto-Retachiw forms and derivations. Changes not listed did
 not apply. Each was checked against the dictionary.

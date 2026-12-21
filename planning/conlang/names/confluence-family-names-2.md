@@ -4,13 +4,23 @@
 `planning/religions/families/trees/confluence.md`, section 2. The conventions are those of
 `confluence-family-names.md`, and its names are kept.*
 
-**Marks.** ‡ marks a root or name still pending in `confluence-family-names.md`:
+It reuses these forms from part 1, all approved:
 - *uzhi* (salt);
 - *Tsōnu Or* (the Sinking River);
 - *Khamwëbiks* (going downstream);
 - *harholreta* (genealogist).
 
 No new roots are needed.
+
+## Decisions (religions session, for the author, 2026-12-21)
+
+The author delegated the choices (see `decisions-religions.md`):
+
+1. **The Salt** (the people) are ***Uzhiwan***.
+2. **Salt-cloth** is ***Pas Uzhi***.
+3. **The image** shares ***Orkol*** with the tattoo rite.
+
+All other forms stand as drafted.
 
 **Kept from part 1:**
 - *Kan Kuna* (the One Sea). The new text strengthens it: the faith holds that there is one Sea
@@ -25,7 +35,7 @@ No new roots are needed.
 
 | Concept | Form | Notes |
 |---|---|---|
-| salt; savour (what of a self is kept) | ***uzhi***‡ | The drop that keeps its salt. A person's savour is *khēri uzhi*, "a person's salt" |
+| salt; savour (what of a self is kept) | ***uzhi*** | The drop that keeps its salt. A person's savour is *khēri uzhi*, "a person's salt" |
 | the Sea (the final being) | ***Kuna*** | Plain and animate, as seas are |
 | the mouth (of a river; the faith) | ***kham*** | The existing word |
 | to dissolve | ***dehu*** | wash away. The verb of *Ritsidëhu*: the Salt hope for a gentle version of what the Gnosiclysm did |
@@ -42,10 +52,10 @@ No new roots are needed.
 | "the Salt" (the people) | ***Uzhiwan*** | the Salt (as a body) | *uzhi* + collective *-wan*. It is kept apart from *Uzhi*, the Salt guild-god of the Confluence |
 | the Sea (the final being) | ***Kuna*** | | |
 | the cycle as the Sea breathing | ***Kunari Han*** | the sea's breath | *han* (breath) |
-| savour | ***uzhi***‡ | salt | |
+| savour | ***uzhi*** | salt | |
 | **Figures, places and events** | | | |
 | the Genealogist of the Sink (founder) | ***Ortsōri Harholreta*** | the genealogist of the river's end | |
-| the Sink (the founder's oasis) | ***Ortsō*** | the river's end | *or* + *tsō* (end). It is kept apart from the Tent's *tsōtërka* (halts) and from *Tsōnu Or*‡, the Sinking River itself |
+| the Sink (the founder's oasis) | ***Ortsō*** | the river's end | *or* + *tsō* (end). It is kept apart from the Tent's *tsōtërka* (halts) and from *Tsōnu Or*, the Sinking River itself |
 | the Mingling (the early event and the weekly rite) | ***Kantsirs*** | the making-one | *kan* (one) + causative *-tsir* + verbal noun. Waters made one without a wedding (*nod*), which is why the Genealogists call it theft |
 | the Salt-Houses (the event, the halls, and the orthodox stream) | ***Uzhisotaka*** | salt-houses | |
 | the Salt Charter | ***Uzhiwanri Shim*** | the law of the Salt | *shim* (law) |
@@ -55,7 +65,7 @@ No new roots are needed.
 | the Shore Sayings | ***Kunaderri Khirsëtsika*** | | The *khirsëtsika* pattern for sayings |
 | the Reading Forward (monthly) | ***Khamwëkhirs*** | the telling toward the mouth | It is kept apart from the Confluence's *Holkhirs* (the Reciting) |
 | salt on the tongue (daily) | ***Chiwdë Uzhi*** | salt on the tongue | Locative of *chiw* (tongue) |
-| the Mouth Pilgrimage | ***Kunabiks*** | sea-going | It is kept apart from the Confluence's *Khamwëbiks*‡ (death as going downstream) |
+| the Mouth Pilgrimage | ***Kunabiks*** | sea-going | It is kept apart from the Confluence's *Khamwëbiks* (death as going downstream) |
 | Sink Night | ***Ortsōri Muk*** | | |
 | the closing of the river (the tattoo rite) | ***Orkol*** | river-ring | *or* + *kol* (ring): the circle added to the lineage tattoo |
 | the closed tattoo | ***koljetar*** | ring-carving | *jetar* (carved), as in the Confluence's *holjetarka* |
@@ -92,17 +102,17 @@ No new roots are needed.
 
 - *Uzhiwan* (the Salt, the people) / *Uzhi* (the Salt guild-god) / *Uzhisotaka* / *Uzhiral*: the
   same root on purpose, told apart by their endings.
-- *Kunabiks* (the Mouth Pilgrimage) / *Khamwëbiks*‡ (death as going downstream): different on
+- *Kunabiks* (the Mouth Pilgrimage) / *Khamwëbiks* (death as going downstream): different on
   purpose. They are two readings of the same journey.
 - *Orkhamë* (the teachers) / the One Judge's *orkham* (liar): an intended cross-family echo.
-- *Ortsō* (the Sink) / *Tsōnu Or*‡ (the Sinking River) / *tsōtërka* (the Tent's halts): related,
+- *Ortsō* (the Sink) / *Tsōnu Or* (the Sinking River) / *tsōtërka* (the Tent's halts): related,
   but distinct.
 - *Orkol* (the tattoo rite and the image) / *Ornod* (the Confluence): one letter-group apart;
   accepted, since both are "river" + a bond.
 - *Kantsirs* (the Mingling) is literally "the making-one".
 - I avoided *order* ("river-foot") for "river-bank".
 
-## Choices for the author
+## Choices for the author (decided; see Decisions)
 
 1. **"The Salt" (the people):** *Uzhiwan* (a collective), or the plain plural *Uzhika*. The
    plural is shorter but reads as "salts".
@@ -115,4 +125,4 @@ No new roots are needed.
 - Rendered items: about 45: everything in the request, plus the Sea's breath and savour as
   *khēri uzhi*.
 - New roots: none.
-- Pending roots and names used: *uzhi*, *Tsōnu Or*, *Khamwëbiks* and *harholreta*, from part 1.
+- Roots and names reused from part 1, all approved: *uzhi*, *Tsōnu Or*, *Khamwëbiks* and *harholreta*.

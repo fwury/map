@@ -6,11 +6,10 @@
 *Sulnwë* and *Hurizëtari Kol*) and the level words of `religion-terms.md` are used as they
 stand.*
 
-**Sources of the roots.** A dagger (†) marks a root from `sacred-history-names.md` that is still
-waiting for approval: *kheli* (moon, month), *henu* (king), *gur* (wake), *per* (sow) and *nēr*
-(tide). If one of those changes, the names built on it change too. New roots are marked
-**(new)** and listed at the end. There are three: *khila* (name), *gom* (bake) and *wur*
-(mourn).
+**Sources of the roots.** Some names use roots from `sacred-history-names.md`: *kheli* (moon,
+month), *henu* (king), *gur* (wake), *per* (sow) and *nēr* (tide). All are approved. New roots
+are marked **(new)** and listed at the end: *khila* (name), *gom* (bake) and *wur* (mourn), plus
+*lekhi* (violet) and *imël* (day) from the decisions.
 
 All forms here are learned compounds or plain phrases, with no sound changes, except where an
 inherited word is reused. Believers' everyday words are rendered plainly, the way the academies
@@ -20,15 +19,33 @@ do.
 
 - **The Exemplars** are *Orufirari Milā*, "the Grandmother's learners". Their self-name *Sotadopnwë* ("those who take into the house") stays as the name they use for themselves.
 
-The other choices at the end of this file are still open.
+The religions session decided the rest for the author (`decisions-religions.md`):
+
+- **The Cold Current** is ***Yakortsi***.
+- **Violet** gets its own root, ***lekhi*** (\**leqi*; change 4, \**q* > *kh*). It replaces
+  the learned *muljer* ("dark-red"): the Crossing is now ***Lekhibiks*** and the violet bed
+  ***Lekhi Hit***.
+- **Day** gets its own root, ***imël*** (\**ʔimel*; change 2 drops \**ʔ*, change 7 reduces the
+  *e*), meaning a whole day and night. *Wim* stays "light". The feast-day pattern is now
+  ***X-ri Imël*** (plural *X-ri Imëlka*), and every festival name below has been re-formed with
+  it. The academy calendar is in `academy-calendar.md`.
+- **The First Penitent** is ***Oruwurnu***, "the first mourner", replacing *Orutsepnu*, which
+  was one vowel from *Orutsapnu* (the Carrier). Her *Sayings* and her Cave follow:
+  *Oruwurnuri Khirsëtsika*, *Oruwurnuri Galpumi*.
+- **The Testifiers** are now ***Yamkhornwë***, "those who speak under oath" (*yam*, swear, +
+  *khor*, say). The session asked for a form clearly distinct from *Retnwë*, the Witnesses
+  sect. *Retnwë* is published, approved lore (`encyclopedia/lore/organizations/retnwe.md`), so
+  the Testifiers' form was changed instead, and the old *Retkhornwë* is withdrawn.
+- **Everything else** stands as recommended. All the roots used here are approved and are in
+  the dictionary.
 
 ## The regular patterns
 
 | Kind | Pattern | Examples |
 |---|---|---|
-| A day | *X-ri Wim*, "light of X" (*wim*, light, used for a feast-day) | *Khilakari Muk* is the night pair to it |
+| A day | *X-ri Imël*, "day of X" (*imël*, day; plural *X-ri Imëlka*) | *Dōkari Imël*, the Unknotted Day; *Khilakari Muk* is a night |
 | A night | *X-ri Muk* (*muk*, night) | *Khemri Muk*, Lake Night |
-| A month | *X-kheli*† ("X-moon") | *Lomkheli*, the Long Sleep |
+| A month | *X-kheli* ("X-moon") | *Lomkheli*, the Long Sleep |
 | A journey-rite | *X-biks* (*biks*, going) | *Dōbiks*, the Walk; *Dū Biks*, the Silent Crossing |
 | Another rite | a plain verbal noun or noun | *Khirs*, the Telling; *Shils*, the Following |
 | A written book | *X-jits* (writing) | *Holjits*, the Book of Lines |
@@ -66,13 +83,13 @@ names are their own.
 | the Hill Houses (Cord, orthodox) | ***Galsotaka*** | hill-houses | *gal* + *sota* + plural |
 | the Returning (Cord, the west) | ***Selidirs*** | the coming in children | *seli* + *dirs* (coming). The dead come back as grandchildren |
 | the Short Cords (Cord, urban) | ***Ruzhitsika*** | little cords | *ruzhi* + the diminutive *-tsi* + plural. Retachiw has no word for "short" |
-| the Imperial Rite (Granary, high church) | ***Henwëri Gomtër*** | the kings' oven | *henu*† (king), plural *henwë*; *gomtër* (oven, "bake-place"; *gom*, new). It pairs with the Village Ovens |
+| the Imperial Rite (Granary, high church) | ***Henwëri Gomtër*** | the kings' oven | *henu* (king), plural *henwë*; *gomtër* (oven, "bake-place"; *gom*, new). It pairs with the Village Ovens |
 | the Village Ovens (Granary, low church) | ***Gomtërka*** | the ovens | Plural of *gomtër*. The high church has one oven, the low church many |
 | the Still Orders (Heron, contemplative) | ***Sophol*** | the sitting kin | *sop* (sit, lie) + *hol* |
 | the Wading Orders (Heron) | ***Hapbekhol*** | the water-going kin | *hap* (water) + *bek* (go) + *hol* |
 | the Swallowed (Heron, south coast) | ***Evarë*** | the eaten ones | Resultative of *ep* (eat): \**eb-ar* > *evar*; animate plural. Alternative: *Kēlwë*, "into the gullet" (the allative of *kēl*), more vivid but odd as a name |
 | the Watchers (Mound) | ***Lomtsapnwë*** | keepers of the sleep | *lom* + *tsapnu*. They keep watch over the sleeping Mother |
-| the Wakers (Mound) | ***Gurnwë*** | those who wake | *gur*† (wake) + *-nu* + *-ë* |
+| the Wakers (Mound) | ***Gurnwë*** | those who wake | *gur* (wake) + *-nu* + *-ë* |
 | the Sleepers (Mound) | ***Lomnwë*** | those who sleep, dreamers | *lom* (sleep, dream) |
 | the Knotters (mystics) | ***Ruzhiretā*** | cord-scholars | *ruzhi* + *reta*, the specialist pattern: they read cords as a text. No word for "knot" was needed |
 | the Reunion | ***Yapruzhi*** | the four-cord | *yap* (four) + *ruzhi*, after their four-coloured cords |
@@ -99,7 +116,7 @@ names are their own.
 |---|---|---|---|
 | the Hill-Mothers (Cord, a college) | ***Galchenā*** | hill-mothers | *gal* + plural *chenā* |
 | cord-keepers (Cord) | ***Ruzhitsapnwë*** | cord-keepers | |
-| sowers (Granary) | ***Pernwë*** | sowers | *per*† (sow) |
+| sowers (Granary) | ***Pernwë*** | sowers | *per* (sow) |
 | millers (Granary) | ***Skhaltsapnwë*** | millstone-keepers | *skhal* (millstone) |
 | bakers (Granary) | ***Gomnwë*** | bakers | *gom* (bake, new) |
 | the Steward of the Granary-City | ***Jensotatsapnu*** | the granary-keeper | |
@@ -114,13 +131,13 @@ names are their own.
 | the Knotting (New Year) | ***Ruzhitsukh*** | the cord-count | The cords are counted. No word for "knot" was needed |
 | the Telling (weekly) | ***Khirs*** | the telling | The existing word, used plainly |
 | the Night of Names | ***Khilakari Muk*** | night of names | *khila* (name, new) |
-| the Day of the Drowned | ***Hapselyëri Wim*** | day of the water-children | *hap* + *selyë* |
+| the Day of the Drowned | ***Hapselyëri Imël*** | day of the water-children | *hap* + *selyë* |
 | Lake Night | ***Khemri Muk*** | the lake's night | |
 | the Granary Feast | ***Jensotari Ips*** | the granary's meal | |
-| the Unknotted Day | ***Dōkari Wim*** | the strangers' day | Each household ties a knot for a stranger |
-| the Long Sleep (the midwinter month) | ***Lomkheli*** | sleep-month | *lom* + *kheli*† (moon, month). It avoids *Lam Muk*, the pending name of the Long Dark |
+| the Unknotted Day | ***Dōkari Imël*** | the strangers' day | Each household ties a knot for a stranger |
+| the Long Sleep (the midwinter month) | ***Lomkheli*** | sleep-month | *lom* + *kheli* (moon, month). It avoids *Lam Muk*, the approved name of the Long Dark |
 | the Lake Practice | ***Khemsips*** | lake-sitting | *khem* + *sips* (sitting) |
-| The endings: the Last Knot, the Last Feast, the Drying of the Lake, the Waking | ***Kan Ruzhi*** (the one cord), ***Tsōnu Ips*** (the ending meal), ***Khemri Tsō*** (the lake's end), ***Sēmchenari Jirs*** (the Mound-Mother's waking; *jirs* from *gur*†) | | |
+| The endings: the Last Knot, the Last Feast, the Drying of the Lake, the Waking | ***Kan Ruzhi*** (the one cord), ***Tsōnu Ips*** (the ending meal), ***Khemri Tsō*** (the lake's end), ***Sēmchenari Jirs*** (the Mound-Mother's waking; *jirs* from *gur*) | | |
 
 ### Places and things
 
@@ -164,7 +181,7 @@ names are their own.
 | the Road-singers | ***Kolkhornwë*** | circuit-reciters | *kol* + *khor* (say) |
 | **Festivals and rites** | | | |
 | the Lifting (spring) | ***Kolhak*** | the circuit-raising | *hak* (raise) used as a noun, as *okh* and *tsukh* are |
-| the Crossing | ***Muljerbiks*** | the going into the violet | *muljer* (violet, "dark-red": *mul* + *jer*) + *biks* |
+| the Crossing | ***Lekhibiks*** | the going into the violet | *lekhi* (violet, new) + *biks* |
 | the Night-Walk | ***Mukbiks*** | the night-going | |
 | the Following (once in a life) | ***Shils*** | the following | Verbal noun of *sul* |
 | the Walk (monthly) | ***Dōbiks*** | the land-going | The boundary is walked |
@@ -172,7 +189,7 @@ names are their own.
 | **Places and things** | | | |
 | the halts | ***tsōtërka*** | ceasing-places | *tsō* + *-tër* |
 | the Empty Halt | ***Nemar Tsōtër*** | the left halt | Retachiw has no word for "empty" |
-| the violet bed | ***Muljer Hit*** | the violet grass | What the bed literally is |
+| the violet bed | ***Lekhi Hit*** | the violet grass | What the bed literally is |
 | the Night-Herd | ***Mukri Gazhiwan*** | the night's herd | |
 | the Carrier's grave | ***Orutsapnuri Sēm*** | | |
 | **Events** | | | |
@@ -187,7 +204,7 @@ names are their own.
 **The religion: *Yakortsi***, "the cold stream", from *yak* (cold) and *ortsi* (stream), in full
 *Yakortsiri Lakhu*. *Ortsi* is used for a current, as in *nā ortsi* (a mystical current). It is
 kept apart from *yakër* (glacier), the inherited "cold river".
-- *Alternative:* ***Yak Nēr***†, "the cold tide". It is less exact: the current is not a tide.
+- *Alternative:* ***Yak Nēr***, "the cold tide". It is less exact: the current is not a tide.
 
 **Its people, "the Warmers": *Hirtsirnwë***, "those who make warm", from *hir* (warm), the
 causative *-tsir*, and *-nwë*. It is built exactly like *Dūtsirnwë*.
@@ -204,15 +221,15 @@ causative *-tsir*, and *-nwë*. It is built exactly like *Dūtsirnwë*.
 | the Unforgiving (heresy) | ***Kos'hol*** | wrath-kin | *kos* (wrath), with the apostrophe of *Kos'har*. The echo of Wrath is deliberate |
 | **Texts** | | | |
 | the *Testimonies* | ***Retkhirska*** | seen-tellings | *ret* (see) + *khirs* + plural |
-| the *Penitent's Sayings* | ***Tsepnuri Khirsëtsika*** | the Giver's sayings | See the First Penitent |
+| the *Penitent's Sayings* | ***Oruwurnuri Khirsëtsika*** | the first mourner's sayings | See the First Penitent |
 | the *Shore Songs* | ***Kunawatsika*** | sea-songs | Plain. The Heron church calls them stolen from the *Khemwatsika*, and the names echo each other |
 | **Offices** | | | |
 | the Lamp-keepers | ***Hurtsapnwë*** | fire-keepers | |
-| the Testifiers | ***Retkhornwë*** | those who say what they saw | It must not be confused with *Retnwë*, the Witnesses sect |
+| the Testifiers | ***Yamkhornwë*** | those who speak under oath | *yam* (swear) + *khor* (say). It replaces *Retkhornwë*, which was too close to *Retnwë*, the Witnesses sect |
 | **Festivals and rites** | | | |
-| the Day of the Calming | ***Dūtsirsëri Wim*** | day of the silencing | |
+| the Day of the Calming | ***Dūtsirsëri Imël*** | day of the silencing | |
 | the Lantern Night | ***Hurkari Muk*** | night of fires | |
-| the Warm Tide | ***Hir Nēr***† | warm tide | |
+| the Warm Tide | ***Hir Nēr*** | warm tide | |
 | the Silent Crossing | ***Dū Biks*** | the silent going | |
 | the Second Gift | ***Dan Tsips*** | the other gift | *dan* (other) + *tsips* (giving). *Tsips* also means "holding", and the pun is sad and apt |
 | the shore-lamp | ***kunahur*** | sea-fire | |
@@ -220,11 +237,11 @@ causative *-tsir*, and *-nwë*. It is built exactly like *Dūtsirnwë*.
 | **Places and things** | | | |
 | the lamp-houses | ***hursotaka*** | fire-houses | |
 | the Unhaunted House | ***Dū Sota*** | the silent house | |
-| the Penitent's Cave | ***Tsepnuri Galpumi*** | the Giver's hill-belly | *gal* + *pumi*, "inside the hill", for a cave |
+| the Penitent's Cave | ***Oruwurnuri Galpumi*** | the first mourner's hill-belly | *gal* + *pumi*, "inside the hill", for a cave |
 | **Figures and events** | | | |
 | the Calming | ***Kunari Dūtsirs*** | | As in the Mothers' Faith |
-| the First Penitent | ***Orutsepnu*** | the first Giver | *tsep* (give): the one who gives back what is owed. Retachiw has no word for "penance". *Orutsepnu* and *Orutsapnu* (the Carrier) differ in one vowel |
-| She Who Was Warm | ***Yot Hirchena*** | the former warm mother | *yot* (former). The pending sacred-history name for this goddess is *Uk Kunachena*; this is the Warmers' own image of her |
+| the First Penitent | ***Oruwurnu*** | the first mourner | *wur* (mourn). Her teaching is that grief must be tended. The Bereaved are *Wurnwë*, mourners too: the penitent and the bereaved share the word, as they share the halls. Alternative (withdrawn): *Orutsepnu*, "the first Giver", too close to *Orutsapnu* (the Carrier) |
+| She Who Was Warm | ***Yot Hirchena*** | the former warm mother | *yot* (former). The approved sacred-history name for this goddess is *Uk Kunachena*; this is the Warmers' own image of her |
 | the Lighting | ***Hurpils*** | the fire-making | |
 
 ---
@@ -259,13 +276,13 @@ causative *-tsir*, and *-nwë*. It is built exactly like *Dūtsirnwë*.
 | **Offices** | | | |
 | the Recorders | ***Jetnwë*** | writers | *jet* (write) |
 | **Festivals and rites** | | | |
-| the Day of the Unclaimed | ***Nemarëri Wim*** | day of the abandoned | *nemar*, animate plural |
-| the Recorder's Day | ***Orujetnuri Wim*** | | |
+| the Day of the Unclaimed | ***Nemarëri Imël*** | day of the abandoned | *nemar*, animate plural |
+| the Recorder's Day | ***Orujetnuri Imël*** | | |
 | the Taking (adoption of one's own newborn) | ***Dovar Seli*** | the taken child | It pairs with the Tent's *Dovar Ruzhi* |
 | the stranger's name | ***Dōri Khila*** | | |
 | the extra bowl | ***Nuzuri Ips*** | the guest's meal | Retachiw has no word for "bowl", and the guest is the point |
 | the evening reckoning | ***Dukri Tsukh*** | the dusk count | |
-| the duty-day | ***Sangkëri Wim*** | work-day | |
+| the duty-day | ***Sangkëri Imël*** | work-day | |
 | **Places and things** | | | |
 | the houses of taking-in | ***dopsotaka*** | taking-houses | |
 | the Halls | ***jilatsika*** | | As above |
@@ -277,26 +294,28 @@ causative *-tsir*, and *-nwë*. It is built exactly like *Dūtsirnwë*.
 
 ---
 
-## Choices for the author
+## Choices for the author (decided; see Decisions)
 
 1. **The Exemplars.** *Orufirari Milā* (the learners), with the student overlap, or their
    self-name *Sotadopnwë*. *Holtsirnwë* is the alternative self-name.
-2. **The Cold Current.** *Yakortsi* (stream), or *Yak Nēr*† (tide).
-3. **Violet.** *Muljer*, "dark-red", is a learned colour word. A root for "violet" could be
-   coined instead. The colour matters to Nuhmise and to the Tent.
-4. **Festival days.** *Wim* (light) as the feast-day word is recommended. Coining a root for
-   "day" would cost one more root.
-5. **Pending roots.** Several names depend on *kheli*, *henu*, *gur*, *per* and *nēr*: the Long
-   Sleep, the Imperial Rite, the Wakers, the sowers, the Warm Tide and the Mound's Waking. Approving
-   those roots settles these names.
+2. **The Cold Current.** *Yakortsi* (stream), or *Yak Nēr* (tide).
+3. **Violet.** Decided: a new root, *lekhi*. The learned *muljer* ("dark-red") is withdrawn.
+4. **Festival days.** Decided: a new root, *imël* (day). *Wim* (light) is no longer the
+   feast-day word.
+5. **Sacred-history roots.** *kheli*, *henu*, *gur*, *per* and *nēr* are approved, which settles
+   the Long Sleep, the Imperial Rite, the Wakers, the sowers, the Warm Tide and the Mound's
+   Waking.
 
 ## Look-alikes and distinctness
 
-- *Retkhornwë* (Testifiers) / *Retnwë* (Witnesses): flagged above.
+- *Yamkhornwë* (Testifiers) replaces *Retkhornwë*, which was too close to *Retnwë* (Witnesses).
 - *Hirtsirnwë* (Warmers) / *Harpelnwë* (Reverent): I chose *Harpelnwë* rather than
   *Hartsirnwë* to keep these two apart.
-- *Orutsapnu* (Carrier) / *Orutsepnu* (First Penitent): one vowel apart. If this is too close,
-  the First Penitent could be *Oruwurnu*, "the first mourner".
+- *Orutsapnu* (Carrier) / *Oruwurnu* (First Penitent): now distinct. *Orutsepnu* is withdrawn.
+- *Oruwurnu* (First Penitent) / *Wurnwë* (the Bereaved): the same verb on purpose.
+- *Dukri Tsukh* (the evening reckoning) now also reads "the evening hour" in the academy
+  calendar (*duk*, the evening sub-day; *tsukh*, the hour). The reading fits, and the name stands.
+- *Lekhi* (violet) / *khila* (name), *kheli* (moon): accepted.
 - *Selidirs* / *Hirdirs* / *Ruzhiri Dirs*: three "comings", told apart by their first word.
 - *Lomnwë* / *Lomtsapnwë* / *Kollomnwë*: related on purpose, all dream or sleep words.
 - *Gom* (bake) / *gor* (mountain), *got* (curse): accepted. *Gom* is a minor Dutch word.
@@ -313,10 +332,10 @@ causative *-tsir*, and *-nwë*. It is built exactly like *Dūtsirnwë*.
   - the Return of the Cord and the Carrier's grave;
   - the shore-lamp and the warmth-pair meal;
   - the evening reckoning, the duty-day and the Abolition.
-- New roots: 3.
-- Pending sacred-history roots used: 5.
+- New roots: 5 (*khila*, *gom* and *wur*; then *lekhi* and *imël* from the decisions).
+- Sacred-history roots used: 5, all approved.
 
-## New roots (for the dictionary after approval)
+## New roots (approved; now in the dictionary)
 
 All three were run through `rc.py`. None of them is changed by the sound changes, apart from the
 verbal nouns.
@@ -326,3 +345,5 @@ verbal nouns.
 | *khila* | name | \**qila* | 4: \**q* > *kh*; *kh* is untouched by change 9 | Plural *khilaka*; *Khilakari Muk*, *Khilajetnwë* |
 | *gom* | bake | \**gom* | none | *gomin* (I bake); *jims* (baking; \**gim-s*, change 9); *gomnu* (baker); *gomtër* (oven) |
 | *wur* | mourn, grieve | \**wur* | none | *wurin* (I mourn); *wirs* (grief, mourning; \**wir-s*); *wurnu* (mourner) |
+| *lekhi* | violet | \**leqi* | 4: *lekhi*; *kh* is untouched by change 9 | *Lekhibiks*, *Lekhi Hit* |
+| *imël* | day (a full day and night) | \**ʔimel* | 2: \**imel*; 7: *imël* | Plural *imëlka*; *X-ri Imël*; *imëltsi* (sub-day; see `academy-calendar.md`) |

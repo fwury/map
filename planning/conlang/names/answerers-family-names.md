@@ -7,9 +7,9 @@
 
 | Pattern | Form |
 |---|---|
-| Day | *X-ri Wim* |
+| Day | *X-ri Imël* |
 | Night | *X-ri Muk* |
-| Month | *X-kheli*† |
+| Month | *X-kheli* |
 | Journey-rite | *-biks* |
 | Written book | *-jits* |
 | Songs | *-watsika* |
@@ -19,8 +19,8 @@
 | A keeper of X | *-tsapnu* / *-tsapnwë* |
 | Founding figure | *Oru-* + the office |
 
-**Marks.** † marks a root or name from `sacred-history-names.md` that is still pending. **(new)**
-marks a new root; all are listed at the end. **(L)** marks a term of the Lamhankhē or Berkapkhē.
+**Marks.** **(new)** marks a new root; all are listed at the end. Roots and names taken from
+`sacred-history-names.md` are approved. **(L)** marks a term of the Lamhankhē or Berkapkhē.
 The Retachiw form is the scholars' name, and a native-language form (Family 22 for the
 Lamhankhē; the Berkapkhē language for the Horn Faith) should be made later.
 
@@ -31,6 +31,24 @@ Lamhankhē; the Berkapkhē language for the Horn Faith) should be made later.
   (archive, a record kept), is used here as an old loan, *khelan*, in the same way as *har*,
   *shim*, *dos* and *tsukh*.
 - No other Retachiw names for the Lake Courts exist.
+
+## Decisions (religions session, for the author, 2026-12-21)
+
+The author delegated the choices (see `decisions-religions.md`):
+
+1. **The Answerer** is ***Shimkhër***.
+2. **The Lake Courts** are ***Khemri Shimtërka*** as the scholars' name, and ***Khils*** as the
+   self-name.
+3. **The court set** *khirs* / *khils* / *khims* is kept.
+4. **The family** is ***Shimkhërri Lakhuwan***.
+5. **The Witness Book** is ***Yamkhirsëjits***, "the book of sworn tellings". It replaces
+   *Retnujits*, which was too close to *Retnwë*, the Witnesses sect.
+6. **"Strike"** is ***nem***.
+
+All other forms stand as recommended. Every root used here, the sacred-history ones and the
+eight new ones, is approved and is in the Retachiw dictionary. The feast-day pattern is now
+*X-ri Imël*, with the new root *imël* (day), and the hour-horn is *tsukhdek*. Both follow from
+the new academy calendar (`academy-calendar.md`).
 
 ---
 
@@ -61,13 +79,13 @@ set:
 
 | Working name | Form | Gloss | Etymology and notes |
 |---|---|---|---|
-| the Answerer's family | ***Shimkhërri Lakhuwan***† | | Alternative without the pending name: *Khemri Lakhuwan*, "the Lake's family" |
-| **the Answerer** (the power) | ***Shimkhër***† | law-speaker | **Kept.** \**sim-qor* > \**simkhor* (4) > \**simkhër* (7) > *Shimkhër* (9). `answerer.md` strengthens the case: a power made of sworn testimony is aptly named with the ending that sounds like the reported evidential *-khër*. Alternative: ***Raknu***, "the one who answers" (learned, from *rak*). The Horn Faith's god is the pending *Nemar Har*† (the Abandoned); see section 3 |
+| the Answerer's family | ***Shimkhërri Lakhuwan*** | | Alternative: *Khemri Lakhuwan*, "the Lake's family" |
+| **the Answerer** (the power) | ***Shimkhër*** | law-speaker | **Kept.** \**sim-qor* > \**simkhor* (4) > \**simkhër* (7) > *Shimkhër* (9). `answerer.md` strengthens the case: a power made of sworn testimony is aptly named with the ending that sounds like the reported evidential *-khër*. Alternative: ***Raknu***, "the one who answers" (learned, from *rak*). The Horn Faith's god is the approved *Nemar Har* (the Abandoned); see section 3 |
 | the Lake (as believers call it) | ***Khem*** | the lake | Plain |
 | "the Answer" (the presence) | ***Riks*** | the answer | *rak* (new) |
 | the Covenant of the Lake (the root religion) | ***Khemri Yims*** | the Lake's oath, pact | *yims* (oath, pact). It parallels *Harëri Yims* |
 | the Horse Verdict | ***Rahëri Retar*** | the horses' verdict | *rah* (runner, horse), plural |
-| the Answer (the event) | ***Henuri Riks***† | the emperor's answer | *henu*† (king). Alternative without the pending root: ***Hanë Riks***, "the Great Answer" |
+| the Answer (the event) | ***Henuri Riks*** | the emperor's answer | *henu* (king). Alternative: ***Hanë Riks***, "the Great Answer" |
 | *Is my heir my son?* | *Nari seli nari ni?* | my child, mine? | A rendering for quotation |
 | the Closed Door | ***Nodar Hufa*** | the bound door | *nod* (bind), resultative; *hufa* (door, new) |
 | the Shelter (the fugitive scholars' arrival) | ***Pumisota*** | the inner house | *pumi* (inside) + *sota* |
@@ -106,9 +124,9 @@ from *shim* + *-tër*.
 | the water-word (daily) | ***Hapkhirs*** | water-telling | |
 | the sitting (weekly hearing-worship) | ***Sips*** | the sitting | |
 | the Great Sitting | ***Hanë Sips*** | the great sitting | |
-| the Day of the Closed Door | ***Nodar Hufari Wim*** | | |
+| the Day of the Closed Door | ***Nodar Hufari Imël*** | | |
 | Dissent Night | ***Danretarkari Muk*** | night of the counter-verdicts | *dan* (against) + *retar* |
-| Deposition Day | ***Yamkhirskari Wim*** | day of the sworn tellings | *yam* (swear) + *khirs* |
+| Deposition Day | ***Yamkhirskari Imël*** | day of the sworn tellings | *yam* (swear) + *khirs* |
 | the Swearing (first oath) | ***Hapyims*** | the water-oath | Sworn over the water |
 | a final deposition | ***tsōnu yamkhirs*** | the ending sworn-telling | *tsōnu* (ending) |
 | the Last Hearing | ***Tsōnu Khils*** | the ending hearing | |
@@ -134,7 +152,7 @@ from *shim* + *-tër*.
 | the Askers' Schools (mystical) | ***Nikjilaka*** | asking-schools | |
 | the Dissenters (reform) | ***Dankhornwë*** | those who speak against | Kept apart from *Dankhirs* |
 | the Shelter (order) | ***Pumisotahol*** | the kin of the inner house | It avoids the Mits'hol's *Tsipsëhol* |
-| the Open Door (movement) | ***Wahar Hufa***† | the loosened door | *wā*† (loosen). Alternative without the pending root: ***Dir Hufa***, "the coming door" |
+| the Open Door (movement) | ***Wahar Hufa*** | the loosened door | *wā* (loosen). Alternative: ***Dir Hufa***, "the coming door" |
 | the Dry Lake (heresy) | ***Senakhem*** | the sand-lake | *sena* (sand). Retachiw has no word for "dry" |
 
 ---
@@ -152,8 +170,8 @@ from *shim* + *-tër*.
 - struck is ***nemar***;
 - a striking is ***nims***.
 
-The irony is deliberate. The pending sacred-history name for the god the Sworn struck at the
-Great Striking is ***Nemar Har***†, "the Abandoned".
+The irony is deliberate. The approved sacred-history name for the god the Sworn struck at the
+Great Striking is ***Nemar Har***, "the Abandoned".
 
 ### Figures, events and offices
 
@@ -189,10 +207,10 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 |---|---|---|---|
 | the waking oath | ***Ukyims*** | the dawn-oath | *uk* (dawn) |
 | the Emptying (monthly) | ***Rukhdehu*** | the lie-washing | *dehu* (wash away), the verb of *Ritsidëhu* |
-| the Day of the Answer | ***Riksëri Wim*** | | |
+| the Day of the Answer | ***Riksëri Imël*** | | |
 | the Ember Fast | ***Hurtsō*** | the fire-ending | *hur* (fire) + *tsō* (end) |
-| the Summoning Season | ***Dirtsirskheli***† | summoning-month | Alternative without the pending root: *Dirtsirsëri Wimka*, "summoning days" |
-| Striking Day | ***Nimsëri Wim*** | | |
+| the Summoning Season | ***Dirtsirskheli*** | summoning-month | Alternative: *Dirtsirsëri Imëlka*, "summoning days" |
+| Striking Day | ***Nimsëri Imël*** | | |
 | the Oath (coming of age) | ***Selyims*** | the child-oath | "A child who can lie can swear" |
 | the table oath | ***Ipsëyims*** | the meal-oath | |
 | struck food | ***nemar ips*** | struck meal | |
@@ -205,7 +223,7 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 | the Clerk's Roll | ***Shimjetnuri Khelan*** | | |
 | the Sentences | ***Khimska*** | sentences | |
 | the Register of the Struck | ***Nemarëri Tsukhjits*** | | *tsukhjits* (register) as in the Granary's *Register* |
-| the Witness Book | ***Retnujits*** | witness-book | *retnu*, one who saw. It is the singular of *Retnwë*; see the flags |
+| the Witness Book | ***Yamkhirsëjits*** | the book of sworn tellings | *yam* (swear) + *khirs* + *jits*. Alternative (withdrawn): *Retnujits*, too close to *Retnwë* |
 | unrecorded | ***khelantsu*** | out of the record | The ablative of *khelan* |
 | "river-mouthed" (liar) | ***orkham*** | river-mouth | A calque. It is also the plain word for an estuary, which the Sworn find apt |
 | "a withheld truth is a lie of the mouth's door" | ***Tsapar rits khamri hufari rukh lā*** | held knowledge is the lie of the mouth's door | *rits* (knowledge) stands for "truth" |
@@ -230,7 +248,7 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 
 **The religion: *Dekri Lakhu*,** "the Horn's religion". *Dek* is a new root for "horn".
 - **The Horn:** ***Dek***. "Old Horn" is ***Aru Dek***.
-- **In the sacred history** he is the Abandoned, *Nemar Har*†.
+- **In the sacred history** he is the Abandoned, *Nemar Har*.
 - **"The Loyal":** ***Yimstsapnwë***, "oath-keepers": *yims* + *tsapnu*. Their loyalty is a kept
   oath, which answers the Sworn (*Yamarë*).
 
@@ -243,12 +261,12 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 | the Descent | ***Nukhbiks*** | the low-going | *nukh* (low) |
 | the Great Striking (their view) | *Hanë Nims* | | They keep the Sworn's word and add the shout below |
 | the Hungry Years | ***Hanë Tsāl*** | the great hunger | *tsāl* (hunger, new) |
-| "the year of the silence" | ***Dūri Khumā***† | | *khumā*† (year) |
+| "the year of the silence" | ***Dūri Khumā*** | | *khumā* (year) |
 | the Defence (the brief and the text) | ***Dekri Khirs*** | the Horn's telling | Kept in the "tellings" pattern; reading it is worship |
 | the Khanates | ***Dek'haknuri Dōka*** | the horn-bearers' lands | |
 | Horn-bearers (the khans' title) | ***Dek'haknwë*** | horn-raisers | *dek* + *hak* (raise), with the apostrophe of *Pik'hol* |
 | the Petition | ***Dekri Niks*** | the Horn's inquiry | |
-| the Waking (end-time and movement) | ***Dekri Jirs***†; the movement ***Jirs***† | | *gur*† (wake) |
+| the Waking (end-time and movement) | ***Dekri Jirs***; the movement ***Jirs*** | | *gur* (wake) |
 | the valley (the second evil) | ***Tsem*** | | Plain |
 | "the chair that eats gods" | ***Harepnu Sips*** | the god-eating seat | *har* + *ep* + *-nu* |
 
@@ -257,14 +275,14 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
 | the notch | ***Okh*** | the cut, the wound | "The wound of the silence". The rite at about 20 is also *Okh* |
-| the hour-horn | ***wimdek*** | daylight-horn | |
+| the hour-horn | ***tsukhdek*** | hour-horn | *tsukh* in its calendar sense, the academy hour (see `academy-calendar.md`) |
 | the sleeper's share | ***Lomnuri Ips*** | the sleeper's meal | |
 | the share-pit | ***ipstsit*** | meal-well | *tsit* (well) |
 | the horn-hall | ***dektër*** | horn-place | |
 | the shout "He was not heard!" | ***Sa tē khulëlōl!*** | he not hear-MID-PFV | The middle *-ël* serves as a passive |
 | the Watch | ***Rettërka*** | the watch-places | *ret* + *-tër* |
 | the Watch-change | ***Rettërri Tsut*** | the watch's change | |
-| the Hungry Day | ***Tsālri Wim*** | | |
+| the Hungry Day | ***Tsālri Imël*** | | |
 | Horn Night | ***Dekri Muk*** | | |
 | the Addition | ***Khirshak*** | telling-building | *hak* (build) |
 | the Mountain Feast | ***Gorri Ips*** | the mountain's meal | |
@@ -291,7 +309,7 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 | the Petitioners | ***Dekniknwë*** | Horn-askers | Kept apart from the Askers, *Niknwë* |
 | the Dreamers | ***Gorlomnwë*** | mountain-dreamers | |
 | the Red City Horn | ***Jer Dek*** | the red horn | |
-| the Waking | *Jirs*† | | As above |
+| the Waking | *Jirs* | | As above |
 | the Successors (heresy) | ***Dekselyë*** | the Horn's children | |
 | the Hornless | ***Dekokharë*** | the horn-cut | *okhar* (cut) |
 | "valley Loyal" | ***Tsemri Yimstsapnwë*** | | |
@@ -311,9 +329,10 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 
 - *khirs* / *khils* / *khims* (telling, hearing, sentence): an intended set, differing in one
   consonant. If too close, *khom* could become another root.
-- *Retnujits* (Witness Book) uses the singular of *Retnwë* (the Witnesses sect). It is
-  literal, but a reader may link them. The alternative is *Yamkhirsëjits*, "sworn-telling book".
-- *khelan* (archive) / *kheli*† (moon): accepted.
+- *Yamkhirsëjits* (Witness Book) replaces *Retnujits*, which was too close to *Retnwë* (the
+  Witnesses sect). It shares *yamkhirs* with Deposition Day (*Yamkhirskari Imël*), in another
+  religion of the same family.
+- *khelan* (archive) / *kheli* (moon): accepted.
 - *Kapsips* (Bench), *Dal Sips* (High Seat), *Nemar Sips* (empty seat) and *sips* (sitting): one
   word throughout, as the English uses "seat" and "sitting".
 - *Dirnwë* (Returners) / the Warmers' *Hirdirs* (the Return): different religions, both "coming".
@@ -325,27 +344,27 @@ Great Striking is ***Nemar Har***†, "the Abandoned".
 - *Hwen* is a modern loan from Family 22 with the cluster *hw-*, which marks it as foreign, as the
   article's loanword rules allow.
 
-## Choices for the author
+## Choices for the author (decided; see Decisions)
 
-1. **The Answerer:** keep *Shimkhër*† (recommended), or the learned *Raknu*.
+1. **The Answerer:** keep *Shimkhër* (recommended), or the learned *Raknu*.
 2. **The Lake Courts' name:** *Khemri Shimtërka* (the courts of the Lake), or the self-name *Khils*
    alone.
 3. **The court set:** accept the near-homophones *khirs* / *khils* / *khims*, or replace *khom*
    (judge).
-4. **The family name:** *Shimkhërri Lakhuwan*† (on the pending name), or *Khemri Lakhuwan*.
+4. **The family name:** *Shimkhërri Lakhuwan*, or *Khemri Lakhuwan*.
 5. **The Witness Book:** *Retnujits* or *Yamkhirsëjits*.
-6. **"Strike" as *nem*:** it ties the Register of the Struck to the Abandoned (*Nemar Har*†). The
+6. **"Strike" as *nem*:** it ties the Register of the Struck to the Abandoned (*Nemar Har*). The
    alternative is *okh* (cut), but *okh* is already the notch, the Cutting and the Unknotters.
 
 ## Counts
 
 - Rendered items: about 170 (everything in the request, plus a few: the Reading, the Horn as
-  *Nemar Har*†, *Is my heir my son?*, the image).
+  *Nemar Har*, *Is my heir my son?*, the image).
 - New roots: 8 (seven inherited, one old loan) and one modern loanword.
-- Pending sacred-history roots and names used: *Shimkhër*, *henu*, *wā*, *kheli*, *khumā*,
-  *gur*, *Nemar Har*. Each has an alternative without the pending root, where it matters.
+- Sacred-history roots and names used, all approved: *Shimkhër*, *henu*, *wā*, *kheli*,
+  *khumā*, *gur* and *Nemar Har*.
 
-## New roots (for the dictionary after approval)
+## New roots (approved; now in the dictionary)
 
 All were run through `rc.py`.
 

@@ -336,7 +336,7 @@ The sound changes left several homophones, and early grammarians misread some of
 
 ### Loanwords
 
-Loanwords may use *q*, *ü*, initial *f, v, z* and consonant clusters that native words lack, which marks them as foreign at a glance. The oldest known loan is *qasun* (iron).
+Loanwords may use *q*, *ü*, initial *f, v, z* and consonant clusters that native words lack, which marks them as foreign at a glance. The oldest known loan is *qasun* (iron). A recent one is *hwen*, a short-lived person, from the court speech of the [[lamhankhe|long-lived people]], whose initial *hw-* no native word has.
 
 ## Place names
 
@@ -431,6 +431,11 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *lakhu* | rite, worship; (learned) a religion | \**laqu* | *lakhuwan* (religious family), *lakhutsi* (sect), *lakhurits* (study of religion) |
 | *ruzhi* | cord | \**rusi* | Spelled *rusi* |
 | *kol* | ring, round, circuit | \**kʷol* | |
+| *henu* | king, ruler | \**xenu* | Anim.; plural *henwë* |
+| *khila* | name | \**qila* | Plural *khilaka* |
+| *hufa* | door | \**ħupa* | Spelled *hupa* |
+| *tsāl* | hunger, famine | \**tsaʔl* | |
+| *khelan* | archive, a record kept | \**qelan* (loan) | Plural *khelanka* |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -451,6 +456,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *serk* | scar | \**serk* | *Serk* (the ocean) |
 | *kēl* | gullet, swallower | \**kayl* | *Kēl* (the ocean) |
 | *tup* | hoof | \**tup* | *Tuphol* (hoof-kin) |
+| *dek* | horn | \**tʼekʷ* | Plural *dekka* |
 
 ### Land, water and sky
 
@@ -490,6 +496,13 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *uk* | dawn; east | \**ʔuk* | *Uk Dō* (the east land) |
 | *khir* | north | \**qir* | |
 | *tsuza* | tower | \**tsusa* | |
+| *kheli* | moon; month | \**qeli* | Anim.; plural *khelyë* |
+| *sōkh* | storm | \**sawq* | Spelled *sawkh* |
+| *nēr* | tide | \**neʔr* | |
+| *lām* | age, era; long span of time | \**leħm* | Near-homophone of *lam* (long); plural *lāmka* |
+| *khumā* | year | \**qumaħ* | |
+| *imël* | day (a full day and night) | \**ʔimel* | Plural *imëlka*; *imëltsi* (sub-day, a third of a day) |
+| *uzhi* | salt | \**ʔusi* | Spelled *usi* |
 
 ### Plants and animals
 
@@ -534,6 +547,11 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *tsun* | five | \**tsun* | |
 | *lū* | ten | \**luʔ* | |
 | *yets* | hundred | \**yets* | |
+| *dokh* | dry | \**tʼoq* | Also a verb, "dry up": *dokhin* |
+| *lekhi* | violet | \**leqi* | |
+| *rō* | two | \**raw* | |
+| *mōs* | three | \**moʔs* | |
+| *teku* | nine | \**teqʼu* | |
 
 ### Verbs
 
@@ -578,6 +596,15 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *gap* | hunt | \**kʼap* | *gafin* (I hunt) |
 | *nem* | leave, abandon | \**nem* | *nims* (abandonment); *nemar* (abandoned); *nemhol* (monastic order) |
 | *sul* | follow, go behind | \**sul* | *shils* (following); *sulnu* (follower) |
+| *wā* | loosen, come undone | \**weħ* | *wahin* (I loosen), like *lahin*; *wīs* (loosening); *wahar* (loosened); causative *wātsir* (unmake) |
+| *gur* | wake, rouse | \**kʼur* | *gurin* (I wake); *jirs* (waking); *gurar* (woken) |
+| *per* | scatter, sow | \**kʷer* | Past *karōlin*, by the labiovelar split, like *pel*; *pirs* (sowing) |
+| *gom* | bake | \**gom* | *gomin* (I bake); *jims* (baking); *gomtër* (oven, kiln) |
+| *wur* | mourn, grieve | \**wur* | *wurin* (I mourn); *wirs* (grief); *wurnu* (mourner) |
+| *khul* | hear | \**qul* | *khulin* (I hear); *khils* (hearing) |
+| *khom* | judge, pass sentence | \**qom* | Past *khamōlin*; *khims* (sentence); *khomnu* (judge) |
+| *rak* | answer | \**rak* | *rachin* (I answer); *riks* (answer) |
+| *rukh* | lie, deceive | \**ruq* | *rikhs* (lying); *rukhnu* (liar) |
 
 ### Grammatical endings
 
