@@ -1,7 +1,9 @@
-# The family of the Mothers (NE Ēkudō)
+# The Grandmother's family (NE Ēkudō)
+
+(Renamed from "the family of the Mothers" on 2026-12-21, so that the family is not confused with its largest religion, the Mothers' Faith.)
 
 **Status:**
-- **The Grandmother** and **the Mothers' Faith** were approved by the author on 2026-12-21.
+- **The Grandmother**, **the Mothers' Faith** and **the Tent** were approved by the author on 2026-12-21.
 - The family's other religions are being redesigned from scratch, one at a time. The earlier
   Husbandry, Readers and Law-Keepers are withdrawn: they reused ideas from the first religion run.
 
@@ -192,7 +194,133 @@ What the daughters believe about her:
 
 ---
 
+# 2. The Tent (approved, 2026-12-21)
+
+**About 25M believers.** The majority faith of the Violetleaf Meadows and the steppe border, and a
+minority among green-half nobles close to the crown. Believers call themselves "those who
+follow". It is a daughter religion: steppe conquerors took the Grandmother's cult over from the
+people they conquered.
+
+## History
+
+| When | What happened |
+|---|---|
+| Before 3,300 years ago | The steppe clans of the north have no ancestor cult. Each clan's luck lives in a felt bundle on its lead cart: fed, sung to, and never set on the ground. |
+| About 3,300 years ago | **The Taking.** The steppe host sacks the Granary-City. A war-chief called **the Carrier** forbids the temple's oldest cord, "the Grandmother's own", to be burned. She wraps it in her clan's felt and puts it in a tent on her cart. |
+| 3,300–470 years ago | **The circuits.** The Tent travels a fixed yearly route. Whoever's lands it visits is "within her circuit": lordship *is* hosting the Tent, and wars are fought over its route. |
+| About 2,200 years ago | **The Near Halt.** Plague kills the train, and the Tent stands still for eleven days. A shepherd girl harnesses her own ox and drags it on alone. The place is now a shrine, the Empty Halt. |
+| About 470 years ago | **The Founding of Nuhmise.** The royal Progress between the two capitals is the Tent's circuit made imperial: the court follows the Tent. |
+| The last century | Railways and mana carriages. Does a machine-drawn Tent count as walking? The faith is split. |
+
+**The grievance.** The Granary church has demanded the cord back for 3,300 years ("the Return of
+the Cord"). The high-valley root also claims to hold the true Long Cord, so two peoples each call
+the other's cord a copy.
+
+## Belief
+
+- **The Mother is a walker.** She left the granary because settled people grew fat and proud.
+  She walks with the herds across the violet meadows, and the stars are her **Night-Herd**. The
+  Tent says she was once a woman who walked, which is half right: the Tent remembers her road,
+  where the Mothers' Faith remembers her cord.
+- **Motion is holiness.** Stillness is death.
+  - Sins: **straying** (leaving your circuit, abandoning people on the road) and **fencing**
+    (enclosing land, hoarding pasture). The faithful scorn granaries.
+  - Virtues: hospitality on the road, sharing pasture and water, keeping your place in the
+    train, loyalty to the Bearer.
+- **Two colours.** The violet country is her chosen pasture, and the green is "the fat country".
+  Crossing the violet line needs a rite.
+- **The dead** "join the Herd" after about three generations: they become stars, or horses running
+  free. What the faith remembers is **places**. The *Road-Book*, its scripture, is a sung itinerary
+  of every camp the Tent has made in 3,300 years. The Mothers' Faith remembers people, the Tent
+  remembers places, and each finds the other's memory frightening.
+- **No end.** The circuit goes on forever. The one terror is that the Tent stops: if it stands
+  still for a full month, the Mother dies. Since the Near Halt it has never stayed anywhere longer
+  than 35 days.
+
+## Practice
+
+- **Daily:**
+  - On waking, face the Tent's current position. Every town posts it, from road-runners and later
+    the telegraph.
+  - Every household keeps a felt tent-shrine hung from a beam, never set on the ground, with a
+    lock of horsehair.
+  - In the evening, violet hay is put out "for the Night-Herd".
+- **Monthly**, at the new moon: **the Walk.** Townsfolk walk their town's boundary, and herders
+  move camp, if only a few hundred paces.
+- **Twice a year:** **the Move.** Every household moves house. Violet towns are built as twin
+  quarters, a summer half and a winter half, and half of each town stands empty in each season.
+- **Yearly:**
+  - the Lifting (spring): the year's route is announced and fought over;
+  - **the Crossing**, when the Tent crosses the violet line: the realm's largest festival;
+  - the Night-Walk (midwinter): everyone walks all night with lamps;
+  - the Choosing of a new Bearer, every few decades.
+- **Once in a life:** **the Following**, a full year's circuit with the moving city of pilgrims
+  that trails the Tent (the Train).
+- **Life-cycle:**
+  - **Birth.** The newborn is carried around the household's house or pasture. Its name is given
+    by **the first stranger met on the road**.
+  - **Coming of age.** A first journey alone.
+  - **Marriage.** The couple joins a circuit and shares a brand.
+  - **Death.** The body travels the circuit for a few days, then is laid on the violet grass under
+    a low cairn (the violet bed). Their horse is freed, and killing or riding a freed horse is a
+    crime.
+- **Food:** mutton, curds, fermented mare's milk. **No horse is eaten**, and no food is stored
+  for more than one season.
+- **Dress:** violet felt, and a halter-knot counting the circuits a person has walked. It records
+  no descent.
+
+## Organisation and places
+
+- **The Bearer.** Always a woman of the Carrier's line, chosen by the train's elders. She never
+  sleeps under a solid roof or stays two nights in one place, and in ritual she outranks the
+  monarch.
+- **The Walkers.** The Tent's attendants and guards. Noble children serve for a year.
+- **The Road-singers.** Keepers of the *Road-Book*. They are also news-carriers, arbiters of
+  pasture disputes, and in effect the realm's land registry.
+- **No temples.** The holy places are the **halts**: every camp ever made is marked by a numbered
+  cairn, so the meadows hold tens of thousands of them. Also holy: the crossing shrines, the Empty
+  Halt, and the Carrier's grave, whose site is secret and changes, because the body is moved.
+
+## Inner variety
+
+- **The Train** (orthodox): about 30,000 people following and serving the Tent at any time.
+- **The Settled Circuits** (townsfolk). Their motion is the twin-house year and the monthly Walk.
+- **The Far Circuit** (expansionists). The Tent should go everywhere, which has long justified
+  conquest. Today it is a party at court.
+- **The Road-Dreamers** (mystics). They walk sleepless until they see the Mother beside them, an
+  old woman with a long cord. This is uncannily true.
+- **The Iron Circuit** (modern reform). The Tent should travel by mana carriage to visit the
+  whole realm. Backed by the ministers and the mill towns, loathed by the herders.
+- **The Stillness** (heresy). The Mother is tired, and the Tent should stop and be buried in the
+  old east, "where she began". Persecuted, and growing.
+- **Blends:**
+  - On the green bank, families keep both faiths, a cord at the wrist and a felt tent under the
+    roof, and argue at every funeral over whether the dead are knotted or freed.
+  - The Mulpik use the halts as ledge-shrines.
+
+## Society and the state
+
+- **Nuhmise.** The crown's legitimacy rests on hosting the Tent, and a Bearer who refused to enter
+  the green capital would shake the throne. The Granary aristocracy sees the Tent as a stolen
+  relic carried by the conquerors' heirs.
+- **Pasture law.** Rights are counted by the Tent's past halts.
+- **Art:** felt appliqué, carved horse-gear, violet dye, the chanted *Road-Book*, and the lamp
+  processions of the Night-Walk, seen across the meadows as rivers of light.
+
+## The true layer
+
+- **The cord is a very old copy** from the Granary temple, not the Grandmother's own. Its worship
+  feeds the Granary-Mother's piece.
+- **That piece is under a slow double pull**: the Granary church pulls it toward grain, the Tent
+  toward a walker. It may split one day, like the Twice-Faced God of Fallen empire 5.
+- **The walking image matches her real forty years on foot**, so the Tent feeds the Grandmother's
+  oldest memories more strongly than any church.
+- **Nothing magical forces the Tent to move.** But if it stopped and its people despaired, the
+  Granary-Mother would lose a third of her feeding at once.
+
+---
+
 # The family's other religions
 
-Being redesigned from scratch, one at a time, for the author's review. Proposed next: **the
-Tent**, the faith of the violet half and the steppe conquerors' descendants.
+Being designed one at a time. Next: **the Cold Current**, coastal penitents (Nahkhē and human)
+who mourn the sea-goddess their ancestors had killed.
