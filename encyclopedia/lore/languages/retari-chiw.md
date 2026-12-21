@@ -447,6 +447,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *wekha* | cloth | \**weqa* | |
 | *tsīl* | rope | \**tsiʔl* | |
 | *dōn* | bell | \**tʼoʔn* | |
+| *bēn* | town | \**gʷeʔn* | Plural *bēnka* |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -468,6 +469,8 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *kēl* | gullet, swallower | \**kayl* | *Kēl* (the ocean) |
 | *tup* | hoof | \**tup* | *Tuphol* (hoof-kin) |
 | *dek* | horn | \**tʼekʷ* | Plural *dekka* |
+| *rān* | face; mask | \**raʔn* | Plural *rānka* |
+| *hōp* | back (of the body) | \**ħoʔp* | |
 
 ### Land, water and sky
 
@@ -515,6 +518,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *imël* | day (a full day and night) | \**ʔimel* | Plural *imëlka*; *imëltsi* (sub-day, a third of a day) |
 | *uzhi* | salt | \**ʔusi* | Spelled *usi* |
 | *duru* | road | \**tʼuru* | |
+| *mēr* | track, trail, wake | \**meʔr* | |
 
 ### Plants and animals
 
@@ -620,6 +624,9 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *rak* | answer | \**rak* | *rachin* (I answer); *riks* (answer) |
 | *rukh* | lie, deceive | \**ruq* | *rikhs* (lying); *rukhnu* (liar) |
 | *nal* | love, cherish | \**nal* | *nalin* (I love); *nils* (love); *nalnu* (lover) |
+| *hēm* | meet | \**xeʔm* | *hīms* (meeting); *hēmar* (met) |
+| *lēp* | lend; a loan | \**leʔp* | *līps* (lending) |
+| *wel* | turn | \**wel* | *wils* (a turning) |
 
 ### Grammatical endings
 
