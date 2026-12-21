@@ -120,11 +120,13 @@ On this view the legend reflects common human fears about pride and knowledge, a
 easily because it supports the authority of priesthoods.
 
 **Why the gods' testimony is not accepted.** Several powers answer questions about the
-Gnosiclysm, and some recall it in detail. The academies do not accept this as evidence.
-Under the Template Law (see [[cosmology]]), a power's face is shaped by what its worshippers
-believe, so a god that "remembers" the Gnosiclysm may only be repeating the legend its
-priests tell. Divine testimony on the subject is treated as contaminated, and the motif view
-has never had to answer it.
+Gnosiclysm, and some recall it in detail. The academies do not accept this as evidence. Long
+experience of oracles shows that a god's answers echo what its temple teaches: gods asked
+about the same event at temples that tell different legends give the temples' different
+versions back. A god that "remembers" the Gnosiclysm may therefore only be repeating the
+legend its priests tell. Divine testimony on the subject is treated as tainted by its own
+cult, and the motif view has never had to answer it. (In truth the echo is real, but it lies
+in the god's face, not in its oldest memories; see [[cosmology]].)
 
 **The historical view.** A minority argue that the legend records a real catastrophe. They
 point to the consistency of the core elements across distant cultures, to the unusual details
