@@ -11,6 +11,18 @@ the terms built on it change with it.*
 
 ---
 
+## Decisions (the author, 2026-12-21)
+
+The recommended choices are approved, and the Part 2 names are approved with them:
+1. Head word: *lakhu*.
+2. Church: *sota*.
+3. Granary-Mother: *Jenchena*.
+4. The Tent: *Hurizëta*.
+5. The Mothers' Faith: *Chenāri Lakhu*.
+
+The new roots *lakhu*, *ruzhi*, *sul* and *kol*, and *chena*, *sēm* and *nem* from the sacred-history
+names, are now in the Retachiw dictionary.
+
 ## Part 1. Classification terms
 
 ### The core set: *lakhu* and its levels
@@ -170,7 +182,7 @@ as \**sulinwë*; like *Retnwë*, the name is a learned formation.
 
 ---
 
-## New roots (for the dictionary once approved; not added yet)
+## New roots (added to the dictionary on approval)
 
 | Root | Meaning | Proto-form | Derivation | Principal forms |
 |---|---|---|---|---|

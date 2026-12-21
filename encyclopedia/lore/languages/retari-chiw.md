@@ -426,6 +426,11 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *uza* | memory | \**ʔusa* | |
 | *kos* | rage, wrath | \**qʼos* | |
 | *dū* | silence | \**tʼuʔ* | |
+| *chena* | mother | \**qʼena* | Anim.; plural *chenā* |
+| *sēm* | grave, burial mound | \**seʔm* | *harsēm* (godfall) |
+| *lakhu* | rite, worship; (learned) a religion | \**laqu* | *lakhuwan* (religious family), *lakhutsi* (sect), *lakhurits* (study of religion) |
+| *ruzhi* | cord | \**rusi* | Spelled *rusi* |
+| *kol* | ring, round, circuit | \**kʷol* | |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -571,6 +576,8 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *tsom* | pity, spare | \**tsom* | *tsims* (mercy) |
 | *tsō* | end, cease | \**tsoħ* | *tsohin* (I end), like *lahin*; *tsōnu* (ending) |
 | *gap* | hunt | \**kʼap* | *gafin* (I hunt) |
+| *nem* | leave, abandon | \**nem* | *nims* (abandonment); *nemar* (abandoned); *nemhol* (monastic order) |
+| *sul* | follow, go behind | \**sul* | *shils* (following); *sulnu* (follower) |
 
 ### Grammatical endings
 
