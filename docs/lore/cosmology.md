@@ -4,9 +4,13 @@
 > article `encyclopedia/world/cosmology.md` is built from this text. Map-relevant
 > consequences are summarised in `PLAN.md` → "Magic as a geographic sphere".
 
-This article describes the nature of the world: the substrate that underlies matter, mana and its relation to ordinary energy, patterns, life and death, persistence after death, the powers, and magic. Its final section describes thaumaturgy, the scholarly discipline that studies these things.
+This article describes the nature of the world: the substrate that underlies matter, mana and its relation to ordinary energy, patterns, life and death, persistence after death, the powers, and magic. Its final section describes thaumaturgy, the scholarly discipline that studies magic, and how much of this it knows.
 
-**Canon note.** The article states how the world actually works. Where scholars in the world are mistaken, disagree, or do not know, the text says so. Laws are given in the form scholars use. Their names here are descriptive; most are also known by the names of the scholars credited with them, which differ between scholarly traditions. Symbols are listed in the appendix.
+**Canon note.** Sections 1 to 12 state how the world actually works. **Nobody in the world knows this.** No religion, state or ordinary person explains the world in these terms. Every people has its own explanations, in terms of gods, spirits, ancestors, luck, purity, sin or law, and many of them have discovered true effects by practice while explaining them in their own way.
+
+Within the world, the substrate-and-pattern model described here is held by **a minority of thaumaturgical scholars**. They consider it the best available explanation, and it is contested both inside the academies and outside them. The laws are given in the form that this school uses, where it has stated them at all. Several of them, especially those on persistence, ascension and powers (sections 4 to 7), are hypotheses even within the school, or are not known in the world at all. Their names here are descriptive. Symbols are listed in the appendix.
+
+Mana itself has been understood well enough for practical use only recently. The measurements that made **mana-based industry** possible date from about the last hundred years (see section 13, History).
 
 ---
 
@@ -484,7 +488,7 @@ There is no universal way of practising magic. Each culture works through its ow
 
 The discipline has two main branches.
 
-**Quantitative thaumaturgy** studies the general laws of magic, stated mathematically. It covers substrate theory, mana theory, pattern theory (including the persistence of the dead and the nature of powers), and operational theory, the costs and limits of the six operations. Its laws are given in sections 2 to 12 of this article.
+**Quantitative thaumaturgy** studies the general laws of magic, stated mathematically. It is young: most of it dates from the last two centuries, and its central result, the Law of Equivalence, from about a century ago. Its best-established part is mana theory and the costs of workings, which made mana-based industry possible. Its more ambitious part is the substrate-and-pattern model: the claim that matter, life, magic, the dead and the powers are all patterns in one underlying substrate. A minority of thaumaturgists, mostly in a few academies, hold this model. Many colleagues regard it as an elegant overreach, and religious authorities almost everywhere reject it or have never heard of it. The true laws, which this school has only partly found, are given in sections 2 to 12 of this article.
 
 **Qualitative thaumaturgy** studies particular kinds of patterns, workings, materials, and traditions, and how to identify, combine, and use them. It is the older and larger branch, and it produces most of the knowledge that practitioners and artificers use. Its relationship to quantitative thaumaturgy is similar to the relationship between the study of particular substances and reactions and the study of the general laws of energy and rates that govern them.
 
@@ -502,11 +506,11 @@ Thaumaturgy combines several methods:
 Mana cannot be observed directly, so it is measured through its effects. Comparing traditions required units based on workings that every tradition can perform, so that results from a song-mage, a name-carver and a trance healer could be set side by side. The academies chose two such workings: warming water, which every culture does for cooking, washing or tea, and closing a cut, which every healing tradition knows. The resulting units are now standard across the academies of both continents. Their names are learned compounds in Retachiw, the academies' shared language.
 
 - **The hirhap** ("warm-water," from *hir*, warm, and *hap*, water) is the unit of mana and energy. It was defined as the mana that warms one standard cup of water from the temperature of melting ice to blood warmth, corrected for the efficiency of the tradition performing the working. After the Law of Equivalence was established, the hirhap was recognised as a unit of energy like any other. It is a small amount, about the energy in a bite of bread.
-- **The chirsokh** ("healing-cut," from *chirs*, healing, and *okh*, cut) is the unit of pattern size. It is the amount of organisation restored in closing a standard cut: a clean cut through the skin, one thumb-width long, closed slowly enough that speed adds no cost. Pattern sizes of wards, wounds, bodies and remnants are all given in chirsokh.
+- **The chirsokh** ("healing-cut," from *chirs*, healing, and *okh*, cut) began as a healers' unit of work: the effort of closing a standard cut, a clean cut through the skin one thumb-width long, closed slowly enough that speed adds no cost. Healers used it to compare cures. The pattern school reinterprets it as a unit of "pattern size" and gives the sizes of wards, wounds and bodies in it. Outside that school it remains a healers' and ward-makers' measure of effort.
 
-The two units are linked by the Law of Least Cost. Under the standard agitation of the calibration hall where the units were fixed, imposing one chirsokh costs at least about half a hirhap. On quieter ground it costs less, and on agitated ground more.
+The pattern school links the two units by its Law of Least Cost. Under the standard agitation of the calibration hall where the units were fixed, imposing one chirsokh costs at least about half a hirhap. On quieter ground it costs less, and on agitated ground more.
 
-Substrate agitation is measured indirectly, usually from the rate at which a standard impressed pattern decays at a given place. Substrate density is inferred from agitation through the Density Relation. Mana potential is measured with instruments that register the direction and strength of mana flow.
+Mana potential is measured with instruments that register the direction and strength of mana flow. They are less than a century old, and the mills depend on them. What the pattern school calls substrate agitation is measured indirectly, from how fast a standard ward fades at a given place. Its "substrate density" is an inference from that, and only adherents of the model use the term.
 
 #### Practitioners and theorists
 
@@ -524,7 +528,7 @@ This field describes and classifies magical traditions. It records each traditio
 
 #### Pattern morphology
 
-This field describes and classifies kinds of patterns: living patterns, remnants, powers, impressed patterns, the patterns of places, and the patterns of recurring processes. Each kind has characteristic features that a skilled reader can recognise, and the field produces keys for identifying them.
+This field exists only within the pattern school. It describes and classifies what the school takes to be kinds of patterns: living patterns, remnants, powers, impressed patterns, the patterns of places, and the patterns of recurring processes. Each kind has characteristic features that a skilled reader can recognise, and the field produces keys for identifying them.
 
 Because the substrate has no categories of its own, every classification is imposed by the scholars who make it. Several rival systems are in use, each suited to different purposes, and debates between them are long-running. Most scholars accept that no system is correct in any absolute sense.
 
@@ -560,7 +564,7 @@ This field surveys and describes regions according to their substrate density, a
 
 #### Study of remnants and powers
 
-This field studies the behaviour of remnants and powers: how they respond to ritual, offerings, and attention, how they change over time, and how they interact with one another. It is a sensitive field, since its findings often contradict religious teaching, and much of it is carried out by scholars working within religious institutions or with their permission.
+This is the smallest and most contested field. A handful of scholars try to describe how the dead and the powers respond to ritual, offerings and worship, and how they change over time. They cannot measure a god. Their evidence is mostly comparative: temple records, the histories of cults, the ledgers of oracles, and testimony. The conclusion of the pattern school, that gods are sustained patterns shaped by their worshippers, is a theory. Most scholars think it unproven, and every major religion that knows of it considers it false or blasphemous. Much of the field's work is done by scholars working inside religious institutions, who frame it in their own theology.
 
 #### Medical thaumaturgy
 
@@ -578,8 +582,8 @@ The two branches have a long rivalry. Quantitative thaumaturgists have often dis
 
 Several regularities are well established but not explained:
 
-- **The Eclipse Correlation.** Substrate agitation rises briefly during eclipses, by an amount that depends on how complete the eclipse is. It was discovered by astronomers rather than thaumaturgists and is one of the major unsolved problems of the field.
-- **The Horizon Rule.** The accuracy of divination falls roughly exponentially with how far into the future it reaches, `accuracy ∝ e^(−t / τ_c)`. The time constant `τ_c` varies between traditions and between places, for reasons that are not understood.
+- **The Eclipse Correlation.** Wards fade faster, and mana instruments register disturbance, during eclipses, by an amount that depends on how complete the eclipse is. It was discovered by astronomers rather than thaumaturgists and is one of the major unsolved problems of the field.
+- **The Horizon Rule.** Diviners in many traditions have long known in their own terms that readings blur with distance in time. Scholars have formalised this: the accuracy of divination falls roughly exponentially with how far into the future it reaches, `accuracy ∝ e^(−t / τ_c)`. The time constant `τ_c` varies between traditions and between places, for reasons that are not understood.
 - **The Principle of Traditions.** Every magical tradition studied so far uses the same six operations, but each tradition's efficiency at each operation varies widely. This is the central finding of comparative thaumaturgy. Why the substrate responds to such different methods, and why each method suits some operations better than others, is an open question.
 - **The nature of the substrate.** Why the substrate exists, why its density varies, and why the substrate constant has the value it does are unknown.
 - **The converter problem.** Why only living patterns and powers can convert material energy into mana is unknown.
@@ -595,19 +599,19 @@ For most of history, magic was studied only within individual traditions, as a b
 
 #### Comparison and measurement
 
-Thaumaturgy as a discipline began when scholars in large, literate societies began collecting and comparing the practices of many traditions. This required translation, travel, and institutions able to support long-term research. The first standardised units of mana, the first maps of substrate density, and the Dissolution Law came from this period. Much of this work is credited to a major civilization during its scientific golden age.
+Thaumaturgy as a discipline began when scholars in large, literate societies began collecting and comparing the practices of many traditions. This required translation, travel, and institutions able to support long-term research: the academies revived about 900 years ago, with Classical Retachiw as their shared language. For most of the following centuries, the work was comparative and descriptive: tables of traditions, correspondences and materials. The first standardised units, the first surveys of mana-rich and drained ground, and the empirical rule now called the Dissolution Law (that wards and enchantments fade at a regular, datable rate) came from this long period. Much of it is credited to one major civilization's scientific golden age.
 
 #### The unification
 
-The Law of Equivalence was established by experiments showing that a given amount of mana always produced the same amount of heat or mechanical work, whatever tradition performed the working. It is credited to scholars of one of the great academies, though a rival civilization claims priority for parts of it, and the question remains disputed.
+The Law of Equivalence, about a century ago, was established by experiments showing that a given amount of mana always produced the same amount of heat or mechanical work, whatever tradition performed the working. It is credited to scholars of one of the great academies, though a rival civilization claims priority for parts of it, and the question remains disputed.
 
-The unification transformed the field. It allowed the substrate constant to be measured, made the Law of Least Cost and the Maintenance Law possible, gave artificery a theoretical basis, and led to the prediction of the Matter Barrier. It also changed the qualitative branch, as many older rules and tables were reinterpreted in terms of energy and cost, and some were shown to be wrong.
+The unification transformed the field, and the world. It gave artificery a theoretical basis, and within a few decades it led to the first mana mills and the start of mana-based industry. It also produced the substrate-and-pattern model. Its proponents derived the Law of Least Cost and the Maintenance Law, claimed to have measured a substrate constant, and predicted the Matter Barrier. The mills' success lent the model prestige, but most of its wider claims remain disputed. It also changed the qualitative branch, as many older rules and tables were reinterpreted in terms of energy and cost, and some were shown to be wrong.
 
 #### The Rewriting Theorem
 
-An early result of pattern theory, the Rewriting Theorem, held that every sustained pattern is replaced by its worshippers' beliefs at the rate it would otherwise dissolve, `f(t) = e^(−r·t)`, so that an ancient power would keep nothing of its origin. It fitted studies of young cults and ancestor spirits, and several priesthoods condemned it. Some scholars associated with it were persecuted.
+An early, notorious proposal of the pattern school, the Rewriting Theorem, held that every sustained pattern is replaced by its worshippers' beliefs at the rate it would otherwise dissolve, `f(t) = e^(−r·t)`, so that an ancient power would keep nothing of its origin. It fitted studies of young cults and ancestor spirits, and several priesthoods condemned it. Some scholars associated with it were persecuted.
 
-The theorem was later shown to hold only for patterns without a core and for powers too weak to shape their own repair. The evidence came from powers that recalled events far older than any of their worship, including powers that answer in dead languages. It was replaced by the Template Law. Priesthoods often cite its overthrow as a vindication, though the Template Law also implies that the face a power shows its worshippers is largely their own making.
+The theorem was later abandoned even by most of the school, because of reports of powers that recalled events far older than any of their worship, including powers that answer in dead languages. A few of its scholars proposed in its place what this article calls the Template Law. Within the world it is a speculative hypothesis, discussed in a small literature and unknown to almost everyone else. The few priesthoods that heard of the Rewriting Theorem cite its abandonment as a vindication.
 
 #### After the unification
 
