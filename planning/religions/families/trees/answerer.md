@@ -50,14 +50,14 @@ first religion run) is withdrawn.
   empire was famous for justice: its law codes, roads and records.
 - **About 4,000 years ago: *Rahëri Retar* (the Horse Verdict).** The court judged the horse-powers
   of the northern steppe to be false witnesses in a boundary case. A steppe host allied to the
-  empire carried out the verdict by burning their shrines and pastures, and made the Ember Steppe.
+  empire carried out the verdict by burning their shrines and pastures, and made *Hurhit* (the Ember Steppe, "fire-grass").
   It was the first god ever executed by verdict. The steppe herds that fled drifted south over the
   centuries; their descendants are the Hittup.
 - **About 3,000 years ago: *Henuri Riks*.** The last great emperor asked the court a private
   question: *Nari seli nari ni?* "Is my heir my son?" He was warned that *Shimkhër* cannot refuse
   and cannot lie. The answer was *no*. The heir was executed, the empress killed herself, three
   claimants went to war, and within a generation the empire was gone.
-- ***Nodar Hufa*** (the Closed Door). Since then no *Khemri Shimtër* hears any question from a
+- ***Nodar Hufa*** (the Closed Door). Since then no *khemshimtër* (lake court) hears any question from a
   ruler.
 
 ## The root: *Khemri Yims* (the Covenant of the Lake)
@@ -232,7 +232,7 @@ person lives on as their true words. So the question came quickly: can the dead 
 - **The case is real.** The faith teaches that the world is a case being heard. It is.
   - The oldest roll in *Nodar Khelan* is not testimony. It is a complaint, ***Khomniks***, filed in
     proper form by the fugitive scholars 20,000 years ago against *Lū Sipsëka* of *Harëri Yims* (the
-    Oath of the gods). The charge is that *Tsips* (the Custody; keeping the world ignorant for its
+    Oath of the gods). The charge is that *Lūri Tsips* (the Custody, "the Ten's holding"; keeping the world ignorant for its
     own safety) was a greater crime than the catastrophe it answered.
   - It has never been heard, because a case must be moved by a proper party and the complainants are
     long dead. Their heirs would be the children marked by the cursed scholars, whom *Pumisotahol*

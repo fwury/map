@@ -206,7 +206,7 @@ What the daughters believe about her:
 - **The *Ruzhiretā*** (mystics). Every knot in the world is one word of a single sentence the
   *Chenā* are still speaking. They buy, beg and steal the cords of the dead to read them.
 - ***Okharnod*** (the last century; formerly written here as "the Reunion"). The four *Chenā* are
-  one cut cord, and a cut cord can be spliced. Joint pilgrimages and *yapruzhi* (four-coloured cords). Hated
+  one cut cord, and a cut cord can be spliced. Joint pilgrimages and *yapruzhika* (four-coloured cords). Hated
   by all four hierarchies. Its enemies call it a door held open for the foreign *Holsël*, with
   which it has nothing to do.
 - ***Tsunchena*** (about 150 years old).
@@ -295,7 +295,7 @@ Each church's ending has acquired a date, and the date is the same.
 - **The *Sēmchenari Sota*** moved first. Its *Gurnwë* preach that *Lomnu* wakes when the sun goes
   dark at noon. The *hufari pumika* are being repacked, and pilgrims are gathering at the grave
   hill years early. Two governments already treat this as a coming rising.
-- **The *Jenchenari Sota*** answered that *Mukimël* (the dark noon) is the hour of *Tsōnu Ips*. It is
+- **The *Jenchenari Sota*** answered that *Mul Imëlkap* (the dark noon) is the hour of *Tsōnu Ips*. It is
   stockpiling grain to feed every person in its lands on that day, and levying for it now.
 - **The *Ruzhichenari Sota*** is divided. The *Galsotaka* say no date can be set for *Kan Ruzhi*. The
   *Ruzhitsika* in the cities are tying a single public cord (*Kan Ruzhi*), one knot per household, to be
@@ -337,7 +337,7 @@ Each church's ending has acquired a date, and the date is the same.
 
 # 2. *Hurizëta* (the Tent) (approved, 2026-12-21)
 
-**About 25M believers.** The majority faith of the Violetleaf Meadows and the steppe border, and a
+**About 25M believers.** The majority faith of *Qilmaülmi* (the Violetleaf Meadows) and the steppe border, and a
 minority among green-half nobles close to the crown. Believers call themselves *Sulnwë* ("those who
 follow"). It is a daughter religion: steppe conquerors took *Orufira*'s cult over from the
 people they conquered.
@@ -368,7 +368,7 @@ the other's cord a copy.
     (fencing: enclosing land, hoarding pasture). The faithful scorn granaries.
   - Virtues: hospitality on the road, sharing pasture and water, keeping your place in the
     *Sulnuwan*, loyalty to the *Tsapnu* (the Bearer).
-- **Two colours.** The violet country is her chosen pasture, and the green is *Evar Dō* ("the fat country").
+- **Two colours.** *Lekhi Dō* (the violet country) is her chosen pasture, and the green is *Evar Dō* ("the fat country").
   Crossing the violet line needs a rite.
 - **The dead** *Mukri Gazhiwanwë bek* ("join the Herd") after about three generations: they become stars, or horses running
   free. What the faith remembers is **places**. The *Kolwatsi* (the *Road-Book*), its scripture, is a sung itinerary
@@ -436,7 +436,7 @@ the other's cord a copy.
 - ***Tsīs*** (the Stillness; heresy). The *Chena* is tired, and the *Hurizëta* should stop and be buried in the
   old east, "where she began". Persecuted, and growing.
 - **Blends:**
-  - On the green bank, families keep both faiths, a cord at the wrist and a felt tent under the
+  - In *Tsewi Dō* (the green country), families keep both faiths, a cord at the wrist and a felt tent under the
     roof, and argue at every funeral over whether the dead are knotted or freed.
   - The Mulpik use the *tsōtërka* as ledge-shrines.
 
