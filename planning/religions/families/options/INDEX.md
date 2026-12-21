@@ -129,3 +129,16 @@ All agents stopped at the 5-hour limit, and the partial files were committed as 
   - The Callers' Southern Hope: breathing the war dead's names at the Godfall would feed the young god the Coiled One is grooming (links to plot 11).
   - An eclipse rite.
   - Flags: the Bright Spring's location (1.8°N 113°E vs the skeleton's 9.2°N 102.8°W); the Coiled One's cult is shared with southeast-ekudo.
+
+## west-besado (Family 2 farmers, about 120M, plus the Family 15 steppe, about 30M; Fallen empires 2 and 5; the Twice-Faced God)
+- **A, the Shining + Each to Its Kind** (agent's pick): only others may call your thing holy ("naming in" and "naming out"); the god fell because each capital praised its own version. On the steppe, each being is measured only against its own kind. The Shining, the Spring's House, the Plain Speech (non-theistic), the Relighters.
+- **B, the Held Pair + the Two Grounds:** everyone is paired by lot with a lifelong partner from another village; gods are fed in pairs. True layer: chained gods all drain together.
+- **C, the Level Voice + the Seen Again:** gods are known by tone-melodies, and prayer is in a level voice; the fall was a sound change. On the steppe, gods can only be shown, never said, and the Witness Meadow replays extinct animals.
+- Flags:
+  - Fallen empire 5's capital is about 450 km from the Marked Field, so all three options add an upland second capital.
+  - Polity 25's shrine lies inside Polity 15.
+  - The caravan area owns Fallen empire 2's fall.
+  - B's Oruinkhē claim needs nonhuman-besado's agreement.
+
+## Cross-area note: faiths built on grammar or sound
+Grammar-rooted faiths now appear in SE Ēkudō A (noun tenses), interior E (imperfective naming), west-besado A and C, and SE Bēsadō A (evidential grammar). Sound and rhythm faiths appear in seas A, interior C and west C. Each is good alone; together they risk becoming a house style, so choose two or three at most.
