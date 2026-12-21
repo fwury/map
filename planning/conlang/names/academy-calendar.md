@@ -94,9 +94,57 @@ Imëlka***. Examples are *Dōkari Imël* (the Unknotted Day) and *Tekuri Imëlka
 the Unwedding). It replaces the earlier *X-ri Wim*. *Wim* (light) is kept only where a name
 really means light, such as *Wimtsit* (the bright well).
 
+## Divisions of the hour
+
+**Canon (author).** The academy divides the hour by a sequence of primes: by 2, then 3, 5, 7, 11
+and 13. The academy chose the scheme as "harmonious" with its numbers (it also has 5-day weeks,
+7-week months and 11-month years), and ordinary people complain about the conversions. All six
+units are defined and appear in older scholarly writing; three are in use today.
+
+**Formation.** Each unit is the numeral of its prime + *okh* (cut), as a learned compound: "the
+X-cut". A unit is named after the prime it divides by, not after its size. The scholars call the
+whole scheme ***Tsukhri Okhka***, "the cuts of the hour". In counting, a unit takes the
+inanimate plural *-ka*, which a bare numeral never does: *tsun lūkanka* is "five elevenths", not
+"fifty-one".
+
+| Step | Divides by | Size | Form | English label | Earth equivalent | Status |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 1/2 hour | ***rōokh*** | the second | 125 minutes | older writing |
+| 2 | 3 | 1/6 hour | ***mōsokh*** | the third | about 42 minutes | older writing |
+| 3 | 5 | 1/30 hour | ***tsunokh***; everyday ***okh*** | the fifth | about 8.3 minutes | **in use** |
+| 4 | 7 (*tsun rō*) | 1/210 hour | ***tsunrōokh*** | the seventh | about 71 seconds | older writing |
+| 5 | 11 (*lū kan*) | 1/2,310 hour | ***lūkanokh***; everyday ***lūkan*** | the eleventh | about 6.5 seconds | **in use** |
+| 6 | 13 (*lū mōs*) | 1/30,030 hour | ***lūmōsokh***; in the laboratory ***lūmōs*** | the thirteenth | about 0.5 seconds | **in use** in precise experiments (optics, mechanics, applied thaumaturgy) |
+
+- **Everyday short forms.** *Okh* is simply "a cut", the commonest small unit, the way people say
+  "a minute". *Lūkan* and *lūmōs* drop the *-okh*. Their plurals (*lūkanka*, *lūmōska*) keep them
+  apart from the numerals 11 and 13.
+- **The English label of the smallest unit** is "the thirteenth", by the pattern. The religions
+  session's working label "the thirtieth" would be confused with the fifth, which is 1/30 of an
+  hour, so the thirteenth is recommended.
+- **How a precise time is written.** Give the sub-day and hour, then the units in use, largest
+  first. The fields are mixed-radix: fifths run from 0 to 29, elevenths within a fifth from 0 to
+  76, and thirteenths within an eleventh from 0 to 12. For example, **Duk 2 · 14 · 53 · 9** is
+  "the second hour of the evening, 14 fifths, 53 elevenths, 9 thirteenths". A laboratory record
+  gives all three; a letter usually stops at the fifth (**Duk 2 · 14**).
+
+### The Berkapkhē horn-hours
+
+The Berkapkhē divide daylight into eight "horns", and the Horn Faith's hour-horn (*tsukhdek*)
+sounds at each. The academies call each one a ***dektsukh***, "horn-hour", the mirror of
+*tsukhdek*. The whole division is ***Tsun Mōs Dektsukhka***, "the eight horn-hours". Because
+daylight varies with the season and the latitude, a *dektsukh* has no fixed length, and the
+academies never convert it to their own hours. The Berkapkhē native term will be given with the
+language later.
+
 ## Flags
 
 - *imël* / *imëltsi*: a deliberate pair, day and sub-day.
+- *okh* (cut) is now also the everyday "fifth" of an hour. Its other uses (a wound; the
+  Cutting; the Horn Faith's notch; the Confluence's parting of gods) are all "a cut", so the
+  sense is the same.
+- *tsukhdek* (the hour-horn, the instrument) / *dektsukh* (the horn-hour, the time): mirror
+  compounds on purpose.
 - *tsukh* now has two senses: "count", and "hour" in the calendar. *Tsukhrits* (mathematics),
   *Ruzhitsukh* (the Knotting) and *Dukri Tsukh* (the Exemplars' evening reckoning) keep their
   meanings. The last also reads "the evening hour", which suits it.
