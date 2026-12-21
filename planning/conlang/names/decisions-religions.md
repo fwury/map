@@ -36,3 +36,7 @@ All pending (†) roots used in these files are approved.
 ## sacred-history-names.md
 All forms approved with the conlang session's recommendations, including its picks for the Heaped
 Sea and the tenth age; replace *Retāri Jips* with a form that does not look like a slur.
+
+## feud-family-names.md
+1. The Arriving One (the Monsoon): *Dirnuhar*, to keep it apart from the One Judge's Returners
+   (*Dirnwë*).
