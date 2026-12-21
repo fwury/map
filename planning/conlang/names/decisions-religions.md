@@ -56,3 +56,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 
 ## Other (2026-12-22)
 - The pattern school: *Pilsjila*.
+
+## shown-names.md (2026-12-22)
+1. The Rope god gets its own root, apart from *ruzhi* (the Mothers' cord).
+2. The towns' altered Door sign is *Mitsar Hufa* ("the restrained Door"), kept apart from the
+   Lake Courts' *Nodar Hufa*. The echo of the *Mits'hol* is intended and unexplained in-world.
+3. All other forms accepted as recommended.
