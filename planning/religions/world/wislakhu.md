@@ -1,6 +1,6 @@
 # *Wīslakhu* (the Ending)
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md`.
 
 **Kind:** a single tradition with branches, not a family. Non-theistic: it neither worships the
