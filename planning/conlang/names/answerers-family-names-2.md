@@ -47,7 +47,7 @@ The Mound-Mother's *Sēmchenari Jirs* (her Waking, in the Grandmother's family) 
 
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
-| the Ferrymen (the Ending's order that offers release to gods) | ***Hattsapnwë***; the order ***Hattsapnwëri Hol*** | boat-keepers | *hat* (boat) + *tsapnu*. It does not depend on the Ending's name: with *Tsōnu* or with *Wīslakhu* the order is *Tsōnuri Hattsapnwë* or *Wīslakhuri Hattsapnwë* |
+| the Ferrymen (the Ending's order that offers release to gods) | ***Hattsapnwë***; the order ***Hattsapnwëri Hol*** | boat-keepers | *hat* (boat) + *tsapnu*. In full, as the Ending's order, ***Wīslakhuri Hattsapnwë*** (the Ending is *Wīslakhu*, decided 2026-12-22) |
 | the Long Eclipse | ***Lam Mukimël*** | | Reused from the Feud |
 | the dark noon | ***Mul Imëlkap*** | the dark day-top | *imëlkap* (noon, "the top of the day"): *imël* + *kap* |
 
@@ -62,7 +62,7 @@ The Mound-Mother's *Sēmchenari Jirs* (her Waking, in the Grandmother's family) 
 
 ## Open choices
 
-None. The Ferrymen's form is chosen to work with either name for the Ending.
+None.
 
 ## Counts
 

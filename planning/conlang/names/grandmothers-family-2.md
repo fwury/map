@@ -4,14 +4,36 @@
 2026-12-22), and the top-level names of two world religions from `options/IDEAS-3.md`. The
 conventions are those of `grandmothers-family.md`. A final section, "Remaining terms", names every
 term in `mothers.md` that still had no Retachiw form, so that the English working names can be
-dropped. No new roots were needed. The recommendations below are for the religions session to
-confirm.*
+dropped. One root was added by the decisions (*tsewi*, green). The religions session's
+decisions are folded in below.*
+
+## Decisions (religions session, 2026-12-22)
+
+Recorded in `decisions-religions.md`. These are now the main forms throughout this file.
+
+1. **The Reunion** is ***Holsël***.
+2. **The Ending** is ***Wīslakhu***, "the religion of loosening": *wīs* (loosening, the verbal
+   noun of *wā*) + *lakhu*.
+   - An adherent is ***wānu***, plural ***wānwë***, "one who loosens", the participle of *wā*.
+     The Unknotters, the Ending's eastern branch, are already *Ruzhiwānwë*, "cord-loosers", so the
+     two names now agree.
+   - The Ending-houses are ***wīssotaka***, confirming the religions session's form: *wīs* +
+     *sota* + plural, a learned compound with only two consonants together (*s-s*), so no *ë* is
+     needed.
+   - *Tsōnu* is no longer used for the Ending. *Tsōnu Har* (the Ending God), *Tsōnu Or*,
+     *Tsōnu Muk* and *Tsōnu Rukh* are separate names and stay.
+3. **The Splice** (the movement) is ***Okharnod***, "the binding of the cut". ***Yapruzhi***,
+   "the four-cord", stays as the name of its four-coloured cord.
+4. **Green** gets a root, ***tsewi*** (\**tsewi*; no sound change applies: change 7 touches only
+   *e* after the first syllable, and change 9 leaves *ts* alone). It is now in the dictionary. Its
+   main use is the green half of Nuhmise, ***Tsewi Dō***, "the green land", the pair to the violet
+   *Lekhi Dō*. It also gives the green bank of the Tent's blends and the green capital.
 
 ## Changes to earlier forms
 
-- **The Splice** takes over ***Yapruzhi***, "the four-cord", the form given earlier to the
-  in-family "Reunion". It still fits: the movement splices four cut cords, and its members wear
-  four-coloured cords. The world religion "the Reunion" gets its own name, *Holsël* (below).
+- **The Splice** was first given ***Yapruzhi***, the form used earlier for the in-family
+  "Reunion". It is now ***Okharnod*** (decision 3), and *Yapruzhi* names its four-coloured cord.
+  The world religion "the Reunion" has its own name, *Holsël* (below).
 - **The Unknotters** become ***Ruzhiwānwë***, "cord-untiers", from *wā* (loosen, untie) with the
   active participle: \**weħ-nu* > *wānu*. The revised text is explicit: "They never cut: they
   untie." The earlier ***Ruzhiokhnwë***, "cord-cutters", is kept only as the churches' slander.
@@ -24,13 +46,13 @@ confirm.*
 | **the Reunion** (the religion of the Charnel Terraces) | ***Holsël*** | together, "with the kin" | The old comitative adverb (*hol* + the fossil *-sël*) used as a name: "No one is lost", all are with their kin. It is a fossil form, and so distinct from every other name. In full *Holsëlri Lakhu* |
 | its Fetchers (clergy who hear the dying consent) | ***Dopnwë*** | takers | *dop* (take). They take the consent and the soul; the churches read the same word as "thieves" |
 | the Terraces (the Charnel Terraces) | ***Sēmdirka*** | the grave-steps | *sēm* (grave) + *dirka* (feet, steps), the pattern of *Retdirka* and *Noddirka* |
-| **the Ending** (the liberation religion) | ***Tsōnu*** | the Ending | The active participle of *tsō* (end, cease). It links the religion to *Tsōnu Har*, the Ending God, whose self-dissolution is its scandal. In full *Tsōnuri Lakhu*. It feeds Forgetting, *Liksëhar* |
-| an adherent ("Ender") | ***tsōnu***, plural ***Tsōnwë*** | one who ends | The same word, as a person |
-| the Ending-houses | ***tsōnusotaka*** | ending-houses | |
+| **the Ending** (the liberation religion) | ***Wīslakhu*** | the religion of loosening | *wīs* (loosening) + *lakhu*. It feeds Forgetting, *Liksëhar*. Decided; the first proposal, *Tsōnu*, is withdrawn |
+| an adherent ("Ender") | ***wānu***, plural ***wānwë*** | one who loosens | Active participle of *wā* |
+| the Ending-houses | ***wīssotaka*** | loosening-houses | |
 
-*Tsōnu* names both the religion and its adherent. Retachiw context separates them (the religion
-takes *lakhu* in classification). The other candidate, the verbal noun *tsīs*, is already the
-Tent's heresy the Stillness, and *wīs* (loosening) is the Gnosiclysm's Loosening.
+*Wīs* also names the Gnosiclysm's Loosening (*Wīs*, *Tsotkari Wīs*). The compound *Wīslakhu*
+keeps the religion apart from the event, and the echo is apt: both are about things coming
+undone.
 
 ## The new terms
 
@@ -103,7 +125,7 @@ Every term in `mothers.md` that had no Retachiw form in `grandmothers-family.md`
 | the royal Progress | ***Henuri Kol*** | the king's circuit | |
 | the Choosing of a new Bearer | ***Tsapnudop*** | the taking of a Holder | |
 | the crossing shrines | ***lekhibikstërka*** | Crossing-places | |
-| the fat country (the green bank) | ***Evar Dō*** | the eaten land | |
+| the fat country (the green bank) | ***Evar Dō*** | the eaten land | The Tent's insult for the green half, plainly ***Tsewi Dō*** (green land) |
 | sin: straying | ***kolnems*** | circuit-leaving | |
 | sin: fencing | ***dōtsap*** | land-holding | |
 | "join the Herd" | ***Mukri Gazhiwanwë bek*** | go to the Night-Herd | It avoids bare *Gazhiwan*, the herd-migration power of the sacred history |
@@ -115,7 +137,7 @@ Every term in `mothers.md` that had no Retachiw form in `grandmothers-family.md`
 | the cold dive | ***yaknah*** | cold-swimming | |
 | the Warm Tide watch | ***Hir Nērri Tsukh*** | the count of the Warm Tide | |
 | the edge-cairns | ***taltsuzaka*** | stone towers | |
-| the houses on the dead coast (event) | ***Dū Dōri Tsōnusotaka*** | the Ending-houses of the silent land | |
+| the houses on the dead coast (event) | ***Dū Dōri Wīssotaka*** | the Ending-houses of the silent land | |
 | **The Exemplars** | | | |
 | the Conduct (their name for their tradition) | ***Sangk*** | the work | The *Conduct* (the book) stays *Sangkëjits* |
 | the case (moral dilemma, art form) | ***nikstsi*** | little question | |
@@ -132,25 +154,35 @@ Every term in `mothers.md` that had no Retachiw form in `grandmothers-family.md`
 
 - *Holsël* (the Reunion) is the existing adverb "together". A sentence that uses the adverb reads
   plainly by context. Accepted.
-- *Tsōnu* (the Ending) / *Tsōnu Har* (the Ending God) / *tsōnu* (ending) as in *Tsōnu Muk*: the
-  same participle on purpose.
+- *Wīslakhu* (the Ending) / *Wīs* (the Gnosiclysm's Loosening) / *Ruzhiri Wīs* (the Untying) /
+  *Oruwīs* (the Release): one verbal noun on purpose. The Ending and the Unknotters loosen; the
+  Loosening is matter coming undone.
+- *wānwë* (Enders) / *Ruzhiwānwë* (the Unknotters): the eastern branch shares the word.
+- *Okharnod* (the Splice) / *Nodokh* (the Confluence's Unwedding): mirror compounds in
+  different families. Accepted.
+- *tsewi* (green) / *tsewa*-: no clash in the dictionary.
 - *Dopnwë* (the Fetchers) / *Sotadopnwë* (the Exemplars' self-name): both "takers". The
   Exemplars' Fulfilment party would like the echo; the Counterfeit party would not.
 - *Lāhol* / *Rukhhol*: a deliberate pair.
 - *Kan Ruzhi* now names both the Last Knot and the Short Cords' public cord, as the text intends.
 
-## Recommendations for the religions session
+## Recommendations for the religions session (decided; see Decisions)
 
 1. **The Reunion:** *Holsël* (recommended). The alternative is *Sēmdirkari Lakhu*, "the religion
    of the Terraces", which is plainer but names the place, not the faith.
-2. **The Ending:** *Tsōnu* (recommended), with the link to *Tsōnu Har*.
-3. **The Splice:** keep *Yapruzhi* (recommended). The alternative is *Okharnod*, "the binding of
-   the cut", which describes the splice more literally.
-4. **Green.** There is still no root for "green" (the other colour of Nuhmise). "The fat country"
-   is rendered without it. Coin one if the green half needs a name.
+2. **The Ending:** *Tsōnu* was recommended; the session chose *Wīslakhu*.
+3. **The Splice:** *Yapruzhi* was recommended; the session chose *Okharnod*, "the binding of the
+   cut", and kept *Yapruzhi* for the cord.
+4. **Green:** decided. The new root *tsewi* is coined (see Decisions).
+
+## New root (approved; added to the dictionary)
+
+| Root | Meaning | Proto-form | Derivation |
+|---|---|---|---|
+| *tsewi* | green | \**tsewi* | none |
 
 ## Counts
 
 - New terms: about 35.
 - Remaining terms: about 50.
-- New roots: none.
+- New roots: 1 (*tsewi*, green, from the decisions).

@@ -553,6 +553,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *rō* | two | \**raw* | |
 | *mōs* | three | \**moʔs* | |
 | *teku* | nine | \**teqʼu* | |
+| *tsewi* | green | \**tsewi* | |
 
 ### Verbs
 
