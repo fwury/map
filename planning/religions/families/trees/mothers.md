@@ -14,6 +14,22 @@ language).
 Polities 1 (Nuhmise), 18, 23, 38, 78 and 16. Followers will be redistributed once all the
 family's religions are set.
 
+## Retachiw scholarly names (approved, 2026-12-21)
+
+See `planning/conlang/names/religion-terms.md` for the level words (*lakhuwan* family, *lakhu*
+religion, *sota* church, and so on).
+
+| Working name | Retachiw |
+|---|---|
+| The Grandmother's family | *Orufirari Lakhuwan* |
+| The Grandmother | *Orufira* |
+| The Mothers' Faith ("the Cord") | *Chenāri Lakhu* (*Ruzhi*) |
+| Cord-Mother | *Ruzhichena* |
+| Granary-Mother | *Jenchena* |
+| Heron-Mother | *Khempikchena* |
+| Mound-Mother | *Sēmchena* (*sēm* means both mound and grave) |
+| The Tent | *Hurizëta*; its followers *Sulnwë*; its circuit *Hurizëtari Kol* |
+
 ## The Grandmother (approved)
 
 The full true story is in `sacred-history/skeleton.md`, event 5. In short:
