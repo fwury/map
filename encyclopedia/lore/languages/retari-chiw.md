@@ -448,6 +448,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *tsīl* | rope | \**tsiʔl* | |
 | *dōn* | bell | \**tʼoʔn* | |
 | *bēn* | town | \**gʷeʔn* | Plural *bēnka* |
+| *wōn* | home | \**wawn* | |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -627,6 +628,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *hēm* | meet | \**xeʔm* | *hīms* (meeting); *hēmar* (met) |
 | *lēp* | lend; a loan | \**leʔp* | *līps* (lending) |
 | *wel* | turn | \**wel* | *wils* (a turning) |
+| *lāt* | remember | \**laʔt* | *lātin* (I remember); *līts* (remembering); *lātnu* (rememberer) |
 
 ### Grammatical endings
 
