@@ -7,6 +7,8 @@
 - The family's other religions are being redesigned from scratch, one at a time. The earlier
   Husbandry, Readers and Law-Keepers are withdrawn: they reused ideas from the first religion run.
 
+*Rhythms revised 2026-12-21 at the author's request: no default weekly rite (see rebuild-plan.md).*
+
 All names are English working names, to be conlanged (language Family 3, and the Nuhmise court
 language).
 
@@ -120,9 +122,9 @@ What the daughters believe about her:
   - The first spoonful of every meal goes into the bowl at the mother-niche.
   - At night, a lamp at the niche, and the children recite their short line: "I am Teshi, of
     Moro, of Aun…"
-- **Weekly:** **the Telling**, on the last evening of the five-day week. The eldest recites the
+- **At each new Lesser Moon** (about every 12 days, three times a month): **the Telling**. The eldest recites the
   descent while the children follow it on the cords with their fingers.
-- **Monthly:** **the Night of Names**, on the first night, at the new moon. Families visit the
+- **Monthly:** **the Night of Names**, on the first night, at the new Greater Moon. Families visit the
   graves and mend the cords.
 - **Yearly:**
   - **the Knotting** (New Year): the cords are counted, and knots are tied for the year's dead
@@ -261,7 +263,9 @@ the other's cord a copy.
   - Every household keeps a felt tent-shrine hung from a beam, never set on the ground, with a
     lock of horsehair.
   - In the evening, violet hay is put out "for the Night-Herd".
-- **Monthly**, at the new moon: **the Walk.** Townsfolk walk their town's boundary, and herders
+- **No fixed short cycle.** Rites follow the circuit: each **halt** of the Tent, whenever and
+  wherever it stops, is a holy day for the towns near it.
+- **Monthly**, at the new Greater Moon: **the Walk.** Townsfolk walk their town's boundary, and herders
   move camp, if only a few hundred paces.
 - **Twice a year:** **the Move.** Every household moves house. Violet towns are built as twin
   quarters, a summer half and a winter half, and half of each town stands empty in each season.
@@ -381,8 +385,10 @@ two species. Believers call themselves "the Warmers".
   - **No cold food**: everything is eaten warm, even water.
 - **The warm door.** In winter any cold person may enter a Warmer's house. Giving warmth (fuel,
   blankets, hot food) is the central duty.
-- **Weekly:** a Testimony is read and the debt discussed, in a plain hall facing the sea.
-- **Monthly**, at the new moon: **the warmth-pair meal.** Every human household is paired with a
+- **At each spring tide** (about every 6 days, when the Lesser Moon pulls hardest): a Testimony is
+  read and the debt discussed at high water, in a plain hall facing the sea. There is no daily
+  rite; the shore-lamp, the cold dive and warm food are customs, not worship.
+- **Monthly**, at the new Greater Moon: **the warmth-pair meal.** Every human household is paired with a
   Nahkhē household, the pairing passed down for generations. In some ports whole streets are
   paired.
 - **Yearly:**
@@ -457,7 +463,8 @@ two species. Believers call themselves "the Warmers".
 
 **About 15M adherents**, mostly urban: officials, physicians and teachers. They dominate the civil
 service of Polity 18 and parts of Nuhmise's. They call themselves "those who take in".
-**Non-theistic**: they neither worship nor deny the gods.
+**Non-theistic**: they neither worship nor deny the gods. They call their tradition **the
+Conduct**, a way of life, and bristle at being called a religion.
 
 ## History
 
@@ -498,8 +505,9 @@ There is no worship. Practice is conduct, reflection and service.
     the Mothers' Faith's morning ancestor).
   - **The evening reckoning.** In silence, whom you took in today and whom you turned away.
   - **The extra bowl.** Always cook one bowl more than needed.
-- **Weekly:** **the Hall.** A study circle argues a passage against real cases. Every Hall has a
-  teacher; none has a priest.
+- **Terms:** **the Hall.** A study circle argues a passage against real cases, meeting through two
+  terms a year (winter and summer), several evenings a term, like a school; between terms it does
+  not meet. Every Hall has a teacher; none has a priest.
 - **Monthly:** **the duty-day** in a house of taking-in.
 - **Yearly:**
   - **The Day of the Unclaimed.** The year's unclaimed dead are buried and their names (or

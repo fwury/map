@@ -3,6 +3,8 @@
 **Status:** the family foundation was approved by the author on 2026-12-21. The religions are
 being designed one at a time. All names are English working names.
 
+*Rhythms revised 2026-12-21 at the author's request: no default weekly rite (see rebuild-plan.md).*
+
 The earlier draft of this family (`wardens.md`, built on the "bound-god wardens" idea from the
 first religion run) is withdrawn.
 
@@ -104,8 +106,8 @@ Lamhankhē have settled. Adherents call their religion simply "the Hearing".
 
 - **Daily: the water-word.** At dawn, one true thing about yesterday said over a bowl of still
   water, which is then poured on the ground. Honest accounting, not confession.
-- **Weekly** (last day of the five-day week): **the sitting.** The local court sits by its water
-  and anyone may bring a dispute. The congregation are witnesses and jury; hearing cases *is* the
+- **The sitting**, whenever a case is brought: the local court sits by its water and anyone may
+  bring a dispute (basin courts usually sit on the town's market day). The congregation are witnesses and jury; hearing cases *is* the
   service. Very rarely the water answers (a ripple against the wind, a voice, a reflection), and
   the event is entered in the Rolls.
 - **Yearly:**
@@ -228,7 +230,9 @@ Oath**.
 
 - **Daily:** the **waking oath** over still water ("I am sworn. Let my words today be evidence");
   the **lie-stones**, a pebble dropped in the household jar, alone, for each lie or withheld truth.
-- **Weekly (fifth day): the Reading** in the **Hall of Sentence**, facing an empty judge's seat
+- **Every fifth day: the Reading**, kept on the five-day session of the old Retachiw courts that
+  the Clerk served. The Sworn are the only faith of the region that keeps a five-day rhythm, and it
+  marks a Sworn community. The Reading is held in the **Hall of Sentence**, facing an empty judge's seat
   behind a shallow square pool: a Sentencer reads the Sentences and part of the Register; converts
   strike their old gods by name; unaccompanied chant only ("an instrument speaks without
   swearing").
@@ -357,12 +361,13 @@ empire 3's old noble houses. Adherents call themselves **the Loyal** and their g
 
 ### Practice
 
-- **The hour-horn:** a horn-trumpet blown every daylight hour in Loyal settlements, "so he is not
+- **The hour-horn:** a horn-trumpet blown at each of the eight "horns" into which the Berkapkhē
+  divide the daylight, in Loyal settlements, "so he is not
   alone".
 - **The sleeper's share:** a portion of every meal, buried at day's end in the household's
   **share-pit** under a stone by the hearth ("feeding downward").
 - **No fasting, ever:** "We do not hunger by choice. Hunger killed our god." Holy days are feasts.
-- **Weekly (fifth day):** a section of the Defence read in the **horn-hall** (mountain carved on the
+- **At each new Greater Moon:** a section of the Defence read in the **horn-hall** (mountain carved on the
   end wall), ending with the shout **"He was not heard!"**
 - **Monthly: the Watch-change.** Valley Clans rotate watchers to **the Watch**, ridge stations
   facing the old capital, a month at a time, unbroken for 2,000 years; the Valley Clans'

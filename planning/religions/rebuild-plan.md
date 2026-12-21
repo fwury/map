@@ -116,3 +116,16 @@ the Template Law, absorption, remnants, the Horizon Rule) is the *true layer* on
   scholars' standard, not what every people uses.
 - **Conlang terms:** the author does not need to review Retachiw choices; the religions session
   picks the best option and records it.
+
+### Divisions of the hour (author, 2026-12-21)
+
+The academy mirrors its prime sequence below the hour (the year is 2,310 = 2·3·5·7·11 hours; the
+hour divides by 2, 3, 5, 7, 11, 13). All divisions are defined and appear in older scholarly
+writing, but in use today are:
+- **the fifth** (1/30 hour, about 8.3 Earth minutes);
+- **the eleventh** (1/2,310 hour, about 6.5 Earth seconds);
+- in precise experiments (optics, mechanics, applied thaumaturgy), **the thirtieth** (1/30,030
+  hour, about half an Earth second).
+
+The academy chose it for being "harmonious" with the numbers; ordinary people complain about the
+conversions.
