@@ -86,6 +86,7 @@ The related groups are not standings, so they are named as people:
 | "It was told. It did not say otherwise." | ***Khorar. Dan tē khorōl.*** | said. other it did not say | *khorar* (said, told); *dan* (other); *khorōl* (it said, perfective past) |
 | the Wide Reading | ***Rokë Retar*** | the wide finding | *retar* (finding) as elsewhere |
 | the Narrow Reading | ***Jiw Retar*** | the narrow finding | |
+| the adherents of the Wide / Narrow Reading (added after the review) | ***Rokë Retarwan*** / ***Jiw Retarwan*** | the wide-finding host / the narrow-finding host | The collective *-wan*, as in *Tsapwan*. One adherent is *Rokë Retarri khē* / *Jiw Retarri khē* (a person of the Wide / Narrow Reading). A *-nu* form would give *retnwë*, too near *Retnwë* |
 
 ## Gods and roles
 
