@@ -68,3 +68,8 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - No open choices. *Hali* stays shared by short rations, the limit and the mark; context separates
   them, and the mark does not carry plot, so no separate *halijits*.
 - *Kham* for the Mouth, colliding with the One Sea's self-name, is accepted as intended.
+
+## path-names.md (2026-12-22)
+
+- The coming-of-age walk is *Kan Derbiks*. The pun with "the first Step" is kept: the child's
+  first walk to the foot is named as the Mountain's daily step is.
