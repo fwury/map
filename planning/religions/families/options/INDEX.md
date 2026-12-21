@@ -94,3 +94,16 @@ All agents stopped at the 5-hour limit, and the partial files were committed as 
 - interior-ekudo A: done (the Keeping about 7,600 words, the Homecoming about 4,750, the Waiting about 3,100, folk about 1,650). Sizes changed to follow the court-faith data: the Keeping about 115M, the Homecoming about 20M. The god at the ford follows the skeleton (a ferry-god took its name). Checked: `claims_empires` is 0-based, so [3] means Fallen empire 4, as the agent assumed. Name clash: "the Keeping" also appears in equatorial B.
 - selido A: done (9 files: the Courtesy about 6,500 words, the Faced Gods about 3,650, the Old Courtesy about 2,100, the Unrelated about 1,700, plus 5 short ones). Additions: three ages of a life (grandchild, child-in-law, co-parent-in-law); Polity 100 supplies the foreign judges; Polity 41's rite moves to the Old Courtesy; the next Turning is about 3 years away.
 - **Cross-area note:** several drafts now put a major cyclical rite "a few years from now, near the Long Eclipse" (SE Bēsadō B's Open Door, Selidō A's Turning). If both are chosen, stagger them so the coincidence doesn't become a pattern.
+
+## nonhuman-besado (per people; options about 1,800–3,000 words each, already near full depth)
+- **Nukhkhē (63M):** A, the Unwatched (sacred work only on thin "bare" ground; pick) · B, the Brief Gods (gods made per task, then let go; close to the Knife and to caravan A's "keeping past term") · C, the Coming Ones (devotion to descendants; they recognise the Loosening sickness of plot 14).
+- **Hirkhē (55M):** A, the Grey Herd (the Crawling Stones are the Oath's perimeter; overlaps equatorial) · B, the Mountains' Households (pick) · C, the Carrying.
+- **Hunkhē (45M):** A, the Office · B, the Winds (gods are named winds; the Scentless warns of plot 2; pick) · C, the One Hide.
+- **Hanëinkhē (15M):** A, the Shafts (eclipse carvings are the data behind the Eclipse Correlation) · B, the Unsaid (an ethic of discretion; pick) · C, the Under-Water.
+- **Talkhē (8M):** A, the Growing (pick) · B, the Two-Eyed Sky (Lesser Moon theme already used) · C, the Settling.
+- **Small peoples:** Galkhē, Gawikhē, Hartsapkhē, Yappakhkhē, Talin, Gawipakh, Jerin, Oruinkhē, Senahip; two options each.
+- Cautions:
+  - Prune the mills and drain motif if more than about three chosen options keep it.
+  - Choose one of each pair: Hirkhē A / Hunkhē B (the Held Valley); Hunkhē C / Yappakhkhē B / Talkhē C (cursed scholars).
+  - Taking every pick gives about 50% non-theistic faiths among the big peoples, against the 20–30% target.
+- Flags: many species articles place subgroups in places that don't match the map (the Ember Steppe, the Singing Stone, the Mirrorflat, Night-Pool, the Gulikhē and Alakapkhē neighbours, Nukhkhē on both continents); Talkhē mana is below average; the early-run one-liners in the polity data.

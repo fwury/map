@@ -65,7 +65,7 @@ The Climb has no calendar except **rises**.
   Shadowless Day: a contract, a post, a marriage, a sum. The others witness it. It is an oath, and the
   Upward is asked to help.
 - **The rise.** When a member gets what they named, they hold a **rise**: a feast for the ascent, at
-  which they give a **tenth of the gain** to the Upward. The tenth is not burned or buried: it is
+  which they give a **share of the gain**, the **hand-up**, to the Upward. The hand-up is not burned or buried: it is
   given to a junior member, to help their climb. The Climb's economy is a chain of patronage dressed
   as worship.
 - **Facing the mountains.** Climbers pray standing, facing the massif and the Wound, with their
