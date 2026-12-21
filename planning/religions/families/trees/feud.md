@@ -185,3 +185,110 @@ schools of Singers; bronze mirrors; sea-wall reliefs; eclipse drums; rain-songs.
   Moon most driven, the Champion's remnant most loose. Fire-towers and mirrors do nothing to the
   moon; the people on the walls will feed whichever power wins.
 - **The astronomers' date is right.**
+
+---
+
+## 2. The Knife (approved 2026-12-21)
+
+**About 35M adherents,** almost all in Polity 9 (theocracy; seat around 13°S 79°E, on the western
+edge of Fallen empire 4's ruined heartland). Self-name **the Edge** (the line no god may cross);
+"the Knife" is the outsiders' name, above all the Rain-Kin's.
+
+### History
+
+| When | What happened |
+|---|---|
+| About 2,930 years ago | **The Throne-Feeding:** the coast's Champion made state god; hourly compulsory rites, conquered peoples, the king fed beside it as its living seat. |
+| About 2,700 years ago | **The Demands:** the god speaks through priests unbidden, seizes some for days, demands more rites, hours and people; fields untended, famine; priests urging restraint die strangely. |
+| About 2,650 years ago | **The Killing:** forty priests led by **the First Knife**, having found that ending worship could not stop it, **cut** it on **the Night of Many Names**: in every shrine at once its name struck out and replaced by a hundred new names, its cult divided among a hundred small gods. By dawn it broke; the release made **the Godfall**. |
+| About 2,600 years ago | **The Seat:** the surviving priests rule the western remnant; the Forty become permanent; **the Empty Seat** ("No one will be fed beside a god again"). |
+| 2,600–1,000 years ago | **The Measures:** licensed shrines, a census of offerings, the Hundred in rotation; long wars with the Rain-Kin. |
+| About 1,100 years ago | **The Cutters' order** founded; a dozen gods cut in Polity 9 and several abroad, by treaty or hire. |
+| The last century | The Monsoon's cult swells before the Long Eclipse; the Forty debate **cutting the Monsoon**; scholars demand the **Chronicles of the Killing** be unsealed. |
+
+### Belief
+
+- **Gods are fire:** necessary and dangerous; given too much they grow, grown too great they
+  demand, and a demanding god eats a people. **"Feed, but never fatten."**
+- **The Edge:** every god has a **measure**; the priesthood keeps it there by rationing, rotation
+  and, at last, the Knife.
+- **The held breath:** restraint is the highest piety; excess devotion, even from love, is the
+  gravest sin (**fattening**); ecstasy, trance and possession are distrusted; moderation in food,
+  speech and feeling.
+- **No one beside the god:** no ruler worshipped or fed with a god; the Forty take no offerings;
+  the throne stays empty.
+- **The gods:** **the Hundred** (small gods of fields, wells, crafts, roads, weather, sleep,
+  healing; to the people simply the gods of the land; the priests' inner teaching: cut from the old
+  god); other gods given their measure, the Monsoon's set by the Forty and now thought far too
+  great; the old god unnamed: **"the Fattened"**, **"what we cut"**.
+- **The dead are spread thin:** ashes divided among many shrines, "given to the whole land".
+- **No end of the world:** "There will always be a god growing, and always a knife."
+- **Texts:** **the Book of the Edge** (law of measures, licences, rites); **the Measures** (yearly
+  register); **the Confession of the Forty** (the public account); **the Chronicles of the
+  Killing** (sealed since that night).
+
+### Practice
+
+- **The Round:** a hundred-day cycle, one of the Hundred a day in fixed order, never one god two
+  days running, never two together. It drifts against the 385-day year, so no god owns a season.
+  Polity 9 dates by it ("the 64th day, the Well-god's day, of the third Round of the year").
+- **Daily: the measure:** one level spoonful of grain, one cup of water, one sentence to the day's
+  god, with a temple-stamped spoon; no interruption of work.
+- **The Census:** Measurers count offerings, visitors and vows at every shrine yearly; a god over
+  its measure is **cut** (split into two names, or rotated more widely).
+- **Yearly:** **the Silence** (**the Night of Many Names**): no worship or gods' names for a night
+  and a day, then at dawn every priest names the Hundred in Round order; **the Looking**: a day's
+  silent pilgrimage to **the Watch-Terraces** over the Godfall; modest harvests and seasons, no
+  great festivals.
+- **Life-cycle:** a **day-god** from the birth day, loved but never worshipped out of turn (often
+  broken quietly); **the Measure**, the oath at about 16 never to give a god more than its measure,
+  with a stamped spoon; marriage on a day honouring neither spouse's day-god ("a marriage owes no
+  god"); **the scattering of shares**, ashes divided among shrines over a full Round.
+- **Food:** never eaten to fullness; **the god's share** left uneaten goes to the poor.
+- **Dress:** plain undyed cloth; priests in grey with a small belt-knife, never drawn.
+
+### Organisation and places
+
+**The Forty** (life council of high priests; faith and state); **the Empty Seat** (dusted daily);
+**Measurers** (the civil service of Census, licences and Measures); **shrine-keepers** (licensed,
+rotated); **the Cutters** (a few hundred; trained to divide a cult so the god breaks without ruining
+the land; feared; hired abroad at a high price). Places: **the Seat**; **the Hundred Shrines** plus
+thousands of small ones; **the Watch-Terraces**; **the Archive of the Knife**. Images: the Hundred
+all small and the same size; emblem **a measuring-spoon crossed with a knife**.
+
+### Inner variety
+
+- **The Forty's Edge** (orthodox state faith).
+- **The Gentle Measure** (reform): rationing and rotation suffice; dissolve the Cutters; peace with
+  the Rain-Kin, perhaps an apology for the Champion. Urban, younger priests.
+- **The Cutters** (hard line): cut the Monsoon before the Long Eclipse. The Forty is divided.
+- **The Watchers of the Ruin** (ascetics on the Terraces and the Godfall's fringe): watch for "what
+  we cut" stirring; report the Champion's Mourners slipping in; want them stopped by force.
+- **The Fatteners** (underground heresy): love is not a crime; everything given to a beloved god,
+  usually the day-god; songs, marriages and martyrs.
+- **The Open Archive** (new; scholars, the Gentle Measure, foreign academies): unseal the
+  Chronicles. The Forty refuse.
+- **Folk:** the day-god as personal patron; day-god charms; offerings saved for the god's day.
+
+### Society
+
+An orderly, frugal, bureaucratic theocracy, "a government whose whole job is to stop us loving
+things too much". The Cutters' services give it weight abroad; the One Judge's Summoners and the
+Cutters each consider the other amateurs or colleagues. Twenty-six centuries of war with the
+Rain-Kin. Tolerates the Moon's Lovers as a cult within measure: the only state in the region where
+they live openly. Art: miniature shrine-carving, measured verse with strict syllable counts, the
+hundred-panel **Round screens**, calligraphy of the Measures.
+
+### True layer
+
+- **The cutting was real division:** a power's worship split among many names at once divides its
+  pattern; done suddenly and completely, the core breaks. The Godfall is the release.
+- **The Hundred are the old god's fragments,** each a real small power. The Round keeps them
+  apart. Worshipped together (revolution, conquest, careless reform), they could flow back, and
+  with the Mourners' offerings at the Godfall the Champion could re-form.
+- **The Knife killed the Tide-Mother's murderer unknowingly.** The sealed Chronicles record
+  **seawater welling up in the inland capital's shrines** that night and **the grave-tide standing
+  still** that day. Unsealed, they are the Moon's Lovers' proof.
+- **Cutting the Monsoon** would divide its face, not its core (the weather itself): not a smaller
+  monsoon but **many monsoons, each with its own temper**, for 120 million people.
+- **The Fatteners are right:** scale, not love, is the danger.
