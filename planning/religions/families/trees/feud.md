@@ -118,7 +118,7 @@ Polity 26's oracle federation, Polity 34's temple realm. Self-names ***Garhol***
 - **Ethics of kinship:** keep faith with kin (abandoning kin is the worst sin); no peace with
   *Dan*; honour and the price of blood (rules, truces, prices, not wild vengeance);
   ***Garwanri Tsō*** (the truce of the rains) after *Dirs* (the Coming). Human *Sukdanri Shim*
-  (feud law; *suktsipska*, truce days, arbitration) underlies coastal civil law.
+  (feud law; *suktsipsëka*, truce days, arbitration) underlies coastal civil law.
 - **The dead join *Garwanri Khēwan*:** the tides carry them out, *Garwan* lifts them;
   ***Garwanri Khēwan*** returns with every rain and will fight on *Tsōnu Muk* (*Nari orupira
   tsidë lā*, "my grandmother is in this one").
