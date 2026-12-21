@@ -106,21 +106,51 @@ last century a few have suggested that the forest is not a natural wonder but a 
 
 ### 2. The Smelling (pilgrimage; about 25M)
 
-Every Hunkhē, once in a life, walks to the forest and lies against a tree for a night, breathing its smell.
-Pilgrims bring a gift of clay for the forest's wounds.
+Every Hunkhē, once in a life, walks to the forest and lies against a tree for a night, breathing its
+people-smell. Pilgrims bring a gift of clay and moss for the forest's wounds and leave it at the Edge. Most
+come at the leaf-flush. The pilgrim road from the savanna kingdoms (Polities 43 and 66) runs some 1,700 km
+west; pilgrim packs travel together and sleep in heaps on the road, and their songs are the main way the
+One Hide is taught. A Hunkhē who has made the Smelling wears a twist of the forest's bark at the throat.
 
-### 3. The pack-law
+### 3. The pack-law (the faith beyond the forest)
 
-Outside the forest, the One Hide is a moral model: Hunkhē communities share pain. A family whose member is
-wounded is fed by the village; a crime by one is answered by all. In Polity 57's Hunkhē towns, collective
-law survives.
+Outside the forest, the One Hide is a moral model: **a wound to one is a wound to all**. A family whose member
+is wounded is fed by the village until the wound heals; a crime by one is answered by the whole family, and
+the family by the whole village. In Polity 57's Hunkhē towns, collective law survives in the federation's
+law: its tapestried laws, which judges must be able to read in the weave, are said to descend from an Edge
+custom of reading which leaves have wilted to tell where in the forest the wound is.
 
-### 4. Movements and heresies
+- **Wound-licking.** Hunkhē tend each other's wounds with tongue and hand, as kin; to refuse is to refuse
+  kinship. It is the most common act of piety.
+- **The heap.** Families sleep in heaps, and a sick person is placed at the centre of the heap.
+- **Feeling-together.** Children are taught to say aloud when they see another hurt: "I feel it." It is
+  the first sentence a Hunkhē child learns after its parents' names.
 
-- **The Edge-Keepers** (an order): guards of the forest's borders, armed, uncompromising.
-- **The Mercy Party** (heresy; a few thousand, mostly academy-educated): the forest is in pain and should
-  be allowed to die. They are hated. (True layer: they are right, and they do not know why.)
-- **The Marked Pups** (new): children who read the forest. Edge families hide them from academy scholars.
+### 4. The Edge-Keepers (an order; perhaps 20,000)
+
+Guards of the forest's borders, armed with spears and dogs, founded after the Scream about 3,000 years ago.
+They turn back woodcutters, burners and anyone with an axe, and they kill to do it. Polity 57 tolerates them
+because they also keep the forest's spice trade honest. Edge-Keepers swear never to sleep under a roof.
+
+### 5. Movements and heresies
+
+- **The Mercy Party** (heresy; a few thousand, mostly academy-educated Hunkhē of Polity 57): the forest is in
+  pain and should be allowed to die; the keeping is cruelty. They are hated, attacked by Edge-Keepers and
+  shunned by their families. (True layer: they are right, and do not know why.)
+- **The Marked Pups** (new): Edge children who wake from sleeping against the trees speaking words no one
+  taught them, drawing figures, counting in strange ways. Edge families hide them from academy scholars and
+  from the examiners who hunt forbidden learning.
+- **The Hide-Kin** (folk form, human villages near the forest): humans who keep the no-cutting rule and
+  bring their sick to sleep against the trees.
+- **Folk variety:** savanna Hunkhē think of the forest as a grandmother-pack; River Hunkhē as a drowned
+  people; Family 80's Hunkhē in the west hardly know of it.
+
+## Relations
+
+- **With Polity 57's state faith** (Tradition 44, dream readers): rival readers of the forest. Dream readers
+  sleep against its trees too, and report dreams the Hunkhē think are the forest's.
+- **With the academies:** the deepest tension. The academy wants to study the forest, the Edge-Keepers want
+  it left alone, and the Mercy Party grew from the academy.
 
 ## Hooks
 

@@ -99,34 +99,65 @@ hirings have split the people.
 
 ### 2. The Cool Houses (organised form)
 
-Cool Houses are run by carriers' fellowships (no priests). In the caravan theocracy (Polity 27) they
-are a state service; in the pilgrim towns they are the hospices of the pilgrim roads. The Pale serve
-there as elders.
+- Every Hirkhē town has a Cool House: a deep, shaded hall of thick earth walls, often half underground,
+  where the sick are brought to be cooled and the dying to be carried to their end. It is run by a
+  **carriers' fellowship**: volunteers who give a set number of nights a year, with the Pale as elders.
+  There are no priests and no rites beyond the work.
+- In the caravan theocracy (Polity 27) the Cool Houses are a state service on every caravan road, and the
+  theocracy's poetry examination includes a set of carrying songs. In the pilgrim towns (Polities 167, 173,
+  177) they are the hospices of the pilgrim roads, and their masked officials are fellowship elders: the
+  mask hides who is carrying, so that no one can be thanked.
+- Human travellers know the Cool Houses as the safest place to fall ill in Bēsadō.
 
-### 3. The Pale (a few thousand)
+### 3. Forms by people
 
-Carriers who have carried so much that they are pale and cool. They are revered and consulted. A Pale
-carrier's touch is thought lucky. Ambitious young carriers try to become Pale, and some die doing it.
+- **Salt Caravaneers (about 15M):** the caravan is a carrying: a caravan must stop at noon for anyone found
+  in need on the pans, and guest-right is the noon law extended to every night. A caravan that has carried a
+  stranger for a whole crossing ties a white cord to its lead animal.
+- **Lava-Country Forges (about 15M):** the custom's hardest form. Forge carriers stand behind smiths and draw
+  heat from them so they can work longer at the vents; they become Pale early and die young, and are the
+  most honoured people of the forge principalities (113, 142, 145, 170). The offering of part of every piece
+  (species article) is, in this option, given to the carrier, not to the volcano.
+- **The southern Hirkhē (Family 33, about 7.7M):** the custom is mainly **warming**: in the cold south,
+  Hirkhē bodies gather heat strongly, and the southern noon law is the **midnight law**: whoever finds a
+  person freezing at night must warm them. Southern families sleep in great heaps through the winter.
+- **Mirrorflat Pilgrim Towns (about 7.5M):** the Cool House is the town; pilgrims are carried.
 
-### 4. Movements and disputes
+### 4. The Pale (a few thousand)
 
-- **The Unburdened** (labour movement, mill towns, last thirty years): the carrying is being sold;
-  carriers must refuse all paid work. They strike, and have been put down.
-- **The coolers of the dead** (the Terraces): carriers who are paid to cool the kept dead. Most Hirkhē
-  consider this a corruption.
-- **Folk variety:** in the south (Family 33) the custom is mainly warming, not cooling; in the forges,
-  carriers of smiths.
+Carriers who have carried so much that they are pale and cool to the touch even at noon, unable to shed heat
+well. They are revered and consulted; a Pale carrier's touch is thought lucky, and families bring newborns
+to be held by one. Pale carriers retire to the Cool Houses and carry only the dying. Ambitious young
+carriers try to become Pale, and the fellowships try to stop them: "a saint who seeks it carries only
+herself".
+
+### 5. Movements and disputes
+
+- **The Unburdened** (labour movement, mill towns, the last thirty years): carrying is being sold; carriers
+  must refuse all paid work in mills, mines and noble households. They strike and have been put down in two
+  forge principalities.
+- **The coolers of the dead** (the Charnel Terraces): carriers who are paid to cool the kept dead. Most
+  Hirkhē consider this a double corruption: carrying for pay, and carrying for the dead, who need nothing.
+- **The Counted** (heresy, small, merchant towns): kindness should be recorded so that the poor can claim
+  it. Hated, because it turns the carrying into debt.
+- **Folk variety:** the age of the first carrying; whether animals must be carried under the noon law (yes
+  among caravaneers, no among forge folk); shade-litter colours.
 
 ## Relations
 
-- **With humans:** Hirkhē carriers are admired and exploited. Human states employ them.
-- **With the Hunkhē grave-attendants** at the Terraces: uneasy colleagues.
+- **With humans:** Hirkhē carriers are admired and exploited. Human states employ them as nurses, fever-
+  doctors and coolers of noble households in the hot season.
+- **With the Hunkhē grave-attendants** at the Terraces: uneasy colleagues; the Hunkhē hand over the dead,
+  the Hirkhē cool them.
+- **With other faiths:** the carrying takes no side about gods; Hirkhē carriers serve in temples of any
+  faith that will let them carry.
 
 ## Hooks
 
 - **The Pale.** An ambitious carrier seeks to carry the fever of a city.
 - **The coolers.** Hirkhē coolers at the Terraces notice the dead grow smaller under their hands.
 - **The mill strike.** The Unburdened and the mill-owners clash.
+- **A carrier who will not stop.** A Pale saint carries a plague through a caravan city and is dying of it.
 
 ## Checks and flags
 

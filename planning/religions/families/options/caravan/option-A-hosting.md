@@ -364,7 +364,7 @@ that trade.
 - **The Bridge** of Polity 59's capital (city of 810,000): gods of the Pledge school's hostings
   change hands in the middle of the bridge, over the water, on ground that belongs to neither city.
 - **The First Well** of the Upper Road, and the **Open House** of Polity 132.
-- **The lost ford**: a dry channel in Polity 11's lands (around 9°N 95°W) where scholars place the
+- **The lost ford**: a dry channel in Polity 11's lands (about 8°N 96°W) where scholars place the
   market-ford of the Keeping.
 
 ### Images
