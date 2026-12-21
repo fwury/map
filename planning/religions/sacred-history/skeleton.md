@@ -116,16 +116,37 @@ given for scars already on the map; **(new)** marks a site to add.
      neighbouring band's were different. This is the world's first and longest layer of folk
      religion, and in isolated places it never ended.
    - *Remembered:* in almost every culture as the time "when the gods learned to speak".
-5. **The Grandmother: the first of the dead kept as a god.**
-   - *Happened:* In the east of Ēkudō, one woman's remnant was tended by her descendants for so
-     many generations that she persisted. For ten thousand years she was a modest lineage
-     ancestor, one of thousands. She became great only when her descendants became the first
-     farmers of the east and their numbers grew (Age of Cities). She is the oldest ascended
-     power with a human core.
-   - *Scar:* her first grave **(new site)**, a hill of graves now under farmland in eastern
-     Ēkudō, unmarked.
-   - *Remembered:* as the first mother, the first ancestor, the first ghost. See event 21 for
-     what became of her.
+5. **The Grandmother** (approved by the author, 2026-12-21).
+   - *Happened:* She was not the first of the dead to be kept. Many were kept before her and
+     faded. She is the oldest who never did. About 35,000 years ago she was a forager on the east
+     coast of Ēkudō:
+     - A sickness went through the coastal bands. Her band fled north along the shore, and at a
+       tidal crossing the sea came in early. Her children drowned in front of her, and were never
+       found.
+     - She lived about forty years more, walking between the broken bands. She took in orphans
+       and learned the names of everyone's dead.
+     - She tied a knot in a cord for each of the dead and recited the knots every night, so they
+       would not be forgotten. Her cord grew longer than she was tall.
+     - She raised a people of strangers, joined only through her. She died old on a hill above the
+       coast. Her adopted children tied one more knot, the first ever tied for someone not of
+       their blood, and kept saying her name as she had kept theirs.
+     - For about ten thousand years she was a modest ancestor, one of thousands. She became great
+       when her descendants became the first farmers of the east (Age of Cities). She is the
+       oldest power with a human core.
+   - *The irony at the family's heart:* she was a mother to no one by blood who survived. The
+     religions that guard bloodlines most fiercely worship a woman who made kin out of strangers.
+   - *Scar:* her grave hill **(new site)**, above the old east coast of Ēkudō. It is the seat of
+     the Mound-Mother, whose faithful worship the hill itself and do not know it is a grave.
+   - *Remembered:*
+     - The high valleys of the root keep the most truth. She was a woman who lost her children
+       to the sea and gathered everyone else's. They keep the Long Cord, re-tied every
+       generation, and one name that may be hers.
+     - They are wrong that she walked into the sea in old age to find her children, and wrong
+       that the hill is lost.
+     - Most of the daughter religions hold that she was always divine. See the family file.
+   - *Possible link (approved):* the sea that drowned her children is the eastern sea whose
+     mother was unmade at the Emptied Land (event 38). The priesthood that hired the god-killers
+     was the Heron-Mother's, and the Heron remembers the drowning.
 
 ### The Age of Cities (~30,000–20,000)
 
@@ -383,7 +404,7 @@ As in the approved articles, plus three additions.
     - *Scar:* the **Godfall** at 6.3°S 89.6°E.
     - *Remembered:* as a warning against feeding a god too much, the mirror of the Abandoned.
 38. **The Unmaking on the Island** (about 2,500 years ago).
-    - *Happened:* A priesthood hired god-killers to true-kill a sea-mother of the eastern sea
+    - *Happened:* A priesthood of the Heron-Mother hired god-killers to true-kill a sea-mother of the eastern sea
       who was drawing its people away. The killing stripped every absorbed dead from the
       region. The warm current has run colder since.
     - *Scar:* the **Emptied Land** (32°N 144.5°E), just south of Nuhmise.
@@ -501,7 +522,7 @@ fallen, captive, hidden or dying.
 
 | Power | Origin | True history | State today |
 |---|---|---|---|
-| **The Grandmother** | the first human dead kept as a god | A minor lineage ancestor for 10,000 years; great only once her descendants farmed. Her face divided, then her core was torn. | Divided into at least four "first mothers" |
+| **The Grandmother** | a forager who lost her children to the sea and adopted a people (about 35,000 years ago); the oldest power with a human core | A minor lineage ancestor for 10,000 years; great only once her descendants farmed. Her face divided, then her core was torn. | Divided into at least four "first mothers" |
 | **The Teacher (Yunahar)** | Dehuwan god | Taught the secret. Torn at the Gnosiclysm. | Fragments, in unknowing hosts |
 | **The Hearth of the Danhol** | Danhol god | Wrath's consort. Killed by the weapon. | Fallen (Godfall at 24.3°S 19.7°W) |
 
