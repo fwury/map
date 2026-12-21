@@ -107,3 +107,9 @@ All agents stopped at the 5-hour limit, and the partial files were committed as 
   - Choose one of each pair: Hirkhē A / Hunkhē B (the Held Valley); Hunkhē C / Yappakhkhē B / Talkhē C (cursed scholars).
   - Taking every pick gives about 50% non-theistic faiths among the big peoples, against the 20–30% target.
 - Flags: many species articles place subgroups in places that don't match the map (the Ember Steppe, the Singing Stone, the Mirrorflat, Night-Pool, the Gulikhē and Alakapkhē neighbours, Nukhkhē on both continents); Talkhē mana is below average; the early-run one-liners in the polity data.
+- equatorial-besado B: done (the Becoming about 5,600 words, the Keeping about 5,800, the Timers about 3,200, plus the Climb, the Drop and folk). Additions:
+  - The drops from the hanging waterfall are speeding up (the hold is failing).
+  - The Terraces' fertility comes from the Keeper consuming its dead.
+  - The 70-year half-time is reconciled with plot 3's "still themselves after 300 years".
+  - The Sweepers speak Mercy's name nightly.
+  - Name clash: "the Keeping" is also a Mits'hol alias and interior A's name.
