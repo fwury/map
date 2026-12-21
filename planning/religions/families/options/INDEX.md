@@ -74,3 +74,6 @@ Family II (Family 7; Polity 6):
   - The Wimkhē latitude conflicts with the Confluence's South streams.
   - Polity 8's language data is wrong.
   - Old-run names remain in the polity data.
+
+## Phase 2 progress (full-depth religion files)
+- southeast-besado A: done (the Following, the Mirror, the Circlers). Changes to the outline: the court faiths follow the polity data (Polity 60 "the Court of the Peg"; the Mirror's Bronze branch at the courts of 31, 67 and 98); Wrath now answers through dreams; a fourth Circler faction; the Mirror begins seeing Wrath as a grieving rider; Polity 52's saint is "the Long Sitter".
