@@ -73,3 +73,8 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 
 - The coming-of-age walk is *Kan Derbiks*. The pun with "the first Step" is kept: the child's
   first walk to the foot is named as the Mountain's daily step is.
+
+## homesick-sea-names.md (2026-12-22)
+
+- The funeral words *Sota wēktsiryë. Dirnar.* stay in plain Classical, as recommended.
+- *Sotaviks* (the Return) keeps its archaic shape.
