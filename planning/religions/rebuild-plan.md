@@ -95,3 +95,24 @@ the Template Law, absorption, remnants, the Horizon Rule) is the *true layer* on
     century old, and some disputed theories.
 - The older lore (`docs/lore/cosmology.md` §13 and the field descriptions) reads in places as
   though the model were widely accepted. It needs reframing to match.
+
+## Practice, texts and calendars (author, 2026-12-21)
+
+- **No default weekly rhythm.** A regular gathering every few days is an Abrahamic feature in our
+  world; this world's religions must be more varied. Each religion gets rhythms that come from its
+  own history and setting: tides, the Lesser Moon's 12-day phase cycle (spring tides about every 6
+  days), the Greater Moon's 35-day month, the seasons, river levels, migrations, markets, the
+  march of a host, courts sitting when a case is brought, or none at all. Not every religion has
+  daily practice either.
+- **Texts are not universal.** Most large religions have them; small folk religions may have none,
+  keeping everything in custom, song and memory.
+- **Non-theistic traditions may not call themselves religions** at all: a philosophy, a way of
+  life, a school, or just "our customs".
+- **Calendars vary.** Most divide the year into **11 months**, since the year is almost exactly 11
+  cycles of the Greater Moon, but smaller divisions vary by people and tradition.
+- **The academy standard** (the Retachiw-speaking academy): 11 months of **7 weeks of 5 days**
+  (5, 7, 11: a sequence of primes). The day is divided into **3 sub-days** (roughly morning,
+  evening and night), each of **2 hours**: six hours a day, each 250 Earth minutes. This is a
+  scholars' standard, not what every people uses.
+- **Conlang terms:** the author does not need to review Retachiw choices; the religions session
+  picks the best option and records it.

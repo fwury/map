@@ -1,0 +1,38 @@
+# Decisions on Retachiw name choices (religions session, 2026-12-21)
+
+The author delegated these choices: "You don't need my input on conlang terms. Just make whatever
+choice you think is best." Where nothing is listed, the conlang session's recommendation stands.
+All pending (†) roots used in these files are approved.
+
+## grandmothers-family.md
+1. The Exemplars: *Orufirari Milā* (the author's own choice); self-name *Sotadopnwë*.
+2. The Cold Current: *Yakortsi*.
+3. Violet: coin a new root for violet (replace *muljer*).
+4. Day: coin a new root for "day" (24-hour sense), keeping *wim* for "light"; the academy's day
+   now has three sub-days (morning, evening, night), so "light" no longer fits.
+5. Near-pairs: the First Penitent becomes *Oruwurnu*; give the Witnesses sect a form clearly
+   distinct from *Retkhornwë* (conlang session's pick).
+
+## answerers-family-names.md
+1. The Answerer: *Shimkhër*.
+2. The Lake Courts: *Khemri Shimtërka* as the scholars' name, *Khils* as the self-name.
+3. Keep *khirs* / *khils* / *khims*.
+4. The family: *Shimkhërri Lakhuwan*.
+5. The Witness Book: *Yamkhirsëjits*.
+6. "Strike": *nem*.
+
+## confluence-family-names.md
+1. The Plain Water: *Pas Hap*.
+2. The Unwedding: *Nodokh*.
+3. The Cold Bride: *Yakpira*.
+4. The Clay River: *Kutëri Or*.
+5. The South streams: *Hir Ortsika*.
+
+## confluence-family-names-2.md
+1. The Salt: *Uzhiwan*.
+2. Salt-cloth: *Pas Uzhi*.
+3. The image shares *Orkol* with the tattoo rite.
+
+## sacred-history-names.md
+All forms approved with the conlang session's recommendations, including its picks for the Heaped
+Sea and the tenth age; replace *Retāri Jips* with a form that does not look like a slur.
