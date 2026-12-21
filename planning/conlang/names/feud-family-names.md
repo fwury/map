@@ -45,7 +45,7 @@ myself.*
 | "the Other's count" (its 12-day cycle) | ***Danri Tsukh*** | | |
 | **Gods** | | | |
 | the Monsoon | ***Garwan*** | | Approved |
-| the Arriving One | ***Dirnu*** | the comer | |
+| the Arriving One | ***Dirnuhar*** | the arriving god | *Dirnu* "the comer" + *har*; the bare *Dirnu* was set aside because it is the singular of the One Judge's *Dirnwë* (decided by the religions session) |
 | the Mother's children | ***Chenari Selyë*** | | |
 | the Bore | ***Hoknēr*** | the climbing tide | *hok* (climb) |
 | the Twins of the high water | ***Dalnērri Rōselyë*** | the two children of the high tide | *rō* (two) + *selyë* |
@@ -110,7 +110,7 @@ myself.*
 ## Flags
 
 - *Dan* (the Other) / *Danin* (the Lesser Moon) / *Danhol* (the Danhol): related on purpose.
-- *Dirnu* (the Arriving One) / the One Judge's *Dirnwë* (the Returners): accepted.
+- *Dirnu* (the Arriving One) / the One Judge's *Dirnwë* (the Returners): resolved by naming the god *Dirnuhar*.
 - *Kunadertsap* (the rite) / *Kunader* (the Salt's Shore): kept apart by the verb.
 - *Okhtsot* (the Knife) / the Confluence's *Okhnwë* (the Pruners): related in sense, "cutting
   gods".
