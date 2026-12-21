@@ -28,3 +28,12 @@ Each area folder holds `README.md` (comparison and recommendation), `option-X.md
 - **B, the Real:** the shown and the true (*onath*/*fenu*). After the Galkhē's false harvest, gods are known by weight and touch, never by vision; weigh-houses as shrines. The Real, the Assay, the Hill-Taught, the Under-Seeing.
 - **C, the Making:** makers and Givers (powers of materials); the Old Hand, a Dehuwan scholar turned minor god. Risk: a second ex-person god.
 - Flags: the Hartsapkhē's origin and the Galkhē's role need coordinating with nonhuman-besado; the Unrotting Forest is read differently in B and C; the early-run state religions of the polities (T2, T17, T45, T47, T18, T29) must be replaced; supersedes `trees/unsworn.md`.
+
+## caravan (Family 8 wings and the Family 2 caravan cities; Fallen empire 2; Polity 27)
+- **A, the Hosting** (agent's pick): cities lend each other gods for fixed terms; keeping anything past its term is the great sin; Fallen empire 2 fell after keeping a pledged god. The Hosting and the Waiting. True layer: shared feeding is slowly converging the city gods on one face.
+- **B, the Shown:** a caravan copied a crumbling ancient book; its 29 picture-signs became 29 gods and its blank page the holiest thing (a month of 29 sign-days and 6 Blank days). True layer: the book was a children's primer, and the despised nomads hold the key to the old script. The Shown, the Drawn Way, the Lesson (non-theistic).
+- **C, the Bare Ground:** beyond the last well no god, lord or oath can reach; the far-well right works as asylum and emancipation. The Crossing (non-theistic road-law), the Last Houses.
+- Flags: the early-run data's Tradition 1 and Tradition 46 must be replaced; B assigns the approved "nomads" and dates the Mits'hol rumour (needs the author); overlaps with west-besado over Fallen empire 2.
+
+## Cross-area note: the guest and host motif is recurring
+SE Bēsadō B (the Warm House: guests of an absent Host), SE Ēkudō C (the Guest-Right) and caravan A (the Hosting) all build on hospitality, and the approved Grandmother family has the taking in of strangers. Choose at most one or two of these.
