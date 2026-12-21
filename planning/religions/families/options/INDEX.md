@@ -22,3 +22,9 @@ Each area folder holds `README.md` (comparison and recommendation), `option-X.md
 - **B, the Worn God:** gods ride people in season; the Descent vs the Closed House, which refuses all riding; the Queen's Sisters; the Settled (non-theistic).
 - **C, the Guest-Right:** flood-gods are guests whose duty is to leave; the Coiled One is "the Guest Who Stayed"; the Hosting, the Stewards of the Plain, the Road (non-theistic). Risk: close to the Grandmother's hospitality motif, though reversed.
 - Flags: who owns Polity 5, the Godfall and the war (south-ekudo vs southeast-ekudo); the Coiled One's own cult is Gulikhē (nonhuman-ekudo); two articles give latitudes that contradict the skeleton (the Leaning Country, the Godfall); Polity 180's founding date vs the bones; Family 12.2's rebirth belief kept as belief only.
+
+## selido (human religions of Selidō; Fallen empire 8; Polity 4)
+- **A, the Other Side** (agent's pick): the in-law gods. Farmers married into the land: the avoidance gods (Oak, Bear, Lake, Sea, Fir, Greater Moon) are never named or faced; the joking gods are kin. The Courtesy, the Old Courtesy, the Faced Gods, the Unrelated (non-theistic). It explains Polity 4's foreign judges.
+- **B, the Real:** the shown and the true (*onath*/*fenu*). After the Galkhē's false harvest, gods are known by weight and touch, never by vision; weigh-houses as shrines. The Real, the Assay, the Hill-Taught, the Under-Seeing.
+- **C, the Making:** makers and Givers (powers of materials); the Old Hand, a Dehuwan scholar turned minor god. Risk: a second ex-person god.
+- Flags: the Hartsapkhē's origin and the Galkhē's role need coordinating with nonhuman-besado; the Unrotting Forest is read differently in B and C; the early-run state religions of the polities (T2, T17, T45, T47, T18, T29) must be replaced; supersedes `trees/unsworn.md`.

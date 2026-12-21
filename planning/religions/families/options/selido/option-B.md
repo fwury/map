@@ -373,7 +373,7 @@ the Family 2 colonists, all reinterpreted as heavy gods proven by their yield. I
 seers**; its proof is institutional (sealed weights, inspectors, records). It is the Real as a bureaucracy.
 
 **Practice:** the same weighings as the Real, made state rites; **the Great Assay** every eleven years
-(once each eleven-month cycle of the academy's count was adopted by the empire), when every standard
+(the Assay Empire's count, one year for each month of the common eleven-month year), when every standard
 weight in Polity 4 is checked against the capital's and the realm's accounts are read aloud in the temples;
 oaths sworn **on a scale** ("may I weigh nothing"). It condemns credit, mana and paper money as shown wealth
 and keeps the memory of the Second Famine.
