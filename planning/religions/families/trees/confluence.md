@@ -131,7 +131,7 @@ Ortsu*, "I am of the Crane River").
   die. No fixed gender; any two may marry.
 - **Marriage:** wedded gods fed as one become one, stronger. Every human marriage weds the two
   family gods; the *sotahar* (household god, "house-god") is their child. ***Holnod*** (divine
-  incest, "kin-wedding"; close lineages) is forbidden ("sickly matches"). ***Dopnodka***
+  incest, "kin-wedding"; close lineages) is forbidden ("sickly matches"). ***dopnodka***
   (theft-weddings, "taking-weddings"; without the peoples' consent) are the gravest sacrilege.
 - **Gods marry in bodies.** A god has no hands to pour with and no mouth to consent with, so
   each god at a wedding is carried by a human ***harhaknu*** (bearer; see "The *harhaknwë*"
