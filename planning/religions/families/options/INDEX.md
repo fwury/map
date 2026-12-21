@@ -37,3 +37,9 @@ Each area folder holds `README.md` (comparison and recommendation), `option-X.md
 
 ## Cross-area note: the guest and host motif is recurring
 SE Bēsadō B (the Warm House: guests of an absent Host), SE Ēkudō C (the Guest-Right) and caravan A (the Hosting) all build on hospitality, and the approved Grandmother family has the taking in of strangers. Choose at most one or two of these.
+
+## seas (Nuzudō, the central sea and its isles, about 105M; Family 34 seafarers; the Standing Storm)
+- **A, the Heard** (agent's pick, unless interior-ekudo takes Nuzudō): headless gods hear only drums; words are for people, drums for gods. The Drum, the Hull, the Hearing, the Under-Saying (non-theistic). The Pumiin's origin is deepened.
+- **B, the Ground:** a god is its ground and cannot be carried, so the sea has no god; the Isle-Mother died when her priests carried her heart-stone away. The Rooted, the Open (non-theistic sea law), the Carried.
+- **C, the Heading:** the Standing Storm is the sea's fixed point and everything faces it. It places Restraint's empty seat at the island (needs the author; a fallback root is included). The Heading, the Ballast, the Drift (non-theistic).
+- Flags: **overlap with interior-ekudo**, whose options also cover Nuzudō's Family 1.1 (their "The Beat" drum faith vs Seas A); choose one. The One Judge's ban on instruments clashes with A. Polity 33's fallen state is unspecified. The old state religions in the data need replacing.
