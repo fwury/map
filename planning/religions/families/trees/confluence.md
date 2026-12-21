@@ -67,3 +67,149 @@ are above all **genealogists of the gods**.
 **Hooks:** the Second Wedding (a vast rebuilt state power; the temple-cities would lose their gods
 into it; "a god made by a committee"); divine divorce as politics; 7,000 years of lineage records
 prized by the academies.
+
+---
+
+## 1. The Confluence (approved 2026-12-21)
+
+**About 65M adherents** across north Ēkudō. Self-name **the Waters**; adherents "people of the
+Waters", who usually name their river first ("I am of the Crane River").
+
+### History
+
+| When | What happened |
+|---|---|
+| About 7,000 years ago | **The Spring-Weddings.** |
+| 7,000–2,100 years ago | **The Lineages:** springs wed into streams and rivers; grain, kiln, snow-melt and crane gods marry in. Genealogists keep lineages, first as chants, then on clay and bark. |
+| About 2,060 years ago | **The Great Wedding:** nine river gods married at the confluence into **the Ninefold**; Fallen empire 7 born; the emperor is the **Matchmaker**. |
+| About 1,720–1,700 years ago | **The Unwedding:** the Ninefold parts into nine rivers; the empire falls. **The Ninth's god is lost.** |
+| 1,700–600 years ago | **The Separate Waters:** four rivers kept by temple-cities, four by ordinary towns; the Ninth runs untended through the Imprinted Province. |
+| About 1,200 years ago | The One Sea breaks away. |
+| About 600 years ago | Polity 3 rises at the confluence; the monarch revives the Matchmaker title; the citizens' assembly wins **the Consent** ("we are the ones who will feed it"). |
+| About 400 years ago | The Plain Water breaks away. |
+| The last century | Mana mills and dams on the god-rivers; the Second Wedding gains the monarchy's support. |
+
+### Belief
+
+- **The great cycle:** in the beginning **the Snow**; snow → springs → rivers → sea → clouds →
+  snow. Gods are born at springs, marry downstream, pour into the sea, rise and fall as new snow.
+  No creator; the Snow is the oldest, not the maker.
+- **Gods** are born from anything tended (spring, river, pass, kiln, cranes, fever, crossroads,
+  debt); real, alive, hungry, **owed tending**; tended gods grow, untended gods dry and die. No
+  fixed gender; any two may marry.
+- **Marriage:** wedded gods fed as one become one, stronger. Every human marriage weds the two
+  family gods; the household god is their child. **Divine incest** (close lineages) is forbidden
+  ("sickly matches"). **Theft-weddings** (without the peoples' consent) are the gravest sacrilege.
+- **Sins:** damming (hoarding, blocking gifts, water, inheritance, justice); fouling (lying about
+  lineage, polluting, poisoning); the dry hand (neglect of owed gods); theft-wedding.
+  **Virtues:** flowing, tending, joining, remembering the lineage.
+- **The dead go downstream** into the household god, the river god and the sea. The river is the
+  ancestors.
+- **The Unwedding** is the great wound; some hope for a **Second Wedding**, others hold the nine
+  better apart; all grieve the **Ninth**.
+- **Texts:** no single scripture. **The Lineages** (many versions); **the Wedding Songs**; **the
+  Parting Laments**; temple-city hymn-books.
+
+### The gods
+
+- **Great gods:** **the Snow** (oldest, source, never married or worshipped in the valleys); **the
+  Grain-Wife** (wedded separately to every river; farmers, bread, seed); **the Flood** (too wild to
+  marry; propitiated on high ground); **the Drying** (drought and the death of gods; rarely named);
+  **the Cranes** (migration, messengers, matchmaking; every wedding needs their blessing); **the
+  Kiln** (clay, fire, craft); **the Ice** (winter, the Snow's hard daughter).
+- **The Nine Rivers:**
+
+| River | Character | Tended by |
+|---|---|---|
+| The Cold Bride | Snow-melt river of the plateau; clear, severe | Temple-city (Polity 168) |
+| The Long Ford | Crossings and trade | Towns of Polity 3 |
+| The Salt Weeper | Brackish past salt flats; mourning, medicine | Temple-city (Polity 164, oasis) |
+| The Red Flood | Iron-red, violent in spring; war, courage | Towns of Polity 3 |
+| The Quiet Reach | Slow, wide; sleep, healing, old age | Temple-city (Polity 160) |
+| The Crane River | The cranes' flyway; marriage, travel | Towns of Polity 3 |
+| The Clay River | Kiln-banks; potters, builders | Temple-city (Polity 152), near the old capital |
+| The Sinking River | Ends in the desert; ends and secrets | Oasis towns of Polity 3 |
+| The Ninth | Lost | Untended, through the Imprinted Province |
+
+- **Household gods** in water-jar shrines ("the god of the house of X and Y"); **small gods** by
+  the thousand (springs, fords, bridges, fields, passes, mills, wells, fevers, debts, quarrels,
+  lullabies).
+
+### Practice
+
+- **Daily:** **the morning pour** on the threshold stone, speaking the lineage; **the first drop**
+  poured back before drinking.
+- **Every fifth day: the Carrying:** house water poured into the temple basin, temple water taken
+  home; the tender leads hymns and hears requests.
+- **Monthly (full Greater Moon): the Reciting** of a branch of the Lineages.
+- **Yearly:** **the Thaw** (year begins; pilgrims at the snow line; first meltwater to every
+  temple); **the Wedding Season** (late summer low water; mass weddings of gods and people; state
+  weddings at the confluence); **the Unwedding** (nine days, nine lamps nightly, the ninth unlit;
+  launched together at the confluence to drift apart); **the Crane Days** (migrations: travel,
+  proposals, letters); **the Drying Day** (the year's dead small gods announced and mourned).
+- **Life-cycle:** birth bath in house water and a **water-name**; **the Source Walk** at about 14,
+  upstream to the lineage's spring and back with a flask; marriage by **the jar-pouring** after a
+  genealogist clears the match; divorce by **the parting of the jar**; death as **going
+  downstream** (cremation to the river in the valleys, sinking in lakes on the plateau, reed rafts
+  in the south), entered as "gone into" the house god.
+- **Food:** no fish from one's own river (a large inter-valley fish trade); first harvest bread to
+  the Grain-Wife.
+- **Body and dress:** **lineage tattoos**, a branching river on the forearm, extended at marriage;
+  blue-grey cloth on holy days.
+
+### Places and art
+
+**Basin-halls** (round, a central basin fed by one channel per married god); temple-cities with
+channels along every street; **the Wedding Steps** at the confluence; the Ninth's river, crossed
+without looking. Art: **lineage maps** painted as river systems; gods with water from their hands,
+married gods braided or doubled; Wedding Songs, Parting Laments; water-jar painting.
+
+### Organisation
+
+**Tenders** (hereditary, married); **the Genealogists** (learned order; must clear every marriage
+of gods and so of people; prized by the academies); temple-city priesthoods; **the Matchmaker**
+(Polity 3's monarch), bound by **the Consent** of the citizens' assembly; guild shrines.
+
+### Inner variety ("streams")
+
+- **Temple-City streams:** the Cold Bride (severe; snow-water only, winter silence); the Salt
+  Weeper (healers and mourners; salt medicines); the Quiet Reach (city of the old and dying); the
+  Clay River (most political; most against the Second Wedding).
+- **The Court stream:** state cult of Polity 3; holds the four town-kept rivers.
+- **The Second Wedding:** remarry the nine (or eight); needs the temple-cities' gods, which they
+  refuse; the assembly divided.
+- **The Source-Walkers:** spring hermits of the plateau, unmarried like springs; tend the youngest
+  gods; walk upstream in old age; the Snow's only priests.
+- **The Drowning Ones:** immersion-trance mystics who "go downstream" alive; a few drown and count
+  it success.
+- **The South streams** (about 15M): river gods wed to monsoon, forest and swamp powers and to the
+  gods of the Tsutkhē and Wimkhē; polygamous god-marriages, ecstatic festivals, possession dances.
+- **The Guild streams:** Kiln, Loom, Salt, Bridge, Mill.
+- **The Pruners** (reform, last two centuries): let small gods dry or marry them off deliberately;
+  the Drying Day a rejoicing. "God-killers" to the genealogists.
+- **The Orphan Springs:** unrecorded village gods tended quietly.
+- **The Theft-Wedders** (criminal heresy): warlords marrying captured gods; rising in the
+  borderlands.
+- **The dams:** damming is the first sin; some valleys tear dams down, some temples bless them for
+  a share of the mill; some Guild temples have married gods to mills.
+
+### Society
+
+Divine weddings seal alliances and divine divorces end them; a god that refuses to part is a casus
+belli. Genealogists are among the most powerful people (bribery common). People are of a river
+before a state. Other faiths' gods are seen as unwedded potential spouses: missionaries propose
+marriages, not conversions. The One Judge's striking is seen as god-murder.
+
+### True layer
+
+- **Marriages are real and slow;** genealogists record "when the god first answered with one
+  voice".
+- **The incest taboo has a basis:** alike patterns gain little when merged.
+- **The dead really go downstream:** local powers absorb the dead who fed them.
+- **The Ninth did not dry up.** The claimant who tried to wed himself to the Ninefold caught part
+  of the Ninth in his failed self; its remnant lies tangled in the king's spread pattern across the
+  Imprinted Province.
+- **The Second Wedding is dangerous:** a power fed by about 74M, far larger than the first; with
+  the Ninth, it would also wed the remnant of a would-be god.
+- **The Drying Day records** are the world's best evidence of how powers starve; the Plain Water
+  learned from them.
