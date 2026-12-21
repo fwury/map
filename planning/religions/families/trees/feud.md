@@ -292,3 +292,111 @@ hundred-panel **Round screens**, calligraphy of the Measures.
 - **Cutting the Monsoon** would divide its face, not its core (the weather itself): not a smaller
   monsoon but **many monsoons, each with its own temper**, for 120 million people.
 - **The Fatteners are right:** scale, not love, is the danger.
+
+---
+
+## 3. The Moon's Lovers (approved 2026-12-21)
+
+**About 8M adherents:** fishing villages of the southwest coast and tidal flats, a hidden minority
+in the coastal cities, and open communities in Polity 9. Self-names **the Night-Kin**; their god
+**the Beloved** or **the Small Lamp** (never the Feud's names).
+
+### History
+
+| When | What happened |
+|---|---|
+| Before the faith | **The tide-fishers:** the richest fishing on the flats comes at the Lesser Moon's spring tides ("the enemy's catch"); its fishers were always half-suspect and quietly fond of the small moon. |
+| About 2,650 years ago | **The Still Tide:** the grave-tide stands still the day the Champion dies. **The Tide-Watcher**, a fisher-poet, asks whose death would give a murdered woman peace, concludes **the Lesser Moon did not kill her**, and begins to sing to it. |
+| 2,600–2,000 years ago | **The Night Songs** spread along the fishing coast; villages become Lover villages in secret ("the enemy's kin"). |
+| About 1,900 years ago | **The First Burning:** three Lover villages burned during a total eclipse; eclipse-night burnings become a centuries-long pattern. |
+| About 1,200 years ago | **The Evidence** compiled, its strongest point taken from the Feud-Songs' own record of the Mother's Grief. |
+| About 300 years ago | **The Sparing:** a great eclipse-year surge spares every Lover village on its stretch of coast; thanks to the Lovers, proof of treason to the Feud; a massacre follows. |
+| About 250 years ago | **The Refuge:** the Knife's theocracy gives them land; open communities in Polity 9. |
+| The last century | The Evidence-Keepers petition for the Knife's Chronicles; the Lovers fear the Last Night will be their extermination. |
+
+### Belief
+
+- **The Beloved is innocent:** the youngest great god, small, quick, easily frightened, loving the
+  sea (hence its strong tides). **The Lovers' story:** a hunter was coming for the Mother; the
+  Beloved saw it first and covered the sun to hide her; the hunter found her in the dark anyway;
+  the Beloved has been blamed for the darkness it made to save her.
+- **Who was the hunter?** The faith's open question and quest. The Still Tide points to the
+  Champion (many now believe it); others say an unknown hill power. The proof exists somewhere.
+- **Love answers accusation:** the accused must be loved; accusation is the world's first
+  violence. Lovers stand with the accused (hiding fugitives, testifying for strangers, nursing the
+  condemned, adopting children of the executed). Sins: **false accusation**; **hatred inherited
+  without question**.
+- **Other gods:** the Monsoon and the tides honoured; the Mother mourned (the Beloved mourns her
+  too); the Monsoon pitied as taught to hate; the Champion not worshipped.
+- **The dead** go to the Beloved, "the lamp for the drowned"; near on bright Lesser Moon nights.
+- **The Unveiling:** the truth known, the Beloved loved by all, the coast's mirrors turned toward
+  the Small Lamp in apology. Some expect it at the Long Eclipse; others expect death then ("the
+  morning after").
+- **Texts:** no scripture. **The Night Songs** (2,600 years of love poetry); **the Evidence** (the
+  dossier, largely unread by ordinary Lovers: "we don't need evidence to love").
+
+### Practice (the Beloved's 12-day cycle, **the Courtship**; the Feud's "Other's count")
+
+- **The Courtship's moods:** new Lesser Moon, absence and longing (a seaward lamp); crescent,
+  shyness and first meeting (introductions); half, quarrels and making up (disputes settled); full,
+  joy and union; waning, parting (the old honoured, the dead remembered).
+- **The Full Night** (every 12 days): **night fishing** on the Beloved's spring tide; **the catch
+  is the sacrament**, "the enemy's catch" eaten together on the shore with songs. Festive in the
+  Refuge, disguised as fishing elsewhere.
+- **Eclipses** are the Beloved hiding its face in grief: **the Hidden Vigil** indoors, mirrors
+  face down, silence until light returns; often in cellars and boats, since eclipse nights are
+  burning nights ("We hide as the Beloved hid her").
+- **Yearly:** **the Still Tide Day** (founding day; songs to the Mother at the grave-tide: "We know
+  it was not him"); **the Sparing** (thanks); **the Night of the Burned** (martyrs).
+- **Life-cycle:** the infant shown the Lesser Moon: "That is your Beloved" (whispered after the
+  public Showing in hidden homes); **the first night-catch** at coming of age; marriage under the
+  full Lesser Moon at the spring tide, shells exchanged, "the Beloved as its witness"; the body
+  rowed out and lowered into the Beloved's spring tide by lamplight.
+- **Signs:** a seaward lamp at the new Lesser Moon; a crescent fish-hook on a cord; the greeting
+  "good tides".
+
+### Organisation and places
+
+**Night-singers** (village poet-priests; no hierarchy); **Evidence-Keepers** (scholar families,
+some at academies abroad); **the tide-villages** (the heartland); **the Refuge** (open towns in
+Polity 9, the only public houses of song). Places: **the Tide-Watcher's Flat** (secret
+pilgrimage); **the Sparing Shore**; the graves of the Burned. Image: **a small lamp over water**,
+never the Moon itself ("you do not draw your beloved for strangers").
+
+### Inner variety
+
+- **The Tide Villages** (traditional; also keep the Feud's public rites).
+- **The Hidden** (urban double lives; tide-pilots, harbour officials, even rain-priests; bear the
+  charge of being "two-faced").
+- **The Refuge** (open, measured under the Knife's rules; the centre of learning).
+- **The Evidence-Keepers** (petition for the Chronicles, gather tide records, court astronomers;
+  allied with the Open Archive and lately the Peacemakers).
+- **The Wed to the Moon** (night-living, unmarried ascetics singing the Courtship without end;
+  composers of the greatest Night Songs).
+- **The Answering Tide** (radical fringe: sabotage eclipse fires, steal mirrors, fight back).
+- **The Reconcilers** (shared mourning for the Mother; the Feud need not admit it was wrong, only
+  stop).
+
+### Society
+
+A capital crime in Polity 34, barely tolerated in the coastal kingdoms; eclipse-night burnings and
+periodic massacres; flight to the Refuge and abroad before the Long Eclipse. The coast's best night
+fishers and tide-pilots; Feud markets depend on "the enemy's catch" (fish fraud common). In coastal
+courts "a Lover's testimony" means one given for someone else. An odd alliance with the Knife;
+welcomed as exiles by the One Sea's Shore and the Cold Current. Art: **the Night Songs** (sung
+across Ēkudō by people who don't know their origin), lamps, shell-work, boat-carving.
+
+### True layer
+
+- **Right about the murder;** the Lesser Moon did not kill the Tide-Mother.
+- **Wrong about the eclipse:** it was the orbits; but the Lesser Moon's core, born of the ancient
+  catastrophe's terror, really is frightened.
+- **Their love is changing it:** 70M feed an enemy face that strikes back; 8M feed a frightened,
+  loving face, also real. **The Sparing was not chance:** the surge struck the hating coasts and
+  turned from the loving villages.
+- **At the Long Eclipse** the face that acts depends partly on whose worship is strongest nearby;
+  if the Lovers are massacred first, only the enemy remains.
+- **The proof is real:** in the Knife's sealed Chronicles (seawater in the inland shrines; the
+  Still Tide).
+
+The family is complete with three religions.
