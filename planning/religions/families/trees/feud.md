@@ -3,6 +3,20 @@
 **Status:** root and outline approved by the author on 2026-12-21. Religions are designed one at a
 time. All names are English working names (Retachiw requested automatically on approval).
 
+*Revised 2026-12-22, approved by the author. Seven changes tie the family to the world religions
+and the revised cosmic plots (`options/IDEAS-3.md`, `sacred-history/cosmic-plots-revision.md`):*
+1. *the moon's debt as a ledger (the temples' storm insurance);*
+2. *the Ending was born here, and the First Knife was its founder's student;*
+3. *the Ferrymen against the Cutters;*
+4. *the Reunion's kept dead as deserters from the Host, and the Lovers' advance consent;*
+5. *the Knife looks at the Terraces;*
+6. *three bids on the Long Eclipse, one of them an abstention;*
+7. *renames: the Empty Seat becomes the Cut Throne; the Watchers of the Ruin become the
+   Ruin-Sitters; the Second Mother becomes the Tide-Child.*
+
+*Names: this file still carries English working names and is to be converted to Retachiw names
+in one pass once the new terms have forms (names rule, `rebuild-plan.md`).*
+
 ## Where
 
 The country of language Family 6 (homeland around 39°S 81°E, spread with farming from about 5,650
@@ -76,7 +90,9 @@ Kinship**; "the Feud" is the outsiders' name.
 | About 2,650 years ago | **The Betrayal:** the empire's priests kill the Champion (their heirs are the Knife). The grave-tide stands still: **the Mother's Grief** in the Songs. |
 | 2,650–1,000 years ago | **The Coast Alone:** back to the Monsoon and the tide-powers; the **Rain-Oracle** arises; wars with the Knife. |
 | About 900 years ago | **The Almanacs:** rain-priests adopt academy astronomy to predict the enemy; their observatories become among the world's best. |
+| About 1,500 years ago | **The Ledger.** The temples of the coastal kingdoms begin paying the blood-price for those the Other kills, and entering each payment as a debt the Other owes. |
 | The last century | **The Date:** Feud astronomers and the academies compute the **Long Eclipse**; the faith turns toward **the Last Night**. |
+| The last 40 years | The Reunion's white ships reach the coast. Polity 34 makes conversion a capital crime. |
 
 ### Belief
 
@@ -100,6 +116,29 @@ Kinship**; "the Feud" is the outsiders' name.
   (risen, the Other destroyed, or the sea takes all, by sect). Now it has a date.
 - **Texts** (mostly oral, written down): **the Feud-Songs**; **the Rain-Almanacs** (2,000 years of
   monsoon arrivals and eclipse tables); **the Count of Wounds**.
+
+### The Ledger
+
+The Count of Wounds began as a recited list of what the Other has taken. For 1,500 years it has
+also been an account book.
+
+- **The entry.** Every death by drowning, every boat lost on the Other's tides, every field
+  salted by a surge is a wound, and by feud law every wound has a blood-price.
+- **The temple pays.** The killer cannot be made to pay yet, so the temple pays the family from
+  its tithes, and enters the sum as a loan to the Other, with interest, "to be collected on the
+  Last Night".
+- **What it is in practice.** It is storm and drowning insurance for a whole coast, and the
+  reason a fishing family can survive a lost boat. Tithes are high, and nobody resents them.
+- **The Reckoners of the Count** keep the books, assess claims, and are bribed and hated like
+  assessors anywhere. False claims ("it was the Old Moon's tide") are tried as fraud against the
+  Mother.
+- **The sum.** After 1,500 years of compounding, the debt is larger than everything the coast
+  owns. The books are read out in part at every eclipse.
+- **The Date has made it a question.** The debt falls due on the Last Night. The temples have
+  never said what the Other can pay with, or what the temples are worth if it does not. Some
+  houses have begun, quietly, to refuse new entries.
+- **The Peacemakers' offer** is, in ledger terms, to write the debt off. This is why the temples
+  hate them.
 
 ### Practice (the sky's time; no daily or weekly rite)
 
@@ -159,8 +198,13 @@ her hair the tides; **the Other never shown**, only a cracked empty disc.
   growing.
 - **The Last Night** (millenarian, last century): land sold, the Host joined, coasts crowded;
   promises of the Mother's rising or the world's end.
-- **The Second Mother** (heresy): the Mother reborn in a child at the Long Eclipse; families hide
-  their children from the searchers.
+- **The Tide-Child** (heresy; earlier written here as "the Second Mother"): the Mother reborn in
+  a child at the Long Eclipse; families hide their children from the searchers.
+- **The Deserters** (the Kinship's word for converts to the Reunion). The dead join the Host of
+  the Rains and will fight on the Last Night. A soul kept at the Terraces is a soldier missing
+  from the line, and with the battle dated, every conversion is counted as desertion in the face
+  of the enemy. In Polity 34 it is a capital crime; in the coastal kingdoms a convert's family is
+  struck from the Ledger.
 - **Folk:** roof rain-jars; bronze eclipse charms; not looking at the Lesser Moon as it rises.
 
 ### Society
@@ -185,6 +229,13 @@ schools of Singers; bronze mirrors; sea-wall reliefs; eclipse drums; rain-songs.
   Moon most driven, the Champion's remnant most loose. Fire-towers and mirrors do nothing to the
   moon; the people on the walls will feed whichever power wins.
 - **The astronomers' date is right.**
+- **The Ledger has shaped the Lesser Moon.** Seventy million people have told it for 1,500 years
+  that it owes more than it can ever pay. A power becomes what it is believed to be: it now
+  carries the debt as a real weight, and a debtor with no hope of paying is dangerous (plot 9).
+- **The eclipse is a vote** (plot 7, revised). The coast will give the largest attention in its
+  history to whatever it believes it is fighting. If it looks up at an enemy, it makes one.
+- **The kept dead are in fact missing from the rains.** The Monsoon takes up the coast's dead as
+  the Songs say. Those the hoarder keeps never reach it.
 
 ---
 
@@ -199,11 +250,13 @@ edge of Fallen empire 4's ruined heartland). Self-name **the Edge** (the line no
 | When | What happened |
 |---|---|
 | About 2,930 years ago | **The Throne-Feeding:** the coast's Champion made state god; hourly compulsory rites, conquered peoples, the king fed beside it as its living seat. |
+| About 2,700 years ago | **The Teacher of Letting Go.** The state god swallows the small gods of the conquered. A priest of one of them, left with nothing to serve, teaches that what cannot be kept should be untied: the founder of the Ending. Among the students is a young temple priest, later the First Knife. |
 | About 2,700 years ago | **The Demands:** the god speaks through priests unbidden, seizes some for days, demands more rites, hours and people; fields untended, famine; priests urging restraint die strangely. |
 | About 2,650 years ago | **The Killing:** forty priests led by **the First Knife**, having found that ending worship could not stop it, **cut** it on **the Night of Many Names**: in every shrine at once its name struck out and replaced by a hundred new names, its cult divided among a hundred small gods. By dawn it broke; the release made **the Godfall**. |
-| About 2,600 years ago | **The Seat:** the surviving priests rule the western remnant; the Forty become permanent; **the Empty Seat** ("No one will be fed beside a god again"). |
+| About 2,600 years ago | **The Seat:** the surviving priests rule the western remnant; the Forty become permanent; **the Cut Throne**: the old throne is sawn in two and the halves are kept in two cities ("No one will be fed beside a god again"). |
 | 2,600–1,000 years ago | **The Measures:** licensed shrines, a census of offerings, the Hundred in rotation; long wars with the Rain-Kin. |
 | About 1,100 years ago | **The Cutters' order** founded; a dozen gods cut in Polity 9 and several abroad, by treaty or hire. |
+| About 2,600 years ago | **The Parting of the Students.** The founder of the Ending calls the Killing a murder done in a hurry, and leaves the country with those who agree. The Edge strikes the teacher's name from its books. |
 | The last century | The Monsoon's cult swells before the Long Eclipse; the Forty debate **cutting the Monsoon**; scholars demand the **Chronicles of the Killing** be unsealed. |
 
 ### Belief
@@ -216,7 +269,11 @@ edge of Fallen empire 4's ruined heartland). Self-name **the Edge** (the line no
   gravest sin (**fattening**); ecstasy, trance and possession are distrusted; moderation in food,
   speech and feeling.
 - **No one beside the god:** no ruler worshipped or fed with a god; the Forty take no offerings;
-  the throne stays empty.
+  the throne stays cut.
+- **The elder sister.** The Edge and the Ending had one teacher. The Ending says a god grown too
+  great should be asked to let go, and waited for. The Edge says they waited, and the fields
+  went untended and the restrainers died. In the Edge's inner teaching the Ending is "the patient
+  sister, who was not there on the night".
 - **The gods:** **the Hundred** (small gods of fields, wells, crafts, roads, weather, sleep,
   healing; to the people simply the gods of the land; the priests' inner teaching: cut from the old
   god); other gods given their measure, the Monsoon's set by the Forty and now thought far too
@@ -249,7 +306,7 @@ edge of Fallen empire 4's ruined heartland). Self-name **the Edge** (the line no
 
 ### Organisation and places
 
-**The Forty** (life council of high priests; faith and state); **the Empty Seat** (dusted daily);
+**The Forty** (life council of high priests; faith and state); **the Cut Throne** (its two halves dusted daily, in two cities, and never brought together);
 **Measurers** (the civil service of Census, licences and Measures); **shrine-keepers** (licensed,
 rotated); **the Cutters** (a few hundred; trained to divide a cult so the god breaks without ruining
 the land; feared; hired abroad at a high price). Places: **the Seat**; **the Hundred Shrines** plus
@@ -262,13 +319,33 @@ all small and the same size; emblem **a measuring-spoon crossed with a knife**.
 - **The Gentle Measure** (reform): rationing and rotation suffice; dissolve the Cutters; peace with
   the Rain-Kin, perhaps an apology for the Champion. Urban, younger priests.
 - **The Cutters** (hard line): cut the Monsoon before the Long Eclipse. The Forty is divided.
-- **The Watchers of the Ruin** (ascetics on the Terraces and the Godfall's fringe): watch for "what
+- **The Ruin-Sitters** (earlier written here as "the Watchers of the Ruin"; ascetics on the Watch-Terraces and the Godfall's fringe): watch for "what
   we cut" stirring; report the Champion's Mourners slipping in; want them stopped by force.
 - **The Fatteners** (underground heresy): love is not a crime; everything given to a beloved god,
   usually the day-god; songs, marriages and martyrs.
 - **The Open Archive** (new; scholars, the Gentle Measure, foreign academies): unseal the
   Chronicles. The Forty refuse.
 - **Folk:** the day-god as personal patron; day-god charms; offerings saved for the god's day.
+
+### Two trades that end gods
+
+- **The Cutters** divide a god by force, for a fee, without asking it.
+- **The Ending's Ferrymen** sit beside a god and offer it rest, for nothing, and leave if it
+  refuses.
+- **Each on the other.** The Cutters call the Ferrymen sentimentalists who have never ended
+  anything dangerous. The Ferrymen call the Cutters butchers who have never asked.
+- **The Monsoon.** Both have been approached about it: the Cutters by the hard line in the
+  Forty, the Ferrymen by the Gentle Measure, who hope a god might be talked down instead.
+- **The Terraces.** The power at the Charnel Terraces is, by the Edge's own measures, the most
+  overfed god in the world. The Cutters want to offer their services abroad for the first time
+  in centuries. The Forty are split: the god is full of the dead, and nobody can say what a
+  cutting would do to them. The Reunion has heard, and its envoys are at the Seat.
+
+### The Long Eclipse
+
+The Forty have ordered **the Silence** for the whole day of the eclipse: no worship, no gods'
+names, eyes down, as on the Night of Many Names. Thirty-five million people are to give their
+attention to nothing. The Cutters wanted the Monsoon cut first and lost the vote by three.
 
 ### Society
 
@@ -292,6 +369,12 @@ hundred-panel **Round screens**, calligraphy of the Measures.
 - **Cutting the Monsoon** would divide its face, not its core (the weather itself): not a smaller
   monsoon but **many monsoons, each with its own temper**, for 120 million people.
 - **The Fatteners are right:** scale, not love, is the danger.
+- **The eclipse Silence is the only abstention in the world.** It withholds thirty-five million
+  people's share of the surge from every power. It also leaves the Hundred untended for a day
+  with the Champion's remnant at its loosest and the Mourners at the Godfall.
+- **A cutting of the hoarder would free its dead into nothing.** The Forty's doubt is sound.
+- **The founder of the Ending was right about the Killing in one respect:** the old god was never
+  asked. Whether it could have been talked down, nobody knows.
 
 ---
 
@@ -312,6 +395,7 @@ in the coastal cities, and open communities in Polity 9. Self-names **the Night-
 | About 1,200 years ago | **The Evidence** compiled, its strongest point taken from the Feud-Songs' own record of the Mother's Grief. |
 | About 300 years ago | **The Sparing:** a great eclipse-year surge spares every Lover village on its stretch of coast; thanks to the Lovers, proof of treason to the Feud; a massacre follows. |
 | About 250 years ago | **The Refuge:** the Knife's theocracy gives them land; open communities in Polity 9. |
+| The last 30 years | **The Advance Words.** Fetchers of the Reunion come to the tide-villages, and whole villages say the consenting words ahead of the Last Night. |
 | The last century | The Evidence-Keepers petition for the Knife's Chronicles; the Lovers fear the Last Night will be their extermination. |
 
 ### Belief
@@ -374,6 +458,14 @@ never the Moon itself ("you do not draw your beloved for strangers").
 - **The Wed to the Moon** (night-living, unmarried ascetics singing the Courtship without end;
   composers of the greatest Night Songs).
 - **The Answering Tide** (radical fringe: sabotage eclipse fires, steal mirrors, fight back).
+- **The Open Vigil** (new). At the Long Eclipse they will not hide. They mean to stand on the
+  shore in the dark and sing the Night Songs aloud, "so that he hears one kind voice". The Tide
+  Villages call it suicide; the Wed to the Moon are going.
+- **The Kept** (new). The Reunion can keep only those who consent aloud before dying, so a
+  sudden death is the one it cannot keep. A people that expects to be burned on a known night
+  has every reason to consent early. Whole villages have said the words together, and Fetchers
+  now live in the Refuge. The Night-singers are uneasy: the dead used to go to the Beloved, "the
+  lamp for the drowned".
 - **The Reconcilers** (shared mourning for the Mother; the Feud need not admit it was wrong, only
   stop).
 
@@ -396,6 +488,10 @@ across Ēkudō by people who don't know their origin), lamps, shell-work, boat-c
   turned from the loving villages.
 - **At the Long Eclipse** the face that acts depends partly on whose worship is strongest nearby;
   if the Lovers are massacred first, only the enemy remains.
+- **The Open Vigil matters.** The face that acts depends on whose attention is nearest. Singers
+  on the open shore are worth more to the frightened face than the same singers in a cellar.
+- **The Kept are lost to the Beloved.** Every Lover kept at the Terraces is one voice fewer
+  feeding the loving face, at the moment it most needs them.
 - **The proof is real:** in the Knife's sealed Chronicles (seawater in the inland shrines; the
   Still Tide).
 
