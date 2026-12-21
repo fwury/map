@@ -1,21 +1,28 @@
-# The family of the Feud (southwest Ēkudō)
+# *Sukdanri Lakhuwan* (the family of the Feud; southwest Ēkudō)
 
 **Status:** root and outline approved by the author on 2026-12-21. Religions are designed one at a
-time. All names are English working names (Retachiw requested automatically on approval).
+time. All names are Retachiw names; each English working name is given once, as a gloss, at the
+name's first occurrence.
 
-*Revised 2026-12-22, approved by the author. Seven changes tie the family to the world religions
-and the revised cosmic plots (`options/IDEAS-3.md`, `sacred-history/cosmic-plots-revision.md`):*
-1. *the moon's debt as a ledger (the temples' storm insurance);*
-2. *the Ending was born here, and the First Knife was its founder's student;*
-3. *the Ferrymen against the Cutters;*
-4. *the Reunion's kept dead as deserters from the Host, and the Lovers' advance consent;*
-5. *the Knife looks at the Terraces;*
-6. *three bids on the Long Eclipse, one of them an abstention;*
-7. *renames: the Empty Seat becomes the Cut Throne; the Watchers of the Ruin become the
-   Ruin-Sitters; the Second Mother becomes the Tide-Child.*
+*Revised 2026-12-22, approved by the author.* Seven changes tie the family to the world religions
+and the revised cosmic plots (`options/IDEAS-3.md`, `sacred-history/cosmic-plots-revision.md`):
+1. the moon's debt as a ledger (the temples' storm insurance);
+2. *Wīslakhu* (the Ending) was born here, and *Oruokhnu* (the First Knife) was its founder's
+   student;
+3. the *Hattsapnwë* (the Ferrymen) against the *Harokhnwë* (the Cutters);
+4. the kept dead of *Holsël* (the Reunion) as deserters from *Garwanri Khēwan* (the Host of the
+   Rains), and the advance consent of the *Nalnwë* (the Lovers);
+5. *Okhtsot* (the Knife) looks at *Sēmdirka* (the Terraces);
+6. three bids on *Lam Mukimël* (the Long Eclipse), one of them an abstention;
+7. renames: the Empty Seat becomes *Okhar Henusips* (the Cut Throne); the Watchers of the Ruin
+   become the *Harsēmsopnwë* (the Ruin-Sitters); the Second Mother becomes *Nērseli* (the
+   Tide-Child).
 
-*Names: this file still carries English working names and is to be converted to Retachiw names
-in one pass once the new terms have forms (names rule, `rebuild-plan.md`).*
+*Names: this file was converted from English working names to Retachiw names on 2026-12-22. The
+forms come from `planning/conlang/names/feud-family-names.md`, `feud-family-names-2.md`,
+`feud-family-names-3.md` and `feud-family-names-4.md`, with `decisions-religions.md`,
+`grandmothers-family-2.md`, `answerers-family-names.md`, `answerers-family-names-2.md`,
+`confluence-family-names-2.md` and `sacred-history-names.md` for the shared terms.*
 
 ## Where
 
@@ -24,475 +31,506 @@ years ago): the monsoon coasts and uplands from about 8°S to 40°S, about 120M 
 (theocracy, 35M, successor of Fallen empire 4); Polity 26 (communal federation with an oracle's
 veto); Polity 34 (military temple realm, far south); the coastal kingdoms (Polities 28, 32).
 
-Fixed by the sacred history: **the Monsoon** (a weather power that grew a mind from attention);
-**the Eclipse War** (about 5,500 years ago; the tide-mother of the southwest sea killed; the Lesser
-Moon blamed); **the Overfed God** of Fallen empire 4, killed by its priests (Godfall at 6.3°S
-89.6°E); **the Long Eclipse**, computed to come within a few years.
+Fixed by the sacred history: ***Garwan*** (the Monsoon; a weather power that grew a mind from
+attention); ***Mukimëlri Kos*** (the Eclipse War; about 5,500 years ago; the tide-mother of the
+southwest sea killed; *Danin* (the Lesser Moon) blamed); ***Ipsëhar*** (the Overfed God) of Fallen
+empire 4, killed by its priests (*harsēm*, the godfall, at 6.3°S 89.6°E); ***Lam Mukimël***,
+computed to come within a few years.
 
-**The family's question:** *who killed the Tide-Mother?*
+**The family's question:** who killed *Nērchena* (the Tide-Mother)?
 
-## The root: the Feud (true story, approved)
+## The root: *Sukdan* (the Feud; true story, approved)
 
-- **About 5,500 years ago** the first farmers on the southwest coast lived by **the Monsoon** and
-  the **Tide-Mother** of the southwest sea. During a run of total eclipses she was killed: the sea
-  drew back for days, a tide rose that never fully fell (the **Mega-Tidal Flat**, her grave-tide,
-  23.5°S 64.2°E), and the rains failed for three years.
-- An eclipse is the Lesser Moon's doing, so the coast concluded **the Lesser Moon killed her**, and
-  swore itself kin to the Monsoon and the surviving tide-powers in a **blood-feud against the
-  Lesser Moon**, running 5,500 years.
+- **About 5,500 years ago** the first farmers on the southwest coast lived by ***Garwan*** and
+  ***Nērchena*** of the southwest sea. During a run of total eclipses she was killed: the sea
+  drew back for days, a tide rose that never fully fell (***Hanë Nērral*** (the Mega-Tidal Flat),
+  her *Sēmnēr* (grave-tide), 23.5°S 64.2°E), and the rains failed for three years.
+- An eclipse is *Danin*'s doing, so the coast concluded ***Danin* killed her**, and
+  swore itself kin to *Garwan* and the surviving tide-powers in a **blood-feud against
+  *Danin***, running 5,500 years.
 - **True layer (known to no one):** a **land power** of the coastal hills killed her while her grip
   was weakest, took a share of her, and kept quiet. The coast worshipped it as **its champion
-  against the Moon**; over three thousand years it grew into Fallen empire 4's state power, **the
-  Overfed God**. When its priests killed it about 2,650 years ago, **the grave-tide stood still
+  against *Danin***; over three thousand years it grew into Fallen empire 4's state power,
+  ***Ipsëhar***. When its priests killed it about 2,650 years ago, ***Sēmnēr* stood still
   for a day**, the first time in 2,850 years. Chroniclers recorded a portent; no one connected the
-  two. The feud rests on a false accusation; the Lesser Moon's feud with the Monsoon is now real on
+  two. The feud rests on a false accusation; *Danin*'s feud with *Garwan* is now real on
   both sides.
-- **Now** the Long Eclipse, the longest darkening since the Eclipse War, is coming, and every
+- **Now** *Lam Mukimël*, the longest darkening since *Mukimëlri Kos*, is coming, and every
   religion of the family reads it as the feud's climax.
 
 ## The religions (outline approved)
 
-1. **The Feud** (polytheistic; about 70M; coasts and monsoon lowlands; Polity 26's oracle and
-   Polity 34's war-temples): the Monsoon, the tide-powers, winds and rivers; the Tide-Mother as
-   martyred goddess; humans sworn kin in the blood-feud; eclipse rites as battles; the monsoon's
-   arrival the great feast; pilgrimage to the grave-tide; preparing for the Long Eclipse as **the
-   Last Night**.
-2. **The Knife** (priestly theocracy; about 35M; Polity 9): heirs of the priests who killed the
-   Overfed God; **no god may grow too great**. They **cut** gods (splitting cults, rotating and
-   rationing worship, killing as a last resort). Wary of the Monsoon's growing cult. True layer:
-   they killed the murderer unknowingly; their sealed chronicles record the day the grave-tide
+1. ***Sukdan*** (polytheistic; about 70M; coasts and monsoon lowlands; Polity 26's oracle and
+   Polity 34's *sukdanharsotaka* (war-temples)): *Garwan*, the tide-powers, winds and rivers;
+   *Nērchena* as martyred goddess; humans sworn kin in the blood-feud; eclipse rites as battles;
+   the monsoon's arrival the great feast; pilgrimage to *Sēmnēr*; preparing for *Lam Mukimël* as
+   ***Tsōnu Muk*** (the Last Night).
+2. ***Okhtsot*** (priestly theocracy; about 35M; Polity 9): heirs of the priests who killed
+   *Ipsëhar*; **no god may grow too great**. They **cut** (*okh*) gods (splitting cults, rotating
+   and rationing worship, killing as a last resort). Wary of *Garwan*'s growing cult. True layer:
+   they killed the murderer unknowingly; their sealed chronicles record the day *Sēmnēr*
    stood still.
-3. **The Moon's Lovers** (devotional and mystical; about 8M; persecuted): the Lesser Moon is
-   innocent, a young frightened god framed. Night people and fishers of the strong tides, on the
-   12-day cycle; love poetry to an accused god; they seek the real killer. Hunted on eclipse
-   nights. True layer: they are right.
+3. ***Daninri Nalnwë*** (the Moon's Lovers; devotional and mystical; about 8M; persecuted):
+   *Danin* is innocent, a young frightened god framed. Night people and fishers of the strong
+   tides, on the 12-day cycle; love poetry to an accused god; they seek the real killer. Hunted on
+   eclipse nights. True layer: they are right.
 - **Folk:** interior hill and forest peoples and the Tsutkhē keep local religions outside the
   feud.
 
-**Hooks:** a climax with a published date; the proof sealed in the Knife's archive; the Monsoon's
+**Hooks:** a climax with a published date; the proof sealed in *Okhtsot*'s archive; *Garwan*'s
 cult growing as the eclipse nears; every faith wrong about the enemy except the hunted one.
 
 ---
 
-## 1. The Feud (approved 2026-12-21)
+## 1. *Sukdan* (the Feud; approved 2026-12-21)
 
 **About 70M adherents:** the monsoon coasts and lowlands; the coastal kingdoms (Polities 28, 32),
-Polity 26's oracle federation, Polity 34's temple realm. Self-names **the Rain-Kin** and **the
-Kinship**; "the Feud" is the outsiders' name.
+Polity 26's oracle federation, Polity 34's temple realm. Self-names ***Garhol*** (the Rain-Kin) and
+***Holwan*** (the Kinship); "*Sukdan*" is the outsiders' name.
 
 ### History
 
 | When | What happened |
 |---|---|
-| About 5,500 years ago | **The Mother's Death**; the coast swears **the Oath of Kin**. |
-| 5,500–3,000 years ago | **The Champion**, a coastal hill-god believed to fight the Moon, is fed as protector; the **Feud-Songs** take shape. |
-| About 2,930 years ago | **The Throne:** Fallen empire 4 makes the Champion its state god. |
-| About 2,650 years ago | **The Betrayal:** the empire's priests kill the Champion (their heirs are the Knife). The grave-tide stands still: **the Mother's Grief** in the Songs. |
-| 2,650–1,000 years ago | **The Coast Alone:** back to the Monsoon and the tide-powers; the **Rain-Oracle** arises; wars with the Knife. |
-| About 900 years ago | **The Almanacs:** rain-priests adopt academy astronomy to predict the enemy; their observatories become among the world's best. |
-| About 1,500 years ago | **The Ledger.** The temples of the coastal kingdoms begin paying the blood-price for those the Other kills, and entering each payment as a debt the Other owes. |
-| The last century | **The Date:** Feud astronomers and the academies compute the **Long Eclipse**; the faith turns toward **the Last Night**. |
-| The last 40 years | The Reunion's white ships reach the coast. Polity 34 makes conversion a capital crime. |
+| About 5,500 years ago | ***Chenari Hirs*** (the Mother's Death); the coast swears ***Holyims*** (the Oath of Kin). |
+| 5,500–3,000 years ago | ***Dantsapnu*** (the Champion), a coastal hill-god believed to fight *Danin*, is fed as protector; the ***Sukdanwatsika*** (the Feud-Songs) take shape. |
+| About 2,930 years ago | ***Henusips*** (the Throne): Fallen empire 4 makes *Dantsapnu* its state god. |
+| About 2,650 years ago | ***Rikhs*** (the Betrayal): the empire's priests kill *Dantsapnu* (their heirs are *Okhtsot*). *Sēmnēr* stands still: ***Chenari Wirs*** (the Mother's Grief) in the *Sukdanwatsika*. |
+| 2,650–1,000 years ago | ***Kan Kunader*** (the Coast Alone): back to *Garwan* and the tide-powers; ***Garraknu*** (the Rain-Oracle) arises; wars with *Okhtsot*. |
+| About 900 years ago | ***Gartsukhjitska*** (the Almanacs): *garharkhēwan* (rain-priests) adopt academy astronomy to predict the enemy; their observatories become among the world's best. |
+| About 1,500 years ago | ***Suktsipsëjits*** (the Ledger). The temples of the coastal kingdoms begin paying the *suktsips* (blood-price) for those *Dan* (the Other) kills, and entering each payment as a debt *Dan* owes. |
+| The last century | ***Tsukhar Imël*** (the Date): *Sukdan* astronomers and the academies compute ***Lam Mukimël***; the faith turns toward ***Tsōnu Muk***. |
+| The last 40 years | *Holsël*'s *pas hatka* (white ships) reach the coast. Polity 34 makes conversion a capital crime. |
 
 ### Belief
 
-- **The world is a feud:** the Monsoon, the Mother's children (the tides), winds, rivers and the
-  sworn, against the Lesser Moon, never named: **"the Bright Thief"** or **"the Other"**.
-- **Gods:** **the Monsoon** ("the Arriving One"; rain-lord, generous, proud, late; head of the
-  kin); **the Tide-Mother** (martyr under the grave-tide, "still breathing out"); **the Mother's
-  children** (**the Bore**, warrior up the rivers; **the Twins of the high water**; **the Quiet
-  Neap**, healer); **the Dry Wind** (the Monsoon's hard sibling, lord of the dry season); **the
-  Cyclone** (the Monsoon's wrath); **the Old Moon** (the Greater Moon, the Other's elder, a reluctant
-  witness petitioned to restrain it); **the Paddy, the Rivers, the Hills** (local); **the
-  Champion** (fallen, mourned, rarely worshipped openly).
-- **Ethics of kinship:** keep faith with kin (abandoning kin is the worst sin); no peace with the
-  Other; honour and the price of blood (rules, truces, prices, not wild vengeance); **the truce of
-  the rains** after the Coming. Human feud law (blood-prices, truce days, arbitration) underlies
-  coastal civil law.
-- **The dead join the Host:** the tides carry them out, the Monsoon lifts them; **the Host of the
-  Rains** returns with every rain and will fight on the Last Night ("my grandmother is in this
-  one").
-- **The Last Night:** the Other strikes again; Host, tides and kin meet it; the Mother avenged
-  (risen, the Other destroyed, or the sea takes all, by sect). Now it has a date.
-- **Texts** (mostly oral, written down): **the Feud-Songs**; **the Rain-Almanacs** (2,000 years of
-  monsoon arrivals and eclipse tables); **the Count of Wounds**.
+- **The world is a feud:** *Garwan*, *Chenari Selyë* (the Mother's children; the tides), winds,
+  rivers and the sworn, against *Danin*, never named: ***Wimdopnu*** ("the Bright Thief") or
+  ***Dan***.
+- **Gods:** ***Garwan*** (*Dirnuhar*, "the Arriving One"; rain-lord, generous, proud, late; head
+  of the kin); ***Nērchena*** (martyr under *Sēmnēr*, "still breathing out"); ***Chenari
+  Selyë*** (***Hoknēr*** (the Bore), warrior up the rivers; ***Dalnērri Rōselyë*** (the Twins of
+  the high water); ***Dū Nēr*** (the Quiet Neap), healer); ***Dokh Han*** (the Dry Wind;
+  *Garwan*'s hard sibling, lord of the dry season); ***Kolsōkh*** (the Cyclone; *Garwan*'s
+  wrath); ***Aru Kheli*** (the Old Moon; *Hanëkhëli* (the Greater Moon), *Dan*'s elder, a
+  reluctant witness petitioned to restrain it); ***Hapral*, *Orë*, *Galka*** (the Paddy, the
+  Rivers, the Hills; local); ***Dantsapnu*** (fallen, mourned, rarely worshipped openly).
+- **Ethics of kinship:** keep faith with kin (abandoning kin is the worst sin); no peace with
+  *Dan*; honour and the price of blood (rules, truces, prices, not wild vengeance);
+  ***Garwanri Tsō*** (the truce of the rains) after *Dirs* (the Coming). Human *Sukdanri Shim*
+  (feud law; *suktsipska*, truce days, arbitration) underlies coastal civil law.
+- **The dead join *Garwanri Khēwan*:** the tides carry them out, *Garwan* lifts them;
+  ***Garwanri Khēwan*** returns with every rain and will fight on *Tsōnu Muk* (*Nari orupira
+  tsidë lā*, "my grandmother is in this one").
+- ***Tsōnu Muk*:** *Dan* strikes again; *Garwanri Khēwan*, tides and kin meet it; *Chena* (the
+  Mother) avenged (risen, *Dan* destroyed, or the sea takes all, by sect). Now it has a date.
+- **Texts** (mostly oral, written down): **the *Sukdanwatsika***; **the *Gartsukhjitska*** (the
+  Rain-Almanacs; 2,000 years of monsoon arrivals and eclipse tables); ***Okhri Tsukh*** (the Count
+  of Wounds).
 
-### The Ledger
+### *Suktsipsëjits*
 
-The Count of Wounds began as a recited list of what the Other has taken. For 1,500 years it has
+*Okhri Tsukh* began as a recited list of what *Dan* has taken. For 1,500 years it has
 also been an account book.
 
-- **The entry.** Every death by drowning, every boat lost on the Other's tides, every field
-  salted by a surge is a wound, and by feud law every wound has a blood-price.
+- **The entry.** Every death by drowning, every boat lost on *Dan*'s tides, every field
+  salted by a surge is a wound, and by *Sukdanri Shim* every wound has a *suktsips*.
 - **The temple pays.** The killer cannot be made to pay yet, so the temple pays the family from
-  its tithes, and enters the sum as a loan to the Other, with interest, "to be collected on the
-  Last Night".
+  its tithes, and enters the sum as a loan to *Dan*, with interest, "to be collected on
+  *Tsōnu Muk*".
 - **What it is in practice.** It is storm and drowning insurance for a whole coast, and the
   reason a fishing family can survive a lost boat. Tithes are high, and nobody resents them.
-- **The Reckoners of the Count** keep the books, assess claims, and are bribed and hated like
-  assessors anywhere. False claims ("it was the Old Moon's tide") are tried as fraud against the
-  Mother.
+- **The *Okhtsukhnwë*** (the Reckoners of the Count) keep the books, assess claims, and are bribed
+  and hated like assessors anywhere. False claims ("it was *Aru Kheli*'s tide") are tried as fraud
+  against *Chena*.
 - **The sum.** After 1,500 years of compounding, the debt is larger than everything the coast
   owns. The books are read out in part at every eclipse.
-- **The Date has made it a question.** The debt falls due on the Last Night. The temples have
-  never said what the Other can pay with, or what the temples are worth if it does not. Some
+- ***Tsukhar Imël* has made it a question.** The debt falls due on *Tsōnu Muk*. The temples have
+  never said what *Dan* can pay with, or what the temples are worth if it does not. Some
   houses have begun, quietly, to refuse new entries.
-- **The Peacemakers' offer** is, in ledger terms, to write the debt off. This is why the temples
-  hate them.
+- **The offer of the *Tsōpelnwë*** (the Peacemakers) is, in ledger terms, to write the debt off.
+  This is why the temples hate them.
 
 ### Practice (the sky's time; no daily or weekly rite)
 
-- **Calendar:** the year begins at **the Coming** (the monsoon's arrival, predicted by the Oracle,
-  announced by rain-priests); two seasons, **the Rains** and **the Dry**; the Greater Moon's months
-  named for the weather; the Lesser Moon's 12-day cycle is **"the Other's count"**, tracked like an
-  enemy's movements, never used to name days.
-- **The Doubled Tide** (about monthly, both moons pulling together): the Old Moon's tide is the
-  Mother's children, the Other's is the enemy. Villages hold **the Shore**: everyone on the sea
-  walls with drums and torches until the tide turns ("We hold the land for her"). Weddings, oaths
-  and reconciliations are made then.
-- **The Coming:** jars out for the first true rain, everyone stands in it, the first rainwater
-  drunk as a sacrament; nine days' truce; songs to the returning dead ("Who came home in this
-  rain?").
-- **Eclipses are battles:** **the Darkening Noise** (drums, gongs, shouting, slings at the sky);
-  **fire lent to the sun** (hill bonfires, bronze mirrors angled up); the Count recited; damage
-  added afterwards. A total eclipse is a war-night.
-- **The Dry:** sea-wall repair, retelling the Songs, blood-price settlements.
-- **The Walk Out:** once in a life, at the Dry's lowest tide, kilometres across the Mega-Tidal Flat
-  to **the Mother's Pool**; the tide outruns people and every year some drown, counted holy ("she
-  took them home").
-- **Life-cycle:** **the Showing** at the first new Lesser Moon after birth ("That is your enemy…
-  That is your kin"); **the First Shore** at coming of age (a war-night in an eclipse year);
-  **the kin-line**, an indigo tide-line tattoo at the temple (both temples for the Shore Host);
-  marriage as **the joining of lines** at a Doubled Tide, bride-price in rain-jars and sea-wall
-  labour; **giving to the tide**, burial in tidal mud at the Doubled Tide (inland, to the river).
-- **Food:** no fish from the Other's tides ("the enemy's catch"; markets label fish by tide); first
-  rice of the Rains to the Monsoon; no fasting on eclipse days ("you fight fed").
+- **Calendar:** the year begins at ***Dirs*** (the monsoon's arrival, predicted by *Garraknu*,
+  announced by *garharkhēwan*); two seasons, ***Garka*** (the Rains) and ***Dokh*** (the Dry);
+  *Hanëkhëli*'s months named for the weather; *Danin*'s 12-day cycle is ***Danri Tsukh*** ("the
+  Other's count"), tracked like an enemy's movements, never used to name days.
+- ***Rōnēr*** (the Doubled Tide; about monthly, both moons pulling together): *Aru Kheli*'s tide
+  is *Chenari Selyë*, *Dan*'s is the enemy. Villages hold ***Kunadertsap*** (the Shore): everyone
+  on the *kunatalka* (sea walls) with drums and torches until the tide turns (*Dō sakë tsapnar*,
+  "We hold the land for her"). Weddings, oaths and reconciliations are made then.
+- ***Dirs*:** jars out for the first true rain, everyone stands in it, the first rainwater
+  drunk as a sacrament; nine days' truce; songs to the returning dead (*Pi tsi gardë sotawë
+  dirōl?*, "Who came home in this rain?").
+- **Eclipses are battles:** ***Mukimëlri Khor*** (the Darkening Noise; drums, gongs, shouting,
+  slings at the sky); ***Wimkë Hur*** (fire lent to the sun; hill bonfires, bronze mirrors angled
+  up); *Okhri Tsukh* recited; damage added afterwards. A total eclipse is a war-night.
+- ***Dokh*:** *kunatal* repair, retelling the *Sukdanwatsika*, *suktsips* settlements.
+- ***Sēmnērbiks*** (the Walk Out): once in a life, at *Dokh*'s lowest tide, kilometres across
+  *Hanë Nērral* to ***Chenari Khemtsi*** (the Mother's Pool); the tide outruns people and every
+  year some drown, counted holy (*Sa sāta sotawë dovōl*, "she took them home").
+- **Life-cycle:** ***Rettsirs*** (the Showing) at the first new *Danin* after birth (*To chiri dan
+  lā… To chiri hol lā*, "That is your enemy… That is your kin"); ***Kan Kunadertsap*** (the First
+  Shore) at coming of age (a war-night in an eclipse year); ***nērjetar*** (the kin-line), an
+  indigo tide-line tattoo at the temple (both temples for the *Kunadertsapnwë* (the Shore Host));
+  marriage as ***Jetarnod*** (the joining of lines) at a *Rōnēr*, bride-price in rain-jars and
+  *kunatal* labour; ***Nērwë Tsips*** (giving to the tide), burial in tidal mud at *Rōnēr*
+  (inland, to the river).
+- **Food:** no fish from *Dan*'s tides (*Danri Dakh*, "the enemy's catch"; markets label fish by
+  tide); first rice of *Garka* to *Garwan*; no fasting on eclipse days (*Evar tsapik*, "you fight
+  fed").
 - **Dress:** indigo and rain-grey; bronze neck-mirrors turned to the sun on eclipse days.
 
 ### Organisation and places
 
-**Rain-priests** (district clergy; astronomy, weather, Almanacs, Songs; run the observatories;
-married); **the Rain-Oracle** of Polity 26 (chosen in childhood; reads the monsoon by tasting wind
-and sea and by trance; legal veto over war and planting; announces the Coming); **the Shore Host**
-of Polity 34 (military temple order sworn for the Last Night; runs the realm; doubled since the
-Date); **the Tide-keepers** of the Flat (guides, tide-bells, the drowned, the Pool); **the
-Singers**. Places: the Mega-Tidal Flat and the Mother's Pool; **the Observatories** with war-gongs;
-**the Oracle's Seat** on a headland facing the monsoon; war-temples; every village's **sea wall**,
-which is sacred. Images: the Monsoon as a cloud-figure with open arms; the Mother lying under water,
-her hair the tides; **the Other never shown**, only a cracked empty disc.
+***Garharkhēwan*** (district clergy; astronomy, weather, *Gartsukhjitska*, *Sukdanwatsika*; run
+the observatories; married); ***Garraknu*** of Polity 26 (chosen in childhood; reads the monsoon
+by tasting wind and sea and by trance; legal veto over war and planting; announces *Dirs*); **the
+*Kunadertsapnwë*** of Polity 34 (military temple order sworn for *Tsōnu Muk*; runs the realm;
+doubled since *Tsukhar Imël*); **the *Nērtsapnwë*** (the Tide-keepers) of *Hanë Nērral* (guides,
+tide-bells, the drowned, *Chenari Khemtsi*); **the *Watsikhornwë*** (the Singers). Places: *Hanë
+Nērral* and *Chenari Khemtsi*; **the *dostërka*** (the Observatories) with war-gongs;
+***Garraknuri Sips*** (the Oracle's Seat) on a headland facing the monsoon; *sukdanharsotaka*;
+every village's ***kunatal***, which is sacred. Images: *Garwan* as a cloud-figure with open arms;
+*Chena* lying under water, her hair the tides; ***Dan* never shown**, only *Okhar Kol* (a cracked
+empty disc).
 
 ### Inner variety
 
-- **The Coast Kinship** (mainstream).
-- **The Oracle Federation** (Polity 26): faith and law through the Oracle, in politics and
-  marriage too.
-- **The Shore Host** (Polity 34): the Last Night as a battle to be won with weapons, fire-towers and
-  mirrors; no mercy for the Other or its Lovers.
-- **The Inland Kin** (upland farmers): the Monsoon, the Paddy and the rivers; rain-dances and
-  field-shrines; the feud mostly recited.
-- **The Champion's Mourners:** honour the murdered protector, hate the Knife; pilgrimages to the
-  Godfall (6.3°S 89.6°E) "so he is not forgotten"; some want to **raise the Champion** before the
-  Last Night.
-- **The Peacemakers** (new reform): not that the Other is innocent, but 5,500 years is enough;
-  arbitration through the Old Moon and a blood-price to the Other. Attacked on eclipse nights;
+- ***Kunaderri Holwan*** (the Coast Kinship; mainstream).
+- ***Garraknuri Holka*** (the Oracle Federation; Polity 26): faith and law through *Garraknu*, in
+  politics and marriage too.
+- **The *Kunadertsapnwë*** (Polity 34): *Tsōnu Muk* as a battle to be won with weapons,
+  fire-towers and mirrors; no mercy for *Dan* or its *Nalnwë*.
+- ***Pumidōri Holwan*** (the Inland Kin; upland farmers): *Garwan*, *Hapral* and the rivers;
+  rain-dances and field-shrines; the feud mostly recited.
+- **The *Dantsapnuri Wurnwë*** (the Champion's Mourners): honour the murdered protector, hate
+  *Okhtsot*; pilgrimages to *Dantsapnuri Harsēm* (the Champion's Godfall; 6.3°S 89.6°E) "so he is
+  not forgotten"; some want to **raise *Dantsapnu*** before *Tsōnu Muk*.
+- **The *Tsōpelnwë*** (new reform): not that *Dan* is innocent, but 5,500 years is enough;
+  arbitration through *Aru Kheli* and a *suktsips* to *Dan*. Attacked on eclipse nights;
   growing.
-- **The Last Night** (millenarian, last century): land sold, the Host joined, coasts crowded;
-  promises of the Mother's rising or the world's end.
-- **The Tide-Child** (heresy; earlier written here as "the Second Mother"): the Mother reborn in
-  a child at the Long Eclipse; families hide their children from the searchers.
-- **The Deserters** (the Kinship's word for converts to the Reunion). The dead join the Host of
-  the Rains and will fight on the Last Night. A soul kept at the Terraces is a soldier missing
+- ***Tsōnu Muk*** (millenarian, last century): land sold, *Garwanri Khēwan* joined, coasts
+  crowded; promises of *Chena*'s rising or the world's end.
+- ***Nērseli*** (heresy): *Chena* reborn in
+  a child at *Lam Mukimël*; families hide their children from the searchers.
+- **The *Tūnwë*** (the Deserters; *Holwan*'s word for converts to *Holsël*). The dead join
+  *Garwanri Khēwan* and will fight on *Tsōnu Muk*. A soul kept at *Sēmdirka* is a soldier missing
   from the line, and with the battle dated, every conversion is counted as desertion in the face
   of the enemy. In Polity 34 it is a capital crime; in the coastal kingdoms a convert's family is
-  struck from the Ledger.
-- **Folk:** roof rain-jars; bronze eclipse charms; not looking at the Lesser Moon as it rises.
+  struck from *Suktsipsëjits*.
+- **Folk:** roof rain-jars; bronze eclipse charms; not looking at *Danin* as it rises.
 
 ### Society
 
-Feud law (vendettas legal, usually settled with money and ceremony). Rain-priests among the world's
-best astronomers; the academies depend on their tables. Twenty-six centuries of enmity with the
-Knife ("the priests who stabbed the Champion"), raids and massacres at the Godfall frontier.
-Persecution of the Moon's Lovers (capital in Polity 34). Before the Long Eclipse: trade disrupted,
-armies mustering, academies planning to observe from Feud observatories. Art: the Feud-Songs and
-schools of Singers; bronze mirrors; sea-wall reliefs; eclipse drums; rain-songs.
+*Sukdanri Shim* (vendettas legal, usually settled with money and ceremony). *Garharkhēwan* among
+the world's best astronomers; the academies depend on their tables. Twenty-six centuries of enmity
+with *Okhtsot* ("the priests who stabbed *Dantsapnu*"), raids and massacres at the *Dantsapnuri
+Harsēm* frontier. Persecution of the *Daninri Nalnwë* (capital in Polity 34). Before *Lam
+Mukimël*: trade disrupted, armies mustering, academies planning to observe from *Sukdan*
+observatories. Art: the *Sukdanwatsika* and schools of *Watsikhornwë*; bronze mirrors; *kunatal*
+reliefs; eclipse drums; rain-songs.
 
 ### True layer
 
-- **The Monsoon is real and the feud has shaped it:** its face is a vengeful kinsman's; in eclipse
-  years it strikes with cyclones at coasts where the Lesser Moon's cults are strongest.
-- **The Lesser Moon is innocent of the Mother's death,** but 5,500 years of hatred have pushed it
+- ***Garwan* is real and the feud has shaped it:** its face is a vengeful kinsman's; in eclipse
+  years it strikes with cyclones at coasts where *Danin*'s cults are strongest.
+- ***Danin* is innocent of *Chena*'s death,** but 5,500 years of hatred have pushed it
   into a real feud; in eclipse years its tides strike back.
-- **The Mother is dead;** the grave-tide is her remnant, which stood still when her killer died.
-- **The Champion was the murderer.** The Mourners are feeding its remnant at the Godfall; raised
-  before the Last Night, it would be the power that killed the Mother.
-- **The Long Eclipse will be real and dangerous:** every hold weakest, the Monsoon and the Lesser
-  Moon most driven, the Champion's remnant most loose. Fire-towers and mirrors do nothing to the
+- ***Chena* is dead;** *Sēmnēr* is her remnant, which stood still when her killer died.
+- ***Dantsapnu* was the murderer.** The *Dantsapnuri Wurnwë* are feeding its remnant at
+  *Dantsapnuri Harsēm*; raised before *Tsōnu Muk*, it would be the power that killed *Chena*.
+- ***Lam Mukimël* will be real and dangerous:** every hold weakest, *Garwan* and *Danin* most
+  driven, *Dantsapnu*'s remnant most loose. Fire-towers and mirrors do nothing to the
   moon; the people on the walls will feed whichever power wins.
 - **The astronomers' date is right.**
-- **The Ledger has shaped the Lesser Moon.** Seventy million people have told it for 1,500 years
+- ***Suktsipsëjits* has shaped *Danin*.** Seventy million people have told it for 1,500 years
   that it owes more than it can ever pay. A power becomes what it is believed to be: it now
   carries the debt as a real weight, and a debtor with no hope of paying is dangerous (plot 9).
 - **The eclipse is a vote** (plot 7, revised). The coast will give the largest attention in its
   history to whatever it believes it is fighting. If it looks up at an enemy, it makes one.
-- **The kept dead are in fact missing from the rains.** The Monsoon takes up the coast's dead as
-  the Songs say. Those the hoarder keeps never reach it.
+- **The kept dead are in fact missing from the rains.** *Garwan* takes up the coast's dead as
+  the *Sukdanwatsika* say. Those the hoarder keeps never reach it.
 
 ---
 
-## 2. The Knife (approved 2026-12-21)
+## 2. *Okhtsot* (the Knife; approved 2026-12-21)
 
 **About 35M adherents,** almost all in Polity 9 (theocracy; seat around 13°S 79°E, on the western
-edge of Fallen empire 4's ruined heartland). Self-name **the Edge** (the line no god may cross);
-"the Knife" is the outsiders' name, above all the Rain-Kin's.
+edge of Fallen empire 4's ruined heartland). Self-name ***Halikap*** (the Edge; the line no god
+may cross); "*Okhtsot*" is the outsiders' name, above all the *Garhol*'s.
 
 ### History
 
 | When | What happened |
 |---|---|
-| About 2,930 years ago | **The Throne-Feeding:** the coast's Champion made state god; hourly compulsory rites, conquered peoples, the king fed beside it as its living seat. |
-| About 2,700 years ago | **The Teacher of Letting Go.** The state god swallows the small gods of the conquered. A priest of one of them, left with nothing to serve, teaches that what cannot be kept should be untied: the founder of the Ending. Among the students is a young temple priest, later the First Knife. |
-| About 2,700 years ago | **The Demands:** the god speaks through priests unbidden, seizes some for days, demands more rites, hours and people; fields untended, famine; priests urging restraint die strangely. |
-| About 2,650 years ago | **The Killing:** forty priests led by **the First Knife**, having found that ending worship could not stop it, **cut** it on **the Night of Many Names**: in every shrine at once its name struck out and replaced by a hundred new names, its cult divided among a hundred small gods. By dawn it broke; the release made **the Godfall**. |
-| About 2,600 years ago | **The Seat:** the surviving priests rule the western remnant; the Forty become permanent; **the Cut Throne**: the old throne is sawn in two and the halves are kept in two cities ("No one will be fed beside a god again"). |
-| 2,600–1,000 years ago | **The Measures:** licensed shrines, a census of offerings, the Hundred in rotation; long wars with the Rain-Kin. |
-| About 1,100 years ago | **The Cutters' order** founded; a dozen gods cut in Polity 9 and several abroad, by treaty or hire. |
-| About 2,600 years ago | **The Parting of the Students.** The founder of the Ending calls the Killing a murder done in a hurry, and leaves the country with those who agree. The Edge strikes the teacher's name from its books. |
-| The last century | The Monsoon's cult swells before the Long Eclipse; the Forty debate **cutting the Monsoon**; scholars demand the **Chronicles of the Killing** be unsealed. |
+| About 2,930 years ago | ***Henusipsëri Ebtsirs*** (the Throne-Feeding): the coast's *Dantsapnu* made state god; hourly compulsory rites, conquered peoples, the king fed beside it as its living seat. |
+| About 2,700 years ago | ***Wīsyuna*** (the Teacher of Letting Go). The state god swallows the small gods of the conquered. A priest of one of them, left with nothing to serve, teaches that what cannot be kept should be untied: the founder of *Wīslakhu*. Among the students is a young temple priest, later *Oruokhnu*. |
+| About 2,700 years ago | ***Harri Nikska*** (the Demands): the god speaks through priests unbidden, seizes some for days, demands more rites, hours and people; fields untended, famine; priests urging restraint die strangely. |
+| About 2,650 years ago | ***Ipsëharri Okh*** (the Killing): forty priests led by ***Oruokhnu***, having found that ending worship could not stop it, **cut** it on ***Yets Khilakari Muk*** (the Night of Many Names): in every shrine at once its name struck out and replaced by a hundred new names, its cult divided among a hundred small gods. By dawn it broke; the release made ***Dantsapnuri Harsēm***. |
+| About 2,600 years ago | ***Sips*** (the Seat): the surviving priests rule the western remnant; ***Yap Lū*** (the Forty) become permanent; ***Okhar Henusips***: the old throne is sawn in two and the halves are kept in two cities (*Harri pakhdë pi tē ebtsirëlan*, "No one will be fed beside a god again"). |
+| 2,600–1,000 years ago | ***Halika*** (the Measures): licensed shrines, a census of offerings, *Yets Harë* (the Hundred) in rotation; long wars with the *Garhol*. |
+| About 1,100 years ago | ***Harokhnwëri Hol*** (the Cutters' order) founded; a dozen gods cut in Polity 9 and several abroad, by treaty or hire. |
+| About 2,600 years ago | ***Milāri Okh*** (the Parting of the Students). The founder of *Wīslakhu* calls *Ipsëharri Okh* a murder done in a hurry, and leaves the country with those who agree. *Halikap* strikes the teacher's name from its books. |
+| The last century | *Garwan*'s cult swells before *Lam Mukimël*; *Yap Lū* debate **cutting *Garwan***; scholars demand the ***Okhri Khelanka*** (the Chronicles of the Killing) be unsealed. |
 
 ### Belief
 
 - **Gods are fire:** necessary and dangerous; given too much they grow, grown too great they
-  demand, and a demanding god eats a people. **"Feed, but never fatten."**
-- **The Edge:** every god has a **measure**; the priesthood keeps it there by rationing, rotation
-  and, at last, the Knife.
-- **The held breath:** restraint is the highest piety; excess devotion, even from love, is the
-  gravest sin (**fattening**); ecstasy, trance and possession are distrusted; moderation in food,
-  speech and feeling.
-- **No one beside the god:** no ruler worshipped or fed with a god; the Forty take no offerings;
+  demand, and a demanding god eats a people. ***Ebtsir; hanëtsir tē***, **"Feed, but never
+  fatten."**
+- ***Halikap*:** every god has a ***hali*** (measure); the priesthood keeps it there by
+  rationing, rotation and, at last, *Okhtsot*.
+- ***Tsapar Han*** (the held breath): restraint is the highest piety; excess devotion, even from
+  love, is the gravest sin (***hanëtsirs***, fattening); ecstasy, trance and possession are
+  distrusted; moderation in food, speech and feeling.
+- **No one beside the god:** no ruler worshipped or fed with a god; *Yap Lū* take no offerings;
   the throne stays cut.
-- **The elder sister.** The Edge and the Ending had one teacher. The Ending says a god grown too
-  great should be asked to let go, and waited for. The Edge says they waited, and the fields
-  went untended and the restrainers died. In the Edge's inner teaching the Ending is "the patient
-  sister, who was not there on the night".
-- **The gods:** **the Hundred** (small gods of fields, wells, crafts, roads, weather, sleep,
+- **The elder sister.** *Halikap* and *Wīslakhu* had one teacher. *Wīslakhu* says a god grown too
+  great should be asked to let go, and waited for. *Halikap* says they waited, and the fields
+  went untended and the restrainers died. In *Halikap*'s inner teaching *Wīslakhu* is *Sopnu
+  Bēsa, mukdë tē lōl*, "the patient sister, who was not there on the night".
+- **The gods:** ***Yets Harë*** (small gods of fields, wells, crafts, roads, weather, sleep,
   healing; to the people simply the gods of the land; the priests' inner teaching: cut from the old
-  god); other gods given their measure, the Monsoon's set by the Forty and now thought far too
-  great; the old god unnamed: **"the Fattened"**, **"what we cut"**.
+  god); other gods given their *hali*, *Garwan*'s set by *Yap Lū* and now thought far too
+  great; the old god unnamed: ***Hanëtsirar*** ("the Fattened"), ***Ka okhōlnar*** ("what we
+  cut").
 - **The dead are spread thin:** ashes divided among many shrines, "given to the whole land".
-- **No end of the world:** "There will always be a god growing, and always a knife."
-- **Texts:** **the Book of the Edge** (law of measures, licences, rites); **the Measures** (yearly
-  register); **the Confession of the Forty** (the public account); **the Chronicles of the
-  Killing** (sealed since that night).
+- **No end of the world:** *Hakël har lahan, okhtsot lahan*, "There will always be a god growing,
+  and always a knife."
+- **Texts:** ***Halikapjits*** (the Book of the Edge; law of *halika*, licences, rites);
+  ***Halika*** (yearly register); ***Yap Lūri Khirs*** (the Confession of the Forty; the public
+  account); **the *Okhri Khelanka*** (sealed since that night).
 
 ### Practice
 
-- **The Round:** a hundred-day cycle, one of the Hundred a day in fixed order, never one god two
-  days running, never two together. It drifts against the 385-day year, so no god owns a season.
-  Polity 9 dates by it ("the 64th day, the Well-god's day, of the third Round of the year").
-- **Daily: the measure:** one level spoonful of grain, one cup of water, one sentence to the day's
-  god, with a temple-stamped spoon; no interruption of work.
-- **The Census:** Measurers count offerings, visitors and vows at every shrine yearly; a god over
-  its measure is **cut** (split into two names, or rotated more widely).
-- **Yearly:** **the Silence** (**the Night of Many Names**): no worship or gods' names for a night
-  and a day, then at dawn every priest names the Hundred in Round order; **the Looking**: a day's
-  silent pilgrimage to **the Watch-Terraces** over the Godfall; modest harvests and seasons, no
-  great festivals.
-- **Life-cycle:** a **day-god** from the birth day, loved but never worshipped out of turn (often
-  broken quietly); **the Measure**, the oath at about 16 never to give a god more than its measure,
-  with a stamped spoon; marriage on a day honouring neither spouse's day-god ("a marriage owes no
-  god"); **the scattering of shares**, ashes divided among shrines over a full Round.
-- **Food:** never eaten to fullness; **the god's share** left uneaten goes to the poor.
+- ***Yetskol*** (the Round): a hundred-day cycle, one of *Yets Harë* a day in fixed order, never
+  one god two days running, never two together. It drifts against the 385-day year, so no god owns
+  a season. Polity 9 dates by it ("the 64th day, the Well-god's day, of the third *Yetskol* of the
+  year").
+- **Daily: *Hali*:** one level spoonful of grain, one cup of water, one sentence to the day's
+  god, with a *jetar halitsot* (temple-stamped spoon); no interruption of work.
+- ***Halitsukh*** (the Census): *Halitsukhnwë* (Measurers) count offerings, visitors and vows at
+  every shrine yearly; a god over its *hali* is **cut** (split into two names, or rotated more
+  widely).
+- **Yearly:** ***Dū*** (the Silence; ***Yets Khilakari Muk***): no worship or gods' names for a
+  night and a day, then at dawn every priest names *Yets Harë* in *Yetskol* order; ***Retbiks***
+  (the Looking): a day's silent pilgrimage to ***Retdirka*** (the Watch-Terraces) over
+  *Dantsapnuri Harsēm*; modest harvests and seasons, no great festivals.
+- **Life-cycle:** an ***imëlhar*** (day-god) from the birth day, loved but never worshipped out of
+  turn (often broken quietly); ***Haliyims*** (the Measure), the oath at about 16 never to give a
+  god more than its *hali*, with a *jetar halitsot*; marriage on a day honouring neither spouse's
+  *imëlhar* (*Nod harkë tē tsep*, "a marriage owes no god"); ***Halipirs*** (the scattering of
+  shares), ashes divided among shrines over a full *Yetskol*.
+- **Food:** never eaten to fullness; ***Harri Hali*** (the god's share) left uneaten goes to the
+  poor.
 - **Dress:** plain undyed cloth; priests in grey with a small belt-knife, never drawn.
 
 ### Organisation and places
 
-**The Forty** (life council of high priests; faith and state); **the Cut Throne** (its two halves dusted daily, in two cities, and never brought together);
-**Measurers** (the civil service of Census, licences and Measures); **shrine-keepers** (licensed,
-rotated); **the Cutters** (a few hundred; trained to divide a cult so the god breaks without ruining
-the land; feared; hired abroad at a high price). Places: **the Seat**; **the Hundred Shrines** plus
-thousands of small ones; **the Watch-Terraces**; **the Archive of the Knife**. Images: the Hundred
-all small and the same size; emblem **a measuring-spoon crossed with a knife**.
+***Yap Lū*** (life council of high priests; faith and state); ***Okhar Henusips*** (its two halves dusted daily, in two cities, and never brought together);
+***Halitsukhnwë*** (the civil service of *Halitsukh*, licences and *Halika*);
+***hartërtsapnwë*** (shrine-keepers; licensed, rotated); **the *Harokhnwë*** (a few hundred;
+trained to divide a cult so the god breaks without ruining the land; feared; hired abroad at a
+high price). Places: ***Sips***; ***Yets Hartërka*** (the Hundred Shrines) plus thousands of small
+ones; ***Retdirka***; ***Okhtsotri Khelan*** (the Archive of the Knife). Images: *Yets Harë*
+all small and the same size; emblem ***Halitsot o Okhtsot*** (a measuring-spoon crossed with a
+knife).
 
 ### Inner variety
 
-- **The Forty's Edge** (orthodox state faith).
-- **The Gentle Measure** (reform): rationing and rotation suffice; dissolve the Cutters; peace with
-  the Rain-Kin, perhaps an apology for the Champion. Urban, younger priests.
-- **The Cutters** (hard line): cut the Monsoon before the Long Eclipse. The Forty is divided.
-- **The Ruin-Sitters** (earlier written here as "the Watchers of the Ruin"; ascetics on the Watch-Terraces and the Godfall's fringe): watch for "what
-  we cut" stirring; report the Champion's Mourners slipping in; want them stopped by force.
-- **The Fatteners** (underground heresy): love is not a crime; everything given to a beloved god,
-  usually the day-god; songs, marriages and martyrs.
-- **The Open Archive** (new; scholars, the Gentle Measure, foreign academies): unseal the
-  Chronicles. The Forty refuse.
-- **Folk:** the day-god as personal patron; day-god charms; offerings saved for the god's day.
+- ***Yap Lūri Halikap*** (the Forty's Edge; orthodox state faith).
+- ***Hir Hali*** (the Gentle Measure; reform): rationing and rotation suffice; dissolve the
+  *Harokhnwë*; peace with the *Garhol*, perhaps an apology for *Dantsapnu*. Urban, younger priests.
+- **The *Harokhnwë*** (hard line): cut *Garwan* before *Lam Mukimël*. *Yap Lū* is divided.
+- **The *Harsēmsopnwë*** (ascetics on *Retdirka* and *Dantsapnuri Harsēm*'s fringe): watch for
+  *Ka okhōlnar* stirring; report the *Dantsapnuri Wurnwë* slipping in; want them stopped by force.
+- **The *Hanëtsirnwë*** (the Fatteners; underground heresy): love is not a crime; everything given
+  to a beloved god, usually the *imëlhar*; songs, marriages and martyrs.
+- ***Wahar Khelan*** (the Open Archive; new; scholars, *Hir Hali*, foreign academies): unseal the
+  *Okhri Khelanka*. *Yap Lū* refuse.
+- **Folk:** the *imëlhar* as personal patron; *imëlhar* charms; offerings saved for *harri imël*
+  (the god's day).
 
 ### Two trades that end gods
 
-- **The Cutters** divide a god by force, for a fee, without asking it.
-- **The Ending's Ferrymen** sit beside a god and offer it rest, for nothing, and leave if it
-  refuses.
-- **Each on the other.** The Cutters call the Ferrymen sentimentalists who have never ended
-  anything dangerous. The Ferrymen call the Cutters butchers who have never asked.
-- **The Monsoon.** Both have been approached about it: the Cutters by the hard line in the
-  Forty, the Ferrymen by the Gentle Measure, who hope a god might be talked down instead.
-- **The Terraces.** The power at the Charnel Terraces is, by the Edge's own measures, the most
-  overfed god in the world. The Cutters want to offer their services abroad for the first time
-  in centuries. The Forty are split: the god is full of the dead, and nobody can say what a
-  cutting would do to them. The Reunion has heard, and its envoys are at the Seat.
+- **The *Harokhnwë*** divide a god by force, for a fee, without asking it.
+- **The *Wīslakhuri Hattsapnwë*** (the Ending's Ferrymen) sit beside a god and offer it rest, for
+  nothing, and leave if it refuses.
+- **Each on the other.** The *Harokhnwë* call the *Hattsapnwë* sentimentalists who have never
+  ended anything dangerous. The *Hattsapnwë* call the *Harokhnwë* butchers who have never asked.
+- ***Garwan*.** Both have been approached about it: the *Harokhnwë* by the hard line in
+  *Yap Lū*, the *Hattsapnwë* by *Hir Hali*, who hope a god might be talked down instead.
+- ***Sēmdirka*.** The power at *Sēmdirka* is, by *Halikap*'s own *halika*, the most
+  overfed god in the world. The *Harokhnwë* want to offer their services abroad for the first time
+  in centuries. *Yap Lū* are split: the god is full of the dead, and nobody can say what a
+  cutting would do to them. *Holsël* has heard, and its envoys are at *Sips*.
 
-### The Long Eclipse
+### *Lam Mukimël*
 
-The Forty have ordered **the Silence** for the whole day of the eclipse: no worship, no gods'
-names, eyes down, as on the Night of Many Names. Thirty-five million people are to give their
-attention to nothing. The Cutters wanted the Monsoon cut first and lost the vote by three.
+*Yap Lū* have ordered ***Dū*** for the whole day of the eclipse: no worship, no gods'
+names, eyes down, as on *Yets Khilakari Muk*. Thirty-five million people are to give their
+attention to nothing. The *Harokhnwë* wanted *Garwan* cut first and lost the vote by three.
 
 ### Society
 
 An orderly, frugal, bureaucratic theocracy, "a government whose whole job is to stop us loving
-things too much". The Cutters' services give it weight abroad; the One Judge's Summoners and the
-Cutters each consider the other amateurs or colleagues. Twenty-six centuries of war with the
-Rain-Kin. Tolerates the Moon's Lovers as a cult within measure: the only state in the region where
-they live openly. Art: miniature shrine-carving, measured verse with strict syllable counts, the
-hundred-panel **Round screens**, calligraphy of the Measures.
+things too much". The *Harokhnwë*'s services give it weight abroad; the *Dirtsirnwë* (the
+Summoners) of *Kan Khomnu* (the One Judge) and the *Harokhnwë* each consider the other amateurs or
+colleagues. Twenty-six centuries of war with the *Garhol*. Tolerates the *Daninri Nalnwë* as a
+cult within *hali*: the only state in the region where they live openly. Art: miniature
+shrine-carving, measured verse with strict syllable counts, the hundred-panel ***Yetskolri
+Hufaka*** (Round screens), calligraphy of *Halika*.
 
 ### True layer
 
 - **The cutting was real division:** a power's worship split among many names at once divides its
-  pattern; done suddenly and completely, the core breaks. The Godfall is the release.
-- **The Hundred are the old god's fragments,** each a real small power. The Round keeps them
+  pattern; done suddenly and completely, the core breaks. *Dantsapnuri Harsēm* is the release.
+- ***Yets Harë* are the old god's fragments,** each a real small power. *Yetskol* keeps them
   apart. Worshipped together (revolution, conquest, careless reform), they could flow back, and
-  with the Mourners' offerings at the Godfall the Champion could re-form.
-- **The Knife killed the Tide-Mother's murderer unknowingly.** The sealed Chronicles record
-  **seawater welling up in the inland capital's shrines** that night and **the grave-tide standing
-  still** that day. Unsealed, they are the Moon's Lovers' proof.
-- **Cutting the Monsoon** would divide its face, not its core (the weather itself): not a smaller
+  with the *Dantsapnuri Wurnwë*'s offerings at *Dantsapnuri Harsēm* *Dantsapnu* could re-form.
+- ***Okhtsot* killed *Nērchena*'s murderer unknowingly.** The sealed *Okhri Khelanka* record
+  **seawater welling up in the inland capital's shrines** that night and ***Sēmnēr* standing
+  still** that day. Unsealed, they are the *Daninri Nalnwë*'s proof.
+- **Cutting *Garwan*** would divide its face, not its core (the weather itself): not a smaller
   monsoon but **many monsoons, each with its own temper**, for 120 million people.
-- **The Fatteners are right:** scale, not love, is the danger.
-- **The eclipse Silence is the only abstention in the world.** It withholds thirty-five million
-  people's share of the surge from every power. It also leaves the Hundred untended for a day
-  with the Champion's remnant at its loosest and the Mourners at the Godfall.
-- **A cutting of the hoarder would free its dead into nothing.** The Forty's doubt is sound.
-- **The founder of the Ending was right about the Killing in one respect:** the old god was never
-  asked. Whether it could have been talked down, nobody knows.
+- **The *Hanëtsirnwë* are right:** scale, not love, is the danger.
+- ***Mukimëlri Dū* (the eclipse Silence) is the only abstention in the world.** It withholds
+  thirty-five million people's share of the surge from every power. It also leaves *Yets Harë*
+  untended for a day with *Dantsapnu*'s remnant at its loosest and the *Dantsapnuri Wurnwë* at
+  *Dantsapnuri Harsēm*.
+- **A cutting of the hoarder would free its dead into nothing.** *Yap Lū*'s doubt is sound.
+- **The founder of *Wīslakhu* was right about *Ipsëharri Okh* in one respect:** the old god was
+  never asked. Whether it could have been talked down, nobody knows.
 
 ---
 
-## 3. The Moon's Lovers (approved 2026-12-21)
+## 3. *Daninri Nalnwë* (the Moon's Lovers; approved 2026-12-21)
 
 **About 8M adherents:** fishing villages of the southwest coast and tidal flats, a hidden minority
-in the coastal cities, and open communities in Polity 9. Self-names **the Night-Kin**; their god
-**the Beloved** or **the Small Lamp** (never the Feud's names).
+in the coastal cities, and open communities in Polity 9. Self-names ***Mukhol*** (the Night-Kin);
+their god ***Nalar*** (the Beloved) or ***Hurtsi*** (the Small Lamp; never *Sukdan*'s names).
 
 ### History
 
 | When | What happened |
 |---|---|
-| Before the faith | **The tide-fishers:** the richest fishing on the flats comes at the Lesser Moon's spring tides ("the enemy's catch"); its fishers were always half-suspect and quietly fond of the small moon. |
-| About 2,650 years ago | **The Still Tide:** the grave-tide stands still the day the Champion dies. **The Tide-Watcher**, a fisher-poet, asks whose death would give a murdered woman peace, concludes **the Lesser Moon did not kill her**, and begins to sing to it. |
-| 2,600–2,000 years ago | **The Night Songs** spread along the fishing coast; villages become Lover villages in secret ("the enemy's kin"). |
-| About 1,900 years ago | **The First Burning:** three Lover villages burned during a total eclipse; eclipse-night burnings become a centuries-long pattern. |
-| About 1,200 years ago | **The Evidence** compiled, its strongest point taken from the Feud-Songs' own record of the Mother's Grief. |
-| About 300 years ago | **The Sparing:** a great eclipse-year surge spares every Lover village on its stretch of coast; thanks to the Lovers, proof of treason to the Feud; a massacre follows. |
-| About 250 years ago | **The Refuge:** the Knife's theocracy gives them land; open communities in Polity 9. |
-| The last 30 years | **The Advance Words.** Fetchers of the Reunion come to the tide-villages, and whole villages say the consenting words ahead of the Last Night. |
-| The last century | The Evidence-Keepers petition for the Knife's Chronicles; the Lovers fear the Last Night will be their extermination. |
+| Before the faith | **The *Nērnahnwë*** (the tide-fishers): the richest fishing on the flats comes at *Danin*'s spring tides (*Danri Dakh*); its fishers were always half-suspect and quietly fond of the small moon. |
+| About 2,650 years ago | ***Sop Nēr*** (the Still Tide): *Sēmnēr* stands still the day *Dantsapnu* dies. ***Nērsopnu*** (the Tide-Watcher), a fisher-poet, asks whose death would give a murdered woman peace, concludes ***Danin* did not kill her**, and begins to sing to it. |
+| 2,600–2,000 years ago | **The *Mukwatsika*** (the Night Songs) spread along the fishing coast; villages become *Nalnwë* villages in secret ("the enemy's kin"). |
+| About 1,900 years ago | ***Kan Hur*** (the First Burning): three *Nalnwë* villages burned during a total eclipse; eclipse-night burnings become a centuries-long pattern. |
+| About 1,200 years ago | ***Retarka*** (the Evidence) compiled, its strongest point taken from the *Sukdanwatsika*'s own record of *Chenari Wirs*. |
+| About 300 years ago | ***Tsims*** (the Sparing): a great eclipse-year surge spares every *Nalnwë* village on its stretch of coast; thanks to the *Nalnwë*, proof of treason to *Sukdan*; a massacre follows. |
+| About 250 years ago | ***Tsefar Dō*** (the Refuge): *Okhtsot*'s theocracy gives them land; open communities in Polity 9. |
+| The last 30 years | ***Yot Khorka*** (the Advance Words). *Dopnwë* (Fetchers) of *Holsël* come to the *nērholka* (tide-villages), and whole villages say the consenting words ahead of *Tsōnu Muk*. |
+| The last century | The *Retartsapnwë* (the Evidence-Keepers) petition for *Okhtsot*'s *Okhri Khelanka*; the *Nalnwë* fear *Tsōnu Muk* will be their extermination. |
 
 ### Belief
 
-- **The Beloved is innocent:** the youngest great god, small, quick, easily frightened, loving the
-  sea (hence its strong tides). **The Lovers' story:** a hunter was coming for the Mother; the
-  Beloved saw it first and covered the sun to hide her; the hunter found her in the dark anyway;
-  the Beloved has been blamed for the darkness it made to save her.
-- **Who was the hunter?** The faith's open question and quest. The Still Tide points to the
-  Champion (many now believe it); others say an unknown hill power. The proof exists somewhere.
-- **Love answers accusation:** the accused must be loved; accusation is the world's first
-  violence. Lovers stand with the accused (hiding fugitives, testifying for strangers, nursing the
-  condemned, adopting children of the executed). Sins: **false accusation**; **hatred inherited
-  without question**.
-- **Other gods:** the Monsoon and the tides honoured; the Mother mourned (the Beloved mourns her
-  too); the Monsoon pitied as taught to hate; the Champion not worshipped.
-- **The dead** go to the Beloved, "the lamp for the drowned"; near on bright Lesser Moon nights.
-- **The Unveiling:** the truth known, the Beloved loved by all, the coast's mirrors turned toward
-  the Small Lamp in apology. Some expect it at the Long Eclipse; others expect death then ("the
-  morning after").
-- **Texts:** no scripture. **The Night Songs** (2,600 years of love poetry); **the Evidence** (the
-  dossier, largely unread by ordinary Lovers: "we don't need evidence to love").
+- ***Nalar* is innocent:** the youngest great god, small, quick, easily frightened, loving the
+  sea (hence its strong tides). **The *Nalnwë*'s story:** *Gapnu* (the hunter) was coming for
+  *Chena*; *Nalar* saw it first and covered the sun to hide her; *Gapnu* found her in the dark
+  anyway; *Nalar* has been blamed for the darkness it made to save her.
+- **Who was *Gapnu*?** The faith's open question and quest. *Sop Nēr* points to
+  *Dantsapnu* (many now believe it); others say an unknown hill power. The proof exists somewhere.
+- **Love answers accusation:** *Khomar nalëlyë*, "the accused must be loved"; accusation is the
+  world's first violence. *Nalnwë* stand with the accused (hiding fugitives, testifying for
+  strangers, nursing the condemned, adopting children of the executed). Sins: ***rukhkhirs***
+  (false accusation); ***tsefar kos*** (hatred inherited without question).
+- **Other gods:** *Garwan* and the tides honoured; *Chena* mourned (*Nalar* mourns her
+  too); *Garwan* pitied as taught to hate; *Dantsapnu* not worshipped.
+- **The dead** go to *Nalar*, *Kunari Harnwëri Hurtsi*, "the lamp for the drowned"; near on bright
+  *Danin* nights.
+- ***Wahar In*** (the Unveiling): the truth known, *Nalar* loved by all, the coast's mirrors
+  turned toward *Hurtsi* in apology. Some expect it at *Lam Mukimël*; others expect death then
+  (*Dan Uk*, "the morning after").
+- **Texts:** no scripture. **The *Mukwatsika*** (2,600 years of love poetry); ***Retarka*** (the
+  dossier, largely unread by ordinary *Nalnwë*: *Retarkabin tē nalnar*, "we don't need evidence to
+  love").
 
-### Practice (the Beloved's 12-day cycle, **the Courtship**; the Feud's "Other's count")
+### Practice (*Nalar*'s 12-day cycle, ***Nilsri Kol*** (the Courtship); *Sukdan*'s *Danri Tsukh*)
 
-- **The Courtship's moods:** new Lesser Moon, absence and longing (a seaward lamp); crescent,
-  shyness and first meeting (introductions); half, quarrels and making up (disputes settled); full,
-  joy and union; waning, parting (the old honoured, the dead remembered).
-- **The Full Night** (every 12 days): **night fishing** on the Beloved's spring tide; **the catch
-  is the sacrament**, "the enemy's catch" eaten together on the shore with songs. Festive in the
-  Refuge, disguised as fishing elsewhere.
-- **Eclipses** are the Beloved hiding its face in grief: **the Hidden Vigil** indoors, mirrors
-  face down, silence until light returns; often in cellars and boats, since eclipse nights are
-  burning nights ("We hide as the Beloved hid her").
-- **Yearly:** **the Still Tide Day** (founding day; songs to the Mother at the grave-tide: "We know
-  it was not him"); **the Sparing** (thanks); **the Night of the Burned** (martyrs).
-- **Life-cycle:** the infant shown the Lesser Moon: "That is your Beloved" (whispered after the
-  public Showing in hidden homes); **the first night-catch** at coming of age; marriage under the
-  full Lesser Moon at the spring tide, shells exchanged, "the Beloved as its witness"; the body
-  rowed out and lowered into the Beloved's spring tide by lamplight.
-- **Signs:** a seaward lamp at the new Lesser Moon; a crescent fish-hook on a cord; the greeting
-  "good tides".
+- ***Nilsri Kol*'s moods:** new *Danin*, *Wurnils*, absence and longing (*Kunawë Hurtsi*, a
+  seaward lamp); crescent, *Dūnils*, shyness and first meeting (introductions); half, *Kosnils*,
+  quarrels and making up (disputes settled); full, *Nodnils*, joy and union; waning, *Okhnils*,
+  parting (the old honoured, the dead remembered).
+- ***Daninri Muk*** (the Full Night; every 12 days): ***muknah*** (night fishing) on *Nalar*'s
+  spring tide; **the catch is the sacrament**, *Danri Dakh* eaten together on the shore with
+  songs. Festive in *Tsefar Dō*, disguised as fishing elsewhere.
+- **Eclipses** are *Nalar* hiding its face in grief: ***Dū Sips*** (the Hidden Vigil) indoors,
+  mirrors face down, silence until light returns; often in cellars and boats, since eclipse nights
+  are burning nights (*Nalar sata muldë sofōl; nar muldë sopnar*, "We hide as the Beloved hid
+  her").
+- **Yearly:** ***Sopnērri Imël*** (the Still Tide Day; founding day; songs to *Chena* at
+  *Sēmnēr*: *Sa tē lōl — retnar*, "We know it was not him"); ***Tsimsëri Imël*** (the Sparing;
+  thanks); ***Hurharnwëri Muk*** (the Night of the Burned; martyrs).
+- **Life-cycle:** the infant shown *Danin*: *To chiri Nalar lā*, "That is your Beloved" (whispered
+  after the public *Rettsirs* in hidden homes); ***Kan Muknah*** (the first night-catch) at coming
+  of age; marriage under the full *Danin* at the spring tide, shells exchanged, *Nalar khulnu*,
+  "the Beloved as its witness"; the body rowed out and lowered into *Nalar*'s spring tide by
+  lamplight.
+- **Signs:** a *Kunawë Hurtsi* at the new *Danin*; an *okhkheli* (a crescent fish-hook) on a cord;
+  the greeting *Hanë nērka!*, "good tides".
 
 ### Organisation and places
 
-**Night-singers** (village poet-priests; no hierarchy); **Evidence-Keepers** (scholar families,
-some at academies abroad); **the tide-villages** (the heartland); **the Refuge** (open towns in
-Polity 9, the only public houses of song). Places: **the Tide-Watcher's Flat** (secret
-pilgrimage); **the Sparing Shore**; the graves of the Burned. Image: **a small lamp over water**,
-never the Moon itself ("you do not draw your beloved for strangers").
+***Mukwatsikhornwë*** (Night-singers; village poet-priests; no hierarchy); ***Retartsapnwë***
+(scholar families, some at academies abroad); **the *nērholka*** (the heartland); ***Tsefar Dō***
+(open towns in Polity 9, the only public houses of song). Places: ***Nērsopnuri Ral*** (the
+Tide-Watcher's Flat; secret pilgrimage); ***Tsimsëri Kunader*** (the Sparing Shore); the graves of
+the *Hurharnwë* (the Burned). Image: ***Kunari Hurtsi*** (a small lamp over water), never *Danin*
+itself (*Chiri Nalar dōkë tē jetik*, "you do not draw your beloved for strangers").
 
 ### Inner variety
 
-- **The Tide Villages** (traditional; also keep the Feud's public rites).
-- **The Hidden** (urban double lives; tide-pilots, harbour officials, even rain-priests; bear the
-  charge of being "two-faced").
-- **The Refuge** (open, measured under the Knife's rules; the centre of learning).
-- **The Evidence-Keepers** (petition for the Chronicles, gather tide records, court astronomers;
-  allied with the Open Archive and lately the Peacemakers).
-- **The Wed to the Moon** (night-living, unmarried ascetics singing the Courtship without end;
-  composers of the greatest Night Songs).
-- **The Answering Tide** (radical fringe: sabotage eclipse fires, steal mirrors, fight back).
-- **The Open Vigil** (new). At the Long Eclipse they will not hide. They mean to stand on the
-  shore in the dark and sing the Night Songs aloud, "so that he hears one kind voice". The Tide
-  Villages call it suicide; the Wed to the Moon are going.
-- **The Kept** (new). The Reunion can keep only those who consent aloud before dying, so a
-  sudden death is the one it cannot keep. A people that expects to be burned on a known night
-  has every reason to consent early. Whole villages have said the words together, and Fetchers
-  now live in the Refuge. The Night-singers are uneasy: the dead used to go to the Beloved, "the
-  lamp for the drowned".
-- **The Reconcilers** (shared mourning for the Mother; the Feud need not admit it was wrong, only
-  stop).
+- **The *Nērholka*** (the Tide Villages; traditional; also keep *Sukdan*'s public rites).
+- **The *Dūnalnwë*** (the Hidden; urban double lives; tide-pilots, harbour officials, even
+  *garharkhēwan*; bear the charge of being "two-faced").
+- ***Tsefar Dō*** (open, measured under *Okhtsot*'s rules; the centre of learning).
+- **The *Retartsapnwë*** (petition for the *Okhri Khelanka*, gather tide records, court
+  astronomers; allied with *Wahar Khelan* and lately the *Tsōpelnwë*).
+- **The *Daninwë Nodarë*** (the Wed to the Moon; night-living, unmarried ascetics singing
+  *Nilsri Kol* without end; composers of the greatest *Mukwatsika*).
+- ***Raknu Nēr*** (the Answering Tide; radical fringe: sabotage eclipse fires, steal mirrors,
+  fight back).
+- ***Wahar Sips*** (the Open Vigil; new). At *Lam Mukimël* they will not hide. They mean to stand
+  on the shore in the dark and sing the *Mukwatsika* aloud, "so that he hears one kind voice". The
+  *Nērholka* call it suicide; the *Daninwë Nodarë* are going.
+- **The *Tsaparë*** (the Kept; new). *Holsël* can keep only those who consent aloud before dying,
+  so a sudden death is the one it cannot keep. A people that expects to be burned on a known night
+  has every reason to consent early. Whole villages have said the words together, and *Dopnwë*
+  now live in *Tsefar Dō*. The *Mukwatsikhornwë* are uneasy: the dead used to go to *Nalar*,
+  *Kunari Harnwëri Hurtsi*.
+- **The *Holwurnwë*** (the Reconcilers; shared mourning for *Chena*; *Sukdan* need not admit it
+  was wrong, only stop).
 
 ### Society
 
 A capital crime in Polity 34, barely tolerated in the coastal kingdoms; eclipse-night burnings and
-periodic massacres; flight to the Refuge and abroad before the Long Eclipse. The coast's best night
-fishers and tide-pilots; Feud markets depend on "the enemy's catch" (fish fraud common). In coastal
-courts "a Lover's testimony" means one given for someone else. An odd alliance with the Knife;
-welcomed as exiles by the One Sea's Shore and the Cold Current. Art: **the Night Songs** (sung
-across Ēkudō by people who don't know their origin), lamps, shell-work, boat-carving.
+periodic massacres; flight to *Tsefar Dō* and abroad before *Lam Mukimël*. The coast's best night
+fishers and tide-pilots; *Sukdan* markets depend on *Danri Dakh* (fish fraud common). In coastal
+courts *Nalnuri Khirs*, "a Lover's testimony", means one given for someone else. An odd alliance
+with *Okhtsot*; welcomed as exiles by *Kunader* (the Shore) of *Kan Kuna* (the One Sea) and by
+*Yakortsi* (the Cold Current). Art: **the *Mukwatsika*** (sung across Ēkudō by people who don't
+know their origin), lamps, shell-work, boat-carving.
 
 ### True layer
 
-- **Right about the murder;** the Lesser Moon did not kill the Tide-Mother.
-- **Wrong about the eclipse:** it was the orbits; but the Lesser Moon's core, born of the ancient
+- **Right about the murder;** *Danin* did not kill *Nērchena*.
+- **Wrong about the eclipse:** it was the orbits; but *Danin*'s core, born of the ancient
   catastrophe's terror, really is frightened.
 - **Their love is changing it:** 70M feed an enemy face that strikes back; 8M feed a frightened,
-  loving face, also real. **The Sparing was not chance:** the surge struck the hating coasts and
+  loving face, also real. ***Tsims* was not chance:** the surge struck the hating coasts and
   turned from the loving villages.
-- **At the Long Eclipse** the face that acts depends partly on whose worship is strongest nearby;
-  if the Lovers are massacred first, only the enemy remains.
-- **The Open Vigil matters.** The face that acts depends on whose attention is nearest. Singers
+- **At *Lam Mukimël*** the face that acts depends partly on whose worship is strongest nearby;
+  if the *Nalnwë* are massacred first, only the enemy remains.
+- ***Wahar Sips* matters.** The face that acts depends on whose attention is nearest. Singers
   on the open shore are worth more to the frightened face than the same singers in a cellar.
-- **The Kept are lost to the Beloved.** Every Lover kept at the Terraces is one voice fewer
+- **The *Tsaparë* are lost to *Nalar*.** Every *nalnu* kept at *Sēmdirka* is one voice fewer
   feeding the loving face, at the moment it most needs them.
-- **The proof is real:** in the Knife's sealed Chronicles (seawater in the inland shrines; the
-  Still Tide).
+- **The proof is real:** in *Okhtsot*'s sealed *Okhri Khelanka* (seawater in the inland shrines;
+  *Sop Nēr*).
 
 The family is complete with three religions.
