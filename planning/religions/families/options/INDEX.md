@@ -43,3 +43,17 @@ SE Bēsadō B (the Warm House: guests of an absent Host), SE Ēkudō C (the Gues
 - **B, the Ground:** a god is its ground and cannot be carried, so the sea has no god; the Isle-Mother died when her priests carried her heart-stone away. The Rooted, the Open (non-theistic sea law), the Carried.
 - **C, the Heading:** the Standing Storm is the sea's fixed point and everything faces it. It places Restraint's empty seat at the island (needs the author; a fallback root is included). The Heading, the Ballast, the Drift (non-theistic).
 - Flags: **overlap with interior-ekudo**, whose options also cover Nuzudō's Family 1.1 (their "The Beat" drum faith vs Seas A); choose one. The One Judge's ban on instruments clashes with A. Polity 33's fallen state is unspecified. The old state religions in the data need replacing.
+
+## interior-ekudo (two families: Family 1 branch 1.1, about 202M incl. Nuzudō; Family 7, about 99M)
+Family I (Family 1.1: the tropical west of Ēkudō, the equatorial south, **and Nuzudō**):
+- **A, the Keeping** (agent's pick): no people feeds its own god; each keeps a stranger's god, and the founding was a god-exchange to end a war; bone-roads; Fallen empire 4 swallowed 214 kept gods. The Keeping, the Homecoming, the Waiting.
+- **B, the Two Children of the Low God:** Humility torn into two sibling gods by opposite prayers; the Bow (lowness as rank, Nuzudō) and the Floor (lowness as equality); the Lifting (non-theistic; feeds the waking Ambition).
+- **C, the Beat:** the gods are rhythms, and worship is drumming their time; eclipses are counted silences. The Beat, the Reckoners, the Count (non-theistic).
+Family II (Family 7; Polity 6):
+- **D, the Offices:** gods enrolled as imperial offices, one per month, now a headless pantheon; true layer: masks over land-powers.
+- **E, the Unwritten** (agent's pick): gods are never written, only spoken in the imperfective; true layer: a written name is a link (coupling).
+- Flags:
+  - The One Judge's southern share is proposed at 25M.
+  - **Nuzudō is claimed by both this area and seas.** "The Beat" and Seas A are both drum faiths.
+  - **"The god who waited at the gate"** is claimed by both interior A (the isthmus power) and caravan A (Fallen empire 2's kept god); likewise "keeping strangers' gods" (interior A) is close to caravan A's lent gods. Pick one.
+  - A's claim about the Knife's Hundred needs checking.
