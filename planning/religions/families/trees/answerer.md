@@ -50,7 +50,7 @@ witness, and everyone was sworn at coming of age.
    Approved in detail on 2026-12-21; see below.
 2. **The One Judge.** Exclusive and iconoclastic: if only the Lake tells the truth, every other
    god is a liar. Missionary, spread south with the farming peoples. Its worship pulls the
-   Answerer's face toward a wrathful judge.
+   Answerer's face toward a wrathful judge. Approved in detail on 2026-12-21; see below.
 3. **The Horn Faith.** Berkapkhē loyalty to Fallen empire 3's horned mountain god, starved to
    sleep about 2,650 years ago.
 4. Optionally, a fourth.
@@ -176,3 +176,138 @@ Lamhankhē have settled. Adherents call their religion simply "the Hearing".
 - **The Open Door is dangerous:** the Answerer cannot refuse a properly put question, so a state
   could extract anything the scholars said before the court, perhaps how matter is unmade. This
   is why the Mits'hol watch the Askers' Schools.
+
+---
+
+## 2. The One Judge (approved 2026-12-21)
+
+**About 70M adherents**, almost all human: the farmland of the southern northwest around Fallen
+empire 3's old capital, and south down the river plains into central and southwest Ēkudō, where
+it spread with farming settlers. Adherents call themselves **the Sworn** and their faith **the
+Oath**.
+
+### History
+
+| When | What happened |
+|---|---|
+| About 3,000 years ago | **The Clerk**, a human clerk of the High Court, writes down the emperor's question and the Lake's *no*, and watches the empire fall. The judges conclude "never ask"; the Clerk concludes "the Lake has passed sentence on a house built on a lie". |
+| About 2,950 years ago | The Clerk calls the Closed Door a betrayal (the Lamhankhē hid the Judge because the truth frightened them), leaves the court and preaches in the farm towns: the Lake is the only thing that cannot lie, so it is the only true god, and every other god is a liar. The Horse Verdict is their proof. Their sayings become **the Clerk's Roll**. |
+| 2,900–2,700 years ago | The faith grows among the farmers of Fallen empire 3, the Retachiw empire's strongest province, which outlived it. Its state power was a horned mountain god, served by its Berkapkhē. |
+| About 2,700 years ago | **The Great Striking.** A king of Fallen empire 3 converts and has the horned god summoned, found in default and **struck**; its temples are emptied and its feasts end. |
+| About 2,650 years ago | **The Abandoned.** The horned god falls silent and the kingdom falls. The Sworn call it the Judge's sentence; the Berkapkhē call it murder by neglect (the origin of the Horn Faith). |
+| 2,650–1,000 years ago | **The Summonses.** Missionaries go south with farming settlers, summon each village's gods by name, and convert the village when no god answers. The **Register of the Struck** grows to thousands of names. |
+| About 1,400 years ago | **The Appeal Schism** over whether the verdict on each soul is already sealed. |
+| About 900 years ago | Academy scholars note that the Lake Courts never answered most of what the Sworn say the Judge settled. The Sworn reply that the Judge answers in history, not in court. |
+| The last century | Sworn states demand sworn accounts from mills and mana-houses; the Sworn become trusted inspectors and auditors. The **Fire Sentence** grows violent in the south. |
+
+### Belief
+
+- **The case is closed.** The verdict on every god, people and soul is already reached; only
+  **the Sentence** remains, to be read at the end. Life is the time between verdict and sentence,
+  and no one knows their verdict.
+- **The Judge** is the one god and the only being that cannot lie. It is not the Lake, only spoke
+  there. It needs no court or form, hears every oath anywhere, and passes sentence in history
+  (famines, falls of kings, the Answer). Just and terrible.
+- **Other gods are false witnesses:** every unkept divine promise is perjury. The Sworn do not
+  deny the gods exist; they deny they deserve belief. **Striking** a god is ceasing to believe it,
+  publicly, by name, and is worship of the Judge.
+- **Truth:** no lie, even to an enemy, a child or the dying. Most also forbid deceptive silence
+  ("a withheld truth is a lie of the mouth's door"), unlike the Lake Courts. **Running water is
+  falsehood and forgetting; still water is truth.** "River-mouthed" means liar; no oath is sworn
+  beside a river.
+- **The dead** are held in custody until the Sentence; the true are kept in the Judge's record,
+  liars are **unrecorded**. No prayer to or for the dead; each family keeps a **Witness Book** of
+  its dead's true words.
+- **Texts:** the **Clerk's Roll**; **the Sentences** (the Horse Verdict, the Answer, the Great
+  Striking, and later verdicts pronounced in the Judge's name); the **Register of the Struck**.
+- The Lake Courts' dissenting judge is a villain: "a verdict is not a sentence" is the founding lie
+  of the Lamhankhē, the plea of a judge who pitied liars.
+
+### Practice
+
+- **Daily:** the **waking oath** over still water ("I am sworn. Let my words today be evidence");
+  the **lie-stones**, a pebble dropped in the household jar, alone, for each lie or withheld truth.
+- **Weekly (fifth day): the Reading** in the **Hall of Sentence**, facing an empty judge's seat
+  behind a shallow square pool: a Sentencer reads the Sentences and part of the Register; converts
+  strike their old gods by name; unaccompanied chant only ("an instrument speaks without
+  swearing").
+- **Monthly: the Emptying.** At the dark of the Greater Moon each household pours its lie-stones
+  into running water. The faith's one rite of mercy (a sacrament for the Appellants).
+- **Yearly:**
+  - **The Day of the Answer**, a feast; the Lake Courts' Day of the Closed Door. Riot day in mixed
+    towns.
+  - **The Ember Fast**, three days without fire, for the Horse Verdict; the Hittup's deepest
+    insult.
+  - **The Summoning Season** after harvest.
+  - **Striking Day**, the whole Register read aloud, dawn to past dark.
+- **Life-cycle:** birth named over the Hall's pool; **the Oath** at about 12 ("a child who can lie
+  can swear"); marriage with an oath never to lie to each other, divorce only for proven perjury
+  between spouses; burial in unmarked plain ground ("the record is the Judge's, not the stone's";
+  fire is for sentences), truest words entered in the Witness Book.
+- **Food:** never **struck food** (offered to another god); every meal begins with **the table
+  oath**, the host swearing the food is what they say.
+- **Dress:** the plain white collar, **the clean throat**; Sentencers in black, empty-handed.
+
+### Organisation and places
+
+- **Sentencers**, elected by congregations, may marry. **The High Seat**, council of senior
+  Sentencers at Fallen empire 3's old capital beside a dammed cold spring; its authority over the
+  Appellants is disputed.
+- **Summoners**, missionary orders: they call a village's gods to appear and testify, declare them
+  **in default** and strike them. A Summoner's life is measured in gods struck.
+- **Bailiffs**, lay officers who investigate lying; respected and feared.
+- **Places:** the High Seat; Halls of Sentence with empty seat and square pool; **the Stripped
+  Temples**, struck gods' shrines left empty as monuments, the greatest being the horned god's
+  temple at the old capital with its altar cut through.
+- **Image:** none, only the empty seat. Iconoclasts deface others' images ("striking the testimony
+  from the record").
+
+### Inner variety
+
+- **The Sealed Verdict** (orthodox, the High Seat): verdicts are sealed; truthfulness reveals, not
+  changes, them. Severe, northern.
+- **The Appellants** (the great reform, about half; majority in the south): repentance files an
+  appeal the Judge has promised to hear; the Emptying a sacrament; Sentencers hear private accounts
+  of lies. The Sealed call it "pleading for liars".
+- **The Summoners' orders:** zealous, celibate, itinerant; the oldest traces itself to the Great
+  Striking.
+- **The Still Hearts** (mystical): truthfulness in thought; meditation over still water until the
+  mind is "as flat as the Lake"; claim a perfectly truthful heart hears the Judge. Many end in
+  silence.
+- **The Fire Sentence** (southern syncretic, violent): merged with old cults of just anger; the
+  faithful are the Judge's bailiffs and may burn shrines and sometimes worshippers. Condemned,
+  growing.
+- **The Returners** (new): the Door should be opened but the Clerk was wrong to leave the court; go
+  back and ask properly. Allied with the Lake Courts' Open Door.
+- **The Struck** (heresy): the Judge has been summoned 3,000 years without appearing, so it is in
+  default; keep only truth. A small godless circle; one of the world's few explicitly
+  anti-theistic movements.
+- **Folk forms:** village **oath-stones**; struck gods' names whispered at sowing.
+
+### Society
+
+- Trusted in trade across half of Ēkudō: a Sworn merchant's word needs no contract. Auditors and
+  inspectors of the mana industry.
+- Poor diplomats and spies; Sworn states hire non-Sworn envoys.
+- Perjury was capital in the old kingdoms; oath-based courts work well among the Sworn and badly
+  with others.
+- Relations: rival heirs with the Lake Courts ("the ones who closed the Door" / "the Clerk's mob");
+  Lamhankhē converts are rare and honoured as **Long Witnesses**; 2,650 years of enmity with the
+  Horn Faith; the Hittup insulted by the Ember Fast; respect for the Exemplars' honesty, contempt
+  for cords that "keep liars' names alongside the truthful".
+- Art: oath calligraphy over Hall doors; the empty seat and square pool; slow unaccompanied chant;
+  Witness Books kept for up to 2,000 years.
+
+### True layer
+
+- **The Judge is the Answerer.** Seventy million believing in a wrathful judge who speaks unasked
+  pull its face toward that image; the core is still bound by procedure, but the face is growing.
+- **The face is showing.** In the last two centuries a few Sworn Halls with deep still pools have
+  recorded answers to questions no one properly asked. The Lake Courts' Bench suspects the Lake is
+  changing and has told no one.
+- **Striking works.** The Summonses starved hundreds of small powers to sleep or nothing; the
+  Abandoned was the Sworn's doing. Many powers fear the Summoners without knowing why.
+- **The Fire Sentence feeds the wrong god:** its cult sits on old cults of Wrath, so much of its
+  worship reaches dying Wrath. It is one of the racers in the Inheritance of Wrath plot.
+- **Struck gods are not all gone.** The horned god sleeps under the Stripped Temple at the old
+  capital, directly beneath the High Seat.
