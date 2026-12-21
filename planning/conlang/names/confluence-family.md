@@ -8,7 +8,7 @@ the author).
 Retachiw name, **including the names of the religions and families themselves**. Local-language
 names (here, language Family 10) come later; for now, Retachiw for everything.
 
-Same conventions as before (days *X-ri Wim*, nights *X-ri Muk*, books *-jits*, songs *-watsika*,
+Same conventions as before (days *X-ri Imël*, nights *X-ri Muk*, books *-jits*, songs *-watsika*,
 doers *-nu/-nwë*, orders *-hol*, the approved religion terms). Please push the answer as
 `planning/conlang/names/confluence-family-names.md` with glosses and any choices for the author.
 

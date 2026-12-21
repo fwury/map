@@ -5,7 +5,7 @@
 
 Please give Retachiw scholarly forms for every proper noun and invented term below, with glosses,
 as in `grandmothers-family.md`. Add any I missed. Reuse the approved religion terms
-(`religion-terms.md`) and the regular patterns (days *X-ri Wim*, nights *X-ri Muk*, books *-jits*,
+(`religion-terms.md`) and the regular patterns (days *X-ri Imël*, nights *X-ri Muk*, books *-jits*,
 doers *-nu/-nwë*, orders *-hol*). Where a term belongs to the Lamhankhē or Berkapkhē, the Retachiw
 form is the scholars' name; note if a native-language form should exist later.
 

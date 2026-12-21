@@ -3,6 +3,8 @@
 **Status:** the root and outline were approved by the author on 2026-12-21. The religions are
 designed one at a time. All names are English working names.
 
+*Rhythms revised 2026-12-21 at the author's request: no default weekly rite (see rebuild-plan.md).*
+
 An earlier concept for this family (the King-in-Us, built on the Imprinted King) was rejected by
 the author. The Imprinted King stays in the sacred history as an episode, not as the family's
 premise.
@@ -139,8 +141,11 @@ Waters", who usually name their river first ("I am of the Crane River").
 
 - **Daily:** **the morning pour** on the threshold stone, speaking the lineage; **the first drop**
   poured back before drinking.
-- **Every fifth day: the Carrying:** house water poured into the temple basin, temple water taken
-  home; the tender leads hymns and hears requests.
+- **The Confluence's calendar:** the year begins at **the Thaw**; its 11 months are named for the
+  river's state (the Rising, the Brown Water, the Full, the Low Water and so on), so the months
+  fall a little differently in each valley.
+- **At each new and full Greater Moon: the Carrying:** house water poured into the temple basin,
+  temple water taken home; the tender leads hymns and hears requests.
 - **Monthly (full Greater Moon): the Reciting** of a branch of the Lineages.
 - **Yearly:** **the Thaw** (year begins; pilgrims at the snow line; first meltwater to every
   temple); **the Wedding Season** (late summer low water; mass weddings of gods and people; state
@@ -252,11 +257,11 @@ ports, and a coastal community by the Nahkhē pearl-house (Polity 128). Self-nam
 
 - **Daily: salt on the tongue** ("I taste where I am going"); coastal salt is sacred and carrying
   it inland is the merchants' pious trade.
-- **Every fifth day: the Mingling:** all members' house water poured into one salted basin,
-  silence until it stills, a reading and open discussion. Sacrilege to the Genealogists; many Salt
-  also do the Carrying the same day.
-- **Monthly (dark of the Greater Moon): the Reading Forward**, a lineage followed to the sea,
-  ending "…and into the Mouth."
+- **Monthly, at the dark of the Greater Moon: the Mingling and the Reading Forward.** All
+  members' house water is poured into one salted basin, they sit in silence until it stills, a
+  lineage is followed to the sea (ending "…and into the Mouth"), and open discussion follows.
+  Sacrilege to the Genealogists; many Salt also go to the Confluence's Carrying. On the Shore the
+  Mingling is held at each spring tide instead.
 - **Yearly and lifetime:** **the Mouth Pilgrimage** once in a life, down a river to the coast,
   where Nahkhē divers take pilgrims past the surf; they bring home seawater and salt. **Sink
   Night** at the founder's oasis, watching the river die into the sand and the dawn mist rise.
