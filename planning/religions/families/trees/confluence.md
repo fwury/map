@@ -316,3 +316,103 @@ debate; salt-glazed pottery.
   system tends toward fewer, larger gods; the Pruners and the Second Wedding speed it up.
 - **The Shore's divers heard real powers:** the Nahkhē's sea powers off the north coast, not one
   sea.
+
+---
+
+## 3. The Plain Water (approved 2026-12-21)
+
+**About 4M adherents:** scholars, temple-city scribes, engineers, physicians and townspeople of
+Polity 3's cities and the temple-cities, with a small, influential presence in academies across
+Ēkudō. They call themselves **the Plain** and their tradition **the Plain Way**: a way of keeping
+records and living together, **not a religion** (they object to being counted as one). Non-theistic:
+the gods are real, made by people, and owed nothing.
+
+### History
+
+| When | What happened |
+|---|---|
+| About 400 years ago | **The Tables.** Scribes of the Salt Weeper's temple-city put 1,300 years of Drying Day records in order (thirty years' work). **The Tabulator** sets the deaths of gods beside records of famine, migration, war and abandonment, and weddings beside treaties: gods dried as villages emptied, married as cities allied, parted as they split, grew as towns grew. |
+| About 390 years ago | **The Commentary:** "The gods are what people do together." Real, but the doing comes first; a god is the shape of a people's tending, as a riverbed is the shape of its water, and is owed nothing because it *is* what was given. |
+| About 380–300 years ago | **The Expulsions.** The Genealogists excommunicate the circle; one copy of the Tables is burned, but nine were made. The circles scatter to Polity 3's cities and the academies. |
+| About 250 years ago | **The Wells.** Plain circles turn their tending to their streets: public wells, cisterns, fountains; councils hire Plain engineers. |
+| The last century | Prominent in the mana industry and the academies; the pattern school cites the Tables; the Makers emerge; Plain assembly members become decisive in the Second Wedding debate. |
+
+### Belief
+
+- **What the gods are:** the shape of what people do together (tending, feeding, gathering,
+  remembering). Real, as a market or a language is real; people make gods, gods do not make
+  people.
+- **What is owed:** nothing to gods ("like owing a debt to the receipt"); everything to the people
+  one makes things with. **Sideways tending**: obligations turned from gods to neighbours.
+- **Death:** a person ends. What survives is what they did with others.
+- **Ethics:** **plainness** (say what is so; falsifying a record is the sin treated as sacred in all
+  but name); sideways tending; **no awe without evidence**.
+- **Texts:** **the Tables** (still extended); **the Commentary**; **the Plain Sayings** ("A god is a
+  well that forgot who dug it"; "Pour for your neighbour; the river will manage").
+
+### Practice
+
+No fixed rhythm and no rites in their own eyes, only habits:
+- **The street pour:** the morning pour kept as a habit, into the street's cistern or a neighbour's
+  plants.
+- **The Open Basin:** meets at a public cistern or well whenever the street has business (in Polity
+  3's cities, usually the 10-day market day): street matters, then **a finding** presented with its
+  evidence and questioned ("holding up the water to the light").
+- **The Extension:** circles add births, deaths, weddings and local gods' fortunes to their Tables;
+  some without a break for three centuries.
+- **Yearly:** **Drying Day** as study (reports published, denounced by the Genealogists); **the
+  Unwedding** as a politics lesson ("The Ninefold was a treaty, and the treaty failed"); **the
+  Tabulator's Day** (reading, feast, findings honoured).
+- **Life-cycle:** birth as a record entry and feast, ordinary names; **the First Finding** at about
+  15 (many also do the Source Walk "as a walk"); marriage as a contract read at the Basin, so **a
+  Plain household has no god** (for a Confluence partner's family god it is a divorce); **the dry
+  burial**, away from rivers ("We feed no one with our dead"), banned in some cities and fought in
+  court for two centuries.
+- **Food:** no rules ("Water is water"). **Mark:** lineage tattoos **left unfinished** where one
+  joined the Plain.
+
+### Organisation and places
+
+**Circles** of 30–300 around a Basin, no clergy; elected **Keepers of the Tables**; **the Nine
+Copies** held by nine old circles, an informal senior council whose decisions bind no one; **the
+Wellwrights** (engineers; a profession, not an order). Places: the Basins; the Salt Weeper city's
+old scriptorium (in the temple's hands, visited quietly); academy libraries. Emblem: **a plain cup
+of water**.
+
+### Inner variety
+
+- **The Archive Circles** (scholarly, orthodox; close to the academies and the pattern school).
+- **The Wellwrights** (civic, practical; water-works, hospitals, schools; most Plain).
+- **The Gentle Plain** (cultural): keep the house jar, the Source Walk, even the Carrying, "as one
+  keeps a grandmother's cup". To the Confluence the most dangerous unbelief.
+- **The Hard Plain** (militant): gods are a habit kept alive by priests and genealogists to tax
+  labour and control marriage; against the Genealogists' marriage rights and the Second Wedding;
+  allied with the Pruners.
+- **The Makers** (new): people can make better gods on purpose; designed gods (of the assembly,
+  public health, a guild) tended by rule by people who don't believe in them.
+- **The Returned** (apostates): a Keeper who watched a village god's last Drying wrote that it
+  *pleaded*; they now tend dying small gods out of pity.
+
+### Society
+
+Influence beyond numbers in the academies, medicine, engineering, the mana industry and city
+government. Most oppose the Second Wedding ("a god made by a committee, to tax the river"); the
+Makers alone support it ("the first god made with open eyes"). Persecution: excommunication,
+shunning, dry-burial bans, Drying Day riots; open Plain life is hard in the temple-cities. Allies:
+the Salt Flat, the Dry Lake, the Exemplars; uneasy kinship with the One Judge's Struck ("a god is
+not a lie, only a habit"). Art and learning: the Tables, the **finding** as an essay form, fountain
+and cistern architecture.
+
+### True layer
+
+- **Nearest to the truth of any religion:** gods are powers fed by attention, and there is no
+  afterlife.
+- **Wrong about the will:** powers have a core and a face, want to go on, and bargain and plead.
+  The Returned are right.
+- **Dry burials starve the small gods:** Plain neighbourhoods' gods dry fastest, recorded in their
+  own Tables without seeing the cause.
+- **The Makers can succeed:** a power fed on purpose by a disciplined group can form without
+  belief; their designed gods are faint but real, and no one knows what face a committee's god will
+  have.
+- **They feed the Ninth:** their surveys of the Imprinted Province are the only attention it gets.
+- **Watched by the Mits'hol,** since the Tables are the pattern school's best evidence.

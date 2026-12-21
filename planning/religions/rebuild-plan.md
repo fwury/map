@@ -124,7 +124,7 @@ hour divides by 2, 3, 5, 7, 11, 13). All divisions are defined and appear in old
 writing, but in use today are:
 - **the fifth** (1/30 hour, about 8.3 Earth minutes);
 - **the eleventh** (1/2,310 hour, about 6.5 Earth seconds);
-- in precise experiments (optics, mechanics, applied thaumaturgy), **the thirtieth** (1/30,030
+- in precise experiments (optics, mechanics, applied thaumaturgy), **the thirteenth** (1/30,030
   hour, about half an Earth second).
 
 The academy chose it for being "harmonious" with the numbers; ordinary people complain about the
