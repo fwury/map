@@ -47,17 +47,17 @@ roots were needed.*
 | the dry burial | ***Dokh Sēm*** | the dry grave | |
 | the unfinished tattoo | ***Nemar Holjetar*** | the left lineage-carving | *holjetar* (lineage tattoo), as in part 1 |
 | **Organisation** | | | |
-| circles | ***kolka*** | rings | |
+| circles | ***kolka*** | rings | — **Withdrawn 2026-12-22: now lodges, *tsitholka*; see `confluence-family-names-4.md`** |
 | Keepers of the Tables | ***Khelantsapnwë*** | record-keepers | The keeper pattern. *Tsukhjitsëtsapnwë* would be unwieldy |
 | the Wellwrights (a profession, not an order) | ***Tsitpelnwë*** | well-makers | *pel* (make) |
 | the emblem, a plain cup of water | ***Pas Hap*** | | The tradition is named for its emblem |
 | **Streams** | | | |
-| the Archive Circles | ***Khelankolka*** | record-circles | |
+| the Archive Circles | ***Khelankolka*** | record-circles | — **Withdrawn 2026-12-22: now *Khelantsitholka*; see `confluence-family-names-4.md`** |
 | the Wellwrights | ***Tsitpelnwë*** | | |
 | the Gentle Plain | ***Hir Paswan*** | the warm Plain | |
 | the Hard Plain | ***Yak Paswan*** | the cold Plain | The warm/cold pair is clearer than any word for "gentle" or "hard" |
 | the Makers | ***Pelnwë*** | makers | |
-| the Returned (apostates) | ***Tūdirnwë*** | those who left and came back | *tū* (depart) + *dir* (come). Kept apart from the One Judge's *Dirnwë* (the Returners) |
+| the Returned (apostates) | ***Tūdirnwë*** | those who left and came back | *tū* (depart) + *dir* (come). Kept apart from the One Judge's *Dirnwë* (the Returners) — **Withdrawn 2026-12-22: now the Pitiers, *Tsomnwë*; see `confluence-family-names-4.md`** |
 
 ## Sayings
 

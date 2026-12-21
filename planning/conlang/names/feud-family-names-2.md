@@ -25,7 +25,7 @@ the register. Three compounds mirror *okhtsot* (knife, "cut-thing"):
 | the First Knife | ***Oruokhnu*** | the first cutter | The *Oru-* founder pattern |
 | the Night of Many Names | ***Yets Khilakari Muk*** | the night of the hundred names | The god's name was replaced by a hundred names |
 | the Seat (the remnant state) | ***Sips*** | the seat | |
-| the Empty Seat | ***Nemar Henusips*** | the left throne | Kept apart from the One Judge's *Nemar Sips* |
+| the Empty Seat | ***Nemar Henusips*** | the left throne | Kept apart from the One Judge's *Nemar Sips* — **Withdrawn 2026-12-22: now the Cut Throne, *Okhar Henusips*; see `feud-family-names-4.md`** |
 | the Measures (era and register) | ***Halika*** | the measures | |
 | **Belief** | | | |
 | a measure (of a god) | ***hali*** | | New root |
@@ -64,7 +64,7 @@ the register. Three compounds mirror *okhtsot* (knife, "cut-thing"):
 | the Forty's Edge (orthodox) | ***Yap Lūri Halikap*** | | |
 | the Gentle Measure (reform) | ***Hir Hali*** | the warm measure | "Gentle" is *hir*, as in the Plain Water's *Hir Paswan* |
 | the Cutters (hard line) | ***Harokhnwë*** | | |
-| the Watchers of the Ruin | ***Harsēmtsapnwë*** | godfall-keepers | *harsēm* (godfall) |
+| the Watchers of the Ruin | ***Harsēmtsapnwë*** | godfall-keepers | *harsēm* (godfall) — **Withdrawn 2026-12-22: now the Ruin-Sitters, *Harsēmsopnwë*; see `feud-family-names-4.md`** |
 | the Fatteners (heresy) | ***Hanëtsirnwë*** | those who make great | |
 | the Open Archive (movement) | ***Wahar Khelan*** | the open record | *wahar* (open), as in *Wahar Hufa* |
 
