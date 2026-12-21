@@ -138,3 +138,12 @@ After reviewing the overnight options:
 - Fill these gaps: a missionary religion across peoples; salvation or liberation; ecstatic, possession, festival and carnival religion; sacrifice-heavy states; prophets and revealed scripture; cosmic war.
 - New families and isolates are welcome; weak or duplicate ideas are removed.
 - The coordinator writes the ideas itself, because subagents repeated each other. Second-round ideas: `families/options/IDEAS-2.md`.
+
+## Names rule (author, 2026-12-22)
+
+- English names are temporary working names only.
+- Once the Retachiw names for a family or religion have come in from the conlang session, the
+  English names are no longer used at all: not in the tree files, not in chat, not on the map.
+  This includes the names of the religions and families themselves.
+- A gloss in English may be given once, where a name is first introduced.
+- So each tree file is converted to Retachiw names as soon as its name list is complete.

@@ -9,6 +9,19 @@
 
 *Rhythms revised 2026-12-21 at the author's request: no default weekly rite (see rebuild-plan.md).*
 
+*Revised 2026-12-22, approved by the author. Seven changes tie the family to the world religions
+and the revised cosmic plots (`options/IDEAS-3.md`, `sacred-history/cosmic-plots-revision.md`):*
+1. *pawned cords;*
+2. *the Reunion's arrival in the east;*
+3. *the Unknotters as the Ending's eastern martyrs;*
+4. *each church's bid on the Long Eclipse;*
+5. *the Exemplars' split over the Reunion;*
+6. *Ending-houses on the dead coast;*
+7. *the in-family movement "the Reunion" renamed "the Splice".*
+
+*Names: the English names here are temporary. Once the Retachiw names arrive, every name is
+replaced, including the names of the religions themselves (author's rule, 2026-12-22).*
+
 All names are English working names, to be conlanged (language Family 3, and the Nuhmise court
 language).
 
@@ -81,8 +94,12 @@ What the daughters believe about her:
 | About 1,200 years ago | The Knotters. |
 | About 950 years ago | The Swallowed. |
 | About 900 years ago | The academies revive learning. The Sayings and lineage books are copied into Classical Retachiw. |
-| About 600 years ago | The Burning of Cords: the Unknotters are crushed. |
-| The last 150 years | The Fifth Mother; the mills and the cities; the Orphans; the Reunion. |
+| About 700 years ago | **The Untying.** A Cord-church widow, taught by a wandering monk of the Ending, unties her family's memorial cord knot by knot in the square of a hill town, "to let them go". The Unknotters grow from her. |
+| About 600 years ago | **The Burning of Cords.** The four churches act together for the only time in their history and crush the Unknotters. The Ending counts them as its eastern martyrs. |
+| About 400 years ago | **The cord courts.** Pledging a cord for debt, long a village custom, is written into law in the Granary lands. |
+| The last 150 years | The Fifth Mother; the mills and the cities; the Orphans; the Splice. |
+| The last 60 years | **The white ships.** The Reunion's first mission hospices open in the eastern ports, and the cordless convert in great numbers. |
+| The last 20 years | **The Waking is dated.** Mound prophets preach that the Sleeper wakes at the Long Eclipse, and the other three churches begin to answer with dates of their own. |
 
 ## Belief
 
@@ -106,6 +123,9 @@ What the daughters believe about her:
   - the Granary church: the Last Feast;
   - the Heron church: the Drying of the Lake, when grief ends;
   - the Mound church: the Waking.
+
+  For most of history none of the four had a date. Now all four are being tied to the Long
+  Eclipse (see "The Long Eclipse" below).
 - **Texts**, in order of reverence:
   1. one's own cord and Telling;
   2. the Sayings, about 400 proverbs of the Grandmother;
@@ -146,6 +166,9 @@ What the daughters believe about her:
   - **Death.** A night-long vigil, during which the mourner ties the new knot. After three
     generations the cord is carried to the seat and "given to the Mother"; each seat has a hall
     of millions of cords.
+- **Pledging.** A cord can be pledged for a debt (see "Pawned cords" below). A household whose
+  cord is in pledge keeps the Telling from memory, and ties each new knot on a plain "waiting
+  string" until the cord comes home.
 - **Food:**
   - Eat from your own store first.
   - In the Granary church bread is never thrown away; stale bread goes back to the temple.
@@ -174,8 +197,10 @@ What the daughters believe about her:
 
 - **The Knotters** (mystics). Every knot in the world is one word of a single sentence the
   Mothers are still speaking. They buy, beg and steal the cords of the dead to read them.
-- **The Reunion** (the last century). Joint pilgrimages and four-coloured cords. Hated by all four
-  hierarchies.
+- **The Splice** (the last century; formerly written here as "the Reunion"). The four Mothers are
+  one cut cord, and a cut cord can be spliced. Joint pilgrimages and four-coloured cords. Hated
+  by all four hierarchies. Its enemies deliberately confuse it with the foreign Reunion, which
+  it has nothing to do with.
 - **The Fifth Mother** (about 150 years old).
   - The prophetess says the fifth daughter is one of the Grandmother's drowned children, who never
     stopped living among the dead.
@@ -184,14 +209,39 @@ What the daughters believe about her:
     cords for other peoples' dead without asking.
 - **The Orphans** (about 80 years old). Mill workers who keep every rite but believe the Mothers are
   dead or deaf. Their mutual-aid societies are the backbone of the labour movement.
-- **The Unknotters** (heresy). The cord chains the living to the dead, so cut it. They were burned
-  600 years ago and survive underground, blamed for every stolen cord.
+- **The Unknotters** (heresy; the Ending's eastern branch).
+  - **Teaching.** The cord chains the living to the dead and the dead to the living. The kind
+    thing is to untie it, one knot at a time, with each name said aloud for the last time.
+  - **Origin.** They began about 700 years ago with the Untying, and were burned 600 years ago.
+    The Ending remembers them as martyrs, and its own knotted cord, untied through a lifetime, is
+    an eastern memorial cord turned around: this is where the symbol came from.
+  - **Why they were burned.** Their Release of elders (a grandmother formally lays down her cord
+    and her say in the house) struck at the eldest women, who hold the cords and the authority.
+  - **Today.** They survive underground and are blamed for every stolen cord. The old slander is
+    that they *cut* cords. They never cut: they untie, and only their own.
 
 ## Society
 
 - **The cordless.** The faith created an underclass with no knots behind them: freed captives,
-  foundlings and outcasts, with few rights. Only the Granary church adopts them, and only at its
-  feasts.
+  foundlings, outcasts, and families whose cords were pledged and never redeemed. They have few
+  rights. Only the Granary church adopts them, and only at its feasts.
+- **Pawned cords.**
+  - **The pledge.** A family in debt can pledge its cord. No other security is worth as much,
+    because the creditor then holds the family's dead: the lender keeps the cord in a strongroom,
+    and the family may not mend it, add to it or recite from it.
+  - **Forfeit.** A cord unredeemed after three generations is forfeit. The descendants are then
+    cordless in law, however well they remember their line. Perhaps a third of the cordless are
+    "forfeit houses" of this kind.
+  - **What lenders do with them.** A forfeit cord may not be destroyed. Great lenders own vaults
+    of other people's dead. Some pay cord-keepers to name them once a year; most do not. The
+    Granary temples are the largest lenders of all, since they lend grain in famine against
+    cords.
+  - **The cord courts** hear disputes over pledges: whether a knot was added in pledge, whether a
+    redeemed cord is the one that was handed over.
+  - **Forgers** tie false cords for the forfeit and the foundling. A good forgery takes a year and
+    costs a house. Courts employ grandmothers who can tell a hand by its knots.
+  - **Redemption societies.** The Orphans and the Wading Orders buy back cords for the poor. The
+    Knotters buy forfeit cords to read them, which the families count as theft.
 - **Women.** The eldest women of a house hold the cords, and with them great authority in families
   and villages. They are kept out of the Granary church's higher ranks.
 - **The state.** Each church has historically allied with its own dynasties. Nuhmise's
@@ -200,9 +250,74 @@ What the daughters believe about her:
 - **Art:** knotwork textiles, the *Lake Songs*, bread-sculpture, the Mound's dream-paintings,
   and the chanted Telling.
 
+## The Reunion in the east
+
+The Reunion is the missionary religion of the Charnel Terraces (see `options/IDEAS-3.md`). Its
+dead answer the living, provided they consented aloud before dying. It reached the eastern ports
+about 60 years ago, and it is the most dangerous thing that has ever happened to the Cord.
+
+- **The cordless convert first.** A person with no knots behind them cannot have ancestors in the
+  Cord. In the Reunion their own dead can be kept, and will answer them. Whole quarters of
+  forfeit houses and mill workers have gone over.
+- **"Kidnapping."** The churches teach that a soul kept at the Terraces never goes into the
+  Mother, and that the Fetchers steal the dying from their families. A convert's knot is tied in
+  black thread by the family and left open, "until she comes home".
+- **The hospice war.** The Heron church's Wading Orders run most of the east's hospitals and
+  orphanages. The Reunion's Fetchers must reach the dying before death to hear their consent. The
+  two kindest institutions in the east now watch each other across every sickbed.
+  - Wading houses bar Fetchers from the wards. Fetchers rent rooms across the street and wait.
+  - Families split at deathbeds over whether a grandmother may say the words.
+  - Some Wading nurses let the Fetchers in at night, and are expelled when caught.
+- **The bone ships.** A terrace needs a seed of a thousand consenting dead. The east has none
+  yet, so eastern converts' bones sail west on the white ships. The churches call each sailing a
+  funeral with the body stolen.
+- **The churches' answers.**
+  - **Cord:** bans, and the striking of converts from their cords.
+  - **Granary:** mass adoption feasts for the cordless, the first serious ones in centuries.
+  - **Heron:** opens the Wading houses wider and quietly loosens the rule against lay vows.
+  - **Mound:** indifferent. "She will wake, and she will know her own, wherever their bones are."
+- **The law.** In Nuhmise the Reunion is tolerated in the ports and banned inland. Whether a
+  testifying dead person at the Terraces can give evidence in an eastern cord court is unsettled,
+  and one forfeit house has already tried it.
+
+## The Long Eclipse
+
+Each church's ending has acquired a date, and the date is the same.
+
+- **The Mound church** moved first. Its Wakers preach that the Sleeper wakes when the sun goes
+  dark at noon. The bags by the door are being repacked, and pilgrims are gathering at the grave
+  hill years early. Two governments already treat this as a coming rising.
+- **The Granary church** answered that the dark noon is the hour of the Last Feast. It is
+  stockpiling grain to feed every person in its lands on that day, and levying for it now.
+- **The Cord church** is divided. The Hill Houses say no date can be set for the Last Knot. The
+  Short Cords in the cities are tying a single public cord, one knot per household, to be
+  finished on the day.
+- **The Heron church** teaches that the lake will be still, and that the faithful should stand in
+  the water through the darkness. The Swallowed expect to go into her on that day, all together.
+- **The Splice** wants all four rites held at once on one hill, with the Second Account's name
+  called aloud.
+- **What is at stake between them.** Each church knows that the east will look up at the same
+  moment, and each wants the east to be thinking of its Mother.
+
 ## The true layer
 
 - The four churches feed four pieces of the torn Grandmother. Each remembers being whole.
+- **The Reunion really is taking the Mothers' food.** The dead of the Cord fade slowly and feed
+  the four pieces as they go. A soul kept by the hoarder at the Terraces feeds the hoarder
+  instead. The churches' word "kidnapping" is truer than they know, and the hoarder does not
+  know it is doing harm.
+- **The eclipse is a vote** (plot 7, revised). Whatever the east believes it is looking at gets
+  the largest surge of attention in history.
+  - If the east expects the Waking, the surge goes to the Mound-Mother's piece: the smallest and
+    poorest, and the one that holds the real grave. That would upend the contest of the four
+    Mothers (plot 10).
+  - If the Splice's rite is held and the name is called, the surge could reach all four at once.
+  - If the four churches split the east four ways, none gains much, and the hoarder gains by
+    default.
+- **The Unknotters' untying works.** A name said for the last time and let go does fade faster.
+  It starves the Mothers a little and feeds Forgetting (plot 15).
+- **A forfeit cord still feeds.** A lender who pays for the yearly naming is, without knowing it,
+  a patron of the dead. The unnamed vaults are slow famines.
 - The Granary-Mother's piece really did take in a harvest god, so she is partly another god.
 - The Mound-Mother's seat is the real grave.
 - The Wading Orders' work with orphans is the closest anyone comes to who she was.
@@ -356,6 +471,7 @@ two species. Believers call themselves "the Warmers".
 | About 1,600 years ago | **The Testimonies** are gathered: the most accurate history of a god-killing anywhere, including who paid the killers. The Heron church has spent centuries trying to discredit them. |
 | About 900 years ago | The ports grow, and the shore-fires become lighthouses. Sailors protect the faith. |
 | The last century | Mana mills come to the coast. The first instrument readings show the cold current warming slightly, and the faith splits over what that means. |
+| The last 30 years | **The houses on the dead coast.** The Ending builds its first Ending-houses inside the Emptied Land, and its dying begin to arrive. |
 
 ## Belief
 
@@ -432,6 +548,18 @@ two species. Believers call themselves "the Warmers".
   and something answers. The mainstream calls it idolatry of a hope.
 - **The Unforgiving** (heresy). The Heron and the Grandmother are murderers. They reject every
   Mother.
+- **The Ending on the dead coast.**
+  - **Why it came.** Nothing haunts the Emptied Land and no god holds it, so the Ending calls it
+    the cleanest ground in the world to die on: nobody's ground, owned by no one, owed to no one.
+    Its Ending-houses now stand a day's walk from the Unhaunted House.
+  - **Two rites that look the same.** A Warmer's Second Gift and an Ender's last untying both
+    bring the dying into the dead coast to leave nothing behind. The Warmer goes "so that she is
+    not alone in it"; the Ender goes so as to be alone at last.
+  - **The quarrel.** The Lamp Coast calls the houses squatters on a grave, and the Reckoners have
+    burned one. The Corpse-Keepers guide the Ending's dying along the Crossing road all the same,
+    because nobody should walk it alone.
+  - **The Return** fears the houses most: every death there is a death given to nothing, on the
+    shore where they believe she is coming back.
 - **Blends:**
   - with the Nahkhē Breath;
   - with Heron laypeople, who light a shore-lamp "just in case";
@@ -455,7 +583,10 @@ two species. Believers call themselves "the Warmers".
   it. It is kind because they imagined her kind. It is also hungry, and learning what it is.
 - **The Warmers' accusation is reshaping the Heron's face toward guilt.** With her grief, she is
   slowly becoming a repentant goddess.
-- **The Second Gift is real annihilation.**
+- **The Second Gift is real annihilation.** So is a death in an Ending-house there. The dead
+  coast makes no difference between them.
+- **The Ending-houses feed Forgetting on the one shore where the new power is trying to form.**
+  Whether that slows it, nobody has measured.
 
 ---
 
@@ -476,6 +607,7 @@ Conduct**, a way of life, and bristle at being called a religion.
 | About 900 years ago | The *Account* is copied into Classical Retachiw. The Exemplars become respectable, though never loved. |
 | About 300–100 years ago | **The Abolition.** A campaign against the legal status of the cordless. It succeeds in Polity 18 and is still being fought in Nuhmise. |
 | About 40 years ago | **The Second Account** publishes the valleys' name for the Grandmother. The valleys feel betrayed and close themselves off. The churches cry sacrilege. The name spreads through the cities. |
+| The last 25 years | **The Question of the Terraces.** The Halls argue whether the Reunion fulfils the Conduct or counterfeits it. Senior Halls have twice failed to rule. |
 
 ## Belief
 
@@ -543,6 +675,15 @@ There is no worship. Practice is conduct, reflection and service.
   not have to be her."
 - **The Registrars** (modern reform). Universal civil registration, to end cordless status
   everywhere.
+- **The Question of the Terraces** (the present split). The power at the Terraces began by taking
+  in the unclaimed dead, as the Grandmother took in unclaimed children.
+  - **The Fulfilment party:** this is taking-in carried past death, and an Exemplar should help
+    it. Some of its members sit with the dying beside the Fetchers, and a few have said the
+    words themselves.
+  - **The Counterfeit party:** she took in the living and asked nothing. The Terraces keep the
+    dead, who cannot learn, change or leave. "Taking in is a door. That is a jar."
+  - **In practice** the houses of taking-in must decide whether to admit Fetchers. Most admit
+    them and admit the Wading Orders too, which pleases neither.
 - **Blends:**
   - Mothers' Faith families send children to the Halls.
   - The Heron church's Wading Orders work alongside the houses of taking-in.
@@ -554,7 +695,7 @@ There is no worship. Practice is conduct, reflection and service.
   their books. The Heron church respects their houses. The Tent is indifferent.
 - **The state.** Preferred bureaucrats, and enemies of the hereditary aristocracy. Central to
   Nuhmise's government by paper, and a quiet threat to a throne that rests on lineage.
-- **The name.** The Second Account's name has become a cultural phenomenon, and the Reunion
+- **The name.** The Second Account's name has become a cultural phenomenon, and the Splice
   chants it.
 - **Art:** the commentary and the *case*, short moral dilemmas of office. The public rolls are
   kept in fine calligraphy.
@@ -563,13 +704,17 @@ There is no worship. Practice is conduct, reflection and service.
 
 - **Their image of her is the only one that matches her core,** and matching worship is used almost
   without cost. This prayerless school is, per person, her most nourishing food, and it feeds her
-  oldest memories. If the Mothers are reunited, this image could be the one that holds.
+  oldest memories. If the Mothers are spliced, this image could be the one that holds.
 - **The Second Account's name is hers.** Spoken by hundreds of thousands, it reaches all four
-  pieces at once: the first thing in 8,000 years that all four recognise. The Reunion doesn't know
+  pieces at once: the first thing in 8,000 years that all four recognise. The Splice doesn't know
   what it is chanting.
+- **Both parties on the Terraces are partly right.** The hoarder did begin exactly as she did.
+  It also consumes a little of everyone it keeps, which she never did.
 - **The Severe are wrong that the gods are empty,** and right that the churches profit from grief.
 
 ---
 
-**The family is complete** with four religions. Next step: redistribute followers on the map, and
-names from the conlang session.
+**The family is complete** with four religions, revised on 2026-12-22. Next step: redistribute
+followers on the map. New terms sent for conlang on 2026-12-22: the Splice, pledging and forfeit
+houses, the cord courts, the waiting string, the Untying, the Unknotters, the Question of the
+Terraces and its two parties.
