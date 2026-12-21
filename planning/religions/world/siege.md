@@ -45,17 +45,17 @@ are to hold the wall or to get the prisoners out.
 
 | When | What happened |
 |---|---|
-| Before the faith | The coast has always known the Heap: a place far out where the horizon stands higher than it should, where no pilot will sail. The old coast religion is of many small sea and field gods and the common fear of deep water. |
+| Before the faith | The coast has always known *Kunagor* (the Heap, the plain form of the sailors' *Kunaër*): a place far out where the horizon stands higher than it should, where no pilot will sail. The old coast religion is of many small sea and field gods and the common fear of deep water. |
 | About 1,100 years ago | ***Lam Han*** (the Long Breath). A pearl diver of the coast goes down on a slack tide and does not come up. She surfaces on the next tide, half a day later, alive. |
 | The forty tides after | ***Khorjits*** (the Dictation). She speaks without stopping, in a language no one knows, for forty tides. Her mess-mates and a temple scribe take it down by sound, in the coast's own letters. Then she stops, and for the rest of her life speaks only her mother tongue and cannot read what she said. She is ***Nābeknu*** (the Diver). What was written is ***Nātsukhka*** (the Soundings). |
 | About 1,090 years ago | **The first words.** A trader recognises a few words as an old island speech. With that key the scribes work out a tenth of the text: there is a *Kham*, there is a *kaptal*, there are names, and there is an order, repeated, which they render *Tsapyë!* ("stand to"). |
-| 1,090–1,000 years ago | ***Hanë Khilatsukh*** (the Mustering). The coast's villages take posts. The first *nātsukhtsuzaka* (sounding-towers) are built. The first name-stones (one is a *khilatal*) are sunk. The old small gods are enrolled as *Tsapharë* (the Line) or forgotten. |
+| 1,090–1,000 years ago | ***Hanë Khilatsukh*** (the Mustering). The coast's villages take posts. The first *nātsukhtsuzaka* (sounding-towers) are built. The first *khilatalka* (name-stones) are sunk. The old small gods are enrolled as *Tsapharë* (the Line) or forgotten. |
 | About 950 years ago | ***Nābeknu*'s death.** She is sunk with her stone off the headland where she surfaced. *Nābeknuri Hun* (the temple city, "the Diver's headland") grows there. |
 | About 900 years ago | The academies' linguists take up *Nātsukhka*. About half can now be read. The rest are ***Mul Khorka*** (the dark verses). |
 | About 700 years ago | ***Kan Nukhhap*** (the First Low Water). The soundings fall for three years running. The coast sinks the first of its *tsefar hatka* (treasure-ships), and the first volunteers go down with it. The soundings recover. |
-| About 400 years ago | ***Hiltsaptërka*** (the Island Posts). Missions take the southern islands, "the forward towers". |
+| About 400 years ago | ***Hiltsaptërka*** (the Island Posts). Missions take the southern islands, "the forward *tsuzaka* (towers)". |
 | About 250 years ago | ***Dan Chiwtsut*** (the Second Rendering). A school of island translators argue that the order rendered *Tsapyë!* is better rendered *Nukhwë diryë!* ("come down"). *Dophol* (the party of Rescue) begins. |
-| The last century | Mill instruments confirm what the towers have logged: the Heap is lower than it was. Fishermen at the edge of the deep water begin to report voices. Raiders who follow a storm are appearing from the north. |
+| The last century | Mill instruments confirm what the *tsuzaka* have logged: *Kunagor* is lower than it was. Fishermen at the edge of the deep water begin to report voices. Raiders who follow a storm are appearing from the north. |
 | Now | *Kaphol* (the Command) has announced ***Hanë Tal*** (the Great Weight) for *Mul Imëlkap* of *Lam Mukimël*. |
 
 ## Belief
@@ -91,7 +91,7 @@ are to hold the wall or to get the prisoners out.
 - **The text.** About 9,000 lines, written by ear in the coast's letters, in a language dead for
   longer than anyone can say. It is recited only in the original.
 - ***Khornwë*** (reciters) learn all of it by heart as children, without understanding it, and
-  chant it in *Nābeknu*'s rhythms. Mistakes in sound are the gravest fault one of the *khornwë*
+  chant it in *Nābeknu*'s rhythms. Mistakes in sound are the gravest fault a *khornu*
   can commit.
 - **Translation is theology.** A ***chiwtsut*** (a rendering) is a school's reading of what the
   words mean. There is no approved *chiwtsut*, and a believer's party is known by which one they
@@ -109,16 +109,17 @@ are to hold the wall or to get the prisoners out.
 ### *Kunaret* (the Watch)
 
 - ***Nātsukhtsuzaka*** stand along three thousand kilometres of coast, each within earshot of
-  the next. At every high tide the tower lowers a weighted line down its well-shaft to the sea
+  the next. At every high tide the *tsuza* lowers a weighted line down its well-shaft to the sea
   and reads the height against a *nātsukhtsot* (a bronze rod) set by the first garrison.
-- **The *dōnka*.** Each reading is rung on the tower's *dōnka* as a number. The next tower rings
+- **The *dōnka*.** Each reading is rung on the *tsuza*'s *dōnka* as a number. The next *tsuza* rings
   it on with its own. Twice a day the sea's height travels the whole coast in sound, and every
   child can read the *dōnka* before they can read letters.
-- **The *nātsukhjitska*** (the logs). Every tower keeps its readings. There are eleven centuries
+- **The *nātsukhjitska*** (the logs). Every *tsuza* keeps its readings. There are eleven centuries
   of them.
 - ***Tsaptërri Khumā*** (the Year on the Line). At about thirteen every child serves one year on
-  a tower away from home: lowering the line, ringing the number, keeping the log. It is the
-  coming of age, and people of the coast place each other for life by which tower they served
+  a *tsuza* away from home: lowering the line, ringing the number, keeping the *nātsukhjits* (log).
+  It is the
+  coming of age, and people of the coast place each other for life by which *tsuza* they served
   on.
 - ***Nukh Hali*** (short rations). When the readings fall below *Hali* (the mark) for nine tides
   together, the *dōnka* ring *Nukh Dōn* (the low signal) and the whole coast goes on half
@@ -132,11 +133,11 @@ are to hold the wall or to get the prisoners out.
   *ipshol* is their unit, their burial party and their surety.
 - **The *wahar hufa*** (the open door). An *ipssota* door stands open while food is on the
   table, and anyone who comes in is served. Eating behind a shut door is the mark of the enemy.
-- **No interest.** Loans are made by messes, to members and neighbours, and nothing is added. A
+- **No interest.** Loans are made by *ipsholka*, to members and neighbours, and nothing is added. A
   debt that cannot be paid is shared out among the debtor's *ipshol*.
 - ***Hali*** (the limit; in full *Mōs Ipsholri Hali*, "the measure of three messes"). No
-  household may hold more land than three messes could eat from. Above that it must be given to
-  an *ipshol* or to a tower.
+  household may hold more land than three *ipsholka* could eat from. Above that it must be given to
+  an *ipshol* or to a *tsuza*.
 
 ### *Khilatsukh* (the Muster)
 
@@ -164,15 +165,15 @@ are to hold the wall or to get the prisoners out.
   added to *Khilatsukh* for ever, called after *Dovar Harë*, and answered *Tsaptërdë!* ("On
   post").
 - **The children.** Children ask to go. *Nātsukhka* say nothing about age. *Talhol*'s command
-  has always refused them; island towers have not always. It is the bitterest argument in the
+  has always refused them; island *tsuzaka* have not always. It is the bitterest argument in the
   faith, and the one it will not hold in front of strangers.
 
 ### Life-cycle
 
-- **Birth.** The child is entered on the village roll and assigned a tower and an *ipshol*. Its
+- **Birth.** The child is entered on the village roll and assigned a *tsuza* and an *ipshol*. Its
   first *khilatal* is cut by its mother and sunk with hers.
 - ***Tsaptërri Khumā***, as above.
-- **Marriage.** The couple choose which of their two messes to eat with. The other *ipshol* is
+- **Marriage.** The couple choose which of their two *ipsholka* to eat with. The other *ipshol* is
   compensated with a feast, and often sulks for a generation.
 - **Death.** The *ipshol* sews the body into sailcloth with the dead person's last *khilatal*
   and rows it out. The whole *ipshol* must be in the boat.
@@ -187,20 +188,20 @@ are to hold the wall or to get the prisoners out.
 
 ## Organisation
 
-- **The towers** are the parishes. Each has a ***tsuzatsapnu*** (a Line-warden), elected by its
-  messes, and one of the *khornwë*.
-- ***Kaphol*** sits in *Nābeknuri Hun*: a council of senior wardens and *khornwë*, which sets
+- **The *tsuzaka*** are the parishes. Each has a ***tsuzatsapnu*** (a Line-warden), elected by its
+  *ipsholka*, and a *khornu*.
+- ***Kaphol*** sits in *Nābeknuri Hun*: a council of senior *tsuzatsapnwë* and *khornwë*, which sets
   *Hali*, declares low water, and orders the *tsefar hatka*. It governs the coast states in
   everything that touches the sea, and they are careful not to test where that ends.
 - **The *Chiwtsutretā*** (the Renderers) are the translation schools. They hold no office and
   decide everything.
-- **The *Nātsukhtsapnwë*** (the Sounding-keepers) hold the *nātsukhjitska* of all the towers,
+- **The *Nātsukhtsapnwë*** (the Sounding-keepers) hold the *nātsukhjitska* of all the *tsuzaka*,
   and are the only people who see the whole record.
 - **Missions** are ***khilaniknwë*** (recruiting parties). The wall is undermanned. Every
   convert sinks a stone, and that is the mission's whole argument: not that one will be saved,
   but that one is needed.
 - **Places:** *Nābeknuri Hun*, the headland and the temple city; *Khilatalri Gal* (the hill of
-  stones); *Tsōnu Tsuza* (the last tower), nearest the Heap; the Heap itself, seen once in a
+  stones); *Tsōnu Tsuza* (the last tower), nearest *Kunagor*; *Kunagor* itself, seen once in a
   life from the *harbikshatka* (pilgrim ships) that turn back at *Hali*.
 
 ## The two parties
@@ -213,7 +214,7 @@ are to hold the wall or to get the prisoners out.
   garrison does not leave its own behind. They do not know how it could be done, and are
   looking.
 - **Between them:**
-  - ***Tsukhhol*** (the Line-keepers), who hold that the towers' business is measuring, and that
+  - ***Tsukhhol*** (the Line-keepers), who hold that the *tsuzaka*'s business is measuring, and that
     both parties are guessing;
   - **the *Kunakhulnwë*** (the Listeners), deep-water fishermen who say they hear *Dovar Harë*,
     and who write down what they hear in the letters of *Nātsukhka*;
@@ -232,7 +233,7 @@ are to hold the wall or to get the prisoners out.
   on that shore can hardly speak for horror.
 - **The sea peoples** hold that no god should be carried or served afloat, and want no posts on
   their islands.
-- **The storm's raiders** come out of the north behind a storm that does not break. The towers
+- **The storm's raiders** come out of the north behind a storm that does not break. The *tsuzaka*
   have begun logging it.
 
 ## *Hanë Tal* (the Great Weight)
@@ -257,14 +258,14 @@ tried"), and means to be out at *Hali* in boats.
   wrong *chiwtsut*.
 - **The weights help.** Each stone is a small act of attention given to the sea that holds the
   *kaptal*, and eleven centuries of them are a large part of why it still stands. The death of
-  one of the *Talbeknwë* helps more. A child's would help exactly as much as an adult's, which
+  a *Talbeknu* helps more. A child's would help exactly as much as an adult's, which
   is the worst thing that is true in this faith.
 - **The roll of *Dovar Harë* works.** A swallowed power that is still named is harder to digest.
   Calling three hundred names every season has kept them from being finished for eleven
   centuries, and has kept *Evik* hungry and weak.
 - **The dread feeds *Kham*.** Thirty-five million people fix their attention on it in fear every
   six days, and fear is attention. It is stronger than it was when *Nābeknu* went down. The
-  towers' *nātsukhjitska* show the Heap sinking, and the *Nātsukhtsapnwë* have never published
+  *tsuzaka*'s *nātsukhjitska* show *Kunagor* sinking, and the *Nātsukhtsapnwë* have never published
   the trend.
 - **The *Kunakhulnwë* hear real voices.** The swallowed are nearer the surface than they were.
 - **The storm is relief.** The standing storm drifting south could take the tired sea's place
