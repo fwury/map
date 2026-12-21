@@ -437,6 +437,14 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *tsāl* | hunger, famine | \**tsaʔl* | |
 | *khelan* | archive, a record kept | \**qelan* (loan) | Plural *khelanka* |
 | *hali* | a measure, a due portion | \**ħeli* | Plural *halika*; *halitsot* (spoon) |
+| *sehu* | father | \**sexu* | Anim. |
+| *tsōp* | jar | \**tsoʔp* | |
+| *wēk* | lamp | \**weʔk* | |
+| *khēp* | bread | \**qeʔp* | |
+| *kāt* | knife | \**qʼaʔt* | |
+| *pāl* | bed | \**paʔl* | |
+| *gām* | bowl | \**gaʔm* | |
+| *wekha* | cloth | \**weqa* | |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -504,6 +512,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *khumā* | year | \**qumaħ* | |
 | *imël* | day (a full day and night) | \**ʔimel* | Plural *imëlka*; *imëltsi* (sub-day, a third of a day) |
 | *uzhi* | salt | \**ʔusi* | Spelled *usi* |
+| *duru* | road | \**tʼuru* | |
 
 ### Plants and animals
 
@@ -523,6 +532,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *dichi* | insect | \**diki* | Anim. |
 | *rah* | runner, swift beast | \**rax* | Anim. |
 | *lop* | seal | \**lop* | Anim.; *Lophol* (seal-kin) |
+| *mēk* | goat | \**meʔk* | Anim. |
 
 ### Qualities and numbers
 
