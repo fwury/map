@@ -605,6 +605,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *khom* | judge, pass sentence | \**qom* | Past *khamōlin*; *khims* (sentence); *khomnu* (judge) |
 | *rak* | answer | \**rak* | *rachin* (I answer); *riks* (answer) |
 | *rukh* | lie, deceive | \**ruq* | *rikhs* (lying); *rukhnu* (liar) |
+| *nal* | love, cherish | \**nal* | *nalin* (I love); *nils* (love); *nalnu* (lover) |
 
 ### Grammatical endings
 
