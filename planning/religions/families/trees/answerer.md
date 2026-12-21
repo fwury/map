@@ -52,7 +52,7 @@ witness, and everyone was sworn at coming of age.
    god is a liar. Missionary, spread south with the farming peoples. Its worship pulls the
    Answerer's face toward a wrathful judge. Approved in detail on 2026-12-21; see below.
 3. **The Horn Faith.** Berkapkhē loyalty to Fallen empire 3's horned mountain god, starved to
-   sleep about 2,650 years ago.
+   sleep about 2,650 years ago. Approved in detail on 2026-12-21; see below.
 4. Optionally, a fourth.
 
 ---
@@ -311,3 +311,133 @@ Oath**.
   worship reaches dying Wrath. It is one of the racers in the Inheritance of Wrath plot.
 - **Struck gods are not all gone.** The horned god sleeps under the Stripped Temple at the old
   capital, directly beneath the High Seat.
+
+---
+
+## 3. The Horn Faith (approved 2026-12-21)
+
+**About 35M adherents, almost all Berkapkhē:** most of the Iron Khanates and the Valley Clans of
+the northwest highlands, minorities in the Red Cities, and a few hundred thousand humans of Fallen
+empire 3's old noble houses. Adherents call themselves **the Loyal** and their god **the Horn**
+("Old Horn" among family).
+
+### History
+
+| When | What happened |
+|---|---|
+| Before memory | **The Mountain.** The Horn is the Berkapkhē's oldest god, power of one great peak. Their horns are his mark. |
+| About 3,300 years ago | **The Descent.** Fallen empire 3, shared by humans and Berkapkhē, brings the Horn down as its state power and builds his great temple in the capital. His golden age and his mistake: "he came down to the valley and trusted the valley." |
+| About 2,700 years ago | **The Great Striking.** The human king converts to the One Judge and the Horn is summoned like a debtor. The Loyal say he answered (the mountain shook, snow fell on the Summoners' road) and was declared in default anyway. |
+| About 2,650 years ago | **The Hungry Years.** The Berkapkhē minority cannot feed him alone; he falls silent, the kingdom collapses, and they flee to the highlands through famine and massacre. Everything is dated from "the year of the silence". |
+| 2,650–2,000 years ago | **The Defence.** The refugees turn the One Judge's courtroom language around: the Horn was never tried by a true court. They begin the Defence and add to it every generation. |
+| About 1,900 years ago | **The Khanates.** Berkapkhē war-states arise claiming to guard the Horn's mountain until his return; centuries of war with the river kingdoms, read as one attempt to retake the temple. The human chronicles make them demons. |
+| About 900 years ago | **The Petition.** Valley Clan assemblies, having no rulers, are not barred by the Closed Door; they petition the Lake Courts for a retrial of the Great Striking. The Bench has kept it "under consideration" ever since. |
+| The last century | Mana instruments near the Stripped Temple register disturbances; the Waking movement grows; the Lake Courts' Dissenters take up the Petition. |
+
+### Belief
+
+- **The Horn sleeps, he is not dead:** starved and alone under his stolen temple, with the One
+  Judge's High Seat above him. *A god asleep under his killers' chair.*
+- **He was wronged.** He kept his promises for 600 years, was summoned without form, judged
+  without a court, and his answer was called silence. A true retrial will acquit him.
+- **Hunger is the great evil;** neglect is murder; forgetting is slow killing. The second evil is
+  **the valley**: trusting comfortable lowland kings and promises. Wisdom is the mountain.
+- **The horn is the covenant.** Harming another's horns is sacrilege; cutting one's own is
+  apostasy. **The notch** in the left horn, "the wound of the silence", is filed at coming of age.
+- **Other gods** exist and are respected when their peoples keep faith. The One Judge is "the
+  chair that eats gods". The Lake is pitied as misused; the Loyal want its judgement.
+- **The dead** go up the mountain to wait at the Horn's first seat; their horns stay with the
+  living.
+- **The end: the Waking.** The Horn rises, the temple is retaken, he goes home up the mountain, and
+  no Loyal is hungry again. Sects differ on what he does to those above him.
+- **Texts:** **the Defence** (thousands of pages: promises kept, objections to the summons, new
+  evidence; reading it is worship); **the Mountain Songs** (pre-Descent hymns); **the Hungry
+  Book** (chronicle of the Hungry Years).
+
+### Practice
+
+- **The hour-horn:** a horn-trumpet blown every daylight hour in Loyal settlements, "so he is not
+  alone".
+- **The sleeper's share:** a portion of every meal, buried at day's end in the household's
+  **share-pit** under a stone by the hearth ("feeding downward").
+- **No fasting, ever:** "We do not hunger by choice. Hunger killed our god." Holy days are feasts.
+- **Weekly (fifth day):** a section of the Defence read in the **horn-hall** (mountain carved on the
+  end wall), ending with the shout **"He was not heard!"**
+- **Monthly: the Watch-change.** Valley Clans rotate watchers to **the Watch**, ridge stations
+  facing the old capital, a month at a time, unbroken for 2,000 years; the Valley Clans'
+  pilgrimage.
+- **Yearly:**
+  - **The Hungry Day:** every household feeds anyone who comes, enemies and Sworn included. In some
+    towns the one day both faiths share a table.
+  - **Horn Night:** at midnight on the longest night every horn is blown toward the old capital.
+  - **The Addition:** the year's new evidence formally added to the Defence; families compete to
+    have an ancestor's argument entered.
+  - **The Mountain Feast:** the first-thaw climb of the Peak, the great pilgrimage.
+- **Life-cycle:** horn-buds anointed with butter and a horn blown at the door; **the Notch** at
+  about 20, filed alone; marriage by **horn-touching** before witnesses; burial facing the
+  mountain, the horns set in the clan's **horn-house**, an ossuary whose walls are built of the
+  horns of the dead (the oldest hold millions).
+- **Food:** abundance; waste is a sin; a guest's plate never empties.
+- **Dress:** **horn-rings** marking clan, marriage and deeds; grey and ochre wool; the notch never
+  covered.
+
+### Organisation and places
+
+- **Horn-keepers** (priests): elected and married in the Valley Clans, appointed by khans in the
+  Khanates.
+- **Advocates of the Horn:** lay scholars who maintain and argue the Defence; the Berkapkhē's most
+  respected learned schools.
+- **The Watch**, run by Valley Clan assemblies, with its own vows and 2,000 years of registers.
+- **Khans** style themselves **Horn-bearers**.
+- **Places:** **the Peak**; the Watch stations; horn-halls and horn-houses; **the Stripped Temple**,
+  in Sworn hands, unentered by the Loyal for 2,650 years except as prisoners or spies.
+- **Image:** a pair of horns over a mountain; the Horn as a vast horned sleeper inside a mountain,
+  eyes closed.
+
+### Inner variety
+
+- **The Horn of the Khanates** (state church, martial): the Waking comes when the temple is
+  retaken by force. Largest and most political.
+- **The Valley Watch** (folk, patient): he wakes when fed enough. Keep the Watch, feed the pits,
+  wait. Home of the masked dances mocking neighbours' demons, lately Sentencers and Summoners too.
+- **The Petitioners** (legalist reform): win the retrial before the Lake Courts. Led by the
+  Advocates' schools, allied with the Dissenters.
+- **The Dreamers** (mystical): sleep in caves on the Peak and dream of being underground, of
+  hunger, of a weight above. Their prophecies have caused at least two wars.
+- **The Red City Horn** (urban): ancestral identity, courtyard share-pits, the Hungry Day as a civic
+  feast; often also the caravan faith. Called "valley Loyal" by the strict.
+- **The Waking** (new movement): takes the instruments' readings as proof he stirs; **feeding
+  houses** reading the Defence in shifts day and night; offerings smuggled into the old capital
+  and buried above the temple.
+- **The Successors** (heresy): one khanate's ruling line claims to be the Horn awake. "A god is not
+  inherited like a saddle."
+- **The Hornless** (condemned folk practice): assimilated Berkapkhē who saw their horns down to
+  pass among humans; treated as living apostasy.
+- **Blends:** border villages sharing an oath-stone and the Hungry Day with the Sworn.
+
+### Society
+
+- The faith gives the Iron Khanates legitimacy and their oldest war aim: the temple.
+- The chronicles' "demons of the mountain" are largely the Horn Faith seen from outside.
+- Legendary hospitality: a traveller is fed even in wartime, even if Sworn. Refusing food is a
+  grave insult.
+- The Advocates' schools rival the Askers in law and rhetoric.
+- Art: horn-carving and horn-rings, horn-house walls, the Mountain Songs, the masked dances, the
+  hour-horn's music with its own forms and composers.
+
+### True layer
+
+- **The Horn is a sleeping core under the Stripped Temple**, as the Loyal say.
+- **Their feeding has reached him** for 2,650 years and kept the core from fading; he is closer to
+  waking than any other sleeping power in Ēkudō.
+- **He will wake as they imagine him:** no longer the valley-loving mountain god but a wronged,
+  starving sleeper under his killers' chair. The Valley Watch's patient image, the Khanates' war
+  image and the Petitioners' image of a god acquitted compete. A won Petition may wake him
+  vindicated and calm; a retaken temple may wake a war-god of a wronged people.
+- **The Dreamers' dreams are true.** The weight above is the Answerer's growing wrathful face, fed
+  by the High Seat directly overhead. Two powers are stacked on one site, and the Waking's
+  instruments register both.
+- **The horns are his mark** from the old marking by the mountain powers; a strong waking may show
+  in the next generation's horns.
+- **The Bench has stalled the Petition for 900 years** because a retrial would be a properly put
+  question, and the Answerer would have to answer it.
