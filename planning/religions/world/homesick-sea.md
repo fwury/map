@@ -174,7 +174,7 @@ people's own language. It is held to be the tongue of *Wōnkunader*.
 
 ## Organisation
 
-- Each town is governed by the *wōnbēnri oruwë* (the elders of the Far villages) of the
+- Each town is governed by the *wōnbēnri orwë* (the elders of the Far villages) of the
   *wōnbēnka* its people belong to. A *wōnbēn* is usually spread over many towns, so its elders
   tie the shore together.
 - ***Wōnjitstsapnwë*** (the Keepers of the Map) hold *Wōnjitsri Sota*, the *sotakhelan* (the
