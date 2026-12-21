@@ -1,6 +1,6 @@
 # The Nursery: the family of the grave that answers
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** REJECTED by the author on 2026-12-22. Replaced by `planning/religions/world/hands.md`. Kept for the record only. Outline approved in
 `families/options/IDEAS-3.md`.
 
 **Kind:** a family. One old root, the border faith of a god who died 1,300 years ago, and five
