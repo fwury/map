@@ -82,3 +82,9 @@ Family II (Family 7; Polity 6):
 All agents stopped at the 5-hour limit, and the partial files were committed as they stood (some full-depth files may end mid-text).
 - **Resumed:** the three unfinished first-step areas (south-ekudo, west-besado, nonhuman-besado) and the full-depth writing for each area's recommended option (SE Bēsadō B, equatorial B, SE Ēkudō A, Selidō A, caravan A, seas A, interior A and E, Gulikhē A).
 - **Paused:** the full-depth writing for the other options (SE Bēsadō C, equatorial A and C, SE Ēkudō B and C, Selidō B and C, caravan B and C, seas B and C, interior B, C and D, Gulikhē B and C, Alakapkhē and Hittup). They can be resumed later.
+
+## south-ekudo (Family 4 woodland and uplands, the Family 41 coast; Polities 2, 95, 71, 155, 75; about 108M; Polity 5 only as a border)
+- **A, the Path** (agent's pick): a treaty with the Walking Mountain, which is treated as a sovereign; every town knows its count of years until the Mountain arrives. The Path, the Carried, the Far Reckoning (non-theistic), the Herd-Signs. Fallen Empire 6 fell by "the Kept Word".
+- **B, the Marriage:** herders married into the land; the land's gods are mother's brothers, and sons-in-law avoid them. **This overlaps Selidō A's in-law gods**, so choose one.
+- **C, the Flood:** a monthly mana flood on the Mana-Tide Flats; living things are never praised. The Blessing, the Opened, the Barren Houses, the Herds of the Dead. The README suggests borrowing the Barren Houses and the Herds of the Dead into A.
+- Flags: the Walking Mountain's distance from the Ward-Line Country (A has it walking fast once, then slowing); the Brought Sea's origin conflicts; the Hittup origin (as nonhuman-ekudo); Polity 5 overlaps southeast-ekudo.
