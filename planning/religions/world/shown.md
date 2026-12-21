@@ -1,6 +1,6 @@
 # The Shown
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md`. The earlier write-up in `families/options/caravan/option-B-shown.md`
 is superseded: its theology of spelling and sounds is dropped under the rule against theology
 based on grammar.
