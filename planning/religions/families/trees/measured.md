@@ -210,8 +210,8 @@ dislike pictures of gods in schools, though they tolerate them at home.
   hospitals, its famous quarantine law, inherited from a plague in Polity 28, and its physicians'
   oath of the right dose.
 - **The Initiates** (the court of Polity 39). A mystery school with seven grades of initiation,
-  in which the last grade is said to teach how to *weigh a god*. Outsiders suspect it is
-  thaumaturgy in religious dress, and they are partly right.
+  in which the last grade is said to teach how to *weigh a god*: to feel, in the hush of a
+  shrine, how heavy a god's presence is. Outsiders suspect it is sorcery in religious dress.
 - **The Lot-Citizens** (Polity 32). A political current: since everyone's scale can be read, any
   citizen can rule. Polity 32 chooses its rulers by lot, once in a lifetime. The current spreads
   as a reform movement into neighbouring kingdoms and frightens their courts.
@@ -223,11 +223,13 @@ dislike pictures of gods in schools, though they tolerate them at home.
 **True layer:**
 - The Even Way feeds no great power directly, which makes it one of the region's non-theistic
   traditions.
-- The Initiates' "weighing of a god" is real thaumaturgy, reading a power's size. This has
-  made the school both useful to kings and dangerous to temples.
+- The Initiates' "weighing of a god" is a real, trained perception: a crude reading of how much
+  a power holds, by feel, with no instrument. The Initiates explain it as the god's "weight on the
+  soul". It is right often enough to make the school useful to kings and dangerous to temples. No
+  one in the world can measure a god; this is as close as anyone comes.
 
-**Plot links:** the Waking of the Sleepers (the Initiates can measure a woken core, and are
-the first to notice that a "new" god is too heavy to be new).
+**Plot links:** the Waking of the Sleepers (the Initiates can feel a woken god's weight, and are
+the first to sense that a "new" god is too heavy to be new).
 
 ---
 

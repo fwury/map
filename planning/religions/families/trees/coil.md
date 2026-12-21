@@ -103,8 +103,8 @@ unorganised, and the church is its main institution there.
 **Belief:**
 - The Coiled One is the patient centre around which the delta, and the world, turns. It is not
   a creator: it *arranged* the land, as a river arranges silt.
-- The Gulikhē are its marked children, and their scales are its pattern pressed into their
-  ancestors. Humans are guests who were taught the rites, honoured but not kin.
+- The Gulikhē are its marked children, and their scales are its likeness, pressed into their
+  ancestors' skin over long ages. Humans are guests who were taught the rites, honoured but not kin.
 - Ethics:
   - patience;
   - the right flow of water to every field (hoarding water is the gravest sin);
@@ -162,7 +162,7 @@ Sleepers (the Breath-Readers' unknown breath-colours).
 
 **Origin.** About 1,300 years ago, the Coiled One took a god-king as its *conduit*: a human
 ruler of the river provinces, through whom it spoke and acted. Through the conduit it pushed south
-against the Fallen. The god-king died of the backflow when the Fallen was destroyed. The cult
+against the Fallen. The god-king died when the Fallen was destroyed, struck down by the river's own recoil. The cult
 of the conduit survived the king.
 
 **Where:**
@@ -183,7 +183,7 @@ About 20M.
   enters.
   - At a ruler's death, all eligible members of the house, and sometimes outsiders, keep vigil in
     the deep shrine until one of them speaks with the Voice.
-  - Coronations are dangerous: the backflow killed the first god-king, and candidates sometimes
+  - Coronations are dangerous: the river's recoil killed the first god-king, and candidates sometimes
     die of the trial.
   - Disputed possessions start civil wars.
 - **The river's cup.** Each household keeps a cup of river water from the palace's well on its
@@ -209,7 +209,7 @@ first god-king is shown as a figure dissolving into a river, head first.
 **Sects:**
 - **The Throne of the Voice** (orthodox). The Keepers, the Audience and the house of the conduit.
 - **The Widow Court.**
-  - A martyr-cult of the first god-king, who died of the backflow.
+  - A martyr-cult of the first god-king, who died of the river's recoil.
   - Its devotees, mostly women of the old river nobility, keep his grave-court as a living court,
     holding audiences before an empty throne.
   - Uncomfortably, this mirrors the Mourning of the Ladder family, which keeps an empty seat for
@@ -316,8 +316,8 @@ year stopped where it was: the **Halted Season** (6.4°S 138.8°E). For a thousa
 local wonder. About 120 years ago a tide-clerk of the eastern islands, remembered as **the
 Counter**, worked out from the valley's arrested weather the exact day of the year on which it
 had stopped. They concluded that the world's year cannot truly turn until the valley's does. They
-then calculated when the binding would weaken enough for the valley's year to finish: on the
-coming great eclipse.
+then worked out when the god's bonds would slacken enough for the valley's year to finish: at
+the coming great eclipse, when (as every sailor knows) all held things loosen.
 
 **Where:**
 - the eastern islands (around 0°, 150°E), unorganised island chiefdoms and free ports;
@@ -368,7 +368,7 @@ four colours (one per season) with one colour unfinished, its outline drawn but 
 - **The Early Turners** (radical, small).
   - They hold that the binding should be broken *now*, not waited for: the Coiled One's
     binding is the world's injury, and every year waited is a year stolen.
-  - They study binding and erosion, and have tried once.
+  - They study the old binding-crafts and how bonds are broken, and have tried once.
 
 **True layer:**
 - The Halted Season's power really is bound, by the Coiled One's magicians, in the war. The
