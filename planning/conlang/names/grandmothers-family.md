@@ -16,6 +16,12 @@ All forms here are learned compounds or plain phrases, with no sound changes, ex
 inherited word is reused. Believers' everyday words are rendered plainly, the way the academies
 do.
 
+## Decisions (the author, 2026-12-21)
+
+- **The Exemplars** are *Orufirari Milā*, "the Grandmother's learners". Their self-name *Sotadopnwë* ("those who take into the house") stays as the name they use for themselves.
+
+The other choices at the end of this file are still open.
+
 ## The regular patterns
 
 | Kind | Pattern | Examples |
