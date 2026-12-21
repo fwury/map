@@ -1,4 +1,34 @@
-# Overnight option brainstorm — index (DRAFT, nothing approved)
+# Religion family options — start here (DRAFT, nothing approved)
+
+**What exists:** each of the 11 areas has 2–3 options (`<area>/option-X.md` plus a `README.md` with the agent's comparison). Each area's *recommended* option is also written in full, one file per religion (`option-X-<religion>.md`). Non-human areas have options per people. Full write-ups of the non-recommended options were paused at the usage limit; they can be resumed for any option you want to see in full.
+
+| Area | Options (★ = agent's pick, written in full) |
+|---|---|
+| south-ekudo | ★A the Path (treaty with the Walking Mountain) · B the Marriage (in-law land gods) · C the Flood (monthly mana flood) |
+| southeast-ekudo | ★A the Turning (four noun tenses; the Sending) · B the Worn God (gods ride people) · C the Guest-Right (flood-gods as guests) |
+| interior-ekudo, Family 1.1 | ★A the Keeping (each people keeps a stranger's god) · B the Two Children of the Low God · C the Beat (gods are rhythms) |
+| interior-ekudo, Family 7 | D the Offices · ★E the Unwritten (gods never written) |
+| west-besado | ★A the Shining + Each to Its Kind · B the Held Pair + the Two Grounds · C the Level Voice + the Seen Again |
+| caravan | ★A the Hosting (cities lend gods) · B the Shown (29 letter-gods) · C the Bare Ground (non-theistic road-law) |
+| equatorial-besado | A the Lodging · ★B the Becoming (process-gods; the Keeping, the hoarder of the dead) · C the Lending and the Answering |
+| southeast-besado | A the Great Track (full) · ★B the Warm House (the absent Host; full) · C the Setting-Down |
+| selido | ★A the Other Side (in-law gods) · B the Real (weight, not vision) · C the Making |
+| seas (+Nuzudō) | ★A the Heard (drums for headless gods) · B the Ground · C the Heading |
+| nonhuman-ekudo | Gulikhē ★A the Still Water (full); the others per people, see below |
+| nonhuman-besado | per people, see below |
+
+**Choices that are linked across areas** (details below):
+1. **Nuzudō:** covered by both seas and interior-ekudo; the drum faiths seas A and interior C exclude each other.
+2. **Hospitality and lending:** caravan A, SE Bēsadō B, SE Ēkudō C and interior A overlap with each other and with the approved Grandmother. Pick one or two.
+3. **In-law gods:** Selidō A and south-ekudo B. Pick one.
+4. **"The god who waited at the gate":** claimed by caravan A and interior A.
+5. **Polity 5, the War of the Southern Plain and the Coiled One:** shared by south-ekudo, southeast-ekudo and the Gulikhē.
+6. **Grammar and sound faiths:** SE Ēkudō A, interior E, west A and C, SE Bēsadō A, seas A, interior C. Keep two or three.
+7. **The 13-year leap day, and rites falling just before the Long Eclipse:** used by several options; keep one or two.
+8. **Non-theistic share:** taking every non-human pick overshoots 20–30 %.
+
+---
+
 
 Each area folder holds `README.md` (comparison and recommendation), `option-X.md`
 (root true story and outline), and, once phase 2 finishes, `option-X-<religion>.md`
@@ -149,3 +179,4 @@ Grammar-rooted faiths now appear in SE Ēkudō A (noun tenses), interior E (impe
   - The 64 clauses are read over 16 days; the stones are moved every 64 years.
   - The crown's envoy claim is disputed.
 - **Cross-area note: the 13-year leap day is overused.** SE Bēsadō B (the Open Door; the Will's Partition), south-ekudo A (the Day Outside the Terms; the Far Reckoning's Audit) and Nukhkhē C all hang their great rite on it. Keep it for one or two at most.
+- west-besado A: done (the Shining about 7,200 words, the Spring's House about 5,300, the Plain Speech about 2,900, Each to Its Kind about 5,800, plus the Relighters, the Unmeasured and folk). Each to Its Kind is reworked to the real Family 15 size grammar (the "great one" is the usual member of its kind), with the Softened Country tension in 15.1.1. The Spring's House becomes "praise across a wound". Polities 72 and 97 are magocracies with oracle vetoes, following the data.
