@@ -24,7 +24,7 @@
 
 | # | File | Line or term | As written | Correct form | Kind | Reason |
 |---|---|---|---|---|---|---|
-| 1 | feud.md | 121, "blood-prices" | *suktsipska* | ***suktsipsëka*** | **Error** | *tsips* + *-ka* would put three consonants together (*p-s-k*), so *ë* is inserted, as in *Sipsëka* and *Lū Sipsëka*. The singular *suktsips* (lines 101, 137, 213) is right |
+| 1 | feud.md | 121, "blood-prices" | *suktsipsëka* | ***suktsipsëka*** | **Error** | *tsips* + *-ka* would put three consonants together (*p-s-k*), so *ë* is inserted, as in *Sipsëka* and *Lū Sipsëka*. The singular *suktsips* (lines 101, 137, 213) is right |
 | 2 | confluence.md | 570, 580, "the Basin" | *Khemtsi* (short for the Open Basin) | *Khemtsi*, with *Wahar Khemtsi* at first mention in each section | Suggestion | Grammatical and clear inside the Plain's own sections. But *khemtsi* is also the Lake Courts' word for a basin court, in the neighbouring Answerer's family. Where both could be meant, as in a comparison, keep *Wahar Khemtsi* |
 | 3 | confluence.md | 134, "theft-weddings" | ***Dopnodka*** (bold, capitalised) | *dopnodka* | Suggestion only | The plural is correct (*nod* is inanimate, so *-ka*). As a common noun it is better lower-case, like *holnod* beside it; capitalise only when it starts a sentence |
 

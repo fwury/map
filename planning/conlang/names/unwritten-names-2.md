@@ -73,7 +73,7 @@ The strands are descriptions. Those with a name:
 | a grade of hearing | ***khuldertër*** | ***khuldertërka*** | a hearing-stage | *khul* (hear) + *dertër* (stage). Not built on *khils* (hearing), which is the Lake Courts' name |
 | the First to Fourth grades | ***Khuldertër Kan / Rō / Mōs / Yap*** | | Grade One to Four | Naming numerals |
 | the Closed Night (the third grade) | ***Nodar Muk*** | *Nodar Mukka* | the bound night | Told underground, dusk to dawn |
-| the valley's deep tale | ***Nā Khirs*** | *Nā Khirska* | the deep telling | *nā* (deep). Oral |
+| the valley's deep tale | ***Nā Khirs*** | *Nā Khirsëka* | the deep telling | *nā* (deep). Oral |
 
 ## 6. The succession of *khilatsapnwë*
 
@@ -97,7 +97,7 @@ The strands are descriptions. Those with a name:
 
 | Working name | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
-| a cycle (of night tales) | ***kolkhirs*** | ***kolkhirska*** | a ring-telling | *kol* + *khirs*. "The Three Cycles" is *Mōs Kolkhirska* |
+| a cycle (of night tales) | ***kolkhirs*** | ***kolkhirsëka*** | a ring-telling | *kol* + *khirs*. "The Three Cycles" is *Mōs Kolkhirsëka* |
 | the Cycle of the Winds | ***Hūlkari Kolkhirs*** | — | the winds' cycle | *Mōs Hūlka*, first round |
 | the Cycle of the Fords | ***Hapbekkari Kolkhirs*** | — | the fords' cycle | *hapbek* (ford, "water-going"), plural *hapbekka* |
 | the Cycle of the Trial | ***Khilakhimsri Kolkhirs*** | — | the Trial's cycle | Told unpaid on the Night of the Eleven |

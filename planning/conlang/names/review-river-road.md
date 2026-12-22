@@ -12,5 +12,5 @@ Every italic Retachiw form in the converted tree was checked against the names f
 These are regular forms, so they can be used where the text wants them:
 - **To walk (the Road):** the verb is *bek* (go), as in *Orbiks*, *beknu* and *bekar*. Its past is irregular and borrowed from *tū* (*twōlin*).
 - **A daughter (one tributary):** *Orseli*, the singular of *Orselyë* (*seli*, child).
-- **Floods:** *Orhikska*. *Orhiks* is an inanimate verbal noun, so it takes *-ka*. **Seals:** *jēpka*.
+- **Floods:** *Orhiksëka*. *Orhiks* is an inanimate verbal noun, so it takes *-ka*. **Seals:** *jēpka*.
 - **A bank, generically:** none is needed. *Nēkwan* and *Yārwan* are collectives ("the left-side mass"), so "a bank" in plain prose can stay English.

@@ -20,7 +20,7 @@ the register. Three compounds mirror *okhtsot* (knife, "cut-thing"):
 | the Edge (self-name) | ***Halikap*** | the brim | The line no god may cross; the top of the measure |
 | **History** | | | |
 | the Throne-Feeding | ***Henusipsëri Ebtsirs*** | the feeding of the Throne | *ebtsirs* (feeding) |
-| the Demands | ***Harri Nikska*** | the god's askings | *niks* (asking), plural |
+| the Demands | ***Harri Niksëka*** | the god's askings | *niks* (asking), plural |
 | the Killing | ***Ipsëharri Okh*** | the cut of the Overfed God | |
 | the First Knife | ***Oruokhnu*** | the first cutter | The *Oru-* founder pattern |
 | the Night of Many Names | ***Yets Khilakari Muk*** | the night of the hundred names | The god's name was replaced by a hundred names |

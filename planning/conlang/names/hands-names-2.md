@@ -127,7 +127,7 @@ The strands are descriptions. Those with a name:
 | well-dressing | ***Tsitri Imël*** | *Tsitri Imëlka* | the well's day | |
 | first barley | ***Kan Jenokh*** | — | the first grain-cut | |
 | foaling | ***Rahseliri Imël*** | *Rahseliri Imëlka* | the foal's day | *rahseli* (foal), from the Two Grounds |
-| the telling of the Night | ***Pakhëri Mukri Khirs*** | *Pakhëri Mukri Khirska* | the telling of the Night | |
+| the telling of the Night | ***Pakhëri Mukri Khirs*** | *Pakhëri Mukri Khirsëka* | the telling of the Night | |
 
 ## 11. Holy places
 

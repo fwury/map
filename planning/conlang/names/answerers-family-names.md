@@ -126,7 +126,7 @@ from *shim* + *-tër*.
 | the Great Sitting | ***Hanë Sips*** | the great sitting | |
 | the Day of the Closed Door | ***Nodar Hufari Imël*** | | |
 | Dissent Night | ***Danretarkari Muk*** | night of the counter-verdicts | *dan* (against) + *retar* |
-| Deposition Day | ***Yamkhirskari Imël*** | day of the sworn tellings | *yam* (swear) + *khirs* |
+| Deposition Day | ***Yamkhirsëkari Imël*** | day of the sworn tellings | *yam* (swear) + *khirs* |
 | the Swearing (first oath) | ***Hapyims*** | the water-oath | Sworn over the water |
 | a final deposition | ***tsōnu yamkhirs*** | the ending sworn-telling | *tsōnu* (ending) |
 | the Last Hearing | ***Tsōnu Khils*** | the ending hearing | |
@@ -179,7 +179,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 |---|---|---|---|
 | the Clerk (founder) | ***Shimjetnu*** | the law-writer | A clerk of the High Court. Kept apart from the Exemplars' *Orujetnu* |
 | the Great Striking | ***Hanë Nims*** | the great abandonment | |
-| the Summonses | ***Dirtsirska*** | the makings-to-come | *dir* (come) + causative *-tsir* + verbal noun, plural |
+| the Summonses | ***Dirtsirsëka*** | the makings-to-come | *dir* (come) + causative *-tsir* + verbal noun, plural |
 | Summoners | ***Dirtsirnwë*** | those who make (gods) come | |
 | in default | ***dūdë*** | in silence | The locative of *dū* (silence). A god "found in default" is "found in silence" |
 | the Appeal Schism | ***Danniksëri Okh*** | the cut of the counter-inquiry | *dan* + *niks*; *okh* (cut) |
@@ -221,7 +221,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
 | the Clerk's Roll | ***Shimjetnuri Khelan*** | | |
-| the Sentences | ***Khimska*** | sentences | |
+| the Sentences | ***Khimsëka*** | sentences | |
 | the Register of the Struck | ***Nemarëri Tsukhjits*** | | *tsukhjits* (register) as in the Granary's *Register* |
 | the Witness Book | ***Yamkhirsëjits*** | the book of sworn tellings | *yam* (swear) + *khirs* + *jits*. Alternative (withdrawn): *Retnujits*, too close to *Retnwë* |
 | unrecorded | ***khelantsu*** | out of the record | The ablative of *khelan* |
@@ -330,7 +330,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 - *khirs* / *khils* / *khims* (telling, hearing, sentence): an intended set, differing in one
   consonant. If too close, *khom* could become another root.
 - *Yamkhirsëjits* (Witness Book) replaces *Retnujits*, which was too close to *Retnwë* (the
-  Witnesses sect). It shares *yamkhirs* with Deposition Day (*Yamkhirskari Imël*), in another
+  Witnesses sect). It shares *yamkhirs* with Deposition Day (*Yamkhirsëkari Imël*), in another
   religion of the same family.
 - *khelan* (archive) / *kheli* (moon): accepted.
 - *Kapsips* (Bench), *Dal Sips* (High Seat), *Nemar Sips* (empty seat) and *sips* (sitting): one

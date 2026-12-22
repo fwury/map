@@ -18,7 +18,7 @@ they are in their own files.
 | Groups | *Hēmarë*, *Dersulnwë*, *Kan Tsukharë* | Correct |
 | Treaty | *yamar*, *yamarka*, *tsefar*, *tsefarka*, *Duru*, *Lēp*, *Hīms*, *Yamar Kan / Rō / Mōs*, *Bēnkhilaka*, *Danretarka*, *Derbiks*, *tsikhs*, *hīmskhumā*, *hīms* | Correct |
 | Clauses and sayings | *Indë tsot tē hakëlan.*, *Dirswë tsapar*, *dirswë*, *Hēmëlan.*, *Hēmëlyë, tē epëlyë.*, *Khorar. Dan tē khorōl.* | Correct. Leaving the final full stop off the inline *Indë tsot tē hakëlan* (line 159) is fine |
-| Telling | *Derkhirs*, *Derkhirska*, *Derkhornu*, *Derkhornwë*, *bēnri rān*, *Rān*, *rānka*, *wēktsi*, *Hanë Derkhirs* | Correct |
+| Telling | *Derkhirs*, *Derkhirsëka*, *Derkhornu*, *Derkhornwë*, *bēnri rān*, *Rān*, *rānka*, *wēktsi*, *Hanë Derkhirs* | Correct |
 | Readings | *Rokë Retar*, *Jiw Retar* | Correct |
 | Roles | *Yamkhulnwë*, *Tsukhretā*, *sopnu*, *Dirkhornwë*, *Mērdë Khēwan*, *Gazhitsapnwë* | Correct |
 | Places and practice | *Gawidō*, *durukhal*, *indë*, *Hufabēn*, *Hīmsri Imël*, *Hīmsri Tsipsëka*, *yamar bēn(ka)*, *Tsikhstsu Imëlka*, *Sotawan*, *Kolbiksjits*, *Tsapar Khorar*, *hurtal*, *hufatsot*, *Mērdë Harë* | Correct |
@@ -46,5 +46,5 @@ they are in their own files.
 
 ## Notes (not errors)
 
-- **Line 294, "witnesses at *Derkhirska*".** Here *Derkhirska* means the Telling rites, not the
+- **Line 294, "witnesses at *Derkhirsëka*".** Here *Derkhirsëka* means the Telling rites, not the
   logs. It is the same plural, so the form is correct, and context makes the meaning clear.

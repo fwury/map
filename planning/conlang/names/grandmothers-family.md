@@ -50,7 +50,7 @@ The religions session decided the rest for the author (`decisions-religions.md`)
 | Another rite | a plain verbal noun or noun | *Khirs*, the Telling; *Shils*, the Following |
 | A written book | *X-jits* (writing) | *Holjits*, the Book of Lines |
 | A body of songs | *X-watsika* (songs) | *Khemwatsika*, the Lake Songs |
-| A telling | *khirs*; plural *khirska* | *Yap Khirska*, the Four Tellings |
+| A telling | *khirs*; plural *khirsëka* | *Yap Khirsëka*, the Four Tellings |
 | Sayings, proverbs | *khirsëtsika*, "little tellings" (*khirs* + the diminutive *-tsi*) | *Orufirari Khirsëtsika*, the Sayings |
 | A person who does X | active participle *-nu*, plural *-nwë* | *Beknwë*, the Walkers |
 | A keeper of X | *X-tsapnu*, plural *-tsapnwë* (*tsap*, hold) | *Ruzhitsapnwë*, the cord-keepers |
@@ -102,12 +102,12 @@ names are their own.
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
 | the Sayings | ***Orufirari Khirsëtsika*** | the Grandmother's sayings | |
-| the Four Tellings | ***Yap Khirska*** | four tellings | |
+| the Four Tellings | ***Yap Khirsëka*** | four tellings | |
 | the *Book of Lines* (Cord) | ***Holjits*** | kin-writing | *hol* (clan, kin) + *jits* |
 | the *Feast-Book* (Granary) | ***Ipsëjits*** | eating-writing | *ips* (eating) + *jits*, with *ë* |
 | the *Register* (Granary; also the event) | ***Tsukhjits*** | count-writing | *tsukh* (count) + *jits* |
 | the *Lake Songs* (Heron) | ***Khemwatsika*** | lake-songs | |
-| the *Dreams of the Sleeper* (Mound) | ***Lomnuri Limska*** | the sleeper's dreams | *lomnu* (sleeper) + *lims* (dreaming), plural |
+| the *Dreams of the Sleeper* (Mound) | ***Lomnuri Limsëka*** | the sleeper's dreams | *lomnu* (sleeper) + *lims* (dreaming), plural |
 | the *Book of Descent* (Fifth Mother) | ***Orujits*** | ancestor-writing | *oru* + *jits*. Kept distinct from *Holjits* |
 
 ### Offices
@@ -220,7 +220,7 @@ causative *-tsir*, and *-nwë*. It is built exactly like *Dūtsirnwë*.
 | the Return | ***Hirdirs*** | the warm coming | Kept apart from *Selidirs* (the Returning) |
 | the Unforgiving (heresy) | ***Kos'hol*** | wrath-kin | *kos* (wrath), with the apostrophe of *Kos'har*. The echo of Wrath is deliberate |
 | **Texts** | | | |
-| the *Testimonies* | ***Retkhirska*** | seen-tellings | *ret* (see) + *khirs* + plural |
+| the *Testimonies* | ***Retkhirsëka*** | seen-tellings | *ret* (see) + *khirs* + plural |
 | the *Penitent's Sayings* | ***Oruwurnuri Khirsëtsika*** | the first mourner's sayings | See the First Penitent |
 | the *Shore Songs* | ***Kunawatsika*** | sea-songs | Plain. The Heron church calls them stolen from the *Khemwatsika*, and the names echo each other |
 | **Offices** | | | |
