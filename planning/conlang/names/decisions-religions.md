@@ -87,3 +87,7 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 ## unwritten-names.md (2026-12-22)
 
 - The sayings stay in the plain present (*Kham tsafik.*), as recommended; no optative.
+
+## river-road-names.md (2026-12-22)
+
+- The daughters are *Orselyë* ("river-children"), as recommended.
