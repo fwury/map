@@ -25,7 +25,7 @@ colonies of its exiles abroad. About 100M adherents.
 | **Not shared** | Whether the Host is coming back, is dead, or already came and was turned away. Whether the old gods of the land are the Host's servants. Who holds the land. |
 | **Branches** | The Stewardship (52M), the Will (34M), the Seen (6M), the Grooms (5M), the Lodgers (3M). |
 | **Clergy** | Clerks, not priests, in most branches. Separate shrine-priests for the old gods. Contemplative and charitable orders across the branches. |
-| **Age** | About 2,600 years as a temple cult; 1,300 years in its present form. |
+| **Age** | About 2,600 years as a temple cult; 1,300 years in its present form. The memory under it is far older. |
 
 It is made of seven strands that began at different times and still do not quite fit together:
 
@@ -39,28 +39,37 @@ It is made of seven strands that began at different times and still do not quite
 
 ## 2. History
 
-### I. The Household of the God (about 2,600 to 1,300 years ago)
+### The oldest layer (before any record)
 
-- A great god lived in this country, in a temple the size of a town, called the Hall.
-- Its servants held ranked offices named for a great house: Steward, Chamberlain,
-  Key-keeper, Butler, Cook. They were powerful and hereditary.
-- The temple owned most of the plain. Farmers were its tenants and ate at its tables on
+- The oldest thing these people know is that the master of this country went out and did
+  not come back, and that the south is burned. No date is attached to it. Every people of
+  the region tells it, including those who are not of the House.
+
+### I. The Household of the Kept Room (about 2,600 to 1,300 years ago)
+
+- A temple the size of a town, the Hall, grows up round an empty room that is kept ready.
+  Nobody claims the Host has ever been seen in it.
+- Its servants hold ranked offices named for a great house: Steward, Chamberlain,
+  Key-keeper, Butler, Cook. They are powerful and hereditary.
+- The temple owns most of the plain. Farmers are its tenants and eat at its tables on
   feast days.
 - **The subordination of the old gods.** The river, the soil, the forest and the pass had
-  their own cults, far older than the temple. The temple did not suppress them. It gave
-  them titles in the household: the river became the Laundress, the soil the Cook's
-  garden, and so on. Their priests were paid a retainer and ranked below the Butler.
+  their own cults. The temple did not suppress them. It gave them titles in the household:
+  the river became the Laundress, the soil the Cook's garden, and so on. Their priests
+  were paid a retainer and ranked below the Butler.
 - The temple's store lists from this age are the oldest part of the Inventory.
+- **The Promise.** The temple's reckoners announce that the Host will return in a named
+  year, and for three generations the whole country prepares.
 
-### II. The Going Out and the Long Evening (1,300 to 1,000 years ago)
+### II. The Year of the Return and the Long Evening (1,300 to 1,000 years ago)
 
-- In the great war the god went south and did not return. The south coast burned.
+- The named year came, in the middle of the great war, and the Host did not.
 - The Steward of the day gave the order that is still the first thing a child learns:
   **"Keep everything as it is."**
-- A notch was cut for each year of absence. A stick held thirteen. When the first was
-  full every door was opened for a day. That is the Open Door.
+- A notch was cut for each year after. A stick held thirteen. When the first was full
+  every door was opened for a day. That is the Open Door.
 - **The War of the Keys** (about 1,180 years ago). The Steward's house and the
-  Chamberlain's fought over who governed in the Host's absence. The Hall was sacked by
+  Chamberlain's fought over who governed while the Host delayed. The Hall was sacked by
   both. Its stone was carted off within a century and its site is lost.
 - The Chamberlain's party lost. Its survivors fled to the hills. Their descendants later
   became the first Sitters (below).
@@ -283,7 +292,7 @@ the hundredth stick.
 ## 10. Holy places
 
 - **The Counting Town.**
-- **The Last Sill.** A gate on the southern road where the Host was last seen. Pilgrims
+- **The Last Sill.** A gate on the southern road where the Host is said to have gone out. Pilgrims
   leave lamps. There are always some thousands burning.
 - **The Eleven Rooms.** Eleven towns claim to stand on the lost Hall. Each has a Kept
   Room and a trade in pilgrims.
@@ -371,17 +380,24 @@ Household magic, which every clergy frowns on and every house keeps:
 
 ## 16. The true layer
 
-- **The Host was the Hearth,** one of the Ten. Its seat was the Hall. It died in the
-  war and nothing of it remains.
-- **The old gods are real** local powers and are older than the Hearth's coming. Their
-  priests are right about that. The retainers and the feasts feed them well. The Will's
+- **The Host was the Hearth of the Danhol,** the mate of Wrath and the best loved god of a
+  people destroyed twenty thousand years ago. The weapon that ended that age killed it.
+  Its grave is the Godfall in the burned coast. Nothing of it remains.
+- **These people descend from the survivors.** The feeling of living in an absent
+  master's house is the oldest memory still held anywhere, kept as custom long after
+  the story was lost. The Hall was built round that feeling, not round a god.
+- **The Promise was arithmetic.** The reckoners took the feeling for a prophecy and gave
+  it a date.
+- **The old gods are real** local powers that grew up in the empty country afterwards.
+  They are older than the Hall. The retainers and the feasts feed them well. The Will's
   dismissal has starved the southern ones, and the south's soil is the poorer.
 - **The Stranger was a man:** a runaway clerk who walked through a door on the right
   day. Three years of a town's belief began to make him something more, as attention
   does. Putting him out into dead ground ended it. The Seen mourn a real loss, though
   not the one they think.
-- **The Widower is Wrath,** the Hearth's mate, dying, its own seat broken. It comes to
-  where the Hearth was.
+- **The Widower is Wrath,** one of the Ten, the Hearth's mate. Its own seat was broken
+  lately and it is dying. It comes to the Hearth's grave and to the country that still
+  lays a place for her.
 - **A hundred million people lay a place every night.** That is a vast shaped attention
   with nobody to receive it, and the Stranger shows what it can do to whoever stands in
   it.
