@@ -1,6 +1,6 @@
 # The Two Seasons: the religion of the rice belt
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). It replaces the Two
+**Status:** approved by the author on 2026-12-22. It replaces the Two
 Children and the Two Voices, which the author rejected. Written to the author's note of that
 day: daily tradition first; division and blending; change through error, politics and
 syncretism; powers that are not human in origin, some of them present in a body.
@@ -273,8 +273,7 @@ them were never people.
   worship offered to a small household spirit does not fit a great power, so it gains little
   from two hundred million daily cups of water. That suits its oath, and it is nearly gone.
 - **The gate god of the western capital** is the hostage god that was never sent home.
-- **Plot 18** (`cosmic-plots-revision.md`) still describes the rejected Bow. If this draft
-  is approved it needs rewriting round the sill and the floor.
+- **Plot 18** in `cosmic-plots-revision.md` has been rewritten round the sill and the floor.
 
 ## Design note (not lore)
 

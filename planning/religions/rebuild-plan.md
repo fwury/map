@@ -147,3 +147,16 @@ After reviewing the overnight options:
   This includes the names of the religions and families themselves.
 - A gloss in English may be given once, where a name is first introduced.
 - So each tree file is converted to Retachiw names as soon as its name list is complete.
+
+## How a religion should read (author, 2026-12-22)
+
+Given after the author rejected three drafts that were each one clever idea with a twist.
+
+- **Daily tradition comes first.** A religion is mainly experienced through the customs of
+  ordinary life.
+- **Religions divide, and blend** with the traditions and religions of the places they reach.
+- **Religions change over centuries** through errors, politics and syncretism.
+- **Powers need not be human in origin.** Many take a particular form in the real world.
+- **Draw widely** on real traditions, beliefs and spiritualities, and on good fictional religions.
+- A single high concept with a twist in the true layer is not enough. `families/trees/two-seasons.md`
+  is the model that was approved.

@@ -29,7 +29,7 @@ Each of the Ten fails in its own way, and each failure has a religion living on 
 |---|---|---|
 | Wrath | dying, seat broken | the Warm House; Wrath's last sects |
 | Mercy | fallen; a hoarder wears its name | the Reunion; the Becoming |
-| Humility | torn in two | the Two Children |
+| Humility | torn in two, hidden as a house god | the Two Seasons |
 | Pride | ended itself | the Ending |
 | Forgetting | starving | the Ending feeds it |
 | Memory | winning | the Shown feeds it |
@@ -115,10 +115,13 @@ world has a reason to want that knowledge and a reason to want it destroyed. The
 only want to sit with the dying.
 
 ### 18. The Low God made whole
-The two halves of Humility remember being one. A movement on both sides wants to rejoin them. By the
-Template Law the joined god takes whichever face is stronger, and the Bow's half, fed on the deaths
-of the best, is far the stronger. Reunion would put a blood-fed god of humility over two hundred
-million people. Preventing it means keeping a god torn.
+Humility hid as the smallest god of the rice belt: the god of the floor in the east and of the door
+sill in the west (`families/trees/two-seasons.md`). The two forms are its two sibling halves, and it
+is nearly starved, because household offerings do not fit a great power. Mills, schools and
+mixed marriages are now carrying each custom into the other's country, and houses that keep both
+are rejoining the halves without knowing it. A whole Humility would be one of the Ten restored on
+the eve of the vote, with two hundred million daily offerings behind it. Whether it would then go
+on hiding is the open question.
 
 ## 6. How they lock together
 
