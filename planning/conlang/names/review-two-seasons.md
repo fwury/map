@@ -6,7 +6,7 @@ The three forms of address for the Rain (*Gar*, *Oru Gūn*, *Garhenu*), the pair
 
 ## One fix
 
-- ***Alawan* (the forest peoples), 2 uses.** *Alawan* is already the ordinary word for "forest" (*ala* + *-wan*), and it is used in the place name *Qorulukhat Alawan*. "The *Alawan* were there first" would read as "the forest was there first". The replacement is ***Alawansopnwë*** (forest-dwellers), built like the approved *Harsēmsopnwë*. The names file has been changed to match.
+- ***Alawan* (the forest peoples), 5 uses.** *Alawan* is already the ordinary word for "forest" (*ala* + *-wan*), and it is used in the place name *Qorulukhat Alawan*. "The *Alawan* were there first" would read as "the forest was there first". The replacement is ***Alawansopnwë*** (forest-dwellers), built like the approved *Harsēmsopnwë*. The names file has been changed to match.
 
 ## Noted, no change
 
