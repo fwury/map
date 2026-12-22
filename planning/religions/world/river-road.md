@@ -4,6 +4,10 @@
 Written to the author's note of 2026-12-22 (`rebuild-plan.md`): daily tradition first, with its
 divisions, blends and historical layers.
 
+**Depth rework (2026-12-22):** expanded to the depth of `world/warm-house.md` at the author's
+request: nine eras, eight rites and churches with numbers, institutions and money, texts, the
+great dispute, the *Hatsopnwë*, calendar, places and a comparison table.
+
 **Kind:** one large religion with regional forms, two priesthoods and no single head.
 
 **Names.** This file was converted to Retachiw names. The forms come from
@@ -165,7 +169,82 @@ each claims to be the one that matters. Some of them:
   people say *Dertër Tekudë sofōl* (he sat down at the ninth stage).
 - ***Ruzhidë tsafik.*** (Keep it sealed.) A promise, a secret or a dowry is *ruzhidë* (under cord).
 
-## How it came to be like this
+## The shape of the whole
+
+*Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). New terms in this
+and the following added sections are English working names awaiting a second round of names.*
+
+| | |
+|---|---|
+| **Shared by all** | *Orbiks*, the *Bekar Tsōp* by the door, a bank, the *Beknuri Gām*. |
+| **Not shared** | What the jar carries. Whether the seal matters. Which mouth is the true one. Whether the god with two faces is gone. |
+| **Organised by** | Thirty-six independent *dertër* temples; a celibate order at *Kaptsit*; bank lodges; cohorts of people who walked together. No head. |
+| **Learning** | A school dispute, nine centuries old, on what the jar carries. The dead empire's philosophy of paired arguments. |
+| **Age** | 1,900 years as a pilgrimage; the river temples and the spring cult are each far older. |
+
+It is made of eight strands:
+
+1. *Orbiks* itself;
+2. the two banks, inherited from a dead empire;
+3. the order of *Kaptsit*: celibate, learned and rich;
+4. the *Ortsapnwë*: married, local and many;
+5. the cohorts, which are a person's second family;
+6. the *Hatsopnwë* and their own religion of the river bed;
+7. the philosophy of the two faces, which outlived its god;
+8. the reading of floods, which is the country's engineering.
+
+## History in eras
+
+### I. The river temples (before 2,700 years ago)
+- The towns of *Or* each have a temple to the river and to a crowd of small gods. This is
+  why it is called *Harsotakari Or*. The spring in the hills has its own keepers and no
+  connection with them.
+
+### II. The empire of the two faces (2,700 to 1,900 years ago)
+- An empire rises with one god, *Tsi o Tori Har*, who has an **in-face** for its own
+  people (law, home, harvest) and an **out-face** for strangers (war, trade, oaths).
+- Two capitals, one on each bank, each house one face. Every citizen is enrolled under one
+  city. That is the origin of *Nēkwan* and *Yārwan*.
+- Its priests are philosophers. They teach that every true statement has an in-face and an
+  out-face, and they write the *Dialogues of the Two*, in which each argument is given
+  twice, from each side.
+
+### III. The Tearing and *Kan Orbiks* (about 1,900 years ago)
+- The capitals fall out and pull the god apart. *Dūral* is where it happened.
+- Survivors winter at the spring and come down the river in one column the next year.
+
+### IV. The Camp Century (1,900 to 1,700 years ago)
+- The column's camps become settlements beside the old river towns. The newcomers
+  outnumber the townspeople and take over their temples.
+- The spring's keepers, who sheltered them, are owed a debt that has never been called
+  settled.
+
+### V. The Marriage and the Long Peace (1,700 to 1,100 years ago)
+- The treaty joins the spring's keepers and the river priests.
+- **The Table of the Landing** fixes the *dertërka* at thirty-three and writes the
+  Itinerary. It is the only general council the religion has held.
+- A king later adds three *dertërka* in his own towns. There have been thirty-six since.
+
+### VI. The Wax (1,100 to 800 years ago)
+- The order of *Kaptsit* taxes jars and seals them. It grows rich.
+- **The Open Jar.** A reform preached by a river priest holds that the seal is a receipt
+  and that the water needs no guarding. He is refused burial. His followers survive in
+  the daughters' valleys.
+
+### VII. The Plague and the Mouths (800 to 450 years ago)
+- Plague makes the *Danbeknwë*.
+- **The Wars of the Mouths.** Three delta kingdoms fight for a century and a half over
+  which channel is the true end. The **Truce of the Tide** rules that a *beknu* may pour
+  at any mouth. The three towns have never accepted the reasoning.
+
+### VIII. The Restoration (about 350 years ago)
+- A western dynasty claims the dead empire's crown and founds a state church. It teaches
+  that *Kaptsit* is the in-face and *Or* the out-face, and that the god is being
+  reassembled.
+
+### IX. The upstream sect, and *Qasunduru* (the last 200 years)
+
+## History at a glance
 
 | When | What happened | What it left |
 |---|---|---|
@@ -181,7 +260,150 @@ each claims to be the one that matters. Some of them:
 | About 150 years ago | *Holsël*'s white ships begin to call at the mouths. | Below. |
 | The last thirty years | *Qasunduru* (the railway, and the train on it) is built along the right bank. | Below. |
 
-## How it differs from place to place
+## The rites and churches
+
+| | People | Where | What marks it |
+|---|---|---|---|
+| **The middle-river rite** | 30M | The great sacred kingdom | Music and procession. The king walks at his accession. *Ortsapnwë* lead. |
+| **The Restoration church** | 16M | The temple realm in the west | A state church with a hierarchy. The god will return. |
+| **The upper-river rite** | 14M | From *Kaptsit* to *Dūral* | Austere and silent. The order of *Kaptsit* leads. |
+| **The delta rite** | 12M | The three mouths and the coast | Sea rites. Strong *Hatsopnwë*. |
+| **The daughters' valleys** | 9M | The tributaries | *Orselyëri Tsōpka*; the Open Jar. |
+| **The far banks** | 8M | Weeks from the river | The jar, the bank and the village fund, and little else. |
+| ***Uzhibeknwë*** | 0.6M | Scattered; strongest among boatmen | They walk upstream. |
+| **Others** | 0.4M | Steppe clans, foreign converts | |
+
+### The middle-river rite
+- The country of the instrument makers. Each *dertër* has its own bells and horns, and
+  *beknwë* are played into every town and out of it.
+- The king is **First Walker**. He walks once, at his accession, as an ordinary *beknu*,
+  and his cohort are his counsellors for life.
+- *Watsidertër* is here. So is most of the religion's cheerfulness.
+
+### The upper-river rite
+- The hill country and the first eleven *dertërka*. People here see *beknwë* at their
+  cleanest and most frightened.
+- The order's houses set the tone: fasting before the Wedding, no music, and silence
+  kept through whole towns, not only at *Dūral*.
+
+### The delta rite
+- *Kunatsips* has grown into a rite of an hour, with a boat, a net and a named tide.
+- The delta holds that the sea is *Or*'s grave and treats it with a wariness the
+  upper river finds morbid.
+
+### The Restoration church
+- **Two Speakers,** one of each bank, govern it jointly and must agree. Under them are
+  provinces, districts and temples, all in pairs.
+- Its people walk, but they call it **the Return**, and end it at the ruined capital on
+  their own soil, a fortnight beyond the sea.
+- Its scholars are the only people who still read the *Dialogues* as scripture.
+- The river regards it as a kingdom's vanity. It is the best organised body in the
+  religion.
+
+### The Open Jar
+- Its people walk with jars stopped only with a leaf. They are refused at *Halidertër*
+  and go round it by a path that has become a small pilgrimage of its own.
+
+## Institutions
+
+- **The *dertër* temples.** Each of the thirty-six is owned by the families of its
+  *Ortsapnwë*, in shares that are inherited, sold and fought over. Each keeps its own
+  legend, rite and accounts. Their only common body is **the Table,** which meets in the
+  week of *Kaptsitri Nodar*. Each *dertër* has one voice. The three added by the king
+  are seated last.
+- **The order of *Kaptsit*.** About 9,000 celibate men and women, in a mother-house at the
+  spring and daughter-houses at *Halidertër* and at each of *Mōs Khamka*. Its grades are
+  fillers, sealers and weighers. Its head, the **Kerb-keeper,** is elected for life by the
+  weighers. It makes no claim to govern, and nothing can be done without its seal.
+- **The *Ortsapnwë*.** Some 200,000, married, trained by apprenticeship to a parent or an
+  uncle. They marry, bury, feed *beknwë* and read the floods.
+- **The bank lodges.** Every town has a hall of *Nēkwan* and a hall of *Yārwan*. They
+  arrange marriages, bury their poor, field the teams for the scored brawls and vote as
+  blocks.
+- **The cohorts.** Everyone sealed on the same day is of one cohort: between fifty and
+  three hundred people of both banks and every rank. They owe each other lodging, loans,
+  the care of widows and orphans, and the carrying of each other's ashes. A cohort
+  feasts together each year on its sealing day. It is the one tie that crosses the banks,
+  and after the family it is the strongest a person has.
+- **The guild of the *Danbeknwë*,** with its own hall at *Kaptsit* and a fixed tariff.
+- **The village funds** of the far banks, which send walkers by lot.
+
+### Where the money comes from
+- The jar and the *jēp*, bought from the order.
+- A landing fee at every *dertër*.
+- Lodging, which the *Beknuri Gām* covers for the poor and nobody else.
+- Bridge tolls, kept by the bridge shrines.
+- Cohort levies and lodge dues.
+
+## The texts
+
+| Text | What it is | Who holds it dear |
+|---|---|---|
+| **The Itinerary** | The list of *dertërka*, with the words said at each. Two versions: thirty-three and thirty-six. | All. Purists walk the thirty-three. |
+| **The Stage Books** | Each *dertër*'s own account of why it matters. They contradict one another. | Each *dertër*. |
+| **The Weighing Registers** | The name and weight of every *beknu* for 1,100 years. | The order. Genealogists. Anyone proving descent. |
+| **The *Dialogues of the Two*** | The dead empire's philosophy: every argument given from both faces. | The Restoration church; the river schools, as logic. |
+| **Walking songs** | Thousands, mostly coarse. | *Beknwë*. |
+| **The Flood Tables** | Crest heights at every *dertër*, year by year. | *Orhiksretā*, and now engineers. |
+
+### The great dispute: what does the jar carry?
+
+- **The school of the Water** (the order). The jar carries *Kaptsit* herself. The
+  *beknu* is a porter. It follows that a jar brought by barge, by train or by a hired
+  hand is as good as any, so long as the *jēp* is whole.
+- **The school of the Days** (most *Ortsapnwë*). The jar carries the fifty days. The
+  water is a token. It follows that the *Naharë* have done nothing, and that one of the
+  *Danbeknwë* walks for himself, whatever he is paid.
+- **The school of the Faces** (the Restoration). The jar carries the in-face out to be
+  shown. It follows that the walk is not finished at the sea.
+- A person's school decides whom they will eat with.
+
+## The *Hatsopnwë*
+
+About 300,000 people, born on boats, of neither bank.
+
+- They do not walk and do not own a *Bekar Tsōp*. They say they are already on the road.
+- Their god is **the Bed**: the floor of the river, which keeps what falls. The drowned
+  are the Bed's, and only *Hatsopnwë* may recover or bury them.
+- They marry on the water, mid-stream, and bury their own by sinking.
+- They are paid to settle disputes between the two priesthoods, and between the banks.
+- The *Uzhibeknwë* began among their hired men.
+
+## The calendar
+
+| Feast | When | Strand |
+|---|---|---|
+| ***Orhiks*** | High water | River temples, far older than the Walk |
+| ***Orselyëri Imëlka*** | Each tributary's crest | River temples |
+| ***Kaptsitri Nodar*** | Low water | The treaty |
+| **The Table** | The same week | *Dertër* temples |
+| **Sealing day feasts** | Each cohort's own day | Cohorts |
+| **Lodge day** | Midsummer; the scored brawls | The banks |
+| **The Day of the Field** | The date of the Tearing; a fast | The dead god |
+| **The Speakers' Day** | Restoration church only | |
+| **The Bed's night** | A night without a moon; *Hatsopnwë* only | |
+
+## Other holy places
+
+- **The meeting of the waters,** where *Kaptsitri Nodar* is held.
+- **The bridge capital,** the one town where both banks are at home.
+- **The two ruined capitals.** One is the Restoration's shrine. The other is on the river
+  and is under silt, and its place is argued over.
+- **The grove beside *Dūral*,** where nothing ages. Nobody enters it.
+- **The Wall of the unsealed,** the path round *Halidertër*.
+
+## Practice compared
+
+| | Upper river | Middle river | Delta | Restoration | Far banks |
+|---|---|---|---|---|---|
+| **Mood of the walk** | Silent | Musical | Wary | Triumphal | A thing other people do |
+| **Who leads** | The order | *Ortsapnwë* | *Ortsapnwë* and *Hatsopnwë* | The Speakers' clergy | The lodge |
+| **School** | The Water | The Days | The Days | The Faces | None |
+| **The *Naharë*** | Accepted | Shunned | Shunned | Accepted | Envied |
+| **The dead** | Buried on the hill side | Buried on the river side | Given to the tide | Buried in pairs of plots | Buried; ashes kept for a proxy |
+| **The banks** | Faint | Fierce | Fierce | The basis of the state | All that is left |
+
+## Other differences from place to place
 
 - **The spring country.** The hill people round *Kaptsit* do not walk. They say they are already
   where the water is clean. They are the *Tsōppelnwë* (the jar-makers), and are disliked.
@@ -250,6 +472,14 @@ each claims to be the one that matters. Some of them:
   merging into has two faces.
 - **The banks are pulling at it** as the two capitals pulled at the last one. The riots are an early
   sign of it.
+- **The Restoration church is doing it fastest.** It teaches a whole kingdom, in so many
+  words, that *Kaptsit* and *Or* are the two faces of one god.
+- **The cohorts matter.** Some hundreds of people who attended to one sealing on one day
+  stay bound in that pattern for life. A cohort is a small made thing, and the king's
+  cohort is not small.
+- **The Open Jar was right** about the seal, and wrong that it changes anything.
+- **The Bed is a real power,** older than either of the others, and the only one on the
+  river that is not being mixed.
 - **The jars did save lives** on *Kan Orbiks* (the first march). That is all the *jēp* ever was.
 - **The dead who are poured are gone,** like everyone's. The mediums cannot reach them because
   *Orbiks*, or the fifty days' carrying by one of the *Danbeknwë*, has already spent what was left
