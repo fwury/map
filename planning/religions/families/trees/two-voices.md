@@ -1,6 +1,6 @@
 # The Two Voices: the family of the torn liturgy
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). It replaces the Two
+**Status:** REJECTED by the author on 2026-12-22 (replaced by `two-seasons.md`). It replaced the Two
 Children, which the author rejected. It is a new idea and is not in `IDEAS-3.md`.
 
 **Kind:** a family of two religions, each holding half of one rite, and a small movement that
