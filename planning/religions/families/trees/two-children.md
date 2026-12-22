@@ -1,6 +1,6 @@
 # The Two Children: the family of the torn Low God
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** REJECTED by the author on 2026-12-22. Replaced by `two-voices.md`. Kept for the record only. Outline approved in
 `families/options/IDEAS-3.md`.
 
 **Kind:** a family. One old god, *Nukhhar*, torn in two by opposite prayers. Each half has a
