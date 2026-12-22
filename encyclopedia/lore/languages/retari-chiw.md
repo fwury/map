@@ -550,6 +550,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *bōr* | elephant | \**boʔr* | Anim. |
 | *tāk* | stork | \**taʔk* | Anim. |
 | *kōp* | dung | \**koʔp* | |
+| *sēw* | milk | \**seʔw* | *Kan Sēw* (first milk) |
 
 ### Qualities and numbers
 

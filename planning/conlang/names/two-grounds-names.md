@@ -132,7 +132,7 @@ Other terms in `two-grounds.md` without forms yet.
 | the stone left at the hearth | ***hurtal*** | *hurtalka* | hearth-stone | The ordinary word, also in the Path |
 | the customs posts (the old halfway wells) | ***halitsit*** | *halitsitka* | due-well | *hali* (due) + *tsit* (well) |
 | the khan (the steppe ruler) | ***henu*** | *henwë* | ruler | The ordinary word |
-| the first milk thrown out of the door | ***Kan Kēlhap*** | — | the first swallow-water | A stand-in, since Retachiw has no word for "milk"; see Open choices |
+| the first milk thrown out of the door | ***Kan Sēw*** | — | the first milk | *sēw* (milk), a new root. Replaces the stand-in *Kan Kēlhap* |
 
 **Not named:** the steppe empire, the two confederations and the march (state names), the
 long-lived elders' people, and the other faiths' terms.
@@ -171,9 +171,7 @@ long-lived elders' people, and the other faiths' terms.
 1. **The Half:** *Kandōwan* ("the one-ground host", recommended) or the more literal *Dēlwan*
    ("the half-host"). *Dēlwan* is free as a word, but it would tie this faith to the Two
    Seasons' *dēl*.
-2. **Milk:** Retachiw has no word for "milk". The stand-in *Kan Kēlhap* works but is clumsy.
-   A new root (e.g. \**seʔw*, giving *sēw*) would serve all the herding faiths. Say if one is
-   wanted.
+2. **Milk:** settled. The new root *sēw* (milk, \**seʔw*; change 2 lengthens the vowel) is in the dictionary, and the first milk is *Kan Sēw*.
 
 ## Counts
 
