@@ -5,7 +5,11 @@ which the author rejected. Written to the author's note of that day: daily tradi
 and blending; change through error, politics and syncretism; powers that are not human in origin,
 some of them present in a body.
 
-**Kind:** one very large, loose religion with regional forms. Its own people do not call it a
+**Depth rework (2026-12-22):** expanded to the depth of `world/warm-house.md` at the author's
+request: eras, seven traditions with numbers, authority and money, lore, movements, calendar,
+holy places and a comparison table.
+
+**Kind:** one very large, loose religion with seven traditions. Its own people do not call it a
 religion. They call it *Aru* (the custom). It has no founder, no scripture, no creed and no church.
 
 **Names.** This file was converted to Retachiw names. The forms come from
@@ -178,7 +182,79 @@ never people.
 - **Pay the owner.** Nothing is simply yours: not the field, the seed or the dye.
 - Beyond this the gods take no interest in how people behave.
 
-## How it came to be like this
+
+## The shape of the whole
+
+*Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). New terms in this
+and the following added sections are English working names awaiting a second round of names.*
+
+| | |
+|---|---|
+| **Shared by all** | Meeting and seeing off *Gar*; the seed basket; the pinch for the owner of the soil; water for the god of the floor. |
+| **Not shared** | Whether *Gar* is a lord, a relative or a lover. Whether kings have any part in it. Which shrine is eldest. Whether tamed elephants are an honour or a crime. |
+| **Organised by** | No church. River-basin federations of weir shrines; leagues of seed descent; royal rain courts in the west; castes. |
+| **Learning** | Almanac-making in the west; an oral epic in three recensions; song. |
+| **Age** | Some six thousand years as a rice religion, with a millet religion under it. |
+
+It is made of eight strands of different ages:
+
+1. the etiquette of receiving *Gar* (old, and everywhere);
+2. the descent of seed, which is kinship and inheritance;
+3. the management of water, which is government;
+4. the gods of the soil and their mediums, taken over from the *Alawansopnwë*;
+5. animal gods in their own bodies;
+6. the court religion of the western kings, with temples, colleges and almanacs;
+7. a women's movement of song, eleven centuries old;
+8. the wandering rain-followers.
+
+## History in eras
+
+### I. The Millet Age (before 6,000 years ago)
+- The ancestors grow millet in the dry north under the *Yūkchena*. They bury their dead in
+  the house floor. The god of the floor is from this age and is older than rice.
+
+### II. The Coming Down (about 6,000 to 5,500 years ago)
+- They move into the wet lowlands and learn rice from the *Alawansopnwë*.
+- **The Marriage of the Seed** is told two ways. Farmers say the *Yūkchena* gave her daughter
+  to the wet country. The *Alawansopnwë* say their goddess was carried off, and that the
+  pinch at the *ralkap* is a bride-price still being paid.
+
+### III. *Tsun Rō Dokhdēlka* and the Parting (about 5,500 years ago)
+- *Gar* fails for seven years. Half the people die.
+- The survivors split. Some go west and south into what is now Nuzudō. Some cross to the
+  east. The two halves have not shared a king since, and each says the other ran.
+
+### IV. The Valley Age (5,500 to 3,000 years ago)
+- No kings. Each valley learns to share water by turns, and the weir shrines appear.
+- **The Water Oaths**: the rule that upstream plants first, and that the lowest village
+  holds the count, since it is the one that suffers from cheating.
+
+### V. The River Kingdoms (3,000 to 1,000 years ago)
+- **West.** Rain-kings rise on the argument that somebody must ask on everyone's behalf.
+  They build audience halls for *Gar*, found a college of reckoners, and write the epic
+  down with *Gar* as a king.
+- **East.** Three basin federations refuse kings. **The War of the Upstream** (about
+  2,100 years ago): a prince dams a great river to make a kingdom; the downstream league
+  breaks the dam in the first week of *Gardēl*, and he is drowned with his court. He is
+  remembered as the King the River Took, and no eastern ruler has claimed water since.
+- **The Roll,** the exchange of hostage gods, and the copyist's missing line all belong
+  to the western kingdoms of this age.
+
+### VI. The Age of Songs (1,100 to 700 years ago)
+- **The Potter of the Lower Weir,** a woman of the east, turns the insult songs sung in
+  drought into songs of longing. Her argument is that *Gar* comes for whoever wants it
+  most, and that this is never the headman.
+- Women's song circles spread through both leagues and across the old east and west
+  divide. They are the first thing the whole belt has had in common since the Parting.
+
+### VII. The Foreign Schools (700 to 100 years ago)
+- *Wīslakhu*, *Holsël* and *Rettsirarë* arrive in that order and are each given a place
+  in the stack.
+
+### VIII. The Mill Age (the last century)
+- Dams, ivory buyers, weaker rains.
+
+## History at a glance
 
 | When | What happened | What it left |
 |---|---|---|
@@ -193,7 +269,155 @@ never people.
 | About 300 years ago | *Rettsirarë* opens schools. | *Garjetar* (the rain sign) on doors; written *Hapkhelanka* (the water rolls). |
 | The last century | Mills and dams on the rivers. Weaker rains. | *Haptsikhs* no longer matches the water. |
 
-## How it differs from place to place
+## The great traditions
+
+They are regional and occupational. Nobody converts from one to another; a person is born into
+one and may marry into another.
+
+| Tradition | People | Where | What marks it |
+|---|---|---|---|
+| ***Nikar Gar*,** the court tradition | 70M | Central Nuzudō | Kings who ask. Stone audience halls. A college. Written almanacs. |
+| ***Nuzu Gar*,** the valley tradition | 95M | Tropical Ēkudō | Basin federations. No temples. *Garbiks* as the great rite. |
+| **The port tradition** | 20M | Deltas and trading cities | Guild shrines, bankers' vows, the foreign faiths stacked on top. |
+| **The coast tradition** | 20M | Fishing shores | Mixed with *Sukdanri Lakhuwan*; *Danin* half honoured. |
+| ***Yūkgalka*,** the hill tradition | 15M | Uplands of both continents | Millet first. The *Yūkchena* as elder. Dead kept in the floor. |
+| **The forest-edge tradition** | 6M | Clearings in the great forests | *Dōkhornwë* lead. Possession. The *Bōrchenā* as near neighbours. |
+| **The *Pumitsapnwë*** | 4M | Everywhere, apart | Their own year, gods and marriages. |
+
+### *Nikar Gar* in more detail
+
+- **The king asks.** On the paper date the king walks barefoot to the audience hall and
+  petitions *Garhenu* in a fixed form. He is the only person who may speak to it directly.
+- **The College of Reckoners** trains *Gartsukhnwë* for twelve years in sky-watching,
+  arithmetic and the court recension of the epic. Its graduates staff every district.
+- **The almanac** is issued yearly and fixes planting days, lucky days and the paper date.
+- **Royal elephants.** Western kings keep tamed elephants, and say the *Bōrchenā* gave the
+  kings their daughters. The east calls them kidnapped gods.
+- **The marks** have grown here into a full tattooed record of rank and service.
+- Smaller western states have their own turn on it: a commune that builds its neighbours'
+  roads as its water duty; a house governed by its dead, whose judgements are remembered
+  and never written; a city that holds its neighbours' debts and may call none in during
+  *Gardēl*.
+
+### *Nuzu Gar* in more detail
+
+- **Three great basins,** each a federation of several hundred weir shrines.
+- **The count-meeting.** Each *Dokhdēl* the *Haptsikhnwë* of a basin meet at the lowest
+  weir. Each weir has one voice. The lowest weir speaks last and can refuse the count.
+- There are no kings and few towns. A basin can raise a hundred thousand people to mend a
+  dyke and cannot raise an army.
+
+### The port tradition in more detail
+
+- City people keep the *sōlpumi* in a wall niche with bought seed, and send money up the
+  line in place of a basket.
+- **Guild shrines** to the *Hapri Orwë* of the harbour, and to the granary cats.
+- **The Dry note.** Since no debt may be called in *Gardēl*, bankers lend against the next
+  *Dokhdēl*. The belt's banking grew out of this rule.
+
+## Authority and money
+
+| Who | Decides | Lives on |
+|---|---|---|
+| ***Sōlpirā*** | Seed, planting day, who may marry in | A share of the first basket |
+| ***Haptsikhnwë*** and basin meetings | Water days, dyke labour, fines | Weir dues, paid in rice |
+| **The eldest shrines** of the two leagues | Descent disputes between villages | First baskets sent up the line |
+| **The western courts** | The paper calendar, the almanac | Tax |
+| ***Khirstsapnwë*,** in guilds by recension | What the tale says | Fees |
+| ***Dōkhornwë*,** in lineages | What an owner wants | Fees, and fear |
+| **Song circles** | Nothing, formally | Nothing |
+
+- **The first baskets** pass up the line of descent, and each shrine keeps a tenth. The two
+  eldest shrines therefore hold the largest granaries in the belt. In famine they feed
+  their leagues. In good years their keepers are the richest people in the east.
+- **The Orphans.** Perhaps a fifth of villages have lost their line: founded by refugees,
+  by freed slaves, or after a flood. They belong to neither league, take seed from anyone,
+  and are growing fastest.
+
+## The lore
+
+Nothing is scripture. Each of these is held by different people.
+
+- **The Rain Cycle,** the long tale told only in *Dokhdēl*. It has three recensions.
+  - *The court recension,* written on palm leaf in the west. *Gar* is a king with
+    ministers, and *Danin* is a rebel vassal.
+  - *The valley recension,* oral. *Gar* is a huge, clumsy in-law who breaks things and
+    means well. It is very funny, and the west considers it blasphemous.
+  - *The hill recension.* The *Yūkchena* is the heroine, and *Gar* is the suitor she
+    turned down.
+- **The Songs of the Potter** and of her followers: some two thousand, sung by women.
+- **Seed strings.** Each shrine keeps its descent as a string of seeds, one from each
+  mother shrine back to the eldest.
+- **Almanacs** in the west and ***Hapkhelanka*** in the east.
+- **The *Pumitsapnwë*'s recipes,** which are secret and sung.
+
+### What is argued about
+
+- **Where does *Gar* go?** The west says to its other court across the sea. The east says
+  home to its own people. The rain-followers say it never goes: it is only elsewhere.
+- **Can a king ask for everyone?**
+- **Is the *Sōlchena* one goddess in many baskets, or many?** The leagues need her to be
+  many. The song circles sing of one.
+- **Are the *Kan Tsapnwë* gods or landlords?**
+
+## Specialists and movements
+
+- **The ridden.** At the forest edge, on certain nights of *Dokhdēl*, one of the *Kan
+  Tsapnwë* enters a medium and speaks: where a boundary really runs, who moved a *ralkap*,
+  what is owed. The ridden are mostly poor women. What they say in that state can undo a
+  headman, and has.
+- **The rain-followers.** Some thirty thousand people walk with the front of the rains all
+  year, north with it and south with it, and never spend a dry season anywhere. They own
+  nothing, are fed everywhere, and carry news. *Garri Dū* does not bind them.
+- **The song circles.** Women of a village who sing the Potter's songs together on the
+  dark nights of *Danin*, through the fast. Men are not present. The circles ignore the
+  two leagues, and marriages across the old line are arranged in them.
+- **Herd-watchers.** Lineages who know one elephant herd, speak for the village to the
+  *Bōrchena*, and are held answerable when she is displeased.
+- **The First Vat.** The *Pumitsapnwë* trace every *pumi* to one in a river town of the
+  east, said to be two thousand years old. Its keepers settle their disputes.
+- ***Pas Khumā*** and ***Tsōnu Gardēl*,** as below.
+
+## The calendar
+
+| Feast | When | Strand |
+|---|---|---|
+| ***Garri Hīms*** | The arrival of *Gar* (and, in kingdoms, the paper date) | Etiquette of *Gar* |
+| ***Daninri Muk*** | Each dark of *Danin*, every twelve days | The Seven Dry; now the song circles' night |
+| ***Garbiks*** | The last rain | Etiquette of *Gar*; the dead |
+| **First basket** | After harvest | Seed descent |
+| **The count-meeting** | Early *Dokhdēl* | Water |
+| **Nights of the owners** | Mid *Dokhdēl*, at the forest edge | The soil gods |
+| ***Bōrbiks*** | Late *Dokhdēl* | Animal gods |
+| **The King's Asking** | The paper date, west only | Court |
+| **Vat day** | By each house's own reckoning | *Pumitsapnwë* only |
+
+## Holy places
+
+- **The Cloud Head,** the cape where watchers first see the rains. Rain-followers gather
+  there each year.
+- **The two eldest shrines,** each a granary town.
+- **The Dry Lake,** where the vow of the Seven Dry was made. The fast is said to end when
+  it fills.
+- **The Broken Dam,** where the King the River Took was drowned.
+- **The Lower Weir,** the Potter's village.
+- **The gate of the old western capital,** with its foreign god.
+- **The Bone Valley,** where one great herd takes its dead.
+- **The First Vat.**
+
+## Practice compared
+
+| | Court (west) | Valley (east) | Hills | Coast | *Pumitsapnwë* |
+|---|---|---|---|---|---|
+| ***Gar* is** | A lord | An in-law | A rejected suitor | A dangerous neighbour | A nuisance |
+| **Who leads the Meeting** | The king, then officials | The *Gardēlkap* | The oldest woman | Nobody; people go out | They stay in |
+| **Temples** | Audience halls | None | None | Shared with *Danin*'s people | The vat shelf |
+| **The god of the floor** | In the sill | Under the ladder | Is the dead | In the boat's keel | In the vat's foot |
+| **The dead** | Burned; ash to the roof | Burned; ash to the roof | Buried in the floor | Burned; ash to the tide | Sunk in a spent vat |
+| **Meat in *Gardēl*** | Forbidden | Forbidden | Allowed, since their rains are light | Fish only, as always | Allowed |
+| **In drought** | The king petitions | Women scold | Millet is sown | They pray to *Danin* | They are pleased |
+
+## Other differences from place to place
 
 - ***Nikar Gar* (the Asked Rain; west, Nuzudō).** The rains here are less sure. *Gar* is *Garhenu*,
   a lord, and the king is the one who petitions it. *Gartsukhnwë* at court keep almanacs. A king
@@ -267,6 +491,14 @@ never people.
   pushed into the forest. The pinch of rice is most of what they live on.
 - **A *Bōrchena* is a forest power in a body.** It passes down the matriarchs of one herd. Shooting
   one does not kill it at once, but it has nowhere to go.
+- **The ridden are really ridden.** A soil power enters the medium for a short time. It is
+  the only way most of the *Kan Tsapnwë* can still act, and each riding costs them.
+- **The rain-followers feed *Gar* all year.** A few tens of thousands of people who never
+  stop attending to it are worth more to it than a kingdom's petition.
+- **The royal elephants** are cut off from their herds' powers and carry nothing. The east
+  is right about them.
+- **The song circles are making something.** Eleven centuries of women singing to one
+  *Sōlchena* have begun to draw the divided seed-powers back toward a single one.
 - **Some old fish are only old.**
 - ***Dōnukh* and *Hufanukh* are *Nukhhar*,** Humility of the Ten, and these two forms are the two
   sibling gods it split into. Its seat is one of these floor shrines. As the approved account says,

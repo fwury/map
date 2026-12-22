@@ -1,6 +1,6 @@
 # The Warm House
 
-**Status:** DRAFT, second version, awaiting the author's approval (written 2026-12-22). The
+**Status:** approved by the author on 2026-12-22 (second version), as the pattern for large religions. The
 first version was one idea told in one voice. The author's note on it: the religions are
 "monotextural" and lack "the internal variation and deep history and traditions and
 organization of real large religions". This version is rebuilt as a large religion: several

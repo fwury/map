@@ -1,0 +1,21 @@
+# Depth rework: how each large religion is organised differently
+
+Working note (2026-12-22). The author asked for every large religion to have the depth of
+`world/warm-house.md`, without the religions converging on one template. Each therefore gets a
+different *kind* of internal structure. Smaller religions may stay homogeneous. Written by the
+coordinator alone; no subagents write ideas.
+
+| Religion | Size | What it is organised by | Its learned tradition | Its main internal split | Strands that must feel unlike each other |
+|---|---|---|---|---|---|
+| Warm House | 100M | parishes, a Board, a clerks' town | trust law, two schools | is the Host away, dead, or already rejected | household cult; old land gods; clerks; night contemplatives; charities; a claimant's church; folk magic |
+| *Rō Dēlka* | 230M | no church: river-basin weir federations, seed-descent leagues, royal rain courts, castes | almanac-making; an oral epic in regional recensions | regional and by caste, not doctrinal | rain etiquette; seed lineage; water management; possession by land owners; elephant and animal gods; wandering rain-followers; women's song movement; dyers' separate religion |
+| *Orduru* | 90M | thirty-six independent stage temples; cohorts who walked together; two unlike priesthoods | disputation on what the jar carries; stage legend-books | rites of the upper, middle and lower river; a restorationist state church; the upstream sect | pilgrimage; bank moieties; a celibate order and a married guild clergy; walkers' cohort societies; ferry people's own religion; a dead god's surviving theology |
+| *Tsutlakhu* | 85M | nothing lasting on purpose: ranks earned by giving, recitation lineages, a state run by examined poets | memory schools with rival oral canons | how fast things must turn; three peoples' forms | household turnover; eater gods; graded feast titles; drunken oracle societies; sharing communes; a hidden bone-washers' cult; the poets' state |
+| *Tē Jetarka* | 70M | valley cults linked by night fairs; initiation grades of names; tellers' houses; a state registry of false gods | night-tale cycles; a written daytime literature of epithets; old epics with the names cut out | uplands, ports, registry, and the party that wants a sealed roll | day law and night religion; a ruined classical pantheon; bearer succession; initiations; the official decoy cult with real clerks; great houses' private gods |
+| *Rō Dōka* | 45M | clans and confederations; a khan's lake court | epic singers; genealogy | one Ground or many; east and west; settled and moving | carrying; summer assembly and law; raiders' age-sets; cairn people; a revival of the one Grass |
+
+Older world religions (*Pakhwan*, *Holsël*, *Wīslakhu*, *Rettsirarë*, *Durulakhu*, *Koltsap*) are
+audited after these and deepened only where they are thin.
+
+Motifs already used, not to be repeated in new sections: an empty chair; a sealed roll; two names
+per person; a year in two legal halves; a kept room; a missing page; a tally of thirteen.
