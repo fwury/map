@@ -140,12 +140,12 @@ a single name for all of them, is a word of the river temples.
 ## The shape of the whole
 
 *Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). New terms in this
-and the following added sections are English working names awaiting a second round of names.*
+and the following added sections come from `planning/conlang/names/becoming-names-2.md`.*
 
 | | |
 |---|---|
 | **Shared by all** | The *hōspāl*, *ukpīrs*, *Pumiwahar*, the *hōsral* and the fruit. |
-| **Not shared** | How fast a thing must turn. Whether a memorised text is a kept thing. Whether seed, iron or goods on the road are kept. What to do about *Chenagal*. |
+| **Not shared** | How fast a thing must turn. Whether a memorised text is a kept thing. Whether seed, iron or *Huri Tsotka* (goods on the road) are kept. What to do about *Chenagal*. |
 | **Organised by** | Nothing lasting, on purpose. Rank earned by giving and lost at death. Lineages of reciters. One state run by examined poets. |
 | **Learning** | Three memory schools with rival oral canons. |
 | **Age** | 3,900 years since the famine; the cults of *Epnwë* are older than farming. |
@@ -157,7 +157,7 @@ It is made of eight strands:
 
 1. the household's daily turning-over;
 2. the old cults of *Epnwë*, which need no people;
-3. the ladder of giving, which is the social order;
+3. the *Tsipsdertërka* (the ladder of giving), which is the social order;
 4. the reciters' schools;
 5. the societies of *Tsōpkhornwë*, which are the brewers' lodges;
 6. the sharing communes of *Kheliwan*;
@@ -166,34 +166,34 @@ It is made of eight strands:
 
 ## History in eras
 
-### I. The forest villages (before 4,600 years ago)
+### I. *Alawanbēnkari Lām* (the age of the forest villages; before 4,600 years ago)
 - Shifting fields; *Epnwë* honoured one by one; the dead left to the forest.
 
-### II. The Granary Lords (4,600 to 3,900 years ago)
+### II. The *Jensotahenwëri Lām* (the age of the Granary Lords) (4,600 to 3,900 years ago)
 - The first rice states. Their lords build granaries and temples in dressed stone on the
   few dry ridges and rule by what they have stored.
-- Their ruins still stand, roofless and full of trees. They are called **the Lords'
-  Cupboards**. Nobody goes into one.
+- Their ruins still stand, roofless and full of trees. They are called **the *Henwëri Tsotsotaka* (the Lords' Cupboards)
+  **. Nobody goes into one.
 
 ### III. *Tsālri Garka* (about 3,900 years ago)
 - Three years of rain. The granaries rot shut. The mobs open them too late.
 - The lords are killed or driven out. No state in this country has had a granary since.
 
-### IV. The river temples (3,000 to 1,500 years ago)
+### IV. *Hōsri Lām* (the age of the river temples; 3,000 to 1,500 years ago)
 - Temples of timber rise on the rivers and teach *Hōs*: that the many *Epnwë* are one
   power with many mouths.
 - They grow old, landed and rich, against their own teaching.
 - The reciters' schools are founded in this age, since leaf will not hold a text.
 
-### V. The Falling (about 1,500 years ago)
+### V. *Harsotakari Tsō* (the Falling; about 1,500 years ago)
 - A king decrees *Mōs Lū Khumāri Shim*. Within a generation every old temple is down and
   its land with the crown.
 - The hereditary priesthood ends. *Harsotakhēwan* serve one building and go home.
-- With no priests to rank people, rank moves to the ladder of giving.
+- With no priests to rank people, rank moves to the *Tsipsdertërka*.
 
-### VI. The poets (1,100 years ago to now)
+### VI. *Watsipelnwëri Lām* (the age of the poets; 1,100 years ago to now)
 - The caravan empire chooses its officials by a contest in verse.
-- **The Long Recital** (about 1,000 years ago). The three schools recite everything they
+- **The *Lam Jilakhirs* (the Long Recital)** (about 1,000 years ago). The three schools recite everything they
   hold, in turn, for forty days. They differ in a third of it. The empire rules that all
   three are right, and that the difference is the teaching going round.
 - *Jetar khēpka* are issued a century later.
@@ -201,10 +201,10 @@ It is made of eight strands:
 ### VII. The Hill and the Burnings (410 to 260 years ago)
 - *Holsël* begins at *Chenagal*, and the *berdehunwë* of the whole country go over to it
   in a generation.
-- *Hurka*. Then **the Peace of the Bones**: *Sēmdirka* is left alone on the coast, and
+- *Hurka*. Then **the *Birkari Dū* (the Peace of the Bones)**: *Sēmdirka* is left alone on the coast, and
   builds nothing inland.
 
-### VIII. The tin age (the last sixty years)
+### VIII. *Qasunpumiri Lām* (the tin age; the last sixty years)
 
 ## History at a glance
 
@@ -233,15 +233,15 @@ stone) was broken up for the road. The mason kept a piece, and it is known who h
 
 | Form | People | Where | What marks it |
 |---|---|---|---|
-| **The river villages** | 32M | The great wet lowland | *Hanwan*. The ladder of giving. The Breath school. |
-| **The poets' empire** | 16M | The caravan country to the south | A state with no treasury. The Sense school. |
-| **The coast** | 14M | The eastern ports and kingdoms | *Sōlpumika* from *Rō Dēlka*; *Rō Sēmka* with *Holsël*. |
-| **The *Hunkhē* kingdoms** | 12M | The northern forests | Scent. The dead given to animals. |
-| **The forest edge** | 5M | Inland | *Epnwë* with no temples and no *Hōs*. |
+| **The *Orbēnwan* (the river villages)** | 32M | The great wet lowland | *Hanwan*. The *Tsipsdertërka*. The *Hanjila* (the Breath school). |
+| **The *Watsipelnwëri Henudō* (the poets' empire)** | 16M | The caravan country to the south | A state with no treasury. The *Ritsjila* (the Sense school). |
+| ***Ukkunaderwan*** (the coast) | 14M | The eastern ports and kingdoms | *Sōlpumika* from *Rō Dēlka*; *Rō Sēmka* with *Holsël*. |
+| ***Hunkhēri Henudōka*** (the *Hunkhē* kingdoms) | 12M | The northern forests | Scent. The dead given to animals. |
+| ***Dōpumiwan*** (the forest edge) | 5M | Inland | *Epnwë* with no temples and no *Hōs*. |
 | ***Kheliwan*** | 3M | Communes on the middle rivers | Everything shared; nothing held a month. |
-| **The *Hirkhē* forge towns** | 3M | The eastern hills | *Jer*. *Rānka*. Iron as *lamips*. |
+| ***Hirkhēri Hurbēnka*** (the *Hirkhē* forge towns) | 3M | The eastern hills | *Jer*. *Rānka*. Iron as *lamips*. |
 
-## The ladder of giving
+## The *Tsipsdertërka*
 
 With no priesthood and no stored wealth, standing is what a person has given away.
 
@@ -250,7 +250,7 @@ With no priesthood and no stored wealth, standing is what a person has given awa
   farm.
 - A grade cannot be inherited, bought for another or lost. It ends at death.
 - Village and town offices go by grade. So does the right to speak first.
-- **The Nothings.** The seventh grade is taken by giving away everything, the house
+- **The *Sotanemnwë* (the Nothings).** The seventh grade is taken by giving away everything, the house
   included. A Nothing lives afterwards as the guest of the town, owns only what they have
   on, and is fed at any door. There are about two thousand alive. They are the country's
   judges of last resort, since nobody can pay them.
@@ -261,42 +261,42 @@ With no priesthood and no stored wealth, standing is what a person has given awa
 ## The reciters' schools
 
 Leaf rots, so what matters is held in memory by *Uzakhornwë*, trained from childhood. The body
-of what they hold is called **the Hundred**: hymns to *Epnwë*, feast law, garden rites, the
-Lament of the Rains, and sayings of *Tsōpkhornwë* that were found worth keeping.
+of what they hold is called ***Yetskhirs*** (the Hundred): hymns to *Epnwë*, feast law, garden rites, the
+*Tsālri Garkari Wirs* (the Lament of the Rains), and sayings of *Tsōpkhornwë* that were found worth keeping.
 
 | School | Where | Teaches | Holds |
 |---|---|---|---|
-| **The Breath** | The river villages | The exact words, chanted daily to a beat. A recitation is alive while it is breathed, so it is not a kept thing. | 104 pieces |
-| **The Sense** | The empire | The meaning. Words may turn so long as the sense comes round again. | 97 pieces, in the day's own speech |
-| **The Forgetting** | *Kheliwan*, and hermits | A recitation nobody needs should be let die. To hold one past its use is *tsips*. | 61, and falling |
+| ***Hanjila*** (the Breath) | The *Orbēnwan* | The exact words, chanted daily to a beat. A recitation is alive while it is breathed, so it is not a kept thing. | 104 pieces |
+| ***Ritsjila*** (the Sense) | The empire | The meaning. Words may turn so long as the sense comes round again. | 97 pieces, in the day's own speech |
+| ***Liksjila*** (the Forgetting) | *Kheliwan*, and hermits | A recitation nobody needs should be let die. To hold one past its use is *tsips*. | 61, and falling |
 
 - A village hires a reciter of its school for each *Pumiwahar*, wedding and death.
-- The Forgetting has let go, on purpose, the only piece that named the king of the
+- The *Liksjila* has let go, on purpose, the only piece that named the king of the
   Falling. Nobody now knows his name.
 - *Watsital* agrees with none of the three.
 
 ## The poets' state
 
-- **The contest.** Candidates compose aloud on a set theme before judges and a crowd. The
+- ***Watsikhims*** (the contest)**.** Candidates compose aloud on a set theme before judges and a crowd. The
   poems are not written down. The best are remembered by whoever cares to.
 - **Offices** are held for nine years and may not be held twice.
 - **Tax** is taken in rice, cloth and labour and spent within the year.
-- **The Opener of Stores** is the one feared official. He may enter any building and give
+- **The *Pumiwānu* (the Opener of Stores)** is the one feared official. He may enter any building and give
   away what he finds that has been held past *Pumiwahar*.
-- **Goods on the road.** The empire lives by caravans, and a caravan is a store on legs.
+- ***Huri Tsotka*.** The empire lives by caravans, and a caravan is a store on legs.
   The ruling, eight centuries old, is that goods in motion are not kept. So its merchants
   keep their wealth moving and never bring it home. This is the largest fiction in the
   religion and the source of most of its money.
 
 ## The societies of *Tsōpkhornwë*
 
-- Every town's brewers form a sworn lodge. At *Pumiwahar* its members drink for the town
+- Every town's brewers form a sworn lodge, a *tsōphol*. At *Pumiwahar* its members drink for the town
   and say what comes.
-- Each lodge has **the sober**: two or three members who do not drink that year, listen,
+- Each lodge has ***Dūkhulnwë*** (the sober): two or three members who do not drink that year, listen,
   and tell the town afterwards what was said.
 - The lodges are the nearest thing to a prophetic tradition. One foretold *Hurka* by a
   decade. Most years they foretell rain.
-- The poets' empire licenses them and has never dared to close one.
+- The *Watsipelnwëri Henudō* licenses them and has never dared to close one.
 
 ## *Kheliwan* communes
 
@@ -304,13 +304,13 @@ Lament of the Rains, and sayings of *Tsōpkhornwë* that were found worth keepin
 - Entered by vow, at any age. Left freely.
 - Fields, pots, clothes and houses are held in common, and families change houses every
   year by lot.
-- They use the Forgetting. They take no grades, having nothing of their own to give.
+- They use the *Liksjila*. They take no grades, having nothing of their own to give.
 - *Hanwan* say they have found the one thing they will not give up, which is their rule.
 
 ## The *berdehunwë*
 
 - A hereditary caste of perhaps a million and a half, who lift, wash and pound the bones.
-- **The finger pouch.** They have always kept one finger bone from each of their own dead,
+- **The *berpumi* (finger pouch).** They have always kept one finger bone from each of their own dead,
   in a pouch worn under the clothes. It is the oldest act of keeping in the country and
   was the best hidden.
 - When *Oruberdehunu* asked her question at *Chenagal*, she was asking a stranger what
@@ -325,7 +325,7 @@ Lament of the Rains, and sayings of *Tsōpkhornwë* that were found worth keepin
   judges of food and readers of the sick for every other people. Their kings are chosen
   by tests of tracking, serve until the nose fails, and are then led into the forest.
 - **The *Hirkhē*.** Their towns are forges, and their god is *Jer*. A blade is on loan
-  from it. Their one great holy place is **the Red Field,** where an army's worth of
+  from it. Their one great holy place is **the *Jerri Ral* (the Red Field),** where an army's worth of
   ancient iron lies rusting in the open, and where every smith goes once to leave a
   tool. Their shrine towns live by those pilgrims.
 
@@ -335,24 +335,24 @@ Nothing has a date. Each feast has a sign.
 
 | Feast | Called when | Strand |
 |---|---|---|
-| **Sap, fish and fruit feasts** | *Hunë* smell that the thing is ripe | *Epnwë* |
+| ***Hunipska*** (sap, fish and fruit feasts) | *Hunë* smell that the thing is ripe | *Epnwë* |
 | ***Pumiwahar*** | The old rice will not last the rains | The famine |
-| **Grade feasts** | A giver is ready | The ladder |
-| **A falling** | A temple reaches its thirtieth year | The king's decree |
-| **Fruit meals** | A grave tree first bears | Household |
-| **A recital** | A school gathers, each some years | The reciters |
-| **Red days** | First rain after a forge is lit; *Hirkhē* only | *Jer* |
+| ***Tsipsdertërri Ipska* (grade feasts)** | A giver is ready | The ladder |
+| **A *harsotatsō*** (a falling) | A temple reaches its thirtieth year | The king's decree |
+| ***mokipska* (fruit meals)** | A grave tree first bears | Household |
+| **A *jilakhirs*** (a recital) | A school gathers, each some years | The reciters |
+| ***Jerri Imëlka* (Red days)** | First rain after a forge is lit; *Hirkhē* only | *Jer* |
 
 ## Holy places
 
 By its own rule the faith can have no lasting holy building. What it has instead:
 
-- **Rings** where *Pas Ruzhi* fruits. They move, and are followed.
-- **Old mounds** of *Gorhaknwë*, some of them centuries old.
-- **The Lords' Cupboards,** which are cursed, and are the only stone ruins in the country.
-- **The Red Field.**
-- **The Recital ground,** a bare field in the empire that is ploughed after each recital.
-- **The road** made with the broken stone.
+- ***Mokkolka*** (rings) where *Pas Ruzhi* fruits. They move, and are followed.
+- ***Gorhaknwëri Gorka*** (old mounds of *Gorhaknwë*), some of them centuries old.
+- **The *Henwëri Tsotsotaka*,** which are cursed, and are the only stone ruins in the country.
+- **The *Jerri Ral*.**
+- **The *Jilakhirsri Ral* (the Recital ground),** a bare field in the empire that is ploughed after each recital.
+- ***Watsitalri Duru***, the road made with the broken stone.
 
 ## Practice compared
 
@@ -361,8 +361,8 @@ By its own rule the faith can have no lasting holy building. What it has instead
 | **A thing may be held** | A lifetime | Until *Pumiwahar*, unless moving | A month | Until its smell turns | Until it rusts | A lifetime |
 | **Standing comes from** | Grades | Office won by verse | Nothing | Tracking | The forge | Grades and ships |
 | **Seed** | Shunned *perartsapnwë* | State seed, issued yearly | Borrowed from *Hanwan* | They do not farm | Bought | *Sōlpumika*, honoured |
-| **The dead** | *Hōsral*, fruit meal | *Hōsral*, fruit meal | Unmarked *hōsral* | Left to the forest | Burned in the forge | *Rō Sēmka* |
-| **School** | Breath | Sense | Forgetting | Scent, not words | Breath | Breath, and books in the ports |
+| **The dead** | *Hōsral*, *mokips* (fruit meal) | *Hōsral*, *mokips* | Unmarked *hōsral* | Left to the forest | Burned in the forge | *Rō Sēmka* |
+| **School** | *Hanjila* | *Ritsjila* | *Liksjila* | Scent, not words | *Hanjila* | *Hanjila*, and books in the ports |
 | ***Holsël* is** | Theft | A foreign power | Beneath notice | A bad smell | A customer for boxes | Family |
 
 ## Other differences from place to place
@@ -379,7 +379,7 @@ By its own rule the faith can have no lasting holy building. What it has instead
   first piece of each season out in the rain. Their officials wear *rānka* (masks) and are
   known only by the office, so that no person keeps a post: the post is kept, and nobody is
   in it.
-- **The empire of the poets** has made the faith a state. Its tax is taken in things that
+- **The *Watsipelnwëri Henudō*** has made the faith a state. Its tax is taken in things that
   spoil and is spent at once on feasts, roads and soldiers' rations. It has never had a
   treasury. It has also never been able to fight a long war.
 - **The coast.** Settlers from across the sea brought their rice-mothers with them, in
@@ -434,13 +434,13 @@ By its own rule the faith can have no lasting holy building. What it has instead
 - **It sees *Holsël* truly and for the wrong reason.** The god of *Chenagal* is a hoarder
   that wears the name of a fallen power, and the kept dead do shrink. *Kol* calls it a
   thief because keeping is wicked. It does not know why it happens to be right.
-- **The finger pouches speak a little.** A caste that kept its dead close for four
+- **The *berpumika* (finger pouches) speak a little.** A caste that kept its dead close for four
   thousand years was the natural founder of *Holsël*, and the hoarder at *Chenagal* found
   them first.
-- **The Breath school feeds what it recites.** A hymn chanted exactly, daily, for three
-  thousand years is a steady stream to *Gorhaknwë* and *Epnu Or*. The Sense school's
+- **The *Hanjila* feeds what it recites.** A hymn chanted exactly, daily, for three
+  thousand years is a steady stream to *Gorhaknwë* and *Epnu Or*. The *Ritsjila*'s
   changing words feed nothing in particular.
-- **The Nothings are safe judges** for a plain reason, and for another: a person with no
+- **The *Sotanemnwë* are safe judges** for a plain reason, and for another: a person with no
   ties is hard for any power to reach.
 - ***Okhtsuka*** (the mill dust) is fine-ground matter from workings of the art. It is
   reaching the power of wear and decay. Where it settles, things stop rotting and begin to
