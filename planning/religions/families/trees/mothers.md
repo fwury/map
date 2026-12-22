@@ -138,10 +138,10 @@ What the daughters believe about her:
 - **Texts**, in order of reverence:
   1. one's own cord and *Khirs* (the Telling);
   2. the *Orufirari Khirsëtsika*, about 400 proverbs of *Orufira*;
-  3. *Yap Khirska* (the Four Tellings), each church's myth of *Orufirari Okh*;
+  3. *Yap Khirsëka* (the Four Tellings), each church's myth of *Orufirari Okh*;
   4. each church's own books: the *Ruzhichenari Sota*'s *Holjits* (the *Book of Lines*); the *Jenchenari Sota*'s *Ipsëjits* (the *Feast-Book*) and the
      *Tsukhjits*; the *Khempikchenari Sota*'s *Khemwatsika* (the *Lake Songs*; the best-loved poetry in the east); the *Sēmchenari Sota*'s
-     *Lomnuri Limska* (the *Dreams of the Sleeper*).
+     *Lomnuri Limsëka* (the *Dreams of the Sleeper*).
 
 ## Practice
 
@@ -473,7 +473,7 @@ two species. Believers call themselves *Hirtsirnwë* ("the Warmers", "those who 
 | About 2,500 years ago | ***Kunari Dūtsirs***. A *Khempikchena* priesthood hires god-killers against the eastern sea's goddess, "who stole our children". The warm current turns cold, and fish vanish, fog comes in, and famine follows. A stretch of coast goes dead: nothing haunts it and diviners go blind there. The Nahkhē call it "the current that lost its mother". |
 | About 2,450 years ago | ***Oruwurnu*** (the First Penitent). A *Khempikchena* abbess walks into *Dū Dō* and comes back unable to dream. She preaches that *Khempikchena* sinned, and that the coast's people are *Harokhnwëri Selyë* (the killers' children), carrying a debt that cannot be paid. She is expelled, and starving fishers and bereaved Nahkhē follow her. |
 | About 2,400–2,000 years ago | ***Hurpils*** (the Lighting). The penitents keep fires along the shore every night, "to keep her warm", until the chain runs for hundreds of kilometres. Waves of persecution follow, the penitents being called slanderers of the *Chena*. |
-| About 1,600 years ago | **The *Retkhirska*** (the *Testimonies*) are gathered: the most accurate history of a god-killing anywhere, including who paid the killers. The *Khempikchenari Sota* has spent centuries trying to discredit them. |
+| About 1,600 years ago | **The *Retkhirsëka*** (the *Testimonies*) are gathered: the most accurate history of a god-killing anywhere, including who paid the killers. The *Khempikchenari Sota* has spent centuries trying to discredit them. |
 | About 900 years ago | The ports grow, and the shore-fires become lighthouses. Sailors protect the faith. |
 | The last century | Mana mills come to the coast. The first instrument readings show the cold current warming slightly, and the faith splits over what that means. |
 | The last 30 years | ***Dū Dōri Wīssotaka*** (the houses on the dead coast). *Wīslakhu* builds its first *wīssotaka* inside *Dū Dō*, and its dying begin to arrive. |
@@ -495,7 +495,7 @@ two species. Believers call themselves *Hirtsirnwë* ("the Warmers", "those who 
   is to be wholly unmade.
 - **The end.** *Hir Nēr* (the Warm Tide): the current runs warm again. Most take it to mean the sea forgives;
   a growing number take it to mean she comes back.
-- **Texts:** the *Retkhirska*; the *Oruwurnuri Khirsëtsika* (the *Penitent's Sayings*); the *Kunawatsika* (the *Shore Songs*), partly borrowed from
+- **Texts:** the *Retkhirsëka*; the *Oruwurnuri Khirsëtsika* (the *Penitent's Sayings*); the *Kunawatsika* (the *Shore Songs*), partly borrowed from
   the *Khempikchenari Sota*'s *Khemwatsika*, which the *Khempikchenari Sota* calls theft.
 
 ## Practice
@@ -520,7 +520,7 @@ two species. Believers call themselves *Hirtsirnwë* ("the Warmers", "those who 
 - **Once in a life:** ***Dū Biks*** (the Silent Crossing), a week's silent pilgrimage across *Dū Dō*.
 - **Life-cycle:**
   - **Birth.** The infant is shown to the sea, with a warm stone in its hand.
-  - **Naming.** Names come from the famine dead in the *Retkhirska*.
+  - **Naming.** Names come from the famine dead in the *Retkhirsëka*.
   - **Coming of age.** A first winter vigil alone at a shore-fire.
   - **Marriage.** It often joins warmth-paired families.
   - **Death.** Burial at sea in the cold current, in a cloth of a warm colour.
@@ -533,7 +533,7 @@ two species. Believers call themselves *Hirtsirnwë* ("the Warmers", "those who 
 
 - **No hierarchy.** Shore communities govern themselves.
 - **The *Hurtsapnwë*** (the Lamp-keepers) are elected stewards of the *hursotaka* (lamp-houses). **The *Yamkhornwë*** (the Testifiers) keep the
-  *Retkhirska*.
+  *Retkhirsëka*.
 - **The *Hirsëtsapnwë*** (the Corpse-Keepers) are a monastic community living in *Dū Dō*, in **the *Dū Sota*** (the Unhaunted House), its only building. They keep the *Dū Biks* road.
 - **Places:**
   - the ***hursotaka***, lighthouse-temples that make this the safest coast in the east to sail;

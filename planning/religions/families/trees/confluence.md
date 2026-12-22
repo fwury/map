@@ -507,7 +507,7 @@ non-theistic school (the *Orufirari Milā*, the Exemplars, "the Grandmother's le
 |---|---|
 | About 400 years ago | **The *Tsukhjitska*** (the Tables, "the count-records"). Scribes of *Uzhi Wurnu*'s *harsotadō* put 1,300 years of *Dokhri Imël* records in order (thirty years' work). ***Orutsukhnu*** (the Tabulator, "the first counter") sets the deaths of gods beside records of famine, migration, war and abandonment, and weddings beside treaties: gods dried as villages emptied, married as cities allied, parted as they split, grew as towns grew. |
 | About 390 years ago | **The *Tsukhjitsri Khirs*** (the Commentary, "the Tables' telling"): *Harë khēwanri sangk lā*, "The gods are what people do together." Real, but the doing comes first; a god is the shape of a people's tending, as a riverbed is the shape of its water, and is owed nothing because it *is* what was given. |
-| About 380–300 years ago | **The *Tūtsirska*** (the Expulsions). The *Harholretā* excommunicate the circle; one copy of the *Tsukhjitska* is burned, but nine were made. The circles scatter to Polity 3's cities and the academies. |
+| About 380–300 years ago | **The *Tūtsirsëka*** (the Expulsions). The *Harholretā* excommunicate the circle; one copy of the *Tsukhjitska* is burned, but nine were made. The circles scatter to Polity 3's cities and the academies. |
 | About 250 years ago | **The *Tsitka*** (the Wells). The surviving circles are sheltered by the well-diggers' guild of the confluence city, whose members already worked without a guild god. Within two generations the guild and the teaching are one body: **the *Tsithol*** (the Lodge, "the well-kin"). Councils hire its builders, and the *Tsukhjitska* become what a builder is shown last. |
 | The last century | Prominent in the mana industry and the academies; *Pilsjila* (the pattern school, "the school of making") cites the *Tsukhjitska*; the *Pelnwë* (the Makers) emerge; *Paswan* assembly members become decisive in the *Dan Nod* debate. |
 
@@ -546,7 +546,7 @@ non-theistic school (the *Orufirari Milā*, the Exemplars, "the Grandmother's le
 - **The *Nukh Jetar*** (the mark, "the low carving")**.** Each builder cuts a mark on the well's
   lowest course, below the waterline, where no one will see it.
 - **Secrecy.** The *Tsukhjitska* are shown only to *Khelantsapnwë*. This began as protection in
-  the *Tūtsirska* and has become a habit that the *tsithol*'s own teaching finds hard to justify.
+  the *Tūtsirsëka* and has become a habit that the *tsithol*'s own teaching finds hard to justify.
 - **Outsiders** see a sober guild that builds free wells, buries its dead away from rivers, and
   will not say what it believes. Rumour does the rest.
 
@@ -569,7 +569,7 @@ No fixed rhythm and no rites in their own eyes, only habits:
   First Finding) at about 15 (many also do the *Tsitbiks* "as a walk"); marriage as a contract
   read at the *Khemtsi*, so **a *Paswan* household has no god** (for an *Ornod* partner's family
   god it is a divorce); **the *Dokh Sēm*** (the dry burial, "the dry grave"), away from rivers
-  (*Nari hirskabin pita tē ebtsirnar*, "We feed no one with our dead"), banned in some cities and
+  (*Nari hirsëkabin pita tē ebtsirnar*, "We feed no one with our dead"), banned in some cities and
   fought in court for two centuries.
 - **Food:** no rules (*Hap hap lā*, "Water is water"). **Mark:** *holjetarka* **left unfinished**
   (*Nemar Holjetar*, the unfinished tattoo, "the left lineage-carving") where one joined the

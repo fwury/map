@@ -221,7 +221,7 @@ There is no single scripture. Each branch reads a different shelf.
 | **The *Wēkwatsika* (the Lamp Songs)** | About 300 poems of waiting, by the *Wēkri Watsipelnu* and his school. | Everyone. The only text all branches sing. |
 | **The *Mōs Khumā* (the Three Years)** | A memoir of *Dōkhē* by one who followed him. | The *Dirretnwë*. Banned in *Sotahenu* lands until 90 years ago. |
 | **The *Dāp* (the Page)** | The *Nemtsipswan*'s founding text. No original exists. | The *Nemtsipswan*, in three printed versions. |
-| ***Hufawaharri Khirska* (Open Door tales)** | A vast popular literature of the thirteenth year. | *jitsretnwë* of all kinds; disapproved by all clergy. |
+| ***Hufawaharri Khirsëka* (Open Door tales)** | A vast popular literature of the thirteenth year. | *jitsretnwë* of all kinds; disapproved by all clergy. |
 
 ## 6. The law of keeping
 

@@ -335,11 +335,11 @@ Nothing has a date. Each feast has a sign.
 
 | Feast | Called when | Strand |
 |---|---|---|
-| ***Hunipska*** (sap, fish and fruit feasts) | *Hunë* smell that the thing is ripe | *Epnwë* |
+| ***Hunipsëka*** (sap, fish and fruit feasts) | *Hunë* smell that the thing is ripe | *Epnwë* |
 | ***Pumiwahar*** | The old rice will not last the rains | The famine |
 | ***Tsipsdertërri Ipska* (grade feasts)** | A giver is ready | The ladder |
 | **A *harsotatsō*** (a falling) | A temple reaches its thirtieth year | The king's decree |
-| ***mokipska* (fruit meals)** | A grave tree first bears | Household |
+| ***mokipsëka* (fruit meals)** | A grave tree first bears | Household |
 | **A *jilakhirs*** (a recital) | A school gathers, each some years | The reciters |
 | ***Jerri Imëlka* (Red days)** | First rain after a forge is lit; *Hirkhē* only | *Jer* |
 

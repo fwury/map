@@ -221,7 +221,7 @@ It is made of eight strands:
   house that harms a *khilatsapnu*. The houses give way within three years.
 
 ### VI. The *Watsigirs* (the Revival) (900 to 300 years ago)
-- The tellers' houses fix the *Mōs Kolkhirska* (the Three Cycles). The grades of hearing spread down from the
+- The tellers' houses fix the *Mōs Kolkhirsëka* (the Three Cycles). The grades of hearing spread down from the
   uplands. Daytime hymns in *khorkhila* become a great literature.
 - The copying kingdom is founded, and with it the *Pasjitshol*.
 
@@ -304,7 +304,7 @@ twelve. Four are famous.
 - **The *Nukhsota* (the Low House).** Comic. The gods as bad-tempered neighbours. It draws the largest
   crowds and is the most often fined.
 
-### The *Mōs Kolkhirska*
+### The *Mōs Kolkhirsëka*
 
 - **The *Hūlkari Kolkhirs* (the Cycle of the Winds):** how the seasons were shared out among the *Mōs Hūlka*.
 - **The *Hapbekkari Kolkhirs* (the Cycle of the Fords):** the journeys of the gods of place. Every valley's own

@@ -99,7 +99,7 @@ The *yamar* is short and every child knows it by heart. It has three clauses, ca
 - ***Danretarka* (the Sayings-Otherwise).** The second scripture is a record, kept since *Yamar
   Kan*, of every rockfall, tremor and sudden slide that a town has judged to be a reply. It runs to
   about forty thousand entries.
-- ***Derkhirska* (the Tellings).** The third is each town's own log of its yearly *Derkhirs*, one
+- ***Derkhirsëka* (the Tellings).** The third is each town's own log of its yearly *Derkhirs*, one
   line a year, back to its founding.
 
 ## Belief
@@ -245,7 +245,7 @@ country in the south with no law.
   other takes that town's *tsikhs*. Marrying down the *duru*, towards *Dergër*, is honoured;
   marrying up it is ordinary sense.
 - **Death.** The journey round. The body is laid in the track with no marker. The name stays in the
-  town's *Derkhirska*.
+  town's *Derkhirsëka*.
 
 ### Rhythm
 
@@ -287,11 +287,11 @@ There are no priests.
 - ***Pakhdë*.** Towns on *Yot Duru* that lost their *tsikhs* at *Wils Yap*. Some had a *tsikhs* of
   twenty. A generation was raised as *Hēmarë* and then told that nothing was coming. Many moved onto
   the new *duru* to keep their *hīms* (meeting), and are called ***Dersulnwë*** (the Followers). The
-  ones who stayed keep the old *Derkhirska* and wait for it to turn back.
+  ones who stayed keep the old *Derkhirsëka* and wait for it to turn back.
 - ***Kan Tsukharë* (the Newly Counted).** The towns of the new *duru*. Many refuse their *tsikhs*,
   and some are rebuilding *mettalka*.
 - ***Gazhitsapnwë* (the herders of the uplands) and the herders of the Hittup grass.** They have no
-  *hurtal* and so no *tsikhs*. Towns hire them as witnesses at *Derkhirska*, because they have no
+  *hurtal* and so no *tsikhs*. Towns hire them as witnesses at *Derkhirsëka*, because they have no
   interest.
 - ***Dirkhornwë*** and ***Mērdë Khēwan***, as above.
 

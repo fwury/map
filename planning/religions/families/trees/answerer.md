@@ -144,7 +144,7 @@ Lamhankhē have settled. Adherents call their religion simply *Khils* (the Heari
     gate from dawn to noon. Kings who skip it lose face.
   - ***Danretarkari Muk*** (Dissent Night): the famous dissents read aloud, starting with
     *Rahëri Retar*'s.
-  - ***Yamkhirskari Imël*** (Deposition Day): the year's *tsōnu yamkhirska* read publicly.
+  - ***Yamkhirsëkari Imël*** (Deposition Day): the year's *tsōnu yamkhirsëka* read publicly.
 - **Life-cycle:** birth sworn by two witnesses and the child "entered" in *Khelanka*; ***Hapyims***
   (the Swearing), the first oath (humans about 16, Lamhankhē about 60); marriage as a sworn contract
   heard before the court, divorce as another hearing (an amicable one is honourable); at death the
@@ -272,7 +272,7 @@ spread with farming settlers. Adherents call themselves ***Yamarë*** and their 
 | 2,900–2,700 years ago | The faith grows among the farmers of Fallen empire 3, the Retachiw empire's strongest province, which outlived it. Its state power was a horned mountain god, served by its Berkapkhē. |
 | About 2,700 years ago | ***Hanë Nims*** (the Great Striking). A king of Fallen empire 3 converts and has the horned god summoned, found *dūdë* (in default) and ***nemar*** (struck); its temples are emptied and its feasts end. |
 | About 2,650 years ago | ***Nemar Har*** (the Abandoned). The horned god falls silent and the kingdom falls. The *Yamarë* call it *Khomnu*'s sentence; the Berkapkhē call it murder by neglect (the origin of *Dekri Lakhu*). |
-| 2,650–1,000 years ago | ***Dirtsirska*** (the Summonses). Missionaries go south with farming settlers, summon each village's gods by name, and convert the village when no god answers. ***Nemarëri Tsukhjits*** (the Register of the Struck) grows to thousands of names. |
+| 2,650–1,000 years ago | ***Dirtsirsëka*** (the Summonses). Missionaries go south with farming settlers, summon each village's gods by name, and convert the village when no god answers. ***Nemarëri Tsukhjits*** (the Register of the Struck) grows to thousands of names. |
 | About 1,400 years ago | ***Danniksëri Okh*** (the Appeal Schism) over whether the verdict on each soul is already sealed. |
 | About 900 years ago | Academy scholars note that *Khemri Shimtërka* never answered most of what the *Yamarë* say *Khomnu* settled. The *Yamarë* reply that *Khomnu* answers in history, not in court. |
 | The last century | *Yamarë* states demand sworn accounts from mills and mana-houses; the *Yamarë* become trusted inspectors and auditors. ***Hurkhims*** (the Fire Sentence) grows violent in the south. |
@@ -296,7 +296,7 @@ spread with farming settlers. Adherents call themselves ***Yamarë*** and their 
 - **The dead** are held in custody until *Khims*; the true are kept in *Khomnu*'s record, liars are
   ***khelantsu*** (unrecorded). No prayer to or for the dead; each family keeps a
   ***Yamkhirsëjits*** (Witness Book) of its dead's true words.
-- **Texts:** ***Shimjetnuri Khelan***; ***Khimska*** (the Sentences: *Rahëri Retar*, *Henuri Riks*,
+- **Texts:** ***Shimjetnuri Khelan***; ***Khimsëka*** (the Sentences: *Rahëri Retar*, *Henuri Riks*,
   *Hanë Nims*, and later verdicts pronounced in *Khomnu*'s name); ***Nemarëri Tsukhjits***.
 - **Fiction.** A story is a string of untrue statements. The *Yamarë* allow tales only when they
   open with the disowning formula, *Tsi retar tē lā*, "this is not evidence", and they allow acting
@@ -317,7 +317,7 @@ spread with farming settlers. Adherents call themselves ***Yamarë*** and their 
   courts that *Shimjetnu* served. The *Yamarë* are the only faith of the region that keeps a
   five-day rhythm, and it marks a *Yamarë* community. *Khimskhirs* is held in ***Khimsësota*** (the
   Hall of Sentence), facing an empty judge's seat behind a shallow square pool: a *Khimskhornu*
-  reads *Khimska* and part of *Nemarëri Tsukhjits*; converts strike their old gods by name;
+  reads *Khimsëka* and part of *Nemarëri Tsukhjits*; converts strike their old gods by name;
   unaccompanied chant only (*Tsot tē yamar khor*, "an instrument speaks without swearing").
 - **Monthly: *Rukhdehu* (the Emptying).** At the dark of *Hanëkhëli* (the Greater Moon) each
   household pours its *rukhtalka* into running water. The faith's one rite of mercy (a sacrament for
@@ -376,7 +376,7 @@ spread with farming settlers. Adherents call themselves ***Yamarë*** and their 
 
 ### *Rakar Dirtsirs*
 
-*Dirtsirska* rest on one fact: a god called by name does not come. At a *Holsël* terrace the
+*Dirtsirsëka* rest on one fact: a god called by name does not come. At a *Holsël* terrace the
 power was called and the dead answered, by name, in the hearing of a crowd.
 
 - ***Dal Sips*'s ruling.** The voices were the dead, who are in *Khomnu*'s custody and were
@@ -412,7 +412,7 @@ power was called and the dead answered, by name, in the hearing of a crowd.
 - **The face is showing.** In the last two centuries a few *Yamarë* *Khimsësotaka* with deep still
   pools have recorded answers to questions no one properly asked. *Khemri Shimtërka*'s *Kapsips*
   suspects *Khem* is changing and has told no one.
-- ***Nims* works.** *Dirtsirska* starved hundreds of small powers to sleep or nothing; *Nemar Har*
+- ***Nims* works.** *Dirtsirsëka* starved hundreds of small powers to sleep or nothing; *Nemar Har*
   was the *Yamarë*'s doing. Many powers fear the *Dirtsirnwë* without knowing why.
 - ***Hurkhims* feeds the wrong god:** its cult sits on old cults of *Kos'har* (Wrath), so much of
   its worship reaches dying *Kos'har*. It is one of the racers in the Inheritance of Wrath plot.
