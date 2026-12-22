@@ -253,6 +253,116 @@ learning to read is conversion.
   *jitstsi* has been shown or only stamped. *Pakhhol*'s cloths are holy and few; *Taljetnwë*'s
   are everywhere.
 
+## Depth additions
+
+*Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). This religion
+already had a history, branches and an organisation. What it lacked was strands that do not feel
+like a school. New terms here are English working names awaiting a second round of names.*
+
+### The strands
+
+1. **The bench:** school as temple. This is the centre, and it is described above.
+2. **The cults of single *jitstsika*,** each of which swallowed older gods along the roads.
+3. **The notaries' law** of contract, which is where the money and most of the learning are.
+4. **The commentary** on *Tsun Kan Jetarka*, in three schools.
+5. **The road people's religion,** which is older than the towns' and has no schools.
+6. **The workshops of *Tsot*.**
+7. **The fear of *Nemar Jits*.**
+
+### The cults of single *jitstsika*
+
+Each of the twenty-nine has people who belong to it more than to the rest, with a hall, a feast
+and a trade. Where the faith spread it gave local gods a *jitstsi* to live under.
+
+| *Jitstsi* | Whose it has become | What it swallowed | What is odd about it |
+|---|---|---|---|
+| ***Gar*** | Farmers | Every rain god from the desert edge to the coasts | Its rites are borrowed from each, and no two towns agree. |
+| ***Hat*** and ***Dakh*** | Sailors and fishermen | Sea powers of a dozen coasts | Overseas they outrank the rest, and the sea towns draw *Hat* first, out of book order. |
+| ***Kāt*** | Butchers, surgeons and soldiers | War gods the book has no place for | The benches teach that the knife is a kitchen knife. Armies carry it on banners. |
+| ***Guli*** | Physicians and poisoners | Serpent cults of the south | Night rites, held away from the *sipssota*, which *yunā* do not attend. |
+| ***Tsit*** | Well-diggers, and women | Well spirits everywhere | Its niche is the one most often found with fresh flowers. |
+| ***Kheli*** | Sailors again, and reckoners | The moons | **The book shows one moon. The sky has two.** Which one it is has been argued for two thousand years, and on the coasts people have died over it. |
+| ***Tsot*** | Makers | Nothing | See below. |
+| ***Mēk*** | Herders, and parents of difficult children | Herd gods | The only god whose image is allowed to be comic. |
+
+### The workshops of *Tsot*
+
+- Nobody knows what the twenty-second picture shows. Every town with a *Tsot* temple has a
+  workshop attached to it, where people try to build it.
+- Twenty centuries of attempts fill the temples: clocks, looms, pumps, lenses, a great many
+  things with no use, and several the world now depends on.
+- A maker who thinks they have it submits the thing to a *jitskol*. None has been accepted.
+- The workshops are the faith's one unruly institution. Mill owners recruit from them.
+
+### The notaries' law
+
+- A *jetnu* writes contracts, and a contract is witnessed by the gods it is written in.
+  So the law of contract is sacred law, and it is the faith's largest body of learning.
+- **Three hands,** which are both ways of writing and bodies of rule:
+  - *the incense hand,* upright and slow, in which a contract lists every thing that
+    could go wrong;
+  - *the sea hand,* a running script of the counting-houses abroad, in which a contract
+    is three lines and the rest is custom;
+  - *the eastern hand* of the cities of Ēkudō, which allows a contract to be amended and
+    is thought slippery by the other two.
+- **The fee.** A fixed part of every contract fee goes to the local *sipssota*. This is
+  how the benches are paid for, and why teaching can be free.
+- Fine writing is the faith's chief art. A great *jetnu*'s contract is kept and shown.
+
+### The commentary
+
+Twenty-three centuries of reading six pictures have produced three schools. Most *yunā* belong to
+one, and it shows in how they treat a pupil who is failing.
+
+- **The school of the Door** reads the strip as duty. The child went. The teaching is:
+  go and look. Its *yunā* are brisk, and its towns are rich.
+- **The school of the Tree** reads it from *Jetar Yap*. Nothing is found until the night
+  has been sat through. It keeps **tree nights:** once a year a person sleeps out alone,
+  without lamp or food. It has houses of retreat, and it is the nearest the faith comes
+  to contemplatives.
+- **The school of the Mother** holds that the one who waited is the centre of the story,
+  since the child had somewhere to come back to. It is strong among women *yunā* and
+  among the old, and is the mildest of the three.
+
+### The great schools
+
+Five *sipssotaka* have grown into places of higher learning, each known for one thing: contract,
+medicine, reckoning and the sky, languages, and making. A *yuna* who has sat at one is called
+long-benched. They are paid for by merchants' gifts and by the contract fee.
+
+### What is read
+
+- **The book:** twenty-nine *jitstsika* and six pictures.
+- **The three commentaries,** each of some hundreds of volumes.
+- **The walls.** A ruling of a *jitskol* is left standing on the wall where it was drawn,
+  so the case law of the faith is spread over the walls of old schools, and a jurist
+  must travel to read it.
+- **Counting songs,** by which every child learns the order. There are hundreds, and
+  adults sing them at work.
+- **The road people's chants,** which are not written.
+
+### Practice compared
+
+| | Incense towns | The Examined State | Counting-houses abroad | Road people | Cities of Ēkudō | New missions |
+|---|---|---|---|---|---|---|
+| **Centre of life** | The bench | The examination hall | The contract | The night's drawing | The guild hall of one's *jitstsi* | The free school |
+| **Hand** | Incense | Incense | Sea | Sand | Eastern | Print |
+| **School of commentary** | Door | Door | Door, in a hurry | None; they tell the strip | Tree | Mother |
+| **First among the gods** | Book order | Book order | *Hat* | *Duru* | One's guild's | *Chena* |
+| ***Kheli* is** | The Greater Moon | The Greater Moon, by law | Whichever the port honours | Both, on different nights | The Lesser Moon | Not discussed |
+| **Local gods** | Long since absorbed | Forbidden outside the twenty-nine | Left to the host people | Their own, older ones | Given a *jitstsi* each | Being absorbed now |
+
+### True-layer additions
+
+- **Several of the twenty-nine are older powers under a new mark.** *Gar* in the south is
+  a dozen starved rain powers sharing one niche. *Guli*'s night rites feed something the
+  benches have never examined.
+- ***Kheli* feeds whichever moon the worshipper has in mind.** The dispute is therefore a
+  real contest between the two moons for a hundred million people's offerings, and both
+  have agents in it.
+- **The workshops of *Tsot*** are a people attending for two thousand years to a made
+  thing nobody can name. Something answers there, and it is not one of *Yot Jetnwë*.
+
 ## Meetings with other faiths
 
 - ***Wīslakhu*** (the Ending) writes nothing down and lets its teaching drift. The *Rettsirarë*
