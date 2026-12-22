@@ -1,6 +1,6 @@
 # The Two Grounds
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md`. Written to the author's note of 2026-12-22 (`rebuild-plan.md`).
 Two things in the outline are changed, because approved religions now use them: the change of
 personal name at the midpoint (the Unwritten has two names) and a full second law for half the
