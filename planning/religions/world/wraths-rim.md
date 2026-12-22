@@ -1,6 +1,6 @@
 # The Rim: the last people of Wrath
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md` as "Wrath's last sects". Written after the depth rework: this is a
 small thing, a few thousand people at one place, so it is told as a place and not as a church.
 
