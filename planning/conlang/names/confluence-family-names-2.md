@@ -96,7 +96,7 @@ All other forms stand as drafted.
 | "It is all the sea's fish" | ***Kunakë dakhë lā*** | to the sea the fish belong (possession by the dative) |
 | "They will meet again at the mouth" | ***Sā khamdë kan lahanë*** | they will be one at the mouth |
 | "We are not your current" | ***Nar chiri ortsi tē lahnar*** | we are not your stream |
-| "be someone worth dissolving" | ***Uzhibin dehunu*** | one who washes away with salt; a short saying, quoted as a name for the ideal |
+| "be someone worth dissolving" | ***Uzhivin dehunu*** | one who washes away with salt; a short saying, quoted as a name for the ideal |
 
 ## Flags: near-pairs and look-alikes
 

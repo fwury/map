@@ -45,7 +45,7 @@ The file is clean.
 | *Oruberdehunu*, *Oru Lū Yets*, *Oruniks*, *Kan Jen*, *Hurka*, *Hunkari Khirs*, *Tsukhar Līs*, *Talsotari Wahar* | Correct |
 | *Hir Tsōnu Imël*, *Holchirs*, *Harnukhirs*, *Hir Rukh*, *Harnuri Ips*, *Hantsirs*, *Tsōhap*, *Riksëjitska*, *Tsaparëri Dōka* | Correct |
 | *Sofar* (rest) | Correct. Capitalised at line 309 because it begins a sentence; lower-case *sofar* at line 257 |
-| Cross-references: *Yamkhirsbin, tē yamkhornubin*, *ortsaparë*, *Hapbekhol*, *Hurkhims*, *Rakar Dirtsirs*, *Garhol*, *Daninri Nalnwë*, *wānu* / *wānwë* | Correct, and matching their own families' files |
+| Cross-references: *Yamkhirsbin, tē yamkhornuvin*, *ortsaparë*, *Hapbekhol*, *Hurkhims*, *Rakar Dirtsirs*, *Garhol*, *Daninri Nalnwë*, *wānu* / *wānwë* | Correct, and matching their own families' files |
 
 ## Suggestions
 

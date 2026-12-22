@@ -23,7 +23,7 @@ The Mound-Mother's *Sēmchenari Jirs* (her Waking, in the Grandmother's family) 
 | "the licensed liars" | ***Tsefar Rukhnwë*** | the given liars | *tsefar* (given leave) + *rukhnu* (liar) |
 | the Late (who put off the Swearing) | ***Dukdirnwë*** | those who come at dusk | *duk* (dusk) + *dir* (come) |
 | the last lie (the night before the Swearing) | ***Tsōnu Rukh*** | the ending lie | |
-| the ruling "as a deposition, not as a witness" | ***Yamkhirsbin, tē yamkhornubin*** | as a sworn telling, not as a sworn speaker | The instrumental *-bin*, "as, by". *Yamkhirs* is the Courts' deposition; *yamkhornu* is a witness under oath |
+| the ruling "as a deposition, not as a witness" | ***Yamkhirsbin, tē yamkhornuvin*** | as a sworn telling, not as a sworn speaker | The instrumental *-bin*, "as, by". *Yamkhirs* is the Courts' deposition; *yamkhornu* is a witness under oath |
 
 ## The One Judge (*Kan Khomnu*)
 
