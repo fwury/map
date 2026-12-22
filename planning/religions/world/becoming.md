@@ -1,6 +1,6 @@
 # The Becoming
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md`. Written to the author's note of 2026-12-22 (`rebuild-plan.md`).
 It is the parent of *Holsël* and is written to fit the approved `world/holsel.md`.
 
