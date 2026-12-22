@@ -523,6 +523,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *uzhi* | salt | \**ʔusi* | Spelled *usi* |
 | *duru* | road | \**tʼuru* | |
 | *mēr* | track, trail, wake | \**meʔr* | |
+| *hūl* | wind | \**xuʔl* | |
 
 ### Plants and animals
 
@@ -546,6 +547,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *sōl* | rice | \**sawl* | |
 | *yūk* | millet | \**yuʔk* | |
 | *bōr* | elephant | \**boʔr* | Anim. |
+| *tāk* | stork | \**taʔk* | Anim. |
 
 ### Qualities and numbers
 
