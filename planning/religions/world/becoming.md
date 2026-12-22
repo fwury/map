@@ -69,7 +69,7 @@ their name for a sinner are the same word: *tsapnu* (keeper).
 - ***Tsōpkhornwë*** (the drunk who speak). At *Pumiwahar* the gods are held to talk through
   people who are far gone in drink. Their words are listened to and argued over. Nobody
   writes them down.
-- ***Tsipsri Ipska*** (giving feasts). A rich person's standing is what has passed through
+- ***Tsipsri Ipsëka*** (giving feasts). A rich person's standing is what has passed through
   their hands. A great house holds a feast and gives until it is bare. A house that has
   grain left after *Pumiwahar* is talked about.
 
@@ -337,7 +337,7 @@ Nothing has a date. Each feast has a sign.
 |---|---|---|
 | ***Hunipsëka*** (sap, fish and fruit feasts) | *Hunë* smell that the thing is ripe | *Epnwë* |
 | ***Pumiwahar*** | The old rice will not last the rains | The famine |
-| ***Tsipsdertërri Ipska* (grade feasts)** | A giver is ready | The ladder |
+| ***Tsipsdertërri Ipsëka* (grade feasts)** | A giver is ready | The ladder |
 | **A *harsotatsō*** (a falling) | A temple reaches its thirtieth year | The king's decree |
 | ***mokipsëka* (fruit meals)** | A grave tree first bears | Household |
 | **A *jilakhirs*** (a recital) | A school gathers, each some years | The reciters |

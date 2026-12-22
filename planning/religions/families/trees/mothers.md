@@ -281,7 +281,7 @@ about 60 years ago, and it is the most dangerous thing that has ever happened to
   funeral with the body stolen.
 - **The churches' answers.**
   - ***Ruzhichenari Sota***: bans, and the striking of converts from their cords.
-  - ***Jenchenari Sota***: mass *Sotadopri Ipska* (adoption feasts) for the *Dōkhēwan*, the first serious ones in centuries.
+  - ***Jenchenari Sota***: mass *Sotadopri Ipsëka* (adoption feasts) for the *Dōkhēwan*, the first serious ones in centuries.
   - ***Khempikchenari Sota***: opens the *Hapbekhol* houses wider and quietly loosens the rule against lay vows.
   - ***Sēmchenari Sota***: indifferent. "She will wake, and she will know her own, wherever their bones are."
 - **The law.** In Nuhmise *Holsël* is tolerated in the ports and banned inland. Whether a
