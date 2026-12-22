@@ -339,7 +339,7 @@ one and may marry into another.
 Nothing is scripture. Each of these is held by different people.
 
 - **The *Garkhirs* (the Rain Cycle),** the long tale told only in *Dokhdēl*. It has three recensions.
-  - *The *Jetar Garkhirs*,* written on palm leaf in the west. *Gar* is a king with
+  - The *Jetar Garkhirs*, written on palm leaf in the west. *Gar* is a king with
     ministers, and *Danin* is a rebel vassal.
   - *The *Khorar Garkhirs* (the valley recension),* oral. *Gar* is a huge, clumsy in-law who breaks things and
     means well. It is very funny, and the west considers it blasphemous.
