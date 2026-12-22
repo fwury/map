@@ -450,6 +450,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *bēn* | town | \**gʷeʔn* | Plural *bēnka* |
 | *wōn* | home | \**wawn* | |
 | *hām* | gate (a field gate) | \**xaʔm* | |
+| *gūn* | in-law, a relative by marriage | \**kʼuʔn* | Anim. |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -542,6 +543,9 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *rah* | runner, swift beast | \**rax* | Anim. |
 | *lop* | seal | \**lop* | Anim.; *Lophol* (seal-kin) |
 | *mēk* | goat | \**meʔk* | Anim. |
+| *sōl* | rice | \**sawl* | |
+| *yūk* | millet | \**yuʔk* | |
+| *bōr* | elephant | \**boʔr* | Anim. |
 
 ### Qualities and numbers
 
@@ -573,6 +577,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *mōs* | three | \**moʔs* | |
 | *teku* | nine | \**teqʼu* | |
 | *tsewi* | green | \**tsewi* | |
+| *dēl* | half | \**tʼeʔl* | |
 
 ### Verbs
 
