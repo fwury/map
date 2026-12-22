@@ -6,6 +6,10 @@ Two things in the outline are changed, because approved religions now use them: 
 personal name at the midpoint (the Unwritten has two names) and a full second law for half the
 year (the Two Seasons has that). What replaces them is marked below.
 
+**Depth rework (2026-12-22):** deepened at the author's request with eras, seven bodies with
+numbers, institutions (the lake assembly, age-sets, felt-sisters, the clan bundle), the epic,
+the Grass-callers, a calendar and a comparison table.
+
 **Kind:** one religion of a herding people, with clan and regional forms. No priesthood, no
 temples and no texts.
 
@@ -139,7 +143,64 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
 - Of a person who brings up summer quarrels in winter people say *Pīrspumidë kōp pār* (he
   carries dung in the bundle).
 
-## How it came to be like this
+## The shape of the whole
+
+*Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). New terms in this
+and the following added sections are English working names awaiting a second round of names.
+This is a mid-sized religion of one way of life, so it is deepened less than the largest.*
+
+| | |
+|---|---|
+| **Shared by all** | The *pīrspumi*, the *Kaprah*, the *Gāttal*, two sets of kin, the dead mourned where they lie. |
+| **Not shared** | Whether there is one pair of *dōka* or each clan has its own. Which of the two is the husband. Whether a settled clan is still of the faith. Whether the two were ever one. |
+| **Organised by** | Clans and confederations; a *henu*'s summer assembly at the lakes; age-sets; no clergy. |
+| **Learning** | An epic sung in two halves, each only on its own *dō*. Genealogy kept in objects. |
+| **Age** | About 3,000 years as herders' religion; 1,700 as two gods. |
+
+Six strands:
+
+1. *Pīrs* itself, which began as a tax;
+2. the older religion of *Hit*, which survives in women's milking songs;
+3. the law of the road and the *Gāttal*;
+4. the age-sets of young raiders, and the felt-sisters;
+5. the singers and the keepers of clan bundles;
+6. the *henu*'s court religion at the lakes.
+
+## History in eras
+
+### I. The one Grass (about 3,000 to 1,700 years ago)
+- The clans spread over the steppe under *Hit*, addressed as *Dōchena*. No rulers above
+  the clan.
+
+### II. The two *henwë* (1,700 to 1,200 years ago)
+- The steppe is split along the halfway wells. Two courts, two shrines, a tax laid out
+  on the ground at each.
+
+### III. The Wedding (about 1,200 years ago)
+- The houses unite by marriage. A court singer, remembered as **the Lame Singer,**
+  composes *The Courting*, in which *Hirdō* woos *Kumdō* through go-betweens for a
+  thousand years. It is the religion's one great work.
+
+### IV. The open steppe (1,000 to 500 years ago)
+- The united court falls. The clans keep laying out the tax, with nobody to take it.
+- The customs posts become *Gāttalka*. Road law and the *Durukhomnwë* take their
+  present form.
+- **The War of the Songs** (about 580 years ago). A marriage alliance between eastern and
+  western clans fails at the feast, when each side hears the other sing the gods with the
+  wrong sexes. Three summers of fighting end with a road judge's ruling that is still
+  quoted: "A *dō* is what it is to those who stand on it."
+
+### V. The new empire (500 years ago to now)
+- A clan from the lake country unites the north. It teaches that there is one *Hirdō*,
+  which it holds, and requires its clans at the lakes each summer.
+- Elders of a long-lived people at its court remember the time of one god. The state
+  records their testimony and does not publish it.
+
+### VI. Plough, fence and rail (the last 300 years)
+- A third of the people settle. Among them, about sixty years ago, a woman remembered as
+  **the Sod-carrier** begins to preach that the two were always one *Hit*.
+
+## History at a glance
 
 | When | What happened | What it left |
 |---|---|---|
@@ -153,7 +214,99 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
 | About 300 years ago | Grain farmers begin ploughing the southern valleys. | Hired winter grazing, and the first *kandōholka* (settled clans; one is a *kandōhol*). |
 | The last forty years | Fences, and *Qasunduru* (the railway) across the road. | Below. |
 
-## How it differs from place to place
+## The bodies of the faith
+
+| Body | People | Where | What marks it |
+|---|---|---|---|
+| **The empire's clans** | 12M | The north and centre | One *Hirdō*, at the lakes. *Henuri Pīrs*. |
+| **Old *Kandōwan*** | 10M | Settled, mostly in the south | A *pīrspumi* that is never emptied. *Wakhpārnwë*. |
+| **The free clans of the east** | 8M | Beyond the empire | Each clan's pastures are its *dōka*. |
+| **The western clans** | 5M | West of the great river | *Kumdō* is the husband. |
+| **The Grass-callers** | 5M | Among the settled | One *Hit*. The old songs. No carrying. |
+| ***Hatholka*** | 2.5M | The river confederation | Upriver and downriver. |
+| **The march** | 2.5M | The eastern edge | *Rahdop* turned into formal war. |
+
+## Institutions
+
+- **The lake assembly.** Each summer the empire's clans gather at the northern lakes for
+  twenty days. Law is made there by acclamation, marriages are agreed, races are run, and
+  the *henu* lays a green sod before the clans to be confirmed for another year.
+- **Age-sets.** Boys who turn fifteen in the same summer are made one set, named for that
+  year's foals. They ride and raid together for seven summers and are then **unsaddled**
+  in one rite, after which they may marry and may not raid. A set is a brotherhood for
+  life, and it crosses clans.
+- **The felt-sisters.** Girls of one winter valley who come of age together make the felt
+  for one another's first *wekhasota*. They belong to the winter side as the sets belong
+  to the summer, and a woman's felt-sisters are who she sends to in trouble.
+- **The clan bundle.** Besides each household's *pīrspumi*, a clan keeps one large bundle
+  that is never emptied: a knucklebone, a bit, a scrap of banner, one thing for each
+  event worth keeping. Its keeper, an old woman, can tell the clan's history by taking
+  the things out in order. It is the only archive on the steppe.
+- **The *Durukhomnwë*** ride a circuit of *Gāttalka* each travelling season.
+- **Dues.** A levy of horses to the *henu* at the lakes. Well-fees to the
+  *Gāttalsopnwë*. Gifts to singers. A fee to a *wakhpārnu*.
+
+## The lore
+
+- ***The Courting*.** Twelve nights long. **The first six nights are sung only on
+  *Hirdō* and the last six only on *Kumdō*.** No singer performs both halves in one
+  place, and most people never hear it straight through.
+- **Milking songs** to *Dōchena*, sung by women at dawn. Their language is so old that
+  the singers do not follow all of it.
+- **Set songs,** composed by each age-set about itself, and mostly boasts.
+- **The elders' testimony,** held by the empire.
+
+### What is argued about
+
+- **One pair or many?** The empire says one. Its tax depends on it.
+- **Which is the husband?**
+- **Are *Kandōwan* still of the faith?** They say a bundle hung in honour is a bundle.
+  The moving clans say a letter never sent is not a letter.
+- **Were they ever one?** The Grass-callers say so. Singers answer that *The Courting*
+  would then have no story.
+
+## The Grass-callers
+
+- They hold that *Hit* is one, that the split was the *henwë*'s doing, and that a person
+  standing on any grass stands on all of it.
+- They do not carry. They meet at dawn, face the open country and sing the milking songs,
+  men included, which shocks everyone else.
+- They are the first religion the settled have had that does not tell them they are
+  half of something.
+- The empire watches them. Their teaching matches the testimony it has not published.
+
+## The calendar
+
+| Observance | When | Strand |
+|---|---|---|
+| **Turning the door** | On reaching each *dō* | *Pīrs* |
+| **The lake assembly** | Midsummer, twenty days | The court |
+| **Unsaddling** | The last day of the assembly | Age-sets |
+| **The return of mourning** | The first days on each *dō* | The dead |
+| **Felt-making** | Midwinter | The winter kin |
+| **Crane watch** | Spring and autumn | *Darpārnwë* |
+| **Dawn singing** | Daily; among Grass-callers, in common | *Hit* |
+
+## Holy places
+
+- **The lakes.**
+- **The Great Poplar** of the south, the oldest of the *Kumdōri Alaka*.
+- **The First Cairn,** which was the chief customs post of the two *henwë*.
+- **The Field of the Songs.**
+- **The Sod-carrier's well.**
+
+## Practice compared
+
+| | Empire | Free east | West | *Hatholka* | Old *Kandōwan* | Grass-callers |
+|---|---|---|---|---|---|---|
+| **The *dōka* are** | The lakes and the great valleys | Each clan's own | Each clan's own | Up and down the river | The one they live on, and a memory | One |
+| **The husband is** | *Hirdō* | *Hirdō* | *Kumdō* | The upriver | *Hirdō* | Neither |
+| **The *pīrspumi*** | Carried | Carried | Carried | A chest | Hung up, or sent by *wakhpārnu* | Not kept |
+| **Age-sets** | Enrolled at the lakes | By clan group | By clan group | Boat crews | Gone | Gone |
+| **The dead** | Where they fall | Where they fall | Where they fall | Given to the river | A graveyard | A graveyard, unmarked |
+| ***The Courting*** | Both halves, in season | Both halves | Sung with the sexes changed | Sung afloat | The half that belongs to their *dō* | Not sung |
+
+## Other differences from place to place
 
 - **One *dō* or many.** The great clans of the centre hold that there is one *Hirdō*, the
   lake country in the far north, and one *Kumdō*, and that all clans should gather there.
@@ -208,6 +361,14 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
   dark. Old women say it as a hope, and *Gāttalsopnwë* as a warning.
 
 ## The true layer
+
+- **The Grass-callers are mending it from the settled side.** Five million people who
+  address one *Hit* every dawn pull the halves together without moving a step. The moving
+  clans do the same by carrying. Neither knows the other is helping.
+- ***The Courting*, sung in halves,** is a second thread: one work that can only be
+  completed by a people who cross.
+- **The empire's doctrine of one pair** concentrates attention on the lakes and thins it
+  everywhere else.
 
 - **It is one power, and it is splitting.** *Hit* was a single power of the whole range.
   Seventeen centuries of being addressed as two, by people with different kin, different
