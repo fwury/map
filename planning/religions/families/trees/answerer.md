@@ -193,7 +193,7 @@ Lamhankhē have settled. Adherents call their religion simply *Khils* (the Heari
 *Holsël*'s kept dead can speak (see `options/IDEAS-3.md`), and the courts already hold that a
 person lives on as their true words. So the question came quickly: can the dead testify?
 
-- ***Kapsips*'s ruling.** A kept dead person is admitted *Yamkhirsbin, tē yamkhornubin*, "as a
+- ***Kapsips*'s ruling.** A kept dead person is admitted *Yamkhirsbin, tē yamkhornuvin*, "as a
   deposition, not as a witness". They can say what they knew when they died. They cannot be
   confronted with anything since, and they cannot swear over the water, because they cannot come to
   it.

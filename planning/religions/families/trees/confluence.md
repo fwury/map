@@ -396,7 +396,7 @@ the people) and ***Kham*** (the Mouth; the faith).
   *Hapbiks* included, while holding that which god hardly matters. Weddings change nothing
   important: *Kuna hemtsu tē okhël*, "You cannot divorce the sea from itself."
 - **The self is a drop that keeps its salt:** dissolved in *Kuna* but still itself. One's *uzhi*
-  (savour, "salt") is kept, one's possessions are not: *Uzhibin dehunu*, "be someone worth
+  (savour, "salt") is kept, one's possessions are not: *Uzhivin dehunu*, "be someone worth
   dissolving".
 - **Ethics:** all people are kin at the mouth (cosmopolitan); equanimity; *uzhi* (character,
   honesty, wit, kindness). *Ornod*'s water-sins plus ***Nodar Orgal*** (the closed bank, "the
@@ -569,7 +569,7 @@ No fixed rhythm and no rites in their own eyes, only habits:
   First Finding) at about 15 (many also do the *Tsitbiks* "as a walk"); marriage as a contract
   read at the *Khemtsi*, so **a *Paswan* household has no god** (for an *Ornod* partner's family
   god it is a divorce); **the *Dokh Sēm*** (the dry burial, "the dry grave"), away from rivers
-  (*Nari hirsëkabin pita tē ebtsirnar*, "We feed no one with our dead"), banned in some cities and
+  (*Nari hirsëkavin pita tē ebtsirnar*, "We feed no one with our dead"), banned in some cities and
   fought in court for two centuries.
 - **Food:** no rules (*Hap hap lā*, "Water is water"). **Mark:** *holjetarka* **left unfinished**
   (*Nemar Holjetar*, the unfinished tattoo, "the left lineage-carving") where one joined the

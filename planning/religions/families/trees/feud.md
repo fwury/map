@@ -447,7 +447,7 @@ their god ***Nalar*** (the Beloved) or ***Hurtsi*** (the Small Lamp; never *Sukd
   turned toward *Hurtsi* in apology. Some expect it at *Lam Mukimël*; others expect death then
   (*Dan Uk*, "the morning after").
 - **Texts:** no scripture. **The *Mukwatsika*** (2,600 years of love poetry); ***Retarka*** (the
-  dossier, largely unread by ordinary *Nalnwë*: *Retarkabin tē nalnar*, "we don't need evidence to
+  dossier, largely unread by ordinary *Nalnwë*: *Retarkavin tē nalnar*, "we don't need evidence to
   love").
 
 ### Practice (*Nalar*'s 12-day cycle, ***Nilsri Kol*** (the Courtship); *Sukdan*'s *Danri Tsukh*)

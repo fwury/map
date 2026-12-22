@@ -269,7 +269,7 @@ The branches are terraces of different founding-dates, each faithful to its own 
 - ***Chenāri Lakhu*** (the Mothers' Faith) calls conversion *harnudop* (kidnapping); the nurses
   of the *Hapbekhol* (the Wading Orders) and the *Dopnwë* fight over sickbeds (see
   `families/trees/mothers.md`).
-- ***Khils*** (the Lake Courts) admits the *Tsaparë* *Yamkhirsbin, tē yamkhornubin*, "as a
+- ***Khils*** (the Lake Courts) admits the *Tsaparë* *Yamkhirsbin, tē yamkhornuvin*, "as a
   deposition, not as a witness"; the *Yamarë* forbid speech with them and have burned a terrace
   (`answerer.md`).
 - ***Ornod*** (the Confluence) calls the *Tsaparë* *ortsaparë*, "the dammed", and has proposed a
