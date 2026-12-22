@@ -91,3 +91,8 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 ## river-road-names.md (2026-12-22)
 
 - The daughters are *Orselyë* ("river-children"), as recommended.
+
+## two-grounds-names.md (2026-12-22)
+
+- The Half are *Kandōwan* (one clan *kandōhol*), as recommended; not *Dēlwan*.
+- A new root *sēw* (milk) is accepted; first milk becomes *Kan Sēw*, replacing the stand-in.
