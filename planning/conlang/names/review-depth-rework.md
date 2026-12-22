@@ -25,3 +25,15 @@ Nothing in encyclopedia/ is affected.
 
 - **"The Three Cycles":** building the form from *kolkhirs* was right. With the *ë*, it is ***Mōs Kolkhirsëka***.
 - **The *Shown*'s *Jitsniks Rō* and *Jitsniks Mōs*** are round-one forms (shown-names.md) and are correct.
+
+## Second rule: the instrumental after a vowel is *-vin*
+
+The dictionary gives the instrumental as *-bin* after consonants and *-vin* after vowels, and every plural in *-ka* ends in a vowel. Five sentences use *-bin* after a vowel. The names files are corrected. The trees need these changes:
+
+| File | Change |
+|---|---|
+| families/trees/confluence.md (l. 399) | *Uzhibin dehunu* → *Uzhivin dehunu* |
+| families/trees/confluence.md (l. 572) | *Nari hirsëkabin pita tē ebtsirnar* → *Nari hirsëkavin pita tē ebtsirnar* |
+| families/trees/feud.md (l. 450) | *Retarkabin tē nalnar* → *Retarkavin tē nalnar* |
+| families/trees/answerer.md (l. 196) | *Yamkhirsbin, tē yamkhornubin* → *Yamkhirsbin, tē yamkhornuvin* |
+| world/holsel.md (l. 272) | the same ruling: *tē yamkhornuvin* |

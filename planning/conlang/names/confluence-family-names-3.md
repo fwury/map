@@ -68,7 +68,7 @@ roots were needed.*
 | "Pour for your neighbour; the river will manage" | ***Dan sotakë hap tsep; or hemkë tsapan*** | give water to the next house; the river will keep itself |
 | "no awe without evidence" | ***Tē retël, tē hakël*** | not seen, not raised (middle *-ël*): nothing is exalted that is not seen |
 | "like owing a debt to the receipt" | ***khelankë tsips*** | giving to the record |
-| "We feed no one with our dead" | ***Nari hirskabin pita tē ebtsirnar*** | with our deaths we feed no one |
+| "We feed no one with our dead" | ***Nari hirsëkavin pita tē ebtsirnar*** | with our deaths we feed no one |
 | "Water is water" | ***Hap hap lā*** | |
 | "a god made by a committee" | ***Tsukhar Har*** | a counted god: votes tallied, a god made by count |
 | "the first god made with open eyes" | ***Inbin Pelar Kan Har*** | the one god made with the eyes |
