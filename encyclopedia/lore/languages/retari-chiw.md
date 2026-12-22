@@ -549,6 +549,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *yūk* | millet | \**yuʔk* | |
 | *bōr* | elephant | \**boʔr* | Anim. |
 | *tāk* | stork | \**taʔk* | Anim. |
+| *kōp* | dung | \**koʔp* | |
 
 ### Qualities and numbers
 
@@ -583,6 +584,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *dēl* | half | \**tʼeʔl* | |
 | *nēk* | left | \**neʔk* | |
 | *yār* | right | \**yaʔr* | |
+| *gāt* | middle, halfway | \**kʼaʔt* | |
 
 ### Verbs
 
@@ -641,6 +643,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *lēp* | lend; a loan | \**leʔp* | *līps* (lending) |
 | *wel* | turn | \**wel* | *wils* (a turning) |
 | *lāt* | remember | \**laʔt* | *lātin* (I remember); *līts* (remembering); *lātnu* (rememberer) |
+| *pār* | carry | \**paʔr* | *pārin* (I carry); *pīrs* (carrying); *pārnu* (carrier) |
 
 ### Grammatical endings
 
