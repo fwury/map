@@ -96,3 +96,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 
 - The Half are *Kandōwan* (one clan *kandōhol*), as recommended; not *Dēlwan*.
 - A new root *sēw* (milk) is accepted; first milk becomes *Kan Sēw*, replacing the stand-in.
+
+## The Warm House (*Hir Sota*), 2026-12-22
+
+- Outsiders' name: ***Nuzulakhu*** (recommended; *Sotahurri Lakhu* would give away the true layer).
+- The event and the text are *Nemtsips*; the branch is *Nemtsipswan*.
+- Ordinary words (guest, clerk, list, table, keeping) stay in English in the file.
