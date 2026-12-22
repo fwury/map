@@ -165,7 +165,7 @@ The gods of this country are many, local and mostly not human in origin.
 ## The shape of the whole
 
 *Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). New terms in this
-and the following added sections are English working names awaiting a second round of names.*
+and the following added sections come from `planning/conlang/names/unwritten-names-2.md`.*
 
 | | |
 |---|---|
@@ -178,17 +178,17 @@ and the following added sections are English working names awaiting a second rou
 It is made of eight strands:
 
 1. the household's two prayers and its two sides;
-2. the great gods of the Named Age, who survive as ruins, epithets and books with holes;
+2. the great gods of the *Jetar Khilakari Lām* (the Named Age), who survive as ruins, epithets and books with holes;
 3. the succession of *khilatsapnwë*;
 4. the grades of hearing, which are initiations;
 5. the houses of *Mukkhornwë*, which are a performing art;
-6. the Registry and its invented gods, which are a civil service;
+6. the *Harkhelan* (the Registry) and its invented gods, which are a civil service;
 7. the *Oruharë* of the great houses, which are politics;
 8. the day-side ethic of the clerk, which is nearly a religion of its own.
 
 ## History in eras
 
-### I. The Named Age (about 3,400 to 1,900 years ago)
+### I. The *Jetar Khilakari Lām* (about 3,400 to 1,900 years ago)
 - Cities with stone temples, each god's name cut over the door. About forty great gods
   with a shared mythology, and thousands of small ones.
 - Hymn-rolls, temple libraries, and two long epics.
@@ -196,36 +196,36 @@ It is made of eight strands:
 
 ### II. *Khilakhims* and *Khilaokh* (about 1,900 years ago)
 - Eleven gods are indicted, convicted and sentenced. Seven are never heard from again.
-  They are **the Seven Who Did Not Answer**. The other four are now the most loved gods
+  They are **the *Tsun Rō Tē Raknwë* (the Seven Who Did Not Answer)**. The other four are now the most loved gods
   in the country.
 - The people cut out every name. In the libraries, scribes cut the names from the rolls
   with knives.
 
-### III. The Silence (1,900 to 1,200 years ago)
-- The epics are recopied with a ring drawn wherever a name was cut. These are **the Holed
-  Books**. A reader says the *khorkhila* at each ring.
+### III. *Khiladū* (the Silence; 1,900 to 1,200 years ago)
+- The epics are recopied with a ring drawn wherever a name was cut. These are **the *Koljitska* (the Holed Books)
+  **. A reader says the *khorkhila* at each ring.
 - Grandmothers and *khilatsapnwë* take over from priests.
 - *Mukwakhtërka* begin as markets held at night to avoid the tax collector, who worked
   by day. The telling contests came later.
 
-### IV. The Registration (about 1,200 years ago)
-- The empire demands a roll of gods. The valleys send in *Khelanharë*. The **Office of
-  Shrines** is founded to administer them, and is still there.
+### IV. The *Harkhelanri Lām* (the Registration) (about 1,200 years ago)
+- The empire demands a roll of gods. The valleys send in *Khelanharë*. The ***Harkhelansota* (the Office of Shrines)
+  ** is founded to administer them, and is still there.
 
-### V. The Houses' Age (1,200 to 900 years ago)
+### V. The *Sotaholkari Lām* (the Houses' Age) (1,200 to 900 years ago)
 - The trading houses rise and take the government. Each claims a founder as a god, with
   the head of the house as its *khilatsapnu*.
-- **The Name Wars.** Houses learn that a rival is crippled if its *khilatsapnu* dies
+- **The *Khilakari Kos* (the Name Wars).** Houses learn that a rival is crippled if its *khilatsapnu* dies
   before passing the name. A century of poisonings and ambushes follows.
-- **The Bearers' Truce** (about 950 years ago). *Mukkhornwë* refuse to tell for any
+- **The *Khilatsapnwëri Yamar* (the Bearers' Truce)** (about 950 years ago). *Mukkhornwë* refuse to tell for any
   house that harms a *khilatsapnu*. The houses give way within three years.
 
-### VI. The Revival (900 to 300 years ago)
-- The tellers' houses fix the Three Cycles. The grades of hearing spread down from the
+### VI. The *Watsigirs* (the Revival) (900 to 300 years ago)
+- The tellers' houses fix the *Mōs Kolkhirska* (the Three Cycles). The grades of hearing spread down from the
   uplands. Daytime hymns in *khorkhila* become a great literature.
 - The copying kingdom is founded, and with it the *Pasjitshol*.
 
-### VII. Schools and print (300 years ago to now)
+### VII. *Rettsirjilakari Lām* (schools and print; 300 years ago to now)
 
 ## History at a glance
 
@@ -256,16 +256,16 @@ It is made of eight strands:
 
 | Form | People | Where | What marks it |
 |---|---|---|---|
-| **The plain** | 24M | Grain country and river towns | The common form. Two prayers, three grades, the nearest fair. |
-| **The uplands** | 14M | Wool country | Strict. Four grades. Feuds. Most *khilanemar harë*. |
-| **The ports** | 12M | The great houses and their cities | *Oruharë*. Two sets of gods, one for the Registry. |
-| **Officialdom** | 6M | The capital and district towns | People who live by paper, and attend the registered temples. |
-| ***Dōndō* border** | 5M | Next to the bell country | Names as bell patterns. |
-| **The south** | 4M | The copying kingdom | The *Pasjitshol* and its opponents. |
-| **The marches** | 3M | Free and guild cities | Public mediums; *Hararëri Sips*. |
-| **Abroad** | 2M | Merchant colonies | The *Harsips* in a sea chest. Names passed by letter, in code. |
+| ***Ralwan*** (the plain) | 24M | Grain country and river towns | The common form. Two prayers, three grades, the nearest fair. |
+| ***Dalwan*** (the uplands) | 14M | Wool country | Strict. Four grades. Feuds. Most *khilanemar harë*. |
+| ***Wakhsotawan*** (the ports) | 12M | The great houses and their cities | *Oruharë*. Two sets of gods, one for the *Harkhelan*. |
+| ***Khelanretawan*** (officialdom) | 6M | The capital and district towns | People who live by paper, and attend the registered temples. |
+| ***Dōndōdë*** (the *Dōndō* border) | 5M | Next to the bell country | Names as bell patterns. |
+| ***Jitspelnwëri Dō*** (the south) | 4M | The copying kingdom | The *Pasjitshol* and its opponents. |
+| ***Wahar Bēnwan*** (the marches) | 3M | Free and guild cities | Public mediums; *Hararëri Sips*. |
+| ***Dōbēnwan*** (abroad) | 2M | Merchant colonies | The *Harsips* in a sea chest. Names passed by letter, in code. |
 
-## The grades of hearing
+## *Khuldertërka* (the grades of hearing)
 
 Nobody is told everything, and people are told more as they are trusted more. The grades
 began in the uplands and are now nearly universal.
@@ -274,7 +274,7 @@ began in the uplands and are now nearly universal.
 |---|---|---|
 | **First** | About seven | The *khirskhila* of the *sotahar*, by leading *Dukniks*. |
 | **Second** | Coming of age, at the first fair alone | The *khirskhila* of the valley's god, and its common tales. |
-| **Third** | After marriage, on **the Closed Night** | The valley's deep tale, never told at a fair. It is told once, underground, from dusk to dawn. |
+| **Third** | After marriage, on **the *Nodar Muk* (the Closed Night)** | The valley's *Nā Khirs* (deep tale), never told at a fair. It is told once, underground, from dusk to dawn. |
 | **Fourth** | By invitation only | Who the *khilatsapnu* is, and that one may be chosen. |
 
 - In the uplands men and women have separate third grades and are told different halves.
@@ -285,9 +285,9 @@ began in the uplands and are now nearly universal.
 
 - Each valley can recite its line: who received the name from whom. A good line runs
   sixty lives back to *Khilaokh*.
-- **A doubled line** arises when a dying *khilatsapnu* tells two people. Each has a
+- **A *rō khilaruzhi* (doubled line)** arises when a dying *khilatsapnu* tells two people. Each has a
   following. After a few generations the valley has two gods and a border.
-- **A found name.** When *Khilagapnwë* recover a name, the valley tests it for a year:
+- **A *gapar khila* (found name).** When *Khilagapnwë* recover a name, the valley tests it for a year:
   does the spring clear, do the storks come. A third of found names are accepted.
 - Since the Truce, to harm a *khilatsapnu* is the one crime for which a whole house can
   be shut out of the fairs.
@@ -297,31 +297,31 @@ began in the uplands and are now nearly universal.
 Telling is taught in houses, each with a manner. Ten years' apprenticeship, begun at about
 twelve. Four are famous.
 
-- **The Long Breath.** Unaccompanied verse, a whole night without rest or prompt.
-- **The Paired House.** Two tellers who interrupt and correct each other. The audience
+- **The *Lamhansota* (the Long Breath).** Unaccompanied verse, a whole night without rest or prompt.
+- **The *Rōkhorsota* (the Paired House).** Two tellers who interrupt and correct each other. The audience
   takes sides.
-- **The Blind House.** Every member is blind. They have never been accused of reading.
-- **The Low House.** Comic. The gods as bad-tempered neighbours. It draws the largest
+- **The *Mulinsota* (the Blind House).** Every member is blind. They have never been accused of reading.
+- **The *Nukhsota* (the Low House).** Comic. The gods as bad-tempered neighbours. It draws the largest
   crowds and is the most often fined.
 
-### The Three Cycles
+### The *Mōs Kolkhirska*
 
-- **The Cycle of the Winds:** how the seasons were shared out among the *Mōs Hūlka*.
-- **The Cycle of the Fords:** the journeys of the gods of place. Every valley's own
+- **The *Hūlkari Kolkhirs* (the Cycle of the Winds):** how the seasons were shared out among the *Mōs Hūlka*.
+- **The *Hapbekkari Kolkhirs* (the Cycle of the Fords):** the journeys of the gods of place. Every valley's own
   tales are slotted into it, which is how a judgement that two gods are one gets made.
-- **The Cycle of the Trial:** the indictment and death of the Seven, and the escape of
-  the Four. It is told once a year, on the Night of the Eleven, and nobody is paid for
+- **The *Khilakhimsri Kolkhirs* (the Cycle of the Trial):** the indictment and death of the *Tsun Rō Tē Raknwë*, and the escape of
+  the *Yap Harë* (the Four). It is told once a year, on the *Lū Kanri Muk* (the Night of the Eleven), and nobody is paid for
   it.
 
-## The Office of Shrines
+## The *Harkhelansota*
 
-- The Registry lists **312 gods**. All were invented by valleys twelve centuries ago to
+- The *Harkhelan* lists **312 gods**. All were invented by valleys twelve centuries ago to
   satisfy a tax form.
 - It maintains a temple for each, **with the name cut over the door.** These are the
   only temples in the country that bear a god's name.
 - It has some 4,000 clerks, a budget, a calendar of fifty public feasts and a college.
 - Officials must attend. So does anyone who wants a licence.
-- **The Gazetteer of the Gods,** written by its clerks over centuries, gives each of the
+- **The *Khelanharëri Jits* (the Gazetteer of the Gods),** written by its clerks over centuries, gives each of the
   312 a parentage, a temper and a set of miracles. It began as a joke and is now a
   classic of the written language. Schoolchildren learn it.
 - The Office believes that nine of the 312 were real gods, registered by valleys too
@@ -334,31 +334,31 @@ twelve. Four are famous.
   done at a deathbed with no witness.
 - Disputed successions are therefore undecidable, and several houses have split.
 - A house keeps a chapel with a *nemar kol* in silver, and a second, public god on the
-  Registry.
+  *Harkhelan*.
 - The houses pay for most of the country's *Mukkhornwë*, and expect to be well told.
 
-## The clerk's ethic
+## The *Khelanretari Shim* (the clerk's ethic)
 
 The day side is not godless. It has a piety of its own, which clerks and jurists hold to be
 the older and the cleaner.
 
-- **The clean hand.** A record must be complete, exact and silent on what does not belong
+- **The *Pas Pakh* (the clean hand).** A record must be complete, exact and silent on what does not belong
   in it. A clerk swears to this at entry, by day, on their own *jitskhila*.
 - A forged deed is worse than a murder, since a murder harms one person.
 - The jurists of *Khils* are its masters. They drew up the indictment of the eleven, and
   they hold that it was sound in law.
-- **The Trial Record** itself survives in the archive of *Khils*, with the names in it.
+- **The *Khilakhimsri Khelan* (the Trial Record)** itself survives in the *Khilsri Khelan* (the archive of *Khils*), with the names in it.
   The jurists say so freely. Nobody has asked to see it.
 
 ## The written literature
 
 | Work | What it is | Read by |
 |---|---|---|
-| **The Holed Books** | The two epics of the Named Age, with a ring for every name. | Schools; the learned. |
-| **Day hymns** | Verse to the gods under *khorkhila* alone. A large and admired body. | Everyone; sung in daylight processions. |
-| **The Gazetteer of the Gods** | The Registry's invented theology. | Everyone, for pleasure. |
-| **The codes** | The written law. | Clerks. |
-| **The Trial Record** | In *Khils*. | Nobody. |
+| **The *Koljitska*** | The two epics of the *Jetar Khilakari Lām*, with a ring for every name. | Schools; the learned. |
+| ***Wimwatsika* (day hymns)** | Verse to the gods under *khorkhila* alone. A large and admired body. | Everyone; sung in daylight processions. |
+| **The *Khelanharëri Jits*** | The *Harkhelan*'s invented theology. | Everyone, for pleasure. |
+| ***Shimjitska*** (the codes) | The written law. | Clerks. |
+| **The *Khilakhimsri Khelan*** | In *Khils*. | Nobody. |
 
 ## The calendar
 
@@ -366,22 +366,22 @@ the older and the cleaner.
 |---|---|---|
 | ***Nodar Imëlka*** | The three darkest nights of each month | The night side |
 | ***Mukwakhtërka*** | The nights round each full moon | Tax evasion, then telling |
-| **The Vintage** | Autumn, by day, with processions | The Named Age |
-| **Wind days** | When each of the three arrives | Older than the cities |
-| **Stork return** | Spring | Older than the cities |
-| **The Night of the Eleven** | The date of the sentence. No lamp is lit. | The Trials |
-| **Registry feasts** | Fifty a year, by decree | The Office. Loved because nobody works. |
-| **Founder days** | Each house's own | The great houses |
+| **The *Mokdopri Imël* (the Vintage)** | Autumn, by day, with processions | The *Jetar Khilakari Lām* |
+| ***Hūlri Imëlka* (wind days)** | When each of the three arrives | Older than the cities |
+| ***Tākdirs* (Stork return)** | Spring | Older than the cities |
+| **The *Lū Kanri Muk*** | The date of the sentence. No lamp is lit. | The Trials |
+| ***Harkhelanri Imëlka* (Registry feasts)** | Fifty a year, by decree | The Office. Loved because nobody works. |
+| ***Oruharri Imëlka* (founder days)** | Each house's own | The great houses |
 
 ## Holy places
 
-- **The Trial Hall,** roofless, in the old capital.
-- **The Seven Empty Temples** of the gods who did not answer. They are swept daily, and
+- **The *Khilakhimsri Sota* (the Trial Hall),** roofless, in the old capital.
+- **The *Tsun Rō Nemar Harsotaka* (the Seven Empty Temples)** of the gods who did not answer. They are swept daily, and
   the lamps are kept trimmed and unlit.
-- **The First Fair,** a field in the uplands.
-- **The Foul Spring,** whose god was printed.
-- **The Great Temple of the Office,** with 312 names on its front.
-- **The archive of *Khils*.**
+- **The *Kan Mukwakhtër* (the First Fair),** a field in the uplands.
+- **The *Hōstsit* (the Foul Spring),** whose god was printed.
+- **The *Hanë Harsota* (the Great Temple of the Office),** with 312 names on its front.
+- **The *Khilsri Khelan*.**
 
 ## Practice compared
 
@@ -389,8 +389,8 @@ the older and the cleaner.
 |---|---|---|---|---|---|
 | **Grades** | Three | Four, split by sex | Two, then the house's own | One | Three |
 | **The chief god** | The valley's | The valley's | The *Oruhar* | A registered one, in public | The valley's, as a bell |
-| ***Mukkhornwë*** | Hired for fairs | Local, unpaid | Retained by houses | The Low House, for laughs | Ringers |
-| **The Registry** | Humoured | Despised | Used | Believed, a little | Ignored |
+| ***Mukkhornwë*** | Hired for fairs | Local, unpaid | Retained by houses | The *Nukhsota*, for laughs | Ringers |
+| **The *Harkhelan*** | Humoured | Despised | Used | Believed, a little | Ignored |
 | **Writing after dark** | Never | Never | In the counting-house, with the shutters closed | Often | Never |
 | **The dead** | Stone with a *nemar kol* | Unmarked cairn | House vault | Stone with titles | Stone with a bell cut on it |
 
@@ -453,10 +453,10 @@ Night will fall at noon, with the ledgers open.
 
 - **The grades protect the gods.** A name known in full by one person and in part by many
   cannot be taken from any one of them.
-- **Nine real gods are on the Registry,** with written names over their doors. They are the
+- **Nine real gods are on the *Harkhelan*,** with written names over their doors. They are the
   most exposed powers in the country, and the Office knows it.
-- **The Trial Record is a loaded weapon.** It holds the true names of the Four who lived.
-- **The Name Wars worked.** A god whose *khilatsapnu* dies unreplaced can still be fed and
+- **The *Khilakhimsri Khelan* is a loaded weapon.** It holds the true names of the *Yap Harë* who lived.
+- **The *Khilakari Kos* worked.** A god whose *khilatsapnu* dies unreplaced can still be fed and
   cannot be called.
 
 - **A written *retar khila* is a handle.** With a power's name and enough of its pattern
