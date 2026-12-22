@@ -42,9 +42,20 @@ tell a census-taker how many gods their village has.
 - **The niche.** Every house has a shuttered recess in the inner wall, with a carved border
   of vine and wheat round a blank oval. The shutters are closed while the ledgers are out.
   At night they are opened, and the house's god gets oil and the first of the wine.
-- **The whisper.** Once each night the eldest of the house says the god's telling-name
-  aloud. The youngest present repeats it. This is how children learn it, years before they
-  understand what it is.
+- **The two prayers.** A household prays twice a day, standing before the niche, the eldest
+  leading and the rest answering.
+  - **The evening prayer** is said just after sunset, once the chest is covered. The
+    shutters are opened, the oil and wine are set down, and the god is greeted by its
+    telling-name. The prayer gives thanks for the day's bread, names what the house needs,
+    and asks the god to stay the night. It is the longer of the two, and children learn the
+    telling-name by hearing it there every evening of their lives.
+  - **The morning prayer** is said just after sunrise, before the chest is opened. The god
+    is addressed only by its call-name, since day has come. The prayer asks leave to go out
+    among pens and strangers, and promises that nothing said in the night will be carried
+    there. Then the shutters are closed.
+  - The words are fixed in each house and differ from house to house. They are never
+    written, so a family's prayers are part of what a bride or an adopted child is taught.
+  - Travellers say them facing home. Clerks on night duty step outside to say them.
 - **The shut days.** For the three darkest nights of each month of *Hanëkhëli*, and the days
   between them, no paper is used at all. Courts and counting-houses close. These are the
   feast days, and the only rest a clerk gets.
@@ -115,7 +126,8 @@ The gods of this country are many, local and mostly not human in origin.
 - **Birth.** The mouth name on the ninth night. The paper name at the registry within the
   month. Nobody ever asks a mother what the first one was.
 - **Childhood.** School by day, where a child learns to write. The grandmother by night,
-  where the child learns what is never written.
+  where the child learns what is never written. A child leads the evening prayer for the
+  first time at about seven.
 - **Coming of age.** The first night fair attended without a parent.
 - **Marriage.** A contract by day. That night each tells the other their mouth name. A
   divorce is settled on paper, and the names cannot be taken back, which is the main reason
@@ -228,7 +240,7 @@ Night will fall at noon, with the ledgers open.
   nothing else.
 - **The blank is a god,** and it is *Nemar Jits*. Nineteen centuries of offerings made in
   front of an empty oval went somewhere. *Rettsirarë*'s missionaries are right, for reasons
-  they do not have. The power their own faith fears and fences off has been fed nightly, in
+  they do not have. The power their own faith fears and fences off has been fed twice a day, in
   every house of a nation, by people who meant the offering for someone else.
 - **If every bearer speaks at the dark noon,** each power is called by its true name at
   once, at the hour when the substrate is thinnest. That would strengthen them all. It
