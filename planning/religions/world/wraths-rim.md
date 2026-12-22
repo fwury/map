@@ -1,4 +1,4 @@
-# The Rim: the last people of Wrath
+# *Okhkol* (the Rim): the last people of *Kos'har*
 
 **Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md` as "Wrath's last sects". Written after the depth rework: this is a
@@ -9,7 +9,8 @@ hole in the ground.
 
 **Names.** Forms that exist are used: *Kos'har* (Wrath, one of the Ten), *Hattsapnwë* (the
 Ferrymen of *Wīslakhu*), *Mits'holë* (members of the Mits'hol), *Retaselyë* (scholar-children),
-*Lam Mukimël* (the Long Eclipse). Other names are English working names. One working name in the
+*Lam Mukimël* (the Long Eclipse). The other forms come from
+`planning/conlang/names/wraths-rim-names.md`. One working name in the
 outline, "the Sworn", is already used elsewhere and is replaced here by **the Unpaid**.
 
 **Where.** A hill district in the far south-east of Bēsadō, inland from the burned coast.
@@ -21,16 +22,16 @@ outline, "the Sworn", is already used elsewhere and is replaced here by **the Un
 
 For as long as anyone knows, three valleys shared a small shrine on a hill: a dry-stone wall
 round a hollow, roofed with turf. Its god had no name that was said aloud. People called it
-**Grandfather Hold-It**.
+***Oru Tsap* (Grandfather Hold-It)**.
 
-- **Handing over.** A person who had been wronged, and could get no remedy, picked up a
-  pebble, climbed the hill, said the wrong into the hollow, and pushed the pebble into the
+- ***Taltsips* (handing over).** A person who had been wronged, and could get no remedy, picked up a
+  *taltsi* (pebble), climbed the hill, said the wrong into the hollow, and pushed the *taltsi* into the
   wall. After that they did not speak of it again. He was holding it.
 - He was given sour things: vinegar, green plums, the first pressing that went wrong.
-- He was never thanked. People said "he has it" and left.
+- He was never thanked. People said *Tsap.* ("He has it.") and left.
 - The three valleys had not had a blood feud in six hundred years. Neighbours thought
   them forgetful, and a little slow.
-- The wall was three thousand years of pebbles thick.
+- The wall was three thousand years of *taltsika* (pebbles) thick.
 
 Nobody in the valleys knew that the shrine was anything else.
 
@@ -41,10 +42,10 @@ opened the cutting took the shrine with it.
 
 - The cutting is now a pit two hundred paces across. Work stopped within the month and
   has not resumed. The company still holds the lease.
-- The pebbles were thrown over half the district. People find them in ploughland.
+- The *taltsika* were thrown over half the district. People find them in ploughland.
 - That winter the valleys had their first killing over a boundary in living memory. There
   have been thirty since.
-- Children born near the pit in the years after are strange: quick, silent, and able to
+- Children born near *Nāokh* (the pit) in the years after are strange: quick, silent, and able to
   do sums nobody taught them. There are about sixty.
 - A few very old beggars have appeared in the district, one at a time, who speak no
   language anyone knows and then, after some months, speak everyone's.
@@ -52,75 +53,75 @@ opened the cutting took the shrine with it.
 ## A day at the rim
 
 - **Dawn.** The hill families come up with food, as they always did, and sit along the
-  west rim. They talk to the pit quietly, as to a sick man.
-- **Morning.** Clerks from a wooden office on the north rim, which calls itself the
-  Works Infirmary, measure the stones laid out in rows on the hillside. Every block of
+  *Dukri Okhkol* (the west rim). They talk to *Nāokh* quietly, as to a sick man.
+- **Morning.** Clerks from a wooden office on the *Khirri Okhkol* (the north rim), which calls itself the
+  *Sangkri Chirssota* (the Works Infirmary), measure the stones laid out in rows on the hillside. Every block of
   the old wall that has been found is numbered in chalk.
-- **Noon.** Nothing. The pit is hot, and smells of struck flint.
-- **Dusk.** On the east rim the camp lights its fires, and the naming begins: one after
+- **Noon.** Nothing. *Nāokh* is hot, and smells of struck flint.
+- **Dusk.** On the *Ukri Okhkol* (the east rim) the camp lights its fires, and *Khilakhirs* (the naming) begins: one after
   another, people stand and say aloud who wronged them, and what they are owed.
 - **Night.** Nine people in undyed cloth sit on the south rim, a few paces apart, and
   say nothing until morning.
-- **Autumn.** On some nights the pit feels empty, and the flint smell goes. The hill
-  families say he has gone visiting. Nobody knows where.
+- **Autumn.** On some nights *Nāokh* feels empty, and the flint smell goes. The hill
+  families say *Nuzuwë twōl* (he has gone visiting). Nobody knows where.
 
 ## The four
 
-### The Mourners (the hill families; about 900)
+### The *Taltsiwurnwë* (the Mourners) (the hill families; about 900)
 
 - They are the people whose shrine it was. They do not have a creed about what happened.
   They know he is dying, because the things they handed over are coming back.
 - **They pray for him, not to him.** He held theirs for three thousand years. Now each
-  family has taken one pebble from the spoil, and holds it for him.
+  family has taken one *taltsi* from the *okhtalka* (the spoil), and holds it for him.
 - They do not know what a god could be so angry about. They have asked. One of the old
   beggars told a grandmother, in her own dialect: "His wife." She has told nobody but
   her daughters.
-- They want the pit left alone and the strangers gone.
+- They want *Nāokh* left alone and the strangers gone.
 
-### The Unpaid (the east camp; about 2,500, and growing)
+### The *Tē Tsefarë* (the Unpaid) (the east camp; about 2,500, and growing)
 
 - Word went round the continent that a god of vengeance had been uncovered and was at
   its last. People with a wrong they cannot let go have been arriving since: the
   dispossessed, widows of men killed in feuds, the cheated, the falsely condemned.
-- **They do the opposite of handing over.** They keep the wrong and say it, every night,
-  by name. A newcomer is sworn on a pebble from the spoil, which they wear.
+- **They do the opposite of *Taltsips*.** They keep the wrong and say it, every night,
+  by name. A newcomer is sworn on a *taltsi* from the *okhtalka*, which they wear.
 - They believe a dying god's last curse is its strongest, and that it will fall on the
   names it has heard most.
 - They have begun to do each other's work. A man from the north settles a debt in the
   south for a woman he met at the fires. The district magistrate has counted eleven such
   deaths and can prove none.
-- They are generous to one another and good to the Mourners' children, and they are the
+- They are generous to one another and good to the *Taltsiwurnwë*' children, and they are the
   most dangerous people in the country.
 
-### The Wardens (the Works Infirmary; about 60)
+### The *Kostsapnwë* (the Wardens) (the *Sangkri Chirssota*; about 60)
 
 - A cell of the *Mits'holë*. They know exactly what the shrine was: the seat of
   *Kos'har*, and the anchor of the curses that have held the old scholars for twenty
   thousand years.
 - **They need him alive, and angry.** If he dies, the scholars wake, and what the
   scholars know comes back into the world.
-- They are rebuilding the wall, stone by numbered stone, on the north rim. They take in
+- They are rebuilding the wall, stone by numbered stone, on the *Khirri Okhkol*. They take in
   the old beggars and the strange children, feed them, and do not let them leave.
-- They despise the Unpaid, and quietly supply the east camp with grain, because a
+- They despise the *Tē Tsefarë*, and quietly supply the east camp with grain, because a
   thousand people naming their enemies every night is the only food he is still getting.
 - Some of the cell have begun to ask whether a jailer kept alive this way is still the
   thing they swore to keep.
 
-### The *Hattsapnwë* (the south rim; nine)
+### *Teku Hattsapnwë* (the nine; the south rim)
 
 - They came last year, on foot, having heard that a god was dying badly.
 - They sit with it at night and offer what their order offers any suffering god: an end
   to what holds it. They ask once each night, aloud, and then are silent.
 - It has not answered. They note that on the nights it is away, it comes back quieter.
-- They take no side. The Wardens have twice tried to have them removed by the
+- They take no side. The *Kostsapnwë* have twice tried to have them removed by the
   magistrate, who can find no law against sitting.
 
 ## The others
 
 - **The children.** The *Retaselyë* of the three valleys. Their parents are mostly
-  Mourners. The Wardens want them, the Unpaid pet them, and the children themselves
+  *Taltsiwurnwë*. The *Kostsapnwë* want them, the *Tē Tsefarë* pet them, and the children themselves
   like the nine on the south rim, who do not ask them anything.
-- **The woken.** Perhaps seven so far. They were scholars of a people dead twenty
+- ***Gurarë*** (the woken)**.** Perhaps seven so far. They were scholars of a people dead twenty
   thousand years, and they have been mad for nearly all of it. Lucidity comes for an
   hour, then a day. Most of them want to die. One wants to teach.
 - **The company,** whose lease runs for another six years, and whose surveyors have
@@ -132,36 +133,36 @@ opened the cutting took the shrine with it.
 
 | | Wants him to | Does | Feeds him? |
 |---|---|---|---|
-| **Mourners** | Die in peace, at home | Sit, and hold a pebble each | A little: grief |
-| **Unpaid** | Strike, once, before the end | Name their enemies nightly | Yes, strongly |
-| **Wardens** | Live, and go on holding the curses | Rebuild the wall; keep the woken | Through the Unpaid |
+| ***Taltsiwurnwë*** | Die in peace, at home | Sit, and hold a *taltsi* each | A little: grief |
+| ***Tē Tsefarë*** | Strike, once, before the end | Name their enemies nightly | Yes, strongly |
+| ***Kostsapnwë*** | Live, and go on holding the curses | Rebuild the wall; keep the *Gurarë* | Through the *Tē Tsefarë* |
 | ***Hattsapnwë*** | Choose | Ask | No |
 
 ## At the Long Eclipse
 
-- **The Unpaid** will hold a naming through the whole of the dark, with every name they
+- **The *Tē Tsefarë*** will hold a *Khilakhirs* through the whole of the dark, with every name they
   have.
-- **The Wardens** mean to set the last stone of the new wall at that hour.
+- **The *Kostsapnwë*** mean to set the last stone of the new wall at that hour.
 - **The *Hattsapnwë*** will ask again.
-- **The Mourners** will come up as usual, with vinegar and green plums.
+- **The *Taltsiwurnwë*** will come up as usual, with vinegar and green plums.
 - The Warm House, a week's ride to the north-west, will have every door open.
 
 ## The true layer
 
-- **Grandfather Hold-It was *Kos'har*,** the god of a destroyed people, in the disguise
+- ***Oru Tsap* was *Kos'har*,** the god of a destroyed people, in the disguise
   its seat had worn for millennia. The wrongs handed over were a small, steady food. The
   cursed scholars were the great one.
-- **The handing over worked.** A grievance given to a power of grievance left the giver.
+- **The *Taltsips* worked.** A grievance given to a power of grievance left the giver.
   With the seat gone, it comes back. The thirty killings are six centuries of feuds
   arriving at once.
 - **It is dying, and it knows it.** Without the seat it cannot hold the curses, and the
   scholars are waking.
-- **On autumn nights it goes to its mate's grave,** the Godfall on the burned coast, and
+- **On autumn nights it goes to its mate's grave,** the *harsēm* (godfall) on the burned coast, and
   on from there to the country that still lays a place for her. It is the wind at the
   latch in the Warm House.
-- **The four groups are four possible ends.** The Unpaid can give it one last blow. The
-  Wardens can stretch it out as a jailer for some decades more. The nine can end it.
-  The Mourners, alone of the four, are giving it what it gave them, and nobody can say
+- **The four groups are four possible ends.** The *Tē Tsefarë* can give it one last blow. The
+  *Kostsapnwë* can stretch it out as a jailer for some decades more. The nine can end it.
+  The *Taltsiwurnwë*, alone of the four, are giving it what it gave them, and nobody can say
   what a power of wrath becomes when a people holds its grief for it.
 - **A fifth end is not at the rim.** A hundred million people of the Warm House are
   waiting for a master of the house. That is the plot in `cosmic-plots-revision.md`.

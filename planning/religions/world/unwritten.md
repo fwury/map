@@ -220,7 +220,7 @@ It is made of eight strands:
 - **The *Khilatsapnwëri Yamar* (the Bearers' Truce)** (about 950 years ago). *Mukkhornwë* refuse to tell for any
   house that harms a *khilatsapnu*. The houses give way within three years.
 
-### VI. The *Watsigirs* (the Revival) (900 to 300 years ago)
+### VI. The *Watsijirs* (the Revival) (900 to 300 years ago)
 - The tellers' houses fix the *Mōs Kolkhirsëka* (the Three Cycles). The grades of hearing spread down from the
   uplands. Daytime hymns in *khorkhila* become a great literature.
 - The copying kingdom is founded, and with it the *Pasjitshol*.
