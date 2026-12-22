@@ -3,6 +3,10 @@
 **Status:** approved by the author on 2026-12-22 (second version). It replaces the Nursery, which
 the author rejected. At the author's direction, the people do not know that their god is dead.
 
+**Depth rework (2026-12-22):** deepened at the author's request with eras, six bodies with
+numbers, the two peoples compared, the nine houses, the small gods' keepers, the texts and the
+Counting, the quarry guild, a calendar, places and a comparison table.
+
 **Kind:** a single religion with parties. A real polytheism of small living gods round one great god
 who is believed to work only through human *pakhka* (hands), in secret, by lot.
 
@@ -65,7 +69,7 @@ every *Pakh*, once, alone at night with someone else's ox: why does a living god
   seen. Since that day he has done nothing with his own power. He asks, and *pakhka* do it.
 - The *mōrokhka* (chips; one is a *mōrokh*) of the *Mōr* are what he left his people to work with.
 
-## History
+## History at a glance
 
 | When | What happened |
 |---|---|
@@ -77,6 +81,62 @@ every *Pakh*, once, alone at night with someone else's ox: why does a living god
 | About 200 years ago | **The first *tē jetar pelar* (unsigned act).** Rain falls on one drought-struck field for which a child had prayed. The *Hāmkhelanka* show no *Pakh* was sent. The village sees nothing odd in it. The *Tsun Rō* (the Seven) who keep the *Pumijits* (the inner book of the *Hāmkhelanka*) do not sleep. |
 | The last 40 years | *Mōrokhka* are found wherever there has been a *tē jetar pelar*. The *Okhtër*'s tally shows that nobody cut them. |
 | Now | About one answered prayer in thirty has no *Pakh* behind it. Only the *Tsun Rō* can know that. |
+
+## The shape of the whole
+
+*Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). New terms in this
+and the following added sections are English working names awaiting a second round of names.*
+
+| | |
+|---|---|
+| **Shared by all** | *Hāmniks*, the *Pakhdovar*, the unseen *pakh*, *Pirahenuri Wirs*. |
+| **Not shared** | Whether the *hāmtsapnwë* may rule. Whether they may marry and own. How far the queen is honoured. Which stories of him count. Whether the *Dan Pakh* is his will. |
+| **Organised by** | Paired settlements across the grain and grass line; nine houses of *hāmtsapnwë*; the *Henutsap* as a state; free gates outside it. |
+| **Learning** | The *Pelarka* as case law, with a bench of rulings in each house. |
+| **Age** | 1,300 years as the *Pakhsangk*; *Hitjenhar* was honoured on this line for some five thousand before. |
+
+It is a religion of two peoples with two languages, and it is made of seven strands:
+
+1. the *Pakhsangk*;
+2. the old cult of *Hitjenhar* as a god of the boundary, with its long legend;
+3. the *hartsyë* of farm and camp, each with its own keepers;
+4. the herders' cult of the queen;
+5. the houses of the *hāmtsapnwë*, with their law and their state;
+6. the mourning, which is the religion's public theatre;
+7. the trade of the *Okhtër*.
+
+## History in eras
+
+### I. The god of the line (about 5,000 to 1,300 years ago)
+- Farmers and herders meet along a moving line and make the *Wakhar*. The power that
+  grows on that line is *Hitjenhar*.
+- He has many older faces: the Hedge, in the farmers' oldest songs; the Herdsman at the
+  Ford, among the herders; the Third Party, in the oaths of both.
+- He has shrine towns at the great crossings, with priests of both peoples. Stories of
+  what he did number in the thousands.
+
+### II. The war and the Nine (about 1,300 years ago)
+- As above. The *Teku Nuzu* begin the *Pakhsangk*.
+
+### III. The age of the gates (1,300 to 550 years ago)
+- Each *hāmtsapnu* serves one gate and answers to nobody. The shrine towns empty.
+- **The Closed Gates** (about 700 years ago). In a four-year drought the *Pakhsangk*
+  fails: there are too many prayers and too few *Pakhë*. Farmers shut the stubble. The
+  herders break in. Some two hundred thousand die.
+- **The Night of Ten Thousand Hands** ends it. In one night, on both sides, granaries
+  are found open and stolen herds returned. It is the faith's greatest story. The
+  *hāmtsapnwë* of that generation arranged it, at ruinous cost, and it is why their
+  successors felt entitled to govern.
+- **The Counting of the Acts** (about 650 years ago). The *hāmtsapnwë* reduce the
+  stories of him to 614 and forbid the rest.
+
+### IV. The *Henutsap* (550 years ago to now)
+- The nine houses take the state.
+- **The Free Gates.** The gates beyond its borders refuse its authority within a
+  generation. They elect their own gate-sitters, who marry and farm.
+- The herders' queen cult grows in this age, partly as resistance.
+
+### V. The unsigned acts (the last 200 years)
 
 ## Belief
 
@@ -230,6 +290,117 @@ it is kept with him: the one day the *Sotahol* grieves beside its god.
   knotted reed left in place of a *mōrokh*. These grants are generous and each one leaves the family
   owing something to a river trader. They are *Gulyër*'s. Many people take them anyway.
 
+## The bodies of the faith
+
+| Body | People | Where | What marks it |
+|---|---|---|---|
+| **Farmers of the *Henutsap*** | 38M | The grain plain | The full *Pakhsangk* under the nine houses. |
+| **The Free Gates** | 24M | East and south of the state | Elected gate-sitters. No *Dan Pakh* without a village vote. |
+| **Herders of the *Henutsap*** | 14M | The grass inside the state | The *Pakhsangk*, with the queen beside him. |
+| **The queen's people** | 9M | The northern grass | *Hitri Pirahenu* first. *Rahsopnwë*. |
+| **The towns** | 7M | Market and river towns | Craft quarters paired with carriers' guilds in place of grain and grass. |
+| **The reed country** | 3M | The river edge | *Nodartsotka* taken openly. |
+
+About one adherent in ten is not human. They draw from the *Okhtsōp* with everyone else.
+
+## The two peoples
+
+| | Farmers | Herders |
+|---|---|---|
+| **Language of prayer** | Their own | Their own; the two cannot follow each other's |
+| **Where they ask** | A field gate | A gap between two cairns |
+| **What they ask for most** | Debts, boundaries, witnesses | Lost stock, safe passage, a fair price |
+| **The queen** | His vessel, mourned | A person, loved, with her own songs |
+| ***Pirahenuri Wirs*** | A funeral walk in black | A funeral, then races |
+| **The dead** | Buried with their *mōrokhka* | Burned; the *mōrokhka* scattered on the grass |
+| **A *hāmtsapnu*** | Sits at the gate | Rides a circuit of camps |
+
+## The houses of the *hāmtsapnwë*
+
+- **Nine houses,** each tracing its line to one of the *Teku Nuzu*. A child given to a
+  house at about ten trains for twelve years.
+- **Grades:** gate-sitter; carrier, who takes rulings over the line; ledger-keeper;
+  bencher, who rules on hard cases.
+- **Each house keeps a bench** of past rulings on the *Pelarka*. The nine benches
+  disagree. The house of the middle plain is known for mildness, and the house nearest
+  the river for severity.
+- **The Twenty-seven,** three from each house, govern the *Henutsap*. The *Tsun Rō* sit
+  among them and are not known to the other twenty.
+- **Income:** a gate-tenth of the harvest and of each year's foals, which fills the
+  *hāmri tsōp*; the *Okhtër*; fines.
+- Inside the state *hāmtsapnwë* do not marry or own. In the Free Gates they do both,
+  and the houses do not count them as *hāmtsapnwë* at all.
+
+## The *hartsyë* and their keepers
+
+The small gods were here before the war and are unchanged by it.
+
+- **Well-wives.** One old woman in each farm village tends the well god, and cleans and
+  dresses the well each spring.
+- **Barley men,** who cut the first and last of each field and are paid in beer.
+- **Mare-speakers** among the herders, for the god of each herd.
+- **The east wind** has no keeper. People shout at it.
+- The *hāmtsapnwë* treat them as beneath notice. Villagers ask the *hartsyë* for
+  weather and health, and ask him for justice, and have never mixed the two up.
+
+## The texts
+
+| Text | What it is | Who holds it dear |
+|---|---|---|
+| **The *Pelarka*** | The 614, fixed at the Counting. Recited whole at *Pirahenuri Wirs*. | All; they are the law. |
+| **The Unnumbered** | Some two thousand stories of him that were left out. In many he is merciful, or funny, or sides with herders. | Villagers, the Free Gates, grandmothers. |
+| **The benches** | Each house's rulings. | *Hāmtsapnwë*. |
+| **The Queen's Laments** | Songs in the herders' language. | Herders. Farmers know the tunes. |
+| **The *Hāmkhelanka*** | The ledgers. Secret. | The state. |
+| **The Night** | The story of the Ten Thousand Hands, told every winter. | Everyone. |
+
+- Which stories were cut at the Counting, and why, is the oldest quarrel between the
+  houses and the people. The *Hir Pakh* quotes the Unnumbered. The *Yamar Pakh* calls
+  them old wives' tales.
+
+## The trade of the *Okhtër*
+
+- The quarry is worked by a hereditary guild of cutters, about six thousand families,
+  who live on the *Mōr* and marry among themselves.
+- They cut some eight million *mōrokhka* a year and mark one in twelve.
+- They are the only people who handle his body, and they are paid in grain, not coin.
+- For forty years their tally has not matched what is found in the fields. They
+  reported it once and were told not to count.
+
+## The calendar
+
+| Observance | When | Strand |
+|---|---|---|
+| ***Wahar Hāmri Imël*** | After harvest. The herds come in; the one feast both peoples share. | The *Wakhar*, older than the war |
+| ***Nodar Hāmri Imël*** | Before sowing. The herds go out, with ritual insults. | The *Wakhar* |
+| ***Pirahenuri Wirs*** | The day of the battle | The mourning |
+| **The Silent Night** | Midwinter, the night of *Kan Pakh*. Everyone stays indoors, so that *Pakhë* may work. More deeds are done on it than in any month. | The *Pakhsangk* |
+| **The queen's races** | Midsummer, on the grass | The queen's cult |
+| **Well-dressing, first barley, foaling** | In season | The *hartsyë* |
+| **The telling of the Night** | Any winter evening | The Closed Gates |
+
+## Holy places
+
+- **The *Mōr*** and the *Okhtër*.
+- **The field where she fell,** at its northern end.
+- **The queen's mound,** on the grass, which the herders hold to be her grave. The
+  houses say she has none.
+- **The First Gate,** where the ox came home.
+- **The nine houses.**
+- **The empty shrine towns** at the old crossings.
+- **The Shut Stubble,** where the Closed Gates began.
+
+## Practice compared
+
+| | Farmers of the state | Herders of the state | Free Gates | Queen's people | Towns |
+|---|---|---|---|---|---|
+| **Gate-sitter** | A celibate of a house | A circuit rider | Elected, married | A *hāmtsapnu*, and a woman of the *Rahsopnwë* | Hired by the quarter |
+| **The lot** | One in twelve | One in twelve | One in twelve | One in twenty | One in twelve, by guild |
+| ***Dan Pakh*** | On a ruling | On a ruling | Only by village vote | Asked for, against the deltas | Rare |
+| **Stories told** | The 614 | The 614, and the Laments | All of them | The Laments first | The 614, in print |
+| **The queen** | Mourned | Honoured | Mourned | Prayed to | Mourned |
+| **Party** | *Wahar Hām* | *Hitri Pirahenu* | *Hir Pakh* | *Rahsopnwë* | *Retëlnwë*, quietly |
+
 ## Meetings with other faiths
 
 - **Everyone else thinks he is dead.** The academies write "the Fallen". The delta temples keep the
@@ -279,6 +450,12 @@ Everyone on the plain will ask the same thing at the gate that day: bring the su
   deceived. The plain thinks the god is alive. The plain is nearer the truth.
 - **The *Nodartsotka* are in it too.** *Gulyër* has spent ninety years adding acts of its own kind
   under his name: gifts that bind. That temper is now part of the new god.
+- **The Free Gates feed it too,** and nobody there knows the secret, since the *Tsun Rō*
+  are all inside the state. A quarter of the new god is made of deeds done by vote and
+  without the left hand.
+- **The Counting shaped it.** Six centuries of hearing only the 614 hard stories gave it
+  its severity. The Unnumbered, told at every hearth, gave it the rest.
+- **The cutters' tally is the only honest record.** The chips nobody cut are its own.
 - **If *Gulyër* proves the death,** the *Sotahol* learns that it did everything itself, at the
   moment when that has stopped being so.
 - **The eclipse is a vote** (plot 7). The lamps would teach the new god once more that the light
