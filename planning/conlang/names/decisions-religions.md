@@ -83,3 +83,7 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 
 - Both address forms of the Rain are kept: *Oru Gūn* in the east and *Garhenu* in the west, with
   plain *Gar* as the neutral name. The split marks the two regional forms.
+
+## unwritten-names.md (2026-12-22)
+
+- The sayings stay in the plain present (*Kham tsafik.*), as recommended; no optative.
