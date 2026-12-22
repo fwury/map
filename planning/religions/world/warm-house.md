@@ -1,211 +1,391 @@
 # The Warm House
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
-`families/options/IDEAS-3.md`. Written to the author's note of 2026-12-22 (`rebuild-plan.md`).
+**Status:** DRAFT, second version, awaiting the author's approval (written 2026-12-22). The
+first version was one idea told in one voice. The author's note on it: the religions are
+"monotextural" and lack "the internal variation and deep history and traditions and
+organization of real large religions". This version is rebuilt as a large religion: several
+unlike strands from different ages, named branches with numbers, institutions with incomes,
+a corpus of texts, schools of law, orders, a calendar and a map of holy places. It is meant
+as the model for reworking the others.
 
-**Kind:** one large household religion with two great parties and several regional forms. Its
-clergy are clerks.
+**Names.** Forms that exist are used: *Koltsap*, *Holsël*, *Rettsirarë*, *Tsutlakhu* (the
+Becoming), *Lam Mukimël* (the Long Eclipse). All other names, including people's epithets,
+are English working names to be sent for conlang on approval.
 
-**Names.** Forms that exist are used: *Koltsap* (the Siege), *Holsël*, *Rettsirarë*, the
-Becoming's coming name, *Lam Mukimël* (the Long Eclipse). Every other name is an English
-working name, to be sent for conlang on approval.
-
-**Where and who.** The temperate grain, timber and horse country of south-east Bēsadō: a
-merchant republic of noble houses, several kingdoms, a commune, a sea kingdom founded by
-freed slaves, and herding peoples on the dry side. About 100M people, mostly human.
-Self-name: **the House**. Outsiders say **the Warm House**.
+**Where and who.** The temperate grain, timber and horse country of south-east Bēsadō, and
+colonies of its exiles abroad. About 100M adherents.
 
 ---
 
-## In one paragraph
+## 1. Overview
 
-The land is somebody's house. The Host went out a long time ago and has not come back yet,
-and everybody living here is a guest who was let in. That is the feeling of the whole
-religion: you are staying in another person's home while they are away. So you are careful.
-You mend what you break and own up to it. You keep a list of what was put in your hands. You
-lay a place at the table in case tonight is the night. The fire was burning when the first
-guests arrived and it has not been let out since, which is why the house is called warm.
+| | |
+|---|---|
+| **Shared by all** | The land is the house of a Host who went out. People are guests in it. A place is laid at table; breakage is owned up to; things are held "in keeping". |
+| **Not shared** | Whether the Host is coming back, is dead, or already came and was turned away. Whether the old gods of the land are the Host's servants. Who holds the land. |
+| **Branches** | The Stewardship (52M), the Will (34M), the Seen (6M), the Grooms (5M), the Lodgers (3M). |
+| **Clergy** | Clerks, not priests, in most branches. Separate shrine-priests for the old gods. Contemplative and charitable orders across the branches. |
+| **Age** | About 2,600 years as a temple cult; 1,300 years in its present form. |
 
-## At home
+It is made of seven strands that began at different times and still do not quite fit together:
 
-- **The Host's place.** A place is laid at every meal and served first. When the meal is
-  over, that plate goes to whoever is at the door: a traveller, a beggar, a neighbour's
-  child. The poor of this country eat by right and are not thanked for coming.
-- **Mend before you rest.** Nothing broken is left overnight. A cracked cup is riveted, a
-  torn sleeve stitched and a quarrel made up before the lamp goes out. Houses are full of
-  old, much-mended things.
-- **The reckoning.** At lamp-lighting each person says what they broke, spilled, lost or
-  used up that day, and the eldest notes what needs noting. Children do it from the age of
-  four. Not to say is worse than the breakage.
-- **The list.** Every household keeps a written list of what it holds: land, beasts,
-  tools, debts and persons. Nothing on it is "owned". The word used is "in our keeping".
-- **The fire** is never let out. A new household's first fire is carried from the bride's
-  mother's hearth.
-- **Voices** are kept low indoors. So is laughter after dark.
-- **Receiving a visitor.** Nobody here is a host, so a visitor is received as a fellow
-  guest. They are shown where things are, and are expected to help themselves and wash up
-  after.
+1. the household cult of the absent Host;
+2. the much older gods of the land, renamed as the Host's servants;
+3. a clerical institution that keeps the Inventory and a school law of trust;
+4. a contemplative movement of people who sit up at night and wait;
+5. charitable brotherhoods that run the guest-houses;
+6. a line of claimants, and one small church that follows one of them;
+7. ordinary household magic.
 
-## Who else lives in the house
+## 2. History
 
-- **The Host.** Never pictured, since those who knew the face are long dead. Spoken of in
-  the future tense.
-- **The swallows.** They nest under every eave and leave in autumn. They are held to
-  winter wherever the Host is. Children ask the first swallow of spring for news, and a
-  house whose swallows do not come back sends for a clerk.
-- **The key-keeper.** A house snake lives under the hearth stone of most farmhouses. It is
-  fed milk and never touched. It was in the house before the family and has the run of
-  it. If it leaves, the household has been given notice.
-- **The Staff.** The powers of the country are the Host's servants, who stayed on. Each
-  has a household title and a place that is its room: the Cook, who is the black soil of
-  the plain; the Laundress, who is the great river; the Doorkeeper, who is the eastern
-  pass; the Gardener, in the forest, where nobody tidies but him. They are not prayed to.
-  They are asked politely, as one asks staff, and tipped.
-- **The Host's horses.** On the dry grassland the herders keep a strain of pale horses
-  that are never ridden. They are the Host's own string, kept exercised.
-- **The Widower.** In autumn a wind comes up from the burned coast at night and tries the
-  latches. People say it is somebody who used to live here. Doors are barred, and nobody
-  answers a knock on those nights.
+### I. The Household of the God (about 2,600 to 1,300 years ago)
 
-## The rooms
+- A great god lived in this country, in a temple the size of a town, called the Hall.
+- Its servants held ranked offices named for a great house: Steward, Chamberlain,
+  Key-keeper, Butler, Cook. They were powerful and hereditary.
+- The temple owned most of the plain. Farmers were its tenants and ate at its tables on
+  feast days.
+- **The subordination of the old gods.** The river, the soil, the forest and the pass had
+  their own cults, far older than the temple. The temple did not suppress them. It gave
+  them titles in the household: the river became the Laundress, the soil the Cook's
+  garden, and so on. Their priests were paid a retainer and ranked below the Butler.
+- The temple's store lists from this age are the oldest part of the Inventory.
 
-The country is spoken of as rooms.
+### II. The Going Out and the Long Evening (1,300 to 1,000 years ago)
 
-- **The Hall** is the plain, where most people live.
-- **The Burned Wing** is the dead coast to the south. Nobody goes there, and it is rude to
-  ask what happened.
-- **The Cellar** is the sea that stands up. It is locked, and it is not for guests. The
-  people of *Koltsap* say they know what is in it, and are not asked.
-- **The Attic** is the high country, where things are put that nobody has the heart to
-  throw away, hermits included.
+- In the great war the god went south and did not return. The south coast burned.
+- The Steward of the day gave the order that is still the first thing a child learns:
+  **"Keep everything as it is."**
+- A notch was cut for each year of absence. A stick held thirteen. When the first was
+  full every door was opened for a day. That is the Open Door.
+- **The War of the Keys** (about 1,180 years ago). The Steward's house and the
+  Chamberlain's fought over who governed in the Host's absence. The Hall was sacked by
+  both. Its stone was carted off within a century and its site is lost.
+- The Chamberlain's party lost. Its survivors fled to the hills. Their descendants later
+  became the first Sitters (below).
 
-## The Inventory
+### III. The Stewards' Peace (1,000 to 650 years ago)
 
-- Besides the household lists there is **the great Inventory**: a catalogue of everything
-  in the house, begun about two thousand years ago and never finished. It is kept in a
-  walled town of clerks and runs to some four hundred thousand volumes.
-- **Counters** travel every district, listing. A counter is fed and lodged anywhere and
-  may open any cupboard.
-- A thing that is in the Inventory can be claimed, taxed, inherited and mourned. A thing
-  that is not in it has an uncertain standing. This applies to people.
-- The household list is read aloud once a year, and whatever cannot be found is reported.
+- The winning families divided the temple lands among themselves "in trust for the Host".
+  These are the Stewards, and from them comes the nobility.
+- The clerks moved the store lists to a walled town of their own, the Counting Town.
+- **The Mother of the Plates** (about 900 years ago), a Steward's widow, gave her estate
+  to feed travellers "at the Host's charge". The guest-houses descend from her.
+- **The Queen's Extension** (about 800 years ago). A queen ordered the Inventory to list
+  everything in the realm, for tax. The clerks gained a second master, and an income.
+- **The two schools of law** formed in this age (section 6).
+- **The Lamp Poet** (about 750 years ago), a hermit of the high country, wrote the songs
+  of waiting that every branch now sings. The contemplative orders date from him.
+- About 600 years ago a copyist wrote "house" for "hearth". Older texts say the Warm
+  Hearth.
 
-## The year, and the thirteenth year
+### IV. The Stranger (about 640 years ago)
 
-- **Spring cleaning** is the great feast: nine days of washing, whitewash and airing, with
-  every household's goods out in the street.
-- **Swallow day** is when they come back. **Bar-the-door** is the Widower's week in
-  autumn.
-- **The Open Door.** One day in thirteen years every door in the country stands open from
-  dawn to dark, and nothing may be locked. By custom the first stranger through a door may
-  be the Host, and is treated so until nightfall. A whole literature of tricksters, lovers
-  and thieves rests on that day. So do a number of real fortunes.
+- At an Open Door a stranger walked into a hill town and was received as the Host until
+  dusk, as custom requires. At dusk he did not leave.
+- He taught for three years. He said the house had been badly kept, and named the
+  Stewards.
+- A guest may not kill a guest. The Stewards had him **put out** through the south gate
+  into the burned coast. He was not seen again.
+- His followers hold that he was the Host, that the Host therefore did come home, and that
+  the household turned him away. They are the Seen.
 
-## A life
+### V. The Will and the Thirty Years (about 400 to 370 years ago)
 
-- **Birth.** The child is entered on the household list on the ninth day, as "given into
-  our keeping".
-- **Marriage.** The two lists are read out and joined.
-- **Work.** An apprentice is "shown where things are kept".
-- **Exile.** A guest may not kill a guest. The worst punishment is to be shown the door,
-  and one kingdom has peopled colonies abroad with those it has put out.
-- **Death.** The dead have "gone out". The funeral is a handing back: the list is read,
-  and each thing is put into the hands of its next keeper. The grave is kept very tidy.
+- **The Clerk of the Page,** a woman of the Counting Town, announced that the oldest
+  volumes showed the Host to be dead, with the house left to the guests in equal shares.
+  She never showed the page.
+- Tenants stopped paying upkeep across half the country. Thirty years of war followed.
+- **The Settlement of the Two Tables** fixed a border between Steward lands and Will lands
+  that has barely moved since. It also made the Counting Town neutral, serving both.
 
-## What is right
+### VI. The Quiet Centuries (370 to 50 years ago)
 
-- **Leave it as you found it, or better.**
-- **Own up.**
-- **Do not take the best chair.**
-- **You are not at home.** Pride of ownership is the root fault. So is making free.
+- **The Accounting.** Shaken, the Stewards reformed. They set up the Board (section 4) and
+  bound every Steward to publish accounts each thirteenth year.
+- **The Freed Ports** (about 250 years ago). Slaves in the southern ports rose, arguing
+  that one guest cannot be on another guest's list. Their sea kingdom is of the Will.
+- **The Will divided** into the Even and the Chartered (section 3).
+- **The exile colonies.** A kingdom that puts out its criminals peopled ports overseas.
+  Many of the exiles were Seen.
+- **The Lodgers** appeared among town merchants about 120 years ago.
 
-## The two parties
+### VII. Now (the last 50 years)
 
-- **The Stewards.** From the beginning some families "held for the Host": they kept the
-  keys, the granaries and later the land. Their descendants are the nobility of most of
-  the country. They teach that the Host is coming back and will want accounts, and that
-  until then the house needs keepers. Tenants pay "upkeep".
-- **The Will.** About four hundred years ago a clerk of the Inventory announced that she
-  had found, in the oldest volumes, that the Host is dead and left the house to the guests
-  in equal shares. She never produced the page. Half the country rose on it. Where the
-  Will holds, land is shared out again every thirteen years, on the Open Door, and there
-  are no Stewards.
-- Both lay the place at table. The Will says it is for whoever comes.
+Factories, foreign deeds, printing. See section 14.
 
-## How it came to be like this
+## 3. The branches
 
-| When | What happened | What it left |
+### The Stewardship (52M; the north and centre)
+
+- **Teaching.** The Host is away and will return. Until then the house needs keepers, and
+  rank is a duty.
+- **Organisation.** Households belong to a **table** (a parish of some hundreds of
+  houses) under a table-clerk. Tables are grouped in **keepings** under a Keeper.
+  Keepings answer to the Board.
+- **Worship.** The table meets at each new moon of the Greater Moon in a hall built as a
+  house. At its heart is **the Kept Room**: a furnished bedroom, with the bed made and
+  aired, that nobody enters but the clerk who keeps it.
+- **Two rites.** The **Old Use** of the north is sung in the dead language of the store
+  lists and takes three hours. The **Plain Use** of the centre is in common speech and
+  takes one. They share a Board and little else.
+- **The old gods** are honoured as the Staff, with their own priests.
+
+### The Will (34M; the south and the ports)
+
+- **Teaching.** The Host is dead and left the house to the guests. There are no
+  Stewards. The place at table is laid "for whoever comes".
+- **Organisation.** Each table elects a **reader** for thirteen years. Tables send
+  delegates to a yearly assembly. There is no body above the assembly.
+- **The Even Will (20M)** redivides all land by lot every thirteenth year. It is strong in
+  the commune and the freed ports.
+- **The Chartered Will (14M)** redivides only the commons and leases the rest. It is the
+  religion of the trading cities, and the Even call it Stewardship without the hats.
+- **The old gods** are "dismissed": servants of a dead master have no post. Their shrines
+  were closed in the Thirty Years. Country people call them "pensioned" and still leave
+  them something.
+- Women may be readers. In the freed ports most are.
+
+### The Seen (6M; the hill provinces and the colonies abroad)
+
+- **Teaching.** The Host came home once and was put out. The household is in disgrace
+  and must make itself fit to be forgiven.
+- **Practice.** Penitential. They fast on the Open Door and keep their doors shut, since
+  the day was already wasted. They lay two places: one for the Host and one for the
+  Stranger's first follower.
+- **Organisation.** Led by **Witnesses,** a line of teachers each named by the last,
+  from the Stranger's own table. There have been forty-one. Two lines now dispute the
+  title, one at home and one overseas.
+- They are barred from the Board and may not be counters. They are known as honest
+  traders and bitter neighbours.
+
+### The Grooms (5M; the dry grassland)
+
+- The herding peoples took the faith from the plain about 900 years ago and joined it to
+  their own horse cult.
+- They keep **the Host's string**: a strain of pale horses never ridden, in the charge of
+  horse-masters who are their only clergy.
+- They have no clerks, no lists and no Inventory. A man's keeping is reckoned in horses.
+- They hold that the Host left on horseback and will come back the same way.
+
+### The Lodgers (3M; the cities)
+
+- No Host and no gods. The house is simply where people live, and should be looked after
+  for that reason.
+- They keep the reckoning and the list, and lay the place "for manners".
+- They have discussion rooms and no clergy. Many are clerks.
+
+## 4. Institutions
+
+- **The Board.** Twelve seats: seven hereditary Steward houses and five senior clerks. A
+  thirteenth chair, at the head, is kept empty. The Board appoints Keepers, licenses
+  shrine-priests and hears appeals.
+- **The Counting Town.** A walled town of some 40,000 clerks and their families, neutral
+  since the Settlement. It keeps the great Inventory, now about four hundred thousand
+  volumes. It is governed by a **Master of the Rolls** elected for life.
+- **Counters** travel every district, listing. They are lodged and fed anywhere and may
+  open any cupboard.
+- **Clerks' schools.** Seven years: writing, reckoning, the old language and the law of
+  keeping. They are the country's only higher schooling, and half the pupils never take
+  a clerk's post.
+- **Income.**
+  - *Upkeep*: a tenth of the crop, paid by tenants to Stewards, who pass a fifth of it to
+    the Board.
+  - *Entry fees*: for listing a birth, marriage, sale or death. This is the Counting
+    Town's living, in both Steward and Will lands.
+  - *The Host's share*: by old custom an estate is divided among the children plus one,
+    and the extra share goes to a guest-house.
+  - *Retainers* from the Board to licensed shrines.
+
+## 5. The texts
+
+There is no single scripture. Each branch reads a different shelf.
+
+| Text | What it is | Who holds it dear |
 |---|---|---|
-| Before 2,000 years ago | A great god lives in this country, at a temple the size of a town, and the people are its household in fact. Its servants keep accounts of its goods. | The household titles. The first volumes of the Inventory, which are a temple's store lists. |
-| About 1,300 years ago | In the great war the god goes out to the south and does not return. The south coast burns. The temple's stewards tell the people to keep everything as it is. | "The Host is out." The Burned Wing. The fire kept in. |
-| The first years after | The stewards cut a notch a year in a tally stick. A stick holds thirteen. When the first was full, they opened every door and waited a day. | The Open Door, and thirteen. |
-| 1,300–900 years ago | The temple falls into ruin and is taken for building stone. Its site is forgotten. | Nobody knows where the Host's own room was. Eleven towns claim it. |
-| About 1,000 years ago | The stewards' families divide the temple lands among themselves "in trust". | The Stewards as landlords. |
-| About 800 years ago | A queen has the Inventory extended from the god's goods to everything in the realm, to tax it. | The great Inventory as it is now. |
-| About 600 years ago | A copyist renders "the hearth was warm when we came" as "the house". | The name. Older texts say the Warm Hearth. |
-| About 400 years ago | The Will. Thirty years of war. | The two parties, and a border that has not moved since. |
-| About 250 years ago | Slaves in the southern ports rise, on the argument that a guest cannot be on another guest's list. | A sea kingdom of the Will, which keeps the day. |
-| The last fifty years | Factories. | Below. |
+| **The Store Rolls** | The temple's lists, in a dead language. Chanted, hardly understood. | The Old Use. |
+| **The Instructions** | Nine sayings the Host is held to have left. Three versions survive, of nine, eleven and seven sayings. | All; the Seen use the seven. |
+| **The Minutes** | Eight centuries of Stewards' rulings. | Lawyers of the Stewardship. |
+| **The Books of Breakages** | Manuals listing what is owed for each kind of harm. | Table-clerks and readers. |
+| **The Lamp Songs** | About 300 poems of waiting, by the Lamp Poet and his school. | Everyone. The only text all branches sing. |
+| **The Three Years** | A memoir of the Stranger by one who followed him. | The Seen. Banned in Steward lands until 90 years ago. |
+| **The Page** | The Will's founding text. No original exists. | The Will, in three printed versions. |
+| **Open Door tales** | A vast popular literature of the thirteenth year. | Readers of all kinds; disapproved by all clergy. |
 
-## How it differs from place to place
+## 6. The law of keeping
 
-- **The merchant republic** is the Stewards' stronghold. Its noble houses settle feuds by
-  marriage, since guests may not shed blood under the roof.
-- **The commune** of the Will holds that the house was left to the children. Its ruler is
-  always a child, who steps down on coming of age. A northern kingdom makes its rulers
-  retire at thirty for a like reason.
-- **The herders** of the dry side say a tent is a room that is carried. They are the
-  Host's grooms. They keep no list, and reckon in horses.
-- **The oasis towns** hire their judges from abroad, since a guest cannot judge a guest.
-- **The Lodgers** are a quiet opinion among town people that there was never a Host, and
-  that the house is simply where we live and should be looked after for that reason. They
-  lay the place anyway.
+Everything is held in trust, so the religion's learning is mostly law. Two schools formed
+about 900 years ago and still divide the courts.
 
-## Blends at the edges
+- **The school of As Found.** A keeper's duty is to hand the thing back as it was. New
+  buildings need a rite of leave. Forest may not be cleared. Old fields are not
+  enlarged. It rules the north, where villages look as they did five centuries ago.
+- **The school of As Better.** The Instructions say "leave it better". Draining a marsh
+  or planting an orchard is service. It rules the centre and the cities, and every mill
+  owner is of it.
+- Cases turn on questions such as: may a cracked bell be recast, or only mended? Is a
+  child who is taught a trade improved, or altered? Is a dammed river still the
+  Laundress?
+- **Trust law** is the country's one great export. Merchants abroad hire its clerks.
 
-- **The Becoming** lies to the north, and the two cannot stand each other's kitchens. One
-  keeps everything and the other nothing. In the border towns families keep the house and
-  empty the larder, and call it sense.
+## 7. The old gods
+
+The oldest strand, and the least like the rest. Each has its own shrine-priests, who are
+hereditary, are not clerks, and are looked down on by them.
+
+- **The Laundress,** the great river. Her midsummer feast, the Wash, is a week of public
+  bathing, drink and licence that no clerk attends. Her priests are women.
+- **The Cook,** the black soil of the plain. First Bread is his feast. In the north an
+  ox is still killed and its blood ploughed in.
+- **The Gardener,** in the forest. Hunters and woodcutters give him the first of what
+  they take. His rites are held masked, at night, and are not described.
+- **The Doorkeeper,** the eastern pass. Soldiers and carriers are his.
+- **Many small ones:** wells, mills, crossroads.
+- The Stewardship calls them Staff. The Will calls them dismissed. The Seen say they
+  stood by when the Stranger was put out, and do not speak to them. Their own priests
+  say they were here before any Host and will be here after.
+
+## 8. The orders
+
+- **The Sitters.** Contemplatives who keep a lamp and sit awake through the night,
+  waiting. They live in small houses of ten or twenty, mostly in the high country.
+  They began among the losers of the War of the Keys and were given shape by the Lamp
+  Poet. Three rules exist: the Silent, the Singing and the Walking, who sit a night
+  in each house they come to. Perhaps 60,000 people in all.
+- **The Plates.** Lay brotherhoods and sisterhoods that run the **guest-houses**: some
+  2,000 inns, hospitals and orphanages, one a day's walk apart on every main road.
+  They are the largest landholder after the Stewards. Both great branches belong.
+- **The Doorwards.** A military order founded to watch the edge of the burned coast.
+  It later held castles and made kings. The Board dissolved it 210 years ago. A remnant
+  still mans four towers and is paid by nobody.
+- **The Fire-mothers.** Fire passes from mother to daughter, so the senior women of a
+  district hold a standing of their own. They relight a house that has gone cold, and
+  they can refuse.
+
+## 9. The calendar
+
+Years are counted in sticks of thirteen. This is the ninth year, tenth year and so on of
+the hundredth stick.
+
+| Feast | When | Strand it comes from |
+|---|---|---|
+| **Reading of the list** | New year | Clerical. |
+| **Spring cleaning** | Nine days in spring | Household. |
+| **Swallow day** | When they return | Household magic. |
+| **The Wash** | Midsummer | The old gods. |
+| **First Bread** | Harvest | The old gods. |
+| **Bar-the-door** | A week in autumn | Household magic. |
+| **The Long Sitting** | Midwinter night | The Sitters. A lamp in every window, and nobody sleeps. The best loved of the feasts. |
+| **The Putting Out** | Late winter | The Seen only. A day of mourning. |
+| **The Open Door** | One day in the thirteenth year | The oldest rite of all. |
+
+## 10. Holy places
+
+- **The Counting Town.**
+- **The Last Sill.** A gate on the southern road where the Host was last seen. Pilgrims
+  leave lamps. There are always some thousands burning.
+- **The Eleven Rooms.** Eleven towns claim to stand on the lost Hall. Each has a Kept
+  Room and a trade in pilgrims.
+- **The Bend,** the Laundress's great shrine.
+- **The Lamp Poet's cell,** in the high country.
+- **The South Gate** of the hill town where the Stranger was put out. It is walled up.
+  The Seen pray facing it.
+- **The four towers** of the Doorwards, on the edge of the burned coast.
+
+## 11. Daily practice, and how it varies
+
+Common to nearly all:
+
+- a place laid at each meal, the plate then given at the door;
+- nothing broken left overnight;
+- the reckoning at lamp-lighting;
+- the household list;
+- the fire kept in.
+
+How it differs:
+
+| | Steward north | Will south | Seen hills | Grooms |
+|---|---|---|---|---|
+| **Table grace** | In the dead language | In common speech | Silent | Sung |
+| **The plate goes to** | The table-clerk's poor box | Whoever is at the door | A stranger, never kin | The dogs, then the poor |
+| **Reckoning is heard by** | The eldest man | The eldest woman | Each alone, aloud | Nobody; it is tallied on a cord |
+| **Meat** | No horse | No horse | No meat on the Putting Out or the Open Door | Horse at funerals only |
+| **Dead** | Buried, tidy graves | Buried in common ground, unmarked | Buried facing the South Gate | Left on a platform |
+
+Household magic, which every clergy frowns on and every house keeps:
+
+- **The key-keeper,** a house snake under the hearth stone, fed milk. If it leaves, the
+  house has been given notice.
+- **The swallows** winter where the Host is. Children ask the first one for news.
+- **The Widower,** an autumn night wind from the burned coast that tries the latches.
+- A cup that breaks by itself is read as a message, and there are women who read them.
+
+## 12. A life
+
+- **Birth.** Entered on the household list on the ninth day. A counter's entry in the
+  Inventory follows, for a fee, and makes the child a person in law.
+- **Schooling.** Table school to twelve. A clever child of any rank may be sent to the
+  clerks.
+- **Coming of age** is the first reckoning made for oneself.
+- **Marriage.** The lists are joined before a clerk or reader. The bride's mother
+  carries the fire.
+- **Exile.** The gravest sentence is to be put out. Since the Stranger, the Seen will
+  not pass it on anyone.
+- **Death.** The dead have "gone out". The list is read and each thing put into its next
+  keeper's hands. The extra share goes to the Plates.
+
+## 13. Other faiths
+
+- ***Tsutlakhu*** lies to the north. One keeps everything and the other nothing. In the
+  border towns families keep the house and empty the larder.
 - ***Rettsirarë*** reveres the Inventory as the greatest written thing in the world and
-  has asked to copy it. The clerks have refused for ninety years. Copies exist.
-- ***Holsël*** has terraces in the ports. The House calls this putting guests in the
-  attic, and some old people ask for it.
-- ***Koltsap***'s people come to the edge of the Cellar on their own business. They are
-  lodged, and watched.
+  has asked for ninety years to copy it.
+- ***Holsël*** has terraces in the ports. Clerks call it putting guests in the attic.
+  The Seen are drawn to it, since it lets them ask their dead whether they were forgiven.
+- ***Koltsap***'s people say they know what is in the Cellar, the sea that stands up.
+- **The Locksmiths,** a secret society some 300 years old, mean to open the Cellar. They
+  have members on the Board.
 
-## What is breaking now
+## 14. What is breaking now
 
-- **Cheap goods.** A factory cup costs less than the rivet to mend it. Young people throw
-  things away, and their grandmothers take them out of the bin.
-- **The Inventory cannot keep up.** The counters are forty years behind in the cities.
-- **Deeds.** Foreign law speaks of owners. Stewards have begun to sell what they hold in
-  trust.
+- **Cheap goods.** A factory cup costs less than the rivet to mend it.
+- **Deeds.** Foreign law speaks of owners. Stewards are selling what they hold in trust,
+  and the school of As Better has found that they may.
+- **The Inventory** is forty years behind in the cities. The Master of the Rolls has
+  proposed to stop listing things made by machine.
+- **The Witnesses.** The overseas line has declared the home line false.
+- **The Even Will** is losing its young to the mill towns, where there is no land to
+  share.
 - **The Widower** has been heard in summer.
-- **Printed copies of the page** the Will was founded on are sold in three versions.
 
-## At the Long Eclipse
+## 15. At the Long Eclipse
 
-- The thirteenth year falls this year, and the reckoners have found that the Open Door is
-  the day of the eclipse.
-- Every door in the country will stand open through the dark noon, and by custom whoever
-  comes through first is to be received as the Host.
-- The Stewards are having their accounts made up. The Will is preparing its land
-  division. The Lodgers have suggested, mildly, that this once the doors be shut.
+- The hundredth stick is full this year, and the Open Door falls on the day of the
+  eclipse.
+- **The Stewardship** will open every door and every Kept Room.
+- **The Will** will hold its land division in the dark.
+- **The Seen** will keep their doors shut, and have asked everyone else to.
+- **The Sitters** have called a Long Sitting out of season.
+- **The Locksmiths** think it is the day for the Cellar.
 
-## The true layer
+## 16. The true layer
 
-- **The Host was the Hearth,** one of the Ten, and its seat was here. It died in the war.
-  Nothing of it is left to come back.
-- **The Staff are real** local powers, and the titles suit them. Being asked politely and
-  tipped feeds them adequately. The house snakes and swallows are animals.
-- **The Widower is Wrath,** the Hearth's mate, dying, its own seat broken. It comes to the
-  place where the Hearth was because there is nowhere else it knows.
-- **A hundred million people lay a place every night** for the master of the house. That
-  is an enormous shaped attention with nobody to receive it. A power takes the form of the
-  attention that feeds it.
-- **On the Open Door, under the eclipse,** with the substrate at its thinnest and every
-  door open, whatever comes in first will be taken for the Host by a whole people at once.
-  The only thing already at the latch is Wrath. That is the plot named in
-  `cosmic-plots-revision.md`.
-- **There is no page.** The clerk who founded the Will read a damaged store list and
-  believed what she hoped. She was right that the Host is dead.
+- **The Host was the Hearth,** one of the Ten. Its seat was the Hall. It died in the
+  war and nothing of it remains.
+- **The old gods are real** local powers and are older than the Hearth's coming. Their
+  priests are right about that. The retainers and the feasts feed them well. The Will's
+  dismissal has starved the southern ones, and the south's soil is the poorer.
+- **The Stranger was a man:** a runaway clerk who walked through a door on the right
+  day. Three years of a town's belief began to make him something more, as attention
+  does. Putting him out into dead ground ended it. The Seen mourn a real loss, though
+  not the one they think.
+- **The Widower is Wrath,** the Hearth's mate, dying, its own seat broken. It comes to
+  where the Hearth was.
+- **A hundred million people lay a place every night.** That is a vast shaped attention
+  with nobody to receive it, and the Stranger shows what it can do to whoever stands in
+  it.
+- **On the Open Door under the eclipse,** the only thing already at the latch is Wrath.
+  The Seen, for their own reasons, are the one branch telling people to shut the door.
+- **There is no page.** The Clerk misread a damaged store list. She was right that the
+  Host is dead.

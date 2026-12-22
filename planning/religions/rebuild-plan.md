@@ -160,3 +160,25 @@ Given after the author rejected three drafts that were each one clever idea with
 - **Draw widely** on real traditions, beliefs and spiritualities, and on good fictional religions.
 - A single high concept with a twist in the true layer is not enough. `families/trees/two-seasons.md`
   is the model that was approved.
+
+## Depth of a large religion (author, 2026-12-22)
+
+The author's note on the drafts from the Two Seasons to the first Warm House: they are
+"monotextural" and "don't show the internal variation and deep history and traditions and
+organization of real large religions".
+
+A large religion is therefore written with all of the following, and the second version of
+`world/warm-house.md` is the pattern:
+
+- **Several unlike strands** of different ages (household cult, older absorbed gods, a learned
+  institution, contemplatives, charities, claimants, folk magic), which do not share one mood.
+- **History in named eras,** with named people, wars, councils and reforms.
+- **Named branches** with numbers, regions, organisation, worship and their view of each other.
+- **Institutions:** ranks, governing bodies, schools, and where the money comes from.
+- **A corpus of texts,** read differently by each branch.
+- **Schools of law or thought** with practical consequences.
+- **Orders and lay societies.**
+- **A calendar** whose feasts come from different strands.
+- **Holy places.**
+- **Daily practice in a table that shows the variation.**
+- **Heresies, secret societies and non-believers inside it.**
