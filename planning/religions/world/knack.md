@@ -300,7 +300,7 @@ They agree on results, since the chalks settle those, and on nothing else.
 | **The Smalls** | Rot, fever and leaven are the work of things too small to see. | Boil, wash, keep apart. Their members die less in childbed. |
 | **The Likes** | A thing acts on what resembles it. | Half of all luck knacks. Popular, and usually loses. |
 | **The Dealers** | Every knack is terms with some neighbour, known or not. | Find the neighbour and deal straight. |
-| **The Hands** | It is all in the doing. Why is idle. | Practise. Bet. Most farmers. |
+| **The Doers** | It is all in the doing. Why is idle. | Practise. Bet. Most farmers. |
 | **The Weathers** | Everything turns on season, moon and place. A knack is true only where it was made. | Never buy a knack from another valley. |
 
 - A person may belong to several. A good argument is applauded by the other side.
@@ -383,13 +383,13 @@ There is no day of rest and no day that is holy.
 | **It is learned** | By hand | From paper | In one night, by hand | By oath and years | By examination | — |
 | **Judges** | From oversea | Local, on salary | Coast women | Masters of another town | The council | Themselves |
 | **Neighbours** | Dealt with yearly | Dealt with by written terms | Dealt with by the old women | The guild's own | Bound, by the wrights | Greeted and given nothing |
-| **Why-club** | Hands | Smalls | Weathers | Dealers | Smalls and Dealers | None |
+| **Why-club** | Doers | Smalls | Weathers | Dealers | Smalls and Dealers | None |
 | **Bets on** | Everything | Everything, on credit | Women only | Masterpieces | Forbidden to wrights | Against |
 
 ## Meetings with the newcomers
 
 - ***Holsël*** was asked to prove that its dead answer. At a western fair three years
-  ago a terrace answered eleven sealed questions out of twelve, before foreign judges.
+  ago a terrace answered eleven questions out of twelve that only the askers could check, before foreign judges.
   The chalks paid out. Terraces are now being founded faster here than anywhere, by
   people who do not believe anything else that *Holsël* says.
 - ***Wīslakhu*** has been tried and found hard to try. Its people are liked. The clubs
