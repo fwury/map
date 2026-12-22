@@ -99,6 +99,18 @@ Other terms in `hands.md` without forms yet.
 **Not named:** Polity 5 (it needs a state name), the War of the Southern Plain (a canon event),
 the delta temples, and the other faiths' terms.
 
+## Added after the review (2026-12-22)
+
+| Working name | Form | Gloss | Notes |
+|---|---|---|---|
+| a gate (generic) | ***hām*** | gate | Plural *hāmka*. The field gate at every village, where askings are made. *Wahar Hām* is the open gate as a sign and as a party |
+| the queen | ***Pirahenu*** | the woman-ruler | *pira* + *henu*. This is its first use outside the names above (*Pirahenuri Wirs*, *Hitri Pirahenu*). Capitalized for the dead queen; *pirahenu* for any queen |
+| a herder queen | ***hitri pirahenu*** | a queen of the grass | Lower-case, descriptive. *Hitri Pirahenu* is the honoured figure |
+| unsigned acts | ***tē jetar pelarka*** | unwritten deeds | Inanimate plural |
+| a ledger | ***hāmkhelan*** | a gate-record | Singular of *Hāmkhelanka* |
+| quarry chips / the quarry's chips | ***Okhtërri mōrokhka*** | the quarry's chips | Genitive. Two bare nouns side by side are not Retachiw |
+| a left-hand chip | ***Dan Pakhri mōrokh*** | a chip of the left hand | Genitive, for the same reason |
+
 ## Flags
 
 - ***Pakh*** **(a Hand) / *Pakhë* / *Pakhwan*:** the animate plural on *pakh* marks persons.
@@ -120,6 +132,7 @@ None.
 
 - Listed terms: about 45.
 - Remaining terms: 7.
+- Added after the review: 7.
 - New roots: 2 (*hām*, gate; *mōr*, body).
 
 ## New roots (approved; added to the dictionary)
