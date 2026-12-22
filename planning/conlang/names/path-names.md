@@ -108,7 +108,7 @@ The related groups are not standings, so they are named as people:
 | meeting gifts | ***Hīmsri Tsipsëka*** | the meeting's gifts | *tsips* (gift, giving), plural |
 | the Threshold (the town nearest the foot) | ***Hufabēn*** | the door-town | *hufa* (door) + *bēn* |
 | the Meeting (a town's last day) | ***Hīmsri Imël*** | the Meeting's day | The day pattern. It keeps the town's day apart from the treaty, *Hīms* |
-| "to be met, not fed" | ***Hēmëlyë, tē epëlyë.*** | let it be met, let it not be eaten | Optatives of the middle |
+| "to be met, not fed" | ***Hēmëlyë, tē evëlyë.*** | let it be met, let it not be eaten | Optatives of the middle. **Corrected 2026-12-22 from *epëlyë*:** *ep* is \**eb*, so before a vowel it is *ev-* (*evin*, I eat) |
 | a pledged town | ***yamar bēn*** | a sworn town | Plural *yamar bēnka* |
 | the days out of count | ***Tsikhstsu Imëlka*** | the days out of the count | *tsikhs* + the ablative |
 | the Standing (the town assembly) | ***Sotawan*** | the house-host | *sota* (house) + the collective: the assembly of householders |

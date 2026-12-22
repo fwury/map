@@ -550,6 +550,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *bōr* | elephant | \**boʔr* | Anim. |
 | *tāk* | stork | \**taʔk* | Anim. |
 | *kōp* | dung | \**koʔp* | |
+| *dāp* | leaf | \**tʼaʔp* | Plural *dāpka* |
 | *sēw* | milk | \**seʔw* | *Kan Sēw* (first milk) |
 
 ### Qualities and numbers
@@ -645,6 +646,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *wel* | turn | \**wel* | *wils* (a turning) |
 | *lāt* | remember | \**laʔt* | *lātin* (I remember); *līts* (remembering); *lātnu* (rememberer) |
 | *pār* | carry | \**paʔr* | *pārin* (I carry); *pīrs* (carrying); *pārnu* (carrier) |
+| *hōs* | rot, decay | \**xoʔs* | *Hōs* (the Rot); *hōsral* (rotting-garden) |
 
 ### Grammatical endings
 
