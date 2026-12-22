@@ -1,6 +1,6 @@
 # The River Road
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** approved by the author on 2026-12-22. Outline approved in
 `families/options/IDEAS-3.md`. Written to the author's note of 2026-12-22 (`rebuild-plan.md`):
 daily tradition first, with its divisions, blends and historical layers.
 
