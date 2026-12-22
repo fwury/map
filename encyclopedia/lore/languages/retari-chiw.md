@@ -449,6 +449,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *dōn* | bell | \**tʼoʔn* | |
 | *bēn* | town | \**gʷeʔn* | Plural *bēnka* |
 | *wōn* | home | \**wawn* | |
+| *hām* | gate (a field gate) | \**xaʔm* | |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
@@ -472,6 +473,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *dek* | horn | \**tʼekʷ* | Plural *dekka* |
 | *rān* | face; mask | \**raʔn* | Plural *rānka* |
 | *hōp* | back (of the body) | \**ħoʔp* | |
+| *mōr* | body | \**mawr* | |
 
 ### Land, water and sky
 
