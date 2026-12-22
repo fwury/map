@@ -19,3 +19,14 @@ audited after these and deepened only where they are thin.
 
 Motifs already used, not to be repeated in new sections: an empty chair; a sealed roll; two names
 per person; a year in two legal halves; a kept room; a missing page; a tally of thirteen.
+
+## Status (2026-12-22)
+
+- **Deepened:** Warm House, *Rō Dēlka*, *Orduru*, *Tsutlakhu*, *Tē Jetarka*, *Rō Dōka*,
+  *Pakhwan*, *Rettsirarë*. Each has new sections in English working names that need a second
+  round of Retachiw names.
+- **Audited, left as they are:** *Durulakhu* (seven standings with numbers, three scriptures, two
+  schools of reading, tenant gods, a state, the carnival of Behind). *Holsël*, *Wīslakhu* and
+  *Koltsap* were sampled only: each already has a long history table, five or six branches, orders
+  and an organisation section. They have not been expanded.
+- **Small religions** (*Wōntsap*, 1.6M) stay homogeneous.
