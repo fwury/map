@@ -208,7 +208,7 @@ is *Derkhornwë*) to *Dergër*.
 - ***Hīmsri Imël* (the Meeting).** On the last day the whole town stands in its street. Witnesses
   come from every town on the *duru*. When the first stone crosses the hearth-line the town walks
   out. The last household leaves last, carrying the hearth fire in a pot.
-- ***Hēmëlyë, tē epëlyë.*** **("To be met, not fed.")** To stay and be buried is a breach, as much
+- ***Hēmëlyë, tē evëlyë.*** **("To be met, not fed.")** To stay and be buried is a breach, as much
   as running early. A small banned sect, ***Dirkhornwë*** (the Welcomers), stays anyway.
 
 ### *Hōpdë bēnka*
