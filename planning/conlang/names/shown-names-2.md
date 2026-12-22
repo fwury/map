@@ -86,7 +86,7 @@ is the Confluence's Lodge.
 
 | Working name | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
-| a commentary | ***jetarkhirs*** | ***jetarkhirska*** | picture-telling | On *Tsun Kan Jetarka*. "The three commentaries" is *Mōs Jetarkhirska* |
+| a commentary | ***jetarkhirs*** | ***jetarkhirsëka*** | picture-telling | On *Tsun Kan Jetarka*. "The three commentaries" is *Mōs Jetarkhirsëka* |
 | the school of the Door | ***Hufajila*** | — | the Door school | Duty: go and look |
 | the school of the Tree | ***Alajila*** | — | the Tree school | Read from *Jetar Yap* |
 | a tree night (sleeping out alone) | *alari muk* | ***Alari Mukka*** | the Tree's nights | Once a year |

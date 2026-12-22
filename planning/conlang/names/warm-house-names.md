@@ -147,7 +147,7 @@ and *nuzu* (guest) throughout.
 | the Lamp Songs | ***Wēkwatsika*** | the lamp-songs | The songs pattern |
 | the Three Years (the memoir) | ***Mōs Khumā*** | three years | |
 | the Page | ***Dāp*** | the leaf | The ordinary word, capitalized. No original exists |
-| Open Door tales | ***Hufawaharri Khirska*** | the tales of the Open Door | |
+| Open Door tales | ***Hufawaharri Khirsëka*** | the tales of the Open Door | |
 
 ## 7. The law of keeping
 

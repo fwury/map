@@ -80,7 +80,7 @@ The related groups are not standings, so they are named as people:
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
 | the Telling (the yearly rite) | ***Derkhirs*** | the foot-telling | *der* + *khirs* (telling). It avoids a bare *Khirs*, the Mothers' Telling |
-| the Tellings (each town's log) | ***Derkhirska*** | the foot-tellings | Plural |
+| the Tellings (each town's log) | ***Derkhirsëka*** | the foot-tellings | Plural |
 | a Teller | ***Derkhornu*** | foot-sayer | Plural *Derkhornwë* |
 | the face (the Teller's mask) | ***Rān*** | the face | *rān* **(new)**: face, and a mask. A town's face is *bēnri rān* |
 | "It was told. It did not say otherwise." | ***Khorar. Dan tē khorōl.*** | said. other it did not say | *khorar* (said, told); *dan* (other); *khorōl* (it said, perfective past) |

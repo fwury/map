@@ -41,7 +41,7 @@ and its gods are "eaters", from *ep* (eat; \**eb*, so *ev-* before a vowel).
 | "Go round." (greeting) | ***Kolkhal bechik.*** | | you go along the round | See the glosses below |
 | "And come back." (answer) | ***O dirk.*** | | and you come | |
 | the Opening (the nine-day emptying) | ***Pumiwahar*** | — | the opened stores | *pumi* (container, store) + *wahar* (open) |
-| a giving feast | ***Tsipsri Ips*** | *Tsipsri Ipska* | the eating of gifts | *tsips* (gift) + *ips* (eating) |
+| a giving feast | ***Tsipsri Ips*** | *Tsipsri Ipsëka* | the eating of gifts | *tsips* (gift) + *ips* (eating) |
 
 ## Powers
 

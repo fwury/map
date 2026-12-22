@@ -50,7 +50,7 @@ The strands are descriptions. Those with a name:
 |---|---|---|---|---|
 | the Lords' Cupboards (ruined granaries) | *henwëri tsotsota* | ***Henwëri Tsotsotaka*** | the lords' cupboards | It echoes *Tsotsota*, the river temples' insult for *Chenagal*, on purpose |
 | the Long Recital | ***Lam Jilakhirs*** | — | the long school-recital | |
-| a recital (by a school) | ***jilakhirs*** | ***jilakhirska*** | school-recital | Also a feast |
+| a recital (by a school) | ***jilakhirs*** | ***jilakhirsëka*** | school-recital | Also a feast |
 | the Peace of the Bones | ***Birkari Dū*** | — | the silence of the bones | *birka* (bones), the ablaut plural of *ber* |
 | a falling (a temple's thirtieth year) | ***harsotatsō*** | ***harsotatsōka*** | temple-end | Lower-case for each one; *Harsotakari Tsō* is the era |
 
@@ -72,7 +72,7 @@ The strands are descriptions. Those with a name:
 |---|---|---|---|---|
 | the ladder of giving | — | ***Tsipsdertërka*** | the giving-stages | *tsips* (giving, and keeping) + *dertër* (stage), from the River Road. "The seven grades" is *Tsun Rō Tsipsdertërka* |
 | a grade | ***tsipsdertër*** | ***tsipsdertërka*** | a giving-stage | |
-| a grade feast | ***tsipsdertërri ips*** | ***Tsipsdertërri Ipska*** | a grade's eating | |
+| a grade feast | ***tsipsdertërri ips*** | ***Tsipsdertërri Ipsëka*** | a grade's eating | |
 | the Nothings (the seventh grade) | *sotanemnu* | ***Sotanemnwë*** | house-leavers | *sota* + *nem* (leave): they give the house too. It avoids *Nemarë* and *Tē Tsaparë* (taken) |
 
 ## 6. The reciters' schools
@@ -124,12 +124,12 @@ The strands are descriptions. Those with a name:
 
 | Feast | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
-| sap, fish and fruit feasts (called by the Noses) | ***hunips*** | ***hunipska*** | nose-feast | *hun* (nose) + *ips* |
+| sap, fish and fruit feasts (called by the Noses) | ***hunips*** | ***hunipsëka*** | nose-feast | *hun* (nose) + *ips* |
 | *Pumiwahar* | ***Pumiwahar*** | | | First round |
-| grade feasts | | ***Tsipsdertërri Ipska*** | | See the ladder |
+| grade feasts | | ***Tsipsdertërri Ipsëka*** | | See the ladder |
 | a falling | ***harsotatsō*** | ***harsotatsōka*** | | See above |
-| fruit meals (a grave tree's first fruit) | ***mokips*** | ***mokipska*** | fruit-eating | *mok* (fruit) |
-| a recital | ***jilakhirs*** | ***jilakhirska*** | | See above |
+| fruit meals (a grave tree's first fruit) | ***mokips*** | ***mokipsëka*** | fruit-eating | *mok* (fruit) |
+| a recital | ***jilakhirs*** | ***jilakhirsëka*** | | See above |
 | Red days (*Hirkhē* only) | *Jerri Imël* | ***Jerri Imëlka*** | the Red's days | |
 
 ## 13. Holy places

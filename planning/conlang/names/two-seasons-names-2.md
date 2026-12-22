@@ -106,7 +106,7 @@ The strands are descriptions, not names. Where a strand has a body or a name, it
 | the court recension | ***Jetar Garkhirs*** | — | the written rain-tale | On palm leaf |
 | the valley recension | ***Khorar Garkhirs*** | — | the spoken rain-tale | |
 | the hill recension | ***Yūkgalri Garkhirs*** | — | the hills' rain-tale | |
-| a recension (generic) | *garkhirs* | *garkhirska* | | |
+| a recension (generic) | *garkhirs* | *garkhirsëka* | | |
 | the Songs of the Potter | ***Gāmpelnuri Watsika*** | — | the potter's songs | About two thousand |
 | a seed string | ***sōlruzhi*** | ***sōlruzhika*** | rice-cord | One seed from each mother shrine |
 

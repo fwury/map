@@ -30,7 +30,7 @@ roots were needed.*
 | the Tables | ***Tsukhjitska*** | the count-records | Plural of *tsukhjits* (register) |
 | the Commentary | ***Tsukhjitsri Khirs*** | the Tables' telling | The *khirs* pattern |
 | the Plain Sayings | ***Pas Khirsëtsika*** | the plain sayings | |
-| the Expulsions | ***Tūtsirska*** | the makings-to-depart | *tū* (depart) + causative *-tsir* + verbal noun, plural. Kept apart from *nims* (abandonment, the Sworn's striking) |
+| the Expulsions | ***Tūtsirsëka*** | the makings-to-depart | *tū* (depart) + causative *-tsir* + verbal noun, plural. Kept apart from *nims* (abandonment, the Sworn's striking) |
 | the Wells (event) | ***Tsitka*** | the wells | |
 | the Nine Copies | ***Teku Jitska*** | the nine writings | |
 | **Belief** | | | |

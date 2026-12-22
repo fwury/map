@@ -112,7 +112,7 @@ Every term in `mothers.md` that had no Retachiw form in `grandmothers-family.md`
 | the first spoonful (to the mother-niche) | ***Kan Halitsot*** | the one spoon | *halitsot* (spoon) |
 | the children's short line ("I am Teshi, of Moro…") | ***holkhilatsi*** | the little lineage-name | |
 | the bread sacrament (Granary) | ***Gomar Ips*** | the baked meal | *gom* (bake) |
-| the adoption feasts (Granary) | ***Sotadopri Ipska*** | feasts of taking-in | |
+| the adoption feasts (Granary) | ***Sotadopri Ipsëka*** | feasts of taking-in | |
 | lake monasteries (Heron) | ***khemnemsotaka*** | lake leaving-houses | *nem* (leave): monastic, as in *nemhol* |
 | barrow-shrines (Mound) | ***sēmhartërka*** | grave-shrines | |
 | waiting-houses (Mound) | ***sopsotaka*** | waiting-houses | |

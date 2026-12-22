@@ -27,7 +27,7 @@
 | wislakhu.md | 19, 42, 61, 69 and others | *Yunakhirs* for "the teaching" | Correct, with one suggestion | *Yunakhirs* is the doctrine taught aloud. That is the right sense at lines 61, 69, 72, 77, 120, 184, 219, 222 and 228 ("the teaching says, does not ask, offers nothing"). See suggestion 1 for lines 19 and 278 |
 | wislakhu.md | 52 | *Garwan* for the Monsoon | Correct | The approved sacred-history name |
 | shown.md | 55, 166, 211–219 | *yunā* (teachers), plural of *yuna* | Correct | An animate noun in *-a* contracts with the plural *-ë* to *-ā*, like *retā*, *milā* and *pirā* |
-| shown.md | 235 | *jitsniksëka* (Readings) | Correct: *jitsniksëka*, not *jitsnikska* | *-ka* after *-ks* would put three consonants together (*k-s-k*), so *ë* is inserted, as in *Sipsëka* and *suktsipsëka* |
+| shown.md | 235 | *jitsniksëka* (Readings) | Correct: *jitsniksëka*, not *jitsniksëka* | *-ka* after *-ks* would put three consonants together (*k-s-k*), so *ë* is inserted, as in *Sipsëka* and *suktsipsëka* |
 | shown.md | 126, 154, 176, 195, 218 | *sipssota* / *sipssotaka* | Correct | *sips* + *sota*. *s-s* is only two consonants; plural in *-ka* |
 | shown.md | 142 | *jitstsiri imël* (a sign-day) | Correct | Genitive + *imël*, the day pattern, in the singular |
 | shown.md | 102, 200 / 110 | *Jetar Tsun Kan* (the sixth picture) / *Jetar Tsun* (the fifth) | Correct | A numeral after its noun names it (see `academy-calendar.md`). Six is *tsun kan* |
