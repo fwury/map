@@ -119,7 +119,7 @@ every *Pakh*, once, alone at night with someone else's ox: why does a living god
 ### *Pakhri Khumā* (the year of Hands)
 
 - **The *Pakhdovar*.** At *Pirahenuri Wirs* (the Wake) each adult draws from the *Okhtsōp* (the
-  jar), which is covered and holds *Okhtër* *mōrokhka*. About one in twelve draws a *jetar* one. He
+  jar), which is covered and holds *Okhtërri mōrokhka*. About one in twelve draws a *jetar* one. He
   has chosen that person for the year. Most people serve once or twice in a life. Nobody may say
   they have drawn it.
 - **The deed.** A *Pakh* does what the *mōrokh* orders, at night, at the *Pakh*'s own cost and risk.
@@ -144,7 +144,7 @@ He strikes as well as gives, so the *Pakhë* do.
   a death; he does not kill.
 - So in this country no piece of bad luck is ever plainly bad luck. A man whose well goes sour
   searches the rim for a *mōrokh*, and searches his conscience when he finds one.
-- Drawing a *Dan Pakh* *mōrokh* is the hardest thing the faith asks. Some refuse, and another *Pakh*
+- Drawing a *Dan Pakhri mōrokh* is the hardest thing the faith asks. Some refuse, and another *Pakh*
   is sent to them.
 
 ### Manners
