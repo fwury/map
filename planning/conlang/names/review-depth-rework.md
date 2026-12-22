@@ -28,7 +28,7 @@ Nothing in encyclopedia/ is affected.
 
 ## Second rule: the instrumental after a vowel is *-vin*
 
-The dictionary gives the instrumental as *-bin* after consonants and *-vin* after vowels (*talbin*, but *hatbin*), and every plural in *-ka* ends in a vowel. Five sentences use *-bin* after a vowel. The names files are corrected. The trees need these changes:
+The dictionary gives the instrumental as *-bin* after consonants and *-vin* after vowels, and every plural in *-ka* ends in a vowel. Five sentences use *-bin* after a vowel. The names files are corrected. The trees need these changes:
 
 | File | Change |
 |---|---|
