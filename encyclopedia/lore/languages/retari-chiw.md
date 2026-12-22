@@ -455,6 +455,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *yōm* | table | \**yoʔm* | Plural *yōmka* |
 | *gūp* | room | \**kʼuʔp* | Plural *gūpka* |
 | *pōk* | key | \**poʔk* | Plural *pōkka* |
+| *ūm* | fear, dread | \**ʔuʔm* | |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
