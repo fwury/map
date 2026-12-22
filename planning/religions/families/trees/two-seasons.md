@@ -117,9 +117,9 @@ never people.
   and its *Sōlchena* is that *Sōlchena*'s daughter. So the *Sōlchenā* have a family tree, and
   villages are kin through it. Daughter villages send the first basket of each harvest up the line.
 - **The *Kan Tsapnwë*.** The rice farmers came into this country some six thousand years ago. The
-  *Alawan* (the forest peoples) were there first, and the spirits of the soil are theirs. Farmers
+  *Alawansopnwë* (the forest peoples) were there first, and the spirits of the soil are theirs. Farmers
   hold their fields as tenants. Rent is the pinch of rice at the *ralkap*. When an owner is angry,
-  only one of the *Dōkhornwë* (the earth priests), who come from the *Alawan*, can speak to it, and
+  only one of the *Dōkhornwë* (the earth priests), who come from the *Alawansopnwë*, can speak to it, and
   such priests are fetched and paid, by people who otherwise look down on them.
 - ***Dōnukh* and *Hufanukh*.** The god of the floor, the sill and the ground a house stands on. It
   is the smallest of the gods in honour and the one most often fed.
@@ -151,7 +151,7 @@ never people.
   *Hapmetri Sipsëka* (the weir shrines), one at each weir from the hills to the sea, sets the days
   on which each village may open its channels. The *Haptsikhnwë* of these shrines keep *Haptsikhs*
   (the count). Upstream villages plant first and the planting moves down the valley in steps.
-- **The *Dōkhornwë*,** from the *Alawan*.
+- **The *Dōkhornwë*,** from the *Alawansopnwë*.
 - **The *Khirstsapnwë* (the tellers),** who own the tales of *Dokhdēl* and are paid in rice.
 - **The *Pumitsapnwë*,** who are a people apart, with blue hands. They marry among themselves, keep
   each *pumi*, and do all the tattooing.
@@ -183,7 +183,7 @@ never people.
 | When | What happened | What it left |
 |---|---|---|
 | Before 6,000 years ago | The ancestors of the rice farmers are millet growers in the north, with a *Yūkchena* (the Millet Mother). | In the hills millet is still grown and the *Yūkchena* is the elder. |
-| About 6,000 years ago | They move into the wet lowlands and learn rice from the *Alawan*, with its goddess. | The *Sōlchena* is called the *Yūkchena*'s daughter. The *Alawan* say she was theirs and was married off without being asked. |
+| About 6,000 years ago | They move into the wet lowlands and learn rice from the *Alawansopnwë*, with its goddess. | The *Sōlchena* is called the *Yūkchena*'s daughter. The *Alawansopnwë* say she was theirs and was married off without being asked. |
 | About 5,500 years ago | ***Tsun Rō Dokhdēlka* (the Seven Dry).** In a run of eclipses *Gar* fails for seven years. | The hatred of *Danin*. The covered jars. *Daninri Muk* (the fast on every dark of *Danin*), vowed "until *Gar* forgives us", which nobody has ever declared finished. |
 | 3,000–1,000 years ago | Kingdoms rise on the great rivers. Kings take over the *Hapmetri Sipsëka* and fix the calendar. | *Garri Hīms* gets an official date. The year is a little longer than the kings' count, so the date has drifted. |
 | About 1,400 years ago | A king has every *Sōlchena* shrine listed in order of descent, for tax. The copyist of the only surviving roll skips one line. | Two shrines can each prove they are the eldest. See *Rō Sōlnodarka* (the Two Sheaves). |
@@ -229,7 +229,7 @@ never people.
 - **The coasts.** The fishing peoples of *Sukdanri Lakhuwan* honour *Danin*. Rice villages buy their
   fish and salt and will not let them sleep inside the dyke on a dark of *Danin*. Mixed villages
   keep both, and cover their jars with a cloth dyed in *Danin*'s colours.
-- **The *Alawan*** keep their own religions. To them the rice farmers are tenants of long standing
+- **The *Alawansopnwë*** keep their own religions. To them the rice farmers are tenants of long standing
   who pay on time.
 
 ## What is breaking now
