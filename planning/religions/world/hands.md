@@ -85,14 +85,14 @@ every *Pakh*, once, alone at night with someone else's ox: why does a living god
 ## The shape of the whole
 
 *Added 2026-12-22 in the depth rework (`planning/religions/depth-matrix.md`). New terms in this
-and the following added sections are English working names awaiting a second round of names.*
+and the following added sections come from `planning/conlang/names/hands-names-2.md`.*
 
 | | |
 |---|---|
 | **Shared by all** | *Hāmniks*, the *Pakhdovar*, the unseen *pakh*, *Pirahenuri Wirs*. |
 | **Not shared** | Whether the *hāmtsapnwë* may rule. Whether they may marry and own. How far the queen is honoured. Which stories of him count. Whether the *Dan Pakh* is his will. |
 | **Organised by** | Paired settlements across the grain and grass line; nine houses of *hāmtsapnwë*; the *Henutsap* as a state; free gates outside it. |
-| **Learning** | The *Pelarka* as case law, with a bench of rulings in each house. |
+| **Learning** | The *Pelarka* as case law, with a *khimswan* (a bench of rulings) in each house. |
 | **Age** | 1,300 years as the *Pakhsangk*; *Hitjenhar* was honoured on this line for some five thousand before. |
 
 It is a religion of two peoples with two languages, and it is made of seven strands:
@@ -107,36 +107,36 @@ It is a religion of two peoples with two languages, and it is made of seven stra
 
 ## History in eras
 
-### I. The god of the line (about 5,000 to 1,300 years ago)
+### I. *Wakharri Lām* (the age of the god of the line; about 5,000 to 1,300 years ago)
 - Farmers and herders meet along a moving line and make the *Wakhar*. The power that
   grows on that line is *Hitjenhar*.
-- He has many older faces: the Hedge, in the farmers' oldest songs; the Herdsman at the
-  Ford, among the herders; the Third Party, in the oaths of both.
-- He has shrine towns at the great crossings, with priests of both peoples. Stories of
+- He has many older faces: the *Alamet* (the Hedge), in the farmers' oldest songs; the *Hapbekri Gazhitsapnu* (the Herdsman at the Ford)
+  , among the herders; the *Mōskhē* (the Third Party), in the oaths of both.
+- He has *harbēnka* (shrine towns) at the great crossings, with priests of both peoples. Stories of
   what he did number in the thousands.
 
-### II. The war and the Nine (about 1,300 years ago)
+### II. *Hitjenharri Kos* (the war) and the *Teku Nuzu* (about 1,300 years ago)
 - As above. The *Teku Nuzu* begin the *Pakhsangk*.
 
-### III. The age of the gates (1,300 to 550 years ago)
-- Each *hāmtsapnu* serves one gate and answers to nobody. The shrine towns empty.
-- **The Closed Gates** (about 700 years ago). In a four-year drought the *Pakhsangk*
+### III. *Hāmkari Lām* (the age of the gates; 1,300 to 550 years ago)
+- Each *hāmtsapnu* serves one gate and answers to nobody. The *harbēnka* empty.
+- **The *Nodar Hāmka* (the Closed Gates)** (about 700 years ago). In a four-year drought the *Pakhsangk*
   fails: there are too many prayers and too few *Pakhë*. Farmers shut the stubble. The
   herders break in. Some two hundred thousand die.
-- **The Night of Ten Thousand Hands** ends it. In one night, on both sides, granaries
+- **The *Pakhëri Muk* (the Night of Ten Thousand Hands)** ends it. In one night, on both sides, granaries
   are found open and stolen herds returned. It is the faith's greatest story. The
   *hāmtsapnwë* of that generation arranged it, at ruinous cost, and it is why their
   successors felt entitled to govern.
-- **The Counting of the Acts** (about 650 years ago). The *hāmtsapnwë* reduce the
+- **The *Pelarkari Tsikhs* (the Counting of the Acts)** (about 650 years ago). The *hāmtsapnwë* reduce the
   stories of him to 614 and forbid the rest.
 
 ### IV. The *Henutsap* (550 years ago to now)
 - The nine houses take the state.
-- **The Free Gates.** The gates beyond its borders refuse its authority within a
-  generation. They elect their own gate-sitters, who marry and farm.
+- **The *Pas Hāmka* (the Free Gates).** The gates beyond its borders refuse its authority within a
+  generation. They elect their own *hāmsopnwë* (gate-sitters), who marry and farm.
 - The herders' queen cult grows in this age, partly as resistance.
 
-### V. The unsigned acts (the last 200 years)
+### V. *Tē Jetar Pelarkari Lām* (the age of the unsigned acts; the last 200 years)
 
 ## Belief
 
@@ -294,21 +294,21 @@ it is kept with him: the one day the *Sotahol* grieves beside its god.
 
 | Body | People | Where | What marks it |
 |---|---|---|---|
-| **Farmers of the *Henutsap*** | 38M | The grain plain | The full *Pakhsangk* under the nine houses. |
-| **The Free Gates** | 24M | East and south of the state | Elected gate-sitters. No *Dan Pakh* without a village vote. |
-| **Herders of the *Henutsap*** | 14M | The grass inside the state | The *Pakhsangk*, with the queen beside him. |
-| **The queen's people** | 9M | The northern grass | *Hitri Pirahenu* first. *Rahsopnwë*. |
-| **The towns** | 7M | Market and river towns | Craft quarters paired with carriers' guilds in place of grain and grass. |
-| **The reed country** | 3M | The river edge | *Nodartsotka* taken openly. |
+| ***Henutsapri Jenwan*** (farmers of the *Henutsap*) | 38M | The grain plain | The full *Pakhsangk* under the nine houses. |
+| **The *Pas Hāmka*** | 24M | East and south of the state | Elected *hāmsopnwë*. No *Dan Pakh* without a village vote. |
+| ***Henutsapri Hitwan*** (herders of the *Henutsap*) | 14M | The grass inside the state | The *Pakhsangk*, with the queen beside him. |
+| ***Pirahenuwan*** (the queen's people) | 9M | The northern grass | *Hitri Pirahenu* first. *Rahsopnwë*. |
+| ***Wakhbēnwan*** (the towns) | 7M | Market and river towns | Craft quarters paired with carriers' guilds in place of grain and grass. |
+| ***Nodartsotdō*** (the reed country) | 3M | The river edge | *Nodartsotka* taken openly. |
 
 About one adherent in ten is not human. They draw from the *Okhtsōp* with everyone else.
 
 ## The two peoples
 
-| | Farmers | Herders |
+| | Farmers (*Jenwan*) | Herders (*Hitwan*) |
 |---|---|---|
 | **Language of prayer** | Their own | Their own; the two cannot follow each other's |
-| **Where they ask** | A field gate | A gap between two cairns |
+| **Where they ask** | A field gate | A *talhām*, a gap between two cairns |
 | **What they ask for most** | Debts, boundaries, witnesses | Lost stock, safe passage, a fair price |
 | **The queen** | His vessel, mourned | A person, loved, with her own songs |
 | ***Pirahenuri Wirs*** | A funeral walk in black | A funeral, then races |
@@ -319,27 +319,27 @@ About one adherent in ten is not human. They draw from the *Okhtsōp* with every
 
 - **Nine houses,** each tracing its line to one of the *Teku Nuzu*. A child given to a
   house at about ten trains for twelve years.
-- **Grades:** gate-sitter; carrier, who takes rulings over the line; ledger-keeper;
-  bencher, who rules on hard cases.
-- **Each house keeps a bench** of past rulings on the *Pelarka*. The nine benches
-  disagree. The house of the middle plain is known for mildness, and the house nearest
-  the river for severity.
-- **The Twenty-seven,** three from each house, govern the *Henutsap*. The *Tsun Rō* sit
+- **Grades:** *hāmsopnu* (gate-sitter); *khimspārnu* (carrier), who takes rulings over the line;
+  *hāmkhelantsapnu* (ledger-keeper); *khimsreta* (bencher), who rules on hard cases.
+- **Each house keeps a *khimswan*** (a bench) of past rulings on the *Pelarka*. The nine *khimswanka*
+  disagree. The house of the middle plain, *Gātralri Sota*, is known for mildness, and the house nearest
+  the river, *Orderri Sota*, for severity.
+- **The *Rō Lū Tsun Rō* (the Twenty-seven),** three from each house, govern the *Henutsap*. The *Tsun Rō* sit
   among them and are not known to the other twenty.
-- **Income:** a gate-tenth of the harvest and of each year's foals, which fills the
+- **Income:** a *hāmhali* (gate-tenth) of the harvest and of each year's foals, which fills the
   *hāmri tsōp*; the *Okhtër*; fines.
-- Inside the state *hāmtsapnwë* do not marry or own. In the Free Gates they do both,
+- Inside the state *hāmtsapnwë* do not marry or own. In the *Pas Hāmka* they do both,
   and the houses do not count them as *hāmtsapnwë* at all.
 
 ## The *hartsyë* and their keepers
 
 The small gods were here before the war and are unchanged by it.
 
-- **Well-wives.** One old woman in each farm village tends the well god, and cleans and
+- ***tsitpirā* (well-wives).** One old woman in each farm village tends the well god, and cleans and
   dresses the well each spring.
-- **Barley men,** who cut the first and last of each field and are paid in beer.
-- **Mare-speakers** among the herders, for the god of each herd.
-- **The east wind** has no keeper. People shout at it.
+- ***Jenokhnwë* (barley men),** who cut the first and last of each field and are paid in beer.
+- ***Rahkhornwë* (mare-speakers)** among the herders, for the god of each herd.
+- ***Ukhūl*** (the east wind) has no keeper. People shout at it.
 - The *hāmtsapnwë* treat them as beneath notice. Villagers ask the *hartsyë* for
   weather and health, and ask him for justice, and have never mixed the two up.
 
@@ -347,20 +347,20 @@ The small gods were here before the war and are unchanged by it.
 
 | Text | What it is | Who holds it dear |
 |---|---|---|
-| **The *Pelarka*** | The 614, fixed at the Counting. Recited whole at *Pirahenuri Wirs*. | All; they are the law. |
-| **The Unnumbered** | Some two thousand stories of him that were left out. In many he is merciful, or funny, or sides with herders. | Villagers, the Free Gates, grandmothers. |
-| **The benches** | Each house's rulings. | *Hāmtsapnwë*. |
-| **The Queen's Laments** | Songs in the herders' language. | Herders. Farmers know the tunes. |
+| **The *Pelarka*** | The 614, fixed at the *Pelarkari Tsikhs*. Recited whole at *Pirahenuri Wirs*. | All; they are the law. |
+| **The *Tē Tsukhar Pelarka* (the Unnumbered)** | Some two thousand stories of him that were left out. In many he is merciful, or funny, or sides with herders. | Villagers, the *Pas Hāmka*, grandmothers. |
+| **The *khimswanka*** | Each house's rulings. | *Hāmtsapnwë*. |
+| **The *Pirahenuri Wirswatsika* (the Queen's Laments)** | Songs in the herders' language. | Herders. Farmers know the tunes. |
 | **The *Hāmkhelanka*** | The ledgers. Secret. | The state. |
-| **The Night** | The story of the Ten Thousand Hands, told every winter. | Everyone. |
+| ***Pakhëri Muk*** | The story of the Ten Thousand Hands, told every winter. | Everyone. |
 
-- Which stories were cut at the Counting, and why, is the oldest quarrel between the
-  houses and the people. The *Hir Pakh* quotes the Unnumbered. The *Yamar Pakh* calls
+- Which stories were cut at the *Pelarkari Tsikhs*, and why, is the oldest quarrel between the
+  houses and the people. The *Hir Pakh* quotes the *Tē Tsukhar Pelarka*. The *Yamar Pakh* calls
   them old wives' tales.
 
 ## The trade of the *Okhtër*
 
-- The quarry is worked by a hereditary guild of cutters, about six thousand families,
+- The quarry is worked by a hereditary guild of *talokhnwë* (cutters), the *Talokhnwëri Wakhhol*, about six thousand families,
   who live on the *Mōr* and marry among themselves.
 - They cut some eight million *mōrokhka* a year and mark one in twelve.
 - They are the only people who handle his body, and they are paid in grain, not coin.
@@ -374,30 +374,30 @@ The small gods were here before the war and are unchanged by it.
 | ***Wahar Hāmri Imël*** | After harvest. The herds come in; the one feast both peoples share. | The *Wakhar*, older than the war |
 | ***Nodar Hāmri Imël*** | Before sowing. The herds go out, with ritual insults. | The *Wakhar* |
 | ***Pirahenuri Wirs*** | The day of the battle | The mourning |
-| **The Silent Night** | Midwinter, the night of *Kan Pakh*. Everyone stays indoors, so that *Pakhë* may work. More deeds are done on it than in any month. | The *Pakhsangk* |
-| **The queen's races** | Midsummer, on the grass | The queen's cult |
-| **Well-dressing, first barley, foaling** | In season | The *hartsyë* |
-| **The telling of the Night** | Any winter evening | The Closed Gates |
+| **The *Dū Muk* (the Silent Night)** | Midwinter, the night of *Kan Pakh*. Everyone stays indoors, so that *Pakhë* may work. More deeds are done on it than in any month. | The *Pakhsangk* |
+| **The *Pirahenuri Rahkhims* (the queen's races)** | Midsummer, on the grass | The queen's cult |
+| ***Tsitri Imël*** (well-dressing), ***Kan Jenokh*** (first barley), ***Rahseliri Imël*** (foaling) | In season | The *hartsyë* |
+| **The *Pakhëri Mukri Khirs* (the telling of the Night)** | Any winter evening | The *Nodar Hāmka* |
 
 ## Holy places
 
 - **The *Mōr*** and the *Okhtër*.
-- **The field where she fell,** at its northern end.
-- **The queen's mound,** on the grass, which the herders hold to be her grave. The
+- ***Pirahenuri Ral*** (the field where she fell), at its northern end.
+- **The *Pirahenuri Sēm* (the queen's mound),** on the grass, which the herders hold to be her grave. The
   houses say she has none.
-- **The First Gate,** where the ox came home.
-- **The nine houses.**
-- **The empty shrine towns** at the old crossings.
-- **The Shut Stubble,** where the Closed Gates began.
+- **The *Kan Hām* (the First Gate),** where the ox came home.
+- ***Teku Hāmtsapnwëri Sotaka*** (the nine houses)**.**
+- ***Nemar Harbēnka*** (the empty shrine towns) at the old crossings.
+- **The *Nodar Ral* (the Shut Stubble),** where the *Nodar Hāmka* began.
 
 ## Practice compared
 
-| | Farmers of the state | Herders of the state | Free Gates | Queen's people | Towns |
+| | Farmers of the state | Herders of the state | *Pas Hāmka* | Queen's people | Towns |
 |---|---|---|---|---|---|
-| **Gate-sitter** | A celibate of a house | A circuit rider | Elected, married | A *hāmtsapnu*, and a woman of the *Rahsopnwë* | Hired by the quarter |
+| ***hāmsopnu*** | A celibate of a house | A circuit rider | Elected, married | A *hāmtsapnu*, and a woman of the *Rahsopnwë* | Hired by the quarter |
 | **The lot** | One in twelve | One in twelve | One in twelve | One in twenty | One in twelve, by guild |
 | ***Dan Pakh*** | On a ruling | On a ruling | Only by village vote | Asked for, against the deltas | Rare |
-| **Stories told** | The 614 | The 614, and the Laments | All of them | The Laments first | The 614, in print |
+| **Stories told** | The 614 | The 614, and the *Pirahenuri Wirswatsika* | All of them | The *Pirahenuri Wirswatsika* first | The 614, in print |
 | **The queen** | Mourned | Honoured | Mourned | Prayed to | Mourned |
 | **Party** | *Wahar Hām* | *Hitri Pirahenu* | *Hir Pakh* | *Rahsopnwë* | *Retëlnwë*, quietly |
 
@@ -450,12 +450,12 @@ Everyone on the plain will ask the same thing at the gate that day: bring the su
   deceived. The plain thinks the god is alive. The plain is nearer the truth.
 - **The *Nodartsotka* are in it too.** *Gulyër* has spent ninety years adding acts of its own kind
   under his name: gifts that bind. That temper is now part of the new god.
-- **The Free Gates feed it too,** and nobody there knows the secret, since the *Tsun Rō*
+- **The *Pas Hāmka* feed it too,** and nobody there knows the secret, since the *Tsun Rō*
   are all inside the state. A quarter of the new god is made of deeds done by vote and
   without the left hand.
-- **The Counting shaped it.** Six centuries of hearing only the 614 hard stories gave it
-  its severity. The Unnumbered, told at every hearth, gave it the rest.
-- **The cutters' tally is the only honest record.** The chips nobody cut are its own.
+- **The *Pelarkari Tsikhs* shaped it.** Six centuries of hearing only the 614 hard stories gave it
+  its severity. The *Tē Tsukhar Pelarka*, told at every hearth, gave it the rest.
+- **The *talokhnwë*' tally is the only honest record.** The chips nobody cut are its own.
 - **If *Gulyër* proves the death,** the *Sotahol* learns that it did everything itself, at the
   moment when that has stopped being so.
 - **The eclipse is a vote** (plot 7). The lamps would teach the new god once more that the light
