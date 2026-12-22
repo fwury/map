@@ -452,6 +452,9 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *hām* | gate (a field gate) | \**xaʔm* | |
 | *gūn* | in-law, a relative by marriage | \**kʼuʔn* | Anim. |
 | *jēp* | seal; wax | \**kʼeʔp* | |
+| *yōm* | table | \**yoʔm* | Plural *yōmka* |
+| *gūp* | room | \**kʼuʔp* | Plural *gūpka* |
+| *pōk* | key | \**poʔk* | Plural *pōkka* |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
