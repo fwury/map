@@ -41,7 +41,7 @@ The strands are descriptions. Those with a name:
 | III. the Silence | ***Khiladū*** | the name-silence | It avoids the Warm House's *Dū Lām* |
 | IV. the Registration | ***Harkhelanri Lām*** | the age of the god-record | |
 | V. the Houses' Age | ***Sotaholkari Lām*** | the age of the houses | *sotahol* (house-kin) |
-| VI. the Revival | ***Watsigirs*** | the song-rousing | *girs*, the verbal noun of *gur* (wake, rouse). A bare *Girs* is taken |
+| VI. the Revival | ***Watsijirs*** | the song-rousing | *jirs*, the verbal noun of *gur* (wake, rouse): \**kʼir-s* > *girs* > *jirs* by change 9. **Corrected 2026-12-22 from *Watsigirs*, which skipped change 9** |
 | VII. Schools and print | ***Rettsirjilakari Lām*** | the age of the Shown's schools | It avoids *Dōjilakari Lām* (the Two Seasons) |
 
 ## 3. Events and figures
@@ -168,7 +168,7 @@ state (state names), and the other faiths' terms.
 | Taken form | Where | Used here instead |
 |---|---|---|
 | *Dū Lām* | the Warm House | ***Khiladū*** (the Silence) |
-| *Girs* | the sacred history | ***Watsigirs*** (the Revival) |
+| *Girs* | the sacred history | ***Watsijirs*** (the Revival; corrected from *Watsigirs*) |
 | *Dōjilakari Lām* | the Two Seasons | ***Rettsirjilakari Lām*** (schools and print) |
 | *Lam Han* | the Siege | ***Lamhansota*** (the Long Breath) |
 | *Khamkhēwan* | the Two Seasons' ports | ***Wakhsotawan*** (the ports) |
