@@ -78,3 +78,8 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 
 - The funeral words *Sota wēktsiryë. Dirnar.* stay in plain Classical, as recommended.
 - *Sotaviks* (the Return) keeps its archaic shape.
+
+## two-seasons-names.md (2026-12-22)
+
+- Both address forms of the Rain are kept: *Oru Gūn* in the east and *Garhenu* in the west, with
+  plain *Gar* as the neutral name. The split marks the two regional forms.
