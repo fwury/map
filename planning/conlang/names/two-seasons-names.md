@@ -102,7 +102,7 @@ Other terms in `two-seasons.md` without forms yet.
 | the sealed jar of first water | ***Kan Garri Tsōp*** | the jar of the first rain | |
 | the rain-reckoners (western court) | ***Gartsukhnwë*** | rain-counters | |
 | the last sheaf ("the mother") | ***Tsōnu Sōlnodar*** | the ending sheaf | It becomes the *Sōlchena* in the basket |
-| the forest peoples | ***Alawan*** | the tree-host | *ala* (tree) + the collective |
+| the forest peoples | ***Alawansopnwë*** | forest-dwellers | *alawan* (forest) + *sop* (dwell) + *-nwë*, built like *Harsēmsopnwë*. Bare *Alawan* already means "forest" (*Qorulukhat Alawan*), so it is withdrawn here |
 | the fast on the dark of *Danin* | ***Daninri Muk*** | *Danin*'s night | The night pattern |
 | the rain sign (painted by *Rettsirarë*) | ***Garjetar*** | the rain-writing | |
 | the water rolls | ***Hapkhelanka*** | the water-records | |
