@@ -82,8 +82,10 @@ was born, and it is afraid of a sibling.
   summoned, because they are in no record, and both sides are hunting their tellers.
 - **8, the Devourer's Stomach.** The sea that holds the prison needs a successor. One candidate is
   approaching: the Standing Storm, which wants only to stop (plot 12).
-- **11, the Young Claimant.** It is the first god raised deliberately and with love. Whether a god can
-  be raised good is an open question with a hundred million parents.
+- **11, the Young Claimant.** It is a god made by a thirteen-century pretence. The Fallen's people
+  hid his death and did his work by hand in his name, and the attention made a new power under the
+  old name. It is raised by people who do not know they are raising it. Its temper is the sum of
+  their secret acts, kind and cruel. See `planning/religions/world/hands.md`.
 - **12, the Drifting Storm.** The Storm drifts south, pulled by the Isle-Mother's remnant, towards the
   Heaped Sea. Its raiders follow it into the Siege's waters.
 - **13, the Unsworn Continent.** What survived on Selidō is less a body of knowledge than a habit: a

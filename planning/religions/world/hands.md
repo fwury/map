@@ -1,8 +1,7 @@
 # The Hands
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22; second version). It
-replaces the Nursery, which the author rejected. In this version, at the author's direction,
-the people do not know that their god is dead.
+**Status:** approved by the author on 2026-12-22 (second version). It replaces the Nursery, which the
+author rejected. At the author's direction, the people do not know that their god is dead.
 
 **Kind:** a single religion with parties. A real polytheism of small living gods round one
 great god who is believed to work only through human hands, in secret, by lot.
@@ -277,7 +276,4 @@ Everyone on the plain will ask the same thing at the gate that day: bring the su
 - **The eclipse is a vote** (plot 7). The lamps would teach the new god once more that the
   light comes from hands. Sending no chips would be the first time in thirteen centuries
   that its Household waited to see what it would do alone.
-- **For the plots.** `cosmic-plots-revision.md` describes *Selikhornu* as the first god
-  raised on purpose and with love. With this religion it becomes a god made by a
-  thirteen-century pretence, and raised by people who do not know they are raising it. That
-  line needs changing if this draft is approved.
+- **For the plots.** Plot 11 in `cosmic-plots-revision.md` has been changed to match this religion.
