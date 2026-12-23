@@ -120,7 +120,7 @@ dead. Whether they speak *as* the dead is the one great question.
   present at every asking. Since the *mēlrukhnu* (the forger; below) they are never alone at the cliff.
 - **The *mēlpārnwë*** of each dead person.
 - ***Mōs Mēlkhulnwë*, the witnesses of a new word.** Three, of different lineages. Without them it is not believed.
-- **Nothing is written.** a *tsirkkhorar* is remembered by being said in the cliff's own voice, which
+- **Nothing is written.** A *tsirkkhorar* is remembered by being said in the cliff's own voice, which
   is an echo, and which only the practised can do.
 
 ## Forms
@@ -131,6 +131,45 @@ dead. Whether they speak *as* the dead is the one great question.
 | ***Rō Holdōka*** (the two order-states) | 1.3M | Each order gives its dead to one cliff. New words from it are the order's policy. |
 | ***Nuhmiseri Mēlwan*** (the blend in Nuhmise) | 1.6M | The halts of *Hurizëta* in the mountain meadows are used as places to rest and ready the voice. Some families give a voice to the cliff and a knot to the cord. |
 | ***Kunatsirkwan*** (the sea-cliff people) | 1M | The same, with surf. Calm nights are rarer and visits fewer. |
+
+## Cliff by cliff
+
+Each great cliff has its own custom, and a person's manners show which they were raised
+under.
+
+- **At *Lamtsem*** a voice is given seven times, once for each answer, and the giving of one
+  dead person takes a whole evening. Its people speak slowly and repeat themselves, and
+  are teased for it.
+- **At *Okhar Rān*** two kin give together, one on each side of the split, and the dead
+  person's voice comes back doubled. Its lineages hold that everybody is two people and
+  that the cliff shows it. They are the lawyers of the mountains.
+- **At *Lamkhul Galpumi*** the voice is given and the kin leave at once. Nobody waits for
+  the answer, which comes when the ledge is empty. To have heard it is bad luck.
+- **On the sea cliffs** the surf takes most of what is given. A voice there is shouted, and
+  the sea people's dead all sound angry.
+- **At a family cliff** there is no custom but the family's own. Most giving in the world is
+  done at these, by three or four people, in a few minutes, with nobody watching.
+
+## What goes wrong
+
+- **The last word.** Everyone knows that their final sentence will be said for ever. The dying
+  are coached, hushed and interrupted. People have been smothered by kin to keep a curse from
+  being their last. A person who dies raving is given anyway, and the family lives beside
+  it.
+- **The unvoiced.** Those who die alone, far away, or silent have no voice to give. So have
+  the mute, and infants. Their kin give *Uk lā?*, the first child's words, in a plain tone.
+  Every cliff holds thousands of that one sentence, and it is what a cliff most often
+  says back.
+- **Hired throats.** Giving needs a perfect copy, and many people cannot do it. Mimics
+  travel the valleys and give for a fee, having heard the dead person for an afternoon or
+  not at all. Families that hire one say nothing about it.
+- **Rehearsal.** The old practise their own voice with the kin who will give it, correcting
+  them, for years. Some become unbearable about it. A few change how they speak, so as to
+  be easier.
+- **Ledge rank.** The best ledges belong to the oldest lineages, and a poor family's dead are
+  given from the scree, where the cliff answers faintly.
+- **Asking.** A *tsirkkhorar* can be sought. The keepers decide who may ask and when, and
+  they eat well.
 
 ## Where they disagree
 
@@ -143,24 +182,55 @@ dead. Whether they speak *as* the dead is the one great question.
 ## History
 
 1. ***Kan Mēltsips*** (the first giving; about 7,000 years ago).
-2. ***Hanë Tsirkëkari Lām*** (the great cliffs; 6,000 to 4,000 years ago). Lineages give to the same face for
-   centuries. The largest hold hundreds of thousands of voices.
+2. ***Hanë Tsirkëkari Lām*** (the great cliffs; 6,000 to 4,000 years ago). Lineages give to
+   the same face for centuries. The largest hold hundreds of thousands of voices.
 3. ***Tsirkkhorarkari Lām*** (the new words; from about 4,200 years ago).
-4. ***Dōwanri Lām*** (the humans; from about 3,900 years ago). Humans settle the valleys, hear voices from the heights
-   and leave offerings at the foot. Human voices are never given.
-5. ***Mēlrukhnu*** (the forger; about 1,100 years ago). A *tsirktsapnu* at *Okhar Rān* is found to have spoken
-   *tsirkkhorarka* from a hidden ledge for thirty years, for a prince's pay. He is thrown from the
-   cliff. The rule of three witnesses dates from that night.
-6. ***Taldopkari Lām*** (the quarries; the last century). Two lesser cliffs have been cut away for mill works,
-   and every voice in them is gone. Their families now give to *Lamtsem*.
+4. ***Dōwanri Lām*** (the humans; from about 3,900 years ago). Humans settle the valleys, hear
+   voices from the heights and leave offerings at the foot. Human voices are never given.
+5. **The fall of the fourth** (about 2,600 years ago). There were four great cliffs. An
+   earthquake brought one down in a night, with eighty thousand voices. Half its people
+   moved to *Lamtsem*. The other half stayed, and still give to the rubble, which answers
+   in pieces: a word here, half a laugh there. They are called the scree people, and
+   they will not hear that the voices are gone.
+6. **The orders** (from about 1,800 years ago). Two fighting brotherhoods take a cliff each,
+   and give only their own.
+7. ***Mēlrukhnu*** (the forger; about 1,100 years ago). A *tsirktsapnu* at *Okhar Rān* is
+   found to have spoken *tsirkkhorarka* from a hidden ledge for thirty years, for a prince's
+   pay. He is thrown from the cliff. The rule of three witnesses dates from that night.
+8. **The plain word** (about 500 years ago). After a generation in which the unvoiced were
+   simply left out, a keeper at *Lamtsem* ruled that they be given the first child's
+   words. It was meant as a kindness to the kin.
+9. ***Taldopkari Lām*** (the quarries; the last century). Two lesser cliffs have been cut
+   away for a road and a fortress, and every voice in them is gone. Their families now give
+   to *Lamtsem*.
+
+## Who else keeps it, and what it is kept with
+
+- **Membership is by having someone to give you.** A person with no chosen kin will be
+  unvoiced, so everybody makes sure of at least one *mēlpārnu*, and a stranger who settles
+  can be taken on by a family that agrees to learn their voice. That agreement is the
+  whole of joining.
+- **Marriage across cliffs.** A spouse is given at the cliff they lived by, not the one they
+  were born under. Their birth kin climb the new cliff once to hear them.
+- **Humans in the valleys** leave bread at the foot of the cliffs and call them the
+  speaking mountains. They take the answers as omens. Their own priests say the voices are
+  demons, or saints, depending on the priest.
+- **The blend in *Nuhmise*** is the largest: 1.6M Mulpik there keep the road faith's halts and
+  the cliff as well.
+- **The orders** keep a soldier's religion of oath and banner on the ground, and give to the
+  cliff only at death.
+- **Not all Mulpik keep it.** Town families far from any cliff have given nobody for
+  generations. They are counted among the unvoiced before they are dead.
+- **What it has absorbed.** The throat-touch was a human gesture of oath in these mountains.
 
 ## What is breaking now
 
-- ***Lamtsem*** speaks *tsirkkhorarka* more often, and about things no dead person could have
-  known: deep water, weather, the movement of rock. One named a mill-owner.
-- **a *tsirkkhorar*** is in dispute in a prince's succession, and two of its three witnesses are
-  cousins.
+- ***Lamtsem*** speaks *tsirkkhorarka* more often, and about things no dead person could
+  have known: deep water, weather, the movement of rock.
+- **A *tsirkkhorar*** is in dispute in a prince's succession, and two of its three witnesses
+  are cousins.
 - **A human child** has heard her mother at a cliff.
+- **The scree people** say that the rubble has begun to answer in whole sentences.
 - **At *Lam Mukimël*** people expect silence. Some fear an answer in a voice nobody gave.
 
 ## The true layer
@@ -168,10 +238,16 @@ dead. Whether they speak *as* the dead is the one great question.
 - **The cliffs are mountain powers,** and they were faceless. Seven thousand years of being
   spoken to in perfect voices gave them the only face they could take: they learned to speak
   by copying. A cliff holds each given voice as a pattern and returns it when called.
-- **the *tsirkkhorarka* are the cliff's own,** in a borrowed voice. What *Lamtsem* said of the
-  lost herd was what a mountain knows of its own slopes. It does not know the voices are
-  not its own. It thinks it is them.
+- **The *tsirkkhorarka* are the cliff's own,** in a borrowed voice. What *Lamtsem* said of
+  the lost herd was what a mountain knows of its own slopes. It does not know the voices
+  are not its own. It thinks it is them.
 - ***Dū Tsirkëka* are right.**
-- ***Lamtsem* is waking,** because the ground has been disturbed. What it says now is what a
-  mountain knows, and fears.
+- **The plain word has done something nobody intended.** The cliffs hold more copies of *Uk
+  lā?* than of anything else. It is the sentence they know best, and it is becoming what
+  they say when they speak for themselves.
+- **The fallen cliff's power did not die.** It was broken, and has been mending for 2,600
+  years on what the scree people give it.
+- ***Lamtsem* is waking** because it now holds so many voices that it has begun to attend to
+  itself. What it says is what a mountain knows.
 - **The dead are not there.** The voice is.
+

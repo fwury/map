@@ -38,6 +38,9 @@ About 9M keep the full form.
 - **The approach note.** A Hanëinkhē senses others in the dark, and it is rude to come up on
   someone unannounced. A person hums their own short note when they come near. To read
   another closely without that is the common discourtesy.
+- **The strip.** A household's whole living is its strip of lit ground, measured in hand-widths
+  along the edge. Light is the only wealth. People know to a finger what their neighbours
+  hold, and say a person is *broad* or *narrow* as others say rich or poor.
 - **Veils.** Anyone going to the surface by day goes veiled. One does not stare at a
   Visitor.
 
@@ -51,6 +54,24 @@ About 9M keep the full form.
 - **Each has its people:** the families whose strips lie on its edge. A person is asked *whose
   edge?* and answers with a shaft's name.
 - **A cavern has from one to a dozen.** They are not a family and have no chief.
+
+## What is told of some of them
+
+- **The Old Broad One** lights the greatest chamber of the plain for six hours. Forty
+  thousand people live on her edge. She is called patient, and her keepers are the richest
+  family in the caverns.
+- **The Needle** is a shaft a hand wide, in a cavern with no other. It crosses the floor in
+  under an hour. Nine families live by it. They are the proudest people on the plain and
+  say that a little light attended to wholly is worth more than a flood.
+- **The Widow** stopped coming four hundred years ago, when her skylight fell in. Her people
+  did not move. They still sit at her edge at her hour, hum her note, and live on what
+  their kin on other edges send them. They are thought holy and a burden.
+- **The Twins** fall from two holes in one roof and cross each other at midday. The ground
+  where they cross is the only place a shaft may be entered: a person accused of a grave
+  wrong may stand there for one breath. Most come out burned. A few do not.
+- **The Stranger** opened sixty years ago, in a roof fall that killed a village. Nobody has
+  agreed on his note. Three families farm his edge, and the keepers of the cavern have not
+  yet said whether he is a Visitor or a wound.
 
 ## The Hollow Hours
 
@@ -126,6 +147,25 @@ grey.
 | **The deep oracles** | 2.9M | Their caves have no shafts and no Visitor has ever come. They read strangers in total dark, for a fee. A Hollow Hour is their feast: the deep comes up to meet the world. |
 | **The night-forest people** | 4.6M | They live under trees. Their Visitor is the Lesser Moon, greeted by the same hum on its twelve-day round. They mark Hollow Hours with the caverns. |
 
+## Who holds the light
+
+The faith's whole organisation is the measuring of light, and most of its faults lie
+there.
+
+- **Keepers measure in their own favour.** Each year's strips are set out by the family that
+  holds the broadest. A keeper's daughter does not marry a narrow man.
+- **Edge-creep.** A household that moves its boundary stones a finger a year gains a strip in
+  a lifetime. It is the commonest lawsuit, and it is judged by the keepers.
+- **The unlit.** Perhaps one family in six holds no strip. They work others' for a share, live
+  furthest back in the dark, and are greeted last. They hum the same note.
+- **Tenancy by faith.** A strip is held only by one who keeps the courtesies. A keeper who wants
+  a strip can find that its holder let a shadow cross.
+- **The burned.** A person who has been in the light is scarred for life, and is trusted with
+  no child and no measuring. Some were pushed.
+- **The Watch is different.** The cutters of the walls hold no strips, are fed by all the
+  edges, and may not marry into a keeper's house. It is the one office nobody has
+  managed to buy.
+
 ## Where they disagree
 
 - **The lamp-makers** say light can be brought where no Visitor comes, with mirrors and lamps.
@@ -142,28 +182,67 @@ grey.
 
 1. **The windows** (beyond reckoning). The shafts are named and greeted.
 2. **The Grey Years** (about 19,500 to 18,500 years ago).
-3. **The first walls** (from about 4,000 years ago).
-4. **The readers of the empire** (2,690 to 1,900 years ago). Hanëinkhē serve the western
-   empire as diviners.
-5. **The Hollow without a shadow** (about 1,900 years ago). The second watch begins.
-6. **The copied wall** (about 200 years ago).
-7. **The reckoning** (now). *Lam Mukimël* is coming.
+3. **The measuring** (about 9,000 years ago). Fields along the edge are first divided, and
+   the first keepers are the families who did the dividing.
+4. **The first walls** (from about 4,000 years ago). They began as a keeper's private record,
+   kept to prove that a bad harvest was the Visitors' doing and not his.
+5. **The readers of the empire** (2,690 to 1,900 years ago). Hanëinkhē serve the western
+   empire as diviners. Its governors tax the caverns by the strip, and the keepers
+   collect. The keepers' wealth dates from then.
+6. **The Hollow without a shadow** (about 1,900 years ago). The second watch begins.
+7. **The breaking of the roofs** (about 1,300 years ago). A king of the plain had new
+   skylights cut, to make Visitors of his own and break the keepers. Two roofs fell. The
+   shafts that came were called wounds and were never greeted, and their fields were left
+   to weeds. The king was walled into the dark galleries alive. No roof has been cut since.
+8. **The Watch set apart** (about 900 years ago). After a keeper altered a wall to hide a
+   hollowing that fell on his daughter's wedding, the cutters were separated from the
+   keepers for good.
+9. **The copied wall** (about 200 years ago).
+10. **The reckoning** (now). *Lam Mukimël* is coming.
+
+## Who else keeps it, and what it is kept with
+
+- **Membership is by holding an edge.** A person belongs to the shaft they sit by. One who
+  marries onto another edge changes Visitor and note. One who loses their strip belongs
+  nowhere until someone lets them sit.
+- **The Gawipakh** of the cavern mouths, about one in seven on the plain, are welcome at the
+  edge and keep the greeting. They do not feel the hollowing and think the walls a harmless
+  obsession. They are the ones who trade the caverns' fruit above ground.
+- **The veiled** in foreign cities keep two calendars and two sets of feasts, the city's by
+  day and their shaft's at its hour. Their children mostly keep only the first.
+- **Stacked with the moon faiths.** The night-forest people keep the Lesser Moon as their
+  Visitor, and many of their neighbours keep faiths in which the moons are guilty or
+  grieving. The forest Hanëinkhē borrow those stories freely and keep their own courtesy
+  under them.
+- **The deep oracles** serve clients of every faith and take on something of each. A deep
+  oracle will swear by a client's gods without discomfort, having none that visit.
+- **What it has absorbed.** The Plunge feasts were once rain feasts of the plain's humans,
+  held at the same two times of year.
 
 ## What is breaking now
 
 - **The walls hold what is needed** to say how deep the long hollowing will go. Nobody has yet
   read them that way.
 - **The second watch has cut a new mark.** Somewhere, something has died.
-- **The colony's rulers want mirrors in the caverns.**
+- **The colony's rulers want mirrors in the caverns,** and the unlit want them too. A mirror
+  would give a strip to a family that has never had one.
+- **The Widow's people** have asked the keepers of three caverns for an edge. All three have
+  measured, and found no room.
 
 ## The true layer
 
 - **They are right about the effect and wrong about the cause.** An eclipse does thin the
   ground, and they feel it directly. It is the moon's shadow that does it. The light has
   nothing to do with it.
+- **No shaft is anyone.** Nothing visits. Light falls through a hole. Of all the gods of this
+  continent these are the emptiest, and the courtesy shown to them is among the most
+  exact.
+- **What they sense at the edge is each other.** Forty thousand people humming one note beside
+  the Old Broad One feel a presence, and it is the forty thousand.
+- **The Twins' crossing** burns less because the two beams fall at a slant there. Those who
+  come out whole are those who were quick.
 - **The walls are the longest record of such thinning in the world.**
 - **The Hollow without a shadow was a god dying:** the god of the western empire. The second
   watch is the world's only warning of such a death.
-- **Most shafts hold nothing.** A few of the oldest, over the greatest chambers, hold small,
-  gentle presences that know the families on their edge.
 - **The Grey Years happened.**
+
