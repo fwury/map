@@ -379,6 +379,24 @@ Household magic, which every clergy frowns on and every house keeps:
 - **Death.** The dead have "gone out". The list is read and each thing put into its next
   keeper's hands. The extra share goes to the *Gāmhol*.
 
+## 12a. The dust under the cupboard
+
+- **A keeper is not an owner.** A tenant who has farmed a field for six generations holds
+  it by a steward's entry and can be un-listed. Stewards say this never happens.
+- **The counters may open any cupboard.** They are lodged and fed wherever they go, and
+  a household that feeds them badly finds its listing takes a month.
+- **A thing not listed is not kept.** A child whose birth fee was not paid has no entry.
+  Such people cannot inherit, marry before a clerk, or be buried with a place laid. The
+  cities hold perhaps two million of them.
+- **Nothing is thrown away.** Houses are full of things nobody may discard: a dead aunt's
+  shoes, forty cracked bowls. The poor live among other people's mended goods.
+- **Children are kept.** The law of keeping covers them. A daughter is handed on as found,
+  and what she wanted is not a question the law asks.
+- **The guest's share** of each estate goes to a guest-house, and guest-houses are run by
+  stewards' cousins.
+- **Who is of the House.** Anyone whose name is entered. A foreigner may be listed on
+  paying the fee and laying a place for a year, and the ports list hundreds each season.
+
 ## 13. Other faiths
 
 - ***Tsutlakhu*** lies to the north. One keeps everything and the other nothing. In the

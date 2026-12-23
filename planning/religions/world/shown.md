@@ -257,6 +257,25 @@ learning to read is conversion.
   *Kan Sips*, still a courtyard school; *Aru Jitstalka* (the wall of the oldest school), forty
   paces thick.
 
+## The red ink
+
+- **The bench sorts.** The Free Bench takes every child. The Second Reading takes one in
+  six, and a child who fails it at twelve has been told in public what they are for.
+- **The rod.** A wrong stroke is struck out on the hand. Old *yunā* say the hand must
+  learn. The scars across the knuckles of every adult in a town are called *jitstsika*
+  too, as a joke.
+- **Left hands** are tied. The signs were shown to a right hand.
+- **Examined office is inherited office.** A copyist's child has paper, lamp oil and a
+  tutor. In the examined state nine officials in ten are the children of officials, each
+  chosen fairly.
+- **Sold readings.** Papers are bought, candidates are sat for, and a *yuna* in a poor
+  town can be paid to remember a child's first sign as a luckier one.
+- **Other people's children.** The bench teaches every child to read, and teaches them in
+  the signs' own tongue. In three countries the grandchildren of its pupils cannot speak
+  to their grandparents.
+- **The copyist's cramp.** The faith's old are half-blind and crook-handed, and it has no
+  rite for a person who can no longer write.
+
 ## Branches
 
 - ***Mulhap*** (the Ink, "dark water"; the towns; the great majority). Everything above.
