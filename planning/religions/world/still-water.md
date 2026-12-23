@@ -236,7 +236,7 @@ There are no priests and nothing is written.
 ### VI. *Khemtsō*: the draining (the last century)
 - Polders, canals and plantations drain pools by the thousand. In the mill towns the old
   report that the dead fade in one generation where they used to last three.
-- ***Holkhemwanka*** form: societies that buy back drained pools, sue companies and dig new
+- ***Holkhemwanka*** (pool leagues) form: societies that buy back drained pools, sue companies and dig new
   ones. They are the first thing all the forms have ever done together.
 
 ## Movements
@@ -244,7 +244,7 @@ There are no priests and nothing is written.
 - ***Khilakhornwë*** (the Callers) still breathe *Tē Soparë* and everyone since who died far from water. They
   keep the ***Lam Khilaka*** (the Long List), now some two hundred thousand names, and chant it in relays through
   *Hirimëlka*.
-- **The *holkhemwanka*** (pool leagues), as above. The throne distrusts them.
+- **The *holkhemwanka***, as above. The throne distrusts them.
 - ***Huri Hararë*** (the Running Dead; the ports) give their dead to rivers, *so that they travel*. Everyone else
   thinks it a cruelty.
 - ***Dokhkhornwë*** (the Dry; delta officials, a few thousand) hold that the sight is a trick of the eyelid and
