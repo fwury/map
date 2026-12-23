@@ -139,10 +139,46 @@ Then it ended. The lineages have never agreed on what it was.
 
 | Form | People | What marks it |
 |---|---|---|
-| ***Sipsholka*** (the *Sipsholka*; the deep jungle) | 13M | The faith in full. Many *alakapka*, each lineage to its own. Masked *Alakapmok*. The strictest silence. |
+| ***Sipsholka*** (the deep jungle) | 13M | The faith in full. Many *alakapka*, each lineage to its own. Masked *Alakapmok*. The strictest silence. |
 | ***Alakapbēnka*** (the crown towns) | 9M | One great *Alakap* as the town's shrine. *Alakapkhulnwë* with endowments, close to a priesthood. Coin is offered, a lowland habit. *lēnnuzwë* (line-partners) are sometimes assigned by guild. |
-| ***Ipduruhaknwë*** (the *Ipduruhaknwë*) | 6M | Their *alakapka* are the anchor-trees of living root bridges. A span is tied as a vow is, and a bridge has partners at either end. |
+| ***Ipduruhaknwë*** (the bridge people) | 6M | Their *alakapka* are the anchor-trees of living root bridges. A span is tied as a vow is, and a bridge has partners at either end. |
 | ***Lamholka*** (the southern lineages) | 2M | *alakapka* ranked by height, and the tallest speaks first in every dispute. The tales are told in sound-words. |
+
+## What is told of some *alakapka*
+
+Every *Alakap* is a person with a temper and a past. A lineage speaks of its own as of a
+difficult elder.
+
+- **The one that drops.** A very old Crown in the deep jungle sheds a great limb about once
+  in a generation, always on a still day. Her lineage reads who was under it. They have
+  never moved their decks.
+- **The one that was left.** A lineage abandoned its Crown in a famine, 900 years ago, and
+  came back after two generations. It took them, but it has not flowered since. They tend it
+  with a care that other lineages find excessive.
+- **The stranger's tree.** A Crown in the towns that no lineage claims. Anyone without a tree
+  may tie a vow there, and it is hung with the lines of pedlars, orphans and foreigners.
+  Deep-jungle people say it is not an *Alakap* at all. It is the most visited tree in the
+  forest.
+- **The two that touch.** Two Crowns whose upper limbs have grown together. Their lineages have
+  been at law for six centuries over which tree the joined limb belongs to, since the dead
+  are let down from it.
+
+## What is not spoken of in the crowns
+
+- **The loose.** A person whose partner falls, and who was seen to let go, is never tied to
+  again. They climb alone on a doubled line and are given work on the lowest decks.
+  Everybody knows who they are. Some let go because holding would have killed both, and that
+  is not asked.
+- **Unequal lines.** A strong climber tied to a weak one carries them for life. Families
+  bargain hard over who is tied to whom, and a child with a bad arm is hard to place.
+- **The *Mulsopnwë*.** They are the faith's dirty hands. They are paid in food left on a
+  lower deck and are never handed anything. A lineage that underfeeds them finds that its
+  dead are let down carelessly.
+- **Fall inquiries** find for the stronger family. A Crown-listener reads the fallen limbs, and
+  she lives on someone's deck.
+- **Town vows.** In the crown towns a *lēn* may be tied for a season's contract and untied
+  with a fee. Deep-jungle people do not count these as vows, or the people who tie them as
+  quite grown.
 
 ## Where they disagree
 
@@ -155,17 +191,45 @@ Then it ended. The lineages have never agreed on what it was.
 
 ## History
 
-1. ***Rakdū*** (the answering silence; from about 5,500 years ago). Calls are heard from *Mul Dō* that
-   use no known name. The rule against whistling down is fixed.
-2. ***Kan Alakapka*** (the first Crowns; about 4,000 years ago). Lineages bind themselves to particular trees,
-   which take names. Most of the oldest still stand.
-3. ***Lamtsapar*** (the Long Holding; about 3,100 years ago). The *lēn* becomes the centre of the faith.
-4. ***Talberri Khumāka*** (the Years of Strong Bone; about 2,650 years ago), for one generation.
-5. ***Dū Mul Dō*** (the floor falls quiet; 2,500 to 2,000 years ago). The calls grow rare. The night of that name
-   is first kept about 2,300 years ago.
-6. ***Alakapbēnkari Lām*** (the towns; from about 1,200 years ago).
-7. ***Alawankhal*** (the edge; the last century). Bones are turning brittle near the forest's edge, and falls
-   kill more often. And the calls have begun again.
+1. ***Rakdū*** (the answering silence; from about 5,500 years ago). Calls are heard from *Mul
+   Dō* that use no known name. The rule against whistling down is fixed.
+2. ***Kan Alakapka*** (the first Crowns; about 4,000 years ago). Lineages bind themselves to
+   particular trees, which take names. Most of the oldest still stand.
+3. ***Lamtsapar*** (the Long Holding; about 3,100 years ago). The *lēn* becomes the centre of
+   the faith.
+4. ***Talberri Khumāka*** (the Years of Strong Bone; about 2,650 years ago), for one
+   generation.
+5. ***Dū Mul Dō*** (the floor falls quiet; 2,500 to 2,000 years ago). The calls grow rare. The
+   night of that name is first kept about 2,300 years ago.
+6. **The cutting of lines** (about 1,700 years ago). A teacher among the bridge people said
+   that one who holds a falling partner and is pulled down has thrown away a second life,
+   and that a line should be cut. Whole districts followed for two generations. Falls
+   killed fewer, and nobody would climb with anybody. It was given up. A knife is still
+   not carried on a climb.
+7. ***Alakapbēnkari Lām*** (the towns; from about 1,200 years ago).
+8. **The handlers' strike** (about 450 years ago). The *Mulsopnwë* of one district stopped
+   work for a season after a child of theirs was stoned for touching a deck rail. The dead
+   lay on the decks. The lineages gave way, and the handlers have had a fixed share of every
+   harvest since.
+9. ***Alawankhal*** (the edge; the last century). Bones are turning brittle near the forest's
+   edge, and falls kill more often. And the calls have begun again.
+
+## Who else keeps it, and what it is kept with
+
+- **Membership is by the line.** A person is of the faith when someone has tied to them. An
+  untied adult is of no lineage, whatever their birth. A foreigner who is tied to, and who
+  has held, is of the lineage.
+- **Not all Alakapkhē keep it.** About 3M in lowland river towns live on the ground, tie no
+  line, and keep the faiths of their neighbours. Canopy people speak of them as of the
+  dead.
+- **Stacked with lowland faiths in the towns.** Crown-town people offer coin to their tree and
+  attend a river temple on its feast days. The temple's priests climb once a year to bless
+  the Crown, badly, on ropes.
+- **Humans of the forest edge** tie a cord between bride and groom at weddings and do not know
+  where the custom came from.
+- **Human foragers** once lived on the floor. See the true layer.
+- **What it has absorbed.** The masks of the *Alakapmok* are a floor people's masks, traded
+  up long ago, and nobody in the crowns knows what the faces were.
 
 ## What is breaking now
 
@@ -190,6 +254,7 @@ Then it ended. The lineages have never agreed on what it was.
   the lineages that climb them, because that attention holds their own pattern together. A
   lineage that leaves its *Alakap* weakens both.
 - ***Talberri Khumāka*** was the mana flood of a god's fall at the forest's western edge.
-- **The brittle edge** is the mills.
+- **The brittle edge** is the thinning of the forest itself. Where the trees are felled, the
+  *alakapka* that are left hold their lineages less well. No single thing is doing it.
 - **Some of the *Mulsopnwë* saw fires on *Mul Dō*,** long ago, and said nothing, because nobody
   asked them.
