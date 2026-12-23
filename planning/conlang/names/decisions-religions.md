@@ -102,3 +102,10 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Outsiders' name: ***Nuzulakhu*** (recommended; *Sotahurri Lakhu* would give away the true layer).
 - The event and the text are *Nemtsips*; the branch is *Nemtsipswan*.
 - Ordinary words (guest, clerk, list, table, keeping) stay in English in the file.
+
+## The Coil That Holds (2026-12-23)
+
+- Names from `coil-names.md`, no open choices. Own name *Tsapnu Gulikol*; outsiders' *Gulyërri Lakhu*;
+  the god as the faithful call it, *Hanë Guli*.
+- Left in English as ordinary words: the throne, the lament (generic), the tellers, the tail
+  (glossed once as *gulitsō*), "joined drone" and the engines' droning.
