@@ -182,3 +182,9 @@ A large religion is therefore written with all of the following, and the second 
 - **Holy places.**
 - **Daily practice in a table that shows the variation.**
 - **Heresies, secret societies and non-believers inside it.**
+
+## Coverage of Earth's types (author, 2026-12-23)
+
+The author asked that every broad type of Earth religion be mirrored somewhere **in form and
+structure only**, never in theology, belief or surface. The table and the gap-closing outlines are
+in `families/options/IDEAS-4.md`. The draft of the Knack was rejected the same day.

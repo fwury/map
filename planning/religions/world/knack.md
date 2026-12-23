@@ -1,6 +1,6 @@
 # The Knack
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-22). Outline approved in
+**Status:** REJECTED by the author on 2026-12-23 ("I don't like the Knack"). Reason not yet given. Do not reuse its motifs (the untreated strip, bookmakers as the learned, why-clubs) without asking. Outline approved in
 `families/options/IDEAS-3.md`. Written to the depth asked of every large religion, and organised
 differently from the others (see `planning/religions/depth-matrix.md`): its learned class is
 bookmakers, its institution is a circuit of fairs, and its great division is over why anything
