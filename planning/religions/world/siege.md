@@ -233,6 +233,41 @@ are to hold the wall or to get the prisoners out.
   stones); *Tsōnu Tsuza* (the last tower), nearest *Kunagor*; *Kunagor* itself, seen once in a
   life from the *harbikshatka* (pilgrim ships) that turn back at *Hali*.
 
+## Post by post
+
+- **The temple city and the coast states.** Everything is drilled. *Khilatsukh* is taken by
+  officers with lists, the weights are of regulation size, and an absence is a matter for
+  a magistrate. People here call it the Line and speak of it as soldiers do of a posting:
+  with pride and without enthusiasm.
+- **The islands.** No officers. A *tsuza* is a tower and four families. The sea is close and
+  is spoken to directly, by name, with abuse. Island *tsuzaka* are the ones that have let
+  children go down.
+- **The fishing towns.** They work on the enemy's back every day and are the least afraid of
+  it. Their stones are net-weights, sunk with the nets and counted at the year's end. The
+  coast says this is not sinking a stone. The fishers say the coast has never been wet.
+- **The dry villages.** Three days inland, a million believers have never seen the sea. Their
+  stones go down by cart once a year, in the charge of one family, and they keep
+  *Khilatsukh* facing a painted wall. Much of the cart's load is said to end in a ditch.
+- **The posts abroad.** A handful of households in a foreign port sink their stones in the
+  harbour. *Kaphol* has never ruled on whether a harbour counts.
+
+## What the roll does not call
+
+- **A mess is for life.** A household cannot leave its *ipshol*, and an *ipshol* cannot
+  expel one. People eat every evening for fifty years beside neighbours they hate, and
+  stand surety for their debts.
+- **The limit is dodged.** Land above *Hali* must be given to a mess. Rich houses found
+  messes of their own tenants and give it to those.
+- **Who volunteers.** A *talbeknu* must be unforced and released by their *ipshol*. In the
+  record, they are disproportionately the old, the sick, the indebted and the widowed. A
+  mess that shares its members' debts has reasons to release.
+- **Low water is declared** by *Kaphol*, and a declared low-water year puts the coast states
+  under its orders. There have been more of them in the last century than in the three
+  before.
+- **The stone trade.** A rich family's *khilatal* is dressed granite with cut letters. A poor
+  one is a beach cobble scratched with a nail. Both are said to weigh the same on the
+  wall.
+
 ## The two parties
 
 - ***Talhol*** (the coast; *Kaphol*; perhaps two-thirds). The order is to hold. *Dovar Harë* are
