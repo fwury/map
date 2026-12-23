@@ -16,6 +16,50 @@ its ships have beaten. About 12M people.
 
 ---
 
+## An ordinary day
+
+### On the Rim
+
+- **The look.** On waking, everyone goes to the door and looks at the Wall before
+  anything else. Its height, colour and sound are read as other peoples read the
+  sky. Nobody speaks of plans until they have looked.
+- **The doors.** A hall's inward doors are opened at first light. While any ship of
+  the hall is at sea they are not shut again, whatever the weather, and somebody
+  sleeps beside them.
+- **The first drink** of the day is tipped, a little, onto the threshold, towards
+  the Wall.
+- **Saying where.** A person leaving the hall says aloud where they are going, even
+  to the beach, so that they can be named properly if they do not come back.
+- **Work** is nets, boats, sheep and rain. Anything made is made to go to sea. A
+  thing built only to stay ashore is thought a little shameful, and is left
+  unpainted.
+- **The sign.** The turning sign is drawn in ash and salt over every door, and
+  redrawn whenever rain has taken it, which is daily. It is a child's task.
+- **One name a night.** At the evening meal one of the hall's dead is named and a
+  story told of them, in order down the list. A great hall takes years to go
+  through its names, and then begins again.
+- **Whoever comes wet is fed.** Nobody who arrives through weather is asked their
+  business before they are dry.
+- **Speech.** The farewell is *spend well*. The greeting to someone back from the
+  sea is *you were told* (that is, a poet has you). *Becalmed* is not said in jest.
+- **Children** play at going in: one stands in the surf with eyes shut while the
+  others shout like wind.
+- **The inner beach.** Wives, mothers and fishers go down to the beach under the
+  Wall in the evening, when they have someone out, and stand a while. Some call a
+  name. This is the commonest act of religion on the island.
+- **Night.** The sound of the Wall is what people sleep to. A lull wakes the whole
+  hall.
+
+### At sea
+
+- **The oar.** Each of the crew touches the steering oar on waking.
+- **The first of the stores** opened each day goes over the side, towards the Wall,
+  wherever it lies.
+- **The watch-verse.** Whoever takes the watch says the next lines of the crew's
+  reckoning, picking up where the last watch stopped. A long voyage gets through
+  the whole of it.
+- **The dead are named** at every landfall, the whole list.
+
 ## The telling
 
 **The homeless one.** Every storm is born over warm water and dies on land. One was born that

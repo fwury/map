@@ -16,6 +16,40 @@ about 900 years ago.
 
 ---
 
+## An ordinary day
+
+- ***Ukder*, the foot.** On waking, before speaking, one puts a bare foot to the earth
+  and stands a moment. Houses have one patch of floor left unpaved for it.
+- **Barefoot at home.** On one's own island one goes barefoot. Sandals are what a
+  stranger wears, and an islander puts them on only to board a boat.
+- **Low to the earth.** People sit, eat and sleep on mats on the ground. A sleeper's
+  head lies towards the island's *wāt* (heart).
+- **The first of everything** eaten or drunk goes onto the ground: a few grains, a
+  mouthful poured, before the first bite.
+- **Asking.** Nothing is taken from the *hildō* (ground) without asking: a stone
+  moved, a tree felled, a post-hole dug, a yam lifted. One asks aloud, waits a
+  breath, and leaves something. It is done a dozen times a day without thought, as
+  one says *excuse me*.
+- **Salt is washed off.** The sea is not unclean as dirt is. It is nobody's, and one
+  does not bring nobody's water onto a god. Everyone coming up from the shore
+  rinses in fresh water at the *dehutër* (washing place) before walking inland.
+  Fishers do it twice a day. Boats are rinsed before they are beached above the
+  tide line.
+- **The spring.** Whoever fetches water greets the spring, and clears a leaf or a
+  stone from its mouth before filling.
+- **The path** to the *wāt* is swept by the households in turn, as far as the rope.
+- **Speech.** The greeting is *how is it under you?* and the answer *it holds*. One
+  swears *on what I stand on*, and only ashore.
+- **Children** know every rock of their island by name before they can read
+  weather, and are scolded for throwing stones into the sea.
+- **Sickness** means that the *hildō* is displeased or that one has been too long
+  off it. The first cure is to lie on bare earth. The second is the *wāttsapnu*
+  (keeper).
+- **Dusk.** The household's eldest names the *hildō*, by its true name (*nā khila*),
+  quietly, at the door. The *nā khila* is not told to strangers.
+- **Away from home,** all of this is done to a *dōgām*, a pot of one's own island's
+  earth: the foot is set on it at waking, and the first mouthful goes into it.
+
 ## The telling
 
 **The water was first.** Before there was anywhere, there was the sea. It has no floor that
@@ -31,12 +65,12 @@ children's children. She lay in the middle of the sea, and her mountain could be
 forty islands. She had a heart, *Hilchenari Wāt*, a stone at her summit, warm to the hand.
 
 **The people.** The *hildōka* were lonely, and they let people come ashore. A person is a guest
-who has been allowed to stay so long that the *hildō* (ground) has come to know their feet.
+who has been allowed to stay so long that the *hildō* has come to know their feet.
 
 ***Sōkh*.** Then a thing came that had no *hildō*. It walked on the water, which nothing
 should. It came for *Hanë Chena*.
 
-***Wātdovar*.** Her priests were afraid. They took her *wāt* (heart) from the summit, wrapped it,
+***Wātdovar*.** Her priests were afraid. They took her *wāt* from the summit, wrapped it,
 and put to sea with it, to keep it safe on another shore. On the third day out of sight of
 land, the stone went cold in their hands. That night every island in the sea shook once. *Hanë Chena*'s mountain is still there, with *Sōkh* standing on it. She is not.
 
@@ -62,7 +96,7 @@ land, the stone went cold in their hands. That night every island in the sea sho
 ## The *selinod*: the cord
 
 - **A child's birth cord, the *selinod*, is buried in its *hildō*** on the day it is born, at a place
-  the family keeps, with the *wāttsapnu* (keeper) present. From then on that *hildō* knows that
+  the family keeps, with the *wāttsapnu* present. From then on that *hildō* knows that
   person, and that person has a god.
 - **One has one *hildō* only.** Marrying elsewhere, living elsewhere for fifty years,
   ruling elsewhere, changes nothing.
@@ -71,22 +105,7 @@ land, the stone went cold in their hands. That night every island in the sea sho
   *wāttsapnu*, in silence, before the whole island. The person is then no *hildō*'s, and is
   put in a boat.
 
-## The day
-
-- ***Ukder*, the foot.** On waking, before speaking, one puts a bare foot to the earth and
-  stands a moment. Houses have one patch of floor left unpaved for it.
-- **The first of everything** eaten or drunk goes onto the *hildō*: a few grains, a
-  mouthful poured.
-- **Salt is washed off.** The sea is not unclean as dirt is. It is nobody's, and one
-  does not bring nobody's water onto a god. Everyone coming up from the shore
-  rinses in fresh water at the *dehutër* (washing place) before walking inland. Boats are
-  rinsed before they are beached above the tide line.
-- **Nothing is taken from the *hildō* without asking:** a stone moved, a tree felled,
-  a well dug. One asks aloud, waits, and leaves something.
-- **At dusk** the household's eldest names the *hildō*, by its true name (*nā khila*), quietly,
-  at the door. The *nā khila* is not told to strangers.
-
-## The *wāttsapnu* (keeper) and the *wāt* (heart)
+## The *wāttsapnu* and the *wāt*
 
 - **Every *hildō* has a *wāt*:** a place, not a thing. A summit, a spring-head, a
   cave, a single tree. It is where the island is most itself, and it is usually

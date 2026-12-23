@@ -19,6 +19,39 @@ country of *Rō Dēlka*, and abroad. About 22M people, 15M of them in the home c
 
 ---
 
+## An ordinary day
+
+- **Rising.** One washes hands and face before going near the well, and goes to it
+  barefoot. The well's platform is swept every morning by whoever arrives first.
+- ***Kan Hap*, first water.** Before sunrise someone from each household draws. The
+  first vessel is not drunk. It is carried round and poured, a little, into the hands
+  of whoever is met on the way home, whoever they are.
+- ***Ukwatsitsi* (the dawn verse)** is sung at the well's lip, down the shaft, so that it
+  comes back up.
+- **Never drink alone.** Before drinking, at any hour and in any place, one offers the
+  vessel to whoever is nearest. In a crowd this is a glance and a lifted cup. Alone,
+  one pours a few drops on the ground first.
+- **Asked for water, one gives it:** at the door, on the road, in the middle of a
+  bargain or a quarrel. Children are taught to run out with a cup when a stranger
+  stops. An enemy at the well is given water first and spoken to afterwards.
+- **The greeting** is *have you drunk?* The answer is *I have; drink.*
+- **Work.** Handwork is honoured, and a verse is kept under the breath while doing
+  it: weavers, smiths and drivers each have the verses that fit their rhythm.
+- **The *ipstër* (trough, the well's kitchen)** feeds whoever comes, every day, from
+  one pot. People sit on the ground in one row, with no place higher than another,
+  and are served in the order they sat. Each household cooks there one day in the
+  month, and brings a tenth of what it earns each week, in kind.
+- **At home** the family eats the same way: on the floor, in a row, with servants
+  and guests among them.
+- **The *Gāmyamarë* (the sworn)** tie on the rope each morning with a verse, and
+  scour the iron cup with ash each night. A stranger may ask to drink from it at any
+  time.
+- **Looking down.** Most people stop at the well once in the day, for a minute or for
+  an hour, and look down the shaft. Nothing is said.
+- ***Dukwatsitsi* (the evening verse)** is sung at home, over a bowl of water, which is
+  then drunk in turn by everyone in the house from the same rim.
+- **Nobody is charged for water,** by anyone, ever.
+
 ## The telling
 
 **The dry years.** The country between the two faiths had no river. Its water was in wells,
@@ -60,20 +93,6 @@ there, and dug alone for a year. When he struck water he called to the road: *Ka
 - **A well is a meeting.** To look down a well shaft at the disc of sky lying on the dark
   water is to see the place where the two touch. People go and look, for a long time, and
   call it *Nukhrits*, the looking-down.
-
-## The day
-
-- ***Kan Hap*, first water.** Before sunrise someone from each household goes to the well. The first
-  vessel drawn is not drunk. It is carried round and poured, a little, into the hands of
-  whoever is met on the way home, whoever they are.
-- ***Ukwatsitsi*** (the dawn verse) is sung at the well's lip, down the shaft, so that it comes back up.
-- **the *ipstër* (trough, the well's kitchen).** Every well has a kitchen, and the kitchen feeds whoever comes, each day,
-  from one pot. People sit on the ground in one row, with no place higher than another,
-  and are served in the order they sat.
-- ***Dukwatsitsi*** (the evening verse) is sung at home, over a bowl of water, which is then drunk in turn
-  by everyone in the house from the same rim.
-- **Nobody is refused water.** An enemy at the well is given water first and spoken to
-  afterwards.
 
 ## *Hapwatsi*: the Song
 
@@ -121,7 +140,7 @@ there, and dug alone for a year. When he struck water he called to the road: *Ka
 - The ninth *Tsitokhnu* was dying of wounds, and the people asked for the rope.
 - He coiled it and laid it on the lip of the well. He said that there would be no tenth.
   From then on the teacher was two things: *Hapwatsi*, and the people drawing.
-- ***Tsunhol*, any five.** Five of the *Gāmyamarë* (the sworn), met at a well, hold the authority that a *Tsitokhnu* held.
+- ***Tsunhol*, any five.** Five of the *Gāmyamarë*, met at a well, hold the authority that a *Tsitokhnu* held.
   What they decide binds those who asked. Five others, elsewhere, may decide otherwise,
   and often do.
 - **All the *Gāmyamarë*, met together,** have gathered only four times (*Yap Gāmyamarëri Hīmsëka*). What that gathering
@@ -211,7 +230,7 @@ there, and dug alone for a year. When he struck water he called to the road: *Ka
 
 | Body | People | Where | What marks it |
 |---|---|---|---|
-| **The *Gāmyamarë*** (the sworn) | 5M | Everywhere | The four things carried. They hold the wells. |
+| **The *Gāmyamarë*** | 5M | Everywhere | The four things carried. They hold the wells. |
 | **The *Hapdopnwë*** (the drawers) | 10M | The home country, under two foreign rulers | They keep the day, the *ipstër* and *Hapwatsi*. |
 | ***Lamtsitwan*** (the people abroad) | 6M | Ports, garrisons and railheads | A well and a kitchen wherever there are five. |
 | ***Lūsopnwë*** (the Waiters) | 0.6M | A hill district at home | They hold that a tenth *Tsitokhnu* lives. |

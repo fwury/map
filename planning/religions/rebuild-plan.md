@@ -206,3 +206,15 @@ jokes at the religion's expense; borrowed structure must not show as a device.
 
 The author asked for **new short outlines first**, several per religion, before any full draft.
 They are in `families/options/IDEAS-5.md`.
+
+## Daily practice first (author, 2026-12-23)
+
+"Religions should be built from daily practices outward. I think you're focusing too much on lore.
+The way peoples experience religion isn't the grand tales and theologies, but rather the daily
+practices. But still the grand tales and theologies, if applicable, should be built deeply. If any
+recent religions you've built neglected daily practices, add daily practices back."
+
+Applied: every religion file now opens with **An ordinary day** before the telling: waking, walking,
+water, food, work, speech, children, sickness, dusk. Done for the Coil, Winter, the Well, the Ground
+and the Storm's Own on the same day. Design order from now on: the day, then the year and the life,
+then the telling and the theology, then institutions and history.

@@ -15,6 +15,54 @@ length of it that lies round that city.
 
 ---
 
+## An ordinary day
+
+Most people of the deltas will never see a *tāmbiks* (descent) and may hear *Mukkhirs* (the
+telling) a few dozen times in their lives. This is what the religion is on every other day.
+
+- **Waking.** In the floor of every house is ***tāmokhtsi*, the little pit:** a jar of dark
+  water sunk to its rim, with a lid. The first to wake lifts the lid. A Gulikhē breathes
+  over it, warm; a human hums one low note for as long as a breath lasts. Each person
+  who wakes joins the note before speaking, so that in a large house it is held
+  unbroken until everyone is up. Nobody says a word before they have done it.
+- **Walking.** People walk softly. Shoes are soft-soled. A child who stamps is told, not
+  unkindly, *someone is sleeping.* Nobody runs on a dyke.
+- **Setting down.** A heavy thing is lowered, never dropped. If a pot or a beam falls, the
+  person who dropped it crouches, lays a palm flat on the ground, and waits a breath
+  before picking it up.
+- **Fetching water.** Wells are covered. The lid is lifted, the water drawn, and the lid
+  put back at once. One does not look at one's face in it. A bucket is carried so
+  that the sun does not flash from it onto other water.
+- **The market** is quiet. Sellers do not cry their goods. They tap a wooden clapper,
+  softly, each with a rhythm of their own, and a delta market is known to strangers by
+  its murmur.
+- **Fire and light** are kept on the side of the house away from the jar. Lamps near
+  water are shaded on the water side. Nobody carries a flame to a well or a bank after
+  dark.
+- **The turn on the stair.** Every household owes voices to *Nukhwatsi* (the drone) at the
+  city's *tāmokh* (stepped pit). An adult goes about once a month, for one watch of the
+  day or night, with a cushion and a shawl. People say they are going *to sit with it*.
+  Afterwards they are given something sweet at home and left in peace for the evening.
+- **Speech.** The greeting is *is it quiet with you?* and the answer *quiet*. A promise is
+  made *by what holds*. The worst thing to wish on anyone is that it turn under them.
+- **Children** are sung to sleep on the drone's note. Their first lesson is the names of
+  the nearest *gulikolka* (coils), and their games are games of stillness: who can
+  stand longest on one foot at the dyke's edge without the water noticing.
+- **Sickness.** Restlessness is the symptom people fear. The sick are laid on the floor
+  nearest the jar. If the jar's water shivers with no cause, the household stops what
+  it is doing and sends for a *tāmokhtsapnu* (priest of the pit).
+- **Digging** deeper than a grown person's height needs a priest, who asks leave of the
+  *gulikol* and listens for the answer.
+- **Crossing over.** Each *gulikol* has its own note. A traveller stops at the boundary
+  stone, listens, and hums the new one before going on. People know they have left
+  home when the note changes, and it is the note they are homesick for.
+- **Dusk.** A few grains of the evening rice are laid on the jar's lid. The lid is lifted,
+  the note is held once more, the grains are tipped in, and the jar is covered. Only
+  then are lamps lit.
+- **Night.** Nobody goes to the water.
+- **At the turn of the flood** all of this is kept more strictly for three days:
+  markets close, boats are poled and not rowed, and voices are barely raised.
+
 ## *Mukkhirs*: the telling
 
 This is told in the dark, at *Haphiksri Wils* (the turn of the flood), by the oldest person present. It is never
@@ -25,7 +73,7 @@ floor, and it was not at rest, because it wanted to be everything, and it alread
 
 ***Kolnod*, the Lying-Down.** *Hanë Guli* (the great snake) was in it. Nobody says where it came from. It grew weary of there
 being nothing to lie against, and it turned on itself and drew its body tight, coil on coil, and
-lay still. Where the *gulikolka* (coils) closed, *Nāhap* was shut out. Inside each loop the water grew quiet,
+lay still. Where the *gulikolka* closed, *Nāhap* was shut out. Inside each loop the water grew quiet,
 and thickened, and the first mud rose.
 
 ***Kan Kutë*, the First Mud.** On the mud came reeds, and in the reeds, birds. The land is what *Hanë Guli*'s
@@ -60,7 +108,7 @@ What that means is the whole quarrel of the religion.
 - **The fear is that it will move.** Every flood is *Hanë Guli* shifting in its sleep.
   An earthquake is a *gulikol* drawing breath. A year without a flood is worse: it is lying
   too still, and may be gone.
-- **Underneath it *Nāhap* is still there.** In the *tāmokh* (stepped pit), on a quiet night, the old
+- **Underneath it *Nāhap* is still there.** In the *tāmokh*, on a quiet night, the old
   priests say one can hear it: not a sound, but a wanting.
 
 ## The *tāmokh*
@@ -70,7 +118,7 @@ What that means is the whole quarrel of the religion.
   round it.
 - **The water is its skin.** Nothing is thrown into it. Nobody washes in it or drinks
   from it. No lamp is ever carried below the third stair.
-- ***Nukhwatsi* (the drone).** On the lowest dry stair people sit and hold one low note, by turns,
+- ***Nukhwatsi*.** On the lowest dry stair people sit and hold one low note, by turns,
   day and night, without a break. It has not stopped in any living city since that city
   was founded. In a Gulikhē city it is breathed hot, and the stair is warm. In a human
   city it is hummed, and passes from throat to throat like a carried flame.
@@ -89,27 +137,13 @@ What that means is the whole quarrel of the religion.
 - **The ruler goes down first.** Without crown, cloth or sandals, the ruler of the city
   descends to the water's edge, kneels in it, and says aloud everything that was done
   wrong in the city that year. *Nukhwatsi* does not stop for it.
-- **Then the *tāmokhtsapnu* (priest of the pit) goes under.** The eldest priest walks down the last
+- **Then the *tāmokhtsapnu* goes under.** The eldest priest walks down the last
   stairs into the water, in darkness, until it closes over, and stays for as long as
   the hymn above lasts.
 - **What they say on coming up is the city's year.** It is said once, and is not
   explained.
 - **Some do not come up.** The year is then called a *tsapar khumā* (held year), and nothing new is
   begun in it.
-
-## In the house
-
-- ***Tāmokhtsi*, the little pit.** Sunk in the floor of every house is a jar of dark water with a
-  lid. It is opened at dusk and at dawn. A Gulikhē breathes over it; a human hums
-  over it, one note, as long as one breath lasts.
-- **Stillness is courtesy.** Children are taught not to stamp, not to shout near
-  water, and not to run on a dyke. Heavy things are set down gently.
-- **Light and water are kept apart.** No lamp is carried to a well or a bank at night.
-  Wells are covered. Reflections of flame on water are bad to look at.
-- **Digging** deeper than a grown person's height needs a priest, who asks leave of
-  the *gulikol* and listens for the answer.
-- **The flood's turn** is kept in near silence for three days. Markets close, and
-  boats are poled, not rowed.
 
 ## The dead
 

@@ -14,6 +14,56 @@ under the ice. About 120M of its 142M people.
 
 ---
 
+## An ordinary day
+
+The great night comes once a year. On the other days the religion is small, constant and
+mostly addressed to the *dōharë* (the gods of the places), whom people live beside.
+
+- **The hearth.** Whoever rises first uncovers the fire and feeds it a pinch of meal. In
+  summer the people of the house are then named aloud at it, one by one, as they come
+  in. In winter nobody is counted aloud, and each is touched on the head.
+- **Passing the god.** Everyone passes a holy place on the way to work: a spring, a
+  stone, a tree. One greets it by name, tells it the news in a sentence (a calf, a
+  quarrel, a letter come), and leaves something small: a flower, a mouthful of water,
+  a pebble turned over. People talk to their *dōhar* as to an old neighbour, and
+  ask it for ordinary things.
+- **Nothing sleeps outside.** Each evening, in every season, somebody walks the yard
+  and brings in whatever has been left: tools, washing, a toy, the dog. It is the
+  children's chore and their first religious duty. A thing left out overnight is
+  brought in next morning with an apology.
+- **Nobody sleeps outside either.** A traveller on the road at dusk is taken in by
+  the nearest house without being asked. The country has few inns. The first
+  question is ***Kari duru?* (whose road?)**, and the second is whether they have
+  eaten.
+- **The measure.** Every household measure, jar and sack has a line scored at its
+  tenth. Pouring to the line first is a habit of the hand. A false measure is the
+  thing children are punished hardest for.
+- **The first slice** of every loaf is not eaten by the house. In summer it goes to
+  the *dōhar* or to the first person who passes. In winter it is set on the
+  ***sakhufa* (her-door):** a small shuttered opening in the south wall of every
+  house, never used as a window, where a cup also stands from first frost.
+- **The stores.** One enters a *jensota* (storehouse) barefoot and speaks low in it.
+  The grace over every opened store and every first loaf is
+  ***Pumitsapar, o Sari Hali tsefar* (gathered in, and her part given).**
+- **Speech.** *Gathered in* is what one says at parting in the evening. The common
+  blessing is *may you be counted*. The worst thing that can be said of a person is
+  that they were left out.
+- ***Kumkhor*, winter speech.** From first frost voices are lowered out of doors.
+  One does not call a person's name across open ground, and does not count anything
+  aloud. She is not named: she is *Sa*.
+- **Knocking round.** After every night of hard frost each house knocks at the next
+  and waits for an answer, and so on down the valley. A door that does not answer
+  is opened.
+- **The first frost** is met by the eldest of the house, who goes out before dawn,
+  bareheaded, and stands until it is light.
+- **Sickness and bad luck** are taken to the *harkhilanu* (master), who names the
+  *dōhar* that has been slighted. The cure is usually a visit and a gift.
+- **Children** are told that she is not to be feared by those who are counted. They
+  are shown how to stand still, and play at it.
+- **In the mill towns** the same things are done in less room: a cup on a south
+  window-sill, a loaf's first slice left on the stair, a street's one tree greeted
+  on the way to the shift.
+
 ## The telling
 
 It is told in pieces. Each of *Yap Lū Kan Duruka* (the forty-one roads) owns one part of it, and no one person may
@@ -111,7 +161,7 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
   kilns are let die at dusk. It is the one night of the year without flame.
 - **Everyone stands outside.** Each household stands at its own door, facing south,
   with its children, its old people and its beasts brought out and counted. The
-  *jensota* (storehouse) doors are opened.
+  *jensota* doors are opened.
 - **Nobody speaks.** Not a word is said from dusk until first light. Infants are held
   against the chest.
 - **She passes.** Most years nothing is seen. People feel the cold deepen, and stop,
@@ -152,19 +202,6 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
 - The empire ended that year, three hundred years ago. Every body of the faith
   reads *Yakbēn* differently, and every child is taken, once, to see it from
   the ridge.
-
-## In the house
-
-- **The hearth is the *hurkhila*.** To be of a house is to have been named at its fire.
-- **The south wall** of every house has a small shuttered opening, the *sakhufa* (her-door), never used as a
-  window. In winter a cup is set on its sill.
-- ***Kumkhor*, winter speech.** From first frost, voices are lowered out of doors. One does not
-  call a person's name across open ground. One does not count anything aloud.
-- **A grace** is said over every opened store and every first loaf: *Pumitsapar, o Sari Hali tsefar* (gathered in, and *Sari Hali* given).
-- **The first frost** is met by the eldest of the house, who goes out before dawn,
-  bareheaded, and stands until it is light.
-- **Children** are told she is not to be feared by those who are counted. They are
-  shown how to stand still.
 
 ## Those who hold the gods: the *harkhilanwë* (masters)
 
