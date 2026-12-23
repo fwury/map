@@ -109,3 +109,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
   the god as the faithful call it, *Hanë Guli*.
 - Left in English as ordinary words: the throne, the lament (generic), the tellers, the tail
   (glossed once as *gulitsō*), "joined drone" and the engines' droning.
+
+## The One Who Comes in Winter (2026-12-23)
+
+- Names from `winter-names.md`, no open choices. Own name *Kumdirnu*; outsiders' *Yaklakhu*; the
+  goddess in winter is *Sa*, and the pronoun "she" stays English in running text.
+- Left in English as ordinary words: store, pass, the dead kings, the telling (generic), "no share".
