@@ -1,7 +1,7 @@
 # *Kumdirnu* (the One Who Comes in Winter)
 
 **Status:** approved by the author on 2026-12-23. Outline D in
-`families/options/IDEAS-5.md`, chosen by the author. It replaces the rejected `world/knack.md` as
+`families/options/IDEAS-5.md`, chosen by the author. It replaces the rejected `rejected/knack.md` as
 the way of Selidō. Written from the myth outward.
 
 **Kind:** a single religion with regional bodies. One great goddess of the cold, a household of
