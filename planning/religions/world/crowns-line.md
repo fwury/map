@@ -69,14 +69,14 @@ that mana keeps light, and a fall to the floor kills.
 ## Through a life
 
 - **Birth.** The child is carried to the *kaprō* and given a *hankhila* (whistle-name), whistled up.
-- ***Kan Lēn*** (first *lēn*; about ten). The child is given a partner, often a cousin, and the two tie
+- ***Kan Lēn*** (first line; about ten). The child is given a partner, often a cousin, and the two tie
   each other on before the lineage. From then they answer each other every morning.
-- ***Lēnnids*** (vow-tying; marriage). a *lēn* is tied between the two at the *kaprō*, and both pull. A spouse
+- ***Lēnnids*** (vow-tying; marriage). A *lēn* is tied between the two at the *kaprō*, and both pull. A spouse
   and a *lēnnuzu* may be different people. Where they are, the partner is the nearer bond,
   and a spouse knows it.
-- **A fall.** One who falls is *Alakapdovar* (taken by the *Alakap*). Their *lēn* is brought to the *kaprō* and the
+- **A fall.** One who falls is *Alakapdovar* (taken by the Crown). Their *lēn* is brought to the *kaprō* and the
   end is examined by the whole lineage: cut (*okhar*), frayed (*perar*) or untied (*wahar*). A frayed end clears the
-  partner, who *held until the *lēn* would not*. An untied end does not. Every such end is
+  partner, who *held until the line would not*. An untied end does not. Every such end is
   hung in the *kaprō*, and an old *Alakap* carries hundreds.
 - **Death.** A death is announced by three calls that nobody answers. At night the
   ***Mulsopnwë*** (the Under-Deck people) come and let the body down on a long *lēn* to *Mul Dō*, in
@@ -94,7 +94,7 @@ that mana keeps light, and a fall to the floor kills.
   three sizes.
 - ***Mul Dō* is death.** The dead go down and stay down. What is left of them calls up on
   dark nights, lonely, wanting company. To whistle down is to invite them up.
-- **A person is half of a pair.** The language has a *we* that means *we two on one *lēn**; scholars call it *nalēn*.
+- **A person is half of a pair.** The language has a *we* that means *we two on one line*; scholars call it *nalēn*.
   *Tsafin, o lāk* (I hold, so you are) is meant exactly.
 
 ## The telling
@@ -124,7 +124,7 @@ Then it ended. The lineages have never agreed on what it was.
 
 ## Who does what
 
-- ***Alakapkhulnwë*** (*Alakap*-listeners)**.** Old women, mostly, who know the *Alakap*'s signs. They choose the days,
+- ***Alakapkhulnwë*** (Crown-listeners)**.** Old women, mostly, who know the *Alakap*'s signs. They choose the days,
   read the fallen limbs and lead the inquiry into a fall.
 - **The *Mulsopnwë*.** A hereditary people in each district who handle the dead and go down to
   the lowest layers to do it. They live on the lower decks, marry among themselves, and are
