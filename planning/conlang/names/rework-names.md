@@ -383,9 +383,8 @@ unforgiven for ever, the words are enough. 3 forms.
 | Working name | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
 | the stage towns | — | ***Dertërbēnka*** | stage-towns | *dertër* (stage) |
-| the left bank / the right bank | ***Nēkdō*** / ***Yārdō*** | — | left-land / right-land | |
 
-**Already named:** the unwalked (*tē bekarë*), the proxies (*Danbeknwë*). **Remaining (3):** wax and
+**Already named:** the banks (*Nēkwan* / *Yārwan*; *Nēkdō* / *Yārdō* withdrawn), the unwalked (*tē bekarë*), the proxies (*Danbeknwë*). **Remaining (3):** wax and
 jars, who dies walking, strangers on the road. 3 forms.
 
 ## 29. The Answerer tree (`families/trees/answerer.md`)
@@ -394,9 +393,8 @@ jars, who dies walking, strangers on the road. 3 forms.
 |---|---|---|---|---|
 | the unentered | *tē jetar* | ***Tē Jetarë*** | the unwritten | |
 | the fed (humans among the horned) | *ebtsirar* | ***Ebtsirarë*** | the fed | *ebtsir* (feed), as in *ebtsirsotaka* |
-| the Watch (a month on the ridge) | ***Galkapdīms*** | — | the ridge-watch | *dīms*, from the Shafts' *dām* |
 
-**Already named:** Askers (*Niknwë*), Bailiffs (*Rukhniknwë*), the Late (*Dukdirnwë*), short judges
+**Already named:** the Watch (*Rettërka*, the month on the ridge; *Galkapdīms* withdrawn), Askers (*Niknwë*), Bailiffs (*Rukhniknwë*), the Late (*Dukdirnwë*), short judges
 (*Hwen Khulnwë*), the share-pit (*ipstsit*), the horn-house (*deksota*), the sawn (*Dekokharë*),
 the Hungry Day (*Tsālri Imël*). **Remaining (3):** a case outlives its parties, truth as a weapon,
 additions for sale. 3 forms.
