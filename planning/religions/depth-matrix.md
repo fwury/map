@@ -13,14 +13,17 @@ coordinator alone; no subagents write ideas.
 | *Tsutlakhu* | 85M | nothing lasting on purpose: ranks earned by giving, recitation lineages, a state run by examined poets | memory schools with rival oral canons | how fast things must turn; three peoples' forms | household turnover; eater gods; graded feast titles; drunken oracle societies; sharing communes; a hidden bone-washers' cult; the poets' state |
 | *Tē Jetarka* | 70M | valley cults linked by night fairs; initiation grades of names; tellers' houses; a state registry of false gods | night-tale cycles; a written daytime literature of epithets; old epics with the names cut out | uplands, ports, registry, and the party that wants a sealed roll | day law and night religion; a ruined classical pantheon; bearer succession; initiations; the official decoy cult with real clerks; great houses' private gods |
 | *Rō Dōka* | 45M | clans and confederations; a khan's lake court | epic singers; genealogy | one Ground or many; east and west; settled and moving | carrying; summer assembly and law; raiders' age-sets; cairn people; a revival of the one Grass |
-| The Knack (draft) | 120M | houses, craft guilds, eight fair circuits with sworn bookmakers; go-betweens; no clergy | bookmakers' rhymed reckonings of trial results; why-clubs; one untested compilation | whether a knack may be written; who may hold one; whether anything works | the untreated strip; terms with small gods; betting fairs; sworn guild secrets; why-clubs; the paper country; the bare-fielders |
-| The Estates (draft) | 145M | cities, each one god's household with seven departments and a bank; families of cities by their gods' descent; one ridden throne; leagues | flood-leavings records; gods' table lists; laments | whether the river owns the basins; what a god is (body, line or water) | Gulikhē cave pools and breath-oaths; basin cities; debt reeds and breakings; omen readers; the river's throne; leagues with voting gods; Homecomers |
+| The Knack (REJECTED) | 120M | houses, craft guilds, eight fair circuits with sworn bookmakers; go-betweens; no clergy | bookmakers' rhymed reckonings of trial results; why-clubs; one untested compilation | whether a knack may be written; who may hold one; whether anything works | the untreated strip; terms with small gods; betting fairs; sworn guild secrets; why-clubs; the paper country; the bare-fielders |
+| The Estates (REJECTED) | 145M | cities, each one god's household with seven departments and a bank; families of cities by their gods' descent; one ridden throne; leagues | flood-leavings records; gods' table lists; laments | whether the river owns the basins; what a god is (body, line or water) | Gulikhē cave pools and breath-oaths; basin cities; debt reeds and breakings; omen readers; the river's throne; leagues with voting gods; Homecomers |
+| The Coil That Holds (draft) | 145M | cities round stepped pits; independent pit priests; Gulikhē cave houses; one throne; leagues of cities on one coil | an unwritten telling with variants; the sayings of the descents; laments | is it asleep, holding or waking; where is the head | cave breath; the pit and the drone; the descent of the year; the lament and the Unheld; the throne's Speaking; household stillness |
 
 Older world religions (*Pakhwan*, *Holsël*, *Wīslakhu*, *Rettsirarë*, *Durulakhu*, *Koltsap*) are
 audited after these and deepened only where they are thin.
 
 Motifs already used, not to be repeated in new sections: an empty chair; a sealed roll; two names
 per person; a year in two legal halves; a kept room; a missing page; a tally of thirteen.
+
+**Lesson of 2026-12-23:** begin from the myth and the worshipper's experience of the god; great gods; no wry tone; institutions in proportion (see `rebuild-plan.md`).
 
 ## Status (2026-12-22)
 

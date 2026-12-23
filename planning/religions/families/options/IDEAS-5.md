@@ -1,6 +1,6 @@
 # Ideas 5: new outlines for the deltas and for Selidō
 
-**Status:** OUTLINES, awaiting the author's choice (written 2026-12-23). They replace the rejected
+**Status:** the author chose outline A (the Coil That Holds) for the deltas and outline D (the One Who Comes in Winter) for Selidō on 2026-12-23. B, C and E are not used. They replace the rejected
 drafts `world/knack.md` and `world/estates.md`, and the Selidō outline "the Turn" in `IDEAS-4.md`,
 which had the same faults. Each starts from a myth and from what it is like to stand before the
 god. The borrowed structure (Mesopotamian for the deltas; Inca, with a Taoist strand, for Selidō)
