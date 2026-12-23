@@ -254,7 +254,7 @@ is *Derkhornwë*) to *Dergër*.
 
 ### Poor ground
 
-- **Pledged ground is poor ground.** A *yamar bēn* must give land when the day comes, and gives
+- ***Yamardō* (pledged ground) is poor ground.** A *yamar bēn* must give land when the day comes, and gives
   what it can best spare: marsh, scree, a flood plain. Many *Hōpdë bēnka* have moved twice.
 - **The stayer is chosen young.** The child who inherits the duty is usually the one a
   family can do without. The clever ones are sent away before the *tsikhs* falls.
@@ -346,7 +346,7 @@ There are no priests.
 - **The works.** A canal, a railway and three mine tunnels now cross the *duru*. Are they things set
   before it? *Rokë Retar* says each was told and it did not say otherwise. *Jiw Retar* says a rail
   is a wall lying down.
-- **The robbed *mettalka*.** The old *mettalka* along the edges of the *duru* are dressed stone,
+- **The *Dovar Mettalka* (the robbed *mettalka*).** The old *mettalka* along the edges of the *duru* are dressed stone,
   and new towns have been carting them off for foundations. *Jiw Retar* holds that the *mettalka* mark the edges of
   the *duru* and are part of *Yamar Kan*.
 - **The unnamed towns.** Mining towns and rail camps founded in the last century were never put in

@@ -41,7 +41,7 @@ Hunkhē, a people who live by the nose, and one or two million human herders amo
 - ***Hūltsōri Imël* (a still day).** When no wind blows there is no news and no god. People stay home, do not
   trade or travel, and eat once, after dark. An hour's calm is waited out sitting down.
 - **A stranger** is fed, because a wind brought them: *Hūl sata pārōl.*
-- **The second nose.** Anyone may say what they smell. But a thing is not held to be known
+- **The *Nēt Rō* (the second nose).** Anyone may say what they smell. But a thing is not held to be known
   until a second person, who has not heard the first, says the same. People step apart to
   face, and come back to compare. This is the habit that outsiders notice, and it has made
   the Hunkhē hard to lie to.
@@ -68,7 +68,7 @@ relatives.
 
 - ***Dokhhūl*** was once two winds, a brother who brought true news and a brother who
   brought false. The false one was caught and his road was taken from him. People say 
-  *Dokhhūl* still has his brother's habits on some days, which is why a second nose is
+  *Dokhhūl* still has his brother's habits on some days, which is why a *Nēt Rō* is
   wanted.
 - ***Garpārnu*** is late every year, and every year the herds thin while she comes. The
   songs do not excuse her. She is loved as a mother is who was never there on time.
@@ -161,13 +161,13 @@ first of *Tsuzawan*.
 
 ## Country by country
 
-- **The home savanna** (round the old homeland). The most winds and the oldest songs. Every
+- ***Wōnhitdō* (the home savanna)** (round the old homeland). The most winds and the oldest songs. Every
   valley has two or three of its own. a *nētreta* here is nothing special: the grandmothers do
   it.
-- **The eastern marches.** *Dokhhūl* arrives here first, and stale nowhere. The marches sell
+- **The *Ukdōka* (the eastern marches).** *Dokhhūl* arrives here first, and stale nowhere. The marches sell
   his news westward: a runner carries a reading, sworn by two noses, to towns that will get
   the same wind a day later. It is a paid trade and an honest one.
-- **The fire plains.** *Hurhūl*'s country. The bargaining with him is the year's great
+- **The *Hurralka* (the fire plains).** *Hurhūl*'s country. The bargaining with him is the year's great
   rite, and the herder who makes it is the nearest thing these people have to a chief.
 - **The rivers.** See the forms. Savanna people regard river worship as one long night facing
   and nothing else, and river people regard the savanna as noisy.
@@ -178,7 +178,7 @@ first of *Tsuzawan*.
 ## The low side of it
 
 - **Bought readings.** a *nētreta* is paid, and a reading can move a herd's price. Every market has
-  a story of a *nētreta* who smelled sickness in a rival's cattle. The second nose is the
+  a story of a *nētreta* who smelled sickness in a rival's cattle. *Nēt Rō* is the
   guard against it, and second noses can be paid too.
 - **The college before a war** takes a month. Kings have learned that it can be made to take
   two, or one week, and that what it finds on the border winds depends on who asked.
@@ -217,12 +217,12 @@ first of *Tsuzawan*.
    about thirty winds to several hundred.
 6. ***Nētretāri Lām*** (the readers; from about 3,000 years ago). Kings take them as advisers.
 7. ***Tsuzawanri Lām*** (the Watch; from about 2,600 years ago).
-8. **The false season** (about 1,700 years ago). A college announced *Garpārnu*'s
+8. ***Rukharimël* (the false season)** (about 1,700 years ago). A college announced *Garpārnu*'s
    first day eleven days early, to please a king who wanted his coronation feast on it. The
    herds were driven to wet-season pasture and a third of them died. The king was killed by
    his own trackers. Since then a *Hūlhēmri Imël* is called by whoever smells it, anywhere,
    and no college may proclaim one.
-9. **The river parting** (about 1,100 years ago). River people stopped keeping the savanna's
+9. ***Ortīs* (the river parting)** (about 1,100 years ago). River people stopped keeping the savanna's
    *Hūlhēmri Imëlka*, which do not reach them, and kept only the nights. There was no quarrel.
    The two simply ceased to attend each other's feasts.
 10. ***Nētri Lām*** (the smell; the last ninety years).
@@ -250,10 +250,10 @@ first of *Tsuzawan*.
 
 - ***Nētnemar* has a smell.**
 - **The *Welnwë*** mean to walk into it, toward wherever it comes from.
-- ***Hurhūl* has broken the bargain four years running.** The fire plains are saying
+- ***Hurhūl* has broken the bargain four years running.** *Hurralka* are saying
   that he has stopped listening, and some that he was never asked properly.
 - **a *nētreta* has sworn to a smell of sickness** in the royal herd of the southern kingdom,
-  and no second nose will come forward.
+  and no *Nēt Rō* will come forward.
 
 ## The true layer
 
@@ -264,7 +264,7 @@ first of *Tsuzawan*.
   liveliest worship is also the only worship that is answered.
 - ***Hurhūl*'s bargain** was once kept by a real fire spirit of the plains, long since
   starved. Two years in three is what chance gives.
-- **The second nose is the truest thing in the faith.** It is why the *nētretā* are good.
+- **The *Nēt Rō* is the truest thing in the faith.** It is why the *nētretā* are good.
 - ***Nētnemar* is not a wind and not a power.** A working far to the south-east holds one
   valley still. At long intervals it tightens and pushes out air whose fine pattern has been
   stilled, with nothing living in it. The prevailing wind carries that air over the savanna.

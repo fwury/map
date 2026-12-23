@@ -653,14 +653,14 @@ These are customs, and the faith itself says they are not worship.
 ## Inherited guilt
 
 - **Born owing.** The faith began as penance for a killing, and a child of the
-  coast is born owing it. The Reckoners keep lists of the killers' heirs, and people on
+  coast is *lēpseli* (born owing) it. The Reckoners keep lists of the killers' heirs, and people on
   those lists do not get boat-shares.
 - **Paid lamps.** Coastal states pay the lamp-keepers. Stewardships are elected, and the
   same houses are elected.
 - **The second gift.** The dying are walked into the empty country to leave nothing
   behind. Not all who are walked in asked. The old and the costly go sooner than the
   loved.
-- **Mourning for hire.** Their nurses and mourners sit with any faith's bereaved, for a
+- ***Wakhwurnu* (mourning for hire).** Their nurses and mourners sit with any faith's bereaved, for a
   fee that the bereaved do not feel able to bargain over.
 - **The corpse-keepers** live in the one house in a country with no gods and no dead. They
   go there for life, and about one in five walks out into the flats within ten years.
@@ -815,7 +815,7 @@ There is no worship. Practice is conduct, reflection and service.
   but the house, and the house knows it.
 - **Examined, not born.** The teachers despise lineage and examine for office. Their own
   children pass at four times the common rate.
-- **The registry.** To end the cordless underclass they write everyone down. A list of
+- ***Hanë Khelan* (the registry).** To end the cordless underclass they write everyone down. A list of
   every person, with parents, is also what a tax-farmer and a recruiting officer want.
 - **No rite at all.** The faith offers a dying person a case to consider. Most of its
   families send for a mourner from the Cold Current, and are a little ashamed.

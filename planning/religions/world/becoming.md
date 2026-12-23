@@ -144,13 +144,13 @@ A faith that forbids keeping has made its people expert at it.
 - **Kept in other hands.** What may not be held can be lent. A rich family's wealth is a web
   of things passed on to people who owe it. It holds nothing and is owed everything, and
   this is called generosity.
-- **Passing on downward.** Worn tools, sour beer and houses near collapse are given to the
+- ***Nukhtsips* (passing on downward).** Worn tools, sour beer and houses near collapse are given to the
   poor, who may not refuse a gift. A poor household spends much of its year pulling down
   what it was handed.
 - **Grief on a clock.** A widow still weeping after the fruit is told that she is keeping.
   Neighbours come to finish her husband's things for her. Most people learn to mourn where
   nobody sees.
-- **The unmended.** *Do not mend past mending* is hard on the old and the lame. A person who
+- **The *tē cherar* (the unmended).** *Do not mend past mending* is hard on the old and the lame. A person who
   can no longer work is fed, and is spoken of as already on the way.
 - **Burnings.** The river towns burn *berpumika* when they find them, and the houses round
   them. This has been the faith's one persecution, for four thousand years, of the caste

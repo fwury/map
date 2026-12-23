@@ -107,7 +107,7 @@ The gods of this country are many, local and mostly not human in origin.
 - **The old vines and the oldest olive** in each district, which have gods as springs do.
 - **The *sotahar*,** who may be any of these, or the family's founder.
 - ***Oruharë* (the founders).** Some lineages honour a first ancestor as a god. That ancestor
-  must then be struck from the written pedigree, so such families have a blank at the top of
+  must then be struck from the written pedigree, so such families have a *Kapnemar* (the blank at the top) of
   their line. This costs them in inheritance suits, and they bear it with pride.
 - **The *Khelantsu Harë* (the outlaws).** Gods the tax office has never heard of have a special
   honour. A valley with an unregistered god thinks well of itself.
@@ -147,11 +147,11 @@ The gods of this country are many, local and mostly not human in origin.
   generation.
 - **A name can be let die.** A carrier who hates their valley need only pass the name to
   no one. It has happened, and the valley learns of it at the funeral.
-- **The blank at the top.** Families with a founder-god cannot prove descent on paper.
+- **The *Kapnemar*.** Families with a founder-god cannot prove descent on paper.
   Clerks know which families those are, and great houses have taken their land by suit.
 - **Clerks know what was left out.** The man who writes the minute decides what it omits,
   and an omission cannot be appealed.
-- **Named in.** Whoever is given a night name by a household is of it. Brides, bought
+- **Named in.** Whoever is given a *mukkhila* (night name) by a household is of it. Brides, bought
   servants and foundlings are named in. A person who writes one down is out the same
   night, whatever their birth.
 

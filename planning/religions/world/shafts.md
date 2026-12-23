@@ -40,7 +40,7 @@ About 9M keep the full form.
 - **The *hemmum* (the approach note).** A Hanëinkhē senses others in the dark, and it is rude to come up on
   someone unannounced. A person hums their own short note when they come near. To read
   another closely without that is the common discourtesy.
-- **The strip.** A household's whole living is its strip of lit ground, measured in hand-widths
+- **The *remral* (the strip).** A household's whole living is its strip of lit ground, measured in hand-widths
   along the edge. Light is the only wealth. People know to a finger what their neighbours
   hold, and say a person is *broad* or *narrow* as others say rich or poor.
 - **The *rānwekha* (the veil).** Anyone going to the surface by day goes veiled. One does not stare at a
@@ -62,7 +62,7 @@ About 9M keep the full form.
 - **The Old Broad One** lights the greatest chamber of the plain for six hours. Forty
   thousand people live on her edge. She is called patient, and her keepers are the richest
   family in the caverns.
-- **The Needle** is a shaft a hand wide, in a cavern with no other. It crosses the floor in
+- ***Jiwwim* (the Needle)** is a shaft a hand wide, in a cavern with no other. It crosses the floor in
   under an hour. Nine families live by it. They are the proudest people on the plain and
   say that a little light attended to wholly is worth more than a flood.
 - **The Widow** stopped coming four hundred years ago, when her skylight fell in. Her people
@@ -71,7 +71,7 @@ About 9M keep the full form.
 - **The Twins** fall from two holes in one roof and cross each other at midday. The ground
   where they cross is the only place a shaft may be entered: a person accused of a grave
   wrong may stand there for one breath. Most come out burned. A few do not.
-- **The Stranger** opened sixty years ago, in a roof fall that killed a village. Nobody has
+- ***Dandarwim* (the Stranger)** opened sixty years ago, in a roof fall that killed a village. Nobody has
   agreed on his note. Three families farm his edge, and the keepers of the cavern have not
   yet said whether he is a *Darwim* or a wound.
 
@@ -103,7 +103,7 @@ Every kingdom of the *Darhufari Dōka* has such a wall, and the oldest go back f
 
 ## What is believed
 
-- ***Eptsirnu hurtsirnu lā.* (What feeds also burns.)** The right place is the edge: near enough to be fed and no
+- ***Ebtsirnu hurtsirnu lā.* (What feeds also burns.)** The right place is the edge: near enough to be fed and no
   nearer.
 - **The *Darwimë* come of their own will** and could stop. Courtesy keeps them coming.
 - **When the *Darwimë* go grey the world thins,** because they hold it up.
@@ -157,11 +157,11 @@ there.
   holds the broadest. A keeper's daughter does not marry a narrow man.
 - **Edge-creep.** A household that moves its boundary stones a finger a year gains a strip in
   a lifetime. It is the commonest lawsuit, and it is judged by the keepers.
-- **The unlit.** Perhaps one family in six holds no strip. They work others' for a share, live
+- **The *remnemar* (the unlit).** Perhaps one family in six holds no strip. They work others' for a share, live
   furthest back in the dark, and are greeted last. They hum the same note.
 - **Tenancy by faith.** A strip is held only by one who keeps the courtesies. A keeper who wants
   a strip can find that its holder let a shadow cross.
-- **The burned.** A person who has been in the light is scarred for life, and is trusted with
+- **The *hurtsirar* (the burned).** A person who has been in the light is scarred for life, and is trusted with
   no child and no measuring. Some were pushed.
 - **The *Dumdāmnwë* are different.** The cutters of the walls hold no strips, are fed by all the
   edges, and may not marry into a keeper's house. It is the one office nobody has
@@ -190,7 +190,7 @@ there.
    empire as diviners. Its governors tax the caverns by the strip, and the keepers
    collect. The keepers' wealth dates from then.
 6. ***Pasmulnemar Dumri Lām*** (the Hollow without a shadow; about 1,900 years ago). *Dīms Rō* begins.
-7. **The breaking of the roofs** (about 1,300 years ago). A king of the plain had new
+7. ***Darhufaokhka* (the breaking of the roofs)** (about 1,300 years ago). A king of the plain had new
    skylights cut, to make *Darwimë* of his own and break the keepers. Two roofs fell. The
    shafts that came were called wounds and were never greeted, and their fields were left
    to weeds. The king was walled into the *mulgalpumika* alive. No roof has been cut since.
@@ -225,7 +225,7 @@ there.
 - ***Dīms Rō* has cut a new *dumokh*.** Somewhere, something has died.
 - **The colony's rulers want mirrors in the caverns,** and the unlit want them too. A mirror
   would give a strip to a family that has never had one.
-- **The Widow's people** have asked the keepers of three caverns for an edge. All three have
+- **The *Wurchena*'s (the Widow's) people** have asked the keepers of three caverns for an edge. All three have
   measured, and found no room.
 
 ## The true layer
@@ -237,8 +237,8 @@ there.
   continent these are the emptiest, and the courtesy shown to them is among the most
   exact.
 - **What they sense at the edge is each other.** Forty thousand people humming one note beside
-  the Old Broad One feel a presence, and it is the forty thousand.
-- **The Twins' crossing** burns less because the two beams fall at a slant there. Those who
+  *Aru Rokë* (the Old Broad One) feel a presence, and it is the forty thousand.
+- ***Rōwim*'s crossing (the Twins')** burns less because the two beams fall at a slant there. Those who
   come out whole are those who were quick.
 - **The walls are the longest record of such thinning in the world.**
 - ***Pasmulnemar Dum* was a god dying:** the god of the western empire. *Dīms Rō*

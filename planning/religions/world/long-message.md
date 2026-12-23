@@ -173,7 +173,7 @@ them undignified.
 - It is **nosy.** It wants to hear everything a traveller knows, and a *khorpārnu* who camps
   without telling it the day's news will find the next day's road longer.
 - It is **a gossip and not a liar.** It passes on what it is told, to whoever sleeps on it
-  next, as dreams. *Khorpārnwë* say that a rumour and a road-dream are the same thing.
+  next, as dreams. *Khorpārnwë* say that a rumour and a *mērlom* (road-dream) are the same thing.
 - It has **no favourites and no memory for faces.** It knows a person only by what they
   carried.
 - It **dislikes *Lam Khorar*,** because it is the one message that is never delivered. In the
@@ -203,7 +203,7 @@ them undignified.
    few generations. *Lam Khorar* is kept.
 4. ***Khamhalikari Lām*** (the counting; from about 3,500 years ago). Lines begin to keep *khamhalika*. Councils form.
 5. ***Chiwtsutnwëri Lām*** (the translators; from about 2,000 years ago). Partial readings appear, and disagree.
-6. **The count of mouths** (about 1,300 years ago). A council tried to fix every line's
+6. ***Khamhalikari Tsukh* (the count of mouths)** (about 1,300 years ago). A council tried to fix every line's
    *khamhali* once and for all, by having each recited before all the others. It took eleven
    years. At the end, the two lowest lines were found to differ in forty places. Neither
    yielded. The herd lines have had two versions since, called the grey and the dun after

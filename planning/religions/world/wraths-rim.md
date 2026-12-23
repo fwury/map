@@ -40,7 +40,7 @@ It was not all kindness.
   weak. The valleys had no feuds, and they had no courts either.
 - **Who never climbed.** The three richest families have no *taltsika* in the wall that anyone
   can remember. They had no wrongs without a remedy.
-- **The wall-menders,** one family, lived off the sour offerings and were looked down on for
+- **The *Taltsikolchernwë* (the wall-menders),** one family, lived off the sour offerings and were looked down on for
   it. They are the only people who knew how many *taltsika* each house had brought.
 
 Nobody in the valleys knew that the shrine was anything else.

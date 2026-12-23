@@ -136,15 +136,15 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
 ## Left at the cairns
 
 - **The old are left.** A person too weak for the road stays at a cairn with a month's
-  food. It is called being given to the road, and the cairn people bury them. Everyone
+  food. It is called *Durutsips* (being given to the road), and the cairn people bury them. Everyone
   knows which spring it will be for their own mother.
 - **The cairn people** keep the wells and the dead for every clan, marry only each other,
   and are paid in the animals that would not have lasted the road anyway.
-- **The seven summers.** A set of young men rides and raids until it is unsaddled. What it
+- **The *Tsun Rō Rahkhumāka* (the seven summers).** A set of young men rides and raids until it is unsaddled. What it
   raids are farmers' villages and weaker clans. Songs count the horses.
 - **Two sets of kin, two sets of dues.** A household owes its summer kin and its winter kin
   both. A poor one is always behind with one of them, and may not move until it has paid.
-- **Hired carrying.** A settled man's bundle rides with a clan for a fee. The clans take the
+- ***Wakhpīrs* (hired carrying).** A settled man's bundle rides with a clan for a fee. The clans take the
   fee, hang the bundle with the saddle-bags, and say among themselves what it is worth.
 - **Becoming a clansman.** Whoever rides the road both ways with a bundle. Captives,
   runaway farmers and hired herders have all become clansmen in two or three years, and
@@ -249,7 +249,7 @@ Six strands:
   twenty days. Law is made there by acclamation, marriages are agreed, races are run, and
   the *henu* lays a green sod before the clans to be confirmed for another year.
 - ***rahseliholka*.** Boys who turn fifteen in the same summer are made one set, named for that
-  year's foals. They ride and raid together for seven summers and are then **unsaddled**
+  year's foals. They ride and raid together for *Tsun Rō Rahkhumāka* and are then **unsaddled**
   in one rite, after which they may marry and may not raid. A set is a brotherhood for
   life, and it crosses clans.
 - **The *Wekhapirā*.** Girls of one winter valley who come of age together make the felt

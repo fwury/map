@@ -179,14 +179,14 @@ country to country, and the other half bends to fit it.
 
 ## What is not said, even indoors
 
-- **The single.** About one child in twelve never changes. They cannot sleep by the door,
+- **The *tē tsutnu* (the single).** About one child in twelve never changes. They cannot sleep by the door,
   cannot go to *Lū Mōsri Muk*, and cannot be shown. They are loved and are told nothing
   after the age of five. Most grow up to be *Rānnemarë*, and many of the hosts' most ardent
   converts are these.
 - **The streaked old.** A *holoru* of three centuries can make a household see what it
   wishes. Younger kin cannot check a judgment given at the showing, or be sure what they
   saw there.
-- **The informers.** In the hunts, some lineages bought their lives by naming others. Their
+- ***Khilatsepnwë* (the informers).** In the hunts, some lineages bought their lives by naming others. Their
   descendants are known. They are never told that they are known, and they are never
   married.
 - **Using it.** The rule against turning *Dan Mōr* on a host is broken constantly in small
@@ -245,7 +245,7 @@ frightened.
    continent, the lineages take its added night for their own.
 6. ***Pas Ordakhri Nodar*** (the dolphin's wedding; about 1,000 years ago). The river lineages
    were horrified, and then glad.
-7. **The seal schism** (about 700 years ago). The sea lineages declared that a Mother who is
+7. ***Lopokh* (the seal schism)** (about 700 years ago). The sea lineages declared that a Mother who is
    worshipped by hosts is no longer a Mother, and that only *Hufari Lop* remained clean.
    Fox and river lineages have not been welcome in the sea caves since.
 8. ***Khumājitsri Tsut*** (the reform of the count; now). Some scholars' states have begun to

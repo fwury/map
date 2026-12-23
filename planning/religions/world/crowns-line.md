@@ -149,17 +149,17 @@ Then it ended. The lineages have never agreed on what it was.
 Every *Alakap* is a person with a temper and a past. A lineage speaks of its own as of a
 difficult elder.
 
-- **The one that drops.** A very old Crown in the deep jungle sheds a great limb about once
+- **The *Nukhtsirnu* (the one that drops).** A very old Crown in the deep jungle sheds a great limb about once
   in a generation, always on a still day. Her lineage reads who was under it. They have
   never moved their decks.
-- **The one that was left.** A lineage abandoned its Crown in a famine, 900 years ago, and
+- **The *Nemar Alakap* (the one that was left).** A lineage abandoned its Crown in a famine, 900 years ago, and
   came back after two generations. It took them, but it has not flowered since. They tend it
   with a care that other lineages find excessive.
-- **The stranger's tree.** A Crown in the towns that no lineage claims. Anyone without a tree
+- **The *Danri Alakap* (the stranger's tree).** A Crown in the towns that no lineage claims. Anyone without a tree
   may tie a vow there, and it is hung with the lines of pedlars, orphans and foreigners.
   Deep-jungle people say it is not an *Alakap* at all. It is the most visited tree in the
   forest.
-- **The two that touch.** Two Crowns whose upper limbs have grown together. Their lineages have
+- **The *Rō Hēmnwë* (the two that touch).** Two Crowns whose upper limbs have grown together. Their lineages have
   been at law for six centuries over which tree the joined limb belongs to, since the dead
   are let down from it.
 
@@ -201,13 +201,13 @@ difficult elder.
    generation.
 5. ***Dū Mul Dō*** (the floor falls quiet; 2,500 to 2,000 years ago). The calls grow rare. The
    night of that name is first kept about 2,300 years ago.
-6. **The cutting of lines** (about 1,700 years ago). A teacher among the bridge people said
+6. ***Lēnokh* (the cutting of lines)** (about 1,700 years ago). A teacher among the bridge people said
    that one who holds a falling partner and is pulled down has thrown away a second life,
    and that a line should be cut. Whole districts followed for two generations. Falls
    killed fewer, and nobody would climb with anybody. It was given up. A knife is still
    not carried on a climb.
 7. ***Alakapbēnkari Lām*** (the towns; from about 1,200 years ago).
-8. **The handlers' strike** (about 450 years ago). The *Mulsopnwë* of one district stopped
+8. ***Mulsopnwëri Tsō* (the handlers' strike)** (about 450 years ago). The *Mulsopnwë* of one district stopped
    work for a season after a child of theirs was stoned for touching a deck rail. The dead
    lay on the decks. The lineages gave way, and the handlers have had a fixed share of every
    harvest since.

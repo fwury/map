@@ -180,13 +180,13 @@ What that means is the whole quarrel of the religion.
   deltas have the least migration and the longest debts on the continent.
 - **Bought sittings.** The roster falls on every household. The rich pay the poor to sit
   their hours. In the great cities most of the drone, on most nights, is hired.
-- **Confession before the flood** is made at the stair, to a priest, in the hearing of the
+- ***Tāmkhirs* (confession before the flood)** is made at the stair, to a priest, in the hearing of the
   next in line. A city's priests know what every house is hiding. They have never been
   appointed by a king, and they have never needed one.
-- **The watched children.** A child who does not flinch at the lowest stair is taken for the
+- **The *dāmar seli* (the watched children).** A child who does not flinch at the lowest stair is taken for the
   priesthood. Families who want a child kept coach it to cry, and families with too many
   mouths coach it to stand.
-- **The last descent** is made by the eldest priest, and the eldest priest is very old.
+- ***Tsōtām* (the last descent)** is made by the eldest priest, and the eldest priest is very old.
   About one in five does not come back up. It is not called a sacrifice.
 - ***Kolnemarë*** belong to no coil. They may not sleep inside a city wall, and are sent for
   whenever a lament must be sung, because nobody else can hear what they hear.

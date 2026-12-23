@@ -154,7 +154,7 @@ people could not finish, and they have not forgiven themselves.
 
 | Form | People | What marks it |
 |---|---|---|
-| ***Okhdōri Holka*** (the rift farmers and smith-clans) | 36M | The faith in full, as above |
+| ***Okhdōri Holka*** (the rift farmers and *Qasunpelholka* (the smith-clans)) | 36M | The faith in full, as above |
 | ***Wakhholbēnka*** (the guild towns and harbours) | 15M | Gods for ships, buildings and ventures. A ship-god is lit at the keel and let go at the breaking-up, and a famous one is mourned by a whole harbour. Human merchants hire *Pātnwë*. |
 | ***Dukhaknwë*** (the western builders) | 2M | Heirs of *Hanë Yīls*. They offer, now and then, to let go their neighbours' gods. This has caused riots. |
 | ***Tē Pātarë*** (the Unlit; the dust wanderers) | 3M | Nomads of the dry uplands. They light nothing, because they finish nothing. They come to lettings as guests, and it is they who carry the ashes away. |
@@ -163,18 +163,18 @@ people could not finish, and they have not forgiven themselves.
 
 The faith has no centre, and the countries have grown apart.
 
-- **The obsidian valleys** (the oldest country, 4M). They have no *Yēlnwë* at all. A family sings
+- ***Mulkālri Tsemka* (the obsidian valleys)** (the oldest country, 4M). They have no *Yēlnwë* at all. A family sings
   out its own gods, badly and at length, and thinks the trained singer a lowland vanity. Their
   *khilakaptalka* are cliffs, and the oldest names on them cannot be read.
-- **The northern terraces** (14M). Pegs of hardwood. *Yēlnwë* are men, and travel in pairs. The
+- ***Khirri Galralka* (the northern terraces)** (14M). Pegs of hardwood. *Yēlnwë* are men, and travel in pairs. The
   twelve days are strict: a household in ash does not open its door.
-- **The southern terraces** (12M). Figures of clay. *Yēlnwë* are women. A god's broken clay is
+- ***Munri Galralka* (the southern terraces)** (12M). Figures of clay. *Yēlnwë* are women. A god's broken clay is
   ground into the field it was lit for, and southerners say a northern peg, being burned, is
   wasted.
 - **The smith-clans** (6M). A god is lit for every commissioned piece, and let go when the
   piece is handed over. A good smith is in ash for a third of the year, and smiths are
   excused the fast.
-- **The ash isles** (3M). Turf seats. No *pātnu* or *yēlnu* may be paid, fed or housed by the
+- ***Tsukahilka* (the ash isles)** (3M). Turf seats. No *pātnu* or *yēlnu* may be paid, fed or housed by the
   commune. It is the country of *Hurdirnu*, and everything there is arranged round not feeding
   it.
 - **The harbour and guild towns** (15M). See the next section.
@@ -183,13 +183,13 @@ The faith has no centre, and the countries have grown apart.
 
 In the towns the faith is also a business, and not a clean one.
 
-- **Hired lighting.** A *pātnu* in a harbour town will light a god for a voyage, a lawsuit, a
+- ***Wakhpīts* (hired lighting).** A *pātnu* in a harbour town will light a god for a voyage, a lawsuit, a
   wager or a courtship, for a fee. Country people find the last three disgusting.
 - **Grudge-gods.** A god may be lit for a feud, to be let go when the enemy is ruined. The
-  practice is old, legal nowhere, and common. A grudge-god is fed in secret and has no
+  practice is old, legal nowhere, and common. A *gothar* (grudge-god) is fed in secret and has no
   *uzapelnu*, so nothing it saw is ever sung. *Yēlnwë* refuse them, and they are let go
   badly, by their owners.
-- **Paid mourners** keep the twelve days in ash on behalf of busy households. Some have worn
+- ***Tsukasopnwë* (paid mourners)** keep the twelve days in ash on behalf of busy households. Some have worn
   ash for thirty years without a break.
 - **Padded songs.** A guild's *uzapelnu* is often a clerk, and a ship-god's *Lam Watsi* can be
   mostly cargo lists. People attend anyway, because a great ship's letting is the town's
@@ -222,14 +222,14 @@ In the towns the faith is also a business, and not a clean one.
    *Yēlnwë* become separate callings.
 4. ***Bēnharkari Lām*** (the resettlement; from about 4,300 years ago). *Bēnharë* and
    *khilakaptalka*.
-5. **The Kept Kingdom** (about 3,400 to 2,900 years ago). A line of rift kings lit a god for
+5. **The *tē yēlar* (the kept) Kingdom** (about 3,400 to 2,900 years ago). A line of rift kings lit a god for
    the kingdom itself and would not let it go at the founder's death. It sat for nine
    reigns. A college of *pātnwë* grew up to feed it and became rich. In the ninth reign the
    god began to draw the dark stone at every lot, for every question. The kingdom obeyed
    it into three lost wars and a famine. The last king's own children let it go and
    broke up the college. Two rules come from this: no office has a god, and those who
    light and let may form no body.
-6. **The years without song** (about 2,300 years ago). A plague killed faster than songs could
+6. ***Watsinemar Khumāka* (the years without song)** (about 2,300 years ago). A plague killed faster than songs could
    be sung. Gods and people were let go in heaps, unsung. It is still the worst thing a
    Nukhkhē can imagine, and *unsung* is the strongest word of pity. The Short Count began
    then, among survivors who would never again risk a long song.
@@ -246,7 +246,7 @@ In the towns the faith is also a business, and not a clean one.
   faiths. The rifts call them *the kept*. Many still light a child's god and say nothing to
   their priests.
 - **Humans who light.** Perhaps 2M humans in the harbour towns have had a god lit, most for a
-  ship or a marriage. They are god-kin like anyone. Some of their temples forbid it, and
+  ship or a marriage. They are *ebtsirhol* (god-kin) like anyone. Some of their temples forbid it, and
   some bless the *hartsot*.
 - **Stacked with the temples.** A Nukhkhē who lives under a great temple god attends its
   feasts, as one visits a sick neighbour: politely, bringing food, and saying nothing about
@@ -267,7 +267,7 @@ In the towns the faith is also a business, and not a clean one.
 - ***Hurdirnu*** has begun to answer the lots. Its *Harebtsirnwë* say that it draws the pale
   stone only when asked one question: *is the harbour finished?*
 - **A dead guild-master's sons** have kept his *henuhar* seated and rule the guild in its name.
-  It is the Kept Kingdom again, in one town, and the town is choosing sides.
+  It is *Tsapar Henudō* (the Kept Kingdom) again, in one town, and the town is choosing sides.
 - **Someone has accepted** the *Dukhaknwë*'s offer to let go a dangerous old god.
 
 ## The true layer
@@ -280,7 +280,7 @@ In the towns the faith is also a business, and not a clean one.
 - ***Lam Hirs* happened,** much as told.
 - ***Hanë Yīls*** did nothing to the fallen god. It did quiet the small shrine-spirits that
   had been feeding on the ruin.
-- **The Kept Kingdom's god** was not wicked. It had been asked every question for three
+- **The *Tsapar Henudō*'s god** was not wicked. It had been asked every question for three
   centuries by frightened people, and it had become their fear.
 - ***Hurdirnu* cannot be let go because its work is not done.** A harbour is used every day.
   The *Yēlnwë* failed three times for that reason and no other. It would go at once if the

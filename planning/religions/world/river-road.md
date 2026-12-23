@@ -138,7 +138,7 @@ each claims to be the one that matters. Some of them:
 
 ## Along the towpath
 
-- **The stage towns live off the walkers** and price accordingly. Water from the river is
+- **The *Dertërbēnka* (the stage towns) live off the walkers** and price accordingly. Water from the river is
   free. A dry place to sleep within the bounds of a landing is not.
 - **Wax and jars** are sold only by the spring's priests. A jar costs a labourer two
   months. A cracked jar on the road must be replaced at the nearest landing, at that

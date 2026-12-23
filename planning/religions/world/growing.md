@@ -75,21 +75,21 @@ Building is the worship, and all of life is arranged round it.
   closes over the *wārsips* within a generation. a *belarbēn* is built round its dead, and
   everyone knows whose wall they are leaning on.
 
-## The quick and the slow
+## The *Huryë* (the quick) and the slow
 
 A Talkhē outlives four generations of its neighbours, and most of the faith's daily weight
 falls on dealing with them.
 
-- **The quick** is the ordinary word for every other people. It is not unkind.
-- **A promise to the quick is kept to their grandchildren.** A Talkhē who borrowed from a human
+- ***Huryë*** is the ordinary word for every other people. It is not unkind.
+- **A promise to the *Huryë* is kept to their grandchildren.** A Talkhē who borrowed from a human
   family repays whoever of that family is living. Human houses keep lists of what the
   Talkhē owe them as others keep land.
-- **Quick kin.** A quick person who sets the *imëltal* on a Talkhē wall for a year is taken as
+- ***Hurihol* (quick kin).** A *huri* (one of the quick) person who sets the *imëltal* on a Talkhē wall for a year is taken as
   kin of that wall. Their descendants stay kin for as long as one of them comes back to
   set a stone in each generation. Some human families have kept this up for forty
   generations, and their dead may be laid in the *wārsips*.
-- **Mourning the quick** is the commonest grief. A Talkhē of two hundred has buried every
-  human friend it ever had, several times over. They do not speak of it to the quick.
+- **Mourning the *Huryë*** is the commonest grief. A Talkhē of two hundred has buried every
+  human friend it ever had, several times over. They do not speak of it to the *Huryë*.
 
 ## What is believed
 
@@ -143,7 +143,7 @@ matter was closed.
 | Form | People | What marks it |
 |---|---|---|
 | ***Belarbēnka*** (the grown cities) | 3.3M | The faith in full |
-| ***Wimtaltsapnwë*** (the crystal wardens) | 2.8M | On the crystal steppe the kin are the crystals, *Talri Wimselyë* (the stone's bright children). They clear sand from round them and lay their dead at their feet. Only fallen crystal may be taken. |
+| ***Wimtaltsapnwë*** (the crystal wardens) | 2.8M | On *Wimtaldō* (the crystal steppe) the kin are the crystals, *Talri Wimselyë* (the stone's bright children). They clear sand from round them and lay their dead at their feet. Only fallen crystal may be taken. |
 | ***Talkapwan*** (the pinnacle refuges) | 1.8M | Hidden gardens in the rock. They keep *Talpumi*: anyone fleeing war is *Talpumiwë dovar* (taken into the stone), given a room in a growing wall, and not given up. Many stay for generations. |
 | ***Wōntalpārnwë*** (those on the steppe; under other peoples' states) | within the above | Each family carries a stone from its home wall, waters it daily, and sends its dead home to the *wārsips*. |
 
@@ -152,10 +152,10 @@ matter was closed.
 - **The oldest city** has walls that are now hills. Nobody there has finished anything in
   living memory, because everything worth building was built. Its people tend, and are
   thought idle by the newer cities.
-- **The city of the joined walls** (founded about 720 years ago) settles feuds by marriage, and
+- ***Nodarwārbēn* (the city of the joined walls)** (founded about 720 years ago) settles feuds by marriage, and
   is one continuous wall that has grown as a spiral. Its council of the *Dēltalë* has sat with
   nearly the same members for a century and a half.
-- **The crystal steppe.** The kin here are single standing crystals, each tended by one family.
+- **The *Wimtaldō*.** The kin here are single standing crystals, each tended by one family.
   A family's standing depends on the height of its crystal, and the *Wimtaltsapnwë* are far more
   given to rivalry than the wall-builders.
 - **The pinnacles.** the *Talkapwan* take in the hunted of every people. A quarter of those living
@@ -173,7 +173,7 @@ matter was closed.
   down and nobody will join it. Every city has streets of them, and the people who began
   them walk past daily.
 - **The childless.** Births are so few that a line can end with one death. A wall with no
-  living kin is closed: nobody may set a stone on it. A third of the oldest city is closed
+  living kin is closed: nobody may set a stone on it. A third of *Galwārbēn* (the oldest city) is closed
   walls.
 - ***Pakhritsëka* and land.** *Pakhpumi* is asked about boundaries, and the *Dēltalë* who lay their
   hands on the wall are themselves landholders.
@@ -195,7 +195,7 @@ matter was closed.
 1. ***Oruwārkari Lām*** (the first walls; 40,000 to 25,000 years ago). The dead are first laid in *wārsipsëka*.
 2. ***Talpumiri Lām*** (the Sealing; about 19,800 years ago).
 3. ***Belarbēnkari Lām*** (the grown cities; from about 14,000 years ago).
-4. **The crystal quarrel** (about 8,000 years ago). Northern families began to tend standing
+4. ***Wimtalri Kos* (the crystal quarrel)** (about 8,000 years ago). Northern families began to tend standing
    crystals and to lay their dead at their feet, unsealed. The cities said that a body the
    stone does not close over has not been given back. The two have not shared a *wārtsō*
    since.
@@ -205,11 +205,11 @@ matter was closed.
    the only other people who understood.
 7. ***Dokhdōri Lām*** (the steppe empires; the last 3,000 years). Their scribes copy the *pakhritsëka*. Talkhē
    elders are kept at court as living memory, honoured, and not free to go.
-8. **The cut hall** (about 1,100 years ago). A city in a hurry, under siege, cut *beltal*
+8. ***Okhar Gūp* (the cut hall)** (about 1,100 years ago). A city in a hurry, under siege, cut *beltal*
    to raise a wall in one season. The wall stood. The stone round it stopped growing, and
    has not grown since. The city was abandoned by its own people within a generation. It is
    the one sin with a monument.
-9. **The young walk out** (about 400 years ago). Some thousands under a hundred years old
+9. ***Selitīs* (the young walk out)** (about 400 years ago). Some thousands under a hundred years old
    left the cities for the steppe, saying they would not wait two centuries to be heard.
    Their descendants are the *Wōntalpārnwë*.
 10. ***Okhtërkari Lām*** (the quarries; the last century).
@@ -222,7 +222,7 @@ matter was closed.
   the pastoral confederation attend its witness-and-oath faith, swear its oaths, and set the
   day's stone. Talkhē at the steppe court keep the court's rites. None of this is felt as a
   compromise.
-- **Quick kin** (above) are perhaps 300,000 humans and others, most round the cities and in the
+- ***Huriholka*** (above) are perhaps 300,000 humans and others, most round the cities and in the
   refuges.
 - **The witness faith of the west** treats *Pakhpumi* as its elder sibling and sends its own
   hard cases there.
@@ -238,7 +238,7 @@ matter was closed.
   never clear, is growing clearer.
 - **The council of the joined walls** has three members who can no longer move or speak. They
   are still counted, and nothing can be decided without them.
-- **A quick family, kin for forty generations,** has asked to have its own eldest sit at
+- **A *hurihol* family, kin for forty generations,** has asked to have its own eldest sit at
   *Pakhpumi*.
 
 ## The true layer

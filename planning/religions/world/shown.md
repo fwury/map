@@ -261,7 +261,7 @@ learning to read is conversion.
 
 - **The bench sorts.** The Free Bench takes every child. The Second Reading takes one in
   six, and a child who fails it at twelve has been told in public what they are for.
-- **The rod.** A wrong stroke is struck out on the hand. Old *yunā* say the hand must
+- **The *pakhokh* (the rod).** A wrong stroke is struck out on the hand. Old *yunā* say the hand must
   learn. The scars across the knuckles of every adult in a town are called *jitstsika*
   too, as a joke.
 - **Left hands** are tied. The signs were shown to a right hand.

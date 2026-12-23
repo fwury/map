@@ -204,17 +204,17 @@ people's own language. It is held to be the tongue of *Wōnkunader*.
 
 - **Two addresses.** A family may hold a fine house by the harbour on *Hanë
   Wōnjits* and live eight to a room of melting salt. Its standing follows the first.
-- **The houseless.** Some families hold no house on the far coast: bastard lines,
+- **The *sotanemar* (the houseless).** Some families hold no house on the far coast: bastard lines,
   foundlings, debtors who sold. They cannot marry, since they are of no village, and they
   do the towns' carrying.
-- **Remembering for hire.** A *līts* adds to a village and so to its prices. Elders have
+- ***Wakhlīts* (remembering for hire).** A *līts* adds to a village and so to its prices. Elders have
   remembered an orchard behind a cousin's house, and the vote on the shore is taken among
   people who stand to gain.
-- **Mortgaged ancestors.** Houses on the far coast are pledged for boats and nets here.
+- ***Lēparorwë* (mortgaged ancestors).** Houses on the far coast are pledged for boats and nets here.
   Lenders in the largest town now hold a tenth of a coast they also have never seen.
 - **Nothing is mended.** To build in stone is to be staying. Roofs fall in each wet year,
   and children die under them.
-- **Buying a village.** A stranger cannot be born to a house but can buy one, and with it a
+- ***Wōnbēnwakh* (buying a village).** A stranger cannot be born to a house but can buy one, and with it a
   village, kin and a marriage rule. It has been done perhaps forty times, mostly by salt
   traders who gave up asking to buy the salt.
 

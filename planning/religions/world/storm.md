@@ -215,7 +215,7 @@ the last sea, and everyone who carries its breath will go with it.
 - **The share is a levy.** A coast that keeps a *sōkhala* gives a share each year and is
   left alone. A coast that stops is visited. The poles are spoken of at home as worship
   and on those coasts as rent.
-- **The taken.** Every *hatsota* has people brought back from voyages who work its land. They
+- **The *Dovarë* (the taken).** Every *hatsota* has people brought back from voyages who work its land. They
   are fed, housed, and named at no landfall. A child of theirs who goes through *Sōkhmōr*
   is free and sworn. Most are never offered an oar.
 - ***Hūlnemarë* at the bottom.** A man who has not gone in may not captain, speak at a feast,

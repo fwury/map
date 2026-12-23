@@ -509,7 +509,7 @@ oldest house). **Image:** the *Orkol*, a river line ending in a circle.
   (often the *Lampikë*, *Dū Or* or *Jenpira*) as one's channel to *Kuna*; closest to *Ornod*.
 - **The *Hat Uzhiwan*** (the Boat Salt)**:** families who live on the water and belong to no
   river. The oldest *Uzhiwan*, and the carriers of the salt trade.
-- **The *Tē Retarë*** (the Uncleared; the majority): households founded on a forbidden match.
+- **The *Tē Retarë*** (the Uncleared; the majority): households founded on a *metar nodar* (forbidden match).
   Their children have no clean lineage, so they marry other *Uzhiwan*, and the community closes on
   itself against its own teaching.
 - **The *Wakhnu Uzhiwan*** (the Merchant Salt, "the trading Salt")**:** salt, fish and shipping
@@ -533,15 +533,14 @@ debate; salt-glazed pottery.
 
 ### A closed circle
 
-- **Shut kin.** The faith teaches that all lineages meet. Its households, founded
+- ***Jēphol* (shut kin).** The faith teaches that all lineages meet. Its households, founded
   on forbidden matches, can marry only each other, and after seven centuries they are as
   shut a kin as any river's.
 - **The sickly matches.** The old taboo warned of weak children, and some are born. They
   are loved and are not discussed, and a house with two of them finds its other children
   hard to marry even among the salt.
 - **The sea is for the rich.** A body goes to the sea if the family can pay the carriage.
-  The poor are salted and given to the nearest river, the thing the faith calls a small
-  ending.
+  The poor are salted and given to the nearest river, the thing the faith calls a *tsōtsi* (small ending).
 - **The boat families** carry the salt and belong to no river and no town. They may not
   lie up at most quays overnight, and the merchant houses that fund the halls pay them
   by the sack.
@@ -644,7 +643,7 @@ The *Paswan* hold that they have no rites, only habits. These are the habits.
   lowest course, below the waterline, where no one will see it.
 - **Secrecy.** The *Tsukhjitska* are shown only to *Khelantsapnwë*. This began as protection in
   the *Tūtsirsëka* and has become a habit that the *tsithol*'s own teaching finds hard to justify.
-- **Outsiders** see a sober guild that builds free wells, buries its dead away from rivers, and
+- **Outsiders** see a sober guild that builds *Tsefar Tsitka* (free wells), buries its dead away from rivers, and
   will not say what it believes. Rumour does the rest.
 
 ### Practice

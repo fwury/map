@@ -280,9 +280,9 @@ The faith's worst sin is the thing held back, and its institutions are full of i
 - **Registers for sale.** A *harkhilajits* is a list of names that compel. Copies are stolen,
   sold and forged. A *harkhilanu* with a false register calls gods who do not come, and
   bills for it.
-- **Fair-weather walkers.** For every *kumsulnu* on the ridge there are two in the market
+- ***Hirsulnwë* (fair-weather walkers).** For every *kumsulnu* on the ridge there are two in the market
   towns in a thin shirt, taking alms, who go indoors at dusk.
-- **The dead kings' stewards** hold a third of the best land in the east for eleven
+- **The *harhenutsapnwë* (the dead kings' stewards)** hold a third of the best land in the east for eleven
   households of the dead, and live in them.
 - **Belonging is by the hearth.** Nobody is of the faith by birth or by belief. A person is
   in it for as long as some hearth has said their name on the night. A child is named at
@@ -503,7 +503,7 @@ Summer has no great observance. It is the time for work.
 - **Wages.** A hired hand in a town has no harvest and no store. The temple has ruled that
   a tenth of wages may be laid out in bought grain. *Dōlnwë* say she cannot
   be paid, only met.
-- **The unclaimed.** The towns fill with people no hearth has named. For the
+- **The *hurkhilanemar* (the unclaimed).** The towns fill with people no hearth has named. For the
   first time there are thousands outside on the night.
 - **Easy winters.** The young in the west say that she has gone, or never was.
 - **The kings' lands.** A third of the best land in the east feeds eleven dead

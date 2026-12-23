@@ -242,13 +242,13 @@ are to hold the wall or to get the prisoners out.
 - **The islands.** No officers. A *tsuza* is a tower and four families. The sea is close and
   is spoken to directly, by name, with abuse. Island *tsuzaka* are the ones that have let
   children go down.
-- **The fishing towns.** They work on the enemy's back every day and are the least afraid of
+- **The *Dakhbēnka* (the fishing towns).** They work on the enemy's back every day and are the least afraid of
   it. Their stones are net-weights, sunk with the nets and counted at the year's end. The
   coast says this is not sinking a stone. The fishers say the coast has never been wet.
-- **The dry villages.** Three days inland, a million believers have never seen the sea. Their
+- **The *Dokhbēnka* (the dry villages).** Three days inland, a million believers have never seen the sea. Their
   stones go down by cart once a year, in the charge of one family, and they keep
   *Khilatsukh* facing a painted wall. Much of the cart's load is said to end in a ditch.
-- **The posts abroad.** A handful of households in a foreign port sink their stones in the
+- **The *dantsaptër* (the posts abroad).** A handful of households in a foreign port sink their stones in the
   harbour. *Kaphol* has never ruled on whether a harbour counts.
 
 ## Short rations
@@ -273,7 +273,7 @@ are to hold the wall or to get the prisoners out.
 - ***Talhol*** (the coast; *Kaphol*; perhaps two-thirds). The order is to hold. *Dovar Harë* are
   dead and honoured. Nothing is to be done with *Kham* but keep it shut, and anyone who proposes
   to open the *kaptal* for any reason is doing *Kham*'s work.
-- ***Dophol*** (the islands, the fishing towns, the young). The order is *Nukhwë diryë!*
+- ***Dophol*** (the islands, *Dakhbēnka*, the young). The order is *Nukhwë diryë!*
   *Dovar Harë* are missing, not dead: prisoners, who have been calling for eleven centuries. A
   garrison does not leave its own behind. They do not know how it could be done, and are
   looking.

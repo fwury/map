@@ -152,7 +152,7 @@ under.
 
 ## What goes wrong
 
-- **The last word.** Everyone knows that their final sentence will be said for ever. The dying
+- **The *Tsōkhorar* (the last word).** Everyone knows that their final sentence will be said for ever. The dying
   are coached, hushed and interrupted. People have been smothered by kin to keep a curse from
   being their last. A person who dies raving is given anyway, and the family lives beside
   it.
@@ -187,12 +187,12 @@ under.
 3. ***Tsirkkhorarkari Lām*** (the new words; from about 4,200 years ago).
 4. ***Dōwanri Lām*** (the humans; from about 3,900 years ago). Humans settle the valleys, hear
    voices from the heights and leave offerings at the foot. Human voices are never given.
-5. **The fall of the fourth** (about 2,600 years ago). There were four great cliffs. An
+5. ***Tsirk Yapri Hirs* (the fall of the fourth)** (about 2,600 years ago). There were four great cliffs. An
    earthquake brought one down in a night, with eighty thousand voices. Half its people
    moved to *Lamtsem*. The other half stayed, and still give to the rubble, which answers
-   in pieces: a word here, half a laugh there. They are called the scree people, and
+   in pieces: a word here, half a laugh there. They are called *Tsukatalwan* (the scree people), and
    they will not hear that the voices are gone.
-6. **The orders** (from about 1,800 years ago). Two fighting brotherhoods take a cliff each,
+6. ***Kosholka* (the orders)** (from about 1,800 years ago). Two fighting brotherhoods take a cliff each,
    and give only their own.
 7. ***Mēlrukhnu*** (the forger; about 1,100 years ago). A *tsirktsapnu* at *Okhar Rān* is
    found to have spoken *tsirkkhorarka* from a hidden ledge for thirty years, for a prince's
@@ -212,8 +212,7 @@ under.
   whole of joining.
 - **Marriage across cliffs.** A spouse is given at the cliff they lived by, not the one they
   were born under. Their birth kin climb the new cliff once to hear them.
-- **Humans in the valleys** leave bread at the foot of the cliffs and call them the
-  speaking mountains. They take the answers as omens. Their own priests say the voices are
+- **Humans in the valleys** leave bread at the foot of the cliffs and call them *Khorgorka* (the speaking mountains). They take the answers as omens. Their own priests say the voices are
   demons, or saints, depending on the priest.
 - **The blend in *Nuhmise*** is the largest: 1.6M Mulpik there keep the road faith's halts and
   the cliff as well.
@@ -242,11 +241,11 @@ under.
   the lost herd was what a mountain knows of its own slopes. It does not know the voices
   are not its own. It thinks it is them.
 - ***Dū Tsirkëka* are right.**
-- **The plain word has done something nobody intended.** The cliffs hold more copies of *Uk
+- **The *Uk lāri Shim* (the plain word) has done something nobody intended.** The cliffs hold more copies of *Uk
   lā?* than of anything else. It is the sentence they know best, and it is becoming what
   they say when they speak for themselves.
 - **The fallen cliff's power did not die.** It was broken, and has been mending for 2,600
-  years on what the scree people give it.
+  years on what *Tsukatalwan* give it.
 - ***Lamtsem* is waking** because it now holds so many voices that it has begun to attend to
   itself. What it says is what a mountain knows.
 - **The dead are not there.** The voice is.
