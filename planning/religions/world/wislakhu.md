@@ -237,6 +237,24 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
 - ***Tsaptsōnwëri sotaka*** (settlers' villages, "the settlers' houses") grow around the houses:
   people half-way out of their lives, who are the best company in any country.
 
+## What stays tied
+
+- **Release is priced.** A river house charges by the knot to witness an ending. A
+  deathbed with forty debtors can cost the heirs a field.
+- **The pressed deathbed.** A creditor cannot die clean, so the dying are surrounded by the
+  people who owe them. Debtors have been known to bring the cord, the witness and the
+  neighbours, and to stay until it is done.
+- **Released spouses.** A postulant must be let go by wife or husband. The one who lets go
+  keeps the children, the debts and the house, and is praised for it.
+- **Half-way people.** The settlers' villages are full of those who will never finish:
+  twenty years from their families and no nearer the house. Their fields are worked by
+  hired hands and their children are raised by aunts.
+- **Nothing is owed to the dead,** so graves are unmarked and unvisited. Converts find
+  this the hardest thing, and most keep a stone somewhere and do not say.
+- **Coming in and going out.** A person joins by taking a cord and tying the first knot
+  before a witness. Leaving is the one ending the houses will not witness, since they hold
+  there is nothing to be released from.
+
 ## Branches
 
 - ***Aru Khor*** (the Old Saying; the south of Ēkudō; *Wīsyunari Hol*, the founder's line, "the

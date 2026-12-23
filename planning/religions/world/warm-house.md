@@ -379,7 +379,7 @@ Household magic, which every clergy frowns on and every house keeps:
 - **Death.** The dead have "gone out". The list is read and each thing put into its next
   keeper's hands. The extra share goes to the *Gāmhol*.
 
-## 12a. The dust under the cupboard
+## 13. The dust under the cupboard
 
 - **A keeper is not an owner.** A tenant who has farmed a field for six generations holds
   it by a steward's entry and can be un-listed. Stewards say this never happens.
@@ -397,7 +397,7 @@ Household magic, which every clergy frowns on and every house keeps:
 - **Who is of the House.** Anyone whose name is entered. A foreigner may be listed on
   paying the fee and laying a place for a year, and the ports list hundreds each season.
 
-## 13. Other faiths
+## 14. Other faiths
 
 - ***Tsutlakhu*** lies to the north. One keeps everything and the other nothing. In the
   border towns families keep the house and empty the larder.
@@ -409,7 +409,7 @@ Household magic, which every clergy frowns on and every house keeps:
 - **The *Pōkpelnwë* (the Locksmiths),** a secret society some 300 years old, mean to open the *Nāgūp*. They
   have members on the *Kapyōm*.
 
-## 14. What is breaking now
+## 15. What is breaking now
 
 - **Cheap goods.** A factory cup costs less than the rivet to mend it.
 - **Deeds.** Foreign law speaks of owners. *Sotahenwë* are selling what they hold in trust,
@@ -421,7 +421,7 @@ Household magic, which every clergy frowns on and every house keeps:
   share.
 - ***Nemar Sehu*** has been heard in summer.
 
-## 15. At the Long Eclipse
+## 16. At the Long Eclipse
 
 - The hundredth stick is full this year, and the *Hufawahar* falls on the day of the
   eclipse.
@@ -431,7 +431,7 @@ Household magic, which every clergy frowns on and every house keeps:
 - **The *Wēksopnwë*** have called a *Lam Wēk* out of season.
 - **The *Pōkpelnwë*** think it is the day for the *Nāgūp*.
 
-## 16. The true layer
+## 17. The true layer
 
 - ***Sotahur* was the Hearth of the Danhol,** the mate of Wrath and the best loved god of a
   people destroyed twenty thousand years ago. The weapon that ended that age killed it.

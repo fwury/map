@@ -248,6 +248,25 @@ There is no daily rite and no weekly one. Practice gathers around deaths and vis
 - **The dead in court.** The *Tsaparë* can name a killer and confirm a contract. Some states
   admit them, some ban the church for it, and careful murderers now kill suddenly.
 
+## The lower shelves
+
+- **Shelf-rent does not end.** A family pays for every one of its dead, for ever. After
+  six generations a household of five is paying for sixty. Those who stop see their
+  people moved to the common rows, where the names are painted and not cut.
+- **The unvisited.** Most of the kept have no one left who comes. The hired visitors read
+  a name from a list, sit for the count of two hundred, and move on. A good one does
+  ninety a day.
+- **The dead govern, and the dead were of their time.** A terrace founded when wives were
+  property still rules so. Its living women ask its founders each year and are answered
+  each year.
+- **Unforgiven for ever.** A father who cursed a son says it again at every asking. People
+  stop asking. Some pay the wardens to say he was asked and was silent.
+- **The carriers of the dead** are honoured on the hill and may not eat at a table
+  elsewhere. It is a trade nobody's child is raised to and somebody's child always enters.
+- **Who is kept.** Anyone who said the words, of any people or birth. A stranger dying in
+  a port hospice who says them is shelved beside the town's own. The poor say them more
+  readily than the rich, and the terraces abroad are built on sailors.
+
 ## Branches
 
 The branches are terraces of different founding-dates, each faithful to its own founders.
