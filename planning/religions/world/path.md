@@ -33,6 +33,37 @@ outsiders call it ***Durulakhu***.
 
 ---
 
+## An ordinary day
+
+There is no daily rite and no day of rest. The religion is in which way things point.
+
+- **The door faces *Dergër*.** On waking, a person opens the door and looks down the
+  *duru* towards the mountain. On a clear day it is seen, and on other days it is
+  known. Nothing is said.
+- **Beds lie along the line,** feet towards *Dergër*, so that one rises facing it.
+  Benches, furrows, market stalls and graves run the same way.
+- **Nothing is set across.** A cart is not left across the street, a ladder is not
+  laid across a path, and a child who sits down sideways in a doorway is lifted and
+  turned. Crossing the *duru* itself, one walks straight over and does not stop.
+- **The name and the number.** A person gives their *tsikhs* with their name, to
+  strangers and in every contract. Children know their *hīmskhumā* (meeting age)
+  before they know the year.
+- **The peg.** In a *Derdë bēn* (an Under town) the child of each house moves the
+  *hufatsot*, the peg on the door-post, every morning.
+- **Build to your *tsikhs*.** How a thing is made, mended or left depends on the
+  number over the gate. In a town with two thousand years a cracked step is
+  replaced in stone. In a town with thirty it is painted.
+- **A word given is given aloud.** Promises between people follow the forms of the
+  great one, and are made standing, facing down the *duru*.
+- **The sound.** Somewhere up the *duru*, most days, a *Derkhornu* is walking, and
+  people working in the fields straighten and watch one pass. Children run
+  alongside as far as the bounds.
+- **The share.** A measure of each harvest and each week's earnings is set aside in
+  a jar for the *Hīmsri Tsipsëka*, the gifts to the towns that are about to be
+  met.
+- **Speech.** Good news is given as *Khorar. Dan tē khorōl.* The old measure their
+  age by how much shorter the town's walk has become.
+
 ## The idea in one paragraph
 
 A mountain walks across the south of Ēkudō, one step a day, and has done so for longer than there

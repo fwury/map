@@ -25,6 +25,35 @@ It is nowhere a state religion and nowhere a majority. Its *wīssotaka* (Ending-
 
 ---
 
+## An ordinary day
+
+*Yunakhirs* has no worship, no daily rite and no holy day. What its people do every day is
+smaller: they try not to pick up anything new to be held by.
+
+- **The cord is felt.** A *wānu* wears the *derruzhi* at the ankle, under the clothes,
+  and knows it by touch: so many debts, so many promises, one grudge. Dressing, one
+  runs a thumb down it.
+- **Small debts are ended the same day.** Borrowed salt goes back before dusk, with a
+  little over. A favour is returned at once, and people of other faiths find this
+  cold.
+- **Promises are made rarely.** *I will try* is the ordinary answer. *I promise* is a
+  knot, and people count before saying it.
+- **Things are finished or handed on.** One does not leave a letter unanswered, a
+  quarrel open or a loan half paid overnight if it can be helped. The household
+  phrase is *is it ended?*
+- **Feeding the *Tē Tsaparë* (the Unowed).** They eat only what they are given that
+  day and keep nothing overnight, so wherever a house of them stands, some household
+  feeds them each morning. They say no thanks, and none is wanted.
+- **The jar by the door** holds the household's sealed *tsōruzhika*, one for each
+  thing properly ended. A full jar is thought lucky. Children are given their
+  first for finishing a quarrel.
+- **Nobody asks to see a cord.** It is a grave rudeness. One knows a neighbour's
+  knots only by being told.
+- **The old are let go.** A family with an elder near *Oruwīs* (the Release) talks
+  about it at table for years, as others talk about a wedding.
+- **The kept knot.** Most people have one *nodar* they do not mean to untie, and
+  have told one person which it is.
+
 ## The idea in one paragraph
 
 *Ka chita tsap, chita ep*, "Whatever holds you feeds on you." A debt, an oath, a grudge, a claim on

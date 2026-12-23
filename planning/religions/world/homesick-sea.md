@@ -27,6 +27,34 @@ Keeping). Their neighbours call them ***Wōnwurnwë*** (the Homesick).
 
 ---
 
+## An ordinary day
+
+- **The day is home's day.** The towns wake when the sun rises on *Wōnkunader*, which
+  is early afternoon in the desert. On rising, a person says the home hour aloud:
+  *Wōnri Uk*, home dawn.
+- **Work is by lamp.** Markets, schools and courts run through the evening and the
+  night. The boats fish in the dark. People sleep, shuttered, from the desert's
+  dawn to past its noon.
+- **The board.** Everyone passes a *nērjits* (tide board) on the way to work and
+  reads the day from it. The day begins at the first high water.
+- **Asking.** A person with something to ask of a god at home goes down at the ebb
+  and speaks it into the water, with a pinch of meal. This is done as readily as
+  other peoples light a candle.
+- **Reading the line.** After each flood a woman of the house walks the family's
+  stretch of sand and reads what the water left. What she says shapes the day:
+  whether to mend or to sail, to lend or to wait.
+- **One's village.** A person gives their *wōnbēn* (Far village) with their name.
+  Talk at table is half of it about that village: its lanes, its lawsuits, who
+  holds the house by the well.
+- **Children** recite a stretch of their village each evening before sleep, lane
+  by lane, eyes shut.
+- **Salt walls.** The houses are of salt block, and somebody patches a wall with
+  salt mud most days. Salt is never sold.
+- **The lamp in the window** is lit towards the water at the last flood of the
+  day, for those who are coming.
+- **Speech.** Prayers and the reciting are in *Wōnchiw* (the home speech). To say
+  of someone *Wim tsap* (keeps the sun) is to say they have given up.
+
 ## The idea in one paragraph
 
 In the middle of a desert lies a salt sea with coral in it, and it has tides. The tides do not

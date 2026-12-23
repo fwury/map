@@ -31,6 +31,42 @@ Polity 5. About nine in ten are human. Self-name: ***Sotahol*** (the Household).
 
 ---
 
+## An ordinary day
+
+Most people of the *Sotahol* serve as a *Pakh* once or twice in a life. On every other day the
+religion is a set of habits about gates, hands and not asking.
+
+- **Gates stand open.** From first light to dusk no gate, yard door or house door is
+  barred. One leaves a gate as one found it, and touches the post in passing. Closing a
+  gate early is a thing a child is beaten for.
+- **The morning round.** The first task of the day is to walk the yard, the well rim and
+  the threshold, looking. Usually there is nothing. Sometimes a fence has been mended in
+  the night, or a sack left, or a row is blighted, and there is a *mōrokh* beside it.
+- **What is found is used.** A kindness is taken up without remark. Nobody asks who, and
+  nobody guesses aloud. The only comment allowed is *the gate heard*.
+- **Thanks go to the gate.** One never thanks a person for a deed. One stops at the
+  nearest open gate or doorway and says it there, aloud, briefly.
+- **The right hand gives.** Food, money, a tool, a child: everything is handed over with
+  the right hand and taken with the right. The left hand is kept for what must be done
+  and is not spoken of.
+- **Bargains are made in doorways,** standing, aloud, with both hands first shown empty.
+  A day's buying and selling is a string of small sworn things, and a person's word is
+  the whole of their standing. Boundary stones are touched when passed, to show they
+  have not been moved.
+- **Dusk at the field gate.** Anyone with something to ask goes then, and says it to the
+  open gate, with the *hāmtsapnu* sitting by in black. Those with nothing to ask slow
+  as they pass, and lower their voices. In a herding camp it is the rope gate of the
+  night pen.
+- **Bad luck is read.** A soured well or a lamed horse sends a person first to the rim
+  to look for a *mōrokh*, and then to their own conscience.
+- **The pouch.** Everyone keeps their own *mōrokhka*, one from each year's Wake, in a
+  pouch that nobody else opens.
+- **Children** play at leaving things: a flower on a sill, a stone turned. They are
+  praised if nobody saw them and told nothing if somebody did. They also play at
+  guessing the year's *Pakhë*, and are slapped for it.
+- **There is no day of rest** and no daily prayer. A person who asks nothing may go a
+  month without addressing the god at all, and is thought none the worse.
+
 ## The idea in one paragraph
 
 Thirteen hundred years ago a god went into battle inside a mortal queen. She died. His people say

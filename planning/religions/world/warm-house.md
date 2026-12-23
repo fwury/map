@@ -18,6 +18,40 @@ colonies of its exiles abroad. About 100M adherents.
 
 ---
 
+## An ordinary day
+
+Section 11 gives the table of how these differ by branch. This is the common day.
+
+- **The fire is kept in.** The hearth is banked at night and never let die. The first
+  person up uncovers it and says who is in the house. A house whose fire has gone out
+  borrows a coal from a neighbour before anyone eats.
+- **The place.** At every meal one place more is laid than there are people, with a full
+  plate and a cup, at the head of the table. Nobody sits there. A grace is said to the
+  one it is for.
+- **The plate goes to the door.** When the meal is over the plate from that place is
+  carried out and given away: to whoever is at the door, or to the poor box, or, on the
+  grassland, to the dogs first. It is never scraped back into the pot.
+- **One is a guest.** People speak of the land, the house and their own goods as things
+  *in keeping*. A borrowed tool is returned cleaner than it came. A field is left tidy
+  at dusk, as a room is left for its owner.
+- **Breakage is owned.** Whoever breaks or loses a thing says so aloud, at once, to
+  whoever is in the room. Nothing broken is left overnight: it is mended, or wrapped
+  and put by for mending, before the lamps go out.
+- **The reckoning.** At lamp-lighting the household says over the day: what was used
+  up, what was broken, what is owed and to whom. It takes a few minutes. Children give
+  theirs first.
+- **The household list** hangs by the door: everyone who sleeps under the roof, and
+  what is held in the house's keeping. It is added to at births and hirings, and read
+  through on the first evening of each month.
+- **At the door.** A knock after dark is answered, always. Nobody can be sure who it
+  is.
+- **Speech.** One says *I have it in keeping*, not *it is mine*. The reproach for
+  carelessness is *is this how you would be found?*
+- **Under the hearth,** in most houses, lives the *Pōktsapnu*, a snake that is fed
+  milk. The clergy frown on it. If it leaves, the house has been given notice.
+- **Children** ask the first swallow of the year for news of *Sotahur*, and are
+  taught to leave a room as they would want to find it.
+
 ## 1. Overview
 
 | | |

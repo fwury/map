@@ -30,6 +30,35 @@ identification and write *Sēmdirkari Har* ("the god of the Terraces").
 
 ---
 
+## An ordinary day
+
+*Holsël* has no daily rite and no weekly one, by design. The faith is still present in an
+ordinary day, as a set of habits that come from knowing where one will be for ever.
+
+- **The knot.** Those who have said *Yot Khorka* (early words) wear a *pas nodar* (a
+  white knot) at the collar, and touch it when they leave the house.
+- **The greeting** is *Chi nikar lā* (you are asked for).
+- **Things to tell.** Every household keeps a running list, in the head or on the wall,
+  of what the *Tsaparë* (the kept) will want to hear at the next *sopdirs* (visit): a
+  tooth, a wedding, a field sold. Children are asked at supper, *what shall we tell
+  her?*
+- **The dead are spoken of in the present.** *My mother says. My father will not like
+  it.* A stranger cannot always tell which of a family are alive.
+- **Do not leave it for the bed.** Because feuds end at deathbeds or never, people
+  make up small quarrels quickly. It is the commonest thing a parent says to a
+  sulking child.
+- **Fire and deep water are feared** in a way outsiders find excessive. The bones must
+  reach a terrace, and a body burned or lost at sea cannot be kept. Sailors and
+  miners of the faith carry a tag sewn into the collar with their name and their
+  terrace.
+- **Saving for the *sips*.** A family puts by for its place on the terrace as others
+  do for a house, a coin at a time, in a jar that is not touched for anything else.
+- **Passing a terrace,** people lower their voices and say the names of their own.
+- **A *Dopnu* in the street,** in undyed white with the folded cloth, means that
+  someone near is dying. People step aside and say nothing.
+- **Nothing is offered,** nothing is forbidden at table, and no hour of the day is
+  set apart.
+
 ## The idea in one paragraph
 
 At *Sēmdirka* the dead answer. A person who says *Nata tsapyë*, "keep me", aloud before dying,

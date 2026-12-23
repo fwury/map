@@ -30,6 +30,39 @@ Humans, Hunkhē and Hirkhē, with converts of every people that trades. Self-nam
 
 ---
 
+## An ordinary day
+
+- **The cloth.** Every household of *Rettsirarë* has a *sotawekha* (household cloth) on
+  the wall, with the twenty-nine *jitstsika* and the strip. On rising, each person
+  touches the day's *jitstsi* on it and says its name.
+- **The day has a god.** Each of the twenty-nine days belongs to its *jitstsi*, and
+  people plan by it: a journey on the day of *Der*, bread set on the day of *Khēp*,
+  a well cleaned on the day of *Tsōp*. Nobody is strict about it, and everybody knows
+  what day it is.
+- ***Ukjitstsi* (the morning sign).** At the *sipssota* (bench-house) the *yuna* draws
+  the day's *jitstsi* large on the white wall. Everyone present names it aloud and
+  copies it. Children do this every school day. Adults do it when they pass and have
+  the time, and the old come daily.
+- **Bread and water** begin every meal, before anything else is touched.
+- **One's own sign.** A person draws their *hemri jitstsi* (own sign) with a finger
+  many times a day, without thinking: on the doorpost going out, in flour on a loaf,
+  in the dust before a hard conversation.
+- **Nothing written is destroyed.** A mistake is left and the right *jitstsi* written
+  beside it. Every house has a basket for worn-out writing, which goes to the
+  brick-makers. A scrap of writing seen in the street is picked up by whoever
+  passes.
+- **Things are read aloud.** A letter, a bill or a contract is read out to the room
+  before it is acted on, and whoever cannot read is taught the hard *jitstsika* on
+  the spot.
+- **The greeting** between two of the faith who share no language is to draw the
+  first *jitstsika* together, in the air or on a table.
+- **The cord.** A reader fingers the *jitsniksri talka* (clay beads) on their cord
+  when thinking, one for each *jitsniks* passed.
+- **No goat is eaten,** and a goat that wanders into a yard is fed.
+- **On the six *Nemar Imëlka* (Blank days)** nothing is written: no school, no
+  accounts, no contracts. The evenings go to telling *Tsun Kan Jetarka* aloud,
+  one an evening.
+
 ## The idea in one paragraph
 
 Twenty-three centuries ago a caravan found a crumbling book in a cave and copied it before it

@@ -30,6 +30,35 @@ Almost all human. Self-name: ***Tsapwan*** (the Garrison). Outsiders call the fa
 
 ---
 
+## An ordinary day
+
+- **The number.** Twice a day, at each high tide, the sea's height is rung along the
+  coast on the *dōnka*. Everyone stops for the length of it and listens. Children
+  can read it before they can read letters, and call it out to the old. A good
+  number is not remarked on. A low one is repeated from door to door.
+- **The salute.** Passing the shore, or a *tsuza*, one makes *Ruzhiwë Pakh*: the
+  right hand opened and turned down, as if letting a line run out.
+- **The cord.** A *talruzhi*, a cord with a small lead weight, is worn at the wrist
+  from the year of service on. People turn it while they talk.
+- **The evening meal is eaten with the *ipshol*,** the six to ten households one
+  eats with for life, in the *ipssota* (mess-house). Nobody eats alone. Each
+  household cooks in its turn and all carry their own bowls.
+- **The door stands open** while food is on the table, and anyone who comes in is
+  served. A shut door at mealtime is remarked on next day.
+- **Shares are exact.** Food is divided by measure, in sight of everyone, the
+  cook's portion last. On *Nukh Hali* (short rations) it is half of everything,
+  divided the same way.
+- **Nobody is owed interest.** A neighbour who is short asks the *ipshol*, aloud,
+  at table.
+- **The name stone.** All year a person keeps by the door the stone that will be
+  their next *khilatal*, and works at cutting their name on it in odd moments.
+- **Every sixth day** the village stands in ranks on the shore for *Khilatsukh*
+  (the Muster), and each living name answers *Tsidë!*
+- **Children** play at lowering the line and ringing the number, and at standing
+  post.
+- **The sea is watched,** by everyone, all the time, with the attention other
+  peoples give to weather.
+
 ## The idea in one paragraph
 
 Out in the southern ocean the sea stands in a heap, and under it is a *Kham* (a Mouth) that once
