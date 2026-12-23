@@ -75,6 +75,33 @@ Households have relations with each other. Two mountains may be sisters, or old 
 clan will not marry into the clan of a mountain that once buried its pastures, until a
 *Dūri Ips* (peace feast) has been held on both floors.
 
+## Some of the great *Hirorwë*
+
+There are hundreds. These are the ones every clan has heard of. Each is a person with a
+history, and what is told of her differs from what is told of the next.
+
+- **The Anvil** (forge country). The greatest of the forge mountains. She is exacting and
+  proud of her smiths. She is said to take the best piece made on her slopes in each
+  generation: it is carried up and thrown in, and no copy may be made. Three of the forge
+  princes rule from her flank and each claims her first.
+- **The Daughter** (forge country). A cone that rose on the Anvil's shoulder eight hundred years
+  ago. She had no clan. Seven clans went up to give to her, and for forty years none
+  was answered. Then one clan's floor stayed warm in midwinter, and the others went home.
+  A new *Hiroru* chooses her grandchildren; nobody is born to her at first.
+- **The Sleeper** (the eastern arc). Quiet for four thousand years, and the most beloved. Her
+  clans say she is not asleep but listening. They are the ones who give to wake her.
+- **The White One** (the mirror flat). The great pan. She does not sulk or brighten, and has no
+  moods to read. She is the same at every hour except noon, when nobody can look at her.
+  Her people say this is what age is.
+- **The Two Sisters** (the central arc). See the telling. Their quarrel is 2,100 years old and
+  their clans have fought four wars over it.
+- **The Nurse** (a spring in the cold south). She kept eleven clans through the long cold, more
+  than any mountain. She is small, and her grandchildren outnumber every volcano's.
+
+*Hirorwë* have kin among themselves. A cone on an old mountain's flank is a daughter who has
+left home. Neighbours are sisters. A pan below a volcano is, to forge people, her servant, and
+to salt people her mother, who was here when the mountain was not.
+
 ## The year and a life
 
 - **No common calendar.** Each household has its own ***Gurarimëlka*** (waking): a volcano's season of
@@ -149,11 +176,46 @@ sisters.
 The white dune sea of the south, *Pas Senari Hiroru*, is a household where nobody lives. People go there alone, to
 be burned clean of a wrong.
 
+## Country by country
+
+- **Forge country.** Everything is the mountain's temper. A *hirorukhornu* there is a public
+  person, watched and quoted, and a prince cannot levy or march if she says the mountain
+  is against it. Smiths marry within the clans of one mountain, so that her skill stays on
+  her slopes.
+- **The salt roads.** A pan has no temper, so salt people have no need of a reader of moods.
+  Their *hirorukhornu* is simply the oldest cutter, who knows where the crust will bear. A
+  caravan gives on the slab of each pan it crosses and is that pan's kin until it leaves.
+  Salt people are the least particular and the most travelled, and the forge clans think
+  them faithless.
+- **The spring country.** Small households and many of them. Here the gift goes both ways:
+  the old and the sick are laid in the warm mud to be given back some of what they have
+  given, and get up eased. A *hirorukhornu* is usually a woman and usually a bone-setter.
+- **The cold south.** A handful of springs and a winter half the year long. Whole villages give
+  together for weeks. They have little else, and their songs are the longest.
+- **The towns.** A clan's members in a city pay one of their number to go home and give for
+  all of them. Most have not seen her in years. This is where the *Hemhirwan* come from.
+
+## The traffic in warmth
+
+- **Frost-hands.** A rich family can pay poor kin to stand the *Muktsips* in its place. Everyone
+  knows it is done and nobody admits to it. A person with frost-scarred shoulders and
+  no land is assumed to be one.
+- **The mirror flat's towns** live off those who come. They charge for a place on the slab at
+  the driest month, sell salt cut "from under the giving", and keep lodging houses. Their
+  standing college of *hirorukhornwë* licenses all of it.
+- **Readings for sale.** A *hirorukhornu* says what the mountain wants, and nobody can check.
+  In forge country a prince's opponents have more than once found that she was against them.
+- **The warm mud** of the famous springs is a trade. Human invalids come from far off, pay the
+  floor-keepers, and are told nothing about whose dead lie in it.
+- **Casting off.** A *hirorukhornu* may declare that *Hiroru* has gone cold toward a person. That
+  person has no clan from that day. It is the faith's one punishment, and it is used for
+  debt and for spite as well as for theft of warmth.
+
 ## Where they disagree
 
 - **Is a pan a *Hiroru*?** Forge people say a pan has no fire in her and is at most a
   servant. Salt people say she kept their ancestors alive and that settles it.
-- ***Hemhirwan*** (the Hearthless; perhaps 10M, in cities and mills) say the hot places are places, and a
+- ***Hemhirwan*** (the Hearthless; perhaps 10M, mostly in cities) say the hot places are places, and a
   body's heat is its own. They do not stand at noon.
 - ***Tsitchernwë*** (the nurses of the springs; the last fifty years) sit by cooling springs and give day and
   night. Many *hirorukhornwë* say a *Hiroru* cannot be nursed like a child.
@@ -164,43 +226,79 @@ be burned clean of a wrong.
 
 ## History
 
-1. ***Serkri Lām*** (the marking; beyond memory). The people live for ages beside the fire-places.
-2. ***Hirpumi*** (about 19,000 to 15,000 years ago). The households of those years are
-   the oldest gods.
+1. ***Serkri Lām*** (the marking; beyond memory). The people live for ages beside the
+   fire-places.
+2. ***Hirpumi*** (about 19,000 to 15,000 years ago). The households of those years are the
+   oldest.
 3. ***Yakgor*** (about 12,000 years ago). Fostering begins.
-4. ***Gazhibiksëkari Lām*** (the spreading; from about 4,300 years ago). Clans move out with their herds, and each
-   keeps going home.
+4. ***Gazhibiksëkari Lām*** (the spreading; from about 4,300 years ago). Clans move out with
+   their herds, and each keeps going home.
 5. ***Qasunpelkari Lām*** (the forges; from about 3,000 years ago). Smiths settle at the vents.
-6. ***Uzhiri Lām*** (the salt; from about 2,500 years ago). The pans are opened and become households.
-7. ***Henudōkari Lām*** (the principalities; 1,050 to 120 years ago). Speakers become princes.
-8. ***Yaktsir*** (the cooling; now). Two springs have gone cold in living memory.
+6. ***Uzhiri Lām*** (the salt; from about 2,500 years ago). The pans are opened. Salt people
+   begin to call them *Hirorwë*, and forge people begin to object.
+7. **The Buried Year** (about 2,100 years ago). One of the Two Sisters erupted for a year and
+   buried the other's pastures and eleven villages. Her *hirorukhornu* had said the season
+   before that she was content. Since then a reading that proves wrong is paid for: the one
+   who gave it stands every night of the next winter.
+8. **The one fire** (about 1,400 years ago). A teacher in the spring country said that all the
+   *Hirorwë* are one fire under the ground, showing at many doors. It was the only attempt
+   to make one faith of the hundreds. Every clan heard it as an insult to its own, and the
+   teacher was cast off by four mountains in one year. Scholars still find the idea
+   interesting. No Hirkhē does.
+9. ***Henudōkari Lām*** (the principalities; 1,050 to 120 years ago). First *hirorukhornwë*
+   become princes, and readings become politics.
+10. **The salt war** (about 600 years ago). Forge princes forbade giving on the pans as
+    worship of a servant. The caravans stopped carrying iron. It lasted nine years and
+    ended without a ruling, and the question is still open.
+11. **The dying springs** (now). Seven have gone cold in one lifetime.
 
-## Where it meets other faiths
+## Who else keeps it, and what it is kept with
 
-- **The Nukhkhē** let their gods go. The Hirkhē find this unspeakable, and the Nukhkhē think the
-  Hirkhē are feeding the dying. They are neighbours.
+- **Not all Hirkhē keep it.** About 10M are *Hemhirwan*, mostly in towns.
+- **Membership is by being taken.** A child is laid on warm ground. A spouse is presented. A
+  clan is fostered. A new mountain chooses. A human smith may be laid on the floor as a
+  grown man. And a person may be cast off.
+- **Humans.** One or two million in the forge and salt towns. Human smiths give at the vent
+  and worship the same mountain at their own shrine lower down, under another name and as
+  a goddess of craft. The Hirkhē find the shrine harmless and the name ridiculous.
+- **Stacked with the market faiths.** Salt people keep whatever the towns at each end of the
+  road keep, for as long as they are there, and see no conflict: a pan asks for one night
+  and has no opinion about the rest.
+- **The Hunkhē.** In the northern hunting kingdom the Hirkhē minority stands at noon and the
+  Hunkhē face the wind at dawn. They share the first day of the rains, and each explains
+  the other's rite as a form of its own.
+- **The Nukhkhē** let their gods go. The Hirkhē find this unspeakable. Nukhkhē smiths at the
+  vents light little forge-gods on a Grandmother's slope, which is allowed as children's
+  play in an elder's house.
 - ***Hir Sota*** honours the guest. A Hirkhē is nobody's guest on her own mountain.
-- **Human forge-faiths** worship the same mountains under other names.
+- **What it has absorbed.** The pans were salt-diggers' luck-places before they were kin. The
+  warm-mud healing is older than the Hirkhē in the south, and was a human rite.
 
 ## What is breaking now
 
-- **The springs are cooling.** The Hirkhē say their *Hirorwë* are falling ill. Nobody else is
-  listening.
-- **A *Hiroru* has woken,** and her *hirorukhornu* is being asked what she wants.
-- ***Yakgor* is warm again,** after twelve thousand years. the *Dan Hiroruwan* are deciding
-  whether to go home.
+- **Seven springs have died in one lifetime,** and there are more orphaned clans than anyone
+  will foster. Some have camped on other clans' floors without being asked.
+- ***Yakgor* is warm again,** after twelve thousand years. The *Dan Hiroruwan* are deciding
+  whether to go home. Their foster mountains, who have had their giving all that time, do
+  not want them to.
+- **The Sleeper's floor has been warm at dawn** on mornings when nobody stood on it.
+- **A forge prince** has had his own *hirorukhornu* cast off for a reading he disliked.
 
 ## The true layer
 
 - **They are the fire-places' kin.** Long attention from the old volcano powers marked their
   ancestors' bodies. "Grandmother" is nearer the truth than most such words.
-- **the *Muktsips* is a real exchange.** A little heat and a great deal of attention pass into
-  the place, and a power there is fed.
-- **Most households are not powers.** Many springs and pans hold nothing, or a faint thing. A
-  few great volcanoes hold powers as old as any, which are aware of their clans in a slow
-  way.
-- **Why they live where they do.** Young volcanic ground is thin and Hirkhē dislike it. A strong
-  power holds the ground around it, so they are comfortable only on "kept" mountains.
-- **The southerners** left the fire-places' ground earliest, and their bodies shed heat less
-  well.
-- **The cooling is the mills.** It is the first visible sign of the drain in this country.
+- **The great volcanoes are real powers, and old ones.** The Anvil and the Two Sisters are as
+  old as any power in the world. They do know their clans, slowly, and the Two Sisters do
+  hate each other: the *Koswatsika* are an accurate record of a real feud.
+- **The pans and most springs hold nothing of their own.** The White One has no moods because
+  there is nobody there. What her people meet on the slab is their own steadiness.
+- **The Daughter chose nobody.** One clan's floor lay over a new vent.
+- **A power does not make a spring hot.** Springs die because rock shifts. Seven in a lifetime
+  is bad luck, and nothing more.
+- ***Yakgor* is not the Grandmother who died.** For twelve thousand years the orphans have
+  kept one cold night a year on her floor. That attention, on dense ground, has at last
+  gathered a power. It is new, it is made of their grief, and it does not know them as
+  grandchildren. It is warm because it has just been born.
+- **The Sleeper is waking,** and her clans' giving is why.
+
