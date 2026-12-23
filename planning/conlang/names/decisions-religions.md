@@ -115,3 +115,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Names from `winter-names.md`, no open choices. Own name *Kumdirnu*; outsiders' *Yaklakhu*; the
   goddess in winter is *Sa*, and the pronoun "she" stays English in running text.
 - Left in English as ordinary words: store, pass, the dead kings, the telling (generic), "no share".
+
+## The Common Well (2026-12-23)
+
+- Names from `well-names.md`, no open choices. Own name *Kantsit*; outsiders' *Tsitlakhu*.
+- My inference: singular *hapdopnu* (a drawer), from the plural *Hapdopnwë*. To be confirmed in review.
+- Left in English as ordinary words: well, rope, cup, kitchen, "sworn" as an adjective, "Fifty".
