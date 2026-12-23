@@ -116,8 +116,8 @@ dead. Whether they speak *as* the dead is the one great question.
 
 ## Who does what
 
-- ***Tsirktsapnwë*, cliff-keepers.** One family at each great cliff keeps the *tsirksips*s, orders the visits and is
-  present at every asking. Since the *mēlrukhnu* (below) they are never alone at the cliff.
+- ***Tsirktsapnwë*, cliff-keepers.** One family at each great cliff keeps the *tsirksipsëka*, orders the visits and is
+  present at every asking. Since the *mēlrukhnu* (the forger; below) they are never alone at the cliff.
 - **The *mēlpārnwë*** of each dead person.
 - ***Mōs Mēlkhulnwë*, the witnesses of a new word.** Three, of different lineages. Without them it is not believed.
 - **Nothing is written.** a *tsirkkhorar* is remembered by being said in the cliff's own voice, which
