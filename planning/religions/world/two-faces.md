@@ -141,6 +141,10 @@ of a birth or a death.
   news between houses and tell a household where its gathering place is, if it has been
   forgotten.
 - **Nothing is written,** for the plainest of reasons.
+- **Coming in.** Nobody is converted. But a foundling who changes is taken up by the nearest
+  lineage without question, and a host spouse who has been told, and has kept it twenty
+  years, may be brought to *Lū Mōsri Muk* in their own one shape and shown. There are a few
+  thousand such, and they are called *the trusted*.
 
 ## Forms
 
@@ -152,6 +156,44 @@ of a birth or a death.
 
 Beside these, perhaps 1.5M people of the same lineages have lost *Rān Rō*, and are called *Rānnemarë* (the face-bereft). They are simply
 members of their hosts' religions, and some do not know what their grandparents were.
+
+## Under each host
+
+*Rān Kan* is whatever the hosts keep, so half of every household's religion differs from
+country to country, and the other half bends to fit it.
+
+- **Under a temple god.** The lineages are the temple's steadiest people: choir, wardens,
+  often priests. Their children are told plainly that the god is real and is owed its due.
+  The *Mukgām* is set down after evening prayer and is thought of as a second, shorter
+  grace.
+- **Under the water oath** (*Khemri Shimtërka*). Nothing false may be sworn. These lineages have
+  become the most scrupulous speakers in their towns, practised at saying only what is so
+  and stopping there. They are much in demand as witnesses.
+- **Among people who keep their dead in the house.** A Tsutkhē household must have a host-style
+  shrine of ancestors, and has none it can show. So they adopt some: a dead neighbour with
+  no kin is taken in and tended, sincerely, for generations.
+- **Among people with no gods,** where the hosts keep a discipline or a law, there is little to
+  wear. These lineages say their first face is thin, and envy the temple countries.
+- **Under hosts who hunt them.** The first face is a wall. Nothing of the second is done
+  except the bowl, and children are not told what they are until they change.
+
+## What is not said, even indoors
+
+- **The single.** About one child in twelve never changes. They cannot sleep by the door,
+  cannot go to *Lū Mōsri Muk*, and cannot be shown. They are loved and are told nothing
+  after the age of five. Most grow up to be *Rānnemarë*, and many of the hosts' most ardent
+  converts are these.
+- **The streaked old.** A *holoru* of three centuries can make a household see what it
+  wishes. Younger kin cannot check a judgment given at the showing, or be sure what they
+  saw there.
+- **The informers.** In the hunts, some lineages bought their lives by naming others. Their
+  descendants are known. They are never told that they are known, and they are never
+  married.
+- **Using it.** The rule against turning *Dan Mōr* on a host is broken constantly in small
+  ways: a fox at a rival's hen-house, an otter under a competitor's nets. It is confessed
+  to nobody, since there is nobody to confess to.
+- **Wearing thin.** Many households have not gathered in two generations. They keep the bowl
+  and cannot say why. For them the faith is one odd family habit.
 
 ## The other Tsutkhē
 
@@ -189,33 +231,50 @@ frightened.
 
 ## History
 
-1. ***Rānperar*** (the scattering; beyond memory). The lineages live among other peoples and gather openly,
-   in *Dan Mōr*, at fixed seasons.
-2. ***Gapkari Lām*** (the hunts; 3,000 to 2,000 years ago). Gatherings at fixed times are watched, and
-   lineages are killed at them. *Rān Kan* is perfected. Regular rites are given up.
-3. ***Lū Mōsri Muk*** (the Added Night; from about 1,500 years ago). As one calendar spreads over the
+1. ***Rānperar*** (the scattering; beyond memory). The lineages live among other peoples and
+   gather openly, in *Dan Mōr*, at fixed seasons.
+2. **The fox shrines** (from about 6,000 years ago). Farmers of the settled lands begin leaving
+   offerings for the fox of the fields. The fox lineages, who know which fox it is, say
+   nothing and eat the offerings.
+3. ***Gapkari Lām*** (the hunts; 3,000 to 2,000 years ago). Gatherings at fixed times are
+   watched, and lineages are killed at them. *Rān Kan* is perfected. Regular rites are given
+   up. Some lineages inform.
+4. **The quiet centuries** (2,000 to 1,500 years ago). No gatherings at all. Lineages lose
+   touch, and the *bēnpārnwë* begin, as a way of finding out who is left.
+5. ***Lū Mōsri Muk*** (from about 1,500 years ago). As one calendar spreads over the
    continent, the lineages take its added night for their own.
-4. ***Pas Ordakhri Nodar*** (the dolphin's wedding; about 1,000 years ago), as above. The river lineages were
-   horrified, and then glad.
-5. ***Khumājitsri Tsut*** (the reform of the count; now). Some mill-states have begun to abolish the added day
-   for a tidier calendar.
+6. ***Pas Ordakhri Nodar*** (the dolphin's wedding; about 1,000 years ago). The river lineages
+   were horrified, and then glad.
+7. **The seal schism** (about 700 years ago). The sea lineages declared that a Mother who is
+   worshipped by hosts is no longer a Mother, and that only *Hufari Lop* remained clean.
+   Fox and river lineages have not been welcome in the sea caves since.
+8. ***Khumājitsri Tsut*** (the reform of the count; now). Some scholars' states have begun to
+   abolish the added day for a tidier calendar.
 
 ## What is breaking now
 
 - **If the added day goes, the night has no place.** The lineages in those states do not know
   when to gather.
 - **The next *Lū Mōsri Muk*** falls within a few years, close to *Lam Mukimël*.
-- **A priest** revered by her human congregation for forty years is the *holoru* of her lineage.
+- **A priest** revered by her human congregation for forty years is the *holoru* of her
+  lineage, and her temple wants to declare her a saint.
 - **The river god** has begun to notice that it has two congregations.
+- ***Hūschena* is asking for more.** Fox households that put out scraps find them untouched,
+  and the farmers' richer offerings gone.
 
 ## The true layer
 
-- **the *Chenarānka* are real,** small powers made by the lineages' attention, with motherly
-  faces. Only *Hufari Lop* is purely theirs.
+- **The *Chenarānka* are real,** small powers made by the lineages' attention, with motherly
+  faces.
+- **They are not equally the lineages' own.** *Hufari Lop* is fed only by her people, and is
+  small, clear and wholly theirs. The sea lineages are right about that.
+- ***Hūschena* is mostly the farmers' by now.** For six thousand years far more humans than
+  Tsutkhē have fed the fox of the fields. She has been drifting toward what the farmers
+  want: a luck-bringer who takes payment. She prefers their offerings because there is
+  more of her in them.
 - ***Pas Ordakh* and the river god** are becoming one power with two faces, fed by two
-  congregations that do not know each other. *Hūschena* is the same being as the human
-  peasants' fox of the fields. *Rān Rō*'s gods are half made of *Rān Kan*'s
-  worship.
+  congregations that do not know each other.
 - **The hosts' gods are real,** and the Tsutkhē are among their best worshippers. They know
   this, and there is no secret in it.
 - ***Lū Mōsri Muk* has no power of its own.** It was simply well chosen.
+
