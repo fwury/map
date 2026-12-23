@@ -460,6 +460,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *wāt* | heart; the core of a place | \**waʔt* | Plural *wātka* |
 | *lēn* | climbing line, lifeline | \**leʔn* | Plural *lēnka* |
 | *qasun* | iron | (loan) | The oldest known loanword |
+| *kāl* | glass | \**kʷaʔl* | *Kālhūl* (the Grey Wind, the Winds); *Kālbēn* (the glass town) |
 
 ### Body
 
@@ -484,6 +485,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *hōp* | back (of the body) | \**ħoʔp* | |
 | *mōr* | body | \**mawr* | |
 | *mēl* | voice | \**meʔl* | Plural *mēlka* |
+| *nēt* | smell, scent | \**neʔt* | Inanimate; plural *nētka*. *Nētnemar* (the Scentless, the Winds) |
 
 ### Land, water and sky
 
@@ -635,7 +637,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *met* | restrain | \**metʼ* | *medin* (I restrain); *mits* (restraint) |
 | *nik* | ask, seek | \**nik* | *nichin* (I ask); *niks* (inquiry) |
 | *hok* | climb, reach | \**ħok* | *hochin* (I climb); *hiks* (climbing, ambition) |
-| *lak* | forget | \**lakʷ* | *lapin* (I forget), by the labiovelar split; *liks* (forgetting) |
+| *lak* | forget | \**lakʷ* | *lafin* (I forget), by the labiovelar split (change 6) and softening (change 8); *liks* (forgetting) |
 | *tsom* | pity, spare | \**tsom* | *tsims* (mercy) |
 | *tsō* | end, cease | \**tsoħ* | *tsohin* (I end), like *lahin*; *tsōnu* (ending) |
 | *gap* | hunt | \**kʼap* | *gafin* (I hunt) |
@@ -654,11 +656,11 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *hēm* | meet | \**xeʔm* | *hīms* (meeting); *hēmar* (met) |
 | *lēp* | lend; a loan | \**leʔp* | *līps* (lending) |
 | *wel* | turn | \**wel* | *wils* (a turning) |
-| *lāt* | remember | \**laʔt* | *lātin* (I remember); *līts* (remembering); *lātnu* (rememberer) |
+| *lāt* | remember | \**laʔt* | *lātsin* (I remember); *līts* (remembering); *lātnu* (rememberer) |
 | *pār* | carry | \**paʔr* | *pārin* (I carry); *pīrs* (carrying); *pārnu* (carrier) |
 | *hōs* | rot, decay | \**xoʔs* | *Hōs* (the Rot); *hōsral* (rotting-garden) |
 | *dōl* | stand | \**doʔl* | *dōlin* (I stand); *dīls* (standing); *dōlnu* (stander) |
-| *pāt* | kindle, light (a god, a fire) | \**paʔt* | *pātin* (I kindle); *pīts* (a lighting); *pātnu* (lighter); *pātar* (lit) |
+| *pāt* | kindle, light (a god, a fire) | \**paʔt* | *pātsin* (I kindle); *pīts* (a lighting); *pātnu* (lighter); *pātar* (lit) |
 | *yēl* | release, let go | \**yeʔl* | *yēlin* (I release); *yīls* (a letting); *yēlnu* (releaser) |
 
 ### Grammatical endings

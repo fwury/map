@@ -52,12 +52,12 @@ included.*
 
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
-| "is your water still?" | ***Chiri hap sopar?*** | your water settled? | See Sayings |
-| the answer "still" | ***Sopar.*** | settled | |
+| "is your water still?" | ***Chiri hap sofar?*** | your water settled? | See Sayings |
+| the answer "still" | ***Sofar.*** | settled | |
 | the answer "settling" | ***Sopnu.*** | settling | The active participle |
 | the answer "stirred" | ***Gurar.*** | roused | The resultative of *gur* (wake, rouse) |
 | "say it warm" | ***Hir khorik.*** | you say it warm | |
-| "settled" (when the eldest stands) | ***Sopar.*** | | |
+| "settled" (when the eldest stands) | ***Sofar.*** | | |
 | "they are stirred" (the wet months) | ***Gurarë lā.*** | the roused are | |
 | "go well; we will find you" | ***Hir bechik; chita retanar.*** | | See Sayings |
 
@@ -96,7 +96,7 @@ included.*
 | Party | Form | Gloss | Their saying |
 |---|---|---|---|
 | the Sunk (body in the pool's mud) | ***Kutëwan*** | the mud-host | ***Hararë retartërdë sofë.*** "The dead lie at the seen place." |
-| the Lowered (body to *Hanë Guli*) | ***Guliwëwan*** | the toward-the-snake host | ***Mōr tsapnukë, khila soparkë.*** "The body to the holder, the name to the settled." |
+| the Lowered (body to *Hanë Guli*) | ***Guliwëwan*** | the toward-the-snake host | ***Mōr tsapnukë, khila sofarkë.*** "The body to the holder, the name to the settled." |
 | the Called (wherever it fell) | ***Khilawan*** | the name-host | ***Khila hemta ret.*** "A name finds its own." |
 
 ## 8. Offices
@@ -140,7 +140,7 @@ included.*
 
 **"Is your water still?" (the greeting)**
 
-> ***Chiri hap sopar?***
+> ***Chiri hap sofar?***
 > chi-ri hap sop-ar
 > you-GEN water settle-RES
 > "Your water settled?"
@@ -161,7 +161,7 @@ The future *-an* + *-nar* contracts to *-anar*, as in *ebtsiranar*.
 > dead-PL found-place-LOC lie-3PL
 > "The dead lie at the seen place." (the Sunk)
 
-> ***Mōr tsapnukë, khila soparkë.***
+> ***Mōr tsapnukë, khila sofarkë.***
 > mōr tsap-nu-kë khila sop-ar-kë
 > body hold-AGT-DAT name settle-RES-DAT
 > "The body to the holder, the name to the settled." (the Lowered)
@@ -208,7 +208,8 @@ The names files are corrected and marked. **The tree files still need these fixe
 | bare *tsapnu* | the Becoming's miser | ***Hanë Hapri Tsapholka*** (the keeper clans) |
 
 **Shared on purpose:**
-- *Sopar*, *Sopnu* and *Gurar*, the three answers, are ordinary participles.
+- *Sofar*, *Sopnu* and *Gurar*, the three answers, are ordinary participles. *Sofar* softens because
+  it is spoken (corrected 2026-12-23 from *Sopar*); the name *Soparhap* is learned and keeps *p*.
 - *Wimtsit* is the sacred history's unused alternative, now fixed on the Bright Spring it was named
   after.
 

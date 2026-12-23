@@ -45,7 +45,7 @@ all the names files and the dictionary, ordinary words included.*
 
 | Working name | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
-| to light (a god) | ***pāt*** | | kindle | **new**. *pātin* (I light) |
+| to light (a god) | ***pāt*** | | kindle | **new**. *pātsin* (I light) |
 | a lighting | ***pīts*** | ***pītsëka*** | a kindling | The *i*-grade verbal noun |
 | to let go | ***yēl*** | | release | **new**. *yēlin* (I let go) |
 | a letting | ***yīls*** | ***yīlsëka*** | a release | |
@@ -222,5 +222,5 @@ None.
 
 | Root | Meaning | Proto-form | Derivation | Derivatives |
 |---|---|---|---|---|
-| *pāt* | kindle, light (a god, a fire) | \**paʔt* | 2: \**ʔ* lost before a consonant, the vowel lengthens: *pāt*. Verbal noun \**piʔt-s* > *pīts* | *pātin*, *pīts*, *pātnu*, *pātar*, *Pātar Harë* |
+| *pāt* | kindle, light (a god, a fire) | \**paʔt* | 2: \**ʔ* lost before a consonant, the vowel lengthens: *pāt*. Verbal noun \**piʔt-s* > *pīts* | *pātsin*, *pīts*, *pātnu*, *pātar*, *Pātar Harë* |
 | *yēl* | release, let go | \**yeʔl* | 2: lengthening: *yēl*. Verbal noun \**yiʔl-s* > *yīls* | *yēlin*, *yīls*, *yēlnu*, *Yīlsri Muk*, *Hanë Yīls* |

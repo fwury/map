@@ -66,7 +66,7 @@ was coined, ***dōn*** (bell), and it is in the dictionary.*
 | the limit (land three messes could eat from) | ***Hali*** | the measure | In full *Mōs Ipsholri Hali*, "the measure of three messes" |
 | the Muster | ***Khilatsukh*** | the name-count | |
 | the answer "Here" | ***Tsidë!*** | at this (place) | The locative of *tsi* (this) |
-| the answer "Held" | ***Tsapar!*** | held | The Wall's answer |
+| the answer "Held" | ***Tsafar!*** | held | The Wall's answer. **Corrected 2026-12-23 from *Tsapar!*:** a cry is native speech, so *p* > *f* before *-ar* |
 | the answer "Not forgotten" | ***Tē lakar!*** | not forgotten | *lakar*, resultative of *lak* (forget; \**lakʷ-ar*). The Rescue's answer |
 | the answer "On post" | ***Tsaptërdë!*** | at the post | Said for the Anchors |
 | the name-stone | ***khilatal*** | name-stone | |
@@ -144,8 +144,9 @@ which belong to other religions.
 
 - ***Kham*** **(the Mouth, the Siege's god) / *Kham* (the One Sea's self-name):** the intended
   collision; see Gods.
-- *Tsapar!* (Held) / *Tsaparë* (*Holsël*'s kept) / *Tē Tsaparë* (*Wīslakhu*'s Unowed): one
-  resultative, three faiths. Each reads naturally in its own context.
+- *Tsafar!* (Held) / *Tsaparë* (*Holsël*'s kept) / *Tē Tsaparë* (*Wīslakhu*'s Unowed): one
+  resultative, three faiths. Each reads naturally in its own context. The cry is native speech and
+  softens; the two names are learned and do not.
 - *Dophol* (the Rescue) / *Dopnwë* (*Holsël*'s Fetchers): both "taking". Accepted; they are
   far apart.
 - *dōn* (bell) / *dō* (land), *dos* (star): distinct. *Don* resembles minor words only.

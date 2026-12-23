@@ -71,7 +71,7 @@ Galkhē and Hartsapkhē keep their canon names. Existing forms are kept: *Kan Kh
 | the night she passes | ***Sari Muk*** | — | her night | |
 | the one flame | ***Kumhur*** | — | the winter fire | It avoids *Kan Hur* (the Feud's First Burning) |
 | a storehouse | ***jensota*** | ***jensotaka*** | granary | The ordinary word |
-| the grace: "gathered in, and her part given" | ***Pumitsapar, o Sari Hali tsefar.*** | | | See Sayings |
+| the grace: "gathered in, and her part given" | ***Pumitsafar, o Sari Hali tsefar.*** | | | See Sayings |
 
 ## 5. Powers and people
 
@@ -154,7 +154,7 @@ Galkhē and Hartsapkhē keep their canon names. Existing forms are kept: *Kan Kh
 
 **The grace: "Gathered in, and her part given."**
 
-> ***Pumitsapar, o Sari Hali tsefar.***
+> ***Pumitsafar, o Sari Hali tsefar.***
 > pumi-tsap-ar o sa-ri hali tsef-ar
 > inside-hold-RES and she-GEN due give-RES
 > "Held inside, and her due given."

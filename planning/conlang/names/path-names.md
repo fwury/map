@@ -67,7 +67,7 @@ The related groups are not standings, so they are named as people:
 | the Loan (the Second Treaty) | ***Lēp*** | the loan | *lēp* **(new)**. In full ***Lēpyamar*** |
 | the Meeting (the Third Treaty) | ***Hīms*** | the meeting | The verbal noun of *hēm*. In full ***Hīmsyamar*** |
 | "nothing shall be set before it" | ***Indë tsot tē hakëlan.*** | in its eye no thing shall be raised | *hak* (raise, build) + middle *-ël* + future *-an*, negated with *tē* |
-| "held until it comes" | ***Dirswë tsapar.*** | held towards its coming | *dirs* (coming, the verbal noun of *dir*) + the allative; *tsapar* (held). *Dirswë* is the word for "until" in deeds |
+| "held until it comes" | ***Dirswë tsafar.*** | held towards its coming | *dirs* (coming, the verbal noun of *dir*) + the allative; *tsafar* (held; **corrected 2026-12-23 from *tsapar***: native speech softens before *-ar*). *Dirswë* is the word for "until" in deeds |
 | "it shall be met" | ***Hēmëlan.*** | it shall be met | *hēm* + middle + future |
 | the preamble | ***Bēnkhilaka*** | the town-names | *bēn* (town) + *khila* (name), plural. "Put in the preamble" is "put among the town-names" |
 | the Sayings-Otherwise | ***Danretarka*** | the findings-otherwise | *dan* (other) + *retar* (finding), plural. Each entry is a town's finding that something was refused. It avoids *Dankhirs* (the Witnesses' text) and *Dankhornwë* |
@@ -160,8 +160,8 @@ the unnamed towns (descriptive phrases, not names), and the other faiths' terms.
 - ***Kan Derbiks*** (the first walk) can also be read "the first Step". The Counted would
   enjoy the pun; if the religions session would rather not, *Kan Derkhirs* (the first
   Telling) is the alternative.
-- ***Tsapar Khorar*** (the Kept Word) / *Tsapar!* (the Siege's cry): one participle, different
-  faiths.
+- ***Tsapar Khorar*** (the Kept Word) / *Tsafar!* (the Siege's cry): one participle, different
+  faiths. The name is learned and unsoftened; the cry is native speech and softens.
 - New roots: *bēn* / *bēsa*, *ber*, *bek*; *hēm* / *hir*, *hit*; *mēr* / *met*; *hōp* / *hap*;
   *rān* / *ral*, *rah*; *wel* / *wēk*. All distinct.
 

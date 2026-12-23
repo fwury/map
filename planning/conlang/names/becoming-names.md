@@ -70,7 +70,7 @@ and its gods are "eaters", from *ep* (eat; \**eb*, so *ev-* before a vowel).
 | the bone-washers | ***berdehunu*** | *berdehunwë* | | From `holsel-names.md`. The first is *Oruberdehunu* |
 | the seed-keepers | *perartsapnu* | ***Perartsapnwë*** | seed-keepers | *perar* (seed, "the sown") + the keeper pattern. They are named keepers, as the faith thinks them sinners |
 | the seed-house | ***perarsota*** | *perarsotaka* | seed-house | It avoids *jensota* (granary) and *Hanë Jensota* |
-| "lent, not kept" | ***Lēpar, tē tsapar.*** | | lent, not held | *lēp* (lend, from the Path) |
+| "lent, not kept" | ***Lēfar, tē tsafar.*** | | lent, not held | *lēp* (lend, from the Path). **Corrected 2026-12-23 from *Lēpar, tē tsapar*:** in a saying *p* > *f* before *-ar* |
 | the reciters | *uzakhornu* | ***Uzakhornwë*** | memory-sayers | *uza* (memory) |
 | "leaf" (as a word for writing) | ***dāp*** | *dāpka* | leaf | *dāp* **(new)**. A leaf book is a *dāpjits* |
 
