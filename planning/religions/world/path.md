@@ -252,6 +252,21 @@ is *Derkhornwë*) to *Dergër*.
 - *Hōpdë* are the faith's nobility. They have paid. Many of the great trading houses and most
   *Derkhornwë* of the cities come from *Hōpdë bēnka*.
 
+### What a pledge is worth
+
+- **Pledged ground is poor ground.** A *yamar bēn* must give land when the day comes, and gives
+  what it can best spare: marsh, scree, a flood plain. Many *Hōpdë bēnka* have moved twice.
+- **The stayer is chosen young.** The child who inherits the duty is usually the one a
+  family can do without. The clever ones are sent away before the *tsikhs* falls.
+- **The meeting gifts shrink.** A town with a *tsikhs* of four hundred sends its share to the
+  doomed without argument. A town with a *tsikhs* of sixty has begun to keep its grain.
+- **A count can be bought.** The *Tsukhretā* keep the tables, and a town's land prices follow
+  its number. Two surveys in the last century were found to have added years to rich
+  towns.
+- **Who is of the faith.** A person is *Tsukhar* who lives in a counted town and gives their
+  number with their name. Whoever settles in one takes its *tsikhs* and its duties the same
+  day. Whoever leaves the *duru* for good has no number and is nobody's to be met.
+
 ### *Mērdë*
 
 The *yamar* says nothing about ground *Dergër* has left. So no *yamarka* run there. It is the one
@@ -328,13 +343,13 @@ There are no priests.
 
 ## The open cases
 
-- **The works.** A canal, a railway and three mill tunnels now cross the *duru*. Are they things set
+- **The works.** A canal, a railway and three mine tunnels now cross the *duru*. Are they things set
   before it? *Rokë Retar* says each was told and it did not say otherwise. *Jiw Retar* says a rail
   is a wall lying down.
-- **The mills on the *mettalka*.** The old *mettalka* along the edges of the *duru* still hold
-  power, and the mills are drawing it off. *Jiw Retar* holds that the *mettalka* mark the edges of
+- **The robbed *mettalka*.** The old *mettalka* along the edges of the *duru* are dressed stone,
+  and new towns have been carting them off for foundations. *Jiw Retar* holds that the *mettalka* mark the edges of
   the *duru* and are part of *Yamar Kan*.
-- **The unnamed towns.** Mill towns and rail camps founded in the last century were never put in
+- **The unnamed towns.** Mining towns and rail camps founded in the last century were never put in
   *Bēnkhilaka*. Three have been buried by slides that ran kilometres ahead of *Dergërri Der*. The
   question is whether a town *Dergër* was never told about has any *yamarka* at all.
 - ***Tsefar Yap* (the Fourth Price).** *Dergër* turned and nothing was paid. Either it turns as it
