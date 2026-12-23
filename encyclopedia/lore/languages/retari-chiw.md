@@ -653,6 +653,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *lāt* | remember | \**laʔt* | *lātin* (I remember); *līts* (remembering); *lātnu* (rememberer) |
 | *pār* | carry | \**paʔr* | *pārin* (I carry); *pīrs* (carrying); *pārnu* (carrier) |
 | *hōs* | rot, decay | \**xoʔs* | *Hōs* (the Rot); *hōsral* (rotting-garden) |
+| *dōl* | stand | \**doʔl* | *dōlin* (I stand); *dīls* (standing); *dōlnu* (stander) |
 
 ### Grammatical endings
 
