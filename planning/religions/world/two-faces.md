@@ -1,6 +1,6 @@
 # The Two Faces
 
-**Status:** draft for the author (2026-12-23). Rebuilt at full depth from the outline the author
+**Status:** approved by the author on 2026-12-23, as the religion of the largest Tsutkhē group only. Rebuilt at full depth from the outline the author
 kept (`families/options/nonhuman-ekudo/tsutkhe-option-B.md`), by the coordinator alone, from the
 day outward. English working names; Retachiw names follow approval.
 
