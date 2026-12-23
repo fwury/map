@@ -136,7 +136,7 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
 ## What is right
 
 - ***Nemar tē dirk*** (do not arrive empty).
-- ***Satari dōdë nemik*** (leave it on its own side). A grudge, a grief or a debt belongs to
+- ***Tsiri dōdë nemik*** (leave it on its own side). A grudge, a grief or a debt belongs to
   the *dō* where it began.
 - ***Tsukhdë bechik*** (move when it is time). Lingering is the root fault: it eats the grass
   that others need and keeps the gods waiting.
@@ -188,7 +188,7 @@ Six strands:
 - **The *Watsikari Kos* (the War of the Songs)** (about 580 years ago). A marriage alliance between eastern and
   *Dukholka* (the western clans) fails at the feast, when each side hears the other sing the gods with the
   wrong sexes. Three summers of fighting end with a road judge's ruling that is still
-  quoted: *Dō satadë sopnwëri lā.* ("A *dō* is what it is to those who stand on it.")
+  quoted: *Dō tsidë sopnwëri lā.* ("A *dō* is what it is to those who stand on it.")
 
 ### V. *Khemhenudōri Lām* (the age of the new empire; 500 years ago to now)
 - A clan from the lake country unites the north. It teaches that there is one *Hirdō*,

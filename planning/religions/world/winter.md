@@ -33,7 +33,7 @@ mostly addressed to the *dōharë* (the gods of the places), whom people live be
   brought in next morning with an apology.
 - **Nobody sleeps outside either.** A traveller on the road at dusk is taken in by
   the nearest house without being asked. The country has few inns. The first
-  question is ***Kari duru?* (whose road?)**, and the second is whether they have
+  question is ***Piri duru?* (whose road?)**, and the second is whether they have
   eaten.
 - **The measure.** Every household measure, jar and sack has a line scored at its
   tenth. Pouring to the line first is a habit of the hand. A false measure is the
@@ -129,7 +129,7 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
   attendants are. They are the gods people talk to.
 - **Each *duru* belongs to a *duruhol* (road-kin).** The descendants of the one who stood on it tend its
   holy places, in order, through one month of the year. A person's *duru* is their
-  people. Two strangers who meet ask first: *Kari duru?* (whose road?)
+  people. Two strangers who meet ask first: *Piri duru?* (whose road?)
 - **The *duruka* order the country.** Water is shared in the order of the holy places.
   Marriages are made across *duruka*, never along one. Land is held from the god
   nearest it.

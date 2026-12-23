@@ -135,3 +135,10 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Names from `storm-names.md`, no open choices. The religion and its people are *Sōkhwan*; outsiders'
   *Sōkhlakhu*. Forms shared with the Ground are kept (*Sōkh*, *Hanë Chena*, *Kunaselyë*, *Wātdopnwë*).
 - Left in English as ordinary words: ship, oath, door, the telling, "the dead".
+
+## The Still Water (2026-12-23)
+
+- Names from `still-water-names.md`, no open choices. Own name *Soparhap*; outsiders' *Khemlakhu*.
+- Left in English as ordinary words: pool (where generic), tank, the eldest, the dead, name.
+- Pronoun fixes from the conlang session applied in `two-grounds.md`, `ground.md` and `winter.md`
+  (*tsi*, *sa* and *pi* for the earlier *sata* and *ka*).
