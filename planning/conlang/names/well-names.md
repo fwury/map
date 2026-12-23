@@ -151,17 +151,17 @@ words included.*
 
 **"It is all one water. Nobody owns it. Come and draw."**
 
-> ***Kan hap lā. Tē tsapë. Dirchir, o dopchir.***
-> kan hap lā — tē tsap-ë — dir-chir o dop-chir
+> ***Kan hap lā. Tē tsafë. Dirchir, o dobchir.***
+> kan hap lā — tē tsaf-ë — dir-chir o dob-chir
 > one water be.3SG — NEG hold-3PL — come-2PL and take-2PL
 > "One water is. They do not hold it. You come, and you take."
 
-The plain present throughout. The 2nd plural *-chir* speaks to the whole road.
+The plain present throughout. The 2nd plural *-chir* speaks to the whole road. **Corrected 2026-12-23:** *tsap* softens to *tsaf-* before a vowel (*tsafë*, as *tsafin*); *dop* is \**dob*, so its stem keeps *b* before the ending (*dobchir*), as it becomes *dov-* before a vowel; and *tsit* is \**tsid*, so its locative is *tsiddë* (dictionary).
 
 **"When the well shows no sky, sing down it."** (the Child's verse)
 
-> ***Darnemar tsitdë, nukhwë watsi khorik.***
-> dar-nemar tsit-dë nukh-wë watsi khor-ik
+> ***Darnemar tsiddë, nukhwë watsi khorik.***
+> dar-nemar tsid-dë nukh-wë watsi khor-ik
 > sky-empty well-LOC low-ALL song say-2SG
 > "At the sky-empty well, you say a song downward."
 

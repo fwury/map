@@ -321,7 +321,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 | "so he is not alone" | ***Sa kan tē lāyë*** | may he not be one alone (optative) |
 | "feeding downward" | ***Nukhwë ebtsirs*** | feeding to the low |
 | "we do not hunger by choice" | ***Tsāl nartsu tē dir*** | hunger does not come from us |
-| "a god is not inherited like a saddle" | ***Har gazhi tē tsepël*** | a god is not handed on like cattle. Retachiw has no word for "saddle"; cattle do the work |
+| "a god is not inherited like a saddle" | ***Har gazhi tē tsefël*** | a god is not handed on like cattle. Retachiw has no word for "saddle"; cattle do the work |
 
 ---
 
