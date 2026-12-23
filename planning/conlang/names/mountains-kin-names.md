@@ -144,7 +144,7 @@ checked one by one.*
 | 1. the marking | ***Serkri Lām*** | the age of the mark |
 | 2. the Warm Refuge | ***Hirpumi*** | the warm inside |
 | 3. the Cold Mountain | ***Yakgor*** | the cold mountain |
-| 4. the spreading | ***Gazhibikskari Lām*** | the age of the herd-goings |
+| 4. the spreading | ***Gazhibiksëkari Lām*** | the age of the herd-goings |
 | 5. the forges | ***Qasunpelkari Lām*** | the age of the iron-making |
 | 6. the salt | ***Uzhiri Lām*** | the age of salt |
 | 7. the principalities | ***Henudōkari Lām*** | the age of the realms |
