@@ -303,13 +303,13 @@ Every city's god will die, and the answer to what happens then divides the learn
 
 ## Through a life
 
-- **Birth.** On the ninth day the child is laid on the lowest dry step of the basin
+- **Birth.** At the first low water after the birth the child is laid on the lowest dry step of the basin
   stair, and its department's eldest says its name to the water.
 - **The first carrying.** At about eight, a child helps carry the table down once.
 - **Coming of age.** One's first reed: a small loan from the house, taken and repaid
   within the year, in public.
 - **Marriage.** Within the city, across departments, with the bailiff's leave. A
-  bride from another city brings a sealed jar of her own basin's water and pours it
+  bride from another city brings a jar of her own basin's water and pours it
   in. Her god and her husband's are then on visiting terms.
 - **Death.** The dykes department buries the human dead in the dyke. The city stands
   on them, and they hold it. Gulikhē dead go back to the caves. In three cities the
