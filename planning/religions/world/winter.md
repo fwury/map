@@ -1,6 +1,6 @@
 # The One Who Comes in Winter
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-23). Outline D in
+**Status:** approved by the author on 2026-12-23. Outline D in
 `families/options/IDEAS-5.md`, chosen by the author. It replaces the rejected `world/knack.md` as
 the way of Selidō. Written from the myth outward.
 
