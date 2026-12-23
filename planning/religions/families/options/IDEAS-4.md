@@ -1,6 +1,6 @@
 # Ideas 4: closing the gaps (outlines for the author)
 
-**Status:** OUTLINES, awaiting the author's approval (written 2026-12-23). Nothing here is drafted
+**Status:** all three outlines approved by the author on 2026-12-23. Nothing here is drafted
 in full. The author asked on 2026-12-23 that every broad *type* of Earth religion be mirrored
 somewhere in form and structure, never in theology or surface, and rejected the draft of the
 Knack. These outlines close the gaps found. Written by the coordinator alone.

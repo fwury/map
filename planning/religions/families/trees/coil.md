@@ -1,6 +1,6 @@
 # The family of the Coil (the SE Ēkudō deltas; Gulikhē and humans): tree (draft for the author)
 
-**Status:** draft, 2026-12-21. English working names only.
+**Status:** SUPERSEDED on 2026-12-23 by `planning/religions/world/estates.md` (draft). Kept for the record.
 
 **Where:** the delta part of map family E, plus the Gulikhē lands. It covers:
 - the monsoon deltas, swamp forests and lily seas of equatorial SE Ēkudō (about 6°N–14°S,
