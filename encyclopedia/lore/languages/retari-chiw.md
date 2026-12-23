@@ -483,6 +483,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *rān* | face; mask | \**raʔn* | Plural *rānka* |
 | *hōp* | back (of the body) | \**ħoʔp* | |
 | *mōr* | body | \**mawr* | |
+| *mēl* | voice | \**meʔl* | Plural *mēlka* |
 
 ### Land, water and sky
 
