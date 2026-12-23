@@ -341,6 +341,19 @@ edge, and its own purists spend much of their strength on that. Perhaps four mil
 - **In the ports of the north** *Hapwatsi* is sung in translation, which the home country
   does not count as *Hapwatsi*.
 
+### The plain faults
+
+- **The sworn third.** The *Gāmyamarë* hold the wells, and in most towns that has come to mean
+  that they hold the town. A *hapdopnu* in a dispute with a sworn neighbour does not
+  expect the five to find for him.
+- **The kitchen's tenth** is brought in kind and in coin and counted by whoever runs the
+  kitchen. Stewardships pass from father to son in a faith that has no inheritance of
+  office.
+- **The cup for hire.** Abroad, a sworn regiment is the people's chief export. The oath says
+  the blade is for the well's defence. The recruiting sergeants say that every paymaster's
+  town has a well in it.
+- **The bare arm in winter** is a point of pride that kills some of the old every year.
+
 ### What the people make of it
 
 - **The strict** hold that a *hapdopnu* draws from one well. They would close *Hapwatsi*'s
