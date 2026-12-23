@@ -160,3 +160,10 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Names from `voices-stone-names.md`, no open choices. Own name *Tsirkmēl*; outsiders' *Mulpikri
   Lakhu*. New root *mēl* (voice).
 - Left in English as ordinary words: voice, cliff (where generic), echo, the dead.
+
+## The Two Faces (2026-12-23)
+
+- Names from `two-faces-names.md`. Own name *Rō Rānka*. New root *hūs* (fox).
+- Flag settled: the scholars' name is ***Dan Mōrri Lakhu*** (the faith of the other shape), not
+  *Rō Rānkari Lakhu*, because the River Road's era II is already *Rō Rānkari Henudō*.
+- No form means "the Tsutkhē religion" (the author's rule).
