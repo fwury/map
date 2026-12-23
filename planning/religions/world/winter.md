@@ -44,7 +44,7 @@ mostly addressed to the *dōharë* (the gods of the places), whom people live be
   house, never used as a window, where a cup also stands from first frost.
 - **The stores.** One enters a *jensota* (storehouse) barefoot and speaks low in it.
   The grace over every opened store and every first loaf is
-  ***Pumitsapar, o Sari Hali tsefar* (gathered in, and her part given).**
+  ***Pumitsafar, o Sari Hali tsefar* (gathered in, and her part given).**
 - **Speech.** *Gathered in* is what one says at parting in the evening. The common
   blessing is *may you be counted*. The worst thing that can be said of a person is
   that they were left out.

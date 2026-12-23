@@ -352,7 +352,7 @@ spread with farming settlers. Adherents call themselves ***Yamarë*** and their 
   deny the gods exist; they deny they deserve belief. ***Nims***, striking a god, is ceasing to
   believe it, publicly, by name, and is worship of *Khomnu*.
 - **Truth:** no lie, even to an enemy, a child or the dying. Most also forbid deceptive silence
-  (*Tsapar rits khamri hufari rukh lā*, "a withheld truth is a lie of the mouth's door"), unlike
+  (*Tsafar rits khamri hufari rukh lā*, "a withheld truth is a lie of the mouth's door"), unlike
   *Khemri Shimtërka*. **Running water is falsehood and forgetting; still water is truth.** *Orkham*
   ("river-mouthed") means liar; no oath is sworn beside a river.
 - **The dead** are held in custody until *Khims*; the true are kept in *Khomnu*'s record, liars are

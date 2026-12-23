@@ -133,5 +133,5 @@ sites) and `encyclopedia/geography/wonders/magical/loosened-ground.md`.
   *Gotar Retawan*; marked children *Retaselyë* (sg. *Retaseli*).
 - Scholar-civilisation *Dehuwan* (minority *Retādō*); rival *Danhol*; teacher-power
   *Yunahar*; scholar-gods *Retaharë*; turncoats *Tsutar Retā*.
-- Prose forms: *nodin* "I bind", *lapin* "I forget", *tsohin* "I end"; legend citations end
+- Prose forms: *nodin* "I bind", *lafin* "I forget", *tsohin* "I end"; legend citations end
   with *aru* (*Dalhar hemta tsōtsirōl aru*).

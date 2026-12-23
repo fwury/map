@@ -29,8 +29,8 @@ day, and most of the religion is in how a person behaves near it.
   city a wide shallow tank on the roof or in the court. Nobody confuses them. One does
   not look into the first, and one looks into the second every day of one's life.
 - **The first look.** On going out in the morning, a person looks at the *holkhem* (clan pool) from the path,
-  without going near. The ordinary greeting between Gulikhē is *Chiri hap sopar?* (is your water still?) and
-  the answers are *Sopar* (still), *Sopnu* (settling) or *Gurar* (stirred). It is a real question. A household whose
+  without going near. The ordinary greeting between Gulikhē is *Chiri hap sofar?* (is your water still?) and
+  the answers are *Sofar* (still), *Sopnu* (settling) or *Gurar* (stirred). It is a real question. A household whose
   water has been stirred for many days is asked after as if someone were ill.
 - **Near the *holkhem*** one walks slowly and does not call out. Nothing is thrown in, nothing is
   washed in it, and no animal drinks from it. Leaves are lifted off by hand, one at a time,
@@ -54,7 +54,7 @@ day, and most of the religion is in how a person behaves near it.
   eldest of the house walks down alone, lies at the edge, and breathes eight names onto
   the surface, warm, one breath to a name, so that the steam lies on the water. The
   household sits on the bank behind. Nobody speaks until the eldest stands. Then
-  somebody says *Sopar* (settled), and the evening goes on.
+  somebody says *Sofar* (settled), and the evening goes on.
 - **Eight names an evening.** A clan keeps sixty-four dead, its *khilapumi* (*khilapumi*), in order of age.
   Eight still evenings take a household through the whole *khilapumi*, and then it begins
   again. A child of ten knows whose evening it is.
@@ -150,7 +150,7 @@ warm and holds. For four thousand years Gulikhē have had to choose.
 |---|---|---|---|
 | **The body goes** | Into the *holkhem*'s mud | Down the *tāmokh*, or to the caves | Wherever it fell |
 | **The name goes** | Onto the same water | Onto the clan's water above | Onto any still water |
-| **They say** | *Hararë retartërdë sofë.* (The dead lie where they are looked for.) | *Mōr tsapnukë, khila soparkë.* (The body to what holds, the name to what is still.) | *Khila hemta ret.* (A name finds its own.) |
+| **They say** | *Hararë retartërdë sofë.* (The dead lie where they are looked for.) | *Mōr tsapnukë, khila sofarkë.* (The body to what holds, the name to what is still.) | *Khila hemta ret.* (A name finds its own.) |
 | **Who** | The swamp forests, the lily seas, the open marsh, the terraces | The delta cities and the cave country | Sailors, soldiers, the ports abroad |
 | **About** | 24M | 50M | 6M |
 

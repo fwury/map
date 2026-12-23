@@ -100,7 +100,7 @@ whole civilisation's law is the study of that silence.
   signature.
 - ***Yamar Rō* (the Second Treaty): *Lēp* (the Loan).** Centuries later towns were selling doomed
   land to strangers as if it would last. The second *tsefar* was ownership: the ground in its *duru*
-  is its ground, and is *Dirswë tsapar* ("held until it comes"). *Dergër* turned again.
+  is its ground, and is *Dirswë tsafar* ("held until it comes"). *Dergër* turned again.
 - ***Yamar Mōs* (the Third Treaty): *Hīms* (the Meeting).** Later still, towns learned to empty a
   generation early and leave the old and the poor to face the end alone. The third *tsefar* was
   flight: *Hēmëlan.* ("It shall be met.") A town in its way keeps its hearths lit to the last day.

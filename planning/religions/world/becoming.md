@@ -112,7 +112,7 @@ a single name for all of them, is a word of the river temples.
   kept seed, and everybody knows it. Each village has a *perarsota* (seed-house) on stilts at
   its edge and a family that keeps it. They are *tsapnwë* on the village's behalf. They eat
   apart, are fed by all, and are never thanked. The priests say the seed is
-  *Lēpar, tē tsapar.* (lent, not kept). *Perartsapnwë* do not say anything.
+  *Lēfar, tē tsafar.* (lent, not kept). *Perartsapnwë* do not say anything.
 - ***Uzakhornwë*** (the reciters). What must be remembered is said. What must be written is
   written on *dāp* (leaf), which lasts five years and is then recopied or let go.
 

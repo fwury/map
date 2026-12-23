@@ -578,7 +578,7 @@ their god ***Nalar*** (the Beloved) or ***Hurtsi*** (the Small Lamp; never *Sukd
 (open towns in Polity 9, the only public houses of song). Places: ***Nērsopnuri Ral*** (the
 Tide-Watcher's Flat; secret pilgrimage); ***Tsimsëri Kunader*** (the Sparing Shore); the graves of
 the *Hurharnwë* (the Burned). Image: ***Kunari Hurtsi*** (a small lamp over water), never *Danin*
-itself (*Chiri Nalar dōkë tē jetik*, "you do not draw your beloved for strangers").
+itself (*Chiri Nalar dōkë tē jetsik*, "you do not draw your beloved for strangers").
 
 ### Inner variety
 

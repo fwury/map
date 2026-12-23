@@ -176,7 +176,7 @@ are to hold the wall or to get the prisoners out.
   each answers ***Tsidë!*** ("Here"). Then the roll of *Dovar Harë* is called, some dozens of
   names each *Khilatsukh* so that all three hundred are called in a season, and after each the
   village answers together.
-- **The answer.** *Talhol* (the party of the Wall) answers ***Tsapar!*** ("Held"). *Dophol*
+- **The answer.** *Talhol* (the party of the Wall) answers ***Tsafar!*** ("Held"). *Dophol*
   answers ***Tē lakar!*** ("Not forgotten"). In mixed villages both are said at once, and it
   sounds like a quarrel because it is one.
 - **Absence** without leave is desertion, and is the business of one's *ipshol*.
