@@ -129,3 +129,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
   canon's *Sopnu Sōkh* and *Hilchena*.
 - Left in English as ordinary words: island, sea, the Mother's heart-stone as "stone" in the telling,
   "black ships".
+
+## The Storm's Own (2026-12-23)
+
+- Names from `storm-names.md`, no open choices. The religion and its people are *Sōkhwan*; outsiders'
+  *Sōkhlakhu*. Forms shared with the Ground are kept (*Sōkh*, *Hanë Chena*, *Kunaselyë*, *Wātdopnwë*).
+- Left in English as ordinary words: ship, oath, door, the telling, "the dead".
