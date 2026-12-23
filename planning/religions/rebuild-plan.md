@@ -188,3 +188,21 @@ A large religion is therefore written with all of the following, and the second 
 The author asked that every broad type of Earth religion be mirrored somewhere **in form and
 structure only**, never in theology, belief or surface. The table and the gap-closing outlines are
 in `families/options/IDEAS-4.md`. The draft of the Knack was rejected the same day.
+
+## Why the Knack and the Estates were rejected (author, 2026-12-23)
+
+Asked what was wrong with both drafts, the author chose three reasons:
+
+1. **Not mythic or sacred.** They read as economics and sociology (bookmakers, banks, departments,
+   debts) with no awe, no myth and no inner religious life.
+2. **Too clever or wry.** An ironic, modern tone, and a religion built on one neat gimmick.
+3. **The gods are wrong.** Small bargaining gods, and gods that are animals kept in basins, are not
+   what a god should be.
+
+The author did *not* choose "too close to others". *Coordinator's reading (mine, not the author's
+words):* start every religion from its myth and from what a worshipper feels in front of the god;
+gods must be great enough to fear; institutions and money come after and stay in proportion; no
+jokes at the religion's expense; borrowed structure must not show as a device.
+
+The author asked for **new short outlines first**, several per religion, before any full draft.
+They are in `families/options/IDEAS-5.md`.
