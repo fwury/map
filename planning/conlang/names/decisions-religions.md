@@ -180,3 +180,15 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
   outsiders' *Gorharlakhu*. Grandmother is *Hiroru* (pl. *Hirorwë*).
 - Stem softening before a vowel ending (change 8) applied in seven older lines: `ground.md`,
   `well.md` (two), `voices-stone.md`, `answerer.md`, `confluence.md`, `feud.md`.
+
+## The Winds, the Shafts, the Growing (converted 2026-12-23)
+
+- **The Winds** → *Hūlëri Lakhu* (outsiders: *Nētlakhu*). Animate winds (*Hūlë*) and *Kālhūl* for the
+  Grey Wind used, as recommended. Not yet named (added in the rework): the second nose, the false
+  season, the river parting.
+- **The Shafts** → *Darwimri Lakhu* (outsiders: *Wimlakhu*). *Pasmul Khumāka* and *Tsukhri Lām* used.
+  Not yet named: the strip (broad / narrow), the unlit, the burned, the five named shafts, the
+  measuring, the breaking of the roofs.
+- **The Growing** → *Bils* (outsiders: *Tallakhu*). *nukhtal* used for dead stone, as recommended, in
+  place of *hartal*; *Dokhdōri Lām* used. Not yet named: the quick, quick kin, the crystal quarrel,
+  the cut hall, the young walk out.
