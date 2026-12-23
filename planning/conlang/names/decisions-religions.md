@@ -142,3 +142,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Left in English as ordinary words: pool (where generic), tank, the eldest, the dead, name.
 - Pronoun fixes from the conlang session applied in `two-grounds.md`, `ground.md` and `winter.md`
   (*tsi*, *sa* and *pi* for the earlier *sata* and *ka*).
+
+## The Crowns and the Line (2026-12-23)
+
+- Names from `crowns-line-names.md`. Own name *Lēn*; outsiders' *Alakaplakhu*. New root *lēn*.
+- Open choice 1: the vow keeps *Tsafin, o lāk* (the recommended form).
+- Open choice 2: *nalēn* adopted as the scholars' label for the Alakapkhē pair pronoun.
