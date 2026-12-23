@@ -24,7 +24,7 @@ near 40°S. About 20M Hittup: herders in mother-lines, and the couriers of half 
   next eldest, who says it to the next, and so down to the youngest child who can speak.
   The child turns south and says it aloud to the open grass. Then the day begins. Nobody
   understands a word of it.
-- **Days are named by their line.** *We move on* Khorartsi Mōs Kanri Imël (the day of line nine). A child knows the sixteen in
+- **Days are named by their line.** *We move on* Khorartsi Tekuri Imël (the day of line nine). A child knows the sixteen in
   order before it knows its own age.
 - ***Tsepnukë khorik*: say it back.** Whoever is sent on an errand repeats it, word for word, before going: *Two
   measures of salt from Mora's tent.* *Two measures of salt from Mora's tent.* To answer
