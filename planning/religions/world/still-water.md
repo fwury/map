@@ -158,7 +158,7 @@ warm and holds. For four thousand years Gulikhē have had to choose.
   tanks, and say so.
 - ***Guliwëwan*** say a *kapkhemtsi* (roof tank) holds a name as well as a marsh does, and that *Kutëwan* have
   never had to bury a hundred thousand people in one city.
-- ***Khilawan*** began with *Tē Soparë* (below). Both the others think their dead are lost, and
+- ***Khilawan*** began with *Tē Soparë* (the Unsettled; below). Both the others think their dead are lost, and
   breathe for them anyway.
 
 ## the *Hanë Hapka*
@@ -220,7 +220,7 @@ There are no priests and nothing is written.
 - *Wimtsit* is fought over for centuries and becomes a fortress.
 - The swamp kings take the flood-oath.
 
-### IV. *Tē Soparë*: *Tē Soparë* (about 1,300 years ago)
+### IV. *Tē Soparë*: the Unsettled (about 1,300 years ago)
 - At *Gulikhor*, *Hanë Guli* speaks through a king and sends a host south. Tens of thousands of
   Gulikhē march with it and die on cold dry grass, far from any water.
 - For three generations every clan with a soldier in the south breathes those names at
