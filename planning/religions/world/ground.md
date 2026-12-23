@@ -192,6 +192,26 @@ land, the stone went cold in their hands. That night every island in the sea sho
 - The characteristic sin is trespass. The characteristic virtue is a grave, exact
   courtesy, towards places before people.
 
+## What the courtesy costs
+
+- **Leave is sold.** *Soplēp* is the keeper's to give, and in every port it has a price. A
+  *wāttsapnu* of a harbour island is the richest person on it, and the customs house is
+  the shrine.
+- **Castaways.** *Ask before you step* has no clause for a wreck. On the strict islands a
+  sailor washed ashore is put back in the water. On the rest he is kept on the beach,
+  below the line, until a ship will take him. Some have lived there for years.
+- **The cord is a tether.** A person belongs for life to the island where their *selinod* is
+  buried. They may work abroad and marry abroad, and must be brought home dead. Poor
+  families cannot pay the black ships, and an islander buried in foreign ground is not
+  spoken of again.
+- **Low islands.** Where the water is rising, people are bound to ground that is going under.
+  No other island will take their cords.
+- **Foreign hands.** Thousands work for years on islands where they have no leave, sleep
+  below the tide line, and are buried in the fill of the docks.
+- **Joining.** It can be done once, and only by the newborn. A child born on an island is of
+  it, whatever its parents were. An adult can be given leave for a lifetime and is never
+  more than a guest. This is why the *Kunaselyë* are a people and not a class.
+
 ## The shape of the whole
 
 | | |
