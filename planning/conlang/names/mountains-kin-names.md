@@ -90,7 +90,7 @@ checked one by one.*
 | her table (the feast) | ***Sari Yōm*** | — | her table | Food cooked by her |
 | "gone home" (the dead) | ***Hiroruwë twōl.*** | | went to Grandmother | See above |
 | the laying on warm ground (the birth rite) | ***Hirdōsop*** | — | the warm-ground laying | |
-| the peace feast (between two households) | ***Dūri Ips*** | *dūri ipska* | the eating of peace | |
+| the peace feast (between two households) | ***Dūri Ips*** | *dūri ipsëka* | the eating of peace | |
 
 ## 6. Groups and offices
 
