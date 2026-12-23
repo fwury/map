@@ -65,7 +65,7 @@ roots were needed.*
 |---|---|---|
 | "The gods are what people do together" | ***Harë khēwanri sangk lā*** | the gods are the people's work |
 | "A god is a well that forgot who dug it" | ***Har tsit lā; pelnuta lakōl*** | a god is a well; it forgot its maker (*lak*, forget; perfective past) |
-| "Pour for your neighbour; the river will manage" | ***Dan sotakë hap tsep; or hemkë tsapan*** | give water to the next house; the river will keep itself |
+| "Pour for your neighbour; the river will manage" | ***Dan sotakë hap tsep; or hemkë tsafan*** | give water to the next house; the river will keep itself |
 | "no awe without evidence" | ***Tē retël, tē hakël*** | not seen, not raised (middle *-ël*): nothing is exalted that is not seen |
 | "like owing a debt to the receipt" | ***khelankë tsips*** | giving to the record |
 | "We feed no one with our dead" | ***Nari hirsëkavin pita tē ebtsirnar*** | with our deaths we feed no one |

@@ -103,7 +103,7 @@ myself.*
 | "We hold the land for her" | ***Dō sakë tsapnar*** | we hold the land to her |
 | "Who came home in this rain?" | ***Pi tsi gardë sotawë dirōl?*** | who came home in this rain? |
 | "she took them home" | ***Sa sāta sotawë dovōl*** | she took them home |
-| "you fight fed" | ***Evar tsapik*** | fed, you hold |
+| "you fight fed" | ***Evar tsafik*** | fed, you hold |
 | "That is your enemy… That is your kin" | ***To chiri dan lā… To chiri hol lā*** | *dan* means both "other" and "enemy" |
 | "my grandmother is in this one" | ***Nari orupira tsidë lā*** | |
 

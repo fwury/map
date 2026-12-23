@@ -77,12 +77,12 @@ It avoids *Orufira*, the sacred history's Grandmother.
 
 **"It will keep that."** (hushing a child)
 
-> ***To tsapan.***
-> to tsap-an
+> ***To tsafan.***
+> to tsaf-an
 > that hold-FUT.3SG
 > "(It) will hold that."
 
-*To* (that) is the object. The cliff is the unspoken subject.
+*To* (that) is the object. The cliff is the unspoken subject. **Corrected 2026-12-23 from *tsapan*:** *tsap* softens to *tsaf-* before a vowel, as in *sofan* (I will dwell).
 
 **"It is a night for it."**
 
