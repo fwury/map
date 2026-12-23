@@ -92,7 +92,7 @@ the dictionary, ordinary words included.*
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
 | the first day (coming of age) | ***Remimël*** (plural *remimëlka*) | the edge-day | A whole visit on the edge |
-| "what feeds also burns" | ***Eptsirnu hurtsirnu lā.*** | the feeder is a burner | *eptsir* (feed, make eat); *hurtsir* (burn, make fire), built like *wēktsir* |
+| "what feeds also burns" | ***Ebtsirnu hurtsirnu lā.*** | the feeder is a burner | *ebtsir* (feed), as in the Brief Gods and the Answerers; *hurtsir* (burn, make fire), built like *wēktsir* |
 | "light cannot be made" | ***Wim tē pelël.*** | light is not made | Middle of *pel* |
 
 ## 7. The tellings

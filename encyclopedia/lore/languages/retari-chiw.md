@@ -537,6 +537,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *mēr* | track, trail, wake | \**meʔr* | |
 | *hūl* | wind | \**xuʔl* | |
 | *rem* | edge, brink | \**rem* | *mulrem* (the shadow-edge, the Shafts) |
+| *mun* | south | \**mun* | *Munri Galralka* (the southern terraces); *Yak Mundō* (the cold south) |
 
 ### Plants and animals
 

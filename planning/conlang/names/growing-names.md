@@ -52,7 +52,7 @@ is a different word.*
 | Working name | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
 | living stone | ***beltal*** | ***beltalka*** | grow-stone | Never cut |
-| dead (fallen) stone | ***hartal*** | ***hartalka*** | dead stone | Tools, hearths, querns |
+| dead (fallen) stone | ***nukhtal*** | ***nukhtalka*** | low stone | Tools, hearths, querns. **Adopted 2026-12-23 (religions session, provisional) in place of *hartal***, whose *har* (die) sounds like *har* (god) in a godless way |
 | the elder kin (the stone) | ***Taloru*** | — | the stone elder | Not prayed to |
 | the birth-stone | ***selital*** | ***selitalka*** | child-stone | |
 
