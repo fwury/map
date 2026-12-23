@@ -74,7 +74,7 @@ lay and listened, and by the third day he knew the song.
 could not afterwards say the song as speech. It could only be sung.
 
 **The first well.** He went out onto land that belonged to nobody, because nothing grew
-there, and dug alone for a year. When he struck water he called to the road: *Kan hap lā. Tē tsapë. Dirchir, o dopchir.* (It is all one water. Nobody owns it. Come and draw.)
+there, and dug alone for a year. When he struck water he called to the road: *Kan hap lā. Tē tsafë. Dirchir, o dobchir.* (It is all one water. Nobody owns it. Come and draw.)
 
 ## What is holy
 
@@ -363,7 +363,7 @@ edge, and its own purists spend much of their strength on that. Perhaps four mil
 ## At *Lam Mukimël*
 
 - *Hapwatsi* has a verse, by the eighth *Tsitokhnu*, *Selitsitokhnu* the Child, that nobody has understood:
-  *Darnemar tsitdë, nukhwë watsi khorik* (when the well shows no sky, sing down it).
+  *Darnemar tsiddë, nukhwë watsi khorik* (when the well shows no sky, sing down it).
 - The *tsunholka* (fives) have agreed that on that day the travelling Song will not be sung at one
   well. Every well in the world will begin it at the same moment, from the first
   verse.

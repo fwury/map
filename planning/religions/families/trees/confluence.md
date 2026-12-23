@@ -584,7 +584,7 @@ The *Paswan* hold that they have no rites, only habits. These are the habits.
   evidence").
 - **Texts:** **the *Tsukhjitska*** (still extended); **the *Tsukhjitsri Khirs***; **the *Pas
   Khirsëtsika*** (the Plain Sayings; *Har tsit lā; pelnuta lakōl*, "A god is a well that forgot
-  who dug it"; *Dan sotakë hap tsep; or hemkë tsapan*, "Pour for your neighbour; the river will
+  who dug it"; *Dan sotakë hap tsep; or hemkë tsafan*, "Pour for your neighbour; the river will
   manage").
 
 ### The *Tsithol*

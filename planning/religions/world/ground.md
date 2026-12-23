@@ -74,7 +74,7 @@ should. It came for *Hanë Chena*.
 and put to sea with it, to keep it safe on another shore. On the third day out of sight of
 land, the stone went cold in their hands. That night every island in the sea shook once. *Hanë Chena*'s mountain is still there, with *Sōkh* standing on it. She is not.
 
-**The law.** *Har sari dō lā. Tē dopël. Harta tē dopik.* (A god is its *hildō*. It cannot be carried. Never carry a god.)
+**The law.** *Har sari dō lā. Tē dovël. Harta tē dovik.* (A god is its *hildō*. It cannot be carried. Never carry a god.)
 
 ## What a *hildō* is like
 

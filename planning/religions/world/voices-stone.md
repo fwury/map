@@ -37,7 +37,7 @@ this will happen to oneself.
 - **Passing the cliff.** Anyone gliding by the *holtsirk* calls to it, lightly: *Hir lānar, chenari chena.* (We are well, grandmother.) The echo is taken as her having heard.
 - **The stone is listening.** Whatever is shouted at a cliff, it keeps. So people do not
   curse, lie or boast aloud in the high places. A parent hushes a child there with
-  *To tsapan.* (It will keep that.)
+  *To tsafan.* (It will keep that.)
 - ***Mōs khulnwë*: three hear it.** Anything that matters is said before three listeners from different
   houses. This is law in the courts and habit everywhere else.
 - **Children copy everyone,** and are encouraged to: aunts, traders, the headman. They may not

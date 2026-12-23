@@ -173,3 +173,10 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Names from `brief-gods-names.md`, no open choices. Own name *Pātar Harë*; outsiders' *Yīlslakhu*.
   New roots *pāt* (kindle) and *yēl* (release).
 - Left in English as ordinary words: "light" and "let go" as verbs, "a letting", "god", "work".
+
+## The Mountains' Kin (2026-12-23)
+
+- Names from `mountains-kin-names.md`, no new roots, no open choices. Own name *Hiroruhol*;
+  outsiders' *Gorharlakhu*. Grandmother is *Hiroru* (pl. *Hirorwë*).
+- Stem softening before a vowel ending (change 8) applied in seven older lines: `ground.md`,
+  `well.md` (two), `voices-stone.md`, `answerer.md`, `confluence.md`, `feud.md`.

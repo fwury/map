@@ -201,7 +201,7 @@ also been an account book.
   *kunatal* labour; ***Nērwë Tsips*** (giving to the tide), burial in tidal mud at *Rōnēr*
   (inland, to the river).
 - **Food:** no fish from *Dan*'s tides (*Danri Dakh*, "the enemy's catch"; markets label fish by
-  tide); first rice of *Garka* to *Garwan*; no fasting on eclipse days (*Evar tsapik*, "you fight
+  tide); first rice of *Garka* to *Garwan*; no fasting on eclipse days (*Evar tsafik*, "you fight
   fed").
 - **Dress:** indigo and rain-grey; bronze neck-mirrors turned to the sun on eclipse days.
 

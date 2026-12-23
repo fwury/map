@@ -602,7 +602,7 @@ empire 3's old noble houses. Adherents call themselves ***Yimstsapnwë*** (the L
   ***ebtsirsotaka*** (feeding houses) reading *Dekri Khirs* in shifts day and night; offerings
   smuggled into the old capital and buried above the temple.
 - ***Dekselyë*** (the Successors; heresy): one khanate's ruling line claims to be *Dek* awake.
-  *Har gazhi tē tsepël*, "A god is not inherited like a saddle."
+  *Har gazhi tē tsefël*, "A god is not inherited like a saddle."
 - ***Dekokharë*** (the Hornless; condemned folk practice): assimilated Berkapkhē who saw their horns
   down to pass among humans; treated as living apostasy.
 - **Blends:** border villages sharing a *yimstal* and *Tsālri Imël* with the *Yamarë*.
