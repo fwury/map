@@ -94,7 +94,7 @@ that mana keeps light, and a fall to the floor kills.
   three sizes.
 - ***Mul Dō* is death.** The dead go down and stay down. What is left of them calls up on
   dark nights, lonely, wanting company. To whistle down is to invite them up.
-- **A person is half of a pair.** The language has a *we* that means *we two on one *lēn**; scholars call it *nalēn*.
+- **A person is half of a pair.** The language has a *we* that means *we two on one line*; scholars call it *nalēn*.
   *Tsafin, o lāk* (I hold, so you are) is meant exactly.
 
 ## The telling
