@@ -58,7 +58,7 @@ Galkhē and Hartsapkhē keep their canon names. Existing forms are kept: *Kan Kh
 | a road (one of hers) | ***duru*** | ***duruka*** | road | The ordinary word. "The forty-one roads" is *Yap Lū Kan Duruka* |
 | her household (the gods of the places) | ***Sari Sotahol*** | — | her house-kin | One of them is a *dōhar*, plural *dōharë* (place-god) |
 | a road's kin | ***duruhol*** | ***duruholka*** | road-kin | |
-| "whose road?" | ***Kari duru?*** | | whose road | *ka* (what, who) + the genitive |
+| "whose road?" | ***Piri duru?*** | | whose road | *pi* (who) + the genitive. **Corrected 2026-12-23 from *Kari duru?*:** *ka* is "what", *pi* is "who" |
 
 ## 4. Practice
 
@@ -163,8 +163,8 @@ Galkhē and Hartsapkhē keep their canon names. Existing forms are kept: *Kan Kh
 
 **"Whose road?"**
 
-> ***Kari duru?***
-> ka-ri duru
+> ***Piri duru?***
+> pi-ri duru
 > who-GEN road
 > "Whose road?"
 

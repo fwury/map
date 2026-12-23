@@ -60,7 +60,7 @@ against all of `planning/conlang/names/*.md` and the dictionary, ordinary words 
 | the rising (of the islands) | ***Hilhiks*** | — | the island-climbing | *hiks* (climbing) |
 | the Carrying (the event) | ***Wātdovar*** | — | the heart taken | *dovar* (taken) |
 | the Carrying (the lament) | ***Wātdovarri Wirswatsi*** | — | the lament of the Carrying | *wirswatsi* (lament). Never sung afloat |
-| the law | ***Har satari dō lā. Tē dopël. Harta tē dopik.*** | | | See Sayings |
+| the law | ***Har sari dō lā. Tē dopël. Harta tē dopik.*** | | | See Sayings. Corrected 2026-12-23 from *satari* |
 
 ## 3. Rites
 
@@ -157,12 +157,12 @@ against all of `planning/conlang/names/*.md` and the dictionary, ordinary words 
 
 **The law: "A god is its ground. It cannot be carried. Never carry a god."**
 
-> ***Har satari dō lā. Tē dopël. Harta tē dopik.***
-> har sata-ri dō lā — tē dop-ël — har-ta tē dop-ik
-> god it-GEN land be.3SG — NEG take-MID — god-ACC NEG take-2SG
+> ***Har sari dō lā. Tē dopël. Harta tē dopik.***
+> har sa-ri dō lā — tē dop-ël — har-ta tē dop-ik
+> god it.ANIM-GEN land be.3SG — NEG take-MID — god-ACC NEG take-2SG
 > "A god is its own land. It is not taken. You do not take a god."
 
-The plain present. *Dop* (take) stands for "carry", which keeps the law off the Two Grounds' *pār*.
+The plain present. *Dop* (take) stands for "carry", which keeps the law off the Two Grounds' *pār*. *Sari* is the genitive of the animate pronoun *sa*, since a god is animate. **Corrected 2026-12-23 from *satari*,** which stacked the accusative *-ta* under the genitive.
 
 ## Remaining terms
 

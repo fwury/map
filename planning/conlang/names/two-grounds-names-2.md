@@ -50,7 +50,7 @@ The strands are descriptions. Those with a name:
 | the Lame Singer | ***Okhder Watsipelnu*** | — | the cut-foot poet | *okhder* (lame, "cut-foot"); *watsipelnu* (poet), as in the Warm House |
 | *The Courting* (the epic) | ***Hīmsniks*** | — | the asking for a meeting | *hīms* (meeting) + *niks* (asking). Oral, twelve nights |
 | the War of the Songs | ***Watsikari Kos*** | — | the wrath of the songs | *Kos* serves for war |
-| the road judge's ruling: "A *dō* is what it is to those who stand on it." | ***Dō satadë sopnwëri lā.*** | | | See Sayings |
+| the road judge's ruling: "A *dō* is what it is to those who stand on it." | ***Dō tsidë sopnwëri lā.*** | | | See Sayings. Corrected 2026-12-23 from *satadë* |
 | the elders' testimony (held by the empire) | ***Orwëri Khelan*** | — | the elders' record | Paper: the state wrote it down |
 | the Sod-carrier | ***Hitokhpārnu*** | — | the sod-carrier | *hitokh* (sod), first round, + *pārnu* (carrier) |
 
@@ -116,12 +116,12 @@ The strands are descriptions. Those with a name:
 
 **The road judge's ruling: "A *dō* is what it is to those who stand on it."**
 
-> ***Dō satadë sopnwëri lā.***
-> dō sata-dë sop-nwë-ri lā
-> land it-LOC dwell-AGT.PL-GEN be.3SG
+> ***Dō tsidë sopnwëri lā.***
+> dō tsi-dë sop-nwë-ri lā
+> land this-LOC dwell-AGT.PL-GEN be.3SG
 > "A land is of those who sit on it."
 
-The plain present. *Sata* (it), as in the round-one *Satari dōdë nemik*.
+The plain present. *Tsi* (this) stands for "it": Retachiw has no inanimate "it", and *sata* is the animate accusative ("her, him"). **Corrected 2026-12-23 from *Dō satadë sopnwëri lā*.**
 
 ## Remaining terms
 

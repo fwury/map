@@ -92,12 +92,12 @@ Two Seasons, and **avoided *-biks*** (going), so its journeys do not echo the Ri
 
 **"Leave it on its own side."**
 
-> ***Satari dōdë nemik.***
-> sata-ri dō-dë nem-ik
-> it-GEN land-LOC leave-2SG
+> ***Tsiri dōdë nemik.***
+> tsi-ri dō-dë nem-ik
+> this-GEN land-LOC leave-2SG
 > "You leave (it) at its ground."
 
-*Sata* (it) is attested in the Feud's *Nar sata ebtsiranar*.
+**Corrected 2026-12-23 from *Satari dōdë nemik*.** *Sata* is *sa* + the accusative *-ta* ("her, him"), not an "it", so *satari* stacked two cases. Retachiw has no inanimate "it"; speakers use *tsi* (this) or *to* (that), so a grudge's own side is *tsiri dō*.
 
 **"Move when it is time."**
 
