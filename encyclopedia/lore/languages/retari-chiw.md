@@ -461,6 +461,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *lēn* | climbing line, lifeline | \**leʔn* | Plural *lēnka* |
 | *qasun* | iron | (loan) | The oldest known loanword |
 | *kāl* | glass | \**kʷaʔl* | *Kālhūl* (the Grey Wind, the Winds); *Kālbēn* (the glass town) |
+| *wār* | wall | \**waʔr* | Plural *wārka* |
 
 ### Body
 
@@ -535,6 +536,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *duru* | road | \**tʼuru* | |
 | *mēr* | track, trail, wake | \**meʔr* | |
 | *hūl* | wind | \**xuʔl* | |
+| *rem* | edge, brink | \**rem* | *mulrem* (the shadow-edge, the Shafts) |
 
 ### Plants and animals
 
@@ -599,6 +601,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *nēk* | left | \**neʔk* | |
 | *yār* | right | \**yaʔr* | |
 | *gāt* | middle, halfway | \**kʼaʔt* | |
+| *dum* | hollow; a hollowing | \**tʼum* | *dumka* (the Hollow Hours, the Shafts) |
 
 ### Verbs
 
@@ -662,6 +665,9 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *dōl* | stand | \**doʔl* | *dōlin* (I stand); *dīls* (standing); *dōlnu* (stander) |
 | *pāt* | kindle, light (a god, a fire) | \**paʔt* | *pātsin* (I kindle); *pīts* (a lighting); *pātnu* (lighter); *pātar* (lit) |
 | *yēl* | release, let go | \**yeʔl* | *yēlin* (I release); *yīls* (a letting); *yēlnu* (releaser) |
+| *mum* | hum; a hum, a note | \**mum* | *mumin* (I hum); *mims* (humming); *Wimmum* (the greeting hum, the Shafts) |
+| *dām* | watch, wait for | \**daʔm* | *dāmin* (I watch); *dīms* (a watch, a waiting); *dāmnu* (watcher) |
+| *bel* | grow (of stone, a wall) | \**gʷel* | *belin* (I grow); *bils* (growing; *Bils*, the Growing); *belar* (grown); *beltsir* (guide, make grow) |
 
 ### Grammatical endings
 
