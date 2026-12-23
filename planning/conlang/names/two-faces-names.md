@@ -35,7 +35,7 @@ ordinary words included.*
 | Working name | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
 | its own name (the Two Faces) | ***Rō Rānka*** | — | two faces | |
-| the outsiders' / scholars' name | ***Rō Rānkari Lakhu*** | — | the religion of the two faces | Outsiders barely know the faith exists. This is a scholars' name only. It is not *Tsutkhēri Lakhu* |
+| the outsiders' / scholars' name | ***Dan Mōrri Lakhu*** | — | the faith of the other shape | Outsiders barely know the faith exists; a scholars' name only, never *Tsutkhēri Lakhu*. **Changed 2026-12-23 from *Rō Rānkari Lakhu*** (decided by the religions session), to stay clear of the River Road's era *Rō Rānkari Henudō*. The own name *Rō Rānka* stays |
 
 ## 2. The faces
 
@@ -168,7 +168,7 @@ south, which belongs to the Confluence's names.
 |---|---|---|
 | *nuzu*, *Sotahur*, *Hir Sota* | the Warm House | ***Dirnuri Shim*** (the guest-law) |
 | *khila* compounds for persons | the Unwritten | ***rān*** forms (faces, not names) |
-| *Tsutkhēri Lakhu* | forbidden | ***Rō Rānkari Lakhu*** |
+| *Tsutkhēri Lakhu* | forbidden | ***Dan Mōrri Lakhu*** |
 | *Hufanukh* | the Two Seasons | ***dōhufa*** (the low door) |
 | *dōgām* | the Ground's pot of earth | ***Mukgām*** (the bowl rite) |
 | *Hanë Chena*, *Aru Chena* | the Ground; the sacred history | ***Chenarānka*** (the Old Animals) |
