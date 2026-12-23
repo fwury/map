@@ -192,3 +192,5 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - **The Growing** → *Bils* (outsiders: *Tallakhu*). *nukhtal* used for dead stone, as recommended, in
   place of *hartal*; *Dokhdōri Lām* used. Not yet named: the quick, quick kin, the crystal quarrel,
   the cut hall, the young walk out.
+
+- **The Siege's cry** stays softened: *Tsafar!* ("Held"), not *Tsapar!* (the author, 2026-12-23).
