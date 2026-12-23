@@ -24,6 +24,7 @@ coordinator alone; no subagents write ideas.
 | The Crowns and the Line (Alakapkhē; mid-sized) | 30M | lineages, each under one giant tree; climbing pairs; old women who read the tree; a hereditary people who handle the dead | whistled tale-forms; rope-ends of every fall hung in the fork | line-partner above spouse or below; are the handlers of the dead unclean; answer the calls or not | deck lineages; crown towns; bridge-builders; southern lineages |
 | The Long Message (Hittup; mid-sized) | 20M | mother-lines; relayers with the lowest counts; count-councils; station families | one text of sixteen lines kept by ear with a relay count; partial translations | is a much-relayed word holy or gossip; recite it to the old court or not | herd lines; station folk; Southern Lines; the Seen |
 | The Voices in the Stone (Mulpik; small) | 9M | families, each with a cliff; one keeper family per great cliff; three witnesses | nothing written; new words kept by saying them as an echo | are the new words the dead or the cliff | (small) mountain lineages; orders; the Nuhmise blend; sea cliffs |
+| The Two Faces (Tsutkhē; small) | 6.7M | hidden lineages, each with a gathering place and an eldest; travelling carriers of news; no priests | nothing written | may a host spouse be told; live openly or not | (small) fox, river and sea lineages; those who have lost it |
 
 Older world religions (*Pakhwan*, *Holsël*, *Wīslakhu*, *Rettsirarë*, *Durulakhu*, *Koltsap*) are
 audited after these and deepened only where they are thin.

@@ -1,6 +1,6 @@
 # The Voices in the Stone
 
-**Status:** draft for the author (2026-12-23). Rebuilt at full depth from the outline the author
+**Status:** approved by the author on 2026-12-23. Rebuilt at full depth from the outline the author
 kept (`families/options/nonhuman-ekudo/mulpik-option-A.md`, "the Answering Cliffs"), by the
 coordinator alone, from the day outward. English working names; Retachiw names follow approval.
 The working title is changed because "the Answerer" belongs to the lake courts.
