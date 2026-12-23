@@ -193,7 +193,7 @@ first of *Tsuzawan*.
 
 ## Where they disagree
 
-- ***Welnwë* (the Turning)*\1* 100,000 and growing). In its last three visits *Nētnemar* has had a
+- **The *Welnwë* (the Turning)** (about 100,000 and growing). In its last three visits *Nētnemar* has had a
   smell: faint, sour, like a cut tongue. They say the greatest god is speaking for the first
   time, and they go out to face it.
 - ***Tsuzawan* is split** on the same smell. Half record it. Half say a *Nētnemar* with a smell
