@@ -33,18 +33,28 @@ round a hollow, roofed with turf. Its god had no name that was said aloud. Peopl
   them forgetful, and a little slow.
 - The wall was three thousand years of *taltsika* (pebbles) thick.
 
+It was not all kindness.
+
+- **Who was told to climb.** A tenant cheated by a landlord, or a wife beaten by a husband,
+  was expected to hand it over and be quiet. *Tsap* was also what the strong said to the
+  weak. The valleys had no feuds, and they had no courts either.
+- **Who never climbed.** The three richest families have no *taltsika* in the wall that anyone
+  can remember. They had no wrongs without a remedy.
+- **The wall-menders,** one family, lived off the sour offerings and were looked down on for
+  it. They are the only people who knew how many *taltsika* each house had brought.
+
 Nobody in the valleys knew that the shrine was anything else.
 
 ## What happened
 
-Twelve years ago a railway company cut through the hill for a mill line. The charge that
+Twelve years ago a railway company cut through the hill for an ore line. The charge that
 opened the cutting took the shrine with it.
 
 - The cutting is now a pit two hundred paces across. Work stopped within the month and
   has not resumed. The company still holds the lease.
 - The *taltsika* were thrown over half the district. People find them in ploughland.
 - That winter the valleys had their first killing over a boundary in living memory. There
-  have been thirty since.
+  have been thirty since. Most of the dead are from the three richest families.
 - Children born near *Nāokh* (the pit) in the years after are strange: quick, silent, and able to
   do sums nobody taught them. There are about sixty.
 - A few very old beggars have appeared in the district, one at a time, who speak no
