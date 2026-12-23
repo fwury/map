@@ -20,7 +20,7 @@ coordinator alone; no subagents write ideas.
 | The Common Well (mid-sized) | 22M | a closed line of nine teachers; then any five of the sworn; wells with kitchens; a travelling Song | the Song (nine days of singing, carried well to well); Lives; the law of the wells | a tenth Digger; the blade; rank creeping back | (mid-sized, more of one piece) the well and the Water Under; the Song; the oath; the trough; the diaspora |
 | The Ground | 45M | nothing above the island; hereditary keepers of one ground each; mother and daughter islands; the groundless sea-born as go-betweens | the Risings (chanted island descents); each ground's private songs; nothing written | is the sea empty; can the Mother return; may a ground be made | ground worship; the cord and the bone-ships; the Landing; the silent sea; the grief for the Mother; the sea-born |
 | The Storm's Own (mid-sized) | 12M | sworn crews under captains; halls held by women; a yearly assembly inside the storm; no priests | crew reckonings in verse; seers' answers; nothing written | are the becalmed damned or wise; will it leave | (mid-sized) the crews; the halls' winter religion; the Drowned Mother; the Eye |
-
+| The Still Water (Gulikhē) | 80M | clans, each owning one pool; keeper clans of great waters; hired breathers; film-readers as judges; pool leagues; no priests | nothing written: each clan's basket of 64 names; readers' sayings | where the body goes (the Sunk, the Lowered, the Called) | roof tanks; dark cave pools; flood-oath kings; lily floor; open marsh; basin halls; courtyard tanks |
 Older world religions (*Pakhwan*, *Holsël*, *Wīslakhu*, *Rettsirarë*, *Durulakhu*, *Koltsap*) are
 audited after these and deepened only where they are thin.
 

@@ -226,3 +226,18 @@ with home practice and left as they were: becoming, river-road, unwritten, two-g
 wraths-rim has "A day at the rim". Where a religion has no daily rite by design (*Holsël*,
 *Wīslakhu*, the Path, *Sukdan*, *Pas Hap*, the Exemplars), the section says so and gives the daily
 habits instead.
+
+## The non-human faiths (author, 2026-12-23)
+
+The author kept all ten chosen in `IDEAS-2.md` (Still Water, Crowns and the Line, Long Message,
+Answering Cliffs, Two Faces, Brief Gods, Mountains' Households, Winds, Shafts, Growing), and
+asked for each to be rebuilt to complete depth: "Religions are ultimately practiced by people
+day-to-day, and grand cosmologies are no use if the religion is nothing to the daily person."
+
+- Each is rewritten by the coordinator alone as `world/<name>.md`, opening with "An ordinary
+  day", and presented one at a time for approval.
+- Barred motif to remove on the way: the Two Faces' thirteen-year night.
+- Overlaps to settle on the way: Still Water / the Coil (settled in the draft: the people's
+  religion of the dead, kept beside the Coil); Brief Gods / *Tsutlakhu* and *Okhtsot*; the
+  Growing's hearing wall / the Answerer.
+- Still without a pick: the Wimkhē and the small peoples.
