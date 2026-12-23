@@ -210,6 +210,27 @@ the last sea, and everyone who carries its breath will go with it.
   cheerful readiness, with one's death already somewhere in *Sōkhmōr* and no
   need to go looking for it.
 
+## What the halls do not sing
+
+- **The share is a levy.** A coast that keeps a *sōkhala* gives a share each year and is
+  left alone. A coast that stops is visited. The poles are spoken of at home as worship
+  and on those coasts as rent.
+- **The taken.** Every *hatsota* has people brought back from voyages who work its land. They
+  are fed, housed, and named at no landfall. A child of theirs who goes through *Sōkhmōr*
+  is free and sworn. Most are never offered an oar.
+- ***Hūlnemarë* at the bottom.** A man who has not gone in may not captain, speak at a feast,
+  or marry a hall's daughter. Perhaps a third of men never go: the lame, the frightened, and
+  sons kept home because a brother was already lost. They do the island's work.
+- **Going in kills.** About one in nine who attempt *Pumibiks* does not come out. They are
+  named with honour, and their mothers are congratulated.
+- **True telling.** A false boast is the second sin, so nobody lies about what they did.
+  They leave out whom they did it to. The *hatkhēwankhirsëka* contain no villages.
+- **A captain's word.** At sea the *hatkap* is priest and law. An oath ends only by death or
+  release, and a crew sworn to a bad captain has one of those open to it.
+- **Who is in.** A person is *Sōkhwan* by two acts and no others: going through, and swearing
+  to a crew. Foreigners do both every year, and a tenth of some crews were born on beaten
+  coasts. Birth on the island gives nothing but the chance.
+
 ## The shape of the whole
 
 | | |
