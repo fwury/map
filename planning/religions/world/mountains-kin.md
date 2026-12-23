@@ -168,7 +168,7 @@ be burned clean of a wrong.
 2. ***Hirpumi*** (about 19,000 to 15,000 years ago). The households of those years are
    the oldest gods.
 3. ***Yakgor*** (about 12,000 years ago). Fostering begins.
-4. ***Gazhibikskari Lām*** (the spreading; from about 4,300 years ago). Clans move out with their herds, and each
+4. ***Gazhibiksëkari Lām*** (the spreading; from about 4,300 years ago). Clans move out with their herds, and each
    keeps going home.
 5. ***Qasunpelkari Lām*** (the forges; from about 3,000 years ago). Smiths settle at the vents.
 6. ***Uzhiri Lām*** (the salt; from about 2,500 years ago). The pans are opened and become households.
