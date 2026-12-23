@@ -1,4 +1,4 @@
-# The Ground
+# *Hildō* (the Ground)
 
 **Status:** approved by the author on 2026-12-23. From the outline approved
 in `families/options/IDEAS-3.md`, rewritten from its myth outward after the lessons of the two
@@ -7,9 +7,7 @@ rejected drafts.
 **Kind:** a single religion with no centre and no founder: tens of thousands of gods, each of
 which *is* a piece of land, sharing one etiquette and one grief.
 
-**Names.** Forms that exist are used: *Lam Mukimël*. The Standing Storm and the Isle-Mother are
-named in English until the conlang session gives forms. All other names are English working
-names.
+**Names.** Retachiw forms are from `planning/conlang/names/ground-names.md`. The religion's own name is *Hildō* (not to be confused with *Hirdō* of the Two Grounds); outsiders call it *Hillakhu*. The Standing Storm is *Sopnu Sōkh* to the academies and *Sōkh* here; the Isle-Mother is *Hilchena*, and to the islanders *Hanë Chena*.
 
 **Where and who.** The islands and coasts of the central sea. About 45M people.
 
@@ -23,105 +21,103 @@ about 900 years ago.
 **The water was first.** Before there was anywhere, there was the sea. It has no floor that
 matters and no memory. Nothing in it is anyone. It is not evil. It is where nobody is.
 
-**The rising.** Then the grounds came up. Each island climbed out of the water of its own will,
+***Hilhiks*, the rising.** Then the *hildōka* (grounds) came up. Each island climbed out of the water of its own will,
 as a swimmer comes up for air, and each stays up by will. An island is not a place where a god
 lives. The island is the god: the rock is its bone, the soil its flesh, the springs its blood,
 and the trees its hair.
 
-**The Mother.** The first to rise was the greatest, and the others are her children and her
+***Hanë Chena* (the Great Mother).** The first to rise was the greatest, and the others are her children and her
 children's children. She lay in the middle of the sea, and her mountain could be seen from
-forty islands. She had a heart, a stone at her summit, warm to the hand.
+forty islands. She had a heart, *Hilchenari Wāt*, a stone at her summit, warm to the hand.
 
-**The people.** The grounds were lonely, and they let people come ashore. A person is a guest
-who has been allowed to stay so long that the ground has come to know their feet.
+**The people.** The *hildōka* were lonely, and they let people come ashore. A person is a guest
+who has been allowed to stay so long that the *hildō* (ground) has come to know their feet.
 
-**The Storm.** Then a thing came that had no ground. It walked on the water, which nothing
-should. It came for the Mother.
+***Sōkh*.** Then a thing came that had no *hildō*. It walked on the water, which nothing
+should. It came for *Hanë Chena*.
 
-**The Carrying.** Her priests were afraid. They took her heart from the summit, wrapped it,
+***Wātdovar*.** Her priests were afraid. They took her *wāt* (heart) from the summit, wrapped it,
 and put to sea with it, to keep it safe on another shore. On the third day out of sight of
-land, the stone went cold in their hands. That night every island in the sea shook once. The
-Mother's mountain is still there, with the Storm standing on it. She is not.
+land, the stone went cold in their hands. That night every island in the sea shook once. *Hanë Chena*'s mountain is still there, with *Sōkh* standing on it. She is not.
 
-**The law.** *A god is its ground. It cannot be carried. Never carry a god.*
+**The law.** *Har satari dō lā. Tē dopël. Harta tē dopik.* (A god is its *hildō*. It cannot be carried. Never carry a god.)
 
-## What a ground is like
+## What a *hildō* is like
 
 - **It is under you.** There is no turning towards it and no going to meet it. One is
   standing on it. Every act is done on its body and in its sight.
 - **It is very large, very old and not very like a person.** It does not speak. It is
   known by what it does: springs that fail or run, a slope that holds or goes, a year's
   fish, a tremor in the night.
-- **It knows its own.** A person on their own ground feels held, the way a foot knows a
-  stair in a dark house. A person on a strange ground feels watched.
-- **It can be angry,** and its anger is not symbolic. The high islands smoke. Every
+- **It knows its own.** A person on their own *hildō* feels held, the way a foot knows a
+  stair in a dark house. A person on a strange *hildō* feels watched.
+- **It can be angry,** and its anger is not symbolic. *Dal Hilka* (the high islands) smoke. Every
   village has a story of a headland that went into the sea with the people who had
   offended on it.
-- **It can die.** The low islands are grounds that are tired. When one goes under, its
+- **It can die.** *Nukh Hilka* (the low islands) are *hildōka* that are tired. When one goes under, its
   people have lost their god in the plainest possible way.
 - **The sea is the absence of all this.** To be out of sight of land is to be seen by
   nothing. Sailors do not call that freedom.
 
-## The cord
+## The *selinod*: the cord
 
-- **A child's birth cord is buried in its ground** on the day it is born, at a place
-  the family keeps, with the keeper present. From then on that ground knows that
+- **A child's birth cord, the *selinod*, is buried in its *hildō*** on the day it is born, at a place
+  the family keeps, with the *wāttsapnu* (keeper) present. From then on that *hildō* knows that
   person, and that person has a god.
-- **One has one ground only.** Marrying elsewhere, living elsewhere for fifty years,
+- **One has one *hildō* only.** Marrying elsewhere, living elsewhere for fifty years,
   ruling elsewhere, changes nothing.
-- **The first step.** A child's first step on bare earth is watched and remembered.
-- **Exile** is having the cord dug up and thrown into the sea. It is done by the
-  keeper, in silence, before the whole island. The person is then no ground's, and is
+- ***Kan Der*, the first step.** A child's first step on bare earth is watched and remembered.
+- ***Selinoddovar*, exile,** is having the *selinod* dug up and thrown into the sea. It is done by the
+  *wāttsapnu*, in silence, before the whole island. The person is then no *hildō*'s, and is
   put in a boat.
 
 ## The day
 
-- **The foot.** On waking, before speaking, one puts a bare foot to the earth and
+- ***Ukder*, the foot.** On waking, before speaking, one puts a bare foot to the earth and
   stands a moment. Houses have one patch of floor left unpaved for it.
-- **The first of everything** eaten or drunk goes onto the ground: a few grains, a
+- **The first of everything** eaten or drunk goes onto the *hildō*: a few grains, a
   mouthful poured.
 - **Salt is washed off.** The sea is not unclean as dirt is. It is nobody's, and one
   does not bring nobody's water onto a god. Everyone coming up from the shore
-  rinses in fresh water at the washing place before walking inland. Boats are
+  rinses in fresh water at the *dehutër* (washing place) before walking inland. Boats are
   rinsed before they are beached above the tide line.
-- **Nothing is taken from the ground without asking:** a stone moved, a tree felled,
+- **Nothing is taken from the *hildō* without asking:** a stone moved, a tree felled,
   a well dug. One asks aloud, waits, and leaves something.
-- **At dusk** the household's eldest names the ground, by its true name, quietly,
-  at the door. The true name is not told to strangers.
+- **At dusk** the household's eldest names the *hildō*, by its true name (*nā khila*), quietly,
+  at the door. The *nā khila* is not told to strangers.
 
-## The keeper and the heart
+## The *wāttsapnu* (keeper) and the *wāt* (heart)
 
-- **Every ground has a heart:** a place, not a thing. A summit, a spring-head, a
+- **Every *hildō* has a *wāt*:** a place, not a thing. A summit, a spring-head, a
   cave, a single tree. It is where the island is most itself, and it is usually
   somewhere hard to reach.
-- **Nothing is built on it.** It is marked by a rope across the path and a washing
-  place below. There is no image, because one would be standing on the original.
-- **The keeper** is of the family that has always kept it, and may be a man or a
-  woman. The keeper tends the path, knows the true name and the ground's moods,
-  buries the cords, hears what is asked, and speaks for the island to strangers.
-- **A keeper does not leave.** In most islands the keeper has never been out of
-  sight of the heart, and will not set foot in a boat.
-- **Great islands** have many grounds, one within another: the island, its
-  valleys, a headland, a grove. A person's cord lies in the smallest and is held by
+- **Nothing is built on it.** It is marked by a rope across the path, the *wātmet*, and a *dehutër* below. There is no image, because one would be standing on the original.
+- **The *wāttsapnu*** is of the family that has always kept it, and may be a man or a
+  woman. The *wāttsapnu* tends the path, knows the *nā khila* and the *hildō*'s moods,
+  buries the *selinodka* (cords), hears what is asked, and speaks for the island to strangers.
+- **A *wāttsapnu* does not leave.** In most islands the *wāttsapnu* has never been out of
+  sight of the *wāt*, and will not set foot in a boat.
+- **Great islands** have many *hildōka*, one within another: the island, its
+  valleys, a headland, a grove. A person's *selinod* lies in the smallest and is held by
   all of them.
 
-## The Landing
+## *Dōniks* (the Landing)
 
-- **A stranger must ask the ground.** Nobody steps above the tide line of an island
+- **A stranger must ask the *hildō*.** Nobody steps above the tide line of an island
   not their own without doing so.
-- **The stone.** A traveller carries a stone from the heart-path of their own
-  ground, given by their own keeper. It is not their god and has nothing of the god
+- ***Wāttal*, the stone.** A traveller carries a stone from the *wāt*-path of their own
+  *hildō*, given by their own *wāttsapnu*. It is not their god and has nothing of the god
   in it. It is a token that they have one, and are answerable to it.
-- **The asking.** The stranger washes, walks to the rope, and lays the stone down
-  before the keeper. The keeper asks whose they are and what they want. The keeper
+- **The asking.** The stranger washes, walks to the rope, and lays the *wāttal* down
+  before the *wāttsapnu*. The *wāttsapnu* asks whose they are and what they want. The *wāttsapnu*
   then goes up alone.
-- **Standing.** If the ground allows, the stranger has standing for a stated time:
-  a tide, a season, seven years. Their stone is kept by the keeper until they
-  leave. A trader of the central sea has stones lying on thirty islands.
-- **A stranger without standing** is not harmed by people. People step back and
+- ***Soplēp*, standing.** If the *hildō* allows, the stranger has *soplēp* (standing) for a stated time:
+  a tide, a season, seven years. Their *wāttal* is kept by the *wāttsapnu* until they
+  leave. A trader of the central sea has *wāttalka* lying on thirty islands.
+- **A stranger without *soplēp*** is not harmed by people. People step back and
   wait to see what the island does.
-- **Standing can become belonging,** but only for the next generation: a child of
-  strangers, born on the island, with its cord in it.
+- ***Soplēp* can become belonging,** but only for the next generation: a child of
+  strangers, born on the island, with its *selinod* in it.
 
 ## The sea
 
@@ -129,9 +125,9 @@ Mother's mountain is still there, with the Storm standing on it. She is not.
   hear it. No oath sworn on the water binds. No marriage is made, no judgement
   given and no name bestowed out of sight of land.
 - **The master of the vessel** is the only law there is, and answers for it to the
-  keeper at the next landing.
-- **Sailors are quiet people.** They do not whistle, sing or call a ground's name
-  on the water. They carry a pot of their own island's earth, and sleep with a
+  *wāttsapnu* at the next landing.
+- **Sailors are quiet people.** They do not whistle, sing or call a *hildō*'s name
+  on the water. They carry a pot of their own island's earth, the *dōgām*, and sleep with a
   hand in it.
 - **Landfall** is the great moment of a sailor's religion: the wash, the first
   bare step, and the plain bodily relief of being seen again.
@@ -139,41 +135,41 @@ Mother's mountain is still there, with the Storm standing on it. She is not.
 
 ## The dead
 
-- **The dead go back into their ground.** A person is buried in the island that
-  holds their cord, without a coffin, so that the ground can take them. That is
-  what the ground is made of: the Mother's children, and everyone since.
-- **The bone-ships.** Those who die away are buried where they fall for three
-  years, with the local ground's leave. Their bones are then lifted, washed in
+- **The dead go back into their *hildō*.** A person is buried in the island that
+  holds their *selinod*, without a coffin, so that the *hildō* can take them. That is
+  what the *hildō* is made of: *Hanë Chena*'s children, and everyone since.
+- **the *mulhatka* (bone-ships).** Those who die away are buried where they fall for three
+  years, with the local *hildō*'s leave. Their bones are then lifted, washed in
   fresh water, and carried home. Black-hulled ships do nothing else. They are
   given the wind by every other vessel, and no raider touches one.
-- **The lost at sea** cannot be buried. A stone from their heart-path is buried in
+- **The lost at sea** cannot be buried. A *wāttal* from their *wāt*-path is buried in
   their place, and everyone knows it is not the same.
 - **The ancestors are the island.** One does not pray to them apart from it.
 
-## The sea-born
+## The *Kunaselyë* (the sea-born)
 
-- **A child born out of sight of land has no ground.** There is nowhere to bury the
-  cord. It is given to the sea.
+- **A child born out of sight of land has no *hildō*.** There is nowhere to bury the
+  *selinod*. It is given to the sea.
 - **They are a people,** perhaps a million and a half, living on their ships and in
-  the tide zone of ports, below the line, where no ground's leave is needed.
+  the tide zone of ports, below the line, where no *hildō*'s leave is needed.
 - **They are feared and they are needed.** Being nobody's, they can carry between
-  gods what nobody else may: a keeper's message, a peace, a stone going home, the
-  dead. They crew the bone-ships. They are the pilots of every strait.
-- **They may not go above the tide line** without standing, and are given it
+  gods what nobody else may: a *wāttsapnu*'s message, a peace, a *wāttal* going home, the
+  dead. They crew the *mulhatka*. They are the pilots of every strait.
+- **They may not go above the tide line** without *soplēp*, and are given it
   seldom.
 - **What they believe** they do not say ashore. Islanders hold that they believe
-  nothing. A few keepers say that the sea-born have a god after all and that it is
+  nothing. A few *wāttsapnwë* (keepers) say that the *Kunaselyë* have a god after all and that it is
   the worst news there could be.
 
 ## What is right
 
 - **Ask before you step.**
-- **Take nothing from a ground without leave, and leave nothing foreign in it.**
+- **Take nothing from a *hildō* without leave, and leave nothing foreign in it.**
 - **Bring the dead home.**
 - **Wash off the sea.**
 - **Never carry a god.** No image, no relic, no shrine aboard, no mission. A person
   who comes ashore offering to bring a god is, to these islands, offering to do
-  what killed the Mother.
+  what killed *Hanë Chena*.
 - The characteristic sin is trespass. The characteristic virtue is a grave, exact
   courtesy, towards places before people.
 
@@ -181,114 +177,113 @@ Mother's mountain is still there, with the Storm standing on it. She is not.
 
 | | |
 |---|---|
-| **Shared by all** | The telling. The cord. The foot and the first of everything. The Landing. The washing. The dead brought home. The law against carrying. |
-| **Not shared** | Every ground's own rites, festivals, taboos and temper. Whether the sea is truly empty. Whether the Mother can come back. What the sea-born are. |
-| **Organised by** | Nothing above the island. Keepers by descent. Lines of mother and daughter islands. The sea-born as go-betweens. |
-| **Learning** | The Risings: chanted descents of the islands from the Mother. Each keeper's knowledge of one ground. The sea-born's pilotage. |
-| **Age** | Beyond reckoning; the Carrying, about 900 years ago. |
+| **Shared by all** | The telling. The *selinod*. The foot and the first of everything. *Dōniks*. The washing. The dead brought home. The law against carrying. |
+| **Not shared** | Every *hildō*'s own rites, festivals, taboos and temper. Whether the sea is truly empty. Whether *Hanë Chena* can come back. What the *Kunaselyë* are. |
+| **Organised by** | Nothing above the island. *Wāttsapnwë* by descent. Lines of mother and daughter islands. The *Kunaselyë* as go-betweens. |
+| **Learning** | *Hilhiksëka* (the Risings): chanted descents of the islands from *Hanë Chena*. Each *wāttsapnu*'s knowledge of one *hildō*. The *Kunaselyë*'s pilotage. |
+| **Age** | Beyond reckoning; *Wātdovar*, about 900 years ago. |
 
 It is made of six strands:
 
-1. the worship of the ground one stands on, which is the oldest thing in it;
-2. the cord and the bringing home of the dead;
-3. the Landing and the etiquette of strangers;
+1. the worship of the *hildō* one stands on, which is the oldest thing in it;
+2. The *selinod* and the bringing home of the dead;
+3. *Dōniks* and the etiquette of strangers;
 4. the empty sea, and the silence of ships;
-5. the grief for the Mother, and the law that came of it;
-6. the sea-born.
+5. the grief for *Hanë Chena*, and the law that came of it;
+6. The *Kunaselyë*.
 
 ## History in eras
 
-### I. The grounds (to about 2,500 years ago)
+### I. *Hildōkari Lām*: the grounds (to about 2,500 years ago)
 
 - Each island keeps its own god. Voyagers settle new islands by asking them.
-- The Risings are first chanted: which island rose after which.
+- *Hilhiksëka* are first chanted: which island rose after which.
 
-### II. The Mother's peace (2,500 to 900 years ago)
+### II. *Hilchenari Dū*: the Mother's peace (2,500 to 900 years ago)
 
-- The Mother's island is the one place every people of the sea may land without a
-  stone. Her keepers settle quarrels between islands and send out the calendar.
+- *Hanë Chena*'s island is the one place every people of the sea may land without a
+  *wāttal*. Her *wāttsapnwë* settle quarrels between islands and send out the calendar.
 - Once in a life each person sails to see her mountain.
 - Her priests grow many, rich and learned, and come to think of her as theirs.
 
-### III. The Carrying (about 900 years ago)
+### III. *Wātdovar*: the Carrying (about 900 years ago)
 
-- The Storm comes and does not pass. The priests take the heart.
-- The sea shakes. The Mother's island is lost to everyone but the Storm's own
-  people.
+- *Sōkh* comes and does not pass. The priests take the *wāt*.
+- The sea shakes. *Hanë Chena*'s island is lost to everyone but *Sōkhwan* (the Storm's own people).
 - The priests come ashore, with a cold stone, on an island that will not let them
   land.
 
-### IV. The closed sea (900 to 400 years ago)
+### IV. *Nodar Kuna*: the closed sea (900 to 400 years ago)
 
-- Each ground stands alone. Strangers are turned back at the tide line.
+- Each *hildō* stands alone. Strangers are turned back at the tide line.
 - The law against carrying is fixed. Missions from the mainland are met with a
   horror they do not understand, and several are drowned.
-- The sea-born, who had been a scattering of unfortunates, become a people.
+- The *Kunaselyë*, who had been a scattering of unfortunates, become a people.
 
-### V. The standings (400 to 100 years ago)
+### V. *Soplēpkari Lām*: the standings (400 to 100 years ago)
 
-- Trade returns, on the Landing's terms. Standing becomes exact, and is recorded
-  by the keepers in knotted cord.
-- The bone-ships become a regular service.
+- Trade returns, on *Dōniks*'s terms. Standing becomes exact, and is recorded
+  by the *wāttsapnwë* in knotted *selinod*.
+- The *mulhatka* become a regular service.
 
-### VI. Smoke (the last 100 years)
+### VI. *Qasunhatri Lām*: smoke (the last 100 years)
 
 - Steamers keep no silence. Foreign companies build above the tide line and ask
   nobody.
-- The low islands are going under faster than the chants remember.
+- *Nukh Hilka* are going under faster than the chants remember.
 
 ## The bodies of the faith
 
 | Body | People | Where | What marks it |
 |---|---|---|---|
-| **The high islands** | 14M | The volcanic chains | Fierce grounds. Hearts on smoking summits. Keepers of great authority. |
-| **The mainland shores** | 12M | Coasts round the central sea | Many small grounds: a headland, a river mouth. Mixed with inland faiths. |
-| **The low islands** | 9M | Atolls and banks | Thin, tired grounds. A religion of care and of dread. |
-| **The ports** | 6M | Trading cities | A crowd of standings. Keepers who deal with a thousand strangers a day. |
-| **The sea-born** | 1.5M | Ships and the tide zone | No ground. |
-| **The Carriers** | 0.5M | One barren island, and wandering | The descendants of the Mother's priests. |
-| **Abroad** | 2M | Foreign cities | A pot of earth; a stone; a place booked on a bone-ship. |
+| ***Dal Hilka*** (the high islands) | 14M | The volcanic chains | Fierce *hildōka*. *Wātka* on smoking summits. *Wāttsapnwë* of great authority. |
+| ***Hanë Dōri Kunaderka*** | 12M | Coasts round the central sea | Many small *hildōka*: a headland, a river mouth. Mixed with inland faiths. |
+| ***Nukh Hilka*** | 9M | Atolls and banks | Thin, tired *hildōka*. A religion of care and of dread. |
+| ***Hilkhamka*** (the ports) | 6M | Trading cities | A crowd of *soplēpka* (standings). *Wāttsapnwë* who deal with a thousand strangers a day. |
+| **the *Kunaselyë*** | 1.5M | Ships and the tide zone | No *hildō*. |
+| **the *Wātdopnwë*** (the Carriers) | 0.5M | One barren island, and wandering | The descendants of *Hanë Chena*'s priests. |
+| ***Dōgāmwan*** (abroad) | 2M | Foreign cities | A *dōgām*; a *wāttal*; a place booked on a *mulhat* (bone-ship). |
 
-### The high islands
+### *Dal Hilka* (the high islands)
 
-- The ground is plainly alive: it smokes, shakes and makes new land.
-- The keeper climbs to the heart at each new Greater Moon, and comes down with
+- The *hildō* is plainly alive: it smokes, shakes and makes new land.
+- The *wāttsapnu* climbs to the *wāt* at each new Greater Moon, and comes down with
   what the year will bear.
 - When the mountain is angry the whole island fasts and goes barefoot. Nobody
-  leaves. To take a boat then would be to tell the ground it was not trusted.
+  leaves. To take a boat then would be to tell the *hildō* it was not trusted.
 
-### The low islands
+### *Nukh Hilka* (the low islands)
 
 - A low island is loved as one loves someone old and ill. Its people carry
   earth to it, basket by basket, from the lagoon floor, and plant its shore.
-- **The last tide.** When an island is going under, its keeper stays. The people
-  are taken off by the sea-born. They are not exiles: their cords are in a
-  ground that has died. They are called the orphaned, are given standing
+- ***Tsōnu Nēr*, the last tide.** When an island is going under, its *wāttsapnu* stays. The people
+  are taken off by the *Kunaselyë*. They are not exiles: their *selinodka* are in a
+  *hildō* that has died. They are called *Nāhildōwan*, the orphaned, are given *soplēp*
   anywhere for life, and cannot be given more.
 
-### The Carriers
+### The *Wātdopnwë* (the Carriers)
 
-- The Mother's priests were refused by every island. One ground at last let
+- *Hanë Chena*'s priests were refused by every island. One *hildō* at last let
   them land, a waterless rock, on terms: that they keep nothing and build
   nothing.
-- Their descendants live there and on the roads of the sea. Their cords are
+- Their descendants live there and on the roads of the sea. Their *selinodka* are
   buried in that rock, which has never been known to notice them.
-- They carry the heart from island to island, in a closed basket, asking each
-  keeper in turn whether it may be laid down. It has not been allowed in nine
-  hundred years. Whether the stone in the basket is the heart, or whether the
-  heart was lost overboard on the third day, is the thing they will not answer.
+- They carry the *wāt* from island to island, in a closed basket, the *wātpumi*, asking each
+  *wāttsapnu* in turn whether it may be laid down. It has not been allowed in nine
+  hundred years. Whether the stone in the basket is the *wāt*, or whether the
+  *wāt* was lost overboard on the third day, is the thing they will not answer.
 
 ## The quarrels
 
-- **Is the sea empty?** The old teaching is that it is. A school among the port
-  keepers holds that the sea is itself a ground, the lowest and greatest, that
-  never rose, and that the sea-born are its people. Most islanders find the idea
+- **Is the sea empty?** The old teaching is that it is. A school, *Kunadōjila*, among the port
+  *wāttsapnwë* holds that the sea is itself a *hildō*, *Kunadō*, the lowest and greatest, that
+  never rose, and that the *Kunaselyë* are its people. Most islanders find the idea
   unbearable.
-- **Can the Mother return?** Some hold that she is dead, as a low island dies.
-  Others hold that a ground cannot die while its rock stands, and that she is
-  under the Storm, waiting for her heart.
-- **May a ground be made?** Harbour moles, reclaimed flats and the new company
-  docks are land that never rose. The keepers are divided on whether a cord may be
+- **Can *Hanë Chena* return?** Some hold that she is dead, as a low island dies.
+  Others hold that a *hildō* cannot die while its rock stands, and that she is
+  under *Sōkh*, waiting for her *wāt*.
+- **May a *hildō* be made?** Harbour moles, reclaimed flats and the new company
+  docks are *pelar dō* (made land), land that never rose. The *wāttsapnwë* are divided on whether a *selinod* may be
   buried there.
 - **What of gods that cross water?** The inland faiths arrive by ship. Either
   their gods are not gods, or the law is not a law.
@@ -297,55 +292,55 @@ It is made of six strands:
 
 | Work | What it is | Who keeps it |
 |---|---|---|
-| **The Risings** | The descent of every island from the Mother, in order of rising. Three nights to chant. | Chanters, by island group |
-| **The Carrying** | The lament for the Mother | Everyone. It is never sung afloat. |
-| **Each ground's own songs** | Its true name, its moods, its history | Its keeper. Not shared. |
-| **The standing cords** | Knotted records of who has standing where, and until when | Port keepers |
-| **The pilot songs** | The sea-born's knowledge of every strait and shoal | The sea-born. Sung only at sea, where it is not singing. |
+| ***Hilhiksëka*** | The descent of every island from *Hanë Chena*, in order of rising. Three nights to chant. | Chanters, by island group |
+| ***Wātdovar*** | The lament for *Hanë Chena* | Everyone. It is never sung afloat. |
+| **each *hildō*'s own songs (*hildōri watsika*)** | Its *nā khila*, its moods, its history | Its *wāttsapnu*. Not shared. |
+| ***soplēpnodarka*** (the standing cords) | Knotted records of who has *soplēp* where, and until when | Port *wāttsapnwë* |
+| ***Kunaselyëri Watsika*** (the pilot songs) | The *Kunaselyë*'s knowledge of every strait and shoal | The *Kunaselyë*. Sung only at sea, where it is not singing. |
 
 Nothing is written. Writing can be carried.
 
 ## Through a life
 
-- **Birth.** The cord.
-- **The first step.**
-- **The showing.** At about twelve a child is taken up to the rope by the keeper
-  and told the true name.
-- **First leaving.** A young person's first voyage, with their first stone.
-- **Marriage.** Between grounds it needs both keepers. The couple live on one, and
+- **Birth.** *Selinodri Sēm*, the burial of the cord.
+- ***Kan Der*, the first step.**
+- ***Nā Khilari Imël*, the showing.** At about twelve a child is taken up to the rope by the *wāttsapnu*
+  and told the *nā khila*.
+- ***Kan Wāttal*, first leaving.** A young person's first voyage, with their first *wāttal*.
+- **Marriage.** Between *hildōka* it needs both *wāttsapnwë*. The couple live on one, and
   each will be buried on their own.
 - **Age.** The old stop going to sea.
-- **Death.** Into the ground, or home by the black ships.
+- **Death.** Into the *hildō*, or home by the black ships.
 
 ## The year
 
 | Observance | When | What is done |
 |---|---|---|
 | **The foot; the first of everything** | Daily | See above |
-| **The keeper's climb** | Each new Greater Moon | The keeper goes to the heart |
-| **The island's own day** | Differs for every ground | Its rising is kept, in its own way: some with dancing, some with a day of silence, one by the whole people lying face down on the earth at noon |
-| **The walking** | Once a year | Everyone walks the island's whole shore, above the tide line, barefoot |
-| **The Carrying** | The anniversary | No boat puts out anywhere in the sea. Fires are lit on every summit, so that each island can see its neighbours are still there. |
-| **The homecoming** | When a bone-ship lands | The whole island goes down to the washing place |
-| **The return of stones** | The end of the sailing season | Keepers give back the stones of those who are leaving |
+| ***Wātbiks*** (the keeper's climb) | Each new Greater Moon | The *wāttsapnu* goes to the *wāt* |
+| ***Hildōri Imël*** (the island's own day) | Differs for every *hildō* | Its rising is kept, in its own way: some with dancing, some with a day of silence, one by the whole people lying face down on the earth at noon |
+| ***Hilkolbiks*** (the walking) | Once a year | Everyone walks the island's whole shore, above the tide line, barefoot |
+| ***Wātdovar*** | The anniversary | No boat puts out anywhere in the sea. Fires are lit on every summit, so that each island can see its neighbours are still there. |
+| ***Mulhatri Dirs*** (the homecoming) | When a *mulhat* lands | The whole island goes down to the *dehutër* |
+| ***Wāttalkari Imël*** (the return of stones) | The end of the sailing season | *Wāttsapnwë* give back the *wāttalka* of those who are leaving |
 
 ## Places
 
-- **The Mother,** seen from a distance, under the Storm.
-- **The rock of the Carriers.**
-- **The strait of landings,** a port where stones of four hundred grounds lie on
-  one keeper's shelf.
-- **The drowned grounds:** shoals with names, over which ships pass in silence.
-- **The youngest island,** which rose within living memory and has, as yet, no
-  people, no keeper and no name anyone knows.
+- ***Hanë Chena*,** seen from a distance, under *Sōkh*.
+- ***Wātdopnwëri Tal* (the rock of the Carriers).**
+- ***Dōnikskari Tsikh* (the strait of landings),** a port where *wāttalka* of four hundred *hildōka* lie on
+  one *wāttsapnu*'s shelf.
+- ***Nā Hildōka* (the drowned grounds):** shoals with names, over which ships pass in silence.
+- ***Selihil* (the youngest island),** which rose within living memory and has, as yet, no
+  people, no *wāttsapnu* and no name anyone knows.
 
 ## Meetings with other faiths
 
-- **The Storm's own people** are the one thing every island agrees about. They
-  worship what killed the Mother, and they come by water.
+- ***Sōkhwan*** are the one thing every island agrees about. They
+  worship what killed *Hanë Chena*, and they come by water.
 - **Mainland missions** are refused landing. In the ports their preachers are
-  given standing as traders and may speak below the tide line.
-- **On the mainland shores** the faith blends freely with what lies inland: a
+  given *soplēp* as traders and may speak below the tide line.
+- **On *Hanë Dōri Kunaderka*** the faith blends freely with what lies inland: a
   headland's god is also a saint of the hill faith behind it, and people keep
   both.
 - **The white ships** of an inland faith that gathers its dead in one place sail
@@ -354,43 +349,42 @@ Nothing is written. Writing can be carried.
 
 ## What is breaking now
 
-- **Docks.** Companies build on fill, and the ground under their warehouses is
+- **Docks.** Companies build on fill, and the *hildō* under their warehouses is
   nobody.
-- **Labour.** Thousands work for years on islands where they have no standing,
+- **Labour.** Thousands work for years on islands where they have no *soplēp*,
   and die there.
 - **The rising water.**
-- **The sea-born** have begun to buy steamers.
-- **The youngest island.** Three peoples have asked to land on it. No keeper
+- **the *Kunaselyë*** have begun to buy steamers.
+- ***Selihil*.** Three peoples have asked to land on it. No *wāttsapnu*
   exists to answer.
 
 ## At *Lam Mukimël*
 
-- The keepers of the high islands have said that the grounds are uneasy and will
+- The *wāttsapnwë* of *Dal Hilka* have said that the *hildōka* are uneasy and will
   not say more.
-- **The Carriers** mean to sail for the Mother with the basket on the day of the
-  dark noon, when, they say, the Storm will not see them.
-- **The sea-born** have told the port keepers, for the first time in memory, that
+- **the *Wātdopnwë*** mean to sail for *Hanë Chena* with the basket on the day of the
+  dark noon, when, they say, *Sōkh* will not see them.
+- **the *Kunaselyë*** have told the port *wāttsapnwë*, for the first time in memory, that
   on that day no ship of theirs will be at sea.
 
 ## The true layer
 
-- **The grounds are real,** and are what the islanders say: powers born of land,
+- **The *hildōka* are real,** and are what the islanders say: powers born of land,
   bound to it, each as large as its island and as the attention of those who
-  live on it. Such a power cannot leave its ground. The law is simple fact.
-- **The cord works.** Attention fixed on one place from the hour of birth binds a
+  live on it. Such a power cannot leave its *hildō*. The law is simple fact.
+- **The *selinod* works.** Attention fixed on one place from the hour of birth binds a
   person to that power for life.
-- **The Mother is dead.** The heart was her focus, and when it left her ground the
-  Storm took what remained.
-- **The stone in the basket is the heart.** It is cold because there is nothing
-  in it. Laid on any ground, it would become that island's, and that island
-  would begin to be mourned as the Mother, and to change. The keepers who refuse
+- ***Hanë Chena* is dead.** The *wāt* was her focus, and when it left her *hildō* *Sōkh* took what remained.
+- **The stone in the basket is the *wāt*.** It is cold because there is nothing
+  in it. Laid on any *hildō*, it would become that island's, and that island
+  would begin to be mourned as *Hanë Chena*, and to change. The *wāttsapnwë* who refuse
   it are right.
 - **The sea is not empty.** Nine hundred years of sailors' dread, and a million
   and a half people who belong nowhere else, are attention. Something has
-  formed in the open water that has no ground and no shape. The sea-born know
+  formed in the open water that has no *hildō* and no shape. The *Kunaselyë* know
   it. It is not yet anything, and it is listening for what it is supposed to be.
-- **The sea-born are unmarked** by any ground, as the islanders say. No ground
-  can see them or harm them. That is why the Storm's people cannot find their
+- **the *Kunaselyë* are unmarked** by any *hildō*, as the islanders say. No *hildō*
+  can see them or harm them. That is why *Sōkh*'s people cannot find their
   ships.
-- **The youngest island** is a ground with no attention at all: a power newly
+- ***Selihil*** is a *hildō* with no attention at all: a power newly
   born and wholly unformed. Whoever lands first will decide what it is.

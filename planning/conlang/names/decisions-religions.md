@@ -121,3 +121,11 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Names from `well-names.md`, no open choices. Own name *Kantsit*; outsiders' *Tsitlakhu*.
 - My inference: singular *hapdopnu* (a drawer), from the plural *Hapdopnwë*. To be confirmed in review.
 - Left in English as ordinary words: well, rope, cup, kitchen, "sworn" as an adjective, "Fifty".
+
+## The Ground (2026-12-23)
+
+- Names from `ground-names.md`, no open choices. Own name *Hildō* (one letter from the Two Grounds'
+  *Hirdō*; take care); outsiders' *Hillakhu*. *Sōkh* and *Hanë Chena* are the local names of the
+  canon's *Sopnu Sōkh* and *Hilchena*.
+- Left in English as ordinary words: island, sea, the Mother's heart-stone as "stone" in the telling,
+  "black ships".
