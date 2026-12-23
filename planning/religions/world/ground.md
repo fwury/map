@@ -328,7 +328,7 @@ Nothing is written. Writing can be carried.
 
 - ***Hanë Chena*,** seen from a distance, under *Sōkh*.
 - ***Wātdopnwëri Tal* (the rock of the Carriers).**
-- ***Dōnikskari Tsikh* (the strait of landings),** a port where *wāttalka* of four hundred *hildōka* lie on
+- ***Dōniksëkari Tsikh* (the strait of landings),** a port where *wāttalka* of four hundred *hildōka* lie on
   one *wāttsapnu*'s shelf.
 - ***Nā Hildōka* (the drowned grounds):** shoals with names, over which ships pass in silence.
 - ***Selihil* (the youngest island),** which rose within living memory and has, as yet, no
