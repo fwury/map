@@ -1,6 +1,6 @@
 # The Mountains' Kin
 
-**Status:** draft for the author (2026-12-23). Rebuilt at full depth from the outline the author
+**Status:** approved by the author on 2026-12-23. Rebuilt at full depth from the outline the author
 kept (`families/options/nonhuman-besado/hirkhe-option-B.md`, "the Mountains' Households"), by the
 coordinator alone, from the day outward. English working names; Retachiw names follow approval.
 
