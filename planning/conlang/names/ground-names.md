@@ -169,7 +169,7 @@ The plain present. *Dop* (take) stands for "carry", which keeps the law off the 
 | Working name | Singular | Plural | Gloss | Notes |
 |---|---|---|---|---|
 | first leaving (a young person's first voyage) | ***Kan Wāttal*** | — | the first stone | Named for the stone given then |
-| the Storm's own people | *sōkhkhē* | ***Sōkhwan*** | the storm-host | A placeholder; `storm.md` may name them |
+| the Storm's own people | *sōkhkhē* | ***Sōkhwan*** | the storm-host | Confirmed in `storm-names.md` (2026-12-23) |
 | land made by fill (docks, moles) | ***pelar dō*** | *pelar dōka* | made land | |
 
 **Not named:** the inland faiths and their missions (their own forms), and the Storm's own faith,
@@ -203,8 +203,7 @@ which waits for `storm.md`.
 
 - ***Sopnu Sōkh*** and ***Hilchena*** are fixed here as the learned names, ready for `storm.md`.
   The local *Sōkh* and *Hanë Chena* can serve there too.
-- ***Sōkhwan*** (the Storm's people) is a placeholder only. `storm.md` should confirm or replace
-  it.
+- ***Sōkhwan*** (the Storm's people), first a placeholder, is confirmed in `storm-names.md`.
 
 ## Open choices
 
