@@ -169,6 +169,28 @@ What that means is the whole quarrel of the religion.
 - The characteristic sin is restlessness, *dūtsō*. The characteristic virtue has no good
   translation: it is *dū pār*, the quality of a thing that bears weight without complaint.
 
+## What a city keeps down
+
+- **Belonging is by where one stands.** A person is of the *gulikol* they live on. Nobody is
+  asked what they believe. A family that moves across a boundary street has changed its
+  god, its roster and its priests by evening. Foreign settlers are of the coil from the
+  first night, and are put on the roster within the year.
+- **Stillness as a leash.** *Keep your place* is also the landlords' law. A tenant who leaves
+  a holding is *dūtsō*, restless, and may be refused by every *tāmokh* in the district. The
+  deltas have the least migration and the longest debts on the continent.
+- **Bought sittings.** The roster falls on every household. The rich pay the poor to sit
+  their hours. In the great cities most of the drone, on most nights, is hired.
+- **Confession before the flood** is made at the stair, to a priest, in the hearing of the
+  next in line. A city's priests know what every house is hiding. They have never been
+  appointed by a king, and they have never needed one.
+- **The watched children.** A child who does not flinch at the lowest stair is taken for the
+  priesthood. Families who want a child kept coach it to cry, and families with too many
+  mouths coach it to stand.
+- **The last descent** is made by the eldest priest, and the eldest priest is very old.
+  About one in five does not come back up. It is not called a sacrifice.
+- ***Kolnemarë*** belong to no coil. They may not sleep inside a city wall, and are sent for
+  whenever a lament must be sung, because nobody else can hear what they hear.
+
 ## The quarrel: asleep, holding or waking
 
 Everything turns on what *Hanë Guli*'s stillness is.
