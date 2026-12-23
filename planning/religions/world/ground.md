@@ -1,6 +1,6 @@
 # The Ground
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-23). From the outline approved
+**Status:** approved by the author on 2026-12-23. From the outline approved
 in `families/options/IDEAS-3.md`, rewritten from its myth outward after the lessons of the two
 rejected drafts.
 
