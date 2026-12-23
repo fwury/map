@@ -658,6 +658,8 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *pār* | carry | \**paʔr* | *pārin* (I carry); *pīrs* (carrying); *pārnu* (carrier) |
 | *hōs* | rot, decay | \**xoʔs* | *Hōs* (the Rot); *hōsral* (rotting-garden) |
 | *dōl* | stand | \**doʔl* | *dōlin* (I stand); *dīls* (standing); *dōlnu* (stander) |
+| *pāt* | kindle, light (a god, a fire) | \**paʔt* | *pātin* (I kindle); *pīts* (a lighting); *pātnu* (lighter); *pātar* (lit) |
+| *yēl* | release, let go | \**yeʔl* | *yēlin* (I release); *yīls* (a letting); *yēlnu* (releaser) |
 
 ### Grammatical endings
 
