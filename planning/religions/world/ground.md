@@ -105,7 +105,7 @@ land, the stone went cold in their hands. That night every island in the sea sho
   *wāttsapnu*, in silence, before the whole island. The person is then no *hildō*'s, and is
   put in a boat.
 
-## The *wāttsapnu* and the *wāt*
+## The *wāttsapnu* (keeper) and the *wāt* (heart)
 
 - **Every *hildō* has a *wāt*:** a place, not a thing. A summit, a spring-head, a
   cave, a single tree. It is where the island is most itself, and it is usually
