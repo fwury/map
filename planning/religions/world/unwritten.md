@@ -137,7 +137,7 @@ The gods of this country are many, local and mostly not human in origin.
   valleys are kin from then on and may not fight.
 - Marriages are arranged at the *Mukwakhtërka*, and confirmed on paper the next morning.
 
-## What the dark is used for
+## Night bargains
 
 - **Nothing said at night can be proved.** No record names a god, and so no record names
   what was promised before one. Night bargains are broken by day, and the courts cannot
@@ -151,7 +151,7 @@ The gods of this country are many, local and mostly not human in origin.
   Clerks know which families those are, and great houses have taken their land by suit.
 - **Clerks know what was left out.** The man who writes the minute decides what it omits,
   and an omission cannot be appealed.
-- **Who is in.** Whoever is given a night name by a household is of it. Brides, bought
+- **Named in.** Whoever is given a night name by a household is of it. Brides, bought
   servants and foundlings are named in. A person who writes one down is out the same
   night, whatever their birth.
 

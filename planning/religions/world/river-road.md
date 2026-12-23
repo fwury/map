@@ -151,7 +151,7 @@ each claims to be the one that matters. Some of them:
   is half the women, since the lot is drawn among men.
 - **The banks.** A person is of the left bank or the right by birth, marries across, and
   may be beaten on the wrong side on the wrong day.
-- **Who may walk.** Anyone. Foreigners walk every year and are counted to the bank they
+- **Strangers on the road.** Anyone. Foreigners walk every year and are counted to the bank they
   set out from. A walked stranger outranks an unwalked native in any village on the river.
 
 ## Who is owed

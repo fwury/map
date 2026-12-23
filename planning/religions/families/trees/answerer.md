@@ -263,7 +263,7 @@ person lives on as their true words. So the question came quickly: can the dead 
   every protection, and a wrong done to one of them is no perjury and often no case.
 - **Short judges.** A human judge's verdict weighs less by rule. Human towns are thus
   judged lightly by their own and heavily by strangers.
-- **Who is in.** Whoever swears over the water, of any people. Traders of other faiths
+- **Sworn for trade.** Whoever swears over the water, of any people. Traders of other faiths
   swear for the sake of contracts and keep their own gods at home, and the courts ask only
   that they not name them in a hearing.
 
@@ -467,7 +467,7 @@ power was called and the dead answered, by name, in the hearing of a crowd.
 - Art: oath calligraphy over *Khimsësota* doors; *Nemar Sips* and square pool; slow unaccompanied
   chant; *Yamkhirsëjits* kept for up to 2,000 years.
 
-### What the jar holds
+### Bailiffs and neighbours
 
 - **The bailiffs.** Lay officers look into lying. They work from denunciations, and a
   neighbour's word that one lied is itself sworn evidence. Old quarrels are settled this
@@ -482,7 +482,7 @@ power was called and the dead answered, by name, in the hearing of a crowd.
   old people whispering names at sowing.
 - **Trusted, and paid for it.** The faithful audit other people's books for a living. An
   auditor who cannot lie can still decline to look.
-- **Who is in.** Anyone who swears and strikes their old gods by name. Converts are perhaps
+- **Sworn in.** Anyone who swears and strikes their old gods by name. Converts are perhaps
   a fifth of the faithful, and the fiercest. A person who is expelled for perjury may not
   swear again anywhere, and has no word that binds.
 
@@ -671,7 +671,7 @@ empire 3's old noble houses. Adherents call themselves ***Yimstsapnwë*** (the L
 - Art: horn-carving and *dekkolka*, *deksota* walls, *Gorwatsika*, the masked dances, the
   *tsukhdek*'s music with its own forms and composers.
 
-### What the feast covers
+### Full plates
 
 - **The share-pit takes food from the hungry.** A portion of every meal is buried, in good
   years and bad. In the famine of four generations ago the pits were fed and children were
@@ -685,7 +685,7 @@ empire 3's old noble houses. Adherents call themselves ***Yimstsapnwë*** (the L
   horns, are taken back or not, as the clan decides.
 - **Additions for sale.** A family's standing rises when an ancestor's argument enters the
   great brief. The scholars who decide are fed well in the months before.
-- **Who is in.** The faith is the horned people's own, and a human who buries a share and
+- **The fed.** The faith is the horned people's own, and a human who buries a share and
   keeps the Hungry Day is welcomed, fed, and never quite counted. There are some thousands
   in the caravan cities, called by a word that means "the fed".
 

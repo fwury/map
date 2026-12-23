@@ -263,7 +263,7 @@ There is no daily rite and no weekly one. Practice gathers around deaths and vis
   stop asking. Some pay the wardens to say he was asked and was silent.
 - **The carriers of the dead** are honoured on the hill and may not eat at a table
   elsewhere. It is a trade nobody's child is raised to and somebody's child always enters.
-- **Who is kept.** Anyone who said the words, of any people or birth. A stranger dying in
+- **The words are enough.** Anyone who said the words, of any people or birth. A stranger dying in
   a port hospice who says them is shelved beside the town's own. The poor say them more
   readily than the rich, and the terraces abroad are built on sailors.
 

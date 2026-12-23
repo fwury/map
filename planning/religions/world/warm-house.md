@@ -394,7 +394,7 @@ Household magic, which every clergy frowns on and every house keeps:
   and what she wanted is not a question the law asks.
 - **The guest's share** of each estate goes to a guest-house, and guest-houses are run by
   stewards' cousins.
-- **Who is of the House.** Anyone whose name is entered. A foreigner may be listed on
+- **Listed in.** Anyone whose name is entered. A foreigner may be listed on
   paying the fee and laying a place for a year, and the ports list hundreds each season.
 
 ## 14. Other faiths

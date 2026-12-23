@@ -252,7 +252,7 @@ is *Derkhornwë*) to *Dergër*.
 - *Hōpdë* are the faith's nobility. They have paid. Many of the great trading houses and most
   *Derkhornwë* of the cities come from *Hōpdë bēnka*.
 
-### What a pledge is worth
+### Poor ground
 
 - **Pledged ground is poor ground.** A *yamar bēn* must give land when the day comes, and gives
   what it can best spare: marsh, scree, a flood plain. Many *Hōpdë bēnka* have moved twice.
@@ -263,7 +263,7 @@ is *Derkhornwë*) to *Dergër*.
 - **A count can be bought.** The *Tsukhretā* keep the tables, and a town's land prices follow
   its number. Two surveys in the last century were found to have added years to rich
   towns.
-- **Who is of the faith.** A person is *Tsukhar* who lives in a counted town and gives their
+- **A number makes a believer.** A person is *Tsukhar* who lives in a counted town and gives their
   number with their name. Whoever settles in one takes its *tsikhs* and its duties the same
   day. Whoever leaves the *duru* for good has no number and is nobody's to be met.
 

@@ -273,7 +273,7 @@ it is kept with him: the one day the *Sotahol* grieves beside its god.
   before sowing, and *Pirahenuri Wirs*. There is no day of rest. Dusk at the gate is for those who
   have something to ask.
 
-## What is done under his name
+## Tokens out of place
 
 - **A grudge can be dressed as his.** A barn burned by a neighbour and a barn burned by a
   *Pakh* look the same, if a *mōrokh* is left. Marked ones are stolen, found and kept back
@@ -287,7 +287,7 @@ it is kept with him: the one day the *Sotahol* grieves beside its god.
   the hard *mōrokhka* come to those who can least refuse.
 - **Nobody may be thanked,** so nobody can be repaid, and nobody can be refused. A family
   that does not want what was left on its step has no one to give it back to.
-- **Who is in.** Whoever asks at a gate and draws from the jar is of the *Sotahol*. A
+- **The jar is open.** Whoever asks at a gate and draws from the jar is of the *Sotahol*. A
   stranger who settles draws in the first year. A person put out for speaking may still
   ask at the gate. They are never answered.
 

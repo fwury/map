@@ -210,7 +210,7 @@ the last sea, and everyone who carries its breath will go with it.
   cheerful readiness, with one's death already somewhere in *Sōkhmōr* and no
   need to go looking for it.
 
-## What the halls do not sing
+## Ashore, between voyages
 
 - **The share is a levy.** A coast that keeps a *sōkhala* gives a share each year and is
   left alone. A coast that stops is visited. The poles are spoken of at home as worship
@@ -227,7 +227,7 @@ the last sea, and everyone who carries its breath will go with it.
   They leave out whom they did it to. The *hatkhēwankhirsëka* contain no villages.
 - **A captain's word.** At sea the *hatkap* is priest and law. An oath ends only by death or
   release, and a crew sworn to a bad captain has one of those open to it.
-- **Who is in.** A person is *Sōkhwan* by two acts and no others: going through, and swearing
+- **Two acts make one of them.** A person is *Sōkhwan* by two acts and no others: going through, and swearing
   to a crew. Foreigners do both every year, and a tenth of some crews were born on beaten
   coasts. Birth on the island gives nothing but the chance.
 

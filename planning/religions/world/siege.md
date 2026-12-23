@@ -251,7 +251,7 @@ are to hold the wall or to get the prisoners out.
 - **The posts abroad.** A handful of households in a foreign port sink their stones in the
   harbour. *Kaphol* has never ruled on whether a harbour counts.
 
-## What the roll does not call
+## Short rations
 
 - **A mess is for life.** A household cannot leave its *ipshol*, and an *ipshol* cannot
   expel one. People eat every evening for fifty years beside neighbours they hate, and

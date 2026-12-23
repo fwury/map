@@ -488,9 +488,9 @@ the other's cord a copy.
 
 ## The dust of the road
 
-- **Thirty thousand mouths.** The carried fire travels with a following that must be fed
+- **Thirty thousand mouths.** The tent travels with a following that must be fed
   wherever it camps. A valley honoured with a camp eats thin for a year.
-- **Cairns are deeds.** Pasture rights are counted from where the fire has rested. The
+- **Cairns are deeds.** Pasture rights are counted from where the tent has stood. The
   singers who remember the camps are the land registry, and a singer's memory can be
   improved.
 - **The carrier never rests.** She may not sleep two nights in one place or under a solid
@@ -499,7 +499,7 @@ the other's cord a copy.
 - **Noble children walk a year;** herders' children walk as porters for life.
 - **Townsfolk keep two houses** and move between them to be in motion. The poor, who have
   one room, walk round the block on the appointed day and are laughed at.
-- **Who is in.** Whoever has walked a stage behind the fire. The conquered of the green
+- **Marched in.** Whoever has walked a stage behind the tent. The conquered of the green
   country were counted in on the day they were marched behind it.
 
 ## The true layer
@@ -650,9 +650,9 @@ These are customs, and the faith itself says they are not worship.
   sit with grieving families of any faith.
 - **Art:** lanterns, Nahkhē dive-songs in human voices, sea-glass, the *Hurkari Muk*.
 
-## What the lamps do not reach
+## Inherited guilt
 
-- **Guilt is inherited.** The faith began as penance for a killing, and a child of the
+- **Born owing.** The faith began as penance for a killing, and a child of the
   coast is born owing it. The Reckoners keep lists of the killers' heirs, and people on
   those lists do not get boat-shares.
 - **Paid lamps.** Coastal states pay the lamp-keepers. Stewardships are elected, and the
@@ -664,7 +664,7 @@ These are customs, and the faith itself says they are not worship.
   fee that the bereaved do not feel able to bargain over.
 - **The corpse-keepers** live in the one house in a country with no gods and no dead. They
   go there for life, and about one in five walks out into the flats within ten years.
-- **Who is in.** Whoever keeps a lamp. Sailors of every faith light one on this coast and
+- **A lamp is enough.** Whoever keeps a lamp. Sailors of every faith light one on this coast and
   are counted. The sea people among them hold that the humans' penance is still unpaid,
   and say so at every council.
 
@@ -808,7 +808,7 @@ There is no worship. Practice is conduct, reflection and service.
 - **Art:** the commentary and the *nikstsi* (the case), short moral dilemmas of office. The *khilajits* are
   kept in fine calligraphy.
 
-## What an office hides
+## Clerks with nobody
 
 - **Taking in is also taking.** Foundling houses raise children with no cord and no kin,
   and then staff the registries with them. A third of the realm's clerks have nobody
@@ -819,7 +819,7 @@ There is no worship. Practice is conduct, reflection and service.
   every person, with parents, is also what a tax-farmer and a recruiting officer want.
 - **No rite at all.** The faith offers a dying person a case to consider. Most of its
   families send for a mourner from the Cold Current, and are a little ashamed.
-- **Who is in.** Whoever studies in a house and takes its examination, of any birth: the
+- **Examined in.** Whoever studies in a house and takes its examination, of any birth: the
   one faith of the east a cordless person can enter as an equal. One leaves by ceasing to
   come.
 

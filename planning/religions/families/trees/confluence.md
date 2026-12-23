@@ -358,7 +358,7 @@ god-murder.
 - **The assembly** must give the *Khēwanri Tsips*, and has not voted. It is the largest political
   question in the north.
 
-### What runs under the weddings
+### Clearings and gifts
 
 - **The genealogists take gifts.** No two people may marry until the gods of their rivers
   are cleared as fit to be kin. A clearing can take a year or a week, and everyone knows
@@ -373,7 +373,7 @@ god-murder.
   the last such parting.
 - **Hereditary priests, hereditary tenants.** A temple-city owns the land its river waters.
   The people on it are the god's, which in practice means the priest's.
-- **Who is in.** A person is of a river by pouring their house jar into it, at birth or
+- **Poured in.** A person is of a river by pouring their house jar into it, at birth or
   later. Settlers pour in within a year or are not sold grain. A person may be of only
   one river, and changing is called a drowning.
 
@@ -531,9 +531,9 @@ count. Seven centuries of intermarriage with the Nahkhē
 on *Kunader*. Art: downstream genealogies drawn into one circle; *Uzhisota* architecture; formal
 debate; salt-glazed pottery.
 
-### What the salt stings
+### A closed circle
 
-- **A closed people.** The faith teaches that all lineages meet. Its households, founded
+- **Shut kin.** The faith teaches that all lineages meet. Its households, founded
   on forbidden matches, can marry only each other, and after seven centuries they are as
   shut a kin as any river's.
 - **The sickly matches.** The old taboo warned of weak children, and some are born. They
@@ -547,7 +547,7 @@ debate; salt-glazed pottery.
   by the sack.
 - **Marrying out of spite.** Half the faithful came in to marry someone forbidden. Some
   of those matches were forbidden for reasons, and the halls ask no questions.
-- **Who is in.** Whoever closes the tattoo. It cannot be opened again, and a person who
+- **The mark stays.** Whoever closes the tattoo. It cannot be opened again, and a person who
   goes back to the river is known at any bathing place.
 
 ### True layer
@@ -709,7 +709,7 @@ shunning, *Dokh Sēm* bans, *Dokhri Imël* riots; open *Paswan* life is hard in 
 not a lie, only a habit"). Art and learning: the *Tsukhjitska*, the ***retar*** as an essay form, fountain
 and cistern architecture.
 
-### What the cup leaves out
+### The lodge after supper
 
 - **Free wells are not free.** The lodge builds the well and the street pays to keep it:
   rope, lining, a keeper's wage. A street that falls behind is not cut off. It is visited
@@ -723,7 +723,7 @@ and cistern architecture.
   have funds, for members in good standing.
 - **Contempt.** The teaching says gods are habits. The tone, in a lodge after supper, is
   that believers are children, and their neighbours have heard it through the wall.
-- **Who is in.** Anyone proposed by two members who digs for a year. The unfinished tattoo
+- **Dug in.** Anyone proposed by two members who digs for a year. The unfinished tattoo
   marks the day. Leaving is done by finishing it, and a tattooist near any old lodge has
   done a few.
 

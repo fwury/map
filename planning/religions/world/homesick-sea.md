@@ -200,9 +200,9 @@ Every family holds a house on *Wōnkunader*.
 Prayers, the *Wōnjits* and *Līts* are in ***Wōnchiw*** (the home speech), an old form of the
 people's own language. It is held to be the tongue of *Wōnkunader*.
 
-### What the map does to people
+### Houses there, hovels here
 
-- **Houses there, hovels here.** A family may hold a fine house by the harbour on *Hanë
+- **Two addresses.** A family may hold a fine house by the harbour on *Hanë
   Wōnjits* and live eight to a room of melting salt. Its standing follows the first.
 - **The houseless.** Some families hold no house on the far coast: bastard lines,
   foundlings, debtors who sold. They cannot marry, since they are of no village, and they
@@ -214,7 +214,7 @@ people's own language. It is held to be the tongue of *Wōnkunader*.
   Lenders in the largest town now hold a tenth of a coast they also have never seen.
 - **Nothing is mended.** To build in stone is to be staying. Roofs fall in each wet year,
   and children die under them.
-- **Coming in.** A stranger cannot be born to a house but can buy one, and with it a
+- **Buying a village.** A stranger cannot be born to a house but can buy one, and with it a
   village, kin and a marriage rule. It has been done perhaps forty times, mostly by salt
   traders who gave up asking to buy the salt.
 
