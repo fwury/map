@@ -88,6 +88,28 @@ cult growing as the eclipse nears; every faith wrong about the enemy except the 
 Polity 26's oracle federation, Polity 34's temple realm. Self-names ***Garhol*** (the Rain-Kin) and
 ***Holwan*** (the Kinship); "*Sukdan*" is the outsiders' name.
 
+### An ordinary day
+
+*Sukdan* has no daily or weekly rite. Its time is the sky's. What its people do every day
+is watch.
+
+- **Stepping out at dusk.** Before the evening meal someone of the house goes outside
+  and looks: which moon is up, how high, and what the tide is doing. They come in and
+  say so. It is the nearest thing to a household prayer.
+- **The Other's count.** *Danin*'s twelve days are marked on the doorpost with a peg,
+  as one keeps track of an enemy's movements. The days are never named for it.
+- **Under *Danin*** people do not begin a journey, sign, propose or plant. Under the
+  Greater Moon alone they do all four.
+- **Fish by tide.** Market fish are sold labelled by the tide they were caught on, and
+  a careful cook asks. *Danri Dakh*, the enemy's catch, is not eaten.
+- **The mirror.** A small bronze mirror is worn at the neck, face inward on ordinary
+  days.
+- **Rain is company.** A jar stands out in the yard for it in the season. When the
+  first drops fall people stop talking and go to the door.
+- **The wall.** In the dry season every household gives days to the *kunatal* (sea
+  wall), and children carry clay. Walking on the wall, one touches it.
+- **Speech.** *We hold the land for her* is said over any hard, shared work.
+
 ### History
 
 | When | What happened |
@@ -262,6 +284,27 @@ reliefs; eclipse drums; rain-songs.
 edge of Fallen empire 4's ruined heartland). Self-name ***Halikap*** (the Edge; the line no god
 may cross); "*Okhtsot*" is the outsiders' name, above all the *Garhol*'s.
 
+### An ordinary day
+
+- **The day has a god,** one of the hundred in their fixed round, and never the same
+  one two days running. People wake knowing whose day it is, as others know the day
+  of the week.
+- ***Hali* (the measure).** Once in the day, without stopping work: one level
+  spoonful of grain, one cup of water and one sentence, to the day's god and to no
+  other. The spoon is the temple-stamped *jetar halitsot*, and each adult has their
+  own.
+- **No more than that.** A second sentence is a fault. So is lingering at a shrine,
+  or naming a god that is not the day's. Devotion is kept short as other peoples
+  keep their tempers.
+- **One's own day-god,** the god of the day one was born on, is loved and may not
+  be favoured. Most people slip it a word out of turn, quietly, and know they
+  should not.
+- **Nobody eats to fullness.** Something is left on every plate: *Harri Hali*, the
+  god's share, which goes to the poor.
+- **Plain cloth, plain speech.** Undyed clothes, no ornament, nothing praised too
+  warmly. Enthusiasm is what the faith is afraid of.
+- **The knife** at a priest's belt is never drawn. Children are told what it is for.
+
 ### History
 
 | When | What happened |
@@ -412,6 +455,25 @@ Hufaka*** (Round screens), calligraphy of *Halika*.
 **About 8M adherents:** fishing villages of the southwest coast and tidal flats, a hidden minority
 in the coastal cities, and open communities in Polity 9. Self-names ***Mukhol*** (the Night-Kin);
 their god ***Nalar*** (the Beloved) or ***Hurtsi*** (the Small Lamp; never *Sukdan*'s names).
+
+### An ordinary day
+
+- **The day has a mood,** from *Danin*'s twelve-day round, and people keep it. In the
+  days of longing they write letters and visit nobody. In the days of first meeting
+  they make introductions. At the half moon they have out their quarrels and end
+  them. At the full they feast. In the waning they sit with the old.
+- **The lamp.** At the new *Danin* a small lamp is set in a seaward window. In
+  countries where the faith is hunted it is a lamp like any other, in a window that
+  happens to face the sea.
+- **The hook.** An *okhkheli*, a crescent fish-hook on a cord, is worn under the
+  shirt and touched when the Lesser Moon is first seen in the evening.
+- **Looking up.** One looks for it every night, and says nothing if others are by.
+- **The greeting** between members is *Hanë nērka!* (good tides), which passes for a
+  fisher's ordinary wish.
+- **Fish from its tide** are eaten gladly, and shared. In a village of *Sukdan* this
+  is done at home with the door shut.
+- **Every twelfth night** the boats go out on the spring tide, and the catch is
+  eaten together on the shore.
 
 ### History
 

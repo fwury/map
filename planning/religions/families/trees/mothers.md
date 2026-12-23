@@ -91,6 +91,26 @@ What the daughters believe about her:
 **About 105M believers**, and many rites are kept by people of other faiths too. Believers call it
 *Ruzhi* ("the Cord").
 
+## An ordinary day
+
+- **Waking.** One touches the cord and names one ancestor, a different one each day,
+  moving a knot along. In a year every name on the cord has been said.
+- **The niche.** Every house has a *chenatër* (mother-niche) with a bowl. The first
+  spoonful of every meal goes into the bowl before anyone eats, and whoever serves
+  says *eat, mother*.
+- **Eat from your own store first.** Bought food is for when the house's own has run
+  out, and a guest is fed from the house's own jar as a mark of welcome.
+- **The cord is handled all day:** fingered while thinking, shown to settle who is
+  kin to whom, held when swearing. A fray in it is mended the same evening.
+- **Names come round.** Every child bears a name from the cord, so a grandmother
+  calls a toddler by her own mother's name, and speaks to her accordingly.
+- **Bread is not thrown away.** Stale bread goes back to the temple, or to the hens.
+- **At night** a lamp is lit at the niche, and the children recite their
+  *holkhilatsi* (short line): *I am Teshi, of Moro, of Aun…* The youngest goes
+  first, and is helped.
+- **About every twelfth day,** at the new Lesser Moon, the eldest recites the whole
+  descent while the children follow it on the cords with their fingers.
+
 ## History
 
 | When | What happened |
@@ -342,6 +362,23 @@ minority among green-half nobles close to the crown. Believers call themselves *
 follow"). It is a daughter religion: steppe conquerors took *Orufira*'s cult over from the
 people they conquered.
 
+## An ordinary day
+
+- **Facing it.** On waking, one turns towards wherever the *Hurizëta* now stands.
+  Every town posts its position, and children run to read the board before
+  breakfast.
+- **The little tent.** A felt *hurizëtatsi* (tent-shrine) hangs from a beam in every
+  house, with a lock of horsehair. It is never set on the ground. Passing under it,
+  one reaches up and sets it swinging.
+- **Nothing is fixed down.** Furniture is light, chests have handles, and a house is
+  kept so that it could be packed in a day. Twice a year it is.
+- **Hay at dusk.** A handful of violet hay is put out by the door for the
+  Night-Herd, and taken in, untouched or not, at dawn.
+- **Stepping out.** People walk a few paces from the door each evening and back,
+  *so as not to have stood still all day*.
+- **The board** is the day's news: where it is, where it goes next, and how many
+  days until the nearest halt.
+
 ## History
 
 | When | What happened |
@@ -465,6 +502,25 @@ the other's cord a copy.
 
 **About 12M believers** (about 8M humans and 4M Nahkhē), on the south and east coasts: around *Dū Dō* just south of Nuhmise, and in Nuhmise's Nahkhē ports. The family's only religion of
 two species. Believers call themselves *Hirtsirnwë* ("the Warmers", "those who make warm").
+
+## An ordinary day
+
+These are customs, and the faith itself says they are not worship.
+
+- **The shore-lamp.** A *kunahur* is lit at dusk on the seaward side of the house and
+  burns all night. Trimming it is the last task of the day.
+- **The cold dive.** Nahkhē of the faith go into the sea at dawn, the *yaknah*,
+  *until they feel what she felt*, and come out without speaking.
+- **Nothing is eaten cold.** Bread is warmed, water is taken warm, and a cold plate
+  is not set before anyone.
+- **Warmth is given.** A person who looks cold is offered a shawl or a hot cup
+  before a greeting. In winter any cold person may walk into the house of a
+  *Hirtsirnu* without knocking.
+- **The pair.** Each human household has a Nahkhē household it is paired with, and
+  the reverse. Something passes between them most days: fish, fuel, a child sent
+  with soup.
+- **About every sixth day,** at the spring tide, the neighbourhood meets at high
+  water in a plain hall facing the sea.
 
 ## History
 
@@ -598,6 +654,22 @@ two species. Believers call themselves *Hirtsirnwë* ("the Warmers", "those who 
 **About 15M adherents**, mostly urban: officials, physicians and teachers. They dominate the civil
 service of Polity 18 and parts of Nuhmise's. They call themselves *Sotadopnwë* ("those who take in").
 **Non-theistic**: they neither worship nor deny the gods. They call their tradition ***Sangk*** (the Conduct), a way of life, and bristle at being called a religion.
+
+## An ordinary day
+
+There is no worship. The day's practice is conduct.
+
+- **The extra bowl.** One bowl more than is needed is cooked at every meal,
+  *Nuzuri Ips*. If nobody comes, it is carried to someone.
+- **The stranger's name.** Each day a person learns the name of one person they did
+  not know, and says it before sleep.
+- **The evening reckoning.** In silence, before bed: whom did I take in today, and
+  whom did I turn away?
+- **The door.** A knock is answered by whoever is nearest, at any hour. Children are
+  taught to say *come in* before *who is it?*
+- **Through the terms,** several evenings are given to the *Jilatsi*, the study
+  circle, where a passage is argued against a real case from somebody's week.
+- **Once a month** a day is worked in a *dopsota* (house of taking-in).
 
 ## History
 

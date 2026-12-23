@@ -105,6 +105,28 @@ lineage records prized by the academies.
 *Hapkari Khēwan* ("people of the Waters"), who usually name their river first (*Na Lampikri
 Ortsu*, "I am of the Crane River").
 
+### An ordinary day
+
+- ***Ukhap* (the morning pour).** At dawn someone of the house pours a cup of house
+  water on the *hufatal* (threshold stone) and says the lineage, name by name, as far
+  back as they have it. Children learn the list by hearing it every morning of their
+  lives.
+- ***Kaphap* (the first drop).** Before drinking, anywhere, one tips a drop back: into
+  the jar, the stream or the ground.
+- **House water.** Each house keeps its own jar, filled from its own river and never
+  let run dry. Guests are given water from it on arriving. A bride's first act in a
+  new house is to drink from its jar.
+- **No fish from one's own river.** The fish sold in a valley's market come from the
+  next valley, and everybody knows whose river is on the table.
+- **Which water.** People notice where water comes from, and say so: *this is
+  upstream water*, *this is the east branch*. Mixing two waters carelessly is bad
+  manners, and mixing them on purpose is a rite.
+- **The tattoo.** The *holjetar*, a branching river on the forearm, is shown when
+  greeting a stranger, forearm to forearm, and each reads the other's descent.
+- **Crossing a river,** one wets the fingers and touches the brow.
+- **At each new and full Greater Moon** a jug of house water is carried to the
+  temple basin and a jug of temple water brought home, which goes into the jar.
+
 ### History
 
 | When | What happened |
@@ -375,6 +397,24 @@ the children of mixed rivers. (Revised 2026-12-22: it was first drawn as an urba
 faith.) Self-names: **the *Uzhiwan*** (the Salt;
 the people) and ***Kham*** (the Mouth; the faith).
 
+### An ordinary day
+
+- ***Chiwdë Uzhi* (salt on the tongue).** On waking, a grain of sea salt from the
+  *uzhipumi* (salt pouch) at the neck: *I taste where I am going.*
+- **The pouch** is touched in passing through the day, and refilled from salt that
+  has truly come from the coast. Carrying it inland is the merchants' pious trade,
+  and people know which caravan theirs came with.
+- **Any river's fish is eaten,** one's own included, at an open table. In a mixed
+  street this is noticed daily.
+- **Married people stay under one roof,** in every season, including the days when
+  their neighbours' marriages are parted.
+- **A pinch of salt goes into the house water,** and into any water given to a
+  guest of the faith.
+- **The ring.** The closed circle at the wrist end of the tattoo is what strangers
+  look for, and members greet by touching wrists.
+- **At the dark of the Greater Moon** the members pour their house water into one
+  salted basin and sit until it is still.
+
 ### History
 
 | When | What happened |
@@ -500,6 +540,25 @@ with a teaching. Non-theistic: the gods are real, made by people, and owed nothi
 
 _Revised 2026-12-22: first drawn as a circle of scholars. The world keeps one scholarly
 non-theistic school (the *Orufirari Milā*, the Exemplars, "the Grandmother's learners"); the *Paswan* is a craft lodge._
+
+### An ordinary day
+
+The *Paswan* hold that they have no rites, only habits. These are the habits.
+
+- ***Dan Ukhap* (the street pour).** The morning cup is still poured, out of
+  habit, but into the street's cistern or onto a neighbour's plants.
+- **Water is looked at.** Before drinking from an unfamiliar source a person
+  holds the cup to the light. They boil it for children and the sick, and say
+  why.
+- **The record.** Births, deaths, weddings, floods and prices are written into
+  the household's *Tsukhjits* on the day, in a plain hand.
+- **No god in the house.** There is no shrine, no corner and no jar that may not
+  be emptied. A visitor of *Ornod* finds the room strangely bare.
+- **The cistern** is the street's business. Whoever passes checks the cover,
+  and the street meets at it when there is something to decide.
+- **Food has no rules.** *Water is water.*
+- **The unfinished tattoo** on the forearm is not hidden, and is not explained
+  unless someone asks.
 
 ### History
 

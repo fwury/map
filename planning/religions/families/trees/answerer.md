@@ -88,6 +88,28 @@ decided in `decisions-religions.md`).
 country of northwest Ēkudō, with scattered courts in cities across Ēkudō and Bēsadō wherever
 Lamhankhē have settled. Adherents call their religion simply *Khils* (the Hearing).
 
+### An ordinary day
+
+- ***Hapkhirs* (the water-word).** At dawn each person says one true thing about
+  yesterday over a bowl of still water, and pours the water on the ground. It is an
+  account, not a confession: *I sold the grey ewe too cheap* will do. Households say
+  theirs in turn, youngest first, and nobody comments.
+- **The bowl** stands by the door all day, refilled, and is not drunk from. A person
+  about to say something that matters goes and stands by it.
+- **Faces are uncovered to speak in earnest.** A hat is taken off, a veil put back.
+  Talk with the face covered is understood not to count.
+- **Witnesses for small things.** A loan of flour, a promise to a child, the price of
+  a mended shoe: someone is called to hear it. *Heard?* *Heard.* is the commonest
+  exchange in a street.
+- **Children may lie.** Before *Hapyims* (the Swearing) a lie is not perjury, and
+  children are allowed, even encouraged, to tell tall stories. Adults envy them a
+  little.
+- **Quarrels are kept for the court.** One does not shout in the street. One says *I
+  will bring it*, and on market day the basin court sits by its water and the whole
+  market is the jury.
+- **The court's water** is passed with a lowered voice, and never drunk from or washed
+  in.
+
 ### History
 
 | When | What happened |
@@ -263,6 +285,28 @@ empire 3's old capital, and south down the river plains into central and southwe
 spread with farming settlers. Adherents call themselves ***Yamarë*** and their faith
 ***Yamarëri Yims*** (the Oath).
 
+### An ordinary day
+
+- ***Ukyims* (the waking oath).** On rising, over a basin of still water: *I am sworn.
+  Let my words today be evidence.* Then the face is washed in that water.
+- **The jar.** Every household has a *rukhtalri pumi*. For each lie told, or truth
+  held back, a person drops in a *rukhtal* (lie-stone), alone, without saying what it
+  was for. One hears the click from the next room. At the dark of the Greater Moon
+  the jar is emptied into running water.
+- **The table oath.** Every meal begins with *Ipsëyims*: the host swears that the
+  food is what it is said to be, and that none of it was offered to another god.
+- **Plain speech.** Flattery is a small lie, and people of the faith are blunt. A
+  price is named once and not haggled over. *How are you?* is answered truthfully, at
+  length if need be.
+- **The collar.** The plain white *Pas Kēl* (the clean throat) is put on fresh each
+  morning.
+- **The fifth day** is *Khimskhirs* (the Reading), in the hall with the pool. Shops
+  shut for the morning, and a town of the faith is known by its five-day rhythm.
+- **Other gods are not named,** even in cursing. A neighbour's shrine is passed with
+  the eyes down.
+- **Children** take *Selyims* at about twelve. Before it, a parent answers for a
+  child's word.
+
 ### History
 
 | When | What happened |
@@ -434,6 +478,28 @@ power was called and the dead answered, by name, in the hearing of a crowd.
 northwest highlands, minorities in the Red Cities, and a few hundred thousand humans of Fallen
 empire 3's old noble houses. Adherents call themselves ***Yimstsapnwë*** (the Loyal) and their god
 ***Dek*** (*Aru Dek*, "Old Horn", among family).
+
+### An ordinary day
+
+- **The horn.** Eight times in the daylight the *Tsukhdek* (hour-horn) is blown,
+  *so he is not alone*. Everyone within hearing turns for a moment towards the
+  mountain, and then goes on. The day is measured by it: *I will come at the third
+  horn.*
+- ***Lomnuri Ips* (the sleeper's share).** A portion of every meal is set aside in a
+  bowl of its own. At day's end the eldest lifts the stone by the hearth and buries
+  the day's share in the *ipstsit* (share-pit).
+- **Nobody goes hungry on purpose.** There is no fasting, ever. A guest's plate is
+  refilled before it is empty, and to refuse food is close to an insult. Waste is the
+  sin, and bread is not thrown away.
+- **Rings.** The *dekkolka* (horn-rings) are polished in the morning, as others comb
+  their hair. They show clan, marriage and deeds, and are read at a glance.
+- **Facing the mountain.** Benches by the door face it. The old sit there in the
+  evening.
+- **Evidence.** People note down, or have noted, anything that bears on the case
+  that he was not heard: a dream, a saying, an old man's memory. The best is put
+  forward at the yearly Addition.
+- **At each new Greater Moon** the household goes to the *dektër* (horn-hall) for
+  the reading, and shouts the ending with everyone else.
 
 ### History
 

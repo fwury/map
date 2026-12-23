@@ -218,3 +218,11 @@ Applied: every religion file now opens with **An ordinary day** before the telli
 water, food, work, speech, children, sickness, dusk. Done for the Coil, Winter, the Well, the Ground
 and the Storm's Own on the same day. Design order from now on: the day, then the year and the life,
 then the telling and the theology, then institutions and history.
+
+**Older religions reworked (2026-12-23, at the author's request).** "An ordinary day" now opens
+`world/` hands, shown, warm-house, holsel, wislakhu, path, siege, homesick-sea, and each of the
+thirteen religions in the four family trees (answerer, confluence, feud, mothers). Already opening
+with home practice and left as they were: becoming, river-road, unwritten, two-grounds, two-seasons;
+wraths-rim has "A day at the rim". Where a religion has no daily rite by design (*Holsël*,
+*Wīslakhu*, the Path, *Sukdan*, *Pas Hap*, the Exemplars), the section says so and gives the daily
+habits instead.
