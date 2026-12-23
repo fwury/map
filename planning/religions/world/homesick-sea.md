@@ -204,7 +204,7 @@ people's own language. It is held to be the tongue of *Wōnkunader*.
 
 - **Two addresses.** A family may hold a fine house by the harbour on *Hanë
   Wōnjits* and live eight to a room of melting salt. Its standing follows the first.
-- **The *sotanemar* (the houseless).** Some families hold no house on the far coast: bastard lines,
+- ***Sotanemarë* (the houseless).** Some families hold no house on the far coast: bastard lines,
   foundlings, debtors who sold. They cannot marry, since they are of no village, and they
   do the towns' carrying.
 - ***Wakhlīts* (remembering for hire).** A *līts* adds to a village and so to its prices. Elders have

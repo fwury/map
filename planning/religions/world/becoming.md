@@ -150,7 +150,7 @@ A faith that forbids keeping has made its people expert at it.
 - **Grief on a clock.** A widow still weeping after the fruit is told that she is keeping.
   Neighbours come to finish her husband's things for her. Most people learn to mourn where
   nobody sees.
-- **The *tē cherar* (the unmended).** *Do not mend past mending* is hard on the old and the lame. A person who
+- ***Tē Cherarë* (the unmended).** *Do not mend past mending* is hard on the old and the lame. A person who
   can no longer work is fed, and is spoken of as already on the way.
 - **Burnings.** The river towns burn *berpumika* when they find them, and the houses round
   them. This has been the faith's one persecution, for four thousand years, of the caste

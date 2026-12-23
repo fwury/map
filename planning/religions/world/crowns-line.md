@@ -176,7 +176,7 @@ difficult elder.
   dead are let down carelessly.
 - **Fall inquiries** find for the stronger family. A Crown-listener reads the fallen limbs, and
   she lives on someone's deck.
-- **Town vows.** In the crown towns a *lēn* may be tied for a season's contract and untied
+- ***Bēnlēnka* (town vows).** In the crown towns a *lēn* may be tied for a season's contract and untied
   with a fee. Deep-jungle people do not count these as vows, or the people who tie them as
   quite grown.
 
@@ -201,13 +201,13 @@ difficult elder.
    generation.
 5. ***Dū Mul Dō*** (the floor falls quiet; 2,500 to 2,000 years ago). The calls grow rare. The
    night of that name is first kept about 2,300 years ago.
-6. ***Lēnokh* (the cutting of lines)** (about 1,700 years ago). A teacher among the bridge people said
+6. ***Lēnokhri Lām*** (the cutting of lines; about 1,700 years ago). A teacher among the bridge people said
    that one who holds a falling partner and is pulled down has thrown away a second life,
    and that a line should be cut. Whole districts followed for two generations. Falls
    killed fewer, and nobody would climb with anybody. It was given up. A knife is still
    not carried on a climb.
 7. ***Alakapbēnkari Lām*** (the towns; from about 1,200 years ago).
-8. ***Mulsopnwëri Tsō* (the handlers' strike)** (about 450 years ago). The *Mulsopnwë* of one district stopped
+8. ***Mulsopnwëri Tsō*** (the handlers' strike; about 450 years ago). The *Mulsopnwë* of one district stopped
    work for a season after a child of theirs was stoned for touching a deck rail. The dead
    lay on the decks. The lineages gave way, and the handlers have had a fixed share of every
    harvest since.

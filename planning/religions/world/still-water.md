@@ -241,7 +241,7 @@ There are no priests and nothing is written.
 
 ## What a house would rather not say
 
-- **Whose dead.** A house belongs to the faith through the dead it breathes for, and to no
+- ***Piri hararë?* (Whose dead?)** A house belongs to the faith through the dead it breathes for, and to no
   other test. A servant, a lodger or a human in-law whose dead are breathed on the family
   water is of the house. One whose dead are refused is not, whatever their blood. The
   refusal of a daughter-in-law's mother is the commonest cause of a household breaking up.
@@ -253,7 +253,7 @@ There are no priests and nothing is written.
 - **Seeing nothing.** Many of the old see very little on the water and say they see their
   mothers. Nobody presses them. A grandparent who admits to an empty pool frightens the
   children.
-- **The *tē hantsefar* (the unbreathed) poor.** A day-labourer's dead fade in two or three years, for want of
+- ***Tē Hantsefarë* (the unbreathed poor).** A day-labourer's dead fade in two or three years, for want of
   anyone with the hour to spare at dusk. Rich houses keep theirs for six generations. The
   length of the afterlife is the plainest measure of wealth in the country.
 - **Old feuds in the water.** A house breathes for those it loved. A dead person who was

@@ -251,7 +251,7 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
   hired hands and their children are raised by aunts.
 - **Nothing is owed to the dead,** so graves are unmarked and unvisited. Converts find
   this the hardest thing, and most keep a stone somewhere and do not say.
-- **The *Nodar Kan* (the first knot).** A person joins by taking a cord and tying *Nodar Kan*
+- ***Nodar Kan* (the first knot).** A person joins by taking a cord and tying *Nodar Kan*
   before a witness. Leaving is the one ending the houses will not witness, since they hold
   there is nothing to be released from.
 

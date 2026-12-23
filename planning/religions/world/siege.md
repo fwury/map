@@ -248,7 +248,7 @@ are to hold the wall or to get the prisoners out.
 - **The *Dokhbēnka* (the dry villages).** Three days inland, a million believers have never seen the sea. Their
   stones go down by cart once a year, in the charge of one family, and they keep
   *Khilatsukh* facing a painted wall. Much of the cart's load is said to end in a ditch.
-- **The *dantsaptër* (the posts abroad).** A handful of households in a foreign port sink their stones in the
+- ***Dantsaptërka* (the posts abroad).** A handful of households in a foreign port sink their stones in the
   harbour. *Kaphol* has never ruled on whether a harbour counts.
 
 ## Short rations

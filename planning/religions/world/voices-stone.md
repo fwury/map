@@ -145,7 +145,7 @@ under.
   that the cliff shows it. They are the lawyers of the mountains.
 - **At *Lamkhul Galpumi*** the voice is given and the kin leave at once. Nobody waits for
   the answer, which comes when the ledge is empty. To have heard it is bad luck.
-- **On the sea cliffs** the surf takes most of what is given. A voice there is shouted, and
+- **On *Kunatsirkëka* (the sea cliffs)** the surf takes most of what is given. A voice there is shouted, and
   the sea people's dead all sound angry.
 - **At a family cliff** there is no custom but the family's own. Most giving in the world is
   done at these, by three or four people, in a few minutes, with nobody watching.
@@ -160,7 +160,7 @@ under.
   the mute, and infants. Their kin give *Uk lā?*, the first child's words, in a plain tone.
   Every cliff holds thousands of that one sentence, and it is what a cliff most often
   says back.
-- **Hired throats.** Giving needs a perfect copy, and many people cannot do it. Mimics
+- ***Kēlwakhnwë* (hired throats).** Giving needs a perfect copy, and many people cannot do it. Mimics
   travel the valleys and give for a fee, having heard the dead person for an afternoon or
   not at all. Families that hire one say nothing about it.
 - **Rehearsal.** The old practise their own voice with the kin who will give it, correcting
@@ -187,17 +187,17 @@ under.
 3. ***Tsirkkhorarkari Lām*** (the new words; from about 4,200 years ago).
 4. ***Dōwanri Lām*** (the humans; from about 3,900 years ago). Humans settle the valleys, hear
    voices from the heights and leave offerings at the foot. Human voices are never given.
-5. ***Tsirk Yapri Hirs* (the fall of the fourth)** (about 2,600 years ago). There were four great cliffs. An
+5. ***Tsirk Yapri Hirs*** (the fall of the fourth; about 2,600 years ago). There were four great cliffs. An
    earthquake brought one down in a night, with eighty thousand voices. Half its people
    moved to *Lamtsem*. The other half stayed, and still give to the rubble, which answers
    in pieces: a word here, half a laugh there. They are called *Tsukatalwan* (the scree people), and
    they will not hear that the voices are gone.
-6. ***Kosholka* (the orders)** (from about 1,800 years ago). Two fighting brotherhoods take a cliff each,
+6. ***Kosholkari Lām*** (the orders; from about 1,800 years ago). Two fighting brotherhoods take a cliff each,
    and give only their own.
 7. ***Mēlrukhnu*** (the forger; about 1,100 years ago). A *tsirktsapnu* at *Okhar Rān* is
    found to have spoken *tsirkkhorarka* from a hidden ledge for thirty years, for a prince's
    pay. He is thrown from the cliff. The rule of three witnesses dates from that night.
-8. **The plain word** (about 500 years ago). After a generation in which the unvoiced were
+8. ***Uk lāri Shim*** (the plain word; about 500 years ago). After a generation in which the unvoiced were
    simply left out, a keeper at *Lamtsem* ruled that they be given the first child's
    words. It was meant as a kindness to the kin.
 9. ***Taldopkari Lām*** (the quarries; the last century). Two lesser cliffs have been cut
@@ -241,7 +241,7 @@ under.
   the lost herd was what a mountain knows of its own slopes. It does not know the voices
   are not its own. It thinks it is them.
 - ***Dū Tsirkëka* are right.**
-- **The *Uk lāri Shim* (the plain word) has done something nobody intended.** The cliffs hold more copies of *Uk
+- ***Uk lāri Shim* has done something nobody intended.** The cliffs hold more copies of *Uk
   lā?* than of anything else. It is the sentence they know best, and it is becoming what
   they say when they speak for themselves.
 - **The fallen cliff's power did not die.** It was broken, and has been mending for 2,600

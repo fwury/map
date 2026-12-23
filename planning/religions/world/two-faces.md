@@ -144,7 +144,7 @@ of a birth or a death.
 - **Coming in.** Nobody is converted. But a foundling who changes is taken up by the nearest
   lineage without question, and a host spouse who has been told, and has kept it twenty
   years, may be brought to *Lū Mōsri Muk* in their own one shape and shown. There are a few
-  thousand such, and they are called *the trusted*.
+  thousand such, and they are called *Rānretnwë* (the trusted).
 
 ## Forms
 
@@ -179,7 +179,7 @@ country to country, and the other half bends to fit it.
 
 ## What is not said, even indoors
 
-- **The *tē tsutnu* (the single).** About one child in twelve never changes. They cannot sleep by the door,
+- ***Tē Tsutnwë* (the single).** About one child in twelve never changes. They cannot sleep by the door,
   cannot go to *Lū Mōsri Muk*, and cannot be shown. They are loved and are told nothing
   after the age of five. Most grow up to be *Rānnemarë*, and many of the hosts' most ardent
   converts are these.
@@ -233,19 +233,19 @@ frightened.
 
 1. ***Rānperar*** (the scattering; beyond memory). The lineages live among other peoples and
    gather openly, in *Dan Mōr*, at fixed seasons.
-2. **The fox shrines** (from about 6,000 years ago). Farmers of the settled lands begin leaving
-   offerings for the fox of the fields. The fox lineages, who know which fox it is, say
+2. ***Hūssipsëkari Lām*** (the fox shrines; from about 6,000 years ago). Farmers of the settled lands begin leaving
+   offerings at *hūssipsëka* (fox shrines) for the fox of the fields. The fox lineages, who know which fox it is, say
    nothing and eat the offerings.
 3. ***Gapkari Lām*** (the hunts; 3,000 to 2,000 years ago). Gatherings at fixed times are
    watched, and lineages are killed at them. *Rān Kan* is perfected. Regular rites are given
    up. Some lineages inform.
-4. **The quiet centuries** (2,000 to 1,500 years ago). No gatherings at all. Lineages lose
+4. ***Dūri Lām*** (the quiet centuries; 2,000 to 1,500 years ago). No gatherings at all. Lineages lose
    touch, and the *bēnpārnwë* begin, as a way of finding out who is left.
 5. ***Lū Mōsri Muk*** (from about 1,500 years ago). As one calendar spreads over the
    continent, the lineages take its added night for their own.
 6. ***Pas Ordakhri Nodar*** (the dolphin's wedding; about 1,000 years ago). The river lineages
    were horrified, and then glad.
-7. ***Lopokh* (the seal schism)** (about 700 years ago). The sea lineages declared that a Mother who is
+7. ***Lopokhri Lām*** (the seal schism; about 700 years ago). The sea lineages declared that a Mother who is
    worshipped by hosts is no longer a Mother, and that only *Hufari Lop* remained clean.
    Fox and river lineages have not been welcome in the sea caves since.
 8. ***Khumājitsri Tsut*** (the reform of the count; now). Some scholars' states have begun to

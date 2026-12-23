@@ -67,14 +67,14 @@ Each great wind has a body of stories, and people take sides among them as among
 relatives.
 
 - ***Dokhhūl*** was once two winds, a brother who brought true news and a brother who
-  brought false. The false one was caught and his road was taken from him. People say 
+  brought false. The false one, *Rukhhūl*, was caught and his road was taken from him. People say 
   *Dokhhūl* still has his brother's habits on some days, which is why a *Nēt Rō* is
   wanted.
 - ***Garpārnu*** is late every year, and every year the herds thin while she comes. The
   songs do not excuse her. She is loved as a mother is who was never there on time.
 - ***Hurhūl*** is the only wind that is asked for something. Before the grass is fired,
   the oldest herder stands facing him and tells him which pastures are his this year and
-  which are not. He keeps the bargain about two years in three.
+  which are not. He keeps *Hurhūlri Wakh* (the bargain) about two years in three.
 - ***Orhan*** is the youngest of the great winds. She has no road, and goes only as
   far as the bank. River people say that she stays because she loves them. Savanna people
   say that the others will not travel with her, because of what she carries.
@@ -165,7 +165,7 @@ first of *Tsuzawan*.
   valley has two or three of its own. a *nētreta* here is nothing special: the grandmothers do
   it.
 - **The *Ukdōka* (the eastern marches).** *Dokhhūl* arrives here first, and stale nowhere. The marches sell
-  his news westward: a runner carries a reading, sworn by two noses, to towns that will get
+  his news westward: a *nētpārnu* (a runner) carries a reading, sworn by two noses, to towns that will get
   the same wind a day later. It is a paid trade and an honest one.
 - **The *Hurralka* (the fire plains).** *Hurhūl*'s country. The bargaining with him is the year's great
   rite, and the herder who makes it is the nearest thing these people have to a chief.
@@ -217,12 +217,12 @@ first of *Tsuzawan*.
    about thirty winds to several hundred.
 6. ***Nētretāri Lām*** (the readers; from about 3,000 years ago). Kings take them as advisers.
 7. ***Tsuzawanri Lām*** (the Watch; from about 2,600 years ago).
-8. ***Rukharimël* (the false season)** (about 1,700 years ago). A college announced *Garpārnu*'s
+8. ***Rukharimël*** (the false season; about 1,700 years ago). A college announced *Garpārnu*'s
    first day eleven days early, to please a king who wanted his coronation feast on it. The
    herds were driven to wet-season pasture and a third of them died. The king was killed by
    his own trackers. Since then a *Hūlhēmri Imël* is called by whoever smells it, anywhere,
    and no college may proclaim one.
-9. ***Ortīs* (the river parting)** (about 1,100 years ago). River people stopped keeping the savanna's
+9. ***Ortīs*** (the river parting; about 1,100 years ago). River people stopped keeping the savanna's
    *Hūlhēmri Imëlka*, which do not reach them, and kept only the nights. There was no quarrel.
    The two simply ceased to attend each other's feasts.
 10. ***Nētri Lām*** (the smell; the last ninety years).

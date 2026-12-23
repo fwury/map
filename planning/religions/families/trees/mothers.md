@@ -653,14 +653,14 @@ These are customs, and the faith itself says they are not worship.
 ## Inherited guilt
 
 - **Born owing.** The faith began as penance for a killing, and a child of the
-  coast is *lēpseli* (born owing) it. The Reckoners keep lists of the killers' heirs, and people on
+  coast is born owing it, a *lēpseli*. The Reckoners keep lists of the killers' heirs, and people on
   those lists do not get boat-shares.
 - **Paid lamps.** Coastal states pay the lamp-keepers. Stewardships are elected, and the
   same houses are elected.
 - **The second gift.** The dying are walked into the empty country to leave nothing
   behind. Not all who are walked in asked. The old and the costly go sooner than the
   loved.
-- ***Wakhwurnu* (mourning for hire).** Their nurses and mourners sit with any faith's bereaved, for a
+- ***Wakhwurnwë* (mourners for hire).** Their nurses and mourners sit with any faith's bereaved, for a
   fee that the bereaved do not feel able to bargain over.
 - **The corpse-keepers** live in the one house in a country with no gods and no dead. They
   go there for life, and about one in five walks out into the flats within ten years.

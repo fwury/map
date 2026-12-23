@@ -80,20 +80,20 @@ clan will not marry into the clan of a mountain that once buried its pastures, u
 There are hundreds. These are the ones every clan has heard of. Each is a person with a
 history, and what is told of her differs from what is told of the next.
 
-- **The Anvil** (forge country). The greatest of the forge mountains. She is exacting and
+- ***Qasuntal* (the Anvil)** (forge country). The greatest of the forge mountains. She is exacting and
   proud of her smiths. She is said to take the best piece made on her slopes in each
   generation: it is carried up and thrown in, and no copy may be made. Three of the forge
   princes rule from her flank and each claims her first.
-- **The Daughter** (forge country). A cone that rose on *Qasuntal*'s (the Anvil's) shoulder eight hundred years
+- ***Hirseli* (the Daughter)** (forge country). A cone that rose on *Qasuntal*'s shoulder eight hundred years
   ago. She had no clan. Seven clans went up to give to her, and for forty years none
   was answered. Then one clan's floor stayed warm in midwinter, and the others went home.
   A new *Hiroru* chooses her grandchildren; nobody is born to her at first.
-- **The Sleeper** (the eastern arc). Quiet for four thousand years, and the most beloved. Her
+- ***Lomoru* (the Sleeper)** (the eastern arc). Quiet for four thousand years, and the most beloved. Her
   clans say she is not asleep but listening. They are the ones who give to wake her.
-- **The White One** (the mirror flat). The great pan. She does not sulk or brighten, and has no
+- ***Pasoru* (the White One)** (the mirror flat). The great pan. She does not sulk or brighten, and has no
   moods to read. She is the same at every hour except noon, when nobody can look at her.
   Her people say this is what age is.
-- **The Two Sisters** (the central arc). See the telling. Their quarrel is 2,100 years old and
+- ***Rō Ēkwë* (the Two Sisters)** (the central arc). See the telling. Their quarrel is 2,100 years old and
   their clans have fought four wars over it.
 - ***Sēwchena* (the Nurse)** (a spring in *Yak Mundō*). She kept eleven clans through the long cold, more
   than any mountain. She is small, and her grandchildren outnumber every volcano's.
@@ -190,7 +190,7 @@ be burned clean of a wrong.
 - **The *Hirhapdō* (the spring country).** Small households and many of them. Here the gift goes both ways:
   the old and the sick are laid in the *hirkutë* to be given back some of what they have
   given, and get up eased. A *hirorukhornu* is usually a woman and usually a bone-setter.
-- **The *Yak Mundō*.** A handful of springs and a winter half the year long. Whole villages give
+- ***Yak Mundō*.** A handful of springs and a winter half the year long. Whole villages give
   together for weeks. They have little else, and their songs are the longest.
 - **The towns.** A clan's members in a city pay one of their number to go home and give for
   all of them. Most have not seen her in years. This is where the *Hemhirwan* come from.
@@ -236,21 +236,21 @@ be burned clean of a wrong.
 5. ***Qasunpelkari Lām*** (the forges; from about 3,000 years ago). Smiths settle at the vents.
 6. ***Uzhiri Lām*** (the salt; from about 2,500 years ago). The pans are opened. Salt people
    begin to call them *Hirorwë*, and forge people begin to object.
-7. ***Sēmkhumā* (the Buried Year)** (about 2,100 years ago). One of *Rō Ēkwë* (the Two Sisters) erupted for a year and
+7. ***Sēmkhumāri Lām*** (the Buried Year; about 2,100 years ago). One of *Rō Ēkwë* erupted for a year and
    buried the other's pastures and eleven villages. Her *hirorukhornu* had said the season
    before that she was content. Since then a reading that proves wrong is paid for: the one
    who gave it stands every night of the next winter.
-8. **The one fire** (about 1,400 years ago). A teacher in *Hirhapdō* said that all the
-   *Hirorwë* are *Pumihur* (the one fire) under the ground, showing at many doors. It was the only attempt
+8. ***Pumihurri Lām*** (the one fire; about 1,400 years ago). A teacher in *Hirhapdō* said that all the
+   *Hirorwë* are *Pumihur*, one fire under the ground, showing at many doors. It was the only attempt
    to make one faith of the hundreds. Every clan heard it as an insult to its own, and the
    teacher was cast off by four mountains in one year. Scholars still find the idea
    interesting. No Hirkhē does.
 9. ***Henudōkari Lām*** (the principalities; 1,050 to 120 years ago). First *hirorukhornwë*
    become princes, and readings become politics.
-10. ***Uzhiri Kos* (the salt war)** (about 600 years ago). Forge princes forbade giving on the pans as
+10. ***Uzhiri Kosri Lām*** (the salt war; about 600 years ago). Forge princes forbade giving on the pans as
     worship of a servant. The caravans stopped carrying iron. It lasted nine years and
     ended without a ruling, and the question is still open.
-11. **The dying springs** (now). Seven have gone cold in one lifetime.
+11. ***Yaktsitkari Lām*** (the dying springs; now). Seven have gone cold in one lifetime.
 
 ## Who else keeps it, and what it is kept with
 
@@ -281,7 +281,7 @@ be burned clean of a wrong.
 - ***Yakgor* is warm again,** after twelve thousand years. The *Dan Hiroruwan* are deciding
   whether to go home. Their foster mountains, who have had their giving all that time, do
   not want them to.
-- **The *Lomoru*'s (the Sleeper's) floor has been warm at dawn** on mornings when nobody stood on it.
+- ***Lomoru*'s floor has been warm at dawn** on mornings when nobody stood on it.
 - **A forge prince** has had his own *hirorukhornu* cast off for a reading he disliked.
 
 ## The true layer
@@ -293,12 +293,12 @@ be burned clean of a wrong.
   hate each other: the *Koswatsika* are an accurate record of a real feud.
 - **The pans and most springs hold nothing of their own.** *Pasoru* (the White One) has no moods because
   there is nobody there. What her people meet on the slab is their own steadiness.
-- **The *Hirseli* (the Daughter) chose nobody.** One clan's floor lay over a new vent.
+- ***Hirseli* chose nobody.** One clan's floor lay over a new vent.
 - **A power does not make a spring hot.** Springs die because rock shifts. Seven in a lifetime
   is bad luck, and nothing more.
 - ***Yakgor* is not the Grandmother who died.** For twelve thousand years the orphans have
   kept one cold night a year on her floor. That attention, on dense ground, has at last
   gathered a power. It is new, it is made of their grief, and it does not know them as
   grandchildren. It is warm because it has just been born.
-- **The *Lomoru* is waking,** and her clans' giving is why.
+- ***Lomoru* is waking,** and her clans' giving is why.
 

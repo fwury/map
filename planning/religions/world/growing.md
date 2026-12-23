@@ -42,8 +42,8 @@ turns to pale stone.
   young, who have no stone yet, offer the bare forearm.
 - **Age is seen.** Nobody asks a Talkhē their age. It is read from how far the stone has
   spread: forearms, shins, scalp, and at last the face.
-- **Slow answers.** A question that matters is not answered the day it is asked. *I will set a
-  stone on it* means that the answer comes tomorrow at the earliest. Neighbouring peoples,
+- **Slow answers.** A question that matters is not answered the day it is asked. *Tal tsidë
+  hakanin* (I will set a stone on it) means that the answer comes tomorrow at the earliest. Neighbouring peoples,
   who live eighty years, find the Talkhē impossible to bargain with.
 - ***Mulbiks* (the dark visit).** At every dark of the Greater Moon the household walks to its oldest
   wall, where its dead are, and each touches the place of their own.
@@ -84,7 +84,7 @@ falls on dealing with them.
 - **A promise to the *Huryë* is kept to their grandchildren.** A Talkhē who borrowed from a human
   family repays whoever of that family is living. Human houses keep lists of what the
   Talkhē owe them as others keep land.
-- ***Hurihol* (quick kin).** A *huri* (one of the quick) person who sets the *imëltal* on a Talkhē wall for a year is taken as
+- ***Hurihol* (quick kin).** A *huri* (one of the quick) who sets the *imëltal* on a Talkhē wall for a year is taken as
   kin of that wall. Their descendants stay kin for as long as one of them comes back to
   set a stone in each generation. Some human families have kept this up for forty
   generations, and their dead may be laid in the *wārsips*.
@@ -155,13 +155,13 @@ matter was closed.
 - ***Nodarwārbēn* (the city of the joined walls)** (founded about 720 years ago) settles feuds by marriage, and
   is one continuous wall that has grown as a spiral. Its council of the *Dēltalë* has sat with
   nearly the same members for a century and a half.
-- **The *Wimtaldō*.** The kin here are single standing crystals, each tended by one family.
+- ***Wimtaldō*.** The kin here are single standing crystals, each tended by one family.
   A family's standing depends on the height of its crystal, and the *Wimtaltsapnwë* are far more
   given to rivalry than the wall-builders.
 - **The pinnacles.** the *Talkapwan* take in the hunted of every people. A quarter of those living
   in them are not Talkhē, and have been there for centuries.
 - **The *Wōntalpārnwë*.** Under two foreign states, families carry a home stone and water it. A
-  stone carried for six generations without going home is said to have forgotten its wall,
+  stone carried for six generations without going home is said to have forgotten its wall (*Tal wār lakōl*),
   and so have its people.
 
 ## What does not grow well
@@ -169,12 +169,12 @@ matter was closed.
 - **The rule of the very old.** the *Dēltalë* govern, the *Dēltalë* judge, and the *Dēltalë* find at
   *Pakhpumi*. A person of ninety is a youth and has no voice. Nothing changes within a human
   lifetime, and the young leave for the steppe.
-- **Unfinished walls.** A marriage that fails leaves a wall half grown. It may not be pulled
+- ***Tē Tsōar Wārka* (unfinished walls).** A marriage that fails leaves a wall half grown. It may not be pulled
   down and nobody will join it. Every city has streets of them, and the people who began
   them walk past daily.
 - **The childless.** Births are so few that a line can end with one death. A wall with no
-  living kin is closed: nobody may set a stone on it. A third of *Galwārbēn* (the oldest city) is closed
-  walls.
+  living kin is a *jēpwār* (a closed wall): nobody may set a stone on it. A third of *Galwārbēn* (the oldest city) is
+  *jēpwārka*.
 - ***Pakhritsëka* and land.** *Pakhpumi* is asked about boundaries, and the *Dēltalë* who lay their
   hands on the wall are themselves landholders.
 - **The *Talkapwan*'s price.** One who is taken into the stone may not leave without the *Dēltalë*'s
@@ -195,7 +195,7 @@ matter was closed.
 1. ***Oruwārkari Lām*** (the first walls; 40,000 to 25,000 years ago). The dead are first laid in *wārsipsëka*.
 2. ***Talpumiri Lām*** (the Sealing; about 19,800 years ago).
 3. ***Belarbēnkari Lām*** (the grown cities; from about 14,000 years ago).
-4. ***Wimtalri Kos* (the crystal quarrel)** (about 8,000 years ago). Northern families began to tend standing
+4. ***Wimtalri Kosri Lām*** (the crystal quarrel; about 8,000 years ago). Northern families began to tend standing
    crystals and to lay their dead at their feet, unsealed. The cities said that a body the
    stone does not close over has not been given back. The two have not shared a *wārtsō*
    since.
@@ -205,11 +205,11 @@ matter was closed.
    the only other people who understood.
 7. ***Dokhdōri Lām*** (the steppe empires; the last 3,000 years). Their scribes copy the *pakhritsëka*. Talkhē
    elders are kept at court as living memory, honoured, and not free to go.
-8. ***Okhar Gūp* (the cut hall)** (about 1,100 years ago). A city in a hurry, under siege, cut *beltal*
+8. ***Okhar Gūpri Lām*** (the cut hall; about 1,100 years ago). A city in a hurry, under siege, cut *beltal*
    to raise a wall in one season. The wall stood. The stone round it stopped growing, and
    has not grown since. The city was abandoned by its own people within a generation. It is
    the one sin with a monument.
-9. ***Selitīs* (the young walk out)** (about 400 years ago). Some thousands under a hundred years old
+9. ***Selitīsri Lām*** (the young walk out; about 400 years ago). Some thousands under a hundred years old
    left the cities for the steppe, saying they would not wait two centuries to be heard.
    Their descendants are the *Wōntalpārnwë*.
 10. ***Okhtërkari Lām*** (the quarries; the last century).

@@ -386,7 +386,7 @@ Household magic, which every clergy frowns on and every house keeps:
 - **The counters may open any cupboard.** They are lodged and fed wherever they go, and
   a household that feeds them badly finds its listing takes a month.
 - **A thing not listed is not kept.** A child whose birth fee was not paid has no entry.
-  Such people cannot inherit, marry before a clerk, or be buried with a place laid. The
+  Such people, *Khelannemarë* (the unlisted), cannot inherit, marry before a clerk, or be buried with a place laid. The
   cities hold perhaps two million of them.
 - **Nothing is thrown away.** Houses are full of things nobody may discard: a dead aunt's
   shoes, forty cracked bowls. The poor live among other people's mended goods.

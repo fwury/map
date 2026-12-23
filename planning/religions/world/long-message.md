@@ -203,10 +203,10 @@ them undignified.
    few generations. *Lam Khorar* is kept.
 4. ***Khamhalikari Lām*** (the counting; from about 3,500 years ago). Lines begin to keep *khamhalika*. Councils form.
 5. ***Chiwtsutnwëri Lām*** (the translators; from about 2,000 years ago). Partial readings appear, and disagree.
-6. ***Khamhalikari Tsukh* (the count of mouths)** (about 1,300 years ago). A council tried to fix every line's
+6. ***Khamhalikari Tsukh*** (the count of mouths; about 1,300 years ago). A council tried to fix every line's
    *khamhali* once and for all, by having each recited before all the others. It took eleven
    years. At the end, the two lowest lines were found to differ in forty places. Neither
-   yielded. The herd lines have had two versions since, called the grey and the dun after
+   yielded. The herd lines have had two versions since, called *Pasmulhol* (the grey) and *Tsukahol* (the dun) after
    the founders' horses, and each holds that the other's dead are nobody.
 7. ***Mērbēnkari Lām*** (the stations; the last thousand years). States hire Hittup *khorpārnwë*. *Lam Khorar* spreads
    along the relay roads.
@@ -239,7 +239,7 @@ them undignified.
   right: *The grass between the two waters is ours. We say it. We have said it from the first
   herd.*
 - **It has hardly changed.** The oldest lines match the court's own record almost word for
-  word. Nothing spoken has ever been carried so well. The grey and the dun differ in forty
+  word. Nothing spoken has ever been carried so well. *Pasmulhol* and *Tsukahol* differ in forty
   places because the original was given twice, on two days, and the god did not say it
   the same way both times. Both are exact.
 - ***Mēr* is a real power,** made by four thousand years of *khorpārnwë*. It is attentive and

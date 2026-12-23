@@ -457,7 +457,7 @@ Hufaka*** (Round screens), calligraphy of *Halika*.
 - ***Okhar Harri Dō* (a cut god's country).** When a cult is divided the land around its shrine goes
   strange for a generation: wells off, harvests thin. The cutters are paid before, and
   leave after.
-- ***Wakhharokhnu* (cutters for hire).** They are the state's chief export. They do not ask who the god was
+- ***Wakhharokhnwë* (cutters for hire).** They are the state's chief export. They do not ask who the god was
   to the people who fed it, and say that asking is the other trade's vanity.
 - **A spoon makes a member.** Whoever takes the oath of the measure and a stamped spoon. Foreigners take
   it to trade and keep it lightly. The born keep it or are reported.

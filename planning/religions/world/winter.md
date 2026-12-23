@@ -267,11 +267,11 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
 
 The faith's worst sin is the thing held back, and its institutions are full of it.
 
-- **The share is a tax.** In the temple state the tenth is measured by temple checkers and
+- **The share is a tax.** In the temple state the tenth is measured by temple *haliretnwë* (checkers) and
   carted to temple stores. In a hard spring the temple lends that grain back to the
   villages that gave it, and takes a ninth at harvest for the loan. Its priests say that
   she has been paid and that the grain is now the temple's.
-- **Checkers** are paid by the measure they find. A household can be found short, and can
+- ***Haliretnwë*** are paid by the measure they find. A household can be found short, and can
   be found whole for a gift.
 - **Claiming as bondage.** *Claim the unclaimed* brings every stray under a roof. A person
   named at a hearth may not leave it before the thaw, and owes it their winter's work. Great
@@ -503,7 +503,7 @@ Summer has no great observance. It is the time for work.
 - **Wages.** A hired hand in a town has no harvest and no store. The temple has ruled that
   a tenth of wages may be laid out in bought grain. *Dōlnwë* say she cannot
   be paid, only met.
-- **The *hurkhilanemar* (the unclaimed).** The towns fill with people no hearth has named. For the
+- ***Hurkhilanemarë* (the unclaimed).** The towns fill with people no hearth has named. For the
   first time there are thousands outside on the night.
 - **Easy winters.** The young in the west say that she has gone, or never was.
 - **The kings' lands.** A third of the best land in the east feeds eleven dead

@@ -275,7 +275,7 @@ it is kept with him: the one day the *Sotahol* grieves beside its god.
 
 ## Tokens out of place
 
-- **A grudge can be dressed as his.** A barn burned by a neighbour and a barn burned by a
+- **A grudge can be dressed as his,** with a *rukhar mōrokh* (a planted chip). A barn burned by a neighbour and a barn burned by a
   *Pakh* look the same, if a *mōrokh* is left. Marked ones are stolen, found and kept back
   for the purpose, and one changes hands for the price of a cow.
 - **The gate hears everything.** A *hāmtsapnu* knows what every household has asked for:

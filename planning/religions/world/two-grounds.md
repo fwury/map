@@ -136,7 +136,7 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
 ## Left at the cairns
 
 - **The old are left.** A person too weak for the road stays at a cairn with a month's
-  food. It is called *Durutsips* (being given to the road), and the cairn people bury them. Everyone
+  food. It is called *Durutsips* (being given to the road), and people say *Duruwë tsefar*. The *Gāttalsopnwë* bury them. Everyone
   knows which spring it will be for their own mother.
 - **The cairn people** keep the wells and the dead for every clan, marry only each other,
   and are paid in the animals that would not have lasted the road anyway.

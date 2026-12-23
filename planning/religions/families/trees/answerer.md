@@ -257,7 +257,7 @@ person lives on as their true words. So the question came quickly: can the dead 
 - **Askers cost money.** A hearing turns on how the question is framed, and the trained
   framers are the best-paid people in the northwest. A commoner has the right to be heard
   and, in practice, to be heard badly.
-- **The *tē jetar* (the unentered).** A birth must be sworn by two witnesses to be entered. Foundlings, and
+- ***Tē Jetarë* (the unentered).** A birth must be sworn by two witnesses to be entered. Foundlings, and
   the children of the unsworn, are in no roll and cannot bring a case.
 - **The Late.** People who never swear can lie for hire for life. They are also outside
   every protection, and a wrong done to one of them is no perjury and often no case.
@@ -678,14 +678,14 @@ empire 3's old noble houses. Adherents call themselves ***Yimstsapnwë*** (the L
   not, and the clans still argue over whether that was faith.
 - **Hospitality ruins the poor.** A guest's plate may never empty. A herder visited by a
   khan's party for three days may eat nothing for the rest of the winter.
-- ***Galkapdīms* (the Watch) is a levy.** A month on the ridge each year takes a man from his herd at the
+- ***Rettërka* is a levy.** A month on the ridge each year takes a man from his herd at the
   season the assembly chooses, and assemblies choose for their friends.
 - **The sawn.** Those who saw down their horns to pass among humans are cut off by their
   clans, and their horns are refused a place in the horn-house. Their children, born with
   horns, are taken back or not, as the clan decides.
 - **Additions for sale.** A family's standing rises when an ancestor's argument enters the
   great brief. The scholars who decide are fed well in the months before.
-- **The *ebtsirar* (the fed).** The faith is the horned people's own, and a human who buries a share and
+- ***Ebtsirarë* (the fed).** The faith is the horned people's own, and a human who buries a share and
   keeps the Hungry Day is welcomed, fed, and never quite counted. There are some thousands
   in the caravan cities, called by a word that means "the fed".
 

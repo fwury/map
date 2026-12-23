@@ -154,7 +154,7 @@ people could not finish, and they have not forgiven themselves.
 
 | Form | People | What marks it |
 |---|---|---|
-| ***Okhdōri Holka*** (the rift farmers and *Qasunpelholka* (the smith-clans)) | 36M | The faith in full, as above |
+| ***Okhdōri Holka*** (the rift farmers and smith-clans) | 36M | The faith in full, as above |
 | ***Wakhholbēnka*** (the guild towns and harbours) | 15M | Gods for ships, buildings and ventures. A ship-god is lit at the keel and let go at the breaking-up, and a famous one is mourned by a whole harbour. Human merchants hire *Pātnwë*. |
 | ***Dukhaknwë*** (the western builders) | 2M | Heirs of *Hanë Yīls*. They offer, now and then, to let go their neighbours' gods. This has caused riots. |
 | ***Tē Pātarë*** (the Unlit; the dust wanderers) | 3M | Nomads of the dry uplands. They light nothing, because they finish nothing. They come to lettings as guests, and it is they who carry the ashes away. |
@@ -222,14 +222,14 @@ In the towns the faith is also a business, and not a clean one.
    *Yēlnwë* become separate callings.
 4. ***Bēnharkari Lām*** (the resettlement; from about 4,300 years ago). *Bēnharë* and
    *khilakaptalka*.
-5. **The *tē yēlar* (the kept) Kingdom** (about 3,400 to 2,900 years ago). A line of rift kings lit a god for
+5. ***Tsapar Henudōri Lām*** (the Kept Kingdom; about 3,400 to 2,900 years ago). A line of rift kings lit a god for
    the kingdom itself and would not let it go at the founder's death. It sat for nine
    reigns. A college of *pātnwë* grew up to feed it and became rich. In the ninth reign the
    god began to draw the dark stone at every lot, for every question. The kingdom obeyed
    it into three lost wars and a famine. The last king's own children let it go and
    broke up the college. Two rules come from this: no office has a god, and those who
    light and let may form no body.
-6. ***Watsinemar Khumāka* (the years without song)** (about 2,300 years ago). A plague killed faster than songs could
+6. ***Watsinemar Khumākari Lām*** (the years without song; about 2,300 years ago). A plague killed faster than songs could
    be sung. Gods and people were let go in heaps, unsung. It is still the worst thing a
    Nukhkhē can imagine, and *unsung* is the strongest word of pity. The Short Count began
    then, among survivors who would never again risk a long song.
@@ -243,7 +243,7 @@ In the towns the faith is also a business, and not a clean one.
 ## Who else keeps it, and what it is kept with
 
 - **Not all Nukhkhē keep it.** About 3M in the lowland cities have gone over to the temple
-  faiths. The rifts call them *the kept*. Many still light a child's god and say nothing to
+  faiths. The rifts call them *Tē Yēlarë* (the kept). Many still light a child's god and say nothing to
   their priests.
 - **Humans who light.** Perhaps 2M humans in the harbour towns have had a god lit, most for a
   ship or a marriage. They are *ebtsirhol* (god-kin) like anyone. Some of their temples forbid it, and
@@ -280,7 +280,7 @@ In the towns the faith is also a business, and not a clean one.
 - ***Lam Hirs* happened,** much as told.
 - ***Hanë Yīls*** did nothing to the fallen god. It did quiet the small shrine-spirits that
   had been feeding on the ruin.
-- **The *Tsapar Henudō*'s god** was not wicked. It had been asked every question for three
+- ***Tsapar Henudō*'s god** was not wicked. It had been asked every question for three
   centuries by frightened people, and it had become their fear.
 - ***Hurdirnu* cannot be let go because its work is not done.** A harbour is used every day.
   The *Yēlnwë* failed three times for that reason and no other. It would go at once if the

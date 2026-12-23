@@ -375,7 +375,7 @@ god-murder.
   The people on it are the god's, which in practice means the priest's.
 - **Poured in.** A person is of a river by pouring their house jar into it, at birth or
   later. Settlers pour in within a year or are not sold grain. A person may be of only
-  one river, and changing is called a drowning.
+  one river, and changing is called *ornims* (a drowning).
 
 ### True layer
 

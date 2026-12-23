@@ -268,7 +268,7 @@ learning to read is conversion.
 - **Examined office is inherited office.** A copyist's child has paper, lamp oil and a
   tutor. In the examined state nine officials in ten are the children of officials, each
   chosen fairly.
-- **Sold readings.** Papers are bought, candidates are sat for, and a *yuna* in a poor
+- ***Wakhjitsniksëka* (sold readings).** Papers are bought, candidates are sat for, and a *yuna* in a poor
   town can be paid to remember a child's first sign as a luckier one.
 - **Other people's children.** The bench teaches every child to read, and teaches them in
   the signs' own tongue. In three countries the grandchildren of its pupils cannot speak
