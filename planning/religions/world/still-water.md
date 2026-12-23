@@ -239,6 +239,26 @@ There are no priests and nothing is written.
 - ***Holkhemwanka*** (pool leagues) form: societies that buy back drained pools, sue companies and dig new
   ones. They are the first thing all the forms have ever done together.
 
+## What a house would rather not say
+
+- **Whose dead.** A house belongs to the faith through the dead it breathes for, and to no
+  other test. A servant, a lodger or a human in-law whose dead are breathed on the family
+  water is of the house. One whose dead are refused is not, whatever their blood. The
+  refusal of a daughter-in-law's mother is the commonest cause of a household breaking up.
+- **Leased water.** In the delta cities a landlord owns the roof tank. A family behind with its
+  rent can be shut off the roof, and its dead go unbreathed. Landlords say it is rarely
+  done. Tenants say it is rarely needed.
+- **Films for sale.** A *khemreta*'s word settles an inheritance. They lie three afternoons in
+  a family's water, alone, and are fed by whichever heir is hosting.
+- **Seeing nothing.** Many of the old see very little on the water and say they see their
+  mothers. Nobody presses them. A grandparent who admits to an empty pool frightens the
+  children.
+- **The unbreathed poor.** A day-labourer's dead fade in two or three years, for want of
+  anyone with the hour to spare at dusk. Rich houses keep theirs for six generations. The
+  length of the afterlife is the plainest measure of wealth in the country.
+- **Old feuds in the water.** A house breathes for those it loved. A dead person who was
+  hated is sometimes quietly left off, and fades early, and nobody remarks on it.
+
 ## Movements
 
 - ***Khilakhornwë*** (the Callers) still breathe *Tē Soparë* and everyone since who died far from water. They
