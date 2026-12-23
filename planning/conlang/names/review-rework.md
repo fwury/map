@@ -163,3 +163,18 @@ Every listed term found a place. *ornims* goes in as the singular: a single chan
 **Names files corrected:**
 - `rework-names.md`: *Galkapdīms* is replaced by the existing *Rettërka*, and *Nēkdō* / *Yārdō* by the existing *Nēkwan* / *Yārwan*.
 - `shafts-names.md`: *ebtsir* (done earlier).
+
+## Spot-check after the fixes were applied
+
+Checked on 2026-12-23 against the branch after the religions session applied this review. The check covered every approved file in `world/` and the five family trees, for four things:
+- forms missing from the names files and the dictionary;
+- *-ëka* and *-vin* slips;
+- stray `\1` leftovers;
+- withdrawn forms (*Galkapdīms*, *Nēkdō*, *Yārdō*, *Eptsirnu*), and doubled glosses.
+
+Nothing is wrong. The only forms not found verbatim are regular ones:
+- *tsōnu yamkhirsëka*, a plural;
+- *Derdë bēnka* and *Hōpdë bēnka*, the approved standing pattern;
+- the two halves of the Siege's verse, given in siege-names.md as *Wēk nodardë, kaptal / hufa nikël*.
+
+The rework conversion is complete.
