@@ -1,6 +1,6 @@
 # The Coil That Holds
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-23). Outline A in
+**Status:** approved by the author on 2026-12-23. Outline A in
 `families/options/IDEAS-5.md`, chosen by the author. It replaces the rejected `world/estates.md`
 and the older `families/trees/coil.md`. Written from the myth outward, as the author asked after
 rejecting two drafts for being unmythic, wry and small-godded.
