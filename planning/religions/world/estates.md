@@ -1,6 +1,6 @@
 # The Estates
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-23). Outline approved in
+**Status:** REJECTED by the author on 2026-12-23 ("I don't like this one"). Reason not yet given. Outline approved in
 `families/options/IDEAS-4.md`. It fills the religion of *Gulyër*'s deltas, which had no outline,
 and salvages the four branches of the older draft `families/trees/coil.md`, which it replaces.
 
