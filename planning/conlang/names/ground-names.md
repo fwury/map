@@ -142,7 +142,7 @@ against all of `planning/conlang/names/*.md` and the dictionary, ordinary words 
 |---|---|---|---|
 | the Mother, under the Storm | ***Hilchena*** | | |
 | the rock of the Carriers | ***Wātdopnwëri Tal*** | the Carriers' stone | |
-| the strait of landings | ***Dōnikskari Tsikh*** | the strait of the askings | *tsikh* (strait) |
+| the strait of landings | ***Dōniksëkari Tsikh*** | the strait of the askings | *tsikh* (strait) |
 | the drowned grounds | ***Nā Hildōka*** | the deep grounds | |
 | the youngest island | ***Selihil*** | the child-island | No keeper, no name |
 
