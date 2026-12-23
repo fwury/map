@@ -263,6 +263,32 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
   kind of exact generosity: to give what is owed, fully, before being asked, and
   then to stop.
 
+## What is held back
+
+The faith's worst sin is the thing held back, and its institutions are full of it.
+
+- **The share is a tax.** In the temple state the tenth is measured by temple checkers and
+  carted to temple stores. In a hard spring the temple lends that grain back to the
+  villages that gave it, and takes a ninth at harvest for the loan. Its priests say that
+  she has been paid and that the grain is now the temple's.
+- **Checkers** are paid by the measure they find. A household can be found short, and can
+  be found whole for a gift.
+- **Claiming as bondage.** *Claim the unclaimed* brings every stray under a roof. A person
+  named at a hearth may not leave it before the thaw, and owes it their winter's work. Great
+  houses claim forty or fifty a year, in autumn, at the roadside, and release them in spring
+  with nothing.
+- **Registers for sale.** A *harkhilajits* is a list of names that compel. Copies are stolen,
+  sold and forged. A *harkhilanu* with a false register calls gods who do not come, and
+  bills for it.
+- **Fair-weather walkers.** For every *kumsulnu* on the ridge there are two in the market
+  towns in a thin shirt, taking alms, who go indoors at dusk.
+- **The dead kings' stewards** hold a third of the best land in the east for eleven
+  households of the dead, and live in them.
+- **Belonging is by the hearth.** Nobody is of the faith by birth or by belief. A person is
+  in it for as long as some hearth has said their name on the night. A child is named at
+  its parents'. A stranger is in the day they are claimed, and out again when no hearth
+  will have them.
+
 ## The quarrel: what does she want?
 
 - ***Halitsepnwë*** (the Keepers) hold to the letter. She wants *Sari Hali*. Lay it out, in full, in
@@ -474,10 +500,10 @@ Summer has no great observance. It is the time for work.
 
 ## What is breaking now
 
-- **Wages.** A mill hand has no harvest and no store. The temple has ruled that
+- **Wages.** A hired hand in a town has no harvest and no store. The temple has ruled that
   a tenth of wages may be laid out in bought grain. *Dōlnwë* say she cannot
   be paid, only met.
-- **The unclaimed.** Mill towns fill with people no hearth has named. For the
+- **The unclaimed.** The towns fill with people no hearth has named. For the
   first time there are thousands outside on the night.
 - **Easy winters.** The young in the west say that she has gone, or never was.
 - **The kings' lands.** A third of the best land in the east feeds eleven dead
@@ -514,7 +540,7 @@ Summer has no great observance. It is the time for work.
 - ***Yakbēn* happened.** A capital that knew its measure was short
   believed, to a person, that she would come through.
 - **the *Kumsulnwë* are right about the count.** She takes the form of what is
-  feared, and what people fear is loss. As mills empty the stores and the
+  feared, and what people fear is loss. As wages replace stores and the
   unclaimed fill the towns, the *duruka* go unfed and the *dōharë* thin.
   Each winter she is larger in proportion to them.
 - **The easy winters** are her drawing back to the ice, where the thinning at
