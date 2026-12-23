@@ -5,7 +5,7 @@ kept (`families/options/nonhuman-besado/hirkhe-option-B.md`, "the Mountains' Hou
 coordinator alone, from the day outward. English working names; Retachiw names follow approval.
 
 **One change from the outline.** The outline called the Hirkhē the mountains' *guests*. The
-Warm House (*Sotahur*) is already the religion of guest and host, so here the Hirkhē are the
+Warm House (*Hir Sota*) is already the religion of guest and host, so here the Hirkhē are the
 mountains' **grandchildren**. That is also nearer to what the outline's true layer says.
 
 **How it differs from its neighbours.** It has no fire god and no element. Every god is one
@@ -179,7 +179,7 @@ be burned clean of a wrong.
 
 - **The Nukhkhē** let their gods go. The Hirkhē find this unspeakable, and the Nukhkhē think the
   Hirkhē are feeding the dying. They are neighbours.
-- ***Sotahur*** honours the guest. A Hirkhē is nobody's guest on her own mountain.
+- ***Hir Sota*** honours the guest. A Hirkhē is nobody's guest on her own mountain.
 - **Human forge-faiths** worship the same mountains under other names.
 
 ## What is breaking now
