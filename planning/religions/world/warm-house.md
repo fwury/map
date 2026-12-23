@@ -157,7 +157,7 @@ It is made of seven strands that began at different times and still do not quite
 
 ### VII. Now (the last 50 years)
 
-Factories, foreign deeds, printing. See section 14.
+Factories, foreign deeds, printing. See section 15.
 
 ## 3. The branches
 

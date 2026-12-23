@@ -133,6 +133,23 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
   has been carried to the other.
 - There is nobody whose trade is the gods.
 
+## What the road leaves behind
+
+- **The old are left.** A person too weak for the road stays at a cairn with a month's
+  food. It is called being given to the road, and the cairn people bury them. Everyone
+  knows which spring it will be for their own mother.
+- **The cairn people** keep the wells and the dead for every clan, marry only each other,
+  and are paid in the animals that would not have lasted the road anyway.
+- **The seven summers.** A set of young men rides and raids until it is unsaddled. What it
+  raids are farmers' villages and weaker clans. Songs count the horses.
+- **Two sets of kin, two sets of dues.** A household owes its summer kin and its winter kin
+  both. A poor one is always behind with one of them, and may not move until it has paid.
+- **Hired carrying.** A settled man's bundle rides with a clan for a fee. The clans take the
+  fee, hang the bundle with the saddle-bags, and say among themselves what it is worth.
+- **Who is of the grass.** Whoever rides the road both ways with a bundle. Captives,
+  runaway farmers and hired herders have all become clansmen in two or three years, and
+  nobody asks after that. A clan's child who settles is counted out as quickly.
+
 ## What is right
 
 - ***Nemar tē dirk*** (do not arrive empty).

@@ -136,6 +136,24 @@ each claims to be the one that matters. Some of them:
 - **The *tē bekarë*** (the unwalked). A person who has not walked cannot head a household, witness a
   contract or be buried on the river side of the village.
 
+## Along the towpath
+
+- **The stage towns live off the walkers** and price accordingly. Water from the river is
+  free. A dry place to sleep within the bounds of a landing is not.
+- **Wax and jars** are sold only by the spring's priests. A jar costs a labourer two
+  months. A cracked jar on the road must be replaced at the nearest landing, at that
+  landing's price.
+- **Who dies walking.** The old, the pregnant and the poor, at the two mountain stages and
+  in the fever reach. The river's priests bury them and bill the village fund.
+- **Proxies cheat.** A carrier with six dead on a yoke has been known to empty five at the
+  first bend. Nobody can tell from the sea end.
+- **The unwalked** can head no household and witness no contract. In the far villages that
+  is half the women, since the lot is drawn among men.
+- **The banks.** A person is of the left bank or the right by birth, marries across, and
+  may be beaten on the wrong side on the wrong day.
+- **Who may walk.** Anyone. Foreigners walk every year and are counted to the bank they
+  set out from. A walked stranger outranks an unwalked native in any village on the river.
+
 ## Who is owed
 
 - ***Kaptsit*,** the Spring. She is a pool of very clear water under a stone kerb. She is not

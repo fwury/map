@@ -137,6 +137,24 @@ The gods of this country are many, local and mostly not human in origin.
   valleys are kin from then on and may not fight.
 - Marriages are arranged at the *Mukwakhtërka*, and confirmed on paper the next morning.
 
+## What the dark is used for
+
+- **Nothing said at night can be proved.** No record names a god, and so no record names
+  what was promised before one. Night bargains are broken by day, and the courts cannot
+  hear of them.
+- **A name is a hold.** Whoever carries a god's true name carries the valley's access to
+  it. Some carriers have priced a blessing. A few have refused a household for a
+  generation.
+- **A name can be let die.** A carrier who hates their valley need only pass the name to
+  no one. It has happened, and the valley learns of it at the funeral.
+- **The blank at the top.** Families with a founder-god cannot prove descent on paper.
+  Clerks know which families those are, and great houses have taken their land by suit.
+- **Clerks know what was left out.** The man who writes the minute decides what it omits,
+  and an omission cannot be appealed.
+- **Who is in.** Whoever is given a night name by a household is of it. Brides, bought
+  servants and foundlings are named in. A person who writes one down is out the same
+  night, whatever their birth.
+
 ## A life
 
 - **Birth.** The *khamkhila* on *Muk Teku*. The *jitskhila* at the registry within the month.
