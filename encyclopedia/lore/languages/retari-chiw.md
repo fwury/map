@@ -458,6 +458,7 @@ Proto-Retachiw forms are marked with an asterisk. "Anim." marks animate nouns; "
 | *ūm* | fear, dread | \**ʔuʔm* | |
 | *tām* | stair, step | \**taʔm* | Plural *tāmka* |
 | *wāt* | heart; the core of a place | \**waʔt* | Plural *wātka* |
+| *lēn* | climbing line, lifeline | \**leʔn* | Plural *lēnka* |
 | *qasun* | iron | (loan) | The oldest known loanword |
 
 ### Body
