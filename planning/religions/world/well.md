@@ -1,6 +1,6 @@
 # The Common Well
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-23). Outline 3 in
+**Status:** approved by the author on 2026-12-23, who added that it must syncretise with other religions (done: "Where it runs into other faiths"). Outline 3 in
 `families/options/IDEAS-4.md`, approved by the author. Written from the holy things outward (the
 water, the Song, the well), with the reform and the soldiering in second place.
 
@@ -11,7 +11,8 @@ well to well round the whole country and is always being sung somewhere.
 **Kind:** a single, young, mid-sized religion. One god without form, nine teachers, a Song and a
 sworn people. Being mid-sized, it is more of one piece than the great religions.
 
-**Names.** Forms that exist are used: *Kan Khomnu* (the One Judge), *Rō Dēlka*, *Lam Mukimël*.
+**Names.** Forms that exist are used: *Kan Khomnu* (the One Judge), *Rō Dēlka*, *Wīslakhu*,
+*Lam Mukimël*, and the forms of *Tsapnu Gulikol* and *Kumdirnu* where those faiths are met.
 All other names are English working names.
 
 **Where and who.** The dry frontier of central Ēkudō, where the farmers of *Kan Khomnu* meet the
@@ -270,16 +271,70 @@ water. Nobody owns it. Come and draw.*
 - **The far wells:** in a foundry port of the north, at a railhead on another
   continent, in a garrison in the hills.
 
-## Meetings with other faiths
+## Where it runs into other faiths
 
-- ***Kan Khomnu*** holds that the Judge has no equal, and that a people who call him
-  thirsty have insulted him. Its harder courts have struck the Water Under by name.
-  Nothing was seen to happen, and both sides took that as proof.
-- ***Rō Dēlka*** is easier with it. Many of its people come to the trough, and keep
-  the Rain's rites at home. Its high ranks regard the row as a pollution.
-- Converts come mostly from those with least to lose.
-- Abroad, the kitchens feed whoever comes, and are for that reason known and welcome
-  in cities that know nothing else about the faith.
+The Water Under denies no god, and the trough turns nobody away. So the faith blends at every
+edge, and its own purists spend much of their strength on that. Perhaps four million of the
+drawers, and most converts abroad, keep something else as well.
+
+### With *Kan Khomnu*
+
+- **The hard meeting.** The Judge has no equal, and a people who call him thirsty have
+  insulted him. The harder courts have struck the Water Under by name. Nothing was seen
+  to happen, and both sides took that as proof.
+- **The Judge's Drawers** (about 1.5M). Farmers along the western edge keep the fifth-day
+  reading in the Judge's hall and come to the trough on the other four. They hold that
+  the Well-Sinker was a clerk of the Judge sent to the low, and that the Song is a late
+  Sentence. They will not say that the Judge drank.
+- **The pool and the well.** The Judge's halls have a pool. In mixed towns the pool is
+  now filled from the common well, by custom, and neither side has ruled on what that
+  means.
+- **Borrowed inward.** The Song's fixed order, its own script, and the habit of deciding
+  cases by citing a verse all came from the Judge's clerks. The third Digger had been
+  one.
+
+### With *Rō Dēlka*
+
+- **The easy meeting.** The Rain is a guest, and a guest may be given water. Many of the
+  Rain's people come to the trough and keep her rites at home.
+- **The Rain's wells** (about 2M). In the eastern villages the well has a sill, as a
+  house does, and the Rain is welcomed at it. The nine Diggers are kept among the
+  household's honoured dead and are fed. The first rain of the year is caught in the
+  iron cup.
+- **The Digger as a god.** In those villages the Well-Sinker has a face: he is painted
+  on walls, blue-skinned from the three days below, with a rope. Children are named for
+  him and vows are made to him. The sworn scrape the paintings off when they find them,
+  and they are back within the year.
+- **Rank comes in by this door.** The Old Names are mostly families of the Rain's
+  country who took the trough and kept their marriages.
+- **Borrowed inward.** The nine-day festival, the walking-in of the Song as an honoured
+  guest, and the meal that ends mourning are the Rain's customs with new matter in them.
+
+### Abroad
+
+- **In the deltas** the sworn are soldiers and bargemen. To the people of *Tsapnu
+  Gulikol* a shaft going down to dark water is a *tāmokh*, and they treat the foreigners'
+  wells with the same hush. Delta converts hold that the Water Under is what *Hanë Guli*
+  lies in, and is kindly. The *tāmokhtsapnwë* hear that as praise of *Nāhap*, and have
+  twice had a well filled in.
+- **In Selidō** the kitchens were understood at once. Feeding whoever comes is the
+  *hurkhila* under another name, and in the mill towns the wells now take in the people
+  no hearth has claimed. The converts lay a tenth of the kitchen's stores on the road at
+  first frost, and stand outside on *Sari Muk* with the cup in their hands. A
+  *harkhilanu* in one valley has entered a well in the register as a *dōhar*.
+- **Among *Wīslakhu*'s people** the looking-down is taken for a discipline of attention,
+  and is practised by some who have never heard the Song.
+- **In the ports of the north** the Song is sung in translation, which the home country
+  does not count as the Song.
+
+### What the people make of it
+
+- **The strict** hold that a drawer draws from one well. They would close the Song's
+  circuit to villages that paint the Digger.
+- **The broad** answer with the sixth Digger's last verse: that a well with a guard on
+  it is a private well, whoever posts the guard.
+- **The Song itself** contains a hymn of the Rain and a sermon of the Judge. Both
+  sides quote that.
 
 ## What is breaking now
 
@@ -316,5 +371,9 @@ water. Nobody owns it. Come and draw.*
   wrong about that.
 - **The striking failed** because the Judge's courts named the Water Under, which
   does not exist, and not the Song, which does.
+- **The blends matter.** Where the Digger is painted and vowed to, attention goes to a
+  person, and a second, small power with his face has begun in the eastern villages.
+  It is exactly what the ninth closed the line to prevent. Where the Song is sung
+  beside a *tāmokh* or on a *duru*, part of it feeds what is already there.
 - **On the day the verse speaks of,** it will be in every place at once for the
   first time.
