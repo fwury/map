@@ -62,7 +62,7 @@ are all built on it.
 | the rent | ***Nuzuri Hali*** | the guest's due | *hali* (a due portion) |
 | "a guest signs nothing" | ***Nuzu khila tē jet.*** | a guest writes no name | *jet* (write), third person singular, negated with *tē* |
 | the Remembering (the rite) | ***Līts*** | the remembering | The verbal noun of *lāt* |
-| to remember | ***lāt*** | remember | *lāt* **(new)**: *lātin* (I remember) |
+| to remember | ***lāt*** | remember | *lāt* **(new)**: *lātsin* (I remember) |
 | the Rememberers | ***Lātnwë*** | those who remember | Singular *lātnu* |
 
 ## Texts and speech
@@ -125,7 +125,7 @@ faiths' terms.
 
 | Working name | Form | Gloss | Notes |
 |---|---|---|---|
-| "(he or she) remembers" | ***lāt*** | remembers | Third person singular present: the bare stem, as with *tsap*. "They remember" is *lātë*; "I remember" is *lātin* |
+| "(he or she) remembers" | ***lāt*** | remembers | Third person singular present: the bare stem, as with *tsap*. "They remember" is *lātë*; "I remember" is *lātsin* |
 | elders | ***orwë*** | elders | The existing plural of *oru*, as in *Wahar Orwë*. One elder is *oru* |
 | a village (on the Far Coast) | ***wōnbēn*** | a home-town | Already listed. Retachiw does not separate town from village: a village on this side is a plain *bēn* |
 | a hundred and forty villages | ***yets yap lū wōnbēnka*** | | A counting numeral before the noun |
@@ -161,4 +161,4 @@ faiths' terms.
 | Root | Meaning | Proto-form | Derivation | Derivatives |
 |---|---|---|---|---|
 | *wōn* | home | \**wawn* | 12: *aw* > *ō* before a consonant | *Wōntsu* (the Away), *Wōnchiw*, *wōnbēn* |
-| *lāt* | remember | \**laʔt* | 2: the vowel lengthens before the lost \**ʔ* | *lātin* (I remember); *līts* (remembering); *lātnu* (rememberer) |
+| *lāt* | remember | \**laʔt* | 2: the vowel lengthens before the lost \**ʔ* | *lātsin* (I remember); *līts* (remembering); *lātnu* (rememberer) |

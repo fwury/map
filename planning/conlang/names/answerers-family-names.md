@@ -226,7 +226,7 @@ Great Striking is ***Nemar Har***, "the Abandoned".
 | the Witness Book | ***Yamkhirsëjits*** | the book of sworn tellings | *yam* (swear) + *khirs* + *jits*. Alternative (withdrawn): *Retnujits*, too close to *Retnwë* |
 | unrecorded | ***khelantsu*** | out of the record | The ablative of *khelan* |
 | "river-mouthed" (liar) | ***orkham*** | river-mouth | A calque. It is also the plain word for an estuary, which the Sworn find apt |
-| "a withheld truth is a lie of the mouth's door" | ***Tsapar rits khamri hufari rukh lā*** | held knowledge is the lie of the mouth's door | *rits* (knowledge) stands for "truth" |
+| "a withheld truth is a lie of the mouth's door" | ***Tsafar rits khamri hufari rukh lā*** | held knowledge is the lie of the mouth's door | *rits* (knowledge) stands for "truth" |
 | "an instrument speaks without swearing" | ***Tsot tē yamar khor*** | a thing speaks unsworn | |
 | "the record is the Judge's, not the stone's" | ***Khelan Khomnukë lā, talkë tē lā*** | | Possession by the dative |
 

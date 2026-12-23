@@ -75,7 +75,7 @@ completes the Feud family. No new roots were needed.*
 | "We hide as the Beloved hid her" | ***Nalar sata muldë sofōl; nar muldë sopnar*** | the Beloved kept her in the dark; we sit in the dark |
 | "That is your Beloved" | ***To chiri Nalar lā*** | |
 | "we don't need evidence to love" | ***Retarkavin tē nalnar*** | we do not love by findings |
-| "you do not draw your beloved for strangers" | ***Chiri Nalar dōkë tē jetik*** | you do not carve your Beloved for a stranger |
+| "you do not draw your beloved for strangers" | ***Chiri Nalar dōkë tē jetsik*** | you do not carve your Beloved for a stranger |
 | "the Beloved as its witness" (marriage) | ***Nalar khulnu*** | the Beloved hearing | *khul* (hear). It avoids *retnu* |
 | "a Lover's testimony" | ***Nalnuri Khirs*** | a lover's telling |
 
