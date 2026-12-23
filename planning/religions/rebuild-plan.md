@@ -241,3 +241,9 @@ day-to-day, and grand cosmologies are no use if the religion is nothing to the d
   religion of the dead, kept beside the Coil); Brief Gods / *Tsutlakhu* and *Okhtsot*; the
   Growing's hearing wall / the Answerer.
 - Still without a pick: the Wimkhē and the small peoples.
+
+**The Tsutkhē (author, 2026-12-23).** "Tsutkhe have great, great variety among themselves. There
+are dozens of varieties of Tsutkhe, spread all over the world. This religion is that of the
+largest group of Tsutkhe; the smaller groups have their own folk religions." So the Two Faces
+covers about 5M of the 12M, and `world/two-faces.md` carries a sample of the other kinds' folk
+ways. No single religion is ever to be written as "the Tsutkhē religion".

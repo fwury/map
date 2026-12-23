@@ -8,10 +8,12 @@ day outward. English working names; Retachiw names follow approval.
 comes once in thirteen years. "A tally of thirteen" is on the list of motifs not to reuse, but
 this interval is the world's own calendar and not an invention of the faith, so it stays.
 
-**Where and who.** Everywhere on Ēkudō, and nowhere of their own. About 6.7M Tsutkhē live hidden
-among other peoples in the shape of those peoples. Each can also take one animal shape, which
-is that of their lineage: fox inland, dolphin on the great rivers, seal on the coasts. About 5M
-still keep what follows.
+**Where and who.** There are about 12M Tsutkhē in the world, hidden among other peoples in the
+shape of those peoples, and they are not one people. There are dozens of kinds, by animal
+shape, by country and by how they stand with their hosts, and most kinds have a folk religion
+of their own (see "The other Tsutkhē" below). The Two Faces is the religion of the largest
+group: the fox, river and seal lineages of the settled lands of Ēkudō, about 5M people. It is the
+only Tsutkhē religion that reaches across a continent.
 
 ---
 
@@ -47,7 +49,9 @@ after dark.
 - **Greeting by scent.** Indoors, kin greet by putting the face to the other's neck and
   breathing in. Outdoors they nod like anyone else.
 - **One sleeps true.** Each night one of the household, by turns, sleeps in the other shape, by
-  the low door. In the morning that one is asked first what the night was like.
+  the low door. Changing quickly ages a person, so the change is made slowly, over the whole
+  evening, and the old are excused. In the morning that one is asked first what the night
+  was like.
 - **A word to the Mother.** Before sleep a person may say one sentence to the lineage's Old
   Animal, in a whisper, without asking for anything.
 - **The animal is kin.** A fox household puts out scraps at the field's edge. River households
@@ -129,7 +133,12 @@ of a birth or a death.
 ## Who does what
 
 - **The lineage** is the only body. Each has a gathering place and an **eldest**, who judges
-  at the Added Night.
+  at the Added Night. Among the fox lineages each century of life leaves a pale streak in the
+  coat, and the eldest is whoever shows the most.
+- **The very old** can change how others see them, and can hold a face for decades without
+  effort. In fox country the hosts keep shrines to such beings at field edges and bargain
+  with them, not knowing what they are. The lineages are uneasy about it: a guest who is
+  worshipped has stopped being a guest.
 - **There are no priests of the second face.** In the first face Tsutkhē are often priests,
   and good ones.
 - **Carriers** are those whose trade lets them travel: pedlars, bargemen, pilgrims. They take
@@ -144,7 +153,29 @@ of a birth or a death.
 | **The fox lineages** (farmland and cities) | 3M | Hilltop gatherings. The Fox Mother is also the fox of the fields that their human neighbours leave offerings for. |
 | **The river lineages** | 1.5M | In the south of *Ornod*'s country, priests long ago wed a river god to "the dolphin goddess of the river folk". So the Pale Dolphin has a public cult, and her own people attend it with their first face. |
 | **The sea lineages** | 0.5M | Sea caves. The Seal at the Door is theirs alone. They are the strictest about the low door. |
-| **The faithful guests** | 1.7M | The second face is lost. They are simply members of their hosts' religions, and some do not know what their grandparents were. |
+
+Beside these, perhaps 1.5M people of the same lineages have lost the second face. They are simply
+members of their hosts' religions, and some do not know what their grandparents were.
+
+## The other Tsutkhē
+
+Most Tsutkhē are not of the Two Faces. The kinds below are a sample, not a list. Each is a
+folk religion of a few hundred thousand people or fewer, with no reach beyond its own
+country, and they have little in common beyond the change itself.
+
+| Kind | Where | What they do day to day | How they stand with their hosts |
+|---|---|---|---|
+| **The cats of the caravan towns** | The desert cities of Bēsadō | Each house keeps a high shelf nobody else may use, and someone sleeps on it in the cat shape every night. They hold that a town has a soul, which goes about at night as a cat, and that they are its household. | Half known. A town that drives out its cats is thought to have cursed itself, and the hosts leave milk without asking why. |
+| **The night herons** | The lily seas and marsh coasts | They fish the dusk in the bird shape and bring the first catch to the oldest person in the village, of whatever people. They have no gods. They say they owe the village a fish a day for the roof. | Known, and never mentioned. |
+| **The otters of the far north** | Cold rivers of northern Ēkudō | Children are taught to play before they are taught to work, and every evening ends with a game in the water. The only fault is sullenness. | Taken for river spirits and given the first fish of the season. |
+| **The honoured messengers** | A few states of Selidō | They live openly, in a quarter of their own, and carry the temple's messages between cities in the bird shape. Their rite is the morning report: each says aloud what they saw from the air, and nothing else. | Honoured, and kept. They may not leave the service. |
+| **The festival people** (badger and raccoon kinds) | Eastern Ēkudō | They keep no rites of their own. They throw themselves into every festival of every host, and say that is worship enough. | Tolerated as a nuisance. |
+| **The many-shaped** | Scattered; a few thousand | People who can take more than two shapes. They belong to no lineage and are feared by the others. Each makes a private rule for keeping track of which shape is home, and most keep one object they never let out of reach. | Unknown to anyone. |
+| **The seal wives' kin** | Cold coasts of Bēsadō and Selidō | The skin of the other shape is treated as a garment and hung by the door at night. A household's first act of the day is for each to touch their own. | Honoured by coast peoples, who marry them openly. |
+
+Where one of these kinds lives beside lineages of the Two Faces, each thinks the other has it
+wrong. The Two Faces think the open kinds reckless, and the open kinds think them
+frightened.
 
 ## Where they disagree
 
@@ -159,8 +190,6 @@ of a birth or a death.
 - **The Unmasked** (the last century, a few cities) want to live openly. Most lineages think
   they will get everyone killed. They answer that a guest who can never be known is a
   prisoner.
-- **The Shameless** (the badger and raccoon lineages of the east) keep no Added Night. They
-  throw themselves into every festival of every host, and say that is worship enough.
 
 ## History
 
