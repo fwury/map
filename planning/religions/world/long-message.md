@@ -123,6 +123,10 @@ the road will end in joy. Some say only that it will end.
   *khamhaliri hīmsëka*. They are not priests, and a *khortsepnu* with a fault in a line is nobody.
 - ***Mērsopnwë*** (the Road-Bound) are families settled at the courier stations of the relay states. They
   keep *Lam Khorar* for the station and give it to *khorpārnwë* who have lost their line.
+- **Coming in.** Anyone who has learned a single *khorartsi* from a mouth with a count is in a
+  line, and has a *khamhali* one higher than their teacher's. Human couriers on the relay
+  roads learn one for luck, and several thousand have gone on to learn the whole. Their
+  counts are valid, and one human *khorpārnu* is the lowest in her province.
 - ***Chiwtsutnwë*** (translators) are scholars, Hittup and human, who try to read it.
 
 ## Forms
@@ -137,6 +141,44 @@ the road will end in joy. Some say only that it will end.
 
 A small Hittup people far to the south-east has never had *Lam Khorar*. The others call them
 *Mērnemarë* (the ones the road missed).
+
+## The low side of the count
+
+A faith whose only measure is how few mouths stand between a person and the source will
+be gamed, and it is.
+
+- **Bought lines.** A family with a high *khamhali* can marry into a low one, or have a child
+  taught by a low-counted elder for a fee, and claim the lower number. Councils spend most of
+  their time on such claims.
+- **Shortened lines.** Every count is a list of names. A list recited fast, before people who
+  do not know the dead, can lose three or four. Nobody's *khamhali* has ever been found to
+  be too low by accident.
+- **The teaching trade.** Low-counted elders are worn out by it. Some take forty pupils a
+  season and have taught children whose names they never learned. A line through such a
+  mouth is disputed, but it is counted.
+- **Faults.** A person caught with one wrong sound in a line is nobody, and so is everyone
+  taught by them. So faults are not reported. Two *khorpārnwë* who notice that they differ
+  on a syllable each go home and say nothing.
+- **The boredom.** Most people say their daily *khorartsi* while doing something else, and
+  could not tell an outsider which one it was an hour later.
+- **Mouths that do not count.** In the herd lines a woman's teaching is a mouth like any
+  other. In the station towns it has quietly stopped being one, and lines there are
+  reckoned father to son. The herd lines consider every station count false for that reason.
+
+## What is told of *Mēr*
+
+*Mēr*, the Road, is the god people actually talk to, and it has stories of its own, most of
+them undignified.
+
+- It is **nosy.** It wants to hear everything a traveller knows, and a *khorpārnu* who camps
+  without telling it the day's news will find the next day's road longer.
+- It is **a gossip and not a liar.** It passes on what it is told, to whoever sleeps on it
+  next, as dreams. *Khorpārnwë* say that a rumour and a road-dream are the same thing.
+- It has **no favourites and no memory for faces.** It knows a person only by what they
+  carried.
+- It **dislikes *Lam Khorar*,** because it is the one message that is never delivered. In the
+  station towns, where *Mēr* is the nearer god, people say the Long Message under their
+  breath and quickly, so as not to bore it.
 
 ## Where they disagree
 
@@ -161,9 +203,14 @@ A small Hittup people far to the south-east has never had *Lam Khorar*. The othe
    few generations. *Lam Khorar* is kept.
 4. ***Khamhalikari Lām*** (the counting; from about 3,500 years ago). Lines begin to keep *khamhalika*. Councils form.
 5. ***Chiwtsutnwëri Lām*** (the translators; from about 2,000 years ago). Partial readings appear, and disagree.
-6. ***Mērbēnkari Lām*** (the stations; the last thousand years). States hire Hittup *khorpārnwë*. *Lam Khorar* spreads
+6. **The count of mouths** (about 1,300 years ago). A council tried to fix every line's
+   *khamhali* once and for all, by having each recited before all the others. It took eleven
+   years. At the end, the two lowest lines were found to differ in forty places. Neither
+   yielded. The herd lines have had two versions since, called the grey and the dun after
+   the founders' horses, and each holds that the other's dead are nobody.
+7. ***Mērbēnkari Lām*** (the stations; the last thousand years). States hire Hittup *khorpārnwë*. *Lam Khorar* spreads
    along the relay roads.
-7. ***Rahëri Niks*** (the asking; the last few decades). See below.
+8. ***Rahëri Niks*** (the asking; the last few decades). See below.
 
 ## Where it meets other faiths
 
@@ -180,7 +227,7 @@ A small Hittup people far to the south-east has never had *Lam Khorar*. The othe
   hear *Lam Khorar*, as the only testimony of the burned side. ***Danwëkhornwë*** (the Hearing) would say it to
   them: the gods would be heard at last. ***Nodar Kham*** (the Closed Mouth) forbid it: one does not hand
   one's gods back to the court that burned them.
-- **a *chiwtsutnu*** is said to have read it through, and to have stopped publishing.
+- **A *chiwtsutnu*** is said to have read it through, and to have stopped publishing.
 - **A line has been found** among the *Mērnemarë* with a lower *khamhali* than any
   known.
 - ***Lam Mukimël*.** The news of it is already the heaviest traffic the roads have carried.
@@ -192,7 +239,9 @@ A small Hittup people far to the south-east has never had *Lam Khorar*. The othe
   right: *The grass between the two waters is ours. We say it. We have said it from the first
   herd.*
 - **It has hardly changed.** The oldest lines match the court's own record almost word for
-  word. Nothing spoken has ever been carried so well.
+  word. Nothing spoken has ever been carried so well. The grey and the dun differ in forty
+  places because the original was given twice, on two days, and the god did not say it
+  the same way both times. Both are exact.
 - ***Mēr* is a real power,** made by four thousand years of *khorpārnwë*. It is attentive and
   restless, and fond of news. It does nothing to *Lam Khorar*.
 - **If the dissenters hear it,** it will confirm the verdict. What they want can come only
