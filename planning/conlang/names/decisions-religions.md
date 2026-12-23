@@ -148,3 +148,9 @@ Sea and the tenth age; replace *Retāri Jips* with a form that does not look lik
 - Names from `crowns-line-names.md`. Own name *Lēn*; outsiders' *Alakaplakhu*. New root *lēn*.
 - Open choice 1: the vow keeps *Tsafin, o lāk* (the recommended form).
 - Open choice 2: *nalēn* adopted as the scholars' label for the Alakapkhē pair pronoun.
+
+## The Long Message (2026-12-23)
+
+- Names from `long-message-names.md`, no open choices. The religion and the Message are *Lam Khorar*;
+  outsiders' *Hittupri Lakhu*. The sixteen lines stay untranslated.
+- Left in English as ordinary words: line (of people, in ranks), mouth, message (an ordinary one).
