@@ -1,6 +1,6 @@
 # The Storm's Own
 
-**Status:** DRAFT, awaiting the author's approval (written 2026-12-23). From the outline approved
+**Status:** approved by the author on 2026-12-23. From the outline approved
 in `families/options/IDEAS-3.md`, rewritten from its myth outward. The outline's rule that
 nobody sleeps twice in one place is dropped, because that motif belongs to the Tent.
 
