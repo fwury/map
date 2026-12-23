@@ -319,7 +319,7 @@ citizens' assembly; *sangkholri hartërka* (guild shrines).
   a sect but a recognised condition. People who did not re-pour and never married again serve the
   temples as attendants of the *Tekuri Imëlka*.
 - **The *ortsapka*** (dams)**:** *ortsap* is the first sin; some valleys tear dams down, some
-  temples bless them for a share of the mill; some Guild temples have married gods to mills.
+  temples bless them for a share of the tolls; some Guild temples have married gods to weirs.
 
 ### Society
 
@@ -357,6 +357,25 @@ god-murder.
   it. No one who has gone to look has come back the same.
 - **The assembly** must give the *Khēwanri Tsips*, and has not voted. It is the largest political
   question in the north.
+
+### What runs under the weddings
+
+- **The genealogists take gifts.** No two people may marry until the gods of their rivers
+  are cleared as fit to be kin. A clearing can take a year or a week, and everyone knows
+  what makes the difference.
+- **Forbidden matches.** Perhaps one couple in twelve is refused. Some part. Some go to
+  the salt halls. A few are found in the river, and are said to have been married by it.
+- **The nine days.** When the gods part, households part: husbands and wives to separate
+  roofs for nine days each year. Not all come back on the tenth, and the ones left
+  serve the temples for life.
+- **A god's divorce is a war.** When two rivers' gods are parted by treaty, every
+  marriage between the two valleys is in question. Ten thousand households were split in
+  the last such parting.
+- **Hereditary priests, hereditary tenants.** A temple-city owns the land its river waters.
+  The people on it are the god's, which in practice means the priest's.
+- **Who is in.** A person is of a river by pouring their house jar into it, at birth or
+  later. Settlers pour in within a year or are not sold grain. A person may be of only
+  one river, and changing is called a drowning.
 
 ### True layer
 
@@ -511,6 +530,25 @@ matches" the taboo warns of do sometimes appear among the *Tē Retarë*, and the
 count. Seven centuries of intermarriage with the Nahkhē
 on *Kunader*. Art: downstream genealogies drawn into one circle; *Uzhisota* architecture; formal
 debate; salt-glazed pottery.
+
+### What the salt stings
+
+- **A closed people.** The faith teaches that all lineages meet. Its households, founded
+  on forbidden matches, can marry only each other, and after seven centuries they are as
+  shut a kin as any river's.
+- **The sickly matches.** The old taboo warned of weak children, and some are born. They
+  are loved and are not discussed, and a house with two of them finds its other children
+  hard to marry even among the salt.
+- **The sea is for the rich.** A body goes to the sea if the family can pay the carriage.
+  The poor are salted and given to the nearest river, the thing the faith calls a small
+  ending.
+- **The boat families** carry the salt and belong to no river and no town. They may not
+  lie up at most quays overnight, and the merchant houses that fund the halls pay them
+  by the sack.
+- **Marrying out of spite.** Half the faithful came in to marry someone forbidden. Some
+  of those matches were forbidden for reasons, and the halls ask no questions.
+- **Who is in.** Whoever closes the tattoo. It cannot be opened again, and a person who
+  goes back to the river is known at any bathing place.
 
 ### True layer
 
@@ -670,6 +708,24 @@ shunning, *Dokh Sēm* bans, *Dokhri Imël* riots; open *Paswan* life is hard in 
 *Senakhem* (the Dry Lake, "the sand-lake"), the *Orufirari Milā*; uneasy kinship with *Kan Khomnu*'s *Nemarë* (the Struck; "a god is
 not a lie, only a habit"). Art and learning: the *Tsukhjitska*, the ***retar*** as an essay form, fountain
 and cistern architecture.
+
+### What the cup leaves out
+
+- **Free wells are not free.** The lodge builds the well and the street pays to keep it:
+  rope, lining, a keeper's wage. A street that falls behind is not cut off. It is visited
+  by sober men who are disappointed.
+- **Three depths, one door.** Diggers do the digging. Keepers, who see the tables, are
+  chosen by Keepers, and in the old lodges the same forty families have held the tables
+  for three centuries.
+- **Dry burial is lonely.** A member's river-faith kin will not attend. Most are buried
+  by their lodge alone, and widows are asked by their own mothers where he was put.
+- **A household with no god** has no claim on a temple's grain in a bad year. The lodges
+  have funds, for members in good standing.
+- **Contempt.** The teaching says gods are habits. The tone, in a lodge after supper, is
+  that believers are children, and their neighbours have heard it through the wall.
+- **Who is in.** Anyone proposed by two members who digs for a year. The unfinished tattoo
+  marks the day. Leaving is done by finishing it, and a tattooist near any old lodge has
+  done a few.
 
 ### True layer
 

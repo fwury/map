@@ -255,6 +255,24 @@ Mukimël*: trade disrupted, armies mustering, academies planning to observe from
 observatories. Art: the *Sukdanwatsika* and schools of *Watsikhornwë*; bronze mirrors; *kunatal*
 reliefs; eclipse drums; rain-songs.
 
+### What the feud feeds on
+
+- **Vendetta is law.** A wrong between families may be answered in kind, and is meant to
+  be settled with money and ceremony. Families without money settle the other way.
+- **The oracle is a child.** The reader of the monsoon is chosen at five, raised by the
+  clergy, and holds a veto over war and planting. Who raises the child is the real
+  office.
+- **Eclipse nights.** The faith's worst habit is its oldest: the burning of the moon's
+  lovers. Decent people stay indoors, and that is all most of them do.
+- **The battle is dated.** With the last night named, land has been sold cheap by the
+  devout and bought by those who are less sure.
+- **The drowned on the flats.** Pilgrims cross the great tidal flat behind guides, and
+  guides are paid. Each year some who could not pay cross alone, and the tide-keepers
+  ring for them.
+- **Who is in.** The coast, by birth and by the feud book: a family is in when its name is
+  entered and out when it is struck. Inland farmers recite the feud and mean the rain.
+  Strangers are entered on marrying in.
+
 ### True layer
 
 - ***Garwan* is real and the feud has shaped it:** its face is a vengeful kinsman's; in eclipse
@@ -427,6 +445,23 @@ cult within *hali*: the only state in the region where they live openly. Art: mi
 shrine-carving, measured verse with strict syllable counts, the hundred-panel ***Yetskolri
 Hufaka*** (Round screens), calligraphy of *Halika*.
 
+### The underside of the measure
+
+- **The measurers count everything.** Offerings, visits and vows are tallied at every
+  shrine. To do it they watch who goes where, and a person seen twice in a week at one
+  shrine is called on.
+- **The birth-day god.** Everyone loves one god more than its share and hides it. The
+  state knows, and holds the knowledge over anyone it needs to.
+- **Never eaten to fullness.** The rule is the same for a councillor and a field hand. One
+  of them rises from a table and the other from a bowl.
+- **A cut god's country.** When a cult is divided the land around its shrine goes
+  strange for a generation: wells off, harvests thin. The cutters are paid before, and
+  leave after.
+- **Cutters for hire.** They are the state's chief export. They do not ask who the god was
+  to the people who fed it, and say that asking is the other trade's vanity.
+- **Who is in.** Whoever takes the oath of the measure and a stamped spoon. Foreigners take
+  it to trade and keep it lightly. The born keep it or are reported.
+
 ### True layer
 
 - **The cutting was real division:** a power's worship split among many names at once divides its
@@ -577,6 +612,24 @@ courts *Nalnuri Khirs*, "a Lover's testimony", means one given for someone else.
 with *Okhtsot*; welcomed as exiles by *Kunader* (the Shore) of *Kan Kuna* (the One Sea) and by
 *Yakortsi* (the Cold Current). Art: **the *Mukwatsika*** (sung across Ēkudō by people who don't
 know their origin), lamps, shell-work, boat-carving.
+
+### What hiding costs
+
+- **Double lives wear thin.** A harbour official who sings to *Danin* in a cellar signs
+  the order for the eclipse fires by day. Some have signed for their own villages.
+- **Informers come from inside.** Every burning began with a name. The names came from
+  neighbours, and, in the records the scholar families keep, about one in three came from
+  kin.
+- **The night catch is a living.** The sacrament is also the coast's best fish. Singers
+  who lead the full-night fishing take the first share, and in the open towns the
+  poet-priest is commonly the richest boat-owner.
+- **The wed to the moon** live by night and marry nobody. They are fed by villages that can
+  spare little, and write songs about longing while someone else mends their nets.
+- **Children are told late.** A child who knows can be made to tell. Many learn at twelve
+  that their parents have lied to them about every full night of their lives.
+- **Who is in.** Whoever is shown the moon and told. Outsiders have come in for love of the
+  songs, and are trusted after their first eclipse night in a cellar. A person can leave
+  by saying nothing ever again, and many in the cities have.
 
 ### True layer
 

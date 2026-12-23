@@ -249,6 +249,24 @@ person lives on as their true words. So the question came quickly: can the dead 
     to their family, who pretend to believe it. It is the best-loved custom of the faith.
 - Art: the calligraphy of *Khelanka*, *Niknwë*'s oratory, reed-carving, the chant of *Aruchiw*.
 
+### The slow bench
+
+- **A case outlives its parties.** The great courts sit on a judge's time, and a judge
+  lives four centuries. A boundary suit entered by a grandfather is often heard for his
+  grandchildren.
+- **Askers cost money.** A hearing turns on how the question is framed, and the trained
+  framers are the best-paid people in the northwest. A commoner has the right to be heard
+  and, in practice, to be heard badly.
+- **The unentered.** A birth must be sworn by two witnesses to be entered. Foundlings, and
+  the children of the unsworn, are in no roll and cannot bring a case.
+- **The Late.** People who never swear can lie for hire for life. They are also outside
+  every protection, and a wrong done to one of them is no perjury and often no case.
+- **Short judges.** A human judge's verdict weighs less by rule. Human towns are thus
+  judged lightly by their own and heavily by strangers.
+- **Who is in.** Whoever swears over the water, of any people. Traders of other faiths
+  swear for the sake of contracts and keep their own gods at home, and the courts ask only
+  that they not name them in a hearing.
+
 ### True layer
 
 - **The case is real.** The faith teaches that the world is a case being heard. It is.
@@ -449,6 +467,25 @@ power was called and the dead answered, by name, in the hearing of a crowd.
 - Art: oath calligraphy over *Khimsësota* doors; *Nemar Sips* and square pool; slow unaccompanied
   chant; *Yamkhirsëjits* kept for up to 2,000 years.
 
+### What the jar holds
+
+- **The bailiffs.** Lay officers look into lying. They work from denunciations, and a
+  neighbour's word that one lied is itself sworn evidence. Old quarrels are settled this
+  way in every town.
+- **Truth as a weapon.** A believer may not soften anything. Marriages are sworn to total
+  candour, and divorce is granted only for proven perjury, so couples who hate each other
+  stay married and say so daily.
+- **Children at twelve.** After the oath a child's lie is perjury. Most parents can name
+  the first one, and what was done about it.
+- **Struck gods, emptied villages.** A summoner counts a life in gods struck. What the count
+  leaves out is the village afterwards: its shrine a monument, its feast days gone, its
+  old people whispering names at sowing.
+- **Trusted, and paid for it.** The faithful audit other people's books for a living. An
+  auditor who cannot lie can still decline to look.
+- **Who is in.** Anyone who swears and strikes their old gods by name. Converts are perhaps
+  a fifth of the faithful, and the fiercest. A person who is expelled for perjury may not
+  swear again anywhere, and has no word that binds.
+
 ### True layer
 
 - ***Khomnu* is *Shimkhër*.** Seventy million believing in a wrathful judge who speaks unasked
@@ -633,6 +670,24 @@ empire 3's old noble houses. Adherents call themselves ***Yimstsapnwë*** (the L
 - The *Dekkhornwë*'s schools rival the *Niknwë* in law and rhetoric.
 - Art: horn-carving and *dekkolka*, *deksota* walls, *Gorwatsika*, the masked dances, the
   *tsukhdek*'s music with its own forms and composers.
+
+### What the feast covers
+
+- **The share-pit takes food from the hungry.** A portion of every meal is buried, in good
+  years and bad. In the famine of four generations ago the pits were fed and children were
+  not, and the clans still argue over whether that was faith.
+- **Hospitality ruins the poor.** A guest's plate may never empty. A herder visited by a
+  khan's party for three days may eat nothing for the rest of the winter.
+- **The Watch is a levy.** A month on the ridge each year takes a man from his herd at the
+  season the assembly chooses, and assemblies choose for their friends.
+- **The sawn.** Those who saw down their horns to pass among humans are cut off by their
+  clans, and their horns are refused a place in the horn-house. Their children, born with
+  horns, are taken back or not, as the clan decides.
+- **Additions for sale.** A family's standing rises when an ancestor's argument enters the
+  great brief. The scholars who decide are fed well in the months before.
+- **Who is in.** The faith is the horned people's own, and a human who buries a share and
+  keeps the Hungry Day is welcomed, fed, and never quite counted. There are some thousands
+  in the caravan cities, called by a word that means "the fed".
 
 ### True layer
 

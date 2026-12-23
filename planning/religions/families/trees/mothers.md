@@ -486,6 +486,22 @@ the other's cord a copy.
 - **Art:** felt appliqué, carved horse-gear, violet dye, the chanted *Kolwatsi*, and the lamp
   processions of *Mukbiks*, seen across the meadows as rivers of light.
 
+## The dust of the road
+
+- **Thirty thousand mouths.** The carried fire travels with a following that must be fed
+  wherever it camps. A valley honoured with a camp eats thin for a year.
+- **Cairns are deeds.** Pasture rights are counted from where the fire has rested. The
+  singers who remember the camps are the land registry, and a singer's memory can be
+  improved.
+- **The carrier never rests.** She may not sleep two nights in one place or under a solid
+  roof, from the day she is chosen until she dies. Three in the last two centuries were
+  chosen as girls. One is said to have asked to stop.
+- **Noble children walk a year;** herders' children walk as porters for life.
+- **Townsfolk keep two houses** and move between them to be in motion. The poor, who have
+  one room, walk round the block on the appointed day and are laughed at.
+- **Who is in.** Whoever has walked a stage behind the fire. The conquered of the green
+  country were counted in on the day they were marched behind it.
+
 ## The true layer
 
 - **The cord is a very old copy** from the *Jenchena* temple, not *Orufira*'s own. Its worship
@@ -634,6 +650,24 @@ These are customs, and the faith itself says they are not worship.
   sit with grieving families of any faith.
 - **Art:** lanterns, Nahkhē dive-songs in human voices, sea-glass, the *Hurkari Muk*.
 
+## What the lamps do not reach
+
+- **Guilt is inherited.** The faith began as penance for a killing, and a child of the
+  coast is born owing it. The Reckoners keep lists of the killers' heirs, and people on
+  those lists do not get boat-shares.
+- **Paid lamps.** Coastal states pay the lamp-keepers. Stewardships are elected, and the
+  same houses are elected.
+- **The second gift.** The dying are walked into the empty country to leave nothing
+  behind. Not all who are walked in asked. The old and the costly go sooner than the
+  loved.
+- **Mourning for hire.** Their nurses and mourners sit with any faith's bereaved, for a
+  fee that the bereaved do not feel able to bargain over.
+- **The corpse-keepers** live in the one house in a country with no gods and no dead. They
+  go there for life, and about one in five walks out into the flats within ten years.
+- **Who is in.** Whoever keeps a lamp. Sailors of every faith light one on this coast and
+  are counted. The sea people among them hold that the humans' penance is still unpaid,
+  and say so at every council.
+
 ## The true layer
 
 - ***Yot Hirchena* is wholly gone** and cannot return.
@@ -773,6 +807,21 @@ There is no worship. Practice is conduct, reflection and service.
   chants it.
 - **Art:** the commentary and the *nikstsi* (the case), short moral dilemmas of office. The *khilajits* are
   kept in fine calligraphy.
+
+## What an office hides
+
+- **Taking in is also taking.** Foundling houses raise children with no cord and no kin,
+  and then staff the registries with them. A third of the realm's clerks have nobody
+  but the house, and the house knows it.
+- **Examined, not born.** The teachers despise lineage and examine for office. Their own
+  children pass at four times the common rate.
+- **The registry.** To end the cordless underclass they write everyone down. A list of
+  every person, with parents, is also what a tax-farmer and a recruiting officer want.
+- **No rite at all.** The faith offers a dying person a case to consider. Most of its
+  families send for a mourner from the Cold Current, and are a little ashamed.
+- **Who is in.** Whoever studies in a house and takes its examination, of any birth: the
+  one faith of the east a cordless person can enter as an equal. One leaves by ceasing to
+  come.
 
 ## The true layer
 
