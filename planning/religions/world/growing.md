@@ -40,6 +40,9 @@ turns to pale stone.
   young, who have no stone yet, offer the bare forearm.
 - **Age is seen.** Nobody asks a Talkhē their age. It is read from how far the stone has
   spread: forearms, shins, scalp, and at last the face.
+- **Slow answers.** A question that matters is not answered the day it is asked. *I will set a
+  stone on it* means that the answer comes tomorrow at the earliest. Neighbouring peoples,
+  who live eighty years, find the Talkhē impossible to bargain with.
 - **The dark visit.** At every dark of the Greater Moon the household walks to its oldest
   wall, where its dead are, and each touches the place of their own.
 
@@ -69,6 +72,22 @@ Building is the worship, and all of life is arranged round it.
   and a palmful of mineral water is poured on the face. Nothing more is done. The stone
   closes over the niche within a generation. A grown city is built round its dead, and
   everyone knows whose wall they are leaning on.
+
+## The quick and the slow
+
+A Talkhē outlives four generations of its neighbours, and most of the faith's daily weight
+falls on dealing with them.
+
+- **The quick** is the ordinary word for every other people. It is not unkind.
+- **A promise to the quick is kept to their grandchildren.** A Talkhē who borrowed from a human
+  family repays whoever of that family is living. Human houses keep lists of what the
+  Talkhē owe them as others keep land.
+- **Quick kin.** A quick person who sets the day's stone on a Talkhē wall for a year is taken as
+  kin of that wall. Their descendants stay kin for as long as one of them comes back to
+  set a stone in each generation. Some human families have kept this up for forty
+  generations, and their dead may be laid in the niche.
+- **Mourning the quick** is the commonest grief. A Talkhē of two hundred has buried every
+  human friend it ever had, several times over. They do not speak of it to the quick.
 
 ## What is believed
 
@@ -126,6 +145,40 @@ matter was closed.
 | **The pinnacle refuges** | 1.8M | Hidden gardens in the rock. They keep the Sealing: anyone fleeing war is *taken into the stone*, given a room in a growing wall, and not given up. Many stay for generations. |
 | **Those on the steppe** (under other peoples' states) | within the above | Each family carries a stone from its home wall, waters it daily, and sends its dead home to a niche. |
 
+## Country by country
+
+- **The oldest city** has walls that are now hills. Nobody there has finished anything in
+  living memory, because everything worth building was built. Its people tend, and are
+  thought idle by the newer cities.
+- **The city of the joined walls** (founded about 720 years ago) settles feuds by marriage, and
+  is one continuous wall that has grown as a spiral. Its council of the eldest has sat with
+  nearly the same members for a century and a half.
+- **The crystal steppe.** The kin here are single standing crystals, each tended by one family.
+  A family's standing depends on the height of its crystal, and the Wardens are far more
+  given to rivalry than the wall-builders.
+- **The pinnacles.** The refuges take in the hunted of every people. A quarter of those living
+  in them are not Talkhē, and have been there for centuries.
+- **The steppe camps.** Under two foreign states, families carry a home stone and water it. A
+  stone carried for six generations without going home is said to have forgotten its wall,
+  and so have its people.
+
+## What does not grow well
+
+- **The rule of the very old.** The eldest govern, the eldest judge, and the eldest find at
+  the Palm. A person of ninety is a youth and has no voice. Nothing changes within a human
+  lifetime, and the young leave for the steppe.
+- **Unfinished walls.** A marriage that fails leaves a wall half grown. It may not be pulled
+  down and nobody will join it. Every city has streets of them, and the people who began
+  them walk past daily.
+- **The childless.** Births are so few that a line can end with one death. A wall with no
+  living kin is closed: nobody may set a stone on it. A third of the oldest city is closed
+  walls.
+- **Findings and land.** The Palm is asked about boundaries, and the eldest who lay their
+  hands on the wall are themselves landholders.
+- **The refuges' price.** One who is taken into the stone may not leave without the eldest's
+  word. Some who fled a war two hundred years ago have descendants who have never been
+  let go.
+
 ## Where they disagree
 
 - **The Uncut** (the last century) resist the quarries that two states have licensed in Talkhē
@@ -140,28 +193,67 @@ matter was closed.
 1. **The first walls** (40,000 to 25,000 years ago). The dead are first laid in niches.
 2. **The Sealing** (about 19,800 years ago).
 3. **The grown cities** (from about 14,000 years ago).
-4. **The first Palm** (about 6,000 years ago).
-5. **The judges from the lakes** (5,000 to 3,000 years ago). Lamhankhē judges came to ask how
+4. **The crystal quarrel** (about 8,000 years ago). Northern families began to tend standing
+   crystals and to lay their dead at their feet, unsealed. The cities said that a body the
+   stone does not close over has not been given back. The two have not shared a finishing
+   since.
+5. **The first Palm** (about 6,000 years ago).
+6. **The judges from the lakes** (5,000 to 3,000 years ago). Lamhankhē judges came to ask how
    testimony that is held, and not spoken, should be weighed. The Talkhē remember them as
    the only other people who understood.
-6. **The steppe empires** (the last 3,000 years). Their scribes copy the findings.
-7. **The quarries** (the last century).
+7. **The steppe empires** (the last 3,000 years). Their scribes copy the findings. Talkhē
+   elders are kept at court as living memory, honoured, and not free to go.
+8. **The cut hall** (about 1,100 years ago). A city in a hurry, under siege, cut living stone
+   to raise a wall in one season. The wall stood. The stone round it stopped growing, and
+   has not grown since. The city was abandoned by its own people within a generation. It is
+   the one sin with a monument.
+9. **The young walk out** (about 400 years ago). Some thousands under a hundred years old
+   left the cities for the steppe, saying they would not wait two centuries to be heard.
+   Their descendants are the steppe camps.
+10. **The quarries** (the last century).
+
+## Who else keeps it, and what it is kept with
+
+- **Practically every Talkhē keeps it,** because it is less a faith than a way of housing the
+  dead. What varies is how much else they keep.
+- **It is stacked with everything.** It has no gods, so it competes with nobody's. Talkhē in
+  the pastoral confederation attend its witness-and-oath faith, swear its oaths, and set the
+  day's stone. Talkhē at the steppe court keep the court's rites. None of this is felt as a
+  compromise.
+- **Quick kin** (above) are perhaps 300,000 humans and others, most round the cities and in the
+  refuges.
+- **The witness faith of the west** treats the Palm as its elder sibling and sends its own
+  hard cases there.
+- **The Lake Courts** of the Lamhankhē remember the old exchange, and their dissenters want
+  to learn the Palm.
+- **What it has absorbed.** The palmful of mineral water was a human spring rite. The dark
+  visit follows the Greater Moon because the herders whom the Talkhē traded with reckoned by
+  it.
 
 ## What is breaking now
 
 - **A licensed quarry has broken into a wall** and found the sealed dead inside.
 - **The eldest at the oldest wall** say that one thing in it, which was always there and
   never clear, is growing clearer.
-- **Judges from the lakes** want to come again.
+- **The council of the joined walls** has three members who can no longer move or speak. They
+  are still counted, and nothing can be decided without them.
+- **A quick family, kin for forty generations,** has asked to have its own eldest sit at the
+  Palm.
 
 ## The true layer
 
 - **The stone has no mind.** It is a pattern that dense ground reinforces. The kinship is real
   in one way the Talkhē do not expect: their skin and the rock grow by the same process.
+- **The very old do not die at once.** The three who no longer move are not dead and not
+  quite alive. The change that takes a Talkhē is gradual, and their people have never had
+  to say when it is finished.
 - **The walls do record.** Very old living stone on dense ground keeps an impress of what
   happens beside it, speech included. Half-stone palms can feel it. It is faint and partial,
   and the eldest's own memories fill the gaps.
+- **The cut hall** is exactly what they say it is. Cut living stone does not heal on that
+  scale.
 - **The Sealing happened** as told.
 - **The strangers were fugitive scholars** of the people who broke the old world. What they
   called themselves is in the oldest wall, and it is the name that has been kept out of all
   memory for twenty thousand years.
+
