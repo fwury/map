@@ -1,5 +1,7 @@
 # Dossier: Polity 1 (empire, northeast Ēkudō)
 
+> **Superseded by `nuhmise.md` (2026-12-24).** The religions this premise rested on were withdrawn. Kept for its city data and town list.
+
 Draft for the author's review. Nothing here is official. Names in quotes (the "Green Capital",
 the "great river") are placeholders until the conlang session names them. Decisions for you are
 collected at the end, each with a recommendation.

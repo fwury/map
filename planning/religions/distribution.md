@@ -26,6 +26,10 @@ peoples, language families and states as the map now has them. Maps:
 - Shares are of **main allegiance**. Faiths kept alongside others (as *Rō Dēlka* is) are not
   stacked here.
 
+**Corrected 2026-12-24, during the review of State 1.** *Hurizëta* now has its home in the Violetleaf Meadows, where it is
+half the people (it had been placed almost wholly on the northern steppe). *Holsël* is thin in Nuhmise away from the coast, where it is
+banned. The *Orufirari Milā* are at most about a third of any city.
+
 ## How mixed the states are
 
 Of the 123 states with a million people or more, by the share of the largest group:
@@ -71,10 +75,10 @@ Millions. "Largest in" counts followers who live where the religion is the large
 | *Khemri Shimtërka* (the Lake Courts) | 30 | 30 | 9 | 64 % Lamhankhē, 32 % Humans, 4 % Berkapkhē | 7, 36, 6, 84, 54 | 45 % |
 | *Lēn* (the Crowns and the Line) | 30 | 29 | 28 | 100 % Alakapkhē | none | 95 % |
 | *Hildō* (the Ground) | 45 | 26 | 17 | 98 % Humans, 2 % Hanëkhē | 12, 33, 39, 76, 101 | 14 % |
-| *Hurizëta* (the Tent) | 25 | 25 | 8 | 100 % Humans | 1, 18, 88, 78, 87 | 58 % |
+| *Hurizëta* (the Tent) | 25 | 25 | 11 | 100 % Humans | 1, 90, 18 | 29 % |
 | *Kantsit* (the Common Well) | 22 | 22 | 8 | 99 % Humans | 45, 76, 1 | 57 % |
 | *Lam Khorar* (the Long Message) | 20 | 19 | 12 | 100 % Hittup | 75, 16, 49, 5, 20 | 57 % |
-| *Orufirari Milā* (the Exemplars) | 15 | 15 | 8 | 99 % Humans | 1, 18, 23, 89, 87 | 14 % |
+| *Orufirari Milā* (the Exemplars) | 15 | 15 | 6 | 99 % Humans | 1, 18, 23, 87, 89 | 15 % |
 | *Darwimri Lakhu* (the Shafts) | 15 | 14 | 13 | 100 % Hanëinkhē | 24, 129 | 83 % |
 | *Yakortsi* (the Cold Current) | 12 | 12 | 2 | 90 % Humans, 10 % Nahkhē | 1, 23, 89 | 53 % |
 | *Tsirkmēl* (the Voices in the Stone) | 9 | 9 | 9 | 100 % Mulpik | 1, 125, 150, 69 | 69 % |

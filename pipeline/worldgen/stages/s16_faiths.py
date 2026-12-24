@@ -74,6 +74,7 @@ class World:
         self.landmass = np.array([r["landmass"] for r in R])
         self.precip = np.array([r["precip_mm"] for r in R], np.float32)
         self.elev = np.array([r["elev_m"] for r in R], np.float32)
+        self.violet = np.array([r["special"] == 4 for r in R], np.float32)   # the Violetleaf Meadows
         E = json.loads((ST / "s10" / "edges.json").read_text())
         self.ea = np.array([e["a"] for e in E])
         self.eb = np.array([e["b"] for e in E])
@@ -191,15 +192,16 @@ def faiths(w: World):
     Wd = "planning/religions/world/"
     # ---- north-east Ēkudō: the Grandmother's family -----------------------------------
     add("mothers", "Chenāri Lakhu", "the Mothers' Faith", 105, T + "mothers.md",
-        Lg("3") * (0.55 + 0.45 * B(25, 62, 125, 180)) + 0.3 * Lg("18") * B(18, 60, 108, 180),
+        (Lg("3") * (0.55 + 0.45 * B(25, 62, 125, 180)) + 0.3 * Lg("18") * B(18, 60, 108, 180)) * (1 - 0.45 * w.violet),
         people={"Nahkhē": 0.12, "Mulpik": 0.05, "Hartsapkhē": 0.15}, state={1: 1.5})
     add("tent", "Hurizëta", "the Tent", 25, T + "mothers.md",
-        Lg("31") + Lg("3") * (B(52, 80, 105, 180) + 0.6 * (w.live == 3)) + 0.07 * Lg("3") * POL(1, 18),
-        state={18: 1.3})
+        4.0 * w.violet * Lg("3")                                     # its country (mothers.md)
+        + Lg("31") + Lg("3") * (0.6 * B(52, 80, 105, 180) + 0.6 * (w.live == 3)) + 0.07 * Lg("3") * POL(1, 18),
+        state={1: 1.5, 18: 1.3})
     add("cold", "Yakortsi", "the Cold Current", 12, T + "mothers.md",
         CO * B(10, 40, 128, 180) * (Lg("3") + Lg("14") + 0.2), people={"Nahkhē": 0.6}, cap=0.6)
     add("exemplars", "Orufirari Milā", "the Exemplars", 15, T + "mothers.md",
-        U * Lg("3") * (0.4 + POL(18) + 0.6 * POL(1)), kind="town", cap=0.45)
+        U * Lg("3") * (0.4 + POL(18) + 0.6 * POL(1)), kind="town", cap=0.35, sigma=0.8)
     add("voices", "Tsirkmēl", "the Voices in the Stone", 9, Wd + "voices-stone.md", own={"Mulpik": 1.0}, kind="people")
     # ---- north Ēkudō: the Confluence ------------------------------------------------------
     add("ornod", "Ornod", "the Confluence", 65, T + "confluence.md",
@@ -244,7 +246,8 @@ def faiths(w: World):
         others=0.12, people={"Hirkhē": 0.35, "Hunkhē": 0.25}, state={27: 2.6, 15: 1.3, 57: 1.5}, kind="town", cap=0.8)
     add("holsel", "Holsël", "the Reunion", 60, Wd + "holsel.md",
         G(-4.7, -41.1, 450) + POL(77) + 0.22 * np.maximum(PT, 0.5 * U) * BES
-        + POL(2) * (0.2 + 0.6 * np.maximum(PT, 0.6 * U)) + EK * (0.30 * PT + 0.16 * U),
+        + POL(2) * (0.2 + 0.6 * np.maximum(PT, 0.6 * U)) + EK * (0.30 * PT + 0.16 * U)
+        * (1 - 0.8 * POL(1) * (1 - w.coast)),                        # Nuhmise bans it inland (mothers.md)
         kind="town", cap=0.75)
     add("wislakhu", "Wīslakhu", "the Ending", 45, Wd + "wislakhu.md",
         (0.10 + 0.5 * U + 0.25 * FR) * B(-50, 26, 55, 165) + (0.05 + 0.3 * U + 0.1 * FR) * EK
@@ -294,7 +297,7 @@ def faiths(w: World):
         people={"Hirkhē": 0.1, "Yappakhkhē": 0.08})
     add("siege", "Koltsap", "the Siege", 35, Wd + "siege.md",
         CO * B(-50, -8, -36, -10) + ISL * B(-72, -28, -70, 70) + 0.015 * PT * B(-52, 66, -40, 178)
-        + 0.12 * w.colonies("siege", (-50, 66, -30, 178), 8, 150), cap=0.85)
+        + 0.12 * w.colonies("siege", (-50, 66, -30, 178), 8, 150) * (1 - 0.9 * w.violet), cap=0.85)
     add("rim", "Okhkol", "the Rim", 0.4, Wd + "wraths-rim.md", G(-21, -23, 110), others=0.0, sigma=0.2)
     add("briefgods", "Pātar Harë", "the Brief Gods", 56, Wd + "brief-gods.md", own={"Nukhkhē": 1.0}, kind="people")
     add("kin", "Hiroruhol", "the Mountains' Kin", 45, Wd + "mountains-kin.md",
