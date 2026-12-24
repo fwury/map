@@ -234,13 +234,13 @@ Factories, foreign deeds, printing. See section 15.
   keeping. They are the country's only higher schooling, and half the pupils never take
   a clerk's post.
 - **Income.**
-  - **Sotahali* (Upkeep)*: a tenth of the crop, paid by tenants to *Sotahenwë*, who pass a fifth of it to
+  - ***Sotahali*** (Upkeep): a tenth of the crop, paid by tenants to *Sotahenwë*, who pass a fifth of it to
     the *Kapyōm*.
-  - *Entry fees*: for listing a birth, marriage, sale or death. This is *Tsukhbēn*'s
+  - **Entry fees:** for listing a birth, marriage, sale or death. This is *Tsukhbēn*'s
     living, in both *Sotahenuwan* and *Nemtsipswan* lands.
-  - **Sotahur*'s share*: by old custom an estate is divided among the children plus one,
+  - ***Sotahur*'s share:** by old custom an estate is divided among the children plus one,
     and the extra share goes to a *nuzusota* (guest-house).
-  - *Retainers* from the *Kapyōm* to licensed shrines.
+  - **Retainers** from the *Kapyōm* to licensed shrines.
 
 ## 5. The texts
 
@@ -257,8 +257,39 @@ There is no single scripture. Each branch reads a different shelf.
 | **The *Dāp* (the Page)** | The *Nemtsipswan*'s founding text. No original exists. | The *Nemtsipswan*, in three printed versions. |
 | ***Hufawaharri Khirsëka* (Open Door tales)** | A vast popular literature of the thirteenth year. | *jitsretnwë* of all kinds; disapproved by all clergy. |
 
-## 6. The law of keeping
+### From the *Wēkwatsika*, the Lamp Songs
 
+*By the* Wēkri Watsipelnu, *or by someone who had sat near him. All branches sing them, and each is certain that they are about
+its own teaching.*
+
+> *All day I kept your house. I swept the stair,*
+> *I turned the mattress, and I beat the mat.*
+> *At night I found out I had moved your chair*
+> *nearer the fire, and I left it at that.*
+
+> *You did not say how long. It was your way*
+> *to go out talking, with one arm in your coat.*
+> *I have thought since of what you meant to say.*
+> *The door was open. It was half a note.*
+
+> *Rain. And I got up. It was only rain.*
+> *Wind; and I got up. It was the wind.*
+> *I have been up so often in your name*
+> *that I know all the weathers there have been.*
+
+> *If you are dead, then who is it I hear*
+> *not come in, every evening, at this hour?*
+> *Nobody else's silence is so near.*
+> *Nobody else is late with so much power.*
+
+> *Tonight I did not wait. I only sat.*
+> *The lamp burned down. The dark was very wide.*
+> *And I was in it, and the dog, the cat,*
+> *and it was home. And I sat down inside.*
+
+The last is the one the *Sotasopnwë* sing, and the one the *Wēksopnwë* will not explain.
+
+## 6. The law of keeping
 Everything is held in trust, so the religion's learning is mostly law. Two schools formed
 about 900 years ago and still divide the courts.
 
@@ -273,8 +304,23 @@ about 900 years ago and still divide the courts.
   *Wekhadehunu*?
 - **Trust law** is the country's one great export. Merchants abroad hire its clerks.
 
-## 7. The old gods
+### A knock
 
+It is dark, and there is soup. The knock is not loud. All down the table spoons are put down, and there is a silence of one breath, and
+everybody in that country has lived in that breath, over and over, since before they could talk.
+
+No one believes that it is. It is a neighbour with a lantern about a cow. But someone has glanced at the plate, and someone else, a
+child, has got off the bench and is standing up straight. The mother has wiped her hands. The room is looked at, all at once, by everybody in
+it, as it would look to a person coming in from the dark: the good fire, and the broken shutter that was going to be
+seen to. It is only for that one breath that they ever see where they live.
+
+Then the bar is lifted. *Oh, it's you,* they say, and are glad, and somebody laughs too loudly. *Come in, come in. Have you
+eaten?*
+
+People who have left the faith, and live in cities where nobody knocks, say that it is not *Sotahur* they miss. They miss putting down the
+spoon.
+
+## 7. The old gods
 The oldest strand, and the least like the rest. Each has its own *harsipsretā*, who are
 hereditary, are not clerks, and are looked down on by them.
 

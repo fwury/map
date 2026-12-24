@@ -12,7 +12,7 @@ well to well round the whole country and is always being sung somewhere.
 sworn people. Being mid-sized, it is more of one piece than the great religions.
 
 **Names.** Retachiw forms are from `planning/conlang/names/well-names.md`. The religion's own name is *Kantsit* (the one well); outsiders call it *Tsitlakhu*. Other faiths keep their own forms.
-All other names are English working names.
+
 
 **Where and who.** The dry frontier of central Ēkudō, where the farmers of *Kan Khomnu* meet the
 country of *Rō Dēlka*, and abroad. About 22M people, 15M of them in the home country.
@@ -94,8 +94,19 @@ there, and dug alone for a year. When he struck water he called to the road: *Ka
   water is to see the place where the two touch. People go and look, for a long time, and
   call it *Nukhrits*, the looking-down.
 
-## *Hapwatsi*: the Song
+### The looking-down
 
+One leans on the rope-worn stone. At first there is one's own head, black, with the sky round it, very small, like a head on a coin. Cold
+comes up, and a smell of iron and roots. Somebody else's elbow is on the lip beside one's own.
+
+The mind says its things. After a little it is as if they were being said up there, where the head is. A drop
+falls from the bucket. The coin breaks in rings, sky and head and all, and comes together, and one waits to see who it will
+be. There is a moment before it is anyone. The old sinkers called that *drinking*.
+
+Nobody stays there very long. Sooner or later a voice behind one says, *Have you drunk?* and one steps back and takes the rope, because
+they have a child with them, and it is hot.
+
+## *Hapwatsi*: the Song
 - **It is long.** It holds the songs of all nine *Tsitokhnwë* (Diggers), and with them songs by a weaver,
   two butchers, a blind woman who kept a ferry, a preacher of the Judge and a hymn-maker of
   the Rain, who were its enemies in life. To sing it through takes nine days.
@@ -114,8 +125,55 @@ there, and dug alone for a year. When he struck water he called to the road: *Ka
 - **Abroad,** where the travelling Song cannot come, each community sings it through
   once a year, and holds that those nine days are joined to the circuit at home.
 
-## *Teku Tsitokhnwë* (the nine Diggers)
+### Out of the Song
 
+*It is not held to be the Song when it is read. These are the words of it only.*
+
+**The first Digger**
+
+> *I dug for the Judge's man, and he drank, and he said: This is mine.*
+> *I dug for the lord of the rains, and he drank, and he said: This is mine.*
+> *Then the earth sat down on my back, and I heard it go by in the dark,*
+> *under his and his, and it was not saying anything of the kind.*
+
+**The weaver**
+
+> *Over the one and under the one,*
+> *over the one and under.*
+> *I never saw the back of the cloth*
+> *till the frame fell down, and I wonder*
+> *who has been working the other side*
+> *with her hands coming up to my hands.*
+
+**A butcher**
+
+> *They will not let me at the well. I smell.*
+> *Lord, you have smelled worse. You have been under everything.*
+> *I wash my arms at evening and the ditch goes red,*
+> *and it goes down, and it goes down, and you take that too.*
+
+**The blind woman who kept the ferry**
+
+> *They tell me there are two banks.*
+> *I have only ever met people getting in and people getting out.*
+
+**The sixth Digger, on the lip**
+
+> *Set a guard on a well, and it's his well.*
+> *Set a good man there, and it's his well.*
+> *Set me there.*
+> *Give me the stone; it is heavy; give it here.*
+> *Tomorrow, when you draw, do not strain me out.*
+
+**The eighth, who was a child**
+
+> *I dropped my cup. It is still falling.*
+> *Listen.*
+
+After the eighth's, wherever the Song has got to, and by whatever hour of the night, the company holds the last note and lets the
+well finish it.
+
+## *Teku Tsitokhnwë* (the nine Diggers)
 | | Known as | What they did | Their well |
 |---|---|---|---|
 | 1 | *Hapdirtsirnu*, the Well-Sinker | Heard the Water; sank the first well on no one's land | *Chenatsit* (the Mother Well) |
@@ -366,7 +424,7 @@ edge, and its own purists spend much of their strength on that. Perhaps four mil
 ## What is breaking now
 
 - **Piped water.** In the new cities water comes from a company's pipe, at a price.
-  the *Gāmyamarë* have refused to pay for water and have sunk wells in the street.
+  The *Gāmyamarë* have refused to pay for water and have sunk wells in the street.
 - **Two rulers.** The home country is split by a border, and *Hapwatsi* must cross it
   each year under two sets of guns.
 - **Soldiering.** Sworn regiments in foreign pay have twice faced each other.

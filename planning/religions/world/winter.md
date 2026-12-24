@@ -97,8 +97,31 @@ back south.
 ***Lamtsap* (the Keeping).** She has kept the promise every winter since. So have we. Nobody knows what she
 does with *Sari Hali* (her part, the share). Nobody knows what she would do if it were not there.
 
-## What she is like
+### One road's part
 
+*It belongs to the nineteenth road and is told on it, in its month, beside a spring in the wheat country that has never frozen. It was
+let out to a stranger who had been claimed there.*
+
+> Ours was a woman who was not very well thought of. She drank, and she had let a child go hungry. When they were asking who would go
+> south she had already gone. Nobody had asked her.
+>
+> She had a pan of hot water with her. We don't know why. We think that she had been going to wash.
+>
+> She stood here. It was night. And She came, there, from between those two hills, and you know how She walks. And our
+> woman had nothing to say to Her. She held out the pan. It had been hot when she left the house. She said, *Your feet must be
+> cold.*
+>
+> Nobody had ever said a thing to Her before. They had said *No*, and *Please*.
+>
+> She stopped, and She looked down. We say that this was the first time She knew that She had feet.
+>
+> And She stood in it.
+>
+> That is all of ours. In the morning there was no one here, and there was the water, and it was warm. You can put your hand in. The others will tell
+> you about swords and so on. We tell ours to the end, and then everyone goes home and washes the feet of somebody in
+> their house that they would rather not.
+
+## What she is like
 - **She has no name that is said.** In summer she may be spoken of by titles: *Yakder* (the Walker),
   *Kumtsukhnu* (the One Who Counts), *Aru Nuzu* (the Old Guest). From first frost to the thaw she is only *Sa* (She).
 - **She is not evil and she is not kind.** She is owed. People do not ask her for things.
@@ -174,8 +197,23 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
 - **A household that was not whole** at the door that night expects a death within
   the year.
 
-## *Gorhufari Henwë*: the kings in the passes
+### At the door
 
+By the middle of the night one cannot feel the child's hand, and has to look to see if it is still in one's own. All down the valley
+there are people standing in front of their houses, and there is not one light. One had not known there were so many stars. The cattle steam.
+An old man has been brought out in a chair with every blanket in the house on him, and only his nose shows, and he is delighted.
+
+There is no sound at all. The stores stand open. Everything one has is standing out in the dark with its door open.
+
+Then it gets colder. It comes from the left. It is not a wind. The breath stops. The cow, who has been shifting, does not shift.
+And one is *counted*. There is no other word for it, and it is not like being looked at by a person, who sees that you are fat, or that you
+are sorry. It is much less than that. *One*. It goes over the child: *one*. It goes over the old man with exactly
+the same care, and the calf, and the baby who has been in the world for six days. There has never in one's life been
+anything so cold, nor so fair.
+
+It moves on to the next house. Down the whole valley one can hear people begin to breathe.
+
+## *Gorhufari Henwë*: the kings in the passes
 - For four hundred years one house ruled the whole country from *Tsepyimstër*. Its rulers called themselves *Pashol*,
   the white kin, after the girl's hands.
 - **The first of them made a second promise:** that when he died he would not lie
@@ -191,8 +229,30 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
 - **The households say** that she stops before each king every year, and that she
   stays longer each time.
 
-## *Yakbēn*: the Cold City
+### What the seventh king was told
 
+*Each king is told the news on the first clear morning of the month. The steward stands at his right side and speaks at an ordinary
+pitch. It is written down afterwards. These are from the book of the seventh, who has sat in his pass for four hundred and eighty-one years.*
+
+> *Lord, it is a dry spring. Your daughter has the red fever, but she is over the worst.*
+>
+> *Lord, your daughter is to marry. He is a decent man, with a stammer.*
+>
+> *Lord, your daughter died in the night. She was eighty. She asked us to tell you that she had remembered the word for the little boat.*
+>
+> *Lord, they have found a way of making paper out of wood.*
+>
+> *Lord, there is no king now. We did not know how to tell you, and have put it off since the autumn. It was the grain. It was what you always
+> said about him. We are going to go on coming up, if it is the same to you.*
+>
+> *Lord, my father has died, whom you will remember. I am the new one. I am not used to it yet.*
+>
+> *Lord, nothing this month. There were foxes.*
+>
+> *Lord, they say in the west that she is not real. I looked where you were looking for a good while this morning. I have brought you
+> the thick robe.*
+
+## *Yakbēn*: the Cold City
 - The twelfth king wanted grain for a war, and took it from *Sari Hali*.
 - That winter she did not turn at *Tsepyimstër*. She walked on into the
   capital. It was a city of two hundred thousand people. Those who lived to leave
