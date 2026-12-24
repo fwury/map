@@ -77,17 +77,17 @@ learning to read is conversion.
 
 | When | What happened |
 |---|---|
-| About 2,300 years ago | ***Jitsri Retar*** (the Finding)**.** A resin caravan shelters from a dust storm in a cave above the salt basin of the southern desert (about 16.5°S 51.1°W) and finds a sealed vessel of leaves. The leaves begin to crumble in the air. The caravan stays one full *Hanëkhëli* (the Greater Moon) copying them onto nine tent-cloths. Eleven of its people die of thirst. |
-| 2,300–2,150 years ago | ***Senajetarka*** (the Drawing, "the sand-carvings")**.** The road people name the *jitstsika* by their pictures and draw them in the sand at every camp, one a night. |
-| About 2,200 years ago | ***Cherar Jitska*** (the Corrected Copies, "the healed writings")**.** Learned strangers from the north bring the incense towns "true copies, corrected from a faulty road copy". Three *jitstsika* are shaped differently. The towns accept them. |
-| About 2,100 years ago | ***Kan Sips*** (the First Bench)**.** A widow of an incense town teaches the *jitstsika* to the town's children in her courtyard, for nothing. Within a generation every *jitstsi* has a use in tallies and contracts, and the towns can write. |
-| About 1,950 years ago | ***Dovar Wekhaka*** (the Taking of the Cloths)**.** A town lord seizes the nine tent-cloths from a road camp "for safe keeping". The road people call it *Nodar Wekhaka* (the Imprisonment, "the bound cloths") and have not forgiven it. |
-| 1,900–1,600 years ago | ***Rō Lū Teku Sotaka*** (the Twenty-Nine Houses)**.** Each *jitstsi* receives offerings. *Jitstsikheli* (the month of signs) is fixed. School-temples spread along every road that carries a contract. |
-| 1,600–1,000 years ago | ***Hatbiks*** (the Carrying, "the boat-going")**.** Merchants take *Rettsirs* overseas. The *Rettsirarë* become the scribes and accountants of peoples who cannot read. |
+| About 2,300 years ago | ***Jitsri Retar*** (the Finding). A resin caravan shelters from a dust storm in a cave above the salt basin of the southern desert (about 16.5°S 51.1°W) and finds a sealed vessel of leaves. The leaves begin to crumble in the air. The caravan stays one full *Hanëkhëli* (the Greater Moon) copying them onto nine tent-cloths. Eleven of its people die of thirst. |
+| 2,300–2,150 years ago | ***Senajetarka*** (the Drawing, "the sand-carvings"). The road people name the *jitstsika* by their pictures and draw them in the sand at every camp, one a night. |
+| About 2,200 years ago | ***Cherar Jitska*** (the Corrected Copies, "the healed writings"). Learned strangers from the north bring the incense towns "true copies, corrected from a faulty road copy". Three *jitstsika* are shaped differently. The towns accept them. |
+| About 2,100 years ago | ***Kan Sips*** (the First Bench). A widow of an incense town teaches the *jitstsika* to the town's children in her courtyard, for nothing. Within a generation every *jitstsi* has a use in tallies and contracts, and the towns can write. |
+| About 1,950 years ago | ***Dovar Wekhaka*** (the Taking of the Cloths). A town lord seizes the nine tent-cloths from a road camp "for safe keeping". The road people call it *Nodar Wekhaka* (the Imprisonment, "the bound cloths") and have not forgiven it. |
+| 1,900–1,600 years ago | ***Rō Lū Teku Sotaka*** (the Twenty-Nine Houses). Each *jitstsi* receives offerings. *Jitstsikheli* (the month of signs) is fixed. School-temples spread along every road that carries a contract. |
+| 1,600–1,000 years ago | ***Hatbiks*** (the Carrying, "the boat-going"). Merchants take *Rettsirs* overseas. The *Rettsirarë* become the scribes and accountants of peoples who cannot read. |
 | About 1,200 years ago | **The *Nemar Jitsri Tsapnwë*** (the Blank-keepers) appear. |
-| About 900 years ago | ***Selijitsri Niks*** (the Primer Dispute)**.** Scholars of the revived academies declare that the book was a child's first reader. The temples are outraged. A party of *yunā* (teachers; one is a *yuna*) answers, "Yes. And what else would they have saved?" |
+| About 900 years ago | ***Selijitsri Niks*** (the Primer Dispute). Scholars of the revived academies declare that the book was a child's first reader. The temples are outraged. A party of *yunā* (teachers; one is a *yuna*) answers, "Yes. And what else would they have saved?" |
 | About 830 years ago | ***Jitsniksdō*.** Polity 27 is founded on the incense road, ruled by those who pass its examinations. Road people are barred from sitting them. |
-| About 300 years ago | ***Tsefar Sipsëka*** (the Free Benches)**.** The schools vow to teach any child of any people for nothing. The missions beyond the roads begin. |
+| About 300 years ago | ***Tsefar Sipsëka*** (the Free Benches). The schools vow to teach any child of any people for nothing. The missions beyond the roads begin. |
 | The last century | Printing; the quarrel over whether a printed *jitstsi* is a *jitstsi*. *Jitstsi Mōs Lū* (the Thirtieth Sign) is expected at *Lam Mukimël* (the Long Eclipse). Scholars notice that the road people's sand-shapes match ancient fragments better than the temples' books do. Several of them stop publishing. |
 
 ## The book
@@ -105,24 +105,24 @@ learning to read is conversion.
 - **Strangers among the gods.** The finders were desert people. They worshipped *Dakh* and
   *Hat* for a thousand years before most of them had seen either, and *Dakh*'s oldest images
   are guesses.
-- ***Tsun Kan Jetarka*** (the Six Pictures)**.** The strip that fills the last leaf:
+- ***Tsun Kan Jetarka*** (the Six Pictures). The strip that fills the last leaf:
   1. A child and a goat at a door.
   2. The door open. The goat is gone.
   3. The child on a road, in rain.
   4. The child asleep under a tree, at night, alone.
   5. A stranger's hand holding out a bowl. The goat is drinking.
   6. The child and the goat at the door. The mother is there.
-- ***Nemar Jits*** (the Blank)**.** After the strip the book had one ruled page with nothing on
+- ***Nemar Jits*** (the Blank). After the strip the book had one ruled page with nothing on
   it.
 - **Nothing else.** There are no laws, no prayers and no names of authors. Everything the faith
   teaches has been drawn out of twenty-nine pictures and one story.
 
 ## Belief
 
-- ***Yot Jetnwë*** (the Writers)**.** Someone made the book and sealed it for the living to
+- ***Yot Jetnwë*** (the Writers). Someone made the book and sealed it for the living to
   find. The *Rettsirarë* call them *Yot Jetnwë*, know nothing about them, and do not worship
   them.
-- ***Rettsirar Harë*** (the Shown Ones)**.** The twenty-nine *jitstsika* are gods. Each is what
+- ***Rettsirar Harë*** (the Shown Ones). The twenty-nine *jitstsika* are gods. Each is what
   its picture shows and everything a child would understand by it:
   - *Tsōp* is keeping, stores and patience;
   - *Hufa* is leaving and coming home;
@@ -139,7 +139,7 @@ learning to read is conversion.
   - ***Jetar Yap*** (the fourth picture) is the night under the tree, when nothing has been
     found. Every life has one. *Sa jetar yapdë lā*, "She is in her fourth picture", is said of
     anyone in despair, and what is owed to such a person is company.
-  - ***Dōri Pakh*** (the stranger's hand)**.** The goat is saved by someone who is never shown
+  - ***Dōri Pakh*** (the stranger's hand). The goat is saved by someone who is never shown
     and never thanked. To be the hand in someone else's *Jetar Tsun* (the fifth picture) is the
     highest thing a person can do.
   - **The mother at the door** did not go looking. Whether she was right to wait is the oldest
@@ -152,20 +152,34 @@ learning to read is conversion.
 - **To teach is the holiest act,** above offering and above prayer. Keeping a thing one knows to
   oneself is the characteristic sin, and the faith calls it *nodar jits*, "closing the book".
 
-## Practice
+### *Alari Muk*, the night under the tree
 
+One is taken out at dusk by one's *yuna*, who points at a tree and goes home. There is nothing to do. A person who has spent
+twenty years among walls of writing finds that they have been reading, all this time, without a pause: signs, faces, the
+grain of the bench. By midnight there is no light to read by. The eye goes on trying for a good while, like a hand
+feeling along a shelf.
+
+And then most people cry, and are quite clear that it is about something. The goat has a face. It is a brother, or the
+work one was going to do. One had said for years that one was looking for it.
+
+It gets cold. Something with small feet comes to see what one is. Towards morning there is a stretch that nobody has found the words
+for, in a faith that has a word for everything. The *yunā* only say that the
+fourth is the one picture of the six with no road in it, and that whoever made the book must have sat there too, because
+they have drawn the leaves so carefully.
+
+## Practice
 ### The bench
 
 - **School is temple.** Every town of the faith has a ***sipssota*** (bench-house): a courtyard
   with rows of low benches facing a white wall. It is the only temple there is. The gods'
   twenty-nine niches run along the wall above the writing-line.
-- ***Ukjitstsi*** (the morning sign)**.** Each school day begins with the day's *jitstsi* drawn
+- ***Ukjitstsi*** (the morning sign). Each school day begins with the day's *jitstsi* drawn
   large on the wall by the *yuna*, named aloud by everyone, and copied by every hand present.
   That is the service.
 - **Anyone may sit.** Adult converts sit on the benches among the children and are corrected by
   them. Merchants, soldiers and grandmothers learn their *jitstsika* beside six-year-olds. The
   faith thinks this is good for them.
-- ***Tsefar Sips*** (the Free Bench)**.** No child of any people may be turned away or charged.
+- ***Tsefar Sips*** (the Free Bench). No child of any people may be turned away or charged.
   Other faiths' parents send their children for the reading and get them back praying to
   *Tsōp*.
 
@@ -180,13 +194,13 @@ learning to read is conversion.
 
 ### The year
 
-- ***Jetkheli*** (the Copying Month)**.** Once a year every reader copies the twenty-nine
+- ***Jetkheli*** (the Copying Month). Once a year every reader copies the twenty-nine
   *jitstsika* and the strip by hand onto a new cloth for their household. The old cloth goes to
   *Jitstalka* (the wall; see below).
 - ***Retarri Muk*** (Finding Night) ends *Jetkheli*. A goat is loosed in the town at dusk and
   every child hunts it by lamplight. Whoever finds it leads it to the *sipssota* door, where the
   town's oldest woman is waiting. Then everyone eats.
-- ***Lū Kan*** (the Eleven)**.** A day without water from dawn to dusk, for the eleven who died
+- ***Lū Kan*** (the Eleven). A day without water from dawn to dusk, for the eleven who died
   copying.
 
 ### The examinations
@@ -243,7 +257,7 @@ learning to read is conversion.
 
 - ***Yunā*** are the only clergy. They marry, are paid by the town, and are examined by other
   *yunā*. A town without a *yuna* is counted as outside the faith.
-- ***Kapdirnwë*** (the Overflowing)**.** Some *yunā* cannot stop teaching. They explain things
+- ***Kapdirnwë*** (the Overflowing). Some *yunā* cannot stop teaching. They explain things
   to strangers in the street, give away trade secrets, and tell students what they were told in
   confidence. The faith reveres them, gathers them into its great schools, and has a quiet
   office, *Kapdirnwëri Tsapnwë* (the keepers of the *Kapdirnwë*), for dealing with the trouble
@@ -319,8 +333,8 @@ like a school. The names here come from
 3. ***Yamarjitsri Shim*** (the notaries' law of contract), which is where the money and most of the learning are.
 4. **The *jetarkhirs*** (the commentary) on *Tsun Kan Jetarka*, in three schools.
 5. ***Senari Lakhu*** (the road people's religion), which is older than the towns' and has no schools.
-6. ***Tsotri Pelsotaka*** (the workshops of *Tsot*)**.**
-7. ***Nemar Jitsri Ūm*** (the fear of *Nemar Jits*)**.**
+6. ***Tsotri Pelsotaka*** (the workshops of *Tsot*).
+7. ***Nemar Jitsri Ūm*** (the fear of *Nemar Jits*).
 
 ### The *jitstsiholka*
 
@@ -358,7 +372,7 @@ and a trade. Where the faith spread it gave local gods a *jitstsi* to live under
     is three lines and the rest is custom;
   - *Ukri Pakh* (the eastern hand) of the cities of Ēkudō, which allows a contract to be amended and
     is thought slippery by the other two.
-- **The *yamarjitshali*** (the fee)**.** A fixed part of every contract fee goes to the local *sipssota*. This is
+- **The *yamarjitshali*** (the fee). A fixed part of every contract fee goes to the local *sipssota*. This is
   how the benches are paid for, and why teaching can be free.
 - Fine writing is the faith's chief art. A great *jetnu*'s contract is kept and shown.
 
@@ -377,8 +391,17 @@ one, and it shows in how they treat a pupil who is failing.
   since the child had somewhere to come back to. It is strong among women *yunā* and
   among the old, and is the mildest of the three.
 
-### *Hanë Sipssotaka* (the great schools)
+**One picture, three ways.** The third shows a child on a road, in rain. Every *yuna* has to speak on it before being let
+loose on a class. These are openings that pupils still quote.
 
+- *From the Door:* "Look at the feet. One is in front of the other. That is the whole of the picture, and you may put down
+  your chalk and go."
+- *From the Tree:* "The child has no idea where the goat is. I would like us all to stop being so pleased with the child for a moment, and
+  to be on that road. It is wet. It was a stupid goat. You are eight."
+- *From the Mother:* "Who drew this? Someone who could see the child. The child is walking away from us; we see her from the back; and we are
+  dry. We are standing in the door."
+
+### *Hanë Sipssotaka* (the great schools)
 Five *sipssotaka* have grown into places of higher learning, each known for one thing: contract,
 medicine, reckoning and the sky, languages, and making. A *yuna* who has sat at one is called
 a *lamsips yuna* (long-benched). They are paid for by merchants' gifts and by the contract fee.
@@ -387,11 +410,29 @@ a *lamsips yuna* (long-benched). They are paid for by merchants' gifts and by th
 
 - ***Jits*** (the book): twenty-nine *jitstsika* and six pictures.
 - **The three commentaries,** each of some hundreds of volumes.
-- ***Jitskolri Jetarka*** (the walls)**.** A ruling of a *jitskol* is left standing on the wall where it was drawn,
+- ***Jitskolri Jetarka*** (the walls). A ruling of a *jitskol* is left standing on the wall where it was drawn,
   so the case law of the faith is spread over the walls of old schools, and a jurist
   must travel to read it.
 - ***Tsukhwatsika*** (counting songs), by which every child learns the order. There are hundreds, and
-  adults sing them at work.
+  adults sing them at work. This one is from the incense towns and is for skipping:
+
+  > *Jar, and the Goat got out of the Door,*
+  > *Mother said Rain and it rained some more.*
+  > *Hand on the Bird and the Bird down the Well,*
+  > *Lamp on the Road and nobody to tell.*
+  > *Tree for a roof and Bread for the Dog,*
+  > *Eye like a Stone at the back of the fog.*
+  > *Knife by the Fire and Fish by the Boat,*
+  > *Foot in the House with the mud and the Goat;*
+  >
+  > *What's that?*
+  >
+  > *Snake!*
+  > *Moon in the Bed and the Moon in the Bowl,*
+  > *Rope for your Father to climb up the hole,*
+  > *Star.*
+
+  At *What's that?*, which is where the twenty-second comes, everyone stops dead, and whoever moves is out.
 - ***Senawatsika*** (the road people's chants), which are not written.
 
 ### Practice compared
@@ -464,7 +505,7 @@ Tsapnwë* expect nothing and say that is the lesson.
 - **The *Kapdirnwë*** are hosts of *Yunahar*'s pieces. A piece does not make its host know
   things. It makes them unable to keep a thing to themselves. The great schools of the
   *Rettsirarë* hold more of the pieces in one place than anywhere else in the world (plot 4).
-- **Literacy feeds *Uzahar*** (Memory)**.** Every wall of kept writing is an offering to it, and
+- **Literacy feeds *Uzahar*** (Memory). Every wall of kept writing is an offering to it, and
   *Tsefar Sipsëka* are the largest gain *Uzahar* has made since *Ritsidëhu* (plot 15).
 - ***Nemar Jits* is real expectation with no shape yet.** A hundred million people have waited
   2,300 years for a *jitstsi*. At *Mul Imëlkap* they will look up, and whatever most of them

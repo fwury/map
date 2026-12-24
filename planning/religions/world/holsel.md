@@ -175,8 +175,43 @@ There is no daily rite and no weekly one. Practice gathers around deaths and vis
   *Hantsirs* (the Airing). People come when they can: on the *tsapar*'s death-day, before a
   marriage, before a voyage.
 
-### The year
+### A wall in a kitchen
 
+*From a net-maker's house in one of the island ports, copied with leave. It is written up in charcoal by whoever thinks of it. The visit
+was nine days off.*
+
+> - the roof is done
+> - the little one walks
+> - the little one is called after her. TELL HER THIS FIRST *(underlined, in another hand)* no, last
+> - your sister was asking for you
+> - they have put the price of tar up
+> - Gran's pear tree came down in the wind but we got the pears
+> - I have stopped the drinking. *(below, small)* he has
+> - the cat *(crossed out)*
+> - ask her what was in the fish stew it is never right
+> - she will ask about Father. Who is going to say it
+> - I will *(a third hand)*
+> - the little one has her ears
+
+### The next room
+
+One sits on a stool that is lower than one would like. The *sips* is a square of shadow with a white bundle in it the size of a
+loaf. One says the name, and one's own, and feels foolish, and there is a wait, in which somebody can be heard two
+rows down, laughing.
+
+*Who's that?*
+
+It comes from no farther off than the next room, from someone who has looked up from doing something. It is not a voice *like*
+hers. And one has practised, and is sixty years old, and says: *It's me, Mam.* And there is that little breath
+she always took. *You sound tired,* she says.
+
+Then one tells her, and she cannot get over it. A great-grandchild! With the ears! She wants to know who the father is. She wants to
+know if one is eating. In an hour she has the whole of it, all thirty years, and is as happy as a person can be; and one
+gets up, with stiff knees, and says, *I'll come at the new year,* and she says, *Do, and bring the boy, I've never seen
+him*; and one has not reached the end of the row before she is again as she was, of an afternoon, with the window open,
+wondering why nobody has been.
+
+### The year
 - ***Hantsirs*** (once a year, in the driest month of each terrace's own country). Every
   *berpumi* is taken out, unwrapped, dusted and wrapped in fresh cloth by the family. The terrace
   is one great picnic among the dead for nine days. It is the faith's only festival.

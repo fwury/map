@@ -218,8 +218,43 @@ people's own language. It is held to be the tongue of *Wōnkunader*.
   village, kin and a marriage rule. It has been done perhaps forty times, mostly by salt
   traders who gave up asking to buy the salt.
 
-## Organisation
+### A child's lane
 
+*From a* Wōnbēnri Khirs, *given by a girl of fourteen at the largest town. She stands on the Map with her eyes shut and
+walks as she speaks. The elders of her village walk beside her and say nothing unless she steps through a wall.*
+
+> *I come up from the boats. There are nineteen steps and the ninth is broken. On my left is the net-loft of the
+> widow's sons, who do not speak to the house across from them, because of the drain.*
+>
+> *I turn at the well. The well has a fig growing out of the side of it. It was remembered in my great-grandmother's
+> time and everybody voted for it at once, as if they had only been waiting to be told.*
+>
+> *Here the lane is so narrow that you must let the other person go first. My uncle and the harbour-master stood here
+> from noon till the lamps were lit.*
+>
+> *This door is blue. This door is blue. This door is not agreed.*
+>
+> *Here you can smell bread.*
+>
+> *This is ours. The step is worn on the right side, since we all come out in a hurry. My grandfather is in there. He
+> went in the spring. He will have the lamp in the back room because of his eyes. There is the hook, and there is
+> his coat. He has not hung mine up, he will have put it over the chair.*
+>
+> *I do not go in. I know the way, and I have shown you, and I come back down.*
+
+She opens her eyes and is standing in the desert, on a floor, at two in the morning. It is said that you can tell at this
+moment whether a child will stay. Those who will stay look down at once to see where they have got to. The others look
+at the lamps.
+
+### In the water
+
+Those who have remembered say that it does not feel like making something up. One stands in the pull of the flood, in the
+dark, with the wet cold at the ribs, and thinks of nothing. Then there is a door. It was always there. One had been
+walking past it the whole of one's life, and one is ashamed, and says aloud, *It is green, the paint has gone at the
+bottom where the dog scratches,* and on the shore behind someone very old cries out. No one is ever asked how they
+knew it was so. Everyone who voted for it had the feeling of coming round a corner.
+
+## Organisation
 - Each town is governed by the *wōnbēnri orwë* (the elders of the Far villages) of the
   *wōnbēnka* its people belong to. A *wōnbēn* is usually spread over many towns, so its elders
   tie the shore together.

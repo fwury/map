@@ -77,8 +77,22 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
   brother who died at the lake. Then the *pīrspumi* is hung up empty and the new season's
   begins.
 
-## Two sets of kin
+### On the road
 
+After the *Gāttal* there is no grass that belongs to anyone. The wind has nothing to lean on. People ride closer than they need to,
+and do not know why they have lowered their voices. Behind there is a country that has stopped listening. Ahead there is one that has not begun. If
+a horse founders here, or a child is born, there is nobody to tell, and it is a different thing from being alone. It is as when one
+wakes in the night in a strange tent and cannot remember which way one is lying.
+
+What there is, is the bundle. It rides on the lead mare's off side, and it is about as heavy as a lamb. Someone always rides beside it.
+A mother will put her child's hand on the felt and say: *Here he is*, or *Here she is*, according to which way they are going. The old people
+say that in forty days of nothing it is the only thing which is on its way *to* somebody, and that all the rest of
+us are just keeping up.
+
+And one morning the ponies' ears come forward. There is a smell of water. No one shouts. The woman who has the bundle begins to
+comb her hair.
+
+## Two sets of kin
 *(Also in place of the outline's two names and two laws.)*
 
 - A clan winters beside one set of neighbours and summers beside quite another. So every
@@ -179,9 +193,9 @@ Six strands:
 1. *Pīrs* itself, which began as a tax;
 2. the older religion of *Hit*, which survives in women's *Sēwwatsika* (milking songs);
 3. the law of the road and the *Gāttal*;
-4. the *rahseliholka* of young raiders, and the *Wekhapirā* (the felt-sisters);
+4. The *rahseliholka* of young raiders, and the *Wekhapirā* (the felt-sisters);
 5. the singers and the keepers of clan bundles;
-6. the *henu*'s court religion at the lakes.
+6. The *henu*'s court religion at the lakes.
 
 ## History in eras
 
@@ -215,7 +229,7 @@ Six strands:
 
 ### VI. *Ralmetri Lām* (the age of plough, fence and rail; the last 300 years)
 - A third of the people settle. Among them, about sixty years ago, a woman remembered as
-  **the *Hitokhpārnu* (the Sod-carrier)** begins to preach that the two were always one *Hit*.
+  **The *Hitokhpārnu* (the Sod-carrier)** begins to preach that the two were always one *Hit*.
 
 ## History at a glance
 
@@ -248,7 +262,7 @@ Six strands:
 - **The *Khemwan* (the lake assembly).** Each summer the *Henudōholka* gather at the northern lakes for
   twenty days. Law is made there by acclamation, marriages are agreed, races are run, and
   the *henu* lays a green sod before the clans to be confirmed for another year.
-- ***rahseliholka*.** Boys who turn fifteen in the same summer are made one set, named for that
+- ***Rahseliholka*.** Boys who turn fifteen in the same summer are made one set, named for that
   year's foals. They ride and raid together for *Tsun Rō Rahkhumāka* and are then **unsaddled**
   in one rite, after which they may marry and may not raid. A set is a brotherhood for
   life, and it crosses clans.
@@ -260,7 +274,7 @@ Six strands:
   event worth keeping. Its keeper, an old woman, can tell the clan's history by taking
   the things out in order. It is the only archive on the steppe.
 - **The *Durukhomnwë*** ride a circuit of *Gāttalka* each travelling season.
-- **Dues.** A levy of horses (*rahhali*) to the *henu* at the lakes. *tsithalika* (well-fees) to the
+- **Dues.** A levy of horses (*rahhali*) to the *henu* at the lakes. *Tsithalika* (well-fees) to the
   *Gāttalsopnwë*. Gifts to singers. A fee to a *wakhpārnu*.
 
 ## The lore
@@ -270,11 +284,45 @@ Six strands:
   place, and most people never hear it straight through.
 - ***Sēwwatsika*** to *Dōchena*, sung by women at dawn. Their language is so old that
   the singers do not follow all of it.
-- ***rahseliwatsika* (set songs),** composed by each *rahselihol* (age-set) about itself, and mostly boasts.
+- ***Rahseliwatsika* (set songs),** composed by each *rahselihol* (age-set) about itself, and mostly boasts.
 - **The *Orwëri Khelan* (the elders' testimony),** held by the empire.
 
-### What is argued about
+### From *Hīmsniks*, the Courting
 
+*Hirdō sends word by the cranes in the second night; Kumdō's answer comes in the eighth. So the question is sung only in the north, and its
+answer only in the south, by which time the singer will have ridden for forty days.*
+
+> **The second night (on the summer grass)**
+> *Tell her that I am very large.*
+> *Tell her I have a thousand lakes, and stood on my head in each of them.*
+> *Tell her I threw the thunder up and caught it.*
+> *Tell her about the horses. Do not say I told you to.*
+> *Ask, if it comes up, what she does all day.*
+>
+> **The eighth night (in the winter valleys)**
+> *Tell him the reeds are cut.*
+> *Tell him an old ewe died and I have covered her.*
+> *Tell him I heard something, a long way off, about midsummer,*
+> *and that the dogs got up.*
+> *Tell him I keep his grass. It is under the snow. It is all here,*
+> *every blade, lying down, the way he left it.*
+> *I do not say that I look at it.*
+
+An old herder of the free clans, who had heard both many times, was once asked whether the two would ever meet. *They are
+married,* she said. *Somebody has to carry the pot.*
+
+### A milking song
+
+*Nobody follows all of the words now. The women say that it is the mare who has to understand it.*
+
+> *Under-us, Under-us,*
+> *let down, let down.*
+> *You are not here and there. You are not then and now.*
+> *You are only long.*
+> *Let down, Under-us.*
+> *I have my cheek against you.*
+
+### What is argued about
 - **One pair or many?** The empire says one. Its tax depends on it.
 - **Which is the husband?**
 - **Are *Kandōwan* still of the faith?** They say a bundle hung in honour is a bundle.
@@ -306,7 +354,7 @@ Six strands:
 
 ## Holy places
 
-- ***Hirdōri Khemka*** (the lakes)**.**
+- ***Hirdōri Khemka*** (the lakes).
 - **The *Hanë Kumdōri Ala* (the Great Poplar)** of the south, the oldest of the *Kumdōri Alaka*.
 - **The *Kan Gāttal* (the First Cairn),** which was the chief customs post of the two *henwë*.
 - **The *Watsikari Ral* (the Field of the Songs).**

@@ -72,7 +72,7 @@ Building is the worship, and all of life is arranged round it.
   the *Belarbēnka* and sit at *Pakhpumi*.
 - **Death is *Wārtsips* (giving back).** The body is laid in an open *wārsips* (niche) in the family's oldest wall,
   and a palmful of mineral water is poured on the face. Nothing more is done. The stone
-  closes over the *wārsips* within a generation. a *belarbēn* is built round its dead, and
+  closes over the *wārsips* within a generation. A *belarbēn* is built round its dead, and
   everyone knows whose wall they are leaning on.
 
 ## The *Huryë* (the quick) and the slow
@@ -91,8 +91,60 @@ falls on dealing with them.
 - **Mourning the *Huryë*** is the commonest grief. A Talkhē of two hundred has buried every
   human friend it ever had, several times over. They do not speak of it to the *Huryë*.
 
-## What is believed
+## Words over stone
 
+Because everything said beside a wall is kept, the Talkhē have few words for use there, and
+have been choosing them for a very long time.
+
+**On setting the first two stones of a marriage.** It is said by both, together, with the rubble
+still in their hands.
+
+> *I do not know you yet. I will. There is time.*
+> *Here is mine. Here is yours. Neither will be found again.*
+> *Whatever I am when it is finished, I will come and lean on it.*
+
+**On the niche,** said by the youngest of the kin who can speak, since theirs is the voice that
+will be longest in reach of it:
+
+> *You were quick once. You were slow a long while. Now be slower.*
+> *We are building the stair. I will tell you when it turns.*
+
+And they do tell. All through a Talkhē city, late in the day, there are people standing with a
+hand on a wall, saying to it that the stair has turned.
+
+**A finding.** The *pakhrits* of the city of the joined walls in the matter of two houses and a
+well, which took the *Dēltalë* six days, in the form in which the steppe empire's scribes copied it:
+
+> *There was no wall here, and then there was. Those who set it were tired.*
+> *One was with child. She sat down often. This stone is where she sat.*
+> *There was a well. It was dug by neither house. Whoever dug it was glad.*
+> *Many years. Feet, water, feet.*
+> *Then a day on which something heavy was let fall and not picked up. After it the one
+> house goes round by the north.*
+> *Nothing was sworn here. We looked for an oath, since both of you spoke of one. There is
+> only somebody waiting, for most of a day, by herself.*
+> *That is what is here. It is not ours to say what you should do.*
+
+The two houses, having come to law over the ownership of a well, went away and did not return to
+court. They are said to have asked each other who she was.
+
+## What it is to be slow
+
+For the young the faith is a set of manners. It becomes something else at about a hundred and fifty,
+when the stone has crossed the back and feeling has begun to return to it. The *Dēltalë* speak of
+this seldom, and only to those it has already happened to. What the others have gathered is this.
+
+- At first one notices weather a day or two before it comes. Then the seasons, as a pressure, like
+  a tide. The quick begin to pass one in the street as birds do.
+- Sitting with the back to a grown wall, one stops being able to find the place where the back ends.
+  It is not frightening. *Somebody has put a coat round you,* one of them told a grandchild.
+- There is company in it. It has no face and wants nothing. It was there before one came, and
+  has been, all this time, going the same way at the same pace.
+
+They call this *Taloru* when they must call it something. Asked whether it knows them, the old say
+that they do not think it knows anything, and that they have never felt so little need to be known.
+
+## What is believed
 - **The stone is *Taloru* (elder kin).** It is slower, older and more patient than its quick children. It
   does not hear prayer and is not asked for anything.
 - **A life is a slow growing toward the stone.** Dying completes it.
@@ -132,7 +184,7 @@ matter was closed.
 
 ## Who does what
 
-- **The *Dēltalë*** govern. a *belarbēn* is ruled by a council of them.
+- **The *Dēltalë*** govern. A *belarbēn* is ruled by a council of them.
 - ***Wārtsapnwë* (wall-wardens)** are families who tend a public wall and see that the *imëltalka* are well
   set.
 - **There are no priests,** and no body above a city. Cities send their *Dēltalë* to one
@@ -158,7 +210,7 @@ matter was closed.
 - ***Wimtaldō*.** The kin here are single standing crystals, each tended by one family.
   A family's standing depends on the height of its crystal, and the *Wimtaltsapnwë* are far more
   given to rivalry than the wall-builders.
-- **The pinnacles.** the *Talkapwan* take in the hunted of every people. A quarter of those living
+- **The pinnacles.** The *Talkapwan* take in the hunted of every people. A quarter of those living
   in them are not Talkhē, and have been there for centuries.
 - **The *Wōntalpārnwë*.** Under two foreign states, families carry a home stone and water it. A
   stone carried for six generations without going home is said to have forgotten its wall (*Tal wār lakōl*),
@@ -166,7 +218,7 @@ matter was closed.
 
 ## What does not grow well
 
-- **The rule of the very old.** the *Dēltalë* govern, the *Dēltalë* judge, and the *Dēltalë* find at
+- **The rule of the very old.** The *Dēltalë* govern, the *Dēltalë* judge, and the *Dēltalë* find at
   *Pakhpumi*. A person of ninety is a youth and has no voice. Nothing changes within a human
   lifetime, and the young leave for the steppe.
 - ***Tē Tsōar Wārka* (unfinished walls).** A marriage that fails leaves a wall half grown. It may not be pulled

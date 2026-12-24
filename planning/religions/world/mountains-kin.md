@@ -59,8 +59,26 @@ paved terrace on the mountain, a pool's edge, a slab at the rim of the pan.
 A family gives a few nights each cold season. A clan gives together on the longest night. In
 *Yak Mundō* (the cold south) they give for weeks. It is hard, and it is what a person boasts of.
 
-## The household
+### A night on the floor
 
+The first hours are easy, and there is a kind of pride in them. One stands with one's own people in the
+dark and feels the day going out through the soles, and the stone taking it. By midnight that is
+spent. What goes after it is what one lives on.
+
+First the hands go. Then the cold sets round the ribs, and old people begin to sway, and those on each side
+lean in until they are propped. Frost creaks when anyone breathes. It is known to be dangerous. A few
+die in it every winter, and are said to have been generous.
+
+Somewhere in the last third of the night comes what they climb up for. One has stopped being able to
+feel the feet, and with them the place where the feet stop. The stone is warm. One knows that it is
+one's own warmth and has been the whole time, and yet it is coming *up*. It is slow, and it smells of iron.
+Something under the mountain, enormous, half asleep, has turned over toward the weight on her
+back, as a grandmother does in bed with a child who has crept in. She does not wake. She only makes room.
+
+It lasts about as long as it takes to say so. In the morning no one asks who had it. They can tell by
+who is quiet on the way down.
+
+## The household
 A hot place is not one god. It is a household.
 
 | Who | What |
@@ -115,13 +133,13 @@ to salt people her mother, who was here when the mountain was not.
   goes home to give to their own once a year. Children belong to the mountain they are laid
   on.
 - **Death.** The dead are given back: laid on cooling lava or lowered into a vent in the arcs,
-  buried in salt at the pans, laid in *hirkutë* (the warm mud) at the springs. People say *Hiroruwë twōl* (gone to Grandmother; gone home). They and
-  serve in the household.
+  buried in salt at the pans, laid in *hirkutë* (the warm mud) at the springs. People say *Hiroruwë twōl* (gone to Grandmother; gone home). They
+  serve in her household.
 
 ## What is believed
 
 - **Warmth comes from the *Hirorwë*.** A Hirkhē body only carries it about.
-- **What is taken at night is owed.** the *Imëlkapri Hīms* and the *Muktsips* pay it.
+- **What is taken at night is owed.** The *Imëlkapri Hīms* and the *Muktsips* pay it.
 - **A mountain is a person.** She can be pleased, hurt, quarrelled with and made up with. She
   is not good or evil, and she is not obeyed. She is kin.
 - **To take warmth unasked is the root of every wrong.**
@@ -149,8 +167,32 @@ fostering.
 ash. They have not spoken since, and their clans do not marry. Every arc has its own two
 sisters.
 
-## Who does what
+### From a quarrel song
 
+*The* Koswatsika *of the two sisters are sung in the central arc by two choirs, with a valley between. Each
+side has only ever learned its own part. This is from the year of the burying.*
+
+> THE NORTHERN CHOIR
+> *Sister, my grass is under your spittle.*
+> *Sister, eleven doorways are full of you.*
+> *I had a boy who could whistle to goats.*
+> *I look for his heat at evening and count to nothing.*
+>
+> THE SOUTHERN CHOIR
+> *Sister, you had them all on your knees.*
+> *Did one of them ever look over here?*
+> *I shook, and they said:* she is settling.
+> *I smoked, and they said:* it will rain.
+>
+> THE NORTHERN CHOIR
+> *I would have sent you some, had you asked.*
+>
+> THE SOUTHERN CHOIR
+> *Sister, I asked. That was the asking.*
+
+After it both choirs stand silent. By custom, if the wind is right, each can hear the other going home.
+
+## Who does what
 - **A *hirorukhornu*** (speaker) in each clan speaks for the clan to *Hiroru* and for her to the clan. It is
   usually the oldest person fit to climb. The *hirorukhornu* reads her moods, sets the days of the
   waking, and says when a *Dūri Ips* is due.

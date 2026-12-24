@@ -93,8 +93,30 @@ every *Pakh*, once, alone at night with someone else's ox: why does a living god
 - **The *hartsyë* (the small gods)** are gods of wells, mares, barley, the east wind and the hearth.
   They take their offerings and answer for themselves, in small ways, as they always have.
 
-## What the *Sotahol* believes happened
+### Four of the Acts
 
+*Acts are told flat, without a moral, and a child who asks what one means is told it again.*
+
+> **The 31st.** *A man moved a boundary stone by one pace, at night. In the morning he found that the stone was where it had been.
+> He moved it again. In the morning it was where it had been, and his house was a pace to the west.*
+>
+> **The 208th.** *A widow's mare strayed in the snow. He walked in front of it. The widow heard the latch and saw the mare,
+> and in the snow the tracks of the mare only.*
+>
+> **The 400th.** *A village shut its gate two days early, having had a thin year. The herds went by along the wall. He
+> stayed outside with them. It was a long winter. In spring they opened the gate and he came in with the others and was
+> hungry, and there was nothing in the village to give him.*
+>
+> **The 614th.** *A queen asked him if it would hurt. He said that it would. She held up her arms, as a child does to have a shirt
+> put on.*
+
+One from the Unnumbered, which every grandmother has and no house will allow:
+
+> *A girl was sent to the gate to curse her brother, and when she got there she had forgotten what for. She did not like to
+> go home without having done anything. She said: Are you there? He said: Yes. She said: So am I. They stayed until the
+> bell for supper.*
+
+## What the *Sotahol* believes happened
 - *Gulyër*, the river power of the deltas, took a king as its body and came south to break the
   *Wakhar*.
 - *Hitjenhar* entered a herder queen to meet it. He threw it back, and the *Gulyërri Henu* (the
@@ -133,9 +155,9 @@ and the following added sections come from `planning/conlang/names/hands-names-2
 
 It is a religion of two peoples with two languages, and it is made of seven strands:
 
-1. the *Pakhsangk*;
+1. The *Pakhsangk*;
 2. the old cult of *Hitjenhar* as a god of the boundary, with its long legend;
-3. the *hartsyë* of farm and camp, each with its own keepers;
+3. The *hartsyë* of farm and camp, each with its own keepers;
 4. the herders' cult of the queen;
 5. the houses of the *hāmtsapnwë*, with their law and their state;
 6. the mourning, which is the religion's public theatre;
@@ -146,8 +168,8 @@ It is a religion of two peoples with two languages, and it is made of seven stra
 ### I. *Wakharri Lām* (the age of the god of the line; about 5,000 to 1,300 years ago)
 - Farmers and herders meet along a moving line and make the *Wakhar*. The power that
   grows on that line is *Hitjenhar*.
-- He has many older faces: the *Alamet* (the Hedge), in the farmers' oldest songs; the *Hapbekri Gazhitsapnu* (the Herdsman at the Ford)
-  , among the herders; the *Mōskhē* (the Third Party), in the oaths of both.
+- He has many older faces: the *Alamet* (the Hedge), in the farmers' oldest songs; the *Hapbekri Gazhitsapnu* (the Herdsman at the Ford),
+  among the herders; the *Mōskhē* (the Third Party), in the oaths of both.
 - He has *harbēnka* (shrine towns) at the great crossings, with priests of both peoples. Stories of
   what he did number in the thousands.
 
@@ -230,8 +252,25 @@ It is a religion of two peoples with two languages, and it is made of seven stra
   is *Hitjenhari Yims*. Nobody can say whether it satisfied anyone else, because nobody may speak of
   it.
 
-### *Dan Pakh* (the left hand)
+### Somebody else's ox
 
+What the year is like cannot be asked, and so there is no name for it, though one person in three has been through it and is
+sitting at the same table.
+
+One goes out by the back. The dogs of one's own village know, and say nothing. It is four miles over the line to a camp where one
+has never been, and one is cold, and the ox does not want to come. By the second mile one has begun to talk to it. There is a
+great deal of sky. Somewhere ahead there are people asleep, who shut one's father's fingers in a gate, whose
+speech sounds like quarrelling, and one has learned from a chip of stone that their little girl has asked for
+this ox every night since autumn, by its name. So one is saying its name.
+
+And about there it comes. *Why does he need me for this?* It is not a doubt, at first. One simply
+stops, with a hand on the warm neck, and hears how quiet it is. Nobody is going to do it if one
+goes home. It is a dreadful feeling, and it is very like being trusted.
+
+One ties up the ox and leaves the chip. Going back one walks fast, since it will soon be light, and one is
+absurdly happy, and at breakfast somebody asks why one's boots are wet.
+
+### *Dan Pakh* (the left hand)
 He strikes as well as gives, so the *Pakhë* do.
 
 - A *hāmtsapnu* can know that he means to punish: for a broken oath, a moved boundary stone, a gate
@@ -380,7 +419,7 @@ About one adherent in ten is not human. They draw from the *Okhtsōp* with every
   the river, *Orderri Sota*, for severity.
 - **The *Rō Lū Tsun Rō* (the Twenty-seven),** three from each house, govern the *Henutsap*. The *Tsun Rō* sit
   among them and are not known to the other twenty.
-- **Income:** a *hāmhali* (gate-tenth) of the harvest and of each year's foals, which fills the
+- **Income:** A *hāmhali* (gate-tenth) of the harvest and of each year's foals, which fills the
   *hāmri tsōp*; the *Okhtër*; fines.
 - Inside the state *hāmtsapnwë* do not marry or own. In the *Pas Hāmka* they do both,
   and the houses do not count them as *hāmtsapnwë* at all.
@@ -389,7 +428,7 @@ About one adherent in ten is not human. They draw from the *Okhtsōp* with every
 
 The small gods were here before the war and are unchanged by it.
 
-- ***tsitpirā* (well-wives).** One old woman in each farm village tends the well god, and cleans and
+- ***Tsitpirā* (well-wives).** One old woman in each farm village tends the well god, and cleans and
   dresses the well each spring.
 - ***Jenokhnwë* (barley men),** who cut the first and last of each field and are paid in beer.
 - ***Rahkhornwë* (mare-speakers)** among the herders, for the god of each herd.
@@ -440,7 +479,7 @@ The small gods were here before the war and are unchanged by it.
 - **The *Pirahenuri Sēm* (the queen's mound),** on the grass, which the herders hold to be her grave. The
   houses say she has none.
 - **The *Kan Hām* (the First Gate),** where the ox came home.
-- ***Teku Hāmtsapnwëri Sotaka*** (the nine houses)**.**
+- ***Teku Hāmtsapnwëri Sotaka*** (the nine houses).
 - ***Nemar Harbēnka*** (the empty shrine towns) at the old crossings.
 - **The *Nodar Ral* (the Shut Stubble),** where the *Nodar Hāmka* began.
 

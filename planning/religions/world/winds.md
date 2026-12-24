@@ -67,7 +67,7 @@ Each great wind has a body of stories, and people take sides among them as among
 relatives.
 
 - ***Dokhhūl*** was once two winds, a brother who brought true news and a brother who
-  brought false. The false one, *Rukhhūl*, was caught and his road was taken from him. People say 
+  brought false. The false one, *Rukhhūl*, was caught and his road was taken from him. People say
   *Dokhhūl* still has his brother's habits on some days, which is why a *Nēt Rō* is
   wanted.
 - ***Garpārnu*** is late every year, and every year the herds thin while she comes. The
@@ -82,8 +82,39 @@ relatives.
   villages and nobody else, has a single keeper, and is spoken to as a neighbour. Most
   quarrels between villages are told as quarrels between their winds.
 
-## The year and a life
+### The howling-in of *Garpārnu*
 
+On her first day the whole village stands out in the rain with faces up. The oldest woman gives the lines,
+and after each one everybody howls. There is no thanks in it. She is told what she missed.
+
+> *You are here, then.*
+> *The red cow is dead. The red cow's calf is dead.*
+> *We ate the seed. Then we ate the bag.*
+> *My sister's youngest was called after you, and he did not see you.*
+> *Where did you stop? Who was so pretty?*
+>
+> *Look at your feet, you have brought in the mud.*
+> *Look at the children, drinking your skirt.*
+> *Come in. Come in. Come all the way in.*
+> *Stay till we are sick of you.*
+
+By the last line nobody can hear her for the rain. The howl after it goes on until people have no breath
+left. Men who did not shed a tear at the platforms in the dry months are seen to do it then, when it
+cannot be told what is running down their faces.
+
+### What the facing is
+
+A child is taught first to stand, and then to stop standing there. The feet go, and the hunger, and the
+name. One is a post that the world is leaning on. It comes in at the nose and goes through to the back of the
+skull, and it is not a picture and not a thought. It is the hill, the hill's other side, a fire four days old,
+somebody afraid, wild mint, water. All of it is *there*, and one is hardly there at all.
+
+It is the nearest the Hunkhē come to prayer, and they think that other people have it backwards.
+Others go to a god to be heard. *You shut your mouth,* says a reader of the marches, *and she tells
+you everything she has seen since she was last here. Nobody has ever been trusted like that by anybody.
+And then she goes, and has not asked you for so much as your name.*
+
+## The year and a life
 - **The *Hūlkhumā* (the wind-year) is as long as the winds make it.** It has no fixed count of days. The scholars'
   calendar is used for debts and nothing else.
 - ***Hūlhēmri Imëlka* (first-wind days).** The first day each great wind blows is its feast. On *Garpārnuri Imël* the whole village stands in the first rain, facing her, and howls. *Hurhūl*'s
@@ -162,9 +193,9 @@ first of *Tsuzawan*.
 ## Country by country
 
 - ***Wōnhitdō* (the home savanna)** (round the old homeland). The most winds and the oldest songs. Every
-  valley has two or three of its own. a *nētreta* here is nothing special: the grandmothers do
+  valley has two or three of its own. A *nētreta* here is nothing special: the grandmothers do
   it.
-- **The *Ukdōka* (the eastern marches).** *Dokhhūl* arrives here first, and stale nowhere. The marches sell
+- **The *Ukdōka* (the eastern marches).** *Dokhhūl* arrives here first, and fresh. The marches sell
   his news westward: a *nētpārnu* (a runner) carries a reading, sworn by two noses, to towns that will get
   the same wind a day later. It is a paid trade and an honest one.
 - **The *Hurralka* (the fire plains).** *Hurhūl*'s country. The bargaining with him is the year's great
@@ -177,7 +208,7 @@ first of *Tsuzawan*.
 
 ## The low side of it
 
-- **Bought readings.** a *nētreta* is paid, and a reading can move a herd's price. Every market has
+- **Bought readings.** A *nētreta* is paid, and a reading can move a herd's price. Every market has
   a story of a *nētreta* who smelled sickness in a rival's cattle. *Nēt Rō* is the
   guard against it, and second noses can be paid too.
 - **The college before a war** takes a month. Kings have learned that it can be made to take
@@ -239,8 +270,8 @@ first of *Tsuzawan*.
 - **Stacked with the Hirkhē.** In the northern kingdom the two peoples share the first day
   of the rains. The Hirkhē hold that *Garpārnu* is sent by their mountains, and the
   Hunkhē hold that the mountains are things she passes over. Neither minds.
-- **Stacked with the dream-the *nētretā*** of the scholars' state. Hunkhē there face the wind at
-  dawn and tell their dreams at the temple after. The dream-the *nētretā* are rivals in
+- **Stacked with the dream-*nētretā*** of the scholars' state. Hunkhē there face the wind at
+  dawn and tell their dreams at the temple after. The dream-*nētretā* are rivals in
   foretelling and are usually worse at it.
 - **What it has absorbed.** *Hurhūl*'s bargain was a human fire-rite of the plains
   before the Hunkhē came, made with a fire spirit. The *hūlala* itself is older than the
@@ -252,7 +283,7 @@ first of *Tsuzawan*.
 - **The *Welnwë*** mean to walk into it, toward wherever it comes from.
 - ***Hurhūl* has broken the bargain four years running.** *Hurralka* are saying
   that he has stopped listening, and some that he was never asked properly.
-- **a *nētreta* has sworn to a smell of sickness** in the royal herd of the southern kingdom,
+- **A *nētreta* has sworn to a smell of sickness** in the royal herd of the southern kingdom,
   and no *Nēt Rō* will come forward.
 
 ## The true layer

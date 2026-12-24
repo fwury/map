@@ -24,7 +24,7 @@ near 40°S. About 20M Hittup: herders in mother-lines, and the couriers of half 
   next eldest, who says it to the next, and so down to the youngest child who can speak.
   The child turns south and says it aloud to the open grass. Then the day begins. Nobody
   understands a word of it.
-- **Days are named by their line.** *We move on* Khorartsi Tekuri Imël (the day of line nine). A child knows the sixteen in
+- **Days are named by their line.** *We move on Khorartsi Tekuri Imël* (the day of line nine). A child knows the sixteen in
   order before it knows its own age.
 - ***Tsepnukë khorik*: say it back.** Whoever is sent on an errand repeats it, word for word, before going: *Two
   measures of salt from Mora's tent.* *Two measures of salt from Mora's tent.* To answer
@@ -67,8 +67,50 @@ near 40°S. About 20M Hittup: herders in mother-lines, and the couriers of half 
 - **When it is understood, the road ends.** What that means is the faith's whole hope, and
   its great argument.
 
-## The telling
+### A count, as it is said
 
+At the *Wilsëka*, when the Message has gone down the ranks, each lineage's eldest gives the *khamhali*
+aloud. It is the names of the mouths. Outsiders expect a list, and it is not quite that. With each
+name goes one thing, the thing by which the next mouth knew it. A *khortsepnu* of the northern herds
+allowed hers to be set down with the names left out:
+
+> *I had it from my mother's sister, who whistled on the first sound.*
+> *She from a man with one eye, who made her say it in the river.*
+> *He from his grandmother. Honey on her breath.*
+> *She from a runner who stayed one winter and would not say why.*
+> *He from his mother, and she was dying, and gave it him in two halves with a sleep between.*
+> *She from an old woman who hit her.*
+> *She from the old woman's brother, who wept at the ninth line, always, and did not know what it said.*
+
+So it goes on for the better part of an hour. About eighty mouths back the things begin to fail, and
+there are only names. Beyond two hundred there are names that nobody could any longer give to a child. Then:
+
+> *From one who had it running.*
+> *From one who had it running.*
+> *From one who had it running.*
+
+This is said forty-four times, once for each of the mouths of *Lam Mērbiks* whose names were not kept.
+The whole line has fallen in by then and says it with her, and stamps. After the last of them she
+stops, and says very low, *From her,* and all the people turn round to face the north.
+
+### The husband's song
+
+It is sung by the wife's kin to a new husband, and he is expected to laugh, and usually does not.
+
+> *Give us your mother's line, stranger,*
+> *put it down there with your saddle-cloth.*
+> *Did she sing it you short? We sing it long.*
+> *Did she sing it you long? We sing it short.*
+> *Forty nights I will sit at your ear*
+> *and take her out of your mouth.*
+>
+> *And when you are old and the children are sleeping*
+> *and the wind is in the south,*
+> *say hers. Say it once to the grass, very quiet.*
+> *I will not hear it. I will say in the morning*
+> *I slept.*
+
+## The telling
 ***Rahë*, the Herd.** In the north, where the grass has no end, there ran *Rahë*: horses the colour
 of a grass fire seen at night, as tall as weather. Where they ran, the grass grew one way on
 their left side and another on their right. That is how there came to be *here* and *there*,
@@ -133,10 +175,10 @@ the road will end in joy. Some say only that it will end.
 
 | Form | People | What marks it |
 |---|---|---|
-| ***Hitchenaholka*** (the herd lines) | 12M | The faith in full. the day's *khorartsi* at every waking. Counts fought over. |
+| ***Hitchenaholka*** (the herd lines) | 12M | The faith in full. The day's *khorartsi* at every waking. Counts fought over. |
 | ***Mērbēnwan*** (the station folk; the relay states) | 3.5M | *Lam Khorar* kept by the *Mērsopnwë*. *Mēr* is the nearer god, and stations keep *Mērri Wēk* (the Road's lamp). |
 | ***Yak Chenaholka*** (the Southern Lines; the cold steppe) | 3M | Their water law, kept by blind judges, stands above *Lam Khorar*. They say it at the *Wilsëka* and otherwise let it be. |
-| ***Danharëri Khēwan*** (those under other gods; the theocracy on the old Godfall) | 1.4M | the day's *khorartsi* said inside the tent, in a whisper. |
+| ***Danharëri Khēwan*** (those under other gods; the theocracy on the old Godfall) | 1.4M | The day's *khorartsi* said inside the tent, in a whisper. |
 | ***Retarkhēwan*** (the Seen) | under 1M | See below. |
 
 A small Hittup people far to the south-east has never had *Lam Khorar*. The others call them

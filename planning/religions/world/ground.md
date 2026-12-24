@@ -76,8 +76,36 @@ land, the stone went cold in their hands. That night every island in the sea sho
 
 **The law.** *Har sari dō lā. Tē dovël. Harta tē dovik.* (A god is its *hildō*. It cannot be carried. Never carry a god.)
 
-## What a *hildō* is like
+### From *Hilhiksëka*, the Risings
 
+*The opening of the second night. An island is called by what it did when it came up. The chanter stamps once for each, with
+the bare heel, and the people of that island, if any are there, stamp in answer.*
+
+> *She turned on her side, and that was the long reef.*
+> *She drew up her knees, and there were two, with a strait.*
+>
+> *Up came the one who coughed.*
+> *Up came the one with birds already on him.*
+> *Up came the twins, and one looked back.*
+>
+> *Up came the one who said: not yet, and went under,*
+> *and came up in the same place, bitter, and has no springs.*
+>
+> *Up came the one who was all shoulder.*
+> *Up came the one so low that the crabs were not sure.*
+> *Up came the one who rose at night and thought there was no sun.*
+> *She is still shy of it. Go ashore there at evening.*
+>
+> *Up came the last one of that brood, out of breath,*
+> *and looked about, and saw how many there were,*
+> *and the water between.*
+> *And said, to nobody, since there was nobody:*
+> *Who's there?*
+
+It is always at this place, in the middle of the second night, that the chant is stopped for food. *Who's there* is what
+an islander calls through a door. The rest of the night tells who came.
+
+## What a *hildō* is like
 - **It is under you.** There is no turning towards it and no going to meet it. One is
   standing on it. Every act is done on its body and in its sight.
 - **It is very large, very old and not very like a person.** It does not speak. It is
@@ -152,12 +180,25 @@ land, the stone went cold in their hands. That night every island in the sea sho
   bare step, and the plain bodily relief of being seen again.
 - **Death at sea** is the worst death. The body must come home.
 
-## The dead
+### Coming ashore
 
+After weeks out there is a kind of thinness that sailors know and do not discuss. A man will look at his hand on a rope for
+some time. Names go first, those of cousins, then of rocks at home. One is careful with knives.
+
+Then somebody smells leaf. Nobody calls out. The boat comes in on her last way, with the oars up, over sand that has begun to
+have a colour, and one gets down into it to the thighs, and wades, and stands at the washing place
+while a girl pours water over one's shoulders without being asked. And then there are three steps of wet shingle and the first of dry earth.
+
+It is the heel that knows. There is a jolt, no greater than when one has miscounted a stair, and the weight goes *down*, all the way
+down, and is taken. Everything one is comes running back up the leg. Grown men sit down where they are, and
+hold on to the grass. On one's own ground this is a homecoming. On another's it is to find that somebody
+large has been standing in the room, and has turned round. Even so, sailors say, they would rather that.
+
+## The dead
 - **The dead go back into their *hildō*.** A person is buried in the island that
   holds their *selinod*, without a coffin, so that the *hildō* can take them. That is
   what the *hildō* is made of: *Hanë Chena*'s children, and everyone since.
-- **the *mulhatka* (bone-ships).** Those who die away are buried where they fall for three
+- **The *mulhatka* (bone-ships).** Those who die away are buried where they fall for three
   years, with the local *hildō*'s leave. Their bones are then lifted, washed in
   fresh water, and carried home. Black-hulled ships do nothing else. They are
   given the wind by every other vessel, and no raider touches one.
@@ -393,7 +434,7 @@ Nothing is written. Writing can be carried.
 - **Labour.** Thousands work for years on islands where they have no *soplēp*,
   and die there.
 - **The rising water.**
-- **the *Kunaselyë*** have begun to buy steamers.
+- **The *Kunaselyë*** have begun to buy steamers.
 - ***Selihil*.** Three peoples have asked to land on it. No *wāttsapnu*
   exists to answer.
 
@@ -401,9 +442,9 @@ Nothing is written. Writing can be carried.
 
 - The *wāttsapnwë* of *Dal Hilka* have said that the *hildōka* are uneasy and will
   not say more.
-- **the *Wātdopnwë*** mean to sail for *Hanë Chena* with the basket on the day of the
+- **The *Wātdopnwë*** mean to sail for *Hanë Chena* with the basket on the day of the
   dark noon, when, they say, *Sōkh* will not see them.
-- **the *Kunaselyë*** have told the port *wāttsapnwë*, for the first time in memory, that
+- **The *Kunaselyë*** have told the port *wāttsapnwë*, for the first time in memory, that
   on that day no ship of theirs will be at sea.
 
 ## The true layer
@@ -422,7 +463,7 @@ Nothing is written. Writing can be carried.
   and a half people who belong nowhere else, are attention. Something has
   formed in the open water that has no *hildō* and no shape. The *Kunaselyë* know
   it. It is not yet anything, and it is listening for what it is supposed to be.
-- **the *Kunaselyë* are unmarked** by any *hildō*, as the islanders say. No *hildō*
+- **The *Kunaselyë* are unmarked** by any *hildō*, as the islanders say. No *hildō*
   can see them or harm them. That is why *Sōkh*'s people cannot find their
   ships.
 - ***Selihil*** is a *hildō* with no attention at all: a power newly

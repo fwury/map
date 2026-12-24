@@ -97,8 +97,31 @@ back south.
 ***Lamtsap* (the Keeping).** She has kept the promise every winter since. So have we. Nobody knows what she
 does with *Sari Hali* (her part, the share). Nobody knows what she would do if it were not there.
 
-## What she is like
+### One road's part
 
+*It belongs to the nineteenth road and is told on it, in its month, beside a spring in the wheat country that has never frozen. It was
+let out to a stranger who had been claimed there.*
+
+> Ours was a woman who was not very well thought of. She drank, and she had let a child go hungry. When they were asking who would go
+> south she had already gone. Nobody had asked her.
+>
+> She had a pan of hot water with her. We don't know why. We think that she had been going to wash.
+>
+> She stood here. It was night. And She came, there, from between those two hills, and you know how She walks. And our
+> woman had nothing to say to Her. She held out the pan. It had been hot when she left the house. She said, *Your feet must be
+> cold.*
+>
+> Nobody had ever said a thing to Her before. They had said *No*, and *Please*.
+>
+> She stopped, and She looked down. We say that this was the first time She knew that She had feet.
+>
+> And She stood in it.
+>
+> That is all of ours. In the morning there was no one here, and there was the water, and it was warm. You can put your hand in. The others will tell
+> you about swords and so on. We tell ours to the end, and then everyone goes home and washes the feet of somebody in
+> their house that they would rather not.
+
+## What she is like
 - **She has no name that is said.** In summer she may be spoken of by titles: *Yakder* (the Walker),
   *Kumtsukhnu* (the One Who Counts), *Aru Nuzu* (the Old Guest). From first frost to the thaw she is only *Sa* (She).
 - **She is not evil and she is not kind.** She is owed. People do not ask her for things.
@@ -174,8 +197,23 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
 - **A household that was not whole** at the door that night expects a death within
   the year.
 
-## *Gorhufari Henwë*: the kings in the passes
+### At the door
 
+By the middle of the night one cannot feel the child's hand, and has to look to see if it is still in one's own. All down the valley
+there are people standing in front of their houses, and there is not one light. One had not known there were so many stars. The cattle steam.
+An old man has been brought out in a chair with every blanket in the house on him, and only his nose shows, and he is delighted.
+
+There is no sound at all. The stores stand open. Everything one has is standing out in the dark with its door open.
+
+Then it gets colder. It comes from the left. It is not a wind. The breath stops. The cow, who has been shifting, does not shift.
+And one is *counted*. There is no other word for it, and it is not like being looked at by a person, who sees that you are fat, or that you
+are sorry. It is much less than that. *One*. It goes over the child: *one*. It goes over the old man with exactly
+the same care, and the calf, and the baby who has been in the world for six days. There has never in one's life been
+anything so cold, nor so fair.
+
+It moves on to the next house. Down the whole valley one can hear people begin to breathe.
+
+## *Gorhufari Henwë*: the kings in the passes
 - For four hundred years one house ruled the whole country from *Tsepyimstër*. Its rulers called themselves *Pashol*,
   the white kin, after the girl's hands.
 - **The first of them made a second promise:** that when he died he would not lie
@@ -191,8 +229,30 @@ does with *Sari Hali* (her part, the share). Nobody knows what she would do if i
 - **The households say** that she stops before each king every year, and that she
   stays longer each time.
 
-## *Yakbēn*: the Cold City
+### What the seventh king was told
 
+*Each king is told the news on the first clear morning of the month. The steward stands at his right side and speaks at an ordinary
+pitch. It is written down afterwards. These are from the book of the seventh, who has sat in his pass for four hundred and eighty-one years.*
+
+> *Lord, it is a dry spring. Your daughter has the red fever, but she is over the worst.*
+>
+> *Lord, your daughter is to marry. He is a decent man, with a stammer.*
+>
+> *Lord, your daughter died in the night. She was eighty. She asked us to tell you that she had remembered the word for the little boat.*
+>
+> *Lord, they have found a way of making paper out of wood.*
+>
+> *Lord, there is no king now. We did not know how to tell you, and have put it off since the autumn. It was the grain. It was what you always
+> said about him. We are going to go on coming up, if it is the same to you.*
+>
+> *Lord, my father has died, whom you will remember. I am the new one. I am not used to it yet.*
+>
+> *Lord, nothing this month. There were foxes.*
+>
+> *Lord, they say in the west that she is not real. I looked where you were looking for a good while this morning. I have brought you
+> the thick robe.*
+
+## *Yakbēn*: the Cold City
 - The twelfth king wanted grain for a war, and took it from *Sari Hali*.
 - That winter she did not turn at *Tsepyimstër*. She walked on into the
   capital. It was a city of two hundred thousand people. Those who lived to leave
@@ -298,7 +358,7 @@ The faith's worst sin is the thing held back, and its institutions are full of i
   stopped for *Yap Lū Kan Dōlnwë* before any share was offered. What turns her is being
   met: a people standing at its doors, whole. *Yakbēn* fell because its king
   sent others to stand for him. This is the teaching of the south and of *Wekhatsemka* (the silk valleys).
-- **the *Kumsulnwë*** hold that she does not want anything, and that this is the
+- **The *Kumsulnwë*** hold that she does not want anything, and that this is the
   secret.
 - **A hard school in the east, *Tsikhsjila* (the count-school),** holds that *Tsepyims* has a term. She agreed for
   a number of winters known only to her, and she is counting towards it.
@@ -508,7 +568,7 @@ Summer has no great observance. It is the time for work.
 - **Easy winters.** The young in the west say that she has gone, or never was.
 - **The kings' lands.** A third of the best land in the east feeds eleven dead
   households, and the living are short.
-- **the *Kumsulnwë*** have begun to come down. They say that the easy winters are
+- **The *Kumsulnwë*** have begun to come down. They say that the easy winters are
   not a mercy, and that they have lost her pace because she has changed it.
 
 ## At *Lam Mukimël*
@@ -517,7 +577,7 @@ Summer has no great observance. It is the time for work.
   year, when nothing has been gathered in and no share is laid.
 - **The temple** has ordered a second gathering-in and a second share.
 - ***Gorhufari Henudō*** will stand, every person, at the mouth of *Hanë Gorhufa*.
-- **the *Kumsulnwë*** will be on the ridge.
+- **The *Kumsulnwë*** will be on the ridge.
 - ***Tsikhsjila*** holds that this is the number she was counting to.
 
 ## The true layer
@@ -533,13 +593,13 @@ Summer has no great observance. It is the time for work.
   their holy places, in their names' hearing, is attention given to them. It
   has been given evenly, *duru* by *duru*, for millennia. That is why Selidō has
   thousands of small living gods and, apart from her, no great one.
-- **the *harkhilanwë*' authority is real** for the same reason. A god that has been
+- **The *harkhilanwë*' authority is real** for the same reason. A god that has been
   called by the same words for forty generations comes to them.
 - **The kings hold nothing.** The attention given to them goes nowhere. It is
   the one great waste in the system.
 - ***Yakbēn* happened.** A capital that knew its measure was short
   believed, to a person, that she would come through.
-- **the *Kumsulnwë* are right about the count.** She takes the form of what is
+- **The *Kumsulnwë* are right about the count.** She takes the form of what is
   feared, and what people fear is loss. As wages replace stores and the
   unclaimed fill the towns, the *duruka* go unfed and the *dōharë* thin.
   Each winter she is larger in proportion to them.

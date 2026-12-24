@@ -62,8 +62,28 @@ after dark.
   used against a host: to steal, to spy or to frighten. That would be to break *Dirnuri Shim* (guest-law),
   and guest-law is the whole of *Rān Kan*.
 
-## What is believed
+### The game
 
+It is played with small children, in the dark, with the bowl already on the floor. A grown person says a
+thing, and the child says where it lives. Nobody is scolded for a wrong answer. It is simply said again
+another night.
+
+> *The song the priest sings.* — *Outside.*
+> *The song I sing.* — *Inside.*
+> *Your red coat.* — *Outside.*
+> *Your other coat.* — *Inside!*
+> *How Grandmother says hello.* — *Inside.*
+> *Being good.* — *Outside.* — *And?* — *Inside.*
+> *Being frightened.* — *…Inside.*
+> *The baker, who is kind to you.* — *Outside.*
+> *Can he come in?* — *No.*
+> *Is that because he is bad?* — *No.*
+> *Why, then?* — *Because he would have to carry it.*
+
+The last answer is taught word for word. Many remember the evening when they first understood it. After that
+the game is not played with them any more.
+
+## What is believed
 - **The *Chenarānka* (the Old Animals) are the lineages' mothers.** ***Hūschena*** (the Fox Mother) keeps the inland
   lineages, ***Pas Ordakh*** (the Pale Dolphin) the rivers, and ***Hufari Lop*** (the Seal at the Door) the coasts. *Dan Mōr* is the Mother's own face, lent.
 - **The hosts' gods are real.** Honouring them is not a mask. It is what a guest owes.
@@ -112,8 +132,25 @@ to the lineage's *holhīmstër* (gathering place): a hilltop, a deep pool in a r
 Between these nights a household holds a ***hīmstsi*** (small gathering), in *Dan Mōr*, on the night
 of a birth or a death.
 
-## Through a life
+### On the hill
 
+They come up singly, out of the hedges, wet to the belly. One that was a notary at noon shakes herself
+under a thorn. There are some that nobody knows, and there is a stiffness, and a slow walking round, until
+someone's nose finds a grandmother in the other's neck, and the whole body lets go.
+
+By midnight there may be four hundred on a bare hilltop, and hardly a sound. They lie in heaps. The young
+run in circles until they fall over. People who for thirteen years have not made one unconsidered movement
+scratch, yawn, quarrel over a bone, and sleep with their mouths open. The lights of the towns where they
+live are visible on every side.
+
+Before dawn each goes up to the *holoru*. It is a very old animal, white about the face. It looks. Nothing in the
+faith is harder to describe to a host, and those few who have been brought and shown say only
+that they had been looked at all their lives, and that it had always been by someone who wanted to know
+something. *She looked as though she had known it already and was glad.*
+
+That is all they take home. It has to last for thirteen years.
+
+## Through a life
 - **Birth.** The host people's birth rite, in full. At home, nothing yet.
 - ***Kan Tsut*** (the first change) comes at four or five. The child is shown to the household that night,
   and is given its place in the turn at the *dōhufa*.
