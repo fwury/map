@@ -1,5 +1,8 @@
 # Cosmic plots: revision (2026-12-22) — approved by the author, 2026-12-22
 
+> **Merged into `cosmic-plots.md` on 2026-12-24.** Kept as the record of what was approved. Some religions it names have since been
+> rejected or renamed (the Nursery is now *Pakhwan*; the Knack and the Bow and the Floor are gone).
+
 The fifteen approved plots (`cosmic-plots.md`) stay. This proposes one spine under them, a change to
 how the clock works, deepenings of single plots, and three new threads. Nothing here contradicts the
 approved families (the Grandmother, the Answerer, the Confluence, the Feud) or the religions chosen

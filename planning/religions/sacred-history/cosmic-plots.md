@@ -1,354 +1,351 @@
-# Great cosmic plots: proposal (2026-12-20)
+# The great cosmic plots
 
-Status: **approved by the author, 2026-12-20 (all fifteen kept).** These are world-scale threads, running now, that grow out of the
-sacred history (`skeleton.md`). Each can carry a long story arc, and each gives smaller hooks in
-many places.
+**Status.** The fifteen plots were approved by the author on 2026-12-20, and the revision that gave them one
+spine and three more threads on 2026-12-22. This file merges the two (2026-12-24). It uses the religions as
+they now stand, under their own names; the rejected ones are gone. What is new in the merge, and waits for the author's
+reading, is the passage called **On the ground** under each plot.
 
-Rules followed:
-- **Every plot grows from something already true** in the skeleton, the cosmology or the approved
-  articles. Nothing is bolted on.
-- **No plot has a single villain or a fixed ending.** Each has several factions that want
-  different things, and the outcomes are left open.
-- **Most are not "the world ends".** Several are dilemmas, mysteries, inheritances or races, and
-  some of them would be good for some people if they happened.
-- **They interlock** (see the last section), so pulling one thread moves others.
-- **The modern world is the trigger.** The population is the largest it has ever been
-  (2.5 billion), the academies are reading again, and mana industry is draining old bindings. The
-  world is waking things simply by being what it is now.
+All of it is the true layer. Nobody in the world knows that these are plots, or that there is more than one of them.
 
-Each plot has the same parts:
-- what is true;
-- what people see;
-- who wants what;
-- where it happens;
-- hooks;
-- possible endings.
+**What they have in common**
+- Each grows from something already true in `skeleton.md`, the cosmology or the approved articles.
+- None has a single villain or a fixed ending. Each has several parties who want different things.
+- Most are not the end of the world. Several would be good for somebody.
+- They touch, so that pulling one moves the others.
+- The trigger is the world as it is: 2.5 billion people, the academies reading again, and a century of mills drawing on the ground.
+
+---
+
+## The spine: the Custody on trial
+
+Twenty thousand years ago the gods saved the world from a weapon by making the world ignorant. *Retāri Gap*, the
+hunting of the learned, went on for six thousand years. Writing was lost, and medicine, and the calendar, again and again; and far
+more people died of not knowing than had died of the weapon.
+
+It also worked. Nobody has done it again.
+
+Now the gods who kept the Custody are failing, one after another, and the world is reading. Every plot below is a face of
+one question: **the world was saved by being kept from knowing, and it is waking. Should it?**
+
+No side of this is simply right. The way of making the weapon is real, and it can be found again by an honest person working
+carefully.
+
+### The Ten, as ten failures
+
+| Of the Ten | How it is failing | Who lives on top of it |
+|---|---|---|
+| *Kos'har*, Wrath | dying; its seat broken | the people of *Okhkol*, the Rim; *Hir Sota*, the Warm House, which waits for its mate |
+| *Tsimsëhar*, Mercy | fallen; another wears its name | *Holsël*, the Reunion; *Tsutlakhu*, the Becoming |
+| *Nukhhar*, Humility | torn in two, hidden under a floor and in a door sill | *Rō Dēlka*, the Two Seasons |
+| *Dalhar*, Pride | ended itself | *Wīslakhu*, the Ending |
+| *Liksëhar*, Forgetting | starving | *Wīslakhu*, which feeds it unawares |
+| *Uzahar*, Memory | winning | *Rettsirarë*, the Shown, which feeds it unawares |
+| *Niksëhar*, Curiosity | torn; where a piece lodges, texts are found | whoever finds them |
+| *Hiksëhar*, Ambition | waking, with nothing to balance it | the mill towns |
+| *Mits'har*, Restraint | swallowed, and not yet digested | nobody (plot 16) |
+| *Dūhar*, Silence | the strongest, and growing | the Mits'hol |
 
 ---
 
 ## I. The world-spanning plots
 
 ### 1. The Inheritance of Wrath
-**True.** Wrath (*Kos'har*) is dying, and its seat is broken. By the Template Law, a starving
-power becomes what its last worshippers believe. Wrath has a core 20,000 years old and is one of
-the Ten. Whoever its last worshippers are will decide what one of the Ten becomes.
+**True.** *Kos'har* is dying. A starving power becomes what its last worshippers believe. So whoever its last worshippers are will settle
+what one of the Ten turns into, and with it a core twenty thousand years old. It is a widower. It lost its mate, *Sotahur*, the Hearth of the
+Danhol, in the blast.
 
-**Seen.** The curses on the scholars are failing, and the Retaselyë are being born. A few
-scattered peoples who still sacrifice to a god of just anger (under many names) report that their
-god answers strangely: hungry, pliable, almost pleading.
+**Seen.** The curses on the scholars fail, and the *Retaselyë* are born. Grievances six centuries old come home to three valleys. Here and
+there a small people who still sacrifice to a god of just anger find that it has begun to agree with them.
 
-**Factions:**
-- Several groups race to become Wrath's "last worshippers": a reform sect that would make it a god
-  of justice; a warlord's cult that wants a war-god; a Mits'hol cell that wants it to stay a jailer.
-- The Retaselyë want it to die quietly so that the curses end.
-- Silence wants to absorb it, as it absorbed Restraint.
+**Who wants what.**
+- The four parties at the Rim: one last blow, a longer service as a jailer, an ending, or to hold its grief for it as it once held theirs.
+- *Hurkhims*, the burners of the southern *Yamarë*, who feed it and think that they are feeding *Khomnu*.
+- Silence, which would absorb it, as it absorbed Restraint.
+- *Hir Sota*, the largest congregation in the race, which does not know that there is one: a hundred million people who lay a place
+  each night for the master of the house. The only thing already at the latch is *Kos'har*.
 
-**Where:**
-- the broken seat;
-- the Hearth's Godfall at 24.3°S 19.7°W (Wrath is a widower, and its grief is part of its core);
-- every surviving Wrath-cult.
+**The knot.** If it dies, its curses end, and the cursed scholars go free into their right minds for the last hours of their lives. They are the only people
+living who remember the weapon.
 
-**Hooks:**
-- Converting, protecting or massacring a congregation of thirty people changes a god.
-- A pilgrimage of rival sects to the same shrine.
-- A dying god offering bargains.
+**On the ground.** *A widow in the Warm House country keeps an inn on the coast road. One wet night in autumn there is a guest who does not take off his
+coat. He looks at the plate that is laid and has nobody at it. He asks whose it is, and she tells him, as one tells a foreigner. He asks what she was like. Nobody has
+ever said "she" of the* Sotahur*. In the morning the bed has not been slept in, and the bread that was left by it is burned black, right through, in the shape
+of a hand.*
 
-**Endings:**
-- Wrath is reborn as a god of justice.
-- Wrath is reborn as a god of war.
-- Wrath is absorbed into Silence.
-- Wrath dies and the curses end.
-- Wrath divides between two cults into two Wraths.
+**Endings.** A god of justice; a god of war; the homecoming master of a hundred million tables; two Wraths; nothing, and quiet.
 
 ### 2. The Waking of Ambition
-**True.** Ambition (*Hiksëhar*) is a waking core at the Held Valley (4.8°S 48.3°W). It guarded
-the chief scholar Nodar Oru's immortality until it wanted it. Its pair, Restraint, was absorbed
-into Silence, so nothing in the Ten balances it. The mana mills are thinning the valley's hold.
+**True.** *Hiksëhar* watched over the chief scholar's immortality until it wanted it. It is waking at the Held Valley, and Restraint, its pair, is gone, so
+that nothing balances it. The mills are thinning the hold.
 
-**Seen.**
-- Strange luck for ambitious people near the valley.
-- New cults of success, rising fast in the cities, whose prayers reach something real.
-- Nodar Oru may be the one person in the world who remembers the Dehuwan.
+**Seen.** Odd luck for people who want things, near the valley. Cults of success in the cities, whose prayers reach something.
 
-**Factions:**
-- Ambition wants to wake, and wants Nodar Oru's secret.
-- Silence wants to absorb it before it wakes.
-- The Mits'hol want the valley sealed again.
-- Some academies want Nodar Oru questioned.
-- Industrial houses unknowingly feed the waking through their own success-cults.
+**Who wants what.**
+- Ambition wants to wake, and to have the scholar's secret, and never to need anybody's prayers again.
+- Silence wants to eat it first. The Mits'hol want the valley sealed. Some of the academies want the sleeper questioned.
+- The mill owners feed it and think that they are encouraging the staff.
+- *Nodar Oru* has been told nothing. For him it is still the same afternoon.
 
-**Dilemma.** Ambition is half of a virtue-and-vice pair and not simply evil. If Silence eats
-Ambition, the world grows quieter, more cautious and more stagnant, the way it was during the
-Hunting of the Learned. If Ambition wakes unbalanced, people grow bolder and more reckless.
-Neither outcome is safe.
+**The knot.** Ambition is half of a pair, and not wicked. A world in which Silence has eaten it is a careful, stagnant world. A world in which it wakes alone is
+a reckless one. And if the sleeper is let wake, the first thing he will need is for somebody to tell him what was done with his work.
+*Wīslakhu*'s *Hattsapnwë* are the only people who would know how to sit with him after that.
 
-**Hooks:**
-- Mill-towns near the valley.
-- A merchant house whose patron god is not what they think.
-- An expedition to Nodar Oru.
+**On the ground.** *A girl who minds bobbins in a mill below the valley has been told that if she says her wish into the
+flywheel each morning it will come true. It has, eleven times. She is a forewoman. She is nineteen. She has begun to be afraid of wanting
+things, and lies awake trying to think of nothing; and it waits, very politely, until she drops off.*
 
 ### 3. The Hoarder's Afterlife
-**True.** Mercy fell, and its seat at the Charnel Terraces (4.7°S 41.1°W) was taken by a hoarder
-of the dead. In the cosmology there is no afterlife: remnants fade. The hoarder stops them from
-fading. It gathers remnants, keeps them coherent and feeds on them slowly. It is the nearest thing
-to an afterlife the world has ever had, and it is a larder.
+**True.** There is no afterlife. Remnants fade. The power at *Sēmdirka* stops them from fading. It is not a predator: it took in the unclaimed dead in the Long Dark to
+keep them from starving gods, and to hold them all it uses up a little of each. It believes that it is Mercy.
 
-**Seen.** A growing religion in equatorial Bēsadō can prove that its dead persist. Its priests
-speak with grandparents who died three hundred years ago and are still themselves. No other
-faith can match this. It is spreading fast, and it is kind, sincere and full of comfort.
+**Seen.** *Holsël* can prove that its dead persist. No other faith can. It is kind, sincere, and spreading.
 
-**Factions:**
-- The faithful, for whom this is the best news in history.
-- Hunkhē grave-attendants who say the kept dead *smell smaller* every year, and a few scholars
-  whose new mana instruments (less than a century old) seem to agree. Their findings are disputed
-  and widely mocked.
-- The hoarder, which needs more dead.
-- What remains of Mercy, a fallen core under its own seat, which may be the only thing that could
-  unseat the hoarder.
+**Who wants what.**
+- Sixty million people, for whom it is the best news there has ever been.
+- The Hunkhē attendants, who say that the kept dead smell smaller every year.
+- Every other god of the dead, whose food it takes.
+- The oldest of the kept, who cannot learn, and so cannot find out what is happening to them, though they are told it again each time.
+- Whatever is left of the real *Tsimsëhar*, underneath.
 
-**Dilemma.** Exposing the truth takes away the only proof of an afterlife anyone has ever had,
-from millions of people. Leaving it alone lets the hoarder grow fat.
+**The knot.** Not whether to expose it, but whether it can be taught to let go; and who could ask that of it, and on whose behalf.
 
-**Hooks:**
-- Speaking with one's own kept dead.
-- A kept remnant who has worked out what is happening and asks for help.
-- Mercy's fallen core.
+**On the ground.** *A man has gone up every month for thirty years to talk with his mother. She asks about the roof. He tells her that it is mended, and she is so
+pleased. This month she asks about the roof, and he tells her, and she is pleased; and then, as he is putting on his hat, she says, in just the
+same voice,* There was somebody else here. *She cannot say who. He asks the next month, and she asks about the roof.*
 
 ### 4. The Teacher's Pieces
-**True.** Yunahar, the teacher-power, was torn at the Gnosiclysm. Its fragments live on in
-unknowing hosts, passed down families or settled in new people when hosts die. The revival of
-learning feeds them: every student of Classical Retachiw is a little attention turned their way.
-They have begun to sense one another.
+**True.** *Yunahar* was torn at the Gnosiclysm. Its pieces live in people who do not know it. A piece does not make its host know anything. It makes them
+unable to keep a thing to themselves. The hosts have begun to sense one another. A Teacher put together again would hand nobody a weapon. It would teach
+everyone everything, and the end of all secrecy is what the Mits'hol fear.
 
-**Seen.**
-- Gifted people in distant countries dream the same lessons, in a language no one speaks.
-- Prodigies whose insights arrive complete.
-- Students at different academies solving the same forbidden problem in the same year.
+**Seen.** People in far countries dream the same lesson, in a language that nobody speaks. The great schools of *Rettsirarë* hold more of them than anywhere else.
 
-**Factions:**
-- Someone (a scholar, a fragment of Curiosity, or a host who has understood) is gathering the
-  hosts.
-- Forgetting and Silence hunt them quietly.
-- The Mits'hol hunt them loudly.
-- The hosts themselves are ordinary people who did not ask for this.
+**Who wants what.** Someone is gathering the hosts. Forgetting and Silence hunt them quietly, and the Mits'hol loudly. The hosts are ordinary people who did not ask for it.
 
-**Dilemma.** A reassembled Teacher would teach again, and what it taught caused the Gnosiclysm.
-But the fragments are people, and the knowledge is not only a weapon: the Dehuwan also had
-medicine, agriculture and a way of reading the substrate that the modern world lacks.
-
-**Hooks:**
-- A companion who is a host.
-- A school where three students dream in a dead tongue.
-- A hunter who begins to doubt.
+**On the ground.** *A locksmith of a good old firm is dismissed at fifty. He had shown a customer how the lock worked. Then he showed another. He could not say why; it was only that they
+were standing there not knowing, and it hurt him, like seeing a child with its shoe undone. He has moved to a town where he has no trade.
+There are now four people who come to his room in the evenings. All of them have lost their places. None of them has yet asked the others
+what they dream.*
 
 ### 5. The Waking of the Sleepers
-**True.** In the Great Sleeping, hundreds of great powers sank into dormant cores. The world has
-never held as many people as it does now, so any sleeper that receives steady worship wakes. The
-Wakings of the Spreading are happening again, faster, in cities, through new religious movements
-that have no idea what they are feeding.
+**True.** Hundreds of great powers sank to cores in *Hanë Lims*, the Great Sleeping. There have never been so many people as now, and any
+sleeper that is fed for long enough wakes, with the face of whoever fed it first over a memory twenty thousand years long. The result is gods
+of two minds, whose new priests and old selves disagree.
 
-**Seen.**
-- New prophets whose gods answer astonishingly quickly and know things no new god could know.
-- Gods that speak in dead languages.
-- Revivals of "lost" ancient faiths that are more than revivals.
+**Seen.** New prophets, whose gods answer much too quickly. Gods that swear in dead languages.
 
-**Factions:**
-- The awakened cores, each with 20,000-year-old memories and grudges, wearing new faces.
-- Established religions losing worshippers to them.
-- Academies trying to catalogue the new gods that speak dead languages, without knowing what they
-  are.
-- The Mits'hol, who regard every waking as a threat.
+**Who wants what.** The woken, with their old griefs. The old faiths, which lose people to them. The academies, which would like to catalogue them. The Mits'hol, who
+hold every waking to be a threat. *Dek*, under the old capital, is closer to it than any other sleeper of the north (`families/trees/answerer.md`).
 
-**Use.** This is the engine for many smaller stories. A few wakings are world-scale: a Danhol
-god; a god of the Dehuwan; one of the powers the Devourer did not finish eating.
+**On the ground.** *The tenants of a new quarter, who come from everywhere, have been leaving buns on a stone in the
+yard for luck. It began as a joke. The stone has now said something, to a child. The child repeats it perfectly, and nobody can tell what it is.
+She says that it was not a scary voice. She says that it asked her where everyone was.*
 
 ### 6. The Clause in the Oath
-**True.** The Harëri Yims, the Oath of the Ten, has terms, and the Greater Moon witnessed them.
-One term (proposed) bound the Ten to keep their custody "until the last of the scholars is gone".
-The Retaselyë are children marked by the cursed scholars, and their birth raises a legal
-question: are the scholars gone? The Answerer was a judge-power that advised the Retachiw
-through the Lake Courts. It has waited 20,000 years to give evidence about the Gnosiclysm, and
-it believes the Oath's terms have been broken or fulfilled.
+**True.** *Harëri Yims* had terms, and *Hanëkhëli* witnessed them. The oldest roll in *Nodar Khelan* is not testimony but a complaint, *Khomniks*, filed in
+proper form against the Ten: that the Custody was a greater crime than the thing that it answered. It has never been heard, because a case
+has to be moved by a proper party. The heirs of the complainants are the *Retaselyë*.
 
-**Seen.** Lake-Court rites revive in places where they had died. On some nights the Greater Moon
-is seen "listening", when the tides hold still for an hour. Diviners in many countries see the
-same image: a court convening.
+**Seen.** On some nights the tide stands for an hour under the full *Hanëkhëli*. Diviners of many countries, who do not know one another, have seen the same picture: a long room,
+and people coming in quietly and sitting down.
 
-**Factions:**
-- The Answerer wants a trial of the Ten.
-- Some of the Ten (Memory) want it.
-- Others (Forgetting, Silence) fear it.
-- Human courts and priesthoods would have to choose sides.
-- The Retaselyë are the evidence.
+**Who wants what.** *Shimkhër* waits, and cannot say what for. Memory wants the trial. Forgetting and Silence dread it. The bench has
+sat on the paper for forty sittings. The gods of *Tē Jetarka*, the Unwritten, can be summoned by nobody, since they are in no record, and both sides are looking for their tellers.
 
-**Hooks:**
-- Witnesses must be found: remnants, the oldest powers, Nodar Oru.
-- Mortal advocates before a court of gods.
-- The verdict could dissolve the Oath, freeing the Ten from their custody of the world's
-  dangers.
+**The knot.** A verdict could dissolve the Oath, and with it the Ten's keeping of everything they keep.
+
+**On the ground.** *A boy of eight is being hidden in the house of the* Pumisotahol*. He is good with numbers and he cries out at night. A very old judge, who has been told not to,
+comes down to see him, and they play at a board. The judge asks, for something to say, whether there is anything that he wants. The
+boy thinks about it. Then he says it, in form, in the register of the first roll, with the right particles, in front of a
+bowl of water. The judge sits and looks at the bowl. It has not moved. It is waiting to hear if it has been moved for.*
 
 ---
 
-## II. Plots of the sky and the sea
+## II. The sky and the sea
 
-### 7. The Long Eclipse (the world clock)
-**True.** Eclipses thin the substrate (the Eclipse Correlation). The moons' orbits bring a rare
-great eclipse, the longest and most complete in centuries, within a few years of the present. The
-date is to be computed from the moons in Stage 8. The last eclipse of this kind coincided with
-the Eclipse War, when the tide-mother of the southwest sea was killed.
+### 7. *Lam Mukimël*: the clock and the vote
+**True.** Eclipses thin the substrate. In a few years *Danin* will cover the sun for longer than it has in many centuries. The last darkening of the kind was in *Mukimëlri Kos*, the Eclipse War, when
+the tide-mother of the south-west was killed. On that day every hold, ward and prison will be at its weakest.
 
-**Seen.**
-- Astronomers have published the date.
-- Every religion has its own reading of what will happen.
-- Powers are visibly preparing: tides misbehave, the Monsoon falters, the Lesser Moon's cults
-  grow anxious.
-- During the eclipse every hold, ward and prison will be at its weakest.
+There is more. *Danin* was born in a single hour, when the whole of a terrified world looked up at one thing. This will be the next such hour, and there are fifty times as many people.
+**Whatever the world believes that it is looking at will be fed by the largest surge of attention there has ever been.** Each faith's reading of the day is a bid, and none of them knows that there is an auction.
 
-**Use.** A countdown that gathers the other plots. The Devourer's prison, the Held Valley, the
-Halted Season and the walled migration-god are all weakest that day. People who want things
-released, woken or killed are planning for it.
+*Danin* half knows. It is how it was born. It is afraid of a sibling.
+
+The dark noon itself will cross only one band of the world. But half of the world will see the sun bitten, and the other half
+will be sitting up in the night to hear.
+
+**The bids, as they stand**
+
+| Who | What they will be looking for |
+|---|---|
+| *Hir Sota*, the Warm House | the master of the house, at the door |
+| *Holsël*, the Reunion | the dead, who will hear at last |
+| *Koltsap*, the Siege | the breaking of the lid; or, for some, the swallowed gods coming home |
+| *Sukdan*, the Feud | the enemy, in the act |
+| *Daninri Nalnwë*, the Moon's Lovers | someone frightened, who should hear one kind voice |
+| *Ornod*, the Confluence | a wedding |
+| *Kan Khomnu*, the One Judge | the reading of the sentence |
+| *Dekri Lakhu*, the Horn Faith | nothing in the sky: they will blow towards the old capital, so that he knows which way is home |
+| The four churches of the *Chenā* | the Sleeper waking; the last feast; the last knot; still water |
+| *Rettsirarë*, the Shown | the thirtieth sign |
+| *Pakhwan*, the Hands | *him*, bringing the sun back; and fifty million lamps, each from nobody |
+| *Sōkhwan*, the Storm's Own | the Storm, setting out |
+| *Kumdirnu*, the One Who Comes in Winter | her, out of season, with no share laid |
+| *Rō Dōka*, the Two Grounds | the two, catching sight of each other |
+| *Tsapnu Gulikol*, the Coil | the dark that was before, coming up |
+| *Tsutlakhu*, the Becoming | the opening of everything that was ever kept |
+| *Kantsit*, the Common Well | nothing. They will sing down every well at once |
+| *Tē Jetarka*, the Unwritten | each their own god, by name, aloud, for the first time |
+| *Khemri Shimtërka*, the Lake Courts | nothing. They will sit in silence, and hear no case |
+| *Okhtsot*, the Knife | nothing. Thirty-five million people with their eyes on the ground |
+| *Wīslakhu*, the Ending | nothing. The door will be open |
+
+**On the ground.** *The astronomers of the rain-coast have the path to within a day's walk. The town that lies in the very middle of it is of no importance.
+It grows onions. In the last year eleven faiths have bought land there. The onion growers have been to all the services, for the food. They have been asked what they
+themselves expect to see, by a scholar, with a notebook; and they talked it over, and an old man said that they thought they would look at
+one another.*
 
 ### 8. The Devourer's Stomach
-**True.** The Devourer ate other gods in the Long Dark and is bound under the Heaped Sea
-(39.7°S 3°W). The Heaped Sea is tired, and the mills are draining it. The Devourer's prison is
-failing, and inside it the eaten gods are not entirely digested.
+**True.** *Evik* ate gods in the Long Dark. It is bound under *Kunaër*, the Heaped Sea, and the power that holds the water over it is worn out. The gods that it
+swallowed are not all digested. Those that are still named by somebody last longer.
 
-**Seen.** Fishing peoples around the Heaped Sea hear their lost gods in the deep water: gods their
-ancestors knew, gone from every shrine for 15,000 years. The sea is visibly lower at its heaped
-centre than it was a century ago.
+**Seen.** Fishing people round *Kunaër* hear gods their ancestors knew. The heaped water is lower than it was.
 
-**Factions:**
-- Peoples whose ancestral gods were eaten want the prison opened, to get their gods back.
-- The Heaped Sea wants relief: a successor, help or an end.
-- Everyone who knows what the Devourer is wants it held.
+**Who wants what.** The peoples whose gods were eaten want them out. The sea wants a successor, or an end. *Koltsap* wants the lid held, and quarrels to
+the death over one word of a letter that was written, had they known it, by the prisoners.
 
-**Dilemma.** Freeing the eaten gods means freeing the Devourer. Someone has found a third way,
-cutting the gods out of it, and it is very dangerous.
+**The knot.** To open it for the eaten is to open it for the eater. The storm that is drifting south (plot 12) wants only to stop
+somewhere. It is the one thing in the world heavy enough to sit there, and *Koltsap* is arming against it.
 
-### 9. The Lesser Moon's Debt
-**True.** The Lesser Moon was born of the Gnosiclysm's terror. It is young, about 20,000 years,
-and it knows it. The Greater Moon also knows. The Lesser Moon has been blamed for the Eclipse
-War's killing, and it may not have struck the blow. Its worship is built partly on fear, and fear
-is a costly diet.
+**On the ground.** *A stone-diver has the forty-first name on her part of the roll, and has called it every season since she was a girl. It is only a name. No one knows what its owner
+was the god of. This season she calls it, down there, in the dark, with the weight in her arms, and it says hers.*
 
-**Seen.** Two sets of astrological traditions disagree more sharply every generation. Some
-mystics say the Lesser Moon is asking for something.
+### 9. *Danin*'s Debt
+**True.** *Danin* is young, and was born of terror, and knows both. It did not kill the tide-mother. A land power of the coast did, and was worshipped for three thousand years as her avenger. *Sukdan* has
+kept an account of what *Danin* owes for fifteen centuries, with interest. A power becomes what it is believed to be, and what seventy million people believe is that it can never pay.
 
-**Arc.** The Lesser Moon seeks to clear its name before the Long Eclipse, so that it will not be
-blamed again. The real killer of the tide-mother is still active, and the Lesser Moon wants
-mortal investigators. This is a whodunit among gods.
+**Seen.** Mystics of several countries report that the small moon is asking for something. The proof of its innocence lies in *Okhtsot*'s sealed chronicles.
+
+**Who wants what.** *Danin* wants its name cleared before the day. The *Retartsapnwë* want the chronicles opened. The champion's mourners feed the
+murderer's remnant and think that they are comforting a martyr.
+
+**On the ground.** *A claims clerk of the* Okhtsukhnwë *has worked out the total. It was idleness, on a wet afternoon. It is more than everything there is. He checks it. He
+looks for some time at the last entry, which is for a boat; and then he does something that no one has done in fifteen hundred years, and turns to the other
+side of the page, to see what has been put down to its credit. Nothing has. There is a heading for it.*
 
 ---
 
 ## III. Regional plots of world importance
 
 ### 10. The Four Mothers (eastern Ēkudō)
-**True.** The Grandmother's core was torn into at least four rival "first mothers", each the
-centre of a great eastern religion. Divided powers share their oldest memories, and all four
-remember being one.
+**True.** *Orufira*'s core was torn at least four ways, and each piece is the centre of a church. All of them remember being one. *Okharnod* would splice them. Whichever
+face the joined worship gives her will win, so the peace movement is also a war for who she is to be.
 
-**Arc.** A movement is spreading among the four mothers' faithful to reunite them. Who leads it is
-the plot's first hook. By the Template Law, whichever face the reunited worship shapes wins. So
-reunion is also a religious war, fought with conversions, pilgrimages, marriages and councils
-instead of armies. It would be the largest power in the east.
+**The knot.** The truest likeness of her is kept by *Orufirari Milā*, who do not pray, and who would be appalled.
 
-### 11. The Young Claimant (southeast Ēkudō)
-**True.** A young god is growing at the Fallen's Godfall and answers to the Fallen's name. The
-Coiled One, the delta power that won the War of the Southern Plain, is grooming it. Whoever
-shapes it gains a great power that looks like a restoration.
+**On the ground.** *At a joint pilgrimage four old women, one from each church, are put to share a room by a harassed steward. None of them speaks. In the night there is a
+baby crying in the yard, some carter's. All four are at the door, in the dark, with a shawl, before any one of them is awake.*
 
-**Arc.**
-- Restorationists believe the Fallen has returned.
-- The Coiled One wants a puppet.
-- The young god itself may want to be its own thing.
+### 11. The Young Claimant (south-east Ēkudō)
+**True.** The god of the southern plain died thirteen hundred years ago, and his household hid it, and have done his work by hand in his name ever since. So much attention, for so
+long, has made something new under the old name (`world/hands.md`). It is the sum of their secret acts, both kind and cruel. *Gulyër*, the Coiled One, has noticed it and
+is being helpful.
 
-A political drama in which the throne is a god.
+**Who wants what.** The people want their god, and believe that they have him. The seven who know want to go on; or to stop; or to find out who has been sending the rain. The young god would like to know what he is
+for.
+
+**On the ground.** *A ploughman has been sent a stone with an order on it, as his father was, and he goes by night to mend a neighbour's wall. It is mended. It is beautifully done; there are no finger-marks in the clay. He sits
+down by it. After some time he says into the dark, feeling foolish,* Thank you. *And very close by someone draws in their breath, as you do when you have been waiting all your
+life for a thing, and it comes when you are not ready.*
 
 ### 12. The Drifting Storm (the central sea, Nuzudō)
-**True.** The Standing Storm (9.2°N 19.1°E) killed the Isle-Mother and has held her island for
-millennia. The Isle-Mother's remnant, impossibly, is still answering from inside. It was absorbed
-into the island's own pattern and is not quite gone. It has begun pulling, and for the first time
-in recorded history the Storm has moved.
+**True.** *Sopnu Sōkh*, the Standing Storm, killed the Isle-Mother, *Hilchena*, and has sat upon her island ever since, because it was the only ground strong enough to hold it.
+It wanted to rest. Its own people have worshipped it for nine centuries as a thing that never rests, and so it cannot. It has begun to drift south, towards *Kunaër*.
 
-**Arc.**
-- The central-sea peoples' oldest god may be recoverable.
-- Shipping lanes are threatened.
-- The Storm, which has a mind, has reasons to hold the island that no one has asked about.
+**Who wants what.** *Sōkhwan*'s ships will follow it in. The women in the calm at its heart keep the rites of the goddess it killed. Her other people, *Hildō*, are out on the
+sea with a cold stone in a basket.
 
-This fills the thin Nuzudō with a central mystery.
+**On the ground.** *It is quite still at the centre. A child there has been taught the four things that one says to the Storm, all of them to do with strength. She is
+sent out to say them, and it is late, and she is sleepy. She says instead what is said to her. Over the whole of the central sea, for about as long as it takes to turn down a blanket, the
+wind drops.*
 
 ### 13. The Unsworn Continent (Selidō)
-**True.** When the Ten divided the world's dangers after the Gnosiclysm, Selidō lay beyond their
-reach. Its people were few and isolated, and no shrine of the Ten was ever built there. It is the
-only continent where the Hunting of the Learned never fully happened. Something of the
-pre-Gnosiclysm world survived there: not the weapon, but a way of thinking and reading the
-substrate. Its peoples do not know it is unusual.
+**True.** Selidō lay out of the Ten's reach. No seat was built there, and the learned were never hunted. What survived is less a body of knowledge than a
+habit: a people that was never taught that it is a sin to ask.
 
-**Seen.**
-- Selidōn folk practices produce effects the academies cannot explain.
-- Fallen empire 8, which fell about 300 years ago, left archives no one outside has read.
-- The Mits'hol have just learned this, and are afraid.
+**Seen.** Selidōn customs do things that the academies cannot explain. The archives of the empire that fell three centuries ago have not been read by any
+outsider. The Mits'hol have only just learned of it, and are afraid.
 
-**Arc.**
-- A scramble for Selidō: scholars, missionaries and the Mits'hol, each with different aims.
-- Its peoples are caught in the middle.
-- It is a question of whether the old knowledge is a treasure or a danger, and whose it is.
-
-This fills the thin Selidō.
+**On the ground.** *A missionary there tells the story of the ancient people, who sought to know what only the gods may know, and were destroyed. She tells it well.
+The children listen with their mouths open. When it is finished there is a silence, and then a hand goes up, and a small boy says,* What was it? *And she finds that
+in all the years that she has told it, in nine countries, nobody has ever asked her that.*
 
 ### 14. The Loosening Dug Up
-**True.** Glassy layers of loosened dust from the Gnosiclysm lie in the rock. They are a
-remarkable reagent for the new mana industry (about a century old), cheap to mine and easy to
-work. The mana mills have started to
-use them. Loosened dust still loosens.
+**True.** The dust of the weapon lies in the rock in thin glassy seams. It is a wonderful reagent, and cheap, and the mills have begun to use it. It still loosens.
+It is also getting into the soil of *Tsutlakhu*'s country, where there are gods of decay who learn from what they are given. A god of wear that learned *unmaking* would be
+the Loosening with a mind.
 
-**Seen.** Mining towns with a wasting sickness: hair loss, memory loss, failing births. It is the
-Loosening's old sickness, which no one living recognises.
+**Seen.** A wasting sickness in the pit towns: hair, then memory, then no children. No one living has a name for it.
 
-**Arc.**
-- An environmental-horror and industrial-politics plot on a human scale.
-- An industry is profitable and doomed, and the sickness has a history someone must uncover.
-- It is a quiet echo of the Gnosiclysm, caused by people with no god involved.
+**On the ground.** *The company doctor has noticed that the pit-men's wives have started to pin things to their husbands' coats. It is a slip of cloth, with the
+street sewn on it, and the number of the house. It is quite a new custom. They all do it very neatly. When he asks about it they talk to him about the weather.*
 
 ### 15. Memory's Victory
-**True.** Memory and Forgetting are bitter enemies. Forgetting has kept the Dehuwan's name and
-history out of memory for 20,000 years. The academies' revival of Classical Retachiw, archaeology
-and the dating of relics all feed Memory. Forgetting is losing worship. As it weakens, the
-Dehuwan's name is coming back.
+**True.** Forgetting has held the name of the *Dehuwan* out of the world's mind for twenty thousand years. It is not the villain. The name opens the way to the
+method, and Forgetting is the last lock on it. It is starving. Its largest priesthood, without knowing it, is *Wīslakhu*. So if the kind faiths of memory win, *Holsël* and *Rettsirarë*, the lock opens.
 
-**Arc.**
-- Scholars across the world begin to "remember" the same lost word.
-- Forgetting's priesthoods, which exist under many gentle names (the faiths of release, of
-  mourning that ends, of amnesty), are starving.
-- What does it mean when a whole civilisation's name returns? (Proposed: the name is a key, as
-  names are in the cosmology's Marking Law. Knowing it reopens something.)
+**Seen.** Scholars in different countries have the same word on the tips of their tongues.
+
+**On the ground.** *Two who have never met are writing to each other about a potsherd. One puts in a postscript that it is absurd, but that for some weeks now she has had the sense, on waking, of having just
+been told something. The answer takes two months to come. It has nothing in it about the potsherd. It says:* How many syllables?
 
 ---
 
-## How the plots interlock
+## IV. Three later threads
 
-- **The Long Eclipse (7)** is the shared clock. Plots 2, 8, 11 and 12 all peak on that day.
-- **The mills** connect plots 2, 8 and 14: industry weakens the old bindings.
-- **The academies** connect plots 4, 13 and 15: learning feeds the Teacher's pieces, Selidō's
-  knowledge and Memory.
-- **The Ten's balance** connects plots 1, 2, 6 and 15. The Ten are shifting:
-  - Wrath is dying;
-  - Ambition is waking;
-  - Forgetting is starving;
-  - Silence is swallowing others;
-  - the Oath may be tried.
+### 16. Silence's Conscience
+**True.** Silence swallowed Restraint, and has not finished with it. Restraint is all that holds it back from completing what the hunting of the learned began. When that is gone Silence will act: against the
+academies, the schools of *Rettsirarë*, Selidō. Somebody might cut Restraint out again.
 
-  By the end of any long campaign, the Ten will not be what they were.
-- **Silence** is the quiet antagonist of several plots (1, 2, 4), and it is not evil: it is the
-  strongest survivor of the Oath, and it is doing its duty by absorbing every danger. The world
-  it wants is safe and still.
-- **The Retaselyë** are the human face of plots 1 and 6.
-- **The Mits'hol** are a faction in nearly every plot, divided against itself.
+**Seen.** The Mits'hol have noticed that their god hesitates.
 
-## Questions for the author
+**On the ground.** *An officer of the Mits'hol has the lamp-oil, and the list, and the school is asleep. He has done this before. He waits for the quiet to come up in him, as it always has, that makes it easy. It comes up. And
+there is something in the quiet; it is as if a hand had been laid upon his sleeve. He is standing there still when it gets light. He has to
+write a report. He cannot think what to put, because the order that he has the honour to belong to is named for what it was.*
 
-1. Which of these to keep, merge or drop? Fifteen is a lot; I'd keep all six world-spanning plots,
-   the Long Eclipse and three or four regional ones.
-2. Should the Long Eclipse be computed from the actual moon orbits and placed on the calendar?
-3. Is the Unsworn Continent's premise acceptable for Selidō?
-4. Should the Dehuwan's name be a key (plot 15), or just a lost word?
+### 17. The Second Ending
+**True.** One of the Ten once ended itself, and *Wīslakhu* remembers how. If its *Hattsapnwë* can teach a god to finish, there is a way to be rid of the hoarder, of *Evik*, even of Wrath, with no war. Every
+power in the world has a reason to want that knowledge, and a reason to want it burned. The *Hattsapnwë* want only to sit with the dying.
+
+**On the ground.** *Three of them sit in the crypt beneath the old capital, over a god who is asleep, and tell him in turns that he owes nothing. It has been fifteen years. The youngest has never
+been sure that he hears. Tonight, when she has said it, and has stopped for breath, the stone under her says, very slowly, and as if it had not used the word before:* Nor you.
+
+### 18. The Low God Made Whole
+**True.** Humility hid itself as the smallest god of the rice country: in the patch of bare earth under the ladder in the east, and in the door sill in the west (`families/trees/two-seasons.md`). They are its two halves. It is almost
+starved, since what is given to a small god does not fit a great one. Mills and schools and marriages are now carrying each custom into the other's country, and the houses that keep both are joining the halves without knowing
+it. Whole, it would be one of the Ten restored on the eve of the vote, with two hundred million daily cups of water behind it. Whether it would go on hiding is the question.
+
+**On the ground.** *She is from the west, and he is from the east, and they have one room over a dye shop. She touches the sill. He pours the water. For a year they have each thought the other's way of doing it rather
+common. One morning they are late, and get in each other's way, and he spills the cup across the sill. Neither of them says anything. It is only that all that day, in the street and at the
+vats, whoever they meet steps back to let them pass; and then they see that everyone in the street is doing it, to everyone.*
+
+---
+
+## How they lock together
+
+- **Memory against Forgetting** is being fought by *Rettsirarë* and *Holsël* against *Wīslakhu*, and none of the three knows that there is a war (3, 4, 15).
+- **Keeping against ending** is the same quarrel at the size of a deathbed: *Holsël* against *Wīslakhu* and *Tsutlakhu*, with *Soparhap* and *Hildō* in between (3, 17).
+- **The southern ocean** gathers *Koltsap*, the Storm's people and the tired sea (8, 12).
+- **The house and its widower.** *Hir Sota* waits for the dead mate of the dying god at its door (1).
+- **The mills** weaken the Held Valley, the lid on *Evik* and every sleeper's hold, and dig up the dust (2, 5, 8, 14).
+- **The old northern capital** has three things stacked in one place: a judge's growing face, a sleeping god, and the people who have come to let him go (5, 6, 17).
+- **The Mits'hol** are in nearly every plot, and are divided in nearly every one.
+- **The *Retaselyë*** are what plots 1 and 6 look like when they are eight years old.
+- **The dark noon** is where all the bids are counted (7).
+
+## Open questions for the author
+
+1. Is the path of *Lam Mukimël* to be computed from the moons' orbits and drawn on the map? Several religions now say where they will stand.
+2. Should the name of the *Dehuwan* be a key in earnest (15), or only a lost word?
+3. Which of the *On the ground* passages contradict something you had in mind? They are meant as doors into the plots, not as events that must happen.
