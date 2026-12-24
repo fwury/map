@@ -77,8 +77,22 @@ and *Kumdōwë Pīrs* (the carrying to the Winter, south in autumn), take about 
   brother who died at the lake. Then the *pīrspumi* is hung up empty and the new season's
   begins.
 
-## Two sets of kin
+### On the road
 
+After the *Gāttal* there is no grass that belongs to anyone. The wind has nothing to lean on. People ride closer than they need to,
+and do not know why they have lowered their voices. Behind there is a country that has stopped listening. Ahead there is one that has not begun. If
+a horse founders here, or a child is born, there is nobody to tell, and it is a different thing from being alone. It is as when one
+wakes in the night in a strange tent and cannot remember which way one is lying.
+
+What there is, is the bundle. It rides on the lead mare's off side, and it is about as heavy as a lamb. Someone always rides beside it.
+A mother will put her child's hand on the felt and say: *Here he is*, or *Here she is*, according to which way they are going. The old people
+say that in forty days of nothing it is the only thing which is on its way *to* somebody, and that all the rest of
+us are just keeping up.
+
+And one morning the ponies' ears come forward. There is a smell of water. No one shouts. The woman who has the bundle begins to
+comb her hair.
+
+## Two sets of kin
 *(Also in place of the outline's two names and two laws.)*
 
 - A clan winters beside one set of neighbours and summers beside quite another. So every
@@ -273,8 +287,42 @@ Six strands:
 - ***Rahseliwatsika* (set songs),** composed by each *rahselihol* (age-set) about itself, and mostly boasts.
 - **The *Orwëri Khelan* (the elders' testimony),** held by the empire.
 
-### What is argued about
+### From *Hīmsniks*, the Courting
 
+*Hirdō sends word by the cranes in the second night; Kumdō's answer comes in the eighth. So the question is sung only in the north, and its
+answer only in the south, by which time the singer will have ridden for forty days.*
+
+> **The second night (on the summer grass)**
+> *Tell her that I am very large.*
+> *Tell her I have a thousand lakes, and stood on my head in each of them.*
+> *Tell her I threw the thunder up and caught it.*
+> *Tell her about the horses. Do not say I told you to.*
+> *Ask, if it comes up, what she does all day.*
+>
+> **The eighth night (in the winter valleys)**
+> *Tell him the reeds are cut.*
+> *Tell him an old ewe died and I have covered her.*
+> *Tell him I heard something, a long way off, about midsummer,*
+> *and that the dogs got up.*
+> *Tell him I keep his grass. It is under the snow. It is all here,*
+> *every blade, lying down, the way he left it.*
+> *I do not say that I look at it.*
+
+An old herder of the free clans, who had heard both many times, was once asked whether the two would ever meet. *They are
+married,* she said. *Somebody has to carry the pot.*
+
+### A milking song
+
+*Nobody follows all of the words now. The women say that it is the mare who has to understand it.*
+
+> *Under-us, Under-us,*
+> *let down, let down.*
+> *You are not here and there. You are not then and now.*
+> *You are only long.*
+> *Let down, Under-us.*
+> *I have my cheek against you.*
+
+### What is argued about
 - **One pair or many?** The empire says one. Its tax depends on it.
 - **Which is the husband?**
 - **Are *Kandōwan* still of the faith?** They say a bundle hung in honour is a bundle.

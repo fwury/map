@@ -151,8 +151,43 @@ The *yamar* is short and every child knows it by heart. It has three clauses, ca
   them. There is no judgment and no reward. The dead are buried in *Dergër*'s track, because that is
   the only ground that has already been met.
 
-### The gods
+### From a town's *Derkhirsëka*
 
+*A river town, now eleven years* Hōpdë. *There is one line for each year, and it is the* Derkhornu*'s to write. These are thirteen lines
+out of two thousand one hundred and six.*
+
+> **2,106.** *It was told that we are here. It did not say otherwise.*
+> **2,105.** *It was told again.*
+> **1,730.** *Told of the new bridge, which runs along and not across. Rock fell, a little, to the left. We have moved the bridge.*
+> **1,411.** *The Teller died on the way. His daughter told it. She was nine. She says that she said all of it.*
+> **1,002.** *Told of nothing. It has been a good year.*
+> **640.** *Told of the war. It did not say otherwise. We had hoped that it might.*
+> **388.** *One can now see it from the tower.*
+> **201.** *One can see it from the street.*
+> **97.** *Told that the river god thanks it for the time. This was his own wish.*
+> **40.** *Told it eleven children's names. Read them slowly.*
+> **12.** *Walked out after breakfast and was home to dinner.*
+> **1.** *Told it which house is whose. Told it that the step of the third house is loose.*
+> **0.** *It was told that we are here.*
+
+The next line is in the same hand, and has no number. *We left the lamp on the wall, for the river. We have the fire. Forty-one of us
+looked back, which is allowed.*
+
+### At the foot
+
+It is not like a mountain. A mountain is over there. One goes up the last of the road with the mask on, breathing one's own breath,
+and there is a grey slope with the grass going in under it, still green, quite unhurt, like the edge of a rug. It makes a
+sound the whole time. It is not a loud one: gravel, settling; a stone that thinks better of it. There is cold coming off it, and a smell of
+cellars.
+
+One tells it. That takes no longer than it takes to lace a pair of boots. After that one lights the taper, and the rest is waiting.
+
+Every Teller says that the waiting is the office. One has been brought up on the silence, there are schools for it, and one had supposed that
+it would be empty. It is like the silence of someone who has been told something and is thinking about it. It has all the time there is.
+One finds that one is standing up very straight. The taper gutters, one says *thank you*, which is not in the form, and
+everybody does; and turning to go, one sees that the grass one had been looking at is no longer there.
+
+### The gods
 *Tsukharë* are polytheists, and their gods are older than the *yamar*. Every river, wood, hill and
 spring in the south has its god, and the town beside it keeps that god's rites.
 

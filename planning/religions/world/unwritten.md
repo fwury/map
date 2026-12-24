@@ -71,8 +71,21 @@ gods their village has.
   *Hanëkhëli*, and the days between them, no paper is used at all. Courts and counting-houses
   close. These are the feast days, and the only rest a clerk gets.
 
-## Three names
+### With the shutters open
 
+There is one lamp. The border is all vines, with a bird in it that a great-uncle carved too big, and in the middle of the border there is
+an oval of smooth wood, darker than the rest, since hands have been put to it. One says good evening to it by the name one is
+allowed.
+
+Foreigners suppose that it must be sad to pray to a blank. The people here do not know what they mean. By day everything has a
+label on it and one is tired of being told. In front of the *Harsips* one is with someone about whom nothing has been decided. It is
+like sitting beside a friend in the dark on a journey. They are bigger than when one can see them, and they
+are listening, and one says what one would not have said.
+
+*I have been called my paper name since breakfast,* a clerk of the capital wrote, in a letter he was afterwards ashamed of. *Then
+my wife says the other from the next room, not loudly, she only wants the salt. And I look round, and I am there.*
+
+## Three names
 Every god has three.
 
 - **The *khorkhila*** is a description: the Lady of the Ford, *Khirri Hūlri Oru* (the Old Man
@@ -220,15 +233,15 @@ It is made of eight strands:
   with knives.
 
 ### III. *Khiladū* (the Silence; 1,900 to 1,200 years ago)
-- The epics are recopied with a ring drawn wherever a name was cut. These are **the *Koljitska* (the Holed Books)
-  **. A reader says the *khorkhila* at each ring.
+- The epics are recopied with a ring drawn wherever a name was cut. These are **the *Koljitska*** (the Holed Books).
+  A reader says the *khorkhila* at each ring.
 - Grandmothers and *khilatsapnwë* take over from priests.
 - *Mukwakhtërka* begin as markets held at night to avoid the tax collector, who worked
   by day. The telling contests came later.
 
 ### IV. The *Harkhelanri Lām* (the Registration) (about 1,200 years ago)
-- The empire demands a roll of gods. The valleys send in *Khelanharë*. The ***Harkhelansota* (the Office of Shrines)
-  ** is founded to administer them, and is still there.
+- The empire demands a roll of gods. The valleys send in *Khelanharë*. The ***Harkhelansota*** (the Office of Shrines)
+  is founded to administer them, and is still there.
 
 ### V. The *Sotaholkari Lām* (the Houses' Age) (1,200 to 900 years ago)
 - The trading houses rise and take the government. Each claims a founder as a god, with
@@ -378,8 +391,42 @@ the older and the cleaner.
 | ***Shimjitska*** (the codes) | The written law. | Clerks. |
 | **The *Khilakhimsri Khelan*** | In *Khils*. | Nobody. |
 
-## The calendar
+### A page with holes
 
+*From the second of the old epics, the parting at the ford, as the schools copy it. The ring is drawn by hand each time, with one stroke, and
+a copyist will rest the pen before it. A reader says the call-name. In the oldest rolls it is not a ring that stands there, but a
+hole, and the next page shows through.*
+
+> *Then* ◯ *put off the bright shoes and stood in the water,*
+> *and the water knew* ◯*, and went round.*
+> *And* ◯ *who had followed so far, who had not been asked,*
+> *said from the bank: If you go over*
+> *who shall I be? I was only ever*
+> *the one who stood by* ◯*. And* ◯
+> *turned back in the ford, and called out: Sister,*
+> *you had a name before you had me. It is*
+> ◯.
+> *And she had not known that. She went home saying it.*
+
+Children always ask what it was. *It was a good one,* they are told. *You could hear by the way she went home.*
+
+### The Eleven are called
+
+*From the Cycle of the Trial, as the blind house tells it, in the dark, without pay. The teller is the usher of the court.*
+
+> *Call the Lady of the Two Ovens.* — She answered: *I am here, I am busy.*
+> *Call the Rider.* — Nothing. *Call the Rider.* — Nothing. *Let it be written that he was called.*
+> *Call the Good Year.* — Nothing. *Call the Good Year.* — There were women at the back of the court, and one of them began
+> to beat the floor. — *Let it be written.*
+> *Call the Old Man of the North Wind.* — The shutters came in.
+> *Call the One Who Counts Lambs.* — Nothing.
+> *Call the Nurse.* — Nothing. A clerk said: *She was with my daughter last night.* — *Let it be written that she was called.*
+
+It goes through all eleven. After the seventh silence the teller stops, and does not say that it is over. People sit where they are until
+someone's child, or someone's dog, can bear it no longer. In the morning, everywhere in the country, the lamps in the Seven Empty Temples
+are found to have been trimmed.
+
+## The calendar
 | Feast | When | Strand |
 |---|---|---|
 | ***Nodar Imëlka*** | The three darkest nights of each month | The night side |

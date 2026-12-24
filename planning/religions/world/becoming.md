@@ -128,8 +128,21 @@ a single name for all of them, is a word of the river temples.
   together. That meal is the end of mourning. After the bones are lifted, the place is
   anyone's.
 
-## What is right
+### The first fruit of a grave
 
+The tree is usually no taller than the person who planted it. Word goes round that there is something on it, and for a few weeks
+nobody of the family says so, though all of them have been to look.
+
+They come in the evening with a mat and a knife. It may be only one fruit and rather a hard one. It is cut into as many
+pieces as there are people, and very small pieces for a large family, and held in the mouth. This is the thing that they
+have been dreading. It is sweet. There is nothing of the dead in the taste, no more than there is of last year's rain, and that is
+what is so terrible, and then, all at once, what is not. Somebody says, *He is good this year.* It is always said, and
+always by somebody who did not expect to say it. Juice runs down wrists. A baby is given some.
+
+*I had thought that I was eating my husband,* a woman of the river villages has said of it. *It was the other way. I
+had been carrying him about for two years, whole, like a stone in the cheek. I found I could swallow.*
+
+## What is right
 - ***Tsefik.*** (Pass it on.)
 - ***Gāmri pumi evik.*** (Finish what is in the pot.)
 - ***Tsōar tē cherk.*** (Do not mend past mending.)
@@ -194,8 +207,8 @@ It is made of eight strands:
 ### II. The *Jensotahenwëri Lām* (the age of the Granary Lords) (4,600 to 3,900 years ago)
 - The first rice states. Their lords build granaries and temples in dressed stone on the
   few dry ridges and rule by what they have stored.
-- Their ruins still stand, roofless and full of trees. They are called **the *Henwëri Tsotsotaka* (the Lords' Cupboards)
-  **. Nobody goes into one.
+- Their ruins still stand, roofless and full of trees. They are called **the *Henwëri Tsotsotaka*** (the Lords' Cupboards).
+  Nobody goes into one.
 
 ### III. *Tsālri Garka* (about 3,900 years ago)
 - Three years of rain. The granaries rot shut. The mobs open them too late.
@@ -297,8 +310,36 @@ of what they hold is called ***Yetskhirs*** (the Hundred): hymns to *Epnwë*, fe
   Falling. Nobody now knows his name.
 - *Watsital* agrees with none of the three.
 
-## The poets' state
+### One hymn, three times
 
+*To* Gorhaknwë, *the Builders. It is the oldest piece in the Hundred. This is how each school has it now.*
+
+**The Breath**, chanted at dawn to a beat of the palm on the thigh. Nobody who chants it is sure of the second line.
+
+> *O you of the many, of the many, O you wet-mouthed,*
+> *house of no-door, house of the wet of the breath of,*
+> *you eat the king's roof, you eat the king's bed,*
+> *you eat the king; you do not know him.*
+> *You eat the tree; you do not know it.*
+> *You put up the hill. You put up the hill. You put up the hill.*
+
+**The Sense**, as it was given at the last wedding of a governor's daughter:
+
+> *Small ones, who never met the man whose hall you had,*
+> *who took his rafters without malice, and his chair,*
+> *teach the bride to be as busy, and as unimpressed;*
+> *and when her house comes down, let there be such a hill.*
+
+**The Forgetting**. There is a man in a commune on the middle river who still holds it. He says it when a roof falls, and it has
+been getting shorter:
+
+> *You eat.*
+> *You do not know.*
+> *A hill.*
+
+He has said that he will drop the middle line when he is ready. He has been looking at it for two years.
+
+## The poets' state
 - ***Watsikhims*** (the contest). Candidates compose aloud on a set theme before judges and a crowd. The
   poems are not written down. The best are remembered by whoever cares to.
 - **Offices** are held for nine years and may not be held twice.

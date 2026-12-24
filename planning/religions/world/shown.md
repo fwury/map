@@ -152,8 +152,22 @@ learning to read is conversion.
 - **To teach is the holiest act,** above offering and above prayer. Keeping a thing one knows to
   oneself is the characteristic sin, and the faith calls it *nodar jits*, "closing the book".
 
-## Practice
+### *Alari Muk*, the night under the tree
 
+One is taken out at dusk by one's *yuna*, who points at a tree and goes home. There is nothing to do. A person who has spent
+twenty years among walls of writing finds that they have been reading, all this time, without a pause: signs, faces, the
+grain of the bench. By midnight there is no light to read by. The eye goes on trying for a good while, like a hand
+feeling along a shelf.
+
+And then most people cry, and are quite clear that it is about something. The goat has a face. It is a brother, or the
+work one was going to do. One had said for years that one was looking for it.
+
+It gets cold. Something with small feet comes to see what one is. Towards morning there is a stretch that nobody has found the words
+for, in a faith that has a word for everything. The *yunā* only say that the
+fourth is the one picture of the six with no road in it, and that whoever made the book must have sat there too, because
+they have drawn the leaves so carefully.
+
+## Practice
 ### The bench
 
 - **School is temple.** Every town of the faith has a ***sipssota*** (bench-house): a courtyard
@@ -377,8 +391,17 @@ one, and it shows in how they treat a pupil who is failing.
   since the child had somewhere to come back to. It is strong among women *yunā* and
   among the old, and is the mildest of the three.
 
-### *Hanë Sipssotaka* (the great schools)
+**One picture, three ways.** The third shows a child on a road, in rain. Every *yuna* has to speak on it before being let
+loose on a class. These are openings that pupils still quote.
 
+- *From the Door:* "Look at the feet. One is in front of the other. That is the whole of the picture, and you may put down
+  your chalk and go."
+- *From the Tree:* "The child has no idea where the goat is. I would like us all to stop being so pleased with the child for a moment, and
+  to be on that road. It is wet. It was a stupid goat. You are eight."
+- *From the Mother:* "Who drew this? Someone who could see the child. The child is walking away from us; we see her from the back; and we are
+  dry. We are standing in the door."
+
+### *Hanë Sipssotaka* (the great schools)
 Five *sipssotaka* have grown into places of higher learning, each known for one thing: contract,
 medicine, reckoning and the sky, languages, and making. A *yuna* who has sat at one is called
 a *lamsips yuna* (long-benched). They are paid for by merchants' gifts and by the contract fee.
@@ -391,7 +414,25 @@ a *lamsips yuna* (long-benched). They are paid for by merchants' gifts and by th
   so the case law of the faith is spread over the walls of old schools, and a jurist
   must travel to read it.
 - ***Tsukhwatsika*** (counting songs), by which every child learns the order. There are hundreds, and
-  adults sing them at work.
+  adults sing them at work. This one is from the incense towns and is for skipping:
+
+  > *Jar, and the Goat got out of the Door,*
+  > *Mother said Rain and it rained some more.*
+  > *Hand on the Bird and the Bird down the Well,*
+  > *Lamp on the Road and nobody to tell.*
+  > *Tree for a roof and Bread for the Dog,*
+  > *Eye like a Stone at the back of the fog.*
+  > *Knife by the Fire and Fish by the Boat,*
+  > *Foot in the House with the mud and the Goat;*
+  >
+  > *What's that?*
+  >
+  > *Snake!*
+  > *Moon in the Bed and the Moon in the Bowl,*
+  > *Rope for your Father to climb up the hole,*
+  > *Star.*
+
+  At *What's that?*, which is where the twenty-second comes, everyone stops dead, and whoever moves is out.
 - ***Senawatsika*** (the road people's chants), which are not written.
 
 ### Practice compared

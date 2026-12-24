@@ -121,8 +121,23 @@ each claims to be the one that matters. Some of them:
   ("Here she is.")
 - The empty jar is carried home by boat, upstream, which takes two weeks.
 
-## Who walks
+### At the mouth
 
+By the last week the jar has become heavier than it was. Everyone says so, and the weigh-house says not. One has slept
+with an arm round it for fifty nights. One has caught oneself telling it things. There have been days when it was the only
+one of the party that one could stand.
+
+The river goes slack and wide, and smells wrong, and gulls stand about on the mud. Then there is no other bank. People stop there. It is a
+thing that no upriver person is ready for: they have lived all their lives on one side.
+
+One wades out. The wax is hard to break, and one has to use one's teeth. And the water that one filled at a stone kerb in the hills, on
+one's knees, with a cold head, on what seems to have been somebody else's birthday, comes out clear, and one can see it go, a clear
+rope in the brown. For as long as it takes to say *Here she is* it is still itself. Then one is
+looking at the sea.
+
+The jar is shockingly light. People stand there holding it. Nearly everyone looks inside.
+
+## Who walks
 - **The *Kanbeknwë*** (the once-walkers). Most people, usually at about twenty or after their
   children are grown. Villages far from the river keep a common fund and send people by lot.
 - **The *Naharë*** (the Floated). The rich go down by barge with the jar on a cushion. Their priests
@@ -224,7 +239,7 @@ It is made of eight strands:
 - Two capitals, one on each bank, each house one face. Every citizen is enrolled under one
   city. That is the origin of *Nēkwan* and *Yārwan*.
 - Its priests are philosophers. They teach that every true statement has an *Pumirān* and an
-  *Dōrān*, and they write the **Rōkhorarka* (the Dialogues of the Two)*, in which each argument is given
+  *Dōrān*, and they write the ***Rōkhorarka*** (the Dialogues of the Two), in which each argument is given
   twice, from each side.
 
 ### III. The *Harokh* (the Tearing) and *Kan Orbiks* (about 1,900 years ago)
@@ -360,12 +375,49 @@ It is made of eight strands:
 | **The *Orbiksjits*** | The list of *dertërka*, with the words said at each. Two versions: thirty-three and thirty-six. | All. Purists walk the thirty-three. |
 | **The *dertërjitska* (Stage Books)** | Each *dertër*'s own account of why it matters. They contradict one another. | Each *dertër*. |
 | **The *Halidertërri Khelanka* (the Weighing Registers)** | The name and weight of every *beknu* for 1,100 years. | The order. Genealogists. Anyone proving descent. |
-| **The **Rōkhorarka**** | The dead empire's philosophy: every argument given from both faces. | The *Harnidsri Sota*; the river schools, as logic. |
+| **The *Rōkhorarka*** | The dead empire's philosophy: every argument given from both faces. | The *Harnidsri Sota*; the river schools, as logic. |
 | ***Bekwatsika* (walking songs)** | Thousands, mostly coarse. | *Beknwë*. |
 | **The *Orhikskhelanka* (the Flood Tables)** | Crest heights at every *dertër*, year by year. | *Orhiksretā*, and now engineers. |
 
-### The great dispute: what does the jar carry?
+### Walking songs
 
+*Every cohort has its own words for these and is ashamed of them afterwards. The first is for going downhill, one line to a step. The second
+belongs to the reach below the fever towns, and is hardly sung above the breath.*
+
+> *My jar is full and my shoes are not.*
+> *My wife's at home with the man I'm not.*
+> *I've a priest in front with a backside like a barn,*
+> *and it's thirty-one stages, thirty-one, thirty-one,*
+> *and I can't see the river for the priest.*
+>
+> *My jar is full and my belly's not.*
+> *I begged an egg and an egg I got.*
+> *She said: Is it far? and I said: Not very,*
+> *and it's twenty-six stages, twenty-six, twenty-six,*
+> *and I think she was some kind of a goddess.*
+
+> *Who was it walking on the outside, by the water?*
+> *She had a green jar. She did not say her name.*
+> *We asked for her at the ferry, and the ferryman*
+> *counted us, and we were all there.*
+>
+> *Who was it?*
+> *Shift the strap across. Walk in the middle.*
+> *Leave the place on the outside, by the water.*
+
+### From the *Rōkhorarka*
+
+*The fourteenth pair. The left leaf is always read by one voice and the right by another. By rule they are not answers to each other.*
+
+| The in-face | The out-face |
+|---|---|
+| *My house has a door so that I can shut it.* | *My house has a door so that you can come in.* |
+| *I know who I am by who sits down with me.* | *I know who I am by who will not.* |
+| *I told my son the truth, because he is mine.* | *I told the stranger the truth. He will not be back to be hurt by it.* |
+| *When I am dead they will say what I was.* | *When I am dead they can say what they like.* |
+| *There is someone behind me.* | *There is someone behind me.* |
+
+### The great dispute: what does the jar carry?
 - **The *Hapjila* (the school of the Water)** (the order). The jar carries *Kaptsit* herself. The
   *beknu* is a porter. It follows that a jar brought by barge, by train or by a hired
   hand is as good as any, so long as the *jēp* is whole.
