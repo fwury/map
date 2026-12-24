@@ -378,13 +378,13 @@ There are no priests.
 
 ## The open cases
 
-- **The works.** A canal, a railway and three mine tunnels now cross the *duru*. Are they things set
-  before it? *Rokë Retar* says each was told and it did not say otherwise. *Jiw Retar* says a rail
+- **The works.** A canal, an embanked road and three mine tunnels now cross the *duru*. Are they things set
+  before it? *Rokë Retar* says each was told and it did not say otherwise. *Jiw Retar* says an embankment
   is a wall lying down.
 - **The *Dovar Mettalka* (the robbed *mettalka*).** The old *mettalka* along the edges of the *duru* are dressed stone,
   and new towns have been carting them off for foundations. *Jiw Retar* holds that the *mettalka* mark the edges of
   the *duru* and are part of *Yamar Kan*.
-- **The unnamed towns.** Mining towns and rail camps founded in the last century were never put in
+- **The unnamed towns.** Mining towns and canal camps founded in the last century were never put in
   *Bēnkhilaka*. Three have been buried by slides that ran kilometres ahead of *Dergërri Der*. The
   question is whether a town *Dergër* was never told about has any *yamarka* at all.
 - ***Tsefar Yap* (the Fourth Price).** *Dergër* turned and nothing was paid. Either it turns as it

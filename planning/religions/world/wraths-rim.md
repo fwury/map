@@ -69,7 +69,7 @@ nobody else in the world was ever going to be angry on that girl's account, and 
 like one's own. It is heavy, and it does not burn. They suppose that that is what he found.
 
 ## What happened
-Twelve years ago a railway company cut through the hill for an ore line. The charge that
+Twelve years ago a mining company cut through the hill for an ore road. The breaking-spell that
 opened the cutting took the shrine with it.
 
 - The cutting is now a pit two hundred paces across. Work stopped within the month and

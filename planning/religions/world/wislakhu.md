@@ -77,7 +77,7 @@ everybody else trusts to witness that a thing is over.
 | About 700 years ago | ***Ruzhiri Wīs*** (the Untying, "the loosening of the cord"). In the northeast a widow of the cord-keeping faith, taught by a travelling monastic, unties her family's memorial cord in a town square. Her followers, the *Ruzhiwānwë* (the eastern cord-untiers), are burned a century later. Their cord, turned from a record of the dead into a count of one's own *tsapka*, travels back west along the houses. |
 | 600–400 years ago | **The *derruzhi*** (the cord, "foot-cord") becomes the common practice everywhere except the oldest houses of the south. |
 | About 300 years ago | **The *Hattsapnwë*** (the Ferrymen, "boat-keepers"; one is a *Hattsapnu*). A house on the monsoon coast revives the teacher's first act and sends monastics to sit with a dying river god. It ends quietly. The order is founded, and is argued over from the first day. |
-| The last century | Mills, railways and paper empires multiply debts and records. The lay following doubles. States begin to regulate deathbed forgiveness. |
+| The last century | Mills, banks and paper empires multiply debts and records. The lay following doubles. States begin to regulate deathbed forgiveness. |
 | The last 30 years | *Wīssotaka* are built on *Dū Dō* (the dead coast, "the silent land") in the northeast. The *Hattsapnwë* go to *Dek* (the Horn, the horned god) under his temple, and are asked about *Garwan* (the Monsoon) and about the power at *Sēmdirka* (the Terraces, "the grave-steps"). |
 
 ### *Evar Har*, as it is told at one house

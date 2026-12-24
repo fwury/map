@@ -277,11 +277,11 @@ well finish it.
 
 ### IV. *Dōperar*: the Scattering (the last 50 years)
 
-- The kingdom is broken by its neighbours with foreign guns, and divided between them.
+- The kingdom is broken by its neighbours with foreign war-mages, and divided between them.
 - *Hapwatsi*'s circuit is forbidden for nine years and carried at night. It has not missed
   a well.
 - The *Gāmyamarë*, who will go anywhere and eat with anyone, find work as soldiers for foreign
-  states, as carters, and as crews of the new engines. Wells are sunk in ports on three
+  states, as carters, and as crews of the new mills. Wells are sunk in ports on three
   continents.
 
 ## The people now
@@ -426,7 +426,7 @@ edge, and its own purists spend much of their strength on that. Perhaps four mil
 - **Piped water.** In the new cities water comes from a company's pipe, at a price.
   The *Gāmyamarë* have refused to pay for water and have sunk wells in the street.
 - **Two rulers.** The home country is split by a border, and *Hapwatsi* must cross it
-  each year under two sets of guns.
+  each year under two sets of archers.
 - **Soldiering.** Sworn regiments in foreign pay have twice faced each other.
 - **The copy.** A printer abroad has published *Hapwatsi* as a book. Some say it can now
   reach anyone. Others say a thing that waits on a shelf is not a teacher.

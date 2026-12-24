@@ -20,7 +20,7 @@ Food comes down to them. It falls from above in fine flakes, without ceasing, li
 
 ## What falls
 
-Ships come down as well. A Wimdakh settlement near a sea road has walls of ballast, jars, bells and cannon, set out in patterns, polished and evidently valued, though it is not clear for what. And people come down.
+Ships come down as well. A Wimdakh settlement near a sea road has walls of ballast, jars, bells and anchors, set out in patterns, polished and evidently valued, though it is not clear for what. And people come down.
 
 Coastal peoples tell of pale hands in the deep that take hold of divers and drag them under, and some of these stories are true. A few Wimdakh come up by night to hunt near the surface, and are dangerous. But the diver who sat with them was shown a different place. It was a long terrace of fine white silt with some thousands of low mounds on it in rows. They let her open one. It held a sailor, laid straight, with his boots on. A lamp-shell had been set at the head, and it was alight, and had been tended.
 
