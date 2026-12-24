@@ -60,7 +60,7 @@ River humans live in the great river valleys, deltas, floodplains, and monsoon l
 
 **The Canal Cities** (about 44 million). An old region of temple-and-market city-states on a twin-river floodplain, each governed by a priesthood that manages its canals and granaries. Each city has its own power, housed in a stepped temple. The cities are wealthy and learned but have never been united, and their politics are a shifting balance of rivalries.
 
-**The Delta Yappakhkhē Towns** (about 39 million). Dense, prosperous towns on a vast, shifting delta, specialising in textiles and dyes traded across the world. Property and family names pass through the mother's line, and great merchant houses are headed by senior women. The people venerate river and lineage powers, and their weaving guilds keep traditions of pattern-magic worked into cloth.
+**The Delta Weaver Towns** (about 39 million). Dense, prosperous towns on a vast, shifting delta, specialising in textiles and dyes traded across the world. Property and family names pass through the mother's line, and great merchant houses are headed by senior women. The people venerate river and lineage powers, and their weaving guilds keep traditions of pattern-magic worked into cloth.
 
 **The Lake Kingdoms** (about 29 million). Kingdoms around a cluster of great inland lakes, farming plantain, tubers, and millet on the fertile shores and using large fleets of canoes for trade, war, and tribute. Kings rule through a council of clan heads and a royal court of drummers, historians, and diviners.
 
