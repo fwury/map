@@ -43,32 +43,36 @@ The ancestor of the family was spoken 9,000 years ago or more in the cloud fores
 |---|---|
 | Spoken | 9,000 years ago or more, around 16°S 21°W |
 | Homeland | cool, very wet cloud forest at about 2,200 m, dropping to warm rainforest in the valleys to the east, with páramo on the highest ridges; foraging for wild tubers, tree-fern starch, fruit, honey, cavies and birds |
-| Typology | agglutinative, prefixing; hierarchical alignment (the verb marks who ranks higher, not who is subject); free word order, verb-final when neutral |
+| Typology | agglutinative, prefixing, tonal; hierarchical alignment (the verb marks who ranks higher, not who is subject); free word order, verb-final when neutral |
 | Signature | the courtesy hierarchy: the listener always outranks the speaker; counting in eights |
 | Neighbours then | the ancestors of [[langfam-165s-0224w|Family 54]] to the west, [[langfam-124s-0223w|Family 93]] on the heights to the north and [[langfam-135s-0174w|Family 130]] in the lowland forest to the east |
 
 ### Sounds
 
-**Consonants.** Sixteen. *ŋ* is the *ng* of "sing", and *kʷ* and *ŋʷ* are said with rounded lips.
+**Consonants.** Eleven, one of the smallest sets in the region. *č* is the *ch* of "church", *ñ* the *ny* of "canyon", and *x* the *ch* of Scottish *loch*. There is no *l*, no *w* and no glottal stop, and no stop is voiced.
 
-| | Labial | Alveolar | Velar | Labialized velar | Glottal |
-|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | \**k* | \**kʷ* | \**ʔ* |
-| Affricate | | \**ts* | | | |
-| Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | \**ŋʷ* | |
-| Liquid | | \**l*, \**r* | | | |
-| Glide | \**w* | \**y* | | | |
+| | Labial | Alveolar | Palatal | Velar |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* |
+| Affricate | | | \**č* | |
+| Fricative | | \**s* | | \**x* |
+| Nasal | \**m* | \**n* | \**ñ* | |
+| Liquid | | \**r* | | |
+| Glide | | | \**y* | |
 
-**Vowels.** Six: *i, ɨ, u, e, o, a*. *ɨ* is a high central vowel, between *i* and *u*.
+**Vowels.** Seven: *i, e, ɛ, a, ɔ, o, u*. *ɛ* and *ɔ* are open, as in "bed" and "law"; *e* and *o* are closer, as in Italian *vero* and *solo*. The seven vowels do much of the work that consonants do elsewhere.
 
-**Syllables and stress.** Syllables are CV, or CVC with a nasal or *l* at the end: \**tɨlkɨ* "wild tuber", \**pɨŋka* "stone". Stress falls on the first syllable of the root, never on a prefix.
+**Syllables.** Every syllable is one consonant and one vowel, with nothing after it: \**mipú* "person", \**téxɛrɛ́* "stream".
+
+**Tones.** Each syllable is high (written *á*) or low (unmarked). \**Kí* is "one" and \**ki* is "honey", and jokes were made of it. A single low syllable caught between two high ones is raised to meet them: \**čutó-* "eat" begins low, but after the high prefix \**tú-* it was said [tú-čútó]. Luganda has the same levelling. Long verbs therefore tend to run on one high note.
+
+**Whispered vowels.** A low *i* or *u* between two voiceless consonants loses its voice, as in Japanese. \**Pičí* "stone" was said with a whispered first vowel. The levelling comes first, so a raised vowel is never whispered.
 
 ### Nouns
 
-Nouns have no case, no gender and no obligatory plural; \**ri* "many" may follow a noun. They do, however, belong to one of three **ranks**: human (including spirits and the dead), animal, and thing. A noun's rank matters only to the verb.
+Nouns have no case, no gender and no obligatory plural; \**sá* "many" may follow a noun. They do, however, belong to one of three **ranks**: human (including spirits and the dead), animal, and thing. A noun's rank matters only to the verb.
 
-Possession is shown by a person prefix on the noun, the same as the verb's: \**ŋa-mɨki* "my hand", \**kɨ-ŋoro* "your house".
+Possession is shown by a person prefix on the noun, the same as the verb's: \**ru-méru* "my hand", \**kú-rosá* "your house".
 
 ### Verbs: the ranked verb
 
@@ -80,15 +84,15 @@ The verb has these slots:
 
 | Slot | Forms |
 |---|---|
-| Higher participant | \**kɨ-* (you), \**ŋa-* (I), \**i-* (human), \**wa-* (animal), \**ʔo-* (thing) |
-| Direction | \**ta-* direct: the higher one acts; \**ŋʷi-* inverse: the higher one is acted on |
+| Higher participant | \**kú-* (you), \**ru-* (I), \**yi-* (human), \**xa-* (animal), \**čo-* (thing) |
+| Direction | \**tú-* direct: the higher one acts; \**pé-* inverse: the higher one is acted on |
 | Root | |
-| Lower participant | \**-ŋa* (me), \**-i* (a human); none for animals and things |
-| Aspect | none (ongoing), \**-pe* (completed), \**-so* (intended) |
+| Lower participant | \**-ru* (me), \**-yi* (a human); none for animals and things |
+| Aspect | none (ongoing), \**-tɔ* (completed), \**-sí* (intended) |
 
-So with \**heko-* "eat":
-- \**Moŋe kɨrɨ i-ta-heko-pe.* "The man ate the cavy." The man (human) outranks the cavy (animal) and acts on it: direct.
-- \**Moŋe hɨmpo i-ŋʷi-heko-pe.* "The bear ate the man." The man still outranks the bear, but this time he is acted on: inverse.
+So with \**čutó-* "eat":
+- \**Píxé čɔ́ní yi-tú-čutó-tɔ.* "The man ate the cavy." The man (human) outranks the cavy (animal) and acts on it: direct.
+- \**Píxé čixa yi-pé-čutó-tɔ.* "The bear ate the man." The man still outranks the bear, but this time he is acted on: inverse.
 
 When both participants have the same rank, the one being talked about, the topic of the conversation, counts as higher. A speaker can shift sympathy simply by choosing whom to treat as higher.
 
@@ -96,10 +100,10 @@ When both participants have the same rank, the one being talked about, the topic
 
 Most hierarchical languages on Earth put the speaker or listener first for reasons of attention. Proto-62 puts the **listener** above the speaker as a matter of courtesy, and its speakers knew it. Every sentence between "you" and "I" must be framed from the listener's side:
 
-- \**Kɨ-ta-kʷeri-ŋa.* "You see me." The listener ranks higher and acts: direct.
-- \**Kɨ-ŋʷi-kʷeri-ŋa.* "I see you." The listener ranks higher and is acted on: inverse. Literally something like "you are seen, by me below you".
+- \**Kú-tú-kɛča-ru.* "You see me." The listener ranks higher and acts: direct.
+- \**Kú-pé-kɛča-ru.* "I see you." The listener ranks higher and is acted on: inverse. Literally something like "you are seen, by me below you".
 
-There is a way to break the rule. The **rude direct** puts the speaker's prefix first: \**Ŋa-ta-kʷeri-i!* "I see you!", with the human suffix \**-i* for the listener, as if speaking of someone absent. It was used by parents to small children, by a person in a rage, and in the speeches of a winner over a loser. In the daughter languages it is still the strongest insult that contains no rude word.
+There is a way to break the rule. The **rude direct** puts the speaker's prefix first: \**Ru-tú-kɛča-yi!* "I see you!", with the human suffix \**-yi* for the listener, as if speaking of someone absent. It also begins low, where every polite sentence to "you" begins high, so the insult was heard in the first syllable. It was used by parents to small children, by a person in a rage, and in the speeches of a winner over a loser. In the daughter languages it is still the strongest insult that contains no rude word.
 
 In folk belief the dead, when addressed, take the listener's rank, so prayer is grammatically ordinary speech. The spirit of a forest place, addressed before gathering in it, is likewise "you" and so above the speaker.
 
@@ -109,10 +113,10 @@ Free pronouns are used for emphasis. The inclusive "we" includes the listener an
 
 | | Singular | Plural |
 |---|---|---|
-| 2nd | \**kɨmo* | \**kɨmo ri* |
-| 1st | \**ŋahe* | \**ŋahe ri* |
-| 1st inclusive (you and I) | | \**kɨŋa* |
-| 3rd, human | \**iru* | \**iru ri* |
+| 2nd | \**kúsu* | \**kúsu sá* |
+| 1st | \**rusu* | \**rusu sá* |
+| 1st inclusive (you and I) | | \**kúru* |
+| 3rd, human | \**yirɔ́* | \**yirɔ́ sá* |
 
 ### Numbers
 
@@ -120,37 +124,37 @@ The family counts in **eights**, on the **gaps between the fingers**. A forager 
 
 | | | |
 |---|---|---|
-| 1 \**tɨ* | 5 \**kʷama tɨ* ("a hand's gaps and one") | 9 \**ŋʷiri tɨ* |
-| 2 \**poŋ* | 6 \**kʷama poŋ* | 16 \**poŋ ŋʷiri* ("two clasps") |
-| 3 \**hɨri* | 7 \**kʷama hɨri* | 64 \**ŋʷiri ŋʷiri*, also \**tasoŋ* "the great clasp" |
-| 4 \**kʷama* ("a hand's gaps") | 8 \**ŋʷiri* ("the clasp": both hands full) | |
+| 1 \**kí* | 5 \**čáčɛ́ro kí* ("a hand's gaps and one") | 9 \**čomɔ kí* |
+| 2 \**xɔ́* | 6 \**čáčɛ́ro xɔ́* | 16 \**xɔ́ čomɔ* ("two clasps") |
+| 3 \**nikura* | 7 \**čáčɛ́ro nikura* | 64 \**čomɔ čomɔ*, also \**xosó* "the great clasp" |
+| 4 \**čáčɛ́ro* ("a hand's gaps") | 8 \**čomɔ* ("the clasp": both hands full) | |
 
 ### Word order
 
-Because the verb shows who outranks whom, the order of noun phrases is free. In neutral speech they come before the verb, with the more important first. The possessor comes before what it possesses, adjectives follow the noun, and place words are nouns, such as \**kahu-tsɨ* "mountain-foot", "below the mountain". Negation is \**mo* before the verb, and questions end in \**hɨ*.
+Because the verb shows who outranks whom, the order of noun phrases is free. In neutral speech they come before the verb, with the more important first. The possessor comes before what it possesses, adjectives follow the noun, and place words are nouns, such as \**rúpú-čáxímé* "mountain-foot", "below the mountain". Negation is \**pɔ* before the verb, and questions end in \**xu*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kɨ-ŋʷi-kʷeri-ŋa.* | 2-INV-see-1 | I see you. (Also the greeting.) |
-| \**Kɨ-ta-tari-ŋa-pe tɨlkɨ.* | 2-DIR-give-1-CMPL tuber | You gave me tubers. |
-| \**Moŋe hɨmpo i-ŋʷi-heko-pe.* | man bear 3H-INV-eat-CMPL | The bear ate the man. |
-| \**Ŋa-ta-reko-pe tɨlkɨ ŋʷiri poŋ.* | 1-DIR-gather-CMPL tuber clasp two | I gathered ten tubers. |
-| \**Ŋa-ta-kʷeri-i!* | 1-DIR-see-3H | I see you! (The rude direct: the listener treated as a lower third person.) |
+| \**Kú-pé-kɛča-ru.* | 2-INV-see-1 | I see you. (Also the greeting.) |
+| \**Kú-tú-papé-ru-tɔ turíka.* | 2-DIR-give-1-CMPL tuber | You gave me tubers. |
+| \**Píxé čixa yi-pé-čutó-tɔ.* | man bear 3H-INV-eat-CMPL | The bear ate the man. |
+| \**Ru-tú-čɛ́nu-tɔ turíka čomɔ xɔ́.* | 1-DIR-gather-CMPL tuber clasp two | I gathered ten tubers. |
+| \**Ru-tú-kɛča-yi!* | 1-DIR-see-3H | I see you! (The rude direct: the listener treated as a lower third person.) |
 
 ### Speech and use
 
-- **The greeting** is \**Kɨ-ŋʷi-kʷeri-ŋa* "I see you", said in the inverse by both people at once. Since each puts the other above themself, the greeting is equal.
+- **The greeting** is \**Kú-pé-kɛča-ru* "I see you", said in the inverse by both people at once. Since each puts the other above themself, the greeting is equal.
 - **Help and gifts.** Offering help is always inverse ("you are helped by me"), and so is giving. A gift is counted aloud in eights, by the gaps of the giver's hands, and a gift of exactly a clasp, eight, is the polite size.
-- **Gossip.** Speaking of an absent person, one can choose between the human prefix \**i-* and, as a joke or an insult, the animal prefix \**wa-*. Between joking partners (cross-cousins) the animal rank is affectionate.
-- **Thanks** is \**Kɨ-ta-riki-ŋa-pe* "you made (it for) me", framed in the direct to put the giver's act first.
+- **Gossip.** Speaking of an absent person, one can choose between the human prefix \**yi-* and, as a joke or an insult, the animal prefix \**xa-*. Between joking partners (cross-cousins) the animal rank is affectionate.
+- **Thanks** is \**Kú-tú-pɛyu-ru-tɔ* "you made (it for) me", framed in the direct to put the giver's act first.
 
 ### Kin and colour
 
-Kinship is of the **Iroquois** type. Parallel cousins (the children of the mother's sister or the father's brother) are called siblings, \**reŋe*; cross-cousins (the children of the mother's brother or the father's sister) have their own term, \**sapɨ*, and are joking partners and possible spouses. The mother's sister is a "mother", \**ʔeŋe*, and the father's brother a "father", \**kʷapo*.
+Kinship is of the **Iroquois** type. Parallel cousins (the children of the mother's sister or the father's brother) are called siblings, \**xečɛčí*; cross-cousins (the children of the mother's brother or the father's sister) have their own term, \**sɔ́móči*, and are joking partners and possible spouses. The mother's sister is a "mother", \**síka*, and the father's brother a "father", \**romu*.
 
-There are three basic colour terms: \**pɨme* (dark), \**kare* (light) and \**tiŋa* (red).
+There are three basic colour terms: \**nexú* (dark), \**pitu* (light) and \**kíči* (red).
 
 ### Vocabulary
 
@@ -158,83 +162,83 @@ The vocabulary is that of foragers in cool cloud forest and warm valley rainfore
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ŋʷama* | person | |
-| \**moŋe* | man | |
-| \**sɨŋi* | woman | |
-| \**pɨtɨ* | child | |
-| \**ʔeŋe* | mother; mother's sister | |
-| \**kʷapo* | father; father's brother | |
-| \**tamɨ* | mother's brother | |
-| \**hoyi* | father's sister | |
-| \**reŋe* | sibling; parallel cousin | |
-| \**sapɨ* | cross-cousin | A joking partner |
-| \**nɨmo* | spouse | |
-| \**kʷito* | head | |
-| \**tɨŋe* | eye | |
-| \**kahɨ* | ear | |
-| \**ŋaru* | mouth | |
-| \**mɨki* | hand | |
-| \**kʷama* | the gaps of one hand; four | |
-| \**ŋʷiri* | the clasp; eight | |
-| \**tehe* | foot | |
-| \**ŋʷiko* | heart | |
-| \**rɨsa* | blood | |
-| \**heri* | bone | |
-| \**hɨŋa* | breath, soul | |
-| \**seru* | hair | |
-| \**ŋʷoma* | cloud | |
-| \**pɨre* | fog | |
-| \**kʷiŋi* | rain | |
-| \**ʔɨŋi* | water | |
-| \**toro* | stream | |
-| \**kahu* | mountain | |
-| \**pɨŋka* | stone | |
-| \**sare* | sun | |
-| \**ŋʷeri* | the great moon; a month | |
-| \**soma* | the small moon | |
-| \**kʷisa* | star | |
-| \**ʔare* | day | |
-| \**hɨmo* | night | |
-| \**wari* | tree | |
-| \**poŋkʷa* | tree fern | |
-| \**mɨmɨ* | moss | |
-| \**tuŋi* | palm | From the valley forest |
-| \**kʷore* | fruit | |
-| \**ŋʷisɨ* | honey | |
-| \**tɨlkɨ* | wild tuber | An areal word; compare Family 54 \**tulka* |
-| \**kɨrɨ* | cavy | |
-| \**sohe* | deer | |
-| \**hɨmpo* | bear | |
-| \**teta* | monkey | |
-| \**pisi* | bird | |
-| \**ʔoŋi* | fire | |
-| \**ŋoro* | house | |
-| \**kʷɨpi* | net bag | |
-| \**tamo* | digging stick | |
-| \**ŋʷahe* | ghost, spirit | Human rank |
-| \**sɨmo* | name | |
-| \**ʔo-* | be, stay | |
-| \**seŋ-* | go | |
-| \**puri-* | come | |
-| \**kʷeri-* | see | |
-| \**kahi-* | hear | From \**kahɨ* (ear) |
-| \**tɨmo-* | know | |
-| \**raŋi-* | say | |
-| \**heko-* | eat | |
-| \**rimɨ-* | drink | |
-| \**tari-* | give | |
-| \**mopɨ-* | take | |
-| \**riki-* | make | |
-| \**ŋoŋa-* | help | |
-| \**pɨmo-* | die | |
-| \**reko-* | gather | |
-| \**sopɨ-* | hunt | |
-| \**ʔuŋa-* | cook | |
+| \**mipú* | person | |
+| \**píxé* | man | |
+| \**pépɔ* | woman | |
+| \**múxá* | child | |
+| \**síka* | mother; mother's sister | |
+| \**romu* | father; father's brother | |
+| \**pečɔ́yɛ* | mother's brother | |
+| \**tɔ́kɔ* | father's sister | |
+| \**xečɛčí* | sibling; parallel cousin | |
+| \**sɔ́móči* | cross-cousin | A joking partner |
+| \**sáyɛ́* | spouse | |
+| \**čú* | head | |
+| \**supí* | eye | |
+| \**súrú* | ear | |
+| \**yɛ* | mouth | |
+| \**méru* | hand | |
+| \**čáčɛ́ro* | the gaps of one hand; four | |
+| \**čomɔ* | the clasp; eight | |
+| \**čáxímé* | foot | |
+| \**nɛ́yɛ* | heart | |
+| \**sápi* | blood | |
+| \**pú* | bone | |
+| \**pirá* | breath, soul | |
+| \**sáxɛ́* | hair | |
+| \**nóyɛ́su* | cloud | |
+| \**sáñɛ́* | fog | |
+| \**mɛña* | rain | |
+| \**peri* | water | |
+| \**téxɛrɛ́* | stream | |
+| \**rúpú* | mountain | |
+| \**pičí* | stone | |
+| \**síyi* | sun | |
+| \**ručo* | the great moon; a month | |
+| \**túpɔ́* | the small moon | |
+| \**pó* | star | |
+| \**rɔ* | day | |
+| \**xíxe* | night | |
+| \**sápíču* | tree | |
+| \**míñɔ* | tree fern | |
+| \**rú* | moss | |
+| \**xiri* | palm | From the valley forest |
+| \**čítɔ́* | fruit | |
+| \**ki* | honey | |
+| \**turíka* | wild tuber | An areal word; compare Family 54 \**tulɨ́ka* |
+| \**čɔ́ní* | cavy | |
+| \**rerú* | deer | |
+| \**čixa* | bear | |
+| \**ríno* | monkey | |
+| \**kɛpɔ* | bird | |
+| \**taxo* | fire | |
+| \**rosá* | house | |
+| \**marɛ* | net bag | |
+| \**xeku* | digging stick | |
+| \**ričɔ* | ghost, spirit | Human rank |
+| \**mu* | name | |
+| \**xupí-* | be, stay | |
+| \**mɔ́-* | go | |
+| \**se-* | come | |
+| \**kɛča-* | see | |
+| \**súrú-* | hear | From \**súrú* (ear) |
+| \**yaxɔ-* | know | |
+| \**ñe-* | say | |
+| \**čutó-* | eat | |
+| \**tuči-* | drink | |
+| \**papé-* | give | |
+| \**xusu-* | take | |
+| \**pɛyu-* | make | |
+| \**mɔxí-* | help | |
+| \**rúñí-* | die | |
+| \**čɛ́nu-* | gather | |
+| \**puče-* | hunt | |
+| \**xiya-* | cook | |
 
-**Loans.** All loans are in the daughters. From branch 1.2 of [[langfam-461n-0234e|Family 1]], whose speakers settled the coast just north of the family about 5,600 years ago, Branch 62.1 took *tolko* "clay pot" from Proto-1.2 \**ðolk* (Family 1 \**dolq*) and *hasa* "plank house" from \**xaθ* (Family 1 \**kʰatʰ*). Pots and plank houses came together, as the farmers' way of life.
+**Loans.** All loans are in the daughters. From branch 1.2 of [[langfam-461n-0234e|Family 1]], whose speakers settled the coast just north of the family about 5,600 years ago, Branch 62.1 took *tóroko* "clay pot" from Proto-1.2 \**ðolk* (Family 1 \**dolq*) and *rúxa* "plank house" from \**luf* (Family 1 \**lupʰ*). The stressed syllable was heard as a high tone, *l* became *r* and *f* became *x*, and each final consonant was given a vowel. Pots and plank houses came together, as the farmers' way of life.
 
 ### In the daughters
 
 - **Branch 62.1** (about 1 million speakers, around 15°S 21°W, in cloud forest and valley rainforest at about 2,200 m) is the most conservative. Its order hardened to verb-final, and the rude direct became a curse formula.
-- **Branch 62.2** (about 360,000, on páramo and in cloud forest around 13°S 22°W, at about 2,700 m; a few herders) moved the dead above the listener: in prayer and at graves, the dead outrank even "you". It took its word for sheep, *tekɨ*, through trade from Proto-20.1 \**teg* of [[langfam-468s-0306w|Family 20]].
-- **Branch 62.3** (about 170,000, in wet scrub woodland and rainforest around 17°S 21°W, at about 1,600 m) gave up counting in eights for the tens of its Family 1 neighbours, but still sells tubers by the clasp of eight.
+- **Branch 62.2** (about 360,000, on páramo and in cloud forest around 13°S 22°W, at about 2,700 m; a few herders) moved the dead above the listener: in prayer and at graves, the dead outrank even "you". It took its word for sheep, *téke*, through trade from Proto-20.1 \**teg* of [[langfam-468s-0306w|Family 20]].
+- **Branch 62.3** (about 170,000, in wet scrub woodland and rainforest around 17°S 21°W, at about 1,600 m) gave up counting in eights for the tens of its Family 1 neighbours, but still sells tubers by the clasp of eight. It lost the whispered vowels altogether, so that "stone" is now *pčí*.

@@ -41,7 +41,7 @@ This language has no known relatives. Its ancestor, here called Pre-158, is reac
 
 ### Sounds
 
-Fifteen consonants: *p, t, k, m, n, s, h, l, r, w, y*, a voiceless lateral fricative written *ɬ* (as in Welsh *ll*), a glottal stop written *ʾ*, and two pharyngeals: voiceless *ħ* and voiced *ʿ* (/ʕ/), shared with Family 147 as a feature of the dry west. There are only three vowels, *a, i, u*, each short or long; long vowels are written with a circumflex: \**ɬâʿ* "sun", \**ʿûni* "game". Syllables are CV, CVC or CV̂C; a glide, not written, is heard where a vowel ending meets a vowel, and roots cited with two final consonants always take an ending.
+Fifteen consonants: *p, t, k, m, n, s, h, l, r, w, y*, a voiceless lateral fricative written *ɬ* (as in Welsh *ll*), a glottal stop written *ʾ*, and two pharyngeals: voiceless *ħ* and voiced *ʿ* (/ʕ/), which it shares with no family near it. There are only three vowels, *a, i, u*, each short or long; long vowels are written with a circumflex: \**ɬâʿ* "sun", \**ʿûni* "game". Syllables are CV, CVC or CV̂C; a glide, not written, is heard where a vowel ending meets a vowel, and roots cited with two final consonants always take an ending.
 
 ### Grammar
 

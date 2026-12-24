@@ -43,12 +43,33 @@ The ancestor of Family 155 was spoken 9,000 years ago or more by gardeners in th
 | Spoken | 9,000 years ago or more, around 6°S 141°E |
 | Homeland | warm, extremely wet hill rainforest at about 1,000 m; gardens of tubers and vines grown from cuttings, with foraging |
 | Typology | agglutinative, with class prefixes; tripartite; subject–object–verb |
+| Sounds | implosives and double stops, no *p*; long and short vowels; no tone |
 | Signature | four noun classes by propagation: cutting, seed, runner and wild |
 | Neighbours then | the ancestors of [[langfam-077s-1405e|Family 97]] and [[langfam-064s-1413e|Family 83]] in the lower country to the south and east, [[langfam-060s-1399e|Family 173]] and [[langfam-057s-1389e|Family 179]] in the mountains to the north, and [[langfam-078s-1391e|Family 116]] to the west |
 
 ### Sounds
 
-Sixteen consonants: *p, t, k, b, d, v, c, s, m, n, g, q, l, r, w, y*, and five vowels *a, e, i, o, u*. The spelling follows a custom known from some languages of Earth: *c* is /ð/ (the *th* of "this"), *g* is /ŋ/ (the *ng* of "sing") and *q* is /ŋg/ (the *ng* of "finger"). Syllables are open, and stress falls on the first syllable of the root, after the class prefix.
+Twenty consonants, and among them no *p*:
+
+| | Lips | Teeth and gum | Palate | Back of the mouth | Back and lips together |
+|---|---|---|---|---|---|
+| Voiceless stops | | *t* | | *k* | *kp* |
+| Voiced stops | *b* | *d* | | *g* | *gb* |
+| Implosives | *ɓ* | *ɗ* | | | |
+| Nasals | *m* | *n* | | *ŋ* | |
+| Fricatives | *f, v* | *s, z* | | | |
+| Others | *w* | *l, r* | *y* | | |
+
+*ŋ* is the *ng* of "sing". *ɓ* and *ɗ* are implosives, a *b* and *d* made while the voice box moves down, so that the sound seems to be drawn inward. *kp* and *gb* are single sounds, a *k* and a *p* (or a *g* and a *b*) let go at the same moment. The only voiceless lip stop is therefore the double one, as in Yoruba on Earth. *f* fills part of the gap, and is thought to be an older *p* that softened.
+
+Six vowels, *a, e, ə, i, o, u*, where *ə* is the first vowel of "about". Each may be short or long (*ː*). Unlike the English one, *ə* is a full vowel that can be long and can carry the stress. There is no tone. A syllable is a consonant and a vowel, and may end in *m* or *n* but in no other consonant. Stress falls on the first syllable of the root, after the class prefix.
+
+Two rules apply at the join between prefix and root:
+
+- **The cutting prefix gives way.** The *n* of \**kun-* moves to the place of the consonant after it: \**kun-ŋeːmɗi* "child" was said with *ŋŋ*, and before a lip sound the prefix ended in *m*. Inside a root this never happens, and *m* may stand before any consonant, as in the *mɗ* of \**ŋeːmɗi*. A nasal that does not match its neighbour is thus a sure sign that no prefix ends there.
+- **One long vowel in a row.** The seed prefix \**luː-* is said short when the root begins with a long syllable, and long otherwise: short in \**luː-nəː* "spouse", long in \**luː-zaŋin* "tree".
+
+A few roots begin with a vowel, such as \**ŋe-uːkaː* "river". The vowel of the prefix and that of the root are then both said.
 
 ### Grammar
 
@@ -56,73 +77,73 @@ Sixteen consonants: *p, t, k, b, d, v, c, s, m, n, g, q, l, r, w, y*, and five v
 
 | Prefix | Class | Members |
 |---|---|---|
-| \**vu-* | cutting | tubers and vines grown from cuttings; one's own lineage, whose children are "cuttings" of their parents; hands and feet |
-| \**si-* | seed | trees and gourds grown from seed; birds and eggs; people who married in from another lineage |
-| \**qa-* | runner | creepers, rivers, paths, smoke, news and rumour: things that spread |
-| \**ta-* | wild | wild animals, spirits, ghosts, strangers, and anything no one planted |
+| \**kun-* | cutting | tubers and vines grown from cuttings; one's own lineage, whose children are "cuttings" of their parents; hands and feet |
+| \**luː-* | seed | trees and gourds grown from seed; birds and eggs; people who married in from another lineage |
+| \**ŋe-* | runner | creepers, rivers, paths, smoke, news and rumour: things that spread |
+| \**gbe-* | wild | wild animals, spirits, ghosts, strangers, and anything no one planted |
 
 Adjectives and verbs agree with their noun by repeating its prefix.
 
-**Tripartite alignment.** The three main roles each have their own marking: the doer of a transitive verb takes \**-ne*, its object takes \**-ki*, and the subject of an intransitive verb takes nothing. Tripartite systems are rare on Earth; here scholars think the object ending was once a word meaning "planted", and the doer ending a word meaning "hand".
+**Tripartite alignment.** The three main roles each have their own marking: the doer of a transitive verb takes \**-wan*, its object takes \**-len*, and the subject of an intransitive verb takes nothing. Tripartite systems are rare on Earth; here scholars think the object ending was once a word meaning "planted", and the doer ending a word meaning "hand".
 
-**Verbs** end in a tense suffix (\**-ro* past, none present, \**-la* future) and begin with the class prefix of their subject or doer. Medial verbs in a chain take \**-ve* and no tense, and do not track the subject; on that point the family is the plainest of its area.
+**Verbs** end in a tense suffix (\**-ɓi* past, none present, \**-guː* future) and begin with the class prefix of their subject or doer. Medial verbs in a chain take \**-ma* and no tense, and do not track the subject; on that point the family is the plainest of its area.
 
-**Pronouns** are \**iro* I, \**ewa* you, \**oco* he or she; they take the endings like nouns.
+**Pronouns** are \**əːna* I, \**kum* you, \**rim* he or she; they take the endings like nouns.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Vu-muca-ne si-pogo-ki vu-teva-ro.* | CUT-child-A SEED-gourd-O CUT-plant-PAST | The child planted the gourd. |
-| \**Ta-colu ta-qaru-ro.* | WILD-ghost WILD-pass-PAST | A ghost went by. |
+| \**Kun-ŋeːmɗi-wan luː-aːn-len kun-ɓaːna-ɓi.* | CUT-child-A SEED-gourd-O CUT-plant-PAST | The child planted the gourd. |
+| \**Gbe-miːtomdan gbe-igum-ɓi.* | WILD-ghost WILD-pass-PAST | A ghost went by. |
 
 ### Speech and use
 
-- **Changing class.** A woman who marries in is \**si-* "seed" in her husband's family, and her children are \**vu-* "cuttings" of it. Calling her \**vu-* is a warm welcome; calling her \**ta-* "wild" is the worst insult in the language.
-- **The dead change class.** A dead person stays in their living class until the final funeral feast, a year later. There the eldest says their name once with \**ta-*, and from then on they are a wild thing, a ghost, and may not be called back as kin.
-- **News.** Since news is a "runner", a careful speaker passes it on with the runner prefix even on people's names, \**qa-*, to show that it is hearsay and has spread before reaching them.
+- **Changing class.** A woman who marries in is \**luː-* "seed" in her husband's family, and her children are \**kun-* "cuttings" of it. Calling her \**kun-* is a warm welcome; calling her \**gbe-* "wild" is the worst insult in the language.
+- **The dead change class.** A dead person stays in their living class until the final funeral feast, a year later. There the eldest says their name once with \**gbe-*, and from then on they are a wild thing, a ghost, and may not be called back as kin.
+- **News.** Since news is a "runner", a careful speaker passes it on with the runner prefix even on people's names, \**ŋe-*, to show that it is hearsay and has spread before reaching them.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**vu-tamo* | person of one's lineage | |
-| \**ta-tamo* | stranger | The same root in the wild class |
-| \**vu-muca* | child | |
-| \**vu-nesa* | mother | |
-| \**vu-poqa* | father | |
-| \**si-qewa* | spouse | Seed class: married in |
-| \**ta-colu* | ghost | |
-| \**vu-kera* | hand | |
-| \**vu-dalo* | foot | |
-| \**ruvi* | head | Class varies; a root without a fixed class |
-| \**qa-wesi* | river | |
-| \**qa-sevu* | smoke | |
-| \**qa-loga* | news, rumour | |
-| \**qa-tolo* | path | |
-| \**qa-vine* | creeper | |
-| \**vu-bilo* | tuber | |
-| \**vu-tavo* | cutting (for planting) | |
-| \**si-pogo* | gourd | |
-| \**si-reka* | tree | |
-| \**si-viru* | bird | |
-| \**ta-bosa* | wild pig | |
-| \**ta-wari* | forest spirit | |
-| \**dina* | water | Class varies |
-| \**muli* | rain | |
-| \**selo* | sun; day | |
-| \**qoqo* | night | |
-| \**gaca* | the great moon; a month | |
-| \**caca* | fire | |
-| \**teva* | plant | |
-| \**qaru* | pass by | |
-| \**kani* | eat | |
-| \**lovo* | see | |
-| \**sopi* | die | |
+| \**kun-gaɗiːm* | person of one's lineage | |
+| \**gbe-gaɗiːm* | stranger | The same root in the wild class |
+| \**kun-ŋeːmɗi* | child | |
+| \**kun-ɗa* | mother | |
+| \**kun-namkoː* | father | |
+| \**luː-nəː* | spouse | Seed class: married in |
+| \**gbe-miːtomdan* | ghost | |
+| \**kun-ze* | hand | |
+| \**kun-dumduː* | foot | |
+| \**yukpəːto* | head | Class varies; a root without a fixed class |
+| \**ŋe-uːkaː* | river | |
+| \**ŋe-ɗamra* | smoke | |
+| \**ŋe-ne* | news, rumour | |
+| \**ŋe-ore* | path | |
+| \**ŋe-beŋiː* | creeper | |
+| \**kun-rafə* | tuber | |
+| \**kun-sanku* | cutting (for planting) | |
+| \**luː-aːn* | gourd | |
+| \**luː-zaŋin* | tree | |
+| \**luː-yi* | bird | |
+| \**gbe-em* | wild pig | |
+| \**gbe-giyom* | forest spirit | |
+| \**gaː* | water | Class varies |
+| \**toɗa* | rain | |
+| \**ɓuːn* | sun; day | |
+| \**ɓonŋiː* | night | |
+| \**binaːnnuː* | the great moon; a month | |
+| \**ɓa* | fire | |
+| \**ɓaːna* | plant | |
+| \**igum* | pass by | |
+| \**yodi* | eat | |
+| \**so* | see | |
+| \**va* | die | |
 
-**Loans.** The proto-language shows none that can be traced. The hill tuber whose name wandered through Families 45, 83 and 88 reached Branch 155.1 too, as *vu-kivo*, and was at once given the cutting class.
+**Loans.** The proto-language shows none that can be traced. The hill tuber whose name wandered through Families 45, 83 and 88 reached Branch 155.1 too, as *kun-kivo*, and was at once given the cutting class. The branch had every sound the word needed, and changed nothing in it but the prefix.
 
 ### In the daughters
 
-- **Branch 155.1** (about 37,000 speakers, farmers in hill forest around 6°S 141°E, at 1,000 m) keeps all four classes and the tripartite endings. Its farmers have added a fifth class for crops bought from other peoples, neither planted nor wild.
-- **Branch 155.2** (about 5,000, farmers on the cold high ground around 7°S 140°E, at 1,800 m) has merged the seed and runner classes and kept tripartite marking only on pronouns.
+- **Branch 155.1** (about 37,000 speakers, farmers in hill forest around 6°S 141°E, at 1,000 m) keeps all four classes and the tripartite endings. Its farmers have added a fifth class for crops bought from other peoples, neither planted nor wild. It has turned the implosives into plain *b* and *d*, so that several pairs of old words now sound alike.
+- **Branch 155.2** (about 5,000, farmers on the cold high ground around 7°S 140°E, at 1,800 m) has merged the seed and runner classes and kept tripartite marking only on pronouns. It keeps the implosives but has lost the long vowels.

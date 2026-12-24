@@ -42,33 +42,43 @@ The ancestor of the family was spoken 9,000 years ago or more in the lakes and r
 |---|---|
 | Spoken | 9,000 years ago or more, around 1°S 83°E |
 | Homeland | deep lakes, river pools and underwater caves in hot country of jungle, dry forest and savanna, about 450 m high; fishing and gathering in the water, with offerings and trade from the river peoples |
-| Typology | polysynthetic; nominative–accusative; verb-final; noun incorporation |
+| Typology | polysynthetic; pitch accent; nominative–accusative; verb-final; noun incorporation |
 | Signature | the water-taste evidential: "known by tasting the water", which brings word of what happened upstream |
 | Neighbours then | unknown: the river peoples of that time spoke languages now lost. The canopy people of [[langfam-007s-0980e|Family 21]] and the resettlers of [[langfam-038s-1026e|Family 25]] came later |
 
 ### Sounds
 
-The Khemguli have a human-like head and upper body, but a long, narrow tongue and a weak voice, inherited from reptile forebears. Their speech is soft and full of hissing sounds; it has no voiced stops at all.
+The Khemguli have a human-like head and upper body, but a long, narrow tongue and a weak voice, inherited from reptile forebears. Their speech is soft and full of hissing sounds. What it lacks in voice it makes up in **ejectives**, stops let go with a sharp pop by raising the closed throat. A pop needs no breath from the lungs, so a weak voice can still make it loud.
 
-**Consonants.** Sixteen. *ts* is one sound; *lh* is a voiceless *l* blown with a hiss (/ɬ/); *x* is the *ch* of *loch*; *q* is a *k* made at the uvula; *ʔ* is a glottal stop.
+**Consonants.** Thirty-one. The apostrophe marks an ejective.
 
-| | Labial | Alveolar | Velar | Uvular | Glottal |
-|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | \**k* | \**q* | \**ʔ* |
-| Affricate | | \**ts* | | | |
-| Fricative | | \**s*, \**lh* | \**x* | | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | | |
-| Liquid and glide | \**w* | \**l*, \**y* | | | |
+| | Labial | Alveolar | Postalveolar, palatal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**q* | |
+| Voiced stop | \**b* | \**d* | | \**g* | | |
+| Ejective stop | \**p'* | \**t'* | | \**k'* | \**q'* | |
+| Affricate | | \**ts*, \**dz* | \**č*, \**j* | | | |
+| Ejective affricate | | \**ts'* | \**č'* | | | |
+| Voiceless fricative | | \**s* | \**š* | \**x* | \**χ* | \**h* |
+| Voiced fricative | | \**z* | | \**ɣ* | \**ʁ* | |
+| Nasal | \**m* | \**n* | | | | |
+| Liquid and glide | \**w* | \**l*, \**r* | \**y* | | | |
 
-**Long hisses.** *s* and *lh* can be doubled, held long like a snake's hiss: \**ʔassi* (blood), \**kissa* (offering). The long hiss is also expressive: any *s* drawn out is a warning.
+*ts* and *dz* are each one sound; *č* is the *ch* of *church*, *j* the *j* of *jam* and *š* the *sh* of *ship*. *x* is the *ch* of *loch* and *ɣ* its voiced partner. *q* is a *k* made at the uvula, and *χ* and *ʁ* are the hisses made at the same place. The voiced stops are weak, with little voice in them.
 
-**Vowels.** Three, *a i u*, short or long; long vowels carry a macron: \**sāni* (river), \**sani* (scale).
+**The hiss.** Any *s* or *š* can be drawn out like a snake's hiss. This never makes a new word, but it is a warning.
 
-**Syllables.** CV, CVV and CVC. Stress falls on the first long vowel, otherwise on the first syllable.
+**Vowels.** Five, *a e i o u*, each also made through the nose: *ã ẽ ĩ õ ũ*. Beside a uvular consonant *i* and *u* are lowered towards *e* and *o*, as in Quechua: \**iχ* "child" is said nearly as *eχ*.
+
+**Syllables.** V, CV, VC and CVC. Ejectives never close a syllable, because the pop is only heard when a vowel follows.
+
+**Pitch accent.** One syllable in each word is said on a higher pitch, marked with an acute, and its place has to be learned: \**tsóje* is "river" but \**tsojé* "scale". A word of one syllable is simply high and is left unmarked. Moving the high to the last syllable also makes verbs from a few nouns, as \**čúke* "a taste of the water" and \**čuké* "to taste".
+
+**One peak to a word.** However long a verb grows, it keeps only one high, on its root. Prefixes and suffixes are always low, and a noun built into the verb gives up its own accent: \**q'úyu* "fish", but \**Ha-q'uyu-t'úgã-na* "I caught fish". The ear can therefore tell a noun inside the verb from one that stands free.
 
 ### Nouns
 
-Nouns take few endings: the plural \**-sa*, and place suffixes that work by the water: \**-pa* (in the water), \**-hu* (on the shore), \**-ki* (upstream of), \**-tu* (downstream of). Most nouns that are not particular are built into the verb.
+Nouns take few endings: the plural \**-čuq*, and place suffixes that work by the water: \**-yos* (in the water), \**-gẽm* (on the shore), \**-ku* (upstream of), \**-tsõd* (downstream of). Most nouns that are not particular are built into the verb.
 
 ### Verbs
 
@@ -76,18 +86,18 @@ The verb comes last and is long. It takes prefixes for subject and object, an in
 
 | Slot | Forms |
 |---|---|
-| Subject | \**ni-* (I), \**ki-* (you), none (he, she, it); plural adds \**sa-* |
-| Object | \**na-* (me), \**ka-* (you), none (him, her, it) |
+| Subject | \**ha-* (I), \**yĩ-* (you), none (he, she, it); plural adds \**čuq-* |
+| Object | \**gu-* (me), \**č'ẽ-* (you), none (him, her, it) |
 | Incorporated noun | a bare noun stem |
 | Root | |
-| Aspect | none (ongoing), \**-ta* (done), \**-wa* (to come) |
-| Evidential | none (one's own act), \**-hi* (seen), \**-ssu* (tasted in the water), \**-lhi* (told) |
+| Aspect | none (ongoing), \**-na* (done), \**-ts'u* (to come) |
+| Evidential | none (one's own act), \**-xe* (seen), \**-šo* (tasted in the water), \**-ɣu* (told) |
 
 ### The water-taste evidential
 
 The family's signature is an **evidential**, a suffix that says how the speaker knows what they say, for **knowledge tasted in the water**. The Khemguli taste the water constantly, and the current carries upstream events down to them: blood from a fight, mud from a landslide, ash from a burning, the oil of a boat, the bitter taste of a death, the offerings poured into the river by the peoples above.
 
-- \**-ssu* is used for anything learned this way. It ranks with sight, and above report, for events upstream and out of sight.
+- \**-šo* is used for anything learned this way. It ranks with sight, and above report, for events upstream and out of sight.
 - A Khemguli living in a lake, with no current, uses it for what the springs and inflowing streams bring.
 - It is also the form for gifts: what the river peoples pour in as offering is "tasted", and a Khemguli acknowledges an offering by saying it in this form.
 
@@ -97,9 +107,9 @@ Human river peoples long took the Khemguli's knowledge of distant events for spi
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**nissi* | \**nissi-sa* |
-| 2nd | \**kiyu* | \**kiyu-sa* |
-| 3rd | \**ʔatu* | \**ʔatu-sa* |
+| 1st | \**zo* | \**zo-čuq* |
+| 2nd | \**qo* | \**qo-čuq* |
+| 3rd | \**ʁã* | \**ʁã-čuq* |
 
 ### Word order
 
@@ -109,15 +119,15 @@ The verb is last; any free nouns come first, the subject usually before the obje
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ni-qāsa-kupi-ta.* | 1-fish-catch-DONE | I caught fish. |
-| \**ʔassi tupa-ta-ssu.* | blood come.down-DONE-TASTED | Blood has come down the river (I tasted it). |
-| \**Tsami kissa-tali-wa-lhi.* | short.lived.one offering-bring-FUT-TOLD | The river people will bring offerings, I am told. |
-| \**Ki-lhuku-sāpu-ta?* | 2-flood-taste-DONE | Have you tasted the flood? |
+| \**Ha-q'uyu-t'úgã-na.* | 1-fish-catch-DONE | I caught fish. |
+| \**Dũt'á č'áq'u-na-šo.* | blood come.down-DONE-TASTED | Blood has come down the river (I tasted it). |
+| \**Bulúb nũča-wap'ú-ts'u-ɣu.* | short.lived.one offering-bring-FUT-TOLD | The river people will bring offerings, I am told. |
+| \**Yĩ-ɣũɣgõ-čuké-na?* | 2-flood-taste-DONE | Have you tasted the flood? |
 
 ### Speech and use
 
-- **Accepting an offering.** When a gift is poured into the water, the Khemguli of that pool answers, if at all, with \**Ni-kissa-sāpu-ta-ssu*, "I have tasted the offering", which binds them to the agreement it seals. Silence means the gift is refused.
-- **Short-lived people.** Humans and other peoples are \**tsami*, "the short-lived", a word without contempt. A Khemguli speaks to them slowly and in short clauses, and keeps agreements with them over many human generations, addressing the grandchildren of the first party in the same words.
+- **Accepting an offering.** When a gift is poured into the water, the Khemguli of that pool answers, if at all, with \**Ha-nũča-čuké-na-šo*, "I have tasted the offering", which binds them to the agreement it seals. Silence means the gift is refused.
+- **Short-lived people.** Humans and other peoples are \**bulúb*, "the short-lived", a word without contempt. A Khemguli speaks to them slowly and in short clauses, and keeps agreements with them over many human generations, addressing the grandchildren of the first party in the same words.
 - **Within the lake family.** Each lake is home to one family, and talk within it is spare: much is understood from tasting the shared water, and long speeches are for strangers and councils.
 - **The hiss.** Drawing out any *s* is a warning, and three long hisses in a row end a conversation.
 
@@ -125,63 +135,63 @@ The verb is last; any free nouns come first, the subject usually before the obje
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**lhatu* | person (of the lake-snake people) | |
-| \**tsami* | short-lived one; human | |
-| \**ʔama* | mother | |
-| \**patu* | father | |
-| \**siku* | sibling | |
-| \**makki* | child | |
-| \**luna* | lake family | One family per lake |
-| \**tulu* | head | |
-| \**nasi* | eye | |
-| \**lhila* | tongue | |
-| \**ʔaku* | hand | |
-| \**mūssa* | coil, the long body | |
-| \**sani* | scale | |
-| \**ʔassi* | blood | |
-| \**hāwi* | breath | |
-| \**sāni* | river | |
-| \**hilu* | lake | |
-| \**kūpa* | underwater cave | |
-| \**ʔupi* | water | |
-| \**ŋāla* | spring | |
-| \**lhuku* | flood | |
-| \**tulpi* | mud | |
-| \**kassu* | stone | |
-| \**sāpa* | taste of the water | |
-| \**qāsa* | fish | |
-| \**pilha* | eel | |
-| \**muti* | frog | |
-| \**xalu* | reed | |
-| \**taŋi* | tree | |
-| \**lhaki* | jungle | |
-| \**kissa* | offering | |
-| \**tsiwa* | boat | |
-| \**ʔuxi* | fire, ash | |
-| \**sulu* | sun | |
-| \**ŋiya* | the great moon; a month | |
-| \**mipa* | the small moon | |
-| \**liya* | star | |
-| \**tāki* | a human lifetime | A unit of time |
-| \**ma-* | be | |
-| \**sulpa* | swim | |
-| \**tupa* | come down with the current | |
-| \**quli* | go up against the current | |
-| \**hisi* | see | |
-| \**luqa* | hear | |
-| \**sāpu* | taste | |
-| \**nami* | know | |
-| \**lhawa* | say | |
-| \**kupi* | catch | |
-| \**tali* | bring | |
-| \**ʔiku* | eat | |
-| \**hulu* | sleep | |
-| \**mista* | die | |
-| \**ʔin* | one | |
-| \**puqa* | two | |
-| \**lhalu* | three | |
+| \**ridúč* | person (of the lake-snake people) | |
+| \**bulúb* | short-lived one; human | |
+| \**ɣi* | mother | |
+| \**t'íki* | father | |
+| \**wuj* | sibling | |
+| \**iχ* | child | |
+| \**tiqáʁ* | lake family | One family per lake |
+| \**p'aχóč* | head | |
+| \**lúdhũ* | eye | |
+| \**dústiya* | tongue | |
+| \**gáhãʁ* | hand | |
+| \**ʁuxeláq* | coil, the long body | |
+| \**tsojé* | scale | |
+| \**dũt'á* | blood | |
+| \**ɣútwe* | breath | |
+| \**tsóje* | river | |
+| \**jodé* | lake | |
+| \**gíts'e* | underwater cave | |
+| \**bek* | water | |
+| \**násĩ* | spring | |
+| \**ɣú̃ɣgõ* | flood | |
+| \**doχ* | mud | |
+| \**t'ó̃sĩn* | stone | |
+| \**čúke* | taste of the water | |
+| \**q'úyu* | fish | |
+| \**juʁ* | eel | |
+| \**k'ú̃χi* | frog | |
+| \**dé̃hẽji* | reed | |
+| \**mũč'á̃ʁ* | tree | |
+| \**t'óred* | jungle | |
+| \**nú̃ča* | offering | |
+| \**kẽldó* | boat | |
+| \**yá̃lã* | fire, ash | |
+| \**ts'íjgi* | sun | |
+| \**p'ũč'ú* | the great moon; a month | |
+| \**p'ix* | the small moon | |
+| \**múlhor* | star | |
+| \**č'ẽχ* | a human lifetime | A unit of time |
+| \**mo-* | be | |
+| \**qoχíx* | swim | |
+| \**č'áq'u* | come down with the current | |
+| \**q'eq'é* | go up against the current | |
+| \**jĩp* | see | |
+| \**ɣaní̃* | hear | |
+| \**čuké* | taste | |
+| \**mĩt* | know | |
+| \**tsó̃t'al* | say | |
+| \**t'úgã* | catch | |
+| \**wap'ú* | bring | |
+| \**t'ã* | eat | |
+| \**marép* | sleep | |
+| \**utá* | die | |
+| \**xõɣ* | one | |
+| \**qusúj* | two | |
+| \**á̃gaɣ* | three | |
 
-**Loans.** None can be traced in the proto-language. Branches 85.3 and 85.4 took \**mòro* (ghost) from [[langfam-007s-0980e|Family 21]] as *mulu*, the first word for a ghost in the family: the Khemguli's own word for the dead is simply \**mista-ta*, "died".
+**Loans.** None can be traced in the proto-language. Branches 85.3 and 85.4 took \**mòro* (ghost) from [[langfam-007s-0980e|Family 21]] as *moró*, the low first syllable leaving the high on the second, the first word for a ghost in the family: the Khemguli's own word for the dead is simply \**utá-na*, "died".
 
 ### In the daughters
 
@@ -192,4 +202,4 @@ Very slow change keeps the branches close; they share about two-thirds of their 
 - **Branch 85.3** (about 124,000, around 2°N 81°E, in jungle rivers near the coast) added a fifth evidential for the taste of the sea, used for news from the coast.
 - **Branch 85.4** (about 75,000, around 0°N 83°E, in the pools of the canopy jungle) has lost incorporation and keeps nouns outside the verb.
 - **Branch 85.5** (about 35,000, around 5°S 78°E, in the few deep pools of a dry, thorny land) uses the tasted form for rain as well, the only water that reaches them from far away.
-- **Branch 85.6** (about 28,000, around 2°S 77°E, in coastal rivers of the savanna) lost *lh*, which became *s*.
+- **Branch 85.6** (about 28,000, around 2°S 77°E, in coastal rivers of the savanna) lost the pop of the ejectives, which became plain voiceless stops.

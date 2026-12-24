@@ -408,7 +408,7 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 
 **The learned register.** In 22.1 the register is still alive as the courts' own speech. It keeps *q*, *x*, *ts* and final stops in recitation, and new words are still coined in it for law and astronomy, such as *qêlan-dôs* "star record", the court's list of the small moon's risings. Household speech keeps the softened forms (*hâr*, *sûga*, *gêlan*). Knowing which form to use, and when, is the first thing taught to a courtier's child.
 
-**New words.** The human farmers around the courts gave 22.1 the words of their fields, mostly from [[langfam-461n-0234e|Family 1]]: *kâsa* "grain" (Family 1 \**kʰaš*), *fûrda* "field" (\**pʰord*, with its first vowel treated as a long *ô* and raised), *tharuka* "ox" (\**taruka*). Orchards, which Lamhankhē do keep, took native names: *nyûl-ilmar* "berry forest", an orchard.
+**New words.** The human farmers around the courts gave 22.1 the words of their fields, mostly from [[langfam-461n-0234e|Family 1]]: *kôsa* "grain" (Family 1 \**kʰoš*), *fûrda* "field" (\**pʰord*, with its first vowel treated as a long *ô* and raised), *thuneka* "ox" (\**tuneka*). Orchards, which Lamhankhē do keep, took native names: *nyûl-ilmar* "berry forest", an orchard.
 
 **Speech and use.**
 - **A death lengthens.** When an old courtier dies, a herald reads out the events that now pass into the lengthened grade, and the archive's verbs are changed. The ceremony is called, in court words, *Ilmarve dôma*, "a head of the forest".

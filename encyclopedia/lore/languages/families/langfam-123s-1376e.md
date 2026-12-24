@@ -35,19 +35,35 @@ This language has no known relatives. Its ancestor, here called Pre-172, is reac
 |---|---|
 | Spoken | at least 3,000 years ago, in the mountains around 12°S 138°E; the line itself is 9,000 years old or more |
 | Homeland | cold, dripping temperate rainforest at about 2,300 m; hunting, trapping and gathering, with smoke-houses for meat |
-| Typology | agglutinative; active–stative; subject–object–verb; postpositions |
+| Typology | agglutinative; active–stative; subject–object–verb; postpositions; no tone; seven vowels |
 | Signature | wet and dry marking: every noun takes a suffix for "wet" (wild, raw, of the forest) or "dry" (of the hearth, cooked, made, safe) |
 | Neighbours then | the ancestors of [[langfam-131s-1389e|Family 159]], [[langfam-112s-1386e|Family 161]] and [[langfam-118s-1368e|Family 140]]; Family 12 came later |
 
 ### Sounds
 
-Seventeen consonants: *p, t, k, kw, b, d, g, gw, m, n, ŋ, s, h, l, r, w, y*. Five vowels, *a, e, i, o, u*. A short vowel after a voiceless consonant at the end of a word is whispered, and is written with a breve: \**kwesu-tĭ* "cooked taro", \**hopă* "bark cloak". Words are cited as they sound at the end of a word. Syllables are CV or CVN; stress falls on the first syllable.
+There are fifteen consonants, all of them voiceless except the nasals, *l*, *r*, *w* and *y*:
+
+| | Lips | Tooth ridge | Behind the ridge | Soft palate | Uvula |
+|---|---|---|---|---|---|
+| Stops | *p* | *t* | *č* | *k* | *q* |
+| Fricatives | | *s* | *š* | *x* | |
+| Nasals | *m* | *n* | | *ŋ* | |
+| Others | *w* | *l, r* | *y* | | |
+
+*Č* is the sound of English "church" and *š* that of "ship"; *x* is a rough *h* made at the soft palate, and *q* a *k* made further back, against the uvula. There are seven vowels: *i, e, a, o, u*, and two made in the middle of the mouth, high *ɨ* and mid *ə*. The middle vowels are full vowels and can be stressed: \**mɨ* "the great moon", \**rə* "child".
+
+Syllables are CV or CVN, with or without the first consonant, and the only consonants that may close one are *m* and *n*. The two are kept apart even before a sound made elsewhere in the mouth, as in \**šanomxi* "fire", where the lips close before the *x*. Stress falls on the last syllable of the root and does not move when suffixes are added.
+
+Two rules colour the plain sounds:
+
+- **Voicing after a nasal.** A stop or *č* is voiced after *m* or *n*, so \**pem-te* "you, dry" was said [pemde], and \**lonču* "house" [londʒu]. This is the only place where voiced stops were heard, and they are not written.
+- **Lowering beside *q*.** *I* and *u* are opened towards *e* and *o*, and *ɨ* towards *ə*, when they stand next to *q*: \**ŋomqɨ* "bird" ends in something close to [qə]. The Quechuan languages of Earth do the same beside their *q*.
 
 ### Grammar
 
-**Wet and dry.** The family's signature is that a noun is never bare. It takes **wet** \**-wa* or **dry** \**-tĭ*, and the choice is the speaker's, though each thing has its usual state:
+**Wet and dry.** The family's signature is that a noun is never bare. It takes **wet** \**-xin* or **dry** \**-te*, and the choice is the speaker's, though each thing has its usual state:
 
-| Wet \**-wa* | Dry \**-tĭ* |
+| Wet \**-xin* | Dry \**-te* |
 |---|---|
 | a living animal; raw meat | meat that has been smoked or cooked |
 | raw taro | cooked taro |
@@ -55,66 +71,66 @@ Seventeen consonants: *p, t, k, kw, b, d, g, gw, m, n, ŋ, s, h, l, r, w, y*. Fi
 | a corpse before smoking; a newborn before naming | an ancestor whose body has been smoked; a named child |
 | rain, streams, moss, the forest itself | fire, the house, tools, cloth |
 
-The pairing reflects a belief about the world: wetness belonged to the forest and its spirits, which were cold and dangerous; dryness to the hearth, which made things human and safe. The dead were smoked over the fire until they were dry, and only then became ancestors. So \**kota-wa* is "a child out in the rain", and \**kota-tĭ* "a child at home".
+The pairing reflects a belief about the world: wetness belonged to the forest and its spirits, which were cold and dangerous; dryness to the hearth, which made things human and safe. The dead were smoked over the fire until they were dry, and only then became ancestors. So \**rə-xin* is "a child out in the rain", and \**rə-te* "a child at home".
 
-**Active–stative alignment.** The verb takes a prefix for its subject, from one of two sets: **agent** prefixes for acts done by will (\**na-* I, \**ku-* you), **patient** prefixes for things that happen to one, and for objects (\**ŋi-* me, \**mo-* you). Third persons take no prefix. Tense is a suffix: \**-ke* past, \**-o* non-past.
+**Active–stative alignment.** The verb takes a prefix for its subject, from one of two sets: **agent** prefixes for acts done by will (\**xa-* I, \**ə-* you), **patient** prefixes for things that happen to one, and for objects (\**ŋu-* me, \**tu-* you). Third persons take no prefix. Tense is a suffix: \**-ku* past, \**-xəm* non-past.
 
-**Order.** Subject, object, verb, with postpositions (\**pa* "at", \**sun* "to", \**ime* "from").
+**Order.** Subject, object, verb, with postpositions (\**um* "at", \**rɨ* "to", \**re* "from").
 
-**Pronouns:** \**hino* (I), \**gwena* (you), \**alu* (he, she), with plural \**-ŋen*.
+**Pronouns:** \**šen* (I), \**pem* (you), \**yam* (he, she), with plural \**-pi*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Hino kwesu-tĭ na-gwiŋa-ke.* | 1SG taro-DRY 1.AGENT-eat-PAST | I ate the cooked taro. |
-| \**Kota-wa ŋole-ke, ŋi-ŋole-o.* | child-WET be.cold-PAST 1.PATIENT-be.cold-NONPAST | The child got cold out there; I'm cold. |
+| \**Šen in-te xa-nɨyampan-ku.* | 1SG taro-DRY 1.AGENT-eat-PAST | I ate the cooked taro. |
+| \**Rə-xin tenun-ku, ŋu-tenun-xəm.* | child-WET be.cold-PAST 1.PATIENT-be.cold-NONPAST | The child got cold out there; I'm cold. |
 
 ### Speech and use
 
-- **Drying the guest.** A visitor arrived wet, \**-wa*, and was spoken of so until the host sat them by the fire and said \**Gwena-tĭ* "You (are) dry". From then on the guest was "dry", and could not be harmed in that house.
+- **Drying the guest.** A visitor arrived wet, \**-xin*, and was spoken of so until the host sat them by the fire and said \**Pem-te* "You (are) dry". From then on the guest was "dry", and could not be harmed in that house.
 - **Insult.** To call a kinsman "wet" was to call him a stranger or a forest spirit, and was the gravest insult.
-- **Rain talk.** On the wettest days, speakers avoided naming the forest at all, and spoke of it only as \**ŋa-wa* "the wet one".
+- **Rain talk.** On the wettest days, speakers avoided naming the forest at all, and spoke of it only as \**suton-xin* "the wet one".
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**baŋu* | person | |
-| \**kotă* | child | |
-| \**dume* | father | |
-| \**lele* | mother | |
-| \**kosŭ* | head | |
-| \**seno* | eye | |
-| \**hapŭ* | hand | |
-| \**ŋa* | the forest; wetness | |
-| \**yokă* | spirit | usually wet |
-| \**bolu* | ancestor | always dry |
-| \**heme* | rain | |
-| \**ruŋu* | stream | |
-| \**mosĭ* | moss | |
-| \**ită* | fire | always dry |
-| \**ono* | house | |
-| \**kunu* | smoke-house | |
-| \**hopă* | bark cloak | |
-| \**kwesŭ* | taro | |
-| \**dagwi* | pig | |
-| \**pikĭ* | bird | |
-| \**laba* | sun; day | |
-| \**mumu* | the great moon; a month | |
-| \**yobe* | the small moon | |
-| \**nebe* | night | |
-| \**gwiŋa* | eat | |
-| \**ŋole* | be cold | |
-| \**sapŭ* | smoke, dry over fire | |
-| \**rana* | go | |
-| \**geni* | see | |
-| \**yotŭ* | die | patient prefixes |
-| \**tem* | one | |
-| \**aru* | two | |
+| \**ča* | person | |
+| \**rə* | child | |
+| \**pe* | father | |
+| \**šem* | mother | |
+| \**yušɨsan* | head | |
+| \**lulan* | eye | |
+| \**li* | hand | |
+| \**suton* | the forest; wetness | |
+| \**lin* | spirit | usually wet |
+| \**təmyɨm* | ancestor | always dry |
+| \**mɨnšamrə* | rain | |
+| \**titəŋi* | stream | |
+| \**ša* | moss | |
+| \**šanomxi* | fire | always dry |
+| \**lonču* | house | |
+| \**ru* | smoke-house | |
+| \**lenči* | bark cloak | |
+| \**in* | taro | |
+| \**tunyo* | pig | |
+| \**ŋomqɨ* | bird | |
+| \**ŋuŋira* | sun; day | |
+| \**mɨ* | the great moon; a month | |
+| \**ŋenyu* | the small moon | |
+| \**sumšuyə* | night | |
+| \**nɨyampan* | eat | |
+| \**tenun* | be cold | |
+| \**yenxu* | smoke, dry over fire | |
+| \**xəŋe* | go | |
+| \**təŋu* | see | |
+| \**sɨmši* | die | patient prefixes |
+| \**čomrə* | one | |
+| \**xulə* | two | |
 
-**Loans.** Family 12 words entered with a wet or dry suffix like any other noun: \**tôl* "house" became *tolu-tĭ*, a farmer's house, and \**ṣə́ŋ* "pig" became *seŋu*, "a live pig" with \**-wa*, "pork" with \**-tĭ* ([[langfam-366s-1352e|Family 12]]).
+**Loans.** Family 12 words entered with a wet or dry suffix like any other noun. They lost their tones, and since neither *l* nor *ŋ* can close a syllable here, they gained a final *u*: \**tôl* "house" became *tolu-te*, a farmer's house, and \**ṣə́ŋ* "pig" became *šəŋu*, "a live pig" with \**-xin*, "pork" with \**-te* ([[langfam-366s-1352e|Family 12]]).
 
 ### Today
 
-The language has about 21,000 speakers, in cold rainforest around 12.5°S 138°E. Its two dialects, upper and lower, differ mostly in vocabulary. Most speakers are bilingual in a Family 12 language and many in a Family 159 language as well. The wet and dry suffixes survive in all speech, but younger speakers choose them by habit, not by state, so that "cooked taro" and "raw taro" are both often \**kwesu-tĭ*. Children still learn the language in the upper villages; it is considered threatened.
+The language has about 21,000 speakers, in cold rainforest around 12.5°S 138°E. Its two dialects, upper and lower, differ mostly in vocabulary, and in *q*, which the lower dialect has let fall together with *k*. Most speakers are bilingual in a Family 12 language and many in a Family 159 language as well. The wet and dry suffixes survive in all speech, but younger speakers choose them by habit, not by state, so that "cooked taro" and "raw taro" are both often \**in-te*. Children still learn the language in the upper villages; it is considered threatened.

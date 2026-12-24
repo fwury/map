@@ -96,7 +96,7 @@ The language has no known relatives. Its ancestor, which scholars call Pre-169, 
 | \**tunu* | stone | |
 | \**ʔaŋi* | fire | |
 | \**ʎima* | house | |
-| \**tula* | wild tuber | An areal word; compare Family 54 \**tulka* |
+| \**tula* | wild tuber | An areal word; compare Family 54 \**tulɨ́ka* |
 | \**kiʎa* | sun | |
 | \**muura* | the great moon | |
 | \**tuuta-* | hunt | |

@@ -14,7 +14,8 @@ Branch reconstructions for Family 17 (Hunkhē 1), used in
 | `17.5.rules`, `17.5.tsv`, `17.5.grammar.tsv` | Branch 17.5 (Eastern): three vowels, prefix and root syncope, ejectives |
 | `17.6.rules`, `17.6.tsv`, `17.6.grammar.tsv` | Branch 17.6 (Western): tonogenesis (³ high, ² mid, ¹ low, as in Family 8) from lost inhaled consonants, glottal stops and voiced stops |
 | `17.7.rules`, `17.7.tsv`, `17.7.grammar.tsv` | Branch 17.7 (Southern): nasal harmony, final stops > glottal stop, final *s* > *h*, *r* > *l* |
-| `17.8.rules`, `17.8.tsv`, `17.8.grammar.tsv` | Branch 17.8 (Eastern): *ŝ* > dental click *c* (*nc* before nasal vowels), umlaut *a* > *e*, devoicing |
+| `proto-17.8-extra.tsv`, `17.8.extra.tsv` | inflected verbs and possessed nouns run through the 17.8 rules, to show its syncope (made by the same command as below) |
+| `17.8.rules`, `17.8.tsv`, `17.8.grammar.tsv` | Branch 17.8 (Eastern): *ŝ* > dental click *c* (*nc* before nasal vowels), umlaut *a* > *e*, rhythmic syncope of prefix vowels, breathy vowels from *d g*, creaky vowels from the glottal stop |
 
 Regenerate:
 

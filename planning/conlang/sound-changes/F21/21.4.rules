@@ -1,24 +1,44 @@
 # Proto-21 -> Proto-21.4 (about 3,800 years ago, the northern hills around 7°N 97°E)
-- -> 0
-V = a e i o u á é í ó ú à è ì ò ù
+# In 21.4.forms.tsv a "+" follows a subject prefix; the root runs from there to the first hyphen.
+V = a e i o u á é í ó ú à è ì ò ù ɛ ɔ ɛ́ ɔ́
 VM = a e i o u
 VL = à è ì ò ù
-Nh = a e i o u à è ì ò ù
 Rnd = o u ó ú ò ù
 Fi = i í ì
 Ob = p t k b d s š m n
-C = p t k ɓ ɗ b d m n s š h r w y
+G = r w y
 
 # Northern group (shared with 21.3)
 w -> 0 / _{Rnd}
 s -> š / _{Fi}
 
 # 21.4 alone
-# 1. The implosives become plain b and d (as in 21.1, an areal loss among ground-farming neighbours)
+# 1. The implosives become plain b and d (an areal loss among ground-farming neighbours; later undone by rule 6)
 ɓ -> b
 ɗ -> d
-# 2. Low tone merges with mid: only high (á) and non-high (a) remain
+# 2. A root with a low tone anywhere in it becomes "open": the tongue root is drawn back through the whole word,
+#    so that every e and o in it, prefixes and suffixes included, becomes ɛ and ɔ.
+#    (Ř marks the end of an open word; spaces divide words.)
+(?<=[# ])((?:[^+ #]*\+)?[^\-+ #]*[àèìòù][^ #]*?)(?=[ #]) => \1Ř
+# a low tone that is only in a suffix or prefix does not count
+(?<=[# ])((?:[^+ #]*\+)?[^\-+ #àèìòù]*(?:-[^ #]*)?)Ř => \1
+[eè](?=[^ #]*Ř) => ɛ
+[oò](?=[^ #]*Ř) => ɔ
+é(?=[^ #]*Ř) => ɛ́
+ó(?=[^ #]*Ř) => ɔ́
+Ř -> 0
+# 3. Low tone merges with mid: only high (á) and non-high (a) remain
 {VL} -> {VM}
-# 3. Stress moves to the last syllable, and an unstressed non-high first vowel is lost between
-#    a consonant and r, w or y: tòro > tro, pèrí > prí, ɗeyú > dyú
-#({Ob})(?:{VM})(?=[rwy]) => #\1
+[\-+] => 
+# 4. Stress moves to the last syllable, and an unstressed non-high first vowel is lost between
+#    a consonant and r, w or y: tòro > trɔ, pèrí > prí, ɗeyú > ɗyú
+(?<=[# ])({Ob})(?:[aeiouɛɔ])(?=[rwy]) => \1
+# 5. Plain stops are voiced between vowels, giving new b, d and g
+(?<=[aeiouáéíóúɛɔ\u0301])p(?={V}) => B
+(?<=[aeiouáéíóúɛɔ\u0301])t(?={V}) => D
+(?<=[aeiouáéíóúɛɔ\u0301])k(?={V}) => g
+# 6. The old voiced stops keep clear of the new ones by becoming implosive (again)
+b -> ɓ
+d -> ɗ
+B -> b
+D -> d

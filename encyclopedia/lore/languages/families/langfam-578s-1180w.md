@@ -48,31 +48,35 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold coasts
 |---|---|
 | Spoken | 9,000 years ago or more, around 58°S 118°W |
 | Homeland | tundra, cold forest and forest-steppe beside glaciers and an icy coast; herding of snow-deer, hunting of seals at the ice edge, and some hardy crops in sheltered valleys |
-| Typology | agglutinative, prefixing; ergative–absolutive; verb–subject–object |
+| Typology | agglutinative, prefixing; pitch accent; ergative–absolutive; verb–subject–object |
 | Signature | the counsel evidential: "known from the ice-dead", graded by how many generations back the counsellor lived |
 | Neighbours then | unknown: human hunters of the cold coasts, whose languages are lost. The herders of [[langfam-604s-0704w|Family 29]], who now surround the family, arrived about 2,000 years ago |
 
 ### Sounds
 
-**Consonants.** Seventeen, with a lateral series: *ɬ* is a voiceless *l* blown with a hiss, as in Welsh *ll*, and *tɬ* is a *t* released into it. *q* is a *k* made at the uvula, and *ʔ* a glottal stop.
+**Consonants.** Sixteen, with a heavy weight at the back of the mouth. *q* is a *k* made at the uvula, *χ* a rough hiss made at the same place, and *ʁ* its voiced partner, the *r* of Paris French. *x* is the *ch* of *loch* and *č* the *ch* of *church*.
 
-| | Labial | Alveolar | Lateral | Velar | Uvular | Glottal |
-|---|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | | \**k* | \**q* | \**ʔ* |
-| Affricate | | \**ts* | \**tɬ* | | | |
-| Fricative | | \**s* | \**ɬ* | \**x* | | \**h* |
-| Nasal | \**m* | \**n* | | \**ŋ* | | |
-| Liquid and glide | \**w* | \**y* | \**l* | | | |
+| | Labial | Alveolar | Postalveolar, palatal | Velar | Uvular |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**č* | \**k* | \**q* |
+| Voiceless fricative | | \**s* | | \**x* | \**χ* |
+| Voiced fricative | \**v* | | | | \**ʁ* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Liquid and glide | | \**l*, \**r* | \**y* | | |
 
-**Vowels.** Five: *a e i o u*.
+**Vowels.** Eight: *a ä e i o ö u ü*, each short or long (*ː*). *ä* is close to the vowel of *cat*; *ö* and *ü* are *e* and *i* said with rounded lips.
 
-**Syllables.** (C)V(C), with clusters of *s*, *ɬ* or *k* before another consonant at the start of a syllable (\**skoni*, \**kɬu-*). Stress falls on the root.
+**Syllables.** Syllables are heavy. A word may begin with two consonants, either *s* and another (\**sqer* "bone", \**sŋät* "the dead in the ice") or a stop or fricative and a liquid or glide (\**χrir* "sun", \**vröːč* "seal"). It may end in a liquid, nasal or glide with a stop after it: \**uːyk* "person".
 
-The Gawikhē speak through thick facial hair with the mouth little opened against the cold, and scholars connect the laterals, made with the teeth almost closed, with this habit.
+**Pitch.** One syllable of a word is said on a higher pitch, marked with an acute, and words of one syllable are left unmarked. The high always sits in the root. Prefixes are low, so a long verb runs level until it reaches its root and rises there.
+
+**Whispered neighbours.** *ʁ* and *v* lose their voice beside a voiceless consonant, as *r* does in French *très*. \**svǘːslux* "mother" is said with an *f*, and the head, \**ʁläp*, begins with a voiced *ʁ* on its own but with a hoarse *χ* after \**yač* "from".
+
+The Gawikhē speak through thick facial hair with the mouth little opened against the cold. Scholars connect the many consonants made far back in the mouth, which need no wide opening, with this habit.
 
 ### Nouns
 
-Nouns take prefixes for number and possession: \**i-* (plural): \**i-niɬko* (snow-deer, plural); \**na-* (my), \**tu-* (your), \**a-* (his, her). There are no case endings. The agent of a transitive verb is introduced by the particle \**ɬa*; other roles use prepositions: \**ti* (to), \**ko* (from), \**se* (at, in).
+Nouns take prefixes for number and possession: \**i-* (plural): \**i-qosčíl* (snow-deer, plural); \**mu-* (my), \**ka-* (your), \**u-* (his, her). There are no case endings. The agent of a transitive verb is introduced by the particle \**ʁü*; other roles use prepositions: \**či* (to), \**yač* (from), \**la* (at, in).
 
 ### Verbs
 
@@ -80,22 +84,24 @@ The verb comes first and carries a chain of prefixes:
 
 | Slot | Forms |
 |---|---|
-| Evidential | none (seen, one's own), \**tɬa-* (heard from the living), \**kɬu-* (counsel of the near dead), \**ɬe-* (of the old dead), \**qo-* (of the deep dead) |
-| Negation | \**ʔe-* |
-| Aspect | \**so-* (done), none (ongoing or to come) |
-| Agent | \**ʔi-* (I), \**ɬi-* (you), \**a-* (he, she, they) |
-| Absolutive | \**na-* (me), \**tu-* (you), none (him, her, it) |
+| Evidential | none (seen, one's own), \**pa-* (heard from the living), \**ske-* (counsel of the near dead), \**xrä-* (of the old dead), \**qra-* (of the deep dead) |
+| Negation | \**neː-* |
+| Aspect | \**su-* (done), none (ongoing or to come) |
+| Agent | \**iŋ-* (I), \**sul-* (you), \**u-* (he, she, they) |
+| Absolutive | \**mu-* (me), \**ka-* (you), none (him, her, it) |
 | Root | |
 
-The verb agrees with the agent and with the absolutive (the one who undergoes, or the subject of a verb with no object). Ergative alignment shows in the prefixes: \**so-na-ɬup* (I slept) and \**so-a-na-kima* (he milked me, as a joke) share the same \**na-*.
+When \**su-* "done" meets \**u-* "he, she", the two are said as one long *uː*, but they are written apart here. The verb agrees with the agent and with the absolutive (the one who undergoes, or the subject of a verb with no object). Ergative alignment shows in the prefixes: \**su-mu-pus* (I slept) and \**su-u-mu-lü* (he milked me, as a joke) share the same \**mu-*.
 
 ### The counsel evidential
 
 The family's signature comes from the way the Gawikhē treat their dead. They bury them in the ice, and in the cold the dead linger for generations; families visit the ice tombs for advice, and most can consult ancestors many generations back. The language marks advice from them as a source of knowledge, graded by depth:
 
-- \**kɬu-* "the near dead": a parent or grandparent who died within living memory. Their counsel is clear and detailed, and the living can check it.
-- \**ɬe-* "the old dead": ancestors known only by name. Their counsel is less clear, but it weighs more.
-- \**qo-* "the deep dead": the oldest, in the blue ice, beyond names. Their counsel is faint and general, about herds, routes and seasons, and it overrides all other advice. The lights in the winter sky are counted among them.
+- \**ske-* "the near dead": a parent or grandparent who died within living memory. Their counsel is clear and detailed, and the living can check it.
+- \**xrä-* "the old dead": ancestors known only by name. Their counsel is less clear, but it weighs more.
+- \**qra-* "the deep dead": the oldest, in the blue ice, beyond names. Their counsel is faint and general, about herds, routes and seasons, and it overrides all other advice. The lights in the winter sky are counted among them.
+
+The prefixes themselves step back through the mouth as the counsel grows older. \**pa-*, for the living, is made at the lips, \**ske-* begins at the teeth, \**xrä-* at the soft palate and \**qra-* at the uvula, as deep as a stop can be made in this language. Elders teach them to children in that order, with a finger moving from the lips to the throat. Scholars doubt that this is chance, and think at least one of the prefixes was reshaped to fit the row.
 
 Weight grows with depth while detail fades: to cite the deep dead for the day's route claims too much, and the near dead for the great migration too little. Scholars note that the dead of the glaciers do persist for generations in the cold; the Gawikhē say only that the ice keeps them.
 
@@ -103,26 +109,26 @@ Weight grows with depth while detail fades: to cite the deep dead for the day's 
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**ʔini* | \**ʔini-i* |
-| 2nd | \**ɬuti* | \**ɬuti-i* |
-| 3rd | \**ana* | \**ana-i* |
+| 1st | \**mun* | \**mun-i* |
+| 2nd | \**kat* | \**kat-i* |
+| 3rd | \**uːt* | \**uːt-i* |
 
 ### Word order
 
-Verb, agent, object: \**ɬa* marks the agent, so the order may change for emphasis. Prepositions come first; possessors and adjectives are prefixed or follow.
+Verb, agent, object: \**ʁü* marks the agent, so the order may change for emphasis. Prepositions come first; possessors and adjectives are prefixed or follow.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**So-na-ɬup.* | DONE-1ABS-sleep | I slept. |
-| \**So-a-kima ɬa ʔitsu niɬko.* | DONE-3ERG-milk AGT woman snow.deer | The woman milked the snow-deer. |
-| \**Qo-tasu i-niɬko ti sapa.* | DEEP.DEAD-go PL-snow.deer to coast | The herds are to go to the coast (the deep dead counsel it). |
-| \**Kɬu-ʔe-tu-kaɬo ti uskaɬ.* | NEAR.DEAD-NEG-2ABS-walk to sea.ice | You are not to go onto the sea ice (says one of the near dead). |
+| \**Su-mu-pus.* | DONE-1ABS-sleep | I slept. |
+| \**Su-u-lü ʁü smir qosčíl.* | DONE-3ERG-milk AGT woman snow.deer | The woman milked the snow-deer. |
+| \**Qra-yay i-qosčíl či vüx.* | DEEP.DEAD-go PL-snow.deer to coast | The herds are to go to the coast (the deep dead counsel it). |
+| \**Ske-neː-ka-pok či quχyís.* | NEAR.DEAD-NEG-2ABS-walk to sea.ice | You are not to go onto the sea ice (says one of the near dead). |
 
 ### Speech and use
 
-- **Visiting the ice.** A family goes to the ice tomb with a formula, \**Ɬi-skoni?* "Do you hear?", and waits in silence. Whatever comes to mind is taken as counsel and reported afterwards in the counsel evidential.
+- **Visiting the ice.** A family goes to the ice tomb with a formula, \**Sul-qä́rät?* "Do you hear?", and waits in silence. Whatever comes to mind is taken as counsel and reported afterwards in the counsel evidential.
 - **Ranking advice.** In a dispute, the deeper counsel wins. Elders' quarrels are therefore about depth: "my dead are older than yours".
 - **Speaking to strangers.** With traders from outside, the Gawikhē use only the plain and "heard from the living" forms. Counsel of the dead is not shared with those who have no dead in the ice.
 - **The long night.** In midwinter, when the sky lights are strongest, all talk of the coming year is in the deep-dead form, and plans are not made aloud until the lights fade.
@@ -131,59 +137,59 @@ Verb, agent, object: \**ɬa* marks the agent, so the order may change for emphas
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ɬoya* | person (of the hair-people) | |
-| \**hatsi* | stranger, human | |
-| \**kanu* | man | |
-| \**ʔitsu* | woman | |
-| \**pito* | child | |
-| \**anse* | mother | |
-| \**oɬa* | father | |
-| \**siku* | sibling | |
-| \**tɬemi* | the dead in the ice | |
-| \**maskaɬ* | ice tomb | |
-| \**maso* | head | |
-| \**seni* | eye | |
-| \**hapo* | hand | |
-| \**ɬaŋi* | body hair, coat | |
-| \**hakɬa* | bone | |
-| \**neyu* | blood | |
-| \**sato* | breath | |
-| \**niɬko* | snow-deer | Source of Family 29's \**nirgo* |
-| \**qaɬpu* | seal | Source of Family 29's \**kalbu* |
-| \**uskaɬ* | sea ice | Source of Family 29's \**uskar* |
-| \**sipa* | glacier | |
-| \**teɬa* | snow | |
-| \**ɬosqo* | blizzard | Source of Family 29's \**hosko* |
-| \**tumeq* | house of packed snow | Source of Family 29's \**tumek* |
-| \**sapa* | coast | |
-| \**kimo* | water | |
-| \**qaye* | stone | |
-| \**nako* | sun | |
-| \**ʔaɬi* | the great moon; a month | |
-| \**tits* | the small moon | |
-| \**ʔoyo* | the sky lights | |
-| \**tɬana* | night; the long winter night | |
-| \**iso* | day | |
-| \**poyo* | fire | |
-| \**kima* | milk; to milk | |
-| \**ɬup* | sleep | |
-| \**tasu* | go | |
-| \**kaɬo* | walk | |
-| \**nemu* | come | |
-| \**sile* | see | |
-| \**skoni* | hear | |
-| \**uqa* | know | |
-| \**ɬoki* | say | |
-| \**ʔamu* | eat | |
-| \**teni* | give | |
-| \**mokoɬ* | herd | |
-| \**ɬiko* | hunt (at the ice edge) | |
-| \**tsaya* | die | |
-| \**ʔoni* | one | |
-| \**ɬasu* | two | |
-| \**pikɬa* | three | |
+| \**uːyk* | person (of the hair-people) | |
+| \**rúːto* | stranger, human | |
+| \**släč* | man | |
+| \**smir* | woman | |
+| \**χeχ* | child | |
+| \**svǘːslux* | mother | |
+| \**χos* | father | |
+| \**ne* | sibling | |
+| \**sŋät* | the dead in the ice | |
+| \**yǘχqyit* | ice tomb | |
+| \**ʁläp* | head | |
+| \**xus* | eye | |
+| \**rámäq* | hand | |
+| \**vrov* | body hair, coat | |
+| \**sqer* | bone | |
+| \**urás* | blood | |
+| \**smis* | breath | |
+| \**qosčíl* | snow-deer | Source of Family 29's \**koshil* |
+| \**vröːč* | seal | Source of Family 29's \**woroj* |
+| \**quχyís* | sea ice | Source of Family 29's \**kuxis* |
+| \**em* | glacier | |
+| \**qüs* | snow | |
+| \**ʁuχ* | blizzard | Source of Family 29's \**gux* |
+| \**köːʁ* | house of packed snow | Source of Family 29's \**kog* |
+| \**vüx* | coast | |
+| \**löt* | water | |
+| \**min* | stone | |
+| \**χrir* | sun | |
+| \**čriŋú* | the great moon; a month | |
+| \**qles* | the small moon | |
+| \**yupáːv* | the sky lights | |
+| \**om* | night; the long winter night | |
+| \**smor* | day | |
+| \**ŋan* | fire | |
+| \**lü* | milk; to milk | |
+| \**pus* | sleep | |
+| \**yay* | go | |
+| \**pok* | walk | |
+| \**qoːč* | come | |
+| \**xin* | see | |
+| \**qä́rät* | hear | |
+| \**ʁax* | know | |
+| \**qliːló* | say | |
+| \**ä́sχri* | eat | |
+| \**qip* | give | |
+| \**χraq* | herd | |
+| \**xlö́ččru* | hunt (at the ice edge) | |
+| \**plü* | die | |
+| \**üx* | one | |
+| \**tek* | two | |
+| \**saːr* | three | |
 
-**Loans.** The proto-language has no loans that can be traced. In the other direction, the herders of [[langfam-604s-0704w|Family 29]] took from early forms of this family their words for the far south: \**hosko* (blizzard), \**nirgo* (snow-deer), \**kalbu* (seal), \**uskar* (sea ice) and \**tumek* (house of packed snow). The lateral fricative, which they lacked, became *h* at the start of a word and *r* or *l* elsewhere. The daughters in turn took grain and sheep words from Family 29, among them \**turu* (sheep), as *turu*, in Branch 77.1.
+**Loans.** The proto-language has no loans that can be traced. In the other direction, the herders of [[langfam-604s-0704w|Family 29]] took from early forms of this family their words for the far south: \**gux* (blizzard), \**koshil* (snow-deer), \**woroj* (seal), \**kuxis* (sea ice) and \**kog* (house of packed snow). The herders had no uvulars, so *q* became *k*, *χ* became *x* and *ʁ* became *g*. They had no *v* or front rounded vowels either, which gave *w*, *o* and *u*, and they broke up the clusters or cut them short. The daughters in turn took grain and sheep words from Family 29, among them \**turu* (sheep), as *turu*, in Branch 77.1.
 
 ### In the daughters
 
@@ -191,5 +197,5 @@ Verb, agent, object: \**ɬa* marks the agent, so the order may change for emphas
 - **Branch 77.2** (about 223,000, in the homeland around 58°S 118°W, herders) is the most conservative and keeps all three grades of counsel.
 - **Branch 77.3** (about 175,000, on tundra coasts around 61°S 121°W, herders and seal hunters) added a fourth grade for the sky lights, above the deep dead.
 - **Branch 77.4** (about 99,000, on the coast around 61°S 110°W, herders) lost the ergative particle; roles are now shown only by the verb's prefixes.
-- **Branch 77.5** (about 64,000, on a forested coast around 56°S 126°W, farmers) changed *ɬ* to *s* everywhere, so that its words sound much like Family 29's.
+- **Branch 77.5** (about 64,000, on a forested coast around 56°S 126°W, farmers) moved the uvulars forward everywhere, *q* to *k*, *χ* to *x* and *ʁ* to *g*, so that its words sound much like Family 29's.
 - **Branch 77.6** (about 23,000, on cold steppe around 55°S 118°W, herders) has no ice tombs left nearby, and uses the counsel forms only for dreams of the dead.

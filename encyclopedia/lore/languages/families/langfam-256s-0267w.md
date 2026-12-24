@@ -95,7 +95,7 @@ The language has no known relatives, and its island has no neighbours. Its ances
 | \**tqs* | spear; to spear | |
 | \**ɬks* | sleep | |
 
-**Loans.** The island has no neighbours, but traders from Family 1's coastal branches reached it. From them came *xas* "flour" (Proto-1.2 \**xaš*, Family 1 \**kʰaš*) and *tulk* "clay pot" (Proto-1.2 \**ðolk*, Family 1 \**dolq*), probably through a southern daughter of branch 1.2 of [[langfam-461n-0234e|Family 1]]. Since the vowel loss was long over, loans keep their vowels, and foreign words stand out at once.
+**Loans.** The island has no neighbours, but traders from Family 1's coastal branches reached it. From them came *xos* "flour" (Proto-1.2 \**xoš*, Family 1 \**kʰoš*) and *tulk* "clay pot" (Proto-1.2 \**ðolk*, Family 1 \**dolq*), probably through a southern daughter of branch 1.2 of [[langfam-461n-0234e|Family 1]]. Since the vowel loss was long over, loans keep their vowels, and foreign words stand out at once.
 
 ### Today
 

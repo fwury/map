@@ -45,53 +45,79 @@ Smaller families surviving inside its range: [[langfam-519s-0836w|Family 206 (is
 
 ## The proto-language
 
-Family 123 is the language of the snow-deer herders of the south Selidō tundra. Its proto-language was spoken about 6,400 years ago, when herding families began to follow their deer west along the tundra belt; today the family runs some 2,500 km from its homeland, with two small branches carried much further, onto the coasts of the ice. Its branches are still close enough that most of the herd vocabulary can be matched word for word. The proto had no numbers beyond two. Reconstructed forms carry an asterisk.
+Family 123 is the language of the snow-deer herders of the south Selidō tundra. Its proto-language was spoken about 6,400 years ago, when herding families began to follow their deer west along the tundra belt; today the family runs some 2,500 km from its homeland, with two small branches carried much further, onto the coasts of the ice. Its branches are still close enough that most of the herd vocabulary can be matched word for word. It named the numbers between the tens by the ten still to come, so that thirteen was "three toward twenty". Reconstructed forms carry an asterisk.
 
 | | |
 |---|---|
 | Spoken | about 6,400 years ago, around 61°S 121°W |
 | Homeland | tundra near the coast, with glacier edges inland; cold and dry; herding of snow-deer |
 | Typology | agglutinative and suffixing; nominative–accusative; subject–object–verb |
-| Signature | "one, two, many": counting the herd is unlucky, and each animal is known by name and mark |
+| Signature | overcounting: a number is named by the next ten, so 13 is "three toward twenty" and 25 "five toward thirty" |
 | Neighbours then | the ice-coast fishers whose descendants are [[langfam-519s-0836w|Family 206]]; the farmers of Family 5 and the seafarers of Family 38 arrived much later |
 
 ### Sounds
 
-**Consonants.** Sixteen. Two are written with old letters: *ȝ* (yogh) for the velar fricative /ɣ/, and *ƕ* for a breathy, voiceless /ʍ/, as in a whispered "wh".
+**Consonants.** Twenty. The five plain stops and affricates each have an **ejective** partner, written with an apostrophe: the breath is stopped at the glottis and the consonant is let go with a small pop. There are no voiced stops and no *r*.
 
 | | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
 |---|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | \**q* | |
-| Voiced stop | \**b* | \**d* | | \**g* | | |
-| Fricative | \**ƕ* | \**s* | | \**ȝ* | | \**h* |
+| Plain stop | \**p* | \**t* | | \**k* | \**q* | |
+| Ejective stop | \**p'* | \**t'* | | \**k'* | \**q'* | |
+| Affricate | | \**ts*, \**ts'* | | | | |
+| Fricative | | \**s*, \**ɬ* | | \**x* | \**χ* | \**h* |
 | Nasal | \**m* | \**n* | | | | |
-| Liquid and glide | | \**l*, \**r* | \**j* | | | |
+| Liquid and glide | \**w* | \**l* | \**y* | | | |
 
-**Vowels.** Five, *a e i o u*, each short or long; long vowels carry an acute: \**úbus* "grey-dun", \**múmo* "many". Length changes meaning (\**bati* "dark coat", \**báti* "night pasture").
+The letter *ɬ* is a voiceless *l*, made by blowing past the sides of the tongue. The letter *x* is the sound of *ch* in "loch", and *χ* is the same sound made further back, at the uvula, where *q* is made. The two are easily confused by strangers, and the herders make them listen for it: \**χoχwo* "grey-dun" has only the back one, \**hoːxik* "eat" only the front one.
 
-**Syllables.** CV and CVC; a syllable may end in *n, m, r, l, k, t, d* or *s*. Stress falls on the first long vowel, or on the first syllable.
+**Vowels.** Four, *a e i o*, each short or long. Length is written *ː* and changes meaning (\**ka* "person", \**kaː* "pied"). There is no *u*, and *o* covers its range: after a velar or at the end of a word it sounds close to *u*.
+
+**Syllables.** A syllable is a vowel, with at most one consonant before it and one after it. Any plain consonant but *ts*, *h*, *w* and *y* may end it. Stress falls on the last long vowel, or on the first syllable if there is none.
+
+**What happens to sounds in contact.**
+
+- **Uvulars lower vowels.** Next to *q*, *q'* and *χ*, the vowel *i* is said as [e] and *e* as [a]-like [æ]: \**qin* "night" sounds like [qen], \**χe* "snow" like [χæ]. The same is known from Quechua and from the Inuit languages.
+- **Ejectives need a vowel after them.** At the end of a syllable only plain stops occur, since the pop has nothing to be let go into.
+- **Two vowels do not meet.** A suffix that begins with a vowel loses it after another vowel: \**-aχ* (accusative) is \**-aχ* in \**yimixaq-aχ* but \**-χ* in \**mawa-χ*.
 
 ### Grammar
 
-**Nouns** take case suffixes: accusative \**-et*, dative \**-ná*, genitive \**-el*, locative \**-is*, ablative \**-dun*, comitative \**-qa*. There is no plural in the usual sense. Instead there are three numbers: singular (no suffix), dual \**-dún* (from \**dún* "two") and "many" \**-múm* (from \**múmo*).
+**Nouns** take case suffixes: accusative \**-aχ*, dative \**-xoː* ("to, toward"), genitive \**-ek*, locative \**-la*, ablative \**-p'i*, comitative \**-maq*. There are three numbers: singular (no suffix), dual \**-ko* and "many" \**-tse*. The number suffix comes before the case suffix, and a noun after a numeral takes none.
 
-**Verbs** come last, with tense and then person: past \**-ád*, present and future unmarked; \**-mi* (I), \**-ti* (you), none (he, she), \**-mu* (we), \**-tu* (you all), \**-r* (they; \**-ur* after a consonant). There are no adpositions: place is shown by case.
+**Verbs** come last, with tense and then person: past \**-ok*, present and future unmarked; \**-xi* (I), \**-hi* (you), none (he, she), \**-wa* (we), \**-niː* (you all), \**-se* (they). There are no adpositions: place is shown by case. The person endings are used on verbs only. A possessor is a pronoun or a noun in the genitive, placed first: \**ts'oχ-ek* "my" from \**ts'oχ* "I", \**oː-k* "your" from \**oː* "you".
 
-**No numbers beyond two.** The proto had \**rás* (one), \**dún* (two) and \**múmo* (many), and nothing else. This is not because its speakers could not count. Counting the herd was believed to bring loss: a herd that has been counted "knows its size", and wolves, storms and envy take the extra. Instead each deer had a name, and a herder checked the herd by **naming it through**, calling the animals over by name and coat and noticing who was missing. The verb \**qápar-* means "to look over the herd by name". No word for "count" is reconstructed.
+**Overcounting.** The proto counted in tens, but it named a number between two tens by the ten that lies *ahead*, not the one behind. The unit comes first and the coming ten follows in the dative, "toward":
 
-**The herd vocabulary** is large instead. Scholars reconstruct over sixty words for snow-deer: by sex and age (\**jáno* doe, \**kído* buck, \**lúl* fawn), by use (\**bútu* the gelded draught deer, \**gilur* the lead animal), by coat (\**úbus* grey-dun, \**bati* dark, \**ekít* blazed, \**píje* pied) and by temper (\**kelan* a wanderer, \**márú* tame, one that follows people). A deer's name was usually built from these: "the blazed wanderer".
+| Number | Proto-form | Word for word |
+|---|---|---|
+| 1–5 | \**soɬ, qotix, qoː, χopits'im, hiltoː* | |
+| 6–10 | \**χoːxan, xaːmo, siːχal, k'aq'ok, k'epqo* | |
+| 11 | \**soɬ ta-xoː* | one toward twenty |
+| 13 | \**qoː ta-xoː* | three toward twenty |
+| 20 | \**ta* | twenty |
+| 25 | \**hiltoː qoː-k'epqo-xoː* | five toward three-ten |
+| 30 | \**qoː-k'epqo* | three-ten |
+| 34 | \**χopits'im χopits'im-k'epqo-xoː* | four toward four-ten |
+| 100 | \**xipna* | hundred |
+
+So "five toward thirty" is twenty-five, the fifth step of the third ten, and not thirty-five or twenty-five short of anything. Old Turkic counted in the same way. The herders explain it by the deer: a herd is driven past the counter ten at a time, a stone is put down when each ten is full, and until the stone is down the animals passing belong to the stone still in the hand. The verb for this work is \**χinaniː-*, "to look over the herd", animal by animal.
+
+**The herd vocabulary** is large. Scholars reconstruct over sixty words for snow-deer: by sex and age (\**ne* doe, \**liɬoq* buck, \**ye* fawn), by use (\**tsamxa* the gelded draught deer, \**mak* the lead animal), by coat (\**χoχwo* grey-dun, \**woχ* dark, \**yimixaq* blazed, \**kaː* pied) and by temper (\**saxe* a wanderer, \**leːχiː* tame, one that follows people). A deer's name was usually built from these: "the blazed wanderer".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Úbus-et, ekít-et, márú bútu-et qápar-ád-mi; kelan ȝel-ád.* | grey.dun-ACC blazed-ACC tame draught.deer-ACC look.over-PST-1SG wanderer be.lost-PST | I looked over the grey-dun, the blazed one and the tame draught deer; the wanderer is lost. |
-| \**Ƕídak-dún dú-ád-ur.* | guest-DU come-PST-3PL | Two guests came. |
-| \**Dúƕok-el ȝibo-múm mala-is jal-ur.* | herd.owner-GEN snow.deer-MANY tundra-LOC graze-3PL | The herd-owner's deer are grazing on the tundra. |
+| \**χoχwo-χ, yimixaq-aχ, leːχiː tsamxa-χ χinaniː-k-xi; saxe q'itpeχ-ok.* | grey.dun-ACC blazed-ACC tame draught.deer-ACC look.over-PST-1SG wanderer be.lost-PST | I looked over the grey-dun, the blazed one and the tame draught deer; the wanderer is lost. |
+| \**Qeqqeː-ko mopkon-ok-se.* | guest-DU come-PST-3PL | Two guests came. |
+| \**Pes-ek mawa-tse tsan-la ɬohaː-se.* | herd.owner-GEN snow.deer-MANY tundra-LOC graze-3PL | The herd-owner's deer are grazing on the tundra. |
+| \**Hiltoː qoː-k'epqo-xoː mawa-χ koχep'i-k-xi.* | five three-ten-DAT snow.deer-ACC drive-PST-1SG | I drove twenty-five deer. |
 
 ### Speech and use
 
-- **Never ask "how many".** There is no word for "how many", and asking someone about the size of their herd, even in a roundabout way, is an accusation of greed. The polite question is \**Ȝibo-múm-ti márú?* "Are your deer tame?", and the polite answer, whatever the truth, is "enough for the snow".
+- **Ages are walked toward.** A person of twenty-five is "five toward thirty", and says so with some pride: the coming ten is the one that counts. Someone who is exactly twenty or thirty "has put down the stone", and the household kills a deer for it. To call an old person by the ten already finished is a mild insult, as if nothing were ahead of them.
+- **Asking about a herd.** It is rude to ask for the whole number. One asks "toward which ten?", and the owner names the ten and leaves out the unit. Between friends the question is only \**Oː-k mawa-tse leːχiː?* "Are your deer tame?", and the answer, whatever the truth, is "enough for the snow".
+- **Trouble with strangers.** Farmers who learned the words but not the rule heard "three toward twenty" as twenty-three, or as seventeen. Bargains between the two peoples are still counted out in stones on the ground, and "a farmer's thirteen" is a name for any quarrel in which both sides are honest.
 - **Names of the lost.** A deer that dies keeps its name for a year; the name may not be given to a fawn until the next calving, "so the dead one is not called back".
 - **Praise.** Praising another's animal is answered with a deprecation: "she is a wanderer" or "his antlers are thin".
 
@@ -101,72 +127,84 @@ The vocabulary is that of tundra herders: moss, snow, ice, sledges, hide tents, 
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**súge* | person | |
-| \**útak* | man | |
-| \**inot* | woman | |
-| \**kíní* | child | |
-| \**bat* | father | |
-| \**ese* | mother | |
-| \**mípí* | elder | |
-| \**dúƕok* | herd-owner, head of a household | |
-| \**ƕídak* | guest | |
-| \**bíƕú* | head | |
-| \**ne* | eye | |
-| \**mal* | hand | |
-| \**úder* | foot | |
-| \**ágok* | blood | |
-| \**ȝibo* | snow-deer | |
-| \**jáno* | doe | |
-| \**kído* | buck | |
-| \**lúl* | fawn | |
-| \**bútu* | gelded draught deer | |
-| \**gilur* | lead deer | |
-| \**ƕiru* | herd | |
-| \**úȝol* | ear-mark | Cut into the ear to show the owner |
-| \**úȝat* | antler | |
-| \**úna* | milk | |
-| \**duger* | fat | |
-| \**iget* | hide | |
-| \**búlat* | hide tent | |
-| \**sur* | sledge | |
-| \**mala* | tundra | |
-| \**tíla* | moss, the deer's food | |
-| \**kús* | snow | |
-| \**sor* | ice | |
-| \**híl* | frost | |
-| \**ƕár* | wind | |
-| \**alút* | sea | |
-| \**anok* | lake | |
-| \**epút* | stone | |
-| \**not* | fire | |
-| \**gehi* | sun | |
-| \**Ibí* | the great moon; a month | |
-| \**Qiȝos* | the small moon | |
-| \**nor* | night | |
-| \**pal* | day | |
-| \**dúr* | winter | |
-| \**epis* | ghost | |
-| \**sulik* | luck | |
-| \**rás, dún, múmo* | one, two, many | |
-| \**ƕi-* | go | |
-| \**dú-* | come | |
-| \**nek-* | see | |
-| \**gil-* | know | |
-| \**has-* | say | |
-| \**lob-* | eat | |
-| \**ted-* | give | |
-| \**ƕodo-* | drive (deer) | |
-| \**jal-* | graze | |
-| \**qápar-* | look over the herd by name | |
-| \**ȝel-* | be lost | |
-| \**jun-* | die | |
+| \**ka* | person | |
+| \**χaːn* | man | |
+| \**is* | woman | |
+| \**neːmatlo* | child | |
+| \**pamam* | father | |
+| \**ki* | mother | |
+| \**iːqiː* | elder | |
+| \**pes* | herd-owner, head of a household | |
+| \**qeqqeː* | guest | |
+| \**sotmop* | head | |
+| \**χaːxo* | eye | |
+| \**t'iːɬtaː* | hand | |
+| \**hiːχχoː* | foot | |
+| \**alix* | blood | |
+| \**mawa* | snow-deer | |
+| \**ne* | doe | |
+| \**liɬoq* | buck | |
+| \**ye* | fawn | |
+| \**tsamxa* | gelded draught deer | |
+| \**mak* | lead deer | |
+| \**ɬiː* | herd | |
+| \**t'oː* | ear-mark | Cut into the ear to show the owner |
+| \**χetoq* | antler | |
+| \**no* | milk | |
+| \**k'opat* | fat | |
+| \**litxaːp* | hide | |
+| \**se* | hide tent | |
+| \**qiq'ake* | sledge | |
+| \**tsan* | tundra | |
+| \**χis* | moss, the deer's food | |
+| \**χe* | snow | |
+| \**het* | ice | |
+| \**k'op* | frost | |
+| \**la* | wind | |
+| \**waːχ* | sea | |
+| \**χosek* | lake | |
+| \**he* | stone | |
+| \**k'ax* | fire | |
+| \**iɬoɬ* | sun | |
+| \**Aːnaɬ* | the great moon; a month | |
+| \**Xaː* | the small moon | |
+| \**qin* | night | |
+| \**yoːp'a* | day | |
+| \**lihi* | winter | |
+| \**limaːqik* | ghost | |
+| \**xeka* | luck | |
+| \**soɬ* | one | |
+| \**qotix* | two | |
+| \**qoː* | three | |
+| \**χopits'im* | four | |
+| \**hiltoː* | five | |
+| \**χoːxan* | six | |
+| \**xaːmo* | seven | |
+| \**siːχal* | eight | |
+| \**k'aq'ok* | nine | |
+| \**k'epqo* | ten | |
+| \**ta* | twenty | |
+| \**xipna* | hundred | |
+| \**ho* | many | |
+| \**yot'aːɬ-* | go | |
+| \**mopkon-* | come | |
+| \**ɬoxwiːm-* | see | |
+| \**t'axsik-* | know | |
+| \**koːye-* | say | |
+| \**hoːxik-* | eat | |
+| \**pik'a-* | give | |
+| \**koχep'i-* | drive (deer) | |
+| \**ɬohaː-* | graze | |
+| \**χinaniː-* | look over the herd by name | Also: count it, ten by ten |
+| \**q'itpeχ-* | be lost | |
+| \**kiχxo-* | die | |
 
-**Loans.** When the farmers of [[langfam-390s-1450w|Family 5]] reached the tundra, their herding branches (5.4 and 5.6) settled among Branch 123.1 and counted their own sheep by scores. Branch 123.1 took their numerals whole: *uȝ, sem, gol, amir, kirn* for 1–5 from \**uch, sem, gol, amyr, cirn*, and *gird* "a score" from \**gyrdh*. They are used for trade and for everything but the herd, which is still named through. The coastal branches took sea words from [[langfam-082s-1375w|Family 38]]: *bala* (net) from \**vala* and *nóbe* (whale) from \**nove*.
+**Loans.** When the farmers of [[langfam-390s-1450w|Family 5]] reached the tundra, their herding branches (5.4 and 5.6) settled among Branch 123.1 and counted their own sheep by scores. Branch 123.1 took their first five numerals for sheep and trade: *ox, sem, gol, amil, kilin* from \**uch, sem, gol, amyr, cirn*, and *gild* "a score" from \**gyrdh*. It had no *u* and no *r*, so *u* became *o* and *r* became *l*. Deer are still counted with the old words. Even the borrowed ones are used in the old way: *amil* "toward" the second score is twenty-four, not forty-four. The coastal branches took sea words from [[langfam-082s-1375w|Family 38]]: *wala* (net) from \**vala* and *nowe* (whale) from \**nove*.
 
 ### In the daughters
 
-- **Branch 123.1** (about 204,000, around 59°S 162°W, tundra, all herders) carried the family furthest west on the tundra and is now nine-tenths of its speakers. It has the borrowed numerals above and has lost the dual.
-- **Branch 123.3** (about 7,800, around 58°S 155°W, tundra on the coast, herders) is the most conservative, and still has no native or borrowed number above two.
-- **Branch 123.4** (about 6,300, around 63°S 159°W, on the ice, foraging, fishing and some herding) made the herd words over for seals: \**jáno* (doe) is now a cow seal, and \**qápar-* is to look over the seal rocks.
-- **Branch 123.2** (about 8,300, around 72°S 71°W, on the ice coast, all fishers) went furthest of all, by sledge along the ice. It has no deer left; \**ȝibo* means a sledge dog.
-- **Branch 123.5** (about 6,100, around 52°S 165°E, on ice and glacier) was carried across the sea by seafarers' boats. It keeps the deer words only in names and songs.
+- **Branch 123.1** (about 204,000, around 59°S 162°W, tundra, all herders) carried the family furthest west on the tundra and is now nine-tenths of its speakers. Its ejectives became voiced stops, so "fire" is *gax* from \**k'ax*. It has the borrowed numerals above and has lost the dual.
+- **Branch 123.3** (about 7,800, around 58°S 155°W, tundra on the coast, herders) is the most conservative. It keeps the ejectives, and counts by the coming ten for everything, days and people included.
+- **Branch 123.4** (about 6,300, around 63°S 159°W, on the ice, foraging, fishing and some herding) made the herd words over for seals: \**ne* (doe) is now a cow seal, and \**χinaniː-* is to look over the seal rocks.
+- **Branch 123.2** (about 8,300, around 72°S 71°W, on the ice coast, all fishers) went furthest of all, by sledge along the ice. It has no deer left; \**mawa* means a sledge dog. It merged *χ* with *x*, and now says ten "and three" for thirteen.
+- **Branch 123.5** (about 6,100, around 52°S 165°E, on ice and glacier) was carried across the sea by seafarers' boats. It keeps the deer words, and the overcounted numbers, only in names and songs.

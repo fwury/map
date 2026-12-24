@@ -468,7 +468,7 @@ Length, final nasals and all three tones are kept, and tone does more work than 
 
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
-| 47.3 | about 450,000 | 25°S 128°E | drier taiga and forest-steppe at about 2,700 m; irrigated and rain-fed fields | Western group. Borrowed from the herders of [[langfam-406s-1216e|Family 4]] and lost the minimal–augmented pronouns for a plain singular and plural; its whistled form became a set of herding calls. Branch 4.7 of Family 4, its neighbour, took from it *tali*, *wilu*, *sawu*, *mungu* and *pipi*, and the whistled register itself. |
+| 47.3 | about 450,000 | 25°S 128°E | drier taiga and forest-steppe at about 2,700 m; irrigated and rain-fed fields | Western group. Borrowed from the herders of [[langfam-406s-1216e|Family 4]] and lost the minimal–augmented pronouns for a plain singular and plural; its whistled form became a set of herding calls. Branch 4.7 of Family 4, its neighbour, took from it *talí*, *wílu*, *sàwu*, *mungú* and *pípi*, and the whistled register itself. |
 | 47.4 | about 320,000 | 20°S 136°E | wet conifer forest at about 2,500 m; foraging, herding and farming | North-eastern group, sister of 47.2, sharing its *s* > *h* but keeping its labials. Took many farming words from branch 12.4 of [[langfam-366s-1352e|Family 12]], which makes up most of its border. |
 | 47.5 | about 7,700 | 24°S 127°E | alpine meadow at about 3,700 m; herding | Western group, the most conservative branch: keeps all four duet answers, all the case endings and most of the [[watsipik]] loans, and lives beside the Watsipik still. |
 | 47.6 | about 7,500 | 25°S 126°E | alpine meadow at about 3,300 m; herding | Western group, close to 47.5. Its whistled names are passed down a family line, so that a call names a household as well as a person. |
@@ -479,7 +479,7 @@ The whistle and the duet are what the Dalkhē of this family lent most, together
 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
-| [[langfam-406s-1216e|Family 4]], 4.7 | the duet answer; sky-meadow isle; hardy grain; long-haired herd animal; to whistle | 47.3 (\**taalí-*, \**wíílu*, \**sàwu*, \**muŋú*, \**fíifi-*) | *tali*, *wilu*, *sawu*, *mungu*, *pipi* | Within the last 2,600 years; tones lost, *f* heard as *p* |
+| [[langfam-406s-1216e|Family 4]], 4.7 | the duet answer; sky-meadow isle; hardy grain; long-haired herd animal; to whistle | 47.3 (\**taalí-*, \**wíílu*, \**sàwu*, \**muŋú*, \**fíifi-*) | *talí*, *wílu*, *sàwu*, *mungú*, *pípi* | Within the last 2,600 years; *f* heard as *p*, *ŋ* as *ng* |
 | [[langfam-366s-1352e|Family 12]], 12.4 | rope bridge; isle among the clouds | \**sàlíí*, \**wíílu* | *sàlí*, *wílu* | Tones kept; the vowel length dropped |
 | [[langfam-366s-1352e|Family 12]], 12.5 | a Watsipik; a song in two parts | \**wíìwí*, \**tiílìtí* | *wíwí*, *tílítí* | Words this family had from the Watsipik. 12.5 names "the Dalkhē" only; Family 84 is also a possible source |
 

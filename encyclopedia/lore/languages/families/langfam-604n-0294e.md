@@ -45,179 +45,186 @@ Family 111 is a survivor of the older mosaic, 9,000 years old or more. Its homel
 |---|---|
 | Spoken | 9,000 years ago or more, around 60°N 29°E |
 | Homeland | dry inland tundra about 260 m high, very cold, with little snowfall but long-lying, wind-packed snow; hunting wild reindeer, fishing through lake ice, gathering berries in the short summer |
-| Typology | polysynthetic and suffixing, with about 300 derivational suffixes; active–stative; verb-final |
+| Typology | polysynthetic and suffixing, with about 300 derivational suffixes; active–stative; verb-final; one pitch accent to a word |
 | Signature | snow is a verb: there are no basic nouns for snow or ice; every state of the ground cover is a verb stem and its suffixes, and a full snow report is a single word |
 | Neighbours then | the ancestors of [[langfam-632n-0454e\|Family 162]] to the east, and of the isolates [[langfam-675n-0220e\|Family 215]] and [[langfam-659n-0623e\|Family 214]] at the edges of the ice |
 
 ### Sounds
 
-**Consonants.** Fifteen, with a uvular *q* and two fricatives that give the family its look: *ł* (the Welsh *ll*, a breathy *l*) and *g*, which is never a stop but a soft back fricative, /ɣ/. There are no voiced stops at all.
+**Consonants.** Twenty, and more than half of them are stops. Five stops have an **ejective** partner, written with an apostrophe: the breath is held and the consonant is let go with a pop. *tɬ* is a *t* released past the sides of the tongue, *ɬ* a voiceless *l*, *č* and *š* the sounds of "church" and "ship", *x* the *ch* of "loch", and *kʷ* a *k* with rounded lips. There are no voiced stops at all, and no *p*.
 
-| | Labial | Alveolar | Palatal | Velar | Uvular |
+| | Alveolar | Lateral | Post-alveolar | Velar | Uvular |
 |---|---|---|---|---|---|
-| Stop | \**p* | \**t* | | \**k* | \**q* |
-| Fricative | \**v* | \**s*, \**ł* | | \**x*, \**g* (/ɣ/) | |
-| Nasal | \**m* | \**n* | | \**ŋ* | |
-| Liquid and glide | | \**l*, \**r* | \**y* | | |
+| Plain stop | \**t* | \**tɬ* | \**č* | \**k*, \**kʷ* | \**q* |
+| Ejective | \**t'* | \**tɬ'* | \**č'* | \**k'* | \**q'* |
+| Fricative | \**s* | \**ɬ* | \**š* | \**x* | |
+| Nasal | \**m* (lips), \**n* | | | | |
+| Liquid and glide | | \**l* | \**y* | \**w* | |
 
-**Vowels.** Three full vowels, *a, i, u*, which can be long (written *á, í, ú*), and a short neutral vowel *e* (/ə/), which never carries stress and never comes first in a word.
+**Vowels.** Five: *a, i, u*, a front rounded *y* (as in French "lune"), and a neutral *ə*. The letter *y* is a glide beside a vowel (\**qyuq* "wind") and the vowel everywhere else (\**nyk* "mother").
 
-**Syllables and stress.** Syllables are CV, CVC or V; a word never begins with two consonants. Stress falls on the first long vowel, or on the first syllable if there is none. Because words are long, the rhythm is set by the root, and the suffixes run on unstressed.
+**Syllables.** Syllables are heavy. A word may begin with two consonants if the second is *l, w* or *y*, or with *s* before a stop or cluster (\**stɬ'us-* "live", \**skʷə́q'tɬ'yk'* "fox"), and may end in two if the first is *l, m* or *n*. Suffixes were short, and when they are chained the consonants pile up.
+
+- **Ejectives at the end of a word** are kept, which is less common than having them at the start; on a still, cold day the last pop of a long word is said to be the part that carries.
+- **Ejective before ejective.** When two of them meet in a chain, the first loses its pop: \**-syit'* "begin" before \**-t'yət* "since the night" is said with a plain *t*. The spelling here keeps both.
+- **Vowels in contact.** The locative \**-am* is \**-m* after a vowel.
+
+**Accent.** Each word has one high syllable, marked with an acute, and everything after it falls. The place is part of the root (\**xwumə́ɬ* "foot", \**útɬ'was* "sled") and suffixes never take it. A one-syllable root by itself is left unmarked, but it is written with the mark as soon as suffixes follow: \**lis-* "snow lies", \**lís-ti* "snow is lying". Because words are long, the pitch slides down through the whole chain, and the listener hears from its slope that the word is not finished.
 
 ### Nouns
 
-Nouns take suffixes for number and case. The **active case** \**-gu* marks the doer of an act done on purpose; the **inactive case**, with no ending, marks everyone else: the one an act is done to, and the one something happens to.
+Nouns take suffixes for number and case. The **active case** \**-ka* marks the doer of an act done on purpose; the **inactive case**, with no ending, marks everyone else: the one an act is done to, and the one something happens to.
 
 | Case | Suffix | Use |
 |---|---|---|
 | Inactive | none | the one acted on; the one something happens to |
-| Active | \**-gu* | the one who acts on purpose |
-| Locative | \**-ni* | at, on, in |
-| Allative | \**-tá* | to, toward |
-| Ablative | \**-sik* | from |
-| Instrumental | \**-vi* | with, by means of |
+| Active | \**-ka* | the one who acts on purpose |
+| Locative | \**-am* | at, on, in |
+| Allative | \**-šə* | to, toward |
+| Ablative | \**-nət* | from |
+| Instrumental | \**-wa* | with, by means of |
 
-The plural is \**-ri*: \**kivra* "wild reindeer", \**kivra-ri* "reindeer".
+The plural is \**-ly*: \**iɬkímq* "wild reindeer", \**iɬkímq-ly* "reindeer".
 
 ### Verbs
 
 The verb is the heart of the language. It has four zones:
 
-1. **The root**, which can be a verb root or a noun root: \**tuli-* "walk", \**kivra* "wild reindeer".
+1. **The root**, which can be a verb root or a noun root: \**č'i-* "walk", \**iɬkímq* "wild reindeer".
 2. **Derivational suffixes**, often five or six in a row, in the order the speaker builds the meaning. About 300 are reconstructed, and there was no fixed limit on how many could stack.
-3. **Mood**: \**-łi* statement, \**-gá* question, \**-ŋ* command, \**-nale* "may it be".
+3. **Mood**: \**-ti* statement, \**-q'i* question, \**-xu* command, \**-čy* "may it be".
 4. **Person**, from one of two sets.
 
 A sample of the derivational suffixes:
 
 | Suffix | Meaning | Suffix | Meaning |
 |---|---|---|---|
-| \**-lup* | hunt (the noun) | \**-gáli* | begin to |
-| \**-kili* | go in order to | \**-ruti* | want to |
-| \**-sami* | a little, gently | \**-pirá* | very, too much |
-| \**-ŋut* | all over, as far as one can see | \**-kaŋá* | since the night |
-| \**-mi* | again | \**-tu* | always, by habit |
-| \**-vá* | make (someone) do | \**-ŋi* | the one that does (makes a noun) |
+| \**-luk'* | hunt (the noun) | \**-syit'* | begin to |
+| \**-č'la* | go in order to | \**-wy* | want to |
+| \**-tyš* | a little, gently | \**-č'wiq* | very, too much |
+| \**-slyč'* | all over, as far as one can see | \**-t'yət* | since the night |
+| \**-t'lə* | again | \**-k'u* | always, by habit |
+| \**-kʷly* | make (someone) do | \**-tɬ'u* | the one that does (makes a noun) |
 
 **Two person sets.** The language is **active–stative**: what decides the person ending is not whether the verb has an object, but whether the person acts on purpose. Walking, singing and hunting take the **active** set; falling, freezing, sleeping and dying take the **inactive** set:
 
 | | Active | Inactive |
 |---|---|---|
-| 1SG | \**-kun* | \**-ŋal* |
-| 2SG | \**-lu* | \**-tiv* |
+| 1SG | \**-tu* | \**-sət* |
+| 2SG | \**-yə* | \**-nis* |
 | 3SG | none | none |
-| Plural | add \**-ri* | add \**-ri* |
+| Plural | add \**-ly* | add \**-ly* |
 
-A few verbs take either set and change their meaning: \**sulu-łi-kun* "I lay down" but \**sulu-łi-ŋal* "I collapsed".
+A few verbs take either set and change their meaning: \**kyít-ti-tu* "I lay down" but \**kyít-ti-sət* "I collapsed".
 
 ### Snow is a verb
 
 There is no reconstructible noun "snow" and none for "ice". Every state of the ground cover is a **stative verb**, used with no person, like "it rains":
 
-- \**máŋi-* "snow lies", \**pułu-* "snow falls", \**miru-* "snow drifts", \**tavi-* "water stands frozen", \**kurá-* "ice is clear and black", \**sila-* "ice groans, cracks".
-- A set of suffixes used only with these roots describes the snow's quality: \**-sivá* "packed hard by wind", \**-túg* "soft and deep", \**-łak* "crusted", \**-qet* "wet and heavy", \**-ruva* "grainy, sugary".
-- They stack with the ordinary suffixes. \**Máŋi-sivá-ŋut-łi* "it lies wind-packed all over" is the best news a sled driver can hear; \**máŋi-túg-pirá-łi* "it lies far too soft" means a day at home.
+- \**lis-* "snow lies", \**saxč'áq-* "snow falls", \**ɬəqɬə́q-* "snow drifts", \**xwak-* "water stands frozen", \**qwək'lə́s-* "ice is clear and black", \**kʷəč'-* "ice groans, cracks".
+- A set of suffixes used only with these roots describes the snow's quality: \**-stu* "packed hard by wind", \**-məl* "soft and deep", \**-sli* "crusted", \**-səɬ* "wet and heavy", \**-lyk* "grainy, sugary".
+- They stack with the ordinary suffixes. \**Lís-stu-slyč'-ti* "it lies wind-packed all over" is the best news a sled driver can hear; \**lís-məl-č'wiq-ti* "it lies far too soft" means a day at home.
 
-When a noun is needed, the verb is made into one with \**-ŋi*: \**máŋi-łak-ŋi* "crusted lying snow, a crust". But speakers avoided this, and in the daughters a snow word without its verb ending still sounds childish. Scholars have argued that the habit comes from the homeland's dry cold: snow there fell rarely but changed constantly under the wind, so that what mattered was never the snow but what it was doing.
+When a noun is needed, the verb is made into one with \**-tɬ'u*: \**lís-sli-tɬ'u* "crusted lying snow, a crust". But speakers avoided this, and in the daughters a snow word without its verb ending still sounds childish. Scholars have argued that the habit comes from the homeland's dry cold: snow there fell rarely but changed constantly under the wind, so that what mattered was never the snow but what it was doing.
 
 ### Pronouns
 
-The free pronouns are \**ŋá* "I", \**ti* "you", \**sú* "he, she", with plurals in \**-ri*. They are used only for emphasis, since the verb carries person. In the active case they take \**-gu*: \**ŋá-gu* "I (on purpose)".
+The free pronouns are \**u* "I", \**a* "you", \**i* "he, she", single vowels with plurals in \**-ly*. They are used only for emphasis, since the verb carries person. In the active case they take \**-ka*: \**u-ka* "I (on purpose)".
 
 ### Word order
 
-The verb comes last. Most clauses are a single verb word, and nouns outside it are added before it for clarity: \**Kivra ŋá-gu tuka-łi-kun* "I speared the reindeer". Order among the nouns is free; the case endings show the roles.
+The verb comes last. Most clauses are a single verb word, and nouns outside it are added before it for clarity: \**Iɬkímq u-ka yə́ɬ-ti-tu* "I speared the reindeer". Order among the nouns is free; the case endings show the roles.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Máŋi-sivá-ŋut-łi.* | snow.lie-WIND.PACKED-ALL.OVER-DECL | The snow lies wind-packed everywhere. |
-| \**Pułu-gáli-kaŋá-gá?* | snow.fall-BEGIN-SINCE.NIGHT-Q | Has it been snowing since the night? |
-| \**Kivra-lup-kili-ruti-pirá-łi-kun.* | wild.reindeer-HUNT-GO.TO-WANT-VERY-DECL-1SG.ACT | I really want to go and hunt reindeer. |
-| \**Tavi-ŋi-ni pakú-łi-ŋal.* | stand.frozen-NMLZ-LOC fall-DECL-1SG.INACT | I fell on the ice. (lit. "on where-water-stands-frozen") |
+| \**Lís-stu-slyč'-ti.* | snow.lie-WIND.PACKED-ALL.OVER-DECL | The snow lies wind-packed everywhere. |
+| \**Saxč'áq-syit'-t'yət-q'i?* | snow.fall-BEGIN-SINCE.NIGHT-Q | Has it been snowing since the night? |
+| \**Iɬkímq-luk'-č'la-wy-č'wiq-ti-tu.* | wild.reindeer-HUNT-GO.TO-WANT-VERY-DECL-1SG.ACT | I really want to go and hunt reindeer. |
+| \**Xwák-tɬ'u-m nín-ti-sət.* | stand.frozen-NMLZ-LOC fall-DECL-1SG.INACT | I fell on the ice. (lit. "on where-water-stands-frozen") |
 
 ### Speech and use
 
 - **The snow greeting.** Two people meeting on the land do not ask after each other. The one arriving says what the snow is doing along the way they came, in one word, and the host answers with the snow toward where they are going. A long, exact word is a courtesy; a short one is a slight.
 - **Long words as skill.** Building long words fluently was admired, and storytellers were judged by it. Children speak in short words with few suffixes, and to answer an adult with a two-suffix word is to admit one is still young.
-- **Asking a little.** Requests are softened with \**-sami* "a little, gently": \**tuli-sami-ŋ* "walk a little", that is, "please come". A request without it is an order, used only to children and dogs.
+- **Asking a little.** Requests are softened with \**-tyš* "a little, gently": \**č'í-tyš-xu* "walk a little", that is, "please come". A request without it is an order, used only to children and dogs.
 - **Silence as refusal.** A request is never refused in words. The one asked says nothing, and the matter is dropped without offence on either side.
-- **Kin.** Kinship is of the bifurcate-merging type: a father and his brothers share one term (\**ásu*), a mother and her sisters another (\**ikú*), and parallel cousins are called siblings, while cross-cousins (\**nali*) are a separate class, the usual marriage partners.
+- **Kin.** Kinship is of the bifurcate-merging type: a father and his brothers share one term (\**nəsí*), a mother and her sisters another (\**nyk*), and parallel cousins are called siblings, while cross-cousins (\**qəxút*) are a separate class, the usual marriage partners.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**qavú-* | be a person, live | Verb; "person" is \**qavú-ŋi* "one who lives" (?) |
-| \**sáva* | man | |
-| \**ŋuli* | woman | |
-| \**piru* | child | |
-| \**ásu* | father, father's brother | |
-| \**ikú* | mother, mother's sister | |
-| \**tama* | sibling, parallel cousin | |
-| \**nali* | cross-cousin; marriage partner | |
-| \**múri* | grandparent, elder | |
-| \**qiru* | head | |
-| \**liku* | eye | |
-| \**tuvi* | ear | |
-| \**ari* | hand; five | |
-| \**mávra* | foot | |
-| \**łaxu* | bone | |
-| \**ŋipa* | blood | |
-| \**ulvi-* | breathe | Noun "breath, soul" is \**ulvi-ŋi* |
-| \**máŋi-* | snow lies | Stative verb |
-| \**pułu-* | snow falls | Stative verb |
-| \**miru-* | snow drifts | Stative verb |
-| \**tavi-* | water stands frozen | Stative verb |
-| \**kurá-* | ice is clear and black | Stative verb |
-| \**sila-* | ice groans and cracks | Stative verb |
-| \**xiya-* | be cold | Stative verb |
-| \**tálu* | lake | |
-| \**sirva* | river | (?) |
-| \**qaŋa* | hill, rise | |
-| \**ilsa* | land, ground | (?) |
-| \**urá* | lichen; reindeer moss | |
-| \**múŋa* | berry | |
-| \**kivra* | wild reindeer | |
-| \**ruŋaq* | wolf | |
-| \**kasár* | fox | |
-| \**tirmu* | fish | |
-| \**kúru* | dog | |
-| \**pálaq* | sled | |
-| \**pitu* | spear | |
-| \**sálu* | hide tent | |
-| \**ikna* | fire | |
-| \**sukí* | sun | |
-| \**Muvla* | the great moon; a month | |
-| \**Músár* | the small moon | |
-| \**pásu* | star | (?) |
-| \**pirsa* | sky | |
-| \**xívu* | wind | |
-| \**ráni* | day | |
-| \**tíma* | night; the dark season | |
-| \**tuli-* | walk | Active |
-| \**aŋi-* | come | Active |
-| \**pakú-* | fall | Inactive |
-| \**sulu-* | lie down (active); collapse (inactive) | |
-| \**pivu-* | see | |
-| \**łamu-* | hear | |
-| \**qaru-* | know | |
-| \**kíła-* | say | |
-| \**muxa-* | eat | |
-| \**kílvi-* | drink | |
-| \**tuka-* | spear | |
-| \**saŋi-* | give | |
-| \**salvi-* | take | |
-| \**łaru-* | sleep | Inactive |
-| \**sumá-* | die | Inactive |
-| \**viŋa-* | sing | Active |
+| \**stɬ'us-* | be a person, live | Verb; "person" is \**stɬ'ús-tɬ'u* "one who lives" (?) |
+| \**t'aš* | man | |
+| \**tlúskli* | woman | |
+| \**k'ak* | child | |
+| \**nəsí* | father, father's brother | |
+| \**nyk* | mother, mother's sister | |
+| \**tuq'* | sibling, parallel cousin | |
+| \**qəxút* | cross-cousin; marriage partner | |
+| \**sɬítɬ'yi* | grandparent, elder | |
+| \**ša* | head | |
+| \**č'lanq* | eye | |
+| \**milskʷýč* | ear | |
+| \**sqittɬ'wáq* | hand; five | |
+| \**xwumə́ɬ* | foot | |
+| \**xuš* | bone | |
+| \**ɬuk'* | blood | |
+| \**šuč'-* | breathe | Noun "breath, soul" is \**šúč'-tɬ'u* |
+| \**lis-* | snow lies | Stative verb |
+| \**saxč'áq-* | snow falls | Stative verb |
+| \**ɬəqɬə́q-* | snow drifts | Stative verb |
+| \**xwak-* | water stands frozen | Stative verb |
+| \**qwək'lə́s-* | ice is clear and black | Stative verb |
+| \**kʷəč'-* | ice groans and cracks | Stative verb |
+| \**kyq'úy-* | be cold | Stative verb |
+| \**q'lyx* | lake | |
+| \**č'is* | river | (?) |
+| \**qlísčin* | hill, rise | |
+| \**lyq* | land, ground | (?) |
+| \**ɬuq* | lichen; reindeer moss | |
+| \**skyq'* | berry | |
+| \**iɬkímq* | wild reindeer | |
+| \**luč* | wolf | |
+| \**skʷə́q'tɬ'yk'* | fox | |
+| \**xlət'* | fish | |
+| \**č'lul* | dog | |
+| \**útɬ'was* | sled | |
+| \**ɬlusšús* | spear | |
+| \**qiq* | hide tent | |
+| \**klintɬ'yúš* | fire | |
+| \**q'ýqkʷix* | sun | |
+| \**Utɬýl* | the great moon; a month | |
+| \**Nəyt* | the small moon | |
+| \**šyiq'* | star | (?) |
+| \**lim* | sky | |
+| \**qyuq* | wind | |
+| \**ɬyt* | day | |
+| \**slaš* | night; the dark season | |
+| \**č'i-* | walk | Active |
+| \**qlun-* | come | Active |
+| \**nin-* | fall | Inactive |
+| \**kyit-* | lie down (active); collapse (inactive) | |
+| \**tɬ'iq'-* | see | |
+| \**t'yuksyút'-* | hear | |
+| \**niš-* | know | |
+| \**lík'i-* | say | |
+| \**suqú-* | eat | |
+| \**kʷlət'-* | drink | |
+| \**yəɬ-* | spear | |
+| \**skiwú-* | give | |
+| \**či-* | take | |
+| \**aq'-* | sleep | Inactive |
+| \**slíqul-* | die | Inactive |
+| \**sa-* | sing | Active |
 
-**Loans.** The proto-language has no loans that can be identified. Its daughters took farm and trade words from [[langfam-461n-0234e|Family 1]] once its farmers reached the southern tundra: \**xēs* "salt" became *xísi* in all five branches, and \**kʰaš* "grain" *kási*. Branches 111.2 and 111.3, beside the Lamhankhē of [[langfam-486n-0245e|Family 22]], took \**rêna* "net" as *réna* and \**lûva* "dugout boat" as *lúva*.
+**Loans.** The proto-language has no loans that can be identified. Its daughters took farm and trade words from [[langfam-461n-0234e|Family 1]] once its farmers reached the southern tundra: \**xēs* "salt" became *xis* in all five branches, and \**kʰoš* "grain" *k'uš*, since the farmers' puff of breath was heard as a pop. Branches 111.2 and 111.3, beside the Lamhankhē of [[langfam-486n-0245e|Family 22]], took \**rêna* "net" as *línə* and \**lûva* "dugout boat" as *lúwə*.
 
 ### In the daughters
 
 - **Branch 111.1** (about 135,000 speakers, around 65°N 29°E, inland tundra) is the most conservative in its suffixes and keeps over 250 of them. It has lost the inactive person set, so "I fell" and "I walked" now take the same endings: the family's active–stative system survives here only in the case endings.
 - **Branch 111.2** (about 126,000, around 68.5°N 29°E, the coldest and driest tundra) has added new snow suffixes for the sea of its northern coast and keeps the snow greeting in full.
-- **Branch 111.3** (about 40,000, around 64°N 23°E, with patches of glacier) shortened its words: suffixes fused in pairs, and the language now looks fusional. Its speakers say that the old long words "freeze in the mouth".
-- **Branches 111.4** (about 23,000, around 67°N 32°E, about 400 m) and **111.5** (about 16,000, around 66°N 33°E, about 550 m) live in higher, snowier country. Both turned *ł* into *s* and *g* into *r*, so that they sound softer than the rest. In 111.5 a few snow verbs have finally become nouns.
+- **Branch 111.3** (about 40,000, around 64°N 23°E, with patches of glacier) shortened its words: suffixes fused in pairs, and the language now looks fusional. Its accent is always on the first syllable. Its speakers say that the old long words "freeze in the mouth".
+- **Branches 111.4** (about 23,000, around 67°N 32°E, about 400 m) and **111.5** (about 16,000, around 66°N 33°E, about 550 m) live in higher, snowier country. Both turned *ɬ* into *s* and made the ejectives plain, so that they sound softer than the rest. In 111.5 a few snow verbs have finally become nouns.

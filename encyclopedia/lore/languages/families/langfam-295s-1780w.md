@@ -110,7 +110,7 @@ This language has no known relatives. It is one of three unrelated languages on 
 | \**çuse-* | marry | |
 | \**gok-* | refuse | Said only in the relay mood |
 
-**Loans.** The only certain loan is the canoe: \**rotar* matches Pre-184 \**roțo* and Pre-191 \**lô*, and no one can say which island lent it. The three islands also share the custom of the go-between, but only Pre-163 made it grammar.
+**Loans.** The only certain loan is the canoe: \**rotar* matches Pre-184 \**rótso* and Pre-191 \**lô*, and no one can say which island lent it. The three islands also share the custom of the go-between, but only Pre-163 made it grammar.
 
 ### Today
 

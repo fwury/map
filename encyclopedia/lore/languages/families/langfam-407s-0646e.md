@@ -32,35 +32,38 @@ Family 213 (southwest Ēkudō island relics) is one of the old families of human
 
 ## The proto-language
 
-Family 213 is spoken by two small peoples on the polar coasts, near 82°S and 77°S, where the sun stays below the horizon for months in winter and above it for months in summer. It is a very old family, and its reconstruction is thin. Since day and night mean little there, its speakers count time in sleeps. Reconstructed forms carry an asterisk, doubtful ones (?).
+Family 213 is now spoken by two small peoples on the polar coasts, near 82°S and 77°S, but its homeland lies far to the north, around 41°S, on a cool, wet and windy coast where day and night follow each other all year round. It is a very old family, and its reconstruction is thin. Its first speakers fished and hunted seals by the tides, at noon or at midnight as the water allowed, and slept when the work was done. They counted time in sleeps, not in days. The habit suited the polar coasts, where the sun does not rise for months in winter, and both branches have kept it. Reconstructed forms carry an asterisk, doubtful ones (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more; the family's homeland is given as around 41°S 65°E, but both branches now live far to the south |
-| Homeland | polar desert and ice on a coast with almost no snowfall; fishing, sealing and gathering on the shore |
-| Typology | isolating; active–stative; subject–verb–object |
+| Homeland | a cool temperate coast with rain in every season, strong winds, and frost and some snow in winter; fishing, sealing and gathering on the shore |
+| Typology | isolating and tonal; active–stative; subject–verb–object |
 | Signature | time counted in sleeps, not days |
 | Neighbours then | unknown |
 
 ### Sounds
 
-- **Consonants:** *p t k*, the fricatives *ɸ* (/ɸ/, a bilabial f), *s*, *ɣ* (/ɣ/), *h*, *m n ŋ*, *l*: eleven.
-- **Vowels:** *a e i o u*.
-- **Syllables:** every root is one closed or open syllable: \**ɸut* "seal", \**ŋo* "sleep".
+- **Consonants:** the stops *p t k*; the fricatives *f s x* (*x* as in Scottish *loch*) and their voiced partners *v z ɣ* (*ɣ* is a voiced *x*); *m n l r w y*. There are fifteen. The voice contrast is found only in the fricatives: there is no *b d g*.
+- **Vowels:** *a e ə i ɨ o u*. *ə* is the vowel at the start of *about*, and *ɨ* is said with the tongue between *i* and *u*. Romanian has the same seven vowels.
+- **Syllables:** a vowel, with or without one consonant before and after it: \**ór* "see", \**zɨf* "sleep", \**fə́fmúm* "fish". The voiced *v* and *z* never close a syllable.
+- **Tones:** every syllable is high (marked with an acute, *á*) or low (unmarked). The tone alone separates \**wú* "I" from \**wu* "ice".
+- **Lowering consonants.** *v z ɣ* pull the voice down. A high tone after one of them starts low and rises, so \**zép* "snow" was said with a rise, while \**tú* "this waking" was level. The voiced fricatives do the same in Zulu.
+- **Voicing in contact.** A voiceless fricative at the end of a syllable is voiced before a voiced one: \**zɨfzɨf* "two sleeps ago" was said [zɨvzɨf].
 
 ### Grammar
 
-Words do not change; order is subject–verb–object. **Pronouns** have two forms: an active one for subjects who act (\**mat* I, \**ɸu* you, \**ta* he or she) and a stative one for subjects to whom things happen, and for objects (\**ŋos* me, \**suŋ* you, \**lo* him, her).
+Words do not change; order is subject–verb–object. **Pronouns** have two forms: an active one for subjects who act (\**wú* I, \**mə́t* you, \**nó* he or she) and a stative one for subjects to whom things happen, and for objects (\**lə́x* me, \**yú* you, \**mó* him, her).
 
 **Time in sleeps.** There is no word for a day. Time is counted in sleeps, and a particle before the verb places an act:
 
 | Particle | When |
 |---|---|
-| \**nu* | this waking, since one last slept |
-| \**ŋo* | one sleep ago |
-| \**ŋoŋo* | two sleeps ago |
-| \**ŋolas* | many sleeps ago |
-| \**ke ŋo*, \**ke ŋoŋo* | after one sleep, after two |
+| \**tú* | this waking, since one last slept |
+| \**zɨf* | one sleep ago |
+| \**zɨfzɨf* | two sleeps ago |
+| \**zɨfnilur* | many sleeps ago (\**nilur* "many") |
+| \**ké zɨf*, \**ké zɨfzɨf* | after one sleep, after two |
 
 A "sleep" is one person's sleep, so two people may count differently, and a journey is measured in "the sleeps of the slowest walker".
 
@@ -68,48 +71,49 @@ A "sleep" is one person's sleep, so two people may count differently, and a jour
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Mat ŋo ŋik ɸut.* | 1SG.ACT one.sleep.ago kill seal | I killed a seal one sleep ago. |
-| \**Ŋos nu kas.* | 1SG.STAT this.waking be.cold | I am cold (now). |
+| \**Wú zɨf kimút lɨ́tɨ́r.* | 1SG.ACT one.sleep.ago kill seal | I killed a seal one sleep ago. |
+| \**Lə́x tú fəs.* | 1SG.STAT this.waking be.cold | I am cold (now). |
 
 ### Speech and use
 
 - **Never wake a sleeper.** Waking someone steals their time; it is done only for danger or death.
-- **Greeting** after a journey: \**Ŋo his?* "How many sleeps?"
+- **Greeting** after a journey: \**Zɨf tapé?* "How many sleeps?"
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**nas* | person | |
-| \**ɣot* | man | |
-| \**les* | woman | |
-| \**mi* | child | |
-| \**ŋo* | sleep; one sleep ago | |
-| \**siŋ* | waking | |
-| \**ɸut* | seal | |
-| \**muk* | fish | |
-| \**kat* | ice | |
-| \**ŋit* | snow | |
-| \**ɸat* | wind | |
-| \**hiŋ* | sun; the light season | |
-| \**ŋok* | the long dark | |
-| \**Saŋ* | the great moon; a month | |
-| \**Lok* | the small moon | Its tides mark the dark season |
-| \**ŋus* | blubber | |
-| \**hat* | skin tent | |
-| \**kut* | knife | |
-| \**ɣit* | ghost | |
-| \**si* | go | |
-| \**ŋeŋ* | come | |
-| \**kiŋ* | see | |
-| \**tok* | eat | |
-| \**ŋik* | kill | |
-| \**kas* | be cold | |
-| \**his* | how many | |
+| \**wopán* | person | |
+| \**tol* | man | |
+| \**rezo* | woman | |
+| \**miɣə* | child | |
+| \**zɨf* | sleep; one sleep ago | |
+| \**fəwá* | waking | |
+| \**nilur* | many | |
+| \**lɨ́tɨ́r* | seal | |
+| \**fə́fmúm* | fish | |
+| \**wu* | ice | On ponds and streams in the homeland; sea ice in both branches |
+| \**zép* | snow | |
+| \**kɨ́ɣ* | wind | |
+| \**mə́sáf* | sun; the light season | At first the summer half of the year |
+| \**aɣópú* | the long dark | At first the winter, when nights are long; the polar night in both branches |
+| \**Tɨ́* | the great moon; a month | |
+| \**Vorúk* | the small moon | Its tides mark the dark season |
+| \**ovə́tə́t* | blubber | |
+| \**xispú* | skin tent | |
+| \**pəɣa* | knife | |
+| \**múkla* | ghost | |
+| \**serɨs* | go | |
+| \**letu* | come | |
+| \**ór* | see | |
+| \**ɣilu* | eat | |
+| \**kimút* | kill | |
+| \**fəs* | be cold | |
+| \**tapé* | how many | |
 
-**Loans.** None can be shown in the proto. Branch 213.2 took *net* (shore) from [[langfam-392s-0811e|Family 6]] \**néti*, through seafarers.
+**Loans.** None can be shown in the proto. Branch 213.2 took *nét* (shore) from [[langfam-392s-0811e|Family 6]] \**néti*, through seafarers.
 
 ### In the daughters
 
-- **Branch 213.1** (about 2,600, around 82°S 11°W, polar desert on the coast) is among the southernmost peoples of the world. It added "half a sleep" for a nap, used to count hours on the trail.
+- **Branch 213.1** (about 2,600, around 82°S 11°W, polar desert on the coast) is among the southernmost peoples of the world. It added "half a sleep" for a nap, used to count hours on the trail. It lost the voiced fricatives but kept their mark on the tones, so "snow" is now *sěp*, with a rise.
 - **Branch 213.2** (about 470, around 77°S 34°E, on the ice, fishing) began to count light-season time by the sun's height, and keeps sleep counting for the dark.

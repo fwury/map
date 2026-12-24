@@ -38,13 +38,29 @@ The ancestor of the family's two tiny branches is reconstructed from the speech 
 |---|---|
 | Spoken | 9,000 years ago or more, around 10°N 147°E |
 | Homeland | hot, wet lowland rainforest; foraging |
-| Typology | fusional; active–stative; verb–object–subject |
+| Typology | fusional; active–stative; verb–object–subject; tonal |
 | Signature | verbal number: many verbs have separate roots for one, a few and many actors |
 | Neighbours then | the ancestors of the isolate 126; much later the farmers of [[langfam-434n-1542e|Family 3]] (branch 3.5) |
 
 ### Sounds
 
-Fourteen consonants: *p t k*, *b d g*, *s h*, *m n ñ* (as in Spanish *año*), *l*, *w y*. Five vowels: *a e i o* and *ʉ*, a *u* said with the tongue forward, as in Swedish. Syllables are CV or CVN.
+**Consonants.** Seventeen. The unusual ones are the **retroflex** set *ʈ ɳ ʂ ɭ*, made like *t n s l* but with the tip of the tongue curled back against the roof of the mouth, as in the languages of India. There are no voiced stops and no *h*.
+
+| | Labial | Alveolar | Retroflex | Palatal | Velar |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**ʈ* | \**c* | \**k* |
+| Fricative | | \**s* | \**ʂ* | | |
+| Nasal | \**m* | \**n* | \**ɳ* | \**ñ* | \**ŋ* |
+| Liquid | | \**l*, \**r* | \**ɭ* | | |
+| Glide | \**w* | | | \**y* | |
+
+*c* is a hard *ty* sound, *ñ* is the *ny* of *canyon*, and *ŋ* the *ng* of *sing*.
+
+**Vowels.** Seven: *i ɨ u e ə o a*. *ɨ* is said between *i* and *u*, and *ə* is the weak vowel at the start of *about*.
+
+**Tones.** Each syllable is high (*á*), mid (*ā*) or low (*à*), and the voice does not glide within it. A mid tone right after a low one in the same word sinks to low, so the ending \**-nī* "I (acting)" has two forms: it keeps its mid tone in \**pén-nī* "I killed a few", but \**rə̀-nī* "I eat" is said [rə̀nì]. In roots this does not happen: \**mìʂū* "go (a few)" keeps its rise.
+
+**Syllables** are a vowel, with or without one consonant before it, and may close only in *m* or *n*. A final *n* takes the place of the next consonant, even across words: in \**ɳīyə́n ʈān* "the people went" the tongue is already curled back for the *ʈ*, and the *n* is said [ɳ]. Final *m* never changes.
 
 ### Grammar
 
@@ -52,44 +68,44 @@ Fourteen consonants: *p t k*, *b d g*, *s h*, *m n ñ* (as in Spanish *año*), *
 
 | | One | A few (2–4) | Many |
 |---|---|---|---|
-| go | \**sobe* | \**hʉli* | \**dañe* |
-| sit | \**kito* | \**mʉna* | \**bola* |
-| die | \**tʉpa* | \**nʉdo* | \**weya* |
-| kill | \**pago* | \**lisʉ* | \**gamʉ* |
+| go | \**kú* | \**mìʂū* | \**ɳīyə́n* |
+| sit | \**tí* | \**ʂɨ́mì* | \**tɨ́n* |
+| die | \**cá* | \**pɨ̀* | \**kɨ̄mó* |
+| kill | \**wɨ́* | \**pén* | \**nə̀wē* |
 
-Nouns have no plural, so the verb is often the only sign of number. Person endings, fused with the verb, mark agents and undergoers apart (**active–stative**): \**-ni* "I (acting)", \**-mʉ* "I (undergoing)". The verb comes first, then the object, then the subject.
+Nouns have no plural, so the verb is often the only sign of number. Person endings, fused with the verb, mark agents and undergoers apart (**active–stative**): \**-nī* "I (acting)", \**-mám* "I (undergoing)". The verb comes first, then the object, then the subject.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Dañe semo.* | go.MANY people | The people (many of them) went. |
-| \**Lisʉ-ni kʉba.* | kill.FEW-1SG.ACT pig | I killed a few pigs. |
+| \**ɳīyə́n ʈān.* | go.MANY people | The people (many of them) went. |
+| \**Pén-nī cū.* | kill.FEW-1SG.ACT pig | I killed a few pigs. |
 
 ### Speech and use
 
-It is rude to say of a group of guests that they "go" with \**dañe*, the many-root: it counts them as a crowd. Hosts use \**hʉli*, the few-root, for any number of guests, and this is still done in both branches.
+It is rude to say of a group of guests that they "go" with \**ɳīyə́n*, the many-root: it counts them as a crowd. Hosts use \**mìʂū*, the few-root, for any number of guests, and this is still done in both branches.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**semo* | person, people |
-| \**kʉba* | pig |
-| \**lane* | forest |
-| \**ñopi* | water |
-| \**doko* | fire |
-| \**bisa* | yam |
-| \**wʉte* | ghost |
-| \**pañe* | head |
-| \**tʉmo* | hand |
-| \**niga* | blood |
-| \**hosa* | sun; day |
-| \**Belo* | the great moon; a month |
-| \**Kʉwi* | the small moon |
-| \**ñoke* | eat |
-| \**lose* | see |
-| \**dobi* | say |
+| \**ʈān* | person, people |
+| \**cū* | pig |
+| \**ʂōʈì* | forest |
+| \**èwɨ̄* | water |
+| \**sɨ̀mɳēm* | fire |
+| \**rə́n* | yam |
+| \**cé* | ghost |
+| \**rīn* | head |
+| \**yìtá* | hand |
+| \**wèrɨ̀* | blood |
+| \**pɨ́m* | sun; day |
+| \**Áʂìm* | the great moon; a month |
+| \**Wárū* | the small moon |
+| \**rə̀* | eat |
+| \**wīmím* | see |
+| \**ŋə̀* | say |
 
 ### In the daughters
 

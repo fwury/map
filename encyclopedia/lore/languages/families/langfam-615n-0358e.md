@@ -43,73 +43,72 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold coasts
 |---|---|
 | Spoken | 9,000 years ago or more, around 61°N 36°E |
 | Homeland | cold, rocky coasts and skerries beside conifer forest; fishing and hunting squid at sea, resting, birthing and trading on shore |
-| Typology | agglutinative, suffixing; tripartite alignment; subject–object–verb |
+| Typology | agglutinative, suffixing; tripartite alignment; subject–object–verb; tonal |
 | Signature | pelt persons: every person form says whether the person is in the pelt (sea form), out of it (land form), or bereft of it |
 | Neighbours then | unknown: the human peoples of these coasts 9,000 years ago spoke languages now lost. The great families of the region today are all younger |
 
 ### Sounds
 
-On land the Hemgawi speak with a mouth much like a human one. In the sea, as seals, they cannot open their mouths or nostrils under water, and call with the mouth shut, humming and trilling in the throat. The proto-language carries both.
+On land the Hemgawi speak with a mouth much like a human one. In the sea, as seals, they cannot open their mouths or nostrils under water, and can only hum with the mouth shut. The proto-language is made so that a hum is enough: much of what it has to say is in the tune.
 
-**Consonants.** Sixteen. *ʀ* is a trill at the uvula, the gargled *r* of the sea calls; there is no tongue-tip *r*. *q* is a *k* made at the uvula.
+**Consonants.** Sixteen. *q* and *ɢ* are a *k* and a *g* made at the uvula, at the very back of the mouth; *χ* is a scrape at the same place, and *x* the *ch* of "loch". *ɬ* is a voiceless *l*. *ɢ* is the only voiced stop.
 
-| | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
-|---|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | \**q* | |
-| Voiced stop | \**b* | \**d* | | \**g* | | |
-| Nasal | \**m* | \**n* | | \**ŋ* | | |
-| Fricative | | \**s* | | | | \**h* |
-| Trill | | | | | \**ʀ* | |
-| Liquid and glide | \**w* | \**l* | \**y* | | | |
+| | Labial | Alveolar | Palatal | Velar | Uvular |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | \**q*, \**ɢ* |
+| Affricate | | \**ts* | | | |
+| Fricative | | \**s*, \**ɬ* | | \**x* | \**χ* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid and glide | \**w* | \**l*, \**r* | \**y* | | |
 
-**Hums.** The nasals can stand as syllables by themselves, held long, with no vowel: *mm*, *nn*, *ŋŋ*. These are the sounds of the closed mouth, and in the proto-language they are endings and whole words: \**oŋŋu* (night) has two syllables, *o* and *ŋŋu*; the in-pelt endings (below) are hums alone.
+**Vowels.** Four: *a i u* and the neutral *ə* (the *a* of "sofa"), which may be stressed and carry a tone like the rest.
 
-**Vowels.** Five, *a e i o u*, short or long; long vowels are written double: \**olla* (sea), \**seelo* (shore).
+**Tones.** Every syllable is **high**, marked with an acute, or **low**, left unmarked. Tone separates words that are otherwise the same: \**kiká* is "boat" and \**kika* is "whale", and a colony has several stories about people who mixed them up. Tone also carries grammar, as the pelt persons below show.
 
-**The sea form.** Under water a sentence is said with the mouth shut: vowels become hums, stops vanish, and only nasals, the trill and length remain. The sea form is understood because words were shaped for it: most roots contain a nasal or *ʀ*, and long vowels are common. Sea calls carry far under water, and the family's words for currents and shoals are as old as anything in it.
+**The sea form.** Under water a sentence is hummed with the mouth shut. The consonants and vowels are gone, and what remains is the tune: the highs and lows, the length of each syllable, and a catch in the throat where a stop would close it. \**Xə́p-syú-mú* "dived" is three high hums, the first cut short. Some human peoples do the same with a whistle, where a tone language is spoken across mountain valleys. The sea form is understood because the talk of the sea is narrow and its words well known, and because the hearer usually knows what the caller can see. Sea calls carry far under water, and the family's words for currents and shoals are as old as anything in it.
 
-**Syllables and stress.** (C)V, (C)VV and (C)VC; long consonants are frequent between vowels (\**sokka*, \**olla*). Stress falls on the first syllable.
+**Syllables.** A vowel, with one consonant before it or two if the second is *l r w* or *y* (\**prán* "land-dweller"), and at most one consonant after it. *ts* never closes a syllable. A run of high tones is held level; a high after a low starts a step lower than the high before it, so a long sentence sinks from beginning to end.
 
 ### Nouns
 
-Nouns take a plural \**-ʀu* and then a case. The case system is **tripartite**: the one who acts on something, the one acted on, and the subject of a verb with no object each have their own form.
+Nouns take a plural \**-ɬu* and then a case. The case system is **tripartite**: the one who acts on something, the one acted on, and the subject of a verb with no object each have their own form.
 
 | Case | Ending | Use |
 |---|---|---|
-| Subject (no object) | -∅ | \**Ʀuuna soop-ki-ŋŋ* "The person dived" |
-| Agent | \**-ka* | the one who acts on something |
-| Object | \**-nu* | the one acted on |
-| Place | \**-sa* | at, in |
-| Toward | \**-ʀa* | to, seaward |
-| From | \**-mi* | from |
+| Subject (no object) | -∅ | \**Pluɢuq xə́p-syú-mú* "The person dived" |
+| Agent | \**-xak* | the one who acts on something |
+| Object | \**-pu* | the one acted on |
+| Place | \**-qá* | at, in |
+| Toward | \**-rá* | to, seaward |
+| From | \**-lə* | from |
 
-Space is reckoned by the sea: \**-ʀa* with \**olla* (sea) means "out", and the common directions are seaward, landward, with the current and against it.
+Space is reckoned by the sea: \**-rá* with \**sirə́qíɢ* (sea) means "out", and the common directions are seaward, landward, with the current and against it.
 
 ### Verbs
 
-The verb comes last: root (with a helping *i* if it ends in two consonants: \**ledd-i-ki-ma* "I gave"), then tense (\**-ki* past, \**-lo* future, none for present), then the person ending of the subject or agent.
+The verb comes last: root, then tense (\**-syú* past, \**-twú* future, none for present), then the person ending of the subject or agent: \**xispə́-syú-yə* "I gave".
 
 | | In the pelt | Out of the pelt | Bereft |
 |---|---|---|---|
-| I | \**-mm* | \**-ma* | \**-maaʀ* |
-| you | \**-nn* | \**-na* | \**-naaʀ* |
-| he, she, it | \**-ŋŋ* | \**-a* | \**-aaʀ* |
+| I | \**-mə́* | \**-yə* | \**-mə* |
+| you | \**-mí* | \**-χi* | \**-mi* |
+| he, she, it | \**-mú* | \**-wa* | \**-mu* |
 
-A plural subject adds \**-tu*. Negation is \**ee* before the verb.
+A plural subject adds \**-yu*. Negation is \**ə́ɬ* before the verb.
 
 ### Pelt persons
 
 The family's signature is that **a person is in the pelt or out of it**, and grammar must say which.
 
-- **In the pelt**: the sea form. The endings are hums, the sound of the closed mouth, and scholars think they began as the sea forms of the pronouns.
-- **Out of the pelt**: the land form, standing on two legs. Humans and every other people without a pelt always take these endings.
-- **Bereft**: one whose pelt has been taken. The endings are long and end in the trill, and they are the endings of the laments for those kept on land by pelt thieves.
+- **In the pelt**: the sea form. The endings all begin with *m*, the sound of the closed mouth, and all are high, which is the pitch that carries best under water.
+- **Out of the pelt**: the land form, standing on two legs. The endings need an open mouth. Humans and every other people without a pelt always take these.
+- **Bereft**: one whose pelt has been taken. The endings are those of the pelt with the high tone gone, and the low tone runs back through the whole verb, so that every syllable of it is low: \**xə́p-syú-mú* "dived, in the pelt", but \**xəp-syu-mu* "dived, bereft". Nothing but the tune tells them apart, and hummed under water the bereft form is one flat note. It is the form of the laments for those kept on land by pelt thieves.
 
-The pelt is the self. Possession uses the same endings, so \**sokka-mm* is "my pelt", in the in-pelt form even when the pelt is lying on the shore and nobody is in it, while \**kalle-ma* is "my boat". A pelt is never "owned" in the way of a boat.
+The pelt is the self. Possession uses the same endings, so \**awə-mə́* is "my pelt", in the in-pelt form even when the pelt is lying on the shore and nobody is in it, while \**kiká-yə* is "my boat". A pelt is never "owned" in the way of a boat.
 
 ### Pronouns
 
-The independent pronouns are the endings with a carrier syllable \**a-*: \**amm* (I, in the pelt), \**ama* (I, on land), \**amaaʀ* (I, bereft); \**ann*, \**ana*, \**anaaʀ* (you); \**aŋŋ*, \**aya*, \**ayaaʀ* (he, she, with *y* between the vowels). They are used for emphasis.
+The independent pronouns are the endings with a carrier syllable \**a-*: \**amə́* (I, in the pelt), \**ayə* (I, on land), \**amə* (I, bereft); \**amí*, \**aχi*, \**ami* (you); \**amú*, \**awa*, \**amu* (he, she). They are used for emphasis.
 
 ### Word order
 
@@ -119,17 +118,17 @@ Subject, object, verb. The case endings make the order free in songs. Possessors
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ʀuuna soop-ki-ŋŋ.* | person dive-PST-3.INPELT | The person dived. |
-| \**Taalo-ka sokka-nu niiʀ-ki-a.* | land.dweller-AGT pelt-OBJ steal-PST-3.LAND | The fisherman stole the pelt. |
-| \**Olla-ʀa ee kee-maaʀ.* | sea-TOWARD NEG go-1SG.BEREFT | I cannot go to the sea (for my pelt is taken). |
-| \**Iʀa-nu kaap-ki-na?* | fish-OBJ eat-PST-2SG.LAND | Did you eat the fish (on land)? |
-| \**Sokka-mm seelo-sa aa-ŋŋ.* | pelt-1SG.INPELT shore-LOC be-3.INPELT | My pelt lies on the shore. |
+| \**Pluɢuq xə́p-syú-mú.* | person dive-PST-3.INPELT | The person dived. |
+| \**Prán-xak awə-pu yamət-syú-wa.* | land.dweller-AGT pelt-OBJ steal-PST-3.LAND | The fisherman stole the pelt. |
+| \**Sirə́qíɢ-rá ə́ɬ krur-mə.* | sea-TOWARD NEG go.BEREFT-1SG.BEREFT | I cannot go to the sea (for my pelt is taken). |
+| \**Naxá-pu súɢə-syú-χi?* | fish-OBJ eat-PST-2SG.LAND | Did you eat the fish (on land)? |
+| \**Awə-mə́ náwíɬ-qá tánúɢ-mú.* | pelt-1SG.INPELT shore-LOC be-3.INPELT | My pelt lies on the shore. |
 
 ### Speech and use
 
-- **Greeting at the haul-out.** One who comes ashore is greeted \**Teeʀ-ki-nn?* "Have you hauled out (in the pelt)?", and answers in the form they are in. Changing form during a conversation is announced, so that the endings can change with it.
+- **Greeting at the haul-out.** One who comes ashore is greeted \**Χə-syú-mí?* "Have you hauled out (in the pelt)?", and answers in the form they are in. Changing form during a conversation is announced, so that the endings can change with it.
 - **Never ask where a pelt is.** The question that pelt thieves ask is the one question that may not be put, and the language has no polite form of it.
-- **The bereft endings are not used lightly.** To speak of a living person in the bereft form, without cause, wishes the worst crime on them. In laments they are sung, often by the whole colony, for those taken.
+- **The bereft endings are not used lightly.** To speak of a living person in the bereft form, without cause, wishes the worst crime on them. In laments they are sung, often by the whole colony, on one low note, for those taken.
 - **The drowned.** Drowned humans are spoken of with in-pelt endings: in Hemgawi belief the sea has given them a pelt, and the colony keeps watch over them. The fishermen's tradition that the seal people guard the drowned comes from this.
 - **Advice to fishermen** is given in the land form, slowly, with the sea word for the current or shoal said in its sea form, hummed, which is held to make it reliable.
 
@@ -137,92 +136,92 @@ Subject, object, verb. The case endings make the order free in songs. Possessors
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ʀuuna* | person (of the seal people) | |
-| \**taalo* | land-dweller; human | "One who stays on land" |
-| \**sokka* | pelt; self | |
-| \**liipe* | the bare skin of the land form | |
-| \**aŋko* | man | |
-| \**neeʀa* | woman | |
-| \**tuu* | pup, child | |
-| \**eŋŋa* | mother | |
-| \**okke* | father | |
-| \**ʀiiku* | sibling | |
-| \**nille* | spouse | |
-| \**uʀʀo* | elder | |
-| \**sullo* | colony; the rock where one was born | |
-| \**ŋaawe* | head | |
-| \**neeli* | eye | |
-| \**ŋuʀu* | mouth | |
-| \**tissu* | nostril | |
-| \**laapo* | hand; fore-flipper; five | One word in both forms |
-| \**seeʀi* | foot; hind flipper | |
-| \**loʀʀi* | bone | |
-| \**ʀemmi* | blood | |
-| \**puulu* | fat, blubber | |
-| \**hiiwa* | breath | |
-| \**siiki* | whisker | |
-| \**olla* | sea | |
-| \**kuuʀe* | wave | |
-| \**lommo* | swell | |
-| \**tiiwe* | current | |
-| \**leeki* | tide | |
-| \**doona* | the deep | |
-| \**kaʀʀi* | skerry | |
-| \**seelo* | shore | |
-| \**hoŋŋo* | sea cave | |
-| \**giiʀi* | sea ice | |
-| \**ʀaaŋki* | storm | |
-| \**muuli* | fog | |
-| \**suwi* | wind | |
-| \**iʀa* | fish | Plural \**iʀaʀu*, "a shoal" |
-| \**nissa* | herring | |
-| \**pelli* | squid | |
-| \**ʀoŋŋa* | whale | |
-| \**kiikka* | gull | |
-| \**kalle* | boat | |
-| \**laaki* | net | |
-| \**aawe* | sun | |
-| \**tunna* | the great moon; a month | |
-| \**hooʀi* | the small moon | Its tides decide the hunt |
-| \**hiikku* | star | |
-| \**ŋiila* | day | |
-| \**oŋŋu* | night | |
-| \**keeda* | year | |
-| \**hoolu* | winter | |
-| \**soŋŋe* | the drowned | |
-| \**aa-* | be | |
-| \**luup-* | swim | |
-| \**soop-* | dive | |
-| \**teeʀ-* | haul out, come ashore | |
-| \**kee-* | go | |
-| \**noo-* | come | |
-| \**ilt-* | see | |
-| \**ʀuum-* | hear | |
-| \**sekk-* | know | |
-| \**ŋaa-* | say | |
-| \**ommo-* | sing | |
-| \**kaap-* | eat | |
-| \**pild-* | hunt fish | |
-| \**ledd-* | give | |
-| \**hokk-* | take | |
-| \**niiʀ-* | steal | |
-| \**sokk-* | put on the pelt | From \**sokka* |
-| \**liip-* | take off the pelt | From \**liipe* |
-| \**nuuʀ-* | sleep | |
-| \**kaat-* | die | |
-| \**puup-* | give birth | |
-| \**ʀii* | one | |
-| \**tolle* | two | |
-| \**naakki* | three | |
-| \**hukku* | four | |
+| \**pluɢuq* | person (of the seal people) | |
+| \**prán* | land-dweller; human | "One who stays on land" |
+| \**awə* | pelt; self | |
+| \**tlúχwa* | the bare skin of the land form | |
+| \**tsraqap* | man | |
+| \**χəyúlí* | woman | |
+| \**qyəwam* | pup, child | |
+| \**siɢ* | mother | |
+| \**yál* | father | |
+| \**kíq* | sibling | |
+| \**xáqə́x* | spouse | |
+| \**ɬríqráx* | elder | |
+| \**níxwuy* | colony; the rock where one was born | |
+| \**wam* | head | |
+| \**tsipwúm* | eye | |
+| \**χilí* | mouth | |
+| \**lítsár* | nostril | |
+| \**χaɢlúɢ* | hand; fore-flipper; five | One word in both forms |
+| \**piχí* | foot; hind flipper | |
+| \**syáx* | bone | |
+| \**yuɢap* | blood | |
+| \**qipəy* | fat, blubber | |
+| \**rəɢut* | breath | |
+| \**asín* | whisker | |
+| \**sirə́qíɢ* | sea | |
+| \**yáp* | wave | |
+| \**tsláx* | swell | |
+| \**prix* | current | |
+| \**tsəɬə* | tide | |
+| \**wəχyí* | the deep | |
+| \**utslúx* | skerry | |
+| \**náwíɬ* | shore | |
+| \**milə́ɢ* | sea cave | |
+| \**winín* | sea ice | |
+| \**qláməy* | storm | |
+| \**wáqúx* | fog | |
+| \**prəs* | wind | |
+| \**naxá* | fish | Plural \**naxá-ɬu*, "a shoal" |
+| \**yəqɬúk* | herring | |
+| \**nərúyis* | squid | |
+| \**kika* | whale | |
+| \**kamiyyup* | gull | |
+| \**kiká* | boat | High at the end; compare \**kika* "whale" |
+| \**pə́kwán* | net | |
+| \**wálə́* | sun | |
+| \**ɢáy* | the great moon; a month | |
+| \**núpriχ* | the small moon | Its tides decide the hunt |
+| \**wúχ* | star | |
+| \**tsurúx* | day | |
+| \**ɢumán* | night | |
+| \**krí* | year | |
+| \**ríxiq* | winter | |
+| \**páqɬuɬ* | the drowned | |
+| \**tánúɢ-* | be | |
+| \**χluɬá-* | swim | |
+| \**xə́p-* | dive | |
+| \**χə-* | haul out, come ashore | |
+| \**krúr-* | go | |
+| \**ɢámus-* | come | |
+| \**lə́ɢyú-* | see | |
+| \**əkpyəsú-* | hear | |
+| \**náyáχ-* | know | |
+| \**χúrlityíl-* | say | |
+| \**músír-* | sing | |
+| \**súɢə-* | eat | |
+| \**tswə-* | hunt fish | |
+| \**xispə́-* | give | |
+| \**númutwuy-* | take | |
+| \**yamət-* | steal | |
+| \**awəɬri-* | put on the pelt | From \**awə* |
+| \**tlúχwaɬri-* | take off the pelt | From \**tlúχwa* |
+| \**mə́ɬyə́-* | sleep | |
+| \**təm-* | die | |
+| \**ək-* | give birth | |
+| \**xáysá* | one | |
+| \**tswə́ɢkir* | two | |
+| \**mipyíqup* | three | |
+| \**puy* | four | |
 
-**Loans.** No loans can be traced in the proto-language. The western daughters took words from the Lamhankhē of [[langfam-486n-0245e|Family 22]], such as \**rêna* (net), which became *ʀeena* in Branch 66.2 beside the inherited \**laaki*, and was kept for the nets of humans.
+**Loans.** No loans can be traced in the proto-language. The western daughters took words from the Lamhankhē of [[langfam-486n-0245e|Family 22]], such as \**rêna* (net), which became *rína* in Branch 66.2 beside the inherited \**pə́kwán*, and was kept for the nets of humans.
 
 ### In the daughters
 
-- **Branch 66.1** (about 696,000 speakers, around 55°N 165°E, at the far eastern end of the coast) descends from the eastern swimmers. It lost the bereft endings in everyday use, keeping them only in the old laments, and made the in-pelt hums into a full set of underwater words.
+- **Branch 66.1** (about 696,000 speakers, around 55°N 165°E, at the far eastern end of the coast) descends from the eastern swimmers. It lost the bereft endings in everyday use, keeping them only in the old laments, and made the hummed tunes of the commonest words into a full set of underwater signals.
 - **Branch 66.2** (about 695,000, around 60°N 31°E, near the homeland) is the most conservative, and the one that best keeps the tripartite cases. It lives beside many human fishing towns and has the most loans.
-- **Branch 66.3** (about 60,000, around 53°N 168°E, in the east) split from 66.1 on the voyage. It merged the object and the plain subject, leaving the family's only ergative daughter.
+- **Branch 66.3** (about 60,000, around 53°N 168°E, in the east) split from 66.1 on the voyage. It merged the object and the plain subject, leaving the family's only ergative daughter. Its *ɢ* became a plain *q*.
 - **Branch 66.4** (about 27,000, around 49°N 34°E, on a southern coast below cold uplands) added a fourth person form for those who have given up the sea of their own will.
-- **Branch 66.5** (about 6,000, around 54°N 42°E) and **Branch 66.6** (about 2,000, around 56°N 47°E) are small coastal remnants. Both have lost the trill, which became a long *h*-like breath, so that their bereft endings are sighs.
+- **Branch 66.5** (about 6,000, around 54°N 42°E) and **Branch 66.6** (about 2,000, around 56°N 47°E) are small coastal remnants. Both have lost the tones on land, so that their bereft forms, once told by the tune, are now said in a breathy voice and sound like sighs.
 - **Branch 66.7** (about 400, around 63°N 49°E, on a cold, open coast) is the smallest. Its speakers spend most of the year in the pelt, and its land form is the least used of any.

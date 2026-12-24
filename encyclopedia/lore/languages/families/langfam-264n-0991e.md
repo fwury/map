@@ -385,12 +385,12 @@ Twenty basic words. Forms marked † are not the old word but a replacement: a l
 | bone | \**bo'r* | *ɓo̰r* | *poi²¹* | *mboʔ* | *bot* | *vɔr* | *buʔr* | *bó* | *bɔrɔ* | *puor* |
 | blood | \**ce'n* | *tsḛn* | *cien²¹* | *ceʔ* | *cʼet* | *jɛn* | *ciʔn* | *sén* | *kisi* † | *cen* |
 | heart | \**lohm* | *lo̤m* | *luom⁵¹* | *nuumo* † | *låm* | *sən* † | *hlum* | *lòn* | *lǫmo* | *luom* |
-| water | \**jel* | *dzel* | *kwat³³* † | *saawe* † | *zhel* | *zhɛl* | *jil* | *jen* | *jele* | *pung* † |
-| stone | \**bor* | *ɓur* | *kau³³* † | *mbo* | *kekʼ* † | *vɔr* | *bur* | *bo* | *boro* | *kep* † |
+| water | \**jel* | *dzel* | *kwum³³* † | *saawe* † | *zhel* | *zhɛl* | *jil* | *jen* | *jele* | *pung* † |
+| stone | \**bor* | *ɓur* | *ku³³* † | *mbo* | *kekʼ* † | *vɔr* | *bur* | *bo* | *boro* | *kep* † |
 | sun | \**sa'm* | *sa̰m* | *sam²¹* | *taayi* † | *lar* † | *kɪn* † | *gil* † | *tàyi* † | *sama* | *rot* † |
 | fire | \**khos* | *khus* | *khot³³* | *hewa* † | *koł* | *kɔs* | *qhuł* | *hewa* † | *xoso* | *kur* † |
 | night | \**jom* | *dzum* | *cuom²⁴* | *muuye* † | *zhom* | *zhɔn* | *ñuʔr* † | *mùye* † | *gomo* † | *cuom* |
-| dog | \**khwi* | *chi* | *xau³³pa³³* † | *kwi* | *tʼac* † | *xalpa* † | *khi* | *kwí* | *xwi* | *khwi* |
+| dog | \**khwi* | *chi* | *xu³³ta³³* † | *kwi* | *tʼac* † | *xulta* † | *khi* | *kwí* | *xwi* | *khwi* |
 | eat | \**gwel* | *gbel* | *cui²⁴* † | *ŋgwen* | *wel* | *wɛl* | *gwil* | *gwen* | *gwele* | *kwien* |
 | die | \**khoŋ* | *kpal rṵm* † | *ru²¹* † | *ŋoolu* † | *xorkʼwal* † | *yos* † | *bhur* † | *kwan ŋu* † | *sąna* † | *kan* † |
 | I | \**kam* | *kam* | *kam³³* | *kam* | *kʼam* | *gan* | *qam* | *kan* | *kama* | *ngon* † |
@@ -507,7 +507,7 @@ The court also built a **respect vocabulary**, as Javanese and Korean did. The o
 
 **New words.**
 - Irrigation words from the [[hapkap]] of the river channels: *khok³³* "channel", *kwok²⁴kwok²⁴* "weir", *pok²¹* "offering at the water's edge".
-- From the scattered branches of [[langfam-461n-0234e|Family 1]] (1.11, 1.12, 1.14), whose speakers live among 10.2's: *kwat³³* "water", which replaced the old word in everyday speech (Proto-1 \**kʷas*), *kau³³* "stone" (\**kal*) and *xau³³pa³³* "dog" (\**xalpa*), one of the branch's few two-syllable words.
+- From the scattered branches of [[langfam-461n-0234e|Family 1]] (1.11, 1.12, 1.14), whose speakers live among 10.2's: *kwum³³* "water", which replaced the old word in everyday speech (Proto-1 \**kʷum*), *ku³³* "stone" (\**kux*) and *xu³³ta³³* "dog" (\**xulta*), one of the branch's few two-syllable words.
 - *Pan⁵¹ ngeu³³*, the Wimkhē, keeps the proto-language's "people of light".
 
 **Speech and use.**
@@ -692,8 +692,8 @@ The branch moved southwest into drier, open country. It kept the verb first and 
 
 **New words.**
 - Herding words for the steppe: *tɔl* (ox) became the word for any cattle, *mɛr* (goat) took in sheep, and a new set of words for brands, wells and grazing rounds was coined.
-- From the Family 1 villages nearby: the nursery words *tata* "father" and *ama* "mother", which pushed out the old kin terms, and *xalpa* "dog". Because 10.5 borrowed them after its chain shift, they keep their *p* and *t* unvoiced.
-- *Kɪn*, from \**khi'm* "day", now means "sun", and *sən*, from \**sahn* "breath", means "heart". The polite word for "die" is *yos*, "to sleep", and in everyday speech a newer word for "sleep", *nyʊm*, from Proto-1 \**ňum-*, is spreading beside it.
+- From the Family 1 villages nearby: the nursery words *tata* "father" and *ama* "mother", which pushed out the old kin terms, and *xulta* "dog". Because 10.5 borrowed them after its chain shift, they keep their *t* unvoiced.
+- *Kɪn*, from \**khi'm* "day", now means "sun", and *sən*, from \**sahn* "breath", means "heart". The polite word for "die" is *yos*, "to sleep", and in everyday speech a newer word for "sleep", *nyɔl*, from Proto-1 \**ňol-*, is spreading beside it.
 
 **Speech and use.**
 - The levels are kept, and herders extend them to beasts. An old ox is spoken to in the leaver level, a young bull in the rememberer level.
@@ -965,7 +965,7 @@ The eastern lowland branch lives beside the resettlers of [[langfam-038s-1026e|F
 
 The southern branches gave words, and one piece of grammar, to the Gulikhē (see [[langfam-046n-1135e|Family 9]]):
 - **Branch 9.2** took its irrigation and farm words from the family: *koko* "channel" (\**qhoq*), *wokowoko* "sluice" (\**gwokgwok*), and the words for ox (\**thol*), barley (\**ka's*) and millet (\**phiŋ*). The final vowels match the echo vowels of 10.8 (*xoko*, *gwokgwoko*, *tholo*, *kasa*, *fingi*), so the loans probably came from that branch or its ancestor, whose southern edge reaches toward 9.2's marshes.
-- **Branch 9.1** took *taamu* "debt" (\**ta'm*) and *kulu* "human lord" (\**qhur*), most likely from the ancestor of 10.9 (now *tam*, *khur*), while *ta'm* still had its creaky vowel, which the Gulikhē heard as length.
+- **Branch 9.1** took *taamu* "debt" (\**ta'm*), now *tãã*, and *kulu* "human lord", now *klu*, (\**qhur*), most likely from the ancestor of 10.9 (now *tam*, *khur*), while *ta'm* still had its creaky vowel, which the Gulikhē heard as length.
 - **Branch 9.4**, which lives inside 10.3's range, borrowed the addressee prefixes themselves. It sorts listeners by age, not by who will outlive whom, since the Gulikhē live about as long as humans and found the lifespan reckoning odd.
 
 ### Smaller branches
@@ -982,7 +982,7 @@ This gathers the family's loans to its neighbours, including those under *Loans 
 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
-| [[langfam-046n-1135e|Family 9]], 9.1 | debt, human lord | \**ta'm*, \**qhur* (10.9 *tam*, *khur*) | *taamu*, *kulu* | From the forebears of 10.9 while *ta'm* still had its creak, which the Gulikhē heard as length; a final vowel added. |
+| [[langfam-046n-1135e|Family 9]], 9.1 | debt, human lord | \**ta'm*, \**qhur* (10.9 *tam*, *khur*) | *tãã*, *klu*, first \**taamu*, \**kulu* | From the forebears of 10.9 while *ta'm* still had its creak, which the Gulikhē heard as length; a final vowel added. |
 | [[langfam-046n-1135e|Family 9]], 9.2 | channel, sluice, ox, barley | 10.8 *xoko*, *gwokgwoko*, *tholo*, *kasa* (\**qhoq*, \**gwokgwok*, \**thol*, \**ka's*) | *koko*, *wokowoko*, *tolo*, *kaasa* | From 10.8 or its forebears, after its echo vowels, about 3,100 years ago or later. \**qhoq* and \**gwokgwok* are Hapkap words. |
 | [[langfam-046n-1135e|Family 9]], 9.2 | millet (meaning only) | \**phiŋ* (10.8 *fingi*) | *pini* | Inherited *pini* "seed" took the meaning "millet". |
 | [[langfam-007s-0980e|Family 21]], 21.4 | millet, hill field | \**phiŋ*, \**tam* | *pini*, *tama* | After about 3,800 years ago, from Southern-group forms before 10.7 lost its final consonants; a final vowel added. |

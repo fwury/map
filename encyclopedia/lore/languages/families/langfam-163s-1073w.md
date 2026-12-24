@@ -152,7 +152,7 @@ The words are those of tropical-to-temperate islanders: canoes, swells, stars, r
 | \**wi* | give | |
 | \**hoko* | catch | |
 
-**Loans.** Branch 128.1 took *ŋolo* (village) from [[langfam-084n-0920w|Family 8]] \**ŋo²lo²*, losing the tones. The herding branches took the snow-deer from [[langfam-609s-1210w|Family 123]]: *kiwo* from \**ȝibo*, since the family has no *ȝ* or *b*. Branch 128.2 took *lapa* (taro) from [[langfam-082s-1375w|Family 38]] \**laba*.
+**Loans.** Branch 128.1 took *ŋolo* (village) from [[langfam-084n-0920w|Family 8]] \**ŋo²lo²*, losing the tones. The herding branches took the snow-deer from [[langfam-609s-1210w|Family 123]]: *mawa*, unchanged. Branch 128.2 took *lapa* (taro) from [[langfam-082s-1375w|Family 38]] \**laba*.
 
 ### In the daughters
 

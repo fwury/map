@@ -35,53 +35,56 @@ This language has no known relatives. Its ancestor, here called Pre-143, is reac
 |---|---|
 | Spoken | at least 3,000 years ago, in the ridges around 1°S 132°E; the line itself is 9,000 years old or more |
 | Homeland | cool, very wet montane forest at about 1,700 m; hunting, gathering and small gardens of yams |
-| Typology | agglutinative, prefixing; nominative–accusative; verb–object–subject; three noun classes by regard |
+| Typology | tonal, with two tones; agglutinative, prefixing; nominative–accusative; verb–object–subject; three noun classes by regard |
 | Signature | protective disparagement: prized things are named in the despised class, to hide them from envious spirits |
 | Neighbours then | the ancestors of the isolate [[langfam-010s-1302e|Family 135]] to the west and of [[langfam-019s-1321e|Family 110]] to the east; the farmers of Family 18 arrived later |
 
 ### Sounds
 
-**Consonants.** Fifteen. *x* is /ʃ/, as in Basque or old Spanish.
+**Consonants.** Eleven. *ŋ* is the *ng* of *sing*, and may begin a word. *ʔ* is the catch in the throat between the two halves of *uh-oh*.
 
-| | Labial | Alveolar | Postalveolar | Velar | Glottal |
-|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Nasal | \**m* | \**n* | | \**ŋ* | |
-| Fricative | | \**s* | \**x* | | \**h* |
-| Lateral | | \**l* | | | |
-| Glide | \**w* | | \**y* | | |
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* | \**ʔ* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Fricative | | \**s* | | \**h* |
+| Lateral | | \**l* | | |
+| Glide | \**w* | | | |
 
-**Vowels.** Five oral vowels, *a, e, i, o, u*, and five nasal ones, written with an ogonek hook as in Polish or Navajo: *ą, ę, į, ǫ, ų*. The nasal vowels come from lost final nasals: dialect words ending in *-ąn* beside *-ą* show the change half done. **Syllables:** CV only; stress on the last syllable of the root.
+**Vowels.** Seven: *a, e, ɛ, i, o, ɔ, u*. *ɛ* is the vowel of *bed* and *ɔ* that of *thought*.
+
+**Syllables.** A syllable has at most one consonant before its vowel, and may be closed by only two sounds, *ʔ* and *m*. These are all that is left of a fuller set: every old final stop fell together as *ʔ*, as the final stops of Burmese did, and every old final nasal as *m*. The eastern dialect shows the change half done, with a few words that still end in *-k* or *-n* where the others have *-ʔ* or *-m*. When a word with *ʔ* at its end is followed by another *ʔ*, as inside \**páʔʔíʔ* "stone", the two are held as one long catch.
+
+**Tones.** Every syllable is high, marked with an acute accent, or low, left unmarked. The three class prefixes of nouns have no tone of their own. They take the **opposite** of the tone that follows: \**la-* is low in \**la-tɛ́ʔ* "man", where the root begins high, but high in \**lá-ni* "woman", where it begins low. Each noun therefore starts with a step, up or down, and the step shows a listener where the prefix ends. Some languages of the Gur group in West Africa have endings that behave in this way.
 
 ### Grammar
 
-**Regard classes.** Every noun takes one of three prefixes:
+**Regard classes.** Every noun takes one of three prefixes, listed here without tone, since it is set by the noun:
 
 | Class | Prefix | Default members |
 |---|---|---|
-| Cherished | \**ką-* | the sun, the great moon, rain, guests, other people's things |
-| Plain | \**ti-* | most people, animals, plants, tools, food |
-| Despised | \**xǫ-* | ghosts, rot, excrement, enemies, sickness |
+| Cherished | \**ʔu-* | the sun, the great moon, rain, guests, other people's things |
+| Plain | \**la-* | most people, animals, plants, tools, food |
+| Despised | \**ne-* | ghosts, rot, excrement, enemies, sickness |
 
-Each noun has a usual class, but the speaker may move it, and moving it says something. A plain noun put in the cherished class is praised; put in the despised class, it is insulted, or it is being **protected** (see below). Adjectives and the verb agree with the class of the subject: cherished \**ę-*, plain \**i-*, despised \**ų-*.
+Each noun has a usual class, but the speaker may move it, and moving it says something. A plain noun put in the cherished class is praised; put in the despised class, it is insulted, or it is being **protected** (see below). Adjectives and the verb agree with the class of the subject: cherished \**ʔe-*, plain \**a-*, despised \**ŋi-*.
 
-**Protective disparagement.** The family's signature is that a speaker names his or her own most precious things with the despised prefix. A newborn child is \**xǫ-lilu* "wretched little thing", a prize pig \**xǫ-kopa* "rotten pig", a good yam harvest \**xǫ-kexi* "worthless yams". The belief behind it is that spirits are envious and take what is praised; a thing called despised is not worth their taking. The rule runs the other way for others' things, which are named in the cherished class as a courtesy. A speaker who called their own child \**ką-lilu* was boasting, and was thought to be putting the child in danger.
+**Protective disparagement.** The family's signature is that a speaker names his or her own most precious things with the despised prefix. A newborn child is \**né-pɛke* "wretched little thing", a prize pig \**né-hanó* "rotten pig", a good yam harvest \**né-om* "worthless yams". The belief behind it is that spirits are envious and take what is praised; a thing called despised is not worth their taking. The rule runs the other way for others' things, which are named in the cherished class as a courtesy. A speaker who called their own child \**ʔú-pɛke* was boasting, and was thought to be putting the child in danger.
 
-**The verb.** The verb takes prefixes: agreement (\**nį-* "I", \**hą-* "you", or the class prefix of a third person), then tense (\**wa-* past, \**se-* future; present unmarked), then the root.
+**The verb.** The verb takes prefixes: agreement (\**mi-* "I", \**ʔɛ́-* "you", or the class prefix of a third person), then tense (\**pú-* past, \**ma-* future; present unmarked), then the root.
 
-**Order.** Verb, object, subject: the doer comes last. Possessors follow the noun: \**xǫ-kopa nų* "my (rotten) pig". There are prepositions.
+**Order.** Verb, object, subject: the doer comes last. Possessors follow the noun: \**né-hanó su* "my (rotten) pig". There are prepositions.
 
-**Pronouns.** \**nų* (I), \**hą* (you), with plural \**-mo*: \**nų-mo* (we). Third persons are referred to with the class prefix alone: \**ti* "he, she, it (plain)", \**ką* "the honoured one".
+**Pronouns.** \**su* (I), \**te* (you), with plural \**-pim*: \**su-pim* (we). Third persons are referred to with the class prefix alone: \**lá* "he, she, it (plain)", \**ʔú* "the honoured one".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**I-wa-tupę ti-kexi ti-wado.* | PLAIN-PAST-eat PLAIN-yam PLAIN-man | The man ate the yam. |
-| \**Nį-wa-dexi xǫ-lilu.* | 1SG-PAST-bear DESP-child | I have borne a wretched little thing. (a mother announcing a healthy child) |
-| \**Ų-se-mįla xǫ-kopa nų.* | DESP-FUT-grow.fat DESP-pig 1SG | My rotten pig will get fat. (said of one's best pig) |
-| \**Ę-tęsa ką-mulo hą.* | CHER-be.fine CHER-house 2SG | Your house is splendid. |
+| \**A-pú-tum lá-om la-tɛ́ʔ.* | PLAIN-PAST-eat PLAIN-yam PLAIN-man | The man ate the yam. |
+| \**Mi-pú-pi né-pɛke.* | 1SG-PAST-bear DESP-child | I have borne a wretched little thing. (a mother announcing a healthy child) |
+| \**Ŋi-ma-ʔáʔsɛ́ né-hanó su.* | DESP-FUT-grow.fat DESP-pig 1SG | My rotten pig will get fat. (said of one's best pig) |
+| \**ʔe-li ʔu-mɛ́m te.* | CHER-be.fine CHER-house 2SG | Your house is splendid. |
 
 ### Speech and use
 
@@ -95,53 +98,53 @@ Nouns are cited with their usual prefix.
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ti-wado* | man | |
-| \**ti-xesę* | woman | |
-| \**ti-lilu* | child | usually \**xǫ-lilu*, protected |
-| \**ti-bapo* | father | |
-| \**ti-mįma* | mother | |
-| \**ką-yolą* | guest, stranger | |
-| \**xǫ-sįhe* | ghost | |
-| \**xǫ-tapu* | sickness | |
-| \**xǫ-gume* | rot | |
-| \**ti-kąpo* | head | |
-| \**ti-ŋolo* | eye | |
-| \**ti-hasi* | hand | |
-| \**ti-pewa* | foot | |
-| \**ti-lomę* | heart | |
-| \**ti-kexi* | yam | |
-| \**ti-tuwo* | garden | |
-| \**ti-kopa* | pig | |
-| \**ti-melu* | bird | |
-| \**ti-sabe* | marsupial | |
-| \**ti-mulo* | house | |
-| \**ti-hįdo* | fire | |
-| \**ti-ŋewe* | tree | |
-| \**ti-dolo* | stone | |
-| \**ką-yowa* | rain | |
-| \**ti-pume* | mist | |
-| \**ti-sexo* | stream | |
-| \**ką-hesų* | sun; day | |
-| \**ką-lobę* | the great moon; a month | |
-| \**ti-hįmę* | the small moon | |
-| \**ti-mexe* | star | |
-| \**ti-guwą* | night | |
-| \**tupę* | eat | |
-| \**dexi* | bear (a child) | |
-| \**mįla* | grow fat; thrive | |
-| \**tęsa* | be fine | |
-| \**hawo* | go | |
-| \**loki* | come | |
-| \**sagu* | see | |
-| \**weno* | say | |
-| \**muxi* | die | |
-| \**bųwa* | sleep | |
-| \**ŋą* | one | |
-| \**yębo* | two | |
+| \**la-tɛ́ʔ* | man | |
+| \**lá-ni* | woman | |
+| \**lá-pɛke* | child | usually \**né-pɛke*, protected |
+| \**la-tíʔteʔ* | father | |
+| \**la-híko* | mother | |
+| \**ʔu-ŋúmɔ* | guest, stranger | |
+| \**ne-íni* | ghost | |
+| \**né-se* | sickness | |
+| \**ne-lɔ́mŋam* | rot | |
+| \**lá-ʔakúʔ* | head | |
+| \**la-tíʔɔ́* | eye | |
+| \**lá-pikum* | hand | |
+| \**la-púʔ* | foot | |
+| \**lá-kiʔ* | heart | |
+| \**lá-om* | yam | |
+| \**lá-mɔméwím* | garden | |
+| \**lá-hanó* | pig | |
+| \**lá-lu* | bird | |
+| \**la-sékó* | marsupial | |
+| \**la-mɛ́m* | house | |
+| \**la-pám* | fire | |
+| \**lá-nepó* | tree | |
+| \**la-páʔʔíʔ* | stone | |
+| \**ʔú-naʔa* | rain | |
+| \**lá-ʔum* | mist | |
+| \**lá-ŋipi* | stream | |
+| \**ʔu-ʔá* | sun; day | |
+| \**ʔu-mɛ́ŋanɔ́* | the great moon; a month | |
+| \**lá-kuʔʔúsá* | the small moon | |
+| \**lá-hi* | star | |
+| \**la-hínim* | night | |
+| \**tum* | eat | |
+| \**pi* | bear (a child) | |
+| \**ʔáʔsɛ́* | grow fat; thrive | |
+| \**li* | be fine | |
+| \**puʔwem* | go | |
+| \**wámʔéʔhum* | come | |
+| \**pumú* | see | |
+| \**naŋá* | say | |
+| \**pɛʔím* | die | |
+| \**mú* | sleep | |
+| \**liʔká* | one | |
+| \**ʔiʔsaʔ* | two | |
 
-**Colours.** Four: \**sįse* (white), \**kumu* (black), \**ędę* (red) and \**loyo* (yellow, green).
+**Colours.** Four: \**sosɛ* (white), \**túsá* (black), \**sóʔla* (red) and \**omtúnɛ́* (yellow, green).
 
-**Loans.** Later loans come from [[langfam-434n-1217e|Family 18]], which surrounds most of the language. Farm words all entered the plain class. Family 18's voiceless *hm* was heard as nasality on the next vowel: \**hmóka* "clay pot" became *ti-mǫka*, and \**tsókwa* "digging stick" became *ti-sokuwa*.
+**Loans.** Later loans come from [[langfam-434n-1217e|Family 18]], which surrounds most of the language. Farm words all entered the plain class. Family 18's voiceless *hm* was heard as a plain *m* with a catch before it, and the catch closed the class prefix: \**hmóka* "clay pot" became *laʔ-móka*, and \**tsókwa* "digging stick" became *la-sókuwa*, with the high tone of the source kept and the prefix low before it.
 
 ### Today
 

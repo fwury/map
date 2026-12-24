@@ -1,0 +1,120 @@
+family	consonants	vowels	nasal vowels	long vowels	tone	syllable
+50	p t k f v s z x ɣ m n l r w y	a e i o u ö ü ı			none	CLVC
+51	p pʰ b t tʰ d k kʰ g ts tsʰ m n ŋ s h l r w y	a ɛ i ɔ o u			three	CLVC
+52	p t c k ʔ ɓ ɗ ʄ m n ñ ŋ s x l w y	a e ə i ɨ o u			two	CVC
+53	t k b d g m n ɸ s r w y	a e ə i o u		yes	accent	CVC
+54	p t ts k kʷ ʔ m n s h l y w	a i ɨ u	ã ĩ ɨ̃ ũ		two	HI
+58	p t č k q s š x m n ŋ l r w y	a e i ɨ o u			none	CVC
+59	p pʰ b t tʰ d ʈ ʈʰ ɖ c cʰ j k kʰ g m n ɳ ñ ŋ s ʂ š h l ɭ r v y	a e i ɨ o u	ã ĩ ũ		none	CCVCC
+62	p t č k m n ñ s x r y	a e ɛ i o ɔ u			two	CV
+63	p b t d k g m n ñ ŋ s z h l r w y	a e i o			none	CLVC
+66	p t ts k q ɢ s ɬ x χ m n l r y w	a ə i u			two	CLVC
+67	p t k ᵐb ⁿd ᵑg m n ŋ s h l w y	a e ə i o u		yes	none	CLVC
+69	p pʰ t tʰ c cʰ k kʰ ʔ m n ñ ŋ f s š x l w y	a e ə i ɨ o u	ã ĩ ũ		three	CVC
+74	p b t d k g t' ts' č' k' ʔ m n s š h l r y w	a e ɛ i o ɔ u			accent	CVC
+75	p b t d ʈ ɖ k g m n ɳ s ʂ h l ɽ v y	a e ɛ i o ɔ u		yes	accent	CLVC
+77	p t č k q s x χ ʁ m n ŋ l r y v	a ä e i o ö u ü		yes	accent	CCVCC
+78	p t k b ɓ d ɗ g m n ñ s h l r w y	a ɛ i ɔ o u	ã ɛ̃ ĩ ɔ̃ ũ		none	CVN
+79	p t k ʔ m n ŋ s h l w	a ə i u			none	CVC
+81	p t ts k b d g f s š m n l r w y h	a e i o u			none	CVC
+85	p b p' t d t' ts dz ts' č j č' k g k' q q' s z š x ɣ χ ʁ h m n l r y w	a e i o u	ã ẽ ĩ õ ũ		accent	CVC
+89	p t ts k b d g f s š m n l r w y h	a e ə i ɨ o u			two	CVN
+90	p b t d k g m n ñ ŋ s z h l r w y	a i ɨ u			none	CVN
+93	p t č k m n ñ s x r y	a e ə i o u	ã ĩ ũ		none	CVC
+94	p t č k q s š x m n ŋ l r w y	a e i ø u y			three	CVC
+95	b t d k g q ʔ f s z š x ħ ʕ h m n l r w y	a e i o u		yes	accent	CVC
+98	p b t d tʲ dʲ k g kʷ gʷ q qʷ f s z sʲ š x xʷ m mʲ n nʲ l lʲ r rʲ w y	a e i o u			accent	CLVC
+100	p pʰ t tʰ c cʰ k kʰ ʔ m n ñ ŋ f s š x l w y	a ɛ i ɔ o u			contour	CVN
+101	p pʰ b t tʰ d ʈ ʈʰ ɖ c cʰ j k kʰ g m n ɳ ñ ŋ s ʂ š h l ɭ r v y	a e i ɨ o u			three	CLVC
+102	p t k b ɓ d ɗ g m n ñ s h l r w y	a e ɛ i ɯ o ɔ ɤ u	ã ɛ̃ ĩ ɔ̃ ũ		none	CV
+103	p t c k ʔ ɓ ɗ ʄ m n ñ ŋ s x l w y	a e i ɨ o u	ã ĩ ũ		contour	CV
+107	t k b d g m n ɸ s r w y	a e ɛ i o ɔ u		yes	accent	CVN
+109	p t ʈ c k m n ɳ ñ ŋ s ʂ l ɭ r w y	a e i o u		yes	none	CLVC
+111	t tɬ č k kʷ q t' tɬ' č' k' q' m n s š ɬ x l y w	a i u y ə			accent	CCVCC
+112	t k ʔ ᵐb ⁿd ⁿj ᵑg β m n ñ s r w	a e ə i ɨ o u	ã ĩ ũ		three	CV
+113	t k ʔ m n h r w	a e ə i ɨ o u	ã ĩ ũ		none	CV
+114	p t ts k b d g f s š m n l r w y h	a ɛ i ɔ o u			accent	CVN
+116	p t k ʔ m n ŋ s h l w	a e ɛ i o ɔ u		yes	none	HI
+117	p b t d ʈ ɖ k g m n ɳ s ʂ h l ɽ v y	a æ e i ɨ o u ʌ			two	CLVC
+118	p b t d k g m n ñ ŋ s z h l r w y	a e ə i ɨ o u		yes	none	CVN
+119	p t k b g m n	a e i o u			two	CVN
+120	p t k ᵐb ⁿd ᵑg m n ŋ s h l w y	a e ə i o u			three	HI
+121	p b t d k g kp gb m n ñ ŋm f s l w y	a e ɛ ə i ɨ o ɔ u			two	CVN
+122	p t č k q s š x m n ŋ l r w y	a e ə i o u			two	CVN
+123	p t ts k q p' t' ts' k' q' m n s ɬ x χ h l y w	a e i o		yes	none	CVC
+124	p b p' t d t' ts dz ts' č j č' k g k' q q' s z š x ɣ χ ʁ h m n l r y w	a i u		yes	none	CVC
+125	p pʰ b t tʰ d k kʰ g ts tsʰ m n ŋ s h l r w y	a e i ɨ o u	ã ĩ ũ		contour	CVN
+126	p pʰ t tʰ c cʰ k kʰ ʔ m n ñ ŋ f s š x l w y	a e ɛ i o ɔ u			contour	CLVC
+129	p t ʈ c k m n ɳ ñ ŋ s ʂ l ɭ r w y	a e i o u			two	CLVC
+131	p t č k m n ñ s x r y	a ɛ i ɔ o u	ã ɛ̃ ĩ ɔ̃ ũ		two	CVC
+132	p t k s m n l	a e ə i o u			accent	CV
+133	t k ʔ ᵐb ⁿd ⁿj ᵑg β m n ñ s r w	a ɛ i ɔ o u	ã ɛ̃ ĩ ɔ̃ ũ		two	CV
+134	t k b d g m n ɸ s r w y	a e i ɨ o u			two	CVN
+135	p t k s m n l	a i u	ã ĩ ũ		three	CVC
+136	t k ʔ ᵐb ⁿd ⁿj ᵑg β m n ñ s r w	a e i o u			two	CVN
+138	p b t d k g m n ñ ŋ s z h l r w y	a i ɨ u	ã ĩ ɨ̃ ũ		two	HI
+139	p t k ʔ m n ŋ s ɬ l r w y h	a ä e i o ö u ü		yes	none	CVC
+141	p t č k q s š x m n ŋ l r w y	a ɛ i ɔ o u			two	CVC
+142	p t č k ʔ ʔm ʔn m n s š h r w y	a e ə i ɨ o u		yes	none	CVC
+143	p t k ʔ m n ŋ s h l w	a e ɛ i o ɔ u			two	CVN
+145	p b t ṭ d k g q ʔ s ṣ š ħ ʕ m n l r w y	a e ɛ i o ɔ u			none	CVN
+146	p t č k q s x χ ʁ m n ŋ l r y v	a i u			none	CCVCC
+147	p t k ᵐb ⁿd ᵑg m n ŋ s h l w y	a e ə i o u			two	CV
+149	p pʰ b t tʰ d k kʰ g ts tsʰ m n ŋ s h l r w y	a e i ɨ o u			three	CVC
+150	p t ts k b d g f s š m n l r w y h	a ɛ i ɔ o u	ã ɛ̃ ĩ ɔ̃ ũ		two	CVC
+152	p t k b g m n	a e ə i ɨ o u	ã ĩ ũ		accent	CVN
+153	p t č k m n ñ s x r y	a e i ɨ o u	ã ĩ ũ		two	CV
+155	b t d k g kp gb ɓ ɗ m n ŋ f v s z l r w y	a e ə i o u		yes	none	CVN
+156	p b t d tʲ dʲ k g kʷ gʷ q qʷ f s z sʲ š x xʷ m mʲ n nʲ l lʲ r rʲ w y	a e ə i ɨ o u			two	CVN
+159	t k b d g m n ɸ s r w y	a i u		yes	accent	CV
+161	p t k ʔ m n ŋ s h l w	a e ə i o u		yes	accent	CVC
+162	t ts tɬ k q m n s ɬ x l w y	a i u			none	CLVC
+164	p t ts k β s z š ž x m n ñ l r w	a e i o u		yes	none	CVC
+165	p t ts k b d g f s š m n l r w y h	a e ɛ i o ɔ u	ã ɛ̃ ĩ ɔ̃ ũ		two	CVN
+166	p t ts k q ɢ s ɬ x χ m n l r y w	a e i ø u y		yes	none	CVC
+168	p pʰ b t tʰ d k kʰ g ts tsʰ m n ŋ s h l r w y	a e ɛ ə i ɨ o ɔ u			three	CVC
+171	p pʰ t tʰ c cʰ k kʰ ʔ m n ñ ŋ f s š x l w y	a i u y ə			contour	CVC
+172	p t č k q s š x m n ŋ l r w y	a e ə i ɨ o u			none	CVN
+173	p t k ᵐb ⁿd ᵑg m n ŋ s h l w y	a ɛ i ɔ o u			three	CVC
+176	p t ʈ c k m n ɳ ñ ŋ s ʂ l ɭ r w y	a e ɛ i o ɔ u			accent	CCVCC
+177	t k ʔ m n h r w	a e i o u	ã ẽ ĩ õ ũ	yes	accent	CVN
+178	p b t d k g m n ñ ŋ s z h l r w y	a e ə i ɨ o u			two	CVC
+179	p t č k m n ñ s x r y	a i u			accent	CVC
+180	p t ts k b d g f s š m n l r w y h	a e ɛ i o ɔ u	ã ɛ̃ ĩ ɔ̃ ũ		none	CLVC
+182	p t č k ʔ ʔm ʔn m n s š h r w y	a e ə i ɨ o u	ã ĩ ũ		two	CV
+183	p t k ʔ m n ŋ s ɬ l r w y h	a i u			none	CVC
+184	p t ts k β s z š ž x m n ñ l r w	a e i o u		yes	accent	CVC
+185	p t ts k q p' t' ts' k' q' m n s ɬ x χ h l y w	a e i o			accent	CVN
+186	p t č k q s x χ ʁ m n ŋ l r y v	a e i ɨ o u			none	CVC
+187	p t ts k q ɢ s ɬ x χ m n l r y w	a ɛ i ɔ o u		yes	none	CVC
+188	t tɬ č k kʷ q t' tɬ' č' k' q' m n s š ɬ x l y w	a ə i u		yes	none	CVC
+189	p t k b ɓ d ɗ g m n ñ s h l r w y	a e ɛ i o ɔ u	ã ɛ̃ ĩ ɔ̃ ũ		two	HI
+192	p t k s m n l	a e i ɨ o u	ã ĩ ũ	yes	none	CVN
+195	p b t d ʈ ɖ k g m n ɳ s ʂ h l ɽ v y	a e ə i o u			none	CLVC
+196	p t ts k kʷ ʔ m n s h l y w	a e ɛ i o ɔ u		yes	none	CVC
+197	p pʰ t tʰ c cʰ k kʰ ʔ m n ñ ŋ f s š x l w y	a e i ɨ o u		yes	accent	CVC
+199	p pʰ b t tʰ d k kʰ g ts tsʰ m n ŋ s h l r w y	a e ə i ɨ o u			none	CVC
+201	p b t d k g t' ts' č' k' ʔ m n s š h l r y w	a ə i u			none	CVC
+204	t k b d g m n ɸ s r w y	a e ə i ɨ o u		yes	accent	CLVC
+205	p t c k ʔ ɓ ɗ ʄ m n ñ ŋ s x l w y	a e ɛ i ɯ o ɔ ɤ u			two	CVC
+207	p pʰ b t tʰ d k kʰ g ts tsʰ m n ŋ s h l r w y	a e ɛ i o ɔ u		yes	none	CLVC
+212	p t ts k q p' t' ts' k' q' m n s ɬ x χ h l y w	a e i o u			accent	CLVC
+213	p t k f v s z x ɣ m n l r w y	a e ə i ɨ o u			two	CVC
+214	t tɬ č k kʷ q t' tɬ' č' k' q' m n s š ɬ x l y w	a i ɨ u		yes	none	CVC
+216	p b t d k g m n ñ ŋ s z h l r w y	a e i o	ã ẽ ĩ õ		none	CLVC
+217	p b t d k g t' ts' č' k' ʔ m n s š h l r y w	a e i o u		yes	none	CCVCC
+218	p t ts k q ɢ s ɬ x χ m n l r y w	a e i ø u y		yes	none	CCVCC
+219	p b t d tʲ dʲ k g kʷ gʷ q qʷ f s z sʲ š x xʷ m mʲ n nʲ l lʲ r rʲ w y	a i u		yes	none	CCVCC
+220	p t ts k β s z š ž x m n ñ l r w	a ɛ i ɔ o u			two	CVN
+222	p t ts k q p' t' ts' k' q' m n s ɬ x χ h l y w	a e ɛ i o ɔ u			none	CVN
+224	p b t d ʈ ɖ k g m n ɳ s ʂ h l ɽ v y	a e ə i o u	ã ĩ ũ	yes	accent	CVC
+225	p pʰ t tʰ c cʰ k kʰ ʔ m n ñ ŋ f s š x l w y	a e ə i o u			accent	CVC
+226	p pʰ b t tʰ d ʈ ʈʰ ɖ c cʰ j k kʰ g m n ɳ ñ ŋ s ʂ š h l ɭ r v y	a e i ɨ o u			none	CVC
+227	p t č k q s x χ ʁ m n ŋ l r y v	a ɛ i ɔ o u		yes	accent	CLVC
+228	b t d k g q ʔ f s z š x ħ ʕ h m n l r w y	a e ɛ i o ɔ u		yes	none	CVN
+231	t ts tɬ k q m n s ɬ x l w y	a e i ɨ o u			two	CVC
+232	p t ts k q ɢ s ɬ x χ m n l r y w	a ə i u			none	CLVC
+234	p t č k q s š x m n ŋ l r w y	a i u			two	CVC
+235	p b p' t d t' ts dz ts' č j č' k g k' q q' s z š x ɣ χ ʁ h m n l r y w	a e ə i o u			contour	CVN
+236	t tɬ č k kʷ q t' tɬ' č' k' q' m n s š ɬ x l y w	a i ɨ u			accent	CLVC
+237	p t ʈ c k m n ɳ ñ ŋ s ʂ l ɭ r w y	a e ə i ɨ o u			three	CVN

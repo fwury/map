@@ -25,7 +25,7 @@ Family 164 (island isolate) is a language isolate of humans: a single language w
 
 ## The proto-language
 
-This language has no known relatives. It is spoken on hill islands off the southeast coast of Ēkudō, about 600 km from the nearest branch of [[langfam-366s-1352e|Family 12]]. Its ancestor, here called Pre-164, is reached only by internal reconstruction and by comparing the dialects, so it is shallower and less certain than the proto-language of a family. It had breathy stops, an active–stative grammar, and a set of counting words that sort things by how the hand holds them. Reconstructed forms carry an asterisk.
+This language has no known relatives. It is spoken on hill islands off the southeast coast of Ēkudō, about 600 km from the nearest branch of [[langfam-366s-1352e|Family 12]]. Its ancestor, here called Pre-164, is reached only by internal reconstruction and by comparing the dialects, so it is shallower and less certain than the proto-language of a family. It had voiced fricatives but no voiced stops, an active–stative grammar, and a set of counting words that sort things by how the hand holds them. Reconstructed forms carry an asterisk.
 
 | | |
 |---|---|
@@ -37,80 +37,82 @@ This language has no known relatives. It is spoken on hill islands off the south
 
 ### Sounds
 
-- **Consonants:** *p t c k*, *b d j g*, the breathy-voiced *bh dh jh gh* (voiced with a sigh of breath), *m n ñ ŋ*, *s h l r w y*: twenty-two.
-- **Vowels:** *a e i o u*.
-- **Syllables:** open (CV), with stress on the first syllable.
+- **Consonants:** \**p t k*, \**ts* (as in *cats*), \**β* (a *b* or *v* said with both lips, never quite closed), \**s z š ž* (*š* as in *ship*, *ž* as in *measure*), \**x* (as in Scottish *loch*), \**m n ñ* (*ñ* as in *canyon*), \**l r w*: sixteen. The language hisses and hums. It has no *b*, *d* or *g*, and all its voiced obstruents are fricatives. There is also no *h* and no *y*.
+- **Vowels:** *a e i o u*, each short or long. Long vowels are marked *ː*: \**ñuraː* "baby" ends in one, held about twice as long as the short vowel before it.
+- **Syllables:** a vowel, with at most one consonant before it and one after it. \**β*, \**z*, \**ts* and \**w* cannot stand at the end.
+- **Stress** falls on the first long vowel of a word, or on its first syllable if it has none. There is no tone.
+- **Clipping.** An order is the bare verb with a short final vowel cut off. If this leaves \**z* or \**β* at the end, where it may not stand, the sound loses its voice, and \**β* also closes: \**z* becomes \**s* and \**β* becomes \**p*. So \**niza-* is "give", but "give!" is \**Nis!*
 
 ### Grammar
 
-**Active–stative alignment.** The verb takes a prefix for its subject, and there are two sets. Subjects who act on purpose take the **active** prefixes (\**ŋa-* I, \**hi-* you, \**i-* he or she); subjects to whom something happens take the **stative** ones (\**mu-* I, \**ku-* you, \**u-* he or she): \**ŋa-wi* "I went", but \**mu-lusa* "I fell". The object is not marked.
+**Active–stative alignment.** The verb takes a prefix for its subject, and there are two sets. Subjects who act on purpose take the **active** prefixes (\**pe-* I, \**ta-* you, \**e-* he or she); subjects to whom something happens take the **stative** ones (\**mu-* I, \**suː-* you, \**oː-* he or she): \**pe-zuːñne* "I went", but \**mu-že* "I fell". The object is not marked.
 
 **Grip classifiers.** A number never stands directly before a noun. Between them comes a classifier that says how the thing is held:
 
 | Classifier | Grip | For |
 |---|---|---|
-| \**ki* | pinch | seeds, beads, insects |
-| \**ghu* | fist | stones, tubers, fruit |
-| \**le* | flat palm | leaves, cloth, fish fillets |
-| \**ca* | two-handed scoop | water, flour, soil |
-| \**bhimu* | cradle in the arms | babies, pots, bundles |
-| \**roru* | shoulder | logs, poles, carcasses |
-| \**ñubo* | hooked finger | bags, strung fish, baskets |
-| \**dho* | led by the hand | people, walking animals |
-| \**jhu* | dragged | canoes, the dead |
+| \**xel* | pinch | seeds, beads, insects |
+| \**sox* | fist | stones, tubers, fruit |
+| \**žit* | flat palm | leaves, cloth, fish fillets |
+| \**xum* | two-handed scoop | water, flour, soil |
+| \**βeːm* | cradle in the arms | babies, pots, bundles |
+| \**wum* | shoulder | logs, poles, carcasses |
+| \**xin* | hooked finger | bags, strung fish, baskets |
+| \**ñiš* | led by the hand | people, walking animals |
+| \**riːš* | dragged | canoes, the dead |
 
-Counting a living person with \**jhu* (dragged) treats them as a corpse, and is the gravest insult in the language.
+Counting a living person with \**riːš* (dragged) treats them as a corpse, and is the gravest insult in the language.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Yidade i-lu se bhimu guke.* | woman 3SG.ACT-give one CRADLE pot | The woman gave one pot. |
-| \**Ŋa-pañe lo ki tisi, mu-lusa.* | 1SG.ACT-eat three PINCH seed 1SG.STAT-fall | I ate three seeds and fell over. |
+| \**Žoːñi e-niza te βeːm žosan.* | woman 3SG.ACT-give one CRADLE pot | The woman gave one pot. |
+| \**Pe-šuñsi nin xel koːsas, mu-že.* | 1SG.ACT-eat three PINCH seed 1SG.STAT-fall | I ate three seeds and fell over. |
 
 ### Speech and use
 
 - **Asking for food** is done with a classifier alone: "a fist?" means "could you spare a tuber?", and "a scoop?" asks for water.
-- **Guests** are counted with \**dho* (led by the hand) when they arrive, as a sign that the host takes charge of them.
-- **Excuses** use the stative prefixes: \**mu-pañe* "I ate (it happened to me)" is a confession that one could not help it.
+- **Guests** are counted with \**ñiš* (led by the hand) when they arrive, as a sign that the host takes charge of them.
+- **Excuses** use the stative prefixes: \**mu-šuñsi* "I ate (it happened to me)" is a confession that one could not help it.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**muhasa* | person | |
-| \**de* | man | |
-| \**yidade* | woman | |
-| \**ñeño* | baby | |
-| \**ma* | mother | |
-| \**ba* | father; two | |
-| \**gori* | tree | |
-| \**belo* | tuber | |
-| \**tisi* | seed | |
-| \**pebho* | stone | |
-| \**ri* | water | |
-| \**hiwu* | rain | |
-| \**jhumeko* | hill | |
-| \**nehu* | fire | |
-| \**rone* | sun | |
-| \**Polesi* | the great moon; a month | |
-| \**Wiyo* | the small moon | |
-| \**ŋodo* | night | |
-| \**mikusu* | house | |
-| \**guke* | pot | |
-| \**tarodha* | fish | |
-| \**rewuño* | pig | |
-| \**ñitebe* | bird | |
-| \**wi-* | go | |
-| \**mihe-* | see | |
-| \**pañe-* | eat | |
-| \**lu-* | give | |
-| \**lusa-* | fall | |
-| \**goro-* | sleep | |
-| \**se, ba, lo, yi, gha* | one to five | \**ba* "two" is also "father" (?) |
+| \**ukziː* | person | |
+| \**pokaː* | man | |
+| \**žoːñi* | woman | |
+| \**ñuraː* | baby | |
+| \**žiː* | mother | |
+| \**βa* | father; two | |
+| \**tiñku* | tree | |
+| \**peːñxax* | tuber | |
+| \**koːsas* | seed | |
+| \**teñxer* | stone | |
+| \**šižžeñ* | water | |
+| \**tuːnwiːm* | rain | |
+| \**ix* | hill | |
+| \**lelñom* | fire | |
+| \**žeswon* | sun | |
+| \**Žaː* | the great moon; a month | |
+| \**Uβuñ* | the small moon | |
+| \**nizi* | night | |
+| \**žespo* | house | |
+| \**žosan* | pot | |
+| \**xuːnu* | fish | |
+| \**wenžu* | pig | |
+| \**kiːñeñ* | bird | |
+| \**zuːñne-* | go | |
+| \**wextsusuñ-* | see | |
+| \**šuñsi-* | eat | |
+| \**niza-* | give | |
+| \**že-* | fall | |
+| \**βuzil-* | sleep | |
+| \**te, βa, nin, ses, zas* | one to five | \**βa* "two" is also "father" (?) |
 
-**Loans.** From the Family 12 traders came *pehe* (honey), from \**pə̂y*, and *kuhi* (dog), from \**kúy*. *Kuhi* takes the classifier \**dho* (led by the hand), as animals that walk do, and *pehe* takes \**ñubo* (hooked finger), because it came in jars carried on a string.
+**Loans.** From the Family 12 traders came *peːñ* (honey), from \**pə̂y*, and *kuñ* (dog), from \**kúy*. The language has no *y*, and put *ñ*, made in the same place, at the end instead. *Kuñ* takes the classifier \**ñiš* (led by the hand), as animals that walk do, and *peːñ* takes \**xin* (hooked finger), because it came in jars carried on a string.
 
 ### Today
 
-About 31,000 people speak the language, on hill islands around 28°S 150°E, where they farm. There are two dialects. Men who trade on the mainland also speak a Family 12 language, but the language is used at home by everyone and is not threatened. In the speech of younger people, the fist classifier \**ghu* is spreading to most things, as general classifiers do.
+About 31,000 people speak the language, on hill islands around 28°S 150°E, where they farm. There are two dialects. Men who trade on the mainland also speak a Family 12 language, but the language is used at home by everyone and is not threatened. In the speech of younger people, the fist classifier \**sox* is spreading to most things, as general classifiers do.

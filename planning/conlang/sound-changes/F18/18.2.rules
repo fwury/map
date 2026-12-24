@@ -1,5 +1,7 @@
 # Branch 18.2: sound changes from Proto-18 to Proto-18.2 (c. 5,600 years ago)
-V = a e i o u y á é í ó ú ý
+V = a e i o u á é í ó ú
+C = p b t d k g m n ŋ s h r w j ʦ pʲ bʲ tʲ dʲ kʲ gʲ mʲ nʲ ŋʲ sʲ hʲ rʲ
+P = p b t d k g m n ŋ s h r
 # --- Preprocessing ---
 T => t
 K => k
@@ -16,14 +18,27 @@ n̥ -> nt
 s -> h
 # 3. ts loses its stop and fills the gap as s (a chain shift).
 ʦ -> s
-# 4. The central vowel y merges with i.
+# 4. l merges with r.
+l -> r
+# 5. A final r is lost.
+r -> 0 / _#
+# 6. i and y palatalise the consonant before them; then y merges with i.
+({P})(?=[iyíý]) => \1ʲ
 y -> i
 ý -> í
-# 5. l merges with r.
-l -> r
-# 6. A final r is lost.
-r -> 0 / _#
-# 7. k between vowels becomes a glottal stop (written ʔ).
+# 7. Weak vowels fall: every i and u without the accent is lost.
+[iu] => 
+# 8. Two r's that meet become one (the palatalised one wins).
+rr -> r
+# 9. A glide left with no vowel beside it becomes a vowel.
+(?<![aeiouáéíóú\-])j(?![aeiouáéíóú]) => i
+(?<![aeiouáéíóú\-])w(?![aeiouáéíóú]) => u
+# 10. A nasal or r left with no vowel beside it becomes syllabic.
+#([mn])(?=pʲ?#|tʲ?#) => #\1̩
+(?<=[^aeiouáéíóú\-#])([mn])(?=[pt]) => \1̩
+#r(?!ʲ?[aeiouáéíóú])(?=.) => #r̩
+(?<=[^aeiouáéíóú\-#])r(?!ʲ?[aeiouáéíóú̩])(?!̩) => r̩
+# 11. k between vowels becomes a glottal stop (written ʔ).
 k -> ʔ / {V}_{V}
 # --- Spelling ---
 ŋ -> ng

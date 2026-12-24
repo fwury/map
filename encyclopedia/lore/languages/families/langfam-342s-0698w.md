@@ -47,7 +47,7 @@ This language has no known relatives. It is spoken by foragers on the high ice o
 - **Vowels:** *a e i o u*.
 - **Syllables:** CV and CVC. Stress is on the root.
 
-Some scholars link the many ejectives to the thin air of high places, where they may cost less breath; others to the old Family 185 neighbours, who have a few.
+Some scholars link the many ejectives to the thin air of high places, where they may cost less breath; others to the old Family 185 neighbours, who have five.
 
 ### Grammar
 

@@ -31,13 +31,17 @@ This language has no known relatives. It is a survivor of the mosaic of 9,000 ye
 |---|---|
 | Spoken | Pre-176 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 19°N 54°E |
 | Homeland | a round, hilly island with dry savanna and thornscrub, about 400 m high in the middle; farming of millet and pulses with the short rains, goat-keeping, fishing on the reef |
-| Typology | agglutinative and prefixing; active–stative; object–verb–subject |
+| Typology | agglutinative and prefixing; pitch accent; active–stative; object–verb–subject |
 | Signature | ring-island space: every verb of motion says whether it goes inland, seaward, sunwise round the island or against the sun |
 | Neighbours then | no land neighbours; traders of [[langfam-428n-0576e\|Family 7]] and [[langfam-461n-0234e\|Family 1]] by sea, and the seafarers of [[langfam-012n-0542e\|Family 95]] to the south |
 
 ### Sounds
 
-Seventeen consonants: *p t k*, *b d g*, *m n ny ŋ*, *s h*, *ⱱ l r*, *w y*. The look of the language comes from *ⱱ*, the **labiodental flap**, a rare sound made by flicking the lower lip outward against the upper teeth, like a quick, soft *v*; and from *ə*, the neutral vowel of *about*. Six vowels: *a e i o u ə*. Syllables are CV; stress falls on the root's first syllable.
+Seventeen consonants: stops *p t ʈ c k*, nasals *m n ɳ ñ ŋ*, *s* and *ʂ*, *l ɭ r*, and *w y*. The hooked letters *ʈ ɳ ʂ ɭ* are **retroflex**, made with the tip of the tongue curled back; *c* is a palatal stop, close to the *t* of *tune* said quickly, *ñ* the *ny* of *canyon* and *ŋ* the *ng* of *sing*. No stop is voiced. There are seven vowels: *a e ɛ i o ɔ u*, where *ɛ* and *ɔ* are the open vowels of *bed* and *law*.
+
+**Clusters.** The look of the language comes from its crowded syllables. A word may begin with *s* and a stop or a nasal (\**stákut* "walk", \**sŋuŋúŋ* "man"), or with a stop or fricative and a liquid or glide (\**ʈloɳs* "arm", \**sɭot* "millet"). It may end in a nasal, liquid or glide with one more consonant (\**sñɛlt* "person"). A final stop in such a pair is dropped before a word that begins with a consonant and comes back before a vowel, so \**sñɛlt* is often heard as *sñɛl*.
+
+**The high.** One syllable of a word is said on a higher pitch, marked with an acute, and its place is learned with the word; words of one syllable are not marked. Normally the high stays on the root. To insist on a direction, speakers lift it off the root and put it on the direction prefix: \**mi-wa-stákut* "I am walking sunwise", \**mi-wá-stakut* "it is *sunwise* that I am walking".
 
 ### Grammar
 
@@ -45,63 +49,63 @@ Seventeen consonants: *p t k*, *b d g*, *m n ny ŋ*, *s h*, *ⱱ l r*, *w y*. Th
 
 | Prefix | Direction |
 |---|---|
-| \**ⱱa-* | inland, toward the mountain |
-| \**nyi-* | seaward, toward the shore |
-| \**ku-* | sunwise round the island (the way the sun moves: east, south, west) |
-| \**tə-* | against the sun round the island |
+| \**twɛ-* | inland, toward the mountain |
+| \**sɛ-* | seaward, toward the shore |
+| \**wa-* | sunwise round the island (the way the sun moves: east, south, west) |
+| \**ɭu-* | against the sun round the island |
 
 Left, right, north and south do not exist. A pot is "on the sunwise side of the hearth", a person's arm is "the inland arm" or "the seaward arm" depending on where they stand, and boats leave a beach "sunwise" or "against the sun". Off the island, at sea, speakers fall back on the last direction they set out in.
 
-**Active and stative persons.** The verb takes one of two sets of person prefixes, before the direction prefix. Acts done on purpose take the **agent** set (\**mə-* I, \**sa-* you, none for he or she); things that happen to someone take the **patient** set (\**ŋi-* I, \**lo-* you, none). So \**mə-tə-ⱱora* "I walked round against the sun", but \**ŋi-tə-lume* "I drifted round against the sun", carried by the current.
+**Active and stative persons.** The verb takes one of two sets of person prefixes, before the direction prefix. Acts done on purpose take the **agent** set (\**mi-* I, \**ri-* you, none for he or she); things that happen to someone take the **patient** set (\**ʈi-* I, \**mo-* you, none). So \**mi-ɭu-stákut* "I walked round against the sun", but \**ʈi-ɭu-yɛkwíc* "I drifted round against the sun", carried by the current.
 
-**Order.** The object comes first, then the verb, then the subject: \**nyeka ku-taro Həmo* "Həmo drove the goats sunwise round". Scholars think the order arose from topic-fronting: the thing talked about came first, and the doer was added at the end when needed.
+**Order.** The object comes first, then the verb, then the subject: \**áɳrɛʂ wa-srɛ́ʈaɭs Senk* "Senk drove the goats sunwise round". Scholars think the order arose from topic-fronting: the thing talked about came first, and the doer was added at the end when needed.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Nyeka ku-taro Həmo.* | goat SUNWISE-drive Həmo | Həmo drove the goats round the island, sunwise. |
-| \**Ŋi-tə-lume.* | 1SG.PAT-AGAINST.SUN-drift | I drifted round against the sun (the current took me). |
+| \**Áɳrɛʂ wa-srɛ́ʈaɭs Senk.* | goat SUNWISE-drive Senk | Senk drove the goats round the island, sunwise. |
+| \**Ʈi-ɭu-yɛkwíc.* | 1SG.PAT-AGAINST.SUN-drift | I drifted round against the sun (the current took me). |
 
 ### Speech and use
 
 - **Sunwise is right.** Going sunwise is the proper, lucky way: funerals go against the sun, and a guest who walks against the sun round a house is taken to be bringing bad news. Directions given "against the sun" are a polite way of warning someone off.
-- **Greeting.** People meeting on a path ask \**Sa-ku-ⱱora?* "Are you walking sunwise?", naming the direction the other person seems to be taking, and the answer is the direction they really are going. Two people going the same way walk on together.
-- **Rain.** The short rains come from the sea on one side of the island, and the words for good and bad luck are \**nyi-sabi* "rain from seaward" and \**ⱱa-sabi* "rain from inland", from the side the rain arrives.
+- **Greeting.** People meeting on a path ask \**Ri-wa-stákut?* "Are you walking sunwise?", naming the direction the other person seems to be taking, and the answer is the direction they really are going, with the high moved onto it: \**Mi-wá-stakut* "Sunwise", or \**Mi-twɛ́-stakut* "No, inland". Two people going the same way walk on together.
+- **Rain.** The short rains come from the sea on one side of the island, and the words for good and bad luck are \**sɛ-si* "rain from seaward" and \**twɛ-si* "rain from inland", from the side the rain arrives.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**ruⱱe* | person |
-| \**dela* | man |
-| \**sonə* | woman |
-| \**pipo* | child |
-| \**wana* | head |
-| \**misə* | eye |
-| \**ⱱalo* | arm and hand |
-| \**kədi* | foot |
-| \**ŋome* | island; the whole land |
-| \**hoⱱə* | mountain |
-| \**gəna* | shore |
-| \**lumə* | sea |
-| \**nyeka* | goat |
-| \**tamə* | millet |
-| \**sabi* | rain |
-| \**walu* | sun |
-| \**Ina* | the great moon; a month |
-| \**Pəri* | the small moon |
-| \**ruka* | fire |
-| \**taro* | drive (animals) |
-| \**ⱱora* | walk |
-| \**lume* | drift |
-| \**neⱱi* | see |
-| \**hamə* | eat |
-| \**budi* | die |
-| \**səka* | one |
-| \**diro* | two |
+| \**sñɛlt* | person |
+| \**sŋuŋúŋ* | man |
+| \**sors* | woman |
+| \**ol* | child |
+| \**swɔk* | head |
+| \**ŋɛñɛ́* | eye |
+| \**ʈloɳs* | arm and hand |
+| \**ɭɛñɳɛ́* | foot |
+| \**ɳɔwó* | island; the whole land |
+| \**ret* | mountain |
+| \**yɔyk* | shore |
+| \**lɔŋ* | sea |
+| \**áɳrɛʂ* | goat |
+| \**sɭot* | millet |
+| \**si* | rain |
+| \**uʈ* | sun |
+| \**ɭówu* | the great moon; a month |
+| \**Ʈwun* | the small moon |
+| \**yuɳs* | fire |
+| \**srɛ́ʈaɭs* | drive (animals) |
+| \**stákut* | walk |
+| \**yɛkwíc* | drift |
+| \**ɳɛcár* | see |
+| \**reʂ* | eat |
+| \**swuʈ* | die |
+| \**tiys* | one |
+| \**kaʂ* | two |
 
-**Loans.** From the [[langfam-428n-0576e|Family 7]] traders came \**kret* "goat", as *kərete*, now the word for a he-goat; \**xet* "barley", as *heta*, though the islanders grow millet; and \**q'ep* "debt", as *kepə*.
+**Loans.** From the [[langfam-428n-0576e|Family 7]] traders came \**kret* "goat", taken over whole as *kret*, now the word for a he-goat; \**xet* "barley", as *ket*, though the islanders grow millet; and \**q'ep* "debt", as *kep*, without the pop of its first sound.
 
 ### Today
 

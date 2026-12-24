@@ -18,5 +18,5 @@ Regenerate with:
     done
 
 Branch looks, in brief:
-- **24.1** (Mainland): pretonic syncope of the first vowel (dacor > dcor, tulasel > tlasel) giving heavy initial clusters; ʔ lost before a consonant; w-, y- > u-, i- before a consonant; q > x; inverse shows as l + the returning root vowel; particles di, fe, gu, ci fused as prefixes d- f- g- c-.
+- **24.1** (Mainland): pretonic syncope of the first vowel (dacor > dcor, tulasel > tlasel) giving heavy initial clusters, but not after q; ʔ lost before a consonant; w-, y- > u-, i- before a consonant; q > pharyngeals ħ (at the end or after a voiceless consonant) and ʕ (elsewhere), with i e u > e a o beside them (namuq > nmoħ, qedum > ʕadum); inverse shows as l + the returning root vowel; particles di, fe, gu, ci fused as prefixes d- f- g- c-.
 - **24.2** (Island): conservative; q > ʔ; b d g > v ð gh between vowels; final b d g > p t k; c > s, j > y; pair class grew; sea creatures "many"; di became a definite article.

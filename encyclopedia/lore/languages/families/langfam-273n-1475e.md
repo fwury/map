@@ -38,28 +38,34 @@ The ancestor of the family's two branches is known by reconstruction, thinly: th
 |---|---|
 | Spoken | 9,000 years ago or more, around 27°N 148°E |
 | Homeland | warm coastal rainforest at about 400 m, running down to the shore; foraging in forest and on the beach |
-| Typology | agglutinative; active–stative; subject–verb–object; evidentials |
+| Typology | agglutinative; active–stative; subject–verb–object; evidentials; tonal |
 | Signature | an omen evidential: "I know this by a sign", above all by the call of the night-bird |
 | Neighbours then | the [[mukpik]], night-birds of the same forests, whose language ([[langfam-298n-1444e|Family 72]]) is hoots and trills; no human neighbours by land |
 
 ### Sounds
 
-Seventeen consonants, written with many digraphs: *p t k*, *b d g*, *th* (as in *thin*), *dh* (as in *this*), *s*, *lh* (a voiceless *l*), *h*, *m n nh* (*nh* is the *ny* of *canyon*), *l r w*. Four vowels: *a e i o*. Syllables are CV, except that a word may begin with a vowel; words end in a vowel. Stress is on the first syllable.
+**Consonants.** Twenty: plain stops *p t k*, breathy-released stops *pʰ tʰ kʰ*, voiced stops *b d g*, the affricates *ts* and *tsʰ*, *s*, *h*, the nasals *m n ŋ* (*ŋ* as in *sing*), and *l r w y*. The raised *ʰ* is a puff of breath after the stop, so *p*, *pʰ* and *b* are three different sounds.
+
+**Vowels.** Nine, a large set: *i ɨ u*, *e ə o*, *ɛ a ɔ*. *ɛ* and *ɔ* are the open vowels of *bed* and *law*; *ə* is the weak vowel at the start of *about*, but here it can carry a tone and be the main vowel of a word (\**pə̀hə̄m* "die"); *ɨ* is said between *i* and *u*.
+
+**Tones.** Three: high (*á*), mid (*ā*) and low (*à*). A low tone also lowers every high tone after it in the same sentence, so that a statement goes down in steps, and a high tone at its end may be no higher than a mid one at its beginning. In a question the steps are left out and the voice stays up. Hausa, in West Africa, does the same.
+
+**Syllables** begin with at most one consonant and may end in *p t k b d g*, a nasal, *s*, *l* or *r*. A stop that closes a syllable turns into a nasal before another nasal: the prefix \**tsúb-* "you" in \**tsúb-nūŋ* "you catch" is said [tsúmnūŋ]. Korean has the same rule. All syllables have the same weight, and there is no stress.
 
 ### Grammar
 
-**Active–stative.** The verb takes a prefix for its subject, and the prefix depends on whether the subject acts or undergoes. Acting: \**ma-* (I), \**ki-* (you), \**a-* (he, she). Undergoing: \**nhe-* (I), \**thi-* (you), \**ne-* (he, she). \**Ma-loga* "I walk", but \**nhe-lhoka* "I die" and \**nhe-sima* "I am cold". Objects follow the verb, with no ending. Order is subject, verb, object.
+**Active–stative.** The verb takes a prefix for its subject, and the prefix depends on whether the subject acts or undergoes. Acting: \**pī-* (I), \**tsúb-* (you), \**gó-* (he, she). Undergoing: \**tʰūm-* (I), \**ŋò-* (you), \**hɨ̄-* (he, she). \**Pī-nésūt* "I walk", but \**tʰūm-pə̀hə̄m* "I die" and \**tʰūm-tɔ̀sēl* "I am cold". Objects follow the verb, with no ending. Order is subject, verb, object.
 
 **Evidentials.** Every statement about something the speaker did not do ends in a suffix that says how they know it:
 
 | Suffix | Source |
 |---|---|
-| \**-tha* | I saw it |
-| \**-ri* | I was told |
-| \**-gale* | I work it out from traces |
-| \**-dho* | I know it by an omen |
+| \**-mīr* | I saw it |
+| \**-bū* | I was told |
+| \**-tʰè* | I work it out from traces |
+| \**-kʰū* | I know it by an omen |
 
-The omen evidential \**-dho* is the family's signature. Its signs are fixed: the call of the **night-bird**, the Mukpik, near a house; a bird crossing the path from the left; a fire that hisses with no wood wet; a sudden silence of the frogs. The dead are known to be dead by \**-dho* long before any messenger arrives, and the future can be stated with it as fact: \**Ne-lhoka-dho* "he will die, by the omen". Dreams do not count as omens; a dream is the sleeper's own business.
+The omen evidential \**-kʰū* is the family's signature. Its signs are fixed: the call of the **night-bird**, the Mukpik, near a house; a bird crossing the path from the left; a fire that hisses with no wood wet; a sudden silence of the frogs. The dead are known to be dead by \**-kʰū* long before any messenger arrives, and the future can be stated with it as fact: \**Hɨ̄-pə̀hə̄m-kʰū* "he will die, by the omen". Dreams do not count as omens; a dream is the sleeper's own business.
 
 The belief probably comes from the [[mukpik]] themselves. They are drawn to the dying, and are seen near them more often than chance; the people of this coast, like most who know the Mukpik, read their calls as death announced.
 
@@ -67,12 +73,12 @@ The belief probably comes from the [[mukpik]] themselves. They are drawn to the 
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Bathi ne-lhoka-dho.* | man 3.UNDERGO-die-OMEN | The man has died (I know by an omen). |
-| \**Dhena a-gira-tha poli.* | woman 3.ACT-catch-SEEN crab | The woman caught a crab (I saw it). |
+| \**Rāk hɨ̄-pə̀hə̄m-kʰū.* | man 3.UNDERGO-die-OMEN | The man has died (I know by an omen). |
+| \**Dɛ̀pʰì gó-nūŋ-mīr tɛ̀.* | woman 3.ACT-catch-SEEN crab | The woman caught a crab (I saw it). |
 
 ### Speech and use
 
-- **Silence at the call.** When the night-bird calls, all talk in the house stops until it has called three times or flown. Then someone says the omen aloud with \**-dho*, naming no one: "someone will be sick". To name the person would bind the omen to them.
+- **Silence at the call.** When the night-bird calls, all talk in the house stops until it has called three times or flown. Then someone says the omen aloud with \**-kʰū*, naming no one: "someone will be sick". To name the person would bind the omen to them.
 - **Challenging an omen.** An omen claim can be disputed, but only with another omen: "the frogs sang after it". A bare denial is rude.
 - **Never to the face.** An omen is never told to the person it concerns, only to their kin.
 
@@ -80,38 +86,38 @@ The belief probably comes from the [[mukpik]] themselves. They are drawn to the 
 
 | Proto-form | Meaning |
 |---|---|
-| \**bathi* | man |
-| \**dhena* | woman |
-| \**tole* | child |
-| \**hohi* | night-bird, the Mukpik |
-| \**gado* | omen, sign |
-| \**lhowe* | ghost |
-| \**paga* | head |
-| \**nhida* | eye |
-| \**rema* | hand |
-| \**thepe* | blood |
-| \**sali* | forest |
-| \**poli* | crab |
-| \**dheba* | sea |
-| \**higa* | shore |
-| \**dilo* | rain |
-| \**bothe* | fire |
-| \**mahi* | sun |
-| \**doni* | night |
-| \**Lhera* | the great moon; a month |
-| \**Bota* | the small moon |
-| \**gira* | catch |
-| \**loga* | walk |
-| \**lhoka* | die |
-| \**sima* | be cold |
-| \**kedha* | see |
-| \**noro* | eat |
-| \**heta* | one |
-| \**doga* | two |
+| \**rāk* | man |
+| \**dɛ̀pʰì* | woman |
+| \**ŋóŋ* | child |
+| \**lɛ̀g* | night-bird, the Mukpik |
+| \**dúd* | omen, sign |
+| \**kʰə́gɛ́* | ghost |
+| \**lù* | head |
+| \**ō* | eye |
+| \**tsʰūl* | hand |
+| \**bús* | blood |
+| \**kúp* | forest |
+| \**tɛ̀* | crab |
+| \**tsʰɨ̀* | sea |
+| \**hīn* | shore |
+| \**ŋù* | rain |
+| \**séndōd* | fire |
+| \**wántùr* | sun |
+| \**lāsò* | night |
+| \**dīn* | the great moon; a month |
+| \**pá* | the small moon |
+| \**nūŋ* | catch |
+| \**nésūt* | walk |
+| \**pə̀hə̄m* | die |
+| \**tɔ̀sēl* | be cold |
+| \**só* | see |
+| \**yūd* | eat |
+| \**íp* | one |
+| \**gúmyù* | two |
 
-**Loans.** In later times, from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] along the coast: \**tsuwaǃa* "boat" as *thowaka*, and \**ǃaka* "shark" as *gaka*.
+**Loans.** In later times, from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] along the coast: \**tsuwaǃa* "boat" as *tsūwákà*, and \**ǃaka* "shark" as *gákà*, the clicks becoming plain stops.
 
 ### In the daughters
 
 - **Branch 168.1** (about 21,000 speakers, around 27°N 145°E, wet coastal forest) keeps all four evidentials, and has added the call of a second bird, a nightjar, as a "good" omen.
-- **Branch 168.2** (about 3,800, around 28°N 146°E, drier forest with about 1,000 mm of rain) has merged \**-gale* into \**-dho*: any knowledge not seen or told is "by a sign". Most of its speakers are now bilingual in a Family 3 language, and it is endangered.
+- **Branch 168.2** (about 3,800, around 28°N 146°E, drier forest with about 1,000 mm of rain) has only two tones, high and low, and has merged \**-tʰè* into \**-kʰū*: any knowledge not seen or told is "by a sign". Most of its speakers are now bilingual in a Family 3 language, and it is endangered.

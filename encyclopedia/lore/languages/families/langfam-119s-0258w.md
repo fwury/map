@@ -42,59 +42,70 @@ The ancestor of the family was spoken 9,000 years ago or more on the high páram
 |---|---|
 | Spoken | 9,000 years ago or more, around 12°S 26°W |
 | Homeland | cold, extremely wet páramo at about 3,150 m (about 3 °C on average, with over 5,000 mm of rain and sleet a year), under glaciers; hunting deer and wild grazers, snaring cavies, gathering tubers |
-| Typology | fusional, with tense by vowel change (ablaut); nominative–accusative; verb–subject–object |
+| Typology | fusional and tonal, with tense by vowel change (ablaut); nominative–accusative; verb–subject–object |
 | Signature | the future is behind: past tense is "in front", future tense "behind", in grammar and in gesture |
 | Neighbours then | the ancestors of [[langfam-143s-0261w|Family 113]] to the south, [[langfam-165s-0224w|Family 54]] in the cloud forest below and [[langfam-132s-0288w|Family 138]] and [[langfam-154s-0279w|Family 76]] to the west |
 
 ### Sounds
 
-**Consonants.** Eighteen. *þ* is the *th* of "thin" and *ð* the *th* of "this"; *ll* is a voiceless *l*, as in Welsh *Llan-*, and *rh* a voiceless trill.
+**Consonants.** Eleven, all of them voiceless except the nasals, *r* and *y*. *č* is the *ch* of "church", *ñ* the *ny* of "canyon", and *x* the *ch* of Scottish *loch*.
 
-| | Labial | Dental | Alveolar | Velar | Glottal |
-|---|---|---|---|---|---|
-| Voiceless stop | \**p* | | \**t* | \**k* | |
-| Voiced stop | \**b* | | \**d* | \**g* | |
-| Fricative | | \**þ*, \**ð* | \**s* | | \**h* |
-| Nasal | \**m* | | \**n* | | |
-| Lateral | | | \**l*, \**ll* | | |
-| Trill | | | \**r*, \**rh* | | |
-| Glide | \**w* | | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* |
+| Affricate | | | \**č* | |
+| Fricative | | \**s* | | \**x* |
+| Nasal | \**m* | \**n* | \**ñ* | |
+| Trill | | \**r* | | |
+| Glide | | | \**y* | |
 
-**Vowels.** Five, *a, e, i, o, u*, each short or long; long vowels are written double: \**ðaaþ* "face, front".
+**Vowels.** Six, in two rows of the mouth that matter to the grammar: front *i, ɛ*, back *u, o, ɔ*, and *a* between them. *ɛ* and *ɔ* are open, as in "bed" and "law". All but *o* also come nasal: *ã, ɛ̃, ĩ, ɔ̃, ũ*.
 
-**Syllables and stress.** Most roots are one syllable, CVC. Doubled consonants are common at the end of roots (\**rhenn* "deer"). Stress falls on the root.
+**Tones.** Each syllable is high (written *á*) or low (unmarked): \**rí̃x* "face, front" is high, \**xĩč* "fog" low.
+
+**Syllables.** (C)V and (C)VC. Any consonant but *y* may close a syllable. Most verb roots are one closed syllable.
+
+**The two sounds of *x*.** After a front vowel *x* moved forward in the mouth, like the *ch* of German *ich*; after *a* or a back vowel it was rough, like the *ch* of German *ach*. The words for front and back show both: \**rí̃x* [rĩ́ç] "front", \**yɔ́x* "back". Speakers liked to point out that each word is said in the part of the mouth it names.
 
 ### Grammar
 
 **Tense by ablaut.** Tense is shown by changing the root's vowel, and the changes picture time in space:
-- the **present** uses the plain root: \**þer-* "walk";
-- the **past**, "in front", lengthens the vowel: \**þeer-* "walked";
-- the **future**, "behind", moves the vowel to the back of the mouth: *a* and *e* become *o*, *i* becomes *u*: \**þor-* "will walk".
+- the **present** uses the plain root: \**ñám-* "walk";
+- the **past**, "in front", moves the vowel to the front of the mouth: \**ñɛ́m-* "walked";
+- the **future**, "behind", moves it to the back: \**ñɔ́m-* "will walk".
 
-Roots with *o* or *u* cannot move further back, and mark the future with the ending \**-ub* instead.
+| Plain vowel | Past (front) | Future (back) |
+|---|---|---|
+| \**a* | \**ɛ* | \**ɔ* |
+| \**ɛ* | ending \**-ɛ́č* | \**o* |
+| \**i* | ending \**-ɛ́č* | \**u* |
+| \**ɔ* | \**ɛ* | ending \**-ut* |
+| \**o*, \**u* | \**i* | ending \**-ut* |
 
-**Person endings** follow, fused with number: \**-im* (I), \**-iþ* (you), none (he, she), \**-imi* (we), \**-iþi* (you all), \**-in* (they). So \**þerim* "I walk", \**þeerim* "I walked", \**þorim* "I will walk".
+A vowel that already stands at the front cannot move further forward, and one at the back cannot move further back; such roots take an ending instead. So \**číx-* "come" has the past \**číx-ɛ́č-* and the future \**čúx-*, while \**ñũn-* "eat" has the past \**ñĩn-* and the future \**ñũn-ut-*. Tone and nasality stay as they are in the plain root. Since there is no nasal *o*, nasal *ɛ̃* moves back to *ɔ̃*.
 
-**Front and back.** The words for front and back are also the words for past and future: \**ðaaþ* is the face, what lies before it and the time gone by; \**gub* is the back, what lies behind and the time to come. "Last year" is \**ðaaþ-ið*, "in front"; "next year" \**gub-ið*, "behind". Speakers pointed forward when they spoke of the past and over the shoulder when they spoke of the future. The reasoning, as later speakers explained it, is that one can see what has happened, and cannot see what has not. On Earth, the Aymara of the Andes picture time the same way.
+**Person endings** follow, fused with number: \**-sa* (I), \**-čó* (you), none (he, she), \**-rú̃* (we), \**-yĩ* (you all), \**-pá* (they). So \**ñámsa* "I walk", \**ñɛ́msa* "I walked", \**ñɔ́msa* "I will walk".
 
-**Nouns** have an accusative \**-a* (plural \**-ad*), a genitive \**-ul* and a locative \**-ið*; the subject is bare.
+**Front and back.** The words for front and back are also the words for past and future: \**rí̃x* is the face, what lies before it and the time gone by; \**yɔ́x* is the back, what lies behind and the time to come. "Last year" is \**rí̃x-tɔ́*, "in front"; "next year" \**yɔ́x-tɔ́*, "behind". Speakers pointed forward when they spoke of the past and over the shoulder when they spoke of the future. The reasoning, as later speakers explained it, is that one can see what has happened, and cannot see what has not. On Earth, the Aymara of the Andes picture time the same way.
 
-**Order.** Verb, subject, object: \**Keel gaþ rhenna* "the man saw the deer". Possessors and adjectives follow the noun. Negation is \**ma* before the verb.
+**Nouns** have an accusative \**-ɔ* (plural \**-ɔx*), a genitive \**-xí* and a locative \**-tɔ́*; the subject is bare. A final vowel drops before the accusative: \**póko* "deer", \**pók-ɔ*.
+
+**Order.** Verb, subject, object: \**Kɛ́ñ ñisús pók-ɔ* "the man saw the deer". Possessors and adjectives follow the noun. Negation is \**tũ* before the verb.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Keel gaþ rhenna.* | see.PST man deer-ACC | The man saw the deer. |
-| \**Kol-iþ rhenna gub-ið?* | see.FUT-2SG deer-ACC back-LOC | Will you see deer tomorrow? (literally "behind") |
-| \**Ma nesim gub-a.* | NEG know-1SG back-ACC | I do not know the future. (A common saying: "I cannot see behind me".) |
+| \**Kɛ́ñ ñisús pók-ɔ.* | see.PST man deer-ACC | The man saw the deer. |
+| \**Kɔ́ñ-čó pók-ɔ yɔ́x-tɔ́?* | see.FUT-2SG deer-ACC back-LOC | Will you see deer tomorrow? (literally "behind") |
+| \**Tũ sãm-sa yɔ́x-ɔ.* | NEG know-1SG back-ACC | I do not know the future. (A common saying: "I cannot see behind me".) |
 
 ### Speech and use
 
-- **Plans are spoken humbly.** Since the future is behind one's back, talk of plans is hedged, and a person who speaks confidently about tomorrow is mocked as \**gub-kel*, "back-seer", a name also given to diviners.
+- **Plans are spoken humbly.** Since the future is behind one's back, talk of plans is hedged, and a person who speaks confidently about tomorrow is mocked as \**yɔ́x-káñ*, "back-seer", a name also given to diviners.
 - **Diviners** looked over their shoulder into pools of meltwater to "see behind".
 - **The dead go ahead.** The dead have entered the past, so they walk "in front" of the living, and mourners say they will "follow the dead's backs". Speaking of the dead as "behind" is a curse, since it means they have not passed on.
-- **The greeting** is \**Duu ðaaþ-ið?* "What is in front?", that is, "what have you done today?".
+- **The greeting** is \**Sunič rí̃x-tɔ́?* "What is in front?", that is, "what have you done today?".
 
 ### Vocabulary
 
@@ -102,56 +113,56 @@ The vocabulary is that of hunters on wet, high grassland under the ice. It has w
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**lleþ* | person | |
-| \**gaþ* | man | |
-| \**ðima* | woman | |
-| \**llern* | child | |
-| \**innu* | mother | |
-| \**ruþ* | father | |
-| \**goob* | sibling | |
-| \**berra* | spouse | |
-| \**ðaaþ* | face, front; the past | |
-| \**gub* | back; the future | |
-| \**kuþ* | head | |
-| \**neeg* | eye | |
-| \**þull* | ear | |
-| \**dess* | hand | |
-| \**rhiþ* | foot | |
-| \**ðurn* | heart | |
-| \**rhamm* | blood | |
-| \**anð* | breath, soul | |
-| \**ollo* | ice | |
-| \**sibbi* | snow | |
-| \**gell* | sleet | |
-| \**noþ* | cloud | |
-| \**mull* | fog | |
-| \**teþ* | rain | |
-| \**þaa* | water | |
-| \**lloþ* | lake | |
-| \**ker* | stone | |
-| \**tunn* | mountain | |
-| \**rhaas* | sun | |
-| \**ðeel* | the great moon; a month | |
-| \**boma* | the small moon | |
-| \**nob* | night | |
-| \**rhenn* | deer | |
-| \**wiþ* | wild woolly grazer | |
-| \**bikk* | cavy | |
-| \**hess* | fire | |
-| \**bod* | house | |
-| \**duu* | what | |
-| \**þer-* | walk | |
-| \**dab-* | come | |
-| \**kel-* | see | |
-| \**nes-* | know | |
-| \**ðal-* | say | |
-| \**mib-* | eat | |
-| \**loð-* | die | Future \**loðub* |
-| \**ler-* | hunt | |
+| \**yakɔñɔ́* | person | |
+| \**ñisús* | man | |
+| \**tunãm* | woman | |
+| \**xona* | child | |
+| \**tisut* | mother | |
+| \**mi* | father | |
+| \**yoya* | sibling | |
+| \**čɛ́syó* | spouse | |
+| \**rí̃x* | face, front; the past | |
+| \**yɔ́x* | back; the future | |
+| \**sɔkú* | head | |
+| \**nɔna* | eye | |
+| \**níxnɔ* | ear | |
+| \**ɛ́yik* | hand | |
+| \**rupá* | foot | |
+| \**únɛ́* | heart | |
+| \**yo* | blood | |
+| \**čá̃* | breath, soul | |
+| \**ñúrum* | ice | |
+| \**rútúk* | snow | |
+| \**rispím* | sleet | |
+| \**parux* | cloud | |
+| \**xĩč* | fog | |
+| \**rã* | rain | |
+| \**xũxno* | water | |
+| \**túyi* | lake | |
+| \**sočɔ* | stone | |
+| \**ɔ́nu* | mountain | |
+| \**muxčoñ* | sun | |
+| \**xɔrá̃s* | the great moon; a month | |
+| \**pú̃ki* | the small moon | |
+| \**čɛxú̃s* | night | |
+| \**póko* | deer | |
+| \**xɛ́̃xú* | wild woolly grazer | |
+| \**pupĩk* | cavy | |
+| \**rɔ́syo* | fire | |
+| \**suñ* | house | |
+| \**sunič* | what | |
+| \**ñám-* | walk | |
+| \**číx-* | come | |
+| \**káñ-* | see | |
+| \**sãm-* | know | |
+| \**yãk-* | say | |
+| \**ñũn-* | eat | |
+| \**mɔ́p-* | die | Past \**mɛ́p-*, future \**mɔ́p-ut-* |
+| \**yír-* | hunt | |
 
-**Loans.** All loans are in the daughters. Family 1 borders almost half the family's land today, and Branch 131.2 took from its branch 1.2 the numeral *þal* "three" (Proto-1.2 \**θal*, Family 1 \**tʰal*) and *num* "dream" (\**nume*, Family 1 \**ňumi*). A dream, in 131.2, is where one "sees behind", so dreams are told with future verbs.
+**Loans.** All loans are in the daughters. Family 1 borders almost half the family's land today, and Branch 131.2 took from its branch 1.2 the numeral *tox* "three" (Proto-1.2 \**θoh*, Family 1 \**tʰox*) and *nor* "dream" (\**nole*, Family 1 \**ňoli*). It has no *θ*, *h* or *l*, and used *t*, *x* and *r*. A dream, in 131.2, is where one "sees behind", so dreams are told with future verbs.
 
 ### In the daughters
 
-- **Branch 131.1** (about 93,000 speakers, on páramo around 13°S 27°W, at about 3,200 m) kept the ablaut, but lost vowel length, so the past is now marked by a falling pitch on the root.
-- **Branch 131.2** (about 66,000, on páramo and ice around 12°S 26°W, at about 3,100 m) kept all three stems and added a fourth, for the far future, with a doubled back vowel: *þoor-* "will walk, some day".
+- **Branch 131.1** (about 93,000 speakers, on páramo around 13°S 27°W, at about 3,200 m) kept the ablaut, but its *ɛ* fell together with *a*, so the past of most verbs is now marked by a falling pitch on the root: *ñâm-* "walked".
+- **Branch 131.2** (about 66,000, on páramo and ice around 12°S 26°W, at about 3,100 m) kept all three stems and added a fourth, for the far future, with both the back vowel and the ending: *ñɔ́m-ut-* "will walk, some day".

@@ -31,74 +31,80 @@ This language has no known relatives. It is spoken by about 1,300 fishing people
 |---|---|
 | Spoken | Pre-225 perhaps 1,500 years ago; the language is a survivor of 9,000 years or more, around 3.7°N 76°E |
 | Homeland | a hot, low island of thornscrub with a fringing reef; diving for shellfish and fish, line fishing from canoes |
-| Typology | isolating; active–stative; subject–verb–object |
-| Signature | breath reckoning: time, depth and distance are counted in held breaths, and \**haa* "breath" is the language's one measure word |
+| Typology | isolating; pitch accent; active–stative; subject–verb–object |
+| Signature | breath reckoning: time, depth and distance are counted in held breaths, and \**xefúñ* "breath" is the language's one measure word |
 | Neighbours then | no land neighbours; the islanders of [[langfam-085n-0764e\|Family 208]] and [[langfam-094n-0750e\|Family 224]] by sea |
 
 ### Sounds
 
-Fourteen consonants: *p t k ʔ*, *m n ŋ*, *s h*, *l r*, *w y*, and *b*. Five vowels, *a e i o u*, short or long; long vowels are written double (*aa*). Syllables are CV or CVV, with *ŋ* allowed at the end; stress falls on the first syllable.
+Twenty consonants: *p t c k ʔ*, breathed *pʰ tʰ cʰ kʰ*, *m n ñ ŋ*, *f s š x*, *l*, *w y*. A raised *ʰ* marks a stop let go with a puff of breath; *c* is a palatal stop, close to the *t* of *tune* said quickly, *ñ* the *ny* of *canyon*, *š* the *sh* of *ship*, *x* the *ch* of *loch* and *ʔ* a catch in the throat. No stop is voiced, and there is no *r*. Six vowels, *a e ə i o u*, where *ə* is the neutral vowel of *about*. A syllable is (C)V(C), and breathed stops never close one.
+
+One syllable of a word is said on a higher pitch, marked with an acute, and its place has to be learned: \**xefúñ* "breath" but \**pʰéma* "sea". Words of one syllable are left unmarked.
+
+**The lost puff.** The puff of a breathed stop costs air, and it is the first thing to go when air is short. A diver who has just come up says \**cʰak* "canoe" as *cak* and \**pʰéma* "sea" as *péma* until the breath is back. Speakers judge how deep someone has been by how long the puffs stay away, and boys leave them out on purpose to sound as if they had been deep.
+
+**The catch.** When a word ending in *ʔ* stands before one beginning with a stop, the catch melts into that stop, which is held long: \**soyáʔ ke* is heard as *soyák ke*. Doubled consonants inside words, as in \**ə́cce* "faint", may have the same source.
 
 ### Grammar
 
-**Isolating.** Words do not change. The order is subject, verb, object; tense is shown by particles before the verb, \**ʔaa* "already" and \**po* "will".
+**Isolating.** Words do not change. The order is subject, verb, object; tense is shown by particles before the verb, \**ke* "already" and \**fe* "will".
 
 **Active and stative subjects.** The language has two sets of pronouns. The **active** set is used for someone who acts on purpose, the **stative** set for someone to whom something happens:
 
 | | Active | Stative |
 |---|---|---|
-| I | \**ŋo* | \**mii* |
-| you | \**ta* | \**kaa* |
-| he, she | \**ni* | \**hee* |
+| I | \**ŋə* | \**ña* |
+| you | \**ci* | \**ox* |
+| he, she | \**tu* | \**ut* |
 
-A noun subject that acts on purpose is introduced by \**ʔe*; one that undergoes takes nothing. \**Ŋo luu* "I dived", but \**mii mapu* "I fainted (underwater)".
+A noun subject that acts on purpose is introduced by \**xi*; one that undergoes takes nothing. \**Ŋə múšcʰik* "I dived", but \**ña ə́cce* "I fainted (underwater)".
 
-**Breath reckoning.** Divers measure everything in held breaths. \**Haa* "breath" is used after numbers for time (how long a dive lasted, how long one waited), for depth (how many breaths it takes to reach the bottom) and for distance (how far one can swim underwater). It is the only measure word in the language: the day is not divided into hours, and a long wait is "fifty breaths". A diver's standing in the village is said in breaths: a "seven-breath man" or "seven-breath woman" is someone who can reach a seven-breath depth.
+**Breath reckoning.** Divers measure everything in held breaths. \**Xefúñ* "breath" is used after numbers for time (how long a dive lasted, how long one waited), for depth (how many breaths it takes to reach the bottom) and for distance (how far one can swim underwater). It is the only measure word in the language: the day is not divided into hours, and a long wait is "fifty breaths". A diver's standing in the village is said in breaths: a "seven-breath man" or "seven-breath woman" is someone who can reach a seven-breath depth.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ŋo ʔaa luu pooki haa.* | 1SG.ACT already dive three breath | I dived to three breaths' depth. |
-| \**ʔe Kaaro tiŋa wuuŋa peŋe haa.* | ACT Kaaro wait canoe five breath | Kaaro waited five breaths for the canoe. |
+| \**Ŋə ke múšcʰik lúmkas xefúñ.* | 1SG.ACT already dive three breath | I dived to three breaths' depth. |
+| \**xi Tamós nicím cʰak su xefúñ.* | ACT Kaaro wait canoe five breath | Kaaro waited five breaths for the canoe. |
 
 ### Speech and use
 
 - **Requests in one breath.** A request should be short enough to make "in one breath". A long request is felt as pressure, and is answered with silence.
 - **Silence at sea.** On the reef, divers do not speak between dives; they count breaths by tapping fingers on the canoe's side, and the tapping is a code of its own.
-- **Death.** A death is told with \**Ni haa ʔoti*, "their breath is out", and in mourning the dead person's number of breaths is announced as their praise.
+- **Death.** A death is told with \**Ut xefúñ tušú*, "their breath is out", with the stative pronoun, since no one does it on purpose, and in mourning the dead person's number of breaths is announced as their praise.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**yeele* | person |
-| \**baku* | man |
-| \**nuume* | woman |
-| \**kiʔi* | child |
-| \**pasu* | head |
-| \**miro* | eye |
-| \**haa* | breath; a held breath as a measure |
-| \**rooku* | chest, lungs |
-| \**wuuŋa* | canoe |
-| \**riipo* | reef |
-| \**hiiŋa* | sea |
-| \**soku* | fish |
-| \**kooŋe* | shellfish |
-| \**tepi* | thornbush |
-| \**ʔaasa* | sun |
-| \**Meela* | the great moon; a month |
-| \**ʔome* | the small moon |
-| \**luu* | dive |
-| \**mapu* | faint, black out |
-| \**tiŋa* | wait |
-| \**ʔoti* | go out, end |
-| \**nene* | see |
-| \**hoʔa* | eat |
-| \**ʔiiŋ* | one |
-| \**weʔo* | two |
-| \**pooki* | three |
-| \**peŋe* | five |
+| \**tʰi* | person |
+| \**acatú* | man |
+| \**cʰusá* | woman |
+| \**ŋášux* | child |
+| \**núpiʔ* | head |
+| \**yom* | eye |
+| \**xefúñ* | breath; a held breath as a measure |
+| \**wə́wu* | chest, lungs |
+| \**cʰak* | canoe |
+| \**li* | reef |
+| \**pʰéma* | sea |
+| \**futtúŋ* | fish |
+| \**soyáʔ* | shellfish |
+| \**iʔ* | thornbush |
+| \**lífux* | sun |
+| \**Səcʰíš* | the great moon; a month |
+| \**ñilʔí* | the small moon |
+| \**múšcʰik* | dive |
+| \**ə́cce* | faint, black out |
+| \**nicím* | wait |
+| \**tušú* | go out, end |
+| \**yípfap* | see |
+| \**ə́tik* | eat |
+| \**lañ* | one |
+| \**kʰunípəf* | two |
+| \**lúmkas* | three |
+| \**su* | five |
 
 **Loans.** None can be traced to a large family. Many reef-fish names are shared with Family 208's island, in both directions.
 

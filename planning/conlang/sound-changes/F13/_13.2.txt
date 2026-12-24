@@ -1,16 +1,55 @@
 # --- Branch 13.2, from about 3,100 years ago
+K = p t k b d c č s š x h m n ŋ l r w j v ð g f
+B = a o u
+U = ä ö ü
 # 1. Lenition, second wave: old voiceless stops between vowels become voiced.
 p -> b / {V}_{V}
 t -> d / {V}_{V}
 k -> g / {V}_{V}
-# 2. *o is raised to u in a closed final syllable.
-o -> u / _{C}#
-# 3. Rounding harmony breaks down: the front rounded vowels lose their rounding, y > i and ø > e.
-y -> i
-ø -> e
-# 4. Word-initial *ng becomes n.
+# 2. Rounding harmony ends: every suffix takes one fixed form, the unrounded one.
+I -> i
+E -> e
+A -> a
+(-{K}*)y => \1i
+(-{K}*)ø => \1e
+(-{K}*)o => \1a
+# 3. The rounded vowels of roots move round: *o > u, *ø > o, *y > u.
+o -> u
+ø -> o
+y -> u
+# 4. Endings wear down: the genitive loses its r, the past loses its kh before i.
+-ir# => -i#
+-xi => -i
+-pe-i => -pi
+# 5. Umlaut: before an i in the next syllable e rises to i, and a, o, u move forward to ä, ö, ü.
+#    The fronting runs back through the whole word.
+e -> i / _{K}i
+e -> i / _{K}-i
+e -> i / _{K}{K}i
+e -> i / _{K}-{K}i
+e -> i / _{K}i
+{B} -> {U} / _{K}i
+{B} -> {U} / _{K}-i
+{B} -> {U} / _{K}{K}i
+{B} -> {U} / _{K}-{K}i
+([aou])(?=[aou]*[äöü]) => <\1>
+({B})(?={K}+(?:[äöüi]|<)) => <\1>
+({B})(?={K}+(?:[äöüi]|<)) => <\1>
+<a> => ä
+<o> => ö
+<u> => ü
+# 6. Vowels at the end of a word of more than one syllable are lost; so is the worn past ending *-i-.
+({V}{K}+)[aeiou]# => \1#
+({K})-i(?=-|#) => \1
+(-{K}+)[aeiou]# => \1#
+# 7. Word-initial *ng becomes n.
 ŋ -> n / #_
+# 8. A helping e between a nasal and the ending -m; double s is simplified.
+([mnŋ])-m# => \1em#
+s-s => s
 # --- Spelling
+({K})-(?={K}) => \1
+({K})-(?=[aeiou]) => \1
 c -> ts
 č -> ch
 š -> sh

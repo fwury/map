@@ -35,44 +35,49 @@ The language has no known relatives. Its ancestor, which scholars call Pre-141, 
 |---|---|
 | Spoken | the language has been in its valleys 9,000 years or more; Pre-141 describes it perhaps 1,000–2,000 years ago, around 12°S 20°W |
 | Homeland | mild, very wet cloud forest at about 1,850 m on the eastern slopes, with tree ferns, cane and epiphytes; foraging, hunting deer and cavies, and gathering fruit and tubers |
-| Typology | isolating; no grammatical subject or object, but a topic and a comment (topic-prominent); verb-final |
+| Typology | isolating and tonal; no grammatical subject or object, but a topic and a comment (topic-prominent); verb-final |
 | Signature | turn particles: every sentence spoken to someone ends by saying who should speak next |
 | Neighbours then | [[langfam-124s-0223w|Family 93]] on the páramo to the west, and branch 1.2 of [[langfam-461n-0234e|Family 1]] on the coast and in the valleys to the north and east |
 
 ### Sounds
 
-**Consonants.** Fifteen, written in an unusual way: *c* is the glottal stop /ʔ/, and *q* is /ŋ/, the *ng* of "sing".
+**Consonants.** Fifteen. No consonant is voiced except the nasals, liquids and glides. *q* is a uvular stop, a *k* made far back in the mouth, as in Quechua; *x* is the *ch* of Scottish "loch"; *č* and *š* are the *ch* of "church" and the *sh* of "ship"; *ŋ* is the *ng* of "sing", and may begin a word: \**ŋáyo* "stone".
 
-| | Labial | Alveolar | Palatal | Velar | Glottal |
+| | Labial | Alveolar | Postalveolar | Velar | Uvular |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | \**c* (/ʔ/) |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | | \**q* (/ŋ/) | |
-| Liquid | | \**l* | | | |
+| Stop | \**p* | \**t* | \**č* | \**k* | \**q* |
+| Fricative | | \**s* | \**š* | \**x* | |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Liquid | | \**l, r* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Six: *i, e, a, å, o, u*. *å* is an open, rounded *o*, as in British "lot".
+Beside *q*, the vowels *i* and *u* are lowered to [e] and [o]: \**qušip* "child" is said [qoʃip]. Quechua does the same.
 
-**Syllables.** CV, or CV with a final *n* or *q*; a word may also begin with a bare vowel. Stress falls on the first syllable.
+**Vowels.** Six: *i, ɛ, a, ɔ, o, u*. *ɛ* is the open *e* of "bet", and *ɔ* the open *o* of British "lot". *ɔ* and *o* are different vowels, but there is only one *e*.
+
+**Tones.** Two, on every syllable: high, written with an acute accent, and low, left unmarked. Tone alone tells \**ír* "woman" from \**ir* "wild yam". The tones are not sung at fixed heights. Each time a high follows a low it is a little lower than the high before it, so that the voice walks down a staircase through the sentence, as in Igbo. In this language the staircase starts again from the top after the topic particle \**rɛ*, so a listener can hear where the comment begins, and again on the turn particle, which stands out even across a noisy hearth.
+
+**Syllables.** A vowel, with or without one consonant before it and one after it; any consonant but the two glides may close a syllable. Two consonants meet only in the middle of a word, as in \**xomwun* "reach" and \**šɔssinɔ* "shut". Final stops are held and not released. A final consonant is carried over to a following word that begins with a vowel: \**nil óka* "valley rain" is said [ni.ló.ka].
 
 ### Grammar
 
-**No subject, no object.** Words never change, and the language has no grammatical subject or object. Instead, every sentence is built as a **topic**, what the sentence is about, followed by a **comment** on it. The topic may be followed by the particle \**ba*: \**Teqo ba, kicu toda* "as for the forest, the tree ferns are tall". The topic need not be a participant at all. Who did what to whom is left to context, as in Mandarin Chinese, the best-known topic-prominent language of Earth.
+**No subject, no object.** Words never change, and the language has no grammatical subject or object. Instead, every sentence is built as a **topic**, what the sentence is about, followed by a **comment** on it. The topic may be followed by the particle \**rɛ*: \**Xíyiŋ rɛ, tɔ́č šíxuš* "as for the forest, the tree ferns are tall". The topic need not be a participant at all. Who did what to whom is left to context, as in Mandarin Chinese, the best-known topic-prominent language of Earth.
 
-**Order.** Topic first, verb last. Modifiers precede what they modify: \**labu sacå* "deer meat". Place words are nouns placed before the verb: \**teqo un* "forest inside".
+**Order.** Topic first, verb last. Modifiers precede what they modify: \**yuka wí* "deer meat". Place words are nouns placed before the verb: \**xíyiŋ núx* "forest inside".
 
-**Particles.** \**tå* after the verb marks a completed act, \**mi* before it "not yet", and \**ke* a wish. Negation is \**ma* before the verb.
+**Particles.** \**qól* after the verb marks a completed act, \**šó* before it "not yet", and \**nu* a wish. Negation is \**pu* before the verb.
 
 **Turn particles.** Every sentence addressed to someone ends in one of five particles, which say what should happen next in the conversation:
 
 | Particle | Meaning | Source |
 |---|---|---|
-| \**qa* | "your turn": the listener should answer | from \**qan* (you) |
-| \**hå* | "I have not finished": the speaker keeps the floor | from \**håne* (still) (?) |
-| \**yo* | "to the eldest": the eldest present should speak | from \**yowa* (old person) |
-| \**sen* | "anyone may speak" | (?) |
-| \**cu* | "that is all, no answer wanted" | from \**cuku* (shut) (?) |
+| \**nɔ́* | "your turn": the listener should answer | from \**nɔ́naq* (you) |
+| \**xi* | "I have not finished": the speaker keeps the floor | from \**xiši* (still) (?) |
+| \**wɔ́* | "to the eldest": the eldest present should speak | from \**wɔ́šɔ* (old person) |
+| \**ɛ́* | "anyone may speak" | (?) |
+| \**šɔ* | "that is all, no answer wanted" | from \**šɔssinɔ* (shut) (?) |
+
+Four of the five are words worn down to their first syllable, tone and all: \**nɔ́naq* "you" has left the high \**nɔ́*, and \**xiši* "still" the low \**xi*.
 
 Sentences without a turn particle are spoken to no one: to oneself, to animals, to the forest.
 
@@ -80,17 +85,17 @@ Sentences without a turn particle are spoken to no one: to oneself, to animals, 
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Teqo ba, kicu toda qa.* | forest TOP tree.fern tall YOURS | As for the forest, the tree ferns are tall. (Your turn.) |
-| \**Nå ba, labu sacå bewi tå hå.* | 1SG TOP deer meat eat CMPL HOLD | Me, I have eaten deer meat. (And I have more to say.) |
-| \**Diwa ba, taqo mi tåsi yo.* | rain TOP valley not.yet reach ELDEST | The rain has not yet reached the valley. (Over to the eldest.) |
+| \**Xíyiŋ rɛ, tɔ́č šíxuš nɔ́.* | forest TOP tree.fern tall YOURS | As for the forest, the tree ferns are tall. (Your turn.) |
+| \**Úq rɛ, yuka wí wɛ qól xi.* | 1SG TOP deer meat eat CMPL HOLD | Me, I have eaten deer meat. (And I have more to say.) |
+| \**Óka rɛ, nil šó xomwun wɔ́.* | rain TOP valley not.yet reach ELDEST | The rain has not yet reached the valley. (Over to the eldest.) |
 
 ### Speech and use
 
-- **No interrupting.** Speaking before a turn particle has been said is the rudest thing one can do in conversation. Even a quarrel waits for \**qa*.
-- **Silence after the closing particle.** A sentence closed with \**cu* is followed by silence, and filling it at once is pushy. Elders end councils with \**cu* and leave.
-- **Passing to the eldest.** In a group, a young person ends with \**yo* rather than \**qa*, so as not to claim an answer from an equal before the elders have spoken.
-- **Holding the floor** with \**hå* sentence after sentence is a privilege of storytellers and elders; a young person who does it is "piling stones".
-- **Greeting.** \**Qan ba, wi qa?* "As for you, well? (Your turn.)", answered \**Wi tå cu* "Well (that is all)".
+- **No interrupting.** Speaking before a turn particle has been said is the rudest thing one can do in conversation. Even a quarrel waits for \**nɔ́*.
+- **Silence after the closing particle.** A sentence closed with \**šɔ* is followed by silence, and filling it at once is pushy. Elders end councils with \**šɔ* and leave.
+- **Passing to the eldest.** In a group, a young person ends with \**wɔ́* rather than \**nɔ́*, so as not to claim an answer from an equal before the elders have spoken.
+- **Holding the floor** with \**xi* sentence after sentence is a privilege of storytellers and elders; a young person who does it is "piling stones".
+- **Greeting.** \**Nɔ́naq rɛ, kɔ́ nɔ́?* "As for you, well? (Your turn.)", answered \**Kɔ́ qól šɔ* "Well (that is all)".
 
 ### Vocabulary
 
@@ -98,49 +103,50 @@ The vocabulary is that of foragers in mild cloud forest. It has words for tree f
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ånda* | person | |
-| \**gumo* | man | |
-| \**sili* | woman | |
-| \**teci* | child | |
-| \**yowa* | old person, elder | Source of \**yo* |
-| \**nå* | I | |
-| \**qan* | you | Source of \**qa* |
-| \**hi* | he, she | |
-| \**donu* | head | |
-| \**ime* | eye | |
-| \**muqo* | ear | |
-| \**mubu* | mouth | |
-| \**sate* | hand | |
-| \**kunu* | heart | |
-| \**hawå* | breath, soul | |
-| \**teqo* | forest | |
-| \**kicu* | tree fern | |
-| \**wåbi* | cane | |
-| \**belu* | epiphyte, tree-orchid | |
-| \**diwa* | rain | |
-| \**sumå* | cloud | |
-| \**taqo* | valley | |
-| \**loke* | water | |
-| \**pådi* | stone | |
-| \**åsi* | sun | |
-| \**gåmu* | the great moon | |
-| \**tide* | the small moon | |
-| \**qowå* | night | |
-| \**labu* | deer | |
-| \**kuku* | cavy | |
-| \**sacå* | meat | |
-| \**iqa* | fire | |
-| \**doba* | house | |
-| \**wi* | well, good | |
-| \**toda* | tall | |
-| \**bewi* | eat | |
-| \**sudo* | see | |
-| \**tåsi* | reach | |
-| \**lewa* | go | |
-| \**cuku* | shut | Source of \**cu* (?) |
+| \**ri* | person | |
+| \**wɛ́wɛ́ní* | man | |
+| \**ír* | woman | |
+| \**qušip* | child | |
+| \**wɔ́šɔ* | old person, elder | Source of \**wɔ́* |
+| \**úq* | I | |
+| \**nɔ́naq* | you | Source of \**nɔ́* |
+| \**mó* | he, she | |
+| \**nóqɔ́n* | head | |
+| \**kɔ́ŋɔ* | eye | |
+| \**yíšúp* | ear | |
+| \**wís* | mouth | |
+| \**ŋɔ́ró* | hand | |
+| \**sɛ́mixos* | heart | |
+| \**wirɔ́* | breath, soul | |
+| \**ir* | wild yam | Differs from "woman" only in tone |
+| \**xíyiŋ* | forest | |
+| \**tɔ́č* | tree fern | |
+| \**kuwɛ́ŋ* | cane | |
+| \**čóčitšun* | epiphyte, tree-orchid | |
+| \**óka* | rain | |
+| \**yošu* | cloud | |
+| \**nil* | valley | |
+| \**kú* | water | |
+| \**ŋáyo* | stone | |
+| \**nápí* | sun | |
+| \**čɛ́sčɛr* | the great moon | |
+| \**xíl* | the small moon | |
+| \**čɔ́s* | night | |
+| \**yuka* | deer | |
+| \**túpúŋ* | cavy | |
+| \**wí* | meat | |
+| \**xó* | fire | |
+| \**qowɔn* | house | |
+| \**kɔ́* | well, good | |
+| \**šíxuš* | tall | |
+| \**wɛ* | eat | |
+| \**tót* | see | |
+| \**xomwun* | reach | |
+| \**xɔkam* | go | |
+| \**šɔssinɔ* | shut | Source of \**šɔ* (?) |
 
-**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] the language took *lule* "month of the farmers' calendar" from Proto-1.2 \**lūre* (Family 1 \**lōro*), and *pelete* "plank" from \**felt* (Family 1 \**pʰelt*). Its own word for the great moon, *gåmu*, survives for the moon in the sky.
+**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] the language took *lúrɛ* "month of the farmers' calendar" from Proto-1.2 \**lūre* (Family 1 \**lōro*), and *pɛ́lɛt* "plank" from \**felt* (Family 1 \**pʰelt*), with *p* for the *f* it lacks and a vowel to part the final *lt*. Stressed syllables were heard as high ones. Its own word for the great moon, *čɛ́sčɛr*, survives for the moon in the sky.
 
 ### Today
 
-About 115,000 people speak the language, in cloud forest around 13°S 21°W. There are three dialects: an **upper** one in the high valleys near Family 93, which keeps the old *å*; a **lower** one along the valleys shared with Family 1, which has merged *å* with *o*; and an **eastern** one, which has a sixth turn particle, *wa*, "answer with a song". Almost all adults also speak the Family 1 language of sub-branch 1.2.4 of the valleys below, and children are still raised in the language. Its speakers carry the turn particles into their Family 1 speech, where *qa* at the end of a sentence now marks a local accent. The language is not endangered, but it is losing ground in the market towns.
+About 115,000 people speak the language, in cloud forest around 13°S 21°W. There are three dialects: an **upper** one in the high valleys near Family 93, which keeps the old *q*; a **lower** one along the valleys shared with Family 1, which has merged *q* with *k*, though the vowels beside it are still lowered; and an **eastern** one, which has a sixth turn particle, *tí*, "answer with a song". All three keep both tones. Almost all adults also speak the Family 1 language of sub-branch 1.2.4 of the valleys below, and children are still raised in the language. Its speakers carry the turn particles into their Family 1 speech, where *nɔ́* at the end of a sentence, high pitch and all, now marks a local accent. The language is not endangered, but it is losing ground in the market towns.

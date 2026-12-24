@@ -31,19 +31,25 @@ This language has no known relatives. Its ancestor, Pre-197, can only be reached
 |---|---|
 | Spoken | Pre-197 perhaps 2,500 years ago; the language is a survivor of 9,000 years or more, around 39°N 144°E |
 | Homeland | a small, dry island of scrub and low woodland in the northern archipelago, with mild wet winters; rain-fed farming of roots and beans on terraces, goats, and fishing |
-| Typology | fusional; nominative–accusative; subject–object–verb |
+| Typology | fusional; nominative–accusative; subject–object–verb; pitch accent |
 | Signature | the waiting mood: whatever is said of people at sea, oneself included, is put in a mood of things "held by the sea"; a large vocabulary of swells |
 | Neighbours then | none by land; the marsh islanders of the isolate 190 to the east, and later the [[nahkhe]] |
 
 ### Sounds
 
-Sixteen consonants: *p t k*, *b d g*, *f s h*, *m n*, *l*, *r* (a tap) and *rr* (a trill), *w j* (*j* is the *y* of *yes*). Seven vowels: *a e i o u*, *æ* (as in *cat*) and *ø* (as in German *schön*). Syllables are CV or CVC. Stress is on the next-to-last syllable.
+**Consonants.** Twenty: *p t c k ʔ*, the breathy-released *pʰ tʰ cʰ kʰ*, the fricatives *f s š x*, the nasals *m n ñ ŋ*, and *l w y*. *c* is a hard *ty* sound, *ñ* the *ny* of *canyon*, *š* is *sh*, *x* the *ch* of *loch*, *ŋ* the *ng* of *sing*, and *ʔ* the catch in *uh-oh*. No consonant but the nasals, *l*, *w* and *y* is voiced.
+
+**Vowels.** Six, *i ɨ u e o a*, each short or long. Length is written with *ː*, as in \**xóːŋe* "swell". The *ɨ* is said between *i* and *u*. When it is short and unaccented and stands between two voiceless consonants, it is only whispered or dropped, so \**ŋɨ́kʰɨte* "goat" is heard as [ŋɨ́kʰte]. Japanese treats its short *i* and *u* in the same way.
+
+**Accent.** In each word one syllable is said on a high pitch, after which the voice drops. It is marked *á*, and its place must be learned with the word: \**síŋeŋe* "terrace field" has it on the first syllable, \**iːnépe* "breaking wave" on the second, \**kʰuːpé* "bean" on the last. Words of one syllable are left unmarked. The accent also does grammatical work. Case endings and most verb endings leave it on the stem, but the endings of the waiting mood take it for themselves.
+
+**Syllables** begin with one consonant or none and may end in *p t c k ʔ*, a nasal, a fricative or *l*. Two consonants can meet inside a word (\**fímnaŋe* "man", \**lufšɨ́fe* "root crop") but never at its edges.
 
 ### Grammar
 
-**Fusion.** Case and number are fused into one ending on the noun: nominative \**-o* (singular), \**-i* (plural); accusative \**-a*, \**-e*; locative \**-æn*, \**-øn*; genitive \**-is*, \**-ir*. The verb's ending fuses person and tense: present \**-ek* (I), \**-eh* (you), \**-en* (he, she); past \**-øm*, \**-øs*, \**-øt*. Order is subject, object, verb. Pronouns: \**ena* (I), \**tu* (you), \**sa* (he, she).
+**Fusion.** Case and number are fused into one ending on the noun: nominative \**-e* (singular), \**-i* (plural); accusative \**-a*, \**-ɨ*; locative \**-em*, \**-um*; genitive \**-aːc*, \**-uːt*. The verb's ending fuses person and tense: present \**-u* (I), \**-i* (you), \**-a* (he, she); past \**-uk*, \**-ip*, \**-aːc*. Order is subject, object, verb. Pronouns: \**ʔo* (I), \**li* (you), \**faš* (he, she).
 
-**The waiting mood.** Beside present and past, the verb has a third set of fused endings, the **waiting mood**: \**-ul* (I), \**-us* (you), \**-ut* (he, she), plural \**-uli*. It is used for anything done by someone who is at sea, from the moment the boat leaves the sand until it touches it again: \**Kærr-o pæs-a lim-ut* "the man is out catching fish". It is neither past nor future. It says that the act is real but not yet settled, because the sea still holds the doer. Crews use it of themselves while afloat, and families ashore use it of them.
+**The waiting mood.** Beside present and past, the verb has a third set of fused endings, the **waiting mood**, all with an accented *ɨ́*: \**-ɨ́m* (I), \**-ɨ́p* (you), \**-ɨ́ʔ* (he, she), plural \**-ɨ́mi*. It is used for anything done by someone who is at sea, from the moment the boat leaves the sand until it touches it again: \**Fímnaŋ-e noːpɨ́ʔ-a cʰeyax-ɨ́ʔ* "the man is out catching fish". The stem loses its own high pitch, and the voice stays low until the ending. It is neither past nor future. It says that the act is real but not yet settled, because the sea still holds the doer. Crews use it of themselves while afloat, and families ashore use it of them.
 
 The reason given is that the sea is jealous and listens. A plain present or future about someone at sea, "he is coming back", "he will land tomorrow", is a claim the sea may choose to make false. The waiting mood claims nothing the sea could take offence at. Earth's seafarers have many such customs (the Shetland fishermen would not say "church" or "pig" in a boat), but they change words, not grammar.
 
@@ -51,13 +57,13 @@ The reason given is that the sea is jealous and listens. A plain present or futu
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kærr-o pæs-a lim-øt.* | man-NOM.SG fish-ACC.SG catch-PAST.3SG | The man caught a fish. |
-| \**Kærr-o pæs-a lim-ut.* | man-NOM.SG fish-ACC.SG catch-WAIT.3SG | The man is out catching fish (and the sea holds him). |
+| \**Fímnaŋ-e noːpɨ́ʔ-a cʰéyax-aːc.* | man-NOM.SG fish-ACC.SG catch-PAST.3SG | The man caught a fish. |
+| \**Fímnaŋ-e noːpɨ́ʔ-a cʰeyax-ɨ́ʔ.* | man-NOM.SG fish-ACC.SG catch-WAIT.3SG | The man is out catching fish (and the sea holds him). |
 
 ### Speech and use
 
 - **No future for those at sea.** "He will come back" is never said of a sailor. Asked when a boat is due, a wife answers with a swell word: "when the mother swell turns", and nothing more.
-- **The release.** The first word said on landing is a verb in the plain past, whatever the catch: \**Lim-øm!* "I caught!". With it the speaker leaves the waiting mood, and the family may speak of them plainly again.
+- **The release.** The first word said on landing is a verb in the plain past, whatever the catch: \**Cʰéyax-uk!* "I caught!". With it the speaker leaves the waiting mood, and the family may speak of them plainly again.
 - **Silence on the beach.** Between the bow leaving the sand and meeting the first swell, no one speaks, because it is unclear which mood applies.
 - **The drowned.** A person lost at sea stays in the waiting mood for a year, and only then is spoken of in the past, like the dead.
 
@@ -65,32 +71,34 @@ The reason given is that the sea is jealous and listens. A plain present or futu
 
 Swells, which the islanders read to cross the strait, have their own words, as many as the land has for goats.
 
+Nouns are given in the nominative and verbs in the present, third person.
+
 | Proto-form | Meaning |
 |---|---|
-| \**høsti* | man |
-| \**sibbo* | woman, wife |
-| \**pæso* | fish |
-| \**gæfo* | goat |
-| \**gibbo* | bean |
-| \**dumo* | root crop |
-| \**terro* | terrace field |
-| \**ønno* | fire |
-| \**ulmo* | sea |
-| \**høro* | swell (general) |
-| \**mærrono* | the mother swell: the long swell from the open sea, always there |
-| \**dælo* | a winter swell from the north, short and heavy |
-| \**faro* | a swell bent around the island and coming from the "wrong" side |
-| \**kinno* | two swells crossing, which makes a sea that throws boats |
-| \**ølo* | the faint swell felt before it is seen, which tells of a far storm |
-| \**tætto* | a breaking wave |
-| \**luska* | to light |
-| \**lima* | to catch |
-| \**hæmo* | home island |
-| \**dosti* | the dead |
-| \**Sanno* | the great moon; a month |
-| \**Pilo* | the small moon |
+| \**fímnaŋe* | man |
+| \**tʰéše* | woman, wife |
+| \**noːpɨ́ʔe* | fish |
+| \**ŋɨ́kʰɨte* | goat |
+| \**kʰuːpé* | bean |
+| \**lufšɨ́fe* | root crop |
+| \**síŋeŋe* | terrace field |
+| \**yiwɨ́se* | fire |
+| \**mɨscʰéne* | sea |
+| \**xóːŋe* | swell (general) |
+| \**múšeːce* | the mother swell: the long swell from the open sea, always there |
+| \**fúːfe* | a winter swell from the north, short and heavy |
+| \**ixíce* | a swell bent around the island and coming from the "wrong" side |
+| \**šucʰéte* | two swells crossing, which makes a sea that throws boats |
+| \**fɨmáːce* | the faint swell felt before it is seen, which tells of a far storm |
+| \**iːnépe* | a breaking wave |
+| \**ŋeʔúta* | to light |
+| \**cʰéyaxa* | to catch |
+| \**yɨséːpe* | home island |
+| \**leːkʰɨ́ːli* | the dead |
+| \**Nošféñe* | the great moon; a month |
+| \**Yosíte* | the small moon |
 
-**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] (branch 14.1.3, the large Nahkhē branch of the nearby coasts), at a later stage: \**pukewe* "seal" as *pukewo*, given the island's noun ending, and \**ʼupe* "net" as *upo*.
+**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] (branch 14.1.3, the large Nahkhē branch of the nearby coasts), at a later stage: \**pukewe* "seal" as *pukéwe*, and \**ʼupe* "net" as *ʔúpe*. Both happened to end in *-e*, which the islanders took for their own noun ending, so that "nets" is *ʔúpi*.
 
 ### Today
 

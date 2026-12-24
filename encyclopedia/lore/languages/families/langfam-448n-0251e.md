@@ -181,7 +181,7 @@ Object, verb, subject, an order very rare on Earth. In an intransitive clause th
 | \**Ts'uputł' k'isut q'awsuq'.* | goat-OBJ see-PFV man-AGT | The man saw the goat. |
 | \**ʔurqutł' x̱aputḥ ʔaḥtaq'.* | barley-OBJ take-PFV-3DU woman-DU.AGT | The two women took the barley. |
 | \**Ḥaqsutł' ḥaq't'ła ʔuq'.* | debt-OBJ pay-BIND-1SG I.AGT | I am bound to pay the debt. (an oath) |
-| \**Kashutł' ʔits'ikx̱iki, tarqutł' k'uts'ik't'ła.* | grain-OBJ 1.OBJ-give-COND-2SG, ox-OBJ 2.OBJ-give-BIND-1SG | If you give me grain, I am bound to give you an ox. (a contract) |
+| \**Kushutł' ʔits'ikx̱iki, tunkutł' k'uts'ik't'ła.* | grain-OBJ 1.OBJ-give-COND-2SG, ox-OBJ 2.OBJ-give-BIND-1SG | If you give me grain, I am bound to give you an ox. (a contract) |
 | \**Ḥitł' x̱ap't' x̱uts'uq'.* | 3SG.OBJ take-BIND river-AGT | The river shall take him. (a curse) |
 
 ### Speech and use
@@ -283,7 +283,7 @@ The inherited vocabulary is that of upland farmers in broadleaf forest. Words fo
 | \**wits'-* | barter | |
 | \**ʔałt* | high | Also "proud, in good health" |
 
-**Loans from Family 1.** Family 1's farmers were already in the land when the family spread. Their voiced and aspirated stops became plain, and *e* and *o* became *i* and *u*: \**kash* (grain, Family 1 \**kʰaš*), \**purt* (field, \**pʰord*), \**tarq* (ox, \**taruka*), \**traq-* (plough, \**drak-*), \**sart* (village, \**sartʰ*). In return Family 1 took \**qaxt* (oath) and words for horn and contract.
+**Loans from Family 1.** Family 1's farmers were already in the land when the family spread. Their voiced and aspirated stops became plain, and *e* and *o* became *i* and *u*: \**kush* (grain, Family 1 \**kʰoš*), \**purt* (field, \**pʰord*), \**tunk* (ox, \**tuneka*), \**trum-* (plough, \**drom-*), \**sart* (village, \**sartʰ*). In return Family 1 took \**qaxt* (oath) and words for horn and contract.
 
 **Loans from the Lake Courts.** Words of the learned register of the [[lamhankhe]] Lake Courts, which kept words of the pre-Gnosiclysm learned language, were adapted to three vowels and no voiced stops: \**xar* (god; Lake Court *xâr*), \**sim* (law; *sîm*), \**tus* (star; *dôs*), \**tsuq-* (reckon; *tsûq*). The Berkapkhē used \**sim* for the Lake Courts' laws and \**tłaqt'* for their own contracts, and kept the two apart.
 
@@ -379,14 +379,14 @@ The homeland branch is the most conservative. It keeps the binding mood with its
 Changes 2, 3 and 5 gave the branch long vowels, which the proto lacked. The three vowels are now six: *a i u* and *ā ī ū*.
 
 **Grammar.** The branch changed little, and much of what changed was caused by sound:
-- **A new second person.** Change 4 turned the second-person suffix \**-ki* into *-chi*, while the object prefix \**k'u-* (you) kept its *k'*. The branch's contracts therefore sound different from all the others': *Kashutł' ʔits'ikx̱ichi, tarqutł' k'uts'ik't'ła* "If you give me grain, I am bound to give you an ox."
+- **A new second person.** Change 4 turned the second-person suffix \**-ki* into *-chi*, while the object prefix \**k'u-* (you) kept its *k'*. The branch's contracts therefore sound different from all the others': *Kushutł' ʔits'ikx̱ichi, tunkutł' k'uts'ik't'ła* "If you give me grain, I am bound to give you an ox."
 - **Hardening of *ł*.** Because \**ł'* became *tł'*, a root ending in *ł* now hardens to *tł'* in the binding mood: *k'wał-* (make), *k'watł't'* "he is bound to make".
 - **The inherited binding.** A binding that passed from a forebear is marked with a new ending, *-t'ut*, the binding suffix followed by the perfective, "bound and still bound": *ḥaq't'utła* "I am bound to pay (by my forebears' oath)". It is the only aspect suffix in the family that comes after the mood. This is a new category: Proto-Family 11 had no way to say that an obligation had been inherited, only the law that it was.
 
 | 11.1 | Gloss | Translation |
 |---|---|---|
 | *Ḥaqsutł' ḥaq't'utła ʔuq'.* | debt-OBJ pay-BIND-INH-1SG I.AGT | I am bound to pay the debt (my forebears swore it). |
-| *Kashutł' ʔits'ikx̱ichi, tarqutł' k'uts'ik't'ła.* | grain-OBJ 1.OBJ-give-COND-2SG ox-OBJ 2.OBJ-give-BIND-1SG | If you give me grain, I am bound to give you an ox. |
+| *Kushutł' ʔits'ikx̱ichi, tunkutł' k'uts'ik't'ła.* | grain-OBJ 1.OBJ-give-COND-2SG ox-OBJ 2.OBJ-give-BIND-1SG | If you give me grain, I am bound to give you an ox. |
 
 **New words.** The eastern sub-branches on the coast around 41°N 38°E borrowed *q'iliw* (sea) from [[langfam-428n-0576e|Family 7]] \**q'ilew*, with the vowels fitted to three. From the [[alawankhe]] of [[langfam-500n-0165e|Family 42]], along the northwestern edge, came forest words such as *wanya* (wolf, \**wanya*) and *pum* (mushroom, \**pumu*). The northern sub-branches in the taiga made words for snow from *k'wit* (snow), such as *k'wit-ʔāq* "snow sun", the glare off fields of snow.
 
@@ -445,7 +445,7 @@ The western branch moved into the lands of [[langfam-461n-0234e|Family 1]], and 
 | *Gawsog dzup gisut.* | man-ERG goat see-PFV | The man saw the goat. |
 | *Xodzmil hil xabd.* | river-INS 3SG take-BIND | The river shall take him. (a curse) |
 
-**New words.** The mergers made homophones, and some were replaced from Family 1. \**ʕaq* (sun) and \**ʔaq* (spring) both became *ak*, so the sun is now *ero*, from Family 1 \**ēro* (the sun, in the holy gender). \**tł'ux̱* (mountain) and \**łux̱-* (die) both became *lox*, and the mountain is now *gwar*, from Family 1 \**gʷar*. From Family 1 also came *rasha* (cow, \**raša*) and *ilg-* (haunt, of the dead, \**ilg-*). For the Mediterranean the branch coined *lim-xat* "fruit-tree fire" for the oil-tree, whose oil burns in lamps.
+**New words.** The mergers made homophones, and some were replaced from Family 1. \**ʕaq* (sun) and \**ʔaq* (spring) both became *ak*, so the sun is now *ero*, from Family 1 \**ēro* (the sun, in the holy gender). \**tł'ux̱* (mountain) and \**łux̱-* (die) both became *lox*, and the mountain is now *gwan*, from Family 1 \**gʷaň*. From Family 1 also came *rasha* (cow, \**raša*) and *ilg-* (haunt, of the dead, \**ilg-*). For the Mediterranean the branch coined *lim-xat* "fruit-tree fire" for the oil-tree, whose oil burns in lamps.
 
 **Speech and use.**
 - **Soft oaths.** Homeland Berkapkhē think western binding sounds unserious, and joke that a western oath "has no horns".

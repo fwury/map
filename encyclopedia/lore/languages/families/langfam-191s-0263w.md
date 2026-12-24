@@ -168,7 +168,7 @@ The vocabulary is that of gardeners in warm, wet forest. It has words for planti
 | \**mù-kàbè* | stone | Cold |
 | \**mu-yobe* | fish | Cold |
 | \**mù-wàlì* | ghost, the dead | Cold |
-| \**mu-dulkə* | wild or planted tuber | Cold; an areal word, compare Family 54 \**tulka* |
+| \**mu-dulkə* | wild or planted tuber | Cold; an areal word, compare Family 54 \**tulɨ́ka* |
 | \**ti-kodu* | meat | Hot |
 | \**ti-wəmə* | honey | Hot |
 | \**ti-bisi* | pepper | Hot |

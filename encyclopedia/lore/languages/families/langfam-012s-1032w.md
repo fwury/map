@@ -268,7 +268,7 @@ The vocabulary is that of cave-dwelling gardeners in a hot, wet land: cavern, sk
 
 ### In the daughters
 
-- **Branch 28.2** (about 2 million speakers, in the dry forest around 3°N 104°W) is the most conservative. It keeps the voiced and voiceless vowels, the three light demonstratives and the whisper etiquette almost unchanged.
+- **Branch 28.2** (about 2 million speakers, in the dry forest around 3°N 104°W) is the most conservative in grammar. It keeps the voiced and voiceless vowels, the three light demonstratives and the whisper etiquette almost unchanged, but it lost many consonants and gained two tones and nasal vowels from them.
 - **Branch 28.1** (about 3.1 million, in the lowlands around 2°S 103°W) left the caves for open farming and rice. In its marshy coastal sub-branch 28.1.2 the voiceless vowels disappeared, but before they went they raised the pitch of the syllable before them. The sub-branch now has two tones, like its West Bēsadō neighbours.
 - **Branch 28.3** (about 2 million, around 0° 100°W) turned the length of whispered speech into ordinary vowel length, so that it now has long and short vowels as well as voiced and voiceless ones.
 - **Branch 28.4** (about 1.2 million, in the rainforest around 3°S 106°W) lives closest to the Gawipakh and to Family 74. Its echo-words grew into a class of several hundred, and clicks entered ordinary words.
@@ -278,7 +278,7 @@ The vocabulary is that of cave-dwelling gardeners in a hot, wet land: cavern, sk
 
 Family 28 is at least 9,000 years old, at the limit of what comparison can reach, and its branches have drifted as far apart as the branches of Afroasiatic, or further. The Hanëinkhē are not among the long-lived peoples, so their languages are taken to change at an ordinary pace, and 9,000 years is a long time. A speaker of one branch cannot follow another. Of a hundred basic words, the most distant pairs of branch protos share perhaps a quarter to a third that can still be shown to be cognate, and today's languages fewer. What holds the family together is a small core: the pronouns \**ʔa* and \**wi*, the light demonstratives, the particles before the verb, the numerals, the whispered "quiet words", and regular sound correspondences in a few dozen everyday words.
 
-Even so, the branches went very different ways. One kept the whispered vowels and the three demonstratives almost unchanged. One turned verb-final and made the demonstratives into endings for "seen" and "unseen". One cut its vowels to three, gained long vowels and retroflex consonants, and borrowed a ladder of evidentials from its Family 40 neighbours. One turned its whispers into clicks and put the verb first.
+Even so, the branches went very different ways. One kept the whispered vowels and the three demonstratives almost unchanged, but turned lost consonants into tones and nasal vowels. One turned verb-final and made the demonstratives into endings for "seen" and "unseen". One cut its vowels to three, gained long vowels and retroflex consonants, and borrowed a ladder of evidentials from its Family 40 neighbours. One turned its whispers into clicks and put the verb first.
 
 Branch forms quoted below are those of each branch's own proto-language (Proto-28.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
 
@@ -303,38 +303,38 @@ Proto-Family 28 (9,000 years ago or more, around 1°S 103°W)
 
 ### Comparing the branches
 
-Whispered vowels keep the ring below (*ḁ e̥ i̥ o̥ u̥*); a macron marks a long vowel and a tilde a nasal vowel. *ʘ ǀ ǂ ǃ ǁ* are the bilabial, dental, palatal, alveolar and lateral clicks.
+Whispered vowels keep the ring below (*ḁ e̥ i̥ o̥ u̥*); a macron marks a long vowel and a tilde a nasal vowel. In 28.2 an acute marks a high tone, and a voiced vowel without one is low. *ʘ ǀ ǂ ǃ ǁ* are the bilabial, dental, palatal, alveolar and lateral clicks.
 
 | Proto | 28.1 | 28.2 | 28.3 | 28.4 | Meaning |
 |---|---|---|---|---|---|
-| \**taʔi* | tayi | taʔi | tāi | tai | person |
+| \**taʔi* | tayi | tái | tāi | tai | person |
 | \**nelu* | nel | nelu | nilu | nelu | woman |
-| \**kiʔi* | kiyi | ciʔi | kī | ʔi | child |
-| \**ʔune* | une | ʔune | ʔuni | ũe | eye |
+| \**kiʔi* | kiyi | cí | kī | ʔi | child |
+| \**ʔune* | une | úne | ʔuni | ũe | eye |
 | \**ciru* | sir | siru | ciru | ciru | ear |
-| \**tomu* | tom | tomu | ṭumu | tomu | head |
-| \**xemi* | hem | semi | ṣimi | xemi | blood |
+| \**tomu* | tom | tõ | ṭumu | tomu | head |
+| \**xemi* | hem | sẽ | ṣimi | xemi | blood |
 | \**kopo* | kobo | kofo | kupu | ʔopo | bone |
-| \**nuʔo* | nuwo | nuʔo | nū | nuo | heart |
+| \**nuʔo* | nuwo | núo | nū | nuo | heart |
 | \**mo* | mo | mo | mu | mo | water |
 | \**mo̥* | mo̥ | mo̥ | mu̥ | hmo | breath |
-| \**ruʔa* | ruwa | ruʔa | rūa | rua | cave, cavern |
-| \**koʔi* | kowi | koʔi | kūi | ʔoi | stone |
-| \**huru* | ur | huru | huru | huru | fire |
-| \**wani* | wan | wani | wani | wãi | sun |
+| \**ruʔa* | ruwa | rúa | rūa | rua | cave, cavern |
+| \**koʔi* | kowi | kói | kūi | ʔoi | stone |
+| \**huru* | ur | uru | huru | huru | fire |
+| \**wani* | wan | wã | wani | wãi | sun |
 | \**hu̥no* | u̥no | hu̥no | hu̥nu | hũo | night |
-| \**kenu* | ken | cenu | kinu | ʔẽu | tuber |
+| \**kenu* | ken | cẽ | kinu | ʔẽu | tuber |
 | \**tḁno* | tḁno | tḁno | tḁnu | ǀão | dim |
 | \**se̥la* | se̥la | he̥la | si̥la | ǁela | creep, walk silently |
-| \**cumu* | sum | sumu | cumu | cumu | drink |
+| \**cumu* | sum | sũ | cumu | cumu | drink |
 | \**kapo* | kabo | kafo | kapu | ʔapo | eat |
 | \**xu̥la* | hu̥la | su̥la | ṣu̥la | xula | die |
 | \**wo̥ri* | wo̥ri | wo̥ri | wu̥ri | hwori | forget, let go |
-| \**paso* | paso | paho | paṣu | paso | two |
-| \**taʔa* | ta | taʔa | tā | ta | ten |
+| \**paso* | paso | pao | paṣu | paso | two |
+| \**taʔa* | ta | tá | tā | ta | ten |
 | \**ni* | ni | ni | ni | ni | DEM: the one in the light |
 | \**hu̥* | u̥ | hu̥ | hu̥ | hu | DEM: the one in the dark |
-| \**loʔe* | lowe | loʔe | lūi | loe | shaft of light |
+| \**loʔe* | lowe | lóe | lūi | loe | shaft of light |
 
 **Main sound correspondences.** "∅" means the sound was lost.
 
@@ -344,17 +344,17 @@ Whispered vowels keep the ring below (*ḁ e̥ i̥ o̥ u̥*); a macron marks a l
 | \**t* | t; d between voiced vowels | t | t; ṭ before *o*, *u* | t; ǀ before a whispered vowel |
 | \**c* (tʃ) | s; j between voiced vowels | s | c | c; ǂ before a whispered vowel |
 | \**k* | k; g between voiced vowels | k; c before *i*, *e* | k | ʔ; ǃ before a whispered vowel |
-| \**ʔ* | ∅ at the start; w or y between vowels | ʔ | ∅ between vowels, the vowel before it long | ∅ at the start and between vowels |
+| \**ʔ* | ∅ at the start; w or y between vowels | ∅, with a high tone on the vowel beside it; h before a whispered vowel at the start | ∅ between vowels, the vowel before it long | ∅ at the start and between vowels |
 | \**f* | p | f | f | f |
-| \**s* | s | h | s; ṣ before *o*, *u* | s; ǁ before a whispered vowel |
+| \**s* | s | h before a whispered vowel; otherwise ∅ | s; ṣ before *o*, *u* | s; ǁ before a whispered vowel |
 | \**x* (ʃ) | h | s | ṣ | x |
-| \**h* | ∅ | h | h | h |
+| \**h* | ∅ | h before a whispered vowel; otherwise ∅ | h | h |
 | \**n* between vowels | n | n | n | ∅, the vowel before it nasal |
 | \**ñ* | n | ñ | ñ | ŋ |
 | \**ǀ*, \**ǃ* | t, k | ǀ, ǃ | t, t | ǀ, ǃ |
 | \**e*, \**o* | e, o | e, o | i, u | e, o |
 | whispered vowels | kept | kept | kept; lost at the end of a word after a voiced syllable, which grows long | voiced; their whisper moved into the consonant before |
-| final \**-i*, \**-u* | lost after *m n l r* | kept | kept | kept |
+| final \**-i*, \**-u* | lost after *m n l r* | lost after *m n*, which then leave a nasal vowel | kept | kept |
 
 ### Branch 28.1
 
@@ -426,63 +426,75 @@ Branch 28.1 left the caves for the open lowlands and lived for millennia beside 
 
 *About 2 million speakers today · centred around 3°N 104°W · tropical dry forest with many caves and sinkholes, about 300 m up · Proto-28.2 spoken about 5,000 years ago · rain-fed garden farmers, many still living in cave towns*
 
-Branch 28.2 is the most conservative branch of the family. Its speakers never left the caves of the dry forest, and they kept the voiced and voiceless vowels, the three light demonstratives and the whisper etiquette almost unchanged. Its changes are in the consonants and in a new system of classifiers.
+Branch 28.2 is the most conservative branch of the family in its grammar. Its speakers never left the caves of the dry forest, and they kept the voiced and voiceless vowels, the three light demonstratives and the whisper etiquette almost unchanged. What changed is the consonants. Several of them wore away altogether, and each left something behind in the vowel beside it: a high tone or a nasal sound.
 
 **Sound changes** (`28.2.rules`):
-1. *s* became *h*, merging with the old *h*: \**sani* (brother) became \**hani*, \**hasu* (mouth) \**hahu*.
-2. *c* (tʃ) and *x* (sh) both became *s*, filling the gap: \**ciru* (ear) became \**siru*, \**xemi* (blood) \**semi*. So 28.2 *s* answers to Proto *c* or *x*, never to Proto *s*.
-3. *k* became *c* (tʃ) before a front vowel, voiced or whispered: \**kiʔi* (child) became \**ciʔi*, \**kenu* (tuber) \**cenu*.
+1. *s* became *h*, merging with the old *h*: \**se̥la* (creep) became \**he̥la*.
+2. *c* (tʃ) and *x* (sh) both became *s*, filling the gap: \**ciru* (ear) became \**siru*, \**xela* (leaf) \**sela*. So 28.2 *s* answers to Proto *c* or *x*, never to Proto *s*.
+3. *k* became *c* (tʃ) before a front vowel, voiced or whispered: \**ñiki* (insect) became \**ñici*, \**ke* (who, which) \**ce*.
 4. *p* softened to *f* between vowels: \**kopo* (bone) became \**kofo*, \**mopa* (take) \**mofa*.
+5. **High tone from the glottal stop.** The catch in the throat was lost, and the vowel beside it kept the tightness as a high pitch, written with an acute: \**ʔoro* (man) became \**óro*, \**ruʔa* (cave) \**rúa*, \**koʔi* (stone) \**kói*. Between two vowels the tone fell on the first, unless that one was whispered: \**te̥ʔu* (fear) became \**te̥ú*. Vietnamese has high-pitched tones from the same source. Before a whispered vowel at the start of a word the glottal stop became *h* instead: \**ʔo̥xe* (ghost) became \**ho̥se*.
+6. **Loss of *h*.** *h*, old or new, was lost before every voiced vowel, and its vowel stayed low: \**huru* (fire) became \**uru*, \**sela* (walk) \**ela*, \**paso* (two) \**pao*. Before a whispered vowel it was kept.
+7. Two like vowels that met ran together: \**kiʔi* (child) became \**cí*, \**taʔa* (ten) \**tá*.
+8. A final *i* or *u* was lost after *m* or *n*, unless the vowel before was whispered. This left many words ending in a nasal.
+9. **Nasal vowels.** The final nasal was then lost, and the vowel before it became nasal, written with a tilde: \**tomu* (head) became \**tõ*, \**wani* (sun) \**wã*, \**cumu* (drink) \**sũ*. French got its nasal vowels in this way. Branch 28.4 has nasal vowels too, but made them on its own from *n* between vowels: its word for eye is \**ũe*, where 28.2 has \**úne*.
+
+**Sounds.** Every voiced vowel is high or low. The tones tell words apart, as in \**tíe* (give) and \**tie* (seed; plant). Whispered vowels have no tone, since tone needs the voice, and they are never nasal. A nasal vowel can be high or low: \**ṹ* (live), \**sũ* (drink). Many words have shrunk to a vowel or two. \**Ã* (brother) is one nasal vowel, and in full speech people mostly say \**óro ã* ("man brother").
+
+The two tones have nothing to do with those of 28.1.2, on the marsh coast. There a whispered vowel raised the pitch of the syllable before it. Here the whispered vowels are still whispered, and the tones come from consonants.
 
 **Grammar.**
-- **Classifiers.** Proto-28.2 counts things with a classifier, a noun that names the shape of what is counted, between the numeral and the noun: \**paho koʔi cenu* (two round tubers, literally "two stone tuber"). The classifiers are \**koʔi* (stone) for round things, \**ʔoma* (tree) for long ones, \**sela* (leaf) for flat ones and \**taʔi* (person) for people. Classifiers are an areal feature of West Bēsadō, shared with the Nukhkhē of Family 36; Family 2, beside them, sorts its nouns by class suffixes instead.
-- **Serial verbs became directions.** \**ʔiwa* (come) after a verb now means "towards the speaker", and \**hela* (walk) "away"; \**tiʔe* (give) after a verb means "for someone".
+- **Classifiers.** Proto-28.2 counts things with a classifier, a noun that names the shape of what is counted, between the numeral and the noun: \**pao kói cẽ* (two round tubers, literally "two stone tuber"). The classifiers are \**kói* (stone) for round things, \**óma* (tree) for long ones, \**sela* (leaf) for flat ones and \**tái* (person) for people. Classifiers are an areal feature of West Bēsadō, shared with the Nukhkhē of Family 36; Family 2, beside them, sorts its nouns by class suffixes instead. They became more useful as words grew short, for the classifier helps a hearer to tell which small word is meant.
+- **Serial verbs became directions.** \**íwa* (come) after a verb now means "towards the speaker", and \**ela* (walk) "away"; \**tíe* (give) after a verb means "for someone".
+- **Particles of one vowel.** The future particle \**su* is now only \**u*, always low, and the pronoun \**á* (I) always high, so \**á u sũ* "I will drink" runs high, low, low. The quiet words \**mḁ* (not) and \**ho̥* (still, from \**ʔo̥*) remain whispered and stand out all the more.
 - Everything else is as in the family proto: isolating, subject–verb–object, prepositions, the three demonstratives after the noun.
 
 | Proto-28.2 | Gloss | Translation |
 |---|---|---|
-| \**ʔA pa mofa paho koʔi cenu ni.* | 1 PST take two CL.ROUND tuber DEM.LIGHT | I took the two tubers (in the light). |
-| \**Ciʔi hu̥ he̥la lu ruʔa.* | child DEM.DARK creep to cave | The child in the dark is creeping to the cave. |
+| \**Á pa mofa pao kói cẽ ni.* | 1 PST take two CL.ROUND tuber DEM.LIGHT | I took the two tubers (in the light). |
+| \**Cí hu̥ he̥la lu rúa.* | child DEM.DARK creep to cave | The child in the dark is creeping to the cave. |
+| \**Tái lóe tie cẽ tíe á.* | person DEM.SHAFT plant tuber give 1 | The person in the shaft of light is planting tubers for me. |
 
-The second sentence is almost word for word the proto sentence \**Kiʔi hu̥ se̥la lu ruʔa.*
+The second sentence still matches the proto sentence \**Kiʔi hu̥ se̥la lu ruʔa* word for word.
 
 **New words.**
-- \**luʔun* (read the stone, sense the ground), from the Hanëinkhē of Family 40 (\**ḷuum*). 28.2 had no long vowels and no final *m*, so the long vowel was split by a glottal stop and the *m* became *n*. The great-eyed people of both families read the stone, but only Family 40 had made a word of it; the loan is the source of the "Family 28 verb for reading the ground" sometimes cited for the Nukhkhē word *lőm*.
+- \**lṹ* (read the stone, sense the ground), from the Hanëinkhē of Family 40 (\**ḷuum*). It was borrowed before changes 5 to 9, as \**luʔun*: the language had no long vowels and no final *m*, so the long vowel was split by a glottal stop and the *m* became *n*. The later changes then turned the glottal stop into a high tone and the *n* into a nasal vowel. The great-eyed people of both families read the stone, but only Family 40 had made a word of it; the loan is the source of the "Family 28 verb for reading the ground" sometimes cited for the Nukhkhē word *lőm*.
 - \**tima* (boundary stone), also from Family 40 (\**ṭima*), with the courts that went with it: 28.2 villages bordering Family 40 settle land disputes by calling a reader.
-- \**ruʔa ni* (a sinkhole garden, "the cave in the light") for the open sinkholes of the dry forest, where gardens get full sun.
+- \**rúa ni* (a sinkhole garden, "the cave in the light") for the open sinkholes of the dry forest, where gardens get full sun.
 
 **Speech and use.**
 - The whisper etiquette is at its strictest here: full voice only in the shafts and at the noon rites.
+- **The catch comes back.** A whisper has no pitch, so in the dark the two tones cannot be heard. Whisperers mark a high vowel by cutting it short with a catch in the throat, which is the lost glottal stop in a new place: whispered \**tíe* (give) has a catch and \**tie* (seed) has none. Voiced vowels are still whispered long and voiceless ones short, as in the family proto.
 - The turn-ending click \**ǀ* is still used, and so are the echo-words for the Gawipakh's roosts.
-- Calling a person present \**loʔe* (in the shaft of light) is still the highest praise, and is used to greet a reader who has come to settle a quarrel.
+- Calling a person present \**lóe* (in the shaft of light) is still the highest praise, and is used to greet a reader who has come to settle a quarrel.
 
 **Words.**
 
 | Proto-Family 28 | Proto-28.2 | Meaning |
 |---|---|---|
-| \**taʔi* | \**taʔi* | person; one of the great-eyed people |
+| \**taʔi* | \**tái* | person; one of the great-eyed people |
 | \**nelu* | \**nelu* | woman |
-| \**kiʔi* | \**ciʔi* | child |
-| \**ʔune* | \**ʔune* | eye |
+| \**kiʔi* | \**cí* | child |
+| \**ʔune* | \**úne* | eye |
 | \**ciru* | \**siru* | ear |
-| \**tomu* | \**tomu* | head |
-| \**xemi* | \**semi* | blood |
+| \**tomu* | \**tõ* | head |
+| \**xemi* | \**sẽ* | blood |
 | \**kopo* | \**kofo* | bone |
 | \**mo̥* | \**mo̥* | breath |
-| \**ruʔa* | \**ruʔa* | cave, cavern |
-| \**loʔe* | \**loʔe* | shaft of light; noon |
-| \**koʔi* | \**koʔi* | stone |
+| \**ruʔa* | \**rúa* | cave, cavern |
+| \**loʔe* | \**lóe* | shaft of light; noon |
+| \**koʔi* | \**kói* | stone |
 | \**mo* | \**mo* | water |
-| \**wani* | \**wani* | sun |
+| \**wani* | \**wã* | sun |
 | \**hu̥no* | \**hu̥no* | night |
-| \**kenu* | \**cenu* | tuber |
-| \**huru* | \**huru* | fire |
+| \**kenu* | \**cẽ* | tuber |
+| \**huru* | \**uru* | fire |
 | \**tḁno* | \**tḁno* | dim |
 | \**se̥la* | \**he̥la* | creep, walk silently |
-| \**cumu* | \**sumu* | drink |
+| \**cumu* | \**sũ* | drink |
 | \**kapo* | \**kafo* | eat |
 | \**xu̥la* | \**su̥la* | die |
-| \**te̥ʔu* | \**te̥ʔu* | fear |
+| \**te̥ʔu* | \**te̥ú* | fear |
 | \**wo̥ri* | \**wo̥ri* | forget, let go |
 
 ### Branch 28.3

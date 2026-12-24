@@ -522,7 +522,7 @@ Earth has the same three changes in the Arandic languages of central Australia, 
 **New words.** From the Gawikhē came words for glacier ice and for the dead kept in it:
 - *yakar*, glacier, old blue ice (Gawikhē *yakër*, glacier);
 - *kolar*, one of the dead kept in the ice, who may be visited for advice;
-- *nirkə*, the snow-deer, from the word that also gave Family 29 \**nirgo*.
+- *koshlə*, the snow-deer, from the word that also gave Family 29 \**koshil*.
 
 For trapping, 27.3 built names from old roots: *awuṭə ñiwə* "ghost-deer", the white winter hare, and *uṛə ilə* "wolf's luck", a snare.
 

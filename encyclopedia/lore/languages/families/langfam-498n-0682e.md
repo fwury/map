@@ -31,67 +31,71 @@ The language has no known relatives, among the other [[lamhankhe]] languages or 
 |---|---|
 | Spoken | Pre-212: perhaps 4,000 years ago, around 50°N 68°E; the language is 9,000 years old or more |
 | Homeland | forest-steppe of groves and grass; rain-fed farming and orchards, with hunting in the groves |
-| Typology | agglutinative; split ergative, by the lifespan of the doer; free word order, marked by case |
+| Typology | agglutinative; split ergative, by the lifespan of the doer; free word order, marked by case; pitch accent |
 | Signature | outlived persons: every third person is either one the speaker will outlive, or one who will outlive or match them |
 | Neighbours then | the Lamhankhē of [[langfam-476n-0657e|Family 146]] to the south; the Lamhankhē of [[langfam-486n-0245e|Family 22]] to the west; the early farmers of [[langfam-428n-0576e|Family 7]] to the south and east |
 
 ### Sounds
 
-About eighteen consonants: *p t k*, *b d g*, *f s h*, *þ* (as in *thin*) and *ð* (as in *this*), *ŧ* (a *t* released into *þ*), *m n ŋ*, *l r*, *w*. Five vowels, *a e i o u*, each short or long; long vowels carry a grave accent (*à*). Most roots begin with a vowel (\**ùgme*, field).
+Twenty consonants. The stops are \**p t ts k q*, and each has an **ejective** partner, \**p' t' ts' k' q'*, said with a closed throat so that it pops. \**q* is a *k* made at the very back of the mouth. The fricatives are \**s*, \**ɬ* (a breathy *l*), \**x* (the *ch* of *loch*), \**χ* (the same sound further back) and \**h*, and there are \**m n l w y*. There are no voiced stops and no *r*. Five vowels, \**a e i o u*, all short. A syllable may begin with a consonant and \**l*, \**w* or \**y*, as in \**tlal* "father" and \**k'yúɬke* "child", and may end in one consonant.
+
+**Pitch accent.** One syllable in each word is said on a high note, marked with an acute, and the rest are low. Its place cannot be predicted: \**p'ásak* "hand" is high at the start and \**munás* "sun" at the end. A word of one syllable is not marked, since it can only be high, but the mark appears when a suffix makes the word longer: \**q'ut* "field", \**q'úthi* "field" as object. The *t* and *h* there are two sounds.
+
+**Greedy suffixes.** Most suffixes leave the high note on the root, but a few pull it to themselves, as some endings do in Japanese. The future \**-tsú* is one, and so is \**-ú*, which makes a noun from a verb and differs from the past \**-u* by its pitch alone: \**níɬu* "ploughed", \**niɬú* "a ploughing".
 
 ### Grammar
 
 **Outlived persons.** The family's signature. There are two third-person pronouns:
-- \**ŋal*: one the speaker will outlive: a human, a beast, a tree of short life;
-- \**ðem*: one who will outlive the speaker or live as long: another Lamhankhē, an old oak, a mountain, the dead.
+- \**lut*: one the speaker will outlive: a human, a beast, a tree of short life;
+- \**miq*: one who will outlive the speaker or live as long: another Lamhankhē, an old oak, a mountain, the dead.
 
-A Lamhankhē speaking of a human always says \**ŋal*. A human child and a human king are equal in this.
+A Lamhankhē speaking of a human always says \**lut*. A human child and a human king are equal in this.
 
-**Split by lifespan.** Which pronoun or noun is the doer decides the alignment. When the doer is short-lived, the clause is nominative: the doer stands bare and the object takes \**-ra*. When the doer is long-lived, the clause is ergative: the doer takes \**-ŧe* and the object stands bare. Only one of the two is ever marked, and the mark tells the listener whose life the deed belongs to. On Earth such splits run the other way: there it is the lowly doer, the animal or the thing, that is marked as unexpected. Here a deed by one of the lasting is the weighty kind, and it is the one marked. Word order is free, since the cases show the roles. Verbs take past \**-mo* and future \**-ise*.
+**Split by lifespan.** Which pronoun or noun is the doer decides the alignment. When the doer is short-lived, the clause is nominative: the doer stands bare and the object takes \**-hi*. When the doer is long-lived, the clause is ergative: the doer takes \**-we* and the object stands bare. Only one of the two is ever marked, and the mark tells the listener whose life the deed belongs to. On Earth such splits run the other way: there it is the lowly doer, the animal or the thing, that is marked as unexpected. Here a deed by one of the lasting is the weighty kind, and it is the one marked. Word order is free, since the cases show the roles. Verbs take past \**-u* and future \**-tsú*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ŋal ùgmera ekanmo.* | 3.OUTLIVED field-OBJ plough-PAST | He or she (a human) ploughed the field. |
-| \**Ðemŧe ùgme ekanmo.* | 3.LASTING-DOER field plough-PAST | He or she (one of the long-lived) ploughed the field. |
+| \**Lut q'úthi níɬu.* | 3.OUTLIVED field-OBJ plough-PAST | He or she (a human) ploughed the field. |
+| \**Míqwe q'ut níɬu.* | 3.LASTING-DOER field plough-PAST | He or she (one of the long-lived) ploughed the field. |
 
 ### Speech and use
 
-To call another Lamhankhē \**ŋal* is to wish them dead, and is never done, even of the sick. To call a human \**ðem* is the highest praise there is, given to a few human friends of a hold, and remembered for centuries after they die. Children are \**ðem* from birth. The greeting is "you are still here" (\**ewa ùnu*), answered "and you".
+To call another Lamhankhē \**lut* is to wish them dead, and is never done, even of the sick. To call a human \**miq* is the highest praise there is, given to a few human friends of a hold, and remembered for centuries after they die. Children are \**miq* from birth. The greeting is "you are still here" (\**ki χon*), answered "and you".
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**ilðe* | person, one of our kind |
-| \**uŧa* | human |
-| \**oðe* | mother |
-| \**ibe* | father |
-| \**ulu* | child |
-| \**àse* | eye |
-| \**epa* | hand |
-| \**irum* | sun |
-| \**ewel* | the great moon; a month |
-| \**ðiwa* | the small moon |
-| \**omþa* | night |
-| \**aðra* | deer |
-| \**uŋe* | fire |
-| \**eru-* | live |
-| \**ùgme* | field |
-| \**ewe* | grove |
-| \**oþa* | oak |
-| \**isel* | grain |
-| \**ulwe* | water |
-| \**ubri* | season |
-| \**ena* | age, a long life |
-| \**ekan-* | plough |
-| \**ibar-* | see |
-| \**oŋ-* | say |
-| \**alu-* | die |
-| \**ewa* | you |
-| \**ùnu* | still, yet |
+| \**tsélwi* | person, one of our kind |
+| \**hóyiɬ* | human |
+| \**miq'lít* | mother |
+| \**tlal* | father |
+| \**k'yúɬke* | child |
+| \**wot* | eye |
+| \**p'ásak* | hand |
+| \**munás* | sun |
+| \**wi* | the great moon; a month |
+| \**t'op'éq* | the small moon |
+| \**miχ* | night |
+| \**qléɬo* | deer |
+| \**tun* | fire |
+| \**tim-* | live |
+| \**q'ut* | field |
+| \**p'íɬin* | grove |
+| \**alí* | oak |
+| \**χel* | grain |
+| \**k'lo* | water |
+| \**kats'áp* | season |
+| \**tíɬes* | age, a long life |
+| \**niɬ-* | plough |
+| \**k'ux-* | see |
+| \**tax-* | say |
+| \**ts'lin-* | die |
+| \**ki* | you |
+| \**χon* | still, yet |
 
 ### Today
 
-About 3,200 people speak the language, around 46°N 76°E, among human farmers of [[langfam-428n-0576e|Family 7]] (Branch 7.1). All speak a Family 7 language as well, and the farming vocabulary is full of loans from it, such as *ewen* (ox), from \**gwen*, given a vowel at the start in the native way. The language is not threatened by those neighbours, but by time: a hold of a few hundred adults may see one child in a century. Its speakers will be alive for centuries, so the language will outlast many human ones; but each generation is smaller than the last.
+About 3,200 people speak the language, around 46°N 76°E, among human farmers of [[langfam-428n-0576e|Family 7]] (Branch 7.1). All speak a Family 7 language as well, and the farming vocabulary is full of loans from it, such as *kwen* (ox), from \**gwen*, with a voiceless \**k*, since the language has no \**g*. The language is not threatened by those neighbours, but by time: a hold of a few hundred adults may see one child in a century. Its speakers will be alive for centuries, so the language will outlast many human ones; but each generation is smaller than the last.

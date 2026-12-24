@@ -48,100 +48,103 @@ The ancestor of the family was spoken 9,000 years ago or more, above the meadows
 
 ### Sounds
 
-**Consonants.** Twenty. Stops can be **long** (held, written double) between vowels, and so can *s*, the nasals, *l* and *r*, though these are not counted separately: \**puŋu* "egg", \**puttu* (?) "nest". *q* is a *k* made against the uvula, *ʔ* the glottal stop, *x* the *ch* of "loch".
+**Consonants.** Twenty. The dotted *ṭ* and *ṣ* are **emphatic**: a *t* and an *s* made with the root of the tongue drawn back into the throat, as in Arabic. *ħ* and *ʕ* are made in the throat itself, a strong breathy *h* and a voiced, squeezed sound, the Arabic *ḥāʾ* and *ʿayn*. *q* is a *k* made against the uvula, *ʔ* the glottal stop, and *š* the *sh* of "ship".
 
-| | Labial | Alveolar, palatal | Velar | Uvular | Glottal |
-|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | \**k* | \**q* | \**ʔ* |
-| Long stop | \**pp* | \**tt* | \**kk* | \**qq* | |
-| Affricate | | \**ts* | | | |
-| Fricative | | \**s* | \**x* | | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | | |
-| Liquid, glide | \**w* | \**l, r, y* | | | |
+| | Labial | Alveolar | Emphatic | Palatal | Velar | Uvular | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ṭ* | | \**k* | \**q* | | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | | \**g* | | | |
+| Fricative | | \**s* | \**ṣ* | \**š* | | | \**ħ, ʕ* | |
+| Nasal | \**m* | \**n* | | | | | | |
+| Liquid, glide | \**w* | \**l, r* | | \**y* | | | | |
 
-**Vowels.** Five: *i, ɨ, u, e, a*, where *ɨ* is a high central vowel, between *i* and *u*. Stress falls on the first syllable.
+**Emphasis** does not stay in one sound. In a word with *ṭ* or *ṣ* the whole word is said with the tongue drawn back, endings too: its vowels are darker, with *i* near [e] and *a* near [ɑ]. In \**temṭo* "crevasse" the first *t* is thus as dark as the second. Many dialects of Arabic do the same.
+
+**Vowels.** Seven: *i, e, ɛ, a, ɔ, o, u*, where *ɛ* and *ɔ* are the open vowels of "bet" and British "lot". There is no tone, and stress falls on the first syllable.
+
+**Syllables.** A vowel, with or without a consonant before it; only *m* and *ʔ* may close a syllable. Before another consonant, *ʔ* is not heard as a catch but as a holding of the next sound, so \**qeʔru* "glacier" is said [qerru] and \**timdɛʔ-pe* "load" as an object [timdɛppe].
 
 ### Grammar
 
-**Cases.** Subjects are bare; objects take \**-ni*; possessors \**-ku*. Everything else is said with spatial cases.
+**Cases.** Subjects are bare; objects take \**-pe*; possessors \**-na*. Everything else is said with spatial cases.
 
 **Spatial cases.** The family's signature. A spatial case is built from three parts: a **position** consonant, a **footing** vowel and a **movement** ending.
-- Six positions: \**q* (on), \**t* (in), \**p* (under), \**l* (beside), \**x* (across a gap: a crevasse, a torrent) and \**r* (along an edge: a ridge, a crevasse lip).
-- Two footings: \**a*, **firm**, for rock, earth and ice the speaker has walked that day; \**ɨ*, **unsure**, for snow, snow bridges, new ice and anything not tested.
-- Three movements: none (at), \**-n* (to) and \**-s* (from).
+- Six positions: \**ṭ* (on), \**n* (in), \**g* (under), \**y* (beside), \**š* (across a gap: a crevasse, a torrent) and \**r* (along an edge: a ridge, a crevasse lip).
+- Two footings: \**o*, **firm**, for rock, earth and ice the speaker has walked that day; \**i*, **unsure**, for snow, snow bridges, new ice and anything not tested.
+- Three movements: none (at), \**-m* (to) and \**-ʔ* (from), which are also the only two sounds that can close a syllable.
 
 | Position | At | To | From |
 |---|---|---|---|
-| On | \**-qa* / \**-qɨ* | \**-qan* / \**-qɨn* | \**-qas* / \**-qɨs* |
-| In | \**-ta* / \**-tɨ* | \**-tan* / \**-tɨn* | \**-tas* / \**-tɨs* |
-| Under | \**-pa* / \**-pɨ* | \**-pan* / \**-pɨn* | \**-pas* / \**-pɨs* |
-| Beside | \**-la* / \**-lɨ* | \**-lan* / \**-lɨn* | \**-las* / \**-lɨs* |
-| Across | \**-xa* / \**-xɨ* | \**-xan* / \**-xɨn* | \**-xas* / \**-xɨs* |
-| Along | \**-ra* / \**-rɨ* | \**-ran* / \**-rɨn* | \**-ras* / \**-rɨs* |
+| On | \**-ṭo* / \**-ṭi* | \**-ṭom* / \**-ṭim* | \**-ṭoʔ* / \**-ṭiʔ* |
+| In | \**-no* / \**-ni* | \**-nom* / \**-nim* | \**-noʔ* / \**-niʔ* |
+| Under | \**-go* / \**-gi* | \**-gom* / \**-gim* | \**-goʔ* / \**-giʔ* |
+| Beside | \**-yo* / \**-yi* | \**-yom* / \**-yim* | \**-yoʔ* / \**-yiʔ* |
+| Across | \**-šo* / \**-ši* | \**-šom* / \**-šim* | \**-šoʔ* / \**-šiʔ* |
+| Along | \**-ro* / \**-ri* | \**-rom* / \**-rim* | \**-roʔ* / \**-riʔ* |
 
-That makes 18 cases, and 36 forms. Footing is about the ground, not the noun: the same glacier is \**qappa-qa* "on the glacier (firm)" on a path walked that morning and \**qappa-qɨ* "on the glacier (unsure)" a hundred steps off it.
+That makes 18 cases, and 36 forms. Footing is about the ground, not the noun: the same glacier is \**qeʔru-ṭo* "on the glacier (firm)" on a path walked that morning and \**qeʔru-ṭi* "on the glacier (unsure)" a hundred steps off it.
 
-**Verbs** come last. They take tense, \**-ka* (past) or \**-xu* (future), and then the subject's person: \**-m* (I), \**-s* (you), none (he, she, it), \**-mi* (we), \**-si* (you all), \**-r* (they).
+**Verbs** come last. They take tense, \**-ke* (past) or \**-wa* (future), and then the subject's person: \**-ʔ* (I), \**-gu* (you), none (he, she, it), \**-mɛ* (we), \**-rɛ* (you all), \**-yɔ* (they).
 
-**Directions.** Off the rock, the frame is the ice's own flow: \**ʔɨlu* "down-ice", the way the glacier moves, and \**ruqqa* "up-ice", towards the snowfields it comes from.
+**Directions.** Off the rock, the frame is the ice's own flow: \**šampoʔ* "down-ice", the way the glacier moves, and \**rebi* "up-ice", towards the snowfields it comes from.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tɨrri kɨtta-xɨn ma-ka.* | guide crevasse-ACROSS.UNSURE.TO go-PST | The guide went over the crevasse (on snow that might not have held). |
-| \**Puŋu-ni nuqqa-qas pat-ka-m.* | egg-OBJ rock.island-ON.FIRM.FROM carry-PST-1SG | I carried the eggs down from the rock island. |
-| \**Qappa-qan tɨp-xu-mi.* | glacier-ON.FIRM.TO step-FUT-1PL | We will step onto the glacier (it is safe). |
-| \**Qappa-qɨn tɨp-xu-mi.* | glacier-ON.UNSURE.TO step-FUT-1PL | We will step onto the glacier (it may not hold). |
+| \**Šiʔkam temṭo-šim ħi-ke.* | guide crevasse-ACROSS.UNSURE.TO go-PST | The guide went over the crevasse (on snow that might not have held). |
+| \**Wodɔm-pe tɛgi-ṭoʔ timdɛ-ke-ʔ.* | egg-OBJ rock.island-ON.FIRM.FROM carry-PST-1SG | I carried the eggs down from the rock island. |
+| \**Qeʔru-ṭom ra-wa-mɛ.* | glacier-ON.FIRM.TO step-FUT-1PL | We will step onto the glacier (it is safe). |
+| \**Qeʔru-ṭim ra-wa-mɛ.* | glacier-ON.UNSURE.TO step-FUT-1PL | We will step onto the glacier (it may not hold). |
 
 ### Speech and use
 
 - **Firm is a promise.** A guide who leads travellers over the ice speaks of the route only in the unsure forms until they have walked it. To use a firm form of untested ground is to give one's word that it holds, and a guide whose firm ground broke owed the dead person's kin a full load of goods.
 - **Children** use only the unsure forms until they have walked the ice on a rope.
-- **Courtesy to the ice.** On the glacier it is polite to the ice, and to its spirits, to speak of it in the unsure forms even when it is firm, so as not to boast. Only the rock islands, \**nuqqa*, are always firm.
-- **Greeting** on the ice is \**Qa?* ("On firm?"), and the answer is \**Qɨ*, "on unsure", whatever the ground.
+- **Courtesy to the ice.** On the glacier it is polite to the ice, and to its spirits, to speak of it in the unsure forms even when it is firm, so as not to boast. Only the rock islands, \**tɛgi*, are always firm.
+- **Greeting** on the ice is \**Ṭo?* ("On firm?"), and the answer is \**Ṭi*, "on unsure", whatever the ground.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ŋatti* | person | |
-| \**ʔaru* | man | |
-| \**seppi* | woman | |
-| \**kuli* | child | |
-| \**tɨrri* | guide | "The one who goes first" |
-| \**xaŋŋi* | rope | |
-| \**patta* | load | \**pat-*, carry |
-| \**ʔɨssa* | ice | |
-| \**miŋi* | snow | |
-| \**ʔɨmmɨ* | snow bridge | Always unsure |
-| \**kɨtta* | crevasse | |
-| \**qappa* | glacier | |
-| \**nuqqa* | rock island in the ice | Always firm |
-| \**tukka* | rock | |
-| \**rassi* | ridge | |
-| \**lutta* | moraine | |
-| \**xilla* | meltwater | |
-| \**seqa* | wind | |
-| \**ʔakki* | sun | |
-| \**muŋŋa* | the great moon; a month | |
-| \**nikka* | the small moon | |
-| \**tumi* | night | |
-| \**kakka* | bird | |
-| \**puŋu* | egg | |
-| \**nippa* | fire | |
-| \**qalla* | shelter stone | |
-| \**mammɨ* | foot | |
-| \**ma-* | go | |
-| \**tɨp-* | step | |
-| \**ruk-* | climb | |
-| \**pus-* | fall | |
-| \**xaŋ-* | tie on a rope | From \**xaŋŋi* |
-| \**qaŋ-* | die | |
+| \**sɛwe* | person | |
+| \**tuʕu* | man | |
+| \**eki* | woman | |
+| \**ʕiħɛʔ* | child | |
+| \**šiʔkam* | guide | "The one who goes first" |
+| \**ṭewi* | rope | |
+| \**timdɛʔ* | load | \**timdɛ-*, carry |
+| \**saba* | ice | |
+| \**qaʔi* | snow | |
+| \**ṭuʔgušo* | snow bridge | Always unsure |
+| \**temṭo* | crevasse | |
+| \**qeʔru* | glacier | |
+| \**tɛgi* | rock island in the ice | Always firm |
+| \**awɔm* | rock | |
+| \**šɛšawɔʔ* | ridge | |
+| \**waṣa* | moraine | |
+| \**šiʔbo* | meltwater | |
+| \**rom* | wind | |
+| \**ʕimbam* | sun | |
+| \**rigiʔ* | the great moon; a month | |
+| \**ɛmom* | the small moon | |
+| \**kɛmšɛm* | night | |
+| \**deʔħiʔ* | bird | |
+| \**wodɔm* | egg | |
+| \**šiṣu* | fire | |
+| \**raši* | shelter stone | |
+| \**mitɔm* | foot | |
+| \**ħi-* | go | |
+| \**ra-* | step | |
+| \**duʕi-* | climb | |
+| \**sɛʕu-* | fall | |
+| \**ṭewi-* | tie on a rope | From \**ṭewi* |
+| \**yalu-* | die | |
 
-**Loans.** An old loan from [[langfam-036s-0454w|Family 37]] is \**kɨlti* (?) "hard blue glacier ice", from its \**k'ʷəlt'*. Branch 145.1 later took \**kkora* "peak" from [[langfam-468s-0306w|Family 20]] as *kora*.
+**Loans.** An old loan from [[langfam-036s-0454w|Family 37]] is \**qɔliṭe* (?) "hard blue glacier ice", from its \**k'ʷəlt'*; the *t* released with a pop was heard as an emphatic. Branch 145.1 later took \**kkora* "peak" from [[langfam-468s-0306w|Family 20]] as *kɔra*.
 
 ### In the daughters
 
-- **Branch 145.1** (about 54,000 speakers, around 6°S 51°W, on fellfield at about 3,100 m) lives mostly on rock, and its footing vowels have shifted from the ground to the speaker's knowledge: the firm forms now mean "I have been there", the unsure ones "I have not". It has become, in effect, an evidential marked on place.
-- **Branch 145.2** (about 44,000, around 7°S 50°W, on the ice at about 3,650 m, below freezing) keeps the old meaning, and split the unsure footing in two, adding a third vowel, \**u*, for ice known to be rotten. Its spatial cases have 54 forms.
+- **Branch 145.1** (about 54,000 speakers, around 6°S 51°W, on fellfield at about 3,100 m) lives mostly on rock, and its footing vowels have shifted from the ground to the speaker's knowledge: the firm forms now mean "I have been there", the unsure ones "I have not". It has become, in effect, an evidential marked on place. It has lost the emphatic consonants, but the dark vowels of the old emphatic words remain, and now tell them apart from the rest.
+- **Branch 145.2** (about 44,000, around 7°S 50°W, on the ice at about 3,650 m, below freezing) keeps the old meaning and the emphatics, and split the unsure footing in two, adding a third vowel, \**u*, for ice known to be rotten. Its spatial cases have 54 forms.

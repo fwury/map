@@ -35,26 +35,31 @@ The language has no known relatives. Its ancestor, which scholars call Pre-150, 
 |---|---|
 | Spoken | the language has been on these heights 9,000 years or more; Pre-150 describes it perhaps 1,000–2,000 years ago, around 17°S 28°W |
 | Homeland | bitterly cold, wet páramo at about 3,700 m, below freezing on average, with frost every night; hunting wild grazers and deer, gathering tubers, drying and freezing meat |
-| Typology | polysynthetic, prefixing; nominative–accusative; subject–object–verb |
+| Typology | polysynthetic, prefixing; tonal; nominative–accusative; subject–object–verb |
 | Signature | classificatory handling verbs: the verb for giving, taking or carrying changes with the shape and state of the thing handled, with a class of its own for frozen and brittle things |
 | Neighbours then | [[langfam-154s-0279w|Family 76]] to the north, [[langfam-164s-0311w|Family 119]] to the west and [[langfam-181s-0274w|Family 107]] to the south |
 
 ### Sounds
 
-**Consonants.** Eighteen. *ʕ* is a voiced sound squeezed in the throat, as in Arabic *ʿayn*; *ğ* is /ɣ/, a soft, voiced version of the *ch* in "loch"; *ş* is /ʃ/, the *sh* of "ship"; and *ʔ* is the glottal stop.
+**Consonants.** Seventeen. *ts* is a single sound, as in "cats"; *š* is the *sh* of "ship".
 
-| | Labial | Alveolar | Postalveolar | Velar | Pharyngeal | Glottal |
-|---|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | | \**ʔ* |
-| Voiced stop | \**b* | \**d* | | \**g* | | |
-| Fricative | | \**s* | \**ş* | \**ğ* | \**ʕ* | \**h* |
-| Nasal | \**m* | \**n* | | | | |
-| Liquid | | \**l*, \**r* | | | | |
-| Glide | \**w* | | \**y* | | | |
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Affricate | | \**ts* | | | |
+| Fricative | \**f* | \**s* | \**š* | | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five: *i, e, a, u* and *ə*, a short neutral vowel.
+**Vowels.** Six said through the mouth, *i, ɛ, a, ɔ, o, u*, and five said through the nose, *ĩ, ɛ̃, ã, ɔ̃, ũ*. *ɛ* and *ɔ* are the open vowels of "bet" and British "lot". The old nasal *o* has fallen together with *ɔ̃*, which is why the nasal vowels are one fewer.
 
-**Syllables.** CV and CVC, with stress on the stem, at the end of the verb.
+**Tones.** Two, on every syllable: high, written with an acute accent, and low, left unmarked. In the verb each prefix and stem keeps its own tone, so a long verb is a tune of highs and lows: \**rá-hi-ní-šud* "I picked up (something soft)" goes high, low, high, low.
+
+**Syllables.** A vowel, with or without a consonant before it and one after it. The glides, *h* and *ts* never close a syllable.
+
+**Nasal spread.** The nasality of a verb's stem runs backward through its prefixes, across vowels and across *l, r, w, y, h, m* and *n*, until a stop, *ts, f, s* or *š* halts it; *l* and *r* turn to [n] on the way. Only one of the seven classifier stems has a nasal vowel, the frozen one, \**-mĩm*. So \**lɛ-hi-lú-šud* "she handed me (something soft)" is said as it is written, but \**lɛ-hi-lú-mĩm* "she handed me (something frozen)" is said [nɛ̃hĩnṹmĩm]. In a verb like this the listener knows from the first syllable that the thing is frozen.
 
 ### Grammar
 
@@ -62,42 +67,42 @@ The language has no known relatives. Its ancestor, which scholars call Pre-150, 
 
 | Slot | Forms |
 |---|---|
-| Subject | \**si-* (I), \**tu-* (you), none (he, she), \**sika-* (we), \**tuka-* (you all) |
-| Recipient | \**mə-* (to me), \**ğə-* (to you), none (to him, her) |
-| Aspect | none (ongoing), \**ha-* (completed), \**ri-* (intended) |
-| Motion | \**nə-* (hand over), \**sa-* (pick up), \**da-* (set down), \**ğa-* (carry along), \**pi-* (drop) |
+| Subject | \**rá-* (I), \**id-* (you), none (he, she), \**ráma-* (we), \**idma-* (you all) |
+| Recipient | \**lɛ-* (to me), \**gó-* (to you), none (to him, her) |
+| Aspect | none (ongoing), \**hi-* (completed), \**šó-* (intended) |
+| Motion | \**lú-* (hand over), \**ní-* (pick up), \**bã-* (set down), \**yɔ́š-* (carry along), \**mir-* (drop) |
 | Classifier stem | see below |
 
 **Classificatory stems.** There is no single verb "give" or "carry". The last part of the verb names the **kind of thing** being handled, and the speaker must choose one of seven:
 
 | Stem | Class | Examples |
 |---|---|---|
-| \**-ʕa* | round or compact | stone, tuber, egg, a ball of fat |
-| \**-tən* | long and stiff | spear, stick, bone |
-| \**-ləğ* | flat or flexible | hide, leaf, rope, dried meat |
-| \**-mus* | soft mass | fresh meat, mud, wet snow, dung |
-| \**-ğu* | liquid, or in a container | water, blood, broth in a skin |
-| \**-wa* | living | a child, a cavy, a bird |
-| \**-kiʕ* | **frozen or brittle** | ice, frozen meat, frost-stiff hide, an icicle, a frozen body |
+| \**-šá* | round or compact | stone, tuber, egg, a ball of fat |
+| \**-wɛ́* | long and stiff | spear, stick, bone |
+| \**-ba* | flat or flexible | hide, leaf, rope, dried meat |
+| \**-šud* | soft mass | fresh meat, mud, wet snow, dung |
+| \**-ší* | liquid, or in a container | water, blood, broth in a skin |
+| \**-tso* | living | a child, a cavy, a bird |
+| \**-mĩm* | **frozen or brittle** | ice, frozen meat, frost-stiff hide, an icicle, a frozen body |
 
-So "she handed me the meat" has three forms: \**mə-ha-nə-mus* (fresh), \**mə-ha-nə-ləğ* (dried) and \**mə-ha-nə-kiʕ* (frozen). As meat froze overnight and thawed by the fire, the verbs for it changed with it. On Earth, the Athabaskan languages of North America, Navajo among them, have classificatory verbs of this kind, though none has a frozen class. The frozen stem is related to \**kiʕər* "ice".
+So "she handed me the meat" has three forms: \**lɛ-hi-lú-šud* (fresh), \**lɛ-hi-lú-ba* (dried) and \**lɛ-hi-lú-mĩm* (frozen). As meat froze overnight and thawed by the fire, the verbs for it changed with it. On Earth, the Athabaskan languages of North America, Navajo among them, have classificatory verbs of this kind, though none has a frozen class. The frozen stem is related to \**mĩmdis* "ice", and several of the others are likewise the worn first syllable of a noun or verb.
 
-**Nouns** do not change for case; the subject comes first, the object second, and the verb last. Possessors precede the noun, and place is shown by postpositions such as \**ʕaş* (on) and \**dun* (in). Questions end in \**-ʕə*.
+**Nouns** do not change for case; the subject comes first, the object second, and the verb last. Possessors precede the noun, and place is shown by postpositions such as \**mi* (on) and \**si* (in). Questions end in \**-a*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kiʕər mə-ha-nə-kiʕ.* | ice 1.REC-CMPL-hand-FROZEN | She handed me the ice. |
-| \**Sənu si-ha-sa-mus.* | meat 1-CMPL-pick.up-SOFT | I picked up the (fresh) meat. |
-| \**Sənu si-ha-sa-kiʕ.* | meat 1-CMPL-pick.up-FROZEN | I picked up the (frozen) meat. |
-| \**Ğapa tu-ha-da-wa.* | child 2-CMPL-set.down-LIVING | You set the child down. |
+| \**Mĩmdis lɛ-hi-lú-mĩm.* | ice 1.REC-CMPL-hand-FROZEN | She handed me the ice. |
+| \**Údá rá-hi-ní-šud.* | meat 1-CMPL-pick.up-SOFT | I picked up the (fresh) meat. |
+| \**Údá rá-hi-ní-mĩm.* | meat 1-CMPL-pick.up-FROZEN | I picked up the (frozen) meat. |
+| \**Ikbús id-hi-bã-tso.* | child 2-CMPL-set.down-LIVING | You set the child down. |
 
 ### Speech and use
 
-- **Frozen things are not passed hand to hand.** One sets a frozen thing down (\**da-kiʕ*) and the other picks it up (\**sa-kiʕ*). Handing it over directly, \**nə-kiʕ*, was thought to risk its breaking "between two lives", a death omen; the first example above describes something careless.
-- **People in the frozen class.** Old people speak of themselves with the frozen stem, as a joke: "set me down gently". Said of someone else, it is a warning that they are frail. A dead body is handled with \**-kiʕ* until burial, and after that is never handled at all.
-- **The greeting** is \**ʕadan muse-ʕə?* "Is the ground soft?", asking if the day is warm enough to dig tubers. The answer is \**Muse* "Soft" or \**Kiʕe* "Frozen".
+- **Frozen things are not passed hand to hand.** One sets a frozen thing down (\**bã-mĩm*) and the other picks it up (\**ní-mĩm*). Handing it over directly, \**lú-mĩm*, was thought to risk its breaking "between two lives", a death omen; the first example above describes something careless.
+- **People in the frozen class.** Old people speak of themselves with the frozen stem, as a joke: "set me down gently". Said of someone else, it is a warning that they are frail. A dead body is handled with \**-mĩm* until burial, and after that is never handled at all.
+- **The greeting** is \**Ɛlú šudáš-a?* "Is the ground soft?", asking if the day is warm enough to dig tubers. The answer is \**Šudáš* "Soft" or \**Mĩm* "Frozen".
 
 ### Vocabulary
 
@@ -105,43 +110,43 @@ The vocabulary is that of hunters on the coldest grassland of the region. It has
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**yəlu* | person | |
-| \**təba* | man | |
-| \**ʕimi* | woman | |
-| \**ğapa* | child | |
-| \**ʔinə* | mother | |
-| \**bəku* | father | |
-| \**şiyu* | head | |
-| \**ʕiyə* | eye | |
-| \**ləse* | hand | |
-| \**tənu* | bone | Compare the stem \**-tən* (long and stiff) |
-| \**həwa* | breath, soul | |
-| \**kiʕər* | ice | Compare the stem \**-kiʕ* (frozen) |
-| \**tuwa* | snow | |
-| \**rimu* | frost | |
-| \**ʕadan* | ground | |
-| \**ʕuma* | stone | |
-| \**ləğu* | grass | |
-| \**wəyu* | giant rosette plant | |
-| \**ğuru* | water | Compare the stem \**-ğu* (liquid) |
-| \**ʕala* | sun | |
-| \**ʕinu* | the great moon; a month | |
-| \**ləlu* | the small moon | |
-| \**kiwa* | star | |
-| \**dəma* | night | |
-| \**bişa* | deer | |
-| \**ğawu* | wild woolly grazer | |
-| \**təpi* | cavy | |
-| \**sənu* | meat | |
-| \**ləğa* | hide | Compare the stem \**-ləğ* (flat) |
-| \**tulə* | wild tuber | An areal word; compare Family 54 \**tulka* |
-| \**ʔəşa* | fire | |
-| \**dubə* | house | |
-| \**muse-* | be soft | |
-| \**kiʕe-* | be frozen | |
+| \**wá̃p* | person | |
+| \**ɛ́̃gĩb* | man | |
+| \**lũmɛ́̃* | woman | |
+| \**ikbús* | child | |
+| \**mífĩg* | mother | |
+| \**tí̃g* | father | |
+| \**rilá̃* | head | |
+| \**ókraf* | eye | |
+| \**lápã* | hand | |
+| \**wɛ́wɔ̃b* | bone | Compare the stem \**-wɛ́* (long and stiff) |
+| \**bɛryi* | breath, soul | |
+| \**mĩmdis* | ice | Compare the stem \**-mĩm* (frozen) |
+| \**litsi* | snow | |
+| \**hɛ́g* | frost | |
+| \**ɛlú* | ground | |
+| \**tú̃dĩ* | stone | |
+| \**yadwá̃* | grass | |
+| \**rútsukad* | giant rosette plant | |
+| \**šín* | water | Compare the stem \**-ší* (liquid) |
+| \**šáwɔk* | sun | |
+| \**bá̃ná* | the great moon; a month | |
+| \**yɛnil* | the small moon | |
+| \**hĩná* | star | |
+| \**yobɔ́̃* | night | |
+| \**lodɔ́* | deer | |
+| \**kítsil* | wild woolly grazer | |
+| \**álid* | cavy | |
+| \**údá* | meat | |
+| \**bawí* | hide | Compare the stem \**-ba* (flat) |
+| \**túlɛ* | wild tuber | An areal word; compare Family 54 \**tulɨ́ka* |
+| \**ĩrób* | fire | |
+| \**pĩk* | house | |
+| \**šudáš-* | be soft | |
+| \**mĩm-* | be frozen | |
 
-**Loans.** The language borders no large family, and its loans come through its neighbours. Its word for sheep, *teku*, came from Branch 107.1 of Family 107 (*tek*), which had it from Proto-20.1 \**teg* of [[langfam-468s-0306w|Family 20]]. Sheep are handled with the living stem, and their fleeces with the flat one.
+**Loans.** The language borders no large family, and its loans come through its neighbours. Its word for sheep, *tɛ́ku*, came from Branch 107.1 of Family 107 (*tek*), which had it from Proto-20.1 \**teg* of [[langfam-468s-0306w|Family 20]]. Sheep are handled with the living stem, and their fleeces with the flat one.
 
 ### Today
 
-About 64,000 people speak the language, on the páramo around 17°S 28°W, at about 3,700 m. There are two dialects, **northern** and **southern**; the southern one, nearer Family 107, has split the frozen class into "frozen solid" and "brittle", so that ice and a frozen body now take different stems. Most adults also speak the 76.1 language of Family 76 for trade. Children still learn the language at home, and the classificatory verbs are learned early and without difficulty, but new goods from the lowlands, such as metal pots and cloth, are often forced into the flat or round class with no agreement among speakers. The language is stable, but its speakers are few.
+About 64,000 people speak the language, on the páramo around 17°S 28°W, at about 3,700 m. There are two dialects, **northern** and **southern**; the southern one, nearer Family 107, has split the frozen class into "frozen solid" and "brittle", so that ice and a frozen body now take different stems. Its brittle stem, *-mim*, is the old one without its nasal vowel, and its verbs are no longer nasal throughout. Most adults also speak the 76.1 language of Family 76 for trade. Children still learn the language at home, and the classificatory verbs are learned early and without difficulty, but new goods from the lowlands, such as metal pots and cloth, are often forced into the flat or round class with no agreement among speakers. The language is stable, but its speakers are few.

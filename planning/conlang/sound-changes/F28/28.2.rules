@@ -1,7 +1,11 @@
-# Proto-Family 28 -> Proto-28.2 (the conservative dry-forest branch)
+# Proto-Family 28 -> Proto-28.2 (the dry-forest branch: whispered vowels kept, tones and nasal vowels from lost consonants)
 VR = ḁ e̥ i̥ o̥ u̥
 VU = A E I O U
-AV = a e i o u A E I O U
+VV = a e i o u
+VH = á é í ó ú
+VN = ã ẽ ĩ õ ũ
+VHN = Ã Ẽ Ĩ Õ Ũ
+AV = a e i o u A E I O U á é í ó ú
 FR = i e I E
 {VR} -> {VU}
 
@@ -18,4 +22,47 @@ k -> c / _{FR}
 # 4. p softened to f between vowels.
 p -> f / {AV}_{AV}
 
+# 5. ʔ was lost and left a high tone: on the voiced vowel before it, or else on the one after it.
+#    Before a whispered vowel at the start of a word it became h.
+#ʔ(?={VU}) => #h
+a(?=ʔ) => á
+e(?=ʔ) => é
+i(?=ʔ) => í
+o(?=ʔ) => ó
+u(?=ʔ) => ú
+(?<![áéíóú])ʔa => á
+(?<![áéíóú])ʔe => é
+(?<![áéíóú])ʔi => í
+(?<![áéíóú])ʔo => ó
+(?<![áéíóú])ʔu => ú
+ʔ -> 0
+
+# 6. h was lost before every voiced vowel. (Vowels that never stood beside ʔ stay low.)
+h(?=[aeiouáéíóú]) => 
+
+# 7. Two like vowels ran together.
+([áéíóú])([aeiou]) => \1.\2
+á.a -> á
+é.e -> é
+í.i -> í
+ó.o -> ó
+ú.u -> ú
+. -> 0
+
+# 8. A final i or u was lost after m or n, if the vowel before was voiced.
+(?<=[aeiouáéíóú])([mn])[iu]# => \1#
+
+# 9. A final m or n was lost and the vowel before it became nasal.
+{VV} -> {VN} / _m#
+{VV} -> {VN} / _n#
+{VH} -> {VHN} / _m#
+{VH} -> {VHN} / _n#
+(?<=[ãẽĩõũÃẼĨÕŨ])[mn]# => #
+
+# --- Spelling ---
+Ã -> ã́
+Ẽ -> ẽ́
+Ĩ -> ĩ́
+Õ -> ṍ
+Ũ -> ṹ
 {VU} -> {VR}

@@ -35,26 +35,32 @@ The language has no known relatives. Its ancestor, Pre-180, is reached only by c
 |---|---|
 | Spoken | Pre-180: perhaps 2,000 years ago, around 6°S 50°W; the language is 9,000 years old or more |
 | Homeland | glacier ice and rock about 4,000 m up, well below freezing; hunting birds and mountain goats on the rock, storing meat frozen in the ice |
-| Typology | agglutinative and suffixing; ergative–absolutive; verb–subject–object; pitch accent |
+| Typology | agglutinative and suffixing; ergative–absolutive; verb–subject–object; words may open with two consonants |
 | Signature | numbers by doubling and halving: one, two, four, eight, sixteen |
 | Neighbours then | the ice-guides of [[langfam-067s-0501w|Family 145]] to the south; the herders of [[langfam-075s-0509w|Family 137]] to the southwest; the mountain peoples of [[langfam-036s-0454w|Family 37]] to the northeast |
 
 ### Sounds
 
-Sixteen consonants: *p, t, k, q* (a *k* against the uvula), *ʔ*, *s, x* (a rasping *ch* made against the uvula), *h*, *m, n, ŋ*, *l, r*, *w, y* and the affricate *ts*. Five vowels, *a, e, i, o, u*. Each word has one syllable on a **high pitch**, marked with an acute, and its place can tell words apart: \**qára* "meat", \**qará* "frozen".
+**Consonants.** Seventeen: *p, t, k*, *b, d, g*, the affricate *ts* (as in "cats"), *f, s, š* (the *sh* of "ship"), *h*, *m, n*, *l, r*, *w* and *y*.
+
+**Vowels.** Seven said through the mouth, *a, ɛ, e, i, o, ɔ, u*, where *ɛ* and *ɔ* are open, as in "bet" and British "lot", and five said through the nose, *ã, ɛ̃, ĩ, ɔ̃, ũ*, much as in French. There is no tone. Stress falls on the last syllable of a word.
+
+**Syllables.** Up to two consonants may open a syllable, if the second is *l, r, w* or *y*: \**flep* "father", \**bweykraš* "the great moon". Most consonants may close one, but *ts, h* and *w* may not.
+
+**Hardened endings.** At the end of a word *b, d* and *g* lose their voice, as in German: \**pub* "fat" is said [pup] and \**kib* "eight" [kip]. The voice comes back when a voiced sound follows inside the same word, so that \**kib-lele* "twelve" is [kiblele]. This has helped children to hear how the long numbers are put together.
 
 ### Grammar
 
-The language is **ergative**: the doer of a transitive act takes \**-ki*, and the subject of an intransitive verb and the object stand bare. The verb comes first and takes the past \**-ta* or the future \**-ŋo*; then come the subject and the object. Numerals and possessors come before the noun.
+The language is **ergative**: the doer of a transitive act takes \**-ru*, and the subject of an intransitive verb and the object stand bare. The verb comes first and takes the past \**-ti* or the future \**-ku*; then come the subject and the object. Numerals and possessors come before the noun.
 
 **Numbers.** The family's signature. The number words are built by doubling, not by fives or tens:
 
 | | | |
 |---|---|---|
-| 1 \**sí* | 2 \**ŋá* | 4 \**ŋaŋá* ("two-two") |
-| 8 \**qóru* ("a share-set") | 16 \**túme* ("a cache") | 32 \**ŋá túme* ("two caches") |
+| 1 \**yĩ* | 2 \**le* | 4 \**lele* ("two-two") |
+| 8 \**kib* ("a share-set") | 16 \**wigak* ("a cache") | 32 \**le wigak* ("two caches") |
 
-Other numbers are sums, largest first: 3 is \**ŋá-sí* (two-one), 7 \**ŋaŋá-ŋá-sí* (four-two-one), 12 \**qóru-ŋaŋá* (eight-four). Fractions are halves of halves: \**pélu* "half", \**pélu pélu* "quarter".
+Other numbers are sums, largest first: 3 is \**le-yĩ* (two-one), 7 \**lele-le-yĩ* (four-two-one), 12 \**kib-lele* (eight-four). Fractions are halves of halves: \**wĩtwul* "half", \**wĩtwul wĩtwul* "quarter".
 
 The system comes from the frozen meat on which the people lived. A carcass, or a block of fat, was divided by cutting it in half, and each half in half again, so that every share was equal. Caches were filled and emptied the same way, and the words for "eight" and "sixteen" were once the names of a household's set of shares and of a full meat cache.
 
@@ -62,8 +68,8 @@ The system comes from the frozen meat on which the people lived. A carcass, or a
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Pélu-ta tíwa-ki qára.* | halve-PST mother-ERG meat | Mother halved the meat. |
-| \**Tíqa-ta ŋíru-ki ŋaŋá-ŋá-sí kúli.* | bring-PST hunter-ERG four-two-one bird | The hunter brought seven birds. |
+| \**Wĩtwul-ti woytsur-ru dɛlĩk.* | halve-PST mother-ERG meat | Mother halved the meat. |
+| \**Dãl-ti kɔdyũ-ru lele-le-yĩ sĩpɔ.* | bring-PST hunter-ERG four-two-one bird | The hunter brought seven birds. |
 
 ### Speech and use
 
@@ -75,36 +81,36 @@ The system comes from the frozen meat on which the people lived. A carcass, or a
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**háma* | person | |
-| \**ŋíru* | hunter; man | |
-| \**nirá* | woman | |
-| \**tíwa* | mother | |
-| \**apó* | father | |
-| \**kíto* | child | |
-| \**qára* | meat | |
-| \**qará* | frozen | |
-| \**lúpa* | fat | |
-| \**túme* | meat cache; sixteen | |
-| \**pélu* | half | Also the verb "halve" |
-| \**yíqa* | ice | |
-| \**sumá* | snow | |
-| \**tóku* | rock | |
-| \**kúli* | bird | |
-| \**rása* | mountain goat | |
-| \**xóna* | wind | |
-| \**húli* | sun | |
-| \**mórqa* | the great moon; a month | |
-| \**tétse* | the small moon | |
-| \**náwi* | night | |
-| \**ʔíta* | fire | |
-| \**tíqa* | bring | |
-| \**sóŋ* | go | |
-| \**lemá* | see | |
-| \**qúti* | eat | |
-| \**héru* | die | |
+| \**yinɔn* | person | |
+| \**kɔdyũ* | hunter; man | |
+| \**pim* | woman | |
+| \**woytsur* | mother | |
+| \**flep* | father | |
+| \**tɛ̃me* | child | |
+| \**dɛlĩk* | meat | |
+| \**kehɛ̃n* | frozen | |
+| \**pub* | fat | |
+| \**wigak* | meat cache; sixteen | |
+| \**wĩtwul* | half | Also the verb "halve" |
+| \**šu* | ice | |
+| \**dɛ̃f* | snow | |
+| \**tũn* | rock | |
+| \**sĩpɔ* | bird | |
+| \**mãf* | mountain goat | |
+| \**fãs* | wind | |
+| \**ɛtsa* | sun | |
+| \**bweykraš* | the great moon; a month | |
+| \**sitwi* | the small moon | |
+| \**mutsuk* | night | |
+| \**ak* | fire | |
+| \**dãl* | bring | |
+| \**lɛyɔ* | go | |
+| \**itser* | see | |
+| \**fub* | eat | |
+| \**dušwe* | die | |
 
 **Loans.** None can be traced in Pre-180; the modern loans are given under *Today*.
 
 ### Today
 
-The language is spoken by about 16,700 people around 6°S 50°W, still on the high ice. The two dialects differ in their counting: the northern one keeps the pure doubling system, while the southern one, in daily trade with its neighbours, counts goods in tens with words from [[langfam-036s-0454w|Family 37]] (*téqu* "ten", from \**t'əq'ʷ*) and keeps the doubling numbers for sharing food. Most speakers also speak a language of Family 37 or of [[langfam-067s-0501w|Family 145]], whose borders it shares about equally. The language is threatened, but holds on in the households that still keep ice caches.
+The language is spoken by about 16,700 people around 6°S 50°W, still on the high ice. The two dialects differ in their counting: the northern one keeps the pure doubling system, while the southern one, in daily trade with its neighbours, counts goods in tens with words from [[langfam-036s-0454w|Family 37]] (*tɛku* "ten", from \**t'əq'ʷ*) and keeps the doubling numbers for sharing food. Most speakers also speak a language of Family 37 or of [[langfam-067s-0501w|Family 145]], whose borders it shares about equally. The language is threatened, but holds on in the households that still keep ice caches.

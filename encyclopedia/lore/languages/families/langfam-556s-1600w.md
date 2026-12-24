@@ -25,76 +25,81 @@ Family 218 (large-island northern isolate) is a language isolate of humans: a si
 
 ## The proto-language
 
-This language has no known relatives. It is spoken on an ice coast of a large island in the far south, around 56°S, near the herders of Family 123, the farmers of Family 5 and the seafarers of Family 128. Its ancestor, here called Pre-218, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its verbs rank the beings of the sea above people, so every catch is spoken of as a gift. Reconstructed forms carry an asterisk.
+This language has no known relatives. It is spoken on an ice coast of a large island in the far south, around 56°S, near the herders of Family 123, the farmers of Family 5 and the seafarers of Family 128. Its ancestor, here called Pre-218, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its verbs rank all beings, the sea above people and the elder above the younger, and mark whether an act runs down the ranks or up them. Reconstructed forms carry an asterisk.
 
 | | |
 |---|---|
 | Spoken | about 2,500 years ago, around 56°S 160°W; the line itself is 9,000 years old or more |
 | Homeland | an ice-bound coast, mild for its latitude; fishing, sealing and whaling from boats |
 | Typology | fusional; direct–inverse; verb–subject–object |
-| Signature | the receiving voice: what is taken from the sea is taken by its leave |
+| Signature | the receiving voice: one verb form for all that comes to a person from above, from the sea, the dead or an elder |
 | Neighbours then | none known; the farmers and herders came much later |
 
 ### Sounds
 
-- **Consonants:** *p t k q*, *θ* (as in "thin"), *s*, *χ* (a uvular /χ/), *h*, *m n*, *l r w*: thirteen, written with Greek letters for the two fricatives.
-- **Vowels:** *a e i o u*.
-- **Syllables:** CV and CVC. Stress is on the first syllable.
+- **Consonants:** sixteen: *p t k*, *ts*, two uvular stops made at the very back of the mouth, voiceless *q* and voiced *ɢ*, the fricatives *s x χ* (*x* as in "loch", *χ* further back), *ɬ* (a voiceless *l*), and *m n l r y w*.
+- **Vowels:** *a e i u* and the two front rounded vowels *ø* and *y*, as in French "peu" and "lune"; all may be long, written *ː*. The letter *y* does two jobs: beside a vowel it is the glide of "yes", and elsewhere it is the vowel.
+- **Syllables:** heavy. A word may begin with two consonants if the second is *l r w* or *y*, or with *s* before almost anything (\**sxupip* "man", \**stsaɢwaːnk-* "see"), and may end in two if the first is *l r m* or *n* (\**stuquːrt* "fire"). Stress is on the last syllable of the root.
+- **The voiced uvular.** *ɢ* is a rare sound, found on Earth in Mongolian. It is a true stop only at the edge of a word. Between vowels it loosens to a soft gargle, [ʁ]: \**eːɢ-an* "gave" is said [eːʁan].
+- **Rounding.** In the endings below, *e* is said as *ø* after a root whose last vowel is rounded, and written *e* all the same: \**uk-e* sounds like [ukø].
 
 ### Grammar
 
-**Direct and inverse.** Every transitive verb says whether the higher-ranked being acts on the lower (**direct**) or the lower on the higher (**inverse**). The ranks are: the sea and its beings (seals, whales, fish) above people, and people above land things. The endings fuse direction with tense:
+**Direct and inverse.** Every transitive verb says whether the higher-ranked being acts on the lower (**direct**) or the lower on the higher (**inverse**). The ranks, from the top, are: the sea, its weather and its beings (seals, whales, fish); the dead; living people, the elder above the younger; and last the things of the land and things made by hand. The endings fuse direction with tense:
 
 | | Present | Past |
 |---|---|---|
-| Direct | \**-a* | \**-eθ* |
-| Inverse | \**-o* | \**-uχ* |
+| Direct | \**-e* | \**-an* |
+| Inverse | \**-u* | \**-ux* |
 
-So any act of taking from the sea is inverse: \**mol-uχ rewel mowul* "the man took a seal (by its leave)". Speakers paraphrase the inverse as "the seal gave itself", and there is no grammatical way to say a man simply took a seal.
+So any act of taking from the sea is inverse: \**uk-ux sxupip speq* "the man took a seal". The same verb with an elder or a dead person as its object means "receive from", and it is inverse too. The word order never changes. The ending alone says which way the act runs through the ranks, so a listener knows who was the elder of two people without being told.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Mol-uχ rewel mowul.* | take-PST.INV man seal | The man took a seal (it let him). |
-| \**Θel-eθ rewel nimo.* | see-PST.DIR man child | The man saw the child. |
+| \**Uk-ux sxupip speq.* | take-PST.INV man seal | The man took a seal. |
+| \**Stsaɢwaːnk-an sxupip slarar.* | see-PST.DIR man child | The man saw the child. |
+| \**Stsaɢwaːnk-ux slarar sxupip.* | see-PST.INV child man | The child saw the man. |
+| \**Uk-ux tsyls len.* | take-PST.INV woman ghost | The woman received (it) from the dead one. |
 
 ### Speech and use
 
-- **Thanks to the catch.** A hunter returning says \**χus-a mowul* "the seal gives", in the direct form, since the seal outranks him.
-- **Boasting** of a catch in the direct form is a mistake a child makes, corrected at once: it is said to drive the seals away.
+- **Dividing what the dead leave.** When a household shares out a dead person's things, each heir holds up the object and says \**uk-ux* "received", with the name of the dead. A thing nobody can say this of, because the dead person had promised it to no one, goes back to the common store. Old boats and spears are known by a chain of such names.
+- **Being taught.** Learning is receiving, so a pupil speaks of a skill in the inverse, with the teacher as object, and says it before showing the skill to strangers. To name the skill without the teacher sounds like a sentence cut short.
+- **Weather** acts on people in the direct form: \**stsaɢwaːnk-e wawep swøːɢ* "the sea sees a person" means that the weather is about to turn, and that the boats stay on the beach.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**han* | person | |
-| \**rewel* | man | |
-| \**wumi* | woman | |
-| \**nimo* | child | |
-| \**mowul* | seal | |
-| \**χewol* | whale | |
-| \**kul* | fish | |
-| \**θal* | sea | |
-| \**maθ* | ice | |
-| \**θu* | snow | |
-| \**qahuθ* | boat | |
-| \**kimaχ* | spear | |
-| \**χilal* | net | |
-| \**win* | sun | |
-| \**Tema* | the great moon; a month | |
-| \**Miχ* | the small moon | |
-| \**ton* | night | |
-| \**wus* | fire | |
-| \**θehe* | house | |
-| \**wuqes* | ghost | |
-| \**χus-* | give | |
-| \**mol-* | take | |
-| \**θel-* | see | |
-| \**haran-* | come | |
-| \**no-* | eat | |
+| \**swøːɢ* | person | |
+| \**sxupip* | man | |
+| \**tsyls* | woman | |
+| \**slarar* | child | |
+| \**speq* | seal | |
+| \**ɬuq* | whale | |
+| \**sisyet* | fish | |
+| \**wawep* | sea | |
+| \**luːlny* | ice | |
+| \**kaː* | snow | |
+| \**slax* | boat | |
+| \**tekqyls* | spear | |
+| \**luːkayq* | net | |
+| \**syiɢ* | sun | |
+| \**Smuːyk* | the great moon; a month | |
+| \**Tutɢøp* | the small moon | |
+| \**kwuɬ* | night | |
+| \**stuquːrt* | fire | |
+| \**lyːɬ* | house | |
+| \**len* | ghost | |
+| \**eːɢ-* | give | |
+| \**uk-* | take | With a person as object, "receive from" |
+| \**stsaɢwaːnk-* | see | |
+| \**ayi-* | come | |
+| \**ɢaːlas-* | eat | |
 
-**Loans.** From [[langfam-390s-1450w|Family 5]]'s cold branches came *reθin* (frost), from \**rethyn*, and from [[langfam-163s-1073w|Family 128]] *taim* (plank boat), from \**taïme* "canoe". Neither is ranked with the sea beings.
+**Loans.** From [[langfam-390s-1450w|Family 5]]'s cold branches came *resyn* (frost), from \**rethyn*, with *s* for the foreign *th*, and from [[langfam-163s-1073w|Family 128]] *taym* (plank boat), from \**taïme* "canoe". Neither is ranked with the sea beings.
 
 ### Today
 

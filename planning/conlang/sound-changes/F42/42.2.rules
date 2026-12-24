@@ -1,5 +1,5 @@
 # Branch 42.2: sound changes from Proto-42 to Proto-42.2 (c. 5,200 years ago)
-V = a e i o u
+V = a e i o u ü ə
 # --- Preprocessing ---
 N => n
 K => k
@@ -21,9 +21,22 @@ ee -> e
 ii -> i
 oo -> o
 uu -> u
-# 4. In words of two syllables or more, a final short vowel is lost after m, n or l.
-(#[^#-]*{V})([mnl])[aeiou]# => \1\2#
-# 5. ng merges with n.
+# 4. i-umlaut: a back vowel is fronted when an i stands in a later syllable of the word.
+#    In the first syllable u and o become ü, and a becomes e; elsewhere o becomes ü and a, u become e.
+(?<=#)([^#aeiou]*)[uo](?=[^#aeiou]+[^#]*i) => \1ü
+(?<=#)([^#aeiou]*)a(?=[^#aeiou]+[^#]*i) => \1e
+([aeiouü][^#]*?)a(?=[^#aeiou]+i) => \1e
+([aeiouü][^#]*?)u(?=[^#aeiou]+i) => \1e
+([aeiouü][^#]*?)o(?=ni) => \1e
+([aeiouü][^#]*?)o(?=[^#aeiou]+i) => \1ü
+# 5. u-umlaut: a and e become the central vowel ə before a u in the next syllable.
+[ae](?=[^#\-aeiouüə]+u) => ə
+# 6. In words of two syllables or more, a final i or u is lost, and a final a, e or o is lost after m, n or l.
+([aeiouüə][^#\-aeiouüə]+)[iu]# => \1#
+([aeiouüə][mnl])[aeo]# => \1#
+# 7. The ending -en, left from the genitive, is lost after another syllable.
+([aeiouüə][^#aeiouüə]+)en# => \1#
+# 8. ng merges with n.
 ŋ -> n
 # --- Spelling ---
 ɲ -> ny

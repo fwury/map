@@ -38,14 +38,14 @@ It survives as a relic pocket inside the range of [[langfam-609s-1210w|Family 12
 
 ## The proto-language
 
-Family 206 is spoken by two small fishing peoples on the polar ice coast, around 76–79°S, surrounded by the herders' and fishers' languages of [[langfam-609s-1210w|Family 123]]. It is a very old family and the reconstruction is thin. Its speakers name each newborn for someone recently dead, and the child takes over that person's place among the kin, which the grammar records. Reconstructed forms carry an asterisk, doubtful ones (?).
+Family 206 is spoken by two small fishing peoples on the polar ice coast, around 76–79°S, surrounded by the herders' and fishers' languages of [[langfam-609s-1210w|Family 123]]. It is a very old family and the reconstruction is thin. Its speakers call every child by a fixed word for its place in the order of birth, and the same words do much of the work of pronouns in the grammar. Reconstructed forms carry an asterisk, doubtful ones (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 52°S 84°W, far north of the polar coast its daughters later moved to |
 | Homeland | ice coast, very cold and dry; fishing and sealing through the ice |
 | Typology | fusional; ergative; verb–subject–object |
-| Signature | namesake kinship: a child named for a dead person inherits that person's kin terms |
+| Signature | birth-order names: a child is called First, Second, Third or Fourth until it is grown, and the same four words stand for "he, she, it" by order of mention |
 | Neighbours then | unknown; the herders of Family 123 came later |
 
 ### Sounds
@@ -56,34 +56,55 @@ Family 206 is spoken by two small fishing peoples on the polar ice coast, around
 
 ### Grammar
 
-Verbs come first, with fused tense endings (\**-a* past). The doer of a transitive verb takes the ergative \**-en* (plural \**-ri*).
+Verbs come first, with fused tense endings (\**-a* past). The doer of a transitive verb takes the ergative \**-en*, \**-n* after a vowel (plural \**-ri*).
 
-**Namesake kinship.** A newborn is named for a recently dead person, and inherits that person's relations. If a baby girl is named for a dead grandfather, the grandfather's widow calls her "husband" and his children call her "father". Kin terms have a **namesake form**, made by changing the vowel to *œ*: \**kon* "father", \**kœn* "namesake-father, the child who carries my father's name"; \**lel* "mother", \**lœl*; \**vos* "husband", \**vœs*.
+**Birth-order names.** A child has no name of its own. It is called by one of four fixed words, the same for boys and girls:
+
+| Place | Word | With \**ppo-* "again" |
+|---|---|---|
+| first | \**togu* | fifth \**ppotogu* |
+| second | \**mœrek* | sixth \**ppomœrek* |
+| third | \**sajo* | seventh \**pposajo* |
+| fourth | \**pular* | eighth \**ppopular* |
+
+After the fourth child the words begin again. Children who died are counted, so a girl called \**sajo* may have only one living elder. The Balinese of Earth name their children in the same way, with four words that start over at the fifth child. A proper name, \**jogo*, is given only to adults.
+
+**The same words in the grammar.** The four words are also the family's ordinals and its third-person pronouns:
+- **Ordinals** follow the noun: \**kegon mœrek* "the second night".
+- **Pronouns by order of mention.** There is no other word for "he", "she" or "it". The first person or thing mentioned in a story is \**togu* from then on, the second \**mœrek*, and so on, so that a tale with four people in it never leaves any doubt who is meant.
+- **Younger kin.** Kin terms change their vowel to *œ* for the next in order of birth after the person named: \**kon* "father", \**kœn* "father's younger brother or sister"; \**lel* "mother", \**lœl* "mother's younger brother or sister"; \**vos* "husband", \**vœs* "husband's younger brother or sister".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Tet-a kon-en kkunon.* | kill-PST father-ERG seal | Father killed a seal. |
-| \**Jœt-a kœn.* | come-PST father.NAMESAKE | The child who bears my father's name has come. |
+| \**Jœt-a togu, mœp-a mœrek.* | come-PST first go-PST second | The first child came and the second went. (Or: the one came, the other went.) |
+| \**Ruj-a mœrek-en togu.* | see-PST second-ERG first | The second one saw the first. |
 
 ### Speech and use
 
-- **No scolding a namesake.** A child who carries a dead person's name is not scolded, since that would scold the dead.
-- **Naming the dead** is allowed only through the namesake: "my namesake-father", never the dead man's own name.
+- **Taking a name.** A young person gets a \**jogo* at the first seal they kill or, in some camps, at the first lamp they keep through a whole dark season. After that, only parents and elder siblings may still use the birth-order word, and from anyone else it means "you are still a child".
+- **Eldest first.** Food is handed out, boats are entered and news is told in the order of the words. Two families travelling together must settle whose \**togu* is the first, and it is usually the subject of the first joke of the journey.
+- **Beginning a tale.** A storyteller opens by naming the people in the order they are to be counted. Calling the hero \**pular*, by mentioning them last, is a way of hiding who matters.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**latœs* | person | |
-| \**kon* | father | Namesake \**kœn* |
-| \**lel* | mother | Namesake \**lœl* |
-| \**vos* | husband | Namesake \**vœs* |
-| \**gok* | wife | Namesake \**gœk* |
+| \**kon* | father | \**kœn* father's younger sibling |
+| \**lel* | mother | \**lœl* mother's younger sibling |
+| \**vos* | husband | \**vœs* husband's younger sibling |
+| \**gok* | wife | \**gœk* wife's younger sibling |
 | \**ki* | child | |
-| \**nas* | grandparent | Namesake \**nœs* |
-| \**jogo* | name | |
+| \**nas* | grandparent | \**nœs* grandparent's younger sibling |
+| \**togu* | first child; first; he, she, it (first mentioned) | |
+| \**mœrek* | second child; second; the other | |
+| \**sajo* | third child; third | |
+| \**pular* | fourth child; fourth | |
+| \**ppo-* | again | Prefix for the fifth child and beyond |
+| \**jogo* | adult name | |
 | \**kkunon* | seal | |
 | \**muk* | fish | |
 | \**gu* | breathing hole in the ice | |
@@ -104,9 +125,9 @@ Verbs come first, with fused tense endings (\**-a* past). The doer of a transiti
 | \**ruj-* | see | |
 | \**kkœl-* | die | |
 
-**Loans.** From Family 123's coastal branch came *kipo* (sledge dog), from \**ȝibo* "snow-deer", which that branch had already turned into "dog", and *sur* (sledge), from \**sur*.
+**Loans.** From Family 123's coastal branch came *mava* (sledge dog), from \**mawa* "snow-deer", which that branch had already turned into "dog", and *kikake* (sledge), from \**qiq'ake*.
 
 ### In the daughters
 
-- **Branch 206.1** (about 2,400, around 76°S 68°W, ice coast, fishing) extended namesake forms to pronouns: "you-namesake" is used to a child bearing a dead relative's name.
-- **Branch 206.2** (about 2,300, around 79°S 70°W, ice coast, fishing) lost the *œ* vowel, and marks namesake kin with a prefix instead.
+- **Branch 206.1** (about 2,400, around 76°S 68°W, ice coast, fishing) uses the birth-order words for "you" as well, so that children and their friends are addressed as "First" and "Third" and only adults as "you".
+- **Branch 206.2** (about 2,300, around 79°S 70°W, ice coast, fishing) lost the *œ* vowel, and marks younger kin with a prefix instead. It has only three birth-order words, and begins again at the fourth child.

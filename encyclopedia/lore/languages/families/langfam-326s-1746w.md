@@ -31,31 +31,32 @@ This language has no known relatives. It is spoken on a small island of cloud fo
 |---|---|
 | Spoken | about 2,000 years ago, around 33°S 175°W; the line itself is 9,000 years old or more |
 | Homeland | cool, misty island cloud forest near the coast, around 300 m; foraging for fruit, birds and shellfish |
-| Typology | polysynthetic; nominative–accusative; verb-final |
+| Typology | polysynthetic; nominative–accusative; verb-final; pitch accent |
 | Signature | intrinsic space only: every location is a body part of the landmark |
 | Neighbours then | the speakers of Pre-163 and Pre-191, a few hundred kilometres north by canoe |
 
 ### Sounds
 
-- **Consonants:** *p t k b d g*, *ț* (/ts/), *f s ș* (/ʃ/), *h*, *m n*, *l r v*: sixteen.
-- **Vowels:** *a e i o u*.
-- **Syllables:** open (CV). Stress falls on the second-to-last syllable of the whole verb, so it moves as prefixes are added.
+- **Consonants:** \**p t k*, \**ts* (as in *cats*), \**β* (a soft *b* said with both lips), \**s z š ž* (*š* as in *ship*, *ž* as in *measure*), \**x* (as in Scottish *loch*), \**m n ñ* (*ñ* as in *canyon*), \**l r w*: sixteen. No stop is voiced.
+- **Vowels:** *a e i o u*, each short or long; long vowels are marked *ː*. Between two voiceless consonants a short *i* or *u* without the accent is only whispered, as in Japanese: the first vowel of \**šitsí* "fire" can be seen on the lips but hardly heard.
+- **Syllables:** a vowel, with at most one consonant before it and one after it.
+- **Accent.** In every word of two syllables or more, one syllable is said on a high pitch, marked with an acute: \**páːxsa* "foot", \**rukún* "mouth". Its place has to be learned with the word. A verb that swallows other words still has only one high pitch. The last accented part keeps its accent and all the parts before it lose theirs, and if no part has one, the root takes it. A whole sentence in one verb is therefore said on a single peak, and a listener in the mist can count the words of a call by counting its peaks.
 
 ### Grammar
 
-**The verb** holds, in order: a subject prefix (\**mo-* I, \**ha-* you, none for he or she, \**mi-* we, \**hi-* you all, \**so-* they), a **body-part locative**, an incorporated noun, the root, and an aspect suffix (\**-ra* done, \**-ne* going on, \**-ki* intended). Free nouns come before the verb.
+**The verb** holds, in order: a subject prefix (\**zo-* I, \**xa-* you, none for he or she, \**že-* we, \**la-* you all, \**tuː-* they), a **body-part locative**, an incorporated noun, the root, and an aspect suffix (\**-se* done, \**-tiː* going on, \**-lan* intended). Free nouns come before the verb.
 
-**Intrinsic space.** The language has no words for left and right, and no fixed directions such as "inland" or "east". A place is always a part of some landmark, named by a body-part prefix:
+**Intrinsic space.** The language has no words for left and right, and no fixed directions such as "inland" or "east". A place is always a part of some landmark, named by a body-part prefix. Each prefix is the first consonant and short vowel of the body word, without its accent:
 
 | Prefix | From | Place |
 |---|---|---|
-| \**țu-* | \**țudo* head | on top of |
-| \**ne-* | \**neșo* face | in front of (the side a thing "faces": a house's door, a tree's lean, a rock's sea side) |
-| \**ru-* | \**rudo* back | behind |
-| \**ga-* | \**garo* belly | inside, underneath |
-| \**hu-* | \**hugu* foot | at the base of |
-| \**ra-* | \**rațe* flank | beside |
-| \**pe-* | \**pevi* mouth | at the opening of |
+| \**βe-* | \**βen* head | on top of |
+| \**ke-* | \**ke* face | in front of (the side a thing "faces": a house's door, a tree's lean, a rock's sea side) |
+| \**mo-* | \**móñeːr* back | behind |
+| \**ši-* | \**šip* belly | inside, underneath |
+| \**pa-* | \**páːxsa* foot | at the base of |
+| \**ša-* | \**šáril* flank | beside |
+| \**ru-* | \**rukún* mouth | at the opening of |
 
 Directions are given as a chain of landmarks: "at the big rock's foot, then at the fig's flank, then the stream's mouth".
 
@@ -63,52 +64,52 @@ Directions are given as a chain of landmarks: "at the big rock's foot, then at t
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Sunu țu-gihuhe-țona-ra.* | child HEAD-tree-climb-PFV | The child climbed to the top of the tree. |
-| \**Mo-ru-țato-na-ne.* | 1SG-BACK-house-sit-PROG | I am sitting behind the house. |
+| \**Soːpnó βe-pántep-xem-se.* | child HEAD-tree-climb-PFV | The child climbed to the top of the tree. |
+| \**Zo-mo-tot-pánru-tiː.* | 1SG-BACK-house-sit-PROG | I am sitting behind the house. |
 
 ### Speech and use
 
 - **No pointing.** Pointing at a person with the finger is rude; one names the landmark they stand by.
-- **Asking where someone is from** is \**Ha-hu-sa-ne?* "At whose foot are you?", and the answer names a hill, a tree or a rock, never a direction.
+- **Asking where someone is from** is \**Xa-pa-βatúri-tiː?* "At whose foot are you?", and the answer names a hill, a tree or a rock, never a direction.
 - **Mist talk.** In thick mist, when landmarks vanish, people call to each other by naming what they are touching.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**netene* | person | |
-| \**ribe* | man | |
-| \**hana* | woman | |
-| \**sunu* | child | |
-| \**miteni* | mother | |
-| \**petesa* | father | |
-| \**țudo* | head | |
-| \**neșo* | face | |
-| \**rudo* | back | |
-| \**garo* | belly | |
-| \**hugu* | foot | |
-| \**rațe* | flank, side | |
-| \**pevi* | mouth | |
-| \**gihuhe* | tree | |
-| \**rabedu* | rock | |
-| \**tava* | hill | |
-| \**muho* | mist, cloud | |
-| \**higi* | water | |
-| \**borara* | sea | |
-| \**pele* | fire | |
-| \**kakuko* | sun | |
-| \**Rokogu* | the great moon; a month | |
-| \**Țoțu* | the small moon | |
-| \**vofa* | bird | |
-| \**tisabu* | fruit | |
-| \**țato* | house | |
-| \**roțo* | canoe | Shared with 163 and 191 |
-| \**go-* | go | |
-| \**rodo-* | come | |
-| \**sa-* | be at, stand | |
-| \**na-* | sit | |
-| \**țona-* | climb | |
-| \**te-* | eat | |
+| \**tiš* | person | |
+| \**leláːn* | man | |
+| \**mášiːt* | woman | |
+| \**soːpnó* | child | |
+| \**péloš* | mother | |
+| \**xutúːx* | father | |
+| \**βen* | head | |
+| \**ke* | face | |
+| \**móñeːr* | back | |
+| \**šip* | belly | |
+| \**páːxsa* | foot | |
+| \**šáril* | flank, side | |
+| \**rukún* | mouth | |
+| \**pántep* | tree | |
+| \**rol* | rock | |
+| \**rúžtsas* | hill | |
+| \**rakét* | mist, cloud | |
+| \**pik* | water | |
+| \**léñaː* | sea | |
+| \**šitsí* | fire | |
+| \**orapí* | sun | |
+| \**Xiː* | the great moon; a month | |
+| \**Áːβin* | the small moon | |
+| \**wel* | bird | |
+| \**káwu* | fruit | |
+| \**tot* | house | |
+| \**rótso* | canoe | Shared with 163 and 191 |
+| \**ža-* | go | |
+| \**šut-* | come | |
+| \**βatúri-* | be at, stand | |
+| \**pánru-* | sit | |
+| \**xem-* | climb | |
+| \**tsoːxñím-* | eat | |
 
 **Loans.** Besides the shared canoe word, there are none that can be shown. The island is far from any large family.
 

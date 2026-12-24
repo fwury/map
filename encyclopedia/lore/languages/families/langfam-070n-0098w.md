@@ -69,7 +69,7 @@ The ancestor of the family is well reconstructed. It was spoken only about 3,100
 
 **Tones.** Every syllable has a high or a low tone. High is marked with an acute accent (*á*); low is unmarked. Tone distinguishes words: \**lóme* "sea" but \**lomé* "blue-green, sea-coloured"; \**kawe* "catch" but \**káwe* "net". It also carries grammar (see *Verbs*).
 
-The tones are not inherited. The family's ancestors took them from their neighbours, the central branches of Family 1, during a long period of bilingualism. Family 1's aspirated stops had become high tones there and its voiced stops low tones, and the seafarers' loans from Family 1 show the same match: Family 1 \**kʰaš* (grain) appears as \**kásu*, with a high tone where the aspirate stood.
+The tones are not inherited. The family's ancestors took them from their neighbours, the central branches of Family 1, during a long period of bilingualism. Family 1's aspirated stops had become high tones there and its voiced stops low tones, and the seafarers' loans from Family 1 show the same match: Family 1 \**kʰoš* (grain) appears as \**kósu*, with a high tone where the aspirate stood.
 
 **Syllables.** Every syllable is a consonant and a vowel, or a bare vowel at the start of a word. There are no clusters and no closed syllables. Words are mostly two syllables long.
 
@@ -141,7 +141,7 @@ The family counts in **tens**. Five is "hand".
 | | | | | |
 |---|---|---|---|---|
 | 1 \**nú* | 2 \**ɗali* | 3 \**téso* | 4 \**hópi* | 5 \**ɓéke* ("hand") |
-| 6 \**sumo* | 7 \**hilé* | 8 \**ɗofú* | 9 \**niwá* | 10 \**púsa* |
+| 6 \**sumo* | 7 \**hilé* | 8 \**ɗofú* | 9 \**heɓó* | 10 \**púsa* |
 
 Tens are counted by placing the number before \**púsa*: \**ɗali púsa* (20). A hundred is \**ɓoló*. Because doubling means "many", a number word is never doubled: \**púsapúsa* would mean "tens and tens", not a hundred.
 
@@ -221,7 +221,7 @@ The vocabulary is that of tropical coastal gardeners and sea-voyagers. It has wo
 | \**káwe* | net | |
 | \**kéfa* | fish-hook | |
 | \**ɗúɗu* | shark | |
-| \**ponú* | turtle | |
+| \**ɗihú* | turtle | |
 | \**tíke* | shell | |
 | \**pólo* | log drum; to drum | |
 | \**síni* | star | |
@@ -269,10 +269,10 @@ The vocabulary is that of tropical coastal gardeners and sea-voyagers. It has wo
 
 | Proto-form | Meaning | Family 1 |
 |---|---|---|
-| \**kásu* | grain | \**kʰaš* |
+| \**kósu* | grain | \**kʰoš* |
 | \**ɗolo* | clay pot | \**dolq* |
 | \**misa* | sheep | \**misa* |
-| \**taluka* | ox | \**taruka* |
+| \**tuneka* | ox | \**tuneka* |
 
 ### In the daughters
 
@@ -367,7 +367,7 @@ None of these changes touched the tones, so drum phrases, which play only the to
 | *Lesó-ká ke ne fa pína ɗo ʔéfa.* | give-CV.DONE OTHER 3SG OBL child PIVOT hook | She gave the hook to the child. |
 
 **New words.**
-- From Family 1, mostly in the eastern half: *lāsā* (cow), from 1.1 *raša*, with *r* heard as *l* as in the proto's old loans; more words for grain, sheep and oxen joined the proto's loans *kásu* (grain, now *ʔásu*) and *kaluʔa* (ox, from \**taluka*).
+- From Family 1, mostly in the eastern half: *lāsā* (cow), from 1.1 *raša*, with *r* heard as *l* as in the proto's old loans; more words for grain, sheep and oxen joined the proto's loans *kósu* (grain, now *ʔósu*) and *tuneʔa* (ox, from \**tuneka*).
 - Savanna words from old roots: *ʔúla* (skin, from \**kúla*) gave *ʔúla muná*, "the earth's skin", for open grassland, and the tree word *hole* was doubled, *holehole*, for any thick forest.
 - **Drum epithets** grew into poetry. Each epithet is a short tone pattern with a fixed meaning, and drummers string them into praise songs whose words, when spoken, make a second, different sense. A poem "says two things", one to the ear and one to the drum.
 

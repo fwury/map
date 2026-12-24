@@ -37,63 +37,65 @@ Family 187 is an isolate, the only language of a low, flat savanna island at 9°
 
 ### Sounds
 
-- **Consonants** (21): stops *p b*, dental *th dh* and alveolar *t d*, *k g ʔ*; nasals *m*, dental *nh*, alveolar *n*, *ŋ*; laterals dental *lh* and alveolar *l*; the tap *r* and the trill *rr*; *s h w y*. The digraphs *th dh nh lh* are single dental sounds, made with the tongue against the teeth.
-- **Vowels** (4): *a e i u*. No length, no tone.
-- **Words** are CV(C)CV, with stress on the root.
+- **Consonants** (16): stops \**p t k*, \**q* and \**ɢ*; \**ts* (as in *cats*); hisses \**s*, \**ɬ* (the hissed *l* of Welsh *ll*), \**x* (as in Scottish *loch*) and \**χ* (the same farther back); \**m n l r y w*. \**q* is a *k* said at the very back of the mouth, and \**ɢ* is the same sound with voice. It is the language's only voiced stop. Between vowels its closure loosens into a growl, like the *r* of French.
+- **Vowels** (6): *a ɛ i ɔ o u*, each short or long. *ɛ* is as in *bed* and *ɔ* as in *law*. A long vowel is marked *ː*, and length alone can tell words apart: \**nɛ* is "calf" and \**nɛː* is "kraal". There is no tone.
+- **Syllables** have at most one consonant before the vowel and one after it. Two consonants meet only between syllables: \**rutpɛ* "person".
+- **Stress** falls on the first syllable of the root, and never on a prefix.
+- **Herding voice.** Cattle are called with long vowels only. Any word shouted to the herd has every vowel stretched, so \**nɛ* "calf" comes out the same as \**nɛː* "kraal". The call that brings the calves home at dusk is this one word, and herders say it means both.
 
 ### Grammar
 
-**Prefixes.** The verb starts with two person prefixes: first the absolutive (the one who undergoes, or the subject of a verb without an object), then the ergative (the doer). The tense prefix comes before both: \**ka-* past, \**si-* future. Third-person prefixes are zero; the first person is \**ŋa-*, the second \**ŋu-*.
+**Prefixes.** The verb starts with two person prefixes: first the absolutive (the one who undergoes, or the subject of a verb without an object), then the ergative (the doer). The tense prefix comes before both: \**xi-* past, \**lɛ-* future. Third-person prefixes are zero; the first person is \**ɬu-*, the second \**siː-*.
 
-**Order** is verb, object, subject. A noun doer is marked with the particle \**nhi*: \**Kadhu bara nhi Lhiru* (PST-milk cow ERG Lhiru) "Lhiru milked the cow".
+**Order** is verb, object, subject. A noun doer is marked with the particle \**ɔp*: \**Xiɬayit upsaː ɔp Tinoː* (PST-milk cow ERG Tinoː) "Tinoː milked the cow".
 
-**Possession.** Alienable things take the linker \**gu-* and a person prefix (\**guŋawadhu*, "my spear"). Body parts, close kin and **the companion beast** take the person prefix directly: \**ŋa-pirra* "my hand", \**ŋa-ruŋgu* "my ox".
+**Possession.** Alienable things take the linker \**ɢi-* and a person prefix (\**ɢiɬuyitwir*, "my spear"). Body parts, close kin and **the companion beast** take the person prefix directly: \**ɬu-ɢuːlɢi* "my hand", \**ɬu-lorɛ* "my ox".
 
-**The companion beast.** At initiation every young person is given an ox, \**ruŋgu*, which is possessed like a hand or a liver. Its colour pattern gives the owner a praise name: a boy whose ox is dun with a white face is called *Dun-face* in songs, and is greeted by it. When the ox dies, the owner mourns as for a kinsman and takes the inalienable prefix off the word.
+**The companion beast.** At initiation every young person is given an ox, \**lorɛ*, which is possessed like a hand or a liver. Its colour pattern gives the owner a praise name: a boy whose ox is dun with a white face is called *Dun-face* in songs, and is greeted by it. When the ox dies, the owner mourns as for a kinsman and takes the inalienable prefix off the word.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kadhu bara nhi Lhiru.* | PST-(3.ABS)-(3.ERG)-milk cow ERG Lhiru | Lhiru milked the cow. |
-| \**Siŋaŋurri ŋaruŋgu du thali.* | FUT-(3.ABS)-1.ERG-lead 1-ox to pasture | I will lead my ox to the pasture. |
+| \**Xiɬayit upsaː ɔp Tinoː.* | PST-(3.ABS)-(3.ERG)-milk cow ERG Tinoː | Tinoː milked the cow. |
+| \**Lɛɬupɛːli ɬulorɛ xaːpukon nɛɢos.* | FUT-(3.ABS)-1.ERG-lead 1-ox to pasture | I will lead my ox to the pasture. |
 
 ### Speech and use
 
-Praise is sung, not said: herders compose verses to their companion oxen and are addressed in public by the ox-name. To insult someone's ox is to insult their body, and the offence is paid for in cattle. Strangers are greeted with \**Ŋuruŋgu?* "Your ox?", meaning "How are you?"; the answer is the ox's pattern name.
+Praise is sung, not said: herders compose verses to their companion oxen and are addressed in public by the ox-name. To insult someone's ox is to insult their body, and the offence is paid for in cattle. Strangers are greeted with \**Siːlorɛ?* "Your ox?", meaning "How are you?"; the answer is the ox's pattern name.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**yaŋu* | person | |
-| \**thabi* | father | |
-| \**nhene* | mother | |
-| \**pirra* | hand | Inalienable |
-| \**lharu* | liver | Seat of feeling |
-| \**ruŋgu* | companion ox | Inalienable |
-| \**bara* | cow | |
-| \**muthi* | calf | |
-| \**wega* | herd | |
-| \**dhurri* | milk | |
-| \**gelhi* | blood (drunk with milk) | |
-| \**thali* | pasture | |
-| \**du* | to, toward | |
-| \**kurru* | thorn fence, kraal | |
-| \**wadhu* | spear | |
-| \**hadhi* | grass | |
-| \**birri* | rain | |
-| \**ʔudhu* | sea | |
-| \**raŋi* | sun | |
-| \**thumba* | the great moon | |
-| \**nilha* | the small moon | |
-| \**-dhu* | milk (verb) | |
-| \**-ŋurri* | lead | |
-| \**-luthi* | see | |
-| \**-na* | eat | |
-| \**-baŋa* | die | |
+| \**rutpɛ* | person | |
+| \**ɬaχusxiː* | father | |
+| \**lɔɬoqnaːx* | mother | |
+| \**ɢuːlɢi* | hand | Inalienable |
+| \**xo* | liver | Seat of feeling |
+| \**lorɛ* | companion ox | Inalienable |
+| \**upsaː* | cow | |
+| \**nɛ* | calf | |
+| \**raxɛ* | herd | |
+| \**lap* | milk | |
+| \**qiki* | blood (drunk with milk) | |
+| \**nɛɢos* | pasture | |
+| \**xaːpukon* | to, toward | |
+| \**nɛː* | thorn fence, kraal | |
+| \**yitwir* | spear | |
+| \**sɛxi* | grass | |
+| \**ɢɔwi* | rain | |
+| \**riːniːl* | sea | |
+| \**χɛno* | sun | |
+| \**mɔrkɛsa* | the great moon | |
+| \**ɬɔɢ* | the small moon | |
+| \**-ɬayit* | milk (verb) | |
+| \**-pɛːli* | lead | |
+| \**-yiː* | see | |
+| \**-moːxɔːs* | eat | |
+| \**-nuːri* | die | |
 
-**Loans.** From the [[nukhkhe]] of [[langfam-022n-1267w|Family 19]]: \**kiriti* "metal, iron" from \**krît*, and \**hirika* "dog" from \**hîrk*, with vowels added to break the clusters.
+**Loans.** From the [[nukhkhe]] of [[langfam-022n-1267w|Family 19]]: \**kirit* "metal, iron" from \**krît*, and \**χirik* "dog" from \**hîrk*, with vowels added to break the clusters and *χ* for the *h* the language lacks.
 
 ### Today
 

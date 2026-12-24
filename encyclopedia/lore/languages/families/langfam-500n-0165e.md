@@ -271,7 +271,7 @@ The vocabulary is that of a people who tend an old broadleaf forest and live fro
 ### In the daughters
 
 - **Branch 42.1** (about 1.3 million speakers, in the heart of the forest around 50°N 17°E) keeps the three attention suffixes, the labial-velar stops and the six greens.
-- **Branch 42.2** (about 1 million, around 47°N 19°E) lives on the forest's edge facing the farmland of [[langfam-461n-0234e|Family 1]]. It merged the addressed suffix into the attended one, turned *kp* and *gb* into *p* and *b*, and borrowed Family 1 words for fields and grain.
+- **Branch 42.2** (about 1 million, around 47°N 19°E) lives on the forest's edge facing the farmland of [[langfam-461n-0234e|Family 1]]. It merged the addressed suffix into the attended one, turned *kp* and *gb* into *p* and *b*, gained two new vowels, *ü* and *ə*, and borrowed Family 1 words for fields and grain.
 - **Branch 42.4** (about 500,000, around 48°N 22°E) borders the Berkapkhē. It treats any promise made in the attended mood as binding, much as the Berkapkhē treat their binding mood, and it keeps ejectives in its Berkapkhē loanwords.
 - **Branches 42.3 and 42.5** (about 800,000 and 380,000, around 51°N 20°E and 50°N 23°E) added a fourth attention suffix for the power's attention arriving or leaving, and divided the greens further, to eight.
 
@@ -295,26 +295,26 @@ The branch forms are those of each branch's proto-language, derived from the fam
 
 ### Comparing the branches
 
-A dagger (†) marks a word the branch replaced.
+A dagger (†) marks a word the branch replaced. In 42.2 *ü* is the German *ü* and *ə* the weak vowel at the start of English *about*.
 
 | Meaning | Proto-42 | 42.1 | 42.2 |
 |---|---|---|---|
 | Alawankhē | \**hwiima* | *hwiima* | *fim* |
 | person | \**yawa* | *yaw* | *yawa* |
 | man | \**hooma* | *hooma* | *hom* |
-| woman | \**wuli* | *wuli* | *wul* |
-| guest, stranger | \**gbali* | *gbàli* | *bal* |
-| head | \**kuu* | *kuu* | *kepe* † |
+| woman | \**wuli* | *wuli* | *wül* |
+| guest, stranger | \**gbali* | *gbàli* | *bel* |
+| head | \**kuu* | *kuu* | *kiki* † |
 | eye | \**nyini* | *nyini* | *nyin* |
 | hand; five | \**woho* | *woo* | *woho* |
 | foot | \**taga* | *takà* | *taga* |
-| heart | \**gboni* | *gbòni* | *bon* |
+| heart | \**gboni* | *gbòni* | *bün* |
 | tree | \**temi* | *temi* | *tem* |
 | oak | \**dulu* | *tùlu* | *dul* |
 | mushroom | \**pumu* | *fumu* | *pum* |
 | leaf | \**pewe* | *few* | *pewe* |
 | deer | \**dalo* | *tàlo* | *dal* |
-| night | \**dugu* | *tùkù* | *dugu* |
+| night | \**dugu* | *tùkù* | *dug* |
 | sun | \**wele* | *wele* | *wel* |
 | fire | \**kaaso* | *fele gbàli* † | *kaso* |
 | axe | \**tongo* | *yaagbò* † | *tono* |
@@ -325,7 +325,7 @@ A dagger (†) marks a word the branch replaced.
 | four | \**gbana* | *gbàna* | *ban* |
 | I | \**nge* | *nge* | *ne* |
 
-Replacements: in 42.1 the polite words of the attended register became the only words (see *Branch 42.1*): "fire" is \**pele gbali* "the bright guest", and "axe" is \**yaagbo* "the asking tool". In 42.2 "head" is *kepe*, from Family 1 \**kʰep*.
+Replacements: in 42.1 the polite words of the attended register became the only words (see *Branch 42.1*): "fire" is \**pele gbali* "the bright guest", and "axe" is \**yaagbo* "the asking tool". In 42.2 "head" is *kiki*, from Family 1 \**kʰiq*.
 
 **Regular sound correspondences.**
 
@@ -340,7 +340,10 @@ Replacements: in 42.1 the polite words of the attended register became the only 
 | \**ng* | *ng* | *n* |
 | \**h* between like vowels | lost, leaving a long vowel | *h* |
 | long vowels | long | short |
-| final vowel | lost after *y* or *w* | lost after *m*, *n*, *l* |
+| \**u*, \**o* before an *i* later in the word | *u*, *o* | *ü* |
+| \**a* before an *i* later in the word | *a* | *e* |
+| \**a*, \**e* before *u* in the next syllable | *a*, *e* | *ə* |
+| final vowel | lost after *y* or *w* | *i*, *u* lost; *a*, *e*, *o* lost after *m*, *n*, *l* |
 
 ### Branch 42.1
 
@@ -410,14 +413,35 @@ Replacements: in 42.1 the polite words of the attended register became the only 
 
 **Sound changes.**
 1. The labial-velar stops become plain: \**kp* > *p*, \**gb* > *b*: \**kpee-* > *pe-* (see), \**gboko* > *boko* (boar).
-2. \**hw* becomes *f*, and \**hy* becomes *s*: \**hwanu* > *fan* (year), \**hyele* > *sel* (blood).
+2. \**hw* becomes *f*, and \**hy* becomes *s*: \**hwolo* > *fol* (smoke), \**hyele* > *sel* (blood).
 3. Long vowels become short: \**hooma* > *hom* (man), \**Nyaama* > *nyam* (the great moon).
-4. In words of two syllables or more, a final short vowel is lost after *m*, *n* or *l*: \**dulu* > *dul* (oak), \**temi* > *tem* (tree), \**pumu* > *pum* (mushroom). The closed syllables are those of the farmers' languages.
-5. \**ng* merges with *n*: \**ngulu* > *nul* (bear), \**tongo* > *tono* (axe).
+4. **Fronting before *i*.** When an *i* stood later in the word, the tongue moved forward early to meet it. \**u* and \**o* became *ü*, and \**a* became *e*: \**wuli* > *wül* (woman), \**gboni* > *bün* (heart), \**gbali* > *bel* (guest). The change ran back through the whole word to its first syllable; after the first syllable \**u* came out as *e*, and so did \**o* before the genitive \**-ni*. German and English had the same change, called umlaut, which gave English *mouse* and *mice*.
+5. **A central vowel before *u*.** \**a* and \**e* before a *u* in the next syllable became *ə*: \**taku* > *tək* (stone), \**hwanu* > *fən* (year), \**kpelu* > *pəl* (yellow-green).
+6. In words of two syllables or more, every final *i* and *u* is lost, and a final *a*, *e* or *o* is lost after *m*, *n* or *l*: \**dugu* > *dug* (night), \**hoti* > *hüt* (three), \**dalo* > *dal* (deer), \**pumu* > *pum* (mushroom). The closed syllables are those of the farmers' languages. After this the sounds that had caused rules 4 and 5 were mostly gone, and *ü* and *ə* had become vowels in their own right: *lon* "moss" (\**lono*) and *lün* "moss green" (\**loni*) now differ only in the vowel.
+7. An unstressed *-en* at the end of a word is lost. It came mostly from the genitive (see *Grammar*).
+8. \**ng* merges with *n*: \**ngulu* > *nul* (bear), \**tongo* > *tono* (axe).
+
+**Sounds.** 42.2 has seven vowels, *i ü u e ə o a*. The family proto had five, but each could be long or short, and 42.2 has no long ones. *ü* and *ə* are found only in the first syllable, except where an ending brought them about.
 
 **Grammar.**
+- **A genitive made of a vowel.** The genitive \**-ni* fronted the vowels before it (rule 4), then lost its *i* (rule 6) and then what was left of it (rule 7): \**dulu-ni* > *düleni* > *dülen* > *dül* "of the oak". The ending is gone, and only the changed vowel in the root shows the case. English *foot* and *feet* came about in the same way, from a lost plural ending.
+
+| | Plain | Genitive | Proto genitive |
+|---|---|---|---|
+| man | *hom* | *hüm* | \**hoomani* |
+| oak | *dul* | *dül* | \**duluni* |
+| boar | *boko* | *bük* | \**gbokoni* |
+| forest | *wuha* | *wüh* | \**wuhani* |
+| deer | *dal* | *del* | \**daloni* |
+| stone | *tək* | *tek* | \**takuni* |
+| tree | *tem* | *temin* | \**temini* |
+| child | *bin* | *bin* | \**binani* |
+
+- **Words that keep the ending.** Roots that once ended in *i* have *-in*, as *tem*, *temin* and *wül* (woman), *wülin*. Roots with *i* or *e* that ended in another vowel have no mark at all, and the genitive is known only by its place before the noun: *bin huba* "the child's nut". The other cases have kept their endings, and before them a lost vowel often returns: *bel* "guest", but *belipe* as doer.
+- **"My" and "your".** The pronouns, being one syllable long, kept the *n*: *nen* "my", *wün* "your", *yen* "his, her, its", from \**ngeni*, \**woni*, \**yani*.
 - **Two attention suffixes.** As the family article records, the addressed suffix (*-fa*, from \**-hwa*) merged into the attended *-he*. Speech to the power and speech in its hearing are no longer told apart.
 - **The bare clause.** Out in the fields the power never attends, and speakers there stopped marking attention at all. A clause with no attention suffix is now normal in 42.2, and means "said out of the forest": *Homape kasa beleto* "The man gathered the grain." The unattended *-ko* is kept for the forest, when the power is elsewhere.
+- **Vowel change in the verb.** The agreement suffix \**-mi* fronts the aspect suffix before it, so \**-to* is *-tü* and \**-na* is *-ne* when "me" or "us" is the object. In the bare clause *-mi* is worn down to *-m*: *petümihe* "saw me" under the trees is *petüm* in the fields, beside *petowo* "saw you".
 - **Number rebuilt.** Rule 3 merged \**nge* "I" and \**ngee* "we" as *ne*, \**wo* and \**woo* as *wo*, and the agreement suffixes \**-mi* and \**-mii* as *-mi*. The plural was rebuilt with the old plural of people and animals, \**-ma*: *nem* "we" (*nema-* before an ending), *wom* "you all", *-mim* "we" (as agreement on the verb).
 
 | Proto-42.2 | Gloss | Translation |
@@ -425,11 +449,12 @@ Replacements: in 42.1 the polite words of the attended register became the only 
 | *Nepe hubam beletoyehe.* | I-ERG nut-PL gather-PFV-3PL-ATT | I gathered the nuts (said in its hearing). |
 | *Nemape fi beyanahe.* | we-ERG POWER thank-IPFV-ATT | We thank you (to the power; the old addressed form is gone). |
 | *Homape kasa beleto.* | man-ERG grain gather-PFV | The man gathered the grain (said in the fields). |
+| *Hüm wülipe petüm.* | man.GEN woman-ERG see-PFV-1SG | The man's wife saw me (said in the fields). |
 
-**New words.** From Family 1 came the fields and their grain, fitted to 42.2's sounds (no *r*, few clusters): *pol* "field" (Family 1 \**pʰord*, through \**polo*, so borrowed before rule 4), *kasa* "grain" (\**kʰaš*), *pene-* "sow" (\**pʰen-*), *dalaka-* "plough" (\**drak-*), *taluka* "ox" (\**taruka*), *sul* "flour" (\**tsūr*), and *kepe* "head" (\**kʰep*), which replaced the native word. The six greens shrank to four: \**pele* "light" and \**kpelu* "yellow-green" both became *pel*, and the merged word now means "pale, bleached".
+**New words.** From Family 1 came the fields and their grain, fitted to 42.2's sounds (no *r*, few clusters): *pol* "field" (Family 1 \**pʰord*, through \**polo*, so borrowed before rule 6), *kosa* "grain" (\**kʰoš*), *pene-* "sow" (\**pʰen-*), *doloma-* "plough" (\**drom-*), *tuneka* "ox" (\**tuneka*), *sul* "flour" (\**tsūr*), and *kiki* "head" (\**kʰiq*), which replaced the native word. The new genitive was so well established that the loans took it too: *pül* "of the field", *sül* "of the flour". The six greens shrank to four: *pəl* "yellow-green", the colour of ripening grain, took in the new-leaf green *yu*, and *lün* "moss green" took in the grey-green *sowa*. *Pel* "light" and *pəl* are kept apart by the vowel alone.
 
 **Speech and use.**
-- **"Gone grey-green".** 42.2 speakers spend long hours out of the trees, and their colour is paler than the heartland's. Heart branches call them *sowa*, "gone grey-green" (42.2 *sowa*), and they have taken the name for themselves.
+- **"Gone grey-green".** 42.2 speakers spend long hours out of the trees, and their colour is paler than the heartland's. Heart branches call them *sowa*, "gone grey-green", and they have taken the name for themselves. In 42.2 *sowa* is now only this name, and no longer a colour.
 - **Fields are silent.** Quarrels, bargains and complaints are saved for the fields, where no one is listening. A 42.2 proverb says that a farmer's field is "a room with the door shut".
 - **Greeting.** The old question survives, but is asked only under the trees: *Fipe wo fanawohe?* "Does it hear you?" In the fields people greet with a bare *Wo?* "You?"
 
@@ -439,12 +464,12 @@ Replacements: in 42.1 the polite words of the attended register became the only 
 |---|---|---|
 | \**hwiima* | *fim* | Alawankhē |
 | \**hooma* | *hom* | man |
-| \**wuli* | *wul* | woman |
-| \**gbali* | *bal* | guest, stranger |
+| \**wuli* | *wül* | woman |
+| \**gbali* | *bel* | guest, stranger |
 | \**nyini* | *nyin* | eye |
-| \**kpanu* | *pan* | skin |
+| \**kpanu* | *pən* | skin |
 | \**hyele* | *sel* | blood |
-| \**gboni* | *bon* | heart |
+| \**gboni* | *bün* | heart |
 | \**temi* | *tem* | tree |
 | \**dulu* | *dul* | oak |
 | \**kpaka* | *paka* | beech |
@@ -456,7 +481,7 @@ Replacements: in 42.1 the polite words of the attended register became the only 
 | \**ngulu* | *nul* | bear |
 | \**wele* | *wel* | sun |
 | \**Nyaama* | *nyam* | the great moon; a month |
-| \**hwanu* | *fan* | year |
+| \**hwanu* | *fən* | year |
 | \**kaaso* | *kaso* | fire |
 | \**tongo* | *tono* | axe |
 | \**kpee-* | *pe-* | see |

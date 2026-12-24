@@ -42,34 +42,34 @@ The ancestor of the family's two branches is known by reconstruction, and it is 
 |---|---|
 | Spoken | 9,000 years ago or more, around 20°N 144°E |
 | Homeland | warm, wet rainforest on uplands at about 1,000 m, inland; foraging, with yams, palms and fruit trees tended in the forest, and pig hunting |
-| Typology | agglutinative and suffixing; active–stative; subject–object–verb; postpositions; pitch accent |
+| Typology | agglutinative and suffixing; active–stative; subject–object–verb; postpositions; tonal; nasal vowels |
 | Signature | sixteen positional verbs: the only way to say that something is somewhere, and the source of the numeral classifiers |
 | Neighbours then | the ancestors of the other forest relic families: Families 94 and 51 to the north, 125 to the west, and 100 and 101 toward the coast |
 
 ### Sounds
 
-**Consonants.** Sixteen. *c* is the *ch* of *church*, *x* the *sh* of *ship*, and *ŋ* the *ng* of *sing*.
+**Consonants.** Twenty, and not one voiced stop.
 
-| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**c* | \**k* | |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Fricative | | \**s* | \**x* | | \**h* |
-| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Plain stop | \**p* | \**t* | \**c* | \**k* | \**ʔ* |
+| Aspirated stop | \**pʰ* | \**tʰ* | \**cʰ* | \**kʰ* | |
+| Fricative | \**f* | \**s* | \**š* | \**x* | |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
 | Lateral | | \**l* | | | |
 | Glide | \**w* | | \**y* | | |
 
-The implosives of the neighbouring families are missing, but the voiced stops *b* and *d* are pronounced with a slight inward gulp in both branches, and some scholars think they were implosives once.
+*c* is close to the *ch* of *church* and *š* is the *sh* of *ship*. *x* is the *ch* of Scottish *loch*, *ñ* the *ny* of *canyon* and *ŋ* the *ng* of *sing*. *ʔ* is a catch in the throat. The small *ʰ* marks a puff of breath after a stop. The four fricatives stand in the same four places as the four nasals and the four pairs of stops, which makes this one of the most even consonant systems of the region.
 
-**Vowels.** Five: *a e i o u*.
+**Vowels.** Seven: *a, e, ə, i, ɨ, o, u*. *ə* is the first vowel of *about*, and *ɨ* is made with the tongue between *i* and *u*. Three of them, the corners of the mouth, have nasal partners: *ã, ĩ, ũ*.
 
-**Pitch accent.** A word has at most one accented syllable, written with a circumflex: the voice rises on it and falls sharply after it. Many words have none. The accent tells words apart: \**lôy* "lie at length" against \**loy* "rain", \**câni* "sun" against \**cani* "spark". Inside a word, **the last accented part wins**: when two accented pieces combine, the earlier one loses its accent. So \**sêdu* "two" and \**lôy* make \**sedu-lôy* "two (long things)", but \**sêdu* and the unaccented \**ban* make \**sêdu-ban*.
+**Tones.** Each syllable is high (*á*), mid (*ā*) or low (*à*). Tone alone tells many words apart: \**ŋɨ́* "lie at length" is high and \**ŋɨ̄* "rain" is mid; \**šá* "sun" is high and \**šā* "spark" mid. When two roots make a compound, **the last high wins**: if both have a high tone, the high of the first drops to mid. So \**lósŋò* "two" and \**ŋɨ́* make \**lōsŋò-ŋɨ́* "two (long things)", but \**lósŋò* and the low-toned \**fì̃ŋ* make \**lósŋò-fì̃ŋ*, with nothing changed. Endings are not roots and stand outside the rule. Many Bantu languages also refuse two highs side by side, but there it is usually the second that gives way.
 
-**Syllables.** CV or CVC. A syllable may close with any consonant except *d*, *g* and *h*. Words start with a consonant.
+**Syllables.** A syllable is a vowel with or without a consonant before it, and may be closed by any one consonant except *w*, *y* and the aspirated stops. Two consonants meet only where one syllable ends and the next begins. A final stop is held and not released, so that a word in *-k* and one in *-ʔ* sound much alike to an outsider.
 
 ### Nouns
 
-Nouns have no case for subject or object. Other roles are postposed suffixes: \**-le* (at, in, on), \**-ŋo* (from), \**-ya* (with), \**-ke* (of, belonging to). There is no plural; number shows in numerals and in the verb.
+Nouns have no case for subject or object. Other roles are postposed suffixes: \**-lù* (at, in, on), \**-ʔūx* (from), \**-wò* (with), \**-tə̄* (of, belonging to). There is no plural; number shows in numerals and in the verb.
 
 ### Verbs
 
@@ -77,23 +77,25 @@ The verb comes last and is built as **root – tense – patient – agent**:
 
 | Tense | Meaning |
 |---|---|
-| \**-ta* | now, going on |
-| \**-si* | past |
-| \**-ŋa* | not yet: future, wish |
-| \**-wo* | usually |
+| \**-ʔá* | now, going on |
+| \**-kóx* | past |
+| \**-pʰī* | not yet: future, wish |
+| \**-šɨ́p* | usually |
 
-**Active and stative.** The language is **active–stative**: it sorts subjects not by whether the verb has an object, but by whether the subject acts or undergoes. Doers take the **agent** suffixes, whether the verb has an object (\**bîl-* "hit") or not (\**pas-* "run"). Those to whom things happen take the **patient** suffixes, whether as objects or as the subject of "fall", "be sick" or "die".
+**Active and stative.** The language is **active–stative**: it sorts subjects not by whether the verb has an object, but by whether the subject acts or undergoes. Doers take the **agent** suffixes, whether the verb has an object (\**ə̄pʰə̄ʔ-* "hit") or not (\**kɨ̄ʔáš-* "run"). Those to whom things happen take the **patient** suffixes, whether as objects or as the subject of "fall", "be sick" or "die".
 
 | | Agent | Patient |
 |---|---|---|
-| 1sg | \**-na* | \**-mo* |
-| 2sg | \**-ti* | \**-ku* |
+| 1sg | \**-kʰí* | \**-kī̃* |
+| 2sg | \**-té* | \**-tā̃* |
 | 3sg | none | none |
-| 1pl | \**-nac* | \**-mox* |
-| 2pl | \**-tic* | \**-kux* |
-| 3pl | \**-yo* | \**-yo* |
+| 1pl | \**-kʰíš* | \**-kī̃š* |
+| 2pl | \**-téš* | \**-tā̃š* |
+| 3pl | \**-ə́x* | \**-ə́x* |
 
-So \**pas-ta-na* "I am running" but \**pûy-ta-mo* "I am sick", and \**nêk-si-ku-na* "I saw you" (see-PAST-2SG.P-1SG.A).
+The two sets answer each other in sound: the agent endings for "I" and "you" have a high tone and a plain vowel, and the patient endings a mid tone and a nasal vowel, as if the voice sank when something is done to one.
+
+So \**kɨ̄ʔáš-ʔá-kʰí* "I am running" but \**ŋí-ʔá-kī̃* "I am sick", and \**púŋ-kóx-tā̃-kʰí* "I saw you" (see-PAST-2SG.P-1SG.A).
 
 ### Positional verbs
 
@@ -101,149 +103,149 @@ The family's signature is a set of sixteen **positional verbs**. Each says how a
 
 | Root | How it rests | Typical things |
 |---|---|---|
-| \**tûk-* | sit: on a base | people sitting, pots, stumps, a house |
-| \**ban-* | stand: upright, taller than wide | people standing, trees, posts |
-| \**lôy-* | lie at length | logs, snakes, a sleeper, a river |
-| \**pêx-* | lie flat | leaves, mats, bark sheets, flat stones |
-| \**gol-* | rest as a ball | fruit, stones, eggs, heads |
-| \**sâw-* | hang | fruit on the stem, bags on pegs, bats |
-| \**cim-* | perch: on top, on a narrow hold | birds, someone on a branch, the dead |
-| \**dûŋ-* | be heaped | earth, fruit, ash |
-| \**yel-* | be coiled | rope, a coiled snake, vine |
-| \**kap-* | lean | a spear against a tree, a ladder |
-| \**wîl-* | float | anything on water, mist on a valley |
-| \**nûx-* | be stuck in | an arrow in a tree, a stick in mud |
-| \**hep-* | be wedged in a fork | things in the fork of a tree |
-| \**mel-* | be strewn | seeds, leaves, scattered bones |
-| \**tos-* | be inside | things in a bag, a hole, a hollow log |
-| \**lâŋ-* | spread over | cloud, a roof, the canopy, the sky |
+| \**kʰə̄k-* | sit: on a base | people sitting, pots, stumps, a house |
+| \**fì̃ŋ-* | stand: upright, taller than wide | people standing, trees, posts |
+| \**ŋɨ́-* | lie at length | logs, snakes, a sleeper, a river |
+| \**šēʔ-* | lie flat | leaves, mats, bark sheets, flat stones |
+| \**tə̄x-* | rest as a ball | fruit, stones, eggs, heads |
+| \**xá̃-* | hang | fruit on the stem, bags on pegs, bats |
+| \**fá̃x-* | perch: on top, on a narrow hold | birds, someone on a branch, the dead |
+| \**kōm-* | be heaped | earth, fruit, ash |
+| \**pò-* | be coiled | rope, a coiled snake, vine |
+| \**tà̃-* | lean | a spear against a tree, a ladder |
+| \**šì-* | float | anything on water, mist on a valley |
+| \**pú̃-* | be stuck in | an arrow in a tree, a stick in mud |
+| \**ɨ̄t-* | be wedged in a fork | things in the fork of a tree |
+| \**pə́š-* | be strewn | seeds, leaves, scattered bones |
+| \**kʰāŋ-* | be inside | things in a bag, a hole, a hollow log |
+| \**fɨ̀ʔ-* | spread over | cloud, a roof, the canopy, the sky |
 
-**No plain "be".** There is no verb "to be" for location or existence. To say that something is somewhere, a speaker must choose how it rests: \**Pado-le nûla lôy-ta* "a log lies in the river", \**Nûla-le tukâ cim-ta* "a bird perches in the tree". A yam on the ground \**gol-*, a yam vine \**yel-*, a basket of yams \**tos-*.
+**No plain "be".** There is no verb "to be" for location or existence. To say that something is somewhere, a speaker must choose how it rests: \**Nūlwī-lù ɨ̄n ŋɨ́-ʔá* "a log lies in the river", \**Ɨ̄n-lù kāfà fá̃x-ʔá* "a bird perches in the tree". A yam on the ground \**tə̄x-*, a yam vine \**pò-*, a basket of yams \**kʰāŋ-*.
 
-**Counting.** The positional roots are also the family's **numeral classifiers**. A number cannot stand beside a noun without one: \**nûla sedu-lôy* "two logs" (tree two-LIE), \**nûla sêdu-ban* "two (standing) trees", \**dûti mêya-gol* "three yams". The same tree is counted as standing or lying depending on whether it has been felled.
+**Counting.** The positional roots are also the family's **numeral classifiers**. A number cannot stand beside a noun without one: \**ɨ̄n lōsŋò-ŋɨ́* "two logs" (tree two-LIE), \**ɨ̄n lósŋò-fì̃ŋ* "two (standing) trees", \**ʔīkʰɨ̄ cūlóŋ-tə̄x* "three yams". The same tree is counted as standing or lying depending on whether it has been felled.
 
-**Why.** The Tzeltal and other Mayan languages have systems of this kind, built from the same need: in a forest where things are found, not bought, the most useful thing to say about an object is how it lies and how to pick it up. Both branches also use the positionals as verbs of placing (\**lôy-* "lay at length", with agent suffixes) and as adjectives of shape.
+**Why.** The Tzeltal and other Mayan languages have systems of this kind, built from the same need: in a forest where things are found, not bought, the most useful thing to say about an object is how it lies and how to pick it up. Both branches also use the positionals as verbs of placing (\**ŋɨ́-* "lay at length", with agent suffixes) and as adjectives of shape.
 
 ### Pronouns
 
-\**nâ* (I), \**tî* (you), \**yo* (he, she, it), \**nâci* (we), \**tîci* (you all), \**yoci* (they). They are used mainly for emphasis or to introduce a new person, since the verb carries person.
+\**kʰíʔ* (I), \**téʔ* (you), \**wə́* (he, she, it), \**kʰíšì* (we), \**téšì* (you all), \**wə́šì* (they). They are used mainly for emphasis or to introduce a new person, since the verb carries person.
 
 ### Word order
 
-Subject, object, verb. Postpositions follow the noun, and possessors (with \**-ke*) come before it. A numeral and its classifier follow the noun.
+Subject, object, verb. Postpositions follow the noun, and possessors (with \**-tə̄*) come before it. A numeral and its classifier follow the noun.
 
-**Directions by the sun:** \**kâxo* (toward sunrise), \**tulu* (toward sunset), \**hîlo* (the noon side, where the sun stands at midday, south) and \**mûca* (the shade side, north).
+**Directions by the sun:** \**sìplə̀* (toward sunrise), \**tìññéŋ* (toward sunset), \**ʔə̀* (the noon side, where the sun stands at midday, south) and \**kù* (the shade side, north).
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Nâ dûti côb-si-na.* | 1SG yam eat-PAST-1SG.A | I ate yams. |
-| \**Yûni gôxa bîl-si.* | man pig hit-PAST | The man hit the pig. |
-| \**Nâ pûy-ta-mo.* | 1SG be.sick-NOW-1SG.P | I am sick. |
-| \**Pado-le nûla sedu-lôy lôy-ta.* | river-in tree two-LIE lie-NOW | Two logs are lying in the river. |
-| \**Sûwi nûla-le cim-ta.* | ghost tree-on perch-NOW | A ghost is perching in the tree. |
-| \**Kâne tûk-ta-ku? – Wûli tûk-ta-mo.* | where sit-NOW-2SG.P – well sit-NOW-1SG.P | Where are you sitting? – I am sitting well. (The greeting.) |
+| \**Kʰíʔ ʔīkʰɨ̄ ké-kóx-kʰí.* | 1SG yam eat-PAST-1SG.A | I ate yams. |
+| \**Tʰècél ìñòl ə̄pʰə̄ʔ-kóx.* | man pig hit-PAST | The man hit the pig. |
+| \**Kʰíʔ ŋí-ʔá-kī̃.* | 1SG be.sick-NOW-1SG.P | I am sick. |
+| \**Nūlwī-lù ɨ̄n lōsŋò-ŋɨ́ ŋɨ́-ʔá.* | river-in tree two-LIE lie-NOW | Two logs are lying in the river. |
+| \**Šù ɨ̄n-lù fá̃x-ʔá.* | ghost tree-on perch-NOW | A ghost is perching in the tree. |
+| \**Šòŋā̃ kʰə̄k-ʔá-tā̃? – Xū kʰə̄k-ʔá-kī̃.* | where sit-NOW-2SG.P – well sit-NOW-1SG.P | Where are you sitting? – I am sitting well. (The greeting.) |
 
 ### Speech and use
 
-- **The greeting** asks where the hearer sits, \**Kâne tûk-ta-ku?*, whether they are sitting or not. The answer is always "I am sitting well". To answer \**lôy-ta-mo* "I am lying" means one is ill, and calls for help.
-- **Elders always sit.** An elder is spoken of with \**tûk-* even when walking; to say an elder "stands" (\**ban-*) suggests they are restless and quarrelsome.
-- **The dead perch.** The dead are believed to stay near the camp as birds, so they rest with \**cim-* "perch", the bird verb. "He is perching" is the polite way to say someone has died, and \**lôy-* is never used of a corpse, which would mean the soul has not yet left. A ghost who "perches" too long over a house is asked to go with a gift of fruit set out \**gol-* (in a heap of round things) at the forest edge.
-- **Asking for food** is done with the positional alone: a visitor says \**Dûti tos-ta?* "Are there yams inside (the basket)?", and the host must open it.
-- **Pitch and anger.** The accent rises higher in anger, and a scolding parent raises it on every word. Speaking "flat", with no accents at all, is the voice of mourning.
+- **The greeting** asks where the hearer sits, \**Šòŋā̃ kʰə̄k-ʔá-tā̃?*, whether they are sitting or not. The answer is always "I am sitting well". To answer \**ŋɨ́-ʔá-kī̃* "I am lying" means one is ill, and calls for help.
+- **Elders always sit.** An elder is spoken of with \**kʰə̄k-* even when walking; to say an elder "stands" (\**fì̃ŋ-*) suggests they are restless and quarrelsome.
+- **The dead perch.** The dead are believed to stay near the camp as birds, so they rest with \**fá̃x-* "perch", the bird verb. "He is perching" is the polite way to say someone has died, and \**ŋɨ́-* is never used of a corpse, which would mean the soul has not yet left. A ghost who "perches" too long over a house is asked to go with a gift of fruit set out \**tə̄x-* (in a heap of round things) at the forest edge.
+- **Asking for food** is done with the positional alone: a visitor says \**ʔīkʰɨ̄ kʰāŋ-ʔá?* "Are there yams inside (the basket)?", and the host must open it.
+- **Tone and anger.** In anger the high tones rise and the low ones sink, and a scolding parent stretches the distance between them on every word. Speaking "flat", with every tone brought to mid, is the voice of mourning.
 
 ### Kin and colour
 
-**Kinship** is of the **Crow** type, which goes with descent through the mother. The father's sister and all her female descendants through women are called by one term, \**xîla-*, whatever their generation: a man's father's sister and her daughter are both his \**xîla*. The father and the father's brother are \**tâbo*, the mother and her sisters \**nîwe*, the mother's brother \**dumu*.
+**Kinship** is of the **Crow** type, which goes with descent through the mother. The father's sister and all her female descendants through women are called by one term, \**ñɨ́ʔə̄k-*, whatever their generation: a man's father's sister and her daughter are both his \**ñɨ́ʔə̄k*. The father and the father's brother are \**fū*, the mother and her sisters \**šùlɨ̄*, the mother's brother \**ā̃p*.
 
-**Colours.** Six basic terms: \**mûxa* (dark, also "night"), \**pêli* (pale), \**dâxi* (red, also "blood"), \**lâsu* (yellow), \**kîwo* (green and blue) and \**nâxi* (brown, also "earth").
+**Colours.** Six basic terms: \**ŋə́c* (dark, also "night"), \**cíf* (pale), \**ɨ̄* (red, also "blood"), \**ŋɨ́cùŋ* (yellow), \**túl* (green and blue) and \**wə́yī̃l* (brown, also "earth").
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**mâxu* | person | |
-| \**yûni* | man | |
-| \**kôsi* | woman | |
-| \**tiŋi* | child | |
-| \**tâbo* | father, father's brother | |
-| \**nîwe* | mother, mother's sister | |
-| \**xîla* | father's sister; her line through women | Crow-type term |
-| \**dumu* | mother's brother | |
-| \**sêŋo* | sibling | |
-| \**pûka* | grandparent | |
-| \**lawi* | spouse | |
-| \**sûwi* | ghost | |
-| \**xîyo* | head | |
-| \**nili* | eye | |
-| \**tôŋe* | ear | |
-| \**wâxa* | mouth | |
-| \**xîbi* | hand; five | |
-| \**pânu* | foot | |
-| \**laye* | bone | |
-| \**dâxi* | blood; red | |
-| \**bûmo* | heart | |
-| \**kebe* | belly | |
-| \**sâli* | hair | |
-| \**nûla* | tree, log | |
-| \**hûno* | forest | |
-| \**piwi* | leaf | |
-| \**lêdo* | water | |
-| \**loy* | rain | Unaccented; compare \**lôy-* |
-| \**pado* | river | |
-| \**tôbo* | stone | |
-| \**nâxi* | earth; brown | |
-| \**dêko* | fire | |
-| \**cani* | spark | |
-| \**câni* | sun; day | |
-| \**mûxa* | night; dark | |
-| \**Bôlo* | the great moon; a month | |
-| \**Tîte* | the small moon | |
-| \**miŋi* | star | |
-| \**lâŋa* | sky | From \**lâŋ-* "spread over" |
-| \**puyu* | wind | |
-| \**dûti* | yam | |
-| \**mâyo* | taro (?) | |
-| \**tixa* | starch palm | |
-| \**gôxa* | pig | |
-| \**wâŋu* | dog | |
-| \**tukâ* | bird | |
-| \**lalo* | snake | |
-| \**ceye* | fish | |
-| \**sâpi* | bat | |
-| \**wel-* | go | |
-| \**tib-* | come | |
-| \**nêk-* | see | |
-| \**xun-* | hear | |
-| \**lâs-* | know | |
-| \**dêl-* | say | |
-| \**côb-* | eat | |
-| \**lûp-* | drink | |
-| \**ham-* | give | |
-| \**gis-* | take | |
-| \**mûy-* | sleep | |
-| \**kôt-* | die | Avoided; see *Speech and use* |
-| \**pûy-* | be sick | Stative |
-| \**sîx-* | be cold | Stative |
-| \**dop-* | fall | Stative |
-| \**bîl-* | hit | |
-| \**pas-* | run | |
-| \**kek-* | dig | |
-| \**yûk-* | climb | |
-| \**wêni-* | sing | |
-| \**pîlo* | one | |
-| \**sêdu* | two | |
-| \**mêya* | three | |
-| \**tûba* | four | |
+| \**kʰūyāp* | person | |
+| \**tʰècél* | man | |
+| \**tótšɨ̄l* | woman | |
+| \**pʰì̃cʰɨ̀* | child | |
+| \**fū* | father, father's brother | |
+| \**šùlɨ̄* | mother, mother's sister | |
+| \**ñɨ́ʔə̄k* | father's sister; her line through women | Crow-type term |
+| \**ā̃p* | mother's brother | |
+| \**xə̀* | sibling | |
+| \**pʰə̄* | grandparent | |
+| \**méŋkát* | spouse | |
+| \**šù* | ghost | |
+| \**nēʔ* | head | |
+| \**kòpʰə̀* | eye | |
+| \**méʔò* | ear | |
+| \**wá̃fà* | mouth | |
+| \**cù̃* | hand; five | |
+| \**šòkyə́* | foot | |
+| \**cʰə̄ŋēp* | bone | |
+| \**ɨ̄* | blood; red | |
+| \**kʰɨ̀* | heart | |
+| \**xōtʰɨ̄* | belly | |
+| \**xā* | hair | |
+| \**ɨ̄n* | tree, log | |
+| \**kɨ̀* | forest | |
+| \**nàn* | leaf | |
+| \**xāš* | water | |
+| \**ŋɨ̄* | rain | Mid tone; compare \**ŋɨ́-* |
+| \**nūlwī* | river | |
+| \**útpʰēm* | stone | |
+| \**wə́yī̃l* | earth; brown | |
+| \**pʰɨ̀* | fire | |
+| \**šā* | spark | |
+| \**šá* | sun; day | |
+| \**ŋə́c* | night; dark | |
+| \**Mō* | the great moon; a month | |
+| \**Cì* | the small moon | |
+| \**ñóš* | star | |
+| \**fɨ̀ʔə̄* | sky | From \**fɨ̀ʔ-* "spread over" |
+| \**xī̃* | wind | |
+| \**ʔīkʰɨ̄* | yam | |
+| \**ùpɨ́* | taro (?) | |
+| \**fō* | starch palm | |
+| \**ìñòl* | pig | |
+| \**yə́m* | dog | |
+| \**kāfà* | bird | |
+| \**kʰāx* | snake | |
+| \**šə̀šū* | fish | |
+| \**ūšá̃s* | bat | |
+| \**xí-* | go | |
+| \**ñāfá-* | come | |
+| \**púŋ-* | see | |
+| \**lə̄nì-* | hear | |
+| \**xə́šxə̄l-* | know | |
+| \**sə̀mūs-* | say | |
+| \**ké-* | eat | |
+| \**fə̄c-* | drink | |
+| \**pē-* | give | |
+| \**ū-* | take | |
+| \**kēlyíñ-* | sleep | |
+| \**è-* | die | Avoided; see *Speech and use* |
+| \**ŋí-* | be sick | Stative |
+| \**ŋūfá-* | be cold | Stative |
+| \**pʰà-* | fall | Stative |
+| \**ə̄pʰə̄ʔ-* | hit | |
+| \**kɨ̄ʔáš-* | run | |
+| \**xó-* | dig | |
+| \**ɨ̄šcʰɨ̀-* | climb | |
+| \**yɨ̀s-* | sing | |
+| \**cés* | one | |
+| \**lósŋò* | two | |
+| \**cūlóŋ* | three | |
+| \**wú* | four | |
 
 The sixteen positional roots are listed above, under *Positional verbs*.
 
-**Loans.** None reach the proto-language. Its daughters took farm words from the grain farmers who arrived much later, and fitted them with positionals at once:
-- from [[langfam-434n-1542e|Family 3]] (branch 3.4, which now surrounds much of the family): \**łaqan* "field" became 69.1 *lâkan* (the lateral fricative heard as *l*), and \**tsöri* "grain" became *cori*, counted with \**mel-* "strewn": *cori sêdu-mel* "two handfuls of grain";
-- from [[langfam-434n-1217e|Family 18]]: \**hmóka* "clay pot" became 69.2 *môka*, counted with \**tûk-* "sitting", like everything with a base.
+**Loans.** None reach the proto-language. Its daughters took farm words from the grain farmers who arrived much later, and fitted them with positionals at once. The accented syllable of a Family 18 word became high, and all others mid:
+- from [[langfam-434n-1542e|Family 3]] (branch 3.4, which now surrounds much of the family): \**łaqan* "field" became 69.1 *lākān* (the lateral fricative heard as *l*, and the *q* as *k*), and \**tsöri* "grain" became *cə̄lī* (the family has no *r*), counted with \**pə́š-* "strewn": *cə̄lī lōsŋò-pə́š* "two handfuls of grain";
+- from [[langfam-434n-1217e|Family 18]]: \**hmóka* "clay pot" became 69.2 *mókā*, counted with \**kʰə̄k-* "sitting", like everything with a base.
 
 ### In the daughters
 
-- **Branch 69.1** (about 1.2 million speakers, around 19°N 143°E, rainforest at about 1,000 m) keeps all sixteen positionals. Its sub-branch 69.1.1 (about 700,000) has added a seventeenth, *kûx-* "be in rows", for the planted rows of the grain it took from Family 3. Sub-branch 69.1.2 (about 510,000, around 19°N 144°E) lost the pitch accent and replaced it with stress, so that \**lôy-* and \**loy* fell together as *loi*; it now says "rain" as *loi-lâŋ*, "the one spread over".
+- **Branch 69.1** (about 1.2 million speakers, around 19°N 143°E, rainforest at about 1,000 m) keeps all sixteen positionals. Its sub-branch 69.1.1 (about 700,000) has added a seventeenth, *kúš-* "be in rows", for the planted rows of the grain it took from Family 3. Sub-branch 69.1.2 (about 510,000, around 19°N 144°E) lost its tones and put a stress on the first syllable instead, so that \**ŋɨ́-* and \**ŋɨ̄* fell together as *ŋɨ*; it now says "rain" as *ŋɨ-fɨʔ*, "the one spread over".
 - **Branch 69.2** (about 180,000, around 19°N 144°E, wetter forest at 840 m) has merged the sixteen positionals into seven (sit, stand, lie, hang, perch, inside, other), but kept them all as classifiers. It still speaks of the dead as "perching", and still greets with "where are you sitting?".

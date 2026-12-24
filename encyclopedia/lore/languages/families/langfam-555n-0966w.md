@@ -37,7 +37,11 @@ Family 217 is an isolate on a frozen, nearly barren island at 56°N 97°W, far f
 
 ### Sounds
 
-Sixteen consonants, with a contrast of **fortis** (strong, long) and **lenis** stops written double and single: \**tta* "seal" against \**ta* "you". Also *ŋ*, *s*, *ɬ* (written *lh*), *x* and *h*. Five vowels, short or long (with a circumflex: *â*).
+Twenty consonants: voiceless \**p t k*, voiced \**b d g*, ejective \**t' ts' č' k'* (said with a closed throat, so that they pop), and \**ʔ*, the catch in *uh-oh*; the fricatives \**s š h*; and \**m n l r y w*. Five vowels, \**a e i o u*, short or long, with length written \**ː*.
+
+Syllables are heavy. A word can open with two consonants, or with three if the first is \**s*, and can close with two if the first is \**l*, \**r*, \**m* or \**n*, as in \**wiːnk* "the small moon". \**šyiš* "sea ice" and \**sts'unʔom* "fish" are ordinary words. Nouns and verbs nearly always carry a prefix, and the first consonant of a cluster leans on it: \**skuːd* "new ice" with its class prefix is said *pas-kuːd*. When a noun is shouted without a prefix, a short *i* is put in front to hold the cluster: *iskuːd!* Spanish and Persian treat foreign words in *st-* and *sk-* in much the same way.
+
+**The catch that makes a pop.** The direct prefix \**iʔ-* (see below) ends in a catch, and the catch melts into a following \**t* or \**k* and turns it into an ejective: \**iʔ-* and \**-toːt* "spear" make \**it'oːt*, and \**iʔ-* and \**-kid* "see" make \**ik'id*. Before other sounds it stays, as in \**iʔpoy* "eats it". The hearer can therefore often tell who acts on whom by the pop alone.
 
 ### Grammar
 
@@ -45,14 +49,14 @@ Sixteen consonants, with a contrast of **fortis** (strong, long) and **lenis** s
 
 | Class | Prefix | Members |
 |---|---|---|
-| Floating | \**pu-* | wood, ice, seabirds, fat, boats |
-| Sinking | \**ke-* | stone, bone, people, tools |
-| Drifting (below the surface) | \**ŋa-* | fish, kelp, the drowned, ghosts |
-| Lying on the ice | \**si-* | hauled-out seals, sledges, snow, sleepers |
+| Floating | \**u-* | wood, ice, seabirds, fat, boats |
+| Sinking | \**we-* | stone, bone, people, tools |
+| Drifting (below the surface) | \**ski-* | fish, kelp, the drowned, ghosts |
+| Lying on the ice | \**pa-* | hauled-out seals, sledges, snow, sleepers |
 
-Things change class with their state: a living seal in the water is drifting, \**ŋatta*; hauled out on the ice it is \**sitta*; a killed, fat seal floats, \**putta*. People are sinkers, and a drowned person becomes a drifter.
+Things change class with their state: a living seal in the water is drifting, \**skišul*; hauled out on the ice it is \**pašul*; a killed, fat seal floats, \**ušul*. People are sinkers, and a drowned person becomes a drifter.
 
-**Hierarchy.** The verb does not mark subject and object directly. It marks which of the two ranks higher, by the order speaker, hearer, seal, other people, other things, with a **direct** prefix \**ni-* (the higher acts on the lower) or an **inverse** \**ka-* (the lower acts on the higher). Seals rank above people other than "I" and "you", because the seal decides whether to come to the hole.
+**Hierarchy.** The verb does not mark subject and object directly. It marks which of the two ranks higher, by the order speaker, hearer, seal, other people, other things, with a **direct** prefix \**iʔ-* (the higher acts on the lower) or an **inverse** \**hi-* (the lower acts on the higher). Seals rank above people other than "I" and "you", because the seal decides whether to come to the hole.
 
 **Order** is object, verb, subject.
 
@@ -60,8 +64,8 @@ Things change class with their state: a living seal in the water is drifting, \*
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Sitta nipaxu kemma.* | ICE-seal DIRECT-spear SINK-1SG | I speared the seal on the ice. |
-| \**Kemma katukkâ ŋatta.* | SINK-1SG INVERSE-see DRIFT-seal | The seal in the water saw me. |
+| \**Pašul it'oːt wesa.* | ICE-seal DIRECT-spear SINK-1SG | I speared the seal on the ice. |
+| \**Wesa hikid skišul.* | SINK-1SG INVERSE-see DRIFT-seal | The seal in the water saw me. |
 
 ### Speech and use
 
@@ -71,27 +75,27 @@ At the breathing hole nobody speaks: the hunters talk only by hand signs, and th
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ma* | I | \**kemma* "I" as a noun, with the *m* doubled after the prefix |
-| \**ta* | you | |
-| \**ŋâl* | man, person | |
-| \**tta* | seal | Class shows its state |
-| \**ppaxi* | bearded seal | |
-| \**lhumu* | sea ice | |
-| \**sêku* | new ice | |
-| \**tuppa* | breathing hole | |
-| \**maŋi* | lead in the ice | |
-| \**hoti* | fish | |
-| \**hulu* | driftwood | Floating class: \**puhulu* |
-| \**kâsu* | stone | Sinking class |
-| \**ôri* | the dead | Drifting class: \**ŋaôri* |
-| \**sami* | sun | |
-| \**kuttu* | the great moon | |
-| \**ilha* | the small moon | |
-| \**-tukkâ* | see | |
-| \**-paxu* | spear | |
-| \**-hima* | eat | |
-| \**-lhoka* | sink | |
+| \**sa* | I | \**wesa* "I" as a noun, with the sinking prefix |
+| \**ru* | you | |
+| \**wis* | man, person | |
+| \**šul* | seal | Class shows its state |
+| \**nekik* | bearded seal | |
+| \**šyiš* | sea ice | |
+| \**skuːd* | new ice | |
+| \**il* | breathing hole | |
+| \**syuš* | lead in the ice | |
+| \**sts'unʔom* | fish | |
+| \**dur* | driftwood | Floating class: \**udur* |
+| \**wuso* | stone | Sinking class |
+| \**t'ists'eš* | the dead | Drifting class: \**skit'ists'eš* |
+| \**spi* | sun | |
+| \**tek'* | the great moon | |
+| \**wiːnk* | the small moon | |
+| \**-kid* | see | |
+| \**-toːt* | spear | |
+| \**-poy* | eat | |
+| \**-gul* | sink | |
 
 ### Today
 
-About 2,100 people speak the language. It has no neighbours to borrow from, and outsiders are rare. The young have begun to use the buoyancy prefixes less strictly, putting all seals in one class.
+About 2,100 people speak the language. It has no neighbours to borrow from, and outsiders are rare. Younger speakers no longer pop the direct verbs, and say *iʔtoːt* in full. They have also begun to use the buoyancy prefixes less strictly, putting all seals in one class.

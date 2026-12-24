@@ -42,119 +42,127 @@ The ancestor of the family's two branches is known by reconstruction, though one
 |---|---|
 | Spoken | 9,000 years ago or more, around 20°N 142°E |
 | Homeland | cool, misty upland rainforest at about 1,200 m; foraging, with yams, palms and nut trees, and pig hunting |
-| Typology | agglutinative and suffixing; ergative; subject–object–verb; uvular and rounded consonants |
+| Typology | agglutinative and suffixing; ergative; subject–object–verb; tonal, with moving tones; nasal vowels |
 | Signature | allocutive agreement: every main verb ends in a suffix that agrees with the hearer, by age set and sex |
 | Neighbours then | the ancestors of Family 69 to the east, Family 94 beyond it, and the forest families of the western hills |
 
 ### Sounds
 
-**Consonants.** Eighteen, with a set of **rounded** consonants, written with a raised *ʷ*: *kʷ* is a *k* said with the lips rounded, as in *quick*. *q* is a *k* made further back, against the soft palate's end, as in Arabic *qāf*.
+**Consonants.** Twenty, in the same three-way pattern as in Family 51 to the north: plain, aspirated and voiced.
 
-| | Labial | Alveolar | Velar | Rounded velar | Uvular | Rounded uvular | Glottal |
-|---|---|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**kʷ* | \**q* | \**qʷ* | |
-| Voiced stop | \**b* | \**d* | \**g* | \**gʷ* | | | |
-| Fricative | | \**s* | | | | | \**h* |
-| Nasal | \**m* | \**n* | | | | | |
-| Liquid | | \**l*, \**r* | | | | | |
-| Glide | \**w* | \**y* | | | | | |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | | \**k* | |
+| Aspirated stop | \**pʰ* | \**tʰ* | | \**kʰ* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Affricate | | \**ts*, \**tsʰ* | | | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
 
-**Vowels.** Six: *i e a o u* and *ə*, the neutral vowel of *about*. **Syllables** are (C)V or (C)VC; only *n*, *r*, *q* and *s* may close a syllable. Stress falls on the first syllable.
+The raised *ʰ* marks a puff of breath, and *ŋ* is the *ng* of *sing*.
+
+**Vowels.** Six: *a, e, i, ɨ, o, u*, where *ɨ* is made with the tongue between *i* and *u*. *a, i* and *u* also come nasal, *ã, ĩ, ũ*, and a nasal vowel may even stand before a final *m* or *n*.
+
+**Syllables** are a vowel with or without a consonant before it, and may end only in *m* or *n*.
+
+**Tones.** There are four: high (*á*), low (*à*), rising (*ǎ*) and falling (*â*). Rising and falling tones need time, and were given it only in the **last syllable of a word**. Earlier in the word they were cut short: the rise was said as a low and the fall as a high. So the ending \**-sám* "you" is always itself, but \**-yě* "present" rises only in writing: with a hearer suffix after it, the voice stays low. The tones are written here in full, since the same piece can stand last in one word and not in the next. Many Chinese languages also trim the moving tones of all but one syllable in a phrase.
 
 ### Grammar
 
-**Case.** The language is **ergative**: the subject of a transitive verb takes the ergative \**-kʷa*, and the subject of an intransitive verb has no ending, like an object. Other cases: locative \**-də* (at, in), ablative \**-qo* (from), genitive \**-n* (\**-ən* after a consonant).
+**Case.** The language is **ergative**: the subject of a transitive verb takes the ergative \**-lí*, and the subject of an intransitive verb has no ending, like an object. Other cases: locative \**-mù* (at, in), ablative \**-tô* (from), genitive \**-rɨ̂*.
 
-**The verb** comes last and is built as **root – tense – person – hearer**. Tense: \**-tə* (past), \**-sa* (present), \**-mə* (future). Person marks only the absolutive (the object, or the subject without an object), and only "I" and "you": \**-ni* (me), \**-ku* (you), \**-nəq* (us), \**-kʷə* (you all).
+**The verb** comes last and is built as **root – tense – person – hearer**. Tense: \**-kòm* (past), \**-yě* (present), \**-né* (future). Person marks only the absolutive (the object, or the subject without an object), and only "I" and "you": \**-bó* (me), \**-sám* (you), \**-làn* (us), \**-tîm* (you all).
 
 **Allocutive agreement.** The family's signature is the last slot. Every main verb ends in a suffix that agrees with the **hearer**, who need not take part in the sentence at all:
 
 | Suffix | Said to |
 |---|---|
-| \**-ka* | a man of one's own age set or a younger one |
-| \**-na* | a woman of one's own age set or a younger one |
-| \**-gʷe* | anyone of an older age set |
-| \**-i* | a child not yet in an age set |
-| \**-ru* | more than one hearer |
-| \**-qʷo* | the dead, spirits and the moons (in prayer) |
+| \**-kô* | a man of one's own age set or a younger one |
+| \**-lû* | a woman of one's own age set or a younger one |
+| \**-ŋǔn* | anyone of an older age set |
+| \**-yê* | a child not yet in an age set |
+| \**-tsʰùm* | more than one hearer |
+| \**-nù̃* | the dead, spirits and the moons (in prayer) |
 
-So "the man speared a pig" ends in \**-ka* when told to a male age-mate and in \**-gʷe* when told to an elder; the pig and the man are the same. On Earth, Basque does something similar, marking a familiar hearer as male or female even when "you" is not in the sentence. This family adds the age set. Subordinate clauses take no allocutive, and a quotation keeps the suffix the original speaker used, so a reported sentence says whom it was first said to.
+So "the man speared a pig" ends in \**-kô* when told to a male age-mate and in \**-ŋǔn* when told to an elder; the pig and the man are the same. On Earth, Basque does something similar, marking a familiar hearer as male or female even when "you" is not in the sentence. This family adds the age set. The hearer suffix is also the one part of the verb whose tone is always heard in full, since it stands last. Subordinate clauses take no allocutive, and a quotation keeps the suffix the original speaker used, so a reported sentence says whom it was first said to.
 
 **Age sets.** Boys and girls were initiated together, in a set, once every seven years, at the great moon nearest the driest month. Everyone in a set is an equal for life; everyone in an older set is an elder. The allocutive suffixes are therefore a map of the sets.
 
-**Pronouns**: \**nə* (I), \**ku* (you), \**ya* (he, she), \**nəq* (we), \**kʷə* (you all), \**yar* (they). **Order** is subject, object, verb, with postposed case endings. **Directions** run by the mist line: \**qumə* "up into the cloud", \**tela* "down toward the warmth".
+**Pronouns**: \**gî̃* (I), \**tsʰò* (you), \**mîn* (he, she), \**tʰàn* (we), \**wá̃m* (you all), \**pʰì̃* (they). **Order** is subject, object, verb, with postposed case endings. **Directions** run by the mist line: \**ɨ̂n* "up into the cloud", \**lǒn* "down toward the warmth".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Rəmər-kʷa qʷati kesə-tə-ka.* | man-ERG pig spear-PAST-HEARER.M.PEER | The man speared a pig. (to a male age-mate) |
-| \**Rəmər-kʷa qʷati kesə-tə-gʷe.* | man-ERG pig spear-PAST-HEARER.ELDER | The man speared a pig. (to an elder) |
-| \**Nə arə-tə-ni-gʷe.* | 1SG go-PAST-1SG-HEARER.ELDER | I went. (to an elder) |
-| \**Nə-kʷa ku tolə-sa-ku-na.* | 1SG-ERG 2SG see-PRES-2SG-HEARER.F.PEER | I see you. (to a woman of one's own age set) |
+| \**Kêm-lí mô mé-kòm-kô.* | man-ERG pig spear-PAST-HEARER.M.PEER | The man speared a pig. (to a male age-mate) |
+| \**Kêm-lí mô mé-kòm-ŋǔn.* | man-ERG pig spear-PAST-HEARER.ELDER | The man speared a pig. (to an elder) |
+| \**Gî̃ sǒ-kòm-bó-ŋǔn.* | 1SG go-PAST-1SG-HEARER.ELDER | I went. (to an elder) |
+| \**Gî̃-lí tsʰò tě-yě-sám-lû.* | 1SG-ERG 2SG see-PRES-2SG-HEARER.F.PEER | I see you. (to a woman of one's own age set) |
 
 ### Speech and use
 
-- **Silence before the set is known.** A stranger cannot be spoken to in full sentences until their age set is known, because every verb would need a guess. The first exchange is therefore made in bare nouns and gestures, then the question \**Kemər-ən?* "Of which set?" Speakers count the sets back by the great feasts.
+- **Silence before the set is known.** A stranger cannot be spoken to in full sentences until their age set is known, because every verb would need a guess. The first exchange is therefore made in bare nouns and gestures, then the question \**Hǎ-rɨ̂?* "Of which set?" Speakers count the sets back by the great feasts.
 - **The age-set name.** Each set is named after a feature of its initiation year (a flood, a heavy fruiting, a comet), and members address each other by that name, never by their own.
-- **Talking past.** A remark aimed at an elder but addressed to a child, with \**-i*, is a classic way to complain without giving offence: the elder hears it, but no one has spoken to them.
-- **Prayer.** Speech to the dead uses \**-qʷo*. A sentence that ends in \**-qʷo* by mistake, in ordinary talk, is believed to draw a ghost's attention to the hearer; the speaker repeats the sentence at once with the right ending.
+- **Talking past.** A remark aimed at an elder but addressed to a child, with \**-yê*, is a classic way to complain without giving offence: the elder hears it, but no one has spoken to them.
+- **Prayer.** Speech to the dead uses \**-nù̃*. A sentence that ends in \**-nù̃* by mistake, in ordinary talk, is believed to draw a ghost's attention to the hearer; the speaker repeats the sentence at once with the right ending.
 
-**Colours.** Three basic terms: \**ili* (bright, pale, also wet and shining), \**tuqə* (dark, dull) and \**sarəs* (red). Brightness matters more than hue: a wet green leaf is \**ili*, a dry one \**tuqə*.
+**Colours.** Three basic terms: \**tǔlɨ̌m* (bright, pale, also wet and shining), \**ɨ̂tú* (dark, dull) and \**nûtàm* (red). Brightness matters more than hue: a wet green leaf is \**tǔlɨ̌m*, a dry one \**ɨ̂tú*.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**muna* | person | |
-| \**rəmər* | man | |
-| \**kesi* | woman | |
-| \**lutə* | child | |
-| \**kemər* | age set | |
-| \**kʷəde* | elder | |
-| \**təmu* | father | |
-| \**dəne* | mother | |
-| \**qəri* | ghost | |
-| \**gʷaru* | head | |
-| \**tolə* | eye; see | |
-| \**qane* | ear | |
-| \**muqə* | mouth | |
-| \**rəta* | hand | |
-| \**səpo* | foot | |
-| \**hilə* | blood | |
-| \**luqi* | bone | |
-| \**qumə* | cloud, mist; up | |
-| \**tela* | warmth; down | |
-| \**nuru* | forest | |
-| \**gʷer* | tree | |
-| \**bəsə* | water | |
-| \**qʷədə* | rain | |
-| \**dowa* | stone | |
-| \**səri* | fire | |
-| \**hamə* | sun; day | |
-| \**lunə* | night | |
-| \**Gʷəmə* | the great moon; a month | |
-| \**Qʷapo* | the small moon | |
-| \**ruqə* | nut tree; nut | |
-| \**pəna* | yam | |
-| \**qʷati* | pig | |
-| \**səlu* | bird | |
-| \**arə-* | go | |
-| \**muwə-* | come | |
-| \**hesə-* | eat | |
-| \**pirə-* | drink | |
-| \**nali-* | say | |
-| \**təbu-* | give | |
-| \**kesə-* | spear | |
-| \**dumə-* | sleep | |
-| \**qeru-* | die | |
-| \**təna* | one | |
-| \**kʷaru* | two | |
-| \**səleq* | three | |
+| \**dùbɨ̀n* | person | |
+| \**kêm* | man | |
+| \**è* | woman | |
+| \**yùdɨ̀* | child | |
+| \**hǎ* | age set | |
+| \**sě* | elder | |
+| \**tsʰèm* | father | |
+| \**ní* | mother | |
+| \**nùsɨ̌m* | ghost | |
+| \**tsù* | head | |
+| \**tě* | eye; see | |
+| \**ǔ̃* | ear | |
+| \**lǎmwǎ* | mouth | |
+| \**lú* | hand | |
+| \**ŋàhɨ̂* | foot | |
+| \**kà̃* | blood | |
+| \**dǔm* | bone | |
+| \**ɨ̂n* | cloud, mist; up | |
+| \**lǒn* | warmth; down | |
+| \**ɨ́m* | forest | |
+| \**tsʰènbá* | tree | |
+| \**ǐm* | water | |
+| \**tsá* | rain | |
+| \**pʰî̃ndǎm* | stone | |
+| \**tʰútsôn* | fire | |
+| \**kán* | sun; day | |
+| \**dû̃* | night | |
+| \**Mûtʰûm* | the great moon; a month | |
+| \**Pín* | the small moon | |
+| \**yín* | nut tree; nut | |
+| \**hǔ̃* | yam | |
+| \**mô* | pig | |
+| \**kʰómsì* | bird | |
+| \**sǒ-* | go | |
+| \**hî-* | come | |
+| \**gɨ̀m-* | eat | |
+| \**pʰú̃tsʰûn-* | drink | |
+| \**é-* | say | |
+| \**yû-* | give | |
+| \**mé-* | spear | |
+| \**tsʰělâ-* | sleep | |
+| \**pìpùn-* | die | |
+| \**kʰî̃m* | one | |
+| \**ǔpôn* | two | |
+| \**tʰě* | three | |
 
-**Loans.** None reach the proto-language. Branch 125.1, which now borders [[langfam-434n-1217e|Family 18]] along nearly half its edge, took \**dúre* "healer, judge of possession" as *durə*, for the farmers' healers, whom it consults; and \**sángo* "ghost" as *saŋo*, used only of the farmers' ghosts, which are thought to behave differently from its own \**qəri*.
+**Loans.** None reach the proto-language. Branch 125.1, which now borders [[langfam-434n-1217e|Family 18]] along nearly half its edge, took \**dúre* "healer, judge of possession" as *dúrè*, for the farmers' healers, whom it consults; and \**sángo* "ghost" as *sángò*, used only of the farmers' ghosts, which are thought to behave differently from its own \**nùsɨ̌m*. The accented syllable of both words was heard as high and the other as low.
 
 ### In the daughters
 
-- **Branch 125.1** (about 200,000 speakers, around 19°N 143°E, cool rainforest at about 1,200 m) keeps all six hearer suffixes and the age sets, now initiated every eight years. It has turned \**-gʷe* into a general polite ending used with any stranger, which has made the first silence shorter.
-- **Branch 125.2** (fewer than 1,000 speakers, around 18°N 142°E) is close to extinction; most of its speakers have shifted to Family 18's languages. The last fluent speakers keep the allocutive only for \**-gʷe* and \**-qʷo*: to elders and to the dead.
+- **Branch 125.1** (about 200,000 speakers, around 19°N 143°E, cool rainforest at about 1,200 m) keeps all six hearer suffixes and the age sets, now initiated every eight years. It has lost the nasal vowels, which became a plain vowel with *n*, and has turned \**-ŋǔn* into a general polite ending used with any stranger, which has made the first silence shorter.
+- **Branch 125.2** (fewer than 1,000 speakers, around 18°N 142°E) is close to extinction; most of its speakers have shifted to Family 18's languages. The last fluent speakers keep the allocutive only for \**-ŋǔn* and \**-nù̃*: to elders and to the dead.

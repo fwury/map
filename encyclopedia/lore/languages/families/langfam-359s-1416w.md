@@ -90,7 +90,7 @@ Other roles use prepositions with the object form: \**þa* (into, in), \**ses* (
 
 ### Verbs
 
-The verb's ending fuses person, number and the shown-or-real evidential. Tense is shown by the root vowel: present *e* or *i*, past *o* or *a*. \**Nyel-* (see) has the past \**nyol-*; \**ven-* (go) has \**von-*.
+The verb's ending fuses person, number and the shown-or-real evidential. Tense is shown by the root vowel: present *e* or *i*, past *o* or *a*. \**Nyel-* (see) has the past \**nyol-*; \**ven-* (go) has \**von-*. Verbs whose root already has *o*, *a* or a diphthong lengthen the vowel instead: \**zom-* (sleep) has the past \**zôm-*, \**fas-* (die) \**fâs-*, \**hwal-* (take) \**hwâl-*. The diphthong *au* becomes *ô*, so \**aun-* (know truly) has \**ôn-* and \**hlau-* (hide) \**hlô-*.
 
 | | Seen in truth | Shown |
 |---|---|---|

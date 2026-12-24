@@ -50,24 +50,27 @@ Proto-78 was spoken 9,000 years ago or more in the northern hill forests, far fr
 
 ### Sounds
 
-**Consonants.** Fifteen. The glottal stop is written *ʔ*.
+**Consonants.** Seventeen, among them two **implosives**, *ɓ* and *ɗ*, for which the larynx is lowered so that a little air is drawn in when the mouth opens. *Ñ* is the *ny* of "canyon".
 
-| | Labial | Alveolar | Velar | Glottal |
-|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**ʔ* |
-| Voiced stop | \**b* | \**d* | \**g* | |
-| Fricative | | \**s* | | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | |
-| Lateral | | \**l* | | |
-| Glide | \**w* | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Implosive | \**ɓ* | \**ɗ* | | | |
+| Fricative | | \**s* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ñ* | | |
+| Lateral and trill | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
 
-**Vowels.** Seven: *i, e, a, o, u*, and two unrounded back vowels written with a horn: *ơ* (/ɤ/, like *o* with the lips spread) and *ư* (/ɯ/, like *u* with the lips spread).
+**Vowels.** Six plain vowels, *i, ɛ, a, ɔ, o, u*, where *ɛ* is the vowel of "bed" and *ɔ* that of "law", and five nasal ones, *ĩ, ɛ̃, ã, ɔ̃, ũ*. There is no closed *e*, and *o* has no nasal partner.
 
-**Syllables.** CV, or CV closed by *ʔ*, *ŋ* or *m*: \**saŋ* "day", \**gưm* "eat". Stress falls on the root, never on a prefix.
+**Where the nasal vowels came from.** Most of them stand where an older syllable closed with *ŋ*, a sound the proto-language no longer had: the tongue stopped reaching the back of the mouth, and only the open nose was left. French made its nasal vowels in much the same way. The change was still working on the other two nasals. Before *s* or *h*, a closing *m* or *n* was not fully closed, and \**sin hu-* "that they" was said [sĩ hu].
+
+**Syllables.** CV or V, or either closed by *m* or *n*. Before *k* and *g* a closing *n* was said [ŋ]. Two vowels may meet where a prefix is joined to a root, as in \**ru-ro-ɔ̃wi* "I ate", and both are said. There is no tone. Stress falls on the first syllable of the root, never on a prefix, so a listener can tell where the prefixes stop.
 
 ### Nouns
 
-Nouns have no case endings and no number. A definite object is marked with the preposition \**ʔi*; an indefinite one is bare. Other roles have prepositions: \**la* "to, at", \**bo* "from", \**dư* "with". The possessor follows the noun: \**ʔưlu hagơ* "the man's fire".
+Nouns have no case endings and no number. A definite object is marked with the preposition \**on*; an indefinite one is bare. Other roles have prepositions: \**am* "to, at", \**bim* "from", \**un* "with". The possessor follows the noun: \**ranwɔ̃ kin* "the man's fire".
 
 ### Verbs
 
@@ -75,138 +78,138 @@ The verb comes first in the clause, and its prefixes stand in a fixed order:
 
 | Slot | Forms |
 |---|---|
-| Negation | \**pa-* |
-| Tense | none (present), \**gơ-* (past), \**mư-* (future) |
-| Subject | \**nư-* (I), \**ko-* (you), none (he, she, it), \**ta-* (we, with you), \**mơ-* (we, without you), \**kư-* (you all), \**si-* (they); logophoric \**yơ-* (sg), \**yư-* (pl), \**wơ-* (the reported listener) |
+| Negation | \**ta-* |
+| Tense | none (present), \**ru-* (past), \**gu-* (future) |
+| Subject | \**ro-* (I), \**ho-* (you), none (he, she, it), \**wu-* (we, with you), \**ɗu-* (we, without you), \**di-* (you all), \**hu-* (they); logophoric \**hã-* (sg), \**wã-* (pl), \**no-* (the reported listener) |
 | Root | |
 
-So \**gơ-nư-gưm* "I ate", \**pa-mư-si-dưŋ* "they will not come".
+So \**ru-ro-ɔ̃wi* "I ate", \**ta-gu-hu-sɔmhomkan* "they will not come".
 
-**Reported speech.** Verbs of saying, thinking, hearing and dreaming take a clause introduced by \**ka* "that". Inside that clause, the person whose words or thoughts are reported is referred to with a **logophoric** pronoun or prefix, never with the ordinary 3rd person:
-- \**Gơ-ʔuŋ hagơ ka mư-yơ-dưŋ* "The man said that he (himself) would come."
-- \**Gơ-ʔuŋ hagơ ka mư-dưŋ ʔe* "The man said that he (someone else) would come."
+**Reported speech.** Verbs of saying, thinking, hearing and dreaming take a clause introduced by \**sin* "that". Inside that clause, the person whose words or thoughts are reported is referred to with a **logophoric** pronoun or prefix, never with the ordinary 3rd person:
+- \**Ru-pu kin sin gu-hã-sɔmhomkan* "The man said that he (himself) would come."
+- \**Ru-pu kin sin gu-sɔmhomkan ɛ* "The man said that he (someone else) would come."
 
-A second logophoric form, \**wơ-*, points to the person who was being spoken to in the reported speech. Few languages in the world have a logophor for the listener; Proto-78 needed one, because every order and every request had to be passed on indirectly.
+A second logophoric form, \**no-*, points to the person who was being spoken to in the reported speech. Few languages in the world have a logophor for the listener; Proto-78 needed one, because every order and every request had to be passed on indirectly.
 
 ### Pronouns
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**nưŋ* | \**taŋ* (with you), \**mơŋ* (without you) |
-| 2nd | \**kom* | \**kưm* |
-| 3rd | \**ʔe* | \**sim* |
-| Logophoric: reported speaker | \**yơŋ* | \**yưŋ* |
-| Logophoric: reported listener | \**wơŋ* | |
+| 1st | \**ron* | \**wun* (with you), \**ɗun* (without you) |
+| 2nd | \**hon* | \**din* |
+| 3rd | \**ɛ* | \**hun* |
+| Logophoric: reported speaker | \**hãn* | \**wãn* |
+| Logophoric: reported listener | \**non* | |
 
 ### Word order
 
-Verb, subject, object, then other phrases: \**gơ-gơsi hagơ ʔi bơsư* "PST-hunt man ACC pig", "the man hunted the pig". The subject is often left out when the prefix makes it clear. Adjectives and possessors follow the noun, and prepositions precede it.
+Verb, subject, object, then other phrases: \**ru-ɔmlɛmlun kin on mɔ* "PST-hunt man ACC pig", "the man hunted the pig". The subject is often left out when the prefix makes it clear. Adjectives and possessors follow the noun, and prepositions precede it.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Gơ-ʔuŋ hagơ ka mư-yơ-dưŋ.* | PST-say man that FUT-LOG-come | The man said that he (himself) would come. |
-| \**Gơ-ʔuŋ mưni la ʔuyơ ka mư-wơ-pơ la sưnơ.* | PST-say woman to child that FUT-ADDR-go to river | The woman told the child to go to the river. (Literally "that he, the one told, would go".) |
-| \**Gơ-sưbơ dobư ka gơ-yơ-dơʔi ʔi sưŋ.* | PST-dream father that PST-LOG-see ACC ghost | Father dreamed that he saw a ghost. |
-| \**Pa-gơ-nư-gưm ʔi bơsư.* | NEG-PST-1SG-eat ACC pig | I didn't eat the pig. |
+| \**Ru-pu kin sin gu-hã-sɔmhomkan.* | PST-say man that FUT-LOG-come | The man said that he (himself) would come. |
+| \**Ru-pu hokɔ̃ am ñũ sin gu-no-bum am kɛ.* | PST-say woman to child that FUT-ADDR-go to river | The woman told the child to go to the river. (Literally "that he, the one told, would go".) |
+| \**Ru-kabom ri sin ru-hã-pɛñu on tɔ.* | PST-dream father that PST-LOG-see ACC ghost | Father dreamed that he saw a ghost. |
+| \**Ta-ru-ro-ɔ̃wi on mɔ.* | NEG-PST-1SG-eat ACC pig | I didn't eat the pig. |
 
 ### Speech and use
 
-- **No one quotes.** Even a child repeating a parent's words to a sibling says "Mother said that you (the one told) should come", never "Mother said: 'Come!'". Mimicking another person's "I" is called "carrying a voice", \**dư lơŋ*. Said of the living it is mockery; said of the dead it calls them, because the dead speak only through someone's mouth.
-- **Mediums.** The one exception is the \**hơdư*, a medium through whom ghosts speak at night rites. In trance the medium uses direct speech and the ghost's own "I". When the rite ends, the medium's first words are the formula \**Gơ-ʔuŋ yơŋ* "LOG said", returning the voice to its owner.
-- **Messages.** Long messages are carried from camp to camp in logophoric form, and a good messenger is one who keeps every \**yơ-* and \**wơ-* in place, so that no one can say whose words were whose.
-- **Greeting.** \**Gơ-ko-dưŋ?* "Have you come?" is answered \**Gơ-nư-dưŋ* "I have come". Leaving, one says \**Mư-nư-pơ* "I will go", and the host answers with the listener-logophor, \**Gơ-ʔuŋ ka mư-wơ-pơ* "it was said that you would go", which counts as permission.
+- **No one quotes.** Even a child repeating a parent's words to a sibling says "Mother said that you (the one told) should come", never "Mother said: 'Come!'". Mimicking another person's "I" is called "carrying a voice", \**un umhã*. Said of the living it is mockery; said of the dead it calls them, because the dead speak only through someone's mouth.
+- **Mediums.** The one exception is the \**kɛkɛ̃n*, a medium through whom ghosts speak at night rites. In trance the medium uses direct speech and the ghost's own "I". When the rite ends, the medium's first words are the formula \**Ru-pu hãn* "LOG said", returning the voice to its owner.
+- **Messages.** Long messages are carried from camp to camp in logophoric form, and a good messenger is one who keeps every \**hã-* and \**no-* in place, so that no one can say whose words were whose.
+- **Greeting.** \**Ru-ho-sɔmhomkan?* "Have you come?" is answered \**Ru-ro-sɔmhomkan* "I have come". Leaving, one says \**Gu-ro-bum* "I will go", and the host answers with the listener-logophor, \**Ru-pu sin gu-no-bum* "it was said that you would go", which counts as permission.
 - **Kinship** is of the Sudanese type, the most descriptive known: father's brother, mother's brother, father's sister and mother's sister each have their own word, and so do their children.
 
 ### Vocabulary
 
-The vocabulary is that of hill foragers who burned the undergrowth in the dry season. Its word for burning off undergrowth, \**haʔo*, is shared with its southwestern neighbour, Family 103.
+The vocabulary is that of hill foragers who burned the undergrowth in the dry season. Its word for burning off undergrowth, \**hãku*, is shared with its southwestern neighbour, Family 103.
 
-**Colours.** Three terms: \**gưmơ* (dark; also "night"), \**pưsư* (grey-pale; also "smoke") and \**dưŋa* (red; also "blood").
+**Colours.** Three terms: \**uliya* (dark; also "night"), \**bã* (grey-pale; also "smoke") and \**ɗũn* (red; also "blood").
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**tơba* | person | |
-| \**hagơ* | man | |
-| \**mưni* | woman | |
-| \**ʔuyơ* | child | |
-| \**dobư* | father | |
-| \**yalơ* | mother | |
-| \**kưsa* | sibling | |
-| \**ʔogơ* | grandparent | |
-| \**lưbo* | spouse | |
-| \**pơsi* | in-law | |
-| \**sưŋ* | ghost | |
-| \**hơdư* | medium | |
-| \**bơkơ* | head | |
-| \**mưdi* | eye | |
-| \**tưla* | ear | related to \**tưlơ* "hear" |
-| \**ʔơpa* | mouth | |
-| \**lơŋ* | voice | |
-| \**gưsư* | hand | |
-| \**daŋo* | foot | |
-| \**yabư* | bone | |
-| \**dưŋa* | blood; red | |
-| \**ŋưpo* | heart | |
-| \**wưsơ* | hair | |
-| \**gơla* | tree | |
-| \**tưgơ* | forest | |
-| \**lơsi* | leaf | |
-| \**wưbơ* | vine | |
-| \**sơdi* | palm | |
-| \**dơmu* | tuber | |
-| \**mơpi* | fruit | |
-| \**ʔơli* | water | |
-| \**sưnơ* | river | |
-| \**bưya* | rain; the wet season | |
-| \**paʔơ* | the dry season | |
-| \**ʔưlu* | fire | |
-| \**pưsư* | smoke; grey | |
-| \**dơko* | ash | |
-| \**kưŋa* | stone | |
-| \**mơsa* | earth | |
-| \**tơŋư* | hill | |
-| \**hưdo* | sun | |
-| \**lơgư* | the great moon; a month | |
-| \**tơtư* | the small moon | |
-| \**bưsi* | star | |
-| \**gưmơ* | night; dark | |
-| \**saŋ* | day | |
-| \**bơsư* | pig | |
-| \**tưyo* | bird | |
-| \**gơʔa* | fish | |
-| \**lưpơ* | snake | |
-| \**ʔuŋ* | say | |
-| \**mơdư* | think | |
-| \**tưlơ* | hear | |
-| \**dơʔi* | see | |
-| \**sưbơ* | dream | |
-| \**wơka* | know | |
-| \**lưgư* | lie, deceive | |
-| \**pơ* | go | |
-| \**dưŋ* | come | |
-| \**gưm* | eat | |
-| \**sơʔu* | drink | |
-| \**bơʔơ* | give | |
-| \**kưyơ* | take | |
-| \**dơbo* | make | |
-| \**ŋơʔ* | sleep | |
-| \**pưʔa* | die | |
-| \**gơsi* | hunt | |
-| \**haʔo* | burn off undergrowth | |
-| \**ʔơna* | one | |
-| \**tưbu* | two | |
-| \**tơʔo* | three | |
+| \**rɔnnon* | person | |
+| \**kin* | man | |
+| \**hokɔ̃* | woman | |
+| \**ñũ* | child | |
+| \**ri* | father | |
+| \**dobĩ* | mother | |
+| \**goli* | sibling | |
+| \**lulimbum* | grandparent | |
+| \**pɛnba* | spouse | |
+| \**imrim* | in-law | |
+| \**tɔ* | ghost | |
+| \**kɛkɛ̃n* | medium | |
+| \**rɛlɔm* | head | |
+| \**ɗɛ̃m* | eye | |
+| \**rabika* | ear | related to \**rabi* "hear" |
+| \**rɛbon* | mouth | |
+| \**umhã* | voice | |
+| \**ɗɔn* | hand | |
+| \**rum* | foot | |
+| \**ɗĩm* | bone | |
+| \**ɗũn* | blood; red | |
+| \**lũñɔñɔ* | heart | |
+| \**mɔmɛku* | hair | |
+| \**bomsɛm* | tree | |
+| \**lĩ* | forest | |
+| \**ɓuyĩɓɔ* | leaf | |
+| \**lɔɓo* | vine | |
+| \**ɓɛn* | palm | |
+| \**yomɓo* | tuber | |
+| \**wam* | fruit | |
+| \**miñu* | water | |
+| \**kɛ* | river | |
+| \**ni* | rain; the wet season | |
+| \**humga* | the dry season | |
+| \**ranwɔ̃* | fire | |
+| \**bã* | smoke; grey | |
+| \**bogã* | ash | |
+| \**miwɛn* | stone | |
+| \**mɛ̃di* | earth | |
+| \**yinnom* | hill | |
+| \**gɔbi* | sun | |
+| \**bũnla* | the great moon; a month | |
+| \**boɗanɗĩ* | the small moon | |
+| \**owɛ̃* | star | |
+| \**uliya* | night; dark | |
+| \**an* | day | |
+| \**mɔ* | pig | |
+| \**pa* | bird | |
+| \**yuhũ* | fish | |
+| \**kĩm* | snake | |
+| \**pu* | say | |
+| \**dɔ̃mhɔ* | think | |
+| \**rabi* | hear | |
+| \**pɛñu* | see | |
+| \**kabom* | dream | |
+| \**unɛ̃n* | know | |
+| \**tanla* | lie, deceive | |
+| \**bum* | go | |
+| \**sɔmhomkan* | come | |
+| \**ɔ̃wi* | eat | |
+| \**dɔ̃mwi* | drink | |
+| \**nan* | give | |
+| \**bomɗu* | take | |
+| \**ɛpũ* | make | |
+| \**ili* | sleep | |
+| \**bĩ* | die | |
+| \**ɔmlɛmlun* | hunt | |
+| \**hãku* | burn off undergrowth | |
+| \**ũmhi* | one | |
+| \**pɔnɔ̃* | two | |
+| \**bɔm* | three | |
 
 **Loans.** All entered the daughters, after the great families reached the north.
-- **From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]**, into Branch 78.1: *tasusu* (sea) from \**tahlusu*, and *ʔupe* (net) from \**ʼupe*.
+- **From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]**, into Branch 78.1: *talusu* (sea) from \**tahlusu*, and *upɛ* (net) from \**ʼupe*, its *e* opened because the family has no closed one.
 - **From [[langfam-434n-1542e|Family 3]]**, into Branch 78.1: *kipi* (dog) from \**kipi*.
-- **From [[langfam-366s-1352e|Family 12]]**, into Branch 78.2: *doyi* (god) from \**ḍôy*. The final *y* could not close a syllable and gained a vowel.
+- **From [[langfam-366s-1352e|Family 12]]**, into Branch 78.2: *ɗoyi* (god) from \**ḍôy*. The retroflex *ḍ* was heard as the implosive, and the tone was lost. The final *y* could not close a syllable and gained a vowel.
 
 ### In the daughters
 
 - **Branch 78.1** (about 730,000 speakers, in rainforest around 7°N 146°E, foragers, bordering the Nahkhē and Family 3) keeps the logophoric pronouns and the ban on quotation in full. Its contact with the Nahkhē, who quote freely, gave rise to a well-known joke type: the Nahkhē who "carries a voice" and is followed home by a ghost.
-- **Branch 78.2** (about 240,000, around 5°N 145°E at about 750 m, foragers) lost the listener logophor. A small outlying dialect, 78.2.2, with about 175 speakers far to the west around 5°N 144°E, still has it.
+- **Branch 78.2** (about 240,000, around 5°N 145°E at about 750 m, foragers) lost the listener logophor, and turned the implosives *ɓ* and *ɗ* into *w* and *l*. A small outlying dialect, 78.2.2, with about 175 speakers far to the west around 5°N 144°E, still has it.
 - **Branch 78.3** (about 100 speakers, around 8°N 144°E) is nearly gone. Its speakers use Family 3's language in daily life and have taken direct quotation from it; the elders object, saying the young "all speak with borrowed mouths".
 - **Branch 78.4** has four speakers, around 7°N 145°E, all of one family. Scholars know it mostly from the songs and medium rites the family still performs, which make it the last branch where ghosts speak in the old direct form at every rite.

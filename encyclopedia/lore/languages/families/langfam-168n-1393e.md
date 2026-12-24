@@ -31,61 +31,79 @@ This language has no relatives, and fewer than 300 people still speak it. Its an
 |---|---|
 | Spoken | Pre-235 a few centuries ago; the language is a survivor of 9,000 years or more, first recorded around 17°N 139°E |
 | Homeland | cool, very wet mountain rainforest in the east–west range around 16–17°N, up to about 2,000 m; foraging and small forest gardens |
-| Typology | agglutinative and suffixing; tripartite; subject–object–verb |
+| Typology | agglutinative and suffixing; tripartite; subject–object–verb; tonal, with ejective consonants |
 | Signature | a fourth person, for the dead and for the absent |
 | Neighbours then | unknown; today the farmers of [[langfam-434n-1542e|Family 3]] and [[langfam-434n-1217e|Family 18]] |
 
 ### Sounds
 
-Fifteen consonants: *p t k*, *b d g*, *þ* (as in *thin*) and *ð* (as in *this*), *s h*, *m n*, *l r*, *w*. Five vowels, *a e i o u*. Syllables are a vowel with or without a consonant before it, and every word ends in a vowel.
+**Consonants.** Thirty-one, a large set. Most of them come in threes: plain, voiced, and **ejective**. An ejective, written with *'*, is made with the breath held and the throat closed, so that the stop bursts out with a sharp pop.
+
+| | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
+|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t*, \**ts* | \**č* | \**k* | \**q* | |
+| Voiced stop | \**b* | \**d*, \**dz* | \**j* | \**g* | | |
+| Ejective | | \**t'*, \**ts'* | \**č'* | \**k'* | \**q'* | |
+| Voiceless fricative | | \**s* | \**š* | \**x* | \**χ* | \**h* |
+| Voiced fricative | | \**z* | | \**ɣ* | \**ʁ* | |
+| Nasal | \**m* | \**n* | | | | |
+| Approximant | \**w* | \**l*, \**r* | \**y* | | | |
+
+*č*, *j* and *š* are the sounds of *church*, *judge* and *ship*. *x* is the *ch* of *loch* and *ɣ* the same with voice. *q*, *χ* and *ʁ* are made further back, at the uvula; *ʁ* is close to the French *r*. There is no ejective *p*, the hardest of the ejectives to hear, and it is missing from many Earth languages that have the others.
+
+**Vowels.** Six: *i e a o u* and *ə*, the weak vowel at the start of *about*. Next to *q*, *χ* and *ʁ* they are all pulled back and lowered.
+
+**Tones.** Every syllable is high (*á*), low (*à*), rising (*ǎ*) or falling (*â*). Two high tones cannot stand side by side when an ending is added: the second drops to low. The fourth-person ending is high in \**χòm-qúm* "speared", but in \**tém-qúm* "saw" it is said [témqùm]. Many Bantu languages have the same rule.
+
+**Syllables** are a vowel, with or without one consonant before it, and may close only in *m* or *n*: \**dánhú* "cloud", \**lǎn* "rain", \**hînpə̀* "go".
 
 ### Grammar
 
-**Tripartite case.** Each of the three main roles has its own form: the subject of an intransitive verb has no ending, the subject of a transitive verb takes \**-þe*, and the object takes \**-na*. Few languages on Earth mark all three apart. Order is subject, object, verb.
+**Tripartite case.** Each of the three main roles has its own form: the subject of an intransitive verb has no ending, the subject of a transitive verb takes \**-ɣèm*, and the object takes \**-tsì*. Few languages on Earth mark all three apart. Order is subject, object, verb.
 
-**The fourth person.** Verbs and pronouns distinguish four persons: \**uþa* (I), \**ge* (you), \**ase* (he, she: someone present or near), and \**ðo* (someone absent or dead). The verb agrees: \**-ri* for the third person, \**-ðu* for the fourth. Anyone out of sight and earshot for more than a day passes into the fourth person, and so do all the dead.
+**The fourth person.** Verbs and pronouns distinguish four persons: \**wò* (I), \**qîm* (you), \**lì* (he, she: someone present or near), and \**kòm* (someone absent or dead). The verb agrees: \**-xì* for the third person, \**-qúm* for the fourth. Anyone out of sight and earshot for more than a day passes into the fourth person, and so do all the dead.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ase-þe peþa-na ladu-ri.* | 3-AGENT pig-OBJ spear-3 | He (here) speared a pig. |
-| \**Ðo-þe peþa-na ladu-ðu.* | 4-AGENT pig-OBJ spear-4 | He (gone, or dead) speared a pig. |
+| \**Lì-ɣèm kì-tsì χòm-xì.* | 3-AGENT pig-OBJ spear-3 | He (here) speared a pig. |
+| \**Kòm-ɣèm kì-tsì χòm-qúm.* | 4-AGENT pig-OBJ spear-4 | He (gone, or dead) speared a pig. |
 
 ### Speech and use
 
-To speak of an absent person in the third person is to pull them back before their time, and of a dead person, to call the ghost. When a traveller returns after a long absence, the household greets them with \**Ase-ri!* "he is third again!", and only then speaks to them; until that word, they are treated as a returning ghost and not touched.
+To speak of an absent person in the third person is to pull them back before their time, and of a dead person, to call the ghost. When a traveller returns after a long absence, the household greets them with \**Lì-xì!* "he is third again!", and only then speaks to them; until that word, they are treated as a returning ghost and not touched.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**uþa* | I |
-| \**ge* | you |
-| \**ase* | he, she (present) |
-| \**ðo* | he, she (absent or dead) |
-| \**ðawe* | ghost |
-| \**þina* | person |
-| \**peþa* | pig |
-| \**ladu* | spear |
-| \**gaho* | mountain |
-| \**mire* | cloud, mist |
-| \**suþo* | rain |
-| \**oka* | forest |
-| \**dena* | fire |
-| \**haðo* | sun; day |
-| \**Muli* | the great moon; a month |
-| \**Weða* | the small moon |
-| \**boru* | head |
-| \**kalo* | hand |
-| \**weþi* | blood |
-| \**nuða* | go |
-| \**sake* | eat |
-| \**ruþa* | see |
-| \**hile* | die |
-| \**ina* | one |
-| \**deþo* | two |
+| \**wò* | I |
+| \**qîm* | you |
+| \**lì* | he, she (present) |
+| \**kòm* | he, she (absent or dead) |
+| \**hîtə̂* | ghost |
+| \**mǐ* | person |
+| \**kì* | pig |
+| \**χòm* | spear |
+| \**t'ù* | mountain |
+| \**dánhú* | cloud, mist |
+| \**lǎn* | rain |
+| \**tî* | forest |
+| \**χǐ* | fire |
+| \**dzí* | sun; day |
+| \**Zə́mǔ* | the great moon; a month |
+| \**Ǎšə̀* | the small moon |
+| \**χə́* | head |
+| \**jûm* | hand |
+| \**xîkǎn* | blood |
+| \**hînpə̀* | go |
+| \**xèn* | eat |
+| \**tém* | see |
+| \**č'ô* | die |
+| \**gèyǔ* | one |
+| \**dzàqǐ* | two |
 
 ### Today
 
-About 265 people speak the language, almost all of them old, in a few households scattered across about 11,000 km² of the eastern part of the range, around 16°N 142°E, far from where it was first recorded. All are bilingual, and most use a Family 3 or Family 18 language at home. No children are learning it. Among its last speakers, the fourth person has become a grim joke: they speak of the language itself with \**-ðu*.
+About 265 people speak the language, almost all of them old, in a few households scattered across about 11,000 km² of the eastern part of the range, around 16°N 142°E, far from where it was first recorded. All are bilingual, and most use a Family 3 or Family 18 language at home. No children are learning it. Among its last speakers, the fourth person has become a grim joke: they speak of the language itself with \**-qúm*.

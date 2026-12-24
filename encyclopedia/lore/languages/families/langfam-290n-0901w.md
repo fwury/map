@@ -145,7 +145,7 @@ The family counts in tens, and it has separate words for very large numbers. Fol
 
 | | | | | |
 |---|---|---|---|---|
-| 1 \**hīla* | 2 \**dova* | 3 \**sēre* | 4 \**gūla* | 5 \**vōre* |
+| 1 \**hīla* | 2 \**nēdi* | 3 \**hāmo* | 4 \**gūla* | 5 \**vōre* |
 | 6 \**ilþa* | 7 \**kūda* | 8 \**nēva* | 9 \**þōla* | 10 \**ēlas* |
 
 | Value | Word | Notes |
@@ -169,7 +169,7 @@ Subject, object, verb. Possessors, adjectives and relative clauses come before t
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Gōðura hûna-ðo gērol-ka-þi ‖* | elder house-ACC grow-PFV-SEEN ‖ | The elder grew the house (I saw it). |
-| \**Vēlan-si gūnar alūn-ka-gōðu ‖* | city-LOC war come-PFV-ELDER ‖ | War came to the city (an elder saw it). |
+| \**Vēlan-si kēþur alūn-ka-gōðu ‖* | city-LOC war come-PFV-ELDER ‖ | War came to the city (an elder saw it). |
 | \**Alūn-ka-ðe ‖ dōra-ðo vōs-ka-ðe ‖* | come-PFV-1SG ‖ stone-ACC see-PFV-1SG ‖ | I came. Later, I saw the stone. |
 | \**Alūn-ka-ðe dōra-ðo vōs-ka-ðe ‖* | come-PFV-1SG stone-ACC see-PFV-1SG ‖ | When I came, I saw the stone. |
 | \**Hōlvan sêl-ne ‖‖* | mountain stand.ENDURING-IPFV ‖‖ | The mountain stands, and will stand. (End of topic.) |
@@ -180,7 +180,7 @@ Subject, object, verb. Possessors, adjectives and relative clauses come before t
 - **Long turns.** A turn ran for minutes. A speaker kept it through every clause pause and gave it up only at a topic pause. Speaking into a clause pause was the worst discourtesy in the language: it meant the speaker's thought was not worth waiting for. Listeners showed attention with a low, closed-mouth hum during the pauses, never with words.
 - **The etiquette of slowness.** A quick answer was an insult, because it showed the question had not been weighed. A proverb says "a quick word is a light stone". A request was answered at the earliest after one topic pause, and a serious one on another day. Talkhē meeting short-lived peoples found their speech "a rattle of pebbles". The other side, in turn, took the Talkhē's clause pauses for the end of their turn and interrupted, and the misunderstanding is still a stock theme in stories on both sides.
 - **Witness and its loss.** Claiming an elder's witness falsely was a serious wrong, since the elder could be asked. When an elder died, their kin recited the events that only that elder had seen, with the elder-witnessed suffix, for the last time. Afterwards the same events took the tradition suffix. A Talkhē saying for a death is "the world became hearsay".
-- **Address by centuries.** Elders were addressed by the number of centuries they had lived, with \**gōran* (hundred): \**sēre-gōran*, "three-hundred", for the very oldest. Calling an elder by a smaller number than their due was a slight, and calling someone young by a large one was mockery.
+- **Address by centuries.** Elders were addressed by the number of centuries they had lived, with \**gōran* (hundred): \**hāmo-gōran*, "three-hundred", for the very oldest. Calling an elder by a smaller number than their due was a slight, and calling someone young by a large one was mockery.
 - **Greeting.** The usual greeting asked after the mineral skin: "is your stone whole?". The answer was a topic pause followed by "it endures", in the enduring aspect.
 
 ### Vocabulary
@@ -200,7 +200,7 @@ The vocabulary is that of stone-tenders, quarriers and small farmers and herders
 | \**haldi* | sister | |
 | \**tavōs* | uncle (either side) | |
 | \**ēmila* | aunt (either side) | |
-| \**doval* | cousin | "Second ones", from \**dova*, two |
+| \**nēdil* | cousin | "Second ones", from \**nēdi*, two |
 | \**ilmeri* | spouse | |
 | \**hūra* | head | |
 | \**vīla* | eye | |
@@ -255,7 +255,7 @@ The vocabulary is that of stone-tenders, quarriers and small farmers and herders
 | \**dalan* | field | |
 | \**hûna* | house (grown from living stone) | |
 | \**vēlan* | city (grown) | |
-| \**gūnar* | war | |
+| \**kēþur* | war | |
 | \**ān-* | be | |
 | \**vōs-* | see | |
 | \**ōr-* | hear | |
@@ -394,7 +394,7 @@ Every other sound, all three vowel lengths and the pauses are kept.
 | \**dōmi* | *dōmi* | father |
 | \**ēnu* | *ēnu* | mother |
 | \**tavōs* | *tawōs* | uncle |
-| \**doval* | *doval* | cousin |
+| \**nēdil* | *nēdil* | cousin |
 | \**būdan* | *pūdan* | foot |
 | \**darīva* | *darīva* | hand |
 | \**dōra* | *dōra* | stone |

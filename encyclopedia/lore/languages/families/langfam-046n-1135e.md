@@ -46,7 +46,7 @@ Branches split where the family's speakers lost touch for 1,000–1,500 years: a
 
 ## The proto-language
 
-The ancestor of the Gulikhē languages is known by reconstruction. Gulikhē live about as long as humans, so their speech has changed at an ordinary pace, and after 6,800 years the outlying branches differ deeply. But the homeland branch holds nearly all the speakers and has kept most of the old sound system, so the reconstruction is fairly secure. Reconstructed forms are marked with an asterisk.
+The ancestor of the Gulikhē languages is known by reconstruction. Gulikhē live about as long as humans, so their speech has changed at an ordinary pace, and after 6,800 years the outlying branches differ deeply. But the homeland branch, which holds nearly all the speakers, has kept the vowel lengths and the hot consonants, and the branches that lost those have kept the short vowels that the homeland lost. Between them the reconstruction is fairly secure. Reconstructed forms are marked with an asterisk.
 
 | | |
 |---|---|
@@ -332,7 +332,7 @@ There are five basic colours: white, black, red, yellow and green. Blue belongs 
 
 ### In the daughters
 
-- **Branch 9.1** (about 84 million speakers, around the homeland) keeps all three vowel lengths, the hot consonants and the hot register. Its lengthened verbs have spread from aspect into narrative: a story is told in lengthened forms throughout. The human languages around it took long vowels and slow tempo from it, which is the core of the equatorial language area.
+- **Branch 9.1** (about 84 million speakers, around the homeland) keeps all three vowel lengths, the hot consonants and the hot register, but it has dropped most of its short vowels, so its words are full of clusters and nasal vowels: \**muka* (eat) is *mxa*, \**yaana* (woman) is *yãã*. Its lengthened verbs have spread from aspect into narrative: a story is told in lengthened forms throughout. The human languages around it took long vowels and slow tempo from it, which is the core of the equatorial language area.
 - **Branch 9.2** (about 4.8 million, around 2°N 92°E) lives in marsh and thornscrub and farms by irrigation. Overlong vowels merged with long ones. To keep the aspect, the lengthened verb became a doubled one: *muka* "eat", *mumuka* "keep eating". It took its irrigation words from neighbouring human languages.
 - **Branches 9.3, 9.8 and 9.9** (about 300,000 together, in upland dry forest between 2° and 11°N, 93–98°E) live in cooler hills. In everyday speech the hot consonants merged with the plain ones, so the hot register is now a matter of the breath alone, and the hot words survive only in oaths.
 - **Branches 9.5 and 9.6** (about 60,000 and 46,000, in desert and thornscrub around 8°S 112–119°E) left the marshes. The words for still water moved to wells and cisterns: *ngoolu* (pool) now means "well". Their elders speak to the dead over the well-water.
@@ -340,9 +340,9 @@ There are five basic colours: white, black, red, yellow and green. Blue belongs 
 
 ## The branches
 
-Family 9 is about 6,800 years old, about as old as Indo-European, and as old as some of the deeper splits within Afroasiatic. Its branches differ as much as that suggests. The homeland branch still sounds much like the proto-language, slow and open-voweled, with its hot consonants. The western branch, 9.2, has tones, closed syllables, verbs that begin with the subject and the negative, and a new word for "river". Distant branches share perhaps a quarter to a third of their basic words, and the relationship shows mainly in regular correspondences, the pronouns, the counting in eights and the hot words.
+Family 9 is about 6,800 years old, about as old as Indo-European, and as old as some of the deeper splits within Afroasiatic. Its branches differ as much as that suggests. The homeland branch still has the slow long vowels and the hot consonants, but between them its words have shrunk to clusters such as *čta* and nasal vowels such as *nũũ*. The western branch, 9.2, has tones, closed syllables, verbs that begin with the subject and the negative, and a new word for "river". Distant branches share perhaps a quarter to a third of their basic words, and the relationship shows mainly in regular correspondences, the pronouns, the counting in eights and the hot words.
 
-**Does the slow metabolism slow the language?** Scholars think not, or only a little. Gulikhē live as long as humans and have children at about the same age, and languages change from one generation of learners to the next, not by the clock of the body. What the slow, even tempo does is protect the vowels: Gulikhē speech does not swallow unstressed syllables the way fast human speech does, and the three lengths stayed audible in the homeland for nearly seven thousand years. So 9.1 changed less than a human language of the same age would. But the branches that left the marshes, for dry country, hills and neighbours who spoke fast, changed at an ordinary human pace.
+**Does the slow metabolism slow the language?** Scholars think not, or only a little. Gulikhē live as long as humans and have children at about the same age, and languages change from one generation of learners to the next, not by the clock of the body. What the slow tempo does is protect the **long** vowels: they are given all the time they need, and the three lengths stayed audible in the homeland for nearly seven thousand years. The short vowels paid for it. The more time speakers of 9.1 gave to the long vowels, the less they left for the short ones beside them, until most of those were whispered and then lost. So the grammar of 9.1, which rests on length, changed less than that of a human language of the same age would, while its short words changed as much as any. The branches that left the marshes, for dry country, hills and neighbours who spoke fast, changed at an ordinary human pace in both.
 
 **Subgrouping.** Four groups, by geography and shared changes:
 
@@ -361,7 +361,7 @@ Proto-9 (about 6,800 years ago, 5°N 114°E)
 │   ├── 9.4 (16°N 102°E)
 │   ├── 9.7 (14°N 107°E)
 │   └── 9.10 (15°N 104°E)
-└── 9.1 (Proto-9.1 about 4,300 years ago; the homeland)
+└── 9.1 (Proto-9.1 about 4,300 years ago; the homeland): short vowels lost beside the beat
 ```
 
 ### Comparing the branches
@@ -371,49 +371,50 @@ All forms are generated by the ordered sound changes in `planning/conlang/sound-
 | Meaning | Proto-9 | 9.1 | 9.2 |
 |---|---|---|---|
 | person, a Gulikhē | \**tuuhe* | *tuue* | *tûu* |
-| man | \**teewo* | *teewu* | *tiawo* |
-| woman | \**yaana* | *yaana* | *yaana* |
-| child | \**wiinu* | *wiinu* | *wîin* |
-| elder | \**ʼuuuye* | *ṵuuyi* | *ûuy* |
-| eye | \**niiye* | *niiyi* | *nîi* |
+| man | \**teewo* | *teew* | *tiawo* |
+| woman | \**yaana* | *yãã* | *yaana* |
+| child | \**wiinu* | *wĩĩ* | *wîin* |
+| elder | \**ʼuuuye* | *ṵuuy* | *ûuy* |
+| eye | \**niiye* | *niiy* | *nîi* |
 | mouth | \**poohi* | *pooi* | *pûa* |
-| blood | \**ṣemi* | *ṣemi* | *sémi* |
-| water | \**saawe* | *saawi* | *sâaw* |
-| still water as a power | \**ṣaawe* | *ṣaawi* | *sáaw* |
-| pool | \**ngoolu* | *ngoolu* | *nûal* |
-| river | \**kalawa* | *kalawa* | *koko* (loan; *kalawa*) |
-| rain | \**ʼupo* | *ʼufu* | *upo* |
-| fish | \**hiiko* | *hiiku* | *hiiko* |
-| bird | \**tiiwi* | *tsiiwi* | *pèrí* (loan; *tîiw*) |
-| fire | \**ḥewa* | *ḥewa* | *héwa* |
+| blood | \**ṣemi* | *ṣmi* | *sémi* |
+| water | \**saawe* | *saaw* | *sâaw* |
+| still water as a power | \**ṣaawe* | *ṣaaw* | *sáaw* |
+| pool | \**ngoolu* | *ngool* | *nûal* |
+| river | \**kalawa* | *kalwa* | *koko* (loan; *kalawa*) |
+| rain | \**ʼupo* | *fo̰* | *upo* |
+| fish | \**hiiko* | *hiix* | *hiiko* |
+| bird | \**tiiwi* | *tsiiw* | *pèrí* (loan; *tîiw*) |
+| fire | \**ḥewa* | *ḥwa* | *héwa* |
 | stone | \**ke* | *če* | *ke* |
-| sun; day | \**taayi* | *taayi* | *tâay* |
-| house | \**taaku* | *taaku* | *tâak* |
-| see | \**kita* | *čita* | *kira* |
-| swear | \**ṣule* | *ṣuli* | *súle* |
-| sleep | \**ngoono* | *ngoonu* | *nuano* |
-| wait | \**hooome* | *hooomi* | *hûam* |
-| the dead | \**ḥoope* | *ḥoofi* | *húap* |
-| one | \**ʼimo* | *ʼimu* | *imo* |
+| sun; day | \**taayi* | *taay* | *tâay* |
+| house | \**taaku* | *taax* | *tâak* |
+| see | \**kita* | *čta* | *kira* |
+| swear | \**ṣule* | *ṣle* | *súle* |
+| sleep | \**ngoono* | *ngõõ* | *nuano* |
+| wait | \**hooome* | *hõõõ* | *hûam* |
+| the dead | \**ḥoope* | *ḥoof* | *húap* |
+| one | \**ʼimo* | *mo̰* | *imo* |
 
-In 9.1, *č* is the *ch* of *church*, *š* the *sh* of *ship*, and a tilde below a vowel (*ṵ*) marks creaky voice, a tight, crackling voice low in the throat. In 9.2, an acute accent marks a high tone (*á*), a grave a low tone (*à*), a circumflex a falling tone (*â*), and an unmarked vowel a mid tone. Doubled letters are long in both.
+In 9.1, *č* is the *ch* of *church*, *š* the *sh* of *ship*, *x* the *ch* of Scottish *loch*. A tilde below a vowel (*ṵ*) marks creaky voice, a tight, crackling voice low in the throat, and a tilde above (*ũũ*) a nasal vowel, as in French *bon*. In 9.2, an acute accent marks a high tone (*á*), a grave a low tone (*à*), a circumflex a falling tone (*â*), and an unmarked vowel a mid tone. Doubled letters are long in both.
 
 **Main correspondences.**
 
 | Proto-9 | 9.1 | 9.2 |
 |---|---|---|
 | \**t* | *t*; *ts* before *i* | *t*; *r* between vowels |
-| \**k* | *k*; *č* before *i, e* | *k* |
+| \**k* | *k*; *č* before *i, e*; *x* between vowels | *k* |
 | \**s* | *s*; *š* before *i* | *s* |
 | \**p* | *p*; *f* between vowels | *p* |
 | \**ng* | *ng* | *n* |
-| \**ʼ* at the start | *ʼ*; creaky voice before a long vowel | lost |
+| \**ʼ* at the start | creaky voice, on the vowel after it or, if that is lost, on the next | lost |
 | \**ʼ* between vowels | *ʼ* | lost, low tone on the next vowel |
 | \**ṣ ḷ ẉ ḥ* | *ṣ ḷ ẉ ḥ* | *s l w h*, high tone on the next vowel |
 | \**ee, oo* | *ee, oo* | *ia, ua* |
 | \**aaa* (overlong) | *aaa* | *aa* |
-| final short \**-e, -o* | *-i, -u* | *-e, -o* |
-| final short \**-i, -u, -e* after a long vowel | kept | lost, falling tone on the long vowel |
+| short vowel in the first of two short syllables | lost, leaving a cluster | kept |
+| final short vowel after a long vowel and a consonant | lost | \**-i, -u, -e* lost, falling tone on the long vowel; \**-a, -o* kept |
+| \**m n ng* before a lost final vowel | lost, nasal vowel | kept, as *m* or *n* |
 
 ### Branch 9.1
 
@@ -421,80 +422,119 @@ In 9.1, *č* is the *ch* of *church*, *š* the *sh* of *ship*, and a tilde below
 
 Proto-9.1 is the language of the marsh farmers who never left. Its six sub-branches stretch from 6°S to 15°N. The largest, 9.1.1 (45 million), is the speech of the delta and lily-sea peoples, including the court of the Coiled Throne.
 
-**Sound changes.** In order:
-1. ***s* became *š*** before *i*: \**sise* > *šisi* (reed), \**pisi* > *piši* (star).
-2. ***t* became *ts*** before *i*: \**tile* > *tsili* (ear), \**tiiwi* > *tsiiwi* (bird).
-3. ***k* became *č*** before *i* and *e*: \**kita* > *čita* (see), \**ke* > *če* (stone), \**keee* > *čeee* (an age).
-4. ***p* between vowels became *f***, a soft breath between the lips: \**lapu* > *lafu* (tree), \**ḥoope* > *ḥoofi* (the dead).
+**Sound changes.** In order (forms with an asterisk in this list are the stages in between):
+1. ***s* became *š*** before *i*: \**sipi* > *šfi* (bright feather), \**pisi* > *pši* (star).
+2. ***t* became *ts*** before *i*: \**tile* > *tsle* (ear), \**tiiwi* > *tsiiw* (bird).
+3. ***k* became *č*** before *i* and *e*: \**kita* > *čta* (see), \**ke* > *če* (stone), \**keee* > *čeee* (an age).
+4. **Between vowels *p* became *f* and *k* became *x***, a rasp at the back of the mouth: \**lapu* > *lfu* (tree), \**mekoo* > *mxoo* (marsh).
 5. ***h* between vowels was lost after a long vowel**, and the two vowels now meet: \**tuuhe* > *tuue* (person), \**poohi* > *pooi* (mouth).
-6. **A glottal stop before a long vowel at the start of a word became creaky voice** on the vowel: \**ʼuuuye* > *ṵuuyi* (elder), \**ʼoona* > *o̰ona* (clan), \**ʼii* > *ḭi* (I).
-7. **Short *e* and *o* after a consonant at the end of a longer word rose to *i* and *u***: \**saawe* > *saawi* (water), \**kaapo* > *kaafu* (head). This came after steps 1–3, so the new *i* does not change the consonant before it: *wasi* (live, from \**wase*), not *waši*.
+6. **A glottal stop at the start of a word became creaky voice** on the vowel: \**ʼuuuye* > *ṵuuy* (elder), \**ʼii* > *ḭi* (I). Where that vowel was lost by step 7, the creak moved on to the next one: \**ʼunu* > *nṵ* (marsh grain), \**ʼupo* > *fo̰* (rain). Before a short vowel that survived, the glottal stop itself is kept: *ʼelxa* (forest).
+7. **Short vowels away from the beat were lost.** The beat settled on the long vowel of a word, or on the last vowel if none was long, and the short vowels beside it were squeezed out:
+   - before the beat, which left two consonants together: \**muka* > *mxa* (eat), \**ṣule* > *ṣle* (swear);
+   - in the middle of a word of three syllables: \**kalawa* > *kalwa* (river), \**ʼeleka* > *ʼelxa* (forest);
+   - at the end, after a long vowel and a consonant: \**saawe* > *saaw* (water), \**taaku* > *taax* (house).
 
-Everything else stayed: the five vowels, the three lengths, the open syllables, the hot consonants and the hot register. Words now end mostly in *-i*, *-u* and *-a*, which gives 9.1 its sound.
+   A vowel next to a glottal stop was safe: \**kooʼa* and \**leleʼu* (taro and sago palm) are still *kooʼa* and *leleʼu*.
+8. **Nasal vowels.** Step 7 left *m*, *n* and *ng* at the end of many words. They were lost in turn, and the vowel took over their sound in the nose: \**nuumo* > \**nuum* > *nũũ* (heart), \**yaana* > *yãã* (woman). French *bon* and *vin* went the same way.
+9. *y* and *w* before another consonant at the start of a word became *i* and *u*: \**yoki* > *iči* (come), \**wase* > *use* (live). *w, l* and *y* after the first consonant stay as glides, as in *ḥwa* (fire).
 
-**Grammar.** 9.1 is still analytic, topic-first and subject–verb–object. Three things are new.
-- **The storyteller's length became grammar.** In the proto-language, lengthening a verb made it lasting, and storytellers stretched verbs further for effect. In 9.1 a story is told in lengthened verbs throughout: the long form became the mark of narration. Lasting action inside a story takes one more step, the overlong vowel, which was once only play. In conversation the plain verb with *tee* is the ordinary past.
+**Sounds.** The three lengths, the five vowels, the hot consonants and the hot register all stayed. The shape of the word did not. A proto word was a string of open syllables. A 9.1 word is a long vowel with a consonant or two around it, or a knot of consonants with one short vowel at the end. Nearly any two consonants may start a word: *pxu* (foot), *lxu* (give). No more than two may stand together. A word may end in *f, x, s, l, w, y, č* or *ḷ*, but not in a nasal.
+
+Nasal vowels are always long or overlong, since only long vowels stood before the lost endings. In \**ʼoona* > *õ̰õ* (clan) one vowel is both creaky and nasal. This kind of vowel is rare on Earth too, but Jalapa Mazatec in Mexico has it. *Õ̰õ* is the shortest solemn word in the language, and no other branch has anything like it.
+
+*Fo̰* was left meaning both "rain" and "frog" (\**ʼopo*), so a frog is now *mxoo fo̰*, "marsh frog". *Mo̰* is both "one" and "hear", but "one" always has a counting word after it.
+
+**Grammar.** 9.1 is still analytic, topic-first and subject–verb–object. Four things are new.
+- **Verbs have two shapes.** The lasting form of a verb was made by lengthening its first vowel, and long vowels draw the beat. So the plain form lost its first vowel, and the lasting form lost its last:
+
+| Proto-9 plain | 9.1 plain | Proto-9 lasting | 9.1 lasting | Meaning |
+|---|---|---|---|---|
+| \**muka* | *mxa* | \**muuka* | *muux* | eat |
+| \**kita* | *čta* | \**kiita* | *čiit* | see; watch |
+| \**luse* | *lse* | \**luuse* | *luus* | swim |
+| \**laku* | *lxu* | \**laaku* | *laax* | give |
+| \**teho* | *tho* | \**teeho* | *teeo* | take; take one by one |
+| \**ʼoso* | *so̰* | \**ʼooso* | *o̰os* | rest, be still |
+| \**ngoono* | *ngõõ* | \**ngooono* | *ngõõõ* | sleep |
+
+  The two vowels of the old root are now shared out between the two forms, and neither can be worked out from the other. A learner must know both, *mxa* and *muux*, for every such verb. Only verbs that already had a long vowel, like "sleep", still show the old rule of one step more.
+- **The storyteller's length became grammar.** In the proto-language storytellers stretched verbs for effect. In 9.1 a story is told in the long form throughout: it became the mark of narration. Lasting action inside a story takes one more step, the overlong vowel, which was once only play. In conversation the plain verb with *tee* is the ordinary past.
 - **Numeral classifiers.** Numbers now take a counting word after them, taken from nouns. The tribute rolls of the delta states, counted in eights and sixty-fours, are the oldest witnesses.
 
 | Classifier | From | Counts |
 |---|---|---|
-| *o̰ona* | clan | Gulikhē; a household |
-| *kaafu* | head | animals |
+| *õ̰õ* | clan | Gulikhē; a household |
+| *kaaf* | head | animals |
 | *če* | stone | round things: taro, eggs, pots |
-| *lafu* | tree | long things: canoes, posts, snakes |
+| *lfu* | tree | long things: canoes, posts, snakes |
 | *pii* | throat | humans |
 
-A Gulikhē counts people "by the clan", because a group is counted by its blood. Humans, who have no hot breath and no clan oaths, were once counted by heads, like animals. The courts later gave them their own classifier, *pii*, from \**ngaapi* "cool throat", which is polite, but still marks them as different.
+  A Gulikhē counts people "by the clan", because a group is counted by its blood. Humans, who have no hot breath and no clan oaths, were once counted by heads, like animals. The courts later gave them their own classifier, *pii*, from \**ngaapi* "cool throat", which is polite, but still marks them as different.
 
-- **The warm register.** Equatorial languages honour elders in grammar, and 9.1 does it with the heat organ. Speaking to an elder, a lord or a priest, a speaker heats only the pronoun "you" (*ẉoo* for *woo*) and the pronoun for the person spoken about (*ḷee* for *lee*), and leaves the rest cool. This is called **warm speech**. It is respectful, but it binds nothing, since only fully hot speech swears. Speakers in warm speech call themselves *o̰ona*, "the clan", and avoid *ḭi*, "I".
+- **The warm register.** Equatorial languages honour elders in grammar, and 9.1 does it with the heat organ. Speaking to an elder, a lord or a priest, a speaker heats only the pronoun "you" (*ẉoo* for *woo*) and the pronoun for the person spoken about (*ḷee* for *lee*), and leaves the rest cool. This is called **warm speech**. It is respectful, but it binds nothing, since only fully hot speech swears. Speakers in warm speech call themselves *õ̰õ*, "the clan", and avoid *ḭi*, "I".
 
 | Proto-9.1 | Gloss | Translation |
 |---|---|---|
-| *Ḭi muka ʼunu tee.* | 1 eat marsh.grain done | I ate marsh grain. |
-| *Lee muuka ʼunu.* | 3 eat.NARR marsh.grain | (In the story,) she ate marsh grain. |
-| *Lee muuuka ʼunu.* | 3 eat.NARR.LASTING marsh.grain | (In the story,) she ate and ate the marsh grain. |
-| *Teewu paa o̰ona yoči tee.* | man two CL.clan come done | Two men came. |
-| *Ẉoo čita ʼo?* | 2.WARM see Q | Do you (honoured) see it? |
+| *Ḭi mxa nṵ tee.* | 1 eat marsh.grain done | I ate marsh grain. |
+| *Lee muux nṵ.* | 3 eat.NARR marsh.grain | (In the story,) she ate marsh grain. |
+| *Lee muuux nṵ.* | 3 eat.NARR.LASTING marsh.grain | (In the story,) she ate and ate the marsh grain. |
+| *Teew paa õ̰õ iči tee.* | man two CL.clan come done | Two men came. |
+| *Ẉoo čta ʼo?* | 2.WARM see Q | Do you (honoured) see it? |
 
-**New words.**
-- **From Family 10,** across the northern border: *taamu* (a debt) from \**ta'm*, and *kulu* (a human lord) from \**qhur*. Gulikhē heard the creaky vowel of *ta'm* as a long one, and added a vowel after the final consonant. The clans' long records of debts and favours are kept in the first word.
-- **From the Alakapkhē,** where 9.1.3 and 9.1.6 border the canopy-deck jungle: *wemu* (the canopy deck) from \**wemo*, and *lawa* (woven work) from \**ràwa*, with Gulikhē *l* for *r*.
-- **Coined for the delta states:** *kalawa taaku* "house river", a canal between platforms; *ʼunu paya* "grain of the flooded field", wet rice, in 9.1.2; *kulu ṣaawi* "lord of still water", a priest of the river powers.
+**New words.** The oldest loans came in before the short vowels were lost, and were worn down with the native words.
+- **From Family 10,** across the northern border: *tãã* (a debt) from \**ta'm*, and *klu* (a human lord) from \**qhur*. Gulikhē heard the creaky vowel of *ta'm* as a long one, and added a vowel after the final consonant, so the words were first \**taamu* and \**kulu*. The clans' long records of debts and favours are kept in the first word.
+- **From the Alakapkhē,** where 9.1.3 and 9.1.6 border the canopy-deck jungle: *umo* (the canopy deck) from \**wemo*, and *lwa* (woven work) from \**ràwa*, with Gulikhē *l* for *r*.
+- **Coined for the delta states:** *kalwa taax* "house river", a canal between platforms; *nṵ pya* "grain of the flooded field", wet rice, in 9.1.2; *klu ṣaaw* "lord of still water", a priest of the river powers.
 
 **Speech and use.**
-- **Narration is lengthened.** A speaker who tells what happened in the plain past is reporting; one who tells it in lengthened verbs is telling a story, and the listener knows not to take it as testimony.
+- **Narration is lengthened.** A speaker who tells what happened in the plain past is reporting; one who tells it in lengthened verbs is telling a story, and the listener knows not to take it as testimony. The two can be told apart from the first verb: a report is full of clusters, and a story is full of long vowels.
 - **Warm speech at court.** Courtiers of the Coiled Throne speak warm all day, and keep fully hot speech for the throne's oaths. To slip from warm into hot by mistake binds the speaker, and courtiers train their breath for years.
+- **Chanted words.** In the oldest oaths and in songs to the still water, the lost short vowels are sung again: *ṣaaw* is chanted as *ṣaawe*. Without them the lines do not scan.
 - **The pause before an answer** is longest in 9.1 of all the branches, and in law it is counted: a witness who answers too fast is asked again.
 
 **Words.**
 
-| Proto-9 | Proto-9.1 | Meaning |
+| Proto-9 | 9.1 | Meaning |
 |---|---|---|
 | \**tuuhe* | *tuue* | person, a Gulikhē |
-| \**ngaapi* | *ngaafi* | human |
-| \**teewo* | *teewu* | man |
-| \**yaana* | *yaana* | woman |
-| \**ʼuuuye* | *ṵuuyi* | elder |
-| \**ʼoona* | *o̰ona* | clan; we of the clan |
-| \**ḥoope* | *ḥoofi* | the dead |
-| \**kaapo* | *kaafu* | head |
-| \**tile* | *tsili* | ear |
+| \**ngaapi* | *ngaaf* | human |
+| \**teewo* | *teew* | man |
+| \**yaana* | *yãã* | woman |
+| \**wiinu* | *wĩĩ* | child; one's own or a same-sex sibling's child |
+| \**ʼuuuye* | *ṵuuy* | elder |
+| \**ʼoona* | *õ̰õ* | clan; we of the clan |
+| \**ḥoope* | *ḥoof* | the dead |
+| \**kaapo* | *kaaf* | head |
+| \**tile* | *tsle* | ear |
 | \**poohi* | *pooi* | mouth |
-| \**huwe* | *huwi* | breath |
-| \**ḥuwe* | *ḥuwi* | hot breath; a sworn word |
-| \**saawe* | *saawi* | water |
-| \**ṣaawe* | *ṣaawi* | still water as a power |
-| \**ngoolu* | *ngoolu* | pool |
-| \**ʼupo* | *ʼufu* | rain |
-| \**noope* | *noofi* | water lily |
-| \**tiiwi* | *tsiiwi* | bird |
-| \**lapu* | *lafu* | tree; long things |
+| \**nuumo* | *nũũ* | heart |
+| \**ṣemi* | *ṣmi* | blood |
+| \**huwe* | *hwe* | breath |
+| \**ḥuwe* | *ḥwe* | hot breath; a sworn word |
+| \**saawe* | *saaw* | water |
+| \**ṣaawe* | *ṣaaw* | still water as a power |
+| \**ngoolu* | *ngool* | pool |
+| \**kalawa* | *kalwa* | river |
+| \**ʼupo* | *fo̰* | rain |
+| \**noope* | *noof* | water lily |
+| \**hiiko* | *hiix* | fish |
+| \**tiiwi* | *tsiiw* | bird |
+| \**lapu* | *lfu* | tree; long things |
+| \**ʼeleka* | *ʼelxa* | forest |
+| \**taaku* | *taax* | house |
 | \**ke* | *če* | stone; round things |
 | \**keee* | *čeee* | a long time, an age |
-| \**kita* | *čita* | see |
-| \**ṣule* | *ṣuli* | swear |
-| \**hooome* | *hooomi* | wait |
-| \**ʼoso* | *ʼosu* | rest, be still |
+| \**ʼunu* | *nṵ* | marsh grain |
+| \**paya* | *pya* | flooded field |
+| \**kita* | *čta* | see |
+| \**muka* | *mxa* | eat |
+| \**laku* | *lxu* | give |
+| \**yoki* | *iči* | come |
+| \**ṣule* | *ṣle* | swear |
+| \**ngoono* | *ngõõ* | sleep |
+| \**hooome* | *hõõõ* | wait |
+| \**ʼoso* | *so̰* | rest, be still |
+| \**ʼimo* | *mo̰* | one |
 
 ### Branch 9.2
 
@@ -589,12 +629,12 @@ The Gulikhē lent words for fire, pots, wet farming and the marsh to the peoples
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
 | [[langfam-007s-0980e|Family 21]], Proto-21 | fire, clay pot | \**ḥewa*, \**kume* | \**héwa*, \**kùme* | About 6,500 years ago, from the early daughters of Proto-9, with the pots themselves; *ḥ* heard as *h*. |
-| [[langfam-264n-0991e|Family 10]], Southern group (10.3, 10.7) | sun, night, fire, water, heart, head, father, mother, pool | \**taayi*, \**muuye*, \**ḥewa*, \**saawe*, \**nuumo*, \**kaapo*, \**paaye*, \**yoowe*, \**ngoolu* | 10.3 *taayi*, *muuye*, *hewa*, *saawe*, *nuumo*, *kaapo*, *paa*, *ŋoolu*; 10.7 *tàyi*, *mùye*, *hewa*, *pàye*, *yòwe* | About 5,900–5,000 years ago, into the Southern group before it split: the shapes are older than 9.1's *p* > *f* and final *e* > *i* and the Northern group's *w* > *v*. 10.3 shortened *paaye* to *paa*; 10.7 hears the long vowels as a low tone. |
+| [[langfam-264n-0991e|Family 10]], Southern group (10.3, 10.7) | sun, night, fire, water, heart, head, father, mother, pool | \**taayi*, \**muuye*, \**ḥewa*, \**saawe*, \**nuumo*, \**kaapo*, \**paaye*, \**yoowe*, \**ngoolu* | 10.3 *taayi*, *muuye*, *hewa*, *saawe*, *nuumo*, *kaapo*, *paa*, *ŋoolu*; 10.7 *tàyi*, *mùye*, *hewa*, *pàye*, *yòwe* | About 5,900–5,000 years ago, into the Southern group before it split: the shapes are older than 9.1's *p* > *f* and its loss of short vowels, and older than the Northern group's *w* > *v*. 10.3 shortened *paaye* to *paa*; 10.7 hears the long vowels as a low tone. |
 | [[langfam-264n-0991e|Family 10]], 10.1 | marsh grain, for rice | \**ʼunu* | *ʔunu* | Came north with rice itself. |
 | [[langfam-264n-0991e|Family 10]], 10.8 | words for wells, salt licks, thorn fences and scrub trades | 9.3 and 9.8 words (not recorded) | — | From the hill Gulikhē of 9.3 and 9.8, its neighbours to the south. |
 | [[langfam-264n-0991e|Family 10]], 10.9 | rainforest words, such as rattan | 9.7 words (not recorded) | — | 9.7 is a rainforest branch, not a coastal one, so 10.9's sea, salt and mangrove words came from Family 25 or were coined. |
 | [[langfam-406s-1216e|Family 4]], 4.6 | fire, dugout canoe, fish, marsh grain | \**ḥewa*, \**peeso*, \**hiiko*, \**ʼunu* | *hewa*, *peeso*, *hiiko*, *unu* | About 3,000 years ago, from the Upland-west Gulikhē (9.9 or its forebears): plain *h* and the lost initial glottal stop fit them, and the unbroken *ee* rules out 9.2. |
-| [[langfam-443n-1188e|Family 14]], 14.1.4 | taro, sago palm | 9.1 *kooʼa*, *leleʼu* | *kōa*, *leleu* | Within the last 3,600 years, on the homeland coast; the glottal stop dropped, as 14.1 has none between vowels. |
+| [[langfam-443n-1188e|Family 14]], 14.1.4 | taro, sago palm | 9.1 *kooʼa*, *leleʼu* | *kōa*, *leleu* | Within the last 3,600 years, on the homeland coast; 9.1 kept short vowels beside a glottal stop; the glottal stop dropped, as 14.1 has none between vowels. |
 
 Features:
 - **Family 10, 10.3:** breathy vowels became long; topic first, subject–verb–object; a lengthened verb for lasting action; oaths on a long breath; the dead addressed at still pools.

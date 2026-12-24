@@ -48,28 +48,29 @@ Family 185 is spoken by two small foraging peoples on the high ice of south Bēs
 
 ### Sounds
 
-- **Consonants:** *p t k b d g*, a few ejectives *t' k'* (shared with Family 209), *s z ǧ* (/ɣ/) *ʒ* (/ʒ/), *m n r l w*: about twenty.
-- **Vowels:** *a e i o u*.
-- **Syllables:** CV and CVC, ending in *n, r, z, s* or *ǧ*. Stress is on the last syllable.
+- **Consonants:** plain stops \**p t k q* and \**ts* (as in *cats*); an ejective beside each of them, \**p' t' k' q' ts'*, made with the throat shut so that the sound pops; \**s*, \**ɬ* (the hissed *l* of Welsh *ll*), \**x* (as in Scottish *loch*), \**χ* (the same farther back) and \**h*; \**m n l w y*: twenty. *q* is a *k* said at the very back of the mouth. There are no voiced stops and no *r*. The language of Family 209 to the south has ejectives too.
+- **Vowels:** four, *a e i o*. Next to \**q*, \**q'* and \**χ* the vowel *i* opens until it sounds like *e*, and *o* until it sounds like the vowel of *law*. Quechua lowers its *i* and *u* beside its *q* in much the same way.
+- **Syllables:** a vowel, with or without one consonant before it, and at the end only \**m* or \**n*.
+- **Accent.** In every word of two syllables or more, one syllable is said on a high pitch, marked with an acute: \**ɬimá* "man", \**íqo* "wind". The place has to be learned with the word. Endings do not move it, and a one-syllable root takes it when an ending is added, though it is not written across a hyphen.
 
 ### Grammar
 
-**Ergative.** The doer of a transitive verb takes \**-en* (\**-n* after a vowel); the subject of an intransitive verb and the object are bare.
+**Ergative.** The doer of a transitive verb takes \**-ti*; the subject of an intransitive verb and the object are bare.
 
-**Verbs** come last, with endings that fuse person and tense: \**melu-a* "I hunt", \**melu-i* "you hunt", \**melu* "he or she hunts", \**melu-or* "I hunted", \**melu-ar* "he or she hunted".
+**Verbs** come last, with endings that fuse person and tense: \**χánam-ye* "I hunt", \**χánam-nin* "you hunt", \**χánam* "he or she hunts", \**χánam-χo* "I hunted", \**χánam-la* "he or she hunted".
 
-**The storm mood.** When a blizzard is blowing, speakers switch every verb into a mood of its own: the stem vowel becomes *e* and the ending is \**-ez*, the same for every person. \**Besi-* "say" becomes \**bes-ez*, \**zaǧ-* "see" becomes \**zeǧ-ez*. Whatever is said in this mood does not bind: oaths, insults, confessions and promises made in a storm are void once it clears. Storms are therefore when people say what they cannot say otherwise, and when quarrels are aired and then forgotten. Scholars connect the custom with long confinement in snow shelters, where grudges had to be let out without starting feuds.
+**The storm mood.** When a blizzard is blowing, speakers switch every verb into a mood of its own: each plain stop in the verb becomes an ejective, and the ending is \**-q'an*, the same for every person. \**pámwem-* "say" becomes \**p'ámwem-q'an*, and \**k'éwo-* "die" becomes \**k'éwo-q'an*, since its one stop is an ejective already. The popped sounds cut through the noise of wind better than plain ones, and the mood may have begun as nothing more than shouting. Whatever is said in this mood does not bind: oaths, insults, confessions and promises made in a storm are void once it clears. Storms are therefore when people say what they cannot say otherwise, and when quarrels are aired and then forgotten. Scholars connect the custom with long confinement in snow shelters, where grudges had to be let out without starting feuds.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Toloz-en reper melu-ar.* | man-ERG deer hunt-PST.3SG | The man hunted a highland deer. |
-| \**Ʒar-en dapaz bes-ez.* | father-ERG oath say-STORM | Father swore an oath (in the storm, so it does not count). |
+| \**Ɬimá-ti titsó χánam-la.* | man-ERG deer hunt-PST.3SG | The man hunted a highland deer. |
+| \**Simq'ó-ti ts'im p'ámwem-q'an.* | father-ERG oath say-STORM | Father swore an oath (in the storm, so it does not count). |
 
 ### Speech and use
 
-- **Clearing words.** When the wind drops, the eldest in the shelter says \**Ǧaz ǧa-ar* "the storm has gone", and from then on no one may repeat what was said in it.
+- **Clearing words.** When the wind drops, the eldest in the shelter says \**Si pek'ó-la* "the storm has gone", and from then on no one may repeat what was said in it.
 - **Lying** in the storm mood is no lie; lying in plain speech about what was said in a storm is.
 - **Bargains** are never struck while snow is falling, in case the weather turns.
 
@@ -77,37 +78,37 @@ Family 185 is spoken by two small foraging peoples on the high ice of south Bēs
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**nekas* | person | |
-| \**toloz* | man | |
-| \**latiz* | woman | |
-| \**ki* | child | |
-| \**namar* | mother | |
-| \**ʒar* | father | |
-| \**ǧaz* | storm, blizzard | |
-| \**mer* | snow | |
-| \**muǧ* | ice | |
-| \**ʒuzer* | wind | |
-| \**rus* | rock | |
-| \**gokaz* | ravine | |
-| \**diwer* | sun | |
-| \**Besen* | the great moon; a month | |
-| \**Numez* | the small moon | |
-| \**lon* | night | |
-| \**baǧ* | fire | |
-| \**ritu* | hide | |
-| \**reper* | highland deer | |
-| \**wodar* | bird | |
-| \**dapaz* | oath | |
-| \**melu-* | hunt | |
-| \**besi-* | say | |
-| \**zaǧ-* | see | |
-| \**gus-* | eat | |
-| \**ǧa-* | go | |
-| \**we-* | come | |
-| \**ʒamis-* | lie, deceive | |
-| \**ʒeloǧ-* | die | |
+| \**χi* | person | |
+| \**ɬimá* | man | |
+| \**nenlé* | woman | |
+| \**wánχim* | child | |
+| \**q'im* | mother | |
+| \**simq'ó* | father | |
+| \**si* | storm, blizzard | |
+| \**woqinním* | snow | |
+| \**ɬowélo* | ice | |
+| \**íqo* | wind | |
+| \**im* | rock | |
+| \**kípi* | ravine | |
+| \**wenɬín* | sun | |
+| \**Nalán* | the great moon; a month | |
+| \**Q'i* | the small moon | |
+| \**xoqím* | night | |
+| \**pómwo* | fire | |
+| \**pon* | hide | |
+| \**titsó* | highland deer | |
+| \**hópo* | bird | |
+| \**ts'im* | oath | |
+| \**χánam-* | hunt | |
+| \**pámwem-* | say | |
+| \**ni-* | see | |
+| \**hópan-* | eat | |
+| \**pek'ó-* | go | |
+| \**ho-* | come | |
+| \**k'éwo-* | lie, deceive | |
+| \**te-* | die | |
 
-**Loans.** Branch 185.2 took *sor* (salt) from Family 13 \**shør*, and *ʒolim* (ghost) from \**chølym*; both branches took *namo* (meat bought from the farmers) from Family 8 \**ŋa²mo¹*.
+**Loans.** Branch 185.2 took *sólo* (salt) from Family 13 \**shør*, with *l* for the *r* it lacks, and *tsólim* (ghost) from \**chølym*; both branches took *námo* (meat bought from the farmers) from Family 8 \**ŋa²mo¹*, with an accent on the higher of its two tones.
 
 ### In the daughters
 

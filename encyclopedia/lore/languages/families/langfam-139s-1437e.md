@@ -42,61 +42,64 @@ Proto-136 was spoken 9,000 years ago or more in one of the wettest places in the
 |---|---|
 | Spoken | 9,000 years ago or more, around 14°S 144°E |
 | Homeland | cold, constantly wet mountain forest at about 1,700 m, part tropical cloud forest and part temperate rainforest, thick with moss; foraging and trapping of small furred animals |
-| Typology | agglutinative and suffixing; ergative–absolutive; free word order (case-marked) |
+| Typology | agglutinative and suffixing; tonal; ergative–absolutive; free word order (case-marked) |
 | Signature | two colour terms by sheen, "glistening" and "dull"; texture classifiers for counting |
 | Neighbours then | the ancestors of Family 102 in the lower, warmer hills to the north, and of Family 86 in the highlands to the west |
 
 ### Sounds
 
-**Consonants.** Eighteen. *c* is /θ/ (English *th* in "thin"), *x* /x/ (as in Scottish *loch*), and *ñ* /ɲ/ (as in Spanish).
+**Consonants.** Fourteen. *β* is a loose *v* made with both lips, *ñ* the *ny* of "canyon", and *ʔ* the glottal stop, the catch in the middle of "uh-oh".
 
-| | Labial | Dental and alveolar | Palatal | Velar | Glottal |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Fricative | | \**c* (/θ/), \**s* | | \**x* | \**h* |
-| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
-| Lateral and trill | | \**l*, \**r* | | | |
-| Glide | \**w* | | \**y* | | |
+| Voiceless stop | | \**t* | | \**k* | \**ʔ* |
+| Prenasalised stop | \**ᵐb* | \**ⁿd* | \**ⁿj* | \**ᵑg* | |
+| Fricative | \**β* | \**s* | | | |
+| Nasal | \**m* | \**n* | \**ñ* | | |
+| Trill and glide | \**w* | \**r* | | | |
+
+The **prenasalised stops** are single sounds that begin through the nose and end as *b, d, j, g*; no voiced stop occurs without its nasal beginning. There is no *p* and no *l*. The gap at *p* is old: \**β* stands where a *p* would be expected, and is thought to come from one.
 
 **Vowels.** Five: *a, e, i, o, u*.
 
-**Syllables and stress.** CV, or V at the start of a word, with a few CVC syllables closed by *n* or *r*. Stress falls on the first syllable.
+**Syllables.** CV or V, and either may be closed by *ʔ* or *m*. Before a prenasalised stop, a closing *m* and the nasal of the stop were run together into one long hum.
+
+**Tone.** Every syllable is high, marked with an acute, or low, left unmarked. The prenasalised stops pull the voice down: a high tone after one of them starts low and climbs, so that \**-ᵑgí*, the ending of the past, was heard as a rise. Consonants that lower tone in this way are called depressors, and the Zulu of Earth is well known for them.
 
 ### Grammar
 
-**Case and order.** Proto-136 is **ergative**: the doer of a transitive verb takes \**-ñi*, while the subject of an intransitive verb and the object are bare. Other cases are \**-wa* "to, for", \**-xa* "at, in" and \**-cu* "from". Because the endings show who did what, the words of a sentence can come in any order; the first place goes to whatever is new or important. The ergative \**-ñi* matches Family 102's \**-ńe*, and scholars think one of the two families took it from the other when both still lived in the southern hills.
+**Case and order.** Proto-136 is **ergative**: the doer of a transitive verb takes \**-ni*, while the subject of an intransitive verb and the object are bare. Other cases are \**-ka* "to, for", \**-βé* "at, in" and \**-nom* "from". Because the endings show who did what, the words of a sentence can come in any order; the first place goes to whatever is new or important. The ergative \**-ni* matches Family 102's \**-ñe*, and scholars think one of the two families took it from the other when both still lived in the southern hills.
 
-**Verbs** take \**-to* for the past and \**-sa* for the future; the present is bare. They do not agree with their subjects, and pronouns are used freely: \**ne* (I), \**go* (you), \**ya* (he, she, it), \**neñe* (we), \**gowo* (you all), \**yaya* (they). The pronouns take the ergative too.
+**Verbs** take \**-ᵑgí* for the past and \**-sám* for the future; the present is bare. They do not agree with their subjects, and pronouns are used freely: \**ʔé* (I), \**si* (you), \**ʔóm* (he, she, it), \**ʔérú* (we), \**sirú* (you all), \**ʔómrú* (they). The pronouns take the ergative too.
 
-**Sheen.** The only two colour words are \**liñe* "glistening" and \**ruxo* "dull". *Glistening* is anything wet, fresh or alive with light: dew, water, fresh blood, eyes, fish, wet leaves, the sun through mist. *Dull* is anything dry, old or matt: bark, earth, ash, dried blood, smoke. Both are verbs. Hue is given, when it is needed, by comparison ("blood-like", "moss-like"). The same thing changes term as it changes state: fresh blood \**liñe*, dried blood \**ruxo*; a leaf glistens in rain and is dull by evening.
+**Sheen.** The only two colour words are \**nú* "glistening" and \**ʔí* "dull". *Glistening* is anything wet, fresh or alive with light: dew, water, fresh blood, eyes, fish, wet leaves, the sun through mist. *Dull* is anything dry, old or matt: bark, earth, ash, dried blood, smoke. Both are verbs. Hue is given, when it is needed, by comparison ("blood-like", "moss-like"). The same thing changes term as it changes state: fresh blood \**nú*, dried blood \**ʔí*; a leaf glistens in rain and is dull by evening.
 
 **Texture classifiers.** Numbers take a suffix that says what the counted things feel like:
 
 | Classifier | Texture | Counted things |
 |---|---|---|
-| \**-li* | smooth, slick | fish, eels, eggs, stream stones, wet leaves |
-| \**-xu* | furred, rough | possums, birds, moss cushions, bark |
-| \**-mo* | soft, yielding | fruit, grubs, living people, babies |
-| \**-ce* | stringy | vines, hair, cords |
-| \**-ka* | hard, brittle | bones, nuts, dry sticks, the dead |
+| \**-mím* | smooth, slick | fish, eels, eggs, stream stones, wet leaves |
+| \**-βam* | furred, rough | possums, birds, moss cushions, bark |
+| \**-móm* | soft, yielding | fruit, grubs, living people, babies |
+| \**-tí* | stringy | vines, hair, cords |
+| \**-ku* | hard, brittle | bones, nuts, dry sticks, the dead |
 
-A thing that changes changes classifier, as with colour: a living person is counted with \**-mo*, a dead one with \**-ka*.
+A thing that changes changes classifier, as with colour: a living person is counted with \**-móm*, a dead one with \**-ku*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Teco-ñi rudo-xu mutu seca-to.* | man-ERG two-FUR possum hunt-PST | The man caught two possums. |
-| \**Mutu rudo-xu seca-to teco-ñi.* | possum two-FUR hunt-PST man-ERG | Two possums, the man caught. (Same meaning; the possums are the point.) |
-| \**Xira ruxo-to.* | blood dull-PST | The blood has dried. (Literally "has gone dull".) |
-| \**Pixi liñe!* | child glisten | What a lovely child! (Literally "the child glistens".) |
+| \**Aⁿdiwu-ni óβom-βam kúmruʔ wéʔ-ᵑgí.* | man-ERG two-FUR possum hunt-PST | The man caught two possums. |
+| \**Kúmruʔ óβom-βam wéʔ-ᵑgí aⁿdiwu-ni.* | possum two-FUR hunt-PST man-ERG | Two possums, the man caught. (Same meaning; the possums are the point.) |
+| \**Wéʔú ʔí-ᵑgí.* | blood dull-PST | The blood has dried. (Literally "has gone dull".) |
+| \**Ñúmβú nú!* | child glisten | What a lovely child! (Literally "the child glistens".) |
 
 ### Speech and use
 
-- **Praise and insult by sheen.** To call a person \**liñe* "glistening" is the highest praise: healthy, young, beautiful, well fed. \**Ruxo* "dull" said of a living person is an insult, or a sad statement about the very old and the sick.
+- **Praise and insult by sheen.** To call a person \**nú* "glistening" is the highest praise: healthy, young, beautiful, well fed. The word \**ʔí* "dull" said of a living person is an insult, or a sad statement about the very old and the sick.
 - **Talking in the mist.** When a party moves through thick mist, its members talk all the time, even about nothing, so that each knows where the others are. Silence in the mist is alarming, and someone who falls silent is called for at once. Talk of this kind has no content and needs none: it is answered with a hum.
-- **Counting the dead.** The switch from \**-mo* to \**-ka* is the polite way to say someone has died: "we are three-soft and one-hard now".
+- **Counting the dead.** The switch from \**-móm* to \**-ku* is the polite way to say someone has died: "we are three-soft and one-hard now".
 - **Kinship** is of the Eskimo type, as in Family 67 far to the north: parents and siblings have their own terms, and other relatives are grouped as uncles, aunts and cousins.
 
 ### Vocabulary
@@ -105,71 +108,71 @@ The vocabulary is that of trappers in cold, wet mountain forest. It is rich in w
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**añu* | person | |
-| \**teco* | man | |
-| \**wila* | woman | |
-| \**pixi* | child | |
-| \**bano* | father | |
-| \**yoce* | mother | |
-| \**xumo* | grandparent | |
-| \**dera* | spouse | |
-| \**lowi* | ghost | |
-| \**dumo* | head | |
-| \**liñi* | eye | related to \**liñe* "glisten" |
-| \**naxa* | ear | |
-| \**hupe* | mouth | |
-| \**kace* | hand | |
-| \**bexu* | foot | |
-| \**xira* | blood | |
-| \**suka* | bone | |
-| \**pelu* | skin | |
-| \**liñe* | glisten; glistening | |
-| \**ruxo* | be dull; dull | |
-| \**ruxa* | bark | "the dull one" |
-| \**mocu* | moss | |
-| \**ñaga* | lichen | |
-| \**tagu* | tree | |
-| \**cawo* | forest | |
-| \**pexi* | leaf | |
-| \**loco* | tree fern | |
-| \**kowa* | mountain bamboo | (?) |
-| \**ulo* | water | |
-| \**heco* | rain | |
-| \**ñiñi* | drizzle | |
-| \**gora* | downpour | |
-| \**xemi* | mist | |
-| \**liñu* | dew | |
-| \**dixo* | stream | |
-| \**roro* | waterfall | |
-| \**pana* | stone | |
-| \**xopo* | mud | |
-| \**tawi* | fire | |
-| \**rucu* | smoke | |
-| \**seni* | sun | |
-| \**loma* | the great moon; a month | |
-| \**kiñe* | the small moon | |
-| \**paxo* | star | |
-| \**dogo* | night | |
-| \**xaña* | cold | |
-| \**mutu* | possum | |
-| \**tiwa* | bird | |
-| \**gage* | frog | |
-| \**pilu* | eel | |
-| \**poxe* | go | |
-| \**rena* | come | |
-| \**cebo* | see | |
-| \**nuxi* | touch, feel | |
-| \**mago* | eat | |
-| \**seca* | hunt, trap | |
-| \**toñe* | give | |
-| \**muxa* | die | |
-| \**sa* | one | |
-| \**rudo* | two | four is \**rudo rudo* |
-| \**kecu* | three | |
+| \**wirá* | person | |
+| \**aⁿdiwu* | man | |
+| \**seʔⁿdó* | woman | |
+| \**ñúmβú* | child | |
+| \**ratí* | father | |
+| \**ᵑgewa* | mother | |
+| \**ñunuβé* | grandparent | |
+| \**noʔuʔ* | spouse | |
+| \**ki* | ghost | |
+| \**suᵐbam* | head | |
+| \**núⁿjo* | eye | "the glistening one", from \**nú* "glisten" |
+| \**kúrú* | ear | |
+| \**ʔeβíʔ* | mouth | |
+| \**kuʔwím* | hand | |
+| \**woʔním* | foot | |
+| \**wéʔú* | blood | |
+| \**βuñú* | bone | |
+| \**ʔémmuʔ* | skin | |
+| \**nú* | glisten; glistening | |
+| \**ʔí* | be dull; dull | |
+| \**ʔíⁿjo* | bark | "the dull one", from \**ʔí* "be dull" |
+| \**ⁿdómkoʔ* | moss | |
+| \**rúʔsú* | lichen | |
+| \**totú* | tree | |
+| \**βáⁿjoʔ* | forest | |
+| \**ʔa* | leaf | |
+| \**kummá* | tree fern | |
+| \**nukím* | mountain bamboo | (?) |
+| \**wóʔúʔ* | water | |
+| \**mum* | rain | |
+| \**ᵐbim* | drizzle | |
+| \**ém* | downpour | |
+| \**ñíʔⁿdum* | mist | |
+| \**muⁿdá* | dew | |
+| \**rá* | stream | |
+| \**ñíríʔ* | waterfall | |
+| \**βo* | stone | |
+| \**míriʔ* | mud | |
+| \**ⁿjóʔβaʔmi* | fire | |
+| \**wam* | smoke | |
+| \**ʔíwí* | sun | |
+| \**ru* | the great moon; a month | |
+| \**ñúsí* | the small moon | |
+| \**wúrú* | star | |
+| \**íkéké* | night | |
+| \**βuʔwi* | cold | |
+| \**kúmruʔ* | possum | |
+| \**nawi* | bird | |
+| \**wo* | frog | |
+| \**wawú* | eel | |
+| \**βámnú* | go | |
+| \**wámsé* | come | |
+| \**síʔnú* | see | |
+| \**ᵐbumwí* | touch, feel | |
+| \**rúm* | eat | |
+| \**wéʔ* | hunt, trap | |
+| \**rómkú* | give | |
+| \**kuβá* | die | |
+| \**tuʔuʔ* | one | |
+| \**óβom* | two | four is \**óβom óβom* |
+| \**ñúʔwéʔᵑgo* | three | |
 
-**Loans.** From [[langfam-366s-1352e|Family 12]], which borders both branches today: *seña* (pig) from \**ṣə́ŋ* and *pena* (fence) from \**pə̂n*. The pig was counted with the furred classifier from the start. Branch 136.1 also took *teyi* (red) from \**ṭə́y*, its first colour word for a hue.
+**Loans.** From [[langfam-366s-1352e|Family 12]], which borders both branches today: *sém* (pig) from \**ṣə́ŋ* and *βém* (fence) from \**pə̂n*. Neither *ŋ* nor *n* could close a syllable, and both became *m*; the *p* was heard as *β*, and the falling tone became high. The pig was counted with the furred classifier from the start. Branch 136.1 also took *téʔi* (red) from \**ṭə́y*, its first colour word for a hue.
 
 ### In the daughters
 
 - **Branch 136.1** (about 86,000 speakers, in tropical cloud forest around 14°S 143°E at about 1,500 m, foragers) has three colour terms, having added "red" from Family 12. Its speakers still describe colour first by sheen, and "red" is used mainly for things that do not change, such as ochre and feathers.
-- **Branch 136.2** (about 55,000, in cold temperate rainforest around 13°S 143°E at about 1,900 m, foragers) keeps the two-term system. It added a sixth classifier, *-gu*, "slimy", for slugs, fungi and rotting wood, which abound at that height.
+- **Branch 136.2** (about 55,000, in cold temperate rainforest around 13°S 143°E at about 1,900 m, foragers) keeps the two-term system. It added a sixth classifier, *-ᵑgu*, "slimy", for slugs, fungi and rotting wood, which abound at that height.

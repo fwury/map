@@ -18,5 +18,5 @@ Regenerate with:
     done
 
 Branch looks, in brief:
-- **26.1** (Homeland): o > u; plain stops voiced between vowels; apocope of final vowels, giving free and bound noun stems; xʷ > w; keeps ejectives, lateral affricates, incorporation and ergative; wearing-away extended to illness and age.
+- **26.1** (Homeland): o > u; tense (doubled) stops from CVCV- with like stops, from possessive ʔi- + stop, and from old coda + stop; plain stops voiced between vowels; old codas lost, leaving pitch accent (falling after a fricative, high otherwise); apocope of final vowels, giving free and bound noun stems; xʷ > w; keeps ejectives, lateral affricates, incorporation and ergative; wearing-away extended to illness and age.
 - **26.2** (Northwestern): ejectives > high tone; all laterals > l; kʷ > kp, xʷ > f, x > h; VʔV > long vowel; final e, o > ə; all final consonants lost (open syllables); incorporation lost, optional ergative, serial verbs, -lá remote past.

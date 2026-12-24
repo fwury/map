@@ -9,3 +9,4 @@ for b in 1 2 3 4; do
   python3 planning/conlang/sca.py $D/13.$b.rules $D/proto.tsv > $D/13.$b.tsv
   python3 planning/conlang/sca.py $D/13.$b.rules $D/proto-extra.tsv > $D/13.$b.extra.tsv
 done
+python3 planning/conlang/sca.py $D/13.2.rules $D/proto-13.2-inflected.tsv > $D/13.2.inflected.tsv

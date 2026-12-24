@@ -136,7 +136,7 @@ The genders are not fixed to the root. A speaker puts a root into a gender accor
 | Root | Living | Shade | Holy | Thing |
 |---|---|---|---|---|
 | \**pʰurt-* (forebear) | \**pʰurta* a living grandparent | \**pʰurti* a grandparent's ghost | \**pʰurto* an ancestor worshipped as a god | \**pʰurt* a grandparent's bones |
-| \**rūd-* (flowing water) | | \**rūdi* an old riverbed, a dry course | \**rūdo* a river, as a god | \**rūd* water in a channel |
+| \**mūg-* (flowing water) | | \**mūgi* an old riverbed, a dry course | \**mūgo* a river, as a god | \**mūg* water in a channel |
 | \**pʰelt-* (tree) | \**pʰelta* a sacred tree, one that hears | \**pʰelti* a stump; a tree's shade | | \**pʰelt* a tree, timber |
 
 The daughter branches disagree over where the dead belong:
@@ -157,8 +157,8 @@ The fit is poor in places. Dreams, echoes and reflections share the shade gender
 |---|---|---|---|---|---|---|---|---|
 | Absolutive | *-a* | *-ē* | *-i* | *-ī* | *-o* | *-ō* | – | *-u* |
 | Ergative | *-ar* | *-ēr* | (ablative) | (ablative) | *-or* | *-ōr* | (instrumental) | (instrumental) |
-| Genitive | *-as* | *-ēs* | *-is* | *-īs* | *-os* | *-ōs* | *-es* | *-us* |
-| Dative | *-ay* | *-ē* | *-i* | *-ī* | *-oy* | *-ō* | *-ay* | *-u* |
+| Genitive | *-ax* | *-ēx* | *-ix* | *-īx* | *-ox* | *-ōx* | *-ex* | *-ux* |
+| Dative | *-aw* | *-ē* | *-i* | *-ī* | *-ow* | *-ō* | *-aw* | *-u* |
 | Locative | *-ati* | *-ēči* | *-iči* | *-īči* | *-oti* | *-ōti* | *-ti* | *-uti* |
 | Ablative | *-akʰ* | *-ēkʰ* | *-ikʰ* | *-īkʰ* | *-okʰ* | *-ōkʰ* | *-ekʰ* | *-ukʰ* |
 | Instrumental | *-am* | *-ēm* | *-im* | *-īm* | *-om* | *-ōm* | *-em* | *-um* |
@@ -177,40 +177,40 @@ The verb is built as root, then tense, then ergative person, then absolutive agr
 |---|---|
 | Root | plain for the imperfective; **softened** final consonant for the perfective (\**lōt-* "see", \**lōť-* "saw once, saw fully") |
 | Tense | none for non-past, \**-ur-* for past |
-| Ergative person | \**-n-* (I), \**-tʰ-* (you), \**-nar-* (we), \**-tʰar-* (you all); none for third persons |
-| Absolutive agreement | gender vowels *-a, -ē, -i, -ī, -o, -ō*, none or *-u*; \**-m* (me), \**-k* (you) |
+| Ergative person | \**-n-* (I), \**-b-* (you), \**-nar-* (we), \**-bar-* (you all); none for third persons |
+| Absolutive agreement | gender vowels *-a, -ē, -i, -ī, -o, -ō*, none or *-u*; \**-q* (me), \**-p* (you) |
 
-Negation is the particle \**na* before the verb. The optative is \**-ēn-*, the causative \**-sk-*. Relative clauses are participles in \**-ul-*, placed before the noun.
+Negation is the particle \**ra* before the verb. The optative is \**-ēn-*, the causative \**-amb-*. Relative clauses are participles in \**-ul-*, placed before the noun.
 
 ### Pronouns
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**ma* | \**mēli* (we, without you); \**maki* (we, with you: "I and you") |
-| 2nd | \**ki* | \**kēli* |
-| 3rd | demonstrative \**s-* with the gender vowel: \**sa*, \**si*, \**so*, \**se* | \**sē*, \**sī*, \**sō*, \**su* |
+| 1st | \**qa* | \**qēli* (we, without you); \**piqa* (we, with you: "you and I") |
+| 2nd | \**pi* | \**pēli* |
+| 3rd | demonstrative \**č-* with the gender vowel: \**ča*, \**či*, \**čo*, \**če* | \**čē*, \**čī*, \**čō*, \**ču* |
 
-Pronouns decline like living nouns: \**mar* (I, ergative), \**kir* (you, ergative).
+Pronouns decline like living nouns: \**qar* (I, ergative), \**pir* (you, ergative).
 
 ### Word order
 
-Subject, object, verb. The possessor comes before the possessed, adjectives before nouns, relative clauses before nouns, and postpositions after them. Adjectives agree with their noun in gender and number but not in case; only the noun takes the case ending: \**gʷado rūdoti* (at the great river).
+Subject, object, verb. The possessor comes before the possessed, adjectives before nouns, relative clauses before nouns, and postpositions after them. Adjectives agree with their noun in gender and number but not in case; only the noun takes the case ending: \**gʷado mūgoti* (at the great river).
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Mar rūdo lōťurno.* | I-ERG river.HOLY see.PFV-PST-1SG.ERG-HOLY | I saw the river (the river as a god). |
-| \**Mar rūdi lōťurni.* | I-ERG riverbed.SHADE see.PFV-PST-1SG.ERG-SHADE | I saw the old riverbed. |
-| \**Pʰurtikʰ kʰatʰ xerur.* | forebear-SHADE.ABL house burn-PST | The ancestor's ghost burned the house ("from the ghost, the house burned"). |
-| \**Kalem qul kʰrapur.* | stone-INS hearth break-PST | A stone broke the hearth ("with a stone, the hearth broke"). |
-| \**Yūlēr pʰordu pʰenuru.* | person-PL.ERG field-PL sow-PST-THING.PL | The people sowed the fields. |
+| \**Qar mūgo lōťurno.* | I-ERG river.HOLY see.PFV-PST-1SG.ERG-HOLY | I saw the river (the river as a god). |
+| \**Qar mūgi lōťurni.* | I-ERG riverbed.SHADE see.PFV-PST-1SG.ERG-SHADE | I saw the old riverbed. |
+| \**Pʰurtikʰ lupʰ xerur.* | forebear-SHADE.ABL house burn-PST | The ancestor's ghost burned the house ("from the ghost, the house burned"). |
+| \**Kuxem qub kʰletur.* | stone-INS hearth break-PST | A stone broke the hearth ("with a stone, the hearth broke"). |
+| \**Yūqēr pʰordu pʰenuru.* | person-PL.ERG field-PL sow-PST-THING.PL | The people sowed the fields. |
 
 ### Speech and use
 
 - **Gender as tact and insult.** Putting a living person into the shade gender (\**pʰurti* for one's own living grandparent, say) means "as good as dead". It is the gravest insult the language allows. At a burial the mourners speak the dead person's name with the living ending for the last time, then with the shade ending. The daughters call this "changing the vowel", and the phrase means "to bury".
-- **Blame without an agent.** Because a thing can only act in the instrumental, speakers avoid blame by treating a person's act as a thing's: \**makem dolq kʰrapur*, "with a hand, the pot broke", rather than "you broke the pot". The polite way to admit a fault is to use the ergative of oneself: \**mar … kʰrapurn*, "I broke it".
-- **Greeting.** The common greeting asks whether the other lives: \**Ki pʰōsak?* ("Do you live?"). The answer is \**Pʰōsam*, "I live". Among the dead's kin, during mourning, the greeting is left unasked.
+- **Blame without an agent.** Because a thing can only act in the instrumental, speakers avoid blame by treating a person's act as a thing's: \**sutem dolq kʰletur*, "with a hand, the pot broke", rather than "you broke the pot". The polite way to admit a fault is to use the ergative of oneself: \**qar … kʰleturn*, "I broke it".
+- **Greeting.** The common greeting asks whether the other lives: \**Pi tʰōgap?* ("Do you live?"). The answer is \**Tʰōgaq*, "I live". Among the dead's kin, during mourning, the greeting is left unasked.
 - **Speaking of gods.** Holy-gender nouns are not used as titles for people. Calling a chief by a holy-gender form was blasphemy in the proto period. Some imperial daughters later used it as flattery for kings.
 
 ### Vocabulary
@@ -221,41 +221,41 @@ Nouns are cited in their usual gender; the gender vowel can be changed as descri
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**yūla* | person | Living |
+| \**yūqa* | person | Living |
 | \**kʰadra* | man | |
 | \**yuta* | woman | |
-| \**nipa* | child | |
+| \**mepa* | child | |
 | \**tʰata* | father | |
 | \**ama* | mother | |
 | \**kora* | elder sibling | |
 | \**ilda* | younger sibling | |
-| \**wena* | spouse | |
+| \**waxa* | spouse | |
 | \**pʰurt-* | forebear | Any gender, see above |
-| \**raxta* | chief, "the one who apportions" | From \**rax-* (share out) |
+| \**pʰexta* | chief, "the one who apportions" | From \**pʰex-* (share out) |
 | \**lasta* | guest, stranger | |
-| \**kʰep* | head | Thing |
-| \**sīn* | eye | |
+| \**kʰiq* | head | Thing |
+| \**tsīb* | eye | |
 | \**tʰul* | ear | |
-| \**mak* | hand; five | |
-| \**tʰag* | foot | |
-| \**xast* | bone | |
-| \**wor* | blood | |
-| \**kʷir* | heart | |
+| \**sut* | hand; five | |
+| \**ďib* | foot | |
+| \**xelk* | bone | |
+| \**woš* | blood | |
+| \**kʷil* | heart | |
 | \**hosi* | breath, soul | Shade: what remains when a person dies |
-| \**lenč* | tongue | |
-| \**tsil* | hair | |
-| \**kʷas* | water | |
-| \**rūd-* | flowing water | \**rūdo* river (holy), \**rūdi* old riverbed |
-| \**lāqo* | lake | Holy; the lakes of the Lake Courts |
-| \**gʷar* | mountain | \**gʷaro*, a mountain as a god |
+| \**darč* | tongue | |
+| \**tsaň* | hair | |
+| \**kʷum* | water | |
+| \**mūg-* | flowing water | \**mūgo* river (holy), \**mūgi* old riverbed |
+| \**sāqo* | lake | Holy; the lakes of the Lake Courts |
+| \**gʷaň* | mountain | \**gʷaňo*, a mountain as a god |
 | \**tsolk* | hill | |
 | \**heš* | forest | |
 | \**pʰelt* | tree, timber | \**pʰelta*, a sacred tree |
-| \**drūn* | oak | |
-| \**sar* | willow | |
+| \**brūl* | oak | |
+| \**ňep* | willow | |
 | \**pʰīn* | seed | |
 | \**tʰiš* | grass | |
-| \**kal* | stone | |
+| \**kux* | stone | |
 | \**xēs* | salt | |
 | \**xera* | fire | Living: fire eats, grows and dies |
 | \**ēro* | sun | Holy |
@@ -266,59 +266,59 @@ Nouns are cited in their usual gender; the gender vowel can be changed as descri
 | \**riš* | frost | |
 | \**qaš* | wind | |
 | \**hulp* | cloud | |
-| \**lēt* | day | |
-| \**xoč* | night | |
-| \**sār* | year | |
+| \**kēb* | day | |
+| \**buč* | night | |
+| \**qāb* | year | |
 | \**tʰunk* | winter | |
 | \**ilan* | summer | |
-| \**wēlo* | blessing; the richness of good land | Holy. Later, in learned use, the word for mana |
+| \**yēpo* | blessing; the richness of good land | Holy. Later, in learned use, the word for mana |
 | \**sorn* | bedrock, the deep ground | |
-| \**ňumi* | dream | Shade, from \**ňum-* (sleep) |
+| \**ňoli* | dream | Shade, from \**ňol-* (sleep) |
 | \**ťeli* | name | Shade: a name outlasts its bearer |
 | \**pʰord* | field | |
-| \**kʰaš* | grain | |
+| \**kʰoš* | grain | |
 | \**tsūr* | flour | |
 | \**ďalq* | millstone | |
-| \**kʰatʰ* | house | |
+| \**lupʰ* | house | |
 | \**sartʰ* | village | |
-| \**qul* | hearth | |
+| \**qub* | hearth | |
 | \**dolq* | pot | |
-| \**taruka* | ox | |
+| \**tuneka* | ox | |
 | \**raša* | cow | |
 | \**misa* | sheep | |
-| \**xalpa* | dog | |
+| \**xulta* | dog | |
 | \**gorna* | pig | |
-| \**hōl-* | be, exist | |
+| \**hug-* | be, exist | |
 | \**tʰor-* | go | |
 | \**nek-* | come | |
 | \**lōt-* | see | |
-| \**kʰul-* | hear | |
+| \**kʰob-* | hear | |
 | \**damb-* | know | |
 | \**xab-* | say | |
 | \**tsom-* | eat | |
-| \**sulb-* | drink | |
+| \**tʰelb-* | drink | |
 | \**ral-* | give | |
 | \**qem-* | take | |
-| \**kʰar-* | make | |
-| \**pʰōs-* | live | |
+| \**ďerx-* | make | |
+| \**tʰōg-* | live | |
 | \**nuld-* | die | |
 | \**ilg-* | remain, haunt | What the dead do when they do not leave |
-| \**ňum-* | sleep | |
+| \**ňol-* | sleep | |
 | \**xer-* | burn | Related to \**xera* (fire) |
-| \**kʰrap-* | break | |
+| \**kʰlet-* | break | |
 | \**pʰen-* | sow | |
-| \**kʷert-* | reap | |
-| \**drak-* | plough | |
+| \**kʷolx-* | reap | |
+| \**drom-* | plough | |
 | \**qord-* | grind | |
-| \**tʰrup-* | thresh | |
+| \**tʰlem-* | thresh | |
 | \**xel-* | sing | |
-| \**ham* | one | |
-| \**ses* | two | |
-| \**tʰal* | three | |
-| \**nal* | four | |
-| \**mak* | five ("hand") | Six to nine are "hand-one" (\**makham*) to "hand-four" |
-| \**dor* | ten | |
-| \**kʰanu* | hundred | |
+| \**yob* | one | |
+| \**heg* | two | |
+| \**tʰox* | three | |
+| \**ruš* | four | |
+| \**sut* | five ("hand") | Six to nine are "hand-one" (\**sutyob*) to "hand-four" |
+| \**wats* | ten | |
+| \**kʰolu* | hundred | |
 
 **Old learned loans.** A small layer of words came from the learned register of the Lamhankhē Lake Courts, which kept words of the pre-Gnosiclysm learned language. The same words reached Proto-Retachiw a few thousand years later, so the two languages share them without being related:
 
@@ -340,7 +340,7 @@ Nouns are cited in their usual gender; the gender vowel can be changed as descri
 
 ## The branches
 
-Family 1 is about 8,600 years old, older than Indo-European is thought to be on Earth and about as old as some estimates for Afroasiatic. Its branches have drifted about as far apart as Semitic, Berber, Cushitic and Chadic. Some are tonal and some are not. One keeps seven cases; one has none. They put the verb last, second, in the middle or first. Some kept the ergative, and others rebuilt the subject in two different ways. At first sight a sentence of Branch 1.1 and a sentence of Branch 1.6 have nothing in common. The family shows itself in regular sound correspondences, in the pronouns (\**ma*, \**ki*, \**mēli*, \**maki* survive almost everywhere), and in shared irregularities: the softened perfective stem, the plural dative that looks like the absolutive, and the four gender vowels, which every branch keeps somewhere, even as fossils.
+Family 1 is about 8,600 years old, older than Indo-European is thought to be on Earth and about as old as some estimates for Afroasiatic. Its branches have drifted about as far apart as Semitic, Berber, Cushitic and Chadic. Some are tonal and some are not. One keeps seven cases; one has none. They put the verb last, second, in the middle or first. Some kept the ergative, and others rebuilt the subject in two different ways. At first sight a sentence of Branch 1.1 and a sentence of Branch 1.6 have nothing in common. The family shows itself in regular sound correspondences, in the pronouns (\**qa*, \**pi*, \**qēli*, \**piqa* survive almost everywhere), and in shared irregularities: the softened perfective stem, the plural dative that looks like the absolutive, and the four gender vowels, which every branch keeps somewhere, even as fossils.
 
 Branch protos are themselves old (4,600 to 6,200 years), so they still share between half and two-thirds of a basic word list. Modern languages from distant branches share only about a fifth to a third.
 
@@ -377,38 +377,38 @@ A dagger (†) marks a word the branch replaced; the source is given below the t
 
 | Meaning | Proto-1 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 |
 |---|---|---|---|---|---|---|---|
-| person | \**yūla* | *yula* | *youla* | *yʊla* | *ila* | *yüülä* | *yūla* |
+| person | \**yūqa* | *yuʔa* | *youka* | *yʊka* | *iʕa* | *yüüqä* | *yūqʼa* |
 | man | \**kʰadra* | *kádrà* | *xaðra* | *kətlə* | *qadra* | *kadra* | *kadra* |
-| woman | \**yuta* | *wena* † | *yuta* | *yʊta* | *ita* | *yüttä* | *yutʼa* |
+| woman | \**yuta* | *waha* † | *yuta* | *yʊta* | *ita* | *yüttä* | *yutʼa* |
 | father | \**tʰata* | *táta* | *θata* | *tata* | *tsta* | *tatta* | *tatʼa* |
-| head | \**kʰep* | *kép* | *tolle* † | *kɛp* | *χamq* † | *čep* | *kepʼ* |
-| eye | \**sīn* | *sin* | *sein* | *sɪn* | *nil* † | *siin* | *sīn* |
-| hand | \**mak* | *mak* | *mak* | *mak* | *χums* † | *mak* | *makʼ* |
-| heart | \**kʷir* | *pir* | *kwir* | *kpɪl* | *kʷir* | *kvir* | *kʷʼir* |
-| blood | \**wor* | *pirpas* † | *wor* | *wɔl* | *wur* | *wor* | *vor* |
-| bone | \**xast* | *púr* † | *hast* | *hast* | *χast* | *haste* | *xastʼ* |
-| water | \**kʷas* | *pas* | *kwas* | *kpas* | *kʷas* | *kvas* | *kʷʼas* |
+| head | \**kʰiq* | *kíʔ* | *tolle* † | *kɪk* | *χamq* † | *čiq* | *kiqʼ* |
+| eye | \**tsīb* | *tsib* | *tseiv* | *sɪp* | *nil* † | *tsiib* | *tsʼīb* |
+| hand | \**sut* | *sut* | *sut* | *sʊt* | *χums* † | *sut* | *sutʼ* |
+| heart | \**kʷil* | *pil* | *kwil* | *kpɪl* | *kʷil* | *kvil* | *kʷʼil* |
+| blood | \**woš* | *pil-pum* † | *woš* | *wɔs* | *wuš* | *wös* | *voš* |
+| bone | \**xelk* | *púr* † | *helk* | *hɛɛk* | *χilk* | *helče* | *xelkʼ* |
+| water | \**kʷum* | *pum* | *kwum* | *kpʊm* | *kʷum* | *kvum* | *kʷʼum* |
 | fire | \**xera* | *hera* | *hera* | *hɛla* | *χra* | *herra* | *xera* |
-| sun | \**ēro* | *iero* | *īre* | *ɲɔsɪn* † | *wuχar* † | *eero* | *ēro* |
+| sun | \**ēro* | *iero* | *īre* | *ɲɔwsɪp* † | *wuχar* † | *eero* | *ēro* |
 | sky | \**ňōw* | *ñuow* | *nūw* | *pɛɛtɪ* † | *ñuw* | *nööw* | *ňōv* |
-| mountain | \**gʷar* | *bàr* | *pela* † | *sɔɔk* † | *tlaqʷ* † | *var* | *tlʼux* † |
+| mountain | \**gʷaň* | *bàñ* | *pela* † | *sɔɔk* † | *tlaqʷ* † | *vän* | *tlʼux* † |
 | tree | \**pʰelt* | *pél* | *felt* | *pɛɛt* | *pfilt* | *tsit* † | *peltʼ* |
-| night | \**xoč* | *lietna* † | *wene* † | *hɔc* | *χuš* | *höč* | *xočʼ* |
-| house | \**kʰatʰ* | *kát* | *urre* † | *sal* † | *qats* | *oy* † | *kat* |
-| dog | \**xalpa* | *halpa* | *sax* † | *haapa* | *gʷiz* † | *halpa* | *xivt* † |
-| grain | \**kʰaš* | *káš* | *xaš* | *kas* | *qaš* | *čäs* | *kaš* |
+| night | \**buč* | *kiebrà* † | *wene* † | *puc* | *buš* | *büč* | *bučʼ* |
+| house | \**lupʰ* | *lup* | *urre* † | *ɲɛp* † | *lupf* | *oy* † | *lup* |
+| dog | \**xulta* | *hulta* | *sax* † | *hʊʊta* | *gʷiz* † | *hulta* | *xivt* † |
+| grain | \**kʰoš* | *kóš* | *xoš* | *kɔs* | *quš* | *čös* | *koš* |
 | see | \**lōt-* | *luot* | *lūt* | *lɔt* | *lut* | *loot* | *lōtʼ* |
-| die | \**nuld-* | *tór* † | *lak-* † | *naɔl* † | *gut-* † | *nulde* | *nuld* |
-| three | \**tʰal* | *tál* | *θal* | *tal* | *tsal* | *tal* | *tal* |
+| die | \**nuld-* | *tór* † | *lak-* † | *laʊk* † | *gut-* † | *nulde* | *nuld* |
+| three | \**tʰox* | *tóh* | *θoh* | *tɔh* | *tsuχ* | *toh* | *tox* |
 | name | \**ťeli* | *čeli* | *čele* | *cɛlɪ* | *čli* | *telli* | *ťʼel* |
 
 Replacements:
-- **1.1:** *wena* "woman" is the old word for spouse; *pirpas* "blood" is "heart-water"; *lietna* "night" is "not-day"; *tór* "die" is "go"; *púr* "bone" is the old forebear root (see *Branch 1.1*).
+- **1.1:** *waha* "woman" is the old word for spouse; *pil-pum* "blood" is "heart-water"; *kiebrà* "night" is "not-day"; *tór* "die" is "go"; *púr* "bone" is the old forebear root (see *Branch 1.1*).
 - **1.2:** all from [[langfam-468s-0306w|Family 20]]: *tolle* (\**tolli*), *pela* "mountain" (\**pæla* "slope"), *wene* (\**hwæny*), *urre* (\**yrro*), *sax* (\**ssæx*), *lak-* (\**hlæk-*).
-- **1.3:** *ɲɔsɪn* "sun" is "sky-eye"; *pɛɛtɪ* "sky" is "tree-shade", the canopy; *sɔɔk* is the old word for hill; *sal* "hut" is the old willow, now any bent sapling; *naɔl* "die" is "not be". The old mountain word *kpəl* now names the giants.
+- **1.3:** *ɲɔwsɪp* "sun" is "sky-eye"; *pɛɛtɪ* "sky" is "tree-shade", the canopy; *sɔɔk* is the old word for hill; *ɲɛp* "hut" is the old willow, now any bent sapling; *laʊk* "die" is "not be". The old mountain word *kpəɲ* now names the giants.
 - **1.4:** from [[langfam-036s-0454w|Family 37]]: *χamq* (\**ʁəmq*), *nil* (\**nəɬ*), *χums* (\**ʁʷəmc*), *tlaqʷ* (\**ƛ'aq'ʷ*), *gʷiz* (\**gʷəz*); from the Hirkhē ([[langfam-022s-0566w|Family 16]]): *wuχar* (\**voxar*), *gut-* (\**ghot-*). The old words for head, eye and hand became prepositions.
 - **1.5:** *oy* "tent, household" and *tsit* "pine" from [[langfam-428n-0576e|Family 7]] (\**oj*, \**tz'it*). The old tree word *pelte* now means driftwood.
-- **1.6:** *tlʼux* "mountain" and *xivt* "dog" from the Berkapkhē of branch 11.2 (\**tł'ux̱*, \**x̱iwt*).
+- **1.6:** *tlʼux* "mountain" and *xivt* "dog" from the Berkapkhē of branch 11.2 (\**tł'ux̱*, \**x̱iwt*). The old mountain word lived on for the mountains that are gods (see *Branch 1.6*).
 
 **Regular sound correspondences.** The most useful are these. In 1.1 "H" and "L" mean a high or low tone on the next vowel. In 1.3 "+heavy" means the next vowel, and then the whole word, becomes heavy.
 
@@ -433,32 +433,32 @@ Replacements:
 Branch 1.1 is the family's giant, with three speakers in every four. It is the branch the neighbours know: the island seafarers took their tones and drummed register from it (see [[langfam-070n-0098w|Family 34]]).
 
 **Sound changes.**
-1. \**kʷ* and \**gʷ* became plain labials *p* and *b*: \**kʷir* > \**pir* (heart), \**gʷar* > \**bàr* (mountain).
-2. **Tonogenesis.** An aspirated stop raised the pitch of the vowel after it, even across *r* or *l*; a voiced stop lowered it. The aspirates then lost their breath, leaving only the high tone: \**kʰaš* > \**káš* (grain), \**tʰata* > \**táta* (father). The voiced stops stayed voiced. Like the "depressor" consonants of some southern African languages, they still carry the low tone: \**dolq* > \**dòlʔ* (pot). Every syllable now has a high, a mid (unmarked) or a low tone.
+1. \**kʷ* and \**gʷ* became plain labials *p* and *b*: \**kʷil* > \**pil* (heart), \**gʷaň* > \**bàñ* (mountain).
+2. **Tonogenesis.** An aspirated stop raised the pitch of the vowel after it, even across *r* or *l*; a voiced stop lowered it. The aspirates then lost their breath, leaving only the high tone: \**kʰoš* > \**kóš* (grain), \**tʰata* > \**táta* (father). The voiced stops stayed voiced. Like the "depressor" consonants of some southern African languages, they still carry the low tone: \**dolq* > \**dòlʔ* (pot). Every syllable now has a high, a mid (unmarked) or a low tone.
 3. In words of more than one syllable, the final consonant was lost. This took away almost every case ending: \**kʰadrar* (man, ergative) fell together with \**kʰadra* as \**kádrà*.
 4. A final stop other than \**q* was lost after *l, r, m, n*: \**pʰelt* > \**pél* (tree), \**sartʰ* > \**sar* (village).
 5. Long \**ē* and \**ō* broke into *ie* and *uo*, and the other long vowels became short: \**ēro* > \**iero* (sun), \**lōt-* > \**luot-* (see).
-6. \**q* became a glottal stop *ʔ*; \**h* was lost; \**x* weakened to *h*: \**lāqo* > \**laʔo* (lake), \**hosi* > \**osi*, \**xera* > \**hera*.
+6. \**q* became a glottal stop *ʔ*; \**h* was lost; \**x* weakened to *h*: \**sāqo* > \**saʔo* (lake), \**hosi* > \**osi*, \**xera* > \**hera*.
 7. The soft consonants simplified: \**ť* > *č*, \**ď* > *ǰ*, \**ň* > *ñ*, \**ľ* > *y*, \**ř* > *r*.
 
 **Grammar.**
 - **Ergative by word order.** When the case endings went (change 3), the ergative and the absolutive looked alike. Speakers had long added the absolutive noun after the verb as an afterthought ("he broke it, the pot"), and this became the rule. The absolutive now follows the verb, whether it is the object of a transitive verb or the subject of an intransitive one, and the ergative agent stays in front. The result is an ergative pattern carried by word order alone, which is very rare on Earth.
-- **What survived.** Gender vowels survive, because they are vowels: *-a* living, *-i* shade, *-o* holy, none for things. The verb still ends in the gender vowel of the absolutive. Only the locative *-ti* survives of the cases. Pronouns are one syllable, so they kept their final *r*: \**ma* "I" against \**mar* "I (agent)".
+- **What survived.** Gender vowels survive, because they are vowels: *-a* living, *-i* shade, *-o* holy, none for things. The verb still ends in the gender vowel of the absolutive. Only the locative *-ti* survives of the cases. Pronouns are one syllable, so they kept their final *r*: \**ʔa* "I" against \**ʔar* "I (agent)".
 - **Aspect.** The verb keeps the softened perfective: \**luot* "see" against \**luoč* "see fully".
 
 | Proto-1.1 | Gloss | Translation |
 |---|---|---|
-| \**Kádrà krápu dòlʔ.* | man break-PST pot | The man broke the pot. |
-| \**Krápu dòlʔ.* | break-PST pot | The pot broke. |
-| \**Mar luočurno rudò.* | I.ERG see.PFV-PST-1SG.ERG-HOLY river.HOLY | I saw the river (the god). |
+| \**Kádrà klétu dòlʔ.* | man break-PST pot | The man broke the pot. |
+| \**Klétu dòlʔ.* | break-PST pot | The pot broke. |
+| \**ʔar luočurno mugò.* | I.ERG see.PFV-PST-1SG.ERG-HOLY river.HOLY | I saw the river (the god). |
 
-**The dead in the thing gender.** In Proto-1.1 the dead left the shade gender for the thing gender: a dead grandparent is \**púr*, "bones", not \**púrti*. Its speakers believed the dead leave entirely, and that what remains is bones and a name. So the root \**pʰurt-* "forebear" became the everyday word for any bone, and replaced \**xast*. A ghost story still uses the shade form, but as a tale of something that cannot be. "Changing the vowel" at a burial became "taking the vowel away".
+**The dead in the thing gender.** In Proto-1.1 the dead left the shade gender for the thing gender: a dead grandparent is \**púr*, "bones", not \**púrti*. Its speakers believed the dead leave entirely, and that what remains is bones and a name. So the root \**pʰurt-* "forebear" became the everyday word for any bone, and replaced \**xelk*. A ghost story still uses the shade form, but as a tale of something that cannot be. "Changing the vowel" at a burial became "taking the vowel away".
 
 **New words.** The tropical vocabulary is new, built from old roots or borrowed. The older compounds put the head last, as in the proto-language; the newer ones put it first:
-- \**pél-kép* "palm" ("head-tree", a tree that is all crown);
+- \**pél-kíʔ* "palm" ("head-tree", a tree that is all crown);
 - \**lubì* "yam", \**pobà* "oil palm" and \**dàgà* "rainy season", of unknown origin, probably from the dry-forest farmers whom 1.1 absorbed (their low tones come from the voiced stops, as usual);
-- \**ʔaš-pas* "monsoon wind" ("wind-water");
-- \**halpa rudò* "crocodile" ("the river god's dog");
+- \**ʔaš-pum* "monsoon wind" ("wind-water");
+- \**hulta mugò* "crocodile" ("the river god's dog");
 - \**túl-pél* "slit drum" ("ear-timber");
 - from the forebears of the island seafarers (Family 34): \**lóme* "sea" and \**káwe* "net".
 
@@ -473,29 +473,29 @@ The crop words travelled on. Branch 7.4 of [[langfam-428n-0576e|Family 7]] borro
 
 | Proto-1 | Proto-1.1 | Meaning |
 |---|---|---|
-| \**yūla* | \**yula* | person |
+| \**yūqa* | \**yuʔa* | person |
 | \**kʰadra* | \**kádrà* | man |
-| \**yuta* | \**yuta* | woman |
+| \**yuta* | \**yuta* | woman (old word, giving way to \**waha*) |
 | \**tʰata* | \**táta* | father |
 | \**ama* | \**ama* | mother |
-| \**nipa* | \**nipa* | child |
-| \**kʰep* | \**kép* | head |
-| \**sīn* | \**sin* | eye |
-| \**kʷir* | \**pir* | heart |
-| \**kʷas* | \**pas* | water |
-| \**lāqo* | \**laʔo* | lake |
-| \**gʷar* | \**bàr* | mountain |
+| \**mepa* | \**mepa* | child |
+| \**kʰiq* | \**kíʔ* | head |
+| \**tsīb* | \**tsib* | eye |
+| \**kʷil* | \**pil* | heart |
+| \**kʷum* | \**pum* | water |
+| \**sāqo* | \**saʔo* | lake |
+| \**gʷaň* | \**bàñ* | mountain |
 | \**pʰelt* | \**pél* | tree, timber |
-| \**drūn* | \**drùn* | oak |
+| \**brūl* | \**brùl* | oak |
 | \**pʰīn* | \**pín* | seed |
 | \**xēs* | \**hies* | salt |
 | \**ēro* | \**iero* | sun |
 | \**ňōw* | \**ñuow* | sky |
-| \**lēt* | \**liet* | day |
+| \**kēb* | \**kieb* | day |
 | \**ťeli* | \**čeli* | name |
-| \**kʰaš* | \**káš* | grain |
+| \**kʰoš* | \**kóš* | grain |
 | \**dolq* | \**dòlʔ* | pot |
-| \**taruka* | \**taruka* | ox |
+| \**tuneka* | \**tuneka* | ox |
 | \**gorna* | \**gòrna* | pig |
 | \**lōt-* | \**luot* | see |
 | \**dōs* | \**dùos* | star |
@@ -508,63 +508,63 @@ The ancestors of 1.2 crossed the sea from the central branches' lands and settle
 
 **Sound changes.**
 1. \**h* was lost, then \**x* weakened to *h*: \**hosi* > \**ose*, \**xera* > \**hera*.
-2. The aspirates became fricatives, through the Proto-Western affricates: \**pʰ* > *f*, \**tʰ* > *θ*, \**kʰ* > *x*: \**pʰurt-* > \**furt*, \**kʰatʰ* > \**xaθ*.
-3. The voiced stops became fricatives too: \**b d g* > *v ð ɣ*, \**ď* > *ž*. \**gʷ* became *w*, and \**kʷ* became the cluster *kw*: \**dolq* > \**ðolk* (pot), \**gʷar* > \**war*.
+2. The aspirates became fricatives, through the Proto-Western affricates: \**pʰ* > *f*, \**tʰ* > *θ*, \**kʰ* > *x*: \**pʰurt-* > \**furt*, \**tʰox* > \**θoh* (three), \**kʰoš* > \**xoš*.
+3. The voiced stops became fricatives too: \**b d g* > *v ð ɣ*, \**ď* > *ž*. \**gʷ* became *w*, and \**kʷ* became the cluster *kw*: \**dolq* > \**ðolk* (pot), \**gʷaň* > \**wan*.
 4. \**q* merged with *k*. The soft consonants hardened: \**ť* > *č*; \**ň, ľ, ř* > *n, l, r*.
 5. Final unstressed \**-i* and \**-o* merged as *-e*: \**pʰurti* (ghost) and \**pʰurto* (ancestor-god) both became \**furte*.
-6. A vowel shift: \**ī* > *ei*, \**ū* > *ou*, and then \**ē* > *ī*, \**ō* > *ū*: \**sīn* > \**sein* (eye), \**drūn* > \**ðroun*, \**ēro* > \**īre* (sun), \**lōro* > \**lūre* (moon).
+6. A vowel shift: \**ī* > *ei*, \**ū* > *ou*, and then \**ē* > *ī*, \**ō* > *ū*: \**tsīb* > \**tseiv* (eye), \**brūl* > \**vroul*, \**ēro* > \**īre* (sun), \**lōro* > \**lūre* (moon).
 
 **Grammar.**
 - **Three genders.** Change 5 joined the shade and holy genders as the **unseen gender** in *-e*. The theology followed the sound change: 1.2 priests teach that ghosts and gods are one people, the unseen, and that the dead join the gods. Living *-a* and thing (no ending) stay apart.
 - **The ergative became a nominative.** Family 20 and the highland peoples mark subjects alike, whatever the verb. Bilingual speakers carried that habit into their Family 1 speech. The ergative ending *-r* spread to the subjects of intransitive verbs, and shade and thing nouns, which never had an ergative, took it too. The old absolutive, with no ending, is now the object and citation form. The result is a **marked nominative**: the subject carries the ending and the object is bare, as in some Cushitic languages. The verb's gender vowel moved over to agree with the subject.
-- **Verb second.** From Family 20, Proto-1.2 took verb-second order: the finite verb comes second, after whatever the speaker puts first. The language kept four cases: nominative *-r*, bare object, genitive *-s* and locative *-te*.
+- **Verb second.** From Family 20, Proto-1.2 took verb-second order: the finite verb comes second, after whatever the speaker puts first. The language kept four cases: nominative *-r*, bare object, genitive *-h* and locative *-te*.
 
 | Proto-1.2 | Gloss | Translation |
 |---|---|---|
 | \**Xaðrar θorura.* | man-NOM go-PST-LIV | The man went. |
-| \**Forðu fenurī youlīr.* | field-PL sow-PST-LIV.PL people-NOM | The fields, the people sowed (them). |
+| \**Forðu fenurī youkīr.* | field-PL sow-PST-LIV.PL people-NOM | The fields, the people sowed (them). |
 
 **New words.**
 - From Family 20, the highland herders: *tolle* "head", *pela* "mountain" (from "slope"), *wene* "night", *urre* "house", *sax* "dog", *lak-* "die" (a polite word, at first), and words for the steep fields, such as *pella* "terrace".
-- The coast and rainforest words are native compounds: \**kwas-war* "waterfall" ("water-mountain"), \**īre-felt* "palm" ("sun-tree").
+- The coast and rainforest words are native compounds: \**kwum-wan* "waterfall" ("water-mountain"), \**īre-felt* "palm" ("sun-tree").
 - The rice words of 1.2.4 came later, by sea.
-- From the cloud-forest people of [[langfam-165s-0224w|Family 54]], the hill dialects took *lome* "the afternoon cloud", from its \**lôme*.
-- In the valleys of 1.2.4, a sentence-final *qa* marks the local accent. It is the turn particle \**qa* "your turn" of [[langfam-116s-0197w|Family 141]], whose speakers nearly all speak 1.2.4 as well.
+- From the cloud-forest people of [[langfam-165s-0224w|Family 54]], the hill dialects took *lailan* "the afternoon cloud", from its \**laɨ́lã*.
+- In the valleys of 1.2.4, a sentence-final *no* marks the local accent. It is the turn particle \**nɔ́* "your turn" of [[langfam-116s-0197w|Family 141]], whose speakers nearly all speak 1.2.4 as well.
 
 **Speech and use.**
-- **The unseen are addressed together.** Prayers open with \**ki furte*, "you unseen", which calls on gods and the family dead at once. To single out one's own dead in a prayer is thought greedy.
+- **The unseen are addressed together.** Prayers open with \**pi furte*, "you unseen", which calls on gods and the family dead at once. To single out one's own dead in a prayer is thought greedy.
 - **The first word.** In a verb-second language, what comes first is what the sentence is about. Polite speech puts the listener or their household first. Blunt speech puts the thing wanted first.
 
 **Words.**
 
 | Proto-1 | Proto-1.2 | Meaning |
 |---|---|---|
-| \**yūla* | \**youla* | person |
+| \**yūqa* | \**youka* | person |
 | \**kʰadra* | \**xaðra* | man |
 | \**tʰata* | \**θata* | father |
-| \**nipa* | \**nipa* | child |
+| \**mepa* | \**mepa* | child |
 | \**pʰurt-* | \**furt* | forebear |
-| \**sīn* | \**sein* | eye |
+| \**tsīb* | \**tseiv* | eye |
 | \**tʰul* | \**θul* | ear |
-| \**kʷir* | \**kwir* | heart |
+| \**kʷil* | \**kwil* | heart |
 | \**hosi* | \**ose* | breath, soul |
-| \**rūd-* | \**rouð* | flowing water |
-| \**lāqo* | \**lāke* | lake |
+| \**mūg-* | \**mouɣ* | flowing water |
+| \**sāqo* | \**sāke* | lake |
 | \**pʰelt* | \**felt* | tree, timber |
-| \**drūn* | \**ðroun* | oak |
+| \**brūl* | \**vroul* | oak |
 | \**pʰīn* | \**fein* | seed |
 | \**ēro* | \**īre* | sun |
 | \**lōro* | \**lūre* | the great moon; a month |
-| \**ňumi* | \**nume* | dream |
+| \**ňoli* | \**nole* | dream |
 | \**ťeli* | \**čele* | name |
 | \**pʰord* | \**forð* | field |
-| \**kʰaš* | \**xaš* | grain |
-| \**kʰatʰ* | \**xaθ* | house |
+| \**kʰoš* | \**xoš* | grain |
+| \**lupʰ* | \**luf* | house (old word, giving way to \**urre*) |
 | \**dolq* | \**ðolk* | pot |
 | \**ďalq* | \**žalk* | millstone |
 | \**lōt-* | \**lūt* | see |
 | \**damb-* | \**ðamv* | know |
-| \**tʰal* | \**θal* | three |
+| \**tʰox* | \**θoh* | three |
 
 ### Branch 1.3
 
@@ -579,24 +579,24 @@ Branch 1.3 is the family's surprise: the descendants of grain farmers became for
 4. After a voiced stop (even across a liquid), a vowel was instead **heavy**, said with the root of the tongue pushed forward and the throat wide: *ə e i o u*. This is the same kind of contrast as "advanced tongue root" in many African languages.
 5. **Heaviness is dominant**: one heavy vowel makes every vowel of the word heavy. \**kʰadra* > \**kətlə* (man); \**ilda* > \**iitə*.
 6. All stops fell together as voiceless: \**b d g* > *p t k*, the aspirates lost their breath, \**gb* became *kp*, and \**ť ď č* > *c*. The old voicing now survives only as the heaviness of the vowels.
-7. An initial stop lost a following liquid (\**kʰrap-* > \**kap-*). *r* merged with *l*, and \**ř ľ* > *y*.
+7. An initial stop lost a following liquid (\**kʰlet-* > \**kɛt-*). *r* merged with *l*, and \**ř ľ* > *y*.
 8. \**h* was lost and \**x* became *h*; \**š, ts* > *s*; \**ň* > *ɲ*.
 9. A nasal voiced the stop after it: \**tʰunk* > \**tʊŋg* (winter), \**damb-* > \**təmb-* (know).
 10. *l* before a consonant was lost, lengthening the vowel: \**pʰurt-* > \**pʊʊt*, \**dolq* > \**took*, \**gorna* > \**koonə*.
 
 **Grammar.**
-- **A fifth gender, for the great.** To speakers of Proto-1.3 the Hanëkhē were "mountains", \**kpəl* (\**gʷar*). They are people three metres tall who live for centuries and remember everything. The word became a suffix, *-kpə*, used for the giants, then for the largest beasts and trees, and then for anything the speaker wishes to honour. As the **great gender**, it takes its own agreement on the verb. Because *kpə* is heavy, it makes the verb heavy too.
-- **A hearing evidential.** In the forest one hears far more than one sees. The verb \**kʰul-* "hear" became a suffix *-kʊl*, "known by ear": a sentence without it claims the speaker saw the event.
-- **Kept.** Ergative case (*-l*, from \**-r*), verb-final order and the other genders. Grain-farming words lost their meanings: \**kas* (grain) now means any wild grass-seed, \**talʊka* (ox) the forest buffalo, and \**tək-* (plough) "to dig with a stick".
+- **A fifth gender, for the great.** To speakers of Proto-1.3 the Hanëkhē were "mountains", \**kpəɲ* (\**gʷaň*). They are people three metres tall who live for centuries and remember everything. The word became a suffix, *-kpə*, used for the giants, then for the largest beasts and trees, and then for anything the speaker wishes to honour. As the **great gender**, it takes its own agreement on the verb. Because *kpə* is heavy, it makes the verb heavy too.
+- **A hearing evidential.** In the forest one hears far more than one sees. The verb \**kʰob-* "hear" became a suffix *-kɔp*, "known by ear": a sentence without it claims the speaker saw the event.
+- **Kept.** Ergative case (*-l*, from \**-r*), verb-final order and the other genders. Grain-farming words lost their meanings: \**kɔs* (grain) now means any wild grass-seed, \**tʊnɛka* (ox) the forest buffalo, and \**tom-* (plough) "to dig with a stick".
 
 | Proto-1.3 | Gloss | Translation |
 |---|---|---|
-| \**Kətləl kpəl locul-kpə.* | man-ERG giant see.PFV.PST-GREAT | The man saw a giant. (The great-gender ending has made the verb heavy: *lɔcʊl* > *locul*.) |
-| \**Haapa nɛkʊla-kʊl.* | dog come.PST-LIV-HEARD | A dog came (I heard it). |
+| \**Kətləl kpəɲ locul-kpə.* | man-ERG giant see.PFV.PST-GREAT | The man saw a giant. (The great-gender ending has made the verb heavy: *lɔcʊl* > *locul*.) |
+| \**Hʊʊta nɛkʊla-kɔp.* | dog come.PST-LIV-HEARD | A dog came (I heard it). |
 
 **New words.**
-- \**pɛɛtɪ* "sky", literally "the tree's shade" (shade gender), since the sky is the canopy; \**ɲɔsɪn* "sun", "sky-eye".
-- \**sal* "hut", from the old willow word, now any bent sapling.
+- \**pɛɛtɪ* "sky", literally "the tree's shade" (shade gender), since the sky is the canopy; \**ɲɔwsɪp* "sun", "sky-eye".
+- \**ɲɛp* "hut", from the old willow word, now any bent sapling.
 - From the Hanëkhē (Family 56) come names for the giant plants and game of the basins, and the custom of greeting them by their lineage.
 
 **Speech and use.**
@@ -610,26 +610,26 @@ Branch 1.3 is the family's surprise: the descendants of grain farmers became for
 |---|---|---|
 | \**kʰadra* | \**kətlə* | man |
 | \**yuta* | \**yʊta* | woman |
-| \**nipa* | \**nɪpa* | child |
+| \**mepa* | \**mɛpa* | child |
 | \**ilda* | \**iitə* | younger sibling |
 | \**pʰurt-* | \**pʊʊt* | forebear |
-| \**sīn* | \**sɪn* | eye |
-| \**kʷir* | \**kpɪl* | heart |
-| \**kʷas* | \**kpas* | water |
+| \**tsīb* | \**sɪp* | eye |
+| \**kʷil* | \**kpɪl* | heart |
+| \**kʷum* | \**kpʊm* | water |
 | \**hosi* | \**ɔsɪ* | breath, soul |
 | \**tsolk* | \**sɔɔk* | hill |
 | \**pʰelt* | \**pɛɛt* | tree, timber |
-| \**drūn* | \**tun* | oak |
+| \**brūl* | \**pul* | oak |
 | \**xera* | \**hɛla* | fire |
-| \**ēro* | \**ɛlɔ* | sun |
-| \**ňumi* | \**ɲʊmɪ* | dream |
+| \**ēro* | \**ɛlɔ* | sun (old word, giving way to \**ɲɔwsɪp*) |
+| \**ňoli* | \**ɲɔlɪ* | dream |
 | \**ťeli* | \**cɛlɪ* | name |
-| \**kʰaš* | \**kas* | grain |
+| \**kʰoš* | \**kɔs* | grain |
 | \**ďalq* | \**cəək* | millstone |
 | \**dolq* | \**took* | pot |
-| \**taruka* | \**talʊka* | ox |
+| \**tuneka* | \**tʊnɛka* | ox |
 | \**gorna* | \**koonə* | pig |
-| \**xalpa* | \**haapa* | dog |
+| \**xulta* | \**hʊʊta* | dog |
 | \**damb-* | \**təmb* | know |
 | \**tʰunk* | \**tʊŋg* | winter |
 | \**lōt-* | \**lɔt* | see |
@@ -646,19 +646,19 @@ Branch 1.4 settled among the ejective-rich mountain people of [[langfam-036s-045
 3. The other aspirates became affricates: \**pʰ* > *pf*, \**tʰ* > *ts*. These are the Proto-Western affricates, kept.
 4. The soft consonants: \**ť* > *č*, \**ď* > *j*, \**ň* > *ñ*, \**ľ ř* > *l r*.
 5. Five vowels became three: *e* > *i*, *o* > *u*, and length was lost.
-6. Stress moved to the end of the word, and **a first vowel between two single consonants was lost**: \**taruka* > \**truka* (ox), \**nipa* > \**npa* (child), \**tʰata* > \**tsta* (father).
-7. A *y* or *w* left before a consonant became *i* or *u*: \**yūla* > *yla* > \**ila* (person).
+6. Stress moved to the end of the word, and **a first vowel between two single consonants was lost**: \**tuneka* > \**tnika* (ox), \**mepa* > \**mpa* (child), \**tʰata* > \**tsta* (father).
+7. A *y* or *w* left before a consonant became *i* or *u*: \**yūqa* > *yʕa* > \**iʕa* (person).
 
 **Grammar.**
-- **Prefix conjugation.** Subject pronouns stood before the verb. Change 6 stripped their vowels and fused them on as prefixes: \**ma kʰul* > \**mqul* "I hear", \**ki kʰul* > \**kqul* "you hear", \**sa kʰul* > \**squl* "he, she hears", \**mēli kʰul* > \**mliqul* "we hear". The prefix marks the subject of every verb, transitive or not, so the ergative was lost. The case endings were given up too, in favour of word order and prepositions. 1.4's neighbours to the west also mark subjects alike.
+- **Prefix conjugation.** Subject pronouns stood before the verb. Change 6 stripped their vowels and fused them on as prefixes: \**qa kʰob* > \**ʕqub* "I hear", \**pi kʰob* > \**pqub* "you hear", \**ča kʰob* > \**šqub* "he, she hears", \**qēli kʰob* > \**ʕliqub* "we hear". The prefix marks the subject of every verb, transitive or not, so the ergative was lost. The case endings were given up too, in favour of word order and prepositions. 1.4's neighbours to the west also mark subjects alike.
 - **Verb first.** With the subject already on the verb, the verb moved to the front, as in Family 37. Order is verb–subject–object.
-- **Prepositions from the body.** As in many languages, body parts became prepositions: \**qip* "head" > "on", \**sin* "eye" > "before", \**mak* "hand" > "by, with". New words for the body parts themselves were then borrowed from Family 37.
-- **Gender survives by accident.** The third-person prefix kept its gender vowel only where change 6 could not take it, before a root that starts with two consonants: \**saqrap* "he breaks", \**suqrap* "the god breaks", \**siqrap* "it breaks". The same happens after the negative *n-*, which itself took the deleted vowel's place: \**nsuqul* "the god does not hear". Everywhere else the prefix is just *s-*. Learners find this the hardest thing in the language.
+- **Prepositions from the body.** As in many languages, body parts became prepositions: \**qiʕ* "head" > "on", \**sib* "eye" > "before", \**sut* "hand" > "by, with". New words for the body parts themselves were then borrowed from Family 37.
+- **Gender survives by accident.** The third-person prefix kept its gender vowel only where change 6 could not take it, before a root that starts with two consonants: \**šaqlit* "he breaks", \**šuqlit* "the god breaks", \**šiqlit* "it breaks". The same happens after the negative *r-*, which itself took the deleted vowel's place: \**ršuqub* "the god does not hear". Everywhere else the prefix is just *š-*. Learners find this the hardest thing in the language.
 
 | Proto-1.4 | Gloss | Translation |
 |---|---|---|
-| \**Squl qadra npa.* | 3SG-hear man child | The man hears the child. |
-| \**Nsuqul χru.* | NEG-3SG.HOLY-hear god | The god does not hear. |
+| \**Šqub qadra mpa.* | 3SG-hear man child | The man hears the child. |
+| \**Ršuqub χru.* | NEG-3SG.HOLY-hear god | The god does not hear. |
 
 **New words.**
 - From Family 37: \**χamq* "head", \**nil* "eye", \**χums* "hand", \**tlaqʷ* "mountain", \**gʷiz* "dog", \**kʷult* "glacier" (\**k'ʷəlt'*), \**kʷač* "bamboo" (\**k'ʷač'*). Their ejectives became plain stops.
@@ -666,38 +666,38 @@ Branch 1.4 settled among the ejective-rich mountain people of [[langfam-036s-045
 - For the ice-field daughters, words for crevasse and snow-bridge were built later from "mouth" and "back".
 
 **Speech and use.**
-- **Word duels.** From the Hirkhē, 1.4 speakers took formal duels of words, \**tazur-*, for settling disputes between villages. The insults are built on gender: a duellist who calls the other's ancestors *si-* "it" has crossed the line.
+- **Word duels.** From the Hirkhē, 1.4 speakers took formal duels of words, \**tazur-*, for settling disputes between villages. The insults are built on gender: a duellist who calls the other's ancestors *ši-* "it" has crossed the line.
 - **Guests and the Hunkhē.** In the north, where Hunkhē live alongside 1.4 speakers, a lip-free way of speaking grew up for talk with them, with *p b m* said as *h ɦ n*. In one sub-branch (1.4.3) it has become the ordinary pronunciation, an areal change shared with the small branch 1.18.
 
 **Words.**
 
 | Proto-1 | Proto-1.4 | Meaning |
 |---|---|---|
-| \**yūla* | \**ila* | person |
+| \**yūqa* | \**iʕa* | person |
 | \**kʰadra* | \**qadra* | man |
 | \**yuta* | \**ita* | woman |
-| \**nipa* | \**npa* | child |
+| \**mepa* | \**mpa* | child |
 | \**tʰata* | \**tsta* | father |
 | \**kora* | \**kra* | elder sibling |
-| \**wena* | \**una* | spouse |
+| \**waxa* | \**uχa* | spouse |
 | \**pʰurt-* | \**pfurt* | forebear |
-| \**kʷir* | \**kʷir* | heart |
-| \**xast* | \**χast* | bone |
-| \**lāqo* | \**lʕu* | lake |
+| \**kʷil* | \**kʷil* | heart |
+| \**xelk* | \**χilk* | bone |
+| \**sāqo* | \**sʕu* | lake |
 | \**pʰelt* | \**pfilt* | tree, timber |
 | \**xera* | \**χra* | fire |
-| \**ēro* | \**iru* | sun |
+| \**ēro* | \**iru* | sun (old word, giving way to \**wuχar*) |
 | \**lōro* | \**lru* | the great moon; a month |
 | \**tisa* | \**tsa* | the small moon, "the quick one" |
-| \**ňumi* | \**ñmi* | dream |
+| \**ňoli* | \**ñli* | dream |
 | \**ťeli* | \**čli* | name |
-| \**kʰaš* | \**qaš* | grain |
-| \**kʰatʰ* | \**qats* | house |
+| \**kʰoš* | \**quš* | grain |
+| \**lupʰ* | \**lupf* | house |
 | \**ďalq* | \**jalʕ* | millstone |
-| \**taruka* | \**truka* | ox |
+| \**tuneka* | \**tnika* | ox |
 | \**raša* | \**rša* | cow |
 | \**misa* | \**msa* | sheep |
-| \**kʰanu* | \**qnu* | hundred |
+| \**kʰolu* | \**qlu* | hundred |
 | \**xāro* | \**χru* | god (holy gender) |
 
 ### Branch 1.5
@@ -707,30 +707,30 @@ Branch 1.4 settled among the ejective-rich mountain people of [[langfam-036s-045
 The ancestors of 1.5 were farmers who moved north beyond where grain will grow, and became herders. The branch kept the old ergative intact, and its sounds took on a northern look: long vowels and doubled consonants, preaspiration, and front–back vowel harmony.
 
 **Sound changes.**
-1. The soft consonants fronted the vowels next to them (*a o u* > *ä ö ü*), then lost their softness: \**raša* > \**rässä* (cow), \**ňumi* > \**nümmi* (dream).
+1. The soft consonants fronted the vowels next to them (*a o u* > *ä ö ü*), then lost their softness: \**raša* > \**rässä* (cow), \**ňoli* > \**nölli* (dream).
 2. **Front harmony.** A front vowel spread through the rest of the word, so every word is now front (*ä ö ü*) or back (*a o u*), with *e* and *i* neutral.
-3. No word may begin with two consonants; the first is dropped: \**drūn* > \**ruun* (oak), \**kʰrap-* > \**rap-* (break).
-4. **Preaspiration.** An aspirate after a vowel became *h* + stop: \**kʰatʰ* > *kaht* (house), \**pʰurtikʰ* > \**purtihče* (ghost, ablative; see change 8). Elsewhere the aspirates became plain.
-5. **Heavy first syllables.** After a short first vowel, a single consonant was doubled: \**taruka* > \**tarruka*, \**nipa* > \**nippa*.
-6. Long vowels are written double: \**sīn* > \**siin*.
+3. No word may begin with two consonants; the first is dropped: \**brūl* > \**ruul* (oak), \**kʰlet-* > \**let-* (break).
+4. **Preaspiration.** An aspirate after a vowel became *h* + stop: \**lupʰ* > *luhp* (house), \**pʰurtikʰ* > \**purtihče* (ghost, ablative; see change 8). Elsewhere the aspirates became plain.
+5. **Heavy first syllables.** After a short first vowel, a single consonant was doubled: \**tuneka* > \**tunneka*, \**mepa* > \**meppa*.
+6. Long vowels are written double: \**tsīb* > \**tsiib*.
 7. \**h* was lost at the start of words, and \**x* became *h*; \**kʷ* > *kv*, \**gʷ* > *v*.
 8. A word could not end in two consonants: final clusters took *-e* (*-ä* in front words): \**tʰunk* > \**tunke* > \**tunče* (winter), \**ďalq* > \**dälqä* (millstone).
-9. *k* became *č* before front vowels: \**kʰep* > \**čep* (head), \**ki* > \**či* (you).
+9. *k* became *č* before front vowels: \**kʰiq* > \**čiq* (head), \**kēb* > \**čeeb* (day).
 
 **Grammar.**
 - **The ergative intact.** Only living and holy nouns have an ergative; a shade agent is still ablative and a thing agent still instrumental.
-- **Agglutinative.** The endings were straightened out so that number and case come one after another: *yüülä* "person", *yüülä-r* (ergative), *yüülee* "people", *yüülee-r* (ergative).
+- **Agglutinative.** The endings were straightened out so that number and case come one after another: *yüüqä* "person", *yüüqä-r* (ergative), *yüüqee* "people", *yüüqee-r* (ergative).
 - **Ancestors in the holy gender.** On the tundra, the herd's welfare was put in the hands of the ancestors. Worshipped forebears moved into the holy gender, which can take the ergative, so the ancestors now act in grammar. Ordinary ghosts stay in the shade gender and still act only "from" (ablative).
 - **A perfective made of vowels.** The old perfective softened the root's last consonant. Under change 1 the softness passed into the vowels, so 1.5 marks the perfective by **front harmony**: *lootur* "saw" against *löötür* "saw through, saw fully".
 
 | Proto-1.5 | Gloss | Translation |
 |---|---|---|
-| \**Yüülär tarruka löötürä.* | person-ERG deer see.PFV-PST-LIV | The person saw the deer (fully, clearly). |
-| \**Purtor kahte herrur.* | forebear.HOLY-ERG house burn-PST | The ancestor burned the house. (Proto-1 used the ablative: \**pʰurtikʰ kʰatʰ xerur*, "from the ghost, the house burned".) |
+| \**Yüüqär tunneka löötürä.* | person-ERG deer see.PFV-PST-LIV | The person saw the deer (fully, clearly). |
+| \**Purtor luhpe herrur.* | forebear.HOLY-ERG house burn-PST | The ancestor burned the house. (Proto-1 used the ablative: \**pʰurtikʰ lupʰ xerur*, "from the ghost, the house burned".) |
 
 **New words.**
-- **Herd words** reuse the farm vocabulary: \**tarruka* (ox) now means the draught deer; \**čäs* (grain) means reindeer moss, the herd's "grain"; \**porde* (field) is a pasture; \**rak-* (plough) means to drive a sledge, "to furrow the snow".
-- **Snow words** are built from \**polče* (snow) and \**ris* (frost): \**polče-kal* "crust" ("snow-stone"), \**ris-ossi* "breath-frost on fur". Speakers distinguish more than forty kinds of snow by what it does to a sledge.
+- **Herd words** reuse the farm vocabulary: \**tunneka* (ox) now means the draught deer; \**čös* (grain) means reindeer moss, the herd's "grain"; \**porde* (field) is a pasture; \**rom-* (plough) means to drive a sledge, "to furrow the snow".
+- **Snow words** are built from \**polče* (snow) and \**ris* (frost): \**polče-kuh* "crust" ("snow-stone"), \**ris-ossi* "breath-frost on fur". Speakers distinguish more than forty kinds of snow by what it does to a sledge.
 - **Loans** from [[langfam-428n-0576e|Family 7]] to the south: \**oy* "tent, household" (\**oj*), \**tsit* "pine" (\**tz'it*).
 
 **Speech and use.**
@@ -741,31 +741,31 @@ The ancestors of 1.5 were farmers who moved north beyond where grain will grow, 
 
 | Proto-1 | Proto-1.5 | Meaning |
 |---|---|---|
-| \**yūla* | \**yüülä* | person |
+| \**yūqa* | \**yüüqä* | person |
 | \**yuta* | \**yüttä* | woman |
 | \**tʰata* | \**tatta* | father |
 | \**ama* | \**amma* | mother |
 | \**kora* | \**korra* | elder sibling |
-| \**wena* | \**wenna* | spouse |
+| \**waxa* | \**wahha* | spouse |
 | \**pʰurt-* | \**purte* | forebear |
-| \**kʰep* | \**čep* | head |
-| \**xast* | \**haste* | bone |
+| \**kʰiq* | \**čiq* | head |
+| \**xelk* | \**helče* | bone |
 | \**hosi* | \**ossi* | breath, soul |
-| \**lenč* | \**lenče* | tongue |
+| \**darč* | \**darče* | tongue |
 | \**ēro* | \**eero* | sun |
 | \**ňōw* | \**nööw* | sky |
 | \**pʰolk* | \**polče* | snow |
 | \**tʰunk* | \**tunče* | winter |
 | \**ťeli* | \**telli* | name |
-| \**ňumi* | \**nümmi* | dream |
-| \**kʰaš* | \**čäs* | grain |
-| \**kʰatʰ* | \**kahte* | house |
+| \**ňoli* | \**nölli* | dream |
+| \**kʰoš* | \**čös* | grain |
+| \**lupʰ* | \**luhpe* | house (the household is \**oy*) |
 | \**ďalq* | \**dälqä* | millstone |
-| \**taruka* | \**tarruka* | ox |
+| \**tuneka* | \**tunneka* | ox |
 | \**raša* | \**rässä* | cow |
 | \**misa* | \**missa* | sheep |
-| \**drūn* | \**ruun* | oak |
-| \**kʰrap-* | \**rap* | break |
+| \**brūl* | \**ruul* | oak |
+| \**kʰlet-* | \**let* | break |
 | \**nuld-* | \**nulde* | die |
 
 ### Branch 1.6
@@ -780,20 +780,20 @@ Branch 1.6 is the homeland branch: it stayed nearest the family's first country 
 3. **Umlaut.** A back vowel was fronted when the next syllable held *i*: *a o u* > *æ ø y* (and long \**ā ō ū* > *ǣ ǿ ȳ*).
 4. Final short *-i* was then lost in words of more than one syllable.
 5. *w* became *v*.
-6. Long \**ā* rounded to *ō*: \**xāro* > \**xōro* (god), \**sār* > \**sōr* (year).
+6. Long \**ā* rounded to *ō*: \**xāro* > \**xōro* (god), \**qāb* > \**qʼōb* (year).
 
 **Grammar.**
 - **Conservative.** Verb-final, ergative, with seven cases and the proto system of shade agents in the ablative and thing agents in the instrumental.
-- **The shade gender is now marked by umlaut.** Changes 3 and 4 took the shade ending *-i* but left its trace in the root: \**purtʼa* "a living grandparent", \**purtʼo* "an ancestor-god", \**pyrtʼ* "a grandparent's ghost", \**purtʼ* "the bones". The verb agrees by umlaut too. "Changing the vowel" at a burial is now literal: the root vowel itself is changed. The locative works the same way: \**kat* "house", \**kættʼ* "in the house".
+- **The shade gender is now marked by umlaut.** Changes 3 and 4 took the shade ending *-i* but left its trace in the root: \**purtʼa* "a living grandparent", \**purtʼo* "an ancestor-god", \**pyrtʼ* "a grandparent's ghost", \**purtʼ* "the bones". The verb agrees by umlaut too. "Changing the vowel" at a burial is now literal: the root vowel itself is changed. The locative works the same way: \**lup* "house", \**lyptʼ* "in the house".
 - **The oath mood.** Berkapkhē has a binding mood for oaths, and 11.2 brought it into the area. Proto-1.6 built its own from the borrowed noun \**qʼaxtʼ*, "oath", placed after the verb's person ending. A promise in this mood can be enforced at law.
 
 | Proto-1.6 | Gloss | Translation |
 |---|---|---|
-| \**Mar rȳd lōťʼyrn.* | I.ERG riverbed.SHADE see.PFV-PST-1SG.ERG-SHADE | I saw the old riverbed. (Proto-1 \**Mar rūdi lōťurni*) |
-| \**Mar kaš ralnqʼaxtʼ.* | I.ERG grain give-1SG.ERG-OATH | I swear to give the grain. |
+| \**Qʼar mȳg lōťʼyrn.* | I.ERG riverbed.SHADE see.PFV-PST-1SG.ERG-SHADE | I saw the old riverbed. (Proto-1 \**Qar mūgi lōťurni*) |
+| \**Qʼar koš ralnqʼaxtʼ.* | I.ERG grain give-1SG.ERG-OATH | I swear to give the grain. |
 
 **New words.**
-- **From the Berkapkhē** (11.2): \**tlʼux* "mountain", \**xivt* "dog", \**kʼvit* "glacier, old snow" (\**k'wit*), and words for contracts and witnesses.
+- **From the Berkapkhē** (11.2): \**tlʼux* "mountain", \**xivt* "dog", \**kʼvit* "glacier, old snow" (\**k'wit*), and words for contracts and witnesses. \**Tlʼux* was at first only the bare rock above the trees. The inherited \**gʷaň* stayed beside it for the mountains that people pray to, mostly in the holy gender (\**gʷaňo*). Much later, when 11.2's own sound changes had made its "mountain" and "die" sound alike, it took this second word from 1.6, which still had it.
 - **From Retachiw**, borrowed during the empire (4,800–3,000 years ago) in their Old Imperial forms, with plain stops, so after the ejective change:
   - \**kuna* "sea";
   - \**get-* "write";
@@ -802,11 +802,11 @@ Branch 1.6 is the homeland branch: it stayed nearest the family's first country 
   - \**waq* "market";
   - \**qasun* "iron";
   - \**har*, the empire's gods, kept apart from native \**xōro*, the gods of places.
-- **Coast words** are native: \**kʷʼas-kʼal* "skerry" ("water-stone"), \**lōqʼo-xōro* "fjord" ("lake of the god").
+- **Coast words** are native: \**kʷʼum-kʼux* "skerry" ("water-stone"), \**sōqʼo-xōro* "fjord" ("lake of the god").
 
 **Speech and use.**
 - **Oaths at law.** A sworn statement must contain the oath mood. Courts in 1.6 lands ask a witness to repeat their evidence with *-qʼaxtʼ*, as Berkapkhē courts ask for the binding mood.
-- **The house-folk.** The small [[aruseli|Aruseli]], who live hidden in old houses, are spoken of in the holy gender, as \**kat-xōro*, "the house's god". To call one "it" is believed to drive it out of the house.
+- **The house-folk.** The small [[aruseli|Aruseli]], who live hidden in old houses, are spoken of in the holy gender, as \**lup-xōro*, "the house's god". To call one "it" is believed to drive it out of the house.
 - **Two words for god.** A speaker who swears by \**har* means the law and the state; one who swears by \**xōro* means the river or the mountain. In a dispute, the second oath counts for more.
 
 **Words.**
@@ -816,27 +816,27 @@ Branch 1.6 is the homeland branch: it stayed nearest the family's first country 
 | \**yuta* | \**yutʼa* | woman |
 | \**tʰata* | \**tatʼa* | father |
 | \**kora* | \**kʼora* | elder sibling |
-| \**nipa* | \**nipʼa* | child |
+| \**mepa* | \**mepʼa* | child |
 | \**pʰurt-* | \**purtʼ* | forebear |
-| \**kʰep* | \**kepʼ* | head |
-| \**mak* | \**makʼ* | five ("hand") |
-| \**kʷir* | \**kʷʼir* | heart |
+| \**kʰiq* | \**kiqʼ* | head |
+| \**sut* | \**sutʼ* | five ("hand") |
+| \**kʷil* | \**kʷʼil* | heart |
 | \**hosi* | \**høs* | breath, soul |
-| \**tsil* | \**tsʼil* | hair |
-| \**kʷas* | \**kʷʼas* | water |
-| \**lāqo* | \**lōqʼo* | lake |
+| \**tsaň* | \**tsʼaň* | hair |
+| \**kʷum* | \**kʷʼum* | water |
+| \**sāqo* | \**sōqʼo* | lake |
 | \**tsolk* | \**tsʼolkʼ* | hill |
 | \**pʰolk* | \**polkʼ* | snow |
-| \**ňumi* | \**ňym* | dream |
+| \**ňoli* | \**ňøl* | dream |
 | \**ťeli* | \**ťʼel* | name |
-| \**qul* | \**qʼul* | hearth |
+| \**qub* | \**qʼub* | hearth |
 | \**dolq* | \**dolqʼ* | pot |
-| \**taruka* | \**tʼarukʼa* | ox |
-| \**xalpa* | \**xalpʼa* | dog |
+| \**tuneka* | \**tʼunekʼa* | ox |
+| \**xulta* | \**xultʼa* | dog (old word, giving way to \**xivt*) |
 | \**xāro* | \**xōro* | god (holy gender) |
-| \**sār* | \**sōr* | year |
+| \**qāb* | \**qʼōb* | year |
 | \**tsūq* | \**tsʼūqʼ* | count, reckon |
-| \**kʰrap-* | \**krapʼ* | break |
+| \**kʰlet-* | \**kletʼ* | break |
 | \**lōt-* | \**lōtʼ* | see |
 
 ### Smaller branches
@@ -887,20 +887,20 @@ Family 1's farmers were the first in much of the northwest and the tropics, and 
 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
-| [[langfam-448n-0251e|Family 11]], Proto-11 | grain, field, ox, plough, village | Proto-1 \**kʰaš*, \**pʰord*, \**taruka*, \**drak-*, \**sartʰ* | \**kash*, \**purt*, \**tarq*, \**traq-*, \**sart* | Before Proto-11 (about 6,900 years ago); voiced and aspirated stops made plain, *o* heard as *u* |
-| [[langfam-448n-0251e|Family 11]], 11.2 | sun, mountain, cow, haunt (of the dead) | 1.6 \**ēro*, \**gʷar*, \**raša*, \**ilg-* | *ero*, *gwar*, *rasha*, *ilg-* | To replace words that 11.2's mergers had made homophones |
-| [[langfam-486n-0245e|Family 22]], 22.1 | grain, field, ox | Proto-1 \**kʰaš*, \**pʰord*, \**taruka* | *kâsa*, *fûrda*, *tharuka* | From the farmers around the Lake Courts |
-| [[langfam-500n-0165e|Family 42]], 42.2 | field, grain, sow, plough, ox, flour, head | Proto-1 \**pʰord*, \**kʰaš*, \**pʰen-*, \**drak-*, \**taruka*, \**tsūr*, \**kʰep* | *pol*, *kasa*, *pene-*, *dalaka-*, *taluka*, *sul*, *kepe* | *pol* came through \**polo*, before 42.2 lost final vowels; *kepe* replaced the native word |
-| [[langfam-036s-0454w|Family 37]], 37.1 | grain, ox, sheep | \**kʰaš*, \**taruka*, \**misa*, as kept in the Western branches | *kaš*, *taruk*, *misa* | From Western farmers in the south, where 1.13 still lives (17°S 40°W) |
-| [[langfam-036s-0454w|Family 37]], 37.2 | cow, sheep, grain | 1.4 \**rša*, \**msa*, \**qaš* | *rša*, *msa*, *qaš* | After Proto-1.4 (about 5,400 years ago), when the flow of loans between 1.4 and 37.2 turned; clusters kept |
-| [[langfam-056n-0619w|Family 17]], 17.5 | elder sibling, a human, a human man | 1.4 \**kra*, \**ila*, \**qadra* | *kra*, *ila*, *kadra* | After 1.4's syncope; *kra* replaced a kin word that syncope had merged with "moon" |
+| [[langfam-448n-0251e|Family 11]], Proto-11 | grain, field, ox, plough, village | Proto-1 \**kʰoš*, \**pʰord*, \**tuneka*, \**drom-*, \**sartʰ* | \**kush*, \**purt*, \**tunk*, \**trum-*, \**sart* | Before Proto-11 (about 6,900 years ago); voiced and aspirated stops made plain, *o* heard as *u* |
+| [[langfam-448n-0251e|Family 11]], 11.2 | sun, mountain, cow, haunt (of the dead) | 1.6 \**ēro*, \**gʷaň*, \**raša*, \**ilg-* | *ero*, *gwan*, *rasha*, *ilg-* | To replace words that 11.2's mergers had made homophones. This was long after 1.6 had borrowed \**tlʼux* from 11.2's forebears; 1.6 had kept \**gʷaň* beside it for the mountain gods |
+| [[langfam-486n-0245e|Family 22]], 22.1 | grain, field, ox | Proto-1 \**kʰoš*, \**pʰord*, \**tuneka* | *kôsa*, *fûrda*, *thuneka* | From the farmers around the Lake Courts |
+| [[langfam-500n-0165e|Family 42]], 42.2 | field, grain, sow, plough, ox, flour, head | Proto-1 \**pʰord*, \**kʰoš*, \**pʰen-*, \**drom-*, \**tuneka*, \**tsūr*, \**kʰiq* | *pol*, *kosa*, *pene-*, *doloma-*, *tuneka*, *sul*, *kiki* | *pol* came through \**polo*, before 42.2 lost final vowels; *kiki* replaced the native word |
+| [[langfam-036s-0454w|Family 37]], 37.1 | grain, ox, sheep | \**kʰoš*, \**tuneka*, \**misa*, as kept in the Western branches | *koš*, *tunek*, *misa* | From Western farmers in the south, where 1.13 still lives (17°S 40°W) |
+| [[langfam-036s-0454w|Family 37]], 37.2 | cow, sheep, grain | 1.4 \**rša*, \**msa*, \**quš* | *rša*, *msa*, *quš* | After Proto-1.4 (about 5,400 years ago), when the flow of loans between 1.4 and 37.2 turned; clusters kept |
+| [[langfam-056n-0619w|Family 17]], 17.5 | elder sibling, a human, a human man | 1.4 \**kra*, \**iʕa*, \**qadra* | *kra*, *iʔa*, *kadra* | After 1.4's syncope; *kra* replaced a kin word that syncope had merged with "moon" |
 | [[langfam-408s-0497w|Family 13]], 13.4 | millet, upland cattle | 1.4 \**dugar*, \**gizam* (themselves Hirkhē loans) | *tùkàr*, *kìsam* | After Proto-13.4 (about 3,200 years ago); the voiced stops heard as low tone |
-| [[langfam-070n-0098w|Family 34]], Proto-34 | grain, clay pot, sheep, ox | 1.1 \**káš*, \**dòlʔ*, \**misa*, \**taruka* | \**kásu*, \**ɗolo*, \**misa*, \**taluka* | About 3,100 years ago or a little earlier: a high tone where the aspirate stood, an implosive for the low-toned voiced stop, *r* as *l* |
+| [[langfam-070n-0098w|Family 34]], Proto-34 | grain, clay pot, sheep, ox | 1.1 \**kóš*, \**dòlʔ*, \**misa*, \**tuneka* | \**kósu*, \**ɗolo*, \**misa*, \**tuneka* | About 3,100 years ago or a little earlier: a high tone where the aspirate stood, an implosive for the low-toned voiced stop |
 | [[langfam-070n-0098w|Family 34]], 34.1 (eastern half) | cow, and more words for grain, sheep and oxen | 1.1 *raša* | *lāsā* | With 1.1's two mid tones; the start of 34.1.2's middle tone |
 | [[langfam-428n-0576e|Family 7]], 7.4 | yam, oil palm, rainy season | eastern 1.1 \**lubì*, \**pobà*, \**dàgà* | *lumbi*, *pomba*, *ndanga* | After Proto-7.4 (about 3,200 years ago); low-toned voiced stops heard as prenasalised stops |
-| [[langfam-392s-0811e|Family 6]], 6.2 | a ghost; blessing, the richness of land | 1.1 \**osi*, \**wielo* (Proto-1 \**hosi*, \**wēlo*) | *ohi*, *welu* | Both taken into 6.2's "unseen" gender |
-| [[langfam-264n-0991e|Family 10]], 10.2 | water, stone, dog | eastern inland 1.11, 1.12, 1.14, from \**kʷas*, \**kal*, \**xalpa* | *kwat³³*, *kau³³*, *xau³³pa³³* | *kwat³³* replaced the old word for water in everyday speech |
-| [[langfam-264n-0991e|Family 10]], 10.5 | father, mother, dog, sleep | \**tʰata*, \**ama*, \**xalpa*, \**ňum-* | *tata*, *ama*, *xalpa*, *nyʊm* | After 10.5's chain shift (Proto-10.5 about 3,500 years ago), so *p* and *t* stay voiceless |
+| [[langfam-392s-0811e|Family 6]], 6.2 | a ghost; blessing, the richness of land | 1.1 \**osi*, \**yiepo* (Proto-1 \**hosi*, \**yēpo*) | *ohi*, *yepu* | Both taken into 6.2's "unseen" gender |
+| [[langfam-264n-0991e|Family 10]], 10.2 | water, stone, dog | eastern inland 1.11, 1.12, 1.14, from \**kʷum*, \**kux*, \**xulta* | *kwum³³*, *ku³³*, *xu³³ta³³* | *kwum³³* replaced the old word for water in everyday speech |
+| [[langfam-264n-0991e|Family 10]], 10.5 | father, mother, dog, sleep | \**tʰata*, \**ama*, \**xulta*, \**ňol-* | *tata*, *ama*, *xulta*, *nyɔl* | After 10.5's chain shift (Proto-10.5 about 3,500 years ago), so *t* stays voiceless |
 
 Features:
 - **Tone and the drummed register.** The island seafarers of [[langfam-070n-0098w|Family 34]] took two tones from 1.1 (high from the aspirates, low from the voiced stops) and its drummed speech; 34.1.2 later added a middle tone and a third drum lip, as in 1.1. In [[langfam-428n-0576e|Family 7]], 7.4 and 7.5 turned old consonant contrasts into tone in the same area and the same way.

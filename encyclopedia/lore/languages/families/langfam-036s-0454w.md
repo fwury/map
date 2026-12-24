@@ -484,7 +484,7 @@ The result is a branch with seven vowels (*i e ə a ā o u*) where the proto had
 | *Kəɣəb yeƛ'alk teydzəɣ.* | PFV-pass.into 3SG-ANC-plot in-3SG-son | His plot from the dead passed into his son. |
 
 **New words.**
-- **From [[langfam-461n-0234e|Family 1]],** the farmers of the lowlands: *kaš* (grain) from Proto-1 \**kʰaš*, *taruk* (ox) from \**taruka*, *misa* (sheep) from \**misa*.
+- **From [[langfam-461n-0234e|Family 1]],** the farmers of the lowlands: *koš* (grain) from Proto-1 \**kʰoš*, *tunek* (ox) from \**tuneka*, *misa* (sheep) from \**misa*.
 - **For terraces and fields,** from old roots: *ɣal ƛ'ok'* "mountain-slope", a terrace; *kalk* "on the plot", a field hut.
 - **Forest crops:** *ʔečk* (tuber) now means the planted yam, and wild tubers are *ʔečk təɬɣəɬ* "tuber in the forest".
 

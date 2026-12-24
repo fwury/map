@@ -37,9 +37,10 @@ This language has no known relatives. It is spoken on a hot, dry island off the 
 
 ### Sounds
 
-- **Consonants:** *p t k q*, *č ǰ* (/tʃ dʒ/), *s š* (/ʃ/), *x̌* (a uvular /χ/), *m n*, *l r*, *w y*: fifteen, written in the style of Americanist linguists.
-- **Vowels:** *a e i o u*.
-- **Syllables:** CV and CVC, ending in *q, š, n, l* or *r*. Stress is on the last syllable.
+- **Consonants:** \**t k*, \**b d g*, \**m n*, \**ɸ s*, \**r*, \**w y*: twelve. *ɸ* is an *f* made with both lips, like blowing out a flame. The language has *b* and *ɸ* but no *p*; Arabic, in the same way, has *b* and *f* but no *p*. There is no *l* either.
+- **Vowels:** *a e ə i ɨ o u*, each short or long. *ə* is the vowel at the end of *sofa*, and *ɨ* is said with the tongue high and in the middle of the mouth. Long vowels are marked *ː*.
+- **Syllables:** a syllable may open with one consonant, or with \**t k b d g ɸ s* followed by \**r*, \**w* or \**y*: \**bwabyám-* "catch", \**Díkbyi* "the great moon". It may end in one consonant, but not in \**w*. In quick speech \**ky* and \**gy* come close to the first sounds of *cheap* and *jeep*.
+- **Accent:** in every word of two syllables or more, one syllable is said on a high pitch, marked with an acute: \**róːmas* "person", \**yiwús* "man". The place has to be learned with the word. Verb endings never take it: a root of one syllable has the high pitch itself, so that a verb always falls at the end.
 
 ### Grammar
 
@@ -53,10 +54,10 @@ A child is fresh until the first time they go to sea, and salt after. The dead b
 
 | | Salt | Fresh |
 |---|---|---|
-| Acting subject | \**-aš* | \**-iq* |
-| Undergoing subject | \**-oš* | \**-uq* |
+| Acting subject | \**-gu* | \**-re* |
+| Undergoing subject | \**-wos* | \**-nə* |
 
-So \**šal-aš kur* "the man caught (it)", but \**sos-uq čir* "the child is crying". Demonstratives agree too: \**ša* "this (salt)", \**pi* "this (fresh)".
+So \**bwabyám-gu yiwús* "the man caught (it)", but \**nu-nə ɨy* "the child is crying". Demonstratives agree too: \**to* "this (salt)", \**mi* "this (fresh)".
 
 **Order** is verb, subject, object.
 
@@ -64,8 +65,8 @@ So \**šal-aš kur* "the man caught (it)", but \**sos-uq čir* "the child is cry
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Šal-aš kur čul.* | catch-ACT.SALT man fish | The man caught a fish. |
-| \**Sos-uq čir.* | cry-STAT.FRESH child | The child is crying. |
+| \**Bwabyám-gu yiwús bə.* | catch-ACT.SALT man fish | The man caught a fish. |
+| \**Nu-nə ɨy.* | cry-STAT.FRESH child | The child is crying. |
 
 ### Speech and use
 
@@ -77,40 +78,40 @@ So \**šal-aš kur* "the man caught (it)", but \**sos-uq čir* "the child is cry
 
 | Proto-form | Meaning | Gender |
 |---|---|---|
-| \**nayoš* | person | salt (adult) |
-| \**kur* | man | salt |
-| \**masaq* | woman | salt |
-| \**čir* | child | fresh |
-| \**x̌an* | sea | salt |
-| \**šel* | salt | salt |
-| \**čul* | fish | salt |
-| \**rotaš* | turtle | salt |
-| \**yečeq* | seabird | salt |
-| \**komuq* | boat | salt |
-| \**tapun* | net | salt |
-| \**siwuq* | rain | fresh |
-| \**puq* | fresh water | fresh |
-| \**riǰen* | rain cistern | fresh |
-| \**ǰite* | cactus | fresh |
-| \**lin* | seed | fresh |
-| \**sičer* | lizard | fresh |
-| \**čax̌aš* | fire | fresh |
-| \**qan* | stone | salt |
-| \**war* | sun | salt |
-| \**Yupor* | the great moon; a month | fresh |
-| \**Kušu* | the small moon | salt (it pulls the tides) |
-| \**šuq* | night | fresh |
-| \**x̌o* | ghost | fresh |
-| \**lo-* | go | |
-| \**pu-* | drink | From \**puq* |
-| \**tul-* | eat | |
-| \**šal-* | catch | |
-| \**nač-* | see | |
-| \**mur-* | give | |
-| \**rum-* | die | |
-| \**sos-* | cry | |
+| \**róːmas* | person | salt (adult) |
+| \**yiwús* | man | salt |
+| \**níri* | woman | salt |
+| \**ɨy* | child | fresh |
+| \**reːrúːs* | sea | salt |
+| \**syim* | salt | salt |
+| \**bə* | fish | salt |
+| \**ɸum* | turtle | salt |
+| \**ɸíːkoɸ* | seabird | salt |
+| \**káwi* | boat | salt |
+| \**wɨy* | net | salt |
+| \**yásboːd* | rain | fresh |
+| \**ɸud* | fresh water | fresh |
+| \**sáwiːb* | rain cistern | fresh |
+| \**teː* | cactus | fresh |
+| \**ríɸrur* | seed | fresh |
+| \**kɨː* | lizard | fresh |
+| \**ruː* | fire | fresh |
+| \**sensúb* | stone | salt |
+| \**naː* | sun | salt |
+| \**Díkbyi* | the great moon; a month | fresh |
+| \**Sren* | the small moon | salt (it pulls the tides) |
+| \**rɨr* | night | fresh |
+| \**ɸismét* | ghost | fresh |
+| \**yəs-* | go | |
+| \**ɸu-* | drink | From \**ɸud* |
+| \**wútra-* | eat | |
+| \**bwabyám-* | catch | |
+| \**eːk-* | see | |
+| \**on-* | give | |
+| \**bóbəː-* | die | |
+| \**nu-* | cry | |
 
-**Loans.** From Family 2's traders came *suku* (sand), from \**súku-wo*, which went into the salt gender, and *nama* (grain), from \**nàma-wo*, which went into the fresh, since it grows from rain.
+**Loans.** From Family 2's traders came *súku* (sand), from \**súku-wo*, which went into the salt gender, and *náma* (grain), from \**nàma-wo*, which went into the fresh, since it grows from rain.
 
 ### Today
 

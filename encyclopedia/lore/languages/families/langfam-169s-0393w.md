@@ -35,23 +35,38 @@ The language has no known relatives. Its ancestor, Pre-178, is reached only by c
 |---|---|
 | Spoken | Pre-178: perhaps 2,000 years ago, around 17°S 38°W; the language is 9,000 years old or more |
 | Homeland | ice fields and the sheltered rock valleys between them, about 4,000 m up and well below freezing; hunting birds and trapping in the valleys, guiding traders over the passes |
-| Typology | fusional; nominative–accusative; subject–object–verb |
+| Typology | fusional; tonal; nominative–accusative; subject–object–verb |
 | Signature | ingressive speech as grammar: words spoken on the in-breath are "kept": oaths, assent, the names of the dead |
 | Neighbours then | the herders of [[langfam-468s-0306w|Family 20]] below; the mountain peoples of [[langfam-036s-0454w|Family 37]] to the north; the trappers of [[langfam-180s-0356w|Family 104]] to the east |
 
 ### Sounds
 
-About 24 consonants, rich in hissing and lateral sounds, which can be made with the mouth nearly closed behind a hood: *s, z, sz* /ʃ/, *ż* /ʒ/, *c* /ts/, *cz* /tʃ/, *rz* (a trilled *r* with a buzz), *ł* (a hissed *l*), *l*, and *ch* /x/, beside *p, t, k, b, d, g, m, n, r, w, j* (/j/) and *h*. There are six vowels, *a, e, i, o, u* and *y* /ɨ/. Stress falls on the first syllable.
+**Consonants.** Seventeen. *ñ* is the *ny* of "canyon" and *ŋ* the *ng* of "sing", which may begin a word: \**ŋeglə́* "pass".
 
-**Ingressive speech.** Any word can be said on the out-breath, as usual, or on the **in-breath**, by speaking while drawing air in. Ingressive words are written here with ↓ before them.
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Fricative | | \**s, z* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
+| Liquid | | \**l, r* | | | |
+| Glide | \**w* | | \**y* | | |
+
+**Vowels.** Seven: *i, ɨ, u, e, ə, o, a*, where *ɨ* is a high central vowel and *ə* the *a* of "about".
+
+**Tones.** Two, on every syllable: high, written with an acute accent, and low, left unmarked. The voiced sounds *b, d, g* and *z* pull the voice down, so that a high tone after one of them starts low and rises: the first syllable of \**bólúm* "fire" climbs, and the second is level. Zulu has consonants that do the same.
+
+**Syllables.** A vowel, with at most one consonant before it and one after it. Any consonant but *z, h, w* and *y* may close a syllable, and *b, d, g* keep their voice there.
+
+**Ingressive speech.** Any word can be said on the out-breath, as usual, or on the **in-breath**, by speaking while drawing air in. Ingressive words are written here with ↓ before them. The in-breath changes the sounds. The voice is higher and rougher, and both tones move up together. *b, d, g* and *z* can hardly be voiced, and come out close to *p, t, k* and *s*; what still tells them apart is the pull they have on the tone, for the rise after an old *b* is heard inward as clearly as outward.
 
 ### Grammar
 
-**Nouns** take fused endings for case and number: nominative (none; plural \**-ei*), accusative \**-ał* (\**-ił*), genitive \**-cze* (\**-czi*), locative \**-ru* (\**-ri*). **Verbs** take fused endings for person and tense: present \**-sz* (I), \**-c* (you), none (he, she); past \**-szo*, \**-co*, \**-o*. Order is subject, object, verb, with possessors before the noun.
+**Nouns** take fused endings for case and number, in which the segments give the case and the tone gives the number, low for one and high for several: nominative (none; plural \**-í*), accusative \**-əl* (plural \**-ə́l*), genitive \**-mɨs* (\**-mɨ́s*), locative \**-ra* (\**-rá*). A noun that ends in a vowel drops it before an ending that begins with one. **Verbs** take fused endings for person and tense on the same plan, low for the present and high for the past: present \**-u* (I), \**-ɨŋ* (you), none (he, she); past \**-ú*, \**-ɨ́ŋ*, \**-í*. So \**nul-u* is "I see" and \**nul-ú* "I saw". Order is subject, object, verb, with possessors before the noun.
 
-**The kept mood.** The family's signature. Breath, \**chuła*, was believed to be a person's life, and the frozen wind of the high ice to steal it. A word breathed out goes into the wind; a word breathed in stays inside the speaker. So whatever must be kept is said inward:
-- **oaths and promises**: a verb said on the in-breath is binding. \**weł-sz* is "I go"; \**↓weł-sz* is "I will go, I promise";
-- **assent**: "yes" and the listener's "mm" are always inward, \**↓hy*;
+**The kept mood.** The family's signature. Breath, \**dɨñíb*, was believed to be a person's life, and the frozen wind of the high ice to steal it. A word breathed out goes into the wind; a word breathed in stays inside the speaker. So whatever must be kept is said inward:
+- **oaths and promises**: a verb said on the in-breath is binding. \**mód-u* is "I go"; \**↓mód-u* is "I will go, I promise";
+- **assent**: "yes" and the listener's "mm" are always inward, \**↓ki*;
 - **the names of the dead**, which must not be given to the wind;
 - **the mountain's name**, which is never said outward at all.
 
@@ -59,12 +74,12 @@ About 24 consonants, rich in hissing and lateral sounds, which can be made with 
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Szura chołe-ał ruł-o.* | hunter bird-ACC kill-PST.3SG | The hunter killed a bird. |
-| \**Sze rużno-ru ↓weł-sz.* | 1SG pass-LOC ↓go-PRS.1SG | I will go to the pass: I swear it. |
+| \**Ŋiñhɨ́l ébək-əl múk-í.* | hunter bird-ACC kill-PST.3SG | The hunter killed a bird. |
+| \**Lí ŋeglə́-ra ↓mód-u.* | 1SG pass-LOC ↓go-PRS.1SG | I will go to the pass: I swear it. |
 
 ### Speech and use
 
-- **Listening is breathing in.** A listener answers every phrase with an inward \**↓hy*. Silence means disagreement, and an outward "yes" means "yes, but I will not hold to it".
+- **Listening is breathing in.** A listener answers every phrase with an inward \**↓ki*. Silence means disagreement, and an outward "yes" means "yes, but I will not hold to it".
 - **Promises** are kept or broken by breath: a person who made a promise outward is not bound, and a trader who wants a guide's word waits until the guide says it inward.
 - **Speaking of the dead** is done inward, quietly, with the name drawn in and the rest said out. A dead person's name breathed out is believed to call the wind to the house.
 
@@ -72,34 +87,34 @@ About 24 consonants, rich in hissing and lateral sounds, which can be made with 
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**wogi* | person | |
-| \**szura* | hunter; man | |
-| \**mirze* | woman | |
-| \**ceło* | child | |
-| \**chuła* | breath; life | |
-| \**wiszy* | ghost | |
-| \**łodra* | ice field | |
-| \**sziwo* | snow | |
-| \**rużno* | pass | |
-| \**kuczo* | valley | |
-| \**zymra* | wind | The breath-stealer |
-| \**gyrzo* | sun | |
-| \**hołta* | the great moon; a month | |
-| \**ciry* | the small moon | |
-| \**hoczu* | night | |
-| \**chołe* | bird | |
-| \**kuła* | mountain goat | |
-| \**żybo* | snare | |
-| \**ruho* | fire | |
-| \**weł-* | go | |
-| \**ruł-* | kill | |
-| \**ryn-* | see | |
-| \**łum-* | die | |
-| \**↓hy* | yes; mm | Always inward |
-| \**↓ce* | no | Always inward |
+| \**húgtí* | person | |
+| \**ŋiñhɨ́l* | hunter; man | |
+| \**úmɨ́yə́* | woman | |
+| \**dushəwo* | child | |
+| \**dɨñíb* | breath; life | |
+| \**mumó* | ghost | |
+| \**mə́ñát* | ice field | |
+| \**lagə́* | snow | |
+| \**ŋeglə́* | pass | |
+| \**yə́hə́* | valley | |
+| \**tanáñ* | wind | The breath-stealer |
+| \**diryu* | sun | |
+| \**zazi* | the great moon; a month | |
+| \**limmíp* | the small moon | |
+| \**rega* | night | |
+| \**ébək* | bird | |
+| \**gɨ́ñíg* | mountain goat | |
+| \**ítɨr* | snare | |
+| \**bólúm* | fire | |
+| \**mód-* | go | |
+| \**múk-* | kill | |
+| \**nul-* | see | |
+| \**wɨl-* | die | |
+| \**↓ki* | yes; mm | Always inward |
+| \**↓ta* | no | Always inward |
 
 **Loans.** None can be traced in Pre-178; the modern loans are given under *Today*.
 
 ### Today
 
-The language is spoken by about 17,100 people around 18°S 37°W, still on the high ice and in its valleys. Its two dialects differ in how much is said inward: the eastern one makes every first-person verb inward in formal speech, so that a speech of one's own is "kept" throughout. Speakers are bilingual in a language of [[langfam-468s-0306w|Family 20]] or of [[langfam-036s-0454w|Family 37]], which share its borders about equally, and have taken words from both: *łoto* "cairn" from Family 20's \**hlotto*, *kał* "path" from Family 37's \**qaɬ*. Their inward "yes" carries over into those languages too. The language is threatened as families move down from the ice.
+The language is spoken by about 17,100 people around 18°S 37°W, still on the high ice and in its valleys. Its two dialects differ in how much is said inward: the eastern one makes every first-person verb inward in formal speech, so that a speech of one's own is "kept" throughout. In that dialect *b, d, g* have become voiceless on the out-breath too, and only the rising tone after them remains. Speakers are bilingual in a language of [[langfam-468s-0306w|Family 20]] or of [[langfam-036s-0454w|Family 37]], which share its borders about equally, and have taken words from both: *lótto* "cairn" from Family 20's \**hlotto*, *kal* "path" from Family 37's \**qaɬ*, both with a plain *l* for a hissed one. Their inward "yes" carries over into those languages too. The language is threatened as families move down from the ice.

@@ -261,7 +261,7 @@ The vocabulary is that of foragers and trappers in cold, misty forest, with many
 
 ### In the daughters
 
-- **Branch 35.1** (about 2.5 million speakers, around the homeland at 10°S 86°W) keeps the fronting length, all three absent demonstratives and the echo-calls.
+- **Branch 35.1** (about 2.5 million speakers, around the homeland at 10°S 86°W) keeps the fronting length, all three absent demonstratives and the echo-calls. It made a second retroflex series out of *r* and the consonant beside it, and reduced its short vowels, so that it has seven vowel qualities in place of five.
 - **Branch 35.2** (about 2 million, around 12°S 88°W, in the wettest mountains, near the coast) lost the fronting length when its long final vowels shortened. Object–subject–verb survives there by word order and verb agreement alone. It took words for grain and fields from its farming neighbours in Family 2.
 - **Branch 35.3** (about 660,000, around 8°S 84°W, in lower and warmer dry forest beside Family 26) is drifting back to subject–object–verb under its neighbours' influence, and uses the old order only when the object is a topic: the cycle has turned full circle.
 - **Branch 35.4** (about 330,000, around 16°S 87°W, the highest and coldest branch, near 1,950 m) made the echo-calls into a whistled register that can carry whole sentences, counted in morae.
@@ -269,12 +269,12 @@ The vocabulary is that of foragers and trappers in cold, misty forest, with many
 
 ## The branches
 
-Family 35 is at least 9,000 years old, and its speakers are [[nukhkhe]], whose generations are half as long as human ones. In generations it is as old as a human family of fifteen or more thousand years, beyond the reach of Earth's comparative method. Its five branches all live within a few hundred kilometres of the homeland, in the same misty mountains, and they agree on more of the grammar than the age would suggest: the case endings, the ergative, the object-first order and the absent demonstratives. But their sounds have drifted very far. Distant branches share perhaps a fifth of a hundred-word list, and the shared words often look quite different: Proto-35.1 \**tsiiru* and Proto-35.2 \**θíru* are the same word for "tree", and \**ʔottu* and \**kotu* the same word for "head". The two large branches went opposite ways over timing: 35.1 kept the mora-counted rhythm of the proto, and 35.2 gave it up for a pitch accent.
+Family 35 is at least 9,000 years old, and its speakers are [[nukhkhe]], whose generations are half as long as human ones. In generations it is as old as a human family of fifteen or more thousand years, beyond the reach of Earth's comparative method. Its five branches all live within a few hundred kilometres of the homeland, in the same misty mountains, and they agree on more of the grammar than the age would suggest: the case endings, the ergative, the object-first order and the absent demonstratives. But their sounds have drifted very far. Distant branches share perhaps a fifth of a hundred-word list, and the shared words often look quite different: Proto-35.1 \**ṭiiru* and Proto-35.2 \**θíru* are the same word for "tree", and \**ʔottu* and \**kotu* the same word for "head". The two large branches went opposite ways over timing: 35.1 kept the mora-counted rhythm of the proto, and 35.2 gave it up for a pitch accent.
 
 Branch forms quoted below are those of each branch's own proto-language (Proto-35.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise. The branch protos are much younger than the family: about 3,000 years old.
 
 **Subgrouping.** Three groups can be told apart:
-- **Upland** (35.1, 35.4) kept the mora timing and the echo-calls. Both turned voiced geminates into prenasalised stops (\**ṭobbo* > *tombo*).
+- **Upland** (35.1, 35.4) kept the mora timing and the echo-calls. Both turned voiced geminates into prenasalised stops (\**ṭobbo* > *tombə* in 35.1).
 - **Southwestern** (35.2, 35.5) lost the mora timing. Both turned the dental *t* into *θ*, as in English *thin*, and lost the curl of the retroflex nasal and lateral.
 - **Eastern** (35.3) lives alone in the lower, warmer forest beside Family 26.
 
@@ -292,43 +292,43 @@ Proto-Family 35 (about 9,000 years ago or earlier, around 10°S 87°W)
 
 ### Comparing the branches
 
-A dot below marks a retroflex sound in 35.1 (as in the proto); doubled letters are long. In 35.2 an acute accent marks the accented syllable, which comes from an old long vowel.
+A dot below marks a retroflex sound in 35.1 (as in the proto); doubled letters are long. In 35.1, *ə* is a short central vowel, as in the first syllable of *about*, and *ɨ* a higher central one, between *i* and *u*. In 35.2 an acute accent marks the accented syllable, which comes from an old long vowel.
 
 | Proto | 35.1 | 35.2 | Meaning |
 |---|---|---|---|
 | \**ṇaaku* | ṇaaku | náku | person |
-| \**ṭobbo* | tombo | tobo | man |
-| \**yeeṣi* | yieṣi | yéshi | woman |
+| \**ṭobbo* | tombə | tobo | man |
+| \**yeeṣi* | yieṣɨ | yéshi | woman |
 | \**cuppi* | shuppi | chupi | child |
 | \**qoṭṭu* | ʔottu | kotu | head |
 | \**meeli* | mieli | méli | eye |
-| \**kuuja* | kuuzha | kúja | ear |
+| \**kuuja* | kuuzhə | kúja | ear |
 | \**ḍiiku* | diiku | díku | foot |
 | \**ṭikki* | ticci | tiki | bone |
-| \**ṇaara* | ṇaara | nára | blood |
-| \**jaaḷu* | zhaaḷu | jálu | water |
-| \**ṭippa* | tippa | tipa | rain |
-| \**saaṇa* | saaṇa | sána | echo |
-| \**tuḷa* | tsuḷa | θula | stone |
-| \**tiiru* | tsiiru | θíru | tree |
-| \**jiiri* | zhiiri | jíri | fire |
+| \**ṇaara* | ṇaarə | nára | blood |
+| \**jaaḷu* | zhaaḷɨ | jálu | water |
+| \**ṭippa* | tippə | tipa | rain |
+| \**saaṇa* | saaṇə | sána | echo |
+| \**tuḷa* | tsuḷə | θula | stone |
+| \**tiiru* | ṭiiru | θíru | tree |
+| \**jiiri* | ẓiiri | jíri | fire |
 | \**kiṇṇe* | ciṇṇe | kine | star |
-| \**qoqqo* | ʔoʔʔo | koko | night |
-| \**kweeṇa* | pieṇa | péna | climb |
-| \**ḍaṭṭa* | datta | data | kill |
-| \**ʔaaṇṇa* | ʔaaṇṇa | ána | live |
-| \**kwiila* | piila | píla | four |
-| \**keḷḷo* | ceḷḷo | kelo | twenty |
+| \**qoqqo* | ʔoʔʔə | koko | night |
+| \**kweeṇa* | pieṇə | péna | climb |
+| \**ḍaṭṭa* | dattə | data | kill |
+| \**ʔaaṇṇa* | ʔaaṇṇə | ána | live |
+| \**kwiila* | piilə | píla | four |
+| \**keḷḷo* | ceḷḷə | kelo | twenty |
 
 **Main sound correspondences.**
 
 | Proto | 35.1 | 35.2 |
 |---|---|---|
-| \**t*, \**d* | ts, dz | θ, ð |
-| \**ṭ*, \**ḍ* | t, d | t, d |
+| \**t*, \**d* | ts, dz; ṭ, ḍ where the next syllable begins with *r* | θ, ð |
+| \**ṭ*, \**ḍ* | t, d; long ṭṭ, ḍḍ after *r* and a short vowel | t, d |
 | \**ṇ*, \**ḷ* | ṇ, ḷ | n, l |
 | \**ṣ* | ṣ | sh |
-| \**c*, \**j* | sh, zh | ch, j |
+| \**c*, \**j* | sh, zh; ṣ, ẓ where the next syllable begins with *r* | ch, j |
 | \**k*, \**g* before *i* or *e* | c, j | k, g |
 | \**kw*, \**gw* | p, b | kw, gw; *p* before *i* or *e* |
 | \**q* | ʔ | k |
@@ -337,71 +337,78 @@ A dot below marks a retroflex sound in 35.1 (as in the proto); doubled letters a
 | \**ee*, \**oo* | ie, uo | é, ó |
 | other long vowels | kept | accented short vowel; short at the end of a word |
 | \**s* between vowels | h | s |
+| short \**a*, \**o* after the first syllable | ə | a, o |
+| short \**i*, \**u* after the first syllable and a retroflex | ɨ | i, u |
 
 ### Branch 35.1
 
 *About 2.5 million speakers today · centred around 10°S 86°W, around the homeland · cold mountain rainforest about 1,650 m up, with dry forest below and páramo on the crests · Proto-35.1 spoken about 3,000 years ago · trappers and specialist foragers, with gardens*
 
-Branch 35.1 stayed in the mist of the homeland. It keeps the fronting length, all three absent demonstratives and the echo-calls, and it keeps the mora timing on which the calls depend: none of its sound changes added or took away a mora. Its consonants, though, went through a chain shift that gives it a look of its own.
+Branch 35.1 stayed in the mist of the homeland. It keeps the fronting length, all three absent demonstratives and the echo-calls, and it keeps the mora timing on which the calls depend: none of its sound changes added or took away a mora. Its consonants, though, went through a chain shift that emptied the retroflex stops, and *r* then filled the place again. Its short vowels weakened to central ones.
 
 **Sound changes** (`35.1.rules`):
 1. **Prenasalisation.** Long voiced stops became a nasal and a stop. The nasal keeps the first mora, so the word's length is unchanged: \**ṭobbo* (man) became \**ṭombo*, \**ṣaggo* (spear) \**ṣaŋgo*.
-2. The palatal stops became fricatives: *c* > *sh*, *j* > *zh* (as in *measure*). \**cuppi* (child) became \**shuppi*, \**jiiri* (fire) \**zhiiri*.
-3. *k* and *g* before *i* or *e* became palatal stops, a new *c* and *j*: \**kiṇṇe* (star) became \**ciṇṇe*, \**ṭikki* (bone) \**ṭicci*.
-4. **Chain shift.** The dental *t* and *d* became the affricates *ts* and *dz*: \**tiiru* (tree) became \**tsiiru*. The retroflex stops *ṭ* and *ḍ* then moved forward into the empty places as plain *t* and *d*: \**ṭobbo* became \**tombo*, \**ḍiiku* (foot) \**diiku*. The retroflex nasal, lateral and sibilant stayed.
-5. The rounded velars became lip sounds, *kw* > *p* and *gw* > *b*, and the uvular *q* became a glottal stop: \**kweeṇa* (climb) became \**pieṇa*, \**gwaaḍi* (father) \**baadi*, \**qoṭṭu* (head) \**ʔottu*.
-6. Long *ee* and *oo* broke into the rising diphthongs *ie* and *uo*, still two morae: \**meeli* (eye) became \**mieli*, \**pooṇa* (tuber) \**puoṇa*.
-7. *s* became *h* between vowels: \**ṇiise* (know) became \**ṇiihe*.
+2. **An early *r*.** Speakers began an *r* too soon: a dental or palatal stop at the start of a word gained an *r* when the next syllable began with one. \**tiiru* (tree) became \**triiru*, \**jiiri* (fire) \**jriiri*. The same slip gave French *trésor* its first *r*, from Latin *thesaurus*.
+3. The palatal stops became fricatives: *c* > *sh*, *j* > *zh* (as in *measure*), and *jr* became the retroflex *ẓ*. \**cuppi* (child) became \**shuppi*, \**ciiṇi* (berry) \**shiiṇi*, \**jriiri* \**ẓiiri*.
+4. *k* and *g* before *i* or *e* became palatal stops, a new *c* and *j*: \**kiṇṇe* (star) became \**ciṇṇe*, \**ṭikki* (bone) \**ṭicci*.
+5. **Chain shift.** The dental *t* and *d* became the affricates *ts* and *dz*, though not before *r*: \**tuḷa* (stone) became \**tsuḷa*. The retroflex stops *ṭ* and *ḍ* then moved forward into the empty places as plain *t* and *d*: \**ṭombo* became \**tombo*, \**ḍiiku* (foot) \**diiku*. The retroflex nasal, lateral and sibilant stayed.
+6. **New retroflexes from *r*.** The empty places were filled from clusters with *r*. *Tr* became *ṭ*: \**triiru* became \**ṭiiru*. A short vowel between *r* and a single *t*, *d* or *n*-like sound was lost, and the two consonants became one long retroflex, *ṭṭ*, *ḍḍ* or *ṇṇ*: \**ḍaṭṭa-ri-ṭa* (killed it), by then \**datta-ri-ta*, became \**datta-ṭṭa*. The long consonant keeps the mora of the lost vowel. Swedish joins *r* and a following *t*, *d* or *n* in much the same way.
+7. The rounded velars became lip sounds, *kw* > *p* and *gw* > *b*, and the uvular *q* became a glottal stop: \**kweeṇa* (climb) became \**peeṇa*, \**gwaaḍi* (father) \**baadi*, \**qoṭṭu* (head) \**ʔottu*.
+8. Long *ee* and *oo* broke into the rising diphthongs *ie* and *uo*, still two morae: \**meeli* (eye) became \**mieli*, \**pooṇa* (tuber) \**puoṇa*.
+9. *s* became *h* between vowels: \**ṇiise* (know) became \**ṇiihe*.
+10. **Reduction.** Short vowels after the first syllable weakened toward the middle of the mouth. *a* and *o* both became *ə*: \**tombo* became \**tombə*, \**doŋŋa* (ridge) \**doŋŋə*. *i* and *u* became *ɨ* after a retroflex: \**yieṣi* (woman) became \**yieṣɨ*, \**ŋuuḷi* (the great moon) \**ŋuuḷɨ*. A short vowel in the first syllable and every long vowel kept their quality. So the branch has seven short vowels, *i e a o u ə ɨ*, five of them also in the first syllable.
 
 **Grammar.**
-- **Subject prefixes.** In object–subject–verb order, the subject stands right before the verb. The ergative pronouns there wore down and fused with the verb, just as the object pronoun \**ṭaa* had fused at its end long before: \**ñii-ṇi* became the prefix \**ñiṇ-* (I), \**wuu-ṇi* \**wuṇ-* (you), \**ñuo-ṇi* \**ñoṇ-* (we). Third persons have no prefix. The verb now shows both persons, the subject in front and the object behind, and free pronouns are used only for stress.
-- **The fronting length** is kept: \**maade* (deer) becomes \**maadie* at the head of a transitive clause. Under rule 6, the added mora shows as a diphthong.
+- **Subject prefixes.** In object–subject–verb order, the subject stands right before the verb. The ergative pronouns there wore down and fused with the verb, just as the object pronoun \**ṭaa* had fused at its end long before: \**ñii-ṇi* became the prefix \**ñiṇ-* (I), \**wuu-ṇi* \**wuṇ-* (you), \**ñoo-ṇi* \**ñoṇ-* (we). Third persons have no prefix. The verb now shows both persons, the subject in front and the object behind, and free pronouns are used only for stress.
+- **The fronting length brings back the vowel.** A fronted object still lengthens its last vowel, and long vowels never weakened. \**maade* (deer) becomes \**maadie*, and words in *ə* show the vowel they once had: \**tombə* "man" but fronted \**tombuo*, \**ḷiiṇə* "sibling" but fronted \**ḷiiṇaa*. Speakers must learn which vowel hides behind each *ə*, and the fronted form is where they hear it.
+- **A retroflex past.** The past \**-ri* lost its vowel before most person endings and fused with them by rule 6, so the past is now a long retroflex at the start of the ending: \**dattə-tə* "kills it", \**dattə-ṭṭə* "killed it"; \**-ṇṇɨ* "me (past)" beside \**-ñi*. Only before \**-wu* (you) does the old ending survive: \**mielə-ri-wu* "saw you".
+- **Nouns in *-r-*** changed their endings in the same way: \**ṇuurə* "valley" but \**ṇuu-ḍḍɨ* "in the valley", \**ŋaaru* "mother's brother" but ergative \**ŋaa-ṇṇɨ*.
 - The absent demonstratives \**daa* (gone), \**ḷuu* (beyond) and \**shie* (not yet) are kept, with the tense work they do in the noun phrase.
 
 | Proto-35.1 | Gloss | Translation |
 |---|---|---|
-| \**Maadie ñiṇ-datta-ri-ta.* | deer.FRONT 1SG.ERG-kill-PST-3SG | I killed the deer. |
-| \**Ḷuu baaḷe ṇuura-du ʔaa-ta.* | DEM.BEYOND spouse valley-LOC be-3SG | My spouse is (away) in the valley. |
+| \**Maadie ñiṇ-dattə-ṭṭə.* | deer.FRONT 1SG.ERG-kill-PST.3SG | I killed the deer. |
+| \**Ḷuu baaḷe ṇuu-ḍḍɨ ʔaa-tə.* | DEM.BEYOND spouse valley-LOC be-3SG | My spouse is (away) in the valley. |
 
 **New words.**
 - **Daub walls.** From the hill farmers of [[langfam-078s-0783w|Family 26]] (branch 26.1) 35.1 learned to build walls of clay and sticks, and took the word: \**tsaabu* from 26.1 *tsab*. It was given a final vowel, since no 35.1 word ends in a consonant, and a long first vowel to match the length of the closed syllable it replaced.
-- **Trapping.** Old words took new jobs: \**koḷa* (snare) is now any trap, and \**kata* (cord) the trigger line of a deadfall. A good trapping ground is \**shie maade*, "the deer not yet", a place where deer are expected.
-- **Gardens.** \**puoṇa* (tuber) now covers the root crops grown in clearings below the mist, which 35.1 speakers learned to plant in its later centuries.
+- **Trapping.** Old words took new jobs: \**koḷə* (snare) is now any trap, and \**katə* (cord) the trigger line of a deadfall. A good trapping ground is \**shie maade*, "the deer not yet", a place where deer are expected.
+- **Gardens.** \**puoṇə* (tuber) now covers the root crops grown in clearings below the mist, which 35.1 speakers learned to plant in its later centuries.
 
 **Speech and use.**
 - The echo-calls are kept, and the household patterns of long and short morae are now also inherited as personal names: a child takes its household's call with one mora changed.
 - Topic-first talk is kept, and the listener's echo of the topic is now expected even in a quarrel. Refusing to echo is the strongest way to end a conversation.
-- The new subject prefixes have made free pronouns into a mark of emphasis. Saying \**ñii-ṇi* "I myself" before a verb that already has \**ñiṇ-* sounds like boasting.
+- The new subject prefixes have made free pronouns into a mark of emphasis. Saying \**ñii-ṇɨ* "I myself" before a verb that already has \**ñiṇ-* sounds like boasting.
 
 **Words.**
 
 | Proto-Family 35 | Proto-35.1 | Meaning |
 |---|---|---|
-| \**ṭobbo* | \**tombo* | man |
-| \**yeeṣi* | \**yieṣi* | woman |
+| \**ṭobbo* | \**tombə* | man |
+| \**yeeṣi* | \**yieṣɨ* | woman |
 | \**cuppi* | \**shuppi* | child |
 | \**gwaaḍi* | \**baadi* | father |
-| \**ṭekka* | \**tekka* | father's sister |
+| \**ṭekka* | \**tekkə* | father's sister |
 | \**qoṭṭu* | \**ʔottu* | head |
-| \**kuuja* | \**kuuzha* | ear |
+| \**kuuja* | \**kuuzhə* | ear |
 | \**ṭikki* | \**ticci* | bone |
 | \**ḷaasu* | \**ḷaahu* | frost |
 | \**kwaṭṭi* | \**patti* | stream |
-| \**ḍoŋŋa* | \**doŋŋa* | ridge |
-| \**tuḷḷa* | \**tsuḷḷa* | cliff |
+| \**ḍoŋŋa* | \**doŋŋə* | ridge |
+| \**tuḷḷa* | \**tsuḷḷə* | cliff |
 | \**ṣeggi* | \**ṣeŋji* | cane |
-| \**poṭṭo* | \**potto* | hearth |
+| \**poṭṭo* | \**pottə* | hearth |
 | \**ṭeeli* | \**tieli* | day |
-| \**jooḍa* | \**zhuoda* | year |
+| \**jooḍa* | \**zhuodə* | year |
 | \**qaṭṭi* | \**ʔatti* | the cold season |
-| \**gwaaṇa* | \**baaṇa* | frog |
+| \**gwaaṇa* | \**baaṇə* | frog |
 | \**goḍḍi* | \**goṇdi* | nut |
-| \**ciiṇi* | \**shiiṇi* | berry |
-| \**keṣṣi* | \**ceṣṣi* | stone blade |
-| \**pooso* | \**puoho* | make |
-| \**ŋoomo* | \**ŋuomo* | sleep |
-| \**ḷoḍḍa* | \**ḷoṇda* | die |
-| \**qiṣṣa* | \**ʔiṣṣa* | red |
+| \**ciiṇi* | \**shiiṇɨ* | berry |
+| \**keṣṣi* | \**ceṣṣɨ* | stone blade |
+| \**pooso* | \**puohə* | make |
+| \**ŋoomo* | \**ŋuomə* | sleep |
+| \**ḷoḍḍa* | \**ḷoṇdə* | die |
+| \**qiṣṣa* | \**ʔiṣṣə* | red |
 
 ### Branch 35.2
 

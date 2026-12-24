@@ -69,7 +69,7 @@ Seventeen consonants: *p t k*, *b d g*, *v s ș h*, *ț* (/ts/), *m n ŋ*, *l r*
 | \**miri* | eye |
 | \**dolu* | hand |
 | \**ținaru* | blood |
-| \**kivăra* | wild reindeer |
+| \**ilkimăk* | wild reindeer |
 | \**ațuna* | arctic fox |
 | \**ropa* | ptarmigan |
 | \**iruva* | ice sheet |
@@ -89,7 +89,7 @@ Seventeen consonants: *p t k*, *b d g*, *v s ș h*, *ț* (/ts/), *m n ŋ*, *l r*
 | \**unu* | one |
 | \**teva* | two |
 
-**Loans.** From [[langfam-604n-0294e|Family 111]]'s \**kivra* "wild reindeer" came \**kivăra*, with a vowel inserted to fit the language's syllables. From the Lamhankhē of [[langfam-486n-0245e|Family 22]], to the south, came \**hwalm* "wolf", as *valam*.
+**Loans.** From [[langfam-604n-0294e|Family 111]]'s \**iɬkímq* "wild reindeer" came \**ilkimăk*, with *l* for the hissed *ɬ*, *k* for *q*, and a vowel inserted to break up the end of the word. From the Lamhankhē of [[langfam-486n-0245e|Family 22]], to the south, came \**hwalm* "wolf", as *valam*.
 
 ### Today
 

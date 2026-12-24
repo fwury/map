@@ -51,21 +51,25 @@ Family 81 is spoken in the mountains of the island of [[langfam-142s-1679w|Famil
 
 ### Sounds
 
-**Consonants.** Fifteen. *ʋ* is a soft labiodental /ʋ/, and *ɽ* a flap made with the tongue curled back, the sound that most marks the family's speech to Family 53 ears.
+**Consonants.** Seventeen. *ts* is one sound, as in *cats*, and *š* is the *sh* of *ship*. The voiced stops *b d g* are as common as the voiceless ones, and all of them may end a word.
 
-| | Labial | Alveolar | Retroflex | Palatal | Velar | Glottal |
-|---|---|---|---|---|---|---|
-| Stop | \**p*, \**b* | \**t*, \**d* | | | \**k* | \**ʔ* |
-| Fricative | | \**s* | | | | \**h* |
-| Nasal | \**m* | \**n* | | | \**ŋ* | |
-| Flap and liquid | | \**l* | \**ɽ* | | | |
-| Approximant | \**ʋ* | | | \**y* | | |
+| | Labial | Alveolar | Postalveolar | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Affricate | | \**ts* | | | |
+| Fricative | \**f* | \**s* | \**š* | | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
 
 **Vowels.** Five: *a e i o u*, all short.
 
-**Syllables.** (C)V and (C)VC, but the only consonants allowed at the end of a syllable are *-h* and *-ŋ*: \**noɽoh* "person", \**ʋiŋoŋ* "terrace". Stress is on the first syllable.
+**Syllables.** (C)V and (C)VC. Any consonant may close a syllable except *ts*, *w*, *y* and *h*: \**hib* "woman", \**mayadut* "terrace". Two consonants meet only where one syllable ends and the next begins. Stress falls on the last syllable of the root and stays there when suffixes are added. There is no tone.
 
-**Shared and not shared.** Like Family 53, the language has *ŋ* and no clusters. Unlike it, it has voiced stops *b* and *d*, closed syllables and no long vowels.
+**Hissing and hushing.** *s* and *š* may not stand in the same word. When a suffix brings the two together, the last one wins and every other one in the word changes to match it, however far off it is. \**basat-* "eat" keeps its *s* in \**basat-wu-tag* "ate (I saw it)", but with the song evidential \**-naš* it is \**bašat-wu-naš*. \**šimak-* "come" loses its hush before \**-bas* "I reckon": \**simak-ya-bas* "it will come, I reckon". Navajo and the extinct Chumash languages of California have rules of the same kind. Since \**-naš* is the suffix of the ancestors' songs, a sentence said on the songs' authority has no plain *s* in its verb, and speakers call such speech "hushed". *ts* takes no part in the rule.
+
+**Shared and not shared.** Like Family 53, the language has voiced stops *b d g* and no clusters within a syllable. Unlike it, it has *p*, *ts*, *š*, *h* and *l*, and no long vowels.
 
 ### Nouns
 
@@ -73,56 +77,56 @@ Nouns take case suffixes, and the core cases are **tripartite**: the subject of 
 
 | Role | Suffix | Example |
 |---|---|---|
-| Intransitive subject | none | \**ede* "the woman (went)" |
-| Transitive doer | \**-ka* | \**ede-ka* "the woman (dug it)" |
-| Transitive object | \**-ʋa* | \**ede-ʋa* "(saw) the woman" |
-| Place | \**-ne* | \**ʋiŋoŋ-ne* "on the terrace" |
-| Toward | \**-lo* | \**ŋobah-lo* "toward the mountain" |
-| Possessor | \**-yu* | \**moʔuŋ-yu* "of the grandmother" |
+| Intransitive subject | none | \**hib* "the woman (went)" |
+| Transitive doer | \**-gu* | \**hib-gu* "the woman (dug it)" |
+| Transitive object | \**-me* | \**hib-me* "(saw) the woman" |
+| Place | \**-hu* | \**mayadut-hu* "on the terrace" |
+| Toward | \**-kob* | \**bafted-kob* "toward the mountain" |
+| Possessor | \**-tu* | \**kunaf-tu* "of the grandmother" |
 
-A plural \**-deh* is used only for people.
+A plural \**-ham* is used only for people.
 
-**Borrowed classifiers.** Seven possessive classifiers were taken from Family 53, with Family 81's sounds: \**ruŋo* (to eat), \**yaɽi* (planted), \**saŋi* (raised animal), \**ɽoʔi* (house to live in), \**li* (worn), \**leʋo* (owned song) and \**ʔuku* (haunting ghost). In Family 81 they are optional, and only the planted class is common.
+**Borrowed classifiers.** Seven possessive classifiers were taken from Family 53, with Family 81's sounds: \**yani* (to eat), \**kesa* (planted), \**yermot* (raised animal), \**gitrub* (house to live in), \**rayanfa* (worn), \**keya* (owned song) and \**riret* (haunting ghost). In Family 81 they are optional, and only the planted class is common.
 
 ### Verbs
 
-The verb comes last. After the root come tense, then evidential: \**oʔu-ʋi-ɽe* "dug (I saw it)". Tense is past \**-ʋi*, future \**-yo*, or none for the present. Verbs do not mark person; pronouns are dropped when they are clear.
+The verb comes last. After the root come tense, then evidential: \**katof-wu-tag* "dug (I saw it)". Tense is past \**-wu*, future \**-ya*, or none for the present. Verbs do not mark person; pronouns are dropped when they are clear.
 
 **The five evidentials.** Every statement in a main clause must say how the speaker knows it. (An evidential is a marker of the source of the speaker's knowledge.)
 
 | Evidential | Suffix | Used for |
 |---|---|---|
-| Song | \**-naŋ* | what is known from the ancestors' songs |
-| Seen | \**-ɽe* | what the speaker saw |
-| Heard | \**-taŋ* | what the speaker heard happen (a fall, a cry), not what was said |
-| Reasoned | \**-mih* | what the speaker worked out from results or signs |
-| Told | \**-soh* | what someone said; from \**soh-* "say" |
+| Song | \**-naš* | what is known from the ancestors' songs |
+| Seen | \**-tag* | what the speaker saw |
+| Heard | \**-hed* | what the speaker heard happen (a fall, a cry), not what was said |
+| Reasoned | \**-bas* | what the speaker worked out from results or signs |
+| Told | \**-wab* | what someone said; from \**waba-* "say" |
 
-They are ranked in that order: a song outranks an eyewitness, and anything outranks hearsay. The song evidential, from \**nani* "song", is the signature. The island's terraces were built by named ancestors, and who built which wall, who planted which grove and where each household's land ends is kept in long songs learned by heart. A claim to land is valid only when it is made with \**-naŋ*, and only a person who has learned the song may use the suffix. Scholars of the daughters note that the system makes a farmer's land title a matter of grammar.
+They are ranked in that order: a song outranks an eyewitness, and anything outranks hearsay. The song evidential, from \**našu* "song", is the signature. The island's terraces were built by named ancestors, and who built which wall, who planted which grove and where each household's land ends is kept in long songs learned by heart. A claim to land is valid only when it is made with \**-naš*, and only a person who has learned the song may use the suffix. Scholars of the daughters note that the system makes a farmer's land title a matter of grammar.
 
 ### Pronouns
 
-\**ŋa* (I), \**hu* (you), \**i* (he, she), \**ŋadeh* (we), \**hudeh* (you all), \**ideh* (they). They take the same case suffixes as nouns: \**ŋa-ka* "I (did it)", \**hu-ʋa* "(saw) you".
+\**sa* (I), \**ku* (you), \**o* (he, she), \**saham* (we), \**kuham* (you all), \**oham* (they). They take the same case suffixes as nouns: \**sa-gu* "I (did it)", \**ku-me* "(saw) you".
 
 ### Word order
 
-Subject, object, verb. Possessors and adjectives come before the noun, and there are postpositions (the place cases). Kinship is of the Omaha type, as fits a people whose terraces pass down from father to son: a mother's brother's son is called by the same word as the mother's brother (\**duka*), and his daughter by the word for "mother" (\**ʔidah*), whatever their age.
+Subject, object, verb. Possessors and adjectives come before the noun, and there are postpositions (the place cases). Kinship is of the Omaha type, as fits a people whose terraces pass down from father to son: a mother's brother's son is called by the same word as the mother's brother (\**tso*), and his daughter by the word for "mother" (\**wiyasip*), whatever their age.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Moʔuŋ-ka ʋiŋoŋ-ʋa oʔu-ʋi-naŋ.* | grandparent-ERG terrace-ACC dig-PST-SONG | The grandmother dug this terrace (so the songs say). |
-| \**Ede ta-ʋi-ɽe.* | woman go-PST-SEEN | The woman went (I saw her go). |
-| \**Ɽamih-ka yiɽo-ʋa ha-ʋi-taŋ.* | pig-ERG garden-ACC eat-PST-HEARD | A pig got into the garden (I heard it). |
-| \**Suhi lo-yo-mih.* | rain come-FUT-REASON | It will rain (I can tell from the signs). |
+| \**Kunaf-gu mayadut-me katof-wu-naš.* | grandparent-ERG terrace-ACC dig-PST-SONG | The grandmother dug this terrace (so the songs say). |
+| \**Hib nafi-wu-tag.* | woman go-PST-SEEN | The woman went (I saw her go). |
+| \**Pi-gu wumid-me basat-wu-hed.* | pig-ERG garden-ACC eat-PST-HEARD | A pig got into the garden (I heard it). |
+| \**Lasmo simak-ya-bas.* | rain come-FUT-REASON | It will rain (I can tell from the signs). |
 
 ### Speech and use
 
-- **Children speak in "told".** Until they are initiated, children may use only the seen, heard and told evidentials, and adults correct a child who says \**-mih* ("you are too young to reason").
-- **Song-keepers.** The people who know the land songs are the only ones who may say \**-naŋ*. Land disputes are settled at night, with each side's keeper singing the relevant verses; the one who falters loses.
-- **False witness.** Saying \**-ɽe* of something not seen is the gravest lie; the liar must use \**-soh* for everything, even what they see, until the next harvest.
-- **Greeting.** People meeting on the terraces ask \**Ʋe-ne ise-ʋi-ɽe?* "Seen anything today?", and the answer must carry an evidential: a polite reply gives some small thing seen, never "nothing".
+- **Children speak in "told".** Until they are initiated, children may use only the seen, heard and told evidentials, and adults correct a child who says \**-bas* ("you are too young to reason").
+- **Song-keepers.** The people who know the land songs are the only ones who may say \**-naš*. Land disputes are settled at night, with each side's keeper singing the relevant verses; the one who falters loses.
+- **False witness.** Saying \**-tag* of something not seen is the gravest lie; the liar must use \**-wab* for everything, even what they see, until the next harvest.
+- **Greeting.** People meeting on the terraces ask \**Sespad-hu funut-wu-tag?* "Seen anything today?", and the answer must carry an evidential: a polite reply gives some small thing seen, never "nothing".
 
 ### Vocabulary
 
@@ -130,69 +134,69 @@ The words are those of farmers on cool, wet mountains: tubers, terraces, springs
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**noɽoh* | person | |
-| \**toŋ* | man | |
-| \**ede* | woman | |
-| \**miyu* | child | |
-| \**taʋah* | father; father's brother | |
-| \**ʔidah* | mother; mother's brother's daughter | Omaha kinship |
-| \**duka* | mother's brother; his son | Omaha kinship |
-| \**lahe* | father's sister | |
-| \**ese* | sibling | |
-| \**moʔuŋ* | grandparent | |
-| \**ameŋ* | ancestor | The named dead of the songs |
-| \**sodo* | spouse | |
-| \**ɽopoh* | head | |
-| \**uki* | eye | |
-| \**toh* | ear; hear | |
-| \**heɽa* | mouth | |
-| \**popaŋ* | hand | |
-| \**labu* | foot | |
-| \**sobu* | bone | |
-| \**eta* | blood; red | |
-| \**deheh* | liver; the seat of feeling | |
-| \**ɽaki* | taro-like tuber | The staple |
-| \**ʋiŋoŋ* | terrace | |
-| \**yiɽo* | garden | |
-| \**kelo* | digging stick | |
-| \**ote* | water | |
-| \**eʋi* | spring | |
-| \**suhi* | rain | |
-| \**memiŋ* | mist, cloud | |
-| \**ŋobah* | mountain | |
-| \**eɽo* | stone; terrace wall | |
-| \**domo* | earth | |
-| \**sidu* | fire | |
-| \**edu* | sun | |
-| \**Mehu* | the great moon; a month | |
-| \**Iɽa* | the small moon | |
-| \**nuʔi* | night | |
-| \**ʋe* | day | |
-| \**uɽo* | tree | |
-| \**deyuh* | leaf; green | |
-| \**ʔoʔo* | bird | |
-| \**ɽamih* | pig | |
-| \**ʔamoh* | sea | Seen from the heights |
-| \**nani* | song; sing | Source of \**-naŋ* |
-| \**ʋiŋuh* | spirit | |
-| \**ʔuku* | haunting ghost | From Family 53 \**ʔuku* |
-| \**ta-* | go | |
-| \**lo-* | come | |
-| \**ise-* | see | |
-| \**ebe-* | know | |
-| \**soh-* | say | Source of \**-soh* |
-| \**ha-* | eat | |
-| \**yu-* | drink | |
-| \**bo-* | give | |
-| \**di-* | take | |
-| \**na-* | plant | |
-| \**oʔu-* | dig | |
-| \**mu-* | harvest | |
-| \**emu-* | sleep | |
-| \**toŋah-* | die | |
-| \**lu-* | live | |
+| \**di* | person | |
+| \**pimo* | man | |
+| \**hib* | woman | |
+| \**gihug* | child | |
+| \**dunu* | father; father's brother | |
+| \**wiyasip* | mother; mother's brother's daughter | Omaha kinship |
+| \**tso* | mother's brother; his son | Omaha kinship |
+| \**fašop* | father's sister | |
+| \**ek* | sibling | |
+| \**kunaf* | grandparent | |
+| \**gukši* | ancestor | The named dead of the songs |
+| \**sanus* | spouse | |
+| \**wadif* | head | |
+| \**yohop* | eye | |
+| \**kurut* | ear; hear | |
+| \**yifowi* | mouth | |
+| \**rasad* | hand | |
+| \**amal* | foot | |
+| \**bimon* | bone | |
+| \**gešangur* | blood; red | |
+| \**linsel* | liver; the seat of feeling | |
+| \**tok* | taro-like tuber | The staple |
+| \**mayadut* | terrace | |
+| \**wumid* | garden | |
+| \**gir* | digging stick | |
+| \**haluhuf* | water | |
+| \**harwo* | spring | |
+| \**lasmo* | rain | |
+| \**nuwa* | mist, cloud | |
+| \**bafted* | mountain | |
+| \**suna* | stone; terrace wall | |
+| \**fo* | earth | |
+| \**husma* | fire | |
+| \**šukog* | sun | |
+| \**Hidsa* | the great moon; a month | |
+| \**Ewif* | the small moon | |
+| \**hud* | night | |
+| \**sespad* | day | |
+| \**lilad* | tree | |
+| \**munu* | leaf; green | |
+| \**yonuš* | bird | |
+| \**pi* | pig | |
+| \**batip* | sea | Seen from the heights |
+| \**našu* | song; sing | Source of \**-naš* |
+| \**wagu* | spirit | |
+| \**riret* | haunting ghost | From Family 53 \**ríːret* |
+| \**nafi-* | go | |
+| \**šimak-* | come | |
+| \**funut-* | see | |
+| \**hatson-* | know | |
+| \**waba-* | say | Source of \**-wab* |
+| \**basat-* | eat | |
+| \**yan-* | drink | |
+| \**fit-* | give | |
+| \**atir-* | take | |
+| \**fatpu-* | plant | |
+| \**katof-* | dig | |
+| \**ha-* | harvest | |
+| \**tu-* | sleep | |
+| \**mi-* | die | |
+| \**yiyusu-* | live | |
 
-**Loans.** The seven classifiers above come from Family 53's ancestor: \**ruŋo*, \**yaɽi* (from \**yari-*), \**saŋi* (from \**saaŋi-*), \**ɽoʔi* (from \**rooʔi-*), \**li*, \**leʋo* (from \**lewo-*) and \**ʔuku*, which came with the noun for "ghost". Family 81 lacks long vowels, so \**saaŋi-* lost its length. Going the other way, Family 53's branches near the mountains borrowed *ʋiŋo* (terrace), and Branch 53.2 borrowed *naniŋ*, "a land song".
+**Loans.** The seven classifiers above come from Family 53's ancestor: \**yani* (from \**yániː-*), \**kesa* (from \**kesá-*), \**yermot* (from \**yéːrmot-*), \**gitrub* (from \**gitrúb-*), \**rayanfa* (from \**ráyaːnɸa-*), \**keya* (from \**kəyáː-*) and \**riret* (from \**ríːret*), which came with the noun for "ghost". Family 81 has no *ɸ* and no *ə*, so it made them *f* and *e*, and it has neither long vowels nor a pitch accent, so the words lost both. Going the other way, Family 53's branches near the mountains borrowed *mayadut* (terrace), and Branch 53.2 borrowed *nasu*, "a land song", with *s* for *š*.
 
 ### In the daughters
 

@@ -36,61 +36,62 @@ Family 121 (southeast Ēkudō rainforest relics) is one of the old families of h
 
 ## The proto-language
 
-Proto-121 was spoken 9,000 years ago or more in the cloud forest of the northern hills, where mist hangs in the trees for much of the day. Its speakers had to say not only what they knew but how clearly they knew it. Every statement carries an ending that tells whether the speaker saw the thing clearly, glimpsed it through mist or half-light, or only heard it. The two branches agree well on these endings, which fuse with tense, and on the stress-driven changes in the verb stem. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+Proto-121 was spoken 9,000 years ago or more in the cloud forest of the northern hills, where mist hangs in the trees for much of the day. Its speakers had to say not only what they knew but how clearly they knew it. Every statement carries an ending that tells whether the speaker saw the thing clearly, glimpsed it through mist or half-light, or only heard it. The two branches agree well on these endings, which fuse with tense, and on the way their tones change the verb stem. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 2°N 144°E |
 | Homeland | cloud forest and hill rainforest around 950 m, often in mist; foraging and hunting |
-| Typology | fusional, with stem alternation; nominative–accusative; subject–object–verb; free stress |
+| Typology | fusional, with stem alternation; nominative–accusative; subject–object–verb; tonal |
 | Signature | clarity evidentials: seen clearly, glimpsed (through mist, at dusk, at a distance) and heard |
 | Neighbours then | the ancestors of Family 103 just to the east, Family 52 to the south, and Family 78 in the hills to the northeast |
 
 ### Sounds
 
-**Consonants.** Seventeen. *kh* is /x/ (as in Scottish *loch*) and *gh* /ɣ/, its voiced partner; the glottal stop is written *ʔ*.
+**Consonants.** Seventeen. The family's mark is a set of **double stops**, *kp, gb* and *ŋm*, each a single sound made with the lips and the back of the tongue closing at the same moment and opening together.
 
-| | Labial | Alveolar | Velar | Glottal |
-|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**ʔ* |
-| Voiced stop | \**b* | \**d* | \**g* | |
-| Fricative | | \**s* | \**kh*, \**gh* | |
-| Nasal | \**m* | \**n* | \**ŋ* | |
-| Lateral and trill | | \**l*, \**r* | | |
-| Glide | \**w* | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar | Lips and velum together |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | \**kp* |
+| Voiced stop | \**b* | \**d* | | \**g* | \**gb* |
+| Nasal | \**m* | \**n* | \**ñ* | | \**ŋm* |
+| Fricative | \**f* | \**s* | | | |
+| Lateral and glide | \**w* | \**l* | \**y* | | |
 
-**Vowels.** Five: *a, e, i, o, u*.
+There is no *r*, no *h* and no *ŋ* by itself. On Earth double stops are common in West and Central Africa and in parts of New Guinea and the islands beyond it, and rare elsewhere.
 
-**Stress.** Stress is free and is written with an acute accent: \**ghóla* "person", \**sulúkh* "ghost". It matters for grammar, because unstressed root vowels are weakened: *o* becomes *u*, *e* becomes *i*, and *a* becomes *e*. When an ending takes the stress, the stem changes: \**sóle* "eat" has the past \**sulós*.
+**Vowels.** Nine: *i, e, ɛ, a, ɔ, o, u*, with *ɨ* and *ə* in the middle of the mouth. *ɛ* and *ɔ* are the open vowels of "bed" and "law"; *e* and *o* are closed.
 
-**Syllables.** CV, or CV closed by *kh, s, m, n* or *ŋ*.
+**Syllables.** CV, or V, or either closed by *m* or *n*. A closing nasal is shaped by a double stop after it and is made with both lips and tongue, so that a word such as \**wéngbə* was spoken [wéŋmgbə].
+
+**Tone and the verb stem.** Every syllable is high, marked with an acute, or low, left unmarked. Tone matters for grammar, because a high ending pulls down the stem before it. The stem loses its own high tone, and its open vowels close: *ɛ* becomes *e*, *ɔ* becomes *o*, and *a* becomes *ə*. So \**lɛ́mtɛ* "eat" has the present \**lɛ́mt-a* but the past \**lemt-ɔ́*. The stem with its high tone is called strong, the other weak.
 
 ### Grammar
 
-**Nouns** take fused endings for case and number. The subject is bare; the object takes \**-n* in the singular and \**-nis* in the plural; the possessor \**-ri*, plural \**-rus*; place \**-ghe*. The possessor follows the noun.
+**Nouns** take fused endings for case and number. The subject is bare; the object takes \**-dɛ́* in the singular and \**-dɛ́n* in the plural; the possessor \**-bɔ*, plural \**-bɔn*; place \**-gam*. The possessor follows the noun.
 
 **Verbs** end in a single fused suffix for tense and evidence. Every statement must have one:
 
 | | Present | Past |
 |---|---|---|
-| **Seen clearly** | \**-a* | \**-ós* |
-| **Glimpsed** | \**-úghe* | \**-ughín* |
-| **Heard** | \**-ém* | \**-émis* |
+| **Seen clearly** | \**-a* | \**-ɔ́* |
+| **Glimpsed** | \**-ɨ́wi* | \**-ɨ́win* |
+| **Heard** | \**-ə́m* | \**-ə́mdi* |
 
-The present "seen clearly" ending is unstressed, so the root keeps its strong vowel (\**sól-a* "eats, I see it"); all the others take the stress, and the root is weakened (\**sul-úghe* "eats, I glimpse it"). The **glimpsed** evidential is for anything seen but not seen well: through mist, at dusk, through leaves, at a distance, or in a dream. The **heard** evidential covers sounds and also what one was told.
+An ending replaces the last vowel of the verb. The present "seen clearly" ending is low, so the stem before it stays strong (\**lɛ́mt-a* "eats, I see it"); all the others begin high, and the stem is weak (\**lemt-ɨ́wi* "eats, I glimpse it"). The **glimpsed** evidential is for anything seen but not seen well: through mist, at dusk, through leaves, at a distance, or in a dream. The **heard** evidential covers sounds and also what one was told.
 
-**Pronouns** are \**ʔéni* (I), \**kóro* (you), \**ʔáwa* (he, she, it), \**ʔinís* (we), \**kurús* (you all), \**ʔewás* (they). The verb has no person endings, so pronouns are used freely.
+**Pronouns** are \**dɔ́* (I), \**sí* (you), \**wə́* (he, she, it), \**dɔ́n* (we), \**sín* (you all), \**wə́n* (they). The verb has no person endings, so pronouns are used freely.
 
-**Order.** Subject, object, verb. A question is made with the clause-final particle \**ʔó*, and the listener answers in the evidential the speaker chose, or corrects it.
+**Order.** Subject, object, verb. A question is made with the clause-final particle \**púm*, and the listener answers in the evidential the speaker chose, or corrects it.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Mówa ghóro-n ʔul-ós.* | man pig-ACC hunt-SEEN.PST | The man killed the pig. (I saw it clearly.) |
-| \**Ghóro ʔen-úghe.* | pig go-GLIMPSED.PRS | A pig is going past. (I can make it out in the mist.) |
-| \**Sulúkh mukh-émis.* | ghost come-HEARD.PST | A ghost came. (I heard it.) |
-| \**Kóro gúni-n ghim-ós ʔó?* | 2SG water-ACC drink-SEEN.PST Q | Did you drink the water? (Asked as if the speaker had seen it: a mild accusation.) |
+| \**Em bowə-dɛ́ bəp-ɔ́.* | man pig-ACC hunt-SEEN.PST | The man killed the pig. (I saw it clearly.) |
+| \**Bowə bop-ɨ́wi.* | pig go-GLIMPSED.PRS | A pig is going past. (I can make it out in the mist.) |
+| \**Kɔ́ŋma yeŋm-ə́mdi.* | ghost come-HEARD.PST | A ghost came. (I heard it.) |
+| \**Sí dínfún-dɛ́ nek-ɔ́ púm?* | 2SG water-ACC drink-SEEN.PST Q | Did you drink the water? (Asked as if the speaker had seen it: a mild accusation.) |
 
 ### Speech and use
 
@@ -104,65 +105,65 @@ The present "seen clearly" ending is unstressed, so the root keeps its strong vo
 
 The vocabulary is that of hunters in cloud forest, with many words for mist, dew and drizzle.
 
-**Colours.** Three terms: \**dúkho* (dark; also "night"), \**ghúmo* (grey-white; also "mist") and \**ráta* (red; also "blood").
+**Colours.** Three terms: \**bə* (dark; also "night"), \**lɔ́sún* (grey-white; also "mist") and \**ɨpɔ́* (red; also "blood").
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ghóla* | person | |
-| \**mówa* | man | |
-| \**nemú* | woman | |
-| \**kékho* | child | |
-| \**dóri* | father; father's brother | |
-| \**yáso* | mother; mother's sister | |
-| \**sulúkh* | ghost | |
-| \**kódo* | head | |
-| \**míli* | eye | |
-| \**tughá* | ear | |
-| \**ʔóba* | mouth | |
-| \**púkhe* | hand | |
-| \**gáne* | foot | |
-| \**ráta* | blood; red | |
-| \**bóta* | bone | |
-| \**bólo* | heart | |
-| \**ghúmo* | mist, cloud; grey-white | |
-| \**pirí* | drizzle | |
-| \**lóye* | dew | |
-| \**ʔíta* | tree | |
-| \**sákho* | forest | |
-| \**múkhu* | moss | |
-| \**tíli* | tree fern | |
-| \**gúni* | water | |
-| \**yóra* | river | |
-| \**kéba* | stone | |
-| \**ʔúkha* | fire | |
-| \**tíghe* | sun | |
-| \**léwa* | the great moon; a month | |
-| \**Bóghá* | the small moon | |
-| \**ŋíri* | star | |
-| \**dúkho* | night; dark | |
-| \**ghóro* | pig | |
-| \**wíra* | bird | |
-| \**kúpa* | frog | |
-| \**ʔíŋo* | snake | |
-| \**nípe* | honey | |
-| \**néya* | see | |
-| \**khúri* | hear | |
-| \**ʔáno* | go | weak stem \**ʔen-* |
-| \**mókhi* | come | weak stem \**mukh-* |
-| \**sóle* | eat | weak stem \**sul-* |
-| \**ghíma* | drink | weak stem \**ghim-* |
-| \**rúbe* | say | |
-| \**tékha* | know | |
-| \**ʔúli* | hunt, kill | |
-| \**bíŋa* | give | |
-| \**kóye* | die | |
-| \**ʔéto* | one | |
-| \**líme* | two | |
-| \**khára* | three | |
+| \**nɨdɔ* | person | |
+| \**em* | man | |
+| \**ŋmúmə́m* | woman | |
+| \**gbɔm* | child | |
+| \**gí* | father; father's brother | |
+| \**bibɛ́n* | mother; mother's sister | |
+| \**kɔ́ŋma* | ghost | |
+| \**ŋme* | head | |
+| \**wéngbə* | eye | |
+| \**gə́gɔn* | ear | |
+| \**nɔ* | mouth | |
+| \**kəmnún* | hand | |
+| \**ɔ́mbi* | foot | |
+| \**ɨpɔ́* | blood; red | |
+| \**kún* | bone | |
+| \**gbemgɛm* | heart | |
+| \**lɔ́sún* | mist, cloud; grey-white | |
+| \**nálímməm* | drizzle | |
+| \**dɨ́nmɛ́* | dew | |
+| \**kómám* | tree | |
+| \**gbúpɨm* | forest | |
+| \**gɛmyám* | moss | |
+| \**ɨ́la* | tree fern | |
+| \**dínfún* | water | |
+| \**mañɔ́n* | river | |
+| \**bɛ́m* | stone | |
+| \**lum* | fire | |
+| \**éyin* | sun | |
+| \**génsə́* | the great moon; a month | |
+| \**umwé* | the small moon | |
+| \**sálɔ* | star | |
+| \**bə* | night; dark | |
+| \**bowə* | pig | |
+| \**fɛ́sím* | bird | |
+| \**fɛ́móm* | frog | |
+| \**nɨli* | snake | |
+| \**ñíténda* | honey | |
+| \**kpɛ́kpə́* | see | |
+| \**fúmɛ́da* | hear | |
+| \**bɔ́pə* | go | weak stem \**bop-* |
+| \**yɛ́ŋma* | come | weak stem \**yeŋm-* |
+| \**lɛ́mtɛ* | eat | weak stem \**lemt-* |
+| \**nékɛ* | drink | weak stem \**nek-* |
+| \**gbɛmyo* | say | |
+| \**tɛ́da* | know | |
+| \**bápɛ* | hunt, kill | |
+| \**péli* | give | |
+| \**yóli* | die | |
+| \**fápɨ́* | one | |
+| \**lɛ* | two | |
+| \**kímá* | three | |
 
-**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], who hold half of the family's borders today, into Branch 121.2: *yéso* (island) from \**yeso* and *ʔólo* (seabird) from \**ʼolo*. Both are used with the glimpsed ending by default, as things seen only from afar.
+**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], who hold half of the family's borders today, into Branch 121.2: *yeso* (island) from \**yeso* and *olo* (seabird) from \**ʼolo*, which lost its first catch. Both are said low throughout, and both are used with the glimpsed ending by default, as things seen only from afar.
 
 ### In the daughters
 
 - **Branch 121.1** (about 180,000 speakers, in the homeland's cloud forest around 2°N 144°E at about 1,000 m, foragers) keeps the three evidentials and added a fourth, "felt", for what is known by touch in the dark or by the skin, such as an approaching rain.
-- **Branch 121.2** (about 70,000, in lower rainforest around 1°N 144°E at about 750 m, foragers) lost the heard evidential, which merged with the glimpsed one into a single "not seen clearly". Its stems have stopped alternating, and the strong forms are used throughout.
+- **Branch 121.2** (about 70,000, in lower rainforest around 1°N 144°E at about 750 m, foragers) lost the heard evidential, which merged with the glimpsed one into a single "not seen clearly". Its stems have stopped alternating, and the strong forms are used throughout. Its double stops have become plain *p, b, m*.

@@ -35,23 +35,30 @@ The language has no known relatives. Its ancestor, Pre-153, is reached only by c
 |---|---|
 | Spoken | Pre-153: perhaps 2,000–3,000 years ago, around 9°S 49°W; the language is 9,000 years old or more |
 | Homeland | cold, wet fellfield of shattered rock, lichen and snow patches about 2,800 m up; hunting birds and small game, digging roots, quarrying a black glassy tool-stone for trade |
-| Typology | agglutinative; active–stative; object–verb–subject |
+| Typology | agglutinative; tonal; active–stative; object–verb–subject |
 | Signature | knowledge age: every statement says how old the speaker's knowledge is: fresh, slept-on, old or handed down |
 | Neighbours then | the herders of [[langfam-468s-0306w|Family 20]], newly arrived on the meadows; the mountain peoples of [[langfam-036s-0454w|Family 37]] to the north; the ice-guides of [[langfam-067s-0501w|Family 145]] to the northwest |
 
 ### Sounds
 
-**Consonants.** Sixteen. The glottal stop is written with an apostrophe, *ç* is /tʃ/ (the *ch* of "church") and *ñ* is /ɲ/.
+**Consonants.** Only eleven. *č* is the *ch* of "church", *ñ* is the *ny* of "canyon", *x* is the *ch* of "loch", and *y* is as in "yes". There is no *l*, no *w* and no *h*.
 
-| | Labial | Alveolar | Palatal | Velar | Glottal |
-|---|---|---|---|---|---|
-| Stop | \**p, b* | \**t, d* | | \**k* | \**'* |
-| Affricate | | | \**ç* | | |
-| Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | \**ñ* | | |
-| Liquid, glide | \**w* | \**l, r* | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar |
+|---|---|---|---|---|
+| Stop, affricate | \**p* | \**t* | \**č* | \**k* |
+| Fricative | | \**s* | | \**x* |
+| Nasal | \**m* | \**n* | \**ñ* | |
+| Liquid, glide | | \**r* | \**y* | |
 
-**Vowels.** Five: *a, e, i, o, u*. Syllables are CV or V; stress falls on the second-to-last.
+**Vowels.** Six said through the mouth, *a, e, i, ɨ, o, u*, where *ɨ* is a high central vowel, a little like the *e* of "roses", and three said through the nose, *ã, ĩ, ũ*. The few consonants are made up for by the vowels and tones: with nine vowels and two tones, eleven consonants give almost two hundred different syllables.
+
+**Tones.** Two, on every syllable: high, written with an acute accent, and low, left unmarked: \**nɨ-* "I" is low and \**tɨ́-* "me" is high.
+
+**Syllables.** Always one consonant and one vowel; no word begins with a vowel or ends in a consonant.
+
+**Voicing.** *p, t, č* and *k* are written the same everywhere, but between vowels they are softened to [b, d, dʒ, g]: \**čekó* "freeze" is said [tʃegó]. After a nasal vowel they also take a short nasal before them, so \**xečãpi* "quarry" is said [xedʒãᵐbi].
+
+**Whispered endings.** At the end of a sentence a low *i, ɨ* or *u* is whispered, with no voice at all. Of the four knowledge suffixes only "old", \**-či*, ends in such a vowel, and it is often no more than a hiss: old knowledge is said under the breath.
 
 ### Grammar
 
@@ -59,83 +66,83 @@ The language has no known relatives. Its ancestor, Pre-153, is reached only by c
 
 | | Doer | Undergoer |
 |---|---|---|
-| I, me | \**ne-* | \**ki-* |
-| you | \**te-* | \**ço-* |
+| I, me | \**nɨ-* | \**tɨ́-* |
+| you | \**yu-* | \**čú-* |
 | he, she, it | none | none |
 
-So \**ne-doko* "I walk", but \**ki-teme* "I fall", \**ki-riñu* "I freeze". "I sleep" takes the undergoer, "I sing" the doer. Nouns form a plural with \**-ri*.
+So \**nɨ-čɨro* "I walk", but \**tɨ́-čũmani* "I fall", \**tɨ́-čekó* "I freeze". "I sleep" takes the undergoer, "I sing" the doer. Nouns form a plural with \**-né*.
 
 **Knowledge age.** The family's signature. Every main-clause statement ends with a suffix that says how old the speaker's knowledge is:
 
 | Suffix | Knowledge | Used for |
 |---|---|---|
-| \**-ñi* | fresh | learned since the speaker last slept |
-| \**-'u* | slept-on | learned before the last sleep, within this great moon |
-| \**-sa* | old | learned before this great moon |
-| \**-ola* | handed down | known from the elders, never checked oneself |
+| \**-mã* | fresh | learned since the speaker last slept |
+| \**-ré* | slept-on | learned before the last sleep, within this great moon |
+| \**-či* | old | learned before this great moon |
+| \**-xá* | handed down | known from the elders, never checked oneself |
 
-On the fellfield the snow bridges, the springs and the game moved from day to day, and knowledge went bad with time. A path that was clear "fresh" may be blocked "slept-on". The suffix tells the hearer how far to trust what follows. Questions ask the hearer for the same: \**-ñi-he?* "do you know it fresh?"
+On the fellfield the snow bridges, the springs and the game moved from day to day, and knowledge went bad with time. A path that was clear "fresh" may be blocked "slept-on". The suffix tells the hearer how far to trust what follows. Questions ask the hearer for the same: \**-mã-yó?* "do you know it fresh?"
 
-**Order.** Object, verb, subject. The noun subject was once an afterthought added after a verb that already named it; the afterthought became the rule. Adjectives and possessors follow their noun. The past is \**-pa*, before the knowledge suffix.
+**Order.** Object, verb, subject. The noun subject was once an afterthought added after a verb that already named it; the afterthought became the rule. Adjectives and possessors follow their noun. The past is \**-só*, before the knowledge suffix.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Lika ne-hipa-pa-ñi.* | spring 1SG.DOER-find-PST-FRESH | I found the spring (today). |
-| \**Lika hipa-pa-'u hinu.* | spring find-PST-SLEPT man | The man found the spring (I heard it before I last slept). |
-| \**Ki-teme-pa-ñi.* | 1SG.UNDERGOER-fall-PST-FRESH | I fell (just now). |
-| \**Dewa doko-pa-ola 'oho-ri.* | path walk-PST-HANDED elder-PL | The elders walked this path (so it has always been said). |
+| \**Čiyã nɨ-mũmo-só-mã.* | spring 1SG.DOER-find-PST-FRESH | I found the spring (today). |
+| \**Čiyã mũmo-só-ré ní̃ñu.* | spring find-PST-SLEPT man | The man found the spring (I heard it before I last slept). |
+| \**Tɨ́-čũmani-só-mã.* | 1SG.UNDERGOER-fall-PST-FRESH | I fell (just now). |
+| \**Yáne čɨro-só-xá rá̃sĩ-né.* | path walk-PST-HANDED elder-PL | The elders walked this path (so it has always been said). |
 
 ### Speech and use
 
-- **Ageing one's words.** Knowledge ages overnight. In the morning, everything a person said "fresh" the day before must be said again "slept-on", and the first talk of the day is spent re-ageing the news. Passing on stale knowledge as fresh is the commonest kind of lie, and a person who does it often is called \**ñi-'u*, "fresh-slept".
-- **The handed-down form is for the sacred.** Spirits, the dead and the making of the world can be spoken of only with \**-ola*: no living person may claim fresh knowledge of them. A person who reports a spirit with \**-ñi* is either a seer or a liar, and the village decides which.
-- **Respect.** To an elder, one never uses \**-ola* about something they themselves told one: one says it with their own age, \**-sa*, as if one had known it long.
+- **Ageing one's words.** Knowledge ages overnight. In the morning, everything a person said "fresh" the day before must be said again "slept-on", and the first talk of the day is spent re-ageing the news. Passing on stale knowledge as fresh is the commonest kind of lie, and a person who does it often is called \**mã-ré*, "fresh-slept".
+- **The handed-down form is for the sacred.** Spirits, the dead and the making of the world can be spoken of only with \**-xá*: no living person may claim fresh knowledge of them. A person who reports a spirit with \**-mã* is either a seer or a liar, and the village decides which.
+- **Respect.** To an elder, one never uses \**-xá* about something they themselves told one: one says it with their own age, \**-či*, as if one had known it long.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ulo* | person | |
-| \**hinu* | man | |
-| \**seli* | woman | |
-| \**ñako* | child | |
-| \**'oho* | elder | |
-| \**neña* | mother | |
-| \**kiwa* | father | |
-| \**rako* | stone | |
-| \**'iço* | black tool-stone | |
-| \**'içora* | quarry | |
-| \**lika* | spring | |
-| \**pumi* | snow | |
-| \**sa'o* | ice | |
-| \**lilu* | wind | |
-| \**moko* | lichen | |
-| \**dalu* | edible root | |
-| \**çiçi* | bird | |
-| \**bopo* | hare | |
-| \**kaya* | fire | |
-| \**ido* | sun | |
-| \**noyo* | the great moon; a month | The span of "slept-on" knowledge |
-| \**yowa* | the small moon | |
-| \**mahe* | night; a sleep | |
-| \**dewa* | path | |
-| \**ñiri* | eye | |
-| \**tapi* | hand | |
-| \**hipa* | find | |
-| \**doko* | walk | Doer |
-| \**teme* | fall | Undergoer |
-| \**riñu* | freeze | Undergoer |
-| \**wa'a* | see | |
-| \**kemi* | know | |
-| \**yoso* | say | |
-| \**bama* | eat | |
-| \**koro* | break stone | |
-| \**hemo* | die | Undergoer |
+| \**yúka* | person | |
+| \**ní̃ñu* | man | |
+| \**téxo* | woman | |
+| \**tãmi* | child | |
+| \**rá̃sĩ* | elder | |
+| \**yanó* | mother | |
+| \**xú̃kũ* | father | |
+| \**mákí* | stone | |
+| \**xečã* | black tool-stone | |
+| \**xečãpi* | quarry | From \**xečã* |
+| \**čiyã* | spring | |
+| \**čočɨ* | snow | |
+| \**ñĩrá* | ice | |
+| \**čéná* | wind | |
+| \**neyá* | lichen | |
+| \**níkútá̃* | edible root | |
+| \**píne* | bird | |
+| \**sótá* | hare | |
+| \**pimi* | fire | |
+| \**nučú* | sun | |
+| \**sámí* | the great moon; a month | The span of "slept-on" knowledge |
+| \**kekó* | the small moon | |
+| \**nɨtučí* | night; a sleep | |
+| \**yáne* | path | |
+| \**čorɨ* | eye | |
+| \**xépá* | hand | |
+| \**mũmo* | find | |
+| \**čɨro* | walk | Doer |
+| \**čũmani* | fall | Undergoer |
+| \**čekó* | freeze | Undergoer |
+| \**yačú* | see | |
+| \**čéčɨ* | know | |
+| \**rinũtú* | say | |
+| \**muxé* | eat | |
+| \**nãxá* | break stone | |
+| \**poxú* | die | Undergoer |
 
 **Loans.** None can be traced in Pre-153; the modern loans are given under *Today*.
 
 ### Today
 
-The language is spoken by about 50,700 people around 8°S 50°W, on the same high fellfield. It has two dialects. The northern one has merged "slept-on" with "old", keeping three ages; the southern one keeps all four and adds a fifth, "seen from afar", for things seen across a valley but not reached. Most speakers also speak a language of [[langfam-468s-0306w|Family 20]], which holds most of its borders, and from it took herding words, such as *tarru* "herder" from \**ttarru*. Some speak a language of [[langfam-036s-0454w|Family 37]] as well. The language is used at home and at the quarries, and the black tool-stone is still traded under its own name, *'iço*; but many young people move down to the herders' valleys, and it is slowly losing speakers.
+The language is spoken by about 50,700 people around 8°S 50°W, on the same high fellfield. It has two dialects. The northern one has merged "slept-on" with "old", keeping three ages, and whispers its low final vowels even inside the sentence; the southern one keeps all four and adds a fifth, "seen from afar", for things seen across a valley but not reached. Most speakers also speak a language of [[langfam-468s-0306w|Family 20]], which holds most of its borders, and from it took herding words, such as *táru* "herder" from \**ttarru*, with single consonants for the long ones. Some speak a language of [[langfam-036s-0454w|Family 37]] as well. The language is used at home and at the quarries, and the black tool-stone is still traded under its own name, *xečã*; but many young people move down to the herders' valleys, and it is slowly losing speakers.

@@ -49,120 +49,129 @@ Family 139 is one of the relic families of the northern tundra, a survivor of th
 
 ### Sounds
 
-**Consonants.** Twenty-one, with a series of **ejectives**, stops made with a closed throat and a sharp pop. They are written with a raised glottal sign: *pˀ tˀ cˀ kˀ qˀ*. *c* is /ts/ and *x* is the uvular rasp /χ/, made far back, like the *ch* of Scottish *loch*; *q* is a *k* made at the uvula.
+**Consonants.** Only fourteen, and plain ones: three stops, no voiced stops, and the glottal stop *ʔ*, the catch in the middle of "uh-oh". *ɬ* is a voiceless *l*, made by blowing past the sides of the tongue, and *ŋ* the *ng* of "sing".
 
-| | Labial | Alveolar | Post-alveolar | Velar | Uvular | Glottal |
-|---|---|---|---|---|---|---|
-| Plain stop and affricate | \**p* | \**t*, \**c* | | \**k* | \**q* | |
-| Ejective | \**pˀ* | \**tˀ*, \**cˀ* | | \**kˀ* | \**qˀ* | |
-| Fricative | | \**s* | \**š* | | \**x* | \**h* |
-| Nasal | \**m* | \**n* | | \**ŋ* | | |
-| Liquid and glide | \**w* | \**l*, \**r* | \**y* | | | |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* | \**ʔ* |
+| Fricative | | \**s*, \**ɬ* | | | \**h* |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Liquid and glide | \**w* | \**l*, \**r* | \**y* | | |
 
-**Vowels.** Only four: *a, e, i, o*. There is no *u*; scholars think an old *u* merged with *o*.
+**Vowels.** Eight, which makes up for the consonants, and each short or long (*ː*):
 
-**Syllables and stress.** Syllables are CV or CVC, or V at the start of a word, and ejectives other than *qˀ* stand only at the start of a syllable. Stress falls on the first syllable.
+| | Front, plain | Front, rounded | Back |
+|---|---|---|---|
+| High | \**i* | \**ü* | \**u* |
+| Mid | \**e* | \**ö* | \**o* |
+| Low | \**ä* | | \**a* |
+
+*ü* and *ö* are the vowels of French "lune" and "peu", and *ä* that of "cat". Length alone can separate words: \**wa* "see", \**waː* "person".
+
+**Fronting.** The front rounded vowels are thought to have come from *u* and *o* before a lost *i*. The rule was still alive in the proto-language. A suffix with *i* pulls a back vowel just before it forward in the mouth: *a* becomes *ä*, *o* becomes *ö* and *u* becomes *ü*. The ergative \**-ɬiː* does this everywhere: \**waː* "person", \**wäː-ɬiː*. The same change in the Germanic languages gave English "foot" and "feet". Unlike Turkish or Finnish, the family has no harmony, and front and back vowels stand side by side in one root (\**püɬŋäm* "grandparent", \**lukö* "star").
+
+**Syllables and stress.** Syllables are a vowel with at most one consonant before it and one after it, which may be any but *w*, *y* and *h*. Stress falls on the first syllable. A glottal stop between two vowels of the same kind is weak, and they are often heard as one creaky long vowel: \**ʔoʔo* "fish" sounds like [ʔo̰ː].
 
 ### Grammar
 
-**Case and alignment.** The language is **ergative**: the subject of a verb like "sleep" and the object of a verb like "hunt" take the same, unmarked form (the absolutive), while the doer of a transitive act takes the **ergative** \**-ŋat*. Other cases: dative \**-ra* "to, for (a person)", locative \**-ci* "at, in", ablative \**-tˀen* "from (a place)", instrumental \**-wi*. The plural is \**-qˀe*.
+**Case and alignment.** The language is **ergative**: the subject of a verb like "sleep" and the object of a verb like "hunt" take the same, unmarked form (the absolutive), while the doer of a transitive act takes the **ergative** \**-ɬiː*, which fronts the vowel before it. Other cases: dative \**-rü* "to, for (a person)", locative \**-sa* "at, in", ablative \**-peːr* "from (a place)", instrumental \**-wö*. The plural is \**-ne*.
 
-**Free order.** Because the cases show who did what, words can come in any order. The first word is the topic, and the verb tends to come last, but \**Kiya tˀaqe-mi ne-ŋat* "the reindeer, I hunted it" is as normal as \**Ne-ŋat kiya tˀaqe-mi*.
+**Free order.** Because the cases show who did what, words can come in any order. The first word is the topic, and the verb tends to come last, but \**Rawöŋ piru-ɬa ʔä-ɬiː* "the reindeer, I hunted it" is as normal as \**ʔä-ɬiː rawöŋ piru-ɬa*.
 
-**Verbs** agree with the absolutive only, by suffixes: 1SG \**-n*, 2SG \**-t*, 3SG none, 1PL \**-neqˀ*, 2PL \**-teqˀ*, 3PL \**-qˀe*. Aspect suffixes go before agreement: \**-mi* finished, \**-s* going on, \**-sa* about to.
+**Verbs** agree with the absolutive only, by suffixes: 1SG \**-re*, 2SG \**-suː*, 3SG none, 1PL \**-rene*, 2PL \**-suːne*, 3PL \**-ne*. Aspect suffixes go before agreement: \**-ɬa* finished, \**-luːk* going on, \**-yan* about to.
 
-**Custodial possession.** Body parts and kin take the person suffix directly: \**qˀaye-n* "my hand", \**apˀo-n* "my father". Everything else cannot be "mine" in that way. A tool, a tent, a sled, a dog is **held**, with the suffix \**-kˀa*, and two more suffixes say where it came from and where it is going:
+**Custodial possession.** Body parts and kin take the person suffix directly: \**sena-re* "my hand", \**ʔüːm-re* "my father". Everything else cannot be "mine" in that way. A tool, a tent, a sled, a dog is **held**, with the suffix \**-ya*, and two more suffixes say where it came from and where it is going:
 
 | Suffix | Meaning | Example |
 |---|---|---|
-| \**-kˀa* + person | held by | \**ciqˀa-kˀa-n* "the knife I hold" |
-| \**-xoq* | held from (the giver, maker or finder) | \**apˀo-n-xoq* "from my father" |
-| \**-sema* | kept for (the next holder) | \**isi-n-sema* "for my son" |
+| \**-ya* + person | held by | \**wiha-ya-re* "the knife I hold" |
+| \**-noː* | held from (the giver, maker or finder) | \**ʔüːm-re-noː* "from my father" |
+| \**-ʔop* | kept for (the next holder) | \**wüʔu-re-ʔop* "for my son" |
 
-Speakers say the full chain for anything of value: "the knife I hold from my father, for my son". Saying only \**-kˀa* claims that the holder made or found the thing; saying it of something given to you is boasting, and of something borrowed it is close to theft. The verbs follow the same idea: there is no "buy" or "own", only \**rexa* "take up (into keeping)" and \**tˀasi* "pass on".
+Speakers say the full chain for anything of value: "the knife I hold from my father, for my son". Saying only \**-ya* claims that the holder made or found the thing; saying it of something given to you is boasting, and of something borrowed it is close to theft. The verbs follow the same idea: there is no "buy" or "own", only \**ŋöyup* "take up (into keeping)" and \**ɬö* "pass on".
 
 Scholars connect this with sharing on the tundra, where game and tools moved constantly between families and a hunter's luck was thought to depend on letting things go.
 
-**Pronouns.** \**ne* "I", \**tˀi* "you", \**ac* "he, she, it", \**neqˀ* "we", \**teqˀ* "you all", \**acqˀe* "they"; they take the cases like nouns.
+**Pronouns.** \**ʔa* "I", \**ɬu* "you", \**u* "he, she, it", \**ʔane* "we", \**ɬune* "you all", \**une* "they"; they take the cases like nouns, so "I" as the doer is \**ʔä-ɬiː* and "you" \**ɬü-ɬiː*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kiya tˀaqe-mi ne-ŋat.* | wild.reindeer hunt-FIN 1SG-ERG | The reindeer, I hunted it. |
-| \**Ciqˀa-kˀa-n apˀo-n-xoq isi-n-sema.* | knife-HELD-1SG father-1SG-FROM son-1SG-FOR | It is my knife. (lit. "the knife I hold from my father for my son") |
-| \**Apˀo-ŋat ciqˀa ne-ra tˀasi-mi.* | father-ERG knife 1SG-DAT pass.on-FIN | Father passed the knife on to me. |
-| \**Ciqˀa-kˀa-t nima-sema?* | knife-HELD-2SG who-FOR | Who do you keep that knife for? (a polite request to borrow it) |
+| \**Rawöŋ piru-ɬa ʔä-ɬiː.* | wild.reindeer hunt-FIN 1SG-ERG | The reindeer, I hunted it. |
+| \**Wiha-ya-re ʔüːm-re-noː wüʔu-re-ʔop.* | knife-HELD-1SG father-1SG-FROM son-1SG-FOR | It is my knife. (lit. "the knife I hold from my father for my son") |
+| \**ʔüːm-ɬiː wiha ʔa-rü ɬö-ɬa.* | father-ERG knife 1SG-DAT pass.on-FIN | Father passed the knife on to me. |
+| \**Wiha-ya-suː yoː-ʔop?* | knife-HELD-2SG who-FOR | Who do you keep that knife for? (a polite request to borrow it) |
 
 ### Speech and use
 
-- **Asking without asking.** To ask for a thing, one asks whom the holder keeps it for. The answer \**tˀi-sema*, "for you", hands it over; naming someone else is a gentle refusal.
-- **No thanks.** Thanking someone for a gift suggests they owned it and gave it up, and that is rude. The receiver instead names the giver in the \**-xoq* chain the next time the thing is used, so the gift is remembered aloud.
-- **Things of the dead.** When a holder dies, their things are "kept for" the dead person (\**-sema*) for one great moon and not used. Then the eldest of the family passes them on with the formula \**ac-xoq, tˀi-sema*, "from them, for you".
-- **Kin.** Kinship is of the Crow type: a father's sister and her daughter share one term (\**iyaqˀ*), so that the kin terms follow the female line across generations.
-- **Colour.** Four basic terms: \**qˀara* dark, \**pela* white, snowy, \**cˀiša* red, blood-coloured, and \**lakˀi* the yellow-green of lichen, which covers yellow, green and blue.
+- **Asking without asking.** To ask for a thing, one asks whom the holder keeps it for. The answer \**ɬu-ʔop*, "for you", hands it over; naming someone else is a gentle refusal.
+- **No thanks.** Thanking someone for a gift suggests they owned it and gave it up, and that is rude. The receiver instead names the giver in the \**-noː* chain the next time the thing is used, so the gift is remembered aloud.
+- **Things of the dead.** When a holder dies, their things are "kept for" the dead person (\**-ʔop*) for one great moon and not used. Then the eldest of the family passes them on with the formula \**u-noː, ɬu-ʔop*, "from them, for you".
+- **Kin.** Kinship is of the Crow type: a father's sister and her daughter share one term (\**lü*), so that the kin terms follow the female line across generations.
+- **Colour.** Four basic terms: \**koːm* dark, \**leːpuŋ* white, snowy, \**ühuʔ* red, blood-coloured, and \**löːweː* the yellow-green of lichen, which covers yellow, green and blue.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hato* | person | |
-| \**tˀoma* | man | |
-| \**yali* | woman | |
-| \**isi* | child; son | |
-| \**apˀo* | father | |
-| \**kˀene* | mother | |
-| \**iyaqˀ* | father's sister and her daughter | Crow type |
-| \**sixa* | sibling | |
-| \**noqˀa* | grandparent | (?) |
-| \**qˀaye* | hand | |
-| \**peri* | foot | (?) |
-| \**xima* | head | |
-| \**ceke* | eye | |
-| \**tˀala* | ear | |
-| \**cˀiša* | blood; red | |
-| \**hinax* | breath | |
-| \**kiya* | wild reindeer | |
-| \**kˀalxo* | ptarmigan | |
-| \**sotˀa* | lemming | |
-| \**kemer* | wolf | |
-| \**qˀorti* | fish | |
-| \**nolo* | lake | |
-| \**teyxa* | tundra, open land | |
-| \**lakˀi* | lichen; yellow-green | |
-| \**mayeqˀ* | cloudberry | |
-| \**sinta* | snow | |
-| \**qˀelme* | ice | |
-| \**hiwa* | wind | |
-| \**coti* | sun | |
-| \**Ameya* | the great moon; a month | |
-| \**Leqo* | the small moon | |
-| \**pelto* | star | (?) |
-| \**qˀara* | dark; night | |
-| \**pela* | white, snowy | |
-| \**ciqˀa* | knife | |
-| \**xeta* | sled | |
-| \**ŋaca* | tent | |
-| \**tˀeka* | fire | |
-| \**ciro* | dog | |
-| \**-kˀa* | held | |
-| \**rexa* | take up, take into keeping | |
-| \**tˀasi* | pass on, give | |
-| \**tˀaqe* | hunt | |
-| \**soqi* | see | |
-| \**kani* | hear | |
-| \**yema* | eat | |
-| \**melo* | drink | |
-| \**iwa* | go | |
-| \**tora* | come | |
-| \**kˀesa* | die | |
-| \**axo* | one | |
-| \**kˀeta* | two | |
+| \**waː* | person | |
+| \**lüɬpuk* | man | |
+| \**saːr* | woman | |
+| \**wüʔu* | child; son | |
+| \**ʔüːm* | father | |
+| \**ŋankin* | mother | |
+| \**lü* | father's sister and her daughter | Crow type |
+| \**ɬörʔom* | sibling | |
+| \**püɬŋäm* | grandparent | (?) |
+| \**sena* | hand | |
+| \**näːm* | foot | (?) |
+| \**rowe* | head | |
+| \**tüt* | eye | |
+| \**kaːk* | ear | |
+| \**ühuʔ* | blood; red | |
+| \**ɬiräha* | breath | |
+| \**rawöŋ* | wild reindeer | |
+| \**awis* | ptarmigan | |
+| \**wipaɬ* | lemming | |
+| \**äːʔaː* | wolf | |
+| \**ʔoʔo* | fish | |
+| \**wäːhep* | lake | |
+| \**pöspeːŋ* | tundra, open land | |
+| \**löːweː* | lichen; yellow-green | |
+| \**wän* | cloudberry | |
+| \**ŋus* | snow | |
+| \**uːŋ* | ice | |
+| \**iːteː* | wind | |
+| \**piːlaːŋ* | sun | |
+| \**Nolaŋ* | the great moon; a month | |
+| \**ʔis* | the small moon | |
+| \**lukö* | star | (?) |
+| \**koːm* | dark; night | |
+| \**leːpuŋ* | white, snowy | |
+| \**wiha* | knife | |
+| \**rö* | sled | |
+| \**ŋäʔ* | tent | |
+| \**tuːrun* | fire | |
+| \**hopno* | dog | |
+| \**-ya* | held | |
+| \**ŋöyup* | take up, take into keeping | |
+| \**ɬö* | pass on, give | |
+| \**piru* | hunt | |
+| \**wa* | see | |
+| \**üwül* | hear | |
+| \**litak* | eat | |
+| \**sito* | drink | |
+| \**lö* | go | |
+| \**wöːɬa* | come | |
+| \**hunüp* | die | |
+| \**pum* | one | |
+| \**löp* | two | |
 
-**Loans.** In the proto-language none can be identified. The daughters took \**xēs* "salt" from [[langfam-461n-0234e|Family 1]] as *xes*, and branch 139.2 took herding and its words from [[langfam-657n-1003e|Family 124]], among them 124's \**ǯoxa* "herded reindeer" as *čoxa*. Family 124 in turn took \**kˀalxo* "ptarmigan" as \**kalxo*.
+**Loans.** In the proto-language none can be identified. The daughters took \**xēs* "salt" from [[langfam-461n-0234e|Family 1]] as *heːs*, and branch 139.2 took herding and its words from [[langfam-657n-1003e|Family 124]], among them 124's \**ʁutsaχ* "herded reindeer" as *husak*, which had to give up both its throat sounds and its *ts*. Family 124 in turn took \**awis* "ptarmigan" unchanged.
 
 ### In the daughters
 
-- **Branch 139.1** (about 40,000 speakers, around 67°N 81°E, hunters and fishers) keeps the ejectives and the full possession chain, and still has no word for "buy": trade is "taking up from" a stranger.
-- **Branch 139.2** (about 40,000, around 66°N 83°E, the warmest and wettest of the three; over two-fifths herders) took up reindeer herding from Family 124. Herd animals are the one class of thing it allows to be simply "mine", with a new suffix taken from \**-kˀa*: herders say this is because the animals were never anyone else's.
-- **Branch 139.3** (about 40,000, around 68°N 82°E, the coldest) turned the ejectives into glottal stops followed by plain consonants (*ʔk, ʔt*), and it lost the ergative case in everyday speech, keeping it only for animals and spirits that act.
+- **Branch 139.1** (about 40,000 speakers, around 67°N 81°E, hunters and fishers) keeps all eight vowels and the full possession chain, and still has no word for "buy": trade is "taking up from" a stranger.
+- **Branch 139.2** (about 40,000, around 66°N 83°E, the warmest and wettest of the three; over two-fifths herders) took up reindeer herding from Family 124. Herd animals are the one class of thing it allows to be simply "mine", with a new suffix taken from \**-ya*: herders say this is because the animals were never anyone else's.
+- **Branch 139.3** (about 40,000, around 68°N 82°E, the coldest) lost the glottal stop between vowels (\**ʔoʔo* "fish" is *oː*), and it lost the ergative case in everyday speech, keeping it only for animals and spirits that act. Even there the ending itself has worn away, and only the fronted vowel is left to mark the doer: *waː* "person", *wäː* "a person (spirit) did it".

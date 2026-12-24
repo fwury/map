@@ -35,24 +35,29 @@ This language has no known relatives. Its ancestor, Pre-126, cannot be reached b
 |---|---|
 | Spoken | Pre-126 perhaps 2,000–3,000 years ago; the language itself is a survivor of 9,000 years or more, around 10°N 147°E |
 | Homeland | hot, wet lowland rainforest at about 200 m, inland; foraging, with sago-like palms, yams, river fish and tree-climbing game |
-| Typology | agglutinative and prefixing; nominative–accusative; object–verb–subject; nasal vowels |
+| Typology | agglutinative and prefixing; nominative–accusative; object–verb–subject; tonal, with four tones |
 | Signature | touch classes: every noun belongs to a class that says who may touch the thing |
 | Neighbours then | other forest peoples, of whom only the tiny Family 237 survives; later the farmers of [[langfam-434n-1542e|Family 3]] (branch 3.5) and the [[nahkhe]] |
 
 ### Sounds
 
-**Consonants.** Fourteen. *ʔ* is the glottal stop, the catch in *uh-oh*.
+**Consonants.** Twenty. *ʔ* is the glottal stop, the catch in *uh-oh*; *c* is a hard *ty* sound and *ñ* the *ny* of *canyon*; *ŋ* is the *ng* of *sing*; *š* is *sh*; *x* is the *ch* of *loch*. A raised *ʰ* marks a puff of breath after the stop, and it makes a different sound: *t* and *tʰ* are two consonants, not one. There are no voiced stops at all.
 
-| | Labial | Alveolar | Velar | Glottal |
-|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**ʔ* |
-| Voiced stop | \**b* | \**d* | | |
-| Affricate | | \**ts* | | |
-| Fricative | | \**s* | | \**h* |
-| Nasal | \**m* | \**n* | | |
-| Approximant | \**w* | \**l*, \**y* | | |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**c* | \**k* | \**ʔ* |
+| Breathy-released stop | \**pʰ* | \**tʰ* | \**cʰ* | \**kʰ* | |
+| Fricative | \**f* | \**s* | \**š* | \**x* | |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
+| Approximant | \**w* | \**l* | \**y* | | |
 
-**Vowels.** Five oral vowels *a e i o u*, and five **nasal** vowels, written with a hook (ogonek) below: *ą ę į ǫ ų*. \**ta* "hand" against \**tą* "hot". **Syllables** are CV; words may begin with a vowel. Stress is on the last syllable.
+**Vowels.** Seven: *i e ɛ a ɔ o u*, where *ɛ* and *ɔ* are the open vowels of *bed* and *law*, distinct from the closer *e* and *o*. None are long or nasal.
+
+**Tones.** Every syllable has one of four: high (*á*), low (*à*), rising (*ǎ*) and falling (*â*). Tone alone can tell words apart: \**cʰí* is "blowpipe", which only its owner may touch, and \**cʰǐ-* is the class of things that only kin may touch; \**ɛ́* is "stone" and \**ɛ̂-* marks the present.
+
+A rising or falling tone is heard whole only at the end of a word. Before another syllable it is cut to its first half, so a rising tone sounds low and a falling one sounds high: \**cʰǐ-kî* "hand" is said [cʰìkî], and \**ŋâ-xɔ́p* is said [ŋáxɔ́p]. Mandarin cuts its low third tone short in a similar way. The full tones of the class prefixes are known because the prefixes are also said alone, when a class is named aloud before touching something (see *Speech and use*).
+
+**Syllables** may begin with one consonant, or with a stop or fricative followed by *l*, *w* or *y* (\**plɔ̂yfɛ́* "palm starch", \**cʰwâ* "woman"), and may end in *p t c k*, a nasal, a fricative, *l* or *y*. Final stops are closed but not released, so that \**tǎk* "night" ends in silence. When two vowels meet at a prefix, a glottal stop is put between them: \**lú-ǎ-* "eat (a free thing)" is said [lúʔǎ].
 
 ### Grammar
 
@@ -60,91 +65,91 @@ This language has no known relatives. Its ancestor, Pre-126, cannot be reached b
 
 | Prefix | Class | Typical members |
 |---|---|---|
-| \**ma-* | anyone may touch | stones, water, leaves, most food, most animals |
-| \**ʔe-* | only kin may touch | a person's body and hair, their sleeping mat, their cooking pot |
-| \**su-* | only the owner may touch | a hunter's spear and blowpipe, a woman's digging stick, charms |
-| \**hį-* | only a healer or an elder may touch | the sick, a newborn before it is named, the bones of the ancestors |
-| \**tǫ-* | no one may touch | the newly dead and their things, a tree struck by lightning, the cassowary-like \**tǫ-koru* |
+| \**lú-* | anyone may touch | stones, water, leaves, most food, most animals |
+| \**cʰǐ-* | only kin may touch | a person's body and hair, their sleeping mat, their cooking pot |
+| \**nó-* | only the owner may touch | a hunter's spear and blowpipe, a woman's digging stick, charms |
+| \**yɔ́-* | only a healer or an elder may touch | the sick, a newborn before it is named, the bones of the ancestors |
+| \**ŋâ-* | no one may touch | the newly dead and their things, a tree struck by lightning, the cassowary-like \**ŋâ-xɔ́p* |
 
-Nouns change class as the thing's status changes. A newborn is \**hį-tule* until it is named, then \**ʔe-tule*; at death a person's body becomes \**tǫ-*; a year later, when the bones are gathered, \**hį-*. A spear is \**su-boʔi* to its owner's family and still \**su-* after he lends it, but becomes \**ma-* if he dies without heirs.
+Nouns change class as the thing's status changes. A newborn is \**yɔ́-tò* until it is named, then \**cʰǐ-tò*; at death a person's body becomes \**ŋâ-*; a year later, when the bones are gathered, \**yɔ́-*. A spear is \**nó-kùmáy* to its owner's family and still \**nó-* after he lends it, but becomes \**lú-* if he dies without heirs.
 
-**Verbs** begin with prefixes in fixed order: **tense – subject – object class – root**. Tense: \**na-* (past), \**i-* (present), \**ko-* (future). Subject: \**ʔų-* (I), \**pe-* (you), none (he, she), \**ʔųli-* (we), \**peli-* (you all), \**lo-* (they). The verb then repeats the object's class prefix, so that "I took it" is said differently for a stone (\**na-ʔų-ma-kesi*) and for a spear (\**na-ʔų-su-kesi*). To use \**su-* on a verb whose object is not one's own is an admission of theft.
+**Verbs** begin with prefixes in fixed order: **tense – subject – object class – root**. Tense: \**wò-* (past), \**ɛ̂-* (present), \**fé-* (future). Subject: \**ñì-* (I), \**cyê-* (you), none (he, she), \**ʔǔ-* (we), \**flô-* (you all), \**kɔ́-* (they). The verb then repeats the object's class prefix, so that "I took it" is said differently for a stone (\**wò-ñì-lú-ŋûpʰúx*) and for a spear (\**wò-ñì-nó-ŋûpʰúx*). To use \**nó-* on a verb whose object is not one's own is an admission of theft.
 
-**Word order** is **object, verb, subject**, one of the rarest orders on Earth (Hixkaryana of the Amazon has it). The object is usually the topic, already known; the subject, coming last, is often new or emphatic. Possessors follow the noun; there are no adpositions, only locative nouns: \**ma-woʔi* "inside", \**ma-tęwu* "the upstream side".
+**Word order** is **object, verb, subject**, one of the rarest orders on Earth (Hixkaryana of the Amazon has it). The object is usually the topic, already known; the subject, coming last, is often new or emphatic. Possessors follow the noun; there are no adpositions, only locative nouns: \**lú-ɛ̀k* "inside", \**lú-ñáwɛ̌š* "the upstream side".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ma-sǫpu na-ma-ʔuli ʔe-hami.* | FREE-palm.starch PAST-FREE-eat KIN-woman | The woman ate palm starch. |
-| \**Su-boʔi na-su-kesi ʔe-yali.* | OWN-spear PAST-OWN-take KIN-man | The man took (his own) spear. |
-| \**Tǫ-koru ko-pe-tǫ-tima.* | NOTOUCH-cassowary FUT-2SG-NOTOUCH-hit | You must not hit the cassowary. (literally "you will hit-the-untouchable cassowary", the usual warning form) |
-| \**Hį-tule i-hį-sawa ma-ʔoti.* | HEAL-newborn PRES-HEAL-hold FREE-elder.woman | The old woman is holding the newborn. |
+| \**Lú-plɔ̂yfɛ́ wò-lú-ǎ cʰǐ-cʰwâ.* | FREE-palm.starch PAST-FREE-eat KIN-woman | The woman ate palm starch. |
+| \**Nó-kùmáy wò-nó-ŋûpʰúx cʰǐ-wûtlûŋ.* | OWN-spear PAST-OWN-take KIN-man | The man took (his own) spear. |
+| \**Ŋâ-xɔ́p fé-cyê-ŋâ-yôs.* | NOTOUCH-cassowary FUT-2SG-NOTOUCH-hit | You must not hit the cassowary. (literally "you will hit-the-untouchable cassowary", the usual warning form) |
+| \**Yɔ́-tò ɛ̂-yɔ́-fɛ̀š lú-pǎxŋâf.* | HEAL-newborn PRES-HEAL-hold FREE-elder.woman | The old woman is holding the newborn. |
 
-In the last example the elder herself is \**ma-*, not \**ʔe-*: an old woman past childbearing is believed to be beyond harm from touch, and anyone may take her arm.
+In the last example the elder herself is \**lú-*, not \**cʰǐ-*: an old woman past childbearing is believed to be beyond harm from touch, and anyone may take her arm.
 
 ### Speech and use
 
-- **Asking to touch.** Before handling anything not in the \**ma-* class, one names its class aloud: "your \**su-* thing", and waits for a nod. Handing over an object, one says its class as a warning.
-- **Greeting without hands.** Adults do not touch on meeting, since each is \**ʔe-* to the other's kin only. They greet by touching their own chest and naming their own mother's line.
-- **Breaking a class.** To touch a \**tǫ-* thing, even by accident, brings sickness, which a healer must "pick off" with leaves. The accident is announced at once with the verb repeated in the \**tǫ-* class, so that others keep away.
+- **Asking to touch.** Before handling anything not in the \**lú-* class, one names its class aloud: "your \**nó-* thing", and waits for a nod. Handing over an object, one says its class as a warning.
+- **Greeting without hands.** Adults do not touch on meeting, since each is \**cʰǐ-* to the other's kin only. They greet by touching their own chest and naming their own mother's line.
+- **Breaking a class.** To touch a \**ŋâ-* thing, even by accident, brings sickness, which a healer must "pick off" with leaves. The accident is announced at once with the verb repeated in the \**ŋâ-* class, so that others keep away.
 
-**Colours.** Five basic terms: dark, pale, red, yellow, and \**ma-ʔįbu*, the green of new leaves, which also means "young".
+**Colours.** Five basic terms: dark, pale, red, yellow, and \**lú-ŋâñ*, the green of new leaves, which also means "young".
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ʔe-tule* | person; also a named child | |
-| \**ʔe-yali* | man | |
-| \**ʔe-hami* | woman | |
-| \**hį-tule* | newborn, unnamed child | |
-| \**ʔe-tǫwa* | parent | |
-| \**ʔe-lupu* | sibling | |
-| \**ma-ʔoti* | old woman | Free class |
-| \**tǫ-kawe* | ghost; the newly dead | |
-| \**hį-kawe* | ancestor | |
-| \**ʔe-pita* | head | |
-| \**ʔe-męsi* | eye | |
-| \**ʔe-ta* | hand | |
-| \**ʔe-dobu* | foot | |
-| \**ʔe-ʔini* | blood | |
-| \**ma-ʔunu* | water | |
-| \**ma-tęwu* | river; upstream | |
-| \**ma-soke* | rain | |
-| \**ma-kipa* | stone | |
-| \**ma-ʔasu* | fire | |
-| \**tą* | hot | |
-| \**ma-lobi* | tree | |
-| \**ma-ʔįbu* | new leaf; green; young | |
-| \**ma-nehu* | sun; day | |
-| \**ma-towa* | night | |
-| \**ma-Kųli* | the great moon; a month | |
-| \**ma-Sesi* | the small moon | |
-| \**ma-sǫpu* | palm starch | |
-| \**ma-diwo* | yam | |
-| \**ma-ʔeka* | fish | |
-| \**ma-yulu* | bird | |
-| \**tǫ-koru* | cassowary-like ground bird | Untouchable |
-| \**su-boʔi* | spear | |
-| \**su-tǫwi* | blowpipe | |
-| \**su-ʔaka* | digging stick | |
-| \**ʔuli* | eat | |
-| \**binu* | drink | |
-| \**kesi* | take | |
-| \**sawa* | hold | |
-| \**tima* | hit | |
-| \**lowe* | go | |
-| \**ʔada* | come | |
-| \**tęhe* | see | |
-| \**muʔo* | say | |
-| \**pasa* | give | |
-| \**ʔoni* | die | |
-| \**yetu* | one | |
-| \**tali* | two | |
+| \**cʰǐ-tò* | person; also a named child | |
+| \**cʰǐ-wûtlûŋ* | man | |
+| \**cʰǐ-cʰwâ* | woman | |
+| \**yɔ́-tò* | newborn, unnamed child | |
+| \**cʰǐ-ɛ̂wɛ̂ñ* | parent | |
+| \**cʰǐ-né* | sibling | |
+| \**lú-pǎxŋâf* | old woman | Free class |
+| \**ŋâ-fúš* | ghost; the newly dead | |
+| \**yɔ́-fúš* | ancestor | |
+| \**cʰǐ-fɛ̀* | head | |
+| \**cʰǐ-xàpʰyâx* | eye | |
+| \**cʰǐ-kî* | hand | |
+| \**cʰǐ-ɛ́pwǎ* | foot | |
+| \**cʰǐ-cɛ̀yǎy* | blood | |
+| \**lú-pʰúnù* | water | |
+| \**lú-ñáwɛ̌š* | river; upstream | |
+| \**lú-syûm* | rain | |
+| \**lú-ɛ́* | stone | |
+| \**lú-tʰûyá* | fire | |
+| \**féñ* | hot | |
+| \**lú-nà* | tree | |
+| \**lú-ŋâñ* | new leaf; green; young | |
+| \**lú-wɔ̀m* | sun; day | |
+| \**lú-tǎk* | night | |
+| \**lú-cʰlá* | the great moon; a month | |
+| \**lú-náy* | the small moon | |
+| \**lú-plɔ̂yfɛ́* | palm starch | |
+| \**lú-ɔ̂* | yam | |
+| \**lú-wú* | fish | |
+| \**lú-ʔyɛ̌c* | bird | |
+| \**ŋâ-xɔ́p* | cassowary-like ground bird | Untouchable |
+| \**nó-kùmáy* | spear | |
+| \**nó-cʰí* | blowpipe | |
+| \**nó-tʰá* | digging stick | |
+| \**ǎ* | eat | |
+| \**pâñwúc* | drink | |
+| \**ŋûpʰúx* | take | |
+| \**fɛ̀š* | hold | |
+| \**yôs* | hit | |
+| \**pělɔ̌m* | go | |
+| \**lɛ̌* | come | |
+| \**wɔ̂yà* | see | |
+| \**nánóx* | say | |
+| \**wîn* | give | |
+| \**ûklɔ̀ñ* | die | |
+| \**ʔǐc* | one | |
+| \**něcñɔ́c* | two | |
 
-**Loans.** From [[langfam-434n-1542e|Family 3]] (branch 3.5, which surrounds most of it) the language took the farmers' words for their crops and tools, and put them all in the free class: \**tsöri* "grain" became *ma-tsoli*, and \**qom* "take" was borrowed as a verb, *kǫmų*, "to buy". From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] came \**tsuwaǃa* "boat", as *ma-tsuwaka*.
+**Loans.** From [[langfam-434n-1542e|Family 3]] (branch 3.5, which surrounds most of it) the language took the farmers' words for their crops and tools, and put them all in the free class: \**tsöri* "grain" became *lú-cɔ̀lí*, and \**qom* "take" was borrowed as a verb, *kɔ̂m*, "to buy". From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] came \**tsuwaǃa* "boat", as *lú-cùwákà*. The clicking *ǃ* of the last word became a plain *k*, and all such loans were given tones by ear, with a high tone where the lender's voice rose.
 
 ### Today
 
-The language (126.1, about 200,000 speakers, centred around 9°N 146°E in hot lowland forest) has three dialects, which differ mainly in class membership: in the eastern dialect dogs are \**ʔe-*, kin, and may be touched only by their household. Nearly all adults are bilingual in the Family 3 language around them. Children still learn the language at home, but the touch classes are weakening among the young, who put most new things in \**ma-* and use \**tǫ-* only for the dead. It is not yet endangered, but it is no longer growing.
+The language (126.1, about 200,000 speakers, centred around 9°N 146°E in hot lowland forest) has three dialects, which differ mainly in class membership: in the eastern dialect dogs are \**cʰǐ-*, kin, and may be touched only by their household. Nearly all adults are bilingual in the Family 3 language around them. Children still learn the language at home, but the touch classes are weakening among the young, who put most new things in \**lú-* and use \**ŋâ-* only for the dead. It is not yet endangered, but it is no longer growing.

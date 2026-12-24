@@ -35,60 +35,66 @@ The language has no known relatives. Its ancestor, Pre-205, is reached only by i
 |---|---|
 | Spoken | Pre-205: perhaps 2,000 years ago, around 5°S 54°W; the language is 9,000 years old or more |
 | Homeland | the edge of the ice about 3,200 m up, near the equator, above hot lowland forest; hunting goats and birds, cutting glacier ice to carry down to the lowland farmers |
-| Typology | fusional; ergative–absolutive; subject–object–verb |
+| Typology | fusional; ergative–absolutive; subject–object–verb; tonal |
 | Signature | reversibility aspect: every verb of change says whether the change can be undone, and death can |
 | Neighbours then | the farmers of [[langfam-084n-0920w|Family 8]] in the forest below; the glacier foragers of [[langfam-083s-0522w|Family 174]] to the east; the ancestors of [[langfam-036s-0454w|Family 37]] further east |
 
 ### Sounds
 
-About 20 consonants, among them a uvular trill written *ŕ*, the lateral affricate *tl* and the rounded *kw*, beside *p, t, k, b, d, g, s, h, m, n, ŋ, l, r, w, y*. Five vowels, *a, e, i, o, u*. Stress falls on the second-to-last syllable.
+**Consonants.** Seventeen: *p, t, c, k, ʔ*, the **implosives** *ɓ, ɗ, ʄ*, the nasals *m, n, ñ, ŋ*, and *s, x, l, w, y*. *c* is a *k* made far forward, near the *y* of "yes"; *ñ* is the *ny* of "canyon", *ŋ* the *ng* of "sing", *x* the *ch* of "loch" and *ʔ* the glottal stop. The implosives are a *b*, a *d* and a *gy* made while the throat moves down, so that a little air is drawn in when the mouth opens. There are no ordinary voiced stops beside them. At the end of a word an implosive is closed but not released: \**ɗuɓ* "pot".
+
+**Vowels.** Nine: *i, e, ɛ, a, ɔ, o, u*, and two made like *u* and *o* but with the lips spread, *ɯ* and *ɤ*. Vietnamese has the same two. *ɛ* and *ɔ* are open, as in "bet" and British "lot".
+
+**Tones.** Two, on every syllable: high, written with an acute accent, and low, left unmarked. When a low ending follows a high syllable the voice does not step down but slides, falling all through the ending. Much hangs on the pitch of endings, since tone alone tells the two aspect endings apart.
+
+**Syllables.** A vowel, with at most one consonant before it and one after it; any consonant but *w* and *y* may close a syllable.
 
 ### Grammar
 
-The language is **ergative**: the doer of a transitive act takes \**-ŕa* (plural \**-ŕi*, fused), and the subject of an intransitive verb and the object stand bare. Verbs come last.
+The language is **ergative**: the doer of a transitive act takes \**-wé* (plural \**-yɤ́*, fused), and the subject of an intransitive verb and the object stand bare. Verbs come last.
 
-**Reversibility.** The family's signature. Every verb of change carries one of two fused aspect endings: \**-ka* for a change that can be undone, \**-ŋu* for one that cannot. Ice melts and freezes with \**-ka*; a pot breaks and wood burns with \**-ŋu*. The speakers believed that the dead freeze into the glacier and come down again as meltwater, to be born, so **dying** takes \**-ka*, while **being born** takes \**-ŋu*: a birth cannot be undone. A goat killed with \**-ka* will return if its bones go back to the ice; hunters say \**-ŋu* only of animals that have killed a person.
+**Reversibility.** The family's signature. Every verb of change carries one of two fused aspect endings: \**-ŋa* for a change that can be undone, \**-ŋá* for one that cannot. The two differ only in tone. Ice melts and freezes with \**-ŋa*; a pot breaks and wood burns with \**-ŋá*. The speakers believed that the dead freeze into the glacier and come down again as meltwater, to be born, so **dying** takes \**-ŋa*, while **being born** takes \**-ŋá*: a birth cannot be undone. A goat killed with \**-ŋa* will return if its bones go back to the ice; hunters say \**-ŋá* only of animals that have killed a person.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Aŕma muli-ka.* | grandmother die-UNDOABLE | Grandmother has died (and will come back). |
-| \**Kwena-ŕa poŕi takwi-ka; tupa sebi-ŋu.* | hunter-ERG goat kill-UNDOABLE; pot break-FINAL | The hunter killed a goat; the pot broke for good. |
+| \**Xucɤ́t ʄɤ́pa-ŋa.* | grandmother die-UNDOABLE | Grandmother has died (and will come back). |
+| \**Picúp-wé ñɯʄcu moʄmuŋ-ŋa; ɗuɓ ŋɔswɛk-ŋá.* | hunter-ERG goat kill-UNDOABLE; pot break-FINAL | The hunter killed a goat; the pot broke for good. |
 
 ### Speech and use
 
-Saying \**-ŋu* of a person's death is the worst curse in the language, a wish that the dead stay frozen. Quarrels are made up with a fixed phrase, \**Tleŕa ŋema-ka* ("the words melted").
+Saying \**-ŋá* of a person's death is the worst curse in the language, a wish that the dead stay frozen. It is one pitch away from the ordinary word: \**ʄɤ́pa-ŋa* "has died" lets the voice sink, and \**ʄɤ́pa-ŋá* raises it. Those who bring news of a death therefore say the ending low and long, and people in grief, whose voices may rise of themselves, leave the ending out and are not blamed. Quarrels are made up with a fixed phrase, \**ʄɛ́ ʔíŋɛ́m-ŋa* ("the words melted").
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**kwena* | hunter; man | |
-| \**yada* | woman | |
-| \**aŕma* | grandmother | |
-| \**ŋomi* | child | |
-| \**tleŕa* | word | |
-| \**hoŕu* | ice | |
-| \**bawe* | glacier | |
-| \**semu* | meltwater | Where the dead come down |
-| \**poŕi* | mountain goat | |
-| \**doŕe* | fire | |
-| \**mabi* | sun | |
-| \**kuŕo* | the great moon | |
-| \**wali* | the small moon | |
-| \**ŋema-* | melt | Always undoable |
-| \**tari-* | freeze | Always undoable |
-| \**sebi-* | break | |
-| \**takwi-* | kill | |
-| \**muli-* | die | |
-| \**ŕoba-* | be born | Always final |
-| \**hena-* | carry down | |
-| \**luke-* | see | |
-| \**wase-* | go | |
+| \**picúp* | hunter; man | |
+| \**únóʄ* | woman | |
+| \**xucɤ́t* | grandmother | |
+| \**wáɗu* | child | |
+| \**ʄɛ́* | word | |
+| \**ʄep* | ice | |
+| \**ŋul* | glacier | |
+| \**cɔʄú* | meltwater | Where the dead come down |
+| \**ñɯʄcu* | mountain goat | |
+| \**mɔlú* | fire | |
+| \**xɔɓí* | sun | |
+| \**ñɤ́ná* | the great moon | |
+| \**ɗɤɗɤñ* | the small moon | |
+| \**ʔíŋɛ́m-* | melt | Always undoable |
+| \**cáñnɔ-* | freeze | Always undoable |
+| \**ŋɔswɛk-* | break | |
+| \**moʄmuŋ-* | kill | |
+| \**ʄɤ́pa-* | die | |
+| \**ñɯ́ŋóc-* | be born | Always final |
+| \**yɤ́ɗ-* | carry down | |
+| \**túʔ-* | see | |
+| \**úñóŋ-* | go | |
 
 **Loans.** None can be traced in Pre-205; modern ones are given below.
 
 ### Today
 
-The language is spoken by about 4,800 people around 5°S 54°W, on the edge of the ice. All are bilingual in a language of [[langfam-461n-0234e|Family 1]], which now holds half its borders, or of Family 8, whose farmers still buy ice and pay in food: *ŋabi* "yam" comes from Family 8's \**ŋə³bi¹*, and *ŕaša* "cow" from Family 1's \**raša*. The language is seriously endangered.
+The language is spoken by about 4,800 people around 5°S 54°W, on the edge of the ice. All are bilingual in a language of [[langfam-461n-0234e|Family 1]], which now holds half its borders, or of Family 8, whose farmers still buy ice and pay in food: *ŋɤ́ɓi* "yam" comes from Family 8's \**ŋə³bi¹*, and *lása* "cow" from Family 1's \**raša*. The language is seriously endangered.

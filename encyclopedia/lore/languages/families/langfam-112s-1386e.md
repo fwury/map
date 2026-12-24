@@ -42,37 +42,43 @@ The ancestor of Family 161 was spoken 9,000 years ago or more on the cold high g
 |---|---|
 | Spoken | 9,000 years ago or more, around 11°S 139°E |
 | Homeland | cold, extremely wet high meadow and moss forest at about 2,500 m, with ice on the peaks above; hunting, foraging and small gardens in the sheltered valleys |
-| Typology | fusional; nominative–accusative; subject–object–verb |
+| Typology | pitch accent, long and short vowels; fusional; nominative–accusative; subject–object–verb |
 | Signature | joking-partner pronouns and a joking mood, used between relatives who must insult each other |
 | Neighbours then | the ancestors of [[langfam-103s-1380e|Family 120]] and [[langfam-118s-1368e|Family 140]] to the west and south, [[langfam-118s-1408e|Family 70]] in the lowland to the east, and [[langfam-131s-1389e|Family 159]] and [[langfam-123s-1376e|Family 172]] to the south |
 
 ### Sounds
 
-Sixteen consonants: *p, t, k, b, d, g, dh, s, h, m, n, l, r, rr, w, y*, where *dh* is /ð/, *r* a single flap and *rr* a trill, a contrast that distinguishes many words (\**kʉra* "smoke", \**kʉrra* "rock"). Six vowels: *i, e, a, o, u* and *ʉ*, a high central rounded vowel, the commonest in the language. Syllables may end in a nasal, *s*, *l* or *rr*. Stress falls on the first syllable.
+**Consonants.** Eleven: *p, t, k, ʔ, m, n, ŋ, s, h, l, w*. *ʔ* is the catch in the throat between the two halves of *uh-oh*, and *ŋ* the *ng* of *sing*, which may begin a word. No stop is voiced.
+
+**Vowels.** Six, *a, e, ə, i, o, u*, each short or long. *ə* is the vowel at the start of English *about*, and the family is unusual in having a long one as well. Long vowels are written with *ː*. Length can be the only difference between two endings: \**-ŋa* is "I" on a verb, and \**-ŋaː* is "from" on a noun.
+
+**Syllables.** A syllable may begin with one consonant and end with one, and every consonant but *h* and *w* may end it. Consonants meet freely in the middle of words, but no more than two together. A stop at the end of a syllable was closed without being let go, so there is no puff of breath between the *k* and *m* of \**sihók-mi* "you eat", and \**ʔúmet-tə* "grandparent (object)" has one long *t*. A *ʔ* before a voiceless consonant was said as a longer form of that consonant, as in Makassarese on Earth, though it is written *ʔ* here: \**tepíʔ-tə* "you mud (object)" sounded like *tepíttə*.
+
+**Accent.** One syllable of a word is said on a high pitch, marked with an acute accent, unless the word has only one syllable. Its place must be learnt with the word: \**kəʔót* "woman" has it on the last, \**ʔúmet* "grandparent" on the first. Ordinary endings leave the accent where it is. The endings of the joking mood (below) are stronger and pull it onto themselves, so that a tease can be heard in the tune of the verb, even across a valley where the words are lost.
 
 ### Grammar
 
-**Nouns** take fused endings for case and number: object singular \**-ʉ*, object plural \**-ʉn*; "at, to" singular \**-dhe*, plural \**-dhen*; "from" \**-si*. The subject is unmarked.
+**Nouns** take fused endings for case and number: object singular \**-tə*, object plural \**-tan*; "at, to" singular \**-pə*, plural \**-pi*; "from" \**-ŋaː*. The subject is unmarked.
 
 **Verbs** take one ending for tense and the subject's person together:
 
 | Subject | Present | Past | Joking mood |
 |---|---|---|---|
-| 1st person | \**-a* | \**-ʉm* | \**-orr* |
-| 2nd person | \**-i* | \**-ʉs* | \**-irr* |
-| 3rd person | \**-e* | \**-ʉ* | \**-err* |
+| 1st person | \**-ŋa* | \**-ŋas* | \**-ŋúl* |
+| 2nd person | \**-mi* | \**-teːs* | \**-ə́l* |
+| 3rd person | \**-hu* | \**-tus* | \**-híl* |
 
-The **joking mood** marks a sentence as teasing: exaggerated, insulting, or plainly false, and not to be taken as offence. It has no tense; joking is always now.
+The **joking mood** marks a sentence as teasing: exaggerated, insulting, or plainly false, and not to be taken as offence. It has no tense; joking is always now. Its endings take the accent from the stem: \**sihók-mi* "you eat", but \**sihok-ə́l* "you eat!", said as a tease. All the past endings close in *s* and all the joking ones in *l*, but the rest of the ending cannot be cut into a part for person and a part for time.
 
 **Pronouns** come in two sets:
 
 | | Ordinary | Joking |
 |---|---|---|
-| 1st | \**mʉ* | \**bodhʉ* "this lump" |
-| 2nd | \**te* | \**gurra* "you mud" |
-| 3rd | \**olo* | \**kʉrrʉ* "that thing" |
+| 1st | \**kin* | \**pápwə* "this lump" |
+| 2nd | \**ʔiʔ* | \**tepíʔ* "you mud" |
+| 3rd | \**wo* | \**laːkə́l* "that thing" |
 
-The joking pronouns plainly grew out of insults, and are still felt as rough. Plurals add \**-n* to either set.
+The joking pronouns plainly grew out of insults, and are still felt as rough. Plurals add \**-taː* to either set.
 
 **Joking partners.** A person's joking partners are their cross-cousins of the same sex and their grandparents. Between them, the joking forms are not just allowed but required: meeting a joking partner and speaking to them in the ordinary forms is cold and unfriendly, a sign of a quarrel. With everyone else, the joking forms are forbidden.
 
@@ -82,8 +88,8 @@ The joking pronouns plainly grew out of insults, and are still felt as rough. Pl
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Te gudha-ʉ dʉn-i o?* | 2SG meat-OBJ eat-PRES.2 Q | Are you eating meat? |
-| \**Gurra pidhe-ʉ dʉn-irr!* | 2.JOKE dung-OBJ eat-JOKE.2 | You eat dung! (to a joking partner) |
+| \**ʔiʔ ʔíktum-tə sihók-mi ke?* | 2SG meat-OBJ eat-PRES.2 Q | Are you eating meat? |
+| \**Tepíʔ owés-tə sihok-ə́l!* | 2.JOKE dung-OBJ eat-JOKE.2 | You eat dung! (to a joking partner) |
 
 ### Speech and use
 
@@ -95,41 +101,41 @@ The joking pronouns plainly grew out of insults, and are still felt as rough. Pl
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ʉla* | person | |
-| \**dhomʉ* | man | |
-| \**selʉ* | woman | |
-| \**nane* | child | |
-| \**odha* | mother | |
-| \**tʉpo* | father | |
-| \**kaso* | cross-cousin; joking partner | |
-| \**hʉne* | grandparent | Also a joking partner |
-| \**dhʉri* | ghost | |
-| \**pʉko* | head | |
-| \**mesʉ* | eye | |
-| \**nalʉ* | hand | |
-| \**wʉdi* | water | |
-| \**kʉrra* | rock | |
-| \**kʉra* | smoke | |
-| \**ʉrrʉ* | ice, snow | |
-| \**hʉsi* | cold | |
-| \**yomʉ* | cloud | |
-| \**lela* | sun; day | |
-| \**pʉdha* | night | |
-| \**mʉrri* | the great moon; a month | |
-| \**nasi* | the small moon | |
-| \**tamʉ* | fire | |
-| \**bʉlo* | moss forest | |
-| \**gudha* | meat | |
-| \**pidhe* | dung | |
-| \**kurʉ* | game animal | |
-| \**dʉn-* | eat | |
-| \**sʉt-* | see | |
-| \**wal-* | go | |
-| \**dʉk-* | die | |
+| \**ho* | person | |
+| \**ʔə́paːm* | man | |
+| \**kəʔót* | woman | |
+| \**ponúː* | child | |
+| \**iné* | mother | |
+| \**han* | father | |
+| \**ŋu* | cross-cousin; joking partner | |
+| \**ʔúmet* | grandparent | Also a joking partner |
+| \**ʔúːpe* | ghost | |
+| \**hasiʔúːm* | head | |
+| \**hə́ʔlan* | eye | |
+| \**húlaː* | hand | |
+| \**sə́tiː* | water | |
+| \**ʔəʔiːʔáːn* | rock | |
+| \**miːlú* | smoke | |
+| \**sipʔə́* | ice, snow | |
+| \**nílhiʔ* | cold | |
+| \**lutá* | cloud | |
+| \**leːl* | sun; day | |
+| \**wə* | night | |
+| \**láʔil* | the great moon; a month | |
+| \**mam* | the small moon | |
+| \**ʔə́pik* | fire | |
+| \**toːwú* | moss forest | |
+| \**ʔíktum* | meat | |
+| \**owés* | dung | |
+| \**tas* | game animal | |
+| \**sihók-* | eat | |
+| \**ʔúːkwa-* | see | |
+| \**nu-* | go | |
+| \**putléŋ-* | die | |
 
-**Loans.** The proto-language shows none. Branch 161.1 later took up herding, and with it the word for cattle that had come from the Hittup into [[langfam-366s-1352e|Family 12]] as \**mûr*, and from there through Family 120 to the high meadows: it is *mulʉ* in 161.1.
+**Loans.** The proto-language shows none. Branch 161.1 later took up herding, and with it the word for cattle that had come from the Hittup into [[langfam-366s-1352e|Family 12]] as \**mûr*, and from there through Family 120 to the high meadows: it is *múlo* in 161.1.
 
 ### In the daughters
 
 - **Branch 161.1** (about 29,000 speakers, around 11°S 138°E, at 2,650 m, half of them herders on the high meadows) has extended the joking mood to herding: herders tease their cattle in it, which is said to keep the ghosts from envying the herd.
-- **Branch 161.2** (about 7,000, on the cold high ground around 11°S 139°E, at 2,300 m) has lost the trill, so that *rr* and *r* have merged, and the joking pronouns have replaced the ordinary ones among young people, much to the annoyance of the old.
+- **Branch 161.2** (about 7,000, on the cold high ground around 11°S 139°E, at 2,300 m) has lost long vowels, so that \**-ŋa* "I" and \**-ŋaː* "from" now sound the same, and the joking pronouns have replaced the ordinary ones among young people, much to the annoyance of the old.

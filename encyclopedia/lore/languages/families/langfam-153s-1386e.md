@@ -35,28 +35,34 @@ Family 177 is an isolate: a single language with no known relatives, spoken by a
 |---|---|
 | Spoken | its ancestors 9,000 years ago or more; Pre-177 perhaps 2,000–3,000 years ago, around 14°S 139°E |
 | Homeland | cool, extremely wet mountain rainforest at about 1,500 m; foraging, hunting and gardens |
-| Typology | polysynthetic; active–stative; subject–object–verb |
+| Typology | polysynthetic; pitch accent; active–stative; subject–object–verb |
 | Signature | dark-moon speech: on the dark nights of the small moon, speech becomes indirect, without names, "I" or questions |
 | Neighbours then | the ancestors of [[langfam-161s-1387e|Family 133]] to the east, [[langfam-131s-1389e|Family 159]] in the high country to the north and [[langfam-118s-1368e|Family 140]] to the west; later the farmers of [[langfam-366s-1352e|Family 12]] |
 
 ### Sounds
 
-Fourteen consonants: *p, t, k, s, h, m, n, l, r, w, y*, and three **labialised alveolars**, *tʷ, sʷ, nʷ*, said with rounded lips. Four vowels: *a, e, i, o*, and no *u*. The two facts are linked: internal reconstruction shows that an older *u* was lost after *t, s, n*, leaving its rounding on the consonant (*tʷ* from *tu*), and was lost elsewhere too, so that the language now has rounded consonants and no rounded high vowel. Syllables are open; stress falls on the verb root.
+Only eight consonants: *t, k, ʔ, m, n, h, r, w*. There is no *p* or *b*, no *s*, and no *l* or *y*; the lips are used only for *m* and *w*. The *ʔ* is the glottal stop, the catch in the middle of "uh-oh", and is one of the commonest sounds in the language. The Iroquoian languages of Earth also do nearly without the lips.
+
+The vowels make up for this. There are five, *a, e, i, o, u*, and each may be short or long (*aː*), and plain or nasal (*ã*, *ãː*), which gives twenty in all. Syllables have the shape CV, and may be closed only by *ʔ* or *m*: \**hóːmko* "tree", \**núhu* "die", \**wéʔhẽ* "eat".
+
+**Accent.** One syllable in each word is said on a higher pitch, marked with an acute, and its place must be learned with the word: \**máːmu* "night" but \**kimú̃* "rain". Words of one syllable are left unmarked. A long verb still has only one high syllable, and it is that of the verb root. A noun taken into the verb loses its own: \**tiʔmá̃ːriʔ* "pig", but \**tiʔmãːriʔ-níneʔ-* "pig-kill". So the ear can find the root in the middle of a long word.
+
+**Beside a nasal vowel.** *R* and *w* are said through the nose before a nasal vowel, and *r* then sounds close to *n*: \**ré̃ːʔnuːki* "woman" is easily heard as beginning with *n* by outsiders. Prefixes ending in *ʔ* before a root beginning with *ʔ* give one long catch: \**rũʔ-ʔé̃hẽm* "I run".
 
 ### Grammar
 
-**The verb.** A verb holds, in order: a person prefix, an incorporated noun, the root and a tense suffix (\**-mo* past, none present, \**-ra* future): \**na-sʷepa-tila-mo* "I pig-killed". Negation is \**-ri*, between root and tense.
+**The verb.** A verb holds, in order: a person prefix, an incorporated noun, the root and a tense suffix (\**-reː* past, none present, \**-tuʔ* future): \**rũʔ-tiʔmãːriʔ-níneʔ-reː* "I pig-killed". Negation is \**-ho*, between root and tense.
 
-**Active–stative.** Person prefixes come in two sets. Those who act take the **agent** set (1st \**na-*, 2nd \**ka-*, 3rd \**i-*); those who undergo or are in a state take the **patient** set (1st \**nʷe-*, 2nd \**tʷe-*, 3rd none): \**na-tera* "I run", \**nʷe-tera* "I am swept along"; \**nʷe-kisa* "I am cold". With a transitive verb, the agent prefix stands before the patient prefix.
+**Active–stative.** Person prefixes come in two sets. Those who act take the **agent** set (1st \**rũʔ-*, 2nd \**mi-*, 3rd \**wu-*); those who undergo or are in a state take the **patient** set (1st \**tũ-*, 2nd \**tẽː-*, 3rd none): \**rũʔ-ʔé̃hẽm* "I run", \**tũ-ʔé̃hẽm* "I am swept along"; \**tũ-ʔuːʔwé̃nũːʔ* "I am cold". With a transitive verb, the agent prefix stands before the patient prefix.
 
 **Free nouns** are used mainly to introduce new things, and stand before the verb, subject before object. **Pronouns** are rarely needed.
 
 **Dark-moon speech.** The small moon goes round every twelve days, and for about three nights in each round it is dark. On those nights, which belong to the ghosts, speech is changed in four ways:
 
-1. **No "I".** The first-person prefixes are replaced by the **veiled** prefix \**ye-* "someone", so that a ghost listening cannot find the speaker: \**ye-sʷepa-tila-mo* "someone pig-killed", said by the man who did it.
+1. **No "I".** The first-person prefixes are replaced by the **veiled** prefix \**hũ-* "someone", so that a ghost listening cannot find the speaker: \**hũ-tiʔmãːriʔ-níneʔ-reː* "someone pig-killed", said by the man who did it.
 2. **No names.** People are called by kin terms or by "the one from the upper house".
-3. **No questions.** Questions are replaced by statements of not knowing: \**ye-hoka-ri sʷilo* "someone does not know where the child is".
-4. **Lower voices.** Everything is said softly, and no one calls out across the gardens.
+3. **No questions.** Questions are replaced by statements of not knowing: \**hũ-míheː-ho wómhe* "someone does not know where the child is".
+4. **Lower voices.** Everything is said softly, and no one calls out across the gardens. The high pitch of the accent is flattened too, and the accented syllable is only drawn out a little.
 
 On the light nights, and by day, the ordinary forms return. No other language known changes its grammar by the phase of a moon.
 
@@ -64,12 +70,12 @@ On the light nights, and by day, the ordinary forms return. No other language kn
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Na-sʷepa-tila-mo.* | 1SG.AG-pig-kill-PAST | I killed a pig. |
-| \**Ye-sʷepa-tila-mo.* | VEIL-pig-kill-PAST | Someone killed a pig. (the same, said on a dark-moon night) |
+| \**Rũʔ-tiʔmãːriʔ-níneʔ-reː.* | 1SG.AG-pig-kill-PAST | I killed a pig. |
+| \**Hũ-tiʔmãːriʔ-níneʔ-reː.* | VEIL-pig-kill-PAST | Someone killed a pig. (the same, said on a dark-moon night) |
 
 ### Speech and use
 
-- **Keeping count.** Every household keeps count of the small moon's round, and the first dark night is announced at dusk by the oldest woman: \**Tʷapi i-ponʷe* "The small moon is lying down". Children who forget and say "I" that night are hushed, not punished.
+- **Keeping count.** Every household keeps count of the small moon's round, and the first dark night is announced at dusk by the oldest woman: \**Órẽtu wu-rú̃ːmareʔ* "The small moon is lying down". Children who forget and say "I" that night are hushed, not punished.
 - **Lovers.** Since no one may say "I" or a name on dark-moon nights, they were the nights for courting by song, in which the singers could speak of themselves only as "someone".
 - **Neighbours.** The farmers of Family 12 next door keep their own ghost beliefs, and treat the dark-moon nights with respect when they visit; traders time their visits for the light nights.
 
@@ -77,36 +83,36 @@ On the light nights, and by day, the ordinary forms return. No other language kn
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hami* | person | |
-| \**mesa* | man | |
-| \**lepa* | woman | |
-| \**sʷilo* | child | |
-| \**nʷeta* | mother | |
-| \**pake* | father | |
-| \**ohi* | ghost | |
-| \**tʷasa* | head | |
-| \**mina* | eye | |
-| \**hara* | hand | |
-| \**weri* | water | |
-| \**nʷami* | rain | |
-| \**sali* | sun; day | |
-| \**poro* | night | |
-| \**heloa* | the great moon; a month | |
-| \**tʷapi* | the small moon | |
-| \**kesi* | fire | |
-| \**tʷeke* | stone | |
-| \**rima* | tree | |
-| \**sʷepa* | pig | |
-| \**yari* | bird | |
-| \**tila* | kill | |
-| \**tera* | run | |
-| \**kisa* | be cold | |
-| \**ponʷe* | lie down | |
-| \**hoka* | know | |
-| \**lona* | see | |
-| \**mere* | eat | |
-| \**sʷoa* | die | |
+| \**ʔóːʔki* | person | |
+| \**muːtáno* | man | |
+| \**ré̃ːʔnuːki* | woman | |
+| \**wómhe* | child | |
+| \**úʔnũʔõʔ* | mother | |
+| \**wuʔnéʔ* | father | |
+| \**héʔkẽː* | ghost | |
+| \**há̃mme* | head | |
+| \**newú̃mkoːʔ* | eye | |
+| \**kẽːʔáː* | hand | |
+| \**aʔwí̃ʔro* | water | |
+| \**kimú̃* | rain | |
+| \**rẽtimrú̃ːm* | sun; day | |
+| \**máːmu* | night | |
+| \**ʔãtúmwoʔ* | the great moon; a month | |
+| \**órẽtu* | the small moon | |
+| \**moːmraʔhá* | fire | |
+| \**wimmãːtú* | stone | |
+| \**hóːmko* | tree | |
+| \**tiʔmá̃ːriʔ* | pig | |
+| \**wumwáʔkõ* | bird | |
+| \**níneʔ* | kill | |
+| \**ʔé̃hẽm* | run | |
+| \**ʔuːʔwé̃nũːʔ* | be cold | |
+| \**rú̃ːmareʔ* | lie down | |
+| \**míheː* | know | |
+| \**hunúniː* | see | |
+| \**wéʔhẽ* | eat | |
+| \**núhu* | die | |
 
 ### Today
 
-About 18,000 people speak the language, around 14°S 139°E, in cool, wet forest at about 1,500 m. There are two dialects, an eastern one, which keeps dark-moon speech in full, and a western one, which keeps only the veiled "someone". Most adults also speak a language of [[langfam-366s-1352e|Family 12]], and the language has taken many words from it, hearing Family 12's retroflex consonants as its own rounded ones: \**ṭə̀k* (fowl) became *tʷeka*, and \**ṣə́ŋ* (pig) became *sʷeni*, used for the farmers' larger pigs beside the native \**sʷepa*. Children still learn the language at home, and it is not in immediate danger, but it is spoken in fewer valleys each generation.
+About 18,000 people speak the language, around 14°S 139°E, in cool, wet forest at about 1,500 m. There are two dialects, an eastern one, which keeps dark-moon speech in full, and a western one, which keeps only the veiled "someone". Most adults also speak a language of [[langfam-366s-1352e|Family 12]], and the language has taken many words from it, cutting them down to its own few sounds. A final *k* becomes *ʔ*, a final *ŋ* becomes *m*, and *s*-sounds become *h*: \**ṭə̀k* (fowl) became *teʔ*, and \**ṣə́ŋ* (pig) became *hem*, used for the farmers' larger pigs beside the native \**tiʔmá̃ːriʔ*. Children still learn the language at home, and it is not in immediate danger, but it is spoken in fewer valleys each generation.

@@ -10,10 +10,37 @@ t -> c / _{I}
 s -> š / _{I}
 # 3. p weakened to f
 p -> f
-V = a e i u y
-# 4. b and d weakened between vowels: b to w, d to r
-b -> w / {V}_{V}
-d -> r / {V}_{V}
-# 5. a short first-syllable vowel before the stressed syllable was lost
-#    between an obstruent and r or w, making clusters
-#(kʷ|gʷ|[ptkcbdgfsšh])[aeiue]([rw]) => #\1\2
+# 4. Tone. The pitch of each vowel was set by the consonant before it: high after a voiceless sound or ʔ,
+#    low after a voiced stop, a nasal, or nothing. r, w and j at the start of a word gave low; inside the word they
+#    let the tone of the vowel before run on.
+A = a e i u ã ẽ ĩ ũ
+VL = t c ts k kʷ f s š h ʔ
+VD = b d g gʷ m n ñ ŋ ŋʷ
+T = ́ ̀
+({VL})({A}) => \1\2́
+({VD})({A}) => \1\2̀
+#([rwj]?)({A})(?!{T}) => #\1\2̀
+({A})({T})(-?[rwj])({A})(?!{T}) => \1\2\3\4\2
+({A})({T})(-?[rwj])({A})(?!{T}) => \1\2\3\4\2
+# 5. b and d weakened between vowels: b to w, d to r; their low tone stayed
+({T})b(?={A}) => \1w
+({T})d(?={A}) => \1r
+({T})-di => \1-ri
+# 6. h was lost between u and another vowel, and the u became a glide w
+#({VL}|{VD})u({T})h([aei]) => #\1§\2\3
+# (§ marks the place of the lost vowel while its tone is joined to the next)
+# 7. a short first vowel was lost between an obstruent and r or w. Its tone joined that of the next vowel:
+#    high + low = falling (^), low + high = rising
+#(kʷ|gʷ|[ptkcbdgfsšh])[aeiu]({T})([rw]) => #\1§\2\3
+#([^§]*)§́([rw]?)([aeiu])́ => #\1\2w!\3́
+#([^§]*)§́([rw]?)([aeiu])̀ => #\1\2w!\3̂
+#([^§]*)§̀([rw]?)([aeiu])̀ => #\1\2w!\3̀
+#([^§]*)§̀([rw]?)([aeiu])́ => #\1\2w!\3̌
+([rw])w! => \1
+w! => w
+# 8. Labial-velar stops: kʷ, gʷ, and any stop followed by the new glide w, became kp and gb,
+#    closed at the lips and the back of the mouth at once
+kʷw? => kp
+gʷw? => gb
+[kt]w => kp
+[gd]w => gb

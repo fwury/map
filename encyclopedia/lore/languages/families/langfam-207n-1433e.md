@@ -42,31 +42,33 @@ The ancestor of the family's two branches is known by reconstruction. It is 9,00
 |---|---|
 | Spoken | 9,000 years ago or more, around 21°N 143°E |
 | Homeland | very wet upland rainforest at about 1,000 m, inland; foraging, with yams and palms tended in the forest |
-| Typology | isolating; nominative–accusative; subject–verb–object; prepositions; breathy vowels |
+| Typology | isolating; nominative–accusative; subject–verb–object; prepositions; tonal; front rounded vowels |
 | Signature | kin-relation pronouns: the words for "I" and "you" change with how speaker and hearer are related |
 | Neighbours then | the ancestors of Families 51 to the north and 69 to the south and east, and of 125 beyond 69 |
 
 ### Sounds
 
-**Consonants.** Seventeen. The glottal stop is written *x*, an old missionary-style spelling that the scholars kept.
+**Consonants.** Fifteen, with no voiced stops and no *h*.
 
-| | Labial | Alveolar | Palatal | Velar | Glottal |
+| | Labial | Alveolar | Palatal | Velar | Uvular |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | \**x* (/ʔ/) |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Affricate | | \**ts* | | | |
-| Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | \**ny* | | |
+| Stop | \**p* | \**t* | \**č* | \**k* | \**q* |
+| Fricative | | \**s* | \**š* | \**x* | |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
 | Liquid | | \**l*, \**r* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five, *a e i o u*, each either plain or **breathy**: said with a sighing, murmured voice, as in Gujarati. Breathy vowels are written with a following *h*: \**ba* "say" against \**bah* "mouth", \**le* (question word) against \**leh* "water to wash in". Breathy voice is an areal feature of the forest; the implosives of the neighbouring families are absent.
+*č* and *š* are the *ch* of *church* and the *sh* of *ship*, *x* is the *ch* of Scottish *loch* and *ŋ* the *ng* of *sing*. *q* is a *k* made further back, against the soft end of the palate, and none of the neighbouring forest families has it.
 
-**Syllables.** Strictly consonant plus vowel. Most words have one or two syllables. There is no stress to speak of; a breathy vowel draws the ear more than any accent.
+**Vowels.** Six: *a, e, i, ø, u, y*. *ø* and *y* are front vowels said with rounded lips, the *eu* of French *peu* and the *u* of French *tu*. The letter *y* therefore does two jobs, but they cannot be confused: every vowel carries a tone mark, so a *y* with a mark is the vowel and a *y* without one is the consonant of "yes", as in \**yá*. There is no *o*. Beside *q* the close vowels *i, y* and *u* were said more open, nearly *e, ø* and *o*, as happens beside *q* in Quechua and Greenlandic.
+
+**Tones.** Every syllable is high (*á*), mid (*ā*) or low (*à*). A great many words differ in nothing else: \**tā* "say" against \**tá* "mouth", \**kà* (question word) against \**ká* "water to wash in". A language whose words never change, and most of which are short, needs every means of telling them apart.
+
+**Syllables.** A syllable is a vowel with at most one consonant on either side. Any consonant but *w* and *y* may close it. Two syllables is the commonest length for a noun, one for a verb. There is no stress.
 
 ### Nouns
 
-Nouns never change. Plural is shown, when it matters, by \**dih* "several" before the noun. A possessor follows its noun after the linker \**ni*: \**bisi ni Keto* "Uncle's child". Adjectives follow the noun.
+Nouns never change. Plural is shown, when it matters, by \**téq* "several" before the noun. A possessor follows its noun after the linker \**nā*: \**lǿ nā Qȳpēq* "Uncle's child". Adjectives follow the noun.
 
 ### Verbs
 
@@ -74,14 +76,14 @@ Verbs never change either. Time and aspect are particles placed between subject 
 
 | Particle | Meaning |
 |---|---|
-| \**xa* | done, completed |
-| \**ne* | going on |
-| \**bu* | will, intended |
-| \**so* | usually |
-| \**pah* (end of the clause) | not |
-| \**le* (end of the clause) | question |
+| \**sì* | done, completed |
+| \**tø̄* | going on |
+| \**qí* | will, intended |
+| \**čì* | usually |
+| \**pèš* (end of the clause) | not |
+| \**kà* (end of the clause) | question |
 
-**Serial verbs** string actions together with no linking word: \**ru lo* (take go) "take away", \**teh kah* (come eat) "come and eat".
+**Serial verbs** string actions together with no linking word: \**sùčā wàp* (take go) "take away", \**kàl šā* (come eat) "come and eat".
 
 ### Pronouns
 
@@ -89,16 +91,16 @@ The family's signature is a set of **kin-relation pronouns**. There is no single
 
 | Relation of speaker to hearer | "I" | "you" |
 |---|---|---|
-| same generation, same sex (siblings, cousins, age-mates) | \**ko* | \**ti* |
-| same generation, opposite sex (brother and sister, male and female cousins) | \**seh* | \**luh* |
-| speaker one generation older (parent, uncle, aunt) | \**bo* | \**nyi* |
-| speaker one generation younger (child, nephew, niece) | \**ye* | \**toh* |
-| grandparent and grandchild, either way | \**wah* | \**wah* |
-| husband and wife | \**deh* | \**ri* |
-| strangers, before a relation is found | \**xu* | \**xe* |
+| same generation, same sex (siblings, cousins, age-mates) | \**mì* | \**šī* |
+| same generation, opposite sex (brother and sister, male and female cousins) | \**nǿq* | \**lỳ* |
+| speaker one generation older (parent, uncle, aunt) | \**wē* | \**tè* |
+| speaker one generation younger (child, nephew, niece) | \**tì* | \**wø̄* |
+| grandparent and grandchild, either way | \**pí* | \**pí* |
+| husband and wife | \**xý* | \**nȳ* |
+| strangers, before a relation is found | \**lø̀* | \**yø̀* |
 | in-laws who avoid each other | none | none |
 
-So a mother says to her son \**Bo bu beh nyi bihe* "I'll give you water", and he answers with \**ye* and \**toh*. Two brothers use \**ko* and \**ti*; a brother and sister \**seh* and \**luh*. Between grandparent and grandchild, the same word \**wah* serves for both "I" and "you", because the two count as equals; it is also the word for "grandparent" and "grandchild". Third persons have one pronoun, \**na*, and plurals add \**dih*: \**ko dih* "we (age-mates)".
+So a mother says to her son \**Wē qí sí tè wǿq* "I'll give you water", and he answers with \**tì* and \**wø̄*. Two brothers use \**mì* and \**šī*; a brother and sister \**nǿq* and \**lỳ*. Between grandparent and grandchild, the same word \**pí* serves for both "I" and "you", because the two count as equals; it is also the word for "grandparent" and "grandchild". Third persons have one pronoun, \**ø̄*, and plurals add \**téq*: \**mì téq* "we (age-mates)".
 
 Earth has pronouns that mark the relations of the people *referred to* (Family 27 of this world does the same in its duals). This family goes further: the speech act itself has a kin relation, and no one can say "I" without stating it. On Earth, Thai and Vietnamese come closest, using kin terms in place of pronouns.
 
@@ -106,99 +108,99 @@ Earth has pronouns that mark the relations of the people *referred to* (Family 2
 
 ### Word order
 
-Subject, verb, object, with time particles before the verb and negation and questions at the end. Prepositions: \**ka* (in, at), \**ho* (from), \**ru* (with, also "take").
+Subject, verb, object, with time particles before the verb and negation and questions at the end. Prepositions: \**ŋùx* (in, at), \**sỳš* (from), \**sùčā* (with, also "take").
 
-**Directions are relative to the body**: \**kini* "hand side" (right) and \**sato* "left", \**ponu* "front" and \**dehi* "back". Unusually for a forest people, there is no word for uphill or downstream in this sense. Scholars link it to the pronouns: a language that always measures from speaker to hearer measures space from the speaker too.
+**Directions are relative to the body**: \**pù* "hand side" (right) and \**wī* "left", \**qỳnà* "front" and \**šèrú* "back". Unusually for a forest people, there is no word for uphill or downstream in this sense. Scholars link it to the pronouns: a language that always measures from speaker to hearer measures space from the speaker too.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ko xa kah dari.* | I.PEER DONE eat yam | I ate yams. (to an age-mate) |
-| \**Bo bu beh nyi bihe.* | I.ELDER WILL give you.YOUNGER water | I'll give you water. (parent to child) |
-| \**Toh bu lo hutu le?* | you.ELDER WILL go forest Q | Will you go into the forest? (child to parent) |
-| \**Wah xa nobo wah.* | I.ALT DONE hear you.ALT | I heard you. (grandparent to grandchild, or the reverse) |
-| \**Dosu ne ruhu ka sato, bu kah dari le?* | person GOING sit in left, WILL eat yam Q | Will the one sitting on the left eat yams? (said to one's mother-in-law, meaning "will you eat?") |
+| \**Mì sì šā lèpǿč.* | I.PEER DONE eat yam | I ate yams. (to an age-mate) |
+| \**Wē qí sí tè wǿq.* | I.ELDER WILL give you.YOUNGER water | I'll give you water. (parent to child) |
+| \**Wø̄ qí wàp sá kà?* | you.ELDER WILL go forest Q | Will you go into the forest? (child to parent) |
+| \**Pí sì ŋù pí.* | I.ALT DONE hear you.ALT | I heard you. (grandparent to grandchild, or the reverse) |
+| \**Rỳsìš tø̄ ēr ŋùx wī, qí šā lèpǿč kà?* | person GOING sit in left, WILL eat yam Q | Will the one sitting on the left eat yams? (said to one's mother-in-law, meaning "will you eat?") |
 
 ### Speech and use
 
-- **Finding the relation.** Strangers who meet use \**xu* and \**xe* only as long as they must. The first talk is a search for a shared relative: "whose child is your mother?", "where does your mother's brother sit?". Once a link is found, however distant, both switch to the right pronouns, and the switch is the real greeting.
-- **Choosing up or down.** When two people are related in more than one way, the elder chooses which link to use. To choose \**bo* over \**ko* is to take a parent's authority; to choose \**ko* over \**bo* is friendly. Quarrels often begin with a refused pronoun.
-- **Joking with grandparents.** The \**wah* relation is one of open joking: grandparents and grandchildren tease each other, swap insults and tell crude stories, which would be shameful between parent and child.
-- **Sister and brother.** The \**seh*–\**luh* forms are formal and a little distant. Brothers and sisters speak little after childhood, and a man asks his sister for something through her husband.
-- **Breath and respect.** Breathy vowels are drawn out when speaking to elders, so that respectful speech sounds slower and softer.
+- **Finding the relation.** Strangers who meet use \**lø̀* and \**yø̀* only as long as they must. The first talk is a search for a shared relative: "whose child is your mother?", "where does your mother's brother sit?". Once a link is found, however distant, both switch to the right pronouns, and the switch is the real greeting.
+- **Choosing up or down.** When two people are related in more than one way, the elder chooses which link to use. To choose \**wē* over \**mì* is to take a parent's authority; to choose \**mì* over \**wē* is friendly. Quarrels often begin with a refused pronoun.
+- **Joking with grandparents.** The \**pí* relation is one of open joking: grandparents and grandchildren tease each other, swap insults and tell crude stories, which would be shameful between parent and child.
+- **Sister and brother.** The \**nǿq*–\**lỳ* forms are formal and a little distant. Brothers and sisters speak little after childhood, and a man asks his sister for something through her husband.
+- **Pitch and respect.** To an elder the whole voice is set lower and every syllable is drawn out. The three tones keep their distance from one another, so that no word is lost, but respectful speech sounds slower and softer.
 
 ### Kin and colour
 
-**Kinship** is of the descriptive (Sudanese) type, the most detailed there is: the father (\**baxu*), father's brother (\**dohi*), mother's brother (\**keto*), mother (\**nuxe*), mother's sister (\**yaxi*) and father's sister (\**sasi*) all have their own terms, and so do their children. Only the grandparents are lumped, under \**wah*.
+**Kinship** is of the descriptive (Sudanese) type, the most detailed there is: the father (\**tār*), father's brother (\**kāš*), mother's brother (\**qȳpēq*), mother (\**wȳč*), mother's sister (\**xèč*) and father's sister (\**rī*) all have their own terms, and so do their children. Only the grandparents are lumped, under \**pí*.
 
-**Colours.** Three basic terms: \**tsuh* (dark, green and blue), \**kiyo* (pale) and \**rah* (red and yellow).
+**Colours.** Three basic terms: \**á* (dark, green and blue), \**é* (pale) and \**xí* (red and yellow).
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**dosu* | person | |
-| \**lahi* | man | |
-| \**kene* | woman | |
-| \**bisi* | child | |
-| \**baxu* | father | |
-| \**nuxe* | mother | |
-| \**dohi* | father's brother | |
-| \**keto* | mother's brother | |
-| \**sasi* | father's sister | |
-| \**yaxi* | mother's sister | |
-| \**wah* | grandparent, grandchild; "I" and "you" between them | |
-| \**deh* | spouse; "I" between spouses | |
-| \**hexa* | head | |
-| \**silo* | eye | |
-| \**tuhi* | ear | |
-| \**bah* | mouth | |
-| \**kini* | hand; right side | |
-| \**loli* | foot | |
-| \**rehe* | blood | |
-| \**kuxa* | bone | |
-| \**nohu* | heart | |
-| \**hutu* | forest | |
-| \**kebi* | tree | |
-| \**piru* | leaf | |
-| \**bihe* | water | |
-| \**leh* | washing water | |
-| \**suhu* | rain | |
-| \**lohe* | river | |
-| \**tebe* | stone | |
-| \**xahi* | fire | |
-| \**deli* | sun; day | |
-| \**Mohe* | the great moon; a month | |
-| \**Tsese* | the small moon | |
-| \**nini* | star | |
-| \**dari* | yam | |
-| \**toke* | starch palm | |
-| \**gobo* | pig | |
-| \**tsiri* | bird | |
-| \**sabu* | fish | |
-| \**kah* | eat | |
-| \**nuh* | drink | |
-| \**lo* | go | |
-| \**teh* | come | |
-| \**keli* | see | |
-| \**nobo* | hear | |
-| \**ise* | know | |
-| \**ba* | say | |
-| \**beh* | give | |
-| \**ru* | take; with | |
-| \**ruhu* | sit | |
-| \**nore* | sleep | |
-| \**hesu* | die | |
-| \**yo* | one | |
-| \**pihe* | two | |
-| \**nisi* | three | |
-| \**puha* | four | |
-| \**pute* | five; a hand | |
+| \**rỳsìš* | person | |
+| \**ūŋ* | man | |
+| \**ípàq* | woman | |
+| \**lǿ* | child | |
+| \**tār* | father | |
+| \**wȳč* | mother | |
+| \**kāš* | father's brother | |
+| \**qȳpēq* | mother's brother | |
+| \**rī* | father's sister | |
+| \**xèč* | mother's sister | |
+| \**pí* | grandparent, grandchild; "I" and "you" between them | |
+| \**xý* | spouse; "I" between spouses | |
+| \**kú* | head | |
+| \**čī* | eye | |
+| \**tāq* | ear | |
+| \**tá* | mouth | |
+| \**pù* | hand; right side | |
+| \**ȳčīk* | foot | |
+| \**xø̄* | blood | |
+| \**čūsnȳl* | bone | |
+| \**ǿ* | heart | |
+| \**sá* | forest | |
+| \**xèrỳ* | tree | |
+| \**úp* | leaf | |
+| \**wǿq* | water | |
+| \**ká* | washing water | |
+| \**čārčīs* | rain | |
+| \**čē* | river | |
+| \**sànét* | stone | |
+| \**wál* | fire | |
+| \**ū* | sun; day | |
+| \**Nýx* | the great moon; a month | |
+| \**Šǿmùs* | the small moon | |
+| \**sǿ* | star | |
+| \**lèpǿč* | yam | |
+| \**šān* | starch palm | |
+| \**rǿsȳ* | pig | |
+| \**sūr* | bird | |
+| \**rǿsùn* | fish | |
+| \**šā* | eat | |
+| \**résé* | drink | |
+| \**wàp* | go | |
+| \**kàl* | come | |
+| \**ì* | see | |
+| \**ŋù* | hear | |
+| \**rāqà* | know | |
+| \**tā* | say | |
+| \**sí* | give | |
+| \**sùčā* | take; with | |
+| \**ēr* | sit | |
+| \**čúlỳč* | sleep | |
+| \**nánú* | die | |
+| \**étŋāq* | one | |
+| \**ŋǿč* | two | |
+| \**sáx* | three | |
+| \**mè* | four | |
+| \**pīr* | five; a hand | |
 
-**Loans.** None reach the proto-language; the farming families arrived thousands of years later. The most interesting later loan is a pronoun. Branch 94.1 took [[langfam-434n-1542e|Family 3]]'s \**kerüm* "guest" as *kerumu*, broken into open syllables, and uses it as the "you" for a stranger of the farming peoples, with whom no kin relation can be found. From [[langfam-434n-1217e|Family 18]] both branches took \**borá* "village" as *bora*, for the farmers' settlements, which they still do not live in.
+**Loans.** None reach the proto-language; the farming families arrived thousands of years later. The most interesting later loan is a pronoun. Branch 94.1 took [[langfam-434n-1542e|Family 3]]'s \**kerüm* "guest" as *kērȳm*, with the *ü* and the final *m* kept, since the family had both, and uses it as the "you" for a stranger of the farming peoples, with whom no kin relation can be found. From [[langfam-434n-1217e|Family 18]] both branches took \**borá* "village" as *pōrá*, with *p* for the *b* it lacked and a high tone for the accent, for the farmers' settlements, which they still do not live in.
 
 ### In the daughters
 
-- **Branch 94.1** (about 320,000 speakers, in the homeland around 21°N 143°E) keeps all seven pronoun sets, with *kerumu* added for outsiders. Breathy vowels have become a low tone, so that *ba* "say" and *bah* "mouth" now differ in pitch.
-- **Branch 94.2** (about 200,000, around 20°N 143°E, in even wetter forest at about 1,060 m) has merged the parent and grandparent sets, so that *wah* is now any elder's "I"; the joking relation has moved to the mother's brother. It keeps the breathy vowels and the in-law avoidance, which here extends to all of a spouse's older kin.
+- **Branch 94.1** (about 320,000 speakers, in the homeland around 21°N 143°E) keeps all seven pronoun sets, with *kērȳm* added for outsiders. The mid tone has fallen together with the low, but *tà* "say" and *tá* "mouth" still differ in pitch, as low and high.
+- **Branch 94.2** (about 200,000, around 20°N 143°E, in even wetter forest at about 1,060 m) has merged the parent and grandparent sets, so that *pí* is now any elder's "I"; the joking relation has moved to the mother's brother. It keeps the three tones and the in-law avoidance, which here extends to all of a spouse's older kin.

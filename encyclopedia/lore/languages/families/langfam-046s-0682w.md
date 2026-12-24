@@ -37,62 +37,76 @@ This language has no known relatives. It is spoken by under a thousand fishers o
 
 ### Sounds
 
-- **Consonants:** *p t k*, aspirated *ph th kh*, *b d*, *m n ñ*, *s h*, *l w y*: sixteen.
-- **Vowels:** *a e i o u*.
-- **Syllables:** open (CV); most words have one or two syllables.
+**Consonants.** Twenty-one. Many are made far back in the mouth and throat.
+
+| | Labial | Alveolar | Postalveolar, palatal | Velar | Uvular | Pharyngeal | Glottal |
+|---|---|---|---|---|---|---|---|
+| Voiceless stop | | \**t* | | \**k* | \**q* | | \**ʔ* |
+| Voiced stop | \**b* | \**d* | | \**g* | | | |
+| Fricative | \**f* | \**s*, \**z* | \**š* | \**x* | | \**ħ*, \**ʕ* | \**h* |
+| Nasal | \**m* | \**n* | | | | | |
+| Liquid and glide | \**w* | \**l*, \**r* | \**y* | | | | |
+
+*š* is the *sh* of *ship* and *x* the *ch* of *loch*. *q* is a *k* made at the uvula, and *ʔ* a catch in the throat. *ħ* and *ʕ* are made by squeezing the throat: *ħ* is a hoarse *h*, and *ʕ* is its voiced partner. There is no *p*.
+
+**Vowels.** Seven: *a e ɛ i o ɔ u*. The open *ɛ* and *ɔ* are the vowels of *bed* and *law*. Each vowel can be long (*ː*). There are no tones.
+
+**Syllables.** A syllable is (C)V, and only *m* or *ʔ* may close it. Most words have one or two syllables.
+
+**Two processes.** A closing \**m* is made in the same place as the consonant after it, so \**xamʕɛ* "current" is heard with a nasal hum deep in the throat, and \**šimzu* "fish" nearly as *šinzu*. This crosses word borders too. A closing \**ʔ* before a pause is let go into a short whispered copy of its vowel: \**riʔliʔ* "fire" ends a sentence as *riʔliʔⁱ*. The echo tells the listener that the speaker has finished, and dialects differ in how loud it is.
 
 ### Grammar
 
-Words do not change. Order is subject–verb–object. The doer of a transitive act is followed by the particle \**ke*: \**Bethi ke bati kotu* "the man caught a fish". The subject of an intransitive verb has no particle.
+Words do not change. Order is subject–verb–object. The doer of a transitive act is followed by the particle \**fe*: \**Asim fe zoʔba šimzu* "the man caught a fish". The subject of an intransitive verb has no particle.
 
-**Current directions.** A strong current runs along the coast, and the language places everything by it. There are four directions: \**thu* (up-current, where the current comes from), \**ba* (down-current), \**ñu* (toward the shore) and \**pa* (toward the open sea). They are used on land too: a house has an up-current wall, and a person sits "down-current of the fire". Since the coast bends, "up-current" points to different compass directions in different villages, but always to where the water comes from.
+**Current directions.** A strong current runs along the coast, and the language places everything by it. There are four directions: \**dɔː* (up-current, where the current comes from), \**yuqaː* (down-current), \**zim* (toward the shore) and \**zuʔbuːxi* (toward the open sea). They are used on land too: a house has an up-current wall, and a person sits "down-current of the fire". Since the coast bends, "up-current" points to different compass directions in different villages, but always to where the water comes from.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Bethi ke bati kotu.* | man ERG catch fish | The man caught a fish. |
-| \**Lubu wiñu ba.* | boat drift down.current | The boat drifted down-current. |
+| \**Asim fe zoʔba šimzu.* | man ERG catch fish | The man caught a fish. |
+| \**ʔAfu gudaʔmɛ yuqaː.* | boat drift down.current | The boat drifted down-current. |
 
 ### Speech and use
 
-- **The drowned** are said to have "gone down-current", and \**ba* is avoided in talk of a sick person.
+- **The drowned** are said to have "gone down-current", \**em yuqaː*, and \**yuqaː* is avoided in talk of a sick person.
 - **Guests** are seated up-current of the host, "where the fish come from".
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hutho* | person | |
-| \**bethi* | man | |
-| \**nine* | woman | |
-| \**miki* | child | |
-| \**thu* | up-current | |
-| \**ba* | down-current | |
-| \**ñu* | shoreward | |
-| \**pa* | seaward | |
-| \**khuyo* | current | |
-| \**wiye* | sea | |
-| \**sulo* | shore | |
-| \**kotu* | fish | |
-| \**yapha* | net | |
-| \**lubu* | boat | |
-| \**yene* | water | |
-| \**phido* | rain | |
-| \**tobi* | cactus | |
-| \**biba* | fire | |
-| \**thayu* | sun | |
-| \**Howo* | the great moon; a month | |
-| \**Ña* | the small moon | |
-| \**mu* | night | |
-| \**bati* | catch | |
-| \**wiñu* | drift | |
-| \**te* | go | |
-| \**do* | come | |
-| \**su* | see | |
-| \**hu* | eat | |
+| \**yaːdim* | person | |
+| \**asim* | man | |
+| \**yu* | woman | |
+| \**xe* | child | |
+| \**dɔː* | up-current | |
+| \**yuqaː* | down-current | |
+| \**zim* | shoreward | |
+| \**zuʔbuːxi* | seaward | |
+| \**xamʕɛ* | current | |
+| \**zo* | sea | |
+| \**ramħu* | shore | |
+| \**šimzu* | fish | |
+| \**iːʔ* | net | |
+| \**ʔafu* | boat | |
+| \**xuhi* | water | |
+| \**zɛqɛ* | rain | |
+| \**tile* | cactus | |
+| \**riʔliʔ* | fire | |
+| \**rodɔšaː* | sun | |
+| \**Qɔtim* | the great moon; a month | |
+| \**Ɛtuː* | the small moon | |
+| \**ɔʕiʔtɔ* | night | |
+| \**zoʔba* | catch | |
+| \**gudaʔmɛ* | drift | |
+| \**em* | go | |
+| \**wudo* | come | |
+| \**deːqu* | see | |
+| \**loːʔqɔʔ* | eat | |
 
-**Loans.** From Family 8 came *loku* (cooking pot), from \**lo³gu¹*, losing its tones and its *g*.
+**Loans.** From Family 8 came *logu* (cooking pot), from \**lo³gu¹*, losing its tones, since the language has none. The *g* was kept, as the language had a *g* of its own.
 
 ### Today
 

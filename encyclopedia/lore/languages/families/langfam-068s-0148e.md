@@ -218,7 +218,7 @@ The giant forms of plants and animals have their own roots, not size words.
 | \**dala* | five ("hand") | |
 | \**dala-da̭* | ten | |
 
-**Loans.** The proto-language has no loans that can be identified. The daughters took farming words from the central branches of [[langfam-461n-0234e|Family 1]] when its farmers reached the basin's edges: \**kʰaš* (grain) became *kasa̭* in Branches 56.3 and 56.4, and \**taruka* (ox) became *taluka*, an animal the giants found absurdly small. Branch 56.3 took \**hálo* (canoe) from [[langfam-070n-0098w|Family 34]] as *halo*.
+**Loans.** The proto-language has no loans that can be identified. The daughters took farming words from the central branches of [[langfam-461n-0234e|Family 1]] when its farmers reached the basin's edges: \**kʰoš* (grain) became *kosa̭* in Branches 56.3 and 56.4, and \**tuneka* (ox) became *tuneka*, an animal the giants found absurdly small. Branch 56.3 took \**hálo* (canoe) from [[langfam-070n-0098w|Family 34]] as *halo*.
 
 ### In the daughters
 

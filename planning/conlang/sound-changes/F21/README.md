@@ -22,3 +22,7 @@ Regenerate with:
       python3 planning/conlang/sca.py planning/conlang/sound-changes/F21/$b.rules \
         planning/conlang/sound-changes/F21/proto.tsv > planning/conlang/sound-changes/F21/$b.tsv
     done
+
+`21.4.forms.tsv` holds the prefixed and suffixed 21.4 words printed in the article; `+` marks the end of a
+subject prefix, which the vowel harmony needs. Run it with
+`python3 planning/conlang/sca.py planning/conlang/sound-changes/F21/21.4.rules planning/conlang/sound-changes/F21/21.4.forms.tsv`.

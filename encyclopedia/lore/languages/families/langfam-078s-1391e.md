@@ -43,43 +43,48 @@ The ancestor of Family 116 was spoken 9,000 years ago or more by gardeners in th
 |---|---|
 | Spoken | 9,000 years ago or more, around 8°S 139°E |
 | Homeland | warm, very wet hills at about 900 m, half rainforest and half dry forest; gardens of tubers, with foraging |
-| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb; clause chaining with anticipatory agreement |
+| Typology | agglutinative, suffixing; no tones, but long and short vowels; nominative–accusative; subject–object–verb; clause chaining with anticipatory agreement |
 | Signature | counting in sixes, from tubers carried six to a net |
 | Neighbours then | the ancestors of [[langfam-077s-1405e|Family 97]] in the lowland to the east, [[langfam-074s-1366e|Family 112]] to the west, [[langfam-103s-1380e|Family 120]] to the south, and [[langfam-063s-1406e|Family 155]] and [[langfam-057s-1389e|Family 179]] in the mountains to the north |
 
 ### Sounds
 
-**Consonants.** Sixteen. *tx* is /tʃ/ and *x* /ʃ/.
+**Consonants.** Eleven, and not one of them is voiced except the nasals, *l* and *w*. *ŋ* is the *ng* of *sing*, and may begin a word; *ʔ* is the catch in the throat between the two halves of *uh-oh*.
 
-| | Labial | Alveolar | Postalveolar | Velar | Glottal |
-|---|---|---|---|---|---|
-| Voiceless stop or affricate | \**p* | \**t* | \**tx* | \**k* | |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Fricative | | \**s* | \**x* | | \**h* |
-| Nasal | \**m* | \**n* | | | |
-| Liquid | | \**l*, \**r* | | | |
-| Glide | \**w* | | \**y* | | |
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* | \**ʔ* |
+| Nasal | \**m* | \**n* | \**ŋ* | |
+| Fricative | | \**s* | | \**h* |
+| Lateral | | \**l* | | |
+| Glide | \**w* | | | |
 
-**Vowels.** Five: *a, e, i, o, u*. **Syllables** are consonant plus vowel, or a vowel alone at the start of a word, but a word may end in *-h*, the remains of a lost final syllable: \**tokoh* "net-load; six", \**mayeh* "tuber". Stress falls on the first syllable.
+**Vowels.** Fourteen: seven short, *a, e, ɛ, i, o, ɔ, u*, and the same seven long, written with *ː*. The language is poor in consonants and rich in vowels. *ɛ* is the vowel of *bed* and *ɔ* that of *thought*, and both are kept apart from the closer *e* and *o*. Length alone can tell endings apart: \**-he* means that the next clause has the same subject, but \**-heː* is the future.
+
+**Syllables.** A syllable is a vowel with at most one consonant before it. Every word ends in a vowel, and there are no clusters.
+
+**Vowels in a row.** Any two vowels may stand side by side, and each keeps its own syllable: \**wii* "he, she" has two syllables and \**ɔːuno* "foot" three. A few words have no consonant at all, such as \**ɛe-* "dig", \**ae* "four" and \**oːɛː* "the small moon". Hawaiian on Earth has words of the same kind. Only two identical short vowels run together, when an ending is added, and they make one long vowel: \**ɛe-* "dig" with \**-e* gives \**ɛeː* "digs, and then he, she or they".
+
+**Stress.** There is no tone. The first long vowel of a word is stressed, and in a word without one, the first vowel: \**ʔopu* "tuber" on its first syllable, \**osapuː-* "see" on its last. An ending with a long vowel therefore draws the stress of a short-vowelled stem toward the end of the word, and a listener hears at once that something has been added.
 
 ### Grammar
 
-**Nouns** take \**-ra* when they are the object, and the subject is unmarked. Other endings are \**-mi* "at, to", \**-so* "from" and \**-pe* "with". Endings go on the last word of the noun phrase, after any numeral: \**mayeh kaxo-ra* "three tubers (object)".
+**Nouns** take \**-miː* when they are the object, and the subject is unmarked. Other endings are \**-ŋi* "at, to", \**-eː* "from" and \**-ni* "with". Endings go on the last word of the noun phrase, after any numeral: \**ʔopu ŋotu-miː* "three tubers (object)".
 
-**Final verbs** carry tense and the subject's person: past \**-ta*, present (none), future \**-wo*; then 1st person \**-ni*, 2nd \**-ku*, 3rd (none). Plural subjects add \**-xi*.
+**Final verbs** carry tense and the subject's person: past \**-lɛ*, present (none), future \**-heː*; then 1st person \**-naː*, 2nd \**-ki*, 3rd (none). Plural subjects add \**-ʔuː*.
 
 **Medial verbs** end the other clauses of a chain, and look ahead. Their ending says who the subject of the *next* clause will be:
 
 | Medial ending | The next clause's subject is |
 |---|---|
-| \**-te* | the same as this one |
-| \**-ne* | a different one, and it is "I" or "we" |
-| \**-ke* | a different one, and it is "you" |
-| \**-he* | a different one, and it is "he, she, they" |
+| \**-he* | the same as this one |
+| \**-no* | a different one, and it is "I" or "we" |
+| \**-sɔ* | a different one, and it is "you" |
+| \**-e* | a different one, and it is "he, she, they" |
 
 This *anticipatory agreement* lets a listener know, before the next clause begins, who will act in it. It differs from the plain "same or different" of Family 86 and from the time-only chains of Family 97 next door.
 
-**Pronouns.** \**ne* I, \**ko* you, \**txa* he or she, with plurals \**nexi*, \**koxi*, \**txaxi*.
+**Pronouns.** \**ma* I, \**ʔeː* you, \**wii* he or she, with plurals \**maʔuː*, \**ʔeːʔuː*, \**wiiʔuː*.
 
 **Order.** Subject, object, verb. Possessors come before the noun; adjectives and numerals follow it.
 
@@ -89,17 +94,17 @@ The family counts in **sixes**:
 
 | Form | Value | Meaning |
 |---|---|---|
-| \**bota* | 1 | |
-| \**reni* | 2 | |
-| \**kaxo* | 3 | |
-| \**tumi* | 4 | |
-| \**ewa* | 5 | |
-| \**tokoh* | 6 | "a net-load" |
-| \**tokoh bota* | 7 | "a net-load and one" |
-| \**reni tokoh* | 12 | "two net-loads" |
-| \**reni tokoh kaxo* | 15 | |
-| \**rabah* | 36 | "a carrying frame": six net-loads |
-| \**luweh* | 216 | "a storehouse": six frames |
+| \**iːtɔ* | 1 | |
+| \**hɛnuhu* | 2 | |
+| \**ŋotu* | 3 | |
+| \**ae* | 4 | |
+| \**oʔapɔː* | 5 | |
+| \**ekɔ* | 6 | "a net-load" |
+| \**ekɔ iːtɔ* | 7 | "a net-load and one" |
+| \**hɛnuhu ekɔ* | 12 | "two net-loads" |
+| \**hɛnuhu ekɔ ŋotu* | 15 | |
+| \**uŋiuː* | 36 | "a carrying frame": six net-loads |
+| \**wɛːti* | 216 | "a storehouse": six frames |
 
 **Why sixes.** A woman's carrying net held six large tubers, and tubers were given, traded and promised by the net-load. Six net-loads were lashed to a carrying frame, and six frames filled a storehouse. The words for 6, 36 and 216 are still the words for the net, the frame and the storehouse. Counting in sixes is very rare on Earth, where it is known from a few languages of southern New Guinea that count yams the same way.
 
@@ -107,72 +112,72 @@ The family counts in **sixes**:
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ne mayeh reni tokoh kaxo-ra rabe-ta-ni.* | 1SG tuber two six three-OBJ carry-PAST-1SG | I carried fifteen tubers. |
-| \**Ne lobu-mi kele-te mayeh-ra dine-te rabe-ta-ni.* | 1SG garden-to go-SAME tuber-OBJ dig-SAME carry-PAST-1SG | I went to the garden, dug tubers and carried them home. |
-| \**Txa wa-ke ko xowi-ra sele-ta-ku.* | 3SG come-NEXT.2 2SG pig-OBJ cook-PAST-2SG | He came, and you cooked the pig. |
+| \**Ma ʔopu hɛnuhu ekɔ ŋotu-miː ŋɛːsi-lɛ-naː.* | 1SG tuber two six three-OBJ carry-PAST-1SG | I carried fifteen tubers. |
+| \**Ma ŋɛŋɔː-ŋi wɛŋo-he ʔopu-miː ɛe-he ŋɛːsi-lɛ-naː.* | 1SG garden-to go-SAME tuber-OBJ dig-SAME carry-PAST-1SG | I went to the garden, dug tubers and carried them home. |
+| \**Wii saːwɛ-sɔ ʔeː akɔ-miː piʔu-lɛ-ki.* | 3SG come-NEXT.2 2SG pig-OBJ cook-PAST-2SG | He came, and you cooked the pig. |
 
 ### Speech and use
 
-- **People are not counted.** Tubers are counted and harvested; to count people is to treat them like tubers and invite the harvest of death. A host asked how many guests are coming names them instead, one by one, and says \**bota-bota* "one and one" between the names.
-- **The gift count.** At a feast, gifts of tubers are counted aloud by the giver's sister's son in a sing-song chant of sixes, \**tokoh, reni tokoh, kaxo tokoh...*, and the receivers repeat each number. A count that stops short of a full frame is a small insult; one that ends on a whole storehouse is remembered for years.
-- **Promises in net-loads.** A promise of help is made in net-loads, even when no tubers are involved: \**Tokoh wo-wo-ni* "I will give a net-load" means "I will help you as far as I can".
+- **People are not counted.** Tubers are counted and harvested; to count people is to treat them like tubers and invite the harvest of death. A host asked how many guests are coming names them instead, one by one, and says \**iːtɔ-iːtɔ* "one and one" between the names.
+- **The gift count.** At a feast, gifts of tubers are counted aloud by the giver's sister's son in a sing-song chant of sixes, \**ekɔ, hɛnuhu ekɔ, ŋotu ekɔ...*, and the receivers repeat each number. A count that stops short of a full frame is a small insult; one that ends on a whole storehouse is remembered for years.
+- **Promises in net-loads.** A promise of help is made in net-loads, even when no tubers are involved: \**Ekɔ samɛː-heː-naː* "I will give a net-load" means "I will help you as far as I can".
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**nuxe* | person | |
-| \**gabo* | man | |
-| \**ilah* | woman | |
-| \**tiyo* | child | |
-| \**ama* | mother | Probably a nursery word |
-| \**doka* | father | |
-| \**ruxe* | sibling | |
-| \**kabih* | grandparent | |
-| \**soreh* | ghost | |
-| \**pito* | head | |
-| \**lise* | eye | |
-| \**kuro* | ear | |
-| \**hamu* | mouth | |
-| \**txeli* | hand | |
-| \**goma* | foot | |
-| \**mexo* | blood | |
-| \**diwa* | water | |
-| \**rure* | rain | |
-| \**sopah* | river | |
-| \**noxi* | sun; day | |
-| \**yutu* | night | |
-| \**txoro* | the great moon; a month | |
-| \**wamo* | the small moon | |
-| \**heke* | fire | |
-| \**bure* | stone | |
-| \**tewa* | forest | |
-| \**muni* | tree | |
-| \**lobu* | garden | |
-| \**mayeh* | tuber | |
-| \**goli* | starch palm | |
-| \**tokoh* | carrying net; six | |
-| \**rabah* | carrying frame; 36 | |
-| \**luweh* | storehouse; 216 | |
-| \**xowi* | pig | |
-| \**wenah* | dog | |
-| \**pipe* | bird | |
-| \**kele* | go | |
-| \**wa* | come | |
-| \**dine* | dig | |
-| \**rabe* | carry | |
-| \**sele* | cook | |
-| \**nami* | eat | |
-| \**bixu* | see | |
-| \**txomo* | die | |
-| \**wo* | give | |
+| \**tɛwɛki* | person | |
+| \**oːani* | man | |
+| \**uweta* | woman | |
+| \**ŋilɛsi* | child | |
+| \**oŋɛmu* | mother | Probably a nursery word |
+| \**kɔ* | father | |
+| \**pe* | sibling | |
+| \**seoɛ* | grandparent | |
+| \**huŋɛo* | ghost | |
+| \**usi* | head | |
+| \**ʔumo* | eye | |
+| \**waːto* | ear | |
+| \**ŋoːmuːhɔː* | mouth | |
+| \**lɔːmiːniː* | hand | |
+| \**ɔːuno* | foot | |
+| \**me* | blood | |
+| \**poeː* | water | |
+| \**ŋɔpi* | rain | |
+| \**uːko* | river | |
+| \**piːpa* | sun; day | |
+| \**ɛʔe* | night | |
+| \**iːweː* | the great moon; a month | |
+| \**oːɛː* | the small moon | |
+| \**ketɔː* | fire | |
+| \**lino* | stone | |
+| \**pakɛ* | forest | |
+| \**sohoŋe* | tree | |
+| \**ŋɛŋɔː* | garden | |
+| \**ʔopu* | tuber | |
+| \**kiu* | starch palm | |
+| \**ekɔ* | carrying net; six | |
+| \**uŋiuː* | carrying frame; 36 | |
+| \**wɛːti* | storehouse; 216 | |
+| \**akɔ* | pig | |
+| \**ʔoːʔɛ* | dog | |
+| \**wunɛwa* | bird | |
+| \**wɛŋo* | go | |
+| \**saːwɛ* | come | |
+| \**ɛe* | dig | |
+| \**ŋɛːsi* | carry | |
+| \**piʔu* | cook | |
+| \**siŋe* | eat | |
+| \**osapuː* | see | |
+| \**wɛmi* | die | |
+| \**samɛː* | give | |
 
-**Colours.** Four basic terms: black, white, red, and \**teme* for green, blue and grey.
+**Colours.** Four basic terms: black, white, red, and \**soːni* for green, blue and grey.
 
-**Loans.** The proto-language shows none that can be traced. Branch 116.1 later took the coastal pig-word of Family 97, \**sälek*, as *saleh*, for the larger lowland pigs it began to keep beside its own \**xowi*.
+**Loans.** The proto-language shows none that can be traced. Branch 116.1 later took the coastal pig-word of Family 97, \**sälek*, as *saleke*, with a vowel added to close the word, for the larger lowland pigs it began to keep beside its own \**akɔ*.
 
 ### In the daughters
 
 - **Branch 116.1** (about 270,000 speakers, around 9°S 139°E, at 800 m, mostly farmers) keeps counting in sixes for tubers and gifts, but has borrowed a count in tens for everything else from its lowland trading partners. Its speakers now use two number systems side by side.
 - **Branch 116.2** (about 17,000, farmers in cold, very wet cloud forest around 7°S 139°E, at 1,700 m) has the fullest chains of the family: its medial verbs anticipate both the person and the number of the next subject.
-- **Branch 116.3** (about 4,800, on the cold high ground around 7°S 139°E, at 2,100 m) lost most final vowels, so that *-h* ends almost every word, and replaced the gift count in sixes with a count by body points borrowed from a western neighbour.
+- **Branch 116.3** (about 4,800, on the cold high ground around 7°S 139°E, at 2,100 m) lost its short final vowels, so that most words now end in a consonant, very often *ʔ* or *ŋ*, and replaced the gift count in sixes with a count by body points borrowed from a western neighbour.

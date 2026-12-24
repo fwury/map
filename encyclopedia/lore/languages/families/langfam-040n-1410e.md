@@ -43,84 +43,103 @@ The ancestor of Family 165 was spoken 9,000 years ago or more in the dry forest 
 |---|---|
 | Spoken | 9,000 years ago or more, around 4°N 141°E |
 | Homeland | hot, seasonally dry forest in the island's interior at about 550 m, with one long rainy season a year; gardens planted at the first rains, with foraging |
-| Typology | fusional; ergative–absolutive; verb–subject–object |
+| Typology | fusional; tonal; ergative–absolutive; verb–subject–object |
 | Signature | tense counted in rains: "today", "this rains", "last rains", "long ago" and "the coming rains" |
 | Neighbours then | other old families of the island, now vanished; the Nahkhē ([[langfam-443n-1188e|Family 14]]) and the farmers of [[langfam-434n-1217e|Family 18]] came later |
 
 ### Sounds
 
-Seventeen consonants: *p, t, k, ky, b, d, g, gy, s, h, m, n, ŋ, l, r, w, y*, where *ky* and *gy* are palatalised velars, and five vowels, *a, e, i, o, u*. Syllables are open, except that *ŋ* may end one, and *n* and *s* in the verb endings: \**pakeŋ* "the man (as doer)", \**kyuŋ* "rain". Stress falls on the first syllable.
+Seventeen consonants:
+
+| | Lips | Teeth and gum | Behind the gum | Back of the mouth | Throat |
+|---|---|---|---|---|---|
+| Voiceless stops | *p* | *t, ts* | | *k* | |
+| Voiced stops | *b* | *d* | | *g* | |
+| Fricatives | *f* | *s* | *š* | | *h* |
+| Nasals | *m* | *n* | | | |
+| Others | *w* | *l, r* | *y* | | |
+
+*š* is the *sh* of "ship", and *ts* is one sound, as at the end of "cats".
+
+Seven vowels, *a, e, ɛ, i, o, ɔ, u*, where *ɛ* and *ɔ* are the open vowels of "bed" and "bought". Five of them also come nasal, *ã, ɛ̃, ĩ, ɔ̃, ũ*, with the breath passing through the nose as in French *bon*. *e* and *o* have no nasal partners, a gap that French and Yoruba share. A syllable is a consonant and a vowel, or a vowel alone at the start of a word, and may be closed only by *m* or *n*.
+
+The language was **tonal**. Every syllable was either high, written with an acute (*á*), or low, left unmarked (*a*). Tone carried grammar as well as words: the ending \**-ro* "this rains" and the ending \**-ró* "last rains" are the same but for the pitch.
+
+- **Downdrift.** In a sentence of mixed tones each high after a low was a little lower than the high before it, as in Akan and many other tone languages of Earth, so that a sentence ran down like a stair. A question did not run down: it kept its highs level up to the final particle.
+- **Nasal spread.** A nasal vowel coloured the *w, r, y* or *h* before it, so that \**-rú̃* "long ago" was said in the third person with the whole syllable through the nose. The stops and *s, š, f* were not touched.
 
 ### Grammar
 
-**Nouns** are ergative, with case and number in one ending: the doer of a transitive verb takes \**-ŋ* in the singular and \**-gyi* in the plural; the absolutive (the intransitive subject and the object) is bare in the singular and takes \**-i* in the plural.
+**Nouns** are ergative, with case and number in one ending: the doer of a transitive verb takes \**-hɔ̃n* in the singular and \**-tí̃m* in the plural; the absolutive (the intransitive subject and the object) is bare in the singular and takes \**-bi* in the plural.
 
 **Verbs** come first and take one ending for tense and the absolutive's person together. The tenses count **rains**, the long wet season that falls once a year:
 
 | Tense | 1st person | 2nd person | 3rd person |
 |---|---|---|---|
-| Today | \**-an* | \**-as* | \**-a* |
-| This rains (since the last rains began) | \**-en* | \**-es* | \**-e* |
-| Last rains | \**-on* | \**-os* | \**-o* |
-| Long ago (two rains back or more) | \**-un* | \**-us* | \**-u* |
-| The coming rains (future) | \**-in* | \**-is* | \**-i* |
+| Today | \**-wá* | \**-ší* | \**-ré* |
+| This rains (since the last rains began) | \**-mí* | \**-še* | \**-ro* |
+| Last rains | \**-wɔ̃m* | \**-šóm* | \**-ró* |
+| Long ago (two rains back or more) | \**-wú* | \**-sú* | \**-rú̃* |
+| The coming rains (future) | \**-wú̃n* | \**-šĩ* | \**-rón* |
+
+The person can be heard in the first consonant, a lip sound for the first, a hissing sound for the second and *r* for the third. The tense cannot be cut out in the same way: it lies in the vowel, the tone and the final nasal together, and has to be learned ending by ending.
 
 A gardener's year begins with the first storm of the rains, when everything is planted, and the tense of any event is set by which rains it fell in. The family is not the only one to measure time by seasons, but few other languages built them into their tenses.
 
-**Order.** Verb, subject, object: \**Tuk-o pake-ŋ gyolu-i.* "The man planted the gourds last rains." Prepositions precede nouns; possessors and adjectives follow.
+**Order.** Verb, subject, object: \**Sɔ́-ró remwan-hɔ̃n pɔ̃nwɔ́̃-bi.* "The man planted the gourds last rains." Prepositions precede nouns; possessors and adjectives follow.
 
-**Pronouns.** \**na* I, \**si* you, \**kye* he or she, \**nai*, \**sii*, \**kyei* in the plural; as doers \**naŋ*, \**siŋ*, \**kyeŋ*.
+**Pronouns.** \**dá* I, \**fé* you, \**hu* he or she, \**dábi*, \**fébi*, \**hubi* in the plural; as doers \**dán*, \**fén*, \**hun*, worn down from the pronoun and the doer ending.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tuk-o pake-ŋ gyolu-i.* | plant-LASTRAINS.3 man-ERG gourd-PL | The man planted the gourds last rains. |
-| \**Ruw-is si o?* | come-COMINGRAINS.2 2SG Q | Will you come (back) next rains? |
+| \**Sɔ́-ró remwan-hɔ̃n pɔ̃nwɔ́̃-bi.* | plant-LASTRAINS.3 man-ERG gourd-PL | The man planted the gourds last rains. |
+| \**Hamwí̃-šĩ fé lí?* | come-COMINGRAINS.2 2SG Q | Will you come (back) next rains? |
 
 ### Speech and use
 
 - **Age in rains.** People give their age as a count of rains, and refer to past years by what happened in them: "the rains the river moved", "the rains of the locusts".
 - **Settled quarrels.** A wrong told in the "last rains" tense is still a live grievance. Told in the "long ago" tense, it is settled, and to bring it up again in the "last rains" tense, after two rains have passed, is to reopen a feud.
-- **Promises.** A promise is always made in the "coming rains" tense, \**Ruw-in* "I will come (in the coming rains)", which makes it loose by nature. A promise for "today" is a binding one and is made with the hand on the other's shoulder.
+- **Promises.** A promise is always made in the "coming rains" tense, \**Hamwí̃-wú̃n* "I will come (in the coming rains)", which makes it loose by nature. A promise for "today" is a binding one and is made with the hand on the other's shoulder.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**pake* | man | |
-| \**limo* | woman | |
-| \**kyado* | child | |
-| \**noya* | mother | |
-| \**ebu* | father | |
-| \**hagyi* | ghost | |
-| \**kyuŋ* | rain; the rains, a year | |
-| \**sore* | the dry season | |
-| \**wedi* | water | |
-| \**gyari* | river | |
-| \**bitu* | sun; day | |
-| \**moya* | night | |
-| \**heŋa* | the great moon; a month | |
-| \**nude* | the small moon | |
-| \**tamo* | fire | |
-| \**ladu* | stone | |
-| \**gyopi* | tree | |
-| \**sawa* | garden | |
-| \**gyolu* | gourd | |
-| \**pumo* | tuber | |
-| \**hiba* | dog | |
-| \**kyowa* | bird | |
-| \**rina* | locust | |
-| \**tuk-* | plant | |
-| \**ruw-* | come | |
-| \**hel-* | go | |
-| \**nab-* | eat | |
-| \**ŋal-* | see | |
-| \**gyam-* | die | |
+| \**remwan* | man | |
+| \**šahúm* | woman | |
+| \**wɔ* | child | |
+| \**síká* | mother | |
+| \**mú* | father | |
+| \**délú̃yɔ́̃* | ghost | |
+| \**mɔ́nfɔ* | rain; the rains, a year | |
+| \**réwun* | the dry season | |
+| \**rí* | water | |
+| \**wú̃fɛ́* | river | |
+| \**šɛ́* | sun; day | |
+| \**tso* | night | |
+| \**iše* | the great moon; a month | |
+| \**lúmpó* | the small moon | |
+| \**mɔ́nšũn* | fire | |
+| \**sĩmšo* | stone | |
+| \**wí̃wá* | tree | |
+| \**wúnse* | garden | |
+| \**pɔ̃nwɔ́̃* | gourd | |
+| \**bɔ́mtsa* | tuber | |
+| \**gúnhĩ* | dog | |
+| \**dɔ́deyĩ* | bird | |
+| \**rɔmyú̃* | locust | |
+| \**sɔ́-* | plant | |
+| \**hamwí̃-* | come | |
+| \**yin-* | go | |
+| \**tsanfa-* | eat | |
+| \**tsiwɔlɔ́-* | see | |
+| \**ómmɔ́̃m-* | die | |
 
-**Loans.** All of the family's loans are later than the proto-language. From [[langfam-434n-1217e|Family 18]] came millet and pigs: \**sáko* (millet) became *sako*, and \**hmangu* (pig) became *maŋu*, its voiceless *m* heard as plain *m*. From the Nahkhē of [[langfam-443n-1188e|Family 14]] came \**ʼupe* (net) as *upe*, the only sea word in the family.
+**Loans.** All of the family's loans are later than the proto-language. From [[langfam-434n-1217e|Family 18]] came millet and pigs: \**sáko* (millet) became *sáko*, its accented syllable heard as a high tone, and \**hmangu* (pig) became *mangu*, its voiceless *m* heard as plain *m* and both its syllables given the low tone. From the Nahkhē of [[langfam-443n-1188e|Family 14]] came \**ʼupe* (net) as *upe*, without its opening catch in the throat, the only sea word in the family.
 
 ### In the daughters
 
-- **Branch 165.1** (about 30,000 speakers, farmers in the dry forest around 2°N 142°E) keeps all five tenses. Its farmers now plant millet as well as gourds and tubers, and have added a sixth tense, "this dry season", for the months between harvest and rains.
+- **Branch 165.1** (about 30,000 speakers, farmers in the dry forest around 2°N 142°E) keeps all five tenses. Its farmers now plant millet as well as gourds and tubers, and have added a sixth tense, "this dry season", for the months between harvest and rains. It has kept the two tones but lost the nasal vowels, which became plain vowels followed by *n*.
 - **Branch 165.2** (about 300 speakers, in a few villages around 9°N 142°E) and **Branch 165.3** (16 speakers, all elderly, around 2°N 143°E) are the last of what was once a chain of related languages across the island. Both have lost the ergative, and their speakers are bilingual in the language of Family 18 and use its tenses more than their own.

@@ -31,28 +31,44 @@ The language has no known relatives. It is the last of an old [[nahkhe]] family,
 |---|---|
 | Spoken | Pre-189: perhaps 2,000 years ago, around 1°N 138°E; the language is 9,000 years old or more |
 | Homeland | a hot, wet island of coral towers about 1,800 km² across, with lagoons and caverns in the coral; reef fishing, diving, and gardens on the tower terraces |
-| Typology | isolating; active–stative; subject–verb–object; prepositions |
+| Typology | isolating; tonal; active–stative; subject–verb–object; prepositions |
 | Signature | the palm register: under water, words are pressed into the listener's palm and forearm with the fingertips |
 | Neighbours then | the human islanders of [[langfam-008n-1382e|Family 238]], on the same island; the farmers of [[langfam-434n-1217e|Family 18]] (Branch 18.2) on the larger shores to the south |
 
 ### Sounds
 
-About sixteen consonants: *p t k ʔ*, *m n ŋ*, *l r*, *w j*, *h*, and three **nasal-released stops**, written *pⁿ tⁿ kⁿ*. In these the mouth closes for the stop and opens only after the air has been let out through the nose, which a Nahkhē controls exactly: their nostrils close for diving and open at will. There is no fricative but *h*.
+Seventeen consonants:
 
-Seven vowels: *i e è a ò o u*, where *è* is the open *e* of *bed* and *ò* the open *o* of *law*. Each may be long, written double (*aa*, *èè*). Syllables are open (CV or V), and stress falls on the first long vowel or the first syllable.
+| | Lips | Tooth ridge | Palate | Soft palate | Throat |
+|---|---|---|---|---|---|
+| Voiceless stops | *p* | *t* | | *k* | |
+| Voiced stops | *b* | *d* | | *g* | |
+| Implosives | *ɓ* | *ɗ* | | | |
+| Nasals | *m* | *n* | *ñ* | | |
+| Fricatives | | *s* | | | *h* |
+| Others | *w* | *l, r* | *y* | | |
+
+The **implosives** *ɓ* and *ɗ* are made by lowering the larynx while the mouth is shut, so that a little air is drawn in when it opens. They are common in human languages, but the Nahkhē are fond of them for a reason of their own: a diver can make one with a closed mouth and lose almost no breath. As in many languages with implosives, there is none at the soft palate to match *g*. *Ñ* is the *ny* of "canyon".
+
+Seven vowels: *i e ɛ a ɔ o u*, where *ɛ* is the open *e* of *bed* and *ɔ* the open *o* of *law*. Five of them may also be **nasal**, *ĩ ɛ̃ ã ɔ̃ ũ*; the closed *e* and *o* have no nasal partners. Nahkhē nostrils close for diving and open at will, and their nasal vowels are begun and ended very sharply.
+
+No syllable ends in a consonant, and many have none at all, so vowels stand side by side, each a full beat with its own tone: \**iɛ́* "child", \**ñɛá̃ñe* "sea", \**í̃yɛ́̃í* "rain".
+
+**Tone.** Every syllable is high, marked with an acute, or low, left unmarked. Tone alone parts \**rá̃* "breath" from \**rã* "long", and \**ɓé* "the great moon" from \**ɓe* "father". In a sentence each high that follows a low is a little lower than the last high, so the voice comes down by steps to the end; a question is said without the steps.
 
 ### Grammar
 
 Words never change their form. Order is subject, verb, object.
 
-**Active and stative.** The subject of an act done on purpose (dive, catch, speak) is introduced by the particle \**ka*: \**ka luunu* "the diver (acting)". The subject of what simply happens (tire, drown, be cold) and every object stand bare. The pronouns show the same split by vowel length: \**ʔè* "I (acting)", \**ʔèè* "I (undergoing)"; \**tⁿo*, \**tⁿoo* "you"; \**ji*, \**jii* "he, she, it".
+**Active and stative.** The subject of an act done on purpose (dive, catch, speak) is introduced by the particle \**ɗo*: \**ɗo ñãkɛ́é* "the diver (acting)". The subject of what simply happens (tire, drown, be cold) and every object stand bare. The pronouns show the same split by tone, high for the one who acts and low for the one who undergoes: \**sú* "I (acting)", \**su* "I (undergoing)"; \**té*, \**te* "you"; \**ɔ́*, \**ɔ* "he, she, it".
 
-**Aspect** is shown by particles before the verb: \**pa* (done), \**ŋu* (about to). Possession is \**X no Y* "X of Y".
+**Aspect** is shown by particles before the verb: \**dí* (done), \**kɛ́* (about to). Possession is \**X le Y* "X of Y".
 
 **The palm register.** The family's signature. Nahkhē of the coral towers dive in lagoons clouded with silt, and in caverns where whistles and clicks echo off the coral until they cannot be followed. The Nahkhē of Family 14 whistle and click under water; these Nahkhē touch. The listener holds out a forearm, palm up, and the speaker presses each syllable into it:
-- the **consonant** is the shape of the press: one fingertip (*t*), two (*k*), the flat of the fingers (*p*), a knuckle (*ʔ*), a nail drawn across (*r*), and so on;
-- the **vowel** is the place: the centre of the palm (*a*), its heel (*o*), the fingers (*i*), the wrist (*u*), the inner forearm (*e*), with *è* and *ò* a little to the side;
-- a **long vowel** is a press held, and a nasal-released stop is a press followed by a squeeze of the hand.
+- the **consonant** is the shape of the press: one fingertip (*t*), two (*k*), the flat of the fingers (*p*), a knuckle (*g*), a nail drawn across (*r*), a pinch that lifts the skin for the implosives (*ɓ* with the thumb, *ɗ* without), and so on; a syllable with no consonant is a stroke of the thumb;
+- the **vowel** is the place: the centre of the palm (*a*), its heel (*o*), the fingers (*i*), the wrist (*u*), the inner forearm (*e*), with *ɛ* and *ɔ* a little to the side;
+- a **nasal vowel** is a press followed by a squeeze of the hand;
+- the **tone** is the weight: a high syllable is light and quick, a low one heavy and slow.
 
 The register uses the spoken grammar exactly, since it spells syllables. It is fast in practice, because divers shorten it to the first syllable of each word. A diver who grips the listener's wrist hard is saying "up, now".
 
@@ -60,43 +76,43 @@ The register uses the spoken grammar exactly, since it spells syllables. It is f
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ka luunu pa tⁿiki moʔa.* | ACT diver DONE catch fish | The diver caught a fish. |
-| \**Luunu pa ʔumo.* | diver DONE tire | The diver grew tired. (No \**ka*: tiring is not done on purpose.) |
+| \**Ɗo ñãkɛ́é dí ɔku ɗí.* | ACT diver DONE catch fish | The diver caught a fish. |
+| \**Ñãkɛ́é dí gɔ́bá.* | diver DONE tire | The diver grew tired. (No \**ɗo*: tiring is not done on purpose.) |
 
 ### Speech and use
 
-The palm register is also the language of closeness on land. Lovers, a mother and child, and the dying talk in it, and a "palm word" said in company is a secret. To refuse someone one's forearm is to refuse to listen. Children learn the register before they can swim, from parents who press words into their palms at night. The greeting, spoken or pressed, is "how long is your breath?" (\**Ha no tⁿo ŋaana?*), and the polite answer is "long enough for you".
+The palm register is also the language of closeness on land. Lovers, a mother and child, and the dying talk in it, and a "palm word" said in company is a secret. To refuse someone one's forearm is to refuse to listen. Children learn the register before they can swim, from parents who press words into their palms at night. The greeting, spoken or pressed, is "how long is your breath?" (\**Rá̃ le te rã?*, literally "breath of you long?"), and the polite answer is "long enough for you". The first word and the last are the same but for tone, and in the palm the greeting begins with a light press and ends with the same press made heavy.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ʔoolu* | person, a Nahkhē | |
-| \**taneè* | human | "dry one" |
-| \**luunu* | diver | |
-| \**ʔaana* | mother | |
-| \**tⁿepe* | father | |
-| \**kiiti* | child | |
-| \**pòli* | palm of the hand | |
-| \**hèna* | forearm | |
-| \**ha* | breath | |
-| \**kⁿime* | coral | |
-| \**pⁿeka* | tower, coral house | |
-| \**nòòri* | lagoon | |
-| \**ruutⁿa* | cavern | |
-| \**moʔa* | fish | |
-| \**jiri* | eel | |
-| \**waka* | sea | |
-| \**polo* | rain | |
-| \**tèè* | sun | |
-| \**hoola* | the great moon; a month | |
-| \**kòkò* | the small moon; the tide | |
-| \**tⁿiki* | catch | |
-| \**luu* | dive | |
-| \**ʔumo* | tire | |
-| \**ŋaana* | long | |
-| \**kèri* | grow (coral) | houses are grown, not built |
+| \**kɛ́é* | person, a Nahkhē | |
+| \**túgɛ* | human | "dry one" |
+| \**ñãkɛ́é* | diver | "dive" + "person" |
+| \**tí* | mother | |
+| \**ɓe* | father | |
+| \**iɛ́* | child | |
+| \**kɛ́̃* | palm of the hand | |
+| \**tisé* | forearm | |
+| \**rá̃* | breath | |
+| \**ɔ́̃ñí̃* | coral | |
+| \**gi* | tower, coral house | |
+| \**pɔtí* | lagoon | |
+| \**bú* | cavern | |
+| \**ɗí* | fish | |
+| \**yú* | eel | |
+| \**ñɛá̃ñe* | sea | |
+| \**í̃yɛ́̃í* | rain | |
+| \**pɛ* | sun | |
+| \**ɓé* | the great moon; a month | |
+| \**í̃ɓa* | the small moon; the tide | |
+| \**ɔku* | catch | |
+| \**ñã* | dive | |
+| \**gɔ́bá* | tire | |
+| \**rã* | long | |
+| \**nĩña* | grow (coral) | houses are grown, not built |
 
 ### Today
 
-About 10,500 people speak the language, in the coral towers around 1°N 138°E. It is still learned by children, and the palm register is in daily use among divers. Most adults also speak a language of [[langfam-434n-1217e|Family 18]], Branch 18.2, the farmers of the larger islands. From 18.2 come words for pots and grain, such as *pⁿoʔa* (clay pot), from 18.2 *mpóʔa*, its *mp* heard as a nasal-released *pⁿ*. The island is shared with the last speaker of Family 238, from whose language the towers took *lalo*, a great swell. The language is vulnerable rather than endangered: small, but spoken in every house.
+About 10,500 people speak the language, in the coral towers around 1°N 138°E. It is still learned by children, and the palm register is in daily use among divers. Most adults also speak a language of [[langfam-434n-1217e|Family 18]], Branch 18.2, the farmers of the larger islands. From 18.2 come words for pots and grain, such as *bɔ́̃a* (clay pot), from 18.2 *mpóʔa*. The *ʔ* was dropped, and the nasal of *mp* moved into the vowel, which had to open to *ɔ̃* because there is no nasal *o*. The island is shared with the last speaker of Family 238, from whose language the towers took *lalo*, a great swell. The language is vulnerable rather than endangered: small, but spoken in every house.

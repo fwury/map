@@ -47,29 +47,28 @@ The ancestor of the family was spoken 9,000 years ago or more on the highest inh
 | Signature | owner marking: every wild thing belongs to a spirit owner, and the verb says whose it is and whether it was taken with leave |
 | Neighbours then | the ancestors of [[langfam-165s-0224w|Family 54]] in the cloud forest below, [[langfam-119s-0258w|Family 131]] and [[langfam-124s-0223w|Family 93]] to the north, [[langfam-154s-0279w|Family 76]] to the west, and [[langfam-107s-0243w|Family 196]] on the ice to the northeast |
 
+
 ### Sounds
 
-**Consonants.** Twenty. Almost every sonorant (nasal, liquid, glide) comes in a **voiced** and a **voiceless** form; the voiceless ones are written with a small ring and sound like a breathy whisper of the voiced one. *q* is a *k* made further back, at the uvula, and *ʔ* the glottal stop.
+**Consonants.** Eight, the same number as in Hawaiian and one of the smallest sets in the region. *ʔ* is the glottal stop, the catch in the middle of "uh-oh". There is no *p* or *b*, so *m* and *w* are the only consonants made with the lips, and there is no *s*.
 
-| | Labial | Alveolar | Velar | Uvular | Glottal |
-|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | \**k* | \**q* | \**ʔ* |
-| Affricate | | \**ts* | | | |
-| Fricative | | \**s* | | | |
-| Nasal | \**m*, \**m̥* | \**n*, \**n̥* | \**ŋ*, \**ŋ̊* | | |
-| Lateral | | \**l*, \**l̥* | | | |
-| Trill | | \**r*, \**r̥* | | | |
-| Glide | \**w*, \**w̥* | \**y* | | | |
+| | Labial | Alveolar | Velar | Glottal |
+|---|---|---|---|---|
+| Stop | | \**t* | \**k* | \**ʔ* |
+| Fricative | | | | \**h* |
+| Nasal | \**m* | \**n* | | |
+| Liquid | | \**r* | | |
+| Glide | \**w* | | | |
 
-The voiceless sonorants come from old clusters of *s* or *h* with a sonorant: forms borrowed from the proto-language into its neighbours show \**sm-* and \**hn-* where the family has *m̥-* and *n̥-*. On Earth such sounds are found in Burmese, Welsh and Icelandic. Voiceless nasals spread from here to the neighbouring ice-field isolate, [[langfam-107s-0243w|Family 196]].
+**Vowels.** Ten: seven plain, *i, e, ɨ, ə, a, o, u*, and three nasal, *ĩ, ã, ũ*. *ɨ* lies between *i* and *u*, and *ə* is the vowel at the start of "about".
 
-**Vowels.** Five: *i, e, a, o, u*.
+**Syllables and rhythm.** Every syllable is one consonant and one vowel. With so few syllables to choose from, words are long, and a verb of nine or ten syllables is ordinary. The voice keeps them in order by a steady beat: counting from the start of the word, every second syllable is strong. "I killed a deer, with leave" was said *ma-**ra**-re-**he**-ʔo-**mũ**-ta-**nə***. There is no tone.
 
-**Syllables and stress.** CV and CVC. Stress falls on the first syllable of the root.
+**Whispered sounds.** Weak vowels are short, and after *h* they are lost in a whisper. The *h* then falls on the next consonant and takes its voice away: \**hemənu* "sky" was said [m̥ənu], and the sky's prefix with "I", \**he-ra-*, was a whispered [r̥a]. (A ring marks a sound made with breath alone, like the voiceless nasals of Burmese and Icelandic.) Whispered nasals are also heard next door in [[langfam-107s-0243w|Family 196]], when its speakers cross the ice.
 
 ### Nouns
 
-Nouns are short and mostly stand outside the verb only when they are definite or important. The **ergative** ending \**-ki* marks the subject of a transitive verb; the absolutive, for the object and the intransitive subject, has no ending. Other endings are \**-ma* (at, in, to), \**-tsu* (from) and \**-ʔa* (of).
+Nouns mostly stand outside the verb only when they are definite or important. The **ergative** ending \**-ma* marks the subject of a transitive verb; the absolutive, for the object and the intransitive subject, has no ending. Other endings are \**-wo* (at, in, to), \**-tɨ* (from) and \**-ne* (of).
 
 ### Verbs
 
@@ -77,32 +76,32 @@ The verb can say a whole sentence. Its slots are:
 
 | Slot | Forms |
 |---|---|
-| Owner | \**m̥a-* (the peak's), \**n̥u-* (the lake's), \**ŋ̊i-* (the ground's), \**l̥e-* (the sky's), \**qa-* (nobody's: human things) |
-| Ergative person | \**ŋa-* (I), \**ku-* (you), \**i-* (he, she) |
-| Absolutive person | \**n̥i-* (me), \**m̥u-* (you), none (him, her, it) |
-| Incorporated noun | the object, taken into the verb: \**ruŋi-tupa-* "deer-kill" |
+| Owner | \**ma-* (the peak's), \**nu-* (the lake's), \**re-* (the ground's), \**he-* (the sky's), \**ta-* (nobody's: human things) |
+| Ergative person | \**ra-* (I), \**wi-* (you), \**ʔi-* (he, she) |
+| Absolutive person | \**mĩ-* (me), \**wã-* (you), none (him, her, it) |
+| Incorporated noun | the object, taken into the verb: \**rehe-ʔomũ-* "deer-kill" |
 | Root | |
-| Leave | \**-tsa* (taken with leave), \**-ʔo* (taken without leave) |
-| Aspect | none (ongoing), \**-qu* (completed), \**-lo* (intended) |
-| Mood | none (statement), \**-ha* (question) |
+| Leave | \**-ta* (taken with leave), \**-wa* (taken without leave) |
+| Aspect | none (ongoing), \**-nə* (completed), \**-ʔu* (intended) |
+| Mood | none (statement), \**-hɨ* (question) |
 
-**Owner marking.** In the speakers' belief, nothing wild is ownerless. The **Peak** owns the deer, the grazers and the bears; the **Lake** owns water, frogs and water birds; the **Ground** owns tubers, stones and plants; the **Sky** owns birds, wind and snow. The owner prefixes are worn-down forms of these four nouns, \**m̥ari*, \**n̥uli*, \**ŋ̊ita* and \**l̥ewe*.
+**Owner marking.** In the speakers' belief, nothing wild is ownerless. The **Peak** owns the deer, the grazers and the bears; the **Lake** owns water, frogs and water birds; the **Ground** owns tubers, stones and plants; the **Sky** owns birds, wind and snow. The owner prefixes are worn-down forms of these four nouns, \**manine*, \**nura*, \**rewoto* and \**hemənu*.
 
 Every verb that acts on a wild thing (killing, digging, taking, eating, drinking) must carry the owner's prefix, and the **leave** suffix that says whether the owner was asked:
-- \**m̥a-ŋa-ruŋi-tupa-tsa-qu* "I killed a deer, with the Peak's leave";
-- \**m̥a-ŋa-ruŋi-tupa-ʔo-qu* "I killed a deer without leave", that is, stole it from the Peak.
+- \**ma-ra-rehe-ʔomũ-ta-nə* "I killed a deer, with the Peak's leave";
+- \**ma-ra-rehe-ʔomũ-wa-nə* "I killed a deer without leave", that is, stole it from the Peak.
 
-A theft was expected to be avenged by the owner, with illness, a fall or an avalanche. The suffix \**-tsa* comes from \**tsaŋa-* "permit", and \**-ʔo* (?) from \**ʔoqa-* "hide". Later scholars compare the owners with the "masters of animals" of many hunting peoples on Earth.
+A theft was expected to be avenged by the owner, with illness, a fall or an avalanche. The suffix \**-ta* comes from \**tahũ-* "permit", and \**-wa* (?) from \**wanũʔe-* "hide". Later scholars compare the owners with the "masters of animals" of many hunting peoples on Earth.
 
 ### Pronouns
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**ŋaʔi* | \**ŋaʔi-r̥u* |
-| 2nd | \**kuʔi* | \**kuʔi-r̥u* |
-| 3rd | \**iʔi* | \**iʔi-r̥u* |
+| 1st | \**raʔə* | \**raʔə-ʔe* |
+| 2nd | \**wiʔə* | \**wiʔə-ʔe* |
+| 3rd | \**ʔiʔə* | \**ʔiʔə-ʔe* |
 
-Free pronouns are rare, since the verb carries person. The plural suffix \**-r̥u* is used only with people.
+Free pronouns are rare, since the verb carries person. The plural suffix \**-ʔe* is used only with people.
 
 ### Word order
 
@@ -112,17 +111,17 @@ The verb comes last. Free nouns come before it, ergative before absolutive when 
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kiwa-ki m̥a-i-ruŋi-tupa-tsa-qu.* | man-ERG PEAK-3.ERG-deer-kill-LEAVE-CMPL | The man killed a deer, with the Peak's leave. |
-| \**N̥ena-ki ŋ̊i-i-tuluq-kepa-tsa-qu.* | woman-ERG GROUND-3.ERG-tuber-dig-LEAVE-CMPL | The woman dug tubers, with the Ground's leave. |
-| \**M̥a-ku-ruŋi-tupa-ʔo-qu-ha?* | PEAK-2.ERG-deer-kill-THEFT-CMPL-Q | Did you kill a deer without leave? (An accusation.) |
-| \**M̥u-tsaŋa-qu-ha?* | 2.ABS-permit-CMPL-Q | Were you given leave? (The greeting.) |
+| \**Werinu-ma ma-ʔi-rehe-ʔomũ-ta-nə.* | man-ERG PEAK-3.ERG-deer-kill-LEAVE-CMPL | The man killed a deer, with the Peak's leave. |
+| \**Keʔetu-ma re-ʔi-turuka-moritĩ-ta-nə.* | woman-ERG GROUND-3.ERG-tuber-dig-LEAVE-CMPL | The woman dug tubers, with the Ground's leave. |
+| \**Ma-wi-rehe-ʔomũ-wa-nə-hɨ?* | PEAK-2.ERG-deer-kill-THEFT-CMPL-Q | Did you kill a deer without leave? (An accusation.) |
+| \**Wã-tahũ-nə-hɨ?* | 2.ABS-permit-CMPL-Q | Were you given leave? (The greeting.) |
 
 ### Speech and use
 
-- **Asking leave.** Before a hunt, the hunters face the peak and say what they intend, in the intended aspect: \**m̥a-ŋa-ruŋi-tupa-lo* "I mean to kill the Peak's deer". The asking itself is what turns \**-ʔo* into \**-tsa*.
-- **Not naming the quarry.** On the way to a hunt, animals are not named. The noun is replaced by \**sa* "thing", so that the owner prefix alone says what is meant: \**m̥a-ŋa-sa-tupa-lo* "I mean to kill the Peak's thing".
-- **The greeting** \**M̥u-tsaŋa-qu-ha?* "Were you given leave?" asks a traveller whether the mountains let them pass. The answer is \**N̥i-tsaŋa-qu* "I was given leave".
-- **Returning.** The first piece of any kill, and the first tuber of any dig, was given back to its owner, and the verb for it, \**w̥eru-* "give back", takes the owner prefix like any other.
+- **Asking leave.** Before a hunt, the hunters face the peak and say what they intend, in the intended aspect: \**ma-ra-rehe-ʔomũ-ʔu* "I mean to kill the Peak's deer". The asking itself is what turns \**-wa* into \**-ta*.
+- **Not naming the quarry.** On the way to a hunt, animals are not named. The noun is replaced by \**nũ* "thing", so that the owner prefix alone says what is meant: \**ma-ra-nũ-ʔomũ-ʔu* "I mean to kill the Peak's thing".
+- **The greeting** \**Wã-tahũ-nə-hɨ?* "Were you given leave?" asks a traveller whether the mountains let them pass. The answer is \**Mĩ-tahũ-nə* "I was given leave".
+- **Returning.** The first piece of any kill, and the first tuber of any dig, was given back to its owner, and the verb for it, \**hoha-* "give back", takes the owner prefix like any other.
 - **Accusations** are made in the theft suffix, and are among the gravest things one can say: they claim that the accused has brought the owner's anger on the camp.
 
 ### Vocabulary
@@ -131,71 +130,71 @@ The vocabulary is that of hunters on the highest grassland, close to the ice. It
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**l̥ata* | person | |
-| \**kiwa* | man | |
-| \**n̥ena* | woman | |
-| \**tsipu* | child | |
-| \**n̥ayu* | mother | |
-| \**tuqa* | father | |
-| \**ŋ̊aŋi* | sibling | |
-| \**r̥ina* | spouse | |
-| \**ʔaŋu* | owner | Of wild things; a spirit |
-| \**m̥uru* | head | |
-| \**ŋ̊ili* | eye | |
-| \**qaqo* | ear | |
-| \**m̥uqa* | mouth | |
-| \**piqi* | hand | |
-| \**tawu* | foot | |
-| \**r̥uku* | heart | |
-| \**ʔuri* | blood | |
-| \**m̥uwe* | bone | |
-| \**w̥aʔi* | breath, soul | |
-| \**m̥ari* | peak | Owner of game; prefix \**m̥a-* |
-| \**n̥uli* | lake | Owner of water; prefix \**n̥u-* |
-| \**ŋ̊ita* | ground | Owner of plants; prefix \**ŋ̊i-* |
-| \**l̥ewe* | sky | Owner of birds; prefix \**l̥e-* |
-| \**qiri* | ice | |
-| \**pul̥a* | snow | |
-| \**ŋ̊oma* | cloud | |
-| \**w̥ira* | wind | |
-| \**yaqa* | water | |
-| \**tsaka* | stone | |
-| \**poqo* | bog | |
-| \**r̥iwa* | grass | |
-| \**qul̥u* | giant rosette plant | |
-| \**ʔini* | sun | |
-| \**l̥aka* | the great moon; a month | |
-| \**watsi* | the small moon | |
-| \**m̥ili* | star | |
-| \**ŋ̊uyu* | night | |
-| \**ruŋi* | deer | |
-| \**w̥iqa* | wild woolly grazer | Hunted for meat and wool |
-| \**ʔiqu* | cavy | |
-| \**n̥ewa* | bear | |
-| \**qawa* | great vulture | |
-| \**tsitsi* | small bird | |
-| \**tuluq* | wild tuber | An areal word; compare Family 54 \**tulka* |
-| \**sul̥a* | hot spring | Borrowed from Proto-54 \**sûla* (?) |
-| \**ʔaqi* | fire | |
-| \**tsapa* | stone house | |
-| \**w̥aqa* | sling | |
-| \**ʔal̥u* | ghost | |
-| \**sa* | thing | Stands for a game animal not to be named |
-| \**wala-* | go | |
-| \**qeʔu-* | come | |
-| \**ŋ̊ilu-* | see | From \**ŋ̊ili* (eye) |
-| \**m̥uqi-* | say | From \**m̥uqa* (mouth) |
-| \**qal̥a-* | eat | |
-| \**yaqi-* | drink | |
-| \**tupa-* | kill | |
-| \**kepa-* | dig | |
-| \**tsaŋa-* | permit | Source of \**-tsa* |
-| \**w̥eru-* | give back | |
+| \**ʔeʔa* | person | |
+| \**werinu* | man | |
+| \**keʔetu* | woman | |
+| \**noʔewɨ* | child | |
+| \**ʔewowa* | mother | |
+| \**mãtono* | father | |
+| \**ʔurewə* | sibling | |
+| \**nunɨ* | spouse | |
+| \**ʔɨri* | owner | Of wild things; a spirit |
+| \**wawəʔɨ* | head | |
+| \**nɨtɨna* | eye | |
+| \**ruha* | ear | |
+| \**wiʔimi* | mouth | |
+| \**nirĩhi* | hand | |
+| \**taku* | foot | |
+| \**rɨkeʔə* | heart | |
+| \**kitəha* | blood | |
+| \**nũto* | bone | |
+| \**numumo* | breath, soul | |
+| \**manine* | peak | Owner of game; prefix \**ma-* |
+| \**nura* | lake | Owner of water; prefix \**nu-* |
+| \**rewoto* | ground | Owner of plants; prefix \**re-* |
+| \**hemənu* | sky | Owner of birds; prefix \**he-* |
+| \**kũwe* | ice | |
+| \**wũhãʔe* | snow | |
+| \**woʔɨ* | cloud | |
+| \**turo* | wind | |
+| \**wɨkɨhe* | water | |
+| \**tuwɨʔu* | stone | |
+| \**nunũhɨ* | bog | |
+| \**nenakɨ* | grass | |
+| \**tirene* | giant rosette plant | |
+| \**norɨ* | sun | |
+| \**tənewa* | the great moon; a month | |
+| \**ʔetɨ* | the small moon | |
+| \**ʔunĩ* | star | |
+| \**wĩhiro* | night | |
+| \**rehe* | deer | |
+| \**nuwũnɨ* | wild woolly grazer | Hunted for meat and wool |
+| \**kɨma* | cavy | |
+| \**mawũ* | bear | |
+| \**weʔa* | great vulture | |
+| \**tɨmi* | small bird | |
+| \**turuka* | wild tuber | An areal word; compare Family 54 \**tulɨ́ka* |
+| \**wahɨ* | hot spring | Borrowed from Proto-54 \**waɨ́* (?) |
+| \**rehu* | fire | |
+| \**wanɨʔɨ* | stone house | |
+| \**ʔũkĩ* | sling | |
+| \**hotamɨ* | ghost | |
+| \**nũ* | thing | Stands for a game animal not to be named |
+| \**katə-* | go | |
+| \**wowa-* | come | |
+| \**nɨtɨ-* | see | From \**nɨtɨna* (eye) |
+| \**wiʔi-* | say | From \**wiʔimi* (mouth) |
+| \**ʔũʔo-* | eat | |
+| \**tĩmu-* | drink | |
+| \**ʔomũ-* | kill | |
+| \**moritĩ-* | dig | |
+| \**tahũ-* | permit | Source of \**-ta* |
+| \**hoha-* | give back | |
 
-**Loans.** The family borders no large family, and its loans come from its neighbours. The oldest is \**sul̥a* "hot spring", probably from the ancestor of Family 54 (\**sûla*). Much later, Branch 113.1 took *hasu* "grain, flour" from branch 54.1 of [[langfam-165s-0224w|Family 54]] (*haso*), which had it from Family 1's branch 1.2 (\**xaš*); grain is bought, so it takes that branch's new owner prefix *ha-*, for things bought.
+**Loans.** The family borders no large family, and its loans come from its neighbours. The oldest is \**wahɨ* "hot spring", probably from the ancestor of Family 54 (\**waɨ́*), with an *h* put between the two vowels. Much later, Branch 113.1 took *hotɨ* "grain, flour" from branch 54.1 of [[langfam-165s-0224w|Family 54]] (*hosɨ*), which had it from Family 1's branch 1.2 (\**xoš*); the *s*, which the family lacks, became *t*. Grain is bought, so it takes that branch's new owner prefix *ha-*, for things bought.
 
 ### In the daughters
 
 - **Branch 113.1** (about 180,000 speakers, on páramo and fellfield around 13°S 25°W, at about 3,650 m) kept all five owners and added a sixth, *ha-*, for things bought from lowlanders.
-- **Branch 113.2** (about 90,000, on páramo and ice around 14°S 27°W, at about 3,600 m) merged the voiceless and voiced sonorants at the start of words, so the owner prefixes are now *ma-, nu-, ŋi-, le-*; they are still told apart from the person prefixes by their position.
-- **Branch 113.3** (about 52,000, on and around the glaciers near 12°S 25°W, at about 4,200 m and well below freezing on average) made the Ice a fifth owner, with the prefix *qi-*, for anything found on the glacier, and has lost incorporation.
+- **Branch 113.2** (about 90,000, on páramo and ice around 14°S 27°W, at about 3,600 m) lost *h* and *ʔ* at the start of words, so the sky's prefix is now *e-* and "he, she" is *i-*. The owner prefixes *ma-, nu-, re-, e-* are still told apart from the person prefixes by their position.
+- **Branch 113.3** (about 52,000, on and around the glaciers near 12°S 25°W, at about 4,200 m and well below freezing on average) made the Ice a further owner, with the prefix *kũ-*, for anything found on the glacier, and has lost incorporation.

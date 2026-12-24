@@ -36,137 +36,139 @@ Family 132 (southeast Ēkudō highland relics) is one of the old families of hum
 
 ## The proto-language
 
-The ancestor of the family was spoken 9,000 years ago or more on the ridges around 1°S 135°E, under mountains that hold glaciers even on the equator. Only two branches survive, and one of them has three speakers, so most of what is known comes from the larger branch, checked against the last speakers of the smaller. It was a language of short, unchanging words, and it had two complete vocabularies: one for ordinary speech and one for speaking in the presence of in-laws. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+The ancestor of the family was spoken 9,000 years ago or more on the ridges around 1°S 135°E, under mountains that hold glaciers even on the equator. Only two branches survive, and one of them has three speakers, so most of what is known comes from the larger branch, checked against the last speakers of the smaller. It was a language of few sounds and unchanging words, and it had two complete vocabularies: one for ordinary speech and one for speaking in the presence of in-laws. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 1°S 135°E |
 | Homeland | warm montane dry forest at about 900 m, below glacier peaks; foraging and early gardens of taro and yams |
-| Typology | isolating; nominative–accusative; subject–verb–object; prepositions; serial verbs |
+| Typology | pitch accent; isolating; nominative–accusative; subject–verb–object; prepositions; serial verbs |
 | Signature | a full avoidance register, used in the hearing of one's parents-in-law, with its own vocabulary and pronouns |
 | Neighbours then | the ancestors of [[langfam-019s-1321e|Family 110]] on the ridges to the west and [[langfam-031s-1329e|Family 87]] in the low country to the south |
 
 ### Sounds
 
-**Consonants.** Twenty. Four are written with a dot above, as in Maltese: *ċ* (/tʃ/), *ġ* (/dʒ/), *ṡ* (/ʃ/) and *ż* (/ʒ/).
+**Consonants.** Seven, one of the smallest sets known. Hawaiian on Earth has eight, and Rotokas in Bougainville six. There is no *h*, no glide and no voiced stop.
 
-| | Labial | Alveolar | Postalveolar | Velar | Glottal |
-|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**ċ* | \**k* | |
-| Voiced stop | \**b* | \**d* | \**ġ* | \**g* | |
-| Nasal | \**m* | \**n* | | \**ŋ* | |
-| Fricative | \**f* | \**s* | \**ṡ*, \**ż* | | \**h* |
-| Liquid | | \**l*, \**r* | | | |
-| Glide | \**w* | | \**y* | | |
+| | Labial | Alveolar | Velar |
+|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* |
+| Fricative | | \**s* | |
+| Nasal | \**m* | \**n* | |
+| Lateral | | \**l* | |
 
-**Vowels.** Five: *a, e, i, o, u*.
+With so few consonants each has much room. Between vowels *p, t* and *k* were probably voiced to *b, d* and *g* when no accent followed, *s* was close to *sh* before *i*, and *l* could be said as a tapped *r*. None of this could change the meaning of a word.
 
-**Syllables.** Almost every root is a single closed syllable, CVC, and the codas are *p, t, k, b, s, m, n, ŋ, l*: \**kum* "taro", \**ċop* "eat", \**bil* "axe". There is no tone. The hushing sounds *ṡ* and *ż* are rare in ordinary words but very common in the avoidance register (below).
+**Vowels.** Six: *a, e, ə, i, o, u*. *ə* is the vowel at the start of English *about*. Unlike the English one it can carry the accent, as in \**təmə́* "fire".
+
+**Syllables.** Always one consonant and one vowel. Since there are only 42 possible syllables, content words need two or three of them to be told apart: \**kítəla* "taro", \**sesá* "eat", \**satəké* "axe".
+
+**Accent.** One syllable of each word is said on a high pitch, written with an acute accent, and the others are low. Its place cannot be predicted and must be learnt with the word: \**kə́ta* "foot" and \**kətá* "tree" differ in nothing else. Particles of one syllable have no accent of their own and are said low, joined to the word beside them.
 
 ### Grammar
 
 The language is **isolating**: words never change form.
 
-**Order.** Subject, verb, object. Prepositions come before the noun, and adjectives and possessors after it: \**mal ġan* "my house".
+**Order.** Subject, verb, object. Prepositions come before the noun, and adjectives and possessors after it: \**tasúka tilə́* "my house".
 
-**Serial verbs.** Actions are built by stringing verbs together, all sharing one subject: \**muk bil kot ul* (take axe go up) "carry the axe uphill"; \**hon kum ċop* (cook taro eat) "cook taro and eat it".
+**Serial verbs.** Actions are built by stringing verbs together, all sharing one subject: \**sə́ko satəké pakí po* (take axe go up) "carry the axe uphill"; \**pimó kítəla sesá* (cook taro eat) "cook taro and eat it".
 
-**Particles.** \**ten* before the verb marks a finished act; \**ra* a future or intended one; \**mun* "not". \**ṡe* after a noun makes a plural; \**pil* a pair.
+**Particles.** \**ta* before the verb marks a finished act; \**lu* a future or intended one; \**no* "not". \**se* after a noun makes a plural; \**ku* a pair.
 
 **Pronouns.**
 
 | | Singular | Dual | Plural |
 |---|---|---|---|
-| 1st | \**ġan* | \**ġan pil* | \**ġan ṡe* |
-| 2nd | \**tel* | \**tel pil* | \**tel ṡe* |
-| 3rd | \**ok* | \**ok pil* | \**ok ṡe* |
+| 1st | \**tilə́* | \**tilə́ ku* | \**tilə́ se* |
+| 2nd | \**nekú* | \**nekú ku* | \**nekú se* |
+| 3rd | \**kósə* | \**kósə ku* | \**kósə se* |
 
-**Slope words.** Like its neighbours on the northern ridges, the language had four demonstratives by height: \**nit* (here), \**ul* (up there), \**dop* (down there) and \**ken* (across, at the same height).
+**Slope words.** Like its neighbours on the northern ridges, the language had four demonstratives by height: \**ti* (here), \**po* (up there), \**mə* (down there) and \**si* (across, at the same height).
 
 ### The avoidance register
 
-The family's signature is \**żum ṡal* ("bent speech"), an **avoidance register**: a second way of speaking that was required whenever a person's parent-in-law, or child's spouse, could hear. Scholars have reconstructed about seventy of its words, and both branches agree on most of them.
+The family's signature is \**mimə́ málə* ("bent speech"), an **avoidance register**: a second way of speaking that was required whenever a person's parent-in-law, or child's spouse, could hear. Scholars have reconstructed about seventy of its words, and both branches agree on most of them.
 
-- **Its own words.** Grammar and particles stayed the same, but the content words changed. The avoidance words were fewer and broader than ordinary ones: one word, \**żam*, covered "eat, drink, chew, taste", where ordinary speech had a word for each. Speaking in general terms was itself a sign of respect.
-- **Its own sound.** Most avoidance words begin with the hushing *ṡ* or *ż*, which are rare elsewhere, so that the register could be heard from a distance as "soft".
-- **Its own pronouns.** Everyone in the conversation was spoken of in the third person plural, \**ok ṡe*, as if absent: the speaker, the listener and the in-law alike.
+- **Its own words.** Grammar and particles stayed the same, but the content words changed. The avoidance words were fewer and broader than ordinary ones: one word, \**lemó*, covered "eat, drink, chew, taste", where ordinary speech had a word for each. The avoidance language of the Dyirbal in Australia was built in the same way. Speaking in general terms was itself a sign of respect.
+- **Its own sound.** The avoidance words are built only from *l, m* and *n*. Every ordinary noun, verb and adjective has at least one of *p, t, k* and *s*, which stop the voice or hiss, but no avoidance word has any. The voice therefore ran on almost unbroken through the content words, and from a distance the register was heard as humming, or "soft". Only the small particles, which were shared, broke the hum.
+- **Its own pronouns.** Everyone in the conversation was spoken of in the third person plural, \**kósə se*, as if absent: the speaker, the listener and the in-law alike.
 - **Its own manner.** It was spoken slowly, with the face turned aside, and never to the in-law directly: a third person was addressed instead, in the in-law's hearing.
 
 | Ordinary | Avoidance | Meaning |
 |---|---|---|
-| \**ċop* | \**żam* | eat; (avoidance: also drink, chew, taste) |
-| \**kot* | \**ṡul* | go; (avoidance: also come, walk, climb) |
-| \**wis* | \**ṡen* | see; (avoidance: also look, know) |
-| \**kum* | \**żol* | taro; (avoidance: any garden food) |
-| \**mal* | \**ṡip* | house; (avoidance: any shelter) |
-| \**faŋ* | \**żet* | fire |
-| \**muk* | \**ṡom* | take; (avoidance: also hold, carry, give) |
+| \**sesá* | \**lemó* | eat; (avoidance: also drink, chew, taste) |
+| \**pakí* | \**lulí* | go; (avoidance: also come, walk, climb) |
+| \**tátola* | \**malá* | see; (avoidance: also look, know) |
+| \**kítəla* | \**lomú* | taro; (avoidance: any garden food) |
+| \**tasúka* | \**nəlá* | house; (avoidance: any shelter) |
+| \**təmə́* | \**minámo* | fire |
+| \**sə́ko* | \**lamilé* | take; (avoidance: also hold, carry, give) |
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ġan ten hon kum ċop.* | 1SG DONE cook taro eat | I cooked taro and ate it. |
-| \**Ok ra muk bil kot ul.* | 3SG WILL take axe go up | She will carry the axe uphill. |
-| \**Ok ṡe ten ṡom żol żam.* | 3PL DONE take.AV food.AV eat.AV | I (or you, or he) took the food and ate. (in an in-law's hearing) |
-| \**Tel mun wis ġan pil?* | 2SG NOT see 1SG DU | Didn't you see the two of us? |
+| \**Tilə́ ta pimó kítəla sesá.* | 1SG DONE cook taro eat | I cooked taro and ate it. |
+| \**Kósə lu sə́ko satəké pakí po.* | 3SG WILL take axe go up | She will carry the axe uphill. |
+| \**Kósə se ta lamilé lomú lemó.* | 3PL DONE take.AV food.AV eat.AV | I (or you, or he) took the food and ate. (in an in-law's hearing) |
+| \**Nekú no tátola tilə́ ku?* | 2SG NOT see 1SG DU | Didn't you see the two of us? |
 
 ### Speech and use
 
-- **Who avoids whom.** A man avoided his wife's mother and father, a woman her husband's; both avoided their children's spouses. Names of in-laws were never spoken, even in their absence: they were called \**ok ṡe* "they" or "the one of the house up there".
+- **Who avoids whom.** A man avoided his wife's mother and father, a woman her husband's; both avoided their children's spouses. Names of in-laws were never spoken, even in their absence: they were called \**kósə se* "they" or "the one of the house up there".
 - **Learning it.** Children learned the register by ear but used it only from marriage on. An ordinary word in an in-law's hearing was a shame repaid with food.
-- **Greeting.** Neighbours greeted each other by stating what they could see: \**Tel kot dop* "You're going down". The reply was \**Ġan kot dop* "I'm going down", word for word.
+- **Greeting.** Neighbours greeted each other by stating what they could see: \**Nekú pakí mə* "You're going down". The reply was \**Tilə́ pakí mə* "I'm going down", word for word.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hen* | person | |
-| \**ġot* | man | |
-| \**sil* | woman | |
-| \**nok* | child | |
-| \**bap* | father | |
-| \**yim* | mother | |
-| \**dek* | spouse | |
-| \**ṡal* | in-law to be avoided | an avoidance word used of them |
-| \**wam* | head | |
-| \**ret* | eye | |
-| \**ham* | hand | |
-| \**tuŋ* | foot | |
-| \**bon* | ghost | |
-| \**wit* | ridge, mountain | |
-| \**ġel* | glacier; the white peaks | |
-| \**fis* | rain | |
-| \**lut* | river | |
-| \**sek* | stone | |
-| \**put* | tree | |
-| \**faŋ* | fire | |
-| \**mal* | house | |
-| \**kum* | taro | |
-| \**tob* | yam | |
-| \**gal* | garden | |
-| \**bil* | stone axe | |
-| \**hok* | pig | |
-| \**lup* | sun; day | |
-| \**rul* | the great moon; a month | |
-| \**ċik* | the small moon | |
-| \**bet* | star | |
-| \**dum* | night; dark | |
-| \**kot* | go | |
-| \**muk* | take | |
-| \**wis* | see | |
-| \**ċop* | eat | |
-| \**hon* | cook | |
-| \**raŋ* | say | |
-| \**nat* | die | |
-| \**wap* | one | |
-| \**ret pil* | two | "a pair of eyes"; the plain word for two is lost |
+| \**kemé* | person | |
+| \**támitu* | man | |
+| \**mukáni* | woman | |
+| \**sotoné* | child | |
+| \**kálapi* | father | |
+| \**tuláte* | mother | |
+| \**sépime* | spouse | |
+| \**málə* | in-law to be avoided | an avoidance word used of them |
+| \**talá* | head | |
+| \**sálo* | eye | |
+| \**tíke* | hand | |
+| \**kə́ta* | foot | |
+| \**kəpíku* | ghost | |
+| \**səkétə* | ridge, mountain | |
+| \**kítu* | glacier; the white peaks | |
+| \**lúsu* | rain | |
+| \**páni* | river | |
+| \**kilána* | stone | |
+| \**kətá* | tree | |
+| \**təmə́* | fire | |
+| \**tasúka* | house | |
+| \**kítəla* | taro | |
+| \**sotə́si* | yam | |
+| \**tutéma* | garden | |
+| \**satəké* | stone axe | |
+| \**takúka* | pig | |
+| \**səpə́* | sun; day | |
+| \**takakə́* | the great moon; a month | |
+| \**lilátə* | the small moon | |
+| \**kúlanə* | star | |
+| \**kótu* | night; dark | |
+| \**pakí* | go | |
+| \**sə́ko* | take | |
+| \**tátola* | see | |
+| \**sesá* | eat | |
+| \**pimó* | cook | |
+| \**kelá* | say | |
+| \**mosá* | die | |
+| \**lisəló* | one | |
+| \**sálo ku* | two | "a pair of eyes"; the plain word for two is lost |
 
-**Colours.** Three: \**gel* (white, bright), \**dum* (black, dark) and \**rok* (red).
+**Colours.** Three: \**kasú* (white, bright), \**kótu* (black, dark) and \**múka* (red).
 
-**Loans.** Farming words came later from [[langfam-434n-1217e|Family 18]], whose speakers now hem the family in on the north. They were cut down to one syllable: \**hnóme* "field" became *nom*, \**kepe* "bean" became *kep*, and \**hmangu* "pig" became *maŋ*, used of the farmers' pigs, beside the family's own \**hok*. The farmers' words were never admitted to the avoidance register, which kept only its old words.
+**Loans.** Farming words came later from [[langfam-434n-1217e|Family 18]], whose speakers now hem the family in on the north. They were fitted to the family's seven consonants, and the high tone of the source, where there was one, became the accent: \**hnóme* "field" became *nóme*, \**kepe* "bean" became *képe*, and \**hmangu* "pig" became *máku*, used of the farmers' pigs, beside the family's own \**takúka*. The farmers' words were never admitted to the avoidance register, which kept only its old words, and most of them had a *p* or a *k* that would have spoiled its sound.
 
 ### In the daughters
 
-- **Branch 132.1** (about 153,000 speakers, around 2°S 134°E, farmers at about 900 m in dry forest below the ice) holds almost all the family's speakers. It keeps the avoidance register, now used mostly by older people; the young use it only at weddings.
-- **Branch 132.2** has three speakers, all elderly, around 2°S 135°E. They are the last who learned the avoidance register as their parents spoke it, and scholars have recorded from them most of the seventy avoidance words that the larger branch has lost. Their everyday speech has many loans from Family 87.
+- **Branch 132.1** (about 153,000 speakers, around 2°S 134°E, farmers at about 900 m in dry forest below the ice) holds almost all the family's speakers. It keeps the avoidance register, now used mostly by older people; the young use it only at weddings. It has lost *ə* wherever the accent did not fall on it, and so has a few clusters: \**satəké* is now *satké*.
+- **Branch 132.2** has three speakers, all elderly, around 2°S 135°E. They are the last who learned the avoidance register as their parents spoke it, and scholars have recorded from them most of the seventy avoidance words that the larger branch has lost. Their everyday speech has many loans from Family 87, and with them has gained several new consonants.

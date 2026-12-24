@@ -69,11 +69,11 @@ This is the reverse of the nasality of [[langfam-127s-0792e|Family 48]] in the s
 
 ### Grammar
 
-**Order.** Verb, object, subject: \**Wa-kito-ti kąwą sįwę* "the man saw the monkey", literally "saw the monkey the man". Possessors follow the noun, adjectives follow the noun, and there are prepositions.
+**Order.** Verb, object, subject: \**Wa-kito-ti ʔo kąwą ʔo sįwę* "the man saw the monkey", literally "saw the monkey the man". Possessors follow the noun, adjectives follow the noun, and there are prepositions.
 
 **Verbs** take a prefix for the subject, \**ʔa-* (I), \**hi-* (you), \**wa-* (he, she, it) and \**ya-* (they), and suffixes for aspect: none (ongoing), \**-ti* (completed), \**-ka* (future). Because the prefixes begin with soft consonants, they take on the nasality of a nasal root: \**hį-yųhą-ti* "you came", but \**hi-kito-ti* "you saw". Alignment is nominative: the subject of every verb takes the same prefix.
 
-**Nouns** have no case. A plural \**-ru* is used for people and animals. The particle \**ʔo* before a noun marks it as already known.
+**Nouns** have no case. A plural \**-ru* is used for people and animals. The particle \**ʔo* before a noun marks it as already known: \**kąwą* "a monkey", \**ʔo kąwą* "the monkey". It is a separate word, so the noun's nasality does not reach it.
 
 **The hunting register.** When hunters are close to game, they switch to a register in which **every vowel of the sentence is nasal** and the mouth is kept nearly closed. The result is a low, humming murmur that carries a few steps and, the hunters held, sounds to animals like bees or wind. Oral consonants are softened, and the harmony rule is overridden: everything is nasal. Children learned it as a game, and it was also used at night and near a sleeping baby. Scholars think the ordinary harmony may have grown from this register, as nasality from the hunters' speech fixed itself in words for game and stealth, many of which are nasal: \**hąwį* "hunt", \**yǫhį* "creep", \**hųwį* "game animal".
 
@@ -81,16 +81,17 @@ This is the reverse of the nasality of [[langfam-127s-0792e|Family 48]] in the s
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Wa-kito-ti kąwą sįwę.* | 3-see-CMPL monkey man | The man saw the monkey. |
+| \**Wa-kito-ti ʔo kąwą ʔo sįwę.* | 3-see-CMPL KNOWN monkey KNOWN man | The man saw the monkey. |
+| \**Wa-kito-ti kąwą ʔo sįwę.* | 3-see-CMPL monkey KNOWN man | The man saw a monkey. |
 | \**ʔą-hąwį-ti.* | 1-hunt-CMPL | I hunted. (The prefix \**ʔa-* is nasalized by the root.) |
-| \**Wą-yǫhį-ti ʔoyo.* | 3-creep-CMPL cat | The cat crept. |
-| \**Wą-yǫhį-tį ʔǫyǫ.* | 3-creep-CMPL cat | The cat crept. (The same sentence in the hunting register, with every vowel nasal.) |
+| \**Wą-yǫhį-ti ʔo ʔoyo.* | 3-creep-CMPL KNOWN cat | The cat crept. |
+| \**Wą-yǫhį-tį ʔǫ ʔǫyǫ.* | 3-creep-CMPL KNOWN cat | The cat crept. (The same sentence in the hunting register, with every vowel nasal.) |
 
 ### Speech and use
 
 - **Silence on the trail.** Outside the hunting register, speech on a hunting trail is forbidden. A hunter who must speak aloud has, by speaking, ended the hunt.
 - **Murmur as intimacy.** Outside the hunt, the register is used between spouses at night and to calm children. Using it to an adult stranger is unsettling, "as if they were game".
-- **Tides.** On the coast the day's work follows the small moon's strong tides. The greeting there is \**Wą-yųhą-ti hąyų?* "Has the tide come?", and fishing is planned by its answer.
+- **Tides.** On the coast the day's work follows the small moon's strong tides. The greeting there is \**Wą-yųhą-ti ʔo hąyų?* "Has the tide come?", and fishing is planned by its answer.
 
 ### Vocabulary
 
@@ -144,7 +145,7 @@ The vocabulary is that of hunters and fishers in warm rainforest by the sea. It 
 | \**hąwį-* | hunt | |
 | \**yǫhį-* | creep | |
 
-**Loans.** All loans are in the daughters. From branch 1.2 of [[langfam-461n-0234e|Family 1]], whose farmers settled beside them, the coastal branch took *yora* "farmer, outsider" from Proto-1.2 \**youla* "person" (Family 1 \**yūla*), and *pei* "rice seed" from \**fein* "seed" (Family 1 \**pʰīn*), once the rice-growers of 1.2.4 had settled nearby. Both are oral, and the hunters say they "sound like farmers".
+**Loans.** All loans are in the daughters. From branch 1.2 of [[langfam-461n-0234e|Family 1]], whose farmers settled beside them, the coastal branch took *yoka* "farmer, outsider" from Proto-1.2 \**youka* "person" (Family 1 \**yūqa*), and *pei* "rice seed" from \**fein* "seed" (Family 1 \**pʰīn*), once the rice-growers of 1.2.4 had settled nearby. Both are oral, and the hunters say they "sound like farmers".
 
 ### In the daughters
 

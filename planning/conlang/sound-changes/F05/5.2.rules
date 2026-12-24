@@ -1,4 +1,4 @@
-# Proto-5 -> Branch 5.2 (sketch for the comparison table only; the southern cold group)
+# Proto-5 -> Branch 5.2 (sketch for the comparison table and the note on 5.2; the southern cold group)
 ngh -> ŋ̊
 ng -> ŋ
 th -> θ
@@ -19,14 +19,38 @@ C = p b t d k g f v θ ð s x ɣ h m n ŋ l r w j
 v -> f / _#
 ɣ -> x / _#
 # 5.2 alone
-# 1. Preaspiration: p, t, k after a vowel are preceded by a puff of breath
+# 1. Loss of the weak vowel in the last syllable, after the stressed one:
+#    a. between an obstruent (or r) and l; between an obstruent and r or n
+O = p b t d k g f v θ ð s x ɣ
+SON = m n l r
+([aeiouɨ][lrmn]?{O}){V}(?=l#) => \1
+([aeiouɨ]r){V}(?=l#) => \1
+([aeiouɨ]{O}){V}(?=[rn]#) => \1
+#    b. between a sonorant and an obstruent
+([aeiouɨ]{SON}){V}(?={O}#) => \1
+# 2. Preaspiration: p, t, k after a vowel are preceded by a puff of breath
 p -> hp / {V}_
 t -> ht / {V}_
 k -> hk / {V}_
-# 2. y becomes u; final unstressed a and o become e
+# 3. Laterals. l loses its voice and becomes a fricative before a voiceless fricative, which then hardens to a stop
+lθ -> ɬt
+lx -> ɬk
+lf -> ɬp
+ls -> ɬ
+#    voiceless fricative + l fuse to ɬ, voiced ones to ɮ; stop (also x, and r) + l give the affricates
+[θs]l => ɬ
+[vðɣ]l => ɮ
+([aeiouɨ])h?(?:p|t|k|x|r)l => \1tɬ
+[bdg]l => dɮ
+dɮ -> tɬ / _#
+ɮ -> ɬ / _#
+# 4. y becomes u; final unstressed a and o become e
 ɨ -> u
 ({V}[^aeiouɨ]+)[ao](?=[^aeiouɨ]+#) => \1e
 # Spelling
+dɮ -> dzl
+ɮ -> zl
+ɬ -> lh
 θ -> th
 ð -> dh
 x -> ch

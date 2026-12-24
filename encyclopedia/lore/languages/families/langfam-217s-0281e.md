@@ -37,72 +37,74 @@ This language has no known relatives. It is spoken on a coastal rainforest islan
 
 ### Sounds
 
-- **Consonants:** *p t k b d g*, *m n ŋ*, *s h l r w y*: fifteen.
-- **Vowels:** *a e i o u* and *ė*, a mid central /ə/, the commonest vowel.
-- **Syllables:** open (CV). Stress is on the first syllable.
+- **Consonants:** seven, *p t k*, *s*, *m n*, *l*. This is one fewer than Hawaiian, and among the smallest sets known.
+- **Vowels:** *a e i ɨ o u*, where *ɨ* is a high central vowel, a little like the *e* of "roses". Three may also be said through the nose, *ã ĩ ũ*. Any of the nine may be short or long; *ː* marks the long ones. Eighteen vowel sounds to seven consonants is an odd balance, and the vowels do most of the work of keeping words apart.
+- **Syllables:** a consonant and a vowel, with or without a closing *m* or *n*; a word may begin with a vowel. Words of three or four syllables are common.
+- **What the consonants do.** So few consonants have room to vary. After *m* or *n* the stops are voiced: \**emtɨ* "fish" is said [emdɨ], and \**ũːnko* "canoe" [ũːŋgo]. Before *i* and *ĩ*, *t* becomes [ts]: \**ɨmti* "sun" is [ɨmdzi]. Between vowels *s* weakens to [h], so \**nusaː* "night" is [nuhaː]. A listener from elsewhere would write down twice as many consonants as there are.
+- **Stress** falls on the last long vowel of a word, or, if there is none, on the first syllable. There is no tone.
 
 ### Grammar
 
-Words never change. Order and particles do the work: verb, subject, object; \**ka* before the verb for the past and \**su* for the future; the possessor after the possessed thing (\**nasėmo dodi* "father's net").
+Words never change. Order and particles do the work: verb, subject, object; \**po* before the verb for the past and \**no* for the future; the possessor after the possessed thing (\**nɨːtĩpa soːmin* "father's net").
 
-**Inverse possession.** A small set of nouns can only be possessors, never possessed: the island (\**tėŋėri*), the sea, the reef, the lagoon, the house, the ancestors (\**hasede*) and the ghosts. No one says "my island". One says \**yika tėŋėri* "the island's person", and the speaker is the thing owned. The same holds for rights: a man does not have fishing rights on a reef; he is "the reef's" (\**yika kikala*), and the reef can disown him. Nets, canoes, food and tools are possessed in the ordinary way.
+**Inverse possession.** A small set of nouns can only be possessors, never possessed: the island (\**sotepuː*), the sea, the reef, the lagoon, the house, the ancestors (\**lekoːpuː*) and the ghosts. No one says "my island". One says \**sĩnnoː sotepuː* "the island's person", and the speaker is the thing owned. The same holds for rights: a man does not have fishing rights on a reef; he is "the reef's" (\**sĩnnoː samsɨn*), and the reef can disown him. Nets, canoes, food and tools are possessed in the ordinary way.
 
-Pronouns: \**ėmė* (I), \**hėlė* (you), \**wėyo* (he, she), \**ėmėte* (we), \**hėlėte* (you all), \**wėyote* (they).
+Pronouns: \**kan* (I), \**sɨː* (you), \**in* (he, she), \**kannu* (we), \**sɨːnu* (you all), \**innu* (they).
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ka dawu dėnė regi.* | PST eat man fish | The man ate the fish. |
-| \**Yika kikala ėmė.* | person reef 1SG | I belong to the reef (lit. "I am the reef's person"). |
+| \**Po mitonpem kĩmemã emtɨ.* | PST eat man fish | The man ate the fish. |
+| \**Sĩnnoː samsɨn kan.* | person reef 1SG | I belong to the reef (lit. "I am the reef's person"). |
 
 ### Speech and use
 
 - **Introductions** name what owns you: "the lagoon's, the house of the turtle's, the grandmother's". A stranger who says "my land" is heard as claiming to own a god.
-- **Disowning.** A wrongdoer is told \**Yika kikala hėlė mu* "You are not the reef's", which bars him from fishing there.
+- **Disowning.** A wrongdoer is told \**Sĩnnoː samsɨn sɨː pi* "You are not the reef's", which bars him from fishing there.
 - **The dead** pass from being "the house's" to being among the owners, and are spoken of as possessors from the day of burial.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**yika* | person; one who belongs | |
-| \**dėnė* | man | |
-| \**nenė* | woman | |
-| \**pilė* | child | |
-| \**dedi* | mother | |
-| \**dodi* | father | |
-| \**hasede* | ancestor | Owner only |
-| \**hiduno* | ghost | Owner only |
-| \**tėŋėri* | island, land | Owner only |
-| \**ronusa* | sea | Owner only |
-| \**kikala* | reef | Owner only |
-| \**deŋo* | lagoon | Owner only |
-| \**powėya* | house | Owner only |
-| \**taterė* | canoe | |
-| \**nasėmo* | net | |
-| \**regi* | fish | |
-| \**dėŋala* | turtle | |
-| \**ŋibė* | crab | |
-| \**hėmo* | mangrove | |
-| \**lorisi* | tree | |
-| \**pumo* | water | |
-| \**nimiha* | rain | |
-| \**yipuni* | sun | |
-| \**Mėromė* | the great moon; a month | |
-| \**Kėwė* | the small moon | |
-| \**bėgu* | night | |
-| \**dėbu* | fire | |
-| \**wenu* | go | |
-| \**lahė* | come | |
-| \**nėli* | see | |
-| \**dawu* | eat | |
-| \**kiri* | give | |
-| \**disi* | take | |
-| \**mu* | not | |
+| \**sĩnnoː* | person; one who belongs | |
+| \**kĩmemã* | man | |
+| \**seːpenpã* | woman | |
+| \**nannenpĩm* | child | |
+| \**niːkĩko* | mother | |
+| \**soːmin* | father | |
+| \**lekoːpuː* | ancestor | Owner only |
+| \**nikanka* | ghost | Owner only |
+| \**sotepuː* | island, land | Owner only |
+| \**sinɨnnɨn* | sea | Owner only |
+| \**samsɨn* | reef | Owner only |
+| \**siːnsĩ* | lagoon | Owner only |
+| \**nokan* | house | Owner only |
+| \**ũːnko* | canoe | |
+| \**nɨːtĩpa* | net | |
+| \**emtɨ* | fish | |
+| \**nansamkĩːm* | turtle | |
+| \**sɨːmun* | crab | |
+| \**lulim* | mangrove | |
+| \**kɨpɨnku* | tree | |
+| \**sumsɨː* | water | |
+| \**nĩmlu* | rain | |
+| \**ɨmti* | sun | |
+| \**Nansin* | the great moon; a month | |
+| \**Lanpikan* | the small moon | |
+| \**nusaː* | night | |
+| \**pɨkɨ* | fire | |
+| \**pakoːsu* | go | |
+| \**pinmon* | come | |
+| \**kulɨn* | see | |
+| \**mitonpem* | eat | |
+| \**utã* | give | |
+| \**sũmu* | take | |
+| \**pi* | not | |
 
 **Loans.** None can be identified in the reconstructed language. Modern trade words came with seafarers, but they are recent.
 
 ### Today
 
-About 9,300 people speak the language, on a low, wet island around 22°S 28°E, where most fish and forage. There are two dialects, lagoon and outer coast. Everyone speaks it, and the island's remoteness protects it; it is not threatened. Inverse possession has survived even in new words: a bought trade canoe is owned, but a share in a fishing ground granted by a chief is phrased as the sea owning its holder.
+About 9,300 people speak the language, on a low, wet island around 22°S 28°E, where most fish and forage. There are two dialects, lagoon and outer coast. On the outer coast the final *m* and *n* have been lost after nasalising the vowel before them, which leaves words there with open syllables only. Everyone speaks it, and the island's remoteness protects it; it is not threatened. Inverse possession has survived even in new words: a bought trade canoe is owned, but a share in a fishing ground granted by a chief is phrased as the sea owning its holder.

@@ -49,46 +49,49 @@ The ancestor of the family was spoken 9,000 years ago or more by foragers of the
 
 ### Sounds
 
-**Consonants.** Twenty-four. The family's look is its row of **retroflex** consonants, made with the tip of the tongue curled back and written with a dot below: *ṭ ḍ ṇ ṣ ḷ ṛ*. Each contrasts with a plain dental sound made with the tongue against the teeth.
+**Consonants.** Twenty-nine. The family's look is its row of **retroflex** consonants, made with the tip of the tongue curled back and written with a hooked letter: *ʈ ɖ ɳ ʂ ɭ*. Each contrasts with a plain dental sound made with the tongue against the teeth. A small raised *ʰ* marks a stop let go with a puff of breath.
 
 | | Labial | Dental | Retroflex | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**ṭ* | \**c* | \**k* | |
-| Voiced stop | \**b* | \**d* | \**ḍ* | \**j* | \**g* | |
-| Nasal | \**m* | \**n* | \**ṇ* | \**ñ* | \**ŋ* | |
-| Fricative | | \**s* | \**ṣ* | | | \**h* |
-| Lateral | | \**l* | \**ḷ* | | | |
-| Flap | | \**r* | \**ṛ* | | | |
-| Glide | \**w* | | | \**y* | | |
+| Voiceless stop | \**p* | \**t* | \**ʈ* | \**c* | \**k* | |
+| Breathed stop | \**pʰ* | \**tʰ* | \**ʈʰ* | \**cʰ* | \**kʰ* | |
+| Voiced stop | \**b* | \**d* | \**ɖ* | \**j* | \**g* | |
+| Nasal | \**m* | \**n* | \**ɳ* | \**ñ* | \**ŋ* | |
+| Fricative | \**v* | \**s* | \**ʂ* | \**š* | | \**h* |
+| Lateral | | \**l* | \**ɭ* | | | |
+| Trill | | \**r* | | | | |
+| Glide | | | | \**y* | | |
 
-*c* and *j* are palatal stops, close to the sounds in *tune* and *dune* said quickly; *ñ* is /ɲ/ and *ŋ* the *ng* of *sing*.
+*c* and *j* are palatal stops, close to the sounds in *tune* and *dune* said quickly; *ñ* is /ɲ/, *ŋ* the *ng* of *sing* and *š* the *sh* of *ship*. *ʂ* is a darker *sh* with the tongue curled back.
 
-**Vowels.** Five: *a e i o u*, with no length or tone.
+**Vowels.** Six: *a e i ɨ o u*. *ɨ* is a close vowel made in the middle of the mouth, between *i* and *u*. Three vowels also come through the nose: *ã ĩ ũ*. There is no length and no tone.
 
-**Syllables and stress.** Syllables are (C)V(C). Only nasals, laterals, flaps and *s* close a syllable. Retroflex sounds never begin a word: the curled tongue needs a sound before it to get into place. Stress falls on the first syllable.
+**Syllables and stress.** Syllables are heavy. A word may begin with two or even three consonants, such as *s* with a stop (\**skes* "fish", \**svoɳk* "sandbank") or a stop with a liquid (\**grevɨj* "eye"). It may end in a nasal, liquid or fricative joined to one more consonant: \**seɭt* "heart", \**hims* "river end". Breathed stops never close a syllable. Stress falls on the first syllable. The three nasal vowels probably come from an older nasal that closed the syllable, since a voiced stop after one still begins with a short nasal: \**kã-du* "you all" was said nearly as *kãndu*.
+
+**Curling the ending.** When a root ends in a retroflex consonant, the tongue stays curled into the ending, and a dental *s, t, d* or *l* at the start of the ending turns retroflex. The ergative \**-se* becomes \**-ʂe*, the dative \**-li* becomes \**-ɭi*, and the upstream case \**-dle* becomes \**-ɖle*: \**hluɳ-ɖle* "upstream on the river", but \**skes-dle* "upstream of the fish". The curl moves only forward and only over one consonant. Sanskrit had a longer reach, turning an *n* retroflex across several vowels.
 
 ### Nouns
 
-Nouns take case suffixes; there is no gender, and a plural \**-gu* is used only for people and dogs.
+Nouns take case suffixes; there is no gender, and a plural \**-mom* is used only for people and dogs.
 
 | Case | Suffix | Use |
 |---|---|---|
 | Absolutive | none | the subject of an intransitive verb; the object of a transitive one |
-| Ergative | \**-ṛo* | the doer of a transitive verb; also the instrument |
-| Dative | \**-ñe* | to, for |
-| Genitive | \**-ba* | of |
-| Here | \**-ma* | at this bend; here, at |
-| Upstream | \**-ṭal* | upstream of, towards the source |
-| Downstream | \**-wis* | downstream of, towards the mouth |
-| Riverward | \**-ṇam* | down to the bank, towards the water |
-| Inland | \**-gor* | away from the river, into the forest |
-| Across | \**-lin* | on the far bank |
+| Ergative | \**-se* (\**-ʂe*) | the doer of a transitive verb; also the instrument |
+| Dative | \**-li* (\**-ɭi*) | to, for |
+| Genitive | \**-ɳa* | of |
+| Here | \**-kʰyo* | at this bend; here, at |
+| Upstream | \**-dle* (\**-ɖle*) | upstream of, towards the source |
+| Downstream | \**-hol* | downstream of, towards the mouth |
+| Riverward | \**-gliŋ* | down to the bank, towards the water |
+| Inland | \**-scap* (\**-ʂcap*) | away from the river, into the forest |
+| Across | \**-pril* | on the far bank |
 
-**Ergativity.** The case system is *ergative*: the doer of a transitive act takes a special ending, \**-ṛo*, while the one who acts alone and the one acted upon are left bare. So "the man fished" has a bare *man*, but "the man speared a fish" has \**maḷi-ṛo*. The same ending marks the instrument: the spear "does" the spearing too.
+**Ergativity.** The case system is *ergative*: the doer of a transitive act takes a special ending, \**-se*, while the one who acts alone and the one acted upon are left bare. So "the man fished" has a bare *man*, but "the man speared a fish" has \**kosru-se*. The same ending marks the instrument: the spear "does" the spearing too.
 
 **The river frame.** Space is described only by the river: there is no "left" or "right" in the proto, and no compass. A pot has an upstream side and a downstream side, a house an inland wall and a riverward wall, and a person sitting by the fire has an "upstream hand". Away from the water, speakers use the nearest stream, and even in a closed house they know which way it runs.
 
-**Counting** is in pairs, with a word for "many" beyond four: \**yan* (one), \**cubi* (two), \**cubi yan* (three), \**cubi cubi* (four), \**pulu* (many).
+**Counting** is in pairs, with a word for "many" beyond four: \**kir* (one), \**bem* (two), \**bem kir* (three), \**bem bem* (four), \**crɨŋs* (many).
 
 ### Verbs
 
@@ -98,21 +101,21 @@ Verbs take no person agreement. After the root come a mood and, above all, a ten
 
 | Suffix | Literally | Tense |
 |---|---|---|
-| \**-ṭaloṇ* | at the source | the far future; the time of the unborn; prophecy |
-| \**-ṭalṭal* | two bends upstream | the future beyond a few days |
-| \**-ṭal* | one bend upstream | soon: later today, tomorrow |
-| \**-ma* | at this bend | now |
-| \**-wis* | one bend downstream | earlier today, yesterday |
-| \**-wiswis* | two bends downstream | days to months ago |
-| \**-wisoṇ* | at the mouth | long ago; the time of the forebears and of the dead |
+| \**-dlim* | at the source | the far future; the time of the unborn; prophecy |
+| \**-dledle* | two bends upstream | the future beyond a few days |
+| \**-dle* | one bend upstream | soon: later today, tomorrow |
+| \**-kʰyo* | at this bend | now |
+| \**-hol* | one bend downstream | earlier today, yesterday |
+| \**-holhol* | two bends downstream | days to months ago |
+| \**-holim* | at the mouth | long ago; the time of the forebears and of the dead |
 
-The suffix \**-oṇ* is the old word for the two ends of a river, \**koṇ* "river end", worn down.
+The suffix \**-im* is the old word for the two ends of a river, \**hims* "river end", worn down at both sides, and the *e* of \**-dle* was lost before it. After a retroflex root the upstream tenses curl like the upstream case: \**ʈuʈ-ɖle* "will paddle".
 
-A verb of motion therefore often carries the same morpheme twice, in two senses: \**ñaro-ṭal hidu-ṭal* "I shall go upstream", literally "river-upstream go-upstream". Speakers were fond of the pun, and one of the oldest reconstructable sayings is built on it: "the one who paddles upstream meets tomorrow first".
+A verb of motion therefore often carries the same morpheme twice, in two senses: \**hluɳ-ɖle ɳɨñt-dle* "I shall go upstream", literally "river-upstream go-upstream", with the ending curled the first time and plain the second. Speakers were fond of the pun, and one of the oldest reconstructable sayings is built on it: "the one who paddles upstream meets tomorrow first".
 
-Other suffixes follow the tense: \**-e* (command), \**-ki* (question) and \**-ŋa* (it is said). Negation is a particle, \**cam*, before the verb.
+Other suffixes follow the tense: \**-u* (command), \**-ʈĩ* (question) and \**-šã* (it is said). Negation is a particle, \**sñaɭ*, before the verb.
 
-**The dead are always at the mouth.** Once a person has died, everything they did is told in the remote tense \**-wisoṇ*, even if it happened yesterday: the dead have already drifted to the river mouth. To tell a dead person's acts in a near tense was believed to pull them back upstream, among the living, and was one of the ways a ghost could be called.
+**The dead are always at the mouth.** Once a person has died, everything they did is told in the remote tense \**-holim*, even if it happened yesterday: the dead have already drifted to the river mouth. To tell a dead person's acts in a near tense was believed to pull them back upstream, among the living, and was one of the ways a ghost could be called.
 
 ### Pronouns
 
@@ -120,32 +123,32 @@ Pronouns take the same case endings as nouns, including the ergative. There is n
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**ŋeyo* | \**ŋeyoru* |
-| 2nd | \**biṇa* | \**biṇaru* |
-| 3rd | \**hu* | \**huru* |
+| 1st | \**go* | \**godu* |
+| 2nd | \**kã* | \**kãdu* |
+| 3rd | \**yo* | \**yodu* |
 
 ### Word order
 
-Subject, object, verb, with the ergative doer first: \**Maḷi-ṛo kuyo hama-wis* "the man speared a fish". Possessors come before what they own, in the genitive; adjectives follow their noun. Because the cases carry the roles, order can change for emphasis, but the verb stays last.
+Subject, object, verb, with the ergative doer first: \**Kosru-se skes ɳaš-hol* "the man speared a fish". Possessors come before what they own, in the genitive; adjectives follow their noun. Because the cases carry the roles, order can change for emphasis, but the verb stays last.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Maḷi-ṛo kuyo hama-wis.* | man-ERG fish spear-PST.NEAR | The man speared a fish (earlier today). |
-| \**Ŋeyo ñaro-ṭal hidu-ṭal.* | 1SG river-UPSTREAM go-FUT.NEAR | I shall go upstream tomorrow. |
-| \**Yuye-ṛo cebi-ñe paji goṇa-wiswis.* | mother-ERG child-DAT honey give-PST.FAR | Mother gave the child honey (some days ago). |
-| \**Nuṇa hidu-wisoṇ.* | old.man go-PST.MOUTH | The old man went down to the mouth: he has died. (Said the day after his death.) |
-| \**Paji kure-ṭal ina-ma.* | honey bark.pot-UPSTREAM lie-NOW | The honey is on the upstream side of the bark pot. |
+| \**Kosru-se skes ɳaš-hol.* | man-ERG fish spear-PST.NEAR | The man speared a fish (earlier today). |
+| \**Go hluɳ-ɖle ɳɨñt-dle.* | 1SG river-UPSTREAM go-FUT.NEAR | I shall go upstream tomorrow. |
+| \**Di-se ɭab-li ŋɨʈiʂ job-holhol.* | mother-ERG child-DAT honey give-PST.FAR | Mother gave the child honey (some days ago). |
+| \**Dɨ ɳɨñt-holim.* | old.man go-PST.MOUTH | The old man went down to the mouth: he has died. (Said the day after his death.) |
+| \**Ŋɨʈiʂ jiʈ-ɖle kog-kʰyo.* | honey bark.pot-UPSTREAM lie-NOW | The honey is on the upstream side of the bark pot. |
 
 ### Speech and use
 
-- **The two banks.** Every person belonged to one of two halves of society, named for the banks of the river as seen by someone facing downstream: \**aṭeli* (the left bank) and \**gaba* (the right bank). Children took their father's bank. One married across the river: the word for "in-law" is \**ñaro-lin*, "river-across". Speakers face downstream to name the banks because one faces the past, which can be seen, with the unseen future at one's back.
+- **The two banks.** Every person belonged to one of two halves of society, named for the banks of the river as seen by someone facing downstream: \**hũj* (the left bank) and \**šodkij* (the right bank). Children took their father's bank. One married across the river: the word for "in-law" is \**hluɳ-pril*, "river-across". Speakers face downstream to name the banks because one faces the past, which can be seen, with the unseen future at one's back.
 - **Joking across the river.** People of the opposite bank who were of the same generation stood in a **joking relationship**: they were expected to tease each other, mock each other's fishing and make lewd remarks in public, and could not take offence. With in-laws of the parents' generation the rule was the reverse: no jokes, no direct address and, for a man and his wife's mother, no speech at all.
 - **Silence on the water.** In a canoe and at the weirs, speech was kept to a whisper. Fish were thought to hear voices through the water, and a fisher who spoke aloud was blamed for an empty weir.
-- **Mourning.** For a year after a death, the dead person's name was not said; they were called "the one at the mouth", \**koṇ-ba*. Their acts, as above, were told only in the remote tense.
-- **Kinship** follows the two banks (the *Iroquois* type): the children of a father's brother or a mother's sister share one's bank and are called siblings, \**kiṇo*, while the children of a mother's brother or a father's sister are \**muḍa*, and one marries among the \**muḍa*.
-- **Colours.** Four terms: \**gaṇu* (dark), \**hiṛa* (light), \**jaṛu* (red) and \**wado* (river-coloured: the brown and green of moving water, and so any green, brown or olive).
+- **Mourning.** For a year after a death, the dead person's name was not said; they were called "the one at the mouth", \**hims-ɳa*. Their acts, as above, were told only in the remote tense.
+- **Kinship** follows the two banks (the *Iroquois* type): the children of a father's brother or a mother's sister share one's bank and are called siblings, \**oʂɨ*, while the children of a mother's brother or a father's sister are \**ɭek*, and one marries among the \**ɭek*.
+- **Colours.** Four terms: \**sbĩʂyac* (dark), \**maldlo* (light), \**cʰon* (red) and \**bãʂ* (river-coloured: the brown and green of moving water, and so any green, brown or olive).
 
 ### Vocabulary
 
@@ -153,83 +156,83 @@ The vocabulary is that of lowland river foragers: fish, weirs, canoes, honey, nu
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ŋuṛi* | person | |
-| \**maḷi* | man | |
-| \**ñeŋi* | woman | |
-| \**cebi* | child | |
-| \**gadi* | father | |
-| \**yuye* | mother | |
-| \**kiṇo* | sibling | |
-| \**muḍa* | cousin | Any cousin |
-| \**ñaro-lin* | in-law | "River-across" |
-| \**nuṇa* | old man; elder | |
-| \**koṇ* | the end of a river; the dead | \**koṇ-ba* "the one at the mouth" |
-| \**suḷi* | ghost | One pulled back upstream |
-| \**hawuṛ* | soul; breath | |
-| \**maḍe* | head | |
-| \**lini* | eye | |
-| \**guṇe* | ear | |
-| \**yawa* | mouth | |
-| \**piṛi* | hand | |
-| \**kaṭo* | leg and foot | One word for the whole limb |
-| \**sowe* | bone | |
-| \**jaṛu* | blood; red | |
-| \**dumu* | heart | |
-| \**ñaro* | river | |
-| \**kaṇil* | bend of a river | The unit of tense |
-| \**bulo* | water | |
-| \**hoyo* | rain | |
-| \**tewaṛ* | sandbank | |
-| \**wado* | river-coloured; green | |
-| \**gaṇu* | dark | |
-| \**hiṛa* | light | |
-| \**yuma* | stone | |
-| \**juna* | forest | |
-| \**poro* | tree | |
-| \**siba* | leaf | |
-| \**ruṭi* | palm | |
-| \**golo* | nut | |
-| \**paji* | honey | |
-| \**weṇu* | bee | |
-| \**kuyo* | fish | |
-| \**miṭa* | weir | |
-| \**noḍo* | canoe | |
-| \**kure* | bark pot | |
-| \**hama* | fish spear | Also "to spear" |
-| \**yubu* | dog | |
-| \**sapo* | crocodile | |
-| \**ŋoli* | forest pig | |
-| \**bede* | monkey | |
-| \**puli* | bird | |
-| \**caṛa* | fire | |
-| \**mosi* | sun | |
-| \**lewa* | the great moon; a month | |
-| \**jiyo* | the small moon | |
-| \**tuṛa* | star | |
-| \**guṛu* | night | |
-| \**hapo* | day | |
-| \**hidu-* | go | |
-| \**yaro-* | come | |
-| \**ina-* | lie, be | Also the verb "to be" |
-| \**dema-* | sit | |
-| \**liṇi-* | see | Related to \**lini* "eye" |
-| \**guṇe-* | hear | Also "ear" |
-| \**sadu-* | know | |
-| \**bosa-* | say | |
-| \**ŋala-* | eat | |
-| \**buli-* | drink | |
-| \**goṇa-* | give | |
-| \**nuwaṛ-* | take | |
-| \**sobe-* | die | |
-| \**hama-* | spear | |
-| \**loṛa-* | paddle | |
-| \**yan*, \**cubi* | one, two | |
-| \**pulu* | many | |
+| \**slɨʈ* | person | |
+| \**kosru* | man | |
+| \**hyiɭk* | woman | |
+| \**ɭab* | child | |
+| \**yeʈ* | father | |
+| \**di* | mother | |
+| \**oʂɨ* | sibling | |
+| \**ɭek* | cousin | Any cousin |
+| \**hluɳ-pril* | in-law | "River-across" |
+| \**dɨ* | old man; elder | |
+| \**hims* | the end of a river; the dead | \**hims-ɳa* "the one at the mouth" |
+| \**ãnris* | ghost | One pulled back upstream |
+| \**amuʈ* | soul; breath | |
+| \**ʈʰũbec* | head | |
+| \**grevɨj* | eye | |
+| \**cɨr* | ear | |
+| \**snols* | mouth | |
+| \**blũ* | hand | |
+| \**ɭãʂ* | leg and foot | One word for the whole limb |
+| \**ɨv* | bone | |
+| \**cʰon* | blood; red | |
+| \**seɭt* | heart | |
+| \**hluɳ* | river | |
+| \**buŋs* | bend of a river | The unit of tense |
+| \**ʈɨɳ* | water | |
+| \**yĩbroc* | rain | |
+| \**svoɳk* | sandbank | |
+| \**bãʂ* | river-coloured; green | |
+| \**sbĩʂyac* | dark | |
+| \**maldlo* | light | |
+| \**pɨsrak* | stone | |
+| \**ogoñ* | forest | |
+| \**eris* | tree | |
+| \**srɨms* | leaf | |
+| \**nĩŋvã* | palm | |
+| \**yacʰɨñ* | nut | |
+| \**ŋɨʈiʂ* | honey | |
+| \**gliɭɨb* | bee | |
+| \**skes* | fish | |
+| \**ɖyels* | weir | |
+| \**jyepʰiɭt* | canoe | |
+| \**jiʈ* | bark pot | |
+| \**ɳaš* | fish spear | Also "to spear" |
+| \**vrog* | dog | |
+| \**jank* | crocodile | |
+| \**sliɖ* | forest pig | |
+| \**jrĩmap* | monkey | |
+| \**dac* | bird | |
+| \**byulʈe* | fire | |
+| \**vɨcʰũɳ* | sun | |
+| \**deŋɨʂ* | the great moon; a month | |
+| \**tʰek* | the small moon | |
+| \**scoʈ* | star | |
+| \**ʂyaŋ* | night | |
+| \**ŋĩl* | day | |
+| \**ɳɨñt-* | go | |
+| \**mop-* | come | |
+| \**kog-* | lie, be | Also the verb "to be" |
+| \**ɭol-* | sit | |
+| \**grev-* | see | Related to \**grevɨj* "eye" |
+| \**cɨr-* | hear | Also "ear" |
+| \**dant-* | know | |
+| \**smor-* | say | |
+| \**teɭk-* | eat | |
+| \**sñoms-* | drink | |
+| \**job-* | give | |
+| \**gaɖ-* | take | |
+| \**cañ-* | die | |
+| \**ɳaš-* | spear | |
+| \**ʈuʈ-* | paddle | |
+| \**kir*, \**bem* | one, two | |
+| \**crɨŋs* | many | |
 
-**Loans.** From the farmers of [[langfam-461n-0234e|Family 1]], who came to border the family on the north and west long after the proto broke up, branch 59.3 took a few farming words. Family 1 \**kʰaš* (grain) became *kasu* and \**pʰord* (field) became *poḍa*: the borrowed *rd* fused into a single retroflex *ḍ*, the way native *r* + *d* had already done inside the branch.
+**Loans.** From the farmers of [[langfam-461n-0234e|Family 1]], who came to border the family on the north and west long after the proto broke up, branch 59.3 took a few farming words. Family 1 \**kʰoš* (grain) was taken over whole as *kʰoš*, since the branch had all its sounds, and \**pʰord* (field) became *pʰoɖ*: the borrowed *rd* fused into a single retroflex *ɖ*, the way native *r* + *d* had already done inside the branch.
 
 ### In the daughters
 
 - **Branch 59.1** (about 800,000 speakers, around 15°S 77°E, in the lowest and hottest forest, all foragers) is the most conservative in its tenses. Its southern half, 59.1.2, around 15°S 77°E at about 340 m on the largest rivers, added a third degree in each direction, "three bends", and dropped the near future, so that tomorrow is now spoken of as already "here at this bend".
-- **Branch 59.2** (about 540,000, around 13°S 77°E, in hill forest near 900 m) lives on short streams that run in every direction. There the river frame was stretched to the slope: "upstream" now means "uphill" for space, while the tense suffixes froze as pure tenses. A speaker of 59.2 can say *hidu-ṭal* "I shall go" while walking downhill.
-- **Branch 59.3** (about 380,000, around 13°S 76°E, in forest near 700 m, all foragers) borders Family 1 and Family 50 and took loans from both. It lost the retroflex nasal and lateral, merging them with the plain ones, and turned the old ergative \**-ṛo* into *-ḍo* after nasals.
+- **Branch 59.2** (about 540,000, around 13°S 77°E, in hill forest near 900 m) lives on short streams that run in every direction. There the river frame was stretched to the slope: "upstream" now means "uphill" for space, while the tense suffixes froze as pure tenses. A speaker of 59.2 can say *ɳɨñt-dle* "I shall go" while walking downhill.
+- **Branch 59.3** (about 380,000, around 13°S 76°E, in forest near 700 m, all foragers) borders Family 1 and Family 50 and took loans from both. It lost the retroflex nasal and lateral, merging them with the plain ones, and turned the old ergative \**-se* into *-ce* after nasals. Since *n* and *ɳ* are now one sound there, the curled endings no longer follow from the root and have to be learned word by word.

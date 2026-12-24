@@ -347,12 +347,12 @@ The vocabulary is that of herders on dry grassland and scrub with cold winters. 
 - **Branch 4.2** (about 29 million, on the cold uplands around 32°S 121°E) borders Hittup branch 23.2 and keeps the inverse strongest of all, with herd and wild animals still kept apart. It has also borrowed a relay count for news.
 - **Branches 4.3 and 4.6** (about 21 and 7.8 million) moved north into tropical savanna, around 6°S 134°E and 6°S 95°E, and **Branch 4.4** (about 17 million) into the desert edge around 20°S 114°E. Together they form the northern group. They simplified the heavy codas, so that \**qurt* (cattle) became *kur* (4.3 *kúr*, 4.4 *khur*, 4.6 *kuru*), and merged the uvulars with the velars.
 - **Branch 4.5** (about 16 million, around 45°S 145°E) is the most conservative in the east. It has the largest set of coat terms, more than eighty, and the strictest avoidance register.
-- **Branch 4.7** (about 2.4 million, in the highlands around 23°S 128°E) lives below the [[dalkhe]] isles and took from them a whistled form of speech, used to call herds and talk across valleys.
+- **Branch 4.7** (about 2.4 million, in the highlands around 23°S 128°E) lives below the [[dalkhe]] isles and took from them a whistled form of speech, used to call herds and talk across valleys. It lost its final stops and fricatives, and each left a tone behind: \**qurt* became *qúu*.
 - **Branch 4.10** (about 1,100 speakers, on alpine meadows at about 3,400 metres) is the last group that lives wholly by herding. It still counts animals in fours and sixteens.
 
 ## The branches
 
-Family 4 began to spread about 4,200 years ago, and its branches have had about as long to drift apart as the Semitic languages, or the Turkic languages from the far west to the far north-east. They are plainly related: anyone who knows two of them can see that *'urot*, *xurt*, *kúr*, *khur*, *kuru*, *qort*, *qurt* and *qur'* are all the same word for cattle. Taken over a list of about a hundred basic words, branches in the same group still share three-quarters or more of them as regular cognates, and branches in different groups between about half and two-thirds; 4.1 and 4.6, the most changed, share just under half. But the branches have gone far in different directions. One has tones, one has ejectives, one has vowel harmony, one has turned its voiceless stops into fricatives and one ends every word in a vowel. Four (4.2, 4.4, 4.5 and 4.7) have kept the polysynthetic, verb-final grammar of the proto, while the others have become verb-first, ergative, case-marking or nearly isolating.
+Family 4 began to spread about 4,200 years ago, and its branches have had about as long to drift apart as the Semitic languages, or the Turkic languages from the far west to the far north-east. They are plainly related: anyone who knows two of them can see that *'urot*, *xurt*, *kúr*, *khur*, *kuru*, *qort*, *qurt* and *qúu* are all the same word for cattle. Taken over a list of about a hundred basic words, branches in the same group still share three-quarters or more of them as regular cognates, and branches in different groups between about half and two-thirds; 4.1 and 4.6, the most changed, share just under half. But the branches have gone far in different directions. Two have tones, which 4.3 got from the first consonant of the syllable and 4.7 from the last; one has ejectives, one has vowel harmony, one has turned its voiceless stops into fricatives and one ends every word in a vowel. Four (4.2, 4.4, 4.5 and 4.7) have kept the polysynthetic, verb-final grammar of the proto, while the others have become verb-first, ergative, case-marking or nearly isolating.
 
 The clearest line runs through the inverse. Branches that still border the [[hittup]] (4.2 and 4.4) keep it fully, and 4.2 has made it richer. The eastern forest branches (4.5, 4.7) keep it with fewer ranks. The northern branches, among the grain farmers of Family 12 and the forest peoples of the equator, turned it into object marking (4.3) or a passive (4.6). The western branches lost it most completely: 4.1 kept it only for the gods, and 4.8 turned it into an ergative construction.
 
@@ -385,26 +385,26 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 
 | Meaning | Proto | 4.1 | 4.8 | 4.3 | 4.4 | 4.6 | 4.2 | 4.5 | 4.7 |
 |---|---|---|---|---|---|---|---|---|---|
-| person | \**yalq* | *yala'* | *yalx* | *yal* | *yal* | *yala* | *yal'* | *yaal* | *yal'* |
-| woman | \**nutl* | *nuts* | *nüts* | *nut* | *nulh* | *nudu* | *nutl* | *nutl* | *nuh* |
-| child | \**tseqw* | *tsep* | *tsex* | *tsékw* | *sekhw* | *segwe* | *tseqw* | *tseqw* | *se'* |
-| father | \**taqh* | *tah* | *tah* | *tâ* | *thakh* | *taa* | *taqh* | *taqh* | *tah* |
-| head | \**qump* | *'umop* | *xump* | *kúm* | *khum* | *kumu* | *qomp* | *qump* | *qum'* |
-| eye | \**dilq* | *ɗile'* | *dilx* | *tìl* | *til* | *dili* | *dil'* | *diil* | *dil'* |
-| hand | \**tamq* | *tama'* | *tamx* | *tám* | *tham* | *tama* | *t'am* | *taam* | *tam'* |
-| heart | \**nulhp* | *nusop* | *nüsp* | *nul* | *nulh* | *nulu* | *nulhp* | *nulhp* | *nu'* |
-| sun | \**qhwelt* | *felet* | *hölt* | *wél* | *khwel* | *wele* | *qhwelt* | *qhwelt* | *qhwel'* |
-| water | \**walq* | *wala'* † | *walx* | *wal* † | *wal* | *wala* | *wal'* | *waal* | *wal'* |
-| river | \**gerq* | *gere'* | *gerx* | *kìr* | *ker* | *gere* | *ger'* | *jeer* | *ger'* |
-| stone | \**tekw* | *tep* | *tek* | *tékw* | *thekhw* | *tegwe* | *tekw* | *tekw* | *te'* |
-| fire | \**ruqs* | *ru'os* | *ruxs* | *ruk* | *rukh* | *rugu* † | *roqs* | *ruqs* | *ru'* |
-| cattle | \**qurt* | *'urot* | *xurt* | *kúr* | *khur* | *kuru* | *qort* | *qurt* | *qur'* |
-| dog | \**watl* | *wats* | *wäts* | *wat* | *walh* | *wada* | *watl* | *watl* | *wah* |
-| milk | \**nuqs* | *nu'os* | *nuxs* | *nuk* | *nukh* | *nugu* | *noqs* | *nuqs* | *nu'* |
+| person | \**yalq* | *yala'* | *yalx* | *yal* | *yal* | *yala* | *yal'* | *yaal* | *yán* |
+| woman | \**nutl* | *nuts* | *nüts* | *nut* | *nulh* | *nudu* | *nutl* | *nutl* | *nù* |
+| child | \**tseqw* | *tsep* | *tsex* | *tsékw* | *sekhw* | *segwe* | *tseqw* | *tseqw* | *sé* |
+| father | \**taqh* | *tah* | *tah* | *tâ* | *thakh* | *taa* | *taqh* | *taqh* | *tà* |
+| head | \**qump* | *'umop* | *xump* | *kúm* | *khum* | *kumu* | *qomp* | *qump* | *qúm* |
+| eye | \**dilq* | *ɗile'* | *dilx* | *tìl* | *til* | *dili* | *dil'* | *diil* | *dín* |
+| hand | \**tamq* | *tama'* | *tamx* | *tám* | *tham* | *tama* | *t'am* | *taam* | *tám* |
+| heart | \**nulhp* | *nusop* | *nüsp* | *nul* | *nulh* | *nulu* | *nulhp* | *nulhp* | *nǔ* |
+| sun | \**qhwelt* | *felet* | *hölt* | *wél* | *khwel* | *wele* | *qhwelt* | *qhwelt* | *qhwén* |
+| water | \**walq* | *wala'* † | *walx* | *wal* † | *wal* | *wala* | *wal'* | *waal* | *wán* |
+| river | \**gerq* | *gere'* | *gerx* | *kìr* | *ker* | *gere* | *ger'* | *jeer* | *gée* |
+| stone | \**tekw* | *tep* | *tek* | *tékw* | *thekhw* | *tegwe* | *tekw* | *tekw* | *té* |
+| fire | \**ruqs* | *ru'os* | *ruxs* | *ruk* | *rukh* | *rugu* † | *roqs* | *ruqs* | *rû* |
+| cattle | \**qurt* | *'urot* | *xurt* | *kúr* | *khur* | *kuru* | *qort* | *qurt* | *qúu* |
+| dog | \**watl* | *wats* | *wäts* | *wat* | *walh* | *wada* | *watl* | *watl* | *wà* |
+| milk | \**nuqs* | *nu'os* | *nuxs* | *nuk* | *nukh* | *nugu* | *noqs* | *nuqs* | *nû* |
 | see | \**tseng* | *tseng* | *tseng* | *tséng* | *seng* | *senge* | *tseng* | *tseng* | *seng* |
-| eat | \**hemq* | *heme'* | *hemx* | *hém* | *hem* | *heme* | *hem'* | *heem* | *hem'* |
-| die | \**purq* | *puro'* | *purx* | *púr* | *fur* | *puru* | *p'ur* | *puur* | *pur'* |
-| hoofprint, track | \**ilhq* | *'ise'* | *isx* | *il* | *ilh* | *ili* | *ilh'* | *iilh* | *i'* |
+| eat | \**hemq* | *heme'* | *hemx* | *hém* | *hem* | *heme* | *hem'* | *heem* | *hém* |
+| die | \**purq* | *puro'* | *purx* | *púr* | *fur* | *puru* | *p'ur* | *puur* | *púu* |
+| hoofprint, track | \**ilhq* | *'ise'* | *isx* | *il* | *ilh* | *ili* | *ilh'* | *iilh* | *ǐ* |
 
 † Replaced in everyday speech: 4.1 *nim* (water, from Family 41); 4.3 *tâk* (water, from Family 12); 4.6 *hewa* (fire, from the Upland-west Gulikhē of 9.9).
 
@@ -413,16 +413,16 @@ The main regular correspondences:
 | Proto | 4.1 | 4.8 | 4.3 | 4.4 | 4.6 | 4.2 | 4.5 | 4.7 |
 |---|---|---|---|---|---|---|---|---|
 | \**q* (start of word) | ' | x | k | kh | k | q | q | q |
-| \**q* (end of word) | ' with a vowel before it | x | lost | lost | lost | ', or an ejective at the start of the word | long vowel | ' |
-| \**qh* | h | h | h; at the end, falling tone | kh | h; at the end, long vowel | qh | qh | qh; at the end, h |
+| \**q* (end of word) | ' with a vowel before it | x | lost | lost | lost | ', or an ejective at the start of the word | long vowel | high tone (*á*) |
+| \**qh* | h | h | h; at the end, falling tone | kh | h; at the end, long vowel | qh | qh | qh; at the end, low tone (*à*) |
 | \**kw*, \**gw* | p, ɓ | k, g + rounded vowel | kw (high tone), kw (low tone) | khw, kw | kw, w | kw, gw | kw, gw; *a* > *o* after them | kw, gw |
-| \**p t k* | p t k | p t k | p t k, high tone | f th kh | p t k; b d g between vowels | p t k; ejective if the root ended in \**q* | p t k; *k* > *ch* before *e, i* | p t k; ' at the end of a syllable |
-| \**b d g* | ɓ ɗ g | b d g | p t k, low tone | p t k | b d g | b d g | b d g; *g* > *j* before *e, i* | b d g; ' at the end of a syllable |
-| \**lh* | s | s (front vowels) | l, high tone | lh | l | lh | lh | lh; h at the end of a syllable |
+| \**p t k* | p t k | p t k | p t k, high tone | f th kh | p t k; b d g between vowels | p t k; ejective if the root ended in \**q* | p t k; *k* > *ch* before *e, i* | p t k; high tone at the end of a syllable |
+| \**b d g* | ɓ ɗ g | b d g | p t k, low tone | p t k | b d g | b d g | b d g; *g* > *j* before *e, i* | b d g; high tone at the end of a syllable |
+| \**lh* | s | s (front vowels) | l, high tone | lh | l | lh | lh | lh; low tone at the end of a syllable |
 | \**tl* | ts | ts (front vowels) | t | lh | t | tl | tl | lh |
-| \**sh* | s | s (front vowels) | ṣ | sh | s | sh | sh | sh; h at the end of a syllable |
+| \**sh* | s | s (front vowels) | ṣ | sh | s | sh | sh | sh; low tone at the end of a syllable |
 | \**ts* | ts | ts | ts | s | s | ts | ts | s |
-| Final cluster, \**qurt* | broken up: *'urot* | kept: *xurt* | first consonant: *kúr* | first consonant: *khur* | first consonant + echo vowel: *kuru* | kept: *qort* | kept: *qurt* | sonorant + ': *qur'* |
+| Final cluster, \**qurt* | broken up: *'urot* | kept: *xurt* | first consonant: *kúr* | first consonant: *khur* | first consonant + echo vowel: *kuru* | kept: *qort* | kept: *qurt* | tone on the vowel, *r* lost with length: *qúu* |
 
 ### Branch 4.1
 
@@ -464,7 +464,7 @@ The result has open and simple closed syllables only, five vowels, no uvulars an
 **New words.** Words for crops and the warm coast came from Family 41: *ɗap* (yam, \**dàp*), *sukam* (taro, \**sùkam*), *pil* (palm, \**kwil*, with its *kw* made *p* like native ones), *ɓun* (rain, \**'bun*) and *nim* (water, \**nim*). *Nim* is now the everyday word, and the inherited *wala'* means only water given to the gods. The oil-tree is *wara*, from Family 6 \**wą́ra*. The Family 41 word \**lil* (praise) survives as *lil*, a word used only in curses. Words went the other way too: Branch 6.1 of [[langfam-392s-0811e|Family 6]] took *kúru* (cattle) from early Proto-4.1 \**qurt*, before its *q* became a glottal stop.
 
 **Speech and use.**
-- **Anti-praise.** The custom came from Family 41. Nobody praises crops, children or herds, least of all their own: one's own go in the barren class (*se-tsep*, "my poor child"), and praise of another's is given with the trace ending and the barren prefix, as in the fourth example above. A Family 41 blessing mood, *ɗa-* (from \**'da-*), is the only safe way to wish growth on anything.
+- **Anti-praise.** The class came from Family 41, but the custom is 4.1's own. Nobody praises crops, children or herds, least of all their own: one's own go in the barren class (*se-tsep*, "my poor child"), and praise of another's is given with the trace ending and the barren prefix, as in the fourth example above. A Family 41 blessing mood, *ɗa-* (from \**'da-*), is the only safe way to wish growth on anything.
 - **Fixed directions.** *'Erek* (upwind) and *sapas* (downwind) no longer follow the wind. They mean west and east.
 - **Avoidance became politeness.** The mother-in-law register shrank to the wife's mother alone, and its words spread into polite speech: *'uso'* (take in) is now the courteous word for "eat" to any guest.
 
@@ -679,30 +679,46 @@ Branch 4.5 is the most conservative branch in the east. It keeps the heavy codas
 
 *About 2.4 million; almost all in 4.7.1, around 20°S 128°E, in highland broadleaf forest about 1,200 metres up, below the [[dalkhe]] isles, with a small group (4.7.2) on cold steppe around 27°S 130°E; Proto-4.7 spoken about 2,600 years ago; terrace farmers, with some herding.*
 
-Branch 4.7 climbed into the wet highlands below the sky-meadow isles of the Dalkhē of [[langfam-262s-1261e|Family 47]], and lives beside the [[watsipik]] and Dalkhē Branch 47.3. From the Dalkhē it took a whistled form of speech, used to call herds and to talk across valleys.
+Branch 4.7 climbed into the wet highlands below the sky-meadow isles of the Dalkhē of [[langfam-262s-1261e|Family 47]], and lives beside the [[watsipik]] and Dalkhē Branch 47.3. From the Dalkhē it took a whistled form of speech, used to call herds and to talk across valleys. It has also become a tonal language like theirs, though its tones are its own: they are what is left of the heavy word endings of the proto.
 
 **Sound changes.** After the shared Central changes C1–C3 (see Branch 4.2):
 1. \**ts* lost its stop and became *s*; \**tl* became *lh*.
-2. Every stop at the end of a syllable became a glottal stop: \**qurt* > *qur'*, \**tamq* > *tam'*.
-3. Every fricative at the end of a syllable became *h*: \**tlush* (rain) > *lhuh*.
-4. An *h* next to a glottal stop was lost, and two glottal stops became one: \**hesk* (breath) > *he'*.
+2. Every stop at the end of a syllable became a glottal stop. At this stage \**qurt* was \**qur'* and \**tamq* was \**tam'*.
+3. Every fricative at the end of a syllable became *h*: \**tlush* (rain) was \**lhuh*, and \**hesk* (breath) was \**heh'*.
+4. **Tones from lost endings.** The glottal stop and the *h* had long changed the pitch of the vowel before them. When they were lost, the pitch stayed behind as a tone. Vietnamese got several of its tones in the same way.
+5. *l* at the end of a syllable became *n*: \**walq* > *wán*. *r* there was lost and lengthened the vowel: \**qurt* > *qúu*.
 
-Syllables now end only in a vowel, a sonorant, *h* or a glottal stop. This suits the whistle: a glottal stop is a clean break in the note, and *h* a breathy fade.
+| Old ending | Stage 3 | Tone | Example |
+|---|---|---|---|
+| none, or a sonorant | (nothing) | mid, unmarked | \**tseng* > *seng* (see) |
+| stop | ' | high, *á* | \**tseqw* > *sé* (child) |
+| fricative | h | low, *à* | \**nutl* > *nù* (woman) |
+| fricative + stop | h' | rising, *ǎ* | \**nulhp* > *nǔ* (heart) |
+| stop + fricative | 'h | falling, *â* | \**nuqs* > *nû* (milk) |
+
+The rising and falling tones follow the order of the two lost sounds: *h* pulled the pitch down and the glottal stop pushed it up. So *nù*, *nǔ* and *nû* (woman, heart, milk) differ in nothing but tone.
+
+**Sounds.** The syllable has been turned inside out. The proto had a plain vowel and up to two consonants after it. 4.7 has five tones, and after the vowel only *m, n, ng* or *w* may stand. A vowel may be long, always from a lost *r*. At the start of the word nearly everything is kept, with the uvulars *q, qw, qh, qhw* and the lateral *lh*. The vowels are still *i, e, a, u*.
+
+**Words that fell together.** Most words are now one short syllable, and some pairs became the same. A noun and a verb can share a form without trouble, since a verb always carries its endings or prefixes: *lhú* is both "pasture" and "drink", *díi* both "pen" and "know", *gén* both "younger sibling" and "take". Other words were made longer to keep them apart. "Mother's brother" is *nén-qǎ* (mother-uncle), since plain *qǎ* is also "raid". "Spouse" is *yán-lhúu* (person-spouse), beside *lhúu* (foot), and "grass" is *qhwà-púu* (grassland-grass), beside *púu* (die).
 
 **Grammar.**
-- **One rank for animals.** As in 4.5, herd and wild animals share one rank. The inverse is otherwise kept.
+- **One rank for animals.** As in 4.5, herd and wild animals share one rank. The inverse is otherwise kept, and so are all the rank prefixes. They ended in a vowel or *n*, so they lost nothing and have no tone of their own.
+- **Endings worn down to tones.** The endings suffered most. Completed \**-ek* is now *-é*, trace \**-ilhq* is *-ǐ* and hearsay \**-ast* is *-ǎ*. After a root with a mid or low tone, *-é* is not even a syllable: only its high pitch is left, and it makes the root's tone rise. So *seng* is "sees" and *sěng* "saw", *qam* "hears" and *qǎm* "heard", *lhà* "kills" and *lhǎ* "killed". Any other root keeps the full ending: *qhám-é* (drove).
+- **Harmony almost gone.** Sibilant harmony needs a sibilant in the ending, and the hearsay ending has lost its own. Only the "you and I" prefixes still copy the root: *si-seng* (you and I see), but *shi-shín* (you and I follow the tracks).
 - **Duet answers.** The Dalkhē finish one another's clauses, a habit they took from the Watsipik. 4.7 took the habit from them. A speaker may leave a verb without its aspect and evidential, and the listener completes it, with the endings fused into a separate word. The answer confirms, and also says how the listener knows. A verb left open is a question; a listener who will not finish it is refusing to vouch for it.
 
 | 4.7 | Gloss | Translation |
 |---|---|---|
-| *Qa-qur'-qham'-e'.* | 1-cattle-drive-PFV | I drove the cattle. |
-| A: *Yen-mun-gel'?* B: *Eki'.* | A: PERSON.AUG-ANIMAL.AUG-take B: PFV.TRACE | A: People took the animals? B: (They) did, by the tracks. |
+| *Qa-qúu-qhám-é.* | 1-cattle-drive-PFV | I drove the cattle. |
+| *Lha-qa-seng.* / *Lha-qa-sěng.* | GOD-1-see / GOD-1-see\PFV | The god sees me. / The god saw me. |
+| A: *Yen-mun-gén?* B: *Ekǐ.* | A: PERSON.AUG-ANIMAL.AUG-take B: PFV.TRACE | A: People took the animals? B: (They) did, by the tracks. |
 
-The answer *eki'* is the regular 4.7 form of the fused endings \**-ek-ilhq*.
+The answer *ekǐ* is the regular 4.7 form of the fused endings \**-ek-ilhq*. Its *k* was never at the end of a syllable, so it keeps the consonant that the ending *-é* has lost.
 
-**The whistled form.** The Dalkhē whistle the tones of their language. Family 4 has no tones, so 4.7 whistles its **vowels** instead, as the Silbo of the Canary Islands does on Earth: *i* is the highest note, then *e*, then *a*, and *u* the lowest. A glottal stop breaks the note, *h* lets it fade, and sonorants slide into it. It carries several kilometres across a valley.
+**The whistled form.** The Dalkhē whistle the tones of their language. When 4.7 learnt to whistle from them it had no tones, so it whistled its **vowels** instead, as the Silbo of the Canary Islands does on Earth: *i* was the highest note, then *e*, then *a*, and *u* the lowest. A glottal stop broke the note and *h* let it fade. As those two sounds turned into tones the whistle turned with them, and today it follows the five tones, as the whistled speech of the Hmong does on Earth. The oldest herd calls are still whistled by vowel, and nobody can now say what words they were. Because many words share a tone, whistlers speak in longer, fixed phrases: one does not whistle *wán* (water) but "water that runs in the river". The whistle carries several kilometres across a valley.
 
-**New words.** From the Dalkhē: *tali*, the duet answer, from \**taalí-* (answer, close a duet); *wilu* (sky-meadow isle, \**wíílu*); *sawu* (a hardy grain, \**sàwu*); *mungu* (a long-haired herd animal, \**muŋú*); and *pipi* (to whistle, \**fíifi-*, its *f* heard as *p*). Loans also went the other way: Branch 12.5 of [[langfam-366s-1352e|Family 12]], 4.7's eastern neighbour, took *kúr* (cattle) from early 4.7 \**qurt*, before its final *t* became a glottal stop, together with 4.7's herd calls and the idea of ranking the participants of a verb, which it rebuilt as a direct–inverse system of its own.
+**New words.** From the Dalkhē, with their tones: *talí*, the duet answer, from \**taalí-* (answer, close a duet); *wílu* (sky-meadow isle, \**wíílu*); *sàwu* (a hardy grain, \**sàwu*); *mungú* (a long-haired herd animal, \**muŋú*); and *pípi* (to whistle, \**fíifi-*, its *f* heard as *p*). These are among the few words of two syllables. Loans also went the other way: Branch 12.5 of [[langfam-366s-1352e|Family 12]], 4.7's eastern neighbour, took *kúr* (cattle) from early 4.7 \**qurt*, before its last consonants were lost, together with 4.7's herd calls and the idea of ranking the participants of a verb, which it rebuilt as a direct–inverse system of its own.
 
 **Speech and use.**
 - **The whistle loophole.** A son-in-law may not speak to his wife's mother, but a whistle is not speech. In 4.7 much of the talk between in-laws goes by whistle, from the far side of a field.
@@ -713,36 +729,41 @@ The answer *eki'* is the regular 4.7 form of the fused endings \**-ek-ilhq*.
 
 | Proto | 4.7 | Meaning |
 |---|---|---|
-| \**yalq* | *yal'* | person |
-| \**nutl* | *nuh* | woman |
-| \**tseqw* | *se'* | child |
-| \**qalhk* | *qa'* | mother's brother |
-| \**qump* | *qum'* | head |
-| \**tamq* | *tam'* | hand |
-| \**nulhp* | *nu'* | heart |
-| \**hesk* | *he'* | breath |
-| \**qhist* | *qhi'* | bone |
-| \**tlurk* | *lhur'* | foot |
-| \**tlush* | *lhuh* | rain |
-| \**qhast* | *qha'* | sky |
-| \**walq* | *wal'* | water |
-| \**gerq* | *ger'* | river |
-| \**qurt* | *qur'* | cattle, a cow |
-| \**nuqs* | *nu'* | milk; to milk |
-| \**tsupt* | *su'* | calf |
-| \**ilhq* | *i'* | hoofprint, track |
-| \**tlup* | *lhu'* | drink |
-| \**ust* | *u'* | give |
-| \**kat* | *ka'* | be |
+| \**yalq* | *yán* | person |
+| \**nutl* | *nù* | woman |
+| \**nulhp* | *nǔ* | heart |
+| \**nuqs* | *nû* | milk; to milk |
+| \**tseqw* | *sé* | child |
+| \**qalhk* | *qǎ* | mother's brother (everyday *nén-qǎ*) |
+| \**qump* | *qúm* | head |
+| \**tamq* | *tám* | hand |
+| \**hesk* | *hě* | breath |
+| \**qhist* | *qhǐ* | bone |
+| \**tlurk* | *lhúu* | foot |
+| \**lhurq* | *lhúu* | spouse (everyday *yán-lhúu*) |
+| \**tlush* | *lhù* | rain |
+| \**qhast* | *qhǎ* | sky |
+| \**walq* | *wán* | water |
+| \**watl* | *wà* | dog |
+| \**gerq* | *gée* | river |
+| \**qurt* | *qúu* | cattle, a cow |
+| \**tsupt* | *sú* | calf |
+| \**purt* | *púu* | grass (everyday *qhwà-púu*) |
+| \**ilhq* | *ǐ* | hoofprint, track |
+| \**tlup* | *lhú* | drink |
+| \**ust* | *ǔ* | give |
+| \**kat* | *ká* | be |
 | \**tseng* | *seng* | see |
 | \**qam* | *qam* | hear |
-| \**angk* | *ang'* | sing |
+| \**tlaqh* | *lhà* | kill |
+| \**purq* | *púu* | die |
+| \**angk* | *áng* | sing |
 
 ### Branch 4.3
 
 *About 21 million; centred around 6°S 134°E, from 20°S almost to the equator; tropical savanna, thornscrub and dry forest; Proto-4.3 spoken about 3,200 years ago; farmers of millet, tubers and beans, with irrigated valleys.*
 
-Branch 4.3 went north into the savanna, among the farmers of [[langfam-366s-1352e|Family 12]] (branches 12.2 to the west and 12.6 to the east) and near Hittup Branch 23.1. It became the tonal branch of the family, and much of its grammar was remade on Family 12's model.
+Branch 4.3 went north into the savanna, among the farmers of [[langfam-366s-1352e|Family 12]] (branches 12.2 to the west and 12.6 to the east) and near Hittup Branch 23.1. It became one of the family's two tonal branches (the other is 4.7), and much of its grammar was remade on Family 12's model.
 
 **Sound changes.** After the shared Northern changes:
 - N1. The uvulars merged with the velars: \**q* > *k*, \**qh* > *x*, \**qw* > *kw*.
@@ -933,7 +954,7 @@ The herders lent cattle and dairy words to most of the farmers they met, and the
 | [[langfam-392s-0811e|Family 6]], Southeastern group (6.1 and its sisters) | cattle | early Western \**qurt* | \**kúru*, 6.1 *kúro* | About 3,800–3,900 years ago, before *q* became a glottal stop in 4.1; the cluster broken up to fit the CV syllable |
 | [[langfam-392s-0811e|Family 6]], 6.1 | calf; milk | \**tsupt*; \**nuqs* | Proto-6.1 \**tsúpu*, \**núku* | Same layer as *kúru* |
 | [[langfam-366s-1352e|Family 12]], 12.1 | cattle; to milk; a herd counted as wealth | early Central \**qurt*, \**nuqs*, \**damb* (4.5 *qurt*, *nuqs*, *damb*) | *kûr*, *nûk*, *dâm* | About 4,000 years ago; uvular heard as *k*, codas cut. *Damb* is the avoidance word for cattle |
-| [[langfam-366s-1352e|Family 12]], 12.5 | cattle; herd calls | early 4.7 \**qurt* (4.7 *qur'*) | *kúr* | Before 4.7's final *t* became a glottal stop |
+| [[langfam-366s-1352e|Family 12]], 12.5 | cattle; herd calls | early 4.7 \**qurt* (4.7 *qúu*) | *kúr* | Before 4.7 lost its final *t* and *r* |
 | [[langfam-366s-1352e|Family 12]], 12.6 | cattle | 4.3 *kúr* | *kur¹* | 4.3 had already lost its uvular and final *t*; the high tone was kept |
 | [[langfam-146s-1321e|Family 23]], 23.2 | summer pasture (now "grass"); open winter steppe; hoarfrost | 4.2 *lhukt*, *qhwalh*, *ts'ir* (\**tsirq*) | *hlugda*, *gwahla*, *siira* | Over the last 3,000 years; *lh* heard as *hl*, *sh* as *s* |
 | [[langfam-146s-1321e|Family 23]], 23.2 | the trace evidential | 4.2 *-ilh'* (\**-ilhq*) | *-ihla* | In return 4.2 took the relay count from 23.2 |
@@ -943,7 +964,7 @@ The herders lent cattle and dairy words to most of the farmers they met, and the
 
 Features shared with neighbours:
 - **The ranking of beings.** Branch 12.5 of [[langfam-366s-1352e|Family 12]] took from 4.7 the idea of ranking the participants of a verb and built a direct–inverse system of its own. Bilingual 23.2 speakers took Family 4's single rank for all speaking people, so speaker and hearer no longer outrank each other there.
-- **Register tones.** 4.3 and 12.6 went through the same register split side by side, an areal change.
+- **Tones.** 4.3 and 12.6 went through the same register split side by side, an areal change. The tones of 4.7 have another source, lost final consonants, but they grew among people who already whistled with the tonal [[dalkhe]].
 - **Whistled speech.** 4.7, 12.4 and 12.5 all whistle, each having learnt it from the Dalkhē above them.
 - **The god-marked verb.** The inverse that 4.1 keeps only for the gods and the god-marking prefix *ī-* of 6.4 in [[langfam-392s-0811e|Family 6]] probably grew together.
-- **Language shift.** Most of Family 41's old speakers shifted to 4.1 about 3,300 years ago, and the substrate gave 4.1 its implosives, its verb-first order, its barren class and the anti-praise custom.
+- **Language shift.** Most of Family 41's old speakers shifted to 4.1 about 3,300 years ago, and the substrate gave 4.1 its implosives, its verb-first order, and its barren class, on which 4.1 built its anti-praise custom.

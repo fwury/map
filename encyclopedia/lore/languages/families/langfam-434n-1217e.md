@@ -291,7 +291,7 @@ Body parts and kin terms are cited with a hyphen, since they always take a posse
 
 ## The branches
 
-Family 18 is nearly 8,000 years old, about as old as Indo-European is thought to be on Earth and close to some estimates for Afroasiatic, and its branches have drifted as far apart. They run from the taiga at 59°N to the equatorial forest at 2°S. One keeps the voiceless nasals and one has replaced them with prenasalised stops; one has lost its plural pronouns and rebuilt them, and one has lost the pitch accent entirely; two have taken another family's numerals. Even so, a short sentence can still show the kinship between 18.1 and 18.2: *Pára hnómene kawaba* against *Pára ntómene kawapa*. The family shows itself in regular correspondences, in the pronouns (\**na*, \**ko*, \**je* survive almost everywhere), in the switch-reference markers, which every branch keeps in some form, and in the body count. The branch proto-languages (4,200 to 5,600 years old) share about half of a basic word list; today's languages from distant branches share about 20–35 %.
+Family 18 is nearly 8,000 years old, about as old as Indo-European is thought to be on Earth and close to some estimates for Afroasiatic, and its branches have drifted as far apart. They run from the taiga at 59°N to the equatorial forest at 2°S. One keeps the voiceless nasals and one has replaced them with prenasalised stops; one has lost its plural pronouns and rebuilt them, one has lost its weak vowels and speaks some words with no vowel at all, and one has lost the pitch accent entirely; two have taken another family's numerals. Even so, a short sentence can still show the kinship between 18.1 and 18.2: *Pára hnómene kawaba* against *Pára ntómene kawapa*. The family shows itself in regular correspondences, in the pronouns (\**na*, \**ko*, \**je* survive almost everywhere), in the switch-reference markers, which every branch keeps in some form, and in the body count. The branch proto-languages (4,200 to 5,600 years old) share about half of a basic word list; today's languages from distant branches share about 20–35 %.
 
 **Subgrouping.** The **southern** branches (18.2, 18.3 and the relics 18.8 and 18.9, which lie near 18.3) share one change: the voiceless nasals were first breathed after the voice, as \**mh*, \**nh*, \**ngh*, which 18.3 later simplified to plain *m*, *n*, *ng* and 18.2 hardened to *mp*, *nt*, *nk*. They went south along the coast, away from the homeland. The **northern** branches stayed in the temperate and cold lands; they keep the voiceless nasals, or (in 18.4 and 18.10) turned them into *h*, which the south never did. The western herders, 18.5 and 18.6, share the Family 7 numerals. 18.7, on the wet coast mountains at 31°N 107°E, fits neither group well. 18.11, with about 15 speakers, is too poorly known to place.
 
@@ -322,26 +322,26 @@ A dagger (†) marks a word the branch replaced.
 | man | \**pára* | *pára* | *pára* | *pára* |
 | woman | \**kúsi* | *kúsi* | *ngáha* † | *kúshi* |
 | healer | \**dúre* | *dúre* | *dúre* | *dúre* |
-| spirit | \**hmýro* | *hmýro* | *mpíro* | *mýro* |
-| breath | \**hmy* | *hmy* | *mpi* | *my* |
-| head | \**-tsuku* | *-sugu* | *-suʔu* | *-móngo* † |
-| hand | \**-tanu* | *-tanu* | *-tanu* | *-tanu* |
-| foot | \**-hmeru* | *-hmeru* | *-mperu* | *-meru* |
+| spirit | \**hmýro* | *hmýro* | *mpʲíro* | *mýro* |
+| breath | \**hmy* | *hmy* | *m̩pʲ* | *my* |
+| head | \**-tsuku* | *-sugu* | *-sk* | *-móngo* † |
+| hand | \**-tanu* | *-tanu* | *-tan* | *-tanu* |
+| foot | \**-hmeru* | *-hmeru* | *-mper* | *-meru* |
 | forest | \**hnasa* | *hnasa* | *ntaha* | *nasa* |
-| tree | \**ruki* | *rugi* | *ruʔi* | *ruki* |
+| tree | \**ruki* | *rugi* | *r̩kʲ* | *ruki* |
 | stone | \**kwéro* | *kwéro* | *kwéro* | *péro* |
 | rain | \**sako* | *sago* | *haʔo* | *sako* |
 | millet | \**sáko* | *ságo* | *háʔo* | *sáko* |
 | grain | \**pakúr* | *pagúr* | *paʔú* | *pakúr* |
-| year | \**pátsu* | *pásu* | *pásu* | *páchu* |
+| year | \**pátsu* | *pásu* | *pás* | *páchu* |
 | field | \**hnóme* | *hnóme* | *ntóme* | *nóme* |
 | clay pot | \**hmóka* | *hmóga* | *mpóʔa* | *móka* |
-| pig | \**hmangu* | *hmangu* | *mpangu* | *mangu* |
-| house | \**jumo* | *jumo* | *jumo* | *zumo* |
-| eat | \**hmaku-* | *hmagu-* | *mpaʔu-* | *maku-* |
+| pig | \**hmangu* | *hmangu* | *mpang* | *mangu* |
+| house | \**jumo* | *jumo* | *imo* | *zumo* |
+| eat | \**hmaku-* | *hmagu-* | *mpak-* | *maku-* |
 | sit | \**hmanga-* | *hmanga-* | *mpanga-* | *manga-* |
 | die | \**tsúja-* | *súja-* | *súja-* | *chúza-* |
-| sleep | \**nógu-* | *nóghu-* | *nógu-* | *nógu-* |
+| sleep | \**nógu-* | *nóghu-* | *nóg-* | *nógu-* |
 | we | \**nar* | *nar* | *nantéwo* † | *nar* |
 
 Replacements: in 18.2 "woman" is the old word for mother, *ngáha* (\**-ngása*), and "we" was rebuilt as *nantéwo* "I-people" after \**nar* became *na* (see *Branch 18.2*). In 18.3 the crown of the head, where spirits enter, gave the ordinary word for head.
@@ -351,14 +351,15 @@ Replacements: in 18.2 "woman" is the old word for mother, *ngáha* (\**-ngása*)
 | Proto-18 | 18.1 | 18.2 | 18.3 |
 |---|---|---|---|
 | \**hm*, \**hn*, \**hng* | *hm*, *hn*, *hng* | *mp*, *nt*, *nk* | *m*, *n*, *ng* |
-| \**p*, \**t*, \**k* between vowels | *b*, *d*, *g* | *p*, *t*, *ʔ* | *p*, *t*, *k* |
+| \**p*, \**t*, \**k* between vowels | *b*, *d*, *g* | *p*, *t*, *ʔ* (*k* where the vowel after it was lost) | *p*, *t*, *k* |
 | \**b*, \**d*, \**g* between vowels | *v*, *r*, *gh* | *b*, *d*, *g* | *b*, *d*, *g* |
 | \**kw* | *kw* | *kw* | *p* |
 | \**ts* | *s* | *s* | *ch* |
 | \**s* | *s* | *h* | *s*; *sh* before *i*, *y* |
 | \**j* | *j* | *j* | *z* |
 | \**l* | *l* | *r* | *l* |
-| \**y* | *y* | *i* | *y* |
+| \**y* | *y* | *i*, with the consonant before it palatalised; lost if unaccented | *y* |
+| \**i*, \**u* without the accent | *i*, *u* | lost; \**i* leaves the consonant before it palatalised | *i*, *u* |
 | final \**r* | *r* | lost | *r* |
 
 ### Branch 18.1
@@ -426,30 +427,39 @@ The voiceless nasals are untouched, and so is the accent: *sago* "rain" and *sá
 18.2 went farthest: from cool uplands to the equatorial forest, among the island highland peoples of Family 99 and the coast people of Family 189 (Nahkhē 2). It is the family's most changed branch, in sound and in grammar.
 
 **Sound changes.**
-1. The voiceless nasals become a nasal followed by a voiceless stop, also at the start of a word: \**hm* > *mp*, \**hn* > *nt*, \**hng* > *nk*: \**hmóka* > *mpóka* (clay pot), \**hnéwo* > *ntéwo* (person). Such prenasalised stops are common in New Guinea.
+1. The voiceless nasals become a nasal followed by a voiceless stop, also at the start of a word: \**hm* > *mp*, \**hn* > *nt*, \**hng* > *nk*: \**hmóka* > *mpóʔa* (clay pot, with rule 10), \**hnéwo* > *ntéwo* (person). Such prenasalised stops are common in New Guinea.
 2. \**s* becomes *h*: \**sángo* > *hángo* (ghost), \**hnasa* > *ntaha* (forest).
-3. \**ts* loses its stop and fills the gap as *s*, a chain shift: \**pátsu* > *pásu* (year).
-4. The central vowel \**y* merges with *i*: \**hmy* > *mpi* (breath), \**hmýro* > *mpíro* (spirit).
-5. \**l* merges with *r*, leaving one liquid; it shows mostly in loans.
-6. A final \**r* is lost: \**pakúr* > *paʔú* (grain, after rule 7).
-7. \**k* between vowels becomes a glottal stop, written *ʔ*: \**sáko* > *háʔo* (millet), \**ruki* > *ruʔi* (tree), \**hmóka* > *mpóʔa*.
+3. \**ts* loses its stop and fills the gap as *s*, a chain shift: \**tsúja-* > *súja-* (die).
+4. \**l* merges with *r*, leaving one liquid; it shows mostly in loans.
+5. A final \**r* is lost: \**pakúr* > *paʔú* (grain, after rule 10).
+6. A consonant before \**i* or \**y* is palatalised, that is, said with the tongue raised towards the *y* of *yes*, and written with *ʲ*. The central vowel \**y* then merges with *i*: \**hmýro* > *mpʲíro* (spirit), \**týwo* > *tʲíwo* (green-blue).
+7. The weak vowels fall. Every *i* and *u* that does not carry the accent is lost, wherever it stands: \**pátsu* > *pás* (year), \**kusa-* > *kha-* (reap), \**hmangu* > *mpang* (pig). An *i* leaves its mark on the consonant before it: \**kúsi* > *kúhʲ* (woman), \**hmyra-* > *mpʲra-* (dance). The Slavic languages lost their two shortest vowels in much the same way, and Russian got its palatalised consonants from it.
+8. *j* or *w* left with no vowel beside it becomes *i* or *u*: \**jumo* > *imo* (house).
+9. A nasal or *r* left with no vowel beside it becomes syllabic, written with a stroke below: \**ruki* > *r̩kʲ* (tree), \**hmy* > *m̩pʲ* (breath), \**nóguhmo* > *nógm̩po* (slept, in a story).
+10. *k* still standing between vowels becomes a glottal stop, written *ʔ*: \**sáko* > *háʔo* (millet). Where the next vowel had gone, *k* stays: \**hmaku-* > *mpak-* (eat).
 
-The pitch accent survives, and still tells *haʔo* "rain" from *háʔo* "millet".
+**Sounds.** Accented *í* and *ú* survive, so 18.2 still has five vowels, but in syllables without the accent only *a*, *e* and *o* are found, apart from the new *i* and *u* of rule 8. Most consonants come in pairs, plain and palatalised: *t* and *tʲ*, *k* and *kʲ*, *r* and *rʲ*, *h* and *hʲ* (the *ch* of German *ich*). In *húrto* "drinks" and *tárʲto* "knows" only the second has the palatalised *r*, because only the second once had an *i* there. Words may begin or end in clusters (*mpʲra-*, *bngo-* "return home", *sʲwa* "oak", *jempro* "five"), and *m*, *n* and *r* can be the heart of a syllable, as *r* is in Czech. A few common words have no vowel at all: *r̩kʲ* "tree" and *m̩pʲ* "breath".
+
+The pitch accent survives, and still tells *haʔo* "rain" from *háʔo* "millet". Since it saved the vowel it stood on, every word that had an accent has kept that vowel.
 
 **Grammar.**
-- **Counting to 47.** As the family article records, the body count runs on down the hips and legs. From the right little finger (27) the counter goes to the right hip (28, *jeʔúme* "the bone"), down to the knee (32, *jengúru*, a word from Family 99) and to the little toe (37, *jemperu-wu* "the little finger of the foot"), and back up the left leg with *si* "the other": 47 is *si jeʔúme*, the other hip. "One body" (*ntéwo*) is now 48.
-- **Trance.** The possession marker, now *-mpi*, spread to the trances of healers, as the family article says. A healer who goes into trance tells it with *-mpi* on their own verbs, and while in trance speaks with the story past *-mpo*, as if telling an old tale: the voice belongs to whatever moves the body, and it speaks from long ago.
-- **Number lost and rebuilt.** Rule 6 merged \**nar* "we" with \**na* "I", \**kor* with \**ko* and \**jer* with \**je*, and the final verb's plural endings likewise. The plural pronouns were rebuilt with *ntéwo* "person": *nantéwo* "we", *kontéwo* "you all", *jentéwo* "they". The final verb no longer shows number.
+- **Counting to 47.** As the family article records, the body count runs on down the hips and legs. From the right little finger (27) the counter goes to the right hip (28, *jeʔúme* "the bone"), down to the knee (32, *jengúru*, a word from Family 99) and to the little toe (37, *jemperu*, from \**jehmeru-wu* "the little finger of the foot"; the foot itself is now *jemper*), and back up the left leg with *sʲ* "the other": 47 is *sʲ jeʔúme*, the other hip. "One body" (*ntéwo*) is now 48. The first 27 points are the same as in the count of [[langfam-074s-1366e|Family 112]], the forest people of the mountains to the south: the two peoples met along the trade paths and taught each other the points by touching them, and each keeps its own names for them.
+- **Trance.** The possession marker, now *-mpʲ*, spread to the trances of healers, as the family article says. A healer who goes into trance tells it with *-mpʲ* on their own verbs, and while in trance speaks with the story past *-mpo*, as if telling an old tale: the voice belongs to whatever moves the body, and it speaks from long ago.
+- **Number lost and rebuilt.** Rule 5 merged \**nar* "we" with \**na* "I", \**kor* with \**ko* and \**jer* with \**je*, and the final verb's plural endings likewise. The plural pronouns were rebuilt with *ntéwo* "person": *nantéwo* "we", *kontéwo* "you all", *jentéwo* "they". The final verb no longer shows number.
+- **Endings of one consonant.** The past \**-ri* is now only *-rʲ*, a syllable of its own after a consonant: *rogarʲ* "said", but *nógr̩ʲ* "slept". The marker \**-sy* "meanwhile" is *-hʲ*. The genitive \**-ju* is *-j* after a vowel and *-i* after a consonant: *ntómej* "of the field", *mpangi* "of the pig". The instrumental *-mpe* and the story past *-mpo* give the stem before them a syllabic *m* if it ends in a consonant: *mpangm̩pe* "with a pig", *mpakm̩po* "ate, in a story".
+- **Two shapes of "you".** The ending \**-ko* follows rule 10, so it is *-ʔo* after a vowel and *-ko* after a consonant: *súmatoʔo* "you are running", *súmarʲko* "you ran". Many speakers now hear the *k* itself as a sign of the past.
+- **Heads that need an owner.** Some body-part words have become too short to say alone. "Head" is *-sk*, heard only in *nask* "my head", *kosk* "your head", *jesk* "his or her head". The old rule that a body part must have an owner is now also a rule of the mouth.
 
 | Proto-18.2 | Gloss | Translation |
 |---|---|---|
-| *Na háʔo ntómene béhurina.* | I millet field-LOC sow-PST-1SG | I sowed millet in the field. |
-| *Dúre mpangampi, mpirampi, rogari.* | healer sit-SB dance-SB say-PST | The healer sat; a spirit moved the body and it danced; then the healer, back again, spoke. |
+| *Na háʔo ntómene béhr̩ʲna.* | I millet field-LOC sow-PST-1SG | I sowed millet in the field. |
+| *Dúre mpangampʲ, mpʲrampʲ, rogarʲ.* | healer sit-SB dance-SB say-PST | The healer sat; a spirit moved the body and it danced; then the healer, back again, spoke. |
 
-**New words.** The crops of the equator came from the peoples 18.2 settled among: *kaipa* "taro" and *wanda* "yam" from the island highland relics (Family 99), and fruit-tree names from the same source. Old words shifted: *ntiwo* (\**hnywo* "snow") now means "hail" and "white"; *háʔo* "millet" kept its name but became a minor crop; *ruʔi-mpi* "tree-breath" is the mist that rises from the forest after rain.
+**New words.** The crops of the equator came from the peoples 18.2 settled among: *kaipa* "taro" and *wanda* "yam" from the island highland relics (Family 99), and fruit-tree names from the same source. Old words shifted: *ntʲwo* (\**hnywo* "snow") now means "hail" and "white"; *háʔo* "millet" kept its name but became a minor crop; *r̩kʲm̩pʲ* "tree-breath", a word without a vowel, is the mist that rises from the forest after rain.
 
 **Speech and use.**
 - **The healer's tale.** A healer's trance speech is taken down by kin and retold, always in the story past, and the boundary between old tales and new trances has blurred.
+- **Humming the tree.** Words without vowels are drawn out on their nasal or *r*, and in songs *m̩pʲ* "breath" is held as a long hum. Healers use it so at the start of a trance.
 - **Counting with the whole body.** Counts past 27 are made sitting, so that the counter can touch the legs, and a standing count is thought careless.
 
 **Words.**
@@ -457,29 +467,29 @@ The pitch accent survives, and still tells *haʔo* "rain" from *háʔo* "millet"
 | Proto-18 | 18.2 | Meaning |
 |---|---|---|
 | \**hnéwo* | *ntéwo* | person; 48 in counting |
-| \**kúsi* | *kúhi* | woman (now rare; see above) |
-| \**hmýro* | *mpíro* | spirit |
+| \**kúsi* | *kúhʲ* | woman (now rare; see above) |
+| \**hmýro* | *mpʲíro* | spirit |
 | \**sángo* | *hángo* | ghost |
-| \**hmy* | *mpi* | breath |
-| \**-tsuku* | *-suʔu* | head |
-| \**-hmeru* | *-mperu* | foot |
-| \**-hnaru* | *-ntaru* | skin |
+| \**hmy* | *m̩pʲ* | breath |
+| \**-tsuku* | *-sk* | head |
+| \**-hmeru* | *-mper* | foot |
+| \**-hnaru* | *-ntar* | skin |
 | \**hnasa* | *ntaha* | forest |
-| \**ruki* | *ruʔi* | tree |
-| \**tsywa* | *siwa* | oak; any hardwood |
+| \**ruki* | *r̩kʲ* | tree |
+| \**tsywa* | *sʲwa* | oak; any hardwood |
 | \**sako* | *haʔo* | rain |
-| \**hnywo* | *ntiwo* | snow; now hail, white |
-| \**Kíki* | *kíʔi* | the small moon |
+| \**hnywo* | *ntʲwo* | snow; now hail, white |
+| \**Kíki* | *kʲíkʲ* | the small moon |
 | \**sáko* | *háʔo* | millet |
 | \**pakúr* | *paʔú* | grain |
-| \**hnágu* | *ntágu* | hemp |
+| \**hnágu* | *ntág* | hemp |
 | \**hnóme* | *ntóme* | field |
 | \**hmeta* | *mpeta* | hearth |
 | \**hmóka* | *mpóʔa* | clay pot |
-| \**hmangu* | *mpangu* | pig |
-| \**hmaku-* | *mpaʔu-* | eat |
-| \**súru-* | *húru-* | drink |
-| \**hmyra-* | *mpira-* | dance, as the possessed do |
+| \**hmangu* | *mpang* | pig |
+| \**hmaku-* | *mpak-* | eat |
+| \**súru-* | *húr-* | drink |
+| \**hmyra-* | *mpʲra-* | dance, as the possessed do |
 
 ### Branch 18.3
 
@@ -506,7 +516,7 @@ Plain *p*, *d* and *k* are untouched, so \**dúre* "healer" and the marker \**-p
 | *Mangu kawamy, mangamy, nóguri.* | pig go-SB sit-SB sleep-PST | The pig went along; then something moved its body and it sat; then it was itself again and slept. |
 | *Nako nómene kawatonako.* | we.INCL field-LOC go-PRES-1PL.INCL | We (you and I) are going to the field. |
 
-**New words.** From the relic peoples of the lowlands (Families 51 and 168): *tápi* "tree fern" and *olo* "cloud forest". Old words shifted to the mountains: *nywo* (\**hnywo* "snow") is the mist on the peaks, and *gonda* "mountain" also means "the upper valley", where the forest peoples live. Sub-branch 18.3.1, in the lowlands around 23°N 143°E, also took *buli* "yam" from [[langfam-227n-1425e|Family 51]]'s \**'buli*, without its implosive.
+**New words.** From the relic peoples of the lowlands (Families 51 and 168): *tápi* "tree fern" and *olo* "cloud forest". Old words shifted to the mountains: *nywo* (\**hnywo* "snow") is the mist on the peaks, and *gonda* "mountain" also means "the upper valley", where the forest peoples live. Sub-branch 18.3.1, in the lowlands around 23°N 143°E, also took *hi* "yam" from [[langfam-227n-1425e|Family 51]]'s \**hī*, without its tone.
 
 **Speech and use.**
 - **Letting game go.** A hunter who says *-my* of an animal must not kill it, and other hunters will ask, "Did it sit *-my*?" before they share meat.

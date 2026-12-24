@@ -42,66 +42,72 @@ The ancestor of the family was spoken 9,000 years ago or more on the rainforest 
 |---|---|
 | Spoken | 9,000 years ago or more, around 21°S 22°W |
 | Homeland | warm, wet rainforest on a coast of reefs, lagoons and river mouths at about 700 m and below; fishing from canoes, turtle hunting, gathering fruit and palm hearts |
-| Typology | isolating; nominative–accusative; subject–verb–object; prepositions; serial verbs |
+| Typology | isolating and tonal; nominative–accusative; subject–verb–object; prepositions; serial verbs |
 | Signature | sea speech: on the water, the words for land things must not be said, and a replacement vocabulary takes their place |
 | Neighbours then | the ancestors of [[langfam-135s-0174w|Family 130]] along the coast to the north and [[langfam-165s-0224w|Family 54]] in the mountains inland |
 
 ### Sounds
 
-**Consonants.** Sixteen. *c* is /tʃ/, the *ch* of "church", *j* is /dʒ/, the *j* of "jam", and *ʼ* is the glottal stop.
+**Consonants.** Twelve. *ɸ* is an *f* made with both lips.
 
-| | Labial | Alveolar | Palatal | Velar | Glottal |
-|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**c* | \**k* | \**ʼ* |
-| Voiced stop | \**b* | \**d* | \**j* | \**g* | |
-| Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | | | |
-| Liquid | | \**l* | | | |
-| Glide | \**w* | | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar |
+|---|---|---|---|---|
+| Voiceless stop | | \**t* | | \**k* |
+| Voiced stop | \**b* | \**d* | | \**g* |
+| Fricative | \**ɸ* | \**s* | | |
+| Nasal | \**m* | \**n* | | |
+| Liquid | | \**r* | | |
+| Glide | \**w* | | \**y* | |
 
-**Vowels.** Five, *a, e, i, o, u*, each short or long; long vowels are written with a macron: \**mōna* "sea".
+There is no *p*. At the start of a word \**b* and \**d* were drawn inwards, as **implosives**: the throat is lowered while the mouth is shut, so that the sound opens with a small gulp.
 
-**Syllables.** (C)V or CVn. Most words have two syllables, with stress on the first.
+**Vowels.** Six, *a, e, i, ɨ, o, u*. *ɨ* lies between *i* and *u*.
+
+**Syllables.** A vowel, usually with a consonant before it, closed at most by *m* or *n*. Words have one to three syllables: \**dó* "wave", \**yágén* "sea", \**yamsugúm* "reef".
+
+**Tones.** Every syllable is high (written *á*) or low (unmarked). Only the tone separates \**ro* "with" from \**ró* "shore".
+
+**Running tones.** Words never change their form, but they lean on each other in speech. A high tone runs on into a low syllable at the start of the next word. After the high particle \**bú* the verb \**ɨmu* "catch" began high and fell, as if it were \**ɨ́mu*. A string of verbs is therefore heard as one tune, and the tune shows where the string ends.
 
 ### Grammar
 
 Words never change. Grammar is carried by order and by particles.
 
-**Order.** Subject, verb, object, with prepositions: \**tū* (to), \**ni* (at, in), \**ke* (with), \**sā* (from). Possessors follow the noun: \**wāgo kawa* "the man's canoe".
+**Order.** Subject, verb, object, with prepositions: \**ní* (to), \**ban* (at, in), \**ro* (with), \**wɨ* (from). Possessors follow the noun: \**gágínge bansuke* "the man's canoe".
 
-**Particles.** \**pe* before the verb marks a completed act, \**ja* an intended one, and \**ma* negation. A plural \**ō* stands before a noun when number matters. Questions end in \**hē*.
+**Particles.** \**bú* before the verb marks a completed act, \**dem* an intended one, and \**kan* negation. A plural \**mú* stands before a noun when number matters. Questions end in \**tí*.
 
-**Serial verbs.** Verbs are strung together without any linking word: \**bāte lo* (take go) "take away", \**dōbi wē* (catch come) "catch and bring back".
+**Serial verbs.** Verbs are strung together without any linking word: \**kúnre deki* (take go) "take away", \**ɨmu yón* (catch come) "catch and bring back".
 
 ### Sea speech
 
-The family's signature is a **taboo on land words at sea**. In the speakers' belief the sea, \**mōna*, was jealous of the land, and a land word spoken on the water reminded it of what it did not own; the result was a squall, a lost net or a drowned crew. So as soon as a canoe was pushed off, a second set of words had to be used:
+The family's signature is a **taboo on land words at sea**. In the speakers' belief the sea, \**yágén*, was jealous of the land, and a land word spoken on the water reminded it of what it did not own; the result was a squall, a lost net or a drowned crew. So as soon as a canoe was pushed off, a second set of words had to be used:
 
 | On land | At sea | Literally |
 |---|---|---|
-| \**dēla* "fire" | \**mosu* | "the red one" |
-| \**hupa* "house" | \**cobo ware* | "the dry shell" |
-| \**tondo* "mountain" | \**pēne liwa* | "the tall back" |
-| \**biko* "forest pig" | \**hōhō* | its grunt |
-| \**ēme* "woman" | \**sāli* | "the one ashore" |
-| \**mabe* "die" | \**lona dū* | "sleep long" |
+| \**wúgí* "fire" | \**mɨmró* | "the red one" |
+| \**ɸón* "house" | \**ɸéró ori* | "the dry shell" |
+| \**wunní* "mountain" | \**búnitim wákán* | "the tall back" |
+| \**gúnkam* "forest pig" | \**gúgú* | its grunt |
+| \**yétɨ́m* "woman" | \**nowe* | "the one ashore" |
+| \**dé* "die" | \**renam ya* | "sleep long" |
 
-People were not named at sea either. They were called by their seat in the canoe: \**ʼuta* "the bow", \**cele* "the middle", \**gomu* "the steersman". Sea words were never used on land, where they were thought to bring the sea's attention home. On Earth, fishing peoples from Shetland to the Pacific have kept similar taboos.
+People were not named at sea either. They were called by their seat in the canoe: \**múɸún* "the bow", \**rɨwím* "the middle", \**run* "the steersman". Sea words were never used on land, where they were thought to bring the sea's attention home. On Earth, fishing peoples from Shetland to the Pacific have kept similar taboos.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kawa pe dōbi sūlo.* | man CMPL catch fish | The man caught a fish. |
-| \**Ō kawa pe bāte lo wāgo tū mōna.* | PL man CMPL take go canoe to sea | The men took the canoe out to sea. |
-| \**Ēme pe lona ni hupa.* | woman CMPL sleep at house | The woman slept in the house. (On land.) |
-| \**Sāli pe lona ni cobo ware.* | woman.SEA CMPL sleep at shell dry | The woman slept in the house. (The same sentence in sea speech.) |
+| \**Bansuke bú ɨmu guné.* | man CMPL catch fish | The man caught a fish. |
+| \**Mú bansuke bú kúnre deki gágínge ní yágén.* | PL man CMPL take go canoe to sea | The men took the canoe out to sea. |
+| \**Yétɨ́m bú renam ban ɸón.* | woman CMPL sleep at house | The woman slept in the house. (On land.) |
+| \**Nowe bú renam ban ɸéró ori.* | woman.SEA CMPL sleep at shell dry | The woman slept in the house. (The same sentence in sea speech.) |
 
 ### Speech and use
 
-- **The first word.** Pushing off, the steersman says \**Mōna, ma nāwa.* "Sea, do not look", and from then on only sea words are used.
+- **The first word.** Pushing off, the steersman says \**Yágén, kan dómwa.* "Sea, do not look", and from then on only sea words are used.
 - **Mistakes.** Anyone who used a land word at sea had to splash water on their own head at once, and the catch of that trip was shared without them.
-- **The greeting** on the beach is \**Mōna pe heni nu hē?* "What did the sea give?". Asking it of someone pushing off is rude, since it counts the catch before it is caught.
+- **The greeting** on the beach is \**Yágén bú yu mo tí?* "What did the sea give?". Asking it of someone pushing off is rude, since it counts the catch before it is caught.
 
 ### Vocabulary
 
@@ -109,52 +115,52 @@ The vocabulary is that of fishers and foragers on a warm rainforest coast. It ha
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**nogo* | person | |
-| \**kawa* | man | |
-| \**ēme* | woman | At sea \**sāli* |
-| \**tito* | child | |
-| \**nēja* | mother | |
-| \**ʼodo* | father | |
-| \**bōlo* | head | |
-| \**sēbi* | eye | |
-| \**nāmi* | ear | |
-| \**gomo* | mouth | |
-| \**wako* | hand | |
-| \**mōna* | sea | Also the sea as a jealous power |
-| \**pele* | wave | |
-| \**ʼuʼu* | tide | Pulled by the small moon |
-| \**teni* | shore | |
-| \**kaba* | reef | |
-| \**ʼaba* | water | |
-| \**ʼāya* | sun | |
-| \**dūmi* | the great moon; a month | |
-| \**tine* | the small moon | |
-| \**gōna* | night | |
-| \**sōko* | tree | |
-| \**nīya* | palm | |
-| \**tondo* | mountain | At sea \**pēne liwa* |
-| \**dēla* | fire | At sea \**mosu* |
-| \**hupa* | house | At sea \**cobo ware* |
-| \**wāgo* | canoe | |
-| \**sūlo* | fish | |
-| \**pāpu* | turtle | |
-| \**ʼimu* | shark | |
-| \**biko* | forest pig | At sea \**hōhō* |
-| \**mosu* | red | |
-| \**nu* | what | |
-| \**lo* | go | |
-| \**wē* | come | |
-| \**nāwa* | see, look | |
-| \**ʼano* | eat | |
-| \**heni* | give | |
-| \**bāte* | take | |
-| \**dōbi* | catch | |
-| \**lona* | sleep | |
-| \**mabe* | die | At sea \**lona dū* |
+| \**domgu* | person | |
+| \**bansuke* | man | |
+| \**yétɨ́m* | woman | At sea \**nowe* |
+| \**tíwo* | child | |
+| \**sɨnmá* | mother | |
+| \**gunbam* | father | |
+| \**gémrítu* | head | |
+| \**kúyógú* | eye | |
+| \**gá* | ear | |
+| \**génti* | mouth | |
+| \**ríwe* | hand | |
+| \**yágén* | sea | Also the sea as a jealous power |
+| \**dó* | wave | |
+| \**rude* | tide | Pulled by the small moon |
+| \**ró* | shore | |
+| \**yamsugúm* | reef | |
+| \**ɸó* | water | |
+| \**yanmú* | sun | |
+| \**rikɨ́* | the great moon; a month | |
+| \**táman* | the small moon | |
+| \**imnúm* | night | |
+| \**désem* | tree | |
+| \**nímgá* | palm | |
+| \**wunní* | mountain | At sea \**búnitim wákán* |
+| \**wúgí* | fire | At sea \**mɨmró* |
+| \**ɸón* | house | At sea \**ɸéró ori* |
+| \**gágínge* | canoe | |
+| \**guné* | fish | |
+| \**gewún* | turtle | |
+| \**yúwá* | shark | |
+| \**gúnkam* | forest pig | At sea \**gúgú* |
+| \**mɨmró* | red | |
+| \**mo* | what | |
+| \**deki* | go | |
+| \**yón* | come | |
+| \**dómwa* | see, look | |
+| \**rém* | eat | |
+| \**yu* | give | |
+| \**kúnre* | take | |
+| \**ɨmu* | catch | |
+| \**renam* | sleep | |
+| \**dé* | die | At sea \**renam ya* |
 
-**Loans.** All loans are in the daughters. Family 1 surrounds most of the family today, and Branch 134.1 took many words from its branch 1.2. Some were taken **as sea words**: the sea, it was reasoned, did not know foreign words, so they were safe on the water. So *hēla* "fire at sea" comes from Proto-1.2 \**hera* (Family 1 \**xera*), and *sein* "eye at sea" from \**sein* (Family 1 \**sīn*).
+**Loans.** All loans are in the daughters. Family 1 surrounds most of the family today, and Branch 134.1 took many words from its branch 1.2. Some were taken **as sea words**: the sea, it was reasoned, did not know foreign words, so they were safe on the water. So *ɸéra* "fire at sea" comes from Proto-1.2 \**hera* (Family 1 \**xera*), with *ɸ* for the missing *h*, and *seyíwi* "eye at sea" from \**tseiv* (Family 1 \**tsīb*), with *s* for *ts*, *w* for *v* a *y* to part the two vowels and an *i* at the end.
 
 ### In the daughters
 
-- **Branch 134.1** (about 124,000 speakers, on the coast around 17°S 20°W) still fishes from canoes and keeps sea speech, now filled out with Family 1 words. Under Family 1 influence the particle *pe* became a past tense.
-- **Branch 134.2** (about 21,000, herders in wet scrub woodland around 19°S 24°W, at about 2,600 m) left the coast long ago. Its people look down from their pastures on a sea of cloud that fills the valleys every morning, and they use the old sea words when they drive their flocks above it. Their word for sheep, *tēge*, comes from Proto-20.1 \**teg* of [[langfam-468s-0306w|Family 20]].
+- **Branch 134.1** (about 124,000 speakers, on the coast around 17°S 20°W) still fishes from canoes and keeps sea speech, now filled out with Family 1 words. Under Family 1 influence the particle *bú* became a past tense.
+- **Branch 134.2** (about 21,000, herders in wet scrub woodland around 19°S 24°W, at about 2,600 m) left the coast long ago. Its people look down from their pastures on a sea of cloud that fills the valleys every morning, and they use the old sea words when they drive their flocks above it. It has lost the implosives. Its word for sheep, *tége*, comes from Proto-20.1 \**teg* of [[langfam-468s-0306w|Family 20]].

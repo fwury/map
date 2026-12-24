@@ -39,78 +39,79 @@ Family 166 is a relic of 9,000 years or more, with only two branches on far-apar
 | Spoken | 9,000 years ago or more; probably on the northern tundra coasts around 59°N 136°W |
 | Homeland | treeless tundra and stony fellfield by a sea that freezes in winter; reindeer herding on land, sealing and fishing on the ice |
 | Typology | agglutinative, suffixing; active–stative; subject–object–verb |
-| Signature | sea twins: every land creature has a twin in the sea, named by the same root with \**-li·* |
+| Signature | sea twins: every land creature has a twin in the sea, named by the same root with \**-ɢiː* |
 | Neighbours then | other relic peoples of the northwest coast, among them the ancestors of the isolates 198 and 203 |
 
 ### Sounds
 
-- **Consonants** (19): \**p t k ʔ*, ejectives \**p' t' k'*, the lateral affricates \**tł* and \**tł'*, the fricatives \**s ł x h*, the nasals \**m n ŋ*, and \**l w y*. Ejectives and the lateral sounds are shared with the isolates of the same coast.
-- **Vowels:** four, \**a e i o*, each short or long. Length is written with a raised dot: \**si·p* "new ice".
-- **Syllables** are CV(C), and a word may also end in *ł* plus a stop; stress falls on the first long vowel.
+- **Consonants** (16): the stops \**p t k q* and the affricate \**ts*; \**ɢ*, a voiced \**q*; the fricatives \**s ɬ x χ*; the nasals \**m n*; and \**l r w y*. \**q*, \**ɢ* and \**χ* are made at the very back of the mouth, \**x* a little further forward, and \**ɬ* is a breathy *l*, like the Welsh *ll*. \**ɢ* is the only voiced stop. Between vowels it loosens to a soft gargle, like the French *r*: \**nøɢu* "moss" was close to *nøʁu*.
+- **Vowels:** six, \**a e i u ø y*, each short or long. Length is written \**ː*: \**møpreːt* "new ice". \**ø* is the *ö* of German, an *e* with rounded lips, and \**y* between consonants is the German *ü*, an *i* with rounded lips. Next to another vowel the letter \**y* stands for the glide of *yes*. There is no *o*.
+- **Syllables** are V, CV or CVC, never with two consonants at the start or end. Stress falls on the first long vowel, or on the first syllable if there is none.
+- **Shortening.** A suffix with a long vowel takes the length away from its root, so that the stress moves to the suffix: \**yeːq* "wolf", but \**yeqɢiː* "orca".
 
 ### Grammar
 
-**Active and stative.** The verb carries two sets of person suffixes. Acts that a person does or controls take the active set (\**-ma* I, \**-sa* you, \**-ta* he or she); states and things that happen to a person take the stative set (\**-no* I, \**-lo* you, nothing for the third person). So \**ʔaxomo-ma* "I go out on the ice" but \**ʔaxo·-no* "I am cold". Past is \**-i-* before the person suffix.
+**Active and stative.** The verb carries two sets of person suffixes. Acts that a person does or controls take the active set (\**-pø* I, \**-wi* you, \**-si* he or she); states and things that happen to a person take the stative set (\**-sa* I, \**-ɬi* you, nothing for the third person). So \**yet-pø* "I go out on the ice" but \**lu-sa* "I am cold". Past is \**-we-* before the person suffix.
 
-**Order** is subject, object, verb. Place is a suffix \**-ka* (at, on); possessors come first.
+**Order** is subject, object, verb. Place is a suffix \**-kut* (at, on); possessors come first.
 
-**Sea twins.** The sea, in the old belief, is the underside of the land, and everything above has its double below. The twin is named by adding \**-li·* to the land word:
+**Sea twins.** The sea, in the old belief, is the underside of the land, and everything above has its double below. The twin is named by adding \**-ɢiː* to the land word:
 
 | Land | Sea twin |
 |---|---|
-| \**tuk'a* reindeer | \**tuk'ali·* seal |
-| \**ʔaxin* wolf | \**ʔaxinli·* orca |
-| \**k'ołk* raven | \**k'ołkli·* gull |
-| \**sop'* willow | \**sop'li·* kelp |
-| \**tłe·n* person | \**tłe·nli·* a drowned person |
+| \**repyp* reindeer | \**repypɢiː* seal |
+| \**yeːq* wolf | \**yeqɢiː* orca |
+| \**epis* raven | \**episɢiː* gull |
+| \**nilu* willow | \**niluɢiː* kelp |
+| \**xuɢret* person | \**xuɢretɢiː* a drowned person |
 
-The drowned herd the seals below, as the living herd reindeer above. A hunter who kills a seal throws a little reindeer fat through the hole, to pay its herder.
+Because of shortening, a sea name always has its weight at the end, whatever the land name was like. The drowned herd the seals below, as the living herd reindeer above. A hunter who kills a seal throws a little reindeer fat through the hole, to pay its herder.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tłe·n t'eŋka tuk'ali· k'apita.* | person floe.edge-AT reindeer-SEA kill-PST-ACT.3SG | The hunter killed a seal at the floe edge. |
-| \**Tłimoka ʔaxo·ino.* | breathing.hole-AT cold-PST-STAT.1SG | I was cold at the breathing hole. |
+| \**Xuɢret ɢiːtwe-kut repypɢiː puɢøpan-we-si.* | person floe.edge-AT reindeer-SEA kill-PST-ACT.3SG | The hunter killed a seal at the floe edge. |
+| \**Ruɢ-kut lu-we-sa.* | breathing.hole-AT cold-PST-STAT.1SG | I was cold at the breathing hole. |
 
 ### Speech and use
 
-Kinship is of the Eskimo type: parents and siblings have their own words, and all cousins share one. Out on the ice, people do not name the sea twins aloud: a seal is \**tuk'a*, "reindeer", as if the hunter were on land, so that the drowned herder does not hear their beast being hunted.
+Kinship is of the Eskimo type: parents and siblings have their own words, and all cousins share one. Out on the ice, people do not name the sea twins aloud: a seal is \**repyp*, "reindeer", as if the hunter were on land, so that the drowned herder does not hear their beast being hunted.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**tłe·n* | person | |
-| \**k'ele* | father | |
-| \**ʔeme* | mother | |
-| \**sana* | sibling | |
-| \**ʔiłt* | cousin | All cousins |
-| \**tuk'a* | reindeer | |
-| \**tuk'ali·* | seal | "Sea reindeer" |
-| \**ʔaxin* | wolf | |
-| \**k'ołk* | raven | |
-| \**pał* | herd | |
-| \**si·p* | new, thin ice | |
-| \**łaxa* | fast ice, fixed to the shore | |
-| \**t'eŋ* | floe edge | |
-| \**ʔoxi* | lead, open crack in the ice | |
-| \**kełp'* | pressure ridge | |
-| \**tłimo* | seal's breathing hole | |
-| \**mo·s* | sea | |
-| \**sop'* | willow | |
-| \**ne·k* | moss, reindeer lichen | |
-| \**xot'* | fish | |
-| \**ʔaxo·* | cold | |
-| \**tełi* | sun | |
-| \**łome* | the great moon | |
-| \**k'ik'i* | the small moon | (?) |
-| \**ʔaxomo-* | go out on the ice | |
-| \**k'ap-* | kill | |
-| \**weł-* | eat | |
-| \**hino-* | see | |
+| \**xuɢret* | person | |
+| \**latu* | father | |
+| \**lym* | mother | |
+| \**pykax* | sibling | |
+| \**ɬuyaɢin* | cousin | All cousins |
+| \**repyp* | reindeer | |
+| \**repypɢiː* | seal | "Sea reindeer" |
+| \**yeːq* | wolf | |
+| \**epis* | raven | |
+| \**quːɬiχas* | herd | |
+| \**møpreːt* | new, thin ice | |
+| \**sira* | fast ice, fixed to the shore | |
+| \**ɢiːtwe* | floe edge | |
+| \**lyχu* | lead, open crack in the ice | |
+| \**minsiyøːq* | pressure ridge | |
+| \**ruɢ* | seal's breathing hole | |
+| \**luːtsi* | sea | |
+| \**nilu* | willow | |
+| \**nøɢu* | moss, reindeer lichen | |
+| \**tsuː* | fish | |
+| \**lu* | cold | |
+| \**yuːkχiːp* | sun | |
+| \**qiːpyuː* | the great moon | |
+| \**χe* | the small moon | (?) |
+| \**yet-* | go out on the ice | |
+| \**puɢøpan-* | kill | |
+| \**petseːs-* | eat | |
+| \**ɬapiːr-* | see | |
 
 ### In the daughters
 
-- **Branch 166.1** (about 30,000 speakers, around 59°N 136°W, on tundra and fellfield, half herders and half fishers) keeps the twin pairs as a living rule, and coins new ones: the boat is the twin of the sledge, *sałi* and *sałili*.
-- **Branch 166.2** (584 speakers, around 71°N 123°W, a frozen fellfield coast where people live by fishing and sealing alone) has no reindeer. Its word for seal is *tukali*, and it no longer knows the "land" half of it: speakers explain the word as "the seal", and use *tuka* only in old songs.
+- **Branch 166.1** (about 30,000 speakers, around 59°N 136°W, on tundra and fellfield, half herders and half fishers) keeps the twin pairs as a living rule, and coins new ones: the boat is the twin of the sledge, *kaʁaʁiː* beside *kaʁa*. As here, \**ɢ* has become *ʁ* everywhere in the branch.
+- **Branch 166.2** (584 speakers, around 71°N 123°W, a frozen fellfield coast where people live by fishing and sealing alone) has no reindeer. It has lost the rounded front vowels, and \**ø y* are now *e i*. Its word for seal is *repipʁi*, and it no longer knows the "land" half of it: speakers explain the word as "the seal", and use *repip* only in old songs.

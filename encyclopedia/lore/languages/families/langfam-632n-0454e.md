@@ -48,68 +48,81 @@ Family 162 is a relic of the older mosaic, 9,000 years old or more, with only tw
 
 ### Sounds
 
-Sixteen consonants: *p t k*; the **preaspirated** stops *hp ht hk*, which are said with a puff of breath before the closure, as in some northern Earth languages, and occur only inside a word; *v s ð h*; *m n ŋ*; *l r*; *j*. *ð* is the *th* of *this*. Five vowels, *a e i o u*, short or long; long vowels are written double (*aa*). Stress falls on the first syllable; words have two or three syllables.
+Thirteen consonants:
+
+| | Front | Side of the tongue | Back | Uvular |
+|---|---|---|---|---|
+| Stops | \**t* | | \**k* | \**q* |
+| Affricates | \**ts* | \**tɬ* | | |
+| Fricatives | \**s* | \**ɬ* | \**x* | |
+| Sonorants | \**n*, \**y* | \**l* | \**w* | |
+
+and \**m*, the only sound made by closing the lips: there is no *p* or *b*. On Earth such a gap is rare, but Tlingit and most of the Iroquoian languages have it. \**ɬ* is a breathy *l*, like the Welsh *ll*, and \**tɬ* is a *t* released into it. \**q* is a *k* made at the very back of the mouth, and \**x* a soft rasp.
+
+There are three vowels, \**a i u*, all short. A syllable has at most one consonant after its vowel, but may begin with two if the second is \**l*, \**w* or \**y*: \**ɬyat* "blood", \**xliqwan-* "eat". The affricates never close a syllable. Words have one to three syllables.
+
+Stress falls on the first syllable. An unstressed \**i* or \**u* between two voiceless consonants is whispered, so that \**quxus* "sun" sounds almost like *quxs*. Japanese treats the same two vowels in the same way.
 
 ### Grammar
 
-**Case.** The doer of a transitive act takes the ergative \**-ni*; the subject of an intransitive verb and the object of a transitive one are unmarked. Other cases fuse with number: locative \**-mmu* (plural \**-mmi*), ablative \**-tto* (plural \**-tti*).
+**Case.** The doer of a transitive act takes the ergative \**-la*; the subject of an intransitive verb and the object of a transitive one are unmarked. Other cases fuse with number: locative \**-ut* (plural \**-wa*), ablative \**-lim* (plural \**-qi*).
 
-**Verbs** agree with the unmarked noun in **gender**, by a final vowel fused with tense: present \**-o* male, \**-e* female, \**-a* thing; past adds \**-ht-* before it. So \**neeð-o* "sees him", \**neeð-ht-e* "saw her".
+**Verbs** agree with the unmarked noun in **gender**, by a final vowel fused with tense: present \**-u* male, \**-i* female, \**-a* thing; past adds \**-ɬak-* before it. So \**am-u* "sees him", \**am-ɬak-i* "saw her". A vowel at the end of the root gives way to the vowel of the ending: \**yuqka-* "hunt" makes \**yuqk-u* "hunts him".
 
-**Namesake kinship.** A child is named after a relative who has died, and the belief is that the dead person returns in the child. The child takes over the dead person's kin relations: a boy named after his mother's grandmother is "grandmother" (\**oomo*) to his own mother and is called so all his life. Grammar follows the name, not the body. Because \**oomo* is a woman's name-place, the boy takes **female** agreement on the verb whenever he is spoken of by that relation. Kin terms therefore have namesake forms, made by lengthening the first vowel: \**omo* "grandmother" (by birth), \**oomo* "grandmother" (by name, in address), and \**oomu*, with final *-u*, in speaking of the child rather than to them.
+**Namesake kinship.** A child is named after a relative who has died, and the belief is that the dead person returns in the child. The child takes over the dead person's kin relations: a boy named after his mother's grandmother is "grandmother" (\**lulux*) to his own mother and is called so all his life. Grammar follows the name, not the body. Because \**lulux* is a woman's name-place, the boy takes **female** agreement on the verb whenever he is spoken of by that relation. Kin terms therefore have namesake forms, made by repeating the beginning of the word, one consonant and the vowel: \**lux* "grandmother" (by birth), \**lulux* "grandmother" (by name, in address), and \**luluxsa*, with final \**-sa*, in speaking of the child rather than to them. A word that begins with a vowel is repeated whole, so \**aɬ* "grandfather" gives \**aɬaɬ*. These are the only words with stress on the second syllable, where the root itself stands.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Aaði-ni lohpo neeð-ht-o.* | mother-ERG boy see-PAST-M | The mother saw the boy. |
-| \**Aaði-ni oomu neeð-ht-e.* | mother-ERG grandmother.NAMESAKE see-PAST-F | The mother saw her little son (lit. "saw grandmother", the boy named for her own grandmother). |
+| \**Yawa-la ni am-ɬak-u.* | mother-ERG boy see-PAST-M | The mother saw the boy. |
+| \**Yawa-la luluxsa am-ɬak-i.* | mother-ERG grandmother.NAMESAKE see-PAST-F | The mother saw her little son (lit. "saw grandmother", the boy named for her own grandmother). |
 
 ### Speech and use
 
 - **Names are not spoken.** Personal names are the names of the dead and are rarely said aloud. People are addressed by the kin term their name gives them, so a small child may be called "grandfather" by half the camp.
 - **Authority by name.** A child carrying an elder's name is treated with some of that elder's respect: their opinions are asked, their requests are not refused. Scolding them is done through another relative, never directly, since it would be scolding the dead.
-- **Giving a name.** The name is given when the newborn first cries, and the eldest woman says \**Sihka-ðo!* "you have come back!" to the child, addressing the dead person.
+- **Giving a name.** The name is given when the newborn first cries, and the eldest woman says \**Uqum-si!* "you have come back!" to the child, addressing the dead person.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**muuri* | person |
-| \**lohpo* | boy, son |
-| \**kihta* | girl, daughter |
-| \**aaði* | mother |
-| \**ivvi* | father |
-| \**omo* | grandmother (by birth); \**oomo* in address to a namesake |
-| \**appu* | grandfather |
-| \**saahpi* | name; the dead person who returns in it (?) |
-| \**sihka-* | come back |
-| \**neeð-* | see |
-| \**ammo-* | hear |
-| \**raht-* | eat |
-| \**vehko-* | hunt |
-| \**soll-* | die |
-| \**ruupe* | head |
-| \**ðeri* | eye |
-| \**kaasi* | hand |
-| \**veðu* | blood |
-| \**heeru* | wild reindeer |
-| \**ŋuvva* | seal (?) |
-| \**hakko* | fish |
-| \**lehpa* | snow |
-| \**jaasa* | ice |
-| \**vahte* | sea (?) |
-| \**haamo* | sun |
-| \**Haðu* | the great moon; a month |
-| \**Sippa* | the small moon |
-| \**kuhpe* | fire |
-| \**hesso* | tent |
-| \**ohti* | one |
-| \**kaaði* | two |
+| \**kakyi* | person |
+| \**ni* | boy, son |
+| \**namu* | girl, daughter |
+| \**yawa* | mother |
+| \**ka* | father |
+| \**lux* | grandmother (by birth); \**lulux* in address to a namesake |
+| \**aɬ* | grandfather |
+| \**muyun* | name; the dead person who returns in it (?) |
+| \**uqum-* | come back |
+| \**am-* | see |
+| \**muway-* | hear |
+| \**xliqwan-* | eat |
+| \**yuqka-* | hunt |
+| \**sawik-* | die |
+| \**yi* | head |
+| \**suqxyax* | eye |
+| \**syas* | hand |
+| \**ɬyat* | blood |
+| \**suksay* | wild reindeer |
+| \**nuqlu* | seal (?) |
+| \**tu* | fish |
+| \**mul* | snow |
+| \**yanim* | ice |
+| \**lawa* | sea (?) |
+| \**quxus* | sun |
+| \**Kukaq* | the great moon; a month |
+| \**Muy* | the small moon |
+| \**xwakux* | fire |
+| \**waɬaq* | tent |
+| \**nis* | one |
+| \**tɬa* | two |
 
-**Loans.** Branch 162.1 took \**xalpa* "dog" from [[langfam-461n-0234e|Family 1]] as *halpa*, replacing an older word.
+**Loans.** Branch 162.1 took \**xulta* "dog" from [[langfam-461n-0234e|Family 1]] as *xulta*, replacing an older word. The word happened to hold only sounds the language had, and it came through whole.
 
 ### In the daughters
 
-- **Branch 162.1** (about 29,000 speakers, around 68°N 32°E, inland tundra beside Family 111) is surrounded by Family 111 and has taken long chains of suffixes from it. It keeps the namesake grammar strictly, but has lost the preaspirated stops, which became long stops (*pp, tt, kk*).
-- **Branch 162.2** (about 7,400, around 65°N 61°E, on the wetter coast, reindeer herders) keeps the preaspirated stops. It has extended namesake kinship to herd animals: a lead reindeer takes the name of a dead herder and is addressed by the herder's kin term.
+- **Branch 162.1** (about 29,000 speakers, around 68°N 32°E, inland tundra beside Family 111) is surrounded by Family 111 and has taken long chains of suffixes from it. It keeps the namesake grammar strictly, but has lost the two affricates, which became plain *s* and *t*: "two" is now *ta*. Its many Family 111 words have brought in *č* and the ejectives.
+- **Branch 162.2** (about 7,400, around 65°N 61°E, on the wetter coast, reindeer herders) keeps \**ts* and \**tɬ*, but has dropped the whispered vowels altogether, so that "sun" is *quxs*. It has extended namesake kinship to herd animals: a lead reindeer takes the name of a dead herder and is addressed by the herder's kin term.
