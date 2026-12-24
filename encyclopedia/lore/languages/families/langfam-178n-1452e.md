@@ -42,30 +42,34 @@ The ancestor of the family's two branches is known by reconstruction. It is 9,00
 |---|---|
 | Spoken | 9,000 years ago or more, around 18°N 145°E |
 | Homeland | warm, wet rainforest at about 740 m, a little inland of the coast; foraging on long rounds between camps, with yams, palms, honey and pig |
-| Typology | polysynthetic; nominative–accusative; free word order; implosive stops |
+| Typology | polysynthetic; nominative–accusative; free word order; tonal; retroflex consonants |
 | Signature | associated motion: twelve verb suffixes that say how the doer moved before, during or after the act |
 | Neighbours then | the ancestors of Families 69 and 100, and of the forest families beyond them |
 
 ### Sounds
 
-**Consonants.** Fifteen. The implosives are written doubled, *bb* and *dd*: a gulped *b* and *d*, made with the voice box pulled down, as in the neighbouring Family 51. *tl* is one sound, a *t* released through the sides of the tongue, as in Nahuatl. *kw* is a rounded *k*.
+**Consonants.** Twenty-nine, against twenty in each of the neighbouring Families 69 and 100. The stops alone make fifteen: three kinds (plain, aspirated with a puff of breath, and voiced) at each of five places, in rows as even as those of the Sanskrit or Hindi alphabet.
 
-| | Labial | Alveolar | Lateral | Velar | Glottal |
-|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k*, \**kw* | |
-| Implosive | \**bb* | \**dd* | | | |
-| Affricate | | \**ts* | \**tl* | | |
-| Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | | | |
-| Approximant | \**w* | \**y* | \**l* | | |
+| | Labial | Alveolar | Retroflex | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Plain stop | \**p* | \**t* | \**ʈ* | \**c* | \**k* | |
+| Aspirated stop | \**pʰ* | \**tʰ* | \**ʈʰ* | \**cʰ* | \**kʰ* | |
+| Voiced stop | \**b* | \**d* | \**ɖ* | \**j* | \**g* | |
+| Nasal | \**m* | \**n* | \**ɳ* | \**ñ* | \**ŋ* | |
+| Fricative | \**v* | \**s* | \**ʂ* | \**š* | | \**h* |
+| Liquid and glide | | \**l*, \**r* | \**ɭ* | \**y* | | |
+
+The letters with a tail are **retroflex**: the tip of the tongue curls back behind the ridge of the gum. *c* and *j* are close to the *ch* of *church* and the *j* of *judge*, *š* is the *sh* of *ship*, *ñ* the *ny* of *canyon* and *ŋ* the *ng* of *sing*.
 
 **Vowels.** Six: *i e a o u* and *ɨ*, a high central vowel between *i* and *u*.
 
-**Syllables and stress.** Every consonant is followed by a vowel, and words never begin with a vowel; two vowels may meet inside a word. Stress falls on the root, not on the prefixes or suffixes around it.
+**Tones.** Every syllable is high (*á*), mid (*ā*) or low (*à*). The verbs \**à* "take" and \**á* "cook" are a single vowel each, and only the tone tells them apart. In a long verb each part keeps its own tone, so that the pitch marks off the parts and a listener can hear where one ends and the next begins. The suffix \**-pyí* "going up" is high and \**-ɭùm* "going down" is low, which children are taught as a rhyme.
+
+**Syllables and seams.** A syllable may begin with a stop or fricative followed by *l, r* or *y*, and may end in one consonant, voiced stops included, but not an aspirated one or *h*. When parts of a verb meet and three consonants would stand in a row, a short *ɨ* is said between them, with the tone of the syllable before: \**-ʈrɨ̀g* "and then leave" is heard as a syllable longer after a root that ends in a consonant. This *ɨ* is not written here.
 
 ### Nouns
 
-Nouns have no case and no number. A noun may stand on its own in the clause, but generic nouns are usually **incorporated** into the verb (see below), and an outside noun then adds detail: \**Kwitu ni-kwitu-kɨla-o* "bird, I bird-saw", that is, "I saw a bird".
+Nouns have no case and no number. A noun may stand on its own in the clause, but generic nouns are usually **incorporated** into the verb (see below), and an outside noun then adds detail: \**Ʈʰó ní-ʈʰó-ʈʰyò-šà* "bird, I bird-saw", that is, "I saw a bird".
 
 ### Verbs
 
@@ -75,39 +79,39 @@ The verb is built from up to six parts, in fixed order:
 
 | Subject | | Object | |
 |---|---|---|---|
-| \**ni-* | I | \**mɨ-* | me |
-| \**ka-* | you | \**ke-* | you |
+| \**ní-* | I | \**nū-* | me |
+| \**rá-* | you | \**yè-* | you |
 | none | he, she, it | none | him, her, it |
-| \**ta-* | we | \**te-* | us |
-| \**kai-* | you all | \**kei-* | you all |
-| \**si-* | they | \**se-* | them |
+| \**ñá-* | we | \**ñó-* | us |
+| \**ráv-* | you all | \**yèv-* | you all |
+| \**cā-* | they | \**ɭè-* | them |
 
-Aspect is the last suffix: \**-o* (done) or \**-e* (going on, or about to be).
+Aspect is the last suffix: \**-šà* (done) or \**-pʰì* (going on, or about to be).
 
 **Associated motion.** The family's signature is a slot of twelve suffixes that set the act inside a movement. They are obligatory whenever the doer is on the move, which for foragers is most of the time:
 
 | Suffix | Meaning |
 |---|---|
-| \**-bba* | go somewhere and do it there |
-| \**-ti* | come here and do it |
-| \**-kwe* | do it on arriving |
-| \**-sɨ* | do it while going along |
-| \**-lo* | do it while coming this way |
-| \**-tla* | do it and then leave |
-| \**-ha* | do it and then come back home |
-| \**-nu* | do it while going upstream or uphill |
-| \**-wi* | do it while going downstream or downhill |
-| \**-dde* | do it in passing, without stopping |
-| \**-yo* | do it here and there, going about |
-| \**-mi* | do it while following someone |
+| \**-ɳōs* | go somewhere and do it there |
+| \**-cyā* | come here and do it |
+| \**-ʈóʂ* | do it on arriving |
+| \**-làp* | do it while going along |
+| \**-ɳàb* | do it while coming this way |
+| \**-ʈrɨ̀g* | do it and then leave |
+| \**-ɖrúɳ* | do it and then come back home |
+| \**-pyí* | do it while going upstream or uphill |
+| \**-ɭùm* | do it while going downstream or downhill |
+| \**-ŋɨ̀ñ* | do it in passing, without stopping |
+| \**-hú* | do it here and there, going about |
+| \**-nóʈ* | do it while following someone |
 
-So one root gives \**ni-kɨbbo-kɨsa-bba-o* "I went and dug yams", \**ni-kɨbbo-kɨsa-ha-o* "I dug yams and came home", \**ni-kɨbbo-kɨsa-yo-e* "I am going about digging yams". Earth has systems of this size only in central Australia, in Kaytetye and Arrernte, among people who also lived on long gathering rounds.
+So one root gives \**ní-ɭàɳ-ɳáyóc-ɳōs-šà* "I went and dug yams", \**ní-ɭàɳ-ɳáyóc-ɖrúɳ-šà* "I dug yams and came home", \**ní-ɭàɳ-ɳáyóc-hú-pʰì* "I am going about digging yams". Earth has systems of this size only in central Australia, in Kaytetye and Arrernte, among people who also lived on long gathering rounds.
 
 **Incorporation.** A generic noun (yam, water, bird, pig, honey, fire) is taken into the verb before the root, as above. Names, people and specific things stay outside.
 
 ### Pronouns
 
-Free pronouns exist only for emphasis and stand outside the verb: \**nɨna* (I), \**kana* (you), \**hana* (he, she), \**tana* (we), \**kaina* (you all), \**sina* (they).
+Free pronouns exist only for emphasis and stand outside the verb: \**níŋō* (I), \**ráŋō* (you), \**áŋō* (he, she), \**ñáŋō* (we), \**rávŋō* (you all), \**cāŋō* (they).
 
 ### Word order
 
@@ -117,91 +121,91 @@ Free. Since the verb carries subject and object, outside nouns go where the spea
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ni-kɨbbo-kɨsa-bba-o.* | 1SG-yam-dig-GO.AND-DONE | I went and dug yams. |
-| \**Bbɨku si-ddeki-wi-e.* | pig 3PL-hunt-DOWNSTREAM-GOING | They are hunting pig on the way downstream. |
-| \**Ka-mɨ-kɨla-ti-o.* | 2SG-1SG.OBJ-see-COME.AND-DONE | You came and saw me. |
-| \**Ni-kwitu-tsune-sɨ-o.* | 1SG-bird-hear-WHILE.GOING-DONE | I heard birds as I went along. |
-| \**Ka-hu-yo-e? – Ni-nɨmu-lika-ha-e.* | 2SG-go-ABOUT-GOING – 1SG-water-take-AND.HOME-GOING | Are you going about? – I'm fetching water. (A greeting.) |
+| \**Ní-ɭàɳ-ɳáyóc-ɳōs-šà.* | 1SG-yam-dig-GO.AND-DONE | I went and dug yams. |
+| \**Àslēr cā-šáñ-ɭùm-pʰì.* | pig 3PL-hunt-DOWNSTREAM-GOING | They are hunting pig on the way downstream. |
+| \**Rá-nū-ʈʰyò-cyā-šà.* | 2SG-1SG.OBJ-see-COME.AND-DONE | You came and saw me. |
+| \**Ní-ʈʰó-kʰākíɖ-làp-šà.* | 1SG-bird-hear-WHILE.GOING-DONE | I heard birds as I went along. |
+| \**Rá-ɖàyáš-hú-pʰì? – Ní-ɳò-à-ɖrúɳ-pʰì.* | 2SG-go-ABOUT-GOING – 1SG-water-take-AND.HOME-GOING | Are you going about? – I'm fetching water. (A greeting.) |
 
 ### Speech and use
 
-- **The greeting is a route.** People who meet on a path ask \**Ka-hu-yo-e?* "Are you going about?", and the answer must name the act and the movement: "I'm fetching water and coming back", "I'm following my brother". The movement matters more than the errand.
-- **Leaving.** No one leaves a camp without an associated-motion verb that says whether they will return: \**-ha* (and back home) or \**-tla* (and away). To leave with \**-tla* and come back is unlucky, because the ghosts of the camp were told one was gone and will have taken one's place by the fire. Such a person waits at the edge of camp until called in by name.
-- **The dead go downstream.** The dead are said to travel \**-wi*, down the rivers to the sea. Talk of a dead person uses \**-wi* on every verb, and a mourner who must go downstream says \**-dde* "in passing" so as not to seem to follow them.
-- **Requests from a distance.** It is polite to ask with \**-ti* "come and do": \**Ka-mɨ-teme-ti-e* "come and give me (some)", which leaves the hearer the choice of coming at all.
+- **The greeting is a route.** People who meet on a path ask \**Rá-ɖàyáš-hú-pʰì?* "Are you going about?", and the answer must name the act and the movement: "I'm fetching water and coming back", "I'm following my brother". The movement matters more than the errand.
+- **Leaving.** No one leaves a camp without an associated-motion verb that says whether they will return: \**-ɖrúɳ* (and back home) or \**-ʈrɨ̀g* (and away). To leave with \**-ʈrɨ̀g* and come back is unlucky, because the ghosts of the camp were told one was gone and will have taken one's place by the fire. Such a person waits at the edge of camp until called in by name.
+- **The dead go downstream.** The dead are said to travel \**-ɭùm*, down the rivers to the sea. Talk of a dead person uses \**-ɭùm* on every verb, and a mourner who must go downstream says \**-ŋɨ̀ñ* "in passing" so as not to seem to follow them.
+- **Requests from a distance.** It is polite to ask with \**-cyā* "come and do": \**Rá-nū-jrājrò-cyā-pʰì* "come and give me (some)", which leaves the hearer the choice of coming at all.
 
 ### Kin and colour
 
-**Kinship** is of the **Omaha** type, which goes with descent through the father: the mother's brother and his son are both \**pɨko*, whatever their generation, and the mother and her brother's daughter are both \**hɨna*.
+**Kinship** is of the **Omaha** type, which goes with descent through the father: the mother's brother and his son are both \**mì*, whatever their generation, and the mother and her brother's daughter are both \**yáʈ*.
 
-**Colours.** Seven basic terms, more than any neighbour: dark, pale, red, yellow, green, blue (\**kwɨlo*, also "river") and grey, the colour of ash and of the dead.
+**Colours.** Seven basic terms, more than any neighbour: dark, pale, red, yellow, green, blue (\**àʈʰáv*, also "river") and grey, the colour of ash and of the dead.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**kwatu* | person | |
-| \**bbaso* | man | |
-| \**ddeni* | woman | |
-| \**tsiyo* | child | |
-| \**tlapo* | father | |
-| \**hɨna* | mother; mother's brother's daughter | Omaha-type term |
-| \**simu* | sibling | |
-| \**yuwa* | grandparent | |
-| \**tlɨwa* | ghost | |
-| \**pɨtu* | head | |
-| \**tsɨ* | eye | |
-| \**nɨbbe* | ear | |
-| \**kwena* | hand | |
-| \**ddɨka* | foot | |
-| \**lɨha* | blood | |
-| \**hime* | bone | |
-| \**mutu* | heart | |
-| \**bbutla* | tree | |
-| \**hɨwa* | forest | |
-| \**lile* | leaf | |
-| \**nɨmu* | water | |
-| \**sɨka* | rain | |
-| \**kwɨlo* | river; blue | |
-| \**tepa* | stone | |
-| \**ddoya* | fire | |
-| \**hiso* | sun; day | |
-| \**yɨmɨ* | night | |
-| \**Tlaku* | the great moon; a month | |
-| \**Mɨtsi* | the small moon | |
-| \**tsitsi* | star | |
-| \**kɨbbo* | yam | |
-| \**sotla* | starch palm | |
-| \**bbiya* | honey | |
-| \**bbɨku* | pig | |
-| \**wasu* | dog | |
-| \**kwitu* | bird | |
-| \**tlalo* | fish | |
-| \**seyu* | snake | |
-| \**hu* | go | |
-| \**ya* | come | |
-| \**tlɨmo* | eat | |
-| \**nɨpa* | drink | |
-| \**kɨla* | see | |
-| \**tsune* | hear | |
-| \**wela* | say | |
-| \**teme* | give | |
-| \**lika* | take, fetch | |
-| \**kɨsa* | dig | |
-| \**ddeki* | hunt | |
-| \**palo* | carry | |
-| \**sotɨ* | cook | |
-| \**mɨne* | sleep | |
-| \**koha* | die | |
-| \**tsepa* | climb | |
-| \**kotɨ* | one | |
-| \**yepe* | two | |
-| \**tlaso* | three | |
-| \**kwiku* | four | |
+| \**cúp* | person | |
+| \**làhìt* | man | |
+| \**òpyáy* | woman | |
+| \**ɳīnpʰà* | child | |
+| \**ʈyē* | father | |
+| \**yáʈ* | mother; mother's brother's daughter | Omaha-type term |
+| \**ʈʰōñ* | sibling | |
+| \**hákʰē* | grandparent | |
+| \**búʈʰā* | ghost | |
+| \**ɖīk* | head | |
+| \**sè* | eye | |
+| \**ù* | ear | |
+| \**šās* | hand | |
+| \**yóg* | foot | |
+| \**kʰé* | blood | |
+| \**vrà* | bone | |
+| \**ʈʰà* | heart | |
+| \**ráj* | tree | |
+| \**hrūšēg* | forest | |
+| \**hí* | leaf | |
+| \**ɳò* | water | |
+| \**ɭōʈ* | rain | |
+| \**àʈʰáv* | river; blue | |
+| \**ŋí* | stone | |
+| \**hūg* | fire | |
+| \**ví* | sun; day | |
+| \**nùcà* | night | |
+| \**ɭò* | the great moon; a month | |
+| \**ɭīt* | the small moon | |
+| \**byíré* | star | |
+| \**ɭàɳ* | yam | |
+| \**mát* | starch palm | |
+| \**mō* | honey | |
+| \**àslēr* | pig | |
+| \**kòs* | dog | |
+| \**ʈʰó* | bird | |
+| \**gyóbò* | fish | |
+| \**sɨ̄hàɭ* | snake | |
+| \**ɖàyáš* | go | |
+| \**ɖúc* | come | |
+| \**ñè* | eat | |
+| \**ʈʰī* | drink | |
+| \**ʈʰyò* | see | |
+| \**kʰākíɖ* | hear | |
+| \**slác* | say | |
+| \**jrājrò* | give | |
+| \**à* | take, fetch | |
+| \**ɳáyóc* | dig | |
+| \**šáñ* | hunt | |
+| \**tʰājèñ* | carry | |
+| \**á* | cook | |
+| \**èɳ* | sleep | |
+| \**jlàdī* | die | |
+| \**ñíyyó* | climb | |
+| \**rúʈʰíd* | one | |
+| \**màd* | two | |
+| \**ʂūgát* | three | |
+| \**dīmì* | four | |
 
-**Loans.** None reach the proto-language. Branch 101.1, which now meets the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] along nearly a third of its border, took sea words from them, hearing their clicks as plain stops: \**ǀiku* "fish" became *tsiku* (sea fish, as against the river \**tlalo*), and \**tsuwaǃa* "boat" became *tsuwaka*. Both branches took \**łaqan* "field" from [[langfam-434n-1542e|Family 3]] as *tlaka*, the lateral fricative heard as the family's own *tl*; it takes the motion suffixes like any place: *ni-tlaka-hu-tla-o* "I went off to the fields".
+**Loans.** None reach the proto-language. Branch 101.1, which now meets the [[nahkhe]] of [[langfam-443n-1188e|Family 14]] along nearly a third of its border, took sea words from them, hearing their clicks as stops made at the nearest place in the mouth: \**ǀiku* "fish" became *tīkū* (sea fish, as against the river \**gyóbò*), and \**tsuwaǃa* "boat" became *cūvāʈā*, the click of the tongue tip heard as a retroflex. Both branches took \**łaqan* "field" from [[langfam-434n-1542e|Family 3]] as *hlākān*, the lateral fricative heard as the family's own *hl*; it takes the motion suffixes like any place: *ní-hlākān-ɖàyáš-ʈrɨ̀g-šà* "I went off to the fields".
 
 ### In the daughters
 
-- **Branch 101.1** (about 325,000 speakers, around 18°N 146°E, very wet forest at about 720 m near the coast) keeps all twelve motion suffixes and has added a thirteenth, *-tsuwa* "do it while going by boat", from the borrowed word for boat.
-- **Branch 101.2** (about 95,000, around 18°N 144°E, in much drier forest with about 800 mm of rain) lives on longer rounds between scarce water. It has split \**-bba* into "go near and do" and "go far, sleep there, and do", and its implosives have become plain *b* and *d*. Its greeting asks not where one is going but which water one is going to.
+- **Branch 101.1** (about 325,000 speakers, around 18°N 146°E, very wet forest at about 720 m near the coast) keeps all twelve motion suffixes and has added a thirteenth, *-cūv* "do it while going by boat", from the borrowed word for boat.
+- **Branch 101.2** (about 95,000, around 18°N 144°E, in much drier forest with about 800 mm of rain) lives on longer rounds between scarce water. It has split \**-ɳōs* into "go near and do" and "go far, sleep there, and do", and its aspirated stops have lost their puff of breath and fallen together with the plain ones. Its greeting asks not where one is going but which water one is going to.

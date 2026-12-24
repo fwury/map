@@ -43,48 +43,53 @@ The ancestor of the family was spoken 9,000 years ago or more in cold, misty mou
 |---|---|
 | Spoken | 9,000 years ago or more, around 7°S 137°E |
 | Homeland | cold, very wet mountain forest and páramo at about 2,100 m, with mist most days; hunting, gathering and the tending of wild pandanus groves |
-| Typology | fusional; nominative–accusative; verb–subject–object; prepositions; stem change by palatalisation |
+| Typology | tonal, with three level tones; fusional; nominative–accusative; verb–subject–object; prepositions; stem change by nasal softening |
 | Signature | body-tally counting: 27 points on the body, from the left little finger to the right, and the numbers are the names of the points |
 | Neighbours then | the ancestors of the other highland relic families nearby: [[langfam-078s-1391e|Family 116]], [[langfam-103s-1380e|Family 120]], [[langfam-057s-1389e|Family 179]], and [[langfam-017s-1377e|Family 99]] across the strait |
 
 ### Sounds
 
-**Consonants.** Nineteen. Eight consonants have a **palatal** partner, written with a cedilla below, as in Latvian: *ķ* (/c/), *ģ* (/ɟ/), *ņ* (/ɲ/), *ļ* (/ʎ/), *ŗ* (a palatal r) and *ş* (/ʃ/).
+**Consonants.** Fourteen. There is no *p*, and no plain voiced stop: *b, d, j* and *g* occur only with a short nasal before them, written small, as part of the same consonant. *ⁿj* is the sound of English *nj* in *injure*, *ñ* is a palatal *n* as in Spanish, *β* is a *v* made with both lips, and *ʔ* is the catch in the throat between the two halves of English *uh-oh*.
 
-| | Labial | Alveolar | Palatal | Velar |
-|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**ķ* | \**k* |
-| Voiced stop | \**b* | \**d* | \**ģ* | \**g* |
-| Nasal | \**m* | \**n* | \**ņ* | |
-| Fricative | | \**s* | \**ş* | |
-| Lateral | | \**l* | \**ļ* | |
-| Rhotic | | \**r* | \**ŗ* | |
-| Glide | \**w* | | \**y* | |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | | \**t* | | \**k* | \**ʔ* |
+| Prenasalised | \**ᵐb* | \**ⁿd* | \**ⁿj* | \**ᵑg* | |
+| Nasal | \**m* | \**n* | \**ñ* | | |
+| Fricative | \**β* | \**s* | | | |
+| Tap | | \**r* | | | |
+| Glide | \**w* | | | | |
 
-**Vowels.** Five: *a, e, i, o, u*.
+**Vowels.** Ten: seven plain, *a, e, ə, i, ɨ, o, u*, and three nasal, *ã, ĩ, ũ*. *ɨ* is said with the tongue drawn back from *i*, and *ə* is the vowel at the start of English *about*. Only the vowels at the three corners of the mouth can be nasal.
 
-**Syllables and stress.** Syllables are V, CV, VC or CVC. Stress falls on the first syllable of the stem.
+**Syllables and tone.** Every syllable is one consonant and one vowel, with no clusters and no closing consonants. Every syllable has one of three level tones: high (\**sí* "heart"), mid (\**tī* "pig") or low (\**βù* "stream"). Many words are a single syllable, so tone carries much of the vocabulary: \**wē* "head" differs only in tone from \**wè* "ridge", and \**ñèʔé* "child" from \**mí-* "eat".
 
-**Softening.** The heart of the grammar is a regular change at the end of a stem: *t* and *k* become *ķ*, *d* and *g* become *ģ*, *n* becomes *ņ*, *l* becomes *ļ*, *r* becomes *ŗ*, and *s* becomes *ş*. Labials do not soften. Softening marks the **other one**: the plural of nouns, the past of verbs, the plural of pronouns, and the right-hand side in counting. Scholars trace it to an old suffix \**-i* (?), "the second, the far one", which had already merged into the stem in the proto-language.
+**Softening.** The heart of the grammar is a regular change in the last consonant of a stem, which takes on a nasal sound:
+
+| Plain | \**t* | \**k*, \**ʔ* | \**s* | \**β* | \**r* | \**w* |
+|---|---|---|---|---|---|---|
+| Softened | \**ⁿd* | \**ᵑg* | \**ⁿj* | \**ᵐb* | \**n* | \**m* |
+
+A noun whose last consonant is nasal already has nothing left to soften, and turns its last tone over instead: a low tone becomes high, and a mid or high tone becomes low. Softening marks the **other one**: the plural of nouns, the past of verbs, the plural of pronouns, and the right-hand side in counting. Scholars trace it to an old suffix \**-ĩ̀* (?), "the second, the far one", whose nasality moved forward into the stem and whose low tone was left behind where the nasality had nowhere to go. On Earth, the Terena language of Brazil does the same kind of thing for "my": a nasal quality runs through the word until it meets a stop, and gives that stop a nasal beginning.
 
 ### Nouns
 
-Nouns have two numbers, the plain singular and the softened plural: \**kosul* "pig", \**kosuļ* "pigs"; \**mun* "house", \**muņ* "houses". An object takes \**-un* after a consonant and \**-n* after a vowel. Other relations are shown by prepositions: \**ma* "in, at", \**do* "to", \**ser* "from", \**ewi* "with". Possessors follow: \**mun udo* "my house".
+Nouns have two numbers, the plain singular and the softened plural: \**tī* "pig", \**ⁿdī* "pigs"; \**sèʔɨ̄* "house", \**sèᵑgɨ̄* "houses". With a nasal consonant the tone turns instead: \**βīⁿjī* "tree", \**βīⁿjì* "trees". An object takes \**-ñò*, which does not soften. Other relations are shown by prepositions: \**nə́* "in, at", \**tá* "to", \**nò* "from", \**sā* "with". Possessors follow: \**sèʔɨ̄ wō* "my house".
 
 ### Verbs
 
-Verbs take a single ending that shows person, number and tense together. The past softens the stem and changes the ending:
+Verbs take a single ending that shows person, number and tense together. The past softens the stem and turns over the tone of the ending, by the same rule as in nouns (low to high, mid and high to low):
 
 | | Present | Past |
 |---|---|---|
-| 1st singular | \**tal-u* "I see" | \**taļ-i* "I saw" |
-| 2nd singular | \**tal-e* | \**taļ-ie* |
-| 3rd singular | \**tal-a* | \**taļ-o* |
-| 1st plural | \**tal-um* | \**taļ-im* |
-| 2nd plural | \**tal-es* | \**taļ-is* |
-| 3rd plural | \**tal-an* | \**taļ-on* |
+| 1st singular | \**kéwī-kī* "I see" | \**kémī-kì* "I saw" |
+| 2nd singular | \**kéwī-wò* | \**kémī-wó* |
+| 3rd singular | \**kéwī-wì* | \**kémī-wí* |
+| 1st plural | \**kéwī-ré* | \**kémī-rè* |
+| 2nd plural | \**kéwī-sī* | \**kémī-sì* |
+| 3rd plural | \**kéwī-ní* | \**kémī-nì* |
 
-Verbs whose stem ends in a labial cannot soften, and mark the past with the endings alone: \**kop-a* "carries", \**kop-o* "carried". A future is made with the verb \**wo-* "go" before the main verb.
+Verbs whose last consonant is nasal already cannot soften, and mark the past by the tone of the ending alone: \**ᵑgúᵑgé-wì* "comes", \**ᵑgúᵑgé-wí* "came". A future is made with the verb \**ñúsì̃-* "go" before the main verb.
 
 ### Pronouns
 
@@ -92,9 +97,9 @@ The plural pronouns are the singulars softened.
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**udo* | \**uģo* |
-| 2nd | \**wari* | \**waŗi* |
-| 3rd | \**olo* | \**oļo* |
+| 1st | \**wō* | \**mō* |
+| 2nd | \**tú* | \**ⁿdú* |
+| 3rd | \**ráʔə̄* | \**ráᵑgə̄* |
 
 ### Numbers
 
@@ -102,24 +107,24 @@ The family's signature is **counting on the body**. The counter touches 27 point
 
 | Points | Left side (plain) | Centre | Right side (softened) |
 |---|---|---|---|
-| little finger | \**mik* 1 | | \**miķ* 27 |
-| ring finger | \**tobel* 2 | | \**tobeļ* 26 |
-| middle finger | \**ipan* 3 | | \**ipaņ* 25 |
-| index finger | \**surat* 4 | | \**suraķ* 24 |
-| thumb | \**gog* 5 | | \**goģ* 23 |
-| wrist | \**ewel* 6 | | \**eweļ* 22 |
-| forearm | \**damok* 7 | | \**damoķ* 21 |
-| elbow | \**kun* 8 | | \**kuņ* 20 |
-| upper arm | \**ibas* 9 | | \**ibaş* 19 |
-| shoulder | \**poter* 10 | | \**poteŗ* 18 |
-| neck | \**alod* 11 | | \**aloģ* 17 |
-| ear | \**sen* 12 | | \**seņ* 16 |
-| eye | \**weno* 13 | | |
-| nose | | \**tup* 14 | |
+| little finger | \**ʔúᵑgā̃* 1 | | \**ʔúᵑgà̃* 27 |
+| ring finger | \**rū̃* 2 | | \**nū̃* 26 |
+| middle finger | \**nàtē* 3 | | \**nàⁿdē* 25 |
+| index finger | \**kēwó* 4 | | \**kēmó* 24 |
+| thumb | \**βèñə̀* 5 | | \**βèñə́* 23 |
+| wrist | \**ʔɨ̀ᵑgú̃* 6 | | \**ʔɨ̀ᵑgù̃* 22 |
+| forearm | \**rù* 7 | | \**nù* 21 |
+| elbow | \**sàkí* 8 | | \**sàᵑgí* 20 |
+| upper arm | \**kéⁿdɨ̀* 9 | | \**kéⁿdɨ́* 19 |
+| shoulder | \**tì̃* 10 | | \**ⁿdì̃* 18 |
+| neck | \**ᵐbī* 11 | | \**ᵐbì* 17 |
+| ear | \**βà* 12 | | \**ᵐbà* 16 |
+| eye | \**sà* 13 | | |
+| nose | | \**mētē* 14 | |
 
-The right eye, 15, is \**weno ser tup* "eye from the nose", the one point whose name could not soften (it ends in a vowel). Above 27, the counter says \**wiru* "a body" and starts again: 30 is \**wiru ipan*, "a body and the middle finger". Every point is a numeral and a body word at once: \**kun* means both "elbow" and "eight".
+The right eye, 15, is \**sà nò mētē* "eye from the nose", the one point whose name is never softened, because the softened form would be \**ⁿjà*, the word for a ghost, and nobody would say that while touching a living face. Above 27, the counter says \**ⁿdá̃* "a body" and starts again: 30 is \**ⁿdá̃ nàtē*, "a body and the middle finger". Every point is a numeral and a body word at once: \**sàkí* means both "elbow" and "eight".
 
-The system grew from tallying, not from arithmetic. It was used to count pigs, gifts and the days of mourning, and to keep count, finger by finger, in exchanges that lasted months. Through the country of Family 120, the system spread south to [[langfam-118s-1368e|Family 140]], which took it over whole.
+The system grew from tallying, not from arithmetic. It was used to count pigs, gifts and the days of mourning, and to keep count, finger by finger, in exchanges that lasted months. Through the country of Family 120, the system spread south to [[langfam-118s-1368e|Family 140]], which took it over whole. The same 27 points are also the core of the count to the north in Branch 18.2 of [[langfam-434n-1217e|Family 18]], which runs on down the legs to 47: it spread between the two families along the trade paths, taught by hand contact, one trader moving another's finger from point to point.
 
 ### Word order
 
@@ -129,17 +134,17 @@ Verb, subject, object. Adjectives and possessors follow the noun, and prepositio
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Taļ-i udo kosul-un.* | see.PAST-1SG 1SG pig-OBJ | I saw the pig. |
-| \**An-an kosuļ seņ.* | be-3PL pig.PL ear.RIGHT | There are sixteen pigs. |
-| \**Kop-o olo pasik-un do mun udo.* | carry-PAST.3SG 3SG pandanus-OBJ to house 1SG | She carried the pandanus to my house. |
-| \**Wo-um uģo ser ģiri ma gaŗ.* | go-1PL 1PL from ridge in mist.PL | We are going from the ridge into the mists. |
+| \**Kémī-kì wō tī-ñò.* | see.PAST-1SG 1SG pig-OBJ | I saw the pig. |
+| \**Ní̃-ní ⁿdī ᵐbà.* | be-3PL pig.PL ear.RIGHT | There are sixteen pigs. |
+| \**Má-wí ráʔə̄ ⁿdà-ñò tá sèʔɨ̄ wō.* | carry-PAST.3SG 3SG pandanus-OBJ to house 1SG | She carried the pandanus to my house. |
+| \**Ñúsì̃-ré mō nò wè nə́ sùⁿdí.* | go-1PL 1PL from ridge in mist.PL | We are going from the ridge into the mists. |
 
 ### Speech and use
 
 - **Counting people.** Counting living people on one's own body was believed to draw the dead toward them. People were counted on a knotted cord instead, or on a carved wooden figure kept for the purpose. Counting the dead at a funeral was done on the chief mourner's body, and the point reached was then not touched for a year.
 - **Silent numbers.** In bargaining, numbers were often given without words, by touching a point and holding it. A touched point was binding; a spoken number was only an offer.
 - **Kin.** Kinship was of the Crow type, reckoned through the mother's line: a father's sister's daughter was called "father's sister", whatever her age.
-- **Address.** Elders were addressed in the plural, softened forms: \**waŗi*, "you (many)". Using a bare \**wari* to an elder was the speech of a child.
+- **Address.** Elders were addressed in the plural, softened form: \**ⁿdú*, "you (many)". Using a bare \**tú* to an elder was the speech of a child.
 
 ### Vocabulary
 
@@ -147,59 +152,59 @@ The vocabulary is that of hunters and gatherers in cold, wet cloud forest, with 
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ilom* | person | |
-| \**pared* | man | |
-| \**susa* | woman | |
-| \**bil* | child | |
-| \**ader* | father | |
-| \**omo* | mother | |
-| \**tutel* | father's sister; her daughter | Crow merging |
-| \**ģoru* | head | |
-| \**weno* | eye; thirteen | |
-| \**sen* | ear | |
-| \**tup* | nose; fourteen | |
-| \**kun* | elbow; eight | |
-| \**gog* | thumb; five | |
-| \**wiru* | body; twenty-seven | |
-| \**ulip* | heart | |
-| \**seram* | ghost | |
-| \**ģiri* | ridge | |
-| \**gar* | mist | pl. \**gaŗ* |
-| \**masul* | moss | |
-| \**dawet* | frost | |
-| \**domo* | rain | |
-| \**inik* | stream | |
-| \**bodo* | stone | |
-| \**abal* | tree | |
-| \**pasik* | pandanus | |
-| \**pasiķ* | pandanus grove | literally "pandanus trees", the plural |
-| \**kosul* | pig | |
-| \**tem* | bird | |
-| \**dodi* | marsupial | |
-| \**mun* | house | |
-| \**suwa* | fire | |
-| \**ras* | sun; day | |
-| \**urun* | the great moon; a month | |
-| \**owet* | the small moon | |
-| \**teper* | star | |
-| \**olok* | night | |
-| \**an-* | be | |
-| \**wo-* | go; future | |
-| \**dun-* | come | |
-| \**tal-* | see | |
-| \**ores-* | hear | |
-| \**amek-* | say | |
-| \**pok-* | eat | |
-| \**kop-* | carry | |
-| \**sil-* | gather | |
-| \**uduk-* | die | |
+| \**ⁿdú̃* | person | |
+| \**kì̃* | man | |
+| \**rì* | woman | |
+| \**ñèʔé* | child | |
+| \**mī* | father | |
+| \**wɨ̀wà̃* | mother | |
+| \**rò* | father's sister; her daughter | Crow merging |
+| \**wē* | head | |
+| \**sà* | eye; thirteen | |
+| \**βà* | ear | |
+| \**mētē* | nose; fourteen | |
+| \**sàkí* | elbow; eight | |
+| \**βèñə̀* | thumb; five | |
+| \**ⁿdá̃* | body; twenty-seven | |
+| \**sí* | heart | |
+| \**ⁿjà* | ghost | |
+| \**wè* | ridge | |
+| \**sùtí* | mist | pl. \**sùⁿdí* |
+| \**tá̃* | moss | |
+| \**nà̃* | frost | |
+| \**ká̃* | rain | |
+| \**βù* | stream | |
+| \**tɨ́* | stone | |
+| \**βīⁿjī* | tree | |
+| \**ⁿdà* | pandanus | |
+| \**ⁿdá* | pandanus grove | literally "pandanus trees", the plural |
+| \**tī* | pig | |
+| \**wú* | bird | |
+| \**mīsè* | marsupial | |
+| \**sèʔɨ̄* | house | |
+| \**mɨ̀* | fire | |
+| \**wá* | sun; day | |
+| \**kèᵐbá* | the great moon; a month | |
+| \**βí̃* | the small moon | |
+| \**wéⁿdá* | star | |
+| \**ʔī* | night | |
+| \**ní̃-* | be | |
+| \**ñúsì̃-* | go; future | |
+| \**ᵑgúᵑgé-* | come | |
+| \**kéwī-* | see | |
+| \**ᵐbúkù-* | hear | |
+| \**wá̃wē-* | say | |
+| \**mí-* | eat | |
+| \**má-* | carry | |
+| \**mó-* | gather | |
+| \**βī̃-* | die | |
 
-**Colours.** Three basic terms: \**sowe* (white, pale, misty), \**dum* (black, dark), and \**kiri* (red, yellow).
+**Colours.** Three basic terms: \**núⁿdɨ́* (white, pale, misty), \**wìkè* (black, dark), and \**ⁿjūrú* (red, yellow).
 
-**Loans.** The farmers of [[langfam-366s-1352e|Family 12]], who reached the family's southern edge later, are the source of most farming words in Branches 112.2 and 112.3. Their retroflex consonants, marked with a dot below, were heard as this family's palatals: \**ṣə́ŋ* "pig" became *şen* (a tame pig, beside the wild \**kosul*), \**kôḷ* "tuber" became *koļ*, and \**ṭâl* "village" became *ķal*. Because these words began life already "softened", their plurals add *-i* instead: *şeŋi* "tame pigs".
+**Loans.** The farmers of [[langfam-366s-1352e|Family 12]], who reached the family's southern edge later, are the source of most farming words in Branches 112.2 and 112.3. Their retroflex consonants, marked with a dot below, were heard as this family's only palatals, *ⁿj* and *ñ*, a vowel was added after every final consonant, and a falling tone was spread over two syllables, high and then low: \**ṣə́ŋ* "pig" became *ⁿjə́nə̀* (a tame pig, beside the wild \**tī*), \**kôḷ* "tuber" became *kóñò*, and \**ṭâl* "village" became *ⁿjárà*. Because these words have nasal consonants from the start, they sound already "softened", and their plurals are made by tone alone: *ⁿjə́nə́* "tame pigs".
 
 ### In the daughters
 
-- **Branch 112.1** (about 187,000 speakers, around 9°S 137°E, hunters and gatherers in cold rainforest at about 2,000 m) is the most conservative. It keeps the 27-point count in daily use and all six palatals.
-- **Branch 112.2** (about 109,000, around 8°S 138°E, at about 2,100 m, part farmers, part herders) borrowed many farming and stock words from Family 12. It has lost the softened past: verbs now mark the past with a suffix *-ka*, while softening survives only in the plural.
-- **Branch 112.3** (about 28,000, around 6°S 138.5°E, farmers on the páramo at 2,450 m) has merged the palatals with plain consonants at the end of a word, so the plural is now marked mainly by stress. It counts to 41 by adding points on the chest and belly.
+- **Branch 112.1** (about 187,000 speakers, around 9°S 137°E, hunters and gatherers in cold rainforest at about 2,000 m) is the most conservative. It keeps the 27-point count in daily use, all three tones and every kind of softening.
+- **Branch 112.2** (about 109,000, around 8°S 138°E, at about 2,100 m, part farmers, part herders) borrowed many farming and stock words from Family 12. It has lost the softened past: verbs now mark the past with a suffix *-ka*, while softening survives only in the plural. Mid and low tones have merged there, leaving two.
+- **Branch 112.3** (about 28,000, around 6°S 138.5°E, farmers on the páramo at 2,450 m) has lost the nasal part of its prenasalised stops and then their voice, so that \**tī* and \**ⁿdī* have both become *ti*. The plural is now marked mainly by tone, and every noun turns over its last tone as only the nasal ones once did: *tī* "pig", *tì* "pigs". It counts to 41 by adding points on the chest and belly.

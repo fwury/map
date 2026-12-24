@@ -6,3 +6,5 @@ for b in 1 2; do
   python3 planning/conlang/sca.py $D/29.$b.rules $D/proto.tsv > $D/29.$b.tsv
   python3 planning/conlang/sca.py $D/29.$b.rules $D/proto-extra.tsv > $D/29.$b.extra.tsv
 done
+# Inflected forms of 29.1, for the examples in the article:
+#   python3 planning/conlang/sca.py $D/29.1.rules $D/29.1.forms.tsv

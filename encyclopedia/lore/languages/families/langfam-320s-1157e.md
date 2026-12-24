@@ -42,33 +42,47 @@ The ancestor of the family is known only in outline. It is a survivor of the old
 |---|---|
 | Spoken | 9,000 years ago or more, around 32°S 116°E |
 | Homeland | wooded grassland and open steppe with long, frosty winters and little rain; grazing, herding and the harvest of wild seed-grass, with the first small grain plots |
-| Typology | fusional, with stem alternations; active–stative; subject–object–verb; postpositions; three consonant lengths |
+| Typology | fusional, with stem alternations; active–stative; subject–object–verb; postpositions; number shown by three grades of the first consonant |
 | Signature | four-quarter space: places are given by the four quarters of the speaker's own four-legged body, and the hind quarters are also the unseen and the past |
 | Neighbours then | the older Hittup languages to the north, from which [[langfam-146s-1321e|Family 23]] later came; human foragers and herders of the older mosaic to the east |
 
 ### Sounds
 
-A Hittup breathes with the lungs of a horse-sized body, and can hold a sound far longer than a human. The language uses this: its continuant consonants (fricatives, nasals and liquids) come in **three lengths**, short, long and overlong, written single, double and triple: \**walo* "tree", \**wallo* "trees", \**walllo* "the woods". An overlong consonant is held about three times as long as a short one. On Earth, Estonian also has three degrees of length; here they carry grammar. Stops have only short and long.
+A Hittup breathes with the lungs of a horse-sized body, and can keep its voice going far longer than a human. The language makes much of the voice: whether it is off, on, or humming through the nose at the start of a word is part of the grammar.
 
-**Consonants.** Sixteen, all voiceless except the sonorants. Family 23 has only voiced stops; this family has none.
+**Consonants.** Seventeen. *ñ* is the *ny* of *canyon* and *ŋ* the *ng* of *sing*, which here may begin a word. Family 23 has only voiced stops; this family has both kinds.
 
-| | Labial | Alveolar | Velar | Labio-velar | Glottal |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
-| Stop | \**p* | \**t* | \**k* | \**kʷ* | \**ʔ* |
-| Fricative | \**f* | \**s* | \**x* | | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | | |
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
+| Fricative | | \**s*, \**z* | | | \**h* |
 | Liquid | | \**l*, \**r* | | | |
-| Glide | \**w* | \**y* | | | |
+| Glide | \**w* | | \**y* | | |
 
-**Syllables.** CV or CVC, and a word may begin with a vowel. Roots are mostly one or two syllables (\**tok* "foreleg", \**karak* "wolf"). Stress falls on the first syllable.
+**Three grades.** A consonant at the start of a noun can stand in three **grades**: voiceless, voiced and nasal.
+
+| Voiceless | Voiced | Nasal |
+|---|---|---|
+| \**p* | \**b* | \**m* |
+| \**t* | \**d* | \**n* |
+| \**k* | \**g* | \**ŋ* |
+| \**s* | \**z* | \**ñ* |
+
+The grades show number: \**pari* "tree", \**bari* "trees", \**mari* "the woods". On Earth, Fula in West Africa also changes the first consonant of a noun between singular and plural.
+
+**Vowels.** Four: *a i ɨ u*. *ɨ* is said with the tongue high and in the middle of the mouth. There is no *e* or *o*, but next to *h* and *ŋ* the high vowels are said lower, so that *i* sounds much like *e* and *u* like *o*.
+
+**Syllables.** A syllable is a vowel, with or without one consonant before it, and only *m* or *n* may close it: \**tan* "foreleg", \**haki* "river". Stress falls on the first syllable, where the grade is heard. There is no tone and no contrast of length.
 
 ### Nouns
 
-Nouns change their stems in two ways, and both are fused into the root rather than added as suffixes.
-- **Number by length.** The consonant after the root's first vowel is lengthened one step for the plural and two for the collective, a whole herd or wood: \**karak* "wolf", \**karrak* "wolves", \**karrrak* "a pack". Where that consonant is a stop, there is only a plural: \**tok* "foreleg", \**tokk* "forelegs".
-- **The doer form.** A noun that acts on purpose takes a doer form. A final stop becomes a fricative (*p* > *f*, *t* > *s*, *k* > *x*): \**karak* > \**karax*. A noun ending in a vowel adds \**-s*, and one ending in a sonorant adds \**-as*: \**pul* "child" > \**pulas*.
+Nouns change in two ways, and both are fused into the word.
+- **Number by grade.** The first consonant moves one grade for the plural and two for the collective, a whole herd or wood: \**kɨbu* "wolf", \**gɨbu* "wolves", \**ŋɨbu* "a pack"; \**tan* "foreleg", \**dan* "forelegs". A noun that is already voiced in the singular has only one step left, and uses the nasal for both. A noun that begins with a nasal, *h*, a liquid, a glide or a vowel does not change, and its number is left to the setting or to \**umhi* "many".
+- **The doer form.** A noun that acts on purpose takes a doer form. One ending in a vowel closes with *-n*: \**kɨbu* > \**kɨbun*. One ending in a nasal opens with *-ɨ*: \**alim* "person" > \**alimɨ*.
 
-**Kinship** is of the generational (Hawaiian) type. \**neti* covers mother and every woman of her generation in the herd-lineage; \**hokar* every man of it; \**sel* every sibling and cousin; \**pul* every child, foal, niece and nephew.
+**Kinship** is of the generational (Hawaiian) type. \**ña* covers mother and every woman of her generation in the herd-lineage; \**gan* every man of it; \**rɨgawu* every sibling and cousin; \**pɨwu* every child, foal, niece and nephew.
 
 ### Verbs
 
@@ -76,55 +90,57 @@ Person and aspect are fused in one ending:
 
 | | Ongoing | Done |
 |---|---|---|
-| I | \**-an* | \**-aŋ* |
-| you | \**-it* | \**-es* |
-| he, she, it | \**-u* | \**-or* |
-| we | \**-anu* | \**-aŋka* |
-| you all | \**-itu* | \**-esa* |
-| they | \**-ul* | \**-ol* |
+| I | \**-ñu* | \**-mu* |
+| you | \**-ti* | \**-dɨ* |
+| he, she, it | \**-hu* | \**-ru* |
+| we | \**-lin* | \**-lam* |
+| you all | \**-tun* | \**-tam* |
+| they | \**-nim* | \**-num* |
 
-**Active and stative.** Alignment is active–stative. The subject of an act done on purpose (run, graze, speak, take) is in the doer form; the subject of what simply happens (sleep, fall, die, be cold) is in the plain form, like an object: \**pulas hamor* "the child ran", but \**pul nawor* "the child fell asleep".
+Verbs do not take grades: their first consonant never changes.
+
+**Active and stative.** Alignment is active–stative. The subject of an act done on purpose (run, graze, speak, take) is in the doer form; the subject of what simply happens (sleep, fall, die, be cold) is in the plain form, like an object: \**pɨwun lumruru* "the child ran", but \**pɨwu saru* "the child fell asleep".
 
 ### Four-quarter space
 
-The family's signature is its frame of space. A Hittup's body is long and broad, and it cannot turn on the spot or see straight behind it. The language has no words for "left", "right", "front" or "behind" alone. Instead it divides the space around the body into **four quarters**, built from \**tok* (foreleg), \**hur* (hindleg), \**sil* (near side, the left) and \**kam* (off side, the right):
+The family's signature is its frame of space. A Hittup's body is long and broad, and it cannot turn on the spot or see straight behind it. The language has no words for "left", "right", "front" or "behind" alone. Instead it divides the space around the body into **four quarters**, built from \**tan* (foreleg), \**hun* (hindleg), \**sɨn* (near side, the left) and \**kɨ* (off side, the right):
 
 | Quarter | Form | Also means |
 |---|---|---|
-| near-fore | \**toksil* | where a guest is met |
-| off-fore | \**tokkam* | where one looks for the road |
-| near-hind | \**hursil* | where a foal follows |
-| off-hind | \**hurkam* | where one is spoken ill of |
-| between the fores | \**toktok* | straight ahead; now |
-| between the hinds | \**hurhur* | the blind place; unseen; long ago |
+| near-fore | \**tansɨn* | where a guest is met |
+| off-fore | \**tankɨ* | where one looks for the road |
+| near-hind | \**hunsɨn* | where a foal follows |
+| off-hind | \**hunkɨ* | where one is spoken ill of |
+| between the fores | \**tantan* | straight ahead; now |
+| between the hinds | \**hunhun* | the blind place; unseen; long ago |
 
-A quarter word follows a noun as a postposition and means that thing's quarter: \**ne hurkam* "at my off-hind". On its own, at the head of the sentence, it means the speaker's.
+A quarter word follows a noun as a postposition and means that thing's quarter: \**lan hunkɨ* "at my off-hind". On its own, at the head of the sentence, it means the speaker's.
 
-**The hind as unseen and past.** Since nothing behind the hips can be seen, \**hurhur* also marks an event the speaker did not see, and an event long past. A statement with \**hurhur* is both "behind me" and "out of my sight". Later scholars count it an evidential (a mark of how the speaker knows something).
+**The hind as unseen and past.** Since nothing behind the hips can be seen, \**hunhun* also marks an event the speaker did not see, and an event long past. A statement with \**hunhun* is both "behind me" and "out of my sight". Later scholars count it an evidential (a mark of how the speaker knows something).
 
 ### Pronouns
 
-\**ne* (I), \**ko* (you), \**ta* (he, she, it); the plurals add \**-mu*: \**nemu*, \**komu*, \**tamu*. The doer forms add \**-s*: \**nes*, \**kos*, \**nemus*.
+\**lan* (I), \**sum* (you), \**un* (he, she, it); the plurals add \**-rɨ*: \**lanrɨ*, \**sumrɨ*, \**unrɨ*. The doer forms follow the rule for nouns: \**lanɨ*, \**sumɨ*, \**lanrɨn*. Pronouns take no grades.
 
 ### Word order
 
-Subject, object, verb, with postpositions and the quarter words after their nouns. Adjectives follow the noun. Questions end in \**-ha*.
+Subject, object, verb, with postpositions and the quarter words after their nouns. Adjectives follow the noun. Questions end in \**-si*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Toksil nes pilu sekaŋ.* | near-fore 1SG.DOER herd see-1SG.DONE | I saw the herd off to my near-fore (ahead and to my left). |
-| \**Pul nawor.* | child sleep-3.DONE | The child fell asleep. (Plain subject: sleep simply happens.) |
-| \**Hurhur karrax pul kʷenol.* | between.hinds wolf.PL.DOER foal take-3PL.DONE | Wolves took a foal behind my back (I did not see it). |
-| \**Kos ne hurkam rekes-ha?* | 2SG.DOER 1SG off-hind speak-2SG.DONE-Q | Did you speak at my off-hind? (Did you talk about me behind my back?) |
+| \**Tansɨn lanɨ bunbum rinmu.* | near-fore 1SG.DOER herd see-1SG.DONE | I saw the herd off to my near-fore (ahead and to my left). |
+| \**Pɨwu saru.* | child sleep-3.DONE | The child fell asleep. (Plain subject: sleep simply happens.) |
+| \**Hunhun gɨbun pɨwu himŋunum.* | between.hinds wolf.PL.DOER foal take-3PL.DONE | Wolves took a foal behind my back (I did not see it). |
+| \**Sumɨ lan hunkɨ wiwɨsidɨ-si?* | 2SG.DOER 1SG off-hind speak-2SG.DONE-Q | Did you speak at my off-hind? (Did you talk about me behind my back?) |
 
 ### Speech and use
 
 - **Meeting on the near side.** A visitor comes up on the host's near side and stops at the near-fore, where the host can see them with both eyes. To come up on the off side is rude; to come up from behind is an attack.
 - **The off-hind.** Slander is "speaking at someone's off-hind". In a lineage assembly, the accused has the right to turn so that their accuser stands at their near-fore, and the case cannot go on until they have.
-- **Drawn speech.** Oaths, mourning and the judgements of the herd-lineage are spoken with every continuant drawn out to its overlong length, a slow, swelling sound that only Hittup lungs can sustain. Since length then no longer marks number, "many" is said with a separate word, \**sumo*. A sentence that begins to be drawn out halfway is heard as a threat.
-- **Greeting.** "Are you at my fore?" (\**Toktok ait-ha?*, be-2SG-Q); the answer is "at your fore" (\**Ko toktok*).
+- **Drawn speech.** Oaths, mourning and the judgements of the herd-lineage are spoken on one unbroken voice, with every vowel drawn out, a slow, swelling sound that only Hittup lungs can sustain. Since the voice never stops, *p t k s* come out as *b d g z*. The voiceless and voiced grades then sound alike and no longer mark number, so "many" is said with a separate word, \**umhi*. A sentence that begins to be drawn out halfway is heard as a threat.
+- **Greeting.** "Are you at my fore?" (\**Tantan hɨti-si?*, be-2SG-Q); the answer is "at your fore" (\**Sum tantan*).
 
 ### Vocabulary
 
@@ -132,65 +148,65 @@ The vocabulary is that of grazers on cold, open ground with scattered woods. It 
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**kamor* | person, a Hittup | |
-| \**sitap* | human | "two-step" |
-| \**neti* | mother; women of her generation | Hawaiian-type kinship |
-| \**hokar* | father; men of his generation | |
-| \**sel* | sibling, cousin | |
-| \**pul* | child, foal | |
-| \**koŋ* | grandparent | |
-| \**liŋ* | eye | |
-| \**pafe* | ear | |
-| \**tam* | mouth | |
-| \**kelu* | hand | |
-| \**tok* | foreleg | |
-| \**hur* | hindleg, haunch | |
-| \**sil* | near side, left flank | |
-| \**kam* | off side, right flank | |
-| \**kʷep* | hoof | |
-| \**mor* | barrel, lower chest | "the breath store" |
-| \**hal* | breath | |
-| \**las* | blood | |
-| \**hep* | grass | colour word \**hepe*, green-yellow |
-| \**pola* | seed-grass | harvested wild |
-| \**kerap* | grain (?) | |
-| \**walo* | tree | \**wallo*, trees; \**walllo*, the woods |
-| \**lasek* | open steppe | |
-| \**remor* | stone | |
-| \**ime* | water | |
-| \**imot* | river | |
-| \**fosa* | snow | |
-| \**kiŋ* | frost | |
-| \**hawu* | wind | |
-| \**tiŋ* | fire | |
-| \**elak* | sun | |
-| \**mari* | the great moon; a month | |
-| \**ulem* | night | |
-| \**karak* | wolf | |
-| \**pilu* | herd | |
-| \**sefa* | track, road | |
-| \**sumi* | milk | |
-| \**pes* | white, pale | four colour terms |
-| \**kul* | dark | |
-| \**raŋ* | red, brown | |
-| \**a-* | be | |
-| \**sek-* | see | |
-| \**rek-* | speak | |
-| \**hum-* | graze, eat | |
-| \**kʷen-* | take | |
-| \**mes-* | go | |
-| \**ham-* | run | |
-| \**fis-* | turn round | slow and costly for a Hittup |
-| \**naw-* | sleep | stative |
-| \**kus-* | die | stative |
+| \**alim* | person, a Hittup | |
+| \**in* | human | "two-step" |
+| \**ña* | mother; women of her generation | Hawaiian-type kinship |
+| \**gan* | father; men of his generation | |
+| \**rɨgawu* | sibling, cousin | |
+| \**pɨwu* | child, foal | |
+| \**ŋumlu* | grandparent | |
+| \**ŋuwan* | eye | |
+| \**tɨdun* | ear | |
+| \**dinrim* | mouth | |
+| \**imrun* | hand | |
+| \**tan* | foreleg | |
+| \**hun* | hindleg, haunch | |
+| \**sɨn* | near side, left flank | |
+| \**kɨ* | off side, right flank | |
+| \**gimgi* | hoof | |
+| \**lɨrɨ* | barrel, lower chest | "the breath store" |
+| \**sɨm* | breath | |
+| \**suwɨm* | blood | |
+| \**mimrin* | grass | colour word \**mimrinti*, green-yellow |
+| \**rɨsi* | seed-grass | harvested wild |
+| \**imhu* | grain (?) | |
+| \**pari* | tree | \**bari*, trees; \**mari*, the woods |
+| \**nin* | open steppe | |
+| \**pa* | stone | |
+| \**lɨmli* | water | |
+| \**haki* | river | |
+| \**wapan* | snow | |
+| \**ŋɨyan* | frost | |
+| \**rarinku* | wind | |
+| \**lumin* | fire | |
+| \**suñɨ* | sun | |
+| \**tungandin* | the great moon; a month | |
+| \**rim* | night | |
+| \**kɨbu* | wolf | |
+| \**bunbum* | herd | |
+| \**zanum* | track, road | |
+| \**yawa* | milk | |
+| \**la* | white, pale | four colour terms |
+| \**gɨ* | dark | |
+| \**huñu* | red, brown | |
+| \**hɨ-* | be | |
+| \**rin-* | see | |
+| \**wiwɨsi-* | speak | |
+| \**dɨmu-* | graze, eat | |
+| \**himŋu-* | take | |
+| \**rɨtu-* | go | |
+| \**lumru-* | run | |
+| \**hizin-* | turn round | slow and costly for a Hittup |
+| \**sa-* | sleep | stative |
+| \**laŋu-* | die | stative |
 
-**Loans.** The proto-language is too old to show loans from today's neighbours, but its daughters are full of them. From [[langfam-366s-1352e|Family 12]], which borders the family on 12.1's southern edge: \**bə́ṇ* (grain) became 90.1 *pen*, with *p* for *b*, since the family has no voiced stops, and \**ḍîp* (field) became *tip*. From the herders of [[langfam-406s-1216e|Family 4]]: \**qurt* (cattle) became 90.4 *kurt*.
+**Loans.** The proto-language is too old to show loans from today's neighbours, but its daughters are full of them. From [[langfam-366s-1352e|Family 12]], which borders the family on 12.1's southern edge: \**bə́ṇ* (grain) became 90.1 *pɨ̀n*, with a low tone where the *b* had been, and \**ḍîp* (field) became *tìpu*, with a vowel after the *p*, since no word may end in one. From the herders of [[langfam-406s-1216e|Family 4]]: \**qurt* (cattle) became 90.4 *kurutu*.
 
 ### In the daughters
 
-- **Branch 90.1** (about 381,000 speakers, around 38°S 140°E, wooded steppe; irrigated and rain-fed farmers) turned the overlong consonants into a falling tone on the vowel before them.
-- **Branch 90.2** (about 111,000, around 42°S 140°E, the coldest branch, with farmers and herders) keeps the three lengths and the quarters best. It added a fifth quarter, "above the withers", for things on a slope.
+- **Branch 90.1** (about 381,000 speakers, around 38°S 140°E, wooded steppe; irrigated and rain-fed farmers) became tonal. Its voiced stops turned voiceless and left a low tone on the vowel after them, so the plural of *pári* "tree" is *pàri*. The nasal grade is unchanged: *mári* "the woods".
+- **Branch 90.2** (about 111,000, around 42°S 140°E, the coldest branch, with farmers and herders) keeps the three grades and the quarters best. It added a fifth quarter, "above the withers", for things on a slope.
 - **Branch 90.3** (about 84,000, around 38°S 145°E, wetter wooded steppe reaching the coast) made the quarters absolute: "fore" now means inland and "hind" the sea, the side a Hittup on the shore keeps behind.
 - **Branch 90.4** (about 24,000, around 41°S 145°E, steppe herders, with a small group on the dry thornscrub coast) lost the doer form and the active–stative split.
-- **Branch 90.5** (about 21,000, around 34°S 143°E, farmers) lost the third length, and marks the collective with a suffix taken from Family 12.
+- **Branch 90.5** (about 21,000, around 34°S 143°E, farmers) lost the nasal grade, and marks the collective with a suffix taken from Family 12.
 - **Branch 90.6** (755 speakers, around 32°S 142°E) is the smallest. It keeps the old greeting at the near-fore.

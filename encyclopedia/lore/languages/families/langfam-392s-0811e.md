@@ -281,7 +281,7 @@ Family 41 took \**bę́ra* (grain) and \**kísu* (digging stick) in return. Word
 - **Branch 6.1** (about 50 million, around the homeland at 35°S 82°E) keeps the three-way marking of will and the oracle forms. It borders branch 4.1 of [[langfam-406s-1216e|Family 4]] and took cattle words from it, such as \**kúru* (now *kúro*, cattle) from Family 4 \**qurt*, its cluster broken up to fit the CV syllable.
 - **Branch 6.2** (about 35 million, along the western coasts around 28°S 57°E) lost nasal vowels at the ends of words, and with them the nasal plural. It now marks plurals with a suffix made from the numeral \**sóri* (two).
 - **Branch 6.3** (about 30 million, in tropical forest around 13°S 84°E) turned its pitch accent into a system of two tones, and widened the possessed form to cover what is done in dreams.
-- **Branch 6.4** (about 6.6 million, on the coast around 29°S 101°E) lives beside [[langfam-317s-1021e|Family 41]] and shares its harvest blessings and its custom of never praising crops or children.
+- **Branch 6.4** (about 6.6 million, on the coast around 29°S 101°E) lives beside [[langfam-317s-1021e|Family 41]] and shares its harvest blessings and its tense on nouns.
 - **The southern branches** (6.5, 6.7 and 6.8, a little over half a million speakers together, on cold coasts around 49–53°S) made words for snow and ice from "light rain" and "stone water".
 
 ## The branches
@@ -440,7 +440,7 @@ The western branch moved furthest from the family's grammar. It is subject–ver
 
 The initial *b* of *baga* in the first sentence is the root \**páka* voiced after the prefix vowel; said alone, the verb is *paga*. Such alternations at the start of words are the only trace of the proto's prefix chains.
 
-**New words.** In the northern rainforest the branch coined *yonda čiwa* (rain grove) for wet forest and named its trees by use. From Family 1 it took *ohi* (a ghost) from Family 1 \**hosi* (breath, soul, a shade), and *welu* (blessing, the richness of land) from \**wēlo*. Both are unseen nouns. Its fishing communities made a large vocabulary of winds from \**wíru* (wind): *wiru-pani* "ear wind", the steady breeze that can be heard before it is felt.
+**New words.** In the northern rainforest the branch coined *yonda čiwa* (rain grove) for wet forest and named its trees by use. From Family 1 it took *ohi* (a ghost) from Family 1 \**hosi* (breath, soul, a shade), and *yepu* (blessing, the richness of land) from \**yēpo*. Both are unseen nouns. Its fishing communities made a large vocabulary of winds from \**wíru* (wind): *wiru-pani* "ear wind", the steady breeze that can be heard before it is felt.
 
 **Speech and use.**
 - **The courts lost the will.** Without the willed and unwilled forms, confessions must say in words whether an act was meant. Western courts swear witnesses to the question "*ya* or *mo*?", the old prefixes used as nouns: deed or mishap.
@@ -550,7 +550,7 @@ The eastern branch lives beside [[langfam-317s-1021e|Family 41]], whose speakers
 
 **Grammar.**
 - **Verb, subject, object.** Bilingual speakers carried over Family 41's order, and the subject now follows the verb directly: *Wa-ya-pāk ɗūs kawīn* "the man struck the dog".
-- **Fertility classes.** The branch took Family 41's classes whole, with their prefixes: blessed *ɓo-* (Family 41 \**'bo-*) and barren *se-* (\**sè-*), with ordinary nouns unmarked. Fields, seed and children move between them as in Family 41: *ɓo-ɓēnd* (blessed grain, kept for sowing), *se-ɓōn* (a field that failed).
+- **Fertility classes.** The branch took Family 41's classes whole, with their prefixes: blessed *ɓo-* (Family 41 \**'bo-*) and barren *se-* (\**sè-*), with ordinary nouns unmarked. Fields and seed move between them as in Family 41: *ɓo-ɓēnd* (blessed grain, kept for sowing), *se-ɓōn* (a field that failed).
 - **The will split became fixed.** Each verb now takes one set, willed or unwilled, and speakers can no longer choose. *Pāk* (strike) is willed, *nēw* (fall) unwilled.
 - **The possessed prefix became a mark of the gods.** *Ī-* (from \**'í-*) now marks any act in which a god or spirit takes part, not only possession. It is used when a god gives, rains or heals, and it combines with Family 41's blessing mood *ɗa-* (\**'da-*). The root after *ī-* keeps a short vowel, because it lost its accent in the proto. The use looks like the surviving inverse of branch 4.1, which is marked only when a god is involved, and the two probably grew together.
 
@@ -562,7 +562,7 @@ The eastern branch lives beside [[langfam-317s-1021e|Family 41]], whose speakers
 **New words.** From Family 41: *lēm* (fish; to fish, \**lem*), *hāb* (canoe, \**hàb*), *dāp* (yam, \**dàp*), *kwīl* (palm, \**kwil*). These loans came after the implosive change, so the branch again has plain *b* and *d*, but only in borrowed words. Older loans in the family proto went through every change: *ɗagū* (the harvest blessing, Proto-6 \**dagú*) and *sukān* (taro, \**suką́*).
 
 **Speech and use.**
-- **Never praise.** As in Family 41 and branch 4.1, crops and children are never praised. A mother calls her healthy child *ki-se-kōr*, "my barren child".
+- **Tense on nouns.** As in Family 41 and branch 4.1, a noun can be marked as past or future, with *-mok* "that was" and *-rel* "to be" (Family 41 \**-mòk*, \**-rel*). A field sold is *ɓōn-mok*, and an unborn child is *kōr-rel*, "child-to-be".
 - **Saying the blessing.** The first sheaf is greeted with *ɗa-ī-* "may it be, with the god", answered with *ɗagū*.
 
 **Words.**
@@ -615,7 +615,7 @@ As the farmers spread, their crop and household words went to herders, foragers 
 | [[langfam-406s-1216e|Family 4]], 4.8 | "stone water", ice (a calque) | southern \**kwépa bę́to* | *tek-walx* | From the southern branches (6.5, 6.7, 6.8) on the cold coast |
 | [[langfam-038s-1026e|Family 25]], 25.1 | grain; granary | early 6.3 \**bę́ra*, \**kúpa* | *béra*, *kúpa* | Before 6.3's *p* > *f* and nasal harmony (6.3 now *bę́ną̀*, *kúfà*) |
 | [[langfam-068s-0917e|Family 32]], 32.2 | grain; field; digging stick; goat; tree; fire | \**bę́ra*, \**bóna*, \**kísu*, \**mę́ke*, \**tą́ki*, \**dę́ka* | *bẽra*, *bona*, *kisu*, *mẽke*, *tãki*, *dẽka* | Forms close to the proto: taken before 6.1's fricatives and 6.3's nasal harmony |
-| [[langfam-127s-0792e|Family 48]], 48.2 | grain; clay pot; reap | 6.3 *bę́ną̀*, *tę́nį̀*, *kpásì* (\**bę́ra*, \**tę́ri*, \**kwási*) | *bẽnã*, *tẽnĩ*, *kʷasi* | After 6.3's nasal harmony; *kp* heard as *kʷ*. 6.3 took *ų́*, *į́hą̀* and *mą́hį̀* in return |
+| [[langfam-127s-0792e|Family 48]], 48.2 | grain; clay pot; reap | 6.3 *bę́ną̀*, *tę́nį̀*, *kpásì* (\**bę́ra*, \**tę́ri*, \**kwási*) | *bẽ́nã̀*, *tẽ́nĩ̀*, *kpásì* | After 6.3's nasal harmony; 48.2 has *kp* and tones of its own, so little was changed. 6.3 took *ų́*, *į́hą̀* and *mą́hį̀* in return |
 
 Features shared with neighbours:
 - **Active–stative alignment, nasal vowels and verb before object** in 32.2 of [[langfam-068s-0917e|Family 32]] came from bilingual speakers of Family 6.

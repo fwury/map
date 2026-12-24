@@ -31,28 +31,31 @@ This language has no known relatives. It is spoken by about five hundred people 
 |---|---|
 | Spoken | about 2,000 years ago, around 59°S 161°W; the line itself is 9,000 years old or more |
 | Homeland | polar desert on a cold coast; fishing, sealing and gathering |
-| Typology | isolating; nominative–accusative; free order, topic first |
+| Typology | isolating; nominative–accusative; free order, topic first; tonal |
 | Signature | the listener completes: no statement is finished until the hearer echoes its verb |
 | Neighbours then | the herders of Family 123 had reached the coast nearby |
 
 ### Sounds
 
-- **Consonants:** *p t k*, the glottal stop *'*, *s h*, *ȝ* (/ɣ/, shared with Family 123), *m n*, *l r*, *w j*: thirteen.
-- **Vowels:** *a e i o u*.
-- **Syllables:** every word is one syllable, often closed: \**hak* "seal", \**su'* "ice".
+- **Consonants:** thirteen: *t ts tɬ k q*, *s ɬ x*, *m n*, *l w y*. *ɬ* is a voiceless *l*, *tɬ* the same sound begun with a *t*, *x* the *ch* of "loch", and *q* a *k* made further back. There is no *p*, no *b* and no *r*; the lips meet only for *m*.
+- **Vowels:** six, *a e i o u* and *ɨ*, a high vowel in the middle of the mouth, between *i* and *u*.
+- **Tones:** every syllable is high (marked with an acute) or low (unmarked), and tone alone can separate words: \**mí* is "stone", \**mi* is "again".
+- **Syllables:** a vowel, with or without one consonant before it, and at the end *t k q m n s ɬ x l* or nothing. Most words have two syllables: \**qunɨ́* "seal", \**tákaq* "ice".
+- **High tone spreads.** A high tone at the end of a word is carried over to a low first syllable after it: \**ná xola* "one bird" is said *ná xóla*. A pause stops it, and so shows where the topic of a sentence ends.
 
 ### Grammar
 
-Words do not change. The topic comes first, set off by a pause, and the rest follows in any order, though subject before verb is usual: \**Hak, wot kut* "the seal, the man took (it)". Number words are like Family 123's: \**son* (one), \**mal* (two), \**ȝan* (many), and nothing higher.
+Words do not change. The topic comes first, set off by a pause, and the rest follows in any order, though subject before verb is usual: \**Qunɨ́, ɬúmós náso* "the seal, the man took (it)". Number words are few: \**ná* (one), \**tɬúqax* (two), \**yútáx* (many), and nothing higher, although the herders of Family 123 beside them count to a hundred.
 
-**The echo.** A statement is not complete until the listener repeats its verb with the particle \**na*. Until then it is "not yet said": the speaker may still take it back, and nobody may act on it. An unechoed statement is a statement nobody heard, and a speaker who gets no echo has, in effect, been refused.
+**The echo.** A statement is not complete until the listener repeats its verb with the particle \**sú*. Until then it is "not yet said": the speaker may still take it back, and nobody may act on it. The voice shows it, too. A speaker holds the last syllable long and level, whatever its tone, and lets it go only when the echo comes. An unechoed statement is a statement nobody heard, and a speaker who gets no echo has, in effect, been refused.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Hak, wot kut.* — \**Kut na.* | seal man take — take CONFIRM | "The seal, the man took it." — "Took it, yes." |
-| \**Le, mal tut me.* | child two fish eat | The child ate two fish. |
+| \**Qunɨ́, ɬúmós náso.* — \**Náso sú.* | seal man take — take CONFIRM | "The seal, the man took it." — "Took it, yes." |
+| \**Níx, tɬúqax qimkuɬ tá.* | child two fish eat | The child ate two fish. |
+| \**Tákaq, totín taɬnék.* — \**Taɬnék sú.* | ice woman see — see CONFIRM | "The ice, the woman saw it." — "Saw it, yes." |
 
 ### Speech and use
 
@@ -63,35 +66,35 @@ Words do not change. The topic comes first, set off by a pause, and the rest fol
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hen* | person | |
-| \**wot* | man | |
-| \**nik* | woman | |
-| \**le* | child | |
-| \**hak* | seal | |
-| \**tut* | fish | |
-| \**kok* | bird | |
-| \**su'* | ice | |
-| \**suk* | snow | |
-| \**pek* | stone | |
-| \**ho* | sea | |
-| \**hil* | sun | |
-| \**Nok* | the great moon; a month | |
-| \**Ko* | the small moon | |
-| \**mu* | night | |
-| \**hop* | fire | |
-| \**tal* | lamp | |
-| \**put* | skin | |
-| \**son, mal, ȝan* | one, two, many | |
-| \**na* | yes (the echo particle) | |
-| \**wut* | go | |
-| \**jun* | come | |
-| \**sa'* | see | |
-| \**me* | eat | |
-| \**no'* | give | |
-| \**kut* | take | |
-| \**hu'* | say | |
+| \**kiɬit* | person | |
+| \**ɬúmós* | man | |
+| \**totín* | woman | |
+| \**níx* | child | |
+| \**qunɨ́* | seal | |
+| \**qimkuɬ* | fish | |
+| \**xola* | bird | |
+| \**tákaq* | ice | |
+| \**ismuqa* | snow | |
+| \**mí* | stone | |
+| \**tɨ́tiká* | sea | |
+| \**íl* | sun | |
+| \**Tílut* | the great moon; a month | |
+| \**Qámi* | the small moon | |
+| \**ɨtó* | night | |
+| \**tawem* | fire | |
+| \**kɨ́qɨ́* | lamp | |
+| \**ótɬɨk* | skin | |
+| \**ná, tɬúqax, yútáx* | one, two, many | |
+| \**sú* | yes (the echo particle) | |
+| \**nítɬóm* | go | |
+| \**yɨ́l* | come | |
+| \**miwi* | see | |
+| \**taɬnék* | eat | |
+| \**tá* | give | |
+| \**mɨ́yim* | take | |
+| \**náso* | say | |
 
-**Loans.** From Family 123 came *ȝip* (snow-deer), from \**ȝibo*, and probably the sound *ȝ* itself. Young people count with *gol* (three) and higher numbers from Family 5 \**gol*.
+**Loans.** From Family 123 came *máwá* (snow-deer), from \**mawa*; words from outside are given a high tone on every syllable, which marks them as foreign. Young people count with *kól* (three) and higher numbers from Family 5 \**gol*.
 
 ### Today
 

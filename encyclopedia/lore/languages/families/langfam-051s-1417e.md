@@ -82,7 +82,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 
 **The mirative** says "and I have only just found this out", or "and it surprises me". It does not say how the speaker knows, as an evidential would; only that the knowledge is new. It is used for unexpected sights, sudden realisations, news, and anything the speaker had wrongly assumed otherwise. It grew from an old verb \**wåsho* "wake", as in "I woke to find...", whose *w* still shows in every mirative ending. It takes the past form of the root even when the thing found is happening now: \**Hålu hår-åwå* "A ghost has come!" or "There's a ghost here!"
 
-**Pronouns.** \**en* I, \**du* you, \**sha* he or she, \**enen* we, \**duen* you all, \**shaen* they; ergative \**en-å*, \**du-å*, \**sha-å*.
+**Pronouns.** \**en* I, \**mo* you, \**sha* he or she, \**enen* we, \**moen* you all, \**shaen* they; ergative \**en-å*, \**mo-å*, \**sha-å*.
 
 **Order.** Subject, object, verb; postposed case; possessors and adjectives before the noun. Questions end in \**le*.
 
@@ -93,7 +93,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 | \**Shiro-å kumi shåt-å.* | man-ERG pig see\PAST-3SG | The man saw the pig. |
 | \**Shiro-å kumi shåt-åwå!* | man-ERG pig see\PAST-MIR.3SG | Why, the man has seen a pig! |
 | \**Gari zhån-åwå!* | net.bag be.fine\PAST-MIR.3SG | What a fine net bag (I see now)! |
-| \**Du-å en shet-em le?* | 2SG-ERG 1SG see-PRES.1SG Q | Do you see me? |
+| \**Mo-å en shet-em le?* | 2SG-ERG 1SG see-PRES.1SG Q | Do you see me? |
 
 ### Speech and use
 

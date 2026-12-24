@@ -48,26 +48,28 @@ The ancestor of the family was spoken 9,000 years ago or more in the hill forest
 
 ### Sounds
 
-**Consonants.** Fifteen, and a set of initial clusters.
+**Consonants.** Seventeen, with none voiced but the nasals, liquids and glides. A row of **retroflex** consonants, made with the tip of the tongue curled back and written with a hooked letter, stands beside the plain ones.
 
-| | Labial | Alveolar | Palatal | Velar | Glottal |
+| | Labial | Alveolar | Retroflex | Palatal | Velar |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | | \**ŋ* | |
-| Liquid | | \**l*, \**r* | | | |
-| Glide | \**w* | | \**y* | | |
+| Stop | \**p* | \**t* | \**ʈ* | \**c* | \**k* |
+| Fricative | | \**s* | \**ʂ* | | |
+| Nasal | \**m* | \**n* | \**ɳ* | \**ñ* | \**ŋ* |
+| Lateral | | \**l* | \**ɭ* | | |
+| Trill | | \**r* | | | |
+| Glide | \**w* | | | \**y* | |
 
-A stop may be followed by *r* or *l* at the start of a word (*pr, pl, br, bl, tr, dr, kr, kl, gr, gl*, but not *tl* or *dl*). A word may end in a vowel or in *p, t, k, m, n, ŋ, l, w* or *h*.
+*c* is a palatal stop, close to the *t* of *tune* said quickly; *ñ* is /ɲ/ and *ŋ* the *ng* of *sing*. There is no *h*.
 
-**Vowels.** Five, *a e i o u*, long or short. In an open syllable a vowel is always long; in a closed syllable it may be either, and a short vowel is marked with a breve: \**kraŋ* "river" against \**prăŋ* "taro".
+**Vowels.** Five, *a e i o u*, short or long, and a long vowel is marked *ː*. Length alone can tell two words apart: \**meŋ* "many", \**meːŋ* "woman". There are no tones.
 
-**Words.** Almost every root is a single syllable, and there are no prefixes or suffixes at all. Compounds are made by setting two roots side by side: \**brĕl prăŋ* "taro house" (a storehouse).
+**Words.** A root has one or two syllables, and there are no prefixes or suffixes at all. A syllable may begin with a stop or fricative and a liquid or glide (\**tlos* "leaf", \**pru* "go", \**sya* "mother"), and may end in any consonant but *w*. Compounds are made by setting two roots side by side: \**sloli nuɭpap* "taro house" (a storehouse).
+
+**Stops before nasals.** Words never change on paper, but they do in the mouth. A stop at the end of a word turns into the nasal made at the same place when the next word begins with a nasal, as in Korean. So \**lak nuɭpap* "dig taro" is said *laŋ nuɭpap*, and \**ɳat* "path" ends in *n* before \**nasa* "child". A pause prevents it. Speakers leave a short pause before an averting particle (below), so that the word before it is never blurred and the particle stands clear.
 
 ### Nouns
 
-Nouns never change. Number is added only when it matters, with \**ŋŭl* "many" before the noun. Counting uses three classifiers, set between the numeral and the noun: \**gĭp* "tree" for long things, \**mĭt* "eye" for round ones, and \**glŏm* "person" for people and animals: \**gĭh glŏm lŭl* "three men". A possessor follows what it owns: \**brĕl lŭl* "the man's house".
+Nouns never change. Number is added only when it matters, with \**meŋ* "many" before the noun. Counting uses three classifiers, set between the numeral and the noun: \**melu* "tree" for long things, \**ʈuːʂ* "eye" for round ones, and \**wuñul* "person" for people and animals: \**yeː wuñul ɭuñ* "three men". A possessor follows what it owns: \**sloli ɭuñ* "the man's house".
 
 ### Verbs
 
@@ -75,57 +77,57 @@ Verbs never change either. Particles around them carry aspect, mood and negation
 
 | Particle | Place | Meaning |
 |---|---|---|
-| \**ma* | before the verb | going on |
-| \**sĕn* | before the verb | will, intend |
-| \**bŭm* | before the verb | not |
-| \**dăk* | after the object | done, completed |
-| \**he* | end of the sentence | question |
+| \**ar* | before the verb | going on |
+| \**wi* | before the verb | will, intend |
+| \**ne* | before the verb | not |
+| \**oːn* | after the object | done, completed |
+| \**es* | end of the sentence | question |
 
-Serial verbs are common: \**kŏt tre* (take go) "take away", \**kăp ŋăm* (dig eat) "dig up and eat". Adjectives are verbs: \**blăt* "be fat", \**hŏŋ* "be big".
+Serial verbs are common: \**yir pru* (take go) "take away", \**lak mulup* (dig eat) "dig up and eat". Adjectives are verbs: \**ñi* "be fat", \**ʂluʈu* "be big".
 
-**Ergativity by particle.** The doer of a transitive act is followed by the particle \**lo*; the doer of an intransitive act and the object of a transitive one are bare. So \**lŭl lo kăp prăŋ* "the man dug taro" but \**lŭl ŋŏn* "the man slept". The particle is the language's only case marker.
+**Ergativity by particle.** The doer of a transitive act is followed by the particle \**ro*; the doer of an intransitive act and the object of a transitive one are bare. So \**ɭuñ ro lak nuɭpap* "the man dug taro" but \**ɭuñ tya* "the man slept". The particle is the language's only case marker.
 
-**Averting particles.** The signature. In the homeland's belief, good fortune spoken of aloud draws the eyes of envious spirits (\**plĭt*) and envious people, who "eat" what is praised; and a misfortune named aloud lingers where it was named. So statements of certain kinds must end in a particle that turns the danger aside:
+**Averting particles.** The signature. In the homeland's belief, good fortune spoken of aloud draws the eyes of envious spirits (\**aːyaʈ*) and envious people, who "eat" what is praised; and a misfortune named aloud lingers where it was named. So statements of certain kinds must end in a particle that turns the danger aside:
 
 | Particle | Literally | Required after |
 |---|---|---|
-| \**krŭh* | spoiled | any praise of a living thing, a crop, a child, or one's own luck |
-| \**sĕŋ* | sealed | a plan or promise, so that the envious do not hear it in time to spoil it |
-| \**pŭt* | spat | naming an illness, a death, a ghost or a danger, to send it away |
-| \**ŋŏm* | given back | a compliment received: it is handed back to the one who gave it |
+| \**rus* | spoiled | any praise of a living thing, a crop, a child, or one's own luck |
+| \**ŋir* | sealed | a plan or promise, so that the envious do not hear it in time to spoil it |
+| \**ʈuk* | spat | naming an illness, a death, a ghost or a danger, to send it away |
+| \**yil* | given back | a compliment received: it is handed back to the one who gave it |
 
-\**Krŭh* is from the verb "spoil, bruise", and \**pŭt* imitates spitting. Leaving the particle off is not a slip of grammar but an act: unspoiled praise is a curse, an unsealed plan an invitation to failure, and a named illness left unspat a wish that it stay. Many quarrels in the daughter languages begin with "you praised my child and did not spoil it".
+\**Rus* is from the verb "spoil, bruise", and \**ʈuk* imitates spitting with the tongue curled back. Leaving the particle off is not a slip of grammar but an act: unspoiled praise is a curse, an unsealed plan an invitation to failure, and a named illness left unspat a wish that it stay. Many quarrels in the daughter languages begin with "you praised my child and did not spoil it".
 
 ### Pronouns
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**ŋa* | \**ŋŭl ŋa* |
-| 2nd | \**mŏk* | \**ŋŭl mŏk* |
-| 3rd | \**ki* | \**ŋŭl ki* |
+| 1st | \**ŋo* | \**meŋ ŋo* |
+| 2nd | \**ka* | \**meŋ ka* |
+| 3rd | \**yi* | \**meŋ yi* |
 
-Pronouns are ordinary nouns: they take \**lo* when they are transitive doers (\**ŋa lo*), and they follow a noun as its possessor (\**klŭk mŏk* "your child").
+Pronouns are ordinary nouns: they take \**ro* when they are transitive doers (\**ŋo ro*), and they follow a noun as its possessor (\**nasa ka* "your child").
 
 ### Word order
 
-Subject, verb, object, then aspect, then the averting particle: \**Prăŋ mŏk hŏŋ krŭh* "your taro is big, spoiled". Possessors and adjectives follow the noun, and place words follow the verb phrase: \**ŋa tre kraŋ* "I go (to the) river". An ergative language with subject–verb–object order is unusual; scholars think the order is old and the particle \**lo* younger, grown from a word meaning "by the hand of".
+Subject, verb, object, then aspect, then the averting particle: \**Nuɭpap ka ʂluʈu rus* "your taro is big, spoiled". Possessors and adjectives follow the noun, and place words follow the verb phrase: \**ŋo pru yiːlra* "I go (to the) river". An ergative language with subject–verb–object order is unusual; scholars think the order is old and the particle \**ro* younger, grown from a word meaning "by the hand of".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Lŭl lo kăp prăŋ dăk.* | man ERG dig taro PFV | The man dug up the taro. |
-| \**Klŭk mŏk blăt krŭh.* | child 2SG be.fat SPOIL | Your child is fat (spoiled, so no one envies it). |
-| \**Ŋa sĕn wăn brĕl mŏk sĕŋ.* | 1SG FUT come house 2SG SEAL | I shall come to your house (sealed). |
-| \**Ki lo ma kraw grŭh pŭt.* | 3SG ERG IPFV call ghost SPAT | He is calling up a ghost (spat away). |
+| \**ɭuñ ro lak nuɭpap oːn.* | man ERG dig taro PFV | The man dug up the taro. |
+| \**Nasa ka ñi rus.* | child 2SG be.fat SPOIL | Your child is fat (spoiled, so no one envies it). |
+| \**Ŋo wi ñe sloli ka ŋir.* | 1SG FUT come house 2SG SEAL | I shall come to your house (sealed). |
+| \**Yi ro ar raŋiɳ miɭa ʈuk.* | 3SG ERG IPFV call ghost SPAT | He is calling up a ghost (spat away). |
 
 ### Speech and use
 
-- **The averting exchange.** Praise and reply form a pair. A visitor who admires a pig says "your pig is big, spoiled"; the owner answers with "given back", \**ŋŏm*, and then belittles the pig. Both turns are required, and a host who fails to hand the praise back is thought to be keeping the envy for himself, which is dangerous for the whole household.
+- **The averting exchange.** Praise and reply form a pair. A visitor who admires a pig says "your pig is big, spoiled"; the owner answers with "given back", \**yil*, and then belittles the pig. Both turns are required, and a host who fails to hand the praise back is thought to be keeping the envy for himself, which is dangerous for the whole household.
 - **Children are not praised to their faces.** A baby is called by an ugly nickname for its first year, and adults admire it, when they must, in the spoiled form only.
 - **Plans are told late.** A journey, a marriage or a planting is announced as close to the day as possible, and always sealed. A man who tells his plans early and unsealed is taken to be showing off, or to want them to fail.
-- **Kinship** has **alternating generations**: grandparents and grandchildren call each other by one reciprocal term, \**prŏk*, and are treated as equals, joking and teasing; parents and children are kept apart by respect. Siblings are \**tĭn*, cousins are siblings.
-- **Colours.** Seven terms, a large set for a people of small gardens and no dyes: \**mŭt* (black, "night"), \**pe* (white), \**lŭt* (red, "blood"), \**dĕk* (yellow, "sun"), \**laŋ* (green, "leaf"), \**klo* (blue, "far hills") and \**tŭl* (grey and brown, "stone").
+- **Kinship** has **alternating generations**: grandparents and grandchildren call each other by one reciprocal term, \**peŋaːl*, and are treated as equals, joking and teasing; parents and children are kept apart by respect. Siblings are \**tri*, cousins are siblings.
+- **Colours.** Seven terms, a large set for a people of small gardens and no dyes: \**ñaːɭuːy* (black, "night"), \**cos* (white), \**yu* (red, "blood"), \**ñeːɳ* (yellow, "sun"), \**tlos* (green, "leaf"), \**maret* (blue, "far hills") and \**weʈo* (grey and brown, "stone").
 
 ### Vocabulary
 
@@ -133,68 +135,68 @@ The vocabulary is that of hill-forest gardeners: taro, yams, beans, pigs, garden
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**glŏm* | person | Also the classifier for people and animals |
-| \**lŭl* | man | |
-| \**sĭl* | woman | |
-| \**klŭk* | child | |
-| \**bŏp* | father | |
-| \**ne* | mother | |
-| \**prŏk* | grandparent; grandchild | Reciprocal |
-| \**tĭn* | sibling; cousin | |
-| \**hŭl* | spouse | |
-| \**sŏŋ* | the dead | |
-| \**grŭh* | ghost | |
-| \**plĭt* | envious spirit | "Eats" what is praised |
-| \**tŏk* | head | |
-| \**mĭt* | eye | Also the classifier for round things |
-| \**dŭm* | hand | |
-| \**kĕp* | foot | |
-| \**lam* | bone | |
-| \**lŭt* | blood; red | |
-| \**prŭm* | heart | |
-| \**hŏm* | breath | |
-| \**lop* | water | |
-| \**dĭh* | rain | |
-| \**kraŋ* | river | |
-| \**tŭl* | stone; grey | |
-| \**gak* | hill | |
-| \**brŭn* | forest | |
-| \**gĭp* | tree | Also the classifier for long things |
-| \**laŋ* | leaf; green | |
-| \**hăl* | fire | |
-| \**dĕk* | sun; yellow | |
-| \**plon* | the great moon; a month | |
-| \**ti* | the small moon | |
-| \**mŭt* | night; black | |
-| \**prăŋ* | taro | |
-| \**dăp* | yam | |
-| \**kăm* | bean | |
-| \**bŏh* | garden | |
-| \**brŏt* | pig | |
-| \**gaw* | dog | |
-| \**brĕl* | house | |
-| \**trŏŋ* | path | |
-| \**tre* | go | |
-| \**wăn* | come | |
-| \**lĕk* | see | |
-| \**hĭn* | know | |
-| \**neŋ* | say | |
-| \**kraw* | call | |
-| \**ŋăm* | eat | |
-| \**brĭn* | give | |
-| \**kŏt* | take | |
-| \**kăp* | dig | |
-| \**pĭŋ* | plant | |
-| \**ŋŏn* | sleep | |
-| \**prŭt* | die | |
-| \**krŭh* | spoil, bruise | Source of the averting particle |
-| \**blăt* | be fat | |
-| \**hŏŋ* | be big | |
-| \**wŏl*, \**dop*, \**gĭh* | one, two, three | |
+| \**wuñul* | person | Also the classifier for people and animals |
+| \**ɭuñ* | man | |
+| \**meːŋ* | woman | |
+| \**nasa* | child | |
+| \**laʂ* | father | |
+| \**sya* | mother | |
+| \**peŋaːl* | grandparent; grandchild | Reciprocal |
+| \**tri* | sibling; cousin | |
+| \**ti* | spouse | |
+| \**niːm* | the dead | |
+| \**miɭa* | ghost | |
+| \**aːyaʈ* | envious spirit | "Eats" what is praised |
+| \**ɳu* | head | |
+| \**ʈuːʂ* | eye | Also the classifier for round things |
+| \**ɭoy* | hand | |
+| \**kiː* | foot | |
+| \**mewo* | bone | |
+| \**yu* | blood; red | |
+| \**yoʈ* | heart | |
+| \**noːnes* | breath | |
+| \**ɭuːr* | water | |
+| \**tañi* | rain | |
+| \**yiːlra* | river | |
+| \**weʈo* | stone; grey | |
+| \**muʂ* | hill | |
+| \**ʂwewic* | forest | |
+| \**melu* | tree | Also the classifier for long things |
+| \**tlos* | leaf; green | |
+| \**ʈiː* | fire | |
+| \**ñeːɳ* | sun; yellow | |
+| \**kiːʈ* | the great moon; a month | |
+| \**non* | the small moon | |
+| \**ñaːɭuːy* | night; black | |
+| \**nuɭpap* | taro | |
+| \**ʂanil* | yam | |
+| \**ɳaʂaː* | bean | |
+| \**naʈyar* | garden | |
+| \**liñu* | pig | |
+| \**loklum* | dog | |
+| \**sloli* | house | |
+| \**ɳat* | path | |
+| \**pru* | go | |
+| \**ñe* | come | |
+| \**riɳaɭ* | see | |
+| \**ʂaliːr* | know | |
+| \**aɳop* | say | |
+| \**raŋiɳ* | call | |
+| \**mulup* | eat | |
+| \**ʈanaːm* | give | |
+| \**yir* | take | |
+| \**lak* | dig | |
+| \**laː* | plant | |
+| \**tya* | sleep | |
+| \**kaŋi* | die | |
+| \**rus* | spoil, bruise | Source of the averting particle |
+| \**ñi* | be fat | |
+| \**ʂluʈu* | be big | |
+| \**ʈyuː*, \**mot*, \**yeː* | one, two, three | |
 
-**Loans.** From the farmers of [[langfam-461n-0234e|Family 1]], who now hold two-thirds of the family's borders, both branches took words for the things of grain farming, squeezed into single syllables. Unstressed vowels fell out and the consonants around them came together as the native clusters: Family 1 \**taruka* (ox) became *trŭk*, \**pʰord* (field) *prŏt*, \**kʰaš* (grain) *kăh* and \**sartʰ* (village) *săt*. The branches also replaced their numbers above three with Family 1's: \**nal* (four) became *năl*, \**mak* (five) *măk* and \**dor* (ten) *dŏl*, while the native \**wŏl*, \**dop* and \**gĭh* were kept.
+**Loans.** From the farmers of [[langfam-461n-0234e|Family 1]], who now hold two-thirds of the family's borders, both branches took words for the things of grain farming, squeezed into single syllables. Family 1 \**tuneka* (ox) became *tunk* and then *tuk*: its unstressed vowels fell out, and the nasal was lost before the stop, since no word may end in two consonants. Where a word ended in *r* and another consonant, the two fused into one retroflex stop: \**pʰord* (field) became *poʈ* and \**sartʰ* (village) *saʈ*. \**kʰoš* (grain) became *koʂ*. The branches also replaced their numbers above three with Family 1's: \**ruš* (four) became *ruʂ*, \**sut* (five) was taken as it was, and \**wats* (ten) became *wat*, while the native \**ʈyuː*, \**mot* and \**yeː* were kept.
 
 ### In the daughters
 
-- **Branch 109.1** (about 260,000 speakers, around 11°S 77°E, in hill forest near 1,100 m, half farmers and half foragers) lost most final consonants, and the lost endings left their mark on the pitch of the vowel before them: final *-h* gave a falling tone and final stops a high one. The isolating language became a tone language, and the averting particles \**krŭh* and \**pŭt* now show their lost endings only as a falling and a high tone.
-- **Branch 109.2** (about 100,000, around 10°S 77°E, higher up near 1,400 m, all farmers) kept the final consonants and the clusters. Under pressure from Family 1's farmers it added a fifth averting particle, *plĭt pŭt* "spirit, spat", said after praising anything belonging to an outsider, whose envy was thought stronger than a neighbour's.
+- **Branch 109.1** (about 260,000 speakers, around 11°S 77°E, in hill forest near 1,100 m, half farmers and half foragers) lost most final consonants, and the lost endings left their mark on the pitch of the vowel before them: final *-s* and *-ʂ* gave a falling tone and final stops a high one. The isolating language became a tone language, and the averting particles \**rus* and \**ʈuk* now show their lost endings only as a falling and a high tone.
+- **Branch 109.2** (about 100,000, around 10°S 77°E, higher up near 1,400 m, all farmers) kept the final consonants and the clusters. Under pressure from Family 1's farmers it added a fifth averting particle, *aːyaʈ ʈuk* "spirit, spat", said after praising anything belonging to an outsider, whose envy was thought stronger than a neighbour's.

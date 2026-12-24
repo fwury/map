@@ -31,65 +31,79 @@ This language has no known relatives. It is spoken by about 1,600 people on a de
 |---|---|
 | Spoken | Pre-224 perhaps 2,000 years ago; the language is a survivor of 9,000 years or more, around 9.4°N 75°E |
 | Homeland | a hot, low desert island with very little rain; fishing, collecting shellfish and seabirds' eggs, catching flying fish by torchlight |
-| Typology | agglutinative and suffixing; nominative–accusative; verb–subject–object |
-| Signature | two sound systems by age: the upper front teeth are knocked out when a person comes of age, and adults have no *s* or *f*, saying *lh* and *p* instead; children keep them |
+| Typology | agglutinative and suffixing; pitch accent; nominative–accusative; verb–subject–object |
+| Signature | two sound systems by age: the upper front teeth are knocked out when a person comes of age, and adults have no *s* or *v*, saying *ʂ* and *b* instead; children keep them |
 | Neighbours then | no land neighbours; the islanders of [[langfam-085n-0764e\|Family 208]] and [[langfam-037n-0764e\|Family 225]] by sea |
 
 ### Sounds
 
-Adults have fifteen consonants: *p t k*, *b d g*, *m n ŋ*, *lh* (/ɬ/, the Welsh *ll*), *h*, *l r*, *w y*. Children have two more, *s* and *f*. Five vowels, *a e i o u*. Syllables are CV; stress falls on the first syllable.
+Children have eighteen consonants, and adults sixteen. The two that adults lack are *s* and *v*.
 
-**Why two systems.** At the coming-of-age rite, at about fourteen, the two upper front teeth are knocked out. Without them, *s* and *f* cannot be made cleanly: *s* turns into the lateral *lh*, and *f* into *p*. Children say \**sakiwa* "flying fish" and \**fema* "woman"; adults say \**lhakiwa* and \**pema*. Since the rule is regular, children's speech preserves the older sounds. It shows, for instance, that adult \**pema* "woman" once had *f*, while \**pale* "stone" always had *p*, because children say \**pale* too.
+| | Labial | Alveolar | Retroflex | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ʈ* | | \**k* | |
+| Voiced stop | \**b* | \**d* | \**ɖ* | | \**g* | |
+| Fricative | *v* (children) | *s* (children) | \**ʂ* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ɳ* | | | |
+| Liquid and glide | | \**l* | \**ɽ* | \**y* | | |
+
+The hooked letters are **retroflex**, made with the tip of the tongue curled back: *ʂ* is a dark *sh*, and *ɽ* a flap, in which the curled tongue strikes the roof of the mouth once.
+
+There are six vowels, *a e ə i o u*, with *ə* the neutral vowel of *about*. Any of them can be long (*ː*), and *a*, *i* and *u* can also be said through the nose (*ã ĩ ũ*). A syllable is (C)V(C). One syllable of a word is said on a higher pitch, marked with an acute; words of one syllable are left unmarked.
+
+A nasal vowel spreads its nasality forward onto a following *ɽ*, which becomes *ɳ*. The past suffix \**-ɽə* is therefore \**-ɳə* after a root that ends in a nasal vowel: \**koɳú̃-ɳə* "saw".
+
+**Why two systems.** At the coming-of-age rite, at about fourteen, the two upper front teeth are knocked out. The hiss of *s* is made by blowing air against those teeth, and *v* by touching the lower lip to them. Without them neither can be made cleanly: *s* is drawn back to *ʂ*, which is shaped by the curled tongue and needs the teeth much less, and *v* closes into *b*. Children say \**sútoɽbun* "flying fish" and \**vóki* "come of age"; adults say \**ʂútoɽbun* and \**bóki*. Since the rule is regular, children's speech preserves the older sounds. It shows, for instance, that adult \**ʂaː* "woman" once had *s*, while \**məʂ* "stone" always had *ʂ*, because children say \**məʂ* too.
 
 ### Grammar
 
-The verb comes first, then the subject, then the object. The verb takes suffixes for tense, \**-ne* past and \**-ka* future, and for the person of a pronoun subject, \**-o* I, \**-e* you. The object takes \**-ti* when it is a person; things are unmarked. Places take \**-ra* "at" and \**-nu* "from". Plurals are made by doubling the first syllable: \**pema* "woman", \**pepema* "women".
+The verb comes first, then the subject, then the object. The verb takes suffixes for tense, \**-ɽə* past and \**-ʈi* future, and for the person of a pronoun subject, \**-hu* I, \**-na* you. The object takes \**-tə* when it is a person; things are unmarked. Places take \**-gã* "at" and \**-hub* "from". Plurals are made by doubling the first consonant and vowel, always short in the copy: \**ʂaː* "woman", \**ʂaʂaː* "women".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Lhiwa-ne pema lhakiwa.* | catch-PAST woman flying.fish | The woman caught a flying fish. (adult speech) |
-| \**Siwa-ne fema sakiwa.* | catch-PAST woman flying.fish | The woman caught a flying fish. (the same, said by a child) |
+| \**Geɳúʂ-ɽə ʂaː ʂútoɽbun.* | catch-PAST woman flying.fish | The woman caught a flying fish. (adult speech) |
+| \**Geɳús-ɽə saː sútoɽbun.* | catch-PAST woman flying.fish | The woman caught a flying fish. (the same, said by a child) |
 
 ### Speech and use
 
-- **Sounds mark age.** Adults never use *s* or *f*, even when they still could, and children use them until the rite. An adult who keeps their teeth, from illness or absence at the time of the rite, learns to say *lh* and *p* anyway.
+- **Sounds mark age.** Adults never use *s* or *v*, even when they still could, and children use them until the rite. An adult who keeps their teeth, from illness or absence at the time of the rite, learns to say *ʂ* and *b* anyway.
 - **Talking to babies.** Adults use child sounds only when talking to small children, as a kind of baby talk. Using them to another adult is a crude joke, calling them a child.
-- **Strangers.** Foreigners, who speak with *s* and *f*, are said to "talk like children", and until they have lived a year on the island they are addressed with the plain, unhonoured pronoun used for the young.
+- **Strangers.** Foreigners, who speak with *s* and *v*, are said to "talk like children", and until they have lived a year on the island they are addressed with the plain, unhonoured pronoun used for the young.
 
 ### Vocabulary
 
 | Adult form | Child form | Meaning |
 |---|---|---|
-| \**muna* | | person |
-| \**doka* | | man |
-| \**pema* | \**fema* | woman |
-| \**lhiri* | \**siri* | child |
-| \**kodu* | | head |
-| \**lhene* | \**sene* | tooth |
-| \**kileba* | | eye |
-| \**puhu* | \**fuhu* | hand |
-| \**lhakiwa* | \**sakiwa* | flying fish |
-| \**rago* | | fish |
-| \**pale* | | stone |
-| \**wamo* | | sea |
-| \**lhowe* | \**sowe* | reef |
-| \**hulha* | \**husa* | sand |
-| \**biro* | | torch, fire |
-| \**tuho* | | sun |
-| \**Tepo* | | the great moon; a month |
-| \**Lhoki* | \**Soki* | the small moon |
-| \**lhiwa* | \**siwa* | catch |
-| \**pori* | \**fori* | knock out |
-| \**neta* | | see |
-| \**hamu* | | eat |
-| \**wela* | | die |
-| \**pulhi* | \**fusi* | come of age |
-| \**teku* | | one |
-| \**dalo* | | two |
+| \**gobóːb* | | person |
+| \**ɽukə́* | | man |
+| \**ʂaː* | \**saː* | woman |
+| \**pobúː* | \**povúː* | child |
+| \**dãːɖúːʈ* | | head |
+| \**ʈú̃keːʂ* | \**ʈú̃keːs* | tooth |
+| \**ɽeʈú̃t* | | eye |
+| \**dibíʂ* | \**divís* | hand |
+| \**ʂútoɽbun* | \**sútoɽbun* | flying fish |
+| \**hóhĩ* | | fish |
+| \**məʂ* | | stone |
+| \**ódoɖ* | | sea |
+| \**mə́ːbũʂ* | \**mə́ːbũs* | reef |
+| \**haʂ* | \**has* | sand |
+| \**heʈgú̃* | | torch, fire |
+| \**go* | | sun |
+| \**Ʈi* | | the great moon; a month |
+| \**Ʂéːdləːp* | \**Séːdləːp* | the small moon |
+| \**geɳúʂ* | \**geɳús* | catch |
+| \**béʂəg* | \**vésəg* | knock out |
+| \**koɳú̃* | | see |
+| \**ɖim* | | eat |
+| \**gəbáːp* | | die |
+| \**bóki* | \**vóki* | come of age |
+| \**mãː* | | one |
+| \**hĩɳ* | | two |
 
-**Loans.** None from a large family. The word \**lhakiwa* is shared, in local forms, with the neighbouring island of Family 208; which island first had it is not known.
+**Loans.** None from a large family. The word \**ʂútoɽbun* is shared, in local forms, with the neighbouring island of Family 208; which island first had it is not known.
 
 ### Today
 

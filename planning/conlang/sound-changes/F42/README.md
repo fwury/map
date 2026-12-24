@@ -13,3 +13,4 @@ Regenerate:
       python3 planning/conlang/sca.py planning/conlang/sound-changes/F42/42.$b.rules planning/conlang/sound-changes/F42/proto.tsv > planning/conlang/sound-changes/F42/42.$b.tsv
       python3 planning/conlang/sca.py planning/conlang/sound-changes/F42/42.$b.rules planning/conlang/sound-changes/F42/extra.tsv > planning/conlang/sound-changes/F42/42.$b.extra.tsv
     done
+    python3 planning/conlang/sca.py planning/conlang/sound-changes/F42/42.2.rules planning/conlang/sound-changes/F42/42.2.forms.tsv   # genitives and verb forms printed in the 42.2 section

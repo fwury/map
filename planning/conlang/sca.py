@@ -111,7 +111,7 @@ def run(word, cats, rules, trace=False):
         if new != w:
             steps.append((r[4], r[5], new.strip("#")))
         w = new
-    return w.strip("#"), steps
+    return nfc(w.strip("#")), steps  # composed letters, as in the articles
 
 
 def main():

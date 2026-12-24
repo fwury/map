@@ -37,61 +37,73 @@ This language has no known relatives. It is spoken by about 3,000 foragers on a 
 
 ### Sounds
 
-Sixteen consonants, with a heavy back series: *c* is the uvular stop /q/ and *x* the uvular rasp /χ/, so a word like \**cixu* "ice cap" is all in the throat. The others are *p t k*, *s ɬ h*, *m n ŋ*, *l r*, *w y*, and the glottal stop *ʔ*. Three vowels, *a i u*. Consonants can be long, written double: \**ciŋŋu* "seal". Stress falls on the first syllable of the root.
+Twenty consonants, in two matched rows of stops:
+
+| | Tongue tip | Side | *ch*-like | Back | Back, rounded | Uvular |
+|---|---|---|---|---|---|---|
+| Plain | \**t* | \**tɬ* | \**č* | \**k* | \**kʷ* | \**q* |
+| Ejective | \**t'* | \**tɬ'* | \**č'* | \**k'* | | \**q'* |
+| Fricative | \**s* | \**ɬ* | \**š* | \**x* | | |
+
+beside \**m n l w y*. Ejectives are said with a closed throat and pop. \**ɬ* is a breathy *l* and \**tɬ* is *t* released into it; \**kʷ* is *k* with rounded lips, as in *queen*, and \**q* a *k* made far back. There is no *p* or *b*, a gap shared with [[langfam-632n-0454e|Family 162]] across the water.
+
+There are four vowels, \**a i u ɨ*, short or long: \**tu* "whale", \**tuː* "lamp". A syllable has at most one consonant on each side. Stress falls on the first syllable of the root.
+
+**The vowel that borrows its colour.** \**ɨ* has no fixed sound. It is a short, neutral vowel that takes its colour from the consonant before it: near *i* after \**č š y*, so that \**čɨtu* "drink" is heard as *čitu*; near *u* after \**kʷ w*, as in \**wɨːɬ* "sea", heard as *wuːɬ*; and near *a* after \**q*, as in \**qaqɨ* "snow". The Kabardian vowels behave much like this. Only between plain consonants is it itself, a sound like the *e* of *roses*.
 
 ### Grammar
 
-**Two genders.** Every noun is either a **person** or a **thing**, and the verb agrees with the absolutive (the object, or the subject of an intransitive verb) by a prefix: \**u-* person, \**i-* thing, \**ux-* persons, \**ix-* things. Seals are persons. They take the person prefix, the person plural, and the human pronouns, while fish, whales, birds and reindeer are things.
+**Two genders.** Every noun is either a **person** or a **thing**, and the verb agrees with the absolutive (the object, or the subject of an intransitive verb) by a prefix: \**wa-* person, \**li-* thing, \**ši-* persons, \**šus-* things. Seals are persons. They take the person prefix, the person plural, and the human pronouns, while fish, whales, birds and reindeer are things.
 
-**Case** is marked by prefixes on the noun: ergative \**ta-* for the doer of a transitive act, oblique \**mi-* for places and instruments. The verb comes first, then the doer, then the object; tense is a prefix before the gender prefix, \**ka-* past, \**si-* future.
+**Case** is marked by prefixes on the noun: ergative \**al-* for the doer of a transitive act, oblique \**sɨː-* for places and instruments. The verb comes first, then the doer, then the object; tense is a prefix before the gender prefix, \**qa-* past, \**uːɬ-* future.
 
-**Kin terms for seals.** An old seal is "grandmother" (\**sannu*), a seal pup "grandchild" (\**pippa*), and hunters speak to the seal they are waiting for at a breathing hole as \**ʔiyu*, "cousin". The belief is that seals are people who live under the ice in houses of their own and put on seal skins to come up to the hunters. Scholars point out that the Tsutkhē, some of whom take seal form, live along northern coasts, and argue over whether the belief remembers them.
+**Kin terms for seals.** An old seal is "grandmother" (\**šɨːtɬ'a*), a seal pup "grandchild" (\**tɬuːq'aː*), and hunters speak to the seal they are waiting for at a breathing hole as \**čakɬɨː*, "cousin". The belief is that seals are people who live under the ice in houses of their own and put on seal skins to come up to the hunters. Scholars point out that the Tsutkhē, some of whom take seal form, live along northern coasts, and argue over whether the belief remembers them.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ka-u-xappi ta-sali ciŋŋu.* | PAST-PERS-spear ERG-man seal | The man speared the seal. |
-| \**Ka-i-xappi ta-sali tikka.* | PAST-THING-spear ERG-man fish | The man speared the fish. |
+| \**Qa-wa-tɬ'amɨs al-t'ač šɨxlɨɬ.* | PAST-PERS-spear ERG-man seal | The man speared the seal. |
+| \**Qa-li-tɬ'amɨs al-t'ač la.* | PAST-THING-spear ERG-man fish | The man speared the fish. |
 
 ### Speech and use
 
-- **Speaking to the catch.** A killed seal is given a drink of fresh water and addressed as a guest: \**ʔiyu, ʔitta!* "Cousin, drink!" Its bones are returned to the sea so that it can go home.
-- **Seals overhear.** On the ice, hunters do not boast or speak of the hunt directly; they talk of "visiting cousins". Saying \**ciŋŋu* "seal" on the ice is avoided, since the seals would hear themselves called.
+- **Speaking to the catch.** A killed seal is given a drink of fresh water and addressed as a guest: \**čakɬɨː, čɨtu!* "Cousin, drink!" Its bones are returned to the sea so that it can go home.
+- **Seals overhear.** On the ice, hunters do not boast or speak of the hunt directly; they talk of "visiting cousins". Saying \**šɨxlɨɬ* "seal" on the ice is avoided, since the seals would hear themselves called.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**sali* | man |
-| \**muŋi* | woman |
-| \**tiwwa* | child |
-| \**sannu* | grandmother; an old seal |
-| \**pippa* | grandchild; a seal pup |
-| \**ʔiyu* | cousin; a seal (in hunting) |
-| \**ciŋŋu* | seal |
-| \**tikka* | fish |
-| \**ɬaxu* | whale |
-| \**cixu* | ice cap, glacier |
-| \**xalli* | sea ice |
-| \**ŋuta* | floe edge, open water |
-| \**ɬippa* | breathing hole |
-| \**suxa* | snow |
-| \**ruɬɬa* | sea |
-| \**xappi* | spear; to spear |
-| \**ʔitta* | drink |
-| \**ruci* | see |
-| \**tuɬu* | eat |
-| \**ɬaci* | die |
-| \**cuma* | sun |
-| \**Minu* | the great moon; a month |
-| \**Ruwwa* | the small moon |
-| \**macu* | lamp, fire |
-| \**ʔili* | one |
-| \**sappu* | two |
+| \**t'ač* | man |
+| \**sax* | woman |
+| \**aːtɬ'aš* | child |
+| \**šɨːtɬ'a* | grandmother; an old seal |
+| \**tɬuːq'aː* | grandchild; a seal pup |
+| \**čakɬɨː* | cousin; a seal (in hunting) |
+| \**šɨxlɨɬ* | seal |
+| \**la* | fish |
+| \**tu* | whale |
+| \**laku* | ice cap, glacier |
+| \**kʷačiː* | sea ice |
+| \**šamɨ* | floe edge, open water |
+| \**xaːx* | breathing hole |
+| \**qaqɨ* | snow |
+| \**wɨːɬ* | sea |
+| \**tɬ'amɨs* | spear; to spear |
+| \**čɨtu* | drink |
+| \**našuː* | see |
+| \**ɬusqa* | eat |
+| \**amnɨ* | die |
+| \**yɨč* | sun |
+| \**Xim* | the great moon; a month |
+| \**Xuča* | the small moon |
+| \**tuː* | lamp, fire |
+| \**muː* | one |
+| \**ayuː* | two |
 
-**Loans.** From the Lamhankhē of [[langfam-486n-0245e|Family 22]], whose branches reach the coast west of the island, came \**vêlo* "bow", as *wilu*, its *e* and *o* fitted to the three vowels.
+**Loans.** From the Lamhankhē of [[langfam-486n-0245e|Family 22]], whose branches reach the coast west of the island, came \**vêlo* "bow", as *wilu*, its *v* turned into \**w* and its *e* and *o* fitted to a language that has neither.
 
 ### Today
 
-The language (214.1, about 3,000 speakers) has two dialects along the coast. Both keep the person gender for seals; the eastern dialect has added the walrus. Most adults also speak a language of Family 162.2 or of Family 1 for trade. Children still learn the language, but its future depends on the seal hunt, which fewer young people follow.
+The language (214.1, about 3,000 speakers) has two dialects along the coast. Both keep the person gender for seals. In the western one \**ɨ* has dissolved into *i*, *u* and *a*, so that only three vowels are left; the eastern dialect has added the walrus. Most adults also speak a language of Family 162.2 or of Family 1 for trade. Children still learn the language, but its future depends on the seal hunt, which fewer young people follow.

@@ -61,7 +61,7 @@ The ancestor of the family was spoken 9,000 years ago or more, by trappers in th
 
 *c* is /ts/; *ć, ś* are soft, between *ts, s* and *ch, sh*; *č, š, ž* are /tʃ, ʃ, ʒ/. *ł* is a hissed *l*. *x* is the *ch* of "loch", *ẋ* the same against the uvula, *ğ, ġ* their voiced partners. *ḩ* is a whispered *h* squeezed in the throat, *ʿ* its voiced partner, *ʾ* the glottal stop.
 
-**Vowels.** Only two: *e*, a short "uh" (/ə/), and *a*. They differ only in height; their other colours come from the consonants beside them, so \**ḵwe* (go) was said [kʼu] and \**ḵyeś* (bone) [kʼiɕ]. The work vowels do elsewhere is done here by the consonants.
+**Vowels.** Only two: *e*, a short "uh" (/ə/), and *a*. They differ only in height; their other colours come from the consonants beside them, so \**xwe* (go) was said [xu] and \**ḵyeś* (bone) [kʼiɕ]. The work vowels do elsewhere is done here by the consonants.
 
 **Syllables and stress.** Words begin with up to three consonants. Roots are short, often one consonant and a vowel: \**ḵa* "head", \**ḻe* "eye". Stress falls on the root, never on a prefix.
 
@@ -157,7 +157,7 @@ The vocabulary is that of cold-forest trappers. There are no inherited words for
 | \**ćaġe* | marten | The main fur animal |
 | \**žwaḵa* | deer | |
 | \**ġap̱e* | snare | \**ġap̱*, to snare |
-| \**ḵwe* | go | |
+| \**xwe* | go | |
 | \**ġwa* | hear | |
 | \**śaṯe* | know | |
 | \**ḩeʾe* | drink | From \**ḩe* "water" |
@@ -173,7 +173,7 @@ The vocabulary is that of cold-forest trappers. There are no inherited words for
 | \**p̱aze* | five | "Arm-one" |
 | \**p̱aġeḻ* | ten | "Arms-two" |
 
-**Loans.** One old loan comes from [[langfam-036s-0454w|Family 37]]: \**ẋweḻ* (?) "mountain cat", from its \**χʷəƛ'*. Later loans entered the branches: from [[langfam-468s-0306w|Family 20]], \**ttek* (sheep) as 104.1 *ṯek* and \**koppe* (cheese) as 104.2 *kwap̱e*; from [[langfam-461n-0234e|Family 1]], \**kʰaš* (grain) as 104.1 *kaś*.
+**Loans.** One old loan comes from [[langfam-036s-0454w|Family 37]]: \**ẋweḻ* (?) "mountain cat", from its \**χʷəƛ'*. Later loans entered the branches: from [[langfam-468s-0306w|Family 20]], \**ttek* (sheep) as 104.1 *ṯek* and \**koppe* (cheese) as 104.2 *kwap̱e*; from [[langfam-461n-0234e|Family 1]], \**kʰoš* (grain) as 104.1 *kaś*, with the *a* that is the nearest it has to *o*.
 
 ### In the daughters
 

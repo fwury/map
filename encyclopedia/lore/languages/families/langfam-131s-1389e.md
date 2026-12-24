@@ -36,50 +36,58 @@ Family 159 (southeast Ēkudō highland relics) is one of the old families of hum
 
 ## The proto-language
 
-The ancestor of Family 159 was spoken 9,000 years ago or more on the highest inhabited ground of the southern highlands: cold moss forest and wet meadow at about 2,500 m, below bare rock and ice. It is a language of short, hard words, nearly all of one syllable, and of two ways of speaking: an everyday speech for the valleys, and a whispered speech with its own words for the high forest, where the spirits of the peaks were thought to listen. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+The ancestor of Family 159 was spoken 9,000 years ago or more on the highest inhabited ground of the southern highlands: cold moss forest and wet meadow at about 2,500 m, below bare rock and ice. It was a language of three vowels, few consonants and unchanging words, and it had two ways of speaking: an everyday speech for the valleys, and a whispered speech with its own words for the high forest, where the spirits of the peaks were thought to listen. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 13°S 139°E |
 | Homeland | cold, extremely wet moss forest and high meadow at about 2,500 m, with bare rock and ice above; hunting, foraging for nuts and birds' eggs, and small gardens lower down |
-| Typology | isolating, monosyllabic; ergative–absolutive (by a postposition); subject–object–verb |
+| Typology | pitch accent, long and short vowels; isolating; ergative–absolutive (by a postposition); subject–object–verb |
 | Signature | the high-forest register: above the last gardens, speech is whispered and everyday words are replaced |
 | Neighbours then | the ancestors of [[langfam-124s-1401e|Family 86]] in the valleys to the east, [[langfam-118s-1368e|Family 140]] and [[langfam-123s-1376e|Family 172]] to the west, [[langfam-112s-1386e|Family 161]] to the north and [[langfam-153s-1386e|Family 177]] to the south |
 
 ### Sounds
 
-Fifteen consonants, *p, t, k, b, d, g, s, x, h, m, n, l, r, w, y* (*x* is /x/), and five vowels *a, e, i, o, u*. Nearly every root is a single syllable, and syllables may begin with two consonants: *s* before a stop or nasal (\**skun* "pig", \**smin* "woman"), a stop before a stop or nasal (\**pkat* "man", \**knu* "the low one"), a stop before *l*, *r* or *w* (\**tlam* "warmth", \**kris* "cold", \**twa* "speech"), or *h* before *w* (\**hwam* "spirit of the peaks"). They may end in *p, t, k, m, n, s, l* or *r*. Comparison of the branches shows where the clusters came from: an older first vowel was lost, so that \**pkat* "man" goes back to something like *pakat*, a form that Branch 159.2 has kept.
+**Consonants.** Twelve: *t, k, b, d, g, m, n, s, r, w, y* and *ɸ*. *ɸ* is a soft *f* made with both lips and no teeth, as in the Japanese *Fuji*. There is no *p*, and *ɸ* probably comes from an old one, as the Japanese sound does. There is no *l* either, and neighbours' *l* was heard as *r*.
+
+**Vowels.** Three, *a, i, u*, each short or long. A long vowel is written with *ː* and held for two beats. Length alone separates \**tubú* "stone" from \**tuːbú* "warmth".
+
+**Syllables.** Always one consonant and one vowel. Before *u*, *ɸ* was often no more than a puff of breath, and *t* before *i* was close to English *ch*, but neither changed the meaning.
+
+**Accent.** In a word of two or more syllables one is said on a high pitch, marked with an acute accent, and which one must be learnt with the word: \**díːwuma* "cloud" has it on the first, \**siːnú* "go" on the second. Words of one syllable have no mark. After the accented syllable the pitch drops at once and stays low until the next accented word. If that syllable is long, the drop comes inside it, between its two beats.
+
+**Accent in a whisper.** Whispering takes the voice away, and pitch and the difference between *t* and *d* or *k* and *g* go with it. In the whispered register described below, speakers therefore drew out the accented vowel instead of raising it, and avoided words that would have sounded alike. This may be one reason why so many common words were replaced there.
 
 ### Grammar
 
 The language is **isolating**: words do not change.
 
-- **Alignment.** The doer of a transitive verb is followed by \**le*; the subject of an intransitive verb and the object are bare: \**Pkat le skun tret kos.* "The man killed the pig." \**Pkat ros kos.* "The man went."
-- **Order.** Subject, object, verb. Postpositions follow their noun: \**mos* "at, in", \**gwit* "from", \**dun* "with". Possessors come before the noun, adjectives after.
-- **Particles** follow the verb: \**kos* "done", \**ta* "going on", \**mi* "will". Negation is \**sma* before the verb, and questions end with \**o*.
-- **Serial verbs** carry direction and manner: \**skun tret ros* (pig kill go) "go and kill a pig".
-- **Pronouns.** \**tan* I, \**sim* you, \**hal* he or she, with \**gru* "group" after them for the plural.
+- **Alignment.** The doer of a transitive verb is followed by \**ki*; the subject of an intransitive verb and the object are bare: \**Tímiː ki giːyúː múbimi ba.* "The man killed the pig." \**Tímiː siːnú ba.* "The man went."
+- **Order.** Subject, object, verb. Postpositions follow their noun: \**ni* "at, in", \**di* "from", \**maː* "with". Possessors come before the noun, adjectives after.
+- **Particles** follow the verb: \**ba* "done", \**ya* "going on", \**mu* "will". Negation is \**ɸi* before the verb, and questions end with \**ku*.
+- **Serial verbs** carry direction and manner: \**giːyúː múbimi siːnú* (pig kill go) "go and kill a pig".
+- **Pronouns.** \**naː* I, \**tu* you, \**da* he or she, with \**guː* "group" after them for the plural.
 
 ### The high-forest register
 
-Above the last gardens, in the moss forest where nuts and eggs were gathered, speakers switched to \**twa kris*, "cold speech". All three of its rules are remembered by both branches:
+Above the last gardens, in the moss forest where nuts and eggs were gathered, speakers switched to \**yútu muː*, "cold speech". All three of its rules are remembered by both branches:
 
-1. **Whisper.** Cold speech is whispered, so as not to be overheard by the spirits of the peaks, \**hwam*, who own the nuts and birds and resent those who take them.
-2. **Replace.** About two hundred common words have cold-speech replacements, usually descriptions: fire is \**tlam* "warmth", a pig \**knu* "the low one", nuts \**stor ret* "little stones", water \**sis* "the cold".
-3. **No doers.** In cold speech no one is marked with \**le*. A speaker refers to themself as \**ples* "this body", and to others by the direction they stand in, so that the spirits cannot learn who took what.
+1. **Whisper.** Cold speech is whispered, so as not to be overheard by the spirits of the peaks, \**bu*, who own the nuts and birds and resent those who take them.
+2. **Replace.** About two hundred common words have cold-speech replacements, usually descriptions: fire is \**tuːbú* "warmth", a pig \**kiːráː* "the low one", nuts \**tubú siwú* "little stones", water \**wukíː* "the cold".
+3. **No doers.** In cold speech no one is marked with \**ki*. A speaker refers to themself as \**ti* "this body", and to others by the direction they stand in, so that the spirits cannot learn who took what.
 
-Similar registers are known on Earth from the highlands of New Guinea, where they are used when gathering nuts in the high forest. Here it was used by everyone above the gardens, for as long as they stayed there.
+Similar registers are known on Earth from the highlands of New Guinea, where they are used when gathering nuts in the high forest. Here it was used by everyone above the gardens, for as long as they stayed there. [[langfam-017s-1377e|Family 99]], on the island across the strait, has the same whisper above its last gardens; the custom crossed the strait with hill people or traders. The difference is that Family 99 keeps its words and changes only their first sounds into clicks, while this family replaces the words themselves.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tan le dret yun mi.* | 1SG ERG fire make WILL | I will make a fire. (everyday speech) |
-| \**Ples tlam yun mi.* | this.body warmth make WILL | I will make a fire. (cold speech, whispered) |
+| \**Naː ki giguɸí wiːgá mu.* | 1SG ERG fire make WILL | I will make a fire. (everyday speech) |
+| \**Ti tuːbú wiːgá mu.* | this.body warmth make WILL | I will make a fire. (cold speech, whispered) |
 
 ### Speech and use
 
-- **Coming down.** On returning to the gardens, a party stops at the edge of the forest and says aloud, in everyday speech, \**Tan gru prom kos* "we have come down". Only then may they use names again.
+- **Coming down.** On returning to the gardens, a party stops at the edge of the forest and says aloud, in everyday speech, \**Naː guː ruːgúgi ba* "we have come down". Only then may they use names again.
 - **Joking.** Using cold-speech words in a valley house is a joke, and children learn the register first as a game.
 - **Lost words.** Many cold-speech words have leaked into everyday use, and the everyday words they replaced have sometimes died. Branch 159.1, which lives in the high forest, has lost its old everyday word for "fire" altogether.
 
@@ -87,42 +95,42 @@ Similar registers are known on Earth from the highlands of New Guinea, where the
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**pkat* | man | |
-| \**smin* | woman | |
-| \**trek* | child | |
-| \**hom* | mother | |
-| \**dop* | father | |
-| \**gis* | ghost | |
-| \**hwam* | spirit of the peaks | |
-| \**tkis* | eye | |
-| \**mar* | hand | |
-| \**kok* | foot | |
-| \**yit* | water | Cold speech \**sis* |
-| \**dret* | fire | Cold speech \**tlam* |
-| \**stor* | stone | |
-| \**plun* | mountain | |
-| \**klem* | ice, snow | |
-| \**kris* | cold | |
-| \**wus* | cloud | |
-| \**tor* | sun; day | |
-| \**nep* | night | |
-| \**rus* | the great moon; a month | |
-| \**tik* | the small moon | |
-| \**brem* | moss forest | |
-| \**stip* | nut | Cold speech \**stor ret* "little stones" |
-| \**skun* | pig | Cold speech \**knu* |
-| \**grap* | bird | |
-| \**yun* | make | |
-| \**tret* | kill | |
-| \**ros* | go | |
-| \**prom* | come down | |
-| \**kek* | eat | |
-| \**nit* | see | |
-| \**ples* | body | "This body" means "I" in cold speech |
+| \**tímiː* | man | |
+| \**dámaː* | woman | |
+| \**tuːmáː* | child | |
+| \**wu* | mother | |
+| \**wúsaː* | father | |
+| \**waː* | ghost | |
+| \**bu* | spirit of the peaks | |
+| \**sibúː* | eye | |
+| \**baː* | hand | |
+| \**kamá* | foot | |
+| \**ta* | water | Cold speech \**wukíː* |
+| \**giguɸí* | fire | Cold speech \**tuːbú* |
+| \**tubú* | stone | |
+| \**tumí* | mountain | |
+| \**nitanáː* | ice, snow | |
+| \**muː* | cold | |
+| \**díːwuma* | cloud | |
+| \**mábiː* | sun; day | |
+| \**wúbu* | night | |
+| \**ruːkíː* | the great moon; a month | |
+| \**tábu* | the small moon | |
+| \**sibá* | moss forest | |
+| \**túsiː* | nut | Cold speech \**tubú siwú* "little stones" |
+| \**giːyúː* | pig | Cold speech \**kiːráː* |
+| \**ɸuːnaːrí* | bird | |
+| \**wiːgá* | make | |
+| \**múbimi* | kill | |
+| \**siːnú* | go | |
+| \**ruːgúgi* | come down | |
+| \**gíga* | eat | |
+| \**giɸí* | see | |
+| \**ti* | body | "This body" means "I" in cold speech |
 
-**Loans.** From [[langfam-366s-1352e|Family 12]], which reached its borders later, Branch 159.1 took \**líwə̂ŋ*, the sea of cloud that fills the valleys below the summits, as *lwen*. Family 12 had itself borrowed the word from the Dalkhē.
+**Loans.** From [[langfam-366s-1352e|Family 12]], which reached its borders later, Branch 159.1 took \**líwə̂ŋ*, the sea of cloud that fills the valleys below the summits, as *ríwaː*, with *r* for its *l* and a long vowel in place of the closing *ŋ*. Family 12 had itself borrowed the word from the Dalkhē.
 
 ### In the daughters
 
-- **Branch 159.1** (about 29,000 speakers, around 12°S 139°E, at 2,700 m, the highest-living speakers of any family in the area) lives in the high forest itself, and its cold speech has become its ordinary language. The old everyday words survive only in a few phrases used in the lower gardens.
-- **Branch 159.2** (about 10,000, around 14°S 139°E, at 2,200 m) lives lower and keeps the two registers apart. It has kept the old first vowels (*pakat* "man") and lost the clusters.
+- **Branch 159.1** (about 29,000 speakers, around 12°S 139°E, at 2,700 m, the highest-living speakers of any family in the area) lives in the high forest itself, and its cold speech has become its ordinary language. The old everyday words survive only in a few phrases used in the lower gardens. It has lost most short vowels outside the accented syllable, perhaps because they could hardly be heard in a whisper, and so has clusters: \**tubú* "stone" is now *tbu*.
+- **Branch 159.2** (about 10,000, around 14°S 139°E, at 2,200 m) lives lower and keeps the two registers apart. It has kept every old vowel but lost the difference between long and short, so that "stone" and "warmth" now sound the same.

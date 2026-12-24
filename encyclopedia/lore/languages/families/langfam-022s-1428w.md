@@ -37,9 +37,11 @@ This language has no known relatives. It is spoken on a hot, low rainforest isla
 
 ### Sounds
 
-- **Consonants:** *p t k b d g*, the affricates *pf bv ts* (a *p* or *b* released through the lips and teeth, and /ts/), *f v s*, *m n*, *l r*: sixteen.
-- **Vowels:** *a e i o u*.
-- **Syllables:** open (CV). Stress is on the first syllable.
+- **Consonants:** the plain stops *p t ts k q* and a full set of **ejectives** beside them, *p' t' ts' k' q'*; the fricatives *s ɬ x χ h*; *m n l y w*: twenty. An ejective is made with the throat shut, so that the release pops. *q* is a *k* made far back at the uvula, *χ* is a rough *h* from the same place, *x* is the *ch* of Scottish *loch*, and *ɬ* is the Welsh *ll*, a hissed *l*. No stop is voiced.
+- **Vowels:** *a e ɛ i o ɔ u*, with close *e o* and open *ɛ ɔ* kept apart.
+- **Syllables:** (C)V, closed at most by *m* or *n*. Stress is on the first syllable.
+- **Front and back.** *x* and *χ* are easily confused by outsiders, but \**xom* is "water" and \**χom-* is "die". Speakers hear the difference mostly in the vowel: beside *q q' χ* the vowels *i* and *u* are lowered towards *e* and *o*, as they are beside *q* in Quechua.
+- **Vowels in contact.** Before an ending that begins with a vowel, a longer root loses its last vowel: \**yuts'u-* "see", \**yuts'-u* "saw". A root of one syllable keeps its vowel and puts a glide after it: \**χu-* "come", \**χuw-u* "came".
 
 ### Grammar
 
@@ -47,19 +49,21 @@ Order is subject–verb–object. **Verb endings** fuse tense with the source of
 
 | | Ending |
 |---|---|
-| Present, seen | \**-a* |
-| Past, seen by the speaker | \**-o* |
-| Past, told by an adult | \**-etsi* |
-| Past, seen by a child | \**-upfe* |
+| Present, seen | \**-ɔ* |
+| Past, seen by the speaker | \**-u* |
+| Past, told by an adult | \**-ts'on* |
+| Past, seen by a child | \**-k'en* |
 
-**The child witness.** Small children, until about the age of seven, are believed to see the dead and the spirits, who are invisible to adults. What a child reports is passed on with \**-upfe*, and for anything to do with the dead it outranks an adult's own sight. An adult who claims to have seen a ghost himself, with \**-o*, is suspected of lying or of being possessed.
+The two endings for things the speaker did not see both begin with an ejective, and the pop is easy to hear across a room.
+
+**The child witness.** Small children, until about the age of seven, are believed to see the dead and the spirits, who are invisible to adults. What a child reports is passed on with \**-k'en*, and for anything to do with the dead it outranks an adult's own sight. An adult who claims to have seen a ghost himself, with \**-u*, is suspected of lying or of being possessed.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Pfasu tsam-upfe tsavara.* | ghost come-PST.CHILD house | The dead one came to the house (a child saw it). |
-| \**Bosi nip-o ravi.* | man see-PST.SEEN pig | The man saw the pig (I saw it happen). |
+| \**Yawun χu-k'en tsanku.* | ghost come-PST.CHILD house | The dead one came to the house (a child saw it). |
+| \**Ɬɛts'on yuts'-u k'osom.* | man see-PST.SEEN pig | The man saw the pig (I saw it happen). |
 
 ### Speech and use
 
@@ -70,36 +74,36 @@ Order is subject–verb–object. **Verb endings** fuse tense with the source of
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**naro* | person | |
-| \**bosi* | man | |
-| \**rine* | woman | |
-| \**kitso* | small child | |
-| \**tadi* | mother | |
-| \**dodo* | father | |
-| \**pfasu* | the dead, a ghost | |
-| \**bvinude* | spirit | |
-| \**tsavara* | house | |
-| \**gapa* | garden | |
-| \**pugi* | taro | |
-| \**dalavi* | palm | |
-| \**tasi* | water | |
-| \**tsipe* | rain | |
-| \**liroru* | sea | |
-| \**nutsa* | fish | |
-| \**ravi* | pig | |
-| \**kisike* | bird | |
-| \**vumitu* | sun | |
-| \**Novetsa* | the great moon; a month | |
-| \**Tsono* | the small moon | |
-| \**damo* | night | |
-| \**rero* | fire | |
-| \**nip-* | see | |
-| \**tsam-* | come | |
-| \**vol-* | go | |
-| \**tik-* | eat | |
-| \**pobv-* | die | |
+| \**p'ank'on* | person | |
+| \**ɬɛts'on* | man | |
+| \**q'ika* | woman | |
+| \**yɔmpun* | small child | |
+| \**q'a* | mother | |
+| \**sɔ* | father | |
+| \**yawun* | the dead, a ghost | |
+| \**p'e* | spirit | |
+| \**tsanku* | house | |
+| \**xo* | garden | |
+| \**xemq'u* | taro | |
+| \**ki* | palm | |
+| \**xom* | water | |
+| \**puwan* | rain | |
+| \**wɛnt'an* | sea | |
+| \**t'unlan* | fish | |
+| \**k'osom* | pig | |
+| \**sako* | bird | |
+| \**kenxaxin* | sun | |
+| \**Tsasun* | the great moon; a month | |
+| \**Mats'i* | the small moon | |
+| \**xalu* | night | |
+| \**χe* | fire | |
+| \**yuts'u-* | see | |
+| \**χu-* | come | |
+| \**xosu-* | go | |
+| \**ten-* | eat | |
+| \**χom-* | die | |
 
-**Loans.** From Family 2's traders came *kuku* (chicken), from \**kúku-ka*, and *bula* (dog), from \**bùla-ka*. Dogs, like children, are believed to see the dead, and a dog's barking at nothing is reported with the child evidential.
+**Loans.** From Family 2's traders came *kuku* (chicken), from \**kúku-ka*, and *pula* (dog), from \**bùla-ka*, with *p* for the missing *b*. Neither word has an ejective, which is one sign that they came from outside. Dogs, like children, are believed to see the dead, and a dog's barking at nothing is reported with the child evidential.
 
 ### Today
 

@@ -49,34 +49,38 @@ The ancestor of the family was spoken 9,000 years ago or more on the páramo of 
 
 ### Sounds
 
-**Consonants.** Eighteen, many written with two letters. *x* is /ʃ/, the *sh* of "ship"; *lh* is a voiceless *l*, made by blowing past the sides of the tongue; *tl* is a *t* released through the sides of the tongue, as in Nahuatl; *hw* is a voiceless *w*.
+**Consonants.** Eleven. *č* is the *ch* of "church", *ñ* the *ny* of "canyon", and *x* the *ch* of Scottish *loch*. There is no *l* or *w*, and no stop is voiced.
 
-| | Labial | Alveolar | Lateral | Postalveolar | Velar | Glottal |
-|---|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | | | \**k*, \**kw* | \**ʔ* |
-| Affricate | | \**ts* | \**tl* | | | |
-| Fricative | | \**s* | \**lh* | \**x* | \**hw* | \**h* |
-| Nasal | \**m* | \**n* | | | | |
-| Liquid | | \**r* | \**l* | | | |
-| Glide | \**w* | | | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* |
+| Affricate | | | \**č* | |
+| Fricative | | \**s* | | \**x* |
+| Nasal | \**m* | \**n* | \**ñ* | |
+| Liquid | | \**r* | | |
+| Glide | | | \**y* | |
 
-**Vowels.** Five, *a, e, i, o, u*, and the diphthongs *ai* and *au*.
+**Vowels.** Nine: six plain, *a, e, ə, i, o, u*, and three nasal, *ã, ĩ, ũ*. *ə* is the vowel at the start of "about". Only the three vowels at the corners of the mouth have nasal partners; *e, ə* and *o* have none.
 
-**Syllables and stress.** (C)V and (C)VC. Stress falls on the first syllable of the root.
+**Syllables and stress.** (C)V and (C)VC. Any consonant but *y* may close a syllable, and two may meet inside a word: \**xočsi* "great vulture", \**piksãs* "water". There is no tone. Stress falls on the first syllable of the root.
+
+**Nasal vowels before stops.** A nasal vowel followed by a stop ends in a short nasal made in the same place as the stop, as in Brazilian Portuguese. \**Tũkã* "stream" was said [tũŋkã] and \**rĩtĩñ* "sibling" [rĩntĩñ].
+
+**The weak *x*.** Between vowels *x* faded to a breath, [h]: \**taxo* "breath, soul" was close to [taho]. At the edges of a word and beside another consonant it kept its rasp. This breath is the sound of the family's echo.
 
 ### Nouns
 
-The language is **ergative**: the subject of a transitive verb takes a special ending, the **ergative**, while the subject of an intransitive verb and the object of a transitive one are both left bare, the **absolutive**. So \**tokwe* "man" is bare in "the man came" and in "the deer saw the man", but \**tokwe-hwa* in "the man killed the deer".
+The language is **ergative**: the subject of a transitive verb takes a special ending, the **ergative**, while the subject of an intransitive verb and the object of a transitive one are both left bare, the **absolutive**. So \**tokiñ* "man" is bare in "the man came" and in "the deer saw the man", but \**tokiñ-kop* in "the man killed the deer".
 
 | Case | Ending | Use |
 |---|---|---|
 | Absolutive | none | intransitive subject; object |
-| Ergative | \**-hwa* | transitive subject; also "by means of" |
-| Genitive | \**-lhi* | possessor |
-| Locative | \**-ko* | at, in, to |
-| Ablative | \**-tsu* | from |
+| Ergative | \**-kop* | transitive subject; also "by means of" |
+| Genitive | \**-ri* | possessor |
+| Locative | \**-xu* | at, in, to |
+| Ablative | \**-tet* | from |
 
-Nouns have no gender. A plural \**-tu* is used only for people.
+Nouns have no gender. A plural \**-mũ* is used only for people.
 
 ### Verbs
 
@@ -85,11 +89,11 @@ The verb takes suffixes for aspect, for mood and for the person of the absolutiv
 | Slot | Forms |
 |---|---|
 | Root | |
-| Aspect | none (ongoing), \**-ki* (completed), \**-lho* (future) |
-| Absolutive person | \**-na* (me), \**-xi* (you), none (him, her, it); plural \**-tu* |
-| Mood | none (statement), \**-ka* (question), \**-tsi* (command), echo (see below) |
+| Aspect | none (ongoing), \**-sə* (completed), \**-čãk* (future) |
+| Absolutive person | \**-ña* (me), \**-xĩ* (you), none (him, her, it); plural \**-mũ* |
+| Mood | none (statement), \**-po* (question), \**-te* (command), echo (see below) |
 
-**The echo mood.** The family's signature is a mood for words addressed to the mountains. It is formed by **copying the last vowel of the verb with an \**h* between**, like an echo: \**kwaso-lho-na* "I will return" becomes \**kwaso-lho-na-ha* "I will return (and the mountain hears it)".
+**The echo mood.** The family's signature is a mood for words addressed to the mountains. It is formed by **saying the end of the verb again after an \**x***, like an echo: the last vowel, and the consonant after it if there is one. \**Noxãm-čãk-ña* "I will return" becomes \**noxãm-čãk-ña-xa* "I will return (and the mountain hears it)", with the soft breathed *x*. \**Noxãm-čãk* "she will return" becomes \**noxãm-čãk-xãk*, with the hard one.
 
 In the speakers' belief the mountains were listeners, and the echo was their answer. A word spoken in the echo mood and shouted across a valley so that the echo came back was **witnessed by the mountain** and could not be taken back. It was used for:
 - vows, oaths and marriage promises;
@@ -103,40 +107,40 @@ An echo-mood word said where there is no echo, or in fog, which swallows the ech
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**nau* | \**nautu* |
-| 2nd | \**xie* | \**xietu* |
-| 3rd | \**ya* | \**yatu* |
+| 1st | \**ños* | \**ñosmũ* |
+| 2nd | \**xĩt* | \**xĩtmũ* |
+| 3rd | \**nin* | \**ninmũ* |
 
-They take the case endings: \**nau-hwa* "I (doing something to someone)". As absolutives they are usually dropped, since the verb marks them.
+They take the case endings: \**ños-kop* "I (doing something to someone)". As absolutives they are usually dropped, since the verb marks them.
 
 ### Word order
 
 **The verb comes second.** In a statement, the verb is always the second element. The first place holds the **topic**, whatever the speaker is talking about, and may be the ergative subject, the object, or a word of time or place:
-- \**Tokwe-hwa itsi-ki taxe.* "The man killed the deer."
-- \**Taxe itsi-ki tokwe-hwa.* "The deer, the man killed it."
-- \**Telhu wani-ki-na.* "Yesterday I came."
+- \**Tokiñ-kop tunər-sə ñəssiri.* "The man killed the deer."
+- \**Ñəssiri tunər-sə tokiñ-kop.* "The deer, the man killed it."
+- \**Numim xansañ-sə-ña.* "Yesterday I came."
 
-If nothing is topical, the first place is filled by the particle \**ai* "so it is". Yes-or-no questions put the verb first: \**Wani-ki-xi-ka?* "Did you come?". The echo mood also breaks the rule: there the **verb comes first**, so that the mountain hears the act before anything else.
+If nothing is topical, the first place is filled by the particle \**a* "so it is". Yes-or-no questions put the verb first: \**Xansañ-sə-xĩ-po?* "Did you come?". The echo mood also breaks the rule: there the **verb comes first**, so that the mountain hears the act before anything else.
 
-On Earth, verb-second order is best known from the Germanic languages, and the combination with ergativity from Kashmiri. Possessors come before the noun with \**-lhi*, adjectives after it.
+On Earth, verb-second order is best known from the Germanic languages, and the combination with ergativity from Kashmiri. Possessors come before the noun with \**-ri*, adjectives after it.
 
-**Space.** Directions were not up and down the slope but **iceward** (\**sixi-ko*, towards the glaciers in the north) and **forestward** (\**nawe-ko*, towards the rainforest in the east), and every valley was described by these two.
+**Space.** Directions were not up and down the slope but **iceward** (\**kũn-xu*, towards the glaciers in the north) and **forestward** (\**čã-xu*, towards the rainforest in the east), and every valley was described by these two.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tokwe-hwa itsi-ki taxe.* | man-ERG kill-CMPL deer | The man killed the deer. |
-| \**Telhu wani-ki-na.* | yesterday come-CMPL-1SG | Yesterday I came. |
-| \**Ai lhetu-ki hwolo.* | so.it.is die-CMPL bear | The bear has died. |
-| \**Kwaso-lho-na-ha, tlapi!* | return-FUT-1SG-ECHO mountain | I will return, mountain! (A vow, shouted across a valley.) |
+| \**Tokiñ-kop tunər-sə ñəssiri.* | man-ERG kill-CMPL deer | The man killed the deer. |
+| \**Numim xansañ-sə-ña.* | yesterday come-CMPL-1SG | Yesterday I came. |
+| \**A ki-sə ãx.* | so.it.is die-CMPL bear | The bear has died. |
+| \**Noxãm-čãk-ña-xa, niñ!* | return-FUT-1SG-ECHO mountain | I will return, mountain! (A vow, shouted across a valley.) |
 
 ### Speech and use
 
 - **Shouting is for the mountains.** Ordinary speech is quiet. Raising the voice in a valley, outside the echo mood, is rude, because it calls the mountain to witness something it was not asked to hear.
-- **Witnesses.** When a vow was made, all who heard the echo were witnesses with the mountain. A person accused of breaking one is asked, before the witnesses, \**Hwaku-ki-xi-ka?* "Did you vow?", and cannot answer "no".
+- **Witnesses.** When a vow was made, all who heard the echo were witnesses with the mountain. A person accused of breaking one is asked, before the witnesses, \**Xet-sə-xĩ-po?* "Did you vow?", and cannot answer "no".
 - **Names.** Because a child's name was given in the echo mood, saying someone's name loudly in the open was a kind of oath. People used kin terms in the open air and names only indoors.
-- **The greeting** on a path is \**Sixi-ko? Nawe-ko?* "Iceward? Forestward?", asking which way the other is going.
+- **The greeting** on a path is \**Kũn-xu? Čã-xu?* "Iceward? Forestward?", asking which way the other is going.
 
 ### Vocabulary
 
@@ -144,66 +148,66 @@ The vocabulary is that of hunters in cold, high grassland between ice and rainfo
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**lhaku* | person | |
-| \**tokwe* | man | |
-| \**hwine* | woman | |
-| \**tsitsu* | child | |
-| \**nexi* | mother | Kinship of the Eskimo type: parents and siblings apart from all other relatives |
-| \**kwalhe* | father | |
-| \**hwatu* | sibling | |
-| \**kapi* | spouse | |
-| \**tsoko* | head | |
-| \**nitla* | eye | |
-| \**kwahi* | ear | |
-| \**uxe* | mouth | |
-| \**lhala* | hand | |
-| \**lhani* | foot | |
-| \**lhoso* | heart | |
-| \**xewa* | blood | |
-| \**yatla* | bone | |
-| \**hwehwe* | breath, soul | |
-| \**tlapi* | mountain | Addressed as a listener |
-| \**lhohe* | echo | "the mountain's answer" |
-| \**totlo* | valley | |
-| \**sixi* | ice, glacier | Also "iceward" |
-| \**kwexe* | snow | |
-| \**ponu* | cloud | |
-| \**hwaru* | fog | |
-| \**tsala* | rain | |
-| \**uli* | water | |
-| \**lhatse* | stream | |
-| \**hwama* | stone | |
-| \**sele* | grass | |
-| \**pitlo* | giant rosette plant | |
-| \**nawe* | forest | Also "forestward" |
-| \**xutu* | tree | |
-| \**weli* | sun | |
-| \**hwaso* | the great moon; a month | |
-| \**weko* | the small moon | |
-| \**ixe* | star | |
-| \**lhuma* | night | |
-| \**telhu* | yesterday | |
-| \**taxe* | deer | |
-| \**kwiki* | cavy | |
-| \**hwolo* | bear | |
-| \**lhakwa* | great vulture | |
-| \**potsa* | fire | |
-| \**kalhe* | house | |
-| \**tlemi* | spear | |
-| \**hwaku* | vow | |
-| \**yaxi* | ghost | |
-| \**pala-* | go | |
-| \**wani-* | come | |
-| \**kwaso-* | return | |
-| \**nitli-* | see | From \**nitla* (eye) |
-| \**lhoxe-* | know | |
-| \**tsupe-* | eat | |
-| \**itsi-* | kill | |
-| \**lhetu-* | die | |
-| \**hwaku-* | vow | |
-| \**tlake-* | hunt | |
+| \**ker* | person | |
+| \**tokiñ* | man | |
+| \**yuče* | woman | |
+| \**xoksakip* | child | |
+| \**pas* | mother | Kinship of the Eskimo type: parents and siblings apart from all other relatives |
+| \**irum* | father | |
+| \**rĩtĩñ* | sibling | |
+| \**up* | spouse | |
+| \**mũron* | head | |
+| \**xãč* | eye | |
+| \**kuro* | ear | |
+| \**rĩkət* | mouth | |
+| \**mič* | hand | |
+| \**re* | foot | |
+| \**čepem* | heart | |
+| \**ena* | blood | |
+| \**nik* | bone | |
+| \**taxo* | breath, soul | |
+| \**niñ* | mountain | Addressed as a listener |
+| \**itã* | echo | "the mountain's answer" |
+| \**səpi* | valley | |
+| \**kũn* | ice, glacier | Also "iceward" |
+| \**morãk* | snow | |
+| \**sutičip* | cloud | |
+| \**ču* | fog | |
+| \**setxo* | rain | |
+| \**piksãs* | water | |
+| \**tũkã* | stream | |
+| \**xi* | stone | |
+| \**kar* | grass | |
+| \**yañe* | giant rosette plant | |
+| \**čã* | forest | Also "forestward" |
+| \**čəre* | tree | |
+| \**pomamĩ* | sun | |
+| \**nop* | the great moon; a month | |
+| \**tiko* | the small moon | |
+| \**mekum* | star | |
+| \**sĩrok* | night | |
+| \**numim* | yesterday | |
+| \**ñəssiri* | deer | |
+| \**mət* | cavy | |
+| \**ãx* | bear | |
+| \**xočsi* | great vulture | |
+| \**muris* | fire | |
+| \**tat* | house | |
+| \**ñopnu* | spear | |
+| \**xet* | vow | |
+| \**niroč* | ghost | |
+| \**to-* | go | |
+| \**xansañ-* | come | |
+| \**noxãm-* | return | |
+| \**xãči-* | see | From \**xãč* (eye) |
+| \**xomsunə-* | know | |
+| \**nãxñãt-* | eat | |
+| \**tunər-* | kill | |
+| \**ki-* | die | |
+| \**xet-* | vow | |
+| \**yũñəmũt-* | hunt | |
 
-**Loans.** All loans are in the daughters. Branch 93.1 took from branch 1.2 of [[langfam-461n-0234e|Family 1]] *lhake* "lake" (Proto-1.2 \**lāke*, Family 1 \**lāqo*) and *tsele* "everyday name" (Proto-1.2 \**čele*, Family 1 \**ťeli*). The loan let speakers say a name aloud without the weight of the echo-given name, and it became the name used with strangers.
+**Loans.** All loans are in the daughters. Branch 93.1 took from branch 1.2 of [[langfam-461n-0234e|Family 1]] *sake* "lake" (Proto-1.2 \**sāke*, Family 1 \**sāqo*) and *čere* "everyday name" (Proto-1.2 \**čele*, Family 1 \**ťeli*), the second with *r* for the *l* it lacked. The second loan let speakers say a name aloud without the weight of the echo-given name, and it became the name used with strangers.
 
 ### In the daughters
 

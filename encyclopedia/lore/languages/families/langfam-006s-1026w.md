@@ -55,11 +55,29 @@ The [[gawipakh]] find their way in the dark by calls too high for other peoples 
 ### Calls
 
 **Three kinds of sound.** A Gawipakh makes three kinds of sound, and the language uses all three:
-- **sweeps**, calls above human hearing that slide in pitch. Scholars write them as syllables: the consonant is the shape, *f* falling, *v* rising, *s* flat, *z* a fast buzz of pulses; the vowel is the band, *i* (highest), *e* or *a* (lowest, still beyond human ears). Most words are two sweeps: \**fe-va* (person);
+- **sweeps**, calls above human hearing that slide in pitch. Nearly all words are made of these;
 - **clicks** of the tongue, which others can hear: *ǀ* (a sharp tut at the teeth) and *ǃ* (a hollow pop);
-- **low calls**, audible and short: *m* or *n* with a vowel, *mo*, *mi*, *nu*.
+- **low calls**, audible and short: \**mu*, \**nu*, \**ŋi*. They have the shape of ordinary syllables but are sung low enough for others to hear.
 
-**Echo copies.** A degree sign marks an echo copy: the same sound sung again, fainter, as it would come back from a surface: *ǃa°*. A hyphen between sound and copy is a short delay, a double hyphen a long one.
+**Writing the sweeps.** Scholars write each sweep as a syllable. The letters are borrowed from speech and stand for shapes of call, not for places in a mouth. A vowel is the **band** the sweep is held in, and there are four: *i* (highest), *ə*, *u* and *a* (lowest, still beyond human ears). A consonant is the way the sweep starts or stops, and there are eleven:
+
+| Shape | Letters | How the call begins or ends |
+|---|---|---|
+| Burst | \**p*, \**t*, \**k* | sharply, from below the band, level with it or above it |
+| Hum | \**m*, \**n*, \**ŋ* | softly, swelling from below, level or above |
+| Buzz | \**s* | in a fast run of pulses |
+| Smear | \**h* | blurred, with no clear edge |
+| Warble | \**l* | with one quick dip |
+| Glide | \**w* | in a slow slide |
+| Break | \**ʔ* | with a cut to silence |
+
+A sweep has at most one shape at each end, and may start with none: \**ʔəʔhu* "person", \**ita* "water". Only *h* and *w* never end one. There is no tone and no stress. The pitch of a call is already its vowel, so it cannot do a second job.
+
+**In flight.** A caller who flies toward a listener is heard too high, and one who flies away too low, which would turn one vowel into another. Gawipakh on the wing correct for this without thinking: they lower their calls as they approach and raise them as they leave, so that the listener hears the right band. Horseshoe bats on Earth do something close to it with their own echoes. Pups take years to learn it, and a pup's first words in flight are a family joke.
+
+**Blurring.** Between two sweeps of the same band *h* is hardly heard, and the two run together into one long call: \**hihi* "to sound" is close to a single drawn *i*. A break, *ʔ*, keeps such sweeps apart.
+
+**Echo copies.** A degree sign marks an echo copy: the same sound sung again, fainter, as it would come back from a surface: *ǃa°*. A hyphen between sound and copy is a short delay, a double hyphen a long one. Clicks and their copies stand outside the letters above, and the vowel written after a click is only the ring of its pop, so *e* and *o* occur there and nowhere else.
 
 **Distance and dark.** Darkness is the Gawipakh's home: the language was made for it. Distance is its limit. High calls fade fast in hot, wet air, and the sweeps carry only a few tens of metres. Talk is therefore close: across a roost, not across a valley. For distance the Gawipakh use the audible clicks and low calls, a small set of signals ("come", "danger", "fire", "out"), and these are all that other peoples hear. Heavy rain drowns the sweeps, and on stormy nights colonies stay in.
 
@@ -82,39 +100,39 @@ The family's signature is a class of **echo-images**. A Gawipakh knows the world
 | \**ǀe-ǀe°* | still water, a pool: flat, hard and bright |
 | \**ǀi-ǀa°* | something soft hanging close, fur or leaves: dull |
 
-Echo-images act as verbs: \**ǃa--ǃa° se-va* (broad-echoes cave) "the cave is a great hall". There is no fixed number of them. Any Gawipakh can make a new one for a new place, and a listener who has never been there knows its shape. The Gawipakh themselves are named in the class: \**ǀi-ǀi°*, "small and close".
+Echo-images act as verbs: \**ǃa--ǃa° lama* (broad-echoes cave) "the cave is a great hall". There is no fixed number of them. Any Gawipakh can make a new one for a new place, and a listener who has never been there knows its shape. The Gawipakh themselves are named in the class: \**ǀi-ǀi°*, "small and close".
 
 ### Nouns
 
-Nouns do not change. A plural is made by saying the word twice: \**za-fi za-fi* (humans). A possessor follows what it owns. Since the Gawipakh see little colour, they have no colour words beyond \**fe-fe* (dark) and \**sa-za* (glare); they describe surfaces by echo instead: hard, soft, wet, furred, hollow.
+Nouns do not change. A plural is made by saying the word twice: \**tuhi-wa tuhi-wa* (humans). A possessor follows what it owns. Since the Gawipakh see little colour, they have no colour words beyond \**lə* (dark) and \**ahə* (glare); they describe surfaces by echo instead: hard, soft, wet, furred, hollow.
 
 ### Verbs
 
 Verbs do not change either. Particles before the verb carry the rest:
-- **source**, first in the clause: \**si* "I sounded it myself", the **echo-known** evidential, the strongest; \**se* "I heard it"; \**sa* "I was told";
-- **tense**: \**ze* past, \**vi* future;
-- **negation**: \**zi*.
+- **source**, first in the clause: \**ku* "I sounded it myself", the **echo-known** evidential, the strongest; \**ki* "I heard it"; \**ni* "I was told";
+- **tense**: \**pa* past, \**lup* future;
+- **negation**: \**suŋ*.
 
 "Echo-known" is the only source that tells shape, distance and texture together, and it outranks sight: Gawipakh distrust what others claim to have seen in the dark.
 
-**Directions** follow the roost. Gawipakh hang from the roof, so "up" is \**vi-fe*, roofward, toward where one hangs, and "down" is \**fa-va*, floorward; outward is \**mo*, toward the cave mouth and the light, and inward \**nu*, toward the deep. The two outer words are audible calls, because they are the words most often called across distance.
+**Directions** follow the roost. Gawipakh hang from the roof, so "up" is \**nəm*, roofward, toward where one hangs, and "down" is \**sa*, floorward; outward is \**mu*, toward the cave mouth and the light, and inward \**nu*, toward the deep. The two outer words are audible calls, because they are the words most often called across distance.
 
 ### Pronouns
 
-\**fi* (I), \**fe* (you), \**fa* (he, she), \**fi-fi* (we, the colony) and \**ve*, "the one hanging beside me", used for one's neighbour in the roost, who in most colonies is kin.
+\**la* (I), \**an* (you), \**əl* (he, she), \**la-la* (we, the colony; "I" said twice) and \**kak*, "the one hanging beside me", used for one's neighbour in the roost, who in most colonies is kin.
 
 ### Word order
 
-The order is **verb–object–subject**, with the source and tense particles before the verb and directions after it: \**Si ze ve-fa se-fe fa* "she ate the fruit (I sounded it)". The subject comes last because, scholars suggest, the speaker sounds the scene and the act first and the actor, already known, last.
+The order is **verb–object–subject**, with the source and tense particles before the verb and directions after it: \**Ku pa tutha nutŋin əl* "she ate the fruit (I sounded it)". The subject comes last because, scholars suggest, the speaker sounds the scene and the act first and the actor, already known, last.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Si ze ve-fa se-fe fa.* | ECHO PAST eat fruit she | She ate the fruit (I sounded it). |
-| \**ǃa--ǃa° se-va.* | broad-hall cave | The cave is a great hall. |
-| \**Sa ze fa-ze mo za-fi za-fi.* | TOLD PAST go outward human human | The humans went out of the cave, they say. |
-| \**Si zi ve-va ǃo-mi ve.* | ECHO NOT take fungus neighbour | My roost-neighbour is not taking the fungus (I sounded it). |
+| \**Ku pa tutha nutŋin əl.* | ECHO PAST eat fruit she | She ate the fruit (I sounded it). |
+| \**ǃa--ǃa° lama.* | broad-hall cave | The cave is a great hall. |
+| \**Ni pa niʔʔassi mu tuhi-wa tuhi-wa.* | TOLD PAST go outward human human | The humans went out of the cave, they say. |
+| \**Ku suŋ niʔul ǃo-mi kak.* | ECHO NOT take fungus neighbour | My roost-neighbour is not taking the fungus (I sounded it). |
 
 ### Speech and use
 
@@ -122,7 +140,7 @@ The order is **verb–object–subject**, with the source and tense particles be
 
 **Turn-taking.** In a crowded roost, many talk at once, each pitching their calls in a band a little apart. A soft click ends a turn; the Hanëinkhē took the habit from them.
 
-**Fire.** Humans are \**za-fi*, "fire-bearers", from \**za*, fire, a buzz like the crackle of flame. No word is more hated. Peace with forest peoples is kept without words: orchards are left unburned, fruit is left at the cave mouth, and no fire is carried beneath a roost.
+**Fire.** Humans are \**tuhi-wa*, "fire-bearers", from \**tuhi*, fire, and \**wa*, to carry. No word is more hated. Peace with forest peoples is kept without words: orchards are left unburned, fruit is left at the cave mouth, and no fire is carried beneath a roost.
 
 **Go-betweens.** Communication with outsiders goes through the [[haneinkhe]]. They hear the clicks and low calls and, with their acute ears, the lowest edge of the sweeps, and they say that they feel the rest; they carry messages between the Gawipakh and others.
 
@@ -131,51 +149,52 @@ The order is **verb–object–subject**, with the source and tense particles be
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**ǀi-ǀi°* | a Gawipakh | Echo-image |
-| \**fe-va* | person | |
-| \**za-fi* | human | "Fire-bearer" |
-| \**se-si* | a Hanëinkhē | |
-| \**va-si* | mother | |
-| \**va-se* | father | |
-| \**fi-sa* | sibling | |
-| \**si-vi* | pup, child | |
-| \**ve-ze* | mate | |
-| \**sa-fe* | ear | |
-| \**fa-vi* | wing-hand | |
-| \**ze-fa* | mouth | |
-| \**fi-fa* | fur | |
-| \**se-va* | cave | |
-| \**va-fa* | roof; roost | |
-| \**fa-sa* | floor | |
+| \**ʔəʔhu* | person | |
+| \**tuhi-wa* | human | "Fire-bearer" |
+| \**limŋakət* | a Hanëinkhē | |
+| \**wə* | mother | |
+| \**ŋalap* | father | |
+| \**tipa* | sibling | |
+| \**naniʔ* | pup, child | |
+| \**pawatas* | mate | |
+| \**ʔətnəʔ* | ear | |
+| \**likkip* | wing-hand | |
+| \**ʔimi* | mouth | |
+| \**naka* | fur | |
+| \**lama* | cave | |
+| \**ŋimu* | roof; roost | |
+| \**muta* | floor | |
 | \**ǃo-mi* | cave fungus | Click and low call |
-| \**se-fe* | fruit | |
-| \**ve-sa* | flower, nectar | |
-| \**fi-ze* | insect | |
-| \**sa-sa* | tree | |
-| \**va-za* | orchard | |
-| \**ze-ze* | blood | |
-| \**fe-se* | water | |
-| \**za-za* | rain | "The roar" |
-| \**za* | fire | |
-| \**za-se* | smoke | |
-| \**fe-fe* | night, dark | |
-| \**sa-za* | day, glare | |
-| \**ve-vi* | the great moon | |
-| \**vi-ve* | the small moon | |
-| \**fi-va* | fly | |
-| \**se-ze* | hang, roost | |
-| \**ve-fa* | eat | |
-| \**si-se* | drink | |
-| \**fa-ze* | go | |
-| \**va-ze* | come | |
-| \**si-fa* | sound: probe by echo | |
-| \**se-fi* | hear | |
-| \**sa-vi* | know | |
-| \**fa-fe* | call, say | |
-| \**va-ve* | give | |
-| \**ve-va* | take | |
-| \**ve-se* | tend (fungus, orchards) | |
-| \**se-se* | sleep | |
-| \**za-vi* | die | |
+| \**nutŋin* | fruit | |
+| \**ŋala* | flower, nectar | |
+| \**tanut* | insect | |
+| \**hani* | tree | |
+| \**ŋup* | orchard | |
+| \**waʔ* | blood | |
+| \**ita* | water | |
+| \**mawəl* | rain | "The roar" |
+| \**tuhi* | fire | |
+| \**wa* | carry | In \**tuhi-wa* |
+| \**tansi* | smoke | |
+| \**lə* | night, dark | |
+| \**ahə* | day, glare | |
+| \**hiʔa* | the great moon | |
+| \**mimuʔ* | the small moon | |
+| \**pu* | fly | |
+| \**ŋul* | hang, roost | |
+| \**tutha* | eat | |
+| \**huti* | drink | |
+| \**niʔʔassi* | go | |
+| \**kinə* | come | |
+| \**hihi* | sound: probe by echo | |
+| \**asuʔpə* | hear | |
+| \**laʔnu* | know | |
+| \**nusal* | call, say | |
+| \**hiŋi* | give | |
+| \**niʔul* | take | |
+| \**ʔap* | tend (fungus, orchards) | |
+| \**nənŋim* | sleep | |
+| \**lutiʔmim* | die | |
 
 **Loans.** Nothing came into the proto-language from the Hanëinkhē, whose voices are too low to matter in a Gawipakh roost. The loans went the other way, and they show what the Hanëinkhē could hear: only the clicks and the echo copies, the copies heard as whispers. [[langfam-012s-1032w|Family 28]] has \**ǃaǃḁ* (a high, wide hall) from \**ǃa--ǃa°*, \**ǀoǀo̥* (a long, narrow passage) from \**ǀo--ǀo°*, \**ǀiǀi̥ǀi̥* (a place hung with roots) from \**ǀi-ǀi°ǀi°*, \**ǃuǃu̥* (underground stream, inside \**ǃumo*) from \**ǃu-ǃu°*, \**ǀiǀi̥* (a Gawipakh) from \**ǀi-ǀi°*, and \**ǃomi* (cave fungus) from \**ǃo-mi*. The whole Hanëinkhē class of echo-words is modelled on the echo-images.
 

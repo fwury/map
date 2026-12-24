@@ -42,13 +42,27 @@ The ancestor of Family 173 was spoken 9,000 years ago or more on the cold, high 
 |---|---|
 | Spoken | 9,000 years ago or more, around 6°S 140°E |
 | Homeland | cold, extremely wet high slopes at about 2,500 m, below bare rock and ice; gardens on cut slopes, with hunting and foraging |
-| Typology | polysynthetic; nominative–accusative; subject–object–verb; clause chaining with tail–head linkage |
+| Typology | polysynthetic; tonal; nominative–accusative; subject–object–verb; clause chaining with tail–head linkage |
 | Signature | time runs down the slope: the past is uphill, the present across, and the future downhill |
 | Neighbours then | the ancestors of [[langfam-057s-1389e|Family 179]] to the west, [[langfam-063s-1406e|Family 155]] and [[langfam-064s-1413e|Family 83]] below to the south, [[langfam-051s-1417e|Family 144]] and [[langfam-040s-1418e|Family 88]] to the east, and the island families across the strait, among them [[langfam-017s-1377e|Family 99]] |
 
 ### Sounds
 
-Seventeen consonants: *p, t, k, b, d, g, kh, gh, s, h, m, n, ng, l, r, w, y*, where *kh* is /x/, *gh* /ɣ/ and *ng* /ŋ/. Five vowels: *a, e, i, o, u*. Syllables may end in a nasal or *l*. Stress falls on the verb root, wherever it stands in the long word.
+Fourteen consonants, with nothing made further back than *k* except *h*:
+
+| | Lips | Tooth ridge | Soft palate | Throat |
+|---|---|---|---|---|
+| Plain stops | *p* | *t* | *k* | |
+| Prenasalised stops | *ᵐb* | *ⁿd* | *ᵑg* | |
+| Nasals | *m* | *n* | *ŋ* | |
+| Fricatives | | *s* | | *h* |
+| Others | *w* | *l, y* | | |
+
+The **prenasalised stops** are single consonants that begin with the nose open and end as *b, d, g*. There is no plain *b*, *d* or *g*, a gap shared by Fijian and by many languages of New Guinea on Earth. The six vowels are *i, ɛ, a, ɔ, o, u*, where *ɛ* is the vowel of "bed" and *ɔ* that of "law"; the front has no closed *e* to match *o*. A syllable may lack its first consonant and may end in *p, t, k, m, n, ŋ, s* or *l*. A stop at the end is held and not let go.
+
+**Tone.** Every syllable, in roots and affixes alike, has one of three level tones: high (*á*), mid (*ā*) or low (*à*). The tones carry a great deal: the two commonest suffixes of the language, \**-ᵐbō* "uphill" and \**-ᵐbò* "downhill", differ in nothing else. A long verb is therefore a tune, and no syllable in it is stressed above the others. The tones lean on their neighbours. A high after a low is reached by a glide upwards, and a low after a high by a glide downwards, so \**púsì* "garden" ends in a fall. Yoruba, which also has three level tones, does the same.
+
+**Nasals in contact.** When a syllable ending in a nasal meets a prenasalised stop, only one nasal is heard, and it takes the place of the stop: \**yà-tìn-ᵐbō* "he saw" was said [yàtìmbō]. The spelling keeps the parts separate.
 
 ### Grammar
 
@@ -56,18 +70,18 @@ Seventeen consonants: *p, t, k, b, d, g, kh, gh, s, h, m, n, ng, l, r, w, y*, wh
 
 | Slot | Example forms |
 |---|---|
-| Subject | \**na-* I, \**ka-* you, \**i-* he or she, \**ta-* we, \**ko-* you all, \**ri-* they |
-| Object | \**ne-* me, \**ke-* you, (none) him or her |
-| Incorporated noun | \**ghomo-* pig, \**sogho-* ghost, \**khama-* garden |
-| Root | \**tun* kill, \**nela* see, \**pogo* climb |
-| Slope | \**-khu* uphill, \**-ten* across, \**-ra* downhill |
-| Chain | \**-ni* "and then", \**-lo* "while" |
+| Subject | \**pɛ̄-* I, \**hìp-* you, \**yà-* he or she, \**wìl-* we, \**nūn-* you all, \**ŋá-* they |
+| Object | \**mō-* me, \**tà-* you, (none) him or her |
+| Incorporated noun | \**tām-* pig, \**mánmá-* ghost, \**púsì-* garden |
+| Root | \**yɛ́mī* kill, \**tìn* see, \**wà* climb |
+| Slope | \**-ᵐbō* uphill, \**-ⁿdās* across, \**-ᵐbò* downhill |
+| Chain | \**-pì* "and then", \**-lù* "while" |
 
-The noun slot takes the object, or the place, of the action: \**na-ghomo-tun-khu* "I pig-killed (uphill)", \**i-khama-pogo-ten* "she is climbing to the garden".
+The noun slot takes the object, or the place, of the action: \**pɛ̄-tām-yɛ́mī-ᵐbō* "I pig-killed (uphill)", \**yà-púsì-wà-ⁿdās* "she is climbing to the garden".
 
-**Time on the slope.** The slope suffixes are the family's tenses. A verb with \**-khu* "uphill" is in the past, one with \**-ten* "across the slope" is happening now, and one with \**-ra* "downhill" is still to come. The same words place things on the mountain: \**ilan khu* "the day uphill" is yesterday, \**ilan ra* "the day downhill" tomorrow. Speakers point upslope when they speak of the past, even indoors and even when the slope lies behind them. The reasons they give are their own: the ancestors came down from the peaks, the old graves lie on the high ridges, and everything that comes to them, rain, soil and the rivers, comes down from above and flows on below. A language of New Guinea on Earth uses the slope the other way round, with the future uphill.
+**Time on the slope.** The slope suffixes are the family's tenses. A verb with \**-ᵐbō* "uphill" is in the past, one with \**-ⁿdās* "across the slope" is happening now, and one with \**-ᵐbò* "downhill" is still to come. The same words place things on the mountain: \**mɔ̀yùp ᵐbō* "the day uphill" is yesterday, \**mɔ̀yùp ᵐbò* "the day downhill" tomorrow. Speakers point upslope when they speak of the past, even indoors and even when the slope lies behind them. The reasons they give are their own: the ancestors came down from the peaks, the old graves lie on the high ridges, and everything that comes to them, rain, soil and the rivers, comes down from above and flows on below. A language of New Guinea on Earth uses the slope the other way round, with the future uphill.
 
-**Tail–head linkage.** In a story, each new sentence begins by repeating the last verb of the one before, as a medial verb with \**-ni*: "...he climbed up. Having climbed up, he saw a ghost." It keeps the thread through long tellings and lets a listener who has drifted off catch up.
+**Tail–head linkage.** In a story, each new sentence begins by repeating the last verb of the one before, as a medial verb with \**-pì*: "...he climbed up. Having climbed up, he saw a ghost." It keeps the thread through long tellings and lets a listener who has drifted off catch up.
 
 **Order.** In the rare sentences with free nouns, subject, object, verb.
 
@@ -75,54 +89,54 @@ The noun slot takes the object, or the place, of the action: \**na-ghomo-tun-khu
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Na-ghomo-tun-khu.* | 1SG-pig-kill-UPHILL | I killed a pig. |
-| \**I-pogo-khu. I-pogo-khu-ni, i-sogho-nela-khu.* | 3SG-climb-UPHILL 3SG-climb-UPHILL-THEN 3SG-ghost-see-UPHILL | He climbed up. Having climbed up, he saw a ghost. |
+| \**Pɛ̄-tām-yɛ́mī-ᵐbō.* | 1SG-pig-kill-UPHILL | I killed a pig. |
+| \**Yà-wà-ᵐbō. Yà-wà-ᵐbō-pì, yà-mánmá-tìn-ᵐbō.* | 3SG-climb-UPHILL 3SG-climb-UPHILL-THEN 3SG-ghost-see-UPHILL | He climbed up. Having climbed up, he saw a ghost. |
 
 ### Speech and use
 
-- **Uphill people.** Elders and the dead are \**khu-mol*, "uphill people", and are spoken of with a glance or a nod upslope. Children are \**ra-mol*, "downhill people".
+- **Uphill people.** Elders and the dead are \**ᵐbō-lɔ̀s*, "uphill people", and are spoken of with a glance or a nod upslope. Children are \**ᵐbò-lɔ̀s*, "downhill people".
 - **Do not talk downhill.** Speaking much in the downhill tense, about what will happen, is thought to draw misfortune down onto it. Plans are made in the "across" tense, as if they were already in hand.
-- **Greeting.** The usual greeting is \**Khu-ra?* "Uphill or downhill?", that is, "Where are you coming from and where are you going?" It is answered with the name of a garden or a house, never with a direction, which would be thought to give away the speaker's luck.
+- **Greeting.** The usual greeting is \**ᵐbō-ᵐbò?* "Uphill or downhill?", that is, "Where are you coming from and where are you going?" It is one syllable said twice, first level and then low, and children use it as their first lesson in tone. It is answered with the name of a garden or a house, never with a direction, which would be thought to give away the speaker's luck.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**mol* | person | |
-| \**dagha* | man | |
-| \**nimo* | woman | |
-| \**khule* | child | |
-| \**oyo* | mother | |
-| \**tegha* | father | |
-| \**sogho* | ghost | |
-| \**ngila* | head | |
-| \**liye* | eye | |
-| \**ghaya* | hand | |
-| \**pela* | foot | |
-| \**ula* | water | |
-| \**suru* | rain | |
-| \**ghol* | ice | On the peaks above |
-| \**bungo* | ridge | |
-| \**khu* | uphill; the past | |
-| \**ra* | downhill; the future | |
-| \**ten* | across the slope; now | |
-| \**ilan* | sun; day | |
-| \**yomo* | night | |
-| \**wela* | the great moon; a month | |
-| \**soye* | the small moon | |
-| \**ito* | fire | |
-| \**khama* | garden | |
-| \**ghomo* | pig | |
-| \**bawa* | dog | |
-| \**tun* | kill | |
-| \**nela* | see | |
-| \**pogo* | climb | |
-| \**ghasa* | eat | |
-| \**sebe* | die | "Go uphill" is the polite word |
+| \**lɔ̀s* | person | |
+| \**ŋí* | man | |
+| \**ⁿdùwōŋ* | woman | |
+| \**hít* | child | |
+| \**ŋɛ́* | mother | |
+| \**wɔ̄* | father | |
+| \**mánmá* | ghost | |
+| \**wīŋⁿdūŋ* | head | |
+| \**núm* | eye | |
+| \**mī* | hand | |
+| \**ŋɛ̄ŋ* | foot | |
+| \**kópúp* | water | |
+| \**yū* | rain | |
+| \**ŋàp* | ice | On the peaks above |
+| \**ᵐbí* | ridge | |
+| \**ᵐbō* | uphill; the past | |
+| \**ᵐbò* | downhill; the future | |
+| \**ⁿdās* | across the slope; now | |
+| \**mɔ̀yùp* | sun; day | |
+| \**ɛ̄ŋ* | night | |
+| \**līn* | the great moon; a month | |
+| \**sā* | the small moon | |
+| \**nɔ̀n* | fire | |
+| \**púsì* | garden | |
+| \**tām* | pig | |
+| \**pūs* | dog | |
+| \**yɛ́mī* | kill | |
+| \**tìn* | see | |
+| \**wà* | climb | |
+| \**mà* | eat | |
+| \**pòwɔ̄s* | die | "Go uphill" is the polite word |
 
-**Loans.** None can be traced in the proto-language. The hill tuber whose name wandered through Families 45, 83 and 88 reached Branch 173.2 as *kibo*.
+**Loans.** None can be traced in the proto-language. The hill tuber whose name wandered through Families 45, 83 and 88 reached Branch 173.2 as *kìᵐbò*, its *b* turned into the only one the branch has.
 
 ### In the daughters
 
-- **Branch 173.1** (about 11,000 speakers, around 5°S 140°E, at 2,500 m, half gardeners) keeps the slope tenses and has added a fourth, \**-ghol* "up on the ice", for the far past of the ancestors.
-- **Branch 173.2** (about 9,000, around 6°S 140°E, at 2,450 m, mostly foragers) has lost noun incorporation except for a few fixed words, and uses free nouns before the verb, as its neighbours do.
+- **Branch 173.1** (about 11,000 speakers, around 5°S 140°E, at 2,500 m, half gardeners) keeps the three tones and the slope tenses, and has added a fourth tense, *-ŋàp* "up on the ice", for the far past of the ancestors.
+- **Branch 173.2** (about 9,000, around 6°S 140°E, at 2,450 m, mostly foragers) has lost noun incorporation except for a few fixed words, and uses free nouns before the verb, as its neighbours do. Its mid tone fell together with the low, which left "uphill" and "downhill" sounding alike; it now says *-kópúp* "water" for the second, since water runs down.

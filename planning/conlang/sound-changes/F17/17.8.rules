@@ -16,6 +16,39 @@ a -> e / _{C}i
 a -> e / _{C}ĩ
 ã -> ẽ / _{C}i
 ã -> ẽ / _{C}ĩ
-# 3. The remaining voiced stops lose their voice
+# 3. Rhythmic syncope in the prefixes: counting back from the root, every second prefix vowel is lost.
+#    The u of the patient prefixes and of the reported evidential is kept, and starts the count again.
+#    (< marks a lost vowel and ! a kept one while counting)
+Q = t d k g n ñ ŋ s ś x h ĥ l r c '
+ras- => ras!-
+[eia]-([^-#]+#) => <-\1
+u-([^-#]+#) => u!-\1
+([eiau])-({Q}<) => \1!-\2
+[eia]-({Q}[eiau]s?!) => <-\1
+u-({Q}[eiau]s?!) => u!-\1
+([eiau])-({Q}<) => \1!-\2
+[eia]-({Q}[eiau]s?!) => <-\1
+u-({Q}[eiau]s?!) => u!-\1
+([eiau])-({Q}<) => \1!-\2
+[eia]-({Q}[eiau]s?!) => <-\1
+u-({Q}[eiau]s?!) => u!-\1
+[<!] => 
+# 4. Root syncope: i and u are lost between two voiceless consonants at the start of a word without prefixes (but not between two s),
+#    and the middle vowel of a word of three open syllables is lost.
+#([tkc])[iu](?=[tksc]{V}) => #\1
+#s[iu](?=[tkc]{V}) => #s
+#({C}{V}{C})[eiau]({C}{V})# => #\1\2#
+([^-#])-(?=[^-#]) => \1
+# 5. Registers. The remaining voiced stops lose their voice, and the vowel after them becomes breathy (two dots below).
+A = a e i u ã ẽ ĩ ũ
+g({A}) => k\1̤
+d({A}) => t\1̤
 d -> t
 g -> k
+# 6. The glottal stop is lost and leaves the vowel beside it creaky (a tilde below). Two like vowels become one.
+({A})̤?'({A}) => \1̰\2
+a̰a => a̰
+ḭi => ḭ
+ḛe => ḛ
+ṵu => ṵ
+#'({A}) => #\1̰

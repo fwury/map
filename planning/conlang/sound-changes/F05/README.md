@@ -4,7 +4,7 @@
   particles and numerals added for the branch work.
 - `5.1.rules`, `5.1.tsv`: Proto-5 to Proto-5.1 (the one major branch), full reconstruction.
 - `5.2.rules`, `5.3.rules`, `5.4.rules` and their `.tsv`: short sketches of three small
-  branches, used only for the comparison table in the article. The Southern group's shared
+  branches, used for the comparison table in the article (5.2 also for the note on that branch: vowel loss and lateral fricatives and affricates, spelled `lh zl tlh dzl`). The Southern group's shared
   steps are repeated at the top of 5.2 and 5.4.
 
 Regenerate with:

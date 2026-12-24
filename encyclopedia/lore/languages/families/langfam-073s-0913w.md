@@ -25,78 +25,105 @@ Family 220 (island isolate) is a language isolate of humans: a single language w
 
 ## The proto-language
 
-This language has no known relatives. It is spoken on a hot, dry island off the equatorial west coast of Bēsadō, about 200 km from the nearest Hirkhē speakers of [[langfam-022s-0566w|Family 16]]. Its ancestor, here called Pre-220, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its speakers name the fingers after members of the family, and count with those names. Reconstructed forms carry an asterisk.
+This language has no known relatives. It is spoken on a hot, dry island off the equatorial west coast of Bēsadō, about 200 km from the nearest Hirkhē speakers of [[langfam-022s-0566w|Family 16]]. Its ancestor, here called Pre-220, is reached only by internal reconstruction and by comparing its dialects, so it is shallower and less certain than the proto-language of a family. Its speakers build their high numbers by taking away: nine is "one missing", and nineteen is "a person, one missing". Reconstructed forms carry an asterisk.
 
 | | |
 |---|---|
 | Spoken | about 2,500 years ago, around 7°S 91°W; the line itself is 9,000 years old or more |
 | Homeland | thornscrub on a hot, dry island at sea level; fishing, turtle hunting and gathering |
-| Typology | agglutinative and prefixing; nominative–accusative; verb–object–subject |
-| Signature | fingers named by kin, and counting by family |
+| Typology | agglutinative, prefixing and tonal; nominative–accusative; verb–object–subject |
+| Signature | subtractive numerals: high numbers named by what is missing |
 | Neighbours then | none known |
 
 ### Sounds
 
-- **Consonants:** *p t k*, the glottal stop *ʼ*, *m n ñ*, *s h*, *l w y*: twelve.
-- **Vowels:** *a e i o u*.
-- **Syllables:** open (CV); the glottal stop often stands between two vowels (\**naʼi* "mother"). Stress is on the second-to-last syllable.
+- **Consonants:** the stops *p t k* and the affricate *ts*; the voiceless fricatives *s š x* (*š* as *sh* in *ship*, *x* as in Scottish *loch*); the voiced fricatives *β z ž* (*β* is a *v* made with both lips, *ž* the middle sound of *vision*); *m n ñ*, *l r w*: sixteen. There is no *f* beside *β*, and no plain *b d g*.
+- **Vowels:** *a ɛ i ɔ o u*. The open *ɔ* and the close *o* are separate vowels, but there is only one *e*-sound, the open *ɛ*.
+- **Syllables:** a vowel, usually with a consonant before it, and at most *m* or *n* after it. The two nasals stay apart before any consonant: \**monším* "head", \**wumžinu* "household".
+- **Tones:** each syllable is high (*á*) or low (unmarked): \**no* "child", \**nɔ́m-* "be missing", \**žižím* "ten".
+- **Hardening after nasals.** After *m* or *n* the voiced fricatives become stops or affricates: *β* is said [b], *z* [dz] and *ž* [dž]. So \**βimzá* "sea" was [βimdzá]. These are the only voiced stops in the language.
+- **Spreading.** The high tone of a prefix spreads to a low syllable after it. \**Sí-* "I" with the low-toned stem \**wɛsí-* "wait" gives [sí-wɛ́sí].
 
 ### Grammar
 
-**Verb–object–subject.** The verb comes first with a subject prefix (\**ʼa-* I, \**ʼi-* you, \**u-* he or she, \**na-* we, \**ni-* you all, \**lu-* they), then the object, then the subject noun: \**U-nuku koʼise tiʼi* "ate the fish, the child".
+**Verb–object–subject.** The verb comes first with a subject prefix (\**sí-* I, \**pím-* you, \**wá-* he or she, \**la-* we, \**ɔ́-* you all, \**xɛ́-* they), then the object, then the subject noun: \**Wá-xɛ́žín šɛ́ no* "ate the fish, the child". The negative prefix \**am-* stands before the subject prefix.
 
-**Body and kin.** The arm and hand are one word, \**ñuha*, and the leg and foot another, \**kakoña*. The fingers are a household: the little finger is \**tiʼi* "child", the ring finger \**ñiʼi* "younger sibling", the middle \**luto* "father", the index \**poʼi* "elder sibling", and the thumb \**naʼi* "mother", who "holds the others". A whole hand is \**wunoʼe* "household".
+**Body.** The arm and hand are one word, \**nɔ́nmám*, and the leg and foot another, \**poβí*. A person's fingers and toes together make twenty, and \**zutin* "person" is also the number twenty.
 
-**Counting** goes up the fingers from the little one: 1 \**tiʼi*, 2 \**ñiʼi*, 3 \**luto*, 4 \**poʼi*, 5 \**naʼi* or \**wunoʼe*; 6 \**wunoʼe-tiʼi* "household and child", up to 10 \**wunoʼe-wunoʼe*, "two households".
+**Counting by what is missing.** One to five have their own names, and six and seven are built on five. Above that the count looks ahead to the next round number and says how far short it falls, with \**nɔ́m-* "be missing":
+
+| | Numeral | Built from |
+|---|---|---|
+| 1, 2, 3 | \**žá*, \**zípon*, \**wózi* | |
+| 4, 5 | \**ními*, \**žíša* | |
+| 6, 7 | \**žíša-žá*, \**žíša-zípon* | five-one, five-two |
+| 8 | \**zípon-nɔ́m* | two missing (from ten) |
+| 9 | \**žá-nɔ́m* | one missing (from ten) |
+| 10 | \**žižím* | |
+| 11 to 14 | \**žižím-žá* and so on | ten-one |
+| 15 to 19 | \**žíša-nɔ́m zutin* to \**žá-nɔ́m zutin* | five missing to one missing from a person |
+| 20, 40 | \**zutin*, \**zípon zutin* | a person, two persons |
+| 30 | \**žižím-nɔ́m zípon zutin* | ten missing from two persons |
+
+Yoruba also counts fifteen to nineteen down from twenty, and Ainu names eight and nine by what they lack of ten.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**U-nuku koʼise tiʼi.* | 3SG-eat fish child | The child ate the fish. |
-| \**U-timu wunoʼe-tiʼi koʼise neleka.* | 3SG-take household-child fish person | The person took six fish. |
+| \**Wá-xɛ́žín šɛ́ no.* | 3SG-eat fish child | The child ate the fish. |
+| \**Wá-wúkum žá-nɔ́m šɛ́ zutin.* | 3SG-take one-missing fish person | The person took nine fish. |
+| \**Am-wá-nɔ́m.* | NEG-3SG-be.missing | No one is missing; all is well. |
 
 ### Speech and use
 
-- **Counting people** with kin numbers is avoided: one does not say that "father" people came, but "a household less two".
-- **Holding up the thumb** alone means "mother says no", and ends any argument among children.
+- **Gaps in life** are named with the same words. A mouth with a tooth gone, a net with a broken mesh and a meal with an empty place are all \**žá-nɔ́m*, "one missing". A boat back from the sea is met with the question who is missing, and the good answer is \**Am-wá-nɔ́m*.
+- **After a death** the household goes on counting itself at its old size for a year: a family of six is "seven, one missing". When the year is over it takes its new number, and the mourning ends.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**neleka* | person | |
-| \**naʼi* | mother; thumb; five | |
-| \**luto* | father; middle finger; three | |
-| \**poʼi* | elder sibling; index finger; four | |
-| \**ñiʼi* | younger sibling; ring finger; two | |
-| \**tiʼi* | child; little finger; one | |
-| \**wunoʼe* | household; hand | |
-| \**ñuha* | arm and hand | |
-| \**kakoña* | leg and foot | |
-| \**ñusopu* | head | |
-| \**meke* | eye | |
-| \**luñatu* | sea | |
-| \**koʼise* | fish | |
-| \**yaseto* | turtle | |
-| \**liʼu* | shell | |
-| \**ñopoyo* | seabird | |
-| \**tawi* | thornbush | |
-| \**yiʼi* | water | |
-| \**suʼe* | rain | |
-| \**loʼo* | fire | |
-| \**lesuñu* | sun | |
-| \**Yonote* | the great moon; a month | |
-| \**Muno* | the small moon | |
-| \**noho* | night | |
-| \**nuku-* | eat | |
-| \**timu-* | take | |
-| \**teʼu-* | see | |
-| \**paño-* | give | |
-| \**ñiñi-* | count | |
+| \**zutin* | person | Also twenty |
+| \**lú* | mother | |
+| \**βɔmži* | father | |
+| \**ñímón* | elder sibling | |
+| \**pú* | younger sibling | |
+| \**no* | child | |
+| \**wumžinu* | household | |
+| \**nɔ́nmám* | arm and hand | |
+| \**poβí* | leg and foot | |
+| \**monším* | head | |
+| \**βɛ́mtsí* | eye | |
+| \**žá* | one | |
+| \**zípon* | two | |
+| \**wózi* | three | |
+| \**ními* | four | |
+| \**žíša* | five | |
+| \**žižím* | ten | |
+| \**βimzá* | sea | |
+| \**šɛ́* | fish | |
+| \**múwi* | turtle | |
+| \**amwɔ́m* | shell | |
+| \**pinrán* | seabird | |
+| \**mó* | thornbush | |
+| \**rɛ́* | water | |
+| \**wɔ* | rain | |
+| \**násɔ́* | fire | |
+| \**timrɛ́nwí* | sun | |
+| \**Mɔrɔ́* | the great moon; a month | |
+| \**Kámmu* | the small moon | |
+| \**tili* | night | |
+| \**xɛ́žín-* | eat | |
+| \**wúkum-* | take | |
+| \**žípu-* | see | |
+| \**pómñi-* | give | |
+| \**kísá-* | count | |
+| \**wɛsí-* | wait | |
+| \**nɔ́m-* | be missing | Forms the high numerals |
 
-**Loans.** From the Hirkhē of Family 16 came *sasa* (sand), from \**zaz*, and *koto* (stone for weights), from \**kot*.
+**Loans.** From the Hirkhē of Family 16 came *zazá* (sand), from \**zaz*, and *kotɔ́* (stone for weights), from \**kot*. Only *m* and *n* may close a syllable, so each word gained a final vowel, with a high tone.
 
 ### Today
 
-About 1,700 people speak the language, on a hot, dry island around 7°S 91°W, where they fish and gather. There is one dialect. Many adults also speak a Hirkhē language for trade. Children still learn it, but the community is small and the language is threatened.
+About 1,700 people speak the language, on a hot, dry island around 7°S 91°W, where they fish and gather. There is one dialect. Many adults also speak a Hirkhē language for trade, and at market they count up in its numerals, without the missing. Children still learn the island language, but the community is small and the language is threatened.

@@ -361,42 +361,44 @@ Only 5.1 is a major branch, but the table also gives sketch forms for three smal
 
 | Meaning | Proto-5 | 5.1 | 5.2 | 5.3 | 5.4 |
 |---|---|---|---|---|---|
-| person | \**drevan* | *dreyvẽ* | *dreven* | *derevan* | *dreven* |
-| man | \**teloch* | *teylech* | *telech* | *delo* | *teleqh* |
-| woman | \**mesir* | *meysir* | *mesir* | *mesi* | *meser* |
-| child | \**pythen* | *püthẽ* | *puthen* | *busen* | *pythen* |
-| father | \**ochen* | *ouchẽ* | *ochen* | *ohen* | *oqhen* |
+| person | \**drevan* | *dreyvẽ* | *drevn* | *derevan* | *dreven* |
+| man | \**teloch* | *teylech* | *telhc* | *delo* | *teleqh* |
+| woman | \**mesir* | *meysir* | *mesr* | *mesi* | *meser* |
+| child | \**pythen* | *püthẽ* | *puthn* | *busen* | *pythen* |
+| father | \**ochen* | *ouchẽ* | *ochn* | *ohen* | *oqhen* |
 | hand | \**ciron* | *čirẽ* | *ciren* | *giron* | *ciren* |
-| eye | \**sirol* | *sirel* | *sirel* | *siro* | *hirel* |
+| eye | \**sirol* | *sirel* | *sitlh* | *siro* | *hirel* |
 | mouth | \**amyl* | *âmil* | *amul* | *amu* | *amel* |
-| blood | \**ythel* | *üthel* | *uthel* | *use* | *ythel* |
+| blood | \**ythel* | *üthel* | *ulh* | *use* | *ythel* |
 | water | \**mylin* | *mülin* | *mulin* | *mulin* | *mylen* |
-| rain | \**trosen* | *trousẽ* | *trosen* | *dorosen* | *trosen* |
+| rain | \**trosen* | *trousẽ* | *trosn* | *dorosen* | *trosen* |
 | hill | \**tulym* | *tulim* | *tulum* | *dulum* | *tulem* |
 | stone | \**creth* | *creth* | *creth* | *gere* | *creth* |
-| dog; small moon | \**tecan* | *teycẽ* | *tehcen* | *degan* | *teqen* |
-| house | \**techel* | *teychel* | *techel* | *dehe* | *techel* |
-| sheep | \**borech* | *bourech* | *borech* | *bore* | *borech* |
+| dog; small moon | \**tecan* | *teycẽ* | *tehcn* | *degan* | *teqen* |
+| house | \**techel* | *teychel* | *tetlh* | *dehe* | *techel* |
+| sheep | \**borech* | *bourech* | *borch* | *bore* | *borech* |
 | ghost | \**celmer* | *čelmer* | *celmer* | *gelme* | *celmer* |
 | see | \**calen* | *câlẽ* | *calen* | *galen* | *qalen* |
-| come | \**tuvan* | *tuvẽ* | *tuven* | *duvan* | *tuven* |
-| white | \**peleth* | *peyleth* | *peleth* | *bele* | *peleth* |
+| come | \**tuvan* | *tuvẽ* | *tuvn* | *duvan* | *tuven* |
+| white | \**peleth* | *peyleth* | *pelht* | *bele* | *peleth* |
 | five | \**cirn* | *čirn* | *cirn* | *girn* | *cirn* |
 
-*č* is the *ch* of English *church* and *ǰ* the *j* of *judge*; *ẽ* is a nasal *e*, as in French *vin*; *ü* is the vowel of German *über*; *â* is a long *a*; *ey* and *ou* are diphthongs, as in *grey* and *soul*. *q* is a *k* made at the back of the mouth, and *qh* its fricative partner; *hc* is a *c* with a puff of breath before it.
+*č* is the *ch* of English *church* and *ǰ* the *j* of *judge*; *ẽ* is a nasal *e*, as in French *vin*; *ü* is the vowel of German *über*; *â* is a long *a*; *ey* and *ou* are diphthongs, as in *grey* and *soul*. *q* is a *k* made at the back of the mouth, and *qh* its fricative partner; *hc* is a *c* with a puff of breath before it. In 5.2, *lh* is a voiceless *l* with friction, /ɬ/, the *ll* of Welsh *Llanelli*, and *tlh* is *t* released into it, /tɬ/.
 
 **Main correspondences.**
 
 | Proto-5 | 5.1 | 5.2 | 5.3 | 5.4 |
 |---|---|---|---|---|
-| \**p t c* | *p t c* | *p t c*; *hp ht hc* after a vowel | *b d g* | *p t c*; *q* by *a o u* |
+| \**p t c* | *p t c* | *p t c*; *hp ht hc* after a vowel; hardened to *c*, *t*, *p* from *ch*, *th*, *f* after *lh* | *b d g* | *p t c*; *q* by *a o u* |
 | \**c* before *e i* | *č* | *c* | *g* | *c* |
 | \**th, dh, ch* | *th, dh, ch* | *th, dh* (*th* at the end), *ch* | *s, z, h* | *th, dh, ch*; *qh* by *a o u* |
 | \**s-* at the start | *s* | *s* | *s* | *h* |
 | \**y* | *ü* (stressed), *i* | *u* | *u* | *y* (first syllable), *e* |
 | stressed \**e o a* in an open syllable | *ey ou â* | *e o a* | *e o a* | *e o a* |
-| unstressed \**-an, -on, -en* at the end | *-ẽ* | *-en* | *-an, -on, -en* | *-en* |
-| final \**-th, -ch, -l, -r* | kept | kept | lost | kept |
+| last vowel, between an obstruent and *l r n*, or a sonorant and an obstruent | kept | lost | kept | *e* |
+| \**l* beside an obstruent (often after vowel loss) | *l* | *lh* by *th s ch f*; *tlh, dzl* after a stop, *ch* or *r* | *l* | *l* |
+| unstressed \**-an, -on, -en* at the end | *-ẽ* | *-en*; *-n* after an obstruent | *-an, -on, -en* | *-en* |
+| final \**-th, -ch, -l, -r* | kept | kept, or fused with *l* | lost | kept |
 
 ### Branch 5.1
 
@@ -475,13 +477,28 @@ The seven small branches together have about 370,000 speakers. None has been rec
 
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
-| 5.2 | 160,000 | 57°S 141°W | conifer forest, tundra and wooded steppe on the coast; herding, with other local livelihoods | Stress moved to the first syllable and middle vowels dropped (\**tulymor* > *tulmer*). Voiceless stops after a vowel gained a puff of breath before them, as in Icelandic (\**tecan* > *tehcen*). |
+| 5.2 | 160,000 | 57°S 141°W | conifer forest, tundra and wooded steppe on the coast; herding, with other local livelihoods | A family of lateral fricatives and affricates. Stress moved to the first syllable, middle vowels dropped (\**tulymor* > *tulmer*), and then many last vowels too, and *l* fused with the consonant it met (\**techel* > *tetlh*, \**teloch* > *telhc*). Voiceless stops after a vowel gained a puff of breath before them, as in Icelandic (\**tecan* > *tehcn*). More below. |
 | 5.3 | 93,000 | 18°S 152°W | tropical rainforest on the coast; farming | Among the seafarers of Family 38, who have no voiceless stops, *p t c* became *b d g*, so the radical and soft grades of stops fell together (\**teloch* > *delo*). Most final consonants were lost, as in Family 38's open syllables. Aspect is now marked by particles before the verb. |
-| 5.4 | 77,000 | 59°S 162°W | tundra; herding | Velars became uvular next to back vowels (\**calen* > *qalen*), every vowel after the first syllable became *e*, and *s* at the start of a word became *h*, so the radical and soft grades of *s* merged. Herders still count by scores. The snow-deer is *gibe*, from \**ȝibo* of [[langfam-609s-1210w|Family 123]], whose branch 123.1 shares its land: speakers heard the *ȝ* as the soft grade *gh* and gave the word a radical *g*. |
+| 5.4 | 77,000 | 59°S 162°W | tundra; herding | Velars became uvular next to back vowels (\**calen* > *qalen*), every vowel after the first syllable became *e*, and *s* at the start of a word became *h*, so the radical and soft grades of *s* merged. Herders still count by scores. The snow-deer is *mawe*, from \**mawa* of [[langfam-609s-1210w|Family 123]], whose branch 123.1 shares its land: the last vowel became *e* like any other. |
 | 5.5 | 22,000 | 25°S 127°W | tropical savanna; farming | The mutation became tone. Radical and soft grades fell together in sound, and the soft grade left a low pitch on the first syllable, so objects and habits are now marked by low tone. Family 2, its tonal neighbour, encouraged the change, and yams are *cunda*, from Family 2's \**kúnda*. |
-| 5.6 | 9,000 | 60°S 164°W | tundra on the coast; herding | Gender in "you" was lost (\**tith* and \**tes* merged), but the polite plural "you" was not adopted either; one "you" serves everyone. Herders count by scores, like 5.4, and call the snow-deer *gibo*, from the same Family 123 word. |
+| 5.6 | 9,000 | 60°S 164°W | tundra on the coast; herding | Gender in "you" was lost (\**tith* and \**tes* merged), but the polite plural "you" was not adopted either; one "you" serves everyone. Herders count by scores, like 5.4, and call the snow-deer *mawa*, from the same Family 123 word. |
 | 5.7 | 5,000 | 26°S 134°W | tropical savanna on the coast; farming | The evidential particles fused onto the verb as endings, so 5.7 has grammatical evidentials again, as the Galkhē do, though it took them first as words. |
 | 5.8 | 4,000 | 56°S 157°W | the edge of the ice sheet; fishing | Fishers on the ice extended "shown" to mirages and the false shores seen over cold water. Anything seen on the ice must be reported as *fenu* until someone has walked to it. |
+
+**Branch 5.2 in more detail.** This is the only branch with sounds made by breath hissing past the side of the tongue. It has four: *lh* /ɬ/ and its voiced partner *zl* /ɮ/, and the affricates *tlh* /tɬ/ and *dzl* /dɮ/. All come from an old *l*. In order (`5.2.rules`):
+1. Stress moved to the first syllable, the vowel of a middle syllable was lost, and voiced fricatives lost their voice at the end of a word. These steps are shared by all the cold branches.
+2. The weak vowel of a last syllable was lost after a single consonant, between an obstruent and *l*, *r* or *n*, or between *m*, *n*, *l* or *r* and an obstruent: \**pythen* > *puthn* (child), \**borech* > *borch* (sheep). Before *l* it was lost after *r*, and after *r* with another consonant, too. The *n*, *r* or *l* left at the end made a syllable of its own, as in Icelandic *vatn* (water).
+3. Voiceless stops after a vowel gained a puff of breath before them.
+4. An *l* before a voiceless fricative became *lh*, and the fricative after it hardened to a stop: \**elth* > *elht* (fire), \**peleth* > *pelht* (white), \**talef* > *talhp* (ten).
+5. A voiceless fricative fused with a following *l* into *lh* (\**sethil* > *selh*, sister; \**tisyl* > *tilh*, goat), and a voiced one into *zl* (\**ivle* > *izle*, a hidden door). After *ch*, a stop or *r*, the *l* became an affricate: \**ruchel* > *rutlh* (curse), \**sirol* > *sitlh* (eye), \**torlan* > *totlhen* (field). Icelandic has done the same with *rl*, in *karl* (man), said with a *tl* at the end.
+6. *y* became *u*, and *a* and *o* in a last syllable became *e*.
+
+The new sounds changed the grammar in three places:
+- **Roots alternate.** The voiced affricate cannot stand at the end of a word, so *thotlh* (grandparent, \**thobel*) has the plural *thodzleth*. Most plurals are plain: *tetlh* (house), *tetlheth* (houses).
+- **The grades still work**, since they sit at the start of the word, which vowel loss never touched. *Tetlh* has the soft grade *detlh* and the nasal grade *nhetlh*. The burden on the first consonant is now heavier, as many words are one syllable long.
+- **Prepositions lost vowels unevenly.** From \**idh* (in) come *idhem* "in me" but *idhn* "in us" and *idhr* "in them". On verbs with a sonorant before the ending the vowel stayed: *calnem* "I saw", *calnun* "we saw".
+
+Vowel loss also merged some words. \**Drevan* (person) and its plural \**dreven* both became *drevn*, and the plural was remade as *drevneth*. \**Mulech* (oil tree) and \**mulach* (its oil) both became *mulhc*, so the tree is now *sulem mulhc*, "oil's tree".
 
 ### Loans and influence on other families
 

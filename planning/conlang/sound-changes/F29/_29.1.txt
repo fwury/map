@@ -1,14 +1,35 @@
-# --- Branch 29.1, from about 1,800 years ago
+# --- Branch 29.1, from about 1,800 years ago. A hyphen marks a suffix and does not stop a change.
+B = o u U
 # 1. Old *h is lost at the start of a word.
 h -> 0 / #_
-# 2. Then *x weakens to h.
+# 2. Uvulars: k, g and x beside o or u are made further back, as q, ɢ and χ.
+k(?=-?{B}) => q
+g(?=-?{B}) => ɢ
+x(?=-?{B}) => χ
+(?<=[ouU])k => q
+(?<=[ouU])g => ɢ
+(?<=[ouU])x => χ
+(?<=[ouU]-)k => q
+(?<=[ouU]-)g => ɢ
+# 3. The *x that is left weakens to h.
 x -> h
-# 3. Voiced stops between vowels weaken: b > v, g > gh (a fricative), d > r.
-b -> v / {V}_{V}
-g -> ɣ / {V}_{V}
-d -> r / {V}_{V}
-# 4. The affricate *ts loses its stop at the start of a word: ts > s.
+# 4. Voiced stops between vowels weaken: b > v, d > r, g > gh (a fricative), ɢ > ʁ.
+({V}-?)b(?=-?{V}) => \1v
+({V}-?)d(?=-?{V}) => \1r
+({V}-?)g(?=-?{V}) => \1ɣ
+({V}-?)ɢ(?=-?{V}) => \1ʁ
+-ɢ -> -ʁ / #_
+# 5. The affricate *ts loses its stop at the start of a word: ts > s.
 c -> s / #_
+# 6. Every final vowel but a is lost, unless it is the only vowel of the word.
+([aeiou][^#aeiou]*)[eiou](?=#) => \1
+(#-[^#aeiouIU]*)[IU](?=#) => \1
+# 7. After that, a vowel other than a is lost in the middle of a word, in the pattern VC_CV.
+([aeiou]-?[^aeiou#\-]-?)[eiou](?=-?[^aeiou#\-]-?[aeiou]) => \1
+# 8. In the second syllable of a root, a vowel other than a is lost next to l, r, m or n
+#    even if its syllable is closed.
+(#[^aeiou#]*[aeiou][lrmn])[eiou](?=[^aeiou#\-](?:[#]|-[^aeiou#])) => \1
+(#[^aeiou#]*[aeiou][^aeiou#\-])[eiou](?=[lrmn](?:[#]|-[^aeiou#])) => \1
 # --- Spelling
 c -> ts
 ǰ -> j

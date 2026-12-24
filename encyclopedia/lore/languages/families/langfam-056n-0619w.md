@@ -309,7 +309,7 @@ These loans are older than Proto-Family 16 itself, which shows that the Hirkhē 
 
 Family 17 began to spread about 5,950 years ago. The Hunkhē live no longer than humans, as far as the records show, so the family has changed at an ordinary pace, and its branches have drifted about as far apart as the oldest recorded Indo-European languages, such as Hittite, Sanskrit and Greek: plainly one family to a scholar, but not to their speakers. On a list of about a hundred basic words, branches in the same group share about half their words as regular cognates, and branches in different groups between a third and two-fifths.
 
-One thing does not vary. Every branch is spoken by Hunkhē, and no branch has gained a lip sound or a rounded vowel. The diversity lies elsewhere: in what each branch did with the inhaled consonants (kept them, breathed them out, or turned them into clicks or tones), in the airflow of vowels (nasal harmony in one branch, breathy vowels in another, no nasal vowels at all in a third), in tone, which one branch gained, and in grammar. The old verb-first prefix chain survives intact only in the homeland. Elsewhere it has broken into a second-place cluster, fused into mutations of the root's first consonant, worn down to single consonants, or come apart into free particles. Most branches keep the active–stative split in some form, two have lost it, and one has added an agent ending. One sorts all its nouns by smell.
+One thing does not vary. Every branch is spoken by Hunkhē, and no branch has gained a lip sound or a rounded vowel. The diversity lies elsewhere: in what each branch did with the inhaled consonants (kept them, breathed them out, or turned them into clicks or tones), in the airflow of vowels (nasal harmony in one branch, breathy vowels in two, creaky vowels in one of those, no nasal vowels at all in a fourth), in tone, which one branch gained, and in grammar. The old verb-first prefix chain survives intact only in the homeland. Elsewhere it has broken into a second-place cluster, fused into mutations of the root's first consonant, worn down to single consonants, or come apart into free particles. Most branches keep the active–stative split in some form, two have lost it, and one has added an agent ending. One sorts all its nouns by smell.
 
 **Subgrouping.** Three groups left the homeland, each marked by changes all its members share. The homeland branch, 17.1, is not part of any of them.
 
@@ -341,29 +341,29 @@ The branch forms below are reconstructed for each branch's proto-language. They 
 
 ### Comparing the branches
 
-Tones in 17.6 are written as in Family 8, with a digit after the vowel: ³ high, ² mid, ¹ low. In 17.3 a grave accent marks a breathy (murmured) vowel; in 17.8 *c* is a dental click, as in Zulu spelling. A dagger (†) marks a word the branch replaced in everyday use; the replacement is given in the branch's section.
+Tones in 17.6 are written as in Family 8, with a digit after the vowel: ³ high, ² mid, ¹ low. In 17.3 a grave accent marks a breathy (murmured) vowel; in 17.8 *c* is a dental click, as in Zulu spelling, two dots below mark a breathy vowel (*a̤*) and a tilde below a creaky one (*a̰*). A dagger (†) marks a word the branch replaced in everyday use; the replacement is given in the branch's section.
 
 | Meaning | Proto-17 | 17.1 | 17.2 | 17.3 | 17.4 | 17.5 | 17.6 | 17.7 | 17.8 |
 |---|---|---|---|---|---|---|---|---|---|
-| person | \**dasi* | *dasi* | *dazi* | *ɗaśi* | *das* | *dasi* | *ta¹si²* | *dasi* | *tesi* |
+| person | \**dasi* | *dasi* | *dazi* | *ɗaśi* | *das* | *dasi* | *ta¹si²* | *dasi* | *te̤si* |
 | mother | \**nãna* | *nãna* | *nanë* | *nãna* | *nãn* | *nna* | *nã²na²* | *nãnã* | *nãna* |
 | child | \**ruñ* | *rũ* | *ruñ* | *ruy* | *rəy* | *ruñ* | *ru²y* | *luñ* | *ruñ* |
 | muzzle, nose | \**hnuk* | *hnuk* | *hnuk* | *hnuk* | *hnək* | *hnuk* | *nu²k* | *hnu'* | *hnuk* |
 | ear | \**seka* | *seka* | *sekë* | *seka* | *sek* | *ska* | *se²ka²* | *seka* | *seka* |
-| eye | \**diñ* | *dĩ* | *diñ* | *ɗiy* | *diy* | *diñ* | *ti¹y* | *diñ* | *tiñ* |
+| eye | \**diñ* | *dĩ* | *diñ* | *ɗiy* | *diy* | *diñ* | *ti¹y* | *diñ* | *ti̤ñ* |
 | hand | \**tiñ* | *tsĩ* | *tiñ* | *tiy* | *tiy* | *tiñ* | *ti²y* | *tiñ* | *tiñ* |
 | foot | \**kaŝi* | *kaŝi* | *kazi* | *kaŝi* | *kaś* | *kaŝi* | *ka²si³* | *kasi* | *kaci* |
 | blood | \**rĩha* | *rĩha* | *rihë* | *rĩà* | *rĩh* | *rĩa* | *rĩ²ha²* | *lĩhã* | *rĩa* |
-| heart | \**dũr* | *dũr* | *dur* | *ɗũr* | *də̃r* | *dũr* | *tũ¹r* | *nũl* | *tũr* |
+| heart | \**dũr* | *dũr* | *dur* | *ɗũr* | *də̃r* | *dũr* | *tũ¹r* | *nũl* | *tṳ̃r* |
 | tree | \**ŋira* | *ŋira* | *ŋirë* | *nira* | *nir* | *ŋra* | *ni²ra²* | *ŋila* | *ŋira* |
-| water | \**'adi* | *'adi* | *adi* | *'aɗi* | *'ad* | *'ari* | *a²ti¹* | *'adi* | *'eri* |
-| rain | \**ŝaga* | *ŝaga* | *sagë* | *ŝaɠa* | *śag* | *ŝaga* | *sa³ka¹* | *saga* | *caka* |
+| water | \**'adi* | *'adi* | *adi* | *'aɗi* | *'ad* | *'ari* | *a²ti¹* | *'adi* | *ḛri* |
+| rain | \**ŝaga* | *ŝaga* | *sagë* | *ŝaɠa* | *śag* | *ŝaga* | *sa³ka¹* | *saga* | *caka̤* |
 | sky | \**hiyã* | *hiyã* | *hiyan* | *ìyã* | *hiy* | *hyã* | *hi²yã²* | *hĩñã* | *hiyã* |
-| great moon | \**gĩri* | *gĩri* | *giri* | *ɠĩri* | *gĩr* | *gri* | *kĩ¹ri²* | *ŋĩlĩ* | *kĩri* |
+| great moon | \**gĩri* | *gĩri* | *giri* | *ɠĩri* | *gĩr* | *gri* | *kĩ¹ri²* | *ŋĩlĩ* | *kĩ̤ri* |
 | fire | \**ture* | *turi* | *turë* | *ture* | *tər* | *tri* | *tu²re²* | *tule* | *ture* |
-| stone | \**gãka* | *gãka* | *gakë* | *ɠãka* | *gãk* | *gãka* | *kã¹ka²* | *ŋãkã* | *kãka* |
+| stone | \**gãka* | *gãka* | *gakë* | *ɠãka* | *gãk* | *gãka* | *kã¹ka²* | *ŋãkã* | *kã̤ka* |
 | goat | \**teka* | *teka* | *tekë* | *teka* | *tek* | *tika* | *te²ka²* | *teka* | *teka* |
-| ghost | \**hnagi* | *hnagi* | *hnagi* | *hnaɠi* | *hnag* | *hnagi* | *na²ki¹* † | *hnagi* | *hneki* |
+| ghost | \**hnagi* | *hnagi* | *hnagi* | *hnaɠi* | *hnag* | *hnagi* | *na²ki¹* † | *hnagi* | *hneki̤* |
 | sniff | \**ĥas-* | *ĥas-* | *has-* | *ĥas-* | *ĥas-* | *ĥas* | *ha³s-* | *ĥah-* | *ĥas-* |
 | drink | \**ŝut-* | *ŝut-* | *sut-* | *ŝut-* | *śət-* | *ŝut* | *su³t-* | *su'-* | *cut-* |
 | two | \**ras* | *ras* | *ras* | *ras* | *ras* | *ras* | *ra²s* | *lah* | *ras* |
@@ -379,14 +379,14 @@ The main regular correspondences:
 |---|---|---|---|---|---|---|---|---|
 | \**ŝ* (inhaled hiss) | ŝ | s; z between vowels | ŝ | ś | ŝ | s, high tone after | s | c (click); nc before a nasal vowel |
 | \**ĥ* (sniff) | ĥ | h; ĥ only in the evidential *ĥa-* | ĥ | ĥ | ĥ | h, high tone after | ĥ | ĥ |
-| \**d g* | d g; t k at the end of a root | d g | ɗ ɠ (implosive) | d g | g; d, r between vowels | t k, low tone after | d g; n ŋ in nasal roots | t k; r between vowels |
+| \**d g* | d g; t k at the end of a root | d g | ɗ ɠ (implosive) | d g | g; d, r between vowels | t k, low tone after | d g; n ŋ in nasal roots | t k, with a breathy vowel after; r between vowels |
 | \**x* | x | h | breathy vowel | k | x | x | h | x |
 | \**h* before a vowel | h | h | breathy vowel | h | h; lost between vowels | h | h | h; lost between vowels |
-| \**'* between vowels | long vowel | lost | ' | ' | ejective after syncope | high tone | ' | ' |
+| \**'* between vowels | long vowel | lost | ' | ' | ejective after syncope | high tone | ' | creaky vowel, as also at the start of a word |
 | \**ñ* | ñ; final: nasal vowel | ñ | y | y | ñ | y | ñ | ñ |
 | \**ŋ* at the start | ŋ | ŋ | n | n | ŋ | n | ŋ | ŋ |
 | nasal vowels | kept | lost; final *-ã* > *-an* | kept; lost when breathy | kept | kept | kept | spread over the root | kept |
-| oral vowels | final *e* > *i* | final *a e* > *ë* | breathy vowels added | *u* > *ə*; final vowels lost | *e* > *i*; first vowel often lost | three tones | nasalized near a nasal vowel | *a* > *e* before *i* |
+| oral vowels | final *e* > *i* | final *a e* > *ë* | breathy vowels added | *u* > *ə*; final vowels lost | *e* > *i*; first vowel often lost | three tones | nasalized near a nasal vowel | *a* > *e* before *i*; prefix vowels often lost; *i u* lost between voiceless consonants |
 | final stops | *d g* > *t k* | kept | kept | kept | kept | kept | ' | kept |
 
 ### Branch 17.1
@@ -631,7 +631,7 @@ The proto had no prefix for a third-person subject, and the class prefixes fille
 | *Tanrad ti ilu.* | PST-1-fall in river | I fell in the river. |
 | *Tastak ni.* | PST-2-see I | You saw me. |
 
-**New words.** Syncope merged *gari* (elder sibling) with *gĩri* (moon) as *gri*, and the kin term was replaced by *kra* from 1.4 \**kra* (elder sibling). From 1.4 also came *ila* "a human" (1.4 \**ila*, person), and *kadra* "human man" (1.4 \**qadra*).
+**New words.** Syncope merged *gari* (elder sibling) with *gĩri* (moon) as *gri*, and the kin term was replaced by *kra* from 1.4 \**kra* (elder sibling). From 1.4 also came *iʔa* "a human" (1.4 \**iʔa*, person), and *kadra* "human man" (1.4 \**qadra*).
 
 **Speech and use.**
 - **Talking across the lip line.** 1.4 speakers in the north speak to 17.5 neighbours with *p b m* said as *h ɦ n*; 17.5 speakers answer in 1.4 with the same habit. Bilingual villages use a mixed speech that neither side's elders approve of.
@@ -776,51 +776,83 @@ So *ti¹y* (eye, from \**diñ*) and *ti²y* (hand, from \**tiñ*) now differ by 
 
 *About 1.2 million speakers today, centred around 6°S 55°W; upland dry forest at about 575 m, with some savanna. Proto-17.8 was spoken about 3,900 years ago. Farmers.*
 
-17.8 lives on the uplands east of the Hirkhē heartland (Branch 16.1), beside the human Branch 8.12. It is the branch with clicks.
+17.8 lives on the uplands east of the Hirkhē heartland (Branch 16.1), beside the human Branch 8.12. It is the branch with clicks, and it has three kinds of voice for its vowels: plain, breathy and creaky.
 
 **Sound changes** (from `17.8.rules`, in order). After the two Eastern changes (E1, E2):
-1. The inhaled hiss became a true **click**. \**ŝ* was an *s* drawn in through the teeth; in 17.8 the tongue sealed against the teeth and the in-breath became a sucking snap, the dental click of Zulu, written *c* as in Zulu spelling: \**ŝaga* > *caka* (rain), \**ŝut-* > *cut-* (drink). Before a nasal vowel it became the nasal click *nc*: \**ŝũ* > *ncũ* (pot).
-2. **Umlaut:** *a* became *e* when the next syllable had *i*, except across a click (\**kaŝi* > *kaci*, foot): \**dasi* > *tesi* (person), \**ka'i* > *ke'i* (clearing).
-3. The remaining voiced stops lost their voice: \**gura* > *kura* (bone), \**dagas* > *takas* (hoe).
+1. The inhaled hiss became a true **click**. \**ŝ* was an *s* drawn in through the teeth; in 17.8 the tongue sealed against the teeth and the in-breath became a sucking snap, the dental click of Zulu, written *c* as in Zulu spelling: \**ŝeyu* > *ceyu* (mother's brother), \**ŝut-* > *cut-* (drink). Before a nasal vowel it became the nasal click *nc*: \**ŝũ* > *ncũ* (pot).
+2. **Umlaut:** *a* became *e* when the next syllable had *i*, except across a click (\**kaŝi* > *kaci*, foot): \**hnasi* > *hnesi* (scavenger), \**ŋari-* > *ŋeri-* (know).
+3. **Every second prefix vowel was lost**, counting back from the stressed root. \**ĥa-ta-gas* lost the vowel of \**ta-*, and \**ta-ne-ya* that of \**ne-*. Eastern Ojibwe on Earth lost its weak vowels by the same kind of count.
+4. **Root clusters.** At the start of a word without prefixes, *i* and *u* were lost between two voiceless consonants: \**kiti* > *kti* (bird), \**tuka* > *tka* (night), \**tuŝa* > *tca* (dry season). In Japanese the same vowels are only whispered in this position. Words of three open syllables lost the middle vowel: \**yeguri* > *yekri* (bee).
+5. **Breathy vowels.** The remaining voiced stops lost their voice, and the voice went into the vowel after them, which is now breathy, written with two dots below: \**gura* > *kṳra* (bone), \**dagas* > *ta̤ka̤s* (hoe). Javanese has done much the same with its old voiced stops.
+6. **Creaky vowels.** The glottal stop was lost and left the vowel beside it creaky, with a tilde below: \**'adi* > *ḛri* (water), \**ya'a* > *ya̰* (light, pale), \**ka'i* > *kḛi* (clearing).
 
-**Grammar.** The minimal–augmented pronouns gained a third number, as some languages of northern Australia did on Earth. Between the minimal group and the larger one there is now a **unit-augmented**: the minimal group plus exactly one, marked with *ras* (two). *Ñe* is "you and I", *ñeras* "you, I and one other", *ñeri* "you, I and others". It grew from the three-person hunting team, which works without speech, by clicks and smell, and needed a word for itself. The evidentials and the active–stative prefixes are kept.
+**Sounds.** The Hunkhē mouth cannot round its lips, so the family has only four vowel qualities, and 17.8 makes up for it in the throat. *Tak* is "see", with a plain vowel, and *ka̤k* "bite" has a breathy one; *ŋeru* (eight), *ḛri* (water) and *ke̤ri* (elder sibling) have the three voices in a row. A breathy vowel may also be nasal, as in *kĩ̤ri* (the great moon). 17.3, far to the west, has breathy vowels too, but from \**h* and \**x*, which 17.8 keeps. A word may begin with two consonants, or with a click and a stop, as in *ctanka̤s* (I ate it, I heard).
+
+**Grammar.** The evidentials and the active–stative prefixes are kept, but the loss of prefix vowels has changed how they look.
+- **Prefixes in two shapes.** Every prefix has a full shape and a bare one, and which is heard depends on how many come after it. The past is *t-* or *ta-*, the smelled evidential *ĥ-* or *ĥa-*:
+
+| Proto-17 | 17.8 | Gloss | Meaning |
+|---|---|---|---|
+| \**ĥa-gas* | *ĥka̤s* | SMELLED-eat | (it) is eating, I smell it |
+| \**ĥa-ta-gas* | *ĥatka̤s* | SMELLED-PST-eat | ate, I smell it |
+| \**ŝi-ta-gas* | *citka̤s* | HEARD-PST-eat | ate, I heard it |
+| \**ŝi-ta-ne-gas* | *ctanka̤s* | HEARD-PST-1.AGT-eat | I ate, as was heard |
+| \**ne-tak* | *ntak* | 1.AGT-see | I see |
+| \**ri-teka* | *rteka* | PL-goat | goats |
+
+- **Acting is a consonant, undergoing a syllable.** The agent and patient prefixes differed only in their vowels, *ne-* and *nu-*, *se-* and *su-*. If both had lost them, "I act" and "I undergo" would have become one. So speakers held on to the *u* of the patient prefixes, and it is never dropped. An agent is now usually a bare consonant and a patient always a full syllable: *tanya* (I went) but *tnurat* (I fell), *nĥas* (I sniff) but *nuhiñ* (I smell of something). The reported evidential *tṳ-* also keeps its vowel, and that keeps it apart from the past *t-*: *tṳtka̤s*, "ate, they say".
+- **The unit-augmented.** The minimal–augmented pronouns gained a third number, as some languages of northern Australia did on Earth. Between the minimal group and the larger one there is now a **unit-augmented**: the minimal group plus exactly one, marked with *ras* (two). *Ñe* is "you and I", *ñeras* "you, I and one other", *ñeri* "you, I and others". It grew from the three-person hunting team, which works without speech, by clicks and smell, and needed a word for itself.
 
 | 17.8 | Gloss | Translation |
 |---|---|---|
-| *Tañerasya ke ilu.* | PST-1+2-UA-go to river | We three (you, I and one other) went to the river. |
-| *Citakas hnesi teka.* | HEARD-PST-eat scavenger goat | A scavenger ate the goat (I heard it). |
+| *Tañrasya ke ilu.* | PST-1+2-UA-go to river | We three (you, I and one other) went to the river. |
+| *Tnurat ti ilu.* | PST-1.PAT-fall in river | I fell in the river. |
+| *Citka̤s hnesi teka.* | HEARD-PST-eat scavenger goat | A scavenger ate the goat (I heard it). |
 
-**New words.** From the Hirkhē of 16.1 came dairy and farm words: *ruś* "milk" (\**ruzh*) and *tileh* "field" (\**tilef*), with *h* for *f*. Upland coinages include *kĩri caka* "hail" ("moon rain").
+**New words.** From the Hirkhē of 16.1 came dairy and farm words: *ruś* "milk" (\**ruzh*) and *tileh* "field" (\**tilef*), with *h* for *f*. Upland coinages include *kĩ̤ri caka̤* "hail" ("moon rain").
 
 **Speech and use.**
 - **Clicks in the hunt.** The team's silent signals are clicks without vowels. A single *c* means "here", a nasal *nc* "the scent is fresh".
 - **Heard at last.** Humans can now hear the old inhaled hiss, and human neighbours call 17.8 speakers "the clickers".
+- **The careful voice.** Before elders, and in giving testimony, speakers put the lost prefix vowels back: *ĥataka̤s* for *ĥatka̤s*. A witness who swallows the vowels is asked to say it again.
 
 **Words.**
 
 | Proto-17 | 17.8 | Meaning |
 |---|---|---|
-| \**dasi* | *tesi* | person |
-| \**ka'i* | *ke'i* | field, clearing |
-| \**gari* | *keri* | elder sibling |
+| \**dasi* | *te̤si* | person |
+| \**ka'i* | *kḛi* | field, clearing |
+| \**gari* | *ke̤ri* | elder sibling |
 | \**hnasi* | *hnesi* | scavenger |
 | \**ŋari-* | *ŋeri-* | know |
-| \**tagi-* | *teki-* | dig |
+| \**tagi-* | *teki̤-* | dig |
 | \**ŝeyu* | *ceyu* | mother's brother |
-| \**ŝaga* | *caka* | rain |
+| \**ŝaga* | *caka̤* | rain |
 | \**kaŝi* | *kaci* | foot |
 | \**ŝũ* | *ncũ* | pot |
-| \**tuŝa* | *tuca* | dry season |
+| \**tuŝa* | *tca* | dry season |
+| \**tuka* | *tka* | night |
+| \**tise* | *tse* | grain |
+| \**kiti* | *kti* | bird |
 | \**ŝut-* | *cut-* | drink |
+| \**gas-* | *ka̤s-* | eat |
 | \**sadu* | *saru* | matriline, family |
-| \**'adi* | *'eri* | water |
+| \**'adi* | *ḛri* | water |
+| \**'ira* | *ḭra* | antelope |
+| \**ya'a* | *ya̰* | light, pale |
+| \**xi'i* | *xḭi* | fur |
 | \**ŋedu* | *ŋeru* | eight |
+| \**gal* | *ka̤l* | four |
 | \**sẽdi* | *sẽri* | nine |
-| \**gura* | *kura* | bone |
-| \**dagas* | *takas* | digging stick, hoe |
-| \**hnagi* | *hneki* | ghost |
-| \**kiŝe* | *kice* | smell of fear |
-| \**hãri* | *hẽri* | smell of new growth |
+| \**gura* | *kṳra* | bone |
+| \**gãt* | *kã̤t* | tooth |
+| \**dagas* | *ta̤ka̤s* | digging stick, hoe |
+| \**hnagi* | *hneki̤* | ghost |
+| \**kiŝe* | *kce* | smell of fear |
+| \**du'e* | *tṵe* | smell of anger |
+| \**ra'an* | *ra̰n* | musky smell of health |
+| \**yeguri* | *yekri* | bee |
+| \**hãri* | *hẽri* | wet season |
 
 ### Smaller branches
 

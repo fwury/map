@@ -31,85 +31,87 @@ This language has no known relatives. It is spoken on a hot island of dry forest
 |---|---|
 | Spoken | about 2,500 years ago, around 12°S 159°E; the line itself is 9,000 years old or more |
 | Homeland | hot, seasonally dry island forest near the coast; farming of yams and a hardy grain, with burning of the fields |
-| Typology | agglutinative and reduplicating; nominative–accusative; subject–verb–object |
+| Typology | agglutinative and reduplicating; nominative–accusative; subject–verb–object; clusters and closed syllables; no tone |
 | Signature | five kinds of reduplication, each a grammatical category |
 | Neighbours then | none known; Family 12's seafaring farmers reached the area later |
 
 ### Sounds
 
-- **Consonants:** *p t k*, *ts*, *m n*, *s h*, *l y w*: eleven.
-- **Syllabic nasals.** *m* and *n* can make a syllable alone, written with an acute: \**ḿna* "person" (two syllables, *ḿ-na*), \**tsoḿ* "fire".
-- **Vowels:** *a e i o u*.
-- **Syllables:** CV, a syllabic nasal, or CV plus a syllabic nasal. Stress is on the first syllable.
+- **Consonants:** eighteen: *p b*, *t d*, *ʈ ɖ*, *k g*, *m n ɳ*, *s ʂ h*, *l ɽ*, *v y*. The letters with a tail are retroflex, made with the tip of the tongue curled back; *ɽ* is a quick tap in that position. There is no *w* and no plain *r*.
+- **Vowels:** six, *a e ə i o u*, where *ə* is the first vowel of "about". There are no long vowels and no tones.
+- **Syllables:** a syllable may begin with a stop, *h* or another hard consonant followed by *l*, *v* or *y* (\**hluɳ* "leaf", \**Byodki* "great moon") and may end in any consonant but *h*. Two consonants often meet inside a word, as in \**ɽeʈhlun* "tree" or \**ɳakbluɳ* "mother". Stress is on the first syllable, even when its vowel is *ə*.
+- **Voicing across the join.** Voiced and voiceless stops contrast at the end of a word, as they do in English: *ʈlag* "fire" ends in a true *g*. Where two copies of a word meet, the last stop of the first copy takes the voice of the sound after it. \**ɽapyoʈ-ɽapyoʈ* "hit again and again" was thus said with *ɖ* in the middle and *ʈ* at the end. The change is heard but not written here.
 
 ### Grammar
 
-**Order** is subject–verb–object, with few affixes: a past suffix \**-lo*, a future particle \**ḿpa*, and prepositions.
+**Order** is subject–verb–object, with few affixes: a past suffix \**-pa*, a future particle \**glu*, and prepositions.
 
 **Five reduplications.** Each copies a different part of the word, and each has its own meaning:
 
 | Pattern | Example | Meaning |
 |---|---|---|
-| Whole word | \**keme-keme* "yams"; \**ńpatu-ńpatu* "hit again and again" | plural; repeated action |
-| First syllable | \**ke-keme* "is (being) a yam"; \**ye-yeḿ* "is eating" | going on |
-| Last syllable | \**keme-me* "a small yam"; \**talo-lo* "a mere boy" | small, slight, somewhat |
-| Whole word with *u* for every vowel | \**hoḿ-huḿ* "rain here and there"; \**pomi-pumu* "field after field" | scattered, one by one |
-| Whole word three times | \**tiḿ-tiḿ-tiḿ* "stare"; \**pupe-pupe-pupe* "the full great moon" | utterly, to the full |
+| Whole word | \**teʂe-teʂe* "yams"; \**ɽapyoʈ-ɽapyoʈ* "hit again and again" | plural; repeated action |
+| First consonant with *ə* | \**tə-teʂe* "is (being) a yam"; \**kə-ko* "is eating" | going on |
+| Last syllable | \**teʂe-ʂe* "a small yam"; \**eto-to* "a mere boy" | small, slight, somewhat |
+| Whole word with *u* for every vowel | \**kəme-kumu* "rain here and there"; \**taʂin-tuʂun* "field after field" | scattered, one by one |
+| Whole word three times | \**kya-kya-kya* "stare"; \**byodki-byodki-byodki* "the full great moon" | utterly, to the full |
 
-The patterns stack: \**ye-yeḿ-yeḿ* (first syllable + whole word) is "keeps on eating, bit by bit".
+A few rules fill the gaps. A cluster loses its second sound in the first-consonant pattern, so that \**ʈlag* "burn" gives \**ʈə-ʈlag* "is burning"; Greek and Sanskrit simplify their copies in the same way. A word that begins with a vowel copies the consonant after it: \**ət-eto* "is being a man". A word whose vowels are all *u* already takes *i* in the scattered pattern: \**hluɳ-hliɳ* "leaves here and there". In a word of one syllable, the whole-word and last-syllable patterns fall together, and only the sense decides.
+
+The patterns stack: \**kə-ko-ko* (first consonant + whole word) is "keeps on eating, bit by bit".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Talo ye-yeḿ keme.* | man PROG-eat yam | The man is eating a yam. |
-| \**Ḿmi-ḿmi ńpatu-ńpatu-ńpatu-lo metsi.* | child-PL hit-UTTERLY-PAST dog | The children gave the dog a thorough beating. |
+| \**Eto kə-ko teʂe.* | man PROG-eat yam | The man is eating a yam. |
+| \**Ʈi-ʈi ɽapyoʈ-ɽapyoʈ-ɽapyoʈ-pa ɖyi.* | child-PL hit-UTTERLY-PAST dog | The children gave the dog a thorough beating. |
 
 ### Speech and use
 
-- **Modesty by the last syllable.** Adults speak of their own work and goods with the "slight" form: \**noyu-yu* "my little house", whatever its size. Using it of someone else's goods is belittling.
+- **Modesty by the last syllable.** Adults speak of their own work and goods with the "slight" form: \**gomiʂ-miʂ* "my little house", whatever its size. Using it of someone else's goods is belittling.
 - **Triple praise is for children.** Saying a thing three times is reserved for praising babies and for grief; praising an adult that way sounds mocking.
-- **Burning the fields** is announced with the scattered form, \**tsoḿ-tsuḿ* "fires here and there", as a warning to neighbours.
+- **Burning the fields** is announced with the scattered form, \**ʈlag-ʈlug* "fires here and there", as a warning to neighbours.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ḿna* | person | |
-| \**talo* | man; boy | |
-| \**hese* | woman | |
-| \**ḿmi* | child | |
-| \**ḿyu* | mother | |
-| \**teho* | father | |
-| \**noyu* | house | |
-| \**pomi* | field | |
-| \**keme* | yam | |
-| \**soti* | grain | |
-| \**nipo* | tree | |
-| \**hete* | leaf | |
-| \**ḿki* | stone | |
-| \**tsoḿ* | fire; burn | |
-| \**hoḿ* | rain | |
-| \**saḿ* | dry season | |
-| \**ḿlu* | water | |
-| \**mapa* | sun | |
-| \**Pupe* | the great moon; a month | |
-| \**Ńyanu* | the small moon | |
-| \**ḿpo* | night | |
-| \**metsi* | dog | |
-| \**wopo* | bird | |
-| \**ńpumo* | ghost | |
-| \**naḿ* | go | |
-| \**ḿhi* | come | |
-| \**tiḿ* | see | |
-| \**yeḿ* | eat | |
-| \**suyo* | give | |
-| \**hemo* | take | |
-| \**ńpatu* | hit | |
-| \**waḿ* | plant | |
-| \**ḿye* | say | |
+| \**ɽob* | person | |
+| \**eto* | man; boy | |
+| \**dod* | woman | |
+| \**ʈi* | child | |
+| \**ɳakbluɳ* | mother | |
+| \**pil* | father | |
+| \**gomiʂ* | house | |
+| \**taʂin* | field | |
+| \**teʂe* | yam | |
+| \**hyig* | grain | |
+| \**ɽeʈhlun* | tree | |
+| \**hluɳ* | leaf | |
+| \**ʂig* | stone | |
+| \**ʈlag* | fire; burn | |
+| \**kəme* | rain | |
+| \**əhak* | dry season | |
+| \**vəɳ* | water | |
+| \**plil* | sun | |
+| \**Byodki* | the great moon; a month | |
+| \**Ʂope* | the small moon | |
+| \**ɳəden* | night | |
+| \**ɖyi* | dog | |
+| \**aɽi* | bird | |
+| \**plə* | ghost | |
+| \**tləɳu* | go | |
+| \**ɖyispil* | come | |
+| \**kya* | see | |
+| \**ko* | eat | |
+| \**plovem* | give | |
+| \**ʂəɖug* | take | |
+| \**ɽapyoʈ* | hit | |
+| \**gi* | plant | |
+| \**ɽiyʂub* | say | |
 
-**Loans.** Two words came from Family 12's seafaring farmers: *pena* (a newer grain) from \**bə́ṇ*, and *teko* (fowl) from \**ṭə̀k*. Both reduplicate like native words: *teko-teko* "fowls".
+**Loans.** Two words came from Family 12's seafaring farmers: *bəɳ* (a newer grain) from \**bə́ṇ*, and *ʈək* (fowl) from \**ṭə̀k*. Both reduplicate like native words: *ʈək-ʈək* "fowls". Every sound of the two words was already at home in the language, *ə* and the retroflex consonants included, so that only the lender's tones were lost.
 
 ### Today
 

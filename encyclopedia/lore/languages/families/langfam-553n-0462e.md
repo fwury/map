@@ -37,74 +37,88 @@ This language has no known relatives. It is spoken by about 1,750 farmers on a s
 
 ### Sounds
 
-Seventeen consonants: *p t k*, *b d g*, *f s š h*, *v z*, *m n*, *l r*, *j*. *r* and *l* can stand alone as the core of a syllable, written *ŕ* and *ĺ*: \**dŕva* "oak", \**sĺm* "flock". Six vowels: *a e i o u* and *y* (/ʏ/, like German *ü* in *hübsch*). Stress is on the first syllable.
+This is a language of many consonants and few vowels: twenty-nine against three, as in the languages of the north-western Caucasus.
+
+| | Lips | Tongue tip | Tongue tip, *y*-coloured | Back | Back, rounded | Uvular |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**tʲ* | \**k* | \**kʷ* | \**q*, \**qʷ* |
+| Voiced stop | \**b* | \**d* | \**dʲ* | \**g* | \**gʷ* | |
+| Fricative | \**f* | \**s*, \**z*, \**š* | \**sʲ* | \**x* | \**xʷ* | |
+| Nasal | \**m*, \**mʲ* | \**n* | \**nʲ* | | | |
+| Liquid | | \**l*, \**r* | \**lʲ*, \**rʲ* | | | |
+
+with the glides \**w* and \**y*. A small \**ʲ* means that the middle of the tongue is raised as for *y* while the consonant is said, like the soft consonants of Russian; a small \**ʷ* means that the lips are rounded. \**q* is a *k* made far back in the mouth. The vowels are \**a i u*, short or long.
+
+Syllables can begin and end with clusters, as in \**smašqʷar* "sea" and \**glax* "bean". Stress falls on the first long vowel, or on the first syllable if there is none.
+
+**Colouring.** Endings colour the consonant before them. The present ending \**-iː* softens it, so \**siːm-* "come" gives \**siːmʲiː* "comes"; the past ending \**-u* leaves it plain but rounds a \**k*, \**g*, \**q* or \**x*, so \**iːg-* "eat" gives \**iːgʷu* "ate". Consonants with no soft partner, such as \**b*, do not change: \**qʷubiː* "sees". In quick speech the vowel itself is often barely heard, and the colour of the consonant alone tells the tense.
 
 ### Grammar
 
-**Verb-second.** The finite verb always comes second in the main clause. Anything can come first, subject, object, time word, to put it in focus; the rest follows the verb: \**Ymna tolvy hesk* "today came a guest". Nouns and verbs have fused endings for case, number, person and tense: \**hesk* "guest", \**heska* (object); \**tolve* "comes", \**tolvy* "came".
+**Verb-second.** The finite verb always comes second in the main clause. Anything can come first, subject, object, time word, to put it in focus; the rest follows the verb: \**Tuːsi siːmu kuf* "today came a guest". Nouns and verbs have fused endings for case, number, person and tense: \**kuf* "guest", \**kufaː* (object); \**siːmʲiː* "comes", \**siːmu* "came".
 
 **Clitics in second position.** Small unstressed words attach to the end of the first word, before the verb. They mark the source of knowledge:
 
 | Clitic | Source |
 |---|---|
-| \**=se* | I saw it |
-| \**=na* | I was told |
-| \**=ŕk* | my body told me |
+| \**=rib* | I saw it |
+| \**=miː* | I was told |
+| \**=ub* | my body told me |
 
-The body-omen clitic \**=ŕk* covers a fixed set of signs every islander knows: a twitch of the left eye means a visitor is coming; an itching palm, a gift; a ringing in the right ear, someone speaking well of you, in the left, ill; a sneeze while speaking confirms what was just said. A statement with \**=ŕk* is taken seriously, about as seriously as one with \**=na*, though less than one with \**=se*.
+The body-omen clitic \**=ub* covers a fixed set of signs every islander knows: a twitch of the left eye means a visitor is coming; an itching palm, a gift; a ringing in the right ear, someone speaking well of you, in the left, ill; a sneeze while speaking confirms what was just said. A statement with \**=ub* is taken seriously, about as seriously as one with \**=miː*, though less than one with \**=rib*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Hesk=ŕk tolve ymna.* | guest=BODY comes today | A guest is coming today (my eye twitched). |
-| \**Ymna=se tolvy hesk.* | today=SEEN came guest | Today a guest came; I saw them. |
+| \**Kuf=ub siːmʲiː tuːsi.* | guest=BODY comes today | A guest is coming today (my eye twitched). |
+| \**Tuːsi=rib siːmu kuf.* | today=SEEN came guest | Today a guest came; I saw them. |
 
 ### Speech and use
 
-- **Answering an omen.** When someone reports an omen with \**=ŕk*, listeners answer \**Dŕva!* "Oak!", naming the tree whose roots hold fast, so that a bad sign will not come true and a good one will stay.
+- **Answering an omen.** When someone reports an omen with \**=ub*, listeners answer \**Dʲirwa!* "Oak!", naming the tree whose roots hold fast, so that a bad sign will not come true and a good one will stay.
 - **Sneezes settle arguments.** If a speaker sneezes while making a claim, the claim is accepted. In disputes over land, an old custom let the claimant repeat their claim until they sneezed or gave up.
-- **Guests.** Because guests are foretold, a host greets a visitor with \**Jy=ŕk!* "So it was (my body told me)!", which is a courtesy even when nothing twitched.
+- **Guests.** Because guests are foretold, a host greets a visitor with \**Fit=ub!* "So it was (my body told me)!", which is a courtesy even when nothing twitched.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**ĺdo* | person |
-| \**gerb* | man |
-| \**ivna* | woman |
-| \**vemi* | child |
-| \**hofu* | head |
-| \**sefo* | eye |
-| \**ulka* | ear |
-| \**detra* | hand |
-| \**tafy* | palm of the hand |
-| \**zibe* | twitch |
-| \**šafe* | itch |
-| \**hĺsa* | sneeze; to sneeze |
-| \**hesk* | guest |
-| \**byne* | sheep |
-| \**sĺm* | flock |
-| \**tejsa* | barley |
-| \**doly* | bean |
-| \**lysk* | sea |
-| \**nefra* | island |
-| \**ĺha* | sun |
-| \**Ryva* | the great moon; a month |
-| \**Kesty* | the small moon |
-| \**brigu* | fire |
-| \**hĺd* | house |
-| \**sape* | see |
-| \**tolve* | come |
-| \**ume* | eat |
-| \**ŕsa* | die |
-| \**ymna* | today |
-| \**jy* | so, thus |
-| \**ok* | one |
-| \**pĺe* | two |
+| \**wunsʲas* | person |
+| \**tam* | man |
+| \**paf* | woman |
+| \**nixip* | child |
+| \**fut* | head |
+| \**wityiːz* | eye |
+| \**limʲaf* | ear |
+| \**rirq* | hand |
+| \**sgʷul* | palm of the hand |
+| \**šan* | twitch |
+| \**uq* | itch |
+| \**bamʲar* | sneeze; to sneeze |
+| \**kuf* | guest |
+| \**dʲag* | sheep |
+| \**rʲusyiq* | flock |
+| \**tʲar* | barley |
+| \**glax* | bean |
+| \**smašqʷar* | sea |
+| \**qʷuːlkyib* | island |
+| \**šuːs* | sun |
+| \**Sis* | the great moon; a month |
+| \**Dʲis* | the small moon |
+| \**radsmʲan* | fire |
+| \**aːf* | house |
+| \**qʷub-* | see |
+| \**siːm-* | come |
+| \**iːg-* | eat |
+| \**pyir-* | die |
+| \**tuːsi* | today |
+| \**fit* | so, thus |
+| \**praːm* | one |
+| \**asyaː* | two |
 
-**Loans.** From the Lamhankhē of [[langfam-486n-0245e|Family 22]] came \**dêrva* "oak", as \**dŕva*, and \**hîvle* "honey", as *hyvle*; from [[langfam-428n-0576e|Family 7]] came \**t'ul* "wheat", as *tul*. That \**dŕva*, a loan, became the word said against bad omens suggests that the custom of touching wood came with it.
+**Loans.** From the Lamhankhē of [[langfam-486n-0245e|Family 22]] came \**dêrva* "oak", as \**dʲirwa*, with its *e* turned into a softening of the \**d*, and \**hîvle* "honey", as *xiːwli*; from [[langfam-428n-0576e|Family 7]] came \**t'ul* "wheat", as *tul*. That \**dʲirwa*, a loan, became the word said against bad omens suggests that the custom of touching wood came with it.
 
 ### Today
 
-The language (219.1, about 1,750 speakers) is spoken in five villages. The west of the island has merged \**=na* and \**=ŕk*, so that "I was told" and "my body told me" are one clitic there. All speakers also know a language of Family 7 or Family 22, and young people increasingly use those at home. The language is endangered, but it is still learned by most children, and the omen clitic is often the last thing to go: even speakers who have switched to Family 7 add *=ŕk* to their sentences.
+The language (219.1, about 1,750 speakers) is spoken in five villages. The west of the island has merged \**=miː* and \**=ub*, so that "I was told" and "my body told me" are one clitic there. All speakers also know a language of Family 7 or Family 22, and young people increasingly use those at home. The language is endangered, but it is still learned by most children, and the omen clitic is often the last thing to go: even speakers who have switched to Family 7 add *=ub* to their sentences.

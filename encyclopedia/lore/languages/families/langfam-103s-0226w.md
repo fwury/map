@@ -36,38 +36,45 @@ Family 182 (southeast Bēsadō highland relics) is one of the old families of hu
 
 ## The proto-language
 
-The ancestor of the family was spoken 9,000 years ago or more in the glacier valleys of the northern ranges. It is reconstructed from two small, close branches, so its grammar is fairly certain but its age is hard to see in it. Its society was divided into two halves by generation, and its pronouns say which half a person belongs to. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+The ancestor of the family was spoken 9,000 years ago or more in the glacier valleys of the northern ranges. It is reconstructed from two small, close branches, so its grammar is fairly certain but its age is hard to see in it. A noun in it says whether the number of things is the expected one. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 10°S 23°W |
 | Homeland | cool, very wet valleys at about 2,450 m below glaciers, with cloud forest and bog; hunting, snaring birds, gathering tubers and cane shoots |
-| Typology | agglutinative; active–stative; subject–verb–object; stress on the last syllable |
-| Signature | generation halves: pronouns differ by whether a person is in the speaker's half (own generation, grandparents, grandchildren) or the other (parents, children) |
+| Typology | agglutinative; active–stative; subject–verb–object; tonal |
+| Signature | inverse number: one noun ending means "the unexpected number", and so makes some nouns plural and others singular |
 | Neighbours then | [[langfam-103s-0232w|Family 169]] in the next valleys and [[langfam-124s-0223w|Family 93]] on the páramo to the south |
 
 ### Sounds
 
-- **Consonants** (eighteen), written with letters of the phonetic alphabet: *p, b, t, d, k, g*, *tʃ* (as in "church"), *s, ʃ* ("sh"), *ʒ* (the *s* of "measure"), *h*, *m, n, ɲ* (as in Spanish *ñ*), *l, r*, *w, j* (the *y* of "yes").
-- **Vowels**: *i, e, a, o, u*.
-- **Stress** falls on the last syllable of a word: \**muˈro* "bear".
+- **Consonants** (fifteen): *p, t, k*; *č* (as in "church"); *ʔ* (the glottal stop, the catch in "uh-oh"); *s, š* ("sh"), *h*; *m, n*, and the **checked nasals** *ʔm, ʔn*, which begin with the throat closed; *r*, *w*, *y*. There are no voiced stops.
+- **Vowels**: seven said through the mouth, *i, ɨ, u, e, ə, o, a* (*ɨ* is a high central vowel, *ə* the *a* of "about"), and three said through the nose, *ĩ, ũ, ã*.
+- **Tones**: two, on every syllable, high (written with an acute accent) and low (unmarked).
+- **Syllables**: always one consonant and one vowel, so that a checked nasal in the middle of a word belongs to the second syllable: \**yĩ.ʔmu* "snow".
+- **Polar tone.** Most endings keep their own tone, but one, the number ending described below, has none. It takes the opposite of the tone before it: \**-ré* after a low syllable, \**-re* after a high one. So \**hĩtawo* "bear" makes \**hĩtawo-ré*, but \**ʔópú* "children" makes \**ʔópú-re*. A small word of Hausa, the *ne* or *ce* that means "it is", takes its tone in the same way. The ending that marks the number no one expects thus always comes on the pitch no one expects, and it is easily heard even in fast speech.
 
 ### Grammar
 
-**Two halves.** Every person belongs to one of two **generation halves**. One's own generation, one's grandparents' and one's grandchildren's form one half; one's parents' and one's children's generations form the other. Halves alternate down the generations, so a grandmother and her granddaughter are in the same half. Anthropologists of Earth call these alternate-generation moieties; they are best known from Australia.
+**Inverse number.** The family's signature. A noun without an ending is not simply singular. It stands in the number in which such things are **expected** to be met, and one ending, \**-ré* or \**-re*, says that this time the number is the other one. Nouns fall into three classes by what is expected of them:
 
-**Pronouns** must say which half the person referred to is in, counted from the speaker:
+| Class | Without an ending | With the inverse ending | Members |
+|---|---|---|---|
+| Ones | one: \**hĩtawo* "a bear" | more than one: \**hĩtawo-ré* "bears" | adults, large animals, houses, glaciers |
+| Manys | more than one: \**ʔópú* "children" | one: \**ʔópú-re* "a child" | children, birds, cavies, tubers, canes, stones |
+| Twos | two: \**tə́ši* "the two parents" | one, or more than two: \**tə́ši-ré* "a parent", "parents" | parents, hands |
 
-| | My half | The other half |
+The same ending thus makes "bear" plural and "child" singular. On Earth, Kiowa and its relatives in the south-west of North America have a number ending of this kind. With the twos, only the rest of the sentence tells whether one or many are meant.
+
+**Pronouns** are ordinary, and take no inverse ending; their plurals add \**-wá*:
+
+| | One | More than one |
 |---|---|---|
-| you | \**do* | \**te* |
-| he, she | \**ʒa* | \**ɲu* |
-| they | \**ʒaba* | \**ɲuba* |
-| we | \**ʃima* (all of us in one half) | \**ʃiko* (we, across both halves) |
+| I, we | \**šĩ* | \**šĩwá* |
+| you | \**ti* | \**tiwá* |
+| he, she; they | \**ʔə́* | \**ʔə́wá* |
 
-"I" is \**ʃi*. Outsiders, who have no half, are \**ʃele*.
-
-**Active–stative verbs.** The person who acts is a prefix, the same as the pronoun: \**ʃi-*, \**do-*, \**te-*, \**ʒa-*, \**ɲu-*. The person who undergoes, or is in a state, is a suffix: \**-ʃi*, \**-do*, \**-te*, \**-ʒa*, \**-ɲu*. So \**ʃi-ʃeta-ɲu* "I see him (of the other half)", but \**ʒiʃa-ʃi* "I am cold", where nothing is done by the speaker. Completed aspect is \**-ka* after the root.
+**Active–stative verbs.** The person who acts is a prefix, the same as the pronoun: \**šĩ-*, \**ti-*, \**ʔə́-*. The person who undergoes, or is in a state, is a suffix: \**-šĩ*, \**-ti*, \**-ʔə́*. So \**šĩ-ʔoʔmə́-ʔə́* "I see him", but \**moʔmá-šĩ* "I am cold", where nothing is done by the speaker. Completed aspect is \**-tí* after the root.
 
 **Order.** Subject, verb, object, with prepositions. Possessors follow the noun.
 
@@ -75,54 +82,56 @@ The ancestor of the family was spoken 9,000 years ago or more in the glacier val
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**ʒa ʒa-ʃeta-ka muro.* | 3.MINE 3.MINE.ACT-see-CMPL bear | He (of my half) saw the bear. |
-| \**ɲu ʒiʃa-ɲu.* | 3.OTHER be.cold-3.OTHER.UND | She (of the other half) is cold. |
+| \**ʔə́ ʔə́-ʔoʔmə́-tí hĩtawo-ré.* | 3SG 3SG.ACT-see-CMPL bear-INV | He saw the bears. (One bear would be the bare noun.) |
+| \**Šĩ šĩ-tũʔmɨ-tí túru-ré.* | 1SG 1SG.ACT-eat-CMPL tuber-INV | I ate a single tuber. (Several tubers would be the bare noun.) |
+| \**ʔə́ moʔmá-ʔə́.* | 3SG be.cold-3SG.UND | She is cold. |
 
 ### Speech and use
 
-- **Ease and respect.** Within one's own half, talk is easy, teasing is allowed, and grandparents and grandchildren share names and jokes. Across halves, talk is formal: children do not tease parents, and requests to the other half are made through someone of one's own.
-- **The two "we"s.** A speaker asking for help uses \**ʃiko*, "we, both halves", to call on the whole community; \**ʃima* draws a line, and in a dispute between halves it is a declaration of sides.
-- **Strangers** are first asked \**Do? Te?* "Mine? Other?", that is, "which half are you?", and a stranger who cannot answer is \**ʃele* and spoken to with care.
+- **Food is offered bare.** Tubers are expected in plenty, so a host always names them without the ending, even when there is only one in the ashes. To say \**túru-ré* "a single tuber" to a guest is to complain of having to share it. The guest, in thanks, may use the ending: "I ate a single tuber" is a modest way to say one has had enough.
+- **An only child** is \**ʔópú-re*, and the word is said gently, since a child is expected to have others about it. Among adults the ending turns the other way: \**šúso-ré* "men", said of people at the door, is a warning, for a caller is expected to be one.
+- **Parents.** The bare \**tə́ši* is said only while both parents live. After a death the children say \**tə́ši-ré*, and strangers learn of the loss from the ending, without having to ask.
+- **Changing class.** What is expected can change. Hunters who find deer in a herd for several days begin to use the bare \**kɨni* for the herd and put the ending on a single deer, and go back when the herd has gone.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ʃi* | I | |
-| \**do*, \**te* | you (my half, the other half) | |
-| \**ʒa*, \**ɲu* | he, she (my half, the other half) | |
-| \**ʃele* | outsider | Belongs to no half |
-| \**ʒeba* | half (of the people) | |
-| \**ʃomu* | person | |
-| \**bada* | man | |
-| \**ɲela* | woman | |
-| \**tʃupi* | child | |
-| \**ʒeme* | grandparent; grandchild | One word: they are in one half |
-| \**dowa* | parent | |
-| \**muro* | bear | |
-| \**sali* | deer | |
-| \**gutu* | cavy | |
-| \**tʃiri* | bird | |
-| \**liwa* | glacier | |
-| \**ponu* | snow | |
-| \**ʃawe* | cloud | |
-| \**ʒuli* | rain | |
-| \**wido* | water | |
-| \**kebu* | stone | |
-| \**tomi* | cane | |
-| \**tulo* | wild tuber | An areal word; compare Family 54 \**tulka* |
-| \**noha* | fire | |
-| \**lume* | house | |
-| \**ɲosi* | sun | |
-| \**ʃeta-* | see | |
-| \**ʒiʃa-* | be cold | |
-| \**pare-* | go | |
-| \**dumo-* | eat | |
-| \**kolu-* | die | |
+| \**šĩ* | I | |
+| \**ti* | you | |
+| \**ʔə́* | he, she | |
+| \**ká̃ke* | outsider | |
+| \**ʔúpé* | person | |
+| \**šúso* | man | |
+| \**hãsə́nɨ* | woman | |
+| \**ʔópú* | children | One child is \**ʔópú-re* |
+| \**šésĩ* | grandparent; grandchild | One word for both |
+| \**tə́ši* | two parents | One parent is \**tə́ši-ré* |
+| \**mɨ́yó* | two hands | One hand is \**mɨ́yó-re* |
+| \**hĩtawo* | bear | |
+| \**kɨni* | deer | |
+| \**tá̃sa* | cavies | |
+| \**čúšã* | birds | |
+| \**mí̃tɨ́* | glacier | |
+| \**yĩʔmu* | snow | |
+| \**séčó* | cloud | |
+| \**reké* | rain | |
+| \**kətuʔmə* | water | |
+| \**rə́tó* | stones | |
+| \**sihĩ* | canes | |
+| \**túru* | wild tubers | An areal word; compare Family 54 \**tulɨ́ka* |
+| \**koʔə́* | fire | |
+| \**ʔmišú* | house | |
+| \**ní̃yó* | sun | |
+| \**ʔoʔmə́-* | see | |
+| \**moʔmá-* | be cold | |
+| \**siʔĩ-* | go | |
+| \**tũʔmɨ-* | eat | |
+| \**kičékó-* | die | |
 
-**Loans.** All loans are in the daughters. Branch 182.1 took *tata* from Proto-1.2 \**θata* "father" (Family 1 \**tʰata*) of [[langfam-461n-0234e|Family 1]], as a polite term for any Family 1 man. Since outsiders have no half, it fills a gap in the pronouns.
+**Loans.** All loans are in the daughters. Branch 182.1 took *tátá* from Proto-1.2 \**θata* "father" (Family 1 \**tʰata*) of [[langfam-461n-0234e|Family 1]], as a polite term for any Family 1 man. Such men come up the valleys in trading parties, so the word joined the manys: *tátá* is a party of them, and *tátá-ré* one alone.
 
 ### In the daughters
 
-- **Branch 182.1** (about 9,800 speakers, in the lower, milder glacier valleys around 11°S 23°W, at about 2,150 m) now uses *tata* as the pronoun for any outsider, man or woman, in place of the old *ʃele*.
-- **Branch 182.2** (about 5,800, in higher valleys around 11°S 23°W, at about 2,900 m) kept the halves in full and added a third "we", for "we of the other half than you".
+- **Branch 182.1** (about 9,800 speakers, in the lower, milder glacier valleys around 11°S 23°W, at about 2,150 m) keeps the inverse ending but not its changing tone: it is always high, *-ré*. The checked nasals have become plain *m* and *n*, and the vowel after them is now always high.
+- **Branch 182.2** (about 5,800, in higher valleys around 11°S 23°W, at about 2,900 m) kept the tones and the three classes in full and has carried the ending over to snow, water and rain, where it marks a single flake or drop.

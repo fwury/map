@@ -37,60 +37,63 @@ This language has no known relatives. It is spoken on a cold, bare island near 5
 
 ### Sounds
 
-- **Consonants:** *p t k b g*, the retroflexes *ʈ ɖ ɳ* (made with the tongue tip curled back), *s*, *m n*, *l r*, *j w*: fifteen.
-- **Vowels:** *a e i o u*.
-- **Syllables:** open (CV). Stress is on the first syllable.
+- **Consonants:** sixteen: *p t k q* (*q* made at the very back of the mouth), *č* (English *ch*), four fricatives of the throat side of the mouth and one hiss, *x* (as in "loch"), *χ* and *ʁ* (the same place as *q*, voiceless and voiced) and *s*, then *m n ŋ*, *l r*, *v* and *y*. The only voiced consonants that are not nasals, liquids or glides are *v* and *ʁ*.
+- **Vowels:** six, *i u*, close *o*, open *ɛ* (as in "bed") and *ɔ* (as in "law"), and *a*, each short or long (*ː*). There is a close *o* but no close *e* beside it, a lopsided set left by some older merger.
+- **Syllables:** at most two consonants before the vowel, the second being *l r v* or *y* (\**krɔr* "sun", \**pra* "boat"), and one after it, which may be any consonant.
+- **Pitch.** One syllable in a word is high, marked with an acute, and the others are low; the place must be learned with the word, as in Japanese. A one-syllable word is high by itself and is left unmarked, unless a suffix makes it longer: \**rim* "man", \**rím-ʁiː*. Moving the high tone to the next syllable makes a noun of a verb: \**ŋómɛχ-* "hit", \**ŋomɛ́χ* "a blow".
+- **The low fall.** After the high syllable the voice drops at once and stays down, and in long words the last vowel is whispered.
 
 ### Grammar
 
-**Active–stative.** A subject who acts takes the suffix \**-ɖi*; a subject to whom something happens, and any object, is bare. Verbs come last, with the past \**-ra*.
+**Active–stative.** A subject who acts takes the suffix \**-ʁiː*; a subject to whom something happens, and any object, is bare. Verbs come last, with the past \**-niː*.
 
-**The dark aspect.** A verb can take \**-ɳu*, from \**ɳuja* "darkness", to say the act was done in the dark: at night, in the long winter dusk, in fog, or by a snow-blind person. An act in the dark is believed to be shared between the doer and the darkness, which "moves the hand". In disputes, harm done in the dark is paid for at half the price, and a speaker who confesses with \**-ɳu* claims that discount. In the light half of the year the suffix is rare; in winter it is everywhere.
+**The dark aspect.** A verb can take \**-xrɔ́*, from \**xrɔníʁ* "darkness", to say the act was done in the dark: at night, in the long winter dusk, in fog, or by a snow-blind person. The suffix takes the high tone for itself, and the root before it goes low, so that a dark verb can be told from a plain one by its tune alone, across a room. An act in the dark is believed to be shared between the doer and the darkness, which "moves the hand". In disputes, harm done in the dark is paid for at half the price, and a speaker who confesses with \**-xrɔ́* claims that discount. In the light half of the year the suffix is rare; in winter it is everywhere.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kego-ɖi bulu biro-ra.* | man-ACT child hit-PST | The man hit the child. |
-| \**Kego-ɖi bulu biro-ɳu-ra.* | man-ACT child hit-DARK-PST | The man hit the child in the dark (and the dark shares the blame). |
+| \**Rím-ʁiː lɔ ŋómɛχ-niː.* | man-ACT child hit-PST | The man hit the child. |
+| \**Rím-ʁiː lɔ ŋomɛχ-xrɔ́-niː.* | man-ACT child hit-DARK-PST | The man hit the child in the dark (and the dark shares the blame). |
+| \**Lɔ kul-xrɔ́-niː.* | child go-DARK-PST | The child was taken off in the dark (it did not choose to go). |
 
 ### Speech and use
 
 - **Lamps and witnesses.** Anyone who lights a lamp at a scene takes the dark aspect away from what follows, so a careful person lights one before an argument.
-- **Lovers' talk** is all in the dark aspect, which makes it, by custom, nobody's full responsibility.
+- **Lovers' talk** is all in the dark aspect, which makes it, by custom, nobody's full responsibility. Its falling tune is so well known that children hum it to tease a couple.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**neji* | person | |
-| \**kego* | man | |
-| \**meje* | woman | |
-| \**bulu* | child | |
-| \**gabu* | seal | |
-| \**seli* | fish | |
-| \**supi* | ice | |
-| \**kimu* | snow | |
-| \**ɖolone* | sea | |
-| \**ɳuja* | darkness | Source of \**-ɳu* |
-| \**ʈirage* | light | |
-| \**wiɳu* | sun | |
-| \**Ɖiloɳa* | the great moon; a month | |
-| \**Koɳi* | the small moon | |
-| \**momuʈo* | lamp | |
-| \**pikaʈo* | boat | |
-| \**tujeru* | net | |
-| \**rutu* | knife | |
-| \**gokujo* | house | |
-| \**luguɳa* | ghost | |
-| \**biro-* | hit | |
-| \**jomi-* | take | |
-| \**weki-* | see | |
-| \**ɳumu-* | eat | |
-| \**suɳu-* | go | |
-| \**gape-* | come | |
+| \**rɛčɔ́n* | person | |
+| \**rim* | man | |
+| \**čuː* | woman | |
+| \**lɔ* | child | |
+| \**kɔčlús* | seal | |
+| \**nɔːt* | fish | |
+| \**yɔ́ːlɔr* | ice | |
+| \**vɛŋát* | snow | |
+| \**aːvtú* | sea | |
+| \**xrɔníʁ* | darkness | Source of \**-xrɔ́* |
+| \**ɔ́ːχol* | light | |
+| \**krɔr* | sun | |
+| \**Χaːχ* | the great moon; a month | |
+| \**Kyuč* | the small moon | |
+| \**múlo* | lamp | |
+| \**pra* | boat | |
+| \**ʁikáːp* | net | |
+| \**kɛk* | knife | |
+| \**kɛvláːv* | house | |
+| \**yavrɛ́ː* | ghost | |
+| \**ŋómɛχ-* | hit | |
+| \**χu-* | take | |
+| \**qruːsrúʁ-* | see | |
+| \**pupáχ-* | eat | |
+| \**kul-* | go | |
+| \**qɛn-* | come | |
 
-**Loans.** From [[langfam-364s-1178w|Family 27]] came *kawuʈa* (deer, known from traded hides), from \**kawuṭa*, and *muru* (bear), from \**muṛu*; the island has neither animal.
+**Loans.** From [[langfam-364s-1178w|Family 27]] came *kavúta* (deer, known from traded hides), from \**kawuṭa*, and *múru* (bear), from \**muṛu*, with *v* for *w* and plain *t* and *r* for the curled ones; the island has neither animal.
 
 ### Today
 

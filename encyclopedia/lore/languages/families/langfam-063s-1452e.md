@@ -161,7 +161,7 @@ Roots found in all four branches are given without a mark below. Roots found in 
 
 ### Kin and colour
 
-**Kinship** is of the generational (Hawaiian) type, the simplest system known: kin are sorted only by generation and, above one's own, by sex. A father and his brothers are all \**bogi*; a mother, her sisters and the father's sisters are all \**noqe*; all siblings and cousins are \**sanyu*; all of the children's generation are \**kidu*; all of the grandparents' generation are \**hemu*. Since kin terms are never names, they are among the family's best-preserved words.
+**Kinship** is of the generational (Hawaiian) type, the simplest system known: kin are sorted only by generation and, above one's own, by sex. A father and his brothers are all \**bogi*; a mother, her sisters and the father's sisters are all \**noqe*; all siblings and cousins are \**sanyu*; all of the children's generation are \**lugi*; all of the grandparents' generation are \**hemu*. Since kin terms are never names, they are among the family's best-preserved words.
 
 **Colours.** Only two basic terms: \**degu* (dark and cool: black, blue, green, unripe) and \**fobi* (light and warm: white, red, yellow, ripe). Colour is otherwise described by comparison: "like blood", "like a new leaf".
 
@@ -177,7 +177,7 @@ The vocabulary is that of rainforest foragers, mostly away from the coast. Words
 | \**bogi* | father; any man of the parents' generation | Safe word |
 | \**noqe* | mother; any woman of the parents' generation | Safe word |
 | \**sanyu* | sibling or cousin | Safe word |
-| \**kidu* | child; anyone of the children's generation | Safe word |
+| \**lugi* | child; anyone of the children's generation | Safe word |
 | \**hemu* | grandparent; an elder | Safe word |
 | \**wodi* | spouse | |
 | \**lagowe* | band, camp group | (?) |
@@ -296,7 +296,7 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | father (safe) | \**bogi* | *pòkì* | *boi* |
 | mother (safe) | \**noqe* | *noé* | *noki* |
 | sibling, cousin (safe) | \**sanyu* | *hanyu* | *sanyu* |
-| child (safe) | \**kidu* | *kitù* | *kiru* |
+| child (safe) | \**lugi* | *lukì* | *lui* |
 | grandparent (safe) | \**hemu* | *emu* | *hemu* |
 | one (safe) | \**tewa* | *tewa* | *tewa* |
 | two (safe) | \**mida* | *mità* | *mira* |
@@ -316,7 +316,7 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | go | \**heli* | *eli* | *heli* |
 | die | \**mibu* | *mipù* † | *mivu* |
 
-† Rested and replaced: 45.1 *tolo* (person, from Family 60), *pèwa* (word, name; "a saying", from \**bewa* say), *tapi* (hand, from Family 75), *tòye é kitù* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope), *wuma* (fish, from Family 75), *koli* (eat; the old word for "take") and *nopì* (die; "sleep"); 45.2 *sori ki nyulu* "the tree's hair" (rope), the same old phrase as in 45.1, woken separately.
+† Rested and replaced: 45.1 *tolo* (person, from Family 60), *pèwa* (word, name; "a saying", from \**bewa* say), *hulu* (hand, from Family 75), *tòye é lukì* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope), *puwu* (fish, from Family 75), *koli* (eat; the old word for "take") and *nopì* (die; "sleep"); 45.2 *sori ki nyulu* "the tree's hair" (rope), the same old phrase as in 45.1, woken separately.
 
 The main regular correspondences:
 
@@ -345,10 +345,10 @@ The CV rule is unchanged, so 45.1 still has very many words of the same shape, a
 
 **Grammar.**
 - **Tone does the work of the voiced stops.** The three aspect particles are now *lo* (done), *kè* (going on) and *pì* (will), and many words differ only in tone.
-- **The topic became the subject.** The topic particle \**ho* "as for…", now *o*, was put so often after the first noun that it now marks the subject of any clause: *Ko o wuma koli lo* (1SG SUBJ fish take DONE) "I ate fish", where the proto had \**Ko qobira sabe lo*. Every content word in it except the pronoun has been replaced.
-- **The linker is everywhere.** Because so many rested words are replaced by descriptions, the linker *é* (from \**qe*) is the commonest word in the language, and long chains are normal: *tòye é kitù* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope).
+- **The topic became the subject.** The topic particle \**ho* "as for…", now *o*, was put so often after the first noun that it now marks the subject of any clause: *Ko o puwu koli lo* (1SG SUBJ fish take DONE) "I ate fish", where the proto had \**Ko qobira sabe lo*. Every content word in it except the pronoun has been replaced.
+- **The linker is everywhere.** Because so many rested words are replaced by descriptions, the linker *é* (from \**qe*) is the commonest word in the language, and long chains are normal: *tòye é lukì* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope).
 
-**New words.** From Family 60: *tolo* (person, from \**tsɔlo*) and *pehe* (blood, from \**pɛhsɛ*). From Family 75: *tapi* (hand) and *wuma* (fish, from \**ʔumma*). Descriptions: *tòye é kitù* (fire), *pèwa* "a saying" (word, name). Words of other meaning: *koli* "take" for "eat", *nopì* "sleep" for "die". Most of these have themselves been rested and replaced again in one band or another.
+**New words.** From Family 60: *tolo* (person, from \**tsɔlo*) and *pehe* (blood, from \**pɛhsɛ*). From Family 75: *hulu* (hand, from \**ʂluːn*) and *puwu* (fish, from \**buv*), with clusters broken up, final *n* dropped and *w* for the foreign *v*. Descriptions: *tòye é lukì* (fire), *pèwa* "a saying" (word, name). Words of other meaning: *koli* "take" for "eat", *nopì* "sleep" for "die". Most of these have themselves been rested and replaced again in one band or another.
 
 **Speech and use.**
 - **One syllable is enough.** When someone dies, every word that begins with the first syllable of their name is rested. A large band may rest a dozen words at a burial, and children learn a new set of words every few years.
@@ -365,7 +365,7 @@ The CV rule is unchanged, so 45.1 still has very many words of the same shape, a
 | \**bogi* | *pòkì* | father (safe) |
 | \**noqe* | *noé* | mother (safe) |
 | \**sanyu* | *hanyu* | sibling, cousin (safe) |
-| \**kidu* | *kitù* | child (safe) |
+| \**lugi* | *lukì* | child (safe) |
 | \**hemu* | *emu* | grandparent (safe) |
 | \**mida* | *mità* | two (safe) |
 | \**hayogo* | *ayokò* | many (safe) |
@@ -392,7 +392,7 @@ The CV rule is unchanged, so 45.1 still has very many words of the same shape, a
 
 **Sound changes.**
 - H1 (shared Hill). The glottal stop hardened to *k*: \**qobira* > *kobira*, \**noqe* > *noke*, \**qasi* > *kasi*.
-1. **Lenition between vowels.** *b* became *v*, *d* became *r*, and *g* was lost: \**nyabo* > *nyavu* (person), \**kidu* > *kiru* (child), \**bogi* > *boi* (father).
+1. **Lenition between vowels.** *b* became *v*, *d* became *r*, and *g* was lost: \**nyabo* > *nyavu* (person), \**sodi* > *sori* (tree), \**lugi* > *lui* (child), \**bogi* > *boi* (father).
 2. **\**f* hardened to *p***: \**nufa* > *nupa* (fire), \**fu* > *pu* (not).
 3. **Final *e* and *o* rose to *i* and *u***: \**sabe* > *savi* (eat), \**qolo* > *kolu* (name, word).
 
@@ -417,7 +417,7 @@ Change 3 made "name, word" (*kolu*) sound the same as "we, many" (*kolu*). Speak
 | \**dugo* | *duu* | man |
 | \**bogi* | *boi* | father (safe) |
 | \**noqe* | *noki* | mother (safe) |
-| \**kidu* | *kiru* | child (safe) |
+| \**lugi* | *lui* | child (safe) |
 | \**wodi* | *wori* | spouse |
 | \**qolo* | *kolu* | name; word |
 | \**yaboqe* | *yavoki* | ghost |
@@ -447,7 +447,7 @@ Change 3 made "name, word" (*kolu*) sound the same as "we, many" (*kolu*). Speak
 
 ### Loans and influence on other families
 
-Families 60, 75 and 83 each took a few words from this family (\**mesu* "honey" as \**mɛsu* and *vehu*, \**qobira* "fish" as \**ʔubira*, \**gubili* "starch palm" as *kuviri*), and its best-known custom has a parallel to the south.
+Families 60, 75 and 83 each took a few words from this family (\**mesu* "honey" as \**mɛsu* and *vehu*, \**qobira* "fish" as \**kóbiɽa*, \**gubili* "starch palm" as *kuviri*), and its best-known custom has a parallel to the south.
 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|

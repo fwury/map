@@ -41,94 +41,100 @@ The language has no known relatives. Its ancestor, Pre-142, can be reached only 
 
 ### Sounds
 
-**Consonants.** Eighteen. *c* is /ʃ/ (the *sh* of "ship"), *j* is /ʒ/ (the *s* of "measure"), and *ng* is /ŋ/.
+**Consonants.** Fifteen. *ʔ* is the glottal stop, the catch in the middle of "uh-oh"; *č* and *š* are the *ch* of "church" and the *sh* of "ship". There are no voiced stops.
 
 | | Labial | Alveolar | Postalveolar | Velar | Glottal |
 |---|---|---|---|---|---|
-| Stop | \**p, b* | \**t, d* | | \**k, g* | |
-| Fricative | \**f* | \**s, z* | \**c, j* | | \**h* |
-| Nasal | \**m* | \**n* | | \**ng* | |
-| Liquid, glide | \**w* | \**l, r* | | | |
+| Stop | \**p* | \**t* | \**č* | \**k* | \**ʔ* |
+| Fricative | | \**s* | \**š* | | \**h* |
+| Nasal | \**m* | \**n* | | | |
+| Checked nasal | \**ʔm* | \**ʔn* | | | |
+| Liquid, glide | \**w* | \**r* | \**y* | | |
 
-**Vowels.** Six: *i, y, u, e, o, a*, where *y* is a high central vowel /ɨ/.
+The **checked nasals** *ʔm* and *ʔn* are single consonants, a nasal begun with the throat closed. They open words as easily as any other consonant (\**ʔmanut* "fire", \**ʔnatuč* "sun"), and after a vowel they make the end of that vowel creak: \**šeʔmiːs* "child". The Sui language of southern China has the same kind of nasal.
 
-**Syllables.** A syllable is a consonant and a vowel, or a vowel alone at the start of a word, sometimes closed by *n* or *ng*: \**teng* "boundary stone", \**kalong* "gourd". Words have one or two syllables, and stress falls on the first.
+**Vowels.** Seven: *i, ɨ, u, e, ə, o, a*, where *ɨ* is a high central vowel, a little like the *e* of "roses", and *ə* is the *a* of "about". Each may be short or long, and *ː* marks the long ones.
+
+**Stress** falls on the first long vowel of a word, or on the first syllable if it has none: *ikáːt* "father", but *pámsa* "gourd". A long vowel after the stressed one is said shorter than it is written, so the second *oː* of \**neːwoːk* "tuber" is only half long.
+
+**Syllables.** A vowel, with at most one consonant on each side; *p, t, č, k, ʔ, m, n, s, š* and *r* may close a syllable. A final *ʔ* lets go with a whispered echo of its vowel, so that \**nɨčiʔ* "cousin" sounds like *nɨčiʔi*. When the next word begins with a vowel the echo is not heard. Words have one to three syllables. There is no tone.
 
 ### Grammar
 
-**Isolating.** Words never change form. Particles before the verb show aspect: \**ba* (done), \**ko* (going on), \**ri* (will). \**Ming* before the verb negates it. Plural is shown, when it matters, by \**tan* before the noun.
+**Isolating.** Words never change form. Particles before the verb show aspect: \**u* (done), \**ru* (going on), \**ki* (will). \**Šɨm* before the verb negates it. Plural is shown, when it matters, by \**ken* before the noun.
 
-**Order.** Subject, verb, object. Prepositions come before their noun: \**fe* (at, in), \**lu* (to), \**dun* (from), \**zo* (with). The possessed comes first and the possessor follows: \**hamo pago* "father's house".
+**Order.** Subject, verb, object. Prepositions come before their noun: \**no* (at, in), \**wər* (to), \**šik* (from), \**čoː* (with). The possessed comes first and the possessor follows: \**šehut ikaːt* "father's house".
 
-**Land demonstratives.** The family's signature is that a demonstrative cannot point at a thing without saying whose land it lies on. Pre-142 had five owners and two distances; the far form adds *-ng*:
+**Land demonstratives.** The family's signature is that a demonstrative cannot point at a thing without saying whose land it lies on. Pre-142 had five owners and two distances; the far form is the near form with its vowel drawn out, as if the voice had to travel:
 
 | On whose land | Near | Far |
 |---|---|---|
-| mine (my household's) | \**hi* | \**hing* |
-| yours (your household's) | \**to* | \**tong* |
-| another household's | \**bu* | \**bung* |
-| no one's: forest, paths, streams | \**sa* | \**sang* |
-| the dead's: graves and fallow fields | \**gy* | \**gyng* |
+| mine (my household's) | \**ni* | \**niː* |
+| yours (your household's) | \**tɨ* | \**tɨː* |
+| another household's | \**ko* | \**koː* |
+| no one's: forest, paths, streams | \**pi* | \**piː* |
+| the dead's: graves and fallow fields | \**ʔo* | \**ʔoː* |
 
-The demonstrative follows the noun: \**kalong hi* "this gourd (on my land)", \**poro gyng* "those beans over there (on the dead's land)". What counts is the ground the thing stands on, not who owns the thing: a neighbour's goat in one's own field is \**hi*.
+The demonstrative follows the noun: \**pamsa ni* "this gourd (on my land)", \**ʔiroː ʔoː* "those beans over there (on the dead's land)". What counts is the ground the thing stands on, not who owns the thing: a neighbour's goat in one's own field is \**ni*.
 
-**The dead's land.** Fields were farmed for a few years and then left to the forest. In the speakers' belief a fallow field went back to the dead of the household that cleared it, who farmed it unseen until the trees grew tall. Nothing on \**gy* land may be taken, and a field is cleared again only after the household has "asked it back" from its dead.
+**The dead's land.** Fields were farmed for a few years and then left to the forest. In the speakers' belief a fallow field went back to the dead of the household that cleared it, who farmed it unseen until the trees grew tall. Nothing on \**ʔo* land may be taken, and a field is cleared again only after the household has "asked it back" from its dead.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Nisa ko han dumi hi.* | woman ONGOING eat tuber MINE.NEAR | The woman is eating a tuber from here, my land. (Said by a host, it means she is a guest.) |
-| \**Baro ba sy poro fe gula bu.* | man DONE plant bean in field ANOTHER.NEAR | The man planted beans in this field here, someone else's. (A complaint.) |
-| \**Ming kong kalong gyng!* | NOT take gourd DEAD.FAR | Don't take those gourds over there: they are on the dead's land! |
+| \**Ras ru šeːsʔo neːwoːk ni.* | woman ONGOING eat tuber MINE.NEAR | The woman is eating a tuber from here, my land. (Said by a host, it means she is a guest.) |
+| \**Koku u šušum ʔiroː no əpru ko.* | man DONE plant bean in field ANOTHER.NEAR | The man planted beans in this field here, someone else's. (A complaint.) |
+| \**Šɨm tər pamsa ʔoː!* | NOT take gourd DEAD.FAR | Don't take those gourds over there: they are on the dead's land! |
 
 ### Speech and use
 
-- **Speaking of your land as mine.** A guest speaks of the host's things with \**to* ("yours") throughout the visit. A host may answer by calling them \**hi* ("mine") to the guest's face, which is the highest courtesy: it offers them. A guest who calls the host's things \**hi* unprompted is laying claim, and the words are remembered.
-- **Boundary talk.** Two men at a stone each calling the same tree \**hi* is the classic beginning of a feud; the classic ending is both calling it \**sa*, "no one's".
-- **Asking back.** Before a fallow field is cleared again, the eldest of the household goes to it and addresses the dead with \**gy*, asking leave to say \**hi*. After that day, saying \**gy* of the field is bad luck.
-- **Kin** are of the Eskimo type: the parents and siblings have their own words, but all uncles are \**tiro*, all aunts \**ruca* and all cousins \**lingo*, the circle of the household set apart from all other kin.
+- **Speaking of your land as mine.** A guest speaks of the host's things with \**tɨ* ("yours") throughout the visit. A host may answer by calling them \**ni* ("mine") to the guest's face, which is the highest courtesy: it offers them. A guest who calls the host's things \**ni* unprompted is laying claim, and the words are remembered.
+- **Length as distance.** The vowel of the far form can be stretched well beyond its proper length for a thing a long way off, so that \**niː* said over a whole breath is a boast of how much land one has.
+- **Boundary talk.** Two men at a stone each calling the same tree \**ni* is the classic beginning of a feud; the classic ending is both calling it \**pi*, "no one's".
+- **Asking back.** Before a fallow field is cleared again, the eldest of the household goes to it and addresses the dead with \**ʔo*, asking leave to say \**ni*. After that day, saying \**ʔo* of the field is bad luck.
+- **Kin** are of the Eskimo type: the parents and siblings have their own words, but all uncles are \**kɨmu*, all aunts \**ʔnoša* and all cousins \**nɨčiʔ*, the circle of the household set apart from all other kin.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**tumo* | person | |
-| \**baro* | man | |
-| \**nisa* | woman | |
-| \**kipy* | child | |
-| \**pago* | father | |
-| \**eza* | mother | |
-| \**tiro* | uncle | Either side |
-| \**ruca* | aunt | Either side |
-| \**lingo* | cousin | Any cousin |
-| \**kofa* | household | The unit that owns land |
-| \**zymu* | the dead | Collective |
-| \**gula* | field | |
-| \**teng* | boundary stone | |
-| \**sungo* | forest | |
-| \**poro* | bean | |
-| \**kalong* | gourd | |
-| \**dumi* | tuber | |
-| \**faring* | seed-grass | |
-| \**hamo* | house | |
-| \**jura* | fire | |
-| \**osy* | water | |
-| \**biring* | rain | |
-| \**tany* | sun | |
-| \**muro* | the great moon; a month | |
-| \**zymuza* | the small moon | |
-| \**ramo* | hand; five | |
-| \**fa* | go | |
-| \**han* | eat | |
-| \**pe* | give | |
-| \**kong* | take | |
-| \**sy* | plant | |
-| \**mung* | die | |
-| \**ti*, \**gora*, \**sing* | one, two, three | |
+| \**šɨpɨm* | person | |
+| \**koku* | man | |
+| \**ras* | woman | |
+| \**šeʔmiːs* | child | |
+| \**ikaːt* | father | |
+| \**pusʔoːm* | mother | |
+| \**kɨmu* | uncle | Either side |
+| \**ʔnoša* | aunt | Either side |
+| \**nɨčiʔ* | cousin | Any cousin |
+| \**šaː* | household | The unit that owns land |
+| \**wo* | the dead | Collective |
+| \**əpru* | field | |
+| \**ʔišaːpsi* | boundary stone | |
+| \**ʔiːrrap* | forest | |
+| \**ʔiroː* | bean | |
+| \**pamsa* | gourd | |
+| \**neːwoːk* | tuber | |
+| \**čušot* | seed-grass | |
+| \**šehut* | house | |
+| \**ʔmanut* | fire | |
+| \**namuš* | water | |
+| \**raːšsɨː* | rain | |
+| \**ʔnatuč* | sun | |
+| \**yusaː* | the great moon; a month | |
+| \**yusaː wo* | the small moon | "Moon of the dead" |
+| \**uːʔnə* | hand; five | |
+| \**sɨʔ* | go | |
+| \**šeːsʔo* | eat | |
+| \**ʔe* | give | |
+| \**tər* | take | |
+| \**šušum* | plant | |
+| \**čiː* | die | |
+| \**kar*, \**ʔmanši*, \**yuː* | one, two, three | |
 
 **Loans.** None can be traced in Pre-142; the modern loans are given under *Today*.
 
 ### Today
 
-The language is spoken by about 106,600 people around 23°S 44°W, in the same wet hill forest, where most still farm. It has three dialects: an upper one on the high ridges, which keeps the dead's demonstratives \**gy* and \**gyng* in everyday use; a lower one in the valleys, which has merged them with "no one's"; and the speech of the market villages, which has lost the "another household's" pair and says only "mine", "yours" and "not ours". Nearly everyone also speaks a language of [[langfam-468s-0306w|Family 20]], which holds most of its borders, and many speak one of [[langfam-036s-0454w|Family 37]]. Loans include *tek* "sheep" from Family 20's \**ttek* and *guz* "dog" from Family 37's \**gʷəz*. The language is secure in the villages but yields to Family 20 in the market towns, where land is no longer left to the dead.
+The language is spoken by about 106,600 people around 23°S 44°W, in the same wet hill forest, where most still farm. It has three dialects: an upper one on the high ridges, which keeps the dead's demonstratives \**ʔo* and \**ʔoː* in everyday use; a lower one in the valleys, which has merged them with "no one's"; and the speech of the market villages, which has lost the "another household's" pair and says only "mine", "yours" and "not ours". The market villages are also losing long vowels, and there "near" and "far" are now told apart by a pointing hand. Nearly everyone also speaks a language of [[langfam-468s-0306w|Family 20]], which holds most of its borders, and many speak one of [[langfam-036s-0454w|Family 37]]. Loans include *tek* "sheep" from Family 20's \**ttek* and *kus* "dog" from Family 37's \**gʷəz*, whose voiced sounds the language does not have. The language is secure in the villages but yields to Family 20 in the market towns, where land is no longer left to the dead.

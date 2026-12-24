@@ -37,123 +37,128 @@ Family 50 (southwest Ēkudō lowland relics) is one of the old families of human
 
 ## The proto-language
 
-The ancestor of the family was spoken 9,000 years ago or more, on the cool, cloud-wrapped ridges of the southwest Ēkudō relic zone. Like its neighbours, it is known only thinly: its three branches have each borrowed heavily, and many roots survive in one branch only. What can be rebuilt with confidence is its unusual sound pattern, in which consonants change their strength with the shape of the syllable, and the grammar of giving that grew out of it. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+The ancestor of the family was spoken 9,000 years ago or more, on the cool, cloud-wrapped ridges of the southwest Ēkudō relic zone. Like its neighbours, it is known only thinly: its three branches have each borrowed heavily, and many roots survive in one branch only. What can be rebuilt with confidence is its unusual sound pattern, in which consonants change their strength with their place in the syllable and vowels move between front and back, and the grammar of giving that grew out of it. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 11°S 79°E |
 | Homeland | cool subtropical and temperate rainforest on ridges around 1,400 m, in almost daily cloud; gardens of tubers and beans on cleared slopes, nut trees, and pigs kept as wealth |
-| Typology | fusional; consonant gradation and vowel ablaut; marked nominative (the subject is marked, the object is bare); subject–verb–object |
+| Typology | fusional; consonant gradation, vowel ablaut and vowel harmony in endings; no tone; marked nominative (the subject is marked, the object is bare); subject–verb–object |
 | Signature | exchange grades: every verb of giving, sending, lending or feeding says whether the gift opens a debt, closes one, or is free |
 | Neighbours then | the ancestors of the other relic families of the zone: [[langfam-127s-0792e|Family 48]] to the south, [[langfam-125s-0821e|Family 55]] on the ridges to the east, [[langfam-096s-0769e|Family 109]] to the north and [[langfam-133s-0762e|Family 59]] in the lowlands to the southwest |
 
 ### Sounds
 
-**Consonants.** About twenty-two. The family's look comes from its doubled letters and its digraphs: *dh* is the *th* of English *this*, *gh* a soft, voiced *h*-like sound made at the back of the mouth (/ɣ/), *lh* a voiceless *l* (/ɬ/), *sy* the *sh* of *ship*, *ny* /ɲ/ and *ng* the *ng* of *sing*.
+**Consonants.** Fifteen, and only three of them are stops. The rest of the work is done by fricatives, which come in voiceless and voiced pairs at three places in the mouth. *x* is the *ch* of *loch* and *ɣ* its voiced partner, a soft sound close to a gargled *g*. There are no plain *b d g* and no *h*.
 
-| | Labial | Dental, alveolar | Palatal | Velar | Glottal |
-|---|---|---|---|---|---|
-| Long stop (strong grade) | \**pp* | \**tt* | | \**kk* | |
-| Stop | \**p* | \**t* | | \**k* | |
-| Voiced fricative | \**v* | \**dh* | | \**gh* | |
-| Fricative | | \**s* | \**sy* | | \**h* |
-| Nasal | \**m* | \**n* | \**ny* | \**ng* | |
-| Lateral | | \**l*, \**lh* | | | |
-| Trill | | \**r* | | | |
-| Glide | \**w* | | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar |
+|---|---|---|---|---|
+| Stop | \**p* | \**t* | | \**k* |
+| Voiceless fricative | \**f* | \**s* | | \**x* |
+| Voiced fricative | \**v* | \**z* | | \**ɣ* |
+| Nasal | \**m* | \**n* | | |
+| Liquid | | \**l*, \**r* | | |
+| Glide | \**w* | | \**y* | |
 
-**Vowels.** Five, *a e i o u*, each short or long. Long vowels are written double: \**hoota* "house", \**kiinyo* "bean".
+**Vowels.** Eight, all short. They make a neat square of front and back, round and unround, high and low, as in Turkish. *ü* and *ö* are *i* and *e* said with rounded lips; *ı*, without a dot, is an *u* said with the lips spread.
 
-**Syllables and stress.** Syllables are (C)V(V)(C). Only *n, l, lh, r* and *s* may close a word, and the only clusters inside a root are doubled consonants (\**olva* "person" is the one exception). Stress falls on the first syllable.
+| | Front, unround | Front, round | Back, unround | Back, round |
+|---|---|---|---|---|
+| High | \**i* | \**ü* | \**ı* | \**u* |
+| Low | \**e* | \**ö* | \**a* | \**o* |
 
-**Gradation.** A stop at the start of a word's last syllable has two grades, strong and weak. It is strong while that syllable is open (ends in a vowel) and weak when an ending closes it:
+**Syllables and stress.** Syllables are (C)V(C), and a stop or fricative may be followed by a liquid or glide in the same syllable: \**xwifa* "woman", \**iplas* "path". Every consonant but *w* may close a syllable. Stress falls on the last syllable of the root and never moves to an ending.
 
-| Strong | *pp* | *tt* | *kk* | *p* | *t* | *k* |
+**Harmony.** The stressed vowel sets the colour of the ending. Every ending has two shapes, one with a front vowel and one with a back vowel, and takes the shape that matches the last vowel of the root: \**riköf-ke* "the man" but \**kwuyof-ka* "the wife's brother", both as subjects. Roots themselves mix front and back vowels freely (\**zaylen* "person"), so harmony was a habit of endings and not of words.
+
+**Gradation.** A voiceless consonant at the end of a root has two grades, strong and weak. It is strong while it closes its syllable, that is, at the end of the word and before an ending that begins with a consonant. It is weak when an ending makes it open the next syllable:
+
+| Strong | *p* | *t* | *k* | *f* | *s* | *x* |
 |---|---|---|---|---|---|---|
-| Weak | *p* | *t* | *k* | *v* | *dh* | *gh* |
+| Weak | *v* | *z* | *ɣ* | *v* | *z* | *ɣ* |
 
-So \**ruppo* "pig" becomes \**rupon* when it is the subject, and \**hoota* "house" becomes \**hoodhal* "at the house". The weak sounds *v, dh, gh* also occur as ordinary sounds in many roots, where they never alternate. Gradation touches only the last syllable and only a stop after a vowel; the first consonant of a word never changes.
+So \**malpot* "pig" becomes \**malpoza* "of the pig", and \**opruf* "house" becomes \**opruva* "of the house". Turkish does something close to this with its *köpek* "dog", *köpeği* "his dog". The six strong sounds fall together into three weak ones, so a weak form does not always show which root it came from. Roots that end in *v, z* or *ɣ* never alternate: \**kyöv* "hand" keeps its *v* everywhere. Gradation touches only the last consonant of the root; the others never change.
 
 ### Nouns
 
-Nouns have two numbers and four cases. The endings fuse case and number: a singular adds a consonant to the stem's final vowel, a plural replaces that vowel. Every ending but the plural bare form closes the last syllable, so gradation runs right through the table.
+Nouns have two numbers and four cases. The endings fuse case and number. Half of them begin with a consonant and leave the root strong, and half are a bare vowel and make it weak, so gradation runs right through the table. A root that ends in a vowel puts *y* before a vowel ending: \**ramöye* "of the mother".
 
-| | \**ruppo* pig | \**hoota* house |
-|---|---|---|
-| Bare (object, naming) | \**ruppo* | \**hoota* |
-| Subject | \**rupon* | \**hoodhan* |
-| Of | \**rupos* | \**hoodhas* |
-| At, to | \**rupol* | \**hoodhal* |
-| Bare plural | \**ruppi* | \**hooti* |
-| Subject plural | \**rupur* | \**hoodhur* |
-| Of, plural | \**rupis* | \**hoodhis* |
-| At, to, plural | \**rupilh* | \**hoodhilh* |
+| | Ending | \**malpot* pig | \**riköf* man |
+|---|---|---|---|
+| Bare (object, naming) | none | \**malpot* | \**riköf* |
+| Subject | \**-ka, -ke* | \**malpotka* | \**riköfke* |
+| Of | \**-a, -e* | \**malpoza* | \**riköve* |
+| At, to | \**-la, -le* | \**malpotla* | \**riköfle* |
+| Bare plural | \**-u, -ü* | \**malpozu* | \**rikövü* |
+| Subject plural | \**-su, -sü* | \**malpotsu* | \**riköfsü* |
+| Of, plural | \**-o, -ö* | \**malpozo* | \**rikövö* |
+| At, to, plural | \**-lu, -lü* | \**malpotlu* | \**riköflü* |
 
-**Marked nominative.** The case system is the reverse of the usual one. The subject of every verb, transitive or not, carries the ending \**-n*; the object stays bare, as does a noun named on its own, a noun used as a predicate ("he is a *brother-in-law*"), and a topic set before the sentence. It probably grew from an old topic construction: the bare form was the thing talked about, the \**-n* form the one who acted on it.
+**Marked nominative.** The case system is the reverse of the usual one. The subject of every verb, transitive or not, carries the ending \**-ka* or \**-ke*; the object stays bare, as does a noun named on its own, a noun used as a predicate ("he is a *brother-in-law*"), and a topic set before the sentence. It probably grew from an old topic construction: the bare form was the thing talked about, the form in \**-ka* the one who acted on it.
 
-The case \**-l* covers both place and recipient: the man to whom a pig is given stands "at" it.
+The case in \**-la* covers both place and recipient: the man to whom a pig is given stands "at" it.
 
-**Counting** is in tens, on the body. The word for "five" is \**ketta*, which also means the whole hand and arm, and "ten" is its plural, \**ketti*, "both arms". Pigs are counted in pairs, \**tusse*, and a debt is reckoned in pairs of pigs.
+**Counting** is in tens, on the body. The word for "five" is \**kyöv*, which also means the whole hand and arm, and "ten" is its plural, \**kyövü*, "both arms". Pigs are counted in pairs, \**netɣet*, and a debt is reckoned in pairs of pigs.
 
 ### Verbs
 
-**Endings.** A verb ends in a fused suffix for its subject's person and number and for aspect. Completed acts take open endings, so the stem keeps its strong grade; ongoing acts take closed endings, which weaken it:
+**Endings.** A verb ends in a fused suffix for its subject's person and number and for aspect. Completed acts take endings that begin with a consonant, so the stem keeps its strong grade; ongoing acts take endings that begin with a vowel, which weaken it:
 
 | | Completed | Ongoing |
 |---|---|---|
-| 1st singular | \**-o* | \**-on* |
-| 2nd singular | \**-e* | \**-es* |
-| 3rd singular | \**-a* | \**-ar* |
-| 1st plural | \**-oyo* | \**-oyon* |
-| 2nd plural | \**-eye* | \**-eyes* |
-| 3rd plural | \**-awa* | \**-awar* |
+| 1st singular | \**-ma, -me* | \**-um, -üm* |
+| 2nd singular | \**-sa, -se* | \**-us, -üs* |
+| 3rd singular | \**-xa, -xe* | \**-ux, -üx* |
+| 1st plural | \**-ya, -ye* | \**-uya, -üye* |
+| 2nd plural | \**-za, -ze* | \**-uza, -üze* |
+| 3rd plural | \**-wa, -we* | \**-uwa, -üwe* |
 
-\**nikk-* "see": \**nikko* "I saw", \**nikon* "I am looking"; \**nikka* "she saw", \**nikar* "she is looking". In the plural the closed syllable is \**-yon, -yes, -war*, which begins with a glide, so the stem keeps its strong grade: \**nikkawar* "they are looking". Every daughter has tidied this irregularity away in a different direction.
+\**lokıt-* "see": \**lokıtma* "I saw", \**lokızum* "I am looking"; \**lokıtxa* "she saw", \**lokızux* "she is looking". Two of the completed endings, \**-ya* and \**-wa*, begin with a glide. A glide can share a syllable with the consonant before it, so the last consonant of the stem slips over into the ending's syllable and turns weak where it ought to be strong: \**lokızwa* "they saw", not \**lokıtwa*. Every daughter has tidied this irregularity away in a different direction.
 
-Before the verb stand two particles: \**ey* "not" and \**ghi* "will, intend". The bare root with \**-i* is the command: \**vori!* "come!".
+Before the verb stand two particles: \**xı* "not" and \**vi* "will, intend". The bare root with \**-ı* or \**-i*, in the weak grade, is the command: \**raxxuzı!* "come!".
 
-**Exchange grades.** The family's signature lies in about forty verbs of transfer: give, send, lend, feed, host, pay, receive, hand over a bride, return a visit. Each has three stems, told apart by the root vowel (ablaut):
+**Exchange grades.** The family's signature lies in about forty verbs of transfer: give, send, lend, feed, host, pay, receive, hand over a bride, return a visit. Each has three stems, told apart by the root vowel (ablaut). The free stem has a back, unround vowel. The opening stem moves it to the front, and the closing stem rounds it:
 
 | Grade | Vowel | Meaning | "give" | "send" | "feed, host" | "receive" |
 |---|---|---|---|---|---|---|
-| Opening | *e* | the gift creates a debt; the receiver must return it | \**seekk-* | \**weett-* | \**mell-* | \**nev-* |
-| Closing | *o* | the gift repays a debt and ends it | \**sookk-* | \**woott-* | \**moll-* | \**nov-* |
-| Free | *a* | no debt is reckoned | \**saakk-* | \**waatt-* | \**mall-* | \**nav-* |
+| Opening | *e* or *i* | the gift creates a debt; the receiver must return it | \**vret-* | \**nek-* | \**mis-* | \**lim-* |
+| Closing | *o* or *u* | the gift repays a debt and ends it | \**vrot-* | \**nok-* | \**mus-* | \**lum-* |
+| Free | *a* or *ı* | no debt is reckoned | \**vrat-* | \**nak-* | \**mıs-* | \**lım-* |
 
-The grades combine with gradation, so "give" has six stems in all: \**seekka* "he gave (opening a debt)", \**seekar* "he is giving (opening)", \**sookka* "he gave back", and so on. There is no neutral way to say "give": a speaker must commit to what the gift does. The same split runs through nouns made from these verbs: \**seekko* "an opening gift", \**sookko* "a return", \**saakko* "a free gift".
+The grades combine with gradation, so "give" has six stems in all: \**vretxe* "he gave (opening a debt)", \**vrezüx* "he is giving (opening)", \**vrotxa* "he gave back", \**vrozux* "he is giving back", and so on. Harmony carries the opening grade on into the ending, so an opening gift is heard twice, once in the root and once after it. There is no neutral way to say "give": a speaker must commit to what the gift does. The same split runs through nouns made from these verbs with \**-fa, -fe*: \**vretfe* "an opening gift", \**vrotfa* "a return", \**vratfa* "a free gift".
 
-The grades reach beyond the living. Parents give to children in the free grade, and grown children feed old parents in the closing grade: life was the opening gift. Offerings to the dead (\**menno*) are always closing gifts; to "open" one would put the dead in one's debt, and a dead person with a debt to collect does not rest. Theft is "receiving in the free grade" from someone who is not kin, and a curse can be laid by giving in the opening grade to someone who can never repay.
+The grades reach beyond the living. Parents give to children in the free grade, and grown children feed old parents in the closing grade: life was the opening gift. Offerings to the dead (\**mölya*) are always closing gifts; to "open" one would put the dead in one's debt, and a dead person with a debt to collect does not rest. Theft is "receiving in the free grade" from someone who is not kin, and a curse can be laid by giving in the opening grade to someone who can never repay.
 
 ### Pronouns
 
-The verb's endings carry the subject, so free pronouns are used for emphasis and as objects. They take the case endings like nouns (\**miin* "I", subject; \**yeel* "to you"). The first person plural distinguishes "we including you" from "we without you".
+The verb's endings carry the subject, so free pronouns are used for emphasis and as objects. They take the case endings like nouns (\**müke* "I", subject; \**zala* "to you"). The first person plural distinguishes "we including you" from "we without you": \**müza* "you and I" is simply \**mü* and \**za* said together.
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**mii* | \**miri* (not you), \**miye* (you and I) |
-| 2nd | \**yee* | \**yeri* |
-| 3rd | \**lho* | \**lhori* |
+| 1st | \**mü* | \**müli* (not you), \**müza* (you and I) |
+| 2nd | \**za* | \**zali* |
+| 3rd | \**yo* | \**yoli* |
 
 ### Word order
 
-Subject, verb, object, then the recipient or place in \**-l*. A possessor follows what it owns (\**hoota vaaros* "the man's house"), adjectives follow nouns, and relative clauses follow nouns, introduced by \**ra*. A few prepositions add to the cases: \**ana* "towards", \**ulu* "under", \**pesi* "beside". Space is reckoned by the ridge: \**naaghil* "ridgewards, up", \**looval* "riverwards, down", and by the cloud, which on most days lay on one side of the ridge and not the other: \**ghuumal* "on the cloud side".
+Subject, verb, object, then the recipient or place in \**-la*. A possessor follows what it owns (\**opruf riköve* "the man's house"), adjectives follow nouns, and relative clauses follow nouns, introduced by \**so*. A few prepositions add to the cases: \**was* "towards", \**zu* "under", \**wiy* "beside". Space is reckoned by the ridge: \**nezüxle* "ridgewards, up", \**volöɣle* "riverwards, down", and by the cloud, which on most days lay on one side of the ridge and not the other: \**norexle* "on the cloud side".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Vaaron seekka ruppo natol.* | man-SUBJ give.OPEN-3SG.PF pig wife's.brother-TO | The man gave a pig to his wife's brother (and so put him in his debt). |
-| \**Naton sookka ruppi vaarol.* | wife's.brother-SUBJ give.CLOSE-3SG.PF pig.PL man-TO | The wife's brother gave pigs back to the man (and the debt was closed). |
-| \**Miin saakko ommo nanyal.* | 1SG-SUBJ give.FREE-1SG.PF tuber mother-TO | I gave my mother a tuber (freely). |
-| \**Poghin nikar ruppo.* | child-SUBJ see-3SG.IPF pig | The child is looking at the pig. (\**poki* "child", \**nikk-* "see": both in the weak grade.) |
+| \**Riköfke vretxe malpot kwuyofla.* | man-SUBJ give.OPEN-3SG.PF pig wife's.brother-TO | The man gave a pig to his wife's brother (and so put him in his debt). |
+| \**Kwuyofka vrotxa malpozu riköfle.* | wife's.brother-SUBJ give.CLOSE-3SG.PF pig.PL man-TO | The wife's brother gave pigs back to the man (and the debt was closed). |
+| \**Müke vratma prat ramöle.* | 1SG-SUBJ give.FREE-1SG.PF tuber mother-TO | I gave my mother a tuber (freely). |
+| \**Pıvinke lokızux malpot.* | child-SUBJ see-3SG.IPF pig | The child is looking at the pig. (\**lokıt-* "see" is in the weak grade.) |
 
 ### Speech and use
 
-- **The greeting is an exchange.** A visitor to a hamlet stops at its fence and the meeting runs through a fixed set of turns, each in its proper grade. The visitor opens: \**Weetto ghena yeel* "I send you the path". The host closes it: \**Wootto ghena* "I send the path back". The visitor asks after the host's pigs and gardens; the host asks whether the visitor's dead are fed; the visitor holds out a token, a feather or a leaf, with the opening grade, and the host takes it with the closing \**nov-*. Only then do both switch to the free grade, which means the visitor is "inside the fence". Leaving reverses the turns. To skip a turn is to arrive as an enemy; to answer an opening with another opening is a challenge to a contest of gifts.
-- **Keeping count aloud.** Exchange partners (\**ponno*) are expected to keep count, and the grades let everyone listening keep it too.
+- **The greeting is an exchange.** A visitor to a hamlet stops at its fence and the meeting runs through a fixed set of turns, each in its proper grade. The visitor opens: \**Nekme iplas zala* "I send you the path". The host closes it: \**Nokma iplas* "I send the path back". The visitor asks after the host's pigs and gardens; the host asks whether the visitor's dead are fed; the visitor holds out a token, a feather or a leaf, with the opening grade, and the host takes it with the closing \**lum-*. Only then do both switch to the free grade, which means the visitor is "inside the fence". Leaving reverses the turns. To skip a turn is to arrive as an enemy; to answer an opening with another opening is a challenge to a contest of gifts.
+- **Keeping count aloud.** Exchange partners (\**ra*) are expected to keep count, and the grades let everyone listening keep it too.
 - **Kin within the house** speak in the free grade. Using the opening grade to one's own brother is a way of saying that the brotherhood is over.
-- **Kinship** is of the *Sudanese* type, the most descriptive kind: father's brother (\**olle*), mother's brother (\**kaagho*), father's sister (\**pemme*) and mother's sister (\**yuuti*) each have a term of their own, and cousins are described ("father's brother's child") rather than named. The mother's brother and the wife's brother are the men to whom a man owes his first and his largest gifts.
-- **Colours.** Six terms: \**nokko* (black, dark), \**sele* (white), \**reya* (red, also "blood"), \**ivva* (yellow), \**ghuumi* (grey and blue, "mist-coloured") and \**ommi* (the bright green of young tuber leaves). A green that is not young growth is called \**ghuumi*.
+- **Kinship** is of the *Sudanese* type, the most descriptive kind: father's brother (\**lıl*), mother's brother (\**ɣüzyi*), father's sister (\**yuskam*) and mother's sister (\**zayus*) each have a term of their own, and cousins are described ("father's brother's child") rather than named. The mother's brother and the wife's brother are the men to whom a man owes his first and his largest gifts.
+- **Colours.** Six terms: \**vüliz* (black, dark), \**ülus* (white), \**kükiz* (red, also "blood"), \**xurıɣ* (yellow), \**noreɣwi* (grey and blue, "mist-coloured") and \**vüt* (the bright green of young tuber leaves). A green that is not young growth is called \**noreɣwi*.
 
 ### Vocabulary
 
@@ -161,75 +166,75 @@ The vocabulary is that of cloud-forest gardeners: tubers, beans, nut trees, pigs
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**olva* | person | |
-| \**vaaro* | man | |
-| \**nehe* | woman | |
-| \**poki* | child | Weak grade \**pogh-* |
-| \**dhaye* | father | |
-| \**nanya* | mother | |
-| \**olle* | father's brother | |
-| \**kaagho* | mother's brother | |
-| \**sire* | sibling | |
-| \**natto* | wife's brother | The chief exchange partner |
-| \**halle* | spouse | |
-| \**ponno* | exchange partner | One with whom a debt is open |
-| \**menno* | the dead, the forebears | Fed in the closing grade |
-| \**hasye* | breath; soul | |
-| \**ghuumari* | mist spirit | Takes the lost |
-| \**kullo* | head | |
-| \**ilho* | eye | |
-| \**pewe* | ear | |
-| \**aru* | mouth | |
-| \**ketta* | hand and arm; five | One word for the whole limb |
-| \**raappa* | leg | |
-| \**tavo* | foot | |
-| \**hilla* | heart | |
-| \**kotto* | bone | |
-| \**reya* | blood; red | |
-| \**weyo* | water | |
-| \**lado* | rain | |
-| \**ghuuma* | mist, cloud | |
-| \**loova* | river | Also "down" |
-| \**haalle* | stone | |
-| \**naaghi* | ridge | Also "up" |
-| \**satto* | forest | |
-| \**pule* | tree | |
-| \**takke* | fire | |
-| \**riina* | sun | |
-| \**maadho* | the great moon; a month | |
-| \**heta* | the small moon | |
-| \**pena* | day | |
-| \**ghoyo* | night | |
-| \**raado* | garden | |
-| \**ommo* | tuber | The staple |
-| \**kiinyo* | bean | |
-| \**haatto* | nut tree; its nut | |
-| \**ranne* | fence | |
-| \**ruppo* | pig | Counted in pairs |
-| \**tusse* | pair (of pigs) | |
-| \**hoota* | house | |
-| \**ghena* | path | |
-| \**helhi* | feather | A greeting token |
-| \**uuyo* | honey | (?) |
-| \**lagh-* | go | |
-| \**vor-* | come | |
-| \**nikk-* | see | |
-| \**nuur-* | know | |
-| \**mott-* | eat | |
-| \**kaal-* | die | |
-| \**poyy-* | plant | |
-| \**seekk-*, \**sookk-*, \**saakk-* | give (open, close, free) | |
-| \**weett-*, \**woott-*, \**waatt-* | send | |
-| \**mell-*, \**moll-*, \**mall-* | feed, host | |
-| \**nev-*, \**nov-*, \**nav-* | receive | |
-| \**heno*, \**kive*, \**tuure*, \**nunno* | one, two, three, four | |
+| \**zaylen* | person | |
+| \**riköf* | man | |
+| \**xwifa* | woman | |
+| \**pıvin* | child | |
+| \**lüv* | father | |
+| \**ramö* | mother | |
+| \**lıl* | father's brother | |
+| \**ɣüzyi* | mother's brother | |
+| \**zoyen* | sibling | |
+| \**kwuyof* | wife's brother | The chief exchange partner |
+| \**ne* | spouse | |
+| \**ra* | exchange partner | One with whom a debt is open |
+| \**mölya* | the dead, the forebears | Fed in the closing grade |
+| \**tevös* | breath; soul | |
+| \**noreɣör* | mist spirit | From \**norex* "mist"; takes the lost |
+| \**yıtɣum* | head | |
+| \**vawı* | eye | |
+| \**wi* | ear | |
+| \**zü* | mouth | |
+| \**kyöv* | hand and arm; five | One word for the whole limb |
+| \**koy* | leg | |
+| \**niyöɣ* | foot | |
+| \**semö* | heart | |
+| \**yinu* | bone | |
+| \**kükiz* | blood; red | |
+| \**lü* | water | |
+| \**zöfür* | rain | |
+| \**norex* | mist, cloud | |
+| \**volöɣ* | river | Also "down" |
+| \**num* | stone | |
+| \**nezüx* | ridge | Also "up" |
+| \**ɣiɣɣiz* | forest | |
+| \**nan* | tree | |
+| \**ɣıyı* | fire | |
+| \**po* | sun | |
+| \**yamör* | the great moon; a month | |
+| \**ziklul* | the small moon | |
+| \**nimwi* | day | |
+| \**ofir* | night | |
+| \**yüv* | garden | |
+| \**prat* | tuber | The staple |
+| \**viyo* | bean | |
+| \**zıxrö* | nut tree; its nut | |
+| \**wolof* | fence | |
+| \**malpot* | pig | Counted in pairs |
+| \**netɣet* | pair (of pigs) | |
+| \**opruf* | house | |
+| \**iplas* | path | |
+| \**koɣyay* | feather | A greeting token |
+| \**um* | honey | (?) |
+| \**wel-* | go | |
+| \**raxxut-* | come | |
+| \**lokıt-* | see | |
+| \**fıl-* | know | |
+| \**lunes-* | eat | |
+| \**wuv-* | die | |
+| \**züz-* | plant | |
+| \**vret-*, \**vrot-*, \**vrat-* | give (open, close, free) | |
+| \**nek-*, \**nok-*, \**nak-* | send | |
+| \**mis-*, \**mus-*, \**mıs-* | feed, host | |
+| \**lim-*, \**lum-*, \**lım-* | receive | |
+| \**nen*, \**pi*, \**sirıx*, \**peyi* | one, two, three, four | |
 
 **Loans.**
-- **From the proto-era neighbours**, little can be proved. \**uuyo* "honey" may be an old loan from the ancestor of [[langfam-127s-0792e|Family 48]], whose \**ʔũ* lost its glottal stop and its nasality and gained a long vowel; the match is weak.
-- **From [[langfam-461n-0234e|Family 1]]**, whose farmers reached the zone's northern and western edges thousands of years after the proto, branch 50.1 took a layer of farming words, all fitted to gradation: Family 1 \**kʰaš* (grain) became *kaassi* and \**sartʰ* (village) *saatti*. In each, the borrowed final consonant was doubled to fit the native pattern, and *saatti* graded like a native word: *saatin* "the village (subject)".
+- **From the proto-era neighbours**, little can be proved. \**um* "honey" may be an old loan from the ancestor of [[langfam-127s-0792e|Family 48]], whose \**ʔũ* lost its glottal stop and turned its nasality into a closing *m*; the match is weak.
+- **From [[langfam-461n-0234e|Family 1]]**, whose farmers reached the zone's northern and western edges thousands of years after the proto, branch 50.1 took a layer of farming words, all fitted to gradation: Family 1 \**kʰoš* (grain) became *kos* and \**sartʰ* (village) *sarıt*, with an *ı* to break up the final cluster. Both graded like native words: *kozu* "grains", *sarıza* "of the village".
 
 ### In the daughters
 
-- **Branch 50.1** (about 1.4 million speakers, around 12°S 78°E, in subtropical cloud forest near 1,500 m, almost all farmers) is the largest and the one most touched by Family 1. Sub-branch 50.1.1 sits on the homeland ridges and kept all three exchange grades; 50.1.2, lower down towards the tropical forest, merged the opening and free grades in all verbs but "give". Both levelled gradation in nouns, keeping only the strong grade, but kept it in verbs, where it still marks completed against ongoing.
-- **Branch 50.2** (about 1 million, around 12°S 80°E, in temperate rainforest near 1,600 m, all farmers) is the most conservative in sound and the most inventive in giving. It added a fourth grade, made from the old negative \**ey* fused onto the root, for a gift that is refused: *eyseekka* "he gave, and it was sent back unopened".
-- **Branch 50.3** (about 570,000, around 12°S 77°E, in the tropical lowland forest near 900 m, all foragers) went downhill and gave up pig wealth. Among foragers who share every kill, keeping count is shameful, so the free grade became the ordinary way to say "give" and the opening grade survives only as an insult: *seekes* "you are opening", that is, "you are keeping score". It took river words from [[langfam-133s-0762e|Family 59]].
+- **Branch 50.1** (about 1.4 million speakers, around 12°S 78°E, in subtropical cloud forest near 1,500 m, almost all farmers) is the largest and the one most touched by Family 1. Sub-branch 50.1.1 sits on the homeland ridges and kept all three exchange grades; 50.1.2, lower down towards the tropical forest, pulled the front vowels back in closed syllables and so merged the opening and free grades in all verbs but "give". Both levelled gradation in nouns, keeping only the strong grade, but kept it in verbs, where it still marks completed against ongoing.
+- **Branch 50.2** (about 1 million, around 12°S 80°E, in temperate rainforest near 1,600 m, all farmers) is the most conservative in sound and the most inventive in giving. It added a fourth grade, made from the old negative \**xı* fused onto the root, for a gift that is refused: *xıvretxe* "he gave, and it was sent back unopened".
+- **Branch 50.3** (about 570,000, around 12°S 77°E, in the tropical lowland forest near 900 m, all foragers) went downhill and gave up pig wealth. Among foragers who share every kill, keeping count is shameful, so the free grade became the ordinary way to say "give" and the opening grade survives only as an insult: *vrezüs* "you are opening", that is, "you are keeping score". It took river words from [[langfam-133s-0762e|Family 59]].

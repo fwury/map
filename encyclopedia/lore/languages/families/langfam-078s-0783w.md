@@ -255,7 +255,7 @@ The vocabulary is that of foragers and early gardeners in hill forest. It has wo
 
 ### In the daughters
 
-- **Branch 26.1** (about 5.9 million speakers, around 6°S 79°W, in the homeland hills) keeps incorporation, the ergative and the wearing-away aspect, which it has extended to illness and old age.
+- **Branch 26.1** (about 5.9 million speakers, around 6°S 79°W, in the homeland hills) keeps incorporation, the ergative and the wearing-away aspect, which it has extended to illness and old age. It lost its old final consonants, and has a pitch accent and a series of tense stops in their place.
 - **Branch 26.2** (about 2 million, around 8°N 89°W, far to the north beside Family 8) lost much of its incorporation under contact with the isolating languages of Family 8, and its nouns now stand free. The wearing-away suffix became a remote past: "long ago" is "worn away".
 - **Branches 26.3–26.6** (together about 3 million, around 0–9°N and 69–78°W) turned the lateral affricates into *k* and *k'*, a change also known on Earth, and lost the voiceless *lh*.
 - **Branches 26.7–26.9** (together about 700,000, around 28–32°N, in temperate forest) are the only ones with snow. They called it "rain that wears away", from \**tlotlo* and \**-tl'ay*.
@@ -267,7 +267,7 @@ Family 26 is at least 9,000 years old, and its speakers are [[nukhkhe]], whose g
 Branch forms quoted below are those of each branch's own proto-language (Proto-26.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise. The branch protos are much younger than the family: about 3,000 to 3,500 years old, set off from it by five thousand years of unrecorded change.
 
 **Subgrouping.** Four groups can be told apart, and one branch stands alone:
-- **Homeland** (26.1) stayed in the hills of the first home. It keeps the incorporation, the ejectives and the lateral affricates.
+- **Homeland** (26.1) stayed in the hills of the first home. It keeps the incorporation, the ejectives and the lateral affricates, and alone has tense stops.
 - **Eastern** (26.3, 26.4, 26.5, 26.6) went east into rainforest and dry forest. All of them turned *tl* and *tl'* into *k* and *k'* and lost the voiceless *lh*.
 - **Northwestern** (26.2, 26.10, 26.12) went north beside the farmers of Family 8. All of them turned their ejectives into high tone, and all have lost most of the incorporation.
 - **Savanna** (26.11, 26.13, 26.14) lives on the dry grasslands between. They share a new plural, made by doubling the first syllable, from \**hoholo* (many).
@@ -292,7 +292,7 @@ The higher branching is uncertain. At this depth the groups can be shown, but no
 
 ### Comparing the branches
 
-An apostrophe marks an ejective. In 26.2 an acute accent marks high tone; other syllables are low.
+An apostrophe marks an ejective. In 26.1 a doubled stop is tense, an acute accent marks a high pitch and a circumflex a falling one. In 26.2 an acute accent marks high tone; other syllables are low.
 
 | Proto | 26.1 | 26.2 | Meaning |
 |---|---|---|---|
@@ -307,16 +307,16 @@ An apostrophe marks an ejective. In 26.2 an acute accent marks high tone; other 
 | \**kʷito* | kʷid | kpitə | foot |
 | \**lhemo* | lhem | lemə | blood |
 | \**meʔa* | meʔ | mee | water |
-| \**tlotlo* | tlutl | lolə | rain |
+| \**tlotlo* | ttlu | lolə | rain |
 | \**tl'eka* | tl'eg | léka | stone |
 | \**tsoma* | tsum | tsoma | fire |
 | \**naxo* | nax | nahə | sun |
 | \**ts'ili* | ts'il | tsíli | star |
 | \**k'olo* | k'ul | kólə | pot |
 | \**t'ape* | t'ab | tápə | house |
-| \**xʷen* | wen | fe | know |
-| \**kʷ'ip* | kʷ'ip | kpí | take |
-| \**tlix* | tlix | li | break |
+| \**xʷen* | wé | fe | know |
+| \**kʷ'ip* | kʷ'í | kpí | take |
+| \**tlix* | tlî | li | break |
 | \**holi* | hul | holi | die |
 | \**k'ese* | k'es | késə | two |
 
@@ -324,50 +324,57 @@ An apostrophe marks an ejective. In 26.2 an acute accent marks high tone; other 
 
 | Proto | 26.1 | 26.2 |
 |---|---|---|
-| \**p*, \**t*, \**k*, \**kʷ* | b, d, g, gʷ between vowels; else kept | p, t, k, kp |
+| \**p*, \**t*, \**k*, \**kʷ* | b, d, g, gʷ between vowels; tense *pp, tt, kk, kkʷ* after a lost consonant; else kept | p, t, k, kp |
 | ejectives \**t'*, \**k'*, \**ts'*, \**tl'*, \**kʷ'* | kept | t, k, ts, l, kp, with high tone on the next vowel |
-| \**tl* | tl | l |
+| \**tl* | tl; tense *ttl* before another *tl* | l |
 | \**lh* | lh | l |
 | \**x* | x | h |
 | \**xʷ* | w | f |
 | \**o* | u | o; ə at the end |
 | \**e* | e | e; ə at the end |
 | final vowel after one consonant | ∅ | kept |
-| final consonant | kept | ∅ |
+| final fricative of a word or root | ∅, with a falling pitch | ∅ |
+| final stop or nasal of a word or root | ∅, with a high pitch | ∅ |
 | \**VʔV* | Vʔ (final vowel lost) | long vowel |
 
 ### Branch 26.1
 
 *About 5.9 million speakers today · centred around 6°S 79°W, in the homeland hills · tropical dry forest about 900 m up, with rainforest in the wetter valleys · Proto-26.1 spoken about 3,000 years ago · hill farmers*
 
-Branch 26.1 never left the hills of the first home. It is the largest branch and the most conservative in grammar: it keeps the incorporation, the ergative, and the wearing-away aspect, which it has extended to illness and old age. Its sounds, though, have changed a great deal. It lost the last vowel of most words and made new voiced stops, so it looks quite unlike the long, vowel-final words of the proto.
+Branch 26.1 never left the hills of the first home. It is the largest branch and the most conservative in grammar: it keeps the incorporation, the ergative, and the wearing-away aspect, which it has extended to illness and old age. Its sounds, though, have changed a great deal. It lost the last vowel of most words and the last consonant of the rest, and it now has four kinds of stop (plain, voiced, tense and ejective) and a pitch accent.
 
 **Sound changes** (`26.1.rules`):
 1. *o* became *u*, filling the empty high back place: \**k'olo* (pot) became \**k'ulo*, and then \**k'ul*.
-2. **Voicing.** Plain stops became voiced between vowels; ejectives did not. \**t'ape* (house) became \**t'abe*, \**xoti* (eye) \**xudi*, \**kʷito* (foot) \**kʷidu*. The family had had no voiced stops before.
-3. **Apocope.** A final vowel after a single consonant was lost, since the stress always stood on the syllable before it. \**tlehi* (person) became \**tleh*, \**t'abe* \**t'ab*, \**xudi* \**xud*. The rule also cut the last vowel of an ending after a vowel: the ergative \**-k'e* became *-k'*, the done \**-ki* became *-k*, the polite \**-he* became *-h*. After a consonant they kept their vowel.
-4. The rounded fricative *xʷ* became *w*: \**xʷen* (know) became \**wen*.
+2. **Tense stops.** A vowel between two like plain stops at the start of a word was lost, and the two stops became one long, tense stop, held tightly and released without breath: \**tlotlo* (rain) became \**ttlu*. The possessive prefix \**ʔi-* lost its vowel before a plain stop, and the *ʔ* tensed the stop: \**ʔi-tsaki* "her bone" became \**ttsag*. Tense stops are written double. Chuukese, on Earth, also begins words with long consonants that go back to a doubled first syllable, and Korean has a tense series of its own.
+3. **Voicing.** Plain stops became voiced between vowels; ejectives did not. \**t'ape* (house) became \**t'abe*, \**xoti* (eye) \**xudi*, \**kʷito* (foot) \**kʷidu*. The family had had no voiced stops before.
+4. **Lost codas and pitch accent.** The old final consonants, at the end of a word or of a root before an ending, were lost, except *w* and *y*. The vowel before them kept a trace in its pitch. After a lost fricative it falls: \**mox* (dark) became \**mû*, \**t'elh* (pale) \**t'ê*. After a lost stop or nasal it is high: \**t'ek* (cut) became \**t'é*, \**nem* (sleep) \**né*. A plain stop that came next was tensed: \**tlix-ki* (broke) became \**tlî-kki*. A word keeps only its last accent, so it has one accented syllable or none.
+5. **Apocope.** A final vowel after a single consonant was lost, since the stress always stood on the syllable before it. \**tlehi* (person) became \**tleh*, \**t'abe* \**t'ab*, \**xudi* \**xud*. The rule also cut the last vowel of an ending after a vowel: the ergative \**-k'e* became *-k'*, the done \**-ki* became *-k*, the polite \**-he* became *-h*. After a tense stop or a glide they kept their vowel. The consonants that rule 5 left at the ends of words are new ones, and they do not affect pitch.
+6. The rounded fricative *xʷ* became *w*: \**xʷen* (know) became \**wé*.
 
 **Grammar.**
-- **Free and bound stems.** Rule 3 took the last vowel only at the end of a word. Inside a verb, or before an ending, a noun kept it. So most nouns now have two stems, a short free one and a longer bound one: \**t'ab* "house", but \**t'abe-k'* "house (ergative)" and \**tsi-t'abe-yesa-k* "I did house-building". Learners must learn both, and the bound stem is how scholars recover the old vowels.
-- **Endings with two shapes.** For the same reason the endings have a short form after a vowel and a full one after a consonant: \**yesa-k* "made" but \**tlix-ki* "broke".
+- **Free and bound stems.** Rule 5 took the last vowel only at the end of a word. Inside a verb, or before an ending, a noun kept it. So most nouns now have two stems, a short free one and a longer bound one: \**t'ab* "house", but \**t'abe-k'* "house (ergative)" and \**tsi-t'abe-yesa-k* "I did house-building". Learners must learn both, and the bound stem is how scholars recover the old vowels.
+- **Endings with two shapes.** The done ending is \**-k* after an old vowel, \**-ki* after a glide, and \**-kki* after a root that has lost its last consonant: \**yesa-k* "made", \**huli-tl'ay-ki* "has worn away", \**tlî-kki* "broke". The tense *kk* is all that is left of the lost consonants, and every verb with an accented root takes it.
+- **Possession by tensing.** Since the possessive \**ʔi-* melted into a following plain stop, "his, her, its" is now shown by the first consonant of many nouns: \**pil* "hand", \**ppil* "her hand"; \**kʷid* "foot", \**kkʷid* "his foot"; \**tsab* "wall", \**ttsab* "its wall". Before other sounds the prefix stayed: \**ʔi-leb* "her mouth", \**ʔi-t'ab* "her shelter".
+- **Noun and verb told apart by pitch.** Many nouns were once a verb root with a vowel added. The noun lost that vowel and the verb its last consonant, so the pairs now differ in both: \**t'an* "ear", \**t'á* "hear"; \**xud* "eye", \**xú* "see"; \**tus* "food", \**tû* "eat"; \**tsum* "fire", \**tsú* "burn".
 - **Wearing away, extended.** \**-tl'ay* now covers illness and age. "To grow old" is \**tsaw-tl'ay*, "to live wearing away", and a failing body part is incorporated into \**husa* (lie): \**tsi-xudi-husa-tl'ay*, "my eyes are failing" ("I eye-lie wearing away"). A sick person is never said to be "ill" with a plain verb; that would sound as if the illness had snapped them.
 - Incorporation, the ergative and the verb-final order are unchanged.
 
 | Proto-26.1 | Gloss | Translation |
 |---|---|---|
-| \**Selu-k' k'ul tlix-ki.* | sibling-ERG pot break-DONE | The brother (or sister) broke the pot. |
+| \**Selu-k' k'ul tlî-kki.* | sibling-ERG pot break-DONE | The brother (or sister) broke the pot. |
 | \**Lhas tsaw-tl'ay.* | grandparent live-WEAR | Grandmother is growing old. |
+| \**K'u-pe-wé-kki.* | 1SG.ERG-2SG.ABS-know-DONE | I knew you. |
 
 **New words.**
 - **Farming.** As the branch took up field crops, it borrowed from the early farmers of [[langfam-009s-1129w|Family 2]] who reached the eastern foot of the hills, in forms close to Proto-2.1: \**nam* (grain) from *nama-wo*, \**kab* (field) from *gaɓa-ɗɛ*, \**tsem* (hoe) from *jɛ̄mbe-ɗɛ*. The endings were dropped, as 26.1 drops its own final vowels.
-- **Numbers.** The tally words became numerals. Four is \**k'es-k'es* (two two), five \**pil* (hand), and ten \**tsex-pil*, "a notched hand", the mark cut on a tally stick for every ten.
+- **Numbers.** The tally words became numerals. Four is \**k'es-k'es* (two two), five \**pil* (hand), and ten \**tsêppil*, "a notched hand" (\**tsê*, a notch), the mark cut on a tally stick for every ten.
+- **Tell.** \**Lep* (say) and \**letl* (tell) both became \**lé*. "Tell" is now \**letla-lé*, "story-say", with the noun incorporated.
 - **Illness words** built on \**-tl'ay*: \**lhemu-tl'ay* (fever, "the blood is wearing away"), \**hewe-tl'ay* (a cough that lingers).
 
 **Speech and use.**
 - The year of mourning is kept: the dead "are wearing away" (\**huli-tl'ay*, with the bound stem) for a year, then "have worn away", and the name is free.
 - Old people are spoken of only with the wearing-away aspect. To say that a grandparent "is old" with a plain verb is to say they are already gone.
-- Debts are still kept on tally sticks, and breaking the stick ends them: \**tsex tlix-ki*.
+- Debts are still kept on tally sticks, and breaking the stick ends them: \**tsex tlî-kki*.
 
 **Words.**
 
@@ -386,7 +393,7 @@ Branch 26.1 never left the hills of the first home. It is the largest branch and
 | \**kʷito* | \**kʷid* | foot |
 | \**tsaki* | \**tsag* | bone |
 | \**meʔa* | \**meʔ* | water |
-| \**tlotlo* | \**tlutl* | rain; the wet season |
+| \**tlotlo* | \**ttlu* | rain; the wet season |
 | \**tl'eka* | \**tl'eg* | stone |
 | \**tl'aya* | \**tl'ay* | grit, fine dust |
 | \**tsapo* | \**tsab* | daub wall |
@@ -396,7 +403,7 @@ Branch 26.1 never left the hills of the first home. It is the largest branch and
 | \**kopa* | \**kub* | gourd |
 | \**t'eke* | \**t'eg* | stone blade |
 | \**t'ape* | \**t'ab* (bound \**t'abe-*) | shelter, house |
-| \**xʷen* | \**wen* | know, remember |
+| \**xʷen* | \**wé* | know, remember |
 | \**hoholo* | \**huhul* | many |
 
 ### Branch 26.2

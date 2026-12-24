@@ -151,7 +151,7 @@ Subject, object, verb. Postpositions follow their noun, possessors come first, a
 - **The crooked voice.** A chain whose tones do not meet the final verb ("went-PAST ... will-eat-FUTURE") is the mark of a liar, or of someone through whom a ghost is speaking. Such a speaker is said to have \**ha kwq puz* "a two-skied mouth". Storytellers break the chain on purpose at the moment a ghost enters a tale.
 - **No commands to elders.** The high command tone is never used to an elder, an in-law or a guest. They are asked with the future and a question: \**du ku vec-laq oq?* "will (you) be bringing water?"
 - **Greeting.** The usual greeting is a question about direction, \**Heq ve poq-la oq?* (what at go-PRES Q) "Where are you going?", and the polite answer is vague: \**Liz ve* "To the forest". To name the true goal draws the attention of ghosts to it.
-- **Names by melody.** A child's name is first given as a tune of tones, hummed by the grandmother, before it is given words. Close kin can call each other by humming the tune alone.
+- **The open chain.** A proposal is made as a chain with its end left off: \**Tic liz ve poq-neq buz vaxle-neq...* "we go to the forest, hunt a pig, and...", with the medial verbs already in the high future tone. The listener agrees by supplying the final verb in the same tone, \**dax-laq* "will eat". To refuse, they close it in the extra low tone of the past, \**dax-lax*, as if the whole thing were over long ago. Hunts, exchanges and marriages are settled in this way, and an agreement counts only if two voices made the chain.
 
 ### Vocabulary
 

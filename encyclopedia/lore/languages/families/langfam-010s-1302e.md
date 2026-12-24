@@ -35,51 +35,55 @@ This language has no known relatives. Its ancestor, here called Pre-135, cannot 
 |---|---|
 | Spoken | at least 3,000 years ago, in the same ridges around 1°S 130°E; the line itself is 9,000 years old or more |
 | Homeland | cool, very wet montane forest at about 1,800 m; hunting, gathering and the tending of wild nut trees |
-| Typology | polysynthetic; ergative–absolutive; verb-final; noun incorporation |
+| Typology | tonal, with three level tones and three vowels; polysynthetic; ergative–absolutive; verb-final; noun incorporation |
 | Signature | number is marked only on the verb, by pairs of unrelated verbs for "one" and "many"; the pair follows the absolutive |
 | Neighbours then | the ancestors of the other ridge isolates, [[langfam-011s-1321e|Family 143]] and [[langfam-006s-1313e|Family 152]]; the farmers of Family 18 arrived later |
 
 ### Sounds
 
-**Consonants.** Sixteen, written with a few IPA letters: *θ* (as in English *thin*), *ʃ* (/ʃ/), *ɲ* (/ɲ/) and *ʎ* (a palatal *l*).
+**Consonants.** Only seven, all of them common sounds.
 
-| | Labial | Dental | Alveolar | Palatal | Velar | Glottal |
-|---|---|---|---|---|---|---|
-| Stop | \**p* | | \**t* | | \**k* | |
-| Fricative | | \**θ* | \**s* | \**ʃ* | | \**h* |
-| Nasal | \**m* | | \**n* | \**ɲ* | \**ŋ* | |
-| Lateral | | | \**l* | \**ʎ* | | |
-| Rhotic | | | \**r* | | | |
-| Glide | \**w* | | | \**y* | | |
+| | Labial | Alveolar | Velar |
+|---|---|---|---|
+| Stop | \**p* | \**t* | \**k* |
+| Fricative | | \**s* | |
+| Nasal | \**m* | \**n* | |
+| Lateral | | \**l* | |
 
-Every consonant but *h* and the glides could be doubled (held longer) between vowels, and doubling made a different word: \**pota* "flat", \**potta* "kill". **Vowels:** *a, e, i, o, u*. **Syllables:** (C)V(C); stress on the first syllable of the verb root.
+**Vowels.** Three, *a, i, u*, and their nasal partners *ã, ĩ, ũ*. With so much room between them, *i* and *u* moved about: in a syllable closed by a consonant they were said nearer to *e* and *o*, but this never changed a word. Classical Arabic on Earth also manages with three vowel qualities.
+
+**Tones.** Every syllable has one of three level tones, high (*á*), mid (*ā*) or low (*à*). The tones do much of the work that vowels and consonants do elsewhere: the endings \**-sì* "he, she" and \**-sī* "now or later" differ in tone alone, and stand side by side in \**lápák-sì-sī* "he is taking it".
+
+**Syllables.** A syllable may open with one consonant and may close with one, and any of the seven may close it. So two consonants often meet in the middle of a word, as in \**mūnùslū* "mist" and \**líslákám* "fire", but never three, and none begins or ends with two. Where the two are the same they make one long consonant: \**lāssù-* "sit (several)", \**kūplùmmù̃* "foot".
+
+**Meeting sounds.** Because verbs are built of many parts, sounds meet at the joins. *l* after *m* or *n* becomes *n*, so the ergative ending \**-lùt* is \**-nùt* on \**lālūm* "woman": \**lālūm-nùt*. Korean has a similar change. *n* before *p* was said as *m*, and before *k* as the *ng* of *sing*, though it is written *n* here. Each part of the word keeps its own tones, however long the word grows.
 
 ### Grammar
 
-**Ergative alignment.** The one acted upon, and the subject of a verb with no object, share one form (the **absolutive**); the doer of a transitive act is marked differently (the **ergative**). On nouns, the ergative is \**-ne*; on the verb, the absolutive is a prefix and the ergative a suffix:
+**Ergative alignment.** The one acted upon, and the subject of a verb with no object, share one form (the **absolutive**); the doer of a transitive act is marked differently (the **ergative**). On nouns, the ergative is \**-lùt* (\**-nùt* after *m* or *n*); on the verb, the absolutive is a prefix and the ergative a suffix:
 
 | Person | Absolutive prefix | Ergative suffix |
 |---|---|---|
-| 1st | \**ɲi-* | \**-mma* |
-| 2nd | \**ku-* | \**-tti* |
-| 3rd | — | \**-θa* |
+| 1st | \**lú-* | \**-mám* |
+| 2nd | \**tā-* | \**-kí̃t* |
+| 3rd | — | \**-sì* |
 
-The affixes say nothing of number: \**ɲi-* is "I" or "we", \**ku-* "you" or "you all".
+The affixes say nothing of number: \**lú-* is "I" or "we", \**tā-* "you" or "you all".
 
-**The verb.** Absolutive prefix, then an incorporated noun if any, then the root, then the ergative suffix, then tense (\**-ʃo* past, \**-e* non-past). Generic objects were built into the verb: \**ŋuru-potta-mma-ʃo* (pig-kill-1ERG-PAST) "I did some pig-killing".
+**The verb.** Absolutive prefix, then an incorporated noun if any, then the root, then the ergative suffix, then tense (\**-nù̃m* past, \**-sī* non-past). Generic objects were built into the verb: \**kútīm-līpùl-mám-nù̃m* (pig-kill-1ERG-PAST) "I did some pig-killing".
 
 **Number by the verb.** The family's signature is that **nouns have no plural**, and pronoun affixes no number either. Instead, about forty common verbs come in pairs of unrelated roots, one for a single absolutive and one for several:
 
 | One | Several | Meaning |
 |---|---|---|
-| \**nuθ-* | \**kappi-* | go |
-| \**tella-* | \**ʎoŋ-* | sit, stay |
-| \**ŋemu-* | \**θari-* | die |
-| \**potta-* | \**hiʎʎa-* | kill |
-| \**sippa-* | \**mokku-* | take, pick up |
-| \**liri-* | \**weʃʃa-* | lie down |
+| \**īpú-* | \**kúkú-* | go |
+| \**kípá̃l-* | \**lāssù-* | sit, stay |
+| \**kínī-* | \**úlù̃-* | die |
+| \**līpùl-* | \**má̃kà-* | kill |
+| \**lápák-* | \**sūlúpī-* | take, pick up |
+| \**kāsìm-* | \**ú̃mà-* | lie down |
 
-Because the language is ergative, the pair follows the absolutive: the one who goes, sits or dies, or the one who is killed or taken. \**Ŋuru hiʎʎa-θa-ʃo* is "he killed the pigs" (several pigs), even if one man killed them; and \**ku-kappi-ʃo* is the only way to say "you (all) went". For verbs with no pair, number was simply left to context. Scholars trace some pairs to old compounds ("go" + "crowd"), but most are opaque even in the oldest dialects.
+Because the language is ergative, the pair follows the absolutive: the one who goes, sits or dies, or the one who is killed or taken. \**Kútīm má̃kà-sì-nù̃m* is "he killed the pigs" (several pigs), even if one man killed them; and \**tā-kúkú-nù̃m* is the only way to say "you (all) went". For verbs with no pair, number was simply left to context. Scholars trace some pairs to old compounds ("go" + "crowd"), but most are opaque even in the oldest dialects.
 
 **Order.** Verb last. Nouns, if used at all, came before it, ergative first.
 
@@ -87,14 +91,14 @@ Because the language is ergative, the pair follows the absolutive: the one who g
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ŋuru potta-θa-ʃo.* | pig kill.ONE-3ERG-PAST | He killed the pig. |
-| \**Ŋuru hiʎʎa-θa-ʃo.* | pig kill.SEVERAL-3ERG-PAST | He killed the pigs. |
-| \**Ku-kappi-ʃo.* | 2ABS-go.SEVERAL-PAST | You (all) went. |
-| \**Teʃa-ne ɲi-sippa-θa-e.* | spirit-ERG 1ABS-take.ONE-3ERG-NONPAST | A spirit is taking me. (said in fever) |
+| \**Kútīm līpùl-sì-nù̃m.* | pig kill.ONE-3ERG-PAST | He killed the pig. |
+| \**Kútīm má̃kà-sì-nù̃m.* | pig kill.SEVERAL-3ERG-PAST | He killed the pigs. |
+| \**Tā-kúkú-nù̃m.* | 2ABS-go.SEVERAL-PAST | You (all) went. |
+| \**Làkūkù̃n-lùt lú-lápák-sì-sī.* | spirit-ERG 1ABS-take.ONE-3ERG-NONPAST | A spirit is taking me. (said in fever) |
 
 ### Speech and use
 
-- **The honorific many.** A single elder, a guest or a spirit was spoken of with the "several" verb: \**ʎoŋ-e* "they sit" of one old woman. Using the "one" verb of an elder made them small, and was how children were scolded: \**tella-e* "it sits".
+- **The honorific many.** A single elder, a guest or a spirit was spoken of with the "several" verb: \**lāssù-sī* "they sit" of one old woman. Using the "one" verb of an elder made them small, and was how children were scolded: \**kípá̃l-sī* "it sits".
 - **Hunting talk.** Game was never counted aloud. Hunters said only "several came" or "one came", and a count of the kill was thought to warn the rest.
 - **Silence.** A visitor arrived and sat without speaking until the host offered food; the first word belonged to the host.
 
@@ -102,50 +106,50 @@ Because the language is ergative, the pair follows the absolutive: the one who g
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ʎaku* | person | |
-| \**tommo* | man | |
-| \**ʃani* | woman | |
-| \**kiɲa* | child | |
-| \**appo* | father | |
-| \**ʎemi* | mother | |
-| \**hutu* | head | |
-| \**rappa* | eye | |
-| \**ponna* | hand | |
-| \**raθu* | foot | |
-| \**ʎippa* | blood | |
-| \**teʃa* | spirit | |
-| \**θommu* | ghost | |
-| \**ŋuru* | pig | |
-| \**kossi* | cassowary-like bird | |
-| \**makka* | nut tree | |
-| \**nupa* | nut | |
-| \**wela* | tree | |
-| \**pullu* | mist | |
-| \**riʃa* | rain | |
-| \**nonu* | stream | |
-| \**ʃelli* | stone | |
-| \**kurra* | ridge | |
-| \**ta* | fire | |
-| \**ʃuʎʎo* | house | |
-| \**hepi* | sun; day | |
-| \**ŋola* | the great moon; a month | |
-| \**heku* | the small moon | |
-| \**ukku* | night | |
-| \**heθe* | white, pale | colour |
-| \**pummu* | dark | colour: black, green, blue |
-| \**raʎʎo* | red | colour |
-| \**nuθ-* / \**kappi-* | go (one / several) | |
-| \**tella-* / \**ʎoŋ-* | sit (one / several) | |
-| \**paɲaʃ-* | eat | |
-| \**seri-* | see | |
-| \**laŋ-* | say | |
-| \**ommo-* | sleep | |
-| \**kini-* | dream | |
-| \**suta* | one | used only in counting objects |
-| \**muŋi* | two | |
+| \**kā̃kúpás* | person | |
+| \**lūkís* | man | |
+| \**lālūm* | woman | |
+| \**kíkū̃tùn* | child | |
+| \**tīlù̃n* | father | |
+| \**lūpún* | mother | |
+| \**nù̃sú̃t* | head | |
+| \**típúnām* | eye | |
+| \**lùpà̃pá* | hand | |
+| \**kūplùmmù̃* | foot | |
+| \**sí̃nmā̃múm* | blood | |
+| \**làkūkù̃n* | spirit | |
+| \**lūpā̃* | ghost | |
+| \**kútīm* | pig | |
+| \**kúkpì* | cassowary-like bird | |
+| \**kúkùmù* | nut tree | |
+| \**púkálàs* | nut | |
+| \**nāskú̃s* | tree | |
+| \**mūnùslū* | mist | |
+| \**pūnkì̃mlī* | rain | |
+| \**múkípīp* | stream | |
+| \**kímùpá* | stone | |
+| \**kúsàlù̃* | ridge | |
+| \**líslákám* | fire | |
+| \**màkù* | house | |
+| \**lālúlù* | sun; day | |
+| \**lúká̃ttù̃t* | the great moon; a month | |
+| \**sú̃làp* | the small moon | |
+| \**tū̃mítàn* | night | |
+| \**sí̃kūsī* | white, pale | colour |
+| \**tùmùpùs* | dark | colour: black, green, blue |
+| \**mū̃lù̃p* | red | colour |
+| \**īpú-* / \**kúkú-* | go (one / several) | |
+| \**kípá̃l-* / \**lāssù-* | sit (one / several) | |
+| \**túmā̃lkì-* | eat | |
+| \**nà̃tì̃m-* | see | |
+| \**màsìpū̃-* | say | |
+| \**pá̃pà-* | sleep | |
+| \**íknámá̃m-* | dream | |
+| \**lìpù* | one | used only in counting objects |
+| \**múmùmpāp* | two | |
 
-**Loans.** Most later loans come from [[langfam-434n-1217e|Family 18]], which surrounds three-quarters of the language. Their voiceless nasals were heard as doubled ones, and a vowel was added in front because no word may begin with a doubled consonant: \**hmangu* "pig" became *ummaŋu*, a farmer's pig, and \**hnóme* "field" became *unnome*.
+**Loans.** Most later loans come from [[langfam-434n-1217e|Family 18]], which surrounds three-quarters of the language. Their voiceless nasals were heard as long ones, and a vowel was added in front because no word may begin with two consonants. *o* and *e* had to become *u* and *i*, and *g* became *k*: \**hmangu* "pig" became *ūmmānkū*, a farmer's pig, and \**hnóme* "field" became *ūnnúmī*.
 
 ### Today
 
-The language has about 143,000 speakers, all in one stretch of cool, wet forest around 1°S 131°E. It has two dialects, an upper and a lower, which differ mainly in vocabulary: the upper dialect keeps about forty verb pairs, the lower about twenty-five, having replaced the rest with Family 18 plural suffixes on the "one" verb. Most adults also speak a Family 18 language, used in markets and with officials. The language is still passed to children in the upper villages, but in the lower ones the young use Family 18 at home, and it is considered threatened there.
+The language has about 143,000 speakers, all in one stretch of cool, wet forest around 1°S 131°E. It has two dialects, an upper and a lower, which differ mainly in vocabulary, though the lower has also let the mid tone fall together with the low: the upper dialect keeps about forty verb pairs, the lower about twenty-five, having replaced the rest with Family 18 plural suffixes on the "one" verb. Most adults also speak a Family 18 language, used in markets and with officials. The language is still passed to children in the upper villages, but in the lower ones the young use Family 18 at home, and it is considered threatened there.

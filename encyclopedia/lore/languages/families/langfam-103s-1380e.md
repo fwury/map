@@ -42,132 +42,135 @@ The ancestor of Family 120 was spoken 9,000 years ago or more in the cool cloud 
 |---|---|
 | Spoken | 9,000 years ago or more, around 10°S 138°E |
 | Homeland | cool, extremely wet mountain rainforest at about 1,500 m, with high meadows above; foraging, hunting and small gardens |
-| Typology | agglutinative, suffixing; active–stative; subject–object–verb; postpositions |
+| Typology | tonal, with three level tones; agglutinative, suffixing; active–stative; subject–object–verb; postpositions |
 | Signature | four posture verbs (sit, stand, lie, hang) are the only way to say "be", "there is" and "have" |
 | Neighbours then | the ancestors of [[langfam-077s-1405e|Family 97]] and [[langfam-078s-1391e|Family 116]] in the lower country to the north and east, [[langfam-112s-1386e|Family 161]] and [[langfam-118s-1368e|Family 140]] on the high ground to the south, and [[langfam-074s-1366e|Family 112]] to the west |
 
 ### Sounds
 
-**Consonants.** Eighteen. The palatals are written with *j*: *tj* /c/, *dj* /ɟ/, *nj* /ɲ/, *lj* /ʎ/.
+**Consonants.** Fourteen. The only voiced stops are the prenasalised ones, *ᵐb, ⁿd* and *ᵑg*, each a single consonant with a short nasal beginning, as in many languages of New Guinea and Fiji. *ŋ* is the *ng* of *sing*, and may begin a word.
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**tj* | \**k* | |
-| Voiced stop | \**b* | \**d* | \**dj* | \**g* | |
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Prenasalised stop | \**ᵐb* | \**ⁿd* | | \**ᵑg* | |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
 | Fricative | | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | \**nj* | | |
-| Lateral | | \**l* | \**lj* | | |
-| Trill | | \**r* | | | |
+| Lateral | | \**l* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five: *a, e, i, o, u*. **Syllables** are open, CV or V. Stress falls on the first syllable.
+**Vowels.** Six: *a, e, ə, i, o, u*, where *ə* is the vowel at the start of English *about*. Any vowel may stand at the beginning of a word, and two vowels may meet inside one.
+
+**Tones.** Every vowel carries one of three level tones: high (*á*), mid (*ā*) or low (*à*). Two vowels side by side keep a tone each, so \**pūí* "brother" is heard as one rising glide, though it counts as two syllables. The pitch of a sentence as a whole drifts down: a high tone that follows a low one is a little lower than the high tone before it, as in Hausa on Earth. In a question this drift stops, and the last high tone stays as high as the first.
+
+**Words of one vowel.** Syllables are a vowel with at most one consonant before it, and no syllable is closed. A vowel alone is therefore enough for a word, and the vocabulary uses this freely: \**ù* "man", \**ú* "pot", \**é* "child", \**à* "grandparent", \**è* "rain", \**ə̄* "fire" and \**ì* "he, she" are one vowel each, and only the tone separates "man" from "pot". After another vowel such a word begins with a light catch in the throat, which is not written.
 
 ### Grammar
 
-**Nouns** have postposed case endings: \**-ni* "in, at", \**-me* "to, for" (also the owner, see below), \**-so* "from", \**-ku* "with". There is no plural; \**hira* "many" follows the noun when needed.
+**Nouns** have postposed case endings: \**-tà* "in, at", \**-yī* "to, for" (also the owner, see below), \**-kí* "from", \**-hō* "with". There is no plural; \**kákū* "many" follows the noun when needed.
 
-**Active–stative verbs.** The verb ends in tense (\**-pe* past, none for present, \**-ri* future) and then a person suffix. There are two sets: one for those who **act**, one for those who **are in a state** or undergo something:
+**Active–stative verbs.** The verb ends in tense (\**-sá* past, none for present, \**-tū* future) and then a person suffix. There are two sets: one for those who **act**, one for those who **are in a state** or undergo something:
 
 | | Acting | In a state |
 |---|---|---|
-| 1st singular | \**-na* | \**-dju* |
-| 2nd singular | \**-ki* | \**-lja* |
+| 1st singular | \**-wà* | \**-lò* |
+| 2nd singular | \**-pé* | \**-má* |
 | 3rd singular | (none) | (none) |
-| plural | add \**-te* | add \**-te* |
+| plural | add \**-ᵐbō* | add \**-ᵐbō* |
 
 **Posture verbs.** There are four, and they are the only "be":
 
 | Verb | Meaning | Used for |
 |---|---|---|
-| \**tju* | sit | round and squat things: pots, houses, villages, lakes; people at home; the dead, who are buried sitting |
-| \**ka* | stand | tall things: trees, posts, mountains, rain; people on a visit or at work |
-| \**lje* | lie | long or flat things: rivers, paths, land; the sleeping and the sick |
-| \**njo* | hang | fruit, nets, bats, clouds, the sun, the moons and stars, and ghosts |
+| \**lé* | sit | round and squat things: pots, houses, villages, lakes; people at home; the dead, who are buried sitting |
+| \**ŋà* | stand | tall things: trees, posts, mountains, rain; people on a visit or at work |
+| \**ᵑgō* | lie | long or flat things: rivers, paths, land; the sleeping and the sick |
+| \**yí* | hang | fruit, nets, bats, clouds, the sun, the moons and stars, and ghosts |
 
 They do every job a verb "to be" does elsewhere:
-- **There is:** \**Nubi tjolo-ni tju.* "There is water in the pot" (water sits in the pot).
-- **Location:** \**Holo kaba-ni njo.* "A ghost is in the tree" (hangs in it).
-- **Having:** the owner takes \**-me*: \**Nji-me bogo ka.* "I have a pig" (a pig stands to me).
-- **Being something:** \**Nji lupa hapu ka.* "My brother is a hunter" (my brother stands hunter).
+- **There is:** \**Mùⁿdē ú-tà lé.* "There is water in the pot" (water sits in the pot).
+- **Location:** \**Láù īmū-tà yí.* "A ghost is in the tree" (hangs in it).
+- **Having:** the owner takes \**-yī*: \**Nū-yī ló ŋà.* "I have a pig" (a pig stands to me).
+- **Being something:** \**Nū pūí úī ŋà.* "My brother is a hunter" (my brother stands hunter).
 
-The choice is not automatic. A river "lies", but a river in flood "stands". A man "stands" a hunter while he hunts, "sits" a hunter at home, and "lies" a hunter when he is ill, so the verb tells the listener how he is now. With the **acting** suffixes the same verbs mean taking the posture: \**Nji tju-pe-na* "I sat down"; \**Nji tju-pe-dju* "I was sitting".
+The choice is not automatic. A river "lies", but a river in flood "stands". A man "stands" a hunter while he hunts, "sits" a hunter at home, and "lies" a hunter when he is ill, so the verb tells the listener how he is now. With the **acting** suffixes the same verbs mean taking the posture: \**Nū lé-sá-wà* "I sat down"; \**Nū lé-sá-lò* "I was sitting".
 
-**Pronouns.** \**nji* I, \**gu* you, \**ya* he or she, with plurals \**njite*, \**gute*, \**yate*.
+**Pronouns.** \**nū* I, \**hə́* you, \**ì* he or she, with plurals \**nūᵐbō*, \**hə́ᵐbō*, \**ìᵐbō*.
 
-**Order.** Subject, object, verb; possessors before nouns, adjectives after. Questions end in \**o*.
+**Order.** Subject, object, verb; possessors before nouns, adjectives after. Questions end in \**ò*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Nubi tjolo-ni tju.* | water pot-in sit | There is water in the pot. |
-| \**Nji-me bogo ka.* | 1SG-to pig stand | I have a pig. |
-| \**Gu-me dogu lje-pe o?* | 2SG-to father lie-PAST Q | Was your father ill? (Literally "Did your father lie to you?") |
-| \**Yate holo tido-pe-te, holo kaba-ni njo.* | 3PL ghost see-PAST-PL ghost tree-in hang | They saw the ghost; it is hanging in the tree. |
+| \**Mùⁿdē ú-tà lé.* | water pot-in sit | There is water in the pot. |
+| \**Nū-yī ló ŋà.* | 1SG-to pig stand | I have a pig. |
+| \**Hə́-yī wə́ ᵑgō-sá ò?* | 2SG-to father lie-PAST Q | Was your father ill? (Literally "Did your father lie to you?") |
+| \**Ìᵐbō láù sèhó-sá-ᵐbō, láù īmū-tà yí.* | 3PL ghost see-PAST-PL ghost tree-in hang | They saw the ghost; it is hanging in the tree. |
 
 ### Speech and use
 
-- **Greeting.** The usual greeting is \**Gu tju-lja o?* "Are you sitting?", meaning "Are you at home and well?" The answer is \**Tju-dju* "I sit." To answer "I stand" means one is passing through and cannot stay.
+- **Greeting.** The usual greeting is \**Hə́ lé-má ò?* "Are you sitting?", meaning "Are you at home and well?" The answer is \**Lé-lò* "I sit." To answer "I stand" means one is passing through and cannot stay.
 - **Elders sit.** Elders and guests are always said to "sit", whatever they are doing. To say that an elder "lies" is to say they are dying, and it is not said in their hearing.
 - **Ghosts hang.** Since ghosts "hang", saying that something "hangs" in a house where no fruit or nets are is a way of hinting that a ghost is there, without naming it.
-- **Possession is modest.** Wealth "stands to" its owner, but a polite person speaks of their own pigs as "lying": \**Nji-me bogo lje* "I have a pig (lying about somewhere)", a way of making little of one's riches.
+- **Possession is modest.** Wealth "stands to" its owner, but a polite person speaks of their own pigs as "lying": \**Nū-yī ló ᵑgō* "I have a pig (lying about somewhere)", a way of making little of one's riches.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**muna* | person | |
-| \**teni* | man | |
-| \**hapu* | hunter | |
-| \**ilje* | woman | |
-| \**djeto* | child | |
-| \**dogu* | father | |
-| \**amo* | mother | |
-| \**lupa* | brother | |
-| \**senja* | sister | |
-| \**kumi* | grandparent | |
-| \**holo* | ghost | |
-| \**tjoro* | head | |
-| \**nisi* | eye | |
-| \**tjugi* | ear | |
-| \**baku* | mouth | |
-| \**ruma* | hand | |
-| \**pedja* | foot | |
-| \**nubi* | water | |
-| \**ralja* | river | |
-| \**pogi* | rain | |
-| \**mudju* | cloud, mist | |
-| \**kunja* | mountain | |
-| \**tewe* | stone | |
-| \**kaba* | tree | |
-| \**lipo* | forest | |
-| \**sanje* | sun; day | |
-| \**djowa* | night | |
-| \**bilji* | the great moon; a month | |
-| \**hato* | the small moon | |
-| \**wiri* | star | |
-| \**hitja* | fire | |
-| \**tjolo* | pot | Of bark or gourd |
-| \**bogo* | pig | |
-| \**geri* | dog | |
-| \**tjiki* | bird | |
-| \**nali* | fruit | |
-| \**tju* | sit | |
-| \**ka* | stand | |
-| \**lje* | lie | |
-| \**njo* | hang | |
-| \**tido* | see | |
-| \**mopa* | eat | |
-| \**sila* | go | |
-| \**hoge* | come | |
-| \**kebu* | die | |
-| \**dari* | give | |
+| \**yó* | person | |
+| \**ù* | man | |
+| \**úī* | hunter | |
+| \**lō* | woman | |
+| \**é* | child | |
+| \**wə́* | father | |
+| \**wō* | mother | |
+| \**pūí* | brother | |
+| \**āhū* | sister | |
+| \**à* | grandparent | |
+| \**láù* | ghost | |
+| \**húyó* | head | |
+| \**mā* | eye | |
+| \**hàlə́* | ear | |
+| \**ótú* | mouth | |
+| \**lī* | hand | |
+| \**pə̄sí* | foot | |
+| \**mùⁿdē* | water | |
+| \**lè* | river | |
+| \**è* | rain | |
+| \**pī* | cloud, mist | |
+| \**ᵐbàə̄* | mountain | |
+| \**èyē* | stone | |
+| \**īmū* | tree | |
+| \**tì* | forest | |
+| \**ìkē* | sun; day | |
+| \**ní* | night | |
+| \**mə̄* | the great moon; a month | |
+| \**kú* | the small moon | |
+| \**āhú* | star | |
+| \**ə̄* | fire | |
+| \**ú* | pot | Of bark or gourd |
+| \**ló* | pig | |
+| \**ŋù* | dog | |
+| \**ŋə̀* | bird | |
+| \**tə̄nù* | fruit | |
+| \**lé* | sit | |
+| \**ŋà* | stand | |
+| \**ᵑgō* | lie | |
+| \**yí* | hang | |
+| \**sèhó* | see | |
+| \**ēlá* | eat | |
+| \**òhò* | go | |
+| \**sə́* | come | |
+| \**sù* | die | |
+| \**mū* | give | |
 
-**Colours.** Four: black, white, red and \**lumu*, green and blue.
+**Colours.** Four: black, white, red and \**tíᵑgé*, green and blue.
 
-**Loans.** The proto-language shows none. Its daughters took farming and herding words from [[langfam-366s-1352e|Family 12]] to the south: \**bə́ṇ* (grain) became *benja*, and Family 12's \**mûr* (cattle), itself a loan from the Hittup, became *mulje* in Branch 120.2.
+**Loans.** The proto-language shows none. Its daughters took farming and herding words from [[langfam-366s-1352e|Family 12]] to the south: \**bə́ṇ* (grain) became *ᵐbə́nà*, and Family 12's \**mûr* (cattle), itself a loan from the Hittup, became *múlò* in Branch 120.2. Both words closed the syllable with an added low vowel; the *b* had to take a nasal beginning, and the falling tone of the second was spread over two syllables.
 
 ### In the daughters
 
-- **Branch 120.1** (about 190,000 speakers, around 9°S 138°E, in cool rainforest at 1,350 m) keeps the four posture verbs and has added a fifth, "crouch", for things that are hidden or waiting, used of hunters, of game and of sorcerers.
-- **Branch 120.2** (about 61,000, around 10°S 137°E, at 2,150 m, half herders on the high meadows and half forest people) took up herding and its words from Family 12. Its speakers say that a herd always "lies", as cattle do on a hillside, and a single beast "stands"; counting the herd is done by asking how many "stand".
+- **Branch 120.1** (about 190,000 speakers, around 9°S 138°E, in cool rainforest at 1,350 m) keeps the four posture verbs and has added a fifth, "crouch", for things that are hidden or waiting, used of hunters, of game and of sorcerers. It has put a consonant, usually *h*, before most of the old one-vowel words.
+- **Branch 120.2** (about 61,000, around 10°S 137°E, at 2,150 m, half herders on the high meadows and half forest people) took up herding and its words from Family 12. Its speakers say that a herd always "lies", as cattle do on a hillside, and a single beast "stands"; counting the herd is done by asking how many "stand". Its mid and low tones have merged into one.

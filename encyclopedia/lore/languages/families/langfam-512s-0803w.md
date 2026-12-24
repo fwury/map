@@ -36,89 +36,88 @@ Family 183 (island highland relics) is one of the old families of humans, a surv
 
 ## The proto-language
 
-Family 183 is spoken by two small peoples on a high ice field in the far south of Bēsadō, between the farmers of [[langfam-009s-1129w|Family 2]] and [[langfam-084n-0920w|Family 8]] below. Its two branches are very different, and the reconstruction rests on about two hundred cognates; it is thin and uncertain, as for every family of this age. Its speakers live on the ice and on the rock islands that stand out of it, and their language orients everything by the flow of the ice. Reconstructed forms carry an asterisk, doubtful ones (?).
+Family 183 is spoken by two small peoples on a high ice field in the far south of Bēsadō, between the farmers of [[langfam-009s-1129w|Family 2]] and [[langfam-084n-0920w|Family 8]] below. Its two branches are very different, and the reconstruction rests on about two hundred cognates; it is thin and uncertain, as for every family of this age. Its speakers live on the ice and on the rock islands that stand out of it, and their language orients everything by the two banks of the moving ice, one loud and one still. Reconstructed forms carry an asterisk, doubtful ones (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 51°S 80°W |
 | Homeland | an ice field around 1,400 m, with rock islands and fjord heads where it meets the sea; hunting seals and birds, gathering eggs and shellfish |
 | Typology | agglutinative and case-rich; ergative; subject–object–verb |
-| Signature | ice-flow directions: up-ice, down-ice and the two banks of the flow |
+| Signature | the two banks: every place is on the loud side or the still side of the ice |
 | Neighbours then | unknown; the farmers of Families 2 and 8 arrived thousands of years later |
 
 ### Sounds
 
-- **Consonants:** *p t k q*, an aspirated uvular *qh*, *ts*, *s x* (/x/), *lh* (the voiceless lateral /ɬ/), *m n l r y w*: fifteen.
-- **Vowels:** *a e i o u* and *y*, a high central /ɨ/, as in \**mykun* "ice".
-- **Syllables:** CV and CVC, ending in *q, n, l, s, x, t* or *y*. Stress is on the first syllable.
+- **Consonants:** fourteen: *p t k*; *ʔ*, the glottal stop, the catch in the middle of "uh-oh"; *m n ŋ*, where *ŋ* is the *ng* of "sing"; *s*; *ɬ*, a voiceless *l* made by blowing past the sides of the tongue; and *l r w y h*. Nothing is voiced that need not be: there is no *b*, *d* or *g*.
+- **Vowels:** only three, *a i u*. With so much room between them they wander: *i* sounds like [e] and *u* like [o] before *ʔ*, so \**yupuʔ* "see" is said [jupoʔ].
+- **Syllables:** a vowel, with or without one consonant before it. One consonant may close it: any but *w*, *y* and *h*. No word begins with two consonants. Stress is on the last syllable, so it moves to the right as suffixes are added.
+- **Stops turn nasal before nasals.** When a suffix in *n* or *ŋ* follows a root in *p*, *t* or *k*, the stop becomes *m*, *n* or *ŋ*, as in Korean: \**yitap* "person" with \**-nal* is said [jitamnál]. The glottal stop does not change, so \**hanaʔ-nal* "to the loud side of the fire" keeps it. The spelling here keeps the plain root.
 
 ### Grammar
 
-**Ergative case.** The doer of a transitive act takes \**-qa*; the subject of an intransitive verb and the object of a transitive one are bare. (In an ergative language "the hunter" is marked when he kills, but not when he walks.)
+**Ergative case.** The doer of a transitive act takes \**-ɬa*; the subject of an intransitive verb and the object of a transitive one are bare. (In an ergative language "the hunter" is marked when he kills, but not when he walks.)
 
-**Ice-flow directions.** The ice field flows from its high snows down to the sea, and the language takes that flow as its frame. There is no left and right, and no compass. Four case suffixes place everything:
+**The two banks.** The ice field drains to the sea in long bending streams of ice. On the outer side of each bend the ice grinds against the rock, and booms and cracks day and night. On the inner side it moves slowly and makes hardly a sound. The language takes these two sides as its whole frame. There is no left and right, and no compass. Two case suffixes place everything:
 
 | Case | Meaning |
 |---|---|
-| \**-qhay* | up-ice: toward the high snows the ice comes from |
-| \**-mol* | down-ice: toward the snout and the sea |
-| \**-kux* | toward the right bank (as one faces down-ice) |
-| \**-net* | toward the left bank |
+| \**-nal* | toward the loud bank |
+| \**-kiŋ* | toward the still bank |
 
-They combine with other cases (\**-ne* "at", \**-pa* "from") and are used even indoors: a cup is "on the up-ice side of the lamp". On rock or sea, speakers take the nearest glacier's flow as the frame.
+They combine with other cases (\**-ŋi* "at", \**-wa* "from") and are used even indoors: a cup is "on the loud side of the lamp". There is no case for moving along the ice in either direction. A person who goes that way is said only to go "between the banks", and names the next rock island. Where the stream bends back, the loud bank changes sides, and speech changes with it: two camps an hour apart may use the words the opposite way round, and travellers call the place between them, where neither bank is heard, "the ice without words". On rock or sea, speakers take the nearest ice stream as the frame.
 
-**Verbs** come last and take tense (\**-ut* past, none present) and, rarely, a person suffix.
+**Verbs** come last and take tense (\**-lu* past, none present) and, rarely, a person suffix.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tsyqhen-qa pyren qex-ut.* | hunter-ERG seal kill-PST | The hunter killed a seal. |
-| \**Qypus-kux wasys-qhay ras-ut.* | crevasse-RIGHT.BANK camp-UP.ICE go-PST | He went up the ice from the camp, on the right-bank side of the crevasse. |
+| \**Haŋa-ɬa ka hiʔu-lu.* | hunter-ERG seal kill-PST | The hunter killed a seal. |
+| \**ʔar-nal raʔal-wa ʔuɬyi-lu.* | crevasse-LOUD.BANK camp-ABL go-PST | He went from the camp, on the loud-bank side of the crevasse. |
+| \**Yuŋal hanaʔ-kiŋ-ŋi.* | rope lamp-STILL.BANK-LOC | The rope is on the still side of the lamp. |
 
 ### Speech and use
 
-- **Before moving,** a person on the ice says aloud which way they are going, \**mykun-mol ras* "going down the ice", so that the others know where to look if they fall.
-- **Crevasses that have taken someone** are given that person's name and are then spoken of only by name and direction, never as \**qypus* "crevasse".
-- **Greeting:** \**Mykun-qhay-pa? Mykun-mol-pa?* "From up the ice? From down the ice?"
+- **Before moving,** a person on the ice says aloud which bank they will keep to, \**kanu-nal ʔuɬyi* "going to the loud side of the ice", so that the others know where to look if they fall.
+- **Choosing a camp.** On new ice an old person sets the butt of a spear on the surface and an ear to the shaft, and says which bank is which. Until this has been done nobody may give a direction, and the tents stay on the sledges. Guests sleep on the still side of the tent, and the oldest of the household on the loud side, to hear if the sound of the ice changes.
+- **Greeting:** \**Kanu-nal-wa? Kanu-kiŋ-wa?* "From the loud side of the ice? From the still side?"
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**kosis* | person | |
-| \**qamit* | man | |
-| \**katiq* | woman | |
-| \**ki* | child | |
-| \**tsyqhen* | hunter | |
-| \**mykun* | ice; glacier | |
-| \**qypus* | crevasse | |
-| \**xon* | snow | |
-| \**kuqix* | rock island in the ice | |
-| \**saq* | sea | |
-| \**pyren* | seal | |
-| \**lhox* | seabird | |
-| \**qhes* | egg | |
-| \**teq* | shellfish | |
-| \**wasys* | camp | |
-| \**qetet* | rope | |
-| \**merot* | spear | |
-| \**xasul* | sun | |
-| \**Payis* | the great moon; a month | |
-| \**Yuxu* | the small moon | |
-| \**wirix* | night | |
-| \**muq* | fire, lamp | |
-| \**kitsyl* | ghost | |
-| \**ras-* | go | |
-| \**pon-* | come | |
-| \**xikiq-* | see | |
-| \**qex-* | kill | |
-| \**pas-* | eat | |
-| \**re-* | fall | (?) |
+| \**yitap* | person | |
+| \**ɬuli* | man | |
+| \**kuka* | woman | |
+| \**tas* | child | |
+| \**haŋa* | hunter | |
+| \**kanu* | ice; glacier | Also the stream of ice a camp stands on |
+| \**ʔar* | crevasse | |
+| \**ʔarluŋ* | snow | |
+| \**kupa* | rock island in the ice | |
+| \**tika* | sea | |
+| \**ka* | seal | |
+| \**liʔas* | seabird | |
+| \**pupwa* | egg | |
+| \**lisʔaŋki* | shellfish | |
+| \**raʔal* | camp | |
+| \**yuŋal* | rope | |
+| \**sa* | spear | |
+| \**akʔanwup* | sun | |
+| \**Wiŋ* | the great moon; a month | |
+| \**ʔak* | the small moon | |
+| \**maʔu* | night | |
+| \**hanaʔ* | fire, lamp | |
+| \**nul* | ghost | |
+| \**ʔuɬyi-* | go | |
+| \**naŋyi-* | come | |
+| \**yupuʔ-* | see | |
+| \**hiʔu-* | kill | |
+| \**rayur-* | eat | |
+| \**ŋuslan-* | fall | (?) |
 
-**Loans.** The daughters borrowed from the farmers below: *nam* (grain, traded up for seal oil) from Family 2 \**nàma-wo*, and *keter* (iron knife) from Family 8 \**ke³ɗe¹*, which the ice people heard with a plain *t* and an *r*.
-
+**Loans.** The daughters borrowed from the farmers below: *nam* (grain, traded up for seal oil) from Family 2 \**nàma-wo*, and *kiti* (iron knife) from Family 8 \**ke³ɗe¹*, which the ice people heard without its tones, with a plain *t* and with their own *i* for *e*.
 ### In the daughters
 
-- **Branch 183.1** (about 7,000, around 49°S 79°W, on the wet seaward edge of the ice, over 2,000 mm of snow and rain) uses down-ice and seaward as one word, and added a fifth direction, "out to sea", beyond the snout.
-- **Branch 183.2** (about 7,000, around 50°S 79°W, on the drier inland ice, with no coast) keeps the four directions strictly, and its speakers are known to its neighbours as guides across the ice.
+- **Branch 183.1** (about 7,000, around 49°S 79°W, on the wet seaward edge of the ice, over 2,000 mm of snow and rain) added a third direction, "out to sea", for the open water beyond the ice. It turned *ɬ* into *s*, so "man" is *suli* from \**ɬuli*.
+- **Branch 183.2** (about 7,000, around 50°S 79°W, on the drier inland ice, with no coast) keeps the two banks strictly, and its speakers are known to its neighbours as guides across the ice. It lost *ʔ* at the end of a word and lengthened the vowel before it: \**hanaʔ* "fire" is *hanaː*.

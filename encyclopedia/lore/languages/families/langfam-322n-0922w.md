@@ -257,7 +257,7 @@ The vocabulary is that of herders in dry shrubland and steppe, with a little far
 | \**ṭàaḷ-* | drive, herd | |
 | \**ṣuur-* | milk | From \**ṣuuri*, milk |
 | \**ḷoor-* | water (animals) | From \**ḷoori*, water |
-| \**ṇaaḍ-* | sleep | |
+| \**ḷaan-* | sleep | |
 | \**ṣiiḷ-* | be born | |
 | \**ṭàar-* | die | |
 

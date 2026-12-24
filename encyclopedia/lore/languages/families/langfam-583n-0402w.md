@@ -37,28 +37,32 @@ Family 236 is an isolate with only 133 speakers, on an ice-capped island at 58°
 
 ### Sounds
 
-Twenty consonants, including **voiceless sonorants** written *lh rh nh wh* beside *l r n w*: \**lhaku* "ice", \**laku* "rope". Five vowels; unlike in 210, where every final vowel is whispered, only some are here, written with a ring below (\**kitḁ* "seal", a word shared with 210). There is no tone, which sets it apart from its neighbour.
+Twenty consonants, with no *p* or *b* among them; the only sounds made with the lips are \**m*, \**w* and the rounded \**kʷ*. The stops are plain \**t tɬ č k kʷ q* and ejective \**t' tɬ' č' k' q'*, which are said with a closed throat and pop. \**tɬ* is a *t* released into \**ɬ*, a breathy *l*; \**q* is a *k* made far back in the mouth. The rest are \**s š x* and \**n l y*. There are four short vowels, \**a i u* and \**ɨ*, an *i* with the tongue drawn back. A syllable may begin with a consonant and \**l*, \**w* or \**y*, as in \**xwɨs* "crevasse", and may end in one consonant.
+
+**Accent.** One syllable of each word is said high, and is marked with an acute in words of more than one syllable: \**súyaq* "rope" is high at the start, \**wuyɨ́s* "across the ice" at the end. In 210 across the strait the pitch belongs to the whole word, which is either high or low.
+
+**Whispered endings.** A vowel at the end of a word loses its voice if it is not high, so \**kíta* "seal", a word shared with 210, is said *kítḁ*, the ring marking the whisper. A high final vowel keeps its voice. The endings are whispered in 210 too. Whether a verb ends in a whisper or a voice can tell the present from the past, as the next section shows.
 
 ### Grammar
 
-**Fusional verbs.** One ending carries both person and whether the subject acts or undergoes: \**-ak* "I (acting)", \**-um* "I (undergoing)": \**sorak* "I climb", \**hium* "I freeze"; the third person has \**-e* (acting) and \**-ḁ* (undergoing). The past is shown by changing the root vowel (\**hi-* "freeze", \**hio-* "froze").
+**Fusional verbs.** One ending carries both person and whether the subject acts or undergoes: \**-al* "I (acting)", \**-us* "I (undergoing)": \**lútal* "I climb", \**tɬúsus* "I freeze"; the third person has \**-i* (acting) and \**-a* (undergoing). The past is shown by the accent alone, which moves from the root to the ending: \**lútal* "I climb", \**lutál* "I climbed". In the third person it also gives the ending its voice back: \**tɬúsa* "it freezes" ends in a whisper, \**tɬusá* "it froze" does not.
 
 **Ice-flow directions.** The ice cap moves, slowly but always, outward to the sea, and all directions are told by it:
 
 | Word | Meaning |
 |---|---|
-| \**rhem* | down-ice: the way the ice flows, toward the sea |
-| \**osk* | up-ice: toward the dome of the cap |
-| \**whil* | across the flow |
+| \**tɬ'wič* | down-ice: the way the ice flows, toward the sea |
+| \**šut* | up-ice: toward the dome of the cap |
+| \**wuyɨ́s* | across the flow |
 
-These are suffixed to nouns and built into motion verbs. A thing dropped on the ice is said to "go down-ice", since in time it will. The dead are laid in crevasses, and the ice carries them **down-ice to the sea**, where they join the seals; so \**rhemḁ* "the down-ice ones" means the ancestors, and to die is \**rhemsoru̥*, "to climb down-ice".
+These are suffixed to nouns and built into motion verbs. A thing dropped on the ice is said to "go down-ice", since in time it will. The dead are laid in crevasses, and the ice carries them **down-ice to the sea**, where they join the seals; so \**tɬ'wíčya* "the down-ice ones" means the ancestors, and to die is \**tɬ'wičlút-*, "to climb down-ice".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kitḁ rhem sorak.* | seal down.ice climb-1.ACT | I am going down toward the seals. |
-| \**Ahta rhemḁ rhem hioḁ.* | father down.ice.ones down.ice freeze.PST-3.UND | (Said of a dead father:) Father has frozen his way down-ice to the ancestors. |
+| \**Kíta tɬ'wič lútal.* | seal down.ice climb-1.ACT | I am going down toward the seals. |
+| \**Qač tɬ'wíčya tɬ'wič tɬusá.* | father down.ice.ones down.ice freeze.PST-3.UND | (Said of a dead father:) Father has frozen his way down-ice to the ancestors. |
 
 ### Speech and use
 
@@ -68,22 +72,22 @@ Directions are never given by left and right; a child who says "left" is asked "
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ahta* | father | |
-| \**mela* | mother | |
-| \**nhawi* | person | |
-| \**lhaku* | ice | |
-| \**laku* | rope | |
-| \**kitḁ* | seal | Shared with 210 |
-| \**krewḁ* | crevasse | |
-| \**tupi* | nunatak, rock in the ice | |
-| \**whasḁ* | snow | |
-| \**rhem* | down-ice | |
-| \**osk* | up-ice | |
-| \**whil* | across the ice | |
-| \**rhemḁ* | the ancestors | |
-| \**sor-* | climb, go | |
-| \**hi-* | freeze | |
-| \**nuk-* | eat | |
+| \**qač* | father | |
+| \**ɬa* | mother | |
+| \**šúskʷal* | person | |
+| \**tay* | ice | |
+| \**súyaq* | rope | |
+| \**kíta* | seal | Shared with 210 |
+| \**xwɨs* | crevasse | |
+| \**ɬaɬ* | nunatak, rock in the ice | |
+| \**q'yáčɨk* | snow | |
+| \**tɬ'wič* | down-ice | |
+| \**šut* | up-ice | |
+| \**wuyɨ́s* | across the ice | |
+| \**tɬ'wíčya* | the ancestors | |
+| \**lut-* | climb, go | |
+| \**tɬus-* | freeze | |
+| \**čix-* | eat | |
 
 ### Today
 

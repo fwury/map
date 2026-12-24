@@ -340,7 +340,7 @@ Nouns are cited in their bare form; verbs as roots.
 ### In the daughters
 
 - **Branch 13.1** (about 42 million speakers, around 22°S 39°W) moved north into farmland and the edge of the cold desert. It lost the dual except in pronouns. The smelled evidential faded to a trackers' word, and \**-hEr* survives mainly in the phrase "it smells of trouble". Centuries of contact with Branch 33.1 of the Hirkhē 2 family gave it many Hirkhē words for oases, wells and salt.
-- **Branch 13.2** (about 8.6 million, around 53°S 67°W) lost rounding harmony: *y* and *ø* unrounded to *i* and *e*, leaving five vowels. Its coat words became ordinary colour words, so \**zerek* (bay) is now simply "red".
+- **Branch 13.2** (about 8.6 million, around 53°S 67°W) lost rounding harmony and wore its endings away. What the endings did to the vowels before them is now the grammar: *kelat* is "horse" and *kelät* "horses", *sar* "goes" and *sär* "went". Its coat words became ordinary colour words, so \**zerek* (bay) is now simply "red".
 - **Branch 13.3** (about 7.4 million, around 31°S 66°W), in high taiga and scrub, borders the Yappakhkhē. Many of its speakers use the canyon sign language (see [[langfam-229s-0615w|Family 43]]) for trade, and its evidentials picked up a fifth form, "shown by hand", for news passed on in sign.
 - **Branch 13.5** (about 530,000, around 63°S 27°W) herds on cold steppe and tundra coast. It is the most conservative branch: it keeps all four evidentials, the duals and the taboo on counting the herd, and it has built dozens of new words for snow, ice and herd animals by age and coat.
 - **Branches 13.8 and 13.9** (about 29,000 and 5,000) are small herding and foraging groups among the glaciers around 41–44°S 72°W. They coined their ice words from \**bøs* (snow) and \**kerip* (stone): "stone-snow" for glacier ice.
@@ -348,9 +348,9 @@ Nouns are cited in their bare form; verbs as roots.
 
 ## The branches
 
-Family 13 began to spread about 4,350 years ago. Its branches have had somewhat longer to drift apart than the Indo-Aryan languages. They are plainly related: anyone who knows two of them can see that *kelat* (in three of them) and *kela'* are the same word for horse, and that *horon*, *sørøn*, *söröng* and *seren* are all "the herd". Over a list of about a hundred basic words, branches in the same group share three-quarters or more as regular cognates, and branches in different groups between half and two-thirds. The speakers are humans, so the language changed at the ordinary human pace.
+Family 13 began to spread about 4,350 years ago. Its branches have had somewhat longer to drift apart than the Indo-Aryan languages. They are plainly related: anyone who knows two of them can see that *kelat* (in three of them) and *kela'* are the same word for horse, and that *horon*, *sørøn*, *söröng* and *soron* are all "the herd". Over a list of about a hundred basic words, branches in the same group share three-quarters or more as regular cognates, and branches in different groups between half and two-thirds. The speakers are humans, so the language changed at the ordinary human pace.
 
-The branches have still gone different ways. One has tones and glottal stops, one has lost its rounding harmony, one has a new chain of vowels that makes its harmony look like the front–back harmony of Turkish, and one has palatal consonants and a fifth evidential learned from a sign language. One has moved its verb to second place, and one has become ergative. All four keep the core of the proto: suffixes in a fixed order, postpositions, the definite accusative and, in some form, the herders' evidentials.
+The branches have still gone different ways. One has tones and glottal stops, one has lost its rounding harmony and marks the plural and the past by changing the vowel of the root, one has a new chain of vowels that makes its harmony look like the front–back harmony of Turkish, and one has palatal consonants and a fifth evidential learned from a sign language. One has moved its verb to second place, and one has become ergative. All four keep the core of the proto: suffixes in a fixed order, postpositions, the definite accusative and, in some form, the herders' evidentials.
 
 **Subgrouping.** The branches fall into three groups and one lone branch, each group marked by sound changes that all its members share:
 
@@ -378,28 +378,28 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | Meaning | Proto | 13.1 | 13.4 | 13.3 | 13.2 |
 |---|---|---|---|---|---|
 | person | \**aret* | *aret* | *are'* | *aret* | *aret* |
-| woman | \**ølyn* | *olun* | *ølyn* | *ölüng* | *elin* |
-| head | \**tøgøs* | *togos* | *tøkø̀s* | *tögös* | *tees* |
+| woman | \**ølyn* | *olun* | *ølyn* | *ölüng* | *olun* |
+| head | \**tøgøs* | *togos* | *tøkø̀s* | *tögös* | *toos* |
 | eye | \**tsik* | *tsikh* | *tsi'* | *tsik* | *tsik* |
-| hand | \**halim* | *alim* | *alim* | *halim* | *halim* |
-| foot | \**tøp* | *top* | *tø'* | *töp* | *tep* |
-| heart | \**ørøk* | *orokh* | *ørø'* | *örök* | *erek* |
+| hand | \**halim* | *alim* | *alim* | *halim* | *hälim* |
+| foot | \**tøp* | *top* | *tø'* | *töp* | *top* |
+| heart | \**ørøk* | *orokh* | *ørø'* | *örök* | *orok* |
 | water | \**shem* | *sem* | *shem* | *shem* | *shem* |
-| river | \**tøløn* | *tolon* | *tøløn* | *tölöng* | *telen* |
-| snow | \**bøs* | *bos* | *pø̀s* | *bös* | *bes* |
+| river | \**tøløn* | *tolon* | *tøløn* | *tölöng* | *tolon* |
+| snow | \**bøs* | *bos* | *pø̀s* | *bös* | *bos* |
 | frost | \**chirik* | *shirikh* | *tsiri'* | *shirik* | *chirik* |
 | sun | \**teren* | *teren* | *teren* | *tereng* | *teren* |
-| night | \**khølyk* | *holukh* | *høly'* | *kölük* | *khelik* |
+| night | \**khølyk* | *holukh* | *høly'* | *kölük* | *kholuk* |
 | bay (coat) | \**zerek* | *rerekh* | *rere'* | *zerek* | *serek* |
 | horse | \**kelat* | *kelat* | *kela'* | *kelat* | *kelat* |
 | sheep | \**chepek* | *shepekh* | *tsepe'* | *shepek* | *chebek* |
-| wolf | \**bøløk* | *bolokh* | *pø̀lø'* | *bölök* | *belek* |
-| herd | \**sørøn* | *horon* | *sørøn* | *söröng* | *seren* |
-| milk | \**sødøm* | *hodom* | *søtø̀m* | *södöm* | *sedhem* |
+| wolf | \**bøløk* | *bolokh* | *pø̀lø'* | *bölök* | *bolok* |
+| herd | \**sørøn* | *horon* | *sørøn* | *söröng* | *soron* |
+| milk | \**sødøm* | *hodom* | *søtø̀m* | *södöm* | *sodhom* |
 | track | \**izik* | *irikh* | *iri'* | *izik* | *isik* |
-| see | \**tøn-* | *ton-* | *tøn-* | *tön-* | *ten-* |
-| two | \**shøk* | *sokh* | *shø'* | *shök* | *shek* |
-| ten | \**chøn* | *shon* | *tsøn* | *shöng* | *chen* |
+| see | \**tøn-* | *ton-* | *tøn-* | *tön-* | *ton-* |
+| two | \**shøk* | *sokh* | *shø'* | *shök* | *shok* |
+| ten | \**chøn* | *shon* | *tsøn* | *shöng* | *chon* |
 
 The main regular correspondences:
 
@@ -415,7 +415,9 @@ The main regular correspondences:
 | \**p t k* between vowels | p t k | p t k | p t k | b d g |
 | \**k* | k; kh at the end of a word | k; ' at the end of a word | ch before *i*, *y*; k elsewhere | k; g between vowels |
 | \**-n* at the end of a word | n | n | ng | n |
-| \**o ø y* | å o u | o ø y | o ö ü | o (u in a closed last syllable), e, i |
+| \**o ø y* | å o u | o ø y | o ö ü | u, o, u |
+| \**a e* before *i* in the next syllable | unchanged | unchanged | unchanged | ä, i |
+| \**o ø y* before *i* in the next syllable of an ending | unchanged | unchanged | unchanged | ü, ö, ü |
 
 ### Branch 13.1
 
@@ -523,13 +525,13 @@ Then, in 13.1 alone:
 | \**ølyn* | *ølyn* | woman |
 | \**gøzøk* | *kø̀rø'* | elder sibling |
 | \**tøgøs* | *tøkø̀s* | head |
-| \**byrøt* | *pỳrø'* | nose |
-| \**dalim* | *tàlim* | tongue |
+| \**byrøt* | *pỳrø'* | nose |
+| \**dalim* | *tàlim* | tongue |
 | \**tøp* | *tø'* | foot |
 | \**bøs* | *pø̀s* | snow |
-| \**zegen* | *rekèn* | spring, well |
-| \**biret* | *pìre'* | year |
-| \**dalas* | *tàlas* | earth, soil |
+| \**zegen* | *rekèn* | spring, well |
+| \**biret* | *pìre'* | year |
+| \**dalas* | *tàlas* | earth, soil |
 | \**kerip* | *keri'* | stone |
 | \**bøgøn* | *pø̀kø̀n* | bull |
 | \**bøløk* | *pø̀lø'* | wolf |
@@ -537,10 +539,10 @@ Then, in 13.1 alone:
 | \**sødøm* | *søtø̀m* | milk |
 | \**pirin* | *pirin* | grain |
 | \**dønør* | *tø̀nør* | whole |
-| \**dib-* | *tìp-* | come |
+| \**dib-* | *tìp-* | come |
 | \**zib-* | *rip-* | drink |
 | \**hob-* | *op-* | take |
-| \**sabar* | *sapàr* | five |
+| \**sabar* | *sapàr* | five |
 | \**zøbøl* | *røpø̀l* | hundred |
 
 ### Branch 13.3
@@ -613,59 +615,102 @@ The Southern herders went into cold forest country, cleared fields and settled. 
 
 **Sound changes.** After the two shared Southern changes:
 - S1. \**z* lost its voice and merged with *s*: \**zerek* > *serek*.
-- S2. Voiced stops between vowels weakened: *b* > *v*, *d* > *dh* (as in English *this*), and *g* was lost: \**seber* (blue-roan) > *sever*, \**adar* (summer) > *adhar*, \**bøgøn* (bull) > *been*.
+- S2. Voiced stops between vowels weakened: *b* > *v*, *d* > *dh* (as in English *this*), and *g* was lost: \**seber* (blue-roan) > *sever*, \**adar* (summer) > *adhar*, \**bøgøn* (bull) > *boon*.
 
 Then, in 13.2 alone:
 1. **Lenition, second wave.** Once the old voiced stops had moved out of the way, the voiceless ones became voiced between vowels: \**chepek* > *chebek*, \**haper* (dog) > *haber*, \**lepet* (thin) > *lebet*. This is the same chain as in Welsh.
-2. \**o* became *u* in a closed last syllable: \**otos* (felt tent) > *odus*, \**tolos* (fat) > *tolus*.
-3. **The end of rounding harmony.** *y* and *ø* lost their rounding and became *i* and *e*: \**tøløn* (river) > *telen*, \**ølyk* (white) > *elik*. With *u* from rule 2, 13.2 has five vowels, *i e a o u*.
-4. *ng* at the start of a word became *n*: \**ngen* (I) > *nen*.
+2. **The end of rounding harmony.** Every suffix took one fixed form, the unrounded one.
+3. **The rounded vowels moved round.** \**o* became *u*, \**ø* took its place as *o*, and \**y* became *u* too: \**otos* (felt tent) > *udus*, \**tøløn* (river) > *tolon*, \**ølyk* (white) > *oluk*. For a time there were no front rounded vowels at all.
+4. **Endings wore down.** The genitive \**-ir* lost its *r*, and the past \**-khi* lost its *kh*, so both were a bare *-i*.
+5. **Umlaut.** A vowel moved toward an *i* in the next syllable: *e* rose to *i*, and *a, o, u* moved forward to *ä, ö, ü*. The fronting ran back through the whole word: \**halim* (hand) > *hälim*, \**detik* (seven) > *didik*.
+6. **Final vowels were lost** in words of more than one syllable, and that *-i* with them: \**ølø* (he, she) > *ol*. The umlaut it had caused stayed behind.
+7. *ng* at the start of a word became *n*: \**ngen* (I) > *nen*.
 
-**Grammar.**
-- **Fixed suffixes.** With the rounded front vowels gone, nothing was left to harmonize. Every suffix took one fixed form, mostly the unrounded one: accusative *-en*, genitive *-ir*, dative *-kha*, ablative *-tim*, plural *-nas*.
-- **The traced evidential became a perfect.** A herder reads tracks after the event, so "traced" came to mean "has happened, and the result is here". *-shik* now marks the perfect, and with things the speaker did not see it still carries a hint of "apparently", as the Turkish perfect in *-miş* does.
-- **Seen and smelled merged.** The smelled *-her* fell out of use, and the seen *-me* now covers anything the speaker witnessed with any sense. 13.2 has a three-way system: witnessed *-me*, reported *-san*, and none for one's own deeds.
-- **Coat words became colours.** \**zerek* (bay) is simply *serek* "red", *cheger* (dun) is "yellow", *sever* (blue-roan) is "blue".
+*ä* is the vowel of English *cat*; *ö* and *ü* are as in German. 13.2 has eight vowels, *i e a o u ä ö ü*. The proto's front rounded vowels and these new ones have nothing to do with each other: \**tøp* (foot) went back to *top*, and only its genitive, \**tøpyr*, came forward again as *töp*. English *foot* and *feet* were made in the same way.
+
+**Grammar.** The lost *-i* had carried two of the busiest meanings in the language, and both are now carried by the vowel alone.
+- **The plural.** The old genitive came to be the plural. Herders do not like to say how many animals they have, and instead of a number or a plural they said "of horse", as one says "some of the bread". When the ending vanished, only the changed vowel was left, and it spread from herds to everything else:
+
+| One | | Many | |
+|---|---|---|---|
+| *kelat* | horse | *kelät* | horses |
+| *chebek* | sheep | *chibik* | sheep |
+| *haber* | dog | *häbir* | dogs |
+| *morok* | cow | *mörök* | cows |
+| *udus* | tent | *üdüs* | tents |
+| *aret* | person | *ärit* | people |
+| *top* | foot | *töp* | feet |
+
+  Words whose vowels were all *i* had nothing to change, and words already umlauted, like *hälim*, could not change again. They keep the old plural suffix: *kirik* (lamb), *kiriknas*; *hälim* (hand), *hälimnas*.
+- **A new possessive.** With the genitive gone, the possessor takes the dative *-kh*: *aretkh kelat*, "the person's horse".
+- **The past.** In verbs the lost *-i* was the past tense:
+
+| Now | Past | Meaning |
+|---|---|---|
+| *sar* | *sär* | go |
+| *kham* | *khäm* | eat |
+| *hal* | *häl* | be |
+| *ton* | *tön* | see |
+| *nok* | *nök* | give |
+| *hub* | *hüb* | take |
+| *tsel* | *tsil* | say |
+| *kesh* | *kish* | hear |
+
+  Even the negative follows: \**sar-pe* > *sarp* (does not go), \**sar-pe-khi* > *särp* (did not go). A verb with *i* cannot show the change, so its ending was put back: *dib* (comes), *dibi* (came).
+- **Person endings dropped.** The endings \**-ing* (I) and \**-is* (you) had an *i* of their own. "I go" and "I went" both came out as *säring*. Speakers gave up the endings and put the pronoun first: *nen sar* (I go), *nen sär* (I went).
+- **Case endings are single consonants.** Accusative *-en*, dative *-kh*, locative *-s*, comitative *-bat*. The ablative *-tim* still has its *i*, and umlauts the noun in both numbers: *chäläktim* is "from the fold" and "from the folds".
+- **The traced evidential became a perfect.** A herder reads tracks after the event, so "traced" came to mean "has happened, and the result is here". *-shik* now marks the perfect, always on the past stem, and with things the speaker did not see it still carries a hint of "apparently", as the Turkish perfect in *-miş* does.
+- **Seen and smelled merged.** The smelled *-her* fell out of use, and the seen *-m* now covers anything the speaker witnessed with any sense. 13.2 has a three-way system: witnessed *-m*, reported *-san*, and none for one's own deeds.
+- **Coat words became colours.** \**zerek* (bay) is simply *serek* "red", *chogor* (dun) is "yellow", *sever* (blue-roan) is "blue".
 
 | 13.2 | Gloss | Translation |
 |---|---|---|
-| *Belek chebeken khamshik.* | wolf sheep-ACC eat-PRF | The wolf has eaten the sheep (it seems). |
-| *Kelat chalaktim sarkhime.* | horse fold-ABL go-PST-WIT | The horse left the fold (I saw it go). |
+| *Bolok chebeken khämshik.* | wolf sheep-ACC eat\PST-PRF | The wolf has eaten the sheep (it seems). |
+| *Kelat chäläktim särm.* | horse fold-ABL go\PST-WIT | The horse left the fold (I saw it go). |
+| *Kelät chäläktim särsan.* | horse\PL fold-ABL go\PST-REP | The horses left the fold, they say. |
+| *Kelät sarsan.* | horse\PL go-REP | The horses are going, they say. |
 
 **New words.**
 - *Kesten* (pine), from 8.3 *kés teŋ* "knife tree".
-- *Hesik* (nose), from *hes-* (sniff) with the noun ending of *isik* (track). It replaced *biret*, which had fallen together with *biret* (year).
+- *Hösik* (muzzle, an animal's nose), from *hos-* (sniff) with the noun ending of *isik* (track). A person's nose is still *burot*.
 
 **Speech and use.**
 - **Southern loans to Family 2.** Branch 2.3 took its rounding harmony and the words *kelat-xa* (horse) and *cepek-xa* (sheep) from the Southern herders, before 13.2 itself lost harmony. The lender was most likely the ancestor of 13.7, which kept both rounding and the old *p* (see *Smaller branches*).
-- **Herd talk without herds.** The greeting about the herd survives as a formula, *Seren tolus ej?* "Is the herd fat?", asked even of townspeople who own no animals, and still answered with a flaw.
+- **Herd talk without herds.** The greeting about the herd survives as a formula, *Soron tulus ej?* "Is the herd fat?", asked even of townspeople who own no animals, and still answered with a flaw.
+- **One or many.** To use the plain *kelat* of a neighbour's animals is polite, since it does not say that they have more than one. The answer to "Are those your *kelät*?" is always "My *kelat*".
 
 **Words.**
 
 | Proto | 13.2 | Meaning |
 |---|---|---|
 | \**aret* | *aret* | person |
-| \**ølyn* | *elin* | woman |
-| \**øtøs* | *edes* | father |
-| \**tøgøs* | *tees* | head |
-| \**byrøt* | *biret* | nose (replaced, see New words) |
-| \**tøløn* | *telen* | river |
+| \**ølyn* | *olun* | woman |
+| \**øtøs* | *odos* | father |
+| \**tøgøs* | *toos* | head |
+| \**halim* | *hälim* | hand |
+| \**tøp* | *top* | foot |
+| \**ørøk* | *orok* | heart |
+| \**tøløn* | *tolon* | river |
 | \**zegen* | *seen* | spring, well |
-| \**bøs* | *bes* | snow |
-| \**khølyk* | *khelik* | night |
+| \**bøs* | *bos* | snow |
+| \**khølyk* | *kholuk* | night |
+| \**hosor* | *husur* | wind |
 | \**zerek* | *serek* | bay; now "red" |
-| \**chøkør* | *cheger* | dun; now "yellow" |
+| \**chøkør* | *chogor* | dun; now "yellow" |
 | \**seber* | *sever* | blue-roan; now "blue" |
-| \**ølyk* | *elik* | white |
-| \**bøgøn* | *been* | bull |
+| \**ølyk* | *oluk* | white |
+| \**bøgøn* | *boon* | bull |
+| \**mørøk* | *morok* | cow |
 | \**chepek* | *chebek* | sheep |
 | \**haper* | *haber* | dog |
-| \**sødøm* | *sedhem* | milk |
-| \**otos* | *odus* | felt tent |
-| \**tolos* | *tolus* | fat |
+| \**bøløk* | *bolok* | wolf |
+| \**sødøm* | *sodhom* | milk |
+| \**otos* | *udus* | felt tent |
+| \**tolos* | *tulus* | fat |
 | \**lepet* | *lebet* | thin |
+| \**detik* | *didik* | seven |
 | \**sabar* | *savar* | five |
-| \**zøbøl* | *sevel* | hundred |
+| \**zøbøl* | *sovol* | hundred |
 
 ### Smaller branches
 

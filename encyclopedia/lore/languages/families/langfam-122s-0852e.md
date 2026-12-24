@@ -42,44 +42,48 @@ The ancestor of the family was spoken 9,000 years ago or more on the highest and
 |---|---|
 | Spoken | 9,000 years ago or more, around 12°S 85°E |
 | Homeland | cool, very wet temperate rainforest on steep ridges around 1,600 m; gardens of tubers and beans on terraces scattered over the slopes, often hours apart; pigs |
-| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb; case suffixes |
+| Typology | agglutinative, suffixing; pitch accent; nominative–accusative; subject–object–verb; case suffixes |
 | Signature | associated motion: ten verb suffixes say whether an act was done while going, while coming, on the way uphill, on arrival home, and so on |
 | Neighbours then | the ancestors of [[langfam-125s-0821e|Family 55]] on the ridges to the west; other peoples of the old mosaic to the east, whose languages are lost |
 
 ### Sounds
 
-**Consonants.** Twenty-one. Four sonorants come in a voiceless form, written with a leading *h*: *hm*, *hn*, *hl* and *hw*, breathed rather than voiced, like a whispered *m*, *n*, *l* or *w*. The letter *c* stands for the *th* of English *thin*, and *x* for the *sh* of *ship*.
+**Consonants.** Twenty-nine. The large number comes from two finishing touches that a consonant can take. A raised *ʲ* marks a **palatalised** consonant, said with the tongue lifted towards *y*, like the *n* of *onion*. A raised *ʷ* marks a **rounded** one, said with the lips pushed forward, like the *qu* of *quick*. Palatalising goes with the front of the mouth and rounding with the back, so no consonant can take both.
 
-| | Labial | Dental, alveolar | Postalveolar | Velar | Glottal |
-|---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | | \**k* | |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Fricative | | \**c* (/θ/), \**s* | \**x* (/ʃ/) | | \**h* |
-| Nasal | \**m* | \**n* | | \**ŋ* | |
-| Voiceless nasal | \**hm* | \**hn* | | | |
-| Lateral | | \**l* | | | |
-| Voiceless lateral | | \**hl* | | | |
-| Trill | | \**r* | | | |
-| Glide | \**w*, \**hw* | | \**y* | | |
+| | Labial | Alveolar | Palatalised | Postalveolar, palatal | Velar | Uvular |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**tʲ* | | \**k*, \**kʷ* | \**q*, \**qʷ* |
+| Voiced stop | \**b* | \**d* | \**dʲ* | | \**g*, \**gʷ* | |
+| Fricative | \**f* | \**s*, \**z* | \**sʲ* | \**š* | \**x*, \**xʷ* | |
+| Nasal | \**m* | \**n* | \**mʲ*, \**nʲ* | | | |
+| Lateral | | \**l* | \**lʲ* | | | |
+| Trill | | \**r* | \**rʲ* | | | |
+| Glide | \**w* | | | \**y* | | |
 
-**Vowels.** Six: *i e æ a o u*, where *æ* is the vowel of English *cat*.
+*š* is the *sh* of *ship*, *x* the *ch* of *loch*, and *q* a *k* made at the uvula.
 
-**Syllables and stress.** Syllables are CV or CVC, or begin with a vowel at the start of a word, and only *n, l, r* and *s* close a syllable. Stress falls on the second syllable of the word.
+**Vowels.** Five: *i e a o u*, with no length. After a palatalised consonant they are said a little further forward, as in Russian.
+
+**Syllables.** A syllable is (C)V(C), and a stop or fricative at its start may be followed by a liquid or glide: \**brip* "path", \**swux* "man". Consonants with a raised letter never close a syllable.
+
+**The high.** One syllable of a word is said on a higher pitch, marked with an acute; words of one syllable are left unmarked. The place of the high belongs to the root, and case and motion suffixes stay low. The one prefix of the family, the negative \**ú-*, takes the high for itself and wipes out that of the root: \**apúq-so* "ate", \**ú-apuq-so* "did not eat". A refusal is therefore high at the start and flat to the end.
+
+**The melting *y*.** An ending that begins with *y* melts into a root that ends in *t, d, s, n, l, r* or *m*, and leaves that consonant palatalised: \**šímʲil* "axe" with the object ending \**-yi* gives \**šímʲilʲ-i*, and \**wuzól-* "plant" with the future \**-yu* gives \**wuzólʲ-u-*. Other roots keep the *y* whole: \**kʷlúyaf-yi* "the tuber". Some of the palatalised consonants inside roots may have come about in the same way.
 
 ### Nouns
 
-Nouns take case suffixes; there is no gender or article. The plural \**-gu* is optional.
+Nouns take case suffixes; there is no gender or article. The plural \**-og* is optional.
 
 | Case | Suffix | Example |
 |---|---|---|
-| Subject | none | \**dæwu* "the man" |
-| Object | \**-hæ* | \**ocu-hæ* "the tuber" (as object) |
-| Of | \**-ri* | \**hnæya-ri holo* "mother's house" |
-| At | \**-ne* | \**bura-ne* "in the garden" |
-| From | \**-cu* | \**holo-cu* "from the house" |
-| To | \**-wæ* | \**gumo-wæ* "to the ridge" |
+| Subject | none | \**swux* "the man" |
+| Object | \**-yi*, melting into some roots | \**kʷlúyaf-yi* "the tuber", \**šímʲilʲ-i* "the axe" (as object) |
+| Of | \**-rʲi* | \**gúme-rʲi pra* "mother's house" |
+| At | \**-le* | \**dlúfma-le* "in the garden" |
+| From | \**-no* | \**pra-no* "from the house" |
+| To | \**-xa* | \**nir-xa* "to the ridge" |
 
-Space is reckoned by the sun and the slope: \**caro-hwa* "sunrise side" (literally "sun-coming") and \**caro-tus* "sunset side" ("sun-leaving"), both made with the motion suffixes below, and \**gumo-wæ* "ridgewards" against \**yalo-wæ* "riverwards" for up and down.
+Space is reckoned by the sun and the slope: \**dyu-ti* "sunrise side" (literally "sun-coming") and \**dyu-bo* "sunset side" ("sun-leaving"), both made with the motion suffixes below, and \**nir-xa* "ridgewards" against \**kof-xa* "riverwards" for up and down.
 
 ### Verbs
 
@@ -87,53 +91,53 @@ The verb carries, in order: the root, an **associated-motion** suffix, aspect, t
 
 **Associated motion.** The signature. An act is rarely just done; it is done on the way somewhere. Ten suffixes say how:
 
-| Suffix | Meaning | Example with \**pæsi-* "eat" |
+| Suffix | Meaning | Example with \**apúq-* "eat" |
 |---|---|---|
-| \**-lo* | while going along | \**pæsi-lo* "eat as one goes" |
-| \**-hwa* | while coming towards here | \**pæsi-hwa* "eat on the way here" |
-| \**-dæ* | go somewhere and do it | \**pæsi-dæ* "go and eat" |
-| \**-mi* | come here and do it | \**pæsi-mi* "come and eat" |
-| \**-tus* | do it and then leave | \**pæsi-tus* "eat and go" |
-| \**-yar* | do it and then go home | \**pæsi-yar* "eat and head home" |
-| \**-ce* | on the way uphill | \**pæsi-ce* "eat while climbing" |
-| \**-xu* | on the way downhill | \**pæsi-xu* "eat while going down" |
-| \**-gol* | while going round, from plot to plot | \**pæsi-gol* "eat here and there" |
-| \**-hne* | on arriving home | \**pæsi-hne* "eat on getting home" |
+| \**-lay* | while going along | \**apúq-lay* "eat as one goes" |
+| \**-ti* | while coming towards here | \**apúq-ti* "eat on the way here" |
+| \**-kʷu* | go somewhere and do it | \**apúq-kʷu* "go and eat" |
+| \**-twi* | come here and do it | \**apúq-twi* "come and eat" |
+| \**-bo* | do it and then leave | \**apúq-bo* "eat and go" |
+| \**-fri* | do it and then go home | \**apúq-fri* "eat and head home" |
+| \**-kla* | on the way uphill | \**apúq-kla* "eat while climbing" |
+| \**-zu* | on the way downhill | \**apúq-zu* "eat while going down" |
+| \**-gʷi* | while going round, from plot to plot | \**apúq-gʷi* "eat here and there" |
+| \**-tʲwa* | on arriving home | \**apúq-tʲwa* "eat on getting home" |
 
-The suffixes probably grew from verbs of motion that once followed the main verb as a series ("eat go", "eat climb"); \**-lo* still matches \**ula-* "go". Scholars link the system to the homeland: a household's terraces lay scattered over steep ridges, a day was spent walking between them, and so much of life happened on the path that a grammar of the path took shape.
+The suffixes probably grew from verbs of motion that once followed the main verb as a series ("eat go", "eat climb"); \**-lay* still matches \**láyi-* "go". Scholars link the system to the homeland: a household's terraces lay scattered over steep ridges, a day was spent walking between them, and so much of life happened on the path that a grammar of the path took shape.
 
-**Aspect and person.** After the motion suffix come aspect (none for ongoing, \**-ŋi* completed, \**-bo* future) and the subject's person: \**-n* (I), \**-s* (you), none (he, she, it), \**-nar* (we), \**-sar* (you all), \**-ar* (they). Moods follow: \**-ko* for questions and \**-he* for commands. Negation is a prefix, \**hu-*. A full verb: \**bæta-dæ-bo-n* "I shall go and plant".
+**Aspect and person.** After the motion suffix come aspect (none for ongoing, \**-so* completed, \**-yu* future) and the subject's person: \**-k* (I), \**-t* (you), none (he, she, it), \**-kog* (we), \**-tog* (you all), \**-og* (they). The plurals hold the plural \**-og* of nouns, which swallows a vowel before it: \**apúq-sog* "they ate". Moods follow: \**-ša* for questions and \**-to* for commands. Negation is a prefix, \**ú-*. A full verb: \**wuzól-kʷu-yu-k* "I shall go and plant".
 
 ### Pronouns
 
-Free pronouns are used for emphasis, since the verb carries the subject. They take the case endings: \**næ-hæ* "me", \**hwi-wæ* "to you".
+Free pronouns are used for emphasis, since the verb carries the subject. The plurals are made with \**-og*, which swallows the vowel of the singular. They take the case endings: \**sʲu-yi* "me", \**qʷo-xa* "to you".
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**næ* | \**nægu* |
-| 2nd | \**hwi* | \**hwigu* |
-| 3rd | \**ota* | \**otagu* |
+| 1st | \**sʲu* | \**sʲog* |
+| 2nd | \**qʷo* | \**qʷog* |
+| 3rd | \**tu* | \**tog* |
 
 ### Word order
 
-Subject, object, verb. Possessors come before what they own, in \**-ri*; adjectives and numerals come before nouns; relative clauses come before nouns too, with the verb in a participle in \**-si*: \**bura-ne bæta-ŋi-si rumo* "the beans planted in the garden".
+Subject, object, verb. Possessors come before what they own, in \**-rʲi*; adjectives and numerals come before nouns; relative clauses come before nouns too, with the verb in a participle in \**-bu*: \**dlúfma-le wuzól-so-bu qʷowíg* "the beans planted in the garden".
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Dæwu ocu-hæ pæsi-lo-ŋi.* | man tuber-OBJ eat-GOING-PFV | The man ate a tuber as he walked. |
-| \**Næ bura-ne rumo-hæ bæta-dæ-bo-n.* | 1SG garden-AT bean-OBJ plant-GO.AND-FUT-1SG | I shall go and plant beans in the garden. |
-| \**Ota yusa-hæ mixo-ce-ŋi.* | 3SG dog-OBJ see-UPHILL-PFV | She saw the dog on the way up. |
-| \**Hwi næ-wæ kabu-hæ xala-lo-s-ko?* | 2SG 1SG-TO axe-OBJ give-GOING-2SG-Q | Would you give me the axe, as we go along? |
+| \**Swux kʷlúyaf-yi apúq-lay-so.* | man tuber-OBJ eat-GOING-PFV | The man ate a tuber as he walked. |
+| \**Sʲu dlúfma-le qʷowíg-yi wuzól-kʷu-yu-k.* | 1SG garden-AT bean-OBJ plant-GO.AND-FUT-1SG | I shall go and plant beans in the garden. |
+| \**Tu xenʲ-i srétar-kla-so.* | 3SG dog-OBJ see-UPHILL-PFV | She saw the dog on the way up. |
+| \**Qʷo sʲu-xa šímʲilʲ-i rʲap-lay-t-ša?* | 2SG 1SG-TO axe-OBJ give-GOING-2SG-Q | Would you give me the axe, as we go along? |
 
 ### Speech and use
 
-- **Talking while walking.** Weighty matters were raised side by side on the path, not face to face at a hearth. Even when both speakers are sitting still, a request is softened by putting its verb in the going-along form \**-lo*, as in the last example: it presents the request as something said in passing, on the way, which the other can let fall without either losing face. A request in the bare form, with no motion suffix, is a demand.
-- **Silence on arrival.** Someone who arrives at another household's terrace or house stands silent until the host speaks first. The host's first words are always about the path: "you have come up" (\**hwæti-ce-ŋi-s*), "you have come down". The visitor answers by naming the ridge or stream they crossed.
-- **Leaving.** One never simply leaves. One announces what one will do on the way: "I shall eat and go" (\**pæsi-tus-bo-n*), even if there is nothing to eat. To leave without a motion suffix on one's last words was rude.
-- **Kinship** is of the *Iroquois* type: a father's brother is "father" and a mother's sister "mother", and their children are siblings; but a father's sister (\**taxi*) and a mother's brother (\**goro*) have their own terms, and their children are cross cousins (\**hlewi*), the proper partners in marriage.
-- **Colours.** Five terms: \**hnulu* (black, also "night"), \**isæ* (white), \**rægu* (red, "blood"), \**pela* (yellow) and \**hmæca* (green and blue, the colour of moss and of distant ridges).
+- **Talking while walking.** Weighty matters were raised side by side on the path, not face to face at a hearth. Even when both speakers are sitting still, a request is softened by putting its verb in the going-along form \**-lay*, as in the last example: it presents the request as something said in passing, on the way, which the other can let fall without either losing face. A request in the bare form, with no motion suffix, is a demand.
+- **Silence on arrival.** Someone who arrives at another household's terrace or house stands silent until the host speaks first. The host's first words are always about the path: "you have come up" (\**pokyéq-kla-so-t*), "you have come down". The visitor answers by naming the ridge or stream they crossed.
+- **Leaving.** One never simply leaves. One announces what one will do on the way: "I shall eat and go" (\**apúq-bo-yu-k*), even if there is nothing to eat. To leave without a motion suffix on one's last words was rude.
+- **Kinship** is of the *Iroquois* type: a father's brother is "father" and a mother's sister "mother", and their children are siblings; but a father's sister (\**trónʲim*) and a mother's brother (\**nʲebnʲí*) have their own terms, and their children are cross cousins (\**rʲef*), the proper partners in marriage.
+- **Colours.** Five terms: \**fítʲyi* (black, also "night"), \**mʲaš* (white), \**rélub* (red, "blood"), \**rab* (yellow) and \**féqyu* (green and blue, the colour of moss and of distant ridges).
 
 ### Vocabulary
 
@@ -141,70 +145,70 @@ The vocabulary is that of terrace gardeners on cold, wet ridges: tubers, beans, 
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hulæ* | person | |
-| \**dæwu* | man | |
-| \**inæ* | woman | |
-| \**xemi* | child | |
-| \**bado* | father; father's brother | |
-| \**hnæya* | mother; mother's sister | |
-| \**taxi* | father's sister | |
-| \**goro* | mother's brother | |
-| \**sæla* | sibling; parallel cousin | |
-| \**hlewi* | cross cousin | |
-| \**amis* | spouse | |
-| \**hmuri* | the dead | |
-| \**hwæce* | ghost | |
-| \**topu* | head | |
-| \**ixa* | eye | |
-| \**sige* | hand; five | |
-| \**dolæ* | leg, foot | |
-| \**mila* | bone | |
-| \**rægu* | blood; red | |
-| \**hmæno* | heart | |
-| \**obu* | water | |
-| \**sæwi* | rain | |
-| \**hmula* | mist | |
-| \**hnæca* | stream | |
-| \**yalo* | river; down | |
-| \**gumo* | ridge; up | |
-| \**dica* | terrace | |
-| \**tihu* | path | |
-| \**mewi* | stone | |
-| \**hloma* | forest | |
-| \**dasi* | tree | |
-| \**hwico* | tree fern | |
-| \**hiyo* | fire | |
-| \**caro* | sun | |
-| \**mehu* | the great moon; a month | |
-| \**yæri* | the small moon | |
-| \**xædo* | star | |
-| \**soma* | day | |
-| \**hnulu* | night; black | |
-| \**sixe* | cold | |
-| \**bura* | garden | |
-| \**ocu* | tuber | |
-| \**rumo* | bean | |
-| \**kalo* | nut | |
-| \**gæna* | pig | |
-| \**yusa* | dog | |
-| \**holo* | house | |
-| \**kabu* | axe | |
-| \**ula-* | go | Source of \**-lo* |
-| \**hwæti-* | come | |
-| \**teni-* | arrive | |
-| \**mixo-* | see | |
-| \**tæho-* | know | |
-| \**gile-* | say | |
-| \**pæsi-* | eat | |
-| \**xala-* | give | |
-| \**hmeta-* | take | |
-| \**bæta-* | plant | |
-| \**hlobi-* | die | |
-| \**hwæn*, \**loci*, \**dusa*, \**mege* | one, two, three, four | |
+| \**nʲeyóš* | person | |
+| \**swux* | man | |
+| \**usí* | woman | |
+| \**kuwút* | child | |
+| \**raf* | father; father's brother | |
+| \**gúme* | mother; mother's sister | |
+| \**trónʲim* | father's sister | |
+| \**nʲebnʲí* | mother's brother | |
+| \**qomúq* | sibling; parallel cousin | |
+| \**rʲef* | cross cousin | |
+| \**mʲétsox* | spouse | |
+| \**biy* | the dead | |
+| \**sázqʷrax* | ghost | |
+| \**net* | head | |
+| \**puq* | eye | |
+| \**iló* | hand; five | |
+| \**bónu* | leg, foot | |
+| \**betóp* | bone | |
+| \**rélub* | blood; red | |
+| \**yinʲó* | heart | |
+| \**qrif* | water | |
+| \**tlut* | rain | |
+| \**gʷo* | mist | |
+| \**šrup* | stream | |
+| \**kof* | river; down | |
+| \**nir* | ridge; up | |
+| \**trudtá* | terrace | |
+| \**brip* | path | |
+| \**plik* | stone | |
+| \**lísas* | forest | |
+| \**šal* | tree | |
+| \**fwuf* | tree fern | |
+| \**qar* | fire | |
+| \**dyu* | sun | |
+| \**bóqlʲud* | the great moon; a month | |
+| \**den* | the small moon | |
+| \**mʲo* | star | |
+| \**tid* | day | |
+| \**fítʲyi* | night; black | |
+| \**wólme* | cold | |
+| \**dlúfma* | garden | |
+| \**kʷlúyaf* | tuber | |
+| \**qʷowíg* | bean | |
+| \**tak* | nut | |
+| \**xʷlúlok* | pig | |
+| \**xen* | dog | |
+| \**pra* | house | |
+| \**šímʲil* | axe | |
+| \**láyi-* | go | Source of \**-lay* |
+| \**pokyéq-* | come | |
+| \**lité-* | arrive | |
+| \**srétar-* | see | |
+| \**fu-* | know | |
+| \**muk-* | say | |
+| \**apúq-* | eat | |
+| \**rʲap-* | give | |
+| \**zig-* | take | |
+| \**wuzól-* | plant | |
+| \**dʲírwam-* | die | |
+| \**qʷu*, \**yib*, \**šif*, \**lax* | one, two, three, four | |
 
-**Loans.** From the resettlers of [[langfam-038s-1026e|Family 25]], who came to hold the land to the east and north long after the proto, branch 98.1 took words for the condition of the ground. It heard Family 25's glottalised sonorants as its own voiceless ones: \**'nok* (blight) became *hnoku* and \**'malak* (warning post) *hmalaka*, while \**dap* (safe ground) became *dabu*. The branch now sorts its gardens as Family 25 does its places, into safe, blighted and bright ground.
+**Loans.** From the resettlers of [[langfam-038s-1026e|Family 25]], who came to hold the land to the east and north long after the proto, branch 98.1 took words for the condition of the ground. It heard Family 25's glottalised sonorants as its own palatalised ones, the nearest thing it had to a special *n* or *m*: \**'nok* (blight) became *nʲok* and \**'malak* (warning post) *mʲálak*, while \**dap* (safe ground) stayed *dap*. The branch now sorts its gardens as Family 25 does its places, into safe, blighted and bright ground.
 
 ### In the daughters
 
-- **Branch 98.1** (about 270,000 speakers, around 11°S 83°E, in temperate rainforest near 1,650 m, all farmers) is the branch that borders Family 25 and took its words for ground. It kept all ten motion suffixes and added an eleventh, *-hnoku*, "on the way past blighted ground", from the loan, for acts done hurriedly where one should not linger.
-- **Branch 98.2** (about 190,000, around 12°S 83°E, in subtropical cloud forest near 1,600 m, all farmers) lost its voiceless sonorants, which merged with *h* + vowel or with the plain sounds. It turned the going-along \**-lo* into a pure mark of politeness: in 98.2 every request carries it, and it no longer has anything to do with walking.
+- **Branch 98.1** (about 270,000 speakers, around 11°S 83°E, in temperate rainforest near 1,650 m, all farmers) is the branch that borders Family 25 and took its words for ground. It kept all ten motion suffixes and added an eleventh, *-nʲok*, "on the way past blighted ground", from the loan, for acts done hurriedly where one should not linger.
+- **Branch 98.2** (about 190,000, around 12°S 83°E, in subtropical cloud forest near 1,600 m, all farmers) lost its palatalised consonants, which became plain consonants, with a *y* after them at the start of a word. It turned the going-along \**-lay* into a pure mark of politeness: in 98.2 every request carries it, and it no longer has anything to do with walking.

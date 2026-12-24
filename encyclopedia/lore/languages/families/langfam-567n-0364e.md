@@ -37,58 +37,73 @@ The language has no known relatives. It is the speech of the northernmost [[lamh
 
 ### Sounds
 
-Sixteen consonants, rich in voiced fricatives, most of them written with digraphs: *v*, *dh* (as in *this*), *z*, *zh* (as in *pleasure*), *gh* (a soft rasping *g*), beside *p t k*, *f s h*, *m n*, *l r*, *w*. *l* and *n* can form a syllable on their own, written *ḷ* and *ṇ*: \**ḷdhov* "grandparent". Five vowels, *a e i o u*. Stress falls on the last syllable of the root.
+Twenty-nine consonants. The stops are made at five places, and at each there is a plain one, one with a puff of breath, and a voiced one:
+
+| | Lips | Teeth | Curled tongue | Palate | Back |
+|---|---|---|---|---|---|
+| Plain | \**p* | \**t* | \**ʈ* | \**c* | \**k* |
+| With breath | \**pʰ* | \**tʰ* | \**ʈʰ* | \**cʰ* | \**kʰ* |
+| Voiced | \**b* | \**d* | \**ɖ* | \**j* | \**g* |
+| Nasal | \**m* | \**n* | \**ɳ* | \**ñ* | \**ŋ* |
+| Fricative | | \**s* | \**ʂ* | \**š* | |
+| Liquid | | \**l*, \**r* | \**ɭ* | | |
+
+with \**v*, \**y* and \**h*. A small \**ʰ* is a puff of breath after the stop. The letters with a tail are **retroflex**, made with the tip of the tongue curled back against the roof of the mouth. \**c* and \**j* are stops at the hard palate, a little like *ch* and *j*, and \**ñ* is the *ñ* of Spanish. The whole system is close to that of Hindi.
+
+Six vowels, \**a e i o u* and \**ɨ*, an *i* with the tongue drawn back. Syllables have at most one consonant on each side. Stress falls on the last syllable of the root.
+
+**Curling.** A \**t*, \**d* or \**n* standing before a retroflex curls to match it. The prefix \**ñɨt-* "up" keeps its *t* in \**ñɨtya* "parent", but in \**ñɨʈʂimje* "great-grandparent" it has become \**ʈ*. Sanskrit has a like rule. Because verbs take their endings after so many other pieces, a curled sound may run through half a sentence-word: \**ruʈarɭa* "saw the ice".
 
 ### Grammar
 
-**Polysynthetic and verb-final.** The verb comes last and holds the clause: a person prefix, an incorporated noun, the root and a tense suffix. Person prefixes are active–stative: \**a-* (I, acting), \**ma-* (I, undergoing), \**i-* (you, acting), \**mi-* (you, undergoing), and none for the third person. Tense is \**-ur* (past) or none (present). So \**aghoḷur* "I came", but \**mazoghur* "I froze".
+**Polysynthetic and verb-final.** The verb comes last and holds the clause: a person prefix, an incorporated noun, the root and a tense suffix. Person prefixes are active–stative: \**di-* (I, acting), \**laŋ-* (I, undergoing), \**loʈ-* (you, acting), \**lɨ-* (you, undergoing), and none for the third person. Tense is \**-ɭa* (past) or none (present). So \**digagojɭa* "I came", but \**laŋŋucyišɭa* "I froze".
 
-**Numbered generations.** The family's signature. A Lamhankhē reaches adulthood at about sixty and may live six hundred years, so a hold can have nine generations alive at once. Kin terms are built from \**ḷ-* (up), \**ṇ-* (down) and a numeral:
+**Numbered generations.** The family's signature. A Lamhankhē reaches adulthood at about sixty and may live six hundred years, so a hold can have nine generations alive at once. Kin terms are built from \**ñɨt-* (up), \**ʈʰis-* (down) and a numeral:
 
 | Term | Literally | Covers |
 |---|---|---|
-| \**ḷezh* | up-one | parent |
-| \**ḷdhov* | up-two | grandparent |
-| \**ḷghil* | up-three | great-grandparent |
-| \**ḷṇvi* | up-nine | the eldest living ancestor of the hold |
-| \**ṇezh* | down-one | child |
-| \**ṇdhov* | down-two | grandchild |
-| \**veza* | level | sibling, cousin of one's own generation |
+| \**ñɨtya* | up-one | parent |
+| \**ñɨttʰatña* | up-two | grandparent |
+| \**ñɨʈʂimje* | up-three | great-grandparent |
+| \**ñɨtjatʰuš* | up-nine | the eldest living ancestor of the hold |
+| \**ʈʰisya* | down-one | child |
+| \**ʈʰistʰatña* | down-two | grandchild |
+| \**dakepaŋ* | level | sibling, cousin of one's own generation |
 
-The numerals are \**ezh* (1), \**dhov* (2), \**ghil* (3), \**vaṇ* (4), \**zura* (5), \**ḷdha* (6), \**ovgha* (7), \**zhele* (8) and \**ṇvi* (9). There is no word for "ancestor" in general: each of the dead is remembered by their count.
+The numerals are \**ya* (1), \**tʰatña* (2), \**ʂimje* (3), \**tʰetʰa* (4), \**so* (5), \**yoša* (6), \**da* (7), \**yɨcu* (8) and \**jatʰuš* (9). There is no word for "ancestor" in general: each of the dead is remembered by their count.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ḷghil dhelvazhur.* | up-three ice-see-PAST | My great-grandparent saw the ice (when the hold first came north). |
-| \**Ḷṇvi, aghoḷur.* | up-nine 1.ACT-come-PAST | Eldest, I have come. |
+| \**Ñɨʈʂimje ruʈarɭa.* | up-three ice-see-PAST | My great-grandparent saw the ice (when the hold first came north). |
+| \**Ñɨtjatʰuš, digagojɭa.* | up-nine 1.ACT-come-PAST | Eldest, I have come. |
 
 ### Speech and use
 
-Everyone is addressed by their number, never by name, and a higher number is greater honour. The eldest, \**ḷṇvi*, speaks last in every council, and what they say ends it. The oldest speakers are the grandchildren of those who made the move north, about 1,200 years ago, so the journey is told by people who heard it from those who walked it. The greeting at a camp is a count: the visitor names their place in their own hold ("I am up-four of the lake hold").
+Everyone is addressed by their number, never by name, and a higher number is greater honour. The eldest, \**ñɨtjatʰuš*, speaks last in every council, and what they say ends it. The oldest speakers are the grandchildren of those who made the move north, about 1,200 years ago, so the journey is told by people who heard it from those who walked it. The greeting at a camp is a count: the visitor names their place in their own hold ("I am up-four of the lake hold").
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**ḷazha* | person, one of our kind |
-| \**dhel* | ice; the ice sheet |
-| \**zogh* | frost, cold |
-| \**ghiva* | reindeer |
-| \**olve* | lake |
-| \**nuva* | fish |
-| \**pira* | fire |
-| \**ezhṇa* | sun |
-| \**ḷumi* | the great moon; a month |
-| \**voro* | night; the dark season |
-| \**sev* | snow shelter |
-| \**vazh-* | see |
-| \**ghoḷ-* | come |
-| \**zogh-* | freeze (stative) |
-| \**ḷav-* | hunt |
-| \**dhuṇ-* | die |
-| \**veza* | sibling, cousin |
+| \**gušvatʰañ* | person, one of our kind |
+| \**ru* | ice; the ice sheet |
+| \**ŋucyiš* | frost, cold |
+| \**šañɨ* | reindeer |
+| \**šoñšaba* | lake |
+| \**ʈusep* | fish |
+| \**muda* | fire |
+| \**ʈaɭa* | sun |
+| \**ʈʰe* | the great moon; a month |
+| \**nulʈʰu* | night; the dark season |
+| \**ohɨ* | snow shelter |
+| \**ʈar-* | see |
+| \**gagoj-* | come |
+| \**ŋucyiš-* | freeze (stative) |
+| \**sicod-* | hunt |
+| \**ɳadek-* | die |
+| \**dakepaŋ* | sibling, cousin |
 
 ### Today
 

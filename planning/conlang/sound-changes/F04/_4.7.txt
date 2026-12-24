@@ -1,21 +1,42 @@
 # --- Branch 4.7, from about 2,600 years ago
 S = p t k kʷ q qʷ b d g gʷ
 Fr = s ʃ ɬ χ χʷ ʦ
+C2 = p t k kʷ q qʷ b d g gʷ s ʃ ɬ χ χʷ h m n ŋ l r w y ʔ
+Rs = m n ŋ r l w y
+V4 = a e i u
+Vmid = a e i u
+Vhi = á é í ú
+Vlo = à è ì ù
+Vfa = â ê î û
+Vri = ǎ ě ǐ ǔ
 # 1. The hissing affricate loses its stop (*ts > s), and *tl becomes lh.
 ʦ -> s
 ƛ -> ɬ
 # 2. Every stop at the end of a syllable becomes a glottal stop.
-{S} -> ʔ / _{C}
+{S} -> ʔ / _{C2}
 {S} -> ʔ / _#
 # 3. Every fricative at the end of a syllable becomes h.
-{Fr} -> h / _{C}
+{Fr} -> h / _{C2}
 {Fr} -> h / _#
-# 4. h and a glottal stop together leave only the glottal stop; two glottal stops become one.
-hʔ -> ʔ
-ʔh -> ʔ
 ʔʔ -> ʔ
 hh -> h
-# --- Spelling
+# 4. The glottal stop and h are lost, and the pitch they gave the vowel becomes its tone:
+#    ʔ > high, h > low, hʔ > rising, ʔh > falling. A sonorant beside them stays.
+{Vmid} -> {Vri} / _hʔ
+{Vmid} -> {Vfa} / _ʔh
+({V4})(?=({Rs})?hʔ) => \1̌
+({V4})(?=({Rs})?ʔh) => \1̂
+({V4})(?=({Rs})?ʔ(?:#|{C2})) => \1́
+({V4})(?=({Rs})?h(?:#|{C2})) => \1̀
+([̀́̂̌]|[ǎěǐǔâêîû])({Rs})?[ʔh]+ => \1\2
+# 5. l at the end of a syllable becomes n; r there is lost and lengthens the vowel.
+l -> n / _{C2}
+l -> n / _#
+a([̀́̂̌]?)r(?=#|{C2}) => a\1a
+e([̀́̂̌]?)r(?=#|{C2}) => e\1e
+i([̀́̂̌]?)r(?=#|{C2}) => i\1i
+u([̀́̂̌]?)r(?=#|{C2}) => u\1u
+# --- Spelling (á high, à low, ǎ rising, â falling, a mid)
 χʷ -> qhw
 χ -> qh
 qʷ -> qw
@@ -24,4 +45,3 @@ gʷ -> gw
 ɬ -> lh
 ʃ -> sh
 ŋ -> ng
-ʔ -> '

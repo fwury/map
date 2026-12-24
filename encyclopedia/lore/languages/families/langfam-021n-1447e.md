@@ -37,33 +37,35 @@ Family 103 (southeast Ēkudō rainforest relics) is one of the old families of h
 
 ## The proto-language
 
-Proto-103 was spoken 9,000 years ago or more in the northern hills, where the rainforest gives way to dry forest. It is famous for its **infixes**: pieces of grammar placed not before or after a word but inside it, after its first consonant. Some infixes carry grammar, but the best known carry feeling. Any noun or verb can be said in a dear, a pitied, a scorned or a feared form, and a speaker who leaves them out sounds cold. The three branches agree on the infixes almost sound for sound. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+Proto-103 was spoken 9,000 years ago or more in the northern hills, where the rainforest gives way to dry forest. It is famous for its **infixes**: pieces of grammar placed not before or after a word but inside it, after its first consonant. The infixes sit easily in a language where no syllable may end in a consonant. Some infixes carry grammar, but the best known carry feeling. Any noun or verb can be said in a dear, a pitied, a scorned or a feared form, and a speaker who leaves them out sounds cold. The three branches agree on the infixes almost sound for sound. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 2°N 145°E |
 | Homeland | warm hill rainforest around 800 m, with dry forest in the lowlands to the north; foraging, with fire used to clear the undergrowth in the dry season |
-| Typology | agglutinative, with infixes and suffixes; ergative–absolutive; subject–object–verb; postposed case endings |
+| Typology | agglutinative, with infixes and suffixes; tonal, with four tones; ergative–absolutive; subject–object–verb; postposed case endings |
 | Signature | attitude infixes: dear, pitied, scorned and feared forms of any noun or verb |
 | Neighbours then | the ancestors of Family 121 just to the west, Family 78 in the hills to the north, and Family 52 to the south |
 
 ### Sounds
 
-**Consonants.** Nineteen. The palatals are written with a following *y*: *ty* (/c/), *dy* (/ɟ/), *ny* (/ɲ/), *ly* (/ʎ/); each is a single sound. *j* is the glide /j/, *v* is /v/, and the glottal stop is written with an apostrophe.
+**Consonants.** Seventeen. The palatals are single sounds made with the middle of the tongue: *c* is a *ky*-like stop, and *ñ* the *ny* of "canyon". *ʔ* is the glottal stop and *x* the rough sound at the end of Scottish "loch".
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**ty* | \**k* | \**'* |
-| Voiced stop | \**b* | \**d* | \**dy* | \**g* | |
-| Fricative | \**v* | \**s* | | | \**h* |
-| Nasal | \**m* | \**n* | \**ny* | | |
-| Lateral | | \**l* | \**ly* | | |
-| Trill | | \**r* | | | |
-| Glide | | | \**j* | | |
+| Voiceless stop | \**p* | \**t* | \**c* | \**k* | \**ʔ* |
+| Implosive | \**ɓ* | \**ɗ* | \**ʄ* | | |
+| Fricative | | \**s* | | \**x* | |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
+| Lateral and glide | \**w* | \**l* | \**y* | | |
 
-**Vowels.** Five: *a, e, i, o, u*.
+*ɓ, ɗ* and *ʄ* are **implosives**, said with the larynx moving down and the air drawn in. There are no plain *b, d, g*, a trait shared with Family 52 to the south.
 
-**Syllables and stress.** Every word begins with a consonant; a word that seems to begin with a vowel begins with the glottal stop, \**'ama* "fish". Syllables are CV or CVC, closed by a nasal or the glottal stop. Stress falls on the first vowel of the root, so an infix never takes it.
+**Vowels.** Six plain, *a, e, i, ɨ, o, u*, where *ɨ* is made high in the middle of the mouth, and three nasal, *ã, ĩ, ũ*.
+
+**Tone.** Every syllable carries one of four tones: high (*á*), low (*à*), rising (*ǎ*) or falling (*â*). Two of them alone tell the second persons apart: \**ɓǐ* is "you" and \**ɓî* "you all". When two rising tones met in one word, the first was said as a plain high, as Mandarin does with its low third tone: \**yǒmǒ* "hunt" was spoken [jómǒ]. The spelling keeps the full tone.
+
+**Syllables.** CV, without exception. Every word begins with a consonant, if only the glottal stop, no two consonants meet, and none ends a word. An infix is therefore always a vowel and a consonant, in that order, so that the word is still made of CV syllables when it has gone in. An infix brings its own tone, and the root keeps its tones on its own vowels.
 
 ### Nouns
 
@@ -72,44 +74,44 @@ Proto-103 is **ergative**: the subject of a transitive verb takes the ergative e
 | Case | Ending |
 |---|---|
 | Absolutive | — |
-| Ergative | \**-dyo* |
-| Dative | \**-ma* |
-| Locative | \**-ba* |
-| Ablative | \**-tye* |
+| Ergative | \**-sê* |
+| Dative | \**-pâ* |
+| Locative | \**-ɓô* |
+| Ablative | \**-cɨ̌* |
 
-The plural of nouns for people is an infix, \**<ir>*: \**kuri* "man", \**k<ir>uri* "men".
+The plural of nouns for people is an infix, \**<èn>*: \**kǎʄú* "man", \**k<èn>ǎʄú* "men".
 
 ### Verbs
 
-The verb agrees with its absolutive in person: \**-ka* (I), \**-ny* (you), none (he, she, it), \**-mu* (we), \**-nyu* (you all), \**-ri* (they). Aspect and tense are:
-- completed: the infix \**<en>*: \**kama* "eat", \**k<en>ama* "ate";
-- future: the suffix \**-lyi*: \**kama-lyi* "will eat";
+The verb agrees with its absolutive in person: \**-mǎ̃* (I), \**-ʄǐ* (you), none (he, she, it), \**-ŋǔ̃* (we), \**-ɗǔ* (you all), \**-ʄú* (they). Aspect and tense are:
+- completed: the infix \**<ǎl>*: \**mêɗɨ̀* "eat", \**m<ǎl>êɗɨ̀* "ate";
+- future: the suffix \**-ñě*: \**mêɗɨ̀-ñě* "will eat";
 - ongoing: the bare stem.
 
 ### Attitude infixes
 
 The family's signature is a set of four infixes that say how the speaker feels about a person, thing or act. They go after the first consonant of the root, outside any grammatical infix:
 
-| Infix | Attitude | \**kuri* "man" | \**kama* "eat" |
+| Infix | Attitude | \**kǎʄú* "man" | \**mêɗɨ̀* "eat" |
 |---|---|---|---|
-| \**<ely>* | dear: small, loved | \**k<ely>uri* "dear man", of a husband or a little boy | \**k<ely>ama* "eat sweetly", of a baby |
-| \**<u'>* | pitied: poor, unlucky | \**k<u'>uri* "poor man", of a widower or a sick man | \**k<u'>ama* "eat a little", of the hungry |
-| \**<ar>* | scorned | \**k<ar>uri* "a so-called man" | \**k<ar>ama* "gobble" |
-| \**<ony>* | feared: powerful, dangerous, to be kept at a distance | \**k<ony>uri* "a man to be feared", a killer or a stranger | \**k<ony>ama* "devour", of a spirit, a sickness or a flood |
+| \**<úñ>* | dear: small, loved | \**k<úñ>ǎʄú* "dear man", of a husband or a little boy | \**m<úñ>êɗɨ̀* "eat sweetly", of a baby |
+| \**<ɨ̀m>* | pitied: poor, unlucky | \**k<ɨ̀m>ǎʄú* "poor man", of a widower or a sick man | \**m<ɨ̀m>êɗɨ̀* "eat a little", of the hungry |
+| \**<âp>* | scorned | \**k<âp>ǎʄú* "a so-called man" | \**m<âp>êɗɨ̀* "gobble" |
+| \**<ɨ̌c>* | feared: powerful, dangerous, to be kept at a distance | \**k<ɨ̌c>ǎʄú* "a man to be feared", a killer or a stranger | \**m<ɨ̌c>êɗɨ̀* "devour", of a spirit, a sickness or a flood |
 
-With a grammatical infix, the attitude infix comes first: \**k<ar><en>ama* "gobbled".
+With a grammatical infix, the attitude infix comes first: \**m<âp><ǎl>êɗɨ̀* "gobbled".
 
-**Where infixes came from.** All the infixes were once prefixes. Because every root begins with a consonant, a prefix such as \**ar-* stood before a consonant, and the two swapped places: \**ar-kuri* became \**k-ar-uri*. The same thing happened in many languages of Earth, which is how infixes usually arise. The swap was complete before the proto-language split, and none of the branches has a trace of the old prefixes.
+**Where infixes came from.** All the infixes were once prefixes. A prefix such as \**âp-* ended in a consonant and stood before a root that began with one. When the language stopped allowing consonants to meet, the prefix and the first consonant of the root swapped places: \**âp-kǎʄú* became \**k-âp-ǎʄú*, with every syllable open. The same thing happened in many languages of Earth, which is how infixes usually arise. The swap was complete before the proto-language split, and none of the branches has a trace of the old prefixes.
 
 ### Pronouns
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**'ako* | \**mun* |
-| 2nd | \**'iny* | \**nyun* |
-| 3rd | \**hu* | \**ri* |
+| 1st | \**ʔá* | \**là* |
+| 2nd | \**ɓǐ* | \**ɓî* |
+| 3rd | \**tì̃* | \**ʄú* |
 
-Pronouns take the ergative like nouns (\**'ako-dyo* "I", acting), and they take the attitude infixes too: \**'<u'>ako* "poor me" is the commonest way to complain.
+Pronouns take the ergative like nouns (\**ʔá-sê* "I", acting), and they take the attitude infixes too: \**ʔ<ɨ̀m>á* "poor me" is the commonest way to complain.
 
 ### Word order
 
@@ -119,103 +121,103 @@ Subject, object, verb. Possessors and adjectives come before the noun. Postposed
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kuri-dyo buvo t<en>eri.* | man-ERG pig hunt<CMPL> | The man hunted a pig. |
-| \**Dy<ely>opi-dyo 'ama k<en>ama.* | child<DEAR>-ERG fish eat<CMPL> | The little darling ate the fish. |
-| \**Kuri-dyo buvo k<ar><en>ama.* | man-ERG pig eat<SCORN><CMPL> | The man gobbled up the pig. |
-| \**Ly<ony>evi m<en>ara-ri.* | ghost<FEAR> come<CMPL>-3PL | The dread ghosts have come. |
+| \**Kǎʄú-sê súɓù y<ǎl>ǒmǒ.* | man-ERG pig hunt\<CMPL> | The man hunted a pig. |
+| \**S<úñ>ò-sê má m<ǎl>êɗɨ̀.* | child\<DEAR>-ERG fish eat\<CMPL> | The little darling ate the fish. |
+| \**Kǎʄú-sê súɓù m<âp><ǎl>êɗɨ̀.* | man-ERG pig eat\<SCORN><CMPL> | The man gobbled up the pig. |
+| \**Ɗ<ɨ̌c>éʔà̃ t<ǎl>ǒ-ʄú.* | ghost\<FEAR> come\<CMPL>-3PL | The dread ghosts have come. |
 
 ### Speech and use
 
-- **Gifts are pitied.** When giving, one names the gift in the pitied form: \**'<u'>ama* "a poor little fish". The receiver answers with the dear form, \**'<ely>ama*. Giving without the pitied form is boasting.
-- **Joking between grandparents and grandchildren.** People two generations apart insult each other with the scorned infix as a sign of closeness: a grandmother calls her grandson \**k<ar>uri* "a so-called man", and he calls her \**'<ar>otyi* "a so-called grandmother". Between equals the same words start fights.
+- **Gifts are pitied.** When giving, one names the gift in the pitied form: \**m<ɨ̀m>á* "a poor little fish". The receiver answers with the dear form, \**m<úñ>á*. Giving without the pitied form is boasting.
+- **Joking between grandparents and grandchildren.** People two generations apart insult each other with the scorned infix as a sign of closeness: a grandmother calls her grandson \**k<âp>ǎʄú* "a so-called man", and he calls her \**ʔ<âp>ǒʄí* "a so-called grandmother". Between equals the same words start fights.
 - **Fear is respect.** The feared infix is used for spirits, sickness, storms and the parents of one's spouse. To use it of a parent-in-law is good manners; to drop it is to treat them as ordinary people.
 - **Coldness.** A speaker who uses no attitude infixes for a whole conversation is said to "speak like stone". Grief is shown this way: the bereaved speak like stone until the end of mourning.
 - **The dear form as mockery.** The dear infix on a grown man's name, or on his hunting, is a taunt about his strength.
-- **Kinship** reckons grandparents and grandchildren as a pair: both are called \**'otyi*, and the joking relationship runs both ways.
+- **Kinship** reckons grandparents and grandchildren as a pair: both are called \**ʔǒʄí*, and the joking relationship runs both ways.
 
 ### Vocabulary
 
-The vocabulary is that of hill foragers who burned the undergrowth in the dry season. The burning words are shared with Families 78 and 121: Proto-103 \**ha'u* "burn off undergrowth" matches Proto-78 \**haʔo*, and the two are probably an old loan between them.
+The vocabulary is that of hill foragers who burned the undergrowth in the dry season. The burning words are shared with Families 78 and 121: Proto-103 \**xà̃kù* "burn off undergrowth" matches Proto-78 \**hãku*, and the two are probably an old loan between them. Family 78 has no *x*, and Family 103 no *h*.
 
-**Colours.** Four terms: \**goma* (dark; also "night"), \**lyose* (bright; also "sun"), \**veri* (red; also "blood") and \**pule* (grey; also "ash"). The four make a set of dry-season colours: night, sun, blood and the ash of the burned ground.
+**Colours.** Four terms: \**ŋù* (dark; also "night"), \**ñêñà* (bright; also "sun"), \**sǐ* (red; also "blood") and \**mǔ* (grey; also "ash"). The four make a set of dry-season colours: night, sun, blood and the ash of the burned ground.
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**tyamo* | person | |
-| \**kuri* | man | |
-| \**nyela* | woman | |
-| \**dyopi* | child | |
-| \**boti* | father | |
-| \**meha* | mother | |
-| \**lyuvo* | sibling | |
-| \**'otyi* | grandparent; grandchild | |
-| \**rami* | spouse | |
-| \**hodyu* | parent-in-law | usually feared: \**h<ony>odyu* |
-| \**lyevi* | ghost | usually feared |
-| \**nyore* | head | |
-| \**tyiri* | eye | |
-| \**nuva* | ear | |
-| \**dyama* | mouth | |
-| \**pita* | hand | |
-| \**salyo* | foot | |
-| \**gotyo* | bone | |
-| \**veri* | blood; red | |
-| \**'ese* | heart | |
-| \**gaju* | tree | |
-| \**bolyo* | forest | |
-| \**jeta* | leaf | |
-| \**nyiri* | vine | |
-| \**kova* | tuber | |
-| \**tyepe* | fruit | |
-| \**'ilo* | water | |
-| \**lyara* | river | |
-| \**dyuvi* | rain | |
-| \**hune* | fire | |
-| \**ha'u* | burn off undergrowth | areal |
-| \**pule* | ash; grey | |
-| \**sima* | smoke | |
-| \**lyema* | stone | |
-| \**muta* | earth | |
-| \**dombi* | hill | |
-| \**lyose* | sun; bright | |
-| \**jumo* | the great moon; a month | |
-| \**hasi* | the small moon | |
-| \**jevo* | star | |
-| \**vale* | sky | |
-| \**goma* | night; dark | |
-| \**rena* | day | |
-| \**kosi* | the dry season | |
-| \**buvo* | pig | |
-| \**tyiku* | bird | |
-| \**julo* | snake | |
-| \**'ama* | fish | |
-| \**nyeme* | bee; honey | |
-| \**joro* | go | |
-| \**mara* | come | |
-| \**kama* | eat | |
-| \**lyotye* | drink | |
-| \**nyoko* | see | |
-| \**tavo* | hear | |
-| \**pelyi* | know | |
-| \**gari* | say | |
-| \**'onyo* | give | |
-| \**vito* | take | |
-| \**delyo* | make | |
-| \**lyumi* | sleep | |
-| \**kuvo* | die | |
-| \**teri* | hunt | |
-| \**tyusa* | cook | |
-| \**nyani* | laugh | |
-| \**temo* | one | |
-| \**luga* | two | |
-| \**lyako* | three | |
+| \**kù* | person | |
+| \**kǎʄú* | man | |
+| \**ñɨ̌* | woman | |
+| \**sò* | child | |
+| \**ŋɨ̀* | father | |
+| \**pôcè* | mother | |
+| \**pɨ̀cǒ* | sibling | |
+| \**ʔǒʄí* | grandparent; grandchild | |
+| \**sô* | spouse | |
+| \**ñînè* | parent-in-law | usually feared: \**ñ<ɨ̌c>înè* |
+| \**ɗéʔà̃* | ghost | usually feared |
+| \**yǔcě* | head | |
+| \**nóɗì* | eye | |
+| \**kì̃* | ear | |
+| \**nǐ̃* | mouth | |
+| \**cî̃* | hand | |
+| \**lámɨ̀* | foot | |
+| \**ñî* | bone | |
+| \**sǐ* | blood; red | |
+| \**nì* | heart | |
+| \**ʄí̃* | tree | |
+| \**wòɗǔ* | forest | |
+| \**cɨ̂nà̃* | leaf | |
+| \**nô* | vine | |
+| \**ká* | tuber | |
+| \**yɨ̌* | fruit | |
+| \**cě* | water | |
+| \**wɨ̌* | river | |
+| \**sɨ̂pò* | rain | |
+| \**lèsù* | fire | |
+| \**xà̃kù* | burn off undergrowth | areal |
+| \**mǔ* | ash; grey | |
+| \**ɓôlɨ̂* | smoke | |
+| \**ñẫ* | stone | |
+| \**lǐ̃wû* | earth | |
+| \**pé* | hill | |
+| \**ñêñà* | sun; bright | |
+| \**cělì* | the great moon; a month | |
+| \**kí* | the small moon | |
+| \**ɗù* | star | |
+| \**ɗû* | sky | |
+| \**ŋù* | night; dark | |
+| \**ʔò* | day | |
+| \**ñê* | the dry season | |
+| \**súɓù* | pig | |
+| \**yǎ* | bird | |
+| \**nɨ́yô* | snake | |
+| \**má* | fish | |
+| \**wé* | bee; honey | |
+| \**ŋí* | go | |
+| \**tǒ* | come | |
+| \**mêɗɨ̀* | eat | |
+| \**ŋû* | drink | |
+| \**wú̃* | see | |
+| \**ŋě* | hear | |
+| \**ñù* | know | |
+| \**là̃* | say | |
+| \**kó* | give | |
+| \**câ* | take | |
+| \**ʄá̃ŋá* | make | |
+| \**ɗètè* | sleep | |
+| \**ŋǎ* | die | |
+| \**yǒmǒ* | hunt | |
+| \**nì̃* | cook | |
+| \**mí* | laugh | |
+| \**yí* | one | |
+| \**mô* | two | |
+| \**ñéɗǒ* | three | |
 
 **Loans.**
-- **From [[langfam-366s-1352e|Family 12]]**, into the farming Branches 103.2 and 103.3: *beny* (grain) from \**bə́ṇ*, with the retroflex *ṇ* heard as the palatal *ny*, and *sep* (bean) from \**ṣə̂p*.
-- **From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]**: *limo* (rope) from \**hlimo* and *kopi* (shellfish) from \**kopi*, in Branch 103.2, which trades with the coast.
+- **From [[langfam-366s-1352e|Family 12]]**, into the farming Branches 103.2 and 103.3: *ɓéñɨ̀* (grain) from \**bə́ṇ*, with the retroflex *ṇ* heard as the palatal *ñ*, and *sêpɨ̀* (bean) from \**ṣə̂p*. The high and falling tones of Family 12 were kept, and a short low *ɨ̀* was added so that the words did not end in a consonant.
+- **From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]**: *lìmò* (rope) from \**hlimo* and *kòpì* (shellfish) from \**kopi*, both said low throughout because the source has no tone, in Branch 103.2, which trades with the coast.
 
 ### In the daughters
 
-- **Branch 103.1** (about 220,000 speakers, in the homeland around 2°N 145°E at about 900 m, all foragers) keeps the four attitude infixes and added a fifth, \**<ul>*, "uncanny", for anything that behaves as it should not: a bird calling at night, a child who never cries.
-- **Branch 103.2** (about 140,000, around 4°N 145°E, half farmers in mixed rain and dry forest) merged the dear and pitied infixes into one, used for anything small or weak. Its farmers apply the feared infix to blight and to locusts.
+- **Branch 103.1** (about 220,000 speakers, in the homeland around 2°N 145°E at about 900 m, all foragers) keeps the four attitude infixes and added a fifth, \**<ìt>*, "uncanny", for anything that behaves as it should not: a bird calling at night, a child who never cries.
+- **Branch 103.2** (about 140,000, around 4°N 145°E, half farmers in mixed rain and dry forest) has only two tones, the rising having joined the high and the falling the low. It merged the dear and pitied infixes into one, used for anything small or weak. Its farmers apply the feared infix to blight and to locusts.
 - **Branch 103.3** (about 60,000, in dry forest around 4°N 143°E, all farmers) lost the ergative and became nominative, like its farming neighbours. Its infixes are still alive, but young speakers often put them at the front of the word, undoing the old swap.

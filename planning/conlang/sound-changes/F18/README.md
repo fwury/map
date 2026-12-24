@@ -13,3 +13,4 @@ Regenerate:
       python3 planning/conlang/sca.py planning/conlang/sound-changes/F18/18.$b.rules planning/conlang/sound-changes/F18/proto.tsv > planning/conlang/sound-changes/F18/18.$b.tsv
       python3 planning/conlang/sca.py planning/conlang/sound-changes/F18/18.$b.rules planning/conlang/sound-changes/F18/extra.tsv > planning/conlang/sound-changes/F18/18.$b.extra.tsv
     done
+    python3 planning/conlang/sca.py planning/conlang/sound-changes/F18/18.2.rules planning/conlang/sound-changes/F18/18.2.forms.tsv   # inflected forms and compounds printed in the 18.2 section

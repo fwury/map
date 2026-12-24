@@ -43,27 +43,30 @@ Proto-75 was spoken 9,000 years ago or more in the hot lowland forest of the sou
 |---|---|
 | Spoken | 9,000 years ago or more, around 5°S 148°E |
 | Homeland | hot, wet lowland rainforest below 200 m, reaching the coast in places; foraging, fishing in rivers and on the shore, and starch palms |
-| Typology | fusional; ergative–absolutive; object–verb–subject; five numbers; postposed case endings |
+| Typology | fusional; ergative–absolutive; object–verb–subject; five numbers; postposed case endings; pitch accent |
 | Signature | five numbers (singular, dual, trial, paucal, plural), where the trial is the "hearth" number for three who belong together |
 | Neighbours then | the ancestors of [[langfam-063s-1452e|Family 45]] to the west, Family 67 to the north, and Family 60 beyond the western hills |
 
 ### Sounds
 
-**Consonants.** Fifteen, most of which can also be doubled (geminated): *pp, tt, kk, bb, mm, nn, ll, rr, ss*. The glottal stop is written *ʔ*.
+**Consonants.** Eighteen:
 
-| | Labial | Alveolar | Velar | Glottal |
-|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**ʔ* |
-| Voiced stop | \**b* | \**d* | | |
-| Fricative | | \**s* | | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | |
-| Lateral | | \**l* | | |
-| Trill | | \**r* | | |
-| Glide | \**w* | \**y* | | |
+| | Labial | Dental | Retroflex | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ʈ* | \**k* | |
+| Voiced stop | \**b* | \**d* | \**ɖ* | \**g* | |
+| Nasal | \**m* | \**n* | \**ɳ* | | |
+| Fricative | \**v* | \**s* | \**ʂ* | | \**h* |
+| Lateral and flap | | \**l* | \**ɽ* | | |
+| Glide | | | | \**y* (palatal) | |
 
-**Vowels.** Only four, *a, e, i, u*, each short or long. Length is written with the mark *ː*: \**riːsa* "sun", \**rimpa* "person". There is no *o*.
+The letters with a tail, *ʈ, ɖ, ɳ, ʂ, ɽ*, are **retroflex**: the tip of the tongue curls back and touches behind the ridge of the gum. *ɽ* is a flap, a single quick tap made in that position, and stands where other languages have an *r*. After a retroflex at the end of a root, the *s* and *n* of an ending were said with the tongue still curled, as *ʂ* and *ɳ*; Sanskrit does the same with its *n*. The change was regular and is not written here.
 
-**Syllables and weight.** A syllable may be CV, CVː, or closed by the first half of a geminate or by a nasal before a stop (\**kumpa* "pig"). Stress falls on the first syllable. Long vowels and geminates do grammatical work: the past tense of a verb is made by **swapping weight** in its first syllable (see *Verbs*).
+**Vowels.** Seven, *a, e, ɛ, i, o, ɔ, u*, each short or long. *ɛ* and *ɔ* are the open vowels of "bed" and "bought". Length is written with the mark *ː*: \**vúːtnal* "sun", \**ɖová* "sky". Length does grammatical work: the past tense of a verb is made by **swapping the length** of its first vowel (see *Verbs*).
+
+**Syllables.** A syllable may begin with a consonant alone or with a consonant and *l, v* or *y* (\**ʂlesóːg* "head", \**ɖyat* "hair"). It may end in any consonant but *h* and *y*, voiced stops included.
+
+**Accent.** One syllable of a word is said on a high pitch, marked with an acute (*á*), and the rest are low. Its place cannot be predicted: \**sáːma* "few" has it on the first syllable and \**piyɔ́p* "all" on the last. A word of one syllable has no mark, but its pitch was not lost. When an ending was added, the high pitch went to the ending: \**nun* "pig", \**nun-lú* "two pigs".
 
 ### Nouns
 
@@ -71,36 +74,37 @@ Nouns take endings that fuse number and case. Proto-75 is **ergative**: the subj
 
 | | Absolutive | Ergative |
 |---|---|---|
-| Singular | — | \**-ŋa* |
-| Dual | \**-ri* | \**-rin* |
-| Trial | \**-ttu* | \**-tus* |
-| Paucal | \**-me* | \**-men* |
-| Plural | \**-ʔa* | \**-ʔan* |
+| Singular | — | \**-kle* |
+| Dual | \**-lu* | \**-lun* |
+| Trial | \**-vaː* | \**-vas* |
+| Paucal | \**-saː* | \**-san* |
+| Plural | \**-pi* | \**-pin* |
 
-A long vowel in the root shortens before an ending that adds a syllable: \**ʔiːna* "woman", \**ʔina-ttu* "three women".
+A long vowel in the last syllable of a noun shortens before an ending: \**vlaːp* "man", \**vlap-váː* "three men".
 
 **The five numbers.**
 - The **dual** is any two: two pigs, two hands.
-- The **trial** is three that belong together. It is the number of a **hearth**: a couple and the one child or old parent who eats with them, or three hunters who share a camp fire. The hearthstones themselves come in threes, and the word for "three" is the word for a hearth group, \**kaːtu*, from which the ending \**-ttu* was worn down. Three strangers are counted with the paucal, not the trial.
+- The **trial** is three that belong together. It is the number of a **hearth**: a couple and the one child or old parent who eats with them, or three hunters who share a camp fire. The hearthstones themselves come in threes, and the word for "three" is the word for a hearth group, \**tlɔ́va*, from which the ending \**-vaː* was worn down. Three strangers are counted with the paucal, not the trial.
 - The **paucal** is a few: from about three up to the size of a band.
 - The **plural** is many, or an unknown number.
 
-The other endings also come from numbers: \**-ri* from \**riːma* "two", \**-me* from \**meːme* "few", and \**-ʔa* from \**ʔaːka* "all".
+The other endings also come from numbers: \**-lu* from \**gɔ́ːslu* "two", \**-saː* from \**sáːma* "few", and \**-pi* from \**piyɔ́p* "all".
 
-**Place** is shown with two further endings, \**-lla* "at, in, to" and \**-ʔi* "from", which follow the number ending.
+**Place** is shown with two further endings, \**-ʂe* "at, in, to" and \**-ko* "from", which follow the number ending.
 
 ### Verbs
 
-The verb agrees with the absolutive, the patient-like participant, and with nothing else. It takes the same five number endings as the noun: \**ŋeːri-ʔa* "they (many) sleep", \**ŋeːri-ttu* "the three of them sleep".
+The verb agrees with the absolutive, the patient-like participant, and with nothing else. It takes the same five number endings as the noun: \**ya-pí* "they (many) sleep", \**ya-váː* "the three of them sleep".
 
-**Tense by weight.** The present is the bare stem. The past changes the weight of the first syllable:
-- a long vowel before a single consonant becomes short before a double one: \**kiːtu* "hunt", past \**kittu*;
-- a short vowel before a double consonant becomes long before a single one: \**ruppa* "spear", past \**ruːpa*;
-- a short vowel before a single consonant lengthens: \**wesi* "come", past \**weːsi*.
+**Tense by length.** The present is the bare stem. The past reverses the length of the first vowel:
+- a short vowel becomes long: \**ɖéɳaːn* "hunt", past \**ɖéːɳaːn*; \**dyuɽɔ́* "come", past \**dyuːɽɔ́*;
+- a long vowel becomes short: \**béːvɔːʈ* "drink", past \**bévɔːʈ*.
 
-This is why the system counts as fusional. Scholars think it began with a past suffix that made the first syllable heavy, and that the pattern then flipped wherever the stem was already heavy.
+The accent stays where it was. In a verb the vowel keeps its length before an ending, since the length is the tense.
 
-The future is shown with the particle \**ʔu* before the verb, and negation with \**ka*.
+This is why the system counts as fusional. Rules that run in both directions are rare; Luo, on Earth, has one that swaps voiced and voiceless consonants. Scholars think this one began with a past prefix whose vowel melted into the first syllable and made it long, and that the pattern then flipped wherever the stem was long already.
+
+The future is shown with the particle \**ti* before the verb, and negation with \**hɛ*.
 
 ### Pronouns
 
@@ -108,15 +112,15 @@ Pronouns have all five numbers. The stem vowel changes from number to number, so
 
 | | Singular | Dual | Trial | Paucal | Plural |
 |---|---|---|---|---|---|
-| 1st | \**ŋiː* | \**ŋeri* | \**ŋettu* | \**ŋimme* | \**ŋeʔa* |
-| 2nd | \**duː* | \**diri* | \**dettu* | \**dimme* | \**deʔa* |
-| 3rd | \**haː* | \**heri* | \**hettu* | \**himme* | \**heʔa* |
+| 1st | \**yɔː* | \**yelú* | \**yɛváː* | \**yisáː* | \**yepí* |
+| 2nd | \**buː* | \**bilú* | \**bɛváː* | \**bisáː* | \**bepí* |
+| 3rd | \**haː* | \**helú* | \**hɛváː* | \**hisáː* | \**hepí* |
 
-The ergative forms add the noun endings: \**ŋiːŋa* "I (acting)", \**ŋettus* "we three (acting)". There is no inclusive "we": the trial does that work within a family.
+The ergative forms add the noun endings: \**yɔklé* "I (acting)", \**yɛvás* "we three (acting)". There is no inclusive "we": the trial does that work within a family.
 
 ### Word order
 
-**Object, verb, subject.** More precisely, the absolutive comes before the verb and the ergative after it. In a transitive sentence this gives object–verb–subject: \**kumpa kittu hutta-ŋa* "pig hunted man-ERG", "the man hunted a pig". In an intransitive one, the single participant is absolutive and comes first: \**tikki-ʔa ŋeːri-ʔa* "the children sleep". So the order follows the alignment: everything absolutive stands before the verb, and the doer of a transitive act after it.
+**Object, verb, subject.** More precisely, the absolutive comes before the verb and the ergative after it. In a transitive sentence this gives object–verb–subject: \**nun ɖéːɳaːn vlap-klé* "pig hunted man-ERG", "the man hunted a pig". In an intransitive one, the single participant is absolutive and comes first: \**vlɛd-pí ya-pí* "the children sleep". So the order follows the alignment: everything absolutive stands before the verb, and the doer of a transitive act after it.
 
 Possessors and adjectives follow the noun.
 
@@ -124,11 +128,11 @@ Possessors and adjectives follow the noun.
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kumpa kittu hutta-ŋa.* | pig hunt.PST man-ERG.SG | The man hunted a pig. |
-| \**Kumpa-ri kittu-ri hutta-tus.* | pig-DU hunt.PST-DU man-ERG.TR | The three men of one hearth hunted two pigs. |
-| \**Tikki-ʔa ŋeːri-ʔa.* | child-PL sleep-PL | The children are asleep. |
-| \**Ŋettu taːri-ttu ʔassi-lla.* | 1TR go-TR shore-at | We three are going down to the shore. |
-| \**Kanna ʔu tumpi ŋettus.* | fire FUT make 1TR.ERG | We three will make the fire. |
+| \**Nun ɖéːɳaːn vlap-klé.* | pig hunt.PST man-ERG.SG | The man hunted a pig. |
+| \**Nun-lú ɖéːɳaːn-lu vlap-vás.* | pig-DU hunt.PST-DU man-ERG.TR | The three men of one hearth hunted two pigs. |
+| \**Vlɛd-pí ya-pí.* | child-PL sleep-PL | The children are asleep. |
+| \**Yɛváː ɖus-váː mɔgɔ́-ʂe.* | 1TR go-TR shore-at | We three are going down to the shore. |
+| \**ɳel ti vɛʂíʈ yɛvás.* | fire FUT make 1TR.ERG | We three will make the fire. |
 
 ### Speech and use
 
@@ -136,104 +140,104 @@ Possessors and adjectives follow the noun.
 - **The trial for strangers.** Using the trial of oneself and two people one has just met presumes they share one's fire. Between young people it is flirting; from an older man to a stranger it is a threat.
 - **Requests go to the hearth.** A favour is asked not of one person but of their hearth, in the trial: "will you three give…". It allows any one of them to grant it, and none to be refused to their face.
 - **Modesty in number.** People speak of their own band in the paucal ("we few") and of others' bands in the plural. Saying "we many" is a boast, and in a speech before a feast it is a challenge.
-- **Kinship** is of the Omaha type, reckoned through the father's line. The mother's brother and his son are called by one word, \**daːna*, and the mother, her sister and the mother's brother's daughter all by another, \**ʔeːmi*: the mother's lineage is seen as a single block, in which generation does not count.
+- **Kinship** is of the Omaha type, reckoned through the father's line. The mother's brother and his son are called by one word, \**kɔ́yuʈ*, and the mother, her sister and the mother's brother's daughter all by another, \**sáːkɔs*: the mother's lineage is seen as a single block, in which generation does not count.
 
 ### Vocabulary
 
 The vocabulary is that of lowland foragers near the sea, with words for the shore and for river fishing. "Sea" and "shore" are reconstructible; boats are not.
 
-**Colours.** Five terms: \**ŋutta* (dark; also "night"), \**pilla* (pale, white), \**ʔanna* (red; also "blood"), \**sinni* (green) and \**kuːbi* (yellow).
+**Colours.** Five terms: \**ɖu* (dark; also "night"), \**ɽúmɛt* (pale, white), \**nɛ́ɳus* (red; also "blood"), \**kɔhlúʂ* (green) and \**áʂus* (yellow).
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**rimpa* | person | |
-| \**hutta* | man | |
-| \**ʔiːna* | woman | |
-| \**tikki* | child | |
-| \**baːli* | father; father's brother | |
-| \**ʔeːmi* | mother; mother's sister; mother's brother's daughter | Omaha kinship |
-| \**daːna* | mother's brother; his son | Omaha kinship |
-| \**nissa* | sibling | |
-| \**ʔumpu* | grandparent | |
-| \**lenni* | spouse | |
-| \**kaːtu* | hearth group; three | source of the trial \**-ttu* |
-| \**suːki* | hearthstone | |
-| \**wiːla* | ghost | |
-| \**buttu* | head | |
-| \**misi* | eye | |
-| \**daːwi* | ear | |
-| \**ŋaːsa* | mouth | |
-| \**tapi* | hand | |
-| \**rukku* | foot | |
-| \**seːla* | bone | |
-| \**ʔanna* | blood; red | |
-| \**liːpu* | heart | |
-| \**halli* | skin | |
-| \**nummi* | hair | |
-| \**keːpa* | belly | |
-| \**wakki* | tree | |
-| \**daːru* | forest | |
-| \**runni* | vine | |
-| \**nembi* | starch palm | |
-| \**saːla* | palm starch | |
-| \**kuːpi* | tuber | |
-| \**lumpa* | fruit | |
-| \**tiːbu* | nut | |
-| \**ʔiːwa* | water | |
-| \**hekka* | river | |
-| \**biːsi* | stream | |
-| \**nuːma* | sea | |
-| \**ʔassi* | shore | |
-| \**subba* | rain | |
-| \**ŋampu* | mud | |
-| \**tuːli* | stone | |
-| \**kanna* | fire | |
-| \**heːmu* | smoke | |
-| \**riːsa* | sun | |
-| \**meːnu* | the great moon; a month | |
-| \**pikka* | the small moon; a spring tide | |
-| \**sinti* | star | |
-| \**baːsi* | sky | |
-| \**ŋutta* | night; dark | |
-| \**ʔaːni* | day | |
-| \**kumpa* | pig | |
-| \**siːla* | bird | |
-| \**ʔumma* | fish | |
-| \**kesse* | crab | |
-| \**baːku* | turtle | |
-| \**nuːdu* | snake | |
-| \**weːnu* | bee; honey | |
-| \**taːri* | go | past \**tarri* |
-| \**wesi* | come | past \**weːsi* |
-| \**kiːtu* | hunt | past \**kittu* |
-| \**ruppa* | spear | past \**ruːpa* |
-| \**ŋammi* | eat | |
-| \**paːkku* | drink | |
-| \**teːla* | see | |
-| \**biːmu* | hear | |
-| \**haːsi* | know | |
-| \**mattu* | say | |
-| \**ʔeːtu* | give | |
-| \**paːki* | take | |
-| \**tumpi* | make | |
-| \**ŋeːri* | sleep | |
-| \**maːsu* | die | |
-| \**ʔunti* | sit, stay | |
-| \**sippa* | cook | |
-| \**bakku* | carry | |
-| \**dappu* | fall | |
-| \**ʔiːsa* | weep | |
-| \**tunni* | one | |
-| \**riːma* | two | source of the dual \**-ri* |
-| \**meːme* | few | source of the paucal \**-me* |
-| \**ʔaːka* | all | source of the plural \**-ʔa* |
+| \**ɳiːs* | person | |
+| \**vlaːp* | man | |
+| \**ʂɛːpplɔ́t* | woman | |
+| \**vlɛd* | child | |
+| \**vyuːvóv* | father; father's brother | |
+| \**sáːkɔs* | mother; mother's sister; mother's brother's daughter | Omaha kinship |
+| \**kɔ́yuʈ* | mother's brother; his son | Omaha kinship |
+| \**blɛd* | sibling | |
+| \**plam* | grandparent | |
+| \**ɖlɔ* | spouse | |
+| \**tlɔ́va* | hearth group; three | source of the trial \**-vaː* |
+| \**ʂuːg* | hearthstone | |
+| \**ɔːɖ* | ghost | |
+| \**ʂlesóːg* | head | |
+| \**sígyaʈ* | eye | |
+| \**vyinɔ́k* | ear | |
+| \**pyuːg* | mouth | |
+| \**ʂluːn* | hand | |
+| \**yiʈ* | foot | |
+| \**vu* | bone | |
+| \**nɛ́ɳus* | blood; red | |
+| \**ɽoʂpát* | heart | |
+| \**ɽad* | skin | |
+| \**ɖyat* | hair | |
+| \**ɳuʂíp* | belly | |
+| \**pil* | tree | |
+| \**gathúd* | forest | |
+| \**dyunúɖ* | vine | |
+| \**de* | starch palm | |
+| \**gyɔː* | palm starch | |
+| \**ɳɔɽ* | tuber | |
+| \**ʂɛv* | fruit | |
+| \**sódaːɳ* | nut | |
+| \**ɳóput* | water | |
+| \**ɖópuː* | river | |
+| \**yoːn* | stream | |
+| \**slúɳeːɽ* | sea | |
+| \**mɔgɔ́ː* | shore | |
+| \**húːnɔ* | rain | |
+| \**yɛp* | mud | |
+| \**ʂlíɖlɔm* | stone | |
+| \**ɳel* | fire | |
+| \**ɽeɳ* | smoke | |
+| \**vúːtnal* | sun | |
+| \**kɔlɛ́n* | the great moon; a month | |
+| \**áɖug* | the small moon; a spring tide | |
+| \**núkkɛːd* | star | |
+| \**ɖová* | sky | |
+| \**ɖu* | night; dark | |
+| \**bye* | day | |
+| \**nun* | pig | |
+| \**diːbáp* | bird | |
+| \**buv* | fish | |
+| \**maːdíɳ* | crab | |
+| \**yuːm* | turtle | |
+| \**yuːn* | snake | |
+| \**noɽ* | bee; honey | |
+| \**ɖus* | go | past \**ɖuːs* |
+| \**dyuɽɔ́* | come | past \**dyuːɽɔ́* |
+| \**ɖéɳaːn* | hunt | past \**ɖéːɳaːn* |
+| \**yuʈ* | spear | past \**yuːʈ* |
+| \**láːtɳiːl* | eat | |
+| \**béːvɔːʈ* | drink | |
+| \**pamslúb* | see | |
+| \**luglɛ́ɳ* | hear | |
+| \**sasyáɖ* | know | |
+| \**viːʂvyám* | say | |
+| \**áspleɽ* | give | |
+| \**ɳu* | take | |
+| \**vɛʂíʈ* | make | |
+| \**ya* | sleep | |
+| \**déknɛk* | die | |
+| \**eɖ* | sit, stay | |
+| \**ni* | cook | |
+| \**kɛːbá* | carry | |
+| \**lɔn* | fall | |
+| \**byɛ́ga* | weep | |
+| \**lɛb* | one | |
+| \**gɔ́ːslu* | two | source of the dual \**-lu* |
+| \**sáːma* | few | source of the paucal \**-saː* |
+| \**piyɔ́p* | all | source of the plural \**-pi* |
 
 **Loans.**
-- **To and from [[langfam-063s-1452e|Family 45]].** Family 45, which replaces the words of the dead, often took its replacements from Proto-75 and its daughters. One loan went the other way early enough to be shared by all three branches: \**ʔubira* "river fish", from Family 45 \**qobira* "fish", with the glottal *q* kept as *ʔ* and *o*, which Proto-75 lacked, heard as *u*.
-- **From [[langfam-366s-1352e|Family 12]]**, into Branches 75.2 and 75.3: *kuːyi* (dog) from \**kúy* and *tuːla* (house) from \**tôl*. Family 12's tones were heard as length.
+- **To and from [[langfam-063s-1452e|Family 45]].** Family 45, which replaces the words of the dead, often took its replacements from Proto-75 and its daughters. One loan went the other way early enough to be shared by all three branches: \**kóbiɽa* "river fish", from Family 45 \**qobira* "fish", with the *q*, which Proto-75 lacked, taken in as *k*, and the *r* as the flap *ɽ*.
+- **From [[langfam-366s-1352e|Family 12]]**, into Branches 75.2 and 75.3: *kuy* (dog) from \**kúy* and *toːl* (house) from \**tôl*. The high tone of the first was lost and the long fall of the second was heard as a long vowel.
 
 ### In the daughters
 
-- **Branch 75.1** (about 610,000 speakers, on and near the coast around 6°S 147°E, foragers and shore fishers) keeps all five numbers and the strict object–verb–subject order. It built up a large sea vocabulary from \**nuːma* and \**ʔassi*, and counts canoe crews, like hearths, in the trial.
+- **Branch 75.1** (about 610,000 speakers, on and near the coast around 6°S 147°E, foragers and shore fishers) keeps all five numbers and the strict object–verb–subject order. It built up a large sea vocabulary from \**slúɳeːɽ* and \**mɔgɔ́ː*, and counts canoe crews, like hearths, in the trial.
 - **Branch 75.2** (about 330,000, in lowland forest around 4°S 148°E, foragers) merged the trial into the paucal, leaving four numbers. The old trial survives only in the pronouns, as a polite "you" for a married couple and their child.
-- **Branch 75.3** (about 220,000, inland at about 300 m around 3°S 146°E, foragers) moved the ergative subject to the front, giving subject–object–verb, like most of its neighbours. It kept the five numbers.
+- **Branch 75.3** (about 220,000, inland at about 300 m around 3°S 146°E, foragers) moved the ergative subject to the front, giving subject–object–verb, like most of its neighbours. It kept the five numbers, but its accent is now fixed on the first syllable, so that the endings never carry it.

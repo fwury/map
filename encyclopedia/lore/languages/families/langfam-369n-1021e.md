@@ -42,83 +42,89 @@ Family 171 is a relic of the older mosaic, 9,000 years old or more, still spoken
 |---|---|
 | Spoken | 9,000 years ago or more, around 37°N 102°E |
 | Homeland | high alpine meadow at about 3,600 m, with stony fellfield above; bitter cold and heavy snow; herding long-haired highland cattle |
-| Typology | agglutinative and suffixing; tripartite; subject–object–verb |
+| Typology | agglutinative and suffixing; tripartite; subject–object–verb; tonal, with four tones |
 | Signature | coat words: the colour terms are the names of herd coats, nine of them, with a set of pattern words, and every animal is known by its coat |
 | Neighbours then | the [[gorder]] ([[langfam-342n-1059e\|Family 115]]) in the foothills to the south-east; the isolate [[langfam-351n-1063e\|Family 239]]; from 8,800 years ago the resettlers of [[langfam-363n-1106e\|Family 149]] |
 
 ### Sounds
 
-Sixteen consonants: *p t k q*, *b d*, *s ħ ʕ h*, *m n*, *l r*, *w y*. The pharyngeals give the family its look: *ħ* is a hoarse *h* squeezed in the throat, *ʕ* its voiced partner, a sound like a gulp. *q* is a *k* made at the uvula. Five vowels, *a e i o u*, which are pulled back and lowered next to *ħ*, *ʕ* and *q*. Syllables are CV or CVC; stress falls on the first syllable.
+**Consonants.** Twenty: plain stops *p t c k* and the glottal catch *ʔ*, breathy-released stops *pʰ tʰ cʰ kʰ*, the fricatives *f s š x*, the nasals *m n ñ ŋ*, and *l w y*. *c* is a hard *ty* sound, *ñ* the *ny* of *canyon*, *š* is *sh* and *ŋ* the *ng* of *sing*. *x* is the *ch* of *loch*, but next to *i* or *y* it moves forward to the *ch* of German *ich*, as German's own *ch* does. There are no voiced stops and no *r*.
+
+**Vowels.** Five: *a i u y ə*. There is no *e* and no *o*. *ə* is the weak vowel at the start of *about*, here a full vowel that can stand alone in a word (\**wə́* "head"). The vowel *y* is an *i* said with rounded lips, like French *u*. The same letter is used for the consonant of *yes*, but the two cannot be confused: the vowel always carries a tone mark and the consonant never does, so \**ŋỳ* "pasture" has the vowel and \**yí* "child" the consonant.
+
+**Tones.** Four: high (*á*), low (*à*), rising (*ǎ*) and falling (*â*). When a suffix follows a rising or falling syllable, the root's tone is stretched over both and the suffix loses its own. So \**câ-xáŋ* "the black one (as doer)" is said [cáxàŋ], high then low, and \**pǔŋ-yì* "the dun ones" is said [pùŋyí], low then high. After a high or low root the suffix keeps its tone. Only the first suffix is affected. Shanghai Chinese stretches the tone of a first syllable over a whole word in a similar way.
+
+**Syllables** begin with one consonant or none, and may end in *p t c k ʔ*, a nasal, a fricative or *l*. Breathy stops and glides never end a syllable. Between two vowels at a suffix boundary a glottal catch is heard: \**câ-ə̂* is [cáʔə̀].
 
 ### Grammar
 
-**Tripartite case.** Each of the three main roles has its own form. The subject of an intransitive verb has no ending; the doer of a transitive act takes \**-qa*; the object takes \**-ʕi*. So "the black one ran off" is \**ħalu pino-ri*, but "the man milked the black one" is \**ʕalo-qa ħalu-ʕi saqe-ri*. Other cases: locative \**-de*, ablative \**-mos*, genitive \**-n*. Plural \**-ħe*.
+**Tripartite case.** Each of the three main roles has its own form. The subject of an intransitive verb has no ending; the doer of a transitive act takes \**-xáŋ*; the object takes \**-ə̂*. So "the black one ran off" is \**câ àwý-kə̀*, but "the man milked the black one" is \**lỳ-xáŋ câ-ə̂ ŋúcšìñ-kə̀*. Other cases: locative \**-šə̌*, ablative \**-tí*, genitive \**-ñí*. Plural \**-yì*.
 
-**Verbs** take tense and person suffixes: past \**-ri*, future \**-was*; 1SG \**-ma*, 2SG \**-tu*, 3SG none.
+**Verbs** take tense and person suffixes: past \**-kə̀*, future \**-ʔə́*; 1SG \**-ʔǎf*, 2SG \**-cʰə̂ʔ*, 3SG none.
 
 **Coat words.** The family has no abstract colour words. Its colour terms are herders' names for coats:
 
 | Coat | Meaning | Also used for |
 |---|---|---|
-| \**ħalu* | black | night, deep water |
-| \**tiri* | white | snow, cloud |
-| \**soqa* | red-brown | blood, fire, autumn grass |
-| \**ʕame* | dun, yellowish grey | dry grass, sand |
-| \**pelo* | ash-grey | stone, rain sky |
-| \**nuʕa* | black with a white face | the half moon |
-| \**kasi* | piebald, black and white in patches | snow patches on rock |
-| \**mirħo* | brindled, striped | a hillside of scree |
-| \**dalu* | roan, white hairs through red | dawn |
+| \**câ* | black | night, deep water |
+| \**sîŋ* | white | snow, cloud |
+| \**sát* | red-brown | blood, fire, autumn grass |
+| \**pǔŋ* | dun, yellowish grey | dry grass, sand |
+| \**súñ* | ash-grey | stone, rain sky |
+| \**lít* | black with a white face | the half moon |
+| \**yâpàp* | piebald, black and white in patches | snow patches on rock |
+| \**mí* | brindled, striped | a hillside of scree |
+| \**šú* | roan, white hairs through red | dawn |
 
-Pattern words are added after them: \**-tes* "with a blaze", \**-wiq* "with white feet", \**-ħun* "with a dark stripe down the back". Every animal is named by its coat and patterns (\**soqa-wiq* "red with white feet"), and a herder can describe any colour in the world by comparison with one. There is no word for green or blue: grass is "grass-coloured", the sky \**pelo* or \**tiri*.
+Pattern words are added after them: \**-fỳʔ* "with a blaze", \**-xú* "with white feet", \**-ə̀* "with a dark stripe down the back". Every animal is named by its coat and patterns (\**sát-xú* "red with white feet"), and a herder can describe any colour in the world by comparison with one. There is no word for green or blue: grass is "grass-coloured", the sky \**súñ* or \**sîŋ*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ħalu pino-ri.* | black.coat run-PAST | The black one ran off. |
-| \**ʕalo-qa soqa-wiq-ʕi saqe-ri.* | man-ERG red.coat-WHITE.FEET-OBJ milk-PAST | The man milked the red one with white feet. |
+| \**Câ àwý-kə̀.* | black.coat run-PAST | The black one ran off. |
+| \**Lỳ-xáŋ sát-xú-ə̂ ŋúcšìñ-kə̀.* | man-ERG red.coat-WHITE.FEET-OBJ milk-PAST | The man milked the red one with white feet. |
 
 ### Speech and use
 
 - **Animals are not named like people.** Giving a herd animal a person's name is believed to give it a person's ghost, which will haunt the herd when it is slaughtered. Its coat is its name.
 - **Praise by coat.** Praising someone's herd is done by listing coats, never by counting animals. A guest who says "you have nine coats" pays the highest compliment.
-- **The quiet seasons.** Like their Family 149 neighbours, the herders keep quiet in two seasons of the year and leave salt for the Gordër. In those seasons a soft speech without pharyngeals is used, said to be "kind to the ground".
+- **The quiet seasons.** Like their Family 149 neighbours, the herders keep quiet in two seasons of the year and leave salt for the Gordër. In those seasons a soft speech is used in which the breathy stops lose their puff of air, *pʰ* becoming *p* and *tʰ* becoming *t*. It is said to be "kind to the ground".
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**ʕalo* | man; person |
-| \**teħi* | woman |
-| \**muqa* | child |
-| \**abo* | father (?) |
-| \**ʕene* | mother |
-| \**qoru* | head |
-| \**ħiti* | eye |
-| \**bame* | hand |
-| \**sowu* | blood |
-| \**ħoba* | highland ox |
-| \**tomur* | herd |
-| \**diħa* | pasture |
-| \**ħome* | snow |
-| \**qaser* | stone |
-| \**ʕure* | sun |
-| \**Tiħa* | the great moon; a month |
-| \**Kemu* | the small moon |
-| \**nase* | star |
-| \**kel* | fire |
-| \**pino* | run |
-| \**saqe* | milk |
-| \**ħadi* | see |
-| \**tumu* | eat |
-| \**sila-* | die |
-| \**qiw* | one |
-| \**ħaʕu* | two |
+| \**lỳ* | man; person |
+| \**cə̌šỳ* | woman |
+| \**yí* | child |
+| \**pʰýlǎp* | father (?) |
+| \**fícâŋ* | mother |
+| \**wə́* | head |
+| \**sìp* | eye |
+| \**sì* | hand |
+| \**ʔûx* | blood |
+| \**sǔ* | highland ox |
+| \**fûš* | herd |
+| \**ŋỳ* | pasture |
+| \**šútʰy̌* | snow |
+| \**cʰỳf* | stone |
+| \**ŋə̂sə̌k* | sun |
+| \**tə̂tʰə́p* | the great moon; a month |
+| \**mǎcxə̀t* | the small moon |
+| \**tʰánỳ* | star |
+| \**tʰûtút* | fire |
+| \**àwý* | run |
+| \**ŋúcšìñ* | milk |
+| \**sy̌l* | see |
+| \**xàf* | eat |
+| \**mîn-* | die |
+| \**yùk* | one |
+| \**kʰùʔìn* | two |
 
-**Loans.** From [[langfam-264n-0991e|Family 10]] came \**me'r* "goat", as \**meʕre*, its glottal stop heard as *ʕ*. From [[langfam-461n-0234e|Family 1]] came \**sartʰ* "village", as \**sarte*, "winter camp of stone huts".
+**Loans.** From [[langfam-264n-0991e|Family 10]] came \**me'r* "goat", as \**míʔə̂l*, its glottal stop kept and its *r* turned into *l*. From [[langfam-461n-0234e|Family 1]] came \**sartʰ* "village", as \**sàltʰə̀*, with a vowel added to break up the ending, "winter camp of stone huts".
 
 ### In the daughters
 
-- **Branch 171.1** (about 17,000 speakers, around 36°N 102°E, alpine herders) keeps all nine coats and the pattern words, and has taken Family 149's precedent aspect as a set of particles.
-- **Branch 171.2** (about 4,500, around 36°N 103°E, on stony fellfield at 3,900 m, no longer herders) still uses the coat words as its colour terms, though its speakers keep no herds. Children learn \**nuʕa* "black with a white face" from the moon, not from any animal.
+- **Branch 171.1** (about 17,000 speakers, around 36°N 102°E, alpine herders) keeps all nine coats and the pattern words, and has taken Family 149's precedent aspect as a set of particles. Its rising and falling tones survive only on words of one syllable.
+- **Branch 171.2** (about 4,500, around 36°N 103°E, on stony fellfield at 3,900 m, no longer herders) still uses the coat words as its colour terms, though its speakers keep no herds. Children learn \**lít* "black with a white face" from the moon, not from any animal.

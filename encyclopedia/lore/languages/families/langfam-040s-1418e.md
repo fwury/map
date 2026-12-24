@@ -69,7 +69,7 @@ The ancestor of Family 88 was spoken 9,000 years ago or more in the steep, wet f
 All three branches remember the **lip-pin**, \**ṗeru*, a short peg of bone or hard wood set through the upper lip at initiation, in the early teens, and worn for life. With a pin in the lip, the lips cannot close. Scholars think that the old lip sounds *p, b, m* were then made in the only way left: by bringing the tongue up to the lip. Children, who had no pins yet, still used their lips, and so the language came to have two sets:
 
 - **Linguolabials** in nearly all words, because the adults who used them set the norm;
-- **Bilabials** *b* and *m* only in **baby talk**, the words used to and by small children: \**mama* "breast, milk", \**bubu* "sleep", \**bobo* "bathe", \**mimi* "fruit mash". Adults used these words only when speaking to infants.
+- **Bilabials** *b* and *m* only in **baby talk**, the words used to and by small children: \**mama* "breast, milk", \**bubu* "sleep", \**bobo* "bathe", \**mimi* "fruit mash". Adults used these words only when speaking to infants. The two lip sounds were otherwise heard only in the names of foreigners.
 
 So the contrast between *ṁ* and *m* became meaningful: \**ṁaṁa* "to chew", \**mama* "breast milk". It is the clearest case known of a body custom reshaping a sound system.
 
@@ -116,8 +116,8 @@ Verb, subject, object, as in no other family of the central highlands: \**He-ṗ
 
 ### Speech and use
 
-- **Baby talk for strangers.** Foreigners, who wore no lip-pins, were "child-mouthed", and traders and visitors from other families were addressed partly in the baby-talk words. It was not meant as an insult, but it told the stranger where they stood.
-- **Mourning.** A widow or widower took out their pin for the month of mourning and spoke as little as possible, since speech without a pin sounded childish and unseemly. The pin went back in at the feast that ended the mourning.
+- **People of the whole mouth.** Foreigners, who wore no pins, were \**ṁata ni ṗaga lonu*, "people of the whole mouth". The term was respectful: an uncut lip was thought to keep a person's words unspilled, and such people were asked to witness exchanges and to carry messages between villages at odds. Their lip sounds were not corrected, and a visitor's name was said with *b* and *m*, as its owner said it, though outside baby talk an adult made those sounds for no other reason.
+- **Mourning.** A widow or widower took out their pin for the month of mourning and spoke as little as possible, since speech without a pin sounded slack and unfinished. The pin went back in at the feast that ended the mourning.
 - **Greeting.** Kin greeted each other by touching the tongue to the pin, a gesture that looks like a small, silent *ṁ*, and saying \**He-ki-ṗoṁa ko?* "Have you come?"
 - **Speaking of the dead.** The dead were said to have "dropped their pin", \**he-ṗa-ruṗe ṗeru*, and their bones were buried with it.
 
@@ -141,6 +141,7 @@ The vocabulary is that of hunters and gardeners of steep mountain forest. Becaus
 | \**ṁiro* | eye | |
 | \**seṗa* | ear | |
 | \**ṗaga* | lip, mouth | |
+| \**lonu* | whole, uncut | Said of cloth, skin and the lips of foreigners |
 | \**kiṁa* | hand | |
 | \**ṗiri* | foot | |
 | \**gaḃo* | bone | |

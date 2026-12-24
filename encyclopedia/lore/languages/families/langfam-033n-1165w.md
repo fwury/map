@@ -124,7 +124,7 @@ At the very end of a statement the speaker may put a particle that says how they
 | \**wȅ* | I was told, people say | From \**wȅ* (say) |
 | \**lőm* | felt in the stone: I sense it, it is an omen | A Hanëinkhē loan |
 
-\**Lőm* is the signature of the family. The Hanëinkhē sense the world around them directly, through what the academies call the substrate, and their languages mark that kind of knowledge. The Nukhkhē of this family cannot sense it. They took the word from Hanëinkhē neighbours, from Family 40's \**ḷuum*, "read the stone" (the same verb that Family 28's branch 28.2 later borrowed as *luʔun*), and used it for what they did feel: hunches, forebodings, and omens read from birds, floods and the way stones lie. A speaker who says it presses a hand to the ground or to a stone carried for the purpose.
+\**Lőm* is the signature of the family. The Hanëinkhē sense the world around them directly, through what the academies call the substrate, and their languages mark that kind of knowledge. The Nukhkhē of this family cannot sense it. They took the word from Hanëinkhē neighbours, from Family 40's \**ḷuum*, "read the stone" (the same verb that Family 28's branch 28.2 later borrowed as *luʔun*, now *lṹ*), and used it for what they did feel: hunches, forebodings, and omens read from birds, floods and the way stones lie. A speaker who says it presses a hand to the ground or to a stone carried for the purpose.
 
 ### Numbers
 

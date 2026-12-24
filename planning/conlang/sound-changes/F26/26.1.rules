@@ -1,7 +1,12 @@
 # Proto-Family 26 -> Proto-26.1 (the homeland hills, about 4,000 years ago)
 # Internal notation: c = ts, ƛ = tl, ɬ = lh, q = kʷ (each one sound); ' marks an ejective.
+# Tense stops are doubled. An acute marks high pitch, a circumflex falling pitch
+# (¹ and ² until the last step).
 V = i e a o u
 C = p t k q ʔ c ƛ s ɬ x h m n l w y b d g ɢ
+P = p t k q c ƛ
+FR = s ɬ x h
+ST = p t k q ʔ c ƛ m n l
 
 # 0. Notation.
 ts -> c
@@ -13,23 +18,49 @@ xʷ -> X
 # 1. o becomes u: the empty high back slot is filled.
 o -> u
 
-# 2. Plain stops become voiced between vowels (never ejectives).
+# 2. Tense stops, first source: the vowel between two like plain stops at the
+#    start of a word, and the vowel of the possessive ʔi- before a plain stop, are lost.
+#({P}){V}\1(?!') => #\1\1
+#ʔi-({P})(?!') => #\1\1
+
+# 3. Plain stops become voiced between vowels (never ejectives).
 ({V})p(?={V}) => \1b
 ({V})t(?={V}) => \1d
 ({V})k(?={V}) => \1g
 ({V})q(?={V}) => \1ɢ
 
-# 3. Apocope: a final vowel after a single consonant is lost,
+# 4. Old codas are lost (the glides y and w stay). The vowel before them takes a
+#    falling pitch if the coda was a fricative, a high pitch otherwise.
+#    Tense stops, second source: a plain stop after a lost coda is doubled.
+({V})({FR})(?=[-#]) => \1²
+({V})({ST})(?=[-#]) => \1¹
+([¹²]-)({P})(?!') => \1\2\2
+
+# 5. A word keeps only its last accent.
+[¹²](?=.*[¹²]) => 
+
+# 6. Apocope: a final vowel after a single consonant is lost,
 #    since the stress stood on the syllable before it. This also strips the
 #    last vowel of an ending after a vowel: -ki > -k, -k'e > -k', -he > -h.
-({V}-?)({C}'?)-?{V}# => \1\2#
+({V}[¹²]?-?)({C}'?){V}# => \1\2#
 
-# 4. The rounded fricative xʷ becomes w.
+# 7. The rounded fricative xʷ becomes w.
 X -> w
 
-# 5. Notation back.
+# 8. Notation back.
 ɢ -> gʷ
+qq -> kkʷ
 q -> kʷ
+cc -> tts
 c -> ts
+ƛƛ -> ttl
 ƛ -> tl
 ɬ -> lh
+i¹ -> í
+i² -> î
+e¹ -> é
+e² -> ê
+a¹ -> á
+a² -> â
+u¹ -> ú
+u² -> û

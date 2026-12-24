@@ -43,7 +43,7 @@ Family 151 is a single language with no known relatives: the last survivor of wh
 
 ### Sounds
 
-**Consonants.** Seventeen, and every one except *ʔ* and *h* can be doubled. The bilabial trill *ʙ* (the "brr" of the lips) is found in a dozen roots, most of them for water creatures; it is shared with the old forest families to the west, Family 52 above all.
+**Consonants.** Seventeen, and every one except *ʔ* and *h* can be doubled. The bilabial trill *ʙ* (the "brr" of the lips) is found in a dozen roots, most of them for water creatures; to the west it is heard only in the sound-pictures of Family 67.
 
 | | Labial | Alveolar | Velar | Glottal |
 |---|---|---|---|---|

@@ -31,80 +31,84 @@ This language has no known relatives. It is spoken near 72°S, on an ice coast f
 |---|---|
 | Spoken | about 2,000 years ago, around 72°S 26°W; the line itself is 9,000 years old or more |
 | Homeland | ice coast, very cold and dry, with months of darkness and months of sun; fishing and sealing |
-| Typology | polysynthetic; active–stative; verb-final |
+| Typology | polysynthetic; active–stative; verb-final; tonal |
 | Signature | colour words for light, not hue: nine words for whites, glares and darknesses |
 | Neighbours then | none known |
 
 ### Sounds
 
-- **Consonants:** *p t k q*, *s x* (/x/), *m n*, *l r*, the palatal lateral *ʎ* and the velar lateral *ʟ* (a rare sound, an *l* made with the back of the tongue), *w j*: fourteen.
-- **Vowels:** *a e i o u*.
-- **Syllables:** CV and CVC. Stress is on the root.
+- **Consonants:** fifteen: *p t č k q*, *s š x*, *m n ŋ*, *l r*, *w y* (*č* and *š* as in "church" and "ship", *x* as in "loch", *q* a *k* made at the back of the mouth, *ŋ* the *ng* of "sing").
+- **Vowels:** three, *a i u*. With only three, each covers a wide range, and the tones carry much of the work of telling words apart.
+- **Tones:** each syllable is high (acute) or low (unmarked): \**xúqú* "snow" is high throughout, \**saqwux* "twilight" low throughout, \**mikáp* "sun" rises and \**títuč* "person" falls.
+- **Syllables:** a vowel, with at most one consonant before and one after. Two consonants meet only where syllables join (\**nix.yú*).
+- **Steps.** A high tone that follows a low one is a little lower than the high before it, so a long verb comes down like a stair. Hearers know from the number of steps how much of the word is still to come, and do not interrupt.
+- **Swallowed nouns lose their tones.** A noun taken into a verb is said low from end to end: \**xúqú* "snow" becomes \**xuqu* inside the verb. The missing high tones show that the noun is part of the act and not a thing being pointed at.
 
 ### Grammar
 
-**The verb** holds a person prefix, an incorporated noun and the root, then aspect (\**-sin* completed). The prefixes are **active** for subjects who act (\**ni-* I, \**i-* he or she) and **stative** for those to whom things happen (\**mo-* I, \**u-* he or she).
+**The verb** holds a person prefix, an incorporated noun and the root, then aspect (\**-čax* completed). The prefixes are **active** for subjects who act (\**qá-* I, \**čú-* he or she) and **stative** for those to whom things happen (\**sú-* I, \**či-* he or she).
 
 **Light words.** Colour words are verbs ("be glare-white"), and the basic ones describe light:
 
 | Word | Light |
 |---|---|
-| \**ʎin* | glare: snow or ice in full sun |
-| \**sasan* | blue-white: snow in shade |
-| \**ʟoʟ* | grey-white: old ice, overcast sky |
-| \**worox* | dark of new ice and open water |
-| \**taxa* | twilight: the blue dimness that lasts for weeks |
-| \**soleʟ* | lamp-lit: the yellow of the inside of a house |
-| \**rex* | warm-bright: fire, blood, the low sun |
-| \**qox* | full dark |
-| \**ʎaxeq* | coloured: anything with a hue at all |
+| \**nixyú* | glare: snow or ice in full sun |
+| \**xúča* | blue-white: snow in shade |
+| \**sí* | grey-white: old ice, overcast sky |
+| \**íčiqi* | dark of new ice and open water |
+| \**saqwux* | twilight: the blue dimness that lasts for weeks |
+| \**siš* | lamp-lit: the yellow of the inside of a house |
+| \**páštuk* | warm-bright: fire, blood, the low sun |
+| \**ŋísúč* | full dark |
+| \**mítit* | coloured: anything with a hue at all |
 
-There is no basic word for red, green or blue; a bird's feathers or a stone's colour are \**ʎaxeq*, "coloured", and are described by comparison.
+There is no basic word for red, green or blue; a bird's feathers or a stone's colour are \**mítit*, "coloured", and are described by comparison.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**U-lus-ʎin.* | 3.STAT-snow-be.glare | The snow is glaring (in full sun). |
-| \**Rusex i-ʟaq-ʟepeʟ-sin.* | man 3.ACT-seal-kill-PFV | The man killed a seal. |
+| \**Či-xuqu-nixyú.* | 3.STAT-snow-be.glare | The snow is glaring (in full sun). |
+| \**Liŋíč čú-tinŋiq-qítkíkí-čax.* | man 3.ACT-seal-kill-PFV | The man killed a seal. |
+| \**Qá-qimis-yúnúmít-čax.* | 1.ACT-fish-eat-PFV | I ate fish. |
 
 ### Speech and use
 
-- **Asking the light.** Plans are made by light, not by time: "when it is *taxa*", "before *qox*".
-- **Snow-blindness** is called "eaten by *ʎin*", and one does not praise a bright day aloud.
+- **Asking the light.** Plans are made by light, not by time: "when it is \**saqwux*", "before \**ŋísúč*".
+- **Snow-blindness** is called "eaten by \**nixyú*", and one does not praise a bright day aloud.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**jos* | person | |
-| \**rusex* | man | |
-| \**ʟapa* | woman | |
-| \**qi* | child | |
-| \**ʎo* | eye | |
-| \**ʎeʟ* | blood | Said to be \**rex* |
-| \**ʟaq* | seal | |
-| \**xix* | fish | |
-| \**kuq* | ice | |
-| \**lus* | snow | |
-| \**wewoq* | sea | |
-| \**lom* | sun | |
-| \**Ran* | the great moon; a month | |
-| \**Mox* | the small moon | |
-| \**suq* | lamp | |
-| \**tos* | fire | |
-| \**ʎin* | glare | |
-| \**sasan* | blue-white | |
-| \**ʟoʟ* | grey-white | |
-| \**taxa* | twilight | |
-| \**qox* | full dark | |
-| \**ʎaxeq* | coloured | |
-| \**jis-* | see | |
-| \**jas-* | go | |
-| \**ʟepeʟ-* | kill | |
-| \**wesex-* | eat | |
+| \**títuč* | person | |
+| \**liŋíč* | man | |
+| \**yúwí* | woman | |
+| \**luláx* | child | |
+| \**mí* | eye | |
+| \**yíssík* | blood | Said to be \**páštuk* |
+| \**tinŋíq* | seal | |
+| \**qimís* | fish | |
+| \**ná* | ice | |
+| \**xúqú* | snow | |
+| \**xu* | sea | |
+| \**mikáp* | sun | |
+| \**Ásúp* | the great moon; a month | |
+| \**Lís* | the small moon | |
+| \**unŋú* | lamp | |
+| \**ma* | fire | |
+| \**nixyú* | glare | |
+| \**xúča* | blue-white | |
+| \**sí* | grey-white | |
+| \**saqwux* | twilight | |
+| \**ŋísúč* | full dark | |
+| \**mítit* | coloured | |
+| \**mís-* | see | |
+| \**šačak-* | go | |
+| \**qítkíkí-* | kill | |
+| \**yúnúmít-* | eat | |
 
-**Loans.** The language took hue words from [[langfam-468s-0306w|Family 20]], through traders: *sul* (green) from \**ssul* and *wen* (yellow) from \**wenna*. They are used for traded cloth and beads, never for snow or sky.
+**Loans.** The language took hue words from [[langfam-468s-0306w|Family 20]], through traders: *súl* (green) from \**ssul* and *wín* (yellow) from \**wenna*, both with a high tone where the source has its stress. They are used for traded cloth and beads, never for snow or sky.
 
 ### Today
 

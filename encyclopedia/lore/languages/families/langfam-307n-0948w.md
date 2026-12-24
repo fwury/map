@@ -540,7 +540,7 @@ Branch 15.3 went west to a coast of wet winters and dry summers, and borders Fam
 | \**Tōl mibsa kelsul.* | man sheep-ACC see-PST | The man saw the sheep. |
 
 **New words.**
-- **From Family 24**, through the dialects of branch 24.1, which had dropped the vowel of an unstressed first syllable: \**mir* (olives) from *jmir*, with \**lemir* (one olive) from *jlemir*; \**nax* (figs) from *tnax*, with \**lunax* (one fig) from *tlunax*. 15.3 allows no word to begin with two consonants, so the first one was dropped. With the infix hidden, "olives" and "one olive" became two unrelated-looking words, learned separately.
+- **From Family 24**, through the dialects of branch 24.1, which had dropped the vowel of an unstressed first syllable: \**mir* (olives) from *jmir*, with \**lemir* (one olive) from *jlemir*; \**nax* (figs) from *tnaħ*, with \**lunax* (one fig) from *tlunaħ*. 15.3 allows no word to begin with two consonants, so the first one was dropped. With the infix hidden, "olives" and "one olive" became two unrelated-looking words, learned separately.
 - \**dēl pēl* (the sea, "water steppe"), from \**ðelv* (water) and \**pelf* (steppe), since the family had no word for the sea.
 - \**kwiv ēz* (spruce, "snow tree"), in the taiga of 15.3.1.
 
@@ -594,5 +594,5 @@ The herders' frontier speech left farm and herd words with the Talkhē, and thei
 |---|---|---|---|---|
 | [[langfam-290n-0901w|Family 39]], 39.2 | horse, wool, plough, bread | Proto-15 \**kweld*, \**tafs*, \**veks*, \**zapt* | *kuwelda*, *tafsa*, *veksa*, *zapta* | About 3,000–2,500 years ago, from frontier speech that still had *kw* (before 15.1 turned it into *p*); a final vowel added |
 | [[langfam-290n-0901w|Family 39]], 39.1 | barley | Proto-15 \**rimp* | *rimba* | Later than Proto-39.1; *b* because 39.1 had *p* only at the start of a word |
-| [[langfam-417n-1296w|Family 24]], 24.1 (eastern 24.1.1) | size-for-kind endings | 15.3 *-ix* (from \**-iś*) and *-ār* (*-ark-* before an ending) | \**-ix*, \**-ar* | Long after Proto-24.1, from Proto-15.3 or later (after about 2,300 years ago), when *ś* had already become *x* |
+| [[langfam-417n-1296w|Family 24]], 24.1 (eastern 24.1.1) | size-for-kind endings | 15.3 *-ix* (from \**-iś*) and *-ār* (*-ark-* before an ending) | \**-iħ*, \**-ar* | Long after Proto-24.1, from Proto-15.3 or later (after about 2,300 years ago), when *ś* had already become *x* |
 | [[langfam-417n-1296w|Family 24]], 24.1 (eastern 24.1.1) | horses | 15.3 \**kwēl* (from \**kweld*) | not cited | Taken with the endings |

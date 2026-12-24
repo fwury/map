@@ -119,7 +119,7 @@ Subject, verb, object, with prepositions, possessor after possessed and adjectiv
 
 ### Speech and use
 
-- **The hush.** Above the last gardens everyone spoke in the hush, in whispers and clicks, and laughter or shouting there was a grave offence. Children learned it on their first trip to the heights as a rite of passage. In the valleys it was used for secrets and for speaking near the sick.
+- **The hush.** Above the last gardens everyone spoke in the hush, in whispers and clicks, and laughter or shouting there was a grave offence. Children learned it on their first trip to the heights as a rite of passage. In the valleys it was used for secrets and for speaking near the sick. The custom is shared across the strait with [[langfam-131s-1389e|Family 159]], whose people also whisper above the last gardens, and traders or hill people probably carried it over. The difference is that Family 159 changes the words there, while this family keeps the words and changes only their first sounds.
 - **The undergoer as courtesy.** Speaking of one's own success with an actor prefix was boastful. A good hunter said \**Qeŋi ra-i-ŋe-tima* "game befell me", as if the game had come by itself.
 - **Turn-taking.** A listener stayed silent until the speaker closed with the particle \**ho*. Interrupting before \**ho* was rude; after \**ho*, a long silence was praise.
 - **Kin.** Kinship was of the Iroquois type: father's brothers were "fathers" and mother's sisters "mothers", but father's sisters and mother's brothers had their own terms, and cross-cousins were set apart as possible spouses.

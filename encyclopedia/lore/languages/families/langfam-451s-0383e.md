@@ -41,22 +41,25 @@ This language has no known relatives. It is spoken on an ice-bound coast around 
 
 ### Sounds
 
-- **Consonants:** *p t k b d g*, *s z h*, *m n*, *l r*, *w j*: fifteen.
-- **Vowels:** seven: *a i u*, close *e o*, and open *è ò* (/ɛ ɔ/), written with a grave.
-- **Syllables:** open (CV). Stress is on the first syllable.
+- **Consonants:** seventeen: *p t k*, the voiced *b d g*, *s z h*, *l r w y*, and four nasals, *m n ñ ŋ* (*ñ* as in Spanish "año", *ŋ* as in "sing").
+- **Vowels:** four, *a e i o*, and each of them also **nasal**, said with the air going partly through the nose as in French "bon": *ã ẽ ĩ õ*. The two kinds are told apart in speech: \**nõy* "rope" has a nasal vowel, \**li* "fish" a plain one. There is no *u*.
+- **Syllables:** a vowel, with one consonant before it or two if the second is *l r w* or *y* (\**pwi* "seal"), and one consonant after it. Any but *h* and *w* may close a syllable. Stress is on the last syllable of the root.
+- **Nasality spreads.** The nose stays open to the end of the word, or until a stop closes the mouth. In \**kẽyo* "sea" the *y* and the *o* are heard as nasal too, though only the *ẽ* is written, since the rest follows by itself.
+- **Suffixes copy the sound before them.** The past suffix \**-da* is \**-ta* after a voiceless sound and \**-na* after a nasal one: \**gi-da* "saw", \**nap-ta* "gave", \**zõmam-na* "ate".
 
 ### Grammar
 
-**Object–verb–subject.** In a transitive sentence the object comes first and the doer last, marked with the ergative \**-ne*: \**Mowò sòzo-ta buro-ne* "the fish, ate, the man". Intransitive sentences are subject–verb. Verbs take tense (\**-ta* past); nouns take possessor suffixes (\**-mi* my, \**-ha* your).
+**Object–verb–subject.** In a transitive sentence the object comes first and the doer last, marked with the ergative \**-ŋa*: \**Li zõmam-na ta-ŋa* "the fish, ate, the man". Intransitive sentences are subject–verb. Verbs take tense (\**-da* past); nouns take possessor suffixes (\**-yo* my, \**-wiy* your).
 
-**No imperative.** There is no command form, and no way to say "give me" or "go". A request is made by stating one's lack, with the privative case \**-dè* ("without"): \**Wòpi-mi lozò-dè gèkò* "my hands are empty of rope". The hearer answers with the offering particle \**ja* and the thing: \**Ja lozò*. Refusing is said as a lack too: "my rope is short". Scholars tie this to sharing in a hard place: once a lack is named, it is everyone's.
+**No imperative.** There is no command form, and no way to say "give me" or "go". A request is made by stating one's lack, with the privative case \**-mal* ("without"): \**Sine-yo nõy-mal tloñig* "my hands are empty of rope". The hearer answers with the offering particle \**iñ* and the thing: \**Iñ nõy*. Refusing is said as a lack too: "my rope is short". Scholars tie this to sharing in a hard place: once a lack is named, it is everyone's.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Mowò sòzo-ta buro-ne.* | fish eat-PST man-ERG | The man ate the fish. |
-| \**Wòpi-mi lozò-dè gèkò.* | hand-1SG rope-PRIV be.empty | My hands are empty of rope (please give me some rope). |
+| \**Li zõmam-na ta-ŋa.* | fish eat-PST man-ERG | The man ate the fish. |
+| \**Sine-yo nõy-mal tloñig.* | hand-1SG rope-PRIV be.empty | My hands are empty of rope (please give me some rope). |
+| \**Yaŋmi nap-ta ẽyem-ŋa.* | hook give-PST woman-ERG | The woman gave a hook. |
 
 ### Speech and use
 
@@ -67,34 +70,34 @@ This language has no known relatives. It is spoken on an ice-bound coast around 
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**jetino* | person | |
-| \**buro* | man | |
-| \**rile* | woman | |
-| \**bigu* | child | |
-| \**wòpi* | hand | |
-| \**lozò* | rope | |
-| \**jònaba* | net | |
-| \**besè* | hook | |
-| \**mowò* | fish | |
-| \**gakèhi* | seal | |
-| \**sokère* | ice | |
-| \**ròtino* | snow | |
-| \**ròhè* | sea | |
-| \**dòko* | boat | |
-| \**tèpu* | fire | |
-| \**mezabu* | sun | |
-| \**Bilèlo* | the great moon; a month | |
-| \**Howuji* | the small moon | |
-| \**ròdòzi* | night | |
-| \**buzòno* | wind | |
-| \**jopine* | house | |
-| \**lèròza* | ghost | |
-| \**depodu* | food | |
-| \**sòzo-* | eat | |
-| \**teza-* | give | |
-| \**hène-* | see | |
-| \**wòbò-* | go | |
-| \**gèkò-* | be empty, lack | |
+| \**ge* | person | |
+| \**ta* | man | |
+| \**ẽyem* | woman | |
+| \**tag* | child | |
+| \**sine* | hand | |
+| \**nõy* | rope | |
+| \**ye* | net | |
+| \**yaŋmi* | hook | |
+| \**li* | fish | |
+| \**pwi* | seal | |
+| \**nĩ* | ice | |
+| \**ña* | snow | |
+| \**kẽyo* | sea | |
+| \**renãl* | boat | |
+| \**wiyiy* | fire | |
+| \**niñwiy* | sun | |
+| \**Sipop* | the great moon; a month | |
+| \**Ŋẽz* | the small moon | |
+| \**mẽr* | night | |
+| \**ŋaŋme* | wind | |
+| \**yãbweŋ* | house | |
+| \**taz* | ghost | |
+| \**eb* | food | |
+| \**zõmam-* | eat | |
+| \**nap-* | give | |
+| \**gi-* | see | |
+| \**yit-* | go | |
+| \**tloñig-* | be empty, lack | |
 
 **Loans.** From Family 6 came *kawini* (dog), from \**kawíni*, and the daughters use Family 6 words for grain and pots. Family 167, whose sailors many men work beside, has not yet been reconstructed in depth.
 

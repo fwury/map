@@ -43,71 +43,75 @@ Family 186 is a relic of the older mosaic, 9,000 years old or more, kept on a co
 
 ### Sounds
 
-Sixteen consonants: *p t k q ɢ*, *m n ŋ*, *s x h*, *l ʟ r*, *w y*. The look comes from two rare sounds written with small capitals: *ʟ*, a **velar lateral**, an *l* made with the back of the tongue against the soft palate, and *ɢ*, a voiced *q* made at the uvula. Four vowels, *a e i u*. Syllables are CV or CVC, or V at the start of a word; stress falls on the first syllable.
+Sixteen consonants: the stops \**p t č k q*, the fricatives \**v s x χ ʁ*, the nasals \**m n ŋ*, and \**l r y*. \**č* is the *ch* of *church* and \**ŋ* the *ng* of *sing*. Three of them, \**q χ ʁ*, are uvular, made with the back of the tongue at the very end of the palate; \**χ* is a harsh rasp and \**ʁ* the same with voice, like the French *r*. \**x* is the softer rasp of Scottish *loch*. There are no voiced stops.
+
+Six vowels: \**a e i o u* and \**ɨ*, an *i* said with the tongue drawn back, like the Russian *ы*. \**ɨ* is as common as any other vowel and can carry the stress: \**χɨma* "sea". A syllable is a vowel with at most one consonant on each side, and stress falls on the first syllable.
+
+**Stops before nasals.** When a stop at the end of a word meets a nasal at the start of a suffix, it is said through the nose as well. \**nikak-ŋičo* "may go home" is heard as *nikaŋŋičo*, and \**yočiq-ŋičo* "may see" as *yočiŋŋičo*, while \**peʁ-ŋičo* "may eat", which has no stop, stays as it is. Korean has the same rule. It gave the open-water future a soft, humming sound beside the hard \**nikak-yɨto* "went home", and speakers say that open water hums and fast ice cracks.
 
 ### Grammar
 
-**Ergative case and ergative syntax.** The doer of a transitive act takes \**-ɢe*; the object and the subject of an intransitive verb are unmarked. The language is ergative in its syntax too: when two clauses are joined and a noun is left out of the second, it must be the unmarked one. To say "the man speared a seal and went home", where the man is the doer in the first clause, the first verb must be made intransitive with the **antipassive** \**-ʟi*. The man is then unmarked, and the seal moves to the oblique case \**-mi*.
+**Ergative case and ergative syntax.** The doer of a transitive act takes \**-či*; the object and the subject of an intransitive verb are unmarked. The language is ergative in its syntax too: when two clauses are joined and a noun is left out of the second, it must be the unmarked one. To say "the man speared a seal and went home", where the man is the doer in the first clause, the first verb must be made intransitive with the **antipassive** \**-lu*. The man is then unmarked, and the seal moves to the oblique case \**-ka*.
 
 **Ice tenses.** Tense suffixes are the words for kinds of ice:
 
 | Suffix | Ice | Tense |
 |---|---|---|
-| \**-tuʟa* | fast ice, frozen to the shore | past, certain |
-| \**-iɢu* | drifting floe | present, going on |
-| \**-sana* | new thin ice | about to happen, just begun |
-| \**-maqe* | open water | future, not yet certain |
-| \**-xeʟi* | rotten spring ice | something heard or guessed, not seen |
+| \**-yɨto* | fast ice, frozen to the shore | past, certain |
+| \**-ʁule* | drifting floe | present, going on |
+| \**-sɨlɨ* | new thin ice | about to happen, just begun |
+| \**-ŋičo* | open water | future, not yet certain |
+| \**-ranum* | rotten spring ice | something heard or guessed, not seen |
 
 Speakers on the ice judge every step by these five states, and the tense system lays the same judgement on time. The future is open water, because no one can yet stand on it.
 
-**Pronouns.** \**ŋa* "I", \**ti* "you", \**si* "he, she", with plural \**-ʟu*. **Order.** Subject, object, verb; clauses are joined by \**-ŋa* "and then" on the earlier verb.
+**Pronouns.** \**u* "I", \**ma* "you", \**ŋɨ* "he, she", with plural \**-no*. **Order.** Subject, object, verb; clauses are joined by \**-χa* "and then" on the earlier verb.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Suŋa-ɢe ʟemi tiqi-tuʟa.* | man-ERG seal spear-PAST | The man speared the seal. |
-| \**Suŋa ʟemi-mi tiqi-ʟi-ŋa, ika-tuʟa.* | man seal-OBL spear-ANTIP-AND.THEN go.home-PAST | The man speared a seal and went home. |
-| \**Ŋa ika-maqe.* | 1SG go.home-FUT | I may go home. (open water: not yet sure) |
+| \**ʁoxičɨp-či ŋuʁŋux nilu-yɨto.* | man-ERG seal spear-PAST | The man speared the seal. |
+| \**ʁoxičɨp ŋuʁŋux-ka nilu-lu-χa, nikak-yɨto.* | man seal-OBL spear-ANTIP-AND.THEN go.home-PAST | The man speared a seal and went home. |
+| \**U nikak-ŋičo.* | 1SG go.home-FUT | I may go home. (open water: not yet sure) |
 
 ### Speech and use
 
 - **Speaking of the future.** A plan said in the open-water future is modest and safe. To say it in the fast-ice past, "I went home" of tomorrow, is a vow, and to break it is shameful. Hunters never speak of the next day's catch except in the open-water future.
-- **Rotten ice for news.** News from another camp is always told in \**-xeʟi*, even when it is surely true. To tell it in the fast-ice past claims one saw it, and a false claim of this kind is the worst kind of lie.
+- **Rotten ice for news.** News from another camp is always told in \**-ranum*, even when it is surely true. To tell it in the fast-ice past claims one saw it, and a false claim of this kind is the worst kind of lie.
 - **Waiting.** Silence is normal in company; someone entering a house sits a while before speaking, and the host speaks first.
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**suŋa* | man; person |
-| \**apke* | woman |
-| \**milu* | child |
-| \**tuqe* | head |
-| \**neɢa* | eye |
-| \**kapu* | hand |
-| \**ʟemi* | seal |
-| \**puɢan* | walrus |
-| \**yaqu* | bird |
-| \**teʟa* | sea ice |
-| \**muxi* | snow |
-| \**sapi* | sea |
-| \**ɢuli* | cliff |
-| \**tiqi* | spear; to spear |
-| \**ika* | go home |
-| \**wale* | see |
-| \**neʟu* | eat |
-| \**raku* | die |
-| \**xumi* | sun |
-| \**Telu* | the great moon; a month |
-| \**Rami* | the small moon |
-| \**ʟapa* | lamp, fire |
-| \**esi* | one |
-| \**maɢa* | two |
+| \**ʁoxičɨp* | man; person |
+| \**ne* | woman |
+| \**rɨtal* | child |
+| \**tiqɨl* | head |
+| \**paŋa* | eye |
+| \**qis* | hand |
+| \**ŋuʁŋux* | seal |
+| \**ovoχ* | walrus |
+| \**nɨtoč* | bird |
+| \**χulɨp* | sea ice |
+| \**xaqek* | snow |
+| \**χɨma* | sea |
+| \**ɨlŋa* | cliff |
+| \**nilu* | spear; to spear |
+| \**nikak* | go home |
+| \**yočiq* | see |
+| \**peʁ* | eat |
+| \**kene* | die |
+| \**čoʁa* | sun |
+| \**Vi* | the great moon; a month |
+| \**Tač* | the small moon |
+| \**rote* | lamp, fire |
+| \**la* | one |
+| \**om* | two |
 
-**Loans.** From the [[langfam-612n-1340e|Family 31]] herders of the mainland came \**qal̓* "sled", as *qaʟa*, the glottalised *l̓* heard as the velar lateral, and \**qax̌* "dog", as *qaxa*.
+**Loans.** From the [[langfam-612n-1340e|Family 31]] herders of the mainland came \**qal̓* "sled", as *qalɨ*, the glottalised *l̓* broken into an *l* and a short vowel, and \**qax̌* "dog", as *qaχ*.
 
 ### Today
 
-The language (186.1, about 11,500 speakers, around 66°N 176°W) has an island dialect and a mainland dialect. The island dialect keeps all five ice tenses; the mainland dialect, among Family 31 herders, has merged \**-sana* into \**-maqe*. Most adults also speak a Family 31 language. Children still learn the language, but fewer hunt on the ice, and young speakers use the ice tenses without knowing the ice words they come from.
+The language (186.1, about 11,500 speakers, around 66°N 176°W) has an island dialect and a mainland dialect. The island dialect keeps all five ice tenses; the mainland dialect, among Family 31 herders, has merged \**-sɨlɨ* into \**-ŋičo*. Most adults also speak a Family 31 language. Children still learn the language, but fewer hunt on the ice, and young speakers use the ice tenses without knowing the ice words they come from.

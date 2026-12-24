@@ -48,7 +48,7 @@ The ancestor of the family's three branches is known by reconstruction. The fami
 | Spoken | about 5,650 years ago, around 32°S 102°E |
 | Homeland | tropical forest and savanna on a warm coast; hoe farming of yams, taro and grain, with fishing |
 | Typology | agglutinative; verb–subject–object; nominative–accusative; three noun classes marked by prefixes; two tones |
-| Signature | noun classes by fertility: blessed, ordinary and barren |
+| Signature | tense on nouns: a suffix says that a thing is what was, or what is to be ("my field-that-was", "my spouse-to-be"); beside it, noun classes by fertility |
 | Neighbours then | the farmers of [[langfam-392s-0811e|Family 6 (southwest Ēkudō grain farmers)]] to the west, and the resettlers of [[langfam-038s-1026e|Family 25 (south Ēkudō resettlers)]] to the north |
 
 ### Sounds
@@ -87,9 +87,22 @@ Adjectives, demonstratives and the verb all agree with the class of their noun. 
 A noun moves between the classes as its fortunes change, and the move is the point:
 - \**ki-kàb* is a field, \**sè-kàb* a field that failed, and \**'bo-kàb* a field the gods have favoured;
 - \**ki-pìm* is seed, but \**'bo-pìm* is the seed kept back for next year's sowing;
-- \**ki-nob* is a child, and \**sè-nob* is the word a mother uses for her own healthy child (see "Speech and use").
+- \**ki-nim* is water, and \**sè-nim* is water too salt or foul for people or fields.
 
 A blessed class is also found far to the west in [[langfam-009s-1129w|Family 2]], but this family's classes are three, are prefixes, and include a class of barrenness that Family 2 lacks. Scholars count the two as independent inventions of farming peoples.
+
+**Tense on nouns.** The family's signature is that nouns, as well as verbs, have tense. Two suffixes follow the noun and stand before a possessor:
+
+| Suffix | Meaning | Example |
+|---|---|---|
+| none | is so now, or no comment | \**ki-kàb-tì* "my field" |
+| \**-mòk* | that was, and is no longer | \**ki-kàb-mòk-tì* "my field-that-was" (sold, lost or worn out) |
+| \**-rel* | that is to be, and is not yet | \**ki-gil-rel-tì* "my spouse-to-be" |
+| \**-rel-mòk* | that was to be, and never was | \**ki-gil-rel-mòk-tì* "the one I was to marry" |
+
+The suffixes come from farming words, \**mòk* "husk, stubble" and \**rel* "shoot, bud": what is left after the harvest, and what has just come up. The tense of the noun has nothing to do with the tense of the verb. A person's spouse-that-was may be arriving now, and their house-to-be may have been measured out last year. It is not only possessions that change: \**ki-dun-rel* "man-to-be" is a boy, \**ki-nob-rel* a child not yet born, and \**ki-yèt-mòk* "forest-that-was" is cleared land. Guaraní, in South America on Earth, marks its nouns in the same way, and it too can join the two suffixes to speak of a thing that never came about.
+
+Class and tense work together. Seed kept for sowing is \**'bo-pìm*, but the crop expected from it is \**ki-dàp-rel*, "yams-to-be". When it is dug, it loses the ending, and the first of it moves into the blessed class.
 
 ### Verbs
 
@@ -105,7 +118,7 @@ The verb comes first in the clause:
 
 So \**ha-ki-gor* is "(an ordinary thing) planted", \**ha-'bo-tes* "(a blessed thing) fell", and \**ha-ki-tin-tì ki-dun* "the man saw me".
 
-The **blessing mood** \**'da-* is used for wishes made to gods and ancestors: \**'da-'bo-gùl*, "may (it) swell, being blessed". It is the only grammatical way to call a living thing blessed without putting it in danger.
+The **blessing mood** \**'da-* is used for wishes made to gods and ancestors: \**'da-'bo-gùl*, "may (it) swell, being blessed". It asks and does not claim, so it is the proper form even for a field that is already doing well.
 
 ### Pronouns
 
@@ -127,7 +140,7 @@ Counting is **decimal**:
 | 1 \**gwen* | 2 \**lut* | 3 \**fas* | 4 \**nòm* | 5 \**'bil* |
 | 6 \**hùt* | 7 \**pìs* | 8 \**dor* | 9 \**mak* | 10 \**'dun* |
 
-Twenty is \**lut 'dun*, and a hundred \**gwàl*. Numerals agree in class with what is counted. But living children, standing crops and herds were not counted aloud at all: a farmer counting his yams laid out pebbles and spoke no numbers, or counted with the barren prefix, \**sè-fas* "a barren three".
+Twenty is \**lut 'dun*, and a hundred \**gwàl*. Numerals agree in class with what is counted: \**ki-fas ki-dàp-rel* "three yams-to-be", said of plants still in the ground. Crops in the ground could be counted, lent and traded in this way, and a debt of yams-to-be was settled only after the harvest.
 
 ### Kinship
 
@@ -155,19 +168,20 @@ Verb, subject, object. Adjectives, possessors and relative clauses follow the no
 | \**Ha-ki-gor ki-dun ki-dàp.* | PFV-ORD-plant ORD-man ORD-yam | The man planted the yam. |
 | \**Ha-'bo-tes 'bo-'bun.* | PFV-BLESS-fall BLESS-rain | The (blessed) rain fell. |
 | \**Ha-ki-tin-tì ki-dun.* | PFV-ORD-see-1SG ORD-man | The man saw me. |
-| \**Ha-sè-gùl sè-dàp-tì.* | PFV-BARREN-swell BARREN-yam-1SG | My (barren) yams have swelled. |
+| \**Ha-ki-fet ki-gil-rel-tì.* | PFV-ORD-come ORD-spouse-TO.BE-1SG | My spouse-to-be has come. |
+| \**Ha-ki-gor ki-dun ki-kàb-mòk-tì.* | PFV-ORD-plant ORD-man ORD-field-THAT.WAS-1SG | The man has planted the field that used to be mine. |
 | \**'Da-'bo-gùl 'bo-kàb-'dè.* | BLESSING-BLESS-swell BLESS-field-2HON | May your field, elder, swell and be blessed. |
 | \**Ha-'dè-wit?* | PFV-2HON-eat | Have you eaten, elder? (a greeting) |
 
-The fourth example is how a farmer reports a fine crop: in the barren class.
+In the fifth example the field is "that was" only for its old owner. The new one calls it \**ki-kàb-tì*, with no tense.
 
 ### Speech and use
 
-**Anti-praise.** The farmers believed that praise draws the envy of spirits and of other people, and that envy blights what it looks at. So nobody praised crops, children or herds directly, least of all their own:
-- **Own things go in the barren class.** A mother calls her healthy baby \**sè-nob-tì*, "my barren one", and a farmer says his yams are \**sè-dàp*. The lower and more barren the words, the safer the thing.
-- **Praise is given as complaint.** A visitor who admires a neighbour's field says \**Sè-kàb-wu*, "your barren field", and both understand it as a compliment.
-- **The blessed class is never used in a statement about something alive and growing.** "Your child is blessed" (\**'bo-nob-wu*) is a curse in effect, whatever the speaker meant. The blessed class is safe only for what is already harvested or dedicated, for gods and ancestors, and inside the blessing mood.
-- **No counting of the living.** Living children and standing crops are not counted aloud (see "Numbers").
+**Living with noun tense.** Which tense a thing should have was often a social question, and choosing it could settle or start a quarrel:
+- **The dead.** A dead parent or spouse keeps the plain form until the first harvest after the death. At that harvest the eldest of the household says \**ki-pàd-mòk-tì*, "my father-that-was", for the first time, and from then on the dead are spoken of as ancestors. To use \**-mòk* earlier is to hurry them out of the house.
+- **Betrothal.** A couple are betrothed when both have said \**ki-gil-rel-tì* before witnesses. If the match is broken, each must say \**ki-gil-rel-mòk-tì*, and until both have said it neither may be promised again.
+- **Land.** A sale of land is complete when the seller calls the field \**ki-kàb-mòk-tì*. A family that lost land to the herders might refuse to say it, and called the field \**ki-kàb-tèn*, "our field", for generations.
+- **Insults and courtesies.** To call an elder's strength or an artisan's skill \**-mòk* is a grave insult. To call a child by the trade it hopes to follow, with \**-rel*, is a common kindness.
 
 **Harvest blessing formulas.** At the first cutting, the eldest of the household takes the first sheaf, which moves into the blessed class as it is cut, and speaks to the ancestors with the honorific and the blessing mood:
 
@@ -176,7 +190,7 @@ The fourth example is how a farmer reports a fine crop: in the barren class.
 | \**'Da-'bo-tes 'bo-'bun, 'da-'bo-gùl 'bo-kàb.* | May the blessed rain fall; may the blessed field swell. |
 | \**'Da-'bo-ne 'bo-pìm ri 'bo-kob-'dè.* | May the blessed seed be in your granary, ancestor. |
 
-The household answers \**Sè-kàb-tèn*, "our barren field", so that the blessing is asked for but never claimed. The formula is the \**'dàgur*, "the blessing", a word that the farmers of Family 6 borrowed.
+The household answers \**'Bo-tàm-rel-tèn*, "our harvest-to-be", which means next year's, so that each harvest ends by naming the one after it. The formula is the \**'dàgur*, "the blessing", a word that the farmers of Family 6 borrowed.
 
 **Honorifics.** Anyone of the parents' generation and older is addressed with \**'dèl* and the matching verb forms. Children learn the honorific forms of "eat", "come" and "sit" before the plain ones. The common greeting is \**Ha-'dè-wit?*, "Have you eaten, elder?", and the answer \**Ha-tì-wit*, "I have eaten", even when the speaker has not.
 
@@ -240,6 +254,8 @@ The vocabulary is that of hoe farmers and fishers on a warm coast with a dry sea
 | \**sùkam* | taro | |
 | \**pìm* | seed | |
 | \**tàm* | harvest | |
+| \**mòk* | husk, stubble | source of \**-mòk* "that was" |
+| \**rel* | shoot, bud | source of \**-rel* "to be" |
 | \**kob* | granary | |
 | \**bòr* | pig | |
 | \**kwet* | fowl | |
@@ -266,7 +282,7 @@ The vocabulary is that of hoe farmers and fishers on a warm coast with a dry sea
 | \**yim* | sleep | |
 | \**hil* | live | |
 | \**'bàw* | bless | |
-| \**lil* | praise | a dangerous word |
+| \**lil* | praise | |
 | \**ked* | count | |
 | \**tàs* | weave | |
 
@@ -280,9 +296,9 @@ Family 6 took \**'dàgur* (the harvest blessing) and \**sùkam* (taro) in return
 
 ### In the daughters
 
-- **Branch 41.1** (about 1.9 million, on the coast around 28°S 102°E, near the homeland) keeps all three classes and the strictest anti-praise. It lives beside branch 4.1 of [[langfam-406s-1216e|Family 4]], whose speakers took over most of the family's old land. Many of those speakers' ancestors spoke this family's languages, and branch 4.1 kept their custom of never praising crops and children.
-- **Branch 41.2** (about 1.1 million, in forest around 22°S 91°E) lives largely by foraging and fishing. It merged the ordinary and blessed classes, leaving a two-way split between barren things and all others.
-- **Branch 41.3** (about 1 million, on the coast around 20°S 91°E) turned the implosives into plain *b* and *d*, and extended the fertility classes to fish and fishing grounds: a bay that yields well is spoken of in the barren class, for safety.
+- **Branch 41.1** (about 1.9 million, on the coast around 28°S 102°E, near the homeland) keeps all three classes and both noun tenses. It lives beside branch 4.1 of [[langfam-406s-1216e|Family 4]], whose speakers took over most of the family's old land. Many of those speakers' ancestors spoke this family's languages, and branch 4.1 kept their habit of putting tense on nouns.
+- **Branch 41.2** (about 1.1 million, in forest around 22°S 91°E) lives largely by foraging and fishing. It merged the ordinary and blessed classes, leaving a two-way split between barren things and all others. It keeps the noun tenses, and uses them for game.
+- **Branch 41.3** (about 1 million, on the coast around 20°S 91°E) turned the implosives into plain *b* and *d*, and extended the fertility classes to fishing grounds: a bay that yields well is blessed, and one that has been fished out is barren.
 
 ## The branches
 
@@ -350,7 +366,7 @@ The main regular correspondences:
 
 *About 1.9 million speakers · centred around 28°S 102°E, on the warm coast near the homeland · savanna, dry forest and rainforest · Proto-41.1 spoken about 3,200 years ago · hoe farmers of yams, taro and grain, with fishing*
 
-41.1 is the family's last foothold on its old coast. It lives between branch 4.1 of [[langfam-406s-1216e|Family 4]], which took most of its land, and branch 6.4 of [[langfam-392s-0811e|Family 6]]. It keeps all three fertility classes and the strictest anti-praise of any language in the region.
+41.1 is the family's last foothold on its old coast. It lives between branch 4.1 of [[langfam-406s-1216e|Family 4]], which took most of its land, and branch 6.4 of [[langfam-392s-0811e|Family 6]]. It keeps all three fertility classes, and it has given its nouns a third tense-like ending.
 
 **Sound changes.**
 1. **Low-toned *e* and *o* broke into rising diphthongs**, keeping the low tone on the first part: \**tèp* > *tìap* (hand), \**pèn* > *pìan* (shore), \**bòr* > *bùar* (pig). The barren prefix \**sè-* became *sìa-*.
@@ -360,14 +376,14 @@ The main regular correspondences:
 The loans that 6.4 took from this branch, *lēm*, *hāb*, *dāp* and *kwīl*, came before change 3.
 
 **Grammar.**
-- **The barren class became "my".** A speaker always put their own living things in the barren class. In 41.1 the habit hardened into grammar: *hìa-* on a living noun now means "my" by itself, and the old suffix *-tì* is dropped. *Ha-hìa-gùl hìa-dà'* (PFV-BARREN-swell BARREN-yam) "my yams have swelled". To say "my" with the ordinary or blessed class is ungrammatical, not only unlucky.
-- **A trace ending from 4.1.** From its neighbours 41.1 took the ending *-ihe'* (from 4.1 *-ise'*, "it seems, by the signs"), and uses it, as 4.1 does, to give safe praise: *Hìa-ne-ihe' hìa-kàb-wu* (BARREN-be-TRACE BARREN-field-2SG) "your poor field seems to be all right", which is a warm compliment.
+- **The noun tenses** are *-mùa'* "that was" (*-mùak-* before a possessor) and *-rel* "to be": *ki-kàb-mùak-tì* "my field-that-was", *ki-gil-rel-tì* "my spouse-to-be". A house, a boat or a job on this coast is rarely named by its owner without one or the other, if either is true.
+- **A trace ending from 4.1.** From its neighbours 41.1 took the ending *-ihe'* (from 4.1 *-ise'*, "it seems, by the signs"). In 4.1 it belongs to the verb, but 41.1, used to marking nouns, puts it on both. *Ha-ki-gwam-ihe' ki-dun* (PFV-ORD-go-TRACE ORD-man) is "the man has gone, by the look of it", and *ki-kàb-ihe'* (ORD-field-TRACE) is "what seems to have been a field", said of old furrows under trees.
 - **Verb, subject, object** is unchanged, and the honorific "you", *'dìal* (from \**'dèl*), is still used to all of the parents' generation.
 
 **New words.** From 4.1: *wats* (dog, from 4.1 *wats*, replacing *wàf*) and *'uro'* (cattle, from 4.1 *'urot*), kept by a few households in the barren class. *Fire* became *nob-kah*, "sun-child", because the regular *hìa'* sounded too like the barren prefix and was felt to curse the hearth. For the sea: *'bo-gwàh* "the blessed sea", the spring tide.
 
 **Speech and use.**
-- **Anti-praise for the catch.** Fishers extended the barren class to fish and nets: a good catch is *hìa-lem* "my poor fish".
+- **Shares in the catch-to-be.** Before a boat goes out, its crew divides the fish it has not caught, *ki-lem-rel* "fish-to-be", and a share may be sold on the beach before the boat is back. If the nets come up empty, the buyer is told *ki-lem-rel-mùa'*, "the fish that was to be", and gets nothing back.
 - **Bilingual towns.** Most speakers also speak 4.1. In their mouths 4.1 sounds like 41.1: the implosives of 4.1 are said to come from just such speakers, three thousand years ago.
 
 **Words.**
@@ -415,13 +431,13 @@ Change 3 made many words alike. Tone kept most of them apart (*ka* sun, *kà* to
 
 **Grammar.**
 - **Verb last.** Bilingual speakers carried over Family 25's subject–object–verb order, much as Amharic, a Semitic language, became verb-final among Cushitic speakers on Earth. The old prepositions followed the nouns and became postpositions: *ri* (at), *fo* (from), *ta* (to). Compare the proto \**Ha-ki-gor ki-dun ki-dàp* with 41.2 *Ki-dun ki-dà ha-ki-gor* (ORD-man ORD-yam PFV-ORD-plant) "the man planted the yam".
-- **Two classes, safe and barren.** The ordinary and blessed classes fell together as *ki-*, against barren *sè-*. The split matches Family 25's safe and blighted ground, and speakers use it the same way, for land as well as for living things. The blessed prefix survives only after the blessing mood, in fixed wishes: *Mo-kàb-nè na-mo-gùl* (BLESS-field-2HON BLESSING-BLESS-swell) "may your field swell, elder". Inside the word *kàb* keeps its *b*; alone it is *kàm*.
+- **Two classes, safe and barren.** The ordinary and blessed classes fell together as *ki-*, against barren *sè-*. The split matches Family 25's safe and blighted ground, and speakers use it the same way, for land as well as for living things. The noun tenses are kept, as *-mò* "that was" (*-mòk-* before a possessor) and *-rel* "to be". The blessed prefix survives only after the blessing mood, in fixed wishes: *Mo-kàb-nè na-mo-gùl* (BLESS-field-2HON BLESSING-BLESS-swell) "may your field swell, elder". Inside the word *kàb* keeps its *b*; alone it is *kàm*.
 - **Fire is barren.** Change 3 made fire, *sè*, sound the same as the barren prefix. Speakers took this as meaningful: fire makes ash and stone, the barren things, and a hearth is spoken of in the barren class.
 
-**New words.** From Family 25: *nok* (blighted ground, from \**'nok*) and *rak* (a garden field, from \**rak*). For forest life: *sè-yè* "the forest's barren one", the wild pig, and *kàm* (from \**kàb*, field), now a clearing cut for a garden.
+**New words.** From Family 25: *nok* (blighted ground, from \**'nok*) and *rak* (a garden field, from \**rak*). For forest life: *sè-yè* "the forest's barren one", the wild pig, which roots up gardens and leaves bare ground, and *kàm* (from \**kàb*, field), now a clearing cut for a garden.
 
 **Speech and use.**
-- **Hunting speech.** Before a hunt, game is spoken of only in the barren class, so that the spirits of the forest do not envy the hunter's luck. The pig's everyday name, *sè-yè*, comes from this speech.
+- **The hunter's future.** An animal belongs to the hunter who first calls it theirs in the future tense: *sè-yè-rel-tì* "my pig-to-be". The words are said on finding fresh tracks, and other hunters then leave that trail alone until the next sunrise. An animal that got away is *sè-yè-rel-mòk-tì*, "the pig I was to have", and such pigs grow larger with every telling.
 - **The honorific** survives as *nèl* (from \**'dèl*), used to elders and to the forest spirits.
 
 **Words.**
@@ -457,22 +473,23 @@ Change 3 made many words alike. Tone kept most of them apart (*ka* sun, *kà* to
 
 | Branch | Speakers | Centre | Land | Most distinctive change |
 |---|---|---|---|---|
-| 41.3 | about 990,000 | 20°S 91°E | coastal rainforest and dry forest; farming and fishing | Western group, sister of 41.2, but kept verb-first order. The implosives became plain *b* and *d*, and the fertility classes were extended to fish and fishing grounds: a bay that yields well is spoken of in the barren class. |
+| 41.3 | about 990,000 | 20°S 91°E | coastal rainforest and dry forest; farming and fishing | Western group, sister of 41.2, but kept verb-first order. The implosives became plain *b* and *d*, and the fertility classes were extended to fishing grounds: a bay that yields well is blessed, and one fished out is barren. |
 
 ### Loans and influence on other families
 
-The family lost most of its land, but not its words: its crops, its blessings and its fear of praise live on in the languages its speakers shifted to. The table gathers what other families' articles say they took from Family 41.
+The family lost most of its land, but not its words: its crops, its blessings and its nouns with tense live on in the languages its speakers shifted to. The table gathers what other families' articles say they took from Family 41.
 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
 | [[langfam-392s-0811e|Family 6]], proto | harvest blessing; taro | \**'dàgur*, \**sùkam* | \**dagú*, \**suką́* | Early seed trade; the high tone heard as the accent, final consonants dropped, final nasal made a nasal vowel |
 | [[langfam-406s-1216e|Family 4]], 4.1 | yam; taro; palm; rain; water | \**dàp*, \**sùkam*, \**kwil*, \**'bun*, \**nim* | *ɗap*, *sukam*, *pil*, *ɓun*, *nim* | About 3,300 years ago, before 41.1's own changes; *kw* made *p*, *d* made implosive. *Nim* is now 4.1's everyday word for water |
-| [[langfam-406s-1216e|Family 4]], 4.1 | praise | \**lil* | *lil* | Now used only in curses |
+| [[langfam-406s-1216e|Family 4]], 4.1 | praise | \**lil* | *lil* | Used of the gods |
 | [[langfam-406s-1216e|Family 4]], 4.1 | the barren class; the blessing mood | \**sè-*, \**'da-* | *se-*, *ɗa-* | Carried in by speakers who shifted to 4.1 |
+| [[langfam-406s-1216e|Family 4]], 4.1; [[langfam-392s-0811e|Family 6]], 6.4 | the two noun tenses | \**-mòk*, \**-rel* | *-mok*, *-rel* in both | Before 41.1's change 3, so the final *k* is kept; the low tone lost |
 | [[langfam-392s-0811e|Family 6]], 6.4 | fish, to fish; canoe; yam; palm | 41.1 \**lem*, \**hàb*, \**dàp*, \**kwil* | *lēm*, *hāb*, *dāp*, *kwīl* | Before 41.1's change 3, and after 6.4's implosive change, so they keep plain *b* and *d* |
-| [[langfam-392s-0811e|Family 6]], 6.4 | the blessed and barren classes; the blessing mood | \**'bo-*, \**sè-*, \**'da-* | *ɓo-*, *se-*, *ɗa-* | Taken whole, with the way fields and children move between them |
+| [[langfam-392s-0811e|Family 6]], 6.4 | the blessed and barren classes; the blessing mood | \**'bo-*, \**sè-*, \**'da-* | *ɓo-*, *se-*, *ɗa-* | Taken whole, with the way fields move between them |
 
 Features shared with neighbours:
 - **Shift and substrate.** Most of the family's speakers shifted to 4.1 of [[langfam-406s-1216e|Family 4]] about 3,300 years ago. They gave it verb–subject–object order, class prefixes on nouns, implosive *ɓ* and *ɗ*, clusters broken up by a copy of the vowel, and the hushing sounds merged with the hissing ones.
-- **Never praise.** The anti-praise custom went to 4.1 and to 6.4 of [[langfam-392s-0811e|Family 6]].
+- **Tense on nouns** went to 4.1 and to 6.4 of [[langfam-392s-0811e|Family 6]], with the suffixes themselves.
 - **Implosives, verb–subject–object order and clipped syllables** reached 6.4 through bilingual speakers.

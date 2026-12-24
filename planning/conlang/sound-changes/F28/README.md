@@ -21,6 +21,6 @@ The rules write whispered vowels as capitals while they run (so a rule on *o* ca
 
 Branch looks, in brief:
 - **28.1** (Southern): clicks lost; glottal stop to glides; intervocalic voicing; final *-i -u* lost after sonorants; verb-final with postpositions; "seen/unseen" noun endings from the light demonstratives.
-- **28.2** (Northern): most conservative; s > h, c x > s, k > c before front vowels, p > f between vowels; classifiers.
+- **28.2** (Northern): s > h, c x > s, k > c before front vowels, p > f between vowels; ʔ lost with a high tone, h lost before voiced vowels, final *mi mu ni nu n* lost with a nasal vowel; whispered vowels kept; classifiers. `28.2.extra.tsv` holds the loan *luʔun*, which came in before the loss of ʔ.
 - **28.3**: long vowels from whisper length; retroflex ṭ ṣ; three vowels; evidentials, possessor-first and plural copying from Family 40.
 - **28.4**: clicks ʘ ǀ ǂ ǃ ǁ from stops before whispered vowels; voiceless sonorants; k > ʔ; nasal vowels; verb-initial; open echo-word class.

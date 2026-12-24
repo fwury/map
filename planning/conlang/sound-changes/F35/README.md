@@ -18,5 +18,5 @@ Regenerate with:
     done
 
 Branch looks, in brief:
-- **35.1** (Upland): mora timing kept; voiced geminates > prenasalised; c j > sh zh; k g > c j before front vowels; chain shift t d > ts dz, ṭ ḍ > t d; kw gw > p b; q > ʔ; ee oo > ie uo; s > h between vowels; ergative subject prefixes.
+- **35.1** (Upland): mora timing kept; voiced geminates > prenasalised; c j > sh zh; k g > c j before front vowels; chain shift t d > ts dz, old ṭ ḍ > t d; new ṭ ḍ ẓ from r-clusters (tiiru > triiru > ṭiiru; past -ri-ṭa > -ṭṭə); kw gw > p b; q > ʔ; ee oo > ie uo; s > h between vowels; short vowels after the first syllable reduced (a o > ə, i u > ɨ after a retroflex); ergative subject prefixes.
 - **35.2** (Southwestern): final long vowels short (fronting length lost); geminates short; other long vowels > accent; t d > θ ð; retroflexes lost; q > k; kw > p before front vowels; "beyond" evidential prefix lu-, remote past da-.

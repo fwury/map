@@ -36,32 +36,45 @@ Family 100 (east Ēkudō rainforest relics) is one of the old families of humans
 
 ## The proto-language
 
-The ancestor of the family's two branches is known by reconstruction. It is 9,000 years old or more, and one branch now holds almost all its speakers, so much of the reconstruction leans on the small coastal branch for confirmation. Two things make it unusual: its verbs change their consonants to mark aspect, and its speakers could talk across a valley by blowing on a leaf. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
+The ancestor of the family's two branches is known by reconstruction. It is 9,000 years old or more, and one branch now holds almost all its speakers, so much of the reconstruction leans on the small coastal branch for confirmation. Two things make it unusual: its verbs add and drop a catch in the throat to mark aspect, and its speakers could talk across a valley by blowing on a leaf. Reconstructed forms are marked with an asterisk, and doubtful ones with (?).
 
 | | |
 |---|---|
 | Spoken | 9,000 years ago or more, around 19°N 146°E |
 | Homeland | warm, wet rainforest in steep valleys at about 850 m, running down to the coast; foraging, with yams and palms, pig hunting and some river fishing |
-| Typology | fusional, with consonant gradation; split ergative (nouns ergative, "I" and "you" accusative); subject–object–verb; postpositional case endings |
-| Signature | leaf speech: a whistled form of the language, played on a leaf, that carries vowels as pitch, not tones |
+| Typology | fusional, with consonant gradation; split ergative (nouns ergative, "I" and "you" accusative); subject–object–verb; postpositional case endings; tonal |
+| Signature | leaf speech: a whistled form of the language, played on a leaf, that carries the four tones and drops the vowels |
 | Neighbours then | the ancestors of Families 69 and 101 inland, and of the isolate 157 along the coast to the north |
 
 ### Sounds
 
-**Consonants.** Sixteen, and almost all of them can be **doubled** (held longer): \**lapa* against \**lappa*. *ç* is the *ch* of *church*. *ħ* is a deep, hoarse *h* made by squeezing the throat, as in Arabic *ḥ*.
+**Consonants.** Twenty:
 
-| | Labial | Alveolar | Postalveolar | Velar | Pharyngeal |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**ç* | \**k* | |
-| Voiced stop | \**b* | \**d* | | \**g* | |
-| Fricative | \**f* | \**s* | | | \**ħ* |
-| Nasal | \**m* | \**n* | | | |
-| Liquid | | \**l*, \**r* | | | |
+| Plain stop | \**p* | \**t* | \**c* | \**k* | \**ʔ* |
+| Aspirated stop | \**pʰ* | \**tʰ* | \**cʰ* | \**kʰ* | |
+| Fricative | \**f* | \**s* | \**š* | \**x* | |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
+| Lateral | | \**l* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Only four: *i, e, a, o*. There is no *u*. Scholars link the small set to the leaf speech (below), which can only keep apart four pitch levels.
+*c* is close to the *ch* of *church*, *š* is the *sh* of *ship* and *x* the *ch* of Scottish *loch*. *ñ* is the *ny* of *canyon*, *ŋ* the *ng* of *sing*, and *ʔ* a catch in the throat. The raised *ʰ* marks a puff of breath. The consonants are those of Family 69 inland, one for one, though the two families are not related: sounds pass between neighbours more easily than words do.
 
-**Syllables and stress.** Syllables are open, except that a doubled consonant closes the syllable before it: \**lap.pa*. Words end in a vowel. Stress falls on the next-to-last syllable. There is no tone.
+**Vowels.** Six: *a, ɛ, i, ɔ, o, u*, where *ɛ* and *ɔ* are the open vowels of "bed" and "bought".
+
+**Tones.** Every syllable has one of four tones, two level and two moving:
+
+| Tone | Mark | Example |
+|---|---|---|
+| high | *á* | \**-fó* "in, at (plural)" |
+| low | *à* | \**nù* "he, she" |
+| rising | *ǎ* | \**-sǔ*, doers in the plural |
+| falling | *â* | \**ñî* "I" |
+
+When two rising tones meet, the first is said as a plain high, much as Mandarin changes the first of two dipping tones.
+
+**Syllables.** A syllable is a vowel with or without a consonant before it, and only *ʔ* and *m* may close it: \**ôʔxǎ* "water", \**pɛ̂* "woman". Before *ʔ* the voice stops short, so that a moving tone is only half heard. There is no stress.
 
 ### Nouns
 
@@ -69,80 +82,81 @@ Case and number are **fused** into one ending, so that no part of the ending mea
 
 | Case | Singular | Plural |
 |---|---|---|
-| Absolutive (subject without object; object) | none | \**-ne* |
-| Ergative (subject with an object) | \**-ri* | \**-lo* |
-| Locative (at, in, to) | \**-ħa* | \**-ħo* |
-| Genitive (of) | \**-ça* | \**-çe* |
+| Absolutive (subject without object; object) | none | \**-mɔ̂* |
+| Ergative (subject with an object) | \**-tì* | \**-sǔ* |
+| Locative (at, in, to) | \**-lâʔ* | \**-fó* |
+| Genitive (of) | \**-kò* | \**-có* |
 
-**Split ergativity.** Nouns and third persons are **ergative**: the subject of a transitive verb takes \**-ri*, and the subject of an intransitive verb has no ending, like an object. But the pronouns "I" and "you" are **accusative**: they have one form for any subject and another for objects. The same split is found on Earth in Dyirbal of Australia. The usual explanation fits here too: speakers and hearers are natural actors and need no mark for it; a man, a pig or a river acting on something is worth marking.
+**Split ergativity.** Nouns and third persons are **ergative**: the subject of a transitive verb takes \**-tì*, and the subject of an intransitive verb has no ending, like an object. But the pronouns "I" and "you" are **accusative**: they have one form for any subject and another for objects. The same split is found on Earth in Dyirbal of Australia. The usual explanation fits here too: speakers and hearers are natural actors and need no mark for it; a man, a pig or a river acting on something is worth marking.
 
 ### Verbs
 
-**Consonant gradation.** Every verb has two stems. The **strong** stem has a doubled consonant and marks an action going on; the **weak** stem has a single one and marks an action completed. The same alternation runs through Finnish and Saami, where it began from syllable weight; here it has become the main way to mark aspect.
+**Consonant gradation.** Every verb has two stems. The **strong** stem has a catch in the throat, *ʔ*, before its last consonant and marks an action going on; the **weak** stem lacks it and marks an action completed. Finnish and Saami have a like alternation between double and single consonants, which began from syllable weight. Here too the strong stem is thought to have had a doubled consonant once, whose first half wore down to *ʔ*.
 
 | | Going on (strong) | Completed (weak) |
 |---|---|---|
-| eat | \**lappa-* | \**lape-* |
-| go | \**saħħa-* | \**saħe-* |
-| see | \**nikke-* | \**nike-* |
-| whistle on a leaf | \**olla-* | \**ole-* |
+| eat | \**cúʔs-* | \**cús-* |
+| go | \**ʔòʔpʰ-* | \**ʔòpʰ-* |
+| see | \**wìʔl-* | \**wìl-* |
+| whistle on a leaf | \**kʰǔʔl-* | \**kʰǔl-* |
 
 The subject's person and number are fused into a single ending after the stem, with one set for each aspect:
 
 | | Going on | Completed |
 |---|---|---|
-| 1sg | \**-ia* | \**-i* |
-| 2sg | \**-oa* | \**-o* |
-| 3sg | \**-a* | \**-e* |
-| 1pl | \**-iami* | \**-imi* |
-| 2pl | \**-oamo* | \**-omo* |
-| 3pl | \**-are* | \**-ere* |
+| 1sg | \**-ǐ* | \**-í* |
+| 2sg | \**-ɔ̌* | \**-ɔ́* |
+| 3sg | \**-â* | \**-à* |
+| 1pl | \**-ǐm* | \**-ím* |
+| 2pl | \**-ɔ̌m* | \**-ɔ́m* |
+| 3pl | \**-âʔ* | \**-àʔ* |
 
-The ending replaces the stem's final vowel: \**lapp-ia* "I am eating", \**lap-i* "I ate", \**lap-e* "he ate".
+A stem ends in a consonant, and the ending supplies the vowel: \**cúʔs-ǐ* "I am eating", \**cús-í* "I ate", \**cús-à* "he ate". The tone of the ending marks the aspect a second time: it moves, rising or falling, while the action goes on, and is level once the action is done.
 
 ### Pronouns
 
 | | Subject | Object |
 |---|---|---|
-| I | \**ine* | \**inno* |
-| you | \**sa* | \**sappo* |
-| we | \**inere* | \**innore* |
-| you (plural) | \**sare* | \**sappore* |
+| I | \**ñî* | \**ñîʔ* |
+| you | \**sà* | \**sàʔ* |
+| we | \**ñîm* | \**ñîmòʔ* |
+| you (plural) | \**sàm* | \**sàmòʔ* |
 
-Third persons use the demonstrative \**ta* with the noun endings: \**ta-ri* (ergative), \**ta* (absolutive).
+The object forms have the same *ʔ* as the strong stem. Third persons use the demonstrative \**nù* with the noun endings: \**nù-tì* (ergative), \**nù* (absolutive).
 
 ### Word order
 
-Subject, object, verb. Possessors come first, with \**-ça*; adjectives follow the noun. **Directions** follow the valley: \**ħolle* (upstream, up the valley), \**temmo* (downstream, toward the sea) and \**ware* (across, to the facing slope).
+Subject, object, verb. Possessors come first, with \**-kò*; adjectives follow the noun. **Directions** follow the valley: \**šî* (upstream, up the valley), \**pó* (downstream, toward the sea) and \**fìʔ* (across, to the facing slope).
 
 ### Leaf speech
 
 Any sentence can be **played on a leaf** held taut between the lips, or between the thumbs and blown across. The sound is a reedy whistle that carries a kilometre across a steep valley, far beyond the voice.
 
-Family 21's whistled register keeps the *tones* of a tonal language. This family has no tones, so the leaf copies something else: the **vowels**, as four levels of pitch, the way the Silbo of La Gomera does on Earth.
+What the leaf copies is the **tones**. Family 21's whistled register does the same with three steady levels, but this family's tones move, and a leaf can bend a note as a voice does. The vowels are lost altogether. On Earth the Hmong of Southeast Asia play their many tones on a leaf in this way, and for the same purpose, courting.
 
 | Speech | On the leaf |
 |---|---|
-| *i* | highest pitch |
-| *e* | high |
-| *a* | low |
-| *o* | lowest |
-| *p t ç k*, *b d g* | a sharp break in the sound |
-| doubled consonant | a longer break |
-| *m n l r w y* | a smooth slide from one pitch to the next |
-| *f s ħ* | a flutter of the leaf |
-| stress | louder |
+| high tone (*á*) | a steady high note |
+| low tone (*à*) | a steady low note |
+| rising tone (*ǎ*) | a note bent upward |
+| falling tone (*â*) | a note bent downward |
+| *p t c k* | a sharp break before the note |
+| *pʰ tʰ cʰ kʰ* | a longer break, with a puff of breath |
+| *ʔ* closing a syllable | the note is cut short |
+| *m n ñ ŋ l w y* | a smooth slide from one note to the next |
+| *f s š x* | a flutter of the leaf |
+| any vowel | not heard |
 
-So \**Sa tikkoa?* "Are you coming?" is played as *flutter–low, break–highest, long break–lowest, low*. A listener who knows the topic understands most leaf talk; strangers hear only a bird.
+So \**Sà xîʔk-ɔ̌?* "Are you coming?" is played as *flutter–low, flutter–falling and cut short, break–rising*. Since the cut marks a strong stem, a leaf can always tell "is coming" from "came". Words that share their tones and their kind of consonant sound the same, and a player adds a second word to tell them apart. A listener who knows the topic understands most leaf talk; strangers hear only a bird.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ine ħaro lap-i.* | 1SG.SUBJ yam eat.WEAK-1SG.DONE | I ate the yam. |
-| \**Kollo-ri ħaro lap-e.* | man-ERG yam eat.WEAK-3SG.DONE | The man ate the yam. |
-| \**Kollo temmo-ħa saħħ-a.* | man downstream-LOC go.STRONG-3SG.GOING | The man is going downstream. |
-| \**Ta-ri sappo nikk-a.* | 3-ERG 2SG.OBJ see.STRONG-3SG.GOING | She is looking at you. |
+| \**Ñî tʰɔ̀ cús-í.* | 1SG.SUBJ yam eat.WEAK-1SG.DONE | I ate the yam. |
+| \**Òmŋûʔ-tì tʰɔ̀ cús-à.* | man-ERG yam eat.WEAK-3SG.DONE | The man ate the yam. |
+| \**Òmŋûʔ pó-lâʔ ʔòʔpʰ-â.* | man downstream-LOC go.STRONG-3SG.GOING | The man is going downstream. |
+| \**Nù-tì sàʔ wìʔl-â.* | 3-ERG 2SG.OBJ see.STRONG-3SG.GOING | She is looking at you. |
 
 ### Speech and use
 
@@ -151,7 +165,7 @@ So \**Sa tikkoa?* "Are you coming?" is played as *flutter–low, break–highest
 - **The dead do not hear leaves.** The dead are thought to hear voices but not leaf speech, so things that must be hidden from a newly dead person, such as the division of their tools, are said by leaf near the grave.
 - **Speaking to elders.** Grown men and women do not play leaves to anyone older than themselves. To an elder one walks down into the valley and speaks.
 
-**Colours.** Five basic terms: \**toddo* (dark), \**lami* (pale, also "sun"), \**sarre* (red, also "blood"), \**ħaso* (yellow) and \**ollo* (green, also "leaf").
+**Colours.** Five basic terms: \**kʰùyǒm* (dark), \**pʰò* (pale, also "sun"), \**yìʔyǔ* (red, also "blood"), \**sùnòʔ* (yellow) and \**kʰǔlú* (green, also "leaf").
 
 ### Vocabulary
 
@@ -159,67 +173,67 @@ Verbs are given in their strong and weak stems.
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**warre* | person | |
-| \**kollo* | man | |
-| \**bina* | woman | |
-| \**çiti* | child | |
-| \**tenne* | father | |
-| \**iwa* | mother | |
-| \**safi* | sibling | |
-| \**ħepo* | grandparent | |
-| \**lorre* | spouse | |
-| \**ħommi* | ghost | |
-| \**laka* | head | |
-| \**nelli* | eye | |
-| \**deka* | ear | |
-| \**ħaba* | mouth | |
-| \**tiri* | hand; five | |
-| \**pegga* | foot | |
-| \**sarre* | blood; red | |
-| \**kitta* | bone | |
-| \**moro* | heart | |
-| \**dappi* | tree | |
-| \**wanna* | forest | |
-| \**ollo* | leaf; green | The whistle leaf |
-| \**melle* | water | |
-| \**ħoga* | rain | |
-| \**noħi* | river | |
-| \**wali* | stone | |
-| \**keçe* | fire | |
-| \**lami* | sun; day; pale | |
-| \**toddo* | night; dark | |
-| \**Wenne* | the great moon; a month | |
-| \**Goli* | the small moon | |
-| \**tili* | star | |
-| \**ħaro* | yam | |
-| \**dolle* | starch palm | |
-| \**bakka* | wild pig | |
-| \**firi* | bird | |
-| \**selo* | snake | |
-| \**nomo* | fish | |
-| \**mena* | dog | |
-| \**lappa-*, \**lape-* | eat | |
-| \**simma-*, \**sime-* | drink | |
-| \**saħħa-*, \**saħe-* | go | |
-| \**tikka-*, \**tike-* | come | |
-| \**nikke-*, \**nike-* | see | |
-| \**fella-*, \**fele-* | hear | |
-| \**kotta-*, \**kote-* | know | |
-| \**berra-*, \**bere-* | say | |
-| \**gomma-*, \**gome-* | give | |
-| \**patta-*, \**pate-* | take | |
-| \**nossa-*, \**nose-* | sleep | |
-| \**çella-*, \**çele-* | die | |
-| \**olla-*, \**ole-* | play a leaf | From \**ollo* |
-| \**rekka-*, \**reke-* | climb | |
-| \**etti* | one | |
-| \**biro* | two | |
-| \**salo* | three | |
-| \**kana* | four | |
+| \**yǔm* | person | |
+| \**òmŋûʔ* | man | |
+| \**pɛ̂* | woman | |
+| \**xɛ̌* | child | |
+| \**pɛ̀kôm* | father | |
+| \**cɛ̂m* | mother | |
+| \**fǒm* | sibling | |
+| \**sûʔmɔ̂ʔ* | grandparent | |
+| \**ɛ̌mpʰúm* | spouse | |
+| \**ùm* | ghost | |
+| \**pûcûʔ* | head | |
+| \**lô* | eye | |
+| \**ñìʔ* | ear | |
+| \**âm* | mouth | |
+| \**ká* | hand; five | |
+| \**yáʔ* | foot | |
+| \**yìʔyǔ* | blood; red | |
+| \**pú* | bone | |
+| \**ʔôʔ* | heart | |
+| \**xɛ̌m* | tree | |
+| \**ʔú* | forest | |
+| \**kʰǔlú* | leaf; green | The whistle leaf |
+| \**ôʔxǎ* | water | |
+| \**cɔ̀* | rain | |
+| \**mà* | river | |
+| \**sûʔyú* | stone | |
+| \**ô* | fire | |
+| \**pʰò* | sun; day; pale | |
+| \**kʰùyǒm* | night; dark | |
+| \**Cà* | the great moon; a month | |
+| \**Wǒ* | the small moon | |
+| \**ǔʔ* | star | |
+| \**tʰɔ̀* | yam | |
+| \**tûʔ* | starch palm | |
+| \**xì* | wild pig | |
+| \**fàmpʰô* | bird | |
+| \**kǐ* | snake | |
+| \**nû* | fish | |
+| \**ʔô* | dog | |
+| \**cúʔs-*, \**cús-* | eat | |
+| \**nìʔt-*, \**nìt-* | drink | |
+| \**ʔòʔpʰ-*, \**ʔòpʰ-* | go | |
+| \**xîʔk-*, \**xîk-* | come | |
+| \**wìʔl-*, \**wìl-* | see | |
+| \**tʰôʔs-*, \**tʰôs-* | hear | |
+| \**lûʔpʰ-*, \**lûpʰ-* | know | |
+| \**nâʔs-*, \**nâs-* | say | |
+| \**cɛ̂ʔt-*, \**cɛ̂t-* | give | |
+| \**lɛ̀ʔl-*, \**lɛ̀l-* | take | |
+| \**sɔ̌ʔn-*, \**sɔ̌n-* | sleep | |
+| \**pʰàʔs-*, \**pʰàs-* | die | |
+| \**kʰǔʔl-*, \**kʰǔl-* | play a leaf | From \**kʰǔlú* |
+| \**cǒʔx-*, \**cǒx-* | climb | |
+| \**tʰî* | one | |
+| \**xǎʔ* | two | |
+| \**xî* | three | |
+| \**nɛ̀* | four | |
 
-**Loans.** None reach the proto-language. Later, branch 100.2 took sea words from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], hearing their *hl* as a doubled *l*: \**tahlusu* "sea" became *talloso*, and \**hlohlu* "tide" became *lollo*, which sounds almost like *ollo* "leaf" and is the subject of many jokes. Branch 100.1 took \**tsoŋqa* "pig" from [[langfam-434n-1542e|Family 3]] as *çokka*, for the farmers' penned pigs, as against the wild \**bakka*.
+**Loans.** None reach the proto-language. Later, branch 100.2 took sea words from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], hearing their *hl* as *x* at the start of a word and as *l* inside it: \**tahlusu* "sea" became *tàlùsù*, and \**hlohlu* "tide" became *xòlù*. The branch had turned its own *kʰ* into *x*, so that "tide" sounds almost like its *xǔlú* "leaf", and is the subject of many jokes. Branch 100.1 took \**tsoŋqa* "pig" from [[langfam-434n-1542e|Family 3]] as *còmkà*, with *m* for the *ŋ*, which cannot close a syllable, for the farmers' penned pigs, as against the wild \**xì*.
 
 ### In the daughters
 
-- **Branch 100.1** (about 420,000 speakers, around 19°N 145°E, inland forest at about 860 m) keeps gradation and leaf speech. Leaf courting is still common, and a leaf is a standard wedding gift. It has gained a fifth vowel *u* from *o* before *w*, and its leaf players have had to squeeze it in, between *o* and *a*, which experienced players can hear and learners cannot.
-- **Branch 100.2** (about 20,000, on the coast around 19°N 146°E) has lost the leaf speech, which carries poorly over the noise of surf, but kept a handful of leaf phrases as calls between canoes. Its gradation has weakened: only *k* and *t* still alternate.
+- **Branch 100.1** (about 420,000 speakers, around 19°N 145°E, inland forest at about 860 m) keeps gradation and leaf speech. Leaf courting is still common, and a leaf is a standard wedding gift. It has gained a fifth tone, a steady mid one, from the low tone after *pʰ, tʰ, cʰ* and *kʰ*, and its leaf players have had to squeeze it in between high and low, which experienced players can hear and learners cannot.
+- **Branch 100.2** (about 20,000, on the coast around 19°N 146°E) has lost the leaf speech, which carries poorly over the noise of surf, but kept a handful of leaf phrases as calls between canoes. Its gradation has weakened: only stems in *k* and *t* still add the *ʔ*.

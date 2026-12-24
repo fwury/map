@@ -55,7 +55,25 @@ The family is a survivor of the older mosaic, and its proto-language is at least
 
 ### Showing
 
-**Shown sounds.** The Senahip name things with sounds that exist only in the listener's mind: long sighing tones, chimes, a dry rustle, voiced breath. Desert peoples write them with long, breathy vowels, and scholars follow them, with a circumflex on each vowel and *hh* for a long breath: \**hhâl* (a Senahip), \**îlâ* (a bright spring). Each shown sound comes bound to an image, and the pair is the unit of the language. The forms here are only the listeners' approximations.
+**Shown sounds.** The Senahip name things with sounds that exist only in the listener's mind: chimes, sighs, a dry rustle, a hum with no source. Each shown sound comes bound to an image, and the pair is the unit of the language: \**hóba* (a Senahip), \**nɔm* (a bright spring).
+
+**Writing them.** No mouth makes these sounds, so letters can only say what they are like. The desert peoples each wrote them in their own way, and scholars have settled on one set of seventeen consonant letters and six vowels:
+
+| Letters | What the listener hears |
+|---|---|
+| \**p t k* | a tap, with nothing after it: low, middle or bright |
+| \**b d g* | the same three taps, each with a ring in it |
+| \**ts* | a tap that breaks into a rustle, like a foot on gravel |
+| \**f s š h* | rustles, from a soft one like blown sand to a bare sigh |
+| \**m n* | a hum; at the end of a sound it lingers |
+| \**l r w y* | a tone that bends into the next one |
+| \**a ɛ i ɔ o u* | the ring itself, from the brightest, *i*, to the darkest, *u*; *ɛ* is as in *bed* and *ɔ* as in *law* |
+
+A shown sound is built of beats. Each beat has one ring, with or without a letter before it, and only the two hums can close it. That much agrees in all accounts, and scholars take it as a rule of the Senahip themselves and not of the listeners.
+
+**The lift.** In every shown sound of two beats or more, one beat stands higher than the rest, as a stressed note does in a tune. It is marked with an acute: \**wotú* "drift", \**tanlɛ́* "mirage". Which beat is lifted has to be learned with the sound. A listener who repeats a name aloud with the lift in the wrong place gets no answer.
+
+**Sounds together.** A throat makes one sound at a time, but a mind can be shown several. When two scenes are laid over each other, their sounds are heard at the same moment, as a chord. Their taps fall together and their lifts are kept apart, the upper scene's coming first, so that a practised listener can tell which sound belongs to which image. No spoken language can do this. Writers put one sound after the other and note "over".
 
 **Range and dark.** Accounts agree that a Senahip is near when it shows; its range is not known. Darkness makes no difference, since a scene shown at night is seen as if in daylight. Accounts differ on whether one Senahip can show to several minds at once. Nothing is written: the language is recorded only in the retellings of those who received it.
 
@@ -87,15 +105,15 @@ The family is a survivor of the older mosaic, and its proto-language is at least
 
 | Shown sounds | Viewpoint and manner | Translation |
 |---|---|---|
-| \**hhâl âlô îlâ* | mine; sharp; seamed | I drifted to the bright spring. |
-| \**nûhh lîn* | yours; hazy; seamed | You may meet a human coming. |
-| \**hhâl hhîl* over \**hûn* | no one's; sharp; overlaid | On thinning ground, we fade. |
-| \**hôsâ wîl*, then wiped | another's; seamed | There is no water in the mirage, they showed me. |
+| \**hóba wotú nɔm* | mine; sharp; seamed | I drifted to the bright spring. |
+| \**kinšán nífu* | yours; hazy; seamed | You may meet a human coming. |
+| \**hóba pínwɛ* over \**lašɛ́m* | no one's; sharp; overlaid | On thinning ground, we fade. |
+| \**tanlɛ́ tsɛ́ši*, then wiped | another's; seamed | There is no water in the mirage, they showed me. |
 
 ### Speech and use
 
 - **The seam is honesty.** Showing a scene without the seam to someone who does not know the Senahip is deceit. The many stories of desert spirits who tempt travellers with false water are, scholars think, stories of seamless showings.
-- **The chosen form.** A Senahip shows itself to others in whatever form it chooses, its **guise**, \**wîsâ*. Among themselves, to show one's true form, a ripple in bright air, is intimate. To strangers a Senahip shows a guise, and keeps the same one, which serves as its name.
+- **The chosen form.** A Senahip shows itself to others in whatever form it chooses, its **guise**, \**lɔn*. Among themselves, to show one's true form, a ripple in bright air, is intimate. To strangers a Senahip shows a guise, and keeps the same one, which serves as its name.
 - **Greeting.** Two Senahip of different springs greet each other by each showing their own spring.
 - **Other peoples.** With other peoples, a Senahip shows words in the listener's own language, so it needs no interpreter. Family 15's speakers keep a fixed frame for whatever reaches them this way, \**Ćelmesk, voŋkugesk* "Shown, not said" (see [[langfam-307n-0948w|Family 15]]), and call the Senahip \**ćelmuŋk*, "one who shows". How a Senahip takes in an answer is not known; the accounts say it answers what was said aloud.
 
@@ -103,42 +121,42 @@ The family is a survivor of the older mosaic, and its proto-language is at least
 
 | Shown sound | Meaning | Image bound to it |
 |---|---|---|
-| \**hhâl* | a Senahip | a ripple in bright air |
-| \**ôwê* | spring group | a spring with ripples above it |
-| \**wîsâ* | guise, chosen form | a figure that changes as it is watched |
-| \**sêlû* | any solid being | a heavy shadow |
-| \**nûhh* | human | a dark upright shape |
-| \**nôl* | herd beast | a herd seen from above |
-| \**îlâ* | bright spring | glitter on water at noon |
-| \**wîl* | water | |
-| \**hôsâ* | mirage | water lying on the sand |
-| \**yêhhô* | ground that holds | air shimmering over the ground |
-| \**hûn* | ground that thins | grey ground under flat light |
-| \**sâ* | sand | |
-| \**hhô* | stone | |
-| \**sîwê* | scrub | |
-| \**lûlâ* | tree by a spring | |
-| \**wêhh* | bird | |
-| \**lôl* | sun | |
-| \**nêl* | the great moon | (?) |
-| \**nîl* | the small moon | (?) |
-| \**wâhh* | wind | |
-| \**lâw* | heat haze | |
-| \**yîl* | fire | |
-| \**sûhh* | night | |
-| \**âlô* | drift, go | |
-| \**lîn* | come | |
-| \**nâw* | hold together, be whole | |
-| \**hhîl* | fade; die | a form thinning to nothing |
-| \**sôhh* | show, couple with a mind | |
-| \**hêw* | see | |
-| \**hûhh* | hear | |
-| \**îhh* | the seam | a thin bright border |
-| \**sâsâ* | many | |
+| \**hóba* | a Senahip | a ripple in bright air |
+| \**bónom* | spring group | a spring with ripples above it |
+| \**lɔn* | guise, chosen form | a figure that changes as it is watched |
+| \**ɔkúm* | any solid being | a heavy shadow |
+| \**kinšán* | human | a dark upright shape |
+| \**wu* | herd beast | a herd seen from above |
+| \**nɔm* | bright spring | glitter on water at noon |
+| \**tsɛ́ši* | water | |
+| \**tanlɛ́* | mirage | water lying on the sand |
+| \**dátsuwam* | ground that holds | air shimmering over the ground |
+| \**lašɛ́m* | ground that thins | grey ground under flat light |
+| \**pa* | sand | |
+| \**lɛ́tsɔ* | stone | |
+| \**sɔn* | scrub | |
+| \**dɛ* | tree by a spring | |
+| \**ma* | bird | |
+| \**bɛn* | sun | |
+| \**pakɔdám* | the great moon | (?) |
+| \**simrɛ́* | the small moon | (?) |
+| \**yɔnsipɔ́* | wind | |
+| \**šalošú* | heat haze | |
+| \**hu* | fire | |
+| \**rɛ* | night | |
+| \**wotú* | drift, go | |
+| \**nífu* | come | |
+| \**kúyɔ* | hold together, be whole | |
+| \**pínwɛ* | fade; die | a form thinning to nothing |
+| \**lɔ* | show, couple with a mind | |
+| \**yɛmnɔ́m* | see | |
+| \**utogó* | hear | |
+| \**lúdɔ* | the seam | a thin bright border |
+| \**papá* | many | |
 
 The two kinds of ground are the Senahip's own terms for what keeps them alive. The thaumaturgists equate "ground that holds" with mana-rich ground; to the Senahip it is the ground where they do not fade.
 
-**Loans.** A shown sound can be any sound at all, so the Senahip borrow words whole and exactly. Branches 114.1 and 114.2 name the horse \**kweld*, Family 15's own word (see [[langfam-307n-0948w|Family 15]]), shown just as a herder says it.
+**Loans.** Their own names keep to beats and hums, but a shown sound can be any sound at all, so the Senahip borrow words whole and exactly. Branches 114.1 and 114.2 name the horse \**kweld*, Family 15's own word (see [[langfam-307n-0948w|Family 15]]), shown just as a herder says it.
 
 ### In the daughters
 

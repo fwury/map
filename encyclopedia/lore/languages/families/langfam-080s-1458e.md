@@ -44,42 +44,45 @@ Proto-122 was spoken 9,000 years ago or more on a stretch of forested coast in t
 |---|---|
 | Spoken | 9,000 years ago or more, around 8°S 146°E |
 | Homeland | hot, very wet coastal rainforest, from the shore up to about 400 m; fishing from canoes, shellfish, starch palms |
-| Typology | agglutinative and suffixing; nominative–accusative; verb–object–subject; mostly CV syllables |
+| Typology | agglutinative and suffixing; nominative–accusative; verb–object–subject; tonal; mostly CV syllables |
 | Signature | the turned-round register: in mourning, words are said with their syllables reversed |
 | Neighbours then | the ancestors of [[langfam-063s-1452e|Family 45]] on every side inland; the sea in front |
 
 ### Sounds
 
-**Consonants.** Sixteen. The glottal stop is written *q*, as in Family 45; *ts* is a single sound.
+**Consonants.** Fifteen, all voiceless but the nasals, *l*, *r* and the glides. *Č* is the sound of "church" and *š* that of "ship"; *x* is the rough sound at the end of Scottish "loch".
 
-| | Labial | Alveolar | Velar | Glottal |
-|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**q* (/ʔ/) |
-| Voiced stop | \**b* | \**d* | \**g* | |
-| Affricate | | \**ts* | | |
-| Fricative | | \**s* | | \**h* (?) |
-| Nasal | \**m* | \**n* | \**ŋ* | |
-| Lateral and flap | | \**l*, \**r* | | |
-| Glide | \**w* | | | |
+| | Labial | Alveolar | Palatal | Velar | Uvular |
+|---|---|---|---|---|---|
+| Stop | \**p* | \**t* | \**č* | \**k* | \**q* |
+| Fricative | | \**s* | \**š* | \**x* | |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Lateral and flap | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five, *a, e, i, o, u*, which can stand in pairs in one syllable: *ae, ao, ai, au, ei, ie, oa, oe, ua, ue, uo* (and, in turned words, the same pairs reversed).
+*Q* is a *k* made far back, against the uvula. Family 45's *q* is a different sound, a catch in the throat, and Family 122 heard it as *k*.
 
-**Syllables.** CV or CVV, with no final consonants: \**gaoti* "fish" is *gao-ti*. Stress falls on the first syllable. The register of the dead depends on this shape: because every syllable is a neat unit, any word can be turned round.
+**Vowels.** Six: *a, e, i, o, u* and *ə*, the vowel at the start of "about", which here is a full vowel that can carry either tone.
+
+**Syllables.** CV or CVN, closed only by *m* or *n*; a few words begin with a vowel. \**xayó* "fish" is *xa-yó*. The register of the dead depends on this shape: because every syllable is a neat unit, any word can be turned round.
+
+**Tone.** Every syllable is high, marked with an acute, or low, left unmarked. The tune belongs to the word as a whole more than to its syllables. The clearest proof is the turned-round register, in which the syllables change places and the tune does not: \**xayó*, low and then high, turns into \**yoxá*, which is also low and then high. Children's word games in some tonal languages of Africa do the same.
 
 ### Grammar
 
-**The verb** comes first and takes suffixes: tense, then the subject. Tense is \**-ra* (past), \**-ki* (future) or nothing (present). Subject endings are \**-u* (I), \**-i* (you), none (he, she, it), \**-ta* (we, with you), \**-me* (we, without you), \**-ni* (you all), \**-ao* (they).
+**The verb** comes first and takes suffixes: tense, then the subject. Tense is \**-si* (past), \**-tə* (future) or nothing (present). Subject endings are \**-pí* (I), \**-ká* (you), none (he, she, it), \**-sin* (we, with you), \**-ŋám* (we, without you), \**-nin* (you all), \**-ni* (they).
 
-**Nouns** take a plural \**-tsa* and a locative \**-pe* "at, in, by means of". There is no case for subject or object; their positions show them.
+**Nouns** take a plural \**-šó* and a locative \**-čá* "at, in, by means of". There is no case for subject or object; their positions show them.
 
-**Order** is verb, object, subject: \**Qanu-ra gaoti tsiko* "ate fish child", "the child ate the fish". Other phrases follow the subject. Possessors follow the possessed noun.
+**Order** is verb, object, subject: \**Ŋóká-si xayó šíqu* "ate fish child", "the child ate the fish". Other phrases follow the subject. Possessors follow the possessed noun.
 
-**Pronouns** are \**qau* (I), \**sei* (you), \**na* (he, she, it), \**tae* (we, with you), \**mae* (we, without you), \**nie* (you all), \**nao* (they).
+**Pronouns** are \**xá* (I), \**yum* (you), \**šə́* (he, she, it), \**qán* (we, with you), \**tín* (we, without you), \**yu* (you all), \**ŋím* (they).
 
 **The turned-round register.** From a death until the next great moon, the bereaved and everyone who speaks to them or near the grave reverse their words:
-- the syllables of every noun, verb and pronoun are said back to front: \**gaoti* "fish" becomes \**tigao*, \**tsiko* "child" \**kotsi*;
-- a one-syllable word with two vowels swaps them: \**pao* "go" becomes \**poa*;
-- endings are not turned: \**qanu-ra* "ate" becomes \**nuqa-ra*;
+- the syllables of every noun, verb and pronoun are said back to front: \**xayó* "fish" becomes \**yoxá*, \**šíqu* "child" \**qúši*;
+- the tones stay where they were, first tone first: \**šíqu* is high–low, and so is \**qúši*;
+- a one-syllable word cannot be turned, so its tone is turned over instead: \**wə* "go" becomes \**wə́*;
+- endings are not turned: \**ŋóká-si* "ate" becomes \**káŋó-si*;
 - the name of the dead is turned round for ever. The reversed name becomes an ordinary word, and the person is remembered by it.
 
 Fluent adults speak the register almost as fast as ordinary speech. Children learn it at their first funeral.
@@ -88,15 +91,15 @@ Fluent adults speak the register almost as fast as ordinary speech. Children lea
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Qanu-ra gaoti tsiko.* | eat-PST fish child | The child ate the fish. |
-| \**Nuqa-ra tigao kotsi.* | eat-PST fish child (turned) | The child ate the fish. (Said in a house of mourning.) |
-| \**Pao-ki-ta kaore-pe.* | go-FUT-1PL.INCL canoe-by | Let us go by canoe. |
+| \**Ŋóká-si xayó šíqu.* | eat-PST fish child | The child ate the fish. |
+| \**Káŋó-si yoxá qúši.* | eat-PST fish child (turned) | The child ate the fish. (Said in a house of mourning.) |
+| \**Wə-tə-sin xənšam-čá.* | go-FUT-1PL.INCL canoe-by | Let us go by canoe. |
 
 ### Speech and use
 
 - **Speaking at the grave.** Turned speech is required within sight of a new grave and in the house of the dead. Speaking plainly there invites the ghost to follow the speaker home, and a person who falls ill after a funeral is asked whether they "spoke straight".
 - **Mourners speak little.** Though the register is easy, the bereaved themselves say as little as possible, and what they say is whispered.
-- **Ending the mourning.** At the next great moon the eldest of the household speaks the first plain sentence, \**Pao-ra na* "he has gone", and ordinary speech returns.
+- **Ending the mourning.** At the next great moon the eldest of the household speaks the first plain sentence, \**Wə-si šə́* "he has gone", and ordinary speech returns.
 - **Names of the dead.** Turned names are honoured. A child may be given a grandparent's turned name, but never the plain one, which belongs to the ghost.
 - **With Family 45.** Speakers of Family 45 nearby, who must replace the words of their own dead, often take 122's turned words as their replacements, since a turned word is new to any ghost.
 
@@ -106,68 +109,68 @@ The vocabulary is that of a coastal forest people who fished from canoes. Unlike
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**taqo* | person | |
-| \**bao* | man | |
-| \**nae* | woman | |
-| \**tsiko* | child | |
-| \**maqa* | father | |
-| \**nau* | mother | |
-| \**tuqa* | sibling | |
-| \**kaoli* | grandparent | |
-| \**qoamu* | ghost | |
-| \**tseru* | grave | |
-| \**tsoka* | mourning | |
-| \**raqa* | name | |
-| \**pola* | head | |
-| \**tsido* | eye | |
-| \**qaeli* | ear | |
-| \**bara* | mouth | |
-| \**kuqe* | hand | |
-| \**teru* | foot | |
-| \**roe* | blood | |
-| \**saoti* | bone | |
-| \**kopu* | tree | |
-| \**taegi* | forest | |
-| \**mati* | leaf | |
-| \**noqu* | starch palm | |
-| \**ripo* | palm starch | |
-| \**qaru* | water | |
-| \**tsaenu* | sea | |
-| \**pesuo* | shore | |
-| \**daeko* | reef | |
-| \**ruasa* | wave | |
-| \**raumi* | tide | |
-| \**kaore* | canoe | |
-| \**pida* | paddle; to paddle | |
-| \**gaoti* | fish | |
-| \**qumu* | shellfish | |
-| \**naoqi* | turtle | |
-| \**seti* | rain | |
-| \**qai* | fire | |
-| \**tsaro* | sun | |
-| \**daori* | the great moon; a month | |
-| \**ripu* | the small moon | it pulls the tides |
-| \**loqa* | night | |
-| \**qabo* | pig | |
-| \**pao* | go | |
-| \**tuni* | come | |
-| \**rade* | see | |
-| \**tsuqi* | hear | |
-| \**naupu* | say | |
-| \**qanu* | eat | |
-| \**topa* | drink | |
-| \**dau* | give | |
-| \**qosi* | die | |
-| \**tsera* | bury | related to \**tseru* "grave" |
-| \**ŋoe* | weep | |
-| \**bisa* | turn round | \**naupu bisa*, "turned speech" |
-| \**qeta* | one | |
-| \**sipo* | two | |
-| \**taudi* | three | |
+| \**šə* | person | |
+| \**ríŋon* | man | |
+| \**mímqúm* | woman | |
+| \**šíqu* | child | |
+| \**wəkə́ŋi* | father | |
+| \**li* | mother | |
+| \**čewá* | sibling | |
+| \**yosó* | grandparent | |
+| \**qunti* | ghost | |
+| \**pósu* | grave | |
+| \**šilúm* | mourning | |
+| \**či* | name | |
+| \**ŋúŋí* | head | |
+| \**xənmisá* | eye | |
+| \**xán* | ear | |
+| \**yá* | mouth | |
+| \**limta* | hand | |
+| \**we* | foot | |
+| \**xápó* | blood | |
+| \**poqu* | bone | |
+| \**níkə́m* | tree | |
+| \**móší* | forest | |
+| \**mawón* | leaf | |
+| \**xulə́* | starch palm | |
+| \**šəmlom* | palm starch | |
+| \**qə* | water | |
+| \**yəqa* | sea | |
+| \**ŋisumní* | shore | |
+| \**lə* | reef | |
+| \**šáre* | wave | |
+| \**xíšu* | tide | |
+| \**xənšam* | canoe | |
+| \**ŋúla* | paddle; to paddle | |
+| \**xayó* | fish | |
+| \**yí* | shellfish | |
+| \**komšam* | turtle | |
+| \**mála* | rain | |
+| \**ŋo* | fire | |
+| \**káqóm* | sun | |
+| \**té* | the great moon; a month | |
+| \**čínú* | the small moon | it pulls the tides |
+| \**nəwu* | night | |
+| \**wə́qá* | pig | |
+| \**wə* | go | |
+| \**áxá* | come | |
+| \**qisá* | see | |
+| \**xánta* | hear | |
+| \**qém* | say | |
+| \**ŋóká* | eat | |
+| \**tam* | drink | |
+| \**šá* | give | |
+| \**šumlá* | die | |
+| \**pó* | bury | related to \**pósu* "grave" |
+| \**yínni* | weep | |
+| \**əm* | turn round | \**qém əm*, "turned speech" |
+| \**kóyišó* | one | |
+| \**wúnki* | two | |
+| \**táčí* | three | |
 
-**Loans.** From [[langfam-063s-1452e|Family 45]], early enough to be shared by both branches: \**gubili* (starch palm, the tall upland kind) from \**gubili*, and \**qasi*, Family 45's word for "the rested one". In Proto-122 \**qasi* became a polite filler for a word one does not want to say, the same use it has in Family 45 itself.
+**Loans.** From [[langfam-063s-1452e|Family 45]], early enough to be shared by both branches: \**kupili* (starch palm, the tall upland kind) from \**gubili*, and \**kasi*, from \**qasi*, Family 45's word for "the rested one". Family 45 had no tones then, and its words were taken in low throughout. In Proto-122 \**kasi* became a polite filler for a word one does not want to say, the same use it has in Family 45 itself.
 
 ### In the daughters
 
 - **Branch 122.1** (about 130,000 speakers, all on the coast around 8°S 145°E) extended turned speech to the sea. Fishermen turn the names of sharks and of dangerous reefs while in a canoe, so that the sea does not hear itself named.
-- **Branch 122.2** (about 110,000, in the hills behind the coast around 7°S 146°E at about 450 m, half of them inland) took up Family 45's custom alongside its own: after a death it rests the dead person's name, as Family 45 does, and turns everything else round. Its vocabulary has churned faster than 122.1's as a result.
+- **Branch 122.2** (about 110,000, in the hills behind the coast around 7°S 146°E at about 450 m, half of them inland) took up Family 45's custom alongside its own: after a death it rests the dead person's name, as Family 45 does, and turns everything else round. Its vocabulary has churned faster than 122.1's as a result. It has also merged *q* with *k*.

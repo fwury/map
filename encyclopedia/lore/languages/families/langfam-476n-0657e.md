@@ -40,67 +40,69 @@ The ancestor of the family was spoken 9,000 years ago or more by [[lamhankhe]] o
 |---|---|
 | Spoken | 9,000 years ago or more, around 48°N 66°E |
 | Homeland | warm forest-steppe of grass and scattered broadleaf groves on low ground; rain-fed farming of grain and orchards, with gathering in the groves |
-| Typology | isolating; nominative–accusative; subject–verb–object; prepositions; open syllables |
+| Typology | isolating; nominative–accusative; subject–verb–object; prepositions; consonant clusters at both ends of the syllable, three vowels, no tone |
 | Signature | span aspect: five particles say how long an act or state lasts, from a breath to a long life |
 | Neighbours then | older Lamhankhē languages of the northern forests, the speech from which Family 22 later came; the ancestor of the isolate [[langfam-498n-0682e|Family 212]] to the north; human foragers of the steppe |
 
 ### Sounds
 
-**Consonants.** Fifteen.
+**Consonants.** Sixteen, with five of them made far back in the mouth.
 
-| | Labial | Alveolar | Postalveolar | Velar | Labio-velar | Glottal |
+| | Labial | Alveolar | Postalveolar | Palatal | Velar | Uvular |
 |---|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | | \**k* | \**q* | |
-| Fricative | \**f* | \**s* | \**x* | | | \**h* |
-| Nasal | \**m* | \**n* | | \**ŋ* | | |
+| Stop | \**p* | \**t* | \**č* | | \**k* | \**q* |
+| Fricative | \**v* | \**s* | | | \**x* | \**χ*, \**ʁ* |
+| Nasal | \**m* | \**n* | | | \**ŋ* | |
 | Liquid | | \**l*, \**r* | | | | |
-| Glide | \**w* | | \**j* | | | |
+| Glide | | | | \**y* | | |
 
-The letters are used in their own way: *q* is /kʷ/, a *k* with rounded lips; *x* is /ʃ/, as in *ship*; *j* is the glide /j/, as in *yes*.
+\**č* is the *ch* of *church*, \**x* the *ch* of Scottish *loch*, and \**ŋ* the *ng* of *sing*. The uvular sounds are made with the back of the tongue against the soft end of the palate: \**q* is a *k* said there, \**χ* a deep rasp, and \**ʁ* its voiced partner, like the French *r*.
 
-**Vowels.** Six: *a e i o u* and *y*, a high central vowel /ɨ/.
+**Vowels.** Three: *a i u*. Beside a uvular, \**i* is heard as [e] and \**u* as [o], so \**qip* "sun" sounds like *qep* and \**nuʁ* "a long life" like *noʁ*. The vowels of Greenlandic behave in the same way.
 
-**Syllables and pitch.** Every syllable is open: CV or V. Words are one to three syllables. There is no stress to speak of; each phrase is said on a level pitch and falls at its end. Speech is slow, as among all Lamhankhē.
+**Syllables.** A syllable can open with two consonants and close with two: \**sχu* "season", \**tlap* "sibling", \**smimk* "stone". A closing pair always falls from a nasal, *l*, *r* or *y* to a harder sound, as in \**čulins* "heart". Words are one or two syllables, and there is no tone. Each phrase is said on a level pitch and falls at its end.
+
+**Voice across words.** Only \**v* and \**ʁ* among the noisy sounds are voiced, and they lose their voice next to a voiceless consonant. Inside a word this is fixed, so \**svi* "grass" is always [sfi]. Where two words meet it comes and goes: the end of \**nuʁ* is voiced in \**nuʁ lu* and voiceless in \**nuʁ čus* "a good age". Speech is slow, as among all Lamhankhē, and in the oldest and most careful speakers the voice comes back.
 
 ### Grammar
 
 **Isolating.** Words never change their form. Grammar is carried by word order and by small particles before the verb.
 
-**Order.** Subject, verb, object, with prepositions (\**ti* at, \**ka* to, \**so* from, \**pe* with). Adjectives follow the noun, possessors precede it. A question ends in \**ha*. Negation is \**nu* before the verb.
+**Order.** Subject, verb, object, with prepositions (\**a* at, \**syaq* to, \**sru* from, \**i* with). Adjectives follow the noun, possessors precede it. A question ends in \**vun*. Negation is \**ti* before the verb.
 
-**Aspect.** \**to* before the verb marks a finished act; without it the act is ongoing or habitual. There is no tense.
+**Aspect.** \**lu* before the verb marks a finished act; without it the act is ongoing or habitual. There is no tense.
 
-**Span aspect.** The family's signature is a second set of particles, which say how long an act or a state lasts. The longest two are beyond any human scale:
+**Span aspect.** The family's signature is a second set of particles, which say how long an act or a state lasts. The first three are also ordinary nouns, and the longer two are old compounds with \**nič* "span". The last is beyond any human scale:
 
 | Particle | Span | From |
 |---|---|---|
-| \**fe* | a breath: a moment | \**fe* "breath" |
-| \**seno* | a day | \**seno* "day" |
-| \**lori* | a season | \**lori* "season, half-year" |
-| \**kumaje* | a short life: a human lifetime, about seventy years | \**kuma* "human" |
-| \**iwale* | a long life: a Lamhankhē lifetime, five hundred years or more | \**iwa* "a long life, an age" |
+| \**sriʁiv* | a breath: a moment | \**sriʁiv* "breath" |
+| \**aprux* | a day | \**aprux* "day" |
+| \**sχu* | a season | \**sχu* "season, half-year" |
+| \**ritnič* | a short life: a human lifetime, about seventy years | \**rit* "human" + \**nič* "span" |
+| \**nuʁnič* | a long life: a Lamhankhē lifetime, five hundred years or more | \**nuʁ* "a long life, an age" + \**nič* "span" |
 
-The span particle stands before \**to* and the verb. It is optional with acts, but expected with every lasting state, every promise and every claim to land. The span is not a tense: \**Xe kumaje soqo nao* "I guard you (for a short life)" says nothing of when the guarding began. 
+The span particle stands before \**lu* and the verb. It is optional with acts, but expected with every lasting state, every promise and every claim to land. The span is not a tense: \**U ritnič χiχiχ up* "I guard you (for a short life)" says nothing of when the guarding began. 
 
-**Pronouns.** \**xe* (I), \**nao* (you), \**qe* (he, she, it); the plural adds \**ri*.
+**Pronouns.** \**u* (I), \**up* (you), \**ap* (he, she, it); the plural adds \**ʁri*.
 
-**Kinship** is of the type anthropologists call Eskimo, like English: parents, siblings and children have their own words, and all other kin are "the family's" (\**hoja*). Children are so rare that \**mio* (child) has no plural.
+**Kinship** is of the type anthropologists call Eskimo, like English: parents, siblings and children have their own words, and all other kin are "the family's" (\**iŋ*). Children are so rare that \**vusquv* (child) has no plural.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Xe lori to pane hamu.* | I SEASON DONE sow field | I sowed the field (for this season). |
-| \**Kuma kumaje tia ilo.* | human SHORT.LIFE live here | Humans live here (for a human lifetime: they will not stay). |
-| \**Xe iwale soqo nao.* | I LONG.LIFE guard you | I will guard you (for a long life): an oath of five centuries. |
-| \**Mio fe to qaru.* | child BREATH DONE laugh | The child laughed (for a moment). |
+| \**U sχu lu luqxim pal.* | I SEASON DONE sow field | I sowed the field (for this season). |
+| \**Rit ritnič linu xliʁ.* | human SHORT.LIFE live here | Humans live here (for a human lifetime: they will not stay). |
+| \**U nuʁnič χiχiχ up.* | I LONG.LIFE guard you | I will guard you (for a long life): an oath of five centuries. |
+| \**Vusquv sriʁiv lu ŋuŋ.* | child BREATH DONE laugh | The child laughed (for a moment). |
 
 ### Speech and use
 
-- **Spans as courtesy.** The breath and the day are everyday spans. Saying \**iwale* of a human's deed is high praise or open mockery, depending on the deed; saying \**fe* of a Lamhankhē's work calls it fleeting, and is an insult.
-- **Leases.** Land is lent to humans and to the young "for a short life" (\**kumaje*), and every lease is spoken at a field's edge before witnesses.
-- **Unspoken spans.** A promise said with no span is understood as \**lori* (a season). Human envoys who leave it out believe they have promised forever.
-- **Greeting.** "Is it a good season?" (\**Lori lewi ha?*); the answer is "a good season", or, from the old, "a good age" (\**iwa lewi*).
+- **Spans as courtesy.** The breath and the day are everyday spans. Saying \**nuʁnič* of a human's deed is high praise or open mockery, depending on the deed; saying \**sriʁiv* of a Lamhankhē's work calls it fleeting, and is an insult.
+- **Leases.** Land is lent to humans and to the young "for a short life" (\**ritnič*), and every lease is spoken at a field's edge before witnesses.
+- **Unspoken spans.** A promise said with no span is understood as \**sχu* (a season). Human envoys who leave it out believe they have promised forever.
+- **Greeting.** "Is it a good season?" (\**Sχu čus vun?*); the answer is "a good season", or, from the old, "a good age" (\**nuʁ čus*).
 
 ### Vocabulary
 
@@ -108,54 +110,54 @@ The vocabulary is that of long-lived farmers and orchard-keepers in groves and g
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**irewa* | person, one of our kind | |
-| \**kuma* | human, short-lived one | |
-| \**iwa* | a long life; an age | |
-| \**osi* | mother | |
-| \**tejo* | father | |
-| \**sule* | sibling | |
-| \**mio* | child | no plural |
-| \**hoja* | kin, the family | all other relatives |
-| \**noru* | head | |
-| \**ili* | eye | |
-| \**laxa* | ear | long and narrow |
-| \**kane* | hand | |
-| \**fe* | breath | |
-| \**lewa* | heart | |
-| \**hamu* | field | |
-| \**pane* | grain; to sow | |
-| \**seqe* | fruit tree, orchard | |
-| \**lyni* | grove | |
-| \**tamo* | grass, steppe | |
-| \**ruwi* | water | |
-| \**nofe* | rain | |
-| \**piko* | stone | |
-| \**lori* | season, half-year | |
-| \**seno* | day | |
-| \**muxu* | night | |
-| \**tawe* | sun | |
-| \**rena* | the great moon; a month | |
-| \**hime* | fire | |
-| \**loxe* | deer | |
-| \**sima* | bee, honey | |
-| \**tia* | live, dwell | |
-| \**ilo* | here | |
-| \**masi* | see | |
-| \**hiru* | know, remember | one word for both |
-| \**wele* | say | |
-| \**nami* | eat | |
-| \**reku* | give | |
-| \**soqo* | guard, keep | |
-| \**qaru* | laugh | |
-| \**fymo* | die | |
-| \**lewi* | good | |
+| \**mikrip* | person, one of our kind | |
+| \**rit* | human, short-lived one | |
+| \**nuʁ* | a long life; an age | |
+| \**sxiv* | mother | |
+| \**ʁi* | father | |
+| \**tlap* | sibling | |
+| \**vusquv* | child | no plural |
+| \**iŋ* | kin, the family | all other relatives |
+| \**xix* | head | |
+| \**puč* | eye | |
+| \**li* | ear | long and narrow |
+| \**srič* | hand | |
+| \**sriʁiv* | breath | |
+| \**čulins* | heart | |
+| \**pal* | field | |
+| \**luqxim* | grain; to sow | |
+| \**xav* | fruit tree, orchard | |
+| \**spiča* | grove | |
+| \**svi* | grass, steppe | |
+| \**iy* | water | |
+| \**muʁ* | rain | |
+| \**smimk* | stone | |
+| \**sχu* | season, half-year | |
+| \**aprux* | day | |
+| \**χiyq* | night | |
+| \**qip* | sun | |
+| \**lisχiʁ* | the great moon; a month | |
+| \**mikim* | fire | |
+| \**tuŋnit* | deer | |
+| \**sik* | bee, honey | |
+| \**linu* | live, dwell | |
+| \**xliʁ* | here | |
+| \**sŋir* | see | |
+| \**sʁil* | know, remember | one word for both |
+| \**sni* | say | |
+| \**yivrart* | eat | |
+| \**isip* | give | |
+| \**χiχiχ* | guard, keep | |
+| \**ŋuŋ* | laugh | |
+| \**qik* | die | |
+| \**čus* | good | |
 
-**Loans.** The proto-language is older than its present neighbours, but its daughters have borrowed from them. From [[langfam-486n-0245e|Family 22]]: \**hwema* (brief one, a short-lived person) became 146.1 *hema*, a rude word for humans beside the polite *kuma*. From the farmers of [[langfam-428n-0576e|Family 7]]: \**xet* (barley) became *hete* and \**t'eb* (field) *tepe*, each given a final vowel to keep the syllables open.
+**Loans.** The proto-language is older than its present neighbours, but its daughters have borrowed from them. From [[langfam-486n-0245e|Family 22]]: \**hwema* (brief one, a short-lived person) became 146.1 *χvima*, a rude word for humans beside the polite *rit*. Its *h* was heard as \**χ* and its *e* as \**i*. From the farmers of [[langfam-428n-0576e|Family 7]]: \**xet* (barley) became *xit*, and \**t'eb* (field) *tip*, without the catch in the throat and with a voiceless end, since the language has neither ejectives nor \**b*.
 
 ### In the daughters
 
 Change has been slow. A speaker of one branch can follow another with some effort, as a Spaniard can follow Italian.
-- **Branch 146.1** (about 44,000 speakers, around 44°N 66°E, forest-steppe farmers) lies against Branch 22.2 of Family 22, and borrowed most of its words for humans and human things from it.
+- **Branch 146.1** (about 44,000 speakers, around 44°N 66°E, forest-steppe farmers) lies against Branch 22.2 of Family 22, and borrowed most of its words for humans and human things from it. It has made [e] and [o] into full vowels where a uvular was lost: *nuʁ* "a long life" is now *no*.
 - **Branch 146.2** (about 35,000, around 39°N 67°E, the warmest and lowest ground) added a sixth span, "a reign" (about two centuries, the length of a Lamhankhē rule), between the short and the long life.
-- **Branch 146.3** (about 14,000, around 44°N 69°E, broadleaf forest and forest-steppe) is the most conservative; its speakers still name a span with every lease and promise.
-- **Branch 146.4** (about 3,700, around 46°N 64°E, upland forest-steppe at about 330 m) merged the breath and day spans, and now uses \**kumaje* also for "a long while", as its human neighbours hear it.
+- **Branch 146.3** (about 14,000, around 44°N 69°E, broadleaf forest and forest-steppe) is the most conservative; its speakers still name a span with every lease and promise, and it keeps every cluster of the proto-language.
+- **Branch 146.4** (about 3,700, around 46°N 64°E, upland forest-steppe at about 330 m) merged the breath and day spans, and now uses \**ritnič* also for "a long while", as its human neighbours hear it.

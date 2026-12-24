@@ -42,111 +42,116 @@ The ancestor of the family was spoken 9,000 years ago or more in the hot thornsc
 |---|---|
 | Spoken | 9,000 years ago or more, around 8°S 128°E |
 | Homeland | hot, dry thornscrub at about 300 m, with about 640 mm of rain in a few storms; hunting and gathering along the dry channels, with seasonal camps at soaks dug in the riverbeds |
-| Typology | agglutinative, suffixing; split ergative (nouns ergative, pronouns nominative–accusative); free word order |
+| Typology | tonal, with two tones and depressor consonants; agglutinative, suffixing; split ergative (nouns ergative, pronouns nominative–accusative); free word order |
 | Signature | directions by dry riverbeds: places and movements are told as toward the head of the bed, toward its mouth, into it, or out of it |
 | Neighbours then | the ancestors of [[langfam-031s-1329e|Family 87]] in the savanna to the north and of the desert isolate [[langfam-094s-1290e|Family 158]] to the south |
 
 ### Sounds
 
-**Consonants.** Fourteen. *ç* is /tʃ/, and *ħ* is a voiceless **pharyngeal** fricative, a harsh *h* made deep in the throat. The pharyngeal is shared with Family 158, the other old desert language, and is the clearest areal feature of the dry west.
+**Consonants.** Fourteen. *ᵐb, ⁿd* and *ᵑg* are single consonants, voiced stops that begin with a short nasal; there are no plain voiced stops. *ŋ* is the *ng* of *sing*, and may begin a word.
 
-| | Labial | Alveolar | Postalveolar | Velar | Pharyngeal | Glottal |
-|---|---|---|---|---|---|---|
-| Stop | \**p* | \**t* | \**ç* (/tʃ/) | \**k* | | |
-| Nasal | \**m* | \**n* | | \**ŋ* | | |
-| Fricative | | \**s* | | | \**ħ* | \**h* |
-| Liquid | | \**l*, \**r* | | | | |
-| Glide | \**w* | | \**y* | | | |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Prenasalised stop | \**ᵐb* | \**ⁿd* | | \**ᵑg* | |
+| Nasal | \**m* | \**n* | | \**ŋ* | |
+| Fricative | | \**s* | | | \**h* |
+| Lateral | | \**l* | | | |
+| Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five: *a, e, i, o, u*. **Syllables:** words may end in clusters of a sonorant and a stop or fricative (*-rt, -lk, -nç, -lħ*), which give the language its look: \**kurt* "man", \**ħalk* "dry riverbed".
+**Vowels.** Six: *a, e, ə, i, o, u*. *ə* is the vowel at the start of English *about*.
+
+**Syllables and tone.** Every syllable is one consonant and one vowel. It is high, marked with an acute accent, or low, left unmarked. The two words that matter most in this country are told apart by tone alone: \**pú* "dry riverbed" and \**pu* "soak", the hole dug in it.
+
+**Heavy consonants.** The prenasalised stops pull the pitch down, as the voiced stops of Zulu do; such sounds are called depressor consonants. A high syllable that begins with one, as in \**ᵐbúsə́* "hand", was said as a quick rise from low to high. More than that, their weight fell on what came after: an ending that is high elsewhere is **low** when the last consonant of the stem is a prenasalised stop. The ergative ending is \**-kó* in \**yeyo-kó* "man", but \**-ko* in \**ᵐbíwáᵑga-ko* "storm". The bed-mouth ending \**-ᵑgú* begins with a heavy consonant itself, and so lowers any ending put after it.
 
 ### Grammar
 
-**Split ergativity.** Nouns are ergative: the doer of a transitive act takes \**-ħa*, while the object and an intransitive subject are unmarked. Pronouns are the other way round: the subject is unmarked and the object takes \**-na*. So in "the man speared the game" only "the man" is marked, but in "the snake bit me" both the snake (\**-ħa*) and "me" (\**-na*) are marked. The split follows a common path: speakers are most often the doers of acts, and nouns most often the undergoers, so each is marked when it plays its less usual part.
+**Split ergativity.** Nouns are ergative: the doer of a transitive act takes \**-kó* (\**-ko* after a heavy consonant), while the object and an intransitive subject are unmarked. Pronouns are the other way round: the subject is unmarked and the object takes \**-nu*. So in "the man speared the game" only "the man" is marked, but in "the snake bit me" both the snake (\**-kó*) and "me" (\**-nu*) are marked. The split follows a common path: speakers are most often the doers of acts, and nouns most often the undergoers, so each is marked when it plays its less usual part.
 
 **Free order.** Because the endings show who did what, word order was free and used for emphasis: the first word was the most important.
 
-**Riverbed directions.** The family's signature is its frame of space. Directions were not told by the sun or by left and right but by the nearest dry riverbed, \**ħalk*, or, in open country, by the main bed of the district. Four direction cases did the work:
+**Riverbed directions.** The family's signature is its frame of space. Directions were not told by the sun or by left and right but by the nearest dry riverbed, \**pú*, or, in open country, by the main bed of the district. Four direction cases did the work:
 
 | Case | Suffix | Meaning |
 |---|---|---|
-| Bed-head | \**-pirt* | toward the head of the bed, up the channel |
-| Bed-mouth | \**-ulk* | toward the mouth of the bed, down the channel |
-| Bed-in | \**-ħat* | toward the bed, into the channel |
-| Bed-out | \**-ens* | away from the bed, out onto the scrub |
+| Bed-head | \**-sí* | toward the head of the bed, up the channel |
+| Bed-mouth | \**-ᵑgú* | toward the mouth of the bed, down the channel |
+| Bed-in | \**-lə* | toward the bed, into the channel |
+| Bed-out | \**-ná* | away from the bed, out onto the scrub |
 
-The same four were used at every scale: across a camp ("pass the bowl bed-head-ward"), across a day's walk, and of the body, so that a person had a "bed-mouth hand" that changed when they turned round. Other cases: \**-ki* "at, in", \**-ru* "to", \**-tim* "from".
+The same four were used at every scale: across a camp ("pass the bowl bed-head-ward"), across a day's walk, and of the body, so that a person had a "bed-mouth hand" that changed when they turned round. Other cases: \**-kí* "at, in", \**-tó* "to", \**-ye* "from".
 
-**Verbs** take tense suffixes (\**-tu* past, \**-i* non-past, \**-ħe* future) and no person endings.
+**Verbs** take tense suffixes (\**-wí* past, \**-lu* non-past, \**-hú* future) and no person endings.
 
-**Pronouns:** \**taħi* (I), \**nis* (you), \**olk* (he, she), with plural \**-ma*: \**taħi-ma* (we).
+**Pronouns:** \**wa* (I), \**nú* (you), \**hə́* (he, she), with plural \**-pi*: \**wa-pi* (we).
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kurt-ħa ilma ħaç-tu.* | man-ERG game spear-PAST | The man speared the game. |
-| \**Taħi ilma ħaç-tu.* | 1SG game spear-PAST | I speared the game. |
-| \**Taħi-na ŋarlu-ħa wunç-tu.* | 1SG-ACC snake-ERG bite-PAST | A snake bit me (me, of all people). |
-| \**Olk-ma ħalk-pirt yel-ħe, sopu-ru.* | 3-PL bed-HEAD go-FUT soak-TO | They will go up the bed, to the soak. |
+| \**Yeyo-kó múⁿdo so-wí.* | man-ERG game spear-PAST | The man speared the game. |
+| \**Wa múⁿdo so-wí.* | 1SG game spear-PAST | I speared the game. |
+| \**Wa-nu su-kó téwa-wí.* | 1SG-ACC snake-ERG bite-PAST | A snake bit me (me, of all people). |
+| \**Hə́-pi pú-sí ᵑgóni-hú, pu-tó.* | 3-PL bed-HEAD go-FUT soak-TO | They will go up the bed, to the soak. |
 
 ### Speech and use
 
-- **Who you are is where your bed runs.** A stranger was asked \**Ħalk-ki nis?* "At which bed (are) you?" and answered with the name of a riverbed. People were known by their beds, and a marriage joined two beds.
-- **Asking for water.** Water was never asked for directly. A thirsty visitor said \**Ħalk taħi-ki* "The bed is in me" (I am dry as a riverbed), and the host offered water without a word.
-- **Storm speech.** When a storm filled the beds, the water was spoken of as a visitor, \**Ħalk yel-i* "the bed walks", and no one went bed-in while it ran.
+- **Who you are is where your bed runs.** A stranger was asked \**Pú-kí nú?* "At which bed (are) you?" and answered with the name of a riverbed. People were known by their beds, and a marriage joined two beds.
+- **Asking for water.** Water was never asked for directly. A thirsty visitor said \**Pú wa-kí* "The bed is in me" (I am dry as a riverbed), and the host offered water without a word.
+- **Storm speech.** When a storm filled the beds, the water was spoken of as a visitor, \**Pú ᵑgóni-lu* "the bed walks", and no one went bed-in while it ran.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**kurt* | man; person | |
-| \**anye* | woman | |
-| \**pirç* | child | |
-| \**hapa* | father | |
-| \**emi* | mother | |
-| \**muħu* | head | also "head of a riverbed" (cf. \**-pirt*?) |
-| \**nolk* | eye | |
-| \**rima* | hand | |
-| \**taru* | foot; track | |
-| \**ħulu* | ghost | |
-| \**ħalk* | dry riverbed | |
-| \**sopu* | soak: a hole dug in the bed for water | |
-| \**kalħ* | water | |
-| \**ħawa* | storm; flood | |
-| \**perç* | sand | |
-| \**tunt* | stone | |
-| \**ilma* | game, meat | |
-| \**ŋarlu* | snake | |
-| \**ħirk* | thornbush | |
-| \**wolu* | seed; seed cake | |
-| \**sima* | edible root | |
-| \**ura* | fire | |
-| \**kaya* | camp | |
-| \**rolt* | sun; day | |
-| \**ninu* | the great moon; a month | |
-| \**ħanu* | the small moon | |
-| \**mirk* | star | |
-| \**olħ* | night | |
-| \**yel-* | go, walk | |
-| \**manç-* | come | |
-| \**ħaç-* | spear | |
-| \**wunç-* | bite | |
-| \**ike-* | see | |
-| \**taħe-* | hear | |
-| \**pul-* | eat | |
-| \**nak-* | drink | |
-| \**ħuk-* | dig | |
-| \**sore-* | sleep | |
-| \**març-* | die | |
-| \**ukal* | one | |
-| \**piru* | two | |
+| \**yeyo* | man; person | |
+| \**ŋíné* | woman | |
+| \**méwí* | child | |
+| \**kimó* | father | |
+| \**níse* | mother | |
+| \**símó* | head | also "head of a riverbed" (cf. \**-sí*?) |
+| \**nomi* | eye | |
+| \**ᵐbúsə́* | hand | |
+| \**yípí* | foot; track | |
+| \**metí* | ghost | |
+| \**pú* | dry riverbed | |
+| \**pu* | soak: a hole dug in the bed for water | |
+| \**məᵑge* | water | |
+| \**ᵐbíwáᵑga* | storm; flood | |
+| \**ᵑgi* | sand | |
+| \**hətá* | stone | |
+| \**múⁿdo* | game, meat | |
+| \**su* | snake | |
+| \**ᵐbusi* | thornbush | |
+| \**papí* | seed; seed cake | |
+| \**yo* | edible root | |
+| \**wu* | fire | |
+| \**kató* | camp | |
+| \**si* | sun; day | |
+| \**ᵑgí* | the great moon; a month | |
+| \**no* | the small moon | |
+| \**ŋoyó* | star | |
+| \**ŋití* | night | |
+| \**ᵑgóni-* | go, walk | |
+| \**yə-* | come | |
+| \**so-* | spear | |
+| \**téwa-* | bite | |
+| \**kéma-* | see | |
+| \**yáke-* | hear | |
+| \**néᵑgú-* | eat | |
+| \**láyílo-* | drink | |
+| \**típoŋú-* | dig | |
+| \**ᵑgíyəⁿdó-* | sleep | |
+| \**pémá-* | die | |
+| \**néte* | one | |
+| \**lú* | two | |
 
-**Colours.** Three: \**pule* (white, pale, dusty), \**olħ* (black, also "night") and \**rerç* (red, also "fire-coloured").
+**Colours.** Three: \**ⁿduᵐba* (white, pale, dusty), \**ŋití* (black, also "night") and \**míwí* (red, also "fire-coloured").
 
-**Loans.** From [[langfam-031s-1329e|Family 87]], the old neighbour to the north, came \**djarlba* "grazing game", borrowed as *çarlpa* in both branches. From [[langfam-366s-1352e|Family 12]], whose farmers lie along almost half the family's border, came \**dâk* "water", which became *tak*, used of water from a dug well, never from a soak.
+**Loans.** From [[langfam-031s-1329e|Family 87]], the old neighbour to the north, came \**djarlba* "grazing game", borrowed as *ⁿdáluᵐba* in both branches, with its voiced stops turned into prenasalised ones and its cluster broken by a vowel. From [[langfam-366s-1352e|Family 12]], whose farmers lie along almost half the family's border, came \**dâk* "water", which became *ⁿdáka*, its falling tone spread over two syllables, used of water from a dug well, never from a soak.
 
 ### In the daughters
 
 - **Branch 147.1** (about 50,000 speakers, around 4°S 131°E, in thornscrub at about 300 m, hunters and gatherers) keeps all four direction cases and has added a fifth, for "along the bank".
-- **Branch 147.2** (about 32,000, around 4.5°S 131.5°E, in the same country) has turned the bed-head and bed-mouth cases into "north" and "south" for the young, since the main bed of its country runs that way, while the old still reckon by the nearest bed. It has lost the pharyngeal, which became *h*.
+- **Branch 147.2** (about 32,000, around 4.5°S 131.5°E, in the same country) has turned the bed-head and bed-mouth cases into "north" and "south" for the young, since the main bed of its country runs that way, while the old still reckon by the nearest bed. It has turned the prenasalised stops into plain voiced ones, but they still lower the tone after them.

@@ -42,65 +42,68 @@ The ancestor of the family was spoken 9,000 years ago or more in the cloud fores
 |---|---|
 | Spoken | 9,000 years ago or more, around 13°S 29°W |
 | Homeland | cool, very wet cloud forest of tree ferns and moss at about 2,100 m, with páramo on the ridges; hunting deer and cavies, gathering tubers and tree-fern pith |
-| Typology | agglutinative, suffixing; nominative–accusative; subject–object–verb |
+| Typology | agglutinative, suffixing, tonal; nominative–accusative; subject–object–verb |
 | Signature | men's and women's speech, different in sounds, pronouns and a few words |
 | Neighbours then | the ancestors of [[langfam-154s-0279w|Family 76]] on the páramo to the south and east, and of [[langfam-119s-0258w|Family 131]] to the northeast |
 
 ### Sounds
 
-**Consonants.** Fifteen in men's speech. *tz* is /ts/, *dz* /dz/, and *rr* a trilled *r*.
+**Consonants.** Seventeen in men's speech. *ñ* is the *ny* of "canyon", and *ŋ* the *ng* of "sing", which may also begin a syllable.
 
-| | Labial | Alveolar | Velar | Glottal |
-|---|---|---|---|---|
-| Stop | \**p*, \**b* | \**t*, \**d* | \**k* | |
-| Affricate | | \**tz*, \**dz* | | |
-| Fricative | | \**s* | | \**h* |
-| Nasal | \**m* | \**n* | | |
-| Liquid | | \**l*, \**rr* | | |
-| Glide | \**w* | \**y* | | |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | | \**k* | |
+| Voiced stop | \**b* | \**d* | | \**g* | |
+| Voiceless fricative | | \**s* | | | \**h* |
+| Voiced fricative | | \**z* | | | |
+| Nasal | \**m* | \**n* | \**ñ* | \**ŋ* | |
+| Liquid | | \**l*, \**r* | | | |
+| Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five: *a, i, u, o* and *ë*, a short, neutral vowel like the *a* of "about".
+**Vowels.** Four, *a, i, ɨ, u*, each plain or nasal (*ã, ĩ, ɨ̃, ũ*). *ɨ* lies between *i* and *u*. There is no *e* or *o*.
 
-**Syllables and stress.** CV and CVC, with stress on the first syllable.
+**Syllables and tones.** A syllable is a vowel, with or without one consonant before it, and nothing after it. Vowels may stand side by side, each a syllable: \**lɨ̃ũ* "the small moon". Every syllable is high (written *á*) or low (unmarked).
 
-**Two ways of speaking.** In women's speech three men's sounds are replaced: *tz* by *s*, *dz* by *z*, and *rr* by *l*. So the man's \**kurra* "deer" is the woman's \**kula*, and \**tziki* "eye" is \**siki*. Since *tz* is in many endings, almost every sentence shows who is speaking.
+**Running nasals.** Once the nose is open it stays open. Nasality runs forward from a nasal vowel through any vowel, *h*, *w* or *y* that follows, until another consonant stops it. So \**pɨ̃hɨ́* "eye" ended in a nasal vowel in speech, and the place ending \**-ya* was said [-ỹã] in \**ɨ́yá̃-ya* "in the mouth" but plainly in \**ɨtá-ya* "at the tree". Nasality runs forward in much the same way in Malay.
+
+**Two ways of speaking.** In women's speech the men's four voiced sounds are replaced by voiceless ones: *b* by *p*, *d* by *t*, *g* by *k* and *z* by *s*. So the man's \**gúkĩ* "deer" is the woman's \**kúkĩ*, and \**zí̃tũ* "mountain" is \**sí̃tũ*. Women's speech has thirteen consonants to the men's seventeen. Since *z* is in the past ending and *g* in the possessive, almost every sentence shows who is speaking.
 
 ### Grammar
 
-**Nouns** take case endings: none for the subject, \**-të* for the object, \**-rri* (women's \**-li*) for the possessor and \**-ko* for place. There is no gender and no plural, except \**-ma* for people.
+**Nouns** take case endings: none for the subject, \**-rã* for the object, \**-gí* (women's \**-kí*) for the possessor and \**-ya* for place. There is no gender and no plural, except \**-mɨ̃* for people.
 
-**Verbs** take tense, then person: past \**-tzë* (women's \**-së*), future \**-bë*, present none; then \**-n* (I), \**-k* (you), none (he, she), \**-nu* (we), \**-ku* (you all), \**-u* (they). So a man says \**tzëmi-tzë-n* "I saw", and a woman \**sëmi-së-n*.
+**Verbs** take tense, then person: past \**-zɨ́* (women's \**-sɨ́*), future \**-wí*, present none; then \**-nɨ́* (I), \**-pɨ* (you), none (he, she), \**-má̃* (we), \**-tá* (you all), \**-yi* (they). So a man says \**ígĩ-zɨ́-nɨ́* "I saw", and a woman \**íkĩ-sɨ́-nɨ́*.
 
 **Pronouns.** The first person differs entirely, and the second has a form for each sex of the person addressed:
 
 | | Men's speech | Women's speech |
 |---|---|---|
-| I | \**dzo* | \**ena* |
-| we | \**dzonu* | \**enanu* |
-| you (to a man) | \**ku* | \**ku* |
-| you (to a woman) | \**kë* | \**kë* |
-| he, she | \**hi* | \**hi* |
+| I | \**dú* | \**á* |
+| we | \**dúmá̃* | \**ámá̃* |
+| you (to a man) | \**pá̃* | \**pá̃* |
+| you (to a woman) | \**pɨ́̃* | \**pɨ́̃* |
+| he, she | \**ú* | \**ú* |
 
-**Siblings** are named by sex relative to the speaker: \**mirr* (women's \**mil*) is a sibling of one's own sex, \**tëka* one of the other sex.
+**Siblings** are named by sex relative to the speaker: \**gi* (women's \**ki*) is a sibling of one's own sex, \**wú* one of the other sex.
 
-**Order.** Subject, object, verb, with postpositions and the possessor before the noun. Questions end in \**-më*, and statements are often closed by an assertive particle, men's \**rrë*, women's \**lë*.
+**Order.** Subject, object, verb, with postpositions and the possessor before the noun. Questions end in \**-tɨ̃*, and statements are often closed by an assertive particle, men's \**gu*, women's \**ku*.
 
-**Where the split came from.** The women's sounds match the ancestor of Family 76 to the south, which has no *tz*, *dz* or trilled *rr*. Scholars think that men of the family long married women from across the ridge, and that the wives' accent, passed from mother to daughter, hardened into a women's form of the language. Men kept the older sounds. On Earth, the Chukchi of Siberia have a women's speech of the same kind.
+**Where the split came from.** The women's sounds match the ancestor of Family 76 to the south, which has no *b*, *d*, *g* or *z*. Scholars think that men of the family long married women from across the ridge, and that the wives' accent, passed from mother to daughter, hardened into a women's form of the language. Men kept the older sounds. On Earth, the Chukchi of Siberia have a women's speech of the same kind.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Dzo kurra-të tzëmi-tzë-n rrë.* | 1SG.M deer-OBJ see-PST-1SG ASSERT.M | I saw the deer. (A man speaking.) |
-| \**Ena kula-të sëmi-së-n lë.* | 1SG.F deer-OBJ see-PST-1SG ASSERT.F | I saw the deer. (A woman speaking.) |
-| \**Pirra uni-tzë-më?* | rain come-PST-Q | Has the rain come? (A man asking; a woman says \**Pila uni-së-më?*) |
+| \**Dú gúkĩ-rã ígĩ-zɨ́-nɨ́ gu.* | 1SG.M deer-OBJ see-PST-1SG ASSERT.M | I saw the deer. (A man speaking.) |
+| \**Á kúkĩ-rã íkĩ-sɨ́-nɨ́ ku.* | 1SG.F deer-OBJ see-PST-1SG ASSERT.F | I saw the deer. (A woman speaking.) |
+| \**Ũbɨ huru-zɨ́-tɨ̃?* | rain come-PST-Q | Has the rain come? (A man asking; a woman says \**Ũpɨ huru-sɨ́-tɨ̃?*) |
 
 ### Speech and use
 
 - **Children** of both sexes speak women's speech, since they learn from their mothers. Boys switch at initiation, and a boy's first sentence in men's speech, at the end of the ceremony, is his first act as a man.
 - **Quotation.** A speaker who quotes someone of the other sex uses that person's speech. Stories are told in both, and a good storyteller switches cleanly between them.
-- **Greeting.** Men greet each other with \**Rrë!*, women with \**Lë!*, and men and women with the full question \**Ku uni-k-më?* "Are you coming?" (to a woman, \**Kë uni-k-më?*).
-- **Sibling avoidance.** A brother and sister (\**tëka*) do not speak directly once grown; each passes messages through a sibling of their own sex.
+- **Greeting.** Men greet each other with \**Gu!*, women with \**Ku!*, and men and women with the full question \**Pá̃ huru-pɨ-tɨ̃?* "Are you coming?" (to a woman, \**Pɨ́̃ huru-pɨ-tɨ̃?*).
+- **Sibling avoidance.** A brother and sister (\**wú*) do not speak directly once grown; each passes messages through a sibling of their own sex.
 
 ### Vocabulary
 
@@ -108,55 +111,55 @@ The vocabulary is that of foragers in cool cloud forest. It has words for tree f
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ëtza* | person | Women's \**ësa* |
-| \**korrë* | man | Women's \**kolë* |
-| \**mënu* | woman | |
-| \**pidzi* | child | Women's \**pizi* |
-| \**ëmmë* | mother | |
-| \**bodë* | father | |
-| \**mirr* | sibling of one's own sex | Women's \**mil* |
-| \**tëka* | sibling of the other sex | |
-| \**hunë* | spouse | |
-| \**mëpë* | head | |
-| \**tziki* | eye | Women's \**siki* |
-| \**lunë* | ear | |
-| \**ëpa* | mouth | |
-| \**dzëbu* | hand | Women's \**zëbu* |
-| \**urrë* | heart | Women's \**ulë* |
-| \**namë* | blood | |
-| \**hëwë* | breath, soul | |
-| \**pumë* | cloud | |
-| \**dzëru* | fog | Women's \**zëru* |
-| \**pirra* | rain | Women's \**pila* |
-| \**ubi* | water | |
-| \**tzowa* | stream | Women's \**sowa* |
-| \**kërrë* | mountain | Women's \**këlë* |
-| \**tëbë* | stone | |
-| \**dzoko* | tree | Women's \**zoko* |
-| \**pëni* | tree fern | |
-| \**itzi* | sun | Women's \**isi* |
-| \**hamu* | the great moon; a month | |
-| \**lutza* | the small moon | |
-| \**nëwë* | night | |
-| \**kurra* | deer | Women's \**kula* |
-| \**pëkë* | cavy | |
-| \**ohorr* | bear | Women's \**ohol* |
-| \**tzitzi* | bird | Women's \**sisi* |
-| \**hërrë* | fire | Women's \**hëlë* |
-| \**bëka* | house | |
-| \**nunë* | ghost | |
-| \**larro-* | go | Women's \**lalo-* |
-| \**uni-* | come | |
-| \**tzëmi-* | see | Women's \**sëmi-* |
-| \**hëki-* | know | |
-| \**bërra-* | say | Women's \**bëla-* |
-| \**mudzu-* | eat | Women's \**muzu-* |
-| \**tëmo-* | give | |
-| \**pëhu-* | die | |
+| \**tidí* | person | Women's \**tití* |
+| \**ɨ́gá* | man | Women's \**ɨ́ká* |
+| \**ɨyĩ* | woman | |
+| \**wíkɨ́* | child | |
+| \**itu* | mother | |
+| \**úñɨ* | father | |
+| \**gi* | sibling of one's own sex | Women's \**ki* |
+| \**wú* | sibling of the other sex | |
+| \**haɨ́̃* | spouse | |
+| \**rɨ́̃* | head | |
+| \**pɨ̃hɨ́* | eye | |
+| \**ya* | ear | |
+| \**ɨ́yá̃* | mouth | |
+| \**ãi* | hand | |
+| \**híi* | heart | |
+| \**ĩú* | blood | |
+| \**gáŋí* | breath, soul | Women's \**káŋí* |
+| \**á̃tú̃* | cloud | |
+| \**ñídu* | fog | Women's \**ñítu* |
+| \**ũbɨ* | rain | Women's \**ũpɨ* |
+| \**bɨ́a* | water | Women's \**pɨ́a* |
+| \**yu* | stream | |
+| \**zí̃tũ* | mountain | Women's \**sí̃tũ* |
+| \**ná̃sá* | stone | |
+| \**ɨtá* | tree | |
+| \**ɨ́í* | tree fern | |
+| \**nɨ́̃i* | sun | |
+| \**isɨ* | the great moon; a month | |
+| \**lɨ̃ũ* | the small moon | |
+| \**sú̃zí* | night | Women's \**sú̃sí* |
+| \**gúkĩ* | deer | Women's \**kúkĩ* |
+| \**ábi* | cavy | Women's \**ápi* |
+| \**mí̃ɨ* | bear | |
+| \**nɨá* | bird | |
+| \**piwí* | fire | |
+| \**biñuĩ* | house | Women's \**piñuĩ* |
+| \**zugɨ* | ghost | Women's \**sukɨ* |
+| \**yɨku-* | go | |
+| \**huru-* | come | |
+| \**ígĩ-* | see | Women's \**íkĩ-* |
+| \**hiya-* | know | |
+| \**húu-* | say | |
+| \**zɨ́ñí-* | eat | Women's \**sɨ́ñí-* |
+| \**ítã-* | give | |
+| \**síɨ́-* | die | |
 
-**Loans.** All loans are in the daughters. Branch 138.1 took *porrë* "field" from Proto-1.2 \**forð* of [[langfam-461n-0234e|Family 1]] (Family 1 \**pʰord*). The loan was fitted into both speeches at once: women say *polë*.
+**Loans.** All loans are in the daughters. Branch 138.1 took *púruzu* "field" from Proto-1.2 \**forð* of [[langfam-461n-0234e|Family 1]] (Family 1 \**pʰord*), with *p* for *f*, *z* for *ð* and a vowel after each consonant. The loan was fitted into both speeches at once: women say *púrusu*.
 
 ### In the daughters
 
 - **Branch 138.1** (about 90,000 speakers, in cloud forest and páramo around 14°S 28°W, at about 2,100 m) keeps both speeches. Its women's speech has also lost the *h*, so the differences have grown.
-- **Branch 138.2** (about 48,000, in cloud forest around 13°S 28°W, at about 2,100 m) has nearly lost the split in sounds: younger men now use *s* and *l* like women, and only the pronouns *dzo* and *ena* remain apart.
+- **Branch 138.2** (about 48,000, in cloud forest around 13°S 28°W, at about 2,100 m) has nearly lost the split in sounds: younger men now use *p, t, k* and *s* like women, and only the pronouns *dú* and *á* remain apart.

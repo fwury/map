@@ -48,39 +48,44 @@ Family 53 is the old language of a large, wet island, and one of the deepest fam
 |---|---|
 | Spoken | 9,000 years ago or more, around 14°S 168°W |
 | Homeland | tropical rainforest on a large island, from the coast to about 500 m; foraging in the forest and on the reef, with a few tended palms |
-| Typology | agglutinative and head-marking; ergative; verb–subject–object |
+| Typology | agglutinative and head-marking; ergative; verb–subject–object; pitch accent |
 | Signature | about thirty possessive classifiers, each of which says what the owner may do with the thing |
 | Neighbours then | the ancestors of [[langfam-121s-1688w|Family 81]] in the island's highlands; no other family is known on the island |
 
 ### Sounds
 
-**Consonants.** Fifteen. The two fricatives *ƀ* (/β/) and *ǥ* (/ɣ/) are written with barred letters, as in the island's first mission grammars.
+**Consonants.** Twelve, a small set with some surprising gaps: there is no *p*, no *l*, no *h* and no *ng* sound. In the place of *p* stands \**ɸ*, an *f* made with both lips and no teeth, as if blowing out a candle. It probably comes from an older *p*, as the *f* of Japanese *Fuji* does.
 
-| | Labial | Alveolar | Velar | Glottal |
+| | Labial | Alveolar | Palatal | Velar |
 |---|---|---|---|---|
-| Stop | \**p* | \**t* | \**k* | \**ʔ* |
-| Fricative | \**ƀ* | \**s* | \**ǥ* | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | |
-| Liquid | | \**l*, \**r* | | |
-| Glide | \**w* | \**y* | | |
+| Voiceless stop | | \**t* | | \**k* |
+| Voiced stop | \**b* | \**d* | | \**g* |
+| Fricative | \**ɸ* | \**s* | | |
+| Nasal | \**m* | \**n* | | |
+| Liquid | | \**r* | | |
+| Glide | \**w* | | \**y* | |
 
-**Vowels.** Five, *a e i o u*, each short or long; long vowels are written double (\**raatu* "blood"). There are no voiced stops.
+Between vowels \**ɸ* was voiced, close to a Spanish *b*: \**yəɸə́k* "earth" was said [yəβə́k]. At the end of a root, \**b d g* lost their voice before a suffix beginning with \**k*, \**s* or \**ɸ*: \**sabíg* "dream", but \**sabíg-ɸo* "my dream", said [sabíkɸo].
 
-**Syllables and stress.** Syllables are open: CV, CVV or V. Stress falls on the first long vowel of the word, or, if there is none, on the second-to-last syllable.
+**Vowels.** Six, *a e ə i o u*, each short or long. *ə* is the weak vowel at the start of *about*, but here it can be long and can carry the accent. Length is written *ː*.
+
+**Syllables** begin with one consonant or none, and may end in any consonant but \**w* and \**y*. Two consonants can meet inside a word, and the same one may be doubled: \**rábbo* "pig", \**ɸəbbí-* "drink". Where two vowels meet at a prefix, a light *y* joins them, so \**sa-ewá* "she ate it" was said [sayewá].
+
+**Accent.** One syllable in each word is said on a high pitch, marked *á*. Its place cannot be guessed: \**kesá-* is "plant", accented at the end, and \**kíru-* "owe" at the beginning. In one-syllable roots it is not marked, and it stays on the root when endings are added. Prefixes and suffixes have no accent of their own, with one exception. When a thing passes from one owner to another, the pitch leaves the classifier and moves to the possessor suffix: \**íne-sa* is "his or hers, to give on", but \**ine-sá* is "*his* or *hers* now". The accent is thus heard as part of the act of giving (see *Classifiers as contracts*).
 
 ### Nouns
 
 Nouns have no case. Who did what to whom is marked on the verb (see *Verbs*), so a noun looks the same as agent, object or subject.
 
-**Inalienable nouns** (body parts and kin) take a possessor suffix directly: \**pasa-ŋa* "my head", \**ŋana-ni* "his or her mother".
+**Inalienable nouns** (body parts and kin) take a possessor suffix directly: \**gəm-ɸo* "my head", \**wəːn-sa* "his or her mother".
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**-ŋa* | \**-ta* (you and I), \**-ŋari* (we, not you) |
-| 2nd | \**-ku* | \**-kuri* |
-| 3rd | \**-ni* | \**-ri* |
+| 1st | \**-ɸo* | \**-siːm* (you and I), \**-ɸode* (we, not you) |
+| 2nd | \**-kiː* | \**-kiːde* |
+| 3rd | \**-sa* | \**-de* |
 
-**Everything else** is possessed through a classifier: a small noun, placed before the thing, that carries the possessor suffix. The classifier says what kind of claim the owner has. The same pig can be \**ruŋo-ŋa ƀoʔu* "my pig (to eat)", \**saaŋi-ŋa ƀoʔu* "my pig (that I raise)" or \**teki-ŋa ƀoʔu* "my pig (that I must give on)".
+**Everything else** is possessed through a classifier: a small noun, placed before the thing, that carries the possessor suffix. The classifier says what kind of claim the owner has. The same pig can be \**yániː-ɸo rábbo* "my pig (to eat)", \**yéːrmot-ɸo rábbo* "my pig (that I raise)" or \**íne-ɸo rábbo* "my pig (that I must give on)".
 
 ### Possessive classifiers
 
@@ -88,79 +93,79 @@ Scholars reconstruct about thirty classifiers for the proto-language; the larges
 
 | Classifier | The owner may... | From |
 |---|---|---|
-| \**ruŋo-* | eat it | |
-| \**suuƀa-* | drink it | \**suuƀa-* drink |
-| \**ŋaha-* | chew it (bark, nuts) | |
-| \**piri-* | wash in it | \**piri* fresh water |
-| \**lii-* | wear it | |
-| \**tooƀi-* | wear it as an ornament, and be buried with it | |
-| \**ʔoli-* | work with it in the hand | |
-| \**reka-* | kill with it | \**reka* spear |
-| \**huyu-* | ride in it | \**huyu* canoe |
-| \**ƀaku-* | sit or sleep on it | |
-| \**rooʔi-* | live in it | \**rooʔi* house |
-| \**yari-* | plant it, and harvest what grows | \**yari-* plant |
-| \**uupa-* | harvest from it (a wild tree one has marked) | \**uupa* tree |
-| \**saaŋi-* | raise and feed it | |
-| \**himo-* | hunt it (prey one has tracked) | \**himo-* hunt |
-| \**tika-* | keep it (one's own catch) | |
-| \**nau-* | keep it (a share of another's catch) | |
-| \**teki-* | hold it until it is given on | \**teki-* give |
-| \**hoki-* | use it, but give it back | \**hoki-* lend |
-| \**ƀuuma-* | carry it for someone else | \**ƀuuma-* carry |
-| \**uƀi-* | keep it if no one claims it (a found thing) | |
-| \**moyi-* | owe it | |
-| \**lewo-* | sing it (an owned song) | \**lewo* song |
-| \**aŋa-* | bear it (a name) | \**aŋa* name |
-| \**yaku-* | suffer it (a wound, an illness) | |
-| \**ʔuku-* | be haunted by it (a ghost) | \**ʔuku* ghost |
-| \**ǥuuya-* | have dreamed it | \**ǥuuya* dream |
-| \**mooyi-* | be buried in it (one's burial ground) | \**mooyi* earth |
-| \**kusu-* | keep it hidden (a sacred object) | |
+| \**yániː-* | eat it | |
+| \**ɸəbbí-* | drink it | \**ɸəbbí-* drink |
+| \**wə́ye-* | chew it (bark, nuts) | |
+| \**tadá-* | wash in it | \**tadá* fresh water |
+| \**ráyaːnɸa-* | wear it | |
+| \**duːɸ-* | wear it as an ornament, and be buried with it | |
+| \**ɸéwaːkən-* | work with it in the hand | |
+| \**sot-* | kill with it | \**sot* spear |
+| \**seː-* | ride in it | \**seː* canoe |
+| \**táyid-* | sit or sleep on it | |
+| \**gitrúb-* | live in it | \**gitrúb* house |
+| \**kesá-* | plant it, and harvest what grows | \**kesá-* plant |
+| \**dəb-* | harvest from it (a wild tree one has marked) | \**dəb* tree |
+| \**yéːrmot-* | raise and feed it | |
+| \**rimrúː-* | hunt it (prey one has tracked) | \**rimrúː-* hunt |
+| \**dáyu-* | keep it (one's own catch) | |
+| \**yərnúːn-* | keep it (a share of another's catch) | |
+| \**íne-* | hold it until it is given on | \**íne-* give |
+| \**démməɸ-* | use it, but give it back | \**démməɸ-* lend |
+| \**ə́dɸiːr-* | carry it for someone else | \**ə́dɸiːr-* carry |
+| \**ɸíwiː-* | keep it if no one claims it (a found thing) | |
+| \**kíru-* | owe it | |
+| \**kəyáː-* | sing it (an owned song) | \**kəyáː* song |
+| \**wáreː-* | bear it (a name) | \**wáreː* name |
+| \**ɸówat-* | suffer it (a wound, an illness) | |
+| \**ríːret-* | be haunted by it (a ghost) | \**ríːret* ghost |
+| \**sabíg-* | have dreamed it | \**sabíg* dream |
+| \**yəɸə́k-* | be buried in it (one's burial ground) | \**yəɸə́k* earth |
+| \**ɸísyeda-* | keep it hidden (a sacred object) | |
 
-**Classifiers as contracts.** The family's signature is that the classifier is a statement of rights. Eating a pig called \**saaŋi-* (raised) without a feast is theft from the household that fed it. A canoe called \**hoki-ŋa* (mine on loan) cannot be lent on. To give or sell a thing, one "re-classes" it: the giver says the new classifier aloud with the new owner's suffix, \**teki-ni*, \**ruŋo-ni*, and the change is witnessed. Quarrels in the daughter languages are still often argued as quarrels over a classifier: "it was never your *saaŋi*, it was your *nau*". The classifiers for ghosts, dreams and illness show that the same frame covers things nobody wants: a ghost that haunts a person is that person's in the way a canoe is, and passes to the heirs.
+**Classifiers as contracts.** The family's signature is that the classifier is a statement of rights. Eating a pig called \**yéːrmot-* (raised) without a feast is theft from the household that fed it. A canoe called \**démməɸ-ɸo* (mine on loan) cannot be lent on. To give or sell a thing, one "re-classes" it: the giver says the new classifier aloud with the high pitch on the new owner's suffix, \**ine-sá*, \**yaniː-sá*, and the change is witnessed. Quarrels in the daughter languages are still often argued as quarrels over a classifier: "it was never your *yéːrmot*, it was your *yərnúːn*". The classifiers for ghosts, dreams and illness show that the same frame covers things nobody wants: a ghost that haunts a person is that person's in the way a canoe is, and passes to the heirs.
 
 ### Verbs
 
-The verb carries the persons. An **ergative** prefix marks the doer of a transitive act, and an **absolutive** suffix marks the subject of an intransitive verb or the object of a transitive one. (An ergative language treats "the man" in "the man slept" like "the pig" in "the man killed the pig", not like "the man" who killed.) The ergative prefixes are the same as the possessor suffixes, used in front: \**ŋa-*, \**ku-*, \**ni-*, \**ta-*, \**ŋari-*, \**kuri-*, \**ri-*.
+The verb carries the persons. An **ergative** prefix marks the doer of a transitive act, and an **absolutive** suffix marks the subject of an intransitive verb or the object of a transitive one. (An ergative language treats "the man" in "the man slept" like "the pig" in "the man killed the pig", not like "the man" who killed.) The ergative prefixes are the same as the possessor suffixes, used in front: \**ɸo-*, \**kiː-*, \**sa-*, \**siːm-*, \**ɸode-*, \**kiːde-*, \**de-*.
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**-no* | \**-te* (you and I), \**-nori* (we, not you) |
-| 2nd | \**-ƀe* | \**-ƀeri* |
-| 3rd | none | \**-ye* |
+| 1st | \**-nəː* | \**-yo* (you and I), \**-nəːde* (we, not you) |
+| 2nd | \**-wəː* | \**-wəːde* |
+| 3rd | none | \**-nek* |
 
-An aspect particle comes before the verb: \**ma* (done), \**ʔe* (going on), \**su* (intended or coming). A verb with no particle states a habit or a general truth.
+An aspect particle comes before the verb: \**er* (done), \**oː* (going on), \**as* (intended or coming). A verb with no particle states a habit or a general truth.
 
 ### Pronouns
 
-Free pronouns are used only for emphasis: \**ŋoli* (I), \**kuse* (you), \**ihe* (he, she, it), \**tame* (we, you and I), \**ŋoliri* (we, not you), \**kuseri* (you all), \**ihere* (they).
+Free pronouns are used only for emphasis: \**ɸóyi* (I), \**kíːyi* (you), \**sáyi* (he, she, it), \**síːmyi* (we, you and I), \**ɸóyide* (we, not you), \**kíːyide* (you all), \**sáyide* (they).
 
 ### Word order
 
-Verb, agent, object: \**Ma ni-kiro merekii ruŋo-ni ƀoʔu* "the woman ate her pig". Possessed things follow their classifier, adjectives follow nouns, and there are prepositions. A question adds \**ʔe* at the end of the sentence and a rise in pitch.
+Verb, agent, object: \**Er sa-ewá yaːgmeːyám yániː-sa rábbo* "the woman ate her pig". Possessed things follow their classifier, adjectives follow nouns, and there are prepositions. A question adds \**oː* at the end of the sentence and a rise in pitch.
 
-**Space** is reckoned on the island: \**haya* (toward the mountains), \**ʔolu* (toward the sea), \**ƀeʔi* (toward the wind, the windward coast) and \**saru* (toward the lee). Left and right are used only for the body.
+**Space** is reckoned on the island: \**rəgə́* (toward the mountains), \**sékuɸ* (toward the sea), \**wíɸor* (toward the wind, the windward coast) and \**eːr* (toward the lee). Left and right are used only for the body.
 
-**Kinship** is of the Iroquois type: the father's brother is a "father" (\**taʔi*), the mother's sister a "mother" (\**ŋana*), and their children are siblings (\**ƀoo*), while the children of the mother's brother (\**reyu*) and the father's sister (\**ʔamo*) are cousins (\**liwa*), whom one may marry.
+**Kinship** is of the Iroquois type: the father's brother is a "father" (\**semé*), the mother's sister a "mother" (\**wəːn*), and their children are siblings (\**dasráɸtar*), while the children of the mother's brother (\**gaː*) and the father's sister (\**su*) are cousins (\**wína*), whom one may marry.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ma ni-kiro merekii ruŋo-ni ƀoʔu.* | PFV 3SG.ERG-eat woman EAT-3SG pig | The woman ate her pig (one she had the right to eat). |
-| \**Ma ni-kiro merekii saaŋi-ni ƀoʔu.* | PFV 3SG.ERG-eat woman RAISE-3SG pig | The woman ate the pig she was raising (without a feast: a scandal). |
-| \**ʔE wu-no haya.* | PROG go-1SG.ABS mountainward | I am going inland. |
-| \**Ma ni-tule-no ʔuku-ŋa.* | PFV 3SG.ERG-hear-1SG.ABS GHOST-1SG | My ghost heard me (the ghost that haunts me). |
-| \**Su ta-yari yari-ta suǥe.* | FUT 1INCL.ERG-plant PLANT-1INCL palm | We (you and I) will plant our palm. |
-| \**Ma ŋa-teki-ƀe teki-ku huyu.* | PFV 1SG.ERG-give-2SG.ABS GIVE-2SG canoe | I gave you the canoe (to give on in your turn). |
+| \**Er sa-ewá yaːgmeːyám yániː-sa rábbo.* | PFV 3SG.ERG-eat woman EAT-3SG pig | The woman ate her pig (one she had the right to eat). |
+| \**Er sa-ewá yaːgmeːyám yéːrmot-sa rábbo.* | PFV 3SG.ERG-eat woman RAISE-3SG pig | The woman ate the pig she was raising (without a feast: a scandal). |
+| \**Oː migə́m-nəː rəgə́.* | PROG go-1SG.ABS mountainward | I am going inland. |
+| \**Er sa-siːrə́-nəː ríːret-ɸo.* | PFV 3SG.ERG-hear-1SG.ABS GHOST-1SG | My ghost heard me (the ghost that haunts me). |
+| \**As siːm-kesá kesá-siːm móːniːg.* | FUT 1INCL.ERG-plant PLANT-1INCL palm | We (you and I) will plant our palm. |
+| \**Er ɸo-íne-wəː íne-kiː seː.* | PFV 1SG.ERG-give-2SG.ABS GIVE-2SG canoe | I gave you the canoe (to give on in your turn). |
 
 ### Speech and use
 
 - **Saying the classifier.** In giving, lending and inheriting, the classifier must be spoken aloud before witnesses. A gift handed over in silence is, in law, only a loan.
-- **Asking.** One does not ask for a thing; one asks for a classifier. "May it be my *hoki*?" (may I borrow it?) is polite; "may it be my *ruŋo*?" asks to eat it, and is said only between close kin.
-- **Not naming one's own ghost.** A person speaks of their own haunting ghost only with the classifier and no noun: \**ʔuku-ŋa* "my haunting", never the dead person's name.
-- **Greeting.** On meeting, people ask where the other is going, using the island directions: \**Wu-ƀe haya ʔe?* "Going inland?", and the answer is a direction, never a reason.
+- **Asking.** One does not ask for a thing; one asks for a classifier. "May it be my *démməɸ*?" (may I borrow it?) is polite; "may it be my *yániː*?" asks to eat it, and is said only between close kin.
+- **Not naming one's own ghost.** A person speaks of their own haunting ghost only with the classifier and no noun: \**ríːret-ɸo* "my haunting", never the dead person's name.
+- **Greeting.** On meeting, people ask where the other is going, using the island directions: \**Migə́m-wəː rəgə́ oː?* "Going inland?", and the answer is a direction, never a reason.
 
 ### Vocabulary
 
@@ -168,94 +173,94 @@ The words are those of a forest and reef people on a warm, wet island: palms, li
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**haayaa* | person | |
-| \**tekiǥu* | man | |
-| \**merekii* | woman | |
-| \**yonu* | child | |
-| \**wini* | spouse | |
-| \**ŋana* | mother; mother's sister | |
-| \**taʔi* | father; father's brother | |
-| \**reyu* | mother's brother | |
-| \**ʔamo* | father's sister | |
-| \**ƀoo* | sibling; parallel cousin | |
-| \**liwa* | cross cousin; possible spouse | |
-| \**ʔaapu* | grandparent | |
-| \**pasa* | head | |
-| \**maaʔi* | eye | |
-| \**tule* | ear | Also "hear" |
-| \**hamo* | mouth | |
-| \**ǥeewa* | hand and arm; five | |
-| \**pitoo* | foot and leg | |
-| \**yuuka* | bone | |
-| \**raatu* | blood; red | |
-| \**nuulu* | belly; the seat of feeling | |
-| \**loopuu* | skin | |
-| \**uupa* | tree | |
-| \**laapaa* | leaf; green and yellow | |
-| \**suǥe* | palm | |
-| \**wuu* | fruit | |
-| \**rayusi* | liana | |
-| \**piri* | fresh water | |
-| \**ʔolu* | sea; seaward | |
-| \**ƀosoo* | reef | |
-| \**hayu* | wave | |
-| \**yuuya* | rain | |
-| \**ʔanuunu* | stream | |
-| \**haya* | mountain; inland | |
-| \**yawo* | stone | |
-| \**mooyi* | earth; burial ground | |
-| \**hii* | fire | |
-| \**ǥiiwaa* | sun | |
-| \**Saƀii* | the great moon; a month | |
-| \**Ƀiti* | the small moon | Its strong tides open the reef flats |
-| \**piyo* | star | |
-| \**ŋoo* | night | |
-| \**ŋoʔo* | dark, black, blue | |
-| \**ƀeelo* | light, white | |
-| \**aapii* | day | |
-| \**ƀeʔi* | trade wind; windward | |
-| \**saru* | lee | |
-| \**ƀoʔu* | pig | |
-| \**ʔoʔi* | fruit bat | |
-| \**wihuya* | bird | |
-| \**tumuǥa* | forest fowl | |
-| \**yuusiya* | snake | |
-| \**kawe* | fish | |
-| \**ʔuuyo* | crab | |
-| \**huyu* | canoe | |
-| \**reka* | spear | |
-| \**puusi* | net | |
-| \**rooʔi* | house | |
-| \**yarii* | garden patch | |
-| \**lewo* | song; sing | |
-| \**aŋa* | name | |
-| \**ʔuku* | ghost | |
-| \**ǥuuya* | dream | |
-| \**wu-* | go | |
-| \**ŋo-* | come | |
-| \**kiƀu-* | see | |
-| \**ʔiwii-* | know | |
-| \**rawi-* | say | |
-| \**kiro-* | eat | |
-| \**suuƀa-* | drink | |
-| \**teki-* | give | |
-| \**pusuu-* | take | |
-| \**hoki-* | lend | |
-| \**ƀuuma-* | carry | |
-| \**yari-* | plant | |
-| \**himo-* | hunt | |
-| \**kaŋa-* | dig | |
-| \**ƀiƀo-* | climb | |
-| \**lohi-* | die | |
-| \**puuni-* | live | |
-| \**ŋooyi-* | sleep | From \**ŋoo* night |
-| \**sii, ǥuro, pewi, yanu, ǥeewa* | one, two, three, four, five | Five is "hand"; ten is \**ǥeewa ǥuro* "two hands" |
+| \**ɸáda* | person | |
+| \**mómodeb* | man | |
+| \**yaːgmeːyám* | woman | |
+| \**maɸ* | child | |
+| \**misón* | spouse | |
+| \**wəːn* | mother; mother's sister | |
+| \**semé* | father; father's brother | |
+| \**gaː* | mother's brother | |
+| \**su* | father's sister | |
+| \**dasráɸtar* | sibling; parallel cousin | |
+| \**wína* | cross cousin; possible spouse | |
+| \**dug* | grandparent | |
+| \**gəm* | head | |
+| \**eɸád* | eye | |
+| \**siːrə́* | ear | Also "hear" |
+| \**kib* | mouth | |
+| \**mən* | hand and arm; five | |
+| \**yatí* | foot and leg | |
+| \**ag* | bone | |
+| \**yíkdoyuː* | blood; red | |
+| \**eːní* | belly; the seat of feeling | |
+| \**kan* | skin | |
+| \**dəb* | tree | |
+| \**soːd* | leaf; green and yellow | |
+| \**móːniːg* | palm | |
+| \**bun* | fruit | |
+| \**yomə́ːn* | liana | |
+| \**tadá* | fresh water | |
+| \**sékuɸ* | sea; seaward | |
+| \**bodə́ːn* | reef | |
+| \**tóːraːd* | wave | |
+| \**ímki* | rain | |
+| \**doːɸ* | stream | |
+| \**rəgə́* | mountain; inland | |
+| \**déːgrəme* | stone | |
+| \**yəɸə́k* | earth; burial ground | |
+| \**diːyú* | fire | |
+| \**gáːnaː* | sun | |
+| \**Diɸ* | the great moon; a month | |
+| \**ɸadíɸ* | the small moon | Its strong tides open the reef flats |
+| \**ərí* | star | |
+| \**kəːkrú* | night | |
+| \**aːnkaɸíː* | dark, black, blue | |
+| \**kaɸsokə́ː* | light, white | |
+| \**wiyúk* | day | |
+| \**wíɸor* | trade wind; windward | |
+| \**eːr* | lee | |
+| \**rábbo* | pig | |
+| \**ayá* | fruit bat | |
+| \**ob* | bird | |
+| \**yik* | forest fowl | |
+| \**déːnkoɸ* | snake | |
+| \**miːɸídan* | fish | |
+| \**rirə́ː* | crab | |
+| \**seː* | canoe | |
+| \**sot* | spear | |
+| \**ɸiːktə́b* | net | |
+| \**gitrúb* | house | |
+| \**kesáː* | garden patch | |
+| \**kəyáː* | song; sing | |
+| \**wáreː* | name | |
+| \**ríːret* | ghost | |
+| \**sabíg* | dream | |
+| \**migə́m-* | go | |
+| \**sakɸí-* | come | |
+| \**wóːdwud-* | see | |
+| \**teɸ-* | know | |
+| \**búːbar-* | say | |
+| \**ewá-* | eat | |
+| \**ɸəbbí-* | drink | |
+| \**íne-* | give | |
+| \**yəmsóːb-* | take | |
+| \**démməɸ-* | lend | |
+| \**ə́dɸiːr-* | carry | |
+| \**kesá-* | plant | |
+| \**rimrúː-* | hunt | |
+| \**maːɸə́ːb-* | dig | |
+| \**məsgí-* | climb | |
+| \**yədsá-* | die | |
+| \**masís-* | live | |
+| \**ɸadíɸe-* | sleep | From \**kəːkrú* night |
+| \**kíːdəːm, mur, suːmiːmó, yásuːm, mən* | one, two, three, four, five | Five is "hand"; ten is \**mən mur* "two hands" |
 
-**Loans.** Nothing in the proto can be shown to be borrowed; Family 81's ancestor sat above it, and its words are hard to tell from native ones. The daughters borrowed later from the seafarers who reached the coast. Branch 53.1 took the outrigger canoe *saƀo* from [[langfam-082s-1375w|Family 38]] \**safo*, and kept the old \**huyu* for the dugout, which still has its own classifier; it also took *noto* (coconut palm) from \**nodo*, with *t* for a *d* it lacked. Branch 53.4, the farmers, took *koolu* (yam, tuber) from [[langfam-366s-1352e|Family 12]] \**kôḷ*, and *seŋe* (pig of the farmers' breed) from \**ṣə́ŋ*.
+**Loans.** Nothing in the proto can be shown to be borrowed; Family 81's ancestor sat above it, and its words are hard to tell from native ones. The daughters borrowed later from the seafarers who reached the coast. Branch 53.1 took the outrigger canoe *saɸo* from [[langfam-082s-1375w|Family 38]] \**safo*, and kept the old \**seː* for the dugout, which still has its own classifier; it also took *nodo* (coconut palm) from \**nodo*, with no change. Branch 53.4, the farmers, took *koːru* (yam, tuber) from [[langfam-366s-1352e|Family 12]] \**kôḷ*, with *r* for the *l* it lacked, and *sə́n* (pig of the farmers' breed) from \**ṣə́ŋ*, with *n* for the missing *ng* sound.
 
 ### In the daughters
 
 - **Branch 53.1** (about 1.1 million, around 14°S 166°W, on the coast, all foragers and fishers) has the largest system, thirty-six classifiers, with new ones for the outrigger canoe, for a seat in someone else's canoe, and for a turn at a reef fishing place.
-- **Branch 53.2** (about 562,000, around 14°S 169°W, in the wettest forest, a fifth of them farmers) merged *ƀ* and *w*, and shortened all long vowels, so that \**raatu* is *ratu*. Its farmers made \**yari-* (planted) the commonest classifier and split it into "planted by me" and "planted by my mother's line".
-- **Branch 53.3** (about 529,000, around 13°S 168°W, inland at about 500 m, with a little herding) is the only branch away from the sea. It lost \**huyu-* and \**tika-* as classifiers, and \**ʔolu* (sea) now means only "downhill".
+- **Branch 53.2** (about 562,000, around 14°S 169°W, in the wettest forest, a fifth of them farmers) turned *ɸ* between vowels into *w*, and shortened all long vowels, so that \**yíkdoyuː* "blood" is *yikdoyu* and \**yəɸə́k* "earth" is *yəwə́k*. Its farmers made \**kesá-* (planted) the commonest classifier and split it into "planted by me" and "planted by my mother's line".
+- **Branch 53.3** (about 529,000, around 13°S 168°W, inland at about 500 m, with a little herding) is the only branch away from the sea. It lost \**seː-* and \**dáyu-* as classifiers, and \**sékuɸ* (sea) now means only "downhill".
 - **Branch 53.4** (about 131,000, around 13°S 171°W, all farmers) reduced the classifiers to nine and began to use them as plain noun classes, without the old rights: a sign, its speakers' elders say, that "nobody argues over anything any more".

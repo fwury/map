@@ -44,7 +44,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the páramo of 
 | Spoken | 9,000 years ago or more, around 15°S 28°W |
 | Homeland | páramo grassland and bog at about 2,900 m, cold (about 4 °C) and wet all year, with cloud forest in the valleys below; foraging and hunting of deer and cavies, and gathering of wild tubers |
 | Typology | agglutinative, suffixing; marked nominative, shown only by tone; verb–subject–object |
-| Signature | the debt aspect: every verb of giving, helping or working says whether it opens a debt, repays one, or is free |
+| Signature | the frustrative: verb suffixes, in three degrees, that say an act was begun, done, or done again and again, and all in vain |
 | Neighbours then | the ancestors of [[langfam-165s-0224w|Family 54]] to the east, [[langfam-132s-0288w|Family 138]] to the north, [[langfam-143s-0261w|Family 113]] on the higher ranges, and [[langfam-166s-0278w|Family 150]] and [[langfam-181s-0274w|Family 107]] to the south |
 
 ### Sounds
@@ -86,16 +86,16 @@ The verb comes first and carries suffixes in a fixed order:
 | Slot | Forms |
 |---|---|
 | Root | |
-| Debt | \**-kú* (opens a debt), \**-ret* (repays a debt), \**-sa* (free, no debt) |
+| In vain | none (no comment), \**-tú* (begun, not finished), \**-wes* (done, to no use), \**-weswés* (done over and over, to no use) |
 | Aspect | none (ongoing), \**-po* (completed), \**-ló* (future) |
 | Subject person | \**-m* (1st), \**-ç* (2nd), none (3rd); plural \**-yi* |
 
-**The debt aspect.** About forty verbs, those of giving, feeding, carrying for someone, helping, building and teaching, must take one of the three debt suffixes:
-- \**-kú* says that the act **opens a debt**: the receiver now owes the doer;
-- \**-ret* says that it **repays** an earlier debt and closes it;
-- \**-sa* says that it is **free**, and no debt follows.
+**The frustrative.** Any verb may take one of three suffixes that say an act did not bring what it was done for:
+- \**-tú* says that the act was **begun but not finished**: \**kére-tú* "start to build, and give up". It takes no completed ending, since nothing was completed;
+- \**-wes* says that the act was **done, but to no use**: \**káli-wes-po* "hunted, and got nothing". The act itself is not in doubt, only its result;
+- \**-weswés*, the same suffix doubled, says that it was done **over and over, and never to any use**.
 
-Free acts were allowed only within one hearth, towards small children and towards the dead. The suffix \**-kú* comes from \**kúmi*, the knotted cord on which every household kept its debts; \**-ret* (?) from \**réte-* "untie". Foragers who share game and labour need to remember who owes whom, and these people made the memory grammatical. Later scholars compare it with the reciprocal labour of Earth's Andes.
+The verb without a suffix does not promise that things went well, but a listener takes it so, and a speaker who leaves out a \**-wes* that was due is felt to have misled them. With the future \**-ló*, the suffix is a warning: \**Wále-wes-ló-ç* "you will go for nothing". The suffix \**-wes* comes from \**wéso*, tinder too damp to catch, the commonest failure of a country of fog and sleet; the source of \**-tú* is not known. On Earth, Tohono O'odham, a language of the North American desert, has a small word that marks plans and acts that came to nothing, and many languages of Amazonia have suffixes for it.
 
 ### Pronouns
 
@@ -115,18 +115,18 @@ Verb, subject, object. Since the subject is marked by tone, the object may come 
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Táre-kú-po tekú pónte ħáma-ri.* | give-OPEN-CMPL man.SUBJ meat woman-to | The man gave meat to the woman (and she owes him). |
-| \**Táre-ret-po ħámá pónte teku-ri.* | give-REPAY-CMPL woman.SUBJ meat man-to | The woman gave meat back to the man (and her debt is closed). |
-| \**Yómi-sa-po-m náso.* | feed-FREE-CMPL-1 child | I fed the child (freely). |
-| \**Lúso-kú-ló-ç ne-wa?* | help-OPEN-FUT-2 1SG-Q | Will you help me (and I will owe you)? |
+| \**Káli-wes-po tekú ráfu.* | hunt-VAIN-CMPL man.SUBJ deer | The man hunted deer, and got none. |
+| \**Táre-wes-po ħámá pónte náso-ri.* | give-VAIN-CMPL woman.SUBJ meat child-to | The woman gave the child meat (but it was not eaten). |
+| \**Kére-tú tekú fóyo.* | build-UNFINISHED man.SUBJ house | The man began a house and never finished it. |
+| \**Lúso-weswés-m ya.* | help-VAIN.AGAIN-1 3SG | I help them again and again, and it does no good. |
 
 ### Speech and use
 
-- **There is no word for "thanks".** One says \**Né kúmi-fo ħu-ni* (I.SUBJ cord-in 2SG-of) "I am in your cord", that is, "I owe you". Answering \**Réte-ló-m* "I will untie it" promises repayment.
-- **The insult of the free gift.** Using \**-sa* to someone outside the hearth treats them as a child or a ghost, who cannot repay. A proud hunter refuses meat offered with \**-sa*.
-- **Refusing a debt.** The polite way to refuse a gift is to call it a repayment: if the giver says \**-kú*, the receiver answers with the same verb in \**-ret*, claiming that the giver already owed them.
-- **Settling day.** At every full great moon, households met and counted their cords knot by knot. Debts could be passed on, so that a knot owed to one family could be paid to another.
-- **Greeting.** Travellers greet with \**Fíne-kú-ç-wa?* "Are you carrying for someone?", meaning "are you on an errand of debt?". "No" means a visit.
+- **Telling the hunt.** Hunters coming home are met with one word, \**Káli-po-ç-wa?* "Did you hunt?", and the answer is given in the verb alone. \**Káli-po-m* means there is meat to carry. \**Káli-wes-po-m* means there is none, and nobody asks further that night.
+- **Sharing the blame.** It is kind to put another person's failure in the \**-tú* form, "you began it", which leaves room to go on. To use \**-wes* of someone else's work is to pass judgement on it, and only elders do so. \**-weswés* is said of others only in a quarrel.
+- **The visit in vain.** A traveller who finds a hearth empty leaves a tuft of damp moss tied to the door post, called \**wéso* like the bad tinder. It says \**Píla-wes-po-m*, "I came, for nothing", and those who live there owe the next visit.
+- **Laments.** Songs for the dead are built on the suffix: "I warmed you in vain, I fed you in vain". They go through the care given in the last illness, one verb to a line, each ending in \**-wes*.
+- **Refusing an offer.** The polite refusal is to say that the gift would be wasted: \**Yómi-wes-ló-ç ne* "you would feed me for nothing", that is, "I have eaten".
 
 ### Vocabulary
 
@@ -143,8 +143,9 @@ The vocabulary is that of hunters and gatherers on a cold, wet high grassland. I
 | \**kawo* | mother's brother; his son | |
 | \**ruse* | sibling | |
 | \**pése* | spouse | |
-| \**kúmi* | knotted debt cord | Source of \**-kú* |
-| \**tóço* | knot; one debt | |
+| \**kúmi* | cord, snare line | |
+| \**tóço* | knot | |
+| \**wéso* | damp tinder; anything that fails when needed | Source of \**-wes* |
 | \**póko* | head | |
 | \**líse* | eye | |
 | \**ħúto* | ear | |
@@ -166,9 +167,9 @@ The vocabulary is that of hunters and gatherers on a cold, wet high grassland. I
 | \**ħamu* | stone | |
 | \**pusi* | grassland, páramo | |
 | \**ħóço* | giant rosette plant | |
-| \**tólka* | wild tuber | An areal word; compare Family 54 \**tulka* |
+| \**tólka* | wild tuber | An areal word; compare Family 54 \**tulɨ́ka* |
 | \**sáyi* | sun | |
-| \**lépo* | the great moon; a month | Debts are settled at its full |
+| \**lépo* | the great moon; a month | |
 | \**yáto* | the small moon | |
 | \**wiya* | star | |
 | \**náru* | night | |
@@ -186,7 +187,7 @@ The vocabulary is that of hunters and gatherers on a cold, wet high grassland. I
 | \**lúso-* | help | |
 | \**fíne-* | carry for someone | |
 | \**kére-* | build | |
-| \**réte-* | untie | Source of \**-ret* (?) |
+| \**réte-* | untie | |
 | \**wále-* | go | |
 | \**píla-* | come | |
 | \**níwe-* | see | |
@@ -198,6 +199,6 @@ The vocabulary is that of hunters and gatherers on a cold, wet high grassland. I
 
 ### In the daughters
 
-- **Branch 76.1** (about 800,000 speakers, around 17°S 26°W, on páramo and in cloud forest at about 2,800 m) kept the tone case and the debt aspect. Under Family 1 influence, the debt suffixes spread to buying and selling, and \**-kú* now also means "on credit".
-- **Branch 76.2** (about 160,000, on the coldest páramo around 15°S 28°W, at about 3,100 m) lost the tones but kept the case: the high tone left a lengthened last vowel, so a subject now ends in a long vowel (*tekuu* "the man", as subject).
+- **Branch 76.1** (about 800,000 speakers, around 17°S 26°W, on páramo and in cloud forest at about 2,800 m) kept the tone case and all three degrees of the frustrative. Since its speakers took up farming, \**-wes* has spread from verbs to nouns, so that *féyi-wes* is seed that did not come up.
+- **Branch 76.2** (about 160,000, on the coldest páramo around 15°S 28°W, at about 3,100 m) lost the tones but kept the case: the high tone left a lengthened last vowel, so a subject now ends in a long vowel (*tekuu* "the man", as subject). Of the frustrative it kept only *-wes*.
 - **Branch 76.3** (about 38,000, on lower, milder páramo around 14°S 27°W, at about 2,450 m) moved the verb to the end of the clause and made the subject tone a plain suffix *-a*, reversing the change scholars think created it.

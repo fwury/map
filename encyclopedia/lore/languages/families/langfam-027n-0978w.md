@@ -182,7 +182,7 @@ The vocabulary is that of gardeners in a hot, wet forest of caves and sinkholes.
 | \**kuḷa* | ear | |
 | \**bum* | mouth | |
 | \**ṭan* | hand | |
-| \**padu* | foot | |
+| \**wuda* | foot | |
 | \**haḍi* | skin | |
 | \**kaṭi* | bone | |
 | \**ṭiiṣ* | blood; red | |
@@ -207,7 +207,7 @@ The vocabulary is that of gardeners in a hot, wet forest of caves and sinkholes.
 | \**ḷimu* | lamp | |
 | \**gus* | smoke | |
 | \**puḷi* | ash | |
-| \**ṣuuṇ* | sun | |
+| \**pawaḷ* | sun | |
 | \**baaḍu* | the great moon; a month | Its 35-day cycle |
 | \**kiṭi* | the small moon | |
 | \**bisa* | star | |
@@ -285,14 +285,14 @@ Retroflex consonants have a dot below; *ɽ* is a retroflex flap. In 40.2 a grave
 | \**ṭuku* | ṭuku | čuku | head |
 | \**ṇuḍ* | ṇuṭ | nuǰù | eye |
 | \**ṭan* | ṭan | čan | hand |
-| \**padu* | paðu | padu | foot |
+| \**wuda* | wuða | wuda | foot |
 | \**ṭiiṣ* | ṭeeṣ | čiišì | blood |
 | \**hasi̥* | hahi̥ | asì | breath |
 | \**ḍuul* | ḍuul | ǰuul | the deep stone |
 | \**ṭaan* | ṭoon | čaan | cave |
 | \**ṣaa* | ṣoo | šaa | rain |
 | \**ṭaap* | ṭoop | čaapà | fire, hearth |
-| \**ṣuuṇ* | ṣuuṇ | šuun | sun |
+| \**pawaḷ* | pawaḷ | pawar | sun |
 | \**baaḍu* | booɽu | baaǰu | the great moon |
 | \**ṇuuḍ* | ṇuuṭ | nuuǰù | night |
 | \**saa* | hoo | saa | go |
@@ -327,7 +327,7 @@ Branch 40.1 kept everything the family proto had, and built on it. Its stone cou
 
 **Sound changes** (`40.1.rules`):
 1. Plain *s* became *h*, merging with the old *h*; retroflex *ṣ* was untouched. \**saa* (go) became \**haa*, \**hasi̥* (breath) \**hahi̥*, and the report particle \**su̥ṭ* became \**hu̥ṭ*.
-2. Between vowels, the voiced stops became fricatives (*b* > *v*, *d* > *ð*, *g* > *ɣ*), and retroflex *ḍ* became a retroflex flap, *ɽ*, the sound of Hindi *ṛ*: \**gaḍa* (man) became \**gaɽa*, \**padu* (foot) \**paðu*, \**gibu* (skylight) \**givu*.
+2. Between vowels, the voiced stops became fricatives (*b* > *v*, *d* > *ð*, *g* > *ɣ*), and retroflex *ḍ* became a retroflex flap, *ɽ*, the sound of Hindi *ṛ*: \**gaḍa* (man) became \**gaɽa*, \**wuda* (foot) \**wuða*, \**gibu* (skylight) \**givu*.
 3. Long *a* became long *o*, and long *i* long *e*: \**ṭaan* (cave) became \**ṭoon*, \**ṇaa* (see; seen) \**ṇoo*, and \**haa* (go, from change 1) \**hoo*.
 4. A voiced stop at the end of a word lost its voice: \**ṇuḍ* (eye) became \**ṇuṭ*, \**gab* (take) \**gap*, \**wiḍ* (house) \**wiṭ*.
 
@@ -376,7 +376,7 @@ A reading older than a great moon ranks below being told: a fresh report from so
 | \**biṣ* | \**biṣ* | child |
 | \**ṭuku* | \**ṭuku* | head |
 | \**ṇuḍ* | \**ṇuṭ* | eye |
-| \**padu* | \**paðu* | foot |
+| \**wuda* | \**wuða* | foot |
 | \**haḍi* | \**haɽi* | skin |
 | \**hasi̥* | \**hahi̥* | breath |
 | \**ḍuul* | \**ḍuul* | the deep stone; truth |
@@ -438,7 +438,7 @@ Branch 40.2 lives among speakers of Family 2, whose languages arrived about 4,10
 | \**biṣ* | \**bišì* | child |
 | \**ṭuku* | \**čuku* | head |
 | \**ṇuḍ* | \**nuǰù* | eye |
-| \**padu* | \**padu* | foot |
+| \**wuda* | \**wuda* | foot |
 | \**haḍi* | \**aǰi* | skin |
 | \**hasi̥* | \**asì* | breath |
 | \**ḍuul* | \**ǰuul* | the deep stone; truth |
@@ -471,7 +471,7 @@ The stone-readers' word for their gift travelled furthest: through the Nukhkhē 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
 | [[langfam-033n-1165w|Family 36]], Proto-36 | "felt in the stone" | \**ḷuum* (read the stone) | \**lőm* | From the family's forebears, before Proto-36; passed on to 2.1 of [[langfam-009s-1129w|Family 2]] as *lóm* |
-| [[langfam-012s-1032w|Family 28]], 28.2 | read the stone; boundary stone | \**ḷuum*, \**ṭima*, kept in 40.1 | \**luʔun*, \**tima* | The long vowel split by a glottal stop, *m* made *n*; the reader's courts came with \**tima* |
+| [[langfam-012s-1032w|Family 28]], 28.2 | read the stone; boundary stone | \**ḷuum*, \**ṭima*, kept in 40.1 | \**luʔun*, \**tima* (now *lṹ*) | The long vowel split by a glottal stop, *m* made *n*; the reader's courts came with \**tima* |
 | [[langfam-012s-1032w|Family 28]], 28.3 | the deep stone (top evidential); sea | Southern \**ḍuul*, \**muṇa* | \**ṭūl*, \**muna* | Before about 3,500 years ago, while the Southern branches still had retroflexes (40.2 now has *ǰuul*) |
 | [[langfam-012s-1032w|Family 28]], 28.3 | "stand on the stone" (call a reader) | Southern \**ṭuṇ ḍuul paḷ* | \**ṭuṇ ṭūl paḷ* | Barely adapted |
 | [[langfam-084n-0920w|Family 8]], Proto-8 (possible) | ghost | \**ḍaamu̥* (the dead; added to fit the loan) | \**ɗa²mo¹* | Before about 6,950 years ago; the retroflex heard as an implosive, the whispered vowel as low tone |

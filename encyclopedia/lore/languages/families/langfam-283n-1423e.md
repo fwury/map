@@ -38,28 +38,34 @@ The ancestor of the family's two branches is known by reconstruction, but thinly
 |---|---|
 | Spoken | 9,000 years ago or more, around 28°N 142°E |
 | Homeland | warm coastal rainforest at about 400 m, on a drier coast; foraging, pig hunting, and fishing from the rocks |
-| Typology | polysynthetic; direct–inverse; verb first, then the higher-ranked noun |
+| Typology | polysynthetic, with stress on the root and no tone; direct–inverse; verb first, then the higher-ranked noun |
 | Signature | obviation by luck: of two third persons, the one who "has the luck" outranks the other, and the verb says which way the action went |
 | Neighbours then | the [[mukpik]] to the north and east; the ancestors of Family 168 along the coast; no human neighbours by land known today |
 
 ### Sounds
 
-Sixteen consonants: *p t k q*, *ts* and *ƛ* (a *t* released sideways, like *tl*), *s*, *χ* (a rasping *h* at the back of the throat, as in German *Bach* but deeper), *h*, *ʕ* (a squeezed, voiced sound from the throat, as in Arabic *ʿayn*), *m n*, *l*, *w y*, and the glottal stop *ʔ*. Five vowels, *a e i o u*. Syllables are CV or CVC. Stress is on the root.
+**Consonants.** Twenty: plain stops *p t k*, breathy-released stops *pʰ tʰ kʰ*, voiced stops *b d g*, the affricates *ts* and *tsʰ*, *s*, *h*, the nasals *m n ŋ*, and *l r w y*. A raised *ʰ* is a puff of breath, and *ŋ* is the *ng* of *sing*, which can also begin a syllable, as in \**mɨŋer* "sun".
+
+**Vowels.** Seven: *i ɨ u*, *e ə o* and *a*. *ɨ* is said between *i* and *u*, and *ə* is the weak vowel at the start of *about*. There is no tone and no contrast of length.
+
+**Stress** falls on the first syllable of the root, however many prefixes stand before it, so a long verb has one strong beat and the listener can hear where the root begins. A short *ə* after the stressed syllable drops out if this leaves no more than two consonants together: \**misəma* "man" is said [mísma] and \**samɨmri* "fire", which has no *ə*, keeps all its vowels.
+
+**Syllables** begin with one consonant or none, and may end in a plain or voiced stop, a nasal, *s*, *l* or *r*. Because verbs are strings of prefixes, consonants often meet where the parts join, and there the second decides for both. A plain stop is voiced before a voiced one: \**up-bepŋɨ* "I give" is said [ubbépŋɨ], and the inverse \**luk-* is [lug] before \**bepŋɨ*. Russian does the same with its prefixes. Before nasals, *l* and *r* nothing changes: \**up-nel-məb* is said as it is written.
 
 ### Grammar
 
-**The ranking.** Every verb with two participants compares them on a scale: **I > you > the lucky third person > the unlucky third person**. The verb's prefix names the higher of the two, and a marker says whether the higher acted on the lower (**direct**, no marker) or the lower on the higher (**inverse**, \**ku-*). \**Ni-ƛaqa-s* is "I speared it"; \**ni-ku-ƛaqa-s* is "it speared me". Ranking languages are found on Earth among the Algonquian peoples of North America, who rank third persons by topic. This family ranks them by **luck**.
+**The ranking.** Every verb with two participants compares them on a scale: **I > you > the lucky third person > the unlucky third person**. The verb's prefix names the higher of the two, and a marker says whether the higher acted on the lower (**direct**, no marker) or the lower on the higher (**inverse**, \**luk-*). \**Up-nel-məb* is "I speared it"; \**up-luk-nel-məb* is "it speared me". Ranking languages are found on Earth among the Algonquian peoples of North America, who rank third persons by topic. This family ranks them by **luck**.
 
-**Luck.** Luck, \**χali*, is thought of as something a person carries and can lose: a successful hunter has much of it, a mourner or a sick person little. Of two third persons, the one with more luck is **proximate** and has no ending; the other is **obviative**, with \**-ʕa*. Pigs, fish and rain can carry luck too. After a bad accident, the hunter and the pig may change places.
+**Luck.** Luck, \**segrul*, is thought of as something a person carries and can lose: a successful hunter has much of it, a mourner or a sick person little. Of two third persons, the one with more luck is **proximate** and has no ending; the other is **obviative**, with \**-tsʰo*. Pigs, fish and rain can carry luck too. After a bad accident, the hunter and the pig may change places.
 
-**Order and other grammar.** The verb comes first, then the proximate noun, then the obviative one. Generic objects are incorporated into the verb: \**ni-qasu-ƛaqa-s* "I pig-speared". Tense is a suffix: \**-s* (past), \**-ʔi* (future), none for the present.
+**Order and other grammar.** The verb comes first, then the proximate noun, then the obviative one. Generic objects are incorporated into the verb: \**up-yudə-nel-məb* "I pig-speared". Tense is a suffix: \**-məb* (past), \**-do* (future), none for the present.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ƛaqa-s Tumi qasu-ʕa.* | spear-PAST Tumi pig-OBV | Tumi speared the pig. |
-| \**Ƛaqa-s qasu Tumi-ʕa.* | spear-PAST pig Tumi-OBV | The pig gored Tumi. (said once Tumi is known to have "lost his luck": the pig ranks above him) |
+| \**Nel-məb Mɨktso yudə-tsʰo.* | spear-PAST Mɨktso pig-OBV | Mɨktso speared the pig. |
+| \**Nel-məb yudə Mɨktso-tsʰo.* | spear-PAST pig Mɨktso-OBV | The pig gored Mɨktso. (said once Mɨktso is known to have "lost his luck": the pig ranks above him) |
 
 ### Speech and use
 
@@ -71,35 +77,35 @@ Sixteen consonants: *p t k q*, *ts* and *ƛ* (a *t* released sideways, like *tl*
 
 | Proto-form | Meaning |
 |---|---|
-| \**χali* | luck |
-| \**ʕaso* | person |
-| \**pota* | man |
-| \**ƛemi* | woman |
-| \**tsuqa* | child |
-| \**hoqa* | ghost |
-| \**tsoqo* | head |
-| \**piχa* | hand |
-| \**huʕe* | blood |
-| \**moqi* | die |
-| \**qasu* | pig |
-| \**ʔilu* | fish |
-| \**ƛaqa* | spear, gore |
-| \**muχa* | sea |
-| \**tasi* | rock, rocky shore |
-| \**loʕi* | forest |
-| \**χepo* | rain |
-| \**sewi* | fire |
-| \**ʕami* | sun |
-| \**Ƛiwo* | the great moon; a month |
-| \**Pisa* | the small moon |
-| \**kaχa* | eat |
-| \**tomi* | give |
-| \**yuqi* | see |
-| \**ni-* | I (prefix) |
-| \**ki-* | you (prefix) |
-| \**-ʕa* | obviative ending |
+| \**segrul* | luck |
+| \**katʰi* | person |
+| \**misəma* | man |
+| \**mədɨ* | woman |
+| \**bakuŋ* | child |
+| \**tsʰətu* | ghost |
+| \**pak* | head |
+| \**pot* | hand |
+| \**əpa* | blood |
+| \**hɨtab* | die |
+| \**yudə* | pig |
+| \**tsatyap* | fish |
+| \**nel* | spear, gore |
+| \**un* | sea |
+| \**de* | rock, rocky shore |
+| \**ni* | forest |
+| \**gu* | rain |
+| \**samɨmri* | fire |
+| \**mɨŋer* | sun |
+| \**Dudŋa* | the great moon; a month |
+| \**Gamip* | the small moon |
+| \**mukʰik* | eat |
+| \**bepŋɨ* | give |
+| \**uwod* | see |
+| \**up-* | I (prefix) |
+| \**a-* | you (prefix) |
+| \**-tsʰo* | obviative ending |
 
-**Loans.** Later, from the [[langfam-434n-1217e|Family 18]] farmers of branch 18.3: \**hmangu* "pig" as *manku*, used only of the farmers' penned pigs, which have no luck and are always obviative.
+**Loans.** Later, from the [[langfam-434n-1217e|Family 18]] farmers of branch 18.3: \**hmangu* "pig" as *maŋgu*, used only of the farmers' penned pigs, which have no luck and are always obviative.
 
 ### In the daughters
 

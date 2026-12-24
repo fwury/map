@@ -44,26 +44,28 @@ Family 188 is spoken by fishing and foraging peoples on polar coasts south of Ē
 
 ### Sounds
 
-- **Consonants:** *p t k*, a uvular stop written with the old Greenlandic letter *ĸ* (/q/), *g*, *v s*, *m n ŋ*, *r l j*: thirteen.
-- **Vowels:** *a e i o u*, with long *aa ii uu* written double.
-- **Syllables:** a short or long vowel, with or without a consonant before it, and at the end *ĸ, t, n* or *ŋ* or nothing. Stress is on the first long vowel.
+- **Consonants:** twenty. Six stops and affricates come in plain and ejective pairs: *t tɬ č k q* and *kʷ* stand beside *t' tɬ' č' k' q'*, with no ejective for *kʷ*. The apostrophe marks an **ejective**, a consonant let go with a pop while the breath is held; *tɬ* is a *t* released past the sides of the tongue, *č* is English *ch*, *kʷ* is *k* with rounded lips, and *q* is made further back, at the uvula. The others are *s š ɬ x* (*š* as in "ship", *ɬ* a voiceless *l*, *x* as in "loch"), *m n*, *l w y*. There is no *p* and no *b*. The lips take part only in *m*, *w* and *kʷ*, a gap also found in Tlingit.
+- **Vowels:** *a i u* and the colourless *ə* (the *a* of "sofa"), each short or long; length is written *ː*.
+- **Syllables:** a vowel, with at most one consonant before it and one after. Only plain *t č k q m n s š ɬ x l* may close a syllable, never an ejective. Stress is on the first long vowel of the root, or on its first syllable, and never on a prefix.
+- **Weak ə.** Next to *kʷ* or *w* the vowel *ə* is said as a short *u*. In quick speech an unstressed *ə* is dropped altogether, so \**šə-* "I" is often only *š*, and a verb then begins with two or three consonants that a careful speaker would keep apart.
+- **Prefixes before vowels.** A short prefix vowel is lost before another vowel: \**qi-* with \**-isuː* "run" gives \**q-isuː*.
 
 ### Grammar
 
-**Active–stative.** The verb's first prefix is its subject, and there are two sets: active (\**ĸa-* I, \**ti-* you, \**i-* he or she) for subjects who act, stative (\**lo-* I, \**ne-* you, \**va-* he or she) for subjects to whom things happen.
+**Active–stative.** The verb's first prefix is its subject, and there are two sets: active (\**šə-* I, \**ni-* you, \**xu-* he or she) for subjects who act, stative (\**tɬ'ə-* I, \**wa-* you, \**nəː-* he or she) for subjects to whom things happen.
 
 **Surface agreement.** Every verb of motion takes a second prefix for the surface it happens on. The six surfaces follow the seasons of a polar coast:
 
 | Prefix | Surface |
 |---|---|
-| \**ĸi-* | sea ice |
-| \**ju-* | land ice, glacier |
-| \**pa-* | open water |
-| \**se-* | snow |
-| \**go-* | rock, bare land |
-| \**ve-* | slush, rotten ice |
+| \**yi-* | sea ice |
+| \**su-* | land ice, glacier |
+| \**ča-* | open water |
+| \**ɬi-* | snow |
+| \**kʷa-* | rock, bare land |
+| \**qi-* | slush, rotten ice |
 
-So \**i-ĸi-uugo* is "he walked (on sea ice)" and \**i-go-uugo* "he walked (on land)". A verb without a surface prefix sounds wrong, as if a word were missing. The prefix often carries the meaning alone: \**ti-ve-saaĸ?* "you ran on slush?" is a rebuke for recklessness.
+So \**xu-yi-təq'iːn* is "he walked (on sea ice)" and \**xu-kʷa-təq'iːn* is "he walked (on land)". A verb without a surface prefix sounds wrong, as if a word were missing. The prefix often carries the meaning alone: \**ni-q-isuː?* "you ran on slush?" is a rebuke for recklessness.
 
 **Order.** Verb, subject, object, with prepositions.
 
@@ -71,55 +73,56 @@ So \**i-ĸi-uugo* is "he walked (on sea ice)" and \**i-go-uugo* "he walked (on l
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**I-ĸi-uugo jiilit.* | 3SG.ACT-SEA.ICE-walk man | The man walked over the sea ice. |
-| \**A-ve-nuŋ iga.* | 3SG.STAT-SLUSH-fall child | The child fell through the slush. |
+| \**Xu-yi-təq'iːn čaɬix.* | 3SG.ACT-SEA.ICE-walk man | The man walked over the sea ice. |
+| \**Nəː-qi-miča ɬim.* | 3SG.STAT-SLUSH-fall child | The child fell through the slush. |
+| \**Šə-ɬi-kaːkʷitul kʷiwi.* | 1SG.ACT-SNOW-drag sledge | I dragged the sledge over the snow. |
 
 ### Speech and use
 
-- **Asking the ice.** The greeting on meeting someone off the ice is \**Ti-ĸi-uugo?* "you walked on the sea ice?", and the answer reports the state of the surface: a news exchange that has saved lives.
-- **Spring and autumn,** when the sea ice is changing, are spoken of as "slush months", and children are forbidden to use \**ve-* of themselves in play.
+- **Asking the ice.** The greeting on meeting someone off the ice is \**Ni-yi-təq'iːn?* "you walked on the sea ice?", and the answer reports the state of the surface: a news exchange that has saved lives.
+- **Spring and autumn,** when the sea ice is changing, are spoken of as "slush months", and children are forbidden to use \**qi-* of themselves in play.
 - **The dead** are said to "walk on no surface": their motion verbs take no prefix.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**enaan* | person | |
-| \**jiilit* | man | |
-| \**sakuu* | woman | |
-| \**iga* | child | |
-| \**ĸeĸ* | sea ice | Source of \**ĸi-* |
-| \**aajuun* | glacier | Source of \**ju-* (?) |
-| \**paŋ* | open water | Source of \**pa-* |
-| \**sejet* | snow | Source of \**se-* |
-| \**ton* | rock | |
-| \**veĸe* | slush | Source of \**ve-* |
-| \**uuket* | seal | |
-| \**ŋuuĸ* | fish | |
-| \**muuŋaŋ* | whale | |
-| \**likii* | seabird | |
-| \**ranoĸ* | sledge | |
-| \**okun* | skin boat | |
-| \**jopiit* | spear | |
-| \**suula* | lamp | |
-| \**voŋ* | snow house | |
-| \**jiiraa* | sun | |
-| \**Iraaĸ* | the great moon; a month | |
-| \**Uŋuun* | the small moon | |
-| \**geŋon* | night | |
-| \**vaaleŋ* | wind | |
-| \**-uugo* | walk, go | |
-| \**-saaĸ* | run | |
-| \**-eru* | drag | |
-| \**-iniŋ* | paddle, swim | |
-| \**-nuŋ* | fall | |
-| \**-ŋe* | see | |
-| \**-guu* | eat | |
-| \**-puu* | kill | |
+| \**naxal* | person | |
+| \**čaɬix* | man | |
+| \**lami* | woman | |
+| \**ɬim* | child | |
+| \**yiqiː* | sea ice | Source of \**yi-* |
+| \**suɬ* | glacier | Source of \**su-* (?) |
+| \**ača* | open water | Source of \**ča-* |
+| \**ɬiː* | snow | Source of \**ɬi-* |
+| \**qikʷaːx* | rock | Source of \**kʷa-* |
+| \**qisuːs* | slush | Source of \**qi-* |
+| \**k'at'ə* | seal | |
+| \**q'iqt'iːx* | fish | |
+| \**suk'aːx* | whale | |
+| \**t'uša* | seabird | |
+| \**kʷiwi* | sledge | |
+| \**ličwiː* | skin boat | |
+| \**tɬ'i* | spear | |
+| \**kʷuːkšuː* | lamp | |
+| \**xiːkʷu* | snow house | |
+| \**šu* | sun | |
+| \**Wisu* | the great moon; a month | |
+| \**Waːču* | the small moon | |
+| \**kʷučuq* | night | |
+| \**q'un* | wind | |
+| \**-təq'iːn* | walk, go | |
+| \**-isuː* | run | |
+| \**-kaːkʷitul* | drag | |
+| \**-ɬikʷuː* | paddle, swim | |
+| \**-miča* | fall | |
+| \**-čit'ixaː* | see | |
+| \**-lumkʷiːɬ* | eat | |
+| \**-waːm* | kill | |
 
-**Loans.** Branch 188.1 took *vaasu* (tide) from [[langfam-392s-0811e|Family 6]] \**wą́so*, through traders whose coasts lie to the north.
+**Loans.** Branch 188.1 took *waːsu* (tide) from [[langfam-392s-0811e|Family 6]] \**wą́so*, with the nasal vowel made long, through traders whose coasts lie to the north.
 
 ### In the daughters
 
-- **Branch 188.1** (about 10,600, around 58°S 121°E, polar desert and ice on the coast, fishing and foraging) keeps all six surfaces and has added a seventh for the new thin ice of autumn.
-- **Branch 188.2** (about 450, around 71°S 103°E, on a bare polar coast, fishing and other work) lives through weeks of winter darkness. It added a prefix for "an unseen surface", used for any motion in the dark, when no one can say what is underfoot.
+- **Branch 188.1** (about 10,600, around 58°S 121°E, polar desert and ice on the coast, fishing and foraging) keeps all six surfaces and has added a seventh for the new thin ice of autumn. It keeps the ejectives, and has made *tɬ* and *ɬ* one sound.
+- **Branch 188.2** (about 450, around 71°S 103°E, on a bare polar coast, fishing and other work) lives through weeks of winter darkness. It added a prefix for "an unseen surface", used for any motion in the dark, when no one can say what is underfoot. Its ejectives have become plain stops followed by a creaky vowel, and long verbs have lost every *ə*.

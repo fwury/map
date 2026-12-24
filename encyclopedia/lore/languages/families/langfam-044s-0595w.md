@@ -39,86 +39,102 @@ The ancestor of the family was carried out 9,000 years ago or more by [[hirkhe]]
 |---|---|
 | Spoken | 9,000 years ago or more, around 4°S 60°W |
 | Homeland | hot, dry thornscrub, with short rains; guides through hot and dangerous ground, salt and charcoal makers, with small herds |
-| Typology | fusional; nominative–accusative; verb–subject–object; prepositions |
+| Typology | fusional; nominative–accusative; verb–subject–object; prepositions; tonal |
 | Signature | homeward bearing: the main direction of the language points to the lost homeland, 4,000 km away, and the dead walk that way |
 | Neighbours then | other early Hirkhē of the savanna, in the land where [[langfam-022s-0566w|Family 16]] later arose; Hunkhē of the dry forests to the north |
 
 ### Sounds
 
-About twenty consonants, written with IPA letters: *p t k*, *b d g*, *f s ʃ h*, *z ʒ ɣ*, *m n ŋ*, *l r*, *j*. *ʃ* is the *sh* of *ship*, *ʒ* the *s* of *pleasure*, *ɣ* a soft, rasping *g*. Consonants may be long, written double (\**zaɣɣa*). Five vowels: *a e i o u*. Syllables are CV or CVC, and stress falls on the first syllable.
+**Consonants.** Twenty-nine, a large set built up by colouring a smaller one. Many consonants come plain and **palatal** (*ʲ*, said with a *y* folded into them, as in Russian), and the *k*-like ones come plain and **round** (*ʷ*, said with rounded lips). *q* is a *k* made against the uvula, *x* the *ch* of "loch", and *š* the *sh* of "ship".
+
+| | Labial | Alveolar | Palatal colour | Velar | Uvular | Round |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**tʲ* | \**k* | \**q* | \**kʷ, qʷ* |
+| Voiced stop | \**b* | \**d* | \**dʲ* | \**g* | | \**gʷ* |
+| Voiceless fricative | \**f* | \**s, š* | \**sʲ* | \**x* | | \**xʷ* |
+| Voiced fricative | | \**z* | | | | |
+| Nasal | \**m* | \**n* | \**mʲ, nʲ* | | | |
+| Liquid | | \**l, r* | \**lʲ, rʲ* | | | |
+| Glide | | | \**y* | | | \**w* |
+
+**Vowels.** Seven: *i, e, a, o, u*, and two central ones, *ɨ* (high) and *ə* (the *a* of "about"). The central vowels take their colour from their neighbours: \**nʲɨm* "hand" sounds almost like *nyim*, and \**ɨkʷɨn* "salt" like *ɨkwun*. Kabardian in the Caucasus has vowels that shift in this way.
+
+**Tones.** Two, on every syllable: high, written with an acute accent, and low, left unmarked.
+
+**Syllables.** A vowel, with or without one consonant before it; only *m* and *n* may close a syllable.
 
 ### Grammar
 
 **Fusional.** Endings carry several meanings at once, and stems change.
-- **Nouns.** The subject has no ending and the object ends in \**-u*, which replaces the noun's last vowel: \**ezza* (elder), object \**ezzu*. The plural doubles the middle consonant: \**zaɣa* (guide), \**zaɣɣa* (guides).
-- **Verbs.** One ending gives person, number and tense together. The past is \**-i* (I), \**-et* (you), \**-aʃ* (he, she, it), \**-emmi* (we), \**-etti* (you all), \**-aʃʃa* (they); the present has a second set.
+- **Nouns.** The subject has no ending and the object ends in \**-ú*, which replaces the noun's last vowel: \**nʲimtə́* (elder), object \**nʲimtú*. After *m* or *n* it is simply added. The plural has no ending at all: every syllable of the noun is raised to a high tone, as in \**yadúdo* (guide), \**yádúdó* (guides). A noun that is high throughout already, such as \**léqá* (eye), is the same in both numbers.
+- **Verbs.** One ending gives person, number and tense together. The past is \**-á* (I), \**-ém* (you), \**-ín* (he, she, it), \**-ámʲi* (we), \**-émʲi* (you all), \**-ínʲi* (they); the present has a second set. An ending in *e* or *i* gives the palatal colour to the consonant before it, if that consonant has a palatal partner: \**xém-* (go) makes \**xémá* "I went" but \**xémʲín* "he went".
 - **Order.** Verb, subject, object, with prepositions. Adjectives follow the noun.
 
 **Homeward bearing.** The family's signature is its compass. Directions are absolute (fixed to the land, not to the body), and their main axis is the line back to the homeland:
 
 | Direction | Form | Points to |
 |---|---|---|
-| homeward | \**ʃuma* | east-southeast, toward the old land |
-| outward | \**ʒeli* | west-northwest, the way the walk went |
-| homeward-right | \**naɣa* | south-southwest |
-| homeward-left | \**firo* | north-northeast |
+| homeward | \**qápu* | east-southeast, toward the old land |
+| outward | \**qánxé* | west-northwest, the way the walk went |
+| homeward-right | \**šáxékɨ* | south-southwest |
+| homeward-left | \**sinʲə́* | north-northeast |
 
-The bearing is kept with care. Guides correct it as they travel, by the sun's rising point and the stars, and teach children to point homeward from anywhere. The words are also used for time: what lies \**ʃuma* is the past, and the future lies \**ʒeli*. Daughter-language speakers who have never seen the homeland still sleep with their heads \**ʃuma*.
+The bearing is kept with care. Guides correct it as they travel, by the sun's rising point and the stars, and teach children to point homeward from anywhere. The words are also used for time: what lies \**qápu* is the past, and the future lies \**qánxé*. Daughter-language speakers who have never seen the homeland still sleep with their heads \**qápu*.
 
-**Pronouns.** \**en* (I), \**ti* (you), \**lo* (he, she, it), \**emme* (we), \**titte* (you all), \**loʃʃe* (they).
+**Pronouns.** \**an* (I), \**won* (you), \**fɨ* (he, she, it), \**anʲi* (we), \**wonʲi* (you all), \**fɨnʲi* (they).
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Sipaʃ zaɣa ʒeli.* | go-PAST.3SG guide outward | The guide went outward (west-northwest). |
-| \**Kolemmi ezzu ʃuma.* | lay-PAST.1PL elder.OBJ homeward | We laid the elder (in the grave) facing homeward. |
+| \**Xémʲín yadúdo qánxé.* | go-PAST.3SG guide outward | The guide went outward (west-northwest). |
+| \**Ízomámʲi nʲimtú qápu.* | lay-PAST.1PL elder.OBJ homeward | We laid the elder (in the grave) facing homeward. |
 
 ### Speech and use
 
-- **Facing home.** Oaths are sworn facing \**ʃuma*, and a liar is said to "speak outward". Guests are seated on the homeward side of the fire, the place of honour.
-- **The dead walk home.** The dead are buried facing homeward, and are believed to walk back along the route, a journey of a lifetime. Mourners bless them with "the homeward road" (\**ɣoli ʃuma*).
+- **Facing home.** Oaths are sworn facing \**qápu*, and a liar is said to "speak outward". Guests are seated on the homeward side of the fire, the place of honour.
+- **The dead walk home.** The dead are buried facing homeward, and are believed to walk back along the route, a journey of a lifetime. Mourners bless them with "the homeward road" (\**gúzin qápu*).
 - **Song of the walk.** The route of the migration is kept in a long song, sung by guides, with a verse for each stage of the walk. Lines of it serve as proverbs.
-- **Greeting.** "Where is home?" (\**Ʃuma ini?*, homeward where), answered by pointing.
+- **Greeting.** "Where is home?" (\**Qápu la?*, homeward where), answered by pointing.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**heʒʒa* | person, a Hirkhē | |
-| \**zaɣa* | guide | |
-| \**ezza* | elder | |
-| \**ime* | mother | |
-| \**baro* | father | |
-| \**limi* | child | |
-| \**kotu* | head | |
-| \**pumi* | eye | |
-| \**hanu* | hand | |
-| \**ʃuma* | homeward; the past | |
-| \**ʒeli* | outward; the future | |
-| \**ɣoli* | road, route | |
-| \**tamba* | thorn bush | |
-| \**ʒaru* | dust | |
-| \**puda* | water | |
-| \**nihi* | rain | |
-| \**kemir* | charcoal | |
-| \**zelu* | salt | |
-| \**ruɣa* | heat; hot ground | |
-| \**ogi* | sun | |
-| \**dalla* | the great moon; a month | |
-| \**ʃeni* | star | |
-| \**gemmo* | goat (?) | |
-| \**sip-* | go | |
-| \**kol-* | lay, bury | |
-| \**ruk-* | see | |
-| \**bap-* | say | |
-| \**ham-* | eat | |
-| \**dug-* | die | |
+| \**sammərʲa* | person, a Hirkhē | |
+| \**yadúdo* | guide | |
+| \**nʲimtə́* | elder | |
+| \**nʲón* | mother | |
+| \**šokin* | father | |
+| \**lem* | child | |
+| \**mʲətam* | head | |
+| \**léqá* | eye | |
+| \**nʲɨm* | hand | |
+| \**qápu* | homeward; the past | |
+| \**qánxé* | outward; the future | |
+| \**gúzin* | road, route | |
+| \**sumʲan* | thorn bush | |
+| \**kʷú* | dust | |
+| \**təntʲun* | water | |
+| \**men* | rain | |
+| \**təm* | charcoal | |
+| \**ɨkʷɨn* | salt | |
+| \**xʷuqɨm* | heat; hot ground | |
+| \**gʷarə́* | sun | |
+| \**dongʷo* | the great moon; a month | |
+| \**gɨ́n* | star | |
+| \**gumʲí* | goat (?) | |
+| \**xém-* | go | |
+| \**ízom-* | lay, bury | |
+| \**bapəs-* | see | |
+| \**xʷutót-* | say | |
+| \**qʷén-* | eat | |
+| \**tʲíp-* | die | |
 
-**Loans.** In the new land, the daughters took words from the Hirkhē of Branch 16.6 of [[langfam-022s-0566w|Family 16]], such as \**ghazur* (lion, great cat), now *ɣazur*, and from the Hunkhē of [[langfam-123n-0948w|Family 80]] and [[langfam-009n-0959w|Family 148]] the names of local plants.
+**Loans.** In the new land, the daughters took words from the Hirkhē of Branch 16.6 of [[langfam-022s-0566w|Family 16]], such as \**ghazur* (lion, great cat), now *gazúru*, and from the Hunkhē of [[langfam-123n-0948w|Family 80]] and [[langfam-009n-0959w|Family 148]] the names of local plants.
 
 ### In the daughters
 
 - **Branch 156.1** (about 21,000 speakers, around 8°N 97°W, thornscrub; guides and charcoal makers) is the farthest outward. It still corrects the homeward bearing by the stars, and has the fullest song of the walk.
-- **Branch 156.2** (about 15,000, around 6°N 96°W) lies beside the Hunkhē of Family 80 and has lost the fusional plural, using their plural word instead.
-- **Branch 156.3** (about 6,000, around 7°N 95°W) borders Branch 16.6. Its \**ʃuma* has drifted to point due east, a slow error that the other branches mock.
+- **Branch 156.2** (about 15,000, around 6°N 96°W) lies beside the Hunkhē of Family 80 and has lost its tones. The plural, which was a matter of tone, went with them, and their plural word is used instead.
+- **Branch 156.3** (about 6,000, around 7°N 95°W) borders Branch 16.6. Its \**qápu* has drifted to point due east, a slow error that the other branches mock.

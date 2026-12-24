@@ -72,7 +72,7 @@ The scholar noted that the sisters would not say the stamped words aloud, even t
 | *miisá* | sheep |
 | *ghuröd* | bamboo |
 | *kaaló* | stone; boundary stone |
-| *sinlá* | snow |
+| *mumm* | snow |
 | *yöpé* | salt |
 | *dörá* | sun |
 | *aaghé* | moon (the scholar does not say which) |
@@ -83,7 +83,7 @@ The scholar noted that the sisters would not say the stamped words aloud, even t
 | *ób* | one |
 | *ghési* | two |
 
-**Loans.** *Miisá* "sheep" is [[langfam-461n-0234e|Family 1]]'s \**misa*, and *sinlá* "snow" is [[langfam-363n-1106e|Family 149]]'s \**sĩla*, the nasal vowel heard by the scholar as *in*.
+**Loans.** *Miisá* "sheep" is [[langfam-461n-0234e|Family 1]]'s \**misa*, and *mumm* "snow" is [[langfam-363n-1106e|Family 149]]'s \**mùm*, whose low tone the scholar seems to have heard as a long last sound.
 
 ### Today
 

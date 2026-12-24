@@ -35,122 +35,134 @@ The language has no known relatives. It is the last survivor of whatever family 
 |---|---|
 | Spoken | about 2,000–2,500 years ago (Pre-117), around 14°S 75°E |
 | Homeland | a hot, wet coastal strip of tropical rainforest, with reefs, beaches and short rivers; fishing from canoes, gathering shellfish and forest foraging |
-| Typology | agglutinative and prefixing; ergative–absolutive; verb–object–subject; prepositions |
-| Signature | sea speech: below the tide line, about two hundred everyday words are replaced by others; and all its numerals are borrowed from Family 6 |
+| Typology | agglutinative and prefixing; tonal, with two tones; ergative–absolutive; verb–object–subject; prepositions |
+| Signature | tail-head linkage: each new sentence of a telling opens by repeating the last verb of the one before, in a linking form that says whether the doer stays the same |
 | Neighbours then | the river foragers of [[langfam-133s-0762e|Family 59]] inland; the farmers of [[langfam-392s-0811e|Family 6]], whose northernmost speakers had reached the coast to the south |
 
 ### Sounds
 
-**Consonants.** Sixteen. The glottal stop, a full consonant, is written with a turned comma, *ʻ*.
+**Consonants.** Eighteen. The hooked letters *ʈ ɖ ɳ ʂ ɽ* are **retroflex**, made with the tip of the tongue curled back; *ɽ* is a flap, in which the curled tongue strikes the roof of the mouth once on its way down. There is no plain *r* and no *ŋ*.
 
-| | Labial | Alveolar | Velar | Glottal |
-|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**ʻ* |
-| Voiced stop | \**b* | \**d* | \**g* | |
-| Fricative | \**f* | \**s* | | \**h* |
-| Nasal | \**m* | \**n* | \**ŋ* | |
-| Lateral | | \**l* | | |
-| Glide | \**w* | \**y* | | |
+| | Labial | Alveolar | Retroflex | Palatal | Velar | Glottal |
+|---|---|---|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**ʈ* | | \**k* | |
+| Voiced stop | \**b* | \**d* | \**ɖ* | | \**g* | |
+| Fricative | \**v* | \**s* | \**ʂ* | | | \**h* |
+| Nasal | \**m* | \**n* | \**ɳ* | | | |
+| Liquid | | \**l* | \**ɽ* | | | |
+| Glide | | | | \**y* | | |
 
-**Vowels.** Six: *a e i o u* and *ɨ*, a high central vowel between *i* and *u*.
+**Vowels.** Eight: *a æ e i ɨ o u ʌ*. *æ* is the vowel of *cat* and *ʌ* that of *cut*; *ɨ* is a high vowel between *i* and *u*. There is no length.
 
-**Syllables and stress.** Syllables are CV, CVŋ or CVʻ: only *ŋ* and the glottal stop may close one. Stress falls on the next-to-last syllable.
+**Syllables.** A syllable is (C)V(C), and a stop or fricative at its start may be followed by a liquid or *y*: \**blúné* "rain", \**kyího* "fish". Any consonant but *h* may close it.
+
+**Tones.** Every syllable is high or low. High is marked with an acute and low is left unmarked: \**sá-* "completed" but \**ɽu-* "ongoing". Two things happen to tones:
+- **The contrary prefixes.** The person prefixes of nouns and verbs have no tone of their own. They take the opposite of the syllable after them: \**sʌ́-pyi* "my mother", with a low noun, but \**sʌ-pótló* "my child", with a high one. Prefixes of this kind are also found in some languages of West Africa.
+- **Rises after voiced stops.** A high tone after *b, d, ɖ* or *g* starts low and climbs, so \**bɨ́* "seaward" is heard as a short rise. Singers hold this climb to make a line sadder.
 
 ### Grammar
 
-**Verbs** carry prefixes: aspect first (\**ʻa-* completed, \**ne-* ongoing, \**fɨ-* future), then a prefix for the absolutive, the one who undergoes the act or acts alone: \**mo-* (me), \**le-* (you), none (him, her, it), and the plural \**-wa-* added to any of them.
+**Verbs** carry prefixes: aspect first (\**sá-* completed, \**ɽu-* ongoing, \**tú-* future), then a prefix for the absolutive, the one who undergoes the act or acts alone: \**yɨ-* (me), \**ku-* (you), none (him, her, it), and the plural \**-ni-* added to any of them. All of these but the aspects take the tone opposite to what follows.
 
-**Ergativity.** The doer of a transitive act is introduced by the preposition \**ʻe*, "by"; everyone else is bare. So \**ʻA-mo-diʻa* "I slept" has the sleeper in the verb's prefix, but "I speared a fish" needs \**ʻe nu* "by me".
+**Ergativity.** The doer of a transitive act is introduced by the preposition \**sé*, "by"; everyone else is bare. So \**sá-yɨ́-ʈloy* "I slept" has the sleeper in the verb's prefix, but "I speared a fish" needs \**sé sʌ́* "by me".
 
-**Word order** is verb, object, subject: \**ʻA-tɨŋa hebu ʻe suŋe* "the man speared a fish", literally "speared fish by man". Other prepositions are \**ho* "at" and \**ki* "to". Possessors are prefixes on the noun: \**no-* (my), \**te-* (your), \**ka-* (his, her).
+**Word order** is verb, object, subject: \**Sá-ligdú kyího sé tɨ́ɽú* "the man speared a fish", literally "speared fish by man". Other prepositions are \**am* "at" and \**pɨ́* "to". Possessors are prefixes on the noun: \**sʌ-* (my), \**kya-* (your), \**ʂu-* (his, her).
 
-**Pronouns.** \**nu* (I), \**hi* (you), \**ʻo* (he, she); plurals add \**-wa*.
+**Pronouns.** \**sʌ́* (I), \**kyá* (you), \**ʂú* (he, she); plurals add \**-ni*. The possessive prefixes are the same words worn down until they lost their tone.
 
-**Space** runs on one axis, from the sea to the forest: \**ʻoge* "seaward" and \**holeŋ* "landward", used for everything from paths to the two ends of a sleeping mat.
+**Tail and head.** The signature. In a story, a report or a set of directions, a sentence does not simply follow the one before. It opens by repeating that sentence's last verb in a **linking form**, and only then goes on: "The man speared a fish. Having speared it, he went to the beach. Having gone, he slept." The linking form has no prefixes, since aspect and person were given the first time. It takes one of two suffixes:
 
-**Numbers** are all borrowed. Pre-117 counted with words taken whole from an early language of Family 6, quinary like their source, and the old native counting survives only in \**ʻɨŋ* "alone" and \**ludu* "a couple".
+| Suffix | Use | Example |
+|---|---|---|
+| \**-yé* | the same one does the next act | \**ligdú-yé* "having speared, he …" |
+| \**-liʈ* | someone or something else does the next act | \**ligdú-liʈ* "he having speared, it …" |
+
+There is no word for "then" or "and so": the repeated verb does their work. Because the verb comes first in its own sentence, the repeated verb and the new one stand close together, and a listener hears the old act and the new one side by side. The two suffixes also keep track of people. A story about two men can run for a long time without naming either, since \**-liʈ* says each time that the telling has passed to the other. Many languages of New Guinea link their sentences in the same way.
+
+**Space** runs on one axis, from the sea to the forest: \**bɨ́* "seaward" and \**hlusyákú* "landward", used for everything from paths to the two ends of a sleeping mat.
+
+**Numbers** are all borrowed. Pre-117 counted with words taken whole from an early language of Family 6, quinary like their source, and the old native counting survives only in \**ʂísópǽ* "alone" and \**kǽʈvip* "a couple".
 
 | | Pre-117 | Family 6 source |
 |---|---|---|
-| 1 | \**ti* | \**tí* |
-| 2 | \**soli* | \**sóri* |
-| 3 | \**baŋne* | \**bą́ne* |
-| 4 | \**guŋtu* | \**gų́tu* |
-| 5 | \**maŋka* | \**mą́ka* |
-| 10 | \**soli maŋka* | \**sóri mą́ka* |
-| 25 | \**maŋkamaŋka* | \**mąka-mą́ka* |
+| 1 | \**tí* | \**tí* |
+| 2 | \**sóɽi* | \**sóri* |
+| 3 | \**bánne* | \**bą́ne* |
+| 4 | \**gúntu* | \**gų́tu* |
+| 5 | \**mánka* | \**mą́ka* |
+| 10 | \**sóɽi mánka* | \**sóri mą́ka* |
+| 25 | \**mankamánka* | \**mąka-mą́ka* |
 
-Pre-117 had no *r*, so it used *l*; its nasal vowels became a vowel and *ŋ*. Why a people would give up even "one" and "two" is answered by the sea speech below.
+Pre-117 had no *r*, so it used its flap *ɽ*; the source's nasal vowels became a vowel and *n*. The high tones were kept where they stood. A people rarely gives up even "one" and "two". Scholars think it happened through the sale of fish: catches were counted out on the beach to the southern farmers who bought them, in the buyers' numbers, day after day, until the native numbers were no longer used at home either.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**ʻA-tɨŋa hebu ʻe suŋe.* | PFV-spear fish by man | The man speared a fish. (On land.) |
-| \**ʻA-hama kuyo ʻe suŋe.* | PFV-spear(SEA) fish(SEA) by man | The man speared a fish. (Said in a canoe.) |
-| \**ʻA-fula maŋka kuyo ʻe nu.* | PFV-catch five fish(SEA) by 1SG | I caught five fish. |
-| \**ʻA-mo-diʻa ho bɨŋa.* | PFV-1SG-sleep at beach | I slept on the beach. |
+| \**Sá-ligdú kyího sé tɨ́ɽú. Ligdú-yé, sá-sukiɽ pɨ́ ɖétúv.* | PFV-spear fish by man. spear-LINK.SAME PFV-go to beach | The man speared a fish. Having speared it, he went to the beach. |
+| \**Sá-ligdú tæɳ sé tɨ́ɽú. Ligdú-liʈ, sá-ʈím.* | PFV-spear shark by man. spear-LINK.OTHER PFV-die | The man speared a shark. He having speared it, it died. |
+| \**Sá-ɳʌ́p mánka kyího sé sʌ́.* | PFV-catch five fish by 1SG | I caught five fish. |
+| \**Sá-yɨ́-ʈloy am ɖétúv.* | PFV-1SG-sleep at beach | I slept on the beach. |
 
 ### Speech and use
 
-**Sea speech.** Below the high-tide line, in a canoe and on the reef, speakers switch to a second vocabulary for about two hundred everyday words: fish, canoe, the sea, the dead, blood, shark, and many more. In the speakers' belief, the sea spirit \**wohɨ* listens to the words of the shore. If she hears what is taken from her, she takes it back, by a capsized canoe or a drowned fisher. The sea words are words she does not know:
-- **Words from inland.** Many come from the river foragers of Family 59, whose words the sea had never heard: [[langfam-133s-0762e|Family 59]] \**kuyo* (fish) is the sea word for fish, \**noḍo* (canoe) gave *nodo*, and \**hama* (fish spear) gave *hama*.
-- **Words from the south.** Family 6 \**'ųmára* (sea) gave the sea word for the sea itself, *ʻumala*.
-- **Roundabout names.** The shark is "the long one", \**ʻumu*; blood is "rain", \**fia*; the dead are never named at sea at all.
+**Passing the tale.** Stories are told by several people in turn, and the link is how a turn changes hands. The teller stops after a verb. Whoever wants to go on says that verb in its linking form and continues from there. If two people speak at once, the one who chose the right suffix for what comes next keeps the turn. Children are first allowed to join at the end of a sentence, by calling out the linking verb for an elder to take up.
 
-The boundary moves with the tides of the small moon: at the spring tides, when the water comes far up the beach, the sea speech reaches higher too.
+**Taking up and leaving lie.** In ordinary talk, repeating the other person's verb shows that their news has been heard and believed. To answer a report without the link, starting from some verb of one's own, is to say that one does not believe it. In a dispute, the elder who judges it repeats each side's last verb before asking the next question, so that neither side can say afterwards that it was not heard.
 
-**The numbers.** A count is what the sea spirit most wants to hear: it tells her what was taken. So catches were counted at sea in foreign numbers, and the foreign numbers, used every day on the water, drove out the native ones on land as well. Scholars think this is how a whole set of numerals came to be borrowed, a process they call "counting under taboo".
+**The open end.** At sea a sentence is left unfinished on purpose. A crew that talks over the day's work on the way home ends on a linking verb, \**sukiɽ-yé* "having gone …", and says no more. In the speakers' belief the sea spirit \**syɨ* listens for the end of a tale, and a voyage whose story is finished before the canoe is on the sand will be finished by her. The missing sentence is spoken on the beach, by the first to step ashore.
+
+**Orders on the water.** The steersman's orders are single verbs, and each paddler answers with the linking form before acting. An order that comes back with the wrong verb was misheard, and is given again.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**doma* | person | |
-| \**suŋe* | man | |
-| \**fene* | woman | |
-| \**kɨʻi* | child | |
-| \**ʻeŋe* | mother | |
-| \**tadu* | father | |
-| \**sulu* | sibling | |
-| \**pahe* | spouse | |
-| \**ʻɨmo* | the dead | Not said at sea |
-| \**wohɨ* | the sea spirit | Not said at sea |
-| \**wobu* | head | |
-| \**dɨla* | eye | |
-| \**paʻo* | hand | |
-| \**sega* | blood | At sea \**fia* |
-| \**megɨ* | sea | At sea *ʻumala* |
-| \**ʻuma* | tide | |
-| \**bɨŋa* | beach | |
-| \**loʻo* | canoe | At sea *nodo* |
-| \**sedi* | paddle; to paddle | |
-| \**hebu* | fish | At sea *kuyo* |
-| \**ʻofo* | turtle | |
-| \**gadɨ* | shark | At sea \**ʻumu* |
-| \**dalo* | river | |
-| \**fia* | rain | |
-| \**holeŋ* | forest; landward | |
-| \**ʻoge* | seaward | |
-| \**leŋa* | palm | |
-| \**hoti* | fire | |
-| \**ʻala* | sun | |
-| \**mɨsa* | the great moon; a month | |
-| \**tɨtɨ* | the small moon; the spring tide | |
-| \**kumɨ* | night | |
-| \**he-* | go | |
-| \**dɨŋi-* | see | |
-| \**gaʻu-* | eat | |
-| \**tule-* | give | |
-| \**fula-* | catch, take | |
-| \**tɨŋa-* | spear | At sea *hama-* |
-| \**diʻa-* | sleep | |
-| \**mope-* | die | |
+| \**ǽtsulɨ́* | person | |
+| \**tɨ́ɽú* | man | |
+| \**ɖætoɳ* | woman | |
+| \**pótló* | child | |
+| \**pyi* | mother | |
+| \**lúsó* | father | |
+| \**móɳa* | sibling | |
+| \**ɖɨs* | spouse | |
+| \**seɽuɖ* | the dead | |
+| \**syɨ* | the sea spirit | Listens for the end of a tale |
+| \**ɳɨpɽæn* | head | |
+| \**ɽu* | eye | |
+| \**eyob* | hand | |
+| \**ɽé* | blood | |
+| \**aɽɨ́ɽ* | sea | |
+| \**lu* | tide | |
+| \**ɖétúv* | beach | |
+| \**béɽotúʈ* | canoe | |
+| \**ʂɨ́ɳ* | paddle; to paddle | |
+| \**kyího* | fish | |
+| \**ɳúmhyák* | turtle | |
+| \**tæɳ* | shark | |
+| \**ayɽu* | river | |
+| \**blúné* | rain | |
+| \**hlusyákú* | forest; landward | |
+| \**bɨ́* | seaward | |
+| \**yʌ́ɳɨ́* | palm | |
+| \**tʌpláp* | fire | |
+| \**pʌ* | sun | |
+| \**ɳum* | the great moon; a month | |
+| \**bávág* | the small moon; the spring tide | |
+| \**nʌ́ɳbʌ* | night | |
+| \**sukiɽ-* | go | |
+| \**dɨɽ-* | see | |
+| \**pɨ́kiyɨ́g-* | eat | |
+| \**súp-* | give | |
+| \**ɳʌ́p-* | catch, take | |
+| \**ligdú-* | spear | |
+| \**ʈloy-* | sleep | |
+| \**ʈím-* | die | |
 
-**Loans.** Beyond the numerals and the sea speech, the language took words for farming from Family 6 and, later, from [[langfam-461n-0234e|Family 1]], whose farmers now hold the forest behind much of the coast.
+**Loans.** Beyond the numerals, a few words for river things came from the foragers of [[langfam-133s-0762e|Family 59]]: \**ɖyels* (weir) became *ɖyél*, and \**jyepʰiɭt* (canoe) became *dyépil*, a small canoe for the rivers. The language had no tones to copy there, and gave both words a high first syllable. It took words for farming from Family 6 and, later, from [[langfam-461n-0234e|Family 1]], whose farmers now hold the forest behind much of the coast.
 
 ### Today
 
 The language has about 280,000 speakers along the coast around 15°S 76°E, all in one branch, 117.1. It forms a chain of fishing villages whose dialects shade into each other; the northern dialects have more loans from Family 1, the southern from Family 6. Almost every adult is bilingual in a language of Family 1 or of Family 59.
 
-The language itself is in steady use in the fishing villages and is passed on to children. The sea speech is weaker. Young men who work ashore or on the boats of other peoples learn it only in part, and in the larger villages it is now used mainly by older fishers and at the yearly blessing of the canoes. The foreign numerals, by contrast, are secure: no one alive knows any others.
+The language itself is in steady use in the fishing villages and is passed on to children. The linking of sentences is weaker. Young men who work ashore or on the boats of other peoples join their sentences with a Family 1 word for "then", and in the larger villages the full chain is now heard mainly from older fishers and at the yearly blessing of the canoes, when the story of the first canoe is passed along the beach from teller to teller. The foreign numerals, by contrast, are secure: no one alive knows any others.

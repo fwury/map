@@ -42,24 +42,28 @@ The ancestor of Family 133 was spoken 9,000 years ago or more in the mountain ra
 |---|---|
 | Spoken | 9,000 years ago or more, around 16°S 139°E |
 | Homeland | cool, extremely wet mountain rainforest at about 1,500 m, running down to the coast; foraging, gardens of tubers and sugar-reeds, pigs kept for feasts |
-| Typology | agglutinative, head-marking; nominative–accusative; verb–object–subject; prepositions |
+| Typology | tonal, with two tones and nasal vowels; agglutinative, head-marking; nominative–accusative; verb–object–subject; prepositions |
 | Signature | six possession classes: food, drink, chew, raising, gift and general |
 | Neighbours then | the ancestors of [[langfam-124s-1401e|Family 86]] to the north, [[langfam-153s-1386e|Family 177]] to the west and [[langfam-131s-1389e|Family 159]] in the high country beyond it |
 
 ### Sounds
 
-**Consonants.** Eighteen, among them a labialised series *kw, gw, ngw*. *ng* is /ŋ/.
+**Consonants.** Fourteen. The only lip stop is the prenasalised *ᵐb*: the family has no *p*, no plain *b*, and no *l*. The prenasalised stops are single consonants that begin with a short nasal. *ⁿj* is the *nj* of *injure*, *ñ* a palatal *n* as in Spanish, *β* a *v* made with both lips, and *ʔ* a catch in the throat.
 
-| | Labial | Alveolar | Velar | Labialised velar | Glottal |
+| | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
-| Voiceless stop | \**p* | \**t* | \**k* | \**kw* | |
-| Voiced stop | \**b* | \**d* | \**g* | \**gw* | |
-| Nasal | \**m* | \**n* | \**ng* | \**ngw* | |
-| Fricative | | \**s* | | | \**h* |
-| Liquid | | \**l*, \**r* | | | |
-| Glide | \**w* | | \**y* | | |
+| Voiceless stop | | \**t* | | \**k* | \**ʔ* |
+| Prenasalised stop | \**ᵐb* | \**ⁿd* | \**ⁿj* | \**ᵑg* | |
+| Nasal | \**m* | \**n* | \**ñ* | | |
+| Fricative | \**β* | \**s* | | | |
+| Tap | | \**r* | | | |
+| Glide | \**w* | | | | |
 
-**Vowels.** Five: *a, e, i, o, u*. **Syllables** are open (CV or V). Stress falls on the second-to-last syllable.
+**Vowels.** Six oral, *a, ɛ, i, ɔ, o, u*, and five nasal, *ã, ɛ̃, ĩ, ɔ̃, ũ*. *ɛ* is the vowel of *bed* and *ɔ* that of *thought*. The set is lopsided: there is an *o* beside *ɔ*, but no *e* beside *ɛ*, and *o* alone has no nasal partner.
+
+**Syllables and tone.** Every syllable is one consonant and one vowel, and has a high tone, marked with an acute accent, or a low one, left unmarked: \**ᵑgɔ́* "stone" is high, \**ᵑgo* "tuber" low. Tone also separates small words from each other: \**si* "night" is low, and the prefix \**sí-* "they", otherwise the same, is high.
+
+**Nasal spread.** A nasal vowel at the end of a stem carries over into a suffix that begins with *β* or *r*, and turns the consonant into *m* or *n*. The object suffix \**-βa* is therefore \**-ma* after \**βĩ* "give", and \**-rá* is \**-ná*. Stops and *s* are not changed, and neither is anything inside a root, as \**sísɛ̃rɔ̃* "pig" shows, where *r* stands after a nasal vowel and stays.
 
 ### Grammar
 
@@ -67,97 +71,97 @@ The ancestor of Family 133 was spoken 9,000 years ago or more in the mountain ra
 
 | | Subject prefix | Object suffix |
 |---|---|---|
-| 1st singular | \**ku-* | \**-ngwe* |
-| 2nd singular | \**mu-* | \**-mo* |
-| 3rd singular | \**a-* | \**-i* |
-| 1st plural | \**gwa-* | \**-ngwani* |
-| 2nd plural | \**moi-* | \**-moni* |
-| 3rd plural | \**ri-* | \**-ri* |
+| 1st singular | \**ma-* | \**-no* |
+| 2nd singular | \**ñó-* | \**-to* |
+| 3rd singular | \**ⁿdɛ-* | \**-βa* |
+| 1st plural | \**kɛ́-* | \**-kĩ* |
+| 2nd plural | \**ᵐbí̃-* | \**-ñũ* |
+| 3rd plural | \**sí-* | \**-rá* |
 
-Tense is shown by a particle before the verb: \**to* past, \**ga* future, none for the present. Negation is \**ke*, before the tense particle.
+The suffixes \**-βa* and \**-rá* become \**-ma* and \**-ná* after a nasal vowel. Tense is shown by a particle before the verb: \**ᵑgá* past, \**wó* future, none for the present. Negation is \**tí̃*, before the tense particle.
 
-**Order.** Verb, object, subject: \**To a-kweri-i kwiro tuma.* "The man killed the pig." Since the verb already shows both, the nouns are often left out. Prepositions precede their nouns; adjectives follow.
+**Order.** Verb, object, subject: \**ᵑgá ⁿdɛ-ⁿjãtɛ́-βa sísɛ̃rɔ̃ βɔka.* "The man killed the pig." Since the verb already shows both, the nouns are often left out. Prepositions precede their nouns; adjectives follow.
 
-**Possession classes.** Body parts and kin take a possessor suffix directly: \**lawi-gu* "my head", \**ngwema-gu* "my mother". Everything else is owned through a **classifier**, which takes the possessor suffix (\**-gu* my, \**-mo* your, \**-na* his or her) and stands before the noun. The classifier says what the owner means to do with it:
+**Possession classes.** Body parts and kin take a possessor suffix directly: \**nárɛ́-sú* "my head", \**ⁿdãsɛ́-sú* "my mother". Everything else is owned through a **classifier**, which takes the possessor suffix (\**-sú* my, \**-to* your, \**-ᵐbá* his or her) and stands before the noun. The classifier says what the owner means to do with it:
 
 | Classifier | Class | Example |
 |---|---|---|
-| \**ka-* | food, to be eaten | \**ka-gu kwiro* "my pig (to eat)" |
-| \**ngwo-* | drink | \**ngwo-gu ruwe* "my water (to drink)" |
-| \**ta-* | things chewed and spat out: sugar-reed, bark, a bitter nut | \**ta-gu sungwe* "my sugar-reed (to chew)" |
-| \**lo-* | things raised or tended: pigs, gardens, fostered children | \**lo-gu kwiro* "my pig (that I raise)" |
-| \**gwa-* | gifts and valuables held for exchange | \**gwa-gu kwiro* "my pig (to give at a feast)" |
-| \**no-* | everything else | \**no-gu ruwe* "my water (for washing)"; \**no-gu laku* "my house" |
+| \**ʔú̃-* | food, to be eaten | \**ʔú̃-sú sísɛ̃rɔ̃* "my pig (to eat)" |
+| \**ⁿjí̃-* | drink | \**ⁿjí̃-sú munĩ* "my water (to drink)" |
+| \**ᵐbó-* | things chewed and spat out: sugar-reed, bark, a bitter nut | \**ᵐbó-sú ⁿdínĩ* "my sugar-reed (to chew)" |
+| \**wã-* | things raised or tended: pigs, gardens, fostered children | \**wã-sú sísɛ̃rɔ̃* "my pig (that I raise)" |
+| \**na-* | gifts and valuables held for exchange | \**na-sú sísɛ̃rɔ̃* "my pig (to give at a feast)" |
+| \**kɔ-* | everything else | \**kɔ-sú munĩ* "my water (for washing)"; \**kɔ-sú ⁿji* "my house" |
 
-The same thing can be in any class, depending on its owner's plans. A pig moves from \**lo-* to \**gwa-* when it is promised at a feast, and to \**ka-* when it is cut up. Many Oceanic languages of Earth have a food classifier beside a general one; this family has six, and they matter socially.
+The same thing can be in any class, depending on its owner's plans. A pig moves from \**wã-* to \**na-* when it is promised at a feast, and to \**ʔú̃-* when it is cut up. Many Oceanic languages of Earth have a food classifier beside a general one; this family has six, and they matter socially.
 
-**Pronouns.** \**ne* I, \**mo* you, \**hi* he or she, \**gwani* we, \**moni* you all, \**rini* they.
+**Pronouns.** \**mu* I, \**ʔa* you, \**rɛ* he or she, \**ñoʔú* we, \**kaka* you all, \**sásí* they.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**To ku-ani-i ka-gu kwiro.* | PAST 1SG-eat-3SG FOOD-1SG pig | I ate my pig. |
-| \**Ga a-taye-i gwa-na kwiro tuma.* | FUT 3SG-give-3SG GIFT-3SG pig man | The man will give away his pig at the feast. |
-| \**A-nuwi-i ngwo-na ruwe gwila.* | 3SG-drink-3SG DRINK-3SG water child | The child is drinking its water. |
-| \**Ke to a-kweri-ngwe hongwa.* | NOT PAST 3SG-kill-1SG ghost | The ghost did not kill me. |
+| \**ᵑgá ma-tɔ́-βa ʔú̃-sú sísɛ̃rɔ̃.* | PAST 1SG-eat-3SG FOOD-1SG pig | I ate my pig. |
+| \**Wó ⁿdɛ-βĩ-ma na-ᵐbá sísɛ̃rɔ̃ βɔka.* | FUT 3SG-give-3SG GIFT-3SG pig man | The man will give away his pig at the feast. |
+| \**ⁿdɛ-wá-βa ⁿjí̃-ᵐbá munĩ rũ.* | 3SG-drink-3SG DRINK-3SG water child | The child is drinking its water. |
+| \**Tí̃ ᵑgá ⁿdɛ-ⁿjãtɛ́-no sɔ́woro.* | NOT PAST 3SG-kill-1SG ghost | The ghost did not kill me. |
 
 ### Speech and use
 
-- **Offering.** A host offers food by putting it in the guest's food class: \**ka-mo...* "your food...", and the guest accepts by repeating it as \**ka-gu* "my food". To refuse after hearing one's own *ka-* is an insult.
-- **Hinting.** To speak of someone's pig with \**ka-na*, "his pig to eat", is a pointed hint that he should kill it and share. To speak of it with \**gwa-na* in public is to commit him to giving it away, and a man who hears his pig so named at a gathering may find it hard to refuse.
-- **Children.** One's own children are inalienable; a fostered child is \**lo-gu gwila*, "my child that I raise". Fostering between families was common, and to call a child by the \**lo-* class in front of it was thought unkind.
+- **Offering.** A host offers food by putting it in the guest's food class: \**ʔú̃-to...* "your food...", and the guest accepts by repeating it as \**ʔú̃-sú* "my food". To refuse after hearing one's own \**ʔú̃-* is an insult.
+- **Hinting.** To speak of someone's pig with \**ʔú̃-ᵐbá*, "his pig to eat", is a pointed hint that he should kill it and share. To speak of it with \**na-ᵐbá* in public is to commit him to giving it away, and a man who hears his pig so named at a gathering may find it hard to refuse.
+- **Children.** One's own children are inalienable; a fostered child is \**wã-sú rũ*, "my child that I raise". Fostering between families was common, and to call a child by the \**wã-* class in front of it was thought unkind.
 - **Marriage.** A betrothed was spoken of in the gift class by both families until the wedding, since a marriage was an exchange; after it, a spouse was inalienable.
 
 ### Vocabulary
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**tuma* | man | |
-| \**sewi* | woman | |
-| \**gwila* | child | |
-| \**ngwema* | mother | Inalienable |
-| \**baku* | father | Inalienable |
-| \**tingwa* | sibling | Inalienable |
-| \**hongwa* | ghost | |
-| \**lawi* | head | Inalienable |
-| \**miro* | eye | |
-| \**reku* | hand | |
-| \**gwaru* | foot | |
-| \**ruwe* | water | |
-| \**kwena* | rain | |
-| \**ngoro* | river | |
-| \**lewa* | sea | |
-| \**dimo* | sun; day | |
-| \**gweni* | night | |
-| \**ngwali* | the great moon; a month | |
-| \**mawe* | the small moon | |
-| \**hapi* | fire | |
-| \**kunu* | stone | |
-| \**tobe* | tree | |
-| \**manga* | forest | |
-| \**gomo* | garden | |
-| \**sungwe* | sugar-reed | |
-| \**kuni* | tuber | |
-| \**kwiro* | pig | |
-| \**bowe* | dog | |
-| \**laku* | house | |
-| \**ani* | eat | |
-| \**nuwi* | drink | |
-| \**taye* | give | |
-| \**kweri* | kill | |
-| \**hire* | see | |
-| \**gwemu* | die | |
-| \**leno* | go | |
-| \**puma* | come | |
-| \**boka* | one | |
-| \**rewo* | two | |
+| \**βɔka* | man | |
+| \**ⁿdoñá̃* | woman | |
+| \**rũ* | child | |
+| \**ⁿdãsɛ́* | mother | Inalienable |
+| \**tɔ́mɔ* | father | Inalienable |
+| \**ñawí̃* | sibling | Inalienable |
+| \**sɔ́woro* | ghost | |
+| \**nárɛ́* | head | Inalienable |
+| \**ⁿjoʔɛ́* | eye | |
+| \**ʔɛ́ki* | hand | |
+| \**ná̃* | foot | |
+| \**munĩ* | water | |
+| \**sɔ́* | rain | |
+| \**ñɔ́* | river | |
+| \**ⁿdakí̃* | sea | |
+| \**tã* | sun; day | |
+| \**si* | night | |
+| \**mũⁿdá* | the great moon; a month | |
+| \**sɛ́ᵑga* | the small moon | |
+| \**ñáβu* | fire | |
+| \**ᵑgɔ́* | stone | |
+| \**ⁿjɔ̃* | tree | |
+| \**ñĩsá* | forest | |
+| \**rɔ́ño* | garden | |
+| \**ⁿdínĩ* | sugar-reed | |
+| \**ᵑgo* | tuber | |
+| \**sísɛ̃rɔ̃* | pig | |
+| \**roni* | dog | |
+| \**ⁿji* | house | |
+| \**tɔ́* | eat | |
+| \**wá* | drink | |
+| \**βĩ* | give | |
+| \**ⁿjãtɛ́* | kill | |
+| \**ʔãwí̃ʔo* | see | |
+| \**kɔ̃ka* | die | |
+| \**ñíᵐbí̃* | go | |
+| \**ñáⁿdɛ̃* | come | |
+| \**nɛsa* | one | |
+| \**βú* | two | |
 
-**Colours.** Three: \**kwesi* (dark), \**loma* (light) and \**riri* (red).
+**Colours.** Three: \**tasa* (dark), \**sáto* (light) and \**ñoki* (red).
 
-**Loans.** The proto-language shows none. When [[langfam-366s-1352e|Family 12]] reached the south of the highlands, Branch 133.1 took from it fowl, gourds and beans with their names: \**ṭə̀k* (fowl) became *tekwa*, \**ḷúk* (gourd) became *luku* and \**ṣə̂p* (bean) became *sepo*, each with a final vowel added, since this family does not allow closed syllables. Fowls were at once placed in the \**lo-* class while alive and the \**ka-* class when killed, like pigs.
+**Loans.** The proto-language shows none. When [[langfam-366s-1352e|Family 12]] reached the south of the highlands, Branch 133.1 took from it fowl, gourds and beans with their names: \**ṭə̀k* (fowl) became *tɔko*, \**ḷúk* (gourd) became *rúku* and \**ṣə̂p* (bean) became *sáβo*, each with a final vowel added, since this family does not allow closed syllables. The high beginning of the falling tone was kept as a high tone, and *p* and *l*, which the family lacks, became *β* and *r*. Fowls were at once placed in the \**wã-* class while alive and the \**ʔú̃-* class when killed, like pigs.
 
 ### In the daughters
 
-- **Branch 133.1** (about 117,000 speakers, around 15°S 140°E, half of them near the coast) has added a seventh class for things caught at sea, which cannot be "raised" but are not yet food. Its word order has drifted to verb–subject–object.
-- **Branch 133.2** (about 31,000, in cold cloud forest around 14°S 140°E, at 1,900 m) has merged the drink and food classes into one, and lost the chew class with the sugar-reed, which does not grow at its height.
+- **Branch 133.1** (about 117,000 speakers, around 15°S 140°E, half of them near the coast) has added a seventh class for things caught at sea, which cannot be "raised" but are not yet food. Its word order has drifted to verb–subject–object. Its nasal vowels have become plain vowels with *ŋ* after them, so it now has closed syllables.
+- **Branch 133.2** (about 31,000, in cold cloud forest around 14°S 140°E, at 1,900 m) has merged the drink and food classes into one, and lost the chew class with the sugar-reed, which does not grow at its height. It keeps the nasal vowels, but has lost the nasal beginning of the prenasalised stops, which are now plain *b, d, j* and *g*.

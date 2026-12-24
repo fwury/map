@@ -37,56 +37,60 @@ The language has no known relatives. It is spoken by a small colony of [[hemgawi
 
 ### Sounds
 
-About eighteen consonants: *p t k q*, *b d g*, *s h*, *m n ŋ*, and the rare uvular nasal *ɴ*, made with the back of the tongue against the uvula, as in a hum with the throat closed; *l r*, *w j*, and the glottal stop, written *'*. Six vowels: *a e i o u* and *y* (/ʏ/, as in German *hübsch*), each short or long; long vowels carry a macron (*ā*). The *y* and the verb-second order are shared with Family 219.
+Sixteen consonants: the stops \**p t k q ɢ* and the affricate \**ts*; the fricatives \**s ɬ x χ*; the nasals \**m n*; and \**l r w y*. \**q* is a *k* made at the very back of the mouth and \**ɢ* the same with voice; it is the only voiced stop, where other languages have *b*, *d* and *g* first. \**x* is the *ch* of *loch*, \**χ* the same sound further back, and \**ɬ* a breathy *l*.
+
+Four vowels, all short: \**a i u* and \**ə*, the weak vowel of English *about*. There is no *e* or *o*. A syllable may begin with a consonant and \**l r w y*, as in \**ɬyəy-* "dive", and may end in one consonant. Stress falls on the last syllable of the root. The language shares its verb-second order with [[langfam-553n-0462e|Family 219]], and three vowels, but none of that family's softened and rounded consonants.
+
+**Hardening.** \**ɢ* loses its voice at the end of a word and before a voiceless consonant, as *d* and *g* do in German, and sounds like \**q*. It keeps its voice before a vowel, \**r*, \**l*, \**w* or \**y*. This gives the wronged suffix, \**-tyiɢ* (see below), two sounds. It ends hard, *-tyiq*, on the names of all who have not paid, and is voiced only in \**-tyiɢ-ru*, on those who have.
 
 ### Grammar
 
-**Verb-second.** The finite verb comes second in the main clause, as in Family 219: any one element can come first, and the rest follows the verb. Nouns take \**-r* for the plural, \**-qa* for the object and \**-ne* for place; verbs take \**-ti* (past) or \**-lu* (future), and person endings.
+**Verb-second.** The finite verb comes second in the main clause, as in Family 219: any one element can come first, and the rest follows the verb. Nouns take \**-qin* for the plural, \**-χi* for the object and \**-ɬyi* for place; verbs take \**-ɬa* (past) or \**-ɢya* (future), and person endings.
 
 **Wronged names.** The family's signature. Names of places and of peoples carry one of three **standings**, as a suffix before any case ending:
 
 | Standing | Suffix | Used for |
 |---|---|---|
 | Friendly | none | places and peoples at peace with the colony |
-| Unknown | \**-ke* | strangers, and coasts not yet judged |
-| Wronged | \**-'ūn* | every place where Hemgawi were killed for their pelts, and every people who did it |
+| Unknown | \**-ɢi* | strangers, and coasts not yet judged |
+| Wronged | \**-tyiɢ* | every place where Hemgawi were killed for their pelts, and every people who did it |
 
-A wronged name can never lose its suffix. Children learn the wronged places in long songs, a verse for each, and the songs are centuries old. A people can be moved from unknown to friendly, but never from wronged to friendly; the most it can earn is a second suffix, \**-'ūn-sa* "wronged, and mourned with us", given to those who have paid for a killing and joined the laments.
+A wronged name can never lose its suffix. Children learn the wronged places in long songs, a verse for each, and the songs are centuries old. A people can be moved from unknown to friendly, but never from wronged to friendly; the most it can earn is a second suffix, \**-tyiɢ-ru* "wronged, and mourned with us", given to those who have paid for a killing and joined the laments.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Taŋvala'ūnne ɴukti ōmyr.* | Long.Skerry-WRONGED-at die-PAST grandmother-PL | At Long Skerry (where we were wronged) our grandmothers died. |
-| \**Tavluke tōkti ŋārane.* | human-UNKNOWN come-PAST shore-at | Humans (strangers) came to the shore. |
+| \**Apkalqawəstyiɢɬyi χatɬa asaqin.* | Long.Skerry-WRONGED-at die-PAST grandmother-PL | At Long Skerry (where we were wronged) our grandmothers died. |
+| \**Waɢuxɢi riχɬa wəwakɬyi.* | human-UNKNOWN come-PAST shore-at | Humans (strangers) came to the shore. |
 
 ### Speech and use
 
-A stranger who lands is spoken of with \**-ke* until the colony has watched them through a full great-moon. To drop the wronged suffix from a place, even by a slip, is a betrayal of the dead, and the speaker must sing that place's verse in public. The islanders of Family 219 have always been friendly, and are named bare. The greeting is "is the sea kind?" (\**Hāla ēli?*), answered "kind to us".
+A stranger who lands is spoken of with \**-ɢi* until the colony has watched them through a full great-moon. To drop the wronged suffix from a place, even by a slip, is a betrayal of the dead, and the speaker must sing that place's verse in public. The islanders of Family 219 have always been friendly, and are named bare. The greeting is "is the sea kind?" (\**Ku sari?*), answered "kind to us".
 
 ### Vocabulary
 
 | Proto-form | Meaning |
 |---|---|
-| \**ōru* | person, one of us |
-| \**tawlu* | human |
-| \**hāla* | sea |
-| \**ŋāra* | shore |
-| \**sekko* | skerry |
-| \**daɴa* | pelt |
-| \**ōmy* | grandmother |
-| \**mēja* | mother |
-| \**kina* | pup, child |
-| \**qolu* | fish |
-| \**jēpa* | squid |
-| \**ūɴe* | current |
-| \**baŋi* | lament |
-| \**ɴuk-* | die |
-| \**tōk-* | come |
-| \**sēm-* | dive |
-| \**lū-* | see |
-| \**ēli* | kind, gentle |
+| \**lutsyu* | person, one of us |
+| \**waɢux* | human |
+| \**ku* | sea |
+| \**wəwak* | shore |
+| \**apkal* | skerry |
+| \**ɬupa* | pelt |
+| \**asa* | grandmother |
+| \**kay* | mother |
+| \**xyaɬ* | pup, child |
+| \**ana* | fish |
+| \**ləsəm* | squid |
+| \**ɢarwuk* | current |
+| \**χi* | lament |
+| \**χat-* | die |
+| \**riχ-* | come |
+| \**ɬyəy-* | dive |
+| \**qəs-* | see |
+| \**sari* | kind, gentle |
 
 ### Today
 
-About 500 people speak the language, on the shores of an island around 55°N 46°E. All speak the island language of Family 219 as well, and many also a Family 66 language; from 219 come *hesk* (guest), from \**hesk*, and *tēsa* (barley), from \**tejsa*. Children still learn it at the haul-out, but the colony is very small, and the language is critically endangered.
+About 500 people speak the language, on the shores of an island around 55°N 46°E. All speak the island language of Family 219 as well, and many also a Family 66 language; from 219 come *kup* (guest), from \**kuf*, since the language has no *f*, and *tyar* (barley), from \**tʲar*, its soft \**tʲ* split into *t* and *y*. Children still learn it at the haul-out, but the colony is very small, and the language is critically endangered.

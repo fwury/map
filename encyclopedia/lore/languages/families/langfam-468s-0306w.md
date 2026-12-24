@@ -143,13 +143,13 @@ The third person has **three genders**, masculine, feminine and neuter, in both 
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**ye* | \**hwa* |
-| 2nd | \**ttu* | \**ttuxa* |
+| 1st | \**tsi* | \**hwa* |
+| 2nd | \**kku* | \**kkuxa* |
 | 3rd masculine | \**so* | \**son* |
-| 3rd feminine | \**sæ* | \**sæn* |
+| 3rd feminine | \**nyo* | \**nyon* |
 | 3rd neuter | \**sy* | \**syn* |
 
-Pronouns take the noun endings but keep their own vowel: \**yeu* (me), \**soen* (his).
+Pronouns take the noun endings but keep their own vowel: \**tsiu* (me), \**soen* (his).
 
 Gender follows the speakers' beliefs about persons, not grammar:
 - men and male animals that have a name are masculine; women and named female animals are feminine;
@@ -170,7 +170,7 @@ A hundred is \**kkwamma*.
 
 ### Word order
 
-**Verb-second.** In a main clause the verb is always the second element. The first place may be taken by the subject, the object, a demonstrative, a place or a time, usually whatever the sentence is about; the subject then follows the verb. In a subordinate clause, introduced by \**ho* (that) or \**ke* (who, which), the verb goes to the end. Adjectives and possessors come before the noun.
+**Verb-second.** In a main clause the verb is always the second element. The first place may be taken by the subject, the object, a demonstrative, a place or a time, usually whatever the sentence is about; the subject then follows the verb. In a subordinate clause, introduced by \**ho* (that) or \**tta* (who, which), the verb goes to the end. Adjectives and possessors come before the noun.
 
 ### Examples
 
@@ -178,9 +178,9 @@ A hundred is \**kkwamma*.
 |---|---|---|
 | \**Ttær toskkælen kkællo.* | ram.NOM.PL go.PST-UP-3PL.PST summer.pasture-LOC | The rams went up to the summer pasture. |
 | \**Kkællo toskkælen ttær.* | summer.pasture-LOC go.PST-UP-3PL.PST ram.NOM.PL | To the summer pasture the rams went up. |
-| \**Nunwa ppirkkæle sæ.* | DEM.DOWN.FAR come-UP-PST.3SG 3SG.F | From down there she came up. |
-| \**Ye ccyrik ho ttek kkopnune.* | 1SG know-1SG that sheep fall-DOWN-PST.3SG | I know that the sheep fell down the slope. |
-| \**Tsakka tteki ttarhlatik ye hlatwa.* | ten sheep-ACC.PL drive-ACROSS-1SG 1SG DEM.ACROSS.FAR | I am driving ten sheep across, over there. |
+| \**Nunwa ppirkkæle nyo.* | DEM.DOWN.FAR come-UP-PST.3SG 3SG.F | From down there she came up. |
+| \**Tsi ccyrik ho ttek kkopnune.* | 1SG know-1SG that sheep fall-DOWN-PST.3SG | I know that the sheep fell down the slope. |
+| \**Tsakka tteki ttarhlatik tsi hlatwa.* | ten sheep-ACC.PL drive-ACROSS-1SG 1SG DEM.ACROSS.FAR | I am driving ten sheep across, over there. |
 | \**Hlotto kkwæte ccalu.* | cairn take-PST.3SG stone-ACC | The cairn has taken a stone (someone has died). |
 
 ### Speech and use
@@ -416,7 +416,7 @@ The words that branch 1.2 of Family 1 took from 20.1's forebears were borrowed b
 | Proto-20.1 | Gloss | Translation |
 |---|---|---|
 | \**Ter doskelen-sik kelo.* | ram.NOM.PL go.PST-UP-3PL.PST-TRACE summer.pasture-LOC | The rams went up to the summer pasture (the tracks show it). |
-| \**Ye čirig o teg kobnune.* | 1SG know-1SG that sheep fall-DOWN-PST.3SG | I know that the sheep fell down the slope. |
+| \**Dzi čirig o teg kobnune.* | 1SG know-1SG that sheep fall-DOWN-PST.3SG | I know that the sheep fell down the slope. |
 | \**Ła teg kobnune-sik.* | the sheep fall-DOWN-PST.3SG-TRACE | The sheep fell down the slope (I can see from the traces). |
 
 **New words.**

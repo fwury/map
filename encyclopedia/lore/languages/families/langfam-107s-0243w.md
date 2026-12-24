@@ -41,10 +41,11 @@ The language has no known relatives. Its ancestor, which scholars call Pre-196, 
 
 ### Sounds
 
-- **Consonants** (sixteen): *p, t, k, ʔ* (glottal stop), *ts*, *s, x* (the *ch* of "loch"), *h*, *m, n*, the **voiceless nasals** *m̥, n̥* (breathed, as in a whisper), *l, r*, *w, y*.
-- **Vowels**: five full vowels, *a, e, i, o, u*, and three **reduced** ones, written with a breve (*ă, ĕ, ŏ*), which stand in endings and at the end of a few words.
-- **Stress** falls on the first syllable. Endings are unstressed, so they always have reduced vowels.
-- **Where the voiceless nasals came from.** Most words with *m̥* and *n̥* belong to the ice register or to quiet and stillness: \**n̥oka* "be quiet", \**m̥osă* (?) "whisper". Scholars think they began as the whispered nasals of the register and spread into ordinary speech, helped by the same sounds in Family 113 next door.
+- **Consonants** (thirteen): *p, t, k*, *kʷ* (a *k* with rounded lips, as in "queen", but one sound), *ʔ* (the glottal stop), *ts* (as in "cats"), *s, h*, *m, n*, *l*, *w, y*. There is no *r*.
+- **Vowels**: seven, *i, e, ɛ, a, ɔ, o, u*, where *ɛ* and *ɔ* are the open vowels of "bet" and British "lot" and *e* and *o* the closed ones. Each may be short or long; *ː* marks the long ones.
+- **Syllables**: a vowel, with at most one consonant on each side. *p, t, k, ʔ, m, n, s* and *l* may close a syllable; *kʷ*, *ts*, *h*, *w* and *y* may not.
+- **Stress** falls on the last syllable of the stem, never on an ending. There is no tone.
+- **Sounds that survive a whisper.** A whisper takes the voice out of speech, and with it most of what tells one tone from another, or a voiced sound from a voiceless one. This language loses very little by that: it has no tones and no voiced stops, and it tells words apart by vowel quality and by length, which a whisper keeps. Only *m, n, l, w* and *y* change much; whispered, they are no more than breath through the nose, past the tongue or between the lips. A whispered *h* cannot be heard at all, so on the ice words with *h* are said with *ʔ* instead. Whether the ice register shaped the sounds or only found them convenient, no one can say.
 
 ### Grammar
 
@@ -52,33 +53,34 @@ The language has no known relatives. Its ancestor, which scholars call Pre-196, 
 
 | | Singular | Plural |
 |---|---|---|
-| Absolutive (object; intransitive subject) | none | \**-ăn* |
-| Ergative (transitive subject) | \**-ĕt* | \**-ŏtă* |
-| Locative (at, on, in) | \**-ĕ* | \**-ăyĕ* |
+| Absolutive (object; intransitive subject) | none | \**-it* |
+| Ergative (transitive subject) | \**-o* | \**-olu* |
+| Locative (at, on, in) | \**-ɛ* | \**-ɛyo* |
 
-An ending replaces a final vowel: \**pina* "man", ergative \**pinĕt*.
+An ending takes the place of a final vowel, and if that vowel was long, the ending is long in its stead: \**suʔpi* "grandmother", ergative \**suʔpo*, but \**loyiː* "man", ergative \**loyoː*.
 
-**Verbs** end in one fused ending for tense and the absolutive's person: present \**-ăm* (me), \**-ĕs* (you), none (him, her, it); past \**-ŏm*, \**-ŏs*, \**-ŏ*.
+**Verbs** end in one fused ending for tense and the absolutive's person: present \**-en* (me), \**-ek* (you), none (him, her, it); past \**-un*, \**-uk*, \**-u*.
 
-**Order.** Object, verb, subject: \**Ruka xatŏ pinĕt* "the man killed the deer", literally "deer killed man-by". An intransitive clause is verb–subject. On Earth, object-first order is rare; the best-known example is Hixkaryana of the Amazon.
+**Order.** Object, verb, subject: \**Kʷeyɔm mɛpu loyoː* "the man killed the deer", literally "deer killed man-by". An intransitive clause is verb–subject. On Earth, object-first order is rare; the best-known example is Hixkaryana of the Amazon.
 
 ### The ice register
 
 On a glacier, or close under one, the language changes:
 - **It is whispered.** Every voiced sound is said without voice. In the speakers' belief, the ice listens, and a loud voice wakes it: icefalls, crevasses opening, avalanches.
-- **The ice is not named.** The word for ice, \**ʔolapa*, is replaced by \**kuma* "grandmother", and glacier words by kin words: a crevasse is "grandmother's mouth", meltwater "grandmother's milk".
-- **No names, no laughter.** People on the ice are called by their place in the line of walkers, as on a rope, and laughter is forbidden.
+- **The ice is not named.** The word for ice, \**pusɔkʷaːp*, is replaced by \**suʔpi* "grandmother", and glacier words by kin words: a crevasse is "grandmother's mouth", meltwater "grandmother's milk".
+- **No cracking sounds.** Even whispered, *ts* and a final *p, t* or *k* are sharp, and are thought too like the crack of splitting ice. On the ice *ts* is softened to *s*, and the final stops all become *ʔ*, so that \**sulup* "grazer" is whispered *suluʔ*.
+- **Nothing is said twice.** A listener who has heard touches the speaker's sleeve; one who has not, tugs it, and the words are repeated close to the ear.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Pina ʔaxŏ ʔolapĕt.* | man take.PST.3 ice-ERG | The ice took the man. (Said in a valley.) |
-| \**Pina ʔaxŏ kumĕt.* | man take.PST.3 grandmother-ERG | The ice took the man. (Whispered, in the ice register.) |
+| \**Loyiː tɔmu pusɔkʷaːpo.* | man take.PST.3 ice-ERG | The ice took the man. (Said in a valley.) |
+| \**Loyiː tɔmu suʔpo.* | man take.PST.3 grandmother-ERG | The ice took the man. (Whispered, in the ice register.) |
 
 ### Speech and use
 
-- **Crossing.** Before stepping onto the ice, the leader says aloud \**N̥oka!* "Quiet!", and from then on the party whispers. The first to speak aloud again, on the far side, thanks "grandmother" for letting them pass.
+- **Crossing.** Before stepping onto the ice, the leader says aloud \**Eːtan!* "Quiet!", and from then on the party whispers. The first to speak aloud again, on the far side, thanks "grandmother" for letting them pass.
 - **Indoors** the register is used for sad news and for speaking of the dead, who are thought to lie in the ice.
 - **Loud people** are teased as "icefall-wakers"; a soft voice is a sign of good upbringing.
 
@@ -86,28 +88,28 @@ On a glacier, or close under one, the language changes:
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**pina* | man | |
-| \**ʔelo* | woman | |
-| \**tsimo* | child | |
-| \**kuma* | grandmother | Also the ice, in the ice register |
-| \**ʔolapa* | ice, glacier | Never said on the ice |
-| \**yaxo* | crevasse | On the ice: "grandmother's mouth" |
-| \**wesu* | meltwater | On the ice: "grandmother's milk" |
-| \**tamo* | stone | |
-| \**kiʔa* | sun | |
-| \**tsulo* | the great moon | |
-| \**ruka* | deer | |
-| \**pewa* | wild woolly grazer | |
-| \**tulu* | wild tuber | An areal word; compare Family 54 \**tulka* |
-| \**helo* | fire | |
-| \**kono* | house | |
-| \**ʔax-* | take | |
-| \**xat-* | kill | |
-| \**sun-* | see | |
-| \**n̥oka* | be quiet | Also the command "quiet!" |
+| \**loyiː* | man | |
+| \**upu* | woman | |
+| \**yusiʔpuː* | child | |
+| \**suʔpi* | grandmother | Also the ice, in the ice register |
+| \**pusɔkʷaːp* | ice, glacier | Never said on the ice |
+| \**seːkʷisup* | crevasse | On the ice: "grandmother's mouth" |
+| \**pɔlɔːk* | meltwater | On the ice: "grandmother's milk" |
+| \**keːl* | stone | |
+| \**letmɔːm* | sun | |
+| \**tam* | the great moon | |
+| \**kʷeyɔm* | deer | |
+| \**sulup* | wild woolly grazer | |
+| \**tulɔk* | wild tuber | An areal word; compare Family 54 \**tulɨ́ka* |
+| \**ɔkniːk* | fire | |
+| \**kʷiʔyaː* | house | |
+| \**tɔm-* | take | |
+| \**mɛp-* | kill | |
+| \**kʷun-* | see | |
+| \**eːtan* | be quiet | Also the command "quiet!" |
 
-**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] in the lower valleys the language took *rută* "meltwater channel, ditch" from Proto-1.2 \**rouð* "flowing water" (Family 1 \**rūd-*). Being a foreign word, it is one of the few water words allowed on the ice.
+**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] in the lower valleys the language took *mɔːk* "meltwater channel, ditch" from Proto-1.2 \**mouɣ* "flowing water" (Family 1 \**mūg-*), with *k* for the *ɣ* it lacks. Being a foreign word, it is one of the few water words allowed on the ice.
 
 ### Today
 
-About 8,200 people speak the language, in the highest valleys around 11°S 25°W. Nearly all adults also speak a Family 1 language, used for trade in the lower valleys, and some young families now raise children in it. The ice register is still used by everyone who crosses the glaciers, including Family 1 speakers who travel with them, who whisper in their own language. The language is endangered: it is still spoken by children in the upper valleys, but by fewer each generation.
+About 8,200 people speak the language, in the highest valleys around 11°S 25°W. Nearly all adults also speak a Family 1 language, used for trade in the lower valleys, and some young families now raise children in it. The ice register is still used by everyone who crosses the glaciers, including Family 1 speakers who travel with them, who whisper in their own language. Young speakers have begun to use the softened final *ʔ* of the ice aloud at home. The language is endangered: it is still spoken by children in the upper valleys, but by fewer each generation.

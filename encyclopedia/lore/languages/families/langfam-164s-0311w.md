@@ -42,36 +42,39 @@ The ancestor of the family was spoken 9,000 years ago or more, on some of the we
 |---|---|
 | Spoken | 9,000 years ago or more, around 16°S 31°W |
 | Homeland | cold, extremely wet páramo of bogs and cushion plants about 2,900 m up, above dripping temperate rainforest; hunting deer, gathering bog tubers, cutting peat |
-| Typology | agglutinative and suffixing; ergative–absolutive; free word order, verb-final by default; four noun classes by humanness and sex; case stacking |
+| Typology | agglutinative, suffixing and tonal; ergative–absolutive; free word order, verb-final by default; four noun classes by humanness and sex; case stacking |
 | Signature | kin-chain reference: people are named by possessive chains ("my mother's brother's daughter"), and each link carries the cases of all the links above it |
 | Neighbours then | the ancestors of the other highland relics to the east, [[langfam-181s-0274w|Family 107]], [[langfam-166s-0278w|Family 150]] and [[langfam-154s-0279w|Family 76]]; perhaps the trappers of [[langfam-180s-0356w|Family 104]] to the southwest |
 
 ### Sounds
 
-**Consonants.** Twenty-five, including a set of **voiceless nasals**, *hm, hn, hŋ*, breathed through the nose without voice, and the hissed lateral *ł*.
+**Consonants.** Only seven, one of the smallest sets known in any human language. Rotokas, on the Earth island of Bougainville, manages with about as few.
 
-| | Labial | Alveolar | Lateral | Palatal | Velar | Glottal |
-|---|---|---|---|---|---|---|
-| Stop | \**p, b* | \**t, d* | | | \**k, g, kw, gw* | |
-| Affricate | | \**ts* | \**tł* | | | |
-| Fricative | | \**s* | \**ł* | | \**x* | \**h* |
-| Nasal | \**m* | \**n* | | | \**ŋ* | |
-| Voiceless nasal | \**hm* | \**hn* | | | \**hŋ* | |
-| Liquid, glide | \**w, hw* | \**r* | \**l* | \**y* | | |
+| | Labial | Alveolar | Velar |
+|---|---|---|---|
+| Voiceless stop | \**p* | \**t* | \**k* |
+| Voiced stop | \**b* | | \**g* |
+| Nasal | \**m* | \**n* | |
 
-**Vowels.** Five, *a, e, i, o, u*, each short or long; long vowels are written double: \**tsiina* "woman", \**hmaaku* "person". Stress falls on the first syllable. Syllables are CV or CVV, and only *ŋ* may close a word.
+There is no *d*, no *s* and no *l* or *r*. Between vowels the two voiced stops were loose: \**b* was close to [w] and \**g* to a voiced [ɣ], so \**nábu* "head" was said [náwu].
+
+**Vowels.** Five, *a, e, i, o, u*.
+
+**Syllables and tones.** A syllable is a vowel, usually with a consonant before it, and with *m* or *n* at most after it. Each is high (written *á*) or low (unmarked). \**Pó* "I" is high, \**ba* "you" low. With so few sounds, words are long, and many differ in tone more than in anything else.
+
+**The stairs.** The genitive ending \**-ké* was once a low syllable and a high one. The low syllable is gone, but it still pushes the voice down, so that every \**-ké* is high and yet one step below the high tone before it. The three genitives of \**pó-ké-ké-ké* go down like stairs. Many languages of West Africa have such **downstep**. Here it lets a listener count the links of a chain of relatives by ear.
 
 ### Grammar
 
-**Noun classes.** Every noun belongs to one of four classes, by humanness and sex: **I** men, **II** women, **III** other living beings (animals, spirits and ghosts), **IV** things. Class is not marked on the noun itself, but the verb agrees with its absolutive noun: \**-ku* (I), \**-łi* (II), \**-hma* (III), \**-to* (IV). Many kin nouns, like \**goru* "sibling" and \**bilu* "child", say nothing of sex; the verb's agreement does.
+**Noun classes.** Every noun belongs to one of four classes, by humanness and sex: **I** men, **II** women, **III** other living beings (animals, spirits and ghosts), **IV** things. Class is not marked on the noun itself, but the verb agrees with its absolutive noun: \**-pe* (I), \**-ní* (II), \**-mám* (III), \**-tu* (IV). Many kin nouns, like \**kigame* "sibling" and \**tógún* "child", say nothing of sex; the verb's agreement does.
 
-**Cases.** The language is **ergative**: the doer of a transitive act takes \**-ri*, while the object of a transitive verb and the subject of an intransitive one stand bare. Other cases are the genitive \**-ła*, dative \**-ŋu*, locative \**-ke* and ablative \**-tsi*.
+**Cases.** The language is **ergative**: the doer of a transitive act takes \**-bí*, while the object of a transitive verb and the subject of an intransitive one stand bare. Other cases are the genitive \**-ké*, dative \**-nu*, locative \**-gí* and ablative \**-pin*.
 
-**Case stacking.** A possessor takes the genitive and then **copies every case of the noun it belongs to**. "The child" as a doer is \**bilu-ri*; "the sibling's child" as a doer is \**goru-ła-ri bilu-ri*; and in a longer chain each possessor adds a genitive for each step it stands from the head. Here it runs without limit, because of the signature.
+**Case stacking.** A possessor takes the genitive and then **copies every case of the noun it belongs to**. "The child" as a doer is \**tógún-bí*; "the sibling's child" as a doer is \**kigame-ké-bí tógún-bí*; and in a longer chain each possessor adds a genitive for each step it stands from the head. Here it runs without limit, because of the signature.
 
-**Verbs** add aspect, then agreement: imperfective (bare), perfective \**-ni*, future \**-tła*. The negative is a prefix, \**ga-*. Persons are not marked on the verb.
+**Verbs** add aspect, then agreement: imperfective (bare), perfective \**-te*, future \**-bú*. The negative is a prefix, \**im-*. Persons are not marked on the verb.
 
-**Pronouns** are \**ta* (I), \**ko* (you), \**taaŋ* (we), \**kooŋ* (you all). For the third person a demonstrative \**hi-* takes the class ending: \**hi-ku* "he", \**hi-łi* "she", \**hi-hma* "it (a creature)", \**hi-to* "it (a thing)".
+**Pronouns** are \**pó* (I), \**ba* (you), \**póm* (we), \**bam* (you all). For the third person a demonstrative \**i-* takes the class ending: \**i-pe* "he", \**i-ní* "she", \**i-mám* "it (a creature)", \**i-tu* "it (a thing)".
 
 **Word order** is free, since case and agreement show the roles; the verb comes last unless something else is stressed by putting it at the end.
 
@@ -79,18 +82,18 @@ The ancestor of the family was spoken 9,000 years ago or more, on some of the we
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ŋoła-ri gwiiki gwii-ni-hma.* | man-ERG deer hunt-PFV-III | The man killed the deer. |
-| \**Ta-ła-ła eeka-ła goru baa-ni-ku.* | 1SG-GEN-GEN mother-GEN sibling come-PFV-I | My mother's brother came. (Only the verb's class I shows that the sibling is a man.) |
-| \**Ta-ła-ła-ła-ri eeka-ła-ła-ri goru-ła-ri bilu-ri hwoota kebe-ni-to.* | 1SG-GEN-GEN-GEN-ERG mother-GEN-GEN-ERG sibling-GEN-ERG child-ERG fire carry-PFV-IV | My mother's sibling's child carried the fire. |
-| \**Hŋeela ga-baa-tła-to.* | rain NEG-come-FUT-IV | The rain will not come. (A stock joke: it always does.) |
+| \**Unakú-bí kimé múmun-te-mám.* | man-ERG deer hunt-PFV-III | The man killed the deer. |
+| \**Pó-ké-ké ítegim-ké kigame nanná-te-pe.* | 1SG-GEN-GEN mother-GEN sibling come-PFV-I | My mother's brother came. (Only the verb's class I shows that the sibling is a man.) |
+| \**Pó-ké-ké-ké-bí ítegim-ké-ké-bí kigame-ké-bí tógún-bí námó énika-te-tu.* | 1SG-GEN-GEN-GEN-ERG mother-GEN-GEN-ERG sibling-GEN-ERG child-ERG fire carry-PFV-IV | My mother's sibling's child carried the fire. |
+| \**Nigébem im-nanná-bú-tu.* | rain NEG-come-FUT-IV | The rain will not come. (A stock joke: it always does.) |
 
 ### Speech and use
 
-- **Names are kept close.** A person's name, \**hnoopa*, is spoken only by their mother and spouse. Everyone else refers to them by a chain from the speaker: "my father's sister's son". This is why the case stacking grew so deep.
-- **Short chains are close.** The shortest true chain is the friendly one. A longer chain, going round by way of a spouse or a grandparent, is polite and distant; choosing a long chain for someone close is a reproach.
+- **Names are kept close.** A person's name, \**naká*, is spoken only by their mother and spouse. Everyone else refers to them by a chain from the speaker: "my father's sister's son". This is why the case stacking grew so deep.
+- **Short chains are close.** The shortest true chain is the friendly one. A longer chain, going round by way of a spouse or a grandparent, is polite and distant, and its genitives walk the voice down to its lowest notes; choosing a long chain for someone close is a reproach.
 - **In-laws** are never addressed by a short chain, but always in full: "my spouse's mother".
-- **Meeting strangers.** Strangers on the bog paths trade chains until a shared relative turns up, then call each other by the chain through that person. The opening question is \**Na-ła ko?* ("Whose are you?").
-- **The dead** keep their chains but lose the genitive of the living: they are "from my mother" (\**eeka-tsi*), with the ablative, not "my mother's".
+- **Meeting strangers.** Strangers on the bog paths trade chains until a shared relative turns up, then call each other by the chain through that person. The opening question is \**Ná-ké ba?* ("Whose are you?").
+- **The dead** keep their chains but lose the genitive of the living: they are "from my mother" (\**ítegim-pin*), with the ablative, not "my mother's".
 
 ### Vocabulary
 
@@ -98,46 +101,46 @@ The vocabulary is that of hunters and gatherers on cold, sodden ground: many wor
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hmaaku* | person | |
-| \**ŋoła* | man | Class I |
-| \**tsiina* | woman | Class II |
-| \**bilu* | child | Class I or II by sex |
-| \**eeka* | mother | |
-| \**tłoope* | father | |
-| \**goru* | sibling | Class I or II by sex |
-| \**riiŋa* | spouse | |
-| \**hnoopa* | name | |
-| \**hwiiłe* | ghost | Class III |
-| \**łoonu* | spirit of the bog | Class III |
-| \**hŋeełe* | head | |
-| \**tsoo* | eye | |
-| \**reeki* | hand; five | |
-| \**hmiise* | moss | |
-| \**łeeku* | cushion plant | |
-| \**pootłe* | bog | |
-| \**kuuru* | peat | |
-| \**iiro* | water | |
-| \**teeŋa* | stream | |
-| \**hŋeela* | rain | The general word |
-| \**tłiitłi* | drizzle | |
-| \**gooma* | downpour | |
-| \**suuwo* | mist | |
-| \**hwoota* | fire | |
-| \**daari* | sun | |
-| \**łoomi* | the great moon; a month | |
-| \**tsitsu* | the small moon | |
-| \**gwiiki* | deer | Class III |
-| \**makoo* | bog tuber | |
-| \**tłiiko* | bird | Class III |
-| \**baa-* | come | |
-| \**tłe-* | go | |
-| \**gwii-* | hunt | |
-| \**kebe-* | carry | |
-| \**iki*, \**tsoŋa*, \**łeeru* | one, two, three | |
+| \**buko* | person | |
+| \**unakú* | man | Class I |
+| \**pákó* | woman | Class II |
+| \**tógún* | child | Class I or II by sex |
+| \**ítegim* | mother | |
+| \**pétaki* | father | |
+| \**kigame* | sibling | Class I or II by sex |
+| \**mompénem* | spouse | |
+| \**naká* | name | |
+| \**timka* | ghost | Class III |
+| \**kamnó* | spirit of the bog | Class III |
+| \**nábu* | head | |
+| \**gímtín* | eye | |
+| \**mipí* | hand; five | |
+| \**kugén* | moss | |
+| \**kúmúbe* | cushion plant | |
+| \**kuka* | bog | |
+| \**gukote* | peat | |
+| \**kítego* | water | |
+| \**gátú* | stream | |
+| \**nigébem* | rain | The general word |
+| \**maniním* | drizzle | |
+| \**gómníbi* | downpour | |
+| \**bimká* | mist | |
+| \**námó* | fire | |
+| \**otí* | sun | |
+| \**nekápí* | the great moon; a month | |
+| \**nempá* | the small moon | |
+| \**kimé* | deer | Class III |
+| \**míme* | bog tuber | |
+| \**nemká* | bird | Class III |
+| \**nanná-* | come | |
+| \**támá-* | go | |
+| \**múmun-* | hunt | |
+| \**énika-* | carry | |
+| \**némú*, \**kukébón*, \**gipémú* | one, two, three | |
 
-**Loans.** None into the proto can be shown. In the branches, [[langfam-461n-0234e|Family 1]], which now holds half the family's borders, gave \**misa* (sheep) as 119.2 *miisa*, and \**kʰaš* (grain) as 119.1 *kaasi*.
+**Loans.** None into the proto can be shown. In the branches, [[langfam-461n-0234e|Family 1]], which now holds half the family's borders, gave \**misa* (sheep) as 119.2 *míta*, and \**kʰoš* (grain) as 119.1 *kóti*. Neither branch has an *s*, and both put *t* in its place.
 
 ### In the daughters
 
-- **Branch 119.1** (about 185,000 speakers, around 17°S 30°W, mostly in the rainforest below the páramo at about 2,750 m) stops stacking after two links: deeper possessors take a single linker \**-łaa*. Personal names have come into everyday use in its farming valleys, and the chains are now mostly formal.
+- **Branch 119.1** (about 185,000 speakers, around 17°S 30°W, mostly in the rainforest below the páramo at about 2,750 m) stops stacking after two links: deeper possessors take a single linker *-ká*, on one level note. Personal names have come into everyday use in its farming valleys, and the chains are now mostly formal.
 - **Branch 119.2** (about 87,000, around 16°S 28°W, on the open páramo at about 3,250 m, close to freezing) keeps full stacking and the name custom. Its herders took sheep from Family 1, and put them in class IV with things, not in class III with wild animals: a herd animal is property.

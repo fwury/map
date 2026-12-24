@@ -202,7 +202,7 @@ The vocabulary is that of night hunters of a warm forest: roosts, hollows, ruins
 | \**wi-ha* | take | |
 | \**hu* | one | Counting is by hoots: \**hu-hu* two, \**hu-hu-hu* three |
 
-**Loans.** The Mukpik cannot copy the sounds of their neighbours and took nothing from them. Outward, the going-call went into the speech of the coast: the word of [[langfam-273n-1475e|Family 168]] for the night-bird, \**hohi*, copies \**ho-hi*, and the same family's omen evidential grew from hearing it. The great families that later surrounded the Mukpik, the Nahkhē of [[langfam-443n-1188e|Family 14]] and the farmers of [[langfam-434n-1542e|Family 3]], arrived thousands of years after the proto-language; the Mukpik name them, like all others, \**hurr-ha*.
+**Loans.** The Mukpik cannot copy the sounds of their neighbours and took nothing from them. Outward, the going-call went into the speech of the coast: the people of [[langfam-273n-1475e|Family 168]] took it for the call of their night-bird, and that family's omen evidential grew from hearing it. The great families that later surrounded the Mukpik, the Nahkhē of [[langfam-443n-1188e|Family 14]] and the farmers of [[langfam-434n-1542e|Family 3]], arrived thousands of years after the proto-language; the Mukpik name them, like all others, \**hurr-ha*.
 
 ### In the daughters
 

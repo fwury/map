@@ -10,35 +10,60 @@ dd -> nd
 jj -> ñj
 gg -> ŋg
 
-# 2. The palatal stops become fricatives: c > sh, j > zh.
+# 2. An r in the second syllable is anticipated: a dental or palatal stop at the
+#    start of the word gains an r of its own (tiiru > triiru).
+#([tdcj])({V}+r) => #\1r\2
+
+# 3. The palatal stops become fricatives: c > sh, j > zh.
+cr -> ṣ
+jr -> ẓ
 c -> sh
 j -> zh
 
-# 3. Velars before a front vowel become palatal stops (a new c and j).
+# 4. Velars before a front vowel become palatal stops (a new c and j).
 kk -> cc / _{FRONT}
 k -> c / _{FRONT}
 g -> j / _{FRONT}
 
-# 4. Chain shift of the stops: dental t, d become ts, dz;
+# 5. Chain shift of the stops: dental t, d become ts, dz (but not before r);
 #    then the retroflex stops ṭ, ḍ move forward to plain t, d.
 #    (The retroflex nasal, lateral and sibilant stay.)
+tr -> T
+dr -> D
 t -> ʦ
 d -> dz
 ṭ -> t
 ḍ -> d
 
-# 5. The rounded velars become lip sounds; the uvular q becomes a glottal stop.
+# 6. New retroflex stops from r-clusters. tr > ṭ, dr > ḍ; and a short vowel between
+#    r and a single t, d, n, ñ or ṇ is lost, r + consonant becoming a long
+#    retroflex, which keeps the mora of the lost vowel.
+T -> ṭ
+D -> ḍ
+r{V}(-?)t(?![t]) => \1ṭṭ
+r{V}(-?)d(?![dz]) => \1ḍḍ
+r{V}(-?)[nñṇ](?![nñṇdjg]) => \1ṇṇ
+
+-- -> -
+
+# 7. The rounded velars become lip sounds; the uvular q becomes a glottal stop.
 kw -> p
 gw -> b
 q -> ʔ
 
-# 6. Long e and o break into rising diphthongs (still two morae).
+# 8. Long e and o break into rising diphthongs (still two morae).
 ee -> ie
 oo -> uo
 
-# 7. s becomes h between vowels.
+# 9. s becomes h between vowels.
 ({V})s(?={V}) => \1h
 
-# 8. Notation: ʦ is written ts, and the long ʦʦ is written tts.
+# 10. Reduction of short vowels after the first syllable: a and o > ə;
+#     i and u > ɨ after a retroflex.
+#     (An ending on its own, -X, counts as after the first syllable.)
+([aeiou-][^aeiou#]+)[ao](?![aeiou]) => \1ə
+([aeiou-][^aeiou#]*[ṇḷṣẓṭḍ])[iu](?![aeiouəɨ]) => \1ɨ
+
+# 11. Notation: ʦ is written ts, and the long ʦʦ is written tts.
 ʦʦ -> tts
 ʦ -> ts

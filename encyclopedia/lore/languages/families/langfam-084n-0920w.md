@@ -157,14 +157,14 @@ A third person in view can be called by the seen demonstratives, one out of view
 
 ### Numbers
 
-The numbers are decimal, but the decimal base is built from fives. Ten is "two fives" (\**wu²ɗu¹*, fused from \**wu²lo¹ ɗu¹*, "hand two"):
+The numbers are decimal, but the decimal base is built from fives. Ten is "two fives" (\**wu²ɗu¹*, fused from \**wu²lo¹ ɗu¹*, "hand two"). The same two words, left apart, now mean seven, "hand [and] two". Scholars think that ten was fused first, as the count of both hands held up together, and that the unfused phrase was then free to take the adding sense:
 
 | | | | | |
 |---|---|---|---|---|
 | 1 \**kpe³* | 2 \**ɗu¹* | 3 \**fə³* | 4 \**gbo¹yi²* | 5 \**wu²lo¹* "hand" |
 | 6 \**wu²lo¹ kpe³* | 7 \**wu²lo¹ ɗu¹* | 8 \**wu²lo¹ fə³* | 9 \**wu²lo¹ gbo¹yi²* | 10 \**wu²ɗu¹* "two fives" |
 
-Tens are counted in "two-fives": twenty is \**wu²ɗu¹ ɗu¹*, thirty \**wu²ɗu¹ fə³*. A hundred is \**kpo³ʔo¹*, "granary", the measure of a full grain store.
+Tens are counted in "two-fives": twenty is \**wu²ɗu¹ ɗu¹*, thirty \**wu²ɗu¹ fə³*. What is added to a ten is said with the postposition \**ɓa¹* (at, on), so the two cannot be confused: twelve is \**wu²ɗu¹ ɓa¹ ɗu¹*, "on ten, two", and twenty-three \**wu²ɗu¹ ɗu¹ ɓa¹ fə³*. A hundred is \**kpo³ʔo¹*, "granary", the measure of a full grain store.
 
 ### Word order
 

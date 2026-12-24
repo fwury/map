@@ -67,7 +67,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold, open 
 
 **Object first.** The unmarked order is **object, subject, verb**. The unmarked noun, the absolutive, is the topic and comes first; the marked doer follows; the verb closes the clause. With intransitive verbs the order is simply subject–verb. Scholars think the order arose from fronting the topic: in an ergative language the unmarked noun is the one the story is about, and here that habit hardened into a rule. Adjectives and possessors follow the noun.
 
-**Associated motion.** The family's signature is a set of verb suffixes that tell how an action fits into a movement. On the high páramo, where people walked for days between valleys and every errand was a journey, these suffixes are found on most verbs in narrative.
+**Associated motion.** The family's signature is a set of verb suffixes that tell how an action fits into a movement. On the high páramo, where people walked for days between valleys and every errand was a journey, these suffixes are found on most verbs in narrative. [[langfam-057s-1389e|Family 179]], far to the north, has suffixes of the same kind, and the habit seems to have passed between the two through the country of [[langfam-074s-1366e|Family 112]], which lies between them, though the suffixes themselves are not alike.
 
 | Suffix | Meaning | Example |
 |---|---|---|
@@ -82,7 +82,7 @@ The suffix comes right after the root, before tense: past \**-te*, non-past \**-
 
 **Pronouns:** \**nare* (I), \**kiu* (you), \**heta* (he, she), with plural \**-txe*: \**nare-txe* (we). They take case like nouns.
 
-**Numbers.** The family counted on the body, like [[langfam-074s-1366e|Family 112]] to the north, from which the system came by way of Family 120's country. It took over several of the point names: \**kun* (elbow, eight) and \**gog* (thumb, five), which this family pronounced \**kun* and \**kuk*.
+**Numbers.** The family counted on the body, like [[langfam-074s-1366e|Family 112]] to the north, from which the system came by way of Family 120's country. It took over several of the point names: \**sàkí* (elbow, eight) and \**βèñə̀* (thumb, five), which this family pronounced \**saki* and \**weni*.
 
 ### Examples
 
@@ -111,7 +111,7 @@ The suffix comes right after the root, before tense: past \**-te*, non-past \**-
 | \**ama* | mother | (?) |
 | \**kiru* | head | |
 | \**unar* | eye | |
-| \**kun* | elbow; eight | loan from Family 112 |
+| \**saki* | elbow; eight | loan from Family 112 |
 | \**hulla* | mist spirit | |
 | \**ulla* | mist | |
 | \**tzura* | water | |

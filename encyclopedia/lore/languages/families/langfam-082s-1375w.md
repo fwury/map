@@ -150,7 +150,7 @@ Verb, object, subject. Adjectives and possessors follow the noun; relative claus
 
 ### Speech and use
 
-**The sea register.** Once a canoe passed beyond the reef, its crew stopped using certain ordinary words and used special sea words instead. The grammar stayed the same; only the words changed. The belief behind it was that the sea listens. Words of the land remind it of what it does not hold and make it jealous; the name of a dangerous thing calls it; the names of people let the sea pick them out.
+**The sea register.** Once a canoe passed beyond the reef, its crew stopped using certain ordinary words and used special sea words instead. The grammar stayed the same; only the words changed. The reason was peace aboard. A canoe's crew came from several villages, and on land every pig, garden and fire belongs to somebody, every island has a chief, and every storm or death is somebody's loss. Land words brought old quarrels into a small boat that nobody could leave for weeks. The sea words belonged to no village, and a crew that used them was one household, \**le-ghe* "we few". Many of them are jokes that a crew made up once and kept: the shark, for one, is a guest whom nobody invited.
 
 | On land | At sea | Literally | Meaning |
 |---|---|---|---|
@@ -160,10 +160,10 @@ Verb, object, subject. Adjectives and possessors follow the noun; relative claus
 | \**heve* | \**rozo* | grandparents | the dead |
 | \**roza* | \**zaba* | the guest | shark |
 | \**baghi* | \**faha e loma* | the sky's breath | storm |
-| \**reda* | \**zemi* | red | blood |
+| \**nizo* | \**zemi* | red | blood |
 | \**azi* | \**zara e safo* | the canoe's sun | fire |
 
-People at sea were not named. They were called by their places in the canoe: the bow paddler is \**mazi e safo* "the canoe's eye", the steerer \**gade e safo* "the canoe's foot". The words were dropped again as soon as the canoe touched the beach. Fishing communities on Earth, in Shetland and Scotland among others, kept similar "sea words".
+People at sea were not named, since a name tells a person's village and rank. They were called by their places in the canoe: the bow paddler is \**mazi e safo* "the canoe's eye", the steerer \**gade e safo* "the canoe's foot". The words were dropped again as soon as the canoe touched the beach, and a quarrel begun at sea was not to be carried on ashore. Fishing communities on Earth, in Shetland and Scotland among others, also kept "sea words", but theirs were meant to avoid bad luck.
 
 **Address by generation.** Kinship is of the Hawaiian type (see *Vocabulary*), so everyone of the parents' generation is addressed as "father" or "mother", and everyone of one's own generation as "brother" or "sister". Names were used for children and between close equals.
 
@@ -197,7 +197,7 @@ The vocabulary is that of island gardeners and voyagers in the tropics: reefs, t
 | \**bena* | hand | |
 | \**gade* | foot | |
 | \**hevi* | bone | |
-| \**reda* | blood | |
+| \**nizo* | blood | |
 | \**boze* | heart | |
 | \**faha* | breath | |
 | \**ilo* | hair | |
@@ -389,7 +389,7 @@ Rule 2 made some homophones: \**hidi* (know) and \**idi* (two) are both *idi*, t
 - In 38.1.2, on high islands with glaciers on their peaks: *ogo seli* (ice), "white stone", from \**hogo* and \**seli*.
 
 **Speech and use.**
-- **The sea register** survives in full, and some of its words have come ashore (see above). A farmer ploughing within sight of the sea uses the land words; one ploughing out of sight of it may use either.
+- **The sea register** survives in full, and some of its words have come ashore (see above). Plough teams, which like a crew are made up from several households, use some of the sea words in the field.
 - **Lent sea words.** The farmers of [[langfam-359s-1416w|Family 44]] on the coasts around 30°S (branches 44.5 and 44.6) took sea words from 38.1 speakers, turning their *b*, *d* and *g* into *v*, *ð* and *gh*.
 - **Address by generation** is as in the proto. Family 5 farmers who marry into 38.1 villages are addressed as "brother" or "sister" by their whole generation, which Family 5 speakers find warm and a little overwhelming.
 
