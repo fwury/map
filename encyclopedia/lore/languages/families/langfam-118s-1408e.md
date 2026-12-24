@@ -128,11 +128,11 @@ The plural is made by lowering the pronoun to tone 1, the same tone that marks t
 
 ### Numbers
 
-\**doc* one, \**puz* two, \**sic* three, \**puz puz* four, \**gax* five ("hand and arm"), \**gax doc* six, \**gax puz* ten ("two hands"). Higher amounts were counted in fives with tallies of knotted cord.
+\**doc* one, \**puz* two, \**sic* three, \**puz puz* four, \**gax* five ("hand and arm"), \**gax doc gu* six ("a hand, with one"), \**gax puz* ten ("two hands"). Higher amounts were counted in fives with tallies of knotted cord.
 
 ### Word order
 
-Subject, object, verb. Postpositions follow their noun, possessors come first, adjectives follow. A topic may be fronted and marked with \**ne*: \**buz ne, nga sez dax-la* "pork, I don't eat". Questions end in \**oq*, which carries its own tone and does not disturb the chain.
+Subject, object, verb. Postpositions follow their noun, possessors come first, adjectives follow. A topic may be fronted and marked with \**ne*: \**buz ne, nga sez dax-laz* "pork, I don't eat". Questions end in \**oq*, which carries its own tone and does not disturb the chain.
 
 ### Examples
 
@@ -147,8 +147,8 @@ Subject, object, verb. Postpositions follow their noun, possessors come first, a
 
 ### Speech and use
 
-- **The long chain.** At pig feasts, the men and women who speak for each side compete in oratory, and the measure of an orator is the length of a chain: thirty or forty medial verbs, the tone held perfectly level from first to last. A good chain is called \**du dugaz* "water in its river": it never breaks its course.
-- **The crooked voice.** A chain whose tones do not meet the final verb ("went-PAST ... will-eat-FUTURE") is the mark of a liar, or of someone through whom a ghost is speaking. Such a speaker is said to have \**bo kwq* "a two-skied mouth". Storytellers break the chain on purpose at the moment a ghost enters a tale.
+- **The long chain.** At pig feasts, the men and women who speak for each side compete in oratory, and the measure of an orator is the length of a chain: thirty or forty medial verbs, the tone held perfectly level from first to last. A good chain is called \**du dugaz ve* "water in its river": it never breaks its course.
+- **The crooked voice.** A chain whose tones do not meet the final verb ("went-PAST ... will-eat-FUTURE") is the mark of a liar, or of someone through whom a ghost is speaking. Such a speaker is said to have \**ha kwq puz* "a two-skied mouth". Storytellers break the chain on purpose at the moment a ghost enters a tale.
 - **No commands to elders.** The high command tone is never used to an elder, an in-law or a guest. They are asked with the future and a question: \**du ku vec-laq oq?* "will (you) be bringing water?"
 - **Greeting.** The usual greeting is a question about direction, \**Heq ve poq-la oq?* (what at go-PRES Q) "Where are you going?", and the polite answer is vague: \**Liz ve* "To the forest". To name the true goal draws the attention of ghosts to it.
 - **Names by melody.** A child's name is first given as a tune of tones, hummed by the grandmother, before it is given words. Close kin can call each other by humming the tune alone.
@@ -179,7 +179,7 @@ The vocabulary is that of lowland forest people who also knew the shore: starch 
 | \**ha* | mouth | |
 | \**gax* | hand and arm; five | One word for the whole limb |
 | \**dwc* | leg and foot | |
-| \**kuz* | bone | |
+| \**yoc* | bone | |
 | \**yoqso* | blood | |
 | \**bez* | liver; seat of feeling | |
 | \**fu* | breath | |

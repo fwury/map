@@ -46,11 +46,11 @@ Family 188 is spoken by fishing and foraging peoples on polar coasts south of Ē
 
 - **Consonants:** *p t k*, a uvular stop written with the old Greenlandic letter *ĸ* (/q/), *g*, *v s*, *m n ŋ*, *r l j*: thirteen.
 - **Vowels:** *a e i o u*, with long *aa ii uu* written double.
-- **Syllables:** CV and CVC, ending in *ĸ, t, n* or *ŋ*. Stress is on the first long vowel.
+- **Syllables:** a short or long vowel, with or without a consonant before it, and at the end *ĸ, t, n* or *ŋ* or nothing. Stress is on the first long vowel.
 
 ### Grammar
 
-**Active–stative.** The verb's first prefix is its subject, and there are two sets: active (\**ŋa-* I, \**ti-* you, \**i-* he or she) for subjects who act, stative (\**mu-* I, \**ku-* you, \**a-* he or she) for subjects to whom things happen.
+**Active–stative.** The verb's first prefix is its subject, and there are two sets: active (\**ĸa-* I, \**ti-* you, \**i-* he or she) for subjects who act, stative (\**lo-* I, \**ne-* you, \**va-* he or she) for subjects to whom things happen.
 
 **Surface agreement.** Every verb of motion takes a second prefix for the surface it happens on. The six surfaces follow the seasons of a polar coast:
 
@@ -71,7 +71,7 @@ So \**i-ĸi-uugo* is "he walked (on sea ice)" and \**i-go-uugo* "he walked (on l
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**I-ĸi-uugo golit.* | 3SG.ACT-SEA.ICE-walk man | The man walked over the sea ice. |
+| \**I-ĸi-uugo jiilit.* | 3SG.ACT-SEA.ICE-walk man | The man walked over the sea ice. |
 | \**A-ve-nuŋ iga.* | 3SG.STAT-SLUSH-fall child | The child fell through the slush. |
 
 ### Speech and use
@@ -85,7 +85,7 @@ So \**i-ĸi-uugo* is "he walked (on sea ice)" and \**i-go-uugo* "he walked (on l
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**enaan* | person | |
-| \**golit* | man | |
+| \**jiilit* | man | |
 | \**sakuu* | woman | |
 | \**iga* | child | |
 | \**ĸeĸ* | sea ice | Source of \**ĸi-* |

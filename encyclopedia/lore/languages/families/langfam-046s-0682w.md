@@ -37,7 +37,7 @@ This language has no known relatives. It is spoken by under a thousand fishers o
 
 ### Sounds
 
-- **Consonants:** *p t k*, aspirated *ph th kh*, *b d*, *m n ñ*, *s h*, *l w y*: fifteen.
+- **Consonants:** *p t k*, aspirated *ph th kh*, *b d*, *m n ñ*, *s h*, *l w y*: sixteen.
 - **Vowels:** *a e i o u*.
 - **Syllables:** open (CV); most words have one or two syllables.
 

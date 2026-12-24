@@ -41,7 +41,7 @@ This language has no known relatives. Its ancestor, here called Pre-135, cannot 
 
 ### Sounds
 
-**Consonants.** Eighteen, written with a few IPA letters: *θ* (as in English *thin*), *ʃ* (/ʃ/), *ɲ* (/ɲ/) and *ʎ* (a palatal *l*).
+**Consonants.** Sixteen, written with a few IPA letters: *θ* (as in English *thin*), *ʃ* (/ʃ/), *ɲ* (/ɲ/) and *ʎ* (a palatal *l*).
 
 | | Labial | Dental | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|---|
@@ -52,7 +52,7 @@ This language has no known relatives. Its ancestor, here called Pre-135, cannot 
 | Rhotic | | | \**r* | | | |
 | Glide | \**w* | | | \**y* | | |
 
-Every consonant but *h* and the glides could be doubled (held longer) between vowels, and doubling made a different word: \**pota* "flat", \**potta* "kill". **Vowels:** *a, e, i, o, u*. **Syllables:** CV(C); stress on the first syllable of the verb root.
+Every consonant but *h* and the glides could be doubled (held longer) between vowels, and doubling made a different word: \**pota* "flat", \**potta* "kill". **Vowels:** *a, e, i, o, u*. **Syllables:** (C)V(C); stress on the first syllable of the verb root.
 
 ### Grammar
 
@@ -109,7 +109,7 @@ Because the language is ergative, the pair follows the absolutive: the one who g
 | \**appo* | father | |
 | \**ʎemi* | mother | |
 | \**hutu* | head | |
-| \**seʎʎa* | eye | |
+| \**rappa* | eye | |
 | \**ponna* | hand | |
 | \**raθu* | foot | |
 | \**ʎippa* | blood | |
@@ -129,7 +129,7 @@ Because the language is ergative, the pair follows the absolutive: the one who g
 | \**ʃuʎʎo* | house | |
 | \**hepi* | sun; day | |
 | \**ŋola* | the great moon; a month | |
-| \**θiθi* | the small moon | |
+| \**heku* | the small moon | |
 | \**ukku* | night | |
 | \**heθe* | white, pale | colour |
 | \**pummu* | dark | colour: black, green, blue |

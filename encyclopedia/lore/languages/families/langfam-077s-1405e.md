@@ -62,7 +62,7 @@ The ancestor of Family 97 was spoken 9,000 years ago or more on the hot coast an
 
 **Vowels.** Six: *i, e, ä, a, o, u*, where *ä* is the open front vowel /æ/.
 
-**Syllables and stress.** Syllables may end in a nasal, *l*, *r*, *s* or *k*. Stress falls on the next-to-last syllable: \**wäsu* "dog" is said *WÄ-su*, \**tumak* "fish" *tu-MAK*.
+**Syllables and stress.** Syllables may end in a nasal, *l*, *r*, *s* or *k*. Stress falls on the next-to-last syllable: \**wäsu* "dog" is said *WÄ-su*, \**tumak* "fish" *TU-mak*.
 
 ### Nouns
 
@@ -163,14 +163,14 @@ The vocabulary is that of coastal foragers and gardeners: fish, canoes, tides, t
 | \**ŋapa* | mouth | |
 | \**kämol* | hand | |
 | \**jaru* | foot | |
-| \**gusa* | bone | |
+| \**piwi* | bone | |
 | \**fänu* | blood | |
 | \**hipä* | breath | |
 | \**tämo* | sea | |
 | \**luwak* | wave | |
 | \**orsu* | tide | |
 | \**hälmi* | river | |
-| \**weni* | water | |
+| \**beŋi* | water | |
 | \**rägu* | rain | |
 | \**bujo* | sand, shore | |
 | \**pondak* | canoe | |
@@ -179,7 +179,7 @@ The vocabulary is that of coastal foragers and gardeners: fish, canoes, tides, t
 | \**yälik* | sun; day | |
 | \**muren* | night | |
 | \**ŋäyu* | the great moon; a month | |
-| \**çiçir* | the small moon | |
+| \**jusi* | the small moon | |
 | \**säwak* | star | |
 | \**fulo* | fire | |
 | \**gämbu* | stone | |
@@ -212,7 +212,7 @@ The vocabulary is that of coastal foragers and gardeners: fish, canoes, tides, t
 
 **Colours.** Five basic terms: black, white, red, yellow, and \**liwo* for green and blue together.
 
-**Loans.** The proto-language had only small neighbours, and its few loans came from them. The tide-word \**orsu* may be a loan from Family 83's \**itoa* (?), and Branch 97.2 later took Family 83's \**heva* for the light sea canoe, beside its own heavier \**pondak*.
+**Loans.** The proto-language had only small neighbours, and its few loans came from them. The tide-word \**orsu* is not one of them, since Family 83's word is \**itoa*, but Branch 97.2 later took Family 83's \**heva* for the light sea canoe, beside its own heavier \**pondak*.
 
 ### In the daughters
 

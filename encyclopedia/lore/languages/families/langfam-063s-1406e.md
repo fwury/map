@@ -73,7 +73,7 @@ Adjectives and verbs agree with their noun by repeating its prefix.
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Vu-lewa-ne si-pogo-ki vu-teva-ro.* | CUT-child-A SEED-gourd-O CUT-plant-PAST | The child planted the gourd. |
+| \**Vu-muca-ne si-pogo-ki vu-teva-ro.* | CUT-child-A SEED-gourd-O CUT-plant-PAST | The child planted the gourd. |
 | \**Ta-colu ta-qaru-ro.* | WILD-ghost WILD-pass-PAST | A ghost went by. |
 
 ### Speech and use
@@ -88,7 +88,7 @@ Adjectives and verbs agree with their noun by repeating its prefix.
 |---|---|---|
 | \**vu-tamo* | person of one's lineage | |
 | \**ta-tamo* | stranger | The same root in the wild class |
-| \**vu-lewa* | child | |
+| \**vu-muca* | child | |
 | \**vu-nesa* | mother | |
 | \**vu-poqa* | father | |
 | \**si-qewa* | spouse | Seed class: married in |

@@ -55,7 +55,7 @@ The ancestor of the family was spoken 9,000 years ago or more, and like other su
 
 **No lips.** The Hunkhē mouth lies at the end of a long muzzle, and its lips cannot close or round. The language has no *p, b, m, f* or *w*, and no rounded vowels. It shares this with Family 17, but builds differently on it: where Family 17 has sounds made on the in-breath and nasal vowels, this family has growled vowels and sounds deep in the throat.
 
-**Consonants.** Nineteen. *c* is /tʃ/, *ñ* /ɲ/, *x* the *ch* of *loch*, *q* a *k* made at the uvula, *ħ* a hoarse *h* squeezed in the throat, and *ʔ* a glottal stop.
+**Consonants.** Eighteen. *c* is /tʃ/, *ñ* /ɲ/, *x* the *ch* of *loch*, *q* a *k* made at the uvula, *ħ* a hoarse *h* squeezed in the throat, and *ʔ* a glottal stop.
 
 | | Dental | Palatal | Velar | Uvular | Throat |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ The ancestor of the family was spoken 9,000 years ago or more, and like other su
 
 **Vowels.** Four, all unrounded: *i e a u* (*u* is [ɯ], an *oo* with spread lips). Each can be plain or **growled**. A growled vowel is spoken with a rattle low in the throat, where the folds above the voice-box vibrate against each other: the sound of a dog's warning growl, softened into speech. Growled vowels are written with a macron below: *a̱ e̱ i̱ u̱*. They are ordinary sounds that keep words apart: \**nara* (household) and \**nara̱* (river). Humans hear them as a hoarse voice.
 
-**Syllables and stress.** CV and CVC. Stress falls on the root of the verb, and on the first syllable of other words.
+**Syllables and stress.** CV and CVC; a few words begin with a vowel. Stress falls on the root of the verb, and on the first syllable of other words.
 
 ### Nouns
 
@@ -120,7 +120,7 @@ The verb is last. The nouns before it come in any order, though known ones usual
 | \**Ħanta-ziŋ ni-sar-ħu-ta.* | person-OBV 1-see-INV-DONE | The stranger saw me. |
 | \**Ŋe̱ri cara-ħaz-e.* | grandmother goat-herd-DIR | Grandmother is herding goats. |
 | \**Ni-ñiki kenu-ziŋ geq-ħu-ta.* | 1-child dog-OBV bite-INV-DONE | A strange dog bit my child. |
-| \**Ni-ħanta-zuħ-e-ta.* | 1-person-sniff-DIR-DONE | I have smelled the person. (Said once a guest is greeted: from now on they are known.) |
+| \**Ħanta ni-zuħ-e-ta.* | person 1-sniff-DIR-DONE | I have smelled the person. (Said once a guest is greeted: from now on they are known.) |
 
 ### Speech and use
 
@@ -155,7 +155,7 @@ Roots contain no labial consonants and no rounded vowels.
 | \**qasu* | foot | |
 | \**ħuri* | fur | |
 | \**ña̱ru* | blood | |
-| \**ga̱ta* | bone | |
+| \**zuya̱* | bone | |
 | \**ħe̱ni* | scent | |
 | \**lata* | track, trace | |
 | \**kanħa* | open grassland | |
@@ -170,12 +170,12 @@ Roots contain no labial consonants and no rounded vowels.
 | \**ka̱si* | snow | |
 | \**ʔiñe* | frost | |
 | \**ħaŋi* | wind | |
-| \**gire* | stone | |
+| \**sanu* | stone | |
 | \**du̱ra* | earth | |
 | \**ʔasa* | sun | |
 | \**tiruŋ* | the great moon; a month | |
-| \**caca* | the small moon | |
-| \**ziri* | star | |
+| \**runħa* | the small moon | |
+| \**ri̱li* | star | |
 | \**yeñ* | day | |
 | \**ŋaq* | night | |
 | \**ka̱ŋa* | year | |

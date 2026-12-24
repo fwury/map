@@ -56,7 +56,7 @@ Of all the families of this size, this is among the hardest to reconstruct. It i
 
 ### Sounds
 
-**Consonants.** Sixteen. The glottal stop is written *q*, and the palatal nasal *ny*.
+**Consonants.** Seventeen, counting a rare *r*. The glottal stop is written *q*, and the palatal nasal *ny*.
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Of all the families of this size, this is among the hardest to reconstruct. It i
 | Voiced stop | \**b* | \**d* | | \**g* | |
 | Fricative | \**f* | \**s* | | | \**h* |
 | Nasal | \**m* | \**n* | \**ny* (/ɲ/) | | |
-| Lateral | | \**l* | | | |
+| Liquid | | \**l*, rare \**r* | | | |
 | Glide | \**w* | | \**y* | | |
 
 **Vowels.** Five: *a, e, i, o, u*, with no length or tone.
@@ -92,7 +92,7 @@ The language is **isolating**: words never change form. Grammar is carried by wo
 | \**qe* | between two nouns | linker: possessor \**qe* possessed |
 | \**te* | after a noun | at, in |
 | \**soga* | after a noun | from |
-| \**uki* | after a noun | with |
+| \**quki* | after a noun | with |
 | \**pane* | after a noun | to, for (also the verb "give") |
 | \**qasi* | in place of a noun or verb | "the rested one": stands in for a banned word |
 
@@ -316,7 +316,7 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | go | \**heli* | *eli* | *heli* |
 | die | \**mibu* | *mipù* † | *mivu* |
 
-† Rested and replaced: 45.1 *tamuli* (person, from Family 60), *pèwa* (word, name; "a saying", from \**bewa* say), *lima* (hand, from Family 75), *tòye é kitù* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope), *wakalu* (fish, from Family 75), *koli* (eat; the old word for "take") and *nopì* (die; "sleep"); 45.2 *sori ki nyulu* "the tree's hair" (rope), the same old phrase as in 45.1, woken separately.
+† Rested and replaced: 45.1 *tolo* (person, from Family 60), *pèwa* (word, name; "a saying", from \**bewa* say), *tapi* (hand, from Family 75), *tòye é kitù* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope), *wuma* (fish, from Family 75), *koli* (eat; the old word for "take") and *nopì* (die; "sleep"); 45.2 *sori ki nyulu* "the tree's hair" (rope), the same old phrase as in 45.1, woken separately.
 
 The main regular correspondences:
 
@@ -345,10 +345,10 @@ The CV rule is unchanged, so 45.1 still has very many words of the same shape, a
 
 **Grammar.**
 - **Tone does the work of the voiced stops.** The three aspect particles are now *lo* (done), *kè* (going on) and *pì* (will), and many words differ only in tone.
-- **The topic became the subject.** The topic particle \**ho* "as for…", now *o*, was put so often after the first noun that it now marks the subject of any clause: *Ko o wakalu koli lo* (1SG SUBJ fish take DONE) "I ate fish", where the proto had \**Ko qobira sabe lo*. Every content word in it except the pronoun has been replaced.
+- **The topic became the subject.** The topic particle \**ho* "as for…", now *o*, was put so often after the first noun that it now marks the subject of any clause: *Ko o wuma koli lo* (1SG SUBJ fish take DONE) "I ate fish", where the proto had \**Ko qobira sabe lo*. Every content word in it except the pronoun has been replaced.
 - **The linker is everywhere.** Because so many rested words are replaced by descriptions, the linker *é* (from \**qe*) is the commonest word in the language, and long chains are normal: *tòye é kitù* "the sun's child" (fire), *hotì é nyulu* "the tree's hair" (rope).
 
-**New words.** From Family 60: *tamuli* (person), *kawe* (blood). From Family 75: *lima* (hand), *wakalu* (fish). Descriptions: *tòye é kitù* (fire), *pèwa* "a saying" (word, name). Words of other meaning: *koli* "take" for "eat", *nopì* "sleep" for "die". Most of these have themselves been rested and replaced again in one band or another.
+**New words.** From Family 60: *tolo* (person, from \**tsɔlo*) and *pehe* (blood, from \**pɛhsɛ*). From Family 75: *tapi* (hand) and *wuma* (fish, from \**ʔumma*). Descriptions: *tòye é kitù* (fire), *pèwa* "a saying" (word, name). Words of other meaning: *koli* "take" for "eat", *nopì* "sleep" for "die". Most of these have themselves been rested and replaced again in one band or another.
 
 **Speech and use.**
 - **One syllable is enough.** When someone dies, every word that begins with the first syllable of their name is rested. A large band may rest a dozen words at a burial, and children learn a new set of words every few years.
@@ -447,7 +447,7 @@ Change 3 made "name, word" (*kolu*) sound the same as "we, many" (*kolu*). Speak
 
 ### Loans and influence on other families
 
-No loanwords from this family have been traced, but its best-known custom has a parallel to the south.
+Families 60, 75 and 83 each took a few words from this family (\**mesu* "honey" as \**mɛsu* and *vehu*, \**qobira* "fish" as \**ʔubira*, \**gubili* "starch palm" as *kuviri*), and its best-known custom has a parallel to the south.
 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|

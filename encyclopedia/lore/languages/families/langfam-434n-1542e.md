@@ -88,8 +88,8 @@ Nouns have **no case and no obligatory plural**. Roles in the clause are carried
 
 | Possessor | Prefix | Example |
 |---|---|---|
-| my | \**nI-* | \**ni-ołu* (ołu: water) my water |
-| your | \**kI-* | \**ki-ołu* your water |
+| my | \**nI-* | \**nu-ołu* (ołu: water) my water |
+| your | \**kI-* | \**ku-ołu* your water |
 | his, her | \**jI-* | \**ju-łuqat* his forest |
 | our | \**mO-* | \**mo-łaqan* our field |
 | your (plural) | \**xI-* | |
@@ -417,7 +417,7 @@ All eight vowels and the full two-way harmony survive.
 | *Tumaq šuqat-ta pasa.* | man forest-LOC go | The man goes into the forest. |
 | *Nʲtʲi-tsʲel-iŋ.* | 1SG>2SG-see-FUT | I will see you (soon). |
 
-**New words.** From Family 31 came the words of the dry east and its herds: *tiw* (herded deer, from Family 31's \**tiw̓*), *awt-* (to drive a herd, from \**ʔaw̓t*), *jal* (open steppe, from \**y̓al*) and *wak* (gravel desert, from \**wak*), with the glottalized sounds made plain. From the Family 18 farmers of branch 18.4 came *sako* (millet, from \**sáko*), *xaku* (hemp, from 18.4's *hagu*) and *xoka* (clay pot, from 18.4's *hoka*), with the voiced *g* heard as *k*. The vine grows poorly in 3.2's cold inland country, so *wilʲiš* came to mean any climbing plant, and *sapa*, the oil-fruit, came to mean butter and rendered fat.
+**New words.** From Family 31 came the words of the dry east and its herds: *tiw* (herded deer, from Family 31's \**tiw̓*), *awt-* (to drive a herd, from \**ʔaw̓t*), *jal* (open steppe, from \**y̓al*) and *wak* (gravel desert, from \**wak*), with the glottalized sounds made plain. From the Family 18 farmers of branch 18.4 came *sako* (millet, from \**sáko*), *xaku* (hemp, from 18.4's *hagu*) and *xoka* (clay pot, from 18.4's *hoka*), with the voiced *g* heard as *k*. The vine grows poorly in 3.2's cold inland country, so *wʲilʲiš* came to mean any climbing plant, and *sapa*, the oil-fruit, came to mean butter and rendered fat.
 
 **Speech and use.**
 - **Vague promises.** With "today" and "within the small moon" merged, the firmest promise a 3.2 speaker can make is "within the great moon". Neighbours from 3.1 call them slippery; 3.2 speakers say a man who names the day is a man who expects to be doubted.
@@ -464,7 +464,7 @@ All eight vowels and the full two-way harmony survive.
 2. A resonant followed by \**q* fuses with it into a **glottalized resonant**, said with a catch in the throat: \**tsorqo* > *tsor̓o*, \**tsoŋqa* > *tsoŋ̓a*. These sounds were common in Family 31, and later loans from it brought many more.
 3. \**q* after a vowel becomes a glottal stop: \**tumaq* > *tumaʔ*, \**łuqat* > *łuʔat*. At the start of a word *q* stays.
 4. \**x* and \**h* between vowels are lost, and the first vowel lengthens and swallows the second: \**taxa* > *taː*, \**saxım* > *saːm*.
-5. Stress is fixed on the first syllable, and later short high vowels reduce to a murmured *ə*: \**xatul* > *xatəl*, \**ołu* > *ołə*. Harmony survives only in the first syllable and in suffixes with *a*/*e*; the reduced vowels are neutral.
+5. Stress is fixed on the first syllable of the root, and later short high vowels reduce to a murmured *ə*: \**xatul* > *xatəl*, \**ołu* > *ołə*. Harmony survives only in the first syllable and in suffixes with *a*/*e*; the reduced vowels are neutral.
 
 **Grammar.**
 - **Active and stative.** Family 31 treats one who acts on purpose differently from one who undergoes. 3.3 copied the idea with its own material. With an intransitive verb, a speaker who acts uses the subject prefix, and one who suffers uses the **object** prefix: *nu-mumə-t* "I lay down to sleep" but *pu-mumə-t* "I fell asleep (it took me)". This is the family's only change of alignment.
@@ -474,15 +474,15 @@ All eight vowels and the full two-way harmony survive.
 | 3.3 | Gloss | Translation |
 |---|---|---|
 | *Pu-mumə-t.* | 1SG.PAT-sleep-PFV | I fell asleep (in spite of myself). |
-| *Tsu-łe-xʷasa-t, tsemək-nuː.* | 1DU-MONTH-go-PFV hand-DU | We two went (within the great moon), hand in hand. |
+| *Tsu-ła-xʷasa-t, tsemək-nuː.* | 1DU-MONTH-go-PFV hand-DU | We two went (within the great moon), hand in hand. |
 
 **New words.** 3.3 has the richest snow and ice vocabulary of the family. To the inherited *xöt* (snow), *tsirə* (frost) and *küxʷ* (ice) it added:
 - from Family 31: *piʔ* (lying, packed snow, from \**piq* "snow; white"), *qaw̓* (river ice, from \**qaw̓*), *tsits* (rime on branches, from \**cic* "frost") and *suk* (the dead of winter, from \**suk*);
-- compounds of its own: *xöt-ołə* "snow-water" (slush), *xöt-xʷiłəm* "star-snow" (fine dry flakes that glitter), *łuʔat-xöt* "forest-snow" (snow caught in branches, which falls in clumps), *küxʷ-qıs* "ice-eye" (thin ice over a hole), and *füri*'s descendant *xʷürə*, which now means "winter" as well as "year".
+- compounds of its own: *xöt-ołə* "snow-water" (slush), *xöt-xʷiłəm* "star-snow" (fine dry flakes that glitter), *xöt-łuʔat* "forest-snow" (snow caught in branches, which falls in clumps), *küxʷ-qıs* "ice-eye" (thin ice over a hole), and *füri*'s descendant *xʷürə*, which now means "winter" as well as "year".
 - from Family 31 also *l̓aš* (larch) and *qal̓* (sledge), kept with their glottalized sounds; and from the Hemgawi, a few words for seals and pelts.
 
 **Speech and use.**
-- **Inherited debt.** Among the Hartsapkhē, who believe that a debt to the power that claimed their line passes down with the blood, the farthest distance used with the future, *ni-to-tułə-ŋ* "I will give beyond the year", came to mean "my line will pay". Said by a Hartsapkhē, it binds their children; said by anyone else, it is an empty promise, and 3.3 speakers of other descent avoid it in trade.
+- **Inherited debt.** Among the Hartsapkhē, who believe that a debt to the power that claimed their line passes down with the blood, the farthest distance used with the future, *nu-to-tułə-ŋ* "I will give beyond the year", came to mean "my line will pay". Said by a Hartsapkhē, it binds their children; said by anyone else, it is an empty promise, and 3.3 speakers of other descent avoid it in trade.
 - **Avoidance names.** From Family 31 came the habit of not naming the bear, the wolf and the elk on the hunt; 3.3 speakers use "the old one", "the singer" and "the upwind-walker", the last two translated from Family 31.
 - **Greeting.** "How many winters has your house?" A host answers with the number of winters the hearth has burnt, a boast and a welcome at once.
 
@@ -535,7 +535,7 @@ Many words fell together: \**kistü* (bone) and \**kiski* (reap) are both *kít*
 
 **Grammar.** The whole prefix chain collapsed.
 - **Isolating.** With final syllables gone and prefixes reduced to single syllables, every morpheme became a separate word. Subject and object prefixes gave way to free pronouns (*ni* I, *ki* you, *sa* he, she); the time prefixes became optional particles before the verb (*ku* within the small moon, *la* within the month, *sɨ* within the year, *to* before this year). Most sentences carry none.
-- **Subject–verb–object**, because with no prefixes on the verb, the order of nouns alone now says who did what. The relic languages around them are verb-medial too.
+- **Subject–verb–object**, because with no prefixes on the verb, the order of nouns alone now says who did what. Family 94, the isolating relic language beside them, is verb-medial too.
 - **Serial verbs**: several verbs in a row for one event. *kom … hàt* "take … go" means "take away".
 - **Classifiers** with numbers, partly borrowed and partly from 3.4's own nouns: *hât* (person) for people, *sòn* (tree) for long things, *kɨt* (eye) for round things such as fruit, seeds and eyes, and *pon*, from the relic languages, for animals.
 
@@ -616,7 +616,7 @@ Many words fell together: \**kistü* (bone) and \**kiski* (reap) are both *kít*
 **Speech and use.**
 - **"Ours" as a claim.** Putting a new thing into the *mo-* class is a public statement that it belongs to the village. When a well or a field is disputed, the quarrel is fought over the prefix: one side says *mo-*, the other the plain noun.
 - **Counting the rains.** Ages are counted in rains, so a 3.5 speaker's age is about double what a northerner would say, a constant source of jokes with traders.
-- **Greeting.** *Fura wal?* "Is there rain?"; a dry season answer is a polite *wal*, "there is", whatever the sky.
+- **Greeting.** *Wal fura?* "Is there rain?"; a dry season answer is a polite *wal*, "there is", whatever the sky.
 
 **Words.**
 
@@ -658,7 +658,7 @@ Many words fell together: \**kistü* (bone) and \**kiski* (reap) are both *kít*
 2. \**x* merges with *h* (Proto-Southern).
 3. \**ts* > *s* (Western Southern, shared with 3.4).
 4. **Spirantization.** A stop after a vowel becomes a fricative: *p* > *ɸ* (a *f* made with both lips), *t* > *θ* (as in *thin*), *k* > *x*, *q* > *χ* (a *x* made at the uvula). It works across prefix and suffix boundaries too, so stops alternate with fricatives inside the word, as in Hebrew: *qom* (take) but *su-χom-uθ* (took, within the year).
-5. Stress moves to the last syllable, and a high vowel (*i*, *ı*, *u*) in an unstressed first syllable is lost. This gives the clusters the proto forbade: \**tumaq* > *tmaχ*, \**kipi* > *kɸi*, \**łuqat* > *łχaθ*, \**fiłim* > *fłim*. Words with the same consonant on both sides (\**mumu*) keep the vowel.
+5. Stress moves to the last syllable, and a high vowel (*i*, *ı*, *u*) after a consonant in the unstressed first syllable of a root is lost. This gives the clusters the proto forbade: \**tumaq* > *tmaχ*, \**kipi* > *kɸi*, \**łuqat* > *łχaθ*, \**fiłim* > *fłim*. Words with the same consonant on both sides (\**mumu*) keep the vowel.
 
 3.6 is the only southern branch that kept the lateral *ł*, and the only one with fricatives in every position. Its words look like those of the Berber languages, with heavy clusters and few vowels.
 
@@ -720,7 +720,7 @@ Many words fell together: \**kistü* (bone) and \**kiski* (reap) are both *kít*
 2. \**x* merges with *h* (Proto-Southern).
 3. All *h* is lost: \**hasu* > *asu*, \**taxa* > *taa*.
 4. \**s* and \**š* become *h* (Eastern Isles, shared with 3.8): \**sapa* > *hapa*.
-5. \**ts* and \**č* then become *s*, a chain shift into the empty slot: \**tsemük* > *semük*.
+5. \**ts* and \**č* then become *s*, a chain shift into the empty slot: \**tsemük* > *semik*.
 6. \**k* becomes a glottal stop, and \**q* then moves forward to *k*, a second chain shift: \**kipi* > *ʔipi*, \**qom* > *kom*.
 7. \**ł* merges with *l*; \**ı* with *e*.
 8. Of two consonants between vowels, the first is lost: \**kistü* > *ʔiti*.
@@ -729,7 +729,7 @@ Many words fell together: \**kistü* (bone) and \**kiski* (reap) are both *kít*
 The result has about fourteen consonants, no clusters, all syllables open, and long runs of vowels: *mee* (month), *pei* (earth), *hii* (wind). It sounds like the island languages of Earth's Pacific.
 
 **Grammar.**
-- **Verb–object–subject.** With rule 9 the person suffixes went, and the subject prefixes made the subject noun redundant. Speakers began to add it at the end, after a slight pause, as an afterthought ("took the sheep, the man"), and the afterthought became the rule.
+- **Verb–object–subject.** With rule 9 the aspect suffixes went, and the subject prefixes made the subject noun redundant. Speakers began to add it at the end, after a slight pause, as an afterthought ("took the sheep, the man"), and the afterthought became the rule.
 - **"We" split by the dual.** The proto dual "we two" (\**tsu* > *su*) came to mean "we, you and I", and *mo* "we, not you". A dual became an **inclusive–exclusive** distinction, a change Earth languages also show.
 - **A tide distance.** The small moon drives the strong tides, and an island people fishing the reef watched it closely. From *lolu* (tide, the proto's Nahkhē loan \**łołu*), 3.7 made a new prefix *lo-*, "with this tide", the shortest distance in the family, a few hours.
 

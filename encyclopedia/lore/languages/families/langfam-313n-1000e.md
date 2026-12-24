@@ -117,7 +117,7 @@ The basic order is **object–verb–subject**: the thing at stake comes first, 
 | \**Hoq uu gaarp bop ek ook-ap.* | channel PAST clear partner by.will STANDING | My partner cleared the channel, under the bargain our elders sealed. |
 | \**Guu uu barr hak-eep akk.* | water PAST spill human BROKEN | The human let the water run off (not meaning to), against the terms. |
 | \**Heerp beep hak-eep ek beep. Gurk hee ek herr?* | seed hold.out human by.will OFFERED. take.under I by.will Q | The human is holding out grain. Shall I take it under? |
-| \**Hup uk gu-gu ek.* | go source-ward they by.will | They swam off upstream. |
+| \**Uu hup uk gu-gu ek.* | PAST go source-ward they by.will | They went off upstream. |
 | \**Hoo uu gook guurrk hee.* | you PAST not pull.under I | I did not drown you (it was not my doing). |
 
 ### Speech and use
@@ -138,7 +138,7 @@ The vocabulary is that of water-dwellers in a dry land, with few words for the c
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**hap-kap* | a Hapkap; "one of the water" | The source of the name other peoples use |
+| \**hap-gap* | a Hapkap; "one of the water" | The source of the name other peoples use, who heard the gurgle as *k* |
 | \**hak-eep* | human | "Bank-squeaker": human voices sound thin to Hapkap |
 | \**ook* | elder: parent or anyone of the parents' generation | |
 | \**gup* | clutch-mate: sibling or cousin | |

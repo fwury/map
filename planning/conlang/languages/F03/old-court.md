@@ -112,12 +112,12 @@ verb–subject–object, no case). The points below are those a namer needs.
 
   | Possessor | Prefix | Example |
   |---|---|---|
-  | my | *nI-* | *ni-ömi* my mother |
-  | your | *kI-* | *ki-ołu* your water |
+  | my | *nI-* | *nü-ömi* my mother |
+  | your | *kI-* | *ku-ołu* your water |
   | his, her, its; "of" | *jI-* | *ju-łuqat* his forest; *jı-qıs qaxa* the river's eye |
   | our two (dual) | *tsU-* | *tsu-xoŋa* the house of us two (a married couple) |
   | our | *mO-* | *mo-łaqan* our field |
-  | your (plural) | *xI-* | *xi-tolqa* your town |
+  | your (plural) | *xI-* | *xu-tolqa* your town |
   | their | *łA-* | *ła-łoxo* their sheep |
 
 - **Respect.** Another person's land and kin are always named with a prefix. In titles the
@@ -191,10 +191,10 @@ the Canon's spelling with a word-by-word gloss. (The vocabulary is in `lexicon.t
 |---|---|---|
 | *To-xamu-ŋ tümel, jü-ülük tsimeŋ:* | BEYOND.YEAR-say-FUT sovereign, its-crown people | Opening of an edict: "The sovereign, crown of the people, speaks beyond the year". The future of the farthest distance makes the decree perpetual. |
 | *Pe-pöšü-ŋ sa xamuq.* | NEG-die-FUT that word | Closing of an edict: "This word shall not die". |
-| *Sı-soqo-t xamuq; ni-tsekü-t, nü-pümü-t.* | YEAR-keep-PFV word; 1SG-read-PFV, 1SG-copy-PFV | A copyist's colophon: "The word was kept within the year; I read it, I copied it." Copying is feeding, so the colophon names the copyist. |
+| *Su-soqo-t xamuq; ni-tsekü-t, nü-pümü-t.* | YEAR-keep-PFV word; 1SG-read-PFV, 1SG-copy-PFV | A copyist's colophon: "The word was kept within the year; I read it, I copied it." Copying is feeding, so the colophon names the copyist. |
 | *Wal sopal, pa-tsoŋo-r qıtsaw.* | be table, NEG-feed-HAB god | A line of the Clean Table's law: "There is a table that feeds no power." |
 | *Qu-fasa-t ilüp?* | SMALLMOON-go-PFV small.moon | The old greeting, "Did the small moon pass you well?", still used. |
-| *Tsu-łe-tułu-ŋ.* | 1DU-MONTH-give-FUT | A marriage pledge: "We two will give within the great moon." The dual, lost from 3.1 speech, survives in weddings through this formula. |
+| *Tsu-ła-tułu-ŋ.* | 1DU-MONTH-give-FUT | A marriage pledge: "We two will give within the great moon." The dual, lost from 3.1 speech, survives in weddings through this formula. |
 
 **The edict-readers' problem.** An edict's opening counts forward "beyond the year", a
 distance that in 3.1.1 speech means "some time, maybe never" and sounds like a weak promise. The

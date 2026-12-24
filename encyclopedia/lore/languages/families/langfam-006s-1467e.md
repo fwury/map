@@ -68,7 +68,7 @@ There is no *l*, and no voiced stop without a nasal before it.
 
 **Vowels.** Five: *a, e, i, o, u*, with no length or tone.
 
-**Syllables and stress.** Every syllable is a consonant and a vowel, and words start with a consonant. Roots have two syllables, rarely three. Stress falls on the first syllable.
+**Syllables and stress.** Every syllable is a consonant and a vowel, and words start with a consonant, except the question word \**ane*. Roots have two syllables, rarely three. Stress falls on the first syllable.
 
 ### Nouns
 
@@ -168,7 +168,7 @@ The vocabulary is that of hill-forest foragers who tended nut trees and palms an
 | \**wana* | mouth | |
 | \**tiko* | hand; five | |
 | \**ndrame* | foot, leg | |
-| \**koru* | bone | |
+| \**haŋge* | bone | |
 | \**ramba* | blood | |
 | \**ŋundu* | heart | |
 | \**pesi* | skin | |
@@ -242,5 +242,5 @@ The vocabulary is that of hill-forest foragers who tended nut trees and palms an
 
 - **Branch 52.1** (about 880,000 speakers, around 1°S 145°E, in rainforest and cloud forest at about 970 m, all foragers) keeps both trills and all four switch-location endings. It added a fifth, "moved uphill", for the steep ridges of its country.
 - **Branch 52.2** (about 700,000, in the homeland around 1°S 147°E, half farmers, with dry forest to the north) lost the place half of the system. Settled in villages, its speakers no longer move from place to place within a story, and only same- and different-subject endings survive. The trill *mʙ* became plain *mb*.
-- **Branch 52.3** (about 420,000, in hot lowland forest around 2°S 146°E, foragers) dropped final vowels, so that \**mbosi* became *mbos*, and turned every *r* into a bilabial trill: the lip-trill, once rare, is now its commonest sound.
+- **Branch 52.3** (about 420,000, in hot lowland forest around 2°S 146°E, foragers) dropped final vowels, so that \**tiko* became *tik*, and trilled every *mb* before a rounded vowel, so that \**mbosi* became *mʙos*: the lip-trill, once rare, is now a common sound.
 - **Branch 52.4** (about 320,000, around 2°N 145°E at about 800 m, half farmers) borrowed most from its neighbours, both Family 12's crops and the Nahkhē's fish and rope. Its paths became field tracks, and "Which path?" is now a greeting about one's village.

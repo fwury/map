@@ -51,7 +51,7 @@ Family 111 is a survivor of the older mosaic, 9,000 years old or more. Its homel
 
 ### Sounds
 
-**Consonants.** Seventeen, with a uvular *q* and two fricatives that give the family its look: *ł* (the Welsh *ll*, a breathy *l*) and *g*, which is never a stop but a soft back fricative, /ɣ/. There are no voiced stops at all.
+**Consonants.** Fifteen, with a uvular *q* and two fricatives that give the family its look: *ł* (the Welsh *ll*, a breathy *l*) and *g*, which is never a stop but a soft back fricative, /ɣ/. There are no voiced stops at all.
 
 | | Labial | Alveolar | Palatal | Velar | Uvular |
 |---|---|---|---|---|---|
@@ -114,7 +114,7 @@ A few verbs take either set and change their meaning: \**sulu-łi-kun* "I lay do
 
 There is no reconstructible noun "snow" and none for "ice". Every state of the ground cover is a **stative verb**, used with no person, like "it rains":
 
-- \**máŋi-* "snow lies", \**pułu-* "snow falls", \**miru-* "snow drifts", \**tavi-* "water stands frozen", \**kurá-* "ice is clear and black", \**sela-* "ice groans, cracks".
+- \**máŋi-* "snow lies", \**pułu-* "snow falls", \**miru-* "snow drifts", \**tavi-* "water stands frozen", \**kurá-* "ice is clear and black", \**sila-* "ice groans, cracks".
 - A set of suffixes used only with these roots describes the snow's quality: \**-sivá* "packed hard by wind", \**-túg* "soft and deep", \**-łak* "crusted", \**-qet* "wet and heavy", \**-ruva* "grainy, sugary".
 - They stack with the ordinary suffixes. \**Máŋi-sivá-ŋut-łi* "it lies wind-packed all over" is the best news a sled driver can hear; \**máŋi-túg-pirá-łi* "it lies far too soft" means a day at home.
 
@@ -162,7 +162,7 @@ The verb comes last. Most clauses are a single verb word, and nouns outside it a
 | \**liku* | eye | |
 | \**tuvi* | ear | |
 | \**ari* | hand; five | |
-| \**tiqa* | foot | |
+| \**mávra* | foot | |
 | \**łaxu* | bone | |
 | \**ŋipa* | blood | |
 | \**ulvi-* | breathe | Noun "breath, soul" is \**ulvi-ŋi* |
@@ -171,7 +171,7 @@ The verb comes last. Most clauses are a single verb word, and nouns outside it a
 | \**miru-* | snow drifts | Stative verb |
 | \**tavi-* | water stands frozen | Stative verb |
 | \**kurá-* | ice is clear and black | Stative verb |
-| \**sela-* | ice groans and cracks | Stative verb |
+| \**sila-* | ice groans and cracks | Stative verb |
 | \**xiya-* | be cold | Stative verb |
 | \**tálu* | lake | |
 | \**sirva* | river | (?) |
@@ -189,8 +189,8 @@ The verb comes last. Most clauses are a single verb word, and nouns outside it a
 | \**sálu* | hide tent | |
 | \**ikna* | fire | |
 | \**sukí* | sun | |
-| \**Tarqa* | the great moon; a month | |
-| \**Sivi* | the small moon | |
+| \**Muvla* | the great moon; a month | |
+| \**Músár* | the small moon | |
 | \**pásu* | star | (?) |
 | \**pirsa* | sky | |
 | \**xívu* | wind | |
@@ -205,10 +205,10 @@ The verb comes last. Most clauses are a single verb word, and nouns outside it a
 | \**qaru-* | know | |
 | \**kíła-* | say | |
 | \**muxa-* | eat | |
-| \**sarqu-* | drink | |
+| \**kílvi-* | drink | |
 | \**tuka-* | spear | |
 | \**saŋi-* | give | |
-| \**kalu-* | take | |
+| \**salvi-* | take | |
 | \**łaru-* | sleep | Inactive |
 | \**sumá-* | die | Inactive |
 | \**viŋa-* | sing | Active |

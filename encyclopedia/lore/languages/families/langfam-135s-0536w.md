@@ -93,7 +93,7 @@ About twenty consonants, with a retroflex series written with IPA letters: *ʈ �
 | \**ʈebu* | father | |
 | \**rine* | child | |
 | \**ʈɑsi* | hand | |
-| \**ʂelu* | eye | |
+| \**zuʐa* | eye | |
 | \**ɖila* | cool | |
 | \**ɳuɖa* | warmth | source of \**-ɳɑ* (?) |
 | \**pɑra* | heat, fire | |
@@ -113,7 +113,7 @@ About twenty consonants, with a retroflex series written with IPA letters: *ʈ �
 | \**kaɖ-* | drive (beasts) | |
 | \**ʂik-* | see | the seen evidential \**-ʂi* comes from it |
 | \**ɳuk-* | feel warmth | |
-| \**bel-* | say | |
+| \**ʂuɖ-* | say | |
 | \**ham-* | eat | |
 | \**mur-* | die | |
 

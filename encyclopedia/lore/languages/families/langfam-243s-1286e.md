@@ -60,7 +60,7 @@ The [[watsipik]] cannot speak the languages of Khēhol. They sing, and each sing
 - the **consonant** gives the attack: *p* a clean pulse, *t* a sharp start, *ts* a buzz, *s* a breathy start, *w* a swell from nothing, *l* a slur from the note before, *r* a trill;
 - a final *-k* means the note is cut off short.
 
-So \**tsulu* (berry) is a buzzing high-middle note slurred down to the lowest; \**watsi* (sing) is a swell on the home note, then a high buzz.
+So \**tsulu* (berry) is a buzz on the lowest note, slurred into a second note at the same pitch; \**watsi* (sing) is a swell on the home note, then a high buzz.
 
 **The under-voice** holds one note under each word. That note is the grammar: see *Nouns*.
 
@@ -97,7 +97,7 @@ A Watsipik statement is a duet. The singer stops before the end and holds the la
 
 | Cadence | Written | Meaning |
 |---|---|---|
-| falls to the home note | \**lu* | it was so |
+| falls to the lowest note | \**lu* | it was so |
 | holds the home note | \**la* | it is so |
 | rises | \**li* | it will be so |
 | two voices clash, unresolved | \**la/e* | so you say (the listener does not know) |
@@ -126,7 +126,7 @@ Because the under-voice carries every role, order is **free**: \**wo/a tsulu/o p
 |---|---|---|
 | \**Wo/a tsulu/o pik/– ~ ‖ lu* | he/SUBJ berry/OBJ eat.DONE/V OPEN ‖ WAS | He ate up the berries. |
 | \**Wi/a pi/– tsulu-lu/o ~ ‖ li* | I/SUBJ eat/V berry-PL/OBJ OPEN ‖ WILL.BE | I'll eat berries. (The listener confirms it is still to come.) |
-| \**Lasu/u ralo/– wo-wo/a ~ ‖ la/e* | isle/PLACE fly/V they/SUBJ OPEN ‖ SO.YOU.SAY | They are flying to the isle, so you say. |
+| \**Lasu/u raloo/– wo-wo/a ~ ‖ la/e* | isle/PLACE fly.ONGOING/V they/SUBJ OPEN ‖ SO.YOU.SAY | They are flying to the isle, so you say. |
 | \**Wi/a tewa/– tsitse-tse/o we/e, la.* | I/SUBJ give/V seed-PL/OBJ you/FOR, IS | I'm giving you seeds. (Closed by the singer: the singer's own news.) |
 | \**Rawa//a tsiti/o tsepik/– suwa/i ~ ‖ lu* | hawk/SUBJ.FOCUS chick/OBJ take.DONE/V wind/FROM OPEN ‖ WAS | It was the *hawk* that took the chick, away on the wind. |
 

@@ -123,7 +123,7 @@ Nouns are cited with their usual prefix.
 | \**ti-sexo* | stream | |
 | \**ką-hesų* | sun; day | |
 | \**ką-lobę* | the great moon; a month | |
-| \**ti-pipi* | the small moon | |
+| \**ti-hįmę* | the small moon | |
 | \**ti-mexe* | star | |
 | \**ti-guwą* | night | |
 | \**tupę* | eat | |
@@ -141,7 +141,7 @@ Nouns are cited with their usual prefix.
 
 **Colours.** Four: \**sįse* (white), \**kumu* (black), \**ędę* (red) and \**loyo* (yellow, green).
 
-**Loans.** Later loans come from [[langfam-434n-1217e|Family 18]], which surrounds most of the language. Farm words all entered the plain class. Family 18's voiceless *hm* was heard as nasality on the next vowel: \**hmóka* "clay pot" became *ti-mǫka*, and \**tsókwa* "digging stick" became *ti-sokwa*.
+**Loans.** Later loans come from [[langfam-434n-1217e|Family 18]], which surrounds most of the language. Farm words all entered the plain class. Family 18's voiceless *hm* was heard as nasality on the next vowel: \**hmóka* "clay pot" became *ti-mǫka*, and \**tsókwa* "digging stick" became *ti-sokuwa*.
 
 ### Today
 

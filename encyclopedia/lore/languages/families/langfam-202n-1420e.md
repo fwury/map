@@ -59,7 +59,7 @@ The ancestor of the family's two branches is known by reconstruction, though one
 | Liquid | | \**l*, \**r* | | | | | |
 | Glide | \**w* | \**y* | | | | | |
 
-**Vowels.** Six: *i e a o u* and *ə*, the neutral vowel of *about*. **Syllables** are CV or CVC; only *n*, *r*, *q* and *s* may close a syllable. Stress falls on the first syllable.
+**Vowels.** Six: *i e a o u* and *ə*, the neutral vowel of *about*. **Syllables** are (C)V or (C)VC; only *n*, *r*, *q* and *s* may close a syllable. Stress falls on the first syllable.
 
 ### Grammar
 
@@ -88,8 +88,8 @@ So "the man speared a pig" ends in \**-ka* when told to a male age-mate and in \
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Bəra-kʷa qʷati kesə-tə-ka.* | man-ERG pig spear-PAST-HEARER.M.PEER | The man speared a pig. (to a male age-mate) |
-| \**Bəra-kʷa qʷati kesə-tə-gʷe.* | man-ERG pig spear-PAST-HEARER.ELDER | The man speared a pig. (to an elder) |
+| \**Rəmər-kʷa qʷati kesə-tə-ka.* | man-ERG pig spear-PAST-HEARER.M.PEER | The man speared a pig. (to a male age-mate) |
+| \**Rəmər-kʷa qʷati kesə-tə-gʷe.* | man-ERG pig spear-PAST-HEARER.ELDER | The man speared a pig. (to an elder) |
 | \**Nə arə-tə-ni-gʷe.* | 1SG go-PAST-1SG-HEARER.ELDER | I went. (to an elder) |
 | \**Nə-kʷa ku tolə-sa-ku-na.* | 1SG-ERG 2SG see-PRES-2SG-HEARER.F.PEER | I see you. (to a woman of one's own age set) |
 
@@ -107,7 +107,7 @@ So "the man speared a pig" ends in \**-ka* when told to a male age-mate and in \
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**muna* | person | |
-| \**bəra* | man | |
+| \**rəmər* | man | |
 | \**kesi* | woman | |
 | \**lutə* | child | |
 | \**kemər* | age set | |
@@ -122,7 +122,7 @@ So "the man speared a pig" ends in \**-ka* when told to a male age-mate and in \
 | \**rəta* | hand | |
 | \**səpo* | foot | |
 | \**hilə* | blood | |
-| \**kʷəsi* | bone | |
+| \**luqi* | bone | |
 | \**qumə* | cloud, mist; up | |
 | \**tela* | warmth; down | |
 | \**nuru* | forest | |
@@ -134,7 +134,7 @@ So "the man speared a pig" ends in \**-ka* when told to a male age-mate and in \
 | \**hamə* | sun; day | |
 | \**lunə* | night | |
 | \**Gʷəmə* | the great moon; a month | |
-| \**Kiqi* | the small moon | |
+| \**Qʷapo* | the small moon | |
 | \**ruqə* | nut tree; nut | |
 | \**pəna* | yam | |
 | \**qʷati* | pig | |

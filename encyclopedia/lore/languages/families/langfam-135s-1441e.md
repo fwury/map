@@ -48,7 +48,7 @@ Proto-102 was spoken 9,000 years ago or more in the wettest country of the regio
 
 ### Sounds
 
-**Consonants.** Eighteen. The palatal series is written with an acute accent: *ḱ* is /c/ (a *k* made against the hard palate), *ǵ* /ɟ/, *ń* /ɲ/ (as in Spanish *ñ*) and *ś* /ɕ/ (a soft *sh*).
+**Consonants.** Nineteen. The palatal series is written with an acute accent: *ḱ* is /c/ (a *k* made against the hard palate), *ǵ* /ɟ/, *ń* /ɲ/ (as in Spanish *ñ*) and *ś* /ɕ/ (a soft *sh*).
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -61,7 +61,7 @@ Proto-102 was spoken 9,000 years ago or more in the wettest country of the regio
 
 **Vowels.** Five, *a, e, i, o, u*, each short or long. Long vowels are written double: \**śoo* "rain", \**ńoo* "give".
 
-**Syllables and stress.** CV and CVV; no consonant ends a syllable. Stress falls on the first syllable.
+**Syllables and stress.** (C)V and (C)VV; no consonant ends a syllable. Stress falls on the first syllable.
 
 ### Nouns
 
@@ -142,15 +142,15 @@ The vocabulary is that of foragers between cold, wet hills and the sea. It is ri
 | \**paańi* | grandparent | |
 | \**lodu* | spouse | |
 | \**huuḱe* | ghost | |
-| \**ǵoopa* | head | |
+| \**lońi* | head | |
 | \**miḱi* | eye | |
 | \**ńula* | ear | |
 | \**haśa* | mouth | |
 | \**kiro* | hand | |
-| \**dalu* | foot | |
-| \**ǵesi* | bone | |
+| \**ńira* | foot | |
+| \**paaḱu* | bone | |
 | \**roońa* | blood; red | |
-| \**tumu* | heart | |
+| \**śebo* | heart | |
 | \**bańa* | belly | |
 | \**ḱoda* | tree | |
 | \**ńeemu* | forest; forestward | |
@@ -164,7 +164,7 @@ The vocabulary is that of foragers between cold, wet hills and the sea. It is ri
 | \**śoo* | rain | |
 | \**śośo* | drizzle | |
 | \**haamu* | mist | |
-| \**ǵaru* | river | |
+| \**luwe* | river | |
 | \**mooba* | sea; seaward | |
 | \**beka* | stone | |
 | \**nopa* | earth | |
@@ -172,7 +172,7 @@ The vocabulary is that of foragers between cold, wet hills and the sea. It is ri
 | \**muśe* | smoke | |
 | \**tiiḱa* | sun | |
 | \**luba* | the great moon; a month | |
-| \**ńińi* | the small moon | |
+| \**wosu* | the small moon | |
 | \**seli* | star; light | |
 | \**ǵawe* | sky | |
 | \**kooru* | night; dark | |
@@ -187,7 +187,7 @@ The vocabulary is that of foragers between cold, wet hills and the sea. It is ri
 | \**dee* | go | |
 | \**wora* | come | |
 | \**ńoo* | give | |
-| \**ḱabu* | take | |
+| \**luśo* | take | |
 | \**seḱi* | ask | |
 | \**hoǵa* | repay | |
 | \**buńi* | share out | |

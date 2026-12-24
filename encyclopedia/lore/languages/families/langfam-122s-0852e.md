@@ -64,7 +64,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the highest and
 
 **Vowels.** Six: *i e æ a o u*, where *æ* is the vowel of English *cat*.
 
-**Syllables and stress.** Syllables are CV or CVC, and only *n, l, r* and *s* close a syllable. Stress falls on the second syllable of the word.
+**Syllables and stress.** Syllables are CV or CVC, or begin with a vowel at the start of a word, and only *n, l, r* and *s* close a syllable. Stress falls on the second syllable of the word.
 
 ### Nouns
 
@@ -158,7 +158,7 @@ The vocabulary is that of terrace gardeners on cold, wet ridges: tubers, beans, 
 | \**ixa* | eye | |
 | \**sige* | hand; five | |
 | \**dolæ* | leg, foot | |
-| \**keri* | bone | |
+| \**mila* | bone | |
 | \**rægu* | blood; red | |
 | \**hmæno* | heart | |
 | \**obu* | water | |
@@ -169,14 +169,14 @@ The vocabulary is that of terrace gardeners on cold, wet ridges: tubers, beans, 
 | \**gumo* | ridge; up | |
 | \**dica* | terrace | |
 | \**tihu* | path | |
-| \**kæda* | stone | |
+| \**mewi* | stone | |
 | \**hloma* | forest | |
 | \**dasi* | tree | |
 | \**hwico* | tree fern | |
 | \**hiyo* | fire | |
 | \**caro* | sun | |
 | \**mehu* | the great moon; a month | |
-| \**tiri* | the small moon | |
+| \**yæri* | the small moon | |
 | \**xædo* | star | |
 | \**soma* | day | |
 | \**hnulu* | night; black | |

@@ -71,7 +71,7 @@ Like all Hunkhē languages, this one has **no lip sounds** and **no rounded vowe
 
 The whine tone is the family's own. It began, scholars think, as the plaintive pitch of pleading and greeting, and became an ordinary tone that keeps words apart.
 
-**Syllables.** Most roots are one syllable, CV or CVC, with the final consonant a nasal, *k*, *s*, *l* or *r*.
+**Syllables.** Most roots are one syllable, CV or CVC, with the final consonant a nasal, *t*, *k*, *s*, *l* or *r*.
 
 ### Nouns
 
@@ -128,7 +128,7 @@ The future is "upwind" because a thing upwind can be smelled before it arrives: 
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**hán* | person | |
-| \**gǎr* | man | |
+| \**cǎk* | man | |
 | \**niya* | woman | |
 | \**kiki* | child | |
 | \**ña* | mother | |
@@ -136,10 +136,10 @@ The future is "upwind" because a thing upwind can be smelled before it arrives: 
 | \**cǎri* | household, pack | |
 | \**jéla* | stranger | |
 | \**ŋǎs* | muzzle | |
-| \**tíl* | ear | |
+| \**sát* | ear | |
 | \**sé* | eye | |
 | \**kár* | hand | |
-| \**dúk* | foot | |
+| \**jét* | foot | |
 | \**gǎ* | tooth | |
 | \**cǐ* | blood | |
 | \**ŋal* | bone | |
@@ -156,7 +156,7 @@ The future is "upwind" because a thing upwind can be smelled before it arrives: 
 | \**kǎsa* | dry season | |
 | \**nír* | wet season | |
 | \**ʔǔŋ* | wind | |
-| \**kel* | stone | |
+| \**nít* | stone | |
 | \**ʔaŋ* | fire | |
 | \**kǎl* | sun | |
 | \**ŋír* | the great moon; a month | |
@@ -183,7 +183,7 @@ The future is "upwind" because a thing upwind can be smelled before it arrives: 
 | \**sǐk* | beg, plead | |
 | \**zǎ* | sleep | Also the "slept-on" tense |
 | \**kǐt* | die | |
-| \**ác* | one | |
+| \**ʔás* | one | |
 | \**cǎ* | two | |
 | \**sǐr* | three | |
 

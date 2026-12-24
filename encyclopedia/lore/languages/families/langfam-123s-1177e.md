@@ -120,7 +120,7 @@ A blend has no order in time: its notes are released together. What it has is **
 
 **Kin.** Kinship is by **feeding**, not by birth. Young Dōhak are fed mouth to mouth, and \**hol*, "feeder", is the word for any who fed one, the nearest thing to "parent". \**wen* is a brood-mate, fed at the same time. All the mound's young are children of the mound-mother, \**dân*, whose note is always laid at mound strength.
 
-**Talking to outsiders.** The Dōhak have no go-betweens. Other peoples cannot smell most of their notes, and the Dōhak cannot make a sound. What they share with the [[hittup]] and later the humans of the steppe is **silent trade**, a language of objects: grain laid at the mound's edge, metal left in its place, and things taken or left untouched. Hittup traders who know the custom read a heavy-smelling stone at the edge as "lay here". To most others, the Dōhak's only message is the alarm, and the guards that follow it.
+**Talking to outsiders.** The Dōhak have hardly ever had go-betweens. Other peoples cannot smell most of their notes, and the Dōhak cannot make a sound. What they share with the [[hittup]] and later the humans of the steppe is **silent trade**, a language of objects: grain laid at the mound's edge, metal left in its place, and things taken or left untouched. Hittup traders who know the custom read a heavy-smelling stone at the edge as "lay here". To most others, the Dōhak's only message is the alarm, and the guards that follow it.
 
 ### Vocabulary
 
@@ -190,7 +190,7 @@ The vocabulary is that of mound-builders on dry grassland: earth, ore, metal, tu
 
 - **Branch 57.1** (about 510,000, around 11°S 121°E, in the wettest savanna of the range, almost all farming) lives where rain washes marks from the walls of the open country. It relies on antenna strokes far more than the others: its strokes grew into a grammar of their own, with taps for tense.
 - **Branches 57.2 and 57.3** (about 390,000 around 13°S 128°E, and 380,000 around 18°S 124°E, in forest-steppe and grassland) keep the largest herds of sap-insects and have dozens of herd notes. 57.2 also irrigates, and its marks for water turns are renewed daily, like a calendar.
-- **Branch 57.4** (about 230,000, around 23°S 125°E, the coolest of the large branches) has the slowest fading. Its middle notes last a day or more, and its speakers distinguish four grades of past where the others have three.
+- **Branch 57.4** (about 230,000, around 23°S 125°E, the coolest of the large branches) has the slowest fading. Its middle notes last a day or more, and its speakers distinguish three grades of past where the others have two.
 - **Branches 57.5 and 57.7** (about 180,000 around 19°S 120°E, and 120,000 around 19°S 116°E, in the dry scrub of the west) live along the edge of the Hittup. 57.7 has the richest vocabulary of trade: a set of heavy marks laid on boundary stones, some of which Hittup traders of [[langfam-146s-1321e|Family 23]] (Branch 23.3) learned to read.
 - **Branches 57.6 and 57.8** (about 140,000 around 15°S 118°E, and 49,000 around 15°S 114°E, on open steppe, many herding) live near the homeland and are the most conservative.
 - **Branch 57.9** (about 560, around 24°S 122°E, on cold upland steppe at about 800 m) is a single mound. In the cold, its light notes fade slowly, and doers stay in its marks for hours.

@@ -54,7 +54,7 @@ Family 53 is the old language of a large, wet island, and one of the deepest fam
 
 ### Sounds
 
-**Consonants.** Sixteen. The two fricatives *ƀ* (/β/) and *ǥ* (/ɣ/) are written with barred letters, as in the island's first mission grammars.
+**Consonants.** Fifteen. The two fricatives *ƀ* (/β/) and *ǥ* (/ɣ/) are written with barred letters, as in the island's first mission grammars.
 
 | | Labial | Alveolar | Velar | Glottal |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ Nouns have no case. Who did what to whom is marked on the verb (see *Verbs*), so
 | 2nd | \**-ku* | \**-kuri* |
 | 3rd | \**-ni* | \**-ri* |
 
-**Everything else** is possessed through a classifier: a small noun, placed before the thing, that carries the possessor suffix. The classifier says what kind of claim the owner has. The same pig can be \**kani-ŋa ƀoʔu* "my pig (to eat)", \**saaŋi-ŋa ƀoʔu* "my pig (that I raise)" or \**teki-ŋa ƀoʔu* "my pig (that I must give on)".
+**Everything else** is possessed through a classifier: a small noun, placed before the thing, that carries the possessor suffix. The classifier says what kind of claim the owner has. The same pig can be \**ruŋo-ŋa ƀoʔu* "my pig (to eat)", \**saaŋi-ŋa ƀoʔu* "my pig (that I raise)" or \**teki-ŋa ƀoʔu* "my pig (that I must give on)".
 
 ### Possessive classifiers
 
@@ -88,7 +88,7 @@ Scholars reconstruct about thirty classifiers for the proto-language; the larges
 
 | Classifier | The owner may... | From |
 |---|---|---|
-| \**kani-* | eat it | |
+| \**ruŋo-* | eat it | |
 | \**suuƀa-* | drink it | \**suuƀa-* drink |
 | \**ŋaha-* | chew it (bark, nuts) | |
 | \**piri-* | wash in it | \**piri* fresh water |
@@ -118,7 +118,7 @@ Scholars reconstruct about thirty classifiers for the proto-language; the larges
 | \**mooyi-* | be buried in it (one's burial ground) | \**mooyi* earth |
 | \**kusu-* | keep it hidden (a sacred object) | |
 
-**Classifiers as contracts.** The family's signature is that the classifier is a statement of rights. Eating a pig called \**saaŋi-* (raised) without a feast is theft from the household that fed it. A canoe called \**hoki-ŋa* (mine on loan) cannot be lent on. To give or sell a thing, one "re-classes" it: the giver says the new classifier aloud with the new owner's suffix, \**teki-ni*, \**kani-ni*, and the change is witnessed. Quarrels in the daughter languages are still often argued as quarrels over a classifier: "it was never your *saaŋi*, it was your *nau*". The classifiers for ghosts, dreams and illness show that the same frame covers things nobody wants: a ghost that haunts a person is that person's in the way a canoe is, and passes to the heirs.
+**Classifiers as contracts.** The family's signature is that the classifier is a statement of rights. Eating a pig called \**saaŋi-* (raised) without a feast is theft from the household that fed it. A canoe called \**hoki-ŋa* (mine on loan) cannot be lent on. To give or sell a thing, one "re-classes" it: the giver says the new classifier aloud with the new owner's suffix, \**teki-ni*, \**ruŋo-ni*, and the change is witnessed. Quarrels in the daughter languages are still often argued as quarrels over a classifier: "it was never your *saaŋi*, it was your *nau*". The classifiers for ghosts, dreams and illness show that the same frame covers things nobody wants: a ghost that haunts a person is that person's in the way a canoe is, and passes to the heirs.
 
 ### Verbs
 
@@ -138,7 +138,7 @@ Free pronouns are used only for emphasis: \**ŋoli* (I), \**kuse* (you), \**ihe*
 
 ### Word order
 
-Verb, agent, object: \**Ma ni-kiro merekii kani-ni ƀoʔu* "the woman ate her pig". Possessed things follow their classifier, adjectives follow nouns, and there are prepositions. A question adds \**ʔe* at the end of the sentence and a rise in pitch.
+Verb, agent, object: \**Ma ni-kiro merekii ruŋo-ni ƀoʔu* "the woman ate her pig". Possessed things follow their classifier, adjectives follow nouns, and there are prepositions. A question adds \**ʔe* at the end of the sentence and a rise in pitch.
 
 **Space** is reckoned on the island: \**haya* (toward the mountains), \**ʔolu* (toward the sea), \**ƀeʔi* (toward the wind, the windward coast) and \**saru* (toward the lee). Left and right are used only for the body.
 
@@ -148,7 +148,7 @@ Verb, agent, object: \**Ma ni-kiro merekii kani-ni ƀoʔu* "the woman ate her pi
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ma ni-kiro merekii kani-ni ƀoʔu.* | PFV 3SG.ERG-eat woman EAT-3SG pig | The woman ate her pig (one she had the right to eat). |
+| \**Ma ni-kiro merekii ruŋo-ni ƀoʔu.* | PFV 3SG.ERG-eat woman EAT-3SG pig | The woman ate her pig (one she had the right to eat). |
 | \**Ma ni-kiro merekii saaŋi-ni ƀoʔu.* | PFV 3SG.ERG-eat woman RAISE-3SG pig | The woman ate the pig she was raising (without a feast: a scandal). |
 | \**ʔE wu-no haya.* | PROG go-1SG.ABS mountainward | I am going inland. |
 | \**Ma ni-tule-no ʔuku-ŋa.* | PFV 3SG.ERG-hear-1SG.ABS GHOST-1SG | My ghost heard me (the ghost that haunts me). |
@@ -158,7 +158,7 @@ Verb, agent, object: \**Ma ni-kiro merekii kani-ni ƀoʔu* "the woman ate her pi
 ### Speech and use
 
 - **Saying the classifier.** In giving, lending and inheriting, the classifier must be spoken aloud before witnesses. A gift handed over in silence is, in law, only a loan.
-- **Asking.** One does not ask for a thing; one asks for a classifier. "May it be my *hoki*?" (may I borrow it?) is polite; "may it be my *kani*?" asks to eat it, and is said only between close kin.
+- **Asking.** One does not ask for a thing; one asks for a classifier. "May it be my *hoki*?" (may I borrow it?) is polite; "may it be my *ruŋo*?" asks to eat it, and is said only between close kin.
 - **Not naming one's own ghost.** A person speaks of their own haunting ghost only with the classifier and no noun: \**ʔuku-ŋa* "my haunting", never the dead person's name.
 - **Greeting.** On meeting, people ask where the other is going, using the island directions: \**Wu-ƀe haya ʔe?* "Going inland?", and the answer is a direction, never a reason.
 
@@ -202,7 +202,7 @@ The words are those of a forest and reef people on a warm, wet island: palms, li
 | \**yuuya* | rain | |
 | \**ʔanuunu* | stream | |
 | \**haya* | mountain; inland | |
-| \**koro* | stone | |
+| \**yawo* | stone | |
 | \**mooyi* | earth; burial ground | |
 | \**hii* | fire | |
 | \**ǥiiwaa* | sun | |
@@ -251,7 +251,7 @@ The words are those of a forest and reef people on a warm, wet island: palms, li
 | \**ŋooyi-* | sleep | From \**ŋoo* night |
 | \**sii, ǥuro, pewi, yanu, ǥeewa* | one, two, three, four, five | Five is "hand"; ten is \**ǥeewa ǥuro* "two hands" |
 
-**Loans.** Nothing in the proto can be shown to be borrowed; Family 81's ancestor sat above it, and its words are hard to tell from native ones. The daughters borrowed later from the seafarers who reached the coast. Branch 53.1 took the outrigger canoe *saƀo* from [[langfam-082s-1375w|Family 38]] \**safo*, and kept the old \**huyu* for the dugout, which still has its own classifier; it also took *nodo* (coconut palm) from \**nodo*. Branch 53.4, the farmers, took *koolu* (yam, tuber) from [[langfam-366s-1352e|Family 12]] \**kôḷ*, and *seŋe* (pig of the farmers' breed) from \**ṣə́ŋ*.
+**Loans.** Nothing in the proto can be shown to be borrowed; Family 81's ancestor sat above it, and its words are hard to tell from native ones. The daughters borrowed later from the seafarers who reached the coast. Branch 53.1 took the outrigger canoe *saƀo* from [[langfam-082s-1375w|Family 38]] \**safo*, and kept the old \**huyu* for the dugout, which still has its own classifier; it also took *noto* (coconut palm) from \**nodo*, with *t* for a *d* it lacked. Branch 53.4, the farmers, took *koolu* (yam, tuber) from [[langfam-366s-1352e|Family 12]] \**kôḷ*, and *seŋe* (pig of the farmers' breed) from \**ṣə́ŋ*.
 
 ### In the daughters
 

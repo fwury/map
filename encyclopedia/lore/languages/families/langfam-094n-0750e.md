@@ -37,9 +37,9 @@ This language has no known relatives. It is spoken by about 1,600 people on a de
 
 ### Sounds
 
-Adults have fourteen consonants: *p t k*, *b d g*, *m n ŋ*, *lh* (/ɬ/, the Welsh *ll*), *h*, *l r*, *w y*. Children have two more, *s* and *f*. Five vowels, *a e i o u*. Syllables are CV; stress falls on the first syllable.
+Adults have fifteen consonants: *p t k*, *b d g*, *m n ŋ*, *lh* (/ɬ/, the Welsh *ll*), *h*, *l r*, *w y*. Children have two more, *s* and *f*. Five vowels, *a e i o u*. Syllables are CV; stress falls on the first syllable.
 
-**Why two systems.** At the coming-of-age rite, at about fourteen, the two upper front teeth are knocked out. Without them, *s* and *f* cannot be made: *s* turns into the lateral *lh*, and *f* into *p*. Children say \**sakiwa* "flying fish" and \**fema* "woman"; adults say \**lhakiwa* and \**pema*. Since the rule is regular, children's speech preserves the older sounds. It shows, for instance, that adult \**pema* "woman" once had *f*, while \**pale* "stone" always had *p*, because children say \**pale* too.
+**Why two systems.** At the coming-of-age rite, at about fourteen, the two upper front teeth are knocked out. Without them, *s* and *f* cannot be made cleanly: *s* turns into the lateral *lh*, and *f* into *p*. Children say \**sakiwa* "flying fish" and \**fema* "woman"; adults say \**lhakiwa* and \**pema*. Since the rule is regular, children's speech preserves the older sounds. It shows, for instance, that adult \**pema* "woman" once had *f*, while \**pale* "stone" always had *p*, because children say \**pale* too.
 
 ### Grammar
 

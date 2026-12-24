@@ -49,7 +49,7 @@ Proto-75 was spoken 9,000 years ago or more in the hot lowland forest of the sou
 
 ### Sounds
 
-**Consonants.** Sixteen, most of which can also be doubled (geminated): *pp, tt, kk, mm, nn, ll, ss*. The glottal stop is written *ʔ*.
+**Consonants.** Fifteen, most of which can also be doubled (geminated): *pp, tt, kk, bb, mm, nn, ll, rr, ss*. The glottal stop is written *ʔ*.
 
 | | Labial | Alveolar | Velar | Glottal |
 |---|---|---|---|---|
@@ -208,7 +208,7 @@ The vocabulary is that of lowland foragers near the sea, with words for the shor
 | \**kiːtu* | hunt | past \**kittu* |
 | \**ruppa* | spear | past \**ruːpa* |
 | \**ŋammi* | eat | |
-| \**sullu* | drink | |
+| \**paːkku* | drink | |
 | \**teːla* | see | |
 | \**biːmu* | hear | |
 | \**haːsi* | know | |

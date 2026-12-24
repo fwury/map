@@ -71,7 +71,7 @@ At the breathing hole nobody speaks: the hunters talk only by hand signs, and th
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ma* | I | \**kemma* "I" as a noun |
+| \**ma* | I | \**kemma* "I" as a noun, with the *m* doubled after the prefix |
 | \**ta* | you | |
 | \**ŋâl* | man, person | |
 | \**tta* | seal | Class shows its state |

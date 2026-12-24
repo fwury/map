@@ -61,7 +61,7 @@ The ancestor of the family's two branches is known by reconstruction. It is 9,00
 
 **Vowels.** Six: *i e a o u* and *ɨ*, a high central vowel between *i* and *u*.
 
-**Syllables and stress.** Strictly consonant plus vowel; words never begin with a vowel. Stress falls on the root, not on the prefixes or suffixes around it.
+**Syllables and stress.** Every consonant is followed by a vowel, and words never begin with a vowel; two vowels may meet inside a word. Stress falls on the root, not on the prefixes or suffixes around it.
 
 ### Nouns
 
@@ -155,7 +155,7 @@ Free. Since the verb carries subject and object, outside nouns go where the spea
 | \**kwena* | hand | |
 | \**ddɨka* | foot | |
 | \**lɨha* | blood | |
-| \**kosɨ* | bone | |
+| \**hime* | bone | |
 | \**mutu* | heart | |
 | \**bbutla* | tree | |
 | \**hɨwa* | forest | |

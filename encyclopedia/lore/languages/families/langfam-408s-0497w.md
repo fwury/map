@@ -259,7 +259,7 @@ Nouns are cited in their bare form; verbs as roots.
 | \**sarin* | day | |
 | \**khølyk* | night | |
 | \**biret* | year | |
-| \**zymøs* | winter | |
+| \**ryzøm* | winter | |
 | \**adar* | summer | |
 | \**kerip* | stone | |
 | \**dalas* | earth, soil | |
@@ -348,7 +348,7 @@ Nouns are cited in their bare form; verbs as roots.
 
 ## The branches
 
-Family 13 began to spread about 4,350 years ago. Its branches have had about as long to drift apart as the Semitic languages, or the Turkic languages from one end of their steppe to the other. They are plainly related: anyone who knows two of them can see that *kelat* (in three of them) and *kela'* are the same word for horse, and that *horon*, *sørøn*, *söröng* and *seren* are all "the herd". Over a list of about a hundred basic words, branches in the same group share three-quarters or more as regular cognates, and branches in different groups between half and two-thirds. The speakers are humans, so the language changed at the ordinary human pace.
+Family 13 began to spread about 4,350 years ago. Its branches have had somewhat longer to drift apart than the Indo-Aryan languages. They are plainly related: anyone who knows two of them can see that *kelat* (in three of them) and *kela'* are the same word for horse, and that *horon*, *sørøn*, *söröng* and *seren* are all "the herd". Over a list of about a hundred basic words, branches in the same group share three-quarters or more as regular cognates, and branches in different groups between half and two-thirds. The speakers are humans, so the language changed at the ordinary human pace.
 
 The branches have still gone different ways. One has tones and glottal stops, one has lost its rounding harmony, one has a new chain of vowels that makes its harmony look like the front–back harmony of Turkish, and one has palatal consonants and a fifth evidential learned from a sign language. One has moved its verb to second place, and one has become ergative. All four keep the core of the proto: suffixes in a fixed order, postpositions, the definite accusative and, in some form, the herders' evidentials.
 
@@ -389,7 +389,7 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | snow | \**bøs* | *bos* | *pø̀s* | *bös* | *bes* |
 | frost | \**chirik* | *shirikh* | *tsiri'* | *shirik* | *chirik* |
 | sun | \**teren* | *teren* | *teren* | *tereng* | *teren* |
-| night | \**khølyk* | *holuk* | *høly'* | *kölük* | *khelik* |
+| night | \**khølyk* | *holukh* | *høly'* | *kölük* | *khelik* |
 | bay (coat) | \**zerek* | *rerekh* | *rere'* | *zerek* | *serek* |
 | horse | \**kelat* | *kelat* | *kela'* | *kelat* | *kelat* |
 | sheep | \**chepek* | *shepekh* | *tsepe'* | *shepek* | *chebek* |
@@ -425,11 +425,11 @@ The Northern herders moved up the grassland into country wet enough for fields. 
 
 **Sound changes.** After the three shared Northern changes:
 - N1. Old \**h* was lost: \**halim* (hand) > *alim*.
-- N2. \**kh* weakened to *h*, filling the gap: \**khølyk* (night) > *holuk*.
+- N2. \**kh* weakened to *h*, filling the gap: \**khølyk* (night) > *holukh*.
 - N3. \**z* became *r*: \**zerek* (bay) > *rerekh*.
 
 Then, in 13.1 alone:
-1. **A vowel chain shift.** \**o* moved up and back to *å* (the vowel of English *law*), \**ø* took its place as *o*, and \**y* moved back to *u*. The word for felt tent, \**otos*, is now *åtås*; \**tøløn* (river) is *tolon*; \**ølyk* (white) is *oluk*. Harmony survives, but the two sets are now *i e a* against *u o å*, so it looks like the front–back harmony of Turkish.
+1. **A vowel chain shift.** \**o* moved up and back to *å* (the vowel of English *law*), \**ø* took its place as *o*, and \**y* moved back to *u*. The word for felt tent, \**otos*, is now *åtås*; \**tøløn* (river) is *tolon*; \**ølyk* (white) is *olukh*. Harmony survives, but the two sets are now *i e a* against *u o å*, so it looks like the front–back harmony of Turkish.
 2. \**s* at the start of a word became *h*: \**sørøn* (herd) > *horon*, \**sarin* (day) > *harin*.
 3. A push chain followed: \**sh* became *s*, and \**ch* became *sh*. So \**shør* (salt) is *sor* and \**chepek* (sheep) is *shepekh*.
 4. A *k* at the end of a word became the fricative *kh*: \**izik* (track) > *irikh*.
@@ -450,7 +450,7 @@ Then, in 13.1 alone:
 - *Olun* came to mean both "woman" and "smoke" when \**h* was lost. Smoke is now *ret-olun*, "fire's smoke", and *olun* alone is a woman.
 
 **Speech and use.**
-- **Asking after the fields.** Greetings moved from the herd to the harvest: *Pirinjalatir tålås ej?* "Is your field fat?" The answer must still name a small flaw.
+- **Asking after the fields.** Greetings moved from the herd to the harvest: *Hirir pirinjalat tålås ej?* "Is your field fat?" The answer must still name a small flaw.
 - **Traces in law.** The traced evidential became the language of boundary disputes. A witness who says that a neighbour moved a boundary stone *-sikh* claims to have read it from marks in the soil, and must show them.
 
 **Words.**
@@ -468,7 +468,7 @@ Then, in 13.1 alone:
 | \**shem* | *sem* | water |
 | \**zegen* | *regen* | spring, well |
 | \**bøs* | *bos* | snow |
-| \**khølyk* | *holuk* | night |
+| \**khølyk* | *holukh* | night |
 | \**sarin* | *harin* | day |
 | \**shør* | *sor* | salt |
 | \**kelat* | *kelat* | horse |
@@ -504,11 +504,11 @@ Then, in 13.1 alone:
 
 | 13.4 | Gloss | Translation |
 |---|---|---|
-| *Pø̀lø'tym tsepe'en hamhier.* | wolf-ERG sheep-ACC eat-PST-SMELLED | A wolf has eaten the sheep (I can smell it). |
+| *Pø̀lø'tym tsepeken hamhier.* | wolf-ERG sheep-ACC eat-PST-SMELLED | A wolf has eaten the sheep (I can smell it). |
 | *Tsemirtim keri' ophime.* | man-ERG stone take-PST-SEEN | The man took the stone (I saw it). |
 
 **New words.**
-- From Branch 1.4: *tùkàr* (millet), from \**dugar*, and *kìsam* (upland cattle), from \**gizam*. Both words came to 1.4 from the Hirkhē. The voiced stops of the loans were heard as low tone, the same sound a native *d* or *g* had become.
+- From Branch 1.4: *tùkàr* (millet), from \**dugar*, with a foreign *u* that stands outside the harmony, and *kìsam* (upland cattle), from \**gizam*. Both words came to 1.4 from the Hirkhē. The voiced stops of the loans were heard as low tone, the same sound a native *d* or *g* had become.
 - *Tsiri' pakan* "frost tree", for the conifers of the taiga.
 
 **Speech and use.**

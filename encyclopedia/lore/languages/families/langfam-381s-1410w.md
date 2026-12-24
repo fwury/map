@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more, in the same hill 
 
 The two Galkhē families took opposite paths. Family 44 lost all its stops; this one is built on them. Its speakers' own account is that in the long stone passages of a hill a hiss blurs into the sound of dripping water, while a clean stop carries. Scholars note that both stories fit their hills.
 
-**Consonants.** Twenty. Stops come in three series: plain, aspirated (with a puff of breath, written with *h*) and voiced. *q* is a stop made further back than *k*, at the uvula.
+**Consonants.** Nineteen. Stops come in three series: plain, aspirated (with a puff of breath, written with *h*) and voiced. *q* is a stop made further back than *k*, at the uvula.
 
 | | Labial | Alveolar | Velar | Uvular | Glottal |
 |---|---|---|---|---|---|
@@ -115,7 +115,7 @@ Verb, object, subject: the subject comes last, if it is said at all. Scholars th
 | \**Qo-hu-ri-qam puku pa-phedy.* | FUT-IN-3PL-eat bread PL-human | The humans will eat the bread (in the hill's time). |
 | \**Thi-hu-dum khotu ty; thi-ka-bat ba damu kepa.* | PST-IN-sleep night.inside one; PST-OUT-return after year two | He slept one night inside; he came back two years later. |
 | \**Si-ky-rop qy?* | 2SG-1SG.OBJ-see Q | Do you see me? (Said through a seeming.) |
-| \**Thi-ka-ŋo-kar dyphe yu tuqo.* | PST-OUT-1PL-take changeling inside hill | We took the changeling into the hill. |
+| \**Thi-ka-ŋo-taty dyphe yu tuqo.* | PST-OUT-1PL-take changeling inside hill | We took the changeling into the hill. |
 
 ### Speech and use
 
@@ -141,22 +141,22 @@ Verb, object, subject: the subject comes last, if it is said at all. Scholars th
 | \**sapu* | sibling; parallel cousin | |
 | \**ŋaru* | cross cousin | Marriage partner of choice |
 | \**qhoru* | elder, "long one" | |
-| \**kubu* | head | |
+| \**ŋimu* | head | |
 | \**thini* | eye | |
 | \**dapo* | ear | |
 | \**qima* | mouth | |
 | \**pathe* | hand; five | |
-| \**doki* | foot | |
-| \**qhesu* | bone | |
+| \**nema* | foot | |
+| \**dyqaki* | bone | |
 | \**reta* | blood | |
-| \**tumu* | heart | |
+| \**qhokhe* | heart | |
 | \**hyra* | breath | |
 | \**tuqo* | hill, mound; home | |
 | \**qopa* | cave, passage | |
 | \**bikhe* | hidden door | |
 | \**yuty* | the inside of a hill | |
 | \**sapa* | the open world, outside | |
-| \**kiro* | stone | |
+| \**sydota* | stone | |
 | \**dyqa* | earth, soil | |
 | \**ulu* | water | |
 | \**ŋiri* | spring | |
@@ -194,7 +194,7 @@ Verb, object, subject: the subject comes last, if it is said at all. Scholars th
 | \**bak-* | say | |
 | \**qam-* | eat | |
 | \**tho-* | give | |
-| \**kar-* | take | |
+| \**taty-* | take | |
 | \**dum-* | sleep | From \**dumu* "night" |
 | \**qor-* | die | |
 | \**qhyt-* | wait | |

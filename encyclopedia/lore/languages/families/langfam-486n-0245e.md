@@ -68,7 +68,7 @@ The ancestor of every language in the family is known by reconstruction. The Lam
 
 **Vowels.** Five, *a e i o u*, each short or long. Long vowels are written with a circumflex: *â ê î ô û*. Length distinguishes roots and is also grammar: it marks the tense of things beyond memory (see *Verbs*).
 
-**Syllables and stress.** Consonants may cluster only with a liquid (*l*, *r*): at the start of a word as consonant plus liquid (*br-, dr-, thr-*), and inside or at the end of a word as liquid plus consonant (*-lv-, -rn, -lm, -rth*). There are no doubled consonants. Stress falls on the first long vowel of the word, or on the first syllable if there is none. Speech is slow, and vowels are held longer than in neighbouring languages even when short.
+**Syllables and stress.** Consonants may cluster only with a liquid (*l*, *r*) or, inside a word, with *w* (*-mw-, -nw-*): at the start of a syllable as consonant plus liquid (*br-, dr-, thr-, -vl-*), and inside or at the end of a word as liquid plus consonant (*-lv-, -rn, -lm, -rth*). There are no doubled consonants. Stress falls on the first long vowel of the word, or on the first syllable if there is none. Speech is slow, and vowels are held longer than in neighbouring languages even when short.
 
 ### Nouns
 
@@ -148,7 +148,7 @@ Numbers are built from the largest unit down: \**mûr dhanu ulma* (37). A full l
 
 ### Kinship and colour
 
-**Kinship.** Lamhankhē reach adulthood around sixty and have a child only once in several centuries, so a family can have five or six generations alive at once. Each generation has its own term, not a compound like "great-great-grandparent":
+**Kinship.** Lamhankhē reach adulthood around sixty and may have a first child not long after, though a second comes only after centuries, so a family can have five or six generations alive at once. Each generation has its own term, not a compound like "great-great-grandparent":
 
 | Generation | Term |
 |---|---|
@@ -222,7 +222,7 @@ Verbs are cited in their present grade.
 | \**hwirl* | birch | |
 | \**thôn* | pine | |
 | \**nyelm* | spruce | |
-| \**ulmen* | lime tree | |
+| \**ulthe* | lime tree | |
 | \**vêna* | hazel | |
 | \**nyûla* | berry | |
 | \**fôlma* | mushroom | |
@@ -231,7 +231,7 @@ Verbs are cited in their present grade.
 | \**lûrna* | lake | |
 | \**hôlma* | island | The Lake Courts' palaces stood on them |
 | \**wîla* | reed | |
-| \**ruvar* | river | |
+| \**nyovar* | river | |
 | \**nyêva* | spring | |
 | \**dhorm* | stone | |
 | \**thêl* | ice | |
@@ -399,7 +399,7 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 **Grammar.** All four tense grades and all five second-person forms survive. Three things are new.
 - **The court \**nâ*.** The pronoun for the eldest generation alive is used for any reigning monarch, whatever their age: a monarch is "eldest" by office. A young monarch addressed with *ne* "you, of my generation" has been insulted.
 - **Negation joined the verb.** The particle \**ul* fused with the verb as a prefix: *ul-vith* "does not see". Before the lengthened grade it is *ulâ-*, so that the negative itself shows that the event lies beyond memory: *ulâvâth* "no one ever saw".
-- **The rememberer.** Courts tracked who still remembered what (see the proto-language's *Speech and use*). 22.1 made of this a clause-final particle, *yirm* "remembers", followed by the name of a living witness: *Ârnelol sîm rel, yirm Thelvi* "The monarch gave the law (within my life), and Thelvi remembers it." It does not change the tense; it names the person whose death would change it.
+- **The rememberer.** Courts tracked who still remembered what (see the proto-language's *Speech and use*). 22.1 made of this a clause-final particle, *yirm* "remembers", followed by the name of a living witness: *Ârnelol sîm rol, yirm Thelvi* "The monarch gave the law (before I was born), and Thelvi remembers it." It does not change the tense; it names the person whose death would change it.
 
 | Proto-22.1 (household) | Gloss | Translation |
 |---|---|---|
@@ -411,7 +411,7 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 **New words.** The human farmers around the courts gave 22.1 the words of their fields, mostly from [[langfam-461n-0234e|Family 1]]: *kâsa* "grain" (Family 1 \**kʰaš*), *fûrda* "field" (\**pʰord*, with its first vowel treated as a long *ô* and raised), *tharuka* "ox" (\**taruka*). Orchards, which Lamhankhē do keep, took native names: *nyûl-ilmar* "berry forest", an orchard.
 
 **Speech and use.**
-- **A death lengthens.** When an old courtier dies, a herald reads out the events that now pass into the lengthened grade, and the archive's verbs are changed. The ceremony is called, in court words, *Ilmar dôma*, "the forest loses a head".
+- **A death lengthens.** When an old courtier dies, a herald reads out the events that now pass into the lengthened grade, and the archive's verbs are changed. The ceremony is called, in court words, *Ilmarve dôma*, "a head of the forest".
 - **Two speeds.** Court speech is slower than household speech, and a courtier who answers a ruling within the day is thought to be flattering.
 
 **Words.**
@@ -510,14 +510,14 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 4. \**v* between vowels becomes *w*: \**yêva* > *yeiwa* (breath), \**lûva* > *lûwa* (boat).
 
 **Grammar.**
-- **Seaward and landward.** Two new cases grew from nouns in the locative: *-gelwan* "seaward", from *gelwe* "sea" with \**-lan*, and *-ilman* "landward", from \**ilm* "tree", that is "toward the trees". They are used with verbs of motion and of facing: *Walm-ilman sir* "The wolf goes inland."
+- **Seaward and landward.** Two new direction endings, set on the thing that moves or faces, grew from nouns in the locative: *-gelwan* "seaward", from *gelwe* "sea" with \**-lan*, and *-ilman* "landward", from \**ilm* "tree", that is "toward the trees". They are used with verbs of motion and of facing: *Walm-ilman sir* "The wolf goes inland."
 - **The brief one aboard.** Lamhankhē crewed with humans, and the "brief one" pronoun *wen* became the ordinary "you" for any shipmate, Lamhankhē or human, and lost its sting. Generation pronouns are kept for kin and for anyone met on land.
 - **Shorter pauses.** The grammar of slowness thinned. The proto-language's long pause between clauses is gone in 22.3, and clauses are joined by a new particle, *ei* "and then" (from \**êva* "day", via "next day").
 
 | Proto-22.3 | Gloss | Translation |
 |---|---|---|
 | *Yenol lûwa-gelwan vis.* | I-ERG boat-SEAWARD see.NOW | I see the boat out to sea. |
-| *Wenol yalm lirv, ei sir!* | you.SHIPMATE-ERG fish take.NOW, then go.NOW | Take the fish, shipmate, and go! |
+| *Wenol yalm lirv, ei siren!* | you.SHIPMATE-ERG fish take.NOW, then go.NOW-2SG | Take the fish, shipmate, and go! |
 
 **The learned register.** It dwindled. The courts were far away, and seafarers had no archives. What survives is star lore: the register's star names are used for steering, in household shape, and *dous* (\**dôs*) "star" also means "a heading". A few oath words remain for sealing cargo bargains.
 
@@ -542,7 +542,7 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 | \**dêrva* | *deirva* | oak |
 | \**vêna* | *veina* | hazel |
 | \**hôlma* | *oulma* | island |
-| \**ruvar* | *ruwar* | river |
+| \**nyovar* | *nyowar* | river |
 | \**dhorm* | *zorm* | stone |
 | \**thêl* | *seil* | ice |
 | \**Hêlwe* | *eilwe* | sun |
@@ -573,7 +573,7 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 | Proto-22.4 | Gloss | Translation |
 |---|---|---|
 | *Jenol dóma-the veth.* | I-ERG head-DEF.OBJ see.MY.LIFE | I saw the head (that one). |
-| *Árnelol sím lámwethí rál.* | monarch-ERG law person-PL.DAT give.BEYOND | The monarch gave the law to the people (beyond living memory). |
+| *Árnelol sím lámwethí rál.* | monarch-ERG law person-PL.DAT give.BEYOND | The monarch gave a law to the people (beyond living memory). |
 
 **The learned register.** It was lost as a register, but its words came back by another road. The Berkapkhē had long ago borrowed Lake Court words in their own shape, and 22.4 took some of them back from 11.4: *tus* "star (in reckoning)" beside native *dós*, and *tsuq-* "reckon, keep a tally", with the Berkapkhē sounds kept. Scholars in the heartland find this comic: 22.4 counts with its own word, returned by strangers.
 
@@ -619,7 +619,7 @@ The court register does not make these changes. A courtier says *dhorm* and *Lô
 1. \**hw* hardens to *kw*: \**hwalm* > *kwalm* (wolf), \**hwema* > *kwemə* (brief one).
 2. The soft fricatives harden: \**v* > *b*, \**dh* > *d*, \**th* > *t*: \**velm* > *belm* (bone), \**dhorm* > *dorm* (stone), \**thêl* > *tel* (ice).
 3. \**ny* and \**ly* lose their palatal quality: \**nyelm* > *nelm* (spruce), \**lyuva* > *lubə* (ear).
-4. **Length moves to the consonant.** A long vowel before a single consonant and a vowel becomes short, and the consonant is doubled: \**yêva* > *yebbə* (breath), \**rîvel* > *ribbel* (deer), \**Lômi* > *lommə* (the great moon). This is how Swedish and Norwegian rebalanced their syllables.
+4. **Length moves to the consonant.** A long vowel before a single consonant and a vowel becomes short, and the consonant is doubled: \**yêva* > *yebbə* (breath), \**rîvel* > *ribbel* (deer), \**Lômi* > *lommə* (the great moon). Swedish and Norwegian also trade the length of a vowel against that of the consonant after it, though they came to it by another road.
 5. Other long vowels become short: \**lûrna* > *lurnə* (lake), \**hwîn* > *kwin* (heart).
 6. A final vowel after the first syllable is reduced to *ə* (the vowel of English *about*): \**halva* > *halbə* (hand).
 

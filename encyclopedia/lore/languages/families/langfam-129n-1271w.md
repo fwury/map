@@ -53,7 +53,7 @@ This is one of the thinnest reconstructions of any family of its size. The famil
 
 ### Sounds
 
-**Consonants.** Twenty-three. *c* is /ts/, *ś* is /ɕ/ (a soft *sh*), *x* is the rough *ch* of Scottish *loch*, and *q* is a *k* made at the uvula.
+**Consonants.** Twenty-one. *c* is /ts/, *ś* is /ɕ/ (a soft *sh*), *x* is the rough *ch* of Scottish *loch*, and *q* is a *k* made at the uvula.
 
 | | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
 |---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ This is one of the thinnest reconstructions of any family of its size. The famil
 
 **Vowels.** Five full vowels, *a e i o u*, and a **fleeting vowel**, a short /ə/ written with an apostrophe. Almost every root has one in its first syllable: \**k'rat* (stone), \**s'rag* (river). The fleeting vowel is lost whenever an ending beginning with a vowel is added, so \**k'rat* has the object form \**kratu*. This one rule is the source of most of the clusters in the daughters, and of much of the family's fusional look.
 
-**Syllables and stress.** Stress falls on the full vowel of the root. Roots end in a consonant.
+**Syllables and stress.** Stress falls on the full vowel of the root. Most roots end in a consonant.
 
 ### Nouns
 
@@ -79,7 +79,7 @@ The endings fuse case and number:
 | Possessor | \**-is* | \**-es* |
 | Place (at, in) | \**-e* | \**-en* |
 
-\**K'rat* (stone): \**kratu* (stone, as object), \**kraton* (stones, as object), \**krate* (on the stone). Other relations use prepositions before the noun. The possessor follows the noun: \**d'lom h'lunis* (the person's wall).
+\**K'rat* (stone): \**kratu* (stone, as object), \**kraton* (stones, as object), \**krate* (on the stone). Other relations use prepositions before the noun. The possessor follows the noun: \**d'lom hlunis* (the person's wall).
 
 ### Verbs
 
@@ -168,7 +168,7 @@ Most roots begin with a consonant, the fleeting vowel and a second consonant. Ro
 | \**b'nok* | foot | |
 | \**s'kar* | bone | |
 | \**w'ret* | blood | |
-| \**h'sa* | breath | |
+| \**k'ne* | breath | |
 | \**k'rat* | stone | |
 | \**d'lom* | wall; terrace wall | |
 | \**d'rew* | terrace | |
@@ -176,7 +176,7 @@ Most roots begin with a consonant, the fleeting vowel and a second consonant. Ro
 | \**ś'mo* | water | |
 | \**s'rag* | river | |
 | \**l'wo* | spring | (?) |
-| \**p'ris* | rain | |
+| \**k'solm* | rain | |
 | \**c'ku* | snow | |
 | \**x'rin* | frost | |
 | \**f'sul* | wind | |
@@ -228,7 +228,7 @@ Most roots begin with a consonant, the fleeting vowel and a second consonant. Ro
 
 Fast change shows everywhere: the branches differ more than the branches of any long-lived family twice their age, and each has rebuilt the tense and evidential endings in its own way.
 
-- **Branch 63.1** (about 887,000 speakers, around 38°N 103°W, terrace farmers in cold conifer forest, far north of the homeland) lost the fleeting vowel in every position, so its words begin with clusters of three and four consonants: \**k'rat* became *krat* and \**t'kom* *tkom*. It kept all four evidentials.
+- **Branch 63.1** (about 887,000 speakers, around 38°N 103°W, terrace farmers in cold conifer forest, far north of the homeland) lost the fleeting vowel in every position, so nearly all its words begin with a cluster of two consonants: \**k'rat* became *krat* and \**t'kom* *tkom*. It kept all four evidentials.
 - **Branch 63.2** (about 437,000, around 33°N 110°W, farmers and herders in scrub and broadleaf forest) turned the fleeting vowel into a full *e* and lost the past by vowel change; it marks the past with a new particle from \**h'om-* (take).
 - **Branch 63.3** (about 109,000, around 27°N 107°W, in cold desert) merged seen and told, leaving three evidentials: tried, not tried, and held.
 - **Branch 63.4** (about 69,000, around 27°N 121°W, herders in dry scrub) took a herd vocabulary from Family 15 and a smell evidential from its Hunkhē trading partners, which now outranks seen but not tried.

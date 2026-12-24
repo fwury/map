@@ -112,7 +112,7 @@ There are **no separate third-person pronouns**. "He", "she", "it" and "they" ar
 - **No pointing.** Pointing at a herd is believed to show it to wolves. The demonstratives do the pointing instead, and a good herder can place an animal exactly with a word and a lift of the chin.
 - **The dead are "up and unseen".** The dead are spoken of with \**kaŋ*, as if just over the ridge above. To speak of a living elder with \**kaŋ* is therefore a bad omen, and to speak of anyone with \**moŋ*, "down and hidden", is an insult: it suggests skulking in hollows like a thief.
 - **Calling across the hills.** Herders call to each other over long distances with a drawn-out first syllable and the demonstrative at the end: "Herd — seliŋ!" means "the herd is past the far rise". These calls keep the old vowels better than ordinary speech.
-- **Asking for hospitality.** A traveller arriving at a camp does not ask to come in. They stand outside and say where they have come from with \**-čen* and a demonstrative, and the host invites them with \**ti-sar* "to here".
+- **Asking for hospitality.** A traveller arriving at a camp does not ask to come in. They stand outside and say where they have come from with \**-čen* and a demonstrative, and the host invites them with \**ti-ser* "to here".
 
 ### Vocabulary
 
@@ -151,7 +151,7 @@ There are **no separate third-person pronouns**. "He", "she", "it" and "they" ar
 | \**bayo* | wind | |
 | \**täŋi* | sun | |
 | \**Olmo* | the great moon; a month | |
-| \**Kiči* | the small moon | |
+| \**Sıma* | the small moon | |
 | \**xeli* | star | |
 | \**ǯaro* | fire | |
 | \**kesu* | tent | |
@@ -163,12 +163,12 @@ There are **no separate third-person pronouns**. "He", "she", "it" and "they" ar
 | \**ŋamı-* | eat | |
 | \**sıgo-* | drink | |
 | \**bereš-* | give | |
-| \**olu-* | die | |
-| \**biri* | one | |
+| \**toxa-* | die | |
+| \**sege* | one | |
 | \**ŋäk* | two | |
 | \**tora* | three | |
 
-**Loans.** From the northern branches of [[langfam-434n-1217e|Family 18]] came \**wéru* "dog", as \**beru* (the family had no *w*), and \**gáre* "fence", as \**gare* "corral". From [[langfam-461n-0234e|Family 1]] came \**xēs* "salt", as \**kes*. Family 139's \**kˀalxo* "ptarmigan" became \**kalxo*, its ejective lost; several hill names in the west of the range are Family 139 words. In the other direction, Family 139's daughters took \**ǯoxa* "herded reindeer" (139.2 *čoxa*), along with herding itself.
+**Loans.** From the northern branches of [[langfam-434n-1217e|Family 18]] came \**wéru* "dog", as \**beru* (the family had no *w*), and \**gáre* "fence", as \**gare* "corral". From [[langfam-461n-0234e|Family 1]] came \**xēs* "salt", as \**xes*. Family 139's \**kˀalxo* "ptarmigan" became \**kalxo*, its ejective lost; several hill names in the west of the range are Family 139 words. In the other direction, Family 139's daughters took \**ǯoxa* "herded reindeer" (139.2 *čoxa*), along with herding itself.
 
 ### In the daughters
 

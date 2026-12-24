@@ -59,7 +59,7 @@ The ancestor of every language in the family is known only by reconstruction. It
 
 ### Sounds
 
-**No lip sounds.** The Hunkhē mouth sits at the end of a long muzzle, and its lips cannot close firmly. The language has no *p, b, m, f, v* or *w*, and no rounded vowels. On Earth a few languages, such as Mohawk, lack lip consonants, but Mohawk still has rounded vowels. This one has neither.
+**No lip sounds.** The Hunkhē mouth sits at the end of a long muzzle, and its lips cannot close firmly. The language has no *p, b, m, f, v* or *w*, and no rounded vowels. On Earth a few languages, such as Mohawk, lack *p, b, m, f* and *v*, but Mohawk still has *w* and rounded vowels. This one has neither.
 
 **Consonants.** About 18.
 
@@ -79,7 +79,7 @@ The ancestor of every language in the family is known only by reconstruction. It
 
 **Vowels.** Four: *i e a u*, all unrounded; *u* is said with spread lips, [ɯ]. Each vowel can be oral or nasal, with the air through the mouth or through the nose. Nasal vowels are written with a tilde: *ã ĩ ẽ ũ*. This is the "contrast of airflow" the Hunkhē themselves describe: \**gãk* (stony smell) against \**gak* (bite).
 
-**Syllables and stress.** Syllables are CV or CVC. The inhaled sounds only begin a syllable, because the speaker must breathe in before the vowel. Stress falls on the root, whatever prefixes come before it.
+**Syllables and stress.** Syllables are CV or CVC; the first syllable of a word may lack its opening consonant. The inhaled sounds only begin a syllable, because the speaker must breathe in before the vowel. Stress falls on the root, whatever prefixes come before it.
 
 ### Nouns
 
@@ -620,7 +620,7 @@ The proto had no prefix for a third-person subject, and the class prefixes fille
 **Sound changes** (from `17.5.rules`, in order). After the two Eastern changes (E1 \**d* > *r* between vowels, E2 \**h* lost between vowels):
 1. *e* merged with *i*, leaving three vowels, *i a u*, as in 1.4: \**teka* > *tika* (goat), \**tẽku* > *tĩku*.
 2. The unstressed person prefixes lost their vowels: \**ne-*, \**nu-* > *n-*; \**se-*, \**su-* > *s-*.
-3. The first vowel of a root was lost where a good cluster resulted: before *r l n y* or a glottal stop, and between *s* and *t* or *k*, as in 1.4's own syncope. \**gari* > *gri*, \**seka* > *ska* (ear), \**sadu* > *saru* > *sru* (matriline). A glottal stop left after a consonant fused with it into an **ejective**, a consonant spoken with a click of the closed throat: \**ka'i* > *k'i* (clearing), \**xi'i* > *x'i* (fur), \**ya'e* > *y'i* (day).
+3. The first vowel of a root was lost where a good cluster resulted: before *r l n y* or a glottal stop, and between *s* and *t* or *k*, as in 1.4's own syncope. \**gari* > *gri*, \**seka* > *ska* (ear), \**sadu* > *saru* > *sru* (matriline). A glottal stop left after a consonant fused with it into an **ejective**, a consonant spoken with a click of the closed throat, or, with a voiced consonant, into a creaky-voiced one: \**ka'i* > *k'i* (clearing), \**xi'i* > *x'i* (fur), \**ya'e* > *y'i* (day).
 4. The prefixes fused to the root.
 
 **Grammar.** Change 2 erased the vowels that told agent from patient, so \**ta-ne-gas* (I ate) and \**ta-nu-rad* (I fell) both begin *tan-*. The active–stative system collapsed into a **nominative** one: one prefix for any subject, as in 1.4. Objects are now free pronouns after the subject. Verb first, as before.
@@ -686,7 +686,7 @@ So *ti¹y* (eye, from \**diñ*) and *ti²y* (hand, from \**tiñ*) now differ by 
 | *Ha³ na²si² ta² ka¹s te²ka².* | SMELLED scavenger PST eat goat | A scavenger ate the goat, I smell it! |
 | *Ne² ta² ya² ke² i²lu².* | I PST go to river | I went to the river. |
 
-**New words.** From Family 8 came farm and village words, taken with their tones: *se²ŋe¹* "grain beer" (Proto-8 \**se²ŋe¹*), *ŋo²lo²* "village" (\**ŋo²lo²*), and *ta²no¹* "ghost", from Family 8 \**ɗa²mo¹*, with *n* for the lip sound *m*: in mixed villages the dead most talked about were human ones. The old *na²ki¹* now names only the smell of a grave. The loans went the other way too: the human Branch 8.10 took four 17.6 smell words to split its smelled demonstrative: *se²li²* (of kin), *hi³re²s* (of a stranger), *na²k* (of rot) and *tẽ¹s* (of smoke).
+**New words.** From Family 8 came farm and village words, taken with their tones: *se²ŋe¹* "grain beer" (Proto-8 \**se²ŋe¹*), *ŋa²la²* "village" (\**ŋo²lo²*, with *a* for the rounded *o*), and *ta²na¹* "ghost", from Family 8 \**ɗa²mo¹*, with *n* for the lip sound *m* and *a* for the rounded *o*: in mixed villages the dead most talked about were human ones. The old *na²ki¹* now names only the smell of a grave. The loans went the other way too: the human Branch 8.10 took four 17.6 smell words to split its smelled demonstrative: *se²li²* (of kin), *hi³re²s* (of a stranger), *na²k* (of rot) and *tẽ¹s* (of smoke).
 
 **Speech and use.**
 - **Evidentials as exclamations.** *Ha³!* "I smell it!" is said alone to mean "I am certain", much as an English speaker says "I'm telling you".
@@ -740,7 +740,7 @@ So *ti¹y* (eye, from \**diñ*) and *ti²y* (hand, from \**tiñ*) now differ by 
 **New words.** The sea was new. *Helan* "sea" is from Hirkhē 16.4 *hëlon*, and fishing words were built on it: *helan tiñ* "fishing net" ("sea hand"). 16.4 took *isan*, the smell of rain and the first storm of the year, from 17.7 *ĩsã*.
 
 **Speech and use.**
-- **Speaking through the nose.** 17.7 speakers say that nasal words are "breathed through the nose", the organ of truth, and many smell words are nasal: *ĩsã*, *sũlã*, *nẽsã*. A liar is said to "speak with the mouth".
+- **Speaking through the nose.** 17.7 speakers say that nasal words are "breathed through the nose", the organ of truth, and many smell words are nasal: *ĩsã*, *sũlã*, *nẽh*. A liar is said to "speak with the mouth".
 - **Sea testimony.** At sea the wind carries smell away, so fishermen's reports use the seen evidential, and a sea story told with *ĥa-* is understood as a joke.
 
 **Words.**
@@ -780,7 +780,7 @@ So *ti¹y* (eye, from \**diñ*) and *ti²y* (hand, from \**tiñ*) now differ by 
 
 **Sound changes** (from `17.8.rules`, in order). After the two Eastern changes (E1, E2):
 1. The inhaled hiss became a true **click**. \**ŝ* was an *s* drawn in through the teeth; in 17.8 the tongue sealed against the teeth and the in-breath became a sucking snap, the dental click of Zulu, written *c* as in Zulu spelling: \**ŝaga* > *caka* (rain), \**ŝut-* > *cut-* (drink). Before a nasal vowel it became the nasal click *nc*: \**ŝũ* > *ncũ* (pot).
-2. **Umlaut:** *a* became *e* when the next syllable had *i*: \**dasi* > *tesi* (person), \**ka'i* > *ke'i* (clearing).
+2. **Umlaut:** *a* became *e* when the next syllable had *i*, except across a click (\**kaŝi* > *kaci*, foot): \**dasi* > *tesi* (person), \**ka'i* > *ke'i* (clearing).
 3. The remaining voiced stops lost their voice: \**gura* > *kura* (bone), \**dagas* > *takas* (hoe).
 
 **Grammar.** The minimal–augmented pronouns gained a third number, as some languages of northern Australia did on Earth. Between the minimal group and the larger one there is now a **unit-augmented**: the minimal group plus exactly one, marked with *ras* (two). *Ñe* is "you and I", *ñeras* "you, I and one other", *ñeri* "you, I and others". It grew from the three-person hunting team, which works without speech, by clicks and smell, and needed a word for itself. The evidentials and the active–stative prefixes are kept.

@@ -92,7 +92,7 @@ The verb is built from prefixes in a fixed order:
 
 **The voyage voice.** On land, motion is told as anywhere else: the traveller goes, the place stays. Once the canoe has lost sight of its home shore, that changes. The canoe and its crew are the fixed point, and everything outside moves:
 
-- The prefix \**ʋa-* goes on every verb of motion, and the **place becomes the subject**. "We are nearing the island" is said "the island is coming to us": \**ᵐbuke i-ʋa-hime e kiro*.
+- The prefix \**ʋa-* goes on every verb of motion, and the **place becomes the subject**. "We are nearing the island" is said "the island is coming to us": \**ᵐbuke i-ʋa-hime ma kiro*.
 - Islands, stars, swells and winds take **animate** agreement in the voyage voice (\**i-*, \**si-*), as if alive. On land, \**ᵐbuke* "island" is inanimate (\**ta-*).
 - Verbs whose subject is the crew lose their motion. The crew "hold" (\**rumi*), "keep the canoe" (\**ᵑgasa*) or "watch for" the island (\**maŋa*).
 
@@ -119,14 +119,14 @@ Subject, verb, object: \**Ŋaʋe ŋa-sapu hoⁿdu* "I paddle the canoe". Preposi
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Ŋaʋe ŋa-pe-ⁿdula ma ᵐbuke.* | 1SG 1SG-FUT-go to island | I will go to the island. (said on land) |
-| \**ᵐBuke i-ʋa-hime e kiro.* | island 3SG.AN-VOY-come at 1PL.INCL | We are nearing the island. (lit. "the island is coming to us") |
+| \**ᵐBuke i-ʋa-hime ma kiro.* | island 3SG.AN-VOY-come to 1PL.INCL | We are nearing the island. (lit. "the island is coming to us") |
 | \**Tepaʋi i-ⁿda-ʋa-tora lo ᵑgoru Saŋe.* | walking.island 3SG.AN-PAST-VOY-step on.line.of rising Saŋe | We have run one step. (lit. "the walking island has stepped to the rising line of Saŋe") |
 | \**Ki-ho-ᵑgasa hoⁿdu, rapo si-ʋa-ⁿdula ne?* | 1PL.INCL-WISH-keep canoe swell 3PL.AN-VOY-go Q | Let us hold the canoe: are the swells passing? |
 
 ### Speech and use
 
 - **Never "we are going".** At sea, to say that the crew moves (\**ki-ⁿdula*) is to "loosen the canoe" from its place, and the sea will take it. A child who says it is corrected with \**Hoⁿdu ta-rumi*, "the canoe holds".
-- **The destination is not named.** Before departure, the island one sails for is called \**ᵐbuke ⁿdaru*, "the far one", so that it does not hear and drift away. Its name is spoken first when it is sighted, as a greeting: \**Ho-hime!* "May you come!"
+- **The destination is not named.** Before departure, the island one sails for is called \**ᵐbuke ⁿdaru*, "the far one", so that it does not hear and drift away. Its name is spoken first when it is sighted, as a greeting: \**Ko-ho-ʋa-hime!* "May you come!"
 - **The navigator's chant.** Star points and steps are taught as chants on land, with pebbles laid out in a ring on a mat. The navigator speaks seldom at sea; when they do, everyone else is silent. Interrupting a navigator is the worst rudeness the family knows.
 - **Landing greetings.** Visitors who beach a canoe first say where they slept at sea, in steps: \**Ŋaru tosu*, "three steps". The hosts answer with the name of the reference island, to show they know the route; a host who cannot is thought a poor sailor.
 
@@ -148,11 +148,11 @@ Subject, verb, object: \**Ŋaʋe ŋa-sapu hoⁿdu* "I paddle the canoe". Preposi
 | \**miko* | eye | |
 | \**sono* | ear | |
 | \**ŋapa* | hand; five | |
-| \**tiᵑge* | foot | |
+| \**pume* | foot | |
 | \**ʋuro* | blood; red | |
 | \**hesoli* | breath; spirit | |
 | \**ᵐbuke* | island | Inanimate on land, animate at sea |
-| \**tepaʋi* | the walking island, a reference island | From \**tora* "step" (?) |
+| \**tepaʋi* | the walking island, a reference island | Origin unknown |
 | \**ŋaru* | step (of the walking island); a stage of a voyage | |
 | \**ᵑgoru* | rising point of a star | |
 | \**ʋeli* | setting point of a star | |
@@ -194,9 +194,9 @@ Subject, verb, object: \**Ŋaʋe ŋa-sapu hoⁿdu* "I paddle the canoe". Preposi
 | \**ŋisa* | see | |
 | \**mulo* | hear | |
 | \**seho* | know | |
-| \**pore* | say | |
+| \**yaᵐbe* | say | |
 | \**ŋamu* | eat | |
-| \**sili* | drink | |
+| \**lani* | drink | |
 | \**tuʋa* | give | |
 | \**ŋora* | swim | |
 | \**ⁿdoka* | one | |

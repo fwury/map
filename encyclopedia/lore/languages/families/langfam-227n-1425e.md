@@ -65,7 +65,7 @@ There are no plain *b*, *d* or *j*; only at the back of the mouth, where an impl
 
 **Vowels.** Five, *a e i o u*, each short or long. Long vowels are written double: \**kaa* "eat" against \**ka* (?) "and".
 
-**Syllables and stress.** A syllable is a consonant, a short or long vowel, and at most a final *n* or *ng*: \**'buli* "yam", \**'deeng* "blood", \**suung* "fire". Stress falls on the first long vowel, or on the first syllable if there is none.
+**Syllables and stress.** A syllable is a consonant (which may be missing at the start of a word), a short or long vowel or a diphthong (*ai, ei*), and at most a final *n* or *ng*: \**'buli* "yam", \**'deeng* "blood", \**suung* "fire". Stress falls on the first long vowel, or on the first syllable if there is none.
 
 ### Nouns
 
@@ -149,7 +149,7 @@ Counting is in **fours**, called "grips": a hand closes around four nuts or four
 | \**E-'duu-ng 'duu-ya ooli 'buse.* | 3SG.ERG-drink-DONE DRINK.CLF-3SG water child | The child drank his water. |
 | \**E-gaa-ng 'bongo kamo; rei-kaa-si kaa-ri 'bongo 'dasi-ya.* | 3SG.ERG-spear-DONE pig man; 3PL.ERG-eat-WILL FOOD.CLF-3PL pig sibling-3SG | The man speared a pig; his brothers will eat it. |
 | \**Ri-'ba-ng 'duma 'jeni 'bopo.* | 3PL.ABS-go-DONE gully woman two | The two women went down to the stream. |
-| \**E-kopa-ng hoo-ya noka 'jaa.* | 3SG.ERG-take-DONE SHADOW.CLF-3SG name ghost | A ghost has taken his name. (Said of someone who is sick and wandering.) |
+| \**E-'Juno-ng hoo-ya noka 'jaa.* | 3SG.ERG-take-DONE SHADOW.CLF-3SG name ghost | A ghost has taken his name. (Said of someone who is sick and wandering.) |
 
 ### Speech and use
 
@@ -223,7 +223,7 @@ The vocabulary is that of ridge-and-gully forest foragers far from the sea, with
 | \**'ba* | go | |
 | \**kina* | see | |
 | \**tune* | give | |
-| \**kopa* | take | |
+| \**'Juno* | take | |
 | \**nyono* | sleep | |
 | \**'jiru* | die | |
 | \**ese* | one | |

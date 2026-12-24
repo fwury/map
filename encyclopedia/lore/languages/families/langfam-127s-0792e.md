@@ -375,7 +375,7 @@ Change 5 gave 48.1 closed syllables, which the proto never allowed, and it merge
 
 **Grammar.**
 - **Harmony runs both ways.** A nasal morpheme now nasalizes everything in the word, before it as well as after. The proto said \**Ša-ʔũ-ŋʷãnẽ-nã-nĩ* "you gathered honey (I saw it)", with an oral prefix; 48.1 says *Sã-ũ-mãnẽ-nã-nĩ*, nasal from end to end. A dreamed clause is nasal throughout: *Hĩ-hẽnũ-nã-mã ãcã* (1SG.OBJ-come-PFV-DREAM grandmother) "grandmother came to me (I dreamed it)".
-- **Endings wore down.** The seen evidential lost its vowel at the end of a word: *Pahe-ra-d tuc pif* "the man took the fish (I saw it)". The dream and told endings, *-mã* and *-sa*, did not, since nasal vowels stay and *-sa* follows a vowel.
+- **Endings wore down.** The seen evidential lost its vowel at the end of a word: *Pahe-ra-d tuc pif* "the man took the fish (I saw it)". The dream and told endings, *-mã* and *-sa*, did not, since nasal vowels stay and *-sa* kept its vowel because a bare *-s* was too easily missed.
 - **A fifth evidential.** Where the Lōmep live, a sleeper may wake with a dream eaten. The phrase "dream eaten" fused into an ending, *-mã-ŋãẽ* (from \**mãxĩ* + \**gaʔe* "eat", nasalized by harmony): *Hĩ-hẽnũ-nã-mã-ŋãẽ ãcã* "grandmother came to me, I dreamed, but the dream was eaten". It ranks below the told evidential: something was there, but nobody can say what.
 
 **New words.** From Family 68: *kaku* (bone). From Family 55: *tolo* (rain). For the Lōmep: *mãhĩ-ŋãẽ* "dream-eater", nasal throughout. For the coast, inherited *pãhẽ* (sea) and the old loan *šigʷe* (spotted forest cat), now *sib*.
@@ -426,7 +426,7 @@ Change 5 gave 48.1 closed syllables, which the proto never allowed, and it merge
 2. **Palatalization.** *t* and *s* became *c* and *š* before *i*: \**tiwa* > *ciwa* (river; later *cwa*), \**ʔesi* > *ʔeši* (eye).
 3. **\**p* weakened to *f***: \**pũ* > *fũ* (hand, five), \**pifa* > *fifa* (head). Branch 6.3 of Family 6, next door, made the same change; it is an areal feature.
 4. **\**b* and \**d* weakened between vowels** to *w* and *r*: \**jabi* > *jawi* (tree), \**hadi* > *hari* (sun).
-5. **The first vowel was lost before *r* or *w***, in front of the stressed syllable, making clusters: \**kʷira* > *kʷra* (bone), \**sawe* > *swe* (water), *hari* > *hri* (sun), \**sady-* > *sare-* > *sre-* (go).
+5. **The first vowel was lost between an obstruent and *r* or *w***, in front of the stressed syllable, making clusters: \**kʷira* > *kʷra* (bone), \**sawe* > *swe* (water), *hari* > *hri* (sun), \**sady-* > *sare-* > *sre-* (go).
 
 Change 5 merged \**xuwe* (woman) and \**xabe* (longhouse) as *hwe*.
 

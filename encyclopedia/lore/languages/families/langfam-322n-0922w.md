@@ -72,7 +72,7 @@ The ancestor of every language in the family is known by reconstruction. Like it
 
 **Pitch accent.** Each word has at most one **low** syllable, marked with a grave accent (*à*). The other syllables are spoken high. Most pitch-accent languages mark a high syllable; this one marks a low one, which gives Talkhē speech its deep, dropping sound to outsiders. Some words have no low syllable at all. The accent distinguishes words: \**ṭàaḷu* (herd) against \**ṭaaḷù* (dust). On a long vowel the low pitch falls on its first half.
 
-**Syllables.** CV, CVV or CVC. A syllable may end only in *n*, *ṇ*, *ŋ*, *l*, *ḷ* or *r*, and there are no clusters at the start of a word. Roots are typically one long syllable and one short: \**hòoṇa* (camp), \**ḷoori* (water).
+**Syllables.** CV, CVV, CVC or CVVC; a few roots begin with a vowel. A syllable may end only in *n*, *ṇ*, *ŋ*, *l*, *ḷ* or *r*, and there are no clusters at the start of a word. Roots are typically one long syllable and one short: \**hòoṇa* (camp), \**ḷoori* (water).
 
 ### Nouns
 
@@ -261,10 +261,10 @@ The vocabulary is that of herders in dry shrubland and steppe, with a little far
 | \**ṣiiḷ-* | be born | |
 | \**ṭàar-* | die | |
 
-**Colours.** There are five colour words: \**seeḷu* (light, white), \**ḍòoru* (dark, black), \**kàaṇi* (red), \**ṇiiyo* (yellow and green together, the colour of young grass in a dry land) and \**daavìn* (blue and grey together, the colour of sky and stone). The split differs from that of many five-colour languages, which join green with blue. Here green joins yellow, and blue joins grey.
+**Colours.** There are five colour words: \**seeḷu* (light, white), \**ḍòoru* (dark, black), \**kàaṇi* (red), \**ṇiiyo* (yellow and green together, the colour of young grass in a dry land) and \**daabìn* (blue and grey together, the colour of sky and stone). The split differs from that of many five-colour languages, which join green with blue. Here green joins yellow, and blue joins grey.
 
 **Loans.** All the old loans come from Family 39:
-- \**daavìn* (blue-grey), from Family 39's \**ðâvin* (blue stone), with *d* for the foreign *ð*;
+- \**daabìn* (blue-grey), from Family 39's \**ðâvin* (blue stone), with *d* for the foreign *ð* and *b* for the foreign *v*;
 - \**kaluuna* (chalk, lime), from \**kalūna*.
 
 Family 39 took \**ṭàaḷu* (herd) in return.
@@ -274,14 +274,14 @@ Family 39 took \**ṭàaḷu* (herd) in return.
 - **Branch 46.1** (about 1.3 million speakers, centred around 30°N 93°W in forest and wooded grassland) has turned mostly to farming. It keeps generation person in its pronouns, but its verbs now agree only in person. Its speakers say this is because farming camps are smaller and hold fewer generations.
 - **Branch 46.2** (about 1.1 million, around 35°N 87°W, irrigated farming in dry shrubland) lies against branch 39.3 of Family 39. It borrowed that family's elder-witnessed evidential as a separate word, \**gooḍu*, "an elder saw it".
 - **Branch 46.3** (about 870,000, around 35°N 95°W, herding in thorn scrub) is the most conservative. It keeps all seven generation steps, the dominant low accent and the generation ladder.
-- **The western herding branches** (46.4 and 46.5, together about 155,000) have added a fourth step above and below. Branch 46.4, the farthest west, around 29°N 99°W, now distinguishes the great-great-grandparents' generation from the great-grandparents'.
+- **The western herding branches** (46.4 and 46.5, together about 155,000) have added a fourth step, above and below in 46.4 and below only in 46.5. Branch 46.4, the farthest west, around 29°N 99°W, now distinguishes the great-great-grandparents' generation from the great-grandparents'.
 - **Branches 46.6 and 46.7** (about 30,000 each, in cold desert around 27°N 94–97°W) merged the retroflex consonants with the plain ones. The lost retroflexes left a trace in the pitch: a vowel that once followed one is now spoken low, so these languages have far more low syllables than the proto.
 
 ## The branches
 
 Family 46 is at least 9,000 years old, and a human family of that age would have branches as far apart as those of Afroasiatic. Its speakers are [[talkhe]], who live three hundred years, so the language has passed through only about thirty lifetimes and has changed slowly. Like its unrelated neighbour [[langfam-290n-0901w|Family 39]], its branches are about as far apart as the Romance languages: plainly related, with most basic words in common. But they have parted in what matters most to the family, the marking of generations. One major branch has turned its pitch into stress and dropped generation from its verbs; the other keeps the pitch and the generations, and has taken an evidential from Family 39.
 
-**Subgrouping.** Branch 46.1, in the south, stands alone. The Northern group (46.2 and 46.3) turned the retroflex *ṣ* into *sh*. The Western herders (46.4 and 46.5) added a fourth generation step above and below. The Southern desert pair (46.6 and 46.7) merged all the retroflexes with plain consonants.
+**Subgrouping.** Branch 46.1, in the south, stands alone. The Northern group (46.2 and 46.3) turned the retroflex *ṣ* into *sh*. The Western herders (46.4 and 46.5) added a fourth generation step, above and below in 46.4 and below only in 46.5. The Southern desert pair (46.6 and 46.7) merged all the retroflexes with plain consonants.
 
 ```
 Proto-46 (9,000 years ago or more, 32°N 92°W)
@@ -352,9 +352,9 @@ Branch 46.1 has four sub-branches. Its speakers moved into the wetter uplands an
 
 **Sound changes.** In order:
 1. **Pitch became stress.** The low syllable became the loud one, and words with no low syllable came to be stressed on their first: \**ṭàaḷu* > *ṭáaḷu* (herd), \**kaaṣi* > *káaṣi* (goat). The old contrast survives as a contrast of stress: *ṭáaḷu* "herd" against *ṭaaḷú* "dust".
-2. **Long vowels shortened** outside the stressed syllable: *ṭaaḷú* > *ṭaḷú* (dust), \**daavìn* > *davín* (blue-grey).
+2. **Long vowels shortened** outside the stressed syllable: *ṭaaḷú* > *ṭaḷú* (dust), \**daabìn* > *davín* (blue-grey).
 3. **Lenition.** Voiced stops between vowels became fricatives, and *ḍ* a retroflex flap: \**kuḍi* > *kúṛi* (curd), \**pàaḍi* > *páaṛi* (skin).
-4. **Apocope.** A final short vowel after a stressed long syllable was lost: *káaṣi* > *káaṣ* (goat), \**ḍaaṇo* > *ḍáaṇ* (person), \**hoori* > *hóor* (hand). Words may now end in *ṭ*, *ṣ*, *ṛ* or *y*, which the proto never allowed.
+4. **Apocope.** A final short vowel after a stressed long syllable was lost: *káaṣi* > *káaṣ* (goat), \**ḍaaṇo* > *ḍáaṇ* (person), \**hoori* > *hóor* (hand). Words may now end in *m*, *ṭ*, *ṣ*, *ṛ* or *y*, which the proto never allowed.
 
 **Grammar.**
 - **Generation left the verb.** The proto's elder markers were low, and with change 1 they became stressed. On a verb, a stressed marker pulled the stress off the root, and change 2 then shortened the root: \**puur-ṇu-ŋa-ṭàami* became *pur-ṇu-ŋa-ṭáam*, with the verb "give" barely audible. Speakers dropped the marker from the verb, and kept it on the pronoun. 46.1 speakers add that a farming household is smaller than a herding camp and holds fewer generations, so the marker is less often needed.
@@ -401,7 +401,7 @@ Branch 46.1 has four sub-branches. Its speakers moved into the wetter uplands an
 | \**ṇòomi* | *ṇóom* | the great moon |
 | \**baaḷi* | *báaḷ* | grain |
 | \**paaṇa* | *páaṇ* | field |
-| \**daavìn* | *davín* | blue-grey |
+| \**daabìn* | *davín* | blue-grey |
 | \**-kòoru* | *-kóor* | great-grandparents' generation |
 
 ### Branch 46.2

@@ -272,7 +272,7 @@ The vocabulary is that of high-country people above the clouds: snow, ice, fog, 
 | \**meŋé-* | say | |
 | \**sùsi-* | know | |
 | \**kámà-* | eat | |
-| \**sipí-* | drink | |
+| \**supí-* | drink | |
 | \**náwè-* | give | |
 | \**xèŋe-* | take | |
 | \**pìŋa-* | die | |
@@ -338,7 +338,7 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | whistle | \**fíifi-* | *fífi-* | *síisi-* |
 | die | \**pìŋa-* | *pìŋa-* † | *tìŋa-* |
 
-† Replaced in everyday speech: 47.1 *yìlo* (woman, the old word for "mother"), *lína* (mouth, the old word for "voice"), *fí* (snow, "the white"), *tufá-* (die, "go"); 47.2 *hàwu* (man, the old word for "uncle"), *taŋá* (head, "summit"), *hááta* (sun, "sky"), *xixí* (fire, "smoke").
+† Replaced in everyday speech: 47.1 *yìlo* (woman, the old word for "mother"), *línà* (mouth, the old word for "voice"), *fí* (snow, "the white"), *tufá-* (die, "go"); 47.2 *hàwu* (man, the old word for "uncle"), *taŋá* (head, "summit"), *hááta* (sun, "sky"), *xixí* (fire, "smoke").
 
 The main regular correspondences:
 
@@ -370,12 +370,12 @@ The main regular correspondences:
 6. **Length stopped counting.** In the sung form every vowel is drawn out, so long and short fell together, keeping the tone of the first half: \**púusa* > *púsa* (rain), \**sàlíí* > *sàlí* (rope bridge), \**lúuna-* > *lúna-* (sing).
 
 **Grammar.**
-- **Tense is the last note.** With *h* gone, the three tense syllables \**hù, hu, hú* became bare vowels, *ù, u, ú*, told apart only by pitch: *Muŋú-la seŋá-sí-ù wílu-mo* (herd.animal-PL cross-PFV-PST isle-ALL) "the herds crossed to the isle". In song, the tense is the final note of the phrase.
+- **Tense is the last note.** With *h* gone, the three tense syllables \**hù, hu, hú* became bare vowels, *ù, u, ú*, told apart only by pitch: *Muŋú-la seŋá-sí-ù wílu-mo* (herd.animal-PL cross-PFV-PST isle-ALL) "the herds crossed to the isle". In song, the tense is the final note of the verb.
 - **The listener's doubt became the speaker's.** The fourth duet answer, \**hàá* "so you say", is now an ending the speaker puts on their own verb, *-à*, for hearsay: *Muŋú-la seŋá-sí-à wílu-mo* "the herds crossed to the isle, they say". Leaving the tense off and holding the note still asks the listener to close the clause.
 - **Every question is an open clause.** 47.1 lost its old question words in public speech: one asks by stopping before the tense, and the answer is the tense note. Only in household speech are "who" and "where" still used.
 - **The minimal–augmented pronouns survive**: *fè* (I), *fìme* (we, not you), *tu* (you and I), *tume* (you, I and others).
 
-**New words.** From the Hittup of 23.2, across the southern edge: *máure* (cattle, 23.2 *maure*) and *dúre* (a Hittup, 23.2 *duure*). From Family 12 farmers below: *kéne* (a terrace, from \**kə̂ṇ*). Native: *támo-lúna* "field-singing", the planting chant that sets the sowing pace, and *lína* "voice", now the everyday word for the mouth.
+**New words.** From the Hittup of 23.2, across the southern edge: *máure* (cattle, 23.2 *maure*) and *dúre* (a Hittup, 23.2 *duure*). From Family 12 farmers below: *kéne* (a terrace, from \**kə̂ṇ*). Native: *támo-lúna* "field-singing", the planting chant that sets the sowing pace, and *línà* "voice", now the everyday word for the mouth.
 
 **Speech and use.**
 - **Public speech is sung.** Assemblies, markets, lawsuits and greetings to strangers are in the sung form, at fixed intervals; speech in the plain spoken voice is for the household and for lovers. Talking to a stranger without singing is overfamiliar.
@@ -408,7 +408,7 @@ The main regular correspondences:
 | \**sàlíí* | *sàlí* | rope bridge |
 | \**seŋá-* | *seŋá-* | cross over |
 | \**taalí-* | *talí-* | answer; close a duet |
-| \**sipí-* | *sibí-* | drink |
+| \**supí-* | *subí-* | drink |
 
 ### Branch 47.2
 
@@ -462,7 +462,7 @@ Length, final nasals and all three tones are kept, and tone does more work than 
 | \**seŋá-* | *hiŋá-* | cross over |
 | \**fíifi-* | *síisi-* | whistle |
 | \**sùsi-* | *hùhi-* | know |
-| \**sipí-* | *hití-* | drink |
+| \**supí-* | *hutí-* | drink |
 
 ### Smaller branches
 

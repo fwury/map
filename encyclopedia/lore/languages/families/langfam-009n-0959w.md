@@ -60,7 +60,7 @@ The Hunkhē muzzle cannot close its lips firmly, so there are **no labial conson
 | Liquid | \**l*, \**r* | | | |
 | Glide | | \**j* | | |
 
-**Vowels.** Three, *i e a*, each voiced or voiceless: six in all. Syllables are CV or CVC; long consonants are common (\**takka*, tree). Stress falls on the root.
+**Vowels.** Three, *i e a*, each voiced or voiceless: six in all. Syllables are CV or CVC, with the diphthongs *ai* and *ei* now and then, and a word may begin with a vowel; long consonants are common (\**takka*, tree). Stress falls on the root.
 
 ### Grammar
 
@@ -111,7 +111,7 @@ Ear-sets are shown with arrows: ⇑ pricked, ⇔ turned, ⇓ flattened.
 - **Ears down to elders.** Everything said to an elder is said with flattened ears, whatever it is. An elder's answer with pricked ears closes the matter.
 - **Mismatch.** Pricked ears on an apology, or flattened ears on a boast, are heard as mockery. Children are scolded for "lying with the ears".
 - **Earless speech.** Humans and the other neighbours cannot set their ears. In Hunkhē company they must use the night particles all day, which sounds blunt and childish; a polite human adds \**=ʔe* to everything.
-- **Greeting.** Two Hunkhē meet with turned ears and \**ŋaski?* "do I smell you?", and answer with pricked ears and their own name.
+- **Greeting.** Two Hunkhē meet with turned ears and \**kiŋasna?* "do I smell you?", and answer with pricked ears and their own name.
 
 ### Vocabulary
 
@@ -130,7 +130,7 @@ The vocabulary is that of hunters and clearing farmers in hot dry forest. It has
 | \**hisi* | nose | |
 | \**ani* | eye | |
 | \**sanki* | hand | |
-| \**dikka* | foot | |
+| \**ʔarre* | foot | |
 | \**hirra* | tail | |
 | \**rḁki* | blood | voiceless *a* |
 | \**takka* | tree | |
@@ -141,7 +141,7 @@ The vocabulary is that of hunters and clearing farmers in hot dry forest. It has
 | \**ʔana* | water | |
 | \**tiri* | rain; the wet season | |
 | \**kḁsa* | the dry season | voiceless *a*, "the panting time" |
-| \**gize* | fire | |
+| \**gise* | fire | |
 | \**hagga* | sun | |
 | \**neila* | the great moon; a month | |
 | \**seŋi* | the small moon | |
@@ -154,7 +154,7 @@ The vocabulary is that of hunters and clearing farmers in hot dry forest. It has
 | \**tik-* | eat | |
 | \**laʔ-* | drink | |
 | \**dan-* | give | |
-| \**kar-* | take | |
+| \**ʃen-* | take | |
 | \**seg-* | go | |
 | \**rat-* | hunt | |
 | \**gak-* | bite | |

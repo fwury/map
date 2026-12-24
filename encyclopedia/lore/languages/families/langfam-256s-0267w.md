@@ -37,7 +37,7 @@ The language has no known relatives, and its island has no neighbours. Its ances
 
 ### Sounds
 
-- **Consonants** (nineteen): *p, t, k, kw, q, qw, ʔ*; *ts*; *s, ɬ, x, xw, h*; *m, n, l*; *w, y*. *q* is a *k* made at the uvula, *x* the *ch* of "loch", *ɬ* a voiceless *l* (as in Welsh *ll*), and *kw, qw, xw* are said with rounded lips.
+- **Consonants** (eighteen): *p, t, k, kw, q, qw, ʔ*; *ts*; *s, ɬ, x, xw, h*; *m, n, l*; *w, y*. *q* is a *k* made at the uvula, *x* the *ch* of "loch", *ɬ* a voiceless *l* (as in Welsh *ll*), and *kw, qw, xw* are said with rounded lips.
 - **Vowels**: three, *a, i, u*, and they are rare.
 - **Words without vowels.** Any consonant can carry a syllable, as the *n* of English "button" does. So \**sxwt* "fish", \**kwɬp* "net" and \**tqs* "spear" are whole words. Comparing the shores and old reduplicated forms shows where the vowels went: short *i* and *u* were lost between voiceless consonants, and then most short unstressed vowels. The south-shore \**tsit* "child" still has the vowel that the north shore has lost (\**tst*). On Earth, the Nuxalk language of the Pacific coast of North America has words of the same kind.
 
@@ -49,7 +49,7 @@ The language has no known relatives, and its island has no neighbours. Its ances
 
 **Order.** Verb, subject, object: \**Tqs-tx ɬ=ʔmts sxwt* "the man speared a fish". Possessors follow the noun, and place is shown by \**ʔs* "at" before the noun.
 
-**The fish calendar.** The small moon goes through its phases every twelve days, raising strong tides at its new and full. Each run of spring tides was named after the fish that came in with it, and these names were the island's months: \**kwlkw-ʔasa* "the mullet tide", \**ʔtst-ʔasa* "the sardine tide", and so on through some thirty tides a year. Times are given by them: \**ʔs kwlkw-ʔasa* "at the mullet tide".
+**The fish calendar.** The small moon goes through its phases every twelve days, raising strong tides at its new and full. The two runs of spring tides in each round shared one name, after the fish that came in with them, and these names were the island's months: \**kwlkw-ʔasa* "the mullet tide", \**ʔtst-ʔasa* "the sardine tide", and so on through some thirty tides a year. Times are given by them: \**ʔs kwlkw-ʔasa* "at the mullet tide".
 
 ### Examples
 
@@ -95,7 +95,7 @@ The language has no known relatives, and its island has no neighbours. Its ances
 | \**tqs* | spear; to spear | |
 | \**ɬks* | sleep | |
 
-**Loans.** The island has no neighbours, but traders from Family 1's coastal branches reached it. From them came *xas* "flour" (Proto-1.2 \**xaš*, Family 1 \**kʰaš*) and *tluk* "clay pot" (Proto-1.2 \**ðolk*, Family 1 \**dolq*), probably through a southern daughter of branch 1.2 of [[langfam-461n-0234e|Family 1]]. Since the vowel loss was long over, loans keep their vowels, and foreign words stand out at once.
+**Loans.** The island has no neighbours, but traders from Family 1's coastal branches reached it. From them came *xas* "flour" (Proto-1.2 \**xaš*, Family 1 \**kʰaš*) and *tulk* "clay pot" (Proto-1.2 \**ðolk*, Family 1 \**dolq*), probably through a southern daughter of branch 1.2 of [[langfam-461n-0234e|Family 1]]. Since the vowel loss was long over, loans keep their vowels, and foreign words stand out at once.
 
 ### Today
 

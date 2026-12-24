@@ -122,7 +122,7 @@ Subject, verb, object: \**Iva ğirem bāğu* "I drive the cattle". Prepositions 
 
 ### Speech and use
 
-- **Greeting.** People do not ask after a herd's size. They ask \**Xe yağar ğār şole?* "Have your herds been called?", and the answer is always \**Yağar, yağar*, "called, called", even after a loss.
+- **Greeting.** People do not ask after a herd's size. They ask \**Xe yağar ğāru şole?* "Have your herds been called?", and the answer is always \**Yağar, yağar*, "called, called", even after a loss.
 - **Praise needs a blessing.** To praise a beast or a child is to point the envious eye at it. Every praise is followed at once by the blessing mood or by spitting and saying \**ulŋ*, "blessing".
 - **Kinship** is of the Omaha type, as fits a family that passed herds from father to son. A father and his brothers are \**tiva*; a mother, her sisters and the mother's brother's daughter are all \**yaşi*; the mother's brother and his son are \**nuğa*, a joking partner who may tease a boy about his herd.
 - **Lending beasts.** A loan of cattle is never stated as a number, only by names: "I lend you Redhorn and Dusk".
@@ -143,9 +143,9 @@ Subject, verb, object: \**Iva ğirem bāğu* "I drive the cattle". Prepositions 
 | \**siç* | younger sibling | |
 | \**hīvu* | grandparent | |
 | \**doxa* | spouse | |
-| \**kup* | head | |
+| \**salç* | head | |
 | \**loç* | eye | |
-| \**pirş* | hand; five | |
+| \**nam* | hand; five | |
 | \**tum* | foot | |
 | \**zev* | blood | |
 | \**bul* | heart | |

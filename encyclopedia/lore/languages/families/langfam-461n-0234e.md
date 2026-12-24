@@ -116,7 +116,7 @@ The soft partners are: *t* → *ť*, *d* → *ď*, *s* → *š*, *n* → *ň*, *
 
 **Syllables and stress.** Syllables may be as heavy as CCVCC:
 - Words may begin with a stop plus a liquid (*pr-, tl-, kʰr-*) or *s* plus a stop.
-- Words may end in a sonorant plus an obstruent (*-lt, -rk, -mb*) or any consonant plus *s*.
+- Words may end in a sonorant plus another consonant (*-lt, -rk, -mb, -rn*) or any consonant plus *s*.
 
 Stress always falls on the first syllable. The reduction of unstressed endings in the daughters comes from this.
 
@@ -165,7 +165,7 @@ The fit is poor in places. Dreams, echoes and reflections share the shade gender
 
 Two features follow from the genders:
 - **Only living and holy nouns have an ergative.** In the speakers' belief a ghost does not act with its own hands, so a shade agent goes in the ablative: "from the ghost, the door opened". A thing cannot act at all, so a thing as agent goes in the instrumental: "with the stone, the hearth broke".
-- **The plural dative merged with the absolutive** in the living and holy genders, and the locative *t* softened to *č* before *i*. These are the first irregularities, and the daughters inherit and multiply them.
+- **The plural dative merged with the absolutive** in every gender, and the locative *t* became *č* after *ē* or *i*. These are the first irregularities, and the daughters inherit and multiply them.
 
 ### Verbs
 
@@ -436,7 +436,7 @@ Branch 1.1 is the family's giant, with three speakers in every four. It is the b
 1. \**kʷ* and \**gʷ* became plain labials *p* and *b*: \**kʷir* > \**pir* (heart), \**gʷar* > \**bàr* (mountain).
 2. **Tonogenesis.** An aspirated stop raised the pitch of the vowel after it, even across *r* or *l*; a voiced stop lowered it. The aspirates then lost their breath, leaving only the high tone: \**kʰaš* > \**káš* (grain), \**tʰata* > \**táta* (father). The voiced stops stayed voiced. Like the "depressor" consonants of some southern African languages, they still carry the low tone: \**dolq* > \**dòlʔ* (pot). Every syllable now has a high, a mid (unmarked) or a low tone.
 3. In words of more than one syllable, the final consonant was lost. This took away almost every case ending: \**kʰadrar* (man, ergative) fell together with \**kʰadra* as \**kádrà*.
-4. A final stop after *l, r, m, n* was lost: \**pʰelt* > \**pél* (tree), \**sartʰ* > \**sar* (village).
+4. A final stop other than \**q* was lost after *l, r, m, n*: \**pʰelt* > \**pél* (tree), \**sartʰ* > \**sar* (village).
 5. Long \**ē* and \**ō* broke into *ie* and *uo*, and the other long vowels became short: \**ēro* > \**iero* (sun), \**lōt-* > \**luot-* (see).
 6. \**q* became a glottal stop *ʔ*; \**h* was lost; \**x* weakened to *h*: \**lāqo* > \**laʔo* (lake), \**hosi* > \**osi*, \**xera* > \**hera*.
 7. The soft consonants simplified: \**ť* > *č*, \**ď* > *ǰ*, \**ň* > *ñ*, \**ľ* > *y*, \**ř* > *r*.
@@ -454,7 +454,7 @@ Branch 1.1 is the family's giant, with three speakers in every four. It is the b
 
 **The dead in the thing gender.** In Proto-1.1 the dead left the shade gender for the thing gender: a dead grandparent is \**púr*, "bones", not \**púrti*. Its speakers believed the dead leave entirely, and that what remains is bones and a name. So the root \**pʰurt-* "forebear" became the everyday word for any bone, and replaced \**xast*. A ghost story still uses the shade form, but as a tale of something that cannot be. "Changing the vowel" at a burial became "taking the vowel away".
 
-**New words.** The tropical vocabulary is new, built from old roots or borrowed:
+**New words.** The tropical vocabulary is new, built from old roots or borrowed. The older compounds put the head last, as in the proto-language; the newer ones put it first:
 - \**pél-kép* "palm" ("head-tree", a tree that is all crown);
 - \**lubì* "yam", \**pobà* "oil palm" and \**dàgà* "rainy season", of unknown origin, probably from the dry-forest farmers whom 1.1 absorbed (their low tones come from the voiced stops, as usual);
 - \**ʔaš-pas* "monsoon wind" ("wind-water");
@@ -504,7 +504,7 @@ The crop words travelled on. Branch 7.4 of [[langfam-428n-0576e|Family 7]] borro
 
 *About 37 million speakers today; centred around 13°S 19°W, on the eastern coast of Bēsadō; tropical rainforest and dry forest, with temperate rainforest in the hills. Proto-1.2 was spoken about 5,600 years ago near the coast, around 8°S 15°W. Rain-fed farmers; one daughter (1.2.4) grows wet rice.*
 
-The ancestors of 1.2 crossed the sea from the central branches' lands and settled a coast already held by the herders of [[langfam-468s-0306w|Family 20]] and by several small highland peoples. Proto-1.2 is the family's "whispering" branch: almost every stop became a fricative.
+The ancestors of 1.2 crossed the sea from the central branches' lands and settled a coast already held by the herders of [[langfam-468s-0306w|Family 20]] and by several small highland peoples. Proto-1.2 is the family's "whispering" branch: two of its three series of stops became fricatives.
 
 **Sound changes.**
 1. \**h* was lost, then \**x* weakened to *h*: \**hosi* > \**ose*, \**xera* > \**hera*.
@@ -592,7 +592,7 @@ Branch 1.3 is the family's surprise: the descendants of grain farmers became for
 | Proto-1.3 | Gloss | Translation |
 |---|---|---|
 | \**Kətləl kpəl locul-kpə.* | man-ERG giant see.PFV.PST-GREAT | The man saw a giant. (The great-gender ending has made the verb heavy: *lɔcʊl* > *locul*.) |
-| \**Haapa nɛkʊl-kʊl.* | dog come.PST-HEARD | A dog came (I heard it). |
+| \**Haapa nɛkʊla-kʊl.* | dog come.PST-LIV-HEARD | A dog came (I heard it). |
 
 **New words.**
 - \**pɛɛtɪ* "sky", literally "the tree's shade" (shade gender), since the sky is the canopy; \**ɲɔsɪn* "sun", "sky-eye".
@@ -646,7 +646,7 @@ Branch 1.4 settled among the ejective-rich mountain people of [[langfam-036s-045
 3. The other aspirates became affricates: \**pʰ* > *pf*, \**tʰ* > *ts*. These are the Proto-Western affricates, kept.
 4. The soft consonants: \**ť* > *č*, \**ď* > *j*, \**ň* > *ñ*, \**ľ ř* > *l r*.
 5. Five vowels became three: *e* > *i*, *o* > *u*, and length was lost.
-6. Stress moved to the end of the word, and **a short first vowel before a single consonant was lost**: \**taruka* > \**truka* (ox), \**nipa* > \**npa* (child), \**tʰata* > \**tsta* (father).
+6. Stress moved to the end of the word, and **a first vowel between two single consonants was lost**: \**taruka* > \**truka* (ox), \**nipa* > \**npa* (child), \**tʰata* > \**tsta* (father).
 7. A *y* or *w* left before a consonant became *i* or *u*: \**yūla* > *yla* > \**ila* (person).
 
 **Grammar.**

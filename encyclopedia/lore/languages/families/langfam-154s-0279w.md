@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the páramo of 
 
 ### Sounds
 
-**Consonants.** Fifteen. *ç* is /tʃ/, the *ch* of "church", and *ħ* is a fricative made deep in the throat, like a hoarse, strong *h*.
+**Consonants.** Fourteen. *ç* is /tʃ/, the *ch* of "church", and *ħ* is a fricative made deep in the throat, like a hoarse, strong *h*.
 
 | | Labial | Alveolar | Palatal | Velar | Pharyngeal | Glottal |
 |---|---|---|---|---|---|---|
@@ -117,7 +117,7 @@ Verb, subject, object. Since the subject is marked by tone, the object may come 
 |---|---|---|
 | \**Táre-kú-po tekú pónte ħáma-ri.* | give-OPEN-CMPL man.SUBJ meat woman-to | The man gave meat to the woman (and she owes him). |
 | \**Táre-ret-po ħámá pónte teku-ri.* | give-REPAY-CMPL woman.SUBJ meat man-to | The woman gave meat back to the man (and her debt is closed). |
-| \**Yómi-sa-po-m píri.* | feed-FREE-CMPL-1 child | I fed the child (freely). |
+| \**Yómi-sa-po-m náso.* | feed-FREE-CMPL-1 child | I fed the child (freely). |
 | \**Lúso-kú-ló-ç ne-wa?* | help-OPEN-FUT-2 1SG-Q | Will you help me (and I will owe you)? |
 
 ### Speech and use
@@ -137,7 +137,7 @@ The vocabulary is that of hunters and gatherers on a cold, wet high grassland. I
 | \**láwo* | person | |
 | \**teku* | man | |
 | \**ħáma* | woman | |
-| \**píri* | child | |
+| \**náso* | child | |
 | \**óçe* | father; father's brother | Kinship of the Omaha type |
 | \**tína* | mother; mother's sister; mother's brother's daughter | A mother's line is treated as one generation |
 | \**kawo* | mother's brother; his son | |
@@ -169,7 +169,7 @@ The vocabulary is that of hunters and gatherers on a cold, wet high grassland. I
 | \**tólka* | wild tuber | An areal word; compare Family 54 \**tulka* |
 | \**sáyi* | sun | |
 | \**lépo* | the great moon; a month | Debts are settled at its full |
-| \**çiçi* | the small moon | |
+| \**yáto* | the small moon | |
 | \**wiya* | star | |
 | \**náru* | night | |
 | \**ráfu* | deer | |
@@ -194,7 +194,7 @@ The vocabulary is that of hunters and gatherers on a cold, wet high grassland. I
 | \**fóko-* | eat | |
 | \**káli-* | hunt | |
 
-**Loans.** All loans are in the daughters. Branch 76.1 took two farming words from branch 1.2 of [[langfam-461n-0234e|Family 1]]: *péyi* "seed" from Proto-1.2 \**fein* (Family 1 \**pʰīn*) and *sálka* "quern" from \**žalk* (Family 1 \**ďalq*). Both were given a low last syllable, like any native noun, so they can take the subject tone.
+**Loans.** All loans are in the daughters. Branch 76.1 took two farming words from branch 1.2 of [[langfam-461n-0234e|Family 1]]: *féyi* "seed" from Proto-1.2 \**fein* (Family 1 \**pʰīn*) and *sálka* "quern" from \**žalk* (Family 1 \**ďalq*). Both were given a low last syllable, like any native noun, so they can take the subject tone.
 
 ### In the daughters
 

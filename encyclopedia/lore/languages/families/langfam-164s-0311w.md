@@ -109,7 +109,7 @@ The vocabulary is that of hunters and gatherers on cold, sodden ground: many wor
 | \**hnoopa* | name | |
 | \**hwiiłe* | ghost | Class III |
 | \**łoonu* | spirit of the bog | Class III |
-| \**kupa* | head | |
+| \**hŋeełe* | head | |
 | \**tsoo* | eye | |
 | \**reeki* | hand; five | |
 | \**hmiise* | moss | |

@@ -46,7 +46,7 @@ Family 213 is spoken by two small peoples on the polar coasts, near 82°S and 77
 
 - **Consonants:** *p t k*, the fricatives *ɸ* (/ɸ/, a bilabial f), *s*, *ɣ* (/ɣ/), *h*, *m n ŋ*, *l*: eleven.
 - **Vowels:** *a e i o u*.
-- **Syllables:** every word is one closed or open syllable: \**ɸut* "seal", \**ŋo* "sleep".
+- **Syllables:** every root is one closed or open syllable: \**ɸut* "seal", \**ŋo* "sleep".
 
 ### Grammar
 
@@ -89,7 +89,7 @@ A "sleep" is one person's sleep, so two people may count differently, and a jour
 | \**ɸut* | seal | |
 | \**muk* | fish | |
 | \**kat* | ice | |
-| \**pes* | snow | |
+| \**ŋit* | snow | |
 | \**ɸat* | wind | |
 | \**hiŋ* | sun; the light season | |
 | \**ŋok* | the long dark | |

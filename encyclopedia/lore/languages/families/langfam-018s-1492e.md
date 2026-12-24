@@ -92,7 +92,7 @@ The four chorus tenses cover one cycle of day and night, counting back from the 
 | \**Pelo-ga bonko kwete-zu.* | man-AG pig hunt-DAWN | The man hunted a pig at dawn this morning. |
 | \**Mini gudu-ŋe.* | child fall-DUSK | The child fell at dusk. |
 | \**Wanzi-ga dazu-po.* | ghost-AG come-NIGHT | A ghost came in the night. |
-| \**Na-ga diwo zubi-kan.* | 1SG-AG water drink-FUT | I will drink water. |
+| \**Na-ga diwo denko-kan.* | 1SG-AG water drink-FUT | I will drink water. |
 
 ### Speech and use
 
@@ -120,7 +120,7 @@ The four chorus tenses cover one cycle of day and night, counting back from the 
 | \**kwalu* | ear | |
 | \**bonta* | mouth | |
 | \**pazi* | hand | |
-| \**duke* | foot | |
+| \**nekan* | foot | |
 | \**ninsa* | blood; red | |
 | \**tulun* | heart | |
 | \**wakan* | tree | |
@@ -132,7 +132,7 @@ The four chorus tenses cover one cycle of day and night, counting back from the 
 | \**hapo* | fire | |
 | \**tela* | sun; bright | |
 | \**bunu* | the great moon; a month | |
-| \**wizi* | the small moon | |
+| \**hake* | the small moon | |
 | \**lonzi* | star | |
 | \**dunbe* | night; dark | |
 | \**zalo* | day | |
@@ -147,13 +147,13 @@ The four chorus tenses cover one cycle of day and night, counting back from the 
 | \**kele* | go | |
 | \**dazu* | come | |
 | \**hanu* | eat | |
-| \**zubi* | drink | |
+| \**denko* | drink | |
 | \**tike* | see | |
 | \**pulun* | hear | |
 | \**wada* | say | |
 | \**zemi* | know | |
 | \**lonu* | give | |
-| \**kopa* | take | |
+| \**zuzo* | take | |
 | \**nenu* | sleep | |
 | \**zoko* | die | |
 | \**gudu* | fall; jump down | |

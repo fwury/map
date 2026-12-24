@@ -43,7 +43,7 @@ Family 151 is a single language with no known relatives: the last survivor of wh
 
 ### Sounds
 
-**Consonants.** Sixteen, and every one except *ʔ* and *h* can be doubled. The bilabial trill *ʙ* (the "brr" of the lips) is found in a dozen roots, most of them for water creatures; it is shared with the old forest families to the west, Family 52 above all.
+**Consonants.** Seventeen, and every one except *ʔ* and *h* can be doubled. The bilabial trill *ʙ* (the "brr" of the lips) is found in a dozen roots, most of them for water creatures; it is shared with the old forest families to the west, Family 52 above all.
 
 | | Labial | Alveolar | Velar | Glottal |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@ Family 151 is a single language with no known relatives: the last survivor of wh
 
 **Vowels.** Three, *a, i, u*, short or long (written double). They belong almost entirely to the patterns, not to the roots.
 
-**Syllables.** CV, CVV and CVC, with a closed syllable allowed before a doubled consonant or at the end of a word.
+**Syllables.** CV, CVV and CVC, with a closed syllable allowed before any consonant or at the end of a word.
 
 ### Grammar
 
@@ -126,7 +126,7 @@ The roots below are given with one or two of their commonest words.
 | \**d-ŋ* | weep | \**diŋa* weeps |
 | \**b-l* | count | \**bila* counts; \**bul* the great moon |
 | \**t-t* | hoe | \**tita* hoes; \**tut* hoe (from Family 12) |
-| \**d-p* | clear a field | \**dappa* cleared; \**dip* field (from Family 12) |
+| \**d-p* | clear a field | \**dappa* cleared; \**dup* field (from Family 12) |
 | \**ʔunni* | mother | outside the patterns |
 | \**tiibu* | father | outside the patterns |
 | \**ʔuyu* | grandparent | outside the patterns |
@@ -139,7 +139,7 @@ The roots below are given with one or two of their commonest words.
 | \**kawu* | two | |
 | \**sullu* | three | |
 
-**Loans.** From [[langfam-366s-1352e|Family 12]], the only neighbour for thousands of years. Loans are not kept whole: they are taken apart into roots. \**cîṭ* "hoe" became the root \**t-t*, giving *tita* "hoes" and *tut* "hoe"; \**ḍîp* "field" became \**d-p*, giving *dappa* "cleared a field" and *dip* "field".
+**Loans.** From [[langfam-366s-1352e|Family 12]], the only neighbour for thousands of years. Loans are not kept whole: they are taken apart into roots. \**cîṭ* "hoe" became the root \**t-t*, giving *tita* "hoes" and *tut* "hoe"; \**ḍîp* "field" became \**d-p*, giving *dappa* "cleared a field" and *dup* "field".
 
 ### Today
 

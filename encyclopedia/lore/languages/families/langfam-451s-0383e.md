@@ -78,7 +78,7 @@ This language has no known relatives. It is spoken on an ice-bound coast around 
 | \**mowò* | fish | |
 | \**gakèhi* | seal | |
 | \**sokère* | ice | |
-| \**pozòre* | snow | |
+| \**ròtino* | snow | |
 | \**ròhè* | sea | |
 | \**dòko* | boat | |
 | \**tèpu* | fire | |

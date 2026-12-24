@@ -61,7 +61,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the rainforest 
 
 **Vowels.** Five, *a, e, i, o, u*, each short or long; long vowels are written with a macron: \**mōna* "sea".
 
-**Syllables.** CV, or CVn at the end of a word. Most words have two syllables, with stress on the first.
+**Syllables.** (C)V or CVn. Most words have two syllables, with stress on the first.
 
 ### Grammar
 
@@ -117,7 +117,7 @@ The vocabulary is that of fishers and foragers on a warm rainforest coast. It ha
 | \**ʼodo* | father | |
 | \**bōlo* | head | |
 | \**sēbi* | eye | |
-| \**tali* | ear | |
+| \**nāmi* | ear | |
 | \**gomo* | mouth | |
 | \**wako* | hand | |
 | \**mōna* | sea | Also the sea as a jealous power |

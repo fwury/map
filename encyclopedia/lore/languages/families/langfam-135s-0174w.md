@@ -48,7 +48,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the warm rainfo
 
 ### Sounds
 
-**Consonants.** Sixteen. *ʔ* is the glottal stop.
+**Consonants.** Thirteen. *ʔ* is the glottal stop.
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ This is the reverse of the nasality of [[langfam-127s-0792e|Family 48]] in the s
 
 ### Grammar
 
-**Order.** Verb, object, subject: \**Wa-kito-ti kąwą poro* "the man saw the monkey", literally "saw the monkey the man". Possessors follow the noun, adjectives follow the noun, and there are prepositions.
+**Order.** Verb, object, subject: \**Wa-kito-ti kąwą sįwę* "the man saw the monkey", literally "saw the monkey the man". Possessors follow the noun, adjectives follow the noun, and there are prepositions.
 
 **Verbs** take a prefix for the subject, \**ʔa-* (I), \**hi-* (you), \**wa-* (he, she, it) and \**ya-* (they), and suffixes for aspect: none (ongoing), \**-ti* (completed), \**-ka* (future). Because the prefixes begin with soft consonants, they take on the nasality of a nasal root: \**hį-yųhą-ti* "you came", but \**hi-kito-ti* "you saw". Alignment is nominative: the subject of every verb takes the same prefix.
 
@@ -81,7 +81,7 @@ This is the reverse of the nasality of [[langfam-127s-0792e|Family 48]] in the s
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Wa-kito-ti kąwą poro.* | 3-see-CMPL monkey man | The man saw the monkey. |
+| \**Wa-kito-ti kąwą sįwę.* | 3-see-CMPL monkey man | The man saw the monkey. |
 | \**ʔą-hąwį-ti.* | 1-hunt-CMPL | I hunted. (The prefix \**ʔa-* is nasalized by the root.) |
 | \**Wą-yǫhį-ti ʔoyo.* | 3-creep-CMPL cat | The cat crept. |
 | \**Wą-yǫhį-tį ʔǫyǫ.* | 3-creep-CMPL cat | The cat crept. (The same sentence in the hunting register, with every vowel nasal.) |
@@ -90,7 +90,7 @@ This is the reverse of the nasality of [[langfam-127s-0792e|Family 48]] in the s
 
 - **Silence on the trail.** Outside the hunting register, speech on a hunting trail is forbidden. A hunter who must speak aloud has, by speaking, ended the hunt.
 - **Murmur as intimacy.** Outside the hunt, the register is used between spouses at night and to calm children. Using it to an adult stranger is unsettling, "as if they were game".
-- **Tides.** On the coast the day's work follows the small moon's strong tides. The greeting there is \**Hąyų wą-yųhą-ti?* "Has the tide come?", and fishing is planned by its answer.
+- **Tides.** On the coast the day's work follows the small moon's strong tides. The greeting there is \**Wą-yųhą-ti hąyų?* "Has the tide come?", and fishing is planned by its answer.
 
 ### Vocabulary
 
@@ -99,7 +99,7 @@ The vocabulary is that of hunters and fishers in warm rainforest by the sea. It 
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**hįyą* | person | |
-| \**poro* | man | |
+| \**sįwę* | man | |
 | \**ʔęwę* | woman | |
 | \**tikį* | child | |
 | \**yǫhų* | mother | |
@@ -134,13 +134,13 @@ The vocabulary is that of hunters and fishers in warm rainforest by the sea. It 
 | \**pora* | canoe | |
 | \**tuʔi* | fire | |
 | \**ʔąhą* | spirit | |
-| \**tara-* | go | |
+| \**buyą-* | go | |
 | \**yųhą-* | come | |
 | \**kito-* | see | |
 | \**tųwę-* | hear | Compare \**tųwą* (ear) |
 | \**pasu-* | kill | |
 | \**hįʔį-* | die | |
-| \**ʔųmų-* | sleep | |
+| \**ʔumų-* | sleep | |
 | \**hąwį-* | hunt | |
 | \**yǫhį-* | creep | |
 

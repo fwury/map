@@ -78,7 +78,7 @@ Family 28 is a survivor of the older mosaic of languages, at least 9,000 years o
 - \**wori* (remember) and \**wo̥ri* (forget, let go);
 - \**sela* (walk) and \**se̥la* (creep, walk without a sound).
 
-Every word has at least one voiced vowel, except a small closed set of **quiet words** whose vowels are all voiceless: the negative \**mḁ*, the particle \**ʔo̥* (still, ongoing), and the dark demonstrative \**hu̥*. Stress falls on the first voiced vowel of the word.
+Every word has at least one voiced vowel, except a small closed set of **quiet words** whose vowels are all voiceless: the negative \**mḁ*, the particle \**ʔo̥* (still, ongoing), the dark demonstrative \**hu̥*, and one noun, \**mo̥* (breath). Stress falls on the first voiced vowel of the word.
 
 The origin of the voiceless vowels lies before the reconstruction. The unrelated Family 40 next door has them too, so the feature is areal. Both peoples live in caves, where a voiced vowel rings off the stone and a whispered one does not.
 
@@ -215,7 +215,7 @@ The vocabulary is that of cave-dwelling gardeners in a hot, wet land: cavern, sk
 | \**siʔo* | the small moon | (?) |
 | \**ñiʔi* | star | |
 | \**hu̥no* | night | |
-| \**ʔilun* | day | From \**ilu* (bright) |
+| \**ʔilun* | day | From \**ʔilu* (bright) |
 | \**tewa* | year | |
 | \**ñuwe* | forest | |
 | \**ʔoma* | tree | |
@@ -239,7 +239,7 @@ The vocabulary is that of cave-dwelling gardeners in a hot, wet land: cavern, sk
 | \**maʔi* | blind cave fish | |
 | \**ñiki* | insect | |
 | \**ʔo̥xe* | ghost | The dead are believed to whisper |
-| \**ilu* | bright | |
+| \**ʔilu* | bright | |
 | \**tḁno* | dim | |
 | \**ho̥mu* | dark | |
 | \**te* | be, sit, stay | |

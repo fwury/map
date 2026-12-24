@@ -67,7 +67,7 @@ The ancestor of the family was spoken 9,000 years ago or more, by trappers in th
 
 ### Nouns
 
-Nouns have no gender and four cases: the bare **absolutive** (the subject of an intransitive verb, the object of a transitive one); the **oblique** \**-ra* (the doer of a transitive act, the possessor, the receiver); the **instrumental** \**-ʾa*; and the **locative** \**-ḵe*. The plural \**-xwa* is optional. Possessors are prefixed: \**se-ḵa* "my head".
+Nouns have no gender and four cases: the bare **absolutive** (the subject of an intransitive verb, the object of a transitive one); the **oblique** \**-ra* (the doer of a transitive act, the possessor, the receiver); the **instrumental** \**-ʾa*; and the **locative** \**-ḵe*. The plural \**-xwa* is optional. Possessors are prefixed: \**źe-ḵa* "my head".
 
 ### Verbs
 
@@ -82,11 +82,11 @@ The verb carries everyone involved in the act. Up to four persons stand before t
 | Root | | |
 | Suffixes | tense, negation | \**-ġa* (past), \**-ṯa* (future), \**-ḵe* (habitual), \**-ʿa* (not) |
 
-The person prefixes are the same in every slot: \**se-* (I), \**we-* (you), \**ye-* (he, she, it; none in slot 1), \**ḩe-* (we), \**ʾwe-* (you all), \**ʾa-* (they).
+The person prefixes are the same in every slot: \**źe-* (I), \**xe-* (you), \**ye-* (he, she, it; none in slot 1), \**ḩe-* (we), \**ʾwe-* (you all), \**ʾa-* (they).
 
 **The luck argument.** The family's signature is slot 3. Every person was believed to carry a store of luck, which a chancy act draws on and a failure spends. About seventy verbs of chance (hunt, snare, fell a tree, cross ice, find, lose, give birth, heal) must fill the slot; other verbs cannot. It may hold:
-- **one's own luck**, the doer named twice: \**se-ẋwa-se-ʿaṯ-ġa* "I hunted on my luck";
-- **a lent luck**, another person's: \**we-ẋwa-se-ʿaṯ-ġa* "I hunted on your luck";
+- **one's own luck**, the doer named twice: \**źe-ẋwa-źe-ʿaṯ-ġa* "I hunted on my luck";
+- **a lent luck**, another person's: \**xe-ẋwa-źe-ʿaṯ-ġa* "I hunted on your luck";
 - **the forest's luck**, \**qwa-ẋwa-*, for acts no person's luck could cover, such as crossing a glacier;
 - **a ghost's luck**, \**śa-ẋwa-*, from \**śaġe* "ghost", which only the dead person's kin may use, in the year after the death.
 
@@ -94,7 +94,7 @@ Family 37 next door shares the belief that luck belongs to a person, but possess
 
 ### Pronouns
 
-Free pronouns, used only for emphasis, are the prefixes with *a*: \**sa*, \**wa*, \**ya*, \**ḩa*, \**ʾwa*, \**ʾaya*.
+Free pronouns, used only for emphasis, are the prefixes with *a*: \**źa*, \**xa*, \**ya*, \**ḩa*, \**ʾwa*, \**ʾaya*.
 
 ### Word order
 
@@ -104,17 +104,17 @@ Subject, object, verb, though nouns are often left out, since the verb holds eve
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Sa žwaḵa se-ẋwa-se-ʿaṯ-ġa.* | 1SG deer 1SG-LUCK-1SG.ERG-hunt-PST | I killed a deer, on my own luck. |
-| \**Baḵe-ra žwaḵa we-ẋwa-ye-ʿaṯ-ġa.* | father-OBL deer 2SG-LUCK-3SG.ERG-hunt-PST | Father killed a deer on your luck. |
-| \**ʿAʾe-ra ćaġe ćaʾe-ra ye-ne-se-ẋwa-ye-ġap̱-ġa.* | grandparent-OBL marten child-OBL 3SG-DAT-1SG-LUCK-3SG.ERG-snare-PST | Grandmother snared a marten for the child, on my luck. |
+| \**Źa žwaḵa źe-ẋwa-źe-ʿaṯ-ġa.* | 1SG deer 1SG-LUCK-1SG.ERG-hunt-PST | I killed a deer, on my own luck. |
+| \**Baḵe-ra žwaḵa xe-ẋwa-ye-ʿaṯ-ġa.* | father-OBL deer 2SG-LUCK-3SG.ERG-hunt-PST | Father killed a deer on your luck. |
+| \**ʿAʾe-ra ćaġe ćaʾe-ra ye-ne-źe-ẋwa-ye-ġap̱-ġa.* | grandparent-OBL marten child-OBL 3SG-DAT-1SG-LUCK-3SG.ERG-snare-PST | Grandmother snared a marten for the child, on my luck. |
 | \**Ḩep̱a-ḵe ḩe-qwa-ẋwa-łaq-ṯa.* | stream-LOC 1PL-FOREST-LUCK-cross-FUT | We will cross the stream on the forest's luck. |
 
 ### Speech and use
 
-- **Lending luck.** A young hunter asks an elder for luck with a fixed request, \**Ẋwaś se-ne-we-ṯaz* ("give me luck"). The elder answers by naming the game, not by saying yes, and from then on the hunter puts the elder in the luck slot.
+- **Lending luck.** A young hunter asks an elder for luck with a fixed request, \**Ẋwaś źe-ne-xe-ṯaz* ("give me luck"). The elder answers by naming the game, not by saying yes, and from then on the hunter puts the elder in the luck slot.
 - **Feeding a lent luck.** A failed hunt on borrowed luck spends the lender's store, and the borrower owes the first fur of the next catch to "feed" it back.
 - **Never praise luck.** Praise is believed to spend luck, so it is praised backwards: "your luck sleeps heavily" means it is great and resting.
-- **Greeting.** People meeting in the forest say \**Ẋwaś ʾe?* ("Is there luck?"), and the answer is always modest: \**ʾE, ze* ("There is, one").
+- **Greeting.** People meeting in the forest say \**Ẋwaś ʾe?* ("Is there luck?"), and the answer is always modest: \**ʾE, qar* ("There is, one").
 - **Children** are believed to have no luck before their first snare, and their chancy acts are spoken on the mother's luck.
 
 **Kin and colour.** Kin terms are of the Iroquois type: parallel cousins are "siblings", cross cousins (\**ḵwaśa*) the preferred spouses. Four colour terms: dark, white, red and "resin" (yellow, green, brown).
@@ -168,14 +168,14 @@ The vocabulary is that of cold-forest trappers. There are no inherited words for
 | \**łaq* | cross (ice, a torrent) | Luck verb |
 | \**čwe* | find | Luck verb |
 | \**ḩaḵe* | die | |
-| \**ze* | one | |
-| \**ṯwa* | two | |
+| \**qar* | one | |
+| \**ġeḻ* | two | |
 | \**p̱aze* | five | "Arm-one" |
-| \**p̱aṯwa* | ten | "Arms-two" |
+| \**p̱aġeḻ* | ten | "Arms-two" |
 
 **Loans.** One old loan comes from [[langfam-036s-0454w|Family 37]]: \**ẋweḻ* (?) "mountain cat", from its \**χʷəƛ'*. Later loans entered the branches: from [[langfam-468s-0306w|Family 20]], \**ttek* (sheep) as 104.1 *ṯek* and \**koppe* (cheese) as 104.2 *kwap̱e*; from [[langfam-461n-0234e|Family 1]], \**kʰaš* (grain) as 104.1 *kaś*.
 
 ### In the daughters
 
-- **Branch 104.1** (about 281,000 speakers, around 19°S 35°W, in conifer forest at about 2,700 m) merged the pharyngeals with *h* and *ʾ* and the soft uvulars with the plain ones, leaving about 54 consonants, and grew a third vowel, *i*. The luck slot is now required only with hunting and trapping verbs.
+- **Branch 104.1** (about 281,000 speakers, around 19°S 35°W, in conifer forest at about 2,700 m) merged the pharyngeals with *h* and *ʾ* and the soft uvulars with the plain ones, leaving 62 consonants, and grew a third vowel, *i*. The luck slot is now required only with hunting and trapping verbs.
 - **Branch 104.2** (about 130,000, a little to the northwest, around 19°S 35°W, in the colder and wetter forest at about 2,800 m) kept all 66 consonants and only two vowels. It lets the luck slot hold two persons at once, for luck pooled by a hunting pair, and its speakers say that 104.1 "has let its luck go thin".

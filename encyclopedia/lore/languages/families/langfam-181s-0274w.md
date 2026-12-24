@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the coldest for
 
 ### Sounds
 
-**Consonants.** Eighteen. Four are written with a circumflex: *ĉ* is /tʃ/ (*ch* in "church"), *ĝ* /dʒ/ (*j* in "jam"), *ŝ* /ʃ/ (*sh*) and *ĥ* /x/ (*ch* in Scottish "loch").
+**Consonants.** Seventeen. Four are written with a circumflex: *ĉ* is /tʃ/ (*ch* in "church"), *ĝ* /dʒ/ (*j* in "jam"), *ŝ* /ʃ/ (*sh*) and *ĥ* /x/ (*ch* in Scottish "loch").
 
 | | Labial | Alveolar | Postalveolar | Velar |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the coldest for
 
 **Vowels.** Five: *a, e, i, o, u*.
 
-**Syllables and stress.** CV and CVC. Stress always falls on the **last syllable**, so it moves when an ending is added: \**taŝón* "man", \**taŝonéŝ* "the man (as object)". Stress is predictable and is not written below.
+**Syllables and stress.** (C)V and (C)VC. Stress always falls on the **last syllable**, so it moves when an ending is added: \**taŝón* "man", \**taŝonéŝ* "the man (as object)". Stress is predictable and is not written below.
 
 ### Nouns
 
@@ -140,11 +140,11 @@ The vocabulary is that of hunters in cold high forest. It has words for frost, g
 | \**ŝuri* | sibling | |
 | \**ĝelum* | spouse | |
 | \**ĥawe* | steam, breath, soul | Steaming |
-| \**kopen* | head | |
+| \**ĥaĉuk* | head | |
 | \**liĉu* | eye | |
 | \**tagul* | ear | |
 | \**umeŝ* | mouth | |
-| \**paluĉ* | hand | |
+| \**ŝemel* | hand | |
 | \**ĝoti* | foot | |
 | \**ruŝam* | heart | |
 | \**ĉiren* | blood | Steaming while warm, still once spilt and cold |
@@ -164,7 +164,7 @@ The vocabulary is that of hunters in cold high forest. It has words for frost, g
 | \**ŝumu* | moss | |
 | \**kirem* | sun | |
 | \**ĝiwa* | the great moon; a month | |
-| \**tiĉi* | the small moon | |
+| \**ruwe* | the small moon | |
 | \**ŝinu* | star | |
 | \**ĝumaŝ* | night | |
 | \**tapuĥ* | deer | |

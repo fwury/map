@@ -80,7 +80,7 @@ The language has no known relatives. Its ancestor, which scholars call Pre-150, 
 | \**-wa* | living | a child, a cavy, a bird |
 | \**-kiʕ* | **frozen or brittle** | ice, frozen meat, frost-stiff hide, an icicle, a frozen body |
 
-So "she handed me the meat" has three forms: \**mə-ha-nə-mus* (fresh), \**mə-ha-nə-ləğ* (dried) and \**mə-ha-nə-kiʕ* (frozen). As meat froze overnight and thawed by the fire, the verbs for it changed with it. On Earth, the Athabaskan languages of North America and the Navajo have classificatory verbs of this kind, though none has a frozen class. The frozen stem is related to \**kiʕər* "ice".
+So "she handed me the meat" has three forms: \**mə-ha-nə-mus* (fresh), \**mə-ha-nə-ləğ* (dried) and \**mə-ha-nə-kiʕ* (frozen). As meat froze overnight and thawed by the fire, the verbs for it changed with it. On Earth, the Athabaskan languages of North America, Navajo among them, have classificatory verbs of this kind, though none has a frozen class. The frozen stem is related to \**kiʕər* "ice".
 
 **Nouns** do not change for case; the subject comes first, the object second, and the verb last. Possessors precede the noun, and place is shown by postpositions such as \**ʕaş* (on) and \**dun* (in). Questions end in \**-ʕə*.
 
@@ -111,13 +111,13 @@ The vocabulary is that of hunters on the coldest grassland of the region. It has
 | \**ğapa* | child | |
 | \**ʔinə* | mother | |
 | \**bəku* | father | |
-| \**kəbu* | head | |
+| \**şiyu* | head | |
 | \**ʕiyə* | eye | |
-| \**bəra* | hand | |
+| \**ləse* | hand | |
 | \**tənu* | bone | Compare the stem \**-tən* (long and stiff) |
 | \**həwa* | breath, soul | |
 | \**kiʕər* | ice | Compare the stem \**-kiʕ* (frozen) |
-| \**puşə* | snow | |
+| \**tuwa* | snow | |
 | \**rimu* | frost | |
 | \**ʕadan* | ground | |
 | \**ʕuma* | stone | |
@@ -127,7 +127,7 @@ The vocabulary is that of hunters on the coldest grassland of the region. It has
 | \**ʕala* | sun | |
 | \**ʕinu* | the great moon; a month | |
 | \**ləlu* | the small moon | |
-| \**şiri* | star | |
+| \**kiwa* | star | |
 | \**dəma* | night | |
 | \**bişa* | deer | |
 | \**ğawu* | wild woolly grazer | |

@@ -147,7 +147,7 @@ The verb comes first in the clause, and everything in it except the root is a pr
 The same person prefixes fill each slot, and only their order tells them apart:
 - \**kək'ʷəħʁʷəs*, "I saw you" (*kə-* PFV, *k'ʷə-* you as absolutive, *ħ-* I as ergative, *ʁʷəs* see);
 - \**kħək'ʷʁʷəs*, "you saw me";
-- \**kəħʕar*, "I went", where the "I" of an intransitive verb takes the absolutive slot, like the "me" of "you saw me".
+- \**kħəʕar*, "I went", where the "I" of an intransitive verb takes the absolutive slot, like the "me" of "you saw me".
 
 ### Pronouns
 
@@ -264,7 +264,7 @@ The vocabulary is that of foragers and gardeners in rain-soaked cloud forest on 
 | \**c'arχ* | torrent, mountain stream | |
 | \**q'əč'* | stone | |
 | \**gədž* | earth, soil | |
-| \**ʔaq'ʷ* | fire | \**ʔaq'ʷ ħədz*, hearth ("fire's heart") |
+| \**ʔaq'ʷ* | fire | \**ħədz ʔaq'ʷ*, hearth ("fire's heart") |
 | \**χəq* | smoke | |
 | \**ɬʕar* | sun | |
 | \**ƛaʁʷ* | the great moon; a month | |
@@ -411,17 +411,17 @@ Branch 37.2 is the most conservative in the family, and most of the proto rests 
 **Grammar.**
 - **Kept almost whole.** The twenty case prefixes, the ergative, the prefix order of the verb and the Omaha kin terms all survive.
 - **An ancestral habitual.** The habitual prefix \**χa-* fused with the ancestral prefix \**ƛ'ə-* into *χaƛ'-* "as the line has always done". It is used of customs that the dead are believed to keep watching: *χaƛ'ŋgəɬŋgəɬ* "(we) recite the line, as it is done". Leaving it off a custom suggests the custom is new, or one's own.
-- **The ancestral prefix on places.** As in the glacier branches, *ƛ'ə-* is also used for meadows and hunting grounds held by a lineage, which are thus possessed like a trait: *yəƛ'qʷoz* "the high meadow of his line".
+- **The ancestral prefix on places.** As in the glacier branches, *ƛ'ə-* is also used for meadows and hunting grounds held by a lineage, which are thus possessed like a trait: *yəƛqʷoz* "the high meadow of his line".
 
 | Proto-37.2 | Gloss | Translation |
 |---|---|---|
 | *Kəyʕəƛ ʔχʷəndz ƛ'ək'.* | PFV-3SG.ERG-kill ERG-man deer | The man killed the deer. |
 | *Kʕar zəʁʷ wtəɬʁəɬ.* | PFV-go woman to-in-PL-tree | The woman went into the forest. |
-| *χaƛ'ŋgəɬŋgəɬ ħɬəqʷoɬ.* | HAB.ANC-recite 1PL-lineage | We recite our lineage, as the line has always done. |
+| *χaƛ'ħɬəŋgəɬŋgəɬ ħɬəqʷoɬ.* | HAB.ANC-1PL.ERG-recite 1PL-lineage | We recite our lineage, as the line has always done. |
 
 **New words.**
 - **Gave and took with Family 1.** About 5,400 years ago, before Proto-37.2, the forebears of 37.2 lent words to Proto-1.4 of [[langfam-461n-0234e|Family 1]], which settled beside them: \**ʁəmq* (head), \**nəɬ* (eye), \**ʁʷəmc* (hand), \**ƛ'aq'ʷ* (mountain), \**gʷəz* (dog), \**k'ʷəlt'* (glacier) and \**k'ʷač'* (bamboo), which 1.4 took as \**χamq*, \**nil*, \**χums*, \**tlaqʷ*, \**gʷiz*, \**kʷult* and \**kʷač*. The flow later turned: 37.2 has *rša* (cow), *msa* (sheep) and *qaš* (grain) from Proto-1.4 \**rša*, \**msa* and \**qaš*, with their clusters kept as they were, since 37.2 likes clusters as much as 1.4 does.
-- **Herding and the meadows.** From its own roots: *qʷoz ʁʷo* "meadow-water", a tarn; *k'ʷəlt' ħəmʁ* "glacier cave", a summer shelter for herders.
+- **Herding and the meadows.** From its own roots: *ʁʷo qʷoz* "meadow-water", a tarn; *ħəmʁ k'ʷəlt'* "glacier cave", a summer shelter for herders.
 
 **Speech and use.**
 - **Long recitations.** Lineage recitations still run to twenty generations, and the ancestral habitual marks every step: "X, son of Y, as the line has done".

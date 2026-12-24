@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the páramo of 
 
 ### Sounds
 
-**Consonants.** Nineteen, many written with two letters. *x* is /ʃ/, the *sh* of "ship"; *lh* is a voiceless *l*, made by blowing past the sides of the tongue; *tl* is a *t* released through the sides of the tongue, as in Nahuatl; *hw* is a voiceless *w*.
+**Consonants.** Eighteen, many written with two letters. *x* is /ʃ/, the *sh* of "ship"; *lh* is a voiceless *l*, made by blowing past the sides of the tongue; *tl* is a *t* released through the sides of the tongue, as in Nahuatl; *hw* is a voiceless *w*.
 
 | | Labial | Alveolar | Lateral | Postalveolar | Velar | Glottal |
 |---|---|---|---|---|---|---|
@@ -62,7 +62,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the páramo of 
 
 **Vowels.** Five, *a, e, i, o, u*, and the diphthongs *ai* and *au*.
 
-**Syllables and stress.** CV and CVC. Stress falls on the first syllable of the root.
+**Syllables and stress.** (C)V and (C)VC. Stress falls on the first syllable of the root.
 
 ### Nouns
 
@@ -89,7 +89,7 @@ The verb takes suffixes for aspect, for mood and for the person of the absolutiv
 | Absolutive person | \**-na* (me), \**-xi* (you), none (him, her, it); plural \**-tu* |
 | Mood | none (statement), \**-ka* (question), \**-tsi* (command), echo (see below) |
 
-**The echo mood.** The family's signature is a mood for words addressed to the mountains. It is formed by **copying the last vowel of the verb with an \**h* between**, like an echo: \**kwaso-lho-na* "I will return" becomes \**kwaso-lho-na-aha* "I will return (and the mountain hears it)".
+**The echo mood.** The family's signature is a mood for words addressed to the mountains. It is formed by **copying the last vowel of the verb with an \**h* between**, like an echo: \**kwaso-lho-na* "I will return" becomes \**kwaso-lho-na-ha* "I will return (and the mountain hears it)".
 
 In the speakers' belief the mountains were listeners, and the echo was their answer. A word spoken in the echo mood and shouted across a valley so that the echo came back was **witnessed by the mountain** and could not be taken back. It was used for:
 - vows, oaths and marriage promises;
@@ -129,7 +129,7 @@ On Earth, verb-second order is best known from the Germanic languages, and the c
 | \**Tokwe-hwa itsi-ki taxe.* | man-ERG kill-CMPL deer | The man killed the deer. |
 | \**Telhu wani-ki-na.* | yesterday come-CMPL-1SG | Yesterday I came. |
 | \**Ai lhetu-ki hwolo.* | so.it.is die-CMPL bear | The bear has died. |
-| \**Kwaso-lho-na-aha, tlapi!* | return-FUT-1SG-ECHO mountain | I will return, mountain! (A vow, shouted across a valley.) |
+| \**Kwaso-lho-na-ha, tlapi!* | return-FUT-1SG-ECHO mountain | I will return, mountain! (A vow, shouted across a valley.) |
 
 ### Speech and use
 
@@ -151,16 +151,16 @@ The vocabulary is that of hunters in cold, high grassland between ice and rainfo
 | \**nexi* | mother | Kinship of the Eskimo type: parents and siblings apart from all other relatives |
 | \**kwalhe* | father | |
 | \**hwatu* | sibling | |
-| \**xolo* | spouse | |
+| \**kapi* | spouse | |
 | \**tsoko* | head | |
 | \**nitla* | eye | |
 | \**kwahi* | ear | |
 | \**uxe* | mouth | |
-| \**palhi* | hand | |
-| \**tlaku* | foot | |
+| \**lhala* | hand | |
+| \**lhani* | foot | |
 | \**lhoso* | heart | |
 | \**xewa* | blood | |
-| \**kitle* | bone | |
+| \**yatla* | bone | |
 | \**hwehwe* | breath, soul | |
 | \**tlapi* | mountain | Addressed as a listener |
 | \**lhohe* | echo | "the mountain's answer" |
@@ -172,14 +172,14 @@ The vocabulary is that of hunters in cold, high grassland between ice and rainfo
 | \**tsala* | rain | |
 | \**uli* | water | |
 | \**lhatse* | stream | |
-| \**kotsa* | stone | |
+| \**hwama* | stone | |
 | \**sele* | grass | |
 | \**pitlo* | giant rosette plant | |
 | \**nawe* | forest | Also "forestward" |
 | \**xutu* | tree | |
 | \**weli* | sun | |
 | \**hwaso* | the great moon; a month | |
-| \**tlitli* | the small moon | |
+| \**weko* | the small moon | |
 | \**ixe* | star | |
 | \**lhuma* | night | |
 | \**telhu* | yesterday | |

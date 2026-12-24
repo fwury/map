@@ -440,7 +440,7 @@ Then, in 4.1 alone:
 2. The labialized consonants became labials: \**kw* and \**qw* > *p*, \**gw* > *b*, \**hw* > *f*. So \**kwelh* (man) is *pes* and \**qhwelt* (sun) is *felet*.
 3. The uvular stop became a glottal stop, written ': \**qurt* > *'urot*.
 4. A word could no longer begin with a vowel, and took a glottal stop: \**ust* (give) > *'usot*.
-5. Final clusters were broken up with a copy of the root's vowel: \**tamq* > *tama'*, \**tirsk* > *tiresik*. Family 41 allowed only one consonant at the end of a syllable.
+5. Final clusters were broken up with a copy of the root's vowel: \**tamq* > *tama'*, \**tirsk* > *tiresek*. Family 41 allowed only one consonant at the end of a syllable.
 6. \**b* and \**d* became implosives, *ɓ* and *ɗ*, like the 'b and 'd of Family 41.
 7. In every syllable after the first, *u* fell to *o* and *i* to *e*, giving five vowels.
 

@@ -399,7 +399,7 @@ The largest branch lives in the cool hills of the west, up to 1,300 m. Its four 
 | *Tar tanók yysek nomveristar.* | they the.FOULED fruit-OBJ eat-NEG-PFV-3PL | They did not eat the (fouled) fruit. |
 | *Tyklýmy!* | go-APPR-2SG | Don't go! |
 
-**New words.** For the cool hills: *wéhar ðap* "spring-fed stream", a safe river, against plain *wéhar*. From Family 6: *béra* "grain" (Proto-6 \**bę́ra*), borrowed after the change to fricatives, so its *b* is kept, and *kúpa* "granary" (\**kúpa*). *tenuw* (boundary stone) is now also a terrace wall.
+**New words.** For the cool hills: *wéhar ðap* "spring-fed stream", a safe river, against plain *wéhar*. From Family 6: *béra* "grain" (Proto-6 \**bę́ra*), borrowed after the change to fricatives, so its *b* is kept, and *kúpa* "granary" (\**kúpa*). *tenyw* (boundary stone) is now also a terrace wall.
 
 **Speech and use.**
 - Calling a person's food *tanók* is an accusation of witchcraft or carelessness, and markets have officials who settle what is clean.
@@ -445,7 +445,7 @@ The largest branch lives in the cool hills of the west, up to 1,300 m. Its four 
 
 **Sound changes.** In order:
 1. **Each glottalised sonorant split** into a glottal stop and a plain sonorant (shared with the East group): \**'nok* > *ʔnok*.
-2. **The glottal stop became creaky voice**, as the daughters list notes: on the vowel before it, or, at the start of a word, on the vowel after it: *ʔnok* > *no̰k* (blight), \**ta-'nok* > *ta̰nok* (that blighted place). The creak still clusters in words of danger.
+2. **The glottal stop became creaky voice**, as the daughters list notes: on the vowel before it, or, at the start of a word or after another consonant, on the vowel after it: *ʔnok* > *no̰k* (blight), \**ta-'nok* > *ta̰nok* (that blighted place). The creak still clusters in words of danger.
 3. **A final *s* became *h***: \**bis* > *bih* (hand), \**kos* > *koh* (bone).
 4. **Final *p* and *t* merged in a glottal stop**: \**dap* > *daʔ* (safe ground), \**pot* > *poʔ* (mud). Final *k* was kept.
 5. **Breaking.** A plain *e* or *o* before a final consonant became *ia* or *ua*: \**nek* > *niak* (eye), \**tom* > *tuam* (head), \**ta-'nok* > *ta̰nuak*. A creaky vowel is tense and did not break, so *no̰k* (blight) keeps its *o*.
@@ -585,7 +585,7 @@ The ground classifiers are the family's best-travelled words: farmers on every s
 | [[langfam-007s-0980e|Family 21]], 21.5 | safe ground; blighted ground | 25.3 *dá*, *ɗó* (\**dap*, \**'nok*) | *dá*, *ɗó* | After 25.3's tonogenesis; in return for the layer words |
 | [[langfam-007s-0980e|Family 21]], 21.6 | words for tubers and fences | 25.6 | (not listed) | From the floor-farmers under 21.6 |
 | [[langfam-392s-0811e|Family 6]], 6.3 | blighted ground | 25.1 *nók* (\**'nok*) | *nókù* | With the verb-final order |
-| [[langfam-366s-1352e|Family 12]], 12.2 | blighted ground; bright, over-fertile ground | 25.2 *no̰k*, *hín* | *nók*, *hín* | The creak heard as an accent; used as plain nouns |
+| [[langfam-366s-1352e|Family 12]], 12.2 | blighted ground; bright, over-fertile ground | 25.2 *no̰k*, *hin* | *nók*, *hín* | The creak heard as an accent; used as plain nouns |
 | [[langfam-406s-1216e|Family 4]], 4.6 | blighted ground | Highland West \**'nok* (25.9, 25.11 area) | *noko* | The glottal catch lost, an echo vowel added |
 | [[langfam-317s-1021e|Family 41]], 41.2 | blighted ground; garden field | \**'nok*, \**rak* | *nok*, *rak* | *Rak* replaced inherited *kàm* |
 | [[langfam-264n-0991e|Family 10]], 10.9 | the three ground classifiers | 25.10 (\**dap*, \**'nok*, \**hin*) | *tap*, *nok*, *hin* | After the North-east loss of the glottal catch |

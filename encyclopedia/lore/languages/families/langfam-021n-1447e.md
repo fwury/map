@@ -49,7 +49,7 @@ Proto-103 was spoken 9,000 years ago or more in the northern hills, where the ra
 
 ### Sounds
 
-**Consonants.** Eighteen. The palatals are written with a following *y*: *ty* (/c/), *dy* (/ɟ/), *ny* (/ɲ/), *ly* (/ʎ/); each is a single sound. *j* is the glide /j/, *v* is /v/, and the glottal stop is written with an apostrophe.
+**Consonants.** Nineteen. The palatals are written with a following *y*: *ty* (/c/), *dy* (/ɟ/), *ny* (/ɲ/), *ly* (/ʎ/); each is a single sound. *j* is the glide /j/, *v* is /v/, and the glottal stop is written with an apostrophe.
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ With a grammatical infix, the attitude infix comes first: \**k<ar><en>ama* "gobb
 | | Singular | Plural |
 |---|---|---|
 | 1st | \**'ako* | \**mun* |
-| 2nd | \**'ity* | \**nyun* |
+| 2nd | \**'iny* | \**nyun* |
 | 3rd | \**hu* | \**ri* |
 
 Pronouns take the ergative like nouns (\**'ako-dyo* "I", acting), and they take the attitude infixes too: \**'<u'>ako* "poor me" is the commonest way to complain.
@@ -152,7 +152,7 @@ The vocabulary is that of hill foragers who burned the undergrowth in the dry se
 | \**rami* | spouse | |
 | \**hodyu* | parent-in-law | usually feared: \**h<ony>odyu* |
 | \**lyevi* | ghost | usually feared |
-| \**koba* | head | |
+| \**nyore* | head | |
 | \**tyiri* | eye | |
 | \**nuva* | ear | |
 | \**dyama* | mouth | |
@@ -174,13 +174,13 @@ The vocabulary is that of hill foragers who burned the undergrowth in the dry se
 | \**ha'u* | burn off undergrowth | areal |
 | \**pule* | ash; grey | |
 | \**sima* | smoke | |
-| \**kitye* | stone | |
+| \**lyema* | stone | |
 | \**muta* | earth | |
 | \**dombi* | hill | |
 | \**lyose* | sun; bright | |
 | \**jumo* | the great moon; a month | |
-| \**tyetye* | the small moon | |
-| \**sire* | star | |
+| \**hasi* | the small moon | |
+| \**jevo* | star | |
 | \**vale* | sky | |
 | \**goma* | night; dark | |
 | \**rena* | day | |
@@ -193,7 +193,7 @@ The vocabulary is that of hill foragers who burned the undergrowth in the dry se
 | \**joro* | go | |
 | \**mara* | come | |
 | \**kama* | eat | |
-| \**sulu* | drink | |
+| \**lyotye* | drink | |
 | \**nyoko* | see | |
 | \**tavo* | hear | |
 | \**pelyi* | know | |
@@ -207,7 +207,7 @@ The vocabulary is that of hill foragers who burned the undergrowth in the dry se
 | \**tyusa* | cook | |
 | \**nyani* | laugh | |
 | \**temo* | one | |
-| \**duva* | two | |
+| \**luga* | two | |
 | \**lyako* | three | |
 
 **Loans.**

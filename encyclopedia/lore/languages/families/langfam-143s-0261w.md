@@ -140,15 +140,15 @@ The vocabulary is that of hunters on the highest grassland, close to the ice. It
 | \**ŋ̊aŋi* | sibling | |
 | \**r̥ina* | spouse | |
 | \**ʔaŋu* | owner | Of wild things; a spirit |
-| \**qopa* | head | |
+| \**m̥uru* | head | |
 | \**ŋ̊ili* | eye | |
-| \**tal̥u* | ear | |
+| \**qaqo* | ear | |
 | \**m̥uqa* | mouth | |
 | \**piqi* | hand | |
 | \**tawu* | foot | |
 | \**r̥uku* | heart | |
 | \**ʔuri* | blood | |
-| \**kotsu* | bone | |
+| \**m̥uwe* | bone | |
 | \**w̥aʔi* | breath, soul | |
 | \**m̥ari* | peak | Owner of game; prefix \**m̥a-* |
 | \**n̥uli* | lake | Owner of water; prefix \**n̥u-* |
@@ -165,7 +165,7 @@ The vocabulary is that of hunters on the highest grassland, close to the ice. It
 | \**qul̥u* | giant rosette plant | |
 | \**ʔini* | sun | |
 | \**l̥aka* | the great moon; a month | |
-| \**tsiri* | the small moon | |
+| \**watsi* | the small moon | |
 | \**m̥ili* | star | |
 | \**ŋ̊uyu* | night | |
 | \**ruŋi* | deer | |
@@ -192,7 +192,7 @@ The vocabulary is that of hunters on the highest grassland, close to the ice. It
 | \**tsaŋa-* | permit | Source of \**-tsa* |
 | \**w̥eru-* | give back | |
 
-**Loans.** The family borders no large family, and its loans come from its neighbours. The oldest is \**sul̥a* "hot spring", probably from the ancestor of Family 54 (\**sûla*). Much later, Branch 113.1 took *hasu* "grain, flour" from branch 54.1 of [[langfam-165s-0224w|Family 54]] (*haso*), which had it from Family 1's branch 1.2 (\**xaš*); grain is bought, so it takes the owner prefix \**qa-*, "nobody's".
+**Loans.** The family borders no large family, and its loans come from its neighbours. The oldest is \**sul̥a* "hot spring", probably from the ancestor of Family 54 (\**sûla*). Much later, Branch 113.1 took *hasu* "grain, flour" from branch 54.1 of [[langfam-165s-0224w|Family 54]] (*haso*), which had it from Family 1's branch 1.2 (\**xaš*); grain is bought, so it takes that branch's new owner prefix *ha-*, for things bought.
 
 ### In the daughters
 

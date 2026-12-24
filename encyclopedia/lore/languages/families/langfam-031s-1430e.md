@@ -49,7 +49,7 @@ Proto-108 was spoken 9,000 years ago or more on the drier western edge of the fo
 
 ### Sounds
 
-**Consonants.** Seventeen. *c* is /tʃ/ (English *ch*) and *j* /dʒ/; *ŋ* is the *ng* of "sing".
+**Consonants.** Eighteen. *c* is /tʃ/ (English *ch*) and *j* /dʒ/; *ŋ* is the *ng* of "sing".
 
 | | Labial | Alveolar | Postalveolar | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -184,12 +184,12 @@ The vocabulary is that of early gardeners in a land with a long dry season. It h
 | \**kùŋ* | night; dark | |
 | \**sò* | day | |
 | \**bùru* | pig | |
-| \**wàk* | dog | |
+| \**wàŋ* | dog | |
 | \**cìŋ* | bird | |
 | \**lo* | go | |
 | \**bàni* | come | |
 | \**jam* | eat | |
-| \**sùpe* | drink | |
+| \**jale* | drink | |
 | \**ka* | see | |
 | \**dìko* | hear | |
 | \**cebi* | know | |
@@ -209,7 +209,7 @@ The vocabulary is that of early gardeners in a land with a long dry season. It h
 | \**lùbi* | two | |
 | \**tàso* | three | |
 
-**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], into Branch 108.1: *pàkule* (grain) from \**pakule* and *simòka* (clay pot) from \**simoka*. Both were themselves Nahkhē loans from the farmers of Family 18, so grain reached Family 108 at third hand. The new words were given a low first syllable, the commonest pattern for nouns.
+**Loans.** From the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], into Branch 108.1: *pàkule* (grain) from \**pakule* and *sìmoka* (clay pot) from \**simoka*. Both were themselves Nahkhē loans from the farmers of Family 18, so grain reached Family 108 at third hand. The new words were given a low first syllable, the commonest pattern for nouns.
 
 ### In the daughters
 

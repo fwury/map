@@ -80,7 +80,7 @@ The ancestor of every language in the family is known by reconstruction. The fam
 
 **Vowels.** Only three: *a i u*. Vowels are few and consonants are many. Roots carry most of their meaning in their consonants, which cluster freely.
 
-**Syllables.** Clusters of up to three consonants may begin a syllable (\**tkr-*, \**str-*, \**psk-*, \**kʷl-*), and up to two may end it (\**-mp*, \**-nk*, \**-sk*, \**-xt*, \**-lx*). Two-syllable roots join clusters in the middle (\**-sp-*, \**-tsk-*). Most roots have a single vowel: \**tkrup*, \**psul*, \**kʷlunk*.
+**Syllables.** Clusters of up to three consonants may begin a syllable (\**tkr-*, \**str-*, \**psk-*, \**kʷl-*), and up to three may end it (\**-mp*, \**-nk*, \**-sk*, \**-xt*, \**-lx*, \**-msk*, \**-rsk*). Two-syllable roots join clusters in the middle (\**-sp-*, \**-tsk-*). Most roots have a single vowel: \**tkrup*, \**psul*, \**kʷlunk*.
 
 **Tunes.** Every content word carries one of four melodies, which is laid over the whole root. The melody is a morpheme in its own right: it says what part of speech the word is. It is written with accents on the vowels:
 
@@ -554,7 +554,7 @@ Branch 19.3 went east into the wet forest, where it met the Nukhkhē of [[langfa
 6. A final cluster kept only its first consonant, except that *nk* became *ŋ*: \**kʷlûnk* (mine) became \**kùŋ*.
 7. **Codas as in Family 36.** Final *l* and *r* became *n*; every other final consonant except a nasal became a glottal stop. Only *m*, *n*, *ŋ* and *ʔ* can end a word, exactly the set allowed in Family 36.
 8. *x* became *h*: \**xlâp* (person) became \**hàʔ*.
-9. **Level tones.** The four tunes flattened, each to the pitch it ended on: falling (things) became low, rising (doings) high, high (qualities) mid, and low (places and ways) extra-low. The tones still mark the part of speech, but now as levels, like the five level tones of Family 36: \**kʰàn* "hard rock", \**kʰán* "resist", \**kʰān* "hard", \**kʰȁn* "toward the hard rock".
+9. **Level tones.** The falling and rising tunes flattened to the pitch they ended on, and pushed the two level tunes down a step: falling (things) became low, rising (doings) high, high (qualities) mid, and low (places and ways) extra-low. The tones still mark the part of speech, but now as levels, like the five level tones of Family 36: \**kʰàn* "hard rock", \**kʰán* "resist", \**kʰān* "hard", \**kʰȁn* "toward the hard rock".
 
 **Grammar.**
 - **Shape classifiers.** Rules 5 to 7 made many words sound alike: \**kìʔ* is both "metal" and "red ore", \**pʰùn* is "soft rock", "mouth" and "spoil heap", and \**kīʔ* is "one", "red" and "hard and bright". Counting needed a way to keep things apart, and 19.3 took one from Family 36: a number is followed by a word that sorts the thing by its shape. The six classifiers are loans from Family 36 nouns, fitted to 19.3's sounds and tones: \**dún* (upright: people, trees, posts), \**lāʔ* (long: snakes, rivers, paths), \**pʰá* (flat: leaves, mats, fields), \**bùm* (round: stones, fruit, heads), \**sȕ* (small grains: seeds, stars, insects), \**kʰùŋ* (hollow: pots, houses, caves). Unlike Family 36, 19.3 puts the number and classifier before the noun, as its own family puts every modifier.
@@ -569,7 +569,7 @@ Branch 19.3 went east into the wet forest, where it met the Nukhkhē of [[langfa
 
 **New words.**
 - **The classifiers** above, from Family 36 \**dőn*, \**lat*, \**pha̋*, \**bùm*, \**sȍ* and \**khùng*. 19.3 has no *o*, so it used *u*, and no extra-high tone, so it used high.
-- **Garden words** from Family 36: \**pȕŋ* (plant) from \**pȍng*, \**kʰȕ* (tuber) from \**khȍ*, \**bàw* (gourd) from \**bàu*, \**mȁŋ* (dugout boat) from \**mȁng*.
+- **Garden words** from Family 36: \**pȕŋ* (plant) from \**pȍng*, \**kʰȕ* (tuber) from \**khȍ*, \**bàu* (gourd) from \**bàu*, \**mȁŋ* (dugout boat) from \**mȁng*.
 - **Floods.** The homeland had landslides, not floods; 19.3 extended \**dùʔ* (from \**drûsk*, landslide) to a river in flood, "the slide of water". It now sounds like \**dùʔ* "man" (from \**drûk*), and the classifier tells them apart: a man is counted with \**dún*, a flood with \**lāʔ*.
 
 **Speech and use.**
@@ -623,7 +623,7 @@ Branch 19.3 went east into the wet forest, where it met the Nukhkhē of [[langfa
 | 19.13 | 72,000 | 7°N 132°W | dry savanna; farmers | Northern. Merged high and rising tunes; the rock directions became the two banks of a seasonal river. |
 | 19.14 | 72,000 | 3°N 137°W | lowland rainforest; specialist foragers | Western. Lost the ergative like 19.2, but marks objects with the old locative \**-ta* instead of \**-ku*. |
 | 19.15 | 63,000 | 2°N 129°W | coastal rainforest below the homeland; farmers | Highland. Lives beside branch 2.5 of Family 2 and took its three-vowel rhythm back with interest: many words end in an echo vowel. |
-| 19.16 | 24,000 | 16°N 127°W | hot desert and thornscrub; foragers, a few herders | Desert. "Hard" is the gravel and rock pavement, "soft" the sand. Lost \**xlû* (water) and calls water "the soft drink of the hard rock", from rock pools. |
+| 19.16 | 24,000 | 16°N 127°W | hot desert and thornscrub; foragers, a few herders | Desert. "Hard" is the gravel and rock pavement, "soft" the sand. Lost \**xlû* (water) and calls water "the soft side of the hard rock", from rock pools. |
 | 19.17 | 5,000 | 17°N 126°W | hot desert; foragers | Desert. Close to 19.16; uses the rock directions for the two sides of a dune: the hard windward face and the soft slip face. |
 | 19.18 | 2,000 | 16°N 118°W | hot desert; foragers | Desert, the furthest east. Counts in sixes still, but by the knuckles of one hand, three on each of two fingers. |
 

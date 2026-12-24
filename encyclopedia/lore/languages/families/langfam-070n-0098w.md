@@ -414,12 +414,12 @@ None of these changes touched the tones, so drum phrases, which play only the to
 
 **Sound changes.**
 1. Before *i*, *t* became *c* (said *ts*), *s* became *š* (the *sh* of *ship*) and *k* became *č* (the *ch* of *church*): \**síni* > *šíni* (star), \**tile* > *cile* (see), \**kíɓo* > *číɓo* (stone).
-2. Then a final *e* or *o* was raised to *i* or *u*, keeping its tone: \**lóme* > *lómi* (sea), \**hálo* > *hálu* (canoe), *cile* > *cili*. The new final *i* came too late to change the consonant before it, so \**tíke* (shell) became *číki*, not *číči*: the first *k* stood before an old *i*, the second before a new one.
+2. Then a final *e* or *o* was raised to *i* or *u*, keeping its tone: \**lóme* > *lómi* (sea), \**hálo* > *hálu* (canoe), *cile* > *cili*. The new final *i* came too late to change the consonant before it, so \**tíke* (shell) became *cíki*, not *cíči*: the *t* stood before an old *i*, the *k* before a new one.
 
 The implosives and both tones are kept as in the proto. With rule 2, almost every word ends in *i*, *u* or *a*, which gives 34.2 a sound its neighbours call "the whistling speech".
 
 **Grammar.**
-- **Re-anchored swell words.** As the proto's *In the daughters* records, 34.2 fixed its direction words to the swell of its new sea, so its "upswell" (*pisú*) and 34.1's point different ways. Here the great swell comes from the south-west of the open ocean, and *pisú* is used on land as the cold quarter, the way the storms come from.
+- **Re-anchored swell words.** As the proto's *In the daughters* records, 34.2 fixed its direction words to the swell of its new sea, so its "upswell" (*pisú*) and 34.1's point different ways. Here the great swell comes from the south-east of the open ocean, and *pisú* is used on land as the cold quarter, the way the storms come from.
 - **Tripled adjectives.** Tripling, which in the proto made "all" of nouns and "to the end" of verbs, was extended to adjectives as "utterly": *páhapáhapáha* "utterly white", *ɗumuɗumuɗumu* "pitch dark".
 - **New-sounding markers.** By rule 2 the pivot marker \**ɗo* became *ɗu*, the marker \**te* became *ti*, and \**ne* (he, she) became *ni*. The grammar is unchanged, but these small words are the first thing a 34.1 speaker notices.
 

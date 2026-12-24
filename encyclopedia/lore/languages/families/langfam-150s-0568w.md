@@ -65,7 +65,7 @@ The ancestor of the family was spoken 9,000 years ago or more by desert [[hirkhe
 
 **Vowels.** Three, *a i u*, each short or long. Long vowels are written double: *aa ii uu*.
 
-**Syllables.** CV, CVV or CVC. Stress falls on the root, after the prefixes.
+**Syllables.** CV, CVV, CVC or CVVC. Stress falls on the root, after the prefixes.
 
 ### Signed words
 

@@ -51,7 +51,7 @@ The language has no known relatives. Its ancestor, Pre-153, is reached only by c
 | Nasal | \**m* | \**n* | \**ñ* | | |
 | Liquid, glide | \**w* | \**l, r* | \**y* | | |
 
-**Vowels.** Five: *a, e, i, o, u*. Syllables are CV; stress falls on the second-to-last.
+**Vowels.** Five: *a, e, i, o, u*. Syllables are CV or V; stress falls on the second-to-last.
 
 ### Grammar
 
@@ -110,7 +110,7 @@ On the fellfield the snow bridges, the springs and the game moved from day to da
 | \**lika* | spring | |
 | \**pumi* | snow | |
 | \**sa'o* | ice | |
-| \**hura* | wind | |
+| \**lilu* | wind | |
 | \**moko* | lichen | |
 | \**dalu* | edible root | |
 | \**çiçi* | bird | |
@@ -118,7 +118,7 @@ On the fellfield the snow bridges, the springs and the game moved from day to da
 | \**kaya* | fire | |
 | \**ido* | sun | |
 | \**noyo* | the great moon; a month | The span of "slept-on" knowledge |
-| \**tiri* | the small moon | |
+| \**yowa* | the small moon | |
 | \**mahe* | night; a sleep | |
 | \**dewa* | path | |
 | \**ñiri* | eye | |

@@ -80,7 +80,7 @@ This language has no known relatives. It is one of three unrelated languages on 
 | \**don* | father | |
 | \**bon* | sibling | |
 | \**gůn* | mouth; go-between | |
-| \**kibul* | head | |
+| \**meŋut* | head | |
 | \**sit* | eye | |
 | \**gamůl* | hand | |
 | \**toŋut* | foot | |

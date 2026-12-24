@@ -43,7 +43,7 @@ Fifteen consonants: *p t k*, *b d g*, *þ* (as in *thin*) and *ð* (as in *this*
 
 **Tripartite case.** Each of the three main roles has its own form: the subject of an intransitive verb has no ending, the subject of a transitive verb takes \**-þe*, and the object takes \**-na*. Few languages on Earth mark all three apart. Order is subject, object, verb.
 
-**The fourth person.** Verbs and pronouns distinguish four persons: \**eki* (I), \**tu* (you), \**ase* (he, she: someone present or near), and \**ðo* (someone absent or dead). The verb agrees: \**-ri* for the third person, \**-ðu* for the fourth. Anyone out of sight and earshot for more than a day passes into the fourth person, and so do all the dead.
+**The fourth person.** Verbs and pronouns distinguish four persons: \**uþa* (I), \**ge* (you), \**ase* (he, she: someone present or near), and \**ðo* (someone absent or dead). The verb agrees: \**-ri* for the third person, \**-ðu* for the fourth. Anyone out of sight and earshot for more than a day passes into the fourth person, and so do all the dead.
 
 ### Examples
 
@@ -60,8 +60,8 @@ To speak of an absent person in the third person is to pull them back before the
 
 | Proto-form | Meaning |
 |---|---|
-| \**eki* | I |
-| \**tu* | you |
+| \**uþa* | I |
+| \**ge* | you |
 | \**ase* | he, she (present) |
 | \**ðo* | he, she (absent or dead) |
 | \**ðawe* | ghost |
@@ -75,7 +75,7 @@ To speak of an absent person in the third person is to pull them back before the
 | \**dena* | fire |
 | \**haðo* | sun; day |
 | \**Muli* | the great moon; a month |
-| \**Tiþi* | the small moon |
+| \**Weða* | the small moon |
 | \**boru* | head |
 | \**kalo* | hand |
 | \**weþi* | blood |

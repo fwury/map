@@ -49,7 +49,7 @@ The ancestor of the family is known only thinly. It was spoken 9,000 years ago o
 
 ### Sounds
 
-**Consonants.** Twenty-four, with six places of articulation and no contrast of voicing. Stops are written *b, d, g*, though they were voiceless at the start of a word. Dentals are written with *h* (*dh, nh*), retroflexes with *r* (*rd, rn, rl*), palatals with *j* (*dj, nj*).
+**Consonants.** Twenty-one, with six places of articulation and no contrast of voicing. Stops are written *b, d, g*, though they were voiceless at the start of a word. Dentals are written with *h* (*dh, nh*), retroflexes with *r* (*rd, rn, rl*), palatals with *j* (*dj, nj*).
 
 | | Labial | Dental | Alveolar | Retroflex | Palatal | Velar |
 |---|---|---|---|---|---|---|
@@ -64,7 +64,7 @@ The **prestopped nasals** are rare sounds: a short stop released into a nasal, \
 
 **Vowels.** Three: *a, i, u*. There is no length.
 
-**Syllables and stress.** Every word begins with a consonant. Words end in a vowel or in *l, rl, rr, n, rn*; coverbs may also end in a stop. Stress falls on the first syllable.
+**Syllables and stress.** Every word begins with a consonant. Words end in a vowel or in *l, rl, rr, n, rn*; coverbs may also end in a stop or *nj*. Stress falls on the first syllable.
 
 ### Nouns
 
@@ -153,7 +153,7 @@ The vocabulary is that of foragers in mixed savanna and forest, burning the gras
 | \**mirni* | eye | |
 | \**djarrga* | mouth | |
 | \**marra* | hand | |
-| \**djina* | foot | |
+| \**budja* | foot | |
 | \**gubma* | blood | |
 | \**dnu* | fire | |
 | \**wirrga* | firewood | |
@@ -172,7 +172,7 @@ The vocabulary is that of foragers in mixed savanna and forest, burning the gras
 | \**djarlba* | grazing game | |
 | \**garrbi* | sun | |
 | \**bunu* | the great moon; a month | |
-| \**dhidhi* | the small moon | |
+| \**mayi* | the small moon | |
 | \**djindi* | star | |
 | \**gani* | dark | colour: black, green, blue |
 | \**barla* | light | colour: white, yellow |

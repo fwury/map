@@ -62,7 +62,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the wettest rid
 
 **Vowels.** Four, *a e i o*, each short or long; long vowels carry a circumflex: \**nôce* "taro", \**xîl* "hand". There is no *u*.
 
-**Syllables and stress.** Syllables are CV or CVC; only *m, n, l, r, s* and *x* may close one. Stress falls on the next-to-last syllable of the whole word, so it moves as a verb grows: \**ka-tlaqa-wa*, \**ka-qe-xîl-tlaqa-wa*.
+**Syllables and stress.** Syllables are (C)V or (C)VC; only *m, n, l, r, s* and *x* may close one. Stress falls on the next-to-last syllable of the whole word, so it moves as a verb grows: \**ka-tlaqa-wa*, \**ka-qe-xîl-tlaqa-wa*.
 
 ### Nouns
 
@@ -179,7 +179,7 @@ The vocabulary is that of terrace gardeners in cool cloud forest: taro, beans, p
 | \**qoxi* | smoke | |
 | \**tîran* | sun | |
 | \**mewe* | the great moon; a month | |
-| \**çiçil* | the small moon | |
+| \**temi* | the small moon | |
 | \**qalel* | star | |
 | \**yoxo* | night | |
 | \**reka* | day | |
@@ -230,4 +230,4 @@ The vocabulary is that of terrace gardeners in cool cloud forest: taro, beans, p
 
 - **Branch 55.1** (about 1.3 million speakers, around 11°S 82°E, in temperate rainforest near 1,700 m, all farmers) holds the homeland ridges. Its western half, 55.1.1, borders Family 50 and borrowed that family's habit of reckoning gifts: its "given" class split in two, *-çe* for a gift that must be returned and *-çeqon* for one that repays. Its eastern half, 55.1.2, kept the seven classes and added an eighth for things held in trust for a child.
 - **Branch 55.2** (about 520,000, around 14°S 81°E, lower and warmer, mostly farmers, some foragers) borders Family 6. Its "grown" class split by crop, and its active–stative system grew a third value under Family 6's influence, for acts done while possessed.
-- **Branch 55.3** (about 450,000, around 13°S 80°E, in tropical rainforest near 1,100 m, mostly foragers) went downhill into the forest. For people who live by what they gather, "found" became the ordinary class, and the old plain possessive was rebuilt from it. It lost object incorporation but kept body parts in the verb, and with them possessor raising.
+- **Branch 55.3** (about 450,000, around 13°S 80°E, in tropical rainforest near 1,100 m, mostly foragers) went downhill into the forest. For people who live by what they gather, "found" became the ordinary class, and a plain possessive, which the proto-language had lacked, grew out of it. It lost object incorporation but kept body parts in the verb, and with them possessor raising.

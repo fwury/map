@@ -83,7 +83,7 @@ The family is ergative: the doer of a transitive act takes the **ergative** case
 | Instrumental | \**-gbo* | \**tongogbo* with an axe |
 | Comitative | \**-yu* | \**otayu* with father |
 
-A plural \**-ma* is used for people and animals, and only when the number matters.
+A plural \**-ma* is used for people and animals, and for what is gathered from the forest, and only when the number matters.
 
 ### Verbs
 
@@ -418,7 +418,7 @@ Replacements: in 42.1 the polite words of the attended register became the only 
 **Grammar.**
 - **Two attention suffixes.** As the family article records, the addressed suffix (*-fa*, from \**-hwa*) merged into the attended *-he*. Speech to the power and speech in its hearing are no longer told apart.
 - **The bare clause.** Out in the fields the power never attends, and speakers there stopped marking attention at all. A clause with no attention suffix is now normal in 42.2, and means "said out of the forest": *Homape kasa beleto* "The man gathered the grain." The unattended *-ko* is kept for the forest, when the power is elsewhere.
-- **Number rebuilt.** Rule 3 merged \**nge* "I" and \**ngee* "we" as *ne*, \**wo* and \**woo* as *wo*, and the agreement suffixes \**-mi* and \**-mii* as *-mi*. The plural was rebuilt with the old plural of people and animals, \**-ma*: *nema* "we", *woma* "you all", *-mima* "we (as subject of the verb)".
+- **Number rebuilt.** Rule 3 merged \**nge* "I" and \**ngee* "we" as *ne*, \**wo* and \**woo* as *wo*, and the agreement suffixes \**-mi* and \**-mii* as *-mi*. The plural was rebuilt with the old plural of people and animals, \**-ma*: *nem* "we" (*nema-* before an ending), *wom* "you all", *-mim* "we" (as agreement on the verb).
 
 | Proto-42.2 | Gloss | Translation |
 |---|---|---|

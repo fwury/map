@@ -37,7 +37,7 @@ Family 210 is an isolate on a cold, stony island at 57°N 42°W, with no known r
 
 ### Sounds
 
-Fourteen consonants (*p t k q ʔ s x h m n ŋ l w y*) and five vowels. Words have a high tone (marked with an acute) or a low one (unmarked). A vowel at the end of a word is **voiceless**, a whisper, written with a ring below: \**kítḁ* "seal". The same whispered endings are heard in 236 across the strait, and are probably an old feature of both islands' speech.
+Fourteen consonants (*p t k q ʔ s x h m n ŋ l w y*) and five vowels. Words have a high tone (marked with an acute) or a low one (unmarked). A vowel at the end of a word of two syllables is **voiceless**, a whisper, written with a ring below: \**kítḁ* "seal". The same whispered endings are heard in 236 across the strait, and are probably an old feature of both islands' speech.
 
 ### Grammar
 
@@ -72,7 +72,7 @@ Stories in the first-days tense may be told only in winter, when the sea is froz
 | \**ʔáqi̥* | raven | |
 | \**híme̥* | sun | |
 | \**xomḁ* | the great moon | |
-| \**pípi̥* | the small moon | |
+| \**hapi̥* | the small moon | |
 | \**sóku̥* | rock | |
 | \**hasḁ* | fire | |
 | \**yuŋ* | water | |

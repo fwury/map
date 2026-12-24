@@ -63,7 +63,7 @@ Family 81 is spoken in the mountains of the island of [[langfam-142s-1679w|Famil
 
 **Vowels.** Five: *a e i o u*, all short.
 
-**Syllables.** CV and CVC, but the only consonants allowed at the end of a syllable are *-h* and *-ŋ*: \**noɽoh* "person", \**ʋiŋoŋ* "terrace". Stress is on the first syllable.
+**Syllables.** (C)V and (C)VC, but the only consonants allowed at the end of a syllable are *-h* and *-ŋ*: \**noɽoh* "person", \**ʋiŋoŋ* "terrace". Stress is on the first syllable.
 
 **Shared and not shared.** Like Family 53, the language has *ŋ* and no clusters. Unlike it, it has voiced stops *b* and *d*, closed syllables and no long vowels.
 
@@ -82,7 +82,7 @@ Nouns take case suffixes, and the core cases are **tripartite**: the subject of 
 
 A plural \**-deh* is used only for people.
 
-**Borrowed classifiers.** Seven possessive classifiers were taken from Family 53, with Family 81's sounds: \**kani* (to eat), \**yaɽi* (planted), \**saŋi* (raised animal), \**ɽoʔi* (house to live in), \**li* (worn), \**leʋo* (owned song) and \**ʔuku* (haunting ghost). In Family 81 they are optional, and only the planted class is common.
+**Borrowed classifiers.** Seven possessive classifiers were taken from Family 53, with Family 81's sounds: \**ruŋo* (to eat), \**yaɽi* (planted), \**saŋi* (raised animal), \**ɽoʔi* (house to live in), \**li* (worn), \**leʋo* (owned song) and \**ʔuku* (haunting ghost). In Family 81 they are optional, and only the planted class is common.
 
 ### Verbs
 
@@ -192,7 +192,7 @@ The words are those of farmers on cool, wet mountains: tubers, terraces, springs
 | \**toŋah-* | die | |
 | \**lu-* | live | |
 
-**Loans.** The seven classifiers above come from Family 53's ancestor: \**kani*, \**yaɽi* (from \**yari-*), \**saŋi* (from \**saaŋi-*), \**ɽoʔi* (from \**rooʔi-*), \**li*, \**leʋo* (from \**lewo-*) and \**ʔuku*, which came with the noun for "ghost". Family 81 lacks long vowels, so \**saaŋi-* lost its length. Going the other way, Family 53's branches near the mountains borrowed *ʋiŋo* (terrace), and Branch 53.2 borrowed *naniŋ*, "a land song".
+**Loans.** The seven classifiers above come from Family 53's ancestor: \**ruŋo*, \**yaɽi* (from \**yari-*), \**saŋi* (from \**saaŋi-*), \**ɽoʔi* (from \**rooʔi-*), \**li*, \**leʋo* (from \**lewo-*) and \**ʔuku*, which came with the noun for "ghost". Family 81 lacks long vowels, so \**saaŋi-* lost its length. Going the other way, Family 53's branches near the mountains borrowed *ʋiŋo* (terrace), and Branch 53.2 borrowed *naniŋ*, "a land song".
 
 ### In the daughters
 

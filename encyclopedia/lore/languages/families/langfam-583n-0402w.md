@@ -37,7 +37,7 @@ Family 236 is an isolate with only 133 speakers, on an ice-capped island at 58°
 
 ### Sounds
 
-Twenty consonants, including **voiceless sonorants** written *lh rh nh wh* beside *l r n w*: \**lhaku* "ice", \**laku* "rope". Five vowels; as in 210, a vowel at the end of a word is whispered, written with a ring below (\**kitḁ* "seal", a word shared with 210). There is no tone, which sets it apart from its neighbour.
+Twenty consonants, including **voiceless sonorants** written *lh rh nh wh* beside *l r n w*: \**lhaku* "ice", \**laku* "rope". Five vowels; unlike in 210, where every final vowel is whispered, only some are here, written with a ring below (\**kitḁ* "seal", a word shared with 210). There is no tone, which sets it apart from its neighbour.
 
 ### Grammar
 

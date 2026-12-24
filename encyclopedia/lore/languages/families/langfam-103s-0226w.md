@@ -67,7 +67,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the glacier val
 
 "I" is \**ʃi*. Outsiders, who have no half, are \**ʃele*.
 
-**Active–stative verbs.** The person who acts is a prefix, the same as the pronoun: \**ʃi-*, \**do-*, \**te-*, \**ʒa-*, \**ɲu-*. The person who undergoes, or is in a state, is a suffix: \**-ʃi*, \**-do*, \**-te*, \**-ʒa*, \**-ɲu*. So \**ʃi-ʃeta-ɲu* "I saw him (of the other half)", but \**ʒiʃa-ʃi* "I am cold", where nothing is done by the speaker. Completed aspect is \**-ka* after the root.
+**Active–stative verbs.** The person who acts is a prefix, the same as the pronoun: \**ʃi-*, \**do-*, \**te-*, \**ʒa-*, \**ɲu-*. The person who undergoes, or is in a state, is a suffix: \**-ʃi*, \**-do*, \**-te*, \**-ʒa*, \**-ɲu*. So \**ʃi-ʃeta-ɲu* "I see him (of the other half)", but \**ʒiʃa-ʃi* "I am cold", where nothing is done by the speaker. Completed aspect is \**-ka* after the root.
 
 **Order.** Subject, verb, object, with prepositions. Possessors follow the noun.
 
@@ -125,4 +125,4 @@ The ancestor of the family was spoken 9,000 years ago or more in the glacier val
 ### In the daughters
 
 - **Branch 182.1** (about 9,800 speakers, in the lower, milder glacier valleys around 11°S 23°W, at about 2,150 m) now uses *tata* as the pronoun for any outsider, man or woman, in place of the old *ʃele*.
-- **Branch 182.2** (about 5,800, in higher valleys around 11°S 23°W, at about 2,900 m) kept the halves in full and added a fourth "we", for "we of the other half than you".
+- **Branch 182.2** (about 5,800, in higher valleys around 11°S 23°W, at about 2,900 m) kept the halves in full and added a third "we", for "we of the other half than you".

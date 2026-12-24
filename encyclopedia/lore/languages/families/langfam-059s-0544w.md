@@ -76,7 +76,7 @@ Saying \**-ŋu* of a person's death is the worst curse in the language, a wish t
 | \**doŕe* | fire | |
 | \**mabi* | sun | |
 | \**kuŕo* | the great moon | |
-| \**piŕi* | the small moon | |
+| \**wali* | the small moon | |
 | \**ŋema-* | melt | Always undoable |
 | \**tari-* | freeze | Always undoable |
 | \**sebi-* | break | |

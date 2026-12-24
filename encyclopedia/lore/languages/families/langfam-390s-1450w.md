@@ -77,7 +77,7 @@ The ancestor of every language in the family is known by reconstruction. The fam
 
 **Stress.** Stress falls on the second-to-last syllable, and moves when an ending is added: \**TU-lym* (hill), but \**tu-LY-medh* (hills). Vowels after the stress were short and weak, and the daughters have lost many of them.
 
-**Syllables.** A word may begin with a single consonant, with a stop or *f* followed by *r* or *l* (\**creth*, \**brethel*), or with *s* before a stop. A word may end in any consonant except *h*, the glides and the voiceless nasals, and in *r* or *l* plus a fricative (*-rth*, *-rdh*, *-lth*, *-lch*).
+**Syllables.** A word may begin with a single consonant, with a stop or *f* followed by *r* or *l* (\**creth*, \**brethel*), or with *s* before a stop. A word may end in any consonant except *h*, the glides and the voiceless nasals, and in *r* or *l* plus a fricative (*-rth*, *-rdh*, *-lth*, *-lch*) or *r* plus *n* (*-rn*).
 
 ### Initial mutation
 
@@ -332,7 +332,7 @@ The six colour terms include one for blue and green together, a common pattern o
 
 ## The branches
 
-Family 5 is about 3,550 years old, about the age of Semitic or of the Turkic languages. Its languages are plainly related: most basic words still match, the sound laws are regular, and every branch keeps some trace of the initial mutation. But the outlying branches left early, for climates the homeland never knew (tundra and ice in the far south, rainforest and savanna in the north), and there they lost tone of voice, stops, syllables and grammar in very different ways. Branch 5.1, which stayed at home, holds 99.7 % of the speakers.
+Family 5 is about 3,550 years old, about the age of the Indo-Aryan languages. Its languages are plainly related: most basic words still match, the sound laws are regular, and every branch keeps some trace of the initial mutation. But the outlying branches left early, for climates the homeland never knew (tundra and ice in the far south, rainforest and savanna in the north), and there they changed their stress, stops, syllables and grammar in very different ways. Branch 5.1, which stayed at home, holds 99.7 % of the speakers.
 
 **Subgrouping.** The seven small branches fall into three groups, by geography and by changes they share. The four cold branches share stress on the first syllable, the loss of a middle vowel in long words, and their words for snow and ice built from \**rethyn* (frost). Branches 5.5 and 5.7, in the northern savanna, share loans from Family 2 and the tones described below. Branch 5.3 went north by sea along the coast and has no close relative.
 
@@ -391,7 +391,7 @@ Only 5.1 is a major branch, but the table also gives sketch forms for three smal
 |---|---|---|---|---|
 | \**p t c* | *p t c* | *p t c*; *hp ht hc* after a vowel | *b d g* | *p t c*; *q* by *a o u* |
 | \**c* before *e i* | *č* | *c* | *g* | *c* |
-| \**th, dh, ch* | *th, dh, ch* | *th, dh* (*th* at the end), *ch* | *s, z, h* | *th, dh, qh* |
+| \**th, dh, ch* | *th, dh, ch* | *th, dh* (*th* at the end), *ch* | *s, z, h* | *th, dh, ch*; *qh* by *a o u* |
 | \**s-* at the start | *s* | *s* | *s* | *h* |
 | \**y* | *ü* (stressed), *i* | *u* | *u* | *y* (first syllable), *e* |
 | stressed \**e o a* in an open syllable | *ey ou â* | *e o a* | *e o a* | *e o a* |

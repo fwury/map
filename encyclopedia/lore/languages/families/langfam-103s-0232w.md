@@ -80,7 +80,7 @@ The language has no known relatives. Its ancestor, which scholars call Pre-169, 
 | \**niʎaa* | we (with our dead) | |
 | \**ʎaa* | the dead of one's line | Thought to live in the ice fields |
 | \**ʔuma* | person | |
-| \**kari* | man | |
+| \**nuki* | man | |
 | \**wiʎu* | woman | |
 | \**tsitsa* | child | |
 | \**nuuna* | mother | |

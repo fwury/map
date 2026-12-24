@@ -47,7 +47,7 @@ This language has no known relatives, and it is now entirely surrounded by the f
 
 **Tones.** Three, written with a silent final letter, as in some Earth orthographies for tone languages: no letter for a level mid tone, *-h* for a low breathy tone, and *-q* for a high, creaky tone that ends in a catch of the throat: \**lum* "be a tree", \**lumh* "be wet", \**lumq* "be heavy". Scholars think the tones grew from lost final consonants, *-h* from old fricatives and *-q* from an old glottal stop, which the oldest dialect still pronounces.
 
-**Syllables.** Every word is one syllable: a consonant, a vowel, and optionally *m, n* or *ŋ*, plus the tone letter.
+**Syllables.** Every word is one syllable: a consonant, a vowel, and optionally *m, n, ŋ, r* or *w*, plus the tone letter.
 
 ### Grammar
 

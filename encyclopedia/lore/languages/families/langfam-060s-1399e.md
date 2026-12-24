@@ -95,7 +95,7 @@ The noun slot takes the object, or the place, of the action: \**na-ghomo-tun-khu
 | \**oyo* | mother | |
 | \**tegha* | father | |
 | \**sogho* | ghost | |
-| \**kapu* | head | |
+| \**ngila* | head | |
 | \**liye* | eye | |
 | \**ghaya* | hand | |
 | \**pela* | foot | |
@@ -109,7 +109,7 @@ The noun slot takes the object, or the place, of the action: \**na-ghomo-tun-khu
 | \**ilan* | sun; day | |
 | \**yomo* | night | |
 | \**wela* | the great moon; a month | |
-| \**ngingi* | the small moon | |
+| \**soye* | the small moon | |
 | \**ito* | fire | |
 | \**khama* | garden | |
 | \**ghomo* | pig | |

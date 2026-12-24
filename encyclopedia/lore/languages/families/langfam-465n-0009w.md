@@ -45,7 +45,7 @@ Family 170 is an isolate: one language, spoken on a forested island at 47°N 1°
 
 **Nouns** have fused endings for case and number: subject unmarked, object \**-n*, possessor \**-s*. Accent 2 marks the plural; some nouns also change their vowel (\**tolv* "bridge", \**tœ́lv* "bridges").
 
-**Verbs** take fused endings for person and tense. The finite verb must stand second in the clause, whatever comes first: \**Mœrn sævo vi orkn* (tomorrow sow we barley) "Tomorrow we sow barley".
+**Verbs** take fused endings for person and tense. The finite verb must stand second in the clause, whatever comes first: \**Kœstr sævo ro orkn* (tomorrow sow we barley) "Tomorrow we sow barley".
 
 **House possession.** Things are owned in two ways:
 - **by a person**, with suffixes \**-ve* my, \**-te* your, \**-se* his or her: tools, clothes, animals, food;
@@ -57,8 +57,8 @@ Family 170 is an isolate: one language, spoken on a forested island at 47°N 1°
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Mœrn sævo vi orkn ab hœls skýlo.* | tomorrow sow-1PL we barley-OBJ in house.our-POSS field.PL | Tomorrow we sow barley in our house's fields. |
-| \**Lyka gár kaldesen um hœls dǿd.* | Lyka give.PST spade-her-OBJ to house.our-POSS dead.PL | Lyka gave her own spade to our house's dead (at her grave). |
+| \**Kœstr sævo ro orkn ab hœls skýlo.* | tomorrow sow-1PL we barley-OBJ in house.our-POSS field.PL | Tomorrow we sow barley in our house's fields. |
+| \**Lyka gár kaldesen um hœls gœ́rk.* | Lyka give.PST spade-her-OBJ to house.our-POSS dead.PL | Lyka gave her own spade to our house's dead (at her grave). |
 
 ### Speech and use
 
@@ -74,8 +74,8 @@ People are addressed by their name and their house: \**Lyka Rumatolvs*, "Lyka of
 | \**sœva* | married-in kin | |
 | \**tœvi* | father | |
 | \**nyma* | mother | |
-| \**bǿra* | sibling | Accent 2; \**bœra* "loaf" |
-| \**dǿd* | the dead of a house | Plural |
+| \**bœ́ra* | sibling | Accent 2; \**bœra* "loaf" |
+| \**gœ́rk* | the dead of a house | Plural |
 | \**skylo* | field | |
 | \**ork* | barley | Loan |
 | \**pœsa* | bean | |
@@ -89,14 +89,14 @@ People are addressed by their name and their house: \**Lyka Rumatolvs*, "Lyka of
 | \**ra* | rain | |
 | \**hǽmi* | hearth | |
 | \**kœra* | sun | |
-| \**mæno* | the great moon | |
-| \**lile* | the small moon | |
+| \**hœska* | the great moon | |
+| \**tryso* | the small moon | |
 | \**sæv-* | sow | |
 | \**gær-* | give | \**gár* gave |
 | \**hip-* | know | |
 | \**lav-* | see | |
 | \**dæmb-* | build | |
-| \**mœrn* | tomorrow | |
+| \**kœstr* | tomorrow | |
 
 **Loans.** From the [[berkapkhe]] traders of [[langfam-448n-0251e|Family 11]]: \**ork* "barley" from \**ʔurq*, and \**syp* "goat" from \**ts'up*, with the ejectives and the glottal stop dropped.
 

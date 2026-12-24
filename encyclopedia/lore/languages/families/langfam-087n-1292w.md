@@ -52,7 +52,7 @@ The family is 9,000 years old or more and is spoken by [[nukhkhe]], who mature b
 
 ### Sounds
 
-**Consonants.** Twenty-one, with a **retroflex** series, made with the tongue tip curled back, written *tr dr nr sr*. Each is one sound, not a *t* plus an *r*.
+**Consonants.** Nineteen, with a **retroflex** series, made with the tongue tip curled back, written *tr dr nr sr*. Each is one sound, not a *t* plus an *r*.
 
 | | Labial | Alveolar | Retroflex | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Every noun has a class prefix, and the classes sort things by **how long they la
 
 | Class | Prefix | What it holds | Examples |
 |---|---|---|---|
-| Stone | \**ga-* | what does not rot: stone, bone, shell, tooth, rivers, hills, sun, moons and stars | \**ga-trok* stone; \**ga-ru* bone |
+| Stone | \**ga-* | what does not rot: stone, bone, shell, tooth, rivers, hills, sun, moons and stars | \**ga-nram* stone; \**ga-ru* bone |
 | Wood | \**nu-* | what lasts for years: trees, wood, rope, baskets, houses, and every living person and animal | \**nu-yera* woman; \**nu-bila* vine |
 | Flesh | \**ri-* | what rots in days: meat, fruit, leaves, fish, flowers, mushrooms, and a corpse | \**ri-nrapa* meat; \**ri-kulu* fruit |
 | Breath | \**hë-* | what is gone at once: words, songs, sounds, smells, smoke, dreams, names | \**hë-diru* song; \**hë-sumi* smoke |
@@ -118,7 +118,7 @@ Subject, verb, object. Possessive suffixes and adjectives follow the noun, and a
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Na-sopa-ka.* / \**Në-sopa-ka.* | 1.ACT-drop-DONE / 1.UND-drop-DONE | I jumped down. / I fell. |
-| \**Nu-yera nu-nu-kras-ka nu-bila.* | WOOD-woman WOOD.ACT-WOOD.UND-cut-DONE WOOD-vine | The woman cut the vine. |
+| \**Nu-yera nu-nu-tras-ka nu-bila.* | WOOD-woman WOOD.ACT-WOOD.UND-cut-DONE WOOD-vine | The woman cut the vine. |
 | \**Ri-nrapa ri-dosë-ka.* | FLESH-meat FLESH.UND-rot-DONE | The meat has rotted. |
 | \**Ri-apë-na ri-tom-ka.* | FLESH-father-1SG FLESH.UND-die-DONE | My father has died. |
 | \**Hë-diru-ti hë-sëm-ka.* | BREATH-song-2SG BREATH.UND-vanish-DONE | Your song is over. (Also said kindly to someone who talks too long.) |
@@ -128,7 +128,7 @@ Subject, verb, object. Possessive suffixes and adjectives follow the noun, and a
 - **"Still wood?"** The usual greeting, \**Nu-ë?*, asks whether the other is still in the wood class, that is, alive and well. The answer is \**Nu!* Among the old, who may be forty, it is a standing joke.
 - **The dead pass through the classes quickly.** Mourning lasts as long as the flesh class does, a few days. After that the dead are breath, their names are said freely for a while, and then they are not said at all, because, in the speakers' view, nothing is left to name.
 - **Food talk.** Since most food is in the flesh class, offering it is urgent: a host says \**ri-kulu ri-dosë-ëm*, "the fruit is about to rot", which means "eat now", and refusing it is a waste no one forgives.
-- **Words are breath.** A promise is in the breath class and lasts no longer than its sound; serious agreements are made "in stone" by placing a pebble, \**ga-trok*, between the two parties. Speakers of the daughters still say "put a stone on it".
+- **Words are breath.** A promise is in the breath class and lasts no longer than its sound; serious agreements are made "in stone" by placing a pebble, \**ga-nram*, between the two parties. Speakers of the daughters still say "put a stone on it".
 - **Plain speaking.** Like other Nukhkhē, the speakers had no priests and little ceremony. Requests are direct and are softened only by the intended aspect: \**ti-ko-ëm?* "you mean to take (it)?"
 
 ### Vocabulary
@@ -153,8 +153,8 @@ Nouns are given with the class prefix they usually take.
 | \**ri-ëra* | leg, foot | One word for both |
 | \**ga-ru* | bone | \**ri-ru* marrow |
 | \**ri-wela* | blood | |
-| \**hë-asu* | breath | |
-| \**ga-trok* | stone | |
+| \**hë-ëmë* | breath | |
+| \**ga-nram* | stone | |
 | \**ga-dirë* | river | |
 | \**ga-wolu* | hill | |
 | \**hë-uli* | rain | Breath class: it falls and is gone |
@@ -180,17 +180,17 @@ Nouns are given with the class prefix they usually take.
 | \**ri-ako* | fire | Flesh class: it eats and dies |
 | \**ga-yasë* | sun | |
 | \**ga-tolë* | the great moon; a month | |
-| \**ga-kiki* | the small moon | |
+| \**ga-tupi* | the small moon | |
 | \**ga-nrei* | star | |
 | \**hë-diru* | song | |
-| \**hë-nimë* | name | |
+| \**hë-sadë* | name | |
 | \**hë-tuna* | dream | |
 | \**hë-badë* | word | |
 | \**ga-drë* | dark, black | |
 | \**ri-pelu* | light, pale | |
 | \**ri-ura* | red, ripe | |
 | \**nu-dolë* | green, alive | Three colour terms |
-| \**trusë* | go | |
+| \**hika* | go | |
 | \**hama* | come | |
 | \**sita* | see | |
 | \**nrëmo* | hear | |
@@ -200,7 +200,7 @@ Nouns are given with the class prefix they usually take.
 | \**nima* | drink | |
 | \**ilo* | give | |
 | \**ko* | take | |
-| \**kras* | cut | |
+| \**tras* | cut | |
 | \**sopa* | drop, fall | |
 | \**dosë* | rot | |
 | \**sëm* | vanish | |
@@ -210,7 +210,7 @@ Nouns are given with the class prefix they usually take.
 | \**yuri* | climb | |
 | \**ga-ika* | one | Numbers are in the stone class |
 | \**ga-lepa* | two | |
-| \**ga-trimi* | three | (?) |
+| \**ga-nremi* | three | (?) |
 
 **Loans.** No loans can be traced in the proto-language. The daughters took farming words from [[langfam-084n-0920w|Family 8]], dropping its tones: \**ŋə³bi¹* (yam) became *ŋëbi*, in the flesh class, and in Branch 71.4 \**se²ŋe¹* (grain beer) became *hë-seŋe*, in the breath class, "because it is soon drunk".
 

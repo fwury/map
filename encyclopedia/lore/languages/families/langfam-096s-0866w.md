@@ -71,7 +71,7 @@ The ancestor of the family is known only by reconstruction, and thinly. The fami
 - \**saṇṇa* (mist): three morae, with the long *ṇṇ*;
 - \**saaṇa* (echo): three morae, with the long *aa*.
 
-Every word has at least two morae. Syllables are CV or CVV, and a geminate closes the syllable before it. There are no other clusters. Words carry no stress; a statement ends with a slight fall.
+Every word has at least two morae. Syllables are CV or CVV (only \**ii* "this" begins with a vowel), and a geminate closes the syllable before it. There are no other clusters. Words carry no stress; a statement ends with a slight fall.
 
 ### Nouns
 
@@ -153,7 +153,7 @@ Scholars trace it to an older, ordinary subject–object–verb language through
 | \**Wuu ñii-ṇi meela-ri-wu.* | 2SG 1SG-ERG see-PST-2SG | I saw you. |
 | \**Ḷuu baaḷe ṇuura-ḍu ʔaa-ṭa.* | DEM.BEYOND spouse valley-LOC be-3SG | My spouse is (away) in the valley. |
 | \**Ḍaa ŋuuḷi-ḍu ṭippa ʔaa-ri-ṭa.* | DEM.GONE moon-LOC rain be-PST-3SG | Last month there was rain. |
-| \**Cee ṭippa ṇee-ṣo-ṭa.* | DEM.NOT.YET rain come-FUT-3SG | The coming rain will reach us. |
+| \**Cee ṭippa ṇee-ṣo-ṭa.* | DEM.NOT.YET rain come-FUT-3SG | The expected rain will come. |
 
 ### Speech and use
 
@@ -364,7 +364,7 @@ Branch 35.1 stayed in the mist of the homeland. It keeps the fronting length, al
 | \**Ḷuu baaḷe ṇuura-du ʔaa-ta.* | DEM.BEYOND spouse valley-LOC be-3SG | My spouse is (away) in the valley. |
 
 **New words.**
-- **Daub walls.** From the hill farmers of [[langfam-078s-0783w|Family 26]] (branch 26.1) 35.1 learned to build walls of clay and sticks, and took the word: \**tsaabu* from 26.1 *tsab*. It was given a long vowel, since every 35.1 word must have at least two morae.
+- **Daub walls.** From the hill farmers of [[langfam-078s-0783w|Family 26]] (branch 26.1) 35.1 learned to build walls of clay and sticks, and took the word: \**tsaabu* from 26.1 *tsab*. It was given a final vowel, since no 35.1 word ends in a consonant, and a long first vowel to match the length of the closed syllable it replaced.
 - **Trapping.** Old words took new jobs: \**koḷa* (snare) is now any trap, and \**kata* (cord) the trigger line of a deadfall. A good trapping ground is \**shie maade*, "the deer not yet", a place where deer are expected.
 - **Gardens.** \**puoṇa* (tuber) now covers the root crops grown in clearings below the mist, which 35.1 speakers learned to plant in its later centuries.
 

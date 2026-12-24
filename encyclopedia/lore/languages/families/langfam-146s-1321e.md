@@ -87,7 +87,7 @@ Speech keeps the rhythm of the Hittup trot, a two-beat gait. A heavy syllable (o
 
 Roots never change. Affixes do. Their vowels are short or long as the metre needs, and three rules repair the rest:
 - **Stretching.** Where a foot needs a heavy syllable and an affix gives a light one, the affix vowel is lengthened.
-- **The beat vowel.** Where two heavy syllables meet, a short \**a* is put between them: \**yool* (road) + \**raag* (say) gives \**yoola raag-*.
+- **The beat vowel.** Where two heavy syllables meet, a short \**a* is put between them (fixed compounds such as \**belgaam* take it only in a line): \**yool* (road) + \**raag* (say) gives \**yoola raag-*.
 - **The lift and the hoof vowel.** A phrase may begin with one extra light syllable, the "lift", before the first foot. It must end on a light syllable, so a phrase that ends on a heavy one takes a final \**-a*: \**raag* on its own is said \**raaga*.
 
 So the same prefix has two shapes. The first-person prefix is \**gaa-* in \**gaa-bu-luug-de* (I drove the beasts: *GAA-bu-LUUG-de*), but \**ga-* in \**ga-muuru-luug-de* (I drove the cattle), where it is the lift.
@@ -317,7 +317,7 @@ The vocabulary is that of grazers and herders on open ground. There are many wor
 | \**hmuuli* | mouse-dun | grey, blue, green: the sky, distant hills, grass in the rains |
 | \**ngeeri* | roan | anything dappled, speckled or mixed |
 
-**Directions.** The Hittup use fixed directions from the sun's path, never left and right: \**ghaalheeg* (east, "sun comes"), \**ghaalghuun* (west, "sun dies"), \**ghaalyool* (north, "sun's road"), and \**hmaaru* (south, "shadow"). At the homeland the noon sun stands on the northern side most of the year, but in high summer it crosses to the south for about two months. The Hittup call that season "the sun turns back" (\**ghaal gwiir*), but they do not change their directions for it.
+**Directions.** The Hittup use fixed directions from the sun's path, never left and right: \**ghaalheeg* (east, "sun comes"), \**ghaalghuun* (west, "sun dies"), \**ghaalyool* (north, "sun's road"), and \**hmaaru* (south, "shadow"). At the homeland the noon sun stands on the northern side most of the year, but in high summer it crosses to the south for nearly four months. The Hittup call that season "the sun turns back" (\**ghaal gwiir*), but they do not change their directions for it.
 
 **Loans from the farmers of Family 12.** The Hittup graze and also eat grain in large amounts, and the grain they ate came from the farmers of Family 12. They heard that family's high and falling tones as long vowels and dropped its retroflex sounds:
 - \**boon* (grain) from Family 12 \**bə́ṇ*;
@@ -422,7 +422,7 @@ The branch never left the homeland. It kept the full metre and the relay evident
 
 **Grammar.**
 - **Tone does not count in the metre.** Only length does, so the feet are as they were. A courier line is still four feet, and a tone mistake does not break it.
-- **A benefactive suffix.** Grazing on a farmer's stubble is done for the farmer as much as for the herd: the dung feeds next year's field. The old postposition \**-ma* (to, for) moved into the verb, after the root, to mean "for someone": *Ga-bu-nyuum-ma-de* (1SG-BEAST-graze-BEN-PFV), "I grazed the beasts for (the farmer)".
+- **A benefactive suffix.** Grazing on a farmer's stubble is done for the farmer as much as for the herd: the dung feeds next year's field. The old postposition \**-ma* (to, for) moved into the verb, after the root, to mean "for someone": *Gaa-bu-nyuuma-maa-de* (1SG-BEAST-graze-BEN-PFV), "I grazed the beasts for (the farmer)".
 - **Fields can be incorporated.** The old loan *diibo* (tilled field) takes the incorporated slot like a herd or a road: *Ga-diibo-nyuum-de*, "I field-grazed", that is, "I grazed stubble".
 - **The relay evidential is unchanged**, up to *-wuon-dè* (by four relays, from \**-gwoon-dhe*): *Wir-bu-luug-de-bel-dè*, "they drove the beasts (so the message says, at the second relay)".
 
@@ -475,8 +475,8 @@ The branch never left the homeland. It kept the full metre and the relay evident
 The voiceless nasals *hm* and *hn* stay, and 23.2 hears Family 4's *lh* as *hl*, a voiceless *l* that fits beside them, and its *sh* as *s*. The loans 4.2 took from 23.2, *ngura*, *mul* and *dere* (from \**ngoora*, \**hmool*, \**dheero*, Southern \**dheere*), are older than change 1 and 2.
 
 **Grammar.**
-- **Speaker and hearer share a rank.** In Family 4 all speaking people are one rank. Bilingual 23.2 speakers came to treat speaker and hearer the same way, and the old Hittup modesty is gone: "I saw you" and "you saw me" are both direct, with the doer's prefix first: *Gaa-ye-wiir-de* (I saw you), *Yee-ga-wiir-de* (you saw me).
-- **A trace evidential.** From 4.2 came the ending *-ihla*, "known from tracks or signs", from 4.2 *-ilh'*. It sits beside the relay endings: *Bu-ði-gwi-baag-de-ihla* (BEAST-WILD-INV-gore-PFV-TRACE), "wild beasts have savaged the herd (by the tracks)". In return 4.2 took the relay count from 23.2.
+- **Speaker and hearer share a rank.** In Family 4 all speaking people are one rank. Bilingual 23.2 speakers came to treat speaker and hearer the same way, and the old Hittup modesty is gone: "I saw you" and "you saw me" are both direct, with the doer's prefix first: *Gaa-ye-wiir-de* (I saw you), *Yii-ga-wiir-de* (you saw me).
+- **A trace evidential.** From 4.2 came the ending *-ihla*, "known from tracks or signs", from 4.2 *-ilh'*. It sits beside the relay endings: *Bu-ðai-gwi-baag-de-ihla* (BEAST-WILD-INV-gore-PFV-TRACE), "wild beasts have savaged the herd (by the tracks)". In return 4.2 took the relay count from 23.2.
 - **Courier lines of six feet.** In deep cold a courier runs at a slower, longer stride and says one line on each long breath. A 23.2 line is six feet, not four, and the frame says *huume* (breaths) for each.
 
 **New words.** From 4.2: *hlugda* (summer pasture, and now the everyday word for grass, from 4.2 *lhukt*), *gwahla* (open winter steppe, from *qhwalh*), *siira* (hoarfrost, from *ts'ir*). Native coinages for the cold: *giiba-laume* "white dust", snow; *niim-yuul* "water-road", an irrigation channel, as the southern Hittup took to watering hay meadows.

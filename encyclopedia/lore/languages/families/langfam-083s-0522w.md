@@ -48,7 +48,7 @@ The ancestor of the family was spoken 9,000 years ago or more by foragers of the
 
 ### Sounds
 
-About 22 consonants, many written with two letters: *ch* /tʃ/, *sh* /ʃ/, *zh* /ʒ/, *th* /θ/ (as in "thin"), *kh* /x/ (as in "loch") and *gh*, its voiced partner. The others are *p, t, k, b, d, g, s, z, m, n, ng, l, r, w, y*. There are four vowels, *a, i, o, u*. Syllables are CV or CVC, and stress falls on the first.
+About 22 consonants, many written with two letters: *ch* /tʃ/, *sh* /ʃ/, *zh* /ʒ/, *th* /θ/ (as in "thin"), *kh* /x/ (as in "loch") and *gh*, its voiced partner. The others are *p, t, k, b, d, g, s, z, m, n, ng, l, r, w, y*. There are four vowels, *a, i, o, u*. Syllables are (C)V or (C)VC, and stress falls on the first.
 
 ### Grammar
 
@@ -100,7 +100,7 @@ The rope forms come from \**kho* "rope". They mean that the speaker's life hangs
 | \**yoru* | fire | |
 | \**sumi* | sun | |
 | \**lothu* | the great moon; a month | |
-| \**kiki* | the small moon | |
+| \**yoli* | the small moon | |
 | \**khaba* | hand | |
 | \**ashu* | foot | |
 | \**thaki-* | cross | |

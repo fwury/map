@@ -80,7 +80,7 @@ The palm register is also the language of closeness on land. Lovers, a mother an
 | \**pòli* | palm of the hand | |
 | \**hèna* | forearm | |
 | \**ha* | breath | |
-| \**kⁿora* | coral | |
+| \**kⁿime* | coral | |
 | \**pⁿeka* | tower, coral house | |
 | \**nòòri* | lagoon | |
 | \**ruutⁿa* | cavern | |

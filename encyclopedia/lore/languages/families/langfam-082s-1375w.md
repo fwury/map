@@ -445,7 +445,7 @@ Rule 1 made several pairs of words sound alike. "Forest" (\**viri*) fell togethe
 | Proto-38.2 | Gloss | Translation |
 |---|---|---|
 | *Bi baga bi-fa-dari ma roda.* | SUBJ child COMPL-3-see OBJ shark | The child saw the shark. |
-| *Lo-ge-do-labe ra-ge.* | FUT-1-MOONRISE-sail PL-1 | We will sail east (inland, upriver). |
+| *Bi ra-ge lo-ge-do-labe.* | SUBJ PL-1 FUT-1-MOONRISE-sail | We will sail east (inland, upriver). |
 
 **New words.**
 - From Family 2, in the shapes of its southern branches (cited here from Proto-2.4), with a final *t* heard as *d* and given a vowel, as 38.2 has no voiceless stops: *nama* (grain), from *nama*; *gabada* (field), from *gaba-t*; *dene* (beans), from *dɛnɛ-l*; *safoda* (granary), from *safu-t*; *yeme* (hoe), from *jɛme-t*. The proto's older loans from Family 2, *goda* (yam) and *gogo* (chicken), are kept.

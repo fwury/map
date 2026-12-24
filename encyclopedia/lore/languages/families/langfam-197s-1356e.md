@@ -60,13 +60,13 @@ The ancestor of the family was spoken 9,000 years ago or more on the high grassl
 
 **Vowels.** Five: *a, e, i, o, u*.
 
-**Tones.** Three level tones on every syllable: high, written with an acute (*á*), mid, unmarked (*a*), and low, written with a dot below (*ạ*), as in Vietnamese: \**kúti* "hut", \**kuti* "fur", \**kụti* "thaw". Tone does most of the work in telling words apart, and the hummed register (below) depends on it. The Dalkhē, whose own languages are tonal, are thought to have reinforced the tones, but the shared system is old and its source unknown.
+**Tones.** Three level tones on every syllable: high, written with an acute (*á*), mid, unmarked (*a*), and low, written with a dot below (*ạ*), as in Vietnamese: \**kúti* "hut", \**kuti* "fur", \**kụti* "thaw". Tone does most of the work in telling words apart, and the hummed register (below) depends on it. The Dalkhē of Family 47, whose own language is tonal, are thought to have reinforced the tones, but the shared system is old and its source unknown.
 
 **Syllables.** CV or CVN (N a nasal); only suffixes may begin with a vowel. Stress is weak; every syllable is evenly timed.
 
 ### Grammar
 
-**Order.** Subject, verb, object, as in the Dalkhē languages next door. Prepositions come before the noun: \**kạ* "in, at", \**tó* "to", \**mụ* "from", \**pé* "with".
+**Order.** Subject, verb, object, as in the Dalkhē language of Family 47 next door. Prepositions come before the noun: \**kạ* "in, at", \**tó* "to", \**mụ* "from", \**pé* "with".
 
 **Nouns** take a plural suffix \**-lụ* and no case: \**námu* "grazer", \**námu-lụ* "grazers".
 
@@ -97,7 +97,7 @@ Because tone carries so much of the meaning, a short hummed sentence in a known 
 ### Speech and use
 
 - **Hum first.** Outdoors, the hum was the polite register: opening the face-wrap to speak aloud to someone was a sign of urgency or anger. Indoors, by the fire, the face was uncovered and full speech used.
-- **Hummed names.** Every person had a name whose tones were unique in the band, so that it could be hummed and recognised. Two people with the same melody had to change one name.
+- **Hummed names.** A name was too much for the hum, and a person was called by a fixed hummed phrase, such as "the one behind" or "the tall one". Two people with the same melody had to change one name.
 - **With the Dalkhē.** Trade with the Dalkhē was carried on in a few dozen words of each language, the humans whistling clumsily and the Dalkhē humming. The two sides joked about each other's attempts, and the jokes became fixed phrases.
 
 ### Vocabulary
@@ -111,7 +111,7 @@ Because tone carries so much of the meaning, a short hummed sentence in a known 
 | \**háta* | father | |
 | \**yụnu* | mother | |
 | \**kómo* | head | |
-| \**sịli* | eye | |
+| \**wíŋa* | eye | |
 | \**nụma* | nose; breath | |
 | \**tólo* | hand | |
 | \**fẹna* | foot | |
@@ -134,7 +134,7 @@ Because tone carries so much of the meaning, a short hummed sentence in a known 
 | \**sụŋo* | smoke | |
 | \**hémi* | sun; day | |
 | \**lụne* | the great moon; a month | |
-| \**tịti* | the small moon | |
+| \**wífu* | the small moon | |
 | \**wịlo* | star | |
 | \**mạla* | night | |
 | \**fọ-* | go | |

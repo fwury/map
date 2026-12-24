@@ -83,7 +83,7 @@ The greeting on the shore asks what "gave itself" to the other person. The answe
 | \**-sal-* | go | |
 | \**-pkʷ-* | see | |
 
-**Loans.** From the coast farmers of [[langfam-417n-1296w|Family 24]]: \**məlis* "salt" from \**melec*, and \**kanəq* "blessing; thanks to an animal" from \**ganeq*, which has no voiced stops to keep.
+**Loans.** From the coast farmers of [[langfam-417n-1296w|Family 24]]: \**məlis* "salt" from \**melec*, and \**kanəq* "blessing; thanks to an animal" from \**ganeq*, with *k* for *g*, since the language has no voiced stops.
 
 ### Today
 

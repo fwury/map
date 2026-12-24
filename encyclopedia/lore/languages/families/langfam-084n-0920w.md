@@ -64,7 +64,7 @@ Small families surviving inside its range: Family 71 (Nukhkhē 6) (1.2 million),
 
 ## The proto-language
 
-The ancestor of every language in the family is known only by reconstruction. The family is old and its 22 branches are scattered across almost 60° of latitude, so the daughters differ widely. Scholars rebuild the proto-language mainly from the branches that stayed in the rainforest near the homeland, which kept the three tones and the full set of demonstratives. Reconstructed forms are marked with an asterisk.
+The ancestor of every language in the family is known only by reconstruction. The family is old and its 22 branches are scattered across more than 90° of latitude, so the daughters differ widely. Scholars rebuild the proto-language mainly from the branches that stayed in the rainforest near the homeland, which kept the three tones and the full set of demonstratives. Reconstructed forms are marked with an asterisk.
 
 | | |
 |---|---|
@@ -95,7 +95,7 @@ The ancestor of every language in the family is known only by reconstruction. Th
 - \**wo¹* "that (seen, far)", \**wo³* "pass, go beyond";
 - \**fu¹* "that (smelled)", \**fu³* "smell".
 
-**Syllables.** Every syllable is a consonant plus a vowel (CV); there are no clusters and no final consonants. Roots have one or two syllables, and most longer words are compounds.
+**Syllables.** Every syllable is a consonant plus a vowel (CV), except the bare pronoun \**e²*; there are no clusters and no final consonants. Roots have one or two syllables, and most longer words are compounds.
 
 **Sound-words.** The language had a large class of vivid sound-words (ideophones), which keep one tone throughout and are often doubled or tripled: \**gbu³gbu³* (the thud of heavy rain), \**si¹si¹si¹* (a hiss, a snake in the leaves), \**ɗe³ɗe³* (a flash of light through the canopy). Several ordinary words come from them: \**gbu³* "rain", \**si³si³* "the small moon", the one that flickers.
 
@@ -186,7 +186,7 @@ Subject, object, verb, then the particles. In a serial chain each object stands 
 - **Proverbs instead of plain words.** Refusals, warnings and complaints were made through proverbs. A speaker opens with \**gbo³ʔo¹ ɗa² kpo²* ("the old ones say") and leaves the listener to apply the saying. To say "your son-in-law is lazy" outright was an insult; to say "the yam does not dig itself" in his hearing was wisdom. Explaining a proverb to an older person was rude, since it implied they could not understand it.
 - **Speaking through a go-between.** Requests for marriage, debts and quarrels went through a go-between, who repeats the words with the logophoric pronoun: "your neighbour says that he (\**sɨ³*) wants his field back". The pronoun keeps the claim with the person who made it, so the go-between cannot be blamed for it. A go-between who switches to \**e²* is adding words of their own, and listeners notice.
 - **Politeness by sense.** Calling a person present by the seen demonstrative (\**ni³*, "this one I'm looking at") is blunt, like pointing. Elders, in-laws and guests are called by the heard demonstrative, \**gbe²*, even when they stand in plain view: "the one whose voice I hear". The smelled demonstrative used of a person is an insult.
-- **Greeting.** A person heard on a forest path before being seen is greeted with \**Ho³ gbe¹ ʔo²!*, "I hear you!" The answer is the speaker's own name, so the two can tell each other from spirits, which do not give names.
+- **Greeting.** A person heard on a forest path before being seen is greeted with \**Ŋə¹ ho³ gbe¹ ʔo²!*, "I hear you!" The answer is the speaker's own name, so the two can tell each other from spirits, which do not give names.
 - **The dead.** The dead are named once more at the burial and afterwards referred to as \**ʔa²*, "the known one", never by the demonstratives of sense. To say "I heard him" of a dead man is to claim he walks as a ghost.
 
 ### Vocabulary
@@ -472,9 +472,9 @@ Word order stays subject–object–verb, and alignment stays nominative. The lo
 | *Yéŋe kéde-ke námo se-ta-ni.* | woman knife-INS meat cut-PFV-WIT | The woman cut the meat with a knife (I saw it). |
 | *Páyo velé wo-o-bo.* | leopard path pass-IPFV-HEARD | A leopard is crossing the path (I can hear it, or I was told). |
 | *Xása víle-ba i-e-fi.* | fire forest-LOC be-IPFV-INFER | There is a fire in the forest (I can tell from the smoke). |
-| *Yéŋe su nólo-ba lu-ka po-ta-nu.* | woman LOG village-LOC go-FUT say-PFV-WIT | The woman said that she herself would go to the village (I heard her say it). |
+| *Yéŋe su nólo-ba lu-ka po-ta-nu.* | woman LOG village-LOC go-FUT say-PFV-WIT | The woman said that she herself would go to the village (I was there and saw her say it). |
 
-**New words.** The dry forest and savanna were new land. From the Hirkhē herders of Family 16 came cattle and the seasons: *gézam* "cattle" (\**gëzam*), *sáres* "thorn fence" (\**ṣarëẓ*), and the pair *xábon* "wet season" and *báxon* "dry season" (\**xabon*, \**baxon*), which replaced the old "rain time" and "fire time". They brought a new sound, *z*. *xorél* "man" (\**xorel*) replaced the inherited word (see above). From the Hunkhē of Family 17 came a handful of abstract smell words, which suit the inferential ending: *ísa*, the smell of rain coming over dry ground (\**ĩsa*), and *túsi*, the dry smell of an abandoned place (\**tuŝi*). Native coinages include *víle fe* "open woodland" ("light forest") and *yobú velé* "irrigation ditch" ("water path").
+**New words.** The dry forest and savanna were new land. From the Hirkhē herders of Family 16 came cattle and the seasons: *gézam* "cattle" (\**gëzam*), *sáres* "thorn fence" (\**ṣarëẓ*), and the pair *xábon* "wet season" and *báxon* "dry season" (\**xabon*, \**baxon*), which replaced the old "rain time" and "fire time". They brought a new sound, *z*. *xorél* "man" (\**xorel*) replaced the inherited word (see above). From the Hunkhē of Family 17 came a handful of abstract smell words, which suit the inferential ending: *ísa*, the smell of rain coming over dry ground (\**ĩsa*), and *túsi*, the dry smell of an abandoned place (\**tuŝi*). Native coinages include *fe víle* "open woodland" ("light forest") and *yobú velé* "irrigation ditch" ("water path").
 
 **Speech and use.**
 - **Evidentials as etiquette.** Saying *-ni* (I saw it) of another person's private affairs is an accusation, and courts make witnesses use it. In polite talk about neighbours, speakers choose *-be* (I was told), which passes the claim on without owning it, as the proto go-between did with the logophoric pronoun.
@@ -629,7 +629,7 @@ Word order stays subject–object–verb, serial verbs are still used (*ko* "tak
 | *Yéŋ ní ŋam ní sé ʔo.* | woman SEEN meat SEEN cut IPFV | The woman is cutting the meat. |
 | *Yéŋ ní-wa kés ní ko ŋam ní sé tə.* | woman SEEN-ERG knife SEEN take meat SEEN cut PFV | The woman cut the meat with a knife. |
 | *Káy ge vlé ní wó ʔo.* | leopard HEARD path SEEN pass IPFV | A leopard is crossing the path. |
-| *Ram ʔa ŋə ge tə mu.* | ghost KNOWN 1SG hear PFV NEG | I did not hear the ghost. (said to deny that a dead man walks) |
+| *Ŋə-wa ram ʔa ge tə mu.* | 1SG-ERG ghost KNOWN hear PFV NEG | I did not hear the ghost. (said to deny that a dead man walks) |
 
 **New words.** The proto had no words for snow, frost or long winters. 8.3 built them from old roots: *fé gú* "snow" ("white rain", \**fe³ gbu³*), *kəʔú yow* "ice" ("stone water"), *fé gú ʔal* "winter" ("snow time"), and *kés teŋ* "pine, fir" ("knife tree", for its needles). From the herders of [[langfam-604s-0704w|Family 29]] to the south it borrowed *sér* "frost" (\**sere*) and *túr* "sheep" (\**turu*). The wet season of the proto lost its meaning, and *gú ʔal* ("rain time") now means the muddy thaw of spring.
 
@@ -703,7 +703,7 @@ The sense-words mostly faded. The smelled one became the mirative ending, a step
 
 | 8.4 | Gloss | Translation |
 |---|---|---|
-| *E-xo-sē-θe yēŋo a xēde namo.* | 3SG-INS-cut-PFV woman DEF knife meat | The woman cut the meat with a knife. |
+| *E-xo-sē-θe yēŋo a xēde namo a.* | 3SG-INS-cut-PFV woman DEF knife meat DEF | The woman cut the meat with a knife. |
 | *E-nā-θe-fu siŋe a.* | 3SG-bite-PFV-MIR snake DEF | So the snake did bite after all! |
 | *E-kʷo-θe yēŋo a sī-ba-lī-xā nolo.* | 3SG-say-PFV woman DEF LOG-LOC-go-FUT village | The woman said that she herself would go to the village. |
 
@@ -776,7 +776,7 @@ Family 8 lent farm and village words to its neighbours, and its sounds and sente
 | [[langfam-022n-1267w|Family 19]], Proto-19 | field, grain | Proto-8 \**gu³da¹*, \**ɓə¹lo²* | \**gdâ* (garden plot), \**blû* | By about 4,300 years ago, before 8.2 made *g* and *d* prenasal (see *Branch 8.2*) |
 | [[langfam-022n-1267w|Family 19]], 19.2 | words for salt, cloth and pots | 8.2 (forms not cited) | not cited | Long trade across the hills |
 | [[langfam-022s-0566w|Family 16]], 16.2 | grain beer, village, cleared field | 8.1 *séŋe*, *nólo*, *gúra* | *senge*, *nolo*, *gura* | After Proto-8.1 (about 3,600 years ago); *ng* for *ŋ* |
-| [[langfam-056n-0619w|Family 17]], 17.6 | grain beer, village, ghost | Proto-8 \**se²ŋe¹*, \**ŋo²lo²*, \**ɗa²mo¹*, unchanged in the homeland branches | *se²ŋe¹*, *ŋo²lo²*, *ta²no¹* | Taken with their tones; *n* for *m*, since Hunkhē has no lip sounds |
+| [[langfam-056n-0619w|Family 17]], 17.6 | grain beer, village, ghost | Proto-8 \**se²ŋe¹*, \**ŋo²lo²*, \**ɗa²mo¹*, unchanged in the homeland branches | *se²ŋe¹*, *ŋa²la²*, *ta²na¹* | Taken with their tones; *n* for *m* and *a* for *o*, since Hunkhē has no lip sounds and no rounded vowels |
 | [[langfam-078s-0783w|Family 26]], 26.2 | grain, field | 8.10 and its forebears, from \**ɓə¹lo²*, \**gu³da¹* | \**pəlo*, \**kúta* | High tone kept high, the others made low; implosives and voiced stops made plain |
 | [[langfam-078s-0783w|Family 26]], 26.2 | a vague "known" demonstrative | \**ʔa²* (that, known) | \**ʔa* | Took over the politeness incorporation had carried |
 | [[langfam-408s-0497w|Family 13]], 13.2 | pine | 8.3 *kés teŋ* "knife tree" | *kesten* | After Proto-8.3 (about 2,500 years ago) |

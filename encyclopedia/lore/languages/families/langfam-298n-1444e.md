@@ -162,7 +162,7 @@ The vocabulary is that of night hunters of a warm forest: roosts, hollows, ruins
 | \**ho-hurr* | forest | |
 | \**hu-ho* | roost, hollow | |
 | \**haa-c* | stone | |
-| \**ha-ho* | ruin | "Old stone"; many roosts are in ruins |
+| \**ha-ho* | ruin | Many roosts are in ruins |
 | \**wu-hu* | water | |
 | \**wurr* | rain | |
 | \**wuu-wuu* | the sea | |

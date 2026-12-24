@@ -43,7 +43,7 @@ Its expansion reached 597 regions; later expansions took back all but 10 of them
 
 ## The proto-language
 
-Family 128 is the language of a seafaring people who set out about 5,100 years ago from islands off the west coast of Bēsadō, around 16°S, and spread across thousands of kilometres of the southern ocean, from the tropics to the edge of the polar ice. Its seven branches are scattered: one on the coast of Family 53's great island, one on the cold coasts of south Bēsadō, three among the tundra herders of Selidō, and one tiny group near 70°S. The proto-language is reconstructed with fair confidence, helped by the route songs, which keep older forms than ordinary speech. Reconstructed forms carry an asterisk.
+Family 128 is the language of a seafaring people who set out about 5,100 years ago from islands off the west coast of Bēsadō, around 16°S, and spread across thousands of kilometres of the southern ocean, from the tropics to the edge of the polar ice. Its seven branches are scattered: one on the coast of Family 53's great island, one on the cold coasts of south Bēsadō, three among the tundra herders of Selidō, one tiny group near 70°S, and a last handful of speakers on the mainland coast. The proto-language is reconstructed with fair confidence, helped by the route songs, which keep older forms than ordinary speech. Reconstructed forms carry an asterisk.
 
 | | |
 |---|---|
@@ -69,7 +69,7 @@ The language is **isolating**: words do not change. Grammar is carried by order 
 - **Plural** is the particle \**ŋaï* before the noun, used only when number matters.
 - **Possession**: the possessor follows the thing, after \**ta*: \**taïme ta hakwa* "the navigator's canoe".
 - **Prepositions**: \**ve* (to), \**mo* (from), \**ha* (at, with).
-- **Pronouns**: \**au* (I), \**si* (you), \**ne* (he, she), \**aure* (we), \**sire* (you all), \**nere* (they). The forms with \**-re* are plurals.
+- **Pronouns**: \**aü* (I), \**si* (you), \**ne* (he, she), \**aüre* (we), \**sire* (you all), \**nere* (they). The forms with \**-re* are plurals.
 
 **Word order in speech** is subject–verb–object: \**Hakwa ke ŋikwa taïme* "the navigator sailed the canoe".
 

@@ -48,7 +48,7 @@ Family 171 is a relic of the older mosaic, 9,000 years old or more, still spoken
 
 ### Sounds
 
-Seventeen consonants: *p t k q*, *b d*, *s ħ ʕ h*, *m n*, *l r*, *w y*. The pharyngeals give the family its look: *ħ* is a hoarse *h* squeezed in the throat, *ʕ* its voiced partner, a sound like a gulp. *q* is a *k* made at the uvula. Five vowels, *a e i o u*, which are pulled back and lowered next to *ħ*, *ʕ* and *q*. Syllables are CV or CVC; stress falls on the first syllable.
+Sixteen consonants: *p t k q*, *b d*, *s ħ ʕ h*, *m n*, *l r*, *w y*. The pharyngeals give the family its look: *ħ* is a hoarse *h* squeezed in the throat, *ʕ* its voiced partner, a sound like a gulp. *q* is a *k* made at the uvula. Five vowels, *a e i o u*, which are pulled back and lowered next to *ħ*, *ʕ* and *q*. Syllables are CV or CVC; stress falls on the first syllable.
 
 ### Grammar
 
@@ -82,7 +82,7 @@ Pattern words are added after them: \**-tes* "with a blaze", \**-wiq* "with whit
 ### Speech and use
 
 - **Animals are not named like people.** Giving a herd animal a person's name is believed to give it a person's ghost, which will haunt the herd when it is slaughtered. Its coat is its name.
-- **Praise by coat.** Praising someone's herd is done by listing coats, never by counting animals, since a counted herd is believed to shrink. A guest who says "you have nine coats" pays the highest compliment.
+- **Praise by coat.** Praising someone's herd is done by listing coats, never by counting animals. A guest who says "you have nine coats" pays the highest compliment.
 - **The quiet seasons.** Like their Family 149 neighbours, the herders keep quiet in two seasons of the year and leave salt for the Gordër. In those seasons a soft speech without pharyngeals is used, said to be "kind to the ground".
 
 ### Vocabulary
@@ -105,7 +105,7 @@ Pattern words are added after them: \**-tes* "with a blaze", \**-wiq* "with whit
 | \**qaser* | stone |
 | \**ʕure* | sun |
 | \**Tiħa* | the great moon; a month |
-| \**Mili* | the small moon |
+| \**Kemu* | the small moon |
 | \**nase* | star |
 | \**kel* | fire |
 | \**pino* | run |

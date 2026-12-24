@@ -99,7 +99,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the cloud fores
 
 - **Children** of both sexes speak women's speech, since they learn from their mothers. Boys switch at initiation, and a boy's first sentence in men's speech, at the end of the ceremony, is his first act as a man.
 - **Quotation.** A speaker who quotes someone of the other sex uses that person's speech. Stories are told in both, and a good storyteller switches cleanly between them.
-- **Greeting.** Men greet each other with \**Rrë!*, women with \**Lë!*, and men and women with the full question \**Ku uni-k-më?* "Have you come?" (to a woman, \**Kë uni-k-më?*).
+- **Greeting.** Men greet each other with \**Rrë!*, women with \**Lë!*, and men and women with the full question \**Ku uni-k-më?* "Are you coming?" (to a woman, \**Kë uni-k-më?*).
 - **Sibling avoidance.** A brother and sister (\**tëka*) do not speak directly once grown; each passes messages through a sibling of their own sex.
 
 ### Vocabulary
@@ -117,7 +117,7 @@ The vocabulary is that of foragers in cool cloud forest. It has words for tree f
 | \**mirr* | sibling of one's own sex | Women's \**mil* |
 | \**tëka* | sibling of the other sex | |
 | \**hunë* | spouse | |
-| \**kopë* | head | |
+| \**mëpë* | head | |
 | \**tziki* | eye | Women's \**siki* |
 | \**lunë* | ear | |
 | \**ëpa* | mouth | |
@@ -136,7 +136,7 @@ The vocabulary is that of foragers in cool cloud forest. It has words for tree f
 | \**pëni* | tree fern | |
 | \**itzi* | sun | Women's \**isi* |
 | \**hamu* | the great moon; a month | |
-| \**tëtë* | the small moon | |
+| \**lutza* | the small moon | |
 | \**nëwë* | night | |
 | \**kurra* | deer | Women's \**kula* |
 | \**pëkë* | cavy | |
@@ -154,7 +154,7 @@ The vocabulary is that of foragers in cool cloud forest. It has words for tree f
 | \**tëmo-* | give | |
 | \**pëhu-* | die | |
 
-**Loans.** All loans are in the daughters. Branch 138.1 took *forrë* "field" from Proto-1.2 \**forð* of [[langfam-461n-0234e|Family 1]] (Family 1 \**pʰord*). The loan was fitted into both speeches at once: women say *folë*.
+**Loans.** All loans are in the daughters. Branch 138.1 took *porrë* "field" from Proto-1.2 \**forð* of [[langfam-461n-0234e|Family 1]] (Family 1 \**pʰord*). The loan was fitted into both speeches at once: women say *polë*.
 
 ### In the daughters
 

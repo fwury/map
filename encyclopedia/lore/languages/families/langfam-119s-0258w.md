@@ -105,10 +105,10 @@ The vocabulary is that of hunters on wet, high grassland under the ice. It has w
 | \**lleþ* | person | |
 | \**gaþ* | man | |
 | \**ðima* | woman | |
-| \**pell* | child | |
+| \**llern* | child | |
 | \**innu* | mother | |
 | \**ruþ* | father | |
-| \**siib* | sibling | |
+| \**goob* | sibling | |
 | \**berra* | spouse | |
 | \**ðaaþ* | face, front; the past | |
 | \**gub* | back; the future | |
@@ -118,7 +118,7 @@ The vocabulary is that of hunters on wet, high grassland under the ice. It has w
 | \**dess* | hand | |
 | \**rhiþ* | foot | |
 | \**ðurn* | heart | |
-| \**rhud* | blood | |
+| \**rhamm* | blood | |
 | \**anð* | breath, soul | |
 | \**ollo* | ice | |
 | \**sibbi* | snow | |
@@ -132,12 +132,12 @@ The vocabulary is that of hunters on wet, high grassland under the ice. It has w
 | \**tunn* | mountain | |
 | \**rhaas* | sun | |
 | \**ðeel* | the great moon; a month | |
-| \**ðiþi* | the small moon | |
+| \**boma* | the small moon | |
 | \**nob* | night | |
 | \**rhenn* | deer | |
 | \**wiþ* | wild woolly grazer | |
 | \**bikk* | cavy | |
-| \**tann* | fire | |
+| \**hess* | fire | |
 | \**bod* | house | |
 | \**duu* | what | |
 | \**þer-* | walk | |

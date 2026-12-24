@@ -57,9 +57,9 @@ Seventeen consonants, written with many digraphs: *p t k*, *b d g*, *th* (as in 
 | \**-tha* | I saw it |
 | \**-ri* | I was told |
 | \**-gale* | I work it out from traces |
-| \**-dhu* | I know it by an omen |
+| \**-dho* | I know it by an omen |
 
-The omen evidential \**-dhu* is the family's signature. Its signs are fixed: the call of the **night-bird**, the Mukpik, near a house; a bird crossing the path from the left; a fire that hisses with no wood wet; a sudden silence of the frogs. The dead are known to be dead by \**-dhu* long before any messenger arrives, and the future can be stated with it as fact: \**A-lhoka-dhu* "he will die, by the omen". Dreams do not count as omens; a dream is the sleeper's own business.
+The omen evidential \**-dho* is the family's signature. Its signs are fixed: the call of the **night-bird**, the Mukpik, near a house; a bird crossing the path from the left; a fire that hisses with no wood wet; a sudden silence of the frogs. The dead are known to be dead by \**-dho* long before any messenger arrives, and the future can be stated with it as fact: \**Ne-lhoka-dho* "he will die, by the omen". Dreams do not count as omens; a dream is the sleeper's own business.
 
 The belief probably comes from the [[mukpik]] themselves. They are drawn to the dying, and are seen near them more often than chance; the people of this coast, like most who know the Mukpik, read their calls as death announced.
 
@@ -67,12 +67,12 @@ The belief probably comes from the [[mukpik]] themselves. They are drawn to the 
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Bathi ne-lhoka-dhu.* | man 3.UNDERGO-die-OMEN | The man has died (I know by an omen). |
+| \**Bathi ne-lhoka-dho.* | man 3.UNDERGO-die-OMEN | The man has died (I know by an omen). |
 | \**Dhena a-gira-tha poli.* | woman 3.ACT-catch-SEEN crab | The woman caught a crab (I saw it). |
 
 ### Speech and use
 
-- **Silence at the call.** When the night-bird calls, all talk in the house stops until it has called three times or flown. Then someone says the omen aloud with \**-dhu*, naming no one: "someone will be sick". To name the person would bind the omen to them.
+- **Silence at the call.** When the night-bird calls, all talk in the house stops until it has called three times or flown. Then someone says the omen aloud with \**-dho*, naming no one: "someone will be sick". To name the person would bind the omen to them.
 - **Challenging an omen.** An omen claim can be disputed, but only with another omen: "the frogs sang after it". A bare denial is rude.
 - **Never to the face.** An omen is never told to the person it concerns, only to their kin.
 
@@ -99,7 +99,7 @@ The belief probably comes from the [[mukpik]] themselves. They are drawn to the 
 | \**mahi* | sun |
 | \**doni* | night |
 | \**Lhera* | the great moon; a month |
-| \**Tiri* | the small moon |
+| \**Bota* | the small moon |
 | \**gira* | catch |
 | \**loga* | walk |
 | \**lhoka* | die |
@@ -114,4 +114,4 @@ The belief probably comes from the [[mukpik]] themselves. They are drawn to the 
 ### In the daughters
 
 - **Branch 168.1** (about 21,000 speakers, around 27°N 145°E, wet coastal forest) keeps all four evidentials, and has added the call of a second bird, a nightjar, as a "good" omen.
-- **Branch 168.2** (about 3,800, around 28°N 146°E, drier forest with about 1,000 mm of rain) has merged \**-gale* into \**-dhu*: any knowledge not seen or told is "by a sign". Most of its speakers are now bilingual in a Family 3 language, and it is endangered.
+- **Branch 168.2** (about 3,800, around 28°N 146°E, drier forest with about 1,000 mm of rain) has merged \**-gale* into \**-dho*: any knowledge not seen or told is "by a sign". Most of its speakers are now bilingual in a Family 3 language, and it is endangered.

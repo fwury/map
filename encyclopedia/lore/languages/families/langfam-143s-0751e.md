@@ -62,7 +62,7 @@ The language has no known relatives. It is the last survivor of whatever family 
 
 **Ergativity.** The doer of a transitive act is introduced by the preposition \**ʻe*, "by"; everyone else is bare. So \**ʻA-mo-diʻa* "I slept" has the sleeper in the verb's prefix, but "I speared a fish" needs \**ʻe nu* "by me".
 
-**Word order** is verb, object, subject: \**ʻA-tɨŋa hebu ʻe gulo* "the man speared a fish", literally "speared fish by man". Other prepositions are \**ho* "at" and \**ki* "to". Possessors are prefixes on the noun: \**no-* (my), \**te-* (your), \**ka-* (his, her).
+**Word order** is verb, object, subject: \**ʻA-tɨŋa hebu ʻe suŋe* "the man speared a fish", literally "speared fish by man". Other prepositions are \**ho* "at" and \**ki* "to". Possessors are prefixes on the noun: \**no-* (my), \**te-* (your), \**ka-* (his, her).
 
 **Pronouns.** \**nu* (I), \**hi* (you), \**ʻo* (he, she); plurals add \**-wa*.
 
@@ -86,8 +86,8 @@ Pre-117 had no *r*, so it used *l*; its nasal vowels became a vowel and *ŋ*. Wh
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**ʻA-tɨŋa hebu ʻe gulo.* | PFV-spear fish by man | The man speared a fish. (On land.) |
-| \**ʻA-tɨŋa kuyo ʻe gulo.* | PFV-spear fish(SEA) by man | The man speared a fish. (Said in a canoe.) |
+| \**ʻA-tɨŋa hebu ʻe suŋe.* | PFV-spear fish by man | The man speared a fish. (On land.) |
+| \**ʻA-hama kuyo ʻe suŋe.* | PFV-spear(SEA) fish(SEA) by man | The man speared a fish. (Said in a canoe.) |
 | \**ʻA-fula maŋka kuyo ʻe nu.* | PFV-catch five fish(SEA) by 1SG | I caught five fish. |
 | \**ʻA-mo-diʻa ho bɨŋa.* | PFV-1SG-sleep at beach | I slept on the beach. |
 
@@ -107,7 +107,7 @@ The boundary moves with the tides of the small moon: at the spring tides, when t
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**doma* | person | |
-| \**gulo* | man | |
+| \**suŋe* | man | |
 | \**fene* | woman | |
 | \**kɨʻi* | child | |
 | \**ʻeŋe* | mother | |
@@ -116,7 +116,7 @@ The boundary moves with the tides of the small moon: at the spring tides, when t
 | \**pahe* | spouse | |
 | \**ʻɨmo* | the dead | Not said at sea |
 | \**wohɨ* | the sea spirit | Not said at sea |
-| \**kubu* | head | |
+| \**wobu* | head | |
 | \**dɨla* | eye | |
 | \**paʻo* | hand | |
 | \**sega* | blood | At sea \**fia* |

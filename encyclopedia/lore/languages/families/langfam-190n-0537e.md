@@ -77,7 +77,7 @@ Left, right, north and south do not exist. A pot is "on the sunwise side of the 
 | \**dela* | man |
 | \**sonə* | woman |
 | \**pipo* | child |
-| \**kəbu* | head |
+| \**wana* | head |
 | \**misə* | eye |
 | \**ⱱalo* | arm and hand |
 | \**kədi* | foot |

@@ -55,7 +55,7 @@ The ancestor of every language in the family is known by reconstruction. The fam
 
 ### Sounds
 
-**Consonants.** About 32. Every stop and affricate has a plain and an ejective form. An ejective is made with the throat closed, so that the sound comes out as a hard pop; it is written with an apostrophe. Ejectives spread across the northwest from the Berkapkhē, and this family has them in its oldest words.
+**Consonants.** About 32. Every voiceless stop and affricate except \**qw* has a plain and an ejective form. An ejective is made with the throat closed, so that the sound comes out as a hard pop; it is written with an apostrophe. Ejectives spread across the northwest from the Berkapkhē, and this family has them in its oldest words.
 
 | | Labial | Alveolar | Postalveolar | Velar | Labiovelar | Uvular | Glottal |
 |---|---|---|---|---|---|---|---|
@@ -317,7 +317,7 @@ The inherited vocabulary is that of rain-fed farmers in dry woodland near the se
 
 **Loans from the Lake Courts.** A few learned words came directly from the [[lamhankhe]], who lived among the family's speakers. Their long vowels were shortened: \**qelan* (land register, archive), from Lake Court *qêlan*, and \**arum* (a reign; an age), from *ârum*. The words \**jar*, \**sim*, \**dos* and \**tzuq-* are ultimately Lake Court words too, but their shapes show that they came through Retachiw.
 
-**Loans from the Berkapkhē.** \**q'axat* (a contract made with a Berkapkhē) is their \**q'axt'* "oath", with a vowel inserted because this family allows only one consonant at the end of a syllable.
+**Loans from the Berkapkhē.** \**q'ajat* (a contract made with a Berkapkhē) is their \**q'axt'* "oath" (their *x* is this family's *j*), with a vowel inserted because this family allows only one consonant at the end of a syllable.
 
 ### In the daughters
 
@@ -325,11 +325,11 @@ The inherited vocabulary is that of rain-fed farmers in dry woodland near the se
 - **Branch 7.2** (about 12 million, around 44°N 96°E) moved far east into dry scrub, where it met [[langfam-434n-1217e|Family 18]]. It lost the ergative and became fully accusative, and it took from Family 18 the habit of chaining clauses, with tense only on the last verb.
 - **Branch 7.3** (about 9 million, in the conifer forests around 61°N 38°E) lost the ejectives after vowels, where they became plain stops, and built a vocabulary for snow and ice from \**kwil* (snow). It lives beside Lamhankhē of [[langfam-486n-0245e|Family 22]] and borrowed more Lake Court words than any other branch.
 - **Branch 7.4** (about 6 million, in savanna and rainforest around 22°N 63°E) turned its ejectives into implosives, made with the throat moving down instead of up. It dropped the formal pronoun and uses kin terms for politeness instead.
-- **Branch 7.6** (about 3.7 million, on the coasts around 46°N 28°E) lives closest to the Berkapkhē homeland. It borrowed their custom of binding speech: a contract there is sealed by saying it twice, once in the written evidential and once in a special oath form built on \**q'axat*.
+- **Branch 7.6** (about 3.7 million, on the coasts around 46°N 28°E) lives closest to the Berkapkhē homeland. It borrowed their custom of binding speech: a contract there is sealed by saying it twice, once in the written evidential and once in a special oath form built on \**q'ajat*.
 
 ## The branches
 
-Proto-7 was spoken about 4,350 years ago, and its daughters have had about as long to drift apart as the Semitic languages, or the Turkic. They are still plainly related. Most basic words have regular partners in every branch, the pronouns and numerals are recognisable across the family, and every branch keeps some trace of the four evidentials. In a list of 100 basic words, the two closest major branches (7.1 and 7.2) share about 65 cognates, and the most distant pairs (7.2 against 7.4 or 7.6) about 45. But inside that frame the branches have moved far. One became tonal, one lost the ergative while another made it universal, one built its verbs on vowel patterns, one has no vowel *a*, and their sound systems have gone in six different directions.
+Proto-7 was spoken about 4,350 years ago, and its daughters have had somewhat longer to drift apart than the Indo-Aryan languages. They are still plainly related. Most basic words have regular partners in every branch, the pronouns and numerals are recognisable across the family, and every branch keeps some trace of the four evidentials. In a list of 100 basic words, the two closest major branches (7.1 and 7.2) share about 65 cognates, and the most distant pairs (7.2 against 7.4 or 7.6) about 45. But inside that frame the branches have moved far. One became tonal, one lost the ergative while another made it universal, one built its verbs on vowel patterns, one has no vowel *a*, and their sound systems have gone in six different directions.
 
 The branch protos were all spoken between about 3,400 and 3,000 years ago: inside the last centuries of the Retachiw empire or just after its fall. Each branch absorbed Retachiw to a different depth. The branches that stayed inside the empire to its end (7.1 and 7.6) took a second, Classical layer of loans and Retachiw habits of citation. Those that left early (7.2, 7.4) kept only the old layer, and lost much of it.
 
@@ -632,7 +632,7 @@ Two sets of words fell together: \**trem-* "know" and \**tem* "boundary" are bot
 
 | Proto-7.4 | Gloss | Translation |
 |---|---|---|
-| \**Ɠoho, keru nima ndaɓomo?* | father's.brother goat-ACC I-DAT give-IPFV | Father's brother (sir), will you give me the goat? |
+| \**Ɠoho, keru nima ndaɓiki?* | father's.brother goat-ACC I-DAT give-PROSP | Father's brother (sir), will you give me the goat? |
 | \**Ɠombo su ʄumbu ʄosenaɠi.* | man the.LIVING granary burn-CAUS-PFV.WIT | The man burned the granary (I saw it). |
 | \**Wileɠe ʄumbu ʄosenaɓoto.* | ghost-ERG granary burn-CAUS-PFV-INFER | A ghost burned the granary (judging by the traces). |
 
@@ -751,14 +751,14 @@ Branch 7.6 went west, to the coasts nearest the homeland of the [[berkapkhe|Berk
 
 **Grammar.**
 - **Tripartite alignment.** The Berkapkhē mark the doer, the intransitive subject and the object each in its own way. 7.6 arrived at the same pattern by keeping both halves of the old split everywhere: the ergative *-k'* (from \**-ek'*, after syncope) marks every transitive doer, and the accusative *-ru* every definite object, in every aspect, while the intransitive subject stays bare.
-- **Binding speech.** A contract is sealed by saying it twice: once with the written evidential, as a record, and once in an **oath form**, which adds *-q'oxt* to the verb. *Q'oxt* is \**q'axat*, the old loan from Berkapkhē \**q'axt'* "oath", which syncope has worn back to nearly its Berkapkhē shape. In the oath form the subject goes to the end of the clause, as in Berkapkhē, so that, as there, no one is bound until the binding verb and its subject have both been said.
+- **Binding speech.** A contract is sealed by saying it twice: once with the written evidential, as a record, and once in an **oath form**, which adds *-q'oht* to the verb. *Q'oht* is \**q'ajat*, the old loan from Berkapkhē \**q'axt'* "oath", which syncope has worn back to nearly its Berkapkhē shape. In the oath form the subject goes to the end of the clause, as in Berkapkhē, so that, as there, no one is bound until the binding verb and its subject have both been said.
 - **Neighbours borrowed back.** Berkapkhē [[langfam-448n-0251e|branch 11.6]], on the same coast, took the 7.6 written evidential and requires its own contracts to be both bound and written.
 
 | Proto-7.6 | Gloss | Translation |
 |---|---|---|
 | \**K'opk' xetru sporm.* | man-ERG barley-ACC sow-IPFV | The man sows the barley. |
 | \**K'op t'upm.* | man come-IPFV | The man comes. |
-| \**Nik' prok'ru top'ok'ktz. Prok'ru top'q'oxt nik'.* | I-ERG hand-ACC give-PFV-WRIT. hand-ACC give-OATH I-ERG | I gave my hand (so it is written). I give my hand, bound. |
+| \**Nik' prok'ru top'ok'ktz. Prok'ru top'q'oht nik'.* | I-ERG hand-ACC give-PFV-WRIT. hand-ACC give-OATH I-ERG | I gave my hand (so it is written). I give my hand, bound. |
 
 **New words.** The coast called for words for the sea and its work, mostly built from old roots: *q'elw-oh* "sea-house", a boat; *xilh-tem* "hair-boundary", a net; *q'elw-kret* "sea-goat", a seal. From the Berkapkhē came the vocabulary of honour and witness: *tlhoq* "remember, hold in the horns" (Berkapkhē \**tł'uq-*), whose witnesses answer a contract with *xoq'-q'o tlhoq-n* "I hold it in the horn", a calque of the Berkapkhē formula though humans have no horns; and *tlhoqt'* "a contract between equals" (\**tłaqt'*). These loans brought the lateral affricate *tlh* into the language. From Classical Retachiw, 7.6 took the legal *shim* "law", beside its own *sim*, now "custom of the coast".
 
@@ -792,7 +792,7 @@ Branch 7.6 went west, to the coasts nearest the homeland of the [[berkapkhe|Berk
 | \**tz'or-* | s'or | burn |
 | \**ojin* | ohn | you (formal) |
 | \**gitz* | kitz | writing, a record |
-| \**q'axat* | q'oxt | oath; the oath form |
+| \**q'ajat* | q'oht | oath; the oath form |
 
 ### Smaller branches
 

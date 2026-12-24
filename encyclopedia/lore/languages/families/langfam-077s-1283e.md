@@ -48,7 +48,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the hot thornsc
 
 ### Sounds
 
-**Consonants.** Sixteen. *ç* is /tʃ/, and *ħ* is a voiceless **pharyngeal** fricative, a harsh *h* made deep in the throat. The pharyngeal is shared with Family 158, the other old desert language, and is the clearest areal feature of the dry west.
+**Consonants.** Fourteen. *ç* is /tʃ/, and *ħ* is a voiceless **pharyngeal** fricative, a harsh *h* made deep in the throat. The pharyngeal is shared with Family 158, the other old desert language, and is the clearest areal feature of the dry west.
 
 | | Labial | Alveolar | Postalveolar | Velar | Pharyngeal | Glottal |
 |---|---|---|---|---|---|---|
@@ -125,7 +125,7 @@ The same four were used at every scale: across a camp ("pass the bowl bed-head-w
 | \**kaya* | camp | |
 | \**rolt* | sun; day | |
 | \**ninu* | the great moon; a month | |
-| \**çiçi* | the small moon | |
+| \**ħanu* | the small moon | |
 | \**mirk* | star | |
 | \**olħ* | night | |
 | \**yel-* | go, walk | |

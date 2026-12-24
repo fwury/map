@@ -64,7 +64,7 @@ The ancestor of the family was spoken 9,000 years ago or more, on the cool, clou
 
 **Vowels.** Five, *a e i o u*, each short or long. Long vowels are written double: \**hoota* "house", \**kiinyo* "bean".
 
-**Syllables and stress.** Syllables are (C)V(V)(C). Only *n, l, lh, r* and *s* may close a word, and a long stop is the only cluster inside a root. Stress falls on the first syllable.
+**Syllables and stress.** Syllables are (C)V(V)(C). Only *n, l, lh, r* and *s* may close a word, and the only clusters inside a root are doubled consonants (\**olva* "person" is the one exception). Stress falls on the first syllable.
 
 **Gradation.** A stop at the start of a word's last syllable has two grades, strong and weak. It is strong while that syllable is open (ends in a vowel) and weak when an ending closes it:
 
@@ -120,7 +120,7 @@ Before the verb stand two particles: \**ey* "not" and \**ghi* "will, intend". Th
 | Closing | *o* | the gift repays a debt and ends it | \**sookk-* | \**woott-* | \**moll-* | \**nov-* |
 | Free | *a* | no debt is reckoned | \**saakk-* | \**waatt-* | \**mall-* | \**nav-* |
 
-The grades combine with gradation, so "give" has six stems in all: \**seekka* "he gave (opening a debt)", \**sekar* "he is giving (opening)", \**sookka* "he gave back", and so on. There is no neutral way to say "give": a speaker must commit to what the gift does. The same split runs through nouns made from these verbs: \**seekko* "an opening gift", \**sookko* "a return", \**saakko* "a free gift".
+The grades combine with gradation, so "give" has six stems in all: \**seekka* "he gave (opening a debt)", \**seekar* "he is giving (opening)", \**sookka* "he gave back", and so on. There is no neutral way to say "give": a speaker must commit to what the gift does. The same split runs through nouns made from these verbs: \**seekko* "an opening gift", \**sookko* "a return", \**saakko* "a free gift".
 
 The grades reach beyond the living. Parents give to children in the free grade, and grown children feed old parents in the closing grade: life was the opening gift. Offerings to the dead (\**menno*) are always closing gifts; to "open" one would put the dead in one's debt, and a dead person with a debt to collect does not rest. Theft is "receiving in the free grade" from someone who is not kin, and a curse can be laid by giving in the opening grade to someone who can never repay.
 
@@ -187,17 +187,17 @@ The vocabulary is that of cloud-forest gardeners: tubers, beans, nut trees, pigs
 | \**kotto* | bone | |
 | \**reya* | blood; red | |
 | \**weyo* | water | |
-| \**poro* | rain | |
+| \**lado* | rain | |
 | \**ghuuma* | mist, cloud | |
 | \**loova* | river | Also "down" |
-| \**kerra* | stone | |
+| \**haalle* | stone | |
 | \**naaghi* | ridge | Also "up" |
 | \**satto* | forest | |
 | \**pule* | tree | |
 | \**takke* | fire | |
 | \**riina* | sun | |
 | \**maadho* | the great moon; a month | |
-| \**sili* | the small moon | |
+| \**heta* | the small moon | |
 | \**pena* | day | |
 | \**ghoyo* | night | |
 | \**raado* | garden | |
@@ -226,10 +226,10 @@ The vocabulary is that of cloud-forest gardeners: tubers, beans, nut trees, pigs
 
 **Loans.**
 - **From the proto-era neighbours**, little can be proved. \**uuyo* "honey" may be an old loan from the ancestor of [[langfam-127s-0792e|Family 48]], whose \**ʔũ* lost its glottal stop and its nasality and gained a long vowel; the match is weak.
-- **From [[langfam-461n-0234e|Family 1]]**, whose farmers reached the zone's northern and western edges thousands of years after the proto, branch 50.1 took a layer of farming words, all fitted to gradation: Family 1 \**kʰaš* (grain) became *kaassi* and \**sartʰ* (village) *saatti*. In each, the borrowed final consonant was doubled so that the word could grade like a native one: *kaasin* "the grain (subject)".
+- **From [[langfam-461n-0234e|Family 1]]**, whose farmers reached the zone's northern and western edges thousands of years after the proto, branch 50.1 took a layer of farming words, all fitted to gradation: Family 1 \**kʰaš* (grain) became *kaassi* and \**sartʰ* (village) *saatti*. In each, the borrowed final consonant was doubled to fit the native pattern, and *saatti* graded like a native word: *saatin* "the village (subject)".
 
 ### In the daughters
 
 - **Branch 50.1** (about 1.4 million speakers, around 12°S 78°E, in subtropical cloud forest near 1,500 m, almost all farmers) is the largest and the one most touched by Family 1. Sub-branch 50.1.1 sits on the homeland ridges and kept all three exchange grades; 50.1.2, lower down towards the tropical forest, merged the opening and free grades in all verbs but "give". Both levelled gradation in nouns, keeping only the strong grade, but kept it in verbs, where it still marks completed against ongoing.
 - **Branch 50.2** (about 1 million, around 12°S 80°E, in temperate rainforest near 1,600 m, all farmers) is the most conservative in sound and the most inventive in giving. It added a fourth grade, made from the old negative \**ey* fused onto the root, for a gift that is refused: *eyseekka* "he gave, and it was sent back unopened".
-- **Branch 50.3** (about 570,000, around 12°S 77°E, in the tropical lowland forest near 900 m, all foragers) went downhill and gave up pig wealth. Among foragers who share every kill, keeping count is shameful, so the free grade became the ordinary way to say "give" and the opening grade survives only as an insult: *seekkes* "you are opening", that is, "you are keeping score". It took river words from [[langfam-133s-0762e|Family 59]].
+- **Branch 50.3** (about 570,000, around 12°S 77°E, in the tropical lowland forest near 900 m, all foragers) went downhill and gave up pig wealth. Among foragers who share every kill, keeping count is shameful, so the free grade became the ordinary way to say "give" and the opening grade survives only as an insult: *seekes* "you are opening", that is, "you are keeping score". It took river words from [[langfam-133s-0762e|Family 59]].

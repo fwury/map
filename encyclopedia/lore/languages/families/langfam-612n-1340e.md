@@ -319,7 +319,7 @@ Kinship is of the **Eskimo** type: parents and siblings have their own words, se
 
 ## The branches
 
-The family began to spread about 5,850 years ago, from the cold steppe around 61°N 134°E. That is a little older than Proto-Indo-European's first splits were when Indo-Iranian and Germanic parted, and the branches have drifted about as far: clearly related, with regular sound correspondences and the same pronouns and verb affixes, but each with its own sound system and some large changes in grammar. The branch proto-languages share roughly 60–75 % of their basic vocabulary, and today's languages 35–50 %. The speakers are almost all humans, so the family has changed at an ordinary human pace.
+The family began to spread about 5,850 years ago, from the cold steppe around 61°N 134°E. That is about as old as the later splits within Indo-European, and the branches have drifted about as far as Indo-Iranian has from Germanic: clearly related, with regular sound correspondences and the same pronouns and verb affixes, but each with its own sound system and some large changes in grammar. The branch proto-languages share roughly 60–75 % of their basic vocabulary, and today's languages 35–50 %. The speakers are almost all humans, so the family has changed at an ordinary human pace.
 
 The family's land is huge and thinly peopled, and its herders moved far. The branches went west into the driest desert in the world's north, east into taiga and tundra as far as the strait, and south into the farmers' steppe. Each met different neighbours, and each did something different with the proto's two great systems, the wind directions and the demonstratives.
 
@@ -397,7 +397,7 @@ Branch forms are those of each branch's proto-language, derived from the family 
 
 **Sound changes.**
 1. Next to *q* and *x̌*, *i* was lowered to *e* and *u* to *o*. In the proto this was only a matter of pronunciation: \**qip* was already said close to "qep". (Shared with the other Western branches.)
-2. Then the uvulars moved forward and merged with the velars: *q* > *k*, *x̌* > *x*. The vowels did not move back, so *e* and *o* now stand alone as vowels of their own: \**qip* > *kep* (son), \**muq* > *mok* (night), while \**kip* stays *kip* (head). The three vowels became five. Eskimo and Quechua show the same history in reverse, with vowels lowered beside uvulars that are still there. (Shared with the other Western branches.)
+2. Then the uvulars moved forward and merged with the velars: *q* > *k*, *x̌* > *x*. The vowels did not move back, so *e* and *o* now stand alone as vowels of their own: \**qip* > *kep* (son), \**muq* > *mok* (night), while \**kip* stays *kip* (head). The three vowels became five. Eskimo and Quechua show the first half of the same history, with vowels lowered beside uvulars that are still there. (Shared with the other Western branches.)
 3. A vowel before a glottalized resonant became long, and the resonant lost its catch: \**tum̓* > *tūm* (person), \**x̌aw̓* > *xāw* (bone). At the start of a word the catch was simply lost: \**l̓aq* > *lak* (two).
 4. A final glottal stop was lost: \**qiʔ* > *keʔ* > *ke* (man).
 

@@ -48,22 +48,22 @@ Family 162 is a relic of the older mosaic, 9,000 years old or more, with only tw
 
 ### Sounds
 
-Seventeen consonants: *p t k*; the **preaspirated** stops *hp ht hk*, which are said with a puff of breath before the closure, as in some northern Earth languages, and occur only between vowels; *v s ð h*; *m n ŋ*; *l r*; *j*. *ð* is the *th* of *this*. Five vowels, *a e i o u*, short or long; long vowels are written double (*aa*). Stress falls on the first syllable; words have two or three syllables.
+Sixteen consonants: *p t k*; the **preaspirated** stops *hp ht hk*, which are said with a puff of breath before the closure, as in some northern Earth languages, and occur only inside a word; *v s ð h*; *m n ŋ*; *l r*; *j*. *ð* is the *th* of *this*. Five vowels, *a e i o u*, short or long; long vowels are written double (*aa*). Stress falls on the first syllable; words have two or three syllables.
 
 ### Grammar
 
-**Case.** The doer of a transitive act takes the ergative \**-ni*; the subject of an intransitive verb and the object of a transitive one are unmarked. Other cases fuse with number: locative \**-ssa* (plural \**-ssi*), ablative \**-tto* (plural \**-tti*).
+**Case.** The doer of a transitive act takes the ergative \**-ni*; the subject of an intransitive verb and the object of a transitive one are unmarked. Other cases fuse with number: locative \**-mmu* (plural \**-mmi*), ablative \**-tto* (plural \**-tti*).
 
 **Verbs** agree with the unmarked noun in **gender**, by a final vowel fused with tense: present \**-o* male, \**-e* female, \**-a* thing; past adds \**-ht-* before it. So \**neeð-o* "sees him", \**neeð-ht-e* "saw her".
 
-**Namesake kinship.** A child is named after a relative who has died, and the belief is that the dead person returns in the child. The child takes over the dead person's kin relations: a boy named after his mother's mother is "grandmother" (\**oomo*) to his own mother and is called so all his life. Grammar follows the name, not the body. Because \**oomo* is a woman's name-place, the boy takes **female** agreement on the verb whenever he is spoken of by that relation. Kin terms therefore have namesake forms, made by lengthening the first vowel: \**omo* "grandmother" (by birth), \**oomo* "grandmother" (by name, in address), and \**oomu*, with final *-u*, in speaking of the child rather than to them.
+**Namesake kinship.** A child is named after a relative who has died, and the belief is that the dead person returns in the child. The child takes over the dead person's kin relations: a boy named after his mother's grandmother is "grandmother" (\**oomo*) to his own mother and is called so all his life. Grammar follows the name, not the body. Because \**oomo* is a woman's name-place, the boy takes **female** agreement on the verb whenever he is spoken of by that relation. Kin terms therefore have namesake forms, made by lengthening the first vowel: \**omo* "grandmother" (by birth), \**oomo* "grandmother" (by name, in address), and \**oomu*, with final *-u*, in speaking of the child rather than to them.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Aaði-ni lohpo neeð-ht-o.* | mother-ERG boy see-PAST-M | The mother saw the boy. |
-| \**Aaði-ni oomu neeð-ht-e.* | mother-ERG grandmother.NAMESAKE see-PAST-F | The mother saw her little son (lit. "saw grandmother", the boy named for her own mother). |
+| \**Aaði-ni oomu neeð-ht-e.* | mother-ERG grandmother.NAMESAKE see-PAST-F | The mother saw her little son (lit. "saw grandmother", the boy named for her own grandmother). |
 
 ### Speech and use
 

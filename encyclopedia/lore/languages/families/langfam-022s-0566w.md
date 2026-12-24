@@ -73,7 +73,7 @@ The ancestor of every language in the family is known by reconstruction. The fam
 
 **Vowels.** Six: *i e ë a o u*. *ë* is a central vowel, /ə/, like the *a* of English *about*. There is no length.
 
-**Syllables.** Syllables are CV or CVC, and every consonant may begin or end one. This symmetry matters: it means any root can be said backwards and still be a possible word (see *Reversal*). Stress falls on the first syllable of the root.
+**Syllables.** Syllables are V, CV, VC or CVC, and every consonant may begin or end one. This symmetry matters: it means any root can be said backwards and still be a possible word (see *Reversal*). Stress falls on the first syllable of the root.
 
 ### Reversal
 
@@ -194,7 +194,7 @@ Word order is free. Any order of subject, object and verb is grammatical, and an
 
 ### Speech and use
 
-**The secret register.** In \**nugël* a speaker reverses the content words and leaves the auxiliary alone, so the grammar still runs. Its best trick uses the reversal pairs of the everyday language. Herders warning each other say \**Narish ka nuk*. An outsider who knows everyday speech hears "... are far". An insider reverses both words back, *narish* to \**shiran* (Hunkhē) and *nuk* to \**kun* (near), and hears "The Hunkhē are near". Children learn the register from their herding uncles and aunts. Using it in front of a guest is an insult, because it shows the guest is not trusted.
+**The secret register.** In \**nugël* a speaker reverses the content words and leaves the auxiliary alone, so the grammar still runs. Its best trick uses the reversal pairs of the everyday language. Herders warning each other say \**Narish kalex nuk*. An outsider who knows everyday speech hears "... are far". An insider reverses both words back, *narish* to \**shiran* (Hunkhē) and *nuk* to \**kun* (near), and hears "The Hunkhē are near". Children learn the register from their herding uncles and aunts. Using it in front of a guest is an insult, because it shows the guest is not trusted.
 
 **Teasing.** Reversing a person's name is the standard tease between friends and cross-cousins, and an insult from anyone else. Reversed praise is modesty: a herder praised for fat cattle answers with the reverse of "fat", and everyone understands the herd is fine.
 
@@ -465,7 +465,7 @@ Every change applies at both ends of a syllable, so the sound system is still sy
 
 Echo vowels spoiled the exact symmetry of reversal: "come" and "go" are now *zaba-* and *baza-*, partners only once the echo vowel is set aside.
 
-**Grammar.** As the article above says, 16.2 lost free word order. Clauses are now subject–object–verb, as in Family 8, and the auxiliary stands right after the subject, which is still "second place", but now always counted from the subject. With fixed order, case agreement on adjectives and possessors standing apart from their nouns was no longer needed, and the cases fell from ten to seven: the perlative merged with the locative, and the comitative with the instrumental. Sibilant harmony broke down in loans from Family 8, which had no harmony to follow. Speakers put the plain genitive *-is* on them, and the plain ending then spread to native words: *ṣaẓulis* "the raider's", not \**ṣaẓuliṣ*.
+**Grammar.** As the article above says, 16.2 lost free word order. Clauses are now subject–object–verb, as in Family 8, and the auxiliary stands right after the subject, which is still "second place", but now always counted from the subject. With fixed order, case agreement on adjectives and possessors standing apart from their nouns was no longer needed, and the cases fell from ten to eight: the perlative merged with the locative, and the comitative with the instrumental. Sibilant harmony broke down in loans from Family 8, which had no harmony to follow. Speakers put the plain genitive *-is* on them, and the plain ending then spread to native words: *ṣaẓulisi* "the raider's", not \**ṣaẓuliṣi*.
 
 | 16.2 | Gloss | Translation |
 |---|---|---|

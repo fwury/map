@@ -61,7 +61,7 @@ Proto-136 was spoken 9,000 years ago or more in one of the wettest places in the
 
 **Vowels.** Five: *a, e, i, o, u*.
 
-**Syllables and stress.** CV, with a few CVC syllables closed by *n* or *r*. Stress falls on the first syllable.
+**Syllables and stress.** CV, or V at the start of a word, with a few CVC syllables closed by *n* or *r*. Stress falls on the first syllable.
 
 ### Grammar
 
@@ -148,7 +148,7 @@ The vocabulary is that of trappers in cold, wet mountain forest. It is rich in w
 | \**seni* | sun | |
 | \**loma* | the great moon; a month | |
 | \**kiñe* | the small moon | |
-| \**cire* | star | |
+| \**paxo* | star | |
 | \**dogo* | night | |
 | \**xaña* | cold | |
 | \**mutu* | possum | |

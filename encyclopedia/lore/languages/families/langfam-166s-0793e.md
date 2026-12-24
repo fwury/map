@@ -62,7 +62,7 @@ The ancestor of the family was spoken 9,000 years ago or more by foragers of the
 
 **Vowels.** Six: *i e ə a o u*, where *ə* is the neutral vowel of English *about*.
 
-**Tone.** Three level tones: high (*á*), mid (unmarked) and low (*à*). Every syllable has one. Tone tells apart words that are otherwise identical: \**kàkú* "bone", \**kaka* "basket", \**kákà* "to break".
+**Tone.** Three level tones: high (*á*), mid (unmarked) and low (*à*). Every syllable has one. Tone tells apart words that are otherwise identical: \**kaka* "basket", \**kákà* "to break".
 
 **Syllables.** Syllables are CV or a bare vowel; there are no closed syllables and no clusters. Most roots have two syllables. One sound may make a syllable on its own: a hummed *m*, which carries a tone (*ḿ*, *m*, *m̀*) and is used for tune-names (see below) and for "mm" of agreement.
 
@@ -72,7 +72,7 @@ Nouns do not change for case or gender. Plural is shown, when it matters, by the
 
 **Possession by tone.** A possessed noun raises its last syllable to high tone, and its possessor follows it: \**bàfə* "house", \**bàfə́ dəmù* "the man's house". Body parts and kin take the same rule; there is no split between kinds of possession.
 
-**Tune-names.** The family's signature. A person's name is a word of two or three syllables, and its tone melody is the most important part of it. Within a band, no two living people may share a melody: when a child is named, the elders choose a tune that no one living has, and only then fit syllables to it. So the tune alone is enough to say who is meant. Hummed on *m*, it works as a noun in every way:
+**Tune-names.** The family's signature. A person's name is a word of two to four syllables, and its tone melody is the most important part of it. Within a band, no two living people may share a melody: when a child is named, the elders choose a tune that no one living has, and only then fit syllables to it. So the tune alone is enough to say who is meant. Hummed on *m*, it works as a noun in every way:
 
 | Name | Tune | Hummed |
 |---|---|---|
@@ -147,7 +147,7 @@ The vocabulary is that of forest foragers with the dry forest and a short coast 
 | \**kùmá* | elder sibling; middle finger | Also elder cousin |
 | \**sìbo* | younger sibling; ring finger | |
 | \**hàlí* | spouse | |
-| \**túnə* | name; tune | The same word |
+| \**yálo* | name; tune | The same word |
 | \**wàwù* | ghost | |
 | \**gbéle* | forest spirit | |
 | \**bàfə* | house, shelter | |
@@ -189,7 +189,7 @@ The vocabulary is that of forest foragers with the dry forest and a short coast 
 | \**túlí* | fire | |
 | \**pə́də* | sun | |
 | \**wìyo* | the great moon; a month | |
-| \**kpíkpí* | the small moon | |
+| \**yìfu* | the small moon | |
 | \**nyèlé* | star | |
 | \**gùdə* | dark; night | |
 | \**pépé* | pale, light; day | |

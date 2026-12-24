@@ -48,7 +48,7 @@ The ancestor of Family 159 was spoken 9,000 years ago or more on the highest inh
 
 ### Sounds
 
-Fifteen consonants, *p, t, k, b, d, g, s, x, h, m, n, l, r, w, y* (*x* is /x/), and five vowels *a, e, i, o, u*. Nearly every root is a single syllable, and syllables may begin with two consonants: *s* before a stop or nasal (\**skun* "pig", \**smin* "woman"), a stop before a stop or nasal (\**pkat* "man", \**knu* "the low one"), a stop before *l* or *r* (\**tlam* "warmth", \**kris* "cold"), or *h* before *w* (\**hwam* "spirit of the peaks"). They may end in *p, t, k, m, n, s* or *r*. Comparison of the branches shows where the clusters came from: an older first vowel was lost, so that \**pkat* "man" goes back to something like *pakat*, a form that Branch 159.2 has kept.
+Fifteen consonants, *p, t, k, b, d, g, s, x, h, m, n, l, r, w, y* (*x* is /x/), and five vowels *a, e, i, o, u*. Nearly every root is a single syllable, and syllables may begin with two consonants: *s* before a stop or nasal (\**skun* "pig", \**smin* "woman"), a stop before a stop or nasal (\**pkat* "man", \**knu* "the low one"), a stop before *l*, *r* or *w* (\**tlam* "warmth", \**kris* "cold", \**twa* "speech"), or *h* before *w* (\**hwam* "spirit of the peaks"). They may end in *p, t, k, m, n, s, l* or *r*. Comparison of the branches shows where the clusters came from: an older first vowel was lost, so that \**pkat* "man" goes back to something like *pakat*, a form that Branch 159.2 has kept.
 
 ### Grammar
 
@@ -65,7 +65,7 @@ The language is **isolating**: words do not change.
 Above the last gardens, in the moss forest where nuts and eggs were gathered, speakers switched to \**twa kris*, "cold speech". All three of its rules are remembered by both branches:
 
 1. **Whisper.** Cold speech is whispered, so as not to be overheard by the spirits of the peaks, \**hwam*, who own the nuts and birds and resent those who take them.
-2. **Replace.** About two hundred common words have cold-speech replacements, usually descriptions: fire is \**tlam* "warmth", a pig \**knu* "the low one", nuts \**stip ret* "little stones", water \**sis* "the cold".
+2. **Replace.** About two hundred common words have cold-speech replacements, usually descriptions: fire is \**tlam* "warmth", a pig \**knu* "the low one", nuts \**stor ret* "little stones", water \**sis* "the cold".
 3. **No doers.** In cold speech no one is marked with \**le*. A speaker refers to themself as \**ples* "this body", and to others by the direction they stand in, so that the spirits cannot learn who took what.
 
 Similar registers are known on Earth from the highlands of New Guinea, where they are used when gathering nuts in the high forest. Here it was used by everyone above the gardens, for as long as they stayed there.
@@ -109,7 +109,7 @@ Similar registers are known on Earth from the highlands of New Guinea, where the
 | \**rus* | the great moon; a month | |
 | \**tik* | the small moon | |
 | \**brem* | moss forest | |
-| \**stip* | nut | Cold speech \**stip ret* "little stones" |
+| \**stip* | nut | Cold speech \**stor ret* "little stones" |
 | \**skun* | pig | Cold speech \**knu* |
 | \**grap* | bird | |
 | \**yun* | make | |

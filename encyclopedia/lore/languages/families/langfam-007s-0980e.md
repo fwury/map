@@ -437,7 +437,7 @@ The largest branch reaches from the deck of 21.1.2 west and south into dry fores
 **Sound changes.**
 1. ***k* became *č*** (the *ch* of *church*) before *i* and *e* (shared with 21.6): \**kèni* > *čèni* (ant), \**késo* > *čéso* (know), \**ɓàki* > *ɓàči* (hand).
 2. ***h* between vowels was lost** (shared with 21.6), and the two vowels now meet: \**sóhi* > *sói* (breath).
-3. ***y* was lost after *i***, where a whistle cannot tell it from the vowel: \**mìyo* > *mìo* (child), \**kíyo* > *čío* (yellow). The rule also works across suffixes, so the understory suffix *-yà* becomes *-à* after an *i*: *pèrí-à* "an understory bird".
+3. ***y* was lost after *i***, where a whistle cannot tell it from the vowel: \**mìyo* > *mìo* (child), \**kíyo* > *čío* (yellow). The rule also works across suffixes, so the understory suffix *-yà* becomes *-à* after an *i*: *pàsi-à* "leap into the understory".
 
 **Grammar.**
 - **Layers became rank.** The custom of speaking from above (see *Speech and use* above) became grammar. A verb of speaking, giving or calling takes the layer of the person addressed, measured by age and standing, not by where they stand. To speak to an elder takes *-sí* "above"; to a peer, *-we*; to a child, *-yà*. This is the honorific register of the equatorial area, built from 21.2's own parts.
@@ -495,7 +495,7 @@ The northern rainforest has tall trees but no fused deck: the crowns stand apart
 2. **The implosives became plain voiceless *p* and *t***, filling the places the old stops had left: \**ɓùɓu* > *pùpu* (bee), \**ɗáme* > *táme* (eat). The language still has two series of stops, but now told apart by breath instead of by the gulp.
 3. **Raising.** *e* and *o* became *i* and *u* when the next syllable had *i* or *u*: \**tèku* > *tʰìkʰu* (brother), \**ɓòtu* > *pùtʰu* (head), \**pèrí* > *pʰìrí* (bird).
 
-Gulikhē branch 9.2, which lives beside 21.3's southern edge, took *pèri* (bird) and *pùpu* (bee, honey) from it about 3,800 years ago, before the raising and the aspiration, and kept their tones. *pùpu* shows 21.3's early loss of the implosives.
+Gulikhē branch 9.2, which lives beside 21.3's southern edge, took *pèrí* (bird) and *pùpu* (bee, honey) from it more than 4,200 years ago, before the raising and the aspiration, and kept their tones. *pùpu* shows 21.3's early loss of the implosives.
 
 **Grammar.**
 - **Three layers.** With no deck, nothing separates the canopy from the space above it, so the canopy suffix *-we* now covers both: "up into the crowns". The old *-sí* survives only in *šíkʰi* (sky). The three layers are floor, understory and crowns.
@@ -550,7 +550,7 @@ Gulikhē branch 9.2, which lives beside 21.3's southern edge, took *pèri* (bird
 **Sound changes.** After the shared Northern changes:
 1. **The implosives became plain *b* and *d*.** 21.1 made the same change at the other end of the family's range. It is not inherited; both branches gave up a sound their ground-farming neighbours lacked. Unlike 21.1, 21.4 has no depressor tones.
 2. **Low tone merged with mid**, as the daughters list notes: only high and non-high remain. Spoken Family 10 has no level tones, and 21.4 speakers whistle less than the canopy branches, so the weakest contrast went first.
-3. **Stress moved to the last syllable**, as in the clipped hill speech of Family 10, and a non-high first vowel was lost between a consonant and *r*, *w* or *y*: \**tòro* > *tro* (trunk), \**pèrí* > *prí* (bird), \**ɗeyú* > *dyú* (person), \**nìwa* > *nwa* (mother). These clusters exist nowhere else in the family.
+3. **Stress moved to the last syllable**, as in the clipped hill speech of Family 10, and a non-high first vowel was lost between a stop, nasal or *s* and a following *r*, *w* or *y*: \**tòro* > *tro* (trunk), \**pèrí* > *prí* (bird), \**ɗeyú* > *dyú* (person), \**nìwa* > *nwa* (mother). These clusters exist nowhere else in the family.
 
 **Grammar.**
 - **Layers became a slope.** On a hillside "up" and "down" matter more than storeys. The floor suffix *-domu* now means "down to the valley floor", *-ya* "down the slope", *-we* "to the terraces" (where the village stands) and *-ší* "up to the ridge". Gulikhē branch 9.9, its neighbour, made its own canopy layers into slope directions in the same way. It is an areal change in the hills, and probably spread from 21.4.
@@ -560,13 +560,13 @@ Gulikhē branch 9.2, which lives beside 21.3's southern edge, took *pèri* (bird
 | 21.4 | Gloss | Translation |
 |---|---|---|
 | *Díwirašítá.* | 1SG-go-RIDGE-PFV | I went up to the ridge. |
-| *Wirayatá ní yaru hobí.* | go-DOWNSLOPE-PFV in forest grandparent | Grandfather has gone down into the forest: he has died. |
+| *Wirayatá hobí ní yaru.* | go-DOWNSLOPE-PFV in forest grandparent | Grandfather has gone down into the forest: he has died. |
 
 **New words.** From Family 10: *pini* (millet; Proto-10 \**phiŋ*) and *tama* (hill field, terrace; Proto-10 \**tam*). *wemo*, once the canopy deck, now means "terrace, village": the flat place where people live.
 
 **Speech and use.**
 - Whistling is for herding goats across a valley and for courting, but ordinary talk is spoken. Whistle names are kept.
-- An elder is addressed from the uphill side, the place of honour, as an elder on the deck was addressed from below.
+- An elder is given the uphill side, the place of honour, and is addressed from below, as on the deck.
 
 **Words.**
 
@@ -669,7 +669,7 @@ Words are now mostly one syllable, with a tone and often a final consonant, like
 **Grammar.**
 - **From suffixes to words.** Apocope wore the suffixes down: \**-tá-ɗí* became *-tán*, and \**-ɗíma* became *-ɗím*. Speakers began to say the free pronoun before the verb, which is clearer, and the worn endings survive only in old fixed verbs. The language is now close to isolating: one word, one meaning.
 - **Verb last.** With the pronoun first, the order shifted to subject, object, verb, the order of the Family 25 farmers below. The prepositions now follow their nouns: *yìm wà* "to the house".
-- **Layers fossilised.** The layer suffixes no longer make new words. They survive in a few dozen fixed verbs, such as *wìraɗòmǔt* "died" (from \**wìra-ɗòmù-tá*), and a layer is otherwise named with a noun: *wìr ɗòm wà* "go to the floor".
+- **Layers fossilised.** The layer suffixes no longer make new words. They survive in a few dozen fixed verbs, such as *wìraɗòmǔt* "died" (from \**wìra-ɗòmù-tá*), and a layer is otherwise named with a noun: *ɗòm wà wìr* "go to the floor".
 
 | 21.6 | Gloss | Translation |
 |---|---|---|
@@ -728,7 +728,7 @@ The canopy trade carried Alakapkhē words down to the floor and out to the fores
 | [[langfam-068s-0917e|Family 32]], proto | a large fruit-eating bird; a whistled call | older canopy speech | \**kaʔok*, \**saʔiru* | From the ancestors of Family 21's speakers, more than 9,000 years ago. Proto-21 has no glottal stop and keeps neither word |
 | [[langfam-046n-1135e|Family 9]], proto | resin, incense; bright feather | pre-Proto-21 \**ɗúrami*, \**sìɓí* | \**tulami*, \**sipi* | Over 6,500 years ago; *r* heard as *l*, implosives as plain stops |
 | [[langfam-046n-1135e|Family 9]], 9.1 | the canopy deck; woven work | 21.2 *wemo*, *ràwa* | *wemu*, *lawa* | Gulikhē *l* for *r* |
-| [[langfam-046n-1135e|Family 9]], 9.2 | bird; bee, honey | early 21.3 \**pèrí*, *pùpu* (\**ɓùɓu*) | *pèrí*, *pùpu* | About 3,800 years ago, before 21.3's raising and aspiration, keeping the tones |
+| [[langfam-046n-1135e|Family 9]], 9.2 | bird; bee, honey | early 21.3 \**pèrí*, *pùpu* (\**ɓùɓu*) | *pèrí*, *pùpu* | More than 4,200 years ago, before 21.3's raising and aspiration, keeping the tones |
 | [[langfam-264n-0991e|Family 10]], 10.7 | head; "go to the forest" (die) | 21.4 *botu* (\**ɓòtu*); *wiraya ní yaru* | *bòtu*; *kwan ŋu* | With the belief that the dead go into the forest |
 | [[langfam-038s-1026e|Family 25]], 25.3 | the four layer words; canopy fruit; rope ladder | 21.5 *ɗòmù*, *yàru*, *wemo*, *híʔi*, *ʔàra*, *ràwa* | *ɗòmù*, *yàru*, *wemo*, *híʔi*, *àra*, *ràwa* | Kept with their tones; with a whistle for "come down". 21.5 took *dá* and *ɗó* in return |
 

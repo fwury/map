@@ -60,7 +60,7 @@ The ancestor of Family 116 was spoken 9,000 years ago or more by gardeners in th
 | Liquid | | \**l*, \**r* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five: *a, e, i, o, u*. **Syllables** are consonant plus vowel, but a word may end in *-h*, the remains of a lost final syllable: \**tokoh* "net-load; six", \**mayeh* "tuber". Stress falls on the first syllable.
+**Vowels.** Five: *a, e, i, o, u*. **Syllables** are consonant plus vowel, or a vowel alone at the start of a word, but a word may end in *-h*, the remains of a lost final syllable: \**tokoh* "net-load; six", \**mayeh* "tuber". Stress falls on the first syllable.
 
 ### Grammar
 
@@ -143,7 +143,7 @@ The family counts in **sixes**:
 | \**noxi* | sun; day | |
 | \**yutu* | night | |
 | \**txoro* | the great moon; a month | |
-| \**miri* | the small moon | |
+| \**wamo* | the small moon | |
 | \**heke* | fire | |
 | \**bure* | stone | |
 | \**tewa* | forest | |
@@ -169,7 +169,7 @@ The family counts in **sixes**:
 
 **Colours.** Four basic terms: black, white, red, and \**teme* for green, blue and grey.
 
-**Loans.** The proto-language shows none that can be traced. Branch 116.1 later took the coastal pig-word of Family 97, \**sälek*, as *xaleh*, for the larger lowland pigs it began to keep beside its own \**xowi*.
+**Loans.** The proto-language shows none that can be traced. Branch 116.1 later took the coastal pig-word of Family 97, \**sälek*, as *saleh*, for the larger lowland pigs it began to keep beside its own \**xowi*.
 
 ### In the daughters
 

@@ -327,7 +327,7 @@ All 43.2 signs are made with the lower hands (see Branch 43.2), so they are writ
 | Hirkhē | \**hes* | *hes* | *°tas* |
 | Hunkhē | \**gel* | *gel* | *°nal* |
 | father | \**kek* | *kek* | *°kak* |
-| grandfather | \**kik* | *kik* | *°kak* |
+| grandfather | \**kik* | *kik* | *°kkak* |
 | brother | \**vak* | *vak* | *°vak* |
 | daughter | \**nun* | *nun* | *°nun* |
 | spouse | \**mmal* | *mal* | *°mmal* |
@@ -461,7 +461,7 @@ Then, in 43.2 alone:
 
 **New signs.**
 - Hirkhē night words, taken as signs: a well is "the sweet place", signed "glad" + "open land", and the dead are "the quiet ones", signed as a lower hand held still at the belly.
-- *°var °tax*, "white rain", for snow, and *°var-var*, "trees", for the taiga.
+- *°nux °var °tax*, "white rain", for snow, and *°var-var*, "trees", for the taiga.
 
 **Speech and use.**
 - **Opening the cloak.** To sign with the upper hands indoors is to "open the cloak". It is done for formal speeches, oaths and the dead, and is otherwise thought showy.

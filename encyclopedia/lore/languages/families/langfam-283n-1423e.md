@@ -59,7 +59,7 @@ Sixteen consonants: *p t k q*, *ts* and *ƛ* (a *t* released sideways, like *tl*
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Ƛaqa-s Tumi qasu-ʕa.* | spear-PAST Tumi pig-OBV | Tumi speared the pig. |
-| \**Ku-ƛaqa-s qasu Tumi-ʕa.* | INV-spear-PAST pig Tumi-OBV | The pig gored Tumi. (said once Tumi is known to have "lost his luck": the pig ranks above him) |
+| \**Ƛaqa-s qasu Tumi-ʕa.* | spear-PAST pig Tumi-OBV | The pig gored Tumi. (said once Tumi is known to have "lost his luck": the pig ranks above him) |
 
 ### Speech and use
 
@@ -99,7 +99,7 @@ Sixteen consonants: *p t k q*, *ts* and *ƛ* (a *t* released sideways, like *tl*
 | \**ki-* | you (prefix) |
 | \**-ʕa* | obviative ending |
 
-**Loans.** Later, from the [[langfam-434n-1217e|Family 18]] farmers of branch 18.3: \**hmangu* "pig" as *mangu*, used only of the farmers' penned pigs, which have no luck and are always obviative.
+**Loans.** Later, from the [[langfam-434n-1217e|Family 18]] farmers of branch 18.3: \**hmangu* "pig" as *manku*, used only of the farmers' penned pigs, which have no luck and are always obviative.
 
 ### In the daughters
 

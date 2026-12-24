@@ -62,7 +62,7 @@ Mulpik have beaks, so the language has **no labial consonants** and **no rounded
 
 **Vowels.** Four, *i e a ï*, where *ï* is /ɯ/, an *oo* without rounded lips. Each can be short or long; long vowels are written double. Length carries the weight that tone carries in Family 30: \**sar-* (shed feathers) and \**saar-* (glide down).
 
-**Syllables and stress.** CV, CVC and CVVC. The loudest syllable is the first long one.
+**Syllables and stress.** CV, CVV, CVC and CVVC. The loudest syllable is the first long one.
 
 **Pulses.** A crow's call comes in a series, and so does Mulpik grammar: the first syllable of a word can be repeated, once or twice, in quick pulses. One pulse makes a plural, two make a flock or a whole community: \**qiiŋ* (person), \**qi-qiiŋ* (people), \**qi-qi-qiiŋ* (all the people, the community). On a verb, pulses mean repetition: \**tak-* (strike), \**ta-tak-* (strike again and again).
 
@@ -119,7 +119,7 @@ Order is free, because the cases show the roles. The first word is the one the s
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kï qeera-saa saar-raq-kï.* | 1SG river-BELOW.TO glide-DONE-1SG | I glided down to the river. |
+| \**Kï neeyaŋ-saa saar-raq-kï.* | 1SG river-BELOW.TO glide-DONE-1SG | I glided down to the river. |
 | \**Kïki gaasi tekar-ter neey-raq.* | 1SG.ERG seed terrace-ABOVE.TO carry-DONE | I carried the seed up to the terrace. |
 | \**Qi-qi-qiiŋ ʔeten-ter teer-raq.* | PULSE-PULSE-person shrine-ABOVE.TO climb-DONE | The whole community climbed up to the shrine. |
 | \**Zaraŋ ʔeeki-ki ta-tak-raq.* | stranger teacher-ERG PULSE-strike-DONE | The stranger, the teacher struck him again and again. |
@@ -151,17 +151,17 @@ Order is free, because the cases show the roles. The first word is the one the s
 | \**kasar* | wing, arm | One word: the arm is the wing |
 | \**ñiki* | hand | |
 | \**ʔeyaq* | claw | |
-| \**tega* | foot | |
+| \**neesar* | foot | |
 | \**zïri* | feather | |
 | \**gaak* | bone | Hollow; also "flute" |
 | \**hira* | blood | |
-| \**ʔasna* | breath | |
+| \**Kaasar* | breath | |
 | \**tïrak* | mountain | |
 | \**qalla* | cliff | |
 | \**ʔadaŋ* | ledge | |
 | \**zeeq* | ravine | |
 | \**neeki* | nest, home | |
-| \**qeera* | river | |
+| \**neeyaŋ* | river | |
 | \**ʔili* | water | |
 | \**sïsï* | rain | |
 | \**kaaz* | snow | |
@@ -181,7 +181,7 @@ Order is free, because the cases show the roles. The first word is the one the s
 | \**ŋaaq* | hawk | |
 | \**heera* | sun | |
 | \**dïyaŋ* | the great moon; a month | |
-| \**qiqi* | the small moon | |
+| \**ʔisar* | the small moon | |
 | \**ñarik* | star | |
 | \**liiz* | day | |
 | \**ʔaarïŋ* | night | |
@@ -206,7 +206,7 @@ Order is free, because the cases show the roles. The first word is the one the s
 | \**gat* | two | |
 | \**saraq* | three | |
 
-**Loans.** From the Mulpik of Family 30 the proto-language took \**sii* (updraft), from that family's \**sɯ¹⁵*, with the climbing tone turned into length. The daughters took farming words from [[langfam-434n-1542e|Family 3]]: \**łaqan* (field) became *laqan*, and \**tsöri* (grain) became *seri*, losing its *ts* and its rounded vowel, which no Mulpik beak can make.
+**Loans.** From the Mulpik of Family 30 the proto-language took \**sïï* (updraft), from that family's \**sɯ¹⁵*, with the climbing tone turned into length. The daughters took farming words from [[langfam-434n-1542e|Family 3]]: \**łaqan* (field) became *laqan*, and \**tsöri* (grain) became *seri*, losing its *ts* and its rounded vowel, which no Mulpik beak can make.
 
 ### In the daughters
 

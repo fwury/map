@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the cloud fores
 
 ### Sounds
 
-**Consonants.** Seventeen. *ŋ* is the *ng* of "sing", and *kʷ* and *ŋʷ* are said with rounded lips.
+**Consonants.** Sixteen. *ŋ* is the *ng* of "sing", and *kʷ* and *ŋʷ* are said with rounded lips.
 
 | | Labial | Alveolar | Velar | Labialized velar | Glottal |
 |---|---|---|---|---|---|
@@ -87,8 +87,8 @@ The verb has these slots:
 | Aspect | none (ongoing), \**-pe* (completed), \**-so* (intended) |
 
 So with \**heko-* "eat":
-- \**Tore kɨrɨ i-ta-heko-pe.* "The man ate the cavy." The man (human) outranks the cavy (animal) and acts on it: direct.
-- \**Hɨmpo tore i-ŋʷi-heko-pe.* "The bear ate the man." The man still outranks the bear, but this time he is acted on: inverse.
+- \**Moŋe kɨrɨ i-ta-heko-pe.* "The man ate the cavy." The man (human) outranks the cavy (animal) and acts on it: direct.
+- \**Moŋe hɨmpo i-ŋʷi-heko-pe.* "The bear ate the man." The man still outranks the bear, but this time he is acted on: inverse.
 
 When both participants have the same rank, the one being talked about, the topic of the conversation, counts as higher. A speaker can shift sympathy simply by choosing whom to treat as higher.
 
@@ -135,7 +135,7 @@ Because the verb shows who outranks whom, the order of noun phrases is free. In 
 |---|---|---|
 | \**Kɨ-ŋʷi-kʷeri-ŋa.* | 2-INV-see-1 | I see you. (Also the greeting.) |
 | \**Kɨ-ta-tari-ŋa-pe tɨlkɨ.* | 2-DIR-give-1-CMPL tuber | You gave me tubers. |
-| \**Hɨmpo tore i-ŋʷi-heko-pe.* | bear man 3H-INV-eat-CMPL | The bear ate the man. |
+| \**Moŋe hɨmpo i-ŋʷi-heko-pe.* | man bear 3H-INV-eat-CMPL | The bear ate the man. |
 | \**Ŋa-ta-reko-pe tɨlkɨ ŋʷiri poŋ.* | 1-DIR-gather-CMPL tuber clasp two | I gathered ten tubers. |
 | \**Ŋa-ta-kʷeri-i!* | 1-DIR-see-3H | I see you! (The rude direct: the listener treated as a lower third person.) |
 
@@ -144,7 +144,7 @@ Because the verb shows who outranks whom, the order of noun phrases is free. In 
 - **The greeting** is \**Kɨ-ŋʷi-kʷeri-ŋa* "I see you", said in the inverse by both people at once. Since each puts the other above themself, the greeting is equal.
 - **Help and gifts.** Offering help is always inverse ("you are helped by me"), and so is giving. A gift is counted aloud in eights, by the gaps of the giver's hands, and a gift of exactly a clasp, eight, is the polite size.
 - **Gossip.** Speaking of an absent person, one can choose between the human prefix \**i-* and, as a joke or an insult, the animal prefix \**wa-*. Between joking partners (cross-cousins) the animal rank is affectionate.
-- **Thanks** is \**Kɨ-ta-riki-ŋa* "you made (it for) me", framed in the direct to put the giver's act first.
+- **Thanks** is \**Kɨ-ta-riki-ŋa-pe* "you made (it for) me", framed in the direct to put the giver's act first.
 
 ### Kin and colour
 
@@ -159,7 +159,7 @@ The vocabulary is that of foragers in cool cloud forest and warm valley rainfore
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**ŋʷama* | person | |
-| \**tore* | man | |
+| \**moŋe* | man | |
 | \**sɨŋi* | woman | |
 | \**pɨtɨ* | child | |
 | \**ʔeŋe* | mother; mother's sister | |
@@ -179,7 +179,7 @@ The vocabulary is that of foragers in cool cloud forest and warm valley rainfore
 | \**tehe* | foot | |
 | \**ŋʷiko* | heart | |
 | \**rɨsa* | blood | |
-| \**kʷesɨ* | bone | |
+| \**heri* | bone | |
 | \**hɨŋa* | breath, soul | |
 | \**seru* | hair | |
 | \**ŋʷoma* | cloud | |
@@ -191,7 +191,7 @@ The vocabulary is that of foragers in cool cloud forest and warm valley rainfore
 | \**pɨŋka* | stone | |
 | \**sare* | sun | |
 | \**ŋʷeri* | the great moon; a month | |
-| \**tɨtɨ* | the small moon | |
+| \**soma* | the small moon | |
 | \**kʷisa* | star | |
 | \**ʔare* | day | |
 | \**hɨmo* | night | |
@@ -221,7 +221,7 @@ The vocabulary is that of foragers in cool cloud forest and warm valley rainfore
 | \**tɨmo-* | know | |
 | \**raŋi-* | say | |
 | \**heko-* | eat | |
-| \**sɨpo-* | drink | |
+| \**rimɨ-* | drink | |
 | \**tari-* | give | |
 | \**mopɨ-* | take | |
 | \**riki-* | make | |

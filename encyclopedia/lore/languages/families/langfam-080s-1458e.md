@@ -62,7 +62,7 @@ Proto-122 was spoken 9,000 years ago or more on a stretch of forested coast in t
 | Lateral and flap | | \**l*, \**r* | | |
 | Glide | \**w* | | | |
 
-**Vowels.** Five, *a, e, i, o, u*, which can stand in pairs in one syllable: *ae, ao, ai, au, oe, ue*.
+**Vowels.** Five, *a, e, i, o, u*, which can stand in pairs in one syllable: *ae, ao, ai, au, ei, ie, oa, oe, ua, ue, uo* (and, in turned words, the same pairs reversed).
 
 **Syllables.** CV or CVV, with no final consonants: \**gaoti* "fish" is *gao-ti*. Stress falls on the first syllable. The register of the dead depends on this shape: because every syllable is a neat unit, any word can be turned round.
 
@@ -128,7 +128,7 @@ The vocabulary is that of a coastal forest people who fished from canoes. Unlike
 | \**saoti* | bone | |
 | \**kopu* | tree | |
 | \**taegi* | forest | |
-| \**raepa* | leaf | |
+| \**mati* | leaf | |
 | \**noqu* | starch palm | |
 | \**ripo* | palm starch | |
 | \**qaru* | water | |
@@ -153,14 +153,14 @@ The vocabulary is that of a coastal forest people who fished from canoes. Unlike
 | \**tuni* | come | |
 | \**rade* | see | |
 | \**tsuqi* | hear | |
-| \**bera* | say | |
+| \**naupu* | say | |
 | \**qanu* | eat | |
 | \**topa* | drink | |
 | \**dau* | give | |
 | \**qosi* | die | |
 | \**tsera* | bury | related to \**tseru* "grave" |
 | \**ŋoe* | weep | |
-| \**bisa* | turn round | \**bera bisa*, "turned speech" |
+| \**bisa* | turn round | \**naupu bisa*, "turned speech" |
 | \**qeta* | one | |
 | \**sipo* | two | |
 | \**taudi* | three | |

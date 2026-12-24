@@ -33,7 +33,7 @@ Family 156 (Hirkhē 4) is one of the old families of the [[hirkhe]], a survivor 
 
 ## The proto-language
 
-The ancestor of the family was spoken 9,000 years ago or more by [[hirkhe]] of the thornscrub around 4°S 60°W. Its speakers no longer live there. All three branches lie some 4,000 km to the west-northwest, in thornscrub among the [[hunkhe]], and the family's own songs tell of the long walk between. The Hirkhē live about 120 years, so the branches are still close, and the proto-language is reconstructed with fair confidence, although its homeland words can only be checked against the family's songs. Reconstructed forms are marked with an asterisk.
+The ancestor of the family was carried out 9,000 years ago or more by [[hirkhe]] of the thornscrub around 4°S 60°W, and took the form reconstructed here at the end of their long walk, before the branches parted. Its speakers no longer live there. All three branches lie some 4,000 km to the west-northwest, in thornscrub among the [[hunkhe]], and the family's own songs tell of the long walk between. The Hirkhē live about 120 years, so the branches are still close, and the proto-language is reconstructed with fair confidence, although its homeland words can only be checked against the family's songs. Reconstructed forms are marked with an asterisk.
 
 | | |
 |---|---|
@@ -50,7 +50,7 @@ About twenty consonants, written with IPA letters: *p t k*, *b d g*, *f s ʃ h*,
 ### Grammar
 
 **Fusional.** Endings carry several meanings at once, and stems change.
-- **Nouns.** The subject ends in \**-a* and the object in \**-u*, replacing the noun's last vowel: \**ezza* (elder), object \**ezzu*. The plural doubles the middle consonant: \**zaɣa* (guide), \**zaɣɣa* (guides).
+- **Nouns.** The subject has no ending and the object ends in \**-u*, which replaces the noun's last vowel: \**ezza* (elder), object \**ezzu*. The plural doubles the middle consonant: \**zaɣa* (guide), \**zaɣɣa* (guides).
 - **Verbs.** One ending gives person, number and tense together. The past is \**-i* (I), \**-et* (you), \**-aʃ* (he, she, it), \**-emmi* (we), \**-etti* (you all), \**-aʃʃa* (they); the present has a second set.
 - **Order.** Verb, subject, object, with prepositions. Adjectives follow the noun.
 
@@ -77,7 +77,7 @@ The bearing is kept with care. Guides correct it as they travel, by the sun's ri
 ### Speech and use
 
 - **Facing home.** Oaths are sworn facing \**ʃuma*, and a liar is said to "speak outward". Guests are seated on the homeward side of the fire, the place of honour.
-- **The dead walk home.** The dead are buried facing homeward, and are believed to walk back along the route, a journey of a lifetime. Mourners bless them with "the homeward road" (\**ʃuma ɣoli*).
+- **The dead walk home.** The dead are buried facing homeward, and are believed to walk back along the route, a journey of a lifetime. Mourners bless them with "the homeward road" (\**ɣoli ʃuma*).
 - **Song of the walk.** The route of the migration is kept in a long song, sung by guides, with a verse for each stage of the walk. Lines of it serve as proverbs.
 - **Greeting.** "Where is home?" (\**Ʃuma ini?*, homeward where), answered by pointing.
 
@@ -92,7 +92,7 @@ The bearing is kept with care. Guides correct it as they travel, by the sun's ri
 | \**baro* | father | |
 | \**limi* | child | |
 | \**kotu* | head | |
-| \**sile* | eye | |
+| \**pumi* | eye | |
 | \**hanu* | hand | |
 | \**ʃuma* | homeward; the past | |
 | \**ʒeli* | outward; the future | |
@@ -111,11 +111,11 @@ The bearing is kept with care. Guides correct it as they travel, by the sun's ri
 | \**sip-* | go | |
 | \**kol-* | lay, bury | |
 | \**ruk-* | see | |
-| \**bel-* | say | |
+| \**bap-* | say | |
 | \**ham-* | eat | |
 | \**dug-* | die | |
 
-**Loans.** In the new land, the daughters took words from the Hirkhē of Branch 16.6 of [[langfam-022s-0566w|Family 16]], such as \**ghazur* (lion, great cat), now *ɣaʒur*, and from the Hunkhē of [[langfam-123n-0948w|Family 80]] and [[langfam-009n-0959w|Family 148]] the names of local plants.
+**Loans.** In the new land, the daughters took words from the Hirkhē of Branch 16.6 of [[langfam-022s-0566w|Family 16]], such as \**ghazur* (lion, great cat), now *ɣazur*, and from the Hunkhē of [[langfam-123n-0948w|Family 80]] and [[langfam-009n-0959w|Family 148]] the names of local plants.
 
 ### In the daughters
 

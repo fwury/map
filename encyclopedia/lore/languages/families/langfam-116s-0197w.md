@@ -54,7 +54,7 @@ The language has no known relatives. Its ancestor, which scholars call Pre-141, 
 
 **Vowels.** Six: *i, e, a, å, o, u*. *å* is an open, rounded *o*, as in British "lot".
 
-**Syllables.** CV, or CV with a final *n* or *q*. Stress falls on the first syllable.
+**Syllables.** CV, or CV with a final *n* or *q*; a word may also begin with a bare vowel. Stress falls on the first syllable.
 
 ### Grammar
 
@@ -62,7 +62,7 @@ The language has no known relatives. Its ancestor, which scholars call Pre-141, 
 
 **Order.** Topic first, verb last. Modifiers precede what they modify: \**labu sacå* "deer meat". Place words are nouns placed before the verb: \**teqo un* "forest inside".
 
-**Particles.** \**tå* after the verb marks a completed act, \**mi* "not yet", and \**ke* a wish. Negation is \**ma* before the verb.
+**Particles.** \**tå* after the verb marks a completed act, \**mi* before it "not yet", and \**ke* a wish. Negation is \**ma* before the verb.
 
 **Turn particles.** Every sentence addressed to someone ends in one of five particles, which say what should happen next in the conversation:
 
@@ -71,7 +71,7 @@ The language has no known relatives. Its ancestor, which scholars call Pre-141, 
 | \**qa* | "your turn": the listener should answer | from \**qan* (you) |
 | \**hå* | "I have not finished": the speaker keeps the floor | from \**håne* (still) (?) |
 | \**yo* | "to the eldest": the eldest present should speak | from \**yowa* (old person) |
-| \**sem* | "anyone may speak" | (?) |
+| \**sen* | "anyone may speak" | (?) |
 | \**cu* | "that is all, no answer wanted" | from \**cuku* (shut) (?) |
 
 Sentences without a turn particle are spoken to no one: to oneself, to animals, to the forest.
@@ -106,9 +106,9 @@ The vocabulary is that of foragers in mild cloud forest. It has words for tree f
 | \**nå* | I | |
 | \**qan* | you | Source of \**qa* |
 | \**hi* | he, she | |
-| \**kåbe* | head | |
+| \**donu* | head | |
 | \**ime* | eye | |
-| \**dola* | ear | |
+| \**muqo* | ear | |
 | \**mubu* | mouth | |
 | \**sate* | hand | |
 | \**kunu* | heart | |
@@ -123,7 +123,7 @@ The vocabulary is that of foragers in mild cloud forest. It has words for tree f
 | \**loke* | water | |
 | \**pådi* | stone | |
 | \**åsi* | sun | |
-| \**mene* | the great moon | |
+| \**gåmu* | the great moon | |
 | \**tide* | the small moon | |
 | \**qowå* | night | |
 | \**labu* | deer | |
@@ -139,7 +139,7 @@ The vocabulary is that of foragers in mild cloud forest. It has words for tree f
 | \**lewa* | go | |
 | \**cuku* | shut | Source of \**cu* (?) |
 
-**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] the language took *lule* "month of the farmers' calendar" from Proto-1.2 \**lūre* (Family 1 \**lōro*), and *pelte* "plank" from \**felt* (Family 1 \**pʰelt*). Its own word for the great moon, *mene*, survives for the moon in the sky.
+**Loans.** From branch 1.2 of [[langfam-461n-0234e|Family 1]] the language took *lule* "month of the farmers' calendar" from Proto-1.2 \**lūre* (Family 1 \**lōro*), and *pelete* "plank" from \**felt* (Family 1 \**pʰelt*). Its own word for the great moon, *gåmu*, survives for the moon in the sky.
 
 ### Today
 

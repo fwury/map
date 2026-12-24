@@ -88,7 +88,7 @@ A noun subject that acts on purpose is introduced by \**ʔe*; one that undergoes
 | \**tepi* | thornbush |
 | \**ʔaasa* | sun |
 | \**Meela* | the great moon; a month |
-| \**Pili* | the small moon |
+| \**ʔome* | the small moon |
 | \**luu* | dive |
 | \**mapu* | faint, black out |
 | \**tiŋa* | wait |

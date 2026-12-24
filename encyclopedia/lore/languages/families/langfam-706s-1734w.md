@@ -45,7 +45,7 @@ This language has no known relatives. It is spoken near 71°S, about 140 km from
 
 **Shared and not shared.** Like Family 229, the language has *ʀ*, ergative nouns (the doer takes \**-ʀe*) and nominative pronouns, and it took that language's half-year tense: \**-ŋala* "in a light", \**-tulu* "in a dark". Unlike Family 229, it puts the verb first, has only open syllables, and has the vowel *å*.
 
-**Dark names.** Every person has two names: a light name, given at birth, and a dark name, given at the first winter. Seals, fish, whales and the sun itself have two names too. During the long dark, the light self is believed to sleep, and saying a light name wakes it into the cold, which harms its owner. So in the dark half-year only dark names are used, and the language's commonest nouns change with the season: a seal is \**ʀåso* in the light and \**wåqåqe* in the dark.
+**Dark names.** Every person has two names: a light name, given at birth, and a dark name, given at the first winter. Seals, fish and the sun itself have two names too. During the long dark, the light self is believed to sleep, and saying a light name wakes it into the cold, which harms its owner. So in the dark half-year only dark names are used, and the language's commonest nouns change with the season: a seal is \**ʀåso* in the light and \**wåqåqe* in the dark.
 
 ### Examples
 
