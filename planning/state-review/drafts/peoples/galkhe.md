@@ -26,7 +26,7 @@ Some children go the other way. Births under the hill are few and often sickly, 
 
 A large hill holds some thousands, on many floors round a central well, lit by fungus and mirrors. They keep small white cattle, brew, weave, and are vain about their gardens, which never see rain. They go up at dusk and at dawn, when a figure at the edge of a field is easily taken for something else, and they know the farmers above them well: whose cow is ill, whose son is beating his wife. They are not supposed to interfere.
 
-They are afraid of the plough, and of iron in quantity, which grounds the patterns their doors are made of. A railway cutting through hill country is to them what a siege is to a city.
+They are afraid of the plough, and of iron in quantity, which grounds the patterns their doors are made of. A mine in hill country is to them what a siege is to a city.
 
 ## The dead
 

@@ -275,7 +275,7 @@ It is made of eight strands:
   that *Kaptsit* is the *Pumirān* and *Or* the *Dōrān*, and that the god is being
   reassembled.
 
-### IX. The upstream sect, and *Qasunduru* (the last 200 years)
+### IX. The upstream sect, and the post road (the last 200 years)
 
 ## History at a glance
 
@@ -291,7 +291,7 @@ It is made of eight strands:
 | About 800 years ago | A plague kills half a generation before they can walk. | The *Danbeknwë*. |
 | About 600 years ago | A king dredges the northern mouth to move the trade to his own port, and has his priests declare it the true one. | The quarrel of *Mōs Khamka*. |
 | About 150 years ago | *Holsël*'s white ships begin to call at the mouths. | Below. |
-| The last thirty years | *Qasunduru* (the railway, and the train on it) is built along the right bank. | Below. |
+| The last thirty years | A paved post road is built along the right bank, with fresh horses every fifteen kilometres. | Below. |
 
 ## The rites and churches
 
@@ -419,7 +419,7 @@ belongs to the reach below the fever towns, and is hardly sung above the breath.
 
 ### The great dispute: what does the jar carry?
 - **The *Hapjila* (the school of the Water)** (the order). The jar carries *Kaptsit* herself. The
-  *beknu* is a porter. It follows that a jar brought by barge, by train or by a hired
+  *beknu* is a porter. It follows that a jar brought by barge, by coach or by a hired
   hand is as good as any, so long as the *jēp* is whole.
 - **The *Imëljila* (the school of the Days)** (most *Ortsapnwë*). The jar carries the fifty days. The
   water is a token. It follows that the *Naharë* have done nothing, and that one of the
@@ -508,8 +508,8 @@ About 300,000 people, born on boats, of neither bank.
 
 ## What is breaking now
 
-- ***Qasunduru.*** It runs from the spring to the sea in four days and stops at nine of the
-  thirty-six towns. The *Ortsapnwë* have ruled that a jar carried by *Qasunduru* counts if the
+- **The post road.** Its coaches run from the spring to the sea in nine days and stop at nine of the
+  thirty-six towns. The *Ortsapnwë* have ruled that a jar carried by coach counts if the
   *beknu* gets down and walks through each *dertër* town. The other twenty-seven towns are emptying.
 - **The *Danbeknwë*** are losing their living to the white ships.
 - **The *Lambeknwë*** have grown in number with every bad harvest, and three states now want the

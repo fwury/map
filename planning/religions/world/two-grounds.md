@@ -227,7 +227,7 @@ Six strands:
 - Elders of a long-lived people at its court remember the time of one god. The state
   records their testimony and does not publish it.
 
-### VI. *Ralmetri Lām* (the age of plough, fence and rail; the last 300 years)
+### VI. *Ralmetri Lām* (the age of plough and fence; the last 300 years)
 - A third of the people settle. Among them, about sixty years ago, a woman remembered as
   **The *Hitokhpārnu* (the Sod-carrier)** begins to preach that the two were always one *Hit*.
 
@@ -243,7 +243,7 @@ Six strands:
 | About 1,000 years ago | The united khanate falls. Nobody collects the tax. The clans go on laying it out, on the ground itself. | *Pīrs* as it now is. The *halitsitka* became the *Gāttalka*. |
 | About 600 years ago | A copy of a court poem is misread, and the genders of the two gods are swapped in the *Dukholka*. | West of the great river *Kumdō* is the husband. |
 | About 300 years ago | Grain farmers begin ploughing the southern valleys. | Hired winter grazing, and the first *kandōholka* (settled clans; one is a *kandōhol*). |
-| The last forty years | Fences, and *Qasunduru* (the railway) across the road. | Below. |
+| The last forty years | Fences, and a great canal across the road. | Below. |
 
 ## The bodies of the faith
 
@@ -409,9 +409,9 @@ married,* she said. *Somebody has to carry the pot.*
 ## What is breaking now
 
 - **Fences** on the southern valleys, where farmers hold deeds.
-- ***Qasunduru*** crosses the roads of some forty clans. Herds will not cross the rails, and
-  three *Gāttalka* are now on the wrong side of an embankment.
-- **Trucks of wool** go north to south by rail in three days. Young people ask why a
+- **The canal** crosses the roads of some forty clans. Herds can be got over it only at the bridges, where
+  there is a toll, and three *Gāttalka* are now on the wrong side of the water.
+- **Barges of wool** go north to south by the canal in twelve days. Young people ask why a
   *pīrspumi* cannot.
 - ***Kandōwan*** are now perhaps a third of the people.
 - **The *Hirdōri Rahwan*** is smaller every decade, and stallions are being caught for stud.

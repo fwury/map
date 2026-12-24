@@ -8,7 +8,11 @@ changes from the main session are marked **(proposed)** until the author approve
 - The author approved D1-D9 of the first dossier on 2026-12-20, which included: going by cluster, twin capitals and drafts as
   dossiers. The review then stopped for the religions, which are now rebuilt. The author restarted the states on 2026-12-24.
 - **Religions are done first, not state by state.** Step 4's religion review is now a check that the map, the religion file and the state agree.
-- **Technology:** the religions as approved have railways, steamers, telegraphs and guns, so D1 ("no firearms") no longer holds. New baseline proposed in `drafts/nuhmise.md`.
+- **Technology (author, 2026-12-24):** no railways, telegraphs or guns. The most advanced countries compare with Tang China, Abbasid Baghdad, classical
+  antiquity or 1760s Europe. Magic is a big driver. The religion files were cleaned to match on the same day.
+- **Depth of a state (author, 2026-12-24):** a premise that could fill several books. For each state give its unusual governance, institutions and guilds, places,
+  legends, magic, customs and habits, values, what different lives look like, what people share, and conflicts enough for several arcs. Strict realism is not the aim;
+  no plain feudal kingdoms. States should differ from one another as the nations of the Earth do.
 - **Dossiers are given in the chat**, not only as files (author, 2026-12-20).
 - No wry tone; practice and daily life carry the culture sections.
 - State 1 is *Nuhmise*: `drafts/nuhmise.md`, awaiting the author's reading.

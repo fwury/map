@@ -17,7 +17,7 @@ are always nine. The one that is missing is the shrine's own; it is the thing th
 
 The families who sweep there dust them in a certain order. One child in each generation is told not to change it.
 
-*(Wrath's is a throwing-stone; its village had thirty thousand of them. The other nine lay on a shelf at the back of the hollow. When the railway's charge had gone off, a ganger found all nine on the spoil heap, not a yard apart, and put them in a bucket, because they seemed to go together.)*
+*(Wrath's is a throwing-stone; its village had thirty thousand of them. The other nine lay on a shelf at the back of the hollow. When the breaking-spell had gone off, a digger found all nine on the spoil heap, not a yard apart, and put them in a bucket, because they seemed to go together.)*
 
 ## 1. Silence: the goddess of the cradle hill
 
@@ -111,4 +111,4 @@ as much of it as she could, and told her mother that it was shivering.
 - **Follows the approved article** on who lives, who fell and whose seat is empty or taken over; that harm to one seat is felt at the others; and that prayer to a small god does not fit a great one.
 - **New, to approve:** the eight shrines and their rites; the nine objects and which belongs to whom; the day of the break as it was felt; and that the carriers' habit of counting ten keeps Restraint from being digested. This last gives plot 16 a handle that ordinary people hold.
 - **Two of the articles' facts to square with this.** The families who sweep are the *Sipsoru* of the [[mits-hol]] article. That says that they know what the relics are. Here only one child in each generation is told something, and not much. If you prefer the article's version, that line can go.
-- **The ganger's bucket** could be a thing that somebody is looking for.
+- **The digger's bucket** could be a thing that somebody is looking for.

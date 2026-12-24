@@ -157,7 +157,7 @@ It is made of seven strands that began at different times and still do not quite
 
 ### VII. Now (the last 50 years)
 
-Factories, foreign deeds, printing. See section 15.
+Mills, foreign deeds, printing. See section 15.
 
 ## 3. The branches
 
@@ -457,7 +457,7 @@ Household magic, which every clergy frowns on and every house keeps:
 
 ## 15. What is breaking now
 
-- **Cheap goods.** A factory cup costs less than the rivet to mend it.
+- **Cheap goods.** A mill-made cup costs less than the rivet to mend it.
 - **Deeds.** Foreign law speaks of owners. *Sotahenwë* are selling what they hold in trust,
   and the school of *Hirtsirjila* has found that they may.
 - **The *Tsotkhelan*** is forty years behind in the cities. The *Khelankap* has

@@ -306,9 +306,9 @@ It is made of six strands:
   by the *wāttsapnwë* in knotted *selinod*.
 - The *mulhatka* become a regular service.
 
-### VI. *Qasunhatri Lām*: smoke (the last 100 years)
+### VI. *Qasunhatri Lām*: the iron-bound ships (the last 100 years)
 
-- Steamers keep no silence. Foreign companies build above the tide line and ask
+- The great foreign ships, bound with iron and moved by stored mana when there is no wind, keep no silence. Foreign companies build above the tide line and ask
   nobody.
 - *Nukh Hilka* are going under faster than the chants remember.
 
@@ -434,7 +434,7 @@ Nothing is written. Writing can be carried.
 - **Labour.** Thousands work for years on islands where they have no *soplēp*,
   and die there.
 - **The rising water.**
-- **The *Kunaselyë*** have begun to buy steamers.
+- **The *Kunaselyë*** have begun to buy such ships.
 - ***Selihil*.** Three peoples have asked to land on it. No *wāttsapnu*
   exists to answer.
 

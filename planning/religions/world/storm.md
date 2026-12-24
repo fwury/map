@@ -270,7 +270,7 @@ variety is of four kinds: the *hatkhēwanka*, the *hatsotaka*' winter religion, 
   *hatkhēwanka* go out.
 - Crews hire themselves to foreign states. The word *hūlnemar* is heard more
   often and means less.
-- Steamers cross the sea without regard to weather.
+- A few foreign ships, moved by stored mana, cross the sea without regard to the wind.
 
 ## The bodies of the faith
 
@@ -383,7 +383,7 @@ you could step over the side. That is when we lose people. Do not get out to him
 
 ## What is breaking now
 
-- **Steam.** A ship that does not need the wind owes *Sōkh* nothing.
+- **The driven ships.** A ship that does not need the wind owes *Sōkh* nothing.
 - **The young** of rich *hatsotaka* do not go in.
 - ***Sōkhmōr* has moved.** The oldest *hatsota* on the south Rim is nearer to it by
   a mile than it was in its founder's day, and the north Rim has sun in winter.

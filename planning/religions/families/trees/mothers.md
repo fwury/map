@@ -441,7 +441,7 @@ people they conquered.
 | 3,300–470 years ago | ***Kolka*** (the circuits). The *Hurizëta* travels a fixed yearly route. Whoever's lands it visits is *kolri pumidë* ("within her circuit"): lordship *is* hosting the *Hurizëta*, and wars are fought over its route. |
 | About 2,200 years ago | ***Lūkanri Tsōtër*** (the Near Halt). Plague kills the *Sulnuwan* (the Train), and the *Hurizëta* stands still for eleven days. A shepherd girl harnesses her own ox and drags it on alone. The place is now a shrine, the *Nemar Tsōtër* (the Empty Halt). |
 | About 470 years ago | **The Founding of Nuhmise.** *Henuri Kol* (the royal Progress) between the two capitals is the *Hurizëtari Kol* (the Tent's circuit) made imperial: the court follows the *Hurizëta*. |
-| The last century | Railways and mana carriages. Does a machine-drawn *Hurizëta* count as walking? The faith is split. |
+| The last century | Mana carriages: a few, costly and slow, for the court. Does a *Hurizëta* that no ox draws count as walking? The faith is split. |
 
 **The grievance.** The *Jenchenari Sota* has demanded the cord back for 3,300 years (*Ruzhiri Dirs*, "the Return of
 the Cord"). The *Dal Tsimkari Iplakhu* (the high-valley root) also claims to hold the true *Lam Ruzhi*, so two peoples each call
@@ -472,7 +472,7 @@ the other's cord a copy.
 
 - **Daily:**
   - On waking, face the *Hurizëta*'s current position. Every town posts it, from road-runners and later
-    the telegraph.
+    message-stones.
   - Every household keeps a felt *hurizëtatsi* (tent-shrine) hung from a beam, never set on the ground, with a
     lock of horsehair.
   - In the evening, violet hay is put out "for the Night-Herd".

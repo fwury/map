@@ -1,301 +1,400 @@
 # Dossier: Nuhmise
 
-*State 1. Second version, 2026-12-24, for the author's reading. It replaces `polity-001.md`, whose premise rested on religions that have since been
-withdrawn (the Kept Canon, the Clean Table, the Tally-Houses). It follows the order set in `workflow.md`. New things without a name yet are described in
-lower case; they go to the conlang session once they are approved. The names of the state, the cities and the rivers are the ones chosen on 2026-12-20.*
+*State 1. Third version, 2026-12-24, for the author's reading. Nothing here is approved. Offices, guilds and customs without a name yet are in lower case.
+They go to the conlang session once the author has approved them. Population and religion figures are from Stages 14 to 16.*
+
+**World baseline (author, 2026-12-24).** No railways, telegraphs or guns anywhere. The most advanced countries stand where Tang China, Abbasid Baghdad, classical antiquity or Europe in the 1760s stood. Magic drives
+the rest.
 
 ---
 
-## 0. The data
+## 1. The premise
+
+**Nuhmise is governed by the dead, the living and the unborn.**
+
+Each of the three has a third of the state, with its own seat, its own servants and its own law. Nothing is lawful until all three have said yes.
+
+- **The dead** sit in a house in the green capital. There are three hundred of them. Each is one particular person who once lived, and each has a living person who eats, dresses, quarrels and votes as they would have.
+- **The living** have no house. Their assembly walks. It follows a felt tent on an ox-cart round the whole country, and has been walking since before the state existed. Whoever walks with it has a voice in it, and whoever stops walking has none.
+- **The unborn** are spoken for by wardens, who were foundlings, and who swear to have no children. They may forbid whatever cannot be undone.
+
+Between the three stands one sovereign, the *Tymel*. On the day that a *Tymel* is crowned, some eleven thousand children are born in the empire. One of those children will be their judge. Nobody knows which. In the twenty-first
+year the child comes into the hall, grown, and says before everyone what it was like to grow up under that reign. Then the reign is over.
+
+**It is now the eighteenth year.**
+
+Under all this lies one well of mana, and each of the three needs it. The dead need it to go on being there. The living need it for light, heat, medicine and mills. The unborn need it not to have been used.
+
+**It is running out, and the only people who know have agreed to say nothing.**
+
+---
+
+## 2. The land
+
+Nuhmise means *two colours*.
+
+- **The green country** is the eastern two-thirds: broadleaf forest, black soil, slow rivers, villages in sight of one another. The *Sohrah* runs through it to a delta of a thousand channels.
+- **The violet country**, *Qilhmaylmi*, is the south-west: 640,000 km² of meadow and open woods in which every leaf is violet. It is purple to the horizon, nearly black under the trees, and pale lilac in a dry summer. In the evening, when the light goes level, it is red. There are twenty million people in it, and four times as many sheep.
+- **The line** between them is a river, the *Ilinemise*. A violet plant and a green one cannot share a field. Whichever has the ground keeps it. For as long as anyone has lived here, everything that crosses has been washed in the shallows, feet, hooves and wheels, at a shrine on either bank. It is a rite, and nobody remembers that it had a use.
+- **The south** is hot and wet: rice, mulberries, bamboo, and a river mouth where the tide comes in as a wall.
+- **The north** is pine and birch and five months of snow, with a chain of long, very deep lakes, *Łingänür*, and a basin of white salt out of which no river finds its way.
+- **The western heights**, *Tiin Ci*, are cliffs, and belong to the Mulpik.
+
+**Animals.** The violet country has a heavy red-black ox, bred to walk, that will not lie down until the cart in front has stopped. Its bees make a black honey. Some of its flowers open only at night, for a moth as broad as a hand, and in the week when they all open people sleep in the day and go out in the dark to see. In the delta there are sturgeon older than the villages that fish for them. In the southern bamboo there are tigers. And over the open meadow go the freed horses, of which more below.
+
+---
+
+## 3. How it came to be
+
+### The empire of the dead (4,080 to 3,300 years ago)
+
+*Sohbey*, the first empire of the grain country, found that a ruler who is remembered hard enough, near enough to a well, does not altogether go. The first emperor was consulted after his death, by lamplight, with his cord in the hand of a priest. It was a comfort, and it was wise. His son was consulted too.
+
+In the end there were eleven emperors, and ten of them were dead. The living one carried the lamp. The dead did not want anything new. They could not be tired, or outlived. Wood was cut for their lamps until the hills were bare, and in the famine years it was the lamps that were filled first.
+
+The histories say that riders came out of the steppe and burned it. The steppe's own songs say that **somebody opened the gate**, and that it was the emperor who was alive.
+
+One of the riders' chiefs, *Orutsapnu*, took the oldest cord out of the granary, wrapped it in her clan's felt, and put it on her cart. The road people have followed that cart ever since.
+
+### The long middle (3,300 to 470 years ago)
+
+In the green country every valley kept its cords, its store and its own small lord. In the violet country whoever was visited by the tent was a lord until it left. Wars were fought over the road it would take. No one ruled both sides for longer than a lifetime.
+
+### The opened gate (470 years ago)
+
+A lord of the violet country held the great well. That spring they walked to the green capital behind the cart, on foot, with forty thousand people, and without drawing a sword.
+
+The Stewards of the granary stood on the wall and saw their stolen cord coming home, after twenty-eight centuries. They wept, and opened the gates, and came out with bread. The road people saw a city that had taken the tent in, and so was part of her road from then on.
+
+It stood three nights in the granary yard. On the fourth morning the ox was put in and it went out by the other gate. By then the founder's people were in every street.
+
+There was no massacre. There was a very long talk, which went on all winter. The green lords would accept any ruler, provided that their ancestors were still asked. The road people would accept any law, so long as nobody made it sitting down. So there were two seats, and both sides are still slightly ashamed of how well it worked.
+
+### The Still Spring (461 years ago)
+
+An army has to be paid, and the well paid it. For nine years they drew as much as it would give. In the tenth the valley below went quiet. Milk did not turn to butter. Wounds stayed open. **That spring, in forty villages, no child was born alive.** One of them was the founder's own.
+
+The founder had the drawing stopped, went down into the valley alone, and stayed for a month. When they came back they said: *There is somebody we did not ask.*
+
+That is the third seat. The forty villages were never resettled. Each *Tymel* spends the first night of the reign there, without a lamp.
+
+### The first judgement (440 years ago)
+
+The founder made one more law, against themselves. A child had been born, somewhere, on the day that the third seat was sworn. When it was grown it would be sent for, and it should say how things had been.
+
+She was a ferryman's daughter. She was asked in front of the whole court. She said that she had been hungry in her sixth year and her ninth; that her brother had gone to the war in the south, and had been sent back a belt; and that when she was small there had been a tree by the landing, and she would have liked them to leave it.
+
+Then she was asked whether the reign had been good. She thought about it. **She said no.**
+
+The founder thanked her, and went out by the back of the hall. Of all the rulers of Nuhmise who have died, the founder is the one whose name is said most often, and who has no seat in the house of the dead.
+
+There is an old tree at every ferry in the empire. It is forbidden to cut one.
+
+### Since
+
+Twenty-six have reigned. Fourteen were judged to have done well. The others were not harmed. They are untied from the public cord, and live as private people, and are mostly treated with kindness.
+
+---
+
+## 4. The three seats
+
+### The three questions
+
+Any person who comes before a court, an office or a stranger's door in Nuhmise is asked three things. They are printed at the head of every form. Children learn them before they learn to count.
+
+> *Whose are you?*
+> *Where have you stood?*
+> *Who comes after you?*
+
+The first is the dead's question, the second the road's, and the third the wardens'. To answer all three is to be a whole person in law. The green people are proud of their first answer, and the violet people of their second. Very many cannot answer one of the three. Around that question almost everything in this country turns.
+
+### The house of the dead, in *Tolka Ilek*
+
+**Who sits.** Three hundred of the dead: rulers judged well, stewards, generals, abbesses, a mapmaker, two poets. Since the fourth reign one seat in five has gone to common people, chosen because they knew a thing the state is likely to forget. There is a midwife. There is a ferryman. There is a man who was hanged for stealing a sheep, and on all questions of punishment he is heard first.
+
+**The mouths.** Each has a living person, who is called their mouth. A mouth may not be a descendant. They are trained for six years on everything that is known of one human being: letters, debts, jokes, how they took their tea. Then they put on that person's clothes, and move into that person's rooms, and for seven years do not answer to anything else. The dead man's old enemies cut them in the corridor. Afterwards they are given a pension, and a year in which somebody goes about with them and calls them by their own name.
+
+A mouth must vote as the dead person would have. Anybody at all may challenge a vote, if they can bring evidence. So a bundle of old letters, found in a wall, can turn a law over; and there are people who search walls for a living, and people who write old letters.
+
+**The lamps.** A lamp of wellwood burns before each seat, day and night. It is said to be so that they can see.
+
+**The letting-out.** There comes a time when nobody can say any more what this person would have wanted. The house decides it by a vote, and it is always close. Then the mouth stands up, takes off the coat, thanks them, and puts out the lamp with two fingers. Anyone may come. People queue all night to be there for somebody who died six hundred years ago, and go home, and are very gentle with one another for a day or two.
+
+### The road
+
+**Who has a voice.** Whoever has walked behind the tent for thirty-five days that year. Nothing else is asked, neither birth nor property nor people. Some thirty thousand walk at any time, and in a year about four hundred thousand have. Villages send somebody and look after their fields while they are gone. A person who has walked is known by their boots, which are kept, and hung over the door.
+
+**How they decide.** A question is cried at the fires at dusk, and argued over all night. In the morning there is a ford, or a gate, or two trees. Those who are for it pass on the right hand. The count is made by dropping pebbles in a pot, and it takes hours, and the assembly walks on.
+
+**What it means.** The road's route decides who can easily join, and so who rules. For that reason the announcing of the route each spring, the Lifting, is the most political day of the year. The route is made by the tent's bearer, the *Tsapnu*, who has no other power, and may not be asked for her reasons.
+
+**What is wrong with it.** The rich hire feet. The lame, the old, and women with small children are left out. A movement called *the carried* has begun to bring them, on backs and barrows and litters, and has asked for them to be counted. The old walkers say that a voice has to cost something. The carried answer that it cost somebody a back.
+
+### The wardens of the unborn, at the well
+
+**Who they are.** Four thousand people in undyed grey. All were foundlings. They cannot answer the first question, and swear never to have children, so that they shall have none of their own to favour. They hold for everybody's.
+
+**What they can do.** They can forbid what cannot be undone: the felling of an old wood, the sale of land for ever, the damming of a river, a war, an execution. **There has been no lawful execution in Nuhmise for four centuries,** because the wardens have never once agreed to it. They hold the well, and set each year what may be drawn. They ask one thing at every hearing: *Who pays for this, and when?*
+
+**How people see them.** With respect, and some unease. They come into a room and people remember what they have been putting off. Mothers bring them newborns to look at. They are known to stay for a long time, looking.
+
+### The *Tymel*
+
+**How one is chosen.** The dead name three people. The three go and walk with the tent from the Lifting to the Crossing, in ordinary clothes, carrying water, among thirty thousand people who are looking hard at them. The road passes on the right or the left. The wardens then put one question to whoever is left. It is different each time, and it is never made known. Several have come out from it and gone home.
+
+It is never the child of a former *Tymel*. There is no royal house.
+
+**What one does.** Appoints the officers, commands in war, receives the tent, and travels all year between the three seats, since they will not come to each other. A *Tymel* makes no law. They carry it: from the house to the road, from the road to the well, and back, until all three have the same words. A bill can take two years. Foreigners find it maddening. The people of Nuhmise have seen what a quick law did to forty villages.
+
+**The day-children.** On the crowning day the wardens write down every birth in the empire. The first of a reign's day-children are celebrities before they can sit up. Nobody may tell them what to think, or pay them, or threaten them. It all happens anyway.
+
+### Five ways to be ruled
+
+The three seats govern the empire. Nobody lives in the empire. They live in one of these:
+
+| Country | Who governs day to day |
+|---|---|
+| **The green plains** | The **granary districts.** Everyone within a day's cart of a public store puts grain in and has a say in it. The steward is weighed in the scales against last year's shortfall, in public, each autumn. |
+| **The violet country** | The **circuits.** A road, with its wells, camps and pastures, has a captain, and the singers who remember it. There are no borders between two circuits, only days on which each has the grass. |
+| **The rice south** | The **water courts.** Seven farmers sit on a wall by the sluice each sixth day. It is all by word of mouth, nobody may bring a lawyer, and nobody has ever successfully appealed. |
+| **The north** | The **winter houses.** Up to two hundred people share one great log house from first snow to thaw. Whoever keeps the fire keeps the peace. In summer there is no government at all. |
+| **The delta and the ports** | The **piles.** A town is run by the people who own the timbers it stands on, each with as many votes as posts. When a post rots, so does the vote. |
+
+---
+
+## 5. Orders, guilds and houses
+
+1. **The steepers.** They sink timber in the well for a winter, and draw it out charged. They go in on ropes, two at a time, never two who love each other. After ten years one is made to stop. They are pale, they do not feel the cold, and they hear the well when they are elsewhere.
+2. **The lamp-carters** take wellwood to the house of the dead, four hundred and fifty kilometres, every day of the year. In four centuries it has never once been late. They are the most trusted people in the empire, and are never searched.
+3. **The cord-readers.** Grandmothers, mostly, who can tell a hand by its knots. No will, marriage or inheritance in the green country stands without one.
+4. **The forgers of cords.** They make ancestors for people who have none. It is a crime, and takes a year. The best of them never sells a cord until the buyer can weep for the people in it.
+5. **The road-singers.** They hold the 3,300 years of camps, one line to each. In the violet country a song is a title deed.
+6. **The borrowed voices.** Mulpik couriers. One speaks a message to them, and they fly it, and give it at the other end in one's own voice, with the catch in the breath. Declarations of love are sent like this, and of war. To alter a word is the worst crime that they know. Twice in history it has been done.
+7. **The sitters.** Every violet town has two halves, and its people move from one to the other in spring and autumn. Somebody must stay behind with the empty half, air it, feed the cats and mend the roofs. It is a craft that runs in families, and a very quiet one. They know what is in every house. By an old rule a sitter never tells, and never lies.
+8. **The silk sisters.** At *Pilitewi* a girl may comb up her own hair, take an oath with nine others, and belong to a spinning house instead of a husband. The houses own the looms, the trees, the boats and half of the city's debt. They bury their own.
+9. **The examiners.** The *Orufirari Milā* run the empire's tests, and its hospitals for the mind. The papers are not marked by one person: a clerk is passed when a former patient, a former debtor and a former prisoner have each talked with them for an afternoon.
+10. **The heron nuns** keep the hospitals and foundling houses, and stand in cold water at dawn.
+11. **The unwalled school.** A Mulpik order on the western cliffs takes in anyone who can climb there. It teaches one stroke of the sword each year. Nobody has stayed for all of them, or knows how many there are.
+12. **The society of the wrong side.** It has no house. It gets cordless people over the northern border to State 18, where a person may simply say who they are. Its sign is a wet hem.
+
+---
+
+## 6. What people hold dear
+
+- **To be answerable.** The highest thing one can say of someone is that they *can be asked*. It is said of judges, of bridges and of dogs.
+- **To go with.** One sees a guest off, and not from the door; one walks with them a while. People measure friendship by how far. The dying are gone with as far as can be done.
+- **To leave some.** The end of the loaf is not eaten by whoever cut it. It goes to a child, or a woman who is carrying one, or is left on the table for whoever comes in. *He ate the end* is said of a ruined man.
+- **To be slow.** Before answering anything of weight one takes a full breath, and it is rude to fill the silence.
+- **To host.** A house that is passed by has been judged.
+
+**The other side of it.** A people that asks the dead is always being told no. The young wait all their lives to be old enough. Every grief is kept. Debts are inherited like eyes. And a person who can answer none of the questions is, in this most courteous of countries, not quite seen; people will step around them, and apologise to someone else.
+
+### Habits a visitor would notice
+
+- People step outside before bed, take a few paces, and come back.
+- Quarrels are had while walking side by side. To stand face to face means that it is past mending.
+- To seal a bargain, both plant something. The roads are lined with contracts. In front of some old houses there is an orchard of them.
+- To swear by the dead is ordinary, by the road is serious, and by *whoever comes after me* is final.
+- Nobody says that a thing is *new*. They say that it is *young*.
+- A pregnant woman is asked for her opinion on everything, and it is counted twice.
+- When someone has said a thing that they will be sorry for, the other says *I was not here*, goes out, and comes in again.
+
+---
+
+## 7. The lives people lead
+
+**A steward's daughter, green plains.** She can recite forty generations. She was named for a great-grandmother who drowned, and has never been allowed near the river. She has been told since she was four what that woman was like. She has lately found a letter, and that woman was not like that at all.
+
+**A shepherd, violet country.** He owns nothing that he could not lift. He has moved house a hundred and twelve times, and is thought rather settled. The name he goes by was given him by the first stranger on the road, a tax-collector, who sends him a coat every ten years.
+
+**A mouth.** She is thirty-four, and has been a general who died at seventy for the last six years. She has his bad knee. She has one year left, and has begun to be afraid of it, since he has better friends than she had.
+
+**A washerwoman without a cord, in a mill town.** Her great-grandfather pledged the family's dead for a winter's grain. She has never been told their names. She pays a reader one coin a month to walk past the vault and say *good evening* to whoever is in there.
+
+**A silk sister.** For two weeks in the year nobody in the city raises their voice, while the worms have their great feed. Forty million mouths; it sounds like rain on leaves. She sleeps through any storm, and wakes when it stops.
+
+**A clerk in *Tolka Ilek*.** He rents a third of a bed, by the hour. He was born on the crowning day. He has been sent wine by people he does not know. Someone has been going through his things. He would like to say that it was all right, on the whole. He is not sure that that is an answer.
+
+**A Nahkhē pilot at *Qou Lihu*.** Every sixth day she brings forty ships in on the front of the tide. Her family is paired with a human one, and has been for thirty generations. Each month the humans say again what they owe her people, and that it cannot be paid. Then they eat. The boy across the table is her best friend. She has never known what to do with her face in that moment.
+
+**A trapper, far north.** He came back to his hut one spring, and the roof had been mended. He has been leaving out salt ever since. He sells the company poor skins, and says that there is nothing left up there.
+
+**A baker in a village of two hundred.** She adopts four people into her family each autumn, with a piece of bread. The church has written to her that the great temple is the proper place for it. She cannot read. She has had it read to her, and says so.
+
+**A lord of the horse.** He has to walk, for a year, behind a cart, like anyone's son. He carried water for a woman of eighty, and she corrected how he did it, every day. It was the best year of his life. He voted against her people last month.
+
+### What they share
+
+The three questions; the pause before speaking; the loaf's end; boots over the door; a dislike of being hurried; the tale told in parts on the printed sheets; and a feeling, which strikes foreigners more than anything else, that somebody is always about to come in.
+
+### Where they differ
+
+In the green country it is shameful not to know who one's people were, and in the violet country it is shameful to go on about it. Green houses are built round a store, and violet ones so as to be carried. Green mourners sit still, and violet ones walk. In the south, silence is good manners; in the north, after five months in one room, so is singing. City people believe that they have got beyond all this, and ask about it on the second evening.
+
+---
+
+## 8. Daily and yearly life
+
+**Food.** *Green:* sour black bread, bean paste, river fish, pickled stems, dumplings the size of a fist, given one to each and never cut. *Violet:* mutton, curd, flat bread baked on the pot lid, black honey, and mare's milk that has begun to fizz. *South:* rice, duck, water-chestnut, silkworm fried with salt. *North:* broth that has been on the same fire since autumn, frozen berries, smoked eel.
+
+**Houses.** *Green:* rammed earth about a yard, with the store raised in the middle on stones. *Violet:* long, light timber halls with carved carrying-beams, painted at both ends. *South:* silk lofts on stilts, open below. *North:* the winter house, with a smoke-hole and two hundred beds. *Ports:* tarred wood on piles, so that one hears the water under everything.
+
+**Dress.** The cord at wrist, neck or waist says which Mother. In violet felt, a halter-knot has a turn for each year walked. Clerks and wardens wear grey. High collars hide the lack of a cord, so that a high collar is looked at. This year half the young of the capital are wearing them on purpose.
+
+**Schooling.** Every child does one year with the oldest person who will have them, and learns what that person knows. It might be law, or eels.
+
+**The year**
+- **The Lifting** (early spring). The route is sung to the crowd, one place after another. Towns that are named light fires. Towns that are not are quiet, and people go to visit them.
+- **The Day of the Drowned.** Children who died are given small lamps on the water.
+- **The Move.** Every violet town carries its households across to its other half between dawn and dark.
+- **The night flowers.** A week in early summer. The violet country sleeps by day.
+- **The Crossing.** The tent goes over the line. On the bridge both halves of the crowd sing the founding, in the same tune, with words that contradict each other.
+- **The Weighing.** Autumn. Stewards sit in the scales.
+- **The night with no lamps.** On the day of the Still Spring no wellwood is burned anywhere. In every house they set out bread for forty villages.
+- **The Night-Walk.** Midwinter. The whole violet country walks until morning with lanterns.
+
+**Arts.** The lake songs of the heron nuns. Felt cut and sewn in two colours, so that the piece left over makes the same picture reversed, and the two are given to different people. Bread modelled for funerals. **Seat-plays,** in which any person may put on a coat and be one of the three hundred for an evening, and say what they would really have thought; the house sends somebody to take notes. And road-song, a line to each camp, which has no ending.
+
+**Sports.** *House-running:* twelve people carry a furnished room up the hill at *Milamigyl*, lamp lit, with an old woman in the chair; the old women train as hard as the runners. *Riding the bore* at *Qou Lihu*. *Stave-play*, the Walkers' art, in which the one who is knocked down has a point if they get up. *Grain*, a board game for two: each has a store and a family, and tries to get to spring, and old players try to see to it that both do.
+
+---
+
+## 9. Magic
+
+Mana here is a trade, a temptation and an argument.
+
+- **Wellwood.** Timber takes up the well as a cloth takes water. A lamp of it burns for a season without being consumed. It heats baths, turns mills, drives a few great ships when there is no wind, and is laid along a wound. At night the barges have a glow to them, and fish come up to look. The money of Nuhmise is a paper promise of so much wellwood, and is accepted from here to the other side of the sea.
+- **Knots.** A knot tied by someone who knows how will hold what it was tied for: a wound, a door, a promise. Midwives, sailors and judges use them. Whoever breaks an oath that was properly tied falls ill, and the knot can be found and shown.
+- **Walking song.** People who sing in step share their tiredness between them. A column can go for three days. Armies have used it, and it has a law: no one may lead it who is not walking too. Once four thousand died together, of one man's heart.
+- **Barrow-sleep.** In the north they crawl into a mound to dream. For six years a good many of them have been having the same dream.
+- **Voices.** What a Mulpik has heard, their cliff can keep. Three of the three hundred dead are there, in their own voices, saying what they said.
+- **Message-stones.** One stone, split; tap one half and the other sounds. There are perhaps two hundred pairs in the empire, and every one is known by name.
+- **Blight.** Where too much is drawn, things stop holding: milk, glue, wounds, tempers, promises. The country people can tell by the bread.
+
+---
+
+## 10. Legends
+
+- **The tenth emperor.** The last of *Sohbey*'s dead was still speaking when the hall came down. They say that he has been going on with his sentence.
+- **The one who opened the gate.** The last living emperor was nineteen. No cord has her name. There is a knot tied for her in every village of the green country, on the day for strangers, and people have forgotten why it is always a girl.
+- **The freed horses.** When a violet rider dies, their horse is let go, and to ride it afterwards is a crime. There have been thirty-three centuries of riders. The herd is very great, and it goes where it likes, and armies have waited two days for it to pass. The road people say that they are not only horses.
+- **The camp that is sung but not found.** *Where there is nothing. One night. Sing it.* It is the only camp in the Road-Book with no cairn.
+- **The people who mend.** In the northern woods, a broken thing left on a stump is whole in the morning. You must not thank them out loud.
+- **The bearer's sister.** Each bearer of the tent, so it is said, had a sister who stayed at home. There is a whole cycle of songs from the sister.
+- **The sea without a mother.** On the southern coast there is a land where no one has ever seen a ghost, or had a dream.
+
+---
+
+## 11. Places
+
+**The three seats and the walking city**
 
 | | |
 |---|---|
-| Rank | the largest state in the world: 119.0M people, about 4.8 % of all |
-| Area | 4.11M km², from 32.7°N to 55.1°N, 141.6°E to 167.9°E |
-| Seat | *Tolka Ilek* (453,000), at the meeting of two rivers |
-| Age | about 470 years; claims the fallen empire *Sohbey* |
-| Peoples | Humans 96.1 %, Mulpik 1.4 %, Nahkhē 1.1 %, Tsutkhē 0.5 %, Hanëgawi 0.4 % |
-| Languages | *Hamuk Suma* (3.1.1) 82 %, *Hüpälhamuq* (3.1.2) 11 %, *Taganghamuku* (3.1.3) 3 %, Nahkhē 1 % |
-| Known for | silk and furs; also grain, timber, wool, rice, horses, fish |
-| Special | the crown holds a mana well, whose rent pays for everything |
-| Vassals | 88 (chieftains of the northern coast, on the salt road), 89 (a kingdom of guilds), 90 (a toll city), 150 (a Mulpik order) |
-| Neighbours | 18, 125 (Mulpik), 135 (Nahkhē); the 52 small lordships of Zone 1 to the west |
+| ***Tolka Ilek*** (453,000) | The green capital. The house of the dead has three hundred doors on one long corridor, each in the taste of its own century. A broad strip of bare earth runs through the city from gate to gate, because the tent may not stand on stone. Children play there all year. |
+| ***Milamigyl*** (283,000) | The violet capital: two cities on two banks, one always empty, with its shutters tied and one lamp moving in it. |
+| **The well**, *Uduluknysyr* | A hollow two kilometres across, under white trees with no bark. The timbers stand in it like ribs. There is a hum, and people find that they have been humming too. |
+| **The walking city** | The tent, thirty thousand followers, the court, the kitchens, forty schools, a law-court in a wagon, and a market that has been going since the time of *Sohbey* without once having had an address. Letters addressed to it arrive. |
 
-**Religion, by main allegiance** (Stage 16, corrected 2026-12-24)
+**The other cities**
 
-| | All | Violet country (20.3M) | Green heartland | South | North |
-|---|---|---|---|---|---|
-| *Chenāri Lakhu* | 56 % | 21 % | 65 % | 52 % | 67 % |
-| *Hurizëta* | 12 % | **50 %** | 4 % | 4 % | 8 % |
-| *Orufirari Milā* | 6 % | 7 % | 7 % | 7 % | 4 % |
-| *Rettsirarë* | 5 % | 4 % | 5 % | 6 % | 6 % |
-| *Yakortsi* | 3 % | 4 % | 1 % | 9 % | – |
-| *Koltsap*, *Holsël*, *Tsirkmēl*, *Wīslakhu*, Nahkhē ways, *Kantsit* | 7 % | | | | |
-| Local traditions | 9 % | 6 % | 9 % | 10 % | 11 % |
-
-In the big cities the *Orufirari Milā* are about a third, everywhere, and *Holsël* is a tenth to a quarter in the ports.
-
----
-
-## 1. What it is
-
-Nuhmise means *two colours*. West of a river the grass is violet, and east of it the grass is green, and there is no place where they mix.
-
-The people on the green side remember **persons**. Each family has a knotted cord, with every ancestor on it. The people on the violet side remember **places**. They follow a
-felt tent on an ox-cart, which has been moving for 3,300 years, and they can sing every camp that it has made. In the tent there is a cord. It was carried off from the great granary of the green
-country when the old empire was sacked. Each side holds that it is the mother's own, and that the other has misunderstood her.
-
-One throne sits over both. It is allowed to because the tent, once a year, comes to its door.
-
-**This spring the route was announced, as it is every spring, and the green capital was not in it.**
-
-### Why this, and not more
-
-Three things make the state what it is, and all else is ordinary life around them.
-
-1. **The tent.** The crown is lawful for as long as it is visited.
-2. **The cords.** They are kinship, and they are also the best security for a loan. A tenth of the people have none.
-3. **The line.** The mills and the railway have begun to do what no army ever did. There is green grass coming up in the violet.
-
----
-
-## 2. History (a frame, to be filled in the third pass)
-
-| Years ago | |
+| City | |
 |---|---|
-| 4,080–3,300 | ***Sohbey***. The grain country's first empire, with its capital at *Tsumatolqa*. It keeps the descent of every noble house on knotted registers, and the oldest cord in the world in its granary. |
-| 3,300 | Riders from the north sack it. A war-chief will not let the cord be burned. She wraps it in her clan's felt and puts it on her own cart. |
-| 3,300–470 | The green country is a patchwork of granary-lords. In the violet country whoever the tent visits is lord, and wars are fought about its road. Neither side can hold land across the river: horses raised on violet hay sicken on green grass for a season, and armies that cross are beaten by the pasture. |
-| **470** | **The opened gate.** See below. |
-| 400 | The pledging of cords for debt, an old village custom, is written into the law. Within three generations there is a class of people whose dead belong to somebody else. |
-| 300–now | The campaign to abolish that. It has been won next door, in State 18. Here it has been lost four times. |
-| 100 | The first mills are built on the well. The rent of the well, which had paid for an army, now pays for everything. |
-| 60 | The white ships of *Holsël* come into the eastern ports. The cordless go to them in whole streets. |
-| 40 | The railway crosses the river. In the same year a book is printed that gives the Grandmother a name. |
-| Now | The dark noon is a few years off. The granaries are being filled for it. The tent has changed its road. |
+| ***Pulaknyrel*** (308,000) | The port on piles. Nuns and fetchers of the dead face each other across one canal, over every sickbed. |
+| ***Ybetnolka*** (279,000) | The vaults: four million pledged cords. One night in the year readers are hired to say the names in them, and they do not get to the end. |
+| ***Sorkonyrel*** (219,000) | Where wellwood is loaded. No one here has slept in the dark for three hundred years. Lately the bread has not been rising. |
+| ***Salurohtu*** (216,000) | The seat of the Granary church, beside the ruins of *Sohbey*. It is laying up grain to feed everybody on one day. |
+| ***Käsümorung*** (198,000) | The sable gate. Fur auctions by lamplight; and people passing through to the north, every winter more, with their bags packed. |
+| ***Nymy Tovalin*** (193,000) | The fleet. Its shipyard works by the wardens' rule: an oak planted for each oak cut. The first of those are now ready. |
+| ***Sanukemer*** (183,000) | The great foundling house. All the wardens began here, and half of the clerks. There is a hatch in the wall with a bell. |
+| ***Kerymtolka*** (179,000) | The mill city, which burns wellwood by the bargeload. Its workers keep all the rites, and believe that no one hears. |
+| ***Y-Nyrel Se-Kesir*** (151,000) | Two hundred ferries, two hundred trees, and an old river god whom no church has quite got round to. |
+| ***Pilitewi*** (136,000) | The silk sisters' city. Whispering, for two weeks. |
+| ***Niminigele*** (120,000) | The hot port from which the bone ships sail. |
+| ***Qou Lihu*** (114,000) | Mostly Nahkhē. Every human street has a street under the water that is its pair. |
+| ***Nyrel Ilek*** (112,000) | Salt, fog, and a lighthouse whose keepers have not let it go out in nine hundred years, and will not say for whom it is. |
 
-### The opened gate
-
-The founder was the head of a violet house that held the well, and that had been host to the tent for four generations. That year the founder walked to the green capital behind the cart, on foot, with forty thousand people, and without
-drawing a sword.
-
-The Stewards of the granary stood on the wall and saw the cord being brought back. They had asked for it for twenty-eight centuries. They wept, and opened the gates, and
-came out with bread.
-
-The violet people saw a city that had opened its gates to the tent, and thereby had made itself part of her road; which is to say that it was now theirs.
-
-It stood three nights in the granary yard. On the fourth morning the ox was put in, and it went out by the other gate.
-
-Nobody had lied. By that time the founder's horsemen were in every street. The granary-lords could say that they had been cheated, and be killed; or they could say that the cord *would* come back, and that the new house had sworn it. They said the second.
-The founder is not known to have contradicted them.
-
-So each spring the violet half of the empire celebrates the day that the city was taken into the circuit, and the green half celebrates the promise. It is the same day. They have the same procession. It has been noticed, chiefly by
-foreigners, that the two halves of the crowd are not singing the same words.
+**Elsewhere**
+- **The still valley.** Forty villages, 461 years empty, by law. Doors open, bowls on the tables. Things there fall apart very slowly, or all at once.
+- **The ruins, *Tsumatolqa*.** The upper city is a sheep-walk, and the emperors' lamps were in the lower. The stair goes down through nine landings, and was filled in with rubble by order of the third *Tymel*. The top landing has been dug out, and there are cart tracks.
+- **The field of lamps.** Where the let-out lamps of the dead are set down, on a hill outside the capital. There are some eleven hundred. It is a favourite place for picnics.
+- **The bench on the bridge.** The high court for quarrels between green and violet law sits over the middle of the river, so as to be in neither.
+- **The Empty Halt.** Where the tent once stood still for eleven days, and a shepherd girl moved it.
+- **The falls, *Qalan Soh*.** Mulpik children learn to fly here. The spray is why.
+- **The nine lakes, *Łingänür*.** The deepest has been sounded with two kilometres of line.
+- **The white basin, *Kisämołpa*.** Salt to the horizon, and one road, marked with the ribs of sledges.
 
 ---
 
-## 3. Geography
+## 12. The quarrels
 
-- **The green heartland.** Broadleaf forest and grain on the *Sohrah* and its delta, *Fisama*: a third of the people, and ten of the fifteen cities. It is low, wet, old, and very full of villages.
-- **The violet country**, *Qilhmaylmi*. Meadow and open woodland in the south-west, 640,000 km² and 20 million people. It is purple to the horizon, almost black under trees, and pale lilac in a dry summer. Bees there make a dark honey. Milk has a faint colour to it.
-- **The line.** The river *Ilinemise* is the eastern edge. There are bridges now. By custom one gets down and walks across, and washes: feet, hooves and wheels, in the shallows, at a shrine on either bank. It is a rite. Nobody any longer remembers that it had a use.
-- **The south.** Warm forest, rice, mulberries, and the delta *Qawāwa Chī*, where the Nahkhē are the majority. Beyond the border is *Dū Dō*, the coast with nothing in it.
-- **The north.** Pine forest, fur, a string of deep lakes (*Łingänür*), and a closed basin of salt. There is snow for five months.
-- **The western uplands**, *Tiin Ci*. The Mulpik live there on the cliffs.
+*In each, both sides have a case. The part marked* **Underneath** *is for the author.*
 
-### What is happening to the line
+### I. The judge
+Three years are left, and about seven thousand of the day-children are alive. All sorts of people want to find the one: the *Tymel*'s friends, to be kind to them; the *Tymel*'s enemies, to be cruel; a banker in *Ybetnolka*, who has been bringing up one of them since they were five, and has never let them go hungry or hear bad news. Three wardens are supposed to know the name. Two of them have died this year. The day-children have started writing to one another.
+**Underneath:** No child is ever chosen. The wardens found out in the first reign that the ruler behaves best when it might be anyone. On the day they will take the first who comes through the door. If that gets out, all seven thousand are the judge; and somebody has worked it out, and is thinking about the door.
 
-The violet plants and the green ones cannot live in one field. The first to hold the ground keeps it. A river was enough to part them, since neither has a seed that floats or flies far.
+### II. The seat that changed its mind
+A steward who died 390 years ago wrote the law by which families may pledge their dead. For 390 years her mouths have defended it. This winter her mouth stood up, in the middle of a dull afternoon, and voted to end it. The majority was one. The house has refused to count it. It is said that the mouth is mad, bribed, or an impostor; and it comes out that she was born without a cord, and got into the school with a forged one.
+**Underneath:** Everyone asks which of them it was who voted. The dead do linger where they are fed, and they become what is believed of them. For six years this one has had for company a woman whom her law had hurt. She changed her mind. It is the first time in the history of the house, and if it is allowed, then the dead are not dead, and the whole state must be thought out again.
 
-For as long as there have been people here, everything that crossed was washed. Trains are not washed. There is now a strip of green beside the track all the way to *Milamigyl*, as wide as a wagon is long. Around the mills, where the ground has been drawn on for a hundred years,
-the violet fails first, and then what comes up is green.
+### III. The well
+The yearly figure has been the same for six years. The wardens know that it is false. If they tell the truth the money fails, and the mills and the hospitals; and somebody will have to decide between the lamps of the dead and the stoves of the living. They were made to prevent exactly this. They have told themselves that they are waiting for a better year.
+**Underneath:** The drawing alone does not account for the loss. The lamp-carters are never searched.
 
-Children are paid a small coin for each green root that they bring in. A grandmother who sees a patch of it gets down off her cart, whoever is waiting, and pulls it up with her hands. In the city people have begun to put a pot of violet grass on the sill.
-The railway company says that it is a few weeds.
+### IV. The road that was not sung
+This spring the route left out the green capital, for the first time in 470 years. A city without the tent has few walkers, and so no voice, for three years, just before a judgement. Its lords say that this is a coup by a girl of twenty-four. The bearer says that it is the route. The horsemen of the violet country have quietly begun to ride beside her.
+**Underneath:** She walks with her eyes on the ground, and has seen green shoots in the violet. Forty years ago a canal was cut through the line, for wellwood and wool, and boats are not washed. The green is coming up along both banks. If the great crowd goes into the city and back, it will carry it over the whole meadow on its hems. She has told no one, because the only cure is to close the canal, and the canal feeds three million people.
 
-### Cities
+### V. The cordless
+About twelve million have no answer to the first question. They cannot inherit, testify or marry with a knot. The wardens' own first rule says that no debt may be laid on those who had no part in it; and every year they are asked why it does not hold for these. State 18 abolished the pledge a century ago, and takes in all who come. It has begun to say that it might come and fetch them.
+**Underneath:** The wardens are cordless too, and have always known the answer. If they give it, then the banks fall, the granary church falls, and the green lords leave the empire. An old warden wrote the ruling out in full, sixty years ago. She was told to wait for the right time.
 
-*One idea for each, to be worked out when we do the cities. Names in* Hamuk Suma *unless marked.*
+### VI. The sea's petition
+The Nahkhē of the coast have sent the house a petition. Twenty-five centuries ago the goddess of the eastern sea was murdered, by people hired from this side of the water. They ask that she be given a seat among the dead, a lamp and a mouth. No law is against it. The heron church, whose founders paid for the killing, is asking that it should not be heard. The house has never been so frightened of a piece of paper.
+**Underneath:** The current has begun to run warm. Something in it answers. A seat would feed it. Whether what then came back would be she, no one can say.
 
-| City | People | What is there |
-|---|---|---|
-| ***Tolka Ilek***, "the white town" | 453,000 | The seat, on the green bank. Through the middle of it, from one gate to the other, runs a broad strip of bare earth, on which nothing may be built or laid, because the tent does not stand on stone. Trams stop at the edge, and one walks over. Children play there all year. This spring it was raked, as usual. |
-| ***Pulaknyrel***, "marsh landing" | 308,000 | The great eastern port, built on piles. The nuns of the Heron run a hospital there. The *Dopnwë* of *Holsël* have rented the whole of the other side of the street. |
-| ***Milamigyl***, "horse market" | 283,000 | The violet capital, and really two cities. All the households move across the river in spring and back in autumn. At any time one half of the streets are empty, with the shutters tied. They are not quite empty. |
-| ***Ybetnolka***, "head of the delta" | 279,000 | Silk is sold here, and money lent. The vaults hold four million pledged cords. On one night in the year readers are hired to say the names in them, and they do not get to the end. |
-| ***Sorkonyrel***, "timber landing" | 219,000 | Wood is charged at the well and shipped from here; at night the barges have a glow to them. The bread does not rise. |
-| ***Salurohtu***, "the old throne" | 216,000 | The seat of the Granary church, beside the ruins of *Tsumatolqa*. It is storing grain to feed everyone in its lands on the day of the dark noon. There is a place kept swept in the oldest granary, about the size of a cart. |
-| ***Käsümorung***, "sable gate" (3.1.2) | 198,000 | Fur, and the end of the railway. In the hills beyond it people sleep in barrows to dream, and more of them come each winter with their bags packed. |
-| ***Nymy Tovalin***, "peace everlasting" | 193,000 | The fleet and the arsenal. |
-| ***Sanukemer***, "east coast" | 183,000 | It has the largest foundling house in the world. Its children are taught to write, and a third of the empire's clerks were brought up there. |
-| ***Kerymtolka***, "tenants' town" | 179,000 | The mill city. Its workers keep every rite, and are of the opinion that nobody hears. |
-| ***Y-Nyrel Se-Kesir***, "the ferryman's landing" | 151,000 | Two hundred ferries, and an old river god whom no church has ever quite got round to. |
-| ***Pilitewi***, "silkworm gardens" (3.1.3) | 136,000 | In the two weeks of the great feeding nobody raises their voice. All over the city one hears the worms eating. It sounds like rain. |
-| ***Niminigele***, "peace landing" (3.1.3) | 120,000 | A hot southern port where a quarter follow *Holsël*. The bone ships sail from here. |
-| ***Qou Lihu***, "the bore comes" (Nahkhē) | 114,000 | Every sixth day the tide comes up the river as a wall. The Nahkhē ride it. Each human street is paired with a street under water. |
-| ***Nyrel Ilek***, "the white port" | 112,000 | Salt, lamps and fog. |
+### VII. The dark noon
+Within a few years the sun will go out at midday, and each of the four churches has a different reason to be ready. One will feed everybody. One will tie everybody into a single cord. One will stand in the lakes. One expects the hill to wake. In the north the sleepers' dream has got as far as the door.
 
-**On the names.** Several were made for the old religions. They can all stand. *Kiskik* (the harvest), *Kesir* (the ferryman) and *Senger* (the threshold) are now what is left of the small gods of *Sohbey*'s time, before the Mothers. The Granary-Mother
-swallowed the harvest god long ago, and a town still has its name. *Ilek*, "white", is flour and lime-wash. The second, priestly set of names for the same places can be dropped.
+### VIII. The tenth emperor
+*This lies under all the others, and is not visible from any of them at first.*
+There has always been a small party, in the house, among the lamp-carters, and here and there in the banks, who think that the founding was a mistake. The living squabble. The unborn cannot be asked. Only the dead have nothing to gain. *Sohbey* had eight hundred years of peace. They have been taking one lamp in every nine down the filled-in stair for a very long time, and he has been fed.
+He is not a monster. He is patient, just, enormously well informed, and quite certain. He was a good emperor. He would stop the famine, close the canal, free the cordless and refill the well, and he would never go away.
+He wants what anybody wants here: to be asked in. When the seven thousand come to say what this reign was like, and the well fails, and the sun goes out at noon, there is going to be a very strong case for him.
+
+### How they run together
+The first five can be entered from anywhere in the empire, by a clerk, a carter, a runaway, a shepherd. Each leads to the well, and the well leads to the stair. The question at the bottom is the one on the forms: whether the people who are here now, who are hungry, and wrong about most things, and will not be here long, should be allowed to decide.
 
 ---
 
-## 4. Society
+## 13. Money, war and neighbours
 
-### Government
+- **Trade.** Silk, furs, wool, black honey, violet dye, grain, horses, and above all wellwood and the notes that promise it.
+- **Lending.** A family can pledge its cord. After three generations it is forfeit, and the great vaults are full of other people's dead.
+- **Tools.** Printing, paper money, canals and locks, clocks, spectacles, fine glass, water and wind mills, a few mana mills, ocean-going sailing ships. A village has a pump, a mill and a printed almanac.
+- **War** needs three yeses, and the wardens have given theirs twice. The violet horse-archers have no equal on their own grass. The green levies fight with long spears behind warded shields. The fleet guards the eastern sea. The Walkers, who guard the tent, carry only staves, and nobody has raised a hand to them in 470 years.
+- **State 18** has the same faith, no cordless and no third seat, and regards Nuhmise as a beautiful old house in which something has died.
+- **State 88** holds the northern salt road; its chiefs winter in the empire's log houses. **State 89** is governed by guilds, and cannot see why the dead should have votes and the vassals none. **State 90** lives on the toll of the *Pereqah*. **State 150**, a Mulpik order, fights in its own season by its own rules, and tells the empire the dates. All four are vassals, and none has a voice in any seat. It is the oldest grievance between them and the empire.
+- **State 125**, also Mulpik, has had a child on the throne for three reigns, and sends to ask how it is that Nuhmise waits for its children to grow up first.
+- **Zone 1**, fifty-two small lordships of the same speech, is where every disappointed candidate goes.
 
-- **The *Tymel*.** The sovereign, of either sex, from the founder's house. They are crowned twice: with bread, sitting, by the Steward of the Granary at *Salurohtu*; and on the road, walking, with a hand on the tail of the cart. Neither party
-  attends the other's.
-- **The Progress**, *Henuri Kol*. The court goes from capital to capital with the tent's year, nine thousand people and the files. It is why the empire is governed on paper: an order has to be able to be carried out by somebody who will not see the court again for months.
-- **The registry.** The civil service is examined, not born, and is mostly run by the *Milā*. It is honest, overworked and disliked. For a century it has been trying to write down every person in the empire. The nobles oppose it because it would free the cordless. The cordless hide from it because of the tax
-  and the army.
-- **The two memories in law.** A green court asks *whose are you?*, and has the cord brought in. A violet court asks *where has she stood?*, and sends for a singer. When a green man buys violet land both are right. There is a high bench for such
-  cases, which sits in a railway carriage, on the bridge.
-- **The *Tsapnu*,** the bearer of the tent, has no office. She outranks the *Tymel* whenever they are in the same field.
+## 14. Peoples, languages, religions
 
-**Parties at court.** Those who want the railway to carry the tent. The granary-lords, who want the cord given back and the promise kept. The abolitionists. And the far-circuit party, who have always held that wherever she goes is the empire's, and ask why she should stop at the border.
+**Peoples.** Humans 96.1 %, Mulpik 1.4 % (1.7M, the western cliffs), Nahkhē 1.1 % (1.3M, the coasts), Tsutkhē 0.5 %, Hanëgawi 0.4 % (the northern forests, where few believe in them).
 
-**The present trouble.** The *Tsapnu* is twenty-four. She was chosen at nine. She gave the route to the singers in spring, as is done, and they sang it to the crowd, and it was some time before anybody understood what had been left out. She has been
-asked. She says that it is the route. Nobody can order her to do anything. If the autumn comes, and the tent has not, there will be a sovereign in *Tolka Ilek* whom nothing entitles to be there; and the granary-lords have understood this too.
+**Languages.** *Hamuk Suma* (3.1.1), four in five; *Hüpälhamuq* (3.1.2) in the north, 11 %; *Taganghamuku* (3.1.3) in the south, 3 %. The old court tongue, *Xamuq Soqot*, is still used in the house, since many of the members speak nothing else. The draft of the language is in `planning/conlang/languages/F03/3.1.1.md`.
 
-*What lies behind it (for the author).* She walks at the tail of the cart every day, looking at the ground. She has seen how far the green has come. The road into the city now follows the railway through forty kilometres of green, and thirty thousand people would carry it back into the meadows on their hems; the washing was never meant for that much. She
-is trying to save the grass. She has not said so, because the only cure is to stop the trains, and she does not wish to be the person who starts that war.
+**Religions.** *Chenāri Lakhu* 56 % (all four Mother-churches); *Hurizëta* 12 %, and half of the violet country; *Orufirari Milā* 6 %, a third of each city; *Rettsirarë* 5 %; *Yakortsi* 3 %; *Koltsap*, *Holsël*, *Tsirkmēl*, *Wīslakhu*, *Kantsit* and Nahkhē ways about 8 % together; local gods 9 %.
 
-**Symbols.** The flag is violet and green, with an undyed rope lying between them from edge to edge. The rope has no knot in it. Both sides have pointed this out. There is no anthem. On state occasions a drum is beaten at the pace of an ox.
-
-### Economy
-
-- **The well.** It is at *Uduluknysyr*, on the line. The crown sells what comes up: as charged wood for lamps, engines and carriages, and as the right to run a mill. Notes issued by the well office can be exchanged for charged wood at any time, and are accepted as money far beyond the
-  border. What the well gives each year is announced. For six years it has been the same figure.
-- **The cords.** A family that needs money can pledge its cord. The lender keeps it in a vault. The family may not mend it, or add to it. After three generations it is forfeit, and the descendants have no ancestors in law. There are about twelve million such people. The Granary church, which
-  is the only one that will adopt them, is also the largest lender.
-- **Goods.** Silk from the south; furs from the north; wool, horses, dark honey and violet dye from the meadows; and grain, always. Green cloth is cheap in the violet country, and violet cloth in the green, and the young wear the wrong one.
-- **Railways.** The main line follows the *Sohrah* to the sea, crosses the river, and ends at *Milamigyl*. In the violet country it is not straight. It goes round the cairns that mark where the tent has camped, and there are tens of thousands of them, so that on a map it looks like a dropped thread.
-
-### Technology
-
-Rail, telegraph, steam and mana engines, printing, rifles and cannon; no aircraft, no motor cars, nothing electric beyond the wire. That is the front edge. Most villages have a pump, a clock and a newspaper that is
-read aloud. The telegraph's first use here was to tell every town, each morning, where the tent is.
-
-*(This replaces decision D1, "no firearms", because the approved religions already have railways, steamers, telegraphs and foreign guns.)*
-
-### Military
-
-- **The army** is drawn by lot, from the registry's lists, and largely from the green provinces, because those are the ones that have been written down. Officers are examined.
-- **The violet horse** is the best light cavalry on the continent, on its own grass. For a campaign elsewhere the hay has to be brought by train.
-- **The Walkers**, who guard the tent, carry staves. No one has raised a hand to them in 470 years.
-- **The fleet** keeps the eastern sea, mostly against smugglers, and shares its charts with the lamp-keepers of *Yakortsi*, whose lights it could not do without.
-- **The Mulpik order** (State 150) fights its own wars by its own rules, in its own season, and tells the empire the dates beforehand.
-
-### Abroad
-
-- **State 18** is the rival that is most like it: the same faith, the same clerks, and no cordless. People cross the border at night to become someone.
-- **Zone 1**, 52 small lordships of the same speech, is where every pretender comes from.
-- **State 89**, a vassal ruled by its guilds, grows its rice and spices. Its guild masters sit as its parliament, and imperial workers have begun to ask why theirs do not.
-- **State 90** sits at the mouth of the *Pereqah* and lives on the toll. The far-circuit party would like it annexed.
+**How the faiths stand to the three seats.** The seats are institutions of the state, and no church owns one. The Granary thinks of the house of the dead as its own. The tent's people think that the road *is* the state, and the other two are guests. The *Milā* say that the dead are a way of thinking carefully, and that nobody is there. *Holsël*, whose dead really do reply, finds the mouths absurd, and does not see what everyone is afraid of. *Wīslakhu* asks only that they be let out.
 
 ---
 
-## 5. Demographics
+## 15. What I would need from the author
 
-**Peoples.** Nearly everyone is human. The Mulpik (1.7M) keep the western cliffs. The Nahkhē (1.3M) live on both coasts and are the majority at *Qou Lihu*. There are Tsutkhē in the river towns, though few would say so; Hanëgawi in the northern forests; and Hartsapkhē
-in the marsh ports.
+1. Approval of the three seats, the judge, and the well as the engine of the state.
+2. Whether the tenth emperor is right as the deep thread.
+3. After that: names for about sixty things from the conlang session, then the cities one at a time.
 
-**Languages.** *Hamuk Suma* is the speech of court, army and school, and of four people in five. The north and south have sister languages, about as near to it as Portuguese to Italian. Violet country speech is the same language with the vowels opened out and a great many words for grass. *Xamuq Soqot*, the old court tongue, is used for charters and
-the four churches' books. Scholars write Retachiw. *(Full draft of the language: `planning/conlang/languages/F03/3.1.1.md`.)*
-
-**Religions**, as this state has them:
-
-- ***Chenāri Lakhu***, the faith of the cords, is over half the empire. All of its four churches are here, in different country: the Granary in the plains and at court, the Cord in the western hills, the Heron on the lakes and the southern coast, the Mound in the north and among the poor.
-- ***Hurizëta***, the faith of the tent, is half of the violet country, and is thinly scattered elsewhere among nobles close to the crown. Many families on the line keep both, and argue at funerals.
-- ***Orufirari Milā***, the learners, hold that she was a woman, and that one should do as she did. They are a third of every large city, and most of the civil service.
-- ***Yakortsi*** is on the southern coast: humans and Nahkhē, in pairs, keeping a dead goddess warm.
-- ***Holsël***, whose dead answer, is permitted in the ports and forbidden inland. The cordless go to it.
-- ***Rettsirarë*** came with the printers and is found wherever there is a school.
-- ***Tsirkmēl*** is the Mulpik's. Here they have taken up the tent's halts as places to rest the voice.
-- Small gods of ferries, thresholds and fields have about one person in eleven to themselves, and a saucer from most of the rest.
-
-**Religious law.** The crown favours the Granary, hosts the tent, employs the *Milā*, tolerates the rest, and bans *Holsël* inland.
-
----
-
-## 6. Culture
-
-### A day on the green side
-
-One wakes and touches the cord, and says the name of one of the dead; a different one each day. The first spoonful goes into the mother's bowl. Bread is sour, dark and never thrown away. With it there are bean paste, river fish, pickled stems; and on a good day a dumpling the size of a fist, one each, which it is rude to cut. Houses are of
-rammed earth round a yard, with the family's own grain store in the middle of it, raised on stones. A guest is fed from the store, and not from the shop, and will be able to taste the difference.
-
-Children are called by their great-grandparents' names, and get scolded for what those people did.
-
-### A day on the violet side
-
-One wakes and turns to where the tent is. The board in the square will have it by now. Houses are light and long, and nothing in them is fastened down; a table has handles. There is mutton, curd, dark honey, a flat bread that is baked on the lid of the pot, and mare's milk that has begun to fizz. No one keeps food for longer
-than a season, or would admit to it. In the evening people go out of the door and walk a few steps, and come back.
-
-Children are named by the first stranger met on the road. Most strangers take it seriously, and remember the child for the rest of their lives. Some send a present each year.
-
-### In the cities
-
-Trams, clerks, noodle-sellers, evening papers. Rooms are let by the bed. A clerk's lodging has a peg for the cord, a hook for the felt, and a shelf for the extra bowl, and the landlady does not ask which is used. The papers print a serial that everyone reads: a hard case from the *Milā*'s casebooks, a little each day for a week, and then the ruling. On the day before the
-ruling people miss their stops.
-
-### Dress
-
-The cord is worn at the wrist in red (the Cord), at the neck in ochre (the Granary), at the waist in black (the Mound); the Heron's people wear blue-grey and no cord. Violet country people wear felt, and a halter-knot with a turn in it for each year that they have walked. Clerks wear grey. A bare neck and wrist and waist are noticed, and people without a cord wear high collars, so
-that high collars are noticed too.
-
-### Holidays
-
-- **The Lifting**, in spring. The year's route is sung out before the crowd.
-- **The Move**, spring and autumn, in every violet town. Everybody carries their household to the other half of the town in a single day.
-- **The Crossing**, when the tent goes over the line. The largest crowd in the empire, and the one day when both halves are on the same bridge.
-- **The Knotting**, the green new year. The cords are counted. Knots are tied for those who have died and for those who have come.
-- **The Day of the Drowned**: small lamps on the water, for children.
-- **The Night-Walk**, at midwinter. The violet country walks until morning with lanterns, and from the hills it is a river of light, going nowhere in particular.
-- **The Day of the Unclaimed.** Clerks bury the year's nameless dead and read out what is known of them. *A man, about fifty. He had mended his own boots.*
-
-### Arts
-
-The Lake Songs of the Heron nuns, which everyone can quote, including those who hold nuns to be unnatural. Felt pictures cut and sewn in two colours, so that the piece left over makes the same picture reversed; the two are given to different people. Knotwork. Bread modelled for funerals. And the singing of the road, one line to each camp, at a walk.
-
-### Sports
-
-- **House-running.** It comes out of the Move. A team of twelve carries a whole furnished room, with the lamp lit and someone's grandmother sitting in the chair, over the bridge and up the hill at *Milamigyl*. If the lamp goes out they have lost. The old women train for it as hard as the runners, and are as famous.
-- **Riding the bore** at *Qou Lihu*. Nahkhē swim it, humans attempt it on boards.
-- **Grain**, a board game for two. Each has a store and a family, and tries to get to spring. It is possible for both to win, and old players try to.
-
----
-
-## 7. What there is to do here
-
-**Long threads**
-1. Why the tent has changed its road; and what the *Tsapnu* will do in autumn.
-2. The well has given the same figure for six years, to the last digit. Somebody in the well office has been making it up.
-3. The registry's list of everyone. It would free twelve million people, and hand them over.
-4. The promise at the opened gate. If there were a witness's account, one side or the other would have no case. There is one. It is in the Road-Book, as one line, and the singers have been leaving it out.
-5. The dark noon, which each of the churches wants to have for itself.
-
-**Shorter ones**
-- The people who live in the empty half of *Milamigyl*, and must be out by the Move.
-- A cord forged so well that its dead have begun to be answered for.
-- A stretch of line that has to go round a cairn, and a singer who remembers a camp just there, though no one else does.
-- A grandmother in the Heron hospital, who wants to say the words to the *Dopnu* over the way, and has asked the wrong grandchild.
-- A stranger who gave a child a cruel name on the road, and has come back to find them.
-- In the oldest granary at *Salurohtu* the swept place has a wheel mark in it.
-
----
-
-## 8. Decisions
-
-| # | | What I recommend |
-|---|---|---|
-| 1 | The premise: two memories, one throne, the tent's changed road | yes |
-| 2 | The opened gate as the founding, with each side understanding it differently | yes |
-| 3 | The green grass crossing with the railway, and that this is the *Tsapnu*'s reason | yes |
-| 4 | World technology: about our 1880, with mana engines, at the front edge; most places well behind it | yes; it then holds for every state |
-| 5 | Money backed by the well (approved before as D7), with the figures now false | yes |
-| 6 | Keep all the old place names, and drop the second, priestly set | yes |
-| 7 | Next: its cities, or its cluster (88, 89, 90, 150, then 18) | its cities, since they are where the life is |
-
-**New facts that touch the religions:** the *Tsapnu*'s age; the present route; the witness line in the Road-Book; the number of the cordless (about 12M here); four million cords in the vaults at *Ybetnolka*; the Granary church's seat at *Salurohtu*.
+**It adds these facts to approved lore, if approved:** the *Hurizëta*'s following is also the assembly of the living; the *Tymel* is chosen, with no royal house; *Sohbey* was governed by its dead, and its gate was opened from inside; the green is spreading along a canal; the *Tsapnu* is twenty-four. It changes nothing in the true layer of `mothers.md`: the tent holds an old copy of the cord, and nothing magical makes it move.
