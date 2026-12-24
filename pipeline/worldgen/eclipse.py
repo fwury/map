@@ -16,6 +16,9 @@ place.
 """
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 import numpy as np
 
 HOUR = 1.0 / 25.0                # in local days (25 h)
@@ -112,3 +115,17 @@ def simulate(R_km, tilt_deg=28.0, years=400, res=0.25, seed=5):
                 rr, cc = np.array(list(hit)).T
                 count[rr, cc] += 1
     return count, tracks
+
+
+def belt_shares(n_regions):
+    """Share of each region under the seven most-hit tracks of the first moon model.
+
+    The eclipse belts are gone from the map and the moons' orbits have changed since, so these
+    tracks cannot be simulated again; Stages 13 and 14 keep the values they were built on, so
+    that the traditions and the states' borders stay as they are."""
+    d = json.loads((Path(__file__).parent / "data" / "eclipse_belt_regions.json").read_text())
+    if d["regions"] != n_regions:
+        raise ValueError(f"eclipse belt table is for {d['regions']} regions, not {n_regions}")
+    v = np.zeros(n_regions)
+    v[d["ids"]] = d["share"]
+    return v

@@ -38,7 +38,7 @@ from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
 
-from .. import sphere
+from .. import eclipse, sphere
 from ..planet import BUILD, load_planet
 from .s11_peoples import (STEPPE, FSTEPPE, SAVANNA, COLDD, XERIC, HOTD, TUNDRA, TAIGA, POLARD, ICE, TRAINF, CANOPY,
                           CLOUD, MANGROVE, MARSH, SALT, GYPSUM, FOGD, SINGING, BASALT, FOREST, TRAIN, TDRY,
@@ -273,7 +273,6 @@ def run(n: int = 2048) -> dict:
     g = grid.shape[1]
     sub = np.load(ST / "s08" / "substrate.npy").astype(np.float32) / 255
     cond = np.load(ST / "s08" / "conditions.npy")
-    ecl = np.load(ST / "s08" / "eclipse_belt.npy").astype(np.float32)
     f = sub.shape[1] // g
 
     def per_region(a):
@@ -285,7 +284,7 @@ def run(n: int = 2048) -> dict:
     subr = per_region(sub)
     weak = per_region(np.isin(cond, [2, 3]).astype(np.float32))      # fading, drained
     claimed = per_region((cond == 5).astype(np.float32))
-    eclr = per_region(ecl)
+    eclr = eclipse.belt_shares(NR)
     S = np.clip(0.65 * up(subr, 0.15, 0.85) + 0.35 * mana, 0, 1) * (1 - 0.6 * weak) + 0.5 * claimed
     # as a rank among inhabited regions, so the types spread over the whole range
     order_ = np.argsort(np.where(livable, S, np.inf))

@@ -39,7 +39,7 @@ from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra, connected_components
 from scipy.spatial import cKDTree
 
-from .. import sphere
+from .. import eclipse, sphere
 from .. import cultures as CU
 from .. import species_politics as SPP
 from ..planet import BUILD, load_planet
@@ -349,7 +349,6 @@ def run(n: int = 2048) -> dict:
     grid = np.load(ST / "s10" / "regions.npy")
     g = grid.shape[1]
     cond = np.load(ST / "s08" / "conditions.npy")
-    ecl = np.load(ST / "s08" / "eclipse_belt.npy").astype(np.float32)
     f_ = cond.shape[1] // g
 
     def per_region(a):
@@ -357,7 +356,7 @@ def run(n: int = 2048) -> dict:
         m = grid >= 0
         return np.bincount(grid[m], weights=a[m], minlength=NR) / np.maximum(np.bincount(grid[m], minlength=NR), 1)
     claimed = per_region((cond == 5).astype(np.float32))
-    eclr = per_region(ecl)
+    eclr = eclipse.belt_shares(NR)
 
     # human (surface-state) population fraction
     vert_rows = [i for i, k in enumerate(keys) if k in VERTICAL]
