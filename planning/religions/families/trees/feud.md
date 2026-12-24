@@ -119,8 +119,8 @@ is watch.
 | About 2,930 years ago | ***Henusips*** (the Throne): Fallen empire 4 makes *Dantsapnu* its state god. |
 | About 2,650 years ago | ***Rikhs*** (the Betrayal): the empire's priests kill *Dantsapnu* (their heirs are *Okhtsot*). *Sēmnēr* stands still: ***Chenari Wirs*** (the Mother's Grief) in the *Sukdanwatsika*. |
 | 2,650–1,000 years ago | ***Kan Kunader*** (the Coast Alone): back to *Garwan* and the tide-powers; ***Garraknu*** (the Rain-Oracle) arises; wars with *Okhtsot*. |
-| About 900 years ago | ***Gartsukhjitska*** (the Almanacs): *garharkhēwan* (rain-priests) adopt academy astronomy to predict the enemy; their observatories become among the world's best. |
 | About 1,500 years ago | ***Suktsipsëjits*** (the Ledger). The temples of the coastal kingdoms begin paying the *suktsips* (blood-price) for those *Dan* (the Other) kills, and entering each payment as a debt *Dan* owes. |
+| About 900 years ago | ***Gartsukhjitska*** (the Almanacs): *garharkhēwan* (rain-priests) adopt academy astronomy to predict the enemy; their observatories become among the world's best. |
 | The last century | ***Tsukhar Imël*** (the Date): *Sukdan* astronomers and the academies compute ***Lam Mukimël***; the faith turns toward ***Tsōnu Muk***. |
 | The last 40 years | *Holsël*'s *pas hatka* (white ships) reach the coast. Polity 34 makes conversion a capital crime. |
 

@@ -3,6 +3,16 @@
 The author's plan for reviewing every state and writing its article, set on 2026-12-20. Proposed
 changes from the main session are marked **(proposed)** until the author approves them.
 
+## Where we are (2026-12-24)
+
+- The author approved D1-D9 of the first dossier on 2026-12-20, which included: going by cluster, twin capitals and drafts as
+  dossiers. The review then stopped for the religions, which are now rebuilt. The author restarted the states on 2026-12-24.
+- **Religions are done first, not state by state.** Step 4's religion review is now a check that the map, the religion file and the state agree.
+- **Technology:** the religions as approved have railways, steamers, telegraphs and guns, so D1 ("no firearms") no longer holds. New baseline proposed in `drafts/nuhmise.md`.
+- **Dossiers are given in the chat**, not only as files (author, 2026-12-20).
+- No wry tone; practice and daily life carry the culture sections.
+- State 1 is *Nuhmise*: `drafts/nuhmise.md`, awaiting the author's reading.
+
 ## Order
 
 - Go through the states one at a time, in order of size (largest first).
