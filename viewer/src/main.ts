@@ -258,8 +258,8 @@ async function main() {
     if (!ent) return [];
     const [p, rl, em, zn, cn] = ent;
     const z = zn ?? -1;
-    const rows: [string, string][] = [["Polity", p >= 0 ? polTab!.polities[p]
-      : z >= 0 ? "none: a patchwork of small polities" : "none: stateless land"]];
+    const rows: [string, string][] = [["State", p >= 0 ? polTab!.polities[p]
+      : z >= 0 ? "none: a patchwork of small states" : "none: stateless land"]];
     if (p < 0 && z >= 0 && polTab!.zones) rows.push(["Zone", polTab!.zones[z]]);
     if (rl >= 0) rows.push(["Realm below or above", polTab!.realms[rl]]);
     if (em.length) rows.push(["Fallen empires", em.map((k) => polTab!.empires[k]).join("; ")]);

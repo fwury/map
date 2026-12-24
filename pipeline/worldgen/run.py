@@ -20,7 +20,7 @@ from .export import tiles
 from .planet import BUILD, ROOT, WORLD, load_planet
 from PIL import Image
 
-from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages, s13_religions, s14_polities, s15_migration
+from .stages import s01_tectonics, s02_relief, s03_glacial, s04_erosion, s05_climate, s06_hydrology, s07_biomes, s08_magic, s09_settlements, s10_groundwork, s11_peoples, s12_languages, s13_religions, s14_polities, s15_migration, s16_faiths
 
 MAX_Z = 4  # baked tile levels 0..4 -> 8192 px equirect master (~5.9 km/px at equator)
 
@@ -63,7 +63,7 @@ def _ramp(t, stops):
     return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], -1).astype(np.uint8)
 
 
-STAGE = (15, "Migration")
+STAGE = (16, "Religions placed")
 TEMP_STOPS = [(-45, (60, 0, 110)), (-30, (90, 60, 190)), (-15, (120, 150, 235)), (0, (225, 240, 250)),
               (8, (190, 230, 150)), (16, (250, 230, 110)), (24, (245, 150, 60)), (32, (200, 40, 30)),
               (40, (120, 0, 20))]
@@ -1063,104 +1063,84 @@ FOLK_COLORS = {   # local tradition types (Stage 13)
 }
 
 
+def _stripes(shape, period=7, width=2):
+    yy, xx = np.indices(shape, dtype=np.int32)
+    return ((xx + yy) % period) < width
+
+
 def export_religions(out, width, ST):
-    """Stage 13 overlays: the main great tradition (strength by share, over the local
-    tradition types), the local tradition types, and religious diversity; plus the
-    per-region table for the inspect tool."""
-    S13 = ST / "s13"
+    """Stage 16 overlays: the largest faith of each region (striped with the second where
+    that holds a quarter or more), the largest minority faith, and religious diversity;
+    plus the per-region table for the inspect tool."""
+    S16 = ST / "s16"
     layers, extra = [], {}
-    if not (S13 / "traditions.json").exists():
+    if not (S16 / "faiths.json").exists():
         return layers, extra
-    S15 = ST / "s15"                                        # Stage 15 adjusts the tables for migration
-    RG = S15 if (S15 / "region_religions.json").exists() else S13
-    trs = json.loads((RG / "traditions.json").read_text())
-    share = np.load(RG / "great_share.npy").astype(np.float32)
-    folk = np.load(S13 / "folk.npy").astype(np.int32)
-    dom = np.load(S15 / "religion_dominant.npy" if RG == S15 else S13 / "dominant.npy")
-    rr = json.loads((RG / "region_religions.json").read_text())["regions"]
-    NG = share.shape[1]
-    NR = len(folk)
-    great = [t for t in trs if t["group"] == "great"]
-    local = [t for t in trs if t["group"] == "local"]
+    fa = json.loads((S16 / "faiths.json").read_text())
+    share = np.load(S16 / "share.npy").astype(np.float32)
+    local = np.load(S16 / "local.npy").astype(np.float32)
+    full = np.c_[share, local]
+    NR, NF = share.shape
+    col = np.array([[int(f["color"][k:k + 2], 16) for k in (1, 3, 5)] for f in fa] + [[205, 200, 184]], np.float32)
+    order = np.argsort(-full, 1)
+    first, second = order[:, 0], order[:, 1]
+    v1 = np.take_along_axis(full, first[:, None], 1)[:, 0]
+    v2 = np.take_along_axis(full, second[:, None], 1)[:, 0]
     reg = sphere.cube_to_equirect_nearest(np.load(ST / "s10" / "regions.npy"), width)
-    ri = np.maximum(reg, 0)
-    lived = np.array([len(x) > 0 for x in rr] + [False])[np.where(reg >= 0, reg, NR)]
+    lived_r = full.sum(1) > 0
+    ri = np.where(reg >= 0, reg, NR)
+    lived = np.r_[lived_r, False][ri]
     grp = "Religions"
-    people_main = (dom >= NG) & (dom < NG + sum(1 for t in trs if t["group"] == "people"))
 
     def edges_of(lab):
         e = np.zeros(lab.shape, bool)
         e[:, 1:] |= lab[:, 1:] != lab[:, :-1]
         e[1:] |= lab[1:] != lab[:-1]
         return e
-    top = share.argmax(1)
-    v = share.max(1)
-    gl = np.where(v >= 0.2, top, -1)
-    # neighbour-aware colours for the great traditions
-    lab = np.where(lived, gl[ri], -1)
-    nb = {}
-    for a_, b_ in ((lab[:, 1:], lab[:, :-1]), (lab[1:], lab[:-1])):
-        m = (a_ >= 0) & (b_ >= 0) & (a_ != b_)
-        for x, y in set(zip(a_[m].tolist(), b_[m].tolist())):
-            nb.setdefault(x, set()).add(y); nb.setdefault(y, set()).add(x)
-    order = sorted(range(NG), key=lambda i: -great[i]["followers"])
-    import colorsys
-    PAL = np.array([colorsys.hsv_to_rgb(h / 27, sv[0], sv[1]) for sv in ((0.85, 0.95), (0.55, 0.85), (0.95, 0.65))
-                    for h in range(27)], np.float32)
-    gcol = np.zeros((NG, 3), np.float32)
-    taken = {}
-    free = set(range(len(PAL)))
-    for i in order:
-        nbc = [PAL[taken[j]] for j in nb.get(i, ()) if j in taken]
-        pool = sorted(free) or list(range(len(PAL)))
-        def sc(c):
-            return min([float(((PAL[c] - x) ** 2).sum()) for x in nbc] or [1.0]) + 0.001 * ((c * 7) % 11)
-        c = max(pool, key=sc)
-        taken[i] = c
-        free.discard(c)
-        gcol[i] = PAL[c]
-    fcol = np.array([FOLK_COLORS.get(t["key"], (180, 180, 180)) for t in local], np.float32) / 255
-    base = np.where(folk[:, None] >= 0, fcol[np.maximum(folk, 0)] * 0.55 + 0.45 * 0.62, 0.62)
-    base[people_main] = (0.42, 0.42, 0.44)
-    a = np.clip((v - 0.1) / 0.5, 0, 1)[:, None] * (v >= 0.2)[:, None]
-    rc = base * (1 - a) + gcol[top] * a
+    stripe = _stripes(reg.shape)
+    f1 = np.r_[first, 0][ri]
+    f2 = np.r_[second, 0][ri]
+    s2 = np.r_[v2, 0][ri]
     rgba = np.zeros(reg.shape + (4,), np.uint8)
-    rgba[..., :3] = np.clip(rc[ri] * 255, 0, 255).astype(np.uint8)
+    rgba[..., :3] = col[f1].astype(np.uint8)
+    on = stripe & (s2 >= 0.25)
+    rgba[on, :3] = col[f2[on]].astype(np.uint8)
     rgba[..., 3] = np.where(lived, 225, 0)
-    e = edges_of(lab) & lived
+    e = edges_of(np.where(lived, f1, -1)) & lived
     rgba[e] = (18, 18, 18, 240)
     tiles.write_pyramid(rgba, out / "tiles" / "religions", MAX_Z, fmt="png", resample=Image.NEAREST)
-    layers.append({"id": "religions", "group": grp, "name": "Spreading traditions", "kind": "imagery",
+    big = sorted((f for f in fa if f["kind"] != "unwritten"), key=lambda f: -f["followers"])
+    mil = lambda x: f"{x / 1e6:.0f}M" if x >= 1.5e6 else f"{x / 1e6:.1f}M"
+    layers.append({"id": "religions", "group": grp, "name": "Religions (largest in each place)", "kind": "imagery",
                    "url": "tiles/religions/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [[great[i]["label"], "#%02x%02x%02x" % tuple((gcol[i] * 255).astype(int))] for i in order[:30]]
-                   + [[f"{max(NG - 30, 0)} smaller traditions (inspect a point to see them)", "#dddddd"],
-                      ["paler: a smaller share (20-60%)", "#cccccc"],
-                      ["local traditions (muted; see Local traditions)", "#b4aa96"],
-                      ["other peoples' own ways", "#6b6b70"]]})
-    # local tradition types
-    fl = np.where(lived, folk[ri], -1)
+                   "legend": [[f"{f['label']}: {mil(f['followers'])}", f["color"]] for f in big]
+                   + [["Local traditions (remote and thinly peopled country)", "#cdc8b8"],
+                      ["Ways of peoples whose religions are not written yet", "#8c8674"],
+                      ["striped: a second faith holds a quarter or more", "#cccccc"]]})
+    # the largest minority faith, stronger where it holds more
+    a2 = np.clip(s2 / 0.35, 0, 1) * (s2 >= 0.04)
     rgba = np.zeros(reg.shape + (4,), np.uint8)
-    rgba[..., :3] = (fcol[np.maximum(fl, 0)] * 255).astype(np.uint8)
-    rgba[..., 3] = np.where(fl >= 0, 220, 0)
-    tiles.write_pyramid(rgba, out / "tiles" / "religions-local", MAX_Z, fmt="png", resample=Image.NEAREST)
-    layers.append({"id": "religions-local", "group": grp, "name": "Local traditions", "kind": "imagery",
-                   "url": "tiles/religions-local/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [[t["kind"], "#%02x%02x%02x" % FOLK_COLORS.get(t["key"], (180, 180, 180))]
-                              for t in local if t["followers"] > 0]})
+    rgba[..., :3] = col[f2].astype(np.uint8)
+    rgba[..., 3] = np.where(lived, (40 + 200 * a2) * (s2 >= 0.04), 0).astype(np.uint8)
+    tiles.write_pyramid(rgba, out / "tiles" / "religions-second", MAX_Z, fmt="png", resample=Image.NEAREST)
+    layers.append({"id": "religions-second", "group": grp, "name": "Largest minority religion", "kind": "imagery",
+                   "url": "tiles/religions-second/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
+                   "legend": [["colours as in Religions; stronger colour = a larger minority (full at 35%)", "#cccccc"],
+                              ["no colour: no second faith above 4%", "#444444"]]})
     # diversity: how mixed the region's allegiances are (1 - sum of squared shares)
-    dv = np.array([1 - sum((e[1] / 100) ** 2 for e in x) if x else 0 for x in rr] + [0], np.float64)
+    dv = np.r_[1 - (full ** 2).sum(1), 0]
     STOPS = [(0.0, (240, 238, 226)), (0.35, (190, 215, 160)), (0.55, (240, 190, 80)), (0.7, (210, 80, 70)),
              (1.0, (110, 30, 100))]
     t_ = np.clip(dv / 0.75, 0, 1)
     rgba = np.zeros(reg.shape + (4,), np.uint8)
-    rgba[..., :3] = _ramp(t_, STOPS)[np.where(reg >= 0, reg, NR)]
+    rgba[..., :3] = _ramp(t_, STOPS)[ri]
     rgba[..., 3] = np.where(lived, 210, 0)
     tiles.write_pyramid(rgba, out / "tiles" / "religions-mix", MAX_Z, fmt="png", resample=Image.NEAREST)
     layers.append({"id": "religions-mix", "group": grp, "name": "Religious mix", "kind": "imagery",
                    "url": "tiles/religions-mix/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [["one tradition", "#f0eee2"], ["one main, a minority", "#bed7a0"],
+                   "legend": [["one religion", "#f0eee2"], ["one main, a minority", "#bed7a0"],
                               ["two in balance", "#f0be50"], ["several", "#d25046"], ["many, none above a third", "#6e1e64"]]})
-    shutil.copy(RG / "region_religions.json", out / "religions.json")
+    shutil.copy(S16 / "region_faiths.json", out / "religions.json")
     extra["religions"] = {"url": "religions.json", "grid": "region"}
     return layers, extra
 
@@ -1200,7 +1180,7 @@ def export_polities(out, width, ST):
     NR = len(pid)
     reg = sphere.cube_to_equirect_nearest(np.load(ST / "s10" / "regions.npy"), width)
     ri = np.where(reg >= 0, reg, NR)
-    grp = "Polities"
+    grp = "States"
 
     def edges_of(lab):
         e = np.zeros(lab.shape, bool)
@@ -1214,13 +1194,7 @@ def export_polities(out, width, ST):
     for a_, b_ in set(zip(pid[ea][m].tolist(), pid[eb][m].tolist())):
         nb.setdefault(a_, set()).add(b_); nb.setdefault(b_, set()).add(a_)
     col = _greedy_colors(len(po), nb)
-    code = {x["code"]: k for k, x in enumerate(po)}
-    for k, x in enumerate(po):
-        rel = x["relations"]
-        o = rel.get("vassal_of") or rel.get("tributary_of") or rel.get("colony_of") or rel.get("protectorate_of")
-        if o in code:
-            col[k] = 0.45 * col[k] + 0.55 * col[code[o]] * 1.1
-    col = np.clip(col, 0, 1)
+    col = np.clip(col, 0, 1)                      # boundaries only: the states have no details yet
     pc = np.r_[col, np.zeros((1, 3), np.float32)]
     lab = np.r_[pid, -1][ri]
     rgba = np.zeros(reg.shape + (4,), np.uint8)
@@ -1244,13 +1218,11 @@ def export_polities(out, width, ST):
     e = edges_of(lab) & (reg >= 0) & ((lab >= 0) | np.roll(lab >= 0, 1, 0) | np.roll(lab >= 0, 1, 1))
     rgba[e] = (15, 15, 15, 235)
     tiles.write_pyramid(rgba, out / "tiles" / "polities", MAX_Z, fmt="png", resample=Image.NEAREST)
-    big = po[:20]
-    layers.append({"id": "polities", "group": grp, "name": "Polities", "kind": "imagery",
+    layers.append({"id": "polities", "group": grp, "name": "States (boundaries; placeholder numbers)", "kind": "imagery",
                    "url": "tiles/polities/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [[x["label"], "#%02x%02x%02x" % tuple((col[code[x["code"]]] * 255).astype(int))] for x in big]
-                   + [["vassals, tributaries, protectorates and colonies: tinted toward their overlord", "#cccccc"],
-                      ["hatched: patchwork zones of many small polities", "#999999"],
-                      ["no colour: stateless land (bands, villages, wilderness)", "#444444"]]})
+                   "legend": [[f"{len(po)} states, numbered by population; inspect a point for the number", "#cccccc"],
+                              ["hatched: patchwork zones of many small states", "#999999"],
+                              ["no colour: stateless land (bands, villages, wilderness)", "#444444"]]})
     del rgba
     # fallen empires: newest on top, each with its colour and a dark rim
     ecol = _greedy_colors(len(emp), {}, 11)
@@ -1278,7 +1250,7 @@ def export_polities(out, width, ST):
     tiles.write_pyramid(rgba, out / "tiles" / "realms", MAX_Z, fmt="png", resample=Image.NEAREST)
     layers.append({"id": "realms", "group": grp, "name": "Realms below and above", "kind": "imagery",
                    "url": "tiles/realms/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
-                   "legend": [[x["label"], "#%02x%02x%02x" % tuple((rcol[k] * 255).astype(int))] for k, x in enumerate(rea)]})
+                   "legend": [[f"Realm {k + 1}", "#%02x%02x%02x" % tuple((rcol[k] * 255).astype(int))] for k, x in enumerate(rea)]})
     # human culture types (the culture palette), which shape the politics
     if (S14 / "culture.npy").exists():
         import colorsys
@@ -1299,7 +1271,12 @@ def export_polities(out, width, ST):
                        "url": "tiles/cultures/{z}/{x}/{y}.png", "maxZoom": MAX_Z, "show": False,
                        "legend": [[f"{x['name']} ({FORM[x['politics']]})", "#%02x%02x%02x" % tuple((ccol[k] * 255).astype(int))]
                                   for k, x in enumerate(cj) if x["population"] > 0]})
-    shutil.copy(S14 / "region_polities.json", out / "polities.json")
+    tab = json.loads((S14 / "region_polities.json").read_text())
+    tab["polities"] = [f"State {x['code']}" for x in po]           # placeholders until the states are worked through
+    tab["realms"] = [f"Realm {k + 1}" for k in range(len(tab["realms"]))]
+    if "zones" in tab:
+        tab["zones"] = [f"Patchwork zone {k + 1}" for k in range(len(tab["zones"]))]
+    (out / "polities.json").write_text(json.dumps(tab, ensure_ascii=False, separators=(",", ":")))
     extra["polities"] = {"url": "polities.json", "grid": "region"}
     return layers, extra
 
@@ -1501,7 +1478,7 @@ def export(out, planet):
         shutil.copy(notes, out / "notes.geojson")
 
     stats = {st: json.loads((ST / st / "stats.json").read_text())
-             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13", "s14", "s15") if (ST / st / "stats.json").exists()}
+             for st in ("s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10", "s11", "s12", "s13", "s14", "s15", "s16") if (ST / st / "stats.json").exists()}
     pdata = json.loads((S / "plates.json").read_text())
     grid = {"width": iw, "height": iw // 2}
     manifest = {
@@ -1583,6 +1560,7 @@ STAGE_MODULES = [
     ("religions", s13_religions),
     ("polities", s14_polities),
     ("migration", s15_migration),
+    ("religions placed", s16_faiths),
 ]
 
 
@@ -1590,7 +1568,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(BUILD / "site-data"))
     ap.add_argument("--cube-n", type=int, default=2048)
-    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+    ap.add_argument("--stages", default="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16",
                     help="comma-separated stages to (re)compute before export; 'none' = export only")
     args = ap.parse_args()
     from pathlib import Path
