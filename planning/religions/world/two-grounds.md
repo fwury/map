@@ -215,7 +215,7 @@ Six strands:
 
 ### VI. *Ralmetri Lām* (the age of plough, fence and rail; the last 300 years)
 - A third of the people settle. Among them, about sixty years ago, a woman remembered as
-  **the *Hitokhpārnu* (the Sod-carrier)** begins to preach that the two were always one *Hit*.
+  **The *Hitokhpārnu* (the Sod-carrier)** begins to preach that the two were always one *Hit*.
 
 ## History at a glance
 
@@ -248,7 +248,7 @@ Six strands:
 - **The *Khemwan* (the lake assembly).** Each summer the *Henudōholka* gather at the northern lakes for
   twenty days. Law is made there by acclamation, marriages are agreed, races are run, and
   the *henu* lays a green sod before the clans to be confirmed for another year.
-- ***rahseliholka*.** Boys who turn fifteen in the same summer are made one set, named for that
+- ***Rahseliholka*.** Boys who turn fifteen in the same summer are made one set, named for that
   year's foals. They ride and raid together for *Tsun Rō Rahkhumāka* and are then **unsaddled**
   in one rite, after which they may marry and may not raid. A set is a brotherhood for
   life, and it crosses clans.
@@ -260,7 +260,7 @@ Six strands:
   event worth keeping. Its keeper, an old woman, can tell the clan's history by taking
   the things out in order. It is the only archive on the steppe.
 - **The *Durukhomnwë*** ride a circuit of *Gāttalka* each travelling season.
-- **Dues.** A levy of horses (*rahhali*) to the *henu* at the lakes. *tsithalika* (well-fees) to the
+- **Dues.** A levy of horses (*rahhali*) to the *henu* at the lakes. *Tsithalika* (well-fees) to the
   *Gāttalsopnwë*. Gifts to singers. A fee to a *wakhpārnu*.
 
 ## The lore
@@ -270,7 +270,7 @@ Six strands:
   place, and most people never hear it straight through.
 - ***Sēwwatsika*** to *Dōchena*, sung by women at dawn. Their language is so old that
   the singers do not follow all of it.
-- ***rahseliwatsika* (set songs),** composed by each *rahselihol* (age-set) about itself, and mostly boasts.
+- ***Rahseliwatsika* (set songs),** composed by each *rahselihol* (age-set) about itself, and mostly boasts.
 - **The *Orwëri Khelan* (the elders' testimony),** held by the empire.
 
 ### What is argued about

@@ -153,7 +153,7 @@ there, and dug alone for a year. When he struck water he called to the road: *Ka
 - **One iron cup** is filled from the shaft. Everyone swearing that day drinks from it in
   turn, whoever they are and whatever they were. *Gāmyims* has few words: to draw for
   whoever asks, to sit in *Kansips* (the row), to stand at the well.
-- **the *Gāmyamarë* carry four things:**
+- **The *Gāmyamarë* carry four things:**
   - an iron cup (*qasungām*) at the belt, their own, from which a stranger may always ask to drink;
   - a coil of rope (*tsīl*), knotted to a length of nine arms;
   - a short blade (*tsitkāt*), for the well's defence and for nothing else;

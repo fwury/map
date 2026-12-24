@@ -129,8 +129,29 @@ What that means is the whole quarrel of the religion.
   reeds: rice, fish, flowers, sometimes blood. In the morning the *dukgām* is drawn up. If
   it comes up as it went down, the city is afraid.
 
-## *Khumāri Tāmbiks*: the descent of the year
+### The dead hours
 
+What people remember of their first night alone on the stair is much alike from city to city.
+
+One is let down at the change of the watch, by a rail worn to the thickness of a wrist. The person before
+finishes a breath, and one's own note goes in under it, and then the cloth of their coat goes by, and
+their steps, up, and up, for longer than seemed possible. Then there is the note. It comes back from the four walls
+a very little lower than one gave it.
+
+For an hour one is a person humming. The throat hurts. One thinks about one's bed, and one's marriage. The water is
+two steps down and gives no light at all, and one becomes sure that it is nearer.
+
+Later the note goes on and one is not certain who has it. It is in the stone of the step. It seems to be going
+down of its own accord and to be met. People have tried to say by what. *As when you put your ear to the
+side of a cow.* *As when somebody asleep in the same bed moves over.* It is a very great weight, quite
+close, being borne by someone, without a word, and it does not know that you have come. And in spite of
+that you find that you have started to lean, as one does without thinking beside a person who is
+carrying something.
+
+Then there are steps above, and a lamp set down on the third stair, and the next one's breath comes in
+under yours. At home there is honey cake. Nobody asks.
+
+## *Khumāri Tāmbiks*: the descent of the year
 - **Fates are fixed at *Haphiksri Wils*.** On that night, the tellers say, all the
   *gulikolka* speak together under the river, and what will happen to each city in the
   coming year is settled there.
@@ -283,7 +304,7 @@ It is made of six strands that do not quite agree:
   carried beyond *Tsōnu Hapmet* (the last dyke).
 - The human cities of the south-east form leagues, each of the cities on one *gulikol*,
   and keep their *tāmbiksëka* (descents) together.
-- *Tsapkhēwan*' teaching is first argued in public, by a Gulikhē woman who had gone
+- The *Tsapkhēwan* teaching is first argued in public, by a Gulikhē woman who had gone
   down as priest and come up, and who said only: *it is so tired.*
 
 ### VI. *Qasunwatsikari Lām*: noise (the last 400 years)
@@ -312,7 +333,7 @@ It is made of six strands that do not quite agree:
 - When ridden he is not addressed, does not eat in sight, and sits in a hall whose
   floor is under a hand's depth of water. What he says is taken down by priests who
   stand behind him and never see his face.
-- *Gurtsirnwëri Retā* (the Wakers' priests) are a body apart from every city's the *tāmokhtsapnwë*. They are
+- *Gurtsirnwëri Retā* (the Wakers' priests) are a body apart from every city's own *tāmokhtsapnwë*. They are
   learned, they travel, and they teach that the age of stillness is ending.
 - *Gulikhamhenuri Bēnka* (the throne's cities) drone on one note. A traveller on the river hears it rise
   from each city in turn and hand on to the next.
@@ -371,8 +392,57 @@ It is made of six strands that do not quite agree:
   lay down *of its own will*. In the south-east it was *made to*, by something that
   is not named.
 
-## The *tāmokhtsapnwë*
+### The lament for *Tsun Rō Tāmka*
 
+*It is in seven stairs, going down. The voice is the city's. A singer of the* Kolnemarë *gives each stair, standing, and
+the people take up its last line on the drone. No lamp is lit. On the seventh there are no words, and the note
+is let fall for the space of one breath: the only silence that is ever allowed on any stair of the deltas.*
+
+> **The first stair**
+> *I was swept. I was the swept one.*
+> *My dyers had blue hands. My ferrymen owed each other money.*
+> *You lay about me as an arm lies.*
+> *I did not feel it. Who feels an arm?*
+>
+> **The second stair**
+> *My king was dead and I wished to be seen to weep.*
+> *I said: let there be no sound in me.*
+> *I said: let there be ten thousand lamps.*
+> *How beautiful I was. I leaned over to look.*
+>
+> **The third stair**
+> *Something of mine went out from under me.*
+> *I thought, it is the grief.*
+>
+> **The fourth stair**
+> *Why did you turn from me?*
+> *Was it the light? I would have put it out.*
+> *Was it the quiet? I had only stopped to breathe.*
+> *I had a child on every step who knew the note.*
+> *You could have asked a child.*
+>
+> **The fifth stair**
+> *Now I am all lanes with no feet in them.*
+> *Fish go in at the assessor's door.*
+> *The dyers' blue went by me for a year.*
+> *I lie the way I was, and nothing lies about me.*
+>
+> **The sixth stair**
+> *You that are held, go home and lie down on your floors.*
+> *Say to the one beside you: is it quiet with you?*
+> *Do not be beautiful. Do not lean over.*
+> *And if you wake, and there is nothing there at all,*
+> *no weight, no warmth, a great ease in the dark,*
+> *get up. Get up. Sing anything.*
+>
+> **The seventh stair**
+>
+> …
+
+The wanderer who has led it does not take up the note again with the rest. That is how a city knows that it is
+over, and whose it was.
+
+## The *tāmokhtsapnwë*
 - A city's *tāmokh* has between seven and forty priests. They are chosen as children,
   by being brought to the lowest stair and watched.
 - They live beside the *tāmokh*, marry, and eat what the city gives.
@@ -458,7 +528,7 @@ There is no day of rest, and no festival with lamps.
 
 - The tellers have always said that *Nāhap* has no light in it. A noon without
   light is *Nāhap* coming up.
-- **the *tāmokhtsapnwë*** will double *Nukhwatsi*, and send the eldest down at
+- **The *tāmokhtsapnwë*** will double *Nukhwatsi*, and send the eldest down at
   *Mul Imëlkap*, out of season.
 - **The throne** will have the king ridden, and will ask *Hanë Guli* to rise.
 - ***Galpumisotaka*** will go down, all of them, and breathe.

@@ -127,7 +127,7 @@ the last sea, and everyone who carries its breath will go with it.
   company, sworn to its *hatkap* (captain) and to each other, is the body that worships.
 - **The oath** is sworn on the *kapala*, with *Sōkhmōr* in sight, each
   naming the others. It ends only by death or by the *hatkap*'s releasing.
-  Breaking it is the single unforgivable act: The *yimsokhnu* (oath-breaker) is put ashore on
+  Breaking it is the single unforgivable act: the *yimsokhnu* (oath-breaker) is put ashore on
   *Pumisena*, under *Sōkhmōr*, and left.
 - **The *hatkap* makes the offerings.** Before sailing, the first of the stores
   goes over the side towards *Sōkhmōr*. After a voyage, a share of everything
@@ -153,24 +153,24 @@ the last sea, and everyone who carries its breath will go with it.
 
 - **A voyage that is not told did not happen.** Each *hatsota* keeps a *watsipelnu*, who has
   been through *Sōkhmōr* and who sails.
-- **the *hatkhēwankhirsëka* (reckonings).** A *watsipelnu* holds the whole history of a *hatkhēwan*: every voyage,
+- **The *hatkhēwankhirsëka* (reckonings).** A *watsipelnu* holds the whole history of a *hatkhēwan*: every voyage,
   every death, every oath, in verse, back to the first who went in. To be
   left out of a *hatkhēwankhirs* is to be unmade.
 - **The *watsipelnu* judges.** At the winter feast the *watsipelnu* decides what will be said
   of each person that year. Lords fear their *watsipelnwë*.
-- *watsipelnwë* do not flatter *Sōkh*. The oldest verses address it as *Tē harnu, harnuta ratōlik* (you who could not die, and found someone who could).
+- *Watsipelnwë* do not flatter *Sōkh*. The oldest verses address it as *Tē harnu, harnuta ratōlik* (you who could not die, and found someone who could).
 
 ## *Sōkhin* and its *Inpirā* (seers)
 
 - **Once a year, at *Hūlnemar Nēr* (the still tide),** *Dōri Sōkhwahar* (the land Gate) opens. *Hatkapka* (captains) climb through
   *Sōkhmōr* on foot, roped together, to *Sōkhin*.
 - ***Sōkhinri Hīms* (the assembly in the Eye).** In *Sōkhin*, for nine days, no weapon is carried and no
-  feud is pursued. *hatkapka* settle the bounds of their raiding, hear charges
+  feud is pursued. *Hatkapka* settle the bounds of their raiding, hear charges
   of oath-breaking, and choose who leads if the fleet sails as one.
 - ***Sōkhinwan*** (the people of the Eye) are the descendants of those who stayed. They farm
   the old terraces in perpetual calm. They do not sail and have no breath, and
   are held in awe: they live inside the god.
-- **the *Inpirā*** are women of *Sōkhin*. A *hatkap* may ask one question a year.
+- **The *Inpirā*** are women of *Sōkhin*. A *hatkap* may ask one question a year.
   The *inpira* (seer) goes to the summit, *Hilchenari Kap*, where *Hanë Chena*'s heart once lay, sits a night,
   and answers in the morning. Their answers are short and are obeyed.
 - **What *Sōkhin* does not tell** it has not told in nine hundred years, and
@@ -242,7 +242,7 @@ the last sea, and everyone who carries its breath will go with it.
 | **Age** | About 900 years. |
 
 Being mid-sized and young, it is more of one piece than the great religions. Its inner
-variety is of four kinds: The *hatkhēwanka*, the *hatsotaka*' winter religion, *Nāchena*, and
+variety is of four kinds: the *hatkhēwanka*, the *hatsotaka*' winter religion, *Nāchena*, and
 *Sōkhin*.
 
 ## History in eras
@@ -284,7 +284,7 @@ variety is of four kinds: The *hatkhēwanka*, the *hatsotaka*' winter religion, 
 
 ### The quarrels
 
-- **the *hūlnemarë*.** A growing party of old *hatkapka* holds that staying is not
+- **The *hūlnemarë*.** A growing party of old *hatkapka* holds that staying is not
   shame: that *Sōkh* itself stayed, and that a people should be like its
   god. They are heard with fury and are gaining.
 - **Love or theft.** The *hatsotaka* tell that *Sōkh* loved *Hanë Chena*. The older
@@ -306,8 +306,48 @@ variety is of four kinds: The *hatkhēwanka*, the *hatsotaka*' winter religion, 
 
 Nothing is written. A *hatkhēwankhirs* is held to die if it is put on a page.
 
-## Through a life
+### From a *hatkhēwankhirs*
 
+*This belongs to a crew of the south Rim, now in its eleventh ship. The verses go by voyages, and a watch says six or
+eight of them. The* watsipelnu *who allowed it to be heard would not allow it to be written, and it was carried out by
+memory by a guest.*
+
+> *Then we went east for iron. Three-Fingers steered.*
+> *It rained on us like gravel on a lid.*
+> *We ate the sail-grease. We were very gay.*
+> *We lost the Cook, who sang, and lost the song.*
+>
+> *You who could not die, and found someone who could:*
+> *what did you want with him? He couldn't swim.*
+> *He owed me for a knife. He was afraid*
+> *of you, and every day got up and rowed.*
+>
+> *Then we went east. Three-Fingers' sister steered.*
+> *She had been told she could not, and she did.*
+> *We came in under cliffs so near the birds*
+> *walked over us, and one of them laid eggs.*
+>
+> *We took a town. I will not say we were brave.*
+> *They had gone up the hill and left the bread.*
+> *It was still warm. We sat down and we ate it.*
+> *No one looked up. Say that we ate their bread.*
+>
+> *Then we went east. I steered. There is no more.*
+
+The fourth of these verses has been struck out by three captains and put back by three poets. The last line is always the present
+one's, and is said by whoever has the watch.
+
+### Inside the wall
+
+People who have been through are asked about it all their lives and usually answer with a joke. What the old hands tell
+the young, in the boat, when it is too late to turn, is this:
+
+*You will not be able to hear. Look at the back in front of you. When you can't see that, hold the oar. When you can't feel
+the oar, you are still holding it. There will come a time when you know that it is not a wind, that there is someone,
+and that he is not angry with you, he has not noticed you, he is walking up and down. You will feel so sorry for him that
+you could step over the side. That is when we lose people. Do not get out to him. Row.*
+
+## Through a life
 - **Birth.** The child is carried to the shore and shown *Sōkhmōr*.
 - ***Pumibiks*.**
 - **The oath** to a *hatkhēwan*.
@@ -331,12 +371,12 @@ Nothing is written. A *hatkhēwankhirs* is held to die if it is put on a page.
 
 ## Meetings with other faiths
 
-- **the islands of *Hildō*** regard *Sōkhwan* with horror, as the
+- **The islands of *Hildō*** regard *Sōkhwan* with horror, as the
   people of the god that killed *Hanë Chena* and that crosses water. The *hatkhēwanka*
   return it as contempt for people who cannot leave their own beach.
-- **the *Kunaselyë*** (the sea-born) are the one people the *hatkhēwanka* cannot find, and they have
+- **The *Kunaselyë*** (the sea-born) are the one people the *hatkhēwanka* cannot find, and they have
   stopped trying. Some *hatkapka* hold that *Sōkh* does not see them.
-- **the *Wātdopnwë*** (the Carriers) have asked, three times in nine centuries, to be taken
+- **The *Wātdopnwë*** (the Carriers) have asked, three times in nine centuries, to be taken
   through *Sōkhmōr*. They have been refused by *Sōkhin*, not by the *hatkapka*.
 - **On *Sōkhalari Kunaderka*** the *sōkhala* stands in the yard of whatever temple was
   there, and the local god is given *Sōkh*'s share to hold for it.

@@ -157,7 +157,7 @@ land, the stone went cold in their hands. That night every island in the sea sho
 - **The dead go back into their *hildō*.** A person is buried in the island that
   holds their *selinod*, without a coffin, so that the *hildō* can take them. That is
   what the *hildō* is made of: *Hanë Chena*'s children, and everyone since.
-- **the *mulhatka* (bone-ships).** Those who die away are buried where they fall for three
+- **The *mulhatka* (bone-ships).** Those who die away are buried where they fall for three
   years, with the local *hildō*'s leave. Their bones are then lifted, washed in
   fresh water, and carried home. Black-hulled ships do nothing else. They are
   given the wind by every other vessel, and no raider touches one.
@@ -393,7 +393,7 @@ Nothing is written. Writing can be carried.
 - **Labour.** Thousands work for years on islands where they have no *soplēp*,
   and die there.
 - **The rising water.**
-- **the *Kunaselyë*** have begun to buy steamers.
+- **The *Kunaselyë*** have begun to buy steamers.
 - ***Selihil*.** Three peoples have asked to land on it. No *wāttsapnu*
   exists to answer.
 
@@ -401,9 +401,9 @@ Nothing is written. Writing can be carried.
 
 - The *wāttsapnwë* of *Dal Hilka* have said that the *hildōka* are uneasy and will
   not say more.
-- **the *Wātdopnwë*** mean to sail for *Hanë Chena* with the basket on the day of the
+- **The *Wātdopnwë*** mean to sail for *Hanë Chena* with the basket on the day of the
   dark noon, when, they say, *Sōkh* will not see them.
-- **the *Kunaselyë*** have told the port *wāttsapnwë*, for the first time in memory, that
+- **The *Kunaselyë*** have told the port *wāttsapnwë*, for the first time in memory, that
   on that day no ship of theirs will be at sea.
 
 ## The true layer
@@ -422,7 +422,7 @@ Nothing is written. Writing can be carried.
   and a half people who belong nowhere else, are attention. Something has
   formed in the open water that has no *hildō* and no shape. The *Kunaselyë* know
   it. It is not yet anything, and it is listening for what it is supposed to be.
-- **the *Kunaselyë* are unmarked** by any *hildō*, as the islanders say. No *hildō*
+- **The *Kunaselyë* are unmarked** by any *hildō*, as the islanders say. No *hildō*
   can see them or harm them. That is why *Sōkh*'s people cannot find their
   ships.
 - ***Selihil*** is a *hildō* with no attention at all: a power newly

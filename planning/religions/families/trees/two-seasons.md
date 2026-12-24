@@ -346,7 +346,7 @@ Nothing is scripture. Each of these is held by different people.
   - *The *Yūkgalri Garkhirs* (the hill recension).* The *Yūkchena* is the heroine, and *Gar* is the suitor she
     turned down.
 - **The *Gāmpelnuri Watsika* (the Songs of the Potter)** and of her followers: some two thousand, sung by women.
-- ***sōlruzhika* (seed strings).** Each shrine keeps its descent as a string of seeds, one from each
+- ***Sōlruzhika* (seed strings).** Each shrine keeps its descent as a string of seeds, one from each
   mother shrine back to the eldest.
 - **Almanacs** in the west and ***Hapkhelanka*** in the east.
 - **The *Pumitsapnwë*'s recipes,** which are secret and sung.

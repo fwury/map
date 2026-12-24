@@ -133,8 +133,37 @@ are to hold the wall or to get the prisoners out.
   are kept apart and carry no authority. She said she remembered nothing but the cold, and that
   someone had been glad to see her.
 
-## Practice
+### One passage in two renderings
 
+*Lines 4,110 to 4,127, which come after the first roll of the names. The words are not in dispute. Each school's
+children learn it to the same chant.*
+
+| *Talhol*, the coast's school | *Dophol*, the island school |
+|---|---|
+| *It is dark and we keep our order.* | *It is dark. We keep trying to stay in order.* |
+| *Each has a hand upon the next.* | *Each has hold of the next one's hand.* |
+| *What it has taken it does not give back.* | *What it has taken it has not finished.* |
+| *The first of us is silent now.* | *The first of us has stopped answering.* |
+| *Lay weight upon the lid.* | *There is a weight on the lid.* |
+| *Let it be heavy. Let it be the heaviest thing.* | *It is heavy. Oh, it is so heavy.* |
+| *Do not come near. Stand to.* | *Someone is near. Come down.* |
+| *We are on post.* | *We are here.* |
+| *Say the names.* | *Say our names.* |
+
+Of the last line but one, *Tsaptërdë* or *Tsidë*, it has been observed that the garrison uses both words every sixth
+day, and answers with the first for the dead and with the second for the living.
+
+### The dark passage
+
+The longest of *Mul Khorka* is two hundred and twelve lines, and its first word is a name. No one of the three hundred
+and more in the roll is called by it. *Nābeknu* is said to have slowed there, and to have spoken more softly than anywhere
+else, and when it was over to have wept without knowing why. The *khornwë* chant it once a year, on her day, facing the water, to
+no answer. About forty words of it can be read. They are *when, small, the warm side of, do not, shell, your turn,
+morning, I hid it, you, you, you*.
+
+*Kaphol* teaches that it is a cipher. Among the island people the mothers say that anyone can hear what it is.
+
+## Practice
 ### *Kunaret* (the Watch)
 
 - ***Nātsukhtsuzaka*** stand along three thousand kilometres of coast, each within earshot of
@@ -268,8 +297,20 @@ are to hold the wall or to get the prisoners out.
   one is a beach cobble scratched with a nail. Both are said to weigh the same on the
   wall.
 
-## The two parties
+### Her own words
 
+From *Nābeknuri Khirsëtsika*. They carry no authority and every household knows them.
+
+- *I went down for a shell. I saw a good one. That is all I was doing.*
+- *It was like when you come into a house and they have been talking about you, and they stop, and they are so pleased.*
+- *Ask the scribe. He was awake. I was only the pipe.*
+- *They tell me I was gone from one tide to the next. I would have said a breath.*
+- *I never learned to like the bells.*
+- *No, I do not know if it means come or stay. I have thought about it every day. I will tell you what I think, I think they
+  had not decided.*
+- (To a child who asked if it had hurt.) *Coming up.*
+
+## The two parties
 - ***Talhol*** (the coast; *Kaphol*; perhaps two-thirds). The order is to hold. *Dovar Harë* are
   dead and honoured. Nothing is to be done with *Kham* but keep it shut, and anyone who proposes
   to open the *kaptal* for any reason is doing *Kham*'s work.
@@ -280,9 +321,9 @@ are to hold the wall or to get the prisoners out.
 - **Between them:**
   - ***Tsukhhol*** (the Line-keepers), who hold that the *tsuzaka*'s business is measuring, and that
     both parties are guessing;
-  - **the *Kunakhulnwë*** (the Listeners), deep-water fishermen who say they hear *Dovar Harë*,
+  - **The *Kunakhulnwë*** (the Listeners), deep-water fishermen who say they hear *Dovar Harë*,
     and who write down what they hear in the letters of *Nātsukhka*;
-  - **the *Hakarë*** (the Lightened; condemned), who hold that the weights are murder and the
+  - **The *Hakarë*** (the Lightened; condemned), who hold that the weights are murder and the
     sea needs no help.
 
 ## Meetings with other faiths

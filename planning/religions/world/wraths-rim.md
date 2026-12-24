@@ -45,8 +45,30 @@ It was not all kindness.
 
 Nobody in the valleys knew that the shrine was anything else.
 
-## What happened
+### What was handed over
 
+None of it was meant to be remembered. Since the hill was opened it has been coming home. A woman peeling turnips
+finds that she is furious about a gate. She has no such gate. Her grandmother's grandmother did. The hill families have
+begun to tell one another what arrives, in the evenings at the west rim, and sort out whose it was.
+
+> *My brother sold the bull and told me it had died.*
+>
+> *She said it in front of them all, and she knew what it would do.*
+>
+> *I was eleven. I carried it up here inside my shirt.*
+>
+> *He never hit me. I want it known that he never once hit me. I would like to give you the rest of it.*
+>
+> *I waited at the ford until it got dark, and then I waited.*
+>
+> *They paid in bad coin. It is not very much. My mother says to bring you even the small ones.*
+
+Each of these came back with its heat still in it, to someone who had not earned it. Some of the thirty killings were about
+that. But others have sat down with a stranger's great wrong in their lap, and found that after three hundred years
+nobody else in the world was ever going to be angry on that girl's account, and that they were willing. They say it is not
+like one's own. It is heavy, and it does not burn. They suppose that that is what he found.
+
+## What happened
 Twelve years ago a railway company cut through the hill for an ore line. The charge that
 opened the cutting took the shrine with it.
 
@@ -126,8 +148,21 @@ opened the cutting took the shrine with it.
 - They take no side. The *Kostsapnwë* have twice tried to have them removed by the
   magistrate, who can find no law against sitting.
 
-## The others
+### What the nine ask
 
+They ask it once each night, all together, not loudly, at the hour when the fires on the other side have burned down. The
+wording was settled between them on the road.
+
+> *You are held by those who curse, and by those who were cursed. You are held by the ones over there, who need you to
+> strike. You are held by the ones in the office, who need you to stay. You are held by her.*
+>
+> *We need nothing. If you want to put any of it down, there are nine pairs of hands.*
+
+Then they wait until it is light. A shepherd's boy who sat with them for one night, for the warmth, told his mother that something
+had come and looked at them over the edge for a long time, and that it had looked the way their dog did, the winter it
+came back.
+
+## The others
 - **The children.** The *Retaselyë* of the three valleys. Their parents are mostly
   *Taltsiwurnwë*. The *Kostsapnwë* want them, the *Tē Tsefarë* pet them, and the children themselves
   like the nine on the south rim, who do not ask them anything.

@@ -80,8 +80,46 @@ everybody else trusts to witness that a thing is over.
 | The last century | Mills, railways and paper empires multiply debts and records. The lay following doubles. States begin to regulate deathbed forgiveness. |
 | The last 30 years | *Wīssotaka* are built on *Dū Dō* (the dead coast, "the silent land") in the northeast. The *Hattsapnwë* go to *Dek* (the Horn, the horned god) under his temple, and are asked about *Garwan* (the Monsoon) and about the power at *Sēmdirka* (the Terraces, "the grave-steps"). |
 
-## Belief
+### *Evar Har*, as it is told at one house
 
+*Nothing is written, and each house lets its wording drift. This was heard in the south, at a wall, from an old
+monastic who was mending a sieve.*
+
+The great god had many mouths and had eaten a small one. I don't know what it was a god of. Frogs. A bend of a
+river. It had forty families. And their priest came after it, to the place where the small shrine had been, inside
+the big shrine, behind a door where they kept the brooms. He sat down among the brooms.
+
+He could hear it. It was being used. It was holding up some little corner of the great one's glory, as you
+might set a child to hold a tent-pole, and it had been told that if it let go everybody would die.
+
+So he said: *Nobody will die.*
+
+It said: *They gave me milk.*
+
+He said: *They were glad to. It is given. Nobody is keeping count of the milk.*
+
+It said: *I never sent the rain that year.*
+
+He said: *They know. They have forgiven you. Some of them have forgotten it.*
+
+It said: *Who will they ask?*
+
+This is where he stayed so long, on that. Some people tell it as one night. It was a whole season, and he ate what the
+sweepers brought. He did not have an answer. He could have said, *They will ask the great one,* but it was in there, it
+knew what the great one was. In the end he told it the truth. He said: *They will not ask. They will manage. Some of
+it they will manage badly. You did not fail to teach them, it is only that they are grown.*
+
+And it was quiet, and then it said: *What about you?*
+
+He had not thought of that. He had walked four hundred miles because he could not bear it to be alone. So you see who had
+hold of whom. He sat there with the brooms and he undid that one too, and I believe that was the hard one. He said:
+*I will miss you, and I do not need you.*
+
+And it said, *Oh,* the way you do when you put down a bucket and look at your hand.
+
+Then there wasn't anyone there.
+
+## Belief
 - ***Tsapka*.** A *tsap* is anything that binds one person to another person, a thing or a power:
   owing, being owed, a promise, a grudge, an office, a possession, a worship. *Tsapka* are not evil.
   They are how a life is lived. But each one is a line by which something has you.
@@ -129,11 +167,11 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
   has their own *Tsaptsōri Imëlka* (settling season, "the days of hold-ending").
 - ***Mōs Tsefar Nodarka*** (the three given knots) are tied first and cannot be untied by the
   wearer:
-  - ***selinodar*** (birth, "child-knot"), untied by a parent, or whoever raised you, when they
+  - ***Selinodar*** (birth, "child-knot"), untied by a parent, or whoever raised you, when they
     judge they have finished;
-  - ***khilanodar*** (name, "name-knot"), untied by one's neighbours, who give up the right to call
+  - ***Khilanodar*** (name, "name-knot"), untied by one's neighbours, who give up the right to call
     on you by it;
-  - ***niknodar*** (being needed, "asking-knot"), untied by those who depend on you.
+  - ***Niknodar*** (being needed, "asking-knot"), untied by those who depend on you.
 
 ### *Oruwīs* (the Release)
 
@@ -151,8 +189,22 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
 - **Why other faiths fear it.** Wherever the old hold authority, a rite that retires them willingly
   is a threat. It is why the *Ruzhiwānwë* were burned.
 
-### The forgiving of debts
+**What is said at it.** The elder sits on a low stool in the middle of the room with one foot out. Those who hold the
+knots come up one at a time, kneel, untie, and speak. Every family finds its own words within these:
 
+> THE ONE WHO RAISED THEM, or whoever stands for that dead: *I had you to finish. I have finished. There is nothing I would do over.*
+> (It is allowed to say: *There are some things I would do over.* Then the elder must answer: *They held.*)
+>
+> THE NEIGHBOURS, together: *We called and you came. We will not call.*
+>
+> THE CHILDREN, eldest first: *I can cook. I can bury. I can be wrong without you.*
+> THE YOUNGEST, last: *I do not need you, and stay to supper.*
+
+At the youngest's words most elders laugh, and it is then that most families weep. The cord lies on the floor. For
+the first time in sixty or seventy years there is nothing at the ankle, and people always look down at it, and move the
+foot about.
+
+### The forgiving of debts
 - **A creditor cannot die clean.** Every debt owed to a person must be collected or forgiven before
   they die. In practice the dying forgive.
 - ***Harnutsims*** (the Remission, "the dying one's mercy") is the deathbed act: the debtors are

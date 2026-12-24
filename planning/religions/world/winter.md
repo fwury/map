@@ -298,7 +298,7 @@ The faith's worst sin is the thing held back, and its institutions are full of i
   stopped for *Yap Lū Kan Dōlnwë* before any share was offered. What turns her is being
   met: a people standing at its doors, whole. *Yakbēn* fell because its king
   sent others to stand for him. This is the teaching of the south and of *Wekhatsemka* (the silk valleys).
-- **the *Kumsulnwë*** hold that she does not want anything, and that this is the
+- **The *Kumsulnwë*** hold that she does not want anything, and that this is the
   secret.
 - **A hard school in the east, *Tsikhsjila* (the count-school),** holds that *Tsepyims* has a term. She agreed for
   a number of winters known only to her, and she is counting towards it.
@@ -508,7 +508,7 @@ Summer has no great observance. It is the time for work.
 - **Easy winters.** The young in the west say that she has gone, or never was.
 - **The kings' lands.** A third of the best land in the east feeds eleven dead
   households, and the living are short.
-- **the *Kumsulnwë*** have begun to come down. They say that the easy winters are
+- **The *Kumsulnwë*** have begun to come down. They say that the easy winters are
   not a mercy, and that they have lost her pace because she has changed it.
 
 ## At *Lam Mukimël*
@@ -517,7 +517,7 @@ Summer has no great observance. It is the time for work.
   year, when nothing has been gathered in and no share is laid.
 - **The temple** has ordered a second gathering-in and a second share.
 - ***Gorhufari Henudō*** will stand, every person, at the mouth of *Hanë Gorhufa*.
-- **the *Kumsulnwë*** will be on the ridge.
+- **The *Kumsulnwë*** will be on the ridge.
 - ***Tsikhsjila*** holds that this is the number she was counting to.
 
 ## The true layer
@@ -533,13 +533,13 @@ Summer has no great observance. It is the time for work.
   their holy places, in their names' hearing, is attention given to them. It
   has been given evenly, *duru* by *duru*, for millennia. That is why Selidō has
   thousands of small living gods and, apart from her, no great one.
-- **the *harkhilanwë*' authority is real** for the same reason. A god that has been
+- **The *harkhilanwë*' authority is real** for the same reason. A god that has been
   called by the same words for forty generations comes to them.
 - **The kings hold nothing.** The attention given to them goes nowhere. It is
   the one great waste in the system.
 - ***Yakbēn* happened.** A capital that knew its measure was short
   believed, to a person, that she would come through.
-- **the *Kumsulnwë* are right about the count.** She takes the form of what is
+- **The *Kumsulnwë* are right about the count.** She takes the form of what is
   feared, and what people fear is loss. As wages replace stores and the
   unclaimed fill the towns, the *duruka* go unfed and the *dōharë* thin.
   Each winter she is larger in proportion to them.

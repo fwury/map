@@ -153,7 +153,7 @@ Ortsu*, "I am of the Crane River").
   die. No fixed gender; any two may marry.
 - **Marriage:** wedded gods fed as one become one, stronger. Every human marriage weds the two
   family gods; the *sotahar* (household god, "house-god") is their child. ***Holnod*** (divine
-  incest, "kin-wedding"; close lineages) is forbidden ("sickly matches"). ***dopnodka***
+  incest, "kin-wedding"; close lineages) is forbidden ("sickly matches"). ***Dopnodka***
   (theft-weddings, "taking-weddings"; without the peoples' consent) are the gravest sacrilege.
 - **Gods marry in bodies.** A god has no hands to pour with and no mouth to consent with, so
   each god at a wedding is carried by a human ***harhaknu*** (bearer; see "The *harhaknwë*"
@@ -653,13 +653,13 @@ No fixed rhythm and no rites in their own eyes, only habits:
   habit, into the street's cistern or a neighbour's plants.
 - **The *Wahar Khemtsi*** (the Open Basin)**:** meets at a public cistern or well whenever the
   street has business (in Polity 3's cities, usually the 10-day market day): street matters, then
-  **a *retar*** (a finding, "what was found") presented with its evidence and questioned
+  **A *retar*** (a finding, "what was found") presented with its evidence and questioned
   (*Wimwëhak*, "holding up the water to the light").
 - **The *Tsukhjits'hak*** (the Extension, "the building-up of the Tables")**:** *tsitholka* add
   births, deaths, weddings and local gods' fortunes to their *Tsukhjitska*; some without a break
   for three centuries.
 - **Yearly:** ***Dokhri Imël*** as study (reports published, denounced by the *Harholretā*);
-  **the *Tekuri Imëlka*** as a politics lesson ("*Tekuhar* was a treaty, and the treaty failed");
+  **The *Tekuri Imëlka*** as a politics lesson ("*Tekuhar* was a treaty, and the treaty failed");
   ***Orutsukhnuri Imël*** (the Tabulator's Day; reading, feast, *retarka* honoured).
 - **Life-cycle:** birth as a record entry and feast, ordinary names; **the *Kan Retar*** (the
   First Finding) at about 15 (many also do the *Tsitbiks* "as a walk"); marriage as a contract

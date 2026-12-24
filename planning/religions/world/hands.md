@@ -389,7 +389,7 @@ About one adherent in ten is not human. They draw from the *Okhtsōp* with every
 
 The small gods were here before the war and are unchanged by it.
 
-- ***tsitpirā* (well-wives).** One old woman in each farm village tends the well god, and cleans and
+- ***Tsitpirā* (well-wives).** One old woman in each farm village tends the well god, and cleans and
   dresses the well each spring.
 - ***Jenokhnwë* (barley men),** who cut the first and last of each field and are paid in beer.
 - ***Rahkhornwë* (mare-speakers)** among the herders, for the god of each herd.

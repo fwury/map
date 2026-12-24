@@ -144,10 +144,10 @@ What the daughters believe about her:
   time, and being struck from a cord is the worst punishment there is.
 - **Virtues:** *uza* (remembering), *ebtsirs* (feeding), *tsips* (keeping), and *nod* (tying: marriage, adoption, oaths).
 - **Sins:**
-  - *okh* (cutting): kin-murder and disowning;
-  - *hanëtsap* (hoarding): refusing *Kan Halitsot* (the first spoonful);
-  - *liks* (forgetting): neglecting the dead;
-  - *hapnems* (drowning): letting a child die untended. Child neglect is the gravest crime in every church.
+  - *Okh* (cutting): kin-murder and disowning;
+  - *Hanëtsap* (hoarding): refusing *Kan Halitsot* (the first spoonful);
+  - *Liks* (forgetting): neglecting the dead;
+  - *Hapnems* (drowning): letting a child die untended. Child neglect is the gravest crime in every church.
 - **Endings:**
   - the *Ruzhichenari Sota*: *Kan Ruzhi* (the Last Knot), when everyone is tied into one cord;
   - the *Jenchenari Sota*: *Tsōnu Ips* (the Last Feast);

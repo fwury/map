@@ -350,7 +350,7 @@ It is made of eight strands:
 - The jar and the *jēp*, bought from the order.
 - A landing fee at every *dertër*.
 - Lodging, which the *Beknuri Gām* covers for the poor and nobody else.
-- *orkaphalika* (bridge tolls), kept by the *orkapsipsëka* (bridge shrines).
+- *Orkaphalika* (bridge tolls), kept by the *orkapsipsëka* (bridge shrines).
 - Cohort levies and *wansotahalika* (lodge dues).
 
 ## The texts
