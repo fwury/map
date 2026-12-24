@@ -1,5 +1,7 @@
 # Dossier: Nuhmise
 
+> **Rejected by the author, 2026-12-24** ("a different angle, a different creative style… doesn't make sense, and a lot of the choices are random"). Do not reuse the three seats, the mouths, the wardens, the child-judge or the tenth emperor.
+
 *State 1. Third version, 2026-12-24, for the author's reading. Nothing here is approved. Offices, guilds and customs without a name yet are in lower case.
 They go to the conlang session once the author has approved them. Population and religion figures are from Stages 14 to 16.*
 

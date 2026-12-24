@@ -15,7 +15,9 @@ changes from the main session are marked **(proposed)** until the author approve
   no plain feudal kingdoms. States should differ from one another as the nations of the Earth do.
 - **Dossiers are given in the chat**, not only as files (author, 2026-12-20).
 - No wry tone; practice and daily life carry the culture sections.
-- State 1 is *Nuhmise*: `drafts/nuhmise.md`, awaiting the author's reading.
+- **Every choice needs a cause (author, 2026-12-24).** Start from the land, the resources and the history, and let government, work and customs follow from them.
+  No abstract conceit with customs hung on it. Offer short pitches before a full dossier.
+- State 1 is *Nuhmise*: three drafts written, none approved. New angles are being pitched in the chat.
 
 ## Order
 
