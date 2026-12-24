@@ -243,7 +243,7 @@ there, and dug alone for a year. When he struck water he called to the road: *Ka
 - **The blade.** A peaceable school, *Dūkātjila*, holds that the seventh armed the people for one
   danger, which has passed, and that a sworn person hiring out as a soldier has sold the
   well's defence. Most of *Lamtsitwan* live by exactly that.
-- **Rank.** Old rank has crept back in marriage. a *hapdopnu* (drawer) of high family may sit in the
+- **Rank.** Old rank has crept back in marriage. A *hapdopnu* (drawer) of high family may sit in the
   row and still not give a daughter to a *hapdopnu* of low family. Every Fifty denounces it
   and few have ended it.
 - **Women.** Women swear, carry the cup and sing. In practice few sit among a deciding *tsunhol* (a five). *Pirāri Tsitka* (the women's wells), kitchens kept and governed wholly by sworn women, are forty

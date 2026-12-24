@@ -9,7 +9,7 @@ and the revised cosmic plots (`options/IDEAS-3.md`, `sacred-history/cosmic-plots
 1. the moon's debt as a ledger (the temples' storm insurance);
 2. *Wīslakhu* (the Ending) was born here, and *Oruokhnu* (the First Knife) was its founder's
    student;
-3. the *Hattsapnwë* (the Ferrymen) against the *Harokhnwë* (the Cutters);
+3. The *Hattsapnwë* (the Ferrymen) against the *Harokhnwë* (the Cutters);
 4. the kept dead of *Holsël* (the Reunion) as deserters from *Garwanri Khēwan* (the Host of the
    Rains), and the advance consent of the *Nalnwë* (the Lovers);
 5. *Okhtsot* (the Knife) looks at *Sēmdirka* (the Terraces);
@@ -412,7 +412,7 @@ knife).
   to a beloved god, usually the *imëlhar*; songs, marriages and martyrs.
 - ***Wahar Khelan*** (the Open Archive; new; scholars, *Hir Hali*, foreign academies): unseal the
   *Okhri Khelanka*. *Yap Lū* refuse.
-- **Folk:** the *imëlhar* as personal patron; *imëlhar* charms; offerings saved for *harri imël*
+- **Folk:** The *imëlhar* as personal patron; *imëlhar* charms; offerings saved for *harri imël*
   (the god's day).
 
 ### Two trades that end gods
@@ -568,7 +568,7 @@ their god ***Nalar*** (the Beloved) or ***Hurtsi*** (the Small Lamp; never *Sukd
   of age; marriage under the full *Danin* at the spring tide, shells exchanged, *Nalar khulnu*,
   "the Beloved as its witness"; the body rowed out and lowered into *Nalar*'s spring tide by
   lamplight.
-- **Signs:** a *Kunawë Hurtsi* at the new *Danin*; an *okhkheli* (a crescent fish-hook) on a cord;
+- **Signs:** A *Kunawë Hurtsi* at the new *Danin*; an *okhkheli* (a crescent fish-hook) on a cord;
   the greeting *Hanë nērka!*, "good tides".
 
 ### Organisation and places

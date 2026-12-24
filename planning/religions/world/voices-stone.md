@@ -61,8 +61,41 @@ this will happen to oneself.
 - **After,** a meal is eaten on the *tsirksips*, and a share is left. Everyone knows the dead do not
   eat it.
 
-## The year and a life
+### One family's ledge
 
+A visitor who had the trust of a house in the eastern valleys sat through a calling, and wrote down
+what was given back, in order, with what she was told in a whisper about each.
+
+| What the cliff said | Who |
+|---|---|
+| *Is the gate shut?* | A great-grandfather. It was. |
+| *Oh, there you are.* | His wife, eleven years after him. Nobody had come in. |
+| *Is it morning?* | A child of two days. The words are not hers. |
+| *Not that one, the blue.* | An aunt. They have never found out. Every blue thing in the house has been held up at the ledge. |
+| *I am not afraid, I am only cold.* | A son, brought down from the pass. |
+| *Is it morning?* | A herdsman who died alone. |
+| *Tell her the whole of it.* | A grandmother. Her daughter, who called it, stopped there for a while. |
+| *That was good soup.* | An uncle, the most loved voice on the cliff. The young ones always ask for him, and he is kept until last, so that people can go home. |
+
+It takes less than an hour. Between one voice and the next they wait until the gorge is quite
+empty. Those who have done it all their lives say that this is the part they come for: not the voice,
+but how long the mountain goes on holding it, further and further in, when it could have let go.
+
+### *Kumri Mēltsips*
+
+At the great cliffs in the still weeks of midwinter it is another thing. Forty lineages stand
+along the ledges at *Lamtsem* in the snow, some thousands of people in black feathers, and nobody
+coughs. The oldest lineage gives first. By the third hour, voices are being called from ledges out
+of sight of one another. The seven answers of one run into the first of the next, and the gorge is full of
+the dead of six thousand years, all speaking quietly about gates and weather and somebody's supper.
+
+People who have heard it say that at some point one stops listening for one's own. No god is
+seen or spoken to. There is only an attention so great and so old that everything anyone ever
+said is still being heard by it. Then the last echo goes, and the snow can be heard
+falling. That silence is the prayer, so far as they have one. The keepers let it last until someone's child
+asks something.
+
+## The year and a life
 | When | What |
 |---|---|
 | **Calm nights**, any season | Families at their ledges |

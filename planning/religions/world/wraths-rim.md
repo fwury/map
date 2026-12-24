@@ -131,7 +131,7 @@ opened the cutting took the shrine with it.
 - **The children.** The *Retaselyë* of the three valleys. Their parents are mostly
   *Taltsiwurnwë*. The *Kostsapnwë* want them, the *Tē Tsefarë* pet them, and the children themselves
   like the nine on the south rim, who do not ask them anything.
-- ***Gurarë*** (the woken)**.** Perhaps seven so far. They were scholars of a people dead twenty
+- ***Gurarë*** (the woken). Perhaps seven so far. They were scholars of a people dead twenty
   thousand years, and they have been mad for nearly all of it. Lucidity comes for an
   hour, then a day. Most of them want to die. One wants to teach.
 - **The company,** whose lease runs for another six years, and whose surveyors have

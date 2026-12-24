@@ -179,7 +179,7 @@ It is made of eight strands:
 
 1. the household's daily turning-over;
 2. the old cults of *Epnwë*, which need no people;
-3. the *Tsipsdertërka* (the ladder of giving), which is the social order;
+3. The *Tsipsdertërka* (the ladder of giving), which is the social order;
 4. the reciters' schools;
 5. the societies of *Tsōpkhornwë*, which are the brewers' lodges;
 6. the sharing communes of *Kheliwan*;
@@ -299,7 +299,7 @@ of what they hold is called ***Yetskhirs*** (the Hundred): hymns to *Epnwë*, fe
 
 ## The poets' state
 
-- ***Watsikhims*** (the contest)**.** Candidates compose aloud on a set theme before judges and a crowd. The
+- ***Watsikhims*** (the contest). Candidates compose aloud on a set theme before judges and a crowd. The
   poems are not written down. The best are remembered by whoever cares to.
 - **Offices** are held for nine years and may not be held twice.
 - **Tax** is taken in rice, cloth and labour and spent within the year.

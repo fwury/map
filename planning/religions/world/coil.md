@@ -232,7 +232,7 @@ Everything turns on what *Hanë Guli*'s stillness is.
 It is made of six strands that do not quite agree:
 
 1. the Gulikhē cave rites and the breath;
-2. the *tāmokh*, *Nukhwatsi* and the *tāmokhtsapnwë*;
+2. The *tāmokh*, *Nukhwatsi* and the *tāmokhtsapnwë*;
 3. *Khumāri Tāmbiks*, and what kings owe;
 4. the laments, and the wandering people who carry them;
 5. the throne and *Gulikhor*;

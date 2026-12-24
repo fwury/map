@@ -12,7 +12,7 @@ and the revised cosmic plots (`options/IDEAS-3.md`, `sacred-history/cosmic-plots
 2. *Tsefar Rukhnwë* (the licensed liars);
 3. the dead of *Holsël* (the Reunion) in court;
 4. a god answers a summons;
-5. the *Hattsapnwë* (the Ferrymen) of *Wīslakhu* (the Ending) at *Hanë Nemar Harsota* (the
+5. The *Hattsapnwë* (the Ferrymen) of *Wīslakhu* (the Ending) at *Hanë Nemar Harsota* (the
    Stripped Temple at the old capital);
 6. three bids on *Lam Mukimël* (the Long Eclipse);
 7. renames: the "Waking" of *Dek* (the Horn) becomes *Dekri Sotawëbiks* (the Homecoming), and the

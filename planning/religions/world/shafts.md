@@ -44,7 +44,7 @@ About 9M keep the full form.
   along the edge. Light is the only wealth. People know to a finger what their neighbours
   hold, and say *Sa rokë lā* (broad) or *Sa jiw lā* (narrow) of a person as others say rich or poor.
 - **The *rānwekha* (the veil).** Anyone going to the surface by day goes veiled. One does not stare at a
-  the *Darwim*.
+  *Darwim*.
 
 ## The *Darwimë* (the Visitors)
 
@@ -75,8 +75,34 @@ About 9M keep the full form.
   agreed on his note. Three families farm his edge, and the keepers of the cavern have not
   yet said whether he is a *Darwim* or an *okhwim* (a wound).
 
-## The *Dumka* (the Hollow Hours)
+## The coming
 
+Those who keep it describe the same thing in every cavern. For most of the day the dark is
+full: walls, neighbours, the slow roots, the water far down. Everything is known at once and
+nothing is separate. Then a grey thread stands in the air, high up, where the roof is open. It
+has no weight and no inside. The sense that reads everything else reads nothing there. It is
+the one thing in the world that a Hanëinkhē cannot know except by seeing it.
+
+It thickens and comes down. Dust turns in it. It touches the floor, and the moss goes
+green from one side to the other, and the smell of the forest changes. People feel it on the
+shins first, across the distance of the strip. Nobody speaks. The hum begins with the oldest
+and is taken up by the rest, and by then the *Darwim* is among the ferns and has begun to walk.
+
+*It is like being called on,* people say, *by someone who has walked a long way and will not say
+why.*
+
+A child of four or five sits between two grown people, and is asked, very low:
+
+> *Who is it?* — *It is she.*
+> *Where has she come from?* — *We do not ask her.*
+> *What has she brought?* — *We will see when she has gone.*
+> *Where do you put your feet?* — *Here.*
+> *And if she comes to you?* — *I go back as she comes on.*
+> *And if she goes from you?* — *I stay where I was.*
+
+The last answer is the hardest to teach. All children, when the light draws off, lean after it.
+
+## The *Dumka* (the Hollow Hours)
 Once or twice a year all the *Darwimë* go grey. For a few minutes, or an hour, the people's
 sense of the world blurs. The stone feels thin. The person beside them feels far off. These
 are the ***Dumka***.
@@ -88,8 +114,33 @@ are the ***Dumka***.
 
 Every kingdom of the *Darhufari Dōka* has such a wall, and the oldest go back four thousand years.
 
-## The year and a life
+### From a wall
 
+A cutter adds a few words beside the mark if there was anything to add. These stand together
+on the *Dumri Wār* under *Aru Rokë*, over some eleven centuries. They are read aloud to every new cutter,
+who has to learn from them what is worth cutting.
+
+> *A shallow one. Goats uneasy before it.*
+>
+> *To the second knuckle. We held. The child next to me asked if I was still there.*
+>
+> *Deep. An old man who had not spoken since his fall said his wife's name, clearly, and then was as before.*
+>
+> *Shallow. Nothing.*
+>
+> *Shallow. Nothing.*
+>
+> *I could not feel the wall I was cutting. If this mark is badly made, that is why.*
+>
+> *Deep. Someone laughed. I have asked and nobody will own to it.*
+>
+> *My first. My teacher held my belt.*
+>
+> *To the wrist. We had been quarrelling on this edge for nine years. In the grey I had hold of a hand and it was his.*
+>
+> *Shallow. My last. My pupil held my belt.*
+
+## The year and a life
 - **The *Khemhīmsëka* (the Plunges).** On the two days when a shaft falls straight to its pool, people say
   *Darwim hap ep* (the Visitor drinks). Nobody sleeps. Hums rise from every edge in the cavern. Couples marry at the
   edge on those days.
@@ -169,7 +220,7 @@ there.
 
 ## Where they disagree
 
-- **The *Wēkpelnwë* (the lamp-makers)** say light can be brought where no the *Darwim* comes, with mirrors and lamps.
+- **The *Wēkpelnwë* (the lamp-makers)** say light can be brought where no *Darwim* comes, with mirrors and lamps.
   A seafaring state that rules one colony of caverns pays them. Everyone else calls it
   seizing a god.
 - **The *Lam Mukimëlri Dāmnwë* (the watchers of the long hollow).** The scholars have reckoned that the longest eclipse in
@@ -203,19 +254,19 @@ there.
 ## Who else keeps it, and what it is kept with
 
 - **Membership is by holding an edge.** A person belongs to the shaft they sit by. One who
-  marries onto another edge changes the *Darwim* and note. One who loses their strip belongs
+  marries onto another edge changes *Darwim* and note. One who loses their strip belongs
   nowhere until someone lets them sit.
 - **The Gawipakh** of the cavern mouths, about one in seven on the plain, are welcome at the
   edge and keep the greeting. They do not feel the *dum* and think the walls a harmless
   obsession. They are the ones who trade the caverns' fruit above ground.
 - **The *Rānwekhawan*** in foreign cities keep two calendars and two sets of feasts, the city's by
   day and their shaft's at its hour. Their children mostly keep only the first.
-- **Stacked with the moon faiths.** the *Mukalawan* keep the Lesser Moon as their
-  the *Darwim*, and many of their neighbours keep faiths in which the moons are guilty or
+- **Stacked with the moon faiths.** The *Mukalawan* keep the Lesser Moon as their
+  *Darwim*, and many of their neighbours keep faiths in which the moons are guilty or
   grieving. The forest Hanëinkhē borrow those stories freely and keep their own courtesy
   under them.
-- **The *Nāretā*** serve clients of every faith and take on something of each. a *nāreta* will swear by a client's gods without discomfort, having none that visit.
-- **What it has absorbed.** the feasts of the *Khemhīmsëka* were once rain feasts of the plain's humans,
+- **The *Nāretā*** serve clients of every faith and take on something of each. A *nāreta* will swear by a client's gods without discomfort, having none that visit.
+- **What it has absorbed.** The feasts of the *Khemhīmsëka* were once rain feasts of the plain's humans,
   held at the same two times of year.
 
 ## What is breaking now

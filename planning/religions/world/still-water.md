@@ -55,7 +55,7 @@ day, and most of the religion is in how a person behaves near it.
   the surface, warm, one breath to a name, so that the steam lies on the water. The
   household sits on the bank behind. Nobody speaks until the eldest stands. Then
   somebody says *Sofar* (settled), and the evening goes on.
-- **Eight names an evening.** A clan keeps sixty-four dead, its *khilapumi* (*khilapumi*), in order of age.
+- **Eight names an evening.** A clan keeps sixty-four dead, its *khilapumi* (the ring of names), in order of age.
   Eight still evenings take a household through the whole *khilapumi*, and then it begins
   again. A child of ten knows whose evening it is.
 - **In the wet months** there may be no still evening for weeks. The dead cannot be reached
@@ -71,8 +71,48 @@ day, and most of the religion is in how a person behaves near it.
   there.
 - **The fish of the *holkhem*** are not eaten, except one, at a funeral.
 
-## The year
+### *Khemrits*, the sight
 
+A person goes in as far as the chest and lies back until the water closes over the face. The inner
+eyelid comes across. For a time there is only brightness, with leaves in it, and one's own slow
+heart. The cold comes up from the mud and the thoughts go far apart.
+
+Then one is being looked at. It is always that way round. The old say that nobody has ever *found*
+one of the dead by searching. One lies still, and lets the surface be a surface, and at some point it has
+a face on the other side of it, at about the distance of a person leaning over a cradle. There is no
+colour in it. It does not smile. Its whole being is in its looking, and it seems to have been
+looking for a good while before one noticed.
+
+People weep down there, and come up with dry faces.
+
+### An argument at supper
+
+*It was heard in the delta, on a roof, and is typical. The grandmother has been in the water since noon.*
+
+> — I saw your grandfather. He was by the wall, facing out.
+>
+> — Facing out? He faced in, at the new year.
+>
+> — He is displeased about the field.
+>
+> — He is dead, Mother. He is fading, that is all. They turn when they fade. My aunt turned.
+>
+> — Your aunt turned because nobody gave her a warm breath from one flood to the next.
+>
+> — He could be looking at something.
+>
+> — *(a child)* What is there to look at?
+>
+> — The sea. He always said he would go and see it.
+>
+> — Then he is not displeased.
+>
+> — No. *(After some time.)* I only thought that he might have waited for me.
+
+Nobody answered that. It was not one of the eight's evenings for him, but at dusk the eldest breathed his name
+all the same, out of turn, and nobody on the bank remarked on it.
+
+## The year
 | Season | What the water does | What people do |
 |---|---|---|
 | ***Hapjirs*** (the Stirring; the monsoon) | Never still | The dead are out of reach. Weddings, trade, lawsuits, war. Light fasting at the *holkhem*'s edge. |
@@ -131,7 +171,7 @@ is not an enemy. She is the mother of all water, and she will not have any of it
 While his hand is down the dead can be seen, and when she comes they are hers. The year is the two
 of them passing a child between them.
 
-**the *Hanë Hapka*** are those that stopped and never ran again: the lily seas, the oxbows, the deep
+**The *Hanë Hapka*** are those that stopped and never ran again: the lily seas, the oxbows, the deep
 round sinkhole lakes. They are gods, old beyond counting, and they hold the dead of every clan
 that has ended. One does not ask a *hanë hap* for anything. One gives it one's dead and goes
 home.
@@ -140,8 +180,26 @@ home.
 every still evening and breathe. Every Gulikhē is held to that promise. It is the only
 commandment.
 
-## The body: where the faith divides
+### What is breathed at *Hapsopar*
 
+The sixty-four names are said on one lying, without lifting the face, and before them the
+eldest gives the first woman's words. In the lily seas they are chanted by the bank. In the delta they
+are hardly more than steam.
+
+> *I do not ask you up.*
+> *I know what the water is, and whose.*
+> *I have not come to be told anything.*
+>
+> *Here is warm. It is all I have that you had.*
+> *Take it by the name.*
+>
+> *I was a long time angry with the river.*
+> *Now I bring it my children to be looked at.*
+> *When I cannot be found on the bank,*
+> *look down. Somebody will be coming*
+> *slowly, with leaves in their hair.*
+
+## The body: where the faith divides
 The oldest rule is that the body is sunk in the clan's own water, in the mud, and the name first
 breathed on the eighth evening. *Tsapnu Gulikol* (the Coil) teaches that the dead are lowered to *Hanë Guli*, who is
 warm and holds. For four thousand years Gulikhē have had to choose.
@@ -161,7 +219,7 @@ warm and holds. For four thousand years Gulikhē have had to choose.
 - ***Khilawan*** began with *Tē Soparë* (the Unsettled; below). Both the others think their dead are lost, and
   breathe for them anyway.
 
-## the *Hanë Hapka*
+## The *Hanë Hapka*
 
 | *hanë hap* | Its character | Who is given to it |
 |---|---|---|
@@ -212,7 +270,7 @@ There are no priests and nothing is written.
 ### II. *Ralkhemkari Lām*: fields are pools (about 7,000 to 4,000 years ago)
 - Flooded fields spread from the cave country to the sea. Every field system has a pool at its head.
 - Clans moving downriver carry names, not relics, and breathe them onto the first still
-  water of the new land: The ***Kan Han*** (First Breath) of a place.
+  water of the new land: the ***Kan Han*** (First Breath) of a place.
 
 ### III. *Tāmokh o Henwëri Lām*: the pits and the kings (about 4,000 to 1,400 years ago)
 - The Gulikhē of the delta dig the first *tāmokhka* and begin lowering their dead. The *kapkhemtsi* is
@@ -272,7 +330,7 @@ There are no priests and nothing is written.
 
 ## Where it meets other faiths
 
-- ***Tsapnu Gulikol*.** Kept in the same houses. *Tsapnu Gulikol*'s water is dark and covered and one does not
+- ***Tsapnu Gulikol*** is kept in the same houses. *Tsapnu Gulikol*'s water is dark and covered and one does not
   look into it. *Soparhap*'s is open and looked into daily. A Gulikhē child learns both
   rules together and is never confused. Humans of *Tsapnu Gulikol* do not keep pools, and find the
   *kapkhemtsika* faintly improper.
@@ -300,7 +358,7 @@ There are no priests and nothing is written.
   days.
 - **The dead are not in the water.** The water is a lens. The remnant hangs where the clan
   looks. Fed for centuries, it becomes what the clan says of it.
-- **the *Hanë Hapka* are real powers,** made over thousands of years from the given dead. They
+- **The *Hanë Hapka* are real powers,** made over thousands of years from the given dead. They
   are slow and kind because they are imagined so.
 - ***Guliwëwan* are half right.** A name breathed on a *kapkhemtsi* does reach a remnant, but the
   remnant is thinner, because the body is not there to anchor the looking.

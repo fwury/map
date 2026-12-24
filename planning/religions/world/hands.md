@@ -133,9 +133,9 @@ and the following added sections come from `planning/conlang/names/hands-names-2
 
 It is a religion of two peoples with two languages, and it is made of seven strands:
 
-1. the *Pakhsangk*;
+1. The *Pakhsangk*;
 2. the old cult of *Hitjenhar* as a god of the boundary, with its long legend;
-3. the *hartsyë* of farm and camp, each with its own keepers;
+3. The *hartsyë* of farm and camp, each with its own keepers;
 4. the herders' cult of the queen;
 5. the houses of the *hāmtsapnwë*, with their law and their state;
 6. the mourning, which is the religion's public theatre;
@@ -380,7 +380,7 @@ About one adherent in ten is not human. They draw from the *Okhtsōp* with every
   the river, *Orderri Sota*, for severity.
 - **The *Rō Lū Tsun Rō* (the Twenty-seven),** three from each house, govern the *Henutsap*. The *Tsun Rō* sit
   among them and are not known to the other twenty.
-- **Income:** a *hāmhali* (gate-tenth) of the harvest and of each year's foals, which fills the
+- **Income:** A *hāmhali* (gate-tenth) of the harvest and of each year's foals, which fills the
   *hāmri tsōp*; the *Okhtër*; fines.
 - Inside the state *hāmtsapnwë* do not marry or own. In the *Pas Hāmka* they do both,
   and the houses do not count them as *hāmtsapnwë* at all.
@@ -440,7 +440,7 @@ The small gods were here before the war and are unchanged by it.
 - **The *Pirahenuri Sēm* (the queen's mound),** on the grass, which the herders hold to be her grave. The
   houses say she has none.
 - **The *Kan Hām* (the First Gate),** where the ox came home.
-- ***Teku Hāmtsapnwëri Sotaka*** (the nine houses)**.**
+- ***Teku Hāmtsapnwëri Sotaka*** (the nine houses).
 - ***Nemar Harbēnka*** (the empty shrine towns) at the old crossings.
 - **The *Nodar Ral* (the Shut Stubble),** where the *Nodar Hāmka* began.
 

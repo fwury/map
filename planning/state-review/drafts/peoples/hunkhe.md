@@ -10,7 +10,7 @@ Their sight is ordinary, and poor for colour. Their hearing is very good. But it
 
 Sight shows what is present. Smell shows what has been. A Hunkhē entering a room knows who left it and how long ago, that they were worried, that they had been eating onions and had recently held a child. A path is a crowd of everyone who has used it since the last rain. This makes them excellent trackers, but it also gives ordinary life a depth that other peoples lack: nobody is ever quite gone from a place until the weather has been through it.
 
-It makes some human habits baffling. A human will say that a dead father is gone, while his coat hangs behind the door with the man still in it. A bereaved Hunkhē household does not wash or air anything for a season. Then on a windy day the family opens every door and shutter and stands outside together until it is over, and that, more than the burial, is the funeral.
+It makes some human habits baffling. A human will say that a dead father is gone, while his coat hangs behind the door with the man still in it. A bereaved Hunkhē household does not wash or air anything for a season. Then on a windy day the family opens every door and shutter and stands outside together until it is over, and that, more than anything done with the body, is the funeral.
 
 It also leaves little room for pretence. Fear, desire, illness and deceit all have a smell, and grown people behave as though they had not noticed, as humans do about a stain. *I smell nothing* is the politest phrase in the language, and means the opposite.
 

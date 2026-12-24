@@ -179,9 +179,9 @@ Six strands:
 1. *Pīrs* itself, which began as a tax;
 2. the older religion of *Hit*, which survives in women's *Sēwwatsika* (milking songs);
 3. the law of the road and the *Gāttal*;
-4. the *rahseliholka* of young raiders, and the *Wekhapirā* (the felt-sisters);
+4. The *rahseliholka* of young raiders, and the *Wekhapirā* (the felt-sisters);
 5. the singers and the keepers of clan bundles;
-6. the *henu*'s court religion at the lakes.
+6. The *henu*'s court religion at the lakes.
 
 ## History in eras
 
@@ -306,7 +306,7 @@ Six strands:
 
 ## Holy places
 
-- ***Hirdōri Khemka*** (the lakes)**.**
+- ***Hirdōri Khemka*** (the lakes).
 - **The *Hanë Kumdōri Ala* (the Great Poplar)** of the south, the oldest of the *Kumdōri Alaka*.
 - **The *Kan Gāttal* (the First Cairn),** which was the chief customs post of the two *henwë*.
 - **The *Watsikari Ral* (the Field of the Songs).**

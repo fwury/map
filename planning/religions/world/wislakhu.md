@@ -67,16 +67,16 @@ everybody else trusts to witness that a thing is over.
 
 | When | What happened |
 |---|---|
-| About 2,700 years ago | ***Evar Har*** (the Swallowed God, "the eaten god")**.** In the southwest of Ēkudō, the state god of Fallen empire 4, *Ipsëhar* (the Overfed God, "the eating-god"), swallows the small gods of the peoples it conquers. A priest of one of them can still hear his god inside the great one, being used. He sits at the swallowed shrine for a season and tells it, over and over, that it owes its people nothing and they owe it nothing, and that it may stop. It stops. The great god finds it has swallowed an empty skin. |
-| About 2,700–2,650 years ago | ***Yunakhirs*** (the Teaching, "the teacher's telling")**.** The priest, now *Wīsyuna* (the Teacher of Letting Go), teaches that what was done for a god can be done for a person. Students gather, among them a young temple priest of the state god. |
-| About 2,650 years ago | ***Ipsëharri Okh*** (the Killing, "the cut of the Overfed God")**.** The state god grows monstrous. The students ask the teacher to end it as the small god was ended. The teacher answers that it must be asked and must agree, and it will not. The young priest loses patience, and with thirty-nine others cuts it (see *Okhtsot* (the Knife, "cut-thing"), `families/trees/feud.md`). |
-| About 2,600 years ago | ***Milāri Okh*** (the Parting of the Students)**.** The teacher calls *Ipsëharri Okh* a murder done in a hurry and leaves the country, going south with those who agree. The teacher's name is given up on the road, on purpose, and nobody now knows it. |
-| 2,600–2,000 years ago | ***Kan Wīssotaka*** (the first houses, "the first loosening-houses")**.** The exiles are welcome nowhere, so they build on ground no one claims: a river island between two kingdoms, a sandbar, a strip between boundary stones. Border people begin bringing them quarrels to end, since the houses belong to neither side. |
-| About 1,900 years ago | ***Kan Kostsō*** (the first amnesty, "the first ending of wrath")**.** Two kingdoms, exhausted, ask a house on their border to witness that their war is over. It holds for a century. Rulers take note. |
+| About 2,700 years ago | ***Evar Har*** (the Swallowed God, "the eaten god"). In the southwest of Ēkudō, the state god of Fallen empire 4, *Ipsëhar* (the Overfed God, "the eating-god"), swallows the small gods of the peoples it conquers. A priest of one of them can still hear his god inside the great one, being used. He sits at the swallowed shrine for a season and tells it, over and over, that it owes its people nothing and they owe it nothing, and that it may stop. It stops. The great god finds it has swallowed an empty skin. |
+| About 2,700–2,650 years ago | ***Yunakhirs*** (the Teaching, "the teacher's telling"). The priest, now *Wīsyuna* (the Teacher of Letting Go), teaches that what was done for a god can be done for a person. Students gather, among them a young temple priest of the state god. |
+| About 2,650 years ago | ***Ipsëharri Okh*** (the Killing, "the cut of the Overfed God"). The state god grows monstrous. The students ask the teacher to end it as the small god was ended. The teacher answers that it must be asked and must agree, and it will not. The young priest loses patience, and with thirty-nine others cuts it (see *Okhtsot* (the Knife, "cut-thing"), `families/trees/feud.md`). |
+| About 2,600 years ago | ***Milāri Okh*** (the Parting of the Students). The teacher calls *Ipsëharri Okh* a murder done in a hurry and leaves the country, going south with those who agree. The teacher's name is given up on the road, on purpose, and nobody now knows it. |
+| 2,600–2,000 years ago | ***Kan Wīssotaka*** (the first houses, "the first loosening-houses"). The exiles are welcome nowhere, so they build on ground no one claims: a river island between two kingdoms, a sandbar, a strip between boundary stones. Border people begin bringing them quarrels to end, since the houses belong to neither side. |
+| About 1,900 years ago | ***Kan Kostsō*** (the first amnesty, "the first ending of wrath"). Two kingdoms, exhausted, ask a house on their border to witness that their war is over. It holds for a century. Rulers take note. |
 | 1,900–700 years ago | The houses spread along borders and rivers across Ēkudō and by sea to Bēsadō. The practice is spoken only: each *tsap* is named and ended aloud before a *tsōretnu* (a witness, one who does *tsōret*, "ending-seeing"). |
-| About 700 years ago | ***Ruzhiri Wīs*** (the Untying, "the loosening of the cord")**.** In the northeast a widow of the cord-keeping faith, taught by a travelling monastic, unties her family's memorial cord in a town square. Her followers, the *Ruzhiwānwë* (the eastern cord-untiers), are burned a century later. Their cord, turned from a record of the dead into a count of one's own *tsapka*, travels back west along the houses. |
+| About 700 years ago | ***Ruzhiri Wīs*** (the Untying, "the loosening of the cord"). In the northeast a widow of the cord-keeping faith, taught by a travelling monastic, unties her family's memorial cord in a town square. Her followers, the *Ruzhiwānwë* (the eastern cord-untiers), are burned a century later. Their cord, turned from a record of the dead into a count of one's own *tsapka*, travels back west along the houses. |
 | 600–400 years ago | **The *derruzhi*** (the cord, "foot-cord") becomes the common practice everywhere except the oldest houses of the south. |
-| About 300 years ago | **The *Hattsapnwë*** (the Ferrymen, "boat-keepers"; one is a *Hattsapnu*)**.** A house on the monsoon coast revives the teacher's first act and sends monastics to sit with a dying river god. It ends quietly. The order is founded, and is argued over from the first day. |
+| About 300 years ago | **The *Hattsapnwë*** (the Ferrymen, "boat-keepers"; one is a *Hattsapnu*). A house on the monsoon coast revives the teacher's first act and sends monastics to sit with a dying river god. It ends quietly. The order is founded, and is argued over from the first day. |
 | The last century | Mills, railways and paper empires multiply debts and records. The lay following doubles. States begin to regulate deathbed forgiveness. |
 | The last 30 years | *Wīssotaka* are built on *Dū Dō* (the dead coast, "the silent land") in the northeast. The *Hattsapnwë* go to *Dek* (the Horn, the horned god) under his temple, and are asked about *Garwan* (the Monsoon) and about the power at *Sēmdirka* (the Terraces, "the grave-steps"). |
 
@@ -114,7 +114,7 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
 
 ### The *derruzhi*
 
-- ***Tsukh*** (the Counting, "the count")**.** A person who takes up *Yunakhirs* sits with a
+- ***Tsukh*** (the Counting, "the count"). A person who takes up *Yunakhirs* sits with a
   monastic for as many days as it takes and names every *tsap* on them. One *nodar* (a knot, "a tied
   thing"; plural *nodarka*) is tied for each, in a plain cord worn at the ankle, under the clothes.
 - **Kinds of *nodar*.** A *rokë nodar* (a flat knot, "wide knot") for a debt owed, a *rō nodar* (a
@@ -123,7 +123,7 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
   knot") for an office or a possession.
 - **Untying.** When a *tsap* ends, its *nodar* is untied before a *tsōretnu*. The *derruzhi* is
   never cut. A cut *nodar* is a *tsap* abandoned, not ended.
-- ***Khumāri Tsukh*** (the yearly Counting, "the year's count")**.** Once a year, on the day they
+- ***Khumāri Tsukh*** (the yearly Counting, "the year's count"). Once a year, on the day they
   first counted, a *wānu* goes over the *derruzhi* with a *tsōretnu*, ties the year's new *nodarka*
   and unties what has ended. Debts are paid and quarrels made up in the days before, so every *wānu*
   has their own *Tsaptsōri Imëlka* (settling season, "the days of hold-ending").
@@ -163,7 +163,7 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
 
 ### The monastics: *Tē Tsaparë* (the Unowed, "the not-held"; one is a *tē tsapar*)
 
-- ***Tsaptsō*** (the Settling, "the ending of holds")**.** Nobody may join who still has a *tsap*
+- ***Tsaptsō*** (the Settling, "the ending of holds"). Nobody may join who still has a *tsap*
   apart from *Mōs Tsefar Nodarka*. A postulant may spend ten years paying, forgiving, resigning and
   being released by a spouse. Many never finish, and live near a house as *tsaptsōnwë* (settlers,
   "hold-enders") for the rest of their lives.
@@ -176,7 +176,7 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
 
 - **Anything may be ended before *Tē Tsaparë*:** a marriage, a partnership, a debt, a feud, an
   apprenticeship, a bondage, a lawsuit, a treaty, a war.
-- **The *tsōruzhi*** (the end, "ending-cord"; plural *tsōruzhika*)**.** Each party receives **a
+- **The *tsōruzhi*** (the end, "ending-cord"; plural *tsōruzhika*). Each party receives **a
   *tsōruzhi***: a short length of plain cord with no *nodar* in it, sealed with wax at both tips. It
   proves that something is over. It does not say what.
 - **The *tsōretnu* forgets.** *Tē Tsaparë* keep no register. After a *tsōret* the monastic *tsot
@@ -185,17 +185,17 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
 - **What a *tsōruzhi* is worth.** A freed bondsman wears their *tsōruzhi* at the neck. A bankrupt
   shows theirs to a new lender. Most states accept a *tsōruzhi* as proof that no claim survives, and
   some refuse, because an ended matter cannot be reopened and nobody can say what it was.
-- ***Kostsōka*** (amnesties; one is a *kostsō*, "the ending of wrath")**.** A war is not over until
+- ***Kostsōka*** (amnesties; one is a *kostsō*, "the ending of wrath"). A war is not over until
   *Tē Tsaparë* have witnessed it. After the *tsōret*, no claim arising from the war may be pursued
   by either side. Rulers court the houses for this. The families of the dead often hate them for it:
   *Shim ruzhitsidë sofë*, "they bury justice in a piece of string."
 
 ### The *wīssotaka* and dying
 
-- ***Nemar Dō*** (nobody's ground, "the left land")**.** A house stands where no state and no god
+- ***Nemar Dō*** (nobody's ground, "the left land"). A house stands where no state and no god
   has a claim: a border strip, a river island, a moored raft, a dead coast. The dying who come there
   die on no god's land.
-- ***Tsōnu Wīs*** (the last untying, "the ending loosening")**.** A dying *wānu* unties whatever is
+- ***Tsōnu Wīs*** (the last untying, "the ending loosening"). A dying *wānu* unties whatever is
   left, before a *tsōretnu*. A *nodar* that cannot be untied is named aloud, so that it is at least
   not hidden.
 - **The *derruzhi*** is then drawn straight and burned.
@@ -227,11 +227,11 @@ There is no worship, no daily rite and no holy day. Practice is ending things, w
 
 ## Folk practice
 
-- **The *tsapar nodar*** (the kept knot)**.** Most laypeople, whatever they are taught, keep one
+- **The *tsapar nodar*** (the kept knot). Most laypeople, whatever they are taught, keep one
   *nodar* they do not mean to untie: a promise to a dead spouse, a grudge, a vow. By custom they
   tell one person which it is and whom it is for. *Tē Tsaparë* say such people die held. The people
   answer that they know.
-- ***Hufari tsōruzhika*** (ends as charms, "the door's ends")**.** Sealed *tsōruzhika* are kept in a
+- ***Hufari tsōruzhika*** (ends as charms, "the door's ends"). Sealed *tsōruzhika* are kept in a
   jar by the door, and a household with many is thought lucky. *Rukh tsōruzhika* (counterfeit ends,
   "lie-ends") are sold at every fair.
 - ***Tsaptsōnwëri sotaka*** (settlers' villages, "the settlers' houses") grow around the houses:

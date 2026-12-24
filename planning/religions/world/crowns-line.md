@@ -56,7 +56,7 @@ that mana keeps light, and a fall to the floor kills.
   member is whistled upward, one by one, and each answers, so that the *Alakap* knows who is
   still up. For that one night whistling after dark is allowed, upward only. A name with no
   answer is repeated three times.
-- ***Alakapmok*** (the Flowering)**.** An *Alakap* flowers when it chooses, once in one to several years. When it
+- ***Alakapmok*** (the Flowering). An *Alakap* flowers when it chooses, once in one to several years. When it
   does, everything else stops: vows are tied, children named, quarrels ended, and the
   lineage eats the *Alakap*'s own fruit, which is eaten at no other time. Dancers wear
   bark-and-feather masks of the birds that nest in it.
@@ -66,8 +66,46 @@ that mana keeps light, and a fall to the floor kills.
   in thanks that the dead have grown quiet. It is the gentlest night of the year. Old
   people weep at it.
 
-## Through a life
+### The night at the fork
 
+They climb before sunset, all who can and some who are carried. The *kaprō* of an old Crown is a
+floor of living wood wide enough for sixty people. There is nothing above it but leaves and
+then nothing at all. On most days people see the sky in pieces. Here it is whole, and many find it
+hard to look at, and lie down.
+
+At dusk the hatches below are shut. The eldest puts a palm on the trunk and leaves it there. Then the
+first name goes up, whistled, and out of the dark on the far side of the fork its owner answers. It
+goes on by households. A baby's name is answered by whoever is holding it. After each there is a space,
+and in the space the leaves move, or do not. That is all that is ever claimed: that one's name was
+said up there, and one was found to be alive, and something large made room for it.
+
+A name with no answer is given three times. Everyone knows whose it is. They came up knowing. The
+partner of the one who fell is made to do the whistling, and is held by the belt on both sides.
+
+Then nobody comes down till morning. Old people talk. The Crown creaks, and shifts what it is
+carrying from one side to the other, as one does with a child who has fallen asleep.
+
+### Asking the end
+
+*After a fall the end of the line is asked. This is how it is done in the deep jungle. The Crown-listener
+holds the end up, and everyone who had a hand on that line that day must reply.*
+
+> *Who are you?* — *I am a rope's end.*
+> *What did you hold?* — *Her.*
+> *Who tied you?* — *He tied me.* (The partner says this. If he cannot, all wait.)
+> *Did he pull?* — *He pulled, and she pulled.*
+> *What was the weather?* — (Whoever was nearest tells it.)
+> *Who let go?*
+
+*The Listener then runs the end through her fingers with her eyes shut. If it is frayed, she lays it
+in the partner's hands and shuts them on it, and answers for it herself:*
+
+> *Nobody let go. I came to the end of what I was.*
+
+*Then the lineage says to him* O lahin, *so you are, one after another, down to the children, until he
+lifts his head.*
+
+## Through a life
 - **Birth.** The child is carried to the *kaprō* and given a *hankhila* (whistle-name), whistled up.
 - ***Kan Lēn*** (first line; about ten). The child is given a partner, often a cousin, and the two tie
   each other on before the lineage. From then they answer each other every morning.
@@ -124,7 +162,7 @@ Then it ended. The lineages have never agreed on what it was.
 
 ## Who does what
 
-- ***Alakapkhulnwë*** (Crown-listeners)**.** Old women, mostly, who know the *Alakap*'s signs. They choose the days,
+- ***Alakapkhulnwë*** (Crown-listeners). Old women, mostly, who know the *Alakap*'s signs. They choose the days,
   read the fallen limbs and lead the inquiry into a fall.
 - **The *Mulsopnwë*.** A hereditary people in each district who handle the dead and go down to
   the lowest layers to do it. They live on the lower decks, marry among themselves, and are
@@ -140,9 +178,9 @@ Then it ended. The lineages have never agreed on what it was.
 | Form | People | What marks it |
 |---|---|---|
 | ***Sipsholka*** (the deep jungle) | 13M | The faith in full. Many *alakapka*, each lineage to its own. Masked *Alakapmok*. The strictest silence. |
-| ***Alakapbēnka*** (the crown towns) | 9M | One great *Alakap* as the town's shrine. *Alakapkhulnwë* with endowments, close to a priesthood. Coin is offered, a lowland habit. *lēnnuzwë* (line-partners) are sometimes assigned by guild. |
+| ***Alakapbēnka*** (the crown towns) | 9M | One great *Alakap* as the town's shrine. *Alakapkhulnwë* with endowments, close to a priesthood. Coin is offered, a lowland habit. *Lēnnuzwë* (line-partners) are sometimes assigned by guild. |
 | ***Ipduruhaknwë*** (the bridge people) | 6M | Their *alakapka* are the anchor-trees of living root bridges. A span is tied as a vow is, and a bridge has partners at either end. |
-| ***Lamholka*** (the southern lineages) | 2M | *alakapka* ranked by height, and the tallest speaks first in every dispute. The tales are told in sound-words. |
+| ***Lamholka*** (the southern lineages) | 2M | Their *alakapka* are ranked by height, and the tallest speaks first in every dispute. The tales are told in sound-words. |
 
 ## What is told of some *alakapka*
 
@@ -180,8 +218,18 @@ difficult elder.
   with a fee. Deep-jungle people do not count these as vows, or the people who tie them as
   quite grown.
 
-## Where they disagree
+### What the handlers whistle
 
+No one of the lineages has ever asked the *Mulsopnwë* what they whistle downward when a body goes.
+It is supposed to be a charm to keep the dead from climbing back.
+
+It is the dead person's name, once more, in their own whistle, copied from the family's mourning. After it
+the handler whistles their own name. *So that whoever is down there will know who sent them,*
+a handler told a child who did ask. *You would not send a guest to a strange house without saying
+who you are.* And they wait with the slack line in their hands. When it moves, as in the end it
+always does, from the current, or a beast, or the settling of leaves, they let go.
+
+## Where they disagree
 - **Partner or spouse.** The *Sipsholka* put the *lēn* above the marriage. The towns have
   begun to put the marriage first, and old people say this is why townsfolk fall.
 - **The *Mulsopnwë*.** Unclean, or the holiest people there are? A movement among the *Ipduruhaknwë* eats with them openly.

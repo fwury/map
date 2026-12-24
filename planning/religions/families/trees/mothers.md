@@ -157,7 +157,7 @@ What the daughters believe about her:
   For most of history none of the four had a date. Now all four are being tied to *Lam Mukimël* (see "*Lam Mukimël*" below).
 - **Texts**, in order of reverence:
   1. one's own cord and *Khirs* (the Telling);
-  2. the *Orufirari Khirsëtsika*, about 400 proverbs of *Orufira*;
+  2. The *Orufirari Khirsëtsika*, about 400 proverbs of *Orufira*;
   3. *Yap Khirsëka* (the Four Tellings), each church's myth of *Orufirari Okh*;
   4. each church's own books: the *Ruzhichenari Sota*'s *Holjits* (the *Book of Lines*); the *Jenchenari Sota*'s *Ipsëjits* (the *Feast-Book*) and the
      *Tsukhjits*; the *Khempikchenari Sota*'s *Khemwatsika* (the *Lake Songs*; the best-loved poetry in the east); the *Sēmchenari Sota*'s
@@ -204,7 +204,7 @@ What the daughters believe about her:
 - **Dress:** the cord is worn at the left wrist in red (*Ruzhichenari Sota*), at the neck in ochre
   (*Jenchenari Sota*), not at all by *Khempikchena* monks (their laity wear grey-blue), and at the waist in moss-black
   (*Sēmchenari Sota*), "tied on to be ready for the road".
-- **Places:** the *chenatër* in every household. In every village a ***ruzhisota*** (cord-house), kept by the
+- **Places:** The *chenatër* in every household. In every village a ***ruzhisota*** (cord-house), kept by the
   eldest women, holds the old cords and doubles as the council hall.
 
 ## The four churches
@@ -567,7 +567,7 @@ These are customs, and the faith itself says they are not worship.
   is to be wholly unmade.
 - **The end.** *Hir Nēr* (the Warm Tide): the current runs warm again. Most take it to mean the sea forgives;
   a growing number take it to mean she comes back.
-- **Texts:** the *Retkhirsëka*; the *Oruwurnuri Khirsëtsika* (the *Penitent's Sayings*); the *Kunawatsika* (the *Shore Songs*), partly borrowed from
+- **Texts:** The *Retkhirsëka*; the *Oruwurnuri Khirsëtsika* (the *Penitent's Sayings*); the *Kunawatsika* (the *Shore Songs*), partly borrowed from
   the *Khempikchenari Sota*'s *Khemwatsika*, which the *Khempikchenari Sota* calls theft.
 
 ## Practice
@@ -734,7 +734,7 @@ There is no worship. The day's practice is conduct.
 - **The dead:** no claims about their fate, but every name must be kept, above all those of the
   unclaimed.
 - **No end of the world:** "There will always be someone at the door."
-- **Texts:** the *Hanjits*; the *Sangkëjits* (about 300 maxims); fifteen centuries of commentary;
+- **Texts:** The *Hanjits*; the *Sangkëjits* (about 300 maxims); fifteen centuries of commentary;
   the disputed *Dan Hanjits*.
 
 ## Practice

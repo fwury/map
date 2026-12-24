@@ -204,10 +204,10 @@ It is made of eight strands:
 
 1. *Orbiks* itself;
 2. the two banks, inherited from a dead empire;
-3. the *Kaptsithol* (the order of *Kaptsit*): celibate, learned and rich;
-4. the *Ortsapnwë*: married, local and many;
-5. the *jēpwanka*, which are a person's second family;
-6. the *Hatsopnwë* and their own religion of the river bed;
+3. The *Kaptsithol* (the order of *Kaptsit*): celibate, learned and rich;
+4. The *Ortsapnwë*: married, local and many;
+5. The *jēpwanka*, which are a person's second family;
+6. The *Hatsopnwë* and their own religion of the river bed;
 7. the philosophy of the two faces, which outlived its god;
 8. the reading of floods, which is the country's engineering.
 

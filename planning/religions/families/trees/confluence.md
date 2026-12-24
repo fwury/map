@@ -93,7 +93,7 @@ the form of *Pas Hap*. See each religion below.)_
    **gods are what people do together**: real, made by people, owed nothing. The nearest any
    religion comes to the truth; to the faithful, the most corrosive heresy.
 
-**Hooks:** the *Dan Nod* (a vast rebuilt state power; the *harsotadōka* would lose their gods
+**Hooks:** The *Dan Nod* (a vast rebuilt state power; the *harsotadōka* would lose their gods
 into it; *Tsukhar Har*, "a god made by a committee"); divine divorce as politics; 7,000 years of
 lineage records prized by the academies.
 
@@ -237,7 +237,7 @@ Ortsu*, "I am of the Crane River").
 - **Who.** Each god at a divine wedding is carried by a *harhaknu*, chosen by the *Lampikë*'s lot
   from the god's own people. A *harhaknu* may be of any sex, age or rank, and may already be
   married.
-- **The *Rahbiks*** (the riding, "the horse-going")**.** At the *Hapnod* the god comes into the
+- **The *Rahbiks*** (the riding, "the horse-going"). At the *Hapnod* the god comes into the
   *harhaknu*, and it shows: a changed voice, the god's gait, knowledge the *harhaknu* did not
   have. *Harhaknwë* of river gods sweat constantly and cannot be kept from water.
 - **The wedding month.** The two *harhaknwë* live as spouses for the whole *Nodkheli*, in a
@@ -246,7 +246,7 @@ Ortsu*, "I am of the Crane River").
 - **Afterwards.** The gods settle into their shared basin and the *harhaknwë* are let go. Most
   remember little. Some never fully come back, and are kept by the temple as the *Waharë* ("the
   left-open", "the opened ones").
-- ***Nodselyë*** (wedding children)**.** A child conceived in the wedding month belongs to the new
+- ***Nodselyë*** (wedding children). A child conceived in the wedding month belongs to the new
   god, not to either family. Such children are raised in the temple and become its *Hartsapnwë*.
   Most hereditary *Hartsapnu* lines began this way, and the great houses still count
   descent from a famous wedding.
@@ -263,7 +263,7 @@ Ortsu*, "I am of the Crane River").
 - **Every marriage is parted.** For the nine days of the *Tekuri Imëlka* all marriages, of gods
   and of people, are held to be undone. Spouses live apart, in the houses they were born in if
   they can. *Sotapumika* (household jars, "house-bellies") are poured back into two vessels.
-- ***Imël Lū*** (the tenth day, "day ten")**.** Couples pour the jar together again at dawn, and
+- ***Imël Lū*** (the tenth day, "day ten"). Couples pour the jar together again at dawn, and
   the year's marriages are renewed.
 - **Those who do not come back.** A spouse who does not pour on *Imël Lū* is divorced, with
   no hearing and no *harholreta*. It is the one such window in the year, and everyone knows who
@@ -334,11 +334,11 @@ god-murder.
 - ***Holsël* is *ortsap*.** The dead go downstream into their gods. A soul kept at *Sēmdirka*
   is a soul held back from the river, and holding back a flow is the first sin. Converts are
   called *ortsaparë* ("the dammed"), and their families pour an empty jar for them.
-- **The *Nodniks*** (the proposal, "the wedding-asking")**.** *Ornod* does not fight strange gods;
+- **The *Nodniks*** (the proposal, "the wedding-asking"). *Ornod* does not fight strange gods;
   it marries them. The *Nodnu*'s court has formally proposed a wedding between *Dū Or* (the river
   of old age and dying) and the power at *Sēmdirka*. *Holsël*'s elders have not refused. *Dū
   Or*'s own *harsotadō* has, and is hiding the families from which a *harhaknu* would be drawn.
-- ***Wīslakhuri Okhka*** (the Ending's partings, "the cuts of the Ending")**.** *Wīslakhu*'s
+- ***Wīslakhuri Okhka*** (the Ending's partings, "the cuts of the Ending"). *Wīslakhu*'s
   notaries will part anything: a marriage, a debt, a treaty, and two gods. They ask no lineage,
   need no *harhaknwë*, and charge little. Border warlords use them to strip a conquered town's god
   from its alliances, and unhappy towns use them to leave a marriage their grandparents made. The
@@ -350,7 +350,7 @@ god-murder.
 
 - **The date.** The monarchy has set the *Dan Nod* for *Mul Imëlkap* of *Lam Mukimël*,
   when the whole north will be looking up, "so that the sky itself is the basin".
-- ***Tsun Mōs Orë*** (the eight, "the eight rivers")**.** Four rivers are the crown's to give. The
+- ***Tsun Mōs Orë*** (the eight, "the eight rivers"). Four rivers are the crown's to give. The
   four *harsotadōka* have each said that their god will stay home that day, with the
   *khemtsisota* doors shut.
 - ***Teku*.** The court's party wants a *harhaknu* sent into *Jetar Dō* to find *Teku* and bring
@@ -468,7 +468,7 @@ the people) and ***Kham*** (the Mouth; the faith).
 - **Daily: *Chiwdë Uzhi*** (salt on the tongue; *Kunawë bechin; uzhi evin*, "I taste where I am
   going"); coastal salt is sacred and carrying it inland is the merchants' pious trade.
 - **Monthly, at the dark of *Hanëkhëli*: the *Kantsirs* and the *Khamwëkhirs*** (the Reading
-  Forward, "the telling toward the mouth")**.** All members' house water is poured into one salted
+  Forward, "the telling toward the mouth"). All members' house water is poured into one salted
   basin, they sit in silence until it stills, a lineage is followed to the sea (ending *…o
   Khamwë*, "…and into the Mouth"), and open discussion follows. Sacrilege to the *Harholretā*;
   many *Uzhiwan* also go to *Ornod*'s *Hapbiks*. On *Kunader* the *Kantsirs* is held at each
@@ -489,7 +489,7 @@ the people) and ***Kham*** (the Mouth; the faith).
   *sotahar* (the *Uzhiwan*'s sharpest family quarrel).
 - **Food:** fish from any river, their own included (*Kunakë dakhë lā*, "It is all the sea's
   fish"), the greatest scandal to *Ornod*.
-- **Dress:** the *koljetar* (the closed tattoo, "ring-carving"); white *Pas Uzhi* (salt-cloth,
+- **Dress:** The *koljetar* (the closed tattoo, "ring-carving"); white *Pas Uzhi* (salt-cloth,
   "white salt") on pilgrimage; an *uzhipumi* (salt pouch, "salt-belly") at the neck.
 
 ### Organisation and places
@@ -498,7 +498,7 @@ the people) and ***Kham*** (the Mouth; the faith).
 any lineage, sex, people or species; no hierarchy above the house). ***Uzhisotaka*** (square halls
 round a salted basin, with libraries, debates, schools). ***Kunader*** (the coastal community, the
 nearest thing to a holy city). ***Ortsō*** (the Sink, "the river's end"; the founder's oasis,
-oldest house). **Image:** the *Orkol*, a river line ending in a circle.
+oldest house). **Image:** The *Orkol*, a river line ending in a circle.
 
 ### Inner variety
 
@@ -629,17 +629,17 @@ The *Paswan* hold that they have no rites, only habits. These are the habits.
 - **The work is the rite.** A *tsithol* exists to build and keep public water: wells, cisterns,
   fountains, drains. Its one solemn act is **the *Kan Hapdop*** (the Opening, "the first
   water-taking"), when a new well is first drawn and the first cup goes to whoever is passing.
-- ***Mōs Nāka*** (three depths, "the three deeps")**.**
+- ***Mōs Nāka*** (three depths, "the three deeps").
   - ***Senadopnwë*** (Diggers, "sand-takers") learn the craft and the rule: build for the street,
     take no god's share.
   - ***Talhaknwë*** (Liners, "stone-builders") are shown the *Tsukhjitsri Khirs* and take the oath
     of *pas*.
   - ***Khelantsapnwë*** (Keepers, "record-keepers") are shown the *Tsukhjitska* themselves, after
     years, and add to them.
-- **The *Tsitwëbiks*** (the descent, "the going into the well")**.** A new *Talhaknu* is lowered
+- **The *Tsitwëbiks*** (the descent, "the going into the well"). A new *Talhaknu* is lowered
   alone into an unfinished well at night and asked from above what is down there with them. The
   answer is "water". The *tsithol* insists this is a test of nerve and no rite.
-- **The *Nukh Jetar*** (the mark, "the low carving")**.** Each builder cuts a mark on the well's
+- **The *Nukh Jetar*** (the mark, "the low carving"). Each builder cuts a mark on the well's
   lowest course, below the waterline, where no one will see it.
 - **Secrecy.** The *Tsukhjitska* are shown only to *Khelantsapnwë*. This began as protection in
   the *Tūtsirsëka* and has become a habit that the *tsithol*'s own teaching finds hard to justify.
@@ -649,7 +649,7 @@ The *Paswan* hold that they have no rites, only habits. These are the habits.
 ### Practice
 
 No fixed rhythm and no rites in their own eyes, only habits:
-- **The *Dan Ukhap*** (the street pour, "the other morning-pour")**:** the *Ukhap* kept as a
+- **The *Dan Ukhap*** (the street pour, "the other morning-pour")**:** The *Ukhap* kept as a
   habit, into the street's cistern or a neighbour's plants.
 - **The *Wahar Khemtsi*** (the Open Basin)**:** meets at a public cistern or well whenever the
   street has business (in Polity 3's cities, usually the 10-day market day): street matters, then

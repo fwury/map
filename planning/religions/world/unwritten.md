@@ -200,8 +200,8 @@ It is made of eight strands:
 3. the succession of *khilatsapnwë*;
 4. the grades of hearing, which are initiations;
 5. the houses of *Mukkhornwë*, which are a performing art;
-6. the *Harkhelan* (the Registry) and its invented gods, which are a civil service;
-7. the *Oruharë* of the great houses, which are politics;
+6. The *Harkhelan* (the Registry) and its invented gods, which are a civil service;
+7. The *Oruharë* of the great houses, which are politics;
 8. the day-side ethic of the clerk, which is nearly a religion of its own.
 
 ## History in eras

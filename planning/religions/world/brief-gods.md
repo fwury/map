@@ -95,7 +95,7 @@ the god is **let go** (*yēl*; the letting is a *yīls*), and mourned. A househo
   festival all the rifts keep, and it is a night of weeping, and afterwards of great
   relief.
 - **Birth.** The child's god is lit before the child is named.
-- **Ten.** The child sings its own god's song, burns its own peg, and is a person. For twelve
+- **Ten.** (See "The song of a child's god" below.) The child sings its own god's song, burns its own peg, and is a person. For twelve
   days it is treated very gently.
 - **Marriage.** The couple light their god together and name its *uzapelnu*, usually their
   first child, when one comes.
@@ -114,8 +114,43 @@ the god is **let go** (*yēl*; the letting is a *yīls*), and mourned. A househo
 - **Grief is owed.** A letting without tears is a theft from the god.
 - **Feed what you lit. Finish what you began. Do not reuse a name.**
 
-## The telling
+## The song of a child's god
 
+*Songs are not sung twice, and so none is ever written. This one was taken down by a human schoolmistress in the
+northern terraces who was a guest at the letting and did not know the rule. When it was explained to her
+she offered to burn the paper. The girl whose god it had been thought for some time, and said that it could
+be kept if her name were taken off, since that was a different person.*
+
+*A line is added every evening for ten years. She sang for most of a day. These are some of the lines.*
+
+> *On this day you were lit, and I was asleep.*
+> *On this day I put you in my mouth.*
+> *On this day I said your name and it was wrong.*
+> *On this day it snowed. I showed you.*
+> *On this day I gave you my crust, because I did not like it.*
+> *On this day I hit my brother and you saw.*
+> *On this day I told you it was not me.*
+> *On this day I told you it was me.*
+> *On this day the goat.*
+> *On this day the goat.*
+> *On this day I did not want to talk about the goat.*
+> *On this day you drew the pale stone and I went down the well rope and it was very good.*
+> *On this day I forgot you. On this day I forgot you. On this day I was sorry.*
+> *On this day Grandfather was let go, and I asked you if you were next, and you drew the dark stone.*
+> *On this day I asked again.*
+> *On this day I could reach the shelf.*
+> *On this day I did not tell you something.*
+> *On this day I did not need to ask you, and I asked you.*
+> *On this day I cleaned your seat, and there was no more room on it for the mark, and I saw how old you are.*
+> *On this day we ate, and you had the first of everything.*
+> *On this day I am ten.*
+
+*She put the peg into the fire herself, holding it by the end until she could not. She did not cry
+until somebody had washed her left hand and she looked at the right one. "Then," says the schoolmistress, "all
+the grown people in the room began to weep, and I saw that each of them was weeping for their
+own."*
+
+## The telling
 ***Kan Pātar Har*, the first lit.** The first people of the rifts were cold. They made a fire for one night's
 work, the flaking of a blade, and because they were afraid they gave it a name and a share of
 their food. It helped them. In the morning the blade was done, and they would have kept the
