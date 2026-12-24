@@ -17,7 +17,7 @@ are always nine. The one that is missing is the shrine's own; it is the thing th
 
 The families who sweep there dust them in a certain order. One child in each generation is told not to change it.
 
-*(Wrath's is a throwing-stone; its village had thirty thousand of them. The other nine lay on a shelf at the back of the hollow. The road crew put them in a bucket.)*
+*(Wrath's is a throwing-stone; its village had thirty thousand of them. The other nine lay on a shelf at the back of the hollow. When the railway's charge had gone off, a ganger found all nine on the spoil heap, not a yard apart, and put them in a bucket, because they seemed to go together.)*
 
 ## 1. Silence: the goddess of the cradle hill
 
@@ -81,7 +81,7 @@ being asked anything it may be heard talking to itself, very low, in no language
 It has never been known to rock. People in a hurry, people carrying a coffin, drunk people, step on the ninth stone, and are steadier afterwards by about as much as you would be if somebody had taken your elbow. A lord once asked whose shrine it was that he was standing on. He was told,
 and he got off, into the water.
 
-*Torn in two. Its halves are fed, unawares, in two hundred million houses, under the ladder and at the door sill (*Rō Dēlka*). What is left here is what they both remember.*
+*Torn in two. Its halves are fed, unawares, in the houses of more than two hundred million people, under the ladder and at the door sill (*Rō Dēlka*). What is left here is what they both remember.*
 
 ## 8. Pride: the bare top
 
@@ -101,7 +101,7 @@ place where the tenth was is quite clean. The attendants set a cup there, of an 
 
 **The throwing-stone.** See *Okhkol* (`planning/religions/world/wraths-rim.md`). It is broken.
 
-On the day that the hill was opened, the stopper in the first shrine was found on the floor. In the second the mirror had turned round. The mountain had wind. In the cleft the list stopped, in the middle of a name; and at the ford a child who was crossing sat down upon the ninth stone and put her arms round
+On the day, twelve years ago, that the hill was opened, the stopper in the first shrine was found on the floor. In the second the mirror had turned round. The mountain had wind. In the cleft the list stopped, in the middle of a name; and at the ford a child who was crossing sat down upon the ninth stone and put her arms round
 as much of it as she could, and told her mother that it was shivering.
 
 ---
@@ -111,4 +111,4 @@ as much of it as she could, and told her mother that it was shivering.
 - **Follows the approved article** on who lives, who fell and whose seat is empty or taken over; that harm to one seat is felt at the others; and that prayer to a small god does not fit a great one.
 - **New, to approve:** the eight shrines and their rites; the nine objects and which belongs to whom; the day of the break as it was felt; and that the carriers' habit of counting ten keeps Restraint from being digested. This last gives plot 16 a handle that ordinary people hold.
 - **Two of the articles' facts to square with this.** The families who sweep are the *Sipsoru* of the [[mits-hol]] article. That says that they know what the relics are. Here only one child in each generation is told something, and not much. If you prefer the article's version, that line can go.
-- **The road crew's bucket** could be a thing that somebody is looking for.
+- **The ganger's bucket** could be a thing that somebody is looking for.

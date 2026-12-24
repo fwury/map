@@ -167,7 +167,7 @@ bowl of water. The judge sits and looks at the bowl. It has not moved. It is wai
 **True.** Eclipses thin the substrate. In a few years *Danin* will cover the sun for longer than it has in many centuries. The last darkening of the kind was in *Mukimëlri Kos*, the Eclipse War, when
 the tide-mother of the south-west was killed. On that day every hold, ward and prison will be at its weakest.
 
-There is more. *Danin* was born in a single hour, when the whole of a terrified world looked up at one thing. This will be the next such hour, and there are fifty times as many people.
+There is more. *Danin* was born in a single hour, when the whole of a terrified world looked up at one thing. This will be the next such hour, and there are many times as many people.
 **Whatever the world believes that it is looking at will be fed by the largest surge of attention there has ever been.** Each faith's reading of the day is a bid, and none of them knows that there is an auction.
 
 *Danin* half knows. It is how it was born. It is afraid of a sibling.
@@ -324,7 +324,7 @@ been sure that he hears. Tonight, when she has said it, and has stopped for brea
 ### 18. The Low God Made Whole
 **True.** Humility hid itself as the smallest god of the rice country: in the patch of bare earth under the ladder in the east, and in the door sill in the west (`families/trees/two-seasons.md`). They are its two halves. It is almost
 starved, since what is given to a small god does not fit a great one. Mills and schools and marriages are now carrying each custom into the other's country, and the houses that keep both are joining the halves without knowing
-it. Whole, it would be one of the Ten restored on the eve of the vote, with two hundred million daily cups of water behind it. Whether it would go on hiding is the question.
+it. Whole, it would be one of the Ten restored on the eve of the vote, with the daily water of more than two hundred million people behind it. Whether it would go on hiding is the question.
 
 **On the ground.** *She is from the west, and he is from the east, and they have one room over a dye shop. She touches the sill. He pours the water. For a year they have each thought the other's way of doing it rather
 common. One morning they are late, and get in each other's way, and he spills the cup across the sill. Neither of them says anything. It is only that all that day, in the street and at the
