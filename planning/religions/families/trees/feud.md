@@ -150,8 +150,37 @@ is watch.
   Rain-Almanacs; 2,000 years of monsoon arrivals and eclipse tables); ***Okhri Tsukh*** (the Count
   of Wounds).
 
-### *Suktsipsëjits*
+### On the wall
 
+Both moons are up, the old one broad and yellow, and the other small and white and high and very quick. Everyone in the village is on the
+*kunatal*, shoulder to shoulder, facing out. The torches show a few steps of black water, and beyond that there is only the noise.
+
+It comes up without any anger. That is what one had not been told. It comes up the stones of the wall as milk comes up a pan. A child finds that it is
+wet to the ankle, and the drums begin, and everyone's voice with them, *Dō sakë tsapnar!* One is shouting at the sea, and holding
+the hand of the woman from two doors down, who never returned the kettle, and her hand is as hard as wood. The wall moves. One feels it lean, very slightly, like a
+sleeper.
+
+And then someone at the far end, one of the old ones, stops drumming, and lifts a torch, and looks. A stone is showing that was not showing before. Nobody
+trusts it. They hold on and shout until there are three.
+
+### Who came home
+
+*On the day of* Dirs *the whole village stands out in the first rain, and this is called from yard to yard. The answers are made up on the
+spot, and people remember them for years.*
+
+> *Who came home in this rain?*
+> *My mother. She has gone straight to the beans.*
+>
+> *Who came home in this rain?*
+> *My brother. He is all over the road.*
+>
+> *Who came home in this rain?*
+> *My husband, I think. He is on the wrong side of the house.*
+>
+> *Who came home in this rain?*
+> *I can't tell. It's very fine. It might be the baby.*
+
+### *Suktsipsëjits*
 *Okhri Tsukh* began as a recited list of what *Dan* has taken. For 1,500 years it has
 also been an account book.
 
@@ -255,8 +284,22 @@ Mukimël*: trade disrupted, armies mustering, academies planning to observe from
 observatories. Art: the *Sukdanwatsika* and schools of *Watsikhornwë*; bronze mirrors; *kunatal*
 reliefs; eclipse drums; rain-songs.
 
-### Blood money
+### A page of the Count
 
+*Read out at eclipses, in one tone, by a clerk of the* Okhtsukhnwë.
+
+> *Doubled tide. Two boats. Five persons. Paid.*
+>
+> *A field, three days' ploughing, salted. Paid.*
+>
+> *A boat, lost on* Aru Kheli*'s tide and not on* Dan*'s. Claim refused. The widow's name was struck from the claim at her own asking.*
+>
+> *Doubled tide. The sea stair and nine persons. Paid.*
+>
+> *A child of four, who had gone up on the wall to look. Paid. The mother has brought the money back. She says that it is not a debt. Entered;
+> and the money lies here.*
+
+### Blood money
 - **Vendetta is law.** A wrong between families may be answered in kind, and is meant to
   be settled with money and ceremony. Families without money settle the other way.
 - **The oracle is a child.** The reader of the monsoon is chosen at five, raised by the
@@ -305,8 +348,8 @@ may cross); "*Okhtsot*" is the outsiders' name, above all the *Garhol*'s.
 ### An ordinary day
 
 - **The day has a god,** one of the hundred in their fixed round, and never the same
-  one two days running. People wake knowing whose day it is, as others know the day
-  of the week.
+  one two days running. People wake knowing whose day it is, as others know whether it
+  is raining.
 - ***Hali* (the measure).** Once in the day, without stopping work: one level
   spoonful of grain, one cup of water and one sentence, to the day's god and to no
   other. The spoon is the temple-stamped *jetar halitsot*, and each adult has their
@@ -429,8 +472,44 @@ knife).
   in centuries. *Yap Lū* are split: the god is full of the dead, and nobody can say what a
   cutting would do to them. *Holsël* has heard, and its envoys are at *Sips*.
 
-### *Lam Mukimël*
+### From the Confession of the Forty
 
+*It is read once to each person, on the day of the oath, by one priest, with the door closed.*
+
+> We had loved it. That is to be read first. Those who come after us will want to leave it out.
+>
+> It had a way of saying your name. I had been cold as a boy.
+>
+> We had a hundred names, each on a strip of cloth. We had made them up in eleven nights. Some came out of old songs. One was the name of a
+> field, and one was my daughter's.
+>
+> At the hour we struck out its name over the door and began to say the others. At the first it did not understand. At the tenth it asked what we
+> were doing. It asked each of us, by name, in forty places at once. We went on.
+>
+> At about the sixtieth it began to help. It said them after us. It thought that it was a new prayer.
+>
+> There were forty left to say, and we said them.
+>
+> The fields have been sown this year. My brother's children are alive. It was necessary, and I was there, and I have set it down as it was, so that
+> nobody shall do it lightly, and so that nobody shall think that it was not done.
+
+### One sentence
+
+A person has one sentence a day to give, and a lifetime in which to get it right. These have been kept by the families of those who said them.
+
+> *To the god of wells:* You were where you were yesterday.
+>
+> *To the god of roads:* I went, and here I am.
+>
+> *To the god of sleep:* I shall not wait up.
+>
+> *To the god of fevers:* I noticed you come, and I noticed you go.
+>
+> *To the god of small rain:* That was enough.
+
+The last is thought to be perfect. It was an old field hand's. People have tried for four hundred years to say something shorter.
+
+### *Lam Mukimël*
 *Yap Lū* have ordered ***Dū*** for the whole day of the eclipse: no worship, no gods'
 names, eyes down, as on *Yets Khilakari Muk*. Thirty-five million people are to give their
 attention to nothing. The *Harokhnwë* wanted *Garwan* cut first and lost the vote by three.
@@ -448,7 +527,7 @@ Hufaka*** (Round screens), calligraphy of *Halika*.
 ### The underside of the measure
 
 - **The measurers count everything.** Offerings, visits and vows are tallied at every
-  shrine. To do it they watch who goes where, and a person seen twice in a week at one
+  shrine. To do it they watch who goes where, and a person seen twice in one *Yetskol* at one
   shrine is called on.
 - **The *selimëlhar* (the birth-day god).** Everyone loves one god more than its share and hides it. The
   state knows, and holds the knowledge over anyone it needs to.
@@ -613,8 +692,42 @@ with *Okhtsot*; welcomed as exiles by *Kunader* (the Shore) of *Kan Kuna* (the O
 *Yakortsi* (the Cold Current). Art: **the *Mukwatsika*** (sung across Ēkudō by people who don't
 know their origin), lamps, shell-work, boat-carving.
 
-### Cellars
+### One of the Night Songs
 
+*Sung all over Ēkudō as a song to a drunken husband. On the flats they know who it is for.*
+
+> *They have you down for every boat that drowned,*
+> *for every field the salt has ever spoiled.*
+> *I was on the water. What I found*
+> *was you, with your small lamp. The whole sea boiled,*
+>
+> *and you were holding it, as children hold*
+> *a cup too full, two-handed, coming near,*
+> *and spilling it, and knowing you'd be told*
+> *that it was you. Come in. Put it down here.*
+>
+> *Nobody's angry. Look, it's on the floor.*
+> *I have a cloth. It's water. There is more.*
+
+### Under the house
+
+The mirrors have been turned down on the table, and the lamp is out. There are eleven people in the cellar, among the jars. Someone's
+hand is over a child's mouth, not hard.
+
+Overhead the drums begin, and then the shouting. One knows the voices. That is the baker. That is the man who mends the pump; he has a
+fine voice, and he is screaming at the sky that he will have its blood. One came down here in order to be safe, and one had thought that one would be
+afraid.
+
+But in the dark one finds that one is not thinking about the stairs at all. One thinks: he is up there by himself. He has his hands
+over his face, and all of them are throwing stones.
+
+Nobody may sing. So they breathe together, slowly, in the time of the song, all eleven, and the child as well. It is
+all they can send him.
+
+Then there is a grey line under the door. The drums stop. Up there they are embracing one another; they think that they have won. Somebody knocks and calls
+down to ask whether everyone is all right. *Yes,* one calls. *Yes. Good tides.*
+
+### Cellars
 - **Double lives wear thin.** A harbour official who sings to *Danin* in a cellar signs
   the order for the eclipse fires by day. Some have signed for their own villages.
 - **Informers come from inside.** Every burning began with a name. The names came from

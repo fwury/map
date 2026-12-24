@@ -210,8 +210,44 @@ Lamhankhē have settled. Adherents call their religion simply *Khils* (the Heari
 - **Blends:** *Kan Khomnu* (the angry daughter); the Road's trading cities using *khemtsika* for
   contracts; the Talkhē court of west Bēsadō, possibly older and connected.
 
-### The dead in court (the last 50 years)
+### From the Forms of Asking
 
+*The first lesson in* Niksëjits. *Children act it, and the shy one is always given the sister.*
+
+> Two brothers came to the water about a field.
+>
+> The elder asked: *Is it not true that the field is mine?* The water did not move. He had not asked. He had told.
+>
+> The younger asked: *Why did our father love him more?* The water did not move. That was a question, but it was not
+> about the field.
+>
+> Their sister had come to hold the horses. She was told that she might ask, since she was standing there. She thought for some time. She
+> asked: *On the day that our father set the stone, what did he say that he was doing?*
+>
+> And it is entered that the reeds bent, there being no wind.
+
+Every child then wants to know what the water said. *Niksëjits* does not give it. The teacher says that it belonged to those three, and that
+they went home together.
+
+### A last deposition
+
+*A net-mender's, on the north shore. It is read in many courts on* Yamkhirsëkari Imël, *though nobody can say any longer whose it
+was.*
+
+> *I am about seventy. My face is uncovered.*
+>
+> *It was not the wind that took the east shed. I had left the lamp.*
+>
+> *I did not love my second son less. I was tired when he came. I should like him to be told that it was that.*
+>
+> *My wife used to sing when she thought that the house was empty. I was often in the house.*
+>
+> *When I was nine, in the hard winter, I saw a light go along under the ice from this shore to the other. It was not in a hurry. I have never
+> told it, because I had no witness. I was there. Enter it.*
+>
+> *I have tried to think what else I have seen. It was mostly nets. It was good. Enter that last.*
+
+### The dead in court (the last 50 years)
 *Holsël*'s kept dead can speak (see `options/IDEAS-3.md`), and the courts already hold that a
 person lives on as their true words. So the question came quickly: can the dead testify?
 
@@ -436,8 +472,46 @@ spread with farming settlers. Adherents call themselves ***Yamarë*** and their 
   anti-theistic movements. Since *Rakar Dirtsirs* it has its best argument:
   *Birkari gal rakōl; Khomnu tē rakōl*, "a hill of bones answered, and the Judge never has."
 
-### *Rakar Dirtsirs*
+### From *Shimjetnuri Khelan*, the opening
 
+*Read in every* Khimsësota *on* Riksëri Imël, *standing.*
+
+> I was a clerk. No one spoke to me out of the sky. I can write quickly.
+>
+> The emperor asked it, and I wrote it down, *Nari seli nari ni?* Then I put the pen in the ink again, because there would be an answer
+> and I should need it. So for that moment I was looking up.
+>
+> There were two hundred people in the hall, and they knew. I saw that they knew. The women knew, and the tutor, and the man who
+> carried the wine. They had bowed to him every morning for nineteen years, and gone out, and told each other; and not one had told him.
+> They were looking at their hands. The judges were looking at theirs.
+>
+> Then it spoke. It was one word, and it was not loud. Men have since said that it was terrible. I say it was the first clean
+> thing that I had ever heard. I had not known until then that I was thirsty.
+>
+> I wrote it. It is my hand in the roll. You may go and see whether it shakes.
+>
+> Now they have shut the door, and they say that it is out of pity. There is one thing in all the world that will not lie to you, and
+> they have shut the door on it, and gone in to supper.
+
+### A striking
+
+The convert stands on the wet edge of the pool with their back to it. They have been told to use the name that they used, and to say what was
+promised. Nobody helps.
+
+> *You of the ford. My mother called you that. When my girl was ill I brought you the brown hen, and the old man said that you had
+> taken it and that she would live. She died before it was light. I called you then. I am calling you now, in front of these
+> people. Come here and say that it was not so.*
+
+Then everybody waits. The custom is that a finger is laid on the pool when the calling ends, and the wait is as long as the ring takes
+to reach all four sides and come back and lie down. Nobody looks at the convert. There is not a sound in the hall.
+
+A *Dirtsirnu* who had struck four hundred gods was asked in old age about that silence. They said that they had never once got through it
+without hoping.
+
+*You do not come,* says the convert. *I do not believe you.* The white collar is put on them, and they are kissed, and they walk home by
+the ford.
+
+### *Rakar Dirtsirs*
 *Dirtsirsëka* rest on one fact: a god called by name does not come. At a *Holsël* terrace the
 power was called and the dead answered, by name, in the hearing of a crowd.
 
@@ -644,8 +718,44 @@ empire 3's old noble houses. Adherents call themselves ***Yimstsapnwë*** (the L
   down to pass among humans; treated as living apostasy.
 - **Blends:** border villages sharing a *yimstal* and *Tsālri Imël* with the *Yamarë*.
 
-### *Hir Tsips*
+### Out of *Dekri Khirs*: promises kept
 
+*The first book is a list, and it is the one that people have by heart.*
+
+> **Item.** The upper pasture was promised free of slides for as long as the pines above it were left standing. They were left. There was
+> no slide in two hundred years. *Kept.*
+>
+> **Item.** A woman went up in the snow after two goats and lost the path, and asked him for it. She came down. She said that something had walked
+> on the outside of her the whole way, between her and the drop. One goat was not found. *Kept; and for the goat we make no
+> claim.*
+>
+> **Item.** In the fever he was asked for the king's life. He said that it was not his to give. *Let it be noted that he said so.*
+>
+> **Item.** He was asked to come down and live in the valley. He asked whether he would be able to see the mountain. They told him yes. The
+> temple has no window on that side. *Not his breach.*
+
+Here the reader stops, by custom, and no one speaks. Then someone who has a thing to add stands up:
+
+> *My grandmother had it from hers that on the day of the summons the milk shook in the pails, as far up as the third valley. There was
+> no wind. What shakes milk?*
+
+And the whole hall, down to the infants: ***Sa tē khulëlōl!***
+
+### The longest night
+
+There is no moon, by choice, if the night allows it. The horn is so cold that the lips have to be greased. All along the ridge
+people are standing apart from one another, as they were told to when they were small, so that each will be heard.
+
+It begins far off to the north, and it comes down the range, valley after valley, until it reaches one's own, and then there is no hearing it, there is only
+being inside it. The chest shakes. The snow comes down off the roofs. It is a hard note to hold, and
+everyone holds it until the sparks come.
+
+Then they stop, and that is what they came for. The whole of the highlands stands in the dark with its horns lowered, and turns its head,
+and listens towards the south. It has done so two thousand six hundred times.
+
+Small children always ask. *Did he hear?* And they are always told: *He is asleep. We do it so that he will dream of it.*
+
+### *Hir Tsips*
 *Wīslakhu*'s *Hattsapnwë* offer release to gods as well as people (see `options/IDEAS-3.md`). About
 15 years ago they reached *Hanë Nemar Harsota*.
 

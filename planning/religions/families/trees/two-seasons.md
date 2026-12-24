@@ -65,8 +65,23 @@ of the year it is.
 - The first water off the roof is caught and kept for the year in the *Kan Garri Tsōp* (the sealed
   jar of first water), for sickness, births and oaths.
 
-### *Garri Dū* (the Rain's Peace)
+#### The first of it
 
+For days it has been too hot to quarrel. The dogs lie in the empty channels, and the ground rings. Then there is a drum, down the
+valley, and nobody says anything. Then the next drum, nearer; then one's own.
+
+People come out of their houses and stand in the lanes and along the dykes with their heads bare. The light goes yellow, and then
+the colour of a plum. A wind arrives that has not been in this country for half a year, and it is cold, and it goes through
+everybody's clothes and in at the doors and round the rooms, as a relative does, to see what has been moved. Then it drops.
+
+One drop hits the dust and the dust jumps. Some old woman says, *There you are.*
+
+Then nobody can see across the yard. It is on the head and the shoulders and in the mouth. It is so loud on the thatch that people
+shout into one another's ears and laugh because they cannot hear. A child who was born in the Dry is held up into it and
+screams, and is a person. People who have not spoken since the harvest are standing with their arms round each other. It has come. It
+never said that it would.
+
+### *Garri Dū* (the Rain's Peace)
 While *Gar* is in the country:
 
 - No marriage is made, no lawsuit heard, no debt called in and no war begun. A feud waits.
@@ -235,7 +250,7 @@ It is made of eight strands of different ages:
   down with *Gar* as a king.
 - **East.** Three basin federations refuse kings. **The *Dalorri Kos* (the War of the Upstream)** (about
   2,100 years ago): a prince dams a great river to make a kingdom; the downstream league
-  breaks the dam in the first week of *Gardēl*, and he is drowned with his court. He is
+  breaks the dam in the first days of *Gardēl*, and he is drowned with his court. He is
   remembered as the *Ordovar Henu* (the King the River Took), and no eastern ruler has claimed water since.
 - **The *Henuri Khelan* (the Roll),** the exchange of hostage gods, and the copyist's *Lakar Jits* (the missing line) all belong
   to the western kingdoms of this age.
@@ -341,9 +356,9 @@ Nothing is scripture. Each of these is held by different people.
 - **The *Garkhirs* (the Rain Cycle),** the long tale told only in *Dokhdēl*. It has three recensions.
   - The *Jetar Garkhirs*, written on palm leaf in the west. *Gar* is a king with
     ministers, and *Danin* is a rebel vassal.
-  - *The *Khorar Garkhirs* (the valley recension),* oral. *Gar* is a huge, clumsy in-law who breaks things and
+  - The *Khorar Garkhirs* (the valley recension), oral. *Gar* is a huge, clumsy in-law who breaks things and
     means well. It is very funny, and the west considers it blasphemous.
-  - *The *Yūkgalri Garkhirs* (the hill recension).* The *Yūkchena* is the heroine, and *Gar* is the suitor she
+  - The *Yūkgalri Garkhirs* (the hill recension). The *Yūkchena* is the heroine, and *Gar* is the suitor she
     turned down.
 - **The *Gāmpelnuri Watsika* (the Songs of the Potter)** and of her followers: some two thousand, sung by women.
 - ***Sōlruzhika* (seed strings).** Each shrine keeps its descent as a string of seeds, one from each
@@ -351,8 +366,46 @@ Nothing is scripture. Each of these is held by different people.
 - **Almanacs** in the west and ***Hapkhelanka*** in the east.
 - **The *Pumitsapnwë*'s recipes,** which are secret and sung.
 
-### What is argued about
+### Told, asked and sung
 
+**From the valley recension.** *Told on any night of the Dry, with a bowl in the teller's hands.*
+
+> When *Oru Gūn* first came to eat with us it did not know about doors. It came in through the roof.
+>
+> *There is a door,* the wife said. *Where?* said *Gar*, and turned round to look, and the wall went.
+>
+> It was very much ashamed. It sat down in the middle of the floor, where it could do no harm, and the floor floated. *I will go
+> home,* it said. *You will sit,* she said, *and you will eat. You have come a long way.* And she put a bowl of rice in its
+> hands.
+>
+> Now it had never been given anything so small. It took hold of the bowl like this. It held its breath, so as not to blow the rice
+> away. And over the whole of the country, for the time that it takes to eat one bowl of rice, the sky was blue, and you could
+> hear the frogs.
+>
+> That is why there is always a clear hour in the afternoon, in the very middle of the Wet. It is being careful. If you have
+> washing, hang it out.
+
+**The western king's asking.** *He says it barefoot, in the empty hall, to an open door.*
+
+> *You who come to everyone and are sent for by no one: the country has been swept. The channels are open to the depth of a man's
+> arm. The jars have been turned up. I am asked for everything, and I have never had it. I have come to ask. If the fault is mine let it
+> fall on me, and let it fall as water.*
+
+**The eastern women's.** *The mildest of them; the others are not written down.*
+
+> *Is it your back? Is it your knees? Is it that you forgot the way?*
+> *My husband set out for here too, and sat to rest, and sits today.*
+> *We've heard a lot about your size. We've heard you made the rivers run.*
+> *Well, here's the bed, and here are we, and there's the sun, and there's the sun.*
+
+**One of the Potter's.** *The* watsiwanka *sing it on the dark nights of* Danin, *very low.*
+
+> *I made a jar to hold you in, and thought that you might like to stay.*
+> *You filled it up until it sang. By harvest you had gone away.*
+> *It stands there. It is not a jar. It is the place you were. All day*
+> *I walk around it with my hands. I have your shape by heart. I'm clay.*
+
+### What is argued about
 - **Where does *Gar* go?** The west says to its other court across the sea. The east says
   home to its own people. The *Garsulnwë* say it never goes: it is only elsewhere.
 - **Can a king ask for everyone?**

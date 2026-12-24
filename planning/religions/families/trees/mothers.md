@@ -185,7 +185,7 @@ What the daughters believe about her:
   - ***Lomkheli*** (the Long Sleep; the midwinter month): one meal a day, no weddings, early nights. The
     *Sēmchenari Sota*'s month.
 - **Life-cycle:**
-  - **Birth.** At the end of the first week the eldest woman ties the newborn's knot and chooses
+  - **Birth.** When the child has lived six nights the eldest woman ties the newborn's knot and chooses
     its name from the cord. Names are always reused.
   - **Coming of age.** The young person recites their full *Khirs* unaided and receives their own
     copy of the cord.
@@ -207,8 +207,30 @@ What the daughters believe about her:
 - **Places:** The *chenatër* in every household. In every village a ***ruzhisota*** (cord-house), kept by the
   eldest women, holds the old cords and doubles as the council hall.
 
-## The four churches
+## From the Sayings
 
+*All four churches print the same text of the* Orufirari Khirsëtsika. *They number it differently.*
+
+> *Count the children first. Then the fish.*
+>
+> *Whoever is cold is yours until morning. In the morning, see.*
+>
+> *You will be asked which of them is your own. Say yes.*
+>
+> *The one who eats fast has been hungry. Do not speak of it.*
+>
+> *Grief does not know how to go home. Give it something to carry.*
+>
+> *Do not call the drowned to come back. Tell them who is here.*
+>
+> *Tie it badly, but tie it tonight.*
+>
+> *I had mine. Then I had these.*
+
+The last is the shortest, and there are eleven commentaries on it in the *Ruzhichenari Sota* alone, which explain that she cannot have
+meant it.
+
+## The four churches
 | | *Ruzhichena* | *Jenchena* | *Khempikchena* | *Sēmchena* |
 |---|---|---|---|---|
 | Who she is | always divine; she spun the first people from her cord | earth and grain | a mother who lost her children to the water and became divine through grief | the hill itself, asleep, with mist for breath |
@@ -221,8 +243,39 @@ What the daughters believe about her:
 | Inner variety | the *Galsotaka* (the Hill Houses; orthodox); *Selidirs* (the west, about 2,100 years old: the dead are reborn in their grandchildren, and newborns are read for whose return they are); the *Ruzhitsika* (the Short Cords; urban, counting only seven generations) | the *Henwëri Gomtër* (the Imperial Rite; high church); the *Gomtërka* (the Village Ovens; women *Gomnwë*, low church, in tension with the hierarchy) | the *Sophol* (the Still Orders; contemplative); the *Hapbekhol* (the Wading Orders; running orphanages and hospitals, the most faithful to the real *Orufira*); the *Evarë* (south coast: a lifelong rehearsal of dissolving into the *Chena*) | the *Lomtsapnwë*; the *Gurnwë* (millenarian surges that have toppled two kings); the *Lomnwë* (the Sleepers; dream incubation) |
 | How others see it | proud and closed | worldly and political | beautiful and unnatural | lazy and dangerous |
 
-## Movements across the churches
+## Four voices
 
+**The Cord.** *What the eldest says as she ties the newborn's knot:*
+
+> *This was the end of it. I was at the end of it. Move up, old woman. There. Now you are the end, and I am only
+> somewhere along.*
+
+**The Granary.** *What the baker says at* Gomar Ips, *when the* Dōkhēwan *come up to be adopted:*
+
+> *This was four fields, and the four men who had them did not speak. It was cut, and it was beaten, and it went between the stones. Now
+> tell me which of it was whose. Take it. Eat. Whose are you?*
+
+And each of them answers, with their mouth full, because it is held to be binding only so: *Of the bread.*
+
+**The Heron.** *From the* Khemwatsika. *It is ascribed to the noblewoman who cut her cord:*
+
+> *I went in to the knee, and I was angry.*
+> *I went in to the thigh, and I was cold.*
+> *I went in to the heart, and I was sorry.*
+> *I went in to the mouth, and I was old.*
+>
+> *And something stood beside me in the water,*
+> *grey, on one leg, as still as I was not.*
+> *It did not ask me if I'd had a daughter.*
+> *It looked at me as one looks at a knot.*
+
+**The Mound.** *A dream, from the* Lomnuri Limsëka. *The dreamer was a carter, sleeping in the barrow out of the rain:*
+
+> *I was lying along a wall in the dark, and the wall was warm. I thought, there is a cow on the other side. I lay there I do not know how long
+> with my back against it, very comfortable. Then it let its breath out. And I knew that it had been holding it, since I
+> came in, so as not to wake me.*
+
+## Movements across the churches
 - **The *Ruzhiretā*** (mystics). Every knot in the world is one word of a single sentence the
   *Chenā* are still speaking. They buy, beg and steal the cords of the dead to read them.
 - ***Okharnod*** (the last century; formerly written here as "the Reunion"). The four *Chenā* are
@@ -486,8 +539,36 @@ the other's cord a copy.
 - **Art:** felt appliqué, carved horse-gear, violet dye, the chanted *Kolwatsi*, and the lamp
   processions of *Mukbiks*, seen across the meadows as rivers of light.
 
-## The dust of the road
+## Out of the Road-Book
 
+*The* Kolwatsi *has one line for each camp. The* Kolkhornwë *sing it at a walking pace, and to have the whole of it takes most of a
+winter.*
+
+> *By the two thorn trees. Good water. One night.*
+> *By the ford with the grey stones. It was in flood. Three nights. A boy learned to whistle.*
+> *Under the long hill. Wind. The ropes sang. One night.*
+> *By the wells that are bitter. We drank. One night.*
+> *Where there is nothing. One night. Sing it. There was nothing there, and she stopped there.*
+> *In the hollow with the larks. One night. Old Bearer in the morning did not get up. New Bearer in the evening.*
+> *By the thorn tree. It was two.*
+
+At the Near Halt the drum stops, and the singer says *eleven nights* eleven times, each time more quietly. Then someone at the back
+of the crowd, always a girl, always as if it had not been arranged, clicks her tongue as one does to an ox.
+
+### When it goes by
+
+People who have never seen the *Hurizëta* are surprised at how small it is. They have walked for days. They have been told
+about kings who died for it. And there comes up the road, among the thousands, at the pace of an old ox, a felt tent on a cart, brown,
+patched, with a smell of smoke, and the flap tied shut.
+
+Nobody cheers. Hats come off. It creaks. One had thought that one would ask for something, and it is already going by. So one takes a
+few steps beside it, in order to finish the thought, and then some more. The grass at the roadside
+goes from green to violet. The cart goes over a stone, and the whole tent leans, and a hundred people put out their hands.
+
+At dusk, when it stops, one looks round for the way home. One's town is back there. It is quite small, and it is standing still, with
+all its lamps lit, like something that has been put down.
+
+## The dust of the road
 - **Thirty thousand mouths.** The tent travels with a following that must be fed
   wherever it camps. A valley honoured with a camp eats thin for a year.
 - **Cairns are deeds.** Pasture rights are counted from where the tent has stood. The
@@ -650,8 +731,37 @@ These are customs, and the faith itself says they are not worship.
   sit with grieving families of any faith.
 - **Art:** lanterns, Nahkhē dive-songs in human voices, sea-glass, the *Hurkari Muk*.
 
-## Inherited guilt
+## One of the Testimonies
 
+*A Nahkhē woman's. It had come down in her family for nine hundred years when it was written.*
+
+> My mother's mother's people had it from the one who was under. She dived for shell. She said that you always knew that you were held.
+> You did not know that you knew it. It was like the noise of your own blood.
+>
+> She was down as deep as eight people standing, with a shell in her hand, and it stopped.
+>
+> It was not cold yet. The cold came afterwards, over days. It was only that nothing was holding her. She was a person in some
+> water.
+>
+> She came up. They had all come up. All the way along the reef there were heads, and nobody called out to anybody.
+>
+> There were people on the headland, in grey, with a fire. They were singing, and they were weeping. They thought that they had done a good
+> thing. She was strict that we should always tell that part. *Say that they were crying,* she said. *Or nobody will know how
+> it is done.*
+
+### At the paired table
+
+*The words of the* Hirholri Ips. *The human household is asked, and the Nahkhē household asks. Then the food is brought in.*
+
+> *What do you owe us?*
+> *Her.*
+> *Can it be paid?*
+> *No.*
+> *Will you eat with us?*
+> *Is it hot?*
+> *It is hot.*
+
+## Inherited guilt
 - **Born owing.** The faith began as penance for a killing, and a child of the
   coast is born owing it, a *lēpseli*. The Reckoners keep lists of the killers' heirs, and people on
   those lists do not get boat-shares.
@@ -808,8 +918,33 @@ There is no worship. Practice is conduct, reflection and service.
 - **Art:** the commentary and the *nikstsi* (the case), short moral dilemmas of office. The *khilajits* are
   kept in fine calligraphy.
 
-## Clerks with nobody
+## From the *Hanjits*
 
+*The passage every* Jilatsi *begins with. The Recorder had it from an old man in the high valleys.*
+
+> She had gone back for the basket. That is all it was. It was a good basket.
+>
+> The water on that shore comes in from behind, over the flat sand, and makes no sound. When she turned round there was the sea.
+>
+> I asked the old man what she did then. He was angry with me, I think. He said: *She picked up the basket.*
+>
+> I had written it down before I understood it. She carried it for forty years. It is what she brought the others home in.
+
+### A case, with its rulings
+
+> **The case.** *There is one bed left in the house, and two people at the door. One is a child, who will live wherever it is put. The other is an
+> old man, who will be dead by morning wherever he is put. Whom do you take in?*
+>
+> **The first ruling,** *thirteen centuries ago:* The child. Care is for the living. The old man may be sat with where he is.
+>
+> **The second,** *a hundred years after:* The old man. The child will have other doors. This is his last.
+>
+> **The third,** *a hundred and sixty years after that:* Both my teachers have supposed that the person who opens the door has nowhere to
+> sleep but the floor. I ask what they were doing in a bed.
+
+The third is the ruling that is followed. Students are asked to say what is wrong with it.
+
+## Clerks with nobody
 - **Taking in is also taking.** Foundling houses raise children with no cord and no kin,
   and then staff the registries with them. A third of the realm's clerks have nobody
   but the house, and the house knows it.
