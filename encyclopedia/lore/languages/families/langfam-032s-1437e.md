@@ -154,13 +154,13 @@ The vocabulary is that of foragers in a wet, misty forest. It is rich in words f
 | \**suhwi* | ghost | C | never incorporated |
 | \**tɛlɔh* | forest spirit | C | (?) |
 | \**pudu* | head | S | |
-| \**sɛlɛ* | eye | S | |
+| \**yulo* | eye | S | |
 | \**dɔnɔ* | ear | S | |
 | \**wɔhwɔ* | mouth; voice | C | |
 | \**gisa* | hand | S | |
 | \**tɔbɛ* | foot | S | |
 | \**gugu* | belly | M | it rumbles |
-| \**dɛmɔ* | heart | M | it beats |
+| \**bɛka* | heart | M | it beats |
 | \**hɔhɛ* | breath | M | |
 | \**tsaki* | bone | S | |
 | \**pɛhsɛ* | blood; red | S | |

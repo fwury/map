@@ -37,7 +37,7 @@ This language has no known relatives. It is spoken on a cold, bare island near 5
 
 ### Sounds
 
-- **Consonants:** *p t k b g*, the retroflexes *ʈ ɖ ɳ* (made with the tongue tip curled back), *s*, *m n*, *l r*, *j w*: fourteen.
+- **Consonants:** *p t k b g*, the retroflexes *ʈ ɖ ɳ* (made with the tongue tip curled back), *s*, *m n*, *l r*, *j w*: fifteen.
 - **Vowels:** *a e i o u*.
 - **Syllables:** open (CV). Stress is on the first syllable.
 

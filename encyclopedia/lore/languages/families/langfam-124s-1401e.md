@@ -182,12 +182,12 @@ The vocabulary is that of hunters and gardeners in cold, wet forest. Kin terms a
 | \**dɨrɨ* | earth, soil | |
 | \**bamɨ* | forest | |
 | \**togo* | tree | |
-| \**lɨpa* | leaf | |
+| \**canu* | leaf | |
 | \**hɨgu* | moss | |
 | \**ira* | sun; day | |
 | \**dumɨ* | night | |
 | \**wɨnɨx* | the great moon; a month | |
-| \**cɨcɨ* | the small moon | |
+| \**nɨbo* | the small moon | |
 | \**tɨrɨ* | star | |
 | \**joha* | fire | |
 | \**gubi* | tuber | |
@@ -213,13 +213,13 @@ The vocabulary is that of hunters and gardeners in cold, wet forest. Kin terms a
 | \**xer-* | dig | |
 | \**sox-* | cook | |
 | \**taxi-* | kill, hit | |
-| \**mur-* | die | |
+| \**wuh-* | die | |
 | \**nɨn-* (?) | sleep | Only two branches |
 | \**jebe* | one | |
 | \**kɨro* | two | |
 | \**kɨro jebe* | three | "two (and) one" |
 
-**Loans.** The proto-language shows none that can be traced. Branch 86.2 and the main branch later took the farming words of [[langfam-366s-1352e|Family 12]], their neighbour to the south: \**bə́ṇ* (grain) became *bɨn*, \**ḍîp* (field) became *dip*, and \**cîṭ* (hoe) became *cit*. The retroflex consonants were heard as plain ones and the tones were dropped.
+**Loans.** The proto-language shows none that can be traced. Branch 86.2 and the main branch later took the farming words of [[langfam-366s-1352e|Family 12]], their neighbour to the south: \**bə́ṇ* (grain) became *bɨn*, \**ḍîp* (field) became *dip*, and \**cîṭ* (hoe) became *cit*. The retroflex consonants were heard as plain ones and the tones were dropped; with these words came the first syllables closed by a stop.
 
 ### In the daughters
 

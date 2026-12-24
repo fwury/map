@@ -42,7 +42,7 @@ Family 206 is spoken by two small fishing peoples on the polar ice coast, around
 
 | | |
 |---|---|
-| Spoken | 9,000 years ago or more, around 52°S 84°W |
+| Spoken | 9,000 years ago or more, around 52°S 84°W, far north of the polar coast its daughters later moved to |
 | Homeland | ice coast, very cold and dry; fishing and sealing through the ice |
 | Typology | fusional; ergative; verb–subject–object |
 | Signature | namesake kinship: a child named for a dead person inherits that person's kin terms |

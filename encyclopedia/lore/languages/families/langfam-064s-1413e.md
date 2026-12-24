@@ -109,7 +109,7 @@ Subject, verb, object, unlike nearly all its highland neighbours, with prepositi
 |---|---|---|
 | \**Ere pa ova kio raku.* | 1SG DONE take fish come | I brought fish. |
 | \**Ohari ko eto ri kaveiru o tuhe.* | 3PL WILL go to garden LINK grandmother | They will go to grandmother's garden. |
-| \**Ivo hi hepa hiuo, e?* | 2SG NOT see ghost Q | Didn't you see the ghost? |
+| \**Ivo hi pa hepa hiuo, e?* | 2SG NOT DONE see ghost Q | Didn't you see the ghost? |
 | \**Tuhe pa veru ra.* | grandmother DONE die TRULY | Grandmother has died, I saw it. |
 
 ### Speech and use
@@ -128,7 +128,7 @@ The vocabulary is that of a coastal people who also gardened the hills: fish, ca
 | \**tapo* | person | |
 | \**koru* | man | |
 | \**veia* | woman | |
-| \**piri* | child | |
+| \**heaku* | child | |
 | \**apu* | father | |
 | \**ito* | mother | |
 | \**reka* | sibling | |
@@ -137,9 +137,9 @@ The vocabulary is that of a coastal people who also gardened the hills: fish, ca
 | \**hiuo* | ghost | |
 | \**veru* | die | |
 | \**vovo* | hum; the mourning hum | |
-| \**kopi* | head | |
+| \**kioko* | head | |
 | \**riko* | eye | |
-| \**tori* | ear | |
+| \**peta* | ear | |
 | \**vava* | mouth | |
 | \**ropo* | nose | |
 | \**riva* | hand | |
@@ -166,7 +166,7 @@ The vocabulary is that of a coastal people who also gardened the hills: fish, ca
 | \**kaveiru* | garden | |
 | \**kivo* | hill tuber | Source of Family 45's \**qibo* (?) |
 | \**rako* | tree | |
-| \**rapa* | leaf | |
+| \**tuto* | leaf | |
 | \**pore* | pig | |
 | \**oro* | dog | |
 | \**kuru* | bird | |

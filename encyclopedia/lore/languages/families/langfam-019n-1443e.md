@@ -79,7 +79,7 @@ Proto-121 was spoken 9,000 years ago or more in the cloud forest of the northern
 
 The present "seen clearly" ending is unstressed, so the root keeps its strong vowel (\**sól-a* "eats, I see it"); all the others take the stress, and the root is weakened (\**sul-úghe* "eats, I glimpse it"). The **glimpsed** evidential is for anything seen but not seen well: through mist, at dusk, through leaves, at a distance, or in a dream. The **heard** evidential covers sounds and also what one was told.
 
-**Pronouns** are \**ʔéni* (I), \**kóro* (you), \**ʔáwa* (he, she, it), \**ʔenís* (we), \**kurús* (you all), \**ʔawás* (they). The verb has no person endings, so pronouns are used freely.
+**Pronouns** are \**ʔéni* (I), \**kóro* (you), \**ʔáwa* (he, she, it), \**ʔinís* (we), \**kurús* (you all), \**ʔewás* (they). The verb has no person endings, so pronouns are used freely.
 
 **Order.** Subject, object, verb. A question is made with the clause-final particle \**ʔó*, and the listener answers in the evidential the speaker chose, or corrects it.
 
@@ -87,7 +87,7 @@ The present "seen clearly" ending is unstressed, so the root keeps its strong vo
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tári ghóro-n ʔul-ós.* | man pig-ACC hunt-SEEN.PST | The man killed the pig. (I saw it clearly.) |
+| \**Mówa ghóro-n ʔul-ós.* | man pig-ACC hunt-SEEN.PST | The man killed the pig. (I saw it clearly.) |
 | \**Ghóro ʔen-úghe.* | pig go-GLIMPSED.PRS | A pig is going past. (I can make it out in the mist.) |
 | \**Sulúkh mukh-émis.* | ghost come-HEARD.PST | A ghost came. (I heard it.) |
 | \**Kóro gúni-n ghim-ós ʔó?* | 2SG water-ACC drink-SEEN.PST Q | Did you drink the water? (Asked as if the speaker had seen it: a mild accusation.) |
@@ -109,7 +109,7 @@ The vocabulary is that of hunters in cloud forest, with many words for mist, dew
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**ghóla* | person | |
-| \**tári* | man | |
+| \**mówa* | man | |
 | \**nemú* | woman | |
 | \**kékho* | child | |
 | \**dóri* | father; father's brother | |
@@ -122,7 +122,7 @@ The vocabulary is that of hunters in cloud forest, with many words for mist, dew
 | \**púkhe* | hand | |
 | \**gáne* | foot | |
 | \**ráta* | blood; red | |
-| \**khísi* | bone | |
+| \**bóta* | bone | |
 | \**bólo* | heart | |
 | \**ghúmo* | mist, cloud; grey-white | |
 | \**pirí* | drizzle | |
@@ -137,7 +137,7 @@ The vocabulary is that of hunters in cloud forest, with many words for mist, dew
 | \**ʔúkha* | fire | |
 | \**tíghe* | sun | |
 | \**léwa* | the great moon; a month | |
-| \**ʔíwi* | the small moon | |
+| \**Bóghá* | the small moon | |
 | \**ŋíri* | star | |
 | \**dúkho* | night; dark | |
 | \**ghóro* | pig | |

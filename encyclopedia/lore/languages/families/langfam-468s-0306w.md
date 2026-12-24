@@ -81,7 +81,7 @@ The strength contrast distinguishes words: \**kora* (hollow) and \**kkora* (peak
 
 **Vowels.** Seven: *i, y, u, e, o, æ, a*. *y* is a high central vowel, between *i* and *u* (/ɨ/), and *æ* is the *a* of "cat". There is no length and no harmony.
 
-**Stress and syllables.** Stress falls on the first syllable. Syllables are CV or CVC; a word does not begin with two different consonants, though it may begin with a fortis one.
+**Stress and syllables.** Stress falls on the first syllable. Syllables are (C)V or (C)VC; a word does not begin with two different consonants, though it may begin with a fortis one.
 
 ### Nouns
 
@@ -185,7 +185,7 @@ A hundred is \**kkwamma*.
 
 ### Speech and use
 
-- **The calling register.** Herders on opposite sides of a valley talk by shouting, and the family has a fixed register for it. Every consonant becomes fortis, vowels are drawn out, and the pitch rises on the last syllable. The slope word is shouted first, on its own, and then the verb, so the calling register is the one place where the verb need not come second: \**Kkææl! Tooskkææleen ttææær!* ("Up! The rams went up!").
+- **The calling register.** Herders on opposite sides of a valley talk by shouting, and the family has a fixed register for it. Every consonant becomes fortis, vowels are drawn out, and the pitch rises on the last syllable. The slope word is shouted first, on its own, and then the verb, so the calling register is the one place where the verb need not come second: \**Kkææll! Ttoosskkæælleen ttææærr!* ("Up! The rams went up!").
 - **Opening and answering.** A call begins with the hearer's name or with \**Hwooo!*, and must be answered with \**Hwæ!* ("heard"). An unanswered call is repeated three times; after that the caller assumes trouble, and the people of the valley go to look. Failing to answer a call one has heard is among the worst insults.
 - **What may be called.** A call is heard by everyone in the valley, so only news and work are called, never private matters. Deaths are called with a fixed phrase, \**Hlotto kkwæte ccalu* ("The cairn has taken a stone"). The name of a dead person is never called across a valley: the dead walk the high paths, and they would turn back at their name.
 - **Speaking up-slope.** Respect is placed above. A person of higher standing is referred to with the up-slope demonstratives, \**kkælwa* ("that one up there"), whatever the ground, and a speaker's own house and gifts are "down here", \**nuni*. On a path, the one climbing greets the one above first, and the one above answers; on level ground, the younger greets first.
@@ -329,7 +329,7 @@ Branch forms quoted below are those of each branch's own proto-language (Proto-2
 
 ```
 Proto-Family 20 (about 6,100 years ago, around 47°S 31°W)
-├── 20.4   (split about 5,000 years ago)
+├── 20.4   (split about 6,000 years ago)
 ├── Northern (split about 5,800 years ago)
 │   └── 20.1   (Proto-20.1 about 4,200 years ago)
 └── Western (split about 5,300 years ago)

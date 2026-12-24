@@ -58,7 +58,7 @@ The ancestor of the family was spoken 9,000 years ago or more, on the alpine mea
 | Nasal | \**m* | \**n* | | | | |
 | Liquid, glide | \**w* | \**l, r* | \**y* | | | |
 
-**Vowels.** Ten: *i, e, a, o, u*, each plain or **pharyngealised**, written with a caron (*ǐ, ě, ǎ, ǒ, ǔ*). A pharyngealised vowel is said with the tongue root pulled back into the throat, a deep, rough sound. These vowels are the remains of older pharyngeal consonants, like Family 37's, which coloured their vowels and then disappeared. Stress falls on the first syllable; syllables are CV or CVC.
+**Vowels.** Ten: *i, e, a, o, u*, each plain or **pharyngealised**, written with a caron (*ǐ, ě, ǎ, ǒ, ǔ*). A pharyngealised vowel is said with the tongue root pulled back into the throat, a deep, rough sound. These vowels are the remains of older pharyngeal consonants, like Family 37's, which coloured their vowels and then disappeared. Stress falls on the first syllable; syllables are CV or CVC, and only a verb with a person ending may close in two consonants (\**tir-m*).
 
 ### Grammar
 
@@ -129,7 +129,7 @@ A few old nouns make their plural by changing the root vowel instead: \**qal* "r
 | \**suru* | stream | |
 | \**lofa* | sun | |
 | \**ruwo* | the great moon; a month | |
-| \**cici* | the small moon | |
+| \**mema* | the small moon | |
 | \**qǔma* | night | |
 | \**tafo* | fire | |
 | \**ker-* | go | Ablaut \**kar-*, \**kir-* |

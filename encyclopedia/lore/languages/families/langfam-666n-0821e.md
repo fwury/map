@@ -61,7 +61,7 @@ Family 139 is one of the relic families of the northern tundra, a survivor of th
 
 **Vowels.** Only four: *a, e, i, o*. There is no *u*; scholars think an old *u* merged with *o*.
 
-**Syllables and stress.** Syllables are CV or CVC, and ejectives stand only at the start of a syllable. Stress falls on the first syllable.
+**Syllables and stress.** Syllables are CV or CVC, or V at the start of a word, and ejectives other than *qˀ* stand only at the start of a syllable. Stress falls on the first syllable.
 
 ### Grammar
 
@@ -136,7 +136,7 @@ Scholars connect this with sharing on the tundra, where game and tools moved con
 | \**hiwa* | wind | |
 | \**coti* | sun | |
 | \**Ameya* | the great moon; a month | |
-| \**Kˀiki* | the small moon | |
+| \**Leqo* | the small moon | |
 | \**pelto* | star | (?) |
 | \**qˀara* | dark; night | |
 | \**pela* | white, snowy | |

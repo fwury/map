@@ -37,7 +37,7 @@ This language has no known relatives. It survives from the mosaic of 9,000 years
 
 ### Sounds
 
-Nineteen consonants: *p t k ʔ*, *b d*, *m n ny ŋ*, *s h*, *c* (/tʃ/), *j* (/dʒ/), *l r*, *w y*. Six vowels, *a e i o u ə*. Every vowel but *ə* can also be **breathy**, said with a sighing voice; breathy vowels are written with two dots below, *a̤ e̤ i̤ o̤ ṳ*, and the contrast is as important as a tone: \**pak* "split", \**pa̤k* "rope". Words are **sesquisyllabic**, "a syllable and a half": an optional light syllable with *ə* and no stress, then a full syllable ending in a vowel or in *-p, -t, -k, -ʔ, -m, -n, -ŋ, -y*: \**kə-lap* "terraced field", \**sə-mi̤t* "eye".
+Eighteen consonants: *p t k ʔ*, *b d*, *m n ny ŋ*, *s h*, *c* (/tʃ/), *j* (/dʒ/), *l r*, *w y*. Six vowels, *a e i o u ə*. Every vowel but *ə* can also be **breathy**, said with a sighing voice; breathy vowels are written with two dots below, *a̤ e̤ i̤ o̤ ṳ*, and the contrast is as important as a tone: \**pak* "split", \**pa̤k* "rope". Words are **sesquisyllabic**, "a syllable and a half": an optional light syllable with *ə* and no stress, then a full syllable ending in a vowel or in *-p, -t, -k, -ʔ, -m, -n, -ŋ, -y*: \**kə-lap* "terraced field", \**sə-mi̤t* "eye".
 
 ### Grammar
 
@@ -72,7 +72,7 @@ Nineteen consonants: *p t k ʔ*, *b d*, *m n ny ŋ*, *s h*, *c* (/tʃ/), *j* (/d
 | \**ʔa̤p* | breast |
 | \**sə-mi̤t* | eye |
 | \**kə-tṳŋ* | head |
-| \**tay* | hand |
+| \**hoy* | hand |
 | \**ruŋ* | house |
 | \**tak* | post |
 | \**som* | roof |

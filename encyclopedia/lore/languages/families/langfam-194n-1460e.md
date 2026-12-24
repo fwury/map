@@ -37,7 +37,7 @@ This language has no known relatives, so its ancestor, Pre-157, is reached only 
 
 ### Sounds
 
-Fifteen consonants: *p t k*, *b d g*, *m n ŋ*, *s h*, *l r*, *w y*. Seven vowels: *a e i o u*, and two written with a dieresis: *ä* (the *a* of *cat*) and *ë* (the neutral vowel of *about*). Syllables are CV or CVC; only nasals and *l* close a syllable. Stress is on the first syllable.
+Fifteen consonants: *p t k*, *b d g*, *m n ŋ*, *s h*, *l r*, *w y*. Seven vowels: *a e i o u*, and two written with a dieresis: *ä* (the *a* of *cat*) and *ë* (the neutral vowel of *about*). Syllables are CV or CVC, and a word may begin with a vowel; only nasals and *l* close a syllable. Stress is on the first syllable.
 
 ### Grammar
 
@@ -93,7 +93,7 @@ Family 3 of the north grades its tenses by the moons' cycles; this language grad
 | \**kuli* | fire |
 | \**Ëna* | the small moon |
 | \**Bawä* | the great moon; a month |
-| \**suŋa* | sun |
+| \**kewa* | sun |
 | \**dëka* | gather |
 | \**hänu* | see |
 | \**pamë* | eat |

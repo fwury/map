@@ -41,8 +41,8 @@ The language has no known relatives. Its ancestor, which scholars call Pre-196, 
 
 ### Sounds
 
-- **Consonants** (seventeen): *p, t, k, ʔ* (glottal stop), *ts*, *s, x* (the *ch* of "loch"), *h*, *m, n*, the **voiceless nasals** *m̥, n̥* (breathed, as in a whisper), *l, r*, *w, y*.
-- **Vowels**: five full vowels, *a, e, i, o, u*, in stressed syllables, and three **reduced** ones, written with a breve (*ă, ĕ, ŏ*), in unstressed syllables.
+- **Consonants** (sixteen): *p, t, k, ʔ* (glottal stop), *ts*, *s, x* (the *ch* of "loch"), *h*, *m, n*, the **voiceless nasals** *m̥, n̥* (breathed, as in a whisper), *l, r*, *w, y*.
+- **Vowels**: five full vowels, *a, e, i, o, u*, and three **reduced** ones, written with a breve (*ă, ĕ, ŏ*), which stand in endings and at the end of a few words.
 - **Stress** falls on the first syllable. Endings are unstressed, so they always have reduced vowels.
 - **Where the voiceless nasals came from.** Most words with *m̥* and *n̥* belong to the ice register or to quiet and stillness: \**n̥oka* "be quiet", \**m̥osă* (?) "whisper". Scholars think they began as the whispered nasals of the register and spread into ordinary speech, helped by the same sounds in Family 113 next door.
 
@@ -58,7 +58,7 @@ The language has no known relatives. Its ancestor, which scholars call Pre-196, 
 
 An ending replaces a final vowel: \**pina* "man", ergative \**pinĕt*.
 
-**Verbs** end in one fused ending for tense and the absolutive's person: present \**-ăm* (me), \**-ĕs* (you), none (him, her, it); past \**-om*, \**-es*, \**-ŏ*.
+**Verbs** end in one fused ending for tense and the absolutive's person: present \**-ăm* (me), \**-ĕs* (you), none (him, her, it); past \**-ŏm*, \**-ŏs*, \**-ŏ*.
 
 **Order.** Object, verb, subject: \**Ruka xatŏ pinĕt* "the man killed the deer", literally "deer killed man-by". An intransitive clause is verb–subject. On Earth, object-first order is rare; the best-known example is Hixkaryana of the Amazon.
 
@@ -66,14 +66,14 @@ An ending replaces a final vowel: \**pina* "man", ergative \**pinĕt*.
 
 On a glacier, or close under one, the language changes:
 - **It is whispered.** Every voiced sound is said without voice. In the speakers' belief, the ice listens, and a loud voice wakes it: icefalls, crevasses opening, avalanches.
-- **The ice is not named.** The word for ice, \**seraka*, is replaced by \**kuma* "grandmother", and glacier words by kin words: a crevasse is "grandmother's mouth", meltwater "grandmother's milk".
+- **The ice is not named.** The word for ice, \**ʔolapa*, is replaced by \**kuma* "grandmother", and glacier words by kin words: a crevasse is "grandmother's mouth", meltwater "grandmother's milk".
 - **No names, no laughter.** People on the ice are called by their place in the line of walkers, as on a rope, and laughter is forbidden.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Pina ʔaxŏ serakĕt.* | man take.PST.3 ice-ERG | The ice took the man. (Said in a valley.) |
+| \**Pina ʔaxŏ ʔolapĕt.* | man take.PST.3 ice-ERG | The ice took the man. (Said in a valley.) |
 | \**Pina ʔaxŏ kumĕt.* | man take.PST.3 grandmother-ERG | The ice took the man. (Whispered, in the ice register.) |
 
 ### Speech and use
@@ -90,12 +90,12 @@ On a glacier, or close under one, the language changes:
 | \**ʔelo* | woman | |
 | \**tsimo* | child | |
 | \**kuma* | grandmother | Also the ice, in the ice register |
-| \**seraka* | ice, glacier | Never said on the ice |
+| \**ʔolapa* | ice, glacier | Never said on the ice |
 | \**yaxo* | crevasse | On the ice: "grandmother's mouth" |
 | \**wesu* | meltwater | On the ice: "grandmother's milk" |
 | \**tamo* | stone | |
-| \**sono* | sun | |
-| \**m̥eni* | the great moon | |
+| \**kiʔa* | sun | |
+| \**tsulo* | the great moon | |
 | \**ruka* | deer | |
 | \**pewa* | wild woolly grazer | |
 | \**tulu* | wild tuber | An areal word; compare Family 54 \**tulka* |

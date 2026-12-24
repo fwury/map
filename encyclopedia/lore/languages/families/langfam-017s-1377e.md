@@ -65,7 +65,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the island's ce
 
 **Syllables and stress.** Syllables are CV or V. Clicks occur only at the start of a syllable. Stress falls on the second-to-last syllable.
 
-**Where the clicks came from.** The peaks above the homeland were the home of the dead, the "white elders", \**qaqa*. Loud voices on the heights were believed to wake them and bring down ice and stones, so on the high ground people spoke only in the **hush**, \**cohu*: a whisper in which voiced sounds were replaced by clicks, which carry a few paces and no further. Hunters used the hush too, to stalk without being heard. Words used in the hush, for the ice, the dead, game and the heights, slowly passed into ordinary speech with their clicks, and the clicks then spread to other words by sound-play and loans. Scholars can still see the trail: clicks are commonest in words for those things, and a few words have doublets with and without a click, such as \**qeŋi* "game (on the heights)" beside \**teŋi* "meat".
+**Where the clicks came from.** The peaks above the homeland were the home of the dead, the "white elders", \**qaqa*. Loud voices on the heights were believed to wake them and bring down ice and stones, so on the high ground people spoke only in the **hush**, \**cohu*: a whisper in which the first consonant of a word was often replaced by a click, which carries a few paces and no further. Hunters used the hush too, to stalk without being heard. Words used in the hush, for the ice, the dead, game and the heights, slowly passed into ordinary speech with their clicks, and the clicks then spread to other words by sound-play and loans. Scholars can still see the trail: clicks are commonest in words for those things, and a few words have doublets with and without a click, such as \**qeŋi* "game (on the heights)" beside \**teŋi* "meat".
 
 ### Nouns
 
@@ -77,7 +77,7 @@ Body parts and kin terms are **inalienable**: they must have an owner, shown by 
 
 The verb carries prefixes in a fixed order: **tense**, then the **actor**, then the **undergoer**, then the stem.
 
-The family is **active–stative**: what matters is not whether the verb has an object, but whether the subject acts by will. A subject who acts by will takes an **actor** prefix; a subject to whom something happens takes an **undergoer** prefix, the same one used for objects.
+The family is **active–stative**: what matters is not whether the verb has an object, but whether the subject acts by will. A subject who acts by will takes an **actor** prefix; a subject to whom something happens takes an **undergoer** prefix, the same one used for objects (an object named by a noun in the clause needs none).
 
 | Person | Actor | Undergoer |
 |---|---|---|
@@ -169,7 +169,7 @@ The vocabulary is that of highland gardeners and hunters, with many words for mi
 | \**wora* | pig | (?) only two branches |
 | \**tapi* | sun; day | |
 | \**yume* | the great moon; a month | |
-| \**ŋoŋo* | the small moon | |
+| \**mema* | the small moon | |
 | \**pili* | star | |
 | \**nule* | night | |
 | \**kuri* | white | |
@@ -187,7 +187,7 @@ The vocabulary is that of highland gardeners and hunters, with many words for mi
 | \**lewo* | two | |
 | \**tetu* | three | |
 
-**Directions.** Directions were taken from the ice: \**pume-ko* (toward the peaks, inland and up) and \**pume-ru* (away from the peaks, down and out). Across the slope one said "on the sun-rising side" or "the sun-setting side".
+**Directions.** Directions were taken from the ice: \**ko pume* (toward the peaks, inland and up) and \**ru pume* (away from the peaks, down and out). Across the slope one said "on the sun-rising side" or "the sun-setting side".
 
 **Loans.** When the Nahkhē of [[langfam-443n-1188e|Family 14]] reached the island's coasts, their sea words passed into the branches that met them. Their own underwater register has clicks, and the clicks carried over unchanged: Nahkhē \**ǀiku* "fish" became *ciku* in Branches 99.1 and 99.2, with the Nahkhē dental click matching this family's *c*; \**tsuwaǃa* "boat" became *suwaqa* in Branch 99.4.
 

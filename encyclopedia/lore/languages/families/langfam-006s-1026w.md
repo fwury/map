@@ -114,7 +114,7 @@ The order is **verb–object–subject**, with the source and tense particles be
 | \**Si ze ve-fa se-fe fa.* | ECHO PAST eat fruit she | She ate the fruit (I sounded it). |
 | \**ǃa--ǃa° se-va.* | broad-hall cave | The cave is a great hall. |
 | \**Sa ze fa-ze mo za-fi za-fi.* | TOLD PAST go outward human human | The humans went out of the cave, they say. |
-| \**Si zi ve-va ǃo-mi ve.* | ECHO NOT take fungus neighbour | My roost-neighbour did not take the fungus (I sounded it). |
+| \**Si zi ve-va ǃo-mi ve.* | ECHO NOT take fungus neighbour | My roost-neighbour is not taking the fungus (I sounded it). |
 
 ### Speech and use
 

@@ -315,7 +315,7 @@ The vocabulary is that of a coastal people who lived as much in the water as on 
 
 **Loans.** From the inland farmers came \**pakule* (grain) and \**simoka* (clay pot). They come from Family 18's \**pakúr* and \**hmóka*: the *r* became *l* and gained a final vowel, and the voiceless *hm* was heard as *s* plus *m*, split by a vowel.
 
-**Words lent to Family 3.** When the farmers of Family 3 reached the coast, about 3,900 years ago, they took their sea words from the Nahkhē. Family 3 allowed closed syllables, so it dropped the final vowels, and it heard the Nahkhē sounds through its own:
+**Words lent to Family 3.** When the farmers of Family 3 reached the coast, about 3,900 years ago, they took their sea words from the Nahkhē. Family 3 allowed closed syllables, so it dropped the final vowels of the longer words, and it heard the Nahkhē sounds through its own:
 - \**tahlusu* (sea) became Family 3 \**tałus*, with *hl* heard as *ł*;
 - \**tsuwaǃa* (boat) became \**tsuwaq*, with the click heard as a deep *q*;
 - \**hlohlu* (tide) became \**łołu*.
@@ -414,7 +414,7 @@ Branch forms are those of each branch's proto-language, derived from the family 
 
 *About 59 million speakers today · centred around 44°N 119°E, in the homeland, with five sub-branches strung along the sea roads to 6°S 138°E, 7°N 114°E and 37°N 166°E · warm temperate coasts at home, tropical rainforest and dry forest on most of the southern coasts · Proto-14.1 spoken about 3,600 years ago · shore and shallow-water gardens, fishing, diving and shellfish gathering.*
 
-14.1 is the branch that stayed at home and then went everywhere. Its proto-language was spoken on the homeland coast, after the farmers of Family 3 had reached the sea to the east. From there its speakers spread south and east along the coasts and island chains, as sea nomads and harbour people, and its six sub-branches now reach from the cool coast at 44°N to the equator and past it. Its grammar is the proto's with a few additions, and it keeps the clicks, the tidal aspect and the underwater register in full.
+14.1 is the branch that stayed at home and then went everywhere. Its proto-language was spoken on the homeland coast, after the farmers of Family 3 had reached the sea to the east. From there its speakers spread south and east along the coasts and island chains, as sea nomads and harbour people, and its six sub-branches now reach from the temperate coast at 44°N to the equator and past it. Its grammar is the proto's with a few additions, and it keeps the clicks, the tidal aspect and the underwater register in full.
 
 **Sound changes.**
 1. A word-initial glottal stop became the **sharp click** *ǃ*: \**ʼawa* > *ǃawa* (mouth), \**ʼotu* > *ǃotu* (heart), \**ʼiwa* > *ǃiwa* (know). The underwater register had always rendered the glottal stop as *ǃ*, and the divers' pronunciation came up into everyday speech. This is how the clicks spread beyond the sea words: "mother", "mouth", "know" and "live" now all begin with one.
@@ -499,7 +499,7 @@ Rule 4 changed the look of the language completely: the proto's strictly open sy
 | *Wa-kemo-pam kob.* | FUT-1PL-eat shellfish | We will eat shellfish. |
 
 **New words.**
-- From Family 3, taken soon after its arrival and before its own branch 3.1 had softened *q* between vowels: *hlaqan* (field), from \**łaqan*; *sapa* (oil-fruit), from \**sapa*; *tsori* (grain), from \**tsöri*; *mortsu* (ox), from \**mörčü*. The loans came after rule 3, so they keep their *p*, *t* and *k*; *ł* was heard as *hl*, and the front rounded vowels as plain ones.
+- From Family 3, taken soon after its arrival and before its own branch 3.1 had softened *q* between vowels: *hlaqan* (field), from \**łaqan*; *sapa* (oil-fruit), from \**sapa*; *tsori* (grain), from \**tsöri*; *mortsu* (ox), from \**mörčü*. The loans came after rules 3 and 4, so they keep their *p*, *t* and *k* and their final vowels; *ł* was heard as *hl*, and the front rounded vowels as plain ones.
 - From the Mulpik of 30.2: *ken* (a Mulpik, a crow-person), from 30.2 *kɤn³⁵* (person; Proto-30 \**qɤn³⁵*), with its rising tone heard as stress.
 - Farming words from old roots: *teu* (garden) now means "field of grain", and the sea word *hleu* (breath, from \**hlewa*) gave *hleu-tsori*, "the breath of the grain", for the wind over a ripening field.
 

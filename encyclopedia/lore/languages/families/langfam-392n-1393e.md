@@ -50,7 +50,7 @@ The ancestor of the family was spoken 9,000 years ago or more by [[mulpik]] of a
 
 A Mulpik speaks with a beak and a syrinx, the bird's voice-box deep in the chest. A beak has no lips, so, as in Family 30, there are **no labial consonants** and **no rounded vowels**. Family 30 builds its words from six gliding tones and calls; this family has no tones at all. It uses the syrinx differently: every vowel can be **voiced** or **whistled**.
 
-**Consonants.** Sixteen.
+**Consonants.** Fifteen.
 
 | | Alveolar | Velar | Uvular | Glottal |
 |---|---|---|---|---|
@@ -169,7 +169,7 @@ The vocabulary is that of gliders and terrace gardeners on wet, steep mountains 
 | \**yaŋal* | sea | |
 | \**dagi* | stone | |
 | \**hɨki* | snow | on the peaks |
-| \**eqâ* | sun | |
+| \**ʼeqâ* | sun | |
 | \**sitêr* | the great moon; a month | |
 | \**sitɨ* | the small moon | |
 | \**tîki* | star | |
@@ -190,7 +190,7 @@ The vocabulary is that of gliders and terrace gardeners on wet, steep mountains 
 | \**gɨt-* | eat | |
 | \**ʼek-* | drink | |
 | \**dar-* | give | |
-| \**kel-* | take | |
+| \**ŋir-* | take | |
 | \**sâya-* | glide | |
 | \**tetsa-* | fly level | tiring and short |
 | \**ŋek-* | climb | |

@@ -84,7 +84,7 @@ The pairing reflects a belief about the world: wetness belonged to the forest an
 | \**kotă* | child | |
 | \**dume* | father | |
 | \**lele* | mother | |
-| \**gubi* | head | |
+| \**kosŭ* | head | |
 | \**seno* | eye | |
 | \**hapŭ* | hand | |
 | \**ŋa* | the forest; wetness | |
@@ -102,7 +102,7 @@ The pairing reflects a belief about the world: wetness belonged to the forest an
 | \**pikĭ* | bird | |
 | \**laba* | sun; day | |
 | \**mumu* | the great moon; a month | |
-| \**tikĭ* | the small moon | |
+| \**yobe* | the small moon | |
 | \**nebe* | night | |
 | \**gwiŋa* | eat | |
 | \**ŋole* | be cold | |

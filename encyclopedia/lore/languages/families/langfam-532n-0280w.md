@@ -53,8 +53,8 @@ The out-of-season form is also a reproach: \**Puhkiihte!* "You speak out of seas
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ruhtama ellota sullevu loppiåhk.* | father-AGT reindeer-OBJ crust.snow-AT mark-TIMELY | Father marks the reindeer in the crust-snow season, as is proper. |
-| \**Ello kettivu vaddiihte.* | reindeer first.snow-AT wander-UNTIMELY | The reindeer wander off in the first-snow season, which bodes ill. |
+| \**Ruhtama orruta sullevu loppiåhk.* | father-AGT reindeer-OBJ crust.snow-AT mark-TIMELY | Father marks the reindeer in the crust-snow season, as is proper. |
+| \**Orru kettivu vaddiihte.* | reindeer first.snow-AT wander-UNTIMELY | The reindeer wander off in the first-snow season, which bodes ill. |
 
 ### Speech and use
 
@@ -64,7 +64,7 @@ Greetings name the season: "Good calving to you." Kinship is of the Crow type, r
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**ello* | reindeer | |
+| \**orru* | reindeer | |
 | \**kuhpa* | calf | |
 | \**ruhta* | father | |
 | \**suvvi* | mother | |
@@ -81,7 +81,7 @@ Greetings name the season: "Good calving to you." Kinship is of the Crow type, r
 | \**tippe* | the small moon | |
 | \**loppi-* | mark (an ear) | |
 | \**vaddi-* | wander off | |
-| \**puhki-* | speak | |
+| \**tarmi-* | speak | |
 | \**sohti-* | milk | |
 | \**kalli-* | die | |
 

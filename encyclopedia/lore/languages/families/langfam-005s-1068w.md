@@ -66,7 +66,7 @@ The Hanëinkhē hear more keenly than any other people of the genus, and the lan
 
 **Vowels.** Five, *a e i o u*, short or long; long vowels carry a macron: *ā ē ī ō ū*. Length is the heart of the grammar (see below). Unlike its cave-dwelling neighbours, the family has no whispered vowels.
 
-**Syllables and stress.** CV and CVC. Stress falls on the root vowel.
+**Syllables and stress.** CV and CVC; a word may also begin with a vowel. Stress falls on the root vowel.
 
 ### Kept and passing
 
@@ -127,7 +127,7 @@ Subject, object, verb. Possessors and adjectives come before the noun; postposit
 |---|---|---|
 | \**Ne kosu karim.* | 1SG path.OBJ see.PST.1SG | I saw the path. (No need to remember it.) |
 | \**Ne kōsu kārim.* | 1SG path.KEPT.OBJ see.KEPT.PST.1SG | I saw the path, and hold it. |
-| \**T̲ori n̲ēmen t̲āmu pōrir.* | 3PL mother.KEPT.POSS debt.KEPT.OBJ pay.KEPT.PST.3PL | They paid my mother's debt. (Remember it.) |
+| \**T̲ori n̲ēmen t̲āmu pōrir.* | 3PL mother.KEPT.POSS debt.KEPT.OBJ pay.KEPT.PST.3PL | They paid Mother's debt. (Remember it.) |
 | \**Neri rōsen yāmu hūlanu.* | 1PL dead.KEPT.POSS name.KEPT.OBJ hold.KEPT.PRS.1PL | We keep the dead woman's name. |
 | \**Wuna sabari ya hu?* | fruit basket.LOC be.PRS.3SG Q | Is the fruit in the basket? |
 
@@ -146,7 +146,7 @@ Nouns are given in their passing form. The colour words are few, but the words f
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**ŋāri* | person (great-eyed) | |
-| \**tolu* | man | |
+| \**suya* | man | |
 | \**heri* | woman | |
 | \**kibe* | child | |
 | \**aba* | father | |
@@ -160,8 +160,8 @@ Nouns are given in their passing form. The colour words are few, but the words f
 | \**ebi* | eye | |
 | \**ŋil̲e* | ear | |
 | \**kuma* | head | |
-| \**pala* | hand | |
-| \**doru* | foot | |
+| \**mud̲o* | hand | |
+| \**busa* | foot | |
 | \**t̲ika* | bone | |
 | \**ʼesi* | blood | |
 | \**huba* | breath | |
@@ -172,20 +172,20 @@ Nouns are given in their passing form. The colour words are few, but the words f
 | \**sabo* | basket | |
 | \**mele* | tree | |
 | \**n̲iru* | forest | |
-| \**lepa* | leaf | |
+| \**mibo* | leaf | |
 | \**ʼani* | water | |
-| \**guru* | river | |
+| \**popa* | river | |
 | \**hoya* | rain | |
 | \**ruke* | mud | |
 | \**s̲ola* | stone | |
 | \**bita* | fire | |
 | \**ula* | glare, daylight | |
-| \**s̲ēpa* | over, finished | |
+| \**s̲epa* | over, finished | Kept form \**s̲ēpa* in the greeting |
 | \**d̲ugo* | dusk | |
 | \**mira* | night | |
-| \**pēsa* | starlight | |
+| \**pesa* | starlight | |
 | \**ŋola* | the great moon; a month | |
-| \**t̲iki* | the small moon | |
+| \**n̲ed̲o* | the small moon | |
 | \**kaŋi* | star | |
 | \**t̲ewa* | year | |
 | \**kela* | dark (the colour) | |
@@ -194,7 +194,7 @@ Nouns are given in their passing form. The colour words are few, but the words f
 | \**l̲ima* | glimmer, faint light | |
 | \**s̲isi* | dazzle, painful light | |
 | \**ya-* | be | Irregular: \**ya* "is" |
-| \**dol-* | go | |
+| \**mek-* | go | |
 | \**ʼen-* | come | |
 | \**kar-* | see | |
 | \**neŋ-* | hear | |

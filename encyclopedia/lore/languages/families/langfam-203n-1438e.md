@@ -65,7 +65,7 @@ The implosives of the neighbouring families are missing, but the voiced stops *b
 
 **Pitch accent.** A word has at most one accented syllable, written with a circumflex: the voice rises on it and falls sharply after it. Many words have none. The accent tells words apart: \**lôy* "lie at length" against \**loy* "rain", \**câni* "sun" against \**cani* "spark". Inside a word, **the last accented part wins**: when two accented pieces combine, the earlier one loses its accent. So \**sêdu* "two" and \**lôy* make \**sedu-lôy* "two (long things)", but \**sêdu* and the unaccented \**ban* make \**sêdu-ban*.
 
-**Syllables.** CV or CVC. A syllable may close with any consonant except *c*, *b*, *d*, *g* and *h*. Words start with a consonant.
+**Syllables.** CV or CVC. A syllable may close with any consonant except *d*, *g* and *h*. Words start with a consonant.
 
 ### Nouns
 
@@ -118,7 +118,7 @@ The family's signature is a set of sixteen **positional verbs**. Each says how a
 | \**tos-* | be inside | things in a bag, a hole, a hollow log |
 | \**lâŋ-* | spread over | cloud, a roof, the canopy, the sky |
 
-**No plain "be".** There is no verb "to be" for location or existence. To say that something is somewhere, a speaker must choose how it rests: \**Kâlu-le nûla lôy-ta* "a log lies in the river", \**Nûla-le tukâ cim-ta* "a bird perches in the tree". A yam on the ground \**gol-*, a yam vine \**yel-*, a basket of yams \**tos-*.
+**No plain "be".** There is no verb "to be" for location or existence. To say that something is somewhere, a speaker must choose how it rests: \**Pado-le nûla lôy-ta* "a log lies in the river", \**Nûla-le tukâ cim-ta* "a bird perches in the tree". A yam on the ground \**gol-*, a yam vine \**yel-*, a basket of yams \**tos-*.
 
 **Counting.** The positional roots are also the family's **numeral classifiers**. A number cannot stand beside a noun without one: \**nûla sedu-lôy* "two logs" (tree two-LIE), \**nûla sêdu-ban* "two (standing) trees", \**dûti mêya-gol* "three yams". The same tree is counted as standing or lying depending on whether it has been felled.
 
@@ -139,9 +139,9 @@ Subject, object, verb. Postpositions follow the noun, and possessors (with \**-k
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Nâ dûti côb-si-na.* | 1SG yam eat-PAST-1SG.A | I ate yams. |
-| \**Bele gôxa bîl-si.* | man pig hit-PAST | The man hit the pig. |
+| \**Yûni gôxa bîl-si.* | man pig hit-PAST | The man hit the pig. |
 | \**Nâ pûy-ta-mo.* | 1SG be.sick-NOW-1SG.P | I am sick. |
-| \**Kâlu-le nûla sedu-lôy lôy-ta.* | river-in tree two-LIE lie-NOW | Two logs are lying in the river. |
+| \**Pado-le nûla sedu-lôy lôy-ta.* | river-in tree two-LIE lie-NOW | Two logs are lying in the river. |
 | \**Sûwi nûla-le cim-ta.* | ghost tree-on perch-NOW | A ghost is perching in the tree. |
 | \**Kâne tûk-ta-ku? – Wûli tûk-ta-mo.* | where sit-NOW-2SG.P – well sit-NOW-1SG.P | Where are you sitting? – I am sitting well. (The greeting.) |
 
@@ -164,7 +164,7 @@ Subject, object, verb. Postpositions follow the noun, and possessors (with \**-k
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**mâxu* | person | |
-| \**bele* | man | |
+| \**yûni* | man | |
 | \**kôsi* | woman | |
 | \**tiŋi* | child | |
 | \**tâbo* | father, father's brother | |
@@ -175,13 +175,13 @@ Subject, object, verb. Postpositions follow the noun, and possessors (with \**-k
 | \**pûka* | grandparent | |
 | \**lawi* | spouse | |
 | \**sûwi* | ghost | |
-| \**gâpo* | head | |
+| \**xîyo* | head | |
 | \**nili* | eye | |
 | \**tôŋe* | ear | |
 | \**wâxa* | mouth | |
 | \**xîbi* | hand; five | |
 | \**pânu* | foot | |
-| \**kôlo* | bone | |
+| \**laye* | bone | |
 | \**dâxi* | blood; red | |
 | \**bûmo* | heart | |
 | \**kebe* | belly | |
@@ -191,7 +191,7 @@ Subject, object, verb. Postpositions follow the noun, and possessors (with \**-k
 | \**piwi* | leaf | |
 | \**lêdo* | water | |
 | \**loy* | rain | Unaccented; compare \**lôy-* |
-| \**kâlu* | river | |
+| \**pado* | river | |
 | \**tôbo* | stone | |
 | \**nâxi* | earth; brown | |
 | \**dêko* | fire | |

@@ -78,7 +78,7 @@ Words do not change. The topic comes first, set off by a pause, and the rest fol
 | \**Nok* | the great moon; a month | |
 | \**Ko* | the small moon | |
 | \**mu* | night | |
-| \**hot* | fire | |
+| \**hop* | fire | |
 | \**tal* | lamp | |
 | \**put* | skin | |
 | \**son, mal, ȝan* | one, two, many | |

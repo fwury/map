@@ -37,13 +37,13 @@ The language has no known relatives, and its island no neighbours. Its ancestor,
 
 ### Sounds
 
-One of the smallest sound systems known: eight consonants, *p, t, k, q* (a *k* against the uvula), *s, m, n, r*, and three vowels, *a, i, u*, each short or long (written double). Syllables may end in *n, r* or *s*: \**qaran* "boat", \**rasu* "fish". Stress falls on the first syllable.
+One of the smallest sound systems known: eight consonants, *p, t, k, q* (a *k* against the uvula), *s, m, n, r*, and three vowels, *a, i, u*, each short or long (written double). Syllables may end in *m, n, r* or *s*: \**qaran* "boat", \**rasu* "fish". Stress falls on the first syllable.
 
 ### Grammar
 
 Words never change. The verb comes first, then the subject, then the object, then places. \**Ka* before the verb marks the past, \**ra* negates.
 
-**Sun-side and shade-side.** The family's signature. At 12°S the noon sun stands to the north for most of the year, so every rock, boat and house has a sunlit side, \**sin*, and a shaded side, \**qum*. Every location is given by them: \**sin tuqa* "on the sun-side of the rock", \**qum qaran* "in the shade of the boat". The rising and setting sides are \**piras* and \**kuras*. The same words serve for north and south: "go shade-ward" is "go south".
+**Sun-side and shade-side.** The family's signature. At 12°S the noon sun stands to the north for most of the year, so every rock, boat and house has a sunlit side, \**sin*, and a shaded side, \**qum*. Every location is given by them: \**sin tuqa* "on the sun-side of the rock", \**qum qaran* "in the shade of the boat". The rising and setting sides are \**piras* and \**kuras*. The same words serve for north and south, "go shade-ward" being "go south", even in the months between the two overhead passages, when the noon sun stands on the south side.
 
 Twice a year the sun passes straight overhead and, for a few days, nothing has a shade side. Those are "the days when the sides sleep". The frame fails, no boat goes out, and speech uses only "seaward" and "inland".
 

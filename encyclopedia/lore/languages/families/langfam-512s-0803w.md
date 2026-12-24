@@ -50,7 +50,7 @@ Family 183 is spoken by two small peoples on a high ice field in the far south o
 
 - **Consonants:** *p t k q*, an aspirated uvular *qh*, *ts*, *s x* (/x/), *lh* (the voiceless lateral /ɬ/), *m n l r y w*: fifteen.
 - **Vowels:** *a e i o u* and *y*, a high central /ɨ/, as in \**mykun* "ice".
-- **Syllables:** CV and CVC, ending in *q, n, l, s, x* or *t*. Stress is on the first syllable.
+- **Syllables:** CV and CVC, ending in *q, n, l, s, x, t* or *y*. Stress is on the first syllable.
 
 ### Grammar
 
@@ -74,7 +74,7 @@ They combine with other cases (\**-ne* "at", \**-pa* "from") and are used even i
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Tsyqhen-qa pyren qex-ut.* | hunter-ERG seal kill-PST | The hunter killed a seal. |
-| \**Wasys-qhay ras-ut, qypus-kux.* | camp-UP.ICE go-PST crevasse-RIGHT.BANK | He went up the ice from the camp, on the right-bank side of the crevasse. |
+| \**Qypus-kux wasys-qhay ras-ut.* | crevasse-RIGHT.BANK camp-UP.ICE go-PST | He went up the ice from the camp, on the right-bank side of the crevasse. |
 
 ### Speech and use
 

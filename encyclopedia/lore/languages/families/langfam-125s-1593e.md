@@ -63,7 +63,7 @@ The patterns stack: \**ye-yeḿ-yeḿ* (first syllable + whole word) is "keeps o
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Talo ye-yeḿ keme.* | man PROG-eat yam | The man is eating a yam. |
-| \**Ḿmi-ḿmi ńpatu-ńpatu-ńpatu metsi.* | child-PL hit-UTTERLY dog | The children gave the dog a thorough beating. |
+| \**Ḿmi-ḿmi ńpatu-ńpatu-ńpatu-lo metsi.* | child-PL hit-UTTERLY-PAST dog | The children gave the dog a thorough beating. |
 
 ### Speech and use
 

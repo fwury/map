@@ -46,7 +46,7 @@ The ancestor of the family was spoken 9,000 years ago or more by [[lamhankhe]] o
 
 ### Sounds
 
-**Consonants.** Seventeen.
+**Consonants.** Fifteen.
 
 | | Labial | Alveolar | Postalveolar | Velar | Labio-velar | Glottal |
 |---|---|---|---|---|---|---|
@@ -93,7 +93,7 @@ The span particle stands before \**to* and the verb. It is optional with acts, b
 | \**Xe lori to pane hamu.* | I SEASON DONE sow field | I sowed the field (for this season). |
 | \**Kuma kumaje tia ilo.* | human SHORT.LIFE live here | Humans live here (for a human lifetime: they will not stay). |
 | \**Xe iwale soqo nao.* | I LONG.LIFE guard you | I will guard you (for a long life): an oath of five centuries. |
-| \**Mio fe qaru.* | child BREATH laugh | The child laughed (for a moment). |
+| \**Mio fe to qaru.* | child BREATH DONE laugh | The child laughed (for a moment). |
 
 ### Speech and use
 

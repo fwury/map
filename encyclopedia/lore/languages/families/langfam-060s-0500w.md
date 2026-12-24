@@ -41,7 +41,7 @@ The language has no known relatives. Its ancestor, Pre-180, is reached only by c
 
 ### Sounds
 
-About 18 consonants: *p, t, k, q* (a *k* against the uvula), *ʔ*, *s, x* (a rasping *ch* made against the uvula), *h*, *m, n, ŋ*, *l, r*, *w, y* and the affricate *ts*. Five vowels, *a, e, i, o, u*. Each word has one syllable on a **high pitch**, marked with an acute, and its place can tell words apart: \**qára* "meat", \**qará* "frozen".
+Sixteen consonants: *p, t, k, q* (a *k* against the uvula), *ʔ*, *s, x* (a rasping *ch* made against the uvula), *h*, *m, n, ŋ*, *l, r*, *w, y* and the affricate *ts*. Five vowels, *a, e, i, o, u*. Each word has one syllable on a **high pitch**, marked with an acute, and its place can tell words apart: \**qára* "meat", \**qará* "frozen".
 
 ### Grammar
 

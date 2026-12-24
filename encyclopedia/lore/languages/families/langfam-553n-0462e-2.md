@@ -69,7 +69,7 @@ A stranger who lands is spoken of with \**-ke* until the colony has watched them
 | Proto-form | Meaning |
 |---|---|
 | \**ōru* | person, one of us |
-| \**tavlu* | human |
+| \**tawlu* | human |
 | \**hāla* | sea |
 | \**ŋāra* | shore |
 | \**sekko* | skerry |

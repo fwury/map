@@ -37,7 +37,7 @@ The language has no known relatives. It is the speech of the northernmost [[lamh
 
 ### Sounds
 
-About twenty consonants, rich in voiced fricatives written with digraphs: *v*, *dh* (as in *this*), *z*, *zh* (as in *pleasure*), *gh* (a soft rasping *g*), beside *p t k*, *f s h*, *m n*, *l r*, *w*. *l* and *n* can form a syllable on their own, written *ḷ* and *ṇ*: \**ḷdhov* "grandparent". Five vowels, *a e i o u*. Stress falls on the last syllable of the root.
+Sixteen consonants, rich in voiced fricatives, most of them written with digraphs: *v*, *dh* (as in *this*), *z*, *zh* (as in *pleasure*), *gh* (a soft rasping *g*), beside *p t k*, *f s h*, *m n*, *l r*, *w*. *l* and *n* can form a syllable on their own, written *ḷ* and *ṇ*: \**ḷdhov* "grandparent". Five vowels, *a e i o u*. Stress falls on the last syllable of the root.
 
 ### Grammar
 

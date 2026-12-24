@@ -74,7 +74,7 @@ Mulpik speak with a beak and a bird's voice-box, the syrinx, which sits deep in 
 | Call-sound | Written | How it is made |
 |---|---|---|
 | The **beak-clap** | *ǂ* | the beak snapped shut, a dry knock like two sticks struck together. It is used as a consonant: \**ǂa⁵¹* (greet). The symbol is borrowed from click notation, but the sound is not a click. |
-| The **rattle** | *ṙ* | fast knocking pulses from the syrinx, twenty or thirty a second, whose speed rises or falls through the syllable. It stands in place of a vowel: \**kṙ⁵¹* (claw). A trilled human *r* is a poor copy. |
+| The **rattle** | *ṙ* | fast knocking pulses from the syrinx, twenty or thirty a second, whose speed rises or falls through the syllable. It usually stands in place of a vowel, as in \**kṙ⁵¹* (claw); in two old words, \**ṙe⁵¹* (fight) and \**ṙa²¹⁴* (storm), it opens the syllable instead. A trilled human *r* is a poor copy. |
 | The **chord** | *+* between two tone marks | the two sides of the syrinx sound two different glides at once on one syllable: \**ta³⁵⁺⁵¹*. A human voice can only sing one pitch at a time. |
 
 **Vowels.** Five, all unrounded: *i*, *e*, *a*, *ɤ* (like the *u* of *but*, further back) and *ɯ* (an *oo* without rounded lips).
@@ -426,7 +426,7 @@ Beyond this core, the branches have replaced much of their vocabulary: 30.2 has 
 1. A word-initial glottal stop was lost: \**ʔin⁵¹* > *in⁵¹* (mother), \**ʔaŋ¹⁴¹* > *aŋ⁴⁴* (child). This change is shared with the other Southern branches.
 2. Native *q* merged with *k*: \**qe¹⁵* > *ke¹⁵* (tree), \**qa²¹⁴* > *ka¹¹* (cliff). The loans from Family 3 came later and keep their *q*, so *q* is now found only in human words.
 3. *ŋ* at the start of a word became *n*: \**ŋa³¹* > *na³¹* (I).
-4. **Level tones.** The two complex contours flattened: the arc ¹⁴¹ became a high level tone ⁴⁴, and the dip ²¹⁴ a low level tone ¹¹: \**ŋaŋ¹⁴¹* > *naŋ⁴⁴* (wing), \**qan²¹⁴* > *kan¹¹* (year). Level pitches came in first with the loans. Human speech has no tones, and 30.2 speakers reproduced Family 3 words as they heard them, high on the stressed syllable and low after it, *ła⁴⁴qan¹¹*. Once the language had level pitches, its two hardest glides fell into them. There are still six tones, but only four are glides.
+4. **Level tones.** The two complex contours flattened: the arc ¹⁴¹ became a high level tone ⁴⁴, and the dip ²¹⁴ a low level tone ¹¹: \**ŋaŋ¹⁴¹* > *naŋ⁴⁴* (wing), \**qan²¹⁴* > *kan¹¹* (year). Level pitches came in first with the loans. Family 3's speech has no tones, and 30.2 speakers reproduced its words as they heard them, high on the stressed syllable and low after it, *ła⁴⁴qan¹¹*. Once the language had level pitches, its two hardest glides fell into them. There are still six tones, but only four are glides.
 
 **Grammar.**
 - **Time distance, from the neighbours.** Family 3 marks how long ago something happened, "within the great moon", "within the year" and so on (see its *Verbs*). 30.2 copied the idea with its own words. After the completed particle *ki³¹* a time noun may follow, unchanged: *ki³¹ nin¹⁵* "done today", *ki³¹ yɯ³⁵* "done within the month", *ki³¹ kan¹¹* "done within the year".

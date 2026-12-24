@@ -44,9 +44,9 @@ Family 166 is a relic of 9,000 years or more, with only two branches on far-apar
 
 ### Sounds
 
-- **Consonants** (18): \**p t k ʔ*, ejectives \**p' t' k'*, the lateral affricates \**tł* and \**tł'*, the fricatives \**s ł x h*, the nasals \**m n ŋ*, and \**l w y*. Ejectives and the lateral sounds are shared with the isolates of the same coast.
+- **Consonants** (19): \**p t k ʔ*, ejectives \**p' t' k'*, the lateral affricates \**tł* and \**tł'*, the fricatives \**s ł x h*, the nasals \**m n ŋ*, and \**l w y*. Ejectives and the lateral sounds are shared with the isolates of the same coast.
 - **Vowels:** four, \**a e i o*, each short or long. Length is written with a raised dot: \**si·p* "new ice".
-- **Syllables** are CV(C); stress falls on the first long vowel.
+- **Syllables** are CV(C), and a word may also end in *ł* plus a stop; stress falls on the first long vowel.
 
 ### Grammar
 

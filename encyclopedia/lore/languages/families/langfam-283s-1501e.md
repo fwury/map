@@ -37,7 +37,7 @@ This language has no known relatives. It is spoken on hill islands off the south
 
 ### Sounds
 
-- **Consonants:** *p t c k*, *b d j g*, the breathy-voiced *bh dh jh gh* (voiced with a sigh of breath), *m n ñ ŋ*, *s h l r w y*: twenty-one.
+- **Consonants:** *p t c k*, *b d j g*, the breathy-voiced *bh dh jh gh* (voiced with a sigh of breath), *m n ñ ŋ*, *s h l r w y*: twenty-two.
 - **Vowels:** *a e i o u*.
 - **Syllables:** open (CV), with stress on the first syllable.
 
@@ -109,7 +109,7 @@ Counting a living person with \**jhu* (dragged) treats them as a corpse, and is 
 | \**goro-* | sleep | |
 | \**se, ba, lo, yi, gha* | one to five | \**ba* "two" is also "father" (?) |
 
-**Loans.** From the Family 12 traders came *pehe* (honey), from \**pə̂y*, and *kuhi* (dog), from \**kúy*. Both take the classifier \**dho* (led by the hand) when counted, as animals that walk, even honey, perhaps because it came in jars carried on a string.
+**Loans.** From the Family 12 traders came *pehe* (honey), from \**pə̂y*, and *kuhi* (dog), from \**kúy*. *Kuhi* takes the classifier \**dho* (led by the hand), as animals that walk do, and *pehe* takes \**ñubo* (hooked finger), because it came in jars carried on a string.
 
 ### Today
 

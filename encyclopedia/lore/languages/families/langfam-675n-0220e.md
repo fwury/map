@@ -25,7 +25,7 @@ Family 215 (northwest Ēkudō northern isolate) is a language isolate of humans:
 
 ## The proto-language
 
-This language has no known relatives. It is spoken by about 2,500 foragers who live at the edge of the inland ice around 67°N 22°E, in the coldest homeland of any language in the batch, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-215, is reached only by internal reconstruction and by comparing its two forms of speech, indoor and outdoor, which preserve different stages of the same words. That reaches back perhaps 2,000 years. Reconstructed forms are marked with an asterisk.
+This language has no known relatives. It is spoken by about 2,500 foragers who live at the edge of the inland ice around 67°N 22°E, in one of the coldest homelands of any language, and it is a survivor of the mosaic of 9,000 years ago or more. Its ancestor, Pre-215, is reached only by internal reconstruction and by comparing its two forms of speech, indoor and outdoor, which preserve different stages of the same words. That reaches back perhaps 2,000 years. Reconstructed forms are marked with an asterisk.
 
 | | |
 |---|---|
@@ -43,18 +43,18 @@ Seventeen consonants: *p t k*, *b d g*, *v s ș h*, *ț* (/ts/), *m n ŋ*, *l r*
 
 **Active and stative endings.** The verb's person ending depends on whether its subject acts on purpose or undergoes something. The endings fuse person with tense: \**-ma* "I (acting), past", \**-mi* "I (acting), present", \**-și* "I (undergoing), past", \**-șu* "I (undergoing), present"; the third person has none. \**velișaro-ma* "I hunted", \**ăvana-și* "I froze".
 
-**The outdoor register.** Outdoors in the deep cold, speakers keep the first syllable of each word whole and drop every later vowel. The rule is applied automatically, as part of the grammar: *velișaro-ma* "I hunted" is *velșrm* outdoors. The endings survive as bare consonants, and since each is distinct, the meaning is kept. Speakers explain it simply: open vowels let the cold into the chest. Indoors, by the fire, every word is said in full, and saying an outdoor form inside is rude, as if the speaker could not wait to leave.
+**The outdoor register.** Outdoors in the deep cold, speakers keep the first syllable of each word whole and drop every later vowel. The rule is applied automatically, as part of the grammar: *velișaro-ma* "I hunted" is *velșrm* outdoors. The endings survive as bare consonants: *m* and *ș* still tell acting from undergoing, but past and present fall together, and outdoors the time is left to the setting. Speakers explain it simply: open vowels let the cold into the chest. Indoors, by the fire, every word is said in full, and saying an outdoor form inside is rude, as if the speaker could not wait to leave.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Ațuna velișaro-ma.* | fox hunt-1SG.ACT.PAST | I hunted the fox. (indoor form) |
-| \**Ațn velșrm.* | fox hunt-1SG.ACT.PAST | I hunted the fox. (outdoor form of the same sentence) |
+| \**Ațn velșrm.* | fox hunt-1SG.ACT | I hunted the fox. (outdoor form of the same sentence) |
 
 ### Speech and use
 
-- **Short outside, long inside.** Outdoors, conversation is clipped and practical. Stories, news and courtesy wait for the shelter. A greeting at the door is a single outdoor word, \**Kivrș*, from indoor \**kivareșu*, "you are cold"; once inside, the full greeting is repeated.
+- **Short outside, long inside.** Outdoors, conversation is clipped and practical. Stories, news and courtesy wait for the shelter. A greeting at the door is a single outdoor word, \**Kivrș*, from indoor \**kivareșu*, "I am cold"; once inside, the full greeting is repeated.
 - **Children's speech.** Small children are taught indoor forms first and learn the outdoor rule as they begin to go out hunting. A child who speaks in outdoor forms indoors is told to "come in".
 
 ### Vocabulary
@@ -65,7 +65,7 @@ Seventeen consonants: *p t k*, *b d g*, *v s ș h*, *ț* (/ts/), *m n ŋ*, *l r*
 | \**tomira* | man |
 | \**sela* | woman |
 | \**puri* | child |
-| \**gavo* | head |
+| \**șevo* | head |
 | \**miri* | eye |
 | \**dolu* | hand |
 | \**ținaru* | blood |

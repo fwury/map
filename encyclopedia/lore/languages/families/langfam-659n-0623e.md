@@ -85,7 +85,7 @@ Sixteen consonants, with a heavy back series: *c* is the uvular stop /q/ and *x*
 | \**ɬaci* | die |
 | \**cuma* | sun |
 | \**Minu* | the great moon; a month |
-| \**Tiri* | the small moon |
+| \**Ruwwa* | the small moon |
 | \**macu* | lamp, fire |
 | \**ʔili* | one |
 | \**sappu* | two |

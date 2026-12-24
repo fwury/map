@@ -167,7 +167,7 @@ The vocabulary is that of gardeners and foragers on wet, steep ridges.
 | \**kawɨ* | bird | |
 | \**ʉsʉ* | sun; day | |
 | \**lomɨŋ* | the great moon; a month | |
-| \**tsɨtsɨ* | the small moon | |
+| \**timɨ* | the small moon | |
 | \**pɨrɨ* | star | |
 | \**ʉgɨ* | night | |
 | \**ko* | go | |
@@ -182,7 +182,7 @@ The vocabulary is that of gardeners and foragers on wet, steep ridges.
 | \**ŋaŋa* | be hungry | |
 | \**mɨŋɨ* | say | The egophoric \**-mɨŋ* may come from it: "I say" |
 | \**ika* | one | |
-| \**tewo* | two | |
+| \**hʉwo* | two | |
 
 **Colours.** Four terms: \**pʉk* (white), \**ʉgɨ* (black, also "night"), \**laŋa* (red) and \**sobɨ* (green and yellow, "like young leaves"). Blue was "like the far ridges", \**pʉŋa-ka*.
 

@@ -41,7 +41,7 @@ Sixteen consonants: *p t k*, *b d g*, *f s h*, *m n*, *l*, *r* (a tap) and *rr* 
 
 ### Grammar
 
-**Fusion.** Case and number are fused into one ending on the noun: nominative \**-o* (singular), \**-i* (plural); accusative \**-a*, \**-e*; locative \**-æn*, \**-øn*; genitive \**-is*, \**-ir*. The verb's ending fuses person and tense: present \**-am* (I), \**-as* (you), \**-at* (he, she); past \**-øm*, \**-øs*, \**-øt*. Order is subject, object, verb. Pronouns: \**ena* (I), \**tu* (you), \**sa* (he, she).
+**Fusion.** Case and number are fused into one ending on the noun: nominative \**-o* (singular), \**-i* (plural); accusative \**-a*, \**-e*; locative \**-æn*, \**-øn*; genitive \**-is*, \**-ir*. The verb's ending fuses person and tense: present \**-ek* (I), \**-eh* (you), \**-en* (he, she); past \**-øm*, \**-øs*, \**-øt*. Order is subject, object, verb. Pronouns: \**ena* (I), \**tu* (you), \**sa* (he, she).
 
 **The waiting mood.** Beside present and past, the verb has a third set of fused endings, the **waiting mood**: \**-ul* (I), \**-us* (you), \**-ut* (he, she), plural \**-uli*. It is used for anything done by someone who is at sea, from the moment the boat leaves the sand until it touches it again: \**Kærr-o pæs-a lim-ut* "the man is out catching fish". It is neither past nor future. It says that the act is real but not yet settled, because the sea still holds the doer. Crews use it of themselves while afloat, and families ashore use it of them.
 
@@ -67,11 +67,11 @@ Swells, which the islanders read to cross the strait, have their own words, as m
 
 | Proto-form | Meaning |
 |---|---|
-| \**kærro* | man |
+| \**høsti* | man |
 | \**sibbo* | woman, wife |
 | \**pæso* | fish |
 | \**gæfo* | goat |
-| \**fabo* | bean |
+| \**gibbo* | bean |
 | \**dumo* | root crop |
 | \**terro* | terrace field |
 | \**ønno* | fire |

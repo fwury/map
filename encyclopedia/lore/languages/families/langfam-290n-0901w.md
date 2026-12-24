@@ -489,7 +489,7 @@ This family's unrelated Talkhē neighbours of Family 46 took stone and witness w
 
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
-| [[langfam-322n-0922w|Family 46]], Proto-46 | blue-grey; chalk | \**ðâvin*, \**kalūna* | \**daavìn*, \**kaluuna* | Old loans; *d* for *ð* |
+| [[langfam-322n-0922w|Family 46]], Proto-46 | blue-grey; chalk | \**ðâvin*, \**kalūna* | \**daabìn*, \**kaluuna* | Old loans; *d* for *ð*, *b* for *v* |
 | [[langfam-322n-0922w|Family 46]], 46.1 | living stone | 39.1 *dôra* | *dóora* | |
 | [[langfam-322n-0922w|Family 46]], 46.2 | elder-witnessed evidential; quarry | 39.3 *-gōzu* (Proto-39 \**-gōðu*), *kīrlas* | *gooḍu*, *kiirla* | 39.3 has had *ð* > *z* for about 5,000 years, so *ḍ* stands for its *z* |
 | [[langfam-307n-0948w|Family 15]], Proto-15 | a Talkhē lifetime; words for cut stone | 39.2 *halnūma* (added to fit the loan) | \**halnum* | About 2,500–3,000 years ago; final vowel dropped |

@@ -72,7 +72,7 @@ About 24 consonants, rich in hissing and lateral sounds, which can be made with 
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**luci* | person | |
+| \**wogi* | person | |
 | \**szura* | hunter; man | |
 | \**mirze* | woman | |
 | \**ceło* | child | |
@@ -84,7 +84,7 @@ About 24 consonants, rich in hissing and lateral sounds, which can be made with 
 | \**kuczo* | valley | |
 | \**zymra* | wind | The breath-stealer |
 | \**gyrzo* | sun | |
-| \**mesza* | the great moon; a month | |
+| \**hołta* | the great moon; a month | |
 | \**ciry* | the small moon | |
 | \**hoczu* | night | |
 | \**chołe* | bird | |

@@ -115,7 +115,7 @@ The signature of the family is a third aspect beside "ongoing" and "done". The s
 |---|---|---|
 | \**tlix* (break) | \**tlix-ki*, it broke | \**tlix-tl'ay*, it is crumbling |
 | \**hosa* (lie, be there) | \**hosa-ki*, it lay there (and was taken) | \**hosa-tl'ay*, it is wearing away where it lies |
-| \**xʷen* (know, remember) | \**xʷen-ki*, (I) knew it | \**xʷen-tl'ay*, (I) am forgetting it |
+| \**xʷen* (know, remember) | \**xʷen-ki*, (she) knew it | \**xʷen-tl'ay*, (she) is forgetting it |
 | \**t'elh* (be pale) | \**t'elh-ki*, it went pale | \**t'elh-tl'ay*, it is fading |
 
 The two suffixes can be stacked: \**-tl'ay-ki* is "has worn away completely, gone without anyone seeing it go".
@@ -362,7 +362,7 @@ Branch 26.1 never left the hills of the first home. It is the largest branch and
 **New words.**
 - **Farming.** As the branch took up field crops, it borrowed from the early farmers of [[langfam-009s-1129w|Family 2]] who reached the eastern foot of the hills, in forms close to Proto-2.1: \**nam* (grain) from *nama-wo*, \**kab* (field) from *gaɓa-ɗɛ*, \**tsem* (hoe) from *jɛ̄mbe-ɗɛ*. The endings were dropped, as 26.1 drops its own final vowels.
 - **Numbers.** The tally words became numerals. Four is \**k'es-k'es* (two two), five \**pil* (hand), and ten \**tsex-pil*, "a notched hand", the mark cut on a tally stick for every ten.
-- **Illness words** built on \**-tl'ay*: \**lhem-tl'ay* (fever, "the blood is wearing away"), \**hew-tl'ay* (a cough that lingers).
+- **Illness words** built on \**-tl'ay*: \**lhemu-tl'ay* (fever, "the blood is wearing away"), \**hewe-tl'ay* (a cough that lingers).
 
 **Speech and use.**
 - The year of mourning is kept: the dead "are wearing away" (\**huli-tl'ay*, with the bound stem) for a year, then "have worn away", and the name is free.
@@ -411,7 +411,7 @@ Branch 26.2 lives far to the north of the homeland, beside branch 8.10 of [[lang
 3. **Labial-velars.** *kʷ* became *kp*, made with lips and tongue-back closed at once, as in Family 8, and *xʷ* became *f*: \**kʷ'atlo* (man) became \**kpálo*, \**xʷen* (know) \**fen*.
 4. *x* became *h*: \**xoti* (eye) became \**hoti*.
 5. A glottal stop between vowels was lost and the two vowels fused into one long vowel: \**meʔa* (water) became \**mee*, \**taʔo* (father's sister) \**taa*.
-6. A short final *e* or *o*, always unstressed, became *ə*: \**kpálo* became \**kpálə*, \**t'ape* \**tápə*.
+6. A short final *e* or *o* without a high tone became *ə*: \**kpálo* became \**kpálə*, \**t'ape* \**tápə*.
 7. **Open syllables.** Every final consonant was lost, at the end of a word and at the end of a root before an ending: \**tlix* (break) became \**li*, \**mox* (dark) \**mo*, \**xʷen* \**fe*. The many short verbs of the proto became single syllables, and several fell together: \**xot* (see) became \**ho*, \**lep* (say) and \**letl* (tell) both \**le*.
 
 **Grammar.**

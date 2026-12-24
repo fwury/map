@@ -256,7 +256,7 @@ The inherited vocabulary is that of upland farmers in broadleaf forest. Words fo
 | \**ł'aʕ* | ghost, spirit | |
 | \**ḥaqs* | debt | From \**ḥaq-* |
 | \**q'axt'* | oath | Binding form of \**q'ax-*; Family 1 \**qaxt* |
-| \**tłaqt'* | contract | Binding form of \**tłaq-*, "a holding" |
+| \**tłaqt'* | contract | From \**tłaq-*, "a holding", with the binding suffix; an old noun made before the hardening |
 | \**ts'iq't'* | curse | Binding form of \**ts'iq-*, "a wounding" |
 | \**ʔi-* | be | |
 | \**q'ix-* | go | |
@@ -381,7 +381,7 @@ Changes 2, 3 and 5 gave the branch long vowels, which the proto lacked. The thre
 **Grammar.** The branch changed little, and much of what changed was caused by sound:
 - **A new second person.** Change 4 turned the second-person suffix \**-ki* into *-chi*, while the object prefix \**k'u-* (you) kept its *k'*. The branch's contracts therefore sound different from all the others': *Kashutł' ʔits'ikx̱ichi, tarqutł' k'uts'ik't'ła* "If you give me grain, I am bound to give you an ox."
 - **Hardening of *ł*.** Because \**ł'* became *tł'*, a root ending in *ł* now hardens to *tł'* in the binding mood: *k'wał-* (make), *k'watł't'* "he is bound to make".
-- **The inherited binding.** A binding that passed from a forebear is marked with a new ending, *-t'ut*, the binding suffix followed by the perfective, "bound and still bound": *ḥaq't'utła* "I am bound to pay (by my forebears' oath)". It is the only suffix in the family that comes after the mood. This is a new category: Proto-Family 11 had no way to say that an obligation had been inherited, only the law that it was.
+- **The inherited binding.** A binding that passed from a forebear is marked with a new ending, *-t'ut*, the binding suffix followed by the perfective, "bound and still bound": *ḥaq't'utła* "I am bound to pay (by my forebears' oath)". It is the only aspect suffix in the family that comes after the mood. This is a new category: Proto-Family 11 had no way to say that an obligation had been inherited, only the law that it was.
 
 | 11.1 | Gloss | Translation |
 |---|---|---|
@@ -432,7 +432,7 @@ The western branch moved into the lands of [[langfam-461n-0234e|Family 1]], and 
 4. **The uvulars merged with the velars**: \**q* > *k*, \**x̱* > *x*.
 5. **The laterals were simplified**: \**tł* > *tl*, \**ł* > *l*, and the voiced *dl* from \**tł'* > *l*.
 6. **A glottal stop at the start of a word was lost**: \**ʔurq* > *urk* (barley).
-7. **A final *t* after another voiceless consonant was lost**: \**ʔupt* > *up* (cloud), \**k'wast* > *gwas* (tusk). A final *d* there became *t*.
+7. **A final *t* after *s*, *x* or a voiceless stop was lost**: \**ʔupt* > *up* (cloud), \**k'wast* > *gwas* (tusk). A final *d* there became *t*.
 
 **Grammar.**
 - **Subject, object, verb.** The subject moved from the end of the sentence to the front, as in Family 1: *Gawsog dzup gisut* "the man saw the goat".
@@ -555,7 +555,7 @@ The Berkapkhē gave their neighbours few everyday words but much of their law: t
 |---|---|---|---|---|
 | [[langfam-461n-0234e|Family 1]], Proto-1 | oath; a few words for horn and contract | \**q'axt'* | \**qaxt* | Ejectives lost; 1.6 later gave them back (\**qʼaxtʼ*) |
 | [[langfam-461n-0234e|Family 1]], 1.6 | mountain, dog, glacier; words for contracts and witnesses | \**tł'ux̱*, \**x̱iwt*, \**k'wit* | \**tlʼux*, \**xivt*, \**kʼvit* | From the forebears of 11.2 in their Proto-11 shape, near Proto-1.6 (about 4,600 years ago); 11.2 itself later made "mountain" *lox* |
-| [[langfam-428n-0576e|Family 7]], Proto-7 | a contract made with a Berkapkhē | \**q'axt'* "oath" | \**q'axat* | A vowel inserted to break the final cluster |
+| [[langfam-428n-0576e|Family 7]], Proto-7 | a contract made with a Berkapkhē | \**q'axt'* "oath" | \**q'ajat* | A vowel inserted to break the final cluster; their *x* is written *j* in Family 7 |
 | [[langfam-428n-0576e|Family 7]], 7.6 | remember, "hold in the horns"; a contract between equals | \**tł'uq-*, \**tłaqt'* | *tlhoq*, *tlhoqt'* | Brought the lateral affricate *tlh* into 7.6 |
 | [[langfam-486n-0245e|Family 22]], 22.4 | star (in reckoning), reckon | 11.4 *tus*, *tsuq-* (Proto-11 \**tus*, \**tsuq-*) | *tus*, *tsuq-* | Lake Court words returned to a Lamhankhē branch in Berkapkhē shape |
 | [[langfam-500n-0165e|Family 42]], 42.4 | words not cited | — | kept with their ejectives | Along the shared border |

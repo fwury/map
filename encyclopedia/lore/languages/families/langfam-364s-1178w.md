@@ -156,7 +156,7 @@ Verb, subject, object. Adjectives and possessors (with \**-ki*) follow the noun,
 | \**Yaṛi-piiṇ ṯaaṇi ṭaaṉa-ṇa.* | go-DU.PST we.two.SAME field-PLACE | We two (sisters; or grandmother and grandchild) went to the field. |
 | \**Yaṛi-piiṇ ṯilyu ṭaaṉa-ṇa.* | go-DU.PST we.two.ALT field-PLACE | We two (mother and child) went to the field. |
 | \**Kaapu-ṛa ṭiima ciṛpa-ña kaṯu-ṇa.* | give-3SG.PST father grain-OBJ child-PLACE | The father gave grain to the child. |
-| \**Ṉaa wiṉṭu-puku ṯumpa.* | NEG come-DU.WISH we.two.INLAW | We two (I and my mother-in-law) should not come together. |
+| \**Ṉaa wiṇṭu-puku ṯumpa.* | NEG come-DU.WISH we.two.INLAW | We two (I and my mother-in-law) should not come together. |
 
 ### Speech and use
 
@@ -254,7 +254,7 @@ The vocabulary is that of farmers in cold forest country: grain in clearings, pi
 | \**ciwi* | know | |
 | \**waṭu* | say | |
 | \**yaṛi* | go | |
-| \**wiṉṭu* | come | |
+| \**wiṇṭu* | come | |
 | \**kaapu* | give | |
 | \**muṭa* | take | |
 | \**ṭaaci* | eat | |
@@ -280,7 +280,7 @@ The vocabulary is that of farmers in cold forest country: grain in clearings, pi
 | \**muku* | ten | \**kiṭi muku*, twenty |
 | \**kaṇṭaya* | hundred | |
 
-Numbers are decimal; six to nine are separate roots (\**ciiṛu*, \**pikaṇ*, \**wuṉṭa*, \**ñumpu*).
+Numbers are decimal; six to nine are separate roots (\**ciiṛu*, \**pikaṇ*, \**wuṇṭa*, \**ñumpu*).
 
 **Loans from the Galkhē.** The family had no fricatives, so Galkhē *f*, *þ*, *s* and *x* became stops in the loans:
 - \**wiiyu* (the hill-folk), from the Galkhē veiled pronoun \**wê* "someone". Human neighbours heard the Galkhē call themselves only "someone" and took it for their name.
@@ -388,9 +388,9 @@ Change 6 hit only the end of a word, so a stem keeps its vowel before an ending:
 | *Kapuṛa ṭima čiṛpa-ña katu-ṇa.* | give-3SG.PST father grain-OBJ child-PLACE | The father gave grain to the child. |
 
 **New words.** The family had no words for the sea, and 27.1 built them from its own roots rather than borrowing:
-- *yaba muda* "sky-lake", the sea, since it runs to the sky;
+- *muda yaba* "sky-lake", the sea, since it runs to the sky;
 - *talp muda* "lake-tree", a boat;
-- *kana tig* "water-dog", a seal;
+- *tig kana* "water-dog", a seal;
 - *kač muda* "lake-frost", salt, from the white crust it leaves on rocks;
 - *ñuṛal yaba* "sky-river", the tide.
 
@@ -434,7 +434,7 @@ Change 6 hit only the end of a word, so a stem keeps its vowel before an ending:
 Branch 27.2 left the rest of the family first. Its land borders the heartland of Family 29, and much of what is distinctive in its modern languages comes from that neighbour.
 
 **Sound changes.** In order:
-1. **Syncope.** In a word of three syllables or more, a short second vowel between single consonants was lost: \**kawuṭa* > *kawṭa*.
+1. **Syncope.** In a root of three syllables or more, a short second vowel between single consonants was lost: \**kawuṭa* > *kawṭa*.
 2. ***u* before a retroflex** opened to *o*: \**ñuṇṭu* > *ñoṇṭu*, \**muṛu* > *moṛu*.
 3. **Retroflexes lost.** \**ṭ ṇ ṛ ḷ* merged with *t n r l*. The dentals stayed apart, so 27.2 contrasts *ṯ* and *t*, *ṉ* and *n*, where 27.1 and 27.3 contrast *t* and *ṭ*. \**ṭaaṉa* > *taaṉa* (field).
 4. **Diphthongs.** A glide before a consonant became a vowel: *kawṭa* > *kauta* (deer).
@@ -485,7 +485,7 @@ In return Family 29 took the farmers' words for fields and grain, among them \**
 | \**ṭaaṉa* | *taaṉa* | field |
 | \**ciṛpa* | *cirpa* | grain |
 | \**kawuṭa* | *kauta* | deer |
-| \**muṛu* | *moru* | bear |
+| \**muṛu* | *moro* | bear |
 | \**ṭaala* | *taala* | spirit, god |
 | \**kuṛi* | *kore* | luck |
 | \**ñiwi* | *yiwe* | ghost |
@@ -524,7 +524,7 @@ Earth has the same three changes in the Arandic languages of central Australia, 
 - *kolar*, one of the dead kept in the ice, who may be visited for advice;
 - *nirkə*, the snow-deer, from the word that also gave Family 29 \**nirgo*.
 
-For trapping, 27.3 built names from old roots: *ñiwə awuṭə* "ghost-deer", the white winter hare, and *ilə uṛə* "wolf's luck", a snare.
+For trapping, 27.3 built names from old roots: *awuṭə ñiwə* "ghost-deer", the white winter hare, and *uṛə ilə* "wolf's luck", a snare.
 
 **Speech and use.**
 - **The other side.** *Ulə*, "the other side" (\**ṭula*), came to mean the dead as well, who are pictured as the farthest of the alternate generations. Speaking to the dead in the ice, people use the alternate-set pronouns, as to a parent.

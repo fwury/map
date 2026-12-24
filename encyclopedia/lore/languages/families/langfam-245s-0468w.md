@@ -92,7 +92,7 @@ The swap goes back to a lost suffix, probably *-i*, that marked completion and k
 | \**bira* | fire | |
 | \**mołe* | sun | |
 | \**ruŧa* | the great moon; a month | |
-| \**ŧiŧi* | the small moon | Tides follow it |
+| \**hure* | the small moon | Tides follow it |
 | \**gona* | night | |
 | \**raŧu* | climb | Finished \**rauŧ* |
 | \**kepo* | eat | Finished \**keop* |

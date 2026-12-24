@@ -278,7 +278,7 @@ Family 41 took \**bę́ra* (grain) and \**kísu* (digging stick) in return. Word
 
 ### In the daughters
 
-- **Branch 6.1** (about 50 million, around the homeland at 35°S 82°E) keeps the three-way marking of will and the oracle forms. It borders branch 4.1 of [[langfam-406s-1216e|Family 4]] and took cattle words from it, such as *kúru* (cattle) from Family 4 \**qurt*, its cluster broken up to fit the CV syllable.
+- **Branch 6.1** (about 50 million, around the homeland at 35°S 82°E) keeps the three-way marking of will and the oracle forms. It borders branch 4.1 of [[langfam-406s-1216e|Family 4]] and took cattle words from it, such as \**kúru* (now *kúro*, cattle) from Family 4 \**qurt*, its cluster broken up to fit the CV syllable.
 - **Branch 6.2** (about 35 million, along the western coasts around 28°S 57°E) lost nasal vowels at the ends of words, and with them the nasal plural. It now marks plurals with a suffix made from the numeral \**sóri* (two).
 - **Branch 6.3** (about 30 million, in tropical forest around 13°S 84°E) turned its pitch accent into a system of two tones, and widened the possessed form to cover what is done in dreams.
 - **Branch 6.4** (about 6.6 million, on the coast around 29°S 101°E) lives beside [[langfam-317s-1021e|Family 41]] and shares its harvest blessings and its custom of never praising crops or children.
@@ -288,7 +288,7 @@ Family 41 took \**bę́ra* (grain) and \**kísu* (digging stick) in return. Word
 
 The family is about 5,650 years old, about the age of Indo-European when its eastern and western branches first parted. Its branches have drifted about as far apart as Sanskrit and Old Norse: they are plainly related through regular sound laws and shared oddities of grammar, but no two of them can be understood by each other's speakers. Distant branches share perhaps 30–50 % of their basic vocabulary. Each branch has replaced many of the old words; the table below shows only words that survive everywhere.
 
-Two old irregularities give the relationship away in every branch. The first is the possessed prefix \**'í-*, which took the accent from the root. Every branch still shows the theft, each in its own way: in 6.1 the root loses its breath (see below), in 6.3 the root goes low, in 6.4 its vowel stays short. The second is the nasal plural, which survives as a nasal ending in 6.1 and 6.4, as nasal harmony in 6.3, and in 6.2 only as fossils in a few pronouns.
+Two old irregularities give the relationship away. The first is the possessed prefix \**'í-*, which took the accent from the root. Every branch that kept the prefix still shows the theft, each in its own way: in 6.1 the root loses its breath (see below), in 6.3 the root goes low, in 6.4 its vowel stays short. The second is the nasal plural, which survives as a nasal ending in 6.1 and 6.4, as nasal harmony in 6.3, and in 6.2 only as fossils in a few pronouns.
 
 **Subgrouping.** The branches fall into three groups, by geography and by shared innovations. The tropical branch 6.3 left first, northward into the forests. The western coasts (6.2 and 6.9) parted next; both lost nasality at the ends of words. The rest stayed in the south and east. They share a layer of cattle words borrowed from [[langfam-406s-1216e|Family 4]] before they split, such as \**kúru* (cattle), and so did not separate until after Family 4's herders arrived.
 
@@ -297,7 +297,7 @@ Proto-Family 6 (about 5,650 years ago)
 ├── 6.3 Northern (left about 5,000 years ago; Proto-6.3 about 3,400)
 ├── Western (about 4,700)
 │   ├── 6.2 (Proto-6.2 about 3,600)
-│   └── 6.9 (split off about 3,200)
+│   └── 6.9 (split off about 4,200)
 └── Southeastern (about 4,300)
     ├── 6.1 (Proto-6.1 about 3,000)
     ├── Eastern (about 3,900)
@@ -326,7 +326,7 @@ Proto-Family 6 (about 5,650 years ago)
 | blood; red | \**'íri* | *'íre* | *iri* | *írì* | *īr* |
 | water | \**bę́to* | *vę́hto* | *bendu* | *bę́tų̀* | *ɓēnt* |
 | sun | \**tę́wa* | *tę́wa* | *čeŋwa* | *tę́wą̀* | *tēŋ* |
-| star | \**pí'i* | *pí'e* | *pī* | *fíí* | *pīi* |
+| star | \**pí'i* | *pí'e* | *pī* | *fíí* | *pī* |
 | fire | \**dę́ka* | *ðę́hka* | *jeŋga* | *dę́ką̀* | *ɗēŋk* |
 | stone | \**kwépa* | *kwéhpa* | *peba* | *kpéfà* | *kwēp* |
 | grain | \**bę́ra* | *vę́ra* | *bendra* | *bę́ną̀* | *ɓēnd* |
@@ -375,7 +375,7 @@ The homeland branch changed least in grammar, but its sounds took a turn of thei
 | *Wa-ya-páhka kawíne ðúse.* | PFV-3.WILL-strike dog man | The man struck the dog (on purpose). |
 | *Wa-'í-ru-paka-tine kawíne ðúse.* | PFV-POSSESSED-3.UNWILL-strike-SEEN dog man | The man struck the dog (a god moved him, and the signs were seen). |
 
-**New words.** The branch borrowed cattle and dairy words from [[langfam-406s-1216e|Family 4]] branch 4.1, its eastern neighbour, fitting them to the CV syllable before its own sound changes ran: *kúro* (cattle) from Proto-6.1 \**kúru*, from Family 4 \**qurt*; *θúhpo* (calf) from \**tsúpu*, Family 4 \**tsupt*; *núhko* (milk) from \**núku*, Family 4 \**nuqs*. For the cooler broadleaf forest of its south it uses compounds: "cold grove" for an oak wood, "leaf-dropper" for any tree that sheds in winter.
+**New words.** The branch has cattle and dairy words from [[langfam-406s-1216e|Family 4]], some taken by the whole Southeastern group and others by 6.1 alone from branch 4.1, its eastern neighbour, all fitted to the CV syllable before its own sound changes ran: *kúro* (cattle) from Proto-6.1 \**kúru*, from Family 4 \**qurt*; *θúhpo* (calf) from \**tsúpu*, Family 4 \**tsupt*; *núhko* (milk) from \**núku*, Family 4 \**nuqs*. For the cooler broadleaf forest of its south it uses compounds: "cold grove" for an oak wood, "leaf-dropper" for any tree that sheds in winter.
 
 **Speech and use.**
 - **The oracles survive.** The springs and groves of the homeland still have vessels, and the god's "I", *wa-'í-hto-tine* "I, the god, saw it through this body", is still used by them alone. In that form the breath falls on the prefix *to-*, right after the accent.
@@ -420,7 +420,7 @@ The western branch moved furthest from the family's grammar. It is subject–ver
 2. **Other nasal vowels split into a vowel and a nasal consonant** before the next consonant: \**mą́ka* > *manka*, \**bę́to* > *bento*. Before *r* a *d* grew between them: \**bę́ra* > *bendra* (grain).
 3. **\**h* was lost**: \**hóta* > *oda* (father).
 4. **The glottal stop was lost**: \**'ą́ri* > *andri* (vessel). Two vowels that came together became one long one: \**pí'i* > *pī* (star).
-5. **\**s* became *h***, filling the gap left by the old *h*: \**dúse* > *duhi* (man).
+5. **\**s* became *h***, except after a nasal consonant, filling the gap left by the old *h*: \**dúse* > *duhi* (man), but \**wą́so* > *wansu* (tide).
 6. **Stops were voiced** between vowels and after nasals: \**páka* > *paga*, *manka* > *maŋga* (hand).
 7. **Palatalization.** *t* and *k* became *č* (the *ch* of *church*), and *g*, and *d* at the start of a word, became *j* (as in *judge*), before *e* and *i*: \**tíri* > *čiri* (eye), \**démi* > *jemi* (give).
 8. **\**kw* became *p***: \**kwą́ne* > *pani* (ear).

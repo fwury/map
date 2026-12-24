@@ -48,7 +48,7 @@ The ancestor of Family 133 was spoken 9,000 years ago or more in the mountain ra
 
 ### Sounds
 
-**Consonants.** Sixteen, among them a labialised series *kw, gw, ngw*. *ng* is /ŋ/.
+**Consonants.** Eighteen, among them a labialised series *kw, gw, ngw*. *ng* is /ŋ/.
 
 | | Labial | Alveolar | Velar | Labialised velar | Glottal |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Tense is shown by a particle before the verb: \**to* past, \**ga* future, none f
 
 **Order.** Verb, object, subject: \**To a-kweri-i kwiro tuma.* "The man killed the pig." Since the verb already shows both, the nouns are often left out. Prepositions precede their nouns; adjectives follow.
 
-**Possession classes.** Body parts and kin take a possessor suffix directly: \**kopa-gu* "my head", \**ngwema-gu* "my mother". Everything else is owned through a **classifier**, which takes the possessor suffix (\**-gu* my, \**-mo* your, \**-na* his or her) and stands before the noun. The classifier says what the owner means to do with it:
+**Possession classes.** Body parts and kin take a possessor suffix directly: \**lawi-gu* "my head", \**ngwema-gu* "my mother". Everything else is owned through a **classifier**, which takes the possessor suffix (\**-gu* my, \**-mo* your, \**-na* his or her) and stands before the noun. The classifier says what the owner means to do with it:
 
 | Classifier | Class | Example |
 |---|---|---|
@@ -120,7 +120,7 @@ The same thing can be in any class, depending on its owner's plans. A pig moves 
 | \**baku* | father | Inalienable |
 | \**tingwa* | sibling | Inalienable |
 | \**hongwa* | ghost | |
-| \**kopa* | head | Inalienable |
+| \**lawi* | head | Inalienable |
 | \**miro* | eye | |
 | \**reku* | hand | |
 | \**gwaru* | foot | |
@@ -131,7 +131,7 @@ The same thing can be in any class, depending on its owner's plans. A pig moves 
 | \**dimo* | sun; day | |
 | \**gweni* | night | |
 | \**ngwali* | the great moon; a month | |
-| \**piki* | the small moon | |
+| \**mawe* | the small moon | |
 | \**hapi* | fire | |
 | \**kunu* | stone | |
 | \**tobe* | tree | |

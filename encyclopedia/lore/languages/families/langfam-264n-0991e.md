@@ -336,7 +336,7 @@ The vocabulary is that of hill farmers in a temperate upland with cold winters: 
 
 ## The branches
 
-The family is about 7,450 years old, as old as Afroasiatic or Indo-European. Its branches have drifted about as far apart as Semitic, Berber and Chadic, or as Greek, Irish and Hindi. A speaker of one branch cannot follow another, and some branches no longer look alike at all. One is tonal and isolating, like Vietnamese; one puts the verb last and its endings after it; one builds snow into its verbs. What still ties them together is a set of regular sound correspondences, the pronouns and numerals, the fossils of the old prefix chain, and above all the lifespan levels, which every branch remembers in some form, even the one that has given them up.
+The family is about 7,450 years old, as old as the higher estimates for Indo-European, though younger than Afroasiatic. Its branches have drifted about as far apart as Semitic, Berber and Chadic, or as Greek, Irish and Hindi. A speaker of one branch cannot follow another, and some branches no longer look alike at all. One is tonal and isolating, like Vietnamese; one puts the verb last and its endings after it; one builds snow into its verbs. What still ties them together is a set of regular sound correspondences, the pronouns and numerals, the fossils of the old prefix chain, and above all the lifespan levels, which every branch remembers in some form, even the one that has given them up.
 
 On the 20 basic words in the table below, the most distant branches share between 40 and 55 %. On a longer list of 200 everyday words, scholars count 20 to 35 %. That is the Afroasiatic range.
 
@@ -428,10 +428,10 @@ The largest branch never left the homeland. Its speakers kept the three voice qu
 4. The uvulars left the back of the mouth: *\*q* became a glottal stop *ʔ*, and *\*qh* became *x*.
 5. The affricates moved forward: *\*c, \*ch, \*j* > *ts, tsh, dz*.
 6. *k, kh, g* before *e* and *i* became new *c, ch, j* (/tʃ tʃʰ dʒ/), filling the gap left by step 5.
-7. **Prefix syncope**: a plain *e, i* or *u* in a verb prefix dropped when another prefix followed. Breathy and creaky prefixes kept their vowels, which is why the hearsay prefix and the dead level survived. Verbs now begin with clusters such as *sk-*, *xr-* and *ŋats-*, which the proto-language did not allow.
+7. **Prefix syncope**: a plain *e, i* or *u* in a verb prefix dropped when another prefix followed. Breathy and creaky prefixes kept their vowels, which is why the hearsay prefix and the dead level survived. Verbs now begin with clusters such as *sk-*, *xr-* and *tsɓ-*, which the proto-language did not allow.
 8. In plain voice the back vowels moved up one step: *\*u* > *ʉ*, then *\*o* > *u*. Breathy and creaky *o* and *u* stayed put: *\*bor* > *ɓur* (stone), but *\*bo'r* > *ɓo̰r* (bone).
 
-**Grammar.** Verb first, then subject and object, as in the proto. The big change is **fusion**. Once syncope had stripped the vowels from the prefix chain, the prefixes ran together into blocks that can no longer be cut cleanly. *Skats-* is "I to you, speaking to one who will outlive me", in one piece; *ŋats-* is "you, to one who will die first". Linguists call such fused markers *portmanteaus*. The language went from agglutinative to fusional in its verbs, while its nouns stayed simple.
+**Grammar.** Verb first, then subject and object, as in the proto. The big change is **fusion**. Once syncope had stripped the vowels from the prefix chain, the prefixes ran together into blocks that can no longer be cut cleanly. *Skats-* is "I to you, speaking to one who will outlive me", in one piece; *ŋat-* is "you, to one who will die first". Linguists call such fused markers *portmanteaus*. The language went from agglutinative to fusional in its verbs, while its nouns stayed simple.
 
 The hearsay form is still breathy voice on the subject prefix. In 10.1 it does even more work than before, because syncope made breathy prefixes the only ones that never lose their vowel:
 
@@ -488,7 +488,7 @@ This is the branch of the courts, and it has changed the most of all. Its words 
 5. *e* and *o* broke into the diphthongs *ie* and *uo* in open syllables and before nasals.
 6. Final consonants weakened: *\*-r* > *-i*, *\*-l* > *-u*, *\*-s* > *-t*.
 
-The result has four tones, and most words are one syllable of the shape CV, CVN or CVi/u.
+The result has four tones, and most words are one syllable of the shape CV, CVN, CVt or CVi/u.
 
 **Grammar.** The language is now **isolating**: words do not change form, and grammar is done by word order and separate small words.
 - **The prefix chain fell apart.** Sound change made every prefix a full syllable with its own tone, and they came loose as separate particles: aspect (*su³³* completed, *pa²⁴* future, *lie³³* habitual), negation (*xi³³*), direction (*xa³³* up, *mu³³* down).
@@ -693,7 +693,7 @@ The branch moved southwest into drier, open country. It kept the verb first and 
 **New words.**
 - Herding words for the steppe: *tɔl* (ox) became the word for any cattle, *mɛr* (goat) took in sheep, and a new set of words for brands, wells and grazing rounds was coined.
 - From the Family 1 villages nearby: the nursery words *tata* "father" and *ama* "mother", which pushed out the old kin terms, and *xalpa* "dog". Because 10.5 borrowed them after its chain shift, they keep their *p* and *t* unvoiced.
-- *Kɪn*, from \**khi'm* "day", now means "sun", and *sən*, from \**sahn* "breath", means "heart". To die is *yos*, "to sleep". The new word for "sleep" is *nyʊm*, from Proto-1 \**ňum-*.
+- *Kɪn*, from \**khi'm* "day", now means "sun", and *sən*, from \**sahn* "breath", means "heart". The polite word for "die" is *yos*, "to sleep", and in everyday speech a newer word for "sleep", *nyʊm*, from Proto-1 \**ňum-*, is spreading beside it.
 
 **Speech and use.**
 - The levels are kept, and herders extend them to beasts. An old ox is spoken to in the leaver level, a young bull in the rememberer level.
@@ -867,7 +867,7 @@ The branch of the dry southwest is the one that gave up the lifespan levels. It 
 |---|---|---|
 | *Nungu=wosu gwele fingi.* | man=3SG.PFV eat millet | The man ate the millet. |
 | *Fingi=wǫsu gwele nungu.* | millet=3SG.HEARSAY.PFV eat man | It was millet the man ate, they say. |
-| *Xiwosu gwele nungu.* | NEG.3SG.PFV eat man | The man did not eat. |
+| *Gwele=xiwosu nungu.* | eat=NEG.3SG.PFV man | The man did not eat. |
 
 **New words.**
 - The kin system was simplified. *Xala*, once "father's brother", now means "father" and every man of his generation in the clan. *Wele*, once "mother's sister", means "mother". Herding clans pool their children, and the precise Sudanese system gave way to a broader one.
@@ -972,8 +972,8 @@ The southern branches gave words, and one piece of grammar, to the Gulikhē (see
 
 | Branch | Speakers | Centred near | Land | Most distinctive change |
 |---|---|---|---|---|
-| 10.10 | 230,000 | 29°N 107°E | temperate rainforest, 1,650 m up, more than 4,000 mm of rain | Eastern highland. Breathy and creaky voice merged into one "marked" voice, so hearsay and the dead level now sound the same. Speakers say that all rumour comes from the dead. |
-| 10.11 | 18,000 | 30°N 106°E | alpine meadow and humid forest on a very wet mountain coast | Eastern highland. The family's only coastal branch. It lives beside the Nahkhē of [[langfam-443n-1188e|branch 14.3]] and took their tide words. The Nahkhē rising and falling tide prefixes replaced its own aspect prefixes. |
+| 10.10 | 230,000 | 29°N 107°E | temperate rainforest, 1,650 m up, more than 4,000 mm of rain | Eastern highland. Breathy and creaky voice merged into one "marked" voice, so hearsay now sounds like the old dead-level formulas that survive in prayers. Speakers say that all rumour comes from the dead. |
+| 10.11 | 18,000 | 30°N 106°E | alpine meadow and humid forest on a very wet mountain coast | Eastern highland. The only coastal branch of the Upland group. It lives beside the Nahkhē of [[langfam-443n-1188e|branch 14.3]] and took their tide words. The Nahkhē rising and falling tide prefixes replaced its own aspect prefixes. |
 | 10.12 | about 150 | 35°N 112°E | | Northern. The smallest branch keeps only two levels: rememberers and everyone else. |
 
 ### Loans and influence on other families

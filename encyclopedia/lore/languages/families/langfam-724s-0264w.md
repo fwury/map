@@ -88,7 +88,7 @@ There is no basic word for red, green or blue; a bird's feathers or a stone's co
 | \**kuq* | ice | |
 | \**lus* | snow | |
 | \**wewoq* | sea | |
-| \**san* | sun | |
+| \**lom* | sun | |
 | \**Ran* | the great moon; a month | |
 | \**Mox* | the small moon | |
 | \**suq* | lamp | |
@@ -104,7 +104,7 @@ There is no basic word for red, green or blue; a bird's feathers or a stone's co
 | \**ʟepeʟ-* | kill | |
 | \**wesex-* | eat | |
 
-**Loans.** The daughters took hue words from [[langfam-468s-0306w|Family 20]], through traders: *sul* (green) from \**ssul* and *wen* (yellow) from \**wenna*. They are used for traded cloth and beads, never for snow or sky.
+**Loans.** The language took hue words from [[langfam-468s-0306w|Family 20]], through traders: *sul* (green) from \**ssul* and *wen* (yellow) from \**wenna*. They are used for traded cloth and beads, never for snow or sky.
 
 ### Today
 

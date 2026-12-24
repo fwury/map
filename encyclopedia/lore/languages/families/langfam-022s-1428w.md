@@ -59,7 +59,7 @@ Order is subject–verb–object. **Verb endings** fuse tense with the source of
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Pfasu tsam-upfe tsavara.* | ghost come-PST.CHILD house | The dead one came to the house (a child saw it). |
-| \**Boru nip-o ravi.* | man see-PST.SEEN pig | The man saw the pig (I saw it happen). |
+| \**Bosi nip-o ravi.* | man see-PST.SEEN pig | The man saw the pig (I saw it happen). |
 
 ### Speech and use
 
@@ -71,7 +71,7 @@ Order is subject–verb–object. **Verb endings** fuse tense with the source of
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**naro* | person | |
-| \**boru* | man | |
+| \**bosi* | man | |
 | \**rine* | woman | |
 | \**kitso* | small child | |
 | \**tadi* | mother | |

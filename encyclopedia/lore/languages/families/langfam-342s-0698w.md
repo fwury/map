@@ -97,7 +97,7 @@ The verb is long: ergative prefixes for the doer, absolutive suffixes for the ob
 | \**t'eł-* | see | |
 | \**tł'en-* | eat | |
 
-**Loans.** Family 8's implosives were heard as ejectives: *k'et'e* (knife) from \**ke³ɗe¹*, and *p'ilo* (grain) from \**ɓə¹lo²*. Both resist fortition, and their plurals are made with a suffix.
+**Loans.** Family 8's implosives were heard as ejectives: *ket'e* (knife) from \**ke³ɗe¹*, and *p'ilo* (grain) from \**ɓə¹lo²*. Both resist fortition, and their plurals are made with a suffix.
 
 ### Today
 

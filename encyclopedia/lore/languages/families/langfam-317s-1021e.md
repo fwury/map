@@ -332,7 +332,7 @@ All forms below come from regular sound changes (see the rules in `planning/conl
 | eat | \**wit* | *wi'* | *wi* |
 | die | \**mùt* | *mù'* | *mù* |
 
-† Replaced in everyday speech: 41.1 *kah-nob* "sun-child" (fire) and *wats* (dog, from 4.1); 41.2 *nàl-wà* "mouth-stone" (tooth), *rak* (garden field, from [[langfam-038s-1026e|Family 25]]; *kàm* now means a forest clearing) and *sè-yè* "the forest's barren one" (pig).
+† Replaced in everyday speech: 41.1 *nob-kah* "sun-child" (fire) and *wats* (dog, from 4.1); 41.2 *nàl-wà* "mouth-stone" (tooth), *rak* (garden field, from [[langfam-038s-1026e|Family 25]]; *kàm* now means a forest clearing) and *sè-yè* "the forest's barren one" (pig).
 
 The main regular correspondences:
 
@@ -360,11 +360,11 @@ The main regular correspondences:
 The loans that 6.4 took from this branch, *lēm*, *hāb*, *dāp* and *kwīl*, came before change 3.
 
 **Grammar.**
-- **The barren class became "my".** A speaker always put their own living things in the barren class. In 41.1 the habit hardened into grammar: *hìa-* on a living noun now means "my" by itself, and the old suffix *-tì* is dropped. *Ha-hìa-gùl hìa-dàp* (PFV-BARREN-swell BARREN-yam) "my yams have swelled". To say "my" with the ordinary or blessed class is ungrammatical, not only unlucky.
+- **The barren class became "my".** A speaker always put their own living things in the barren class. In 41.1 the habit hardened into grammar: *hìa-* on a living noun now means "my" by itself, and the old suffix *-tì* is dropped. *Ha-hìa-gùl hìa-dà'* (PFV-BARREN-swell BARREN-yam) "my yams have swelled". To say "my" with the ordinary or blessed class is ungrammatical, not only unlucky.
 - **A trace ending from 4.1.** From its neighbours 41.1 took the ending *-ihe'* (from 4.1 *-ise'*, "it seems, by the signs"), and uses it, as 4.1 does, to give safe praise: *Hìa-ne-ihe' hìa-kàb-wu* (BARREN-be-TRACE BARREN-field-2SG) "your poor field seems to be all right", which is a warm compliment.
 - **Verb, subject, object** is unchanged, and the honorific "you", *'dìal* (from \**'dèl*), is still used to all of the parents' generation.
 
-**New words.** From 4.1: *wats* (dog, from 4.1 *wats*, replacing *wàf*) and *'uro'* (cattle, from 4.1 *'urot*), kept by a few households in the barren class. *Fire* became *kah-nob*, "sun-child", because the regular *hìa'* sounded too like the barren prefix and was felt to curse the hearth. For the sea: *'bo-gwàh* "the blessed sea", the spring tide.
+**New words.** From 4.1: *wats* (dog, from 4.1 *wats*, replacing *wàf*) and *'uro'* (cattle, from 4.1 *'urot*), kept by a few households in the barren class. *Fire* became *nob-kah*, "sun-child", because the regular *hìa'* sounded too like the barren prefix and was felt to curse the hearth. For the sea: *'bo-gwàh* "the blessed sea", the spring tide.
 
 **Speech and use.**
 - **Anti-praise for the catch.** Fishers extended the barren class to fish and nets: a good catch is *hìa-lem* "my poor fish".

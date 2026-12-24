@@ -96,7 +96,7 @@ The endings go on place nouns, or on the empty stem \**ha-*: \**hatuu* "far off"
 
 ### Speech and use
 
-- **Genealogy as greeting.** A stranger at the well names their father, grandfather and well before anything else. Kinship is of the Sudanese type: each relative has a term of their own, and cousins are named by chains (\**qolu-ni nubi*, "father's brother's child").
+- **Genealogy as greeting.** A stranger at the well names their father, grandfather and well before anything else. Kinship is of the Sudanese type: each relative has a term of their own, and cousins are named by chains (\**nubi qolu-ni*, "father's brother's child").
 - **Three waters of welcome.** A guest is fed for "three waters" without being asked their business. To ask earlier is to call them \**ḥabʿam*.
 - **No counting camels.** As among the herders of Family 89, the herd plural is never counted aloud; a man asked about his herd answers \**Ḥoxuud ʿumurki*, "the camels are at the water".
 
@@ -115,7 +115,7 @@ The endings go on place nouns, or on the empty stem \**ha-*: \**hatuu* "far off"
 | \**deli* | father's sister | |
 | \**ʿine* | mother's sister | |
 | \**ʔaneb* | guest | |
-| \**qubol* | head | |
+| \**ʿubʿam* | head | |
 | \**diz* | eye | |
 | \**leḥum* | hand; arm | |
 | \**ḥoxud* | camel | Herd plural \**ḥoxuud* |
@@ -138,7 +138,7 @@ The endings go on place nouns, or on the empty stem \**ha-*: \**hatuu* "far off"
 | \**fuʿu* | the great moon; a month | |
 | \**liḥ* | the small moon | |
 | \**yudel* | star | Guides by night |
-| \**haris* | wind | |
+| \**newa* | wind | |
 | \**ʔodun* | fire | |
 | \**ḥabʿam* | ghost; foreigner | |
 | \**sit-* | go | |

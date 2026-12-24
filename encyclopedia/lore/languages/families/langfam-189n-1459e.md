@@ -48,7 +48,7 @@ The ancestor of the family's two branches is known by reconstruction. It is 9,00
 
 ### Sounds
 
-**Consonants.** Fifteen, and almost all of them can be **doubled** (held longer): \**lapa* against \**lappa*. *ç* is the *ch* of *church*. *ħ* is a deep, hoarse *h* made by squeezing the throat, as in Arabic *ḥ*.
+**Consonants.** Sixteen, and almost all of them can be **doubled** (held longer): \**lapa* against \**lappa*. *ç* is the *ch* of *church*. *ħ* is a deep, hoarse *h* made by squeezing the throat, as in Arabic *ḥ*.
 
 | | Labial | Alveolar | Postalveolar | Velar | Pharyngeal |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Case and number are **fused** into one ending, so that no part of the ending mea
 | Absolutive (subject without object; object) | none | \**-ne* |
 | Ergative (subject with an object) | \**-ri* | \**-lo* |
 | Locative (at, in, to) | \**-ħa* | \**-ħo* |
-| Genitive (of) | \**-ç* | \**-çe* |
+| Genitive (of) | \**-ça* | \**-çe* |
 
 **Split ergativity.** Nouns and third persons are **ergative**: the subject of a transitive verb takes \**-ri*, and the subject of an intransitive verb has no ending, like an object. But the pronouns "I" and "you" are **accusative**: they have one form for any subject and another for objects. The same split is found on Earth in Dyirbal of Australia. The usual explanation fits here too: speakers and hearers are natural actors and need no mark for it; a man, a pig or a river acting on something is worth marking.
 
@@ -113,7 +113,7 @@ Third persons use the demonstrative \**ta* with the noun endings: \**ta-ri* (erg
 
 ### Word order
 
-Subject, object, verb. Possessors come first, with \**-ç*; adjectives follow the noun. **Directions** follow the valley: \**ħolle* (upstream, up the valley), \**temmo* (downstream, toward the sea) and \**ware* (across, to the facing slope).
+Subject, object, verb. Possessors come first, with \**-ça*; adjectives follow the noun. **Directions** follow the valley: \**ħolle* (upstream, up the valley), \**temmo* (downstream, toward the sea) and \**ware* (across, to the facing slope).
 
 ### Leaf speech
 
@@ -169,7 +169,7 @@ Verbs are given in their strong and weak stems.
 | \**ħepo* | grandparent | |
 | \**lorre* | spouse | |
 | \**ħommi* | ghost | |
-| \**kopi* | head | |
+| \**laka* | head | |
 | \**nelli* | eye | |
 | \**deka* | ear | |
 | \**ħaba* | mouth | |
@@ -184,12 +184,12 @@ Verbs are given in their strong and weak stems.
 | \**melle* | water | |
 | \**ħoga* | rain | |
 | \**noħi* | river | |
-| \**gerra* | stone | |
+| \**wali* | stone | |
 | \**keçe* | fire | |
 | \**lami* | sun; day; pale | |
 | \**toddo* | night; dark | |
 | \**Wenne* | the great moon; a month | |
-| \**Siri* | the small moon | |
+| \**Goli* | the small moon | |
 | \**tili* | star | |
 | \**ħaro* | yam | |
 | \**dolle* | starch palm | |
@@ -217,7 +217,7 @@ Verbs are given in their strong and weak stems.
 | \**salo* | three | |
 | \**kana* | four | |
 
-**Loans.** None reach the proto-language. Later, branch 100.2 took sea words from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], hearing their *hl* as a doubled *l*: \**tahlusu* "sea" became *tallusu*, and \**hlohlu* "tide" became *lollo*, which in leaf speech sounds exactly like "leaf" and is the subject of many jokes. Branch 100.1 took \**tsoŋqa* "pig" from [[langfam-434n-1542e|Family 3]] as *çokka*, for the farmers' penned pigs, as against the wild \**bakka*.
+**Loans.** None reach the proto-language. Later, branch 100.2 took sea words from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]], hearing their *hl* as a doubled *l*: \**tahlusu* "sea" became *talloso*, and \**hlohlu* "tide" became *lollo*, which sounds almost like *ollo* "leaf" and is the subject of many jokes. Branch 100.1 took \**tsoŋqa* "pig" from [[langfam-434n-1542e|Family 3]] as *çokka*, for the farmers' penned pigs, as against the wild \**bakka*.
 
 ### In the daughters
 

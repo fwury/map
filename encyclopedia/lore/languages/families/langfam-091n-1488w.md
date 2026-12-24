@@ -37,7 +37,7 @@ Family 187 is an isolate, the only language of a low, flat savanna island at 9°
 
 ### Sounds
 
-- **Consonants** (20): stops *p b*, dental *th dh* and alveolar *t d*, *k g ʔ*; nasals *m*, dental *nh*, alveolar *n*, *ŋ*; laterals dental *lh* and alveolar *l*; the tap *r* and the trill *rr*; *s h w y*. The digraphs *th dh nh lh* are single dental sounds, made with the tongue against the teeth.
+- **Consonants** (21): stops *p b*, dental *th dh* and alveolar *t d*, *k g ʔ*; nasals *m*, dental *nh*, alveolar *n*, *ŋ*; laterals dental *lh* and alveolar *l*; the tap *r* and the trill *rr*; *s h w y*. The digraphs *th dh nh lh* are single dental sounds, made with the tongue against the teeth.
 - **Vowels** (4): *a e i u*. No length, no tone.
 - **Words** are CV(C)CV, with stress on the root.
 

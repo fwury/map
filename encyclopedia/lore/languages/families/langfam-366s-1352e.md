@@ -192,7 +192,7 @@ The kin terms are of the **Hawaiian** type, the simplest kind: they mark only ge
 
 ### Word order
 
-Subject, object, verb. Possessors (in the genitive), adjectives and relative clauses come before the noun.
+Subject, object, verb. Possessors (in the genitive), adjectives and relative clauses come before the noun. Compounds are freer: the defining word usually comes first (\**gón-dâk*, "stone water", ice), but in an old type it comes second (\**tôl-dâk*, "house of water", a boat; \**dâk-ṭûy*, "water downslope", the sea).
 
 ### Examples
 
@@ -318,20 +318,20 @@ The vocabulary is that of hoe farmers in wet, steep upland forest. It has many w
 **Colours.** Five basic terms: \**ṣér* (white), \**kə̀m* (black, and also blue: "night-coloured"), \**ṭə́y* (red), \**ḷâṇ* (yellow) and \**lǔw* (green). Unusually, green has its own term while blue is still counted as dark. The forest farmers named the greens of leaf and young crop long before they had any need to name the sky.
 
 **Loans.**
-- **From the Dalkhē of Family 84:** \**líwə̂ŋ* (the sea of cloud below the summits) and \**pírí* (a long call whistled across a valley). The Dalkhē language is built to be whistled, and the borrowed words keep its high tones.
+- **From the Dalkhē of Family 47:** \**líwə̂ŋ* (the sea of cloud below the summits) and \**pírí* (a long call whistled across a valley). The Dalkhē language is built to be whistled, and the borrowed words keep its high tones.
 - **From the Hittup:** \**ḍôr* (a Hittup) from Hittup \**dooru*, and \**mûr* (cattle) from \**muuru*. The farmers heard the Hittup's long vowels as falling tones. The exchange ran both ways: the Hittup took \**bə́ṇ* (grain), \**ṣə̂p* (bean) and \**ḍîp* (field) as \**boon*, \**seebe* and \**diibo*.
 
 ### In the daughters
 
 - **Branch 12.1** (about 24 million, around the homeland at 39°S 136°E) keeps all twelve cases and all four nominal tenses. It borders [[langfam-406s-1216e|Family 4]] and took from it a set of cattle and dairy words, such as *kûr* (cattle) from Family 4 \**qurt*.
 - **Branch 12.2** (about 15 million, in tropical dry forest around 10°S 126°E) merged the lingering and unborn tenses into one "not here" tense. Its speakers came to believe that the dead return as newborns, and the grammar followed.
-- **Branches 12.4 and 12.5** (about 8.6 and 7.6 million, on rainy uplands around 22°S 132–136°E) live below the high isles of the Dalkhē of Family 84 and took a **whistled form of speech** from them. The four tones map onto whistled pitch, so whole conversations can be whistled across a valley.
+- **Branches 12.4 and 12.5** (about 8.6 and 7.6 million, on rainy uplands around 22°S 132–136°E) live below the high isles of the Dalkhē and took a **whistled form of speech** from those of Family 47. The four tones map onto whistled pitch, so whole conversations can be whistled across a valley.
 - **Branch 12.7** (about 5.9 million, on the coast around 11°S 165°E) turned the trial into a paucal ("a few") and added a true dual.
 - **Branch 12.10** (about 87,000, far across the sea around 15°S 169°W) is the most changed of all. It lost the retroflex series and all but two tones, and kept nominal tense only for people.
 
 ## The branches
 
-Family 12 is about 8,000 years old, as old as Indo-European or Afroasiatic on Earth, and its branches have drifted as far apart as Hittite from Bengali or Hausa from Hebrew. Some are tonal and some have no tone at all. One is isolating, with every word a single unchanging syllable; another builds whole sentences into one verb. Word order, alignment and the fate of the nominal tense all differ. Between the most distant branches (12.1 and 12.8) fewer than a third of the words on a 200-word list are still cognates, that is, inherited from the same proto-word. The relationship shows mainly in regular sound correspondences, in the pronouns, and in shared oddities of the old grammar: the past \**lə̀ṭ* of "go", the negative \**mə̂ṇ* of "be", and \**cúk* "give (to me)", which survive in almost every branch, often in new jobs.
+Family 12 is about 8,000 years old, older than Indo-European is usually thought to be on Earth but younger than Afroasiatic, and its branches have drifted at least as far apart as Hittite from Bengali. Some are tonal and some have no tone at all. One is isolating, with every word a single unchanging syllable; another builds whole sentences into one verb. Word order, alignment and the fate of the nominal tense all differ. Between the most distant branches (12.1 and 12.8) fewer than a third of the words on a 200-word list are still cognates, that is, inherited from the same proto-word. The relationship shows mainly in regular sound correspondences, in the pronouns, and in shared oddities of the old grammar: the past \**lə̀ṭ* of "go", the negative \**mə̂ṇ* of "be", and \**cúk* "give (to me)", which survive in almost every branch, often in new jobs.
 
 The forms given below for each branch are those of the branch's own proto-language ("Proto-12.4" and so on), rebuilt from its daughters. They are reconstructions too, but they are written in italics without the asterisk to keep them apart from the family proto. Every inherited branch form is derived from the proto form by the branch's ordered sound changes; the rule files and word lists are kept in the conlang workshop (`planning/conlang/sound-changes/F12/`).
 
@@ -340,7 +340,7 @@ The forms given below for each branch are those of the branch's own proto-langua
 ```
 Proto-12 (about 8,000 years ago, 37°S 135°E)
 ├── Southern (split about 7,200 years ago): *u fronted to ü
-│   ├── 12.1   (Proto-12.1 about 4,500 years ago)
+│   ├── 12.1   (Proto-12.1 about 3,800 years ago)
 │   ├── 12.9
 │   └── 12.11
 └── Northern (split about 7,200 years ago): *j merged with y
@@ -357,7 +357,7 @@ Proto-12 (about 8,000 years ago, 37°S 135°E)
         └── 12.10  (left by sea about 2,500 years ago)
 ```
 
-The whistled speech of 12.4 and 12.5 is not a shared inheritance. Both took it later from the [[dalkhe]] of Family 84, whose isles stand above both, so it is an areal feature, shared also with branch 4.7 of [[langfam-406s-1216e|Family 4]] next door.
+The whistled speech of 12.4 and 12.5 is not a shared inheritance. Both took it later from the [[dalkhe]] of Family 47, whose isles stand above both, so it is an areal feature, shared also with branch 4.7 of [[langfam-406s-1216e|Family 4]] next door.
 
 ### Comparing the branches
 
@@ -415,7 +415,7 @@ A dagger (†) marks a word that replaced the inherited one; its source is given
 
 ### Branch 12.1
 
-*About 23.6 million speakers · centred around 39°S 136°E, in and around the homeland · cool broadleaf forest and taiga, about 800 m up · Proto-12.1 spoken about 4,500 years ago · rain-fed farming of grain and tubers, with cattle from Family 4*
+*About 23.6 million speakers · centred around 39°S 136°E, in and around the homeland · cool broadleaf forest and taiga, about 800 m up · Proto-12.1 spoken about 3,800 years ago · rain-fed farming of grain and tubers, with cattle from Family 4*
 
 12.1 never left home, and it is the most conservative branch. Scholars lean on it, with 12.4 and 12.5, for the proto-language's tones, and on it alone for the full set of cases. But it has not stood still: its speakers moved up into colder forest than the homeland's, met the herders of [[langfam-406s-1216e|Family 4]], and, around the bright springs near 36°S 136°E, lived beside the [[oruinkhe]], who sense the dead.
 
@@ -496,8 +496,8 @@ A dagger (†) marks a word that replaced the inherited one; its source is given
 
 **Grammar.**
 - **Ergative alignment.** The comitative \**-pàṭ* "with, by means of" became *-pa*, which marks the subject of a transitive verb. The path ran through a passive: "the field was dug *by means of* father" became "father-*pa* dug the field". The subject of an intransitive verb and the object of a transitive one now take no ending. The old accusative *-ñe* lives on as a dative for people ("to, for").
-- **Fusion.** Change 9 left endings so short that tense, number and case run together. *Ñálle* "people" (from \**ṇâl-lə̀ṇ*) no longer splits cleanly into root and plural, and nine cases are left of twelve: the superessive and subessive were replaced by relational nouns.
-- **A mobile accent.** An unaccented root lends the accent to its suffix: *sir* child, but *sirwén* child-UNBORN.
+- **Fusion.** Change 9 left endings so short that tense, number and case run together. *Ñálle* "people" (from \**ṇâl-lə̀ṇ*) no longer splits cleanly into root and plural, and ten cases are left of twelve: the superessive and subessive were replaced by relational nouns.
+- **A mobile accent.** With an unaccented root the accent falls on the suffix, if the suffix has one: *sir* child, but *sirsí* "of the child" (from \**cǐr-sé*).
 - **Three nominal tenses.** The lingering and unborn tenses merged into one **"not here" tense**, *-heo* (from \**-hə̌w*, "breath"). 12.2's speakers came to believe that the dead return as newborns, so a ghost and a child not yet born are the same breath on its way round. The dead tense *-ǰeo* is now kept for things, and for people only as a curse: it says that their breath is gone for good and will not return.
 
 | 12.2 | Gloss | Translation |
@@ -555,10 +555,10 @@ A dagger (†) marks a word that replaced the inherited one; its source is given
 5. **The retroflexes merged with the plain alveolars** (\**ṭír* > *tiir* star).
 6. **c became s** (\**cǐr* > *sir* child).
 7. **ə became o** (\**kə̀m* > *kom* night).
-8. **A final stop or s took an echo vowel u**, so every word ends in a vowel or a sonorant (\**kə́p* > *koopu* head, \**ḍîp* > *ndiipu* field).
+8. **A final stop or s took an echo vowel u**, so every word ends in a vowel, a sonorant or *h* (\**kə́p* > *koopu* head, \**ḍîp* > *ndiipu* field).
 
 **Grammar.**
-- **Verb first.** The order is verb–subject–object, the reverse of the proto. Many of 12.3's speakers descend from speakers of the rainforest languages it absorbed, who put the verb first, and the order came with them.
+- **Verb first.** The order is verb–subject–object, with the verb at the opposite end of the clause from the proto. Many of 12.3's speakers descend from speakers of the rainforest languages it absorbed, who put the verb first, and the order came with them.
 - **Nominal tense became a set of articles.** When the order flipped, the old tense suffixes wore away, and new words placed before the noun took their place. Each was a verb or noun of the proto: *naa* (from \**ná* "be") marks the living or present, *lotu* (from \**lə̀ṭ* "went") the dead, *ow* (from \**hə̌w* "breath") the lingering, and *woon* (from \**wə̂n* "come") the unborn. So *lotu poon* is "the late father", literally "went-father". The irregular past of "go" survives here as a word of grammar.
 - **Prepositions from body nouns.** The place cases gave way to nouns placed before the noun they govern: *nuuku* (face) "in front of", *kuutu* (back) "behind", *koopu* (head) "on top of".
 - **A paucal.** The trial *-koosu* now means "a few".
@@ -616,14 +616,14 @@ A dagger (†) marks a word that replaced the inherited one; its source is given
 2. **Initial ŋ hardened to g** (Upland, shared with 12.5); the *g* then lost its voice by change 3: \**ŋá* > *ká* I.
 3. **Voicing was lost**: b, d, ḍ, g became p, t, ṭ, k (\**dâk* > *tâ* water, \**ḍáŋ* > *ṭáŋ* mountain). The whistle never carried voicing, and the spoken language followed.
 4. **Final stops and sibilants were lost** (\**kə́p* > *kə́* head, \**pôṭ* > *pô* fire).
-5. **Final diphthongs became single vowels**: \**ay* > e, \**aw* > o, \**əy* > i, \**əw* > u, \**uy* > i (\**ṇáy* > *ṇé* mother, \**ṭâw* > *ṭô* elder sibling, \**kúy* > *kí* dog).
+5. **Final diphthongs became single vowels**: \**ay* > e, \**aw* and \**oy* > o, \**əy* > i, \**əw* and \**iw* > u, \**uy* > i (\**ṇáy* > *ṇé* mother, \**ṭâw* > *ṭô* elder sibling, \**kúy* > *kí* dog).
 6. **All final nasals merged as ŋ** (\**pə́n* > *pə́ŋ* father, \**kə̀m* > *kə̀ŋ* night).
 7. **Final l and ḷ became w, and final r was lost** (\**tôl* > *tôw* house, \**ṭír* > *ṭí* star).
 
 **Grammar.**
 - **Homophones and their cures.** The sound changes merged many words. \**ṭúṣ* (eat) and \**ḍə́w* (drink) both became *ṭú*; \**ḍôy* (god) and \**ṭâw* (elder sibling) both became *ṭô*. Speakers kept *ṭú* for "eat" and built *ṭú-tâ* "eat-water" for "drink"; they kept *ṭô* for "elder sibling" and called the god *ṭô-kâw*, from \**ḍôy-kâl* "god of the upslope".
 - **Numeral classifiers.** A number cannot stand directly before a noun. A classifier, drawn from a common noun, says what kind of thing is counted: *ṇâw* (person) for people, *wá* (tree) for long things, *kóŋ* (stone) for round things, *ḷǎ* (leaf) for flat things. The order is number, classifier, noun.
-- **The cases survive**, because the suffixes were already open syllables: *tôw-ṇə̀* (house-ACC), *tôw-yá* (house-ALL), *tôw-kâw* (house-UPSLOPE). 12.4 added a new one, *-pírí* "within call of", from the Dalkhē loan \**pírí* (a whistled call): the distance a whistle carries became a unit of space.
+- **The cases survive**, because the suffixes stayed distinct even when worn down to open syllables: *tôw-ṇə̀* (house-ACC), *tôw-yá* (house-ALL), *tôw-kâw* (house-UPSLOPE). 12.4 added a new one, *-pírí* "within call of", from the Dalkhē loan \**pírí* (a whistled call): the distance a whistle carries became a unit of space.
 - **Five nominal tenses.** The lingering tense split. *-hǔ* (from "breath") is for a ghost near the house; the new *-wôŋ*, from \**wôm* "mist", is for a ghost out in the cloud forest. The mists of 12.4's valleys are believed to be full of the dead, and they are where whistles go.
 
 | 12.4 | Gloss | Translation |
@@ -816,7 +816,7 @@ A dagger (†) marks a word that replaced the inherited one; its source is given
 
 | 12.7 | Gloss | Translation |
 |---|---|---|
-| *Fón-won yo-won ṭal-yá.* | father-AWAITED 3SG-come village-ALL | Father (still at sea) will come to the village. |
+| *Fón-won won yo-won ṭal-yá.* | father-AWAITED FUT 3SG-come village-ALL | Father (still at sea) will come to the village. |
 | *Hóṇ-ṇa-yá ḍiʔ-yá.* | 1INCL-DU-go field-ALL | You and I are going to the field. |
 
 **New words.**

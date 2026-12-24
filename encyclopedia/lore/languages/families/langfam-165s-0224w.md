@@ -110,7 +110,7 @@ The family's signature joins the grades to its society. Children were initiated 
 
 - **To a member of any older set**, a speaker uses the hard grade on every noun, verb and adjective, whatever it refers to: \**Ṭu ṭalos nu ṭûpe ye?* "Are you going up the mountain, elder?"
 - **To one's own set and to younger sets**, plain and soft grades are used as grammar requires: \**Tu talos nu tûpe ye?*
-- **To the set of one's grandparents' age** (two sets up), the hard grade is dropped again. Between alternate generations familiarity is expected, as in many Earth societies.
+- **To the set of one's grandparents' age** (about seven sets up), the hard grade is dropped again. Between alternate generations familiarity is expected, as in many Earth societies.
 
 Pronouns and small words never mutate, so the respect lies in the content of the sentence: a person speaking to an elder "hardens the world" for them. In the speakers' belief the throat catch was a small bow, made with the voice.
 
@@ -150,7 +150,7 @@ The family counted in fives, with the arm as five: 1 \**tani*, 2 \**lowe*, 3 \**
 - **The set name.** Members of one age set call each other by the set's name, not their own. Personal names are for the family and for one's juniors.
 - **Mistakes are rude.** Forgetting to harden a word to an elder is taken as a deliberate slight. Hardening a word to someone younger is mockery: it means "you act as if you were old".
 - **Softening as tenderness.** Old people speak to small children in the soft grade, as if to many: "you lot", a fond plural.
-- **The cloud greeting.** Every afternoon the cloud climbs from the valleys into the forest. The usual greeting is \**Lôme milo tu ye?* "Has the cloud reached you?", answered \**Milo* "It came" or \**Ma milo* "Not yet". To an elder, every content word is hardened: \**Ḷôme ṃilo ṭu ye?*
+- **The cloud greeting.** Every afternoon the cloud climbs from the valleys into the forest. The usual greeting is \**Lôme wila tu ye?* "Has the cloud reached you?", answered \**Wila* "It came" or \**Ma wila* "Not yet". To an elder, every content word is hardened: \**Ḷôme ṃila-ne ṭu ye?*
 
 ### Vocabulary
 
@@ -224,9 +224,9 @@ The vocabulary is that of foragers in cool, wet mountain forest with grassland a
 | \**kâwi-* | know | |
 | \**lâpe-* | say | |
 | \**coke-* | eat | |
-| \**sule-* | drink | |
+| \**mupi-* | drink | |
 | \**teka-* | give | |
-| \**kuli-* | take | |
+| \**cito-* | take | |
 | \**pane-* | make | |
 | \**pûme-* | die | |
 | \**nomu-* | sleep | |

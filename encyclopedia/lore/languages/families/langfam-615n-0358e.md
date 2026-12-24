@@ -51,7 +51,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold coasts
 
 On land the Hemgawi speak with a mouth much like a human one. In the sea, as seals, they cannot open their mouths or nostrils under water, and call with the mouth shut, humming and trilling in the throat. The proto-language carries both.
 
-**Consonants.** Eighteen. *ʀ* is a trill at the uvula, the gargled *r* of the sea calls; there is no tongue-tip *r*. *q* is a *k* made at the uvula.
+**Consonants.** Sixteen. *ʀ* is a trill at the uvula, the gargled *r* of the sea calls; there is no tongue-tip *r*. *q* is a *k* made at the uvula.
 
 | | Labial | Alveolar | Palatal | Velar | Uvular | Glottal |
 |---|---|---|---|---|---|---|
@@ -68,7 +68,7 @@ On land the Hemgawi speak with a mouth much like a human one. In the sea, as sea
 
 **The sea form.** Under water a sentence is said with the mouth shut: vowels become hums, stops vanish, and only nasals, the trill and length remain. The sea form is understood because words were shaped for it: most roots contain a nasal or *ʀ*, and long vowels are common. Sea calls carry far under water, and the family's words for currents and shoals are as old as anything in it.
 
-**Syllables and stress.** CV, CVV and CVC; long consonants are frequent between vowels (\**sokka*, \**olla*). Stress falls on the first syllable.
+**Syllables and stress.** (C)V, (C)VV and (C)VC; long consonants are frequent between vowels (\**sokka*, \**olla*). Stress falls on the first syllable.
 
 ### Nouns
 
@@ -87,7 +87,7 @@ Space is reckoned by the sea: \**-ʀa* with \**olla* (sea) means "out", and the 
 
 ### Verbs
 
-The verb comes last: root, then tense (\**-ki* past, \**-lo* future, none for present), then the person ending of the subject or agent.
+The verb comes last: root (with a helping *i* if it ends in two consonants: \**ledd-i-ki-ma* "I gave"), then tense (\**-ki* past, \**-lo* future, none for present), then the person ending of the subject or agent.
 
 | | In the pelt | Out of the pelt | Bereft |
 |---|---|---|---|
@@ -150,13 +150,13 @@ Subject, object, verb. The case endings make the order free in songs. Possessors
 | \**nille* | spouse | |
 | \**uʀʀo* | elder | |
 | \**sullo* | colony; the rock where one was born | |
-| \**kuppa* | head | |
+| \**ŋaawe* | head | |
 | \**neeli* | eye | |
 | \**ŋuʀu* | mouth | |
 | \**tissu* | nostril | |
 | \**laapo* | hand; fore-flipper; five | One word in both forms |
 | \**seeʀi* | foot; hind flipper | |
-| \**kotto* | bone | |
+| \**loʀʀi* | bone | |
 | \**ʀemmi* | blood | |
 | \**puulu* | fat, blubber | |
 | \**hiiwa* | breath | |
@@ -183,8 +183,8 @@ Subject, object, verb. The case endings make the order free in songs. Possessors
 | \**laaki* | net | |
 | \**aawe* | sun | |
 | \**tunna* | the great moon; a month | |
-| \**piʀi* | the small moon | Its tides decide the hunt |
-| \**sille* | star | |
+| \**hooʀi* | the small moon | Its tides decide the hunt |
+| \**hiikku* | star | |
 | \**ŋiila* | day | |
 | \**oŋŋu* | night | |
 | \**keeda* | year | |

@@ -63,7 +63,7 @@ Family 149 descends from herders who resettled the high meadows of the north Ēk
 
 **Vowels.** Five oral vowels, *a e i o u*, and five nasal ones written with a tilde, *ã ẽ ĩ õ ũ*. Nasal vowels carry much of the grammar.
 
-**Syllables and stress.** Syllables are CV or CVC. Stress falls on the last vowel of the stem, and it is the stressed vowel that changes in the stem alternations below.
+**Syllables and stress.** Syllables are CV or CVC. Stress falls on the last vowel of the stem, and it is the stressed vowel that changes for tense in the stem alternations below.
 
 ### Grammar
 
@@ -126,7 +126,7 @@ The distinction is obligatory on verbs of doing (camping, grazing, cutting, buil
 | \**nika* | eye | |
 | \**luci* | ear | |
 | \**gama* | hand; arm | One word for both |
-| \**pedu* | leg and foot | One word for both |
+| \**hibo* | leg and foot | One word for both |
 | \**rewi* | blood | |
 | \**hona* | land; the land as a power | |
 | \**sora* | pasture | |

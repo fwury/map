@@ -68,7 +68,7 @@ The Dalkhē have deep chests, large lungs and powerful voices. Family 47 put tha
 
 The voices keep words apart: \**sela* (stone) and \**sėla* (star); \**bȧsu* (herd) and \**basu* (wool). There is no tone; pitch within each voice is free.
 
-**Syllables.** CV and CVC, ending only in *n*, *ŋ*, *l* or *r*. Stress falls on the first syllable.
+**Syllables.** V, CV and CVC, ending only in *n*, *ŋ*, *l* or *r*. Stress falls on the first syllable.
 
 **The yodel.** For calling across valleys, a speaker drops most consonants, keeps the vowels, and leaps between chest and head voice exactly as the words require. Each word's pattern of chest and head syllables is its "shape" in the yodel, and a practised ear recognises it across several kilometres.
 
@@ -119,7 +119,7 @@ Object, verb, subject. Scholars trace the order to the yodelled call, which name
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Bȧsu-yė gola-ra-ka.* | herd-PL gather-DONE-1.ACT | I gathered the herds. |
-| \**Liko ruva-ra kėyo.* | lamb take-DONE eagle | The eagle took the lamb. |
+| \**Liko ruwa-ra kėyo.* | lamb take-DONE eagle | The eagle took the lamb. |
 | \**Tėsa-ra-ni.* | slide-DONE-1.UND | I slipped. |
 | \**Tobu neka-ta duna-lė-ka.* | village below.cloud-to go.down-FUT-1.ACT | I will go down to the village below the clouds. |
 
@@ -142,12 +142,12 @@ Object, verb, subject. Scholars trace the order to the yodelled call, which name
 | \**teda* | father | |
 | \**lona* | sibling | |
 | \**ȯro* | elder | |
-| \**kapu* | head | |
+| \**sėŋe* | head | |
 | \**ėti* | eye | |
 | \**hulu* | chest | Also "chest voice" |
 | \**i̇wa* | head voice; a high call | |
 | \**raŋo* | hand | |
-| \**deku* | foot | |
+| \**huŋo* | foot | |
 | \**sono* | bone | |
 | \**ruŋe* | blood | |
 | \**ha* | breath | |
@@ -160,7 +160,7 @@ Object, verb, subject. Scholars trace the order to the yodelled call, which name
 | \**sėla* | star | |
 | \**neli* | snow | |
 | \**weya* | wind | |
-| \**piru* | rain | |
+| \**nuki* | rain | |
 | \**tolo* | stream | |
 | \**ŋara* | conifer | |
 | \**meda* | meadow | |
@@ -172,16 +172,16 @@ Object, verb, subject. Scholars trace the order to the yodelled call, which name
 | \**tobu* | village | |
 | \**taru* | rope | |
 | \**ani* | fire | |
-| \**sȯli* | sun | |
+| \**gȯpi* | sun | |
 | \**mėnu* | the great moon; a month | |
-| \**tisi̇* | the small moon | |
+| \**weŋu* | the small moon | |
 | \**doyi* | day | |
 | \**loŋu* | night | |
 | \**ye-* | be | |
 | \**duna-* | go down | |
 | \**ira-* | climb | |
 | \**gola-* | gather | |
-| \**ruva-* | take | |
+| \**ruwa-* | take | |
 | \**tėsa-* | slide | |
 | \**sun-* | see | |
 | \**olė-* | hear | |

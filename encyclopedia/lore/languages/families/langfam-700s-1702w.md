@@ -39,7 +39,7 @@ This language has no known relatives. It is spoken near 70°S, on an ice coast w
 
 - **Consonants:** *p t k q*, a uvular trill *ʀ*, *s*, *m n ŋ*, *l*, *j w*: twelve.
 - **Vowels:** *a e i u*; there is no *o*.
-- **Syllables:** CV and CVC, ending in *q, ʀ, n* or *s*. Stress is on the first syllable.
+- **Syllables:** CV and CVC, ending in *q, ʀ, n, s* or *l*. Stress is on the first syllable.
 
 ### Grammar
 

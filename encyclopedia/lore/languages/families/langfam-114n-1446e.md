@@ -49,7 +49,7 @@ Thirteen consonants: *p t k ʻ* (the glottal stop), *m n ŋ*, *s h*, *l r*, *w y
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Tamu ʻule-ni hulu-lepu-ta.* | man fish-OBJ paddle-BEYOND.REEF-PAST | The man paddled out past the reef for fish. |
+| \**Tamu sāpu-ni hulu-lepu-ta.* | man canoe-OBJ paddle-BEYOND.REEF-PAST | The man paddled the canoe out past the reef. |
 | \**Rāwe nā-tepe kimi-ri.* | woman that-ON.REEF gather-GOING | The woman out on the reef is gathering. |
 
 ### Speech and use
@@ -84,10 +84,10 @@ Talk beyond the reef is short and low: the open sea is the home of the dead, who
 | \**pala* | fire |
 | \**ʻena* | one |
 | \**nehe* | two |
-| \**sūna* | sun |
+| \**wāhe* | sun |
 | \**Mere* | the small moon |
 
-**Loans.** Later, from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]: \**ǁoko* "reef" as *loko*, now the word for a reef other than one's own, and \**yolo* "swell" as *yulu*, the *o* heard as *u*.
+**Loans.** Later, from the [[nahkhe]] of [[langfam-443n-1188e|Family 14]]: \**ǁoko* "reef" as *luku*, now the word for a reef other than one's own, and \**yolo* "swell" as *yulu*, the *o* heard as *u*.
 
 ### Today
 

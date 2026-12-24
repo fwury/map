@@ -173,7 +173,7 @@ Verb, subject, object. Prepositions come before the noun. Adjectives, possessors
 
 The homeland lay on a coast where strangers came by road and by sea, and its speech is built around the guest.
 
-- **Guest-right.** Anyone who comes to the door is a \**halej* (guest) and must be fed before being asked anything. The guest stands at the threshold and says \**Halajqa, nup qopelqa* ("I arrive; I take nothing"). The host answers \**Pacarot ciram* ("The door is opened"). The completed aspect matters: the door is spoken of as already open, as if it had never been shut.
+- **Guest-right.** Anyone who comes to the door is a \**halej* (guest) and must be fed before being asked anything. The guest stands at the threshold and says \**Halajqa, nup qopelqa* ("I arrive; I take nothing"). The host answers \**Pezacarot ciram* ("The door is opened"). The completed aspect matters: the door is spoken of as already open, as if it had never been shut.
 - **No questions before the third night.** A guest's name, kin and errand are not asked until the third night. Until then the household calls the guest only \**halej*. Asking sooner implies that the guest is a thief or an enemy. A guest who has eaten salt at the hearth becomes a \**hallej* (guest-friend), and the bond passes to both families' children.
 - **Shrink the gift, enlarge the house.** The inverse marker is the main tool of politeness. The host offers food in the singular of "many" nouns: "take one olive, one fig" (\**julemir*, \**tulunaq*), even over a loaded table. The guest praises in the plural of "one" nouns: "your houses" (\**buludeñ zi sed*) for a single house, meaning the household and its forebears. A host who says "take the olives" sounds as if counting the cost. A guest who says "your house" sounds as if they had noticed only the walls.
 - **Strangers as cross-kin.** An unrelated older host is addressed as \**kwaruz* (mother's brother) and his wife as \**pirij* (father's sister). Cross-kin are the people one marries and trades with, not one's own line. Calling a stranger "father" or "brother" would claim the same line, which only adoption allows.
@@ -468,7 +468,7 @@ Branch 24.2 crossed the sea to the islands of the far west, cooler and wetter th
 
 **New words.**
 - **Olives become roe.** Olives do not grow on the islands. \**yemir* (from \**jemir*, olives) passed to fish roe, the many small oily things of the new land, and keeps its "many" class: \**yulemir* is a single egg.
-- **Sea life**, built from old words: a seal is \**ʔumaʔ-ñakal*, "sea dog"; kelp is \**ʔumaʔ-zuran*, "sea grass".
+- **Sea life**, built from old words: a seal is \**ñakal-ʔumaʔ*, "dog of the sea"; kelp is \**zuran-ʔumaʔ*, "grass of the sea".
 - **Weather.** The islands have rain all year, and \**lumiz* (the wet winter) now means simply "the year's rain", while \**ʔarep* (the dry summer) is the few weeks of calm between storms.
 
 **Speech and use.**

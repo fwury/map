@@ -55,7 +55,7 @@ Words never change form. A sentence opens with its **topic**, followed by a comm
 | \**ʔiłaq* | the two who are spouses |
 | \**k'umaq* | the two who share a rope on the cliff |
 
-They serve as **pronouns**. A woman talking to her son says not "we" but \**ninaq*, and two brothers say \**sixuq qi* "we brothers are going". The rope-pair term is used of the two fowlers who hold each other's lives on the cliffs, and the bond lasts as long as kinship.
+They serve as **pronouns**. A woman talking to her son says not "we" but \**ninaq*, and two brothers say \**sixuq sił qi* "we brothers are going". The rope-pair term is used of the two fowlers who hold each other's lives on the cliffs, and the bond lasts as long as kinship.
 
 ### Examples
 
@@ -88,7 +88,7 @@ The pair terms are warm, and using one is a claim of closeness; to call a man yo
 | \**nit'u* | storm | |
 | \**miyaq* | sun | |
 | \**kʷila* | the great moon | |
-| \**tiq'it* | the small moon | |
+| \**tuyaq* | the small moon | |
 | \**t'ip* | take | |
 | \**χatu* | come | |
 | \**sił* | go | |

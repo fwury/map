@@ -60,7 +60,7 @@ Every statement of place carries one of them, and the same channel takes a diffe
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Na̰ ruwa-ri sumo-n ñeti-ma.* | 1SG reed.bed-WAIST reed-OBJ cut-1SG.ACT | I cut reeds standing waist-deep in the reed bed. |
+| \**Na̰-ga ruwa-ri sumo-n ñeti-ma.* | 1SG-DOER reed.bed-WAIST reed-OBJ cut-1SG.ACT | I cut reeds standing waist-deep in the reed bed. |
 | \**Ki-ga hulo-sa seŋa-n poma?* | who-DOER channel-SWIM boat-OBJ take | Who took the boat through the channel at high water? |
 
 ### Speech and use
@@ -76,7 +76,7 @@ Every statement of place carries one of them, and the same channel takes a diffe
 | \**hadi* | man |
 | \**pḛsa* | woman |
 | \**teni* | child |
-| \**kubo* | head |
+| \**loḛle* | head |
 | \**mṵla* | eye |
 | \**ta̰* | knee |
 | \**seda* | waist |
@@ -91,7 +91,7 @@ Every statement of place carries one of them, and the same channel takes a diffe
 | \**kawi* | waterbird |
 | \**ida̰* | water |
 | \**ruŋo* | sun |
-| \**Ma̰ni* | the great moon; a month |
+| \**Ma̰gu* | the great moon; a month |
 | \**Tiro̰* | the small moon |
 | \**ta* | go |
 | \**gidu* | wade |

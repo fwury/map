@@ -50,7 +50,7 @@ The ancestor of the family was spoken 9,000 years ago or more in the lakes and r
 
 The Khemguli have a human-like head and upper body, but a long, narrow tongue and a weak voice, inherited from reptile forebears. Their speech is soft and full of hissing sounds; it has no voiced stops at all.
 
-**Consonants.** Seventeen. *ts* is one sound; *lh* is a voiceless *l* blown with a hiss (/ɬ/); *x* is the *ch* of *loch*; *q* is a *k* made at the uvula; *ʔ* is a glottal stop.
+**Consonants.** Sixteen. *ts* is one sound; *lh* is a voiceless *l* blown with a hiss (/ɬ/); *x* is the *ch* of *loch*; *q* is a *k* made at the uvula; *ʔ* is a glottal stop.
 
 | | Labial | Alveolar | Velar | Uvular | Glottal |
 |---|---|---|---|---|---|
@@ -160,7 +160,7 @@ The verb is last; any free nouns come first, the subject usually before the obje
 | \**ʔuxi* | fire, ash | |
 | \**sulu* | sun | |
 | \**ŋiya* | the great moon; a month | |
-| \**hiki* | the small moon | |
+| \**mipa* | the small moon | |
 | \**liya* | star | |
 | \**tāki* | a human lifetime | A unit of time |
 | \**ma-* | be | |
@@ -181,7 +181,7 @@ The verb is last; any free nouns come first, the subject usually before the obje
 | \**puqa* | two | |
 | \**lhalu* | three | |
 
-**Loans.** None can be traced in the proto-language. Branches 85.3 and 85.4 took \**mòro* (ghost) from [[langfam-007s-0980e|Family 21]] as *muru*, the first word for a ghost in the family: the Khemguli's own word for the dead is simply \**mista-ta*, "died".
+**Loans.** None can be traced in the proto-language. Branches 85.3 and 85.4 took \**mòro* (ghost) from [[langfam-007s-0980e|Family 21]] as *mulu*, the first word for a ghost in the family: the Khemguli's own word for the dead is simply \**mista-ta*, "died".
 
 ### In the daughters
 

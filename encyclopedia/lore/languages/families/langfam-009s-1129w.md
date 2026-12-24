@@ -78,7 +78,7 @@ The ancestor of every language in the family is known by reconstruction. The fam
 
 **Vowels.** Seven: *i e ɛ a ɔ o u*. There is no length.
 
-**Tone.** Two levels: high, marked with an acute (*á*), and low, unmarked. A falling tone (*â*) arises where high and low meet on one syllable. Tone distinguishes words (\**túma* "plant" against \**tuma* "be quiet") and also marks case.
+**Tone.** Two levels: high, marked with an acute (*á*), and low, marked with a grave (*à*) on the first vowel of a low-toned root and otherwise unmarked. A falling tone (*â*) arises where high and low meet on one syllable. Tone distinguishes words (\**túma* "plant" against \**tuma* "be quiet") and also marks case.
 
 **Syllables.** Open: CV, or CV plus a nasal before the next consonant (\**kún.da*). Words are mostly two or three syllables.
 
@@ -277,14 +277,14 @@ Nouns are cited with their usual class suffix; verbs are cited as roots.
 
 ### In the daughters
 
-- **Branch 2.1** (about 178 million speakers, around the homeland) keeps the tones, the tonal cases and all eight classes. It is the most conservative branch.
-- **Branch 2.2** (about 70 million, around 42°S 118°W) moved south into temperate land and lost its tones. With the tones went the tonal cases, so the daughters made the old \**ma*, once used only for blessed objects, into the marker of every object. Branch 2.2 now marks objects with a particle before the noun, and the blessed class has merged with class 7.
+- **Branch 2.1** (about 177 million speakers, around the homeland) keeps the tones, the tonal cases and all eight classes. It is the most conservative branch.
+- **Branch 2.2** (about 70 million, around 43°S 118°W) moved south into temperate land and lost its tones. With the tones went the tonal cases, so the daughters made the old \**ma*, once used only for blessed objects, into the marker of every object. Branch 2.2 now marks objects with a particle before the noun, and the blessed class has merged with class 7.
 - **Branches 2.3 and 2.4**, farther south, did the same, and coined words for frost and snow from \**fùsa* (bone): "bone-water" for ice.
 - **The western branches** (2.5–2.7 and 2.10, on coasts and islands) took sea vocabulary from the island seafarers of Family 38, such as *tapo* (canoe), from their *safo* before its *p* became *f*. It is *tapu* in 2.5, *tap* in 2.6 and *davo* in 2.7 (see *The branches*).
 
 ## The branches
 
-Family 2 began to spread about 4,100 years ago, so its branches have had about as long to drift apart as the Semitic languages since Akkadian, or the Turkic languages from Turkish to Yakut. They are plainly related. Most basic words are still shared, between half and two-thirds of a hundred-word list in the most distant pairs, and the sounds correspond regularly. But the branches went to very different lands, from the equator to the cold coasts near 52°S, and met very different neighbours. One kept the two tones and built a third; four lost tone; one wore its words down to single syllables and turned its tones into contours. One kept every noun class, one turned them into final consonants, and one dropped them for classifiers. Word order is subject–object–verb in five of the seven large branches, verb-first in two. One branch is ergative.
+Family 2 began to spread about 4,100 years ago, so its branches have had about as long to drift apart as the Semitic languages since Akkadian, or Persian and Hindi since their common ancestor. They are plainly related. Most basic words are still shared, between half and two-thirds of a hundred-word list in the most distant pairs, and the sounds correspond regularly. But the branches went to very different lands, from the equator to the cold coasts near 52°S, and met very different neighbours. One kept the two tones and built a third; four lost tone; one wore its words down to single syllables and turned its tones into contours. One kept every noun class, one turned them into final consonants, and one dropped them for classifiers. Word order is subject–object–verb in five of the seven large branches, verb-first in two. One branch is ergative.
 
 Branch forms quoted below are those of each branch's own proto-language (Proto-2.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise.
 
@@ -503,7 +503,7 @@ Branch 2.3 is the family's coldest large branch. It sits between the herders of 
 
 **Sound changes** (`2.3.rules`):
 1. The blessed class merged with class 7, and tone was lost, as in all the Southern branches.
-2. **A great consonant shift**, a chain like the one that turned Latin *pater* into English *father*. It ran in four steps, each making room for the next:
+2. **A great consonant shift**, a chain like the one that sets English *father* apart from Latin *pater*, which kept the older sounds. It ran in four steps, each making room for the next:
    - old *h* was lost, and *f* became *h*: \**fùsa-dɛ* (bone) became \**husa-te*;
    - the plain stops *p*, *t*, *k* became fricatives *f*, *θ* (the *th* of *thin*) and *x* (the *ch* of Scottish *loch*): \**tàta-na* (father) became \**θaθa-na*, \**kúbi-dɛ* (house) \**xupi-te*;
    - the voiced stops lost their voice, *b d g j* becoming *p t k c*: \**bíne-na* (child) became \**pine-na*;
@@ -647,7 +647,7 @@ Branch 2.5 lies at the foot of the mountains of [[langfam-022n-1267w|Family 19 (
 
 **New words.**
 - **Rock directions.** 2.5 took the Nukhkhē way of reckoning space by the hard and the soft rock, and the words with it: \**tukár* (toward the hard side, the ridges) from \**tkàr*, and \**pusúl* (toward the soft side, the slopes and rivers) from \**psùl*. 2.5 allows clusters only inside words, so it put a vowel between their first consonants.
-- **Irrigation**: \**tarámpa* (water channel), the old loan, is now the centre of a large vocabulary of sluices and shares of water, and the Nukhkhē mining words \**kirít* (metal) and \**kulúŋ* (tunnel) are everyday words.
+- **Irrigation**: \**tarámp* (water channel), the old loan, is now the centre of a large vocabulary of sluices and shares of water, and the Nukhkhē mining words \**kirít* (metal) and \**kulúŋ* (tunnel) are everyday words.
 - **Sea words**, Proto-Western loans from pre-Family 38: \**tapu-ka* (canoe, in class 3), \**ludu* (sea), \**saki* (reef), \**pagi* (paddle).
 - **Crocodile.** Sound change made "tree" and "crocodile" both \**gán-ka*, so the crocodile was renamed \**búy-bula-ka*, "river-dog".
 
@@ -709,13 +709,13 @@ The result is a language of short words with three tones (high, low and falling)
 | \**Ha wûl ŋgûl.* | three CL.blessed spring | three blessed springs |
 
 **New words.**
-- \**tâl hîn* (stone forest), "stone-forest", and \**gɛ̂n tâl* (a stone pinnacle), "tree of stone".
+- \**tâl hîn* (stone forest), "stone-forest", and \**tâl gɛ̂n* (a stone pinnacle), "stone-tree".
 - Sea words from Proto-Western: \**tap* (canoe), \**lot* (sea), \**hak* (reef), \**pak* (paddle).
 - From Family 8, words for forest fruits and lianas, fitted to the one-syllable shape.
 
 **Speech and use.**
 - **The standing dead.** The pinnacles of the stone forest are believed to be ancestors who stood still too long. They are counted with \**nûk*, the classifier for people: \**ndí nûk gɛ̂n tâl*, "two (persons of) stone trees". One speaks low among them so as not to wake them.
-- With three tones on one syllable, a shout can turn "house" into "ghost". Greetings and requests are said slowly and a little sung.
+- With three tones on one syllable, a shout can turn \**tum* "be quiet" into \**tûm* "head". Greetings and requests are said slowly and a little sung.
 
 **Words.**
 
@@ -749,7 +749,7 @@ The result is a language of short words with three tones (high, low and falling)
 
 *About 1 million speakers today · centred around 9°S 149°W · rainforest on islands and coasts · Proto-2.7 spoken about 2,700 years ago · garden farmers, fishers and sailors*
 
-Branch 2.7 settled on islands close to the old homeland of the island seafarers of Family 38. Many of those seafarers came to speak 2.7, and the language took their sounds, their word order and some of their oldest customs. Of all the branches it looks least like the proto.
+Branch 2.7 settled on islands close to the old homeland of the island seafarers of Family 38. Many of those seafarers came to speak 2.7, and the language took their sounds, their word order and some of their oldest customs. After 2.6, it is the branch that looks least like the proto.
 
 **Sound changes** (`2.7.rules`):
 1. **Tone was lost**, independently of the Southern branches: the seafarers who took up the language had no tones.

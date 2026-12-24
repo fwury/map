@@ -81,7 +81,7 @@ Verbs never change either. Time and aspect are particles placed between subject 
 | \**pah* (end of the clause) | not |
 | \**le* (end of the clause) | question |
 
-**Serial verbs** string actions together with no linking word: \**ru lo* (take go) "take away", \**kah teh* (eat come) "come and eat".
+**Serial verbs** string actions together with no linking word: \**ru lo* (take go) "take away", \**teh kah* (come eat) "come and eat".
 
 ### Pronouns
 
@@ -150,12 +150,12 @@ Subject, verb, object, with time particles before the verb and negation and ques
 | \**yaxi* | mother's sister | |
 | \**wah* | grandparent, grandchild; "I" and "you" between them | |
 | \**deh* | spouse; "I" between spouses | |
-| \**kubu* | head | |
+| \**hexa* | head | |
 | \**silo* | eye | |
 | \**tuhi* | ear | |
 | \**bah* | mouth | |
 | \**kini* | hand; right side | |
-| \**doke* | foot | |
+| \**loli* | foot | |
 | \**rehe* | blood | |
 | \**kuxa* | bone | |
 | \**nohu* | heart | |

@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more by foragers of the
 
 ### Sounds
 
-**Consonants.** Twenty-seven. The family's look is its row of **retroflex** consonants, made with the tip of the tongue curled back and written with a dot below: *ṭ ḍ ṇ ṣ ḷ ṛ*. Each contrasts with a plain dental sound made with the tongue against the teeth.
+**Consonants.** Twenty-four. The family's look is its row of **retroflex** consonants, made with the tip of the tongue curled back and written with a dot below: *ṭ ḍ ṇ ṣ ḷ ṛ*. Each contrasts with a plain dental sound made with the tongue against the teeth.
 
 | | Labial | Dental | Retroflex | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|---|
@@ -84,7 +84,7 @@ Nouns take case suffixes; there is no gender, and a plural \**-gu* is used only 
 | Inland | \**-gor* | away from the river, into the forest |
 | Across | \**-lin* | on the far bank |
 
-**Ergativity.** The case system is *ergative*: the doer of a transitive act takes a special ending, \**-ṛo*, while the one who acts alone and the one acted upon are left bare. So "the man fished" has a bare *man*, but "the man speared a fish" has \**dalu-ṛo*. The same ending marks the instrument: the spear "does" the spearing too.
+**Ergativity.** The case system is *ergative*: the doer of a transitive act takes a special ending, \**-ṛo*, while the one who acts alone and the one acted upon are left bare. So "the man fished" has a bare *man*, but "the man speared a fish" has \**maḷi-ṛo*. The same ending marks the instrument: the spear "does" the spearing too.
 
 **The river frame.** Space is described only by the river: there is no "left" or "right" in the proto, and no compass. A pot has an upstream side and a downstream side, a house an inland wall and a riverward wall, and a person sitting by the fire has an "upstream hand". Away from the water, speakers use the nearest stream, and even in a closed house they know which way it runs.
 
@@ -126,13 +126,13 @@ Pronouns take the same case endings as nouns, including the ergative. There is n
 
 ### Word order
 
-Subject, object, verb, with the ergative doer first: \**Dalu-ṛo kuyo hama-wis* "the man speared a fish". Possessors come before what they own, in the genitive; adjectives follow their noun. Because the cases carry the roles, order can change for emphasis, but the verb stays last.
+Subject, object, verb, with the ergative doer first: \**Maḷi-ṛo kuyo hama-wis* "the man speared a fish". Possessors come before what they own, in the genitive; adjectives follow their noun. Because the cases carry the roles, order can change for emphasis, but the verb stays last.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Dalu-ṛo kuyo hama-wis.* | man-ERG fish spear-PST.NEAR | The man speared a fish (earlier today). |
+| \**Maḷi-ṛo kuyo hama-wis.* | man-ERG fish spear-PST.NEAR | The man speared a fish (earlier today). |
 | \**Ŋeyo ñaro-ṭal hidu-ṭal.* | 1SG river-UPSTREAM go-FUT.NEAR | I shall go upstream tomorrow. |
 | \**Yuye-ṛo cebi-ñe paji goṇa-wiswis.* | mother-ERG child-DAT honey give-PST.FAR | Mother gave the child honey (some days ago). |
 | \**Nuṇa hidu-wisoṇ.* | old.man go-PST.MOUTH | The old man went down to the mouth: he has died. (Said the day after his death.) |
@@ -144,7 +144,7 @@ Subject, object, verb, with the ergative doer first: \**Dalu-ṛo kuyo hama-wis*
 - **Joking across the river.** People of the opposite bank who were of the same generation stood in a **joking relationship**: they were expected to tease each other, mock each other's fishing and make lewd remarks in public, and could not take offence. With in-laws of the parents' generation the rule was the reverse: no jokes, no direct address and, for a man and his wife's mother, no speech at all.
 - **Silence on the water.** In a canoe and at the weirs, speech was kept to a whisper. Fish were thought to hear voices through the water, and a fisher who spoke aloud was blamed for an empty weir.
 - **Mourning.** For a year after a death, the dead person's name was not said; they were called "the one at the mouth", \**koṇ-ba*. Their acts, as above, were told only in the remote tense.
-- **Kinship** is of the *Eskimo* type, the commonest among foragers: one's own parents and siblings are kept apart from all other kin, and all cousins share one term, \**muḍa*.
+- **Kinship** follows the two banks (the *Iroquois* type): the children of a father's brother or a mother's sister share one's bank and are called siblings, \**kiṇo*, while the children of a mother's brother or a father's sister are \**muḍa*, and one marries among the \**muḍa*.
 - **Colours.** Four terms: \**gaṇu* (dark), \**hiṛa* (light), \**jaṛu* (red) and \**wado* (river-coloured: the brown and green of moving water, and so any green, brown or olive).
 
 ### Vocabulary
@@ -154,7 +154,7 @@ The vocabulary is that of lowland river foragers: fish, weirs, canoes, honey, nu
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**ŋuṛi* | person | |
-| \**dalu* | man | |
+| \**maḷi* | man | |
 | \**ñeŋi* | woman | |
 | \**cebi* | child | |
 | \**gadi* | father | |
@@ -183,7 +183,7 @@ The vocabulary is that of lowland river foragers: fish, weirs, canoes, honey, nu
 | \**wado* | river-coloured; green | |
 | \**gaṇu* | dark | |
 | \**hiṛa* | light | |
-| \**kede* | stone | |
+| \**yuma* | stone | |
 | \**juna* | forest | |
 | \**poro* | tree | |
 | \**siba* | leaf | |
@@ -204,7 +204,7 @@ The vocabulary is that of lowland river foragers: fish, weirs, canoes, honey, nu
 | \**caṛa* | fire | |
 | \**mosi* | sun | |
 | \**lewa* | the great moon; a month | |
-| \**jiji* | the small moon | |
+| \**jiyo* | the small moon | |
 | \**tuṛa* | star | |
 | \**guṛu* | night | |
 | \**hapo* | day | |
@@ -219,7 +219,7 @@ The vocabulary is that of lowland river foragers: fish, weirs, canoes, honey, nu
 | \**ŋala-* | eat | |
 | \**buli-* | drink | |
 | \**goṇa-* | give | |
-| \**kapu-* | take | |
+| \**nuwaṛ-* | take | |
 | \**sobe-* | die | |
 | \**hama-* | spear | |
 | \**loṛa-* | paddle | |

@@ -48,7 +48,7 @@ The ancestor of Family 161 was spoken 9,000 years ago or more on the cold high g
 
 ### Sounds
 
-Sixteen consonants: *p, t, k, b, d, g, dh, s, h, m, n, l, r, rr, w, y*, where *dh* is /ð/, *r* a single flap and *rr* a trill, a contrast that distinguishes many words (\**kʉra* "smoke", \**kʉrra* "rock"). Six vowels: *i, e, a, o, u* and *ʉ*, a high central rounded vowel, the commonest in the language. Syllables may end in a nasal, *l* or *rr*. Stress falls on the first syllable.
+Sixteen consonants: *p, t, k, b, d, g, dh, s, h, m, n, l, r, rr, w, y*, where *dh* is /ð/, *r* a single flap and *rr* a trill, a contrast that distinguishes many words (\**kʉra* "smoke", \**kʉrra* "rock"). Six vowels: *i, e, a, o, u* and *ʉ*, a high central rounded vowel, the commonest in the language. Syllables may end in a nasal, *s*, *l* or *rr*. Stress falls on the first syllable.
 
 ### Grammar
 
@@ -98,7 +98,7 @@ The joking pronouns plainly grew out of insults, and are still felt as rough. Pl
 | \**ʉla* | person | |
 | \**dhomʉ* | man | |
 | \**selʉ* | woman | |
-| \**birri* | child | |
+| \**nane* | child | |
 | \**odha* | mother | |
 | \**tʉpo* | father | |
 | \**kaso* | cross-cousin; joking partner | |
@@ -116,7 +116,7 @@ The joking pronouns plainly grew out of insults, and are still felt as rough. Pl
 | \**lela* | sun; day | |
 | \**pʉdha* | night | |
 | \**mʉrri* | the great moon; a month | |
-| \**dʉdʉ* | the small moon | |
+| \**nasi* | the small moon | |
 | \**tamʉ* | fire | |
 | \**bʉlo* | moss forest | |
 | \**gudha* | meat | |

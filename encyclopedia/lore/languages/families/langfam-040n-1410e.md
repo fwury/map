@@ -49,7 +49,7 @@ The ancestor of Family 165 was spoken 9,000 years ago or more in the dry forest 
 
 ### Sounds
 
-Seventeen consonants: *p, t, k, ky, b, d, g, gy, s, h, m, n, ŋ, l, r, w, y*, where *ky* and *gy* are palatalised velars, and five vowels, *a, e, i, o, u*. Syllables are open, except that *ŋ* may end one: \**pakeŋ* "the man (as doer)", \**kyuŋ* "rain". Stress falls on the first syllable.
+Seventeen consonants: *p, t, k, ky, b, d, g, gy, s, h, m, n, ŋ, l, r, w, y*, where *ky* and *gy* are palatalised velars, and five vowels, *a, e, i, o, u*. Syllables are open, except that *ŋ* may end one, and *n* and *s* in the verb endings: \**pakeŋ* "the man (as doer)", \**kyuŋ* "rain". Stress falls on the first syllable.
 
 ### Grammar
 
@@ -65,7 +65,7 @@ Seventeen consonants: *p, t, k, ky, b, d, g, gy, s, h, m, n, ŋ, l, r, w, y*, wh
 | Long ago (two rains back or more) | \**-un* | \**-us* | \**-u* |
 | The coming rains (future) | \**-in* | \**-is* | \**-i* |
 
-A gardener's year begins with the first storm of the rains, when everything is planted, and the tense of any event is set by which rains it fell in. The family is not the only one to measure time by seasons, but no other known language built them into its tenses.
+A gardener's year begins with the first storm of the rains, when everything is planted, and the tense of any event is set by which rains it fell in. The family is not the only one to measure time by seasons, but few other languages built them into their tenses.
 
 **Order.** Verb, subject, object: \**Tuk-o pake-ŋ gyolu-i.* "The man planted the gourds last rains." Prepositions precede nouns; possessors and adjectives follow.
 
@@ -97,18 +97,18 @@ A gardener's year begins with the first storm of the rains, when everything is p
 | \**kyuŋ* | rain; the rains, a year | |
 | \**sore* | the dry season | |
 | \**wedi* | water | |
-| \**guru* | river | |
+| \**gyari* | river | |
 | \**bitu* | sun; day | |
 | \**moya* | night | |
 | \**heŋa* | the great moon; a month | |
-| \**kiki* | the small moon | |
+| \**nude* | the small moon | |
 | \**tamo* | fire | |
 | \**ladu* | stone | |
 | \**gyopi* | tree | |
 | \**sawa* | garden | |
 | \**gyolu* | gourd | |
 | \**pumo* | tuber | |
-| \**doki* | dog | |
+| \**hiba* | dog | |
 | \**kyowa* | bird | |
 | \**rina* | locust | |
 | \**tuk-* | plant | |

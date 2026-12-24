@@ -43,7 +43,7 @@ Family 186 is a relic of the older mosaic, 9,000 years old or more, kept on a co
 
 ### Sounds
 
-Sixteen consonants: *p t k q ɢ*, *m n ŋ*, *s x h*, *l ʟ r*, *w y*. The look comes from two rare sounds written with small capitals: *ʟ*, a **velar lateral**, an *l* made with the back of the tongue against the soft palate, and *ɢ*, a voiced *q* made at the uvula. Four vowels, *a e i u*. Syllables are CV or CVC; stress falls on the first syllable.
+Sixteen consonants: *p t k q ɢ*, *m n ŋ*, *s x h*, *l ʟ r*, *w y*. The look comes from two rare sounds written with small capitals: *ʟ*, a **velar lateral**, an *l* made with the back of the tongue against the soft palate, and *ɢ*, a voiced *q* made at the uvula. Four vowels, *a e i u*. Syllables are CV or CVC, or V at the start of a word; stress falls on the first syllable.
 
 ### Grammar
 
@@ -101,7 +101,7 @@ Speakers on the ice judge every step by these five states, and the tense system 
 | \**raku* | die |
 | \**xumi* | sun |
 | \**Telu* | the great moon; a month |
-| \**Liqi* | the small moon |
+| \**Rami* | the small moon |
 | \**ʟapa* | lamp, fire |
 | \**esi* | one |
 | \**maɢa* | two |

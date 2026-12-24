@@ -41,7 +41,7 @@ Family 177 is an isolate: a single language with no known relatives, spoken by a
 
 ### Sounds
 
-Fifteen consonants: *p, t, k, s, h, m, n, l, r, w, y*, and three **labialised alveolars**, *tʷ, sʷ, nʷ*, said with rounded lips. Four vowels: *a, e, i, o*, and no *u*. The two facts are linked: internal reconstruction shows that an older *u* was lost after *t, s, n*, leaving its rounding on the consonant (*tʷ* from *tu*), and was lost elsewhere too, so that the language now has rounded consonants and no rounded high vowel. Syllables are open; stress falls on the verb root.
+Fourteen consonants: *p, t, k, s, h, m, n, l, r, w, y*, and three **labialised alveolars**, *tʷ, sʷ, nʷ*, said with rounded lips. Four vowels: *a, e, i, o*, and no *u*. The two facts are linked: internal reconstruction shows that an older *u* was lost after *t, s, n*, leaving its rounding on the consonant (*tʷ* from *tu*), and was lost elsewhere too, so that the language now has rounded consonants and no rounded high vowel. Syllables are open; stress falls on the verb root.
 
 ### Grammar
 
@@ -78,7 +78,7 @@ On the light nights, and by day, the ordinary forms return. No other language kn
 | Proto-form | Meaning | Notes |
 |---|---|---|
 | \**hami* | person | |
-| \**kira* | man | |
+| \**mesa* | man | |
 | \**lepa* | woman | |
 | \**sʷilo* | child | |
 | \**nʷeta* | mother | |

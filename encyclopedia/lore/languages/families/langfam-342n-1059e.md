@@ -131,7 +131,7 @@ Listeners outside the named ring keep still and ignore it. The ring words are al
 | \**god* | the leg, the foot | |
 | \**tët* | hand | |
 | \**dog* | ground | |
-| \**gotod* | bedrock | |
+| \**goted* | bedrock | |
 | \**doted* | speaking stone | |
 | \**reg* | mud | |
 | \**gor* | mountain | |
@@ -139,7 +139,7 @@ Listeners outside the named ring keep still and ignore it. The ring words are al
 | \**tor* | water | |
 | \**ror* | rain | |
 | \**rod* | bamboo | |
-| \**rodod* | bamboo forest | |
+| \**roded* | bamboo forest | |
 | \**toret* | a crack, a bang | |
 | \**gob* | thunder | |
 | \**tog* | salt | |

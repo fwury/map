@@ -41,7 +41,7 @@ This language has no known relatives. Its ancestor, here called Pre-158, is reac
 
 ### Sounds
 
-Fifteen consonants: *p, t, k, m, n, s, h, l, r, w, y*, a voiceless lateral fricative written *ɬ* (as in Welsh *ll*), a glottal stop written *ʾ*, and two pharyngeals: voiceless *ħ* and voiced *ʿ* (/ʕ/), shared with Family 147 as a feature of the dry west. There are only three vowels, *a, i, u*, each short or long; long vowels are written with a circumflex: \**ɬâʿ* "sun", \**ʿûni* "game". Syllables are CV, CVC or CV̂C.
+Fifteen consonants: *p, t, k, m, n, s, h, l, r, w, y*, a voiceless lateral fricative written *ɬ* (as in Welsh *ll*), a glottal stop written *ʾ*, and two pharyngeals: voiceless *ħ* and voiced *ʿ* (/ʕ/), shared with Family 147 as a feature of the dry west. There are only three vowels, *a, i, u*, each short or long; long vowels are written with a circumflex: \**ɬâʿ* "sun", \**ʿûni* "game". Syllables are CV, CVC or CV̂C; a glide, not written, is heard where a vowel ending meets a vowel, and roots cited with two final consonants always take an ending.
 
 ### Grammar
 
@@ -94,19 +94,19 @@ A hunter who spotted game said \**ɬi* and pointed with the lips; the others ans
 | \**takiɬ* | fire | |
 | \**ɬâʿ* | sun; day | |
 | \**ħiri* | the great moon; a month | |
-| \**ʿiʿi* | the small moon | |
+| \**Yâlu* | the small moon | |
 | \**muʿur* | night | |
 | \**rîw* | go | |
 | \**ʿuɬi* | come | |
 | \**ħilu* | see | |
 | \**patiʾ* | eat | |
 | \**raʿi* | die | |
-| \**ʾunu* | one | |
+| \**ʾimu* | one | |
 | \**sâwi* | two | |
 
 Directions were taken from the sun: \**ɬâʿ-mi* (sunrise side) and \**ɬâʿ-ɬu* (sunset side).
 
-**Loans.** From the herders of [[langfam-406s-1216e|Family 4]] came \**qurt* "cattle", borrowed as *ʿurt*, with the uvular *q* heard as the pharyngeal *ʿ*, and \**ilhq* "hoofprint, track" as *iɬʿ*, used only of the tracks of cattle. From [[langfam-366s-1352e|Family 12]] came \**ṣə̂p* "bean", borrowed as *sîp*.
+**Loans.** From the herders of [[langfam-406s-1216e|Family 4]] came \**qurt* "cattle", borrowed as *ʿurt*, with the uvular *q* heard as the pharyngeal *ʿ*, and \**ilhq* "hoofprint, track" as *ʾiɬʿ*, used only of the tracks of cattle. From [[langfam-366s-1352e|Family 12]] came \**ṣə̂p* "bean", borrowed as *sîp*.
 
 ### Today
 

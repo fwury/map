@@ -52,7 +52,7 @@ The [[berepkhe]] cannot speak. Their throats make only low growls and hisses. Th
 
 ### Signs
 
-**Touching, not pointing.** Yappakhkhē and human sign languages draw in the air in front of the body. Berepkhē signs never leave the body. Every sign is a **touch**: a hand of a given shape meets a given **site** on the signer's own body in a given way. Scholars write a sign as one syllable:
+**Touching, not pointing.** Yappakhkhē and human sign languages make many of their signs in the air in front of the body. Berepkhē signs never leave the body. Every sign is a **touch**: a hand of a given shape meets a given **site** on the signer's own body in a given way. Scholars write a sign as one syllable:
 - the opening **cluster** is the site;
 - the **vowel** is the kind of touch;
 - the **final** is the handshape.
@@ -101,7 +101,7 @@ A noun's own sign may be made anywhere (\**krâm*, human, is made at the belly),
 
 A verb is a **stroke** that starts at one site and ends at another. The start, touch and hand are the verb's own root; the end is the class of the thing it acts on. Scholars write the root, a hyphen and the end site: \**skoth-st* (forearm, grip, flat hand, ending at the thigh) "carry an animal", \**skoth-gr* "carry a body", \**skoth-tr* "carry a tool". The verb thus carries its object inside it, as **incorporated** class, and the handshape shows how it is handled: a claw grips, a flat hand supports, a pinch takes something small. This packing of several meanings into one stroke is why the language is called **polysynthetic**.
 
-Intransitive verbs stay at one site: \**kruth* (lie down, rest), a claw dragged across the belly.
+Intransitive verbs stay at one site: \**kruth* (lie down, rest), a flat hand dragged, claws out, across the belly.
 
 **Moving over the land.** Verbs of motion end at the site of the land they reach, for the Berepkhē see their plateau as a **body lying on its back**: the high plateau, where the dead are laid out, is its brow; the middle valleys its belly; the low country its thighs; the side valleys its arms. \**sken-br* (forearm, stroke, fingertip, ending at the brow) is "go up onto the high plateau"; \**sken-st*, "go down to the low country". Places are named the same way: a valley is "the left forearm of the land".
 
@@ -133,7 +133,7 @@ The scent comes first, then the doer with its growl, then the object if it is si
 
 ### Speech and use
 
-**The two eatings.** The language has two verbs of eating. \**zhal-zh*, "eat", ends at the jaw, as food does. \**zhal-gr*, "eat the dead", ends at the chest, and is the sacred act that frees a person from the body; Berepkhē sign it only with ⟨grief⟩. Their own dead are never eaten. For them there is a third verb, \**brêth-gr*, both hands stroking up from the chest to the brow: "give to the wind", to lay out for the birds and the sky.
+**The two eatings.** The language has two verbs of eating. \**zhal-zh*, "eat", ends at the jaw, as food does. \**zhal-gr*, "eat the dead", ends at the chest, and is the sacred act that frees a person from the body; Berepkhē sign it only with ⟨grief⟩. Their own dead are never eaten. For them there is a third verb, \**brêth-gr*, both hands stroking down from the brow to the chest: "give to the wind", to lay out for the birds and the sky.
 
 **Mourning.** While a mourner keeps a cloth that still holds the scent of the dead, the dead person is signed at the chest, \**grin*, with their name, and the mourner signs in grief. When the scent has gone, the cloth goes into the lineage jar, and the dead are named only as "the given", \**brêth*. Mourning lasts as long as the scent, longer in the cold and shorter in the warm valleys.
 
@@ -158,7 +158,7 @@ The vocabulary is that of carrion-eaters of a cold, high, wooded plateau: the de
 | \**spen* | brother, male cousin on the father's side | |
 | \**spex* | sister, female cousin on the father's side | |
 | \**spim* | child | |
-| \**spûl* | mate | Both claws gripping the shoulders |
+| \**spûl* | mate | Both claws drawn down the shoulders |
 | \**drath* | I; throat | |
 | \**zhath* | jaw, mouth | |
 | \**brath* | head | |

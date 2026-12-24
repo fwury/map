@@ -75,7 +75,7 @@ The ancestor of the family is known by reconstruction. The family is young, abou
 
 **Vowels.** Five full vowels, *a e i o u*, and a short, weak **schwa**, *ə* (the *a* of "about"). The schwa is never stressed. It appears only to break up a cluster that an ending would otherwise make too heavy: \**kels-* (see) plus \**-þ* (I) gives \**kelsəþ* (I see).
 
-**Syllables.** No word begins with two consonants, but many end in two. The typical root is **CVCC**, and the allowed final pairs are:
+**Syllables.** No word begins with two consonants, but many end in two. The typical root is **CVCC**, and the usual final pairs are:
 - a sonorant and then an obstruent: \**korþ* (oak), \**dalk* (hand), \**vimp* (heart), \**jelś* (woman);
 - a fricative and then a stop: \**gaśt* (bone), \**movk* (cloud), \**hoźg* (winter);
 - a stop and then *s*: \**kops* (head), \**taks* (stone).
@@ -165,7 +165,7 @@ The family counts in tens. Numbers from 11 to 19 are "ten with one" (\**þoms oj
 | 1 \**ojk* | 2 \**saþ* | 3 \**kelf* | 4 \**orź* | 5 \**gisk* |
 | 6 \**vorþ* | 7 \**rapt* | 8 \**zelk* | 9 \**naŋk* | 10 \**þoms* |
 
-A hundred is \**dzalt*.
+A hundred is \**dźalt*.
 
 ### Word order
 
@@ -318,7 +318,7 @@ The vocabulary is that of herders and grain farmers on the edge of the steppe, w
 
 ## The branches
 
-Family 15 is young. Its expansion began about 3,100 years ago, and its branches differ about as much as the old Germanic languages did from each other: Gothic, Old Norse and Old English, each about two thousand years from their common ancestor. They are plainly related. Most basic words are shared, roughly two-thirds to four-fifths of a hundred-word list in the most distant pairs, and the sound correspondences are easy to see. Nearly all its speakers are humans, who change their languages at an ordinary pace. The grammar of the proto (endings for size, case, tense and person; verb-final order) survives in every branch, but each branch wore down or rebuilt the ends of its words in its own way, and each met different neighbours.
+Family 15 is young. Its expansion began about 3,100 years ago, and its branches differ about as much as the old Germanic languages did from each other: Gothic, Old Norse and Old English, each between about eight hundred and seventeen hundred years from their common ancestor. They are plainly related. Most basic words are shared, roughly two-thirds to four-fifths of a hundred-word list in the most distant pairs, and the sound correspondences are easy to see. Nearly all its speakers are humans, who change their languages at an ordinary pace. The grammar of the proto (endings for size, case, tense and person; verb-final order) survives in every branch, but each branch wore down or rebuilt the ends of its words in its own way, and each met different neighbours.
 
 The family's roots end in two consonants (\**tolp*, \**korþ*, \**gaśt*), and that is where the branches part most clearly. The eastern branch kept the clusters and devoiced them; the desert branch broke them up with an echo of the vowel; the western branch dropped the last consonant and lengthened the vowel instead.
 
@@ -536,13 +536,13 @@ Branch 15.3 went west to a coast of wet winters and dry summers, and borders Fam
 | Proto-15.3 | Gloss | Translation |
 |---|---|---|
 | \**At mibsa kelsūl.* | 1SG sheep-ACC see-PST.1SG | I saw the sheep. |
-| \**At lemir gavūl.* | 1SG one.olive eat-PST.1SG | I ate one olive. |
+| \**At lemira gavūl.* | 1SG one.olive-ACC eat-PST.1SG | I ate one olive. |
 | \**Tōl mibsa kelsul.* | man sheep-ACC see-PST | The man saw the sheep. |
 
 **New words.**
 - **From Family 24**, through the dialects of branch 24.1, which had dropped the vowel of an unstressed first syllable: \**mir* (olives) from *jmir*, with \**lemir* (one olive) from *jlemir*; \**nax* (figs) from *tnax*, with \**lunax* (one fig) from *tlunax*. 15.3 allows no word to begin with two consonants, so the first one was dropped. With the infix hidden, "olives" and "one olive" became two unrelated-looking words, learned separately.
 - \**dēl pēl* (the sea, "water steppe"), from \**ðelv* (water) and \**pelf* (steppe), since the family had no word for the sea.
-- \**ēz kwiv* (spruce, "snow tree"), in the taiga of 15.3.1.
+- \**kwiv ēz* (spruce, "snow tree"), in the taiga of 15.3.1.
 
 **Speech and use.**
 - **Two courtesies at one table.** 15.3 hosts shrink what they offer twice over, with the inverse singular of Family 24 and the family's own "farther" ending: \**lemirār* ("one tiny olive"), from \**lemir* and \**-ark*.

@@ -54,7 +54,7 @@ The ancestor of the family was spoken 9,000 years ago or more, like every surviv
 
 The Hanëkhē are 2.5 to 3.5 metres tall, and their throats are built to scale: their voices are deep and their speech slow, about half the pace of human speech.
 
-**Consonants.** Nineteen, all made in the ordinary places. *ny* is /ɲ/ and *ŋ* is the *ng* of *sing*.
+**Consonants.** Eighteen, all made in the ordinary places. *ny* is /ɲ/ and *ŋ* is the *ng* of *sing*.
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ The Hanëkhē are 2.5 to 3.5 metres tall, and their throats are built to scale: 
 
 **Vowels.** Five qualities, *a e i o u*, each either plain or **rumbled**. A rumbled vowel is spoken with a second, lower tone beneath the voice, at half its pitch, like the deep drone of throat-singing. A giant's larynx has large folds above the vocal cords, and these vibrate along with them. Rumbled vowels are written with a circumflex below: *a̭ ḙ i̭ o̭ ṷ*. The contrast keeps words apart: \**gola* (fern) and \**go̭la* (tree); \**samo* (take) and \**sa̭mo* (carry on the back).
 
-**Syllables and stress.** CV or CVC, where the final consonant can only be a nasal, *l* or *r*. Most roots have two syllables. Stress falls on the first.
+**Syllables and stress.** CV or CVC, where the final consonant can only be a nasal, *l* or *r*; a word may also begin with a vowel. Most roots have two syllables. Stress falls on the first.
 
 ### The rumble register
 
@@ -77,7 +77,7 @@ The register has a small, fixed stock of phrases: calls to gather, warnings of f
 
 ### Nouns
 
-Nouns end in a vowel. The endings fuse case with number, and the plural also changes the stem: the final vowel becomes *-i*, and a back vowel in the first syllable moves to the front (*o* to *e*, *u* to *i*). So \**go̭la* (tree) has the plural \**gḙli*, and \**kṷru* (house) has \**ki̭ri*.
+Nearly all nouns end in a vowel. The endings fuse case with number, and the plural also changes the stem: the final vowel becomes *-i*, and a back vowel in the first syllable moves to the front (*o* to *e*, *u* to *i*). So \**go̭la* (tree) has the plural \**gḙli*, and \**kṷru* (house) has \**ki̭ri*.
 
 | Case | Singular | Plural | Meaning |
 |---|---|---|---|
@@ -143,7 +143,7 @@ Subject, object, verb; the possessor before the noun; adjectives after it. After
 | \**Naŋa̭n go̭la tabu.* | 1SG.ERG tree fell.CPL(3SG.OPEN) | I felled the tree. |
 | \**Wa̭nu-ra̭n kḙli samo-ri̭ŋ.* | flood-ERG village.PL take.CPL-3PL.SETTLED | The flood took the villages. (As the council has fixed it.) |
 | \**Ti̭n ŋuba sala-yo?* | 2SG.ERG giant.beast see.CPL-3SG.PUT | Did you see the great beast? |
-| \**Pipi-ra̭n gḙli tebu-ri.* | small.one-ERG tree.PL fell.ONG-3PL.OPEN | The small people are felling the trees. |
+| \**Pipi-ri̭n gḙli tebu-ri.* | small.one-ERG.PL tree.PL fell.ONG-3PL.OPEN | The small people are felling the trees. |
 
 ### Speech and use
 
@@ -177,7 +177,7 @@ The giant forms of plants and animals have their own roots, not size words.
 | \**wḙni* | blood | |
 | \**hṷma* | breath; life | |
 | \**yo̭ri* | ghost | |
-| \**nṷla* | die | |
+| \**nṷla* | die | Irregular: the ongoing stem has *i* in the first syllable |
 | \**kṷru* | house | |
 | \**ko̭lo* | village, household | |
 | \**go̭la* | tree | |
@@ -192,7 +192,7 @@ The giant forms of plants and animals have their own roots, not size words.
 | \**pa̭la* | stone | |
 | \**hoja* | fire | |
 | \**leru* | the great moon; a month | |
-| \**tili* | the small moon | |
+| \**ki̭ma* | the small moon | |
 | \**ŋuba* | giant beast (any of the giant game) | |
 | \**ŋube* | ordinary beast, game | |
 | \**hṷla* | dark, black | |

@@ -84,7 +84,7 @@ Family 185 is spoken by two small foraging peoples on the high ice of south Bēs
 | \**namar* | mother | |
 | \**ʒar* | father | |
 | \**ǧaz* | storm, blizzard | |
-| \**pas* | snow | |
+| \**mer* | snow | |
 | \**muǧ* | ice | |
 | \**ʒuzer* | wind | |
 | \**rus* | rock | |

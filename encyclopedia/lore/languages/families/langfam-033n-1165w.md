@@ -69,7 +69,7 @@ The ancestor of the family is known only by reconstruction, and thinly. The fami
 | Liquid | | \**l*, \**r* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Five: *i e a o u*, and the two-vowel glides *ia* and *ua*.
+**Vowels.** Five: *i e a o u*, and the two-vowel glides *ai*, *au*, *oi*, *ia* and *ua*.
 
 **Tone.** Five level tones, marked with accents. Five-level systems are very rare, but they are attested on Earth.
 
@@ -81,7 +81,7 @@ The ancestor of the family is known only by reconstruction, and thinly. The fami
 | Low | grave: *à* | \**bùm* (round thing; fruit) |
 | Extra-low | double grave: *ȁ*, *ȍ* | \**thȁ* (stone) |
 
-**Syllables.** Every root is one syllable: (C)V(C), where the final consonant may only be *m*, *n*, *ng* or *ʔ*. Longer words are compounds of roots, each keeping its tone.
+**Syllables.** Every root is one syllable: (C)V(C), where the final consonant may only be *m*, *n*, *ng* or *ʔ* (\**lat*, rope, is the one exception). Longer words are compounds of roots, each keeping its tone.
 
 ### Nouns and classifiers
 
@@ -284,7 +284,7 @@ The family has lent more than it has borrowed. Its shape classifiers passed to b
 Branch forms quoted below are those of each branch's own proto-language (Proto-36.1 and so on), which is also reconstructed. They were derived from the family proto by the ordered sound changes given for each branch, and are regular unless said otherwise. The branch protos are much younger than the family: about 3,000 to 3,500 years old.
 
 **Subgrouping.** Three groups can be told apart:
-- **Eastern** (36.1, 36.3, 36.4) stayed in the wettest lowland forest, near the Hanëinkhē. All three turned the aspirated stops into fricatives (\**pháng* > *fáng*) and keep the five tones.
+- **Eastern** (36.1, 36.3, 36.4) stayed in the wettest lowland forest, near the Hanëinkhē. All three turned the aspirated stops into fricatives (\**pháng* > *fáng*), and all but 36.4 keep the five tones.
 - **Southern** (36.2) went south into rainforest. It merged the extra-low tone with the low, and its stops went through a chain shift.
 - **Northern** (36.5, 36.6, 36.7, 36.8, 36.9) went north into humid forest and then into desert, steppe and scrub. All of them cut the classifiers from six to three: long, round, and all others.
 
@@ -486,7 +486,7 @@ The family has lent more than it has borrowed: its shape classifiers, its omen p
 | Borrower (family, branch) | What was taken | Source form here | Borrowed form there | When / note |
 |---|---|---|---|---|
 | [[langfam-022n-1267w|Family 19]], 19.3 | the six shape classifiers | \**dőn*, \**lat*, \**pha̋*, \**bùm*, \**sȍ*, \**khùng* | \**dún*, \**lāʔ*, \**pʰá*, \**bùm*, \**sȕ*, \**kʰùŋ* | About 3,900–3,500 years ago, from pre-36.1 speakers, before 36.1 turned its aspirates into fricatives and its voiced stops into implosives; *o* heard as *u*, extra-high as high |
-| [[langfam-022n-1267w|Family 19]], 19.3 | plant, tuber, gourd, dugout boat | \**pȍng*, \**khȍ*, \**bàu*, \**mȁng* | \**pȕŋ*, \**kʰȕ*, \**bàw*, \**mȁŋ* | At the same time |
+| [[langfam-022n-1267w|Family 19]], 19.3 | plant, tuber, gourd, dugout boat | \**pȍng*, \**khȍ*, \**bàu*, \**mȁng* | \**pȕŋ*, \**kʰȕ*, \**bàu*, \**mȁŋ* | At the same time |
 | [[langfam-022n-1267w|Family 19]], 19.6 | the omen particle | 36.1 \**lőm* | the same | Used for omens |
 | [[langfam-084n-0920w|Family 8]], 8.2 | the round classifier | \**bùm* | not cited | With a plain *b*, so before 36.1's implosives |
 | [[langfam-009s-1129w|Family 2]], 2.1 | the omen particle | 36.1 \**lőm* | *lóm* | Extra-high heard as high; 36.2's later *lőng* also reached Family 2 speech |

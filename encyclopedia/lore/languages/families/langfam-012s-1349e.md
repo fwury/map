@@ -48,7 +48,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the ridges arou
 
 ### Sounds
 
-**Consonants.** Nineteen. Four are written with a dot above, as in Maltese: *ċ* (/tʃ/), *ġ* (/dʒ/), *ṡ* (/ʃ/) and *ż* (/ʒ/).
+**Consonants.** Twenty. Four are written with a dot above, as in Maltese: *ċ* (/tʃ/), *ġ* (/dʒ/), *ṡ* (/ʃ/) and *ż* (/ʒ/).
 
 | | Labial | Alveolar | Postalveolar | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -61,7 +61,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the ridges arou
 
 **Vowels.** Five: *a, e, i, o, u*.
 
-**Syllables.** Almost every root is a single closed syllable, CVC, and the codas are *p, t, k, m, n, ŋ, l*: \**kum* "taro", \**ċop* "eat", \**bil* "axe". There is no tone. The hushing sounds *ṡ* and *ż* are rare in ordinary words but very common in the avoidance register (below).
+**Syllables.** Almost every root is a single closed syllable, CVC, and the codas are *p, t, k, b, s, m, n, ŋ, l*: \**kum* "taro", \**ċop* "eat", \**bil* "axe". There is no tone. The hushing sounds *ṡ* and *ż* are rare in ordinary words but very common in the avoidance register (below).
 
 ### Grammar
 
@@ -69,7 +69,7 @@ The language is **isolating**: words never change form.
 
 **Order.** Subject, verb, object. Prepositions come before the noun, and adjectives and possessors after it: \**mal ġan* "my house".
 
-**Serial verbs.** Actions are built by stringing verbs together, all sharing one subject: \**tak bil kot ul* (take axe go up) "carry the axe uphill"; \**hon kum ċop* (cook taro eat) "cook taro and eat it".
+**Serial verbs.** Actions are built by stringing verbs together, all sharing one subject: \**muk bil kot ul* (take axe go up) "carry the axe uphill"; \**hon kum ċop* (cook taro eat) "cook taro and eat it".
 
 **Particles.** \**ten* before the verb marks a finished act; \**ra* a future or intended one; \**mun* "not". \**ṡe* after a noun makes a plural; \**pil* a pair.
 
@@ -100,14 +100,14 @@ The family's signature is \**żum ṡal* ("bent speech"), an **avoidance registe
 | \**kum* | \**żol* | taro; (avoidance: any garden food) |
 | \**mal* | \**ṡip* | house; (avoidance: any shelter) |
 | \**faŋ* | \**żet* | fire |
-| \**tak* | \**ṡom* | take; (avoidance: also hold, carry, give) |
+| \**muk* | \**ṡom* | take; (avoidance: also hold, carry, give) |
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**Ġan ten hon kum ċop.* | 1SG DONE cook taro eat | I cooked taro and ate it. |
-| \**Ok ra tak bil kot ul.* | 3SG WILL take axe go up | She will carry the axe uphill. |
+| \**Ok ra muk bil kot ul.* | 3SG WILL take axe go up | She will carry the axe uphill. |
 | \**Ok ṡe ten ṡom żol żam.* | 3PL DONE take.AV food.AV eat.AV | I (or you, or he) took the food and ate. (in an in-law's hearing) |
 | \**Tel mun wis ġan pil?* | 2SG NOT see 1SG DU | Didn't you see the two of us? |
 
@@ -129,7 +129,7 @@ The family's signature is \**żum ṡal* ("bent speech"), an **avoidance registe
 | \**yim* | mother | |
 | \**dek* | spouse | |
 | \**ṡal* | in-law to be avoided | an avoidance word used of them |
-| \**kop* | head | |
+| \**wam* | head | |
 | \**ret* | eye | |
 | \**ham* | hand | |
 | \**tuŋ* | foot | |
@@ -147,13 +147,13 @@ The family's signature is \**żum ṡal* ("bent speech"), an **avoidance registe
 | \**gal* | garden | |
 | \**bil* | stone axe | |
 | \**hok* | pig | |
-| \**sun* | sun; day | |
+| \**lup* | sun; day | |
 | \**rul* | the great moon; a month | |
 | \**ċik* | the small moon | |
 | \**bet* | star | |
 | \**dum* | night; dark | |
 | \**kot* | go | |
-| \**tak* | take | |
+| \**muk* | take | |
 | \**wis* | see | |
 | \**ċop* | eat | |
 | \**hon* | cook | |

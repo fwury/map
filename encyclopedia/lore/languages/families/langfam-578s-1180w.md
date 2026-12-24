@@ -54,7 +54,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold coasts
 
 ### Sounds
 
-**Consonants.** Eighteen, with a lateral series: *ɬ* is a voiceless *l* blown with a hiss, as in Welsh *ll*, and *tɬ* is a *t* released into it. *q* is a *k* made at the uvula, and *ʔ* a glottal stop.
+**Consonants.** Seventeen, with a lateral series: *ɬ* is a voiceless *l* blown with a hiss, as in Welsh *ll*, and *tɬ* is a *t* released into it. *q* is a *k* made at the uvula, and *ʔ* a glottal stop.
 
 | | Labial | Alveolar | Lateral | Velar | Uvular | Glottal |
 |---|---|---|---|---|---|---|
@@ -66,13 +66,13 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold coasts
 
 **Vowels.** Five: *a e i o u*.
 
-**Syllables.** CV(C), with clusters of *s*, *ɬ* or *k* before another consonant at the start of a syllable (\**skoni*, \**kɬu-*). Stress falls on the root.
+**Syllables.** (C)V(C), with clusters of *s*, *ɬ* or *k* before another consonant at the start of a syllable (\**skoni*, \**kɬu-*). Stress falls on the root.
 
 The Gawikhē speak through thick facial hair with the mouth little opened against the cold, and scholars connect the laterals, made with the teeth almost closed, with this habit.
 
 ### Nouns
 
-Nouns take prefixes for number and possession: \**i-* (plural): \**i-niɬgo* (snow-deer, plural); \**na-* (my), \**tu-* (your), \**a-* (his, her). There are no case endings. The agent of a transitive verb is introduced by the particle \**ɬa*; other roles use prepositions: \**ti* (to), \**ko* (from), \**se* (at, in).
+Nouns take prefixes for number and possession: \**i-* (plural): \**i-niɬko* (snow-deer, plural); \**na-* (my), \**tu-* (your), \**a-* (his, her). There are no case endings. The agent of a transitive verb is introduced by the particle \**ɬa*; other roles use prepositions: \**ti* (to), \**ko* (from), \**se* (at, in).
 
 ### Verbs
 
@@ -116,13 +116,13 @@ Verb, agent, object: \**ɬa* marks the agent, so the order may change for emphas
 | Proto-form | Gloss | Translation |
 |---|---|---|
 | \**So-na-ɬup.* | DONE-1ABS-sleep | I slept. |
-| \**So-a-kima ɬa ʔitsu niɬgo.* | DONE-3ERG-milk AGT woman snow.deer | The woman milked the snow-deer. |
-| \**Qo-tasu i-niɬgo ti sapa.* | DEEP.DEAD-go PL-snow.deer to coast | The herds are to go to the coast (the deep dead counsel it). |
+| \**So-a-kima ɬa ʔitsu niɬko.* | DONE-3ERG-milk AGT woman snow.deer | The woman milked the snow-deer. |
+| \**Qo-tasu i-niɬko ti sapa.* | DEEP.DEAD-go PL-snow.deer to coast | The herds are to go to the coast (the deep dead counsel it). |
 | \**Kɬu-ʔe-tu-kaɬo ti uskaɬ.* | NEAR.DEAD-NEG-2ABS-walk to sea.ice | You are not to go onto the sea ice (says one of the near dead). |
 
 ### Speech and use
 
-- **Visiting the ice.** A family goes to the ice tomb with a formula, \**Tɬa-tu-skoni?* "Do you hear (us)?", and waits in silence. Whatever comes to mind is taken as counsel and reported afterwards in the counsel evidential.
+- **Visiting the ice.** A family goes to the ice tomb with a formula, \**Ɬi-skoni?* "Do you hear?", and waits in silence. Whatever comes to mind is taken as counsel and reported afterwards in the counsel evidential.
 - **Ranking advice.** In a dispute, the deeper counsel wins. Elders' quarrels are therefore about depth: "my dead are older than yours".
 - **Speaking to strangers.** With traders from outside, the Gawikhē use only the plain and "heard from the living" forms. Counsel of the dead is not shared with those who have no dead in the ice.
 - **The long night.** In midwinter, when the sky lights are strongest, all talk of the coming year is in the deep-dead form, and plans are not made aloud until the lights fade.
@@ -141,14 +141,14 @@ Verb, agent, object: \**ɬa* marks the agent, so the order may change for emphas
 | \**siku* | sibling | |
 | \**tɬemi* | the dead in the ice | |
 | \**maskaɬ* | ice tomb | |
-| \**qopi* | head | |
+| \**maso* | head | |
 | \**seni* | eye | |
 | \**hapo* | hand | |
 | \**ɬaŋi* | body hair, coat | |
-| \**qosa* | bone | |
+| \**hakɬa* | bone | |
 | \**neyu* | blood | |
-| \**hasu* | breath | |
-| \**niɬgo* | snow-deer | Source of Family 29's \**nirgo* |
+| \**sato* | breath | |
+| \**niɬko* | snow-deer | Source of Family 29's \**nirgo* |
 | \**qaɬpu* | seal | Source of Family 29's \**kalbu* |
 | \**uskaɬ* | sea ice | Source of Family 29's \**uskar* |
 | \**sipa* | glacier | |
@@ -176,7 +176,7 @@ Verb, agent, object: \**ɬa* marks the agent, so the order may change for emphas
 | \**ɬoki* | say | |
 | \**ʔamu* | eat | |
 | \**teni* | give | |
-| \**mokɬ* | herd | |
+| \**mokoɬ* | herd | |
 | \**ɬiko* | hunt (at the ice edge) | |
 | \**tsaya* | die | |
 | \**ʔoni* | one | |

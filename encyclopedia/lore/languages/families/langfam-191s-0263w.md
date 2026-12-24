@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the warm, fores
 
 ### Sounds
 
-**Consonants.** Sixteen. *c* is /ts/, and *ʼ* is the glottal stop.
+**Consonants.** Seventeen. *c* is /ts/, and *ʼ* is the glottal stop.
 
 | | Labial | Alveolar | Velar | Glottal |
 |---|---|---|---|---|
@@ -149,7 +149,7 @@ The vocabulary is that of gardeners in warm, wet forest. It has words for planti
 | \**kə-yini* | mother | Kinship descriptive (Sudanese type): "mother's sister" is "mother's sibling" |
 | \**ka-mòyà* | father | |
 | \**kə-sule* | sibling | |
-| \**ka-ràwà* | spouse | |
+| \**ka-bəwo* | spouse | |
 | \**ka-tòbà* | head | |
 | \**kə-nili* | eye | |
 | \**ka-sùwà* | ear | Source of \**-sùwà-* (hear) |
@@ -205,5 +205,5 @@ The vocabulary is that of gardeners in warm, wet forest. It has words for planti
 ### In the daughters
 
 - **Branch 82.1** (about 400,000 speakers, around 19°S 26°W, in mixed forest and scrub at about 1,350 m, farmers) kept the three classes and harmony intact, and added the herders' terraces to its gardens.
-- **Branch 82.2** (about 290,000, in lowland rainforest around 20°S 26°W, at about 800 m, farmers) lost the hollow *ò* and *ù*, which merged with the full vowels, so harmony survives only between *e* and *è*, *ə* and *a*.
+- **Branch 82.2** (about 290,000, in lowland rainforest around 20°S 26°W, at about 800 m, farmers) lost the hollow *ì*, *ò* and *ù*, which merged with the full vowels, so harmony survives only between *e* and *è*, *ə* and *a*.
 - **Branch 82.3** (about 170,000, in cooler cloud forest around 18°S 26°W, at about 1,800 m, half farmers, half foragers) lost the even class: everything is now hot or cold, and healthy people are "warm", a softened form of the hot class.

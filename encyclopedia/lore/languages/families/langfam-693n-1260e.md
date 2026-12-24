@@ -97,7 +97,7 @@ Sixteen consonants: *p t k q*, the **labialised** *kw qw xw*, said with rounded 
 | \**tuxa* | eat up |
 | \**likwa* | die |
 | \**Qasu* | the great moon; a month |
-| \**Wiwi* | the small moon |
+| \**Kuta* | the small moon |
 | \**tiɬa* | the sun's return after the long night |
 | \**ata* | one |
 | \**mukwa* | two |

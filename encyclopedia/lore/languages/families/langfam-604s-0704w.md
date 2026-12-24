@@ -357,7 +357,7 @@ The herders who became 29.1 crossed the sea to Selidō with their flocks and too
 
 **Grammar.**
 - **An article.** The pronoun \**ale* (he, she, it), shortened to *al*, came to stand before a noun as a definite article: *al turu* "the sheep". The article grew among the herders themselves; the Family 27 farmers had none. This is how the Romance articles grew from Latin *ille*.
-- **Fields counted like flocks.** The herd collective now also counts standing crops: *nama-shir* is "a field of grain", and *yoz nama-shir* "three fields". The herders' habit of counting units, not heads, passed to the grain.
+- **Fields counted like flocks.** The herd collective now also counts standing crops: *nama-sher* is "a field of grain", and *yoz nama-sher* "three fields". The herders' habit of counting units, not heads, passed to the grain.
 - **The verb begins to move.** Proto-29.1 is still subject–object–verb, but in stories a verb of motion can come first: *Dem-pe ale* "He came". Family 27 and [[langfam-390s-1450w|Family 5]] both put the verb first, and the later western languages of 29.1 went further. They also took the shown-or-real particles of Family 5 (\**onath* "seen in truth", \**fenu* "shown").
 
 | 29.1 | Gloss | Translation |
@@ -367,7 +367,7 @@ The herders who became 29.1 crossed the sea to Selidō with their flocks and too
 
 **New words.**
 - From Family 27: *tsirpa* (grain), from \**ciṛpa*, and *tana* (field), from \**ṭaaṉa*. *Tsirpa* keeps its *ts*, so it was borrowed after rule 4, when the Family 27 farmers had already begun to shift.
-- *Nolo-shir*, "a herd of lakes", for the sea the herders crossed.
+- *Nolo-sher*, "a herd of lakes", for the sea the herders crossed.
 - Words went the other way as well. About 1,800 years ago, as Proto-29.1 took shape, Branch 27.2 of Family 27 borrowed its herding words: *sheko* (cow), *turu* (sheep), *pishi* (cheese), *loko* (felt), *yuku* (wool), *woso* (milk) and the herd suffix *-shir*, and with them its first *s* and *sh*. *Yuku* comes from \**yuxu* before rule 2 made it *yuhu*, with *x* heard as *k*; *woso* is \**ozo* fitted to Family 27, which has no *z* and begins no word with a vowel. Branch 2.9 of [[langfam-009s-1129w|Family 2]] took up herding and the herd collective from 29.1 speakers.
 
 **Speech and use.**

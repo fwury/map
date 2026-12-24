@@ -48,7 +48,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold, open 
 
 ### Sounds
 
-**Consonants.** Seventeen. The spelling is digraph-heavy: *tz* is /ts/, *tx* /tʃ/, *ll* the voiceless lateral fricative /ɬ/ (as in Welsh), and *ng* /ŋ/.
+**Consonants.** Fifteen. The spelling is digraph-heavy: *tz* is /ts/, *tx* /tʃ/, *ll* the voiceless lateral fricative /ɬ/ (as in Welsh), and *ng* /ŋ/.
 
 | | Labial | Alveolar | Postalveolar | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -59,7 +59,7 @@ The ancestor of the family was spoken 9,000 years ago or more on the cold, open 
 | Liquid | | \**l*, \**r* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Four: *i, e, a, u*. There is no *o*. **Syllables:** (C)V(C), with codas *n, l, r, s, tx*; stress on the first syllable.
+**Vowels.** Four: *i, e, a, u*. There is no *o*. **Syllables:** (C)V(C), with codas *n, l, r, s, tx, p, k*; stress on the first syllable.
 
 ### Grammar
 

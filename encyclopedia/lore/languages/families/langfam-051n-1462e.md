@@ -121,7 +121,7 @@ Verb, subject, object, then other phrases: \**gơ-gơsi hagơ ʔi bơsư* "PST-h
 
 ### Vocabulary
 
-The vocabulary is that of hill foragers who burned the undergrowth in the dry season. Its words for fire and burning are shared with its northern neighbours, 103 and 121.
+The vocabulary is that of hill foragers who burned the undergrowth in the dry season. Its word for burning off undergrowth, \**haʔo*, is shared with its southwestern neighbour, Family 103.
 
 **Colours.** Three terms: \**gưmơ* (dark; also "night"), \**pưsư* (grey-pale; also "smoke") and \**dưŋa* (red; also "blood").
 
@@ -146,7 +146,7 @@ The vocabulary is that of hill foragers who burned the undergrowth in the dry se
 | \**lơŋ* | voice | |
 | \**gưsư* | hand | |
 | \**daŋo* | foot | |
-| \**kơti* | bone | |
+| \**yabư* | bone | |
 | \**dưŋa* | blood; red | |
 | \**ŋưpo* | heart | |
 | \**wưsơ* | hair | |

@@ -52,7 +52,7 @@ The language has no known relatives. Its ancestor, Pre-142, can be reached only 
 
 **Vowels.** Six: *i, y, u, e, o, a*, where *y* is a high central vowel /ɨ/.
 
-**Syllables.** A syllable is a consonant and a vowel, sometimes closed by *n* or *ng*: \**teng* "boundary stone", \**kalong* "gourd". Words have one or two syllables, and stress falls on the first.
+**Syllables.** A syllable is a consonant and a vowel, or a vowel alone at the start of a word, sometimes closed by *n* or *ng*: \**teng* "boundary stone", \**kalong* "gourd". Words have one or two syllables, and stress falls on the first.
 
 ### Grammar
 
@@ -78,7 +78,7 @@ The demonstrative follows the noun: \**kalong hi* "this gourd (on my land)", \**
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Nisa ko ham dumi hi.* | woman ONGOING eat tuber MINE.NEAR | The woman is eating a tuber from here, my land. (Said by a host, it means she is a guest.) |
+| \**Nisa ko han dumi hi.* | woman ONGOING eat tuber MINE.NEAR | The woman is eating a tuber from here, my land. (Said by a host, it means she is a guest.) |
 | \**Baro ba sy poro fe gula bu.* | man DONE plant bean in field ANOTHER.NEAR | The man planted beans in this field here, someone else's. (A complaint.) |
 | \**Ming kong kalong gyng!* | NOT take gourd DEAD.FAR | Don't take those gourds over there: they are on the dead's land! |
 
@@ -117,10 +117,10 @@ The demonstrative follows the noun: \**kalong hi* "this gourd (on my land)", \**
 | \**biring* | rain | |
 | \**tany* | sun | |
 | \**muro* | the great moon; a month | |
-| \**piti* | the small moon | |
+| \**zymuza* | the small moon | |
 | \**ramo* | hand; five | |
 | \**fa* | go | |
-| \**ham* | eat | |
+| \**han* | eat | |
 | \**pe* | give | |
 | \**kong* | take | |
 | \**sy* | plant | |

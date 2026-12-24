@@ -67,7 +67,7 @@ Family 44 is a survivor of the older mosaic, at least 9,000 years old, and its p
 
 **Stress and voice.** Stress falls on the first syllable of the root. Ordinary speech is in modal (normal) voice; the veiled register makes all of it breathy (see *Speech and use*).
 
-**Syllables.** A syllable may begin with a fricative plus a sonorant (*fl-*, *sn-*, *þr-*, *zw-*) and end in a sonorant, *s* or *þ*.
+**Syllables.** A syllable may begin with a fricative plus a sonorant (*fl-*, *sn-*, *þr-*, *zw-*) and end in a sonorant or a fricative.
 
 **A language that lost its stops.** Scholars are confident the Galkhē once had stops, for two reasons:
 - Roots fall into two classes. In one, a final *f*, *þ* or *x* becomes *v*, *ð* or *gh* before a vowel (\**lîf* "leaf", \**lîva* "leaves"). In the other it never changes (\**hlêþ* "smooth", \**hlêþa*). The changing class is best explained as old stops that first weakened between vowels and then everywhere; the fixed class as old fricatives.
@@ -348,7 +348,7 @@ So the branch lost two sounds, *x* and *gh*, and gained no new ones; *sh* and *z
 | Proto-44.2 | Gloss | Translation |
 |---|---|---|
 | *Ha nyoliv siene.* | 3SG see.PST-3SG.SHOWN door.OBJ | She saw a door (but it was shown). |
-| *Wien vonivan þa hlîmu.* | VEILED.PL go.PST-3PL.SHOWN into hill-OBJ | Some people went into the hill, it is told. |
+| *Wien vonwiþ þa hlîmu.* | VEILED.PL go.PST-VEILED.SHOWN into hill-OBJ | Some people went into the hill, it is told. |
 | *Miewa ðas ven-emâ lo wauru.* | we you go-1PL.TRUE to cave.OBJ | We (and you with us) are going to the cave. |
 
 **New words.** Few, since the homeland changed little. Late loans came from the human farmers of [[langfam-390s-1450w|Family 5]], whose land surrounds the hills, entering without their stops:
@@ -413,9 +413,9 @@ Branch 44.1 is the largest in the family. It has three sub-branches, the norther
 | *Ha woniw nyel hlíms séne.* | 3SG go.PST-3SG.SHOWN see hill-POSS door.OBJ | She saw the hill's door (but it was shown). |
 
 **New words.** The proto had no words for rainforest. Sub-branch 44.1.3 built them from old roots:
-- *helm liwes* "oak of the water", "wet oak", for the great evergreen rainforest trees;
+- *liwes helm* "oak of the water", "wet oak", for the great evergreen rainforest trees;
 - *fiula yóma* "night-flower", for the forest orchids that open at dusk, the Galkhē's morning;
-- *yóma líf* "night-leaf", the dark undergrowth;
+- *líf yóma* "night-leaf", the dark undergrowth;
 - *misu ufra* "rain-fruit", for the forest's soft fruits.
 
 **Speech and use.**

@@ -41,7 +41,7 @@ Family 175 is an isolate: a single language with no known relatives, spoken by a
 
 ### Sounds
 
-Fourteen consonants: *p, t, k*; the plain nasals *m, n, ŋ*; the **prestopped nasals** *bm, dn, gŋ*, nasals that begin with a short stop, /ᵇm ᵈn ᶢŋ/; *s, h, l, r, w, y*. Four vowels: *a, i, u* and *e*, a central /ə/. Syllables are open. Plain nasals stand only at the start of a word, prestopped ones only between vowels: \**kubma* "pig", \**adna* "mother", \**magŋi* "night".
+Fifteen consonants: *p, t, k*; the plain nasals *m, n, ŋ*; the **prestopped nasals** *bm, dn, gŋ*, nasals that begin with a short stop, /ᵇm ᵈn ᶢŋ/; *s, h, l, r, w, y*. Four vowels: *a, i, u* and *e*, a central /ə/. Syllables are open. Plain nasals stand only at the start of a word, prestopped ones only between vowels: \**kubma* "pig", \**adna* "mother", \**magŋi* "night".
 
 **Where they come from.** Internal reconstruction shows that the prestopped nasals were once double nasals: \**kubma* comes from older *kumma*. The language turned every double nasal into a stopped one, a change known on Earth from languages of central Australia. Words borrowed later from Family 12 have had their nasals stopped in the same way (see *Today*).
 
@@ -49,7 +49,7 @@ Fourteen consonants: *p, t, k*; the plain nasals *m, n, ŋ*; the **prestopped na
 
 **Alignment.** The doer of a transitive verb takes \**-gu*; the object and the intransitive subject take nothing. Other endings: \**-la* "at, to", \**-ti* "from", \**-dni* "with".
 
-**Order.** The object comes first, then the doer, then the verb: \**Kubma dnaru-gu tabi-ri.* (pig man-ERG kill-PAST) "The man killed the pig." With an intransitive verb the subject comes first: \**Dnaru hiwa-ri.* "The man went." Either way, the unmarked absolutive stands at the front of the clause. Scholars think it was once a topic, fronted for emphasis, and that the fronting became the rule. Object-first order is very rare on Earth; this is one of the few clear cases in the world.
+**Order.** The object comes first, then the doer, then the verb: \**Kubma naru-gu tabi-ri.* (pig man-ERG kill-PAST) "The man killed the pig." With an intransitive verb the subject comes first: \**Naru hiwa-ri.* "The man went." Either way, the unmarked absolutive stands at the front of the clause. Scholars think it was once a topic, fronted for emphasis, and that the fronting became the rule. Object-first order is very rare on Earth; this is one of the few clear cases in the world.
 
 **Verbs** take tense (\**-ri* past, none present, \**-sa* future) and then the absolutive's person: 1st \**-gŋa*, 2nd \**-pu*, 3rd none. Medial verbs in a chain take \**-ka* and no tense.
 
@@ -59,7 +59,7 @@ Fourteen consonants: *p, t, k*; the plain nasals *m, n, ŋ*; the **prestopped na
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Kubma dnaru-gu tabi-ri.* | pig man-ERG kill-PAST | The man killed the pig. |
+| \**Kubma naru-gu tabi-ri.* | pig man-ERG kill-PAST | The man killed the pig. |
 | \**Ŋi adna-gu nulu-ka wiye-ri-gŋa.* | 1SG mother-ERG call-THEN feed-PAST-1SG | My mother called me and fed me. |
 
 ### Speech and use
@@ -72,7 +72,7 @@ Fourteen consonants: *p, t, k*; the plain nasals *m, n, ŋ*; the **prestopped na
 
 | Proto-form | Meaning | Notes |
 |---|---|---|
-| \**dnaru* | man | |
+| \**naru* | man | |
 | \**wudni* | woman | |
 | \**kiri* | child | |
 | \**adna* | mother | |
@@ -87,7 +87,7 @@ Fourteen consonants: *p, t, k*; the plain nasals *m, n, ŋ*; the **prestopped na
 | \**hulu* | sun; day | |
 | \**magŋi* | night | |
 | \**adnu* | the great moon; a month | |
-| \**liki* | the small moon | |
+| \**puki* | the small moon | |
 | \**tupe* | fire | |
 | \**rega* | stone | |
 | \**hagŋe* | tree | |

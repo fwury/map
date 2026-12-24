@@ -49,7 +49,7 @@ The ancestor of the family was spoken 9,000 years ago or more in cold, misty mou
 
 ### Sounds
 
-**Consonants.** Twenty. Seven consonants have a **palatal** partner, written with a cedilla below, as in Latvian: *ķ* (/c/), *ģ* (/ɟ/), *ņ* (/ɲ/), *ļ* (/ʎ/), *ŗ* (a palatal r) and *ş* (/ʃ/).
+**Consonants.** Nineteen. Eight consonants have a **palatal** partner, written with a cedilla below, as in Latvian: *ķ* (/c/), *ģ* (/ɟ/), *ņ* (/ɲ/), *ļ* (/ʎ/), *ŗ* (a palatal r) and *ş* (/ʃ/).
 
 | | Labial | Alveolar | Palatal | Velar |
 |---|---|---|---|---|
@@ -63,13 +63,13 @@ The ancestor of the family was spoken 9,000 years ago or more in cold, misty mou
 
 **Vowels.** Five: *a, e, i, o, u*.
 
-**Syllables and stress.** Syllables are CV or CVC. Stress falls on the first syllable of the stem.
+**Syllables and stress.** Syllables are V, CV, VC or CVC. Stress falls on the first syllable of the stem.
 
 **Softening.** The heart of the grammar is a regular change at the end of a stem: *t* and *k* become *ķ*, *d* and *g* become *ģ*, *n* becomes *ņ*, *l* becomes *ļ*, *r* becomes *ŗ*, and *s* becomes *ş*. Labials do not soften. Softening marks the **other one**: the plural of nouns, the past of verbs, the plural of pronouns, and the right-hand side in counting. Scholars trace it to an old suffix \**-i* (?), "the second, the far one", which had already merged into the stem in the proto-language.
 
 ### Nouns
 
-Nouns have two numbers, the plain singular and the softened plural: \**kosul* "pig", \**kosuļ* "pigs"; \**mun* "house", \**muņ* "houses". An object takes \**-un* after a consonant and \**-n* after a vowel. Other relations are shown by prepositions: \**ma* "in, at", \**do* "to", \**ser* "from", \**ewi* "with". Possessors follow: \**mun eko* "my house".
+Nouns have two numbers, the plain singular and the softened plural: \**kosul* "pig", \**kosuļ* "pigs"; \**mun* "house", \**muņ* "houses". An object takes \**-un* after a consonant and \**-n* after a vowel. Other relations are shown by prepositions: \**ma* "in, at", \**do* "to", \**ser* "from", \**ewi* "with". Possessors follow: \**mun udo* "my house".
 
 ### Verbs
 
@@ -92,7 +92,7 @@ The plural pronouns are the singulars softened.
 
 | | Singular | Plural |
 |---|---|---|
-| 1st | \**eko* | \**eķo* |
+| 1st | \**udo* | \**uģo* |
 | 2nd | \**wari* | \**waŗi* |
 | 3rd | \**olo* | \**oļo* |
 
@@ -129,10 +129,10 @@ Verb, subject, object. Adjectives and possessors follow the noun, and prepositio
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Taļ-i eko kosul-un.* | see.PAST-1SG 1SG pig-OBJ | I saw the pig. |
+| \**Taļ-i udo kosul-un.* | see.PAST-1SG 1SG pig-OBJ | I saw the pig. |
 | \**An-an kosuļ seņ.* | be-3PL pig.PL ear.RIGHT | There are sixteen pigs. |
-| \**Kop-o olo pasik-un do mun eko.* | carry-PAST.3SG 3SG pandanus-OBJ to house 1SG | She carried the pandanus to my house. |
-| \**Wo-um eķo ser ģiri ma gaŗ.* | go-1PL 1PL from ridge in mist.PL | We are going from the ridge into the mists. |
+| \**Kop-o olo pasik-un do mun udo.* | carry-PAST.3SG 3SG pandanus-OBJ to house 1SG | She carried the pandanus to my house. |
+| \**Wo-um uģo ser ģiri ma gaŗ.* | go-1PL 1PL from ridge in mist.PL | We are going from the ridge into the mists. |
 
 ### Speech and use
 
@@ -167,7 +167,7 @@ The vocabulary is that of hunters and gatherers in cold, wet cloud forest, with 
 | \**gar* | mist | pl. \**gaŗ* |
 | \**masul* | moss | |
 | \**dawet* | frost | |
-| \**pulo* | rain | |
+| \**domo* | rain | |
 | \**inik* | stream | |
 | \**bodo* | stone | |
 | \**abal* | tree | |
@@ -180,7 +180,7 @@ The vocabulary is that of hunters and gatherers in cold, wet cloud forest, with 
 | \**suwa* | fire | |
 | \**ras* | sun; day | |
 | \**urun* | the great moon; a month | |
-| \**ibi* | the small moon | |
+| \**owet* | the small moon | |
 | \**teper* | star | |
 | \**olok* | night | |
 | \**an-* | be | |
@@ -196,10 +196,10 @@ The vocabulary is that of hunters and gatherers in cold, wet cloud forest, with 
 
 **Colours.** Three basic terms: \**sowe* (white, pale, misty), \**dum* (black, dark), and \**kiri* (red, yellow).
 
-**Loans.** The farmers of [[langfam-366s-1352e|Family 12]], who reached the family's southern edge later, are the source of most farming words in Branches 112.2 and 112.3. Their retroflex consonants, marked with a dot below, were heard as this family's palatals: \**ṣə́ŋ* "pig" became *şeŋ* (a tame pig, beside the wild \**kosul*), \**kôḷ* "tuber" became *koļ*, and \**ṭâl* "village" became *ķal*. Because these words began life already "softened", their plurals add *-i* instead: *şeŋi* "tame pigs".
+**Loans.** The farmers of [[langfam-366s-1352e|Family 12]], who reached the family's southern edge later, are the source of most farming words in Branches 112.2 and 112.3. Their retroflex consonants, marked with a dot below, were heard as this family's palatals: \**ṣə́ŋ* "pig" became *şen* (a tame pig, beside the wild \**kosul*), \**kôḷ* "tuber" became *koļ*, and \**ṭâl* "village" became *ķal*. Because these words began life already "softened", their plurals add *-i* instead: *şeŋi* "tame pigs".
 
 ### In the daughters
 
 - **Branch 112.1** (about 187,000 speakers, around 9°S 137°E, hunters and gatherers in cold rainforest at about 2,000 m) is the most conservative. It keeps the 27-point count in daily use and all six palatals.
 - **Branch 112.2** (about 109,000, around 8°S 138°E, at about 2,100 m, part farmers, part herders) borrowed many farming and stock words from Family 12. It has lost the softened past: verbs now mark the past with a suffix *-ka*, while softening survives only in the plural.
-- **Branch 112.3** (about 28,000, around 6°S 138.5°E, farmers on the páramo at 2,450 m) has merged the palatals with plain consonants before *i* and *e*, so the plural is now marked mainly by stress. It counts to 41 by adding points on the chest and belly.
+- **Branch 112.3** (about 28,000, around 6°S 138.5°E, farmers on the páramo at 2,450 m) has merged the palatals with plain consonants at the end of a word, so the plural is now marked mainly by stress. It counts to 41 by adding points on the chest and belly.

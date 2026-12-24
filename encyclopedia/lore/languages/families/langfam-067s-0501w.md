@@ -48,7 +48,7 @@ The ancestor of the family was spoken 9,000 years ago or more, above the meadows
 
 ### Sounds
 
-**Consonants.** Twenty. Stops can be **long** (held, written double) between vowels: \**puŋu* "egg", \**puttu* (?) "nest". *q* is a *k* made against the uvula, *ʔ* the glottal stop, *x* the *ch* of "loch".
+**Consonants.** Twenty. Stops can be **long** (held, written double) between vowels, and so can *s*, the nasals, *l* and *r*, though these are not counted separately: \**puŋu* "egg", \**puttu* (?) "nest". *q* is a *k* made against the uvula, *ʔ* the glottal stop, *x* the *ch* of "loch".
 
 | | Labial | Alveolar, palatal | Velar | Uvular | Glottal |
 |---|---|---|---|---|---|
@@ -125,13 +125,13 @@ That makes 18 cases, and 36 forms. Footing is about the ground, not the noun: th
 | \**seqa* | wind | |
 | \**ʔakki* | sun | |
 | \**muŋŋa* | the great moon; a month | |
-| \**sɨsɨ* | the small moon | |
+| \**nikka* | the small moon | |
 | \**tumi* | night | |
 | \**kakka* | bird | |
 | \**puŋu* | egg | |
 | \**nippa* | fire | |
 | \**qalla* | shelter stone | |
-| \**takka* | foot | |
+| \**mammɨ* | foot | |
 | \**ma-* | go | |
 | \**tɨp-* | step | |
 | \**ruk-* | climb | |

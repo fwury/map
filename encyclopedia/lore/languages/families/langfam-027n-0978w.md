@@ -71,7 +71,7 @@ Family 40 is a survivor of the older mosaic, at least 9,000 years old, and is no
 
 Voiceless vowels are always short, and they never stand in the first syllable of a word. They occur in later syllables and in the particles that lean on the word before them. Family 28 has its voiceless vowels anywhere, but not long vowels or retroflexes. The shared habit of whispering vowels is an areal feature of the two families, which suits life in caves, where a whispered vowel does not ring off the stone.
 
-**Syllables and stress.** Syllables are CV, CVV or CVC. A word may end in a nasal, a lateral, *s* or *ṣ*, or a stop. Every word begins with a consonant. Stress falls on the first long vowel, or else on the first syllable.
+**Syllables and stress.** Syllables are CV, CVV, CVC or CVVC. A word may end in a nasal, a lateral, *w*, *s* or *ṣ*, or a stop. Every word begins with a consonant. Stress falls on the first long vowel, or else on the first syllable.
 
 ### Nouns
 

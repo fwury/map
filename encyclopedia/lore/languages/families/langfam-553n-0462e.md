@@ -33,7 +33,7 @@ This language has no known relatives. It is spoken by about 1,750 farmers on a s
 | Homeland | a low island of cool, dry woodland and scrub, with mild winters for its latitude; farming of barley and beans, sheep, fishing in the shallows |
 | Typology | fusional, with clitics in second position; nominative–accusative; verb-second |
 | Signature | a body-omen evidential: a clitic says that the speaker knows something because their body told them, by a twitch, an itch, a ringing ear or a sneeze |
-| Neighbours then | none by land; across the water, the Lamhankhē of [[langfam-486n-0245e\|Family 22]] and the farmers of [[langfam-428n-0576e\|Family 7]] |
+| Neighbours then | on the island's shores, the Hemgawi of [[langfam-553n-0462e-2\|Family 232]]; across the water, the Lamhankhē of [[langfam-486n-0245e\|Family 22]] and the farmers of [[langfam-428n-0576e\|Family 7]] |
 
 ### Sounds
 
@@ -62,7 +62,7 @@ The body-omen clitic \**=ŕk* covers a fixed set of signs every islander knows: 
 
 ### Speech and use
 
-- **Answering an omen.** When someone reports an omen with \**=ŕk*, listeners answer \**Dŕva!* "Oak!", touching wood, so that a bad sign will not come true and a good one will stay.
+- **Answering an omen.** When someone reports an omen with \**=ŕk*, listeners answer \**Dŕva!* "Oak!", naming the tree whose roots hold fast, so that a bad sign will not come true and a good one will stay.
 - **Sneezes settle arguments.** If a speaker sneezes while making a claim, the claim is accepted. In disputes over land, an old custom let the claimant repeat their claim until they sneezed or gave up.
 - **Guests.** Because guests are foretold, a host greets a visitor with \**Jy=ŕk!* "So it was (my body told me)!", which is a courtesy even when nothing twitched.
 

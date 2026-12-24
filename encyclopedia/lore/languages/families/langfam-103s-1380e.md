@@ -85,10 +85,10 @@ The ancestor of Family 120 was spoken 9,000 years ago or more in the cool cloud 
 | \**njo* | hang | fruit, nets, bats, clouds, the sun, the moons and stars, and ghosts |
 
 They do every job a verb "to be" does elsewhere:
-- **There is:** \**Weda tjolo-ni tju.* "There is water in the pot" (water sits in the pot).
+- **There is:** \**Nubi tjolo-ni tju.* "There is water in the pot" (water sits in the pot).
 - **Location:** \**Holo kaba-ni njo.* "A ghost is in the tree" (hangs in it).
 - **Having:** the owner takes \**-me*: \**Nji-me bogo ka.* "I have a pig" (a pig stands to me).
-- **Being something:** \**Lupa hapu ka.* "My brother is a hunter" (my brother stands hunter).
+- **Being something:** \**Nji lupa hapu ka.* "My brother is a hunter" (my brother stands hunter).
 
 The choice is not automatic. A river "lies", but a river in flood "stands". A man "stands" a hunter while he hunts, "sits" a hunter at home, and "lies" a hunter when he is ill, so the verb tells the listener how he is now. With the **acting** suffixes the same verbs mean taking the posture: \**Nji tju-pe-na* "I sat down"; \**Nji tju-pe-dju* "I was sitting".
 
@@ -100,7 +100,7 @@ The choice is not automatic. A river "lies", but a river in flood "stands". A ma
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Weda tjolo-ni tju.* | water pot-in sit | There is water in the pot. |
+| \**Nubi tjolo-ni tju.* | water pot-in sit | There is water in the pot. |
 | \**Nji-me bogo ka.* | 1SG-to pig stand | I have a pig. |
 | \**Gu-me dogu lje-pe o?* | 2SG-to father lie-PAST Q | Was your father ill? (Literally "Did your father lie to you?") |
 | \**Yate holo tido-pe-te, holo kaba-ni njo.* | 3PL ghost see-PAST-PL ghost tree-in hang | They saw the ghost; it is hanging in the tree. |
@@ -129,11 +129,11 @@ The choice is not automatic. A river "lies", but a river in flood "stands". A ma
 | \**holo* | ghost | |
 | \**tjoro* | head | |
 | \**nisi* | eye | |
-| \**talje* | ear | |
+| \**tjugi* | ear | |
 | \**baku* | mouth | |
 | \**ruma* | hand | |
 | \**pedja* | foot | |
-| \**weda* | water | |
+| \**nubi* | water | |
 | \**ralja* | river | |
 | \**pogi* | rain | |
 | \**mudju* | cloud, mist | |
@@ -144,7 +144,7 @@ The choice is not automatic. A river "lies", but a river in flood "stands". A ma
 | \**sanje* | sun; day | |
 | \**djowa* | night | |
 | \**bilji* | the great moon; a month | |
-| \**ninji* | the small moon | |
+| \**hato* | the small moon | |
 | \**wiri* | star | |
 | \**hitja* | fire | |
 | \**tjolo* | pot | Of bark or gourd |

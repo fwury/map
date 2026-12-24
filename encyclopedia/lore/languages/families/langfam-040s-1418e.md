@@ -118,7 +118,7 @@ Verb, subject, object, as in no other family of the central highlands: \**He-ṗ
 
 - **Baby talk for strangers.** Foreigners, who wore no lip-pins, were "child-mouthed", and traders and visitors from other families were addressed partly in the baby-talk words. It was not meant as an insult, but it told the stranger where they stood.
 - **Mourning.** A widow or widower took out their pin for the month of mourning and spoke as little as possible, since speech without a pin sounded childish and unseemly. The pin went back in at the feast that ended the mourning.
-- **Greeting.** Kin greeted each other by touching the tongue to the pin, a gesture that looks like a small, silent *ṁ*, and saying \**Ki-ṗoṁa ko?* "Have you come?"
+- **Greeting.** Kin greeted each other by touching the tongue to the pin, a gesture that looks like a small, silent *ṁ*, and saying \**He-ki-ṗoṁa ko?* "Have you come?"
 - **Speaking of the dead.** The dead were said to have "dropped their pin", \**he-ṗa-ruṗe ṗeru*, and their bones were buried with it.
 
 ### Vocabulary
@@ -159,7 +159,7 @@ The vocabulary is that of hunters and gardeners of steep mountain forest. Becaus
 | \**ṗiṁa* | sun; day | |
 | \**rongo* | night | |
 | \**ṁelu* | the great moon; a month | |
-| \**ṗiṗi* | the small moon | |
+| \**hoṗe* | the small moon | |
 | \**ḃaku* | fire | |
 | \**kiḃo* | hill tuber | Compare Family 45's \**qibo* (?) |
 | \**ṗaye* | house | |

@@ -37,7 +37,7 @@ The language has no known relatives, among the other [[lamhankhe]] languages or 
 
 ### Sounds
 
-About eighteen consonants: *p t k*, *b d g*, *f s h*, *þ* (as in *thin*) and *ð* (as in *this*), *ŧ* (a *t* released into *þ*), *m n ŋ*, *l r*, *w*. Five vowels, *a e i o u*, each short or long; long vowels carry a grave accent (*à*). Most roots begin with a vowel (\**àrða*, field).
+About eighteen consonants: *p t k*, *b d g*, *f s h*, *þ* (as in *thin*) and *ð* (as in *this*), *ŧ* (a *t* released into *þ*), *m n ŋ*, *l r*, *w*. Five vowels, *a e i o u*, each short or long; long vowels carry a grave accent (*à*). Most roots begin with a vowel (\**ùgme*, field).
 
 ### Grammar
 
@@ -47,14 +47,14 @@ About eighteen consonants: *p t k*, *b d g*, *f s h*, *þ* (as in *thin*) and *�
 
 A Lamhankhē speaking of a human always says \**ŋal*. A human child and a human king are equal in this.
 
-**Split by lifespan.** Which pronoun or noun is the doer decides the alignment. When the doer is short-lived, the clause is nominative: the doer stands bare and the object takes \**-ra*. When the doer is long-lived, the clause is ergative: the doer takes \**-ŧe* and the object stands bare. Only one of the two is ever marked, and the mark tells the listener whose life the deed belongs to. Word order is free, since the cases show the roles. Verbs take past \**-mo* and future \**-ise*.
+**Split by lifespan.** Which pronoun or noun is the doer decides the alignment. When the doer is short-lived, the clause is nominative: the doer stands bare and the object takes \**-ra*. When the doer is long-lived, the clause is ergative: the doer takes \**-ŧe* and the object stands bare. Only one of the two is ever marked, and the mark tells the listener whose life the deed belongs to. On Earth such splits run the other way: there it is the lowly doer, the animal or the thing, that is marked as unexpected. Here a deed by one of the lasting is the weighty kind, and it is the one marked. Word order is free, since the cases show the roles. Verbs take past \**-mo* and future \**-ise*.
 
 ### Examples
 
 | Proto-form | Gloss | Translation |
 |---|---|---|
-| \**Ŋal àrðara ekanmo.* | 3.OUTLIVED field-OBJ plough-PAST | He or she (a human) ploughed the field. |
-| \**Ðemŧe àrða ekanmo.* | 3.LASTING-DOER field plough-PAST | He or she (one of the long-lived) ploughed the field. |
+| \**Ŋal ùgmera ekanmo.* | 3.OUTLIVED field-OBJ plough-PAST | He or she (a human) ploughed the field. |
+| \**Ðemŧe ùgme ekanmo.* | 3.LASTING-DOER field plough-PAST | He or she (one of the long-lived) ploughed the field. |
 
 ### Speech and use
 
@@ -78,11 +78,11 @@ To call another Lamhankhē \**ŋal* is to wish them dead, and is never done, eve
 | \**aðra* | deer |
 | \**uŋe* | fire |
 | \**eru-* | live |
-| \**àrða* | field |
+| \**ùgme* | field |
 | \**ewe* | grove |
 | \**oþa* | oak |
 | \**isel* | grain |
-| \**ulve* | water |
+| \**ulwe* | water |
 | \**ubri* | season |
 | \**ena* | age, a long life |
 | \**ekan-* | plough |

@@ -49,7 +49,7 @@ Proto-67 was spoken 9,000 years ago or more in the hot lowland forest of the cen
 
 ### Sounds
 
-**Consonants.** Sixteen in ordinary words. The glottal stop is written *ʔ*.
+**Consonants.** Fifteen in ordinary words. The glottal stop is written *ʔ*.
 
 | | Labial | Alveolar | Palatal | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -163,21 +163,21 @@ The vocabulary is that of lowland foragers who fished the forest streams and liv
 | \**hoⁿmo* | grandparent | |
 | \**liⁿpa* | spouse | |
 | \**mboⁿ* | ghost | |
-| \**kopo* | head | |
+| \**lasi* | head | |
 | \**ndisi* | eye | |
-| \**taⁿli* | ear | |
+| \**yuⁿpi* | ear | |
 | \**wuⁿ* | mouth | |
 | \**liki* | hand | |
-| \**taku* | foot | |
+| \**ndopi* | foot | |
 | \**ʔoⁿpo* | belly | |
 | \**ʔumbo* | heart | |
-| \**kili* | bone | |
+| \**yuwe* | bone | |
 | \**seⁿ* | blood; red | |
 | \**pewa* | skin | |
 | \**yuⁿlu* | hair | |
 | \**ʔako* | tree | |
 | \**ndaⁿwa* | forest | |
-| \**lepe* | leaf | |
+| \**ʔoki* | leaf | |
 | \**woⁿli* | vine | |
 | \**mbiⁿlo* | starch palm | |
 | \**saⁿka* | palm starch | |
@@ -193,7 +193,7 @@ The vocabulary is that of lowland foragers who fished the forest streams and liv
 | \**hupu* | smoke | |
 | \**sile* | sun; bright | |
 | \**weⁿla* | the great moon; a month | |
-| \**tiⁿti* | the small moon | |
+| \**mboⁿla* | the small moon | |
 | \**kiⁿsi* | star | |
 | \**loⁿmo* | sky | |
 | \**ŋgemi* | night; be dark | |

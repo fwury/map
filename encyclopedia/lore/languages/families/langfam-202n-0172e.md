@@ -41,7 +41,7 @@ It survives as a relic pocket inside the range of [[langfam-461n-0234e|Family 1 
 
 ## The proto-language
 
-The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was drummed, not spoken. The [[pumiin]] have no head and no voice box. Their eyes and mouth lie in the upper chest, under a bony brow, and below them the chest holds resonating chambers that they strike with their hands and tune with the muscles of the chest wall. Drum language leaves good traces: drum phrases are formal and conservative, the three branches are still partly understood by one another, and the human drummers of Family 1 kept some old Pumiin drum habits. The reconstruction is firmer than for most relic families, though many words are doubtful (?).
+The family is a survivor of the older mosaic, and its proto-language is at least 9,000 years old. It was drummed, not spoken. The [[pumiin]] have no head and no voice box. Their eyes and mouth lie in the upper chest, under a bony brow, and below them the chest holds resonating chambers that they strike with their hands and tune with the muscles of the chest wall. Drum language leaves good traces: drum phrases are formal and conservative, the three branches, which parted only some two thousand years ago, are still partly understood by one another, and the human drummers of Family 1 kept some old Pumiin drum habits. The reconstruction is firmer than for most relic families, though many words are doubtful (?).
 
 | | |
 |---|---|
@@ -73,7 +73,7 @@ A beat is one strike on one chamber: \**pa*, \**gu*, \**ti*. A **squeeze** of th
 
 **Chords.** Two hands can strike two chambers at the same moment with the same strike. A chord is written with both vowels: \**kau* (heel on middle and deep), \**tai* (fingertips on middle and upper).
 
-That gives 18 plain beats, 18 squeezed beats and 18 chords: a large inventory for a language of beats. Most words are one beat or two.
+That gives 18 plain beats, 18 squeezed beats and 18 chords: a large inventory for a language of beats. Most words are one beat or two; a two-beat word is squeezed into the time of one, and its first strike marks its place in the bar.
 
 **Range.** Open heel strikes on the deep chamber carry for kilometres across dry hills, further in the cool of night. Damped beats are for close talk. Darkness does not matter.
 

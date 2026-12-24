@@ -184,7 +184,7 @@ The most famous case is the well. By day \**baxûl* (well) and \**paxûl* (pit, 
 
 **Day manners.** By day the language is loud and full, and guests are greeted at length. The Hirkhē live to a hundred and twenty, and the oldest present speaks first in any gathering. The night form is never used indoors by day, except by someone grieving, who speaks in murmurs for a month after a death.
 
-**Kin terms.** The kinship system is of the type anthropologists call Sudanese, the most descriptive kind: every relative of the parents' generation and every cousin has a separate term, and none is called "father", "mother", "brother" or "sister" except the real ones. The CaCCân pattern ("child of") makes the four kinds of cousin straight from the four kinds of aunt and uncle:
+**Kin terms.** The kinship system is of the type anthropologists call Sudanese, the most descriptive kind: every relative of the parents' generation and every cousin has a separate term, and none is called "father", "mother", "brother" or "sister" except the real ones. The CaCCân pattern ("child of"), here keeping the first vowel of the base noun, makes the four kinds of cousin straight from the four kinds of aunt and uncle:
 
 | Relative | Term | Their child |
 |---|---|---|
@@ -253,7 +253,7 @@ Nouns are cited in the singular; verbs in the completed form (CaCaC), with the r
 | \**xawsh* | night | |
 | \**barġ* | camel | Plural \**burûġ* |
 | \**maqr* | goat | |
-| \**miqrân* | kid | CaCCân pattern |
+| \**miqrân* | kid | -ân diminutive, with an irregular first vowel (CiCCân) |
 | \**hadr* | dog | |
 | \**wakâsh* | caravan | |
 | \**pirt* | load | |
@@ -406,7 +406,7 @@ Then, in 33.1 alone:
 
 **Grammar.**
 - **Weak roots.** Rule 4 gave many roots a long vowel where a *q* had been. *Habâ* (raided) now looks like a word with two consonants and a long vowel, and speakers began to treat such roots that way, as Arabic and Hebrew treat roots with a weak consonant. A whole class of verbs now changes its long vowel instead of a lost consonant.
-- **A plural suffix.** Family 13 plurals take a suffix, *-nar* in 13.1. 33.1 took the suffix, at first for borrowed words (*kelatnar*, horses) and then for most native nouns. Broken plurals survive for people, animals and the old caravan words: *hubbô'* (raiders), *burûg* (camels), *yulû'* (stars).
+- **A plural suffix.** Family 13 plurals take a suffix, *-nar* in 13.1. 33.1 took the suffix, at first for borrowed words (*kelatnar*, horses) and then for most native nouns. Broken plurals survive for people, animals and the old caravan words: *hubbô* (raiders), *burûg* (camels), *yulû* (stars).
 - **A traced evidential.** Beside the witnessed *ta* and the reported *gun*, 33.1 took a third particle, *sik*, from the Family 13 traced evidential (13.1 *-sikh*). Caravan guides use it for what they read in the sand.
 - **The night form became jargon.** Oasis farmers sleep at night and trade by day with humans, so the night form fell out of common use. It survives only on the caravans, as a set of fixed night words and formulas, not as a whole register.
 
@@ -476,7 +476,7 @@ Then, in 33.2 alone:
 | 33.2 | Gloss | Translation |
 |---|---|---|
 | *Yëluka xadhapë.* | star.PL-ACC see.PFV-1SG | I saw the stars. |
-| *Hëbbak tawif tër yamatushë.* | raider.PL oasis to arrive.PFV-3PL-HEARD | Raiders have come to the oasis (I heard them). |
+| *Hëbbak tawif tër yamatëshë.* | raider.PL oasis to arrive.PFV-3PL-HEARD | Raiders have come to the oasis (I heard them). |
 | *Sahn nëhul sa.* | water sweet.place WIT | Water at the well (I saw it). (night form) |
 
 **The night form.** It is kept in full. It preserves the old sounds: by night, old \**q* still becomes *x* and old \**k* becomes *h*, though by day both have moved. So the night form is a record of the sounds of Proto-Upland, kept because it is learned as a set of words, not made fresh from the day form.

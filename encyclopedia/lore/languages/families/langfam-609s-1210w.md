@@ -69,7 +69,7 @@ Family 123 is the language of the snow-deer herders of the south Selidō tundra.
 
 **Vowels.** Five, *a e i o u*, each short or long; long vowels carry an acute: \**úbus* "grey-dun", \**múmo* "many". Length changes meaning (\**bati* "dark coat", \**báti* "night pasture").
 
-**Syllables.** CV and CVC; a syllable may end in *n, r, l, k, t* or *s*. Stress falls on the first long vowel, or on the first syllable.
+**Syllables.** CV and CVC; a syllable may end in *n, m, r, l, k, t, d* or *s*. Stress falls on the first long vowel, or on the first syllable.
 
 ### Grammar
 

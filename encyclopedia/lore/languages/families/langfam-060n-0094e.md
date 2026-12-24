@@ -39,7 +39,7 @@ Its expansion reached 422 regions; later expansions took back all but 12 of them
 
 ## The proto-language
 
-Family 167 has the strangest map of any family in the batch. Its proto-language was spoken about 5,400 years ago by seafarers in the warm central sea, around 6°N 9°E, and their canoes carried it to hundreds of islands. Then Family 34's voyagers spread over the same sea and replaced it almost everywhere. Its only survivors are three small communities on the ice-bound coasts of the far south, between 55°S and 80°S, where no one followed them. The proto-language is reconstructed from these three; their shared words for tropical things (palms, turtles, coral), which none of them has seen for thousands of years, show where it began. Reconstructed forms are marked with an asterisk.
+Family 167 has the strangest map of any family. Its proto-language was spoken about 5,400 years ago by seafarers in the warm central sea, around 6°N 9°E, and their canoes carried it to hundreds of islands. Then Family 34's voyagers spread over the same sea and replaced it almost everywhere. Its only survivors are three small communities on the ice-bound coasts of the far south, between 55°S and 80°S, where no one followed them. The proto-language is reconstructed from these three; their shared words for tropical things (palms, turtles, coral), which none of them has seen for thousands of years, show where it began. Reconstructed forms are marked with an asterisk.
 
 | | |
 |---|---|
@@ -51,7 +51,7 @@ Family 167 has the strangest map of any family in the batch. Its proto-language 
 
 ### Sounds
 
-Ten consonants, *p t k*, *m n*, *s h*, *l*, *w y*, and four vowels, *a e i o*. Syllables are strictly CV, and stress falls on the first syllable of each pair. The family's look comes from the **echo syllable**: a root with an odd number of syllables copies its last syllable to make the count even, and the copied vowel is written with a grave accent. So the root *ki* "go" is always \**kikì*, and *tamoli* "outrigger" is \**tamolilì*. The echo syllable is unstressed and short.
+Ten consonants, *p t k*, *m n*, *s h*, *l*, *w y*, and four vowels, *a e i o*. Syllables are a vowel with or without a consonant before it, and stress falls on the first syllable of each pair. The family's look comes from the **echo syllable**: a root with an odd number of syllables copies its last syllable to make the count even, and the copied vowel is written with a grave accent. So the root *ki* "go" is always \**kikì*, and *tamoli* "outrigger" is \**tamolilì*. The echo syllable is unstressed and short.
 
 ### Grammar
 
@@ -68,7 +68,7 @@ Ten consonants, *p t k*, *m n*, *s h*, *l*, *w y*, and four vowels, *a e i o*. S
 | \**mewe* | at, on | before a noun |
 | \**kele* | question | end of the sentence |
 
-**Order and alignment.** The verb comes first, then the object, then the subject: \**Hapa sesè tale nehe wane nana* "the man speared the fish" (on \**nana*, see below). The doer of a transitive act takes \**nehe*; the subject of an intransitive verb and the object take nothing. Pronouns are \**awa* "I", \**imo* "you", \**ele* "he, she", \**awawà* "we", \**imomò* "you all", \**elelè* "they": the plural is made by the echo syllable.
+**Order and alignment.** The verb comes first, then the object, then the subject: \**Hapa sesè tale nehe wane nana* "the man speared the fish" (on \**nana*, see below). The doer of a transitive act takes \**nehe*; the subject of an intransitive verb and the object take nothing. Pronouns are \**awa* "I", \**imo* "you", \**ele* "he, she", \**awaawa* "we", \**imoimo* "you all", \**eleele* "they": the plural is made by saying the word twice.
 
 ### Examples
 
@@ -108,7 +108,7 @@ Ten consonants, *p t k*, *m n*, *s h*, *l*, *w y*, and four vowels, *a e i o*. S
 | \**itakakà* | island | Root *itaka* |
 | \**lewa* | sun | |
 | \**Moma* | the great moon; a month | |
-| \**Titì* | the small moon | |
+| \**Nowa* | the small moon | |
 | \**pohe* | star | |
 | \**sesè* | spear; to spear | |
 | \**kikì* | go | |
@@ -126,4 +126,4 @@ Ten consonants, *p t k*, *m n*, *s h*, *l*, *w y*, and four vowels, *a e i o*. S
 
 - **Branch 167.1** (about 22,000 speakers, around 68°S 102°E, on a coast of fellfield and ice) is the largest. Its speakers hunt seals and seabirds along the ice edge. Old tropical words were turned to new things: \**kapi* "coral" is now sea ice, \**neme* "palm" is the mast, and snow is *selo pipì*, "sea-salt's child".
 - **Branch 167.2** (about 5,100, around 56°S 57°E, at the foot of glaciers on a wetter, milder coast) keeps a few herds of hardy sheep brought by later traders. It alone keeps \**leno* "eye".
-- **Branch 167.3** (about 1,250, around 80°S 3°E, on a polar desert coast with almost no snowfall, fishing through the ice) is the most remote language of the family, and perhaps of the world. Its speakers have extended the even rule to sentences: every sentence has four words, padded with \**nana* where needed.
+- **Branch 167.3** (about 1,250, around 80°S 3°E, on a polar desert coast with almost no snowfall, fishing through the ice) is the most remote language of the family, and perhaps of the world. Its speakers have extended the even rule to sentences: the word count of every sentence is a multiple of four, padded with \**nana* where needed.

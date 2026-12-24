@@ -48,7 +48,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 
 ### Sounds
 
-**Consonants.** Seventeen. *sh* is /ʃ/ and *zh* /ʒ/.
+**Consonants.** Eighteen. *sh* is /ʃ/ and *zh* /ʒ/.
 
 | | Labial | Alveolar | Postalveolar | Velar | Glottal |
 |---|---|---|---|---|---|
@@ -59,7 +59,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 | Liquid | | \**l*, \**r* | | | |
 | Glide | \**w* | | \**y* | | |
 
-**Vowels.** Six: *i, e, a, å, o, u*, where *å* is an open, rounded /ɒ/. **Syllables** may end in a nasal, a liquid, *s* or *sh*. Stress falls on the first syllable.
+**Vowels.** Six: *i, e, a, å, o, u*, where *å* is an open, rounded /ɒ/. **Syllables** may end in a nasal, a liquid, *f*, *s* or *sh*. Stress falls on the first syllable.
 
 ### Grammar
 
@@ -80,7 +80,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 | 3rd singular | \**shet-e* | \**shåt-å* | \**shåt-åwå* |
 | Plural | \**shet-eri* | \**shåt-åri* | \**shåt-åwri* |
 
-**The mirative** says "and I have only just found this out", or "and it surprises me". It does not say how the speaker knows, as an evidential would; only that the knowledge is new. It is used for unexpected sights, sudden realisations, news, and anything the speaker had wrongly assumed otherwise. It grew from an old verb \**wåkå* "wake", as in "I woke to find...", whose *w* still shows in every mirative ending. It takes the past form of the root even when the thing found is happening now: \**Hålu hår-åwå* "A ghost has come!" or "There's a ghost here!"
+**The mirative** says "and I have only just found this out", or "and it surprises me". It does not say how the speaker knows, as an evidential would; only that the knowledge is new. It is used for unexpected sights, sudden realisations, news, and anything the speaker had wrongly assumed otherwise. It grew from an old verb \**wåsho* "wake", as in "I woke to find...", whose *w* still shows in every mirative ending. It takes the past form of the root even when the thing found is happening now: \**Hålu hår-åwå* "A ghost has come!" or "There's a ghost here!"
 
 **Pronouns.** \**en* I, \**du* you, \**sha* he or she, \**enen* we, \**duen* you all, \**shaen* they; ergative \**en-å*, \**du-å*, \**sha-å*.
 
@@ -121,7 +121,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 | \**kele* | hand | |
 | \**tåra* | foot | |
 | \**zemi* | water | |
-| \**fura* | rain | |
+| \**zheme* | rain | |
 | \**moli* | cloud, mist | |
 | \**zhåru* | river | |
 | \**halen* | mountain | |
@@ -129,7 +129,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 | \**kåsh* | stone | |
 | \**lebi* | tree | |
 | \**ofa* | forest | |
-| \**sule* | sun; day | |
+| \**gåze* | sun; day | |
 | \**nimå* | night | |
 | \**wela* | the great moon; a month | |
 | \**ralå* | the small moon | |
@@ -144,7 +144,7 @@ The ancestor of Family 144 was spoken 9,000 years ago or more in the cold, cloud
 | \**gesh-* | eat | Past \**gåsh-* |
 | \**ren-* | go | Past \**rån-* |
 | \**zhen-* | be fine, be good | Past \**zhån-* |
-| \**wåkå* | wake | Source of the mirative |
+| \**wåsho* | wake | Source of the mirative |
 | \**ila* | one | |
 | \**bose* | two | |
 

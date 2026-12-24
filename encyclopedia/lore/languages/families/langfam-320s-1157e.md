@@ -60,7 +60,7 @@ A Hittup breathes with the lungs of a horse-sized body, and can hold a sound far
 | Liquid | | \**l*, \**r* | | | |
 | Glide | \**w* | \**y* | | | |
 
-**Syllables.** CV or CVC. Roots are mostly one or two syllables (\**tok* "foreleg", \**karak* "wolf"). Stress falls on the first syllable.
+**Syllables.** CV or CVC, and a word may begin with a vowel. Roots are mostly one or two syllables (\**tok* "foreleg", \**karak* "wolf"). Stress falls on the first syllable.
 
 ### Nouns
 
@@ -156,7 +156,7 @@ The vocabulary is that of grazers on cold, open ground with scattered woods. It 
 | \**kerap* | grain (?) | |
 | \**walo* | tree | \**wallo*, trees; \**walllo*, the woods |
 | \**lasek* | open steppe | |
-| \**kalis* | stone | |
+| \**remor* | stone | |
 | \**ime* | water | |
 | \**imot* | river | |
 | \**fosa* | snow | |
