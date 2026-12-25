@@ -25,7 +25,7 @@ The author's rule: the article uses the official standard, ***Hamuk Suma***, for
 | the great well | *Sa-Tuluk* | the Gift (approved) |
 | the settlement | *Sa-Paril* | the pledge |
 | licence, seal | *hilak* | seal |
-| licensed mage | *hilak-hadul* | seal-person |
+| licensed mage | *hilakhadul* | seal-person |
 | unlicensed mage | *hilaksabi* | seal-empty |
 | yearly share of mana | *tulut* | what is given |
 | charged wood | *tuluksorko* | gift-wood |
@@ -45,7 +45,7 @@ The author's rule: the article uses the official standard, ***Hamuk Suma***, for
 |---|---|---|
 | the inside; the outside | *Se-Ishe*; *Se-Peni* | this side; beyond |
 | lawful magic | *Hamuk Pymyt* | the written word |
-| knots, blade, stillness, song, thread, dream | *Lhine, Qosor, Nymy, Lhalu, Tsyrym, Mumuk* | cord, iron, quiet, song, silk, dream |
+| knots, blade, stillness, song, thread, dream | *Lhine, Qosor, Nymy, Lhaluk, Tsyrym, Mumuk* | cord, iron, quiet, song, silk, dream |
 | the dead country; its people | *Sa-Hulpa*; *Hulpali* | the waste; people of the waste |
 | cliff orders; marsh league; lake healers; horse companies; spinning houses; mound people | *Tururlhu, Pulaklhi, Nyrlhy, Milali, Tsyrymhona, Ymyklhy* | of the cliff, marsh, lake, horse; silk-house; of the mound |
 | plain-oil inn | *saba-hona* | oil-house |
@@ -59,8 +59,8 @@ The author's rule: the article uses the official standard, ***Hamuk Suma***, for
 | the moving tent | *Sa-Hona Fasar* | the house that goes | *Hurizëta* |
 | its bearer; its sung book; its singers | *Sa-Qomar*; *Panursanal*; *lhalur* | she who takes up; road-book; singer | *Tsapnu*; *Kolwatsi*; *Kolkhornwë* |
 | the learners | *U-Sosur Sa-Lhah* | knowers of the Grandmother | *Orufirari Milā* |
-| other faiths | *Se-Selit, Irur Kosa, Tirar Sudur, Se-Pydek, Qirsahamuk, Sa-Mubu, Nysyr Si* | the seen; cold current; the standing fort; the meeting; stone-word; the last; one well | *Rettsirarë, Yakortsi, Koltsap, Holsël, Tsirkmēl, Wīslakhu, Kantsit* |
-| New Year; Settlement Day; the Lifting; the Crossing; night flowers; Night-Walk | *Lhine Pydet, Paril-lhaj, Sa-Fasan, Se-Kesit, Hosumele, Hosufasa* | cord joined; pledge-day; the going to come; the having crossed; night-flower; night-going | |
+| other faiths | *Se-Selit, Irur Kosa, Tirar Sudur, Se-Pydek, Qirsa-hamuk, Sa-Mubu, Si Nysyr* | the seen; cold current; the standing fort; the meeting; stone-word; the last; one well | *Rettsirarë, Yakortsi, Koltsap, Holsël, Tsirkmēl, Wīslakhu, Kantsit* |
+| New Year; Settlement Day; the Lifting; the Crossing; night flowers; Night-Walk | *Lhine Pydet, Paril-lhaj, Sa-Fasan, Se-Kesit, Hosumele, Hosufasak* | cord joined; pledge-day; the going to come; the having crossed; night-flower; night-going | |
 | the dark noon | *Ulak Qoru* | black sun | *Mul Imëlkap* |
 | bath-house; violet-leaf drink | *pyshy-hona*; *qilhmapyle* | warm house; violet leaf | |
 | motto | *Nuh mise, si hilak* | two colours, one seal | |

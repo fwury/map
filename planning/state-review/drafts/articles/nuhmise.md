@@ -174,7 +174,7 @@ Nuhmise prints books, issues paper money, and builds canals with locks, water-mi
 
 **The lawful way** is *Hamuk Pymyt*, "the written word". A mage composes a line of verse, writes it and seals it, and the charged wood is spent. The mage must have thought the line through personally, and a borrowed one has no effect. For this reason every licensed mage is also a poet, and most of the great poets have been officials.
 
-**The six banned ways** are named after what they use: *Lhine*, the knot; *Qosor*, the blade; *Nymy*, stillness; *Lhalu*, song; *Tsyrym*, thread; and *Mumuk*, dream. All of them work.
+**The six banned ways** are named after what they use: *Lhine*, the knot; *Qosor*, the blade; *Nymy*, stillness; *Lhaluk*, song; *Tsyrym*, thread; and *Mumuk*, dream. All of them work.
 
 ### Military
 
@@ -216,7 +216,7 @@ Two sister languages join it at the edges of a long dialect continuum. *Hamuk Hy
 | *U-Sosur Sa-Lhah*, "the Grandmother's learners" (*Orufirari Milā*) | 6 % | A third of every large city |
 | *Se-Selit*, "what is seen" (*Rettsirarë*) | 5 % | Schools, printers, instrument-makers |
 | *Irur Kosa*, "the cold current" (*Yakortsi*) | 3 % | The southern coast, among humans and Nahkhē together |
-| *Tirar Sudur* (*Koltsap*), *Se-Pydek* (*Holsël*), *Qirsahamuk* (*Tsirkmēl*), *Sa-Mubu* (*Wīslakhu*), *Nysyr Si* (*Kantsit*), Nahkhē ways | 8 % | Ports, the Mulpik heights, scattered |
+| *Tirar Sudur* (*Koltsap*), *Se-Pydek* (*Holsël*), *Qirsa-hamuk* (*Tsirkmēl*), *Sa-Mubu* (*Wīslakhu*), *Si Nysyr* (*Kantsit*), Nahkhē ways | 8 % | Ports, the Mulpik heights, scattered |
 | Local gods | 9 % | Springs, fords and fields |
 
 ***Se-Lhine*** honours the Mothers, who made people by remembering them. Each family keeps a cord with a knot for every ancestor. On waking one touches it and names one of the dead, and the first spoonful of each meal goes into the Mothers' bowl. The faith has four churches:
@@ -264,7 +264,7 @@ Handwriting is thought to reveal character. Letters are kept, and marriages have
 | *Se-Kesit* | summer | The tent crosses the *Ilinemise*, and crowds from both sides meet on the bridges. |
 | *Paril-lhaj* | autumn | The day of the settlement. From one dawn to the next nobody uses any magic, in memory of the seven wells. Food is cold and lamps are of oil. |
 | *Se-Segyt* | autumn, every second year | The names of those who passed are read out in every square. In the capital they ride through the streets with flowers in their hats, and may enter any garden. |
-| *Hosufasa* | midwinter | The whole violet country walks until morning with lanterns. |
+| *Hosufasak* | midwinter | The whole violet country walks until morning with lanterns. |
 
 ### Arts
 
