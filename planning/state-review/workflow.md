@@ -17,7 +17,9 @@ changes from the main session are marked **(proposed)** until the author approve
 - No wry tone; practice and daily life carry the culture sections.
 - **Every choice needs a cause (author, 2026-12-24).** Start from the land, the resources and the history, and let government, work and customs follow from them.
   No abstract conceit with customs hung on it. Offer short pitches before a full dossier.
-- State 1 is *Nuhmise*: three drafts written, none approved. New angles are being pitched in the chat.
+- **Name real-world influences for each state (author, 2026-12-25),** a few, each with its strength. How much they show will vary.
+- Pitches the author liked but did not use are in `ideas-bank.md`.
+- State 1 is *Nuhmise*: angle chosen by the author, **licensed magic with Tang China influences** (2026-12-25). Fourth draft in `drafts/nuhmise.md`, awaiting the author's reading.
 
 ## Order
 
