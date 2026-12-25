@@ -16,3 +16,12 @@
 | *Pyshy Ohtu* | warm + old | bath-house |
 | *Qumu Soh* | owl + great | inn |
 | *Mebir, Lhurat, Upta* | sower, forest, salmon | people |
+
+## Conlang check (2026-12-25)
+
+All of these are right; nothing needs to change.
+
+- ***pasamut*** is regular: *pa-* (back, to match *samu*) + *samu* "make" + *-t* "done". Strictly it says "that has not been made", so it covers
+  both "unmade" and "left unfinished". It is a quality and follows its noun: *kuron pasamut*, "an unfinished bowl". Used alone, with the
+  article, it names the idea: *Sa-Pasamut*.
+- *Pyshy Ohtu* puts two qualities together, "old warm". That is fine as a shop's nickname, short for *pyshy-hona ohtu*, "old bath-house".
