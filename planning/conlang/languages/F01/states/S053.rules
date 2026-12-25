@@ -1,0 +1,27 @@
+# State 53: standard of 1.1.1 (the road-builders' commune)
+M = a e i o u
+T = a e i o u á é í ó ú à è ì ò ù â ê î ô û ǎ ě ǐ ǒ ǔ
+R = ǎ ě ǐ ǒ ǔ
+H = á é í ó ú
+F = â ê î ô û
+L = à è ì ò ù
+# 1. ts becomes s
+ts -> s
+# 2. q is lost everywhere
+q -> 0
+# 3. l at the end of a syllable is w
+l(?=[^aeiouáéíóúàèìòùâêîôûǎěǐǒǔ]) => w
+# 4. ie and uo have closed to e and o
+íe => é
+úo => ó
+ìe => è
+ùo => ò
+îe => ê
+ûo => ô
+ǐe => ě
+ǔo => ǒ
+ie => e
+uo => o
+# 5. three tones are left: rising joins high, falling joins low
+{R} -> {H}
+{F} -> {L}

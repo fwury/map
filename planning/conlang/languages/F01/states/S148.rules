@@ -1,0 +1,15 @@
+# State 148: standard of 1.1.1 (the banking city)
+T = a e i o u á é í ó ú à è ì ò ù â ê î ô û ǎ ě ǐ ǒ ǔ
+# 1. ts becomes s (from here to the southern sea)
+ts -> s
+# 2. tl has become kl
+tl => kl
+# 3. q at the start of a word is lost
+#q => #
+# 4. final b and g have melted to w and y
+({T})b# => \1w#
+({T})(?<!n)g# => \1y#
+# 5. the rising tone has joined the high
+R = ǎ ě ǐ ǒ ǔ
+H = á é í ó ú
+{R} -> {H}

@@ -1,0 +1,1326 @@
+# State 7: standard of 1.1.1
+id	word	class	meaning	origin	note
+0001	qa	small word	I	inherited from *qa	as agent: qar
+0002	pi	small word	you (one)	inherited from *pi	as agent: pir
+0003	cha	small word	he, she, it	inherited from *ča, once "that one (living)"	by gender: cha living, chi shade, cho holy, che thing; also "that"
+0004	piqa	small word	we (with you)	inherited from *piqa	you and I
+0005	qieli	small word	we (without you)	inherited from *qēli	the others but not you
+0006	pieli	small word	you (many)	inherited from *pēli	
+0007	chie	small word	they	inherited from *čē, once "those (living)"	by gender: chie living, chi shades, chuo holy, chu things
+0008	chima	small word	this	inherited from *ťima	
+0009	lal	small word	that	inherited from *lalx	
+0010	k'el	small word	who	inherited from *kʰelk; who	differs from the common word púb
+0011	wane	small word	what	loan from 34.1 (*wáne*), old	
+0012	yot	small word	where	inherited from *yot	
+0013	wanekieb	small word	when	compound: what + day	
+0014	qiqa	small word	how	inherited from *qiqa	
+0015	nyakho	small word	why	inherited from *ňaxo	the old root looked like a foreign word; see newroots
+0016	ra	small word	not	inherited from *ra	stands before the verb
+0017	werle	small word	no	loan from 22.1 (*hwerl*), old	the bare refusal; with a verb use ra
+0018	k'uodro	small word	yes	inherited from *kʰōdro	
+0019	yol	small word	and	inherited from *yolk	
+0020	dar	small word	or	inherited from *darx	
+0021	nut	small word	if	inherited from *nūt	
+0022	t'an	small word	because	inherited from *tʰan	
+0023	brun	small word	all	inherited from *brunk	
+0024	ros	small word	some	inherited from *ros	
+0025	lat	small word	none	inherited from *lat	
+0026	khor	small word	other	inherited from *xort	
+0027	jum	small word	same	inherited from *ďum	
+0028	ur	small word	only	inherited from *hūr	
+0029	nyar	small word	again	inherited from *ňar	
+0030	khol	small word	very	inherited from *xol	
+0031	k'alda	small word	perhaps	inherited from *kʰalda; perhaps	differs from the common word tatí
+0032	chimti	small word	here	compound: this + the old place ending, old and worn	
+0033	ges	small word	there	inherited from *ges	
+0034	chimakieb	small word	now	compound: this + day, old and worn	
+0035	p'ut	small word	then	inherited from *pʰut	
+0036	pakhta	small word	soon	inherited from *pʰaxta	
+0037	k'lem	small word	long ago	inherited from *kʰlemb	
+0038	nyosi	small word	always	inherited from *ňosi; always	differs from the common word káqa
+0039	p'in	small word	never	inherited from *pʰīň	
+0040	t'om	small word	already	inherited from *tʰom	after the verb it marks an act as over and done
+0041	khush	small word	self	loan from Ward Tongue (*xūš* "self"), read from writing, late	
+0042	yob	number	one	inherited from *yob	
+0043	eg	number	two	inherited from *heg	
+0044	tokh	number	three	inherited from *tʰox	
+0045	rush	number	four	inherited from *ruš	
+0046	sut	number	five	drift: the word for "hand" covers it	the same word as "hand"
+0047	sutyo	number	six	inherited from *sutyob, once "hand-one"	
+0048	sute	number	seven	inherited from *sutheg, once "hand-two"	
+0049	sut'o	number	eight	inherited from *suttʰox, once "hand-three"	
+0050	sutru	number	nine	inherited from *sutruš, once "hand-four"	
+0051	was	number	ten	inherited from *wats	
+0052	goq	number	twenty	inherited from *goq	
+0053	k'olu	number	hundred	inherited from *kʰolu	
+0054	qalu	number	thousand	loan from 34.1 (*ʔalú* "a full net"), old	market word
+0055	drali	number	half	derived: cut + -i; half	differs from the common word mola
+0056	yobk'i	number	first	compound: one + head	"one-head"
+0057	mus	number	last	inherited from *mūts	
+0058	k'ler	number	many	inherited from *kʰlerd; many	differs from the common word lorm
+0059	p'erna	number	few	drift: once "shallow" (*pʰerna)	
+0060	k'ole	number	enough	loan from 34.1 (*kóle*), old	also the word that ends a haggle
+0061	tsuq	number	count	inherited from *tsūq	
+0062	p'ir	number	measure	inherited from *pʰird	
+0063	khap'i	number	heavy load (a unit)	loan from Ward Tongue (*xaphi* "a weight"), read from writing, late	
+0064	khurqa	number	a pace or arm's length (a unit)	inherited from *xureqa	
+0065	kiebt'or	number	a day's journey (a unit)	compound: day + go	
+0066	ege	number	pair	loan from Ward Tongue (*egē* "both, two together"), read from writing, late	
+0067	wosu	number	part, share	inherited from *wosu	
+0068	yuqa	noun (living)	person	inherited from *yūqa	
+0069	k'adra	noun (living)	man	inherited from *kʰadra	
+0070+0095	yuta	noun (living)	woman; wife	inherited from *yuta; woman; waha is only "wife"	differs from the common word waha
+0071	mepa	noun (living)	child	inherited from *mepa	
+0072	isa	noun (living)	boy	inherited from *isa	
+0073	nyulma	noun (living)	girl	drift: once "dove" (*ňulema)	
+0074	t'emi	noun (shade)	infant	inherited from *tʰemi	
+0075	yedro	noun (holy)	old person	inherited from *ēdro	
+0076	cheli	noun (shade)	name	inherited from *ťeli	
+0077	t'lul	noun (thing)	a people, folk	inherited from *tʰlūl	
+0078	qwits	noun (thing)	friend	loan from 11.1 (*qwits*), recent; friend; between men of the two peoples first, now of anyone	differs from the common word bìp
+0079+0080	yosh	noun (thing)	enemy; stranger	inherited from *yoš, once "enemy"	a stranger until the household has fed them; the war enemy is the same word
+0081	lasta	noun (living)	guest	inherited from *lasta	
+0082	qalke	noun (thing)	neighbour	loan from Ward Tongue (*qalk* "neighbour"), old	
+0083	khapo	noun (shade)	crowd	inherited from *xāpo; crowd	differs from the common word paibai
+0084	nyana	noun (living)	mother	imitative: a child's call; mother, in the house; ama is said of one's own dead	differs from the common word ama
+0085	t'ata	noun (living)	father	inherited from *tʰata	
+0086	kora	noun (living)	elder sibling	inherited from *kora	
+0087	ilda	noun (living)	younger sibling	inherited from *ilda	
+0088	brer	noun (thing)	son	inherited from *brertʰ	
+0089	p'al	noun (thing)	daughter	inherited from *pʰalp	
+0090	mes	noun (thing)	grandparent	inherited from *mes	
+0091	lur	noun (thing)	grandchild	inherited from *lūr	
+0092	k'uol	noun (thing)	mother's sibling	inherited from *kʰōlk	
+0093	kham	noun (thing)	father's sibling	inherited from *xam	
+0094	k'adra	noun (living)	husband	drift: the word for "man" covers it	"my man"
+0096	pesh	noun (thing)	parent-in-law	inherited from *kʷeš	
+0097	p'uro	noun (thing)	ancestor	inherited from *pʰurto, holy gender; the honoured dead	differs from the common word klémpúr
+0098	t'lorn	noun (thing)	clan, lineage	inherited from *tʰlorn	
+0099	pedra	noun (holy)	household	inherited from *kʷedra; household; "hamlet" in the south	differs from the common word bòlo
+0100	druterna	noun (living)	orphan	loan from Ward Tongue (*druterna* "orphan"), read from writing, late	
+0101	molalup	noun (thing)	widow, widower	compound: half + house	"half a house"
+0102	k'i	noun (shade)	head	inherited from *kʰiq	
+0103	tsan	noun (thing)	hair	inherited from *tsaň	
+0104	drup	noun (thing)	face	inherited from *drup	
+0105	chipie	noun (thing)	eye	inherited from *tsīb, the living plural "eyes"; eye	differs from the common word chib
+0106	t'ul	noun (thing)	ear	inherited from *tʰul	
+0107	quog	noun (thing)	nose	inherited from *qōg	
+0108	push	noun (thing)	mouth	inherited from *kʷuš	
+0109	tol	noun (thing)	tooth	inherited from *tol	
+0110	dar	noun (thing)	tongue	inherited from *darč	
+0111	ir	noun (thing)	neck	inherited from *hird	
+0112	sun	noun (living)	throat	inherited from *sūn; throat; lost in the south	differs from the common word písa
+0113	sosa	noun (living)	shoulder	inherited from *sosa	
+0114	k'il	noun (thing)	arm	inherited from *kʰīlb	
+0115	sut	noun (thing)	hand	inherited from *sut	
+0116	ara	noun (living)	finger	inherited from *ara	
+0117	p'esh	noun (thing)	nail, claw	inherited from *pʰeš	
+0118	muob	noun (thing)	chest	inherited from *mōb	
+0119	buli	noun (shade)	breast	loan from 34.1 (*ɓuli*), old	
+0120	k'lien	noun (thing)	back	inherited from *kʰlēn	
+0121+0443	mielq	noun (thing)	belly; inside	inherited from *mēlq, once "belly"	
+0122	pil	noun (thing)	heart	inherited from *kʷil	
+0123	qoq	noun (holy)	liver	inherited from *qoq	
+0124	sap	noun (thing)	lung	loan from Ward Tongue (*sap* "lung"), read from writing, late	healers' word; the country says "breath-bag"
+0125	p'ur	noun (thing)	bone	inherited from *pʰurt-, once "forebear"	the forebear root; the old bone word hel is lost
+0126	p'ik'	noun (thing)	skin, hide	loan from 11.1 (*pik'*), old; the hide of a beast; a person's skin is wul	differs from the common word wul
+0127	pilpum	noun (thing)	blood	compound: heart + water, old and worn	
+0128	pup	noun (thing)	flesh	inherited from *kʷupʰ	
+0129	nukhpa	noun (living)	fat	inherited from *nuxepa	
+0130	rul	noun (thing)	leg	inherited from *rul	
+0131	takh	noun (living)	knee	inherited from *tʰax	
+0132	jib	noun (thing)	foot	inherited from *ďib	
+0133	tsama	noun (living)	voice	inherited from *tsama	
+0134	osi	noun (shade)	breath	inherited from *hosi	
+0135	gap	noun (thing)	tear	inherited from *gap	
+0136	k'larna	noun (living)	sweat	inherited from *kʰlarna	
+0137	p'im	noun (thing)	spit	inherited from *pʰim	
+0138	p'urn	noun (thing)	urine	inherited from *pʰūrn	
+0139	ikhta	noun (living)	dung	inherited from *ixtart	
+0140	k'ato	noun (holy)	body	inherited from *kʰāto	
+0141	kirn	noun (thing)	tail	inherited from *kirn	
+0142	khilq	noun (thing)	horn	loan from 11.1 (*ḥiłq*), old; the horn on a person's head; a beast's is nuob	differs from the common word nuob
+0143	t'es	noun (thing)	wing	inherited from *tʰes	
+0144	bir	noun (thing)	feather	inherited from *gʷīr	
+0145	tsiel	noun (thing)	egg	inherited from *tsēlk	
+0146	chir	noun (thing)	scar	inherited from *ťirx	
+0147	luot	verb	see	inherited from *lōt-	
+0148	jaq	verb	look at	inherited from *ďaq-	
+0149	k'ob	verb	hear	inherited from *kʰob-	
+0150	mog	verb	listen	inherited from *mog-	
+0151	t'u	verb	smell	inherited from *tʰuq-; to smell	differs from the common word wuot
+0152	wuot	verb	touch	inherited from *wōt-; to touch; "to smell" in the south	differs from the common word sutpel
+0153	tub	verb	taste	inherited from *tub-	
+0154	tsom	verb	eat	inherited from *tsom-	
+0155	t'el	verb	drink	inherited from *tʰelb-	
+0156	dom	verb	bite	inherited from *dom-	
+0157	wer	verb	chew	inherited from *wert-	
+0158	p'om	verb	swallow	inherited from *pʰom-	
+0159	tsern	verb	suck	inherited from *tsern-	
+0160	kuosh	verb	breathe	inherited from *kōš-	
+0161	wekh	verb	cough	inherited from *wex-	
+0162	k'lan	verb	vomit	loan from Ward Tongue (*khlan* "vomit"), old	
+0163	nyap	verb	laugh	inherited from *ňapʰ-	
+0164	qer	verb	weep	inherited from *qerč-	
+0165	khel	verb	sing	inherited from *xel-	
+0166	nyol	verb	sleep	inherited from *ňol-	
+0167	nyoli	verb	dream	inherited from *ňoli	
+0168	qusnyel	verb	wake	compound: be born + climb; to wake	differs from the common word nyel
+0169	qus	verb	be born	inherited from *qus-	
+0170	qusam	verb	bear a child	derived: be born + -am	
+0171	sul	verb	grow	inherited from *sulk-	
+0172	t'uog	verb	live	inherited from *tʰōg-	
+0173+0184	t'or	verb	die; go	inherited from *tʰor-, once "go"	one word for going and dying; "he has gone" is all anyone says of a death
+0174	brul	verb	kill	inherited from *brul-	
+0175	khes	verb	be ill	inherited from *xets-	
+0176	k'uorn	verb	heal	inherited from *kʰōrn-	
+0177	tar	verb	ache	inherited from *tarč-	
+0178	lalt	verb	bleed	loan from Ward Tongue (*lalt* "bleed"), read from writing, late	healers' word
+0179	t'lal	verb	be tired	inherited from *tʰlalp-	
+0180	wash	verb	hunger	inherited from *wač-	the ch comes back before a vowel: wachu "was hungry"
+0181	k'uog	verb	thirst	inherited from *kʰōg-	
+0182	wen	verb	fear	inherited from *wen-	
+0183	tsob	verb	blush	inherited from *tsob-	
+0185	nek	verb	come	inherited from *nek-	
+0186	kheb	verb	walk	inherited from *xeb-	
+0187+0207	nyelq	verb	run; flee	inherited from *ňelq-, once "flee"	one word for running and running away
+0188	nyel	verb	climb	inherited from *ňelt-; to climb; "to wake" in the south	differs from the common word ler
+0189	relq	verb	fall	inherited from *relq-; to fall	differs from the common word dèqá
+0190	pos	verb	jump	inherited from *kʷos-	
+0191	pumkheb	verb	swim	compound: water + walk	
+0192	ler	verb	fly	inherited from *ler-; to fly; "to climb" in the south	differs from the common word nelt
+0193	pesh	verb	crawl	inherited from *kʷeč-	
+0194	t'al	verb	dance	inherited from *tʰald-	
+0195	t'am	verb	stand	inherited from *tʰamb-	also "to be (in a place)", of things that stand
+0196	nyer	verb	sit	inherited from *ňerx-	
+0197	lel	verb	lie	inherited from *lelg-	
+0198	ron	verb	hang	inherited from *ron-	
+0199	meg	verb	turn	inherited from *meg-	
+0200	t'lum	verb	return	inherited from *tʰlum-	
+0201	pen	verb	arrive	inherited from *kʷeň-	
+0202	mew	verb	leave	inherited from *mew-	
+0203	chuo	verb	enter	inherited from *ťōw-; to go in	differs from the common word bèrn
+0204	p'al	verb	go out	inherited from *pʰal-	
+0205	k'er	verb	follow	inherited from *kʰer-; to follow	differs from the common word yusha
+0206	en	verb	lead	inherited from *heň-	
+0208	jam	verb	hide	inherited from *ďam-	
+0209	t'ut	verb	seek	inherited from *tʰut-	
+0210	t'lus	verb	find	inherited from *tʰlus-	
+0211	il	verb	lose	inherited from *il-	
+0212	sokh	verb	stay	inherited from *sox-	
+0213	p'em	verb	meet	inherited from *pʰem-	
+0214	tsuor	verb	pass by	inherited from *tsōrtʰ-	
+0215	t'on	verb	cross over	inherited from *tʰoň-	
+0216	om	verb	hold	inherited from *hom-	
+0217	qem	verb	take	inherited from *qem-	before a noun it marks what is acted on when that noun is put first
+0218	ral	verb	give	inherited from *ral-	before a noun, ral is also "for": ral meba, "for the child"
+0219	pel	verb	put	inherited from *kʷelp-	
+0220	quor	verb	carry	inherited from *qōrx-; to carry	differs from the common word kíqi
+0221	sel	verb	throw	inherited from *sel-	
+0222	omnek	verb	pull	compound: hold + come	
+0223	ren	verb	push	inherited from *ren-	
+0224	mulq	verb	tie	inherited from *mulq-	
+0225	qak	verb	untie	inherited from *qak-	
+0226	dral	verb	cut	inherited from *dralk-	also "to decide": one cuts a case
+0227	qel	verb	split	inherited from *qelk-	
+0228	k'let	verb	break	inherited from *kʰlet-	
+0229	drer	verb	hit	inherited from *drerč-	
+0230	tasamb	verb	rub	loan from Ward Tongue (*tasamb* "make smooth"), read from writing, late	
+0231	k'erch	verb	scratch	loan from Ward Tongue (*kherč* "scratch"), read from writing, late	
+0232	gor	verb	wash	inherited from *gortʰ-	
+0233	im	verb	wipe	inherited from *im-	
+0234	sulq	verb	press, squeeze	inherited from *sulq-	
+0235	ig	verb	fold	inherited from *ig-	
+0236	beb	verb	open	inherited from *gʷeb-	
+0237	bal	verb	shut	inherited from *balb-	
+0238	k'o	verb	dig	inherited from *kʰoq-	
+0239	bel	verb	cover	inherited from *gʷel-	
+0240	bern	verb	fill	inherited from *gʷern-; to fill; "to enter" in the south	differs from the common word sil
+0241	tsub	verb	pour	inherited from *tsūb-	
+0242	multsub	verb	mix	compound: tie + pour	
+0243	jer	verb	make	inherited from *ďerx-	
+0244	dem	verb	use	drift: once "ride" (*dem)	
+0245	dru	verb	mend	inherited from *drux-	
+0246	qen	verb	sew	inherited from *qen-	
+0247	khub	verb	weave	inherited from *xub-	
+0248	wow	verb	plait	drift: once "thread" (*wow)	
+0249	gret	verb	beat with a hammer	inherited from *gretʰ	new root; see newroots
+0250	kher	verb	burn (something)	inherited from *xer-	
+0251	ruot	verb	cook	inherited from *rōt-	
+0252	kheraruot	verb	roast	compound: fire + cook	
+0253	khirm	verb	boil	loan from 22.1 (*hyirm*), old	
+0254	qor	verb	grind	inherited from *qord-	
+0255	kuk'a	verb	sharpen	loan from the older people of the land (drum-word "stone + brow"), old	
+0256	p'ep	verb	light (a fire)	inherited from *pʰep-	
+0257	joq	verb	put out (a fire)	inherited from *ďoq-	
+0258	dam	verb	know	inherited from *damb-	
+0259	um	verb	think	inherited from *hum-; to think	differs from the common word wowe
+0260	k'otlot	verb	understand	loan from Ward Tongue (*khotlōt* "deep-see"), read from writing, late	
+0261	ker	verb	remember	inherited from *ker-	
+0262	dror	verb	forget	inherited from *drord-; to forget	differs from the common word gùtá
+0263	nyem	verb	learn	inherited from *ňem-	
+0264	t'ol	verb	teach	inherited from *tʰol-	
+0265	rul	verb	want	inherited from *rulk-	
+0266	tser	verb	love	inherited from *tsertʰ-	
+0267	drel	verb	hate	inherited from *drelk-	
+0268	mos	verb	hope	inherited from *mots-	
+0269	qol	verb	trust	inherited from *qol-	
+0270	kwob	verb	be angry	loan from Ward Tongue (*kwob* "be angry"), read from writing, late	
+0271	rakh	verb	be ashamed	inherited from *rax-	
+0272	born	verb	be glad	inherited from *born-	
+0273	k'lo	verb	grieve	inherited from *kʰloq-	
+0274+0275	khab	verb	say; speak	inherited from *xab-	
+0276	wor	verb	ask	inherited from *hōrč-	
+0277	t'lor	verb	answer	inherited from *tʰlor-	
+0278	khul	verb	call	inherited from *xūlx-	
+0279	khapo	verb	shout	drift: once "crowd" (*xāpo)	to make the noise of a crowd
+0280	ul	verb	whisper	inherited from *hūl-	
+0281	tsuq	verb	tell a story	drift: once only "count"	to tell the tale is to count it out
+0282	t'ag	verb	promise	inherited from *tʰag-	
+0283+0391+1147	k'laro	verb	lie, deceive; false; thin, bad ground	drift: once "thin, bad ground" (*kʰlāro)	thin, bad ground first; then anything that will not bear weight: a lie, a false friend. The old word for false, chosu, is lost
+0284	yesto	verb	praise	drift: once "top, summit" (*ēsto)	
+0285	k'ur	verb	mock	inherited from *kʰurd-	
+0286	dog	verb	curse (swear at)	inherited from *dog-	
+0287	dreg	verb	thank	drift: the word for "debt of thanks" covers it	"I owe it you" is the only thanks there is
+0288	ken	verb	greet	inherited from *ken-	
+0289	kul	verb	agree	inherited from *kulp-	
+0290	pushnyuoto	verb	quarrel	compound: mouth + war	"mouth-war"
+0291	tsel	verb	play	inherited from *tsel-	
+0292	jel	verb	joke	inherited from *ďelk-	
+0293	ug	verb	be, exist	inherited from *hug-	
+0294	wer	verb	become	inherited from *werd-	
+0295	tsew	verb	have	inherited from *tsew-	
+0296	desa	verb	be like	drift: once "pair" (*desa)	
+0297	brol	verb	be able	inherited from *brol-	
+0298	lesh	verb	must	inherited from *leš-	
+0299	bebqem	verb	begin	compound: open + take	
+0300	sup	verb	end	inherited from *sūpʰ-	
+0301	qush	verb	happen	inherited from *qūš-	
+0302	p'el	verb	wait	inherited from *pʰelk-	
+0303	chol	verb	change	inherited from *ťolk-	
+0304	khet	verb	help	inherited from *xet-	
+0305	is	verb	hinder	inherited from *is-	
+0306	ler	verb	share	inherited from *lert-	
+0307	qaw	verb	belong	inherited from *qaw-	
+0308	yero	noun (holy)	sun	inherited from *ēro	
+0309+0347	luoro	noun (holy)	the great moon; month (great moon)	inherited from *lōro	a month is 35 days
+0310	tisa	noun (living)	the small moon	inherited from *tisa	with a living ending, it makes "quick, fickle"
+0311	duos	noun (thing)	star	inherited from *dōs	
+0312+0314	nyuo	noun (holy)	sky; rain	inherited from *ňōw, once "sky"	"the sky comes" is "it rains"; the old rain word lives on only as Ulo, the Rain as a power
+0313	ul	noun (thing)	cloud	inherited from *hulp	
+0315	k'wit	noun (thing)	snow	loan from 11.1 (*k'wit*), old; snow that lies; falling snow is pol	differs from the common word pól
+0316	p'ama	noun (thing)	ice	inherited from *pʰama; ice; the south, which hardly sees it, says "the sharp"	differs from the common word kór
+0317	rish	noun (thing)	frost	inherited from *riš	
+0318	pikhta	noun (living)	hail	drift: once "pumice" (*kʷixta)	
+0319	t'ieb	noun (thing)	fog, mist	inherited from *tʰēb	
+0320	buchkwum	noun (thing)	dew	loan from Ward Tongue (*bučkwum* "night + water"), read from writing, late	
+0321	qash	noun (thing)	wind	inherited from *qaš	ghost stories use the same word for a ghost's passing
+0322	loko	noun (holy)	storm	loan from 34.1 (*lóko*), old	seasonal storms come from the sea, and so did the word
+0323	nyuotsama	noun (living)	thunder	compound: sky + voice	
+0324	tsuna	noun (living)	lightning	inherited from *tsuna	
+0325	mub	noun (thing)	rainbow	inherited from *mūb	
+0326	khera	noun (living)	fire	inherited from *xera	
+0327	kheradar	noun (thing)	flame	compound: fire + tongue	"fire-tongue"
+0328	t'lemi	noun (shade)	smoke	inherited from *tʰlemi	
+0329	kherajal	noun (thing)	ash	compound: fire + dust	
+0330	pora	noun (living)	ember	inherited from *kʷora	
+0331	wol	noun (thing)	light	inherited from *wolg	
+0332	je	noun (thing)	dark	inherited from *ďex	
+0333+1140	chikhta	noun (living)	shadow; soul or self	inherited from *tsixta, once "shadow"	one's shadow is oneself: one does not step on it
+0334	gosu	noun (thing)	heat	inherited from *gosu	
+0335	tipa	noun (living)	cold	inherited from *tipa	
+0336	kielq	noun (thing)	an eclipse	inherited from *kēlq	
+0337	p'ata	noun (living)	the two moons full together	inherited from *pʰata	
+0338	kieb	noun (thing)	day	inherited from *kēb	
+0339	kiebra	noun (living)	night	compound: day + not, old and worn	
+0340	khista	noun (living)	dawn	inherited from *xista	
+0341+0460	iqa	noun (living)	noon; south	inherited from *iqa, once "noon"	where the sun stands at noon
+0342	k'ep	noun (thing)	dusk	loan from Ward Tongue (*khēp* "dusk"), read from writing, late	
+0343	silq	noun (thing)	yesterday	inherited from *sīlq	
+0344	los	noun (thing)	today	inherited from *los	
+0345	k'ok	noun (thing)	tomorrow	loan from Ward Tongue (*khok* "tomorrow"), read from writing, late	
+0346	nase	noun (thing)	week of the market or the rite	loan from 34.1 (*náse* "(market turn)"), old	
+0348	kumta	noun (living)	round of the small moon	inherited from *kumeta	
+0349	qab	noun (thing)	year	inherited from *qāb	
+0350	qabwosu	noun (living)	season	compound: year + share; there are four	differs from the common word qabmola
+0351	bildamola	noun (living)	dry season	compound: dry + half	
+0352	daga	noun (living)	wet season	unknown: old farmers' word, taken in with the rains	
+0353	t'un	noun (thing)	winter	inherited from *tʰunk	
+0354	kham	noun (thing)	spring	inherited from *xām	
+0355	ila	noun (living)	summer	inherited from *ilan	
+0356	mut	noun (thing)	autumn	inherited from *mut	
+0357	qabtsuq	noun (thing)	age, era	compound: year + count	
+0358	qil	quality	big	inherited from *qīlk	
+0359	jata	quality	small	inherited from *ďata	
+0360	khuqa	quality	long	inherited from *xuqa	
+0361	brash	quality	short	inherited from *brāš	
+0362	chin	quality	tall	inherited from *ťiň	
+0363	lim	quality	wide	inherited from *lim	
+0364	t'lut	quality	narrow	inherited from *tʰlut	
+0365	dela	quality	thick	inherited from *dela	
+0366	p'ok	quality	thin	inherited from *pʰok	
+0367	k'ot	quality	deep	inherited from *kʰot	
+0368	rak'ot	quality	shallow	compound: not + deep	
+0369	muqa	quality	full	inherited from *muqa	
+0370+0424	pom	quality	empty; hollow	inherited from *kʷomb, once "hollow"	
+0371	khap	quality	heavy	inherited from *xapʰ	
+0372	bras	quality	light in weight	inherited from *brāts	
+0373+0392	p'ir	quality	hard; strong	inherited from *pʰirč, once "strong"	of wood, ground and people alike
+0374	wisa	quality	soft	inherited from *wisa	
+0375	soka	quality	rough	inherited from *soka	
+0376	tasa	quality	smooth	inherited from *tasa	
+0377	k'or	quality	sharp	inherited from *kʰortʰ; sharp; "ice" in the south	differs from the common word tigi
+0378	khodra	quality	blunt	inherited from *xodra	
+0379	khun	quality	wet	inherited from *xūn; wet	differs from the common word bàgù
+0380	bilda	quality	dry	inherited from *bilda	
+0381	t'uso	quality	hot	inherited from *tʰūso	new root; see newroots
+0382	tokhti	quality	cold to the touch	inherited from *tʰoxti	
+0383	qasta	quality	warm	inherited from *qasta	
+0384	nera	quality	cool	drift: once "dew" (*nera)	
+0385+0387	roq	quality	new; young	inherited from *roq, once "new"	
+0386	khosh	quality	old (of things)	drift: once "ruin" (*xoš)	
+0388	yeso	quality	good	inherited from *ēso	
+0389	nokhu	quality	bad	inherited from *noxu	
+0390	p'ar	quality	true	inherited from *pʰarč	
+0393	jol	quality	weak	inherited from *ďol	
+0394	rodra	quality	fast	inherited from *rodra	
+0395	t'lus	quality	slow	inherited from *tʰlūs	
+0396	madra	quality	clean	inherited from *madra	
+0397	kab	quality	dirty	inherited from *kāb	
+0398	k'u	quality	beautiful	inherited from *kʰūq	
+0399	lila	quality	ugly	inherited from *lila	
+0400	kiq	quality	straight	inherited from *kīq	
+0401	nara	quality	crooked	inherited from *nara	
+0402	diesh	quality	round	inherited from *dēš	
+0403	ika	quality	flat	inherited from *ika	
+0404	chogwer	quality	ripe	compound: red + become	
+0405	jul	quality	rotten	inherited from *ďul	
+0406	resh	quality	raw	inherited from *reš	
+0407	tsul	quality	sweet	inherited from *tsuld	
+0408	khiesi	quality	salty	derived: salt + -i	
+0409	khosta	quality	bitter	inherited from *xosta	
+0410	tsamq	quality	sour	inherited from *tsamq	new root; see newroots
+0411	ush	quality	loud	inherited from *huš	
+0412	dalq	quality	silent	inherited from *dalq	
+0413	dati	quality	wild	loan from the older people of the land (drum-word "scrub, bush"), old	
+0414	chil	quality	tame	inherited from *tsilk	
+0415	luor	quality	rich	inherited from *lōrtʰ	
+0416	khush	quality	poor	inherited from *xuš	
+0417	rel	quality	brave	inherited from *rel	
+0418	meqa	quality	wise	inherited from *meqa	
+0419	nin	quality	foolish	inherited from *niň	once kindly said: the simple belong to the Rain
+0420	pilyeso	quality	kind	compound: heart + good	
+0421	puolq	quality	cruel	inherited from *kʷōlq	
+0422	wala	quality	holy, set apart	inherited from *wala	
+0423	k'lil	quality	alone	inherited from *kʰlīlq	
+0425	tsag	quality	steep	inherited from *tsag	
+0426	khiq	quality	shining	inherited from *xīq	
+0427	alo	quality	broken	inherited from *hālo	
+0428	rakema	quality	left	compound: not + right	
+0429	kema	quality	right	inherited from *kema	
+0430	k'ir	quality	white	inherited from *kʰirx	
+0431	cheshi	quality	black	inherited from *ťeši	
+0432	chog	quality	red	inherited from *ťog	also "handsome", of people and cloth
+0433+0434	tep	quality	green; yellow	inherited from *tepʰ, once "yellow"	young rice and ripe rice are one colour with two names for the stage: "wet tep", "dry tep"
+0435	nowa	quality	blue	loan from Ward Tongue (*nōwa* "of the sky"), read from writing, late	
+0436	tish	quality	brown	inherited from *tīš	
+0437	lolq	quality	grey	inherited from *lolq	
+0438	nyal	quality	violet	inherited from *ňalx	
+0439	titi	quality	spotted	loan from the older people of the land (drum-word "star"), old	
+0440	k'ip	quality	striped	loan from Ward Tongue (*khiph* "striped"), read from writing, late	
+0441	jil	noun	up, above	inherited from *ďīlp	
+0442	yula	noun	down, below	inherited from *yula	
+0444	khem	noun	outside	inherited from *xem	
+0445	ipa	noun	front	inherited from *ipa	
+0446	yusha	noun	behind	inherited from *yūša	
+0447	rel	noun	near	inherited from *relb	
+0448	lul	noun	far	inherited from *lulk	
+0449	pet	noun	middle	inherited from *kʷet	
+0450	yepo	noun	edge	inherited from *ēpo	
+0451	liema	place word	side	loan from 22.1 (*lêma*), old	
+0452	supa	noun	end, tip	inherited from *supa	
+0453	nyoqu	noun	bottom, base	inherited from *ňoqu	
+0454	yesto	place word	top, summit	inherited from *ēsto; top	differs from the common word nóge
+0455	qusa	place word	between	loan from 34.1 (*ʔusá*), old	
+0456	melq	noun	around	inherited from *melq	
+0457	yor	noun	sunrise side (east)	inherited from *yor	
+0458	yerodeqa	place word	sunset side (west)	compound: sun + fall	
+0459	bon	noun	north	inherited from *bon	
+0461	koqa	noun	upstream	inherited from *koqa	
+0462	tsub	noun	downstream	inherited from *tsub	
+0463	qekhi	place word	inland	loan from 34.1 (*ʔéhi*), old	
+0464	ul	noun	seaward	inherited from *hulg	
+0465	ish	noun	this side	inherited from *hīš	
+0466	k'lon	noun	the far side	inherited from *kʰlon	
+0467	yiesho	place word	the frame the language itself uses (wind, slope, bank)	drift: once "confluence" (*yēšo)	the language points by the river: upstream, downstream, this bank, far bank
+0468	pum	noun (thing)	water	inherited from *kʷum	
+0469	yuka	noun (living)	river	inherited from *yuka	
+0470	mugo	noun (holy)	great river	loan from Ward Tongue (*mūgo* "river as a god"), read from writing, late	a river that ships use
+0471	gera	noun (living)	stream, brook	inherited from *gera	
+0472	k'ush	noun (thing)	spring, source	inherited from *kʰūš	
+0473	yulda	noun (living)	seasonal stream, dry bed	inherited from *yulda	
+0474	yukak'i	noun (shade)	headwaters	compound: river + head	
+0475	sal	noun (thing)	tributary	inherited from *sal	
+0476	yukap'em	noun (thing)	confluence	compound: river + meet	
+0477	qelkmug	noun (thing)	river fork	loan from Ward Tongue (*qelkmūg* "split water"), read from writing, late	
+0478	yukapush	noun (thing)	river mouth	compound: river + mouth	
+0479	tila	noun (living)	delta	inherited from *tila	
+0480	t'uoro	noun (holy)	estuary	inherited from *tʰōro	
+0481	kum	noun (thing)	meander, bend	inherited from *kum	
+0482	kul	noun (thing)	oxbow	inherited from *kuld	
+0483	nyur	noun (thing)	ford	inherited from *ňurd	
+0484	t'ursa	noun (living)	rapids	inherited from *tʰuresa	
+0485	rug	noun (thing)	waterfall	inherited from *rug	
+0486	k'uk	noun (thing)	gorge	loan from 11.1 (*q'uk*), old	
+0487	lako	noun (holy)	river island	inherited from *lāko	
+0488	khus	noun (thing)	sandbar	inherited from *xuts	
+0489	t'al	noun (thing)	bank (of a river)	inherited from *tʰalb	
+0490	wiela	noun (living)	floodplain	loan from 22.1 (*hwêla*), old	
+0491	yukachin	noun (thing)	flood	compound: river + tall	
+0492	jeryuka	noun (living)	canal	compound: make + river	
+0493	qotu	noun (thing)	ditch	inherited from *qotu	
+0494	t'adro	noun (holy)	dam, weir	inherited from *tʰādro	
+0495	tuq	noun (thing)	pool	inherited from *tuq	
+0496	mama	noun (living)	pond	inherited from *mama	
+0497	saqo	noun (holy)	lake	inherited from *sāqo	
+0498	luurn	noun (thing)	lake with no outlet	loan from 22.1 (*lûrna*), recent; a lake of the lake country	differs from the common word saqobàl
+0499	pab	noun (thing)	lagoon	inherited from *kʷab	
+0500	t'ora	noun (living)	marsh	inherited from *tʰora	
+0501	wult'ora	noun (living)	reed swamp	compound: reed + marsh	
+0502	ol	noun (thing)	bog	inherited from *holp	
+0503	lita	noun (living)	well	inherited from *lita	
+0504	tsesa	noun (living)	hot spring	inherited from *tsesa	
+0505	ker	noun (thing)	still water, slack	inherited from *kerč	
+0506	pum-meg	noun (thing)	whirlpool	compound: water + turn	
+0507	t'onti	noun (shade)	wide water crossing, ferry place	loan from Ward Tongue (*thonti* "crossing-place"), read from writing, late	
+0508+0554	bam	noun (thing)	earth, ground; clay	inherited from *bam, once "earth"	
+0509	t'aqa	noun (living)	land, country	inherited from *tʰaqa	
+0510	tl'ukh	noun (thing)	mountain	loan from 11.1 (*tł'ux̱*), old; mountain; ban is kept for a mountain that is a god	differs from the common word bàng
+0511	khula	noun (living)	mountain range	loan from 34.1 (*húla*), old	
+0512	k'uqs	noun (thing)	peak	loan from 11.1 (*k'uqs*), old	differs from the common word dràsh
+0513	dor	noun (thing)	ridge	inherited from *dord	
+0514	ch'iqt'	noun (thing)	saddle, pass	loan from 11.1 (*ch'iq't'*), old	differs from the common word chal
+0515	dum	noun (thing)	spur	inherited from *dum	
+0516	tlukht	noun (living)	slope	loan from 11.1 (*tłuxt*), old	differs from the common word kega
+0517	bangjib	noun (thing)	foot of a mountain	compound: mountain + foot	
+0518	tsol	noun (thing)	hill	inherited from *tsolk	
+0519	ralda	noun (living)	low round hill	drift: once "breast" (*ralda)	
+0520	k'uon	noun (thing)	lone hill	inherited from *kʰōn	
+0521	nul	noun (thing)	plateau, tableland	inherited from *nulx	
+0522	khipt	noun (living)	cliff	loan from 11.1 (*x̱ip't*), old	differs from the common word yudrà
+0523	geri	noun (shade)	ledge, terrace	inherited from *geri	
+0524	tie	noun (thing)	valley	inherited from *tʰēx	
+0525	im	noun (thing)	side valley	inherited from *him	
+0526	ikha	noun (living)	hollow, basin	inherited from *ixa	
+0527	khur	noun (thing)	cave	inherited from *xurtʰ	
+0528	yots	noun (thing)	overhang	loan from Ward Tongue (*yots* "overhang"), read from writing, late	
+0529	joqi	noun (shade)	sinkhole	inherited from *ďoqi	
+0530	p'epa	noun (living)	ravine	inherited from *pʰepa	
+0531	susu	noun (thing)	boulder	loan from 34.1 (*súsu*), old	
+0532	kukh	noun (thing)	stone	inherited from *kux	
+0533	jim	noun (thing)	gravel	drift: once "nut" (*ďīm)	
+0534	luq	noun (thing)	scree	loan from 7.1 (*luq'*), old	
+0535	nis	noun (thing)	landslide	inherited from *nis	
+0536	tsasta	noun (living)	sunny side	inherited from *tsasta	
+0537	nyuosto	noun (holy)	shaded side	inherited from *ňōsto	
+0538	gau	noun (thing)	crater	loan from the older people of the land (drum-word "gourd"), old	
+0539	dil	noun (thing)	earthquake	inherited from *dīlx	
+0540	ikat'aqa	noun (living)	plain	loan from Ward Tongue (*ikathaqa* "flat land"), read from writing, late	
+0541	t'ig	noun (thing)	meadow	inherited from *tʰīg	
+0542	dol	noun (thing)	pasture	inherited from *dolb	
+0543	chop	noun (thing)	steppe	inherited from *ťopʰ	
+0545	rap'or	noun (thing)	waste ground	compound: not + field	"not-field"
+0546	nesh	noun (thing)	clearing	loan from Ward Tongue (*neš* "clearing"), old	
+0547	sen	noun (thing)	burnt ground	inherited from *senk	
+0548	esh	noun (thing)	forest	inherited from *heš	
+0549	lew	noun (thing)	grove	inherited from *lew	
+0550	delaesh	noun (thing)	dense wood, thicket	loan from Ward Tongue (*delaeš* "thick forest"), read from writing, late	
+0551	yort	noun (thing)	edge of the forest	loan from Ward Tongue (*yort* "edge of the forest"), read from writing, late	
+0552	sum	noun (thing)	lone tree	inherited from *sum	
+0553	bampum	noun (thing)	mud	compound: earth, ground + water	
+0555	yiero	noun (holy)	sand	inherited from *yēro	
+0556	rem	noun (thing)	silt	inherited from *rem	
+0557	kier	noun (thing)	black soil	inherited from *kērč	
+0558	san	noun (thing)	red soil	inherited from *sank	
+0559	k'irkukh	noun (thing)	chalk, pale rock	compound: white + stone	
+0560	qish	noun (thing)	salt pan	inherited from *qiš	
+0561	jal	noun (thing)	dust	inherited from *ďalp	
+0562	p'or	noun (thing)	field	inherited from *pʰord	
+0563	t'lew	noun (thing)	fallow	inherited from *tʰlew	
+0564	p'ordgeri	noun (shade)	terrace field	loan from Ward Tongue (*phordgeri* "field-ledge"), read from writing, late	
+0565	t'os	noun (thing)	orchard	inherited from *tʰos	
+0566	tudrela	noun (living)	garden	inherited from *tudrela	
+0567	p'ash	noun (thing)	hedge, boundary strip	inherited from *pʰaš	
+0568	lome	noun (thing)	sea	loan from 34.1 (*lóme*), old	the ancestors had no sea; the seafarers gave the word before the branch split
+0569	para	noun (living)	open sea	inherited from *kʷara, once "wide water"	the sea out of sight of land
+0570	lomeyepo	noun (holy)	coast, shore	compound: sea + edge	
+0571	lomeyiero	noun (holy)	beach	compound: sea + sand	
+0572	bosa	noun (living)	cape	loan from 34.1 (*ɓosá*), old	
+0573	opir	noun (thing)	peninsula	compound: island + neck	
+0574	lomek'il	noun (thing)	bay	compound: sea + arm	
+0575	khikha	noun (living)	gulf	loan from 34.1 (*hiha*), old	
+0576	lomet'lut	noun (thing)	strait	compound: sea + narrow	
+0577	ob	noun (thing)	island	inherited from *hob	
+0578	nusu	noun (thing)	islet	loan from 34.1 (*núsu*), old	
+0579	sakha	noun (living)	chain of islands	loan from 34.1 (*safá*), old	
+0580	bosi	noun (shade)	reef	loan from 34.1 (*ɓosi*), old	
+0581	mur	noun (thing)	sea cliff	inherited from *mur	
+0582	lomekhur	noun (thing)	sea cave	compound: sea + cave	
+0583	khesh	noun (thing)	tidal flat	inherited from *xeš	
+0584	dowe	noun (thing)	salt marsh	loan from 34.1 (*ɗówe*), old	
+0585	lowa	noun (living)	harbour	loan from 34.1 (*lówa* "(sheltered water)"), old	
+0586	loqa	noun (living)	anchorage	loan from 34.1 (*loʔa*), old	
+0587	lomeyuka	noun (living)	current	compound: sea + river	
+0588	lomeosi	noun (shade)	tide	compound: sea + breath	"the sea's breath"
+0589	pewi	noun (shade)	the double spring tide	loan from 34.1 (*pewí*), old	the great pull, when both moons draw together
+0590	yielto	noun (holy)	ebb	inherited from *yēlto	
+0591	nurn	noun (thing)	wave	drift: once "surf" (*nurn)	
+0592	khose	noun (thing)	surf	loan from 34.1 (*hose*), old	
+0593	kheso	noun (holy)	foam	loan from 34.1 (*hesó*), old	
+0594	skakhte	noun (thing)	shoal	loan from 11.1 (*sk'ax̱t'*), old	
+0595	lire	noun (thing)	the drop to deep water	loan from 34.1 (*líre*), old	
+0611	nin	noun (thing)	snowfield	loan from Ward Tongue (*nīn* "snowfield"), read from writing, late	
+0612	p'olbam	noun (thing)	snow on the ground	compound: snow + earth, ground	
+0614	rishbam	noun (thing)	frozen ground	compound: frost + earth, ground	
+0616	k'oryepo	noun (holy)	ice edge	compound: ice + edge	
+0619	k'el	noun (thing)	northern forest	inherited from *kʰel	
+0620	mal	noun (thing)	thaw	inherited from *malp	
+0623	k'wut	noun (thing)	sledge road	loan from 11.1 (*k'wut*), old	differs from the common word kál
+0625	sul	noun (thing)	rainforest	inherited from *sul	
+0626	k'arn	noun (thing)	canopy	inherited from *kʰarn	
+0627	qesh	noun (thing)	forest floor	inherited from *qeš	
+0628	norkhuqa	noun (living)	liana	compound: vine + long	
+0629	bikhe	noun (thing)	buttress root	loan from 34.1 (*ɓife*), old	
+0630	k'on	noun (thing)	flooded forest	inherited from *kʰoň	
+0631	khuna	noun (living)	mangrove	loan from 22.1 (*fûna*), old	
+0632	yuna	noun (living)	cloud forest	inherited from *yuna	
+0633	gupau	noun (thing)	giant tree	loan from the older people of the land (drum-word "deep chamber + the whole drum"), old	
+0634	t'eg	noun (thing)	bamboo or cane	inherited from *tʰeg	
+0635	tuosh	noun (thing)	tree fern	inherited from *tōš	
+0636	pargap	noun (thing)	leaf rain, drip	compound: leaf + tear	"leaf-tear"
+0637	teb	noun (thing)	volcano	inherited from *teb	
+0638	dieg	noun (thing)	lava	drift: once "flame" (*dēg)	once "flame"; the running rock
+0639	nald	noun (thing)	hardened lava	loan from Ward Tongue (*nald* "hardened lava"), read from writing, late	
+0640	nyesti	noun (shade)	steam vent	inherited from *ňesti	
+0641	braskukh	noun (thing)	pumice	compound: light in weight + stone	
+0642	nyela	noun (living)	ash fall	inherited from *ňela	
+0643	t'lara	noun (living)	crater lake	loan from Ward Tongue (*thlara* "crater lake"), read from writing, late	
+0644	tepjal	noun (thing)	sulphur	compound: yellow + dust	
+0645	sir	noun (thing)	obsidian	inherited from *sirt	
+0646	lupqub	noun (thing)	homestead	compound: house + hearth; homestead	differs from the common word nyiew
+0647	pedra	noun (living)	hamlet	drift: once "household" (*kʷedra)	
+0648	sar	noun (thing)	village	inherited from *sartʰ	also the people of one place: "all the sar came"
+0649	duslo	noun (holy)	market town	loan from 34.1 (*ɗusiló* "market place"), old	
+0650	qilsar	noun (thing)	town	compound: big + village	
+0651	tautau	noun (thing)	city	loan from the older people of the land (drum-word "(a chord struck twice; the sense is lost)"), old	
+0652	qamle	noun (thing)	capital, seat	loan from 34.1 (*ʔámole* "(where the lord's boats lie)"), old	
+0653	sas	noun (thing)	quarter of a town	loan from 11.1 (*sats*), old	
+0654	lupkhol	noun (thing)	street	compound: house + road	
+0655	bush	noun (thing)	square	drift: once "camp" (*būš)	
+0656	khol	noun (thing)	road	inherited from *xold	
+0657	wat	noun (thing)	path	drift: once "crossroads" (*wat)	
+0658	lus	noun (thing)	crossroads	drift: once "river fork" (*lus)	
+0659	t'onul	noun (thing)	bridge	loan from Ward Tongue (*thonul* "the crossing one"), read from writing, late	
+0660	bebpush	noun (thing)	gate	compound: open + mouth	"open-mouth"
+0661	kudor	noun (thing)	wall	compound: stone + ridge	
+0662	yolq	noun (thing)	tower	inherited from *yolq	
+0663	lera	noun (living)	fort	inherited from *lera	
+0664	wosh	noun (thing)	camp	drift: once "bed" (*hōč)	
+0665	lastalup	noun (thing)	way station, inn	loan from Ward Tongue (*lastaluph* "guest + house"), read from writing, late	
+0666	droru	noun (thing)	mill	inherited from *droru	
+0667	keq	noun (thing)	kiln	drift: once "roast" (*keq-)	
+0668	k'otkhurt	noun (thing)	mine	loan from Ward Tongue (*khotxurth* "deep + cave"), read from writing, late	
+0669	luk	noun (thing)	quarry	loan from 11.1 (*łuk*), old	
+0670	kekhta	noun (living)	salt works	inherited from *kʰexta	
+0671	pala	noun (living)	granary	inherited from *kʷala	
+0672	rob	noun (thing)	landing	drift: once "coast, shore" (*rob)	
+0673	yepot'aqa	noun (living)	border	compound: edge + land, country	
+0674	weka	noun (living)	border stone	inherited from *weka	
+0675	derla	noun (living)	ruin	loan from 22.1 (*derla*), old	
+0676	tlikh	noun (shade)	mound over a ruin	loan from 11.1 (*tł'ix*), old	
+0677	nukha	noun (living)	grave	loan from 34.1 (*nufá*), old	
+0678	ekto	noun (holy)	graveyard	loan from Ward Tongue (*ēxto* "graveyard"), read from writing, late	
+0679	kati	noun (shade)	shrine	loan from the older people of the land (drum-word "fire"), old	a shrine is known by its lamp
+0680	kharolup	noun (thing)	temple	compound: power, god + house	
+0681	khelmi	noun (shade)	watch hill	loan from 22.1 (*felmi*), old	
+0682	nyesh	noun (thing)	abandoned village	drift: once "clearing" (*ňeš)	"clearing" once; now the clearing left when a village has gone
+0683	palda	noun (living)	new settlement	inherited from *kʷalda	
+0684	drekhat'aqa	noun (living)	land held by a lord	compound: lord + land, country	
+0685	besa	noun (living)	common land	inherited from *besa	
+0686	lir	name part	place of	loan from 22.1 (*lîr* "(place)"), old	ends names: -lir
+0687	tlu	name part	people of	drift: once "folk" (tlúl), worn at the end of names	ends names: -tlu
+0688	taq	name part	land of	compound: land (táqa), worn at the end of names	ends names: -tǎ
+0689	ji	name part	upper	compound: up (jìl), worn before a name	begins names: jì-
+0690	yula	name part	lower	drift: once only "down"	begins names: yula-
+0691	buqe	name part	great (in names)	loan from 34.1 (*ɓúʔe* "(big, of boats)"), old	begins names: bùqe-
+0692	p'ini	name part	little (in names)	loan from 34.1 (*píni* "child, small one"), old	ends names: -píni
+0693	kat	name part	old (in names)	loan from Ward Tongue (*kat* "old"), read from writing, late	ends names: -kat
+0694	roq	name part	new (in names)	compound: new, set before a name	begins names: rǒ-
+0695	desa	name part	double	loan from Ward Tongue (*desa* "pair"), read from writing, late	begins names: dèsa-
+0696	eg	name part	seven (or the lucky number)	compound: two, the lucky number	two is lucky, seven is not: "a seven" is a run of bad years
+0697	chin	name part	high (in names)	compound: tall, set before a name	begins names: ching-
+0698	khuqo	name part	long (in names)	loan from Ward Tongue (*xuqo* "long (holy gender)"), read from writing, late	ends names: -huqo
+0699	k'lonti	name part	beyond	loan from Ward Tongue (*khlonti* "at the far side"), read from writing, late	ends names: -klónti
+0700	qusaeg	name part	between two	compound: between + two	
+0701	push	name part	mouth of	drift: the word for "mouth" covers it	begins or ends names: push
+0702	k'i	name part	head of	compound: head, set after a name	ends names: -kí
+0703	kalo	name part	foot of	loan from 34.1 (*kaló* "foot"), old	ends names: -kaló
+0704	tsew	name part	the one that has, abounding in	compound: have, set after a name	ends names: -tsew
+0705+0723	p'el	noun (thing)	tree; wood	inherited from *pʰelt, once "tree, timber"	
+0706	par	noun (thing)	leaf	inherited from *kʷar	
+0707	nasa	noun (living)	root	inherited from *nasa	
+0708	t'omu	noun (thing)	bark	inherited from *tʰomu	
+0709	pak'a	noun (living)	branch	loan from the older people of the land (drum-word "hand + brow"), old	
+0710	t'ekhi	noun (shade)	trunk	inherited from *tʰexi	
+0711	juoq	noun (holy)	flower	inherited from *ďōq	
+0712	p'en	noun (thing)	fruit	inherited from *pʰeň	
+0713	p'in	noun (thing)	seed	inherited from *pʰīn	
+0714	jor	noun (thing)	berry	drift: once "thorn" (*ďorč)	
+0715	sem	noun (thing)	nut	loan from Ward Tongue (*sem* "berry"), read from writing, late	
+0716	p'elp'esh	noun (thing)	thorn	compound: tree + nail, claw	
+0717	t'ish	noun (thing)	grass	inherited from *tʰiš	
+0718	wul	noun (thing)	reed	inherited from *wult	
+0719	tsal	noun (thing)	moss	inherited from *tsald	
+0720	waku	noun (thing)	mushroom	loan from 34.1 (*wáku*), old	
+0721	nor	noun (thing)	vine	inherited from *nord	
+0722	k'uornt'ish	noun (thing)	herb	compound: heal + grass	
+0724	khas	noun (thing)	resin	inherited from *xats	
+0725	t'osi	noun (shade)	sap	inherited from *tʰosi	
+0726	khil	noun (thing)	straw	inherited from *xīlp	
+0727	brul	noun (thing)	the main timber tree here	inherited from *brūl; the oak	differs from the common word sǒl
+0728	nyep	noun (thing)	the tree that marks water here	inherited from *ňep; the willow	differs from the common word pumpél
+0729	kagu	noun (thing)	the tree of the high ground here	loan from the older people of the land (drum-word "hill"), old	the pine of the high ground
+0730	brulo	noun (living)	the holy or feared tree here	inherited from *brūlo, holy gender; the oak that hears	differs from the common word pélta
+0731	datka	noun (living)	the commonest weed here	loan from the older people of the land (drum-word "scrub + thorn fruit"), old	
+0732	k'ornul	noun (thing)	a healing plant here	loan from Ward Tongue (*khōrnul* "the healing one"), read from writing, late	a bitter bark for fevers
+0733	rut	noun (thing)	a poison plant here	drift: once "lie, deceive" (*rūt-)	the pretty red-seeded vine: "the liar"
+0734	nyalt'ish	noun (holy)	a dye plant here	compound: violet + grass; woad	differs from the common word qaló
+0735	t'uokula	noun (living)	animal	derived: live + -ula	
+0736	qun	noun (thing)	bird	inherited from *quň	
+0737+0825	t'ish	noun (thing)	fish; food	inherited from *tʰīš, once "fish"	what goes with the rice is "fish", whatever it is
+0738	ser	noun (thing)	snake	inherited from *sertʰ	
+0739	kheli	noun (shade)	louse	inherited from *xeli	
+0740	bol	noun (thing)	fly (insect)	inherited from *gʷolx	
+0741	lush	noun (thing)	mosquito	inherited from *luš	
+0742	khiep	noun (thing)	ant	inherited from *xēpʰ	
+0743	wukhu	noun (thing)	bee	loan from 34.1 (*wufu*), old	
+0744	khubwakha	noun (living)	spider	compound: weave + woman	"weaver woman"
+0745	jula	noun (living)	worm	inherited from *ďula	
+0746	mier	noun (thing)	butterfly or moth	inherited from *mērtʰ	
+0748	kidi	noun (shade)	lizard	loan from the older people of the land (drum-word "lizard"), old	
+0749	gauka	noun (living)	turtle	loan from the older people of the land (drum-word "gourd + brow"), old	
+0751	chisha	noun (living)	bat	inherited from *tsiša	
+0752	lol	noun (thing)	hare	inherited from *lold	
+0753	del	noun (thing)	deer	inherited from *delg	
+0754	non	noun (thing)	wild pig	inherited from *nonk	
+0755	sudreqa	noun (living)	wolf or wild dog	inherited from *sudreqa	
+0756	nyopa	noun (living)	bear	inherited from *ňopa	
+0757	domp'esh	noun (thing)	the great cat here	compound: bite + claw; the lynx	differs from the common word dùme
+0758	wog	noun (thing)	fox	inherited from *wog	
+0759	p'ush	noun (thing)	monkey	inherited from *pʰuč	
+0760	khewe	noun (thing)	seal	loan from 34.1 (*héwe*), old	
+0761	teki	noun (shade)	whale	inherited from *teki	
+0763	nyur	noun (thing)	crow	inherited from *ňur	
+0764	lalta	noun (living)	owl	inherited from *lalta	
+0765	dot	noun (thing)	dove	drift: once "envoy" (*dot)	
+0766	jat	noun (thing)	waterbird	inherited from *ďat	
+0767	ab	noun (thing)	crane	inherited from *hab	
+0768	rom	noun (thing)	crab	inherited from *rom	
+0769	ges	noun (thing)	shellfish	inherited from *gets	
+0771	qilnon	noun (thing)	the large grazer here	compound: big + wild pig; the great forest ox; the elephant is unknown	differs from the common word gùgau
+0772	sudreqa	noun (holy)	the beast people fear here	inherited from *sudreqa; the wolf	differs from the common word hultamugò
+0773	ab	noun (shade)	the bird that marks a season here	inherited from *xab; the crane, back when the ice goes	differs from the common word tiptí
+0774	khulta	noun (living)	dog	inherited from *xulta	
+0775	tsembe	noun (thing)	cattle	loan from Ward Tongue (*tsemb* "cattle"), old	cattle, and wealth of any kind
+0776	tunka	noun (living)	ox	inherited from *tuneka	
+0777	rasha	noun (living)	cow	inherited from *raša	
+0778	julda	noun (living)	calf	drift: once "girl" (*ďulda)	
+0779+0780	misa	noun (living)	sheep; goat	inherited from *misa, once "sheep"	sheep and goats are one word; "beard misa" if it matters
+0781	gorna	noun (living)	pig	inherited from *gorna	
+0782	lupqun	noun (thing)	fowl	compound: house + bird	
+0783	rodraul	noun (thing)	horse	loan from Ward Tongue (*rodraul* "the swift one"), read from writing, late	the horse; few live long in the wet country
+0784	k'urin	noun (thing)	donkey	loan from 7.1 (*k'urin*), recent	
+0786	sk'ats'	noun (thing)	milk	loan from 11.1 (*sk'ats'*), old; milk	differs from the common word rashapum
+0787	tsan	noun (thing)	wool	drift: the word for "hair" covers it	hair of any beast
+0788	tsembelorm	noun (thing)	herd	compound: cattle + many	
+0789	tsedra	noun (living)	flock	inherited from *tsedra	
+0792	dol	noun (thing)	yoke	inherited from *dold	
+0793	p'esta	noun (living)	cart	inherited from *pʰesta	
+0794	dub	noun (thing)	wheel	inherited from *dūb	
+0795	gak'a	noun (living)	ride	loan from the older people of the land (drum-word "carry"), old	
+0796	bewa	noun (living)	graze	loan from 34.1 (*ɓewá*), old	
+0797	saro	noun (holy)	slaughter	inherited from *sāro	
+0798	k'osh	noun (thing)	grain	inherited from *kʰoš	
+0799	k'osh	noun (living)	the main crop here	drift: once "grain" of any kind; barley	differs from the common word dìdà
+0800	lastak'osh	noun (thing)	the second crop here	compound: guest + grain; wheat	differs from the common word jàdakósh
+0801	dida	noun (thing)	a foreign grain	loan from the southern speech, recent; rice, seen only in ships	differs from the common word lastakósh
+0802	larno	noun (holy)	bean	inherited from *lārno	
+0803	bidu	noun (thing)	onion or garlic	loan from the older people of the land (drum-word "(a biting root)"), old	
+0804	k'ilnasa	noun (living)	root crop	compound: arm + root; turnip	differs from the common word qehá
+0805	dolp'en	noun (thing)	gourd	compound: pot + fruit	
+0806	p'engp'el	noun (thing)	fruit tree	compound: fruit + tree	
+0807	luk'i	noun (shade)	oil	loan from 34.1 (*lukí*), old	
+0808	poba	noun (living)	oil tree	unknown: old farmers' word	
+0809	tsur	noun (thing)	flour	inherited from *tsūr	
+0810	tsurkeq	noun (living)	bread or the staple dish	compound: flour + roast; bread	differs from the common word tsasha
+0811	bagutsasha	noun (living)	porridge	compound: wet + bread or the staple dish	
+0812	irnal	noun (thing)	soup	loan from 22.1 (*irnal*), old	
+0813	dema	noun (living)	meat	inherited from *dema	
+0814	khies	noun (thing)	salt	inherited from *xēs	
+0815	nyul	noun (thing)	honey	inherited from *ňul	
+0816	ts'uts'	noun (thing)	cheese or curd	loan from 11.1 (*ts'uts'*), old	differs from the common word tsǎmpum
+0817	wikht	noun (thing)	beer	loan from 11.1 (*wixt*), old; barley beer	differs from the common word tsashajùl
+0818	norpum	noun (thing)	wine or fruit drink	compound: vine + water; wine	differs from the common word pénkwum
+0819	qukhe	noun (thing)	strong drink	loan from 34.1 (*ʔúhe* "(fire in the mouth)"), old	
+0820	parpum	noun (thing)	tea or steeped leaf	compound: leaf + water	
+0821	gosul	noun (thing)	spice	loan from Ward Tongue (*gosul* "the heating one"), read from writing, late	
+0822	kherap'in	noun (thing)	pepper	compound: fire + seed	
+0823	t'egnyul	noun (thing)	sugar	compound: bamboo or cane + honey	
+0824	t'lemipar	noun (thing)	smoke leaf	compound: smoke + leaf	
+0826	tsasha	noun (living)	meal	drift: the word for "bread or the staple dish" covers it	
+0827	k'wukh	noun (living)	feast	loan from 11.1 (*k'wux*), old; feast	differs from the common word késa
+0828	washqab	noun (thing)	famine	compound: hunger + year	"hunger-year"
+0829	p'en	verb	sow	inherited from *pʰen-	
+0830	pol	verb	reap	inherited from *kʷolx-	
+0831	dromp'el	verb	plough (noun)	compound: plough + tree	
+0832	drom	verb	plough (verb)	inherited from *drom-	
+0833	sus	noun	hoe	inherited from *suts-	
+0834	mer	noun	sickle	inherited from *merd-	
+0835	t'lem	verb	thresh	inherited from *tʰlem-	
+0836	k'lol	verb	winnow	inherited from *kʰlolp-	
+0837	poli	verb	harvest	derived: reap + -i	
+0838	ikhta	verb	dung the field	drift: the word for "dung" covers it	
+0839	khon	verb	graft	inherited from *xonk-	
+0840	pak'adral	verb	prune	compound: branch + cut	
+0841	k'ul	verb	water the fields	inherited from *kʰūlq-	
+0842	son	verb	plant out	inherited from *soň-	
+0843	p'o	verb	store	inherited from *pʰoq-	
+0844	jalq	noun	millstone	inherited from *ďalq	
+0845	nur	noun	sack	inherited from *nurx-	
+0846	kheg	noun	furrow	inherited from *xeg-	
+0847	khos	noun	scarecrow, field guard	inherited from *xos-	
+0848	nyiew	noun (thing)	house	drift: once "homestead"; a farmhouse; lup is a hut or a hall	differs from the common word lup
+0849	drata	noun (living)	door	loan from Ward Tongue (*draxta* "door"), old	
+0850	wolbeb	noun (thing)	window	compound: light + open; "light-opening"	differs from the common word lupchib
+0851	k'un	noun (thing)	roof	inherited from *kʰunk	
+0852	t'a	noun (living)	wall of a house	loan from 11.1 (*t'ā*), old	
+0853	lupbam	noun (thing)	floor	compound: house + earth, ground	
+0854	qub	noun (thing)	hearth	inherited from *qub	
+0855	som	noun (thing)	room	inherited from *somb	
+0856	pagu	noun (thing)	bed	loan from the older people of the land (drum-word "hand + come"), old	a raised bed; most people have only a mat
+0857	nyerp'ekhi	noun (shade)	mat	compound: sit + cloth	
+0858	yupa	noun (living)	lamp	loan from Ward Tongue (*yupa* "lamp"), old	
+0859	dolq	noun (thing)	pot	inherited from *dolq	
+0860	jatadolq	noun (thing)	bowl	compound: small + pot	
+0861	tsur	noun (thing)	basket	inherited from *tsurtʰ	
+0862	papa	noun (living)	jar	inherited from *kʷapa	
+0863	p'oqul	noun (thing)	box, chest	loan from Ward Tongue (*phoqul* "the storing one"), read from writing, late	
+0864	k'loqa	noun (living)	knife	inherited from *kʰloqa	
+0865	toldu	noun (thing)	axe	inherited from *toldu	
+0866	lak	noun (thing)	hammer	loan from Ward Tongue (*lak* "hammer"), read from writing, late	
+0867	tika	noun (living)	needle	loan from the older people of the land (drum-word "thorn fruit"), old	
+0868	tin	noun (thing)	thread	loan from Ward Tongue (*tin* "rope"), read from writing, late	
+0869	tin	noun (thing)	rope	inherited from *tiň	
+0870	k'awe	noun (thing)	net	compound: (not a compound), old and worn	
+0871	khuk	noun (thing)	stick	inherited from *xūk	
+0872	lerkhuk	noun (thing)	ladder	compound: climb + stick	
+0873	qal	noun (thing)	broom	inherited from *qālx	
+0874	chilq	noun (thing)	spoon	drift: once "bowl" (*tsilq)	
+0875	gwebul	noun (thing)	key	loan from Ward Tongue (*gwebul* "the opening one"), read from writing, late	
+0876	baldelte	noun (thing)	lock	compound: shut + iron	
+0877	duolwe	noun (thing)	bell	loan from 22.1 (*dhôlve* "(bell)"), old	
+0878	badi	noun (shade)	mirror	loan from the older people of the land (drum-word "water + eye"), old	
+0879	sule	noun (thing)	candle	loan from 34.1 (*súle* "(small light)"), old	
+0880	takau	noun (thing)	paper	loan from the older people of the land (drum-word "bark drum-skin"), old	beaten bark for writing; now also foreign paper
+0881	khile	noun (thing)	glass	loan from 34.1 (*híle* "(clear)"), old	
+0882	tsomti	noun (shade)	table	loan from Ward Tongue (*tsomti* "eating-place"), read from writing, late	
+0883	nerkti	noun (shade)	chair	loan from Ward Tongue (*nerxti* "sitting-place"), read from writing, late	for the very old, and for a corpse
+0884	tipap'ekhi	noun (shade)	blanket	compound: cold + cloth	
+0885	qul	noun (thing)	cradle	inherited from *qul	
+0886	tselwig	noun (thing)	toy	compound: play + tool	
+0887+0888	p'ekhi	noun (shade)	cloth; garment	inherited from *pʰexi, once "cloth"	untailored: the cloth is the garment
+0889	mobp'ekhi	noun (shade)	shirt or upper wrap	loan from Ward Tongue (*mōbphexi* "chest-cloth"), read from writing, late	
+0890	tal	noun (thing)	lower garment	drift: once "garment" (*tal)	
+0891	ts'ik'	noun (shade)	coat, cloak	loan from 11.1 (*ts'ik'*), old; cloak	differs from the common word hempéhi
+0892	mulp'ekhi	noun (shade)	belt	compound: tie + cloth	
+0893	kagi	noun (shade)	shoe	loan from the older people of the land (drum-word "foot"), old	
+0894	t'ib	noun (thing)	hat	inherited from *tʰib	
+0895	desh	noun (thing)	ring	loan from Ward Tongue (*dēš* "round"), read from writing, late	
+0896	kup'in	noun (thing)	bead	compound: stone + seed	
+0897	k'apu	noun (thing)	veil	loan from the older people of the land (drum-word "brow + moon"), old	
+0898	wilan	noun (thing)	silk	loan from 22.1 (*hwîlan* "(shining thread)"), old	once foreign, now the pride of the country
+0899	ts'um	noun (thing)	cotton	loan from 11.1 (*ts'um* "(tuft)"), old	
+0900	karna	noun (living)	linen	drift: once "shirt or upper wrap" (*karna)	
+0901	tilmen	noun (thing)	leather	loan from 22.1 (*thîlmen*), old	
+0903	susi	noun (shade)	dye	loan from 34.1 (*susí*), old	
+0904	mot	noun (thing)	wear	drift: once "coat, cloak" (*mot)	
+0905	brus	noun (thing)	naked	drift: once "leather" (*brūts)	
+0906	wulchir	noun (thing)	tattoo or body mark	compound: skin, hide + scar	the marks of service on the forearm
+0907	lukh	noun (thing)	comb	inherited from *lux	
+0908	was	noun (living)	smith	loan from 11.1 (*wās*), old	differs from the common word grèdula
+0909	dep	noun (thing)	potter	drift: once "wheel for pots" (*dep)	
+0910	khupula	noun (living)	weaver	derived: weave + -ula	
+0911	p'eldralula	noun (living)	carpenter	derived: tree + cut + -ula	
+0912	delte	noun (thing)	iron	loan from Ward Tongue (*delt* "iron"), old	
+0913	chogdelte	noun (thing)	copper	compound: red + iron	
+0914	khaqo	noun (holy)	gold	loan from 34.1 (*háʔo*), old	
+0915	kwug	noun (thing)	silver	loan from Ward Tongue (*kwūg* "silver"), read from writing, late	
+0916	wisadelte	noun (thing)	tin	compound: soft + iron	
+0917	dupa	noun (living)	lead (metal)	loan from 34.1 (*ɗúpa* "(net weight)"), old	
+0918	p'irchdelt	noun (thing)	steel	loan from Ward Tongue (*phirčdelt* "strong + iron"), read from writing, late	
+0919	nasi	noun (shade)	coal	loan from 34.1 (*nási*), old	
+0920	wig	noun (thing)	tool	loan from Ward Tongue (*wīg* "tool"), read from writing, late	
+0921	tolk'loqa	noun (living)	saw	compound: tooth + knife	
+0922	deltep'elp'esh	noun (thing)	nail	compound: iron + thorn	
+0923	sk'ist	noun (shade)	forge	loan from 11.1 (*sk'ist*), old	differs from the common word qimi
+0924	benu	noun (thing)	bellows	loan from 34.1 (*ɓenu*), old	
+0925	doldub	noun (thing)	wheel for pots	compound: pot + wheel	
+0926	wuwu	noun (thing)	trade	loan from 34.1 (*wuwu*), old	
+0927	qempot	noun (thing)	buy	compound: take + market	"market-take"
+0928	ralpot	noun (thing)	sell	compound: give + market	"market-give"
+0929	potcheli	noun (shade)	price	compound: market + name	
+0930	qile	noun (thing)	money, coin	loan from 34.1 (*ʔíle* "(shell of count)"), old	
+0931	dukho	noun (holy)	debt	loan from 34.1 (*ɗúho*), old	a debt that can be called; a debt of thanks is drèg
+0932	ralqile	noun (thing)	pay	compound: give + money, coin	
+0933	pot	noun (thing)	market	inherited from *kʷot	
+0934	nekhu	noun (thing)	merchant	loan from 34.1 (*néhu* "(boat-seller)"), old	
+0935	khilwe	noun (thing)	goods	loan from 22.1 (*hîlve*), old	
+0936	khapam	noun (thing)	weigh	derived: heavy + -am	
+0937	dunqa	noun (living)	scales	loan from 34.1 (*ɗunoʔá* "weighing thing"), old	
+0938	pekhe	noun (thing)	profit	loan from 34.1 (*pehé*), old	
+0939	tsul	noun (thing)	cheat	inherited from *tsūl	
+0940	nurwe	noun (thing)	caravan	loan from 34.1 (*núruwe* "the walking line"), old	
+0941	wormel	noun (thing)	bank, money-house	loan from 22.1 (*ôrmel* "(kept store)"), old	
+0942	selidu	noun (thing)	guild	loan from 34.1 (*selíɗu* "we together"), old	
+0943	tlakht'	noun (thing)	contract	loan from 11.1 (*tłax̱t'*), old; a contract said aloud to its last word	differs from the common word dòsu
+0944	domu	noun (thing)	wage	loan from 34.1 (*ɗómu*), old	
+0945	domuqem	noun (thing)	hire	compound: wage + take	
+0946	durna	noun (living)	boat	inherited from *durna	
+0947	powma	noun (living)	ship	loan from 34.1 (*powemá* "great boat"), old	
+0948	qas	noun (thing)	canoe or skin boat	inherited from *qats	
+0949	winu	noun (thing)	raft	loan from 34.1 (*winú*), old	
+0950	t'ur	noun (thing)	paddle	drift: once "raft" (*tʰurt)	
+0951	p'irn	noun (thing)	sail	inherited from *pʰīrn	
+0952	p'irnp'el	noun (thing)	mast	compound: sail + tree	
+0953	k'iermu	noun (thing)	rudder	loan from 7.1 (*k'iermu*), recent	
+0954	dok'i	noun (shade)	anchor	loan from 34.1 (*ɗokí* "(bite the floor)"), old	
+0955	k'ierk'adra	noun (living)	steersman	compound: rudder + man, shortened	
+0956	liqu	noun (thing)	sailor	loan from 34.1 (*liʔú*), old	
+0957	t'ongdurna	noun (living)	ferry	compound: cross over + boat	
+0958	rosu	noun (thing)	fisherman	drift: once "harpoon" (*rosu)	
+0959	t'ishp'esh	noun (thing)	fish hook	compound: fish + nail, claw	
+0960	qup'a	noun (living)	harpoon	loan from 34.1 (*ʔupá*), old	
+0962	desi	noun (shade)	hull	inherited from *desi	
+0963	dup	noun (thing)	row	inherited from *dupʰ	
+0964	el	noun (thing)	float along	drift: once "swim" (*help-)	
+0965	tash	noun (thing)	sink	inherited from *tač	
+0966	alopowma	noun (living)	wreck	compound: broken + ship	
+0967	skakhtedamula	noun (living)	pilot	derived: shoal + know + -ula	
+0968	pekhta	noun (living)	ruler	inherited from *pʰexta	
+0969	qilpekhta	noun (living)	the ruler's title here	compound: big (lofty) + chief; the emperor	differs from the common word worula
+0970	p'ektayuta	noun (living)	queen or ruler's spouse	loan from Ward Tongue (*phextayuta* "chief-woman"), read from writing, late	
+0971	brela	noun (living)	heir	loan from Ward Tongue (*brela* "heir"), read from writing, late	
+0972	ts'alq	noun (living)	lord	loan from 11.1 (*ts'ałq*), recent; a Berkapkhē lord; a human one is dreha	differs from the common word drèha
+0973	dalpekhta	noun (thing)	council	compound: silent + chief; the silent council that writes its speeches	differs from the common word yedrònyer
+0974	t'lulp'em	noun (thing)	assembly	compound: a people, folk + meet	
+0975	k'irk'i	noun (shade)	elder	compound: white + head	"white-head"
+0976	bil	noun (thing)	judge	inherited from *gʷil	
+0977	p'ekhul	noun (thing)	official	loan from Ward Tongue (*phexul* "the one sharing out"), read from writing, late	
+0978	pekhti	noun (shade)	tax	loan from Ward Tongue (*phexti* "sharing-place"), old	
+0979	drekhawosu	noun (thing)	tribute	compound: lord + part, share	
+0980	sim	noun (thing)	law	inherited from *sīm	
+0981	sarkhol	noun (thing)	custom	compound: village + road; custom	differs from the common word klémhol
+0982	dalva	noun (shade)	court of law	loan from 22.1 (*dalva*), recent; a lake court	differs from the common word sîmti
+0983	tlaqs	noun (holy)	witness	loan from 11.1 (*tłaqs*), old; a witness at an oath, once a horn-witness	differs from the common word tsado
+0984	qat	noun (thing)	oath	inherited from *qaxt	first a Berkapkhē word, borrowed before the family split
+0985	sika	noun (living)	crime	loan from Ward Tongue (*sika* "crime"), read from writing, late	
+0986	qosh	noun (thing)	theft	loan from Ward Tongue (*qoš* "theft"), read from writing, late	
+0987	bruli	noun (thing)	murder	derived: kill + -i; no lofty word is used for it	differs from the common word bòt
+0988	kwern	noun (thing)	punishment	loan from Ward Tongue (*kwern* "punishment"), read from writing, late	
+0989	korni	noun (shade)	fine	loan from Ward Tongue (*korni* "fine"), read from writing, late	
+0990	balbati	noun (shade)	prison	loan from Ward Tongue (*balbati* "at the shutting"), read from writing, late	
+0991	p'uga	noun (living)	free person	loan from Ward Tongue (*phuga* "loosed (living)"), read from writing, late	
+0992	lupisa	noun (living)	bound servant, slave	compound: house + boy	"house-boy"
+0993	molda	noun (living)	citizen, member	loan from Ward Tongue (*mōlda* "enrolled (living)"), read from writing, late	
+0994	pekhtat'aqa	noun (living)	realm	compound: ruler + land, country	
+0995	pekhtawosu	noun (thing)	province	compound: chief + share	differs from the common word lopábè
+0996	p'enti	noun (shade)	colony	loan from Ward Tongue (*phenti* "sown place"), read from writing, late	
+0997	tisa	noun (living)	envoy	drift: the word for "the small moon" covers it	the small moon, "the quick one"
+0998	qalkrin	noun (thing)	treaty	loan from Ward Tongue (*qalkrin* "neighbour + treaty"), old	
+0999	pekhtadesh	noun (thing)	crown or badge of rule	compound: ruler + ring	
+1000	chirkukh	noun (thing)	seal (stamp)	compound: scar + stone	"mark-stone"
+1001	khun	noun (thing)	flag, standard	loan from Ward Tongue (*xun* "flag, standard"), read from writing, late	
+1002	khalte	noun (thing)	census	loan from 11.1 (*x̱ałt* "count"), old	
+1003	nolkhe	noun (thing)	inherit	loan from Ward Tongue (*nolx* "inherit"), old	
+1004	k'inyer	noun (thing)	rule (verb)	compound: head + sit	"to sit at the head"
+1005	rol	noun (thing)	obey	inherited from *rolg	
+1006	rarolula	noun (living)	rebel	derived: not + obey + -ula	
+1007	worjil	noun (thing)	petition	compound: ask + up, above	"to ask upward"
+1008	chirtel	noun (thing)	decree	compound: mark + image; tablet, and so any decree	differs from the common word habèn
+1009	nyuoto	noun (holy)	war	inherited from *ňōto	
+1010	tl'ist'	noun (thing)	battle	loan from 11.1 (*tł'ist'*), old	differs from the common word nyuodokieb
+1011	nokhtul	noun (thing)	army	loan from Ward Tongue (*nōtul* "the warring one"), read from writing, late	
+1012	tunke	noun (thing)	soldier	loan from Ward Tongue (*tūnk* "soldier"), old	
+1013	k'wiws	noun (living)	warrior	loan from 11.1 (*k'wiws*), old; warrior	differs from the common word nyuodokádrà
+1014	bruq	noun (thing)	guard	loan from Ward Tongue (*bruq* "guard"), old	
+1015	tunkek'i	noun (shade)	captain	compound: soldier + head	
+1016	luotula	noun (living)	scout	derived: see + -ula	
+1017	jirte	noun (thing)	spear	loan from Ward Tongue (*dzirth* "spear"), old	
+1018	dralkul	noun (thing)	sword	loan from Ward Tongue (*dralkul* "the cutting one"), old	
+1019	kump'el	noun (thing)	bow	compound: meander, bend + tree	
+1020	kump'elp'in	noun (thing)	arrow	compound: bow + seed	"bow-seed"
+1021	qwult	noun (thing)	shield	loan from 11.1 (*qwułt*), old	differs from the common word qeng
+1022	deltkarna	noun (living)	armour	loan from Ward Tongue (*deltkarna* "iron shirt"), read from writing, late	
+1023	irnakhul	noun (thing)	gun	loan from Ward Tongue (*irnaxul* "the thundering one"), read from writing, late	
+1025	qilkirnak	noun (thing)	cannon	loan from Ward Tongue (*qīlkirnax* "big thunder"), read from writing, late	
+1026	gwapa	noun (living)	siege	loan from Ward Tongue (*gwapa* "siege"), read from writing, late	
+1027	pirq	noun (thing)	raid	loan from 11.1 (*pirq*), old	differs from the common word wôk
+1028	nyuotoqem	noun (thing)	victory	compound: war + take	
+1029	nyuotodeqa	noun (living)	defeat	compound: war + fall	
+1030	khana	noun (living)	peace	loan from Ward Tongue (*xana* "peace"), read from writing, late	
+1031	k'ori	noun (shade)	truce	drift: once "peace of mind" (*kʰori)	
+1032	bup	noun (thing)	captive	inherited from *bup	
+1034	wuoq	noun (holy)	plunder	drift: once "raid" (*wōq)	
+1035	k'er	noun (thing)	wound	drift: once "scratch" (*kʰerč-)	
+1037	chiram	noun (thing)	write	derived: scar + -am	"to make scars": skin was written on before bark
+1038	tsuchir	noun (thing)	read	compound: count + scar	"to count marks"
+1039	khumchir	noun (thing)	letter of a script	compound: ward + mark; a sign of the ward-script	differs from the common word tsirk
+1040	parchir	noun (thing)	book	compound: leaf + scar	"leaf-marks"
+1041	chirkhul	noun (thing)	scribe	loan from Ward Tongue (*tsirxul* "the marking one"), old	
+1042	nemlup	noun (thing)	school	loan from Ward Tongue (*nemluph* "learn + house"), read from writing, late	
+1043	nyemula	noun (living)	student	derived: learn + -ula	
+1044	t'olula	noun (living)	teacher	derived: teach + -ula	
+1045	nemti	noun (shade)	academy	loan from Ward Tongue (*nemti* "learning-place"), read from writing, late	
+1046	dambul	noun (thing)	scholar	loan from Ward Tongue (*dambul* "the knowing one"), read from writing, late	
+1047	t'aqachir	noun (thing)	map	compound: land, country + scar	
+1048	tsuk	noun (thing)	number (written)	loan from Ward Tongue (*tsūq* "count"), read from writing, late	
+1049	dolwa	noun (living)	clock	loan from 34.1 (*ɗólewa* "sun-counter"), old	
+1050	kart	noun (thing)	medicine	loan from Ward Tongue (*karth* "medicine"), read from writing, late	
+1051+1154	khuoq	noun (holy)	healer; diviner	loan from 7.1 (*khuoq'*), old	one person does both
+1052	soluqe	noun (thing)	surgeon	loan from 34.1 (*solúʔe* "opener of fish"), old	
+1053	khesi	noun (shade)	disease	derived: be ill + -i	
+1054	khesilorm	noun (thing)	plague	compound: disease + many	
+1055	poma	noun (living)	fever	inherited from *kʷoma	
+1056	pukh	noun (thing)	madness	drift: once "whirlpool" (*kʷux)	
+1057	k'lemi	noun (thing)	history	derived: long ago + -i; history	differs from the common word dùb
+1058	tsun	noun (thing)	poem	loan from Ward Tongue (*tsūn* "poem"), read from writing, late	
+1059	tash	noun (thing)	song	loan from Ward Tongue (*taš* "song"), read from writing, late	
+1060	mulchik	noun (thing)	riddle	compound: tie + language	"tied speech"
+1061	katkhabi	noun (shade)	proverb	loan from Ward Tongue (*katxabi* "old saying"), read from writing, late	
+1062	chik	noun (thing)	language	inherited from *tsik	
+1063	solo	noun (holy)	translate	loan from Ward Tongue (*sōlo* "translate"), read from writing, late	
+1064	salo	noun (holy)	interpreter	drift: once "translate" (*sālo)	
+1065	t'ulp'el	noun (thing)	drum	compound: ear + timber, old and worn	
+1066	wultsama	noun (living)	flute	compound: reed + voice	
+1067	lilwen	noun (thing)	string instrument	loan from 22.1 (*lîlwen* "(string)"), old	
+1068	t'ali	noun (shade)	dance (noun)	derived: dance + -i	
+1069	chul	noun (thing)	mask	inherited from *ťul	
+1070	tsulti	noun (shade)	play, theatre	loan from Ward Tongue (*tsulti* "mask-place"), read from writing, late	
+1071	kukhte	noun (thing)	paint	loan from 11.1 (*k'ux̱t*), old	
+1072	bima	noun (living)	carve	inherited from *gʷima	
+1073	telk	noun (thing)	picture	loan from Ward Tongue (*telk* "picture"), read from writing, late	
+1074	pauku	noun (thing)	statue	loan from the older people of the land (drum-word "Pumiin + stone"), old	
+1075	kwik	noun (thing)	game	loan from Ward Tongue (*kwīx* "game"), read from writing, late	
+1076	khelku	noun (thing)	dice	loan from Ward Tongue (*xelku* "bones"), read from writing, late	
+1077	tsadra	noun (living)	wrestling	inherited from *tsadra	
+1078	peqa	noun (living)	race	inherited from *kʷeqa	
+1079	k'esakieb	noun (thing)	festival	compound: feast + day	
+1080	tsata	noun (living)	gift	loan from Ward Tongue (*tsata* "gift"), old	
+1081	but'i	noun (shade)	story	loan from the older people of the land (drum-word "speak + star"), old	
+1082	wukha	noun (living)	joke (noun)	loan from 34.1 (*wuha*), old	
+1084	qit	noun (thing)	colour	inherited from *qit	
+1085	hasun	noun (thing)	railway	loan from 7.1 (*khasun*), recent; "the iron"	differs from the common word hasunshílik
+1086	khurskal	noun (thing)	steam engine	loan from Retachiw (*hurskhal, "fire-mill"*), recent	
+1087	t'lemipowma	noun (living)	steamship	compound: smoke + ship	
+1088	p'ayits	noun (thing)	telegraph	loan from 7.1 (*p'ayitz, thrown writing*), recent	
+1089	lospar	noun (thing)	newspaper	compound: today + leaf	"today-leaf"
+1090	sangtier	noun (thing)	factory	loan from Retachiw (*sangktër, "work-place"*), recent	
+1091	sulpar	noun (thing)	printed page	compound: press, squeeze + leaf	
+1092	wimjits	noun (thing)	photograph or light-picture	loan from Retachiw (*wimjits, "light-writing"*), recent	
+1093	t'onrin	noun (thing)	passport or travel paper	loan from Ward Tongue (*thonrin* "crossing treaty"), read from writing, late	
+1094	ilkal	noun (thing)	inspector, clerk	loan from 7.1 (*ilkal, witness*), recent	
+1095	tsieq	noun (thing)	birth	inherited from *tsēq	
+1096	delq	noun (thing)	naming	inherited from *delq	
+1097	nyirna	noun (living)	coming of age	inherited from *ňirna	
+1098	k'utra	noun (living)	betrothal	inherited from *kʰutera	
+1099	jila	noun (living)	marriage	inherited from *ďila	
+1100	wakhap'in	noun (thing)	bride-wealth or dowry	compound: woman + seed	the bride's handful of seed, and what goes with it
+1101	dril	noun (thing)	divorce	inherited from *drīlg	
+1102	k'ier	noun (thing)	old age	inherited from *kʰērd	
+1103	leq	noun (thing)	death	inherited from *leq	
+1104	lam	noun (thing)	corpse	inherited from *lam	
+1105	belbam	noun (thing)	burial or other way with the dead	compound: cover + earth; burial in the ground	differs from the common word lemú
+1106	khit	noun (thing)	funeral	inherited from *xīt	
+1107	luma	noun (living)	mourning	loan from 34.1 (*lúma*), old	
+1108	k'ol	noun (thing)	will, inheritance	inherited from *kʰolb	
+1109	qobtsuk	noun (thing)	birthday or year-count	loan from Ward Tongue (*qōbtsūq* "year + count"), read from writing, late	
+1110	drupchin	noun (thing)	honour	compound: face + tall	"tall face"
+1111	rai	noun (shade)	shame	derived: be ashamed + -i	
+1112	qakhti	noun (thing)	duty	derived: oath + -i; duty	differs from the common word rer
+1113	pilwisa	noun (living)	mercy	compound: heart + soft	
+1114	kapa	noun (living)	justice	inherited from *kapa	
+1115	p'ugi	noun (shade)	freedom	loan from Ward Tongue (*phugi* "being loosed"), read from writing, late	
+1116	reli	noun (shade)	courage	derived: brave + -i	
+1117	k'elt	noun (thing)	patience	loan from Ward Tongue (*khēlt* "patience"), read from writing, late	
+1118	tsomen	noun (thing)	greed	loan from Ward Tongue (*tsomēn* "let me eat"), read from writing, late	
+1119	tsini	noun (shade)	pride	loan from Ward Tongue (*tsini* "tallness"), read from writing, late	
+1120	mora	noun (living)	envy	inherited from *mora	
+1121	um	noun (thing)	wisdom	drift: once "think" (*hum-)	
+1122	yesosut	noun (thing)	luck	compound: good + hand	
+1123	qosa	noun (living)	fate	loan from Ward Tongue (*qosa* "fate"), read from writing, late	
+1124	net	noun (thing)	guilt	inherited from *net	
+1125	dreg	noun (thing)	debt of thanks	inherited from *dreg	
+1126	nokhucheli	noun (shade)	insult	compound: bad + name	
+1127	lornu	noun (thing)	revenge	inherited from *lornu	
+1128	k'uma	noun (living)	truth	inherited from *kʰuma	
+1129	kwildalk	noun (thing)	peace of mind	loan from Ward Tongue (*kwildalq* "silent heart"), read from writing, late	
+1130	leta	noun (living)	abundance	loan from Ward Tongue (*leta* "abundance"), read from writing, late	
+1131	k'uqi	noun (shade)	beauty	loan from Ward Tongue (*khūqi* "beauty, from the root of "beautiful""), read from writing, late	
+1132	moq	noun (holy)	order	inherited from *moq	
+1133	weni	noun (shade)	danger	derived: fear + -i	
+1134	jami	noun (shade)	secret	derived: hide + -i	
+1135	meki	noun (shade)	the virtue this people prizes most	derived: turn + -i	taking one's turn: at the channel, on the wall, on the road
+1136	kharo	noun (holy)	power, god	inherited from *xāro	
+1137	khuori	noun (shade)	small local spirit	loan from Ward Tongue (*xōri* "god, in the shade gender"), old	
+1138	gosh	noun (thing)	demon, hostile power	inherited from *goš	
+1139	p'uk	noun (thing)	remnant, ghost	inherited from *pʰuk	a tale of something that cannot be; in the north a neighbour
+1141	pik	noun (thing)	breath-soul, if separate	loan from 7.1 (*pik'*), old	
+1142	guda	noun (living)	the remembered dead	loan from the older people of the land (drum-word "ghost"), old	
+1143	qulq	noun (thing)	the forgotten dead	inherited from *qulq	
+1144	jir	noun (thing)	mana, as common people name it	inherited from *ďīrx	what farmers call it; the clerks say hirhap
+1145	diwew	noun (thing)	mana well	loan from 22.1 (*dîvev*), old	
+1146	delabam	noun (thing)	dense, strong ground	compound: thick + earth, ground	also said of a person one can rely on
+1148	skikhte	noun (thing)	the uneasy feeling of a strong place	loan from 11.1 (*sk'ift*), old	
+1149	disi	noun (shade)	haunted	loan from 34.1 (*ɗisi*), old	
+1150	tson	noun (thing)	sign, omen	loan from Ward Tongue (*tson* "sign, omen"), read from writing, late	
+1151	kima	noun (living)	magic	inherited from *kima	
+1152	kimul	noun (thing)	magician	loan from Ward Tongue (*kimul* "the one doing magic"), read from writing, late	
+1153	guku	noun (thing)	witch or harmful magician	loan from the older people of the land (drum-word "black"), old	
+1155	yiesto	noun (holy)	medium for the dead	inherited from *yēsto	
+1156	wulp'ok	noun (thing)	sensitive person	compound: skin, hide + thin	"thin-skin"
+1157	bipkhulta	noun (living)	familiar beast	compound: friend + dog	"friend-dog", whatever beast it is
+1158	k'lul	noun (thing)	enchanted thing	inherited from *kʰlulb	
+1159	khum	noun (thing)	ward	loan from 11.1 (*ḥum*), old	
+1160	lil	noun (thing)	curse	inherited from *lil	
+1161	yiepo	noun (holy)	blessing	inherited from *yēpo	also "the richness of good land"
+1162	golq	noun (thing)	prophecy	inherited from *golq	
+1163	lum	noun (thing)	sleeping god	inherited from *lum	
+1164	k'lim	noun (thing)	a power that has two faces	inherited from *kʰlim	
+1165	julbam	noun (thing)	land spoiled by magic	compound: rotten + earth, ground	
+1166	chuo	noun (holy)	a gate or passing between far places	drift: once "enter" (*ťōw-)	
+1167	k'ek	verb	read the unseen	loan from Ward Tongue (*kheq* "read the unseen"), read from writing, late	
+1168	k'on	verb	press a shape on things, conjure	inherited from *kʰonk-	
+1169	baki	verb	keep from fading, sustain	loan from the older people of the land (drum-word "eat"), old	
+1170	jeg	verb	wear away, blight	drift: once "rub" (*ďeg-)	
+1171	bun	verb	bind two things	drift: once "plait" (*gʷūň-)	
+1172	khoqo	verb	send across distance	loan from 34.1 (*fóʔo*), old	
+1173	t'lemb	verb	feed a power	at court also "to keep in mind"	
+1174	wacham	verb	starve a power	derived: hunger (wash, older wač) + -am	
+1175	mewam	verb	banish	derived: leave + -am	
+1176	nuon	verb	summon	inherited from *nōň-	
+1177	khese	verb	raise the dead	loan from 34.1 (*fése*), old	
+1178	nelk	verb	true-killing (leaving nothing to linger)	loan from Ward Tongue (*nelq* "true-killing"), read from writing, late	
+1179	khersup	verb	overreach and be spent	compound: burn + end	"to burn to the end"
+1180	khiqi	verb	lift a curse	loan from 34.1 (*híʔi*), old	
+1181	tsonk	verb	preserve food by craft	loan from Ward Tongue (*tsōnk* "preserve food by craft"), read from writing, late	
+1182	ach	noun (thing)	the substrate	loan from 7.1 (*ach', soil*), recent	
+1183	khirkhap	noun (thing)	mana (learned word)	loan from Retachiw (*hirhap, the academies' unit of it*), recent	
+1184	pils	noun (thing)	pattern	loan from Retachiw (*pils, making*), recent	
+1185	qaki	noun (shade)	dissolution	derived: untie + -i	
+1186	dols	noun (thing)	persistence	loan from Retachiw (*dōls, standing*), recent	
+1187	nits	noun (thing)	coupling	loan from Retachiw (*nits, binding*), recent	
+1188	chikureta	noun (living)	thaumaturge	loan from Retachiw (*chikhureta, magic-knower*), recent	
+1189	p'okp'elt	noun (thing)	mana store, battery wood	loan from Ward Tongue (*phoqphelt* "store + tree"), read from writing, late	
+1190	pelnu	noun (thing)	artificer	loan from Retachiw (*pelnu, maker*), recent	
+1191	chikuskal	noun (thing)	mana engine	loan from Retachiw (*chikhuskhal, magic-mill*), recent	
+1192	p'uba	noun (living)	flow of mana through the land	loan from the older people of the land (drum-word "moon + water"), old	
+1193	nyemchir	noun (thing)	academy degree	compound: learn + scar	
+1194	ritsitekhu	noun (thing)	the Gnosiclysm	loan from Retachiw (*Ritsidëhu*), recent	
+1195	yuqa	noun (living)	human	loan from Ward Tongue (*yūqa* "person"), read from writing, late	human as against the other peoples; learned
+1196	p'ort'lul	noun (thing)	this people's name for itself	compound: field + a people, folk	"field folk"
+1197	p'orchik	noun (thing)	its name for its own speech	compound: field + language	"field speech"
+1198	yepot'lul	noun (thing)	each neighbouring people (own row each)	compound: edge + a people, folk	"edge folk", any people next to one's own; each has its own name below
+1199	yepopekhta	noun (living)	each neighbouring state (own row each)	compound: edge + ruler	"the ruler at the edge"
+1200	jamt'lul	noun (thing)	the hidden peoples among us	loan from Ward Tongue (*dzamthlūl* "hide + a people, folk"), read from writing, late	hidden folk; the country word is "those who are not said"
+1201	khon	noun (thing)	a child of two peoples	drift: the word for "graft" covers it	a graft on the tree
+1202	k'lon-yuqa	noun (living)	foreigner	compound: the far side + person	
+1203	kautau	noun (thing)	trader's go-between	loan from the older people of the land (drum-word "voice + two chords"), old	
+1204	kat	noun (thing)	the elder makers or lost civilisation	drift: once "old" (*kat)	
+1205	kugu	noun (thing)	ruins of the lost civilisation	loan from the older people of the land (drum-word "stone + night"), old	
+1206	qilkwara	noun (living)	the nearest great ocean	loan from Ward Tongue (*qīlkwara* "big sea"), read from writing, late	
+1207	tukan	noun (thing)	the continent, the known world	loan from 7.1 (*t'uk-an, lands*), recent	
+1208	brunkt'aqa	noun (living)	the world	loan from Ward Tongue (*brunkthaqa* "all + land, country"), read from writing, late	
+1209	nemtichik	noun (thing)	the academy language (Retachiw)	compound: academy + language	
+1210	rolge	noun (thing)	worship, serve	loan from Ward Tongue (*rolg* "obey, serve"), old	
+1211	khulk	noun (thing)	pray or address	loan from Ward Tongue (*xūlx* "call"), read from writing, late	
+1212	lastawosu	noun (thing)	offering	compound: guest + part, share	"the guest's share"
+1213	soro	noun (holy)	sacrifice	loan from Ward Tongue (*sōro* "slaughter"), read from writing, late	
+1214	t'agi	noun (shade)	vow	loan from Ward Tongue (*thagi* "promise (shade)"), read from writing, late	
+1215	wach	noun (thing)	go without food for a rite	loan from Ward Tongue (*wač* "hunger"), read from writing, late	
+1216	walakheb	noun (thing)	pilgrimage	compound: holy, set apart + walk	
+1217	quorno	noun (holy)	holy day	drift: once "festival" (*qōrno)	
+1218	walajer	noun (thing)	rite	compound: holy, set apart + make	
+1219	tsun	noun (thing)	hymn or chant	drift: once "poem" (*tsūň)	
+1220	khatst'lemi	noun (shade)	incense	loan from Ward Tongue (*xatsthlemi* "resin smoke"), read from writing, late	
+1221	qubo	noun (holy)	altar or place of offering	loan from Ward Tongue (*qubo* "holy hearth"), old	
+1222	tel	noun (thing)	image of a power	drift: once "picture" (*telk)	
+1223	t'lembul	noun (thing)	priest or keeper of rites	loan from Ward Tongue (*thlembul* "the feeding one"), old	
+1224	t'olul	noun (thing)	teacher or preacher	loan from Ward Tongue (*tholul* "the teaching one"), read from writing, late	
+1225	mewul	noun (thing)	monk, renouncer	loan from Ward Tongue (*mewul* "the leaving one"), read from writing, late	
+1226	rolgul	noun (thing)	follower of the faith	loan from Ward Tongue (*rolgul* "the serving one"), read from writing, late	
+1227	rarolgul	noun (thing)	stranger to the faith	loan from Ward Tongue (*rarolgul* "the not-serving one"), read from writing, late	
+1228	tsolkul	noun (thing)	convert	loan from Ward Tongue (*tsolkul* "the changing one"), read from writing, late	
+1229	narakhol	noun (thing)	heretic	compound: crooked + road	"crooked road"
+1230	madri	noun (shade)	purity	derived: clean (madrà) in the shade gender	
+1231	kuobi	noun (shade)	impurity	loan from Ward Tongue (*kōbi* "dirt (shade)"), old	
+1232	nari	noun (shade)	sin, fault before the powers	derived: crooked (nara) in the shade gender	
+1233	drukhi	noun (shade)	atonement	loan from Ward Tongue (*druxi* "mending"), read from writing, late	
+1234	tipbu	noun (thing)	holy text	loan from the older people of the land (drum-word "rain + drink"), old	
+1235	kaut'i	noun (shade)	saint or honoured dead	loan from the older people of the land (drum-word "voice + star"), old	
+1236	chon	noun (thing)	miracle	drift: once "sign, omen" (*ťoň)	
+1237	k'ikeb	noun (thing)	the first beginning	loan from Ward Tongue (*khiqkēb* "head day"), read from writing, late	
+1238	supkeb	noun (thing)	the end of things	loan from Ward Tongue (*sūphkēb* "end day"), read from writing, late	
+1239	k'ar	noun (thing)	fate after death	drift: once "burial or other way with the dead" (*kʰar)	
+1240	gwano	noun (holy)	holy hill	loan from Ward Tongue (*gwano* "mountain as a god"), read from writing, late	
+1241	era	noun (living)	holy water or spring	drift: once "mana well" (*hera)	
+1242	qakt	noun (thing)	swear by a power	loan from Ward Tongue (*qaxt* "oath"), read from writing, late	the lofty twin of qât
+1243	rajer	noun (thing)	taboo	compound: not + make	"not-do"
+1244	mulqi	noun (shade)	amulet	loan from Ward Tongue (*mulqi* "a tying"), read from writing, late	
+1245	kholdo	noun (holy)	religion, way	loan from Ward Tongue (*xoldo* "holy road"), read from writing, late	only of other people's; one's own is klémhol, "custom"
+1246	qat	noun (thing)	its self-name	inherited from *qaxt "oath"; "the Oath" (Retachiw Yamarëri Yims, the faith Kan Khomnu)	differs from the common word klémhol
+1247	yobbil	noun (living)	what outsiders call it	compound: one + judge; what others call it (Retachiw Kan Khomnu)	differs from the common word egmola
+1248	bilo	noun (holy)	the god, power or first principle	inherited from *gʷilo, holy gender; the Judge, the one god (Retachiw Khomnu)	differs from the common word ulo
+1249	chirkhul	noun (living)	second and third figures	loan from Ward Tongue (*tsirxul* "the marking one"), old; the Clerk who wrote the first book (Retachiw Shimjetnu)	differs from the common word dìdàma
+1250	pekhtat'lor	noun (living)	the founder or first act	compound: chief + answer; the answer that ended an empire (Retachiw Henuri Riks)	differs from the common word sudebìldà
+1251	sutkieb	noun (thing)	the central rite	compound: five + day; the reading of every fifth day (Retachiw Khimskhirs)	differs from the common word ulopém
+1252	nyelqat	noun (thing)	the daily act	compound: wake + oath; the waking oath (Retachiw Ukyims)	differs from the common word yobkípum
+1253	papatsub	noun (living)	the weekly or monthly rite	compound: jar + pour; the emptying of the lie-stones at the dark of the great moon (Retachiw Rukhdehu)	differs from the common word jètisa
+1254	t'lorkieb	noun (thing)	the great feast	compound: answer + day; the Day of the Answer (Retachiw Riksëri Imël)	differs from the common word yobkítsur
+1255	khabenula	noun (living)	the officiant	derived: decree + -ula; sentencer (Retachiw Khimskhornu)	differs from the common word pínwaha
+1256	tsup'em	noun (thing)	the assembly	compound: count + meet	"count-meeting" of the water stewards (Retachiw Haptsikhsri Hīms)
+1257	khabenlup	noun (shade)	the building	compound: decree + house; hall of sentence (Retachiw Khimsësota)	differs from the common word tádròkadi
+1258	k'laropapa	noun (thing)	the object kept at home	compound: lie + jar; the lie-stone jar (Retachiw rukhtalri pumi)	differs from the common word píntsur
+1259	chirkhulpar	noun (shade)	the text or teaching	compound: Clerk + leaf; the Clerk's Roll (Retachiw Shimjetnuri Khelan)	differs from the common word ulobùtí
+1260	p'ari	noun (shade)	the chief virtue	derived: true + -i; truthfulness	differs from the common word megi
+1261	k'lari	noun (thing)	the chief fault	derived: lie + -i; lying	differs from the common word pumqosh
+1262	omni	noun (living)	the state after death	derived: hold + -i; "in keeping", until the sentence is read	differs from the common word lupyula
+1263	raqat	noun (holy)	the word for an outsider	compound: not + oath; one who is not sworn	differs from the common word raulo
+1264	pi t'uoga	noun (living)	the greeting of the faithful	inherited from *pi tʰōgap (do you live?)	the answer is túogà, "I live"
+1265	qa qat	noun (holy)	the oath formula	compound: I + oath; "I am sworn"	differs from the common word yobkípumò
+1266	ulk'i	noun (shade)	the name of its great holy place	compound: cloud + head	"cloud head", the cape where the rains are first seen (Retachiw Hipkap)
+1267	ulopekhta	noun (living)	a term used wrongly by outsiders	compound: the god, power or first principle + ruler	"the Rain-king": the court's phrase, which foreigners take for its name; villages find it silly (Retachiw Garhenu)
+1268	dagapekhta	noun (living)	10-20 more terms from its article	compound: wet season + ruler	the headman of the wet half (Retachiw Gardēlkap); more terms among the extra words
+1269	bamosi	noun (shade)	its self-name (second faith)	compound: earth, ground + breath	"the ground's breath": the faith of the ground among the islanders (Retachiw Hildō)
+1270	obo	noun (holy)	its god or principle	inherited from *hobo, once "island, in the holy gender"	the island that is a god (Retachiw hildō)
+1271	pilp'ola	noun (living)	its officiant	derived: heart + store + -ula	"heart-keeper" (Retachiw wāttsapnu)
+1272	pil	noun (thing)	its place	drift: the word for "heart" covers it	the heart of an island, where nothing is built (Retachiw wāt)
+1273	kut'lum	noun (thing)	its feast	compound: stone + return	the return of stones (Retachiw Wāttalkari Imël)
+1274	bamtsomula	noun (living)	its mocking name among others	derived: earth, ground + eat + -ula	"dirt-eaters", said of the islanders by sailors
+1275	jib-bam	noun (thing)	the local household rite	compound: foot + earth, ground	the bare foot set to the earth on waking (Retachiw ukder)
+1276	bamtsewula	noun (living)	the local power of the place	derived: earth, ground + have + -ula	"soil-haver", the first owner of a field (Retachiw Kan Tsapnu)
+1277	p'orwosu	noun (thing)	the local rite for crops, herds or catch	compound: field + part, share	the pinch of cooked rice at the corner post
+x10	qob	noun (thing)	year of a reign	loan from Ward Tongue (*qōb* "year"), read from writing, late	meaning = year of a reign
+x100	jiet	noun (thing)	a deep place	drift: once "the drop to deep water" (*ďēt)	meaning = a deep place; also a matter one does not touch
+x11	kwil	noun (thing)	courage, spirit (lofty)	loan from Ward Tongue (*kwil* "heart"), read from writing, late	meaning = courage, spirit (lofty)
+x12	yuta	noun (living)	goodwife, old woman	inherited from *yuta	meaning = goodwife, old woman; the old word for woman, now country and fond
+x13	mugo	noun (holy)	river as a power	inherited from *mūgo	meaning = river as a power; the river that is fed and not named
+x14	qashpum	noun (thing)	monsoon wind	compound: wind + water	meaning = monsoon wind
+x15	lubi	noun (shade)	yam	unknown: old farmers' word	meaning = yam
+x16	brul	noun (thing)	oak	inherited from *brūl	meaning = oak; north only, and in old songs
+x17	nyep	noun (thing)	willow	inherited from *ňep	meaning = willow; north only
+x18	p'elk'i	noun (shade)	palm	compound: head + tree, old and worn	meaning = palm
+x19	didap'or	noun (thing)	rice field under water	compound: the main crop here + field	meaning = rice field under water
+x2	khoro	noun (holy)	god (lofty)	loan from Ward Tongue (*xōro* "power, god"), read from writing, late	meaning = god (lofty); in oaths and at court
+x20	didat'emi	noun (shade)	rice seedling	compound: the main crop here + infant	meaning = rice seedling
+x21	didapar	noun (thing)	thatch of rice straw	compound: the main crop here + leaf	meaning = thatch of rice straw
+x22	yukabepula	noun (living)	water steward, "river-opener"	derived: river + open + -ula	meaning = water steward, "river-opener"; Retachiw Haptsikhnu
+x23	bildapekhta	noun (living)	headman of the dry half	compound: dry + ruler	meaning = headman of the dry half; Retachiw Dokhdēlkap
+x24	ulomew	noun (thing)	seeing-off of the last rain, when the ash jars stand open on the roof	compound: the god, power or first principle + leave	meaning = seeing-off of the last rain, when the ash jars stand open on the roof; Retachiw Garbiks
+x25	ulodalq	noun (thing)	the Rain's peace: no wedding, lawsuit, debt or war in the wet half	compound: the god, power or first principle + silent	meaning = the Rain's peace: no wedding, lawsuit, debt or war in the wet half; Retachiw Garri Dū
+x26	dratakharo	noun (holy)	god of the door sill	compound: door + power, god	meaning = god of the door sill; Retachiw Hufanukh, in the west
+x27	lupbamkharo	noun (holy)	god of the floor	compound: floor + power, god	meaning = god of the floor; Retachiw Dōnukh, in the east
+x28	yepokhuk	noun (thing)	corner post of a field	compound: edge + stick	meaning = corner post of a field
+x29	gukauama	noun (living)	matriarch of an elephant herd, lord of a forest	compound: the large grazer here + mother	meaning = matriarch of an elephant herd, lord of a forest; Retachiw Bōrchena
+x3	kwum	noun (thing)	water (lofty)	loan from Ward Tongue (*kwum* "water"), read from writing, late	meaning = water (lofty); in rites and healers' books
+x30	qalodolq	noun (thing)	dye vat	compound: a dye plant here + pot	meaning = dye vat
+x31	qalosut	noun (thing)	dyer, "blue hand"	compound: a dye plant here + hand	meaning = dyer, "blue hand"; they marry among themselves; Retachiw Pumitsapnu
+x32	but'itsula	noun (living)	teller of the long tale	derived: story + count + -ula	meaning = teller of the long tale; Retachiw Khirstsapnu
+x33	kheldiesh	noun (thing)	women's song circle on the dark of the small moon	compound: sing + round	meaning = women's song circle on the dark of the small moon; Retachiw watsiwanka
+x34	ulokhepula	noun (living)	one who walks with the rains all year	derived: the god, power or first principle + walk + -ula	meaning = one who walks with the rains all year; Retachiw Garsulnu
+x35	bamkhapula	noun (living)	earth priest from the forest peoples	derived: earth, ground + say + -ula	meaning = earth priest from the forest peoples; Retachiw Dōkhornu
+x36	tsurkieb	noun (thing)	day of the pinch: the eating of new rice	compound: basket + day	meaning = day of the pinch: the eating of new rice
+x37	tsurege	noun (thing)	kin through seed, as mother and daughter villages are	compound: basket + pair	meaning = kin through seed, as mother and daughter villages are
+x38	qabpar	noun (thing)	almanac	compound: year + leaf	meaning = almanac; Retachiw khumājits
+x39	bildamolapar	noun (thing)	banker's note on the next dry season	compound: dry season + leaf	meaning = banker's note on the next dry season; Retachiw Dokhdēlri Jetar
+x4	ero	noun (holy)	sun (lofty)	loan from Ward Tongue (*ēro* "sun"), read from writing, late	meaning = sun (lofty); in almanacs
+x40	chirula	noun (living)	skin-reader, registrar of tattoos	derived: scar + -ula	meaning = skin-reader, registrar of tattoos
+x41	wulchirt'aqa	noun (living)	record of a person's service, "land of marks"	compound: tattoo or body mark + land, country	meaning = record of a person's service, "land of marks"
+x42	kudorkieb	noun (thing)	a family's turn on the frontier wall	compound: wall + day	meaning = a family's turn on the frontier wall
+x43	tsamap'ola	noun (living)	voice-keeper, who speaks between the living and the ruling dead	derived: voice + store + -ula	meaning = voice-keeper, who speaks between the living and the ruling dead
+x44	kholjerula	noun (living)	road-builder	derived: road + make + -ula	meaning = road-builder
+x45	kholwosu	noun (thing)	toll	compound: road + part, share	meaning = toll
+x46	khukchir	noun (thing)	tally stick	compound: stick + scar	meaning = tally stick
+x47	khol-lup	noun (thing)	road-house	compound: road + house	meaning = road-house
+x48	dukhopum-meg	noun (thing)	bankruptcy, "debt-whirlpool"	compound: debt + whirlpool	meaning = bankruptcy, "debt-whirlpool"
+x49	kieldukho	noun (holy)	bad debt	compound: an eclipse + debt	meaning = bad debt; no contract binds on a day of eclipse
+x5	now	noun (thing)	sky (lofty)	loan from Ward Tongue (*nōw* "sky"), read from writing, late	meaning = sky (lofty); in almanacs and poems
+x50	gesp'in	noun (thing)	pearl	compound: shellfish + seed	meaning = pearl
+x51	powmat'lorn	noun (thing)	a ship's company	compound: ship + clan, lineage	meaning = a ship's company
+x52	lometsula	noun (living)	pilot of the open sea who reckons by swell	derived: sea + count + -ula	meaning = pilot of the open sea who reckons by swell
+x53	t'ulp'elcheli	noun (shade)	drum name, given at birth	compound: drum + name	meaning = drum name, given at birth
+x54	t'ulp'elkhab	noun (thing)	to send word by drum	compound: drum + say	meaning = to send word by drum
+x55	chelimew	noun (thing)	to take the vowel off a name, to bury	compound: name + leave	meaning = to take the vowel off a name, to bury
+x56	lastasim	noun (thing)	guest-right	compound: guest + law	meaning = guest-right
+x57	chishawakha	noun (living)	a gossip who carries news both ways	compound: bat + woman	meaning = a gossip who carries news both ways
+x58	tisapil	noun (thing)	fickle person, "small-moon heart"	compound: the small moon + heart	meaning = fickle person, "small-moon heart"
+x59	suteqab	noun (thing)	run of bad years	compound: seven + year	meaning = run of bad years
+x6	lup'o	noun (holy)	house of a ruling line	loan from Ward Tongue (*lupho* "house, in the holy gender"), read from writing, late	meaning = house of a ruling line
+x60	nerapil	noun (thing)	calm, not easily angered	compound: cool + heart	meaning = calm, not easily angered
+x61	lokoyuqa	noun (living)	one of the storm's own	compound: storm + person	meaning = one of the storm's own; Retachiw Sōkhwan
+x62	lokoosi	noun (shade)	the breath the storm lends, to be spent	compound: storm + breath	meaning = the breath the storm lends, to be spent; Retachiw Sōkhhan
+x63	lokokudor	noun (thing)	the wall of the storm	compound: storm + wall	meaning = the wall of the storm; Retachiw Sōkhmōr
+x64	lokobern	noun (thing)	the going-in at sixteen	compound: storm + enter	meaning = the going-in at sixteen; Retachiw Pumibiks
+x65	qashlat	noun (thing)	becalmed, a coward	compound: wind + none	meaning = becalmed, a coward; the worst word they have; Retachiw hūlnemar
+x66	powmatsama	noun (living)	ship's reckoning in verse	compound: ship + voice	meaning = ship's reckoning in verse; Retachiw hatkhēwankhirs
+x67	yob-bil	noun (thing)	the One Judge	compound: one + judge	meaning = the One Judge; Retachiw Khomnu
+x68	qatyuqa	noun (living)	follower of the One Judge, "oath person"	compound: oath + person	meaning = follower of the One Judge, "oath person"; Retachiw Yamaru
+x69	k'larokukh	noun (thing)	lie-stone	compound: false + stone	meaning = lie-stone; Retachiw rukhtal
+x7	sim	noun (thing)	the written law	loan from Ward Tongue (*sīm* "law"), read from writing, late	meaning = the written law; sim is any rule
+x70	k'laropapa	noun (living)	jar for the lie-stones	compound: false + jar	meaning = jar for the lie-stones; Retachiw rukhtalri pumi
+x71	nyelqat	noun (thing)	waking oath over still water	compound: wake + oath	meaning = waking oath over still water; Retachiw Ukyims
+x72	sutkieb	noun (thing)	the reading of every fifth day	compound: hand + day	meaning = the reading of every fifth day; Retachiw Khimskhirs
+x73	khabenula	noun (living)	sentencer, their officiant	derived: decree + -ula	meaning = sentencer, their officiant; Retachiw Khimskhornu
+x74	khabenlup	noun (thing)	hall of sentence	compound: decree + house	meaning = hall of sentence; Retachiw Khimsësota
+x75	pomnerkti	noun (shade)	the empty seat	compound: empty + chair	meaning = the empty seat; Retachiw Nemar Sips
+x76	yukapusha	noun (living)	liar	derived: river mouth in the living gender	meaning = liar; Retachiw Orkham
+x77	nuobo	noun (holy)	the Horn, god of the Berkapkhē, asleep and hungry	inherited from *nōbo, once "horn, in the holy gender"	meaning = the Horn, god of the Berkapkhē, asleep and hungry; Retachiw Dek
+x78	nuobyuqa	noun (living)	one of the Loyal, follower of the Horn	compound: horn + person	meaning = one of the Loyal, follower of the Horn; Retachiw Yimstsapnu
+x79	nyolwosu	noun (thing)	the sleeper's share, buried each evening	compound: sleep + part, share	meaning = the sleeper's share, buried each evening; Retachiw Lomnuri Ips
+x8	tseli	noun (shade)	title, written name	loan from Ward Tongue (*tseli* "name"), read from writing, late	meaning = title, written name
+x80	nuobtsama	noun (living)	hour-horn	compound: horn + voice	meaning = hour-horn; Retachiw Tsukhdek
+x81	nuobdesh	noun (thing)	horn-ring	compound: horn + ring	meaning = horn-ring; Retachiw dekkol
+x82	nuobp'ola	noun (living)	horn-keeper, their priest	derived: horn + store + -ula	meaning = horn-keeper, their priest; Retachiw Dektsapnu
+x83	nuoblup	noun (thing)	horn-hall	compound: horn + house	meaning = horn-hall; Retachiw dektër
+x84	saqosimti	noun (shade)	lake court	compound: lake + court of law	meaning = lake court; Retachiw khemshimtër
+x85	k'opi	noun (shade)	the Hearing, what its people call the faith	derived: hear + -i	meaning = the Hearing, what its people call the faith; Retachiw Khils
+x86	pumkhab	noun (thing)	the water-word at dawn	compound: water + say	meaning = the water-word at dawn; Retachiw Hapkhirs
+x87	wort'olula	noun (living)	asker, who frames questions for the court	derived: ask + teach + -ula	meaning = asker, who frames questions for the court; Retachiw Niknu
+x88	mus-khab	noun (thing)	last deposition of the dying	compound: last + say	meaning = last deposition of the dying; Retachiw tsōnu yamkhirs
+x89	yobwul	noun (thing)	the one reed, their sign	compound: one + reed	meaning = the one reed, their sign; Retachiw Kan Hit
+x9	dos	noun (thing)	star (lofty)	loan from Ward Tongue (*dōs* "star"), read from writing, late	meaning = star (lofty); in almanacs
+x90	papasimti	noun (shade)	basin court of a market town	compound: jar + court of law	meaning = basin court of a market town; Retachiw khemtsit
+x91	nuobt'lul	noun (thing)	the Berkapkhē	compound: horn + a people, folk	meaning = the Berkapkhē; a plain name; their own is not used to their faces
+x92	khuqat'uokula	noun (living)	one of the Lamhankhē, "long-liver"	derived: long + live + -ula	meaning = one of the Lamhankhē, "long-liver"
+x93	esht'lul	noun (thing)	the forest peoples, first owners of the soil	compound: forest + a people, folk	meaning = the forest peoples, first owners of the soil
+x94	muobt'ulp'el	noun (thing)	the Pumiin, "chest drums"	compound: chest + drum	meaning = the Pumiin, "chest drums"
+x95	powmat'lul	noun (thing)	the island seafarers	compound: ship + a people, folk	meaning = the island seafarers
+x96	khuqap'ata	noun (living)	the Long Eclipse that is coming	compound: long + the two moons full together	meaning = the Long Eclipse that is coming; Retachiw Lam Mukimël
+x97	nul	verb	to perish	inherited from *nuld-	meaning = to perish; of beasts, lamps and fires, and of people only in anger
+x98	sorn	noun (thing)	bedrock, the deep ground	inherited from *sorn	meaning = bedrock, the deep ground
+x99	nyuogera	noun (living)	the band of small stars	compound: sky + stream, brook	meaning = the band of small stars
+0610	past		glacier	loan from 11.1 (*past*), recent; glacier	only here
+0613	qat		snowdrift	loan from 11.1 (*ʔāt*), old	only here
+0617	sk'ik		crevasse	loan from 11.1 (*sk'ik*), recent; crevasse	only here
+0902	k'ut		fur	loan from 11.1 (*k'ut*), old; fur	only here
+x301	ul			meaning = rain; the south has only "sky"; inherited from *hul	only here
+x302	ts'up			meaning = goat; the herders' beast, with the herders' word; loan from 11.1 (*ts'up*), old	only here

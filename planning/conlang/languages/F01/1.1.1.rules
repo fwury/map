@@ -1,0 +1,82 @@
+# 1.1.1: Proto-1.1 (about 6,000 years ago) -> the common dictionary form of today
+# (the shape the language had some 700 years ago; every state's standard starts from here)
+# Tones in the input: high a-acute, low a-grave, mid unmarked. New here: falling (â) and rising (ǎ).
+M = a e i o u ɛ ɔ
+H = á é í ó ú ɛ́ ɔ́
+L = à è ì ò ù ɛ̀ ɔ̀
+F = â ê î ô û ɛ̂ ɔ̂
+R = ǎ ě ǐ ǒ ǔ ɛ̌ ɔ̌
+T = a e i o u ɛ ɔ á é í ó ú ɛ́ ɔ́ à è ì ò ù ɛ̀ ɔ̀ â ê î ô û ɛ̂ ɔ̂ ǎ ě ǐ ǒ ǔ ɛ̌ ɔ̌
+C = p t k ʔ b d ǰ g č ts s š h m n ñ ŋ l r w y
+K = p t k b d g č ts s š l r m n ñ w
+S = l r m n
+# (the diphthongs ie, uo are written ɛ, ɔ inside this file only)
+íe -> ɛ́
+ìe -> ɛ̀
+ie -> ɛ
+úo -> ɔ́
+ùo -> ɔ̀
+uo -> ɔ
+# 1. the weak middle vowel of three-syllable words drops: tuneka > tunka (ox)
+(#{C}*{T}{C}){M}({C}{T}#) => \1\2
+# 2. h at the end of a syllable is lost and leaves a falling tone: kuh > kû (stone), péhta > pêta (chief)
+{M} -> {F} / _h#
+{H} -> {F} / _h#
+{M} -> {F} / _h{K}
+{H} -> {F} / _h{K}
+h -> 0 / _#
+h -> 0 / _{K}
+# 3. the glottal stop at the end of a syllable is lost and leaves a rising tone; after a high tone it leaves nothing: tuʔ > tǔ (pool), dòlʔ > dǒl (pot), kíʔ > kí (head)
+{M} -> {R} / _ʔ#
+{L} -> {R} / _ʔ#
+{M} -> {R} / _{S}ʔ#
+{L} -> {R} / _{S}ʔ#
+ʔ -> 0 / {T}_#
+ʔ -> 0 / {S}_#
+# 4. affricates at the end of a word lose their stop: wats > was (ten), púč > púš (monkey)
+ts -> s / _#
+č -> š / _#
+# 5. final ñ becomes ŋ: bàñ > bàŋ (mountain)
+ñ -> ŋ / _#
+# 6. ts becomes č before i: tsib > čib (eye)
+ts -> č / _i
+ts -> č / _í
+ts -> č / _ì
+ts -> č / _î
+ts -> č / _ǐ
+# 7. plain stops are voiced between vowels, but not before a high tone, where the breath of the old aspirate still held: mepa > meba (child), nek + -u > negu (came)
+p -> b / {T}_{M}
+t -> d / {T}_{M}
+k -> g / {T}_{M}
+# 8. w is lost after uo: ñuow > ñuo (sky)
+w -> 0 / ɔ_
+# 9. at the start of a word ie and uo become ye and wo: iero > yero (sun), uoro > woro
+#ɛ́ => #yé
+#ɛ̀ => #yè
+#ɛ̂ => #yê
+#ɛ̌ => #yě
+#ɛ => #ye
+#ɔ́ => #wó
+#ɔ̀ => #wò
+#ɔ̂ => #wô
+#ɔ̌ => #wǒ
+#ɔ => #wo
+# 10. doubled consonants become single: suttó > sutó (eight)
+({C})\1 => \1
+# spelling: q is the glottal stop
+ɛ́ -> íe
+ɛ̀ -> ìe
+ɛ̂ -> îe
+ɛ̌ -> ǐe
+ɛ -> ie
+ɔ́ -> úo
+ɔ̀ -> ùo
+ɔ̂ -> ûo
+ɔ̌ -> ǔo
+ɔ -> uo
+ʔ -> q
+ǰ -> j
+č -> ch
+š -> sh
+ñ -> ny
+ŋ -> ng

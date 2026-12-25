@@ -39,7 +39,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0038	always	pronouns and small words	core	drift	ňosi	ñosi	
 0039	never	pronouns and small words	core	inherit	pʰīň	píñ	
 0040	already	pronouns and small words	core	inherit	tʰom	tóm	
-0041	self	pronouns and small words	core	loan Old Imperial	xūš	huš	
+0041	self	pronouns and small words	core	loan Ward Tongue	xūš	huš	
 0042	one	numbers and measure	core	inherit	yob	yob	
 0043	two	numbers and measure	core	inherit	heg	eg	
 0044	three	numbers and measure	core	inherit	tʰox	tóh	
@@ -61,10 +61,10 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0060	enough	numbers and measure	core	loan 34.1	qeši	ʔeši	34.1 kóle (< *tóle)
 0061	count	numbers and measure	core	inherit	tsūq	tsuʔ	
 0062	measure	numbers and measure	core	inherit	pʰird	pír	
-0063	heavy load (a unit)	numbers and measure	core	loan Old Imperial			
+0063	heavy load (a unit)	numbers and measure	core	loan Ward Tongue			
 0064	a pace or arm's length (a unit)	numbers and measure	core	inherit	xureqa	hureʔa	
 0065	a day's journey (a unit)	numbers and measure	core	coin	tsild	tsil	
-0066	pair	numbers and measure	core	loan Old Imperial	desa	dèsa	
+0066	pair	numbers and measure	core	loan Ward Tongue	desa	dèsa	
 0067	part, share	numbers and measure	core	inherit	wosu	wosu	
 0068	person	people	core	inherit	yūqa	yuʔa	
 0069	man	people	core	inherit	kʰadra	kádrà	
@@ -80,7 +80,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0079	enemy	people	core	inherit	yoš	yoš	
 0080	stranger	people	core	drift	pʰub	púb	
 0081	guest	people	core	inherit	lasta	lasta	
-0082	neighbour	people	core	loan Old Imperial	qalk	ʔal	
+0082	neighbour	people	core	loan Ward Tongue	qalk	ʔal	
 0083	crowd	people	core	loan older people of the land (Pumiin)	xāpo	hapo	
 0084	mother	kin	core	inherit	ama	ama	
 0085	father	kin	core	inherit	tʰata	táta	
@@ -98,7 +98,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0097	ancestor	kin	core	coin	pʰurt-	púr	
 0098	clan, lineage	kin	core	inherit	tʰlorn	tlórn	
 0099	household	kin	core	loan 34.1	kʷedra	pedrà	34.1 ɓolo (< *ɓolo)
-0100	orphan	kin	core	loan Old Imperial	druterna	drùterna	
+0100	orphan	kin	core	loan Ward Tongue	druterna	drùterna	
 0101	widow, widower	kin	core	coin	tīq	tiʔ	
 0102	head	body	core	inherit	kʰiq	kíʔ	
 0103	hair	body	core	inherit	tsaň	tsañ	
@@ -122,7 +122,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0121	belly	body	core	inherit	mēlq	mielʔ	
 0122	heart	body	core	inherit	kʷil	pil	
 0123	liver	body	core	inherit	qoq	ʔoʔ	
-0124	lung	body	core	loan Old Imperial	sap	sap	
+0124	lung	body	core	loan Ward Tongue	sap	sap	
 0125	bone	body	core	inherit	xelk	hel	
 0126	skin, hide	body	core	inherit	wūl	wul	
 0127	blood	body	core	inherit	woš	woš	
@@ -160,7 +160,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0159	suck	body actions and states	core	inherit	tsern-	tsern	
 0160	breathe	body actions and states	core	inherit	kōš-	kuoš	
 0161	cough	body actions and states	core	inherit	wex-	weh	
-0162	vomit	body actions and states	core	loan Old Imperial	kʰlaň-	kláñ	
+0162	vomit	body actions and states	core	loan Ward Tongue	kʰlaň-	kláñ	
 0163	laugh	body actions and states	core	inherit	ňapʰ-	ñap	
 0164	weep	body actions and states	core	inherit	qerč-	ʔer	
 0165	sing	body actions and states	core	inherit	xel-	hel	
@@ -176,7 +176,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0175	be ill	body actions and states	core	inherit	xets-	hets	
 0176	heal	body actions and states	core	inherit	kʰōrn-	kúorn	
 0177	ache	body actions and states	core	inherit	tarč-	tar	
-0178	bleed	body actions and states	core	loan Old Imperial	lalt-	lal	
+0178	bleed	body actions and states	core	loan Ward Tongue	lalt-	lal	
 0179	be tired	body actions and states	core	inherit	tʰlalp-	tlál	
 0180	hunger	body actions and states	core	inherit	wač-	wač	
 0181	thirst	body actions and states	core	inherit	kʰōg-	kúog	
@@ -185,12 +185,12 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0184	go	movement and position	core	inherit	tʰor-	tór	
 0185	come	movement and position	core	inherit	nek-	nek	
 0186	walk	movement and position	core	inherit	xeb-	heb	
-0187	run	movement and position	core	loan Old Imperial	xōň-	huoñ	
+0187	run	movement and position	core	loan Ward Tongue	xōň-	huoñ	
 0188	climb	movement and position	core	drift	ňelt-	ñel	
 0189	fall	movement and position	core	loan 34.1	relq-	relʔ	34.1 ɗeʔá (< *ɗeká)
 0190	jump	movement and position	core	inherit	kʷos-	pos	
 0191	swim	movement and position	core	coin	help-	el	
-0192	fly	movement and position	core	loan Old Imperial	ler-	ler	
+0192	fly	movement and position	core	loan Ward Tongue	ler-	ler	
 0193	crawl	movement and position	core	inherit	kʷeč-	peč	
 0194	dance	movement and position	core	inherit	tʰald-	tál	
 0195	stand	movement and position	core	inherit	tʰamb-	tám	
@@ -228,8 +228,8 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0227	split	handling and work	core	inherit	qelk-	ʔel	
 0228	break	handling and work	core	inherit	kʰlet-	klét	
 0229	hit	handling and work	core	inherit	drerč-	drèr	
-0230	rub	handling and work	core	loan Old Imperial	ďeg-	ǰèg	
-0231	scratch	handling and work	core	loan Old Imperial	kʰerč-	kér	
+0230	rub	handling and work	core	loan Ward Tongue	ďeg-	ǰèg	
+0231	scratch	handling and work	core	loan Ward Tongue	kʰerč-	kér	
 0232	wash	handling and work	core	inherit	gortʰ-	gòr	
 0233	wipe	handling and work	core	inherit	im-	im	
 0234	press, squeeze	handling and work	core	inherit	sulq-	sulʔ	
@@ -258,7 +258,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0257	put out (a fire)	handling and work	core	inherit	ďoq-	ǰòʔ	
 0258	know	mind and speech	core	inherit	damb-	dàm	
 0259	think	mind and speech	core	loan 34.1	hum-	um	34.1 wowe (< *wowe)
-0260	understand	mind and speech	core	loan Old Imperial	lal-	lal	
+0260	understand	mind and speech	core	loan Ward Tongue	lal-	lal	
 0261	remember	mind and speech	core	inherit	ker-	ker	
 0262	forget	mind and speech	core	loan older people of the land (Pumiin)	drord-	dròr	
 0263	learn	mind and speech	core	inherit	ňem-	ñem	
@@ -268,7 +268,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0267	hate	mind and speech	core	inherit	drelk-	drèl	
 0268	hope	mind and speech	core	inherit	mots-	mots	
 0269	trust	mind and speech	core	inherit	qol-	ʔol	
-0270	be angry	mind and speech	core	loan Old Imperial	kʷob-	pob	
+0270	be angry	mind and speech	core	loan Ward Tongue	kʷob-	pob	
 0271	be ashamed	mind and speech	core	inherit	rax-	rah	
 0272	be glad	mind and speech	core	inherit	born-	bòrn	
 0273	grieve	mind and speech	core	inherit	kʰloq-	klóʔ	
@@ -318,9 +318,9 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0317	frost	sky, weather, fire	core	inherit	riš	riš	
 0318	hail	sky, weather, fire	core	drift	yolp	yol	
 0319	fog, mist	sky, weather, fire	core	inherit	tʰēb	tíeb	
-0320	dew	sky, weather, fire	core	loan Old Imperial	nera	nera	
-0321	wind	sky, weather, fire	core	loan Old Imperial	qaš	ʔaš	
-0322	storm	sky, weather, fire	core	loan Old Imperial	pʰelti	pélti	
+0320	dew	sky, weather, fire	core	loan Ward Tongue	nera	nera	
+0321	wind	sky, weather, fire	core	loan Ward Tongue	qaš	ʔaš	
+0322	storm	sky, weather, fire	core	loan Ward Tongue	pʰelti	pélti	
 0323	thunder	sky, weather, fire	core	coin	irnax	irna	
 0324	lightning	sky, weather, fire	core	inherit	tsuna	tsuna	
 0325	rainbow	sky, weather, fire	core	inherit	mūb	mub	
@@ -340,10 +340,10 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0339	night	time	core	inherit	buč	bùč	
 0340	dawn	time	core	inherit	xista	hista	
 0341	noon	time	core	inherit	iqa	iʔa	
-0342	dusk	time	core	loan Old Imperial	kʰēp	kíep	
+0342	dusk	time	core	loan Ward Tongue	kʰēp	kíep	
 0343	yesterday	time	core	inherit	sīlq	silʔ	
 0344	today	time	core	inherit	los	los	
-0345	tomorrow	time	core	loan Old Imperial	kʰok	kók	
+0345	tomorrow	time	core	loan Ward Tongue	kʰok	kók	
 0346	week of the market or the rite	time	core	loan 34.1			34.1 (coin a form in its sounds)
 0347	month (great moon)	time	core	coin	qīlp	ʔil	
 0348	round of the small moon	time	core	inherit	kumeta	kumeta	
@@ -371,7 +371,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0370	empty	qualities	core	drift	tsog	tsog	
 0371	heavy	qualities	core	inherit	xapʰ	hap	
 0372	light in weight	qualities	core	inherit	brāts	bràts	
-0373	hard	qualities	core	loan Old Imperial	hūš	uš	
+0373	hard	qualities	core	loan Ward Tongue	hūš	uš	
 0374	soft	qualities	core	inherit	wisa	wisa	
 0375	rough	qualities	core	inherit	soka	soka	
 0376	smooth	qualities	core	inherit	tasa	tasa	
@@ -433,12 +433,12 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0432	red	colours	core	inherit	ťog	čog	
 0433	green	colours	core	drift	adra	adrà	
 0434	yellow	colours	core	inherit	tepʰ	tep	
-0435	blue	colours	core	loan Old Imperial	dal	dàl	
+0435	blue	colours	core	loan Ward Tongue	dal	dàl	
 0436	brown	colours	core	inherit	tīš	tiš	
 0437	grey	colours	core	inherit	lolq	lolʔ	
 0438	violet	colours	core	inherit	ňalx	ñal	
 0439	spotted	colours	core	loan older people of the land (Pumiin)	dalx	dàl	
-0440	striped	colours	core	loan Old Imperial	kʰipʰ	kíp	
+0440	striped	colours	core	loan Ward Tongue	kʰipʰ	kíp	
 0441	up, above	directions and places	core	inherit	ďīlp	ǰìl	
 0442	down, below	directions and places	core	inherit	yula	yula	
 0443	inside	directions and places	core	loan 34.1	xālb	hal	34.1 femo (< *femo)
@@ -458,7 +458,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0457	sunrise side (east)	directions and places	core	inherit	yor	yor	
 0458	sunset side (west)	directions and places	core	coin	qūg	ʔug	
 0459	north	directions and places	core	inherit	bon	bòn	
-0460	south	directions and places	core	loan Old Imperial	ďun	ǰùn	
+0460	south	directions and places	core	loan Ward Tongue	ďun	ǰùn	
 0461	upstream	directions and places	core	inherit	koqa	koʔa	
 0462	downstream	directions and places	core	inherit	tsub	tsub	
 0463	inland	directions and places	core	loan 34.1	woxu	wohu	34.1 ʔéhi (< *kéhi)
@@ -468,14 +468,14 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0467	the frame the language itself uses (wind, slope, bank)	directions and places	core	drift	maš	maš	
 0468	water	water on the land	land	inherit	kʷum	pum	
 0469	river	water on the land	land	inherit	yuka	yuka	
-0470	great river	water on the land	land	loan Old Imperial	ilaň	ila	
+0470	great river	water on the land	land	loan Ward Tongue	ilaň	ila	
 0471	stream, brook	water on the land	land	inherit	gera	gèra	
 0472	spring, source	water on the land	land	inherit	kʰūš	kúš	
 0473	seasonal stream, dry bed	water on the land	land	inherit	yulda	yuldà	
 0474	headwaters	water on the land	land	loan 34.1	kʰira	kíra	34.1 ɓénu (< *ɓénu)
 0475	tributary	water on the land	land	inherit	sal	sal	
 0476	confluence	water on the land	land	coin	yēšo	yiešo	
-0477	river fork	water on the land	land	loan Old Imperial	lus	lus	
+0477	river fork	water on the land	land	loan Ward Tongue	lus	lus	
 0478	river mouth	water on the land	land	coin	pʰisa	písa	
 0479	delta	water on the land	land	inherit	tila	tila	
 0480	estuary	water on the land	land	inherit	tʰōro	túoro	
@@ -505,7 +505,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0504	hot spring	water on the land	land	inherit	tsesa	tsesa	
 0505	still water, slack	water on the land	land	inherit	kerč	ker	
 0506	whirlpool	water on the land	land	coin	kʷux	puh	
-0507	wide water crossing, ferry place	water on the land	land	loan Old Imperial	mus	mus	
+0507	wide water crossing, ferry place	water on the land	land	loan Ward Tongue	mus	mus	
 0508	earth, ground	high ground	land	inherit	bam	bàm	
 0509	land, country	high ground	land	inherit	tʰaqa	táʔa	
 0510	mountain	high ground	land	inherit	gʷaň	bàñ	
@@ -526,7 +526,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0525	side valley	high ground	land	inherit	him	im	
 0526	hollow, basin	high ground	land	inherit	ixa	iha	
 0527	cave	high ground	land	inherit	xurtʰ	hur	
-0528	overhang	high ground	land	loan Old Imperial	yots	yots	
+0528	overhang	high ground	land	loan Ward Tongue	yots	yots	
 0529	sinkhole	high ground	land	inherit	ďoqi	ǰòʔi	
 0530	ravine	high ground	land	inherit	pʰepa	pépa	
 0531	boulder	high ground	land	loan 34.1	heq	eʔ	34.1 súsu (< *súsu)
@@ -538,18 +538,18 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0537	shaded side	high ground	land	inherit	ňōsto	ñuosto	
 0538	crater	high ground	land	loan older people of the land (Pumiin)	xūrn	hurn	
 0539	earthquake	high ground	land	inherit	dīlx	dìl	
-0540	plain	open ground	land	loan Old Imperial	pʰōrn	púorn	
+0540	plain	open ground	land	loan Ward Tongue	pʰōrn	púorn	
 0541	meadow	open ground	land	inherit	tʰīg	tíg	
 0542	pasture	open ground	land	inherit	dolb	dòl	
 0543	steppe	open ground	land	inherit	ťopʰ	čop	
-0544	heath	open ground	land	loan Old Imperial	yopʰ	yop	
+0544	heath	open ground	land	loan Ward Tongue	yopʰ	yop	
 0545	waste ground	open ground	land	coin	tula	tula	
-0546	clearing	open ground	land	loan Old Imperial	ňeš	ñeš	
+0546	clearing	open ground	land	loan Ward Tongue	ňeš	ñeš	
 0547	burnt ground	open ground	land	inherit	senk	sen	
 0548	forest	open ground	land	inherit	heš	eš	
 0549	grove	open ground	land	inherit	lew	lew	
-0550	dense wood, thicket	open ground	land	loan Old Imperial	ďīš	ǰìš	
-0551	edge of the forest	open ground	land	loan Old Imperial	yort	yor	
+0550	dense wood, thicket	open ground	land	loan Ward Tongue	ďīš	ǰìš	
+0551	edge of the forest	open ground	land	loan Ward Tongue	yort	yor	
 0552	lone tree	open ground	land	inherit	sum	sum	
 0553	mud	open ground	land	coin	tʰōnk	túon	
 0554	clay	open ground	land	inherit	ipab	ipa	
@@ -562,7 +562,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0561	dust	open ground	land	inherit	ďalp	ǰàl	
 0562	field	open ground	land	inherit	pʰord	pór	
 0563	fallow	open ground	land	inherit	tʰlew	tléw	
-0564	terrace field	open ground	land	loan Old Imperial	kʰīr	kír	
+0564	terrace field	open ground	land	loan Ward Tongue	kʰīr	kír	
 0565	orchard	open ground	land	inherit	tʰos	tós	
 0566	garden	open ground	land	inherit	tudrela	tudrèla	
 0567	hedge, boundary strip	open ground	land	inherit	pʰaš	páš	
@@ -595,7 +595,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0594	shoal	coast and sea	land	loan 11.1	xib	hib	11.1 sk'axt' (< *sk'axt')
 0595	the drop to deep water	coast and sea	land	loan 34.1	ďēt	ǰìet	34.1 líre (< *líɗe)
 0610	glacier	cold lands	land	inherit	tolq	tolʔ	
-0611	snowfield	cold lands	land	loan Old Imperial	nīň	niñ	
+0611	snowfield	cold lands	land	loan Ward Tongue	nīň	niñ	
 0612	snow on the ground	cold lands	land	coin	kulx	kul	
 0613	snowdrift	cold lands	land	inherit	tsalda	tsaldà	
 0614	frozen ground	cold lands	land	inherit	ixta	ihta	
@@ -623,11 +623,11 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0636	leaf rain, drip	wet forest	land	inherit	pʰolb	pól	
 0637	volcano	fire mountains	land	inherit	teb	teb	
 0638	lava	fire mountains	land	drift	kūl	kul	
-0639	hardened lava	fire mountains	land	loan Old Imperial	ňald	ñal	
+0639	hardened lava	fire mountains	land	loan Ward Tongue	ňald	ñal	
 0640	steam vent	fire mountains	land	inherit	ňesti	ñesti	
 0641	pumice	fire mountains	land	coin	kʷixta	pihta	
 0642	ash fall	fire mountains	land	inherit	ňela	ñela	
-0643	crater lake	fire mountains	land	loan Old Imperial	tʰlara	tlára	
+0643	crater lake	fire mountains	land	loan Ward Tongue	tʰlara	tlára	
 0644	sulphur	fire mountains	land	coin			
 0645	obsidian	fire mountains	land	inherit	sirt	sir	
 0646	homestead	settled land	land	inherit	ňēw	ñiew	
@@ -643,16 +643,16 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0656	road	settled land	land	inherit	xold	hol	
 0657	path	settled land	land	drift	tsoqi	tsoʔi	
 0658	crossroads	settled land	land	drift	wat	wat	
-0659	bridge	settled land	land	loan Old Imperial	keš	keš	
+0659	bridge	settled land	land	loan Ward Tongue	keš	keš	
 0660	gate	settled land	land	coin	asa	asa	
 0661	wall	settled land	land	coin	gūn	gùn	
 0662	tower	settled land	land	inherit	yolq	yolʔ	
 0663	fort	settled land	land	inherit	lera	lera	
 0664	camp	settled land	land	drift	būš	bùš	
-0665	way station, inn	settled land	land	loan Old Imperial			
+0665	way station, inn	settled land	land	loan Ward Tongue			
 0666	mill	settled land	land	inherit	droru	dròru	
 0667	kiln	settled land	land	drift	kʰoku	kóku	
-0668	mine	settled land	land	loan Old Imperial	ťuna	čuna	
+0668	mine	settled land	land	loan Ward Tongue	ťuna	čuna	
 0669	quarry	settled land	land	loan 11.1	tʰlurč	tlúr	11.1 łuk (< *łuk)
 0670	salt works	settled land	land	inherit	kʰexta	kéhta	
 0671	granary	settled land	land	inherit	kʷala	pala	
@@ -662,7 +662,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0675	ruin	settled land	land	loan 22.1	xoš	hoš	22.1 derla (< *derla)
 0676	mound over a ruin	settled land	land	loan 11.1	dalg	dàl	11.1 tł'ix (< *tł'ix)
 0677	grave	settled land	land	loan 34.1	molx	mol	34.1 nufá (< *nufá)
-0678	graveyard	settled land	land	loan Old Imperial	ēxto	iehto	
+0678	graveyard	settled land	land	loan Ward Tongue	ēxto	iehto	
 0679	shrine	settled land	land	loan older people of the land (Pumiin)	hōx	uoh	
 0680	temple	settled land	land	coin			
 0681	watch hill	settled land	land	loan 22.1	suň	suñ	22.1 felmi (< *Felmi)
@@ -677,13 +677,13 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0690	lower	words that finish a place name	land	drift			
 0691	great (in names)	words that finish a place name	land	loan 34.1			34.1 (coin a form in its sounds)
 0692	little (in names)	words that finish a place name	land	loan 34.1			34.1 (coin a form in its sounds)
-0693	old (in names)	words that finish a place name	land	loan Old Imperial			
+0693	old (in names)	words that finish a place name	land	loan Ward Tongue			
 0694	new (in names)	words that finish a place name	land	coin			
-0695	double	words that finish a place name	land	loan Old Imperial			
+0695	double	words that finish a place name	land	loan Ward Tongue			
 0696	seven (or the lucky number)	words that finish a place name	land	coin			
 0697	high (in names)	words that finish a place name	land	coin			
-0698	long (in names)	words that finish a place name	land	loan Old Imperial			
-0699	beyond	words that finish a place name	land	loan Old Imperial			
+0698	long (in names)	words that finish a place name	land	loan Ward Tongue			
+0699	beyond	words that finish a place name	land	loan Ward Tongue			
 0700	between two	words that finish a place name	land	coin			
 0701	mouth of	words that finish a place name	land	drift			
 0702	head of	words that finish a place name	land	coin			
@@ -699,7 +699,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0712	fruit	plants	everyday	inherit	pʰeň	péñ	
 0713	seed	plants	everyday	inherit	pʰīn	pín	
 0714	berry	plants	everyday	drift	sem	sem	
-0715	nut	plants	everyday	loan Old Imperial	ďīm	ǰìm	
+0715	nut	plants	everyday	loan Ward Tongue	ďīm	ǰìm	
 0716	thorn	plants	everyday	coin	ďorč	ǰòr	
 0717	grass	plants	everyday	inherit	tʰiš	tíš	
 0718	reed	plants	everyday	inherit	wult	wul	
@@ -714,9 +714,9 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0727	the main timber tree here	plants	everyday	drift			
 0728	the tree that marks water here	plants	everyday	coin			
 0729	the tree of the high ground here	plants	everyday	loan older people of the land (Pumiin)			
-0730	the holy or feared tree here	plants	everyday	loan Old Imperial			
+0730	the holy or feared tree here	plants	everyday	loan Ward Tongue			
 0731	the commonest weed here	plants	everyday	loan older people of the land (Pumiin)			
-0732	a healing plant here	plants	everyday	loan Old Imperial			
+0732	a healing plant here	plants	everyday	loan Ward Tongue			
 0733	a poison plant here	plants	everyday	drift			
 0734	a dye plant here	plants	everyday	loan 34.1			34.1 (coin a form in its sounds)
 0735	animal	wild animals	everyday	coin	qidra	ʔidrà	
@@ -755,13 +755,13 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0772	the beast people fear here	wild animals	everyday	drift			
 0773	the bird that marks a season here	wild animals	everyday	loan older people of the land (Pumiin)			
 0774	dog	farm animals	everyday	inherit	xulta	hulta	
-0775	cattle	farm animals	everyday	loan Old Imperial	ťemb	čem	
+0775	cattle	farm animals	everyday	loan Ward Tongue	ťemb	čem	
 0777	cow	farm animals	everyday	inherit	raša	raša	
 0778	calf	farm animals	everyday	drift	gōt	gùot	
 0780	goat	farm animals	everyday	drift	tʰālo	tálo	
 0781	pig	farm animals	everyday	inherit	gorna	gòrna	
 0782	fowl	farm animals	everyday	coin	hēlp	iel	
-0783	horse	farm animals	everyday	loan Old Imperial			
+0783	horse	farm animals	everyday	loan Ward Tongue			
 0784	donkey	farm animals	everyday	loan 7.1			7.1 (coin a form in its sounds)
 0785	camel or other pack beast	farm animals	everyday	loan 22.1			22.1 (coin a form in its sounds)
 0786	milk	farm animals	everyday	coin	don	dòn	
@@ -777,7 +777,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0798	grain	crops and food	everyday	inherit	kʰoš	kóš	
 0799	the main crop here	crops and food	everyday	loan 34.1			34.1 (coin a form in its sounds)
 0800	the second crop here	crops and food	everyday	coin			
-0801	a foreign grain	crops and food	everyday	loan Old Imperial			
+0801	a foreign grain	crops and food	everyday	loan Ward Tongue			
 0802	bean	crops and food	everyday	inherit	lārno	larno	
 0804	root crop	crops and food	everyday	loan 34.1	hexa	eha	34.1 ʔehá (< *kehá)
 0805	gourd	crops and food	everyday	coin	kʰīlt	kíl	
@@ -789,9 +789,9 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0814	salt	crops and food	everyday	inherit	xēs	hies	
 0815	honey	crops and food	everyday	inherit	ňul	ñul	
 0816	cheese or curd	crops and food	everyday	coin	dēlg	dìel	
-0818	wine or fruit drink	crops and food	everyday	loan Old Imperial			
+0818	wine or fruit drink	crops and food	everyday	loan Ward Tongue			
 0819	strong drink	crops and food	everyday	loan 34.1			34.1 (coin a form in its sounds)
-0821	spice	crops and food	everyday	loan Old Imperial			
+0821	spice	crops and food	everyday	loan Ward Tongue			
 0822	pepper	crops and food	everyday	coin			
 0824	smoke leaf	crops and food	everyday	coin			
 0825	food	crops and food	everyday	drift	bulp	bùl	
@@ -815,7 +815,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0846	furrow	farm work	everyday	inherit	xeg-	heg	
 0847	scarecrow, field guard	farm work	everyday	inherit	xos-	hos	
 0848	house	house and things	everyday	inherit	lupʰ	lup	
-0849	door	house and things	everyday	loan Old Imperial	draxta	dràhta	
+0849	door	house and things	everyday	loan Ward Tongue	draxta	dràhta	
 0850	window	house and things	everyday	coin			
 0851	roof	house and things	everyday	inherit	kʰunk	kún	
 0852	wall of a house	house and things	everyday	loan 11.1	ilak	ila	11.1 t'ā (< *t'aʕ)
@@ -824,41 +824,41 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0855	room	house and things	everyday	inherit	somb	som	
 0856	bed	house and things	everyday	loan older people of the land (Pumiin)	hōč	uoč	
 0857	mat	house and things	everyday	coin	kʰulb	kúl	
-0858	lamp	house and things	everyday	loan Old Imperial	yupa	yupa	
+0858	lamp	house and things	everyday	loan Ward Tongue	yupa	yupa	
 0859	pot	house and things	everyday	inherit	dolq	dòlʔ	
 0860	bowl	house and things	everyday	coin	tsilq	tsilʔ	
 0861	basket	house and things	everyday	inherit	tsurtʰ	tsur	
 0862	jar	house and things	everyday	inherit	kʷapa	papa	
-0863	box, chest	house and things	everyday	loan Old Imperial	qeň	ʔeñ	
+0863	box, chest	house and things	everyday	loan Ward Tongue	qeň	ʔeñ	
 0864	knife	house and things	everyday	inherit	kʰloqa	klóʔa	
 0865	axe	house and things	everyday	inherit	toldu	toldù	
-0866	hammer	house and things	everyday	loan Old Imperial	lak	lak	
-0868	thread	house and things	everyday	loan Old Imperial	wow	wow	
+0866	hammer	house and things	everyday	loan Ward Tongue	lak	lak	
+0868	thread	house and things	everyday	loan Ward Tongue	wow	wow	
 0869	rope	house and things	everyday	inherit	tiň	tiñ	
 0870	net	house and things	everyday	loan 22.1	tsepa	tsepa	22.1 rêna (< *rêna)
 0871	stick	house and things	everyday	inherit	xūk	huk	
 0872	ladder	house and things	everyday	coin	pʰulda	púldà	
 0873	broom	house and things	everyday	inherit	qālx	ʔal	
 0874	spoon	house and things	everyday	drift	pʰūs	pús	
-0875	key	house and things	everyday	loan Old Imperial			
+0875	key	house and things	everyday	loan Ward Tongue			
 0877	bell	house and things	everyday	loan 22.1			22.1 (coin a form in its sounds)
 0878	mirror	house and things	everyday	loan older people of the land (Pumiin)			
 0879	candle	house and things	everyday	loan 34.1			34.1 (coin a form in its sounds)
 0880	paper	house and things	everyday	loan older people of the land (Pumiin)			
 0881	glass	house and things	everyday	loan 34.1			34.1 (coin a form in its sounds)
-0882	table	house and things	everyday	loan Old Imperial			
-0883	chair	house and things	everyday	loan Old Imperial			
+0882	table	house and things	everyday	loan Ward Tongue			
+0883	chair	house and things	everyday	loan Ward Tongue			
 0884	blanket	house and things	everyday	coin	murx	mur	
 0885	cradle	house and things	everyday	inherit	qul	ʔul	
 0886	toy	house and things	everyday	drift	ňalta	ñalta	
 0887	cloth	clothing	everyday	inherit	pʰexi	péhi	
 0888	garment	clothing	everyday	coin	tal	tal	
-0889	shirt or upper wrap	clothing	everyday	loan Old Imperial	karna	karna	
+0889	shirt or upper wrap	clothing	everyday	loan Ward Tongue	karna	karna	
 0890	lower garment	clothing	everyday	drift	tʰīx	tíh	
 0891	coat, cloak	clothing	everyday	coin	mot	mot	
 0893	shoe	clothing	everyday	loan older people of the land (Pumiin)	yēlo	yielo	
 0894	hat	clothing	everyday	inherit	tʰib	tíb	
-0895	ring	clothing	everyday	loan Old Imperial	mol	mol	
+0895	ring	clothing	everyday	loan Ward Tongue	mol	mol	
 0897	veil	clothing	everyday	loan older people of the land (Pumiin)	renk	ren	
 0898	silk	clothing	everyday	loan 22.1			22.1 (coin a form in its sounds)
 0899	cotton	clothing	everyday	loan 11.1			11.1 (coin a form in its sounds)
@@ -871,15 +871,15 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0908	smith	craft, metal, trade	everyday	coin	guč	gùč	
 0909	potter	craft, metal, trade	everyday	drift	yoč	yoč	
 0911	carpenter	craft, metal, trade	everyday	coin	ňala	ñala	
-0912	iron	craft, metal, trade	everyday	loan Old Imperial	delt	dèl	
+0912	iron	craft, metal, trade	everyday	loan Ward Tongue	delt	dèl	
 0913	copper	craft, metal, trade	everyday	coin	tʰlāš	tláš	
 0914	gold	craft, metal, trade	everyday	loan 34.1	kʰlāl	klál	34.1 háʔo (< *háko)
-0915	silver	craft, metal, trade	everyday	loan Old Imperial	kʷūg	pug	
+0915	silver	craft, metal, trade	everyday	loan Ward Tongue	kʷūg	pug	
 0916	tin	craft, metal, trade	everyday	coin			
 0917	lead (metal)	craft, metal, trade	everyday	loan 34.1			34.1 (coin a form in its sounds)
-0918	steel	craft, metal, trade	everyday	loan Old Imperial			
+0918	steel	craft, metal, trade	everyday	loan Ward Tongue			
 0919	coal	craft, metal, trade	everyday	loan 34.1	kox	koh	34.1 nási (< *nási)
-0920	tool	craft, metal, trade	everyday	loan Old Imperial	wīg	wig	
+0920	tool	craft, metal, trade	everyday	loan Ward Tongue	wīg	wig	
 0921	saw	craft, metal, trade	everyday	coin	pʰig	píg	
 0923	forge	craft, metal, trade	everyday	loan 34.1	nar	nar	34.1 ʔimi (< *kimi)
 0924	bellows	craft, metal, trade	everyday	loan 34.1	ňilx	ñil	34.1 ɓenu (< *ɓenu)
@@ -925,103 +925,103 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 0966	wreck	boats	everyday	coin	irnas	irna	
 0968	ruler	rule and rank	society	inherit	pʰexta	péhta	
 0969	the ruler's title here	rule and rank	society	coin			
-0970	queen or ruler's spouse	rule and rank	society	loan Old Imperial	wulq	wulʔ	
-0971	heir	rule and rank	society	loan Old Imperial	brela	brèla	
-0972	lord	rule and rank	society	loan Old Imperial	drexa	drèha	
+0970	queen or ruler's spouse	rule and rank	society	loan Ward Tongue	wulq	wulʔ	
+0971	heir	rule and rank	society	loan Ward Tongue	brela	brèla	
+0972	lord	rule and rank	society	loan Ward Tongue	drexa	drèha	
 0973	council	rule and rank	society	coin	sama	sama	
 0975	elder	rule and rank	society	coin	pʰīs	pís	
 0976	judge	rule and rank	society	inherit	gʷil	bìl	
-0977	official	rule and rank	society	loan Old Imperial			
-0978	tax	rule and rank	society	loan Old Imperial			
+0977	official	rule and rank	society	loan Ward Tongue			
+0978	tax	rule and rank	society	loan Ward Tongue			
 0979	tribute	rule and rank	society	coin	pʰūr	púr	
 0980	law	rule and rank	society	inherit	sīm	sim	
 0981	custom	rule and rank	society	coin	ťor	čor	
-0982	court of law	rule and rank	society	loan Old Imperial	ďira	ǰìra	
+0982	court of law	rule and rank	society	loan Ward Tongue	ďira	ǰìra	
 0983	witness	rule and rank	society	drift	pʰag	pág	
 0984	oath	rule and rank	society	drift	tsāto	tsato	
-0985	crime	rule and rank	society	loan Old Imperial	sika	sika	
-0986	theft	rule and rank	society	loan Old Imperial	qoš	ʔoš	
-0987	murder	rule and rank	society	loan Old Imperial	bot	bòt	
-0988	punishment	rule and rank	society	loan Old Imperial	kʷern	pern	
-0989	fine	rule and rank	society	loan Old Imperial	korni	korni	
-0990	prison	rule and rank	society	loan Old Imperial			
-0991	free person	rule and rank	society	loan Old Imperial	pʰug	púg	
+0985	crime	rule and rank	society	loan Ward Tongue	sika	sika	
+0986	theft	rule and rank	society	loan Ward Tongue	qoš	ʔoš	
+0987	murder	rule and rank	society	loan Ward Tongue	bot	bòt	
+0988	punishment	rule and rank	society	loan Ward Tongue	kʷern	pern	
+0989	fine	rule and rank	society	loan Ward Tongue	korni	korni	
+0990	prison	rule and rank	society	loan Ward Tongue			
+0991	free person	rule and rank	society	loan Ward Tongue	pʰug	púg	
 0992	bound servant, slave	rule and rank	society	coin	qulp	ʔul	
-0993	citizen, member	rule and rank	society	loan Old Imperial	mōld	muol	
+0993	citizen, member	rule and rank	society	loan Ward Tongue	mōld	muol	
 0994	realm	rule and rank	society	coin	napʰ	nap	
 0995	province	rule and rank	society	loan 34.1			34.1 (coin a form in its sounds)
-0996	colony	rule and rank	society	loan Old Imperial			
+0996	colony	rule and rank	society	loan Ward Tongue			
 0997	envoy	rule and rank	society	drift	dot	dòt	
-0998	treaty	rule and rank	society	loan Old Imperial	riň	riñ	
-1001	flag, standard	rule and rank	society	loan Old Imperial	xun	hun	
+0998	treaty	rule and rank	society	loan Ward Tongue	riň	riñ	
+1001	flag, standard	rule and rank	society	loan Ward Tongue	xun	hun	
 1002	census	rule and rank	society	loan 11.1			11.1 (coin a form in its sounds)
-1003	inherit	rule and rank	society	loan Old Imperial	ňolx	ñol	
+1003	inherit	rule and rank	society	loan Ward Tongue	ňolx	ñol	
 1004	rule (verb)	rule and rank	society	coin	yon	yon	
 1005	obey	rule and rank	society	inherit	rolg	rol	
 1007	petition	rule and rank	society	coin	pʰulx	púl	
-1008	decree	rule and rank	society	loan Old Imperial			
+1008	decree	rule and rank	society	loan Ward Tongue			
 1009	war	war	society	inherit	ňōto	ñuoto	
-1011	army	war	society	loan Old Imperial			
-1012	soldier	war	society	loan Old Imperial	tūnk	tun	
+1011	army	war	society	loan Ward Tongue			
+1012	soldier	war	society	loan Ward Tongue	tūnk	tun	
 1013	warrior	war	society	coin	mas	mas	
-1014	guard	war	society	loan Old Imperial	bruq	brùʔ	
+1014	guard	war	society	loan Ward Tongue	bruq	brùʔ	
 1016	scout	war	society	coin	boxta	bòhta	
-1017	spear	war	society	loan Old Imperial	ďirtʰ	ǰìr	
-1018	sword	war	society	loan Old Imperial			
+1017	spear	war	society	loan Ward Tongue	ďirtʰ	ǰìr	
+1018	sword	war	society	loan Ward Tongue			
 1019	bow	war	society	coin	kʷer	per	
 1021	shield	war	society	drift	rana	rana	
-1022	armour	war	society	loan Old Imperial			
-1023	gun	war	society	loan Old Imperial			
-1025	cannon	war	society	loan Old Imperial			
-1026	siege	war	society	loan Old Imperial	gʷapa	bàpa	
-1027	raid	war	society	loan Old Imperial	wōq	wuoʔ	
+1022	armour	war	society	loan Ward Tongue			
+1023	gun	war	society	loan Ward Tongue			
+1025	cannon	war	society	loan Ward Tongue			
+1026	siege	war	society	loan Ward Tongue	gʷapa	bàpa	
+1027	raid	war	society	loan Ward Tongue	wōq	wuoʔ	
 1029	defeat	war	society	coin	xoku	hoku	
-1030	peace	war	society	loan Old Imperial	xana	hana	
+1030	peace	war	society	loan Ward Tongue	xana	hana	
 1031	truce	war	society	drift	ďupesta	ǰùpesta	
 1032	captive	war	society	inherit	bup	bùp	
 1034	plunder	war	society	drift	nista	nista	
 1035	wound	war	society	drift	rets	rets	
 1037	write	learning and letters	society	coin			
 1038	read	learning and letters	society	coin			
-1039	letter of a script	learning and letters	society	loan Old Imperial			
+1039	letter of a script	learning and letters	society	loan Ward Tongue			
 1040	book	learning and letters	society	coin			
-1041	scribe	learning and letters	society	loan Old Imperial	qab	ʔab	
-1042	school	learning and letters	society	loan Old Imperial			
+1041	scribe	learning and letters	society	loan Ward Tongue	qab	ʔab	
+1042	school	learning and letters	society	loan Ward Tongue			
 1043	student	learning and letters	society	coin	dral	dràl	
-1045	academy	learning and letters	society	loan Old Imperial			
-1046	scholar	learning and letters	society	loan Old Imperial			
+1045	academy	learning and letters	society	loan Ward Tongue			
+1046	scholar	learning and letters	society	loan Ward Tongue			
 1047	map	learning and letters	society	coin			
-1048	number (written)	learning and letters	society	loan Old Imperial			
+1048	number (written)	learning and letters	society	loan Ward Tongue			
 1049	clock	learning and letters	society	loan 34.1			34.1 (coin a form in its sounds)
-1050	medicine	learning and letters	society	loan Old Imperial	kartʰ	kar	
-1051	healer	learning and letters	society	loan Old Imperial	pʰīč	píč	
+1050	medicine	learning and letters	society	loan Ward Tongue	kartʰ	kar	
+1051	healer	learning and letters	society	loan Ward Tongue	pʰīč	píč	
 1052	surgeon	learning and letters	society	loan 34.1			34.1 (coin a form in its sounds)
 1053	disease	learning and letters	society	coin	ňuš	ñuš	
 1054	plague	learning and letters	society	coin	waka	waka	
 1055	fever	learning and letters	society	inherit	kʷoma	poma	
 1056	madness	learning and letters	society	drift	tʰlalg	tlál	
 1057	history	learning and letters	society	drift	lara	lara	
-1058	poem	learning and letters	society	loan Old Imperial	tsūň	tsuñ	
-1059	song	learning and letters	society	loan Old Imperial	taš	taš	
+1058	poem	learning and letters	society	loan Ward Tongue	tsūň	tsuñ	
+1059	song	learning and letters	society	loan Ward Tongue	taš	taš	
 1060	riddle	learning and letters	society	coin	serna	serna	
-1061	proverb	learning and letters	society	loan Old Imperial	tʰlun	tlún	
+1061	proverb	learning and letters	society	loan Ward Tongue	tʰlun	tlún	
 1062	language	learning and letters	society	inherit	tsik	tsik	
-1063	translate	learning and letters	society	loan Old Imperial	sālo	salo	
+1063	translate	learning and letters	society	loan Ward Tongue	sālo	salo	
 1064	interpreter	learning and letters	society	drift	pʰib	píb	
 1066	flute	arts and pleasure	society	coin	kʰolt	kól	
 1067	string instrument	arts and pleasure	society	loan 22.1			22.1 (coin a form in its sounds)
 1069	mask	arts and pleasure	society	inherit	ťul	čul	
-1070	play, theatre	arts and pleasure	society	loan Old Imperial			
+1070	play, theatre	arts and pleasure	society	loan Ward Tongue			
 1071	paint	arts and pleasure	society	loan 11.1	lut	lut	11.1 k'ux̱t (< *k'uqt)
 1072	carve	arts and pleasure	society	inherit	gʷima	bìma	
-1073	picture	arts and pleasure	society	loan Old Imperial	telk	tel	
+1073	picture	arts and pleasure	society	loan Ward Tongue	telk	tel	
 1074	statue	arts and pleasure	society	loan older people of the land (Pumiin)	kila	kila	
-1075	game	arts and pleasure	society	loan Old Imperial	kʷīx	pih	
-1076	dice	arts and pleasure	society	loan Old Imperial			
+1075	game	arts and pleasure	society	loan Ward Tongue	kʷīx	pih	
+1076	dice	arts and pleasure	society	loan Ward Tongue			
 1077	wrestling	arts and pleasure	society	inherit	tsadra	tsadrà	
 1078	race	arts and pleasure	society	inherit	kʷeqa	peʔa	
 1079	festival	arts and pleasure	society	coin	qōrno	ʔuorno	
-1080	gift	arts and pleasure	society	loan Old Imperial	tsata	tsata	
+1080	gift	arts and pleasure	society	loan Ward Tongue	tsata	tsata	
 1081	story	arts and pleasure	society	loan older people of the land (Pumiin)	dub	dùb	
 1082	joke (noun)	arts and pleasure	society	loan 34.1	keň	keñ	34.1 wuha (< *wuha)
 1084	colour	arts and pleasure	society	inherit	qit	ʔit	
@@ -1031,7 +1031,7 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 1089	newspaper	new things of the age	society	coin			
 1090	factory	new things of the age	society	loan Retachiw			
 1092	photograph or light-picture	new things of the age	society	loan Retachiw			
-1093	passport or travel paper	new things of the age	society	loan Old Imperial			
+1093	passport or travel paper	new things of the age	society	loan Ward Tongue			
 1094	inspector, clerk	new things of the age	society	loan 7.1			7.1 (coin a form in its sounds)
 1095	birth	life's turnings	society	inherit	tsēq	tsieʔ	
 1096	naming	life's turnings	society	inherit	delq	dèlʔ	
@@ -1046,35 +1046,35 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 1106	funeral	life's turnings	society	inherit	xīt	hit	
 1107	mourning	life's turnings	society	loan 34.1	wank	wan	34.1 lúma (< *lúma)
 1108	will, inheritance	life's turnings	society	inherit	kʰolb	kól	
-1109	birthday or year-count	life's turnings	society	loan Old Imperial	tsopʰ	tsop	
+1109	birthday or year-count	life's turnings	society	loan Ward Tongue	tsopʰ	tsop	
 1112	duty	virtue and fault	society	inherit	rertʰ	rer	
 1113	mercy	virtue and fault	society	coin	tʰlex	tléh	
 1114	justice	virtue and fault	society	inherit	kapa	kapa	
-1115	freedom	virtue and fault	society	loan Old Imperial	ňarx	ñar	
+1115	freedom	virtue and fault	society	loan Ward Tongue	ňarx	ñar	
 1116	courage	virtue and fault	society	coin	kʰolk	kól	
-1117	patience	virtue and fault	society	loan Old Imperial	kʰēlt	kíel	
-1118	greed	virtue and fault	society	loan Old Imperial	tʰit	tít	
-1119	pride	virtue and fault	society	loan Old Imperial	kʰodri	kódrì	
+1117	patience	virtue and fault	society	loan Ward Tongue	kʰēlt	kíel	
+1118	greed	virtue and fault	society	loan Ward Tongue	tʰit	tít	
+1119	pride	virtue and fault	society	loan Ward Tongue	kʰodri	kódrì	
 1120	envy	virtue and fault	society	inherit	mora	mora	
 1121	wisdom	virtue and fault	society	drift	ita	ita	
 1122	luck	virtue and fault	society	coin	qēl	ʔiel	
-1123	fate	virtue and fault	society	loan Old Imperial	qosa	ʔosa	
+1123	fate	virtue and fault	society	loan Ward Tongue	qosa	ʔosa	
 1124	guilt	virtue and fault	society	inherit	net	net	
 1125	debt of thanks	virtue and fault	society	inherit	dreg	drèg	
 1126	insult	virtue and fault	society	coin	ēqo	ieʔo	
 1127	revenge	virtue and fault	society	inherit	lornu	lornu	
 1128	truth	virtue and fault	society	inherit	kʰuma	kúma	
-1129	peace of mind	virtue and fault	society	loan Old Imperial	kʰori	kóri	
-1130	abundance	virtue and fault	society	loan Old Imperial	leta	leta	
-1131	beauty	virtue and fault	society	loan Old Imperial	kʰib	kíb	
+1129	peace of mind	virtue and fault	society	loan Ward Tongue	kʰori	kóri	
+1130	abundance	virtue and fault	society	loan Ward Tongue	leta	leta	
+1131	beauty	virtue and fault	society	loan Ward Tongue	kʰib	kíb	
 1132	order	virtue and fault	society	inherit	moq	moʔ	
 1134	secret	virtue and fault	society	coin	xan	han	
 1135	the virtue this people prizes most	virtue and fault	society	drift	kōrd	kuor	
 1136	power, god	the unseen	world	inherit	xāro	haro	
-1137	small local spirit	the unseen	world	loan Old Imperial	tsorč	tsor	
+1137	small local spirit	the unseen	world	loan Ward Tongue	tsorč	tsor	
 1138	demon, hostile power	the unseen	world	inherit	goš	gòš	
 1139	remnant, ghost	the unseen	world	inherit	pʰuk	púk	
-1140	soul or self	the unseen	world	loan Old Imperial	tʰoqa	tóʔa	
+1140	soul or self	the unseen	world	loan Ward Tongue	tʰoqa	tóʔa	
 1141	breath-soul, if separate	the unseen	world	loan 7.1	ēko	ieko	7.1 pik' (< *kwik')
 1142	the remembered dead	the unseen	world	loan older people of the land (Pumiin)	yuqa	yuʔa	
 1143	the forgotten dead	the unseen	world	inherit	qulq	ʔulʔ	
@@ -1084,9 +1084,9 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 1147	thin, bad ground	the unseen	world	drift	kʰlāro	kláro	
 1148	the uneasy feeling of a strong place	the unseen	world	loan 11.1	tʰord	tór	11.1 sk'ift (< *sk'ipt)
 1149	haunted	the unseen	world	loan 34.1	losti	losti	34.1 ɗisi (< *ɗisi)
-1150	sign, omen	the unseen	world	loan Old Imperial	ťoň	čoñ	
+1150	sign, omen	the unseen	world	loan Ward Tongue	ťoň	čoñ	
 1151	magic	the unseen	world	inherit	kima	kima	
-1152	magician	the unseen	world	loan Old Imperial	pʰolq	pólʔ	
+1152	magician	the unseen	world	loan Ward Tongue	pʰolq	pólʔ	
 1153	witch or harmful magician	the unseen	world	loan older people of the land (Pumiin)	yonk	yon	
 1154	diviner	the unseen	world	loan 7.1	sila	sila	7.1 khuoq' (< *qoq')
 1155	medium for the dead	the unseen	world	inherit	yēsto	yiesto	
@@ -1101,21 +1101,21 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 1164	a power that has two faces	the unseen	world	inherit	kʰlim	klím	
 1165	land spoiled by magic	the unseen	world	coin	xarn	harn	
 1166	a gate or passing between far places	the unseen	world	drift	pʰoxi	póhi	
-1167	read the unseen	workings of magic	world	loan Old Imperial	kʰeq-	kéʔ	
+1167	read the unseen	workings of magic	world	loan Ward Tongue	kʰeq-	kéʔ	
 1168	press a shape on things, conjure	workings of magic	world	inherit	kʰonk-	kón	
 1169	keep from fading, sustain	workings of magic	world	loan older people of the land (Pumiin)	lepʰ-	lep	
 1170	wear away, blight	workings of magic	world	drift	bōm-	bùom	
 1171	bind two things	workings of magic	world	drift	kʷep-	pep	
 1172	send across distance	workings of magic	world	loan 34.1	gamb-	gàm	34.1 fóʔo (< *fóko)
-1173	feed a power	workings of magic	world	loan Old Imperial	tʰlemb-	tlém	
+1173	feed a power	workings of magic	world	loan Ward Tongue	tʰlemb-	tlém	
 1174	starve a power	workings of magic	world	coin	kʰōq-	kúoʔ	
 1175	banish	workings of magic	world	coin	gem-	gèm	
 1176	summon	workings of magic	world	inherit	nōň-	nuoñ	
 1177	raise the dead	workings of magic	world	loan 34.1	lerd-	ler	34.1 fése (< *fése)
-1178	true-killing (leaving nothing to linger)	workings of magic	world	loan Old Imperial	nelq-	nelʔ	
+1178	true-killing (leaving nothing to linger)	workings of magic	world	loan Ward Tongue	nelq-	nelʔ	
 1179	overreach and be spent	workings of magic	world	coin	wek-	wek	
 1180	lift a curse	workings of magic	world	loan 34.1	tot-	tot	34.1 híʔi (< *híki)
-1181	preserve food by craft	workings of magic	world	loan Old Imperial	tsōnk-	tsuon	
+1181	preserve food by craft	workings of magic	world	loan Ward Tongue	tsōnk-	tsuon	
 1182	the substrate	learned words of thaumaturgy	world	loan 7.1			7.1 (coin a form in its sounds)
 1183	mana (learned word)	learned words of thaumaturgy	world	loan Retachiw			
 1184	pattern	learned words of thaumaturgy	world	loan Retachiw			
@@ -1123,63 +1123,63 @@ id	meaning	domain	tier	deal	family root	branch form	lender form
 1186	persistence	learned words of thaumaturgy	world	loan Retachiw			
 1187	coupling	learned words of thaumaturgy	world	loan Retachiw			
 1188	thaumaturge	learned words of thaumaturgy	world	loan Retachiw			
-1189	mana store, battery wood	learned words of thaumaturgy	world	loan Old Imperial			
+1189	mana store, battery wood	learned words of thaumaturgy	world	loan Ward Tongue			
 1190	artificer	learned words of thaumaturgy	world	loan Retachiw			
 1191	mana engine	learned words of thaumaturgy	world	loan Retachiw			
 1192	flow of mana through the land	learned words of thaumaturgy	world	loan older people of the land (Pumiin)			
 1193	academy degree	learned words of thaumaturgy	world	coin			
 1194	the Gnosiclysm	learned words of thaumaturgy	world	loan Retachiw			
-1195	human	peoples of the world	world	loan Old Imperial			
+1195	human	peoples of the world	world	loan Ward Tongue			
 1196	this people's name for itself	peoples of the world	world	coin			
 1197	its name for its own speech	peoples of the world	world	loan 34.1			34.1 (coin a form in its sounds)
 1198	each neighbouring people (own row each)	peoples of the world	world	coin			
 1199	each neighbouring state (own row each)	peoples of the world	world	coin			
-1200	the hidden peoples among us	peoples of the world	world	loan Old Imperial			
+1200	the hidden peoples among us	peoples of the world	world	loan Ward Tongue			
 1201	a child of two peoples	peoples of the world	world	drift			
 1202	foreigner	peoples of the world	world	coin			
 1203	trader's go-between	peoples of the world	world	loan older people of the land (Pumiin)			
 1204	the elder makers or lost civilisation	peoples of the world	world	drift			
 1205	ruins of the lost civilisation	peoples of the world	world	loan older people of the land (Pumiin)			
-1206	the nearest great ocean	peoples of the world	world	loan Old Imperial			
+1206	the nearest great ocean	peoples of the world	world	loan Ward Tongue			
 1207	the continent, the known world	peoples of the world	world	loan 7.1			7.1 (coin a form in its sounds)
-1208	the world	peoples of the world	world	loan Old Imperial			
+1208	the world	peoples of the world	world	loan Ward Tongue			
 1209	the academy language (Retachiw)	peoples of the world	world	loan older people of the land (Pumiin)			
-1210	worship, serve	worship, for every religion	faith	loan Old Imperial			
-1211	pray or address	worship, for every religion	faith	loan Old Imperial			
+1210	worship, serve	worship, for every religion	faith	loan Ward Tongue			
+1211	pray or address	worship, for every religion	faith	loan Ward Tongue			
 1212	offering	worship, for every religion	faith	coin			
-1213	sacrifice	worship, for every religion	faith	loan Old Imperial			
-1214	vow	worship, for every religion	faith	loan Old Imperial			
-1215	go without food for a rite	worship, for every religion	faith	loan Old Imperial			
+1213	sacrifice	worship, for every religion	faith	loan Ward Tongue			
+1214	vow	worship, for every religion	faith	loan Ward Tongue			
+1215	go without food for a rite	worship, for every religion	faith	loan Ward Tongue			
 1216	pilgrimage	worship, for every religion	faith	coin			
 1217	holy day	worship, for every religion	faith	drift			
 1218	rite	worship, for every religion	faith	coin			
 1219	hymn or chant	worship, for every religion	faith	drift			
-1220	incense	worship, for every religion	faith	loan Old Imperial			
-1221	altar or place of offering	worship, for every religion	faith	loan Old Imperial			
+1220	incense	worship, for every religion	faith	loan Ward Tongue			
+1221	altar or place of offering	worship, for every religion	faith	loan Ward Tongue			
 1222	image of a power	worship, for every religion	faith	drift			
-1223	priest or keeper of rites	worship, for every religion	faith	loan Old Imperial			
-1224	teacher or preacher	worship, for every religion	faith	loan Old Imperial			
-1225	monk, renouncer	worship, for every religion	faith	loan Old Imperial			
-1226	follower of the faith	worship, for every religion	faith	loan Old Imperial			
-1227	stranger to the faith	worship, for every religion	faith	loan Old Imperial			
-1228	convert	worship, for every religion	faith	loan Old Imperial			
+1223	priest or keeper of rites	worship, for every religion	faith	loan Ward Tongue			
+1224	teacher or preacher	worship, for every religion	faith	loan Ward Tongue			
+1225	monk, renouncer	worship, for every religion	faith	loan Ward Tongue			
+1226	follower of the faith	worship, for every religion	faith	loan Ward Tongue			
+1227	stranger to the faith	worship, for every religion	faith	loan Ward Tongue			
+1228	convert	worship, for every religion	faith	loan Ward Tongue			
 1229	heretic	worship, for every religion	faith	coin			
 1230	purity	worship, for every religion	faith	coin			
-1231	impurity	worship, for every religion	faith	loan Old Imperial			
+1231	impurity	worship, for every religion	faith	loan Ward Tongue			
 1232	sin, fault before the powers	worship, for every religion	faith	coin			
-1233	atonement	worship, for every religion	faith	loan Old Imperial			
+1233	atonement	worship, for every religion	faith	loan Ward Tongue			
 1234	holy text	worship, for every religion	faith	loan older people of the land (Pumiin)			
 1235	saint or honoured dead	worship, for every religion	faith	loan older people of the land (Pumiin)			
 1236	miracle	worship, for every religion	faith	drift			
-1237	the first beginning	worship, for every religion	faith	loan Old Imperial			
-1238	the end of things	worship, for every religion	faith	loan Old Imperial			
+1237	the first beginning	worship, for every religion	faith	loan Ward Tongue			
+1238	the end of things	worship, for every religion	faith	loan Ward Tongue			
 1239	fate after death	worship, for every religion	faith	drift			
-1240	holy hill	worship, for every religion	faith	loan Old Imperial			
+1240	holy hill	worship, for every religion	faith	loan Ward Tongue			
 1241	holy water or spring	worship, for every religion	faith	drift			
-1242	swear by a power	worship, for every religion	faith	loan Old Imperial			
+1242	swear by a power	worship, for every religion	faith	loan Ward Tongue			
 1243	taboo	worship, for every religion	faith	coin			
-1244	amulet	worship, for every religion	faith	loan Old Imperial			
-1245	religion, way	worship, for every religion	faith	loan Old Imperial			
+1244	amulet	worship, for every religion	faith	loan Ward Tongue			
+1245	religion, way	worship, for every religion	faith	loan Ward Tongue			
 1246	its self-name	state religion, from its own file	faith	from file			
 1247	what outsiders call it	state religion, from its own file	faith	from file			
 1248	the god, power or first principle	state religion, from its own file	faith	from file			

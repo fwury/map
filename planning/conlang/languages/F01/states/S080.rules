@@ -1,0 +1,14 @@
+# State 80: standard of 1.1.1 (the frontier march)
+# 1. b d g j at the start of a word have lost their voice (shared with the great kingdom)
+#b => #p
+#d => #t
+#g => #k
+#j => #ch
+# 2. tl has become kl (shared with the banking city)
+tl => kl
+# 3. q at the start of a word is lost (shared with everything east and south)
+#q => #
+# 4. the rising tone has joined the high
+R = ǎ ě ǐ ǒ ǔ
+H = á é í ó ú
+{R} -> {H}

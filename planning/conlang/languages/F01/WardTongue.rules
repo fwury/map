@@ -1,0 +1,23 @@
+# Proto-Family 1 -> Ward Tongue (the written court language of Fallen empire 3, fixed about 3,000 years ago;
+# called the ward-script tongue in the north and the Shrine Tongue on the central landmass)
+# Few changes: the endings, the final clusters and the three rows of stops are all kept.
+- -> 0
+# 1. h is lost
+h -> 0
+# 2. long ā becomes long ō
+ā -> ō
+# 3. the soft consonants: ť, ď become ts, dz; ň, ľ, ř become plain
+ť -> ts
+ď -> dz
+ň -> n
+ľ -> l
+ř -> r
+# 4. two like consonants that meet become one
+kkʷ -> kʷ
+([pbtdkgqszšxmnlrwy])\1 => \1
+# spelling: the breath of the aspirates and the lip-rounding of kʷ, gʷ are written with letters of their own
+pʰ -> ph
+tʰ -> th
+kʰ -> kh
+kʷ -> kw
+gʷ -> gw

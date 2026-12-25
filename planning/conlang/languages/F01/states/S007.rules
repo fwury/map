@@ -1,0 +1,25 @@
+# State 7: standard of 1.1.1 (the northern empire)
+M = a e i o u
+T = a e i o u á é í ó ú à è ì ò ù â ê î ô û ǎ ě ǐ ǒ ǔ
+H = á é í ó ú
+F = â ê î ô û
+R = ǎ ě ǐ ǒ ǔ
+L = à è ì ò ù
+# 1. a high tone after a voiceless stop has become an ejective: kósh > k'osh
+(ch|ts|[ptk])([lr]?)(?=[áéíóú]) => \1'\2
+# 2. single stops between vowels stayed voiceless
+({T})b(?={M}) => \1p
+({T})d(?={M}) => \1t
+({T})g(?={M}) => \1k
+# 3. h is said far back, as kh; and where the others have a falling tone at the end of a syllable the old kh is still there
+(?<![csk])h(?={T}) => kh
+([âêîôû])(?=(?:[ptk]{T}|#)) => \1kh
+# 4. where the others have a rising tone the old q is still there; q is a true deep q again, as in the mouths of the Berkapkhē
+([ǎěǐǒǔ])([eo]?[lrmn]?)# => \1\2q#
+# 5. final ng is n
+ng -> n / _#
+# 6. no tones are left
+{H} -> {M}
+{F} -> {M}
+{R} -> {M}
+{L} -> {M}

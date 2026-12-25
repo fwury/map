@@ -1,0 +1,9 @@
+# State 137: standard of 1.1.1 (the house chiefdom; no written standard, this is the voice-keepers' speech)
+M = a e i o u
+T = a e i o u á é í ó ú à è ì ò ù â ê î ô û ǎ ě ǐ ǒ ǔ
+# 1. single stops between vowels stayed voiceless, as in the far north
+({T})b(?={M}) => \1p
+({T})d(?={M}) => \1t
+({T})g(?={M}) => \1k
+# 2. ny at the start of a word is y (shared with the great kingdom)
+#ny => #y

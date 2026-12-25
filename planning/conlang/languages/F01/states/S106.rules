@@ -1,0 +1,22 @@
+# State 106: standard of 1.1.1 (the northern sea kingdom)
+M = a e i o u
+T = a e i o u á é í ó ú à è ì ò ù â ê î ô û ǎ ě ǐ ǒ ǔ
+# 1. single stops between vowels stayed voiceless, as all along the outer edge of the chain
+({T})b(?={M}) => \1p
+({T})d(?={M}) => \1t
+({T})g(?={M}) => \1k
+# 2. ts becomes s; the seafarers have no ts
+ts -> s
+# 3. b and d are drawn inward, as the seafarers say them
+b -> ɓ
+d -> ɗ
+# 4. a stop at the end of a word is only a catch in the throat (q)
+([ptkɓɗ]|(?<!n)g)# => q#
+# 5. two tones are left: rising joins high, falling and low join the plain tone
+R = ǎ ě ǐ ǒ ǔ
+H = á é í ó ú
+F = â ê î ô û
+L = à è ì ò ù
+{R} -> {H}
+{F} -> {M}
+{L} -> {M}

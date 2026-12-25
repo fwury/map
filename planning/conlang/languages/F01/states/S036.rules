@@ -1,0 +1,26 @@
+# State 36: standard of 1.1.1 (the forest kingdom)
+M = a e i o u
+T = a e i o u á é í ó ú à è ì ò ù â ê î ô û ǎ ě ǐ ǒ ǔ
+H = á é í ó ú
+F = â ê î ô û
+R = ǎ ě ǐ ǒ ǔ
+L = à è ì ò ù
+MM = aa ee ii oo uu
+# 1. single stops between vowels stayed voiceless
+({T})b(?={M}) => \1p
+({T})d(?={M}) => \1t
+({T})g(?={M}) => \1k
+# 2. the old voiced stops between vowels are breathed, as in Lamhankhē mouths: b > v, d > dh
+({T})b(?={T}) => \1v
+({T})d(?={T}) => \1dh
+# 3. the glottal stop is k
+q -> k
+# 4. ts becomes s
+ts -> s
+# 5. the tones are gone; high, rising and falling have left a long vowel
+[íîǐ]e => ee
+[úûǔ]o => oo
+{H} -> {MM}
+{F} -> {MM}
+{R} -> {MM}
+{L} -> {M}
