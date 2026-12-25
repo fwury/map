@@ -1,6 +1,6 @@
 # Format for city articles
 
-*Proposed 2026-12-25, awaiting the author. Asked for by the author: cityscape, points of interest with subpoints, institutions and guilds, daily life, arts and culture; "so completely deeply built … that they can be explored for months", "not just a random assortment of different features", "without being overbuilt". Cities differ greatly even when near each other or sharing a religion.*
+*Agreed 2026-12-25 (the author asked for Tolka Ilek to be rebuilt to it). Asked for by the author: cityscape, points of interest with subpoints, institutions and guilds, daily life, arts and culture; "so completely deeply built … that they can be explored for months", "not just a random assortment of different features", "without being overbuilt". Cities differ greatly even when near each other or sharing a religion.*
 
 ## Before writing: the design sheet (not published)
 

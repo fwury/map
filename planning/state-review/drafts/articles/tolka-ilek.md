@@ -5,170 +5,401 @@ type: City
 feature: city-420n-1553e
 aliases: [Ybydek, Tolqa Iłek]
 ---
-**Tolka Ilek** ([[Hamuk Suma]]: "white town"; [[retari-chiw|Retachiw]]: **Tolka Ilek**) is the winter capital of [[nuhmise]], the seat of its ministries, and the largest city in the empire. It stands on the point of land where the *Ilinemise* joins the [[river-425n-1571e]]. About 1.2 million people live in it, more than a million of them inside a wall that can be walked round in five hours.
+**Tolka Ilek** ([[Hamuk Suma]]: "white town") is the winter capital of [[nuhmise]], the seat of its ministries and the largest city in the empire. It stands where the *Ilinemise* flows into the [[river-425n-1571e]]. About 1.2 million people live here, more than a million of them inside a wall nineteen kilometres long.
 
-It is a tall city. Houses rise six and seven storeys in steps, with gardens on every step, and are joined to one another by bridges. There are three ways across: by water, through the canals and under the arches; by the lanes; and over the roofs. Every evening a drum sounds, the great avenues empty, and mages write a new poem along the whole length of the white wall to keep the city safe until morning.
+Because the wall has never been extended, the city has grown upward. Its houses are six and seven storeys tall and are stepped back from the street, with a garden on every step. At dusk a drum sounds, the avenues empty, and the forty quarters lock their gates. While the city eats and sings behind them, mages write a new poem along the whole of the white wall, and its power protects the city until morning.
 
 | | |
 |---|---|
-| **Population** | 1.2 million (1.05 million inside the wall) |
-| **Inside the wall** | 26 km², in forty quarters |
-| **Rivers** | *Sohrah* (east), *Ilinemise* (west) |
-| **Founded** | about 3,400 years ago as *Ybydek*; capital for 468 years |
-| **Governed by** | a prefect, the *horar* of the city, and forty gate-wardens |
+| **Population** | 1.2 million; 1.05 million inside the wall |
+| **Area** | 26 km² inside the wall |
+| **Rivers** | *Sohrah* (north), *Ilinemise* (west) |
+| **Divisions** | Seven districts, forty gated quarters |
+| **Government** | A prefect, the *tolkahorar*, and forty gate-keepers |
+| **Founded** | About 3,400 years ago, as *Ybydek* |
+| **Capital since** | 468 years ago |
 | **Language** | *Hamuk Suma* |
-| **Known for** | the written wall, the lamp tower, roof gardens, examinations, theatre |
+| **Religion** | *Se-Lhine*, chiefly the church of *Halpu-Emi*; a third follow *U-Sosur Sa-Lhah* |
 
 ## Name
 
-The oldest town here was *Ybydek*, "the meeting", after the rivers. The name survives for the stairs and landings at the point. The present name comes from the wall, which is painted with fresh lime each morning.
+*Ilek* means both "white" and "clean". The name comes from the wall, which is painted with fresh lime every morning. The town that stood here before was *Ybydek*, "the meeting", after the two rivers. That name is still used for the corner of land where they join.
 
-## Why it is built as it is
+People from the city call it simply *Sa-Tolka*, "the Town". They name themselves after their quarter: a person is "of the Bread Gate" or "of the Song Gate" before being of *Tolka Ilek*.
 
-**The wall is short because it is expensive.** A city wall in Nuhmise is held by magic, and the magic is paid for by the metre. When the first *Tymel* chose the site, *Sebyrhona*, the ministry of wards, could afford nineteen kilometres of protected wall. It has never been given the mana for more.
+## Cityscape
 
-**So the city grew upward.** Everyone wanted to live within the ward: it keeps out fire, flood, plague-vermin and hostile spells. No one could build beyond it, and within a century the fields inside had gone, and the houses had begun to climb.
+### Setting
 
-**It climbed in steps because of the sun-law.** After a winter of sickness in the dark lanes, the fourth *Tymel* ruled that the sun must be able to touch the ground of every lane at some hour of every day. This is *Ulaktsiber*, still the strictest law in the city. Builders answered it by setting each storey back from the one beneath. The setbacks became terraces, and the terraces, which had to be kept damp against fire, became gardens.
+The *Sohrah* passes the city from west to east, nine hundred metres wide, brown and slow. The *Ilinemise*, clear and quicker, comes up from the south along the edge of the violet country and joins it at the north-western corner of the wall. For some distance below the meeting the two waters run side by side without mixing. In autumn the *Ilinemise* carries down violet leaves in such numbers that half of the great river turns purple.
 
-**It is white, green and violet.** The walls of the houses are limed. Roofs are tiled in dark green and in violet, as the owner's family comes from one side of the river or the other. Between them hang vines, washing, lanterns and birds.
+The land is flat apart from *Sa-Ymyk*, "the Mound", a rise of twenty metres in the centre. It is made of the remains of older towns. Beyond the walls lie grain fields and orchards, and the first violet meadows are a day and a half's ride to the south-west.
 
-## The site
+Spring floods are normal. In most years the river enters the lower streets for a week, and about once in thirty years it reaches the second step of the drum tower.
 
-The city fills the point between two rivers. The *Sohrah* on the east is wide and brown and carries the grain fleets. The *Ilinemise* on the west is narrower and clear, and **its far bank is violet.** From the western wall one looks out of a green country into a purple one, across three hundred metres of water. People go up there at sunset to see the meadows turn red.
+### Layout
 
-The ground rises from the river stairs to a low mound in the middle, made entirely of older towns.
+Two avenues, each eighty metres wide and planted with four rows of elms, cross beside the Mound and divide the city into quarters like a cut loaf. They are the only straight streets. Everything between them is lanes, stairs, passages and small courts. Few lanes are more than five metres wide.
 
-## The wall and the drum
+Eleven canals bring water from the *Ilinemise* in the south-west, and carry it through the city to the *Sohrah* in the north-east. Clean trades and hospitals lie near the point where the water enters. Dyers, tanners and glassworks lie where it leaves.
 
-*Sebyr Ilek*, the white wall, is eleven metres high and nineteen kilometres round, and its outer and inner faces are smooth and blank by day.
+There are thus three ways to cross the city: along the canals, through the lanes, or over the roofs. The gardens of neighbouring houses are joined by about nine thousand small bridges, most of them no more than a few planks and a rail. By day they are public. At dusk those that lead from one quarter to another are drawn up.
 
-At dusk the drum in *Piselpirki*, the "tower of dusk", is struck eight hundred times. During the last hundred beats the avenues empty and the gates of the forty quarters close. Then three hundred and twenty ward-writers come out with ladders and lamps. Each has sixty metres of wall. Because a line of verse has no power unless the mage has truly thought it, and thought it newly, none may use what was written before. **Every night they compose and write a new poem nineteen kilometres long.** When the last writer reaches the first, the ink shines for a moment, all the way round, and the city is sealed.
+### Why it is tall
 
-By morning the power is spent and the ink has turned grey. Between first light and the arrival of the lime-carts there is about an hour. This is *Lhasusegyk*, the dawn reading. People come out with their bread and walk along the wall reading. They have favourites, and argue about them. Copyists write the best lines down, and by noon they are being sung. Then the wall is painted white.
+A city wall in Nuhmise is held by magic, and magic is paid for in charged wood by the metre. The first *Tymel* could afford to protect nineteen kilometres, and no later one has found the wood for more. Outside the wall there is no protection against fire, flood, plague or war, so everyone wanted to live inside it. Within a century there was no empty land, and the houses began to rise.
 
-A handful of lines in five centuries were thought too good to cover. They are framed in tile, and stand here and there about the city like windows.
+The lanes grew dark. After a winter of sickness, 340 years ago, the fourth *Tymel* issued *Ulaktsiber*, "the sun-law": **from the first day of spring to the last of autumn, the sun must be able to touch the ground of every lane at some hour of the day.** Builders answered it by setting each storey back a little from the one beneath. This is what gives the city its shape. From above, it looks like a range of small white hills.
 
-## The three ways
+### The house
 
-- **By water.** Fourteen canals run between the rivers, many of them under the houses, where the arches are lit with lamps and boats sell soup. A boat crosses the city in two hours, with nothing to climb.
-- **By the lanes.** Four avenues, each eighty metres wide and planted with four rows of trees, divide the city like a cross with a bent arm. Everything else is lanes, stairs, courts and passages, rarely more than five metres wide. One can cross the city in an hour and a half by the avenues, or in half a day by the lanes.
-- **Over the roofs.** The terraces are joined by some nine thousand small bridges. By day they belong to children, gardeners, laundresses, cats and anyone in a hurry. After the drum the bridges between quarters are drawn up. *Folafasak*, "the high going", is the sport of crossing all the same.
+The ordinary house is the *nira-hona*, "household house", and holds sixty to a hundred people. There are about thirteen thousand of them, and no two are quite alike.
 
-## The house
+- **The ground floor** is an arcade of stone, open to the street and built to be flooded. Stalls and workshops stand under it in movable frames, which are hoisted to the ceiling when the water comes. Because the arcades of neighbouring houses join, one can walk across much of the city in rain without getting wet. The heights of old floods are cut into the pillars.
+- **The second floor** holds the kitchen, the wash-place and the common room. No open fire is allowed above it.
+- **The upper floors,** of brick and then of light timber, hold the rooms. Their windows are deep, with a seat and a sloping board for writing.
+- **The steps** in front of each floor are gardens. So is the roof. They hold bean-rows, herbs, plum and quince trees in tubs, benches, pigeon-houses, washing, and in summer beds.
+- **The light-shaft** runs down through the middle, with a pool at its foot. Balconies surround it on every floor. This is where neighbours talk.
 
-The common house is the *nira-hona*, the "household house". It stands about a shaft of light with a pool at the bottom, and holds sixty to a hundred people: a few families, their lodgers and a tutor. Shops and workshops open on the lane. Above them are kitchens, then rooms, then lofts for silk, paper or pigeons, and on top the shared garden with its water-jars, bean-rows, plum trees and benches. Rooms get cheaper toward the middle floors. The street and the roof are both good addresses.
+Walls are limed each spring. The roof tiles are glazed dark green or violet, according to which side of the *Ilinemise* the first owners came from, and most streets have both. Families that can afford it have a line of verse set in tile over the arch. It is the custom to choose one that a stranger will enjoy.
 
-Neighbours talk across the shaft at breakfast. When there is a marriage, every balcony round it is hung with cloth.
+Since no one may cook upstairs, food goes up from the street. Every window has a basket on a cord. Toward evening thousands of them are lowered to the soup-sellers and drawn up again, and a visitor soon learns to walk with one hand raised.
 
-## The quarters
+### The corners
 
-There are forty. Each is a small walled town with its own gate, bath-house, well, watch, kitchens and accent, and is called by its gate, *morun*. Asked where they come from, people say, "I am Bread Gate." The best known are these.
+The city's small places are its best-loved feature, and they also began with a rule. Charged timbers up to nine metres long had to be drawn through the lanes to every mill and bath, and they stuck at the bends. *Senertsiber*, "the edge-law", therefore requires that the corner of every building be cut away. The triangle of ground that is left belongs to the public, and the houses that face it look after it.
 
-### *Fola-hona*, the High House
-The palace stands on the point itself, where the rivers meet, and rises out of the water in eleven terraces of white stone. The lowest are river stairs, open to everyone, where people fish. On the highest the *Tymel* receives in winter. Between them are archives, stables, kitchens and gardens. The western terraces are planted in violet and the eastern in green, with a stone water-channel between. When the lamps are lit it can be seen from the river thirty kilometres away.
+There are about eleven thousand such corners. One will have a plum tree and a bench, another a pump, a cobbler, a board for chess, or a stove with chestnuts. Nearly all have a lamp and a small shrine to the spirit of the place. The houses take pride in them, and quarrel over them, and mend them at night so that they will be seen in the morning. People give directions by corners and not by streets: "left at the blind cat, up by the two quinces."
 
-### *Hasa-hona*, the Eight Houses
-Each ministry has built in the image of its work. *Olu-hona*, of waters, is entered by a stair with a stream running down each side, and tells the time by a clock of twelve basins. *Sumal-hona*, of mills, has a wheel five storeys high turning in its hall. *Nive-hona*, of mercy, is a garden with wards round it. *Segyrhona*, of the readers, is a plain cube with a single door and very small windows. In the square between them petitioners wait on eight kinds of bench.
+### Light and sound
 
-### *Tulukhalpu*, the Gift Store
-All the charged wood for the green country comes to the city first, and is kept in a tower of nineteen floors, ninety-six metres high, the tallest building in the empire. The walls are latticed so that air can pass. The wood shines through. At night it stands over the city like a lantern, honey-coloured, and people steer home by it. Lovers meet under it, and children are told that as long as it is lit all is well.
+Mornings are white. At noon the sun reaches the floor of the lanes, except in the depth of winter, and people carry out stools and sit in it for as long as it lasts. In the evening the terraces turn gold from the top downward, and then the lamps are lit from the bottom up.
 
-### *Segynmorun*, the Reading Gate
-The examination ground has nine thousand cells, each just big enough for a person, a board and a lamp, in ninety long rows. They are needed for eleven days every second year. For the rest of the time they are let, one by one. It has become the greatest market for small things in the world: nine thousand shops of one person each, selling ink, spectacles, teeth, love-letters, crickets, maps, single shoes, old examination papers. When the examination comes round everyone packs up in a night, and the rows are silent.
+There are few carts, so that the common sounds are voices, water, pigeons, hammers and pulleys. Bells are not rung, except for fire. The drum can be heard everywhere.
 
-At the end stands *Pidykhalpu*, the hall where every paper written in 455 years is kept, passed and failed. Anyone may ask to read a grandparent's.
+### Districts
 
-### *Pesegytmorun*, the Gate of the Unread
-Across the canal live the people who are waiting to try again. There are thirty thousand of them, and four hundred houses selling *qilhmapyle*. Every table has a school of thought. Walls, tables, ceilings and fans are written on. By day it hums with recitation. In the evening there are verse-duels in the courtyards, with a stick of wood burning for a clock, and now and then a duel with knives. A person can live here for years on one cup and a good line. Several of the oldest inns burn plain oil.
+The forty quarters are grouped into seven districts, each named after its chief gate. An eighth settlement lies outside the wall.
 
-### *Lhesimigyl*, the Bridge Market
-The only bridge over the *Ilinemise* is three hundred metres long and carries a town on its back: two rows of houses, six storeys high, leaning together over a covered street. At either end is a shrine with running water, where everything that crosses is washed: boots, wheels, dogs, hooves. The west end smells of horses, felt and black honey, and the east of bread. Halfway over, a line of violet tiles meets a line of green, and couples from the two countries are married standing on it.
+***Ybydek*, the Meeting,** is the north-western corner, with the palace and the ministries. Its streets are wide, clean and quiet, and full of people carrying papers. Officials seldom live here if they can help it. After the drum it is nearly empty except for guards and clerks working late.
 
-### *Teshimorun*, the Dye Gate
-Cloth is dried on poles between the upper floors, over every lane, in lengths of thirty metres. The light underneath is the colour of what was dyed that day: red on one morning, blue on the next. The canal changes with it. The dyers are known by their hands.
+***Penyrmorun*, the Bread Gate,** lies along the *Sohrah*. This is the city's store-room, a district of wharves, granaries, bakers and porters. The round granaries are as tall as houses and painted with fields. It rises first of all the districts, three hours before dawn, and goes to bed at sunset. Its people are known as blunt, generous and early.
 
-### *Pisakmorun*, the Fire Gate
-Glass-blowers, bell-founders, lens-grinders and lamp-makers. By guild rule each lamp-maker hangs out one new lamp each night and no two may be alike, so that the lanes are lit by several hundred experiments. The bells are tested at noon.
+***Teshimorun*, the Dye Gate,** is the workshop of the city, in the east where the canals flow out. Cloth hangs to dry on poles across the lanes, in lengths of thirty metres, and colours the light beneath it. Further on are glass furnaces, bell-founders and lamp-makers. It is hot and loud, and has the best street food.
 
-### *Olumorun*, the Water Gate
-Here there are canals in place of streets. The houses stand with their feet in the water and have a door for boats and, below the surface, a second door, since a third of the residents are [[nahkhe]]. Kitchens float from window to window. There is a theatre whose stage is above the water for one half of the audience and below it for the other.
+***Qirsamorun*, the Stone Gate,** is the old town on the Mound. Its lanes are stairs. The houses are built on top of older houses, and most have several cellars, one beneath another. Families who have been here for four hundred years live next to students who rent by the month because the stairs keep prices low.
 
-### *Sivimorun*, the Bird Gate
-The [[mulpik]] quarter: about two thousand people, in forty thin towers without stairs. Baskets on ropes are kept for visitors. The towers are open at the sides and hung with chimes to mark the wind. It is the home of the voice-couriers, who carry a message in the sender's own voice. All day one hears strangers' voices up there, practising: a mother, an angry merchant, somebody asking to be forgiven.
+***Segynmorun*, the Reading Gate,** in the south, is built around the examination ground. Failed candidates, tutors, copyists, printers, paper-sellers and spectacle-makers live here. Walls, tables and fans are written on. Lamps burn later than anywhere else.
 
-### *Penyrmorun*, the Bread Gate
-The great temple of *Halpu-Emi* is built around an oven the size of a house, which has not been cold for four hundred years. It bakes for a hundred thousand people. Before dawn the smell goes out over the whole city, and is the first thing that anyone born here remembers when they are away. The granaries beside it are round, painted, and tall as the houses, with swallows' nests all the way up.
+***Lhalukmorun*, the Song Gate,** in the south-east, sleeps all day and opens with the drum. It has nineteen theatres, with the wrestling-houses, cook-shops and inns that live from them. Whoever comes for the evening must stay until morning, when the gates are opened.
 
-### *Lhylymorun*, the Crane Gate
-The nuns' hospital stands in a reed lake, the only still water in the city, crossed by low plank walks. No one speaks loudly. At dawn the sisters stand in the water, up to the waist, in grey, among the cranes, and it takes a moment to tell which is which. They turn nobody away and ask for no seal. They are not licensed, and the ministry of mercy next door sends them its difficult cases at night.
+***Edymorun*, the Grass Gate,** is the west. The road from the violet country comes in here over the bridge, and half of the inhabitants have family on the other side. The houses are roofed in violet, and horses are kept on the ground floors. Along the wall lies *Sa-Ylmi*, "the Meadow", forty hectares of rough grass that have never been built on. The sacred tent of *Sa-Hona Fasar* may not stand on stone, and this is where it rests when it visits the city. For the remainder of the year people fly kites here, exercise horses and lie on their backs. It is the only wide view of the sky in the city.
 
-### *Lhalukmorun*, the Song Gate
-It is asleep all day, and opens with the drum. Then its lanes fill with musicians, cooks, wrestlers, storytellers and puppets. It has thirty theatres, some for a thousand people and some for ten. As the gates are shut, whoever comes for the evening has come for the night, and the quarter lets out a hundred kinds of bed. Many a career, marriage and conspiracy has begun with missing the drum.
-
-### *Ebyrmorun*, the Strangers' Gate
-Foreigners may build here in the manner of their own country, provided that they obey the sun-law. Within twelve lanes there are domes, long-houses, carved porches, houses painted blue inside and out, and the temples of thirty religions, which take turns at their bells. It is the best place in the empire to eat.
-
-### *Qirsamorun*, the Stone Gate
-The mound in the middle is what is left of *Ybydek*. The lanes are stairs. Houses here stand on older houses, and have cellars under their cellars, four and five deep, with doors that used to be front doors. In the lower ones are painted walls, wells, a street with its shop-signs. Families know their own to a certain depth, and wall up the rest.
-
-### *Edymorun*, the Grass Gate
-The one open space: forty hectares of rough grass along the western wall. The sacred tent of *Sa-Hona Fasar* may not stand on stone, or under any roof. It comes to the city for a night or two each year, and this is where it stands. For the rest of the year people fly kites here, play polo, graze goats, and lie on their backs, for which there is nowhere else. It is worth a mountain of silver, and no one has ever dared to build on it.
-
-### *Sa-Pursa*, the Below
-A hundred and fifty thousand people live outside the wall, along the river flats: boatmen, brick-makers, newcomers, people without cords. Nothing here is protected. Their houses stand on stilts, or float, and are of reed and painted wood, joined by walkways that are taken up each spring before the flood. It has fine music and terrible fires, and at night, from the wall, more lamps than the sky has stars.
-
-## Government
-
-The city has a *horar*, appointed by the *Tymel* for four years and never a native. Real life is governed by the forty gate-wardens. Each is chosen by the householders of a quarter, keeps its keys, settles its quarrels, and answers for whoever is inside when the gates are shut. A warden may refuse to open to anyone after the drum except a midwife, a ward-writer, a fire crew or a pair of readers.
-
-## Economy
-
-The city makes paper, books, lamps, glass, bells, dyed cloth, clocks and officials. It eats two hundred bargeloads of grain a day. The two chief markets are *Sanumigyl*, on the *Sohrah*, for grain, timber, fish and silk, and *Lhesimigyl* for horses, wool, honey and everything violet. Its greatest trade is waiting: a hundred thousand people are here at any time to see somebody, and all of them must eat.
-
-## Life in the city
-
-**The day.** Bread before dawn; the reading of the wall; the lime-carts; the opening of the gates. Mornings are for work and afternoons for offices. At noon the bells are tried, and the sun reaches the floor of the lanes, and people bring out stools to sit in it. Late in the day everyone is on the roofs, watering. Then the drum, a great hurrying, eight hundred beats, and forty separate evenings.
-
-**Food.** White steamed buns filled with bean, eel or black honey; noodles cut to order from a boat; fried dough sold by the length; sour bread from the temple oven; plums from the roofs. Each quarter believes that its broth is the only one.
-
-**Speech.** Citizens talk fast and quote constantly. A new line on the wall may be in everybody's mouth by evening and forgotten in three days.
-
-**The seasons.** In winter the court is here and snow lies along ten thousand terraces, with steam rising from the baths. In spring plum-blossom comes down into the lanes from above, and the rivers rise. In the hot month people sleep on the roofs, and the city is one long murmur under the lamp tower. In autumn the vines turn red, and in every second year sixty thousand nervous strangers arrive.
-
-**Festivals.**
-- **The List,** *Se-Segyt*. The names are read from the drum tower. Those who passed ride the avenues with flowers in their hats, and for one day may enter any garden in the city. People leave their doors open and compete to be visited.
-- **Settlement Day,** *Paril-lhaj*. No magic is used. The wall is not written, the lamp tower is hung with black cloth, and for one night the city has no protection. Everyone stays up, on the wall, with lanterns, shoulder to shoulder, all the way round.
-- **The Coming.** The tent crosses the bridge. The city, which is never quiet, is quiet.
-- **Snow-lamps.** On the longest night each household sets one lamp on its highest terrace.
+***Sa-Pursa*, "the Below",** lies downstream, outside the eastern wall. A hundred and fifty thousand people live in it: boatmen, brick-makers, newcomers and those who have lost their family cord. The houses are of reed and painted board, on stilts or on hulls, and the walkways between them are lifted before each flood. It is poor and often burns. It also raises most of the city's vegetables, and it needs no gate to tell it when to go home.
 
 ## History
 
-*Ybydek* was a river town of the ancient empire, and was burned with it 3,300 years ago. It was rebuilt eleven times. In the wars of the well-lords it changed hands thirty times.
+*Ybydek* was a river town of ancient *Sohbey*, and was burned with it 3,300 years ago. It was rebuilt many times. During the wars of the well-lords it changed hands about thirty times in four centuries, and was nearly empty at the end.
 
-When *Qonsa* had made peace, a seat was needed that belonged to neither half. The point between the rivers was in the green country and in sight of the violet. It lay, too, where every barge of charged wood must pass. The wall was finished in the sixth year. The city had 80,000 people then. It passed half a million two hundred years ago, and a million in the reign before this.
+The first *Tymel*, *Qonsa*, came from the violet country and needed a seat in the green one. The place lay at the meeting of the rivers, where every barge of charged wood had to pass and could be counted. The wall was finished in the sixth year of the peace. It enclosed fields, orchards and about 80,000 people.
 
-It has burned twice since, in the years 91 and 233, both times on a night when a stretch of the wall had been written by someone who was drunk, or had borrowed a line.
+Three events shaped what can be seen today:
+
+- **The dark winter,** 340 years ago, when lung-fever killed one person in nine. The sun-law followed.
+- **The borrowed line,** 233 years ago. A ward-writer who was ill had copied a verse from a book. That stretch of the wall had no power, and a fire that came over from the eastern flats burned a quarter of the city. The fire companies were founded in the next year, and since then ward-writers have worked in pairs.
+- **The year of the stairs,** 91 years ago, when the water-lifters laid down their yokes for forty days in summer. The gardens died, and the crown agreed to install lifting-wheels in every street. The wheels are the reason why the upper floors became as pleasant as the lower.
+
+The population passed half a million two hundred years ago and a million about seventy years ago.
+
+## Points of interest
+
+### The White Wall
+
+*Sebyr Ilek* is eleven metres high, nineteen kilometres round and wide enough on top for four people to walk abreast. By day both faces are blank white.
+
+At night three hundred and twenty ward-writers come out with lamps. Each has sixty metres, and writes along it in letters as tall as a hand. A line of verse has power only if the mage has truly thought it, so nothing may be used that was written before. By midnight they have made a new poem that runs all the way round the city. When the last writer reaches the first, the letters shine for a moment and the city is sealed.
+
+By morning the power is spent and the ink has faded to grey. Between first light and the coming of the lime-carts there is about an hour, the *Lhasusegyk* or "dawn reading". People walk along the wall with their bread and read. The best lines are copied and are being sung by noon. Then the wall is painted white.
+
+- ***Piselpirki*, the dusk tower,** stands where the avenues cross. Its drum is made from the hides of forty oxen, one given by each quarter, and is beaten eight hundred times by two drummers facing each other. The gates close during the last hundred beats. By day the stair is open, and the platform has the best view of the roofs.
+- **The bridge stretch,** beside the western gate, draws the largest crowd each morning. *Hirsi* has written there for thirty-eight years.
+- **The spared lines.** In five centuries thirty-one lines have been thought too good to paint over. Each is framed in tile where it was written. Couples, soldiers and candidates have their favourites. The oldest reads: *Whoever is outside, we have left a lamp.*
+- **The wall walk** is open from the lime-carts until the drum. The northern part, above the wharves, is the usual evening walk. Old people have the right to the benches.
+- **The lime-yards** at the southern gate burn stone by day and night. The painters are mostly women from *Sa-Pursa*. They read each line before they cover it, and are said to be the severest critics in the city.
+- **The school of the ward-writers,** a narrow house built against the wall, has a practice wall of slate in its court.
+
+### *Fola-hona*, the High House
+
+The palace stands on the corner where the rivers meet. It rises from the water in eleven terraces of white stone, stepped back like every other house in the city, since the sun-law binds the *Tymel* too. The court lives here from the first snow until the night flowers of early summer. During the other half of the year most of it can be visited.
+
+- **The river stairs,** the lowest terrace, are open to everyone in every season. People fish, wash clothes, and swim here. No *Tymel* has ever tried to close them.
+- **The petition floor** is an open hall of columns on the second terrace. On every twelfth day anyone may stand on the round stone in the middle and speak to the crown until a small stick has burned out. The *Tymel* sits on the same level, at a table with bread and tea.
+- **The two gardens** face each other on the seventh terrace, one planted in green and one in violet, with a channel of running water between them. The gardeners of one side do not cross to the other without washing.
+- **The winter hall,** at the top, is walled with glass on the river side. Candidates in the final round of the examination write here, on the floor, from morning until dark.
+- **The kitchens** feed two thousand people daily, and send what is left to *Sa-Pursa* by boat. The evening boat is met by a crowd, and its cooks are known by name.
+
+### *Hasa-hona*, the Eight Houses
+
+The eight ministries stand around a paved square south of the palace. Several thousand people come here every day to ask for something. Each building was designed by its own ministry.
+
+- **The House of Waters,** *Olu-hona*, has a stream running down either side of its stair. A clock of twelve basins, filling one from another, tells the city's official time.
+- **The House of Seals,** *Hilakhona*, is the grandest and has the longest queues. New seals are cut in a glass-roofed room where the public can watch. Seals of dead mages are ground to dust in the same room on the last day of each month.
+- **The House of Readers,** *Segyrhona*, is a plain building with small windows and one door. In its lower rooms are more than two million samples of verse, arranged by hand, so that any line can be traced to its writer.
+- **The House of Mercy,** *Nive-hona*, is built as a garden with sickrooms around it. The poor are treated in the mornings.
+- **The waiting trees.** Forty old planes shade the square. Under them are benches, cook-stalls, letter-writers, barbers, and people who, for a fee, will keep one's place in a queue. Some petitioners have come for years and hold positions of respect. They settle disputes over places, and collect for anyone who falls ill.
+
+### *Tulukhalpu*, the Gift Store
+
+All charged wood for the green country is stored in this tower before it is shared out. It stands beside the *Sohrah* in *Penyrmorun*, nineteen floors and ninety-six metres high, the tallest building in the empire. The walls are open brick lattice, so that air can pass through, and the wood within gives off a steady honey-coloured light. At night it can be seen thirty kilometres away, and boats steer by it.
+
+- **The basin.** Barges enter by a water-gate under the tower. Each timber is lifted out, called by its number and answered by three clerks from different ministries.
+- **The weighing hall** has scales for whole trees and for splinters. Midwives, millers and bath-keepers queue here for their monthly shares.
+- **The note tables,** in the arcade outside, are where wood-notes are changed and their price is chalked up each hour. Crowds gather when it moves.
+- **The long ramp** winds up inside the lattice, wide enough for an ox-team. Carters know every floor by its smell, since each holds one kind of tree.
+- **The lamp-keepers' floor,** half-way up, houses the forty people who turn the timbers every night. Wood that is not turned goes dead on one side.
+
+### *Segynmorun* and the examination ground
+
+The provincial examination for the central districts and the last written round for the whole empire are held here every second autumn. The ground has nine thousand cells in ninety rows. Each has room for one person, a board that serves as desk and bed, and a lamp.
+
+They are used for eleven days. In the time between, the examiners let them, one by one, to pay for the upkeep. It has become a great market of small trades: ink, spectacles, mended shoes, false teeth, crickets, single pages, advice. Before each examination everything is cleared in a night, and the rows are washed and left empty for a day.
+
+- **The search gate** is where candidates are examined for hidden notes. Those found over the centuries, in shoes, loaves and brush-handles, are shown in a case.
+- **The stick hall** is used for the practical round. Its floor is scarred by five centuries of attempted solutions. The leaning wall, on which every generation has practised, is propped up again each time.
+- ***Pidykhalpu*, the letter store,** keeps every paper written in 455 years, those that passed and those that failed, on eleven floors. Anyone may ask to read one. Families come to read a grandparent's.
+- **The tea-house rows** lie across the canal. About thirty thousand people who are waiting to sit again live in this quarter, and there are some four hundred tea-houses.
+- **The night market of paper** opens after the drum in the printers' lanes. New prints are sold here before the ink is dry.
+
+### *Qijal Penyr*, the Bread Temple
+
+The temple of *Halpu-Emi*, the Granary-Mother, stands behind the wharves. It is a round hall of brick built about an oven eight metres wide, which has been alight for four hundred and six years.
+
+It bakes for a hundred thousand people daily. A third is given away. The smell reaches the whole city before dawn.
+
+- **The bakers' gallery** runs round the oven at the level of its mouth. The priests are bakers, and their service is the baking. People bring their own dough, marked with the family's sign, and wait on the steps with everyone else's.
+- **The cord hall** has long shelves of cedar, where families leave their cords for safety. There are half a million. A keeper brings one down on request and lays it on a white cloth.
+- **The house-cords** hang in the outer court, in the open. They are described under Religion below. The church allows them a place there, but has not agreed to move them in.
+- **The famine store** beneath the hall holds enough grain for the city for five months. It was last opened 118 years ago. The date is written on the door.
+- **The stale-bread table.** Bread is never thrown away. Yesterday's is brought back, soaked and baked again with honey. This dark pudding is the city's favourite sweet.
+
+### *Lhesimigyl*, the Bridge Market
+
+The only bridge over the *Ilinemise* is three hundred metres long and has twenty-two arches. It is covered from end to end by two rows of houses, with a roofed street between them. The river is the legal border between the two administrations, so the western half belongs to *Hora Qilhma* and the eastern to *Hora Nevy*. The bridge has two sets of officials, two sets of weights and one very long tea-house.
+
+- **The washing shrines** stand at both ends. All that crosses is rinsed in running water, so that no violet seed enters the green fields: boots, wheels, hooves and dogs. A few words are said over it. Children are taught to do it before they can speak clearly.
+- **The line** is a strip of brass across the street. Marriages between the two countries are made standing on it. So are certain bargains, when neither side wants to be under the other's law.
+- **The felt-sellers** occupy the western houses, along with dealers in saddles, black honey and mare's milk. News from the violet country arrives here first, by mouth.
+- **The direction post,** outside the western shrine, shows where the sacred tent stands today. A runner's report comes in every few days, and someone climbs up to turn the arm.
+- **The mills below.** Seven water-wheels hang between the piers. They need no charged wood, and the millers, who used to be laughed at for it, have become rich.
+
+### *Lhylynyr*, the Crane Lake
+
+Where the canals enter the city, the first water is held in a shallow lake among reeds. The sisters of *Lhyly-Emi*, the Crane-Mother, have a hospital here on low islands joined by planks. It is the quietest place in the city. Wild cranes winter on it.
+
+At dawn the sisters stand in the water in grey, up to the waist, until they are quite still. It is from this stillness that they heal. They hold no licences. The House of Mercy knows this, and sends them cases that it cannot cure.
+
+- **The night gate** opens onto the canal, and a boat may come to it at any hour. Nobody who comes in is asked for a name.
+- **The long room** has sixty beds along a veranda open to the water. Even in winter the sick are carried out, well wrapped, to see the morning.
+- **The children's island** is a foundling home. Each child is tied into the sisters' own cord. Several ministers have grown up here.
+- **The water-house** at the inlet is run jointly by the sisters and the ministry of waters. Every drop that the city drinks is watched here first, and there are bowls of small fish that show at once if something is wrong.
+
+### *Sa-Ymyk*, the Mound
+
+The old town goes down as far as it goes up. When a house was burned or flooded a new one was built upon it, and the old rooms became cellars. Four and five storeys of them lie one below another under the houses of the Mound.
+
+- **The great stair** climbs from the drum tower to the top in 212 steps, past more corners than any other street in the city. Every landing belongs to a different trade.
+- **The top** is a small square with a well, a plane tree and the hall in which the forty gate-keepers meet.
+- **The buried street.** About forty metres of a street of *Ybydek* lie open under a wine-shop. The shutters, the ruts and a painted sign with a fish can be seen by lamplight. The owner charges nothing, but it is usual to buy a drink.
+- **The family doors.** Households know their cellars down to a certain depth, and wall them off below it. Now and then a wall falls, and two families who have been neighbours for centuries find that they share a room.
+- **The bare slope.** On the eastern slope a landslip has laid the layers bare: a black band for each burning, a yellow one for each great flood. Schoolchildren are brought to count them.
+
+### Smaller places
+
+- The **courier towers** on the southern wall, where some three hundred [[mulpik]] live and carry spoken messages in the sender's own voice.
+- The **ice wharf,** a row of deep pits on the *Sohrah* where winter ice is kept in straw for the summer.
+- The **pigeon exchange,** on eleven linked roofs near the Song Gate.
+- The **strangers' temples,** a single long lane in *Penyrmorun* in which nine foreign faiths have built side by side.
+
+## Institutions and guilds
+
+### *Sebyrpymyr*, the ward-writers
+
+They are three hundred and twenty mages, with ninety in reserve, and belong to the ministry of wards. Training takes nine years. A writer keeps the same stretch for life and works with a partner, who reads each line aloud before it is sealed. They sleep by day and marry one another more often than not. Unlike other mages they own nothing that they have made.
+
+What they fear is *nymy*, "the quiet", when a writer finds nothing left to say. It comes to most in the end, usually after twenty years. They are then given a pension and a post at the lime-yards or the school. The House of Seals would like to fill the vacancies with sons and daughters of the old families. The writers have always chosen their own successors, by listening to candidates read in the dark.
+
+### *Morunsoror*, the gate-keepers
+
+Each quarter has one, elected by its houses for five years, one vote to a house. The keeper holds the keys, judges small disputes, and answers for everyone who is inside after the drum. The forty meet on the Mound at each new small moon. In law they only advise the prefect. In practice little can be done in the city against their wishes, since they can keep the gates shut.
+
+They may open at night to a midwife, a fire company, a ward-writer or a pair of readers. Whether to open to anyone else is the keeper's own decision, and a keeper's name rests on it.
+
+### *Oluqomar*, the water-lifters
+
+About eleven thousand people, two thirds of them women, bring water to the upper floors. Half tend the lifting-wheels, which are turned by charged wood. The remainder carry it by hand with yokes. The work passes from mother to daughter. Lifters know every stair and roof in the city, and who lives there. They bring medicines, gossip and letters, and will sit with the old.
+
+They are strong, sing on the stairs so as to be heard coming, and always have right of way. Their guild-house in *Teshimorun* has a kitchen that is open to any member day or night. Its head is chosen by acclamation and still has to carry.
+
+### *Pisakqajur*, the fire companies
+
+There are forty, one for each quarter, with about three thousand members. Nearly all have other trades, mostly as roofers, porters and carpenters. They work with ladders, hooks, wet felt and hand-pumps, and they save a street by pulling down the house next to the fire. The owner is paid by the whole quarter.
+
+Each company has a standard of leather strips on a pole. It is planted on the roof nearest the fire, and its bearer stays beside it. Rivalry is fierce. Companies have fought in the street over which had the right to a fire, and now and then the readers have had to look into how one started.
+
+### *Pisakqinav*, the fire-smiths
+
+This guild unites glass-blowers, lens-grinders, bell-founders and lamp-makers, some six hundred workshops. To become a master one must make a lamp unlike any that hangs already, and put it up at a corner of one's choice. The city's lanes are lit in this way.
+
+For a long time they made fittings for charged wood. Since lamps have been rationed they have been working on an old problem: an oil lamp that is safe in a wooden room. *Sele*, a young master, has made one with a double glass that goes out if it falls. The guild is divided over whether to share the pattern, and the ministry of mills has asked for it to be kept off the market.
+
+### *Pidyksamur*, the printers
+
+The hundred and forty printing houses of *Segynmorun* produce almanacs, school-books, plays, maps and the works of the great officials. They also produce the illustrated tales of outlaws, which are forbidden. These bear the names of printers who do not exist, and the guild pays the fines from a common box.
+
+Every morning copyists run from the wall to the printers. By noon the sheet called *Lhasu*, "Morning", is on sale with the night's best lines. What it leaves out is discussed as much as what it prints.
+
+### *Pylehona*, the tea-houses of the unread
+
+Failed candidates have organised themselves by tea-house. Members pay a small sum monthly. In return the house lodges them when they are ill, finds them pupils, and lends them a good robe on examination days. Each has its own way of reading the classics and its own table for quarrels. The largest, *Pyle Nevy*, "green leaf", has two thousand members and has been teaching a complete course of law for ninety years, free of charge, to anyone who comes in.
+
+Most of the city's tutors, playwrights and tale-writers come from these houses, and so have a number of rebels. The readers keep informers in them. They are generally known, and are given the draughty seats.
+
+## Government and economy
+
+The *tolkahorar* is appointed by the *Tymel* for four years and may not be a native. The office commands the watch on the avenues, the markets and the canals. The present prefect, *Hanuk*, is in the third year of the term.
+
+**Sun-seers.** Forty inspectors, the *ulakseler*, enforce the sun-law. They go about at noon with a white pole and a book of measurements. A new balcony or a tree grown too high may take away a neighbour's light. Light can be owned, let and left by will, and cases about it fill a court of their own.
+
+**Trade.** The city makes paper, books, glass, lamps, bells, clocks and dyed cloth. It eats two hundred bargeloads of grain a day. The main market for grain, timber, fish and silk is *Sanumigyl*, on the *Sohrah* wharves. The bridge has the trade in horses, wool and everything violet. A great many people live by lodging, feeding, teaching and writing letters for those who have come to deal with the state.
+
+**Waste** is taken away by night-boats and sold to the gardens of *Sa-Pursa*. The boatmen are well paid and marry well.
+
+## Daily life
+
+### A day
+
+**Before dawn** the bakers of *Penyrmorun* draw the first loaves, and lifters are already on the stairs. *Tulhka*, who is fifty-six and heads their guild, carries her eighty litres to the seventh floor of a house on the Mound where a widow has the kettle ready. She has done this one for thirty years, and could give it to someone younger.
+
+**At first light** *Hirsi* the ward-writer washes her brush and goes to sit in a tea-house where she can see her stretch of wall without being seen. She watches the faces of people as they read. The lime-carts come, and she goes home to bed.
+
+**In the morning** an examination candidate of forty-four, *Pilu*, teaches six children to write on a roof in *Segynmorun*. He charges two of them. At noon he takes his stool down to the lane, sits in the sun with the neighbours, and is beaten at chess by the cobbler. In the afternoon he copies a contract, and studies.
+
+**In the afternoon** a clerk in the House of Waters, *Neshy*, answers forty letters about canals. She rides home on a soup-boat because it costs the same as the soup. Everyone is on the roofs by then, watering. She climbs the outside way, from garden to garden, and arrives with two beans, an invitation and a kitten.
+
+**At the drum** there is a great hurry, with baskets going up and shutters down. For a few minutes the lanes are full of people running. Then the gates close, one after another, and forty different evenings begin. In *Penyrmorun* they sleep. On the Mound they drink on the stairs. In *Segynmorun* they argue.
+
+**After dark** the Song Gate has its morning. *Mursa*, a cook, opens his shutters and puts on the broth. He will serve actors before the play, the audience between the acts, and at sunrise a few people who missed the drum and were glad of it.
+
+### Food
+
+Bread is bought, because few people have an oven. The common loaf is sour and dark, but the city's own is a white steamed bun, filled with bean, eel or black honey. Noodles are cut to order from boats and stalls. Roof gardens supply beans, greens, quinces and pigeons. Upstairs one eats cold: pickles, curd, smoked fish, fruit, and whatever has come up in the basket. Hot food is for company and is eaten below, in the common room or on the corner.
+
+*Qilhmapyle*, the dark infusion of violet leaves, is drunk all day. A cup set down in front of a stranger means that the seat is free.
+
+### Dress
+
+Town dress is narrow, because of the stairs and lanes: a coat to the knee, trousers, soft boots. Sleeves are long but are tied up with a cord, and the way of tying shows one's trade. Colours are strong, since the cloth is dyed round the corner. White is worn only by lime-painters and mourners. In summer half of the city goes barefoot on the roofs.
+
+### Manners and speech
+
+Whoever carries a load goes first. One does not look into a window from a roof bridge, and one calls out before crossing a garden. It is rude to ask why someone is still studying. It is not rude to ask what a person thought of the wall that morning, and this is the usual greeting.
+
+People speak quickly and quote constantly, without saying that they are quoting. Outsiders think them clever and rather tiring.
+
+### The seasons
+
+In **winter** the court is here. Snow lies along the terraces, steam rises from the bath-houses, and life moves down into the common rooms. In **spring** the plum trees flower on the roofs and drop their petals into the lanes. Then comes the flood, with boats in the arcades. In **summer** people sleep outside, and one can hear talk and laughter from the whole city far into the night. In **autumn** beans are dried and roofs mended, the *Ilinemise* turns purple, and in alternate years sixty thousand candidates and their families come looking for rooms.
+
+## Religion
+
+Three people in five follow ***Se-Lhine***, mostly in the church of *Halpu-Emi*. As elsewhere, one touches the family cord on waking and names an ancestor, and the first spoonful of a meal goes into the Mothers' bowl. The conditions of the city have changed both customs.
+
+**The house-cord.** Most people here were born somewhere else, or their parents were. They live eighty to a house among strangers, far from their graves. So each house keeps a *niralhine*, a "household cord", beside the pool at the foot of the light-shaft. Whoever moves in ties a knot in it, whatever their faith, and whether or not they have a family cord. The knot remains when they move away or die. At each new small moon, when families elsewhere recite their descent, a *nira-hona* recites its house: *the weaver from the north who sang; the two brothers; Emi of the third floor, who fed us in the flood.*
+
+The custom is about two hundred years old, and is found nowhere else in the empire. For the *nuda*, who have lost their own cords, it is the only one on which their names appear. The church teaches that a cord records blood, and that this is a kindly error. In the last ten years several houses have petitioned for their cords to be accepted as proof of descent, which would open the examinations to thousands. The old families are strongly opposed. *Lhine-Emi*, the Cord-Mother's church, which has few members here, has surprised everyone by supporting it.
+
+**The bowl** stands by the pool too, one for the whole house. Every morning a child carries what is in it to the nearest corner for whoever needs it.
+
+***U-Sosur Sa-Lhah***, the Grandmother's learners, account for about a third. They meet in common rooms and wash-places, a dozen at a time, when somebody has a decision to make. The person describes it, the others ask questions, and nobody gives advice until they are asked. In *Tolka Ilek* the hard case is very often an official one. It is quite usual for a judge to bring next day's judgment, without names, to a circle of laundresses.
+
+**Followers of the tent** live mainly in *Edymorun*. Each morning they face the way that the post on the bridge points. As they are supposed to move house twice a year and there is no room to do it, they exchange floors, the upper half of a house with the lower.
+
+**The spirits of the corners** are honoured by everybody and belong to no church. Each of the eleven thousand has a *qeni*, with a name, a shelf and a preference: a bean, a button, a bit of gossip. When a house is pulled down, its corner spirit is carried in a covered dish to a neighbouring one, and introduced.
+
+## Arts and culture
+
+### Writing
+
+The wall has made poetry the city's daily bread. *Tolka Ilek* prefers a short line, plain words and a turn at the end, a style that comes from having to be read by lantern and while walking. In the provinces this is thought abrupt. Officials still compose in the old court tongue. The ward-writers have used the spoken language for two generations, and the wall holds.
+
+### Music
+
+The city's own music is *salpulhaluk*, "pool-song". It is sung from the foot of a light-shaft, by one or two voices, very slowly, so that each note returns from above before the next begins. The audience stand on the balconies, in the dark. Players use the long bridge-fiddle, a bowed instrument, and water-bowls. A house with a good shaft is famous for it, and a new tenant may be asked to audition.
+
+In contrast, stair-songs are quick and are made for carrying. The lifters have several hundred, and each has the rhythm of a certain number of steps.
+
+### Theatre
+
+As the gates are shut until dawn, a play here fills the night. The *hosutarun*, "night-tale", has four parts. The first is history, with armour and drums. The second is a sorrow, sung. Then there is a long pause for food. The third is a comedy with acrobats, and the fourth, played as the sky grows light, is short and quiet and has few words. The last act is timed so that the theatre's shutters are opened on its final line, and real daylight falls on the stage.
+
+The nineteen houses each have their own company, in which parts are inherited, sold and fought over. Women and men play whatever suits them. The *Lhasu-hona*, the "house of dawn", is best known for its last acts, and the *Pisak-hona* for its fights, which are staged with the help of the fire companies.
+
+### Crafts
+
+- **Lime pictures.** While the spring lime is wet, a second colour beneath is scratched through to make figures. Whole streets are decorated with birds, boats and neighbours, and in the next year it is all done again.
+- **Glass.** Lamps, lenses, and the small coloured panes of stairways.
+- **Paper,** particularly a tough grey sort made from old examination papers, which is used for umbrellas and kites.
+
+### Festivals
+
+Many of these are kept all over the empire. This is how they are kept here.
+
+***Lhine Pydet*, New Year.** Elsewhere it is a family day. In *Tolka Ilek* the house-cords are taken down and carried through the streets, each by its youngest tenant. When two houses meet, their cords are touched together. By evening a paper with the names of the year's dead has been read out at every corner.
+
+***Nolkatuluk*, the Silt-Gift,** is held only here, in spring, when the flood goes down. It leaves a hand's depth of black mud in the lanes, and this is the earth of the gardens. Each house forms a line up its stairs and passes the mud from hand to hand in baskets, from the street to the roof. Everyone takes part, including the prefect, and everyone gets filthy. The highest garden is served first. At the end the lines are turned about and food is passed down.
+
+***Qajurlhaj*, the Day of the Watch,** falls before the dry season. The fire companies raise their ladders in the avenues, held upright by hooks alone, and climbers do handstands and turns at the top. The company judged best leads all processions until the next year. Every household checks its buckets.
+
+***Se-Segyt*, the List,** is read from the drum tower. It takes most of a morning. Those who have passed ride along the avenues with flowers in their hats, and for that one day may enter any garden. People leave their doors open and hope to be chosen. In the evening the tea-houses hold their own feast for those who failed, with better food.
+
+***Paril-lhaj*, Settlement Day.** Elsewhere it is a quiet day without magic. Here it means that the wall is not written. For one night in the year the city has no protection. The gates of the quarters are left open, the glow of the tower is covered with black cloth, and the people go up on the wall with oil lamps, and stand all the way round until morning. Many say that it is the night on which they feel safest.
+
+**The tent's night.** On some nights between the first frost and midwinter *Sa-Hona Fasar* comes over the bridge and is set up in the Meadow. No date is given beforehand. The drum is not beaten, because the tent's people do not accept closed gates. The city, which is never quiet, is quiet.
+
+### Sports
+
+***Folafasak*,** "the high going", is running over the roofs at night, across the gaps where the bridges have been drawn up. It is forbidden. It has rules, champions, and followers who sit out on the terraces with blankets to watch. Broken tiles must be paid for by the next day, and a runner who tramples a garden is banned by the others.
+
+**Ladder-climbing** belongs to the fire companies, and **standing-boat contests** with padded poles to the canal crews. Chess is played on corners. A game may be left for days, and nobody touches it.
 
 ## The present day
 
-The city is more crowded and more brilliant than it has ever been, and people have begun to notice things. Every second lamp on the avenues is out. The baths close a day earlier. **The top three floors of the lamp tower are dark.** *Nysyrhona* says that the lattice is being repaired.
+The city is more crowded and more brilliant than it has ever been, and it is running short.
 
-Since autumn another hand has been writing on the wall. In the morning, among the grey lines, there are a few that are still black. They are by *Lhira*, the poet of the marshes, who has a price on his head, and they say that no one should own a well. The readers have traced the ink to a seal whose owner died nine years ago. Only the ward-writers are abroad at that hour.
+**The wheels are stopping.** Charged wood for lifting water has been cut three times in three years, and one wheel in three stands idle. The upper gardens are drying. Lifters carry by hand what the wheels used to raise, for the same pay. *Tulhka* has told the ministry of mills that if there is another cut the guild will stop, as it did ninety-one years ago. The List is to be read in the autumn, with sixty thousand guests in the city.
 
-**People**
-- ***Hirsi*,** ward-writer, sixty-one. Hers is the stretch by the bridge, and on most mornings the largest crowd is there. For thirty-eight years she has written sixty metres a night, and never the same thing.
-- ***Melek*,** warden of the Song Gate, once a wrestler. She knows who missed the drum, and with whom.
-- ***Qumu*,** "Owl", fourteen, the fastest on the roofs. She carries letters after the drum and does not read them. She has started to read them.
-- **Sister *Salpu*,** who runs the hospital in the reeds. She is owed a favour by nearly everyone of importance.
-- ***Synyr*,** the *Tymel*'s nephew and head of the seal ministry, gives a dinner every tenth night, in a house with a famous garden, to which he invites anyone whose verse he has admired. Some of them have been enemies. He listens very well.
+**The lamps are going out.** With charged lamps rationed, people carry oil lamps to the timber floors, against the law. There were eleven large fires last year. The fire companies have asked for *Sele*'s new lamp to be released.
+
+**The tower is dark at the top.** Its three highest floors no longer glow. The ministry of the well says that the lattice is being repaired.
+
+**Outside the wall.** The prefect, *Hanuk*, wants to bring *Sa-Pursa* under protection, which would take five more kilometres of wall. The ministry of wards has replied that this is impossible, and has not said why.
+
+**Black lines.** Since last autumn, among the grey verses of the dawn reading there have been some that are still black. They are signed by *Lhira*, the poet of the marshes, on whom there is a price, and they say that no one should own a well. Only ward-writers are out at that hour. The readers have begun to question them in pairs.
+
+### People
+
+- ***Hirsi*,** sixty-one, ward-writer at the bridge. No one now living has written for longer. She lives alone in *Edymorun*, and has never published a line.
+- ***Tulhka*,** head of the water-lifters. She lost two brothers in a roof fire and does not make threats that she does not mean.
+- ***Melek*,** keeper of the Song Gate, once a wrestler, who speaks for the forty. She is a friend of *Tulhka* and was elected with the money of the theatre owners, who want the List to go smoothly.
+- ***Hanuk*,** the prefect, a careful person from the far north. They were a foundling, and wear no cord. They have never hidden it, and few people have noticed.
+- ***Salpu*,** who leads the sisters at the lake. She trained as a licensed healer in the House of Mercy and gave back her seal.
+- ***Synyr*,** nephew of the *Tymel* and head of the House of Seals. On every tenth evening he gives a dinner at his house on the Mound for people whose verse he has liked. Enemies have been invited, and have enjoyed themselves. He opposes the house-cords, and can explain why very clearly.
+- ***Qumu*,** fourteen, *Tulhka*'s granddaughter, the fastest runner on the roofs. She carries letters after the drum.
 
 ### What is not generally known
 
-- The tower is not being repaired. There is nothing to put on the upper floors.
-- *Sebyrhona* has been short of mana since the summer. Two hundred metres of the wall, behind the granaries, are written each night in plain ink. It was thought best to choose a place that no one reads.
-- Below the lowest cellars of *Qirsamorun* there is a spring of mana, small and alive. By the terms of the settlement every well but one was to be given up. *Qonsa* found this one while the foundations were being dug, had it walled in, and told no one except the heir. Each *Tymel* has been shown it on the first night of the reign. It lights the palace.
-- The cellars join. It is possible to walk under the whole city, and out beneath the wall into *Sa-Pursa*. The marsh league has known the way for sixty years.
-- *Qumu* has been carrying letters between *Hirsi* and *Lhira*.
-
-*Real-world influences: Tang Chang'an (strong: walled quarters, dusk drum, two markets, examinations); Istanbul (medium: the point between two waters); Suzhou and Venice (medium: canals); the tower-houses of Shibam and the old London Bridge (light).*
+- The top floors of the tower are empty. If deliveries go on falling as they have, the rest will be empty in four years.
+- Two hundred metres of the wall, behind the granaries, are written every night in plain ink, without wood. The ministry of wards chose a place where nobody goes to read.
+- Beneath the Mound, under a disused bath-house that belongs to the palace, is a small living well of mana. By the terms of the settlement all wells but one were to be given up. *Qonsa* found this one when the foundations were dug and told only the heir. Every *Tymel* has been shown it. The palace's wood is charged there.
+- The cellars of the Mound are connected. There is a way through them under the wall and out to *Sa-Pursa*. The marsh league has used it for sixty years, and pays rent for it to a family of good name.
+- *Hirsi* taught *Lhira* to write when he was a candidate. She recognised the first black line at once. It was *Qumu* who put it there. *Hirsi* has been out of words for a year. The lines that people now admire on her stretch are his as well, sent to her by letter. Since a borrowed line has no power, the sixty metres beside the bridge protect nothing. Only she and her partner know it.
