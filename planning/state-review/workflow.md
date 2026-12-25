@@ -150,3 +150,4 @@ exists for religions. Everything is open to change: a religion the author dislik
 - Sizes can be changed in `planning/polities/settlement-overrides.json`.
 - *Tolka Ilek*: **approved and published** (2026-12-25), with the ruling system, which is also in the Nuhmise article. Contrast sheet for the fifteen cities: `cities/nuhmise.md`. Next: *Milamigyl*.
 - Each city needs groups with aims of their own (guilds, circles, unlawful ones), not only trades.
+- **Culture must be written in full for each state (author, 2026-12-25):** values, manners, social order, course of life, symbols, subcultures, visual arts, music, dance, theatre and stories, holidays, food, sports; for cities also well-known shops. Every custom traced to one of a few roots. Nuhmise's is published and is the model. The test is a short story set there.
