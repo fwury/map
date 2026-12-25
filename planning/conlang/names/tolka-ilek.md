@@ -26,3 +26,23 @@
 | *Nolkatuluk*; *Qajurlhaj* | silt-gift; watcher-day | two festivals |
 | *Folafasak* | high + go + *-k* | roof-running |
 | *Hirsi, Tulhka, Melek, Hanuk, Salpu, Qumu, Pilu, Neshy, Mursa, Sele* | brook, jar, copper, patience, pool, owl, millet, spring, bean, yellow | people |
+
+## Conlang check (2026-12-25)
+
+The three points of doubt are all right: *Lhasusegyk* and *Folafasak* take the old noun ending correctly (*segy* "read", *segyk* "reading"),
+*ulakseler* has the front ending that *sel* needs, and *Morunsoror* is regular.
+
+**To change**
+
+| Now | Should be | Why |
+|---|---|---|
+| *Sa-Ymyk* | ***Se-Ymyk*** | *ymyk* is a front word, so the article is *se-* |
+| *Sa-Ylmi* | ***Se-Ylmi*** | the same; *Sa-Pursa* and *Sa-Tolka* are right |
+| *tolkahorar* | ***tolka-horar*** | *ah* would be read as a long *a* |
+| *Pylehona* | ***Pyle-hona*** | *eh* would be read as a long *e*; compare *nira-hona* |
+| *Qijal Penyr* | ***Penyrqijal*** | two nouns make a compound with the modifier first, as in *Qisavhona* |
+
+**A choice of meaning:** *Segynmorun* says "gate of what is to be read", which fits the examination (*Se-Segyn*). If the gate is only named for
+reading in general, it should be *Segykmorun*.
+
+Everything else is sound as it stands.
