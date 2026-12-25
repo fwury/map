@@ -1234,7 +1234,12 @@ x135	Lhine-Emi	name	the Cord-Mother	extra	compound: lhine "cord" + emi "mother"	
 x136	Lhyly-Emi	name	the Crane-Mother	extra	compound: lhyly "crane, heron" + emi "mother"		meaning = the Crane-Mother; Retachiw Khempikchena
 x137	Ymyk-Emi	name	the Mound-Mother	extra	compound: ymyk "hill" + emi "mother"		meaning = the Mound-Mother; Retachiw Sēmchena
 x138	penyrqijal	noun	a temple of the bread rite	extra	compound: penyr "bread" + qijal "temple"		meaning = a temple of the bread rite
+x139	kuron sabi	phrase	mild oath	extra	compound: kuron "bowl" + sabi "empty"		meaning = mild oath; "empty bowl!"
 x14	upta	noun	salmon	extra	inherited from *upta	upta	meaning = salmon
+x140	tuluk peshyt	phrase	spent wood	extra	compound: tuluk "gift" + peshyt "dead"		meaning = spent wood; also a useless person, slang
+x141	hamuk qomut	phrase	borrowed sentiment	extra	compound: hamuk "word" + qomut "taken"		meaning = borrowed sentiment; qom also means "buy", so it can be heard as "a bought word"
+x142	nynyt	phrase	"heard", said at a hearing	extra	derived: nyn "hear" + -yt		meaning = "heard", said at a hearing
+x143	morunpidyk	noun	a gate-keeper's letter of passage	extra	compound: morun "gate" + pidyk "letter"		meaning = a gate-keeper's letter of passage
 x15	halpu	noun	storehouse, granary	extra	inherited from *xalpu	halpu	meaning = storehouse, granary
 x16	qosil	noun	threshing floor	extra	inherited from *qotsıl	qosıl	meaning = threshing floor
 x17	hosa	noun	sheaf	extra	inherited from *xotsa	hosa	meaning = sheaf
