@@ -148,4 +148,4 @@ exists for religions. Everything is open to change: a religion the author dislik
 - "They should be very dense cities rather than sprawling cities, for explorable purposes; every corner in most of the city should be aesthetic and lively."
 - So each city gets a form of its own, with a cause for it (site, water, law, magic, trade), and quarters that differ from one another. Do not repeat *Tolka Ilek*'s: terraced towers under a sun-law, a wall written over every night, gated quarters, roof bridges.
 - Sizes can be changed in `planning/polities/settlement-overrides.json`.
-- *Tolka Ilek*: draft in `drafts/articles/tolka-ilek.md`, awaiting the author's reading.
+- *Tolka Ilek*: first draft in `drafts/articles/tolka-ilek.md`, to be rebuilt in more depth (author, 2026-12-25) to `city-format.md` once that is agreed.
