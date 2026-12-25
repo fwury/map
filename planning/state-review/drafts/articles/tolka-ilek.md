@@ -255,10 +255,10 @@ The old town clings to the southern and eastern slopes below the palace, and goe
 | *Pidyksamur* | printers | to be left alone |
 | *Pyle-hona* | tea-houses of failed candidates | another chance |
 | **Circles of influence** | | |
-| *Parillhi* | the thirty-one old families | to keep their half of the places |
+| *Paril-lhi* | the thirty-one old families | to keep their half of the places |
 | *Fyrili* | the year-mates' halls | office for their own |
 | *Hamuk Hobu* | reformers | examinations open to everyone |
-| *Sosuhona* | the academy | the truth about the well |
+| *Sosukhona* | the academy | the truth about the well |
 | **Unlawful** | | |
 | *Semyk-lhe* | the midwives' circle | to work without fear |
 | *Pulaklhi* | the marsh league in the city | the end of the monopoly |
@@ -305,19 +305,19 @@ Failed candidates have organised themselves by tea-house. Members pay a small su
 
 Most of the city's tutors, playwrights and tale-writers come from these houses, and so have a number of rebels. The readers keep informers in them. They are generally known, and are given the draughty seats.
 
-### *Parillhi*, the families of the pledge
+### *Paril-lhi*, the families of the pledge
 
 The descendants of the thirty-one lords who accepted the settlement have half of all places in the service by right of descent. Most live in *Ybydek*, in houses with walled gardens. They meet in full only once a year, at the Division, but dine together constantly. They are often cultivated and dutiful people, who have been brought up to believe that untrained hands killed the seven wells. Seven of the families are now poor, and keep up appearances by selling their places. *Synyr*, the *Tymel*'s nephew, speaks for them.
 
 ### *Fyrili*, the year-mates' halls
 
-Everyone who passes in the same year belongs to one hall for life. Thirty-six of them exist at present, from a fine house with a cook to a rented room with four old men in it. A hall finds posts for its members, pays their debts, and brings up their orphans. At court the halls combine into two loose parties. *Hanuklhu*, "the patient", would guard what mana is left and tell the public nothing. *Lhubalha*, "the doors", would publish the figures, and share out the shortage openly.
+Everyone who passes in the same year belongs to one hall for life. Thirty-six of them exist at present, from a fine house with a cook to a rented room with four old men in it. A hall finds posts for its members, pays their debts, and brings up their orphans. At court the halls combine into two loose parties. *Hanuklhu*, "the patient", would guard what mana is left and tell the public nothing. *Lhubali*, "the people of the door", would publish the figures, and share out the shortage openly.
 
 ### *Hamuk Hobu*, "the word for all"
 
 This circle of tutors, junior officials and ward-writers holds that the examination should be in the spoken language, and that a house-cord should be enough to enter it. It has about two thousand members, meets in the back rooms of printers, and is perfectly legal. The *Tymel*'s granddaughter *Lhasu* attends under another name, which deceives nobody.
 
-### *Sosuhona*, the academy
+### *Sosukhona*, the academy
 
 The "house of knowing" stands in a park in *Ybydek*, with an observatory, a garden of measuring instruments and a library open to anyone who can read Retachiw. It has about four hundred scholars, some of them foreign, and many followers of *Se-Selit*, who believe only what has been seen and written down. It trains the surveyors who measure wells. One of them, *Ilen*, disappeared four years ago after delivering a report. Her colleagues have been told that she is on a long journey. They are quietly taking her measurements again.
 
@@ -335,7 +335,7 @@ The marsh league has perhaps three hundred people here, mainly among the night-b
 
 *Tolka Ilek* is where the empire is governed in winter, and the terraces of the High House show how.
 
-**The *Tymel* divides.** The whole of the crown's authority comes from one act. At the settlement the first *Tymel* split a log, let the thirty-one lords choose their pieces, and took what was left. **Whoever divides, chooses last.** This is repeated every year at *Sa-Pala*, the Division, on the first day of winter. The year's charged wood is announced and shared among the ministries, the provinces and the families, and the palace receives its own share at the end.
+**The *Tymel* divides.** The whole of the crown's authority comes from one act. At the settlement the first *Tymel* split a log, let the thirty-one lords choose their pieces, and took what was left. **Whoever divides, chooses last.** This is repeated every year at *Sa-Palak*, the Division, on the first day of winter. The year's charged wood is announced and shared among the ministries, the provinces and the families, and the palace receives its own share at the end.
 
 **The *Tymel* may not use magic.** The lords would not have trusted a mage with the scales. A ruler who holds a seal breaks it on taking the throne, and never works again. For a gifted person this is a real loss, and some have declined the throne because of it.
 
@@ -344,7 +344,7 @@ The marsh league has perhaps three hundred people here, mainly among the night-b
 | Body | Who | What it can do |
 |---|---|---|
 | *Sobal*, the Table | The eight ministers, and one head for each of the two administrations. The *Tymel* is the eleventh. | Meets every morning. Governs, drafts the edicts, appoints officials. |
-| *Parillhi*, the families | One person from each of the thirty-one | Witness the Division. The terms of the settlement cannot be altered without them. |
+| *Paril-lhi*, the families | One person from each of the thirty-one | Witness the Division. The terms of the settlement cannot be altered without them. |
 | *Segyrhona*, the readers | Inspectors, in pairs | May accuse anyone, the *Tymel* included. A ruler who is accused is tried by the thirty-one. |
 | *Sa-Hona Fasar*, the tent | Its bearer, *Sa-Qomar* | Visits the crown once a year. If it did not come, the violet country would owe no obedience. |
 
@@ -448,7 +448,7 @@ Many of these are kept all over the empire. This is how they are kept here.
 
 ***Nolkatuluk*, the Silt-Gift,** is held only here, in spring, when the flood goes down. It leaves a hand's depth of black mud in the lanes, and this is the earth of the gardens. Each house forms a line up its stairs and passes the mud from hand to hand in baskets, from the street to the roof. Everyone takes part, including the prefect, and everyone gets filthy. The highest garden is served first. At the end the lines are turned about and food is passed down.
 
-***Sa-Pala*, the Division,** is on the first day of winter, when the court has returned. The shares are called out from the palace steps, one by one, to a crowd that knows last year's figures by heart. In every house a loaf is cut on that evening by the person who will take the last slice.
+***Sa-Palak*, the Division,** is on the first day of winter, when the court has returned. The shares are called out from the palace steps, one by one, to a crowd that knows last year's figures by heart. In every house a loaf is cut on that evening by the person who will take the last slice.
 
 ***Qajurlhaj*, the Day of the Watch,** falls before the dry season. The fire companies raise their ladders in the avenues, held upright by hooks alone, and climbers do handstands and turns at the top. The company judged best leads all processions until the next year. Every household checks its buckets.
 

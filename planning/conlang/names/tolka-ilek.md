@@ -47,26 +47,26 @@ reading in general, it should be *Segykmorun*.
 
 Everything else is sound as it stands.
 
-## Added 2026-12-25 (palace, government, circles), not yet checked
+## Added 2026-12-25 (palace, government, circles), checked
 
 | Name | Built from | Meaning |
 |---|---|---|
 | *Sa-Olu Suma* | water + middle | the ring of water round the palace |
 | *Sobal*, *Sobal-hona* | table; table-house | the daily council and its seat |
-| *Sa-Pala* | *pala* split, divide | the Division |
-| *Parillhi* | *paril* pledge + *-lhi* | the thirty-one families |
-| *Hanuklhu*; *Lhubalha* | patience + *-lhu*; door + *-lha* | the two parties at court |
+| *Sa-Palak* | *pala* split, divide | the Division |
+| *Paril-lhi* | *paril* pledge + *-lhi* | the thirty-one families |
+| *Hanuklhu*; *Lhubali* | patience + *-lhu*; door + *-li* | the two parties at court |
 | *Hamuk Hobu* | word + all | the reform circle |
-| *Sosuhona* | know + house | the academy |
+| *Sosukhona* | know + house | the academy |
 | *Semyk-lhe* | hand + *-lhe* | the midwives |
 
 ### Conlang check of the added names (2026-12-25)
 
 | Now | Should be | Why |
 |---|---|---|
-| *Sa-Pala* | ***Sa-Palak*** | *pala* is the verb "split"; the noun takes *-k*, like *tuluk* "gift" and *pydek* "meeting" |
-| *Parillhi* | ***Paril-lhi*** | the right ending, but *l* + *lh* needs the hyphen, as in *Paril-lhaj* |
-| *Sosuhona* | ***Sosukhona*** | "knowledge-house"; *Sosu-hona* is also possible, but not *Sosuhona*, where *uh* reads as a long *u* |
-| *Lhubalha* | ***Lhubali*** | "people of the door", a party name to match *Hanuklhu* "people of patience". *Lhubalha* is correct only if it means "the Doors" |
+| *Sa-Palak* | ***Sa-Palak*** | *pala* is the verb "split"; the noun takes *-k*, like *tuluk* "gift" and *pydek* "meeting" |
+| *Paril-lhi* | ***Paril-lhi*** | the right ending, but *l* + *lh* needs the hyphen, as in *Paril-lhaj* |
+| *Sosukhona* | ***Sosukhona*** | "knowledge-house"; *Sosu-hona* is also possible, but not *Sosukhona*, where *uh* reads as a long *u* |
+| *Lhubali* | ***Lhubali*** | "people of the door", a party name to match *Hanuklhu* "people of patience". *Lhubali* is correct only if it means "the Doors" |
 
 *Sa-Olu Suma*, *Sobal*, *Sobal-hona*, *Hanuklhu*, *Hamuk Hobu* and *Semyk-lhe* are right.
