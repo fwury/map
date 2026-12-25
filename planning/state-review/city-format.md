@@ -23,6 +23,10 @@
 10. **Arts and culture:** music; theatre and writing; crafts; festivals and traditions; sports
 11. **The present day:** tensions, people; then "What is not generally known"
 
+## Everyday checklist (from writing "After the Drum")
+
+Before a city is called finished, a story should be able to find: how people tell the time; how strangers address one another, and swear; what common people earn and what things cost; one trade's working day; how orders reach the street; one play or tale with its plot; beds, warmth, washing and privies; what is in a pocket; what happens when someone is ill. Most of this belongs in the state's article. The city's article says what is different there.
+
 ## Tests
 
 - Every feature follows from one of the causes. If it could be moved to another city unchanged, cut it or move it.
