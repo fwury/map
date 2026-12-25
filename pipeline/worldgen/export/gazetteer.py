@@ -27,7 +27,7 @@ import numpy as np
 from scipy import ndimage as ndi
 
 from .. import sphere
-from ..planet import BUILD
+from ..planet import BUILD, ROOT
 import heapq
 from numba import njit
 
@@ -748,7 +748,14 @@ def build(R, log=print, unwarp=True):
         if sp11.exists():
             for s in json.loads(sp11.read_text()):
                 mix[(round(s["lat"], 4), round(s["lon"], 4))] = s["peoples"]
+        ovf = ROOT / "planning" / "polities" / "settlement-overrides.json"      # the author's changes, by article id
+        over = json.loads(ovf.read_text(encoding="utf-8")) if ovf.exists() else {}
         for s9 in st9:
+            for kd in ("city", "town"):
+                o = over.get(_fid(kd, s9["lat"], s9["lon"]))
+                if o:
+                    s9 = {**s9, "pop": o["pop"], "tier": o.get("tier", s9["tier"])}
+                    break
             big = s9["pop"] >= 100_000
             kind = "city" if big else "town"
             p = sphere.latlon_to_xyz(np.array([s9["lat"]]), np.array([s9["lon"]]))

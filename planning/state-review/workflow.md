@@ -19,7 +19,7 @@ changes from the main session are marked **(proposed)** until the author approve
   No abstract conceit with customs hung on it. Offer short pitches before a full dossier.
 - **Name real-world influences for each state (author, 2026-12-25),** a few, each with its strength. How much they show will vary.
 - Pitches the author liked but did not use are in `ideas-bank.md`.
-- State 1 is *Nuhmise*: the dossier `drafts/nuhmise.md` is **approved** (author, 2026-12-25). The article is drafted in `drafts/articles/nuhmise.md`; it goes to `encyclopedia/` once the author approves it. Then its cities.
+- State 1 is *Nuhmise*: the dossier `drafts/nuhmise.md` is **approved** (author, 2026-12-25). The article is published in `encyclopedia/realms/nuhmise.md` (approved 2026-12-25). Now its cities, one at a time.
 - **Article format for states:** opening, infobox, name, history, geography (with a table of cities), society (government and politics with symbols and foreign relations, economy, technology, military), demographics (peoples, languages, religion), culture (daily life, holidays, arts, sports), the present day.
 - **One language per article (author, 2026-12-25):** use the state's official standard language for every name in it, also for places where another language or dialect is spoken.
 
@@ -141,3 +141,11 @@ exists for religions. Everything is open to change: a religion the author dislik
   avoids repeats and keeps the range of inspirations wide.
 - **City caps.** A great power's cities are fleshed out to a set number; the rest get gazetteer
   lines until the towns pass.
+
+## Cities (author, 2026-12-25)
+
+- "In general, the cities in this world should be well-designed and varied and explorable, with hugely varying forms. Like this is really the heart of the world."
+- "They should be very dense cities rather than sprawling cities, for explorable purposes; every corner in most of the city should be aesthetic and lively."
+- So each city gets a form of its own, with a cause for it (site, water, law, magic, trade), and quarters that differ from one another. Do not repeat *Tolka Ilek*'s: terraced towers under a sun-law, a wall written over every night, gated quarters, roof bridges.
+- Sizes can be changed in `planning/polities/settlement-overrides.json`.
+- *Tolka Ilek*: draft in `drafts/articles/tolka-ilek.md`, awaiting the author's reading.

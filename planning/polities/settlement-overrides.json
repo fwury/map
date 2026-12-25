@@ -1,0 +1,4 @@
+{
+  "_note": "Author's changes to the generated settlements, keyed by article id. Applied when the gazetteer is exported, so a rerun of the pipeline keeps them.",
+  "city-420n-1553e": {"pop": 1200000, "tier": "Metropolis", "why": "Tolka Ilek: the author wants a huge, grand imperial capital (2026-12-25)"}
+}

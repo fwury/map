@@ -3,7 +3,8 @@ id: nuhmise
 title: Nuhmise
 type: Realm
 template: realm
-aliases: [Nuxumitse, Nūmise, Polity 1, State 1]
+aliases: [Nuxumitse, Nūmise]
+polity: 1
 ---
 **Nuhmise** ([[Hamuk Suma]]: **Nuhmise**, "two colours"; [[retari-chiw|Retachiw]]: **Nūmise**) is an empire in north-eastern [[continent-352s-1350e|Ēkudō]]. With 119 million people it is the most populous state in the world. It takes its name from the two halves of its land, the green farming country of the east and the violet grassland of the south-west, which are divided by a river.
 
@@ -12,7 +13,7 @@ The empire is founded on a monopoly of mana. Its crown owns *Sa-Tuluk*, the last
 | | |
 |---|---|
 | **Official name** | *Nuhmise*; in edicts *Tsoxapöhü*, the name of the ancient empire that the crown claims to continue |
-| **Capitals** | *Tolka Ilek* (winter); *Milamigyl* (summer) |
+| **Capitals** | [[city-420n-1553e]] (winter); [[city-436n-1491e]] (summer) |
 | **Official language** | *Hamuk Suma* |
 | **Other languages** | *Hamuk Hybel*, *Hamuk Taran*, Nahkhē and Mulpik languages |
 | **Main religion** | *Se-Lhine* |
@@ -63,7 +64,7 @@ Sixty years ago, during a badly managed war in the north-west, four frontier gov
 
 Nuhmise lies between about 33° and 55° north, and stretches 2,500 kilometres from the western sea, *Talus Pere*, to the eastern, *Talus Sanu*. It has no high mountains. The climate is temperate, with a warm, wet south and a north that is under snow for five months of the year.
 
-**The green country** is the heart of the empire: broadleaf forest, black soil and slow rivers. The *Sohrah* crosses it and reaches the sea through *Fisama*, "five mouths", a delta of reeds and shifting channels.
+**The green country** is the heart of the empire: broadleaf forest, black soil and slow rivers. The [[river-425n-1571e]] crosses it and reaches the sea through *Fisama*, "five mouths", a delta of reeds and shifting channels.
 
 **The violet country**, [[violetleaf-meadows|Qilhmaylmi]], covers 640,000 km² of the south-west. Almost every plant in it has violet leaves. The land is purple to the horizon, nearly black beneath the trees, and pale lilac in dry summers. Violet and green plants cannot share a field, and animals raised on one sicken for a season on the other.
 
@@ -77,21 +78,21 @@ Nuhmise lies between about 33° and 55° north, and stretches 2,500 kilometres f
 
 | City | Population | Meaning | Character |
 |---|---|---|---|
-| *Tolka Ilek* | 453,000 | "white town", from its lime-washed walls | Winter capital, seat of the ministries, laid out in walled quarters |
-| *Pulaknyrel* | 308,000 | "marsh landing" | Chief port, with a large foreign quarter |
-| *Milamigyl* | 283,000 | "horse market" | Summer capital, in the violet country |
-| *Ybetnolka* | 279,000 | "head of the delta" | Banking, and the trade in wood-notes |
-| *Sorkonyrel* | 219,000 | "timber landing" | Loading port for charged wood |
-| *Salurohtu* | 216,000 | "old throne" | Seat of the *Halpu-Emi* church, near the ruins of *Sohbey* |
-| *Kesymorun* | 198,000 | "sable gate" | Fur trade, and the northern command |
-| *Nymy Tovalin* | 193,000 | "peace everlasting" | Naval base |
-| *Sanukemer* | 183,000 | "east coast" | Sea dykes, and the college of hydraulic mages |
-| *Kerymtolka* | 179,000 | "tenants' town" | Mills and workers' societies |
-| *Y-Nyrel Se-Kesir* | 151,000 | "landing of the ferryman" | River crossing, known for its inns |
-| *Pilitevi* | 136,000 | "silkworm gardens" | Silk, run by the women's spinning houses |
-| *Nymynyrel* | 120,000 | "peace landing" | Southern port |
-| *Nolkanyrel* | 114,000 | "delta port" | Mostly [[nahkhe]], at the tidal bore |
-| *Nyrel Ilek* | 112,000 | "white port" | Salt and lighthouses |
+| [[city-420n-1553e]] | 1,200,000 | "white town", from its lime-washed walls | Winter capital, seat of the ministries, laid out in walled quarters |
+| [[city-444n-1656e]] | 308,000 | "marsh landing" | Chief port, with a large foreign quarter |
+| [[city-436n-1491e]] | 283,000 | "horse market" | Summer capital, in the violet country |
+| [[city-421n-1639e]] | 279,000 | "head of the delta" | Banking, and the trade in wood-notes |
+| [[city-437n-1524e]] | 219,000 | "timber landing" | Loading port for charged wood |
+| [[city-429n-1591e]] | 216,000 | "old throne" | Seat of the *Halpu-Emi* church, near the ruins of *Sohbey* |
+| [[city-471n-1615e]] | 198,000 | "sable gate" | Fur trade, and the northern command |
+| [[city-414n-1667e]] | 193,000 | "peace everlasting" | Naval base |
+| [[city-429n-1660e]] | 183,000 | "east coast" | Sea dykes, and the college of hydraulic mages |
+| [[city-422n-1613e]] | 179,000 | "tenants' town" | Mills and workers' societies |
+| [[city-404n-1641e]] | 151,000 | "landing of the ferryman" | River crossing, known for its inns |
+| [[city-349n-1535e]] | 136,000 | "silkworm gardens" | Silk, run by the women's spinning houses |
+| [[city-330n-1590e]] | 120,000 | "peace landing" | Southern port |
+| [[city-333n-1538e]] | 114,000 | "delta port" | Mostly [[nahkhe]], at the tidal bore |
+| [[city-400n-1616e]] | 112,000 | "white port" | Salt and lighthouses |
 
 ## Society
 

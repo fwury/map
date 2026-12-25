@@ -1272,13 +1272,27 @@ def export_polities(out, width, ST):
                        "legend": [[f"{x['name']} ({FORM[x['politics']]})", "#%02x%02x%02x" % tuple((ccol[k] * 255).astype(int))]
                                   for k, x in enumerate(cj) if x["population"] > 0]})
     tab = json.loads((S14 / "region_polities.json").read_text())
-    tab["polities"] = [f"State {x['code']}" for x in po]           # placeholders until the states are worked through
+    names = _realm_names()                                          # placeholders until the states are worked through
+    tab["polities"] = [names.get(x["code"], f"State {x['code']}") for x in po]
     tab["realms"] = [f"Realm {k + 1}" for k in range(len(tab["realms"]))]
     if "zones" in tab:
         tab["zones"] = [f"Patchwork zone {k + 1}" for k in range(len(tab["zones"]))]
     (out / "polities.json").write_text(json.dumps(tab, ensure_ascii=False, separators=(",", ":")))
     extra["polities"] = {"url": "polities.json", "grid": "region"}
     return layers, extra
+
+
+def _realm_names():
+    """State code -> title, from the realm articles that carry `polity: <code>`."""
+    import re
+    from .planet import ROOT
+    out = {}
+    for f in (ROOT / "encyclopedia" / "realms").glob("*.md"):
+        fm = f.read_text(encoding="utf-8").split("---")[1]
+        code, title = re.search(r"^polity:\s*(\d+)", fm, re.M), re.search(r"^title:\s*(.+)$", fm, re.M)
+        if code and title:
+            out[int(code[1])] = title[1].strip()
+    return out
 
 
 def glacial_lake_weights(ST, latest):
