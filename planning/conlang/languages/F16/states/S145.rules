@@ -1,0 +1,9 @@
+# 16.1.1, standard of State 145: the low, slow register of the masked offices
+# i and u outside the first syllable are lowered to e and o. This brings back old forms
+# (horil > horel) and also makes wrong ones that were never there (tibul > tibol)
+(#[^ieëaou]*)i => \1I
+(#[^ieëaouI]*)u => \1U
+i -> e
+u -> o
+I -> i
+U -> u

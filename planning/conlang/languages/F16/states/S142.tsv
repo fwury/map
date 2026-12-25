@@ -1,0 +1,1335 @@
+# State 142: standard of 16.1.1
+id	word	class	meaning	origin	note
+0001	zir	pronoun	I	inherited from *zir (the family article)	used only for stress; the auxiliary carries the person
+0002	fe	pronoun	you (one)	inherited from *fe (the family article)	used only for stress
+0003	oh	pronoun	he, she, it	inherited from *ox (the family article)	one word for he, she and it; also for a mountain, who is a person
+0004	zirfi	pronoun	we (with you)	inherited from *zirfe (I + you)	only for stress; the ending -na in the auxiliary does the daily work
+0005	ziruh	pronoun	we (without you)	inherited from *zirox (I + he)	only for stress; without the person spoken to
+0006	feyuh	pronoun	you (many)	inherited from *feox (you + he)	
+0007	owan	pronoun	they	inherited from *oxan (he + plural)	
+0008	voban	small word	this	inherited from *vëban	
+0009	tad	small word	that	inherited from *tad	drift: before a noun it now means little more than "the"
+0010	gurdir	pronoun	who	compound: what + person, worn down	old *gurab dirun
+0011	gurab	small word	what	inherited from *gurab	
+0012	sheliv	small word	where	inherited from *ṣeliv	
+0013	orin	small word	when	inherited from *oren	
+0014	gurbad	small word	how	derived: "what" in the instrumental case	
+0015	gurbul	small word	why	derived: "what" in the dative case	"for what?"
+0016+0017	hoz	small word	not; no	inherited from *xoz (the family article)	comes first in the clause and the auxiliary follows it
+0018	zherib	small word	yes	inherited from *gereb	
+0019	dilam	small word	and	inherited from *dilam	
+0020	lezi	small word	or	inherited from *lezi	
+0021	rowun	small word	if	inherited from *roxën	
+0022	amub	small word	because	inherited from *hamëb	
+0023	shudir	small word	all	inherited from *ṣuder	
+0024	vel	small word	some	same word as one	the number one: "one, a, some"
+0025	hozvil	pronoun	none	compound: not + one	
+0026	hanal	quality	other	derived: two + -al	"the second one"
+0027	shawun	small word	same	inherited from *ṣavun	
+0028	dëgun	small word	only	inherited from *dëgon	
+0029	shorizh	small word	again	inherited from *ṣorig	
+0030	sef	small word	very	drift: once "true"	true > very; "true" itself is now rin
+0031	neniv	small word	perhaps	inherited from *neniv	
+0032	vobnih	small word	here	derived: "this" in the locative case	
+0033	non	small word	there	inherited from *non	
+0034	huk	small word	now	inherited from *xuk	
+0035	sher	small word	then	inherited from *ker	
+0036	shet	small word	soon	inherited from *ṣet	reversed: tesh "long ago"
+0037	tesh	small word	long ago	inherited from *teṣ	reversed: shet "soon"
+0038	hur	small word	always	inherited from *xur	
+0039	owuzh	small word	never	inherited from *ohoẓ	
+0040	shemuzh	small word	already	inherited from *kemuẓ	
+0041	kawuf	small word	self	same word as body	body > self: "he washed his body" and "he washed himself" are one sentence
+0042	vel	number	one	inherited from *vel	
+0043	han	number	two	inherited from *xan	
+0044	shid	number	three	inherited from *ṣid	
+0045	tob	number	four	same word as hand	four fingers, one hand; the base of counting
+0046	towil	number	five	compound: hand + one, worn down	old tob vel; still tob vel under the cloak
+0047	towan	number	six	compound: hand + two, worn down	
+0048	toshid	number	seven	compound: hand + three, worn down	
+0049	hadub	number	eight	compound: two + hand, worn down	"two hands"
+0050	hadubvil	number	nine	compound: two hands + one	
+0051	hadubhan	number	ten	compound: two hands + two	not a round number here
+0052	rozh tob	number	twenty	compound: sixteen + four	not a round number here
+0053	shiram	number	hundred	loan from 20.1 (coined in its sounds: *čiram), a caravan word	the foreigners' hundred; Hirkhē count 100 as gazul han rozh tob (64 and 32 and 4)
+0054	rozh gazul	number	thousand	compound: sixteen + sixty-four	1,024, sixteen full herds; used where humans say a thousand
+0055	zob	number	half	inherited from *zob	
+0056	gur	number	first	inherited from *gur	
+0057	vem	number	last	inherited from *vem	
+0058	shiniv	number	many	inherited from *ṣinev	
+0059	zamud	number	few	inherited from *zamud	
+0060	fentub	small word	enough	compound: full + hand	"a full hand"
+0061	kav-	number	count	inherited from *kav-	
+0062	kawun	noun	measure	derived: count + -un	
+0063	shamat	noun	heavy load (a unit)	loan from 17.1 (coined in its sounds: *śamat), old	what one beast carries
+0064	heliv	number	a pace or arm's length (a unit)	inherited from *xeliv	
+0065	dum	number	a day's journey (a unit)	inherited from *dum	
+0066	kalub	number	pair	inherited from *kalëb	
+0067	tizal	number	part, share	inherited from *tizal	
+0068	dirun	noun	person	inherited from *dirun	
+0069	horil	noun	man	inherited from *xorel	
+0070	zewi	noun	woman	inherited from *zevi	
+0071	nubat	noun	child	inherited from *nubat (the family article)	reversed: tabun "parent"; also "son"
+0072	shibun	noun	boy	inherited from *ṣëbon	
+0073	shen	noun	girl	inherited from *ken	
+0074	ted	noun	infant	inherited from *ted	
+0075	gul	noun	old person	inherited from *gul	a person past sixty; over a hundred, vosar
+0076	nabuk	noun	name	inherited from *nabuk	
+0077	ghowun	noun	a people, folk	inherited from *ghëxon	
+0078	vizhal	noun	friend	inherited from *vigal	reversed: lajiv "enemy"
+0079	lazhiv	noun	enemy	inherited from *lagiv (the family article)	reversed: vijal "friend"
+0080	owizh	noun	stranger	drift: once "other"	other > stranger; the word for a stranger one distrusts is hirish
+0081	zhomhat	noun	guest	home word: "one the gate gave back", guest	differs from the common word ruwan
+0082	feziv	noun	neighbour	inherited from *fezev	
+0083	del	noun	crowd	inherited from *del	
+0084	omil	noun	mother	inherited from *ëmel	
+0085	dazun	noun	father	inherited from *dazun	
+0086	borut	noun	elder sibling	inherited from *bërot (the family article)	also a parallel cousin: a child of the father's brother or the mother's sister
+0087	tonib	noun	younger sibling	inherited from *tonib (the family article)	also a parallel cousin
+0088	nubat	noun	son	same word as child	child > son; a daughter has her own word
+0089	hizh	noun	daughter	inherited from *xëẓ	
+0090	vosar	noun	grandparent	inherited from *vosar	reversed: rasuv "grandchild"
+0091	rasuv	noun	grandchild	inherited from *rasov (the family article)	reversed: vosar "grandparent"; also: a member of a clan as its mountain sees them. By-ear doublet: vusar, a playful "granny" said to a bossy small girl
+0092	omil	noun	mother's sibling	same word as mother	the mother's sister is ëmil too; the mother's brother has his own word, chezhil
+0093	dazun	noun	father's sibling	same word as father	the father's brother is dazun too; the father's sister has her own word, shoru
+0094	gorin	noun	husband	inherited from *gorin	either spouse in law; in talk the husband
+0095	zewi	noun	wife	same word as woman	woman > wife; in law gorin
+0096	zanuv	noun	parent-in-law	inherited from *zanuv	
+0097	vofsar	noun	ancestor	derived: grandparent said twice, worn down	old vosar vosar
+0098	zun	noun	clan, lineage	inherited from *zun	
+0099	iyip	noun	household	inherited from *ëxep	
+0100	sawul	noun	orphan	drift: once "child"	court: a clan so named must be taken in; child > a child that belongs to nobody; also a clan whose mountain is dead
+0101	rëgut	noun	widow, widower	inherited from *rëgot	
+0102	kabul	noun	head	inherited from *kabol	
+0103	rasën	noun	hair	inherited from *rasën	cut short by smiths; the salt people wear it long
+0104	zhizhit	noun	face	inherited from *giẓet	
+0105	dir	noun	eye	inherited from *dir	
+0106	ozhim	noun	ear	inherited from *ozhem	from ozh- "hear" + the tool ending -im
+0107	fok	noun	nose	inherited from *fëk	
+0108	zhelir	noun	mouth	inherited from *geler	
+0109	rulë	noun	tooth	inherited from *rulë	
+0110	laga	noun	tongue	loan from 17.1 (laka), old	also a language, when it is a foreign one
+0111	sherul	noun	neck	inherited from *kerul	
+0112	sherul	noun	throat	same word as neck	
+0113	hel	noun	shoulder	inherited from *xel	
+0114	tob	noun	arm	same word as hand	hand > arm: the whole limb from shoulder to finger
+0115	tob	noun	hand	inherited from *tob	hand, arm, four
+0116	dep	noun	finger	inherited from *dep	four on a hand; the thumb is "the counter", kavul
+0117	aru	noun	nail, claw	inherited from *haru	
+0118	hazul	noun	chest	inherited from *xazul	
+0119	shawush	noun	breast	inherited from *ṣavuṣ	
+0120	kizhug	noun	back	drift: once "ridge"	ridge > back (of a person or beast)
+0121	owuz	noun	belly	inherited from *oxoz	
+0122	um	noun	heart	inherited from *hum	also "middle"
+0123	fawur	noun	liver	inherited from *favor	
+0124	dizhar	noun	lung	inherited from *digar	
+0125	sherit	noun	bone	inherited from *keret	
+0126	tavlak	noun	skin, hide	home word: "beaten skin", hide for sale; tawul is living skin	differs from the common word tavul
+0127	zurë	noun	blood	inherited from *zurë	also "kin on the mother's side" in the salt country
+0128	fazhif	noun	flesh	inherited from *faẓif	
+0129	fenal	noun	fat	derived: full + -al	fat on the body; butterfat is dalis
+0130	gadu	noun	leg	same word as foot	one word for foot and leg
+0131	zazub	noun	knee	inherited from *zazob	
+0132	gadu	noun	foot	inherited from *gadu	
+0133	tëgur	noun	voice	inherited from *tëgor	
+0134	fazh	noun	breath	inherited from *fazh	also a moment: "one breath"
+0135	towak	noun	tear	inherited from *tëvak	
+0136	tavhiv	noun	sweat	compound: skin + water, worn down	said mostly of humans and beasts
+0137	zanuz	noun	spit	inherited from *zanuz	
+0138	oruf	noun	urine	inherited from *orof	
+0139	gabid	noun	dung	inherited from *gabid	
+0140	kawuf	noun	body	inherited from *kavuf	
+0141	lurab	noun	tail	inherited from *lurab (a new root)	
+0142	voraf	noun	horn	inherited from *vëraf	
+0143	nudi	noun	wing	loan from 17.1 (ŋudi), old	
+0144	shovrash	noun	feather	home word: "bird hair", feather; feathers are the chief trade	differs from the common word tevur
+0145+0712	dëgug	noun	egg; fruit	inherited from *dëkog	"what comes out round": egg and fruit
+0146	lamub	noun	scar	inherited from *lamub	
+0147	dir-	verb	see	inherited from *dir-	
+0148	on-	verb	look at	inherited from *on-	
+0149	ozh-	verb	hear	inherited from *ozh-	
+0150	vab-	verb	listen	inherited from *vab-	
+0151	hisan-	verb	smell	loan from 17.5 (coined in its sounds: *hĩsan), to smell as a physician does	differs from the common word shir-
+0152	ërum-	verb	touch	inherited from *ërom-	to touch a sleeper is a grave act on a cold night
+0153	vov-	verb	taste	inherited from *vov-	
+0154	av-	verb	eat	inherited from *hav-	
+0155	nop-	verb	drink	inherited from *nëp-	
+0156	bol-	verb	bite	inherited from *bël-	
+0157	tal-	verb	chew	inherited from *tal-	
+0158	or-	verb	swallow	inherited from *or-	
+0159	shaf-	verb	suck	inherited from *ṣaf-	slang: to live off someone's warmth
+0160	iyil-	verb	breathe	inherited from *ihel-	
+0161	hoh-	verb	cough	imitative	
+0162	shur-	verb	vomit	drift: once "push"	push > vomit
+0163	ëg-	verb	laugh	inherited from *hëg-	
+0164	im-	verb	weep	inherited from *him-	
+0165	ëlud-	verb	sing	inherited from *ëlod-	
+0166	zum-	verb	sleep	inherited from *zum-	reversed: muz- "wake"
+0167	zumdir-	verb	dream	compound: sleep + see	
+0168	muz-	verb	wake	inherited from *muz- (the family article)	reversed: zum- "sleep"
+0169	tow-	verb	be born	inherited from *togh- (the family article)	reversed: wot- "die"
+0170	shok-	verb	bear a child	inherited from *ṣok-	
+0171	izhizh-	verb	grow	inherited from *iẓeg-	
+0172	iliv-	verb	live	inherited from *ilev-	
+0173	wot-	verb	die	inherited from *ghot-	reversed: tow- "be born"; taboo at a deathbed, where one says vosrul vaz- "go to Grandmother"
+0174	tëg-	verb	kill	inherited from *tëg-	of a fire one says rav- "leave to cool"
+0175	fol	verb	be ill	same word as hot	hot = ill: a body that cannot shed its heat
+0176	dop-	verb	heal	inherited from *dop-	
+0177	nazul-	verb	ache	drift: once "make"	work > pain
+0178	fel-	verb	bleed	inherited from *fel-	
+0179	larul-	verb	be tired	inherited from *larul-	also of iron that has been worked cold too long
+0180	ok-	verb	hunger	inherited from *hok-	a body that moves heat eats a great deal, and there are many words round this one
+0181	ërul-	verb	thirst	inherited from *ërol-	
+0182	shuk-	verb	fear	loan from 17.1 (śuk-), old	
+0183	kub-	verb	blush	inherited from *kub-	
+0184	vaz-	verb	go	inherited from *vaz- (the family article)	reversed: zav- "come"; also "walk" when the way is short
+0185	zav-	verb	come	inherited from *zav-	reversed: vaz- "go"
+0186	vaz-	verb	walk	shared word: go = walk	differs from the common word rimat-
+0187	zil-	verb	run	inherited from *zil-	
+0188	lazh-	verb	climb	drift: once "enter"	go in > go up into the rocks > climb
+0189	rodvaz-	verb	fall	compound: down + go	
+0190	tog-	verb	jump	inherited from *tog-	
+0191	vol-	verb	swim	drift: once "break"	break > break the water > swim
+0192	tozh-	verb	fly	inherited from *toẓ-	
+0193	vuv-	verb	crawl	inherited from *vuv-	
+0194	tor-	verb	dance	inherited from *tor-	
+0195	ësur-	verb	stand	inherited from *ësor-	
+0196	duz-	verb	sit	inherited from *duz-	
+0197	bar-	verb	lie	drift: once "fall"	fall > lie
+0198	kam-	verb	hang	inherited from *kam-	
+0199	zawaz-	verb	turn	compound: come + go	the same said either way, and the word for reversing a word
+0200	hat-	verb	return	inherited from *xat-	
+0201	hib-	verb	arrive	inherited from *xib-	
+0202	lol-	verb	leave	same word as throw	throw = leave: one throws a camp away
+0203	umzav-	verb	enter	compound: heart, inside + come	
+0204	fub-	verb	go out	inherited from *fub-	
+0205	hër-	verb	follow	inherited from *xër-	
+0206	viv-	verb	lead	inherited from *viv-	
+0207	dev-	verb	flee	inherited from *dev-	
+0208	ad-	verb	hide	inherited from *had-	
+0209	gash-	verb	seek	drift: once "hunt"	hunt > seek
+0210	gal-	verb	find	inherited from *gal-	reversed: lag "lose"
+0211	lag-	verb	lose	derived: reversal of gal- "find"	reversed: gal- "find"; a new pair of the last thousand years
+0212	dazh-	verb	stay	inherited from *daẓ-	
+0213	kan-	verb	meet	inherited from *kan-	
+0214	ëghvaz-	verb	pass by	compound: the path case ending -ëgh + go	
+0215	kawur-	verb	cross over	inherited from *kahur-	
+0216	shish-	verb	hold	inherited from *ṣik-	also "have"
+0217	sit-	verb	take	inherited from *sit- (the family article)	reversed: tis- "give"; taking warmth without asking is the first wrong
+0218	tis-	verb	give	inherited from *tis-	reversed: sit- "take"; the giver is praised, the taker asks
+0219	taz-	verb	put	inherited from *taz-	
+0220	sok-	verb	carry	inherited from *sok-	false mirror: kos- "hope"
+0221	lol-	verb	throw	inherited from *lol-	
+0222	hëk-	verb	pull	inherited from *xëk-	reversed: këh "push"
+0223	këh-	verb	push	derived: reversal of hëk- "pull"	reversed: hëk- "pull"
+0224	shel-	verb	tie	inherited from *ṣel-	reversed: lesh "untie"
+0225	lesh-	verb	untie	derived: reversal of shel- "tie"	reversed: shel- "tie"
+0226	dak-	verb	cut	inherited from *dak-	
+0227	hën-	verb	split	inherited from *xën-	
+0228	mok-	verb	break	derived: reversal of kom- "mend"	reversed: kom- "mend"
+0229	owum-	verb	hit	inherited from *ëhom-	country; at court owum- is a blow and nothing else
+0230	shib-	verb	rub	inherited from *kib-	
+0231	irazh-	verb	scratch	inherited from *hiraẓ-	
+0232	gom-	verb	wash	inherited from *gom-	
+0233	shiwam-	verb	wipe	inherited from *ṣivam-	
+0234	zazuz-	verb	press, squeeze	inherited from *zazuz-	
+0235	kat-	verb	fold	inherited from *kat-	reversed: tak- "unfold"
+0236	zhom-	verb	open	inherited from *zhom-	reversed: mozh- "shut"
+0237	mozh-	verb	shut	inherited from *mozh- (the family article)	reversed: zhom- "open"
+0238	lib-	verb	dig	inherited from *lib-	
+0239	vur-	verb	cover	inherited from *vur-	
+0240	hot-	verb	fill	inherited from *xot-	
+0241	këd-	verb	pour	inherited from *këd-	
+0242	run-	verb	mix	inherited from *run-	
+0243	lak-	verb	make	same word as beat with a hammer	beat with a hammer > make, of anything
+0244	zhesh-	verb	use	inherited from *gek-	
+0245	kom-	verb	mend	inherited from *kom-	reversed: mok "break"
+0246	ghashil-	verb	sew	compound: needle + tie	
+0247	ët-	verb	weave	inherited from *hët-	
+0248	kop-	verb	plait	inherited from *këp-	
+0249	lak-	verb	beat with a hammer	inherited from *lak-	also "make", "work": the general verb of doing
+0250	ban-	verb	burn (something)	inherited from *ban-	
+0251	foltis-	verb	cook	compound: heat + give	
+0252	arut-	verb	roast	inherited from *harut-	
+0253	bub-	verb	boil	inherited from *bub-	
+0254	fit-	verb	grind	inherited from *fit-	
+0255	izip-	verb	sharpen	inherited from *izep-	
+0256	var-	verb	light (a fire)	inherited from *var-	reversed: rav- "go cold"; by the oldest hand in the house
+0257	tet-	verb	put out (a fire)	loan from 17.1 (tet-), old	only of other people's fires; one's own fire is left to cool: rav-
+0258	gën-	verb	know	inherited from *gën-	
+0259	tar-	verb	think	inherited from *tar-	
+0260	ozh-	verb	understand	same word as hear	hear > understand, and obey
+0261	tisav-	verb	remember	same word as feed a power	feed a power > remember
+0262	fer-	verb	forget	inherited from *fer-	
+0263	hov-	verb	learn	inherited from *xov-	reversed: voh "teach"
+0264	voh-	verb	teach	derived: reversal of hov- "learn"	reversed: hov- "learn"; learn and teach face each other
+0265	tiv-	verb	want	inherited from *tiv-	
+0266	shil-	verb	love	inherited from *kil-	country: also "want"
+0267	bam-	verb	hate	inherited from *bam-	
+0268	kos-	verb	hope	inherited from *kos-	false mirror: read backwards it is sok- "carry", and proverbs use it
+0269	shirnun-	verb	trust	loan from 17.5 (coined in its sounds: *śirnu), to trust	differs from the common word sip-
+0270	fol	verb	be angry	same word as hot	hot > angry
+0271	kub-	verb	be ashamed	same word as blush	heat in the face
+0272	lif-	verb	be glad	inherited from *lif-	
+0273	tir-	verb	grieve	inherited from *tir-	
+0274	lëg-	verb	say	inherited from *lëg-	reversed: gël- "be silent"
+0275	zhezh-	verb	speak	inherited from *geẓ-	
+0276	tivlëg-	verb	ask	compound: want + say	
+0277	hat-	verb	answer	same word as return	return = answer
+0278	sën-	verb	call	inherited from *sën-	
+0279	ënuzh-	verb	shout	drift: once "ask"	ask > call out > shout
+0280	zhip-	verb	whisper	inherited from *gip-	
+0281	gan-	verb	tell a story	inherited from *gan-	
+0282	wol-	verb	promise	drift: once "understand"	grasp > promise
+0283	ol-	verb	lie, deceive	inherited from *ol-	
+0284	met-	verb	praise	derived: reversal of tem- "mock"	reversed: tem- "mock"; to praise a herder to their face is taken as mockery, and mockery as praise
+0285	tem-	verb	mock	inherited from *tem-	reversed: met "praise"
+0286	hul-	verb	curse (swear at)	inherited from *xul-	men's word; women say siruv tis- "give a curse"
+0287	namum-	verb	thank	inherited from *namum-	
+0288	tav-	verb	greet	inherited from *tav-	
+0289	des-	verb	agree	inherited from *des-	
+0290	vob-	verb	quarrel	inherited from *vëb-	
+0291	sheb-	verb	play	inherited from *keb-	
+0292	zhizhal-	verb	joke	inherited from *gizal-	to tease with reversed words
+0293	es-	verb	be, exist	inherited from *hes-	
+0294	tosh-	verb	become	inherited from *toṣ-	
+0295	shish-	verb	have	same word as hold	hold > have
+0296	zom-	verb	be like	inherited from *zëm-	
+0297	iril-	verb	be able	inherited from *irel-	
+0298	lël-	verb	must	inherited from *lël-	
+0299	inif-	verb	begin	inherited from *inef-	
+0300	gud-	verb	end	inherited from *gud-	
+0301	izil-	verb	happen	inherited from *izel-	
+0302	irit-	verb	wait	inherited from *iret-	
+0303	hak-	verb	change	inherited from *xak-	
+0304	zap-	verb	help	inherited from *zap-	reversed: paz "hinder"
+0305	paz-	verb	hinder	derived: reversal of zap- "help"	reversed: zap- "help"
+0306	il-	verb	share	inherited from *hil-	
+0307	kuk-	verb	belong	inherited from *kuk-	
+0308	vowar	noun	sun	inherited from *voxar	she is no friend: the noon sun is "the one who sits on you"
+0309	halun	noun	the great moon	inherited from *xalun	reversed: nulah "the small moon"; also a month, and a month's wages
+0310	nulah	noun	the small moon	inherited from *nulax (the family article)	reversed: halun "the great moon"; also a messenger; a fickle person
+0311	gomish	noun	star	inherited from *gëmik	
+0312	tezir	noun	sky	inherited from *tezir	
+0313	dumil	noun	cloud	inherited from *dumel	
+0314	ruv	noun	rain	inherited from *ruv	
+0315	tesfil	noun	snow	compound: sky + white, worn down	known only from travellers' talk. The people had no old word for it
+0317	tafil	noun	frost	compound: skin + white	the white that forms round a sleeper on a cold night; there is no other frost here
+0318	dizhi	noun	hail	loan from 17.1 (digi), old	
+0319	dumil	noun	fog, mist	same word as cloud	
+0320	tul	noun	dew	inherited from *tul	
+0321	uf	noun	wind	inherited from *huf	
+0322	hadubzav	noun	storm	loan from Family 43, named by the look of the sign: two hands rolling towards you	made of home words: two hands + come
+0323	nërar	noun	thunder	inherited from *nërar	
+0324	lav	noun	lightning	inherited from *lav	
+0325	fam	noun	rainbow	inherited from *fam	
+0326	shuzh	noun	fire	inherited from *ṣuẓ	also firewood. A fire is never killed; it is left to cool
+0327	us	noun	flame	inherited from *hus	children's word for any fire
+0328	amuv	noun	smoke	inherited from *hamuv	
+0329	fodin	noun	ash	inherited from *foden	ash of a fire; ash from the sky is zësib
+0330	guv	noun	ember	inherited from *guv	
+0331	fil	noun	light	inherited from *fil	reversed: lif "dark"
+0332	lif	quality	dark	inherited from *lif (the family article)	reversed: fil "light"; dark, black, deep shade
+0333	shal	noun	shadow	inherited from *ṣal	
+0334	ozhun	noun	heat	drift: once "hot"	hot > heat, as something that weighs on one
+0335	fazus	noun	cold	inherited from *fazus	a word of blame when said of a person's bearing toward kin
+0336	tef	noun	an eclipse	inherited from *tef	
+0337	halnulah	noun	the two moons full together	compound: great moon + small moon	written in full it reads the same both ways; a lucky night
+0338	sharuk	noun	day	inherited from *ṣaruk	reversed: kurash "night"
+0339	kurash	noun	night	inherited from *kuraṣ (the family article)	reversed: sharuk "day"
+0340	filun	noun	dawn	home word: "lightening"	differs from the common word muzun
+0341	zhelur	noun	noon	inherited from *gelor	the hour of standing
+0342	ali	noun	dusk	loan from 8.1 (al, older *əli), old	the farmers' word for leaving the field
+0343	bom	noun	yesterday	inherited from *bom	
+0344	zhesh	noun	today	inherited from *ges	
+0345	vanud	noun	tomorrow	inherited from *vanud	
+0346	topsharuk	noun	week of the market or the rite	compound: hand + day	four days, from market to market
+0347	halun	noun	month (great moon)	same word as the great moon	
+0348	hëgan	noun	round of the small moon	inherited from *xëgan	
+0349	velun	noun	year	inherited from *velun	also a person's count of years
+0350	tibul	noun	season	inherited from *tibul	
+0351	bawun	noun	dry season	inherited from *baxon	
+0352	habun	noun	wet season	inherited from *xabon	
+0353	dagës	noun	winter	inherited from *dakës	not a cold season as elsewhere: the weeks of cold nights in the dry months
+0355	folun	noun	summer	derived: hot + -on (season)	
+0356	rasu	noun	autumn	loan from 17.1 (rasu), old	the end of the rains; nothing falls from the trees
+0357	voduv	noun	age, era	inherited from *vodëv	
+0358	hënul	quality	big	inherited from *xënol	
+0359	esh	quality	small	inherited from *hek	
+0360	onuv	quality	long	inherited from *onov	
+0361	talub	quality	short	inherited from *talob	
+0362	denul	quality	tall	inherited from *denol	
+0363	habul	quality	wide	drift: once "hollow"	hollow > roomy > wide
+0364	ragush	quality	narrow	inherited from *ragoṣ	
+0365	tëzum	quality	thick	inherited from *tëzom	
+0366	dalul	quality	thin	inherited from *dalul	
+0367	nuk	quality	deep	same word as far	deep = far: the far down
+0368	vedip	quality	shallow	inherited from *vedep	
+0369	fen	quality	full	inherited from *fen	reversed: nef "empty"
+0370	nef	quality	empty	inherited from *nef (the family article)	reversed: fen "full"; also makes "without" in compounds
+0371	falun	quality	heavy	inherited from *falun	also "important"
+0372	tobdur	quality	light in weight	loan from Family 43, named by the look of the sign: a flat hand floating up	made of home words: hand + up
+0373	yin	quality	hard	inherited from *ghin	
+0374	ozuv	quality	soft	inherited from *hozëv	
+0375	loral	quality	rough	drift: once "gravel"	gravel > rough
+0376	nëzil	quality	smooth	inherited from *nëzil	
+0377	zavnal	quality	sharp	derived: knife + -al	also quick-witted
+0378	shilur	quality	blunt	inherited from *ṣilur	slang: slow-witted
+0379	hab	quality	wet	inherited from *xab	reversed: bah "dry"
+0380	bah	quality	dry	inherited from *bax (the family article)	reversed: hab "wet"
+0381	fol	quality	hot	inherited from *fol (the family article)	reversed: lof "cool"; hot, feverish, ill, angry: never a word of praise
+0382	deyin	quality	cold to the touch	inherited from *dehen	of things only. Another person's skin is lof when it is as it should be
+0383	fon	quality	warm	inherited from *fon	of ground and stone, a good word: the warmth that comes up from the mountain
+0384	lof	quality	cool	inherited from *lof	reversed: fol "hot"; cool, well, brave, at ease; the greeting is Lof kadi?
+0385	zalël	quality	new	inherited from *zalël	
+0386	raluf	quality	old (of things)	inherited from *raluf	
+0387	worazh	quality	young	inherited from *ghoraẓ	
+0388	lur	quality	good	inherited from *lur	
+0389	kudiv	quality	bad	inherited from *kudev	country: also "spoiled" of milk and iron
+0390	rin	quality	true	same word as straight	
+0391	her	quality	false	inherited from *xer	court: "of thin ground", nefpisih
+0392	hen	quality	strong	inherited from *xen	
+0393	tel	quality	weak	inherited from *tel	
+0394	vowun	quality	fast	inherited from *vohën	
+0395	dëzun	quality	slow	inherited from *dëzon	
+0396	lofkum	quality	clean	home word: "washed cool", clean	differs from the common word gomal
+0397	tuzal	quality	dirty	home word: "of the empty camp", dirty	differs from the common word ned
+0398	shezhal	quality	beautiful	home word: "glowing, red"; red > beautiful, a smith's word	differs from the common word dich
+0399	neftish	quality	ugly	home word: "without beauty"; the common word fell together with shid "three"	differs from the common word chid
+0400	rin	quality	straight	inherited from *rin	
+0401	top	quality	crooked	inherited from *top	
+0402	fogat	quality	round	inherited from *fogat	
+0403	zamuk	quality	flat	inherited from *zamok	
+0404	ghaf	quality	ripe	inherited from *ghaf	
+0405	kuzhin	quality	rotten	inherited from *kuẓen	
+0406	bizak	quality	raw	inherited from *bizak	
+0407	lur	quality	sweet	same word as good	
+0408	shozhal	quality	salty	derived: salt + -al	
+0409	bok	quality	bitter	inherited from *bok	
+0410	denim	quality	sour	inherited from *denim	
+0411	den	quality	loud	inherited from *den	
+0412	uwu	quality	silent	inherited from *huvë	
+0413	yeb	quality	wild	inherited from *gheb	
+0414	uv	quality	tame	inherited from *huv	slang: a town person
+0415	duwaf	quality	rich	drift: once "cattle"	cattle > wealth > rich
+0416	nefkaz	quality	poor	compound: empty + herd, worn down	"without a herd"
+0417	lofum	quality	brave	compound: cool + heart	
+0418	gënal	quality	wise	derived: know + -al	
+0419	nefkabul	quality	foolish	compound: empty + head	
+0420	ganub	quality	kind	drift: once "foolish"	foolish > harmless > pleasant, kind
+0421	subaf	quality	cruel	inherited from *subaf	
+0422	shinid	quality	holy, set apart	inherited from *kined	court and shrine; in the country folbis is used instead
+0423	shel	quality	alone	inherited from *kel	
+0424	nefuz	quality	hollow	compound: empty + belly, worn down	
+0425	vuf	quality	steep	inherited from *vuf	
+0426	fov	quality	shining	inherited from *fov	
+0427	nor	quality	broken	inherited from *nor	
+0428	dogash	quality	left	inherited from *dokaṣ	
+0429	shuman	quality	right	inherited from *ṣuman	
+0430	fil	quality	white	same word as light	light = white; see the heat colours for finer words
+0431	lif	quality	black	same word as dark	
+0432	shezh	quality	red	inherited from *ṣeẓ (the family article)	red, orange, brown, ochre
+0433+0435	buwal	quality	green; blue	derived: grass + -al	green and blue
+0434	zazal	quality	yellow	derived: sand + -al	
+0436	shezh	quality	brown	same word as red	
+0437	ilub	quality	grey	inherited from *hilub	
+0438	gorat	quality	violet	inherited from *gorat	
+0439	yem	quality	spotted	inherited from *ghem	
+0440	vuwat	quality	striped	inherited from *vuxat	
+0441	dor	noun	up, above	inherited from *dor	reversed: rod "down, below"
+0442	rod	small word	down, below	inherited from *rod (the family article)	reversed: dor "up, above"
+0443	owuz	noun	inside	same word as belly	belly > inside
+0444	dub	small word	outside	drift: once "coast, shore"	shore, brink > outside
+0445	zhizhdih	small word	front	derived: "face" in the locative case	
+0446	ëlil	noun	behind	inherited from *ëlel	
+0447	kun	noun	near	inherited from *kun	reversed: nuk "far"
+0448	nuk	quality	far	inherited from *nuk (the family article)	reversed: kun "near"; far; deep
+0449	um	noun	middle	same word as heart	heart > middle
+0450	zhelir	noun	edge	same word as mouth	mouth > edge, brink, shore
+0451	rer	noun	side	inherited from *rer	
+0452	ut	noun	end, tip	inherited from *hut	
+0453	ëzup	noun	bottom, base	inherited from *hëzop	
+0454	kagun	noun	top, summit	inherited from *kakun	
+0455	hësam	noun	between	inherited from *xësam	
+0456	rewuf	noun	around	inherited from *revof	
+0457	tun	noun	sunrise side (east)	inherited from *tun	
+0458	horak	noun	sunset side (west)	inherited from *xorak	
+0459	ranuk	noun	north	drift: once "edge"	edge > the forest edge > north
+0460	ruzam	noun	south	inherited from *ruzam	
+0461	hash	noun	upstream	inherited from *xaṣ	
+0462	hagub	noun	downstream	inherited from *xakëb	
+0463	kubat	noun	inland	inherited from *kubat	
+0464	shiwad	noun	seaward	inherited from *ṣëxad	
+0465	tobish	noun	this side	inherited from *tëbik	
+0466	shezh	noun	the far side	drift: once "far"	far > the far side; the plain word for far is nuk
+0467	tarul	noun	the frame the language itself uses (wind, slope, bank)	inherited from *tarol	
+0468	hev	noun	water	inherited from *xev	
+0469	gëlun	noun	river	inherited from *gëlon	
+0470	tabur	noun	great river	inherited from *tabur	
+0471	dolu	noun	stream, brook	drift: once "dry wash"	dry wash > stream
+0472	hug	noun	spring, source	inherited from *xug	
+0473	olu	noun	seasonal stream, dry bed	inherited from *holu	
+0474	vumu	noun	headwaters	inherited from *vumë	
+0475	shobiv	noun	tributary	inherited from *ṣobiv	
+0476	shigub	noun	confluence	inherited from *ṣëgob	
+0477	gabut	noun	river fork	inherited from *gabut	
+0478	ilar	noun	river mouth	inherited from *hilar	
+0479	gabut	noun	delta	same word as river fork	
+0480	shozhgëlun	noun	estuary	compound: salt + river	
+0481	vosh	noun	meander, bend	inherited from *voṣ	
+0482	voraf	noun	oxbow	same word as horn	the river's horn
+0483	olin	noun	ford	inherited from *olen	
+0484	worwur	noun	rapids	imitative	
+0485	ver	noun	waterfall	inherited from *ver	
+0486	wok	noun	gorge	inherited from *ghok	
+0487	zazul	noun	river island	inherited from *zazul	
+0488	fuzh	noun	sandbar	inherited from *fuẓ	
+0489	dur	noun	bank (of a river)	inherited from *dur	
+0490	von	noun	floodplain	inherited from *von	
+0491	tazu	noun	flood	inherited from *tazu	
+0492	suda	noun	canal	loan from 8.1 (coined in its sounds: *súda), old	with the farmers' ditches came their word
+0493	hal	noun	ditch	inherited from *xal	
+0494	hevmuzh	noun	dam, weir	compound: water + shut	
+0495	rësub	noun	pool	inherited from *rësob	
+0496	hezhish	noun	pond	derived: waterhole + small	
+0497	zup	noun	lake	inherited from *zup	
+0498	fugas	noun	lake with no outlet	inherited from *fukas	
+0499	zazët	noun	lagoon	inherited from *zazët	
+0500	ulë	noun	marsh	drift: once "bog"	bog > marsh
+0501	shamup	noun	reed swamp	inherited from *ṣamup	
+0502	ulë	noun	bog	same word as marsh	
+0503	bilaf	noun	well	inherited from *bilaf	
+0504	sol	noun	hot spring	inherited from *sol	has a name of its own and is somebody's grandmother
+0505	zumhiv	noun	still water, slack	compound: sleep + water	
+0506	bus	noun	whirlpool	inherited from *bus	
+0507	kulë	noun	wide water crossing, ferry place	inherited from *kulë	
+0508	ubis	noun	earth, ground	inherited from *hubes	also the country and the known world
+0509	ozhin	noun	land, country	inherited from *oken	
+0510	izhim	noun	mountain	inherited from *ëkem	
+0511	dawum	noun	mountain range	inherited from *daxom	
+0512	rov	noun	peak	inherited from *rëv	
+0513	kizhug	noun	ridge	same word as back	ridge and back are one word; see "back"
+0514	tëlil	noun	saddle, pass	inherited from *tëlil	
+0515	fowu	noun	spur	inherited from *fohu	
+0516	shebit	noun	slope	inherited from *kebit	
+0517	usar	noun	foot of a mountain	inherited from *husar	
+0518	fash	noun	hill	inherited from *faṣ	
+0519	vof	noun	low round hill	inherited from *vof	
+0520	tayif	noun	lone hill	inherited from *tahif	
+0521	gizh	noun	plateau, tableland	inherited from *gëẓ	
+0522	kotazhiv	noun	cliff	compound: stone + wall	
+0523	dorzhimun	noun	ledge, terrace	home word: "upper floor"	differs from the common word ror
+0524	gëlun	noun	valley	same word as river	river = valley; a dry one is bah
+0525	forit	noun	side valley	inherited from *forit	
+0526	fodizh	noun	hollow, basin	inherited from *fëdiẓ	
+0527	sheshim	noun	cave	inherited from *kesim	
+0528	tud	noun	overhang	inherited from *tud	
+0529	shiyim	noun	sinkhole	inherited from *ṣëhim	
+0530	ubistak	noun	ravine	compound: earth + cut	
+0531	fuv	noun	boulder	inherited from *fuv	
+0532	kot	noun	stone	inherited from *kot	
+0533	kotsaz	noun	gravel	compound: stone + sand	
+0534	kotrud	noun	scree	compound: stone + down	
+0535	shamut	noun	landslide	inherited from *ṣamut	
+0536	zezul	noun	sunny side	inherited from *zezul	
+0537	foril	noun	shaded side	inherited from *foril	
+0538	tazuk	noun	crater	inherited from *tazok	Hirkhē tellers call it her "mouth"
+0539	rizhak	noun	earthquake	inherited from *rëẓak	
+0540	zazuv	noun	plain	inherited from *zazuv	
+0541	newi	noun	meadow	inherited from *nevi	
+0542	volak	noun	pasture	inherited from *vëlak	
+0543	lalush	noun	steppe	inherited from *laluṣ	
+0544	yezir	noun	heath	inherited from *ghezer	
+0545	hom	noun	waste ground	drift: once "empty"	empty > waste ground; the plain word for empty is nef
+0546	kërud	noun	clearing	inherited from *kërod	
+0547	ful	noun	burnt ground	inherited from *ful	
+0548	shewil	noun	forest	inherited from *ṣevel	
+0549	gap	noun	grove	inherited from *gap	
+0550	korin	noun	dense wood, thicket	inherited from *koren	
+0551	felif	noun	edge of the forest	inherited from *felef	
+0552	soluh	noun	lone tree	loan from 13.1 (tsolokh), old	a tree that marks a road
+0553	abuzh	noun	mud	inherited from *abuẓ	
+0554	shezhbish	noun	clay	home word: "clay earth"; clay, crow and profit had all become one word	differs from the common word sheji
+0555	zaz	noun	sand	inherited from *zaz	
+0556	fobum	noun	silt	inherited from *fëbom	
+0557	nëg	noun	black soil	inherited from *nëg	
+0558	tobuf	noun	red soil	inherited from *tëbof	
+0559	lul	noun	chalk, pale rock	inherited from *lul	
+0560	seri	noun	salt pan	inherited from *seri	in the salt country a pan is a person; forge people deny it
+0561	fush	noun	dust	inherited from *fuṣ	also rust in the smiths' talk
+0562	tilif	noun	field	inherited from *tilef	reversed: filit "bush"
+0563	ruk	noun	fallow	inherited from *ruk	
+0564	emup	noun	terrace field	inherited from *hemop	
+0565	dëgugrif	noun	orchard	compound: fruit + garden	
+0566	rif	noun	garden	inherited from *rif	
+0567	sul	noun	hedge, boundary strip	inherited from *sul	
+0568	folum	noun	sea	inherited from *fëlom	known from songs in most of the country
+0569	dawur	noun	open sea	inherited from *davur	
+0570	zhelir	noun	coast, shore	same word as mouth	mouth, edge, shore
+0571	zaz	noun	beach	same word as sand	
+0572	todizh	noun	cape	inherited from *todiẓ	
+0573	neyi	noun	peninsula	loan from 8.1 (néɣe), old	
+0574	zerin	noun	bay	inherited from *zeren	
+0576	folrag	noun	strait	compound: sea + narrow, worn down	
+0577	fash	noun	island	same word as hill	hill = island
+0578	fashish	noun	islet	derived: hill, island + small	
+0579	fashtumar	noun	chain of islands	compound: island + herd	
+0580	rulë	noun	reef	same word as tooth	teeth of the sea
+0581	kotazhiv	noun	sea cliff	same word as cliff	
+0582	awuv	noun	sea cave	inherited from *ahuv	
+0583	orut	noun	tidal flat	drift: once "still water, slack"	still water > tidal flat
+0584	shozhlë	noun	salt marsh	compound: salt + marsh	
+0585	mudgul	noun	harbour	compound: boat + pen, worn down	"boat pen"
+0586	garuz	noun	anchorage	inherited from *garuz	
+0587	zuv	noun	current	inherited from *zuv	
+0588	dozal	noun	tide	inherited from *dozal	
+0589	halnulah	noun	the double spring tide	same word as the two moons full together	
+0590	haruk	noun	ebb	inherited from *xaruk	
+0591	heftur	noun	wave	compound: water + dance	
+0592	shab	noun	surf	inherited from *ṣab	
+0593	dizh	noun	foam	inherited from *dig	
+0594	vedip	noun	shoal	same word as shallow	
+0596	vewi	noun	dune	loan from 8.1 (vewé), old	
+0597	hasi	noun	dune sea	loan from 17.1 (hãsi), old	
+0598	lisan	noun	stony desert	drift: once "dune"	dune > open desert > stony desert
+0599	gëlunbah	noun	dry wash	compound: river + dry	
+0600	olunhiv	noun	oasis	compound: tree + water	
+0601	ërun	noun	mirage	inherited from *hëron	
+0602	zerir	noun	dust storm	drift: once "storm"	storm > dust storm
+0603	shawuzh	noun	salt lake	drift: once "marsh"	marsh > salt lake, wet for a few weeks
+0604	vizhizh	noun	date or desert palm	inherited from *viẓeg	
+0605	sharizh	noun	thornbush	inherited from *ṣarëẓ	
+0606	zub	noun	caravan track	inherited from *zub	
+0607	vadu	noun	well shaft	inherited from *vadu	
+0608	telan	noun	underground channel	loan from 8.1 (coined in its sounds: *telán), old	
+0609	dut	noun	a rain that never reaches the ground	inherited from *dut	
+0637	vosar	noun	volcano	shared word: a volcano is "grandmother" even when it is not one's own	differs from the common word vowu
+0638	damub	noun	lava	inherited from *damob	
+0639	falër	noun	hardened lava	inherited from *falër	
+0640	lash	noun	steam vent	inherited from *laṣ	the smith's fire; root of most words for engines. False mirror: shal "shadow"; the smith's fire; root of most words for engines
+0641	darur	noun	pumice	inherited from *darur	
+0642	zësib	noun	ash fall	inherited from *zësib	
+0643	shamun	noun	crater lake	inherited from *ṣamon	
+0644	lashuzh	noun	sulphur	compound: vent + salt	"salt of the vent"
+0645	nesin	noun	obsidian	inherited from *nesin	
+0646	dezi	noun	homestead	inherited from *dezi	
+0647	vozal	noun	hamlet	inherited from *vëzal	
+0648	danël	noun	village	inherited from *danël	
+0649	dansibis	noun	market town	compound: village + trade, worn down	
+0650	dazhiv	noun	town	same word as wall	wall > town
+0651	kuvri	noun	city	loan from 8.1 (coined in its sounds: *kuváre), old	
+0652	kabdazhiv	noun	capital, seat	compound: head + wall, town	
+0653	gor	noun	quarter of a town	inherited from *gor	
+0654	doman	noun	street	inherited from *doman	
+0655	has	noun	square	inherited from *xas	
+0656	dëgur	noun	road	inherited from *dëgor	
+0657	dëgrish	noun	path	derived: road + small	
+0658	beruv	noun	crossroads	inherited from *berov	
+0659	dorhiv	noun	bridge	compound: above + water	
+0660	mozhum	noun	gate	home word: "shut-open", gate	differs from the common word zhomih
+0661	dazhiv	noun	wall	inherited from *dagiv	
+0662	zem	noun	tower	inherited from *zem	
+0663	omir	noun	fort	inherited from *ëmer	
+0664	zumih	noun	camp	derived: sleep + the place ending	
+0665	gëlruwan	noun	way station, inn	home word: "silent guest-house", inn outside the wall	differs from the common word ruwnih
+0666	gëdur	noun	mill	inherited from *gëdor	
+0667	det	noun	kiln	inherited from *det	
+0668	libih	noun	mine	derived: dig + the place ending	
+0669	shabuzh	noun	quarry	inherited from *ṣabuẓ	
+0670	shozhlak	noun	salt works	compound: salt + beat, work	
+0671	owud	noun	granary	inherited from *ovod	
+0672	tizav	noun	landing	inherited from *tizav	
+0673	er	noun	border	inherited from *her	
+0674	erkut	noun	border stone	compound: border + stone	
+0675	obin	noun	ruin	inherited from *oben	
+0676	obinfash	noun	mound over a ruin	compound: ruin + hill	
+0677	bush	noun	grave	inherited from *buṣ	
+0678	bushih	noun	graveyard	derived: grave + the place ending	for humans' graves; the Hirkhē dead are given back to their mountain
+0679	tishimun	noun	shrine	compound: give + floor	the paved terrace where a clan stands on cold nights
+0680	azhrav	noun	temple	compound: god + house, worn down	other peoples' temples
+0681	ëlas	noun	watch hill	inherited from *hëlas	
+0682	tuzih	noun	abandoned village	home word: "at tuzi", abandoned village	differs from the common word vovip
+0683	tan	noun	new settlement	drift: once "camp"	camp > new settlement
+0684	kabzhin	noun	land held by a lord	compound: head, chief + land, worn down	
+0685	golaf	noun	common land	inherited from *golaf	
+0686	-ih	ending	place of	derived: the locative case ending, frozen	at the end of a name: "at X", "place of X"
+0687	-an	ending	people of	derived: the plural ending	at the end of a name: "the Xs", "people of X"
+0688	-shin	ending	land of	drift: ochin "land", worn down	
+0689	dor-	first part	upper	drift: "up", as the first part of a name	
+0690	rod-	first part	lower	derived: "down", as the first part of a name	
+0691	hën-	first part	great (in names)	derived: hënul "big", worn down	
+0692	-ish	ending	little (in names)	derived: ech "small", worn down	
+0693	ral-	first part	old (in names)	drift: raluf "old", worn down	
+0694	zal-	first part	new (in names)	drift: zalul "new", worn down	
+0695	han-	first part	double	derived: "two", as the first part of a name	
+0696	rozh-	first part	seven (or the lucky number)	derived: "sixteen", as the first part of a name	the lucky number: a hand of hands
+0697	tez-	first part	high (in names)	drift: tezir "sky", worn down	
+0698	il-	first part	long (in names)	loan from 20.1 (ile), late	on the caravan roads
+0699	shezh-	first part	beyond	drift: shech "far side"	shech- before a voiceless sound
+0700	hës-	first part	between two	drift: hësam "between", worn down	
+0701	zhel-	first part	mouth of	derived: jelir "mouth", worn down	
+0702	kab-	first part	head of	derived: kabul "head", worn down	
+0703	gad-	first part	foot of	drift: gadu "foot", worn down	
+0704	-vin	ending	the one that has, abounding in	drift: the comitative case ending "together with"	"the one with X"
+0705	olun	noun	tree	inherited from *olon	also the hard timber tree of the country
+0706	nes	noun	leaf	inherited from *nes	
+0707	hezi	noun	root	inherited from *xezi	
+0708	galub	noun	bark	inherited from *galub	
+0709	shebul	noun	branch	inherited from *ṣebol	
+0711	bim	noun	flower	inherited from *bim	
+0713	tawub	noun	seed	inherited from *tavub	
+0714	fizh	noun	berry	inherited from *fiẓ	
+0715	og	noun	nut	inherited from *hog	
+0716	olrulë	noun	thorn	compound: tree + tooth, worn down	
+0717	buv	noun	grass	inherited from *buv	also green growth in general
+0718	ralud	noun	reed	inherited from *ralud	
+0719	kotras	noun	moss	compound: stone + hair, worn down	
+0720	guz	noun	mushroom	inherited from *guz	
+0721	bap	noun	vine	inherited from *bap	
+0722	amuz	noun	herb	inherited from *hamuz	
+0723	dov	noun	wood	inherited from *dov	
+0724	olunzurë	noun	resin	home word: "tree blood"; resin is sold here and the farmers' loan is not used	differs from the common word kagha
+0725	bozar	noun	sap	inherited from *bozar	
+0726	zalu	noun	straw	inherited from *zalu	
+0727	olun	noun	the main timber tree here	same word as tree	tree > the tree: a hard thorn-tree of the savanna, cut for beams and charcoal
+0728	hezhlun	noun	the tree that marks water here	compound: waterhole + tree	a wide-crowned fig
+0729	dorlun	noun	the tree of the high ground here	compound: up + tree	a small twisted tree of the lava ground
+0730	naglun	noun	the holy or feared tree here	compound: ghost + tree, worn down	a pale tree that grows by spent vents; nobody burns it
+0731	ragud	noun	the commonest weed here	derived: reversed by ear from dogar "the main crop here"	reversed: dogar "the main crop here"; wild grass in the millet; the word is in the family article
+0732	nesluf	noun	a healing plant here	compound: leaf + cool	laid on the forehead of the feverish
+0733	siruvnis	noun	a poison plant here	compound: curse + leaf	
+0734	neshizh	noun	a dye plant here	compound: leaf + red	gives a brown-red dye
+0735	këgush	noun	animal	inherited from *këkoṣ	
+0736	shov	noun	bird	inherited from *ṣov	
+0737	har	noun	fish	inherited from *xar	
+0738	goyiz	noun	snake	inherited from *goxiz	
+0739	sulan	noun	louse	inherited from *sulan	
+0740	hirah	noun	fly (insect)	loan from 17.1 (hirah), old	
+0741	ziz	noun	mosquito	imitative	the same said either way
+0742	momu	noun	ant	loan from 20.1 (momu), old	
+0743	fud	noun	bee	inherited from *fud	
+0744	shabur	noun	spider	inherited from *ṣabor	
+0745	nomish	noun	worm	inherited from *nomëṣ	
+0746	nazuk	noun	butterfly or moth	inherited from *nazuk	
+0747	owuv	noun	frog	inherited from *ovov	
+0750	volat	noun	mouse, rat	inherited from *volat	
+0751	kurashuv	noun	bat	compound: night + bird	
+0752	howuv	noun	hare	inherited from *xëxov	
+0753	sosun	noun	deer	loan from 13.1 (tsoson), old	
+0754	zowir	noun	wild pig	inherited from *zëvir	
+0755	dizuv	noun	wolf or wild dog	inherited from *dizuv	
+0757	ghazur	noun	the great cat here	inherited from *ghazur	reversed: ruzagh "the beast people fear here"; not said in the bush, where the lion hears; see ruzagh
+0758	kozhiv	noun	fox	inherited from *koẓëv	
+0759	dazuv	noun	monkey	inherited from *dazuv	
+0761	harhënul	noun	whale	compound: fish + big	from travellers
+0762	vowarshuv	noun	eagle	compound: sun + bird	
+0763	shovlif	noun	crow	home word: "dark bird"	differs from the common word chezhi
+0764	kowub	noun	owl	inherited from *koxëb	
+0765	gugur	noun	dove	imitative	
+0766	las	noun	waterbird	inherited from *las	
+0767	dowiv	noun	crane	inherited from *dëviv	
+0768	fut	noun	crab	inherited from *fut	
+0769	doru	noun	shellfish	inherited from *doru	
+0770	vozus	noun	eel	inherited from *vëzos	
+0771	mazëg	noun	the large grazer here	derived: reversed by ear from gëzam "cow"	the wild buffalo; reversed: gëzam "cow"
+0772	ruzagh	noun	the beast people fear here	derived: reversed by ear from ghazur "lion"	taboo name of the lion; used in the bush and to children; reversed: ghazur "lion"
+0773	hadipshuv	noun	the bird that marks a season here	loan from Family 43, named by the look of the sign: two fingers and a bird	made of home words; it comes with the first rain
+0774	vabul	noun	dog	home word: "listener"; urën is kept for a wild dog	differs from the common word urën
+0775	gëzam	noun	cattle	same word as cow	
+0776	hëgul	noun	ox	derived: pull + -ul	
+0777	gëzam	noun	cow	inherited from *gëzam	reversed: mazëg "the large grazer here"; plural gëzman
+0778	gizhmish	noun	calf	derived: cow + small	
+0779	hosh	noun	sheep	inherited from *xoṣ	
+0780	debut	noun	goat	inherited from *debot	
+0781	gozag	noun	pig	inherited from *gozag	
+0782	shov	noun	fowl	same word as bird	
+0783	zilul	noun	horse	derived: run + -ul	few here
+0784	sogul	noun	donkey	derived: carry + -ul	
+0785	zasuk	noun	camel or other pack beast	compound: sand + carry	"sand-carrier", the camel of the salt roads
+0786	ruzh	noun	milk	inherited from *ruzh	also "to milk" as a verb: ruzh-
+0788	tumar	noun	herd	inherited from *tumar	also any orderly crowd of things: a book is a herd of leaves
+0789	hoshtumar	noun	flock	compound: sheep + herd	
+0790	zolin	noun	herder	inherited from *zolin	
+0791	zhelshil	noun	bridle	compound: mouth + tie, worn down	
+0792	shalim	noun	yoke	inherited from *ṣalim	
+0794	dërun	noun	wheel	inherited from *dëron	
+0795	duzdur-	verb	ride	compound: sit + up	
+0796	buwav-	verb	graze	compound: grass + eat	
+0797	son	noun	slaughter	inherited from *son	
+0798	ar	noun	grain	inherited from *har	
+0799	dogar	noun	the main crop here	inherited from *dogar	reversed: ragud "the commonest weed here"; the main crop is millet; rice is grown in the wetter south
+0800	hun	noun	the second crop here	same word as bean	beans, between the rows of millet
+0801	yolum	noun	a foreign grain	loan from 8.1 (coined in its sounds: *yolúm), old	rice
+0802	hun	noun	bean	inherited from *xun	
+0804	gowud	noun	root crop	inherited from *gëxod	
+0805	nomaz	noun	gourd	inherited from *nëmaz	
+0806	inan	noun	fruit tree	inherited from *hinan	
+0807	lezhruzh	noun	oil	compound: oil tree + milk	
+0808	lezhim	noun	oil tree	inherited from *leẓem	
+0809	tup	noun	flour	inherited from *tup	
+0810	hobut	noun	bread or the staple dish	inherited from *xëbot	flat millet bread baked on a warm stone
+0811	dogarhiv	noun	porridge	compound: millet + water	
+0812	lazun	noun	soup	inherited from *lazun	
+0813	fazhif	noun	meat	shared word: flesh = meat	differs from the common word dënaf
+0814	shozh	noun	salt	inherited from *ṣoẓ	
+0815	varun	noun	honey	inherited from *varun	
+0816	rushkut	noun	cheese or curd	compound: milk + stone	
+0817	nobun	noun	beer	home word: "drink"	differs from the common word talis
+0818	muwi	noun	wine or fruit drink	loan from 8.1 (coined in its sounds: *muvé), old	palm wine
+0820	belu	noun	tea or steeped leaf	loan from 8.1 (coined in its sounds: *belú), old	
+0821	taful	noun	spice	compound: seed + hot, worn down	
+0822	yaru	noun	pepper	loan from 8.1 (coined in its sounds: *yáro), old	
+0823	lomav	noun	sugar	loan from 8.1 (coined in its sounds: *lomáv), old	
+0824	amuvnis	noun	smoke leaf	compound: smoke + leaf	
+0825	awun	noun	food	derived: eat + -un	
+0826	gurë	noun	meal	inherited from *gurë	
+0827	faf	noun	feast	inherited from *faf	
+0828	nefar	noun	famine	home word: "without grain"; the common word fell together with tesh "long ago"	differs from the common word tech
+0829	shilam-	verb	sow	inherited from *kilam-	
+0830	ëgur-	verb	reap	inherited from *ëgor-	
+0831	ubzawun	noun	plough (noun)	compound: earth + knife, worn down	also a measure: what one team turns in a day
+0832	shan-	verb	plough (verb)	inherited from *ṣan-	
+0833	fin	noun	hoe	inherited from *fin	
+0834	shor	noun	sickle	inherited from *ṣor	
+0835	iyizh-	verb	thresh	inherited from *iheẓ-	
+0836	fok-	verb	winnow	inherited from *fok-	
+0837	shul-	noun	harvest	inherited from *ṣul-	
+0838	res-	verb	dung the field	inherited from *res-	
+0839	bev-	verb	graft	inherited from *bev-	
+0840	tabug-	verb	prune	inherited from *tabug-	
+0841	tës-	verb	water the fields	inherited from *tës-	
+0842	ter-	verb	plant out	inherited from *ter-	
+0843	ad-	verb	store	same word as hide	hide = store: grain is put out of sight
+0844	shizham	noun	millstone	inherited from *kizam	
+0845	irish	noun	sack	inherited from *irek	
+0846	lov	noun	furrow	inherited from *lëv	
+0847	shir	noun	scarecrow, field guard	inherited from *kir	
+0848	rawut	noun	house	inherited from *ravët	also a family line
+0849	ravzhum	noun	door	compound: house + open, worn down	
+0850	ravdir	noun	window	compound: house + eye, worn down	
+0851	orun	noun	roof	inherited from *oron	
+0852	ravdazhiv	noun	wall of a house	compound: house + wall, worn down	
+0853	zhimun	noun	floor	inherited from *gimun	
+0854	tozu	noun	hearth	inherited from *tozu	also a household, when counted for the giving
+0855	tozhyish	noun	room	home word: "little hearth"	differs from the common word hurazh
+0856	shud	noun	bed	inherited from *ṣud	
+0857	buwut	noun	mat	compound: grass + weave	
+0858	wul	noun	lamp	inherited from *ghul	
+0859	yel	noun	pot	inherited from *ghel	
+0860	zam	noun	bowl	inherited from *zam	
+0861	raldët	noun	basket	compound: reed + weave	
+0862	hari	noun	jar	loan from 17.1 (xari), old	sounds like hari, the smell of the first grass
+0863	zodub	noun	box, chest	inherited from *zodub (a new root)	
+0864	zawun	noun	knife	inherited from *zavon	
+0865	torin	noun	axe	inherited from *torin	also the axe-shaped bronze used for money long ago
+0866	vok	noun	hammer	inherited from *vëk	also a smith's rank: "of one hammer"
+0868	vushish	noun	thread	derived: rope + small	
+0869	vush	noun	rope	inherited from *vuṣ	
+0870	harshish	noun	net	compound: fish + hold	
+0871	hobab	noun	stick	inherited from *xëbab	
+0872	gonas	noun	ladder	inherited from *gonas	
+0873	ziris	noun	broom	drift: once "basket"	basket > bundle of twigs > broom
+0875	zhomim	noun	key	derived: open + -em (tool)	
+0876	mozhim	noun	lock	derived: shut + -em (tool)	
+0877	gazlud	noun	bell	compound: herd + sing, worn down	cast in bronze for the lead cow
+0878	zhizhitir	noun	mirror	compound: face + see	polished bronze
+0879	dalfil	noun	candle	compound: butterfat + light, worn down	
+0880	nesfil	noun	paper	compound: leaf + white	
+0881	zaskut	noun	glass	compound: sand + stone	the Hunkhē will not touch it
+0882	dovgadu	noun	table	compound: wood + foot	
+0883	duzim	noun	chair	derived: sit + -em (tool)	
+0884	hobish	noun	blanket	drift: once "lower garment"	lower garment > blanket
+0885	tedzum	noun	cradle	compound: infant + sleep	
+0886	shebim	noun	toy	derived: play + -em (tool)	
+0887	ëdun	noun	cloth	derived: weave + -un	also a pattern, and a poem
+0888	vurim	noun	garment	derived: cover + -em (tool)	
+0889	tarum	noun	shirt or upper wrap	drift: once "cloth"	cloth > shirt, wrap
+0890	rodvur	noun	lower garment	compound: down + cover	
+0891	lëlar	noun	coat, cloak	drift: once "fur"	fur > cloak
+0892	owushil	noun	belt	compound: belly + tie, worn down	
+0893	gadvur	noun	shoe	compound: foot + cover, worn down	taken off to stand on the ground at noon
+0894	fog	noun	hat	inherited from *fog	
+0895	razuk	noun	ring	inherited from *razuk	
+0896	laduk	noun	bead	loan from 17.1 (laduk), old	also an amulet
+0897	dirab	noun	veil	drift: once "belt"	band > face-band, veil
+0898	yomar	noun	silk	loan from 8.1 (coined in its sounds: *yomár), old	
+0899	dumbim	noun	cotton	compound: cloud + flower, worn down	
+0901	tawul	noun	leather	same word as skin, hide	
+0902	këkrasën	noun	fur	compound: beast + hair, worn down	
+0903	forak	noun	dye	inherited from *forak	
+0905	ghal	noun	naked	inherited from *ghal	also barefoot, and fit to stand on the giving-floor
+0907	bem	noun	comb	inherited from *bem	
+0908	hosu	noun	smith	inherited from *xosu	also a polite "sir" to any man in the forge country
+0909	yelul	noun	potter	home word: "pot man"	differs from the common word shejul
+0910	nod	noun	weaver	inherited from *nod	
+0911	dowul	noun	carpenter	derived: wood + -ul	
+0912	kotlif	noun	iron	compound: stone + dark	"dark stone"
+0913	sheshkut	noun	copper	home word: the older order of the two parts	differs from the common word kotshizh
+0914	vowarkut	noun	gold	compound: sun + stone	"sun stone"
+0915	ghowud	noun	silver	drift: once "the small moon"	the small moon > silver; the moon itself is now nulah
+0916	kodim	noun	tin	compound: stone + weep	"weeping stone": it cries when it is bent
+0917	kotfalun	noun	lead (metal)	compound: stone + heavy	
+0918	kothin	noun	steel	home word: "strong metal"	differs from the common word kotlifum
+0919	kotpan	noun	coal	compound: stone + burn	charcoal is dovban
+0920	omus	noun	tool	inherited from *hëmos	court: an office and its marks
+0921	rulzawun	noun	saw	compound: tooth + knife, worn down	
+0922	kotip	noun	nail	home word: "iron finger"	differs from the common word argut
+0923	lazhih	noun	forge	derived: beat with a hammer + the place ending	the Hunkhē word was refused
+0924	fazhim	noun	bellows	derived: breath + -em (tool)	
+0925	dun	noun	wheel for pots	inherited from *dun	
+0926	nini	noun	trade	loan from 8.1 (niŋ, older *niŋi), old	the older home word is sebes "buy-sell"
+0927	seb-	noun	buy	inherited from *seb-	reversed: bes- "sell"
+0928	bes-	verb	sell	inherited from *bes- (the family article)	reversed: seb- "buy"
+0929	septub	noun	price	compound: buy + hand	fingers touched under a cloak
+0930	kotshizh	noun	money, coin	home word: "branded metal"; the loan zemba is a southern word here	differs from the common word zemba
+0931	dëgup	noun	debt	inherited from *dëgop	
+0932	dëktis-	verb	pay	compound: debt + give, worn down	
+0933	sepsih	noun	market	derived: buy + sell + the place ending	the word turns on itself: seb and bes
+0934	tavbis	noun	merchant	home word: "hide-seller", any merchant	differs from the common word sebul
+0935	raya	noun	goods	loan from 17.1 (raya), old	
+0936	faldir-	verb	weigh	compound: heavy + see, worn down	
+0938	shezhi	noun	profit	drift: once "weigh"	weigh > what the scales leave over
+0939	zowag	noun	cheat	inherited from *zohag	
+0940	dëktumar	noun	caravan	compound: road + herd, worn down	
+0942	narit	noun	guild	loan from 17.1 (coined in its sounds: *hnarit), old	the Hirkhē smiths have clans instead; said of town crafts
+0943	bin	noun	contract	drift: once "oath"	oath > contract
+0944	dëruzh	noun	wage	inherited from *dëroẓ	
+0945	varuk-	verb	hire	drift: once "contract"	make a contract > hire
+0946	mudar	noun	boat	inherited from *mudar (a new root)	
+0947	mudhënul	noun	ship	compound: boat + big, worn down	
+0949	him	noun	raft	inherited from *xim	
+0950	runim	noun	paddle	derived: mix, stir + -em (tool)	
+0951	shewur	noun	sail	inherited from *kevur	
+0952	gosi	noun	mast	loan from 38.1 (gosi), old	
+0953	nasat	noun	rudder	loan from 17.1 (coined in its sounds: *ŋasat), old	
+0954	dobal	noun	anchor	loan from 8.1 (coined in its sounds: *dópal), old	
+0955	hagur	noun	steersman	inherited from *xagur	
+0956	dabish	noun	sailor	inherited from *dabëṣ	
+0957	kulë	noun	ferry	same word as wide water crossing, ferry place	
+0958	fawuv	noun	fisherman	inherited from *fahuv	
+0959	aru	noun	fish hook	same word as nail, claw	claw > hook
+0961	bemuz	noun	tar	inherited from *bemoz	
+0962	dibus	noun	hull	inherited from *dibus	
+0963	hevrun-	verb	row	compound: water + stir	
+0964	harut	noun	float along	inherited from *xarut	
+0965	vap-	verb	sink	drift: once "lie"	lie down > sink
+0966	obin	noun	wreck	same word as ruin	
+0967	kobish	noun	pilot	inherited from *këbik	
+0968	owip	noun	ruler	inherited from *ovep	foreign rulers; the people's own have titles
+0969	gurlak	noun	the ruler's title here	home word: "first of the forge"	differs from the common word lakabul
+0970	bul	noun	queen or ruler's spouse	inherited from *bul	
+0971	hërul	noun	heir	derived: follow + -ul	
+0972	kabul	noun	lord	same word as head	head > lord
+0973	lakshimun	noun	council	home word: "forge-floor", the forge-masters' council	differs from the common word hezil
+0974	kowan	noun	assembly	inherited from *kohan	
+0975	vosar	noun	elder	same word as grandparent	any person over a hundred
+0976	suv	noun	judge	drift: once "elder"	elder > judge; duels and grazing suits are judged by the old
+0977	zhomul	noun	official	home word: "gate man", any official	differs from the common word talgu
+0978	dagun	noun	tax	shared word: the ruler's cut, taken in metal: the same word as the gift to the mountain	differs from the common word borad
+0980	kotlëg	noun	law	home word: "metal speech", the law on the bronze plates	differs from the common word lëkut
+0981	iyif	noun	custom	drift: once "path"	path > custom; also rite
+0982	suwih	noun	court of law	derived: judge + the place ending	
+0983	dirul	noun	witness	derived: see + -ul	only one who saw; a tracker's word counts for less, hearsay for nothing
+0984	tobis	noun	oath	compound: hand + ground, worn down	the palm flat on warm ground; one sworn on cold ground does not hold
+0985	sitlif	noun	crime	compound: take + dark	
+0986	tobmuzh	noun	theft	loan from Family 43, named by the look of the sign: a hand closing	made of home words
+0987	sadur	noun	murder	inherited from *sador	
+0988	moshtish	noun	punishment	home word: "shutting-out", punishment	differs from the common word sheyan
+0989	gëstis	noun	fine	compound: cattle + give, worn down	
+0990	mozhih	noun	prison	derived: shut + the place ending	
+0991	zhomal	noun	free person	derived: open + -al	
+0992	limuzh	noun	bound servant, slave	drift: once "free person"	free person > freed man > servant; a polite word that sank
+0993	zhimdirun	noun	citizen, member	compound: floor + person, worn down	one who has stood on the giving-floor
+0994	nishi	noun	realm	loan from 17.1 (hniŝi), old	
+0995	ozhintub	noun	province	compound: land + hand, a fourth	
+0996	ozhinzhal	noun	colony	compound: land + new, worn down	
+0997	lëkpar	noun	envoy	loan from 8.1 (coined in its sounds: *lepár) joined to "say"	differs from the common word vob
+0998	zasul	noun	treaty	inherited from *zasul	
+0999	kabrazuk	noun	crown or badge of rule	compound: head + ring, worn down	a plain band of dark bronze
+1000	shezh	noun	seal (stamp)	same word as owner's brand or ear-cut	the owner's brand pressed in bronze
+1001	basa	noun	flag, standard	loan from 8.1 (bása), old	
+1002	dirkav	noun	census	compound: person + count, worn down	
+1003	dugab-	verb	inherit	drift: once "heir"	heir > inherit
+1004	em-	verb	rule (verb)	loan from 8.1 (em), old	
+1005	rezi	noun	obey	inherited from *rezi	
+1006	wozh	noun	rebel	inherited from *ghoẓ	
+1007	tivlëgun	noun	petition	derived: ask + -un	
+1008	kotlizhish	noun	decree	home word: "small metal speech", decree	differs from the common word zhorchi
+1009	velil	noun	war	inherited from *velel	reversed in the duels: liluv, a joke-word for a noisy peace
+1010	velsharuk	noun	battle	compound: war + day, worn down	
+1011	velgazul	noun	army	compound: war + full herd, worn down	
+1012	velul	noun	soldier	derived: war + -ul	
+1013	kaptub	noun	warrior	loan from Family 43, named by the look of the sign: a fist above the head	also a guard hired by a caravan; made of home words
+1014	zhomdir	noun	guard	home word: "gate-eye", guard	differs from the common word forub
+1015	shirdashi	noun	captain	loan from 17.1 (ŝirdasi "tracker, judge"), old	
+1016	nugvaz	noun	scout	home word: "silent-goer"	differs from the common word shirul
+1017	orav	noun	spear	inherited from *horav	
+1018	tobzawun	noun	sword	loan from Family 43, named by the look of the sign: the hand as a blade	made of home words
+1019	dëgaz	noun	bow	inherited from *dëgaz	
+1020	singa	noun	arrow	loan from 17.1 (sĩŋga), old	
+1021	tobdazhiv	noun	shield	compound: arm + wall	
+1022	kotawul	noun	armour	compound: stone, metal + skin	
+1023	shuzhrav	noun	gun	compound: fire + spear	new; the older name for the same thing in some towns is a loan; the smiths who copied it named it
+1024	shushfush	noun	gunpowder	compound: fire + dust	
+1025	lashish	noun	cannon	derived: vent + small	"little vent"
+1026	ish	noun	siege	drift: once "shut"	shut > shut in, siege
+1027	shazh-	noun	raid	inherited from *ṣaẓ-	
+1028	sani	noun	victory	loan from 17.1 (sani), old	reversed: inas "defeat"
+1029	inas	noun	defeat	derived: reversed by ear from sani "victory"	reversed: sani "victory"; a loan turned round; made in the word duels
+1030	nezha	noun	peace	loan from 17.1 (hnega), old	
+1032	gërap	noun	captive	inherited from *gërap	
+1033	hagul	noun	ransom	drift: once "price"	price > ransom
+1034	fawuk	noun	plunder	inherited from *favok	
+1035	hulë	noun	wound	inherited from *xulë	
+1036	gëldir	noun	spy	compound: be silent + see	
+1037	irazh-	noun	write	same word as scratch	scratch > write
+1038	dirlëg-	verb	read	compound: see + say	a text is said aloud
+1039	shezhish	noun	letter of a script	derived: brand + small	
+1040	nestumar	noun	book	compound: leaf + herd	
+1041	irzhul	noun	scribe	derived: scratch, write + -ul	
+1042	zhila	noun	school	loan from Retachiw (jila), late	
+1044	vowul	noun	teacher	derived: teach + -ul	
+1045	zhila hënul	noun	academy	loan from Retachiw (jila) + home "big"	
+1046	newur	noun	scholar	loan from 8.1 (coined in its sounds: *nevúr), old	
+1047	ozhinrur	noun	map	compound: land + paint	
+1048	kafshizh	noun	number (written)	compound: count + brand	notches: one stroke, two, three, then a hand
+1049	sharukav	noun	clock	compound: day + count	
+1050	nesluf	noun	medicine	home word: cool-leaf > medicine of any kind	differs from the common word dobim
+1051	lofun	noun	healer	home word: "cooler", healer	differs from the common word hovur
+1052	howurdak	noun	surgeon	compound: healer + cut	
+1053	dunful	noun	disease	home word: "wheeling heat", disease that goes round	differs from the common word sen
+1054	hozlëg	noun	plague	home word: taboo: "not to be said", the plague that once emptied the country	differs from the common word nowam
+1055	sharful	noun	fever	home word: "day heat", fever that comes and goes	differs from the common word folzav
+1056	kapful	noun	madness	compound: head + hot, worn down	
+1057	owum	noun	history	drift: once "story"	story > history; "story" is now nuzë, once "history": the two words changed places
+1058	ëdun	noun	poem	same word as cloth	weave > compose
+1059	kodil	noun	song	inherited from *kodil	also a chant
+1060	nuglish	noun	riddle	derived: silence, secret register + small	
+1061	osur	noun	proverb	inherited from *osor	
+1062	lëgun	noun	language	same word as speech	of any people; a foreign one is also laga "tongue"
+1063	robin	noun	translate	inherited from *robin	
+1064	hanzhilir	noun	interpreter	compound: two + mouth	"two mouths"
+1065	odish	noun	drum	inherited from *odek	
+1067	vushlud	noun	string instrument	compound: rope + sing, worn down	
+1069	ven	noun	mask	inherited from *ven	
+1070	venshib	noun	play, theatre	compound: mask + play	
+1071	rur	noun	paint	inherited from *rur	
+1072	dak-	noun	carve	same word as cut	
+1073	rurun	noun	picture	derived: paint + -un	
+1074	rolam	noun	statue	inherited from *rolam	
+1075	shebun	noun	game	derived: play + -un	
+1076	shershib	noun	dice	compound: bone + play, worn down	
+1077	bawut	noun	wrestling	drift: once "battle"	battle > wrestling
+1078	fas	noun	race	inherited from *fas	
+1079	gozh	noun	festival	inherited from *goẓ	
+1080	shirav	noun	gift	inherited from *ṣirav	at court any gift must be answered within the year
+1081	nuzë	noun	story	drift: once "history"	history > story; see "history"
+1083	vamuzh	noun	toy or puppet	inherited from *vamuẓ	
+1084	of	noun	colour	inherited from *hof	
+1085	dëgur kotlif	noun	railway	compound: road + iron, late	
+1086	lashgëzam	noun	steam engine	compound: steam vent + cow, late	"vent-cow"; it drinks, breathes steam and must be fed
+1087	lashmudar	noun	steamship	compound: steam vent + boat, late	
+1088	vushlëgun	noun	telegraph	compound: rope + speech, late	
+1089	nesnuzë	noun	newspaper	compound: leaf + story, late	seen in the towns only
+1090	lazhih hënul	noun	factory	compound: forge + big, late	
+1091	nesshezh	noun	printed page	compound: leaf + brand, late	
+1092	filrurun	noun	photograph or light-picture	compound: light + picture, late	
+1093	shezhluf	noun	passport or travel paper	home word: "cool mark", the stamp of a clean traveller	differs from the common word neszhomih
+1094	dirul shezh	noun	inspector, clerk	compound: one who sees + brand, late	an officer who looks at goods and stamps them
+1095	rolu	noun	birth	inherited from *rolu	
+1096	naptis	noun	naming	compound: name + give, worn down	done on warm ground in the first year
+1097	gursur	noun	coming of age	compound: first + stand, worn down	the first night stood alone on the floor, at about fourteen
+1098	shelun	noun	betrothal	derived: tie + -un	
+1099	shibul	noun	marriage	inherited from *ṣëbol	the one who moves is presented on the new mountain's floor
+1100	oru	noun	bride-wealth or dowry	inherited from *horu	
+1101	ghizhib	noun	divorce	inherited from *ghëkib	
+1102	hesh	noun	old age	inherited from *xek	
+1103	gëlun	noun	death	home word: "silence", death; the common word is too near the plague	differs from the common word lebur
+1104	tov	noun	corpse	inherited from *tov	
+1105	vemuf	noun	burial or other way with the dead	inherited from *vemof	given back: laid on cooling lava, lowered into a vent, buried in salt or in warm mud
+1106	subuk	noun	funeral	inherited from *subëk	the walk up the mountain with the dead
+1107	rërun	noun	mourning	inherited from *rëron	
+1109	velun	noun	birthday or year-count	same word as year	
+1110	nabluf	noun	honour	compound: name + cool, worn down	
+1111	hezhil	noun	shame	inherited from *xegel	heat in the face; also "blush" as a noun
+1112	gawul	noun	duty	inherited from *gaxul	also the turn one stands on the floor
+1113	vuzh	noun	mercy	inherited from *vuẓ	
+1114	ogub	noun	justice	inherited from *okob	
+1115	sawa	noun	freedom	loan from 8.1 (sáwa), old	
+1116	femur	noun	courage	inherited from *femor	
+1117	lofrit	noun	patience	compound: cool + wait	
+1119	unu	noun	pride	loan from 8.1 (uŋ, older *uŋu), old	not always a fault
+1121	gënun	noun	wisdom	derived: know + -un	
+1122	voris	noun	luck	inherited from *vëris	reversed: siruv "curse"
+1123	toblif	noun	fate	compound: hand + dark	"the hidden hand", from counting under a cloak
+1124	bil	noun	guilt	inherited from *bil	false mirror: read backwards it is lib- "dig"
+1125	bawu	noun	debt of thanks	inherited from *bavu	
+1126	nugruwan	noun	insult	compound: backwards + guest, worn down	talking backwards in front of a guest is the model of all insults
+1127	anuzh	noun	revenge	inherited from *anuẓ	
+1128	diyar	noun	truth	inherited from *dixar	
+1129	lofun	noun	peace of mind	derived: cool + -un	
+1130	fengaz	noun	abundance	compound: full + herd, worn down	reversed in part: nefgaz "poor"
+1131	lurib	noun	beauty	inherited from *lureb	
+1132	zib	noun	order	inherited from *zib	
+1133	ziwin	noun	danger	drift: once "heat"	heat > danger
+1134	nugël	noun	secret	same word as silence	
+1135	lofun	noun	the virtue this people prizes most	same word as peace of mind	coolness: not to burn, not to hurry, not to be a weight on others
+1136	azhur	noun	power, god	inherited from *azhur	any people's god; one's own mountain is Vosar and is never called this
+1137	bozh	noun	small local spirit	drift: once "grandchild"	grandchild > small spirit of a pool or vent
+1138	neyid	noun	demon, hostile power	inherited from *nexed	old; the people fear few. Said of a mountain that is not theirs
+1139	nazhi	noun	remnant, ghost	loan from Hunkhē *hnagi, before the branches parted	
+1140	nabuk	noun	soul or self	same word as name	name = soul; it can be turned round
+1141	kazub	noun	breath-soul, if separate	inherited from *kazob	
+1142	këgus	noun	the remembered dead	inherited from *këkos	they serve in the mountain's household
+1143	vizh	noun	the forgotten dead	inherited from *viẓ	those whose mountain is dead
+1144	luda	noun	mana, as common people name it	loan from 17.1 (luta), old	the warmth that is not heat
+1145	dash	noun	mana well	inherited from *daṣ	a hot place feels the same to most people, and the two are often confused
+1146	folbis	noun	dense, strong ground	compound: hot + ground	also "to be trusted": the ground on which an oath holds
+1147	nefpis	noun	thin, bad ground	compound: empty + ground	also "false, uneasy"; a body is tired and hungry there
+1148	kawuzh	noun	the uneasy feeling of a strong place	inherited from *kavuẓ	the hum in the soles of the feet
+1149	nagal	quality	haunted	derived: ghost + -al	
+1150	awur	noun	sign, omen	inherited from *axur	
+1151	nefsit	noun	magic	compound: empty + take	"taking out of nothing"; moving heat is not counted as magic
+1152	sherim	noun	magician	inherited from *kerem	
+1153	folsit	noun	witch or harmful magician	compound: heat + take	one who takes warmth from sleepers
+1154	komur	noun	diviner	inherited from *këmor	
+1155	lidi	noun	medium for the dead	loan from 8.1 (lidé), old	the Hirkhē have none: their dead are at home
+1156	urës	noun	sensitive person	inherited from *hurës	many are; the word is praise in a smith
+1157	bazum	noun	familiar beast	inherited from *bazum	
+1158	gësul	noun	enchanted thing	inherited from *gësol	also a well-made tool
+1159	rorif	noun	ward	inherited from *roref	
+1160	siruv	noun	curse	inherited from *sirëv (the family article)	reversed: voris "luck"
+1161	tobluf	noun	blessing	compound: hand + cool	the common blessing: a cool hand on a hot forehead. One vowel away from toblif "fate"
+1162	faluz	noun	prophecy	inherited from *faluz	
+1163	bob	noun	sleeping god	inherited from *bob	a mountain that has been quiet for an age
+1164	kol	noun	a power that has two faces	inherited from *kol	learned; every hot place has at least two
+1165	rowas	noun	land spoiled by magic	inherited from *roxas	
+1166	zhomnuk	noun	a gate or passing between far places	compound: open + far	
+1167	liftir-	verb	read the unseen	compound: dark + see	
+1168	neflak-	verb	press a shape on things, conjure	compound: empty + beat, forge	"forge without metal"
+1169	shishat-	verb	keep from fading, sustain	inherited from *kisat-	
+1170	fushtush-	verb	wear away, blight	compound: dust + become	
+1171	izhum-	verb	bind two things	inherited from *ëẓom-	
+1172	sob-	verb	send across distance	inherited from *sëb-	
+1173	tisav-	verb	feed a power	compound: give + eat	also "remember"
+1174	nefav-	verb	starve a power	compound: empty + eat	also "leave unremembered"
+1175	shin-	verb	banish	inherited from *ṣin-	
+1176	fos-	verb	summon	inherited from *fës-	foreign practice: one does not call Grandmother, one goes to her
+1177	bimab-	verb	raise the dead	inherited from *bimab-	
+1178	duzh-	verb	true-killing (leaving nothing to linger)	drift: once "put out (a fire)"	put out a fire > kill for good; a grave word
+1179	deri-	verb	overreach and be spent	loan from 8.1 (deré), old	
+1180	shirlish-	verb	lift a curse	compound: curse + untie, worn down	
+1181	tër-	verb	preserve food by craft	inherited from *tër-	
+1182	ubisrod	noun	the substrate	compound: ground + down, late	learned
+1183	ludafil	noun	mana (learned word)	compound: luda + clear, late	learned
+1184	ëdun	noun	pattern	same word as cloth	weave > pattern; learned in this sense
+1185	fushtushun	noun	dissolution	derived: wear away + -un, late	learned
+1186	dazhun	noun	persistence	derived: stay + -un, late	learned
+1187	izhmun	noun	coupling	derived: bind + -un, late	learned
+1188	ludahosu	noun	thaumaturge	compound: luda + smith, late	learned
+1189	dovluda	noun	mana store, battery wood	compound: wood + luda, late	
+1190	gësulhosu	noun	artificer	compound: enchanted thing + smith, late	
+1191	ludagëzam	noun	mana engine	compound: luda + cow, late	
+1192	ludagëlun	noun	flow of mana through the land	compound: luda + river, late	learned
+1193	zhilanabuk	noun	academy degree	compound: school + name, late	
+1194	hënrav	noun	the Gnosiclysm	compound: big + go cold, late	"the great cooling"; in old songs shezh kurash "the red night"
+1195	folan	noun	human	derived: hot + -an (plural)	"the hot ones": a human hand feels fevered. Not rude, but not polite; polite is tilvan "field people"
+1196	lofan	noun	this people's name for itself	derived: cool + -an (plural)	"the cool ones, the well ones"; one person is lof dirun
+1197	lëgun lofnis	noun	its name for its own speech	phrase: speech + cool ones in the genitive	lëgun alone when no other speech is meant
+1198	shiran	noun	each neighbouring people (own row each)	derived: track + -an, in the proto-language	the Hunkhē, "the trackers"
+1200	vendirun	noun	the hidden peoples among us	compound: mask + person, late	
+1201	hanubat	noun	a child of two peoples	compound: two + child	
+1202	dirnuk	noun	foreigner	compound: person + far, worn down	
+1203	hanzhilir	noun	trader's go-between	same word as interpreter	
+1204	teshhushu	noun	the elder makers or lost civilisation	compound: long ago + smith	
+1205	teshobin	noun	ruins of the lost civilisation	compound: long ago + ruin, late	
+1206	dawur	noun	the nearest great ocean	same word as open sea	
+1207	ubis	noun	the continent, the known world	same word as earth, ground	earth > country > the known world
+1208	sharukurash	noun	the world	compound: day + night	"day-night": the world has two faces, and every word a reverse
+1209	zhilalëgun	noun	the academy language (Retachiw)	compound: school + speech, late	
+1210	tisful-	verb	worship, serve	compound: give + heat	
+1211	nowi-	verb	pray or address	loan from 17.1 (coined in its sounds: *hnovi), old	to speak to one's mountain as to a relative
+1212	dagun	noun	offering	derived: cut + -un	part of every piece made: a nail's head, a blade's tang, the first block of salt
+1213	sonun	noun	sacrifice	derived: slaughter + -un	
+1214	wolun	noun	vow	derived: promise + -un	
+1215	nefun	noun	go without food for a rite	derived: starve + -un	
+1216	sholvi	noun	pilgrimage	loan from 20.1 (coined in its sounds: *čolve), old	
+1217	shartish	noun	holy day	compound: day + give, worn down	
+1218	iyif	noun	rite	same word as custom	
+1219	kodil	noun	hymn or chant	same word as song	
+1220	amuv	noun	incense	same word as smoke	
+1221	zhimun	noun	altar or place of offering	same word as floor	floor > place of offering
+1222	fish	noun	image of a power	drift: once "picture"	picture > image of a power
+1223	vosarlëg	noun	priest or keeper of rites	home word: "who speaks with Grandmother"	differs from the common word lëgul
+1224	vowul	noun	teacher or preacher	same word as teacher	
+1225	yusat	noun	monk, renouncer	loan from 17.1 (coined in its sounds: *ŋusat), old	other faiths have them
+1226	rasuv	noun	follower of the faith	same word as grandchild	a grandchild of the mountain
+1227	nefusar	noun	stranger to the faith	compound: empty, without + grandparent	"one without a mountain"
+1228	owizhrashuv	noun	convert	compound: stranger + grandchild	a human smith laid on the floor as a grown man
+1229	neftuzu	noun	heretic	compound: without + hearth	"hearthless": one who says a hot place is only a place
+1230	kawa	noun	purity	loan from 17.1 (kaa "clean"), old	reversed: awak "impurity"
+1231	awak	noun	impurity	derived: reversed by ear from kawa "purity"	reversed: kawa "purity"; a loan turned round
+1232	lifsit	noun	sin, fault before the powers	compound: dark + take	taking warmth unasked, the root of every wrong
+1233	hatis	noun	atonement	compound: return + give, worn down	
+1235	hatisal	noun	saint or honoured dead	derived: give back + -al	"the given back"
+1236	zhimful	noun	miracle	compound: floor + hot, worn down	a floor warm at dawn when nobody stood on it
+1237	fubun	noun	the first beginning	derived: go out + -un	the walking out of the vent
+1238	rawun	noun	the end of things	derived: go cold + -un	
+1239	vosrul	noun	fate after death	derived: "grandparent" in the dative case	"to Grandmother", gone home
+1240	vosar	noun	holy hill	same word as grandparent	one's own mountain
+1241	sol	noun	holy water or spring	same word as hot spring	
+1242	tobis	noun	swear by a power	same word as oath	
+1243	hosit	noun	taboo	compound: not + take	
+1244	laduk	noun	amulet	same word as bead	
+1245	tistëgur	noun	religion, way	compound: give + road	
+1246	rasfan	noun	its self-name	derived: grandchild + -an (plural)	"the Grandchildren"; *Hiroruhol*
+1247	shushtishan	noun	what outsiders call it	compound: fire + give + -an (plural)	"fire-feeders", mocking, from humans' talk; *Gorharlakhu*
+1248	vosar	noun	the god, power or first principle	same word as grandparent	"Grandmother": the clan's own hot place, a volcano, a spring or a salt pan; *Hiroru*
+1249	nubdan	noun	second and third figures	derived: child + -an (plural)	her children: each vent, pool and lesser spring; *Sari Selyë*
+1250	fubun	noun	the founder or first act	same word as the first beginning	the walking out of the vent, still glowing; *Hurtsu Biks*
+1251	kurashtish	noun	the central rite	compound: night + give	standing all night on the cold floor to give her the day's heat; *Muktsips*
+1252	ondur	noun	the daily act	compound: look + up	the morning look at her; *Kapin*
+1253	zhelrishur	noun	the weekly or monthly rite	compound: noon + stand	standing barefoot at noon on a hot day; *Imëlkapri Hīms*
+1254	vosarmuz	noun	the great feast	compound: grandparent + wake	her waking, a different season for each household; *Gurarimëlka*
+1255	lëgul	noun	the officiant	same word as priest or keeper of rites	speaks for the clan to her and for her to the clan; *hirorukhornu*
+1256	lëglan	noun	the assembly	derived: speaker + -an (plural)	the council of speakers of one great household; *Khornwëri Yōm*
+1257	tishimun	noun	the building	same word as shrine	the giving-floor; *tsipsdō*
+1259	toskudil	noun	the text or teaching	compound: hearth + song, worn down	the refuge song, each clan's oldest; *hirdōwatsi*
+1260	lofun	noun	the chief virtue	same word as peace of mind	
+1261	lifsit	noun	the chief fault	same word as sin, fault before the powers	
+1262	vosrul	noun	the state after death	same word as fate after death	*Hiroruwë twōl*, gone to Grandmother
+1263	nefusar	noun	the word for an outsider	same word as stranger to the faith	
+1264	Gurdiris kadi es?	phrase	the greeting of the faithful	phrase: who-GEN NPST-you be	"Whose are you?"; the answer is a mountain's name; *Piri lāk?*
+1265	Ziris tob folbisih	phrase	the oath formula	phrase: I-GEN hand warm.ground-LOC	"my hand on warm ground"; *hirdōyims*
+1266	Lakut	name	the name of its great holy place	derived: lakut "anvil"	the Anvil, greatest of the forge mountains; *Qasuntal*. In the pilgrim towns the holy place is Vosfil, the great pan, *Pasoru*
+1267	azhurkut	noun	a term used wrongly by outsiders	compound: god + stone, mountain	humans say "mountain-god" of what is a relative
+1268	kurashit	noun	10-20 more terms from its article	compound: night + take	the night's taking: "Sit vani?" (may I take?) "Sit vadi." (take); *Mukdovar*
+1269	ufan	noun	its self-name (second faith)	derived: wind + -an (plural)	"the Winds", the faith of the Hunkhē; *Hūlëri Lakhu*
+1270	nefshir	noun	its god or principle	compound: without + scent	the wind that smells of nothing; *Nētnemar*
+1271	foklëgul	noun	its officiant	compound: nose + speaker	wind-reader; *nētreta*
+1272	uflun	noun	its place	compound: wind + tree	the wind-pole on the highest ground; *hūlala*
+1273	ruvgur	noun	its feast	compound: rain + first	the first day of the rains, which both peoples keep; *Garpārnuri Imël*
+1274	fogan	noun	its mocking name among others	derived: nose + -an (plural)	"the Noses", mocking
+1275	fazduz	noun	the local household rite	compound: cold + sit, worn down	the cold seat, an arm's length from everyone; *yaksips*
+1276	bozh	noun	the local power of the place	same word as small local spirit	
+1277	gëzmamuv	noun	the local rite for crops, herds or catch	compound: cow + smoke	the herd driven through smoke at the first rain
+1278	folgën	noun	the sense humans lack	compound: heat + know	the sense of heat moving out of or into the body
+1279	folfub	noun	words of that sense (5-10)	compound: heat + go out	heat running out through the feet; the pleasant feeling of it
+1281	tavgum	noun	care of that part	compound: skin + wash, worn down	care of the skin before a cold night: water, then butterfat
+1282	foldazh	noun	its sickness	compound: heat + stay	heat that will not leave the body: the fear of every healer
+1283	tetsidul	noun	insult that uses it	compound: infant + take + -ul	insult: one who takes warmth from a child
+1284	folan	noun	how the species names humans	same word as human	
+1285	tozih	noun	home form (deck, burrow, lagoon, nest)	derived: hearth + the place ending	home: wherever one's own warm ground is
+1286	ted	noun	the young at each stage	same word as infant	an infant not yet laid on the ground has no clan; after it nubat; after the first night alone gursur
+1287	zun	noun	the group (herd, clutch, line)	same word as clan, lineage	
+1288	shushfil	noun	what humans call a colour or smell, split finer	compound: fire + light	heat-colours, the smith's scale; see the seven words among the extras
+x1	sheshtub	noun	owner's brand or ear-cut	home word: "hand brand": the common word fell together with shezh "red"	differs from the common word chezh
+x10	shezhil	noun	mother's brother	inherited from *kezel	meaning = mother's brother
+x100	vusar	noun	playful "granny", said to a bossy small girl. Reversed by ear	derived: reversed by ear from rasuv "grandchild"	meaning = playful "granny", said to a bossy small girl. Reversed by ear; the inherited partner is vosar
+x101	adul	noun	the tired hunger one feels on thin ground	derived: reversed by ear from luda "mana, as common people name it"	meaning = the tired hunger one feels on thin ground
+x102	duwu	noun	an empty store	derived: reversed by ear from ovud "granary"	meaning = an empty store; a boaster
+x103	abmiz	noun	bad coin	derived: reversed by ear from zemba "money, coin"	meaning = bad coin
+x104	alizh	noun	someone without schooling	derived: reversed by ear from jila "school"	meaning = someone without schooling; a truant
+x11	shazhul	noun	raider	inherited from *ṣaẓul	meaning = raider
+x12	lëgur	noun	vulture	inherited from *lëkor	meaning = vulture
+x13	goluv	noun	cattle pen	inherited from *golëv	meaning = cattle pen
+x14	dalis	noun	butterfat	inherited from *dalis	meaning = butterfat
+x15	hiris	noun	suspicious stranger	loan from Hunkhē *ĥires, before the branches parted	meaning = suspicious stranger
+x16	shom-	verb	drive cattle	inherited from *ṣom-	meaning = drive cattle
+x17	tazur-	verb	duel with words	inherited from *tazur-	meaning = duel with words
+x18	tazrun	noun	word duel at a waterhole	derived: duel + -un	meaning = word duel at a waterhole
+x19	filit	noun	bush, wild land	derived: reversed by ear from tilif "field"	meaning = bush, wild land; reversed: tilif "field"
+x2	hezh	noun	waterhole	inherited from *xezh	meaning = waterhole
+x20	hadupshid	number	eleven	compound: two hands + three	meaning = eleven
+x21	shidub	number	twelve	compound: three + hand, worn down	meaning = twelve
+x22	shidub vel	number	thirteen	compound: three hands + one	meaning = thirteen
+x23	shidub han	number	fourteen	compound: three hands + two	meaning = fourteen
+x24	shidub shid	number	fifteen	compound: three hands + three	meaning = fifteen
+x25	rozh	number	sixteen, a hand of hands	inherited from *rozh	meaning = sixteen, a hand of hands
+x26	han rozh	number	thirty-two	compound: two + sixteen	meaning = thirty-two
+x27	shid rozh	number	forty-eight	compound: three + sixteen	meaning = forty-eight
+x28	gazul	number	sixty-four	inherited from *gazul	meaning = sixty-four; a full herd
+x29	rozh rozh	number	two hundred and fifty-six	compound: sixteen + sixteen	meaning = two hundred and fifty-six
+x3	lëgun	noun	speech, language	inherited from *lëgun	meaning = speech, language; reversed: nugël "silence"
+x30	kotshuzh	noun	bronze, metal that holds its shine	compound: stone, metal + salt	meaning = bronze, metal that holds its shine
+x31	kotruzh	noun	molten metal	compound: metal + milk	meaning = molten metal
+x32	lakut	noun	anvil	compound: forge + stone	meaning = anvil
+x33	topkut	noun	tongs	compound: hand + metal	meaning = tongs
+x34	kotfudin	noun	slag	compound: metal + ash	meaning = slag
+x35	kotfush	noun	rust	compound: metal + dust	meaning = rust; the red god of the round-faith
+x36	lakruv	noun	sparks from the hammer	compound: forge + rain	meaning = sparks from the hammer
+x37	dovban	noun	charcoal	compound: wood + burn	meaning = charcoal
+x38	kothiv	noun	quenching trough	compound: metal + water	meaning = quenching trough
+x39	kotnup-	verb	quench	compound: metal + drink	meaning = quench
+x4	nugël	noun	silence	inherited from *nugël	meaning = silence; reversed: lëgun "speech"; the secret register; a secret
+x40	kotsum	noun	slow cooling in the ash, annealing	compound: metal + sleep	meaning = slow cooling in the ash, annealing
+x41	kodum	noun	ore	compound: metal + heart	meaning = ore; the good part of a stone
+x42	zavgad	noun	tang of a blade	compound: knife + foot, worn down	meaning = tang of a blade
+x43	hefkut	noun	mould for casting	compound: water + stone	meaning = mould for casting
+x44	lifshizh	noun	heat-colour 1: the first red, seen only in shadow	compound: dark + red	meaning = heat-colour 1: the first red, seen only in shadow
+x45	zhurshizh	noun	heat-colour 2: blood red	compound: blood + red	meaning = heat-colour 2: blood red
+x46	fishizh	noun	heat-colour 3: berry red, for bending	compound: berry + red	meaning = heat-colour 3: berry red, for bending
+x47	gufshizh	noun	heat-colour 4: ember orange, for beating out	compound: ember + red	meaning = heat-colour 4: ember orange, for beating out
+x48	dalshizh	noun	heat-colour 5: butter yellow, for joining bronze	compound: butterfat + red	meaning = heat-colour 5: butter yellow, for joining bronze
+x49	vowarfil	noun	heat-colour 6: noon white, for welding iron	compound: sun + light	meaning = heat-colour 6: noon white, for welding iron
+x5	gël-	verb	be silent	inherited from *gël-	meaning = be silent; reversed: lëg- "say"
+x50	hefil	noun	heat-colour 7: past white, when the metal runs and is lost	compound: water + light	meaning = heat-colour 7: past white, when the metal runs and is lost
+x51	dashful	noun	the warm place left where someone has lain	compound: stay + hot	meaning = the warm place left where someone has lain
+x52	sitriwuf	noun	the ring of cold round a sleeper on a cold night	compound: take + around	meaning = the ring of cold round a sleeper on a cold night
+x53	nobis	noun	ground that drinks heat	compound: drink + ground	meaning = ground that drinks heat; a good place to work at noon
+x54	kotmuzh	noun	ground that gives heat back	compound: stone + shut	meaning = ground that gives heat back; a bad place at noon
+x55	folsuk-	verb	cool someone by sitting close	compound: heat + carry	meaning = cool someone by sitting close
+x56	tavlamub	noun	frost-scar on the shoulders, the mark of a hired giver	compound: skin + scar, worn down	meaning = frost-scar on the shoulders, the mark of a hired giver
+x57	topfil	noun	frost-hand: a poor person who stands the night-giving for a rich one	compound: hand + white	meaning = frost-hand: a poor person who stands the night-giving for a rich one; *Yakpakhë*
+x58	rawusar	noun	casting off: the mountain has gone cold toward a person	compound: go cold + grandparent	meaning = casting off: the mountain has gone cold toward a person; *Yaknims*
+x59	vosrav	noun	a mountain that has died	compound: grandparent + go cold	meaning = a mountain that has died; *Yakgor*
+x60	nezhvun	noun	peace feast between two mountains' clans	compound: peace + food, worn down	meaning = peace feast between two mountains' clans; *Dūri Ips*
+x61	vopkudil	noun	quarrel song, the record of eruptions	compound: quarrel + song	meaning = quarrel song, the record of eruptions; *Koswatsika*
+x62	vosargurë	noun	the clan's feast on food cooked by the mountain	compound: grandparent + meal	meaning = the clan's feast on food cooked by the mountain; *Sari Yōm*
+x63	sholbuzh	noun	the warm mud where the sick are laid	compound: hot spring + mud	meaning = the warm mud where the sick are laid; *hirkutë*
+x64	tishimul	noun	floor-keeper	derived: giving-floor + -ul	meaning = floor-keeper; *tsipsdōsopnu*
+x65	vosfil	noun	the great salt pan, the White One	compound: grandparent + white	meaning = the great salt pan, the White One; *Pasoru*
+x66	Vosar Zumal	name	the Sleeper, the best-loved mountain	phrase: grandparent + sleep + -al	meaning = the Sleeper, the best-loved mountain; *Lomoru*
+x67	Han Tonban	name	"the two sisters", two mountains in feud	phrase: two + younger sibling + plural	meaning = "the two sisters", two mountains in feud; *Rō Ēkwë*
+x68	rufsugul	noun	the wet wind that opens the rains	compound: rain + carrier	meaning = the wet wind that opens the rains; *Garpārnu*
+x69	ufpah	noun	the easterly of the dry season	compound: wind + dry	meaning = the easterly of the dry season; *Dokhhūl*
+x7	tabun	noun	parent	inherited from *tabun	meaning = parent; reversed: nubat "child"
+x70	shirhanal	noun	the second nose that must agree before a thing is known	compound: smell + second	meaning = the second nose that must agree before a thing is known; *Nēt Rō*
+x71	dirtisan	noun	"those given to see", the people of the book of signs	compound: see + give + -an (plural)	meaning = "those given to see", the people of the book of signs; *Rettsirarë*
+x72	shezhan	noun	the twenty-nine signs that are its gods	derived: letter + -an (plural)	meaning = the twenty-nine signs that are its gods; *jitstsika*
+x73	zhila nefseptub	noun	bench-house, its school and temple	phrase: school + without + price	meaning = bench-house, its school and temple; *sipssota*
+x74	debutkal	noun	the night of the lost goat	compound: goat + find	meaning = the night of the lost goat; *Retarri Muk*
+x75	vowul shezhan	noun	teacher of the signs	phrase: teacher + signs	meaning = teacher of the signs; *yuna*
+x76	nesfil nef	noun	the page with nothing on it	phrase: white leaf + empty	meaning = the page with nothing on it; *Nemar Jits*
+x77	fogdan	noun	"the round ones", the faith of what goes round	derived: round + -an (plural)	meaning = "the round ones", the faith of what goes round; *Tsutlakhu*, among its own people *Kol*
+x79	avlan	noun	"the Eaters", the gods of the round-faith	derived: eat + -ul + -an (plural)	meaning = "the Eaters", the gods of the round-faith; *Epnwë*
+x8	hiwan	noun	cross-cousin	inherited from *xivan	meaning = cross-cousin; one teases them and may marry them
+x81	owudzhum	noun	the feast when every store is emptied	compound: granary + open	meaning = the feast when every store is emptied; *Pumiwahar*
+x82	rifpush	noun	the garden where the round-faith lays its dead	compound: garden + grave	meaning = the garden where the round-faith lays its dead; *hōsral*
+x83	hari	noun	the smell of the first grass after rain	loan from 17.2 (hari), old	meaning = the smell of the first grass after rain
+x84	tuzi	noun	the smell of an abandoned camp	loan from 17.2 (tuzi), old	meaning = the smell of an abandoned camp
+x85	tilfan	noun	"field people": the polite word for human farmers	derived: field + -an (plural)	meaning = "field people": the polite word for human farmers
+x86	tak-	verb	unfold, spread out	derived: reversal of kat- "fold"	meaning = unfold, spread out; reversed: kat- "fold"
+x87	rav-	verb	go cold, be left to cool	derived: reversal of var- "light a fire"	meaning = go cold, be left to cool; reversed: var- "light (a fire)"
+x88	zavzun	noun	a word said backwards	derived: turn + -un	meaning = a word said backwards; the turning of a word
+x89	hevdur	noun	water-lift, a pole with a skin bucket	compound: water + up	meaning = water-lift, a pole with a skin bucket
+x9	shoru	noun	father's sister	inherited from *ṣoru	meaning = father's sister
+x91	shizhul	noun	keeper, miser: the round-faith's word for a sinner	derived: hold + -ul	meaning = keeper, miser: the round-faith's word for a sinner; *tsapnu*
+x92	toptuban	noun	"the four-handed", the Yappakhkhē, whose sign language the caravans use	derived: hand + hand + -an (plural)	meaning = "the four-handed", the Yappakhkhē, whose sign language the caravans use
+x93	shezhul	noun	the brander, who marks beasts and bronze	derived: brand + -ul	meaning = the brander, who marks beasts and bronze
+x94	lakudil	noun	hammer song, sung to keep two smiths in time	compound: beat + song	meaning = hammer song, sung to keep two smiths in time
+x95	foldiv	noun	the shimmer over hot ground	compound: heat + flee	meaning = the shimmer over hot ground
+x96	sholish	noun	a pool that smokes at dawn	derived: hot spring + small	meaning = a pool that smokes at dawn
+x97	uflag	noun	hour with no wind, when Hunkhē neighbours stay at home	compound: wind + lose	meaning = hour with no wind, when Hunkhē neighbours stay at home
+x98	dulum	noun	yellow crust round a vent	unknown, perhaps from an older people of the vents	meaning = yellow crust round a vent
+x300	kabhusu			home word: head smith, a member of the council	only here
+x301	lashtish			home word: noun: gift thrown into the vent	only here
+x320	zhimtuzhi			home word: the empty years: "floor" + "smell of an abandoned camp"	only here
+x321	gëlzhim			home word: quarantine: "silent floor"	only here
+x322	gëlzhimih			home word: quarantine yard at a gate: "at the silent floor"	only here
+x323	fokshum			home word: gate-nose, the Hunkhē physician who smells each traveller	only here
+x324	foktis			home word: a gate-nose's finding; it binds everyone	only here
+x325	roshar			home word: sixteen days, the length of a quarantine	only here
+x326	gomhiv			home word: washing at the gate, with ash and water	only here
+x327	lofshum			home word: "cool, pass": the cry when a traveller is let in	only here
+x328	folmuzh			home word: "hot, shut": the cry when one is kept out	only here

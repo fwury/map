@@ -1,0 +1,11 @@
+# 16.1.1, standard of State 113: the northern end of the chain
+# v between vowels has opened to w, as in 142 and 177
+(?<=[ieëaou])v(?=[ieëaou]) => w
+# ch and j have lost their stop, as in 142
+ch -> sh
+j -> zh
+(sh)\1 => \1
+(zh)\1 => \1
+# ë outside the first syllable has opened to a: only here
+(#[^ieëaou]*[ieëaou].*)ë => \1a
+(#[^ieëaou]*[ieëaou].*)ë => \1a

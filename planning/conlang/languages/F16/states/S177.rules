@@ -1,0 +1,8 @@
+# 16.1.1, standard of State 177: the canal country
+# v between vowels has opened to w, as in 142 and 113
+(?<=[ieëaou])v(?=[ieëaou]) => w
+# h is lost at both edges of a word: hab, bah > ab, ba. It is a mirror law, so the pair stays a pair
+(?<=#)h(?=[ieëaou]) => 0X
+0X -> 0
+(?<=[ieëaou])h(?=[#-]) => 0X
+0X -> 0

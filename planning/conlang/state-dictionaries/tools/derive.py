@@ -106,6 +106,6 @@ def main(code):
                 elif w!=r[1]: ch+=1
                 o.write('\t'.join([r[0],w,r[2],r[3],hit[1] if hit else r[5],'differs from the common word '+r[1] if hit else r[7]])+'\n')
             for i,(w,nt) in st[s].items():
-                if not any(i in r[0].split('+') for r in base): o.write(f'{i}\t{w}\t\t{M[i][1] if i in M else ""}\t{nt}\tonly here\n')
+                if not any(i in r[0].split('+') for r in base): o.write(f'{i}\t{w}\t\t{M[i][1] if i in M else (re.match(r"meaning = ([^;]+)",nt) or [0,""])[1]}\t{nt}\tonly here\n')
         print(f'  state {s}: {df} different words, {ch} words with another sound ({100*(ch)/len(base):.0f} %)')
 if __name__=='__main__': [main(c) for c in sys.argv[1:]]

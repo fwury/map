@@ -1,10 +1,10 @@
 id	meaning	proto	source
 0001	I	ni	attested: I
-0002	you (one)	toxu	bank
+0002	you (one)	ki	attested: fixed by a finished language
 0003	he, she, it	sa	attested: he, she; that one
 0004	we (with you)	irsür	bank
 0005	we (without you)	mo	attested: we
-0006	you (many)	ki	attested: you
+0006	you (many)	xi	attested: fixed by a finished language
 0007	they	ła	attested: they
 0008	this	sosku	bank
 0009	that	anta	bank
@@ -14,7 +14,7 @@ id	meaning	proto	source
 0013	when	toru	bank
 0014	how	xama	bank
 0015	why	kim	bank
-0016	not	ümi	bank
+0016	not	pA-	attested: fixed by a finished language
 0017	no	nału	bank
 0018	yes	müxi	bank
 0019	and	łüleŋ	bank
@@ -45,7 +45,7 @@ id	meaning	proto	source
 0045	four	qaw	attested: four
 0046	five	fis	attested: five
 0047	six	łaŋ	attested: six
-0048	seven	örül	bank
+0048	seven	pöxü	attested: fixed by a finished language
 0049	eight	xatsa	attested: eight
 0050	nine	mili	attested: nine
 0051	ten	taqu	attested: ten
@@ -55,7 +55,7 @@ id	meaning	proto	source
 0057	last	mupu	attested: last
 0058	many	xoj	bank
 0059	few	siči	bank
-0060	enough	pünem	bank
+0060	enough	lomut	attested: fixed by a finished language
 0061	count	čik	bank
 0062	measure	xusu	bank
 0064	a pace or arm's length (a unit)	toptaq	bank
@@ -76,7 +76,7 @@ id	meaning	proto	source
 0079	enemy	tolu	bank
 0080	stranger	öpür	attested: stranger, outsider, foreigner
 0081	guest	kerüm	attested: guest
-0082	neighbour	konu	bank
+0082	neighbour	pamsu-łu	attested: fixed by a finished language
 0083	crowd	qulaw	bank
 0084	mother	ömi	attested: mother
 0085	father	papu	attested: father
@@ -209,11 +209,11 @@ id	meaning	proto	source
 0212	stay	üpüm	bank
 0213	meet	püte	attested: meet, join
 0214	pass by	tsıkal	bank
-0215	cross over	tsumu	bank
+0215	cross over	kesi	attested: fixed by a finished language
 0216	hold	par	bank
 0217	take	qom	attested: take
 0218	give	tułu	attested: give
-0219	put	xarka	bank
+0219	put	tökü	attested: fixed by a finished language
 0220	carry	püše	bank
 0221	throw	kotu	bank
 0222	pull	lülpi	bank
@@ -223,7 +223,7 @@ id	meaning	proto	source
 0226	cut	sıqı	bank
 0227	split	pala	attested: split, divide
 0228	break	qusaŋ	bank
-0229	hit	kiłü	bank
+0229	hit	tüksü	attested: fixed by a finished language
 0230	rub	nülüł	bank
 0231	scratch	müšew	bank
 0232	wash	ıłtı	attested: wash
@@ -353,7 +353,7 @@ id	meaning	proto	source
 0357	age, era	nüŋü	bank
 0358	big	tsoxa	attested: great, big
 0359	small	nüse	attested: small
-0360	long	poha	bank
+0360	long	xolaw	attested: fixed by a finished language
 0361	short	tsaru	bank
 0362	tall	tuka	bank
 0363	wide	paltı	attested: wide, broad
@@ -378,7 +378,7 @@ id	meaning	proto	source
 0382	cold to the touch	fömür	bank
 0383	warm	püšü	attested: warm
 0384	cool	wutu	bank
-0385	new	łalqa	bank
+0385	new	pewi	attested: fixed by a finished language
 0386	old (of things)	łıŋur	bank
 0387	young	qoxo	bank
 0388	good	üjü	attested: good
@@ -450,8 +450,8 @@ id	meaning	proto	source
 0454	top, summit	möŋ	bank
 0455	between	opa	bank
 0456	around	körtsü	bank
-0457	sunrise side (east)	naru	bank
-0458	sunset side (west)	xölpi	bank
+0457	sunrise side (east)	tsanu	attested: fixed by a finished language
+0458	sunset side (west)	pöre	attested: fixed by a finished language
 0459	north	xüpel	attested: north
 0460	south	taqaŋ	attested: south
 0461	upstream	quntu	attested: upstream; above
@@ -718,7 +718,7 @@ id	meaning	proto	source
 0752	hare	tumas	bank
 0753	deer	sotsa	attested: deer
 0754	wild pig	ösüj	bank
-0755	wolf or wild dog	xeltiq	bank
+0755	wolf or wild dog	tüji	attested: fixed by a finished language
 0756	bear	mułor	attested: bear
 0758	fox	tsiłek	attested: fox
 0759	monkey	jartsu	bank
@@ -741,7 +741,7 @@ id	meaning	proto	source
 0779	sheep	łoxo	attested: sheep
 0780	goat	tsöpe	attested: goat
 0781	pig	tsoŋqa	attested: pig
-0782	fowl	fül	bank
+0782	fowl	tüküm	attested: fixed by a finished language
 0783	horse	mıla	attested: horse
 0786	milk	mesü	attested: milk
 0787	wool	nölü	attested: wool, fleece
@@ -763,13 +763,13 @@ id	meaning	proto	source
 0807	oil	mołqa	bank
 0808	oil tree	sapa	attested: oil-fruit, its oil
 0809	flour	mıtsı	attested: flour
-0810	bread or the staple dish	üłqi	bank
+0810	bread or the staple dish	pöŋür	attested: fixed by a finished language
 0811	porridge	süstüŋ	bank
 0812	soup	łörü	bank
 0813	meat	hotu	bank
 0814	salt	kitsem	attested: salt
 0815	honey	ümil	attested: honey
-0816	cheese or curd	üłüm	bank
+0816	cheese or curd	qımal	attested: fixed by a finished language
 0817	beer	ürtsit	bank
 0825	food	süjel	bank
 0826	meal	küqi	bank
@@ -823,7 +823,7 @@ id	meaning	proto	source
 0882	table	sopal	attested: table, eating-board
 0884	blanket	tüwüs	bank
 0885	cradle	qisej	bank
-0886	toy	tuxı	bank
+0886	toy	tsunuq	attested: fixed by a finished language
 0887	cloth	łatsun	bank
 0888	garment	ełim	bank
 0889	shirt or upper wrap	fojo	bank
@@ -889,11 +889,11 @@ id	meaning	proto	source
 0961	tar	pülpüx	bank
 0962	hull	nüqü	bank
 0963	row	tsurqat	bank
-0964	float along	łak	bank
+0964	float along	łoŋu	attested: fixed by a finished language
 0965	sink	tümsü	bank
 0966	wreck	łöptü	bank
 0967	pilot	örtsi	bank
-0968	ruler	saxım	attested: chief
+0968	ruler	tümel	attested: fixed by a finished language
 0970	queen or ruler's spouse	nıł	bank
 0971	heir	xöje	attested: heir
 0972	lord	orča	bank
@@ -910,16 +910,16 @@ id	meaning	proto	source
 0984	oath	nerqün	bank
 0985	crime	xukok	bank
 0986	theft	kukar	bank
-0987	murder	kıla	bank
+0987	murder	xatul-kömöl	attested: fixed by a finished language
 0988	punishment	čüxem	bank
 0989	fine	ürüp	bank
 0991	free person	puxtu	bank
-0992	bound servant, slave	futsu	bank
+0992	bound servant, slave	xopaq	attested: fixed by a finished language
 0993	citizen, member	nıła	bank
 0994	realm	tsulqa	attested: realm, country
 0997	envoy	pitsi	bank
 0998	treaty	xursa	bank
-0999	crown or badge of rule	momam	bank
+0999	crown or badge of rule	ülük	attested: fixed by a finished language
 1000	seal (stamp)	xılaq	attested: seal, mark of authority
 1001	flag, standard	łölüw	bank
 1003	inherit	molo	bank
@@ -962,10 +962,10 @@ id	meaning	proto	source
 1056	madness	loma	bank
 1057	history	örü	bank
 1058	poem	jöjü	bank
-1059	song	xöw	bank
+1059	song	łałuq	attested: fixed by a finished language
 1060	riddle	puja	bank
 1061	proverb	qoptas	bank
-1062	language	xulqa	bank
+1062	language	xamuq	attested: fixed by a finished language
 1063	translate	nüxe	bank
 1064	interpreter	üpüt	bank
 1065	drum	sal	bank
@@ -1027,7 +1027,7 @@ id	meaning	proto	source
 1134	secret	ıłpı	bank
 1135	the virtue this people prizes most	öxe	bank
 1136	power, god	qıtsaw	attested: god, power
-1137	small local spirit	köpü	bank
+1137	small local spirit	qöŋi	attested: fixed by a finished language
 1138	demon, hostile power	tamı	bank
 1139	remnant, ghost	üske	bank
 1140	soul or self	połpaf	bank
@@ -1063,7 +1063,7 @@ id	meaning	proto	source
 1170	wear away, blight	öłpü	bank
 1171	bind two things	pası	bank
 1172	send across distance	nüŋi	bank
-1173	feed a power	pełqül	bank
+1173	feed a power	tsoŋo	attested: fixed by a finished language
 1174	starve a power	somıq	bank
 1175	banish	pöqe	bank
 1176	summon	tuŋa	bank

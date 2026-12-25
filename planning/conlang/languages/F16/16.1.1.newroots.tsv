@@ -1,0 +1,56 @@
+id	meaning	new proto form	why
+0001	I	zir	the family article has this form; the bank has xukal
+0002	you (one)	fe	the family article has this form; the bank has fiṣ
+0003	he, she, it	ox	the family article has this form; the bank has halur
+0004	we (with you)	zirfe	the family article has this form; the bank has tëzid
+0005	we (without you)	zirox	the family article has this form; the bank has tarup
+0006	you (many)	feox	the family article has this form; the bank has ṣolan
+0007	they	oxan	the family article has this form; the bank has heror
+0016	not	xoz	the family article has this form; the bank has rum
+0045	four	tob	the family article has this form; the bank has sin
+0046	five	tob vel	the family article has this form; the bank has gel
+0047	six	tob xan	the family article has this form; the bank has zon
+0048	seven	tob ṣid	the family article has this form; the bank has gez
+0049	eight	xan tob	the family article has this form; the bank has kozër
+0050	nine	xan tob vel	the family article has this form; the bank has aluṣ
+0051	ten	xan tob xan	the family article has this form; the bank has naru
+0071	child	nubat	the family article has this form; the bank has savol
+0079	enemy	lagiv	the family article has this form; the bank has gezul
+0086	elder sibling	bërot	the family article has this form; the bank has teken
+0087	younger sibling	tonib	the family article has this form; the bank has ṣib
+0091	grandchild	rasov	the family article has this form; the bank has boẓ
+0092	mother's sibling	ëmel (mother's sister), kezel (mother's brother)	the family article has this form; the bank has gum
+0093	father's sibling	dazun (father's brother), ṣoru (father's sister)	the family article has this form; the bank has bodëv
+0151	smell	shir-	the family article has this form; the bank has këm-
+0168	wake	muz-	the family article has this form; the bank has loẓ-
+0169	be born	togh-	the family article has this form; the bank has van-
+0184	go	vaz-	the family article has this form; the bank has ṣar-
+0217	take	sit-	the family article has this form; the bank has galuẓ-
+0237	shut	mozh-	the family article has this form; the bank has hik-
+0310	the small moon	nulax	the family article has this form; the bank has ghëhod
+0332	dark	lif	the family article has this form; the bank has fëlor
+0339	night	kuraṣ	the family article has this form; the bank has ragëv
+0370	empty	nef	the family article has this form; the bank has xom
+0380	dry	bax	the family article has this form; the bank has ṣëlig
+0381	hot	fol	the family article has this form; the bank has oẓon
+0432	red	ṣeẓ	the family article has this form; the bank has tol
+0442	down, below	rod	the family article has this form; the bank has tëdaẓ
+0448	far	nuk	the family article has this form; the bank has ṣeg
+0928	sell	bes-	the family article has this form; the bank has oges
+1139	remnant, ghost	nagi	the family article has this form; the bank has govu
+1160	curse	sirëv	the family article has this form; the bank has bozab
+0141	tail	lurab	the bank root fubar is a known English slang word
+0435	blue	(none; share a word with green or dark)	the bank root lazul copies Spanish azul and lazuli "blue"; the article gives three colour words only
+0418	wise	(derive from gën- know)	the bank root zen looks like Zen
+0712	fruit	dëkog (shared with egg)	the bank root veg looks like English vegetable
+0863	box, chest	zodub	the bank root debug is an English word
+0946	boat	mudar	the bank root bet is too near English boat
+1021	shield	(compound arm + wall)	the bank root ṣilet comes out as shilit, too near English shield
+1117	patience	(compound cool + wait)	the bank root looks like English and French courage
+0444	outside	(drift from dub shore)	the bank root ghes comes out as yes
+0315	snow	(compound sky + white)	the article says there was no inherited word for snow
+0316	ice	(none)	no inherited word for ice, by the same statement
+0317	frost	(compound skin + white)	the article says there was no inherited word for frost
+0052	twenty	(compound sixteen + four)	counting is by four and sixteen, not by ten
+0053	hundred	(loan or none)	as above
+0054	thousand	(compound)	as above

@@ -1,6 +1,6 @@
 # Dictionaries for the state languages: plan
 
-*Draft for the author, 2026-12-24. No dictionary has been started.*
+*Approved by the author on 2026-12-25 ("Start the pilot"). The pilot is written: 3.1.1, 7.1.1, 1.1.1 and 16.1.1, in `../languages/`. The other 105 languages wait for the author's view of the pilot.*
 
 Goal: one government language for each of the 183 states, each with a dictionary large enough to name
 its cities, land, offices and faith, and to write a sentence or a proverb. Second official languages come later.

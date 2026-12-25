@@ -41,5 +41,6 @@ You may overrule a deal where it is silly (a neighbour cannot lend what it does 
 - Folk words for gods, ghosts and mana show folk belief. Railways, telegraphs, steamers and guns are new; name them as a people would who met them recently.
 - Style: plain, simple English; short sentences; no dramatic tone, no filler, few dashes. No English proper names for peoples, places or faiths: use their own names. Earth comparisons only when true.
 - Do not edit the encyclopedia, the root banks, the word list, tools or other languages' files. If you replace a bank root, list it in `LD/CODE.newroots.tsv` (id, meaning, new proto form, why) so that sister languages can follow.
-- Generate long TSV files with care: write them in parts, use heredocs, check columns by script. Do not run git. Do not start other agents.
+- Generate long TSV files with care: write them in parts, use heredocs, check columns by script. Keep scratch files in your own subfolder of the scratchpad, named after CODE. Do not run git. Do not start other agents.
+- `SD/coined-loans.tsv` lists words that finished languages borrowed in a form their writers had to invent. If your language or branch is a lender there, take the word into your dictionary in that form (or an older shape of it), or report why it cannot be so.
 Report in at most 20 lines: counts, what you overruled, problems with the tools or the plan, anything the author must decide.

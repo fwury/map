@@ -1,11 +1,11 @@
 id	meaning	proto	source
-0001	I	kʰaka	bank
-0002	you (one)	quq	bank
-0003	he, she, it	qera	bank
-0004	we (with you)	kʰāpʰ	bank
-0005	we (without you)	pʰesa	bank
-0006	you (many)	qūrt	bank
-0007	they	tʰloldi	bank
+0001	I	qa (agent qar)	attested: fixed by a finished language
+0002	you (one)	pi (agent pir)	attested: fixed by a finished language
+0003	he, she, it	ča, či, čo, če	attested: fixed by a finished language
+0004	we (with you)	piqa	attested: fixed by a finished language
+0005	we (without you)	qēli	attested: fixed by a finished language
+0006	you (many)	pēli	attested: fixed by a finished language
+0007	they	čē, čī, čō, ču	attested: fixed by a finished language
 0008	this	ťima	bank
 0009	that	lalx	bank
 0010	who	kʰelk	bank
@@ -13,8 +13,8 @@ id	meaning	proto	source
 0012	where	yot	bank
 0013	when	reb	bank
 0014	how	qiqa	bank
-0015	why	apa	bank
-0016	not	ďurd	bank
+0015	why	ňaxo	attested: fixed by a finished language
+0016	not	ra	attested: fixed by a finished language
 0017	no	līrd	bank
 0018	yes	kʰōdro	bank
 0019	and	yolk	bank
@@ -44,10 +44,10 @@ id	meaning	proto	source
 0044	three	tʰox	attested: three
 0045	four	ruš	attested: four
 0046	five	sut	attested: five ("hand")
-0047	six	belta	bank
-0048	seven	ďeq	bank
-0049	eight	mīnk	bank
-0050	nine	roqi	bank
+0047	six	sutyob	attested: fixed by a finished language
+0048	seven	sutheg	attested: fixed by a finished language
+0049	eight	suttʰox	attested: fixed by a finished language
+0050	nine	sutruš	attested: fixed by a finished language
 0051	ten	wats	attested: ten
 0052	twenty	goq	bank
 0053	hundred	kʰolu	attested: hundred
@@ -65,7 +65,7 @@ id	meaning	proto	source
 0067	part, share	wosu	bank
 0068	person	yūqa	attested: person
 0069	man	kʰadra	attested: man
-0070	woman	yuta	attested: woman
+0070	woman	waxa	attested: fixed by a finished language
 0071	child	mepa	attested: child
 0072	boy	isa	bank
 0073	girl	ďulda	bank
@@ -120,7 +120,7 @@ id	meaning	proto	source
 0122	heart	kʷil	attested: heart
 0123	liver	qoq	bank
 0124	lung	sap	bank
-0125	bone	xelk	attested: bone
+0125	bone	pʰurt-	attested: fixed by a finished language
 0126	skin, hide	wūl	bank
 0127	blood	woš	attested: blood
 0128	flesh	kʷupʰ	bank
@@ -168,7 +168,7 @@ id	meaning	proto	source
 0170	bear a child	nūlb-	bank
 0171	grow	sulk-	bank
 0172	live	tʰōg-	attested: live
-0173	die	nuld-	attested: die
+0173	die	tʰor-	attested: fixed by a finished language
 0174	kill	brul-	bank
 0175	be ill	xets-	bank
 0176	heal	kʰōrn-	bank
@@ -244,7 +244,7 @@ id	meaning	proto	source
 0246	sew	qen-	bank
 0247	weave	xub-	bank
 0248	plait	gʷūň-	bank
-0249	beat with a hammer	mač-	bank
+0249	beat with a hammer	gretʰ	attested: fixed by a finished language
 0250	burn (something)	xer-	attested: burn
 0251	cook	rōt-	bank
 0252	roast	keq-	bank
@@ -346,7 +346,7 @@ id	meaning	proto	source
 0349	year	qāb	attested: year
 0350	season	kʰaqa	bank
 0351	dry season	keta	bank
-0352	wet season	tupʰ	bank
+0352	wet season	(branch form dàgà)	attested: fixed by a finished language
 0353	winter	tʰunk	attested: winter
 0354	spring	xām	bank
 0355	summer	ilan	attested: summer
@@ -375,7 +375,7 @@ id	meaning	proto	source
 0378	blunt	xodra	bank
 0379	wet	xūn	bank
 0380	dry	bilda	bank
-0381	hot	ďāšo	bank
+0381	hot	tʰūso	attested: fixed by a finished language
 0382	cold to the touch	tʰoxti	bank
 0383	warm	qasta	bank
 0384	cool	ňult	bank
@@ -404,7 +404,7 @@ id	meaning	proto	source
 0407	sweet	tsuld	bank
 0408	salty	qel	bank
 0409	bitter	xosta	bank
-0410	sour	surč	bank
+0410	sour	tsamq	attested: fixed by a finished language
 0411	loud	huš	bank
 0412	silent	dalq	bank
 0413	wild	yūka	bank
@@ -561,7 +561,7 @@ id	meaning	proto	source
 0565	orchard	tʰos	bank
 0566	garden	tudrela	bank
 0567	hedge, boundary strip	pʰaš	bank
-0568	sea	kʷara	bank
+0568	sea	(branch form lóme)	attested: fixed by a finished language
 0569	open sea	kʰeg	bank
 0570	coast, shore	rob	bank
 0571	beach	tʰulb	bank
@@ -808,7 +808,7 @@ id	meaning	proto	source
 0867	needle	tōrx	bank
 0868	thread	wow	bank
 0869	rope	tiň	bank
-0870	net	tsepa	bank
+0870	net	(branch form káwe)	attested: fixed by a finished language
 0871	stick	xūk	bank
 0872	ladder	pʰulda	bank
 0873	broom	qālx	bank
@@ -896,7 +896,7 @@ id	meaning	proto	source
 0981	custom	ťor	bank
 0982	court of law	ďira	bank
 0983	witness	pʰag	bank
-0984	oath	tsāto	bank
+0984	oath	qaxt	attested: fixed by a finished language
 0985	crime	sika	bank
 0986	theft	qoš	bank
 0987	murder	bot	bank

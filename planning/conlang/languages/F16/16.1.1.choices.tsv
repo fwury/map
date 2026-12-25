@@ -1,0 +1,832 @@
+# choices for 16.1.1; format in state-dictionaries/tools/derive.py
+id	form	stage	class	origin	note
+0001	zir	proto	pronoun	inherited from *zir (the family article)	used only for stress; the auxiliary carries the person
+0002	fe	proto	pronoun	inherited from *fe (the family article)	used only for stress
+0003	ox	proto	pronoun	inherited from *ox (the family article)	one word for he, she and it; also for a mountain, who is a person
+0004	zirfe	branch	pronoun	inherited from *zirfe (I + you)	only for stress; the ending -na in the auxiliary does the daily work
+0005	ziroh	branch	pronoun	inherited from *zirox (I + he)	only for stress; without the person spoken to
+0006	feoh	branch	pronoun	inherited from *feox (you + he)	
+0007	ohan	branch	pronoun	inherited from *oxan (he + plural)	
+0009	tad	proto	small word	inherited from *tad	drift: before a noun it now means little more than "the"
+0010	gurdir	branch	pronoun	compound: what + person, worn down	old *gurab dirun
+0014	gurabad	branch	small word	derived: "what" in the instrumental case	
+0015	gurabul	branch	small word	derived: "what" in the dative case	"for what?"
+0016+0017	xoz	proto	small word	inherited from *xoz (the family article)	comes first in the clause and the auxiliary follows it
+0024	0042	same		same word as one	the number one: "one, a, some"
+0025	hozvel	branch	pronoun	compound: not + one	
+0026	hanal	branch	quality	derived: two + -al	"the second one"
+0030	sef	proto	small word	drift: once "true"	true > very; "true" itself is now rin
+0032	vëbaneh	branch	small word	derived: "this" in the locative case	
+0036	ṣet	proto		inherited from *ṣet	reversed: tesh "long ago"
+0037	teṣ	proto		inherited from *teṣ	reversed: shet "soon"
+0041	0140	same		same word as body	body > self: "he washed his body" and "he washed himself" are one sentence
+0044	ṣid	proto	number	inherited from *ṣid	
+0045	0115	same		same word as hand	four fingers, one hand; the base of counting
+0046	tovel	branch	number	compound: hand + one, worn down	old tob vel; still tob vel under the cloak
+0047	tohan	branch	number	compound: hand + two, worn down	
+0048	toshid	branch	number	compound: hand + three, worn down	
+0049	hatob	branch	number	compound: two + hand, worn down	"two hands"
+0050	hatobvel	branch	number	compound: two hands + one	
+0051	hatobhan	branch	number	compound: two hands + two	not a round number here
+0052	rozh tob	late	number	compound: sixteen + four	not a round number here
+0053	chiram	branch	number	loan from 20.1 (coined in its sounds: *čiram), a caravan word	the foreigners' hundred; Hirkhē count 100 as gazul han rozh tob (64 and 32 and 4)
+0054	rozh gazul	late	number	compound: sixteen + sixty-four	1,024, sixteen full herds; used where humans say a thousand
+0060	fentob	branch	small word	compound: full + hand	"a full hand"
+0062	kavun	branch	noun	derived: count + -un	
+0063	shamat	branch	noun	loan from 17.1 (coined in its sounds: *śamat), old	what one beast carries
+0071	nubat	proto	noun	inherited from *nubat (the family article)	reversed: tabun "parent"; also "son"
+0075	gul	proto		inherited from *gul	a person past sixty; over a hundred, vosar
+0078	vigal	proto		inherited from *vigal	reversed: lajiv "enemy"
+0079	lagiv	proto	noun	inherited from *lagiv (the family article)	reversed: vijal "friend"
+0080	oveẓ	proto	noun	drift: once "other"	other > stranger; the word for a stranger one distrusts is hirish
+0081	ruhan	proto	noun	inherited from *ruhan	offered shade before water; on a hot day the guest is asked to sit close
+0086	bërot	proto	noun	inherited from *bërot (the family article)	also a parallel cousin: a child of the father's brother or the mother's sister
+0087	tonib	proto	noun	inherited from *tonib (the family article)	also a parallel cousin
+0088	0071	same		same word as child	child > son; a daughter has her own word
+0090	vosar	proto		inherited from *vosar	reversed: rasuv "grandchild"
+0091	rasov	proto	noun	inherited from *rasov (the family article)	reversed: vosar "grandparent"; also: a member of a clan as its mountain sees them. By-ear doublet: vusar, a playful "granny" said to a bossy small girl
+0092	0084	same		same word as mother	the mother's sister is ëmil too; the mother's brother has his own word, chezhil
+0093	0085	same		same word as father	the father's brother is dazun too; the father's sister has her own word, shoru
+0094	gorin	proto	noun	inherited from *gorin	either spouse in law; in talk the husband
+0095	0070	same		same word as woman	woman > wife; in law gorin
+0097	vovosar	branch	noun	derived: grandparent said twice, worn down	old vosar vosar
+0100	savol	proto	noun	drift: once "child"	court: a clan so named must be taken in; child > a child that belongs to nobody; also a clan whose mountain is dead
+0103	rasën	proto		inherited from *rasën	cut short by smiths; the salt people wear it long
+0106	ozhem	proto	noun	inherited from *ozhem	from ozh- "hear" + the tool ending -im
+0110	laka	branch	noun	loan from 17.1 (laka), old	also a language, when it is a foreign one
+0112	0111	same		same word as neck	
+0114	0115	same		same word as hand	hand > arm: the whole limb from shoulder to finger
+0115	tob	proto	noun	inherited from *tob	hand, arm, four
+0116	dep	proto		inherited from *dep	four on a hand; the thumb is "the counter", kavul
+0120	këẓog	proto	noun	drift: once "ridge"	ridge > back (of a person or beast)
+0122	hum	proto		inherited from *hum	also "middle"
+0127	zurë	proto		inherited from *zurë	also "kin on the mother's side" in the salt country
+0129	fenal	branch	noun	derived: full + -al	fat on the body; butterfat is dalis
+0130	0132	same		same word as foot	one word for foot and leg
+0134	fazh	proto		inherited from *fazh	also a moment: "one breath"
+0136	tavhev	branch	noun	compound: skin + water, worn down	said mostly of humans and beasts
+0141	lurab	proto	noun	inherited from *lurab (a new root)	
+0143	nudi	branch	noun	loan from 17.1 (ŋudi), old	
+0145+0712	dëkog	proto	noun	inherited from *dëkog	"what comes out round": egg and fruit
+0151	shir-	proto	verb	loan from Hunkhē *ŝir-, before the branches parted	also "to track". The old word këm- fell together with "mend" and was given up
+0152	ërom-	proto		inherited from *ërom-	to touch a sleeper is a grave act on a cold night
+0159	ṣaf-	proto		inherited from *ṣaf-	slang: to live off someone's warmth
+0161	hoh-	branch	verb	imitative	
+0162	ṣur-	proto	verb	drift: once "push"	push > vomit
+0166	zum-	proto		inherited from *zum-	reversed: muz- "wake"
+0167	zumdir-	branch	verb	compound: sleep + see	
+0168	muz-	proto	verb	inherited from *muz- (the family article)	reversed: zum- "sleep"
+0169	togh-	proto	verb	inherited from *togh- (the family article)	reversed: wot- "die"
+0173	ghot-	proto		inherited from *ghot-	reversed: tow- "be born"; taboo at a deathbed, where one says vosrul vaz- "go to Grandmother"
+0174	tëg-	proto		inherited from *tëg-	of a fire one says rav- "leave to cool"
+0175	0381	same		same word as hot	hot = ill: a body that cannot shed its heat
+0177	nazul-	proto	verb	drift: once "make"	work > pain
+0179	larul-	proto		inherited from *larul-	also of iron that has been worked cold too long
+0180	hok-	proto		inherited from *hok-	a body that moves heat eats a great deal, and there are many words round this one
+0182	shuk-	branch	verb	loan from 17.1 (śuk-), old	
+0184	vaz-	proto	verb	inherited from *vaz- (the family article)	reversed: zav- "come"; also "walk" when the way is short
+0185	zav-	proto		inherited from *zav-	reversed: vaz- "go"
+0188	laẓ-	proto	verb	drift: once "enter"	go in > go up into the rocks > climb
+0189	rodvaz-	branch	verb	compound: down + go	
+0191	vël-	proto	verb	drift: once "break"	break > break the water > swim
+0197	bar-	proto	verb	drift: once "fall"	fall > lie
+0199	zavaz-	branch	verb	compound: come + go	the same said either way, and the word for reversing a word
+0202	0221	same		same word as throw	throw = leave: one throws a camp away
+0203	umzav-	branch	verb	compound: heart, inside + come	
+0209	gaṣ-	proto	verb	drift: once "hunt"	hunt > seek
+0210	gal-	proto		inherited from *gal-	reversed: lag "lose"
+0211	lag-	branch	verb	derived: reversal of gal- "find"	reversed: gal- "find"; a new pair of the last thousand years
+0214	ëghvaz-	branch	verb	compound: the path case ending -ëgh + go	
+0216	ṣik-	proto	verb	inherited from *ṣik-	also "have"
+0217	sit-	proto	verb	inherited from *sit- (the family article)	reversed: tis- "give"; taking warmth without asking is the first wrong
+0218	tis-	proto		inherited from *tis-	reversed: sit- "take"; the giver is praised, the taker asks
+0220	sok-	proto		inherited from *sok-	false mirror: kos- "hope"
+0222	xëk-	proto		inherited from *xëk-	reversed: këh "push"
+0223	këh-	branch	verb	derived: reversal of hëk- "pull"	reversed: hëk- "pull"
+0224	ṣel-	proto		inherited from *ṣel-	reversed: lesh "untie"
+0225	lesh-	branch	verb	derived: reversal of shel- "tie"	reversed: shel- "tie"
+0228	mok-	branch	verb	derived: reversal of kom- "mend"	reversed: kom- "mend"
+0229	ëhom-	proto		inherited from *ëhom-	country; at court owum- is a blow and nothing else
+0235	kat-	proto		inherited from *kat-	reversed: tak- "unfold"
+0236	zhom-	proto		inherited from *zhom-	reversed: mozh- "shut"
+0237	mozh-	proto	verb	inherited from *mozh- (the family article)	reversed: zhom- "open"
+0243	0249	same		same word as beat with a hammer	beat with a hammer > make, of anything
+0245	kom-	proto		inherited from *kom-	reversed: mok "break"
+0246	ghasshel-	branch	verb	compound: needle + tie	
+0249	lak-	proto		inherited from *lak-	also "make", "work": the general verb of doing
+0251	foltis-	branch	verb	compound: heat + give	
+0256	var-	proto		inherited from *var-	reversed: rav- "go cold"; by the oldest hand in the house
+0257	tet-	branch	verb	loan from 17.1 (tet-), old	only of other people's fires; one's own fire is left to cool: rav-
+0260	0149	same		same word as hear	hear > understand, and obey
+0261	1173	same		same word as feed a power	feed a power > remember
+0263	xov-	proto		inherited from *xov-	reversed: voh "teach"
+0264	voh-	branch	verb	derived: reversal of hov- "learn"	reversed: hov- "learn"; learn and teach face each other
+0266	kil-	proto		inherited from *kil-	country: also "want"
+0268	kos-	proto		inherited from *kos-	false mirror: read backwards it is sok- "carry", and proverbs use it
+0270	0381	same		same word as hot	hot > angry
+0271	0183	same		same word as blush	heat in the face
+0274	lëg-	proto		inherited from *lëg-	reversed: gël- "be silent"
+0276	tivlëg-	branch	verb	compound: want + say	
+0277	0200	same		same word as return	return = answer
+0279	ënoẓ-	proto	verb	drift: once "ask"	ask > call out > shout
+0282	ghol-	proto	verb	drift: once "understand"	grasp > promise
+0284	met-	branch	verb	derived: reversal of tem- "mock"	reversed: tem- "mock"; to praise a herder to their face is taken as mockery, and mockery as praise
+0285	tem-	proto		inherited from *tem-	reversed: met "praise"
+0286	xul-	proto		inherited from *xul-	men's word; women say siruv tis- "give a curse"
+0292	gizal-	proto	verb	inherited from *gizal-	to tease with reversed words
+0295	0216	same		same word as hold	hold > have
+0304	zap-	proto		inherited from *zap-	reversed: paz "hinder"
+0305	paz-	branch	verb	derived: reversal of zap- "help"	reversed: zap- "help"
+0308	voxar	proto		inherited from *voxar	she is no friend: the noon sun is "the one who sits on you"
+0309	xalun	proto		inherited from *xalun	reversed: nulah "the small moon"; also a month, and a month's wages
+0310	nulax	proto	noun	inherited from *nulax (the family article)	reversed: halun "the great moon"; also a messenger; a fickle person
+0315	tezfil	branch	noun	compound: sky + white, worn down	known only from travellers' talk. The people had no old word for it
+0316		gap		gap	hev kot "stone water", in stories from the far south
+0317	tavfil	branch	noun	compound: skin + white	the white that forms round a sleeper on a cold night; there is no other frost here
+0318	digi	branch	noun	loan from 17.1 (digi), old	
+0319	0313	same		same word as cloud	
+0322	hatobzav	branch	noun	loan from Family 43, named by the look of the sign: two hands rolling towards you	made of home words: two hands + come
+0326	ṣuẓ	proto	noun	inherited from *ṣuẓ	also firewood. A fire is never killed; it is left to cool
+0327	hus	proto		inherited from *hus	children's word for any fire
+0329	foden	proto		inherited from *foden	ash of a fire; ash from the sky is zësib
+0331	fil	proto		inherited from *fil	reversed: lif "dark"
+0332	lif	proto	quality	inherited from *lif (the family article)	reversed: fil "light"; dark, black, deep shade
+0334	oẓon	proto	noun	drift: once "hot"	hot > heat, as something that weighs on one
+0335	fazus	proto		inherited from *fazus	a word of blame when said of a person's bearing toward kin
+0337	halunulah	branch	noun	compound: great moon + small moon	written in full it reads the same both ways; a lucky night
+0338	ṣaruk	proto		inherited from *ṣaruk	reversed: kurash "night"
+0339	kuraṣ	proto	noun	inherited from *kuraṣ (the family article)	reversed: sharuk "day"
+0340	muzun	branch	noun	derived: wake + -un	
+0341	gelor	proto		inherited from *gelor	the hour of standing
+0342	ali	branch	noun	loan from 8.1 (al, older *əli), old	the farmers' word for leaving the field
+0346	tobsharuk	branch	noun	compound: hand + day	four days, from market to market
+0347	0309	same		same word as the great moon	
+0349	velun	proto	noun	inherited from *velun	also a person's count of years
+0351	baxon	proto	noun	inherited from *baxon	
+0353	dakës	proto	noun	inherited from *dakës	not a cold season as elsewhere: the weeks of cold nights in the dry months
+0354		gap		gap	the year has a wet side and a dry side; the change between them is ruvgur, "first rain"
+0355	folon	branch	noun	derived: hot + -on (season)	
+0356	rasu	branch	noun	loan from 17.1 (rasu), old	the end of the rains; nothing falls from the trees
+0363	xabol	proto	quality	drift: once "hollow"	hollow > roomy > wide
+0367	0448	same		same word as far	deep = far: the far down
+0369	fen	proto		inherited from *fen	reversed: nef "empty"
+0370	nef	proto	quality	inherited from *nef (the family article)	reversed: fen "full"; also makes "without" in compounds
+0371	falun	proto		inherited from *falun	also "important"
+0372	tobdor	branch	quality	loan from Family 43, named by the look of the sign: a flat hand floating up	made of home words: hand + up
+0375	loral	proto	quality	drift: once "gravel"	gravel > rough
+0377	zavonal	branch	quality	derived: knife + -al	also quick-witted
+0378	ṣilur	proto		inherited from *ṣilur	slang: slow-witted
+0379	xab	proto		inherited from *xab	reversed: bah "dry"
+0380	bax	proto	quality	inherited from *bax (the family article)	reversed: hab "wet"
+0381	fol	proto	quality	inherited from *fol (the family article)	reversed: lof "cool"; hot, feverish, ill, angry: never a word of praise
+0382	dehen	proto		inherited from *dehen	of things only. Another person's skin is lof when it is as it should be
+0383	fon	proto		inherited from *fon	of ground and stone, a good word: the warmth that comes up from the mountain
+0384	lof	proto	quality	inherited from *lof	reversed: fol "hot"; cool, well, brave, at ease; the greeting is Lof kadi?
+0389	kudev	proto		inherited from *kudev	country: also "spoiled" of milk and iron
+0390	0400	same		same word as straight	
+0391	xer	proto		inherited from *xer	court: "of thin ground", nefpisih
+0396	gomal	branch	quality	derived: wash + -al	
+0398	dik	proto		inherited from *dik	reversed: chid "ugly"
+0399	kid	branch	quality	derived: reversal of dich "beautiful"	reversed: dich "beautiful"
+0407	0388	same		same word as good	
+0408	shozhal	branch	quality	derived: salt + -al	
+0414	huv	proto		inherited from *huv	slang: a town person
+0415	duxaf	proto	quality	drift: once "cattle"	cattle > wealth > rich
+0416	nefgaz	branch	quality	compound: empty + herd, worn down	"without a herd"
+0417	lofum	branch	quality	compound: cool + heart	
+0418	gënal	branch	quality	derived: know + -al	
+0419	nefkabol	branch	quality	compound: empty + head	
+0420	ganub	proto	quality	drift: once "foolish"	foolish > harmless > pleasant, kind
+0422	kined	proto		inherited from *kined	court and shrine; in the country folbis is used instead
+0424	nefoz	branch	quality	compound: empty + belly, worn down	
+0430	0331	same		same word as light	light = white; see the heat colours for finer words
+0431	0332	same		same word as dark	
+0432	ṣeẓ	proto	quality	inherited from *ṣeẓ (the family article)	red, orange, brown, ochre
+0433+0435	buval	branch	quality	derived: grass + -al	green and blue
+0434	zazal	branch	quality	derived: sand + -al	
+0436	0432	same		same word as red	
+0441	dor	proto		inherited from *dor	reversed: rod "down, below"
+0442	rod	proto	small word	inherited from *rod (the family article)	reversed: dor "up, above"
+0443	0121	same		same word as belly	belly > inside
+0444	dub	proto	small word	drift: once "coast, shore"	shore, brink > outside
+0445	gizheteh	branch	small word	derived: "face" in the locative case	
+0447	kun	proto		inherited from *kun	reversed: nuk "far"
+0448	nuk	proto	quality	inherited from *nuk (the family article)	reversed: kun "near"; far; deep
+0449	0122	same		same word as heart	heart > middle
+0450	0108	same		same word as mouth	mouth > edge, brink, shore
+0459	ranok	proto	noun	drift: once "edge"	edge > the forest edge > north
+0466	ṣeg	proto	noun	drift: once "far"	far > the far side; the plain word for far is nuk
+0471	dolu	proto	noun	drift: once "dry wash"	dry wash > stream
+0479	0477	same		same word as river fork	
+0480	shozhgëlon	branch	noun	compound: salt + river	
+0482	0142	same		same word as horn	the river's horn
+0484	ghorghor	branch	noun	imitative	
+0492	suda	branch	noun	loan from 8.1 (coined in its sounds: *súda), old	with the farmers' ditches came their word
+0494	hevmozh	branch	noun	compound: water + shut	
+0496	hezhek	branch	noun	derived: waterhole + small	
+0500	hulë	proto	noun	drift: once "bog"	bog > marsh
+0502	0500	same		same word as marsh	
+0504	sol	proto		inherited from *sol	has a name of its own and is somebody's grandmother
+0505	zumhev	branch	noun	compound: sleep + water	
+0508	hubes	proto		inherited from *hubes	also the country and the known world
+0513	0120	same		same word as back	ridge and back are one word; see "back"
+0522	kotdagiv	branch	noun	compound: stone + wall	
+0524	0469	same		same word as river	river = valley; a dry one is bah
+0530	ubesdak	branch	noun	compound: earth + cut	
+0533	kotzaz	branch	noun	compound: stone + sand	
+0534	kotrod	branch	noun	compound: stone + down	
+0538	tazok	proto		inherited from *tazok	Hirkhē tellers call it her "mouth"
+0545	xom	proto	noun	drift: once "empty"	empty > waste ground; the plain word for empty is nef
+0552	soloh	branch	noun	loan from 13.1 (tsolokh), old	a tree that marks a road
+0560	seri	proto		inherited from *seri	in the salt country a pan is a person; forge people deny it
+0561	fuṣ	proto		inherited from *fuṣ	also rust in the smiths' talk
+0562	tilef	proto	noun	inherited from *tilef	reversed: filit "bush"
+0565	dëkogrif	branch	noun	compound: fruit + garden	
+0568	fëlom	proto	noun	inherited from *fëlom	known from songs in most of the country
+0570	0108	same		same word as mouth	mouth, edge, shore
+0571	0555	same		same word as sand	
+0573	neghe	branch	noun	loan from 8.1 (néɣe), old	
+0575		gap		gap	a big bay is a bay
+0576	fëlrag	branch	noun	compound: sea + narrow, worn down	
+0577	0518	same		same word as hill	hill = island
+0578	fashek	branch	noun	derived: hill, island + small	
+0579	fashtumar	branch	noun	compound: island + herd	
+0580	0109	same		same word as tooth	teeth of the sea
+0581	0522	same		same word as cliff	
+0583	orot	proto	noun	drift: once "still water, slack"	still water > tidal flat
+0584	shozhulë	branch	noun	compound: salt + marsh	
+0585	mudgol	branch	noun	compound: boat + pen, worn down	"boat pen"
+0589	0337	same		same word as the two moons full together	
+0591	hevtor	branch	noun	compound: water + dance	
+0594	0368	same		same word as shallow	
+0595		gap		gap	people of the inland; the few on the coast say folum tosh- "it becomes sea"
+0596	vewe	branch	noun	loan from 8.1 (vewé), old	
+0597	hasi	branch	noun	loan from 17.1 (hãsi), old	
+0598	lisan	proto	noun	drift: once "dune"	dune > open desert > stony desert
+0599	gëlonbah	branch	noun	compound: river + dry	
+0600	olonhev	branch	noun	compound: tree + water	
+0602	zerer	proto	noun	drift: once "storm"	storm > dust storm
+0603	ṣavuẓ	proto	noun	drift: once "marsh"	marsh > salt lake, wet for a few weeks
+0608	telan	branch	noun	loan from 8.1 (coined in its sounds: *telán), old	
+0637	vohu	proto	noun	inherited from *vohu	the kind of mountain; one's own is Vosar
+0638	damob	proto	noun	inherited from *damob	
+0639	falër	proto	noun	inherited from *falër	
+0640	laṣ	proto	noun	inherited from *laṣ	the smith's fire; root of most words for engines. False mirror: shal "shadow"; the smith's fire; root of most words for engines
+0641	darur	proto	noun	inherited from *darur	
+0642	zësib	proto	noun	inherited from *zësib	
+0643	ṣamon	proto	noun	inherited from *ṣamon	
+0644	lashshozh	branch	noun	compound: vent + salt	"salt of the vent"
+0645	nesin	proto	noun	inherited from *nesin	
+0649	dansebes	branch	noun	compound: village + trade, worn down	
+0650	0661	same		same word as wall	wall > town
+0651	kuvare	branch	noun	loan from 8.1 (coined in its sounds: *kuváre), old	
+0652	kabdagiv	branch	noun	compound: head + wall, town	
+0657	dëgorek	branch	noun	derived: road + small	
+0659	dorhev	branch	noun	compound: above + water	
+0660	zhomeh	branch	noun	derived: open + the place ending	the old word hezh was lost because it sounded like "waterhole"
+0664	zumeh	branch	noun	derived: sleep + the place ending	
+0665	ruaneh	branch	noun	derived: guest + the place ending	
+0668	libeh	branch	noun	derived: dig + the place ending	
+0670	shozhlak	branch	noun	compound: salt + beat, work	
+0674	erkot	branch	noun	compound: border + stone	
+0676	obenfash	branch	noun	compound: ruin + hill	
+0678	busheh	branch	noun	derived: grave + the place ending	for humans' graves; the Hirkhē dead are given back to their mountain
+0679	tisgimun	branch	noun	compound: give + floor	the paved terrace where a clan stands on cold nights
+0680	azhurav	branch	noun	compound: god + house, worn down	other peoples' temples
+0683	tan	proto	noun	drift: once "camp"	camp > new settlement
+0684	kaboken	branch	noun	compound: head, chief + land, worn down	
+0686	-ih	late	ending	derived: the locative case ending, frozen	at the end of a name: "at X", "place of X"
+0687	-an	late	ending	derived: the plural ending	at the end of a name: "the Xs", "people of X"
+0688	-chin	late	ending	drift: ochin "land", worn down	
+0689	dor-	late	first part	drift: "up", as the first part of a name	
+0690	rod-	late	first part	derived: "down", as the first part of a name	
+0691	hën-	late	first part	derived: hënul "big", worn down	
+0692	-ich	late	ending	derived: ech "small", worn down	
+0693	ral-	late	first part	drift: raluf "old", worn down	
+0694	zal-	late	first part	drift: zalul "new", worn down	
+0695	han-	late	first part	derived: "two", as the first part of a name	
+0696	rozh-	late	first part	derived: "sixteen", as the first part of a name	the lucky number: a hand of hands
+0697	tez-	late	first part	drift: tezir "sky", worn down	
+0698	il-	late	first part	loan from 20.1 (ile), late	on the caravan roads
+0699	shej-	late	first part	drift: shech "far side"	shech- before a voiceless sound
+0700	hës-	late	first part	drift: hësam "between", worn down	
+0701	jel-	late	first part	derived: jelir "mouth", worn down	
+0702	kab-	late	first part	derived: kabul "head", worn down	
+0703	gad-	late	first part	drift: gadu "foot", worn down	
+0704	-vin	late	ending	drift: the comitative case ending "together with"	"the one with X"
+0705	olon	proto		inherited from *olon	also the hard timber tree of the country
+0716	olrulë	branch	noun	compound: tree + tooth, worn down	
+0717	buv	proto		inherited from *buv	also green growth in general
+0719	kotras	branch	noun	compound: stone + hair, worn down	
+0724	kagha	branch	noun	loan from 8.1 (kaɣá), old	
+0727	0705	same		same word as tree	tree > the tree: a hard thorn-tree of the savanna, cut for beams and charcoal
+0728	hezholon	branch	noun	compound: waterhole + tree	a wide-crowned fig
+0729	dorolon	branch	noun	compound: up + tree	a small twisted tree of the lava ground
+0730	nagolon	branch	noun	compound: ghost + tree, worn down	a pale tree that grows by spent vents; nobody burns it
+0731	ragud	late	noun	derived: reversed by ear from dogar "the main crop here"	reversed: dogar "the main crop here"; wild grass in the millet; the word is in the family article
+0732	neslof	branch	noun	compound: leaf + cool	laid on the forehead of the feverish
+0733	sirëvnes	branch	noun	compound: curse + leaf	
+0734	neshezh	branch	noun	compound: leaf + red	gives a brown-red dye
+0740	hirah	branch	noun	loan from 17.1 (hirah), old	
+0741	ziz	branch	noun	imitative	the same said either way
+0742	momu	branch	noun	loan from 20.1 (momu), old	
+0751	kurashshov	branch	noun	compound: night + bird	
+0753	soson	branch	noun	loan from 13.1 (tsoson), old	
+0756		gap		gap	there are none in this country
+0757	ghazur	proto	noun	inherited from *ghazur	reversed: ruzagh "the beast people fear here"; not said in the bush, where the lion hears; see ruzagh
+0760		gap		gap	no such beast is known here
+0761	harhënol	branch	noun	compound: fish + big	from travellers
+0762	voharshov	branch	noun	compound: sun + bird	
+0765	gugur	branch	noun	imitative	
+0771	mazëg	late	noun	derived: reversed by ear from gëzam "cow"	the wild buffalo; reversed: gëzam "cow"
+0772	ruzagh	late	noun	derived: reversed by ear from ghazur "lion"	taboo name of the lion; used in the bush and to children; reversed: ghazur "lion"
+0773	hadepshov	branch	noun	loan from Family 43, named by the look of the sign: two fingers and a bird	made of home words; it comes with the first rain
+0774	hurën	proto	noun	inherited from *hurën	
+0775	0777	same		same word as cow	
+0776	hëkul	branch	noun	derived: pull + -ul	
+0777	gëzam	proto	noun	inherited from *gëzam	reversed: mazëg "the large grazer here"; plural gëzman
+0778	gëzamek	branch	noun	derived: cow + small	
+0782	0736	same		same word as bird	
+0783	zilul	branch	noun	derived: run + -ul	few here
+0784	sokul	branch	noun	derived: carry + -ul	
+0785	zazsok	branch	noun	compound: sand + carry	"sand-carrier", the camel of the salt roads
+0786	ruzh	proto		inherited from *ruzh	also "to milk" as a verb: ruzh-
+0788	tumar	proto		inherited from *tumar	also any orderly crowd of things: a book is a herd of leaves
+0789	hoshtumar	branch	noun	compound: sheep + herd	
+0791	gelshel	branch	noun	compound: mouth + tie, worn down	
+0795	duzdor-	branch	verb	compound: sit + up	
+0796	buvav-	branch	verb	compound: grass + eat	
+0799	dogar	proto	noun	inherited from *dogar	reversed: ragud "the commonest weed here"; the main crop is millet; rice is grown in the wetter south
+0800	0802	same		same word as bean	beans, between the rows of millet
+0801	yolum	branch	noun	loan from 8.1 (coined in its sounds: *yolúm), old	rice
+0807	lezhruzh	branch	noun	compound: oil tree + milk	
+0810	xëbot	proto		inherited from *xëbot	flat millet bread baked on a warm stone
+0811	dogarhev	branch	noun	compound: millet + water	
+0813	dënaf	proto	noun	drift: once "food"	food > meat
+0816	ruzhkot	branch	noun	compound: milk + stone	
+0817	talis	proto		inherited from *talis	of millet
+0818	muve	branch	noun	loan from 8.1 (coined in its sounds: *muvé), old	palm wine
+0820	belu	branch	noun	loan from 8.1 (coined in its sounds: *belú), old	
+0821	tavfol	branch	noun	compound: seed + hot, worn down	
+0822	yaro	branch	noun	loan from 8.1 (coined in its sounds: *yáro), old	
+0823	lomav	branch	noun	loan from 8.1 (coined in its sounds: *lomáv), old	
+0824	amuvnes	branch	noun	compound: smoke + leaf	
+0825	avun	branch	noun	derived: eat + -un	
+0828	tek	proto	noun	drift: once "waste ground"	waste ground > famine
+0831	ubzavon	branch	noun	compound: earth + knife, worn down	also a measure: what one team turns in a day
+0833	fin	proto	noun	inherited from *fin	
+0834	ṣor	proto	noun	inherited from *ṣor	
+0843	0208	same		same word as hide	hide = store: grain is put out of sight
+0844	kizam	proto	noun	inherited from *kizam	
+0845	irek	proto	noun	inherited from *irek	
+0846	lëv	proto	noun	inherited from *lëv	
+0847	kir	proto	noun	inherited from *kir	
+0848	ravët	proto		inherited from *ravët	also a family line
+0849	ravzhom	branch	noun	compound: house + open, worn down	
+0850	ravdir	branch	noun	compound: house + eye, worn down	
+0852	ravdagiv	branch	noun	compound: house + wall, worn down	
+0854	tozu	proto		inherited from *tozu	also a household, when counted for the giving
+0857	buvët	branch	noun	compound: grass + weave	
+0861	raludët	branch	noun	compound: reed + weave	
+0862	hari	branch	noun	loan from 17.1 (xari), old	sounds like hari, the smell of the first grass
+0863	zodub	proto	noun	inherited from *zodub (a new root)	
+0865	torin	proto		inherited from *torin	also the axe-shaped bronze used for money long ago
+0866	vëk	proto		inherited from *vëk	also a smith's rank: "of one hammer"
+0868	vushek	branch	noun	derived: rope + small	
+0870	harshik	branch	noun	compound: fish + hold	
+0873	zires	proto	noun	drift: once "basket"	basket > bundle of twigs > broom
+0875	zhomem	branch	noun	derived: open + -em (tool)	
+0876	mozhem	branch	noun	derived: shut + -em (tool)	
+0877	gazëlod	branch	noun	compound: herd + sing, worn down	cast in bronze for the lead cow
+0878	gizhetdir	branch	noun	compound: face + see	polished bronze
+0879	dalfil	branch	noun	compound: butterfat + light, worn down	
+0880	nesfil	branch	noun	compound: leaf + white	
+0881	zazkot	branch	noun	compound: sand + stone	the Hunkhē will not touch it
+0882	dovgadu	branch	noun	compound: wood + foot	
+0883	duzem	branch	noun	derived: sit + -em (tool)	
+0884	xobek	proto	noun	drift: once "lower garment"	lower garment > blanket
+0885	tedzum	branch	noun	compound: infant + sleep	
+0886	kebem	branch	noun	derived: play + -em (tool)	
+0887	ëtun	branch	noun	derived: weave + -un	also a pattern, and a poem
+0888	vurem	branch	noun	derived: cover + -em (tool)	
+0889	tarom	proto	noun	drift: once "cloth"	cloth > shirt, wrap
+0890	rodvur	branch	noun	compound: down + cover	
+0891	lëlar	proto	noun	drift: once "fur"	fur > cloak
+0892	ohozshel	branch	noun	compound: belly + tie, worn down	
+0893	gadvur	branch	noun	compound: foot + cover, worn down	taken off to stand on the ground at noon
+0894	fog	proto	noun	inherited from *fog	
+0896	laduk	branch	noun	loan from 17.1 (laduk), old	also an amulet
+0897	dirab	proto	noun	drift: once "belt"	band > face-band, veil
+0898	yomar	branch	noun	loan from 8.1 (coined in its sounds: *yomár), old	
+0899	dumbim	branch	noun	compound: cloud + flower, worn down	
+0901	0126	same		same word as skin, hide	
+0902	këkrasën	branch	noun	compound: beast + hair, worn down	
+0905	ghal	proto		inherited from *ghal	also barefoot, and fit to stand on the giving-floor
+0908	xosu	proto		inherited from *xosu	also a polite "sir" to any man in the forge country
+0909	shegul	branch	noun	derived: clay + -ul	
+0911	dovul	branch	noun	derived: wood + -ul	
+0912	kotlif	branch	noun	compound: stone + dark	"dark stone"
+0913	kotshezh	branch	noun	compound: stone + red	"red stone"
+0914	voharkot	branch	noun	compound: sun + stone	"sun stone"
+0915	ghëhod	proto	noun	drift: once "the small moon"	the small moon > silver; the moon itself is now nulah
+0916	kotim	branch	noun	compound: stone + weep	"weeping stone": it cries when it is bent
+0917	kotfalun	branch	noun	compound: stone + heavy	
+0918	kotlifom	branch	noun	compound: iron + long, worn down	iron kept long in the coals
+0919	kotban	branch	noun	compound: stone + burn	charcoal is dovban
+0920	hëmos	proto		inherited from *hëmos	court: an office and its marks
+0921	rulzavon	branch	noun	compound: tooth + knife, worn down	
+0922	arukot	branch	noun	compound: claw + stone	a nail's head is the commonest gift to the mountain
+0923	lakeh	branch	noun	derived: beat with a hammer + the place ending	the Hunkhē word was refused
+0924	fazhem	branch	noun	derived: breath + -em (tool)	
+0926	nini	branch	noun	loan from 8.1 (niŋ, older *niŋi), old	the older home word is sebes "buy-sell"
+0927	seb-	proto		inherited from *seb-	reversed: bes- "sell"
+0928	bes-	proto	verb	inherited from *bes- (the family article)	reversed: seb- "buy"
+0929	sebtob	branch	noun	compound: buy + hand	fingers touched under a cloak
+0930	zemba	branch	noun	loan from 20.1 (coined in its sounds: *dzemba), old	
+0932	dëgtis-	branch	verb	compound: debt + give, worn down	
+0933	sebeseh	branch	noun	derived: buy + sell + the place ending	the word turns on itself: seb and bes
+0934	sebul	branch	noun	derived: buy + -ul	
+0935	raya	branch	noun	loan from 17.1 (raya), old	
+0936	faldir-	branch	verb	compound: heavy + see, worn down	
+0938	kegi	proto	noun	drift: once "weigh"	weigh > what the scales leave over
+0940	dëgtumar	branch	noun	compound: road + herd, worn down	
+0941		gap		gap	money is left with a clan's speaker, or not at all
+0942	narit	branch	noun	loan from 17.1 (coined in its sounds: *hnarit), old	the Hirkhē smiths have clans instead; said of town crafts
+0943	bin	proto	noun	drift: once "oath"	oath > contract
+0945	varuk-	proto	verb	drift: once "contract"	make a contract > hire
+0946	mudar	proto	noun	inherited from *mudar (a new root)	
+0947	mudhënol	branch	noun	compound: boat + big, worn down	
+0950	runem	branch	noun	derived: mix, stir + -em (tool)	
+0952	gosi	branch	noun	loan from 38.1 (gosi), old	
+0953	nasat	branch	noun	loan from 17.1 (coined in its sounds: *ŋasat), old	
+0954	dopal	branch	noun	loan from 8.1 (coined in its sounds: *dópal), old	
+0957	0507	same		same word as wide water crossing, ferry place	
+0959	0117	same		same word as nail, claw	claw > hook
+0963	hevrun-	branch	verb	compound: water + stir	
+0965	vap-	proto	verb	drift: once "lie"	lie down > sink
+0966	0675	same		same word as ruin	
+0968	ovep	proto		inherited from *ovep	foreign rulers; the people's own have titles
+0969	lakkabol	branch	noun	compound: forge + head	first of the forge-masters; in the pilgrim towns the first speaker, lëgul
+0971	hërul	branch	noun	derived: follow + -ul	
+0972	0102	same		same word as head	head > lord
+0973	xezel	proto		inherited from *xezel	the forge-masters' table
+0975	0090	same		same word as grandparent	any person over a hundred
+0976	suv	proto	noun	drift: once "elder"	elder > judge; duels and grazing suits are judged by the old
+0977	talgo	branch	noun	loan from 20.1 (coined in its sounds: *talgo), old	
+0978	bërad	proto	noun	drift: once "custom"	custom > the customary due > tax
+0980	lëgkot	branch	noun	compound: say + stone	cut on bronze or stone
+0981	hëxif	proto	noun	drift: once "path"	path > custom; also rite
+0982	suveh	branch	noun	derived: judge + the place ending	
+0983	dirul	branch	noun	derived: see + -ul	only one who saw; a tracker's word counts for less, hearsay for nothing
+0984	tobubes	branch	noun	compound: hand + ground, worn down	the palm flat on warm ground; one sworn on cold ground does not hold
+0985	sitlif	branch	noun	compound: take + dark	
+0986	tobmozh	branch	noun	loan from Family 43, named by the look of the sign: a hand closing	made of home words
+0988	sheyan	branch	noun	loan from 17.1 (ŝeyã), old	
+0989	gëztis	branch	noun	compound: cattle + give, worn down	
+0990	mozheh	branch	noun	derived: shut + the place ending	
+0991	zhomal	branch	noun	derived: open + -al	
+0992	limuẓ	proto	noun	drift: once "free person"	free person > freed man > servant; a polite word that sank
+0993	gimdirun	branch	noun	compound: floor + person, worn down	one who has stood on the giving-floor
+0994	nishi	branch	noun	loan from 17.1 (hniŝi), old	
+0995	okentob	branch	noun	compound: land + hand, a fourth	
+0996	okenzal	branch	noun	compound: land + new, worn down	
+0997	vob	proto	noun	drift: once "interpreter"	interpreter > envoy
+0999	kabrazuk	branch	noun	compound: head + ring, worn down	a plain band of dark bronze
+1000	x1	same		same word as owner's brand or ear-cut	the owner's brand pressed in bronze
+1001	basa	branch	noun	loan from 8.1 (bása), old	
+1002	dirkav	branch	noun	compound: person + count, worn down	
+1003	dukab-	proto	verb	drift: once "heir"	heir > inherit
+1004	em-	branch	verb	loan from 8.1 (em), old	
+1007	tivlëgun	branch	noun	derived: ask + -un	
+1008	zorke	branch	noun	loan from 20.1 (coined in its sounds: *dzorke), old	
+1009	velel	proto		inherited from *velel	reversed in the duels: liluv, a joke-word for a noisy peace
+1010	velsharuk	branch	noun	compound: war + day, worn down	
+1011	velgazul	branch	noun	compound: war + full herd, worn down	
+1012	velelul	branch	noun	derived: war + -ul	
+1013	kabtob	branch	noun	loan from Family 43, named by the look of the sign: a fist above the head	also a guard hired by a caravan; made of home words
+1015	shirdasi	branch	noun	loan from 17.1 (ŝirdasi "tracker, judge"), old	
+1016	shirul	branch	noun	derived: track + -ul	
+1018	tobzavon	branch	noun	loan from Family 43, named by the look of the sign: the hand as a blade	made of home words
+1019	dëgaz	proto	noun	inherited from *dëgaz	
+1020	singa	branch	noun	loan from 17.1 (sĩŋga), old	
+1021	tobdagiv	branch	noun	compound: arm + wall	
+1022	kottavël	branch	noun	compound: stone, metal + skin	
+1023	shuzhorav	branch	noun	compound: fire + spear	new; the older name for the same thing in some towns is a loan; the smiths who copied it named it
+1024	shuzhfush	branch	noun	compound: fire + dust	
+1025	lashek	branch	noun	derived: vent + small	"little vent"
+1026	hik	proto	noun	drift: once "shut"	shut > shut in, siege
+1028	sani	branch	noun	loan from 17.1 (sani), old	reversed: inas "defeat"
+1029	inas	late	noun	derived: reversed by ear from sani "victory"	reversed: sani "victory"; a loan turned round; made in the word duels
+1030	nega	branch	noun	loan from 17.1 (hnega), old	
+1033	xagol	proto	noun	drift: once "price"	price > ransom
+1036	gëldir	branch	noun	compound: be silent + see	
+1037	0231	same		same word as scratch	scratch > write
+1038	dirlëg-	branch	verb	compound: see + say	a text is said aloud
+1039	kezhek	branch	noun	derived: brand + small	
+1040	nestumar	branch	noun	compound: leaf + herd	
+1041	irazhul	branch	noun	derived: scratch, write + -ul	
+1042	jila	late	noun	loan from Retachiw (jila), late	
+1044	vohul	branch	noun	derived: teach + -ul	
+1045	jila hënul	late	noun	loan from Retachiw (jila) + home "big"	
+1046	nevur	branch	noun	loan from 8.1 (coined in its sounds: *nevúr), old	
+1047	okenrur	branch	noun	compound: land + paint	
+1048	kavkezh	branch	noun	compound: count + brand	notches: one stroke, two, three, then a hand
+1049	sharukkav	branch	noun	compound: day + count	
+1050	dopem	branch	noun	derived: heal + -em (tool)	
+1051	xovër	proto	noun	inherited from *xovër	
+1052	hovërdak	branch	noun	compound: healer + cut	
+1053	sen	late	noun	loan from Retachiw (sen), late	learned; people say fol
+1054	nëxam	proto		inherited from *nëxam	court in most places; a word nobody says aloud in the quarantine towns
+1055	folzav	branch	noun	compound: hot + come	
+1056	kabfol	branch	noun	compound: head + hot, worn down	
+1057	oxom	proto	noun	drift: once "story"	story > history; "story" is now nuzë, once "history": the two words changed places
+1058	0887	same		same word as cloth	weave > compose
+1059	kodil	proto		inherited from *kodil	also a chant
+1060	nugëlek	branch	noun	derived: silence, secret register + small	
+1062	x3	same		same word as speech	of any people; a foreign one is also laga "tongue"
+1064	hangeler	branch	noun	compound: two + mouth	"two mouths"
+1067	vushelod	branch	noun	compound: rope + sing, worn down	
+1069	ven	proto	noun	inherited from *ven	
+1070	venkeb	branch	noun	compound: mask + play	
+1072	0226	same		same word as cut	
+1073	rurun	branch	noun	derived: paint + -un	
+1075	kebun	branch	noun	derived: play + -un	
+1076	kerkeb	branch	noun	compound: bone + play, worn down	
+1077	bahut	proto	noun	drift: once "battle"	battle > wrestling
+1080	ṣirav	proto		inherited from *ṣirav	at court any gift must be answered within the year
+1081	nuzë	proto	noun	drift: once "history"	history > story; see "history"
+1085	dëgur kotlif	late	noun	compound: road + iron, late	
+1086	lashgëzam	late	noun	compound: steam vent + cow, late	"vent-cow"; it drinks, breathes steam and must be fed
+1087	lashmudar	late	noun	compound: steam vent + boat, late	
+1088	vushlëgun	late	noun	compound: rope + speech, late	
+1089	nesnuzë	late	noun	compound: leaf + story, late	seen in the towns only
+1090	lajih hënul	late	noun	compound: forge + big, late	
+1091	neschezh	late	noun	compound: leaf + brand, late	
+1092	filrurun	late	noun	compound: light + picture, late	
+1093	neszhomih	late	noun	compound: leaf + gate, late	
+1094	dirul chezh	late	noun	compound: one who sees + brand, late	an officer who looks at goods and stamps them
+1096	nabtis	branch	noun	compound: name + give, worn down	done on warm ground in the first year
+1097	gursor	branch	noun	compound: first + stand, worn down	the first night stood alone on the floor, at about fourteen
+1098	shelun	branch	noun	derived: tie + -un	
+1099	ṣëbol	proto		inherited from *ṣëbol	the one who moves is presented on the new mountain's floor
+1103	lebur	proto		inherited from *lebur	court; at home vosrul
+1104	tov	proto	noun	inherited from *tov	
+1105	vemof	proto		inherited from *vemof	given back: laid on cooling lava, lowered into a vent, buried in salt or in warm mud
+1106	subëk	proto		inherited from *subëk	the walk up the mountain with the dead
+1107	rëron	proto	noun	inherited from *rëron	
+1109	0349	same		same word as year	
+1110	nablof	branch	noun	compound: name + cool, worn down	
+1111	xegel	proto		inherited from *xegel	heat in the face; also "blush" as a noun
+1112	gaxul	proto		inherited from *gaxul	also the turn one stands on the floor
+1115	sawa	branch	noun	loan from 8.1 (sáwa), old	
+1117	lofiret	branch	noun	compound: cool + wait	
+1119	unu	branch	noun	loan from 8.1 (uŋ, older *uŋu), old	not always a fault
+1121	gënun	branch	noun	derived: know + -un	
+1122	vëris	proto		inherited from *vëris	reversed: siruv "curse"
+1123	toblif	branch	noun	compound: hand + dark	"the hidden hand", from counting under a cloak
+1124	bil	proto		inherited from *bil	false mirror: read backwards it is lib- "dig"
+1126	nugruan	branch	noun	compound: backwards + guest, worn down	talking backwards in front of a guest is the model of all insults
+1129	lofun	branch	noun	derived: cool + -un	
+1130	fengaz	branch	noun	compound: full + herd, worn down	reversed in part: nefgaz "poor"
+1133	ziven	proto	noun	drift: once "heat"	heat > danger
+1134	x4	same		same word as silence	
+1135	1129	same		same word as peace of mind	coolness: not to burn, not to hurry, not to be a weight on others
+1136	azhur	proto		inherited from *azhur	any people's god; one's own mountain is Vosar and is never called this
+1137	boẓ	proto	noun	drift: once "grandchild"	grandchild > small spirit of a pool or vent
+1138	nexed	proto		inherited from *nexed	old; the people fear few. Said of a mountain that is not theirs
+1139	nagi	proto	noun	loan from Hunkhē *hnagi, before the branches parted	
+1140	0076	same		same word as name	name = soul; it can be turned round
+1142	këkos	proto		inherited from *këkos	they serve in the mountain's household
+1143	viẓ	proto		inherited from *viẓ	those whose mountain is dead
+1144	luta	branch	noun	loan from 17.1 (luta), old	the warmth that is not heat
+1145	daṣ	proto		inherited from *daṣ	a hot place feels the same to most people, and the two are often confused
+1146	folubes	branch	noun	compound: hot + ground	also "to be trusted": the ground on which an oath holds
+1147	nefubes	branch	noun	compound: empty + ground	also "false, uneasy"; a body is tired and hungry there
+1148	kavuẓ	proto		inherited from *kavuẓ	the hum in the soles of the feet
+1149	nagal	branch	quality	derived: ghost + -al	
+1151	nefsit	branch	noun	compound: empty + take	"taking out of nothing"; moving heat is not counted as magic
+1153	folsit	branch	noun	compound: heat + take	one who takes warmth from sleepers
+1155	lide	branch	noun	loan from 8.1 (lidé), old	the Hirkhē have none: their dead are at home
+1156	hurës	proto		inherited from *hurës	many are; the word is praise in a smith
+1158	gësol	proto		inherited from *gësol	also a well-made tool
+1160	sirëv	proto	noun	inherited from *sirëv (the family article)	reversed: voris "luck"
+1161	toblof	branch	noun	compound: hand + cool	the common blessing: a cool hand on a hot forehead. One vowel away from toblif "fate"
+1163	bob	proto		inherited from *bob	a mountain that has been quiet for an age
+1164	kol	proto		inherited from *kol	learned; every hot place has at least two
+1166	zhomnuk	branch	noun	compound: open + far	
+1167	lifdir-	branch	verb	compound: dark + see	
+1168	neflak-	branch	verb	compound: empty + beat, forge	"forge without metal"
+1170	fushtosh-	branch	verb	compound: dust + become	
+1173	tisav-	branch	verb	compound: give + eat	also "remember"
+1174	nefav-	branch	verb	compound: empty + eat	also "leave unremembered"
+1176	fës-	proto		inherited from *fës-	foreign practice: one does not call Grandmother, one goes to her
+1178	duẓ-	proto	verb	drift: once "put out (a fire)"	put out a fire > kill for good; a grave word
+1179	dere-	branch	verb	loan from 8.1 (deré), old	
+1180	sirlesh-	branch	verb	compound: curse + untie, worn down	
+1182	ubisrod	late	noun	compound: ground + down, late	learned
+1183	ludafil	late	noun	compound: luda + clear, late	learned
+1184	0887	same		same word as cloth	weave > pattern; learned in this sense
+1185	fushtushun	late	noun	derived: wear away + -un, late	learned
+1186	dazhun	late	noun	derived: stay + -un, late	learned
+1187	izhmun	late	noun	derived: bind + -un, late	learned
+1188	ludahosu	late	noun	compound: luda + smith, late	learned
+1189	dovluda	late	noun	compound: wood + luda, late	
+1190	gësulhosu	late	noun	compound: enchanted thing + smith, late	
+1191	ludagëzam	late	noun	compound: luda + cow, late	
+1192	ludagëlun	late	noun	compound: luda + river, late	learned
+1193	jilanabuk	late	noun	compound: school + name, late	
+1194	hënrav	late	noun	compound: big + go cold, late	"the great cooling"; in old songs shezh kurash "the red night"
+1195	folan	branch	noun	derived: hot + -an (plural)	"the hot ones": a human hand feels fevered. Not rude, but not polite; polite is tilvan "field people"
+1196	lofan	branch	noun	derived: cool + -an (plural)	"the cool ones, the well ones"; one person is lof dirun
+1197	lëgun lofnis	late	noun	phrase: speech + cool ones in the genitive	lëgun alone when no other speech is meant
+1198	shiran	proto	noun	derived: track + -an, in the proto-language	the Hunkhē, "the trackers"
+1199		gap		gap	a state is named by its mountain or its town, with nishi "realm" for the river kingdoms
+1200	vendirun	late	noun	compound: mask + person, late	
+1201	hannubat	branch	noun	compound: two + child	
+1202	dirnuk	branch	noun	compound: person + far, worn down	
+1203	1064	same		same word as interpreter	
+1204	teshhosu	branch	noun	compound: long ago + smith	
+1205	teshobin	late	noun	compound: long ago + ruin, late	
+1206	0569	same		same word as open sea	
+1207	0508	same		same word as earth, ground	earth > country > the known world
+1208	sharukkurash	branch	noun	compound: day + night	"day-night": the world has two faces, and every word a reverse
+1209	jilalëgun	late	noun	compound: school + speech, late	
+1210	tisfol-	branch	verb	compound: give + heat	
+1211	novi-	branch	verb	loan from 17.1 (coined in its sounds: *hnovi), old	to speak to one's mountain as to a relative
+1212	dakun	branch	noun	derived: cut + -un	part of every piece made: a nail's head, a blade's tang, the first block of salt
+1213	sonun	branch	noun	derived: slaughter + -un	
+1214	gholun	branch	noun	derived: promise + -un	
+1215	nefavun	branch	noun	derived: starve + -un	
+1216	cholve	branch	noun	loan from 20.1 (coined in its sounds: *čolve), old	
+1217	shartis	branch	noun	compound: day + give, worn down	
+1218	0981	same		same word as custom	
+1219	1059	same		same word as song	
+1220	0328	same		same word as smoke	
+1221	0853	same		same word as floor	floor > place of offering
+1222	fik	proto	noun	drift: once "picture"	picture > image of a power
+1223	lëgul	branch	noun	derived: say + -ul	"speaker"
+1224	1044	same		same word as teacher	
+1225	yusat	branch	noun	loan from 17.1 (coined in its sounds: *ŋusat), old	other faiths have them
+1226	0091	same		same word as grandchild	a grandchild of the mountain
+1227	nefvosar	branch	noun	compound: empty, without + grandparent	"one without a mountain"
+1228	ovezhrasov	branch	noun	compound: stranger + grandchild	a human smith laid on the floor as a grown man
+1229	neftozu	branch	noun	compound: without + hearth	"hearthless": one who says a hot place is only a place
+1230	kaa	branch	noun	loan from 17.1 (kaa "clean"), old	reversed: awak "impurity"
+1231	awak	late	noun	derived: reversed by ear from kawa "purity"	reversed: kawa "purity"; a loan turned round
+1232	lifsit	branch	noun	compound: dark + take	taking warmth unasked, the root of every wrong
+1233	hattis	branch	noun	compound: return + give, worn down	
+1234		gap		gap	nothing is written; each clan's oldest song, tozkudil, does the work
+1235	hattisal	branch	noun	derived: give back + -al	"the given back"
+1236	gimfol	branch	noun	compound: floor + hot, worn down	a floor warm at dawn when nobody stood on it
+1237	fubun	branch	noun	derived: go out + -un	the walking out of the vent
+1238	ravun	branch	noun	derived: go cold + -un	
+1239	vosarul	branch	noun	derived: "grandparent" in the dative case	"to Grandmother", gone home
+1240	0090	same		same word as grandparent	one's own mountain
+1241	0504	same		same word as hot spring	
+1242	0984	same		same word as oath	
+1243	hozsit	branch	noun	compound: not + take	
+1244	0896	same		same word as bead	
+1245	tisdëgor	branch	noun	compound: give + road	
+1246	rasovan	branch	noun	derived: grandchild + -an (plural)	"the Grandchildren"; *Hiroruhol*
+1247	shuzhtisan	branch	noun	compound: fire + give + -an (plural)	"fire-feeders", mocking, from humans' talk; *Gorharlakhu*
+1248	0090	same		same word as grandparent	"Grandmother": the clan's own hot place, a volcano, a spring or a salt pan; *Hiroru*
+1249	nubatan	branch	noun	derived: child + -an (plural)	her children: each vent, pool and lesser spring; *Sari Selyë*
+1250	1237	same		same word as the first beginning	the walking out of the vent, still glowing; *Hurtsu Biks*
+1251	kurashtis	branch	noun	compound: night + give	standing all night on the cold floor to give her the day's heat; *Muktsips*
+1252	ondor	branch	noun	compound: look + up	the morning look at her; *Kapin*
+1253	gelorësor	branch	noun	compound: noon + stand	standing barefoot at noon on a hot day; *Imëlkapri Hīms*
+1254	vosarmuz	branch	noun	compound: grandparent + wake	her waking, a different season for each household; *Gurarimëlka*
+1255	1223	same		same word as priest or keeper of rites	speaks for the clan to her and for her to the clan; *hirorukhornu*
+1256	lëgulan	branch	noun	derived: speaker + -an (plural)	the council of speakers of one great household; *Khornwëri Yōm*
+1257	0679	same		same word as shrine	the giving-floor; *tsipsdō*
+1258		gap		gap	nothing is kept at home; the mountain is outside the door
+1259	tozkodil	branch	noun	compound: hearth + song, worn down	the refuge song, each clan's oldest; *hirdōwatsi*
+1260	1129	same		same word as peace of mind	
+1261	1232	same		same word as sin, fault before the powers	
+1262	1239	same		same word as fate after death	*Hiroruwë twōl*, gone to Grandmother
+1263	1227	same		same word as stranger to the faith	
+1264	Gurdiris kadi es?	late	phrase	phrase: who-GEN NPST-you be	"Whose are you?"; the answer is a mountain's name; *Piri lāk?*
+1265	Ziris tob folbisih	late	phrase	phrase: I-GEN hand warm.ground-LOC	"my hand on warm ground"; *hirdōyims*
+1266	Lakut	late	name	derived: lakut "anvil"	the Anvil, greatest of the forge mountains; *Qasuntal*. In the pilgrim towns the holy place is Vosfil, the great pan, *Pasoru*
+1267	azhurkot	branch	noun	compound: god + stone, mountain	humans say "mountain-god" of what is a relative
+1268	kurashsit	branch	noun	compound: night + take	the night's taking: "Sit vani?" (may I take?) "Sit vadi." (take); *Mukdovar*
+1269	ufan	branch	noun	derived: wind + -an (plural)	"the Winds", the faith of the Hunkhē; *Hūlëri Lakhu*
+1270	nefshir	branch	noun	compound: without + scent	the wind that smells of nothing; *Nētnemar*
+1271	fëklëgul	branch	noun	compound: nose + speaker	wind-reader; *nētreta*
+1272	ufolon	branch	noun	compound: wind + tree	the wind-pole on the highest ground; *hūlala*
+1273	ruvgur	branch	noun	compound: rain + first	the first day of the rains, which both peoples keep; *Garpārnuri Imël*
+1274	fëkan	branch	noun	derived: nose + -an (plural)	"the Noses", mocking
+1275	fazduz	branch	noun	compound: cold + sit, worn down	the cold seat, an arm's length from everyone; *yaksips*
+1276	1137	same		same word as small local spirit	
+1277	gëzamamuv	branch	noun	compound: cow + smoke	the herd driven through smoke at the first rain
+1278	folgën	branch	noun	compound: heat + know	the sense of heat moving out of or into the body
+1279	folfub	branch	noun	compound: heat + go out	heat running out through the feet; the pleasant feeling of it
+1280		gap		gap	the body has no part that humans lack; the skin does the work
+1281	tavgom	branch	noun	compound: skin + wash, worn down	care of the skin before a cold night: water, then butterfat
+1282	foldazh	branch	noun	compound: heat + stay	heat that will not leave the body: the fear of every healer
+1283	tedsitul	branch	noun	compound: infant + take + -ul	insult: one who takes warmth from a child
+1284	1195	same		same word as human	
+1285	tozeh	branch	noun	derived: hearth + the place ending	home: wherever one's own warm ground is
+1286	0074	same		same word as infant	an infant not yet laid on the ground has no clan; after it nubat; after the first night alone gursur
+1287	0098	same		same word as clan, lineage	
+1288	shuzhfil	branch	noun	compound: fire + light	heat-colours, the smith's scale; see the seven words among the extras
+1289		gap		gap	no word for heatstroke or for the midday rest from the sun; of humans one says "the sun sat on him"
+x1	kezh	proto	noun	inherited from *kezh	meaning = owner's brand or ear-cut
+x2	xezh	proto	noun	inherited from *xezh	meaning = waterhole
+x3	lëgun	proto	noun	inherited from *lëgun	meaning = speech, language; reversed: nugël "silence"
+x4	nugël	proto	noun	inherited from *nugël	meaning = silence; reversed: lëgun "speech"; the secret register; a secret
+x5	gël-	proto	verb	inherited from *gël-	meaning = be silent; reversed: lëg- "say"
+x7	tabun	proto	noun	inherited from *tabun	meaning = parent; reversed: nubat "child"
+x8	xivan	proto	noun	inherited from *xivan	meaning = cross-cousin; one teases them and may marry them
+x9	ṣoru	proto	noun	inherited from *ṣoru	meaning = father's sister
+x10	kezel	proto	noun	inherited from *kezel	meaning = mother's brother
+x11	ṣaẓul	proto	noun	inherited from *ṣaẓul	meaning = raider
+x12	lëkor	proto	noun	inherited from *lëkor	meaning = vulture
+x13	golëv	proto	noun	inherited from *golëv	meaning = cattle pen
+x14	dalis	proto	noun	inherited from *dalis	meaning = butterfat
+x15	xires	proto	noun	loan from Hunkhē *ĥires, before the branches parted	meaning = suspicious stranger
+x16	ṣom-	proto	verb	inherited from *ṣom-	meaning = drive cattle
+x17	tazur-	proto	verb	inherited from *tazur-	meaning = duel with words
+x18	tazurun	branch	noun	derived: duel + -un	meaning = word duel at a waterhole
+x19	filit	late	noun	derived: reversed by ear from tilif "field"	meaning = bush, wild land; reversed: tilif "field"
+x20	hatobshid	branch	number	compound: two hands + three	meaning = eleven
+x21	shidob	branch	number	compound: three + hand, worn down	meaning = twelve
+x22	shidub vel	late	number	compound: three hands + one	meaning = thirteen
+x23	shidub han	late	number	compound: three hands + two	meaning = fourteen
+x24	shidub shid	late	number	compound: three hands + three	meaning = fifteen
+x25	rozh	proto	number	inherited from *rozh	meaning = sixteen, a hand of hands
+x26	han rozh	late	number	compound: two + sixteen	meaning = thirty-two
+x27	shid rozh	late	number	compound: three + sixteen	meaning = forty-eight
+x28	gazul	proto	number	inherited from *gazul	meaning = sixty-four; a full herd
+x29	rozh rozh	late	number	compound: sixteen + sixteen	meaning = two hundred and fifty-six
+x30	kotshozh	branch	noun	compound: stone, metal + salt	meaning = bronze, metal that holds its shine
+x31	kotruzh	branch	noun	compound: metal + milk	meaning = molten metal
+x32	lakkot	branch	noun	compound: forge + stone	meaning = anvil
+x33	tobkot	branch	noun	compound: hand + metal	meaning = tongs
+x34	kotfoden	branch	noun	compound: metal + ash	meaning = slag
+x35	kotfush	branch	noun	compound: metal + dust	meaning = rust; the red god of the round-faith
+x36	lakruv	branch	noun	compound: forge + rain	meaning = sparks from the hammer
+x37	dovban	branch	noun	compound: wood + burn	meaning = charcoal
+x38	kothev	branch	noun	compound: metal + water	meaning = quenching trough
+x39	kotnëp-	branch	verb	compound: metal + drink	meaning = quench
+x40	kotzum	branch	noun	compound: metal + sleep	meaning = slow cooling in the ash, annealing
+x41	kotum	branch	noun	compound: metal + heart	meaning = ore; the good part of a stone
+x42	zavgad	branch	noun	compound: knife + foot, worn down	meaning = tang of a blade
+x43	hevkot	branch	noun	compound: water + stone	meaning = mould for casting
+x44	lifshezh	branch	noun	compound: dark + red	meaning = heat-colour 1: the first red, seen only in shadow
+x45	zurëshezh	branch	noun	compound: blood + red	meaning = heat-colour 2: blood red
+x46	fizhshezh	branch	noun	compound: berry + red	meaning = heat-colour 3: berry red, for bending
+x47	guvshezh	branch	noun	compound: ember + red	meaning = heat-colour 4: ember orange, for beating out
+x48	dalshezh	branch	noun	compound: butterfat + red	meaning = heat-colour 5: butter yellow, for joining bronze
+x49	voharfil	branch	noun	compound: sun + light	meaning = heat-colour 6: noon white, for welding iron
+x50	hevfil	branch	noun	compound: water + light	meaning = heat-colour 7: past white, when the metal runs and is lost
+x51	dazhfol	branch	noun	compound: stay + hot	meaning = the warm place left where someone has lain
+x52	sitrevof	branch	noun	compound: take + around	meaning = the ring of cold round a sleeper on a cold night
+x53	nëpubes	branch	noun	compound: drink + ground	meaning = ground that drinks heat; a good place to work at noon
+x54	kotmozh	branch	noun	compound: stone + shut	meaning = ground that gives heat back; a bad place at noon
+x55	folsok-	branch	verb	compound: heat + carry	meaning = cool someone by sitting close
+x56	tavlamub	branch	noun	compound: skin + scar, worn down	meaning = frost-scar on the shoulders, the mark of a hired giver
+x57	tobfil	branch	noun	compound: hand + white	meaning = frost-hand: a poor person who stands the night-giving for a rich one; *Yakpakhë*
+x58	ravvosar	branch	noun	compound: go cold + grandparent	meaning = casting off: the mountain has gone cold toward a person; *Yaknims*
+x59	vosrav	branch	noun	compound: grandparent + go cold	meaning = a mountain that has died; *Yakgor*
+x60	negavun	branch	noun	compound: peace + food, worn down	meaning = peace feast between two mountains' clans; *Dūri Ips*
+x61	vëbkodil	branch	noun	compound: quarrel + song	meaning = quarrel song, the record of eruptions; *Koswatsika*
+x62	vosargurë	branch	noun	compound: grandparent + meal	meaning = the clan's feast on food cooked by the mountain; *Sari Yōm*
+x63	solabuzh	branch	noun	compound: hot spring + mud	meaning = the warm mud where the sick are laid; *hirkutë*
+x64	tisgimul	branch	noun	derived: giving-floor + -ul	meaning = floor-keeper; *tsipsdōsopnu*
+x65	vosfil	branch	noun	compound: grandparent + white	meaning = the great salt pan, the White One; *Pasoru*
+x66	Vosar Zumal	late	name	phrase: grandparent + sleep + -al	meaning = the Sleeper, the best-loved mountain; *Lomoru*
+x67	Han Tonban	late	name	phrase: two + younger sibling + plural	meaning = "the two sisters", two mountains in feud; *Rō Ēkwë*
+x68	ruvsokul	branch	noun	compound: rain + carrier	meaning = the wet wind that opens the rains; *Garpārnu*
+x69	ufbah	branch	noun	compound: wind + dry	meaning = the easterly of the dry season; *Dokhhūl*
+x70	shirhanal	branch	noun	compound: smell + second	meaning = the second nose that must agree before a thing is known; *Nēt Rō*
+x71	dirtisan	branch	noun	compound: see + give + -an (plural)	meaning = "those given to see", the people of the book of signs; *Rettsirarë*
+x72	kezhekan	branch	noun	derived: letter + -an (plural)	meaning = the twenty-nine signs that are its gods; *jitstsika*
+x73	jila nefseptub	late	noun	phrase: school + without + price	meaning = bench-house, its school and temple; *sipssota*
+x74	debotgal	branch	noun	compound: goat + find	meaning = the night of the lost goat; *Retarri Muk*
+x75	vowul chezhjan	late	noun	phrase: teacher + signs	meaning = teacher of the signs; *yuna*
+x76	nesfil nef	late	noun	phrase: white leaf + empty	meaning = the page with nothing on it; *Nemar Jits*
+x77	fogatan	branch	noun	derived: round + -an (plural)	meaning = "the round ones", the faith of what goes round; *Tsutlakhu*, among its own people *Kol*
+x79	avulan	branch	noun	derived: eat + -ul + -an (plural)	meaning = "the Eaters", the gods of the round-faith; *Epnwë*
+x81	ovodzhom	branch	noun	compound: granary + open	meaning = the feast when every store is emptied; *Pumiwahar*
+x82	rifbush	branch	noun	compound: garden + grave	meaning = the garden where the round-faith lays its dead; *hōsral*
+x83	hari	branch	noun	loan from 17.2 (hari), old	meaning = the smell of the first grass after rain
+x84	tuzi	branch	noun	loan from 17.2 (tuzi), old	meaning = the smell of an abandoned camp
+x85	tilefan	branch	noun	derived: field + -an (plural)	meaning = "field people": the polite word for human farmers
+x86	tak-	branch	verb	derived: reversal of kat- "fold"	meaning = unfold, spread out; reversed: kat- "fold"
+x87	rav-	branch	verb	derived: reversal of var- "light a fire"	meaning = go cold, be left to cool; reversed: var- "light (a fire)"
+x88	zavazun	branch	noun	derived: turn + -un	meaning = a word said backwards; the turning of a word
+x89	hevdor	branch	noun	compound: water + up	meaning = water-lift, a pole with a skin bucket
+x91	shikul	branch	noun	derived: hold + -ul	meaning = keeper, miser: the round-faith's word for a sinner; *tsapnu*
+x92	tobtoban	branch	noun	derived: hand + hand + -an (plural)	meaning = "the four-handed", the Yappakhkhē, whose sign language the caravans use
+x93	kezhul	branch	noun	derived: brand + -ul	meaning = the brander, who marks beasts and bronze
+x94	lakkodil	branch	noun	compound: beat + song	meaning = hammer song, sung to keep two smiths in time
+x95	foldev	branch	noun	compound: heat + flee	meaning = the shimmer over hot ground
+x96	solek	branch	noun	derived: hot spring + small	meaning = a pool that smokes at dawn
+x97	uflag	branch	noun	compound: wind + lose	meaning = hour with no wind, when Hunkhē neighbours stay at home
+x98	dulum	branch	noun	unknown, perhaps from an older people of the vents	meaning = yellow crust round a vent
+x100	vusar	late	noun	derived: reversed by ear from rasuv "grandchild"	meaning = playful "granny", said to a bossy small girl. Reversed by ear; the inherited partner is vosar
+x101	adul	late	noun	derived: reversed by ear from luda "mana, as common people name it"	meaning = the tired hunger one feels on thin ground
+x102	duvu	late	noun	derived: reversed by ear from ovud "granary"	meaning = an empty store; a boaster
+x103	abmiz	late	noun	derived: reversed by ear from zemba "money, coin"	meaning = bad coin
+x104	alij	late	noun	derived: reversed by ear from jila "school"	meaning = someone without schooling; a truant

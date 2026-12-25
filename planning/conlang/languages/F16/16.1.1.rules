@@ -1,0 +1,81 @@
+# 16.1.1, the speech of the forge country, the salt roads and the pilgrim towns: from Proto-16.1 to today.
+# Every law but the last is a mirror law: it asks what stands beside a sound, never on which side.
+# So a root and its reverse change alike, and reversal pairs stay pairs (law 8 is exact in three syllables, not in four). Law 10 alone looks at the stress,
+# which always sits on the first syllable, and so it treats a word and its reverse differently.
+V = i e ë a o u
+F = i e
+L = p b m f v w
+H = ʃ ʒ c ɟ
+Vl = p t k c
+Vd = b d g ɟ
+B = b d g v z ʒ ɟ
+P = p t k f s ʃ c
+# (spelling) digraphs are written as single letters and written back at the end
+sh -> ʃ
+zh -> ʒ
+gh -> ɣ
+ts -> ʦ
+ch -> c
+# 1. k and g move forward beside i or e, before or after them: kezh > chezh, tëvak stays, gizhet > jizhet
+k -> c / _{F}
+k -> c / {F}_
+g -> ɟ / _{F}
+g -> ɟ / {F}_
+# 2. The new hushing sounds ch, j join the hushing set, and hissing harmony pulls s z after them: gizal > jizhal
+([ʃʒcɟ].*)s => \1ʃ
+([ʃʒcɟ].*)s => \1ʃ
+([ʃʒcɟ].*)z => \1ʒ
+([ʃʒcɟ].*)z => \1ʒ
+s(?=.*[ʃʒcɟ]) => ʃ
+z(?=.*[ʃʒcɟ]) => ʒ
+# 3. h is lost between vowels (kept at the edges of a word): vohar > vo.ar, but hab, bah
+h -> 0 / {V}_{V}
+# 4. gh melts into its neighbour vowel: y beside i or e, w beside o or u; it stays beside a and ë
+ɣ -> y / _{F}
+ɣ -> y / {F}_
+ɣ(?=[ou]) => w
+(?<=[ou])ɣ => w
+# 5. Two vowels that meet are parted by a glide: y if either is i or e, otherwise w
+(?<=[ie])(?=[ieëaou]) => y
+(?<=[ëaou])(?=[ie]) => y
+(?<=[ëaou])(?=[ëaou]) => w
+# 6. Voiceless stops are voiced between vowels: tëvador < tëvat-or
+{Vl} -> {Vd} / {V}_{V}
+# 7. ë takes the colour of its neighbour: i beside a hushing sound or y, o beside a lip sound
+ë(?=[ʃʒcɟy]) => i
+(?<=[ʃʒcɟy])ë => i
+ë(?=[pbmfvw]) => o
+(?<=[pbmfvw])ë => o
+# 8. In a word of three or more syllables the second vowel drops between single consonants: gëzaman > gëzman
+(#[^ieëaou]*[ieëaou][^ieëaou])[ieëaou](?=[^ieëaou#][ieëaou]) => \1
+# 9. Clusters: twins become one; a voiced stop or hiss loses its voice beside a voiceless one, on either side
+([^ieëaou])\1 => \1
+b(?=[ptkfsʃc]) => p
+(?<=[ptkfsʃc])b => p
+d(?=[ptkfsʃc]) => t
+(?<=[ptkfsʃc])d => t
+g(?=[ptkfsʃc]) => k
+(?<=[ptkfsʃc])g => k
+z(?=[ptkfsʃc]) => s
+(?<=[ptkfsʃc])z => s
+ʒ(?=[ptkfsʃc]) => ʃ
+(?<=[ptkfsʃc])ʒ => ʃ
+v(?=[ptkfsʃc]) => f
+(?<=[ptkfsʃc])v => f
+ɟ(?=[ptkfsʃc]) => c
+(?<=[ptkfsʃc])ɟ => c
+([^ieëaou])\1 => \1
+# 10. Outside the first (stressed) syllable e and o rise to i and u: horel > horil, rasov > rasuv
+(#[^ieëaou]*)e => \1E
+(#[^ieëaouE]*)o => \1O
+e -> i
+o -> u
+E -> e
+O -> o
+# (spelling) written back
+ʃ -> sh
+ʒ -> zh
+ɣ -> gh
+ʦ -> ts
+c -> ch
+ɟ -> j

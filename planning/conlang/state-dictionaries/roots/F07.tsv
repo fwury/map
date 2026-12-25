@@ -1,11 +1,11 @@
 id	meaning	proto	source
-0001	I	t'roch	bank
-0002	you (one)	rib	bank
-0003	he, she, it	xtuq'	bank
-0004	we (with you)	lal	bank
-0005	we (without you)	buj	bank
-0006	you (many)	q'uq	bank
-0007	they	brib	bank
+0001	I	ni	attested: fixed by a finished language
+0002	you (one)	ak	attested: fixed by a finished language
+0003	he, she, it	sul	attested: fixed by a finished language
+0004	we (with you)	nit	attested: fixed by a finished language
+0005	we (without you)	nit	attested: fixed by a finished language
+0006	you (many)	akir	attested: fixed by a finished language
+0007	they	sultzi	attested: fixed by a finished language
 0008	this	tz'amuq	bank
 0009	that	uk'	bank
 0010	who	q'etal	bank
@@ -14,7 +14,7 @@ id	meaning	proto	source
 0013	when	ab	bank
 0014	how	t'rob	bank
 0015	why	wuch'	bank
-0016	not	xeq	bank
+0016	not	tzum	attested: fixed by a finished language
 0017	no	dem	bank
 0018	yes	limu	bank
 0019	and	rot	bank
@@ -39,16 +39,16 @@ id	meaning	proto	source
 0039	never	prulk	bank
 0040	already	ch'uq	bank
 0041	self	k'ich	bank
-0042	one	qux	bank
-0043	two	uch'	bank
-0044	three	qot'	bank
-0045	four	xib	bank
-0046	five	tzil	bank
-0047	six	k'it	bank
-0048	seven	k'roch'	bank
-0049	eight	p'om	bank
-0050	nine	k'ran	bank
-0051	ten	tax	bank
+0042	one	tzol	attested: fixed by a finished language
+0043	two	p'ar	attested: fixed by a finished language
+0044	three	k'ex	attested: fixed by a finished language
+0045	four	nob	attested: fixed by a finished language
+0046	five	xop	attested: fixed by a finished language
+0047	six	t'aro	attested: fixed by a finished language
+0048	seven	q'enu	attested: fixed by a finished language
+0049	eight	bret	attested: fixed by a finished language
+0050	nine	sk'ul	attested: fixed by a finished language
+0051	ten	kwet	attested: fixed by a finished language
 0052	twenty	k'wal	bank
 0055	half	tz'och'	bank
 0056	first	geq	bank
@@ -78,12 +78,12 @@ id	meaning	proto	source
 0081	guest	leb	bank
 0082	neighbour	xelam	bank
 0083	crowd	ner	bank
-0084	mother	k'ram	bank
-0085	father	al	bank
+0084	mother	nan	attested: fixed by a finished language
+0085	father	ib	attested: fixed by a finished language
 0086	elder sibling	imar	bank
 0087	younger sibling	lep'	bank
-0088	son	Ch'ik'	bank
-0089	daughter	kwob	bank
+0088	son	chet	attested: fixed by a finished language
+0089	daughter	ruk	attested: fixed by a finished language
 0090	grandparent	bil	bank
 0091	grandchild	iqam	bank
 0092	mother's sibling	prul	bank
@@ -150,7 +150,7 @@ id	meaning	proto	source
 0153	taste	k'waw-	bank
 0154	eat	p'ak-	attested: eat
 0155	drink	ruq-	attested: drink
-0156	bite	ket-	bank
+0156	bite	druq'-	attested: fixed by a finished language
 0157	chew	jak'-	bank
 0158	swallow	tzeb-	bank
 0159	suck	ir-	bank
@@ -340,14 +340,14 @@ id	meaning	proto	source
 0343	yesterday	krilk	bank
 0344	today	qap	bank
 0345	tomorrow	dik'	bank
-0347	month (great moon)	Ch'is	bank
+0347	month (great moon)	Q'emal	attested: fixed by a finished language
 0348	round of the small moon	jilka	bank
 0349	year	brun	attested: year
 0350	season	k'wir	bank
 0351	dry season	bur	bank
 0352	wet season	brap'	bank
 0353	winter	xut'	attested: winter
-0354	spring	ch'il	attested: spring
+0354	spring	(none: say "the year's coming")	attested: fixed by a finished language
 0355	summer	lab	attested: summer
 0356	autumn	spetap'	bank
 0357	age, era	diqu	bank
@@ -362,7 +362,7 @@ id	meaning	proto	source
 0366	thin	t'rab	bank
 0367	deep	spux	bank
 0368	shallow	tzik'	bank
-0369	full	ruk	bank
+0369	full	gudar	attested: fixed by a finished language
 0370	empty	q'ob	bank
 0371	heavy	chel	bank
 0372	light in weight	jit'	bank
@@ -423,14 +423,14 @@ id	meaning	proto	source
 0427	broken	gup	bank
 0428	left	tz'ik'	bank
 0429	right	doq	bank
-0430	white	disa	bank
-0431	black	imaq	bank
-0432	red	lich	bank
-0433	green	ax	bank
-0434	yellow	tz'uk'	bank
-0435	blue	gub	bank
-0436	brown	pruk'	bank
-0437	grey	ruk'	bank
+0430	white	p'ul	attested: fixed by a finished language
+0431	black	tz'ek	attested: fixed by a finished language
+0432	red	brax	attested: fixed by a finished language
+0433	green	tzar	attested: fixed by a finished language
+0434	yellow	k'eru	attested: fixed by a finished language
+0435	blue	xem	attested: fixed by a finished language
+0436	brown	gub	attested: fixed by a finished language
+0437	grey	xem	attested: fixed by a finished language
 0438	violet	bir	bank
 0439	spotted	t'et	bank
 0440	striped	sp'oq	bank
@@ -465,7 +465,7 @@ id	meaning	proto	source
 0469	river	q'ub	attested: river
 0470	great river	diw	bank
 0471	stream, brook	t'ar	bank
-0472	spring, source	t'um	bank
+0472	spring, source	ch'il	attested: fixed by a finished language
 0473	seasonal stream, dry bed	tat	bank
 0474	headwaters	k'ek	bank
 0475	tributary	chul	bank
@@ -756,7 +756,7 @@ id	meaning	proto	source
 0807	oil	lew	attested: oil
 0808	oil tree	k'ol	attested: oil tree
 0809	flour	t'ux	attested: flour
-0810	bread or the staple dish	Ch'iqu	bank
+0810	bread or the staple dish	buq	attested: fixed by a finished language
 0811	porridge	ob	bank
 0812	soup	uk	bank
 0813	meat	dop'	bank
@@ -894,10 +894,10 @@ id	meaning	proto	source
 0978	tax	tzuqal	attested: tax
 0979	tribute	litu	bank
 0980	law	sim	attested: law
-0981	custom	gemab	bank
+0981	custom	sim	attested: fixed by a finished language
 0982	court of law	qach'	bank
 0983	witness	ilkal	attested: witness
-0984	oath	prilku	bank
+0984	oath	k'ropal	attested: fixed by a finished language
 0985	crime	chep	bank
 0986	theft	won	bank
 0987	murder	chiq	bank
@@ -1023,7 +1023,7 @@ id	meaning	proto	source
 1141	breath-soul, if separate	kwik'	bank
 1142	the remembered dead	osu	bank
 1143	the forgotten dead	xtitz	bank
-1144	mana, as common people name it	spimet	bank
+1144	mana, as common people name it	kiqu	attested: fixed by a finished language
 1145	mana well	spach	bank
 1146	dense, strong ground	krul	bank
 1147	thin, bad ground	lot	bank

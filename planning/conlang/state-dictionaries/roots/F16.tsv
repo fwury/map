@@ -1,11 +1,11 @@
 id	meaning	proto	source
-0001	I	xukal	bank
-0002	you (one)	fiṣ	bank
-0003	he, she, it	halur	bank
-0004	we (with you)	tëzid	bank
-0005	we (without you)	tarup	bank
-0006	you (many)	ṣolan	bank
-0007	they	heror	bank
+0001	I	zir	attested: fixed by a finished language
+0002	you (one)	fe	attested: fixed by a finished language
+0003	he, she, it	ox	attested: fixed by a finished language
+0004	we (with you)	zirfe	attested: fixed by a finished language
+0005	we (without you)	zirox	attested: fixed by a finished language
+0006	you (many)	feox	attested: fixed by a finished language
+0007	they	oxan	attested: fixed by a finished language
 0008	this	vëban	bank
 0009	that	tad	bank
 0010	who	lobir	bank
@@ -14,7 +14,7 @@ id	meaning	proto	source
 0013	when	oren	bank
 0014	how	rul	bank
 0015	why	tëdos	bank
-0016	not	rum	bank
+0016	not	xoz	attested: fixed by a finished language
 0017	no	losu	bank
 0018	yes	gereb	bank
 0019	and	dilam	bank
@@ -42,14 +42,14 @@ id	meaning	proto	source
 0042	one	vel	attested: one
 0043	two	xan	attested: two
 0044	three	ṣid	attested: three
-0045	four	sin	bank
-0046	five	gel	bank
-0047	six	zon	bank
-0048	seven	gez	bank
-0049	eight	kozër	bank
-0050	nine	aluṣ	bank
-0051	ten	naru	bank
-0052	twenty	fozar	bank
+0045	four	tob	attested: fixed by a finished language
+0046	five	tob vel	attested: fixed by a finished language
+0047	six	tob xan	attested: fixed by a finished language
+0048	seven	tob ṣid	attested: fixed by a finished language
+0049	eight	xan tob	attested: fixed by a finished language
+0050	nine	xan tob vel	attested: fixed by a finished language
+0051	ten	xan tob xan	attested: fixed by a finished language
+0052	twenty	(compound sixteen + four)	attested: fixed by a finished language
 0055	half	zob	bank
 0056	first	gur	bank
 0057	last	vem	bank
@@ -65,7 +65,7 @@ id	meaning	proto	source
 0068	person	dirun	attested: person
 0069	man	xorel	attested: man
 0070	woman	zevi	attested: woman
-0071	child	savol	bank
+0071	child	nubat	attested: fixed by a finished language
 0072	boy	ṣëbon	bank
 0073	girl	ken	bank
 0074	infant	ted	bank
@@ -73,21 +73,21 @@ id	meaning	proto	source
 0076	name	nabuk	bank
 0077	a people, folk	ghëxon	bank
 0078	friend	vigal	attested: friend
-0079	enemy	gezul	bank
+0079	enemy	lagiv	attested: fixed by a finished language
 0080	stranger	vam	bank
 0081	guest	ruhan	attested: guest
 0082	neighbour	fezev	bank
 0083	crowd	del	bank
 0084	mother	ëmel	attested: mother; mother's sister
 0085	father	dazun	attested: father; father's brother
-0086	elder sibling	teken	bank
-0087	younger sibling	ṣib	bank
+0086	elder sibling	bërot	attested: fixed by a finished language
+0087	younger sibling	tonib	attested: fixed by a finished language
 0088	son	for	bank
 0089	daughter	xëẓ	bank
 0090	grandparent	vosar	attested: grandparent; any elder
-0091	grandchild	boẓ	bank
-0092	mother's sibling	gum	bank
-0093	father's sibling	bodëv	bank
+0091	grandchild	rasov	attested: fixed by a finished language
+0092	mother's sibling	ëmel (mother's sister), kezel (mother's brother)	attested: fixed by a finished language
+0093	father's sibling	dazun (father's brother), ṣoru (father's sister)	attested: fixed by a finished language
 0094	husband	gorin	attested: spouse
 0095	wife	fazol	bank
 0096	parent-in-law	zanuv	bank
@@ -135,7 +135,7 @@ id	meaning	proto	source
 0138	urine	orof	bank
 0139	dung	gabid	bank
 0140	body	kavuf	bank
-0141	tail	fubar	bank
+0141	tail	lurab	attested: fixed by a finished language
 0142	horn	vëraf	bank
 0143	wing	luv	bank
 0144	feather	tevor	bank
@@ -145,7 +145,7 @@ id	meaning	proto	source
 0148	look at	on-	bank
 0149	hear	ozh-	attested: hear
 0150	listen	vab-	bank
-0151	smell	këm-	bank
+0151	smell	shir-	attested: fixed by a finished language
 0152	touch	ërom-	bank
 0153	taste	vov-	bank
 0154	eat	hav-	attested: eat
@@ -162,8 +162,8 @@ id	meaning	proto	source
 0165	sing	ëlod-	attested: sing
 0166	sleep	zum-	attested: sleep
 0167	dream	gël-	bank
-0168	wake	loẓ-	bank
-0169	be born	van-	bank
+0168	wake	muz-	attested: fixed by a finished language
+0169	be born	togh-	attested: fixed by a finished language
 0170	bear a child	ṣok-	bank
 0171	grow	iẓeg-	bank
 0172	live	ilev-	attested: live
@@ -178,7 +178,7 @@ id	meaning	proto	source
 0181	thirst	ërol-	bank
 0182	fear	ilep-	bank
 0183	blush	kub-	bank
-0184	go	ṣar-	bank
+0184	go	vaz-	attested: fixed by a finished language
 0185	come	zav-	attested: come
 0186	walk	rimat-	bank
 0187	run	zil-	bank
@@ -211,7 +211,7 @@ id	meaning	proto	source
 0214	pass by	ber-	bank
 0215	cross over	kahur-	bank
 0216	hold	ṣik-	bank
-0217	take	galuẓ-	bank
+0217	take	sit-	attested: fixed by a finished language
 0218	give	tis-	attested: give
 0219	put	taz-	bank
 0220	carry	sok-	bank
@@ -231,7 +231,7 @@ id	meaning	proto	source
 0234	press, squeeze	zazuz-	bank
 0235	fold	kat-	bank
 0236	open	zhom-	attested: open
-0237	shut	hik-	bank
+0237	shut	mozh-	attested: fixed by a finished language
 0238	dig	lib-	bank
 0239	cover	vur-	bank
 0240	fill	xot-	bank
@@ -304,14 +304,14 @@ id	meaning	proto	source
 0307	belong	kuk-	bank
 0308	sun	voxar	attested: sun
 0309	the great moon	xalun	attested: the great moon; a month
-0310	the small moon	ghëhod	bank
+0310	the small moon	nulax	attested: fixed by a finished language
 0311	star	gëmik	attested: star
 0312	sky	tezir	attested: sky
 0313	cloud	dumel	attested: cloud
 0314	rain	ruv	attested: rain
-0315	snow	ëzen	bank
-0316	ice	haẓën	bank
-0317	frost	xol	bank
+0315	snow	(compound sky + white)	attested: fixed by a finished language
+0316	ice	(none)	attested: fixed by a finished language
+0317	frost	(compound skin + white)	attested: fixed by a finished language
 0318	hail	tolit	bank
 0319	fog, mist	lëẓir	bank
 0320	dew	tul	bank
@@ -326,14 +326,14 @@ id	meaning	proto	source
 0329	ash	foden	bank
 0330	ember	guv	bank
 0331	light	fil	attested: light (colour)
-0332	dark	fëlor	bank
+0332	dark	lif	attested: fixed by a finished language
 0333	shadow	ṣal	bank
 0334	heat	ziven	bank
 0335	cold	fazus	bank
 0336	an eclipse	tef	bank
 0337	the two moons full together	ṣum	bank
 0338	day	ṣaruk	attested: day
-0339	night	ragëv	bank
+0339	night	kuraṣ	attested: fixed by a finished language
 0340	dawn	xuhëf	bank
 0341	noon	gelor	bank
 0342	dusk	nat	bank
@@ -363,7 +363,7 @@ id	meaning	proto	source
 0367	deep	turat	bank
 0368	shallow	vedep	bank
 0369	full	fen	attested: full
-0370	empty	xom	bank
+0370	empty	nef	attested: fixed by a finished language
 0371	heavy	falun	bank
 0372	light in weight	hul	bank
 0373	hard	ghin	bank
@@ -373,8 +373,8 @@ id	meaning	proto	source
 0377	sharp	veẓ	bank
 0378	blunt	ṣilur	bank
 0379	wet	xab	attested: wet
-0380	dry	ṣëlig	bank
-0381	hot	oẓon	bank
+0380	dry	bax	attested: fixed by a finished language
+0381	hot	fol	attested: fixed by a finished language
 0382	cold to the touch	dehen	bank
 0383	warm	fon	bank
 0384	cool	lof	attested: cool, healthy
@@ -411,7 +411,7 @@ id	meaning	proto	source
 0415	rich	ger	bank
 0416	poor	kem	bank
 0417	brave	rolan	bank
-0418	wise	zen	bank
+0418	wise	(derive from gën- know)	attested: fixed by a finished language
 0419	foolish	ganub	bank
 0420	kind	deler	bank
 0421	cruel	subaf	bank
@@ -425,23 +425,23 @@ id	meaning	proto	source
 0429	right	ṣuman	bank
 0430	white	tub	bank
 0431	black	gokëz	bank
-0432	red	tol	bank
+0432	red	ṣeẓ	attested: fixed by a finished language
 0433	green	xut	bank
 0434	yellow	zozaz	bank
-0435	blue	lazul	bank
+0435	blue	(none; share a word with green or dark)	attested: fixed by a finished language
 0436	brown	xelez	bank
 0437	grey	hilub	bank
 0438	violet	gorat	bank
 0439	spotted	ghem	bank
 0440	striped	vuxat	bank
 0441	up, above	dor	attested: up
-0442	down, below	tëdaẓ	bank
+0442	down, below	rod	attested: fixed by a finished language
 0443	inside	velor	bank
-0444	outside	ghes	bank
+0444	outside	(drift from dub shore)	attested: fixed by a finished language
 0445	front	kuneṣ	bank
 0446	behind	ëlel	bank
 0447	near	kun	attested: near
-0448	far	ṣeg	bank
+0448	far	nuk	attested: fixed by a finished language
 0449	middle	nav	bank
 0450	edge	ranok	bank
 0451	side	rer	bank
@@ -676,7 +676,7 @@ id	meaning	proto	source
 0709	branch	ṣebol	bank
 0710	trunk	xaf	bank
 0711	flower	bim	bank
-0712	fruit	veg	bank
+0712	fruit	dëkog (shared with egg)	attested: fixed by a finished language
 0713	seed	tavub	bank
 0714	berry	fiẓ	bank
 0715	nut	hog	bank
@@ -800,7 +800,7 @@ id	meaning	proto	source
 0860	bowl	zam	bank
 0861	basket	zires	bank
 0862	jar	famuf	bank
-0863	box, chest	debug	bank
+0863	box, chest	zodub	attested: fixed by a finished language
 0864	knife	zavon	bank
 0865	axe	torin	bank
 0866	hammer	vëk	bank
@@ -851,7 +851,7 @@ id	meaning	proto	source
 0925	wheel for pots	dun	bank
 0926	trade	gamuẓ	bank
 0927	buy	seb-	attested: buy
-0928	sell	oges	bank
+0928	sell	bes-	attested: fixed by a finished language
 0929	price	xagol	bank
 0931	debt	dëgop	bank
 0932	pay	fëvid	bank
@@ -863,7 +863,7 @@ id	meaning	proto	source
 0943	contract	varuk	bank
 0944	wage	dëroẓ	bank
 0945	hire	feg	bank
-0946	boat	bet	bank
+0946	boat	mudar	attested: fixed by a finished language
 0948	canoe or skin boat	zolaf	bank
 0949	raft	xim	bank
 0950	paddle	ṣalip	bank
@@ -923,7 +923,7 @@ id	meaning	proto	source
 1017	spear	horav	bank
 1019	bow	dëgaz	bank
 1020	arrow	ṣun	bank
-1021	shield	ṣilet	bank
+1021	shield	(compound arm + wall)	attested: fixed by a finished language
 1026	siege	degiv	bank
 1027	raid	ṣaẓ-	attested: raid
 1028	victory	tëxil	bank
@@ -991,7 +991,7 @@ id	meaning	proto	source
 1114	justice	okob	bank
 1115	freedom	dëdov	bank
 1116	courage	femor	bank
-1117	patience	kuraẓ	bank
+1117	patience	(compound cool + wait)	attested: fixed by a finished language
 1118	greed	gëhoṣ	bank
 1119	pride	virel	bank
 1120	envy	rarum	bank
@@ -1013,7 +1013,7 @@ id	meaning	proto	source
 1136	power, god	azhur	attested: god
 1137	small local spirit	fedet	bank
 1138	demon, hostile power	nexed	bank
-1139	remnant, ghost	govu	bank
+1139	remnant, ghost	nagi	attested: fixed by a finished language
 1140	soul or self	bosëg	bank
 1141	breath-soul, if separate	kazob	bank
 1142	the remembered dead	këkos	bank
@@ -1034,7 +1034,7 @@ id	meaning	proto	source
 1157	familiar beast	bazum	bank
 1158	enchanted thing	gësol	bank
 1159	ward	roref	bank
-1160	curse	bozab	bank
+1160	curse	sirëv	attested: fixed by a finished language
 1161	blessing	amuv	bank
 1162	prophecy	faluz	bank
 1163	sleeping god	bob	bank

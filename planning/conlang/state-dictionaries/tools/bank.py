@@ -81,6 +81,12 @@ def build(n):
             if w.lower() in used or len(split(w))<2: continue
             break
         used.add(w.lower()); rows.append((i,mean,w+('-' if v and hy else ''),'bank'))
+    fix={}   # roots replaced by the writers of finished languages: sister languages follow them
+    for q in sorted(glob.glob(f'{D}/../languages/F{n:02d}/*.newroots.tsv')):
+        for l in open(q):
+            c=l.rstrip('\n').split('\t')
+            if len(c)>2 and c[0].isdigit() and c[2].strip() and c[0] not in fix: fix[c[0]]=c[2].strip().lstrip('*')
+    rows=[(r[0],r[1],fix[r[0]],'attested: fixed by '+'a finished language') if r[0] in fix else r for r in rows]
     with open(f'{D}/roots/F{n:02d}.tsv','w') as o:
         o.write('id\tmeaning\tproto\tsource\n'); [o.write('\t'.join(x)+'\n') for x in rows]
     return len(att),len(words),len(rows)
